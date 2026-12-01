@@ -18,6 +18,31 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-02 · Company check sheet: official registries for 48 countries; automation plan · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - New `company-verification/company-verification.xlsx` with four tabs:
+    - **Company check:** for each of the 21 country docs and 27 other destinations, the official business registry search link, access, search fields, what it shows, the labour-ministry employer check where one exists, and notes on the company searched and the date.
+    - **How to check:** the method agreed with the user: check the registry and the labour list, then match the employer's name, number and city against the BMET permission letter.
+    - **Letter test:** 8 employers from real BMET letters; 7 found and matched (Brunei 3, Cambodia 2, Singapore, Japan), and the UAE one not found.
+    - **No public search:** fallback steps and the Bangladesh labour-wing contact for the 20 countries without a usable search.
+  - `note.md`: a short summary, plus rules to keep in mind when building the bot.
+  - `automation-plan.md`: a draft plan to automate employer checks, starting with the 21 country docs.
+  - Also in this commit, at the user's request: the BRAC IT WhatsApp setup tutorial (`navigator-bot/docs/BRAC-IT-WhatsApp-Setup-Tutorial.*`, `bracit-setup.html`, `setup-guide-img/`) is removed. It was deleted locally before this work.
+- **Where:** `company-verification/`; `navigator-bot/docs/` (deletions).
+- **Checked by:**
+  - Every registry link was opened and searched with a real company. Blocked sites were retried in the browser.
+  - Four independent checker agents then re-checked all 48 rows: 1 row was wrong (Qatar access) and 22 had minor issues, all fixed. Their scores were 7, 7.5, 8 and 8 out of 10.
+  - Result: 22 rows verified, 10 partial, 16 blocked.
+- **Tried and dropped:**
+  - Firecrawl: its daily credits ran out mid-pass.
+  - Spain's BOE BORME search covers only companies that published a notice, so it is kept as a second link, not the main one.
+  - Dubai's licence and directory searches return nothing even for big names.
+- **Open:**
+  - **Blocked countries:** 16 are still not verified (CAPTCHA, login, or blocked outside the country), including Saudi Arabia, Kuwait, Oman, Jordan and Malaysia. The Saudi and Malaysia letter tests need a person to type the CAPTCHA.
+  - **Wrong country in `agencies/activity.csv`:** 3 Brunei letters are filed under Jordan, South Korea and UAE.
+  - **Automation plan:** decisions listed in its section 7.
+
 ## 2026-11-24 · Bot reads indented Need to know blocks; open questions kept out of search and previews · agent for Angkon-Dutta-Joy
 
 - **Done:** the bot missed every `> **Need to know**` block indented under a numbered step (449 of 1,977 in the guides): their questions reached the AI as plain text without the "never state as fact" label. `src/kb/parse.ts` now finds them (sections flagged with open questions 1,487 → 1,686; raw blocks left 256 → 0; section count unchanged at 3,633). Open questions no longer match a search or appear in a test-mode preview, where the AI-only label "OPEN QUESTIONS (not confirmed…)" was being shown to people; the AI still gets them in full through `read_section`.
