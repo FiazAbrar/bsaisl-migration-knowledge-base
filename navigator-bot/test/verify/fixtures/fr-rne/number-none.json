@@ -1,0 +1,27 @@
+{
+  "total_results": 1,
+  "page": 1,
+  "per_page": 5,
+  "results": [
+    {
+      "siren": "999999999",
+      "nom_complet": null,
+      "nom_raison_sociale": null,
+      "sigle": null,
+      "etat_administratif": null,
+      "date_creation": "1977-07-25",
+      "date_fermeture": null,
+      "nature_juridique": null,
+      "statut_diffusion": null,
+      "siege": {
+        "adresse": null,
+        "libelle_commune": null,
+        "code_postal": null,
+        "etat_administratif": null
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    }
+  ]
+}

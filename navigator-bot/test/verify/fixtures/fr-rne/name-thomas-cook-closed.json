@@ -1,0 +1,107 @@
+{
+  "total_results": 29,
+  "page": 1,
+  "per_page": 5,
+  "results": [
+    {
+      "siren": "562002618",
+      "nom_complet": "THOMAS COOK VOYAGES",
+      "nom_raison_sociale": "THOMAS COOK VOYAGES",
+      "sigle": null,
+      "etat_administratif": "C",
+      "date_creation": "1982-10-01",
+      "date_fermeture": "2009-01-30",
+      "nature_juridique": "5710",
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "92 A 98 92 BD VICTOR HUGO 92110 CLICHY",
+        "libelle_commune": "CLICHY",
+        "code_postal": "92110",
+        "etat_administratif": "F"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    },
+    {
+      "siren": "349900282",
+      "nom_complet": "THOMAS COOK SARL",
+      "nom_raison_sociale": "THOMAS COOK SARL",
+      "sigle": null,
+      "etat_administratif": "C",
+      "date_creation": "1989-02-08",
+      "date_fermeture": "1995-12-30",
+      "nature_juridique": "5499",
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "4 BD SAINT MICHEL 75006 PARIS 6",
+        "libelle_commune": "PARIS 6",
+        "code_postal": "75006",
+        "etat_administratif": "F"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    },
+    {
+      "siren": "582044657",
+      "nom_complet": "THOMAS COOK BANKERS FRANCE LIMITED (TCBF)",
+      "nom_raison_sociale": "THOMAS COOK BANKERS FRANCE LIMITED",
+      "sigle": "TCBF",
+      "etat_administratif": "C",
+      "date_creation": "1900-01-01",
+      "date_fermeture": "2025-01-03",
+      "nature_juridique": "3120",
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "BERKELEY STREET LONDRES ROYAUME-UNI",
+        "libelle_commune": null,
+        "code_postal": null,
+        "etat_administratif": "F"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    },
+    {
+      "siren": "414263855",
+      "nom_complet": "THOMAS COOK GROUP LTD",
+      "nom_raison_sociale": "THOMAS COOK GROUP LTD",
+      "sigle": null,
+      "etat_administratif": "C",
+      "date_creation": "1997-05-12",
+      "date_fermeture": "1999-01-17",
+      "nature_juridique": "3220",
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "W1A 1EB LONDON ROYAUME-UNI",
+        "libelle_commune": null,
+        "code_postal": null,
+        "etat_administratif": "F"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    },
+    {
+      "siren": "314975970",
+      "nom_complet": "SOC GENERALE THOMAS COOK",
+      "nom_raison_sociale": "SOC GENERALE THOMAS COOK",
+      "sigle": null,
+      "etat_administratif": "C",
+      "date_creation": "1979-01-01",
+      "date_fermeture": null,
+      "nature_juridique": null,
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "30 AVENUE VICTOR HUGO 75016 PARIS",
+        "libelle_commune": "PARIS",
+        "code_postal": "75016",
+        "etat_administratif": "F"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    }
+  ]
+}

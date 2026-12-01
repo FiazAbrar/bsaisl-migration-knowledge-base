@@ -28,6 +28,8 @@ The bot reads the guides from the repository it sits in and keeps its memory in 
 | `npm run kb:index` | Read every guide and print its section count |
 | `npm run kb:check -- --base origin/main` | The pull-request check: would the bot refuse this version of the guides? |
 | `npm run eval` | Evaluation questions: search hit rate, or with an AI key, graded answers per model |
+| `npm run verify -- fr "orange"` | Employer check from the command line (live registers; `--number`, `--json`, `--lang bn`) |
+| `npm run verify:health` | Search each register's known company; exit 1 if one fails |
 | `npm run db:generate` | After changing `src/db/schema.ts`: write the migration (applied at start-up) |
 
 ## How a message is answered
@@ -79,6 +81,26 @@ to `evals/results/` (not committed). Every run costs money; the summary prints t
 expected section (`source_section`, several separated by `;`) among its 3 results, and do the English keywords
 the AI would send (`search_words`, queries separated by `|`) find one in the top 8? When a guide's headings
 change, update `source_section` for the questions on that guide.
+
+## Employer check
+
+With `EMPLOYER_CHECK=on`, a person can send **check company** (or **কোম্পানি যাচাই**) and the bot looks the employer up
+in the official business register of the destination country. It asks one question at a time: country, the
+company's registration number (or "no"), then its name as written on the job offer or BMET letter, and answers
+from fixed Bangla/English templates (no AI): found and active, a red flag (closed, number not in the register, or a
+number that belongs to another name), couldn't confirm (name not found, several similar names), or couldn't check
+(register down). Every answer links to the register, gives the date and says it doesn't prove the job is real.
+
+- Countries: France so far (the French government's open company API). Each register is one file in
+  `src/verify/sources/`; the shared core does matching, limits, caching and wording. Adding a country:
+  `company-verification/build-plan.md`, section 8.
+- Only the company's name or number is sent to the register. During the number question a valid company number
+  is kept out of personal-number masking; everything else is still masked.
+- Limits: `GUARD_CHECKS_PER_DAY` per person (default 10); each register has its own pace and pauses itself
+  after repeated failures. Results are cached (24 h found, 1 h not found; failures never).
+- Each check is logged in `verify_log` without the person (12 months), to review quality and spot scam names.
+- Tests: `test/verify/` (the contract every register must pass, the labelled name-matching set
+  `match-eval.csv`, verdicts on saved replies) and `test/conversation/check-flow.test.ts`.
 
 ## Telegram
 
@@ -185,6 +207,7 @@ and number, Telegram token, OpenRouter key, Postgres address and Sentry project.
 - `src/conversation/` the pipeline, commands, Bangla/English texts, safeguards, context builder
 - `src/kb/` guide discovery, parsing, search, country names, GitHub sync and safe swap, the PR check
 - `src/memory/` people and messages (hashed, with retention), the restart inbox
+- `src/verify/` the employer check: registers, matching, verdicts, answers (`src/conversation/check-flow.ts` asks the questions)
 - `src/guard/` abuse limits and daily AI budgets · `src/ai/` model, tools, prompt, number check, memory updates
 - `src/db/` database schema and connection (migrations in `drizzle/`) · `src/ops/` logging and Sentry
 - `src/web/` web session security · `web/` the chat page · `prompts/` the system prompt · `evals/` questions and runner

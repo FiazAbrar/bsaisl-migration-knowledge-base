@@ -26,6 +26,8 @@ export const users = pgTable("users", {
   summary: text("summary").notNull().default(""),
   /** Highest turn id already folded into the summary. */
   summarisedTo: bigint("summarised_to", { mode: "number" }).notNull().default(0),
+  /** Where the person is in an employer check (src/conversation/check-flow.ts), or null. */
+  checkFlow: jsonb("check_flow").$type<Record<string, unknown> | null>(),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   lastSeen: timestamp("last_seen", { withTimezone: true }).notNull().defaultNow(),
 });
@@ -82,3 +84,24 @@ export const kbState = pgTable("kb_state", {
   counts: jsonb("counts").$type<Record<string, number>>().notNull(),
   updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().default(sql`now()`),
 });
+
+/**
+ * One row per employer check, with no link to the person: what was searched and what came out. For
+ * checking the checker's quality and seeing which employer names are going round. Kept 12 months.
+ */
+export const verifyLog = pgTable(
+  "verify_log",
+  {
+    id: bigint("id", { mode: "number" }).primaryKey().generatedAlwaysAsIdentity(),
+    country: text("country").notNull(),
+    searchedBy: text("searched_by").notNull(),
+    /** The company name as typed, cleaned (lower case, spaces), at most 120 characters. */
+    queryName: text("query_name"),
+    queryNumber: text("query_number"),
+    verdict: text("verdict").notNull(),
+    reason: text("reason").notNull(),
+    sources: text("sources").notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("verify_log_created_at").on(t.createdAt)],
+);

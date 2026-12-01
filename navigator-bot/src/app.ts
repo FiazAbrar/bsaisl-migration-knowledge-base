@@ -8,6 +8,7 @@ import { type Bot, createBot } from "./channels/bot.ts";
 import { channelOf, MessageHandler, toIncoming } from "./channels/handler.ts";
 import { registerTelegramWebhook } from "./channels/telegram-setup.ts";
 import type { Config } from "./config.ts";
+import { CheckFlow } from "./conversation/check-flow.ts";
 import { Conversation } from "./conversation/pipeline.ts";
 import { type Database, openDatabase } from "./db/client.ts";
 import { DbKbBaselineStore } from "./db/kb-state.ts";
@@ -18,6 +19,7 @@ import { MemoryStore } from "./memory/store.ts";
 import { describeError, logger } from "./ops/logger.ts";
 import { alert, captureError } from "./ops/sentry.ts";
 import { createServer, WebIpRegistry } from "./server.ts";
+import { createVerifier } from "./verify/index.ts";
 import { sessionId } from "./web/security.ts";
 
 export interface App {
@@ -78,6 +80,13 @@ export async function buildApp({
   const guard = new Guard(database.db);
   const inbox = new Inbox(database.db);
   const { answerer, afterAnswer } = createAnswerer(config, { store, guard });
+  const checkFlow = config.employerCheck.enabled
+    ? new CheckFlow({
+        verifier: createVerifier({ warn: (details, message) => logger.warn(details, message) }),
+        store,
+        guard,
+      })
+    : undefined;
   const conversation = new Conversation({
     kb: () => kb.current,
     store,
@@ -87,6 +96,7 @@ export async function buildApp({
     ...(config.publicDomain ? { privacyLink: `https://${config.publicDomain}/privacy` } : {}),
     defer: waitUntil,
     ...(afterAnswer ? { afterAnswer } : {}),
+    ...(checkFlow ? { checkFlow } : {}),
   });
   const webIps = new WebIpRegistry();
   const handler = new MessageHandler({

@@ -4,12 +4,15 @@
  *   → too long → abuse limits → personal numbers removed → remember → guide → answer → remember.
  * A refused message gets a reply only the first time in a window (Decision.notify), so a flood gets
  * silence. Channels turn the reply's *bold* into their own format.
+ * An employer check ("check company", src/conversation/check-flow.ts) takes over after the abuse limits
+ * while it lasts; it may send one "checking…" message (`progress`) before its reply.
  */
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel, MemoryStore } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { type Answerer, countryList, guideName } from "./answerer.ts";
+import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
 import { bilingual, detectLang, type Lang, MESSAGES } from "./i18n.ts";
@@ -45,6 +48,13 @@ export interface ConversationDeps {
   defer?: (task: Promise<unknown>) => void;
   /** Called after each answered message (the AI layer updates the profile and summary here). */
   afterAnswer?: (info: { userKey: string; lang: Lang; channel: Channel }) => Promise<void>;
+  /** The employer check (only when EMPLOYER_CHECK is on). */
+  checkFlow?: CheckFlow;
+}
+
+export interface HandleOptions {
+  /** Posts a message before the reply (the employer check's "checking…"). */
+  progress?: (text: string) => Promise<void>;
 }
 
 export class Conversation {
@@ -54,7 +64,7 @@ export class Conversation {
     this.deps = deps;
   }
 
-  async handle(msg: IncomingMessage): Promise<Reply | null> {
+  async handle(msg: IncomingMessage, opts: HandleOptions = {}): Promise<Reply | null> {
     if (msg.kind !== "text") return { text: bilingual((m) => m.sendText), lang: "bn" };
     const text = cleanText(msg.text ?? "");
     if (!text) return { text: bilingual((m) => m.sendText), lang: "bn" };
@@ -84,9 +94,26 @@ export class Conversation {
     const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
     if (!decision.ok) return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
 
-    const { text: safeText, masked } = maskPersonal(text);
     const { user, isNew } = await store.touch(msg.userKey);
+    const flow = this.deps.checkFlow;
+    const inCheck = flow?.wants(text, user) ?? false;
+    const { text: safeText, masked } = maskPersonal(text, inCheck && flow ? flow.keepSpans(text, user) : []);
     const kb = this.deps.kb();
+
+    if (inCheck && flow) {
+      await store.addTurn(msg.userKey, "user", safeText);
+      const answer = await flow.handle({
+        channel: msg.channel,
+        userKey: msg.userKey,
+        text: safeText,
+        lang,
+        user,
+        ...(opts.progress ? { progress: opts.progress } : {}),
+      });
+      await store.addTurn(msg.userKey, "bot", answer);
+      const parts = [masked ? m.personalRemoved : "", answer, isNew ? m.privacy(this.deps.privacyLink) : ""];
+      return { text: parts.filter(Boolean).join("\n\n"), lang };
+    }
 
     if (isGreeting(safeText)) {
       await store.addTurn(msg.userKey, "user", safeText);

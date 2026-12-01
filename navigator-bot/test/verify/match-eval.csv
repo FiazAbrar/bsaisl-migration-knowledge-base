@@ -1,0 +1,33 @@
+query,candidate,expected,note
+Salishah & Sons (B) Sdn Bhd,SALISHAH & SONS (B) SDN BHD,exact,Brunei BMET letter employer
+BERJAYA INDAH PEKASA COMPANY,BERJAYA INDAH PERKASA COMPANY,strong,BMET letter spelling slip (Pekasa/Perkasa)
+SABIKUN SDN. BHD.,SABIKUN SDN BHD,exact,Brunei BMET letter employer
+CMED Construction Co. Ltd.,CMED CONSTRUCTION CO. LTD.,exact,Cambodia BMET letter employer
+Xin Cai Fu (Cambodia) Co. Ltd.,XIN CAI FU (CAMBODIA) CO. LTD.,exact,Cambodia BMET letter employer
+XIN CAIFJ (COMBODIA) CO. LTD.,XIN CAI FU (CAMBODIA) CO. LTD.,none-or-possible,OCR-garbled letter text must not count as found
+Integrate Engineers Pte Ltd.,INTEGRATE ENGINEERS PTE. LTD.,exact,Singapore BMET letter employer
+Integrate Engineers Pte Ltd.,GENISYS INTEGRATED ENGINEERS PTE LTD,none-or-possible,different company with similar words
+Integrate Engineers Pte Ltd.,SINGAPORE INTEGRATED ENGINEERS PTE. LTD.,none-or-possible,different company with similar words
+Salishah,SALISHAH & SONS (B) SDN BHD,possible,one typed word found in a longer name
+Salishah,SALISHAH HOLDINGS SDN BHD,possible,one typed word found in a longer name
+Salishah & Sons,COOEC - SALISHAH JV SDN BHD,none-or-possible,joint venture is a different company
+Orange,ORANGE,exact,France
+Orange,ORANGE (RAINBOW),possible,longer name
+Thomas Cook Voyages,THOMAS COOK VOYAGES,exact,France closed company
+Thomas Cook Voyages,THOMAS COOK SARL,none-or-possible,different company
+ABC Trading LLP,ABC TRADING LTD,possible,same words but partnership vs limited company
+Spark Arabia Contracting Company,Spark Arabia Contracting Co.,exact,legal-form word variants
+Murafiq Al Tanfeeziah For Contracting Company,Murafiq Altanfeeziah Contracting Co,none-or-possible,joined article (Al Tanfeeziah / Altanfeeziah): cautious is fine; a number settles it
+Kuwait Public Transport Company,Kuwait Public Transport Co. K.S.C.,exact,legal form words ignored
+Transguard Group LLC,Transguard Group L.L.C.,exact,dotted legal form
+Drydocks World-Dubai FZCO,Drydocks World - Dubai F.Z.C.O,exact,punctuated free-zone form
+Royal Bengol Engineering and Constructors,Royal Bengal Engineering & Constructors Co. Ltd.,strong,spelling slip Bengol/Bengal
+Al Noor Manpower,Al Nour Trading,none-or-possible,different business
+Golden Crescent Development,Golden Cresent Development Co. Ltd.,strong,spelling slip
+Maharah Human Resources Company,Maharat Human Resources,strong,very close name: strong is acceptable only with a number check
+Sama Alkhair Manpower,Sama Al Khair Manpower,none-or-possible,word split differently: must not be called found by name alone
+Needle Craft Clothing Industry,Needlecraft Clothing Industry,strong,joined words
+Jerash Garments & Fashion Manufacturing,JERASH GARMENTS AND FASHIONS MANUFACTURING CO. LTD.,strong,plural slip
+Abc,ABC,exact,case only
+Global Star,Global Star Ltd,exact,legal form only difference
+Global Star,Global Stars Overseas,none-or-possible,different company

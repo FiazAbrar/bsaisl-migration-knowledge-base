@@ -24,7 +24,9 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "node --env-file-if-exists=.env src/db/migrate.ts",
     "eval": "node --env-file-if-exists=.env evals/run.ts",
-    "retention": "node --env-file-if-exists=.env src/memory/retention-cli.ts"
+    "retention": "node --env-file-if-exists=.env src/memory/retention-cli.ts",
+    "verify": "node src/verify/cli.ts",
+    "verify:health": "node src/verify/cli.ts health"
   },
   "dependencies": {
     "@chat-adapter/state-memory": "4.45.0",

@@ -82,6 +82,9 @@ const schema = z.object({
 
   SENTRY_DSN: optionalText,
   SENTRY_ENVIRONMENT: optionalText,
+
+  // Employer check (src/verify, src/conversation/check-flow.ts): off unless switched on.
+  EMPLOYER_CHECK: flag(false),
 });
 
 export type Env = z.infer<typeof schema>;
@@ -128,6 +131,8 @@ export interface Config {
     evalModels: string[];
   };
   sentry: { dsn: string | undefined; environment: string };
+  /** The employer check: "check company" looks the employer up in official registers. */
+  employerCheck: { enabled: boolean };
 }
 
 export class ConfigError extends Error {}
@@ -223,6 +228,7 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
         .filter(Boolean),
     },
     sentry: { dsn: e.SENTRY_DSN, environment: e.SENTRY_ENVIRONMENT ?? env },
+    employerCheck: { enabled: e.EMPLOYER_CHECK },
   };
 }
 

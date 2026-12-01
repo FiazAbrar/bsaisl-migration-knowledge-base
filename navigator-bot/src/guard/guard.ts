@@ -12,6 +12,7 @@
  *   Loose on purpose: Bangladeshi mobile operators put many customers behind one IP address.
  * - Web, all visitors together: GUARD_WEB_ALL_PER_MINUTE 200 [60].
  * - "reset" and "delete my data": GUARD_COMMANDS_PER_MINUTE 30, never counted toward the daily limit.
+ * - Employer checks (each one calls outside registers): GUARD_CHECKS_PER_DAY 10 per person.
  * - AI spending per channel per day (USD): BUDGET_WEB_USD 3, BUDGET_WHATSAPP_USD 10, BUDGET_TELEGRAM_USD 3.
  *   When one channel's budget is spent only that channel pauses.
  *
@@ -41,6 +42,7 @@ export const DEFAULT_LIMITS = {
   GUARD_SESSIONS_PER_HOUR: 60,
   GUARD_WEB_ALL_PER_MINUTE: 200,
   GUARD_COMMANDS_PER_MINUTE: 30,
+  GUARD_CHECKS_PER_DAY: 10,
   BUDGET_WEB_USD: 3,
   BUDGET_WHATSAPP_USD: 10,
   BUDGET_TELEGRAM_USD: 3,
@@ -142,6 +144,13 @@ export class Guard {
         limit: limit("GUARD_COMMANDS_PER_MINUTE"),
         reason: "minute",
       },
+    ]);
+  }
+
+  /** Before an employer check, which calls outside registers: a per-person daily limit. */
+  async employerCheck(channel: Channel, user: string): Promise<Decision> {
+    return this.apply([
+      { key: `${channel}:chk:${user}`, windowS: DAY, limit: limit("GUARD_CHECKS_PER_DAY"), reason: "day" },
     ]);
   }
 

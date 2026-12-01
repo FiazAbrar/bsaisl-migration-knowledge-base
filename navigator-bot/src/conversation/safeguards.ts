@@ -36,12 +36,24 @@ function asciiDigits(text: string): string {
   return text.replace(/[০-৯]/g, (d) => String(BN_DIGITS.indexOf(d)));
 }
 
-/** The text with personal numbers replaced, and whether anything was replaced. */
-export function maskPersonal(text: string): { text: string; masked: boolean } {
+/**
+ * The text with personal numbers replaced, and whether anything was replaced.
+ * `keep`: character ranges to leave alone. Only the employer check passes these, for a valid company
+ * registration number while the person is answering "what is the company's number?"
+ * (src/conversation/check-flow.ts); a personal-looking number lying inside one of them is kept.
+ */
+export function maskPersonal(
+  text: string,
+  keep: readonly [number, number][] = [],
+): { text: string; masked: boolean } {
   const ascii = asciiDigits(text);
   const spans: [number, number][] = [];
   for (const pattern of PERSONAL_PATTERNS) {
-    for (const m of ascii.matchAll(pattern)) spans.push([m.index, m.index + m[0].length]);
+    for (const m of ascii.matchAll(pattern)) {
+      const span: [number, number] = [m.index, m.index + m[0].length];
+      if (keep.some(([s, e]) => span[0] >= s && span[1] <= e)) continue;
+      spans.push(span);
+    }
   }
   if (spans.length === 0) return { text, masked: false };
   spans.sort((a, b) => a[0] - b[0]);

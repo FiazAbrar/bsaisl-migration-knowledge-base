@@ -1,0 +1,107 @@
+{
+  "total_results": 10000,
+  "page": 1,
+  "per_page": 5,
+  "results": [
+    {
+      "siren": "380129866",
+      "nom_complet": "ORANGE",
+      "nom_raison_sociale": "ORANGE",
+      "sigle": null,
+      "etat_administratif": "A",
+      "date_creation": "1991-01-01",
+      "date_fermeture": null,
+      "nature_juridique": "5599",
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "111 QUAI DU PRESIDENT ROOSEVELT 92130 ISSY-LES-MOULINEAUX",
+        "libelle_commune": "ISSY-LES-MOULINEAUX",
+        "code_postal": "92130",
+        "etat_administratif": "A"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    },
+    {
+      "siren": "942581695",
+      "nom_complet": "ORANGE",
+      "nom_raison_sociale": "ORANGE",
+      "sigle": null,
+      "etat_administratif": "A",
+      "date_creation": "2025-03-24",
+      "date_fermeture": null,
+      "nature_juridique": "5499",
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "RESIDENCE L'EDELWEISS 132 ROUTE DU TELEPHERIQUE 74110 MORZINE",
+        "libelle_commune": "MORZINE",
+        "code_postal": "74110",
+        "etat_administratif": "A"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    },
+    {
+      "siren": "502480635",
+      "nom_complet": "ORANGE",
+      "nom_raison_sociale": "ORANGE",
+      "sigle": null,
+      "etat_administratif": "A",
+      "date_creation": "2008-01-15",
+      "date_fermeture": null,
+      "nature_juridique": "6540",
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "3 AV DU PRINCE RAINIER III DE MONACO 06320 CAP D'AIL",
+        "libelle_commune": "CAP D'AIL",
+        "code_postal": "06320",
+        "etat_administratif": "A"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    },
+    {
+      "siren": "879144723",
+      "nom_complet": "ORANGE (RAINBOW)",
+      "nom_raison_sociale": "ORANGE",
+      "sigle": null,
+      "etat_administratif": "A",
+      "date_creation": "2020-01-01",
+      "date_fermeture": null,
+      "nature_juridique": "5499",
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "21 RUE FERDINAND BUISSON 53810 CHANGE",
+        "libelle_commune": "CHANGE",
+        "code_postal": "53810",
+        "etat_administratif": "A"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    },
+    {
+      "siren": "423556646",
+      "nom_complet": "ORANGE",
+      "nom_raison_sociale": "ORANGE",
+      "sigle": null,
+      "etat_administratif": "A",
+      "date_creation": "1999-07-01",
+      "date_fermeture": null,
+      "nature_juridique": "6540",
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "40 RUE DE PUEBLA 71200 LE CREUSOT",
+        "libelle_commune": "LE CREUSOT",
+        "code_postal": "71200",
+        "etat_administratif": "A"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    }
+  ]
+}

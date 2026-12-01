@@ -1,0 +1,189 @@
+import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
+import { TestModeAnswerer } from "../../src/conversation/answerer.ts";
+import { CheckFlow, isTrigger } from "../../src/conversation/check-flow.ts";
+import { MESSAGES } from "../../src/conversation/i18n.ts";
+import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
+import { maskPersonal, REMOVED } from "../../src/conversation/safeguards.ts";
+import type { Database } from "../../src/db/client.ts";
+import { verifyLog } from "../../src/db/schema.ts";
+import { Guard } from "../../src/guard/guard.ts";
+import { KnowledgeBase } from "../../src/kb/index.ts";
+import { MemoryStore } from "../../src/memory/store.ts";
+import { createVerifier } from "../../src/verify/index.ts";
+import { memoryDb } from "../helpers/db.ts";
+import { makeKb } from "../helpers/kb-fixture.ts";
+import { frenchFetch } from "../verify/helpers.ts";
+
+let kb: KnowledgeBase;
+let cleanupKb: () => Promise<void>;
+let database: Database;
+let store: MemoryStore;
+
+beforeAll(async () => {
+  const fixture = await makeKb();
+  cleanupKb = fixture.cleanup;
+  kb = await KnowledgeBase.build(fixture.dir);
+  database = await memoryDb();
+});
+afterAll(async () => {
+  await database.close();
+  await cleanupKb();
+});
+
+let userN = 0;
+let user: string;
+beforeEach(() => {
+  store = new MemoryStore(database.db);
+  user = `check-user-${++userN}`;
+});
+afterEach(() => vi.unstubAllEnvs());
+
+function conversation(opts: { withCheck?: boolean; now?: () => number; fail?: boolean } = {}) {
+  const guard = new Guard(database.db);
+  const checkFlow =
+    opts.withCheck === false
+      ? undefined
+      : new CheckFlow({
+          verifier: createVerifier({ fetchFn: frenchFetch({ fail: opts.fail ?? false }) }),
+          store,
+          guard,
+          ...(opts.now ? { now: opts.now } : {}),
+        });
+  return new Conversation({
+    kb: () => kb,
+    store,
+    guard,
+    answerer: new TestModeAnswerer(),
+    contextTokenBudget: 3000,
+    ...(checkFlow ? { checkFlow } : {}),
+  });
+}
+
+const msg = (text: string): IncomingMessage => ({ channel: "whatsapp", userKey: user, kind: "text", text });
+
+describe("employer check flow", () => {
+  it("recognises ways to start, in English and Bangla", () => {
+    expect(isTrigger("check company")).toBe(true);
+    expect(isTrigger("Check company France!")).toBe(true);
+    expect(isTrigger("কোম্পানি যাচাই")).toBe(true);
+    expect(isTrigger("what is the company check cost in saudi")).toBe(false);
+  });
+
+  it("walks country → number → name → result, and says 'checking…' first", async () => {
+    const c = conversation();
+    const progress = vi.fn(async (_text: string) => undefined);
+    const r1 = await c.handle(msg("check company"));
+    expect(r1?.text).toContain("France");
+    const r2 = await c.handle(msg("France"));
+    expect(r2?.text).toContain("SIREN");
+    const r3 = await c.handle(msg("380 129 866"));
+    expect(r3?.text).toContain("company's name");
+    const r4 = await c.handle(msg("Orange"), { progress });
+    expect(progress).toHaveBeenCalledOnce();
+    expect(r4?.text).toContain("Found in the official register, and active");
+    expect(r4?.text).toContain("380129866");
+    // The check is over: the next message is an ordinary question again.
+    const after = await store.get(user);
+    expect(after?.checkFlow).toBeNull();
+  });
+
+  it("skips the country question when it is named, and works in Bangla", async () => {
+    const c = conversation();
+    const r1 = await c.handle(msg("কোম্পানি যাচাই ফ্রান্স"));
+    expect(r1?.text).toContain("নিবন্ধন নম্বর");
+    const r2 = await c.handle(msg("না"));
+    expect(r2?.text).toContain("কোম্পানির নাম");
+    const r3 = await c.handle(msg("Thomas Cook Voyages"));
+    expect(r3?.text).toContain("সতর্কতা");
+  });
+
+  it("keeps a valid company number but still removes a personal number in the same message", async () => {
+    const c = conversation();
+    await c.handle(msg("check company france"));
+    // 380129866 is a valid SIREN (kept); 01712345678 is a Bangladeshi mobile number (removed).
+    const reply = await c.handle(msg("380129866 my phone 01712345678"));
+    expect(reply?.text).toContain(MESSAGES.en.personalRemoved);
+    const saved = await store.recentTurns(user, 10);
+    const said = saved.filter((t) => t.role === "user").map((t) => t.text);
+    expect(said.at(-1)).toContain("380129866");
+    expect(said.at(-1)).toContain(REMOVED);
+    expect(said.at(-1)).not.toContain("01712345678");
+  });
+
+  it("outside a check, a company-number-shaped NID is still removed", () => {
+    expect(maskPersonal("my nid 1234567890").text).toContain(REMOVED);
+    expect(maskPersonal("siret 38012986648625").text).toContain(REMOVED);
+    expect(maskPersonal("siret 38012986648625", [[6, 20]]).text).toBe("siret 38012986648625");
+  });
+
+  it("asks again for a number that fails its check digit", async () => {
+    const c = conversation();
+    await c.handle(msg("check company france"));
+    const r = await c.handle(msg("380129867"));
+    expect(r?.text).toContain("doesn't look like a valid");
+  });
+
+  it("asks for Latin letters when the register has no Bangla names", async () => {
+    const c = conversation();
+    await c.handle(msg("check company france"));
+    await c.handle(msg("no"));
+    const r = await c.handle(msg("অরেঞ্জ"));
+    expect(r?.text).toContain("ইংরেজি অক্ষরে");
+  });
+
+  it("explains which countries it can check when another is named", async () => {
+    const c = conversation();
+    await c.handle(msg("check company"));
+    const r = await c.handle(msg("Saudi Arabia"));
+    expect(r?.text).toContain("can't check companies in that country");
+    expect(r?.text).toContain("labour wing");
+  });
+
+  it("stops on 'cancel', and forgets an unfinished check after 30 minutes", async () => {
+    let now = 1_000_000;
+    const c = conversation({ now: () => now });
+    await c.handle(msg("check company france"));
+    expect((await c.handle(msg("cancel")))?.text).toContain("stopped the company check");
+    await c.handle(msg("check company france"));
+    now += 31 * 60_000;
+    const r = await c.handle(msg("380129866"));
+    expect(r?.text).not.toContain("company's name");
+  });
+
+  it("says 'couldn't check' when the register is down", async () => {
+    const c = conversation({ fail: true });
+    await c.handle(msg("check company france"));
+    await c.handle(msg("no"));
+    const r = await c.handle(msg("Orange"));
+    expect(r?.text).toContain("Couldn't check right now");
+  });
+
+  it("limits checks per person per day", async () => {
+    vi.stubEnv("GUARD_CHECKS_PER_DAY", "1");
+    const c = conversation();
+    for (const text of ["check company france", "no", "Orange"]) await c.handle(msg(text));
+    for (const text of ["check company france", "no"]) await c.handle(msg(text));
+    const r = await c.handle(msg("Orange"));
+    expect(r?.text).toContain("today's limit of company checks");
+  });
+
+  it("logs each check without anything that identifies the person", async () => {
+    const c = conversation();
+    for (const text of ["check company france", "380129866", "skip"]) await c.handle(msg(text));
+    const rows = await database.db.select().from(verifyLog);
+    const row = rows.at(-1);
+    expect(row).toMatchObject({
+      country: "fr",
+      searchedBy: "number",
+      queryNumber: "380129866",
+      verdict: "found_active",
+    });
+    expect(JSON.stringify(row)).not.toContain(user);
+  });
+
+  it("is off when no check flow is configured: 'check company' is an ordinary question", async () => {
+    const c = conversation({ withCheck: false });
+    const r = await c.handle(msg("check company"));
+    expect(r?.text).not.toContain("Which country is the employer in");
+  });
+});

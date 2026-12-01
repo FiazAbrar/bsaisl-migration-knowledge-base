@@ -18,6 +18,40 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-02 · Employer check in the bot, first slice (France) · agent for Angkon-Dutta-Joy
+
+- **Done:** `navigator-bot` can now check an employer in an official business register. It is off unless `EMPLOYER_CHECK=on`. The work follows `company-verification/build-plan.md` (version 2, written after an independent review).
+  - **The checker** (`src/verify/`): a shared contract, with one file per register. It runs over plain HTTP with a list of allowed hosts, a per-register pace, one retry and a circuit breaker.
+  - **Name matching:** names are cleaned, legal forms kept as a separate feature, and similar words compared with Jaro–Winkler.
+  - **Verdicts** follow fixed rules: a red flag only for a closed company, a number not in the register, or a number belonging to a different name; "couldn't confirm" for a name not found or several candidates; "couldn't check" when a register fails. Failures are never cached.
+  - **Answers** come from fixed Bangla and English templates. They link to the register, give the date and quote its status words, never say "safe", and always say the check doesn't prove the job is real.
+  - **First register:** France, through the government's open company API (no key; terms read on data.gouv.fr).
+  - **The bot flow** (`src/conversation/check-flow.ts`): "check company" or "কোম্পানি যাচাই" asks country → number (or "no") → name, with the state kept in the database. It sends "checking…" first on WhatsApp and Telegram, keeps the language the check started in, and has a 10-a-day limit per person (`GUARD_CHECKS_PER_DAY`).
+  - **Masking:** a valid company number is kept out of personal-number masking only while the bot is asking for the number. Without this, the bot erased Brunei, Japanese and Korean company numbers as passport or NID numbers.
+  - **Anonymous log:** a new `verify_log` table (no user key; kept 12 months) and the `users.check_flow` column, in migration `0001_employer_check`.
+  - **Docs:** README, `.env.example`, `docs/PRIVACY.md` and `web/privacy.html` updated.
+- **Where:** `navigator-bot/src/verify/`, `src/conversation/check-flow.ts`, and small changes in `pipeline.ts`, `safeguards.ts`, `channels/handler.ts`, `app.ts`, `config.ts`, `guard/guard.ts`, `memory/store.ts` and `db/schema.ts`. Tests are in `test/verify/` and `test/conversation/check-flow.test.ts`. The plan is in `company-verification/build-plan.md`.
+- **Checked by:**
+  - **Tests:** 186 pass, 81 of them new. They cover:
+    - the contract every register must pass;
+    - a labelled name-matching set (`match-eval.csv`, 32 pairs, including real BMET-letter employers and spelling slips);
+    - verdicts on saved replies;
+    - the bot flow end to end.
+  - **Static checks:** type-check is clean, and lint is clean on `src/` and `test/`.
+  - **Live runs:** `npm run verify:health` passes. Live checks found Orange as active, Thomas Cook Voyages as closed, and Peugeot's number typed with the name "Orange" as a mismatch.
+- **Tried and dropped:**
+  - **An AI tool for the check:** the bot has no AI key yet, and fixed answers can't be talked into a wrong verdict.
+  - **Holding the UK sponsor register in memory:** too large for the free plan. It goes into Postgres in the UK step.
+  - **Brunei before its registry has replied:** its search service is not documented as public, so the registry should be asked first.
+  - **One labelled pair** ("Al Tanfeeziah" vs "Altanfeeziah") stays "possible": cautious is right for a name-only check.
+- **Open:**
+  - **UK:** the sponsor register (no key needed); Companies House waits for a free API key, which the user must register for.
+  - **Brunei:** after an email to its registry.
+  - **Health checks:** a nightly GitHub Actions health check, and health results that switch a register off automatically (Postgres).
+  - **BMET letters:** comparing with BMET letters once the letter table exists.
+  - **Wording:** the user should approve the answer wording before `EMPLOYER_CHECK` is turned on in production.
+  - **Windows line endings:** on Windows, `npm run lint` also reports line-ending differences in 8 untouched files (CRLF working copies). CI on Linux is unaffected.
+
 ## 2026-12-02 · Company check sheet: official registries for 48 countries; automation plan · agent for Angkon-Dutta-Joy
 
 - **Done:**

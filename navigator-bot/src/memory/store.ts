@@ -8,7 +8,7 @@
 import { createHmac } from "node:crypto";
 import { and, asc, desc, eq, gt, lt, sql } from "drizzle-orm";
 import type { Db } from "../db/client.ts";
-import { turns, users } from "../db/schema.ts";
+import { turns, users, verifyLog } from "../db/schema.ts";
 
 export const TURN_RETENTION_DAYS = 90;
 export const USER_RETENTION_DAYS = 365;
@@ -33,8 +33,21 @@ export interface UserRecord {
   profile: Record<string, unknown>;
   summary: string;
   summarisedTo: number;
+  /** Where the person is in an employer check, or null. */
+  checkFlow: Record<string, unknown> | null;
   createdAt: Date;
   lastSeen: Date;
+}
+
+/** One employer check, with nothing that identifies the person (verify_log). */
+export interface CheckLogRow {
+  country: string;
+  searchedBy: string;
+  queryName: string | null;
+  queryNumber: string | null;
+  verdict: string;
+  reason: string;
+  sources: string;
 }
 
 export class MemoryStore {
@@ -56,6 +69,7 @@ export class MemoryStore {
         profile: users.profile,
         summary: users.summary,
         summarisedTo: users.summarisedTo,
+        checkFlow: users.checkFlow,
         createdAt: users.createdAt,
         lastSeen: users.lastSeen,
         // Postgres: xmax is 0 on a freshly inserted row and set when an existing row was updated.
@@ -82,6 +96,14 @@ export class MemoryStore {
 
   async setSummary(key: string, summary: string, summarisedTo: number): Promise<void> {
     await this.db.update(users).set({ summary, summarisedTo }).where(eq(users.userKey, key));
+  }
+
+  async setCheckFlow(key: string, state: Record<string, unknown> | null): Promise<void> {
+    await this.db.update(users).set({ checkFlow: state }).where(eq(users.userKey, key));
+  }
+
+  async logCheck(row: CheckLogRow): Promise<void> {
+    await this.db.insert(verifyLog).values(row);
   }
 
   async addTurn(key: string, role: "user" | "bot", text: string): Promise<number> {
@@ -123,6 +145,7 @@ export class MemoryStore {
       .delete(users)
       .where(lt(users.lastSeen, userCutoff))
       .returning({ k: users.userKey });
+    await this.db.delete(verifyLog).where(lt(verifyLog.createdAt, userCutoff));
     return { turns: t.length, users: u.length };
   }
 }

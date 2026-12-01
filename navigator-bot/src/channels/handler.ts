@@ -96,7 +96,12 @@ export class MessageHandler {
   /** Answer one incoming message and post the reply. Used live and when replaying after a restart. */
   async answer(thread: Pick<Thread, "post">, incoming: IncomingMessage, inboxId: string): Promise<void> {
     try {
-      const reply = await this.deps.conversation.handle(incoming);
+      // A "checking…" message before a slow employer check; not on the web, where one reply streams back.
+      const progress =
+        incoming.channel === "web"
+          ? undefined
+          : async (text: string) => void (await thread.post({ markdown: text }));
+      const reply = await this.deps.conversation.handle(incoming, progress ? { progress } : {});
       if (reply) await thread.post({ markdown: reply.text });
       await this.deps.inbox.done(inboxId);
     } catch (err) {
