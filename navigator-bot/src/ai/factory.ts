@@ -18,13 +18,19 @@ export interface AnswererSetup {
   afterAnswer?: ConversationDeps["afterAnswer"];
 }
 
-/** An OpenRouter model that only uses providers that don't keep data, and reports what it cost. */
+/**
+ * An OpenRouter model that only uses providers that don't keep data, reports what it cost, and turns on
+ * Anthropic's automatic prompt caching (a cache point after the last message, moved forward each step of
+ * the tool loop), kept 5 minutes. The shared fixed part has its own 1-hour cache point (src/ai/answerer.ts).
+ * Models that cache on their own ignore it. https://openrouter.ai/docs/features/prompt-caching
+ */
 export function openRouterModel(apiKey: string, model: string, fallback?: string): LanguageModel {
   const openrouter = createOpenRouter({ apiKey, appName: "BSAISL Migration Navigator" });
   return openrouter.chat(model, {
     ...(fallback ? { models: [fallback] } : {}),
     usage: { include: true },
     provider: { data_collection: "deny" },
+    cache_control: { type: "ephemeral" },
   });
 }
 
