@@ -29,6 +29,34 @@ The idea:
 
 To decide first: who makes the calls and walk-throughs, whether insider answers can be cited and how, which insiders we can reach (BRAC's Migration Programme first?), where the tracker lives, and how much must land before 3 December.
 
+## Bot: documents in and out, not only text
+
+The bot only reads and writes text: it answers a photo or PDF with "please send text". People going abroad deal in papers (visas, demand letters, contracts, BMET permission letters, complaint letters), so the bot should take documents in and give documents back.
+
+**Reading what people send.** Someone sends a photo or PDF of a visa, job offer, contract or demand letter; the bot reads it and runs the offer check it already does for text: the price against the legal maximum, the visa type, who issued it, what papers are missing, and how to verify each point with the issuer. This is part 3 of the 3 December plan (document fraud flags, plus guidance to verify with the issuing authority). The answering model (Claude Sonnet) reads images and PDFs itself, and WhatsApp and Telegram deliver them to the bot.
+
+**Giving documents back.** For example a filled complaint letter to BMET, or a one-page PDF of the person's own path (steps, costs, contacts). A PDF suits WhatsApp and Telegram and opens on a cheap phone without an account; a Google Doc needs a Google account and the app.
+
+**What people have to prepare, from the guides.** All 29 guides were read for every document a worker or family must write, fill in, sign or get made: 1,497 mentions, merged into 100 kinds of document (full list with guide sections: `passes/2026-12-04-bot-documents/merged.md`). Two kinds matter for the bot:
+
+- **Letters the bot can draft** (32 kinds), written in the person's own words from what they tell it. Most common, with the number of guides that need it and whether a guide already gives wording:
+  - Complaint to BMET about an agency or broker: 20 guides; sample in Kuwait (Scams).
+  - Family's application to bring a body home or bury abroad: 16; sample in Malaysia (If a worker dies).
+  - Request to the Bangladesh embassy's labour wing: 12; templates in Saudi Arabia, UAE, Maldives, Cambodia.
+  - Complaint to the Ministry of Expatriates' Welfare: 10; samples in Malaysia.
+  - Written wage demand to the employer: 8; full wording in Maldives and Italy.
+  - Welfare Board application for unpaid wages: 5; templates in Saudi Arabia and UAE.
+  - Needed but with no wording in any guide yet: application to the Welfare Board for legal help (18 guides), police or court case in Bangladesh (16), guardian's no-objection letter for women (13), resignation or notice to the employer (12).
+- **Official forms the bot can only walk people through** (63 kinds): OEP registration, PKB loans, police clearance, visa and student applications, Travel Permits, Welfare Board membership and grants. These are filled on the official site or paper; the bot can give the steps and a checklist of what to bring, not the form.
+
+Suggested start for documents back: the six letters above that already have wording in a guide, since the bot can draft them from guide text. The four without wording need the guides to gain it first.
+
+To decide first:
+
+- Privacy: these documents carry passport numbers, names and photos. Read once and never store? What the person is told before sending, and what `docs/PRIVACY.md` must say.
+- Which documents to support first, and what the guides say about each (the warning signs and how to verify) so the bot answers from the guides, not from the model.
+- Cost: an image or PDF adds input tokens to every answer that carries it.
+
 ## Repo size
 
 The repo is about 940 MB and grows with every country, mostly from saved sources (pages and PDFs kept as evidence). Everything ever pushed stays in history, so deleting files later doesn't shrink it. Options to decide before it gets much bigger: Git LFS for PDFs, or keeping saved sources outside the repo with a checksum list in it.
