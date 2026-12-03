@@ -37,13 +37,24 @@ The bot only reads and writes text: it answers a photo or PDF with "please send 
 
 **Giving documents back.** For example a filled complaint letter to BMET, or a one-page PDF of the person's own path (steps, costs, contacts). A PDF suits WhatsApp and Telegram and opens on a cheap phone without an account; a Google Doc needs a Google account and the app.
 
-Suggested order: reading documents first, because it serves a part already promised; documents back once we know which letters and forms people actually have to prepare.
+**What people have to prepare, from the guides.** All 29 guides were read for every document a worker or family must write, fill in, sign or get made: 1,497 mentions, merged into 100 kinds of document (full list with guide sections: `passes/2026-12-04-bot-documents/merged.md`). Two kinds matter for the bot:
+
+- **Letters the bot can draft** (32 kinds), written in the person's own words from what they tell it. Most common, with the number of guides that need it and whether a guide already gives wording:
+  - Complaint to BMET about an agency or broker: 20 guides; sample in Kuwait (Scams).
+  - Family's application to bring a body home or bury abroad: 16; sample in Malaysia (If a worker dies).
+  - Request to the Bangladesh embassy's labour wing: 12; templates in Saudi Arabia, UAE, Maldives, Cambodia.
+  - Complaint to the Ministry of Expatriates' Welfare: 10; samples in Malaysia.
+  - Written wage demand to the employer: 8; full wording in Maldives and Italy.
+  - Welfare Board application for unpaid wages: 5; templates in Saudi Arabia and UAE.
+  - Needed but with no wording in any guide yet: application to the Welfare Board for legal help (18 guides), police or court case in Bangladesh (16), guardian's no-objection letter for women (13), resignation or notice to the employer (12).
+- **Official forms the bot can only walk people through** (63 kinds): OEP registration, PKB loans, police clearance, visa and student applications, Travel Permits, Welfare Board membership and grants. These are filled on the official site or paper; the bot can give the steps and a checklist of what to bring, not the form.
+
+Suggested start for documents back: the six letters above that already have wording in a guide, since the bot can draft them from guide text. The four without wording need the guides to gain it first.
 
 To decide first:
 
 - Privacy: these documents carry passport numbers, names and photos. Read once and never store? What the person is told before sending, and what `docs/PRIVACY.md` must say.
 - Which documents to support first, and what the guides say about each (the warning signs and how to verify) so the bot answers from the guides, not from the model.
-- Which letters or forms people really struggle with (ask in the agency-manager meeting and returnee interviews) before building any document output.
 - Cost: an image or PDF adds input tokens to every answer that carries it.
 
 ## Repo size
