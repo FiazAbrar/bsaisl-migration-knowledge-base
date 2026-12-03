@@ -76,7 +76,7 @@ const schema = z.object({
   LLM_FALLBACK_MODEL: optionalText,
   LLM_SMALL_MODEL: optionalText,
   LLM_TIMEOUT_MS: int(45_000, 1000),
-  LLM_MAX_OUTPUT_TOKENS: int(900, 64),
+  LLM_MAX_OUTPUT_TOKENS: int(1500, 64),
   CONTEXT_TOKEN_BUDGET: int(3000, 200),
   EVAL_MODELS: optionalText,
 

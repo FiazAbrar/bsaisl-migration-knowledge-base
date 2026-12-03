@@ -1,14 +1,20 @@
 /**
  * Answers with the AI model (through OpenRouter, so models can be compared and swapped by setting
- * LLM_MODEL). The model searches and reads the guides with read-only tools, then answers following
+ * LLM_MODEL). The model picks sections from the guides' contents lists and reads them with read-only tools, then answers following
  * prompts/system.md. Code-side safeguards: a step limit, an output-length cap, a timeout with a fallback
  * model, providers that don't keep data, cost recorded against the daily budget, and the number check.
  */
-import { generateText, type LanguageModel, type ModelMessage, stepCountIs } from "ai";
+import {
+  generateText,
+  type LanguageModel,
+  type ModelMessage,
+  type SystemModelMessage,
+  stepCountIs,
+} from "ai";
 import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts";
 import { logger } from "../ops/logger.ts";
 import { unsupportedNumbers } from "./numbers.ts";
-import { systemPrompt } from "./prompt.ts";
+import { systemPromptParts } from "./prompt.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
 
 export const MAX_STEPS = 8;
@@ -43,11 +49,22 @@ export class AiAnswerer implements Answerer {
 
   async answer(input: AnswerInput): Promise<Answer> {
     const session: ToolSession = { seen: [] };
-    const system = systemPrompt(input.kb, {
+    const parts = systemPromptParts(input.kb, {
       context: input.context,
       country: input.country,
       channel: input.channel,
     });
+    // A cache point at the end of the fixed part, kept 1 hour, so every conversation reuses it (reads cost
+    // a tenth of normal input on Anthropic; a 1-hour write costs 2x, but this part is written rarely). The
+    // automatic 5-minute one set on the model covers this person's part and the tool steps.
+    const system: SystemModelMessage[] = [
+      {
+        role: "system",
+        content: parts.fixed,
+        providerOptions: { openrouter: { cacheControl: { type: "ephemeral", ttl: "1h" } } },
+      },
+      { role: "system", content: parts.conversation },
+    ];
     const messages: ModelMessage[] = [
       ...input.context.turns.map(
         (t): ModelMessage =>
@@ -86,14 +103,14 @@ export class AiAnswerer implements Answerer {
   }
 
   private async generate(
-    system: string,
+    system: SystemModelMessage[],
     messages: ModelMessage[],
     input: AnswerInput,
     session: ToolSession,
   ): Promise<{ text: string; cost: number }> {
     const result = await generateText({
       model: this.opts.model,
-      system,
+      instructions: system,
       messages,
       tools: guideTools(input.kb, session),
       stopWhen: stepCountIs(MAX_STEPS),
@@ -103,6 +120,18 @@ export class AiAnswerer implements Answerer {
       ...(this.opts.providerOptions ? { providerOptions: this.opts.providerOptions as never } : {}),
     });
     const cost = result.steps.reduce((sum, step) => sum + costOf(step.providerMetadata), 0);
+    const u = result.totalUsage;
+    logger.info(
+      {
+        steps: result.steps.length,
+        inputTokens: u.inputTokens,
+        cacheReadTokens: u.inputTokenDetails?.cacheReadTokens,
+        cacheWriteTokens: u.inputTokenDetails?.cacheWriteTokens,
+        outputTokens: u.outputTokens,
+        costUsd: cost,
+      },
+      "AI answer usage",
+    );
     if (!result.text.trim()) throw new Error("The model returned no text");
     return { text: result.text, cost };
   }
