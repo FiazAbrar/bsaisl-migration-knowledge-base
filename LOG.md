@@ -18,6 +18,16 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Employer-check API: replies say they are UTF-8 · agent for Angkon-Dutta-Joy
+
+- **Done:** every JSON reply under `/api/v1/*` now has `Content-Type: ...; charset=utf-8`. Before, Render sent plain `application/json` and Windows PowerShell 5.1 showed the Bangla as garbled Latin-1. The data itself was right.
+- **Where:** `navigator-bot/src/web/verify-api.ts`; a test in `test/web/verify-api.test.ts`.
+- **Checked by:**
+  - all 306 tests pass, and the typecheck passes;
+  - the two changed files lint clean (`biome check .` still fails on Windows line endings in `biome.json`, which this change didn't cause);
+  - the live API was tested on Render on 5 Dec, before this fix: Singapore `found_active` (DBS Bank), Kuwait `needs_your_step`.
+- **Open:** Kuwait's guided check still doesn't name the status words the MOCI page shows. It needs a screenshot of a search done by a person, because the page has a CAPTCHA.
+
 ## 2026-12-05 · Employer-check API (first version) and research for six more countries · agent for Angkon-Dutta-Joy
 
 - **Done:**

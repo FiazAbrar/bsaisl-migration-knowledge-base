@@ -135,6 +135,14 @@ function problem(c: Context, status: 400 | 401 | 404 | 413 | 429 | 500, title: s
 export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
   const quota = new Quota(opts.perMinute, opts.perDay, opts.now ?? Date.now);
 
+  // Say the encoding: without it some clients (Windows PowerShell 5.1) read the Bangla as Latin-1.
+  app.use("/api/v1/*", async (c, next) => {
+    await next();
+    const type = c.res.headers.get("Content-Type");
+    if (type && /json/i.test(type) && !/charset=/i.test(type))
+      c.res.headers.set("Content-Type", `${type}; charset=utf-8`);
+  });
+
   app.use("/api/v1/*", async (c, next) => {
     const given = c.req.header("x-request-id");
     const requestId = given && /^[A-Za-z0-9._-]{1,64}$/.test(given) ? given : randomUUID();

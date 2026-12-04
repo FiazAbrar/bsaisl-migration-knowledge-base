@@ -74,7 +74,14 @@ describe("employer-check API", () => {
   it("refuses a request without a known key, as problem+json", async () => {
     const res = await post(app(), { country: "sg", number: "196800306E" }, "wrong");
     expect(res.status).toBe(401);
-    expect(res.headers.get("content-type")).toContain("application/problem+json");
+    expect(res.headers.get("content-type")).toBe("application/problem+json; charset=utf-8");
+  });
+
+  it("labels every JSON reply as UTF-8, so old clients read the Bangla right", async () => {
+    const res = await post(app(), { country: "kuwait", name: "Some Co", lang: "bn" });
+    expect(res.headers.get("content-type")).toMatch(/^application\/json; ?charset=utf-8$/i);
+    const doc = await app().request("/api/v1/openapi.json");
+    expect(doc.headers.get("content-type")).toMatch(/charset=utf-8/i);
   });
 
   it("checks a Singapore company by number and returns every source searched", async () => {
