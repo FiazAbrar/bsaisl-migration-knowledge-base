@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-04 · Bot AI step: contents-then-read instead of search, prompt caching, Bangla-only answers · agent for FiazAbrar
+
+- **Done:** first runs of the AI step with a real OpenRouter key (Claude Sonnet 5.5 for answers, Haiku 5.5 for memory).
+  - **No keyword search.** The AI tool `search_guides` is gone. The system prompt now carries the contents lists of the shared guides (about 4,300 tokens) and of the chosen country (1k to 3k tokens); the model picks sections by heading and opens up to 6 at once with `read_sections`. `list_guide_sections` remains for switching country.
+  - **Prompt caching** (OpenRouter's documented Anthropic setup): a 1-hour cache point after the fixed part of the prompt, shared by everyone, plus automatic 5-minute caching for each conversation and its tool steps. Measured cost per answer went from about $0.10 to $0.03–0.04 once the fixed part is cached.
+  - **Answers always in Bangla script**, whatever the person writes in (`prompts/system.md`, Language).
+  - **Reply cap** raised from 900 to 1,500 output tokens: Bangla answers were cut off mid-line at 900.
+  - **`docs/AI.md`**: OpenRouter account and spend checks, models and prices, how an answer is found, caching, measured costs, limits, settings.
+- **Where:** `navigator-bot/src/ai/`, `prompts/system.md`, `docs/AI.md`, `README.md`, `.env.example`, `src/config.ts`, `test/ai/ai.test.ts`; branch `bot-ai`.
+- **Checked by:** lint, type check, 186 tests; about 10 real questions through the web chat and a test script, with OpenRouter's reported cost and cache tokens per answer. The 41-question eval has not been run yet.
+- **Tried and dropped:** a 1-hour cache on everything cost more ($0.054 against $0.041 an answer), because every tool step writes new text at 2x; kept 1 hour only for the shared fixed part.
+- **Open:** answer quality needs tuning through dogfooding; the fixed texts (welcome, errors) still follow the message's script, so Banglish users get them in English; `evals/questions.csv` `search_words` is left from the search design; Haiku's memory update failed once with "No output generated" (not yet looked into).
+
 ## 2026-12-02 · Employer check: fixes from two independent code reviews · agent for Angkon-Dutta-Joy
 
 - **Done:** two independent developer-agent reviews of the employer check (first 6.5/10, then 7.5/10 on the fixed code). Every finding is fixed except those under Open.

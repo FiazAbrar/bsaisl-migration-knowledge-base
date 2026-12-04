@@ -46,7 +46,7 @@ Every channel goes through the same steps (`src/conversation/pipeline.ts`):
 7. A new person's first reply ends with the privacy notice (using the bot means agreeing to it).
 
 Fixed texts (welcome, refusals, errors) are in English and Bangla (`src/conversation/i18n.ts`): Bangla script
-gets Bangla, anything else English. AI answers follow the person's language and script.
+gets Bangla, anything else English. AI answers are always in Bangla script (`prompts/system.md`, Language).
 
 **Memory**, the way Claude Code manages its own context (`src/conversation/context.ts`, `src/ai/memory.ts`):
 the AI sees a short profile card about the person, a running summary of older messages, and as many recent
@@ -62,24 +62,16 @@ for 7 days. Messages sent while one is being answered are answered together.
 
 ## The AI step
 
-Set `OPENROUTER_API_KEY` and `LLM_MODEL` (an OpenRouter model id). The model works with read-only tools only
-(`search_guides`, `list_guide_sections`, `read_section`), never the web. Safeguards in code:
+Set `OPENROUTER_API_KEY` and `LLM_MODEL` (an OpenRouter model id). Everything about the AI (the OpenRouter
+account and spend, models and prices, how an answer is found, prompt caching, measured cost per answer,
+limits and settings) is in [docs/AI.md](docs/AI.md). In short: the model gets the guides' contents lists in
+its prompt, opens the sections it needs with read-only tools (`read_sections`, `list_guide_sections`; no
+web, no keyword search), answers in Bangla only from what it opened, and a number check holds it to the
+guide's figures. About $0.03 to $0.04 an answer with Sonnet 5.5 once the prompt is cached.
 
-- **Number check:** every amount, phone number and year in an answer must appear in the guide text the AI
-  read for it; otherwise it is asked once to correct or remove them (`src/ai/numbers.ts`).
-- At most 8 tool steps, `LLM_MAX_OUTPUT_TOKENS`, a timeout (`LLM_TIMEOUT_MS`), and `LLM_FALLBACK_MODEL` if the
-  main model fails.
-- Only OpenRouter providers that don't keep data (`data_collection: deny`).
-- Each reply's cost (reported by OpenRouter) counts against the channel's daily budget. Also set a credit limit
-  on the OpenRouter key itself.
-
-**Comparing models:** set `EVAL_MODELS=model-a,model-b` and run `npm run eval`: each model answers every
-question in `evals/questions.csv` and a judge model grades it against `must_include` and `must_not`. Results go
-to `evals/results/` (not committed). Every run costs money; the summary prints the total.
-
-**Without an AI key** `npm run eval` is free and checks search only, per language: does test mode show an
-expected section (`source_section`, several separated by `;`) among its 3 results, and do the English keywords
-the AI would send (`search_words`, queries separated by `|`) find one in the top 8? When a guide's headings
+**Without an AI key** `npm run eval` is free and checks test mode's search only, per language: does it show an
+expected section (`source_section`, several separated by `;`) among its 3 results? (`search_words` dates from
+when the AI searched by keyword; the AI no longer does.) When a guide's headings
 change, update `source_section` for the questions on that guide.
 
 ## Employer check

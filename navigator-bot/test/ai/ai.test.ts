@@ -112,6 +112,9 @@ describe("helpers", () => {
     expect(prompt).toContain("- stage: abroad");
     expect(prompt).toContain("Asked about wages.");
     expect(prompt).toContain("Guide chosen in this conversation: malaysia.");
+    const malaysia = kb.sections.find((s) => s.slug === "malaysia");
+    expect(prompt).toContain(`[${malaysia?.id}] ${malaysia?.heading}`);
+    expect(prompt).toContain("## Shared guides: contents");
   });
 });
 
@@ -126,11 +129,11 @@ describe("AiAnswerer", () => {
     context: emptyContext,
   });
 
-  it("searches, reads a section, answers from it and adds up the cost", async () => {
+  it("opens sections from the contents, answers from them and adds up the cost", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const { model, prompts } = scripted([
-      toolCall("search_guides", { query: "fees cap", guide: "saudi-arabia" }, "c1"),
-      toolCall("read_section", { section_id: section?.id }, "c2"),
+      toolCall("list_guide_sections", { guide: "saudi-arabia" }, "c1"),
+      toolCall("read_sections", { section_ids: [section?.id] }, "c2"),
       text("Reports say fees are capped at *165,000 taka*."),
     ]);
     const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
