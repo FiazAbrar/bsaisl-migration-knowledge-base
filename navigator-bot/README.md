@@ -70,9 +70,14 @@ web, no keyword search), answers in Bangla only from what it opened, and a numbe
 guide's figures. About $0.03 to $0.04 an answer with Sonnet 5.5 once the prompt is cached.
 
 **Without an AI key** `npm run eval` is free and checks test mode's search only, per language: does it show an
-expected section (`source_section`, several separated by `;`) among its 3 results? (`search_words` dates from
-when the AI searched by keyword; the AI no longer does.) When a guide's headings
+expected section (`source_section`, several separated by `;`) among its 3 results? When a guide's headings
 change, update `source_section` for the questions on that guide.
+
+**With an AI key** each answer is graded by code (numbers not in the guide text the AI opened, over 180
+words, not in Bangla script, mixed digits, "Tk", no source line, citation ids shown; cost, time and tool
+steps) and by a judge model that sees the guide text the AI opened (required points, forbidden points,
+faithful to the text, each fact kept to its group and country). `--prompt <file>` runs another version of
+the prompt, to compare. See `docs/AI.md`, Comparing models and prompts.
 
 ## Employer check
 

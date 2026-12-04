@@ -132,7 +132,7 @@ const T = {
       "এবার কোম্পানির নাম পাঠান, চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে যেভাবে লেখা আছে ঠিক সেভাবে।" +
       (canSkip ? "\n(শুধু নম্বর যাচাই করতে **বাদ** লিখুন।)" : ""),
     latinOnly: "কোম্পানির নামটি ইংরেজি অক্ষরে লিখুন, চিঠিতে যেভাবে লেখা আছে।",
-    badName: "কোম্পানির পুরো নামটি পাঠান (অন্তত ৩টি অক্ষর), চিঠিতে যেভাবে লেখা আছে।",
+    badName: "কোম্পানির পুরো নামটি পাঠান (অন্তত 3টি অক্ষর), চিঠিতে যেভাবে লেখা আছে।",
     needName: "কোম্পানির নামটি পাঠান।",
     checking: "সরকারি নিবন্ধন তালিকায় খোঁজা হচ্ছে… কয়েক সেকেন্ড লাগতে পারে।",
     cancelled: "ঠিক আছে, কোম্পানি যাচাই বন্ধ করলাম। অন্য কিছু জানতে চাইলে লিখুন।",
@@ -189,6 +189,7 @@ export class CheckFlow {
     const state = this.state(input.user);
     const restart = !state || isTrigger(input.text);
     // Bangla script always gets Bangla; Latin letters (often just a company name) keep the check's language.
+    // With AI answers on, input.lang is always "bn" (Conversation.replyLang), so the check runs in Bangla.
     const lang = restart || input.lang === "bn" ? input.lang : (state.lang ?? input.lang);
     const turn: CheckTurn = { ...input, lang };
     const t = T[turn.lang];

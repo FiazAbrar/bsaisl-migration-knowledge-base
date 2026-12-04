@@ -12,6 +12,8 @@ import type { KnowledgeBase } from "../kb/index.ts";
 export interface ToolSession {
   /** Text of everything the tools returned for this question. */
   seen: string[];
+  /** Heading paths of the sections opened, in order (for the evals and logs). */
+  sections: string[];
 }
 
 /** Most sections one read_sections call opens (each is at most 900 words). */
@@ -59,32 +61,25 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession) {
         [...new Set(section_ids)].map((id) => {
           const s = kb.section(id);
           if (!s) return { section_id: id, error: `No section ${id}` };
-          const sources = kb.sourcesFor(s.slug, s.facts).map((f) => ({
-            publisher: f.publisher || undefined,
-            type: f.sourceType,
-            date: f.pageDate || undefined,
-          }));
+          // One short line per source ("Prothom Alo (news, 2026-09-12)") rather than JSON objects: the same
+          // facts in about half the tokens, read on every step of every answer.
+          const sources = kb
+            .sourcesFor(s.slug, s.facts)
+            .map(
+              (f) => `${f.publisher || "unknown"} (${[f.sourceType, f.pageDate].filter(Boolean).join(", ")})`,
+            );
           const opened = {
             section_id: id,
             guide: s.guide,
             section: s.path,
             part: s.part,
             text: s.text,
-            sources: dedupe(sources),
+            sources: [...new Set(sources)].join("; "),
           };
           session.seen.push(JSON.stringify(opened));
+          session.sections.push(`${s.slug} > ${s.path}${s.part > 1 ? ` (part ${s.part})` : ""}`);
           return opened;
         }),
     }),
   };
-}
-
-function dedupe<T>(items: T[]): T[] {
-  const seen = new Set<string>();
-  return items.filter((i) => {
-    const key = JSON.stringify(i);
-    if (seen.has(key)) return false;
-    seen.add(key);
-    return true;
-  });
 }

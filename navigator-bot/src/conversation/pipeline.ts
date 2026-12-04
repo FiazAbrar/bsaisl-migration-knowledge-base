@@ -64,11 +64,20 @@ export class Conversation {
     this.deps = deps;
   }
 
+  /**
+   * The language of the fixed texts. AI answers are always in Bangla (prompts/system.md, Language), so the
+   * texts around them are too: a person who taps "Saudi Arabia" or writes Banglish shouldn't get an English
+   * privacy notice. Test mode follows the message's script, because its replies quote the English guides.
+   */
+  replyLang(text: string): Lang {
+    return this.deps.answerer.mode === "ai" ? "bn" : detectLang(text);
+  }
+
   async handle(msg: IncomingMessage, opts: HandleOptions = {}): Promise<Reply | null> {
     if (msg.kind !== "text") return { text: bilingual((m) => m.sendText), lang: "bn" };
     const text = cleanText(msg.text ?? "");
     if (!text) return { text: bilingual((m) => m.sendText), lang: "bn" };
-    const lang = detectLang(text);
+    const lang = this.replyLang(text);
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
 

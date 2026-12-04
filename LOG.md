@@ -18,6 +18,71 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Bot answers: prompt fixes, Bangla formatting, number check, graded eval · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **Prompt** (`navigator-bot/prompts/system.md`):
+    - name the group each rule is for, never merging two groups' rules (the live Malaysia answer had turned "BOESL zero-cost places are free" into "don't pay anyone");
+    - English digits and টাকা, never "Tk";
+    - "খবর অনুযায়ী" in the same sentence as each news-only claim;
+    - check the open questions before stating a rule for a year, group or country;
+    - add no rule the guide doesn't state;
+    - at most 3 questions when assessing;
+    - examples in Bangla script, source lines naming real headings.
+  - **Code:**
+    - fixed texts (privacy notice, errors) are Bangla whenever AI answers are on;
+    - the reply is tidied: Bangla digits become English, and a copied "(news report)" becomes "(খবর অনুযায়ী)";
+    - one retry when the model returns no text;
+    - each opened section's sources sent as one short line, about half the tokens.
+  - **Number-check bug:** "1,54,000, 15 নভেম্বর" was read as one number 15400015, ranges ("25-45") and numbers on separate lines were joined, so correct answers were sent back for a costly retry.
+  - **Eval** (`evals/run.ts`, `evals/checks.ts`): each answer graded by code (numbers in guide, length, Bangla, digits, "Tk", source line, ids, leaked markers, cost, time) and by a judge model (Opus 5.5) given the guide text the bot opened (required points, forbidden points, faithful, scope); `--prompt` compares prompt versions; waits out OpenRouter's rate limit.
+  - **Eval data:** all 41 questions re-checked against today's guides: 23 corrected, the obsolete `search_words` column dropped. Audit with line numbers in `navigator-bot/evals/questions-audit-2026-12-04.md`.
+- **Result** (41 questions, Sonnet 5.5, same grader, old prompt → new):
+  - pass 7 → 10;
+  - faithful to the guide 40% → 53%;
+  - no scope errors 90% → 98%;
+  - covers required points 43% → 50%;
+  - mixed digits 22 → 0;
+  - "Tk" 16 → 0;
+  - copied "(news report)" 4 → 0;
+  - about $0.036 an answer, 9 s on average.
+- **Where:** `navigator-bot/` (prompts, src/ai, src/conversation, src/channels/handler.ts, evals, tests, README, docs/AI.md).
+- **Checked by:**
+  - an independent review agent (its 14 findings fixed, except the low-severity substring fallback in the number check);
+  - 230 tests, type check and lint;
+  - three full eval runs (about $15 in all).
+- **Tried and dropped:** running 4 questions at once. New OpenRouter accounts get 20 requests a minute per model, so the eval now runs 2 at a time and waits.
+- **Open:**
+  - **Faithfulness** is still the weakest measure: most of the remaining failures are news-only claims stated without "খবর অনুযায়ী".
+  - **Missing points:** many questions expect more points than a 180-word answer holds. Guide authors should review `must_include`.
+  - **Rate limit on the live bot:** the same 20-a-minute limit applies to it. Set `LLM_FALLBACK_MODEL` on Render.
+  - **Saudi guide:** two prices for a bought "fit" result (Tk 20,000-30,000 at l.825, Tk 30,000-80,000 at l.269).
+
+## 2026-12-04 · Employer check: automation routes researched for all 48 countries · agent for Angkon-Dutta-Joy
+
+- **Done:** seven research agents covered the 48 countries in `company-verification.xlsx` (Gulf, Middle East and Africa, Southeast Asia, East and South Asia, Europe, Americas and Oceania) plus the sources that cover many countries (BMET letters, GLEIF, OpenCorporates, paid services, visa checks). Each route was tested live with a real company, the site's terms were quoted, and each country was given a tier, from free official API down to fallback only. `automation-research.md` is the summary and the order of work; it replaces section 2 of `automation-plan.md`.
+  - **Free and working:**
+    - **No key:** Singapore, Ireland, Cyprus, Romania (by tax code), Japan (bulk), Canada, Australia, New York and Texas.
+    - **Key or IP registration first:** the UK (Companies House key, planned), Taiwan (register our server's IP) and Thailand (by number; blocked from Bangladesh).
+  - **Free after approval:** Denmark, Greece, New Zealand, Austria (through a partner).
+  - **Paid only:**
+    - Saudi Arabia: Wathq, from SAR 5,000, and a Saudi ID holder must open the account.
+    - South Africa: CIPC.
+    - Malaysia: SSM, price on enquiry.
+  - **Official search with no CAPTCHA:** Brunei, Cambodia, Maldives, Jordan, Bahrain, Nepal, Kyrgyzstan, Fiji, Germany (60 an hour).
+  - **Guided self-check (CAPTCHA):** Saudi Arabia (free route), Kuwait, Oman, Malaysia, Dubai, Indonesia, Mauritius, China, Italy, Hungary, Portugal, Spain.
+  - **Fallback only:** Qatar, the UAE federal register, Lebanon, Iraq, Iran, Egypt, Algeria, India.
+- **Where:** `company-verification/automation-research.md`, `company-verification/research/` (one notes file per region, plus the brief). Test downloads and sample BMET letters stayed outside the repo (some letters list workers' passport numbers).
+- **Checked by:** live tests by each agent on 4 Dec 2026, from Bangladesh and US servers. Not yet re-tested from the bot's host (Render, Singapore), and not yet checked by an independent agent.
+- **Tried and dropped:**
+  - **Second sources:** GLEIF found 1 of 16 real employers from the letters. OpenCorporates has no data for Saudi Arabia, Qatar, Kuwait, Oman or Jordan. Didit's Gulf data is not from the national registers.
+- **Open:**
+  - **Data:** BMET stopped posting permission letters after 10 Dec 2025; someone must ask BMET or OEP for the data.
+  - **Testing:** re-test every "blocked from here" site from Render.
+  - **Decisions:** Wathq and a Saudi partner; SSM's price; whether to reuse session tokens from public pages (Abu Dhabi TAMM, Sri Lanka).
+  - **Sheet updates:** Nepal and Kyrgyzstan were wrong in the sheet; update it.
+  - **Not checked:** Firecrawl credits ran out midway, so a few pages are unchecked (listed in the file).
+
 ## 2026-12-04 · Bot AI step: contents-then-read instead of search, prompt caching, Bangla-only answers · agent for FiazAbrar
 
 - **Done:** first runs of the AI step with a real OpenRouter key (Claude Sonnet 5.5 for answers, Haiku 5.5 for memory).

@@ -24,6 +24,24 @@ export interface Answer {
   text: string;
   /** What the AI call cost, for the daily budget. */
   costUsd?: number;
+  /** How the AI reached the answer (for the evals and logs; never shown to people). */
+  trace?: AnswerTrace;
+}
+
+export interface AnswerTrace {
+  /** Guide text the AI opened (what its numbers were checked against). */
+  seen: string[];
+  /** Heading paths of the sections it opened, in order. */
+  sections: string[];
+  /** The model's reply before tidying (digits, bold), to measure what the prompt alone achieves. */
+  rawText: string;
+  steps: number;
+  inputTokens: number;
+  outputTokens: number;
+  /** True when the number check sent the answer back once. */
+  retried: boolean;
+  /** Numbers still not found in the guide text after the retry. */
+  unsupported: string[];
 }
 
 export interface Answerer {

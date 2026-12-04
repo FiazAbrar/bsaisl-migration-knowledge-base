@@ -10,7 +10,7 @@
  * (`context.skipped`); they are answered as one question, so nothing is lost.
  */
 import type { Message, MessageContext, Thread } from "chat";
-import { detectLang, MESSAGES } from "../conversation/i18n.ts";
+import { MESSAGES } from "../conversation/i18n.ts";
 import type { Conversation, IncomingMessage } from "../conversation/pipeline.ts";
 import type { Inbox } from "../memory/inbox.ts";
 import { type Channel, userKey } from "../memory/store.ts";
@@ -109,7 +109,7 @@ export class MessageHandler {
       this.deps.onError?.(err, incoming.channel);
       // Tell the person something went wrong, if the channel still works; the inbox keeps the message
       // so it is answered again after a restart.
-      const lang = detectLang(incoming.text ?? "");
+      const lang = this.deps.conversation.replyLang(incoming.text ?? "");
       await thread.post({ markdown: MESSAGES[lang].error }).catch(() => undefined);
     }
   }
