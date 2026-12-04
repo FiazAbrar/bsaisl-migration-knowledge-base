@@ -1,0 +1,14 @@
+{
+  "Data": [
+    {
+      "Id": null,
+      "EntityName": "FIJI AIRWAYS SERVICES",
+      "EntityNumber": "2022RC000786",
+      "Type": "COMPANY",
+      "Status": "ACTIVE",
+      "Url": "BuyInformation/Application?entityNumber=2022RC000786&isAuthChallenged=false",
+      "LegalElement": "PTE LTD"
+    }
+  ],
+  "TotalRecords": 1
+}

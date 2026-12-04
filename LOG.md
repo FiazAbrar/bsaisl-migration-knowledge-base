@@ -18,6 +18,42 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Employer-check API (first version) and research for six more countries · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **The API.** `navigator-bot` serves `POST /api/v1/verify`, `GET /api/v1/countries`, `GET /api/v1/sources` and `GET /api/v1/openapi.json`. It is on only when `VERIFY_API_KEYS` is set.
+    - **Access:** keys are stored as SHA-256 hashes and made with `npm run verify:key`. Each key has its own per-minute and per-day limit. Errors are RFC 9457 problem details.
+    - **Answers:** every country gets an answer. Where a register is switched on, it is searched. Where only a person can search, the reply is `needs_your_step` with the official page, what to type and what a good result looks like. Elsewhere, `cannot_check` says what to do instead.
+  - **Countries.** `src/verify/catalog.ts` covers 30 destinations: the official top 20 for 2026 (OEP country-clearance report, checked 5 Dec 2026), plus Malaysia, France, the UK, Brunei, Japan, South Korea, Romania, Oman, Bahrain and Congo.
+  - **Registers.**
+    - **Switched on:** Singapore (ACRA open data on data.gov.sg; Open Data Licence), alongside France.
+    - **Built but off** until their terms are cleared: Cyprus, Maldives, Cambodia and Fiji. Fiji also needs cookie support.
+  - **Checker changes:** HTML and form requests; a number missing from a lagging or exact-format register is "couldn't confirm", never a red flag; a caveat is added to Singapore's "Registered"; the two ways of writing য় are evened out.
+  - **Research.** Six more countries are in `company-verification/research/serbia-russia-belarus.md` and `laos-mongolia-congo.md`:
+    - Serbia: free open data;
+    - Belarus: free API, by tax number;
+    - Mongolia: free data file, Cyrillic names;
+    - Russia: the tax service's public pages;
+    - Laos: a public search;
+    - Congo (most likely Brazzaville): none.
+    - Qatar's Business Map terms are unclear: ask the ministry.
+- **Where:** `navigator-bot/src/verify/` (catalog, lookup, sources), `navigator-bot/src/web/verify-api.ts` and `verify-key.ts`, `src/server.ts`, `src/app.ts`, `src/config.ts`, `.env.example`, README, tests in `test/web/` and `test/verify/`; `company-verification/research/`.
+- **Checked by:**
+  - **Fact-check of the plan:** an independent agent corrected the top-20 list, the paid-only claim and the hosting limits.
+  - **Code review:** an independent agent found no critical issues. Its 3 high findings were fixed: Singapore's false red flag and false "active", and false red flags from mistyped numbers in the switched-off registers. So were the medium ones (guidance order, the mode differing between endpoints, a bad number reported as "register down").
+  - **Tests:** 305 pass; type check and lint are clean.
+  - **Live run:** the API end to end with live Singapore lookups (DBS by number and Bangla country name, Singtel by name, a deregistered company as a red flag).
+- **Tried and dropped:** calling Qatar's Business Map backend before reading its terms. The safety check stopped it, and it now waits for the ministry's answer.
+- **Open:**
+  - **Registers waiting:**
+    - Cyprus, Maldives, Cambodia, Fiji (terms and emails);
+    - Jordan (needs a test from the Render server);
+    - Serbia and Mongolia (bulk files to load into Postgres; Serbia's server also needs a TLS intermediate certificate);
+    - Belarus (a decision on sanctions);
+    - the UK (Companies House key).
+  - **Saudi Arabia, Kuwait, Oman, the UAE, Italy, Portugal and Mauritius** stay guided.
+  - **API gaps:** quotas reset on restart; no stored audit log of API calls; the OpenAPI has no response schemas.
+
 ## 2026-12-05 · Bot answers: prompt fixes, Bangla formatting, number check, graded eval · agent for Angkon-Dutta-Joy
 
 - **Done:**

@@ -61,6 +61,17 @@ export class VerifyService {
     return sourcesFor(country, this.sources);
   }
 
+  /** Every source this checker knows, switched on or not (for the API's source list). */
+  allSources(): readonly Source[] {
+    return this.sources;
+  }
+
+  /** True while a source is paused after repeated outages (its circuit breaker is open). */
+  isPaused(sourceId: string): boolean {
+    const http = this.opts.http as HttpLike & { isOpen?: (id: string) => boolean };
+    return http.isOpen?.(sourceId) ?? false;
+  }
+
   /** Countries this checker can search. */
   countries(): CountryInfo[] {
     return supportedCountries(this.sources);
@@ -134,7 +145,7 @@ export class VerifyService {
       return {
         sourceId: m.id,
         searchedBy,
-        outcome: hits.length ? "match" : "none_by_number",
+        outcome: hits.length ? "match" : m.weakNumberMiss ? "none_by_number_weak" : "none_by_number",
         candidates: candidates.slice(0, MAX_CANDIDATES),
         ...(nameCheck ? { nameCheck } : {}),
       };
@@ -188,6 +199,8 @@ export class VerifyService {
     // Without a match, any failed source means we can't say more.
     if (results.some((r) => r.outcome === "unavailable")) return out("cannot_check", "source_unavailable");
     if (results.some((r) => r.outcome === "none_by_number")) return out("red_flag", "number_not_found");
+    if (results.some((r) => r.outcome === "none_by_number_weak"))
+      return out("cannot_confirm", "number_not_found_weak");
     const possible = results.find((r) => r.outcome === "possible");
     if (possible) {
       const close = possible.candidates.filter((c) => c.band === "exact" || c.band === "strong");

@@ -80,13 +80,13 @@ export async function buildApp({
   const guard = new Guard(database.db);
   const inbox = new Inbox(database.db);
   const { answerer, afterAnswer } = createAnswerer(config, { store, guard });
-  const checkFlow = config.employerCheck.enabled
-    ? new CheckFlow({
-        verifier: createVerifier({ warn: (details, message) => logger.warn(details, message) }),
-        store,
-        guard,
-      })
-    : undefined;
+  // One checker for the chat's "check company" flow and the employer-check API, so they share limits.
+  const verifier =
+    config.employerCheck.enabled || config.verifyApi.keys
+      ? createVerifier({ warn: (details, message) => logger.warn(details, message) })
+      : undefined;
+  const checkFlow =
+    config.employerCheck.enabled && verifier ? new CheckFlow({ verifier, store, guard }) : undefined;
   const conversation = new Conversation({
     kb: () => kb.current,
     store,
@@ -129,6 +129,7 @@ export async function buildApp({
       aiMode: answerer.mode,
       waitUntil,
       ...(fetchFn ? { fetchFn } : {}),
+      ...(verifier ? { verifier } : {}),
     },
     webIps,
   );

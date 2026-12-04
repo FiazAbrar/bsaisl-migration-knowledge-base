@@ -1,0 +1,50 @@
+{
+  "Data": [
+    {
+      "Id": null,
+      "EntityName": "FIJI AIRWAYS",
+      "EntityNumber": "I2258",
+      "Type": "BUSINESS NAME",
+      "Status": "CEASED",
+      "Url": "BuyInformation/Application?entityNumber=I2258&isAuthChallenged=false",
+      "LegalElement": ""
+    },
+    {
+      "Id": null,
+      "EntityName": "FIJI AIRWAYS AVIATION ACADEMY",
+      "EntityNumber": "2019RB003823",
+      "Type": "BUSINESS NAME",
+      "Status": "ACTIVE",
+      "Url": "BuyInformation/Application?entityNumber=2019RB003823&isAuthChallenged=false",
+      "LegalElement": ""
+    },
+    {
+      "Id": null,
+      "EntityName": "FIJI AIRWAYS CORPORATION",
+      "EntityNumber": "12929",
+      "Type": "COMPANY",
+      "Status": "DE-REGISTERED",
+      "Url": "BuyInformation/Application?entityNumber=12929&isAuthChallenged=false",
+      "LegalElement": "LIMITED"
+    },
+    {
+      "Id": null,
+      "EntityName": "FIJI AIRWAYS HOLIDAYS",
+      "EntityNumber": "RCBS2019F2877",
+      "Type": "BUSINESS NAME",
+      "Status": "ACTIVE",
+      "Url": "BuyInformation/Application?entityNumber=RCBS2019F2877&isAuthChallenged=false",
+      "LegalElement": ""
+    },
+    {
+      "Id": null,
+      "EntityName": "FIJI AIRWAYS SERVICES",
+      "EntityNumber": "2022RC000786",
+      "Type": "COMPANY",
+      "Status": "ACTIVE",
+      "Url": "BuyInformation/Application?entityNumber=2022RC000786&isAuthChallenged=false",
+      "LegalElement": "PTE LTD"
+    }
+  ],
+  "TotalRecords": 12574
+}

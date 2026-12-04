@@ -20,6 +20,7 @@ const T = {
     distressed: "**Warning: the register shows this company in liquidation or being closed.**",
     mismatch: "**Warning: this number belongs to a company with a different name.**",
     numberNotFound: "**Warning: no company with this number is in the official register.**",
+    numberNotFoundWeak: "**Couldn't confirm: this number wasn't found, but here that isn't proof.**",
     nameNotFound: "**Couldn't confirm: no company with this name was found in the register.**",
     several: "**Couldn't confirm: several companies have this or a very similar name.**",
     closeOnly: "**Couldn't confirm: only companies with similar names were found.**",
@@ -54,6 +55,7 @@ const T = {
     distressed: "**সতর্কতা: নিবন্ধন তালিকায় কোম্পানিটি অবসায়ন বা বন্ধের প্রক্রিয়ায় দেখাচ্ছে।**",
     mismatch: "**সতর্কতা: এই নম্বরটি অন্য নামের একটি কোম্পানির।**",
     numberNotFound: "**সতর্কতা: সরকারি নিবন্ধন তালিকায় এই নম্বরের কোনো কোম্পানি নেই।**",
+    numberNotFoundWeak: "**নিশ্চিত করা গেল না: নম্বরটি পাওয়া যায়নি, তবে এখানে তা প্রমাণ নয়।**",
     nameNotFound: "**নিশ্চিত করা গেল না: এই নামের কোনো কোম্পানি নিবন্ধন তালিকায় পাওয়া যায়নি।**",
     several: "**নিশ্চিত করা গেল না: এই নামে বা খুব কাছাকাছি নামে একাধিক কোম্পানি আছে।**",
     closeOnly: "**নিশ্চিত করা গেল না: শুধু কাছাকাছি নামের কোম্পানি পাওয়া গেছে।**",
@@ -131,6 +133,14 @@ export function renderResult(result: CheckResult, manifests: readonly SourceMani
     case "number_not_found":
       parts.push(t.numberNotFound);
       break;
+    case "number_not_found_weak": {
+      parts.push(t.numberNotFoundWeak);
+      const weak = manifests.find((m) =>
+        result.sources.some((s) => s.sourceId === m.id && s.outcome === "none_by_number_weak"),
+      );
+      if (weak?.weakNumberMiss) parts.push(weak.weakNumberMiss[lang]);
+      break;
+    }
     case "name_not_found":
       parts.push(t.nameNotFound);
       if (primary) parts.push(primary.coverage[lang]);
@@ -176,6 +186,12 @@ export function renderResult(result: CheckResult, manifests: readonly SourceMani
   }
 
   if (result.chosen) parts.push(details(result.chosen.record, lang).join("\n"));
+  // A coarse register ("Registered" only): say what "active" there can't show.
+  const chosenSource = manifests.find((m) =>
+    result.sources.some((s) => s.sourceId === m.id && s.candidates[0] === result.chosen),
+  );
+  if (result.verdict === "found_active" && chosenSource?.foundCaveat)
+    parts.push(chosenSource.foundCaveat[lang]);
   // Checked by number with no name: the person must compare the registered name with their letter.
   const byNumberOnly =
     result.sources.some((s) => s.searchedBy === "number") &&

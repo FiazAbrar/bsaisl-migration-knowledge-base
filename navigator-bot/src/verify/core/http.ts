@@ -46,6 +46,17 @@ export interface HttpOptions {
   maxBytes?: number;
 }
 
+export interface RequestOptions {
+  method?: string;
+  /** Sent as JSON. */
+  body?: unknown;
+  /** Sent as an HTML form (application/x-www-form-urlencoded), as a search page's own form does. */
+  form?: Record<string, string>;
+  /** Extra headers, e.g. a register's API key. Never anything about the person. */
+  headers?: Record<string, string>;
+  accept?: string;
+}
+
 interface SourceState {
   nextSlot: number;
   failures: number;
@@ -88,7 +99,17 @@ export class HttpClient implements HttpLike {
     return (this.state.get(sourceId)?.openUntil ?? 0) > this.opts.now();
   }
 
-  async json<T>(sourceId: string, url: string, init: { method?: string; body?: unknown } = {}): Promise<T> {
+  async json<T>(sourceId: string, url: string, init: RequestOptions = {}): Promise<T> {
+    const text = await this.text(sourceId, url, { ...init, accept: "application/json" });
+    try {
+      return JSON.parse(text) as T;
+    } catch {
+      throw new SourceError("bad_response", "Not JSON");
+    }
+  }
+
+  /** The reply as text (HTML search pages), with the same host list, pace, budget, retry and breaker. */
+  async text(sourceId: string, url: string, init: RequestOptions = {}): Promise<string> {
     const manifest = this.manifests.get(sourceId);
     const host = safeHost(url);
     if (!manifest || !host || !manifest.hosts.includes(host)) {
@@ -101,7 +122,7 @@ export class HttpClient implements HttpLike {
       await this.pace(st, manifest.rateLimit.perSecond);
       this.spend(st, manifest.dailyBudget, sourceId);
       try {
-        const result = await this.once<T>(url, init);
+        const result = await this.once(url, init);
         st.failures = 0;
         return result;
       } catch (err) {
@@ -119,15 +140,26 @@ export class HttpClient implements HttpLike {
     }
   }
 
-  private async once<T>(url: string, init: { method?: string; body?: unknown }): Promise<T> {
-    const headers: Record<string, string> = { Accept: "application/json", "User-Agent": this.opts.userAgent };
-    if (init.body !== undefined) headers["Content-Type"] = "application/json";
+  private async once(url: string, init: RequestOptions): Promise<string> {
+    const headers: Record<string, string> = {
+      Accept: init.accept ?? "*/*",
+      "User-Agent": this.opts.userAgent,
+      ...init.headers,
+    };
+    let body: string | undefined;
+    if (init.form !== undefined) {
+      headers["Content-Type"] = "application/x-www-form-urlencoded";
+      body = new URLSearchParams(init.form).toString();
+    } else if (init.body !== undefined) {
+      headers["Content-Type"] = "application/json";
+      body = JSON.stringify(init.body);
+    }
     let res: Response;
     try {
       res = await this.opts.fetchFn(url, {
-        method: init.method ?? "GET",
+        method: init.method ?? (body !== undefined ? "POST" : "GET"),
         headers,
-        ...(init.body !== undefined ? { body: JSON.stringify(init.body) } : {}),
+        ...(body !== undefined ? { body } : {}),
         signal: AbortSignal.timeout(this.opts.timeoutMs),
         redirect: "error",
       });
@@ -141,11 +173,7 @@ export class HttpClient implements HttpLike {
     if (declared > this.opts.maxBytes) throw new SourceError("bad_response", "Reply too large");
     const text = await res.text();
     if (text.length > this.opts.maxBytes) throw new SourceError("bad_response", "Reply too large");
-    try {
-      return JSON.parse(text) as T;
-    } catch {
-      throw new SourceError("bad_response", "Not JSON");
-    }
+    return text;
   }
 
   private stateFor(sourceId: string): SourceState {
