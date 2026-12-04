@@ -5,13 +5,24 @@
  * ("non-diffusibles") and those refused entry in the trade register (RCS).
  * People's names: sole traders' records carry a person's name; nothing of the dirigeants list is read.
  */
+
+import { z } from "zod";
 import { digitsOnly, luhnValid } from "../core/ids.ts";
-import type { RegistryRecord, SearchQuery, Source, SourceContext, SourceManifest } from "../types.ts";
+import type {
+  RegistryRecord,
+  SearchQuery,
+  SearchResult,
+  Source,
+  SourceContext,
+  SourceManifest,
+} from "../types.ts";
 
 const BASE = "https://recherche-entreprises.api.gouv.fr";
+const PER_PAGE = 20;
 
 export const manifest: SourceManifest = {
   id: "fr-rne",
+  version: "2",
   country: "fr",
   kind: "registry",
   name: {
@@ -24,12 +35,15 @@ export const manifest: SourceManifest = {
   searchBy: { number: true, name: true },
   numberFormats: [
     {
-      label: { en: "SIREN (9 digits) or SIRET (14 digits)", bn: "SIREN (৯ সংখ্যা) বা SIRET (১৪ সংখ্যা)" },
-      find: /\b\d(?:[ .]?\d){8}(?:(?:[ .]?\d){5})?\b/,
+      // Ask for the 9-digit SIREN: a 14-digit SIRET is accepted but, being card-length, is still masked in chat.
+      label: { en: "SIREN (9 digits)", bn: "SIREN (৯ সংখ্যা)" },
+      // A number standing on its own: not 9 digits cut out of a longer run (a pasted phone number).
+      find: /(?<![\d+][ .]?)(?<!\d)\b\d(?:[ .]?\d){8}(?:(?:[ .]?\d){5})?\b(?![ .]?\d)/,
       normalise: (raw) => {
         const d = digitsOnly(raw);
         if (d.length === 9 && luhnValid(d)) return d;
-        if (d.length === 14 && luhnValid(d)) return d.slice(0, 9); // SIRET → its company's SIREN
+        // SIRET → its company's SIREN; both check digits must hold.
+        if (d.length === 14 && luhnValid(d) && luhnValid(d.slice(0, 9))) return d.slice(0, 9);
         return undefined;
       },
     },
@@ -41,6 +55,7 @@ export const manifest: SourceManifest = {
   },
   statusMap: { A: "active", C: "closed" },
   rateLimit: { perSecond: 2 },
+  dailyBudget: 20_000,
   hosts: ["recherche-entreprises.api.gouv.fr"],
   terms: {
     url: "https://www.data.gouv.fr/dataservices/api-recherche-dentreprises",
@@ -53,30 +68,45 @@ export const manifest: SourceManifest = {
   enabled: true,
 };
 
-interface ApiResult {
-  siren: string;
-  nom_complet: string | null;
-  nom_raison_sociale: string | null;
-  sigle: string | null;
-  etat_administratif: string | null;
-  date_creation: string | null;
-  nature_juridique: string | null;
-  siege?: { adresse?: string | null; libelle_commune?: string | null } | null;
-}
+const nullableText = z.string().nullable().optional();
+/** The parts of the API's reply we read, checked: anything else in the reply is ignored. */
+const ApiResult = z.object({
+  siren: z.string(),
+  nom_complet: nullableText,
+  nom_raison_sociale: nullableText,
+  sigle: nullableText,
+  etat_administratif: nullableText,
+  date_creation: nullableText,
+  nature_juridique: nullableText,
+  /** "O" = published; anything else ("P", partly hidden) is treated as hidden. */
+  statut_diffusion: nullableText,
+  siege: z.object({ adresse: nullableText, libelle_commune: nullableText }).nullable().optional(),
+});
+const ApiResponse = z.object({ results: z.array(ApiResult), total_results: z.number().optional() });
+type ApiResult = z.infer<typeof ApiResult>;
 
-interface ApiResponse {
-  results: ApiResult[];
-}
+const HIDDEN = "Details not published (non-diffusible)";
 
-function toRecord(r: ApiResult, ctx: SourceContext): RegistryRecord | undefined {
+function toRecord(r: ApiResult, ctx: SourceContext): RegistryRecord {
   const name = r.nom_raison_sociale || r.nom_complet;
-  if (!name || !r.siren) return undefined; // an empty shell record (seen for unknown numbers)
+  const published = r.statut_diffusion == null || r.statut_diffusion === "O";
+  if (!name || !published) {
+    // The register has this number but shows no details: a company that chose not to publish them.
+    // Its status can't be read, so it is "unknown" (couldn't confirm), never "not in the register".
+    return {
+      name: "",
+      id: r.siren,
+      status: "unknown",
+      statusRaw: HIDDEN,
+      sourceUrl: `https://annuaire-entreprises.data.gouv.fr/entreprise/${r.siren}`,
+      fetchedAt: ctx.now().toISOString(),
+    };
+  }
   const raw = r.etat_administratif ?? "";
   const status = manifest.statusMap[raw];
   if (!status) ctx.onUnmappedStatus(manifest.id, raw);
   return {
     name,
-    ...(r.sigle ? { formerNames: [r.sigle] } : {}),
     id: r.siren,
     ...(r.nature_juridique ? { legalForm: r.nature_juridique } : {}),
     status: status ?? "unknown",
@@ -84,19 +114,26 @@ function toRecord(r: ApiResult, ctx: SourceContext): RegistryRecord | undefined 
     ...(r.siege?.adresse ? { address: r.siege.adresse } : {}),
     ...(r.siege?.libelle_commune ? { town: r.siege.libelle_commune } : {}),
     ...(r.date_creation ? { incorporatedOn: r.date_creation } : {}),
+    // An acronym is kept for display only: "SNCF" typed by someone must not count as an exact name match.
+    ...(r.sigle ? { extra: { acronym: r.sigle } } : {}),
     sourceUrl: `https://annuaire-entreprises.data.gouv.fr/entreprise/${r.siren}`,
     fetchedAt: ctx.now().toISOString(),
   };
 }
 
-async function search(query: SearchQuery, ctx: SourceContext): Promise<RegistryRecord[]> {
+async function search(query: SearchQuery, ctx: SourceContext): Promise<SearchResult> {
   const q = query.number ?? query.name;
-  if (!q) return [];
-  const url = `${BASE}/search?${new URLSearchParams({ q, per_page: "10", page: "1" })}`;
-  const data = await ctx.http.json<ApiResponse>(manifest.id, url);
-  if (!data || !Array.isArray(data.results)) throw new Error("Unexpected reply from the French API");
-  const records = data.results.map((r) => toRecord(r, ctx)).filter((r): r is RegistryRecord => !!r);
-  return query.number ? records.filter((r) => r.id === query.number) : records;
+  if (!q) return { records: [] };
+  const url = `${BASE}/search?${new URLSearchParams({ q, per_page: String(PER_PAGE), page: "1" })}`;
+  const parsed = ApiResponse.safeParse(await ctx.http.json<unknown>(manifest.id, url));
+  if (!parsed.success) throw new Error("Unexpected reply from the French API");
+  const records = parsed.data.results.map((r) => toRecord(r, ctx));
+  if (query.number) return { records: records.filter((r) => r.id === query.number) };
+  // A name search: records without a name can't match a name.
+  return {
+    records: records.filter((r) => r.name),
+    ...(parsed.data.total_results !== undefined ? { total: parsed.data.total_results } : {}),
+  };
 }
 
 export const frRne: Source = { manifest, search };

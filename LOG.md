@@ -18,6 +18,52 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-02 · Employer check: fixes from two independent code reviews · agent for Angkon-Dutta-Joy
+
+- **Done:** two independent developer-agent reviews of the employer check (first 6.5/10, then 7.5/10 on the fixed code). Every finding is fixed except those under Open.
+  - **Wrong "found and active" (the worst case):**
+    - A real number with a partly different typed name ("Orange Recruitment" for ORANGE) is now "couldn't confirm: different name".
+    - A completely different name is a red flag.
+    - A number checked with no name, or a name with a one-letter slip, now tells the person to compare the registered name word for word.
+    - A name alone counts as "found" only with one exact match among all the register's results. A one-letter slip, several matches, or results cut off after the first page give "couldn't confirm".
+    - The match score now reflects how close the spelling is.
+    - One-letter words and digits now count ("Groupe A" ≠ "Groupe B", "Trading 2" ≠ "Trading 3"). A lone bracketed letter such as Brunei's "(B)" is still dropped.
+    - Dotted abbreviations are joined into one word, and Gulf legal forms were added (KSC, QSC, SAOG, SPC, WLL, PJSC…).
+    - Acronyms are shown but never matched as names.
+  - **Wrong red flag:** a company that hid its details (no name, or a register publication status other than published) is now "couldn't confirm", by number alone and with a typed name.
+  - **One person switching the check off for everyone:**
+    - A refused query (HTTP 4xx) no longer pauses the register.
+    - Names under 3 letters, or that read like sentences, are asked again and never sent.
+    - A check the register couldn't answer doesn't use up the person's daily limit.
+    - Each register has a daily budget, and a call that would wait over 3 s is refused at once.
+    - Replies over 2 MB are refused.
+  - **The flow:**
+    - A question mid-check (or a second answer that doesn't fit) ends the check, and the message is answered as usual.
+    - "cancel" works inside a short phrase, but "stop" only as the whole message ("One Stop Trading" is a name).
+    - When several messages arrive together, the last line is taken as the name.
+    - The saved step, country and language are validated.
+    - The check state is cleared only after the result, so a restart repeats the check rather than losing it.
+  - **Masking:**
+    - Card-length numbers (13+ digits) are never kept, even when their check digit is valid.
+    - A number cut out of a longer run (a pasted phone number) is not read as a company number.
+    - The bot asks for the 9-digit SIREN.
+  - **Other:**
+    - The French register's reply is validated with zod.
+    - The register's terms are enforced at runtime.
+    - The cache key uses the number in its standard form.
+    - Invisible and direction-changing characters are removed from registry text.
+    - `verify_log` records each source's version.
+  - **New `.github/workflows/verify-health.yml`:** a daily live check (07:30 Bangladesh time). The known company must come back active with every status value understood; a failure opens or updates a GitHub issue.
+- **Where:** `navigator-bot/src/verify/`, `src/conversation/check-flow.ts`, `pipeline.ts`, `guard/guard.ts`, `.github/workflows/verify-health.yml`, README. Tests: `test/verify/review-fixes.test.ts` (one test per finding), plus additions to the other test files and to `match-eval.csv`.
+- **Checked by:** 221 tests pass (35 new); type-check and lint are clean on `src/` and `test/`. Live runs: `verify:health` passes, "Orange Recruitment" with Orange's number gives "couldn't confirm", and "Oranges" gives found plus the spelling reminder.
+- **Tried and dropped:** keeping SIRET (14 digits) out of masking. It is the same length as a payment card, so the bot asks for the SIREN instead.
+- **Open:**
+  - **Trade names:** sign names and the bracketed trade name of sole traders are not yet matched (review N5). Today such a name gives "couldn't confirm" or a mismatch warning, never "found".
+  - **Hidden-company fixture:** it is modelled on the register's empty record. A real non-published company's reply is still to capture.
+  - **Daily budget:** it lives in memory and resets when the server restarts.
+  - **Health check:** it tests the number path only.
+  - **Number masking exception:** it changes nothing for France (a SIREN never looked like a personal number). It is kept for Brunei, Japanese and Korean numbers.
+
 ## 2026-12-02 · Employer check in the bot, first slice (France) · agent for Angkon-Dutta-Joy
 
 - **Done:** `navigator-bot` can now check an employer in an official business register. It is off unless `EMPLOYER_CHECK=on`. The work follows `company-verification/build-plan.md` (version 2, written after an independent review).

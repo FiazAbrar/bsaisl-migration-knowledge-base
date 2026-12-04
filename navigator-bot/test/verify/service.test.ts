@@ -35,6 +35,12 @@ describe("VerifyService verdicts (France fixtures)", () => {
     expect(r.chosen?.record.status).toBe("closed");
   });
 
+  it("a common name with results cut off after the first page is never 'found' by name", async () => {
+    const r = await verifier().check({ country: "fr", nameLatin: "Thomas Cook" });
+    expect(r.verdict).toBe("cannot_confirm");
+    expect(r.sources[0]?.truncated).toBe(true);
+  });
+
   it("several companies with the same name: the person must choose (never picks one silently)", async () => {
     const r = await verifier().check({ country: "fr", nameLatin: "Orange" });
     expect(r).toMatchObject({ verdict: "cannot_confirm", reason: "several_candidates" });

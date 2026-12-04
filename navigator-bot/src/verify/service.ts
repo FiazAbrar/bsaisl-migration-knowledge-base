@@ -1,11 +1,16 @@
 /**
  * Runs a check: every enabled source for the country, then one verdict by fixed rules
- * (company-verification/build-plan.md, sections 1 and 6).
+ * (company-verification/build-plan.md, sections 1 and 6). The worst failure is a false "found and active",
+ * so the rules are strict about what can produce it:
  *
- * - A number is searched before a name. A number that is valid but not in the register is a red flag;
- *   a name that isn't found is only "couldn't confirm" (trading names, sole traders, spelling).
- * - A closed or distressed company, or a number whose company has a different name, is a red flag.
- * - Several close names (including the same name both active and closed) → the person must choose.
+ * - By number: the number must be in the register. If the person also typed a name, it must match the
+ *   registered name closely (exact or a small spelling slip); a different name is a red flag, a partly
+ *   different one ("Orange Recruitment" for "ORANGE") is "couldn't confirm". Borrowing a real company's
+ *   number is the classic fake-letter trick.
+ * - By name only: "found" needs exactly one exact match among all the register's results. A near spelling,
+ *   several matches, or results cut off after the first page → "couldn't confirm", asking for the number.
+ * - Closed or distressed → red flag. A valid number not in the register → red flag. A name not found →
+ *   only "couldn't confirm" (trading names, sole traders, spelling).
  * - A source that fails makes the answer "couldn't check", never "not found". Failures aren't cached.
  */
 import { TtlCache } from "./core/cache.ts";
@@ -18,6 +23,7 @@ import type {
   CheckResult,
   HttpLike,
   RegistryRecord,
+  SearchResult,
   Source,
   SourceContext,
   SourceResult,
@@ -66,16 +72,14 @@ export class VerifyService {
   }
 
   async check(request: CheckRequest): Promise<CheckResult> {
-    const key = JSON.stringify([
-      request.country,
-      request.number ?? "",
-      norm(request.nameLatin),
-      norm(request.nameLocal),
-    ]);
+    const sources = this.sourcesFor(request.country);
+    // The cache key uses the number in its canonical form ("380 129 866" = "380129866").
+    const formats = sources.flatMap((s) => s.manifest.numberFormats);
+    const number = request.number ? (findNumber(request.number, formats) ?? request.number) : "";
+    const key = JSON.stringify([request.country, number, norm(request.nameLatin), norm(request.nameLocal)]);
     const cached = this.cache.get(key);
     if (cached) return cached;
 
-    const sources = this.sourcesFor(request.country);
     const results = await Promise.all(sources.map((s) => this.runSource(s, request)));
     const result = this.verdict(request, results);
 
@@ -107,13 +111,14 @@ export class VerifyService {
       now: this.now,
       onUnmappedStatus: (id, raw) => this.opts.onUnmappedStatus?.(id, raw),
     };
-    let records: RegistryRecord[];
+    let found: SearchResult;
     try {
-      records = await source.search(number ? { number } : { name: name as string }, ctx);
+      found = await source.search(number ? { number } : { name: name as string }, ctx);
     } catch (err) {
       this.opts.onSourceError?.(m.id, err);
       return { sourceId: m.id, searchedBy, outcome: "unavailable", candidates: [], error: errorText(err) };
     }
+    const records = found.records;
 
     if (number) {
       const hits = records.filter((r) => r.id === number);
@@ -124,7 +129,8 @@ export class VerifyService {
         reasons: ["number_matches"],
       }));
       const top = hits[0];
-      const nameCheck = top && name ? bestNameMatch(name, top).band : undefined;
+      // A company that hid its details has no name to compare: its status decides (unknown).
+      const nameCheck = top?.name && name ? bestNameMatch(name, top).band : undefined;
       return {
         sourceId: m.id,
         searchedBy,
@@ -135,16 +141,16 @@ export class VerifyService {
     }
 
     const candidates = records
-      .map((record) => {
-        const match = bestNameMatch(name as string, record);
-        return { record, ...match } satisfies Candidate;
-      })
+      .map((record) => ({ record, ...bestNameMatch(name as string, record) }) satisfies Candidate)
       .filter((c) => c.band !== "none")
       .sort((a, b) => bandRank(b.band) - bandRank(a.band) || b.score - a.score)
       .slice(0, MAX_CANDIDATES);
-    const close = candidates.filter((c) => c.band === "exact" || c.band === "strong");
-    const outcome = close.length === 1 ? "match" : candidates.length ? "possible" : "none_by_name";
-    return { sourceId: m.id, searchedBy, outcome, candidates };
+    const truncated = found.total !== undefined && found.total > records.length;
+    const exact = candidates.filter((c) => c.band === "exact");
+    // Found by name only with one exact match among everything the register has for that name.
+    const outcome =
+      exact.length === 1 && !truncated ? "match" : candidates.length ? "possible" : "none_by_name";
+    return { sourceId: m.id, searchedBy, outcome, candidates, ...(truncated ? { truncated } : {}) };
   }
 
   private verdict(request: CheckRequest, results: SourceResult[]): CheckResult {
@@ -164,8 +170,9 @@ export class VerifyService {
     const match = results.find((r) => r.outcome === "match");
     if (match) {
       const chosen = match.candidates[0] as Candidate;
-      if (match.searchedBy === "number" && match.nameCheck === "none") {
-        return out("red_flag", "number_name_mismatch", chosen);
+      if (match.searchedBy === "number" && match.nameCheck) {
+        if (match.nameCheck === "none") return out("red_flag", "number_name_mismatch", chosen);
+        if (match.nameCheck === "possible") return out("cannot_confirm", "name_differs", chosen);
       }
       switch (chosen.record.status) {
         case "closed":
@@ -183,15 +190,17 @@ export class VerifyService {
     if (results.some((r) => r.outcome === "none_by_number")) return out("red_flag", "number_not_found");
     const possible = results.find((r) => r.outcome === "possible");
     if (possible) {
-      const top = possible.candidates[0];
-      const several = top && (top.band === "exact" || top.band === "strong");
-      return out("cannot_confirm", several ? "several_candidates" : "close_name_only");
+      const close = possible.candidates.filter((c) => c.band === "exact" || c.band === "strong");
+      if (close.length > 1 || possible.candidates[0]?.band === "exact")
+        return out("cannot_confirm", "several_candidates");
+      if (close.length === 1) return out("cannot_confirm", "similar_name");
+      return out("cannot_confirm", "close_name_only");
     }
     return out("cannot_confirm", "name_not_found");
   }
 }
 
-/** The record's best name match, trying its former names too. */
+/** The record's best name match, trying its former names too (not acronyms: see the sources). */
 function bestNameMatch(query: string, record: RegistryRecord) {
   let best = matchName(query, record.name);
   for (const former of record.formerNames ?? []) {

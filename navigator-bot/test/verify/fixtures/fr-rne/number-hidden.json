@@ -1,0 +1,28 @@
+{
+  "total_results": 1,
+  "page": 1,
+  "per_page": 5,
+  "results": [
+    {
+      "siren": "100000009",
+      "nom_complet": null,
+      "nom_raison_sociale": null,
+      "sigle": null,
+      "etat_administratif": null,
+      "date_creation": "1977-07-25",
+      "date_fermeture": null,
+      "nature_juridique": null,
+      "statut_diffusion": null,
+      "siege": {
+        "adresse": null,
+        "libelle_commune": null,
+        "code_postal": null,
+        "etat_administratif": null
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    }
+  ],
+  "_note": "Shape of the API's reply when it has a number but shows no details (seen live for 999999999); siren set to a valid test number. Treated as a company that hid its details."
+}

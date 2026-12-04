@@ -48,7 +48,7 @@ describe.each(SOURCES.map((s) => [s.manifest.id, s] as const))("source %s", (id,
       now: () => new Date("2026-12-02T00:00:00Z"),
       onUnmappedStatus: (_id, raw) => unmapped.push(raw),
     };
-    const records = await source.search({ name: "x" }, ctx);
+    const { records } = await source.search({ name: "x" }, ctx);
     expect(unmapped).toEqual([]);
     for (const r of records) {
       expect(r.name).toBeTruthy();

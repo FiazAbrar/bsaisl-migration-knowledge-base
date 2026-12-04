@@ -181,9 +181,123 @@ describe("employer check flow", () => {
     expect(JSON.stringify(row)).not.toContain(user);
   });
 
+  it("H3: a name under 3 letters is asked again, never sent to the register", async () => {
+    const calls: string[] = [];
+    const c = new Conversation({
+      kb: () => kb,
+      store,
+      guard: new Guard(database.db),
+      answerer: new TestModeAnswerer(),
+      contextTokenBudget: 3000,
+      checkFlow: new CheckFlow({
+        verifier: createVerifier({ fetchFn: frenchFetch({ calls }) }),
+        store,
+        guard: new Guard(database.db),
+      }),
+    });
+    await c.handle(msg("check company france"));
+    await c.handle(msg("no"));
+    const r = await c.handle(msg("AB"));
+    expect(r?.text).toContain("at least 3 letters");
+    expect(calls).toHaveLength(0);
+  });
+
+  it("M1: a question in the middle of a check leaves the check and is answered as usual", async () => {
+    const c = conversation();
+    await c.handle(msg("check company france"));
+    await c.handle(msg("no"));
+    const r = await c.handle(msg("what is the salary in France?"));
+    expect(r?.text).not.toContain("Couldn't confirm");
+    expect(r?.text).not.toContain("company's name");
+    expect((await store.get(user))?.checkFlow).toBeNull();
+  });
+
+  it("M1: two answers that don't fit end the check", async () => {
+    const c = conversation();
+    await c.handle(msg("check company france"));
+    expect((await c.handle(msg("hello there")))?.text).toContain("doesn't look like a valid");
+    const r = await c.handle(msg("hello again"));
+    expect(r?.text).not.toContain("doesn't look like a valid");
+    expect((await store.get(user))?.checkFlow).toBeNull();
+  });
+
+  it("a company name containing 'stop' is not taken as 'cancel'", async () => {
+    const c = conversation();
+    for (const text of ["check company france", "no"]) await c.handle(msg(text));
+    const r = await c.handle(msg("One Stop Trading"));
+    expect(r?.text).not.toContain("stopped the company check");
+  });
+
+  it("several messages sent together at the name step: the last one is the name", async () => {
+    const calls: string[] = [];
+    const c = new Conversation({
+      kb: () => kb,
+      store,
+      guard: new Guard(database.db),
+      answerer: new TestModeAnswerer(),
+      contextTokenBudget: 3000,
+      checkFlow: new CheckFlow({
+        verifier: createVerifier({ fetchFn: frenchFetch({ calls }) }),
+        store,
+        guard: new Guard(database.db),
+      }),
+    });
+    for (const text of ["check company france", "no"]) await c.handle(msg(text));
+    await c.handle(msg("ok wait\nThomas Cook Voyages"));
+    expect(new URL(calls[0] as string).searchParams.get("q")).toBe("Thomas Cook Voyages");
+  });
+
+  it("H3: a check the register couldn't answer doesn't use up the daily limit", async () => {
+    vi.stubEnv("GUARD_CHECKS_PER_DAY", "1");
+    const c = conversation({ fail: true });
+    for (const text of ["check company france", "no", "Orange"]) await c.handle(msg(text));
+    for (const text of ["check company france", "no"]) await c.handle(msg(text));
+    const r = await c.handle(msg("Orange"));
+    expect(r?.text).toContain("Couldn't check right now");
+    expect(r?.text).not.toContain("today's limit");
+  });
+
+  it("L1: a card-length number at the number step is still removed", async () => {
+    const c = conversation();
+    await c.handle(msg("check company france"));
+    const r = await c.handle(msg("30569309025904"));
+    expect(r?.text).toContain(MESSAGES.en.personalRemoved);
+    const said = (await store.recentTurns(user, 10)).filter((t) => t.role === "user").map((t) => t.text);
+    expect(said.join(" ")).not.toContain("30569309025904");
+  });
+
+  it("L3: a saved check for a country that can no longer be checked is ignored", async () => {
+    const c = conversation();
+    await store.touch(user);
+    await store.setCheckFlow(user, { step: "number", country: "xx", at: Date.now() });
+    const r = await c.handle(msg("380129866"));
+    expect(r?.text).not.toContain("company's name");
+  });
+
   it("is off when no check flow is configured: 'check company' is an ordinary question", async () => {
     const c = conversation({ withCheck: false });
     const r = await c.handle(msg("check company"));
     expect(r?.text).not.toContain("Which country is the employer in");
+  });
+});
+
+describe("employer check flow, second review", () => {
+  it("N6: a company called 'KI Group' is not taken as a question", async () => {
+    const calls: string[] = [];
+    const c = new Conversation({
+      kb: () => kb,
+      store,
+      guard: new Guard(database.db),
+      answerer: new TestModeAnswerer(),
+      contextTokenBudget: 3000,
+      checkFlow: new CheckFlow({
+        verifier: createVerifier({ fetchFn: frenchFetch({ calls }) }),
+        store,
+        guard: new Guard(database.db),
+      }),
+    });
+    for (const text of ["check company france", "no"]) await c.handle(msg(text));
+    await c.handle(msg("KI Group"));
+    expect(calls).toHaveLength(1);
   });
 });

@@ -154,6 +154,15 @@ export class Guard {
     ]);
   }
 
+  /** Give back an employer check that couldn't be done (the register was down), so it doesn't count. */
+  async refundEmployerCheck(channel: Channel, user: string): Promise<void> {
+    const key = `${channel}:chk:${user}:${DAY}:${bucket(DAY, this.now())}`;
+    await this.db
+      .update(guardCounts)
+      .set({ n: sql`greatest(${guardCounts.n} - 1, 0)` })
+      .where(eq(guardCounts.key, key));
+  }
+
   /** Before giving a web visitor a new chat session. `ip` is a hash. */
   async newSession(ip: string): Promise<Decision> {
     return this.apply([

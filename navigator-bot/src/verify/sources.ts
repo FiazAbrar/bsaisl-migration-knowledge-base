@@ -22,10 +22,17 @@ export const COUNTRIES: readonly CountryInfo[] = [
   { id: "fr", name: { en: "France", bn: "ফ্রান্স" }, aliases: ["france", "french", "paris", "ফ্রান্স", "ফ্রান্সে"] },
 ];
 
-/** Enabled sources for one country (a country can have several: registers and labour lists). */
+/**
+ * Sources in use for one country (a country can have several: registers and labour lists): switched on,
+ * terms reviewed, and automated access allowed by those terms.
+ */
 export function sourcesFor(country: string, sources: readonly Source[] = SOURCES): Source[] {
   return sources.filter(
-    (s) => s.manifest.country === country && s.manifest.enabled && s.manifest.terms.reviewedOn,
+    (s) =>
+      s.manifest.country === country &&
+      s.manifest.enabled &&
+      Boolean(s.manifest.terms.reviewedOn) &&
+      s.manifest.terms.automationAllowed,
   );
 }
 

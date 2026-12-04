@@ -99,6 +99,8 @@ number that belongs to another name), couldn't confirm (name not found, several 
 - Limits: `GUARD_CHECKS_PER_DAY` per person (default 10); each register has its own pace and pauses itself
   after repeated failures. Results are cached (24 h found, 1 h not found; failures never).
 - Each check is logged in `verify_log` without the person (12 months), to review quality and spot scam names.
+- Health: `.github/workflows/verify-health.yml` searches each register's known company every day
+  (07:30 Bangladesh time); a failed run means a register changed or is down.
 - Tests: `test/verify/` (the contract every register must pass, the labelled name-matching set
   `match-eval.csv`, verdicts on saved replies) and `test/conversation/check-flow.test.ts`.
 

@@ -10,6 +10,7 @@ import type { Source } from "./types.ts";
 
 export { renderResult } from "./answer.ts";
 export { findNumber, numberSpans } from "./core/ids.ts";
+export { isSearchableName } from "./core/match.ts";
 export type { VerifyService } from "./service.ts";
 export type { CountryInfo } from "./sources.ts";
 export { detectCountry, SOURCES, supportedCountries } from "./sources.ts";

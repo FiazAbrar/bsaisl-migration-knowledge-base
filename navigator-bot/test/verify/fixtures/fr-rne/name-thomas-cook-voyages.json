@@ -1,0 +1,28 @@
+{
+  "_note": "Trimmed from the real reply for q=thomas cook (closed companies) to the one record whose name is exactly THOMAS COOK VOYAGES: the case of a single, unambiguous name.",
+  "total_results": 1,
+  "page": 1,
+  "per_page": 20,
+  "results": [
+    {
+      "siren": "562002618",
+      "nom_complet": "THOMAS COOK VOYAGES",
+      "nom_raison_sociale": "THOMAS COOK VOYAGES",
+      "sigle": null,
+      "etat_administratif": "C",
+      "date_creation": "1982-10-01",
+      "date_fermeture": "2009-01-30",
+      "nature_juridique": "5710",
+      "statut_diffusion": "O",
+      "siege": {
+        "adresse": "92 A 98 92 BD VICTOR HUGO 92110 CLICHY",
+        "libelle_commune": "CLICHY",
+        "code_postal": "92110",
+        "etat_administratif": "F"
+      },
+      "complements": {
+        "est_entrepreneur_individuel": false
+      }
+    }
+  ]
+}

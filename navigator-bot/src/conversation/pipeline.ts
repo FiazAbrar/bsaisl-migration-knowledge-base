@@ -97,11 +97,10 @@ export class Conversation {
     const { user, isNew } = await store.touch(msg.userKey);
     const flow = this.deps.checkFlow;
     const inCheck = flow?.wants(text, user) ?? false;
-    const { text: safeText, masked } = maskPersonal(text, inCheck && flow ? flow.keepSpans(text, user) : []);
+    let { text: safeText, masked } = maskPersonal(text, inCheck && flow ? flow.keepSpans(text, user) : []);
     const kb = this.deps.kb();
 
     if (inCheck && flow) {
-      await store.addTurn(msg.userKey, "user", safeText);
       const answer = await flow.handle({
         channel: msg.channel,
         userKey: msg.userKey,
@@ -110,9 +109,19 @@ export class Conversation {
         user,
         ...(opts.progress ? { progress: opts.progress } : {}),
       });
-      await store.addTurn(msg.userKey, "bot", answer);
-      const parts = [masked ? m.personalRemoved : "", answer, isNew ? m.privacy(this.deps.privacyLink) : ""];
-      return { text: parts.filter(Boolean).join("\n\n"), lang };
+      if (answer !== null) {
+        await store.addTurn(msg.userKey, "user", safeText);
+        await store.addTurn(msg.userKey, "bot", answer);
+        const parts = [
+          masked ? m.personalRemoved : "",
+          answer,
+          isNew ? m.privacy(this.deps.privacyLink) : "",
+        ];
+        return { text: parts.filter(Boolean).join("\n\n"), lang };
+      }
+      // Not an answer to the check's question: the check has ended. Answer the message as usual below,
+      // masked without the check's exception for company numbers.
+      ({ text: safeText, masked } = maskPersonal(text));
     }
 
     if (isGreeting(safeText)) {

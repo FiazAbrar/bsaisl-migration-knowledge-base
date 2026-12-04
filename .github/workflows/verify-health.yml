@@ -1,0 +1,46 @@
+name: Employer check health
+# Every day, search each official register the employer check uses (navigator-bot/src/verify/sources/)
+# for its known company, which must come back active with every status value understood. On failure this
+# opens (or comments on) a GitHub issue titled "Employer check health failed": a register changed or is
+# down. Fix the source file, or switch it off (enabled: false) until it is fixed.
+# Runs from GitHub's servers (USA); a register that blocks foreign traffic may need a different check.
+on:
+  schedule:
+    - cron: "30 1 * * *" # 07:30 in Bangladesh
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: navigator-bot
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: navigator-bot
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: navigator-bot/.nvmrc
+          cache: npm
+          cache-dependency-path: navigator-bot/package-lock.json
+      - run: npm ci --ignore-scripts
+      - name: Search each register for its known company
+        run: npm run verify:health
+      - name: Open or update an issue on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Employer check health failed"
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title $title" --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --repo "$GITHUB_REPOSITORY" --body "Failed again: $RUN_URL"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" \
+              --body "The daily employer-check health run failed: $RUN_URL. A register changed or is down; see navigator-bot/src/verify/sources/."
+          fi

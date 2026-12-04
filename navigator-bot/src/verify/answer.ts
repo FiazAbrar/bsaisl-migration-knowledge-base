@@ -24,6 +24,13 @@ const T = {
     several: "**Couldn't confirm: several companies have this or a very similar name.**",
     closeOnly: "**Couldn't confirm: only companies with similar names were found.**",
     statusUnknown: "**Couldn't confirm: the register doesn't show this company's status.**",
+    nameDiffers:
+      "**Couldn't confirm: this number is in the register, but under a different name from the one you sent.** " +
+      "A real company's number on a letter with another name is a common trick. Compare the name below with your letter, word for word.",
+    similar:
+      "**Couldn't confirm: a company with a very similar name is in the register**, but not exactly the name you sent.",
+    numberOnly: (name: string) =>
+      `Check that the name on your job offer and BMET letter is exactly “${name}”. If it is different, this number may have been borrowed from a real company.`,
     unavailable:
       "**Couldn't check right now: the register didn't answer.** Please try again later, or check yourself:",
     noSource: "**I can't check companies in this country automatically yet.**",
@@ -51,6 +58,12 @@ const T = {
     several: "**নিশ্চিত করা গেল না: এই নামে বা খুব কাছাকাছি নামে একাধিক কোম্পানি আছে।**",
     closeOnly: "**নিশ্চিত করা গেল না: শুধু কাছাকাছি নামের কোম্পানি পাওয়া গেছে।**",
     statusUnknown: "**নিশ্চিত করা গেল না: নিবন্ধন তালিকায় কোম্পানিটির অবস্থা দেখানো নেই।**",
+    nameDiffers:
+      "**নিশ্চিত করা গেল না: এই নম্বরটি নিবন্ধন তালিকায় আছে, কিন্তু আপনার পাঠানো নামের চেয়ে ভিন্ন নামে।** " +
+      "আসল কোম্পানির নম্বর অন্য নামের চিঠিতে বসানো একটি পরিচিত প্রতারণা। নিচের নামটি আপনার চিঠির সঙ্গে প্রতিটি শব্দ মিলিয়ে দেখুন।",
+    similar: "**নিশ্চিত করা গেল না: খুব কাছাকাছি নামের একটি কোম্পানি নিবন্ধন তালিকায় আছে**, কিন্তু হুবহু আপনার পাঠানো নামে নয়।",
+    numberOnly: (name: string) =>
+      `আপনার চাকরির প্রস্তাব ও বিএমইটি চিঠিতে নামটি হুবহু “${name}” কি না মিলিয়ে দেখুন। নাম ভিন্ন হলে নম্বরটি কোনো আসল কোম্পানির কাছ থেকে ধার করা হতে পারে।`,
     unavailable: "**এখন যাচাই করা গেল না: নিবন্ধন তালিকার সাইট সাড়া দেয়নি।** পরে আবার চেষ্টা করুন, অথবা নিজে দেখুন:",
     noSource: "**এই দেশের কোম্পানি এখনো স্বয়ংক্রিয়ভাবে যাচাই করতে পারি না।**",
     name: "নাম",
@@ -69,9 +82,13 @@ const T = {
   },
 };
 
-/** Registry text made safe to put in a message: no Markdown, no line breaks, not too long. */
+/**
+ * Registry text made safe to put in a message: no Markdown, no line breaks, no invisible or
+ * direction-changing characters (which can make text display differently from what it is), not too long.
+ */
 export function safeText(s: string, max = 120): string {
   const flat = s
+    .replace(/[​-‏‪-‮⁠-⁩﻿]/g, "")
     .replace(/[*_`[\]<>|#~\\]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -81,7 +98,7 @@ export function safeText(s: string, max = 120): string {
 function details(r: RegistryRecord, lang: Lang): string[] {
   const t = T[lang];
   const lines = [
-    `${t.name}: ${safeText(r.name)}`,
+    ...(r.name ? [`${t.name}: ${safeText(r.name)}`] : []),
     `${t.number}: ${safeText(r.id, 40)}`,
     `${t.status}: ${safeText(r.statusRaw, 60)}`,
   ];
@@ -119,9 +136,19 @@ export function renderResult(result: CheckResult, manifests: readonly SourceMani
       if (primary) parts.push(primary.coverage[lang]);
       parts.push(t.sendNumber);
       break;
+    case "name_differs":
+      parts.push(t.nameDiffers);
+      break;
     case "several_candidates":
+    case "similar_name":
     case "close_name_only": {
-      parts.push(result.reason === "several_candidates" ? t.several : t.closeOnly);
+      parts.push(
+        result.reason === "several_candidates"
+          ? t.several
+          : result.reason === "similar_name"
+            ? t.similar
+            : t.closeOnly,
+      );
       const shown = result.sources.flatMap((s) => s.candidates).slice(0, 3);
       if (shown.length) {
         parts.push(
@@ -149,6 +176,17 @@ export function renderResult(result: CheckResult, manifests: readonly SourceMani
   }
 
   if (result.chosen) parts.push(details(result.chosen.record, lang).join("\n"));
+  // Checked by number with no name: the person must compare the registered name with their letter.
+  const byNumberOnly =
+    result.sources.some((s) => s.searchedBy === "number") &&
+    !result.request.nameLatin &&
+    !result.request.nameLocal;
+  const spellingDiffers =
+    result.sources.some((s) => s.searchedBy === "number" && s.nameCheck === "strong") &&
+    result.verdict === "found_active";
+  if ((byNumberOnly || spellingDiffers) && result.chosen?.record.name && result.verdict !== "red_flag") {
+    parts.push(t.numberOnly(safeText(result.chosen.record.name)));
+  }
   if (result.verdict === "red_flag") parts.push(t.redFlagSteps(HELP[lang]));
   if (primary && result.reason !== "source_unavailable" && result.reason !== "no_source") {
     parts.push(t.register(primary.name[lang], result.chosen?.record.sourceUrl ?? primary.publicUrl, date));

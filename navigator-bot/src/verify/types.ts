@@ -45,6 +45,8 @@ export interface Terms {
 
 export interface SourceManifest {
   id: string;
+  /** Bumped when the source's code or mapping changes; logged with each check. */
+  version: string;
   /** Country id (ISO 3166-1 alpha-2, lower case; a subdivision as "us_de"). */
   country: string;
   kind: "registry" | "labour-list";
@@ -61,6 +63,8 @@ export interface SourceManifest {
   /** Registry status value → shared status. Anything not listed counts as "unknown" and is logged. */
   statusMap: Record<string, Status>;
   rateLimit: { perSecond: number };
+  /** Most calls a day from this bot, kept below the register's own limit. */
+  dailyBudget: number;
   /** Hosts this source may call; nothing else is allowed. */
   hosts: string[];
   terms: Terms;
@@ -103,9 +107,15 @@ export interface SourceContext {
   onUnmappedStatus: (sourceId: string, raw: string) => void;
 }
 
+export interface SearchResult {
+  records: RegistryRecord[];
+  /** How many records the register has for the query, when it says (more than `records` = cut off). */
+  total?: number;
+}
+
 export interface Source {
   manifest: SourceManifest;
-  search(query: SearchQuery, ctx: SourceContext): Promise<RegistryRecord[]>;
+  search(query: SearchQuery, ctx: SourceContext): Promise<SearchResult>;
 }
 
 export interface Candidate {
@@ -132,6 +142,8 @@ export interface SourceResult {
   candidates: Candidate[];
   /** For a name match found by number: how well the name the person typed fits. */
   nameCheck?: Band;
+  /** The register had more results than were read (a name search on a common name). */
+  truncated?: boolean;
   error?: string;
 }
 
@@ -144,6 +156,8 @@ export type VerdictReason =
   | "status_unknown"
   | "number_not_found"
   | "number_name_mismatch"
+  | "name_differs"
+  | "similar_name"
   | "name_not_found"
   | "several_candidates"
   | "close_name_only"
