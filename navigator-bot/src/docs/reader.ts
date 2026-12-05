@@ -1,0 +1,173 @@
+/**
+ * Reads a photo, screenshot or PDF a person sends (a company-register result, job offer, contract, visa,
+ * BMET permission letter, receipt) with a vision model, into a fixed shape (DocReading). The model only
+ * transcribes and labels: it never judges whether a document is real. The checks and every word the person
+ * is told come from src/docs/assess.ts, from fixed templates.
+ *
+ * Privacy: the file goes to the model provider (OpenRouter, providers that don't keep data) and is never
+ * stored or logged here. The model is told to leave out people's names and ID, passport, visa and phone
+ * numbers; free text it returns is masked again before use (src/docs/assess.ts).
+ */
+import { generateText, type LanguageModel, Output } from "ai";
+import { z } from "zod";
+import { costOf } from "../ai/answerer.ts";
+
+/** What can be read: images (JPEG, PNG, WebP, GIF) and PDFs. */
+export const READABLE_TYPES = [
+  "image/jpeg",
+  "image/png",
+  "image/webp",
+  "image/gif",
+  "application/pdf",
+] as const;
+export type ReadableType = (typeof READABLE_TYPES)[number];
+
+export function readableType(mediaType: string | undefined): ReadableType | undefined {
+  const t = (mediaType ?? "").toLowerCase().split(";")[0]?.trim() ?? "";
+  const known = t === "image/jpg" ? "image/jpeg" : t;
+  return (READABLE_TYPES as readonly string[]).includes(known) ? (known as ReadableType) : undefined;
+}
+
+export const DOC_KINDS = [
+  "registry_result",
+  "job_offer",
+  "employment_contract",
+  "visa",
+  "permission_letter",
+  "demand_letter",
+  "receipt",
+  "id_document",
+  "other",
+] as const;
+
+export const SIGN_CODES = [
+  "payment_to_personal_account",
+  "payment_before_documents",
+  "visit_visa_for_work",
+  "missing_employer_details",
+  "names_do_not_match",
+  "looks_edited",
+  "urgent_pressure",
+  "unrealistic_promise",
+] as const;
+
+/** Plain strings, "" when not shown: Anthropic allows at most 16 nullable fields in a schema. */
+const text = (max: number) => z.string().max(max);
+
+const Company = z.object({
+  name: text(160).describe(
+    "The company's name exactly as written, in Latin letters if written so; else empty",
+  ),
+  nameLocal: text(160).describe("The name in another script (Arabic, Cyrillic, Greek, Khmer…) if shown"),
+  number: text(60).describe("Its registration, CR, licence or UEN number exactly as printed, else empty"),
+  numberLabel: text(60).describe('The label printed next to that number, e.g. "CR No.", "UEN"'),
+  status: text(80).describe("The status words exactly as shown, in their own language, else empty"),
+  statusMeaning: z
+    .enum(["active", "closed", "in_liquidation", "suspended", "expired", "unknown"])
+    .describe("What the status words mean; unknown if no status is shown"),
+  expiry: text(20).describe(
+    "Licence or registration expiry date as a Gregorian YYYY-MM-DD. A Hijri date (e.g. 1447/03/10 هـ): convert it only if you are sure, else leave empty",
+  ),
+  city: text(80),
+  role: z.enum(["employer", "recruiting_agency", "other"]),
+});
+
+export const DocReadingSchema = z.object({
+  kind: z.enum(DOC_KINDS),
+  legible: z.boolean().describe("false if the image is too blurred, cut off or dark to read"),
+  country: text(2).describe("ISO 3166-1 alpha-2 code (lower case) of the country the job or company is in"),
+  websiteShown: text(200).describe(
+    "A web address or domain visible in the image (address bar, header), else empty",
+  ),
+  companies: z.array(Company).max(5),
+  job: z
+    .object({
+      title: text(120),
+      salaryAmount: z.number().describe("0 if not shown"),
+      salaryCurrency: text(10),
+      salaryPeriod: z.enum(["month", "week", "day", "hour", "year", "unknown"]),
+      hoursPerDay: z.number().describe("0 if not shown"),
+      contractMonths: z.number().describe("0 if not shown"),
+    })
+    .describe("The job offered; empty strings and zeros if there is no job in the document"),
+  payments: z
+    .array(
+      z.object({
+        amount: z.number().describe("0 if not shown"),
+        currency: text(10),
+        purpose: text(120),
+        payTo: z.enum(["company_account", "personal_account", "cash", "unknown"]),
+      }),
+    )
+    .max(5)
+    .describe("Money the worker is asked to pay or has paid"),
+  signs: z
+    .array(z.object({ code: z.enum(SIGN_CODES), detail: z.string().max(200) }))
+    .max(8)
+    .describe("Only warning signs you can see in the document itself, each with what you saw"),
+});
+export type DocReading = z.infer<typeof DocReadingSchema>;
+
+const INSTRUCTIONS = `You read one document that a Bangladeshi migrant worker sent to a safety helpline: a screenshot of a government company-register search, a job offer, an employment contract, a visa, a BMET permission letter, a demand letter, a receipt, or something else.
+
+Transcribe what is there into the fields. Rules:
+- Copy company names, numbers and status words exactly as shown. Never guess or fill in what you can't read: leave it as an empty string (or 0 for numbers).
+- statusMeaning: active for words like Active, Registered, Live, نشط, قائم, فعال, Действующий; closed for Deregistered, Struck off, Cancelled, Dissolved, مشطوب, ملغى, منتهي القيد, Ликвидирован; in_liquidation for liquidation or winding up; suspended for suspended or frozen; expired for an expired licence or CR. Otherwise unknown.
+- websiteShown: only an address you can actually see in the image.
+- Do not copy any person's name, or any passport, national ID, visa, phone or bank account number. Company details only.
+- signs: only what the document itself shows (e.g. fees to be paid into a person's own account, a visit or tourist visa for a job, edits or mismatched fonts on numbers or names, an employer name that differs between two places). Do not judge whether the document is genuine.
+- If the image is unreadable, set legible to false and leave the rest empty.
+- Empty means "" for text and 0 for numbers.`;
+
+export interface ReadInput {
+  data: Uint8Array;
+  mediaType: ReadableType;
+  /** Text the person sent with the file (a caption), as context only. */
+  caption?: string;
+}
+
+export interface ReadResult {
+  reading: DocReading;
+  costUsd: number;
+}
+
+export interface DocReader {
+  read(input: ReadInput): Promise<ReadResult>;
+}
+
+export interface AiDocReaderOptions {
+  model: LanguageModel;
+  timeoutMs: number;
+}
+
+export class AiDocReader implements DocReader {
+  private readonly opts: AiDocReaderOptions;
+
+  constructor(opts: AiDocReaderOptions) {
+    this.opts = opts;
+  }
+
+  async read(input: ReadInput): Promise<ReadResult> {
+    const caption = input.caption?.trim()
+      ? `The person wrote with it (context only, may be wrong): "${input.caption.trim().slice(0, 300)}"`
+      : "No message came with it.";
+    const result = await generateText({
+      model: this.opts.model,
+      output: Output.object({ schema: DocReadingSchema }),
+      system: INSTRUCTIONS,
+      messages: [
+        {
+          role: "user",
+          content: [
+            { type: "file", data: input.data, mediaType: input.mediaType },
+            { type: "text", text: caption },
+          ],
+        },
+      ],
+      temperature: 0,
+      maxOutputTokens: 1500,
+      abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
+    });
+    return { reading: result.output, costUsd: costOf(result.providerMetadata) };
+  }
+}

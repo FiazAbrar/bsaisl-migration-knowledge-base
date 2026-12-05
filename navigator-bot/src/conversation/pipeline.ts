@@ -6,7 +6,10 @@
  * silence. Channels turn the reply's *bold* into their own format.
  * An employer check ("check company", src/conversation/check-flow.ts) takes over after the abuse limits
  * while it lasts; it may send one "checking…" message (`progress`) before its reply.
+ * A photo, screenshot or PDF goes to the document check (src/docs/flow.ts) when it is on.
  */
+
+import type { DocFlow, IncomingFile } from "../docs/flow.ts";
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel, MemoryStore } from "../memory/store.ts";
@@ -24,9 +27,11 @@ export interface IncomingMessage {
   userKey: string;
   /** Web only: the visitor's IP address, hashed. */
   ipKey?: string;
-  /** "other" for voice notes, photos, stickers and anything else that isn't text. */
-  kind: "text" | "other";
+  /** "file" for a readable photo, screenshot or PDF; "other" for voice notes, stickers and the rest. */
+  kind: "text" | "file" | "other";
+  /** The typed text; for a file, its caption. */
   text?: string;
+  file?: IncomingFile;
 }
 
 export interface Reply {
@@ -50,6 +55,8 @@ export interface ConversationDeps {
   afterAnswer?: (info: { userKey: string; lang: Lang; channel: Channel }) => Promise<void>;
   /** The employer check (only when EMPLOYER_CHECK is on). */
   checkFlow?: CheckFlow;
+  /** Reading photos, screenshots and PDFs (only when DOC_READING is on and the AI is connected). */
+  docFlow?: DocFlow;
 }
 
 export interface HandleOptions {
@@ -74,9 +81,11 @@ export class Conversation {
   }
 
   async handle(msg: IncomingMessage, opts: HandleOptions = {}): Promise<Reply | null> {
-    if (msg.kind !== "text") return { text: bilingual((m) => m.sendText), lang: "bn" };
+    const sendText = bilingual((m) => (this.deps.docFlow ? m.sendTextOrFile : m.sendText));
+    if (msg.kind === "file" && msg.file && this.deps.docFlow) return this.handleFile(msg, msg.file, opts);
+    if (msg.kind !== "text") return { text: sendText, lang: "bn" };
     const text = cleanText(msg.text ?? "");
-    if (!text) return { text: bilingual((m) => m.sendText), lang: "bn" };
+    if (!text) return { text: sendText, lang: "bn" };
     const lang = this.replyLang(text);
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
@@ -182,6 +191,50 @@ export class Conversation {
       if (this.deps.defer) this.deps.defer(task);
     }
     return { text: reply, lang, ...(country ? { country } : {}) };
+  }
+
+  /** A photo, screenshot or PDF: the abuse limits, then read and check it (src/docs/flow.ts). */
+  private async handleFile(
+    msg: IncomingMessage,
+    file: IncomingFile,
+    opts: HandleOptions,
+  ): Promise<Reply | null> {
+    const flow = this.deps.docFlow;
+    if (!flow) return null;
+    const caption = cleanText(msg.text ?? "");
+    const lang = this.replyLang(caption);
+    const m = MESSAGES[lang];
+    const { store, guard } = this.deps;
+    if (charCount(caption) > MAX_CHARS) return { text: m.tooLong, lang };
+    const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
+    if (!decision.ok) return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
+
+    const { user, isNew } = await store.touch(msg.userKey);
+    const { text: safeCaption, masked } = maskPersonal(caption);
+    const kb = this.deps.kb();
+    const guide = user.country && kb.guide(user.country) ? user.country : undefined;
+    const answer = await flow.handle({
+      channel: msg.channel,
+      userKey: msg.userKey,
+      lang,
+      file,
+      ...(safeCaption ? { caption: safeCaption } : {}),
+      ...(guide ? { guide } : {}),
+      ...(opts.progress ? { progress: opts.progress } : {}),
+    });
+    // History keeps a one-line note and the reply (company details only), never the file.
+    await store.addTurn(
+      msg.userKey,
+      "user",
+      [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
+    );
+    await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
+    const parts = [
+      masked ? m.personalRemoved : "",
+      answer.text,
+      isNew ? m.privacy(this.deps.privacyLink) : "",
+    ];
+    return { text: parts.filter(Boolean).join("\n\n"), lang, ...(guide ? { country: guide } : {}) };
   }
 
   /** The welcome (Telegram /start, or a first "hi"), with the privacy notice for a new person. */

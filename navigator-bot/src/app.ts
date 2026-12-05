@@ -3,7 +3,7 @@
  * src/main.ts runs it; tests build it with their own settings.
  */
 import type { Hono } from "hono";
-import { createAnswerer } from "./ai/factory.ts";
+import { createAnswerer, openRouterModel } from "./ai/factory.ts";
 import { type Bot, createBot } from "./channels/bot.ts";
 import { channelOf, MessageHandler, toIncoming } from "./channels/handler.ts";
 import { registerTelegramWebhook } from "./channels/telegram-setup.ts";
@@ -12,6 +12,8 @@ import { CheckFlow } from "./conversation/check-flow.ts";
 import { Conversation } from "./conversation/pipeline.ts";
 import { type Database, openDatabase } from "./db/client.ts";
 import { DbKbBaselineStore } from "./db/kb-state.ts";
+import { DocFlow } from "./docs/flow.ts";
+import { AiDocReader } from "./docs/reader.ts";
 import { Guard } from "./guard/guard.ts";
 import { KbService } from "./kb/service.ts";
 import { Inbox } from "./memory/inbox.ts";
@@ -19,6 +21,7 @@ import { MemoryStore } from "./memory/store.ts";
 import { describeError, logger } from "./ops/logger.ts";
 import { alert, captureError } from "./ops/sentry.ts";
 import { createServer, WebIpRegistry } from "./server.ts";
+import { CATALOG } from "./verify/catalog.ts";
 import { createVerifier } from "./verify/index.ts";
 import { sessionId } from "./web/security.ts";
 
@@ -80,10 +83,22 @@ export async function buildApp({
   const guard = new Guard(database.db);
   const inbox = new Inbox(database.db);
   const { answerer, afterAnswer } = createAnswerer(config, { store, guard });
-  // One checker for the chat's "check company" flow and the employer-check API, so they share limits.
+  // Reads photos, screenshots and PDFs (chat and API), when the AI is connected.
+  const docReader =
+    config.docs.enabled && config.ai.apiKey && config.docs.model
+      ? new AiDocReader({
+          model: openRouterModel(config.ai.apiKey, config.docs.model),
+          timeoutMs: Math.max(config.ai.timeoutMs, 60_000),
+        })
+      : undefined;
+  // One checker for the chat's "check company" flow, the document check and the API, so they share limits.
   const verifier =
-    config.employerCheck.enabled || config.verifyApi.keys
+    config.employerCheck.enabled || config.verifyApi.keys || docReader
       ? createVerifier({ warn: (details, message) => logger.warn(details, message) })
+      : undefined;
+  const docFlow =
+    docReader && verifier
+      ? new DocFlow({ reader: docReader, verifier, catalog: CATALOG, guard, maxBytes: config.docs.maxBytes })
       : undefined;
   const checkFlow =
     config.employerCheck.enabled && verifier ? new CheckFlow({ verifier, store, guard }) : undefined;
@@ -97,6 +112,7 @@ export async function buildApp({
     defer: waitUntil,
     ...(afterAnswer ? { afterAnswer } : {}),
     ...(checkFlow ? { checkFlow } : {}),
+    ...(docFlow ? { docFlow } : {}),
   });
   const webIps = new WebIpRegistry();
   const handler = new MessageHandler({
@@ -130,6 +146,7 @@ export async function buildApp({
       waitUntil,
       ...(fetchFn ? { fetchFn } : {}),
       ...(verifier ? { verifier } : {}),
+      ...(docReader ? { docReader } : {}),
     },
     webIps,
   );

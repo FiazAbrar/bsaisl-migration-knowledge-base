@@ -1,0 +1,424 @@
+/**
+ * Turns what the reader saw in a document (src/docs/reader.ts) into a tentative risk note: fixed checks,
+ * fixed wording, never "fake" or "genuine". A person makes the final call.
+ *
+ * Checks:
+ * - a register screenshot: is the web address the official register's, what does the status say, has the
+ *   licence expired;
+ * - any document naming the employer: the employer is looked up in the official register where the bot can
+ *   (src/verify/lookup.ts), or the person gets the official page and steps where only a person can;
+ * - money: fees to a person's own account, cash, any fee at all (get a receipt);
+ * - warning signs the reader saw (a visit visa for a job, pressure to pay fast, edits).
+ *
+ * Free text the model wrote (its "detail" notes) is never shown: it may hold a person's name. Only company
+ * names, numbers, status words and the job title are shown, cleaned like any registry text.
+ */
+import { safeText } from "../verify/answer.ts";
+import type { CountryCatalogEntry } from "../verify/catalog-types.ts";
+import {
+  type EffectiveMode,
+  effectiveMode,
+  findCountry,
+  type LookupResponse,
+  lookup,
+} from "../verify/lookup.ts";
+import type { VerifyService } from "../verify/service.ts";
+import type { Lang } from "../verify/types.ts";
+import type { DocReading } from "./reader.ts";
+
+export type CheckOutcome = "ok" | "warning" | "red_flag" | "could_not_check";
+export type Risk = "low" | "medium" | "high" | "unknown";
+
+export interface DocCheck {
+  id: string;
+  outcome: CheckOutcome;
+  text: string;
+}
+
+export interface DocAssessment {
+  version: 1;
+  kind: DocReading["kind"];
+  risk: Risk;
+  country?: { id: string; name: Record<Lang, string>; mode: EffectiveMode };
+  company?: { name?: string; number?: string; status?: string };
+  checks: DocCheck[];
+  /** The register lookup for the employer, when one ran (the same shape as POST /api/v1/verify). */
+  registry?: LookupResponse;
+  /** The reply for the person, in their language (Markdown). */
+  message: string;
+}
+
+const HELP: Record<Lang, string> = {
+  en: "Probashi helpline 16135 (free from Bangladesh) or +880 9610102030 from abroad",
+  bn: "প্রবাসী হেল্পলাইন 16135 (বাংলাদেশ থেকে বিনামূল্যে), বিদেশ থেকে +880 9610102030",
+};
+
+const KIND: Record<DocReading["kind"], Record<Lang, string>> = {
+  registry_result: { en: "a company-register search result", bn: "কোম্পানি নিবন্ধন তালিকার খোঁজের ফল" },
+  job_offer: { en: "a job offer", bn: "চাকরির প্রস্তাবপত্র" },
+  employment_contract: { en: "an employment contract", bn: "চাকরির চুক্তিপত্র" },
+  visa: { en: "a visa", bn: "ভিসা" },
+  permission_letter: { en: "a BMET permission letter", bn: "বিএমইটি অনুমতিপত্র" },
+  demand_letter: { en: "a demand letter", bn: "ডিমান্ড লেটার" },
+  receipt: { en: "a receipt", bn: "টাকার রসিদ" },
+  id_document: { en: "an ID document", bn: "পরিচয়পত্র" },
+  other: { en: "a document", bn: "একটি কাগজ" },
+};
+
+const T = {
+  en: {
+    read: "**What I read:**",
+    risk: {
+      high: "**Risk: high.** Some things here are serious warning signs. Please don't pay anyone until they are cleared up.",
+      medium: "**Risk: medium.** Some things need checking before you pay or sign.",
+      low: "**Risk: low, from what I could check.** That still doesn't prove the job is real.",
+      unknown: "**Risk: unknown.** I couldn't check enough to say.",
+    },
+    job: (title: string, pay: string) => `Job: ${title}${pay ? `, ${pay}` : ""}`,
+    unreadable:
+      "I couldn't read this clearly. Please send a sharper photo of the whole page, in good light, or the PDF.",
+    siteOk: (host: string) => `The screenshot shows the official register's website (${host}).`,
+    siteWrong: (host: string, url: string) =>
+      `The screenshot shows ${host}, which is not the official register. Search the official one yourself: ${url}`,
+    siteUnseen: (url: string) =>
+      `I can't see the web address in the screenshot. Make sure you searched the official register yourself, not a link someone sent you: ${url}`,
+    siteUnknown: "I can't see the web address in the screenshot, so I can't tell which website it is from.",
+    statusActive: (raw: string) => `The register shows the company as active ("${raw}").`,
+    statusBad: (raw: string) => `The register does not show the company as active ("${raw}").`,
+    statusUnknown: (raw: string) =>
+      raw ? `I couldn't tell what the status "${raw}" means.` : "I couldn't see the company's status.",
+    goodResult: (text: string) => `On this register, a good result is: ${text}`,
+    expired: (date: string) => `The licence or registration expired on ${date}.`,
+    noEmployer: "I couldn't find the employer's name or registration number on it. Ask the agency for both.",
+    registryOk: "The employer is in the official register and active.",
+    registryBad: "The official register check found a problem with the employer (see below).",
+    registryUnsure: "The official register check couldn't confirm the employer (see below).",
+    registryManual: "Only a person can search this country's register. See the steps below.",
+    registryNone: "This country has no public company search we can use. See below for what to do instead.",
+    registryDown: "The official register didn't answer just now. Please try again later.",
+    registryHeading: "**Register check:**",
+    personalAccount:
+      "Money is to be paid into a person's own account. Pay fees only to the licensed agency's bank account, and get a receipt in the agency's name.",
+    cash: "Money is to be paid in cash. Pay only by bank to the licensed agency, and get a receipt.",
+    payment:
+      "A fee is mentioned. Check it against the official cost for this country, and pay only the licensed agency, with a receipt.",
+    sign: {
+      payment_to_personal_account:
+        "Money is to be paid into a person's own account. Pay fees only to the licensed agency's bank account, and get a receipt in the agency's name.",
+      payment_before_documents:
+        "You are asked to pay before you see the visa or the BMET permission. Don't pay before you can check them.",
+      visit_visa_for_work:
+        "It offers a job on a visit or tourist visa. Working on a visit visa is illegal and can lead to arrest and deportation.",
+      missing_employer_details:
+        "The employer's details (full name, address, number) are missing or incomplete.",
+      names_do_not_match:
+        "The employer's name is written differently in different places. Compare it word by word with your BMET permission letter.",
+      looks_edited:
+        "Parts of it may have been changed (different fonts or edits on names or numbers). Check the original with the issuer.",
+      urgent_pressure: "It pushes you to pay or decide fast. Real employers don't need that; take your time.",
+      unrealistic_promise:
+        "It promises something unusual (guaranteed visa, very high pay). Be careful and check with BMET.",
+    },
+    idDoc:
+      "This looks like an ID document. Please don't send passports or ID cards in chats. I didn't read the numbers.",
+    screenshotNote:
+      "A screenshot can be edited. The safest check is to search the official register yourself.",
+    notProof:
+      "This is a first check, not proof that the document is real or fake. Also check the BMET permission letter for your job: the employer's name and city must match.",
+    help: (h: string) => `Questions or a problem? Call the ${h}.`,
+  },
+  bn: {
+    read: "**যা পড়লাম:**",
+    risk: {
+      high: "**ঝুঁকি: বেশি।** এখানে কিছু গুরুতর সতর্ক সংকেত আছে। এগুলো পরিষ্কার না হওয়া পর্যন্ত কাউকে টাকা দেবেন না।",
+      medium: "**ঝুঁকি: মাঝারি।** টাকা দেওয়া বা সই করার আগে কিছু বিষয় যাচাই করা দরকার।",
+      low: "**ঝুঁকি: কম, যতটুকু যাচাই করতে পেরেছি।** তবু এতে চাকরিটি সত্যি কি না, প্রমাণ হয় না।",
+      unknown: "**ঝুঁকি: বোঝা গেল না।** বলার মতো যথেষ্ট যাচাই করতে পারিনি।",
+    },
+    job: (title: string, pay: string) => `চাকরি: ${title}${pay ? `, ${pay}` : ""}`,
+    unreadable: "এটি পরিষ্কার পড়তে পারিনি। পুরো পাতার একটি স্পষ্ট ছবি ভালো আলোতে তুলে পাঠান, অথবা PDF পাঠান।",
+    siteOk: (host: string) => `স্ক্রিনশটে সরকারি নিবন্ধন তালিকার ওয়েবসাইট দেখা যাচ্ছে (${host})।`,
+    siteWrong: (host: string, url: string) =>
+      `স্ক্রিনশটে ${host} দেখা যাচ্ছে, যা সরকারি নিবন্ধন তালিকা নয়। সরকারি তালিকায় নিজে খুঁজুন: ${url}`,
+    siteUnseen: (url: string) =>
+      `স্ক্রিনশটে ওয়েবসাইটের ঠিকানা দেখা যাচ্ছে না। কারও পাঠানো লিংক নয়, সরকারি তালিকায় নিজে খুঁজেছেন কি না নিশ্চিত হোন: ${url}`,
+    siteUnknown: "স্ক্রিনশটে ওয়েবসাইটের ঠিকানা দেখা যাচ্ছে না, তাই এটি কোন ওয়েবসাইটের তা বলতে পারছি না।",
+    statusActive: (raw: string) => `নিবন্ধন তালিকায় কোম্পানিটি চালু দেখাচ্ছে ("${raw}")।`,
+    statusBad: (raw: string) => `নিবন্ধন তালিকায় কোম্পানিটি চালু দেখাচ্ছে না ("${raw}")।`,
+    statusUnknown: (raw: string) =>
+      raw ? `"${raw}" অবস্থার মানে বুঝতে পারিনি।` : "কোম্পানিটির অবস্থা (স্ট্যাটাস) দেখা যাচ্ছে না।",
+    goodResult: (text: string) => `এই তালিকায় ঠিক থাকলে যা দেখবেন: ${text}`,
+    expired: (date: string) => `লাইসেন্স বা নিবন্ধনের মেয়াদ ${date} তারিখে শেষ হয়ে গেছে।`,
+    noEmployer: "এতে নিয়োগকর্তার নাম বা নিবন্ধন নম্বর পাইনি। এজেন্সির কাছে দুটোই চান।",
+    registryOk: "নিয়োগকর্তা সরকারি নিবন্ধন তালিকায় আছে এবং চালু।",
+    registryBad: "সরকারি নিবন্ধন তালিকায় যাচাই করে নিয়োগকর্তার বিষয়ে সমস্যা পাওয়া গেছে (নিচে দেখুন)।",
+    registryUnsure: "সরকারি নিবন্ধন তালিকায় নিয়োগকর্তাকে নিশ্চিত করা গেল না (নিচে দেখুন)।",
+    registryManual: "এই দেশের নিবন্ধন তালিকায় শুধু মানুষ নিজে খুঁজতে পারেন। নিচের ধাপগুলো দেখুন।",
+    registryNone: "এই দেশে আমরা ব্যবহার করতে পারি এমন কোম্পানি খোঁজার ব্যবস্থা নেই। এর বদলে কী করবেন, নিচে দেখুন।",
+    registryDown: "সরকারি নিবন্ধন তালিকা এখন সাড়া দেয়নি। পরে আবার চেষ্টা করুন।",
+    registryHeading: "**নিবন্ধন তালিকায় যাচাই:**",
+    personalAccount:
+      "টাকা একজন ব্যক্তির নিজের অ্যাকাউন্টে দিতে বলা হয়েছে। ফি শুধু লাইসেন্সপ্রাপ্ত এজেন্সির ব্যাংক অ্যাকাউন্টে দিন, আর এজেন্সির নামে রসিদ নিন।",
+    cash: "টাকা নগদে দিতে বলা হয়েছে। শুধু ব্যাংকের মাধ্যমে লাইসেন্সপ্রাপ্ত এজেন্সিকে দিন, আর রসিদ নিন।",
+    payment:
+      "একটি ফি-র কথা আছে। এই দেশের সরকারি খরচের সঙ্গে মিলিয়ে দেখুন, আর শুধু লাইসেন্সপ্রাপ্ত এজেন্সিকে রসিদসহ টাকা দিন।",
+    sign: {
+      payment_to_personal_account:
+        "টাকা একজন ব্যক্তির নিজের অ্যাকাউন্টে দিতে বলা হয়েছে। ফি শুধু লাইসেন্সপ্রাপ্ত এজেন্সির ব্যাংক অ্যাকাউন্টে দিন, আর এজেন্সির নামে রসিদ নিন।",
+      payment_before_documents: "ভিসা বা বিএমইটি অনুমতি দেখার আগেই টাকা চাওয়া হচ্ছে। যাচাই করতে পারার আগে টাকা দেবেন না।",
+      visit_visa_for_work:
+        "ভিজিট বা ট্যুরিস্ট ভিসায় চাকরির কথা বলা হয়েছে। ভিজিট ভিসায় কাজ করা অবৈধ, এতে গ্রেপ্তার ও দেশে ফেরত পাঠানো হতে পারে।",
+      missing_employer_details: "নিয়োগকর্তার তথ্য (পুরো নাম, ঠিকানা, নম্বর) নেই বা অসম্পূর্ণ।",
+      names_do_not_match:
+        "নিয়োগকর্তার নাম বিভিন্ন জায়গায় ভিন্নভাবে লেখা। আপনার বিএমইটি অনুমতিপত্রের সঙ্গে প্রতিটি শব্দ মিলিয়ে দেখুন।",
+      looks_edited:
+        "এর কিছু অংশ বদলানো হয়ে থাকতে পারে (নাম বা নম্বরে ভিন্ন ফন্ট বা কাটাকাটি)। যে প্রতিষ্ঠান দিয়েছে, তাদের কাছে আসলটি যাচাই করুন।",
+      urgent_pressure: "দ্রুত টাকা দিতে বা সিদ্ধান্ত নিতে চাপ দেওয়া হচ্ছে। আসল নিয়োগকর্তার এর দরকার হয় না; সময় নিন।",
+      unrealistic_promise:
+        "অস্বাভাবিক প্রতিশ্রুতি দেওয়া হয়েছে (নিশ্চিত ভিসা, অনেক বেশি বেতন)। সাবধান থাকুন এবং বিএমইটিতে যাচাই করুন।",
+    },
+    idDoc: "এটি একটি পরিচয়পত্র মনে হচ্ছে। চ্যাটে পাসপোর্ট বা পরিচয়পত্র পাঠাবেন না। আমি নম্বরগুলো পড়িনি।",
+    screenshotNote: "স্ক্রিনশট বদলানো যায়। সবচেয়ে নিরাপদ হলো সরকারি তালিকায় নিজে খোঁজা।",
+    notProof:
+      "এটি প্রাথমিক যাচাই, কাগজটি আসল না নকল তার প্রমাণ নয়। আপনার চাকরির বিএমইটি অনুমতিপত্রও মিলিয়ে দেখুন: নিয়োগকর্তার নাম ও শহর মিলতে হবে।",
+    help: (h: string) => `প্রশ্ন বা সমস্যা হলে ${h}-এ ফোন করুন।`,
+  },
+};
+
+const RED_SIGNS = new Set([
+  "payment_to_personal_account",
+  "visit_visa_for_work",
+  "looks_edited",
+  "names_do_not_match",
+]);
+const EMPLOYER_KINDS = new Set([
+  "job_offer",
+  "employment_contract",
+  "visa",
+  "permission_letter",
+  "demand_letter",
+]);
+const ICON: Record<CheckOutcome, string> = { ok: "✅", warning: "⚠️", red_flag: "🚩", could_not_check: "❔" };
+
+/** A web address's host without "www." ("https://www.bizfile.gov.sg/x" → "bizfile.gov.sg"). */
+export function hostOf(address: string): string | undefined {
+  const a = address.trim();
+  if (!a) return undefined;
+  try {
+    const url = new URL(/^[a-z]+:\/\//i.test(a) ? a : `https://${a}`);
+    return url.hostname.toLowerCase().replace(/^www\./, "") || undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+/** Is `shown` the official host or one of its subdomains? ("efiling.drcor.mcit.gov.cy" for "drcor.mcit.gov.cy") */
+export function isOfficialHost(shown: string, official: readonly string[]): boolean {
+  return official.some((h) => shown === h || shown.endsWith(`.${h}`));
+}
+
+/** The official register hosts for a country: its catalogue pages and its sources' pages. */
+function officialHosts(entry: CountryCatalogEntry, service: VerifyService): string[] {
+  const urls = [
+    ...(entry.official ?? []).map((o) => o.url),
+    ...service.allSources().flatMap((s) => (s.manifest.country === entry.id ? [s.manifest.publicUrl] : [])),
+  ];
+  const hosts = [
+    ...urls.map(hostOf),
+    ...service.allSources().flatMap((s) => (s.manifest.country === entry.id ? s.manifest.hosts : [])),
+  ];
+  return [...new Set(hosts.filter((h): h is string => Boolean(h)).map((h) => h.replace(/^www\./, "")))];
+}
+
+function officialPage(entry: CountryCatalogEntry, service: VerifyService): string | undefined {
+  return (
+    entry.official?.[0]?.url ??
+    service.allSources().find((s) => s.manifest.country === entry.id)?.manifest.publicUrl
+  );
+}
+
+const clean = (s: string | undefined, max = 120) => {
+  const t = safeText(s ?? "", max);
+  return t ? t : undefined;
+};
+
+/** The company the document is about: the employer first, else the first one with a name or number. */
+function mainCompany(r: DocReading) {
+  const named = r.companies.filter((c) => c.name.trim() || c.nameLocal.trim() || c.number.trim());
+  return named.find((c) => c.role === "employer") ?? named[0];
+}
+
+function payText(r: DocReading): string {
+  const j = r.job;
+  if (!j.salaryAmount) return "";
+  const period = j.salaryPeriod === "unknown" ? "" : `/${j.salaryPeriod}`;
+  return `${j.salaryAmount.toLocaleString("en-US")} ${clean(j.salaryCurrency, 10) ?? ""}${period}`.trim();
+}
+
+function riskOf(checks: readonly DocCheck[]): Risk {
+  if (checks.some((c) => c.outcome === "red_flag")) return "high";
+  if (checks.some((c) => c.outcome === "warning")) return "medium";
+  if (checks.some((c) => c.outcome === "ok")) return "low";
+  return "unknown";
+}
+
+export interface AssessOptions {
+  service: VerifyService;
+  catalog: readonly CountryCatalogEntry[];
+  lang: Lang;
+  /** A country to assume when the document doesn't show one (the country the person asked about). */
+  countryHint?: string;
+  now?: () => Date;
+}
+
+export async function assess(reading: DocReading, opts: AssessOptions): Promise<DocAssessment> {
+  const { lang, service, catalog } = opts;
+  const t = T[lang];
+  const now = opts.now ?? (() => new Date());
+  const checks: DocCheck[] = [];
+  const add = (id: string, outcome: CheckOutcome, text: string) => {
+    if (!checks.some((c) => c.id === id)) checks.push({ id, outcome, text });
+  };
+
+  if (!reading.legible) {
+    add("readable", "could_not_check", t.unreadable);
+    return finish(reading, opts, checks, undefined, undefined, undefined);
+  }
+
+  const entry =
+    (reading.country ? findCountry(reading.country, catalog) : undefined) ??
+    (opts.countryHint ? findCountry(opts.countryHint, catalog) : undefined);
+  const company = mainCompany(reading);
+  const name = clean(company?.name);
+  const nameLocal = clean(company?.nameLocal);
+  const number = clean(company?.number, 40);
+  const status = clean(company?.status, 60);
+
+  if (reading.kind === "id_document") add("id_document", "warning", t.idDoc);
+
+  // A register screenshot: whose website, what status, still valid.
+  if (reading.kind === "registry_result") {
+    const shown = hostOf(reading.websiteShown);
+    const page = entry ? officialPage(entry, service) : undefined;
+    if (shown && entry) {
+      if (isOfficialHost(shown, officialHosts(entry, service))) add("official_site", "ok", t.siteOk(shown));
+      else add("official_site", "red_flag", t.siteWrong(shown, page ?? ""));
+    } else if (page) add("official_site", "warning", t.siteUnseen(page));
+    else add("official_site", "warning", t.siteUnknown);
+
+    const meaning = company?.statusMeaning ?? "unknown";
+    if (meaning === "active") add("status", "ok", t.statusActive(status ?? ""));
+    else if (meaning === "unknown") {
+      const good = entry?.official?.[0]?.goodResult[lang];
+      add("status", "warning", `${t.statusUnknown(status ?? "")}${good ? ` ${t.goodResult(good)}` : ""}`);
+    } else add("status", "red_flag", t.statusBad(status ?? meaning));
+  }
+
+  // An expired licence or registration, on any document.
+  const expiry = company?.expiry?.trim();
+  // Gregorian dates only: a Hijri date copied as it is (year 14xx) would wrongly look long expired.
+  if (expiry && /^(19|20)\d{2}-\d{2}-\d{2}$/.test(expiry) && Date.parse(expiry) < now().getTime()) {
+    add("expired", "red_flag", t.expired(expiry));
+  }
+
+  // The employer: in the official register?
+  let registry: LookupResponse | undefined;
+  if (EMPLOYER_KINDS.has(reading.kind) && !name && !nameLocal && !number) {
+    add("employer_details", "warning", t.noEmployer);
+  }
+  if ((EMPLOYER_KINDS.has(reading.kind) || reading.kind === "registry_result") && entry && (name || number)) {
+    try {
+      registry = await lookup(
+        service,
+        catalog,
+        {
+          country: entry.id,
+          ...(number ? { number } : {}),
+          ...(name ? { name } : {}),
+          ...(nameLocal ? { nameLocal } : {}),
+        },
+        lang,
+      );
+      const v = registry.verdict;
+      if (v === "found_active") add("registry", "ok", t.registryOk);
+      else if (v === "red_flag") add("registry", "red_flag", t.registryBad);
+      else if (v === "cannot_confirm") add("registry", "warning", t.registryUnsure);
+      else if (v === "needs_your_step") add("registry", "could_not_check", t.registryManual);
+      else if (registry.reason === "source_unavailable") add("registry", "could_not_check", t.registryDown);
+      else add("registry", "could_not_check", t.registryNone);
+    } catch {
+      add("registry", "could_not_check", t.registryDown);
+    }
+  }
+
+  // Money.
+  for (const p of reading.payments) {
+    if (p.payTo === "personal_account") add("payment_to_personal_account", "red_flag", t.personalAccount);
+    else if (p.payTo === "cash") add("payment_cash", "warning", t.cash);
+  }
+  if (reading.payments.length > 0) add("payment", "warning", t.payment);
+
+  // Signs the reader saw in the document.
+  for (const s of reading.signs) {
+    if (s.code === "missing_employer_details" && (name || number)) continue;
+    add(s.code, RED_SIGNS.has(s.code) ? "red_flag" : "warning", t.sign[s.code]);
+  }
+
+  const shownCompany =
+    name || nameLocal || number
+      ? {
+          ...(name || nameLocal ? { name: name ?? nameLocal } : {}),
+          ...(number ? { number } : {}),
+          ...(status ? { status } : {}),
+        }
+      : undefined;
+  return finish(reading, opts, checks, entry, shownCompany, registry);
+}
+
+function finish(
+  reading: DocReading,
+  opts: AssessOptions,
+  checks: DocCheck[],
+  entry: CountryCatalogEntry | undefined,
+  company: DocAssessment["company"],
+  registry: LookupResponse | undefined,
+): DocAssessment {
+  const { lang } = opts;
+  const t = T[lang];
+  const risk = riskOf(checks);
+  const country = entry
+    ? { id: entry.id, name: entry.name, mode: effectiveMode(entry, opts.service) }
+    : undefined;
+
+  const what = [
+    KIND[reading.kind][lang],
+    company ? `${company.name ?? ""}${company.number ? ` (${company.number})` : ""}`.trim() : "",
+    country ? country.name[lang] : "",
+  ].filter(Boolean);
+  const title = clean(reading.job.title);
+  const lines = [`${t.read} ${what.join(" · ")}`];
+  if (reading.legible && title) lines.push(t.job(title, payText(reading)));
+
+  const parts = [lines.join("\n"), t.risk[risk]];
+  // Most serious first.
+  const order: CheckOutcome[] = ["red_flag", "warning", "could_not_check", "ok"];
+  const sorted = [...checks].sort((a, b) => order.indexOf(a.outcome) - order.indexOf(b.outcome));
+  if (sorted.length) parts.push(sorted.map((c) => `${ICON[c.outcome]} ${c.text}`).join("\n"));
+  // The register's own answer already says what a register check doesn't prove; else our short note.
+  const showRegistry = registry !== undefined && registry.verdict !== "found_active";
+  if (showRegistry) parts.push(`${t.registryHeading}\n${registry.message}`);
+  if (reading.kind === "registry_result") parts.push(t.screenshotNote);
+  if (reading.legible && !showRegistry) parts.push(t.notProof);
+  parts.push(t.help(HELP[lang]));
+
+  return {
+    version: 1,
+    kind: reading.kind,
+    risk,
+    ...(country ? { country } : {}),
+    ...(company ? { company } : {}),
+    checks,
+    ...(registry ? { registry } : {}),
+    message: parts.join("\n\n"),
+  };
+}

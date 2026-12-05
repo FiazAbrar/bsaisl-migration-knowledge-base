@@ -18,6 +18,7 @@ import { secureHeaders } from "hono/secure-headers";
 import type { Bot } from "./channels/bot.ts";
 import { TELEGRAM_PATH } from "./channels/telegram-setup.ts";
 import { BOT_ROOT, type Config } from "./config.ts";
+import type { DocReader } from "./docs/reader.ts";
 import { type Guard, MAX_CHARS } from "./guard/guard.ts";
 import type { KbService } from "./kb/service.ts";
 import { type MemoryStore, userKey } from "./memory/store.ts";
@@ -57,6 +58,8 @@ export interface ServerDeps {
   fetchFn?: typeof fetch;
   /** The employer checker, when the chat check or the API is on. */
   verifier?: VerifyService;
+  /** Reads photos and PDFs (POST /api/v1/document), when the AI is connected. */
+  docReader?: DocReader;
 }
 
 /** The hashed IP of the web request that carried each session's latest message (read by the handler). */
@@ -148,6 +151,7 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
       keys: apiKeys,
       perMinute: config.verifyApi.perMinute,
       perDay: config.verifyApi.perDay,
+      ...(deps.docReader ? { docs: { reader: deps.docReader, maxBytes: config.docs.maxBytes } } : {}),
     });
   }
 

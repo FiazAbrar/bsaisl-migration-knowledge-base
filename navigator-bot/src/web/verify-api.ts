@@ -2,6 +2,9 @@
  * The employer-check API (company-verification/automation-research.md; plan in the repo memory):
  *
  *   POST /api/v1/verify      {country, number?, name?, nameLocal?, lang?} → verdict, sources, official links
+ *   POST /api/v1/document    a photo, screenshot or PDF (multipart "file", or JSON base64) → what was read,
+ *                            the checks, a risk level and a ready-made message (src/docs). The file is sent
+ *                            to the AI provider and never stored or logged.
  *   GET  /api/v1/countries   every destination and what can be checked there (automatic, guided, fallback)
  *   GET  /api/v1/sources     every register: switched on or not, terms reviewed, paused or not
  *   GET  /api/v1/openapi.json
@@ -16,7 +19,9 @@ import { createHash, randomUUID, timingSafeEqual } from "node:crypto";
 import type { Context, Hono } from "hono";
 import { bodyLimit } from "hono/body-limit";
 import { z } from "zod";
-import { logger } from "../ops/logger.ts";
+import { assess } from "../docs/assess.ts";
+import { type DocReader, type DocReading, READABLE_TYPES, readableType } from "../docs/reader.ts";
+import { describeError, logger } from "../ops/logger.ts";
 import type { CountryCatalogEntry } from "../verify/catalog-types.ts";
 import { effectiveMode, findCountry, lookup, UnknownCountryError } from "../verify/lookup.ts";
 import type { VerifyService } from "../verify/service.ts";
@@ -34,6 +39,8 @@ export interface VerifyApiOptions {
   perMinute: number;
   perDay: number;
   now?: () => number;
+  /** Document reading (POST /api/v1/document); without it that route answers 503. */
+  docs?: { reader: DocReader; maxBytes: number };
 }
 
 const BODY_MAX = 4096;
@@ -49,6 +56,19 @@ const VerifyBody = z
   .refine((b) => Boolean(b.number?.trim() || b.name?.trim() || b.nameLocal?.trim()), {
     message: "Give a number, a name or both",
   });
+
+const DocumentJson = z.object({
+  file: z.string().min(1).describe("The file, base64"),
+  mediaType: z.string().min(1).max(60),
+  country: z.string().max(60).optional(),
+  caption: z.string().max(500).optional(),
+  lang: z.enum(["en", "bn"]).optional(),
+});
+
+/** The reading as the API returns it: the model's free-text notes are left out (they may name people). */
+function publicReading(r: DocReading) {
+  return { ...r, signs: r.signs.map((s) => ({ code: s.code })) };
+}
 
 /** "name:hash,name2:hash2" → keys. A malformed entry is skipped (and logged), never trusted. */
 export function parseApiKeys(raw: string | undefined): ApiKey[] {
@@ -118,7 +138,12 @@ class Quota {
   }
 }
 
-function problem(c: Context, status: 400 | 401 | 404 | 413 | 429 | 500, title: string, detail?: string) {
+function problem(
+  c: Context,
+  status: 400 | 401 | 404 | 413 | 415 | 429 | 500 | 503,
+  title: string,
+  detail?: string,
+) {
   c.header("Content-Type", "application/problem+json");
   return c.body(
     JSON.stringify({
@@ -245,6 +270,82 @@ export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
     },
   );
 
+  const docs = opts.docs;
+  // base64 is a third larger than the file, plus room for the other fields.
+  const docBodyMax = docs ? Math.ceil(docs.maxBytes * 1.4) + 64 * 1024 : BODY_MAX;
+  app.post(
+    "/api/v1/document",
+    bodyLimit({ maxSize: docBodyMax, onError: (c) => problem(c, 413, "File too large") }),
+    async (c) => {
+      if (!docs) return problem(c, 503, "Document reading is off", "The AI service isn't connected.");
+      const type = c.req.header("content-type") ?? "";
+      let data: Uint8Array;
+      let mediaType: string;
+      let fields: { country?: string | undefined; caption?: string | undefined; lang?: string | undefined };
+      try {
+        if (/^multipart\/form-data/i.test(type)) {
+          const form = await c.req.parseBody();
+          const file = form.file;
+          if (!(file instanceof File)) return problem(c, 400, 'Send the file in the form field "file"');
+          data = new Uint8Array(await file.arrayBuffer());
+          mediaType = file.type;
+          const str = (v: unknown) => (typeof v === "string" ? v : undefined);
+          fields = { country: str(form.country), caption: str(form.caption), lang: str(form.lang) };
+        } else if (/json/i.test(type)) {
+          const parsed = DocumentJson.safeParse(await c.req.json());
+          if (!parsed.success)
+            return problem(c, 400, "Invalid request", parsed.error.issues.map((i) => i.message).join("; "));
+          data = new Uint8Array(Buffer.from(parsed.data.file, "base64"));
+          mediaType = parsed.data.mediaType;
+          fields = parsed.data;
+        } else return problem(c, 415, "Send multipart/form-data or JSON");
+      } catch {
+        return problem(c, 400, "Could not read the request");
+      }
+      const readable = readableType(mediaType);
+      if (!readable)
+        return problem(c, 415, "Unsupported file type", `Send one of: ${READABLE_TYPES.join(", ")}.`);
+      if (data.byteLength === 0) return problem(c, 400, "The file is empty");
+      if (data.byteLength > docs.maxBytes) return problem(c, 413, "File too large");
+      const lang = fields.lang === "bn" ? "bn" : "en";
+      const caption = fields.caption?.trim().slice(0, 500);
+      const country = fields.country?.trim();
+      if (country && !findCountry(country, opts.catalog))
+        return problem(c, 404, "Unknown country", "See GET /api/v1/countries for the countries covered.");
+      try {
+        const { reading } = await docs.reader.read({
+          data,
+          mediaType: readable,
+          ...(caption ? { caption } : {}),
+        });
+        const assessment = await assess(reading, {
+          service: opts.verifier,
+          catalog: opts.catalog,
+          lang,
+          ...(country ? { countryHint: country } : {}),
+        });
+        logger.info(
+          {
+            api: "document",
+            key: c.get("apiKeyName" as never),
+            kind: assessment.kind,
+            risk: assessment.risk,
+            country: assessment.country?.id,
+          },
+          "Document check via API",
+        );
+        return c.json({
+          requestId: c.res.headers.get("X-Request-Id"),
+          reading: publicReading(reading),
+          ...assessment,
+        });
+      } catch (err) {
+        logger.error({ err: describeError(err) }, "Document check API failed");
+        return problem(c, 500, "The check failed", "Try again later.");
+      }
+    },
+  );
+
   app.get("/api/v1/openapi.json", (c) => c.json(OPENAPI));
 }
 
@@ -294,6 +395,53 @@ const OPENAPI = {
           "401": { description: "Missing or unknown API key" },
           "404": { description: "Unknown country" },
           "429": { description: "Too many requests for this key (Retry-After)" },
+        },
+      },
+    },
+    "/api/v1/document": {
+      post: {
+        summary: "Read and check a photo, screenshot or PDF",
+        description:
+          "A job offer, contract, visa, BMET permission letter, receipt or company-register screenshot. Returns what was read (company details only), the checks, a risk level and a ready-made message. The file is sent to the AI provider and is never stored. A first check, not proof that a document is real or fake.",
+        requestBody: {
+          required: true,
+          content: {
+            "multipart/form-data": {
+              schema: {
+                type: "object",
+                required: ["file"],
+                properties: {
+                  file: { type: "string", format: "binary", description: "JPEG, PNG, WebP, GIF or PDF" },
+                  country: { type: "string", description: "Country to assume if the document shows none" },
+                  caption: { type: "string", description: "What the person wrote with it (context only)" },
+                  lang: { type: "string", enum: ["en", "bn"], default: "en" },
+                },
+              },
+            },
+            "application/json": {
+              schema: {
+                type: "object",
+                required: ["file", "mediaType"],
+                properties: {
+                  file: { type: "string", contentEncoding: "base64" },
+                  mediaType: { type: "string", enum: [...READABLE_TYPES] },
+                  country: { type: "string" },
+                  caption: { type: "string" },
+                  lang: { type: "string", enum: ["en", "bn"], default: "en" },
+                },
+              },
+            },
+          },
+        },
+        responses: {
+          "200": {
+            description:
+              "reading (kind, legible, country, websiteShown, companies, job, payments, sign codes); kind; risk: low | medium | high | unknown; checks [{id, outcome: ok | warning | red_flag | could_not_check, text}]; registry (the /verify answer, if a register was searched); message",
+          },
+          "400": { description: "Invalid request" },
+          "413": { description: "File too large" },
+          "415": { description: "Unsupported file type" },
+          "503": { description: "Document reading is off" },
         },
       },
     },

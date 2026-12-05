@@ -1,0 +1,432 @@
+import { readFileSync } from "node:fs";
+import { Hono } from "hono";
+import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
+import { readableFile, toIncoming } from "../../src/channels/handler.ts";
+import { TestModeAnswerer } from "../../src/conversation/answerer.ts";
+import { MESSAGES } from "../../src/conversation/i18n.ts";
+import { Conversation } from "../../src/conversation/pipeline.ts";
+import type { Database } from "../../src/db/client.ts";
+import { assess, hostOf, isOfficialHost } from "../../src/docs/assess.ts";
+import { DocFlow, type IncomingFile } from "../../src/docs/flow.ts";
+import { type DocReader, type DocReading, readableType } from "../../src/docs/reader.ts";
+import { Guard } from "../../src/guard/guard.ts";
+import { KnowledgeBase } from "../../src/kb/index.ts";
+import { MemoryStore } from "../../src/memory/store.ts";
+import type { CountryCatalogEntry } from "../../src/verify/catalog-types.ts";
+import { createVerifier } from "../../src/verify/index.ts";
+import { hashKey, registerVerifyApi } from "../../src/web/verify-api.ts";
+import { memoryDb } from "../helpers/db.ts";
+import { makeKb } from "../helpers/kb-fixture.ts";
+
+const dbs = readFileSync(new URL("../verify/fixtures/sg-acra/number-dbs.json", import.meta.url), "utf8");
+const none = readFileSync(new URL("../verify/fixtures/sg-acra/none.json", import.meta.url), "utf8");
+
+const CATALOG: CountryCatalogEntry[] = [
+  {
+    id: "sg",
+    name: { en: "Singapore", bn: "সিঙ্গাপুর" },
+    aliases: ["singapore"],
+    guide: "singapore",
+    mode: "automatic",
+    official: [
+      {
+        authority: { en: "ACRA", bn: "ACRA" },
+        url: "https://www.bizfile.gov.sg/",
+        steps: { en: ["Search the UEN"], bn: ["UEN খুঁজুন"] },
+        goodResult: { en: "Live", bn: "Live" },
+        whyManual: { en: "-", bn: "-" },
+      },
+    ],
+    evidence: "test",
+    checkedOn: "2026-12-05",
+  },
+  {
+    id: "sa",
+    name: { en: "Saudi Arabia", bn: "সৌদি আরব" },
+    aliases: ["saudi arabia", "saudi"],
+    guide: "saudi-arabia",
+    mode: "guided",
+    official: [
+      {
+        authority: { en: "Ministry of Commerce", bn: "বাণিজ্য মন্ত্রণালয়" },
+        url: "https://mc.gov.sa/search",
+        steps: { en: ["Type the CR number"], bn: ["CR নম্বর লিখুন"] },
+        goodResult: { en: "Active", bn: "Active" },
+        whyManual: { en: "CAPTCHA", bn: "CAPTCHA" },
+      },
+    ],
+    evidence: "test",
+    checkedOn: "2026-12-05",
+  },
+];
+
+const verifier = (reply = dbs) =>
+  createVerifier({
+    fetchFn: async () => new Response(reply, { headers: { "Content-Type": "application/json" } }),
+  });
+
+function reading(over: Partial<DocReading> = {}): DocReading {
+  return {
+    kind: "employment_contract",
+    legible: true,
+    country: "sg",
+    websiteShown: "",
+    companies: [],
+    job: {
+      title: "",
+      salaryAmount: 0,
+      salaryCurrency: "",
+      salaryPeriod: "unknown",
+      hoursPerDay: 0,
+      contractMonths: 0,
+    },
+    payments: [],
+    signs: [],
+    ...over,
+  };
+}
+
+const company = (over: Partial<DocReading["companies"][number]> = {}): DocReading["companies"][number] => ({
+  name: "DBS BANK LTD.",
+  nameLocal: "",
+  number: "196800306E",
+  numberLabel: "UEN",
+  status: "",
+  statusMeaning: "unknown",
+  expiry: "",
+  city: "Singapore",
+  role: "employer",
+  ...over,
+});
+
+const opts = (reply?: string) => ({ service: verifier(reply), catalog: CATALOG, lang: "en" as const });
+const ids = (a: { checks: { id: string; outcome: string }[] }) =>
+  Object.fromEntries(a.checks.map((c) => [c.id, c.outcome]));
+
+describe("document checks (assess)", () => {
+  it("a contract from an active registered employer is low risk", async () => {
+    const a = await assess(reading({ companies: [company()] }), opts());
+    expect(a.risk).toBe("low");
+    expect(ids(a)).toEqual({ registry: "ok" });
+    expect(a.registry?.verdict).toBe("found_active");
+    expect(a.message).toContain("DBS BANK LTD. (196800306E)");
+    expect(a.message).toContain("16135");
+  });
+
+  it("flags fees to a personal account and a visit visa for work, without repeating the model's words", async () => {
+    const a = await assess(
+      reading({
+        kind: "job_offer",
+        country: "sa",
+        companies: [company({ name: "Al Noor Cleaning Services LLC", number: "1010123456" })],
+        payments: [{ amount: 450000, currency: "BDT", purpose: "processing fee", payTo: "personal_account" }],
+        signs: [
+          { code: "visit_visa_for_work", detail: "Visit visa (will be changed)" },
+          { code: "payment_to_personal_account", detail: "to Mr. Rahim's personal bKash account" },
+        ],
+      }),
+      opts(),
+    );
+    expect(a.risk).toBe("high");
+    expect(ids(a)).toMatchObject({
+      payment_to_personal_account: "red_flag",
+      visit_visa_for_work: "red_flag",
+      payment: "warning",
+      registry: "could_not_check",
+    });
+    expect(a.registry?.verdict).toBe("needs_your_step");
+    expect(a.message).toContain("mc.gov.sa");
+    expect(a.message).not.toContain("Rahim");
+  });
+
+  it("a register screenshot: a struck-off status and a fake website are red flags", async () => {
+    const a = await assess(
+      reading({
+        kind: "registry_result",
+        websiteShown: "https://bizfile-gov-sg.com/search",
+        companies: [company({ status: "Struck Off", statusMeaning: "closed" })],
+      }),
+      opts(),
+    );
+    expect(ids(a)).toMatchObject({ official_site: "red_flag", status: "red_flag" });
+    expect(a.risk).toBe("high");
+  });
+
+  it("a register screenshot on the real site with an active status is fine", async () => {
+    const a = await assess(
+      reading({
+        kind: "registry_result",
+        websiteShown: "www.bizfile.gov.sg",
+        companies: [company({ status: "Live", statusMeaning: "active" })],
+      }),
+      opts(),
+    );
+    expect(ids(a)).toMatchObject({ official_site: "ok", status: "ok", registry: "ok" });
+    expect(a.message).toContain("A screenshot can be edited");
+  });
+
+  it("a number the register doesn't have can't be confirmed, and its answer is shown", async () => {
+    const a = await assess(reading({ companies: [company({ number: "201912345K" })] }), opts(none));
+    expect(a.registry?.verdict).not.toBe("found_active");
+    expect(a.message).toContain("**Register check:**");
+  });
+
+  it("an expired licence is a red flag", async () => {
+    const a = await assess(reading({ companies: [company({ expiry: "2025-01-31" })] }), {
+      ...opts(),
+      now: () => new Date("2026-12-05"),
+    });
+    expect(ids(a).expired).toBe("red_flag");
+    // A Hijri date copied as it is isn't read as an old Gregorian one.
+    const hijri = await assess(reading({ companies: [company({ expiry: "1448-06-12" })] }), {
+      ...opts(),
+      now: () => new Date("2026-12-05"),
+    });
+    expect(ids(hijri).expired).toBeUndefined();
+  });
+
+  it("asks for the employer's details when a contract shows none", async () => {
+    const a = await assess(reading({ country: "" }), opts());
+    expect(ids(a)).toEqual({ employer_details: "warning" });
+    expect(a.registry).toBeUndefined();
+  });
+
+  it("uses the country hint when the document shows no country", async () => {
+    const a = await assess(reading({ country: "", companies: [company()] }), {
+      ...opts(),
+      countryHint: "sg",
+    });
+    expect(a.country?.id).toBe("sg");
+    expect(a.registry?.verdict).toBe("found_active");
+  });
+
+  it("an unreadable photo says so and checks nothing", async () => {
+    const a = await assess(reading({ legible: false }), opts());
+    expect(a.risk).toBe("unknown");
+    expect(ids(a)).toEqual({ readable: "could_not_check" });
+  });
+
+  it("answers in Bangla", async () => {
+    const a = await assess(reading({ companies: [company()] }), { ...opts(), lang: "bn" });
+    expect(a.message).toMatch(/[ঀ-৿]/);
+  });
+
+  it("matches official hosts exactly or as subdomains, never look-alikes", () => {
+    expect(hostOf("https://www.bizfile.gov.sg/x")).toBe("bizfile.gov.sg");
+    expect(isOfficialHost("bizfile.gov.sg", ["bizfile.gov.sg"])).toBe(true);
+    expect(isOfficialHost("search.bizfile.gov.sg", ["bizfile.gov.sg"])).toBe(true);
+    expect(isOfficialHost("bizfile.gov.sg.example.com", ["bizfile.gov.sg"])).toBe(false);
+    expect(isOfficialHost("bizfile-gov.sg", ["bizfile.gov.sg"])).toBe(false);
+  });
+});
+
+describe("attachments from the channels", () => {
+  const bytes = new Uint8Array([1, 2, 3]);
+  it("reads images and PDFs, and leaves voice notes and Word files out", async () => {
+    const photo = readableFile({ type: "image", fetchData: async () => Buffer.from(bytes) });
+    expect(photo?.mediaType).toBe("image/jpeg");
+    expect(Array.from((await photo?.fetch()) ?? [])).toEqual([1, 2, 3]);
+    expect(
+      readableFile({ type: "file", mimeType: "application/pdf", data: Buffer.from(bytes) })?.mediaType,
+    ).toBe("application/pdf");
+    expect(
+      readableFile({ type: "audio", mimeType: "audio/ogg", fetchData: async () => Buffer.from(bytes) }),
+    ).toBe(undefined);
+    expect(
+      readableFile({
+        type: "file",
+        mimeType: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        fetchData: async () => Buffer.from(bytes),
+      }),
+    ).toBe(undefined);
+    expect(readableType("image/jpg")).toBe("image/jpeg");
+    expect(readableType("IMAGE/PNG; charset=binary")).toBe("image/png");
+  });
+
+  it("a photo with a caption becomes a file with that text", () => {
+    const msg = toIncoming("telegram", "u", [
+      { text: "is this real?", attachments: [{ type: "image", fetchData: async () => Buffer.from(bytes) }] },
+    ]);
+    expect(msg.kind).toBe("file");
+    expect(msg.text).toBe("is this real?");
+    expect(
+      toIncoming("whatsapp", "u", [{ text: "[Voice message]", attachments: [{ type: "audio" }] }]).kind,
+    ).toBe("other");
+  });
+});
+
+class FakeReader implements DocReader {
+  calls = 0;
+  private readonly result: DocReading | Error;
+  constructor(result: DocReading | Error) {
+    this.result = result;
+  }
+  async read() {
+    this.calls++;
+    if (this.result instanceof Error) throw this.result;
+    return { reading: this.result, costUsd: 0.001 };
+  }
+}
+
+describe("documents in the chat", () => {
+  let kb: KnowledgeBase;
+  let cleanupKb: () => Promise<void>;
+  let database: Database;
+  let store: MemoryStore;
+  let n = 0;
+  let user: string;
+
+  beforeAll(async () => {
+    const fixture = await makeKb();
+    cleanupKb = fixture.cleanup;
+    kb = await KnowledgeBase.build(fixture.dir);
+    database = await memoryDb();
+  });
+  afterAll(async () => {
+    await database.close();
+    await cleanupKb();
+  });
+  beforeEach(() => {
+    store = new MemoryStore(database.db);
+    user = `doc-user-${++n}`;
+  });
+
+  const file = (size?: number): IncomingFile => ({
+    mediaType: "image/png",
+    ...(size !== undefined ? { size } : {}),
+    fetch: async () => new Uint8Array([1, 2, 3]),
+  });
+
+  function chat(reader?: DocReader, maxBytes = 1024) {
+    const guard = new Guard(database.db);
+    const docFlow = reader
+      ? new DocFlow({ reader, verifier: verifier(), catalog: CATALOG, guard, maxBytes })
+      : undefined;
+    return new Conversation({
+      kb: () => kb,
+      store,
+      guard,
+      answerer: new TestModeAnswerer(),
+      contextTokenBudget: 3000,
+      ...(docFlow ? { docFlow } : {}),
+    });
+  }
+
+  it("reads a photo, replies with the checks and keeps only a note", async () => {
+    const reader = new FakeReader(reading({ companies: [company()] }));
+    const progress: string[] = [];
+    const reply = await chat(reader).handle(
+      { channel: "telegram", userKey: user, kind: "file", file: file(), text: "is this real?" },
+      { progress: async (t) => void progress.push(t) },
+    );
+    expect(reader.calls).toBe(1);
+    expect(progress).toHaveLength(1);
+    expect(reply?.text).toContain("DBS BANK LTD.");
+    const turns = await store.recentTurns(user, 10);
+    expect(turns[0]?.text).toContain("[Sent a document: employment_contract; risk low]");
+    expect(turns[0]?.text).toContain("is this real?");
+  });
+
+  it("refuses a file over the size limit without downloading or reading it", async () => {
+    const reader = new FakeReader(reading());
+    const reply = await chat(reader, 100).handle({
+      channel: "telegram",
+      userKey: user,
+      kind: "file",
+      file: file(5000),
+    });
+    expect(reader.calls).toBe(0);
+    expect(reply?.text).toMatch(/too large/);
+  });
+
+  it("says so when reading fails", async () => {
+    const reply = await chat(new FakeReader(new Error("timeout"))).handle({
+      channel: "telegram",
+      userKey: user,
+      kind: "file",
+      file: file(),
+    });
+    expect(reply?.text).toMatch(/couldn't read/);
+  });
+
+  it("without document reading, a photo gets the old 'send text' reply", async () => {
+    const reply = await chat().handle({ channel: "telegram", userKey: user, kind: "file", file: file() });
+    expect(reply?.text).toContain(MESSAGES.en.sendText);
+    expect(reply?.text).not.toContain("PDF");
+  });
+
+  it("with document reading, a voice note is told photos and PDFs work", async () => {
+    const reply = await chat(new FakeReader(reading())).handle({
+      channel: "telegram",
+      userKey: user,
+      kind: "other",
+    });
+    expect(reply?.text).toContain(MESSAGES.en.sendTextOrFile);
+  });
+});
+
+describe("POST /api/v1/document", () => {
+  const KEY = "doc-key";
+  function api(reader?: DocReader) {
+    const a = new Hono();
+    registerVerifyApi(a, {
+      verifier: verifier(),
+      catalog: CATALOG,
+      keys: [{ name: "tester", hash: hashKey(KEY) }],
+      perMinute: 30,
+      perDay: 1000,
+      ...(reader ? { docs: { reader, maxBytes: 1024 } } : {}),
+    });
+    return a;
+  }
+  const auth = { Authorization: `Bearer ${KEY}` };
+  const planted = reading({
+    kind: "job_offer",
+    companies: [company()],
+    signs: [{ code: "names_do_not_match", detail: "Mr. Karim on page 2" }],
+  });
+
+  it("takes base64 JSON and returns the reading without the model's notes", async () => {
+    const res = await api(new FakeReader(planted)).request("/api/v1/document", {
+      method: "POST",
+      headers: { ...auth, "Content-Type": "application/json" },
+      body: JSON.stringify({ file: Buffer.from("png").toString("base64"), mediaType: "image/png" }),
+    });
+    expect(res.status).toBe(200);
+    const body = (await res.json()) as Record<string, unknown>;
+    expect(body.risk).toBe("high");
+    expect(JSON.stringify(body)).not.toContain("Karim");
+    expect((body.reading as DocReading).signs).toEqual([{ code: "names_do_not_match" }]);
+  });
+
+  it("takes a multipart upload", async () => {
+    const form = new FormData();
+    form.append("file", new File([new Uint8Array([1, 2])], "offer.pdf", { type: "application/pdf" }));
+    form.append("country", "singapore");
+    const res = await api(new FakeReader(reading({ country: "", companies: [company()] }))).request(
+      "/api/v1/document",
+      { method: "POST", headers: auth, body: form },
+    );
+    expect(res.status).toBe(200);
+    const body = (await res.json()) as { country?: { id: string }; risk: string };
+    expect(body.country?.id).toBe("sg");
+    expect(body.risk).toBe("low");
+  });
+
+  it("refuses other file types, oversize files, and answers 503 when reading is off", async () => {
+    const send = (a: Hono, mediaType: string, bytes = 3) =>
+      a.request("/api/v1/document", {
+        method: "POST",
+        headers: { ...auth, "Content-Type": "application/json" },
+        body: JSON.stringify({ file: Buffer.alloc(bytes).toString("base64"), mediaType }),
+      });
+    expect((await send(api(new FakeReader(planted)), "application/msword")).status).toBe(415);
+    expect((await send(api(new FakeReader(planted)), "image/png", 5000)).status).toBe(413);
+    expect((await send(api(), "image/png")).status).toBe(503);
+  });
+
+  it("needs a key", async () => {
+    const res = await api(new FakeReader(planted)).request("/api/v1/document", { method: "POST" });
+    expect(res.status).toBe(401);
+  });
+});

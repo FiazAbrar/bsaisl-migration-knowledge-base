@@ -18,6 +18,27 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Bot reads photos, screenshots and PDFs of job papers · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **In the chat (WhatsApp, Telegram):** a person can send a photo, screenshot or PDF of a job offer, contract, visa, BMET permission letter, receipt or company-register result. The bot reads it, checks it and replies with a risk level (low, medium, high) and the reasons.
+    - What is checked: fees to a person's own account (red flag), cash or any fee (warning), a visit visa offered for work (red flag), edits or names that don't match (red flag), pressure to pay fast, an expired licence, and, for a register screenshot, whether the website is the real official one and what the status says.
+    - The employer named on the paper is looked up in the official register where we can (the same check as "check company"). Where only a person can search (Saudi Arabia, most of the Gulf), the reply gives the steps.
+    - One document counts as one employer check against the daily limit. A file that can't be read is not counted.
+  - **API:** `POST /api/v1/document` (multipart or base64 JSON) returns what was read, the checks, the risk and the ready-made message. Same keys and limits as `/api/v1/verify`. Listed in `/api/v1/openapi.json`.
+  - **How it works:** a vision model (default `LLM_SMALL_MODEL`, Haiku 5.5; change with `DOC_MODEL`) only copies what is on the paper into fixed fields. It never judges. Every word the person reads comes from fixed English and Bangla texts in `src/docs/assess.ts`.
+  - **Privacy:** the file goes to the AI provider and is dropped; it is never stored or logged. The model is told not to copy people's names or ID, passport, visa, phone or bank numbers, and its free-text notes are never shown or returned. History keeps only "[Sent a document: job_offer; risk high]". Privacy notice updated (`docs/PRIVACY.md`, `web/privacy.html`). The AI prompt no longer says the bot can't read documents.
+  - Voice notes, videos and Word files still get "send text", now adding that photos and PDFs work.
+- **Where:** `navigator-bot/src/docs/` (reader, assess, flow), `src/channels/handler.ts`, `src/conversation/pipeline.ts`, `src/web/verify-api.ts`, `src/config.ts`, `src/app.ts`, `.env.example`, `prompts/system.md`; tests in `test/docs/docs.test.ts`.
+- **Checked by:**
+  - 344 tests pass (22 new), typecheck and lint clean.
+  - Live reads with Haiku 5.5 on 5 made-up samples, all fields right and every planted problem caught: a job offer with a visit visa and a fee to a personal bKash account; the same offer as a blurred, tilted phone photo (JPEG); a clean PDF contract (DBS Bank, found active in the Singapore register); an English register screenshot showing "Struck Off"; an Arabic Saudi register screenshot showing منتهي (expired), with a Hijri expiry date converted correctly. About $0.0005–0.001 and 4–7 seconds a document.
+- **Tried and dropped:** nullable fields in the model's output: Anthropic allows at most 16, so empty text and 0 mean "not shown". A Hijri date copied as it is would look long expired, so only Gregorian dates from 1900 on are compared.
+- **Open:**
+  - Not yet tried on real phone photos of real documents, or on a real BMET permission letter. Team: please send a few (with personal details covered) to the Telegram bot and report anything wrong.
+  - The web chat page has no upload button yet.
+  - A file sent just before a server restart is not answered after it (the inbox keeps only text).
+
 ## 2026-12-05 · Employer check: Belarus switched on; names in another alphabet no longer flagged · agent for Angkon-Dutta-Joy
 
 - **Done:**
