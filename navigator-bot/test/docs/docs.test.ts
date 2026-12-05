@@ -139,6 +139,103 @@ describe("document checks (assess)", () => {
     expect(a.message).not.toContain("Rahim");
   });
 
+  describe("against the country's rules (fee cap, hours, passport)", () => {
+    const sa = CATALOG.find((c) => c.id === "sa") as CountryCatalogEntry;
+    const RULES: CountryCatalogEntry[] = [
+      {
+        ...sa,
+        rules: {
+          maxHoursPerDay: 8,
+          domesticMaxHoursPerDay: 10,
+          feeCapBdt: 165000,
+          passportKeepingBanned: true,
+          facts: ["test"],
+        },
+      },
+    ];
+    const ruled = (lang: "en" | "bn" = "en") => ({ service: verifier(), catalog: RULES, lang });
+    const job = (title: string, hoursPerDay: number): DocReading["job"] => ({
+      title,
+      salaryAmount: 1000,
+      salaryCurrency: "SAR",
+      salaryPeriod: "month",
+      hoursPerDay,
+      contractMonths: 24,
+    });
+
+    it("the test offer: fee over the cap, 10 hours, passport kept, no receipt are all flagged", async () => {
+      const a = await assess(
+        reading({
+          kind: "job_offer",
+          country: "sa",
+          job: job("General Cleaner", 10),
+          payments: [{ amount: 480000, currency: "BDT", purpose: "processing and visa fee", payTo: "cash" }],
+          signs: [
+            { code: "passport_kept_by_employer", detail: "passport kept by the company" },
+            { code: "no_receipt", detail: "No receipt will be issued for cash payments" },
+          ],
+        }),
+        ruled(),
+      );
+      expect(a.risk).toBe("high");
+      expect(ids(a)).toMatchObject({
+        fee_over_cap: "red_flag",
+        hours: "warning",
+        passport_kept_by_employer: "red_flag",
+        no_receipt: "red_flag",
+        payment_cash: "warning",
+      });
+      expect(ids(a)).not.toHaveProperty("payment");
+      expect(a.message).toContain("Tk 4,80,000");
+      expect(a.message).toContain("Tk 1,65,000");
+      expect(a.message).toContain("In Saudi Arabia the law never allows this");
+    });
+
+    it("a fee under the cap, or in another currency, is only the usual payment warning", async () => {
+      for (const p of [
+        { amount: 150000, currency: "Tk" },
+        { amount: 480000, currency: "SAR" },
+      ]) {
+        const a = await assess(
+          reading({ country: "sa", payments: [{ ...p, purpose: "fee", payTo: "company_account" }] }),
+          ruled(),
+        );
+        expect(ids(a)).toMatchObject({ payment: "warning" });
+        expect(ids(a)).not.toHaveProperty("fee_over_cap");
+      }
+    });
+
+    it("house workers: 10 hours is allowed, 12 is a red flag", async () => {
+      const ten = await assess(reading({ country: "sa", job: job("House maid", 10) }), ruled());
+      expect(ids(ten)).not.toHaveProperty("hours");
+      const twelve = await assess(reading({ country: "sa", job: job("House driver", 12) }), ruled());
+      expect(ids(twelve)).toMatchObject({ hours: "red_flag" });
+    });
+
+    it("8 hours or none shown gives no hours check; Bangla writes the fee in lakh", async () => {
+      const eight = await assess(reading({ country: "sa", job: job("Cleaner", 8) }), ruled());
+      expect(ids(eight)).not.toHaveProperty("hours");
+      const bn = await assess(
+        reading({
+          country: "sa",
+          payments: [{ amount: 1250000, currency: "৳", purpose: "", payTo: "unknown" }],
+        }),
+        ruled("bn"),
+      );
+      expect(bn.message).toContain("12,50,000 টাকা");
+    });
+
+    it("a country with no rules keeps the plain passport warning", async () => {
+      const a = await assess(
+        reading({ signs: [{ code: "passport_kept_by_employer", detail: "" }], job: job("Cleaner", 14) }),
+        opts(),
+      );
+      expect(ids(a)).toMatchObject({ passport_kept_by_employer: "red_flag" });
+      expect(ids(a)).not.toHaveProperty("hours");
+      expect(a.message).toContain("Your passport stays with you");
+    });
+  });
+
   it("a register screenshot: a struck-off status and a fake website are red flags", async () => {
     const a = await assess(
       reading({

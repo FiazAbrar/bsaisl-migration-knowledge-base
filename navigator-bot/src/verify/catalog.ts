@@ -148,6 +148,15 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
         BMET_LETTER.bn,
       ],
     },
+    // countries/saudi-arabia: C0001 (8 hours a day, more is overtime: C0005), D0004 (house workers 10),
+    // A0013 (Tk 165,000 cap, 2016), C0022 (the employer may never keep the passport).
+    rules: {
+      maxHoursPerDay: 8,
+      domesticMaxHoursPerDay: 10,
+      feeCapBdt: 165000,
+      passportKeepingBanned: true,
+      facts: ["C0001", "C0005", "D0004", "A0013", "C0022"],
+    },
     evidence:
       "research/gulf.md § Saudi Arabia; countries/saudi-arabia/doc.md Step 1 (ZATCA VAT check, CV0007-CV0011) and Step 7 (ksavisa.sa, BMET visa check); mc.gov.sa news 25-05-25-01 (CR QR); Nafath login on Commercial-data.aspx seen 5 Dec 2026",
     checkedOn: "2026-12-05",

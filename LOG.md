@@ -18,6 +18,21 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Bot document checks: fee cap, working hours, passport, no receipt · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's test job offer (Saudi, Tk 4,80,000, 10 hours a day, passport kept, no receipt) was read correctly, but the bot only flagged the personal-account payment and paying before documents.
+- **Done:**
+  - The reader now looks for two more signs: the employer or agency keeping the passport, and a payment with no receipt. Both are red flags.
+  - New per-country `rules` in the catalogue. Saudi Arabia: 8 normal hours a day (C0001; more is overtime, C0005), 10 for house workers (D0004), cap Tk 1,65,000 (A0013), passport never kept (C0022).
+  - A taka fee above the cap is a red flag, written in lakh ("Tk 4,80,000"), with a note that the BMET permission letter may set a lower maximum.
+  - More hours than the normal day is a warning (overtime must be paid extra). For house workers only more than 10 hours is flagged, as a red flag.
+- **Where:** `navigator-bot/src/docs/` (reader, assess), `navigator-bot/src/verify/` (catalog, catalog-types), tests in `navigator-bot/test/docs/docs.test.ts`.
+- **Checked by:** 368 tests pass, typecheck and lint clean. Not yet re-tested live with the PDF.
+- **Open:**
+  - The Tk 1,65,000 cap is cited from a news report of the 2016 ministry decision (A0013). An official copy of the cost list would be better.
+  - D0004 (house workers' 10 hours) is from an undated Musaned page.
+  - Rules exist for Saudi Arabia only. Other countries need their hours and cap from their guides.
+
 ## 2026-12-05 · VIES terms review: not usable; Portugal back to fallback · agent for Angkon-Dutta-Joy
 
 - **Reviewed:** the European Commission's VIES FAQ, technical page and disclaimer.

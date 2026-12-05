@@ -49,6 +49,8 @@ export const SIGN_CODES = [
   "looks_edited",
   "urgent_pressure",
   "unrealistic_promise",
+  "passport_kept_by_employer",
+  "no_receipt",
 ] as const;
 
 /** Plain strings, "" when not shown: Anthropic allows at most 16 nullable fields in a schema. */
@@ -93,7 +95,7 @@ export const DocReadingSchema = z.object({
   payments: z
     .array(
       z.object({
-        amount: z.number().describe("0 if not shown"),
+        amount: z.number().describe("0 if not shown. Write the full number: Tk 4,80,000 is 480000"),
         currency: text(10),
         purpose: text(120),
         payTo: z.enum(["company_account", "personal_account", "cash", "unknown"]),
@@ -115,7 +117,7 @@ Transcribe what is there into the fields. Rules:
 - statusMeaning: active for words like Active, Registered, Live, نشط, قائم, فعال, Действующий, or a Yes beside Registered (Saudi tax authority: "Registered with VAT: Yes"); closed for Deregistered, Struck off, Cancelled, Dissolved, مشطوب, ملغى, منتهي القيد, Ликвидирован; in_liquidation for liquidation or winding up; suspended for suspended or frozen; expired for an expired licence or CR. Otherwise unknown.
 - websiteShown: only an address you can actually see in the image.
 - Do not copy any person's name, or any passport, national ID, visa, phone or bank account number. Company details only.
-- signs: only what the document itself shows (e.g. fees to be paid into a person's own account, a visit or tourist visa for a job, edits or mismatched fonts on numbers or names, an employer name that differs between two places). Do not judge whether the document is genuine.
+- signs: only what the document itself shows (e.g. fees to be paid into a person's own account, a visit or tourist visa for a job, edits or mismatched fonts on numbers or names, an employer name that differs between two places, the employer or agency keeping the worker's passport, a payment with no receipt). Do not judge whether the document is genuine.
 - If the image is unreadable, set legible to false and leave the rest empty.
 - Empty means "" for text and 0 for numbers.`;
 

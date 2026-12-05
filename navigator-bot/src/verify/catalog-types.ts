@@ -35,6 +35,19 @@ export interface OfficialCheck {
   whyManual: Record<Lang, string>;
 }
 
+export interface CountryRules {
+  /** Most hours a day the labour law allows for most jobs. */
+  maxHoursPerDay?: number;
+  /** Most hours a day for house (domestic) workers, when their rule differs. */
+  domesticMaxHoursPerDay?: number;
+  /** The government's maximum migration cost for this country, in taka, everything included. */
+  feeCapBdt?: number;
+  /** The law never lets the employer keep the worker's passport. */
+  passportKeepingBanned?: boolean;
+  /** The fact ids behind these numbers (countries/<guide>/facts.csv). */
+  facts: string[];
+}
+
 export interface CountryCatalogEntry {
   /** ISO 3166-1 alpha-2, lower case (same ids as sources.ts). */
   id: string;
@@ -48,6 +61,8 @@ export interface CountryCatalogEntry {
   official?: OfficialCheck[];
   /** For fallback countries: what to do instead, short lines. */
   fallback?: Record<Lang, string[]>;
+  /** Rules a job document can break, each cited in the country's knowledge-base guide. */
+  rules?: CountryRules;
   /** Where the facts above come from (research file and section), for reviewers. */
   evidence: string;
   /** Date the facts were checked (YYYY-MM-DD). */

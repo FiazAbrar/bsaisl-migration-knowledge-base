@@ -137,7 +137,19 @@ const T = {
       urgent_pressure: "It pushes you to pay or decide fast. Real employers don't need that; take your time.",
       unrealistic_promise:
         "It promises something unusual (guaranteed visa, very high pay). Be careful and check with BMET.",
+      passport_kept_by_employer:
+        "It says the employer or agency will keep your passport. Your passport stays with you: don't sign until this is taken out.",
+      no_receipt:
+        "It says no receipt will be given for a payment. Pay only the licensed agency, by bank, and only with a receipt in the agency's name.",
     },
+    passportBanned: (country: string) =>
+      `It says the employer will keep your passport. In ${country} the law never allows this: don't sign until it is taken out.`,
+    feeOverCap: (paid: string, cap: string, country: string) =>
+      `It asks for Tk ${paid}. The government's maximum cost for ${country} is Tk ${cap}, everything included, and your BMET permission letter may set it lower.`,
+    hoursOver: (hours: number, max: number, domestic: number | undefined) =>
+      `It says ${hours} hours a day. Normal hours are at most ${max} a day${domestic ? ` (${domestic} for house workers)` : ""}; any more is overtime and must be paid extra.`,
+    hoursOverDomestic: (hours: number, max: number) =>
+      `It says ${hours} hours a day. Even house workers may not be made to work more than ${max} hours a day.`,
     idDoc:
       "This looks like an ID document. Please don't send passports or ID cards in chats. I didn't read the numbers.",
     screenshotNote:
@@ -205,7 +217,19 @@ const T = {
       urgent_pressure: "দ্রুত টাকা দিতে বা সিদ্ধান্ত নিতে চাপ দেওয়া হচ্ছে। আসল নিয়োগকর্তার এর দরকার হয় না; সময় নিন।",
       unrealistic_promise:
         "অস্বাভাবিক প্রতিশ্রুতি দেওয়া হয়েছে (নিশ্চিত ভিসা, অনেক বেশি বেতন)। সাবধান থাকুন এবং বিএমইটিতে যাচাই করুন।",
+      passport_kept_by_employer:
+        "এতে লেখা আছে, নিয়োগকর্তা বা এজেন্সি আপনার পাসপোর্ট রেখে দেবে। পাসপোর্ট আপনার কাছেই থাকবে: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।",
+      no_receipt:
+        "এতে লেখা আছে, টাকার রসিদ দেওয়া হবে না। শুধু লাইসেন্সপ্রাপ্ত এজেন্সিকে ব্যাংকের মাধ্যমে টাকা দিন, আর এজেন্সির নামে রসিদ নিন।",
     },
+    passportBanned: (country: string) =>
+      `এতে লেখা আছে, নিয়োগকর্তা আপনার পাসপোর্ট রেখে দেবে। ${country}-এ আইন কখনোই এটি করতে দেয় না: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।`,
+    feeOverCap: (paid: string, cap: string, country: string) =>
+      `এতে ${paid} টাকা চাওয়া হয়েছে। ${country}-এর জন্য সরকার-নির্ধারিত সর্বোচ্চ খরচ সব মিলিয়ে ${cap} টাকা, আর আপনার বিএমইটি অনুমতিপত্রে এর চেয়েও কম লেখা থাকতে পারে।`,
+    hoursOver: (hours: number, max: number, domestic: number | undefined) =>
+      `এতে দিনে ${hours} ঘণ্টা কাজের কথা আছে। স্বাভাবিক কাজের সময় দিনে সর্বোচ্চ ${max} ঘণ্টা${domestic ? ` (গৃহকর্মীদের ${domestic} ঘণ্টা)` : ""}; এর বেশি হলে তা ওভারটাইম, আর তার জন্য বাড়তি টাকা দিতে হবে।`,
+    hoursOverDomestic: (hours: number, max: number) =>
+      `এতে দিনে ${hours} ঘণ্টা কাজের কথা আছে। গৃহকর্মীদেরও দিনে ${max} ঘণ্টার বেশি কাজ করানো যায় না।`,
     idDoc: "এটি একটি পরিচয়পত্র মনে হচ্ছে। চ্যাটে পাসপোর্ট বা পরিচয়পত্র পাঠাবেন না। আমি নম্বরগুলো পড়িনি।",
     screenshotNote: "স্ক্রিনশট বদলানো যায়। সবচেয়ে নিরাপদ হলো সরকারি তালিকায় নিজে খোঁজা।",
     notProof:
@@ -219,7 +243,20 @@ const RED_SIGNS = new Set([
   "visit_visa_for_work",
   "looks_edited",
   "names_do_not_match",
+  "passport_kept_by_employer",
+  "no_receipt",
 ]);
+/** Words in a job title that mean house (domestic) work, where a longer day is allowed in some countries. */
+const DOMESTIC_JOB = /\b(house|home|domestic|maid|nanny|housekeep\w*)\b|গৃহ|বাসা/i;
+const TAKA = /^(bdt|tk\.?|taka|৳|টাকা)$/i;
+
+/** 480000 → "4,80,000" (lakh grouping, as people in Bangladesh write it). */
+export function formatTaka(n: number): string {
+  const whole = Math.round(n).toString();
+  if (whole.length <= 3) return whole;
+  const rest = whole.slice(0, -3).replace(/\B(?=(\d{2})+(?!\d))/g, ",");
+  return `${rest},${whole.slice(-3)}`;
+}
 const EMPLOYER_KINDS = new Set([
   "job_offer",
   "employment_contract",
@@ -423,16 +460,40 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
   }
 
   // Money.
+  const rules = entry?.rules;
+  const countryName = entry?.name[lang] ?? "";
   for (const p of reading.payments) {
     if (p.payTo === "personal_account") add("payment_to_personal_account", "red_flag", t.personalAccount);
     else if (p.payTo === "cash") add("payment_cash", "warning", t.cash);
   }
-  if (reading.payments.length > 0) add("payment", "warning", t.payment);
+  const takaAsked = reading.payments
+    .filter((p) => TAKA.test(p.currency.trim()) && p.amount > 0)
+    .reduce((sum, p) => sum + p.amount, 0);
+  if (rules?.feeCapBdt && takaAsked > rules.feeCapBdt) {
+    add(
+      "fee_over_cap",
+      "red_flag",
+      t.feeOverCap(formatTaka(takaAsked), formatTaka(rules.feeCapBdt), countryName),
+    );
+  } else if (reading.payments.length > 0) add("payment", "warning", t.payment);
+
+  // Working hours against the country's labour law.
+  const hours = reading.job.hoursPerDay;
+  if (rules?.maxHoursPerDay && hours > rules.maxHoursPerDay) {
+    const domesticMax = rules.domesticMaxHoursPerDay;
+    if (domesticMax && DOMESTIC_JOB.test(reading.job.title)) {
+      if (hours > domesticMax) add("hours", "red_flag", t.hoursOverDomestic(hours, domesticMax));
+    } else add("hours", "warning", t.hoursOver(hours, rules.maxHoursPerDay, domesticMax));
+  }
 
   // Signs the reader saw in the document.
   for (const s of reading.signs) {
     if (s.code === "missing_employer_details" && (name || number)) continue;
-    add(s.code, RED_SIGNS.has(s.code) ? "red_flag" : "warning", t.sign[s.code]);
+    const text =
+      s.code === "passport_kept_by_employer" && rules?.passportKeepingBanned
+        ? t.passportBanned(countryName)
+        : t.sign[s.code];
+    add(s.code, RED_SIGNS.has(s.code) ? "red_flag" : "warning", text);
   }
 
   const shownCompany =
