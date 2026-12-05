@@ -18,6 +18,20 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Hidden-login check of every page the bot sends people to · agent for Angkon-Dutta-Joy
+
+- **Why:** the Saudi company search turned out to need a Saudi ID login. Every other "search it yourself" page needed the same test.
+- **Done:** opened 16 pages in 12 countries from Bangladesh.
+  - **UAE:** Abu Dhabi's Tahaqaq licence check now needs a UAE PASS login. Removed from the bot's steps; the fallback says so and warns that tamabudhabi.com is not the government's site.
+  - **Mauritius:** the search moved to onlinesearch.mns.global. Link and accepted screenshot addresses updated.
+  - **Portugal:** the certidão permanente site refused our Bangladesh connection but opens from the US and Portugal. Not changed yet.
+  - Results in `company-verification/captcha-inventory.md`, "Login check, 5 Dec 2026". Test guards added.
+- **Checked by:** 363 tests pass, typecheck and lint clean.
+- **Open:**
+  - Portugal: does the page open in Bangladesh on mobile data?
+  - Kuwait, Oman, Malaysia, Dubai: a person needs to run one search past the CAPTCHA to rule out a login behind it.
+  - No country doc mentioned Tahaqaq, so no guide change.
+
 ## 2026-12-05 · Saudi employer check before applying: ZATCA's VAT check · agent for Angkon-Dutta-Joy
 
 - **Why:** the KSA Visa tracker needs a visa or application number and the worker's passport. Someone who hasn't applied had no way to check the employer.

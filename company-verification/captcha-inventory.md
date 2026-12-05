@@ -39,19 +39,22 @@ The countries:
   - Authorized route: data access from MOCI. We have no contact yet.
 - **UAE** (No. 6)
   - Barriers: Dubai has hCaptcha, and the federal register needs a UAE Pass login.
-  - Abu Dhabi's Tahaqaq check has no CAPTCHA but needs a session token.
-  - Authorized route: permission from TAMM.
+  - Abu Dhabi's Tahaqaq check now redirects to a UAE PASS login (5 Dec 2026). The bot no longer sends people there.
+  - A look-alike site, tamabudhabi.com, uses the Tahaqaq name. It isn't the government's.
+  - Authorized route: none open now.
 - **Italy** (No. 8)
   - Barrier: invisible reCAPTCHA Enterprise.
   - Authorized route: InfoCamere's paid service.
 - **Portugal** (No. 9)
   - Barrier: reCAPTCHA.
+  - On 5 Dec 2026 the whole conservatoria.justica.gov.pt site refused our Bangladesh connection ("The page cannot be displayed"), but opened from the US and Portugal. To check: does it open in Bangladesh on mobile data?
   - Authorized route: the company's access code for the *certidão permanente*.
 - **Laos** (No. 12)
   - Barrier: the terms. Its data service is for state agencies only.
   - Authorized route: none.
 - **Mauritius** (No. 15)
   - Barrier: Cloudflare Turnstile.
+  - The search moved to onlinesearch.mns.global (5 Dec 2026); the old mns.mu address redirects there.
   - Authorized route: API access from MNS (email 6).
 - **Russia** (No. 17)
   - Barriers: an image CAPTCHA at times, and no rules for programs.
@@ -94,3 +97,14 @@ The countries:
   - Where the bot can also search the register itself (Singapore, Maldives, Cambodia, Cyprus, Belarus), it searches again. That catches an edited screenshot.
   - Where it can't search, the reply says a screenshot can be edited.
 - The check doesn't prove the job is real. The BMET permission letter still has to match.
+
+## Login check, 5 Dec 2026
+
+After the Saudi Ministry of Commerce search turned out to need a Nafath login, every page the bot sends people to was opened from Bangladesh (the built-in browser, a home connection).
+- **Hidden login found:** UAE, Abu Dhabi Tahaqaq (UAE PASS). Taken out of the bot's steps.
+- **Moved:** Mauritius, to onlinesearch.mns.global. The bot now accepts screenshots from both addresses.
+- **Refused from Bangladesh:** Portugal's certidão permanente page (see above).
+- **Searched with no login, results seen:** Italy (Registro Imprese free search: name, town, activity, "Registrata"), Russia (EGRUL by INN), Bahrain (Sijilat: CR, name, dates, status), Laos (eBRS list), Saudi Arabia (ZATCA VAT check, by Angkon).
+- **Page opened with no login, search not tried:** Laos NED, Russia Transparent Business, Qatar QFC (now at eservices.qfc.qa), Mauritius (the search hung in our browser).
+- **CAPTCHA before the search, so not seen past it:** Kuwait (AWS WAF), Oman (image), Malaysia (reCAPTCHA), Dubai (hCaptcha). A person needs to run one search on each to rule out a login after the CAPTCHA.
+- The countries the bot searches itself (Singapore, Maldives, Jordan, Serbia, Cambodia, Fiji, Belarus, Mongolia, France, Brunei, Japan) were not re-tested: the bot's own searches would fail if they needed a login.

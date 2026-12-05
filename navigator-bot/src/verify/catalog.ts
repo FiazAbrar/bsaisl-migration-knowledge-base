@@ -300,33 +300,8 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     guide: "united-arab-emirates",
     mode: "guided",
     official: [
-      {
-        authority: {
-          en: "Abu Dhabi government (TAMM): Tahaqaq licence check",
-          bn: "আবুধাবি সরকার (TAMM): Tahaqaq লাইসেন্স যাচাই",
-        },
-        url: "https://www.tamm.abudhabi/wb/ded/tahaqaq/reference-number",
-        steps: {
-          en: [
-            "For a company licensed in Abu Dhabi only.",
-            "Type the licence number from the company's trade licence (it looks like CN-1002016).",
-            "Each emirate and free zone has its own register (about 50 in all), so a company missing here may be registered elsewhere.",
-          ],
-          bn: [
-            "শুধু আবুধাবিতে লাইসেন্স পাওয়া কোম্পানির জন্য।",
-            "কোম্পানির ট্রেড লাইসেন্স থেকে লাইসেন্স নম্বর লিখুন (দেখতে CN-1002016-এর মতো)।",
-            "প্রতিটি আমিরাত ও ফ্রি জোনের আলাদা রেজিস্টার আছে (মোট প্রায় 50টি), তাই এখানে না পেলে কোম্পানিটি অন্য কোথাও নিবন্ধিত থাকতে পারে।",
-          ],
-        },
-        goodResult: {
-          en: "The licence appears under the same company name as on your job offer. We have not yet seen the status words this page uses.",
-          bn: "চাকরির অফারের নামের সাথে একই নামে লাইসেন্সটি আসবে। এই পেজ স্ট্যাটাস কোন শব্দে দেখায় তা আমরা এখনো দেখিনি।",
-        },
-        whyManual: {
-          en: "The page works for a person with no CAPTCHA, but a program needs the page's session token, and we have not asked Abu Dhabi for permission to use it.",
-          bn: "মানুষের জন্য পেজটিতে CAPTCHA নেই, কিন্তু প্রোগ্রাম চালাতে পেজের সেশন টোকেন লাগে, আর তা ব্যবহারের অনুমতি আমরা আবুধাবির কাছে এখনো চাইনি।",
-        },
-      },
+      // Abu Dhabi's Tahaqaq licence check (tamm.abudhabi/wb/ded/tahaqaq) now redirects to a UAE PASS login
+      // (seen from Bangladesh, 5 Dec 2026): a worker abroad can't use it, so it is in the fallback, not here.
       {
         authority: {
           en: "Invest in Dubai: licence search (mainland Dubai)",
@@ -355,8 +330,18 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
         },
       },
     ],
-    evidence: "research/gulf.md § United Arab Emirates",
-    checkedOn: "2026-12-04",
+    fallback: {
+      en: [
+        "Abu Dhabi's licence check (Tahaqaq, on TAMM) now needs a UAE PASS login (the UAE's digital ID), so you can't use it from Bangladesh. Sites with similar names, like tamabudhabi.com, are not the government's: the real one is on tamm.abudhabi.",
+        BMET_LETTER.en,
+      ],
+      bn: [
+        "আবুধাবির লাইসেন্স যাচাই (TAMM-এর Tahaqaq) এখন UAE PASS (আমিরাতের ডিজিটাল আইডি) লগইন চায়, তাই বাংলাদেশ থেকে ব্যবহার করা যায় না। একই রকম নামের সাইট, যেমন tamabudhabi.com, সরকারের নয়: আসলটি tamm.abudhabi-তে।",
+        BMET_LETTER.bn,
+      ],
+    },
+    evidence: "research/gulf.md § United Arab Emirates; Tahaqaq UAE PASS login seen 5 Dec 2026",
+    checkedOn: "2026-12-05",
   },
   {
     id: "jo",
@@ -703,7 +688,9 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
           en: "Corporate and Business Registration Department (CBRD) online search, run by Mauritius Network Services (MNS)",
           bn: "কর্পোরেট অ্যান্ড বিজনেস রেজিস্ট্রেশন ডিপার্টমেন্ট (CBRD)-এর অনলাইন সার্চ, পরিচালনায় Mauritius Network Services (MNS)",
         },
-        url: "https://onlinesearch.mns.mu/",
+        // onlinesearch.mns.mu now redirects to onlinesearch.mns.global (5 Dec 2026); both are MNS's.
+        url: "https://onlinesearch.mns.global/",
+        hosts: ["mns.mu", "mns.global"],
         steps: {
           en: [
             "Type the company's name, its file number, or its Business Registration Number (BRN).",

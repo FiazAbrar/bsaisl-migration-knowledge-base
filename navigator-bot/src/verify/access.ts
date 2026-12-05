@@ -48,8 +48,8 @@ export const ACCESS: Readonly<Record<string, RegisterAccess>> = {
   ae: {
     barrier: ["hcaptcha", "login", "session_token"],
     authorizedRoute: {
-      en: "Permission from Abu Dhabi (TAMM) to use the Tahaqaq licence check (Abu Dhabi only). Dubai has hCaptcha; the federal register needs UAE Pass.",
-      bn: "আবুধাবির (TAMM) অনুমতি নিয়ে Tahaqaq লাইসেন্স যাচাই (শুধু আবুধাবি)। দুবাইয়ে hCaptcha; ফেডারেল তালিকায় UAE Pass লাগে।",
+      en: "None open now: Abu Dhabi's Tahaqaq licence check moved behind a UAE PASS login (Dec 2026). Dubai has hCaptcha; the federal register needs UAE PASS.",
+      bn: "এখন খোলা পথ নেই: আবুধাবির Tahaqaq লাইসেন্স যাচাইয়ে এখন UAE PASS লগইন লাগে (ডিসেম্বর ২০২৬)। দুবাইয়ে hCaptcha; ফেডারেল তালিকায় UAE PASS লাগে।",
     },
   },
   it: {

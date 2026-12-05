@@ -425,6 +425,11 @@ describe("the real catalogue", () => {
     const { CATALOG: REAL } = await import("../../src/verify/catalog.ts");
     const urls = REAL.flatMap((e) => (e.official ?? []).flatMap((o) => (o.url ? [o.url] : [])));
     expect(urls.filter((u) => /Commercial-data\.aspx/i.test(u))).toEqual([]);
+    // Abu Dhabi's Tahaqaq moved behind a UAE PASS login (5 Dec 2026).
+    expect(urls.filter((u) => /tahaqaq/i.test(u))).toEqual([]);
+    // Mauritius's search moved to mns.global; screenshots from there are official.
+    const mu = REAL.find((e) => e.id === "mu");
+    expect(mu?.official?.[0]?.hosts).toEqual(expect.arrayContaining(["mns.mu", "mns.global"]));
     const sa = REAL.find((e) => e.id === "sa");
     expect(sa?.official?.map((o) => (o.url ? new URL(o.url).hostname : "no link"))).toEqual([
       "zatca.gov.sa",
