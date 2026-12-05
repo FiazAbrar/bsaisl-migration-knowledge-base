@@ -27,8 +27,8 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
     - A screenshot whose status is unclear now gets the "what good looks like" line of the check whose page it shows.
     - The reader counts "Registered with VAT: Yes" as active.
     - The Saudi barrier list and `company-verification/captcha-inventory.md` name ZATCA's reCAPTCHA.
-- **Checked by:** 363 tests pass, typecheck and lint clean; the ZATCA page opened from Bangladesh with no login; guide build passes. No real ZATCA search run yet.
-- **Open:** run one real ZATCA search to confirm the result columns; whether it shows a struck-off CR. Household visas (driver, maid) have no company to check.
+- **Checked by:** 363 tests pass, typecheck and lint clean; the ZATCA page opened from Bangladesh with no login; guide build passes. Angkon ran one live search by VAT number: the result columns match the manual.
+- **Open:** a live search by CR National Number; whether it shows a struck-off CR. Household visas (driver, maid) have no company to check.
 
 ## 2026-12-05 · Saudi company check fixed: the Ministry's search needs a Saudi ID login · agent for Angkon-Dutta-Joy
 

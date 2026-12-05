@@ -961,6 +961,7 @@ Citation-precision or wording points found in the final independent check and no
   - The result (manual screenshot, saved as `sources/zatca-vat-lookup-result-image.jpg`) shows Result Status "Validated successfully", the Name in Arabic, "Registered with VAT: Yes" and the VAT account number [CV0010].
   - Limit: VAT registration is mandatory only above SAR 375,000 a year, so a small employer may be missing [CV0011]. A household that sponsors a driver or maid is not a business at all.
 - **Not used:** `my.gov.sa/ar/services/18443` still describes the Ministry of Commerce search by name or unified number with a code. It conflicts with the live form (CV0001), so we didn't cite it.
+- **Confirmed live, 5 Dec 2026:** Angkon searched VAT Account Number 300048977200003 (the manual's example) from Bangladesh. Result: Validated successfully; Name شركة الاتصالات العامة; Registered with VAT: Yes; VAT Account Number 300000157210003. Same columns as the manual.
 - **Open:**
-  - Run one real search (any known company's unified number) and confirm the result columns.
+  - A search by CR National Number (unified number) is not yet tried live.
   - Whether ZATCA shows a struck-off CR as not registered.
