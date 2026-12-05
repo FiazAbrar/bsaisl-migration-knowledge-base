@@ -45,6 +45,13 @@ const CATALOG: CountryCatalogEntry[] = [
     mode: "guided",
     official: [
       {
+        authority: { en: "ZATCA VAT check", bn: "ZATCA ভ্যাট যাচাই" },
+        url: "https://zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx",
+        steps: { en: ["Choose CR National Number"], bn: ["CR National Number বেছে নিন"] },
+        goodResult: { en: "Registered with VAT: Yes", bn: "Registered with VAT: Yes" },
+        whyManual: { en: "reCAPTCHA", bn: "reCAPTCHA" },
+      },
+      {
         authority: { en: "KSA Visa: Track Application", bn: "KSA Visa: Track Application" },
         url: "https://ksavisa.sa/track-application",
         steps: { en: ["Type the visa number"], bn: ["ভিসা নম্বর লিখুন"] },
@@ -183,6 +190,25 @@ describe("assess with an evidence session", () => {
     expect(a.evidence).toBeUndefined();
     expect(ids(a)).toMatchObject({ official_site: "ok", same_company: "ok" });
     expect(a.message).not.toContain(EVIDENCE_ASK.en);
+  });
+
+  it("an unclear status gets the good result of the check whose page it is (tax check vs visa check)", async () => {
+    const unclear = company({ status: "Validated successfully", statusMeaning: "unknown" });
+    const tax = await assess(
+      reading({
+        websiteShown: "https://zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx",
+        companies: [unclear],
+      }),
+      opts(),
+    );
+    expect(ids(tax).official_site).toBe("ok");
+    expect(tax.message).toContain("Registered with VAT: Yes");
+    const visa = await assess(
+      reading({ websiteShown: "https://ksavisa.sa/track-application", companies: [unclear] }),
+      opts(),
+    );
+    expect(visa.message).toContain("A work visa");
+    expect(visa.message).not.toContain("Registered with VAT");
   });
 
   it("a QR page on any .gov.sa address is official; a look-alike is not", async () => {
@@ -386,7 +412,11 @@ describe("the whole workflow through the API", () => {
   it("lists each register's barrier", async () => {
     const res = await a.request("/api/v1/countries", { headers: auth });
     const body = (await res.json()) as { countries: { id: string; access?: { barrier: string[] } }[] };
-    expect(body.countries.find((c) => c.id === "sa")?.access?.barrier).toEqual(["login", "image_captcha"]);
+    expect(body.countries.find((c) => c.id === "sa")?.access?.barrier).toEqual([
+      "login",
+      "recaptcha_enterprise",
+      "image_captcha",
+    ]);
   });
 });
 
@@ -397,8 +427,9 @@ describe("the real catalogue", () => {
     expect(urls.filter((u) => /Commercial-data\.aspx/i.test(u))).toEqual([]);
     const sa = REAL.find((e) => e.id === "sa");
     expect(sa?.official?.map((o) => (o.url ? new URL(o.url).hostname : "no link"))).toEqual([
-      "ksavisa.sa",
+      "zatca.gov.sa",
       "no link",
+      "ksavisa.sa",
     ]);
     // A paper check has no link but still needs hosts, to recognise the page its QR code opens.
     expect(sa?.official?.[1]?.hosts).toContain("gov.sa");

@@ -347,7 +347,14 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
       const meaning = company?.statusMeaning ?? "unknown";
       if (meaning === "active") add("status", "ok", t.statusActive(status ?? ""));
       else if (meaning === "unknown") {
-        const good = entry?.official?.[0]?.goodResult[lang];
+        // The good result of the check whose page this is (Saudi Arabia has a tax check and a visa check).
+        const pageHost = (o: { url?: string }) => (o.url ? hostOf(o.url) : undefined);
+        const check =
+          entry?.official?.find((o) => {
+            const h = pageHost(o);
+            return Boolean(shown && h && isOfficialHost(shown, [h]));
+          }) ?? entry?.official?.[0];
+        const good = check?.goodResult[lang];
         add("status", "warning", `${t.statusUnknown(status ?? "")}${good ? ` ${t.goodResult(good)}` : ""}`);
       } else add("status", "red_flag", t.statusBad(status ?? meaning));
     }

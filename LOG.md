@@ -18,6 +18,18 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Saudi employer check before applying: ZATCA's VAT check · agent for Angkon-Dutta-Joy
+
+- **Why:** the KSA Visa tracker needs a visa or application number and the worker's passport. Someone who hasn't applied had no way to check the employer.
+- **Done:**
+  - **Saudi guide:** "Check the company exists" (Step 1, Before you pay anyone) now starts with ZATCA's public VAT check by the company's unified number (no passport, no login), then the CR certificate's QR code. Step 7, item 1 points to both. Facts CV0007-CV0011, 4 new sources. Rebuilt.
+  - **Bot:** the Saudi reply lists the two checks that need no passport first, labelled "before you apply", and the visa tracker last, labelled "after the agency applies for your visa".
+    - A screenshot whose status is unclear now gets the "what good looks like" line of the check whose page it shows.
+    - The reader counts "Registered with VAT: Yes" as active.
+    - The Saudi barrier list and `company-verification/captcha-inventory.md` name ZATCA's reCAPTCHA.
+- **Checked by:** 363 tests pass, typecheck and lint clean; the ZATCA page opened from Bangladesh with no login; guide build passes. No real ZATCA search run yet.
+- **Open:** run one real ZATCA search to confirm the result columns; whether it shows a struck-off CR. Household visas (driver, maid) have no company to check.
+
 ## 2026-12-05 · Saudi company check fixed: the Ministry's search needs a Saudi ID login · agent for Angkon-Dutta-Joy
 
 - **Found:** the Saudi Ministry of Commerce's company search (`mc.gov.sa/…/Commercial-data.aspx`), which the bot and the Saudi guide sent workers to, now asks for a Saudi "Identity Number" and starts a Nafath login (Saudi Arabia's national digital ID app). Found when Angkon tested it on a phone from Bangladesh: it showed "Nafath Code 94".

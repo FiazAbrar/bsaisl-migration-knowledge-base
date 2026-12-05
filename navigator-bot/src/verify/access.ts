@@ -29,9 +29,10 @@ export interface RegisterAccess {
 
 export const ACCESS: Readonly<Record<string, RegisterAccess>> = {
   sa: {
-    // The company search itself is behind a Nafath login (Saudi ID or Iqama) since 2026; the visa tracker
-    // (ksavisa.sa) has an image CAPTCHA and needs the worker's own passport number.
-    barrier: ["login", "image_captcha"],
+    // The company search itself is behind a Nafath login (Saudi ID or Iqama) since 2026; ZATCA's VAT check
+    // has reCAPTCHA Enterprise; the visa tracker (ksavisa.sa) has an image CAPTCHA and needs the worker's
+    // own passport number.
+    barrier: ["login", "recaptcha_enterprise", "image_captcha"],
     authorizedRoute: {
       en: "Wathq API (Ministry of Commerce data service): paid, needs a Saudi account holder (Saudi ID or Iqama).",
       bn: "Wathq API (বাণিজ্য মন্ত্রণালয়ের তথ্যসেবা): টাকা লাগে, সৌদি আইডি বা ইকামা থাকা অ্যাকাউন্টধারী লাগে।",

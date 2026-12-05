@@ -24,7 +24,11 @@ Barrier types:
 
 The countries:
 - **Saudi Arabia** (No. 1)
-  - Barrier: image CAPTCHA.
+  - Barriers (5 Dec 2026):
+    - the Ministry of Commerce's company search needs a Nafath login (Saudi ID or iqama);
+    - ZATCA's VAT check (by the company's unified number, no passport) has Google reCAPTCHA Enterprise;
+    - the KSA Visa tracker (after the visa application) has an image CAPTCHA and needs the worker's passport number.
+  - The bot guides the person through the ZATCA check and the QR code on the CR certificate before they apply, and the visa tracker after.
   - Authorized route: the Wathq API. It is paid and needs a Saudi account holder (email 2).
 - **Qatar** (No. 3)
   - Barrier: a Qatari ID login and the company's consent.

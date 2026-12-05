@@ -50,9 +50,66 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     // typing a company number there sends a login request to whoever holds that ID. Never point people to it.
     official: [
       {
+        // ZATCA's public VAT check (countries/saudi-arabia facts CV0007-CV0011): by the unified number, no login;
+        // Google reCAPTCHA Enterprise stops programs. Opened from Bangladesh on 5 Dec 2026.
         authority: {
-          en: "KSA Visa (Saudi Ministry of Foreign Affairs): Track Application",
-          bn: "KSA Visa (সৌদি পররাষ্ট্র মন্ত্রণালয়): Track Application",
+          en: "Before you apply, no passport needed: VAT check of ZATCA (Saudi tax authority), by the company's number",
+          bn: "আবেদনের আগে, পাসপোর্ট লাগবে না: ZATCA (সৌদি কর কর্তৃপক্ষ)-এর ভ্যাট যাচাই, কোম্পানির নম্বর দিয়ে",
+        },
+        url: "https://zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx",
+        steps: {
+          en: [
+            "Ask the agency for the employer's unified number (it starts with 7 and is on the CR certificate).",
+            "Under Type, choose CR National Number, then type the number.",
+            'Tick "I confirm reading terms and conditions" and press Send.',
+          ],
+          bn: [
+            "এজেন্সির কাছে নিয়োগকর্তার ইউনিফাইড নম্বর চান (৭ দিয়ে শুরু, CR সনদে লেখা থাকে)।",
+            "Type-এ CR National Number বেছে নিন, তারপর নম্বরটি লিখুন।",
+            '"I confirm reading terms and conditions"-এ টিক দিয়ে Send চাপুন।',
+          ],
+        },
+        goodResult: {
+          en: '"Validated successfully", "Registered with VAT: Yes", and the name (in Arabic) is your employer\'s. Not found? A business earning under SAR 375,000 a year doesn\'t have to register for VAT: use the QR code instead.',
+          bn: '"Validated successfully", "Registered with VAT: Yes", আর নামটি (আরবিতে) আপনার নিয়োগকর্তার। না পেলে: বছরে ৩,৭৫,০০০ রিয়ালের কম আয়ের ব্যবসার ভ্যাট নিবন্ধন বাধ্যতামূলক নয়, তাই QR কোড দিয়ে যাচাই করুন।',
+        },
+        whyManual: {
+          en: "The page is protected by Google reCAPTCHA, which stops programs.",
+          bn: "পেজটি Google reCAPTCHA দিয়ে সুরক্ষিত, যা প্রোগ্রাম আটকায়।",
+        },
+      },
+      {
+        authority: {
+          en: "Before you apply, no passport needed: the QR code on the employer's commercial registration (CR) certificate (Ministry of Commerce)",
+          bn: "আবেদনের আগে, পাসপোর্ট লাগবে না: নিয়োগকর্তার কমার্শিয়াল রেজিস্ট্রেশন (CR) সনদের QR কোড (বাণিজ্য মন্ত্রণালয়)",
+        },
+        // No link: the check is the code on the paper. Source: mc.gov.sa/ar/mediacenter/News/Pages/25-05-25-01.aspx
+        hosts: ["gov.sa", "business.sa"],
+        steps: {
+          en: [
+            "Ask the agency for the employer's CR certificate (a one-page certificate since 2025, with a QR code on the left).",
+            "Scan the QR code with your phone's camera.",
+            "Check the web address that opens ends in .gov.sa, and that the company name and number are the same as on your job offer.",
+          ],
+          bn: [
+            "এজেন্সির কাছে নিয়োগকর্তার CR সনদ চান (২০২৫ থেকে এক পাতার সনদ, বাঁ দিকে একটি QR কোড)।",
+            "ফোনের ক্যামেরা দিয়ে QR কোডটি স্ক্যান করুন।",
+            "যে পেজ খোলে তার ঠিকানা .gov.sa দিয়ে শেষ হচ্ছে কি না দেখুন, আর কোম্পানির নাম ও নম্বর চাকরির অফারের সাথে একই কি না মিলিয়ে নিন।",
+          ],
+        },
+        goodResult: {
+          en: "The company's data (activities, registration date, annual confirmation date, managers) under the same name. New certificates have no expiry date; an old annual confirmation date is a warning sign.",
+          bn: "একই নামে কোম্পানির তথ্য (কাজের ধরন, নিবন্ধনের তারিখ, বার্ষিক নিশ্চিতকরণের তারিখ, পরিচালক)। নতুন সনদে মেয়াদের তারিখ থাকে না; বার্ষিক নিশ্চিতকরণের তারিখ অনেক পুরোনো হলে সতর্ক হোন।",
+        },
+        whyManual: {
+          en: "The Ministry's company search now needs a login with a Saudi ID or Iqama (Nafath), and its paid data service (Wathq) needs a Saudi account holder.",
+          bn: "মন্ত্রণালয়ের কোম্পানি খোঁজার পেজে এখন সৌদি আইডি বা ইকামা দিয়ে লগইন (নাফাথ) লাগে, আর টাকা দিয়ে নেওয়া তথ্যসেবা (Wathq) চালু করতে সৌদি অ্যাকাউন্টধারী লাগে।",
+        },
+      },
+      {
+        authority: {
+          en: "After the agency applies for your visa: KSA Visa (Saudi Ministry of Foreign Affairs), Track Application",
+          bn: "এজেন্সি ভিসার আবেদন করার পর: KSA Visa (সৌদি পররাষ্ট্র মন্ত্রণালয়), Track Application",
         },
         url: "https://ksavisa.sa/track-application",
         steps: {
@@ -78,34 +135,6 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
           bn: "প্রতিবার খোঁজার সময় ছবির অক্ষর (CAPTCHA) লিখতে হয়, আর আপনার নিজের পাসপোর্ট নম্বর লাগে, যা বট কখনো চায় না।",
         },
       },
-      {
-        authority: {
-          en: "Ministry of Commerce: the QR code on the employer's commercial registration (CR) certificate",
-          bn: "বাণিজ্য মন্ত্রণালয়: নিয়োগকর্তার কমার্শিয়াল রেজিস্ট্রেশন (CR) সনদের QR কোড",
-        },
-        // No link: the check is the code on the paper. Source: mc.gov.sa/ar/mediacenter/News/Pages/25-05-25-01.aspx
-        hosts: ["gov.sa", "business.sa"],
-        steps: {
-          en: [
-            "Ask the agency for the employer's CR certificate (a one-page certificate since 2025, with a QR code on the left).",
-            "Scan the QR code with your phone's camera.",
-            "Check the web address that opens ends in .gov.sa, and that the company name and number are the same as on your visa and job offer.",
-          ],
-          bn: [
-            "এজেন্সির কাছে নিয়োগকর্তার CR সনদ চান (২০২৫ থেকে এক পাতার সনদ, বাঁ দিকে একটি QR কোড)।",
-            "ফোনের ক্যামেরা দিয়ে QR কোডটি স্ক্যান করুন।",
-            "যে পেজ খোলে তার ঠিকানা .gov.sa দিয়ে শেষ হচ্ছে কি না দেখুন, আর কোম্পানির নাম ও নম্বর ভিসা ও চাকরির অফারের সাথে একই কি না মিলিয়ে নিন।",
-          ],
-        },
-        goodResult: {
-          en: "The company's data (activities, registration date, annual confirmation date, managers) under the same name. New certificates have no expiry date; an old annual confirmation date is a warning sign.",
-          bn: "একই নামে কোম্পানির তথ্য (কাজের ধরন, নিবন্ধনের তারিখ, বার্ষিক নিশ্চিতকরণের তারিখ, পরিচালক)। নতুন সনদে মেয়াদের তারিখ থাকে না; বার্ষিক নিশ্চিতকরণের তারিখ অনেক পুরোনো হলে সতর্ক হোন।",
-        },
-        whyManual: {
-          en: "The Ministry's company search now needs a login with a Saudi ID or Iqama (Nafath), and its paid data service (Wathq) needs a Saudi account holder.",
-          bn: "মন্ত্রণালয়ের কোম্পানি খোঁজার পেজে এখন সৌদি আইডি বা ইকামা দিয়ে লগইন (নাফাথ) লাগে, আর টাকা দিয়ে নেওয়া তথ্যসেবা (Wathq) চালু করতে সৌদি অ্যাকাউন্টধারী লাগে।",
-        },
-      },
     ],
     fallback: {
       en: [
@@ -120,7 +149,7 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
       ],
     },
     evidence:
-      "research/gulf.md § Saudi Arabia; countries/saudi-arabia/doc.md Step 7 (ksavisa.sa, BMET visa check); mc.gov.sa news 25-05-25-01 (CR QR); Nafath login on Commercial-data.aspx seen 5 Dec 2026",
+      "research/gulf.md § Saudi Arabia; countries/saudi-arabia/doc.md Step 1 (ZATCA VAT check, CV0007-CV0011) and Step 7 (ksavisa.sa, BMET visa check); mc.gov.sa news 25-05-25-01 (CR QR); Nafath login on Commercial-data.aspx seen 5 Dec 2026",
     checkedOn: "2026-12-05",
   },
   {

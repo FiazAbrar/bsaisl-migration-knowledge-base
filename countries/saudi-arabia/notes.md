@@ -950,3 +950,17 @@ Citation-precision or wording points found in the final independent check and no
   - which address the CR QR opens, and whether it shows suspended or struck-off status;
   - whether any public page shows a CR's status without a Saudi ID.
 - **Still to fix:** global/dalal-scams fact S0204 describes the old search. Its doc sentence (line 91, "a Saudi visa whose company cannot be found…") is still true as a warning sign, but its source row is stale.
+
+## Checking a Saudi company before applying, with no passport (5 Dec 2026, rows CV0007-CV0011)
+
+- **Why:** Angkon asked how someone with no visa application or passport can check an employer. The KSA Visa tracker needs a visa or application number and the worker's passport.
+- **Found:** ZATCA's (tax authority's) public VAT check, `zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx`.
+  - Searches by VAT account number, VAT certificate number or **CR National Number** (the unified number starting with 7) [CV0007, CV0009].
+  - Opened from Bangladesh in the built-in browser on 5 Dec with no login.
+  - The page loads Google reCAPTCHA Enterprise (invisible), so a person sees no puzzle but the bot can't search it. We did not run a search ourselves.
+  - The result (manual screenshot, saved as `sources/zatca-vat-lookup-result-image.jpg`) shows Result Status "Validated successfully", the Name in Arabic, "Registered with VAT: Yes" and the VAT account number [CV0010].
+  - Limit: VAT registration is mandatory only above SAR 375,000 a year, so a small employer may be missing [CV0011]. A household that sponsors a driver or maid is not a business at all.
+- **Not used:** `my.gov.sa/ar/services/18443` still describes the Ministry of Commerce search by name or unified number with a code. It conflicts with the live form (CV0001), so we didn't cite it.
+- **Open:**
+  - Run one real search (any known company's unified number) and confirm the result columns.
+  - Whether ZATCA shows a struck-off CR as not registered.
