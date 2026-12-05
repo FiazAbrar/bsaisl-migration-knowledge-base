@@ -18,6 +18,39 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Employer check: Maldives, Cambodia and Cyprus switched on; list of what the hard countries need · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **Switched on** three registry searches that were built but off:
+    - Maldives (No. 4 destination in 2026);
+    - Cambodia (No. 13);
+    - Cyprus (No. 18).
+  - **Top 20 now live:** 4 countries (Singapore, Maldives, Cambodia, Cyprus), plus France outside the top 20.
+  - **Terms decisions:**
+    - **Cyprus:** the registrar's Disclaimer page (read 5 Dec) sets no limit on reuse, and the same data is CC BY 4.0 on data.gov.cy.
+    - **Maldives and Cambodia:** no terms published. Switched on as a project decision (the user gave the go-ahead), with limits: one search per person's request, at most one every 2 s, result lists only (never the director pages), nothing stored. Both are being told by email; switch off if either objects.
+    - **Fiji stays off:** its terms need the Government's written approval.
+  - **Fixed in the status table:** Jordan, Belarus and Brunei were wrongly shown as "built". No source exists for them yet, so they now show "can build".
+  - **New docs:**
+    - `company-verification/hard-countries.md`: what each hard country needs, and from whom.
+    - `company-verification/email-drafts.md`: 8 emails (Qatar MOCI, Wathq, Maldives, Cambodia, Fiji, MNS Mauritius, SSM Malaysia, BMET). None sent.
+    - `company-verification/automation-status-2026-12-05.jpg`: the status table as an image.
+- **Where:**
+  - `navigator-bot/src/verify/sources/{cy-drcor,mv-mbr,kh-moc}.ts`;
+  - `test/verify/sources-cy-mv-kh-fj.test.ts`;
+  - `company-verification/`.
+- **Checked by:**
+  - `npm run verify:health` live from Dhaka: all 5 sources OK (fr, sg, cy, mv, kh) with `found_active`;
+  - all 306 tests pass.
+- **Tried and dropped:** the user asked for a CAPTCHA-bypass test (browser-use) while permissions are pending. Not built: getting past a site's bot check without the owner's permission is off-limits. CAPTCHA countries get screenshot reading instead (to build next).
+- **Open:**
+  - Jordan: cookie support, then a test from Render.
+  - Serbia and Mongolia: bulk loads.
+  - Belarus: BRAC's sanctions decision.
+  - Fiji: written approval.
+  - Screenshot reading for CAPTCHA countries.
+  - Contact addresses still missing for Cambodia, Fiji, MNS, SSM, BMET and Kuwait.
+
 ## 2026-12-05 · Employer-check API: replies say they are UTF-8 · agent for Angkon-Dutta-Joy
 
 - **Done:** every JSON reply under `/api/v1/*` now has `Content-Type: ...; charset=utf-8`. Before, Render sent plain `application/json` and Windows PowerShell 5.1 showed the Bangla as garbled Latin-1. The data itself was right.

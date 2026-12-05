@@ -13,8 +13,8 @@
  * Number search needs the number exactly as printed: "C-0024/1988" found Dhiraagu, "C0024/1988" and
  * "C00241988" found nothing. So a number is only upper-cased and has its spaces removed, never rewritten.
  *
- * Terms: the portal has no terms, privacy or API page (checked 4 Dec 2026), so this stays off until the
- * registry (business@1500help.mv, shown on the page) agrees.
+ * Terms: the portal has no terms, privacy or API page (checked 4 and 5 Dec 2026). Switched on 5 Dec 2026 as a
+ * project decision; the registry (business@1500help.mv) is being told. See terms.note.
  */
 
 import { z } from "zod";
@@ -76,16 +76,16 @@ export const manifest: SourceManifest = {
   terms: {
     url: PUBLIC,
     licence: "None published",
-    reviewedOn: undefined,
-    automationAllowed: false,
-    note: "No terms, privacy or API page on the portal (checked 4 Dec 2026). Email business@1500help.mv before going live.",
+    reviewedOn: "2026-12-05",
+    automationAllowed: true,
+    note: "No terms, privacy or API page on the portal (checked 4 and 5 Dec 2026): a public search with no login or CAPTCHA. Switched on 5 Dec 2026 (project decision): one search per person's request, at most one every 2 s, the result list only (never the details page with directors). The registry (business@1500help.mv) is being told; switch off if it objects.",
   },
   weakNumberMiss: {
     en: "The Maldives register finds a number only in its exact printed form (for example C-0024/1988), so check it is typed exactly as on the letter.",
     bn: "মালদ্বীপের নিবন্ধন তালিকা নম্বরটি শুধু হুবহু ছাপা রূপে খুঁজে পায় (যেমন C-0024/1988), তাই চিঠিতে যেভাবে লেখা ঠিক সেভাবে লিখেছেন কি না দেখুন।",
   },
   healthCheck: { number: "C-0024/1988", expectId: "C-0024/1988" },
-  enabled: false,
+  enabled: true,
 };
 
 const Card = z.object({

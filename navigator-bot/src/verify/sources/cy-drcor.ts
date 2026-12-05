@@ -9,7 +9,7 @@
  *
  * Why not the open data: data.gov.cy dataset 1026 (CC BY 4.0) is a 93 MB CSV, too big for a bot with 512 MB
  * and no disk, and data.gov.cy has no search API for it. The CC BY licence is the dataset's; this search
- * site's own terms (its Disclaimer page) have not been read, so this source stays off until they are.
+ * site's own Disclaimer page (read 5 Dec 2026) sets no limit on reuse, so this source is on.
  *
  * Numbers: printed as "ΗΕ 165" with Greek capitals (Eta, Epsilon) that look like Latin ones; people type
  * "HE 165". Both are folded to the same Latin form, so either matches the register's.
@@ -135,17 +135,18 @@ export const manifest: SourceManifest = {
   hosts: ["efiling.drcor.mcit.gov.cy"],
   terms: {
     url: `${BASE}/Disclaimer.aspx`,
-    licence: "Not stated for the search site (the data.gov.cy CSV export is CC BY 4.0)",
-    reviewedOn: undefined,
-    automationAllowed: false,
-    note: "CC BY 4.0 covers data.gov.cy dataset 1026 (the 93 MB CSV), not this live search. Read the site's Disclaimer page, or ask DRCIP, before going live.",
+    licence:
+      "No restriction stated for the search site; the same data is published CC BY 4.0 (data.gov.cy dataset 1026)",
+    reviewedOn: "2026-12-05",
+    automationAllowed: true,
+    note: "Disclaimer.aspx (read 5 Dec 2026) says only that the information is advisory and official documents prevail; it sets no limit on reuse or automated access. One search per person's request, at most one every 2 s.",
   },
   weakNumberMiss: {
     en: "The Cyprus search can miss a number typed in another form; check the prefix (HE, AE…) and number exactly as on the letter.",
     bn: "সাইপ্রাসের খোঁজায় অন্যভাবে লেখা নম্বর বাদ পড়তে পারে; চিঠিতে যেভাবে আছে ঠিক সেভাবে শুরুর অক্ষর (HE, AE…) ও নম্বর লিখুন।",
   },
   healthCheck: { number: "HE 165", expectId: "HE 165" },
-  enabled: false,
+  enabled: true,
 };
 
 /** English for the Greek words shown, so the answer can quote both. */

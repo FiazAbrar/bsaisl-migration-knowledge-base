@@ -11,7 +11,7 @@
  *   gave the same total). A closed company may simply be missing: a miss is weak and closure can't be seen.
  * - The per-record endpoint (/front/public/search/{_id}) carries the directors, so it is never called.
  *
- * Terms: none found on the site (4 Dec 2026), so this stays off until the ministry agrees.
+ * Terms: none found on the site (4 and 5 Dec 2026). Switched on 5 Dec 2026 as a project decision; see terms.note.
  */
 
 import { z } from "zod";
@@ -71,16 +71,16 @@ export const manifest: SourceManifest = {
   terms: {
     url: PUBLIC,
     licence: "None published",
-    reviewedOn: undefined,
-    automationAllowed: false,
-    note: "No terms of use found on the site (checked 4 Dec 2026). Ask the Ministry of Commerce before going live.",
+    reviewedOn: "2026-12-05",
+    automationAllowed: true,
+    note: "No terms of use on the site (checked 4 and 5 Dec 2026): the public Search Entity page, no login or CAPTCHA. Switched on 5 Dec 2026 (project decision): one search per person's request, at most one every 2 s, never the per-record endpoint with directors. The Ministry of Commerce is being told; switch off if it objects.",
   },
   weakNumberMiss: {
     en: "Cambodia's public list shows only registered companies and may not hold every older company, so a missing number isn't proof.",
     bn: "কম্বোডিয়ার খোলা তালিকায় শুধু নিবন্ধিত কোম্পানি থাকে, আর পুরোনো সব কোম্পানি না-ও থাকতে পারে, তাই নম্বর না পাওয়া প্রমাণ নয়।",
   },
   healthCheck: { number: "00003077", expectId: "00003077" },
-  enabled: false,
+  enabled: true,
 };
 
 const text = z.string().nullable().optional();

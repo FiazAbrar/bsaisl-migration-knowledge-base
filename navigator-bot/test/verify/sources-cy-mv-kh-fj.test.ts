@@ -304,10 +304,15 @@ describe("saved replies keep no data about people (HTML included)", () => {
   });
 });
 
-describe("all four stay off until their terms are cleared", () => {
-  it.each([cyDrcor, mvMbr, khMoc, fjRoc])("$manifest.id", (s) => {
-    expect(s.manifest.enabled).toBe(false);
-    expect(s.manifest.terms.automationAllowed).toBe(false);
-    expect(s.manifest.terms.reviewedOn).toBeUndefined();
+describe("switch-on state follows the terms review (5 Dec 2026)", () => {
+  it.each([cyDrcor, mvMbr, khMoc])("$manifest.id is on, with a dated review", (s) => {
+    expect(s.manifest.enabled).toBe(true);
+    expect(s.manifest.terms.automationAllowed).toBe(true);
+    expect(s.manifest.terms.reviewedOn).toBe("2026-12-05");
+  });
+
+  it("fj-roc stays off: its terms forbid reuse without written approval", () => {
+    expect(fjRoc.manifest.enabled).toBe(false);
+    expect(fjRoc.manifest.terms.automationAllowed).toBe(false);
   });
 });
