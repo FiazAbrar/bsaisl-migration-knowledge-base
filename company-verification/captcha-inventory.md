@@ -48,7 +48,12 @@ The countries:
 - **Portugal** (No. 9)
   - Barrier: reCAPTCHA.
   - The whole conservatoria.justica.gov.pt site refuses connections from Bangladesh ("The page cannot be displayed"), on home broadband and on 4G (5 Dec 2026). It opens from the US and Portugal.
-  - The bot now sends people to the EU's VIES VAT check instead. It opens from Bangladesh with no login or CAPTCHA; for EDP's NIPC 500697256 it showed "Yes, valid VAT number", "EDP, S.A." and the Lisbon address. VIES has a public API: a terms review could let the bot check it itself.
+  - The EU's company search (e-Justice, BRIS) blocks Bangladesh too: "The Amazon CloudFront distribution is configured to block access from your country" (5 Dec 2026).
+  - The EU's VIES VAT check opens from Bangladesh (EDP's NIPC 500697256 showed "EDP, S.A." and its address), but its disclaimer rules it out (read 5 Dec 2026):
+    - its objective is "to allow persons involved in the intra-Community supply of goods or of services" to confirm VAT numbers; "Any other use … is strictly forbidden";
+    - "Any retransmission of the contents of this site, whether for a commercial purpose or otherwise" is "expressly forbidden".
+    - So the bot can't use its API, and the bot doesn't send workers there either. It was in the bot's Portugal steps for about an hour on 5 Dec 2026, then removed.
+  - Portugal is now fallback-only: someone in Portugal opens the certidão permanente with the company's access code; BMET permission letter.
   - Authorized route: the company's access code for the *certidão permanente*.
 - **Laos** (No. 12)
   - Barrier: the terms. Its data service is for state agencies only.
@@ -104,8 +109,13 @@ The countries:
 After the Saudi Ministry of Commerce search turned out to need a Nafath login, every page the bot sends people to was opened from Bangladesh (the built-in browser, a home connection).
 - **Hidden login found:** UAE, Abu Dhabi Tahaqaq (UAE PASS). Taken out of the bot's steps.
 - **Moved:** Mauritius, to onlinesearch.mns.global. The bot now accepts screenshots from both addresses.
-- **Refused from Bangladesh:** Portugal's certidão permanente page, on broadband and 4G. Replaced with the EU's VIES check (see Portugal above).
+- **Refused from Bangladesh:** Portugal's certidão permanente page (broadband and 4G) and the EU's e-Justice company search. Portugal is now fallback-only (see Portugal above).
 - **Searched with no login, results seen:** Italy (Registro Imprese free search: name, town, activity, "Registrata"), Russia (EGRUL by INN), Bahrain (Sijilat: CR, name, dates, status), Laos (eBRS list), Saudi Arabia (ZATCA VAT check, by Angkon).
 - **Page opened with no login, search not tried:** Laos NED, Russia Transparent Business, Qatar QFC (now at eservices.qfc.qa), Mauritius (the search hung in our browser).
 - **CAPTCHA before the search, so not seen past it:** Kuwait (AWS WAF), Oman (image), Malaysia (reCAPTCHA), Dubai (hCaptcha). A person needs to run one search on each to rule out a login after the CAPTCHA.
 - The countries the bot searches itself (Singapore, Maldives, Jordan, Serbia, Cambodia, Fiji, Belarus, Mongolia, France, Brunei, Japan) were not re-tested: the bot's own searches would fail if they needed a login.
+
+## Terms of the pages we send workers to
+
+- **Saudi Arabia, ZATCA VAT check:** the page's disclaimer forbids using the data "for marketing, promotion, data analysis or exploited for selling purposes". A person checking an employer is none of those, and the page is titled "Verify the Current VAT Registration Status of Any Business". The bot only guides; it doesn't search it (reCAPTCHA Enterprise).
+- **EU, VIES:** for businesses checking trading partners only; retransmission forbidden. Not used (see Portugal).

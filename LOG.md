@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · VIES terms review: not usable; Portugal back to fallback · agent for Angkon-Dutta-Joy
+
+- **Reviewed:** the European Commission's VIES FAQ, technical page and disclaimer.
+  - The REST API is open to "any third-party application", but the disclaimer limits the site to businesses checking trading partners and says "any other use … is strictly forbidden" and "any retransmission … is expressly forbidden".
+  - So the bot can't use it, and workers shouldn't be sent there to check employers either.
+- **Done:**
+  - Took VIES out of the bot's Portugal steps (live for about an hour).
+  - Portugal is now fallback-only. The register and the EU's e-Justice company search both block Bangladesh, so the bot says someone in Portugal can open the certidão permanente with the company's access code, plus the BMET letter check.
+  - New barrier type `geo_block`. Guard test: no link to the register or VIES.
+  - Also read ZATCA's terms: they forbid marketing, data analysis and selling, not a worker's own check. Saudi steps unchanged.
+- **Checked by:** 363 tests pass, typecheck and lint clean.
+- **Open:** a paid Portuguese company-data service, or a contact in Portugal, if Portugal checks are needed.
+
 ## 2026-12-05 · Portugal employer check: EU VIES instead of the blocked register · agent for Angkon-Dutta-Joy
 
 - **Found:** Portugal's commercial register (conservatoria.justica.gov.pt) refuses connections from Bangladesh. Angkon confirmed it on 4G; it opens from the US and Portugal.

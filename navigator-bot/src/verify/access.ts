@@ -19,6 +19,7 @@ export type Barrier =
   | "login" // a national-ID login (UAE Pass, Qatari ID)
   | "session_token" // no CAPTCHA, but needs a page session token: permission first
   | "terms" // no technical barrier; the terms or the owner don't allow programs
+  | "geo_block" // the site refuses connections from Bangladesh
   | "none";
 
 export interface RegisterAccess {
@@ -60,11 +61,12 @@ export const ACCESS: Readonly<Record<string, RegisterAccess>> = {
     },
   },
   pt: {
-    // The register itself blocks Bangladesh (5 Dec 2026); the EU's VIES check works from here.
-    barrier: ["recaptcha", "terms"],
+    // The register and the EU's e-Justice search refuse Bangladesh (5 Dec 2026). VIES opens, but its disclaimer
+    // allows only businesses checking trading partners and forbids passing its data on.
+    barrier: ["geo_block", "recaptcha", "terms"],
     authorizedRoute: {
-      en: "The European Commission's VIES check has a public API: review its terms, then the bot can check Portuguese VAT numbers (NIPC) itself.",
-      bn: "ইউরোপীয় কমিশনের VIES যাচাইয়ের একটি সর্বজনীন API আছে: এর শর্ত পর্যালোচনা করলে বট নিজেই পর্তুগালের ভ্যাট নম্বর (NIPC) যাচাই করতে পারবে।",
+      en: "None from Bangladesh. A paid company-data service in Portugal, or someone in Portugal opening the certidão permanente with the company's access code.",
+      bn: "বাংলাদেশ থেকে নেই। পর্তুগালের টাকা দিয়ে নেওয়া কোম্পানি-তথ্যসেবা, অথবা পর্তুগালে থাকা কেউ কোম্পানির অ্যাক্সেস কোড দিয়ে certidão permanente খুলে দেখা।",
     },
   },
   la: {

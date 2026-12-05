@@ -965,3 +965,4 @@ Citation-precision or wording points found in the final independent check and no
 - **Open:**
   - A search by CR National Number (unified number) is not yet tried live.
   - Whether ZATCA shows a struck-off CR as not registered.
+- **ZATCA's terms (read 5 Dec 2026):** the lookup's disclaimer forbids using the data "for marketing, promotion, data analysis or exploited for selling purposes" and says ZATCA isn't responsible for its accuracy. A worker checking an employer fits; the bot guides only. The text is in `sources/zatca-vat-lookup-2026-12.md`.

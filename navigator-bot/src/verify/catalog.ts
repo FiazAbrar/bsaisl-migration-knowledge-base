@@ -434,51 +434,25 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     id: "pt",
     name: { en: "Portugal", bn: "পর্তুগাল" },
     aliases: ["portugal", "portugel", "lisbon", "পর্তুগাল"],
-    mode: "guided",
-    // The commercial register (conservatoria.justica.gov.pt) refuses connections from Bangladesh, on home
-    // broadband and on 4G (5 Dec 2026), though it opens from the US and Portugal. The EU's VIES check opens
-    // from Bangladesh with no login or CAPTCHA and shows a Portuguese company's name and address.
-    official: [
-      {
-        authority: {
-          en: "European Commission: VIES VAT number check (works from Bangladesh)",
-          bn: "ইউরোপীয় কমিশন: VIES ভ্যাট নম্বর যাচাই (বাংলাদেশ থেকে খোলে)",
-        },
-        url: "https://ec.europa.eu/taxation_customs/vies/#/vat-validation",
-        steps: {
-          en: [
-            "Find the company's NIPC (tax number, 9 digits) on your contract or job offer, or ask the agency for it.",
-            "Under Member State, choose PT-Portugal, type the 9 digits and press Verify.",
-            "Check that the name and town shown match your contract.",
-          ],
-          bn: [
-            "চুক্তিপত্র বা চাকরির অফারে কোম্পানির NIPC (কর নম্বর, ৯ সংখ্যা) খুঁজুন, না পেলে এজেন্সির কাছে চান।",
-            "Member State-এ PT-Portugal বেছে নিন, ৯ সংখ্যা লিখে Verify চাপুন।",
-            "দেখানো নাম ও শহর আপনার চুক্তিপত্রের সাথে মিলিয়ে দেখুন।",
-          ],
-        },
-        goodResult: {
-          en: '"Yes, valid VAT number", with the same company name and address as your contract. "Invalid" doesn\'t always mean fake: a business not registered for EU VAT may not show.',
-          bn: '"Yes, valid VAT number", আর চুক্তিপত্রের মতো একই কোম্পানির নাম ও ঠিকানা। "Invalid" মানেই ভুয়া নয়: ইইউ ভ্যাটে নিবন্ধিত নয় এমন ব্যবসা না-ও দেখাতে পারে।',
-        },
-        whyManual: {
-          en: "We haven't yet reviewed the EU's terms for letting the bot use this check itself.",
-          bn: "বট নিজে এই যাচাই ব্যবহার করতে পারবে কি না, সে বিষয়ে ইইউ-এর শর্ত আমরা এখনো পর্যালোচনা করিনি।",
-        },
-      },
-    ],
+    mode: "fallback",
+    // No official check works from Bangladesh (5 Dec 2026): the commercial register (conservatoria.justica.gov.pt)
+    // refuses Bangladesh on broadband and 4G, and the EU's e-Justice company search blocks the country. The EU's
+    // VIES VAT check opens, but its disclaimer allows only businesses checking trading partners and forbids
+    // passing its data on, so neither the bot nor a worker should use it for this.
     fallback: {
       en: [
-        "Portugal's own commercial register (the certidão permanente, conservatoria.justica.gov.pt) blocks connections from Bangladesh. Someone in Portugal can open it with the company's access code (código de acesso).",
+        "Portugal's company register (conservatoria.justica.gov.pt) and the EU's company search (e-Justice) both block connections from Bangladesh, so no official check works from here.",
+        "Ask the agency for the company's certidão permanente access code (código de acesso). Someone in Portugal can open it on the register and check that the company's name and NIPC (9 digits) match your contract.",
         BMET_LETTER.en,
       ],
       bn: [
-        "পর্তুগালের নিজস্ব বাণিজ্যিক রেজিস্টার (certidão permanente, conservatoria.justica.gov.pt) বাংলাদেশ থেকে খোলে না। পর্তুগালে থাকা কেউ কোম্পানির অ্যাক্সেস কোড (código de acesso) দিয়ে এটি খুলতে পারেন।",
+        "পর্তুগালের কোম্পানি রেজিস্টার (conservatoria.justica.gov.pt) আর ইইউ-এর কোম্পানি সার্চ (e-Justice) দুটোই বাংলাদেশ থেকে খোলে না, তাই এখান থেকে কোনো সরকারি যাচাই চলে না।",
+        "এজেন্সির কাছে কোম্পানির certidão permanente-এর অ্যাক্সেস কোড (código de acesso) চান। পর্তুগালে থাকা কেউ রেজিস্টারে এটি খুলে দেখতে পারেন কোম্পানির নাম ও NIPC (৯ সংখ্যা) আপনার চুক্তিপত্রের সাথে মেলে কি না।",
         BMET_LETTER.bn,
       ],
     },
     evidence:
-      "research/europe.md § Portugal; VIES test (EDP, S.A., 500697256) and register block from Bangladesh on 5 Dec 2026",
+      "research/europe.md § Portugal; register and e-Justice blocks from Bangladesh, VIES disclaimer read, 5 Dec 2026",
     checkedOn: "2026-12-05",
   },
   {
