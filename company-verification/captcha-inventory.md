@@ -47,7 +47,8 @@ The countries:
   - Authorized route: InfoCamere's paid service.
 - **Portugal** (No. 9)
   - Barrier: reCAPTCHA.
-  - On 5 Dec 2026 the whole conservatoria.justica.gov.pt site refused our Bangladesh connection ("The page cannot be displayed"), but opened from the US and Portugal. To check: does it open in Bangladesh on mobile data?
+  - The whole conservatoria.justica.gov.pt site refuses connections from Bangladesh ("The page cannot be displayed"), on home broadband and on 4G (5 Dec 2026). It opens from the US and Portugal.
+  - The bot now sends people to the EU's VIES VAT check instead. It opens from Bangladesh with no login or CAPTCHA; for EDP's NIPC 500697256 it showed "Yes, valid VAT number", "EDP, S.A." and the Lisbon address. VIES has a public API: a terms review could let the bot check it itself.
   - Authorized route: the company's access code for the *certidão permanente*.
 - **Laos** (No. 12)
   - Barrier: the terms. Its data service is for state agencies only.
@@ -103,7 +104,7 @@ The countries:
 After the Saudi Ministry of Commerce search turned out to need a Nafath login, every page the bot sends people to was opened from Bangladesh (the built-in browser, a home connection).
 - **Hidden login found:** UAE, Abu Dhabi Tahaqaq (UAE PASS). Taken out of the bot's steps.
 - **Moved:** Mauritius, to onlinesearch.mns.global. The bot now accepts screenshots from both addresses.
-- **Refused from Bangladesh:** Portugal's certidão permanente page (see above).
+- **Refused from Bangladesh:** Portugal's certidão permanente page, on broadband and 4G. Replaced with the EU's VIES check (see Portugal above).
 - **Searched with no login, results seen:** Italy (Registro Imprese free search: name, town, activity, "Registrata"), Russia (EGRUL by INN), Bahrain (Sijilat: CR, name, dates, status), Laos (eBRS list), Saudi Arabia (ZATCA VAT check, by Angkon).
 - **Page opened with no login, search not tried:** Laos NED, Russia Transparent Business, Qatar QFC (now at eservices.qfc.qa), Mauritius (the search hung in our browser).
 - **CAPTCHA before the search, so not seen past it:** Kuwait (AWS WAF), Oman (image), Malaysia (reCAPTCHA), Dubai (hCaptcha). A person needs to run one search on each to rule out a login after the CAPTCHA.

@@ -60,10 +60,11 @@ export const ACCESS: Readonly<Record<string, RegisterAccess>> = {
     },
   },
   pt: {
-    barrier: ["recaptcha"],
+    // The register itself blocks Bangladesh (5 Dec 2026); the EU's VIES check works from here.
+    barrier: ["recaptcha", "terms"],
     authorizedRoute: {
-      en: "The certidão permanente opens with the company's access code: the agency gives it to the worker.",
-      bn: "কোম্পানির অ্যাক্সেস কোড দিয়ে certidão permanente খোলে: এজেন্সি কোডটি কর্মীকে দেবে।",
+      en: "The European Commission's VIES check has a public API: review its terms, then the bot can check Portuguese VAT numbers (NIPC) itself.",
+      bn: "ইউরোপীয় কমিশনের VIES যাচাইয়ের একটি সর্বজনীন API আছে: এর শর্ত পর্যালোচনা করলে বট নিজেই পর্তুগালের ভ্যাট নম্বর (NIPC) যাচাই করতে পারবে।",
     },
   },
   la: {

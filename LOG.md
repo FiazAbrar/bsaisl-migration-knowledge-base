@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Portugal employer check: EU VIES instead of the blocked register · agent for Angkon-Dutta-Joy
+
+- **Found:** Portugal's commercial register (conservatoria.justica.gov.pt) refuses connections from Bangladesh. Angkon confirmed it on 4G; it opens from the US and Portugal.
+- **Done:** the bot's Portugal steps now use the European Commission's VIES VAT check. It opens from Bangladesh with no login or CAPTCHA. It shows the name and address for a company's NIPC; tested with EDP, S.A. (500697256). The blocked register moved to the fallback, with the BMET permission-letter check. Guard test added; `company-verification/captcha-inventory.md` updated.
+- **Checked by:** 363 tests pass, lint clean; VIES searched live from Bangladesh.
+- **Open:** review the VIES API terms; if allowed, the bot can check Portuguese and other EU VAT numbers itself.
+
 ## 2026-12-05 · Hidden-login check of every page the bot sends people to · agent for Angkon-Dutta-Joy
 
 - **Why:** the Saudi company search turned out to need a Saudi ID login. Every other "search it yourself" page needed the same test.

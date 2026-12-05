@@ -435,37 +435,51 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     name: { en: "Portugal", bn: "পর্তুগাল" },
     aliases: ["portugal", "portugel", "lisbon", "পর্তুগাল"],
     mode: "guided",
+    // The commercial register (conservatoria.justica.gov.pt) refuses connections from Bangladesh, on home
+    // broadband and on 4G (5 Dec 2026), though it opens from the US and Portugal. The EU's VIES check opens
+    // from Bangladesh with no login or CAPTCHA and shows a Portuguese company's name and address.
     official: [
       {
         authority: {
-          en: "Commercial register (Conservatória, Portuguese Ministry of Justice): certidão permanente",
-          bn: "বাণিজ্যিক রেজিস্টার (Conservatória, পর্তুগালের বিচার মন্ত্রণালয়): certidão permanente",
+          en: "European Commission: VIES VAT number check (works from Bangladesh)",
+          bn: "ইউরোপীয় কমিশন: VIES ভ্যাট নম্বর যাচাই (বাংলাদেশ থেকে খোলে)",
         },
-        url: "https://conservatoria.justica.gov.pt/empresa/certidoes/consulta-de-certidao-permanente-de-empresa-ou-pessoa-coletiva",
+        url: "https://ec.europa.eu/taxation_customs/vies/#/vat-validation",
         steps: {
           en: [
-            "Ask the employer or agency for the company's certidão permanente access code (código de acesso).",
-            "Type the code on the page.",
-            "Check that the company's name and NIPC (9 digits) match your contract.",
+            "Find the company's NIPC (tax number, 9 digits) on your contract or job offer, or ask the agency for it.",
+            "Under Member State, choose PT-Portugal, type the 9 digits and press Verify.",
+            "Check that the name and town shown match your contract.",
           ],
           bn: [
-            "নিয়োগকর্তা বা এজেন্সির কাছে কোম্পানির certidão permanente-এর অ্যাক্সেস কোড (código de acesso) চান।",
-            "পেজে কোডটি লিখুন।",
-            "কোম্পানির নাম ও NIPC (9 সংখ্যা) আপনার চুক্তিপত্রের সাথে মিলিয়ে দেখুন।",
+            "চুক্তিপত্র বা চাকরির অফারে কোম্পানির NIPC (কর নম্বর, ৯ সংখ্যা) খুঁজুন, না পেলে এজেন্সির কাছে চান।",
+            "Member State-এ PT-Portugal বেছে নিন, ৯ সংখ্যা লিখে Verify চাপুন।",
+            "দেখানো নাম ও শহর আপনার চুক্তিপত্রের সাথে মিলিয়ে দেখুন।",
           ],
         },
         goodResult: {
-          en: "The certificate opens and shows the same company name and NIPC as your contract.",
-          bn: "সনদটি খুলবে এবং আপনার চুক্তিপত্রের মতো একই কোম্পানির নাম ও NIPC দেখাবে।",
+          en: '"Yes, valid VAT number", with the same company name and address as your contract. "Invalid" doesn\'t always mean fake: a business not registered for EU VAT may not show.',
+          bn: '"Yes, valid VAT number", আর চুক্তিপত্রের মতো একই কোম্পানির নাম ও ঠিকানা। "Invalid" মানেই ভুয়া নয়: ইইউ ভ্যাটে নিবন্ধিত নয় এমন ব্যবসা না-ও দেখাতে পারে।',
         },
         whyManual: {
-          en: "Only someone with the company's access code can open it. The public company search has a Google check (reCAPTCHA), and the site blocked our test computer.",
-          bn: "কোম্পানির অ্যাক্সেস কোড থাকলে তবেই এটি খোলা যায়। সাধারণ কোম্পানি সার্চে Google যাচাই (reCAPTCHA) আছে, আর সাইটটি আমাদের পরীক্ষার কম্পিউটার আটকে দিয়েছে।",
+          en: "We haven't yet reviewed the EU's terms for letting the bot use this check itself.",
+          bn: "বট নিজে এই যাচাই ব্যবহার করতে পারবে কি না, সে বিষয়ে ইইউ-এর শর্ত আমরা এখনো পর্যালোচনা করিনি।",
         },
       },
     ],
-    evidence: "research/europe.md § Portugal",
-    checkedOn: "2026-12-04",
+    fallback: {
+      en: [
+        "Portugal's own commercial register (the certidão permanente, conservatoria.justica.gov.pt) blocks connections from Bangladesh. Someone in Portugal can open it with the company's access code (código de acesso).",
+        BMET_LETTER.en,
+      ],
+      bn: [
+        "পর্তুগালের নিজস্ব বাণিজ্যিক রেজিস্টার (certidão permanente, conservatoria.justica.gov.pt) বাংলাদেশ থেকে খোলে না। পর্তুগালে থাকা কেউ কোম্পানির অ্যাক্সেস কোড (código de acesso) দিয়ে এটি খুলতে পারেন।",
+        BMET_LETTER.bn,
+      ],
+    },
+    evidence:
+      "research/europe.md § Portugal; VIES test (EDP, S.A., 500697256) and register block from Bangladesh on 5 Dec 2026",
+    checkedOn: "2026-12-05",
   },
   {
     id: "iq",
