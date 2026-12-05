@@ -18,6 +18,31 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Employer check: Belarus switched on; names in another alphabet no longer flagged · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **Belarus (No. 19 destination in 2026):** new source `by-grp`, the tax ministry's State Register of Payers. It searches by UNP (taxpayer number) through the public REST API the ministry documents in its own app. The user gave the go-ahead on sanctions.
+    - Status values seen live on 5 Dec: Действующий (active), В процессе ликвидации (distressed), Ликвидирован (closed).
+    - A UNP with no payer comes back as HTTP 400 "Нет данных по запросу" and is read as "not in the register", not as an outage.
+    - The register's name search is behind a CAPTCHA, so it is never called.
+  - **Fix for every country:** when a number is found and the person also sent a name in another alphabet, the names are no longer compared. Before, "Belaruskali" against "ОАО Беларуськалий" would have been a red flag ("number belongs to a company with a different name"). Now the reply asks the person to compare the registered name with their letter.
+    - New `mainScript` and `sameScript` in `core/match.ts`.
+    - The same applies to Greek names in Cyprus.
+  - **Top 20 live now:** 5 countries (Singapore, Maldives, Cambodia, Cyprus, Belarus), plus France.
+- **Where:**
+  - `navigator-bot/src/verify/sources/by-grp.ts`, `sources.ts`, `service.ts`, `answer.ts`, `core/match.ts`;
+  - `test/verify/source-by-grp.test.ts` and its fixtures;
+  - `company-verification/hard-countries.md` and the status image.
+- **Checked by:**
+  - all 322 tests pass, including the contract test for the new source;
+  - `verify:health` live from Dhaka: all 6 sources OK;
+  - typecheck and lint clean.
+- **Open:**
+  - Jordan: cookie support.
+  - Serbia and Mongolia: bulk loads.
+  - Fiji: written approval.
+  - Screenshot reading for the CAPTCHA countries.
+
 ## 2026-12-05 · Employer check: Maldives, Cambodia and Cyprus switched on; list of what the hard countries need · agent for Angkon-Dutta-Joy
 
 - **Done:**

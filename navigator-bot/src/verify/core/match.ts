@@ -254,6 +254,42 @@ export function isSearchableName(text: string): boolean {
   return cleanName(t).core.join("").length >= 3;
 }
 
+const SCRIPTS: [string, RegExp][] = [
+  ["latin", /\p{Script=Latin}/gu],
+  ["cyrillic", /\p{Script=Cyrillic}/gu],
+  ["greek", /\p{Script=Greek}/gu],
+  ["arabic", /\p{Script=Arabic}/gu],
+  ["thaana", /\p{Script=Thaana}/gu],
+  ["khmer", /\p{Script=Khmer}/gu],
+  ["lao", /\p{Script=Lao}/gu],
+  ["thai", /\p{Script=Thai}/gu],
+  ["bengali", /\p{Script=Bengali}/gu],
+  ["cjk", /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/gu],
+];
+
+/** The alphabet most of a name's letters are in ("latin", "cyrillic"…), or undefined with no letters. */
+export function mainScript(text: string): string | undefined {
+  let best: string | undefined;
+  let most = 0;
+  for (const [script, re] of SCRIPTS) {
+    const n = text.match(re)?.length ?? 0;
+    if (n > most) {
+      most = n;
+      best = script;
+    }
+  }
+  return best;
+}
+
+/**
+ * Whether two names can be compared letter by letter: written mostly in the same alphabet. "Belaruskali"
+ * against "ОАО Беларуськалий" can't be, and comparing them would wrongly call them different names.
+ */
+export function sameScript(a: string, b: string): boolean {
+  const sa = mainScript(a);
+  return sa !== undefined && sa === mainScript(b);
+}
+
 const RANK: Record<Band, number> = { exact: 3, strong: 2, possible: 1, none: 0 };
 export function bandRank(band: Band): number {
   return RANK[band];

@@ -15,7 +15,7 @@
  */
 import { TtlCache } from "./core/cache.ts";
 import { findNumber } from "./core/ids.ts";
-import { bandRank, matchName } from "./core/match.ts";
+import { bandRank, matchName, sameScript } from "./core/match.ts";
 import { type CountryInfo, detectCountry, SOURCES, sourcesFor, supportedCountries } from "./sources.ts";
 import type {
   Candidate,
@@ -140,8 +140,11 @@ export class VerifyService {
         reasons: ["number_matches"],
       }));
       const top = hits[0];
-      // A company that hid its details has no name to compare: its status decides (unknown).
-      const nameCheck = top?.name && name ? bestNameMatch(name, top).band : undefined;
+      // A company that hid its details has no name to compare: its status decides (unknown). A name in
+      // another alphabet can't be compared either (the person is then asked to compare it with their letter).
+      const comparable =
+        top?.name && name && [top.name, ...(top.formerNames ?? [])].some((n) => sameScript(name, n));
+      const nameCheck = comparable && name && top ? bestNameMatch(name, top).band : undefined;
       return {
         sourceId: m.id,
         searchedBy,

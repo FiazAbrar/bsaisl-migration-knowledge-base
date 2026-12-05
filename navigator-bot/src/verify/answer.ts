@@ -192,11 +192,11 @@ export function renderResult(result: CheckResult, manifests: readonly SourceMani
   );
   if (result.verdict === "found_active" && chosenSource?.foundCaveat)
     parts.push(chosenSource.foundCaveat[lang]);
-  // Checked by number with no name: the person must compare the registered name with their letter.
-  const byNumberOnly =
-    result.sources.some((s) => s.searchedBy === "number") &&
-    !result.request.nameLatin &&
-    !result.request.nameLocal;
+  // Checked by number with no name to compare (none sent, or one in another alphabet): the person must
+  // compare the registered name with their letter.
+  const byNumberOnly = result.sources.some(
+    (s) => s.searchedBy === "number" && s.outcome === "match" && !s.nameCheck,
+  );
   const spellingDiffers =
     result.sources.some((s) => s.searchedBy === "number" && s.nameCheck === "strong") &&
     result.verdict === "found_active";

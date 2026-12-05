@@ -8,6 +8,7 @@ Status on 5 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-
 - **Maldives** (No. 4): Business Registry search. Switched on 5 Dec; the registry is being told (email 3).
 - **Cambodia** (No. 13): Ministry of Commerce search. Switched on 5 Dec; the ministry is being told (email 4).
 - **Cyprus** (No. 18): Registrar of Companies search. Its disclaimer sets no limit on reuse.
+- **Belarus** (No. 19): the tax ministry's State Register of Payers, by UNP (taxpayer number) only. Switched on 5 Dec after BRAC's go-ahead on sanctions. Its name search is behind a CAPTCHA, so it isn't used: the worker needs the employer's UNP.
 - Outside the top 20: **France**.
 
 ## Close: free data, needs building
@@ -23,10 +24,6 @@ Status on 5 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-
 - **Mongolia** (No. 20)
   - **Needs:** the same as Serbia: load GASR's open data file into our database. About a week.
   - **Who:** us.
-- **Belarus** (No. 19)
-  - **Blocker:** Belarus is under EU, UK and US sanctions.
-  - **Needs:** a yes or no from BRAC on querying a free Belarus government register. The source itself is small (a tax-ministry register).
-  - **Who:** BRAC management or legal.
 - **Fiji** (No. 16)
   - **Blocker:** the terms forbid reuse "without the prior written approval of the Government". The search also needs cookies.
   - **Needs:** written approval (email 5), then cookie support (shared with Jordan).

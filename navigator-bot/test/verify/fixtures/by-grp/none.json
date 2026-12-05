@@ -1,0 +1,7 @@
+{
+  "timestamp": "2026-12-05T14:52:14.753+00:00",
+  "status": 400,
+  "error": "Bad Request",
+  "message": "Нет данных по запросу",
+  "path": "/data"
+}
