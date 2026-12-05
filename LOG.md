@@ -29,7 +29,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Where:** `navigator-bot/src/conversation/check-flow.ts`, tests in `navigator-bot/test/conversation/check-flow.test.ts`.
 - **Checked by:** 371 tests pass, typecheck and lint clean. 201527252G searched live: Seatrium (SG) Pte. Ltd., Registered.
 - **Open:**
-  - Whether `EMPLOYER_CHECK=on` is set on Render is still unconfirmed; without it the chat check never runs.
+  - `EMPLOYER_CHECK=on` on Render: Angkon confirmed it is set (6 Dec 2026).
   - The Maldives brand-name false red flag.
 
 ## 2026-12-06 · Bot document checks: fee cap, working hours, passport, no receipt · agent for Angkon-Dutta-Joy
