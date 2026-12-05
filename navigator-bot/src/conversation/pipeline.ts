@@ -9,6 +9,7 @@
  * A photo, screenshot or PDF goes to the document check (src/docs/flow.ts) when it is on.
  */
 
+import { evidenceState, openEvidence } from "../docs/evidence.ts";
 import type { DocFlow, IncomingFile } from "../docs/flow.ts";
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
@@ -213,6 +214,7 @@ export class Conversation {
     const { text: safeCaption, masked } = maskPersonal(caption);
     const kb = this.deps.kb();
     const guide = user.country && kb.guide(user.country) ? user.country : undefined;
+    const expected = openEvidence(user.checkFlow);
     const answer = await flow.handle({
       channel: msg.channel,
       userKey: msg.userKey,
@@ -220,8 +222,14 @@ export class Conversation {
       file,
       ...(safeCaption ? { caption: safeCaption } : {}),
       ...(guide ? { guide } : {}),
+      ...(expected ? { expected } : {}),
       ...(opts.progress ? { progress: opts.progress } : {}),
     });
+    if (answer.evidence !== undefined)
+      await store.setCheckFlow(
+        msg.userKey,
+        answer.evidence ? { ...evidenceState(answer.evidence, lang) } : null,
+      );
     // History keeps a one-line note and the reply (company details only), never the file.
     await store.addTurn(
       msg.userKey,

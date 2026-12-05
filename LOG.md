@@ -18,6 +18,43 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Employer check: CAPTCHA countries handled by the person's own search plus screenshot check · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **Decision:** the bot does not solve or get around CAPTCHAs: no solving services, AI solvers or browser tricks. That breaks the registers' terms and the CAPTCHA providers' terms, and risks our server being blocked for every country. Company-check firms (OpenCorporates, Kyckr, Dun & Bradstreet) use official APIs or licences, not CAPTCHA solving. Full reasoning: `company-verification/captcha-inventory.md`.
+  - **The person searches, the bot checks the screenshot:** for registers only a person can use (Saudi Arabia, Kuwait, UAE, Italy, Portugal, Mauritius, Russia, Malaysia, Romania, Oman, Bahrain, Laos):
+    - **Chat:** "check company" now covers these countries. Before, it offered only the ones the bot searches itself. The bot gives the official page and steps, then asks for a screenshot of the result. A job offer or contract from one of these countries does the same.
+    - **Session:** the bot keeps the company's country, name and number for 24 hours. Nothing about the person is kept.
+    - **The screenshot is checked for three things:** the official website, the status, and whether it is the same company (by number, else by name; names in different alphabets go to the person to compare). A different company is a red flag.
+    - **Countries the bot can search itself:** it also searches the register again, which catches an edited screenshot.
+  - **API:**
+    - `POST /api/v1/verify` with `needs_your_step`, and `/document` for such a job offer, now return `evidence.token`. The token is signed (HMAC-SHA256), valid for 24 hours, and nothing is stored on the server.
+    - Sending the screenshot to `/api/v1/document` with `evidenceToken` returns a `comparison`. A forged token gets 400; an expired one gets 410.
+    - `GET /api/v1/countries` now shows each register's barrier and its authorized route (`access`).
+  - **CAPTCHA inventory:** `navigator-bot/src/verify/access.ts` and the doc.
+    - Image CAPTCHA: Saudi Arabia, Romania, Oman, Russia.
+    - AWS WAF puzzle: Kuwait.
+    - reCAPTCHA: Italy (Enterprise), Portugal, Malaysia.
+    - hCaptcha and a UAE Pass login: UAE.
+    - Cloudflare Turnstile: Mauritius.
+  - **Retries:** the document reader now retries twice, explicitly. The register client already retries once.
+  - **Logs:** each document log now shows whether an evidence session was opened or answered, and the comparison result.
+- **Where:**
+  - `navigator-bot/src/docs/evidence.ts` (new), `src/docs/assess.ts`, `src/docs/flow.ts`, `src/conversation/check-flow.ts`, `src/conversation/pipeline.ts`, `src/web/verify-api.ts`, `src/verify/access.ts` (new), `src/app.ts`, `src/server.ts`;
+  - `test/docs/evidence.test.ts`;
+  - `company-verification/captcha-inventory.md`.
+- **Checked by:**
+  - 359 tests pass (15 new), covering the whole flow in the chat and through the API. Typecheck and lint are clean.
+  - Live with Haiku 5.5:
+    - A Saudi job offer opened a session.
+    - An Arabic Ministry of Commerce screenshot was matched as the same company by CR number, with the official site confirmed and the "منتهي" (expired) status flagged.
+    - The same screenshot against another CR number was flagged as a different company.
+- **Tried and dropped:** CAPTCHA solving of any kind, for the reasons above.
+- **Open:**
+  - The chat check works only if `EMPLOYER_CHECK=on` on Render.
+  - Authorized routes, each turning a country into a live automatic one: Wathq for Saudi Arabia (email 2), MOCI for Qatar (email 1), MNS for Mauritius (email 6), SSM for Malaysia (email 7), TAMM for Abu Dhabi.
+  - Not yet tried with real phone screenshots from the Saudi, Kuwait or UAE pages.
+
 ## 2026-12-05 · Bot reads photos, screenshots and PDFs of job papers · agent for Angkon-Dutta-Joy
 
 - **Done:**

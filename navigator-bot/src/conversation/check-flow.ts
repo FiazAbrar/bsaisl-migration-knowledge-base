@@ -7,9 +7,15 @@
  * Personal-number masking normally removes anything shaped like an NID or passport number. While the person
  * is answering "what is the company's number?", a valid company number for that country is kept
  * (keepSpans); everything else is still masked. Each check is counted against GUARD_CHECKS_PER_DAY.
+ *
+ * Countries whose register only a person can search (a CAPTCHA or a login: Saudi Arabia, Kuwait, UAE…):
+ * the bot gives the official page and steps and asks for a screenshot of the result, which the document
+ * check then reads and compares (src/docs/evidence.ts). The bot never touches those CAPTCHAs.
  */
+import { EVIDENCE_ASK, evidenceState } from "../docs/evidence.ts";
 import type { Guard } from "../guard/guard.ts";
 import type { Channel, MemoryStore, UserRecord } from "../memory/store.ts";
+import type { CountryCatalogEntry } from "../verify/catalog-types.ts";
 import {
   type CountryInfo,
   findNumber,
@@ -19,6 +25,7 @@ import {
   renderResult,
   type VerifyService,
 } from "../verify/index.ts";
+import { effectiveMode, lookup } from "../verify/lookup.ts";
 
 const EXPIRE_MS = 30 * 60_000;
 
@@ -118,6 +125,7 @@ const T = {
     cancelled: "OK, I stopped the company check. Ask me anything else.",
     limit: "You've reached today's limit of company checks. Please try again tomorrow.",
     failed: "Sorry, the check didn't work. Please try again in a few minutes.",
+    withYourHelp: "With your help (you search the official page, I check your screenshot):",
   },
   bn: {
     askCountry: (list: string) =>
@@ -138,11 +146,16 @@ const T = {
     cancelled: "ঠিক আছে, কোম্পানি যাচাই বন্ধ করলাম। অন্য কিছু জানতে চাইলে লিখুন।",
     limit: "আজকের কোম্পানি যাচাইয়ের সীমা শেষ। দয়া করে আগামীকাল আবার চেষ্টা করুন।",
     failed: "দুঃখিত, যাচাই করা গেল না। কয়েক মিনিট পরে আবার চেষ্টা করুন।",
+    withYourHelp: "আপনার সাহায্যে (আপনি সরকারি পেজে খুঁজবেন, আমি আপনার স্ক্রিনশট যাচাই করব):",
   },
 };
 
 export interface CheckFlowDeps {
   verifier: VerifyService;
+  /** With the catalogue, countries only a person can search are guided step by step (and a screenshot). */
+  catalog?: readonly CountryCatalogEntry[];
+  /** Whether screenshots can be read (DOC_READING); without it the guided steps don't ask for one. */
+  readsScreenshots?: boolean;
   store: MemoryStore;
   guard: Guard;
   now?: () => number;
@@ -203,6 +216,8 @@ export class CheckFlow {
     if (!state || restart) {
       const country = this.deps.verifier.detectCountry(turn.text);
       if (country) return this.askNumber(turn, country);
+      const guided = this.guidedCountry(turn.text);
+      if (guided) return this.guide(turn, guided);
       await this.save(turn.userKey, { step: "country", lang: turn.lang, at: this.now() });
       return t.askCountry(list);
     }
@@ -215,6 +230,8 @@ export class CheckFlow {
 
     if (state.step === "country") {
       const country = this.deps.verifier.detectCountry(turn.text);
+      const guided = country ? undefined : this.guidedCountry(turn.text);
+      if (guided) return this.guide(turn, guided);
       if (!country) return this.miss(turn, state, t.notSupported(list));
       return this.askNumber(turn, country);
     }
@@ -328,10 +345,46 @@ export class CheckFlow {
   }
 
   private countryList(lang: Lang): string {
-    return this.deps.verifier
-      .countries()
-      .map((c) => c.name[lang])
-      .join(", ");
+    const auto = this.deps.verifier.countries().map((c) => c.name[lang]);
+    const guided = this.guidedCountries().map((c) => c.name[lang]);
+    const t = T[lang];
+    return guided.length ? `${auto.join(", ")}. ${t.withYourHelp} ${guided.join(", ")}` : auto.join(", ");
+  }
+
+  /** Countries whose official search only a person can use (CAPTCHA, login), with steps to give. */
+  private guidedCountries(): CountryCatalogEntry[] {
+    const { catalog, verifier } = this.deps;
+    return (catalog ?? []).filter(
+      (e) => (e.official?.length ?? 0) > 0 && effectiveMode(e, verifier) === "guided",
+    );
+  }
+
+  private guidedCountry(text: string): CountryCatalogEntry | undefined {
+    const lower = text.normalize("NFC").toLowerCase();
+    return this.guidedCountries().find((c) =>
+      c.aliases.some((alias) => {
+        const a = alias.normalize("NFC").toLowerCase();
+        return /[ঀ-৿]/.test(a)
+          ? lower.includes(a)
+          : new RegExp(`(^|[^\\p{L}])${a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^\\p{L}]|$)`, "u").test(
+              lower,
+            );
+      }),
+    );
+  }
+
+  /** A country only a person can search: the official page and steps, then (if on) "send a screenshot". */
+  private async guide(turn: CheckTurn, entry: CountryCatalogEntry): Promise<string> {
+    const { catalog, verifier } = this.deps;
+    const res = await lookup(verifier, catalog ?? [], { country: entry.id }, turn.lang);
+    if (!this.deps.readsScreenshots) {
+      await this.save(turn.userKey, null);
+      return res.message;
+    }
+    await this.deps.store.setCheckFlow(turn.userKey, {
+      ...evidenceState({ country: entry.id }, turn.lang, this.now()),
+    });
+    return `${res.message}\n\n${EVIDENCE_ASK[turn.lang]}`;
   }
 
   private acceptsLocalScript(country: string): boolean {

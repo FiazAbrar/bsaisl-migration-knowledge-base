@@ -5,6 +5,11 @@
  *   POST /api/v1/document    a photo, screenshot or PDF (multipart "file", or JSON base64) → what was read,
  *                            the checks, a risk level and a ready-made message (src/docs). The file is sent
  *                            to the AI provider and never stored or logged.
+ *
+ * Countries only a person can search (CAPTCHA, login): /verify and /document answer "needs_your_step" with
+ * the official page and an `evidence.token` (signed, 24 hours). The person searches; the caller sends their
+ * screenshot to /document with `evidenceToken`, and gets back whether it is the same company, on the
+ * official site, and active (src/docs/evidence.ts). The bot never touches those CAPTCHAs.
  *   GET  /api/v1/countries   every destination and what can be checked there (automatic, guided, fallback)
  *   GET  /api/v1/sources     every register: switched on or not, terms reviewed, paused or not
  *   GET  /api/v1/openapi.json
@@ -20,8 +25,10 @@ import type { Context, Hono } from "hono";
 import { bodyLimit } from "hono/body-limit";
 import { z } from "zod";
 import { assess } from "../docs/assess.ts";
+import { type Expected, issueToken, readToken } from "../docs/evidence.ts";
 import { type DocReader, type DocReading, READABLE_TYPES, readableType } from "../docs/reader.ts";
 import { describeError, logger } from "../ops/logger.ts";
+import { ACCESS } from "../verify/access.ts";
 import type { CountryCatalogEntry } from "../verify/catalog-types.ts";
 import { effectiveMode, findCountry, lookup, UnknownCountryError } from "../verify/lookup.ts";
 import type { VerifyService } from "../verify/service.ts";
@@ -41,6 +48,8 @@ export interface VerifyApiOptions {
   now?: () => number;
   /** Document reading (POST /api/v1/document); without it that route answers 503. */
   docs?: { reader: DocReader; maxBytes: number };
+  /** Signs evidence tokens for person-only registers; without it no tokens are issued. */
+  evidenceSecret?: string;
 }
 
 const BODY_MAX = 4096;
@@ -63,6 +72,7 @@ const DocumentJson = z.object({
   country: z.string().max(60).optional(),
   caption: z.string().max(500).optional(),
   lang: z.enum(["en", "bn"]).optional(),
+  evidenceToken: z.string().max(2000).optional(),
 });
 
 /** The reading as the API returns it: the model's free-text notes are left out (they may name people). */
@@ -140,7 +150,7 @@ class Quota {
 
 function problem(
   c: Context,
-  status: 400 | 401 | 404 | 413 | 415 | 429 | 500 | 503,
+  status: 400 | 401 | 404 | 410 | 413 | 415 | 429 | 500 | 503,
   title: string,
   detail?: string,
 ) {
@@ -159,6 +169,18 @@ function problem(
 
 export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
   const quota = new Quota(opts.perMinute, opts.perDay, opts.now ?? Date.now);
+  const clock = opts.now ?? Date.now;
+  const secret = opts.evidenceSecret;
+  /** An evidence session for a person-only register: a token for the caller to send back with the screenshot. */
+  const evidenceFor = (expected: Expected) =>
+    secret
+      ? {
+          evidence: {
+            ...issueToken(secret, expected, clock()),
+            next: "Have the person search the official page, then POST their screenshot to /api/v1/document with this evidenceToken.",
+          },
+        }
+      : {};
 
   // Say the encoding: without it some clients (Windows PowerShell 5.1) read the Bangla as Latin-1.
   app.use("/api/v1/*", async (c, next) => {
@@ -199,6 +221,7 @@ export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
           mode: effectiveMode(e, opts.verifier),
           sources,
           official: e.official ?? [],
+          ...(ACCESS[e.id] ? { access: ACCESS[e.id] } : {}),
           checkedOn: e.checkedOn,
         };
       }),
@@ -261,7 +284,15 @@ export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
           { api: "verify", key: c.get("apiKeyName" as never), country: res.country.id, verdict: res.verdict },
           "Employer check via API",
         );
-        return c.json({ requestId: c.res.headers.get("X-Request-Id"), ...res });
+        const evidence =
+          res.verdict === "needs_your_step"
+            ? evidenceFor({
+                country: res.country.id,
+                ...(body.number?.trim() ? { number: body.number.trim().slice(0, 40) } : {}),
+                ...(body.name?.trim() ? { name: body.name.trim().slice(0, 160) } : {}),
+              })
+            : {};
+        return c.json({ requestId: c.res.headers.get("X-Request-Id"), ...res, ...evidence });
       } catch (err) {
         if (err instanceof UnknownCountryError) return problem(c, 404, "Unknown country");
         logger.error({ err: (err as Error).message }, "Employer check API failed");
@@ -281,7 +312,12 @@ export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
       const type = c.req.header("content-type") ?? "";
       let data: Uint8Array;
       let mediaType: string;
-      let fields: { country?: string | undefined; caption?: string | undefined; lang?: string | undefined };
+      let fields: {
+        country?: string | undefined;
+        caption?: string | undefined;
+        lang?: string | undefined;
+        evidenceToken?: string | undefined;
+      };
       try {
         if (/^multipart\/form-data/i.test(type)) {
           const form = await c.req.parseBody();
@@ -290,7 +326,12 @@ export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
           data = new Uint8Array(await file.arrayBuffer());
           mediaType = file.type;
           const str = (v: unknown) => (typeof v === "string" ? v : undefined);
-          fields = { country: str(form.country), caption: str(form.caption), lang: str(form.lang) };
+          fields = {
+            country: str(form.country),
+            caption: str(form.caption),
+            lang: str(form.lang),
+            evidenceToken: str(form.evidenceToken),
+          };
         } else if (/json/i.test(type)) {
           const parsed = DocumentJson.safeParse(await c.req.json());
           if (!parsed.success)
@@ -312,6 +353,16 @@ export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
       const country = fields.country?.trim();
       if (country && !findCountry(country, opts.catalog))
         return problem(c, 404, "Unknown country", "See GET /api/v1/countries for the countries covered.");
+      let expected: Expected | undefined;
+      if (fields.evidenceToken) {
+        const check = secret ? readToken(secret, fields.evidenceToken, clock()) : undefined;
+        if (!check?.ok) {
+          return check?.ok === false && check.reason === "expired"
+            ? problem(c, 410, "Evidence token expired", "Start again with /api/v1/verify.")
+            : problem(c, 400, "Invalid evidence token");
+        }
+        expected = check.expected;
+      }
       try {
         const { reading } = await docs.reader.read({
           data,
@@ -323,10 +374,13 @@ export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
           catalog: opts.catalog,
           lang,
           ...(country ? { countryHint: country } : {}),
+          ...(expected ? { expected } : {}),
         });
         logger.info(
           {
             api: "document",
+            ...(expected ? { evidence: "answered", comparison: assessment.comparison } : {}),
+            ...(assessment.evidence ? { evidence: "opened" } : {}),
             key: c.get("apiKeyName" as never),
             kind: assessment.kind,
             risk: assessment.risk,
@@ -338,6 +392,7 @@ export function registerVerifyApi(app: Hono, opts: VerifyApiOptions): void {
           requestId: c.res.headers.get("X-Request-Id"),
           reading: publicReading(reading),
           ...assessment,
+          ...(assessment.evidence ? evidenceFor(assessment.evidence) : {}),
         });
       } catch (err) {
         logger.error({ err: describeError(err) }, "Document check API failed");
@@ -389,7 +444,7 @@ const OPENAPI = {
         responses: {
           "200": {
             description:
-              "verdict: found_active | red_flag | cannot_confirm | cannot_check | needs_your_step; reason; country.mode: automatic | guided | fallback | coming_soon | not_researched; every source searched (result.sources), official pages, other advice (fallback) and a ready-made message",
+              "verdict: found_active | red_flag | cannot_confirm | cannot_check | needs_your_step; reason; country.mode: automatic | guided | fallback | coming_soon | not_researched; every source searched (result.sources), official pages, other advice (fallback) and a ready-made message. With needs_your_step: evidence {token, expiresAt} for the person's screenshot (POST /api/v1/document)",
           },
           "400": { description: "Invalid request (problem+json)" },
           "401": { description: "Missing or unknown API key" },
@@ -415,6 +470,10 @@ const OPENAPI = {
                   country: { type: "string", description: "Country to assume if the document shows none" },
                   caption: { type: "string", description: "What the person wrote with it (context only)" },
                   lang: { type: "string", enum: ["en", "bn"], default: "en" },
+                  evidenceToken: {
+                    type: "string",
+                    description: "From a needs_your_step answer: compares this screenshot with that company",
+                  },
                 },
               },
             },
@@ -428,6 +487,7 @@ const OPENAPI = {
                   country: { type: "string" },
                   caption: { type: "string" },
                   lang: { type: "string", enum: ["en", "bn"], default: "en" },
+                  evidenceToken: { type: "string" },
                 },
               },
             },
@@ -436,9 +496,10 @@ const OPENAPI = {
         responses: {
           "200": {
             description:
-              "reading (kind, legible, country, websiteShown, companies, job, payments, sign codes); kind; risk: low | medium | high | unknown; checks [{id, outcome: ok | warning | red_flag | could_not_check, text}]; registry (the /verify answer, if a register was searched); message",
+              "reading (kind, legible, country, websiteShown, companies, job, payments, sign codes); kind; risk: low | medium | high | unknown; checks [{id, outcome: ok | warning | red_flag | could_not_check, text}]; registry (the /verify answer, if a register was searched); evidence {token, expiresAt} when only a person can search the register; comparison (same_number | same_name | similar_name | different_name | different_number | not_comparable | nothing_shown) when an evidenceToken was sent; message",
           },
           "400": { description: "Invalid request" },
+          "410": { description: "Evidence token expired" },
           "413": { description: "File too large" },
           "415": { description: "Unsupported file type" },
           "503": { description: "Document reading is off" },

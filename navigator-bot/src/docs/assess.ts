@@ -6,7 +6,11 @@
  * - a register screenshot: is the web address the official register's, what does the status say, has the
  *   licence expired;
  * - any document naming the employer: the employer is looked up in the official register where the bot can
- *   (src/verify/lookup.ts), or the person gets the official page and steps where only a person can;
+ *   (src/verify/lookup.ts), or the person gets the official page and steps where only a person can, and is
+ *   asked to send a screenshot of their own search (src/docs/evidence.ts);
+ * - a screenshot sent for such a search: is it the same company as asked about (number, else name). In those
+ *   countries the person's own search is the register check, so the bot doesn't look it up again; where the
+ *   bot can search, it does, which also catches an edited screenshot;
  * - money: fees to a person's own account, cash, any fee at all (get a receipt);
  * - warning signs the reader saw (a visit visa for a job, pressure to pay fast, edits).
  *
@@ -24,6 +28,7 @@ import {
 } from "../verify/lookup.ts";
 import type { VerifyService } from "../verify/service.ts";
 import type { Lang } from "../verify/types.ts";
+import { type Comparison, compareWithExpected, EVIDENCE_ASK, type Expected } from "./evidence.ts";
 import type { DocReading } from "./reader.ts";
 
 export type CheckOutcome = "ok" | "warning" | "red_flag" | "could_not_check";
@@ -44,6 +49,10 @@ export interface DocAssessment {
   checks: DocCheck[];
   /** The register lookup for the employer, when one ran (the same shape as POST /api/v1/verify). */
   registry?: LookupResponse;
+  /** Only a person can search this register: the company their screenshot should show (an evidence session). */
+  evidence?: Expected;
+  /** This was a screenshot for an open evidence session: how it compared with the company asked about. */
+  comparison?: Comparison["outcome"];
   /** The reply for the person, in their language (Markdown). */
   message: string;
 }
@@ -97,6 +106,16 @@ const T = {
     registryNone: "This country has no public company search we can use. See below for what to do instead.",
     registryDown: "The official register didn't answer just now. Please try again later.",
     registryHeading: "**Register check:**",
+    same: "It is the same company you asked about.",
+    differentNumber: (shown: string, asked: string) =>
+      `The screenshot shows number ${shown}, but the company you asked about has ${asked}. It may be a different company: ask the agency why.`,
+    differentName: (shown: string, asked: string) =>
+      `The screenshot shows "${shown}", but the company you asked about is "${asked}". It may be a different company: ask the agency why.`,
+    similarName: (shown: string, asked: string) =>
+      `The name is close but not the same ("${shown}" and "${asked}"). Compare it word by word with your papers.`,
+    notComparable: (asked: string) =>
+      `I can't compare the names (different alphabets). Check that this is the company on your papers: ${asked}.`,
+    nothingShown: "I couldn't see a company name or number in the screenshot.",
     personalAccount:
       "Money is to be paid into a person's own account. Pay fees only to the licensed agency's bank account, and get a receipt in the agency's name.",
     cash: "Money is to be paid in cash. Pay only by bank to the licensed agency, and get a receipt.",
@@ -157,6 +176,16 @@ const T = {
     registryNone: "এই দেশে আমরা ব্যবহার করতে পারি এমন কোম্পানি খোঁজার ব্যবস্থা নেই। এর বদলে কী করবেন, নিচে দেখুন।",
     registryDown: "সরকারি নিবন্ধন তালিকা এখন সাড়া দেয়নি। পরে আবার চেষ্টা করুন।",
     registryHeading: "**নিবন্ধন তালিকায় যাচাই:**",
+    same: "এটি আপনি যে কোম্পানির কথা জিজ্ঞেস করেছিলেন, সেই কোম্পানিই।",
+    differentNumber: (shown: string, asked: string) =>
+      `স্ক্রিনশটে নম্বর ${shown} দেখা যাচ্ছে, কিন্তু আপনি যে কোম্পানির কথা জিজ্ঞেস করেছিলেন তার নম্বর ${asked}। এটি অন্য কোম্পানি হতে পারে: এজেন্সির কাছে কারণ জানতে চান।`,
+    differentName: (shown: string, asked: string) =>
+      `স্ক্রিনশটে "${shown}" দেখা যাচ্ছে, কিন্তু আপনি জিজ্ঞেস করেছিলেন "${asked}"-এর কথা। এটি অন্য কোম্পানি হতে পারে: এজেন্সির কাছে কারণ জানতে চান।`,
+    similarName: (shown: string, asked: string) =>
+      `নাম কাছাকাছি, কিন্তু এক নয় ("${shown}" আর "${asked}")। আপনার কাগজের সঙ্গে প্রতিটি শব্দ মিলিয়ে দেখুন।`,
+    notComparable: (asked: string) =>
+      `নাম দুটি ভিন্ন বর্ণমালায়, তাই মেলাতে পারছি না। এটি আপনার কাগজের কোম্পানি কি না দেখুন: ${asked}।`,
+    nothingShown: "স্ক্রিনশটে কোম্পানির নাম বা নম্বর দেখা যাচ্ছে না।",
     personalAccount:
       "টাকা একজন ব্যক্তির নিজের অ্যাকাউন্টে দিতে বলা হয়েছে। ফি শুধু লাইসেন্সপ্রাপ্ত এজেন্সির ব্যাংক অ্যাকাউন্টে দিন, আর এজেন্সির নামে রসিদ নিন।",
     cash: "টাকা নগদে দিতে বলা হয়েছে। শুধু ব্যাংকের মাধ্যমে লাইসেন্সপ্রাপ্ত এজেন্সিকে দিন, আর রসিদ নিন।",
@@ -268,6 +297,8 @@ export interface AssessOptions {
   lang: Lang;
   /** A country to assume when the document doesn't show one (the country the person asked about). */
   countryHint?: string;
+  /** An open evidence session: the company the person was asked to search for (src/docs/evidence.ts). */
+  expected?: Expected;
   now?: () => Date;
 }
 
@@ -287,12 +318,14 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
 
   const entry =
     (reading.country ? findCountry(reading.country, catalog) : undefined) ??
+    (opts.expected ? findCountry(opts.expected.country, catalog) : undefined) ??
     (opts.countryHint ? findCountry(opts.countryHint, catalog) : undefined);
   const company = mainCompany(reading);
   const name = clean(company?.name);
   const nameLocal = clean(company?.nameLocal);
   const number = clean(company?.number, 40);
   const status = clean(company?.status, 60);
+  let comparison: Comparison | undefined;
 
   if (reading.kind === "id_document") add("id_document", "warning", t.idDoc);
 
@@ -312,6 +345,24 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
       const good = entry?.official?.[0]?.goodResult[lang];
       add("status", "warning", `${t.statusUnknown(status ?? "")}${good ? ` ${t.goodResult(good)}` : ""}`);
     } else add("status", "red_flag", t.statusBad(status ?? meaning));
+
+    // The person's own search for an open session: is it the company they asked about?
+    if (opts.expected) {
+      comparison = compareWithExpected(opts.expected, {
+        name: name ?? undefined,
+        nameLocal: nameLocal ?? undefined,
+        number: number ?? undefined,
+      });
+      const c = comparison;
+      if (c.outcome === "same_number" || c.outcome === "same_name") add("same_company", "ok", t.same);
+      else if (c.outcome === "different_number")
+        add("same_company", "red_flag", t.differentNumber(c.shown, c.asked));
+      else if (c.outcome === "different_name")
+        add("same_company", "red_flag", t.differentName(c.shown, c.asked));
+      else if (c.outcome === "similar_name") add("same_company", "warning", t.similarName(c.shown, c.asked));
+      else if (c.outcome === "not_comparable") add("same_company", "warning", t.notComparable(c.asked));
+      else if (c.outcome === "nothing_shown") add("same_company", "warning", t.nothingShown);
+    }
   }
 
   // An expired licence or registration, on any document.
@@ -326,7 +377,17 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
   if (EMPLOYER_KINDS.has(reading.kind) && !name && !nameLocal && !number) {
     add("employer_details", "warning", t.noEmployer);
   }
-  if ((EMPLOYER_KINDS.has(reading.kind) || reading.kind === "registry_result") && entry && (name || number)) {
+  // A register screenshot from a country only a person can search IS the register check: don't send them back.
+  const selfSearched =
+    reading.kind === "registry_result" &&
+    entry !== undefined &&
+    effectiveMode(entry, service) !== "automatic";
+  if (
+    (EMPLOYER_KINDS.has(reading.kind) || reading.kind === "registry_result") &&
+    entry &&
+    (name || number) &&
+    !selfSearched
+  ) {
     try {
       registry = await lookup(
         service,
@@ -372,7 +433,13 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
           ...(status ? { status } : {}),
         }
       : undefined;
-  return finish(reading, opts, checks, entry, shownCompany, registry);
+  // Only a person can search here: open an evidence session for the company on this document.
+  const evidence: Expected | undefined =
+    registry?.verdict === "needs_your_step" && entry
+      ? { country: entry.id, ...(name ? { name } : {}), ...(number ? { number } : {}) }
+      : undefined;
+  const done = finish(reading, opts, checks, entry, shownCompany, registry, evidence);
+  return comparison ? { ...done, comparison: comparison.outcome } : done;
 }
 
 function finish(
@@ -382,6 +449,7 @@ function finish(
   entry: CountryCatalogEntry | undefined,
   company: DocAssessment["company"],
   registry: LookupResponse | undefined,
+  evidence?: Expected,
 ): DocAssessment {
   const { lang } = opts;
   const t = T[lang];
@@ -407,6 +475,7 @@ function finish(
   // The register's own answer already says what a register check doesn't prove; else our short note.
   const showRegistry = registry !== undefined && registry.verdict !== "found_active";
   if (showRegistry) parts.push(`${t.registryHeading}\n${registry.message}`);
+  if (evidence) parts.push(EVIDENCE_ASK[lang]);
   if (reading.kind === "registry_result") parts.push(t.screenshotNote);
   if (reading.legible && !showRegistry) parts.push(t.notProof);
   parts.push(t.help(HELP[lang]));
@@ -419,6 +488,7 @@ function finish(
     ...(company ? { company } : {}),
     checks,
     ...(registry ? { registry } : {}),
+    ...(evidence ? { evidence } : {}),
     message: parts.join("\n\n"),
   };
 }

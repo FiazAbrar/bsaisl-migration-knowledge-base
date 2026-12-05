@@ -101,7 +101,9 @@ export async function buildApp({
       ? new DocFlow({ reader: docReader, verifier, catalog: CATALOG, guard, maxBytes: config.docs.maxBytes })
       : undefined;
   const checkFlow =
-    config.employerCheck.enabled && verifier ? new CheckFlow({ verifier, store, guard }) : undefined;
+    config.employerCheck.enabled && verifier
+      ? new CheckFlow({ verifier, store, guard, catalog: CATALOG, readsScreenshots: Boolean(docReader) })
+      : undefined;
   const conversation = new Conversation({
     kb: () => kb.current,
     store,

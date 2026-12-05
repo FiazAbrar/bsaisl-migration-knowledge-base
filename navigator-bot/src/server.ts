@@ -18,6 +18,7 @@ import { secureHeaders } from "hono/secure-headers";
 import type { Bot } from "./channels/bot.ts";
 import { TELEGRAM_PATH } from "./channels/telegram-setup.ts";
 import { BOT_ROOT, type Config } from "./config.ts";
+import { evidenceSecret } from "./docs/evidence.ts";
 import type { DocReader } from "./docs/reader.ts";
 import { type Guard, MAX_CHARS } from "./guard/guard.ts";
 import type { KbService } from "./kb/service.ts";
@@ -152,6 +153,7 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
       perMinute: config.verifyApi.perMinute,
       perDay: config.verifyApi.perDay,
       ...(deps.docReader ? { docs: { reader: deps.docReader, maxBytes: config.docs.maxBytes } } : {}),
+      evidenceSecret: evidenceSecret(config.userHashSecret),
     });
   }
 

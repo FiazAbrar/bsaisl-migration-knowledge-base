@@ -166,6 +166,8 @@ export class AiDocReader implements DocReader {
       ],
       temperature: 0,
       maxOutputTokens: 1500,
+      // Two retries with back-off on rate limits and provider errors; the timeout covers all of them.
+      maxRetries: 2,
       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
     });
     return { reading: result.output, costUsd: costOf(result.providerMetadata) };

@@ -13,6 +13,7 @@ import { describeError, logger } from "../ops/logger.ts";
 import type { CountryCatalogEntry } from "../verify/catalog-types.ts";
 import type { VerifyService } from "../verify/service.ts";
 import { assess, type DocAssessment } from "./assess.ts";
+import type { Expected } from "./evidence.ts";
 import type { DocReader, ReadableType } from "./reader.ts";
 
 export interface IncomingFile {
@@ -31,6 +32,8 @@ export interface DocTurn {
   caption?: string;
   /** The guide the person chose earlier ("saudi-arabia"), used when the document shows no country. */
   guide?: string;
+  /** An open evidence session: the company the person was asked to search for themselves. */
+  expected?: Expected;
   progress?: (text: string) => Promise<void>;
 }
 
@@ -47,6 +50,8 @@ export interface DocAnswer {
   /** A short line for the conversation history (no personal data). */
   note: string;
   assessment?: DocAssessment;
+  /** The evidence session after this document: a new one to open, null to close the open one. */
+  evidence?: Expected | null;
 }
 
 const T = {
@@ -112,6 +117,7 @@ export class DocFlow {
         catalog: this.deps.catalog,
         lang: turn.lang,
         ...(countryHint ? { countryHint } : {}),
+        ...(turn.expected ? { expected: turn.expected } : {}),
       });
       logger.info(
         {
@@ -120,10 +126,19 @@ export class DocFlow {
           risk: assessment.risk,
           country: assessment.country?.id,
           checks: assessment.checks.map((c) => `${c.id}:${c.outcome}`).join(","),
+          ...(assessment.evidence ? { evidence: "opened" } : {}),
+          ...(assessment.comparison ? { evidence: "answered", comparison: assessment.comparison } : {}),
         },
         "Document checked",
       );
-      return { text: assessment.message, note: t.note(assessment.kind, assessment.risk), assessment };
+      // A screenshot answers the open session; a document from a country only a person can search opens one.
+      const evidence = assessment.evidence ?? (assessment.comparison ? null : undefined);
+      return {
+        text: assessment.message,
+        note: t.note(assessment.kind, assessment.risk),
+        assessment,
+        ...(evidence !== undefined ? { evidence } : {}),
+      };
     } catch (err) {
       logger.warn({ err: describeError(err), channel: turn.channel }, "Reading a document failed");
       await refund();
