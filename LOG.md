@@ -18,6 +18,17 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Employer check: a brand name with the right number is no longer a red flag · agent for Angkon-Dutta-Joy
+
+- **Why:** the blind test found that the Maldives number C-0024/1988 with "Dhiraagu" (the brand of DHIVEHI RAAJJEYGE GULHUN Plc) gave a red flag. People often type a brand or short name.
+- **Done:**
+  - A typed name that differs completely from the registered name for that number is now "couldn't confirm", not a red flag. It is still never "found".
+  - New wording, English and Bangla: it shows the registered name. If the papers show that name, the person may have typed a brand name; if they show another name, don't pay (the borrowed-number trick).
+  - On a document the name is printed, not typed, so a completely different name for its number stays a red flag there.
+- **Where:** `navigator-bot/src/verify/service.ts`, `src/verify/answer.ts`, `src/docs/assess.ts`; tests in `test/verify/` and `test/docs/`.
+- **Checked by:** 372 tests pass, typecheck and lint clean. The Dhiraagu case re-run live: cannot_confirm / number_name_mismatch.
+- **Also:** the combined-verdict rule in `company-verification/build-plan.md` now says the same.
+
 ## 2026-12-06 · Chat employer check starts on everyday wording · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon wrote "company verification for singapore", then "201527252G UEN number". The bot answered from the guide ("I can't verify the company") because the check only started on exact phrases like "check company".
@@ -30,7 +41,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Checked by:** 371 tests pass, typecheck and lint clean. 201527252G searched live: Seatrium (SG) Pte. Ltd., Registered.
 - **Open:**
   - `EMPLOYER_CHECK=on` on Render: Angkon confirmed it is set (6 Dec 2026).
-  - The Maldives brand-name false red flag.
+  - The Maldives brand-name false red flag (fixed in the next entry).
 
 ## 2026-12-06 · Bot document checks: fee cap, working hours, passport, no receipt · agent for Angkon-Dutta-Joy
 

@@ -18,7 +18,10 @@ const T = {
     found: "**Found in the official register, and active.**",
     closed: "**Warning: the register shows this company as closed.**",
     distressed: "**Warning: the register shows this company in liquidation or being closed.**",
-    mismatch: "**Warning: this number belongs to a company with a different name.**",
+    mismatch:
+      "**Couldn't confirm: this number belongs to a company with a completely different name (below).** " +
+      "If your job offer or BMET letter shows the name below, you may have typed a short or brand name. " +
+      "If your papers show another name, don't pay: a real company's number on a letter with another name is a common trick.",
     numberNotFound: "**Warning: no company with this number is in the official register.**",
     numberNotFoundWeak: "**Couldn't confirm: this number wasn't found, but here that isn't proof.**",
     nameNotFound: "**Couldn't confirm: no company with this name was found in the register.**",
@@ -53,7 +56,10 @@ const T = {
     found: "**সরকারি নিবন্ধন তালিকায় পাওয়া গেছে, এবং কোম্পানিটি চালু আছে।**",
     closed: "**সতর্কতা: নিবন্ধন তালিকায় কোম্পানিটি বন্ধ দেখাচ্ছে।**",
     distressed: "**সতর্কতা: নিবন্ধন তালিকায় কোম্পানিটি অবসায়ন বা বন্ধের প্রক্রিয়ায় দেখাচ্ছে।**",
-    mismatch: "**সতর্কতা: এই নম্বরটি অন্য নামের একটি কোম্পানির।**",
+    mismatch:
+      "**নিশ্চিত করা গেল না: এই নম্বরটি সম্পূর্ণ ভিন্ন নামের একটি কোম্পানির (নিচে দেখুন)।** " +
+      "আপনার চাকরির প্রস্তাব বা বিএমইটি চিঠিতে নিচের নামটিই থাকলে হয়তো আপনি কোম্পানির ছোট নাম বা ব্র্যান্ড নাম লিখেছেন। " +
+      "কাগজে অন্য নাম থাকলে টাকা দেবেন না: আসল কোম্পানির নম্বর অন্য নামের চিঠিতে বসানো একটি পরিচিত প্রতারণা।",
     numberNotFound: "**সতর্কতা: সরকারি নিবন্ধন তালিকায় এই নম্বরের কোনো কোম্পানি নেই।**",
     numberNotFoundWeak: "**নিশ্চিত করা গেল না: নম্বরটি পাওয়া যায়নি, তবে এখানে তা প্রমাণ নয়।**",
     nameNotFound: "**নিশ্চিত করা গেল না: এই নামের কোনো কোম্পানি নিবন্ধন তালিকায় পাওয়া যায়নি।**",

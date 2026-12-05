@@ -113,6 +113,16 @@ describe("document checks (assess)", () => {
     expect(a.message).toContain("16135");
   });
 
+  it("a real number printed with a completely different name is a red flag on a document", async () => {
+    const a = await assess(
+      reading({ companies: [company({ name: "Golden Crescent Development Pte Ltd" })] }),
+      opts(),
+    );
+    expect(a.registry).toMatchObject({ verdict: "cannot_confirm", reason: "number_name_mismatch" });
+    expect(ids(a)).toMatchObject({ registry: "red_flag" });
+    expect(a.risk).toBe("high");
+  });
+
   it("flags fees to a personal account and a visit visa for work, without repeating the model's words", async () => {
     const a = await assess(
       reading({

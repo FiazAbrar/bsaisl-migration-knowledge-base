@@ -449,8 +449,11 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
       );
       const v = registry.verdict;
       if (v === "found_active") add("registry", "ok", t.registryOk);
-      else if (v === "red_flag") add("registry", "red_flag", t.registryBad);
-      else if (v === "cannot_confirm") add("registry", "warning", t.registryUnsure);
+      // The name here is printed on the document, not typed: a completely different registered name for
+      // its number is the borrowed-number trick, so it stays a red flag (src/verify/service.ts).
+      else if (v === "red_flag" || registry.reason === "number_name_mismatch") {
+        add("registry", "red_flag", t.registryBad);
+      } else if (v === "cannot_confirm") add("registry", "warning", t.registryUnsure);
       else if (v === "needs_your_step") add("registry", "could_not_check", t.registryManual);
       else if (registry.reason === "source_unavailable") add("registry", "could_not_check", t.registryDown);
       else add("registry", "could_not_check", t.registryNone);

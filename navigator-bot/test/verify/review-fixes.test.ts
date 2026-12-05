@@ -37,13 +37,16 @@ describe("H1: a real number with a different name is never 'found and active'", 
     expect(renderResult(r, [fr], "en")).toContain("under a different name");
   });
 
-  it("number + a completely different name: red flag", async () => {
+  it("number + a completely different name: couldn't confirm (it may be a brand name), never found", async () => {
     const r = await v().check({
       country: "fr",
       number: "380129866",
       nameLatin: "Golden Crescent Development",
     });
-    expect(r).toMatchObject({ verdict: "red_flag", reason: "number_name_mismatch" });
+    expect(r).toMatchObject({ verdict: "cannot_confirm", reason: "number_name_mismatch" });
+    const text = renderResult(r, [fr], "en");
+    expect(text).toContain("brand name");
+    expect(text).toContain("don't pay");
   });
 
   it("number only: found, but the answer asks to compare the registered name with the letter", async () => {

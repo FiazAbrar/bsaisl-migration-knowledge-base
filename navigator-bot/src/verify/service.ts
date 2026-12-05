@@ -4,9 +4,12 @@
  * so the rules are strict about what can produce it:
  *
  * - By number: the number must be in the register. If the person also typed a name, it must match the
- *   registered name closely (exact or a small spelling slip); a different name is a red flag, a partly
- *   different one ("Orange Recruitment" for "ORANGE") is "couldn't confirm". Borrowing a real company's
- *   number is the classic fake-letter trick.
+ *   registered name closely (exact or a small spelling slip) to be "found". A different name is "couldn't
+ *   confirm", never "found": a partly different one ("Orange Recruitment" for "ORANGE") is name_differs, a
+ *   completely different one number_name_mismatch. Not a red flag, because people often type a brand name
+ *   ("Dhiraagu" for DHIVEHI RAAJJEYGE GULHUN Plc); the answer shows the registered name to compare with the
+ *   letter. Borrowing a real company's number is the classic fake-letter trick, so a name printed on a
+ *   document (src/docs/assess.ts) that differs completely is still a red flag there.
  * - By name only: "found" needs exactly one exact match among all the register's results. A near spelling,
  *   several matches, or results cut off after the first page → "couldn't confirm", asking for the number.
  * - Closed or distressed → red flag. A valid number not in the register → red flag. A name not found →
@@ -185,7 +188,7 @@ export class VerifyService {
     if (match) {
       const chosen = match.candidates[0] as Candidate;
       if (match.searchedBy === "number" && match.nameCheck) {
-        if (match.nameCheck === "none") return out("red_flag", "number_name_mismatch", chosen);
+        if (match.nameCheck === "none") return out("cannot_confirm", "number_name_mismatch", chosen);
         if (match.nameCheck === "possible") return out("cannot_confirm", "name_differs", chosen);
       }
       switch (chosen.record.status) {

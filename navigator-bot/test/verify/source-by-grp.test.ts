@@ -74,7 +74,7 @@ describe("Belarus (by-grp)", () => {
 
   it("still compares a name written in the same alphabet", async () => {
     const r = await verifier().check({ country: "by", number: "600122610", nameLocal: "ООО Ромашка" });
-    expect(r.verdict).toBe("red_flag");
+    expect(r.verdict).toBe("cannot_confirm");
     expect(r.reason).toBe("number_name_mismatch");
   });
 });
