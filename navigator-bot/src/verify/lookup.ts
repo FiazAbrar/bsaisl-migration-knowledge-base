@@ -124,7 +124,7 @@ function officialText(checks: OfficialCheck[], lang: Lang, withWhy: boolean): st
     .map((c) => {
       const steps = c.steps[lang].map((s, i) => `${i + 1}. ${s}`).join("\n");
       const why = withWhy ? `\n${t.why} ${c.whyManual[lang]}` : "";
-      return `**${c.authority[lang]}**: ${c.url}\n${steps}\n${t.good} ${c.goodResult[lang]}${why}`;
+      return `**${c.authority[lang]}**${c.url ? `: ${c.url}` : ""}\n${steps}\n${t.good} ${c.goodResult[lang]}${why}`;
     })
     .join("\n\n");
 }

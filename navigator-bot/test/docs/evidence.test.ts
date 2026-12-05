@@ -53,7 +53,6 @@ const CATALOG: CountryCatalogEntry[] = [
       },
       {
         authority: { en: "CR certificate QR code", bn: "CR সনদের QR কোড" },
-        url: "https://mc.gov.sa/ar/mediacenter/News/Pages/25-05-25-01.aspx",
         hosts: ["gov.sa", "business.sa"],
         steps: { en: ["Scan the QR code"], bn: ["QR কোড স্ক্যান করুন"] },
         goodResult: { en: "Active", bn: "Active" },
@@ -288,7 +287,7 @@ describe("the whole workflow in the chat", () => {
     const first = await say(c, "check company");
     expect(first?.text).toContain("Saudi Arabia");
     const steps = await say(c, "Saudi");
-    expect(steps?.text).toContain("mc.gov.sa");
+    expect(steps?.text).toContain("ksavisa.sa");
     expect(steps?.text).toContain(EVIDENCE_ASK.en);
     expect(openEvidence(await state())).toEqual({ country: "sa" });
 
@@ -394,9 +393,14 @@ describe("the whole workflow through the API", () => {
 describe("the real catalogue", () => {
   it("never sends people to a page that needs someone else's ID login (Saudi Commercial-data.aspx: Nafath)", async () => {
     const { CATALOG: REAL } = await import("../../src/verify/catalog.ts");
-    const urls = REAL.flatMap((e) => (e.official ?? []).map((o) => o.url));
+    const urls = REAL.flatMap((e) => (e.official ?? []).flatMap((o) => (o.url ? [o.url] : [])));
     expect(urls.filter((u) => /Commercial-data\.aspx/i.test(u))).toEqual([]);
     const sa = REAL.find((e) => e.id === "sa");
-    expect(sa?.official?.map((o) => new URL(o.url).hostname)).toEqual(["ksavisa.sa", "mc.gov.sa"]);
+    expect(sa?.official?.map((o) => (o.url ? new URL(o.url).hostname : "no link"))).toEqual([
+      "ksavisa.sa",
+      "no link",
+    ]);
+    // A paper check has no link but still needs hosts, to recognise the page its QR code opens.
+    expect(sa?.official?.[1]?.hosts).toContain("gov.sa");
   });
 });

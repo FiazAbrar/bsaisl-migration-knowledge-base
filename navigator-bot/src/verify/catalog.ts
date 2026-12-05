@@ -83,7 +83,7 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
           en: "Ministry of Commerce: the QR code on the employer's commercial registration (CR) certificate",
           bn: "বাণিজ্য মন্ত্রণালয়: নিয়োগকর্তার কমার্শিয়াল রেজিস্ট্রেশন (CR) সনদের QR কোড",
         },
-        url: "https://mc.gov.sa/ar/mediacenter/News/Pages/25-05-25-01.aspx",
+        // No link: the check is the code on the paper. Source: mc.gov.sa/ar/mediacenter/News/Pages/25-05-25-01.aspx
         hosts: ["gov.sa", "business.sa"],
         steps: {
           en: [

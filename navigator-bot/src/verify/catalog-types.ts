@@ -17,8 +17,11 @@ export type CheckMode = "automatic" | "guided" | "fallback" | "not_researched";
 export interface OfficialCheck {
   /** Who runs it, e.g. "Ministry of Commerce (MOCI)". */
   authority: Record<Lang, string>;
-  /** The page the person opens, exactly as given in the research notes. */
-  url: string;
+  /**
+   * The page the person opens, exactly as given in the research notes. Leave it out when the check is on a
+   * paper, not a website (a QR code on a certificate): a link to a news page only confuses people.
+   */
+  url?: string;
   /**
    * Other web addresses this check's result can show (a QR code opens a page elsewhere). "gov.sa" also
    * accepts every address ending in .gov.sa. Used to tell an official page from a fake in a screenshot.

@@ -31,6 +31,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
     - Fallback steps include "don't type a company number on the Ministry's own search" and BMET's free visa check.
     - Saudi's barrier in `access.ts` is now "login" plus "image CAPTCHA".
     - A test makes sure the catalogue can never point to `Commercial-data.aspx` again.
+  - **Follow-up after Angkon's chat test:** the QR check no longer shows a link. The link went to the Ministry's Arabic news article, and mc.gov.sa may not open on phones in Bangladesh. A check's link is now optional for checks done on a paper.
   - **Screenshot check:** any screenshot from an official site now counts as the person's own search, not only register results. A visa-tracker screenshot answers the open session instead of asking for a screenshot again. Official hosts can now include whole domains, so Saudi accepts any address ending in gov.sa.
   - **Saudi guide (`countries/saudi-arabia/doc.md`):** "Check the company exists" (Step 1, Before you pay anyone) and the relative's-visa item 1 rewritten.
     - New sources: the live form (English and Arabic) and the Ministry's 25 May 2025 news on the QR certificate.

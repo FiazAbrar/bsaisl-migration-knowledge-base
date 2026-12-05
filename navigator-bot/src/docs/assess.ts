@@ -249,7 +249,7 @@ export function isOfficialHost(shown: string, official: readonly string[]): bool
 /** The official register hosts for a country: its catalogue pages and its sources' pages. */
 function officialHosts(entry: CountryCatalogEntry, service: VerifyService): string[] {
   const urls = [
-    ...(entry.official ?? []).map((o) => o.url),
+    ...(entry.official ?? []).flatMap((o) => (o.url ? [o.url] : [])),
     ...service.allSources().flatMap((s) => (s.manifest.country === entry.id ? [s.manifest.publicUrl] : [])),
   ];
   const hosts = [
@@ -262,7 +262,7 @@ function officialHosts(entry: CountryCatalogEntry, service: VerifyService): stri
 
 function officialPage(entry: CountryCatalogEntry, service: VerifyService): string | undefined {
   return (
-    entry.official?.[0]?.url ??
+    entry.official?.find((o) => o.url)?.url ??
     service.allSources().find((s) => s.manifest.country === entry.id)?.manifest.publicUrl
   );
 }
