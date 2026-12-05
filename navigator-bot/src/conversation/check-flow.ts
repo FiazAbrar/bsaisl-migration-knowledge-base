@@ -59,6 +59,21 @@ const TRIGGERS = [
   "নিয়োগকর্তা যাচাই",
   "/check",
 ];
+/**
+ * Looser ways to start a check, when nothing else is going on: a short message (not a question) with a
+ * company word and a checking word, e.g. "company verification for singapore", "employer jachai korte chai".
+ */
+const COMPANY_WORD =
+  /\b(company|companies|employer|kompani|kompany|companir|company[rt]?)\b|কোম্পানি|কোম্পানী|নিয়োগকর্তা/u;
+const CHECK_WORD =
+  /\b(check|checking|verify|verification|verified|confirm|jachai|jachay|jachaai|jacai)\b|যাচাই|চেক|ভেরিফাই/u;
+const MAX_LOOSE_WORDS = 10;
+/** Words that name one country's company number: "201527252G UEN" alone starts a Singapore check. */
+const NUMBER_WORDS: Record<string, RegExp> = {
+  sg: /\buen\b/,
+  fr: /\b(siren|siret)\b/,
+  by: /\bunp\b|унп/u,
+};
 const CANCEL = ["cancel", "stop", "exit", "quit", "বাতিল", "থামুন", "বন্ধ"];
 const NO = [
   "no",
@@ -183,14 +198,32 @@ export class CheckFlow {
 
   /** Does this message belong to an employer check: a way to start one, or an answer to its question? */
   wants(text: string, user: UserRecord): boolean {
-    return isTrigger(text) || this.state(user) !== undefined;
+    if (this.state(user) !== undefined) return true;
+    return startsCheck(text) || this.numberStart(text) !== undefined;
   }
 
   /** Ranges of `text` to keep out of personal-number masking: a valid company number at the number step. */
   keepSpans(text: string, user: UserRecord): [number, number][] {
     const state = this.state(user);
-    if (state?.step !== "number" || !state.country) return [];
-    return numberSpans(text, this.formats(state.country));
+    const country = state
+      ? state.step === "number"
+        ? state.country
+        : undefined
+      : this.numberStart(text)?.country.id;
+    return country ? numberSpans(text, this.formats(country)) : [];
+  }
+
+  /** A short message that names a country's number ("UEN") and holds a valid one: start there. */
+  private numberStart(text: string): { country: CountryInfo; number: string } | undefined {
+    const said = normalise(text);
+    if (said.split(" ").length > MAX_LOOSE_WORDS || looksLikeQuestion(text)) return undefined;
+    for (const country of this.deps.verifier.countries()) {
+      const word = NUMBER_WORDS[country.id];
+      if (!word?.test(said)) continue;
+      const number = findNumber(text, this.formats(country.id));
+      if (number) return { country, number };
+    }
+    return undefined;
   }
 
   /**
@@ -214,6 +247,18 @@ export class CheckFlow {
     }
 
     if (!state || restart) {
+      const started = this.numberStart(turn.text);
+      if (started && !isTrigger(turn.text)) {
+        const { country, number } = started;
+        await this.save(turn.userKey, {
+          step: "name",
+          country: country.id,
+          number,
+          lang: turn.lang,
+          at: this.now(),
+        });
+        return `${country.name[turn.lang]}: ${number}\n${t.askName(true)}`;
+      }
       const country = this.deps.verifier.detectCountry(turn.text);
       if (country) return this.askNumber(turn, country);
       const guided = this.guidedCountry(turn.text);
@@ -395,4 +440,15 @@ export class CheckFlow {
 export function isTrigger(text: string): boolean {
   const said = normalise(text);
   return TRIGGERS.some((w) => said === w || said.startsWith(`${w} `));
+}
+
+/**
+ * A way to start a check when none is under way: an exact trigger, or a short message (not a question) with
+ * a company word and a checking word. Not used mid-check, where a company's own name could contain them.
+ */
+export function startsCheck(text: string): boolean {
+  if (isTrigger(text)) return true;
+  const said = normalise(text);
+  if (said.split(" ").length > MAX_LOOSE_WORDS || looksLikeQuestion(text)) return false;
+  return COMPANY_WORD.test(said) && CHECK_WORD.test(said);
 }

@@ -18,6 +18,20 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Chat employer check starts on everyday wording · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon wrote "company verification for singapore", then "201527252G UEN number". The bot answered from the guide ("I can't verify the company") because the check only started on exact phrases like "check company".
+- **Blind test first:** an agent that hadn't seen the work tested the six automatic countries live. All six work through the API (number search reliable; name search only with the full legal name). It found a false red flag in the Maldives (right number plus the brand name "Dhiraagu"), not fixed yet.
+- **Done:**
+  - A short message (up to 10 words, not a question) with a company word and a checking word now starts the check, in English, Banglish and Bangla.
+  - A short message naming a country's number word with a valid number ("UEN", "SIREN", "UNP") starts the check at the name step, with the number kept from masking.
+  - Mid-check, only the exact phrases restart it, so a company name containing "check" isn't mistaken for a restart.
+- **Where:** `navigator-bot/src/conversation/check-flow.ts`, tests in `navigator-bot/test/conversation/check-flow.test.ts`.
+- **Checked by:** 371 tests pass, typecheck and lint clean. 201527252G searched live: Seatrium (SG) Pte. Ltd., Registered.
+- **Open:**
+  - Whether `EMPLOYER_CHECK=on` is set on Render is still unconfirmed; without it the chat check never runs.
+  - The Maldives brand-name false red flag.
+
 ## 2026-12-06 · Bot document checks: fee cap, working hours, passport, no receipt · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon's test job offer (Saudi, Tk 4,80,000, 10 hours a day, passport kept, no receipt) was read correctly, but the bot only flagged the personal-account payment and paying before documents.

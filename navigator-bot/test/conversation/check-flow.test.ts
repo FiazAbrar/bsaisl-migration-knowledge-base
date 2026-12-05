@@ -1,6 +1,6 @@
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { TestModeAnswerer } from "../../src/conversation/answerer.ts";
-import { CheckFlow, isTrigger } from "../../src/conversation/check-flow.ts";
+import { CheckFlow, isTrigger, startsCheck } from "../../src/conversation/check-flow.ts";
 import { MESSAGES } from "../../src/conversation/i18n.ts";
 import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
 import { maskPersonal, REMOVED } from "../../src/conversation/safeguards.ts";
@@ -67,6 +67,42 @@ describe("employer check flow", () => {
     expect(isTrigger("Check company France!")).toBe(true);
     expect(isTrigger("কোম্পানি যাচাই")).toBe(true);
     expect(isTrigger("what is the company check cost in saudi")).toBe(false);
+  });
+
+  it("also starts on looser wording, but not on questions or long messages", () => {
+    expect(startsCheck("company verification for singapore")).toBe(true);
+    expect(startsCheck("employer jachai korte chai")).toBe(true);
+    expect(startsCheck("Verify this company please")).toBe(true);
+    expect(startsCheck("আমার কোম্পানি যাচাই করতে চাই")).toBe(true);
+    expect(startsCheck("how do I verify a company?")).toBe(false);
+    expect(startsCheck("my company is good")).toBe(false);
+    expect(startsCheck("please check the salary")).toBe(false);
+    expect(
+      startsCheck(
+        "my brother works in a company in france and they want to check his papers before he leaves",
+      ),
+    ).toBe(false);
+  });
+
+  it("starts from 'company verification for <country>' and from a number named by its label", async () => {
+    const c = conversation();
+    const r1 = await c.handle(msg("company verification for france"));
+    expect(r1?.text).toContain("SIREN");
+
+    const d = conversation();
+    user = `${user}-b`;
+    const r2 = await d.handle(msg("380129866 SIREN number"));
+    expect(r2?.text).toContain("380129866");
+    expect(r2?.text).toContain("company's name");
+    const r3 = await d.handle(msg("skip"));
+    expect(r3?.text).toContain("Found in the official register, and active");
+  });
+
+  it("a bare number without its label word is not a check", async () => {
+    const c = conversation();
+    const r = await c.handle(msg("380129866"));
+    expect(r?.text ?? "").not.toContain("company's name");
+    expect((await store.get(user))?.checkFlow ?? null).toBeNull();
   });
 
   it("walks country → number → name → result, and says 'checking…' first", async () => {
