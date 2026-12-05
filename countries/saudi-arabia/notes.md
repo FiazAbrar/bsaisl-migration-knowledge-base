@@ -937,3 +937,16 @@ Citation-precision or wording points found in the final independent check and no
 - Clearance/smart-card fee: B0102 (Dhaka Tribune, Dec 2024, "free") is superseded by BMET's 2026 citizen charter (B0096, Tk 250). Need to know lines removed; Tk 250 added to the fee list (the list now sums to the quoted ~Tk 19,800).
 - Tk 1.65 lakh cap: added an official source, Bangladesh Bank survey Jan 2019, Table 5.1 (KR0001); the cap includes air fare, passport, health and related fees (KR0002). Open: is there a newer ministry order?
 - "Before the skill test, passport and ticket" (lines on genuine company visa costs) reworded to "plus the skill test and passport", pointing to Who pays what for the ticket.
+
+## Company check changed: the Ministry of Commerce search needs a Saudi ID (5 Dec 2026, rows CV0001-CV0006)
+
+- **What changed:** the service page (`mc-cr-query-service`, A0098/A0127) still says "search by establishment name or unified national number". The live form (`Commercial-data.aspx`, last modified 09/04/2026) now asks only for an "Identity Number" (Arabic: ادخل رقم الهوية) and a verification code [CV0001, CV0002].
+- **Tested from Bangladesh on a phone, 5 Dec:** typing a 10-digit number and the code showed "Nafath Code 94". The form starts a Nafath login (Saudi Arabia's national digital ID app) for whoever holds that ID. A worker can't use it.
+  - It is also unsafe to send people there: a company number starting with 2 has the iqama format, so a stranger may get the login request.
+- **Doc fix:** in Step 1, Before you pay anyone, "Check the company exists" now uses the QR code on the new one-page CR certificate (MC news, 25 May 2025) [CV0003-CV0005], the gov.sa address check [CV0006] and the visa check on ksavisa.sa (Step 7) [B0075]. The relative's-visa item 1 points there too. A0098, A0099 and A0127 are no longer cited.
+- **Also:** the CR extract (مستخرج سجل تجاري) on the Saudi Business Center opens only through Nafath (MC service sID=33). Wathq is paid and needs a Saudi account holder.
+- **ksavisa.sa track-application** still opens from Bangladesh without a login (5 Dec): application/visa number + passport (or the inviter's ID, iqama or CR) + an image CAPTCHA.
+- **Open (in the doc as Need to know):**
+  - which address the CR QR opens, and whether it shows suspended or struck-off status;
+  - whether any public page shows a CR's status without a Saudi ID.
+- **Still to fix:** global/dalal-scams fact S0204 describes the old search. Its doc sentence (line 91, "a Saudi visa whose company cannot be found…") is still true as a warning sign, but its source row is stale.

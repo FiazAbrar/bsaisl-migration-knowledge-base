@@ -45,14 +45,19 @@ const CATALOG: CountryCatalogEntry[] = [
     mode: "guided",
     official: [
       {
-        authority: { en: "Ministry of Commerce", bn: "বাণিজ্য মন্ত্রণালয়" },
-        url: "https://mc.gov.sa/en/eservices/Pages/Commercial-data.aspx",
-        steps: {
-          en: ["Type the CR number", "Type the letters (CAPTCHA)"],
-          bn: ["CR নম্বর লিখুন", "অক্ষর লিখুন"],
-        },
-        goodResult: { en: "Active", bn: "Active" },
+        authority: { en: "KSA Visa: Track Application", bn: "KSA Visa: Track Application" },
+        url: "https://ksavisa.sa/track-application",
+        steps: { en: ["Type the visa number"], bn: ["ভিসা নম্বর লিখুন"] },
+        goodResult: { en: "A work visa", bn: "কাজের ভিসা" },
         whyManual: { en: "CAPTCHA", bn: "CAPTCHA" },
+      },
+      {
+        authority: { en: "CR certificate QR code", bn: "CR সনদের QR কোড" },
+        url: "https://mc.gov.sa/ar/mediacenter/News/Pages/25-05-25-01.aspx",
+        hosts: ["gov.sa", "business.sa"],
+        steps: { en: ["Scan the QR code"], bn: ["QR কোড স্ক্যান করুন"] },
+        goodResult: { en: "Active", bn: "Active" },
+        whyManual: { en: "Nafath login", bn: "নাফাথ লগইন" },
       },
     ],
     evidence: "test",
@@ -70,7 +75,7 @@ function reading(over: Partial<DocReading> = {}): DocReading {
     kind: "registry_result",
     legible: true,
     country: "sa",
-    websiteShown: "https://mc.gov.sa/ar/eservices/Pages/Commercial-data.aspx",
+    websiteShown: "https://qr.mc.gov.sa/cr/7001234567",
     companies: [],
     job: {
       title: "",
@@ -168,6 +173,30 @@ describe("assess with an evidence session", () => {
     expect(a.comparison).toBe("same_number");
     expect(a.risk).toBe("low");
     expect(a.message).not.toContain(EVIDENCE_ASK.en);
+  });
+
+  it("a visa-tracker screenshot (ksavisa.sa) answers the session instead of asking again", async () => {
+    const a = await assess(
+      reading({ kind: "visa", websiteShown: "ksavisa.sa/track-application", companies: [company()] }),
+      { ...opts(), expected: { country: "sa", number: "1010123456" } },
+    );
+    expect(a.registry).toBeUndefined();
+    expect(a.evidence).toBeUndefined();
+    expect(ids(a)).toMatchObject({ official_site: "ok", same_company: "ok" });
+    expect(a.message).not.toContain(EVIDENCE_ASK.en);
+  });
+
+  it("a QR page on any .gov.sa address is official; a look-alike is not", async () => {
+    const ok = await assess(
+      reading({ websiteShown: "https://verify.saudibusiness.gov.sa/x", companies: [company()] }),
+      opts(),
+    );
+    expect(ids(ok).official_site).toBe("ok");
+    const fake = await assess(
+      reading({ websiteShown: "https://mc-gov-sa.com/cr", companies: [company()] }),
+      opts(),
+    );
+    expect(ids(fake).official_site).toBe("red_flag");
   });
 
   it("a screenshot of a different company is a red flag", async () => {
@@ -358,6 +387,16 @@ describe("the whole workflow through the API", () => {
   it("lists each register's barrier", async () => {
     const res = await a.request("/api/v1/countries", { headers: auth });
     const body = (await res.json()) as { countries: { id: string; access?: { barrier: string[] } }[] };
-    expect(body.countries.find((c) => c.id === "sa")?.access?.barrier).toEqual(["image_captcha"]);
+    expect(body.countries.find((c) => c.id === "sa")?.access?.barrier).toEqual(["login", "image_captcha"]);
+  });
+});
+
+describe("the real catalogue", () => {
+  it("never sends people to a page that needs someone else's ID login (Saudi Commercial-data.aspx: Nafath)", async () => {
+    const { CATALOG: REAL } = await import("../../src/verify/catalog.ts");
+    const urls = REAL.flatMap((e) => (e.official ?? []).map((o) => o.url));
+    expect(urls.filter((u) => /Commercial-data\.aspx/i.test(u))).toEqual([]);
+    const sa = REAL.find((e) => e.id === "sa");
+    expect(sa?.official?.map((o) => new URL(o.url).hostname)).toEqual(["ksavisa.sa", "mc.gov.sa"]);
   });
 });

@@ -45,34 +45,83 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     ],
     guide: "saudi-arabia",
     mode: "guided",
+    // The Ministry of Commerce's company search (mc.gov.sa … Commercial-data.aspx) now starts with a Nafath
+    // login for a Saudi ID or Iqama holder (tested from Bangladesh, 5 Dec 2026): a worker can't use it, and
+    // typing a company number there sends a login request to whoever holds that ID. Never point people to it.
     official: [
       {
-        authority: { en: "Ministry of Commerce (MC)", bn: "বাণিজ্য মন্ত্রণালয় (Ministry of Commerce)" },
-        url: "https://mc.gov.sa/en/eservices/Pages/Commercial-data.aspx",
+        authority: {
+          en: "KSA Visa (Saudi Ministry of Foreign Affairs): Track Application",
+          bn: "KSA Visa (সৌদি পররাষ্ট্র মন্ত্রণালয়): Track Application",
+        },
+        url: "https://ksavisa.sa/track-application",
         steps: {
           en: [
-            "Type the employer's CR number or unified number (starts with 7). If it is not on your papers, ask the agency for it.",
-            "Type the letters from the picture (CAPTCHA) and press Search.",
-            "Check that the company name shown is the same as on your visa and job offer.",
+            "Type the visa number (10 digits) or the application number. Before the visa is issued, ask the agency for the application number.",
+            "Type your own passport number.",
+            "Type the letters from the picture and press Track my application, then View.",
+            "Check the sponsor (employer), the occupation and the visa type: they must be the same as on your job offer and BMET permission letter, and the visa must be a work visa.",
           ],
           bn: [
-            "নিয়োগকর্তার CR নম্বর বা ইউনিফাইড নম্বর (7 দিয়ে শুরু) লিখুন। আপনার কাগজে না থাকলে এজেন্সির কাছে চান।",
-            "ছবির অক্ষরগুলো (CAPTCHA) লিখে Search চাপুন।",
-            "যে কোম্পানির নাম আসে, তা আপনার ভিসা ও চাকরির অফারের নামের সাথে মিলিয়ে দেখুন।",
+            "ভিসা নম্বর (১০ সংখ্যা) বা আবেদন নম্বর লিখুন। ভিসা হওয়ার আগে এজেন্সির কাছে আবেদন নম্বর চান।",
+            "আপনার নিজের পাসপোর্ট নম্বর লিখুন।",
+            "ছবির অক্ষরগুলো লিখে Track my application চাপুন, তারপর View চাপুন।",
+            "স্পনসর (নিয়োগকর্তা), পেশা আর ভিসার ধরন দেখুন: চাকরির অফার ও বিএমইটি অনুমতিপত্রের সাথে মিলতে হবে, আর ভিসাটি কাজের ভিসা হতে হবে।",
           ],
         },
         goodResult: {
-          en: "The company's registration data appear under the same name as on your visa. We have not yet seen the exact status words this page uses; cancelled or expired means the company is not active.",
-          bn: "ভিসার নামের সাথে একই নামে কোম্পানির নিবন্ধনের তথ্য আসবে। এই পেজ স্ট্যাটাস কোন শব্দে দেখায় তা আমরা এখনো দেখিনি; বাতিল (cancelled) বা মেয়াদোত্তীর্ণ (expired) লেখা থাকলে কোম্পানিটি সক্রিয় নয়।",
+          en: "A work visa, with the same sponsor and occupation as on your job offer.",
+          bn: "কাজের ভিসা, আর স্পনসর ও পেশা চাকরির অফারের সাথে একই।",
         },
         whyManual: {
-          en: "A picture check (CAPTCHA) on every search. The paid data service (Wathq) needs an account holder with a Saudi ID or Iqama.",
-          bn: "প্রতিবার খোঁজার সময় ছবির অক্ষর (CAPTCHA) লিখতে হয়। টাকা দিয়ে নেওয়া তথ্যসেবা (Wathq) চালু করতে সৌদি আইডি বা ইকামা থাকা কাউকে লাগে।",
+          en: "A picture check (CAPTCHA) on every search, and it needs your own passport number, which the bot never asks for.",
+          bn: "প্রতিবার খোঁজার সময় ছবির অক্ষর (CAPTCHA) লিখতে হয়, আর আপনার নিজের পাসপোর্ট নম্বর লাগে, যা বট কখনো চায় না।",
+        },
+      },
+      {
+        authority: {
+          en: "Ministry of Commerce: the QR code on the employer's commercial registration (CR) certificate",
+          bn: "বাণিজ্য মন্ত্রণালয়: নিয়োগকর্তার কমার্শিয়াল রেজিস্ট্রেশন (CR) সনদের QR কোড",
+        },
+        url: "https://mc.gov.sa/ar/mediacenter/News/Pages/25-05-25-01.aspx",
+        hosts: ["gov.sa", "business.sa"],
+        steps: {
+          en: [
+            "Ask the agency for the employer's CR certificate (a one-page certificate since 2025, with a QR code on the left).",
+            "Scan the QR code with your phone's camera.",
+            "Check the web address that opens ends in .gov.sa, and that the company name and number are the same as on your visa and job offer.",
+          ],
+          bn: [
+            "এজেন্সির কাছে নিয়োগকর্তার CR সনদ চান (২০২৫ থেকে এক পাতার সনদ, বাঁ দিকে একটি QR কোড)।",
+            "ফোনের ক্যামেরা দিয়ে QR কোডটি স্ক্যান করুন।",
+            "যে পেজ খোলে তার ঠিকানা .gov.sa দিয়ে শেষ হচ্ছে কি না দেখুন, আর কোম্পানির নাম ও নম্বর ভিসা ও চাকরির অফারের সাথে একই কি না মিলিয়ে নিন।",
+          ],
+        },
+        goodResult: {
+          en: "The company's data (activities, registration date, annual confirmation date, managers) under the same name. New certificates have no expiry date; an old annual confirmation date is a warning sign.",
+          bn: "একই নামে কোম্পানির তথ্য (কাজের ধরন, নিবন্ধনের তারিখ, বার্ষিক নিশ্চিতকরণের তারিখ, পরিচালক)। নতুন সনদে মেয়াদের তারিখ থাকে না; বার্ষিক নিশ্চিতকরণের তারিখ অনেক পুরোনো হলে সতর্ক হোন।",
+        },
+        whyManual: {
+          en: "The Ministry's company search now needs a login with a Saudi ID or Iqama (Nafath), and its paid data service (Wathq) needs a Saudi account holder.",
+          bn: "মন্ত্রণালয়ের কোম্পানি খোঁজার পেজে এখন সৌদি আইডি বা ইকামা দিয়ে লগইন (নাফাথ) লাগে, আর টাকা দিয়ে নেওয়া তথ্যসেবা (Wathq) চালু করতে সৌদি অ্যাকাউন্টধারী লাগে।",
         },
       },
     ],
-    evidence: "research/gulf.md § Saudi Arabia",
-    checkedOn: "2026-12-04",
+    fallback: {
+      en: [
+        "Don't type a company number on the Ministry of Commerce's own company search: it asks for a Saudi ID or Iqama and a Nafath login.",
+        "Take copies of the visa and your passport's visa page to BMET (89/2 Kakrail, Dhaka) or your DEMO office: they check the visa online, free, within 3 working days.",
+        BMET_LETTER.en,
+      ],
+      bn: [
+        "বাণিজ্য মন্ত্রণালয়ের নিজস্ব কোম্পানি খোঁজার পেজে কোম্পানির নম্বর লিখবেন না: সেখানে সৌদি আইডি বা ইকামা আর নাফাথ লগইন চায়।",
+        "ভিসা ও পাসপোর্টের ভিসার পাতার কপি নিয়ে বিএমইটি (৮৯/২ কাকরাইল, ঢাকা) বা আপনার জেলার DEMO অফিসে যান: তারা বিনা খরচে ৩ কর্মদিবসের মধ্যে ভিসা অনলাইনে যাচাই করে।",
+        BMET_LETTER.bn,
+      ],
+    },
+    evidence:
+      "research/gulf.md § Saudi Arabia; countries/saudi-arabia/doc.md Step 7 (ksavisa.sa, BMET visa check); mc.gov.sa news 25-05-25-01 (CR QR); Nafath login on Commercial-data.aspx seen 5 Dec 2026",
+    checkedOn: "2026-12-05",
   },
   {
     id: "sg",

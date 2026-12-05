@@ -19,6 +19,11 @@ export interface OfficialCheck {
   authority: Record<Lang, string>;
   /** The page the person opens, exactly as given in the research notes. */
   url: string;
+  /**
+   * Other web addresses this check's result can show (a QR code opens a page elsewhere). "gov.sa" also
+   * accepts every address ending in .gov.sa. Used to tell an official page from a fake in a screenshot.
+   */
+  hosts?: string[];
   /** What to type or choose, in order. Short lines. */
   steps: Record<Lang, string[]>;
   /** What a good result looks like (status words to look for). */

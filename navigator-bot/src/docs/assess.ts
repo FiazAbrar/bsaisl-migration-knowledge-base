@@ -254,6 +254,7 @@ function officialHosts(entry: CountryCatalogEntry, service: VerifyService): stri
   ];
   const hosts = [
     ...urls.map(hostOf),
+    ...(entry.official ?? []).flatMap((o) => o.hosts ?? []),
     ...service.allSources().flatMap((s) => (s.manifest.country === entry.id ? s.manifest.hosts : [])),
   ];
   return [...new Set(hosts.filter((h): h is string => Boolean(h)).map((h) => h.replace(/^www\./, "")))];
@@ -329,22 +330,27 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
 
   if (reading.kind === "id_document") add("id_document", "warning", t.idDoc);
 
-  // A register screenshot: whose website, what status, still valid.
-  if (reading.kind === "registry_result") {
-    const shown = hostOf(reading.websiteShown);
+  // A screenshot of an official page: a register result, or another official check (Saudi Arabia's visa
+  // tracker) whose address shows. Whose website, what status, the same company as asked about.
+  const shown = hostOf(reading.websiteShown);
+  const onOfficialSite = Boolean(shown && entry && isOfficialHost(shown, officialHosts(entry, service)));
+  const isScreenshot = reading.kind === "registry_result" || onOfficialSite;
+  if (isScreenshot) {
     const page = entry ? officialPage(entry, service) : undefined;
     if (shown && entry) {
-      if (isOfficialHost(shown, officialHosts(entry, service))) add("official_site", "ok", t.siteOk(shown));
+      if (onOfficialSite) add("official_site", "ok", t.siteOk(shown));
       else add("official_site", "red_flag", t.siteWrong(shown, page ?? ""));
     } else if (page) add("official_site", "warning", t.siteUnseen(page));
     else add("official_site", "warning", t.siteUnknown);
 
-    const meaning = company?.statusMeaning ?? "unknown";
-    if (meaning === "active") add("status", "ok", t.statusActive(status ?? ""));
-    else if (meaning === "unknown") {
-      const good = entry?.official?.[0]?.goodResult[lang];
-      add("status", "warning", `${t.statusUnknown(status ?? "")}${good ? ` ${t.goodResult(good)}` : ""}`);
-    } else add("status", "red_flag", t.statusBad(status ?? meaning));
+    if (reading.kind === "registry_result") {
+      const meaning = company?.statusMeaning ?? "unknown";
+      if (meaning === "active") add("status", "ok", t.statusActive(status ?? ""));
+      else if (meaning === "unknown") {
+        const good = entry?.official?.[0]?.goodResult[lang];
+        add("status", "warning", `${t.statusUnknown(status ?? "")}${good ? ` ${t.goodResult(good)}` : ""}`);
+      } else add("status", "red_flag", t.statusBad(status ?? meaning));
+    }
 
     // The person's own search for an open session: is it the company they asked about?
     if (opts.expected) {
@@ -378,10 +384,7 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     add("employer_details", "warning", t.noEmployer);
   }
   // A register screenshot from a country only a person can search IS the register check: don't send them back.
-  const selfSearched =
-    reading.kind === "registry_result" &&
-    entry !== undefined &&
-    effectiveMode(entry, service) !== "automatic";
+  const selfSearched = isScreenshot && entry !== undefined && effectiveMode(entry, service) !== "automatic";
   if (
     (EMPLOYER_KINDS.has(reading.kind) || reading.kind === "registry_result") &&
     entry &&
@@ -438,7 +441,7 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     registry?.verdict === "needs_your_step" && entry
       ? { country: entry.id, ...(name ? { name } : {}), ...(number ? { number } : {}) }
       : undefined;
-  const done = finish(reading, opts, checks, entry, shownCompany, registry, evidence);
+  const done = finish(reading, opts, checks, entry, shownCompany, registry, evidence, isScreenshot);
   return comparison ? { ...done, comparison: comparison.outcome } : done;
 }
 
@@ -450,6 +453,7 @@ function finish(
   company: DocAssessment["company"],
   registry: LookupResponse | undefined,
   evidence?: Expected,
+  screenshot = reading.kind === "registry_result",
 ): DocAssessment {
   const { lang } = opts;
   const t = T[lang];
@@ -476,7 +480,7 @@ function finish(
   const showRegistry = registry !== undefined && registry.verdict !== "found_active";
   if (showRegistry) parts.push(`${t.registryHeading}\n${registry.message}`);
   if (evidence) parts.push(EVIDENCE_ASK[lang]);
-  if (reading.kind === "registry_result") parts.push(t.screenshotNote);
+  if (screenshot) parts.push(t.screenshotNote);
   if (reading.legible && !showRegistry) parts.push(t.notProof);
   parts.push(t.help(HELP[lang]));
 

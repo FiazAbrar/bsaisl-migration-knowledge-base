@@ -18,6 +18,33 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-05 · Saudi company check fixed: the Ministry's search needs a Saudi ID login · agent for Angkon-Dutta-Joy
+
+- **Found:** the Saudi Ministry of Commerce's company search (`mc.gov.sa/…/Commercial-data.aspx`), which the bot and the Saudi guide sent workers to, now asks for a Saudi "Identity Number" and starts a Nafath login (Saudi Arabia's national digital ID app). Found when Angkon tested it on a phone from Bangladesh: it showed "Nafath Code 94".
+  - A worker can't use it.
+  - Typing a company number there may send a login request to a stranger whose iqama has that number.
+  - The Ministry's service-description page still says "search by name or number", so our earlier research missed the change.
+- **Done:**
+  - **Bot (`navigator-bot/src/verify/catalog.ts`):** Saudi Arabia's official checks are now:
+    1. the KSA Visa tracker (ksavisa.sa), which needs no login, only the visa or application number, the worker's own passport number and a picture code; it shows the sponsor, occupation and visa type;
+    2. the QR code on the employer's new one-page CR certificate, whose page must end in gov.sa.
+    - Fallback steps include "don't type a company number on the Ministry's own search" and BMET's free visa check.
+    - Saudi's barrier in `access.ts` is now "login" plus "image CAPTCHA".
+    - A test makes sure the catalogue can never point to `Commercial-data.aspx` again.
+  - **Screenshot check:** any screenshot from an official site now counts as the person's own search, not only register results. A visa-tracker screenshot answers the open session instead of asking for a screenshot again. Official hosts can now include whole domains, so Saudi accepts any address ending in gov.sa.
+  - **Saudi guide (`countries/saudi-arabia/doc.md`):** "Check the company exists" (Step 1, Before you pay anyone) and the relative's-visa item 1 rewritten.
+    - New sources: the live form (English and Arabic) and the Ministry's 25 May 2025 news on the QR certificate.
+    - Facts CV0001-CV0006. Two Need to know questions. Rebuilt.
+    - Details in `countries/saudi-arabia/notes.md`.
+- **Checked by:**
+  - 362 tests pass, typecheck and lint clean.
+  - ksavisa.sa track-application opened from Bangladesh with no login (5 Dec).
+  - The guide build passes.
+- **Open:**
+  - Which address the CR QR code opens, and whether it shows a suspended or struck-off CR: needs one real certificate.
+  - Test every other guided country's page the same way (Kuwait, UAE, Italy, Portugal, Mauritius, Malaysia, Romania, Oman, Bahrain): another login may be hiding behind a form.
+  - `global/dalal-scams` fact S0204 still describes the old search; its doc sentence is still true.
+
 ## 2026-12-05 · Employer check: CAPTCHA countries handled by the person's own search plus screenshot check · agent for Angkon-Dutta-Joy
 
 - **Done:**
