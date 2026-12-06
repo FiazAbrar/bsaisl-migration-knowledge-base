@@ -10,6 +10,7 @@ import { registerTelegramWebhook } from "./channels/telegram-setup.ts";
 import type { Config } from "./config.ts";
 import { CheckFlow } from "./conversation/check-flow.ts";
 import { Conversation } from "./conversation/pipeline.ts";
+import { VisaFlow } from "./conversation/visa-flow.ts";
 import { type Database, openDatabase } from "./db/client.ts";
 import { DbKbBaselineStore } from "./db/kb-state.ts";
 import { PgRegisterStore } from "./db/register-store.ts";
@@ -24,6 +25,8 @@ import { alert, captureError } from "./ops/sentry.ts";
 import { createServer, WebIpRegistry } from "./server.ts";
 import { CATALOG } from "./verify/catalog.ts";
 import { createVerifier, refreshBulk, USER_AGENT } from "./verify/index.ts";
+import { createVisaChecker, VISA_CATALOG } from "./visa/index.ts";
+import { AiVisaReader } from "./visa/screenshot.ts";
 import { sessionId } from "./web/security.ts";
 
 export interface App {
@@ -107,6 +110,27 @@ export async function buildApp({
     config.employerCheck.enabled && verifier
       ? new CheckFlow({ verifier, store, guard, catalog: CATALOG, readsScreenshots: Boolean(docReader) })
       : undefined;
+  // The visa check (chat and API), with its own screenshot reader on the same vision model.
+  const visaChecker = config.visaCheck.enabled
+    ? createVisaChecker({ warn: (details, message) => logger.warn(details, message) })
+    : undefined;
+  const visaReader =
+    visaChecker && config.docs.enabled && config.ai.apiKey && config.docs.model
+      ? new AiVisaReader({
+          model: openRouterModel(config.ai.apiKey, config.docs.model),
+          timeoutMs: Math.max(config.ai.timeoutMs, 60_000),
+        })
+      : undefined;
+  const visaFlow = visaChecker
+    ? new VisaFlow({
+        service: visaChecker,
+        catalog: VISA_CATALOG,
+        store,
+        guard,
+        maxBytes: config.docs.maxBytes,
+        ...(visaReader ? { reader: visaReader } : {}),
+      })
+    : undefined;
   const conversation = new Conversation({
     kb: () => kb.current,
     store,
@@ -118,6 +142,7 @@ export async function buildApp({
     ...(afterAnswer ? { afterAnswer } : {}),
     ...(checkFlow ? { checkFlow } : {}),
     ...(docFlow ? { docFlow } : {}),
+    ...(visaFlow ? { visaFlow } : {}),
   });
   const webIps = new WebIpRegistry();
   const handler = new MessageHandler({
@@ -152,6 +177,8 @@ export async function buildApp({
       ...(fetchFn ? { fetchFn } : {}),
       ...(verifier ? { verifier } : {}),
       ...(docReader ? { docReader } : {}),
+      ...(visaChecker ? { visaChecker } : {}),
+      ...(visaReader ? { visaReader } : {}),
     },
     webIps,
   );

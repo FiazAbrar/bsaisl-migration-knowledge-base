@@ -127,6 +127,34 @@ The same checker as an API, for the bot and for other apps (BRAC staff tools, pa
 - A register is used only once its terms are reviewed (`terms.reviewedOn`, `automationAllowed` in its
   manifest). Until then, its country is answered as `needs_your_step` with the official page.
 
+## Visa check
+
+With `VISA_CHECK=on`, a person can send **check visa** (or **ভিসা যাচাই**) for the 15 destinations in
+`src/visa/catalog.ts`. The bot asks the country, then works in one of three ways, and answers from fixed
+Bangla/English templates (no AI words a result). Plan, rules and what each country needs:
+`../visa-verification/build-plan.md`.
+
+- **Automatic** (Malaysia and the Maldives): the person sends every detail in one
+  message, the bot searches the official site and says valid, a red flag (not found, rejected, cancelled,
+  expired), couldn't confirm (still being processed), or couldn't check (site down). Each source is one file in
+  `src/visa/sources/`.
+- **Guided** (Saudi Arabia, Qatar, UAE, Singapore, Kyrgyzstan, Cambodia, South Korea, Oman): a CAPTCHA, a login or the site's terms stop the bot, so it gives the official page, the steps, what a good
+  and a bad result look like, and asks for a screenshot of the result. With the AI connected it reads the
+  screenshot (`src/visa/screenshot.ts`) and checks the website, the status, the visa type (a visit visa for a
+  job is a red flag), the expiry and, if known, the last 4 characters of the number. It says a screenshot can be
+  edited. The bot never touches a CAPTCHA.
+- **Fallback** (Kuwait, Jordan, Brunei, Italy, Japan): no official online check a worker can use; it says what to
+  do instead (BMET's free check, the embassy's labour wing, don't pay first).
+- Privacy: the details go only to the official site and are never saved (the history keeps a one-line note);
+  the cache key is a hash. Each check and each screenshot counts against `GUARD_CHECKS_PER_DAY`.
+- API (with `VERIFY_API_KEYS`, same keys and limits): `GET /api/v1/visa/countries`, `GET /api/v1/visa/sources`,
+  `POST /api/v1/visa/verify` with `{"country": "my", "fields": {"employerNumber": "…", "applicationNumber":
+  "…"}, "lang": "bn"}` (a guided country answers `needs_your_step` with an `evidence.token`; send `last4` to have
+  the screenshot matched), and `POST /api/v1/visa/screenshot` (multipart `file` or JSON base64, with
+  `evidenceToken` or `country`).
+- Tests: `test/visa/` (sources on saved replies, verdicts, the catalogue's fact ids against each guide's
+  `facts.csv`, screenshot rules), `test/conversation/visa-flow.test.ts`, `test/web/visa-api.test.ts`.
+
 ## Telegram
 
 ### Create the bot (once, about 2 minutes)
@@ -233,6 +261,7 @@ and number, Telegram token, OpenRouter key, Postgres address and Sentry project.
 - `src/kb/` guide discovery, parsing, search, country names, GitHub sync and safe swap, the PR check
 - `src/memory/` people and messages (hashed, with retention), the restart inbox
 - `src/verify/` the employer check: registers, matching, verdicts, answers (`src/conversation/check-flow.ts` asks the questions)
+- `src/visa/` the visa check: official sources, the 15-country catalogue, verdicts, screenshot checks (`src/conversation/visa-flow.ts` asks the questions)
 - `src/guard/` abuse limits and daily AI budgets · `src/ai/` model, tools, prompt, number check, memory updates
 - `src/db/` database schema and connection (migrations in `drizzle/`) · `src/ops/` logging and Sentry
 - `src/web/` web session security · `web/` the chat page · `prompts/` the system prompt · `evals/` questions and runner

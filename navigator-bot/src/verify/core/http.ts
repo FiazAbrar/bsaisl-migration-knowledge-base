@@ -61,6 +61,12 @@ export interface RequestOptions {
   accept?: string;
 }
 
+/** What the client needs from a source's manifest (the employer check's, or the visa check's). */
+export type HttpManifest = Pick<
+  SourceManifest,
+  "id" | "hosts" | "rateLimit" | "dailyBudget" | "intermediateCa"
+>;
+
 interface SourceState {
   nextSlot: number;
   failures: number;
@@ -79,13 +85,13 @@ function isOutage(e: SourceError): boolean {
 }
 
 export class HttpClient implements HttpLike {
-  private readonly manifests: Map<string, SourceManifest>;
+  private readonly manifests: Map<string, HttpManifest>;
   private readonly opts: Required<HttpOptions>;
   private readonly state = new Map<string, SourceState>();
   /** Per source: fetch, or one that also trusts the source's missing intermediate certificate. */
   private readonly fetchers = new Map<string, typeof fetch>();
 
-  constructor(manifests: readonly SourceManifest[], opts: HttpOptions) {
+  constructor(manifests: readonly HttpManifest[], opts: HttpOptions) {
     this.manifests = new Map(manifests.map((m) => [m.id, m]));
     // A test's fetchFn replaces the network for every source.
     for (const m of manifests)

@@ -85,6 +85,9 @@ const schema = z.object({
 
   // Employer check (src/verify, src/conversation/check-flow.ts): off unless switched on.
   EMPLOYER_CHECK: flag(false),
+  // Visa check (src/visa, src/conversation/visa-flow.ts, visa-verification/build-plan.md): off unless on.
+  // The visa API (/api/v1/visa/*) is on with it, when VERIFY_API_KEYS is set.
+  VISA_CHECK: flag(false),
   // The employer-check API (src/web/verify-api.ts): off unless keys are set. "name:sha256hex,..."
   VERIFY_API_KEYS: optionalText,
   VERIFY_API_PER_MINUTE: int(30, 1),
@@ -144,6 +147,8 @@ export interface Config {
   docs: { enabled: boolean; model: string; maxBytes: number };
   /** The employer check: "check company" looks the employer up in official registers. */
   employerCheck: { enabled: boolean };
+  /** The visa check: "check visa" in the chat, and /api/v1/visa/* when API keys are set. */
+  visaCheck: { enabled: boolean };
   /** The employer-check API; on when at least one key is set. Keys are "name:sha256hex" pairs. */
   verifyApi: { keys: string | undefined; perMinute: number; perDay: number };
 }
@@ -247,6 +252,7 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
       maxBytes: e.DOC_MAX_MB * 1024 * 1024,
     },
     employerCheck: { enabled: e.EMPLOYER_CHECK },
+    visaCheck: { enabled: e.VISA_CHECK },
     verifyApi: { keys: e.VERIFY_API_KEYS, perMinute: e.VERIFY_API_PER_MINUTE, perDay: e.VERIFY_API_PER_DAY },
   };
 }

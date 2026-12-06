@@ -148,7 +148,7 @@ class Quota {
   }
 }
 
-function problem(
+export function problem(
   c: Context,
   status: 400 | 401 | 404 | 410 | 413 | 415 | 429 | 500 | 503,
   title: string,
