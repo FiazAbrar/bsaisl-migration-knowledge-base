@@ -31,11 +31,14 @@ To decide first: who makes the calls and walk-throughs, whether insider answers 
 
 ## Bot: documents in and out, not only text
 
-The bot only reads and writes text: it answers a photo or PDF with "please send text". People going abroad deal in papers (visas, demand letters, contracts, BMET permission letters, complaint letters), so the bot should take documents in and give documents back.
+People going abroad deal in papers (visas, demand letters, contracts, BMET permission letters, complaint letters), so the bot should take documents in and give documents back.
 
-**Reading what people send.** Someone sends a photo or PDF of a visa, job offer, contract or demand letter; the bot reads it and runs the offer check it already does for text: the price against the legal maximum, the visa type, who issued it, what papers are missing, and how to verify each point with the issuer. This is part 3 of the 3 December plan (document fraud flags, plus guidance to verify with the issuing authority). The answering model (Claude Sonnet) reads images and PDFs itself, and WhatsApp and Telegram deliver them to the bot.
+**Reading what people send: built (5 to 6 Dec, Angkon; LOG.md).** On WhatsApp and Telegram a person can send a photo, screenshot or PDF of a job offer, contract, visa, BMET permission letter, receipt or company-register result. A vision model (Claude Haiku) copies what is on it into fixed fields; fixed checks then give a risk level and the reasons (fee to a personal account, visit visa offered for work, edits, passport kept by the employer, no receipt), and the employer is looked up in the official register where possible. Also as `POST /api/v1/document`. Files are not stored. Still open, from LOG.md:
+- Not yet tried on real phone photos of real documents or a real BMET permission letter.
+- Fee cap and working-hours rules exist for Saudi Arabia only; other countries need theirs from their guides.
+- The web chat has no upload button.
 
-**Giving documents back.** For example a filled complaint letter to BMET, or a one-page PDF of the person's own path (steps, costs, contacts). A PDF suits WhatsApp and Telegram and opens on a cheap phone without an account; a Google Doc needs a Google account and the app.
+**Giving documents back: not started.** For example a filled complaint letter to BMET, or a one-page PDF of the person's own path (steps, costs, contacts). A PDF suits WhatsApp and Telegram and opens on a cheap phone without an account; a Google Doc needs a Google account and the app.
 
 **What people have to prepare, from the guides.** All 29 guides were read for every document a worker or family must write, fill in, sign or get made: 1,497 mentions, merged into 100 kinds of document (full list with guide sections: `passes/2026-12-04-bot-documents/merged.md`). Two kinds matter for the bot:
 
@@ -51,11 +54,10 @@ The bot only reads and writes text: it answers a photo or PDF with "please send 
 
 Suggested start for documents back: the six letters above that already have wording in a guide, since the bot can draft them from guide text. The four without wording need the guides to gain it first.
 
-To decide first:
+To decide first, for documents back:
 
-- Privacy: these documents carry passport numbers, names and photos. Read once and never store? What the person is told before sending, and what `docs/PRIVACY.md` must say.
-- Which documents to support first, and what the guides say about each (the warning signs and how to verify) so the bot answers from the guides, not from the model.
-- Cost: an image or PDF adds input tokens to every answer that carries it.
+- Privacy: a drafted letter carries the person's name, passport number and employer. Make it on request and never store it, as the reading side does? What `docs/PRIVACY.md` must add.
+- Which letters first (suggested above), and the format: PDF, or plain text the person copies.
 
 ## Repo size
 
