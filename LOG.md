@@ -18,6 +18,24 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Employer check: Romania, Serbia and Mongolia automatic; paid-access plan · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **Romania** (ro-anaf): ANAF's public taxpayer service, by fiscal code (CUI) only, with its check digit. Under ANAF's own limit of 1 request a second. Deregistered = closed; declared inactive = warning.
+  - **Serbia** (rs-apr, No. 11): APR's open-data file (58 MB, 134,203 companies, cut-off 30 Nov) loaded into Neon and searched there. Closed companies and sole traders aren't in the file, so a missing number is "couldn't confirm". The server's missing intermediate certificate is supplied in code; verification stays on.
+  - **Mongolia** (mn-gasr, No. 20): GASR's open-data entities.csv (159 MB, about 350,000 entities). Only that file; never persons.csv. Cyrillic names get a Latin spelling, so a name typed in English letters can still find a candidate.
+  - **Downloaded registers:** new tables `register_rows` and `register_loads` (migration 0002). A load is written under a new batch and switched in only when complete; a load under 80% of the last one is refused. A register never loaded, or 3 times older than allowed, answers "couldn't check", never "not found".
+  - **Refresh:** the bot loads missing or old registers 3 minutes after start-up, then daily (Serbia monthly, Mongolia every two weeks). By hand: `npm run verify -- load`.
+  - **Paid access:** `company-verification/paid-access-plan.md`, a proposal for BRAC (pilot about USD 3,000 a year: Wathq Basic via a Saudi partner, SSM Search for flagged Malaysian employers, Mauritius MNS, Italy and Portugal pay per use). Evidence in `research/paid-access.md`.
+- **Where:** `navigator-bot/src/verify/` (sources/ro-anaf, rs-apr, mn-gasr, local; bulk.ts; core/fold.ts; types, service, cli), `src/db/` (schema, register-store), `src/app.ts`, `drizzle/0002_register_rows.sql`, tests in `test/verify/`; `company-verification/`.
+- **Checked by:** 410 tests pass (new: folding, check digits, file reader, store on PGlite, refresh rules), typecheck and lint clean. Live from Dhaka: Serbia (134,203 rows, 76 s) and Mongolia (348,571 rows, 3.5 min) loaded into Neon; `verify:health` OK for all 9 registers (Serbia and Mongolia answer in about 110 ms); Romania RO14399840 found active; a Serbian number not in the file gave "couldn't confirm"; "Khaan bank" typed in Latin found ХААН банк.
+- **Database size:** 189 MB after the load (Neon's free plan allows 512 MB). A reload briefly holds two copies of one register (Mongolia about 100 MB).
+- **Tried and dropped:** Serbia's check digit (mod 11) matched all but 1 of 134,203 numbers, so it isn't enforced. Name search with two-letter words ("a.d.") missed companies, so they are only used when nothing longer is typed.
+- **Open:**
+  - Jordan and Brunei: no terms published. Need a go-ahead (as for the Maldives) before building.
+  - Browser Use: `company-verification/browser-use-guide.md` shows how to try it with OpenRouter and opencode, for exploring and repairing registers. It stops at every CAPTCHA (a person solves it, or the run ends); nothing was built.
+  - The paid plan needs BRAC's decisions (budget, signer, Saudi partner).
+
 ## 2026-12-06 · Employer check: a brand name with the right number is no longer a red flag · agent for Angkon-Dutta-Joy
 
 - **Why:** the blind test found that the Maldives number C-0024/1988 with "Dhiraagu" (the brand of DHIVEHI RAAJJEYGE GULHUN Plc) gave a red flag. People often type a brand or short name.

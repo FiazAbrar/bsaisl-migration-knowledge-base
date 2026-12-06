@@ -30,6 +30,7 @@ The bot reads the guides from the repository it sits in and keeps its memory in 
 | `npm run eval` | Evaluation questions: search hit rate, or with an AI key, graded answers per model |
 | `npm run verify -- fr "orange"` | Employer check from the command line (live registers; `--number`, `--json`, `--lang bn`) |
 | `npm run verify:health` | Search each register's known company; exit 1 if one fails |
+| `npm run verify -- load [source] [--force]` | Download the registers published as one file (Serbia, Mongolia) into the database (`DATABASE_URL`); the bot also does this itself, daily |
 | `npm run db:generate` | After changing `src/db/schema.ts`: write the migration (applied at start-up) |
 
 ## How a message is answered

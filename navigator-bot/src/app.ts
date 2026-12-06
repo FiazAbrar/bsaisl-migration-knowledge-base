@@ -12,6 +12,7 @@ import { CheckFlow } from "./conversation/check-flow.ts";
 import { Conversation } from "./conversation/pipeline.ts";
 import { type Database, openDatabase } from "./db/client.ts";
 import { DbKbBaselineStore } from "./db/kb-state.ts";
+import { PgRegisterStore } from "./db/register-store.ts";
 import { DocFlow } from "./docs/flow.ts";
 import { AiDocReader } from "./docs/reader.ts";
 import { Guard } from "./guard/guard.ts";
@@ -22,7 +23,7 @@ import { describeError, logger } from "./ops/logger.ts";
 import { alert, captureError } from "./ops/sentry.ts";
 import { createServer, WebIpRegistry } from "./server.ts";
 import { CATALOG } from "./verify/catalog.ts";
-import { createVerifier } from "./verify/index.ts";
+import { createVerifier, refreshBulk, USER_AGENT } from "./verify/index.ts";
 import { sessionId } from "./web/security.ts";
 
 export interface App {
@@ -92,9 +93,11 @@ export async function buildApp({
         })
       : undefined;
   // One checker for the chat's "check company" flow, the document check and the API, so they share limits.
+  // Registers published only as one big file (Serbia, Mongolia) are kept in the database and searched there.
+  const registers = new PgRegisterStore(database.db);
   const verifier =
     config.employerCheck.enabled || config.verifyApi.keys || docReader
-      ? createVerifier({ warn: (details, message) => logger.warn(details, message) })
+      ? createVerifier({ store: registers, warn: (details, message) => logger.warn(details, message) })
       : undefined;
   const docFlow =
     docReader && verifier
@@ -171,6 +174,24 @@ export async function buildApp({
   const purgeTimer = setInterval(() => void purge().catch((e) => captureError(e)), 24 * 3600 * 1000);
   purgeTimer.unref();
 
+  // Load downloaded registers that are missing or old: a few minutes after start-up (not to slow it), then
+  // daily. Each source decides how old is too old (Serbia monthly, Mongolia every two weeks).
+  const refreshRegisters = () =>
+    verifier && database.kind === "postgres"
+      ? waitUntil(
+          refreshBulk({
+            sources: verifier.allSources(),
+            store: registers,
+            userAgent: USER_AGENT,
+            log: (details, message) => logger.info(details, message),
+          }),
+        )
+      : undefined;
+  const registerStart = setTimeout(refreshRegisters, 3 * 60_000);
+  registerStart.unref();
+  const registerTimer = setInterval(refreshRegisters, 24 * 3600 * 1000);
+  registerTimer.unref();
+
   return {
     http,
     bot,
@@ -197,6 +218,8 @@ export async function buildApp({
     purge,
     async shutdown() {
       clearInterval(purgeTimer);
+      clearTimeout(registerStart);
+      clearInterval(registerTimer);
       kb.stop();
       await Promise.race([Promise.allSettled([...tasks]), new Promise((r) => setTimeout(r, 25_000))]);
       await bot.shutdown().catch(() => undefined);

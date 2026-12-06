@@ -15,6 +15,13 @@
       "when": 1796159008903,
       "tag": "0001_employer_check",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796544857215,
+      "tag": "0002_register_rows",
+      "breakpoints": true
     }
   ]
 }

@@ -4,11 +4,18 @@
  *   npm run verify -- fr --number 380129866    check a number (add a name to compare)
  *   npm run verify -- fr "orange" --json       the full result
  *   npm run verify:health                      search each source's known company; exit 1 if one fails
+ *   npm run verify -- load [source id] [--force]   download Serbia's and Mongolia's registers into the database
+ *
+ * Downloaded registers (Serbia, Mongolia) need DATABASE_URL (in .env); without it they "couldn't check".
  */
 /* biome-ignore-all lint/suspicious/noConsole: a command-line tool prints to the console */
+
+import path from "node:path";
 import { parseArgs } from "node:util";
-import { createVerifier, renderResult, SOURCES } from "./index.ts";
+import { refreshBulk } from "./bulk.ts";
+import { createVerifier, renderResult, SOURCES, USER_AGENT } from "./index.ts";
 import { sourcesFor } from "./sources.ts";
+import type { RegisterStore } from "./types.ts";
 
 const { positionals, values } = parseArgs({
   allowPositionals: true,
@@ -16,13 +23,45 @@ const { positionals, values } = parseArgs({
     number: { type: "string" },
     json: { type: "boolean", default: false },
     lang: { type: "string", default: "en" },
+    force: { type: "boolean", default: false },
   },
 });
+
+/** The bot's database, when DATABASE_URL is set (the command line is an entry point, so it may open it). */
+async function openStore(): Promise<{ store: RegisterStore; close: () => Promise<void> } | undefined> {
+  if (!process.env.DATABASE_URL) return undefined;
+  const { openDatabase } = await import("../db/client.ts");
+  const { PgRegisterStore } = await import("../db/register-store.ts");
+  const database = await openDatabase({ url: process.env.DATABASE_URL, dataDir: path.resolve("data") });
+  return { store: new PgRegisterStore(database.db), close: () => database.close() };
+}
+
+async function load(): Promise<number> {
+  const opened = await openStore();
+  if (!opened) {
+    console.log("DATABASE_URL is not set: nowhere to load the registers into.");
+    return 2;
+  }
+  const only = positionals.slice(1);
+  const outcomes = await refreshBulk({
+    sources: SOURCES,
+    store: opened.store,
+    userAgent: USER_AGENT,
+    force: values.force,
+    ...(only.length ? { only } : {}),
+    log: (details, message) => console.log(`  ${message}`, details),
+  });
+  for (const o of outcomes)
+    console.log(`${o.action.padEnd(7)} ${o.sourceId.padEnd(10)} ${o.rows ?? ""} ${o.error ?? ""}`);
+  await opened.close();
+  return outcomes.some((o) => o.action === "failed") ? 1 : 0;
+}
 
 const warn = (details: Record<string, unknown>, message: string) => console.error(`  ! ${message}`, details);
 
 async function health(): Promise<number> {
   let failed = 0;
+  const opened = await openStore();
   // The same sources the bot uses: switched on, terms reviewed, automation allowed.
   const inUse = SOURCES.filter((s) => sourcesFor(s.manifest.country).includes(s));
   for (const source of inUse) {
@@ -30,6 +69,7 @@ async function health(): Promise<number> {
     const unmapped: string[] = [];
     const verifier = createVerifier({
       sources: [source],
+      ...(opened ? { store: opened.store } : {}),
       warn: (details, message) => {
         if (message.includes("unmapped")) unmapped.push(String(details.raw));
         warn(details, message);
@@ -55,6 +95,7 @@ async function health(): Promise<number> {
       `${ok ? "OK  " : "FAIL"} ${m.id.padEnd(14)} ${Date.now() - started} ms  ${result.verdict}/${result.reason}`,
     );
   }
+  await opened?.close();
   return failed ? 1 : 0;
 }
 
@@ -67,7 +108,8 @@ async function check(): Promise<number> {
     );
     return 2;
   }
-  const verifier = createVerifier({ warn });
+  const opened = await openStore();
+  const verifier = createVerifier({ warn, ...(opened ? { store: opened.store } : {}) });
   const result = await verifier.check({
     country,
     ...(values.number ? { number: values.number } : {}),
@@ -84,7 +126,12 @@ async function check(): Promise<number> {
       ),
     );
   }
+  await opened?.close();
   return 0;
 }
 
-process.exitCode = await (positionals[0] === "health" ? health() : check());
+process.exitCode = await (positionals[0] === "health"
+  ? health()
+  : positionals[0] === "load"
+    ? load()
+    : check());

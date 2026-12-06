@@ -105,3 +105,43 @@ export const verifyLog = pgTable(
   },
   (t) => [index("verify_log_created_at").on(t.createdAt)],
 );
+
+/**
+ * Whole registers downloaded as open data (Serbia's APR, Mongolia's GASR), searched locally by the employer
+ * check (src/db/register-store.ts). Company data only: never people's names from those files. A load writes
+ * rows under a new `batch`, then points register_loads at it, then deletes the old batch, so a search never
+ * sees half a load.
+ */
+export const registerRows = pgTable(
+  "register_rows",
+  {
+    source: text("source").notNull(),
+    batch: integer("batch").notNull(),
+    /** The registration number, canonical form. */
+    id: text("id").notNull(),
+    /** A second number for the same company (Mongolia's 10-digit state registration number). */
+    altId: text("alt_id"),
+    name: text("name").notNull(),
+    /** The name folded to plain Latin letters (src/verify/core/fold.ts), for searching. */
+    nameKey: text("name_key").notNull(),
+    statusRaw: text("status_raw").notNull(),
+    legalForm: text("legal_form"),
+    town: text("town"),
+    address: text("address"),
+    incorporatedOn: text("incorporated_on"),
+  },
+  (t) => [
+    index("register_rows_id").on(t.source, t.batch, t.id),
+    index("register_rows_alt_id").on(t.source, t.batch, t.altId),
+  ],
+);
+
+/** The batch each register's searches read, and when it was loaded. */
+export const registerLoads = pgTable("register_loads", {
+  source: text("source").primaryKey(),
+  batch: integer("batch").notNull(),
+  rowCount: integer("row_count").notNull(),
+  /** The register's own cut-off date, when the file gives one. */
+  dataDate: text("data_date"),
+  loadedAt: timestamp("loaded_at", { withTimezone: true }).notNull(),
+});

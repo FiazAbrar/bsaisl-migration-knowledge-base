@@ -84,6 +84,11 @@ export interface SourceManifest {
 export interface RegistryRecord {
   name: string;
   formerNames?: string[];
+  /**
+   * The name spelled in Latin letters by a fixed table (Mongolia's Cyrillic names), so a name search typed in
+   * Latin can be matched. Used only by name searches, never to judge a name given with a number.
+   */
+  latinName?: string;
   /** The registration number, canonical form. */
   id: string;
   legalForm?: string;
@@ -120,11 +125,60 @@ export interface HttpLike {
   text(sourceId: string, url: string, init?: HttpRequestOptions): Promise<string>;
 }
 
+/** One company from a register downloaded whole as open data (Serbia, Mongolia). Company data only. */
+export interface StoredRow {
+  id: string;
+  /** A second number for the same company (Mongolia's state registration number). */
+  altId?: string;
+  name: string;
+  statusRaw: string;
+  legalForm?: string;
+  town?: string;
+  address?: string;
+  incorporatedOn?: string;
+}
+
+/** Where downloaded registers are kept and searched (Postgres in the bot: src/db/register-store.ts). */
+export interface RegisterStore {
+  /** Rows whose number or second number is `id`. */
+  byNumber(sourceId: string, id: string): Promise<StoredRow[]>;
+  /** Rows whose folded name (core/fold.ts searchKey) contains every word, at most `limit`, and how many in all. */
+  byName(sourceId: string, words: string[], limit: number): Promise<{ rows: StoredRow[]; total: number }>;
+  /** The load searches read now, or undefined if the register was never loaded. */
+  loaded(sourceId: string): Promise<{ rowCount: number; loadedAt: Date; dataDate?: string } | undefined>;
+  /**
+   * Replaces the register with these rows; searches switch to them only once all are written. `dataDate` is
+   * read after the last row (a file may state its cut-off date anywhere in it).
+   */
+  replace(
+    sourceId: string,
+    rows: AsyncIterable<StoredRow>,
+    dataDate?: () => string | undefined,
+  ): Promise<number>;
+}
+
+/** What a downloaded register's loader gets (src/verify/bulk.ts). */
+export interface BulkContext {
+  /** Streams a file from one of the source's hosts (https, no redirects, size-capped). */
+  download(url: string, opts?: { ca?: string }): Promise<AsyncIterable<Uint8Array>>;
+  /** The register's own cut-off date, when the file states one. */
+  setDataDate(date: string): void;
+}
+
+export interface BulkLoader {
+  /** Reload when the stored copy is older than this. */
+  maxAgeDays: number;
+  /** Reading the file and keeping these fields only (never people's names). */
+  rows(ctx: BulkContext): AsyncIterable<StoredRow>;
+}
+
 export interface SourceContext {
   http: HttpLike;
   now: () => Date;
   /** Called for a registry status value the manifest doesn't map. */
   onUnmappedStatus: (sourceId: string, raw: string) => void;
+  /** Downloaded registers (absent when the bot has no database, e.g. the command line without one). */
+  store?: RegisterStore;
 }
 
 export interface SearchResult {
@@ -136,6 +190,8 @@ export interface SearchResult {
 export interface Source {
   manifest: SourceManifest;
   search(query: SearchQuery, ctx: SourceContext): Promise<SearchResult>;
+  /** Set for a register downloaded whole and searched locally (manifest.access "file"). */
+  bulk?: BulkLoader;
 }
 
 export interface Candidate {

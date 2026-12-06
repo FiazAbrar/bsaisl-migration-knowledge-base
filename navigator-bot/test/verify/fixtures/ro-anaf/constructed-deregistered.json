@@ -1,0 +1,71 @@
+{
+  "found": [
+    {
+      "date_generale": {
+        "data": "2026-12-06",
+        "cui": 5022671,
+        "denumire": "EXEMPLU RADIAT SRL",
+        "adresa": "JUD. CLUJ, MUN. CLUJ-NAPOCA, CAL. DOROBANŢILOR, NR.30-36",
+        "telefon": "",
+        "fax": "",
+        "codPostal": "",
+        "act": "",
+        "stare_inregistrare": "INREGISTRAT din data 24.12.1993",
+        "data_inreg_Reg_RO_e_Factura": "",
+        "organFiscalCompetent": "Direcţia Generală de Administrare a Marilor Contribuabili",
+        "forma_de_proprietate": "PROPR.PRIVATA-CAPITAL PRIVAT AUTOHTON",
+        "forma_organizare": "PERSOANA JURIDICA",
+        "forma_juridica": "SOCIETATE COMERCIALĂ PE ACŢIUNI",
+        "data_inregistrare": "1993-12-24",
+        "statusRO_e_Factura": false,
+        "nrRegCom": "J1993004155124",
+        "cod_CAEN": "6419",
+        "iban": ""
+      },
+      "inregistrare_scop_Tva": {
+        "scpTVA": true,
+        "perioade_TVA": [
+          {
+            "data_inceput_ScpTVA": "1998-12-01",
+            "data_sfarsit_ScpTVA": "",
+            "data_anul_imp_ScpTVA": "",
+            "mesaj_ScpTVA": ""
+          }
+        ]
+      },
+      "inregistrare_RTVAI": {
+        "dataActualizareTvaInc": "",
+        "dataPublicareTvaInc": "",
+        "dataInceputTvaInc": "",
+        "dataSfarsitTvaInc": "",
+        "tipActTvaInc": "",
+        "statusTvaIncasare": false
+      },
+      "stare_inactiv": {
+        "dataInactivare": "",
+        "dataReactivare": "",
+        "dataPublicare": "",
+        "dataRadiere": "2024-03-01",
+        "statusInactivi": true
+      },
+      "inregistrare_SplitTVA": {
+        "statusSplitTVA": false,
+        "dataInceputSplitTVA": "",
+        "dataAnulareSplitTVA": ""
+      },
+      "adresa_sediu_social": {
+        "scod_JudetAuto": "CJ",
+        "sdenumire_Strada": "Cal. Dorobanţilor",
+        "snumar_Strada": "30-36",
+        "scod_Localitate": "103",
+        "sdenumire_Judet": "CLUJ",
+        "scod_Judet": "12",
+        "sdetalii_Adresa": "",
+        "scod_Postal": "",
+        "sdenumire_Localitate": "Mun. Cluj-Napoca",
+        "stara": ""
+      }
+    }
+  ],
+  "notFound": []
+}
