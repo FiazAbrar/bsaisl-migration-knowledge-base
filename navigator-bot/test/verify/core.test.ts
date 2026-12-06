@@ -95,6 +95,30 @@ describe("HttpClient", () => {
     expect(headers["User-Agent"]).toBe("navigator-test");
   });
 
+  it("keeps a search's cookies: fills the jar from Set-Cookie and sends them back", async () => {
+    const sent: (string | undefined)[] = [];
+    const http = new HttpClient(manifests, {
+      userAgent: "t",
+      fetchFn: async (_url, init) => {
+        sent.push((init?.headers as Record<string, string> | undefined)?.Cookie);
+        const res = new Response("<html></html>", { status: 200 });
+        res.headers.append("Set-Cookie", "ASP.NET_SessionId=abc123; path=/; HttpOnly");
+        res.headers.append("Set-Cookie", "lang=ar; path=/");
+        return res;
+      },
+    });
+    const jar = new Map<string, string>();
+    await http.text("fr-rne", "https://recherche-entreprises.api.gouv.fr/a", { cookies: jar });
+    await http.text("fr-rne", "https://recherche-entreprises.api.gouv.fr/b", {
+      cookies: jar,
+      form: { q: "x" },
+    });
+    expect(sent).toEqual([undefined, "ASP.NET_SessionId=abc123; lang=ar"]);
+    // Without a jar, nothing is kept between calls.
+    await http.text("fr-rne", "https://recherche-entreprises.api.gouv.fr/c");
+    expect(sent[2]).toBeUndefined();
+  });
+
   it("retries once on a server error, then gives up", async () => {
     let calls = 0;
     const http = new HttpClient(manifests, {

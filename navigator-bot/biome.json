@@ -5,6 +5,7 @@
     "includes": [
       "src/**",
       "test/**",
+      "!test/**/fixtures/**/*.html",
       "evals/**/*.ts",
       "web/**/*.ts",
       "!web/dist",

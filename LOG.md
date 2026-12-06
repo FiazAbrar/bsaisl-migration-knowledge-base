@@ -18,6 +18,24 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Employer check: Jordan and Brunei automatic · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's go-ahead ("Yes, build both") to switch on Jordan and Brunei, which publish no terms, with the Maldives limits: one search per person's request, at most one every 2 s, result lists only, nothing stored, the registry told, switched off if it objects.
+- **Done:**
+  - **Brunei** (bn-ocp): the One Common Portal's public entity search (JSON), by name or RC/P number. Reads name, number, type, status and district only, never addresses (a business name is often a sole trader's home). Struck off, ceased, removed or dissolved = closed.
+  - **Jordan** (jo-ccd, No. 7): CCD's two ASP.NET search pages (9-digit national establishment number; Arabic name). Each search opens the page, then posts its form back with the session cookie. Reads name, number, type, status and governorate; never capital or phones. A name in English letters only is "couldn't check" (names are Arabic only). A number CCD doesn't have is "couldn't confirm": sole traders have national numbers but register with the Ministry of Industry, Trade and Supply.
+  - **Why Jordan failed before:** portal.ccd.gov.jo doesn't send its intermediate certificate (RapidSSL TLS RSA CA G1). The HTTP client now takes a source's missing intermediate (`intermediateCa`) and adds it to the usual roots; verification stays on, an expired certificate is still refused.
+  - **HTTP client:** a per-search cookie jar (`cookies`).
+  - **Health run:** the daily GitHub check skips the downloaded registers (Serbia, Mongolia), which live in the bot's database.
+  - **Docs:** `hard-countries.md` (Jordan and Brunei live); notice emails 4a (Brunei ROCBN) and 4b (Jordan CCD) in `email-drafts.md`, not sent.
+- **Where:** `navigator-bot/src/verify/` (sources/bn-ocp.ts, sources/jo-ccd.ts, core/http.ts, types.ts, sources.ts, core/match.ts, cli.ts); tests `test/verify/sources-bn-jo.test.ts`, `core.test.ts`, `contract.test.ts`; fixtures `test/verify/fixtures/{bn-ocp,jo-ccd}` (Jordan's are real replies with page state shortened and phone numbers blanked); `biome.json` skips saved HTML fixtures.
+- **Checked by:** 437 tests pass, typecheck and lint clean. Brunei live from Dhaka: RC00003275 found active, a closed company a red flag, "Baiduri Bank Sdn Bhd" found. Jordan live from GitHub's US servers (Dhaka can't reach .gov.jo): number 200012583 found البنك العربي, active; 200999991 came back with CCD's "لا يوجد نتائج" (no results); the name البنك العربي gave 3 companies.
+- **Tried and dropped:** probing Jordan from Dhaka (times out) and through Firecrawl (out of credits); the throwaway branch `probe/jordan` ran the probes on GitHub and is deleted.
+- **Open:**
+  - Jordan not yet seen answering from Render (Singapore). Check with a WhatsApp test once deployed; if it times out there, switch jo-ccd off.
+  - No closed Jordanian company in the fixtures: the closed and liquidation status words (مفسوخة, مشطوبة, تحت التصفية) come from research, not a seen reply. An unknown word is logged and gives "couldn't confirm".
+  - Send emails 4a and 4b (contacts still to find).
+
 ## 2026-12-06 · Employer check: Romania, Serbia and Mongolia automatic; paid-access plan · agent for Angkon-Dutta-Joy
 
 - **Done:**

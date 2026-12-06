@@ -92,6 +92,50 @@ Kind regards,
 
 ---
 
+## 4a. Brunei: Registry of Companies and Business Names (ROCBN)
+
+**To:** [ROCBN contact via the One Common Portal (ocp.mofe.gov.bn): not yet found]
+**Subject:** Notice: free employer-check service using the One Common Portal search
+
+Dear Sir or Madam,
+
+BRAC is a Bangladeshi non-profit. We run a free service that helps Bangladeshi workers check that the employer in their job offer is registered in Brunei.
+
+Since 6 December 2026 our service has been using the One Common Portal's public entity search on a worker's request:
+
+- one search at a time, at most one every two seconds;
+- it reads only the name, registration number, type, status and district;
+- it does not read addresses or open any record's details;
+- it does not store records.
+
+We found no terms of use on the portal. If you prefer that we stop, or want us to use a different route, please tell us and we will change it at once.
+
+Kind regards,
+
+---
+
+## 4b. Jordan: Companies Control Department (CCD)
+
+**To:** [CCD contact: +962 6 500 8080; email not yet found]
+**Subject:** Notice: free employer-check service using the CCD company search
+
+Dear Sir or Madam,
+
+BRAC is a Bangladeshi non-profit. We run a free service that helps Bangladeshi workers check that the employer in their job offer is a registered Jordanian company. Jordan is one of the main destinations for Bangladeshi workers, most of them in the garment factories of the industrial zones.
+
+From December 2026 our service uses your public company inquiry pages (by national establishment number and by name) on a worker's request:
+
+- one search at a time, at most one every two seconds;
+- it reads only the name, national number, type, status and governorate from the result list;
+- it never opens the pages that list partners or managers;
+- it does not store records.
+
+We found no terms of use on the portal. If you prefer that we stop, or want us to use a different route, please tell us and we will change it at once. We would also welcome an official data feed if one exists.
+
+Kind regards,
+
+---
+
 ## 5. Fiji: Registrar of Companies
 
 **To:** [Registrar of Companies contact, via roc.digital.gov.fj: not yet found]

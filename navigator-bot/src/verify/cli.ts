@@ -66,6 +66,12 @@ async function health(): Promise<number> {
   const inUse = SOURCES.filter((s) => sourcesFor(s.manifest.country).includes(s));
   for (const source of inUse) {
     const m = source.manifest;
+    // A downloaded register lives in the bot's database; without DATABASE_URL (the daily GitHub run) it is
+    // skipped. The bot logs every load and every failed load.
+    if (source.bulk && !opened) {
+      console.log(`SKIP ${m.id.padEnd(14)} no database here (the bot checks it after each load)`);
+      continue;
+    }
     const unmapped: string[] = [];
     const verifier = createVerifier({
       sources: [source],

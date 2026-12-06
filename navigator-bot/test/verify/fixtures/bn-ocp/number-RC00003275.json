@@ -1,0 +1,26 @@
+{
+  "page": 1,
+  "pageSize": 50,
+  "totalItems": 1,
+  "numberOfPages": 1,
+  "displayStart": 1,
+  "displayEnd": 1,
+  "displayCount": 1,
+  "lists": [
+    {
+      "id": 183641,
+      "name": "BAIDURI BANK SENDIRIAN BERHAD",
+      "registrationNo": "RC00003275",
+      "entityTypeId": 2,
+      "registrationDate": "1992-06-04T00:00:00",
+      "entityStatus": 1,
+      "address": {
+        "mukim": "Bandar Seri Begawan",
+        "district": {
+          "id": 1,
+          "name": "Brunei Muara"
+        }
+      }
+    }
+  ]
+}

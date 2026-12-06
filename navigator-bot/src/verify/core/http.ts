@@ -10,6 +10,8 @@
  * - replies larger than `maxBytes` are refused.
  * Only company names and numbers are ever sent; nothing about the person.
  */
+import https from "node:https";
+import tls from "node:tls";
 import type { HttpLike, SourceManifest } from "../types.ts";
 
 export type SourceErrorKind =
@@ -54,6 +56,8 @@ export interface RequestOptions {
   form?: Record<string, string>;
   /** Extra headers, e.g. a register's API key. Never anything about the person. */
   headers?: Record<string, string>;
+  /** A cookie jar for one search: sent with the request and filled from the reply's Set-Cookie. */
+  cookies?: Map<string, string>;
   accept?: string;
 }
 
@@ -78,9 +82,14 @@ export class HttpClient implements HttpLike {
   private readonly manifests: Map<string, SourceManifest>;
   private readonly opts: Required<HttpOptions>;
   private readonly state = new Map<string, SourceState>();
+  /** Per source: fetch, or one that also trusts the source's missing intermediate certificate. */
+  private readonly fetchers = new Map<string, typeof fetch>();
 
   constructor(manifests: readonly SourceManifest[], opts: HttpOptions) {
     this.manifests = new Map(manifests.map((m) => [m.id, m]));
+    // A test's fetchFn replaces the network for every source.
+    for (const m of manifests)
+      if (m.intermediateCa && !opts.fetchFn) this.fetchers.set(m.id, httpsFetch(m.intermediateCa));
     this.opts = {
       timeoutMs: 8000,
       fetchFn: fetch,
@@ -122,7 +131,7 @@ export class HttpClient implements HttpLike {
       await this.pace(st, manifest.rateLimit.perSecond);
       this.spend(st, manifest.dailyBudget, sourceId);
       try {
-        const result = await this.once(url, init);
+        const result = await this.once(sourceId, url, init);
         st.failures = 0;
         return result;
       } catch (err) {
@@ -140,12 +149,15 @@ export class HttpClient implements HttpLike {
     }
   }
 
-  private async once(url: string, init: RequestOptions): Promise<string> {
+  private async once(sourceId: string, url: string, init: RequestOptions): Promise<string> {
     const headers: Record<string, string> = {
       Accept: init.accept ?? "*/*",
       "User-Agent": this.opts.userAgent,
       ...init.headers,
     };
+    if (init.cookies?.size) {
+      headers.Cookie = [...init.cookies].map(([k, v]) => `${k}=${v}`).join("; ");
+    }
     let body: string | undefined;
     if (init.form !== undefined) {
       headers["Content-Type"] = "application/x-www-form-urlencoded";
@@ -156,7 +168,7 @@ export class HttpClient implements HttpLike {
     }
     let res: Response;
     try {
-      res = await this.opts.fetchFn(url, {
+      res = await (this.fetchers.get(sourceId) ?? this.opts.fetchFn)(url, {
         method: init.method ?? (body !== undefined ? "POST" : "GET"),
         headers,
         ...(body !== undefined ? { body } : {}),
@@ -167,6 +179,12 @@ export class HttpClient implements HttpLike {
       const name = (err as { name?: string }).name;
       if (name === "TimeoutError" || name === "AbortError") throw new SourceError("timeout", "Timed out");
       throw new SourceError("network", (err as Error).message ?? "Network error");
+    }
+    if (init.cookies) {
+      for (const line of res.headers.getSetCookie?.() ?? []) {
+        const pair = /^\s*([^=;\s]+)=([^;]*)/.exec(line);
+        if (pair) init.cookies.set(pair[1] as string, pair[2] as string);
+      }
     }
     if (!res.ok) throw new SourceError("http", `HTTP ${res.status}`, res.status);
     const declared = Number(res.headers.get("content-length") ?? 0);
@@ -203,6 +221,53 @@ export class HttpClient implements HttpLike {
     st.nextSlot = slot + gap;
     if (slot > now) await this.opts.sleep(slot - now);
   }
+}
+
+/**
+ * fetch over node:https, trusting the usual roots plus one intermediate certificate (a server that leaves it
+ * out). Same options the client uses: method, headers, body, signal; a redirect is an error, as with fetch's
+ * redirect: "error". The body is cut off at 8 MB (the client then refuses anything over its own limit).
+ */
+export function httpsFetch(intermediatePem: string): typeof fetch {
+  const ca = [...tls.rootCertificates, intermediatePem];
+  return (input, init = {}) =>
+    new Promise<Response>((resolve, reject) => {
+      const req = https.request(
+        String(input),
+        {
+          method: init.method ?? "GET",
+          headers: init.headers as Record<string, string>,
+          ca,
+          ...(init.signal ? { signal: init.signal } : {}),
+        },
+        (res) => {
+          const status = res.statusCode ?? 0;
+          if (status >= 300 && status < 400) {
+            res.resume();
+            reject(new TypeError("fetch failed: redirect"));
+            return;
+          }
+          const chunks: Buffer[] = [];
+          let size = 0;
+          res.on("data", (c: Buffer) => {
+            size += c.length;
+            if (size > 8_000_000) req.destroy(new Error("Reply too large"));
+            else chunks.push(c);
+          });
+          res.on("error", reject);
+          res.on("end", () => {
+            const headers = new Headers();
+            const raw = res.rawHeaders;
+            for (let i = 0; i + 1 < raw.length; i += 2)
+              headers.append(raw[i] as string, raw[i + 1] as string);
+            resolve(new Response(status === 204 ? null : Buffer.concat(chunks), { status, headers }));
+          });
+        },
+      );
+      req.on("error", reject);
+      if (typeof init.body === "string") req.write(init.body);
+      req.end();
+    });
 }
 
 function safeHost(url: string): string | undefined {

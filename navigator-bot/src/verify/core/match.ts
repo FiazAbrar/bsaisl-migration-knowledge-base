@@ -24,6 +24,7 @@ const LEGAL: Record<string, { canon: string; family?: string }> = {
   pvt: { canon: "pvt", family: "limited" },
   private: { canon: "pvt", family: "limited" },
   sdn: { canon: "sdn", family: "limited" },
+  sendirian: { canon: "sdn", family: "limited" },
   bhd: { canon: "bhd", family: "limited" },
   berhad: { canon: "bhd", family: "limited" },
   llc: { canon: "llc", family: "limited" },

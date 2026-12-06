@@ -61,10 +61,14 @@ describe.each(SOURCES.map((s) => [s.manifest.id, s] as const))("source %s", (id,
       onUnmappedStatus: (_id, raw) => unmapped.push(raw),
       ...(source.bulk ? { store } : {}),
     };
-    // A number-only register is asked for its health-check number.
-    const query = m.searchBy.name ? { name: "x" } : { number: m.healthCheck.number ?? "" };
+    // A number-only register is asked for its health-check number; a register of Arabic or Cyrillic
+    // names only, for a name in that script.
+    const name = m.scripts.includes("latin") ? "x" : "ع";
+    // A search page's saved number reply comes from its number search (a different page from the name search).
+    const byNumber = !m.searchBy.name || (file.endsWith(".html") && file.startsWith("number-"));
+    const query = byNumber ? { number: m.healthCheck.number ?? "" } : { name };
     const { records } = await source.search(query, ctx);
-    if (source.bulk || file === `number-${m.healthCheck.number}.json`)
+    if (source.bulk || file.replace(/\.(json|html)$/, "") === `number-${m.healthCheck.number}`)
       expect(records.length).toBeGreaterThan(0);
     expect(unmapped).toEqual([]);
     for (const r of records) {

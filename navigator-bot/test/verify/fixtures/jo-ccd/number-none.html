@@ -1,0 +1,482 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" /><meta http-equiv="Pragma" content="no-cache" /><meta http-equiv="Expires" content="0" /><link href="css/CcdWebSiteCss/bootst/rap-icons/bootstrap-icons.min.css" rel="stylesheet" />
+
+    <style>
+        @font-face {
+            font-family: 'Cairo';
+            src: url('../css/CcdWebSiteCss/fonts/cairo/Cairo-Regular.ttf') format('truetype');
+            font-weight: 400;
+        }
+
+        @font-face {
+            font-family: 'Cairo';
+            src: url('../css/CcdWebSiteCss/fonts/cairo/Cairo-Bold.ttf') format('truetype');
+            font-weight: 700;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif !important;
+        }
+
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+
+            #printableArea, #printableArea * {
+                visibility: visible;
+            }
+
+            #printableArea {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                padding: 20px;
+                direction: rtl;
+                text-align: right;
+            }
+
+            .print-title {
+                display: block !important;
+            }
+
+            #printableArea table {
+                width: 100% !important;
+                border-collapse: collapse;
+            }
+
+            #printableArea th, #printableArea td {
+                border: 1px solid #000 !important;
+                padding: 8px;
+                font-size: 13px;
+                color: #000 !important;
+            }
+
+            #printableArea th {
+                background: #eee !important;
+            }
+        }
+
+        .print-title {
+            display: none;
+        }
+
+    .search-input[type="date"] {
+    direction: ltr;
+    text-align: left;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 6px 10px;
+    height: 38px;
+    width: 100%;
+    color: #555;
+}
+.search-input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.7;
+}
+    </style>
+
+    <link href="css/CcdWebSiteCss/bootstrap.css" rel="stylesheet" /><link href="css/CcdWebSiteCss/site.css" rel="stylesheet" />
+<title>
+	الاستعلام بواسطة الرقم الوطني للمنشأة
+</title></head>
+<body>
+    <form method="post" action="./bylink11" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="(trimmed)" />
+
+
+<script src="/Search/ScriptResource.axd?d=nnHyWnZ5bTPuYszCeiYmK07h4kVpW-eNkwxkrBj5Spgj-VEN3x7u_oE8nJlE1_VZjGn1CN1tA4BlsjfWSQioBTVC1IW2-acsRnpsanhnh-Y-WdQn49IeprT_kFszAaWkfA1tArcom-eNQzoXOFnpo-fVInHjWPZaIAUfp9WYQcI1&amp;t=ffffffff8333b97c" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="F0022B42" />
+<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+        
+        <nav class="navbar navbar-expand-lg  ">
+            <div class="container">
+                <!-- Right Side -->
+                <!-- Image on the left -->
+                <a class="navbar-brand" href="https://portal.ccd.gov.jo/home/homepage">
+                    <img src="/Search/img/CcdWebSiteImages/ccd.png" alt="Logo" width="100" height="75" />
+                </a>
+
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="btn btn-outline-dark mx-1" target="_blank" href="https://www.ccd.gov.jo/Default/Ar">
+                            <i class="bi bi-arrow-right"></i>
+                            العودة الى
+                        الموقع الرسمي</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <!--  -->
+
+        <nav
+            class="navbar navbar-expand-lg navbar-dark bg-white bd-light main-navabar">
+            <div class="container">
+                <!-- Right Side -->
+                <div class="dropdown me-auto  hover-dropdown">
+                    <a class=" a-hover dropdown-toggle" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">الخدمات الإلكترونية
+                    </a>
+
+                    <ul class="dropdown-menu dropdown-menu-start">
+                        <li class="li-marks">الخدمات الإلكترونية</li>
+                        <li><a class="dropdown-item" href="https://portal.ccd.gov.jo/account/login">تأسيس شركة
+                                جديدة</a></li>
+                        <li></li>
+                        <li><a class="dropdown-item" href="https://portal.ccd.gov.jo/account/companylogin">خدمات الشركات
+                                القائمة</a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li class="li-marks">خدمات الإستعلام</li>
+                        <li><a class="dropdown-item" href="https://portal.ccd.gov.jo/Search/Advertise">الإعلانات
+                                اليومية</a></li>
+                        <li></li>
+                        <li><a class="dropdown-item" href="https://portal.ccd.gov.jo/Search/Advertise2">الجريدة
+                                الرسمية</a></li>
+
+
+
+                        <li><a class="dropdown-item" href="https://portal.ccd.gov.jo/searchcriteria">استعلام
+                                الشركات</a></li>
+                        <li></li>
+                        <li><a class="dropdown-item" href="https://portal.ccd.gov.jo/Search/insol">سجل الإعسار
+                                الإلكتروني</a></li>
+                        <li><a class="dropdown-item" href="https://portal.ccd.gov.jo/Search/CDST">إحصائيات
+                                الشركات</a></li>
+
+                    </ul>
+                </div>
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item  ">
+                        <a class="nav-link a-hover" href="https://www.ccd.gov.jo/AR/Pages/EServices">تسجيل
+                            الدخول الى بوابة
+                            الخدمات
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </nav>
+
+        <div class="header_Scss">
+            <svg class="waves_Scss" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto" style="background: #214982">
+                <!-- مطابق للفوتر -->
+
+                <defs>
+                    <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s58 18 88 18
+               58-18 88-18 58 18 88 18v44h-352z">
+                    </path>
+                </defs>
+
+                <g class="parallax">
+
+                    <use xlink:href="#gentle-wave" x="48" y="3" fill="#96abc5"></use>
+                    <!-- أزرق رمادي متوسط -->
+                    <use xlink:href="#gentle-wave" x="48" y="5" fill="#749ec1"></use>
+                    <!-- سلفر ناعم -->
+                    <use xlink:href="#gentle-wave" x="48" y="7" fill="#5c7996"></use>
+                    <!-- رمادي فاتح -->
+                </g>
+            </svg>
+        </div>
+
+    <div class="container">
+        <nav aria-label="breadcrumb">
+    <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item">
+            <a href="/">الصفحة الرئيسية</a>
+        </li>
+        
+    <li class="breadcrumb-item">
+        <a href="/searchcriteria">استعلام الشركات</a>
+    </li>
+    <li class="breadcrumb-item active text-bold">الاستعلام بواسطة الرقم الوطني للمنشأة</li>
+
+    <script type="text/javascript">
+        function PrintTable() {
+            var grid = document.getElementById('grdResult');
+
+            if (!grid || grid.rows.length <= 1) {
+                alert('لا توجد نتائج للطباعة');
+                return false;
+            }
+
+            window.print();
+            return false;
+        }
+    </script>
+
+    <div class="container">
+            <h1 class="page-title text-start">
+                                نموذج الاستعلام بواسطة الرقم الوطني للمنشأة
+    </h1>
+        <div class="row">
+
+            <div class="col-xs-12 innercommon">
+
+                <div class="col-md-12 col-sm-12 col-xs-12 rightpart">
+
+                    <div class="col-xs-12 rightconts">
+
+                        <div class="borderline"></div>
+
+                        <div class="col-xs-12 rinnerbox">
+
+                            <input name="ctl00$BreadcrumbPlace$hdContentId" type="hidden" id="BreadcrumbPlace_hdContentId" />
+
+                            <div id="BreadcrumbPlace_UpdatePanel1">
+	
+
+                                    <!-- Search Section -->
+                                        <div class="search-section ">
+                                            <div class="row g-4">
+                                                <div class="col-12 col-md-6 col-lg-4">
+                                                    <label for="companyID">
+                                                        الرقم الوطني للمنشأة <span class="required">*</span>
+                                                    </label>
+
+                                                    <div class="row g-2 align-items-start">
+                                                        <div>
+                                                            <input name="ctl00$BreadcrumbPlace$companyID" type="text" value="200999991" maxlength="9" id="BreadcrumbPlace_companyID" class="form-control search-input" placeholder="الرقم الوطني للمنشأة" inputmode="numeric" autocomplete="off" />
+                                                            <small id="companyIDError" class="text-danger col-10"></small>
+                                                        </div>
+                                                        <div class="col-4">
+                                                            <input type="submit" name="ctl00$BreadcrumbPlace$btnSearch" value="بحث" id="BreadcrumbPlace_btnSearch" class="btn btn-sm search-button" />
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+
+                                                        <div class="col-md-4">
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group">
+                                                        <div class="col-md-offset-2 col-md-8">
+                                                            <br />
+                                                            <br />
+                                                        </div>
+                                                    </div>
+                                                    <p class="result-note">
+                                                        نتائج البحث ستظهر في الجدول أدناه.
+                                                    </p>
+                                                </div>
+                                                <div class="col-12 col-md-6 col-lg-4">
+                                                    <div class="help-box">
+                                                        <div class="help-title">
+                                                            <span class="help-icon">i</span>
+                                                            نصائح للبحث
+                                                        </div>
+                                                        <ul class="help-list">
+                                                            <li>ادخل الرقم الوطني للشركة المطلوب البحث عنها ثم اضغط (بحث)  
+                                                            </li>
+                                                            <li>بعد العثور على معلومات المنشأة قم بالضغط على اسم المنشأة  
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    <!-- Search Results -->
+                                    <div class="search-form">
+
+                                        <div class="row">
+
+                                            <div class="col-lg-12">
+                                                <br />
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Result Label -->
+                                        <div class="row">
+
+                                            <div class="col-md-12">
+
+                                                <span id="BreadcrumbPlace_lblResult"><b><font size="5">نتيجة البحث</font></b></span>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- GridView -->
+                                        <div class="row">
+
+                                            <div class="col-md-12" style="overflow-x: auto;">
+
+                                                <div id="printableArea">
+
+                                                    <h4 class="print-title" style="text-align: center;">
+                                                        نتائج البحث - الاستعلام بواسطة الرقم الوطني للمنشأة
+                                                    </h4>
+
+                                                    <div>
+		<table class="table table-bordered table-lg mb-2 text-center" cellspacing="0" rules="all" border="1" id="grdResult" width="100%">
+			<tr bgcolor="#F0F0F0">
+				<th scope="col">الرقم الوطني للمنشأه</th><th scope="col">اسم الشركة</th><th scope="col">النوع</th><th scope="col">رقم التسجيل</th><th scope="col">تاريخ التسجيل</th><th scope="col">رأس المال</th><th scope="col">الحالة</th><th scope="col">المحافظة</th><th scope="col">التلفون</th><th scope="col">الخلوي</th>
+			</tr><tr>
+				<td colspan="10">لا يوجد نتائج</td>
+			</tr>
+		</table>
+	</div>
+
+                                                </div>
+
+                                            </div>
+
+                                        </div>
+
+                                        <!-- Print Button -->
+                                        <div class="row">
+
+                                            <div class="col-md-12">
+
+                                               
+                                        </div>
+
+                                
+</div>
+
+                            <!-- Loading Progress -->
+                            <div id="BreadcrumbPlace_UpdateProgress2" style="display:none;">
+	
+
+                                    <div class="divMessageBox animated fadeIn fast">
+
+                                        <div class="MessageBoxContainer animated fadeIn fast center">
+
+                                            <img src="img/Loading1.gif" height="64" width="64" />
+
+                                            <br />
+
+                                            <h1>يرجى الإنتظار ...</h1>
+
+                                        </div>
+
+                                    </div>
+
+                                
+</div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/CcdWebSiteJs/jquery-3.7.1.min.js"></script>
+  <script>
+    $(document).ready(() => {
+        var $input = $('#BreadcrumbPlace_companyID');
+        var $error = $('#companyIDError');
+        var $btnSearch = $('#BreadcrumbPlace_btnSearch');
+        var isTouched = false; 
+
+        $error.hide();
+
+        function validateCompanyID() {
+            if (!isTouched) {
+                return true;
+            }
+
+            var val = $input.val().trim();
+            var isValid = /^[0-9]{9}$/.test(val);
+
+            if (val === '') {
+                $error.text('الرقم الوطني للمنشأة مطلوب').show();
+                $input.addClass('is-invalid').removeClass('is-valid');
+                return false;
+            }
+
+            if (!isValid) {
+                $error.text('الرقم الوطني للمنشأة يجب أن يكون 9 أرقام فقط').show();
+                $input.addClass('is-invalid').removeClass('is-valid');
+                return false;
+            }
+
+            $error.hide();
+            $input.removeClass('is-invalid').addClass('is-valid');
+            return true;
+        }
+
+        $input.on('keypress', (e) => {
+            if (e.which === 8 || e.which === 0 || e.which === 46) return;
+            if (e.which < 48 || e.which > 57) {
+                e.preventDefault();
+            }
+        });
+
+        $input.on('input', () => {
+            isTouched = true;
+            validateCompanyID();
+        });
+
+        $input.on('blur', () => {
+
+            if ($input.val().trim() !== '') {
+                isTouched = true;
+                validateCompanyID();
+            }
+        });
+
+        $btnSearch.on('click', (e) => {
+            isTouched = true; 
+            if (!validateCompanyID()) {
+                e.preventDefault();
+                $input.focus();
+                return false;
+            }
+        });
+    });
+</script>
+
+    </ol>
+</nav>
+                 
+                
+            </div>
+    </form>
+    <footer>
+        <div class="mb-2">
+            <a href="https://www.ccd.gov.jo/Ar/Pages/%D8%A7%D8%AA%D8%B5%D9%84_%D8%A8%D9%86%D8%A7">اتصل بنا</a>
+            <span class="mx-3">|</span>
+            <a href="https://www.ccd.gov.jo/Ar/Pages/%D9%86%D8%A8%D8%B0%D8%A9_%D8%B9%D9%86_%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9">عن الدائرة</a>
+        </div>
+
+        <div>
+            دائرة مراقبة الشركات، جميع الحقوق محفوظة. 2026 ©
+        </div>
+
+        <div>
+            هاتف مركز الاتصال الوطني:
+                <span dir="ltr">+962 (6) 500 8080</span>
+        </div>
+    </footer>
+    <script src="../js/CcdWebSiteJs/jquery.js"></script>
+    <script src="../js/CcdWebSiteJs/bootstrap.js"></script>
+    <script src="../js/bootstrap-datetimepicker.min.js"></script>
+    
+</body>
+</html>

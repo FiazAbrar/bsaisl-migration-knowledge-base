@@ -75,6 +75,11 @@ export interface SourceManifest {
   dailyBudget: number;
   /** Hosts this source may call; nothing else is allowed. */
   hosts: string[];
+  /**
+   * The intermediate certificate (PEM) a register's server fails to send, so its chain can be checked against
+   * the usual trusted roots. Verification stays on; this adds the one missing link.
+   */
+  intermediateCa?: string;
   terms: Terms;
   /** A company that must always be found: the daily live check. */
   healthCheck: { name?: string; number?: string; expectId: string };
@@ -117,6 +122,11 @@ export interface HttpRequestOptions {
   form?: Record<string, string>;
   /** Extra headers, e.g. a register's API key. */
   headers?: Record<string, string>;
+  /**
+   * A cookie jar for one search (name → value): sent with the request, and filled from the reply's
+   * Set-Cookie. For search pages that need the session cookie from the page they served (Jordan).
+   */
+  cookies?: Map<string, string>;
 }
 
 export interface HttpLike {

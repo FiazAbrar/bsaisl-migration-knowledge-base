@@ -1,0 +1,86 @@
+{
+  "page": 1,
+  "pageSize": 50,
+  "totalItems": 5,
+  "numberOfPages": 1,
+  "displayStart": 1,
+  "displayEnd": 5,
+  "displayCount": 5,
+  "lists": [
+    {
+      "id": 76655,
+      "name": "COOEC - SALISHAH JV SDN BHD",
+      "registrationNo": "RC20002711",
+      "entityTypeId": 2,
+      "registrationDate": "2018-02-06T00:00:00",
+      "entityStatus": 7,
+      "address": {
+        "mukim": "Not Specified",
+        "district": {
+          "id": 1,
+          "name": "Brunei Muara"
+        }
+      }
+    },
+    {
+      "id": 90138,
+      "name": "M.S. SALISHAH & SONS",
+      "registrationNo": "P00011600",
+      "entityTypeId": 1,
+      "registrationDate": "1980-11-18T00:00:00",
+      "entityStatus": 2,
+      "address": {
+        "mukim": "Not Specified",
+        "district": {
+          "id": 2,
+          "name": "Belait"
+        }
+      }
+    },
+    {
+      "id": 183420,
+      "name": "SALISHAH & SONS (B) SDN BHD",
+      "registrationNo": "RC00002988",
+      "entityTypeId": 2,
+      "registrationDate": "1989-09-06T00:00:00",
+      "entityStatus": 1,
+      "address": {
+        "mukim": "Kuala Belait",
+        "district": {
+          "id": 2,
+          "name": "Belait"
+        }
+      }
+    },
+    {
+      "id": 184917,
+      "name": "SALISHAH HOLDINGS SDN BHD ( Ceased 276 (6) Bil No.8, 15/4/2015 )",
+      "registrationNo": "RC00004620",
+      "entityTypeId": 2,
+      "registrationDate": "1998-06-22T00:00:00",
+      "entityStatus": 5,
+      "address": {
+        "mukim": "Not Specified",
+        "district": {
+          "id": 2,
+          "name": "Belait"
+        }
+      }
+    },
+    {
+      "id": 67289,
+      "name": "SALISHAH TRAINING SOLUTIONS",
+      "registrationNo": "P20019395",
+      "entityTypeId": 1,
+      "registrationDate": "2019-06-11T00:00:00",
+      "entityStatus": 2,
+      "address": {
+        "mukim": "Not Specified",
+        "district": {
+          "id": 2,
+          "name": "Belait"
+        }
+      }
+    }
+  ]
+}

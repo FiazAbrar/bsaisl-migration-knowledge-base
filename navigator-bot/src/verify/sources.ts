@@ -4,10 +4,12 @@
  * Banglish). Checklist: company-verification/build-plan.md, section 8.
  */
 import { CATALOG } from "./catalog.ts";
+import { bnOcp } from "./sources/bn-ocp.ts";
 import { byGrp } from "./sources/by-grp.ts";
 import { cyDrcor } from "./sources/cy-drcor.ts";
 import { fjRoc } from "./sources/fj-roc.ts";
 import { frRne } from "./sources/fr-rne.ts";
+import { joCcd } from "./sources/jo-ccd.ts";
 import { khMoc } from "./sources/kh-moc.ts";
 import { mnGasr } from "./sources/mn-gasr.ts";
 import { mvMbr } from "./sources/mv-mbr.ts";
@@ -27,6 +29,8 @@ export const SOURCES: readonly Source[] = [
   roAnaf,
   rsApr,
   mnGasr,
+  bnOcp,
+  joCcd,
 ];
 
 export interface CountryInfo {
