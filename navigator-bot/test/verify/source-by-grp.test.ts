@@ -6,7 +6,7 @@ import { describe, expect, it } from "vitest";
 import { renderResult } from "../../src/verify/answer.ts";
 import { mainScript, sameScript } from "../../src/verify/core/match.ts";
 import { createVerifier } from "../../src/verify/index.ts";
-import { byGrp } from "../../src/verify/sources/by-grp.ts";
+import { byGrp, placeOf } from "../../src/verify/sources/by-grp.ts";
 import { fixture } from "./helpers.ts";
 
 /** A fake GRP server: known UNPs answer from fixtures, any other UNP gets the real "no data" 400. */
@@ -55,6 +55,18 @@ describe("Belarus (by-grp)", () => {
     const r = await verifier().check({ country: "by", number: "600122611" });
     expect(r.reason).toBe("number_not_found");
     expect(r.sources[0]?.outcome).toBe("none_by_number");
+  });
+
+  it("shows the Russian status, and the town and region after the address, with their meaning", async () => {
+    const r = await verifier().check({ country: "by", number: "600122610" });
+    const bn = renderResult(r, [byGrp.manifest], "bn");
+    expect(bn).toContain("Действующий (সক্রিয়)");
+    expect(bn).toContain("г. Солигорск, ул. Коржа, дом 5 (Soligorsk, মিনস্ক অঞ্চল)");
+    expect(renderResult(r, [byGrp.manifest], "en")).toContain("(Soligorsk, Minsk region)");
+    expect(placeOf("г.Минск,ул.Бабушкина,62,ком.410")).toBe("Минск");
+    expect(byGrp.manifest.gloss?.("Минск", "bn")).toBe("Minsk, মিনস্ক");
+    expect(placeOf("Гомельская обл., Речицкий р-н")).toBe("Гомельская");
+    expect(placeOf("ул. Ленина, 5")).toBeUndefined();
   });
 
   it("does not search by name (the name search is behind a CAPTCHA)", async () => {

@@ -18,6 +18,16 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Employer check: Bangla next to Belarusian and Cambodian status and town · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon asked for the same glosses as Jordan, Serbia and Mongolia for Belarus and Cambodia.
+- **Done:**
+  - **Belarus:** its 3 Russian status words in Bangla and English. The register gives only a full Russian address, so the town ("г. …") and region ("… область") are picked out of it and their meaning follows the address: "… г. Солигорск, ул. Коржа, дом 5 (Soligorsk, মিনস্ক অঞ্চল)". Towns are shown in Latin letters; Minsk and the five regional capitals also get Bangla; the six regions get English and Bangla.
+  - **Cambodia:** the register is already in English, so Bangla only: "Registered (APPROVED) (নিবন্ধিত, সক্রিয়)" and the 25 provinces ("Phnom Penh (নমপেন)"), matched however the province is spelled (spaces, accents, "Capital").
+- **Where:** `navigator-bot/src/verify/sources/by-grp.ts`, `sources/kh-moc.ts`; tests in `test/verify/source-by-grp.test.ts` and `sources-cy-mv-kh-fj.test.ts`.
+- **Checked by:** 443 tests pass, typecheck and lint clean. Live from Dhaka in Bangla: Belarus UNP 600122610 and Cambodia 00003077 show the lines above.
+- **Open:** Belarusian addresses that name neither "г." nor a region (villages written another way) show without a gloss. Bangla place spellings are phonetic, unchecked by a native speaker.
+
 ## 2026-12-06 · Employer check: Bangla next to Serbian and Mongolian status and town · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon asked for the same glosses as Jordan's for Mongolia and Serbia, whose answers show Cyrillic only.

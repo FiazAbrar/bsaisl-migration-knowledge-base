@@ -239,6 +239,11 @@ describe("Cambodia (kh-moc)", () => {
     expect(num(khMoc, "1234567")).toBeUndefined();
     const hit = await khMoc.search({ number: "00003077" }, ctxWith([read("kh-moc", "number-00003077.json")]));
     expect(hit.records.map((x) => x.id)).toEqual(["00003077"]);
+    // Bangla for the status and province; nothing added in English, which the register already uses.
+    expect(khMoc.manifest.gloss?.(hit.records[0]?.statusRaw ?? "", "bn")).toBe("নিবন্ধিত, সক্রিয়");
+    expect(khMoc.manifest.gloss?.(hit.records[0]?.town ?? "", "bn")).toBe("নমপেন");
+    expect(khMoc.manifest.gloss?.("Kratié", "bn")).toBe("ক্রাচেহ");
+    expect(khMoc.manifest.gloss?.("Phnom Penh", "en")).toBeUndefined();
     expect((await khMoc.search({ name: "AXIATA" }, ctxWith([read("kh-moc", "none.json")]))).records).toEqual(
       [],
     );
