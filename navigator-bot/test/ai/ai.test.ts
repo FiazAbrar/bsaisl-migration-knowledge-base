@@ -1,6 +1,6 @@
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { AiAnswerer, costOf, toMarkdownBold } from "../../src/ai/answerer.ts";
+import { AiAnswerer, costOf, englishDigits, tidyAnswer, toMarkdownBold } from "../../src/ai/answerer.ts";
 import { createMemoryUpdater } from "../../src/ai/memory.ts";
 import { significantNumbers, unsupportedNumbers } from "../../src/ai/numbers.ts";
 import { systemPrompt } from "../../src/ai/prompt.ts";
@@ -78,6 +78,20 @@ describe("numbers check", () => {
       "01711",
     ]);
   });
+  it("keeps numbers apart at a comma and space, and joins a phone number's parts", () => {
+    expect(significantNumbers("খরচ 1,54,000, ১৫ নভেম্বর 2026; ফোন +880 9610102030")).toEqual([
+      "154000",
+      "2026",
+      "8809610102030",
+    ]);
+    expect(significantNumbers("7.5 লাখ, 3-4 মাস")).toEqual([]);
+  });
+  it("checks each end of a range, and never joins numbers across a line", () => {
+    expect(unsupportedNumbers("বয়স 25-45 বছর", ["age 25 to 45"])).toEqual([]);
+    expect(unsupportedNumbers("RM 1,500-12,000", ["RM 1,500 to RM 12,000"])).toEqual([]);
+    expect(unsupportedNumbers("ফি: SR 1,500\n12 মাস পরে", ["fee SR 1,500. Valid 12 months"])).toEqual([]);
+    expect(significantNumbers("ফোন 01711-123456")).toEqual(["01711123456"]);
+  });
   it("accepts numbers the guides contain and the help lines", () => {
     expect(unsupportedNumbers("The cap is 165,000 taka; call 16135.", ["capped at 165,000 taka"])).toEqual(
       [],
@@ -91,6 +105,17 @@ describe("helpers", () => {
     expect(toMarkdownBold("Send *delete my data* now")).toBe("Send **delete my data** now");
     expect(toMarkdownBold("* a list item")).toBe("* a list item");
     expect(toMarkdownBold("already **bold** here")).toBe("already **bold** here");
+  });
+  it("writes every digit in English and tidies the reply", () => {
+    expect(englishDigits("১৫ নভেম্বর 2026, ১,৫৪,০০০ টাকা")).toBe("15 নভেম্বর 2026, 1,54,000 টাকা");
+    expect(tidyAnswer(["  *খরচ* ১৬৫০০০", "", "", "", "সূত্র: গাইড  "].join("\n"))).toBe(
+      ["**খরচ** 165000", "", "সূত্র: গাইড"].join("\n"),
+    );
+  });
+  it("turns a leaked news marker into Bangla", () => {
+    expect(tidyAnswer("ফেরত পাঠানো হয় (news report)। আগে (news report, 2021)")).toBe(
+      "ফেরত পাঠানো হয় (খবর অনুযায়ী)। আগে (2021 সালের খবর অনুযায়ী)",
+    );
   });
   it("reads OpenRouter's reported cost", () => {
     expect(costOf({ openrouter: { usage: { cost: 0.0123 } } })).toBe(0.0123);
@@ -142,6 +167,9 @@ describe("AiAnswerer", () => {
     expect(answer.text).toBe("Reports say fees are capped at **165,000 taka**.");
     expect(answer.costUsd).toBeCloseTo(0.005);
     expect(JSON.stringify(prompts.at(-1))).toContain("165,000 taka (news report)");
+    expect(answer.trace?.sections).toEqual([`${section?.slug} > ${section?.path}`]);
+    expect(answer.trace?.steps).toBe(3);
+    expect(answer.trace?.retried).toBe(false);
   });
 
   it("asks again when the answer has a number the guides don't contain", async () => {
@@ -154,6 +182,16 @@ describe("AiAnswerer", () => {
     );
     expect(answer.text).toBe("I couldn't confirm the fee in the guide.");
     expect(JSON.stringify(prompts.at(-1))).toContain("999999");
+    expect(answer.trace?.retried).toBe(true);
+    expect(answer.trace?.unsupported).toEqual([]);
+  });
+
+  it("asks once more when the model ends without a reply", async () => {
+    const { model } = scripted([text(""), text("The guide doesn't cover that.")]);
+    const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
+      input("anything?"),
+    );
+    expect(answer.text).toBe("The guide doesn't cover that.");
   });
 });
 

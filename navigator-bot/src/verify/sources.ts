@@ -3,10 +3,17 @@
  * sources/, add it to SOURCES, and add the country to COUNTRIES (names people type, in English, Bangla and
  * Banglish). Checklist: company-verification/build-plan.md, section 8.
  */
+import { CATALOG } from "./catalog.ts";
+import { byGrp } from "./sources/by-grp.ts";
+import { cyDrcor } from "./sources/cy-drcor.ts";
+import { fjRoc } from "./sources/fj-roc.ts";
 import { frRne } from "./sources/fr-rne.ts";
+import { khMoc } from "./sources/kh-moc.ts";
+import { mvMbr } from "./sources/mv-mbr.ts";
+import { sgAcra } from "./sources/sg-acra.ts";
 import type { Lang, Source } from "./types.ts";
 
-export const SOURCES: readonly Source[] = [frRne];
+export const SOURCES: readonly Source[] = [frRne, sgAcra, cyDrcor, mvMbr, khMoc, fjRoc, byGrp];
 
 export interface CountryInfo {
   /** Country id used by the sources (ISO 3166-1 alpha-2, lower case). */
@@ -18,14 +25,20 @@ export interface CountryInfo {
   guide?: string;
 }
 
-export const COUNTRIES: readonly CountryInfo[] = [
-  { id: "fr", name: { en: "France", bn: "ফ্রান্স" }, aliases: ["france", "french", "paris", "ফ্রান্স", "ফ্রান্সে"] },
-];
+/** Every destination the checker knows (src/verify/catalog.ts); only those with a source in use are searched. */
+export const COUNTRIES: readonly CountryInfo[] = CATALOG;
 
-/** Enabled sources for one country (a country can have several: registers and labour lists). */
+/**
+ * Sources in use for one country (a country can have several: registers and labour lists): switched on,
+ * terms reviewed, and automated access allowed by those terms.
+ */
 export function sourcesFor(country: string, sources: readonly Source[] = SOURCES): Source[] {
   return sources.filter(
-    (s) => s.manifest.country === country && s.manifest.enabled && s.manifest.terms.reviewedOn,
+    (s) =>
+      s.manifest.country === country &&
+      s.manifest.enabled &&
+      Boolean(s.manifest.terms.reviewedOn) &&
+      s.manifest.terms.automationAllowed,
   );
 }
 
@@ -36,10 +49,14 @@ export function supportedCountries(sources: readonly Source[] = SOURCES): Countr
 
 /** The supported country named in a message, if any. */
 export function detectCountry(text: string, sources: readonly Source[] = SOURCES): CountryInfo | undefined {
-  const lower = text.toLowerCase();
+  // NFC evens out the two ways of writing য় (one code point, or য + nukta).
+  const lower = text.normalize("NFC").toLowerCase();
   return supportedCountries(sources).find((c) =>
-    c.aliases.some((a) =>
-      /[ঀ-৿]/.test(a) ? lower.includes(a) : new RegExp(`(^|[^\\p{L}])${a}([^\\p{L}]|$)`, "u").test(lower),
-    ),
+    c.aliases.some((alias) => {
+      const a = alias.normalize("NFC").toLowerCase();
+      return /[ঀ-৿]/.test(a)
+        ? lower.includes(a)
+        : new RegExp(`(^|[^\\p{L}])${a}([^\\p{L}]|$)`, "u").test(lower);
+    }),
   );
 }

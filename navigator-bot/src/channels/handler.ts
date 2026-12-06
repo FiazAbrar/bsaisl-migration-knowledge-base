@@ -9,9 +9,11 @@
  * Messages that arrive while the previous one is being answered are handed over together by Chat SDK
  * (`context.skipped`); they are answered as one question, so nothing is lost.
  */
-import type { Message, MessageContext, Thread } from "chat";
-import { detectLang, MESSAGES } from "../conversation/i18n.ts";
+import type { Attachment, Message, MessageContext, Thread } from "chat";
+import { MESSAGES } from "../conversation/i18n.ts";
 import type { Conversation, IncomingMessage } from "../conversation/pipeline.ts";
+import type { IncomingFile } from "../docs/flow.ts";
+import { readableType } from "../docs/reader.ts";
 import type { Inbox } from "../memory/inbox.ts";
 import { type Channel, userKey } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
@@ -41,7 +43,29 @@ export function isPlaceholder(text: string): boolean {
   return PLACEHOLDER.test(text.trim());
 }
 
-/** What the person sent, as the conversation sees it. */
+/** A photo, screenshot or PDF the bot can read; photos without a type are taken as JPEG (Telegram). */
+export function readableFile(a: Attachment): IncomingFile | undefined {
+  if (a.type !== "image" && a.type !== "file") return undefined;
+  const mediaType = readableType(a.mimeType ?? (a.type === "image" ? "image/jpeg" : undefined));
+  const { data, fetchData } = a;
+  if (!mediaType || (!fetchData && !data)) return undefined;
+  return {
+    mediaType,
+    ...(a.size !== undefined ? { size: a.size } : {}),
+    fetch: async () => {
+      const raw = fetchData ? await fetchData() : data;
+      if (raw instanceof Blob) return new Uint8Array(await raw.arrayBuffer());
+      if (raw instanceof ArrayBuffer) return new Uint8Array(raw);
+      if (raw) return new Uint8Array(raw.buffer, raw.byteOffset, raw.byteLength);
+      throw new Error("The attachment has no data");
+    },
+  };
+}
+
+/**
+ * What the person sent, as the conversation sees it. A readable photo or PDF becomes a "file" (the first one,
+ * if several came together), with any typed text as its caption.
+ */
 export function toIncoming(
   channel: Channel,
   key: string,
@@ -50,6 +74,11 @@ export function toIncoming(
 ): IncomingMessage {
   const texts = messages.map((m) => m.text.trim()).filter((t) => t && !isPlaceholder(t));
   const base = { channel, userKey: key, ...(ipKey ? { ipKey } : {}) };
+  const file = messages
+    .flatMap((m) => m.attachments ?? [])
+    .map(readableFile)
+    .find((f) => f !== undefined);
+  if (file) return { ...base, kind: "file", file, ...(texts.length ? { text: texts.join("\n") } : {}) };
   if (texts.length === 0) return { ...base, kind: "other" };
   return { ...base, kind: "text", text: texts.join("\n") };
 }
@@ -109,7 +138,7 @@ export class MessageHandler {
       this.deps.onError?.(err, incoming.channel);
       // Tell the person something went wrong, if the channel still works; the inbox keeps the message
       // so it is answered again after a restart.
-      const lang = detectLang(incoming.text ?? "");
+      const lang = this.deps.conversation.replyLang(incoming.text ?? "");
       await thread.post({ markdown: MESSAGES[lang].error }).catch(() => undefined);
     }
   }

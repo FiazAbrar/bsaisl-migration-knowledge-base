@@ -18,6 +18,347 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Employer check: a brand name with the right number is no longer a red flag · agent for Angkon-Dutta-Joy
+
+- **Why:** the blind test found that the Maldives number C-0024/1988 with "Dhiraagu" (the brand of DHIVEHI RAAJJEYGE GULHUN Plc) gave a red flag. People often type a brand or short name.
+- **Done:**
+  - A typed name that differs completely from the registered name for that number is now "couldn't confirm", not a red flag. It is still never "found".
+  - New wording, English and Bangla: it shows the registered name. If the papers show that name, the person may have typed a brand name; if they show another name, don't pay (the borrowed-number trick).
+  - On a document the name is printed, not typed, so a completely different name for its number stays a red flag there.
+- **Where:** `navigator-bot/src/verify/service.ts`, `src/verify/answer.ts`, `src/docs/assess.ts`; tests in `test/verify/` and `test/docs/`.
+- **Checked by:** 372 tests pass, typecheck and lint clean. The Dhiraagu case re-run live: cannot_confirm / number_name_mismatch.
+- **Also:** the combined-verdict rule in `company-verification/build-plan.md` now says the same.
+
+## 2026-12-06 · Chat employer check starts on everyday wording · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon wrote "company verification for singapore", then "201527252G UEN number". The bot answered from the guide ("I can't verify the company") because the check only started on exact phrases like "check company".
+- **Blind test first:** an agent that hadn't seen the work tested the six automatic countries live. All six work through the API (number search reliable; name search only with the full legal name). It found a false red flag in the Maldives (right number plus the brand name "Dhiraagu"), not fixed yet.
+- **Done:**
+  - A short message (up to 10 words, not a question) with a company word and a checking word now starts the check, in English, Banglish and Bangla.
+  - A short message naming a country's number word with a valid number ("UEN", "SIREN", "UNP") starts the check at the name step, with the number kept from masking.
+  - Mid-check, only the exact phrases restart it, so a company name containing "check" isn't mistaken for a restart.
+- **Where:** `navigator-bot/src/conversation/check-flow.ts`, tests in `navigator-bot/test/conversation/check-flow.test.ts`.
+- **Checked by:** 371 tests pass, typecheck and lint clean. 201527252G searched live: Seatrium (SG) Pte. Ltd., Registered.
+- **Open:**
+  - `EMPLOYER_CHECK=on` on Render: Angkon confirmed it is set (6 Dec 2026).
+  - The Maldives brand-name false red flag (fixed in the next entry).
+
+## 2026-12-06 · Bot document checks: fee cap, working hours, passport, no receipt · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's test job offer (Saudi, Tk 4,80,000, 10 hours a day, passport kept, no receipt) was read correctly, but the bot only flagged the personal-account payment and paying before documents.
+- **Done:**
+  - The reader now looks for two more signs: the employer or agency keeping the passport, and a payment with no receipt. Both are red flags.
+  - New per-country `rules` in the catalogue. Saudi Arabia: 8 normal hours a day (C0001; more is overtime, C0005), 10 for house workers (D0004), cap Tk 1,65,000 (A0013), passport never kept (C0022).
+  - A taka fee above the cap is a red flag, written in lakh ("Tk 4,80,000"), with a note that the BMET permission letter may set a lower maximum.
+  - More hours than the normal day is a warning (overtime must be paid extra). For house workers only more than 10 hours is flagged, as a red flag.
+- **Where:** `navigator-bot/src/docs/` (reader, assess), `navigator-bot/src/verify/` (catalog, catalog-types), tests in `navigator-bot/test/docs/docs.test.ts`.
+- **Checked by:** 368 tests pass, typecheck and lint clean. Not yet re-tested live with the PDF.
+- **Open:**
+  - The Tk 1,65,000 cap is cited from a news report of the 2016 ministry decision (A0013). An official copy of the cost list would be better.
+  - D0004 (house workers' 10 hours) is from an undated Musaned page.
+  - Rules exist for Saudi Arabia only. Other countries need their hours and cap from their guides.
+
+## 2026-12-05 · VIES terms review: not usable; Portugal back to fallback · agent for Angkon-Dutta-Joy
+
+- **Reviewed:** the European Commission's VIES FAQ, technical page and disclaimer.
+  - The REST API is open to "any third-party application", but the disclaimer limits the site to businesses checking trading partners and says "any other use … is strictly forbidden" and "any retransmission … is expressly forbidden".
+  - So the bot can't use it, and workers shouldn't be sent there to check employers either.
+- **Done:**
+  - Took VIES out of the bot's Portugal steps (live for about an hour).
+  - Portugal is now fallback-only. The register and the EU's e-Justice company search both block Bangladesh, so the bot says someone in Portugal can open the certidão permanente with the company's access code, plus the BMET letter check.
+  - New barrier type `geo_block`. Guard test: no link to the register or VIES.
+  - Also read ZATCA's terms: they forbid marketing, data analysis and selling, not a worker's own check. Saudi steps unchanged.
+- **Checked by:** 363 tests pass, typecheck and lint clean.
+- **Open:** a paid Portuguese company-data service, or a contact in Portugal, if Portugal checks are needed.
+
+## 2026-12-05 · Portugal employer check: EU VIES instead of the blocked register · agent for Angkon-Dutta-Joy
+
+- **Found:** Portugal's commercial register (conservatoria.justica.gov.pt) refuses connections from Bangladesh. Angkon confirmed it on 4G; it opens from the US and Portugal.
+- **Done:** the bot's Portugal steps now use the European Commission's VIES VAT check. It opens from Bangladesh with no login or CAPTCHA. It shows the name and address for a company's NIPC; tested with EDP, S.A. (500697256). The blocked register moved to the fallback, with the BMET permission-letter check. Guard test added; `company-verification/captcha-inventory.md` updated.
+- **Checked by:** 363 tests pass, lint clean; VIES searched live from Bangladesh.
+- **Open:** review the VIES API terms; if allowed, the bot can check Portuguese and other EU VAT numbers itself.
+
+## 2026-12-05 · Hidden-login check of every page the bot sends people to · agent for Angkon-Dutta-Joy
+
+- **Why:** the Saudi company search turned out to need a Saudi ID login. Every other "search it yourself" page needed the same test.
+- **Done:** opened 16 pages in 12 countries from Bangladesh.
+  - **UAE:** Abu Dhabi's Tahaqaq licence check now needs a UAE PASS login. Removed from the bot's steps; the fallback says so and warns that tamabudhabi.com is not the government's site.
+  - **Mauritius:** the search moved to onlinesearch.mns.global. Link and accepted screenshot addresses updated.
+  - **Portugal:** the certidão permanente site refused our Bangladesh connection but opens from the US and Portugal. Not changed yet.
+  - Results in `company-verification/captcha-inventory.md`, "Login check, 5 Dec 2026". Test guards added.
+- **Checked by:** 363 tests pass, typecheck and lint clean.
+- **Open:**
+  - Portugal: does the page open in Bangladesh on mobile data?
+  - Kuwait, Oman, Malaysia, Dubai: a person needs to run one search past the CAPTCHA to rule out a login behind it.
+  - No country doc mentioned Tahaqaq, so no guide change.
+
+## 2026-12-05 · Saudi employer check before applying: ZATCA's VAT check · agent for Angkon-Dutta-Joy
+
+- **Why:** the KSA Visa tracker needs a visa or application number and the worker's passport. Someone who hasn't applied had no way to check the employer.
+- **Done:**
+  - **Saudi guide:** "Check the company exists" (Step 1, Before you pay anyone) now starts with ZATCA's public VAT check by the company's unified number (no passport, no login), then the CR certificate's QR code. Step 7, item 1 points to both. Facts CV0007-CV0011, 4 new sources. Rebuilt.
+  - **Bot:** the Saudi reply lists the two checks that need no passport first, labelled "before you apply", and the visa tracker last, labelled "after the agency applies for your visa".
+    - A screenshot whose status is unclear now gets the "what good looks like" line of the check whose page it shows.
+    - The reader counts "Registered with VAT: Yes" as active.
+    - The Saudi barrier list and `company-verification/captcha-inventory.md` name ZATCA's reCAPTCHA.
+- **Checked by:** 363 tests pass, typecheck and lint clean; the ZATCA page opened from Bangladesh with no login; guide build passes. Angkon ran one live search by VAT number: the result columns match the manual.
+- **Open:** a live search by CR National Number; whether it shows a struck-off CR. Household visas (driver, maid) have no company to check.
+
+## 2026-12-05 · Saudi company check fixed: the Ministry's search needs a Saudi ID login · agent for Angkon-Dutta-Joy
+
+- **Found:** the Saudi Ministry of Commerce's company search (`mc.gov.sa/…/Commercial-data.aspx`), which the bot and the Saudi guide sent workers to, now asks for a Saudi "Identity Number" and starts a Nafath login (Saudi Arabia's national digital ID app). Found when Angkon tested it on a phone from Bangladesh: it showed "Nafath Code 94".
+  - A worker can't use it.
+  - Typing a company number there may send a login request to a stranger whose iqama has that number.
+  - The Ministry's service-description page still says "search by name or number", so our earlier research missed the change.
+- **Done:**
+  - **Bot (`navigator-bot/src/verify/catalog.ts`):** Saudi Arabia's official checks are now:
+    1. the KSA Visa tracker (ksavisa.sa), which needs no login, only the visa or application number, the worker's own passport number and a picture code; it shows the sponsor, occupation and visa type;
+    2. the QR code on the employer's new one-page CR certificate, whose page must end in gov.sa.
+    - Fallback steps include "don't type a company number on the Ministry's own search" and BMET's free visa check.
+    - Saudi's barrier in `access.ts` is now "login" plus "image CAPTCHA".
+    - A test makes sure the catalogue can never point to `Commercial-data.aspx` again.
+  - **Follow-up after Angkon's chat test:** the QR check no longer shows a link. The link went to the Ministry's Arabic news article, and mc.gov.sa may not open on phones in Bangladesh. A check's link is now optional for checks done on a paper.
+  - **Screenshot check:** any screenshot from an official site now counts as the person's own search, not only register results. A visa-tracker screenshot answers the open session instead of asking for a screenshot again. Official hosts can now include whole domains, so Saudi accepts any address ending in gov.sa.
+  - **Saudi guide (`countries/saudi-arabia/doc.md`):** "Check the company exists" (Step 1, Before you pay anyone) and the relative's-visa item 1 rewritten.
+    - New sources: the live form (English and Arabic) and the Ministry's 25 May 2025 news on the QR certificate.
+    - Facts CV0001-CV0006. Two Need to know questions. Rebuilt.
+    - Details in `countries/saudi-arabia/notes.md`.
+- **Checked by:**
+  - 362 tests pass, typecheck and lint clean.
+  - ksavisa.sa track-application opened from Bangladesh with no login (5 Dec).
+  - The guide build passes.
+- **Open:**
+  - Which address the CR QR code opens, and whether it shows a suspended or struck-off CR: needs one real certificate.
+  - Test every other guided country's page the same way (Kuwait, UAE, Italy, Portugal, Mauritius, Malaysia, Romania, Oman, Bahrain): another login may be hiding behind a form.
+  - `global/dalal-scams` fact S0204 still describes the old search; its doc sentence is still true.
+
+## 2026-12-05 · Employer check: CAPTCHA countries handled by the person's own search plus screenshot check · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **Decision:** the bot does not solve or get around CAPTCHAs: no solving services, AI solvers or browser tricks. That breaks the registers' terms and the CAPTCHA providers' terms, and risks our server being blocked for every country. Company-check firms (OpenCorporates, Kyckr, Dun & Bradstreet) use official APIs or licences, not CAPTCHA solving. Full reasoning: `company-verification/captcha-inventory.md`.
+  - **The person searches, the bot checks the screenshot:** for registers only a person can use (Saudi Arabia, Kuwait, UAE, Italy, Portugal, Mauritius, Russia, Malaysia, Romania, Oman, Bahrain, Laos):
+    - **Chat:** "check company" now covers these countries. Before, it offered only the ones the bot searches itself. The bot gives the official page and steps, then asks for a screenshot of the result. A job offer or contract from one of these countries does the same.
+    - **Session:** the bot keeps the company's country, name and number for 24 hours. Nothing about the person is kept.
+    - **The screenshot is checked for three things:** the official website, the status, and whether it is the same company (by number, else by name; names in different alphabets go to the person to compare). A different company is a red flag.
+    - **Countries the bot can search itself:** it also searches the register again, which catches an edited screenshot.
+  - **API:**
+    - `POST /api/v1/verify` with `needs_your_step`, and `/document` for such a job offer, now return `evidence.token`. The token is signed (HMAC-SHA256), valid for 24 hours, and nothing is stored on the server.
+    - Sending the screenshot to `/api/v1/document` with `evidenceToken` returns a `comparison`. A forged token gets 400; an expired one gets 410.
+    - `GET /api/v1/countries` now shows each register's barrier and its authorized route (`access`).
+  - **CAPTCHA inventory:** `navigator-bot/src/verify/access.ts` and the doc.
+    - Image CAPTCHA: Saudi Arabia, Romania, Oman, Russia.
+    - AWS WAF puzzle: Kuwait.
+    - reCAPTCHA: Italy (Enterprise), Portugal, Malaysia.
+    - hCaptcha and a UAE Pass login: UAE.
+    - Cloudflare Turnstile: Mauritius.
+  - **Retries:** the document reader now retries twice, explicitly. The register client already retries once.
+  - **Logs:** each document log now shows whether an evidence session was opened or answered, and the comparison result.
+- **Where:**
+  - `navigator-bot/src/docs/evidence.ts` (new), `src/docs/assess.ts`, `src/docs/flow.ts`, `src/conversation/check-flow.ts`, `src/conversation/pipeline.ts`, `src/web/verify-api.ts`, `src/verify/access.ts` (new), `src/app.ts`, `src/server.ts`;
+  - `test/docs/evidence.test.ts`;
+  - `company-verification/captcha-inventory.md`.
+- **Checked by:**
+  - 359 tests pass (15 new), covering the whole flow in the chat and through the API. Typecheck and lint are clean.
+  - Live with Haiku 5.5:
+    - A Saudi job offer opened a session.
+    - An Arabic Ministry of Commerce screenshot was matched as the same company by CR number, with the official site confirmed and the "منتهي" (expired) status flagged.
+    - The same screenshot against another CR number was flagged as a different company.
+- **Tried and dropped:** CAPTCHA solving of any kind, for the reasons above.
+- **Open:**
+  - The chat check works only if `EMPLOYER_CHECK=on` on Render.
+  - Authorized routes, each turning a country into a live automatic one: Wathq for Saudi Arabia (email 2), MOCI for Qatar (email 1), MNS for Mauritius (email 6), SSM for Malaysia (email 7), TAMM for Abu Dhabi.
+  - Not yet tried with real phone screenshots from the Saudi, Kuwait or UAE pages.
+
+## 2026-12-05 · Bot reads photos, screenshots and PDFs of job papers · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **In the chat (WhatsApp, Telegram):** a person can send a photo, screenshot or PDF of a job offer, contract, visa, BMET permission letter, receipt or company-register result. The bot reads it, checks it and replies with a risk level (low, medium, high) and the reasons.
+    - What is checked: fees to a person's own account (red flag), cash or any fee (warning), a visit visa offered for work (red flag), edits or names that don't match (red flag), pressure to pay fast, an expired licence, and, for a register screenshot, whether the website is the real official one and what the status says.
+    - The employer named on the paper is looked up in the official register where we can (the same check as "check company"). Where only a person can search (Saudi Arabia, most of the Gulf), the reply gives the steps.
+    - One document counts as one employer check against the daily limit. A file that can't be read is not counted.
+  - **API:** `POST /api/v1/document` (multipart or base64 JSON) returns what was read, the checks, the risk and the ready-made message. Same keys and limits as `/api/v1/verify`. Listed in `/api/v1/openapi.json`.
+  - **How it works:** a vision model (default `LLM_SMALL_MODEL`, Haiku 5.5; change with `DOC_MODEL`) only copies what is on the paper into fixed fields. It never judges. Every word the person reads comes from fixed English and Bangla texts in `src/docs/assess.ts`.
+  - **Privacy:** the file goes to the AI provider and is dropped; it is never stored or logged. The model is told not to copy people's names or ID, passport, visa, phone or bank numbers, and its free-text notes are never shown or returned. History keeps only "[Sent a document: job_offer; risk high]". Privacy notice updated (`docs/PRIVACY.md`, `web/privacy.html`). The AI prompt no longer says the bot can't read documents.
+  - Voice notes, videos and Word files still get "send text", now adding that photos and PDFs work.
+- **Where:** `navigator-bot/src/docs/` (reader, assess, flow), `src/channels/handler.ts`, `src/conversation/pipeline.ts`, `src/web/verify-api.ts`, `src/config.ts`, `src/app.ts`, `.env.example`, `prompts/system.md`; tests in `test/docs/docs.test.ts`.
+- **Checked by:**
+  - 344 tests pass (22 new), typecheck and lint clean.
+  - Live reads with Haiku 5.5 on 5 made-up samples, all fields right and every planted problem caught: a job offer with a visit visa and a fee to a personal bKash account; the same offer as a blurred, tilted phone photo (JPEG); a clean PDF contract (DBS Bank, found active in the Singapore register); an English register screenshot showing "Struck Off"; an Arabic Saudi register screenshot showing منتهي (expired), with a Hijri expiry date converted correctly. About $0.0005–0.001 and 4–7 seconds a document.
+- **Tried and dropped:** nullable fields in the model's output: Anthropic allows at most 16, so empty text and 0 mean "not shown". A Hijri date copied as it is would look long expired, so only Gregorian dates from 1900 on are compared.
+- **Open:**
+  - Not yet tried on real phone photos of real documents, or on a real BMET permission letter. Team: please send a few (with personal details covered) to the Telegram bot and report anything wrong.
+  - The web chat page has no upload button yet.
+  - A file sent just before a server restart is not answered after it (the inbox keeps only text).
+
+## 2026-12-05 · Employer check: Belarus switched on; names in another alphabet no longer flagged · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **Belarus (No. 19 destination in 2026):** new source `by-grp`, the tax ministry's State Register of Payers. It searches by UNP (taxpayer number) through the public REST API the ministry documents in its own app. The user gave the go-ahead on sanctions.
+    - Status values seen live on 5 Dec: Действующий (active), В процессе ликвидации (distressed), Ликвидирован (closed).
+    - A UNP with no payer comes back as HTTP 400 "Нет данных по запросу" and is read as "not in the register", not as an outage.
+    - The register's name search is behind a CAPTCHA, so it is never called.
+  - **Fix for every country:** when a number is found and the person also sent a name in another alphabet, the names are no longer compared. Before, "Belaruskali" against "ОАО Беларуськалий" would have been a red flag ("number belongs to a company with a different name"). Now the reply asks the person to compare the registered name with their letter.
+    - New `mainScript` and `sameScript` in `core/match.ts`.
+    - The same applies to Greek names in Cyprus.
+  - **Top 20 live now:** 5 countries (Singapore, Maldives, Cambodia, Cyprus, Belarus), plus France.
+- **Where:**
+  - `navigator-bot/src/verify/sources/by-grp.ts`, `sources.ts`, `service.ts`, `answer.ts`, `core/match.ts`;
+  - `test/verify/source-by-grp.test.ts` and its fixtures;
+  - `company-verification/hard-countries.md` and the status image.
+- **Checked by:**
+  - all 322 tests pass, including the contract test for the new source;
+  - `verify:health` live from Dhaka: all 6 sources OK;
+  - typecheck and lint clean.
+- **Open:**
+  - Jordan: cookie support.
+  - Serbia and Mongolia: bulk loads.
+  - Fiji: written approval.
+  - Screenshot reading for the CAPTCHA countries.
+
+## 2026-12-05 · Employer check: Maldives, Cambodia and Cyprus switched on; list of what the hard countries need · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **Switched on** three registry searches that were built but off:
+    - Maldives (No. 4 destination in 2026);
+    - Cambodia (No. 13);
+    - Cyprus (No. 18).
+  - **Top 20 now live:** 4 countries (Singapore, Maldives, Cambodia, Cyprus), plus France outside the top 20.
+  - **Terms decisions:**
+    - **Cyprus:** the registrar's Disclaimer page (read 5 Dec) sets no limit on reuse, and the same data is CC BY 4.0 on data.gov.cy.
+    - **Maldives and Cambodia:** no terms published. Switched on as a project decision (the user gave the go-ahead), with limits: one search per person's request, at most one every 2 s, result lists only (never the director pages), nothing stored. Both are being told by email; switch off if either objects.
+    - **Fiji stays off:** its terms need the Government's written approval.
+  - **Fixed in the status table:** Jordan, Belarus and Brunei were wrongly shown as "built". No source exists for them yet, so they now show "can build".
+  - **New docs:**
+    - `company-verification/hard-countries.md`: what each hard country needs, and from whom.
+    - `company-verification/email-drafts.md`: 8 emails (Qatar MOCI, Wathq, Maldives, Cambodia, Fiji, MNS Mauritius, SSM Malaysia, BMET). None sent.
+    - `company-verification/automation-status-2026-12-05.jpg`: the status table as an image.
+- **Where:**
+  - `navigator-bot/src/verify/sources/{cy-drcor,mv-mbr,kh-moc}.ts`;
+  - `test/verify/sources-cy-mv-kh-fj.test.ts`;
+  - `company-verification/`.
+- **Checked by:**
+  - `npm run verify:health` live from Dhaka: all 5 sources OK (fr, sg, cy, mv, kh) with `found_active`;
+  - all 306 tests pass.
+- **Tried and dropped:** the user asked for a CAPTCHA-bypass test (browser-use) while permissions are pending. Not built: getting past a site's bot check without the owner's permission is off-limits. CAPTCHA countries get screenshot reading instead (to build next).
+- **Open:**
+  - Jordan: cookie support, then a test from Render.
+  - Serbia and Mongolia: bulk loads.
+  - Belarus: BRAC's sanctions decision.
+  - Fiji: written approval.
+  - Screenshot reading for CAPTCHA countries.
+  - Contact addresses still missing for Cambodia, Fiji, MNS, SSM, BMET and Kuwait.
+
+## 2026-12-05 · Employer-check API: replies say they are UTF-8 · agent for Angkon-Dutta-Joy
+
+- **Done:** every JSON reply under `/api/v1/*` now has `Content-Type: ...; charset=utf-8`. Before, Render sent plain `application/json` and Windows PowerShell 5.1 showed the Bangla as garbled Latin-1. The data itself was right.
+- **Where:** `navigator-bot/src/web/verify-api.ts`; a test in `test/web/verify-api.test.ts`.
+- **Checked by:**
+  - all 306 tests pass, and the typecheck passes;
+  - the two changed files lint clean (`biome check .` still fails on Windows line endings in `biome.json`, which this change didn't cause);
+  - the live API was tested on Render on 5 Dec, before this fix: Singapore `found_active` (DBS Bank), Kuwait `needs_your_step`.
+- **Open:** Kuwait's guided check still doesn't name the status words the MOCI page shows. It needs a screenshot of a search done by a person, because the page has a CAPTCHA.
+
+## 2026-12-05 · Employer-check API (first version) and research for six more countries · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **The API.** `navigator-bot` serves `POST /api/v1/verify`, `GET /api/v1/countries`, `GET /api/v1/sources` and `GET /api/v1/openapi.json`. It is on only when `VERIFY_API_KEYS` is set.
+    - **Access:** keys are stored as SHA-256 hashes and made with `npm run verify:key`. Each key has its own per-minute and per-day limit. Errors are RFC 9457 problem details.
+    - **Answers:** every country gets an answer. Where a register is switched on, it is searched. Where only a person can search, the reply is `needs_your_step` with the official page, what to type and what a good result looks like. Elsewhere, `cannot_check` says what to do instead.
+  - **Countries.** `src/verify/catalog.ts` covers 30 destinations: the official top 20 for 2026 (OEP country-clearance report, checked 5 Dec 2026), plus Malaysia, France, the UK, Brunei, Japan, South Korea, Romania, Oman, Bahrain and Congo.
+  - **Registers.**
+    - **Switched on:** Singapore (ACRA open data on data.gov.sg; Open Data Licence), alongside France.
+    - **Built but off** until their terms are cleared: Cyprus, Maldives, Cambodia and Fiji. Fiji also needs cookie support.
+  - **Checker changes:** HTML and form requests; a number missing from a lagging or exact-format register is "couldn't confirm", never a red flag; a caveat is added to Singapore's "Registered"; the two ways of writing য় are evened out.
+  - **Research.** Six more countries are in `company-verification/research/serbia-russia-belarus.md` and `laos-mongolia-congo.md`:
+    - Serbia: free open data;
+    - Belarus: free API, by tax number;
+    - Mongolia: free data file, Cyrillic names;
+    - Russia: the tax service's public pages;
+    - Laos: a public search;
+    - Congo (most likely Brazzaville): none.
+    - Qatar's Business Map terms are unclear: ask the ministry.
+- **Where:** `navigator-bot/src/verify/` (catalog, lookup, sources), `navigator-bot/src/web/verify-api.ts` and `verify-key.ts`, `src/server.ts`, `src/app.ts`, `src/config.ts`, `.env.example`, README, tests in `test/web/` and `test/verify/`; `company-verification/research/`.
+- **Checked by:**
+  - **Fact-check of the plan:** an independent agent corrected the top-20 list, the paid-only claim and the hosting limits.
+  - **Code review:** an independent agent found no critical issues. Its 3 high findings were fixed: Singapore's false red flag and false "active", and false red flags from mistyped numbers in the switched-off registers. So were the medium ones (guidance order, the mode differing between endpoints, a bad number reported as "register down").
+  - **Tests:** 305 pass; type check and lint are clean.
+  - **Live run:** the API end to end with live Singapore lookups (DBS by number and Bangla country name, Singtel by name, a deregistered company as a red flag).
+- **Tried and dropped:** calling Qatar's Business Map backend before reading its terms. The safety check stopped it, and it now waits for the ministry's answer.
+- **Open:**
+  - **Registers waiting:**
+    - Cyprus, Maldives, Cambodia, Fiji (terms and emails);
+    - Jordan (needs a test from the Render server);
+    - Serbia and Mongolia (bulk files to load into Postgres; Serbia's server also needs a TLS intermediate certificate);
+    - Belarus (a decision on sanctions);
+    - the UK (Companies House key).
+  - **Saudi Arabia, Kuwait, Oman, the UAE, Italy, Portugal and Mauritius** stay guided.
+  - **API gaps:** quotas reset on restart; no stored audit log of API calls; the OpenAPI has no response schemas.
+
+## 2026-12-05 · Bot answers: prompt fixes, Bangla formatting, number check, graded eval · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **Prompt** (`navigator-bot/prompts/system.md`):
+    - name the group each rule is for, never merging two groups' rules (the live Malaysia answer had turned "BOESL zero-cost places are free" into "don't pay anyone");
+    - English digits and টাকা, never "Tk";
+    - "খবর অনুযায়ী" in the same sentence as each news-only claim;
+    - check the open questions before stating a rule for a year, group or country;
+    - add no rule the guide doesn't state;
+    - at most 3 questions when assessing;
+    - examples in Bangla script, source lines naming real headings.
+  - **Code:**
+    - fixed texts (privacy notice, errors) are Bangla whenever AI answers are on;
+    - the reply is tidied: Bangla digits become English, and a copied "(news report)" becomes "(খবর অনুযায়ী)";
+    - one retry when the model returns no text;
+    - each opened section's sources sent as one short line, about half the tokens.
+  - **Number-check bug:** "1,54,000, 15 নভেম্বর" was read as one number 15400015, ranges ("25-45") and numbers on separate lines were joined, so correct answers were sent back for a costly retry.
+  - **Eval** (`evals/run.ts`, `evals/checks.ts`): each answer graded by code (numbers in guide, length, Bangla, digits, "Tk", source line, ids, leaked markers, cost, time) and by a judge model (Opus 5.5) given the guide text the bot opened (required points, forbidden points, faithful, scope); `--prompt` compares prompt versions; waits out OpenRouter's rate limit.
+  - **Eval data:** all 41 questions re-checked against today's guides: 23 corrected, the obsolete `search_words` column dropped. Audit with line numbers in `navigator-bot/evals/questions-audit-2026-12-04.md`.
+- **Result** (41 questions, Sonnet 5.5, same grader, old prompt → new):
+  - pass 7 → 10;
+  - faithful to the guide 40% → 53%;
+  - no scope errors 90% → 98%;
+  - covers required points 43% → 50%;
+  - mixed digits 22 → 0;
+  - "Tk" 16 → 0;
+  - copied "(news report)" 4 → 0;
+  - about $0.036 an answer, 9 s on average.
+- **Where:** `navigator-bot/` (prompts, src/ai, src/conversation, src/channels/handler.ts, evals, tests, README, docs/AI.md).
+- **Checked by:**
+  - an independent review agent (its 14 findings fixed, except the low-severity substring fallback in the number check);
+  - 230 tests, type check and lint;
+  - three full eval runs (about $15 in all).
+- **Tried and dropped:** running 4 questions at once. New OpenRouter accounts get 20 requests a minute per model, so the eval now runs 2 at a time and waits.
+- **Open:**
+  - **Faithfulness** is still the weakest measure: most of the remaining failures are news-only claims stated without "খবর অনুযায়ী".
+  - **Missing points:** many questions expect more points than a 180-word answer holds. Guide authors should review `must_include`.
+  - **Rate limit on the live bot:** the same 20-a-minute limit applies to it. Set `LLM_FALLBACK_MODEL` on Render.
+  - **Saudi guide:** two prices for a bought "fit" result (Tk 20,000-30,000 at l.825, Tk 30,000-80,000 at l.269).
+
+## 2026-12-04 · Employer check: automation routes researched for all 48 countries · agent for Angkon-Dutta-Joy
+
+- **Done:** seven research agents covered the 48 countries in `company-verification.xlsx` (Gulf, Middle East and Africa, Southeast Asia, East and South Asia, Europe, Americas and Oceania) plus the sources that cover many countries (BMET letters, GLEIF, OpenCorporates, paid services, visa checks). Each route was tested live with a real company, the site's terms were quoted, and each country was given a tier, from free official API down to fallback only. `automation-research.md` is the summary and the order of work; it replaces section 2 of `automation-plan.md`.
+  - **Free and working:**
+    - **No key:** Singapore, Ireland, Cyprus, Romania (by tax code), Japan (bulk), Canada, Australia, New York and Texas.
+    - **Key or IP registration first:** the UK (Companies House key, planned), Taiwan (register our server's IP) and Thailand (by number; blocked from Bangladesh).
+  - **Free after approval:** Denmark, Greece, New Zealand, Austria (through a partner).
+  - **Paid only:**
+    - Saudi Arabia: Wathq, from SAR 5,000, and a Saudi ID holder must open the account.
+    - South Africa: CIPC.
+    - Malaysia: SSM, price on enquiry.
+  - **Official search with no CAPTCHA:** Brunei, Cambodia, Maldives, Jordan, Bahrain, Nepal, Kyrgyzstan, Fiji, Germany (60 an hour).
+  - **Guided self-check (CAPTCHA):** Saudi Arabia (free route), Kuwait, Oman, Malaysia, Dubai, Indonesia, Mauritius, China, Italy, Hungary, Portugal, Spain.
+  - **Fallback only:** Qatar, the UAE federal register, Lebanon, Iraq, Iran, Egypt, Algeria, India.
+- **Where:** `company-verification/automation-research.md`, `company-verification/research/` (one notes file per region, plus the brief). Test downloads and sample BMET letters stayed outside the repo (some letters list workers' passport numbers).
+- **Checked by:** live tests by each agent on 4 Dec 2026, from Bangladesh and US servers. Not yet re-tested from the bot's host (Render, Singapore), and not yet checked by an independent agent.
+- **Tried and dropped:**
+  - **Second sources:** GLEIF found 1 of 16 real employers from the letters. OpenCorporates has no data for Saudi Arabia, Qatar, Kuwait, Oman or Jordan. Didit's Gulf data is not from the national registers.
+- **Open:**
+  - **Data:** BMET stopped posting permission letters after 10 Dec 2025; someone must ask BMET or OEP for the data.
+  - **Testing:** re-test every "blocked from here" site from Render.
+  - **Decisions:** Wathq and a Saudi partner; SSM's price; whether to reuse session tokens from public pages (Abu Dhabi TAMM, Sri Lanka).
+  - **Sheet updates:** Nepal and Kyrgyzstan were wrong in the sheet; update it.
+  - **Not checked:** Firecrawl credits ran out midway, so a few pages are unchecked (listed in the file).
+
 ## 2026-12-04 · Bot AI step: contents-then-read instead of search, prompt caching, Bangla-only answers · agent for FiazAbrar
 
 - **Done:** first runs of the AI step with a real OpenRouter key (Claude Sonnet 5.5 for answers, Haiku 5.5 for memory).
@@ -30,6 +371,52 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Checked by:** lint, type check, 186 tests; about 10 real questions through the web chat and a test script, with OpenRouter's reported cost and cache tokens per answer. The 41-question eval has not been run yet.
 - **Tried and dropped:** a 1-hour cache on everything cost more ($0.054 against $0.041 an answer), because every tool step writes new text at 2x; kept 1 hour only for the shared fixed part.
 - **Open:** answer quality needs tuning through dogfooding; the fixed texts (welcome, errors) still follow the message's script, so Banglish users get them in English; `evals/questions.csv` `search_words` is left from the search design; Haiku's memory update failed once with "No output generated" (not yet looked into).
+
+## 2026-12-02 · Employer check: fixes from two independent code reviews · agent for Angkon-Dutta-Joy
+
+- **Done:** two independent developer-agent reviews of the employer check (first 6.5/10, then 7.5/10 on the fixed code). Every finding is fixed except those under Open.
+  - **Wrong "found and active" (the worst case):**
+    - A real number with a partly different typed name ("Orange Recruitment" for ORANGE) is now "couldn't confirm: different name".
+    - A completely different name is a red flag.
+    - A number checked with no name, or a name with a one-letter slip, now tells the person to compare the registered name word for word.
+    - A name alone counts as "found" only with one exact match among all the register's results. A one-letter slip, several matches, or results cut off after the first page give "couldn't confirm".
+    - The match score now reflects how close the spelling is.
+    - One-letter words and digits now count ("Groupe A" ≠ "Groupe B", "Trading 2" ≠ "Trading 3"). A lone bracketed letter such as Brunei's "(B)" is still dropped.
+    - Dotted abbreviations are joined into one word, and Gulf legal forms were added (KSC, QSC, SAOG, SPC, WLL, PJSC…).
+    - Acronyms are shown but never matched as names.
+  - **Wrong red flag:** a company that hid its details (no name, or a register publication status other than published) is now "couldn't confirm", by number alone and with a typed name.
+  - **One person switching the check off for everyone:**
+    - A refused query (HTTP 4xx) no longer pauses the register.
+    - Names under 3 letters, or that read like sentences, are asked again and never sent.
+    - A check the register couldn't answer doesn't use up the person's daily limit.
+    - Each register has a daily budget, and a call that would wait over 3 s is refused at once.
+    - Replies over 2 MB are refused.
+  - **The flow:**
+    - A question mid-check (or a second answer that doesn't fit) ends the check, and the message is answered as usual.
+    - "cancel" works inside a short phrase, but "stop" only as the whole message ("One Stop Trading" is a name).
+    - When several messages arrive together, the last line is taken as the name.
+    - The saved step, country and language are validated.
+    - The check state is cleared only after the result, so a restart repeats the check rather than losing it.
+  - **Masking:**
+    - Card-length numbers (13+ digits) are never kept, even when their check digit is valid.
+    - A number cut out of a longer run (a pasted phone number) is not read as a company number.
+    - The bot asks for the 9-digit SIREN.
+  - **Other:**
+    - The French register's reply is validated with zod.
+    - The register's terms are enforced at runtime.
+    - The cache key uses the number in its standard form.
+    - Invisible and direction-changing characters are removed from registry text.
+    - `verify_log` records each source's version.
+  - **New `.github/workflows/verify-health.yml`:** a daily live check (07:30 Bangladesh time). The known company must come back active with every status value understood; a failure opens or updates a GitHub issue.
+- **Where:** `navigator-bot/src/verify/`, `src/conversation/check-flow.ts`, `pipeline.ts`, `guard/guard.ts`, `.github/workflows/verify-health.yml`, README. Tests: `test/verify/review-fixes.test.ts` (one test per finding), plus additions to the other test files and to `match-eval.csv`.
+- **Checked by:** 221 tests pass (35 new); type-check and lint are clean on `src/` and `test/`. Live runs: `verify:health` passes, "Orange Recruitment" with Orange's number gives "couldn't confirm", and "Oranges" gives found plus the spelling reminder.
+- **Tried and dropped:** keeping SIRET (14 digits) out of masking. It is the same length as a payment card, so the bot asks for the SIREN instead.
+- **Open:**
+  - **Trade names:** sign names and the bracketed trade name of sole traders are not yet matched (review N5). Today such a name gives "couldn't confirm" or a mismatch warning, never "found".
+  - **Hidden-company fixture:** it is modelled on the register's empty record. A real non-published company's reply is still to capture.
+  - **Daily budget:** it lives in memory and resets when the server restarts.
+  - **Health check:** it tests the number path only.
+  - **Number masking exception:** it changes nothing for France (a SIREN never looked like a personal number). It is kept for Brunei, Japanese and Korean numbers.
 
 ## 2026-12-02 · Employer check in the bot, first slice (France) · agent for Angkon-Dutta-Joy
 

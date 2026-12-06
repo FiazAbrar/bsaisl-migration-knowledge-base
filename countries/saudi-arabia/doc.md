@@ -559,15 +559,19 @@ Pay nothing until the agency (item 1), the company (below) and the visa (Step 7)
 
 - **Get the employer's name, job, salary and embassy-attested contract in writing,** and the agency's name, licence number, address and phone [A0107, A0108].
 
-- **Check the company exists.** Saudi companies have a unified national number starting with 7, which replaced the commercial registration (CR) number [A0123, A0127].
+- **Check the company exists.** Saudi companies have a unified national number starting with 7, which replaced the commercial registration (CR) number [A0123]. The Ministry of Commerce's own company search now asks for an identity number (رقم الهوية) before it shows anything, so a worker can't use it: don't type a company number there [CV0001, CV0002]. Items 1 to 3 work before you apply, with no passport or visa.
 
-  You'll need: the company's name or unified national number.
+  You'll need: the employer's unified number, or its CR certificate (a photo or PDF from the agency).
 
-  1. On [mc.gov.sa/en/eservices/Pages/Commercial-data.aspx](https://mc.gov.sa/en/eservices/Pages/Commercial-data.aspx) (Ministry of Commerce, free, in Arabic), search the name or number, type the verification code and press Search; the registration data appear at once [A0098, A0099]. Help: 1900 in Saudi Arabia, cs@mc.gov.sa from Bangladesh [A0100, A0126].
-  2. If the company isn't found or doesn't match the employer on your demand letter, don't pay, and complain about the agency to BMET (see "If an agency, broker or relative takes your money") [A0098, A0107, A0056].
+  1. With the number: open the [VAT check](https://zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx) of ZATCA (the Zakat, Tax and Customs Authority), choose "CR National Number" under Type, type the number, tick "I confirm reading terms and conditions" and click Send [CV0007, CV0008, CV0009]. A real company shows "Validated successfully", "Registered with VAT: Yes" and its name in Arabic [CV0010]. A business with yearly revenue under SAR 375,000 doesn't have to register for VAT, so a small employer may not be found here [CV0011].
+  2. With the certificate: scan the QR code on the left of it with your phone's camera. It opens the company's data: activities, registration date, annual confirmation date, approved address, managers and capital [CV0003, CV0004].
+  3. Check the web address that opens ends in gov.sa, like every official Saudi government site [CV0006]. New certificates have no expiry date: a yearly confirmation of the data replaces renewal, so look at the annual confirmation date [CV0005].
+  4. Once the visa is issued, check the sponsor's name on it is the same company (see Step 7, item 1) [B0075].
+  5. If the company isn't found or doesn't match the employer on your demand letter, don't pay, and complain about the agency to BMET (see "If an agency, broker or relative takes your money") [A0107, A0056]. Ministry of Commerce help: 1900 in Saudi Arabia, cs@mc.gov.sa from Bangladesh [A0100, A0126].
 
   > **Need to know**
-  > - Which fields does the result show?
+  > - Which web address does the QR code on a new CR certificate open, and does it show whether the CR is active or suspended?
+  > - Can someone without a Saudi ID or iqama see a CR's status anywhere, for example on business.sa?
 
 - **Look for BMET's permission letter for your job.** A worker on a single visa won't find a letter (see The legal maximum and what people really pay), so for them the DEMO check (next point) is the one that counts [RB0034]. A letter names the agency and RL number, the Saudi company and sponsor ID, the visa and demand numbers, the job, the number of workers, salary and benefits, and the most the agency may take from each worker [A0017].
 
@@ -600,7 +604,7 @@ Pay nothing until the agency (item 1), the company (below) and the visa (Step 7)
 
 Some are free visas or household visas with no real job (2020, 2025) [SH0024, RA0028]. Item 1 tells you which one you have.
 
-**You'll need from the relative, before any money moves** [B0076, B0073, SM0044, A0127, RB0013]:
+**You'll need from the relative, before any money moves** [B0076, B0073, SM0044, RB0013]:
 
 - the 10-digit visa number;
 - the sponsor's name and his Saudi ID, iqama number or company registration (CR) number;
@@ -609,7 +613,7 @@ Some are free visas or household visas with no real job (2020, 2025) [SH0024, RA
 - the wage;
 - the name and RL (recruiting licence) number of the Bangladeshi agency that will hold the visa.
 
-1. **Check the visa and the sponsor before paying anything.** On [ksavisa.sa/track-application](https://ksavisa.sa/track-application), the Saudi Foreign Ministry's visa platform, enter the visa number with the sponsor's Saudi ID, iqama or CR number (the inviter's number) and the captcha [B0073]. Check a company on the Ministry of Commerce site by its name or unified national number (see Step 1, Before you pay anyone) [A0098, A0127]. For a household visa, the relative can have the sponsor check Musaned's Visa Status Inquiry with the sponsor's ID and the request number while you are on a call [RC0012]. Your own passport number shows nothing useful until the agency files the MOFA (see item 5.2), which attaches your passport to the visa [RB0023, SI0006].
+1. **Check the visa and the sponsor before paying anything.** On [ksavisa.sa/track-application](https://ksavisa.sa/track-application), the Saudi Foreign Ministry's visa platform, enter the visa number with the sponsor's Saudi ID, iqama or CR number (the inviter's number) and the captcha [B0073]. Check a company with ZATCA's VAT check or the QR code on its CR certificate, not on the Ministry of Commerce's own search, which needs a Saudi ID (see Step 1, Before you pay anyone) [CV0001, CV0003, CV0007]. For a household visa, the relative can have the sponsor check Musaned's Visa Status Inquiry with the sponsor's ID and the request number while you are on a call [RC0012]. Your own passport number shows nothing useful until the agency files the MOFA (see item 5.2), which attaches your passport to the visa [RB0023, SI0006].
 
    *The trap:* a PDF or photo on WhatsApp proves nothing. In Bishwanath, Sylhet, a family with a brother in Saudi Arabia took Tk 5 lakh for a driving visa and handed over a PDF of a different, three-month visa [RC0019, RC0020].
 

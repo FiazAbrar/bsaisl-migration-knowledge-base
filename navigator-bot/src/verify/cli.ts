@@ -23,9 +23,18 @@ const warn = (details: Record<string, unknown>, message: string) => console.erro
 
 async function health(): Promise<number> {
   let failed = 0;
-  for (const source of SOURCES.filter((s) => s.manifest.enabled)) {
+  // The same sources the bot uses: switched on, terms reviewed, automation allowed.
+  const inUse = SOURCES.filter((s) => sourcesFor(s.manifest.country).includes(s));
+  for (const source of inUse) {
     const m = source.manifest;
-    const verifier = createVerifier({ sources: [source], warn });
+    const unmapped: string[] = [];
+    const verifier = createVerifier({
+      sources: [source],
+      warn: (details, message) => {
+        if (message.includes("unmapped")) unmapped.push(String(details.raw));
+        warn(details, message);
+      },
+    });
     const started = Date.now();
     const result = await verifier.check({
       country: m.country,
@@ -38,7 +47,9 @@ async function health(): Promise<number> {
     const shapeOk = result.sources.every((s) =>
       s.candidates.every((c) => c.record.name && c.record.id && c.record.statusRaw && c.record.sourceUrl),
     );
-    const ok = found && shapeOk;
+    // The known company must come back active, with every status value understood: a renamed or
+    // missing status field would otherwise turn every answer into "couldn't confirm" unnoticed.
+    const ok = found && shapeOk && result.verdict === "found_active" && unmapped.length === 0;
     if (!ok) failed++;
     console.log(
       `${ok ? "OK  " : "FAIL"} ${m.id.padEnd(14)} ${Date.now() - started} ms  ${result.verdict}/${result.reason}`,

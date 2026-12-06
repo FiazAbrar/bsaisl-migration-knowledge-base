@@ -45,6 +45,8 @@ export interface Terms {
 
 export interface SourceManifest {
   id: string;
+  /** Bumped when the source's code or mapping changes; logged with each check. */
+  version: string;
   /** Country id (ISO 3166-1 alpha-2, lower case; a subdivision as "us_de"). */
   country: string;
   kind: "registry" | "labour-list";
@@ -58,9 +60,19 @@ export interface SourceManifest {
   scripts: ("latin" | "local")[];
   /** What the register covers and leaves out, quoted when a name isn't found. */
   coverage: Record<Lang, string>;
+  /**
+   * Set when a number missing from this source isn't proof the company doesn't exist (the data lags, or
+   * only the exact printed form is found): a miss by number is then "couldn't confirm", with this reason,
+   * never a red flag.
+   */
+  weakNumberMiss?: Record<Lang, string>;
+  /** Shown with every "found and active" from this source, when its status is coarse. */
+  foundCaveat?: Record<Lang, string>;
   /** Registry status value → shared status. Anything not listed counts as "unknown" and is logged. */
   statusMap: Record<string, Status>;
   rateLimit: { perSecond: number };
+  /** Most calls a day from this bot, kept below the register's own limit. */
+  dailyBudget: number;
   /** Hosts this source may call; nothing else is allowed. */
   hosts: string[];
   terms: Terms;
@@ -92,8 +104,20 @@ export interface SearchQuery {
   name?: string;
 }
 
+export interface HttpRequestOptions {
+  method?: string;
+  /** Sent as JSON. */
+  body?: unknown;
+  /** Sent as an HTML form, as a search page's own form does. */
+  form?: Record<string, string>;
+  /** Extra headers, e.g. a register's API key. */
+  headers?: Record<string, string>;
+}
+
 export interface HttpLike {
-  json<T>(sourceId: string, url: string, init?: { method?: string; body?: unknown }): Promise<T>;
+  json<T>(sourceId: string, url: string, init?: HttpRequestOptions): Promise<T>;
+  /** The reply as text (HTML search pages). */
+  text(sourceId: string, url: string, init?: HttpRequestOptions): Promise<string>;
 }
 
 export interface SourceContext {
@@ -103,9 +127,15 @@ export interface SourceContext {
   onUnmappedStatus: (sourceId: string, raw: string) => void;
 }
 
+export interface SearchResult {
+  records: RegistryRecord[];
+  /** How many records the register has for the query, when it says (more than `records` = cut off). */
+  total?: number;
+}
+
 export interface Source {
   manifest: SourceManifest;
-  search(query: SearchQuery, ctx: SourceContext): Promise<RegistryRecord[]>;
+  search(query: SearchQuery, ctx: SourceContext): Promise<SearchResult>;
 }
 
 export interface Candidate {
@@ -123,7 +153,13 @@ export type MatchReason =
   | "some_words_found"
   | "legal_form_differs";
 
-export type SourceOutcome = "match" | "possible" | "none_by_number" | "none_by_name" | "unavailable";
+export type SourceOutcome =
+  | "match"
+  | "possible"
+  | "none_by_number"
+  | "none_by_number_weak"
+  | "none_by_name"
+  | "unavailable";
 
 export interface SourceResult {
   sourceId: string;
@@ -132,6 +168,8 @@ export interface SourceResult {
   candidates: Candidate[];
   /** For a name match found by number: how well the name the person typed fits. */
   nameCheck?: Band;
+  /** The register had more results than were read (a name search on a common name). */
+  truncated?: boolean;
   error?: string;
 }
 
@@ -143,7 +181,10 @@ export type VerdictReason =
   | "distressed"
   | "status_unknown"
   | "number_not_found"
+  | "number_not_found_weak"
   | "number_name_mismatch"
+  | "name_differs"
+  | "similar_name"
   | "name_not_found"
   | "several_candidates"
   | "close_name_only"

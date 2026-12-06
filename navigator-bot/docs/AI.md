@@ -106,8 +106,20 @@ All in `.env.example`, with explanations: `OPENROUTER_API_KEY`, `LLM_MODEL`, `LL
 `LLM_FALLBACK_MODEL`, `LLM_TIMEOUT_MS`, `LLM_MAX_OUTPUT_TOKENS`, `CONTEXT_TOKEN_BUDGET` (how much of the
 conversation the model sees, besides the profile card and summary), `EVAL_MODELS`, `BUDGET_*_USD`.
 
-## Comparing models
+## Comparing models and prompts
 
-Set `EVAL_MODELS=model-a,model-b` and run `npm run eval`: each model answers every question in
-`evals/questions.csv` and a judge model grades it against `must_include` and `must_not`. Results go to
-`evals/results/` (not committed). Every run costs money; the summary prints the total.
+Set `EVAL_MODELS=model-a,model-b` (or pass `--models`) and run `npm run eval`: each model answers every
+question in `evals/questions.csv`, 4 at a time (`--concurrency`). Each answer is graded twice:
+
+- **By code**, the same every run (`evals/checks.ts`): numbers not found in the guide text the AI opened,
+  over 180 words, not in Bangla script, Bangla and English digits mixed (before the bot's tidy-up), "Tk" in
+  Bangla text, no source line, citation ids shown, plus cost, time and tool steps.
+- **By a judge model** (`--judge`, default `anthropic/claude-opus-5.5`, a stronger model than the one
+  answering), given the question, `must_include`, `must_not` and the guide text the AI opened: does the
+  answer cover the required points, avoid the forbidden ones, say only what that text supports, and keep
+  each fact to the group, document and country the guide gives it for?
+
+An answer passes only if all of these hold. `--prompt <file>` answers with another version of
+`prompts/system.md`, so a prompt change is measured against the current one on the same questions.
+Results go to `evals/results/` (not committed), one row per answer with the reasons. Every run costs money;
+the summary prints the total.

@@ -26,8 +26,11 @@ Al Noor Manpower,Al Nour Trading,none-or-possible,different business
 Golden Crescent Development,Golden Cresent Development Co. Ltd.,strong,spelling slip
 Maharah Human Resources Company,Maharat Human Resources,strong,very close name: strong is acceptable only with a number check
 Sama Alkhair Manpower,Sama Al Khair Manpower,none-or-possible,word split differently: must not be called found by name alone
-Needle Craft Clothing Industry,Needlecraft Clothing Industry,strong,joined words
+Needle Craft Clothing Industry,Needlecraft Clothing Industry,none-or-possible,joined words: cautious; a number settles it
 Jerash Garments & Fashion Manufacturing,JERASH GARMENTS AND FASHIONS MANUFACTURING CO. LTD.,strong,plural slip
 Abc,ABC,exact,case only
 Global Star,Global Star Ltd,exact,legal form only difference
 Global Star,Global Stars Overseas,none-or-possible,different company
+Ahmed Trading,AHMAD TRADING,strong,one-letter slip: strong band but never 'found' by name alone (service.ts)
+Ahmed Trading 3,AHMED TRADING 2,none-or-possible,different numbered entity
+Groupe A,GROUPE B,none-or-possible,single letters differ

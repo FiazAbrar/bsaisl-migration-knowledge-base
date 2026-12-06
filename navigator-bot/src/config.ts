@@ -85,6 +85,15 @@ const schema = z.object({
 
   // Employer check (src/verify, src/conversation/check-flow.ts): off unless switched on.
   EMPLOYER_CHECK: flag(false),
+  // The employer-check API (src/web/verify-api.ts): off unless keys are set. "name:sha256hex,..."
+  VERIFY_API_KEYS: optionalText,
+  VERIFY_API_PER_MINUTE: int(30, 1),
+  VERIFY_API_PER_DAY: int(1000, 1),
+
+  // Reading photos, screenshots and PDFs people send (src/docs): on when the AI is connected.
+  DOC_READING: flag(true),
+  DOC_MODEL: optionalText, // a vision model; default LLM_SMALL_MODEL
+  DOC_MAX_MB: int(10, 1),
 });
 
 export type Env = z.infer<typeof schema>;
@@ -131,8 +140,12 @@ export interface Config {
     evalModels: string[];
   };
   sentry: { dsn: string | undefined; environment: string };
+  /** Reading photos, screenshots and PDFs (src/docs). */
+  docs: { enabled: boolean; model: string; maxBytes: number };
   /** The employer check: "check company" looks the employer up in official registers. */
   employerCheck: { enabled: boolean };
+  /** The employer-check API; on when at least one key is set. Keys are "name:sha256hex" pairs. */
+  verifyApi: { keys: string | undefined; perMinute: number; perDay: number };
 }
 
 export class ConfigError extends Error {}
@@ -228,7 +241,13 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
         .filter(Boolean),
     },
     sentry: { dsn: e.SENTRY_DSN, environment: e.SENTRY_ENVIRONMENT ?? env },
+    docs: {
+      enabled: e.DOC_READING && Boolean(e.OPENROUTER_API_KEY),
+      model: e.DOC_MODEL ?? e.LLM_SMALL_MODEL ?? e.LLM_MODEL ?? "",
+      maxBytes: e.DOC_MAX_MB * 1024 * 1024,
+    },
     employerCheck: { enabled: e.EMPLOYER_CHECK },
+    verifyApi: { keys: e.VERIFY_API_KEYS, perMinute: e.VERIFY_API_PER_MINUTE, perDay: e.VERIFY_API_PER_DAY },
   };
 }
 

@@ -70,9 +70,14 @@ web, no keyword search), answers in Bangla only from what it opened, and a numbe
 guide's figures. About $0.03 to $0.04 an answer with Sonnet 5.5 once the prompt is cached.
 
 **Without an AI key** `npm run eval` is free and checks test mode's search only, per language: does it show an
-expected section (`source_section`, several separated by `;`) among its 3 results? (`search_words` dates from
-when the AI searched by keyword; the AI no longer does.) When a guide's headings
+expected section (`source_section`, several separated by `;`) among its 3 results? When a guide's headings
 change, update `source_section` for the questions on that guide.
+
+**With an AI key** each answer is graded by code (numbers not in the guide text the AI opened, over 180
+words, not in Bangla script, mixed digits, "Tk", no source line, citation ids shown; cost, time and tool
+steps) and by a judge model that sees the guide text the AI opened (required points, forbidden points,
+faithful to the text, each fact kept to its group and country). `--prompt <file>` runs another version of
+the prompt, to compare. See `docs/AI.md`, Comparing models and prompts.
 
 ## Employer check
 
@@ -83,7 +88,7 @@ from fixed Bangla/English templates (no AI): found and active, a red flag (close
 number that belongs to another name), couldn't confirm (name not found, several similar names), or couldn't check
 (register down). Every answer links to the register, gives the date and says it doesn't prove the job is real.
 
-- Countries: France so far (the French government's open company API). Each register is one file in
+- Countries searched automatically: France and Singapore (ACRA open data). Each register is one file in
   `src/verify/sources/`; the shared core does matching, limits, caching and wording. Adding a country:
   `company-verification/build-plan.md`, section 8.
 - Only the company's name or number is sent to the register. During the number question a valid company number
@@ -91,8 +96,35 @@ number that belongs to another name), couldn't confirm (name not found, several 
 - Limits: `GUARD_CHECKS_PER_DAY` per person (default 10); each register has its own pace and pauses itself
   after repeated failures. Results are cached (24 h found, 1 h not found; failures never).
 - Each check is logged in `verify_log` without the person (12 months), to review quality and spot scam names.
+- Health: `.github/workflows/verify-health.yml` searches each register's known company every day
+  (07:30 Bangladesh time); a failed run means a register changed or is down.
 - Tests: `test/verify/` (the contract every register must pass, the labelled name-matching set
   `match-eval.csv`, verdicts on saved replies) and `test/conversation/check-flow.test.ts`.
+
+### The employer-check API
+
+The same checker as an API, for the bot and for other apps (BRAC staff tools, partners). On when
+`VERIFY_API_KEYS` is set.
+
+- `POST /api/v1/verify` with `{"country": "sg", "number": "196800306E", "name": "DBS Bank", "lang": "bn"}`.
+  - `country` is an id, a name or an alias ("সিঙ্গাপুর").
+  - The reply has a `verdict`:
+    - `found_active`;
+    - `red_flag`: closed, or a number that isn't in the register or belongs to another name;
+    - `cannot_confirm`: not found, or several similar names;
+    - `cannot_check`: the register is down, or the country has no usable search; `fallback` says what to do;
+    - `needs_your_step`: only a person can search that register (CAPTCHA, login or terms), so `official`
+      gives the page, what to type and what a good result looks like.
+  - It also has every source searched (`result.sources`, with candidates and reasons) and a ready-made
+    `message` in Bangla or English.
+- `GET /api/v1/countries`: every destination in `src/verify/catalog.ts` and what can be checked there.
+- `GET /api/v1/sources`: every register, whether it is in use, its terms and whether it is paused.
+- `GET /api/v1/openapi.json`: the OpenAPI description (no key needed).
+- Keys: `npm run verify:key -- <caller name>` prints a key (give it once, privately) and the `name:hash` line
+  for `VERIFY_API_KEYS`. Send it as `Authorization: Bearer <key>`. Each key gets `VERIFY_API_PER_MINUTE`
+  (30) and `VERIFY_API_PER_DAY` (1000); errors are RFC 9457 problem details.
+- A register is used only once its terms are reviewed (`terms.reviewedOn`, `automationAllowed` in its
+  manifest). Until then, its country is answered as `needs_your_step` with the official page.
 
 ## Telegram
 

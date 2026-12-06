@@ -6,7 +6,11 @@
  * silence. Channels turn the reply's *bold* into their own format.
  * An employer check ("check company", src/conversation/check-flow.ts) takes over after the abuse limits
  * while it lasts; it may send one "checking…" message (`progress`) before its reply.
+ * A photo, screenshot or PDF goes to the document check (src/docs/flow.ts) when it is on.
  */
+
+import { evidenceState, openEvidence } from "../docs/evidence.ts";
+import type { DocFlow, IncomingFile } from "../docs/flow.ts";
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel, MemoryStore } from "../memory/store.ts";
@@ -24,9 +28,11 @@ export interface IncomingMessage {
   userKey: string;
   /** Web only: the visitor's IP address, hashed. */
   ipKey?: string;
-  /** "other" for voice notes, photos, stickers and anything else that isn't text. */
-  kind: "text" | "other";
+  /** "file" for a readable photo, screenshot or PDF; "other" for voice notes, stickers and the rest. */
+  kind: "text" | "file" | "other";
+  /** The typed text; for a file, its caption. */
   text?: string;
+  file?: IncomingFile;
 }
 
 export interface Reply {
@@ -50,6 +56,8 @@ export interface ConversationDeps {
   afterAnswer?: (info: { userKey: string; lang: Lang; channel: Channel }) => Promise<void>;
   /** The employer check (only when EMPLOYER_CHECK is on). */
   checkFlow?: CheckFlow;
+  /** Reading photos, screenshots and PDFs (only when DOC_READING is on and the AI is connected). */
+  docFlow?: DocFlow;
 }
 
 export interface HandleOptions {
@@ -64,11 +72,22 @@ export class Conversation {
     this.deps = deps;
   }
 
+  /**
+   * The language of the fixed texts. AI answers are always in Bangla (prompts/system.md, Language), so the
+   * texts around them are too: a person who taps "Saudi Arabia" or writes Banglish shouldn't get an English
+   * privacy notice. Test mode follows the message's script, because its replies quote the English guides.
+   */
+  replyLang(text: string): Lang {
+    return this.deps.answerer.mode === "ai" ? "bn" : detectLang(text);
+  }
+
   async handle(msg: IncomingMessage, opts: HandleOptions = {}): Promise<Reply | null> {
-    if (msg.kind !== "text") return { text: bilingual((m) => m.sendText), lang: "bn" };
+    const sendText = bilingual((m) => (this.deps.docFlow ? m.sendTextOrFile : m.sendText));
+    if (msg.kind === "file" && msg.file && this.deps.docFlow) return this.handleFile(msg, msg.file, opts);
+    if (msg.kind !== "text") return { text: sendText, lang: "bn" };
     const text = cleanText(msg.text ?? "");
-    if (!text) return { text: bilingual((m) => m.sendText), lang: "bn" };
-    const lang = detectLang(text);
+    if (!text) return { text: sendText, lang: "bn" };
+    const lang = this.replyLang(text);
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
 
@@ -97,11 +116,10 @@ export class Conversation {
     const { user, isNew } = await store.touch(msg.userKey);
     const flow = this.deps.checkFlow;
     const inCheck = flow?.wants(text, user) ?? false;
-    const { text: safeText, masked } = maskPersonal(text, inCheck && flow ? flow.keepSpans(text, user) : []);
+    let { text: safeText, masked } = maskPersonal(text, inCheck && flow ? flow.keepSpans(text, user) : []);
     const kb = this.deps.kb();
 
     if (inCheck && flow) {
-      await store.addTurn(msg.userKey, "user", safeText);
       const answer = await flow.handle({
         channel: msg.channel,
         userKey: msg.userKey,
@@ -110,9 +128,19 @@ export class Conversation {
         user,
         ...(opts.progress ? { progress: opts.progress } : {}),
       });
-      await store.addTurn(msg.userKey, "bot", answer);
-      const parts = [masked ? m.personalRemoved : "", answer, isNew ? m.privacy(this.deps.privacyLink) : ""];
-      return { text: parts.filter(Boolean).join("\n\n"), lang };
+      if (answer !== null) {
+        await store.addTurn(msg.userKey, "user", safeText);
+        await store.addTurn(msg.userKey, "bot", answer);
+        const parts = [
+          masked ? m.personalRemoved : "",
+          answer,
+          isNew ? m.privacy(this.deps.privacyLink) : "",
+        ];
+        return { text: parts.filter(Boolean).join("\n\n"), lang };
+      }
+      // Not an answer to the check's question: the check has ended. Answer the message as usual below,
+      // masked without the check's exception for company numbers.
+      ({ text: safeText, masked } = maskPersonal(text));
     }
 
     if (isGreeting(safeText)) {
@@ -164,6 +192,57 @@ export class Conversation {
       if (this.deps.defer) this.deps.defer(task);
     }
     return { text: reply, lang, ...(country ? { country } : {}) };
+  }
+
+  /** A photo, screenshot or PDF: the abuse limits, then read and check it (src/docs/flow.ts). */
+  private async handleFile(
+    msg: IncomingMessage,
+    file: IncomingFile,
+    opts: HandleOptions,
+  ): Promise<Reply | null> {
+    const flow = this.deps.docFlow;
+    if (!flow) return null;
+    const caption = cleanText(msg.text ?? "");
+    const lang = this.replyLang(caption);
+    const m = MESSAGES[lang];
+    const { store, guard } = this.deps;
+    if (charCount(caption) > MAX_CHARS) return { text: m.tooLong, lang };
+    const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
+    if (!decision.ok) return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
+
+    const { user, isNew } = await store.touch(msg.userKey);
+    const { text: safeCaption, masked } = maskPersonal(caption);
+    const kb = this.deps.kb();
+    const guide = user.country && kb.guide(user.country) ? user.country : undefined;
+    const expected = openEvidence(user.checkFlow);
+    const answer = await flow.handle({
+      channel: msg.channel,
+      userKey: msg.userKey,
+      lang,
+      file,
+      ...(safeCaption ? { caption: safeCaption } : {}),
+      ...(guide ? { guide } : {}),
+      ...(expected ? { expected } : {}),
+      ...(opts.progress ? { progress: opts.progress } : {}),
+    });
+    if (answer.evidence !== undefined)
+      await store.setCheckFlow(
+        msg.userKey,
+        answer.evidence ? { ...evidenceState(answer.evidence, lang) } : null,
+      );
+    // History keeps a one-line note and the reply (company details only), never the file.
+    await store.addTurn(
+      msg.userKey,
+      "user",
+      [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
+    );
+    await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
+    const parts = [
+      masked ? m.personalRemoved : "",
+      answer.text,
+      isNew ? m.privacy(this.deps.privacyLink) : "",
+    ];
+    return { text: parts.filter(Boolean).join("\n\n"), lang, ...(guide ? { country: guide } : {}) };
   }
 
   /** The welcome (Telegram /start, or a first "hi"), with the privacy notice for a new person. */

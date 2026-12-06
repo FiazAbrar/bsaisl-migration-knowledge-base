@@ -937,3 +937,32 @@ Citation-precision or wording points found in the final independent check and no
 - Clearance/smart-card fee: B0102 (Dhaka Tribune, Dec 2024, "free") is superseded by BMET's 2026 citizen charter (B0096, Tk 250). Need to know lines removed; Tk 250 added to the fee list (the list now sums to the quoted ~Tk 19,800).
 - Tk 1.65 lakh cap: added an official source, Bangladesh Bank survey Jan 2019, Table 5.1 (KR0001); the cap includes air fare, passport, health and related fees (KR0002). Open: is there a newer ministry order?
 - "Before the skill test, passport and ticket" (lines on genuine company visa costs) reworded to "plus the skill test and passport", pointing to Who pays what for the ticket.
+
+## Company check changed: the Ministry of Commerce search needs a Saudi ID (5 Dec 2026, rows CV0001-CV0006)
+
+- **What changed:** the service page (`mc-cr-query-service`, A0098/A0127) still says "search by establishment name or unified national number". The live form (`Commercial-data.aspx`, last modified 09/04/2026) now asks only for an "Identity Number" (Arabic: ادخل رقم الهوية) and a verification code [CV0001, CV0002].
+- **Tested from Bangladesh on a phone, 5 Dec:** typing a 10-digit number and the code showed "Nafath Code 94". The form starts a Nafath login (Saudi Arabia's national digital ID app) for whoever holds that ID. A worker can't use it.
+  - It is also unsafe to send people there: a company number starting with 2 has the iqama format, so a stranger may get the login request.
+- **Doc fix:** in Step 1, Before you pay anyone, "Check the company exists" now uses the QR code on the new one-page CR certificate (MC news, 25 May 2025) [CV0003-CV0005], the gov.sa address check [CV0006] and the visa check on ksavisa.sa (Step 7) [B0075]. The relative's-visa item 1 points there too. A0098, A0099 and A0127 are no longer cited.
+- **Also:** the CR extract (مستخرج سجل تجاري) on the Saudi Business Center opens only through Nafath (MC service sID=33). Wathq is paid and needs a Saudi account holder.
+- **ksavisa.sa track-application** still opens from Bangladesh without a login (5 Dec): application/visa number + passport (or the inviter's ID, iqama or CR) + an image CAPTCHA.
+- **Open (in the doc as Need to know):**
+  - which address the CR QR opens, and whether it shows suspended or struck-off status;
+  - whether any public page shows a CR's status without a Saudi ID.
+- **Still to fix:** global/dalal-scams fact S0204 describes the old search. Its doc sentence (line 91, "a Saudi visa whose company cannot be found…") is still true as a warning sign, but its source row is stale.
+
+## Checking a Saudi company before applying, with no passport (5 Dec 2026, rows CV0007-CV0011)
+
+- **Why:** Angkon asked how someone with no visa application or passport can check an employer. The KSA Visa tracker needs a visa or application number and the worker's passport.
+- **Found:** ZATCA's (tax authority's) public VAT check, `zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx`.
+  - Searches by VAT account number, VAT certificate number or **CR National Number** (the unified number starting with 7) [CV0007, CV0009].
+  - Opened from Bangladesh in the built-in browser on 5 Dec with no login.
+  - The page loads Google reCAPTCHA Enterprise (invisible), so a person sees no puzzle but the bot can't search it. We did not run a search ourselves.
+  - The result (manual screenshot, saved as `sources/zatca-vat-lookup-result-image.jpg`) shows Result Status "Validated successfully", the Name in Arabic, "Registered with VAT: Yes" and the VAT account number [CV0010].
+  - Limit: VAT registration is mandatory only above SAR 375,000 a year, so a small employer may be missing [CV0011]. A household that sponsors a driver or maid is not a business at all.
+- **Not used:** `my.gov.sa/ar/services/18443` still describes the Ministry of Commerce search by name or unified number with a code. It conflicts with the live form (CV0001), so we didn't cite it.
+- **Confirmed live, 5 Dec 2026:** Angkon searched VAT Account Number 300048977200003 (the manual's example) from Bangladesh. Result: Validated successfully; Name شركة الاتصالات العامة; Registered with VAT: Yes; VAT Account Number 300000157210003. Same columns as the manual.
+- **Open:**
+  - A search by CR National Number (unified number) is not yet tried live.
+  - Whether ZATCA shows a struck-off CR as not registered.
+- **ZATCA's terms (read 5 Dec 2026):** the lookup's disclaimer forbids using the data "for marketing, promotion, data analysis or exploited for selling purposes" and says ZATCA isn't responsible for its accuracy. A worker checking an employer fits; the bot guides only. The text is in `sources/zatca-vat-lookup-2026-12.md`.

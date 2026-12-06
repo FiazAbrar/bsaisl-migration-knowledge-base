@@ -1,0 +1,44 @@
+{
+  "status": 1,
+  "message": "Success",
+  "data": {
+    "companies": [
+      {
+        "_id": "6aec0dbadc9712c2672952d7",
+        "single_id": "00003077",
+        "name_en": "ACLEDA BANK PLC.",
+        "name_kh": "ធនាគារ អេស៊ីលីដា ភីអិលស៊ី",
+        "company_type": "Public Limited Company",
+        "type": {
+          "desc_en": "Public Limited Company",
+          "desc_kh": "ក្រុមហ៊ុនមហាជនទទួលខុសត្រូវមានកម្រិត",
+          "parent_code": "INCORP"
+        },
+        "address": {
+          "province_code": "12",
+          "district_code": "1202",
+          "district": {
+            "code": "1202",
+            "name_en": "Doun Penh",
+            "name_kh": "ដូនពេញ",
+            "type_en": "Khan"
+          },
+          "province": {
+            "code": "12",
+            "name_en": "Phnom Penh",
+            "name_kh": "ភ្នំពេញ",
+            "type_en": "Capital"
+          }
+        },
+        "status": "APPROVED",
+        "reg_date": "2000-06-05T00:00:00.000Z",
+        "submitted_date": "2026-06-17T16:13:55.842Z"
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 20,
+      "total": 1
+    }
+  }
+}

@@ -19,6 +19,11 @@ export function promptTemplate(): string {
   return template;
 }
 
+/** Use another prompt file instead of prompts/system.md (the evals compare prompt versions with it). */
+export function usePromptFile(file: string): void {
+  template = readFileSync(file, "utf-8");
+}
+
 const title = (t: string) => (t.split(":")[0] ?? t).trim();
 
 /** Contents lists of every shared guide (about 4,300 tokens in all). Same for everyone, so it caches. */

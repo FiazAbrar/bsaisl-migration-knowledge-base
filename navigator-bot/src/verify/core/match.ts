@@ -5,7 +5,11 @@
  *    Brunei names, and small words (and, of, the, al…).
  * 2. Take the legal form out ("Ltd", "Sdn Bhd", "SARL"…) but keep it as a feature: "ABC LLP" is not "ABC Ltd".
  * 3. Compare the remaining words one by one with Jaro–Winkler, so small spelling slips still match
- *    ("Pekasa" in a BMET letter, "Perkasa" in the register), and score the overlap (Dice coefficient).
+ *    ("Pekasa" in a BMET letter, "Perkasa" in the register), and score the overlap (Dice coefficient,
+ *    each paired word weighted by its similarity).
+ *
+ * A "strong" band (a spelling slip) never on its own makes a company "found": service.ts needs an exact
+ * name, or the registration number, for that.
  *
  * Bands: exact (same words), strong (same words allowing spelling slips, score ≥ 0.85), possible (every typed
  * word is in the name, or score ≥ 0.6), none. Thresholds are pinned by test/verify/match-eval.csv.
@@ -51,6 +55,17 @@ const LEGAL: Record<string, { canon: string; family?: string }> = {
   inc: { canon: "inc" },
   incorporated: { canon: "inc" },
   est: { canon: "est" },
+  // Gulf company forms (Kuwait, Qatar, Oman, Bahrain, UAE).
+  ksc: { canon: "ksc", family: "public" },
+  kscc: { canon: "kscc", family: "limited" },
+  kscp: { canon: "kscp", family: "public" },
+  qsc: { canon: "qsc", family: "public" },
+  qpsc: { canon: "qpsc", family: "public" },
+  saog: { canon: "saog", family: "public" },
+  saoc: { canon: "saoc", family: "limited" },
+  spc: { canon: "spc", family: "limited" },
+  bsc: { canon: "bsc", family: "public" },
+  pjsc: { canon: "pjsc", family: "public" },
   establishment: { canon: "est" },
 };
 
@@ -91,6 +106,10 @@ export interface CleanName {
 
 export function cleanName(raw: string): CleanName {
   let s = raw
+    // A lone letter in brackets is a country marker ("Sdn Bhd (B)" in Brunei), not part of the name.
+    .replace(/\(\s*\p{L}\s*\)/gu, " ")
+    // Dotted abbreviations become one word: "K.S.C." → "KSC", "L.L.C." → "LLC", "F.Z.C.O" → "FZCO".
+    .replace(/\b(?:\p{L}\.){2,}\p{L}?\.?/gu, (m) => m.replace(/\./g, ""))
     .normalize("NFKD")
     .replace(/\p{M}/gu, "")
     .toLowerCase()
@@ -104,7 +123,8 @@ export function cleanName(raw: string): CleanName {
     if (!token) continue;
     const form = LEGAL[token];
     if (form) legal.push(form.canon);
-    else if (token.length > 1 && !SMALL_WORDS.has(token)) core.push(token);
+    // One-letter words count ("Groupe A" is not "Groupe B"), except brackets markers removed above.
+    else if (!SMALL_WORDS.has(token)) core.push(token);
   }
   return { core, legal };
 }
@@ -170,6 +190,7 @@ export function matchName(query: string, candidate: string): NameMatch {
   // Pair each typed word with its most similar unused registry word.
   const used = new Set<number>();
   let matched = 0;
+  let similarity = 0;
   let exactWords = 0;
   for (const word of q.core) {
     let best = -1;
@@ -186,10 +207,12 @@ export function matchName(query: string, candidate: string): NameMatch {
     if (best >= 0 && bestSim >= TOKEN_SIMILAR) {
       used.add(best);
       matched++;
+      similarity += bestSim;
       if (bestSim === 1) exactWords++;
     }
   }
-  const score = (2 * matched) / (q.core.length + c.core.length);
+  // Dice overlap, each paired word counted by how similar it is (a one-letter slip counts a little less).
+  const score = (2 * similarity) / (q.core.length + c.core.length);
   const sameWords = exactWords === q.core.length && q.core.length === c.core.length;
 
   let band: Band;
@@ -218,6 +241,53 @@ export function matchName(query: string, candidate: string): NameMatch {
     reasons.push("legal_form_differs");
   }
   return { band, score: Math.round(score * 100) / 100, reasons };
+}
+
+/**
+ * Whether a message looks like a company name worth sending to a register: at least 3 letters or digits
+ * besides legal-form and small words (registers refuse shorter queries), at most 120 characters and
+ * 12 words (longer text is a sentence, not a name).
+ */
+export function isSearchableName(text: string): boolean {
+  const t = text.trim();
+  if (t.length === 0 || t.length > 120 || t.split(/\s+/).length > 12) return false;
+  return cleanName(t).core.join("").length >= 3;
+}
+
+const SCRIPTS: [string, RegExp][] = [
+  ["latin", /\p{Script=Latin}/gu],
+  ["cyrillic", /\p{Script=Cyrillic}/gu],
+  ["greek", /\p{Script=Greek}/gu],
+  ["arabic", /\p{Script=Arabic}/gu],
+  ["thaana", /\p{Script=Thaana}/gu],
+  ["khmer", /\p{Script=Khmer}/gu],
+  ["lao", /\p{Script=Lao}/gu],
+  ["thai", /\p{Script=Thai}/gu],
+  ["bengali", /\p{Script=Bengali}/gu],
+  ["cjk", /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/gu],
+];
+
+/** The alphabet most of a name's letters are in ("latin", "cyrillic"…), or undefined with no letters. */
+export function mainScript(text: string): string | undefined {
+  let best: string | undefined;
+  let most = 0;
+  for (const [script, re] of SCRIPTS) {
+    const n = text.match(re)?.length ?? 0;
+    if (n > most) {
+      most = n;
+      best = script;
+    }
+  }
+  return best;
+}
+
+/**
+ * Whether two names can be compared letter by letter: written mostly in the same alphabet. "Belaruskali"
+ * against "ОАО Беларуськалий" can't be, and comparing them would wrongly call them different names.
+ */
+export function sameScript(a: string, b: string): boolean {
+  const sa = mainScript(a);
+  return sa !== undefined && sa === mainScript(b);
 }
 
 const RANK: Record<Band, number> = { exact: 3, strong: 2, possible: 1, none: 0 };

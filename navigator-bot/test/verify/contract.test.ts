@@ -3,7 +3,7 @@
  * a complete manifest, terms reviewed, only https hosts, every status value in its saved replies mapped,
  * records with the required fields, and nothing about a person in its fixtures.
  */
-import { readdirSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { COUNTRIES, SOURCES } from "../../src/verify/sources.ts";
 import { type SourceContext, STATUSES } from "../../src/verify/types.ts";
@@ -35,7 +35,8 @@ describe.each(SOURCES.map((s) => [s.manifest.id, s] as const))("source %s", (id,
     expect(m.terms.url).toMatch(/^https:\/\//);
   });
 
-  const files = readdirSync(fixtureDir(id)).filter((f) => f.endsWith(".json"));
+  // Saved replies: JSON for API sources, HTML for search pages.
+  const files = readdirSync(fixtureDir(id)).filter((f) => f.endsWith(".json") || f.endsWith(".html"));
 
   it("has saved replies for a hit, a miss and a closed company", () => {
     expect(files.length).toBeGreaterThanOrEqual(3);
@@ -44,11 +45,14 @@ describe.each(SOURCES.map((s) => [s.manifest.id, s] as const))("source %s", (id,
   it.each(files)("turns the saved reply %s into valid records, all statuses mapped", async (file) => {
     const unmapped: string[] = [];
     const ctx: SourceContext = {
-      http: { json: async <T>() => fixture(id, file.replace(/\.json$/, "")) as T },
+      http: {
+        json: async <T>() => fixture(id, file.replace(/\.json$/, "")) as T,
+        text: async () => readFileSync(new URL(file, fixtureDir(id)), "utf8"),
+      },
       now: () => new Date("2026-12-02T00:00:00Z"),
       onUnmappedStatus: (_id, raw) => unmapped.push(raw),
     };
-    const records = await source.search({ name: "x" }, ctx);
+    const { records } = await source.search({ name: "x" }, ctx);
     expect(unmapped).toEqual([]);
     for (const r of records) {
       expect(r.name).toBeTruthy();
@@ -61,7 +65,9 @@ describe.each(SOURCES.map((s) => [s.manifest.id, s] as const))("source %s", (id,
 
   it("keeps no data about people in its saved replies", () => {
     for (const file of files) {
-      const text = JSON.stringify(fixture(id, file.replace(/\.json$/, "")));
+      const text = file.endsWith(".html")
+        ? readFileSync(new URL(file, fixtureDir(id)), "utf8")
+        : JSON.stringify(fixture(id, file.replace(/\.json$/, "")));
       expect(text).not.toMatch(/dirigeant|"nom":|"prenoms"|date_de_naissance|officer|director/i);
     }
   });

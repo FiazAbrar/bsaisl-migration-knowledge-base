@@ -15,13 +15,13 @@ describe("VerifyService verdicts (France fixtures)", () => {
     expect(r.sources[0]).toMatchObject({ searchedBy: "number", outcome: "match", nameCheck: "exact" });
   });
 
-  it("a number whose company has a different name: red flag", async () => {
+  it("a number whose company has a different name: couldn't confirm, never found", async () => {
     const r = await verifier().check({
       country: "fr",
       number: "380129866",
       nameLatin: "Golden Crescent Development",
     });
-    expect(r).toMatchObject({ verdict: "red_flag", reason: "number_name_mismatch" });
+    expect(r).toMatchObject({ verdict: "cannot_confirm", reason: "number_name_mismatch" });
   });
 
   it("a valid number that isn't in the register: red flag (an empty shell record doesn't count)", async () => {
@@ -33,6 +33,12 @@ describe("VerifyService verdicts (France fixtures)", () => {
     const r = await verifier().check({ country: "fr", nameLatin: "Thomas Cook Voyages" });
     expect(r).toMatchObject({ verdict: "red_flag", reason: "closed" });
     expect(r.chosen?.record.status).toBe("closed");
+  });
+
+  it("a common name with results cut off after the first page is never 'found' by name", async () => {
+    const r = await verifier().check({ country: "fr", nameLatin: "Thomas Cook" });
+    expect(r.verdict).toBe("cannot_confirm");
+    expect(r.sources[0]?.truncated).toBe(true);
   });
 
   it("several companies with the same name: the person must choose (never picks one silently)", async () => {

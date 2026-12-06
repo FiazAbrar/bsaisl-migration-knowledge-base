@@ -1,6 +1,6 @@
 # Privacy Policy – Migration Navigator (test version)
 
-Last updated: 2 December 2026
+Last updated: 5 December 2026
 
 The Migration Navigator answers questions about working abroad from Bangladesh, using guides researched by the BSAISL team. You can use it on WhatsApp, on Telegram and on its web page. It is a prototype under development. The same text is published on the bot's web page at `/privacy` (`web/privacy.html`); keep the two the same.
 
@@ -10,6 +10,7 @@ The Migration Navigator answers questions about working abroad from Bangladesh, 
 - **A scrambled code instead of your identity.** Your WhatsApp number, Telegram id or web session is turned into a code (a keyed hash) before anything is stored. The code can't be turned back into your number.
 - **On the web page:** a random session cookie, valid for 24 hours. Your internet (IP) address is used only in scrambled form, to limit how many messages one network can send.
 - **Counters** that limit how many messages one person or network can send. They are deleted after about a day.
+- **Documents you send** (a photo, screenshot or PDF): we don't keep the file. It is sent to the AI service to be read, then dropped. We keep only a one-line note of what kind of document it was and the bot's reply.
 - **Employer checks:** when you use "check company", we keep a record of the country, the company name or number you sent and the result, with nothing that links it to you, to check the checker works and to spot employer names used in scams. Deleted after 12 months.
 
 Numbers that look like a phone, national ID (NID), passport or bank card number are removed from your message before it is stored or sent to the AI service. Please never send passwords, bank or card numbers, NID or passport numbers.
@@ -27,9 +28,9 @@ Using the bot means you agree to this. The bot's first reply to a new person say
 
 ## Who it is shared with
 - **Meta (WhatsApp)** and **Telegram**, which carry the messages on those apps.
-- **An AI service** (accessed through OpenRouter), which reads your question and the relevant guide text to write the answer. We ask for providers that do not store or train on this data.
+- **An AI service** (accessed through OpenRouter), which reads your question and the relevant guide text to write the answer, and reads any photo, screenshot or PDF you send. We ask for providers that do not store or train on this data. Cover anything on a document you don't want read, such as your passport number or photo.
 - **Our hosting providers**, which run the bot and its database (servers in Singapore).
-- **Official company registers**, when you use "check company": only the company's name or registration number is sent to that country's official register (for France, the French government's company directory), never anything about you.
+- **Official company registers**, when you use "check company" or send a document that names an employer: only the company's name or registration number is sent to that country's official register, never anything about you.
 - **Sentry**, which receives error reports so we can fix problems. Error reports do not include your messages, number or address.
 
 We do not sell your data or use it for advertising.

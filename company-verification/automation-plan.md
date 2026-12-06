@@ -13,6 +13,8 @@ Draft, 2 Dec 2026. Goal: the bot asks the person for what it needs, and automati
 
 ## 2. The 21 countries by how far we can automate
 
+> Superseded on 4 Dec 2026 by `automation-research.md`, which covers all 48 countries with live tests. Kept for the record.
+
 **A. Data or official API, no live browser (5):**
 - UK: Companies House API (free key) + the sponsor register CSV.
 - Japan: corporate-number Web-API or bulk download + the OTIT lists.

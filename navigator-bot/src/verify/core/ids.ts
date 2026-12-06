@@ -45,12 +45,15 @@ export function findNumber(text: string, formats: readonly NumberFormat[]): stri
 /**
  * Character ranges of valid company numbers in a message (format and check digit), so personal-number
  * masking can leave them alone. Only used while a person is answering "what is the company's number?".
+ * Numbers of 13 or more digits are never kept: they are the length of a bank card.
  */
 export function numberSpans(text: string, formats: readonly NumberFormat[]): [number, number][] {
   const ascii = asciiDigits(text);
   const spans: [number, number][] = [];
   for (const f of formats) {
     for (const m of ascii.matchAll(new RegExp(f.find.source, globalFlags(f.find)))) {
+      // Never keep a card-length number (13 or more digits): a payment card can pass the same check digit.
+      if (digitsOnly(m[0]).length >= 13) continue;
       if (f.normalise(m[0])) spans.push([m.index, m.index + m[0].length]);
     }
   }

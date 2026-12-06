@@ -18,6 +18,7 @@ import { systemPromptParts } from "./prompt.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
 
 export const MAX_STEPS = 8;
+const NO_TEXT = "The model returned no text";
 
 export interface AiAnswererOptions {
   model: LanguageModel;
@@ -30,6 +31,32 @@ export interface AiAnswererOptions {
 /** The prompt asks for WhatsApp-style *bold*; replies are Markdown, where bold is **bold**. */
 export function toMarkdownBold(text: string): string {
   return text.replace(/(?<![*\w])\*(?![\s*])([^*\n]+?)(?<!\s)\*(?![*\w])/g, "**$1**");
+}
+
+const BN_DIGITS = "০১২৩৪৫৬৭৮৯";
+
+/**
+ * The guides write numbers in English digits, and the prompt asks for the same, so a reply never mixes
+ * "১৫ নভেম্বর 2026". Bangla digits the model still writes are turned into English ones: phone numbers stay
+ * tappable and every figure reads the same as in the guide.
+ */
+export function englishDigits(text: string): string {
+  return text.replace(/[০-৯]/g, (d) => String(BN_DIGITS.indexOf(d)));
+}
+
+/**
+ * The guides' marker for a news-only claim, "(news report)" or "(news report, 2021)", sometimes slips into a
+ * Bangla reply as is. It is kept, in Bangla, so the claim still reads as a report.
+ */
+export function banglaNewsMarkers(text: string): string {
+  return text
+    .replace(/\(news report, (\d{4})\)/gi, "($1 সালের খবর অনুযায়ী)")
+    .replace(/\(news report\)/gi, "(খবর অনুযায়ী)");
+}
+
+/** The final reply: English digits, news markers in Bangla, WhatsApp bold as Markdown bold, no stray blank lines. */
+export function tidyAnswer(text: string): string {
+  return toMarkdownBold(banglaNewsMarkers(englishDigits(text.trim()))).replace(/\n{3,}/g, "\n\n");
 }
 
 /** What the model was charged, when the provider reports it (OpenRouter usage accounting). */
@@ -48,7 +75,7 @@ export class AiAnswerer implements Answerer {
   }
 
   async answer(input: AnswerInput): Promise<Answer> {
-    const session: ToolSession = { seen: [] };
+    const session: ToolSession = { seen: [], sections: [] };
     const parts = systemPromptParts(input.kb, {
       context: input.context,
       country: input.country,
@@ -73,9 +100,19 @@ export class AiAnswerer implements Answerer {
       { role: "user", content: input.text },
     ];
 
-    let { text, cost } = await this.generate(system, messages, input, session);
-    const missing = unsupportedNumbers(text, session.seen);
-    if (missing.length > 0) {
+    // Now and then the model ends without writing a reply (seen once in 41 eval answers): try once more
+    // before the person gets an error message.
+    const first = await this.generate(system, messages, input, session).catch((err: Error) => {
+      if (err.message !== NO_TEXT) throw err;
+      logger.warn("The model returned no text; asking again");
+      return this.generate(system, messages, input, session);
+    });
+    let { text, cost } = first;
+    const usage = { steps: first.steps, inputTokens: first.inputTokens, outputTokens: first.outputTokens };
+    let unsupported = unsupportedNumbers(text, session.seen);
+    const retried = unsupported.length > 0;
+    if (retried) {
+      const missing = unsupported;
       logger.warn({ count: missing.length }, "Answer had numbers not found in the guides; asking again");
       const retry = await this.generate(
         system,
@@ -94,12 +131,26 @@ export class AiAnswerer implements Answerer {
         session,
       );
       cost += retry.cost;
-      const stillMissing = unsupportedNumbers(retry.text, session.seen);
-      if (stillMissing.length > 0)
-        logger.warn({ count: stillMissing.length }, "Numbers still unconfirmed after a retry");
+      usage.steps += retry.steps;
+      usage.inputTokens += retry.inputTokens;
+      usage.outputTokens += retry.outputTokens;
+      unsupported = unsupportedNumbers(retry.text, session.seen);
+      if (unsupported.length > 0)
+        logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = retry.text;
     }
-    return { text: toMarkdownBold(text.trim()), costUsd: cost };
+    return {
+      text: tidyAnswer(text),
+      costUsd: cost,
+      trace: {
+        seen: session.seen,
+        sections: session.sections,
+        rawText: text,
+        retried,
+        unsupported,
+        ...usage,
+      },
+    };
   }
 
   private async generate(
@@ -107,7 +158,7 @@ export class AiAnswerer implements Answerer {
     messages: ModelMessage[],
     input: AnswerInput,
     session: ToolSession,
-  ): Promise<{ text: string; cost: number }> {
+  ): Promise<{ text: string; cost: number; steps: number; inputTokens: number; outputTokens: number }> {
     const result = await generateText({
       model: this.opts.model,
       instructions: system,
@@ -132,7 +183,13 @@ export class AiAnswerer implements Answerer {
       },
       "AI answer usage",
     );
-    if (!result.text.trim()) throw new Error("The model returned no text");
-    return { text: result.text, cost };
+    if (!result.text.trim()) throw new Error(NO_TEXT);
+    return {
+      text: result.text,
+      cost,
+      steps: result.steps.length,
+      inputTokens: u.inputTokens ?? 0,
+      outputTokens: u.outputTokens ?? 0,
+    };
   }
 }

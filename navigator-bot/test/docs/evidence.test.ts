@@ -1,0 +1,445 @@
+import { readFileSync } from "node:fs";
+import { Hono } from "hono";
+import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
+import { TestModeAnswerer } from "../../src/conversation/answerer.ts";
+import { CheckFlow } from "../../src/conversation/check-flow.ts";
+import { Conversation } from "../../src/conversation/pipeline.ts";
+import type { Database } from "../../src/db/client.ts";
+import { assess } from "../../src/docs/assess.ts";
+import {
+  compareWithExpected,
+  EVIDENCE_ASK,
+  EVIDENCE_TTL_MS,
+  evidenceState,
+  issueToken,
+  openEvidence,
+  readToken,
+} from "../../src/docs/evidence.ts";
+import { DocFlow, type IncomingFile } from "../../src/docs/flow.ts";
+import type { DocReader, DocReading } from "../../src/docs/reader.ts";
+import { Guard } from "../../src/guard/guard.ts";
+import { KnowledgeBase } from "../../src/kb/index.ts";
+import { MemoryStore } from "../../src/memory/store.ts";
+import type { CountryCatalogEntry } from "../../src/verify/catalog-types.ts";
+import { createVerifier } from "../../src/verify/index.ts";
+import { hashKey, registerVerifyApi } from "../../src/web/verify-api.ts";
+import { memoryDb } from "../helpers/db.ts";
+import { makeKb } from "../helpers/kb-fixture.ts";
+
+const dbs = readFileSync(new URL("../verify/fixtures/sg-acra/number-dbs.json", import.meta.url), "utf8");
+
+const CATALOG: CountryCatalogEntry[] = [
+  {
+    id: "sg",
+    name: { en: "Singapore", bn: "সিঙ্গাপুর" },
+    aliases: ["singapore"],
+    mode: "automatic",
+    evidence: "test",
+    checkedOn: "2026-12-05",
+  },
+  {
+    id: "sa",
+    name: { en: "Saudi Arabia", bn: "সৌদি আরব" },
+    aliases: ["saudi arabia", "saudi", "সৌদি"],
+    guide: "saudi-arabia",
+    mode: "guided",
+    official: [
+      {
+        authority: { en: "ZATCA VAT check", bn: "ZATCA ভ্যাট যাচাই" },
+        url: "https://zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx",
+        steps: { en: ["Choose CR National Number"], bn: ["CR National Number বেছে নিন"] },
+        goodResult: { en: "Registered with VAT: Yes", bn: "Registered with VAT: Yes" },
+        whyManual: { en: "reCAPTCHA", bn: "reCAPTCHA" },
+      },
+      {
+        authority: { en: "KSA Visa: Track Application", bn: "KSA Visa: Track Application" },
+        url: "https://ksavisa.sa/track-application",
+        steps: { en: ["Type the visa number"], bn: ["ভিসা নম্বর লিখুন"] },
+        goodResult: { en: "A work visa", bn: "কাজের ভিসা" },
+        whyManual: { en: "CAPTCHA", bn: "CAPTCHA" },
+      },
+      {
+        authority: { en: "CR certificate QR code", bn: "CR সনদের QR কোড" },
+        hosts: ["gov.sa", "business.sa"],
+        steps: { en: ["Scan the QR code"], bn: ["QR কোড স্ক্যান করুন"] },
+        goodResult: { en: "Active", bn: "Active" },
+        whyManual: { en: "Nafath login", bn: "নাফাথ লগইন" },
+      },
+    ],
+    evidence: "test",
+    checkedOn: "2026-12-05",
+  },
+];
+
+const verifier = () =>
+  createVerifier({
+    fetchFn: async () => new Response(dbs, { headers: { "Content-Type": "application/json" } }),
+  });
+
+function reading(over: Partial<DocReading> = {}): DocReading {
+  return {
+    kind: "registry_result",
+    legible: true,
+    country: "sa",
+    websiteShown: "https://qr.mc.gov.sa/cr/7001234567",
+    companies: [],
+    job: {
+      title: "",
+      salaryAmount: 0,
+      salaryCurrency: "",
+      salaryPeriod: "unknown",
+      hoursPerDay: 0,
+      contractMonths: 0,
+    },
+    payments: [],
+    signs: [],
+    ...over,
+  };
+}
+const company = (over: Partial<DocReading["companies"][number]> = {}): DocReading["companies"][number] => ({
+  name: "Al Noor Cleaning Services LLC",
+  nameLocal: "",
+  number: "1010123456",
+  numberLabel: "CR No.",
+  status: "Active",
+  statusMeaning: "active",
+  expiry: "",
+  city: "Riyadh",
+  role: "employer",
+  ...over,
+});
+const ids = (a: { checks: { id: string; outcome: string }[] }) =>
+  Object.fromEntries(a.checks.map((c) => [c.id, c.outcome]));
+const opts = () => ({ service: verifier(), catalog: CATALOG, lang: "en" as const });
+
+describe("evidence tokens", () => {
+  const secret = "s3cret";
+  it("round-trips, and refuses a changed or expired token", () => {
+    const t0 = Date.parse("2026-12-05T10:00:00Z");
+    const { token, expiresAt } = issueToken(secret, { country: "sa", number: "1010123456" }, t0);
+    expect(expiresAt).toBe("2026-12-06T10:00:00.000Z");
+    expect(readToken(secret, token, t0 + 1000)).toEqual({
+      ok: true,
+      expected: { country: "sa", number: "1010123456" },
+    });
+    const [body, mac] = token.split(".");
+    const forged = `${Buffer.from(JSON.stringify({ v: 1, country: "sa", number: "999", exp: t0 + 9e9 })).toString("base64url")}.${mac}`;
+    expect(readToken(secret, forged, t0)).toEqual({ ok: false, reason: "invalid" });
+    expect(readToken("other", token, t0)).toEqual({ ok: false, reason: "invalid" });
+    expect(readToken(secret, `${body}`, t0)).toEqual({ ok: false, reason: "invalid" });
+    expect(readToken(secret, token, t0 + EVIDENCE_TTL_MS + 1)).toEqual({ ok: false, reason: "expired" });
+  });
+
+  it("chat sessions expire after 24 hours", () => {
+    const state = evidenceState({ country: "sa", name: "Al Noor" }, "bn", 1000);
+    expect(openEvidence(state, 2000)).toEqual({ country: "sa", name: "Al Noor" });
+    expect(openEvidence(state, 1000 + EVIDENCE_TTL_MS + 1)).toBeUndefined();
+    expect(openEvidence({ step: "number", at: 1000 }, 2000)).toBeUndefined();
+  });
+});
+
+describe("comparing a screenshot with the company asked about", () => {
+  it("numbers decide, ignoring spaces and dashes", () => {
+    expect(
+      compareWithExpected({ country: "sa", number: "1010-123 456" }, { number: "1010123456" }).outcome,
+    ).toBe("same_number");
+    expect(
+      compareWithExpected({ country: "sa", number: "1010123456" }, { number: "1010999999" }).outcome,
+    ).toBe("different_number");
+  });
+  it("falls back to names, and won't compare across alphabets", () => {
+    const asked = { country: "sa", name: "Al Noor Cleaning Services" };
+    expect(compareWithExpected(asked, { name: "AL NOOR CLEANING SERVICES" }).outcome).toBe("same_name");
+    expect(compareWithExpected(asked, { name: "Golden Sands Trading" }).outcome).toBe("different_name");
+    expect(compareWithExpected(asked, { nameLocal: "مؤسسة النور للتنظيف" }).outcome).toBe("not_comparable");
+    expect(compareWithExpected(asked, {}).outcome).toBe("nothing_shown");
+    expect(compareWithExpected({ country: "sa" }, { name: "X" }).outcome).toBe("nothing_asked");
+  });
+});
+
+describe("assess with an evidence session", () => {
+  it("a job offer in a country only a person can search opens a session and asks for a screenshot", async () => {
+    const a = await assess(reading({ kind: "job_offer", websiteShown: "", companies: [company()] }), opts());
+    expect(a.registry?.verdict).toBe("needs_your_step");
+    expect(a.evidence).toEqual({
+      country: "sa",
+      name: "Al Noor Cleaning Services LLC",
+      number: "1010123456",
+    });
+    expect(a.message).toContain(EVIDENCE_ASK.en);
+  });
+
+  it("the person's own screenshot: official site, active, same company → no second lookup, low risk", async () => {
+    const a = await assess(reading({ companies: [company()] }), {
+      ...opts(),
+      expected: { country: "sa", number: "1010123456" },
+    });
+    expect(ids(a)).toEqual({ official_site: "ok", status: "ok", same_company: "ok" });
+    expect(a.registry).toBeUndefined();
+    expect(a.comparison).toBe("same_number");
+    expect(a.risk).toBe("low");
+    expect(a.message).not.toContain(EVIDENCE_ASK.en);
+  });
+
+  it("a visa-tracker screenshot (ksavisa.sa) answers the session instead of asking again", async () => {
+    const a = await assess(
+      reading({ kind: "visa", websiteShown: "ksavisa.sa/track-application", companies: [company()] }),
+      { ...opts(), expected: { country: "sa", number: "1010123456" } },
+    );
+    expect(a.registry).toBeUndefined();
+    expect(a.evidence).toBeUndefined();
+    expect(ids(a)).toMatchObject({ official_site: "ok", same_company: "ok" });
+    expect(a.message).not.toContain(EVIDENCE_ASK.en);
+  });
+
+  it("an unclear status gets the good result of the check whose page it is (tax check vs visa check)", async () => {
+    const unclear = company({ status: "Validated successfully", statusMeaning: "unknown" });
+    const tax = await assess(
+      reading({
+        websiteShown: "https://zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx",
+        companies: [unclear],
+      }),
+      opts(),
+    );
+    expect(ids(tax).official_site).toBe("ok");
+    expect(tax.message).toContain("Registered with VAT: Yes");
+    const visa = await assess(
+      reading({ websiteShown: "https://ksavisa.sa/track-application", companies: [unclear] }),
+      opts(),
+    );
+    expect(visa.message).toContain("A work visa");
+    expect(visa.message).not.toContain("Registered with VAT");
+  });
+
+  it("a QR page on any .gov.sa address is official; a look-alike is not", async () => {
+    const ok = await assess(
+      reading({ websiteShown: "https://verify.saudibusiness.gov.sa/x", companies: [company()] }),
+      opts(),
+    );
+    expect(ids(ok).official_site).toBe("ok");
+    const fake = await assess(
+      reading({ websiteShown: "https://mc-gov-sa.com/cr", companies: [company()] }),
+      opts(),
+    );
+    expect(ids(fake).official_site).toBe("red_flag");
+  });
+
+  it("a screenshot of a different company is a red flag", async () => {
+    const a = await assess(reading({ companies: [company({ number: "2050777777" })] }), {
+      ...opts(),
+      expected: { country: "sa", number: "1010123456" },
+    });
+    expect(ids(a).same_company).toBe("red_flag");
+    expect(a.risk).toBe("high");
+  });
+
+  it("an Arabic-only screenshot against a Latin name asks the person to compare", async () => {
+    const a = await assess(
+      reading({ companies: [company({ name: "", number: "", nameLocal: "مؤسسة النور" })] }),
+      {
+        ...opts(),
+        expected: { country: "sa", name: "Al Noor Cleaning Services LLC" },
+      },
+    );
+    expect(ids(a).same_company).toBe("warning");
+    expect(a.message).toContain("Al Noor Cleaning Services LLC");
+  });
+
+  it("where the bot can search, a screenshot is double-checked in the register", async () => {
+    const a = await assess(
+      reading({
+        country: "sg",
+        websiteShown: "bizfile.gov.sg",
+        companies: [company({ name: "DBS BANK LTD.", number: "196800306E" })],
+      }),
+      { ...opts(), expected: { country: "sg", number: "196800306E" } },
+    );
+    expect(a.registry?.verdict).toBe("found_active");
+    expect(ids(a)).toMatchObject({ same_company: "ok", registry: "ok" });
+  });
+});
+
+describe("the whole workflow in the chat", () => {
+  let kb: KnowledgeBase;
+  let cleanupKb: () => Promise<void>;
+  let database: Database;
+  let store: MemoryStore;
+  let n = 0;
+  let user: string;
+  beforeAll(async () => {
+    const fixture = await makeKb();
+    cleanupKb = fixture.cleanup;
+    kb = await KnowledgeBase.build(fixture.dir);
+    database = await memoryDb();
+  });
+  afterAll(async () => {
+    await database.close();
+    await cleanupKb();
+  });
+  beforeEach(() => {
+    store = new MemoryStore(database.db);
+    user = `evidence-user-${++n}`;
+  });
+
+  class Reader implements DocReader {
+    next: DocReading = reading();
+    async read() {
+      return { reading: this.next, costUsd: 0 };
+    }
+  }
+  const file: IncomingFile = { mediaType: "image/png", fetch: async () => new Uint8Array([1]) };
+
+  function chat(reader: Reader) {
+    const guard = new Guard(database.db);
+    const v = verifier();
+    return new Conversation({
+      kb: () => kb,
+      store,
+      guard,
+      answerer: new TestModeAnswerer(),
+      contextTokenBudget: 3000,
+      checkFlow: new CheckFlow({ verifier: v, store, guard, catalog: CATALOG, readsScreenshots: true }),
+      docFlow: new DocFlow({ reader, verifier: v, catalog: CATALOG, guard, maxBytes: 1024 }),
+    });
+  }
+  const say = (c: Conversation, text: string) =>
+    c.handle({ channel: "telegram", userKey: user, kind: "text", text });
+  const send = (c: Conversation) => c.handle({ channel: "telegram", userKey: user, kind: "file", file });
+  const state = async () => (await store.touch(user)).user.checkFlow;
+
+  it("check company → Saudi → official steps; screenshot → same company, active; session closed", async () => {
+    const reader = new Reader();
+    const c = chat(reader);
+    const first = await say(c, "check company");
+    expect(first?.text).toContain("Saudi Arabia");
+    const steps = await say(c, "Saudi");
+    expect(steps?.text).toContain("ksavisa.sa");
+    expect(steps?.text).toContain(EVIDENCE_ASK.en);
+    expect(openEvidence(await state())).toEqual({ country: "sa" });
+
+    // An ordinary question in between doesn't end the session.
+    await say(c, "what is the medical test cost?");
+    expect(openEvidence(await state())).toEqual({ country: "sa" });
+
+    reader.next = reading({ companies: [company()] });
+    const answer = await send(c);
+    expect(answer?.text).toContain("mc.gov.sa");
+    expect(answer?.text).not.toContain("Only a person can search");
+    expect(await state()).toBeNull();
+  });
+
+  it("job offer → session for its employer; screenshot of another company → red flag", async () => {
+    const reader = new Reader();
+    const c = chat(reader);
+    reader.next = reading({ kind: "job_offer", websiteShown: "", companies: [company()] });
+    const offer = await send(c);
+    expect(offer?.text).toContain(EVIDENCE_ASK.en);
+    expect(openEvidence(await state())).toMatchObject({ country: "sa", number: "1010123456" });
+
+    reader.next = reading({ companies: [company({ number: "2050777777", name: "Other Co" })] });
+    const shot = await send(c);
+    expect(shot?.text).toContain("🚩");
+    expect(shot?.text).toContain("2050777777");
+    expect(await state()).toBeNull();
+  });
+});
+
+describe("the whole workflow through the API", () => {
+  const KEY = "k";
+  const auth = { Authorization: `Bearer ${KEY}` };
+  const reader = new (class implements DocReader {
+    next: DocReading = reading();
+    async read() {
+      return { reading: this.next, costUsd: 0 };
+    }
+  })();
+  const a = new Hono();
+  registerVerifyApi(a, {
+    verifier: verifier(),
+    catalog: CATALOG,
+    keys: [{ name: "t", hash: hashKey(KEY) }],
+    perMinute: 100,
+    perDay: 1000,
+    docs: { reader, maxBytes: 1024 },
+    evidenceSecret: "secret",
+  });
+  const post = (path: string, body: unknown) =>
+    a.request(path, {
+      method: "POST",
+      headers: { ...auth, "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+  const png = Buffer.from([1, 2, 3]).toString("base64");
+
+  it("verify → token; screenshot with the token → compared", async () => {
+    const v = (await (await post("/api/v1/verify", { country: "sa", number: "1010123456" })).json()) as {
+      verdict: string;
+      evidence: { token: string; expiresAt: string };
+    };
+    expect(v.verdict).toBe("needs_your_step");
+    expect(v.evidence.token).toMatch(/\./);
+
+    reader.next = reading({ companies: [company()] });
+    const res = await post("/api/v1/document", {
+      file: png,
+      mediaType: "image/png",
+      evidenceToken: v.evidence.token,
+    });
+    expect(res.status).toBe(200);
+    const body = (await res.json()) as { comparison: string; risk: string; evidence?: unknown };
+    expect(body.comparison).toBe("same_number");
+    expect(body.risk).toBe("low");
+    expect(body.evidence).toBeUndefined();
+  });
+
+  it("refuses a forged token", async () => {
+    const res = await post("/api/v1/document", {
+      file: png,
+      mediaType: "image/png",
+      evidenceToken: "abc.def",
+    });
+    expect(res.status).toBe(400);
+  });
+
+  it("a job offer in a person-only country returns a token too", async () => {
+    reader.next = reading({ kind: "job_offer", websiteShown: "", companies: [company()] });
+    const body = (await (await post("/api/v1/document", { file: png, mediaType: "image/png" })).json()) as {
+      evidence?: { token: string };
+    };
+    expect(body.evidence?.token).toBeTruthy();
+  });
+
+  it("lists each register's barrier", async () => {
+    const res = await a.request("/api/v1/countries", { headers: auth });
+    const body = (await res.json()) as { countries: { id: string; access?: { barrier: string[] } }[] };
+    expect(body.countries.find((c) => c.id === "sa")?.access?.barrier).toEqual([
+      "login",
+      "recaptcha_enterprise",
+      "image_captcha",
+    ]);
+  });
+});
+
+describe("the real catalogue", () => {
+  it("never sends people to a page that needs someone else's ID login (Saudi Commercial-data.aspx: Nafath)", async () => {
+    const { CATALOG: REAL } = await import("../../src/verify/catalog.ts");
+    const urls = REAL.flatMap((e) => (e.official ?? []).flatMap((o) => (o.url ? [o.url] : [])));
+    expect(urls.filter((u) => /Commercial-data\.aspx/i.test(u))).toEqual([]);
+    // Abu Dhabi's Tahaqaq moved behind a UAE PASS login (5 Dec 2026).
+    expect(urls.filter((u) => /tahaqaq/i.test(u))).toEqual([]);
+    // Portugal's register blocks Bangladesh (home and 4G, 5 Dec 2026), and VIES's disclaimer allows only
+    // businesses checking trading partners: no link to either.
+    expect(urls.filter((u) => /conservatoria\.justica\.gov\.pt|taxation_customs\/vies/i.test(u))).toEqual([]);
+    // Mauritius's search moved to mns.global; screenshots from there are official.
+    const mu = REAL.find((e) => e.id === "mu");
+    expect(mu?.official?.[0]?.hosts).toEqual(expect.arrayContaining(["mns.mu", "mns.global"]));
+    const sa = REAL.find((e) => e.id === "sa");
+    expect(sa?.official?.map((o) => (o.url ? new URL(o.url).hostname : "no link"))).toEqual([
+      "zatca.gov.sa",
+      "no link",
+      "ksavisa.sa",
+    ]);
+    // A paper check has no link but still needs hosts, to recognise the page its QR code opens.
+    expect(sa?.official?.[1]?.hosts).toContain("gov.sa");
+  });
+});

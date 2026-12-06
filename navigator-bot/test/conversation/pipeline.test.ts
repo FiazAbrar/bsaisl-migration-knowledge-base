@@ -131,7 +131,8 @@ describe("Conversation", () => {
 
   it("apologises when answering fails, and records AI cost", async () => {
     const failing: Answerer = { mode: "ai", answer: () => Promise.reject(new Error("model down")) };
-    expect((await conversation(failing).handle(msg("Malaysia visa")))?.text).toBe(MESSAGES.en.error);
+    // With AI answers (always Bangla), the fixed texts are Bangla too, even for a message in English.
+    expect((await conversation(failing).handle(msg("Malaysia visa")))?.text).toBe(MESSAGES.bn.error);
     const costly: Answerer = { mode: "ai", answer: async () => ({ text: "answer", costUsd: 0.25 }) };
     const guard = new Guard(database.db);
     const before = (await guard.spending()).whatsapp.spentUsd;

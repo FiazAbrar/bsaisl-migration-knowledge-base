@@ -146,7 +146,7 @@ Build one thin end-to-end slice first: a single source, through the bot, behind 
 **Combined verdict:**
 - **Found and active:** a match by number, or a strong name match, with active status. Labour list: listed, or there is no list.
 - **Red flag:**
-  - the number doesn't match the name;
+  - the number doesn't match the name printed on a document the person sent (a name the person types is only "couldn't confirm": people often type a brand or short name; changed 6 Dec 2026);
   - the company is closed or distressed;
   - nothing is found by number.
 - **Couldn't confirm:** the name wasn't found, there are several candidates, or the labour listing is missing. The answer says why, quoting the coverage note, and asks for the company number or a photo of the letter.

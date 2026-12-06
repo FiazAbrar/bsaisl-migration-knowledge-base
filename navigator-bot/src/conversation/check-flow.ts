@@ -7,27 +7,38 @@
  * Personal-number masking normally removes anything shaped like an NID or passport number. While the person
  * is answering "what is the company's number?", a valid company number for that country is kept
  * (keepSpans); everything else is still masked. Each check is counted against GUARD_CHECKS_PER_DAY.
+ *
+ * Countries whose register only a person can search (a CAPTCHA or a login: Saudi Arabia, Kuwait, UAE…):
+ * the bot gives the official page and steps and asks for a screenshot of the result, which the document
+ * check then reads and compares (src/docs/evidence.ts). The bot never touches those CAPTCHAs.
  */
+import { EVIDENCE_ASK, evidenceState } from "../docs/evidence.ts";
 import type { Guard } from "../guard/guard.ts";
 import type { Channel, MemoryStore, UserRecord } from "../memory/store.ts";
+import type { CountryCatalogEntry } from "../verify/catalog-types.ts";
 import {
   type CountryInfo,
   findNumber,
+  isSearchableName,
   type Lang,
   numberSpans,
   renderResult,
   type VerifyService,
 } from "../verify/index.ts";
+import { effectiveMode, lookup } from "../verify/lookup.ts";
 
 const EXPIRE_MS = 30 * 60_000;
 
-type Step = "country" | "number" | "name";
+const STEPS = ["country", "number", "name"] as const;
+type Step = (typeof STEPS)[number];
 interface FlowState {
   step: Step;
   country?: string;
   number?: string;
   /** The check's language: a company name typed in English letters doesn't switch it to English. */
   lang?: Lang;
+  /** Answers that didn't fit the question so far (the second one ends the check). */
+  misses?: number;
   at: number;
 }
 
@@ -48,6 +59,21 @@ const TRIGGERS = [
   "নিয়োগকর্তা যাচাই",
   "/check",
 ];
+/**
+ * Looser ways to start a check, when nothing else is going on: a short message (not a question) with a
+ * company word and a checking word, e.g. "company verification for singapore", "employer jachai korte chai".
+ */
+const COMPANY_WORD =
+  /\b(company|companies|employer|kompani|kompany|companir|company[rt]?)\b|কোম্পানি|কোম্পানী|নিয়োগকর্তা/u;
+const CHECK_WORD =
+  /\b(check|checking|verify|verification|verified|confirm|jachai|jachay|jachaai|jacai)\b|যাচাই|চেক|ভেরিফাই/u;
+const MAX_LOOSE_WORDS = 10;
+/** Words that name one country's company number: "201527252G UEN" alone starts a Singapore check. */
+const NUMBER_WORDS: Record<string, RegExp> = {
+  sg: /\buen\b/,
+  fr: /\b(siren|siret)\b/,
+  by: /\bunp\b|унп/u,
+};
 const CANCEL = ["cancel", "stop", "exit", "quit", "বাতিল", "থামুন", "বন্ধ"];
 const NO = [
   "no",
@@ -64,6 +90,24 @@ const NO = [
   "জানি না",
   "নম্বর নেই",
 ];
+/** Starts of a question in English, Banglish and Bangla. */
+const QUESTION_START =
+  /^(what|how|why|when|where|which|who|can|could|is|are|do|does|will|should|kivabe|keno|koto|kothay|kobe|কিভাবে|কেন|কত|কোথায়|কবে|কোন)(\s|$)/u;
+
+function looksLikeQuestion(text: string): boolean {
+  const t = text.trim().toLowerCase();
+  return /[?？؟]/.test(t) || QUESTION_START.test(t);
+}
+
+/**
+ * "cancel" / "বাতিল" anywhere in a short message ("cancel the check"); the other words ("stop", "exit"…)
+ * only as the whole message, because they also appear in company names ("One Stop Trading").
+ */
+function isCancel(said: string): boolean {
+  const words = said.split(" ");
+  return CANCEL.includes(said) || (words.length <= 4 && ["cancel", "বাতিল"].some((w) => words.includes(w)));
+}
+
 const SKIP = ["skip", "no", "na", "বাদ", "বাদ দিন", "না"];
 
 function normalise(text: string): string {
@@ -90,11 +134,13 @@ const T = {
       "Now send the company's name, exactly as written on your job offer or BMET permission letter." +
       (canSkip ? "\n(Send **skip** to check the number only.)" : ""),
     latinOnly: "Please type the company's name in English letters, as written on the letter.",
+    badName: "Please send the company's full name (at least 3 letters), as written on the letter.",
     needName: "Please send the company's name.",
     checking: "Checking the official register… this can take a few seconds.",
     cancelled: "OK, I stopped the company check. Ask me anything else.",
     limit: "You've reached today's limit of company checks. Please try again tomorrow.",
     failed: "Sorry, the check didn't work. Please try again in a few minutes.",
+    withYourHelp: "With your help (you search the official page, I check your screenshot):",
   },
   bn: {
     askCountry: (list: string) =>
@@ -109,16 +155,22 @@ const T = {
       "এবার কোম্পানির নাম পাঠান, চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে যেভাবে লেখা আছে ঠিক সেভাবে।" +
       (canSkip ? "\n(শুধু নম্বর যাচাই করতে **বাদ** লিখুন।)" : ""),
     latinOnly: "কোম্পানির নামটি ইংরেজি অক্ষরে লিখুন, চিঠিতে যেভাবে লেখা আছে।",
+    badName: "কোম্পানির পুরো নামটি পাঠান (অন্তত 3টি অক্ষর), চিঠিতে যেভাবে লেখা আছে।",
     needName: "কোম্পানির নামটি পাঠান।",
     checking: "সরকারি নিবন্ধন তালিকায় খোঁজা হচ্ছে… কয়েক সেকেন্ড লাগতে পারে।",
     cancelled: "ঠিক আছে, কোম্পানি যাচাই বন্ধ করলাম। অন্য কিছু জানতে চাইলে লিখুন।",
     limit: "আজকের কোম্পানি যাচাইয়ের সীমা শেষ। দয়া করে আগামীকাল আবার চেষ্টা করুন।",
     failed: "দুঃখিত, যাচাই করা গেল না। কয়েক মিনিট পরে আবার চেষ্টা করুন।",
+    withYourHelp: "আপনার সাহায্যে (আপনি সরকারি পেজে খুঁজবেন, আমি আপনার স্ক্রিনশট যাচাই করব):",
   },
 };
 
 export interface CheckFlowDeps {
   verifier: VerifyService;
+  /** With the catalogue, countries only a person can search are guided step by step (and a screenshot). */
+  catalog?: readonly CountryCatalogEntry[];
+  /** Whether screenshots can be read (DOC_READING); without it the guided steps don't ask for one. */
+  readsScreenshots?: boolean;
   store: MemoryStore;
   guard: Guard;
   now?: () => number;
@@ -146,41 +198,86 @@ export class CheckFlow {
 
   /** Does this message belong to an employer check: a way to start one, or an answer to its question? */
   wants(text: string, user: UserRecord): boolean {
-    return isTrigger(text) || this.state(user) !== undefined;
+    if (this.state(user) !== undefined) return true;
+    return startsCheck(text) || this.numberStart(text) !== undefined;
   }
 
   /** Ranges of `text` to keep out of personal-number masking: a valid company number at the number step. */
   keepSpans(text: string, user: UserRecord): [number, number][] {
     const state = this.state(user);
-    if (state?.step !== "number" || !state.country) return [];
-    return numberSpans(text, this.formats(state.country));
+    const country = state
+      ? state.step === "number"
+        ? state.country
+        : undefined
+      : this.numberStart(text)?.country.id;
+    return country ? numberSpans(text, this.formats(country)) : [];
   }
 
-  async handle(input: CheckTurn): Promise<string> {
+  /** A short message that names a country's number ("UEN") and holds a valid one: start there. */
+  private numberStart(text: string): { country: CountryInfo; number: string } | undefined {
+    const said = normalise(text);
+    if (said.split(" ").length > MAX_LOOSE_WORDS || looksLikeQuestion(text)) return undefined;
+    for (const country of this.deps.verifier.countries()) {
+      const word = NUMBER_WORDS[country.id];
+      if (!word?.test(said)) continue;
+      const number = findNumber(text, this.formats(country.id));
+      if (number) return { country, number };
+    }
+    return undefined;
+  }
+
+  /**
+   * The reply, or null when the message isn't an answer to the check's question (a new question, or a
+   * second answer that doesn't fit): the check is then dropped and the message answered as usual.
+   */
+  async handle(input: CheckTurn): Promise<string | null> {
     const said = normalise(input.text);
     const state = this.state(input.user);
     const restart = !state || isTrigger(input.text);
     // Bangla script always gets Bangla; Latin letters (often just a company name) keep the check's language.
+    // With AI answers on, input.lang is always "bn" (Conversation.replyLang), so the check runs in Bangla.
     const lang = restart || input.lang === "bn" ? input.lang : (state.lang ?? input.lang);
     const turn: CheckTurn = { ...input, lang };
     const t = T[turn.lang];
     const list = this.countryList(turn.lang);
 
-    if (CANCEL.includes(said)) {
+    if (isCancel(said)) {
       await this.save(turn.userKey, null);
       return t.cancelled;
     }
 
     if (!state || restart) {
+      const started = this.numberStart(turn.text);
+      if (started && !isTrigger(turn.text)) {
+        const { country, number } = started;
+        await this.save(turn.userKey, {
+          step: "name",
+          country: country.id,
+          number,
+          lang: turn.lang,
+          at: this.now(),
+        });
+        return `${country.name[turn.lang]}: ${number}\n${t.askName(true)}`;
+      }
       const country = this.deps.verifier.detectCountry(turn.text);
       if (country) return this.askNumber(turn, country);
+      const guided = this.guidedCountry(turn.text);
+      if (guided) return this.guide(turn, guided);
       await this.save(turn.userKey, { step: "country", lang: turn.lang, at: this.now() });
       return t.askCountry(list);
     }
 
+    // A question in the middle of the check ("what is the salary?") is a new topic: leave the check.
+    if (looksLikeQuestion(turn.text)) {
+      await this.save(turn.userKey, null);
+      return null;
+    }
+
     if (state.step === "country") {
       const country = this.deps.verifier.detectCountry(turn.text);
-      if (!country) return t.notSupported(list);
+      const guided = country ? undefined : this.guidedCountry(turn.text);
+      if (guided) return this.guide(turn, guided);
+      if (!country) return this.miss(turn, state, t.notSupported(list));
       return this.askNumber(turn, country);
     }
 
@@ -191,17 +288,35 @@ export class CheckFlow {
         return t.askName(false);
       }
       const number = findNumber(turn.text, this.formats(country));
-      if (!number) return t.badNumber(this.labels(country, turn.lang));
+      if (!number) return this.miss(turn, state, t.badNumber(this.labels(country, turn.lang)));
       await this.save(turn.userKey, { step: "name", country, number, lang: turn.lang, at: this.now() });
       return t.askName(true);
     }
 
-    // The name step.
+    // The name step. Several messages sent together arrive joined by line breaks: the last one counts.
     const skip = SKIP.includes(said);
-    if (skip && !state.number) return t.needName;
-    const name = skip ? undefined : turn.text.trim().slice(0, 120);
-    if (name && /[ঀ-৿]/.test(name) && !this.acceptsLocalScript(country)) return t.latinOnly;
+    if (skip && !state.number) return this.miss(turn, state, t.needName);
+    const lines = turn.text
+      .split("\n")
+      .map((l) => l.trim())
+      .filter(Boolean);
+    const name = skip ? undefined : (lines.at(-1) ?? "").slice(0, 120);
+    if (name && /[ঀ-৿]/.test(name) && !this.acceptsLocalScript(country)) {
+      return this.miss(turn, state, t.latinOnly);
+    }
+    if (name && !isSearchableName(name)) return this.miss(turn, state, t.badName);
     return this.run(turn, country, state.number, name);
+  }
+
+  /** An answer that doesn't fit: ask again once; the second time, leave the check (null). */
+  private async miss(turn: CheckTurn, state: FlowState, again: string): Promise<string | null> {
+    const misses = (state.misses ?? 0) + 1;
+    if (misses >= 2) {
+      await this.save(turn.userKey, null);
+      return null;
+    }
+    await this.save(turn.userKey, { ...state, misses, at: this.now() });
+    return again;
   }
 
   private async askNumber(turn: CheckTurn, country: CountryInfo): Promise<string> {
@@ -211,9 +326,11 @@ export class CheckFlow {
 
   private async run(turn: CheckTurn, country: string, number?: string, name?: string): Promise<string> {
     const t = T[turn.lang];
-    await this.save(turn.userKey, null);
     const decision = await this.deps.guard.employerCheck(turn.channel, turn.userKey);
-    if (!decision.ok) return t.limit;
+    if (!decision.ok) {
+      await this.save(turn.userKey, null);
+      return t.limit;
+    }
     if (turn.progress) await turn.progress(t.checking).catch(() => undefined);
     try {
       const result = await this.deps.verifier.check({
@@ -221,6 +338,14 @@ export class CheckFlow {
         ...(number ? { number } : {}),
         ...(name ? { nameLatin: name } : {}),
       });
+      // The state is cleared only now, so a restart mid-check repeats the check instead of losing it.
+      await this.save(turn.userKey, null);
+      // A check the register couldn't answer doesn't count against the person's daily limit.
+      if (result.verdict === "cannot_check") {
+        await this.deps.guard.refundEmployerCheck(turn.channel, turn.userKey).catch(() => undefined);
+      }
+      const manifests = this.deps.verifier.sourcesFor(country).map((s) => s.manifest);
+      const version = (id: string) => manifests.find((m) => m.id === id)?.version ?? "?";
       await this.deps.store
         .logCheck({
           country,
@@ -229,20 +354,27 @@ export class CheckFlow {
           queryNumber: number ?? null,
           verdict: result.verdict,
           reason: result.reason,
-          sources: result.sources.map((s) => `${s.sourceId}:${s.outcome}`).join(","),
+          sources: result.sources.map((s) => `${s.sourceId}@${version(s.sourceId)}:${s.outcome}`).join(","),
         })
         .catch(() => undefined);
-      const manifests = this.deps.verifier.sourcesFor(country).map((s) => s.manifest);
       return renderResult(result, manifests, turn.lang);
     } catch {
+      await this.save(turn.userKey, null);
+      await this.deps.guard.refundEmployerCheck(turn.channel, turn.userKey).catch(() => undefined);
       return t.failed;
     }
   }
 
+  /** The saved check, if it is recent and still makes sense (its country can still be checked). */
   private state(user: UserRecord): FlowState | undefined {
     const s = user.checkFlow as FlowState | null;
-    if (!s || typeof s.step !== "string" || typeof s.at !== "number") return undefined;
-    return this.now() - s.at > EXPIRE_MS ? undefined : s;
+    if (!s || !STEPS.includes(s.step) || typeof s.at !== "number") return undefined;
+    if (s.lang !== undefined && s.lang !== "en" && s.lang !== "bn") return undefined;
+    if (this.now() - s.at > EXPIRE_MS) return undefined;
+    if (s.step !== "country" && !this.deps.verifier.countries().some((c) => c.id === s.country)) {
+      return undefined;
+    }
+    return s;
   }
 
   private async save(userKey: string, state: FlowState | null): Promise<void> {
@@ -258,10 +390,46 @@ export class CheckFlow {
   }
 
   private countryList(lang: Lang): string {
-    return this.deps.verifier
-      .countries()
-      .map((c) => c.name[lang])
-      .join(", ");
+    const auto = this.deps.verifier.countries().map((c) => c.name[lang]);
+    const guided = this.guidedCountries().map((c) => c.name[lang]);
+    const t = T[lang];
+    return guided.length ? `${auto.join(", ")}. ${t.withYourHelp} ${guided.join(", ")}` : auto.join(", ");
+  }
+
+  /** Countries whose official search only a person can use (CAPTCHA, login), with steps to give. */
+  private guidedCountries(): CountryCatalogEntry[] {
+    const { catalog, verifier } = this.deps;
+    return (catalog ?? []).filter(
+      (e) => (e.official?.length ?? 0) > 0 && effectiveMode(e, verifier) === "guided",
+    );
+  }
+
+  private guidedCountry(text: string): CountryCatalogEntry | undefined {
+    const lower = text.normalize("NFC").toLowerCase();
+    return this.guidedCountries().find((c) =>
+      c.aliases.some((alias) => {
+        const a = alias.normalize("NFC").toLowerCase();
+        return /[ঀ-৿]/.test(a)
+          ? lower.includes(a)
+          : new RegExp(`(^|[^\\p{L}])${a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^\\p{L}]|$)`, "u").test(
+              lower,
+            );
+      }),
+    );
+  }
+
+  /** A country only a person can search: the official page and steps, then (if on) "send a screenshot". */
+  private async guide(turn: CheckTurn, entry: CountryCatalogEntry): Promise<string> {
+    const { catalog, verifier } = this.deps;
+    const res = await lookup(verifier, catalog ?? [], { country: entry.id }, turn.lang);
+    if (!this.deps.readsScreenshots) {
+      await this.save(turn.userKey, null);
+      return res.message;
+    }
+    await this.deps.store.setCheckFlow(turn.userKey, {
+      ...evidenceState({ country: entry.id }, turn.lang, this.now()),
+    });
+    return `${res.message}\n\n${EVIDENCE_ASK[turn.lang]}`;
   }
 
   private acceptsLocalScript(country: string): boolean {
@@ -272,4 +440,15 @@ export class CheckFlow {
 export function isTrigger(text: string): boolean {
   const said = normalise(text);
   return TRIGGERS.some((w) => said === w || said.startsWith(`${w} `));
+}
+
+/**
+ * A way to start a check when none is under way: an exact trigger, or a short message (not a question) with
+ * a company word and a checking word. Not used mid-check, where a company's own name could contain them.
+ */
+export function startsCheck(text: string): boolean {
+  if (isTrigger(text)) return true;
+  const said = normalise(text);
+  if (said.split(" ").length > MAX_LOOSE_WORDS || looksLikeQuestion(text)) return false;
+  return COMPANY_WORD.test(said) && CHECK_WORD.test(said);
 }

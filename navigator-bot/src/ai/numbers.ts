@@ -13,13 +13,28 @@ function asciiDigits(text: string): string {
   return text.replace(/[০-৯]/g, (d) => String(BN_DIGITS.indexOf(d)));
 }
 
+/**
+ * One number as written: digits joined by a comma or point directly before a digit ("1,54,000", "7.5"),
+ * or by a space or hyphen (on the same line) before two or more digits. A comma followed by a space ends
+ * it, so "1,54,000, 15 November" is two numbers, not 15400015.
+ */
+const NUMBER = /\+?\d(?:\d|[,.](?=\d)|[  -](?=\d{2}))*/g;
+
+/** Phone numbers start with + or 0 ("+880 9610102030", "01711-123456"): their parts belong together. */
+const PHONE_LIKE = /^[+0]/;
+
 /** Numbers worth checking: three or more digits once separators are removed (fees, phones, years). */
 export function significantNumbers(text: string): string[] {
-  const found = asciiDigits(text).match(/\+?\d[\d,.\s-]*\d|\d/g) ?? [];
+  const found = asciiDigits(text).match(NUMBER) ?? [];
   const out = new Set<string>();
   for (const raw of found) {
-    const digits = raw.replace(/\D/g, "");
-    if (digits.length >= 3) out.add(digits);
+    // Anything else joined by a space or hyphen is two numbers: a range ("25-45", "RM 1,500-12,000")
+    // or two figures side by side ("SR 1,500 12 months").
+    const parts = PHONE_LIKE.test(raw) ? [raw] : raw.split(/[  -]/);
+    for (const part of parts) {
+      const digits = part.replace(/\D/g, "");
+      if (digits.length >= 3) out.add(digits);
+    }
   }
   return [...out];
 }

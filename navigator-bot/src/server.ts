@@ -18,10 +18,14 @@ import { secureHeaders } from "hono/secure-headers";
 import type { Bot } from "./channels/bot.ts";
 import { TELEGRAM_PATH } from "./channels/telegram-setup.ts";
 import { BOT_ROOT, type Config } from "./config.ts";
+import { evidenceSecret } from "./docs/evidence.ts";
+import type { DocReader } from "./docs/reader.ts";
 import { type Guard, MAX_CHARS } from "./guard/guard.ts";
 import type { KbService } from "./kb/service.ts";
 import { type MemoryStore, userKey } from "./memory/store.ts";
 import { describeError, logger } from "./ops/logger.ts";
+import { CATALOG } from "./verify/catalog.ts";
+import type { VerifyService } from "./verify/service.ts";
 import {
   COOKIE,
   clientIp,
@@ -34,6 +38,7 @@ import {
   trustedProxies,
   verifyTurnstile,
 } from "./web/security.ts";
+import { parseApiKeys, registerVerifyApi } from "./web/verify-api.ts";
 
 export const WEB_DIST = path.join(BOT_ROOT, "web", "dist");
 const MAX_WEB_IN_FLIGHT = 4; // web answers worked on at once, so the open page can't starve WhatsApp
@@ -52,6 +57,10 @@ export interface ServerDeps {
   /** Keeps background work (answers after the webhook returned) alive; awaited on shutdown. */
   waitUntil: (task: Promise<unknown>) => void;
   fetchFn?: typeof fetch;
+  /** The employer checker, when the chat check or the API is on. */
+  verifier?: VerifyService;
+  /** Reads photos and PDFs (POST /api/v1/document), when the AI is connected. */
+  docReader?: DocReader;
 }
 
 /** The hashed IP of the web request that carried each session's latest message (read by the handler). */
@@ -133,6 +142,20 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
     logger.error({ err: describeError(err), path: c.req.path }, "Request failed");
     return c.json({ error: "server" }, 500);
   });
+
+  // ---------- employer-check API (only with keys set) ----------
+  const apiKeys = parseApiKeys(config.verifyApi.keys);
+  if (deps.verifier && apiKeys.length > 0) {
+    registerVerifyApi(app, {
+      verifier: deps.verifier,
+      catalog: CATALOG,
+      keys: apiKeys,
+      perMinute: config.verifyApi.perMinute,
+      perDay: config.verifyApi.perDay,
+      ...(deps.docReader ? { docs: { reader: deps.docReader, maxBytes: config.docs.maxBytes } } : {}),
+      evidenceSecret: evidenceSecret(config.userHashSecret),
+    });
+  }
 
   // ---------- health ----------
   app.get("/health", (c) => {

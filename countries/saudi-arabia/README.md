@@ -2,7 +2,7 @@
 
 # Saudi Arabia: migration guide
 
-Sources checked up to 23 Nov 2026.
+Sources checked up to 5 Dec 2026.
 
 How to go to Saudi Arabia from Bangladesh, visa by visa, step by step. A raised number such as 3 cites an official source; N3 a news or other third-party source, listed under "Needs an official source"; a year, as in N3 (2022), marks a source older than 2025. "Need to know" marks a fact not yet confirmed; "You'll need" lists what to have ready.
 
@@ -808,28 +808,32 @@ Pay nothing until the agency (item 1), the company (below) and the visa ([Step 7
 
 - **Get the employer's name, job, salary and embassy-attested contract in writing,** and the agency's name, licence number, address and phone <sup>[22](#o22)</sup>.
 
-- **Check the company exists.** Saudi companies have a unified national number starting with 7, which replaced the commercial registration (CR) number <sup>[45 (2020)](#o45), [46](#o46)</sup>.
+- **Check the company exists.** Saudi companies have a unified national number starting with 7, which replaced the commercial registration (CR) number <sup>[45 (2020)](#o45)</sup>. The Ministry of Commerce's own company search now asks for an identity number (رقم الهوية) before it shows anything, so a worker can't use it: don't type a company number there <sup>[46](#o46), [47](#o47)</sup>. Items 1 to 3 work before you apply, with no passport or visa.
 
-  You'll need: the company's name or unified national number.
+  You'll need: the employer's unified number, or its CR certificate (a photo or PDF from the agency).
 
-  1. On [mc.gov.sa/en/eservices/Pages/Commercial-data.aspx](https://mc.gov.sa/en/eservices/Pages/Commercial-data.aspx) (Ministry of Commerce, free, in Arabic), search the name or number, type the verification code and press Search; the registration data appear at once <sup>[46](#o46)</sup>. Help: 1900 in Saudi Arabia, cs@mc.gov.sa from Bangladesh <sup>[46](#o46)</sup>.
-  2. If the company isn't found or doesn't match the employer on your demand letter, don't pay, and complain about the agency to BMET (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) <sup>[46](#o46), [22](#o22), [1](#o1)</sup>.
+  1. With the number: open the [VAT check](https://zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx) of ZATCA (the Zakat, Tax and Customs Authority), choose "CR National Number" under Type, type the number, tick "I confirm reading terms and conditions" and click Send <sup>[48](#o48), [49](#o49)</sup>. A real company shows "Validated successfully", "Registered with VAT: Yes" and its name in Arabic <sup>[50](#o50)</sup>. A business with yearly revenue under SAR 375,000 doesn't have to register for VAT, so a small employer may not be found here <sup>[51](#o51)</sup>.
+  2. With the certificate: scan the QR code on the left of it with your phone's camera. It opens the company's data: activities, registration date, annual confirmation date, approved address, managers and capital <sup>[52](#o52)</sup>.
+  3. Check the web address that opens ends in gov.sa, like every official Saudi government site <sup>[46](#o46)</sup>. New certificates have no expiry date: a yearly confirmation of the data replaces renewal, so look at the annual confirmation date <sup>[52](#o52)</sup>.
+  4. Once the visa is issued, check the sponsor's name on it is the same company (see [Step 7, item 1: Online](#step-7-check-the-visa-yourself-item-1)) <sup>[N142 (2024)](#n142)</sup>.
+  5. If the company isn't found or doesn't match the employer on your demand letter, don't pay, and complain about the agency to BMET (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) <sup>[22](#o22), [1](#o1)</sup>. Ministry of Commerce help: 1900 in Saudi Arabia, cs@mc.gov.sa from Bangladesh <sup>[53](#o53)</sup>.
 
   > **Need to know**
-  > - Which fields does the result show?
+  > - Which web address does the QR code on a new CR certificate open, and does it show whether the CR is active or suspended?
+  > - Can someone without a Saudi ID or iqama see a CR's status anywhere, for example on business.sa?
 
 - **Look for BMET's permission letter for your job.** A worker on a single visa won't find a letter (see [The legal maximum and what people really pay](#the-legal-maximum-and-what-people-really-pay)), so for them the DEMO check (next point) is the one that counts <sup>[N172 (2017)](#n172)</sup>. A letter names the agency and RL number, the Saudi company and sponsor ID, the visa and demand numbers, the job, the number of workers, salary and benefits, and the most the agency may take from each worker <sup>[5](#o5)</sup>.
 
   You'll need: the agency's name or RL number.
 
-  1. On [bmet.gov.bd/pages/miscellaneous-infos](https://bmet.gov.bd/pages/miscellaneous-infos), search the agency's name, RL number or "Saudi" <sup>[47](#o47), [48](#o48)</sup>.
+  1. On [bmet.gov.bd/pages/miscellaneous-infos](https://bmet.gov.bd/pages/miscellaneous-infos), search the agency's name, RL number or "Saudi" <sup>[54](#o54), [55](#o55)</sup>.
   2. Open that agency's Saudi PDF and compare company, job, salary and maximum cost with what you were told <sup>[5](#o5)</sup>. One letter, for example, allowed at most Tk 50,000, by cheque, bank draft or pay order only, after visa, clearance and flight were confirmed, with the employer paying all Saudi-side costs and each worker signing the contract and getting a Bangla translation <sup>[5](#o5)</sup>.
   3. No letter for your job? Have the papers checked at your DEMO (next point) <sup>[22](#o22)</sup>.
 
   > **Need to know**
   > - Does BMET still issue these letters for Saudi group visas, and where?
 
-- **Have your papers checked.** Take copies of the demand letter, contract and visa to your DEMO or BMET (89/2 Kakrail, Dhaka-1000) and ask them to check they are real <sup>[22](#o22)</sup>; DEMO addresses and phones are in BMET's list of DEMOs (see [Step 1: Find a real job](#step-1-find-a-real-job), While you look, item 1) <sup>[49](#o49), [50](#o50)</sup>. The visa check is free and takes 3 working days (see [Step 7, item 2: At BMET or your DEMO](#step-7-check-the-visa-yourself-item-2)) <sup>[1](#o1)</sup>.
+- **Have your papers checked.** Take copies of the demand letter, contract and visa to your DEMO or BMET (89/2 Kakrail, Dhaka-1000) and ask them to check they are real <sup>[22](#o22)</sup>; DEMO addresses and phones are in BMET's list of DEMOs (see [Step 1: Find a real job](#step-1-find-a-real-job), While you look, item 1) <sup>[56](#o56), [57](#o57)</sup>. The visa check is free and takes 3 working days (see [Step 7, item 2: At BMET or your DEMO](#step-7-check-the-visa-yourself-item-2)) <sup>[1](#o1)</sup>.
 
   > **Need to know**
   > - Is the check of a demand letter and contract also free, and how long does it take?
@@ -845,13 +849,13 @@ Pay nothing until the agency (item 1), the company (below) and the visa ([Step 7
 
 **Check the visa and the sponsor yourself before any money moves (item 1 below).** The paper doesn't show where the visa came from. A relative's visa is one of three things, and all three arrive as the same work visa <sup>[N43 (2024)](#n43), [7](#o7)</sup>:
 
-- *A real job with the relative's own employer.* The employer pays the visa, recruitment fees, the iqama and their renewals, so the visa itself should cost you nothing <sup>[51 (2023)](#o51), [36](#o36)</sup>. Relatives still charge: one migrant paid a close relative Tk 4 lakh for a visa the relative had got free <sup>[N190 (2022)](#n190)</sup>.
+- *A real job with the relative's own employer.* The employer pays the visa, recruitment fees, the iqama and their renewals, so the visa itself should cost you nothing <sup>[58 (2023)](#o58), [36](#o36)</sup>. Relatives still charge: one migrant paid a close relative Tk 4 lakh for a visa the relative had got free <sup>[N190 (2022)](#n190)</sup>.
 - *A visa the relative bought from a kafil (the sponsor) or a visa trader.* It has already cost about Tk 2 lakh before it leaves Saudi Arabia (see ["How a job reaches you, and who takes a cut"](#how-a-job-reaches-you-and-who-takes-a-cut), The root) <sup>[N8](#n8)</sup>, and the sponsor will pass his yearly levy and iqama fee to you (see If it turns out to be a free visa, below). These are the free (azad) visas, meaning you find your own work <sup>[N56](#n56)</sup>, and new ones are issued as amel adi (ordinary labourer) or load-unload (লোড আনলোড) visas, because load-unload needs no skill test <sup>[N191](#n191), [N192](#n192), [N120](#n120)</sup>. The job may not be the one promised: a cousin paid Tk 4 lakh for a driver visa and the employer put the worker to herding goats, then camels <sup>[N190 (2022)](#n190)</sup>.
 - *A visa the relative sells as a business.* A returnee broker in Cumilla charged Tk 3 lakh a head and passed most of it to the friends in the Gulf who supplied the visas <sup>[N157 (2024)](#n157)</sup>. Many men present a relative as the source when they really bought from a broker <sup>[N193 (2024)](#n193)</sup>.
 
 Some are free visas or household visas with no real job (2020, 2025) <sup>[N54 (2020)](#n54), [N191](#n191)</sup>. Item 1 tells you which one you have.
 
-**You'll need from the relative, before any money moves** <sup>[N142 (2024)](#n142), [52](#o52), [9](#o9), [46](#o46), [N194](#n194)</sup>:
+**You'll need from the relative, before any money moves** <sup>[N142 (2024)](#n142), [59](#o59), [9](#o9), [N194](#n194)</sup>:
 
 - the 10-digit visa number;
 - the sponsor's name and his Saudi ID, iqama number or company registration (CR) number;
@@ -860,7 +864,7 @@ Some are free visas or household visas with no real job (2020, 2025) <sup>[N54 (
 - the wage;
 - the name and RL (recruiting licence) number of the Bangladeshi agency that will hold the visa.
 
-1. <a id="if-a-relative-or-friend-offers-you-a-visa-item-1"></a>**Check the visa and the sponsor before paying anything.** On [ksavisa.sa/track-application](https://ksavisa.sa/track-application), the Saudi Foreign Ministry's visa platform, enter the visa number with the sponsor's Saudi ID, iqama or CR number (the inviter's number) and the captcha <sup>[52](#o52)</sup>. Check a company on the Ministry of Commerce site by its name or unified national number (see [Step 1: Find a real job](#step-1-find-a-real-job), Before you pay anyone) <sup>[46](#o46)</sup>. For a household visa, the relative can have the sponsor check Musaned's Visa Status Inquiry with the sponsor's ID and the request number while you are on a call <sup>[53](#o53)</sup>. Your own passport number shows nothing useful until the agency files the MOFA (see item 5.2), which attaches your passport to the visa <sup>[N120](#n120), [N104 (2022)](#n104)</sup>.
+1. <a id="if-a-relative-or-friend-offers-you-a-visa-item-1"></a>**Check the visa and the sponsor before paying anything.** On [ksavisa.sa/track-application](https://ksavisa.sa/track-application), the Saudi Foreign Ministry's visa platform, enter the visa number with the sponsor's Saudi ID, iqama or CR number (the inviter's number) and the captcha <sup>[59](#o59)</sup>. Check a company with ZATCA's VAT check or the QR code on its CR certificate, not on the Ministry of Commerce's own search, which needs a Saudi ID (see [Step 1: Find a real job](#step-1-find-a-real-job), Before you pay anyone) <sup>[46](#o46), [52](#o52), [48](#o48)</sup>. For a household visa, the relative can have the sponsor check Musaned's Visa Status Inquiry with the sponsor's ID and the request number while you are on a call <sup>[60](#o60)</sup>. Your own passport number shows nothing useful until the agency files the MOFA (see item 5.2), which attaches your passport to the visa <sup>[N120](#n120), [N104 (2022)](#n104)</sup>.
 
    *The trap:* a PDF or photo on WhatsApp proves nothing. In Bishwanath, Sylhet, a family with a brother in Saudi Arabia took Tk 5 lakh for a driving visa and handed over a PDF of a different, three-month visa <sup>[N195](#n195)</sup>.
 
@@ -871,7 +875,7 @@ Some are free visas or household visas with no real job (2020, 2025) <sup>[N54 (
    > **Need to know**
    > - Before the MOFA, does ksavisa.sa track-application show a work visa's sponsor and occupation from the visa number and the sponsor's ID or CR number, or nothing?
 
-2. <a id="if-a-relative-or-friend-offers-you-a-visa-item-2"></a>**Get the agency's name from the relative, check it, and get proof it holds the visa.** The worker rarely chooses: the okala goes to whatever agency the visa seller already deals with, sometimes one whose licence he rents <sup>[N45 (2024)](#n45)</sup>. The sponsor files the okala (Arabic tafweed or wakala) on ksavisa.sa (still called Enjaz) under Authorisation on a visa, entering the visa number, his unified number, the agency's name, your city of arrival and the number of visas <sup>[54](#o54), [N194](#n194), [N104 (2022)](#n104)</sup>. It takes one working day and the government fee starts at SR 75 (Tk 2,500); Saudi service firms charge about SR 200 to file it <sup>[54](#o54), [N194](#n194)</sup>. This is the sponsor's cost, not yours <sup>[36](#o36)</sup>.
+2. <a id="if-a-relative-or-friend-offers-you-a-visa-item-2"></a>**Get the agency's name from the relative, check it, and get proof it holds the visa.** The worker rarely chooses: the okala goes to whatever agency the visa seller already deals with, sometimes one whose licence he rents <sup>[N45 (2024)](#n45)</sup>. The sponsor files the okala (Arabic tafweed or wakala) on ksavisa.sa (still called Enjaz) under Authorisation on a visa, entering the visa number, his unified number, the agency's name, your city of arrival and the number of visas <sup>[61](#o61), [N194](#n194), [N104 (2022)](#n104)</sup>. It takes one working day and the government fee starts at SR 75 (Tk 2,500); Saudi service firms charge about SR 200 to file it <sup>[61](#o61), [N194](#n194)</sup>. This is the sponsor's cost, not yours <sup>[36](#o36)</sup>.
 
    Check the agency's RL number on OEP: "Active", with a validity date not passed (see [Step 1, item 1: Ask licensed agencies what Saudi jobs they have, and check each one](#step-1-find-a-real-job-item-1)) <sup>[43](#o43)</sup>. Then, before paying the agency anything, get it to confirm in writing, or by a screenshot from its own login on the Saudi visa platform, that it holds the okala for your visa number <sup>[15](#o15)</sup>. Later, check that the same agency appears on your MOFA printout (see item 5.2).
 
@@ -881,7 +885,7 @@ Some are free visas or household visas with no real job (2020, 2025) <sup>[N54 (
    > - What does it cost in 2026 to cancel an okala and MOFA and move to another agency?
    > - Is the office that "processes" a single visa often a sub-agent's, not the agency named on the okala?
 
-3. <a id="if-a-relative-or-friend-offers-you-a-visa-item-3"></a>**Make sure the demand letter will be attested.** Since 22 December 2024 the employer's demand letter must be attested by the Bangladesh Embassy in Riyadh if it is for more than one worker, whether a group visa or a single visa for a few workers; a demand letter for one worker needs no embassy attestation (see [The Bangladesh embassy's attestation](#the-bangladesh-embassys-attestation-and-the-missing-contract), and the missing contract) <sup>[N53](#n53), [N52](#n52), [N109](#n109)</sup>. The embassy attests online on beriyadh.org for registered companies (see [Step 2: See the attested demand letter](#step-2-see-the-attested-demand-letter)) <sup>[55](#o55)</sup>. A sponsor who won't attest is a warning: companies that bring workers only to let them loose without an iqama are slow to give a demand letter <sup>[N198](#n198)</sup>.
+3. <a id="if-a-relative-or-friend-offers-you-a-visa-item-3"></a>**Make sure the demand letter will be attested.** Since 22 December 2024 the employer's demand letter must be attested by the Bangladesh Embassy in Riyadh if it is for more than one worker, whether a group visa or a single visa for a few workers; a demand letter for one worker needs no embassy attestation (see [The Bangladesh embassy's attestation](#the-bangladesh-embassys-attestation-and-the-missing-contract), and the missing contract) <sup>[N53](#n53), [N52](#n52), [N109](#n109)</sup>. The embassy attests online on beriyadh.org for registered companies (see [Step 2: See the attested demand letter](#step-2-see-the-attested-demand-letter)) <sup>[62](#o62)</sup>. A sponsor who won't attest is a warning: companies that bring workers only to let them loose without an iqama are slow to give a demand letter <sup>[N198](#n198)</sup>.
 
    > **Need to know**
    > - In November 2026, does BMET clear a one-person Saudi visa without the attested demand letter?
@@ -936,39 +940,39 @@ Some are free visas or household visas with no real job (2020, 2025) <sup>[N54 (
 
 *The iqama traps.* By law the employer gets and pays for your iqama within 90 days of arrival, and a late one costs the employer a SR 500 fine, not you <sup>[24](#o24), [N207 (2022)](#n207), [10](#o10)</sup>. On a bought visa it rarely works that way. A three-month iqama is legal, but it is the classic sign of a free visa: if no job turns up before it runs out, you are illegal <sup>[N207 (2022)](#n207), [N43 (2024)](#n43)</sup>. Nine men from Gurudaspur, Natore, each paid a villager settled in Saudi Arabia Tk 4-5 lakh; two years later none had an iqama, and his wife said it was because they hadn't paid extra for it <sup>[N208 (2023)](#n208)</sup>. In May 2025 the uncle of Sajib, of Talson, Adamdighi, Bogura, said the company that Motiur Rahman, a manpower trader from Raninagar, Naogaon, had sent Sajib to had still not given him an iqama, and that Motiur had promised one and kept making excuses; family sources told Prothom Alo that Sajib had gone two years earlier and got no iqama because of problems with his papers, while Sajib's father said the next day that he had sent him 40 days earlier (see [The village end](#the-village-end)) <sup>[N209](#n209), [N112](#n112)</sup>. On a free visa the kafil passes the levy and iqama fee to you (see ["What you pay, and what you earn and keep"](#what-you-pay-and-what-you-earn-and-keep), On a free visa you pay it yourself) <sup>[N128](#n128), [N127 (2024)](#n127)</sup>. In 2026 kafils took SR 16,000-18,000 a year for making and renewing the iqama <sup>[N210](#n210)</sup>; one 2025 account puts the yearly cut, called faida (ফায়দা), at SR 10,000-12,000 on average, rising as the years go on <sup>[N191](#n191)</sup>. Anything above the levy and fees, or any levy demanded from a company worker, is the sponsor's cut. Brokers have sold a "one-year" iqama for SR 5,000 and handed over a three-month one <sup>[N210](#n210)</sup>. One worker flown home from a Saudi jail in November 2026 had paid a middleman Tk 3.7 lakh for an iqama that was never made <sup>[N211](#n211)</sup>.
 
-*The sponsor's weapons:* working for anyone but the sponsor breaks Article 39 of the Labour Law, a SR 10,000 fine and deportation for the worker the first time <sup>[51 (2023)](#o51), [6 (2024)](#o6)</sup>; since February 2026 a business that lets its workers work for others faces up to SR 100,000 <sup>[N212](#n212)</sup>. So a sponsor whose worker is caught outside reports him absent (huroob), and one worker-writer described kafils filing theft cases, sometimes for over a crore taka, which stop the worker going home <sup>[N213 (2023)](#n213)</sup>. Don't sign or thumbprint blank or unexplained papers for the kafil <sup>[N213 (2023)](#n213)</sup>.
+*The sponsor's weapons:* working for anyone but the sponsor breaks Article 39 of the Labour Law, a SR 10,000 fine and deportation for the worker the first time <sup>[58 (2023)](#o58), [6 (2024)](#o6)</sup>; since February 2026 a business that lets its workers work for others faces up to SR 100,000 <sup>[N212](#n212)</sup>. So a sponsor whose worker is caught outside reports him absent (huroob), and one worker-writer described kafils filing theft cases, sometimes for over a crore taka, which stop the worker going home <sup>[N213 (2023)](#n213)</sup>. Don't sign or thumbprint blank or unexplained papers for the kafil <sup>[N213 (2023)](#n213)</sup>.
 
 *If it fails, on a company visa:* no iqama after 90 days, complain on 19911 ([After you arrive](#after-you-arrive)) <sup>[24](#o24)</sup>. You can move employer without consent once your work permit has expired or was never issued <sup>[N140](#n140)</sup>, issue your own exit and re-entry or final exit visa on Absher or Qiwa <sup>[29](#o29)</sup>, and if reported absent you have 60 days to transfer or take a final exit <sup>[32 (2022)](#o32)</sup>.
 
 *If it fails, on a household visa:* only the domestic worker rules apply. The ministry can move you to another employer if your iqama isn't issued or renewed within 30 days <sup>[31 (2024)](#o31)</sup>, but you cannot issue your own final exit visa; the employer does it on Absher, which is the kafil's real hold over free-visa men <sup>[N145](#n145)</sup>.
 
-*Either way:* the embassy's online form has a "no iqama after arrival" option, and the Special Exit Programme covers workers whose iqama was never issued ([Going home without valid papers](#going-home-without-valid-papers)) <sup>[56](#o56), [9](#o9)</sup>. Until the end of 2026 an employer can still regularise a permit never issued within 6 months of joining <sup>[N163](#n163)</sup>.
+*Either way:* the embassy's online form has a "no iqama after arrival" option, and the Special Exit Programme covers workers whose iqama was never issued ([Going home without valid papers](#going-home-without-valid-papers)) <sup>[63](#o63), [9](#o9)</sup>. Until the end of 2026 an employer can still regularise a permit never issued within 6 months of joining <sup>[N163](#n163)</sup>.
 
 <a id="while-you-look-register-on-oep-and-learn-a-trade"></a>
 
 #### 2.2.3 While you look: register on OEP and learn a trade
 
-1. <a id="while-you-look-register-on-oep-and-learn-a-trade-item-1"></a>**Register on the Overseas Employment Platform (OEP),** BMET's website for applying for TTC training, the compulsory 3-day pre-departure orientation and BMET clearance <sup>[22](#o22), [57](#o57)</sup>.
+1. <a id="while-you-look-register-on-oep-and-learn-a-trade-item-1"></a>**Register on the Overseas Employment Platform (OEP),** BMET's website for applying for TTC training, the compulsory 3-day pre-departure orientation and BMET clearance <sup>[22](#o22), [64](#o64)</sup>.
 
-   You'll need <sup>[57](#o57), [37](#o37)</sup>:
+   You'll need <sup>[64](#o64), [37](#o37)</sup>:
 
    - your NID (national ID card);
    - a mobile phone with that number;
    - a bKash, Nagad or other mobile banking account with Tk 202;
    - a recent clear photo that matches your face today.
 
-   1. In Google Chrome open [employee.oep.gov.bd/employee/login-with-otp](https://employee.oep.gov.bd/employee/login-with-otp) (or scan the QR code on a BMET or TTC poster), go to registration and type every detail exactly as on your NID, without dots in your name; verify with the OTP (one-time code) sent to your phone, then Submit and "Save and continue" <sup>[57](#o57)</sup>.
-   2. Fill in the rest, choose Mobile Banking at payment, then bKash, Nagad or another service, and enter your account number, OTP and PIN; the fee is Tk 200 (Tk 202 with the charge), paid only online inside OEP <sup>[57](#o57), [19](#o19), [37](#o37)</sup>.
-   3. Download the Registration Card <sup>[57](#o57)</sup>. Take 2 printed copies of the registration slip to your district employment and manpower office (DEMO, BMET's office in each district) to give fingerprints <sup>[19](#o19)</sup>; addresses, phones and emails are in BMET's [list of DEMOs](https://bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c) <sup>[49](#o49), [50](#o50)</sup>.
+   1. In Google Chrome open [employee.oep.gov.bd/employee/login-with-otp](https://employee.oep.gov.bd/employee/login-with-otp) (or scan the QR code on a BMET or TTC poster), go to registration and type every detail exactly as on your NID, without dots in your name; verify with the OTP (one-time code) sent to your phone, then Submit and "Save and continue" <sup>[64](#o64)</sup>.
+   2. Fill in the rest, choose Mobile Banking at payment, then bKash, Nagad or another service, and enter your account number, OTP and PIN; the fee is Tk 200 (Tk 202 with the charge), paid only online inside OEP <sup>[64](#o64), [19](#o19), [37](#o37)</sup>.
+   3. Download the Registration Card <sup>[64](#o64)</sup>. Take 2 printed copies of the registration slip to your district employment and manpower office (DEMO, BMET's office in each district) to give fingerprints <sup>[19](#o19)</sup>; addresses, phones and emails are in BMET's [list of DEMOs](https://bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c) <sup>[56](#o56), [57](#o57)</sup>.
 
-   Already registered? Log in with your mobile number and OTP <sup>[37](#o37), [57](#o57)</sup>. Problems: OEP hotline 09614445271 <sup>[58](#o58)</sup>.
+   Already registered? Log in with your mobile number and OTP <sup>[37](#o37), [64](#o64)</sup>. Problems: OEP hotline 09614445271 <sup>[65](#o65)</sup>.
 
    > **Need to know**
    > - What does the DEMO give you after the fingerprints?
    > - How do you correct a wrong name or date of birth?
    > - What scams target workers at this step (fake registration sites, shops charging extra)?
 
-2. <a id="while-you-look-register-on-oep-and-learn-a-trade-item-2"></a>**Learn a trade and get a certificate.** Workers in the trades Saudi Arabia lists must pass the Takamol skill test (see [Step 3: Pass the skill test](#step-3-pass-the-skill-test)), which expects real skill and work experience in the trade <sup>[12](#o12), [59](#o59)</sup>. BMET's Technical Training Centres (TTCs) run 3-month courses ending in a BNQF (Bangladesh National Qualifications Framework, the national skills standard) assessment <sup>[37](#o37), [60](#o60)</sup>; BMET's [trades page](https://bmet.gov.bd/pages/static-pages/6922dc3c933eb65569e0f2b7) lists the trades and seats at every TTC <sup>[61](#o61)</sup>.
+2. <a id="while-you-look-register-on-oep-and-learn-a-trade-item-2"></a>**Learn a trade and get a certificate.** Workers in the trades Saudi Arabia lists must pass the Takamol skill test (see [Step 3: Pass the skill test](#step-3-pass-the-skill-test)), which expects real skill and work experience in the trade <sup>[12](#o12), [66](#o66)</sup>. BMET's Technical Training Centres (TTCs) run 3-month courses ending in a BNQF (Bangladesh National Qualifications Framework, the national skills standard) assessment <sup>[37](#o37), [67](#o67)</sup>; BMET's [trades page](https://bmet.gov.bd/pages/static-pages/6922dc3c933eb65569e0f2b7) lists the trades and seats at every TTC <sup>[68](#o68)</sup>.
 
    You'll need <sup>[37](#o37)</sup>:
 
@@ -977,8 +981,8 @@ Some are free visas or household visas with no real job (2020, 2025) <sup>[N54 (
    - age 18 to 40 (21 to 40 for driving);
    - Tk 748.
 
-   1. Watch your TTC's website for the next session's admission notice, for example [TTC Gaibandha's notice board](https://ttc.gaibandha.gov.bd/pages/notices/6a1171662de6aeac14f7e3b4) <sup>[60](#o60)</sup>. Notices come out weeks before each three-month session, and applications stay open about four weeks (TTC Magura: 18 August to 15 September for October-December) <sup>[60](#o60), [37](#o37)</sup>.
-   2. In OEP go to Training portal, Training, Trade/Skills, your division, district and institution, Search <sup>[57](#o57), [60](#o60)</sup>; select the course, then Apply; if your photo matches your face today press Continue, then Process to Enroll and Confirm <sup>[57](#o57)</sup>. Applications are capped at three times the seats <sup>[37](#o37)</sup>.
+   1. Watch your TTC's website for the next session's admission notice, for example [TTC Gaibandha's notice board](https://ttc.gaibandha.gov.bd/pages/notices/6a1171662de6aeac14f7e3b4) <sup>[67](#o67)</sup>. Notices come out weeks before each three-month session, and applications stay open about four weeks (TTC Magura: 18 August to 15 September for October-December) <sup>[67](#o67), [37](#o37)</sup>.
+   2. In OEP go to Training portal, Training, Trade/Skills, your division, district and institution, Search <sup>[64](#o64), [67](#o67)</sup>; select the course, then Apply; if your photo matches your face today press Continue, then Process to Enroll and Confirm <sup>[64](#o64)</sup>. Applications are capped at three times the seats <sup>[37](#o37)</sup>.
    3. Sit the written admission test at the TTC on the notice date (Bangla, English, maths, general science, overseas jobs, visas and labour law) <sup>[37](#o37)</sup>.
    4. When an SMS says you passed, pay in OEP under Training Portal, My Course, Admission Fee: Tk 748; the driving course is free and includes the licence fee <sup>[37](#o37)</sup>.
 
@@ -986,17 +990,17 @@ Some are free visas or household visas with no real job (2020, 2025) <sup>[N54 (
       > - What happens if you fail the admission test or miss the fee deadline?
       > - Can you apply for the next session?
 
-   5. Attend at least 80% of classes and sit the final assessment; competent trainees get Tk 150 a day for travel and food (Tk 100 for driving) when the budget allows <sup>[37](#o37)</sup>. The TTC helps with job placement <sup>[60](#o60)</sup>.
+   5. Attend at least 80% of classes and sit the final assessment; competent trainees get Tk 150 a day for travel and food (Tk 100 for driving) when the budget allows <sup>[37](#o37)</sup>. The TTC helps with job placement <sup>[67](#o67)</sup>.
 
 <a id="step-2-see-the-attested-demand-letter"></a>
 
 ### 2.3 Step 2: See the attested demand letter
 
-The demand letter is the employer's request for workers. If it is for more than one worker, the employer, not you, has it attested by the Bangladesh Embassy in Riyadh; a letter for one worker needs no embassy attestation <sup>[55](#o55), [N53](#n53)</sup>. You ask the agency for a copy ([Step 2, item 1: Ask the agency for a copy of the demand letter, embassy-attested if it is for more than one worker, and the contract](#step-2-see-the-attested-demand-letter-item-1)) <sup>[22](#o22)</sup>.
+The demand letter is the employer's request for workers. If it is for more than one worker, the employer, not you, has it attested by the Bangladesh Embassy in Riyadh; a letter for one worker needs no embassy attestation <sup>[62](#o62), [N53](#n53)</sup>. You ask the agency for a copy ([Step 2, item 1: Ask the agency for a copy of the demand letter, embassy-attested if it is for more than one worker, and the contract](#step-2-see-the-attested-demand-letter-item-1)) <sup>[22](#o22)</sup>.
 
-How the employer gets it: it registers on the Bangladesh Embassy Riyadh's e-demand system at [beriyadh.org](https://beriyadh.org/employers/create) with its company registration number and uploads its demand letter, a power of attorney naming the agency, the employment contract, a letter of undertaking, a letter of guarantee, its project papers and its wage protection certificate, with a list of at least 10 current workers <sup>[55](#o55)</sup>. The embassy's labour wing checks and attests them online, for group visas and for single visas for more than one worker <sup>[62](#o62), [N109](#n109), [N53](#n53)</sup>. Asif Nazrul, the interim government's expatriates' welfare adviser, launched this e-Demand Attestation System in January 2025, so Saudi companies no longer have to go to the embassy <sup>[N124](#n124)</sup>.
+How the employer gets it: it registers on the Bangladesh Embassy Riyadh's e-demand system at [beriyadh.org](https://beriyadh.org/employers/create) with its company registration number and uploads its demand letter, a power of attorney naming the agency, the employment contract, a letter of undertaking, a letter of guarantee, its project papers and its wage protection certificate, with a list of at least 10 current workers <sup>[62](#o62)</sup>. The embassy's labour wing checks and attests them online, for group visas and for single visas for more than one worker <sup>[69](#o69), [N109](#n109), [N53](#n53)</sup>. Asif Nazrul, the interim government's expatriates' welfare adviser, launched this e-Demand Attestation System in January 2025, so Saudi companies no longer have to go to the embassy <sup>[N124](#n124)</sup>.
 
-**An attested letter doesn't prove the job is real:** some are attested without checks or for bribes <sup>[N8](#n8)</sup>. Check the company (see [Step 1: Find a real job](#step-1-find-a-real-job), Before you pay anyone) and the visa (see [Step 7: Check the visa yourself](#step-7-check-the-visa-yourself)) too <sup>[46](#o46), [52](#o52)</sup>.
+**An attested letter doesn't prove the job is real:** some are attested without checks or for bribes <sup>[N8](#n8)</sup>. Check the company (see [Step 1: Find a real job](#step-1-find-a-real-job), Before you pay anyone) and the visa (see [Step 7: Check the visa yourself](#step-7-check-the-visa-yourself)) too <sup>[53](#o53), [59](#o59)</sup>.
 
 1. <a id="step-2-see-the-attested-demand-letter-item-1"></a>**Ask the agency for a copy of the demand letter, embassy-attested if it is for more than one worker, and the contract** <sup>[22](#o22), [N53](#n53)</sup>. If it won't show them, don't pay, and complain to BMET (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) <sup>[1](#o1)</sup>.
 2. <a id="step-2-see-the-attested-demand-letter-item-2"></a>**Have them checked** at your DEMO or BMET (see [Before you pay anyone](#before-you-pay-anyone)) <sup>[22](#o22)</sup>.
@@ -1012,13 +1016,13 @@ How the employer gets it: it registers on the Bangladesh Embassy Riyadh's e-dema
 
 The test is Saudi Arabia's Skills Verification Program (SVP), run by Takamol <sup>[12](#o12)</sup>.
 
-**Who must take it:** every worker whose occupation is on Takamol's list; for other occupations it isn't required <sup>[12](#o12), [4](#o4)</sup>. A Pakistani government page counts 108 listed trades, including street, hospital, office and roof cleaners, load-and-unload workers and construction workers (see [Who qualifies](#who-qualifies)) <sup>[4](#o4)</sup>. Domestic workers don't need it <sup>[N15](#n15)</sup>. Check the occupation written on your visa against BMET's list of occupations by test centre (item 1): an occupation on it is tested in Bangladesh <sup>[63](#o63)</sup>.
+**Who must take it:** every worker whose occupation is on Takamol's list; for other occupations it isn't required <sup>[12](#o12), [4](#o4)</sup>. A Pakistani government page counts 108 listed trades, including street, hospital, office and roof cleaners, load-and-unload workers and construction workers (see [Who qualifies](#who-qualifies)) <sup>[4](#o4)</sup>. Domestic workers don't need it <sup>[N15](#n15)</sup>. Check the occupation written on your visa against BMET's list of occupations by test centre (item 1): an occupation on it is tested in Bangladesh <sup>[70](#o70)</sup>.
 
 > **Need to know**
 > - Where is the official, current list of occupations that need the SVP?
 > - If your occupation isn't in BMET's centre list, does that mean you need no test, or that you can't take it in Bangladesh?
 
-**To pass** you need real skill and work experience in the trade, and a score of at least 50% (item 8) <sup>[59](#o59), [N201 (2023)](#n201)</sup>. The test runs at 27 TTCs and BRTC Gazipur, the Bangladesh Road Transport Corporation's training institute <sup>[12](#o12), [64](#o64)</sup>. In August 2025 the count was 15 TTCs and BRTC training centres, equipped over the previous year under an agreement between BMET and Takamol <sup>[N92](#n92)</sup>. Bangladesh now certifies 60,000 workers a month in various occupations under the programme, the adviser, Asif Nazrul, said in January 2026 <sup>[N214](#n214)</sup>. In October 2026 recruiting agencies asked the expatriates' ministry for a simpler Takamol test process and lower fees <sup>[N33](#n33)</sup>.
+**To pass** you need real skill and work experience in the trade, and a score of at least 50% (item 8) <sup>[66](#o66), [N201 (2023)](#n201)</sup>. The test runs at 27 TTCs and BRTC Gazipur, the Bangladesh Road Transport Corporation's training institute <sup>[12](#o12), [71](#o71)</sup>. In August 2025 the count was 15 TTCs and BRTC training centres, equipped over the previous year under an agreement between BMET and Takamol <sup>[N92](#n92)</sup>. Bangladesh now certifies 60,000 workers a month in various occupations under the programme, the adviser, Asif Nazrul, said in January 2026 <sup>[N214](#n214)</sup>. In October 2026 recruiting agencies asked the expatriates' ministry for a simpler Takamol test process and lower fees <sup>[N33](#n33)</sup>.
 
 > **Need to know**
 > - How many centres run the SVP test in November 2026: 27 TTCs and BRTC Gazipur, or 15?
@@ -1031,10 +1035,10 @@ You'll need <sup>[12](#o12), [N9](#n9)</sup>:
 - a Visa or Mastercard endorsed for US dollars with USD 85 on it;
 - the occupation on your visa.
 
-1. <a id="step-3-pass-the-skill-test-item-1"></a>**Check which centre tests your trade** in BMET's [list of occupations by test centre](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/2/dc7e2b1f-5458-4a46-9197-958e2cd8941e.docx) ("TTC wise Occupation under SVP", on bmet.gov.bd under Training, Takamol); some centres test only loading and unloading, while Bangladesh-Korea TTC Dhaka tests 32 occupations <sup>[63](#o63)</sup>.
+1. <a id="step-3-pass-the-skill-test-item-1"></a>**Check which centre tests your trade** in BMET's [list of occupations by test centre](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/2/dc7e2b1f-5458-4a46-9197-958e2cd8941e.docx) ("TTC wise Occupation under SVP", on bmet.gov.bd under Training, Takamol); some centres test only loading and unloading, while Bangladesh-Korea TTC Dhaka tests 32 occupations <sup>[70](#o70)</sup>.
 2. <a id="step-3-pass-the-skill-test-item-2"></a>**Register** on [svp-international.pacc.sa](https://svp-international.pacc.sa/) <sup>[12](#o12), [4](#o4)</sup>: press Sign-up, enter your names, NID, passport number and expiry, country, nationality, email, date of birth and a password (8+ characters with a capital, a small letter, a number and a symbol), all exactly as in your passport; tick "Agree to acknowledge that all the data are correct" and type the code emailed to you <sup>[12](#o12)</sup>. With only one name, write it as the first name and your father's name as the last; the same name in both counts as an error <sup>[12](#o12)</sup>. With a wrong passport number you can't sit the test, so fix it first through Support at the bottom right <sup>[12](#o12)</sup>.
 3. <a id="step-3-pass-the-skill-test-item-3"></a>**Book:** sign in with your email, password and the emailed code; in Account Dashboard press Start Verification and choose your occupation (fixed after this), Direct Assessment (In-person), your division or city (the centre is assigned automatically), the test language and a green date; tick "I declare that the information entered is correct" and press Confirm <sup>[12](#o12)</sup>.
-4. <a id="step-3-pass-the-skill-test-item-4"></a>**Pay USD 85** with the card's number, CVV, expiry date and holder name, then press Pay; the test ticket appears under Reservation and is emailed to you <sup>[N9](#n9), [4](#o4), [12](#o12)</sup>. Each retake costs the full fee again <sup>[N9](#n9)</sup>. Pay no one more than the fee: there is no way to pass for extra money, and a worker caught paying to pass has the account locked and can't go to Saudi Arabia <sup>[59](#o59), [65](#o65)</sup>. **If someone offers to fix the test for money,** report it to the police (call 999, or your local police station) <sup>[59](#o59), [66](#o66)</sup>, tell BMET's Takamol and Japan Support Centre (BMET Bhaban, 4th floor, Kakrail, Dhaka; 01901165981 or 01901165982) <sup>[65](#o65)</sup>, and complain to BMET (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) <sup>[1](#o1)</sup>.
+4. <a id="step-3-pass-the-skill-test-item-4"></a>**Pay USD 85** with the card's number, CVV, expiry date and holder name, then press Pay; the test ticket appears under Reservation and is emailed to you <sup>[N9](#n9), [4](#o4), [12](#o12)</sup>. Each retake costs the full fee again <sup>[N9](#n9)</sup>. Pay no one more than the fee: there is no way to pass for extra money, and a worker caught paying to pass has the account locked and can't go to Saudi Arabia <sup>[66](#o66), [72](#o72)</sup>. **If someone offers to fix the test for money,** report it to the police (call 999, or your local police station) <sup>[66](#o66), [73](#o73)</sup>, tell BMET's Takamol and Japan Support Centre (BMET Bhaban, 4th floor, Kakrail, Dhaka; 01901165981 or 01901165982) <sup>[72](#o72)</sup>, and complain to BMET (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) <sup>[1](#o1)</sup>.
 5. <a id="step-3-pass-the-skill-test-item-5"></a>**Prepare if you want:** a 3-day loading and unloading course costs Tk 2,000 at 24 TTCs, and its certificate isn't an SVP certificate <sup>[12](#o12)</sup>. Free courses <sup>[12](#o12)</sup>:
 
    - 5 days: gas station attendants (Kishoreganj TTC), sellers (Bangladesh-Korea TTC Chattogram);
@@ -1042,7 +1046,7 @@ You'll need <sup>[12](#o12), [N9](#n9)</sup>:
 
 6. <a id="step-3-pass-the-skill-test-item-6"></a>**Take the test** with your original passport, a photocopy, the ticket and one photo, arriving before the 30-minute briefing <sup>[12](#o12)</sup>. The computer test is 15 questions in 30 minutes in your chosen language; the practical test is 1 hour 30 minutes, in Bangla <sup>[12](#o12)</sup>. Phones and bags go in a locker; looking at another candidate counts as cheating <sup>[12](#o12)</sup>.
 7. <a id="step-3-pass-the-skill-test-item-7"></a>**To change the date,** cancel and rebook once, up to 96 hours before <sup>[12](#o12)</sup>. Miss it and you are marked absent; you can pay and book again 96 hours after the slot <sup>[12](#o12)</sup>.
-8. <a id="step-3-pass-the-skill-test-item-8"></a>**Get the result** on the SVP portal, where anyone can check a certificate is genuine <sup>[65](#o65)</sup>. A score of at least 50% passes, and the certificate is valid for five years <sup>[N201 (2023)](#n201)</sup>. Pakistan's SVP partner says a pass is uploaded within 24 hours; after a fail you book a new test <sup>[4](#o4)</sup>. To correct the certificate, press Support at the bottom right and raise a ticket with your name, email, a subject and description, Request Type "Suggestion", Client "Test Taker", your country and passport number, attaching your passport, ticket and certificate <sup>[12](#o12)</sup>.
+8. <a id="step-3-pass-the-skill-test-item-8"></a>**Get the result** on the SVP portal, where anyone can check a certificate is genuine <sup>[72](#o72)</sup>. A score of at least 50% passes, and the certificate is valid for five years <sup>[N201 (2023)](#n201)</sup>. Pakistan's SVP partner says a pass is uploaded within 24 hours; after a fail you book a new test <sup>[4](#o4)</sup>. To correct the certificate, press Support at the bottom right and raise a ticket with your name, email, a subject and description, Request Type "Suggestion", Client "Test Taker", your country and passport number, attaching your passport, ticket and certificate <sup>[12](#o12)</sup>.
 
 > **Need to know**
 > - How do you pay without a dollar-endorsed card?
@@ -1054,7 +1058,7 @@ You'll need <sup>[12](#o12), [N9](#n9)</sup>:
 
 ### 2.5 Step 4: Pass the Wafid medical check
 
-Wafid is the Gulf Health Council's online booking for the health check everyone going to work in a Gulf country must pass; a medical centre in your city does the tests <sup>[67](#o67)</sup>. Agencies and brokers still call the check "GAMCA", after the system Wafid replaced <sup>[N215](#n215), [N118](#n118)</sup>. A result is valid for visa issuing for only 2 months, so take it when the agency is ready to file your visa application (the MOFA); agencies file only after a fit result, and one agency's order puts the medical first (see [If a relative or friend offers you a visa, item 5: Let the agency carry the file, in this order](#if-a-relative-or-friend-offers-you-a-visa-item-5)) <sup>[68 (2021)](#o68), [N120](#n120)</sup>. What it costs: see [Who pays what](#who-pays-what), and [Step 4: Pass the Wafid medical check](#step-4-pass-the-wafid-medical-check), items 1 and 2.
+Wafid is the Gulf Health Council's online booking for the health check everyone going to work in a Gulf country must pass; a medical centre in your city does the tests <sup>[74](#o74)</sup>. Agencies and brokers still call the check "GAMCA", after the system Wafid replaced <sup>[N215](#n215), [N118](#n118)</sup>. A result is valid for visa issuing for only 2 months, so take it when the agency is ready to file your visa application (the MOFA); agencies file only after a fit result, and one agency's order puts the medical first (see [If a relative or friend offers you a visa, item 5: Let the agency carry the file, in this order](#if-a-relative-or-friend-offers-you-a-visa-item-5)) <sup>[75 (2021)](#o75), [N120](#n120)</sup>. What it costs: see [Who pays what](#who-pays-what), and [Step 4: Pass the Wafid medical check](#step-4-pass-the-wafid-medical-check), items 1 and 2.
 
 **You'll need** <sup>[39](#o39)</sup>:
 
@@ -1064,11 +1068,11 @@ Wafid is the Gulf Health Council's online booking for the health check everyone 
 - a phone that can receive a code;
 - a card that pays online for USD 10 or USD 25.
 
-1. <a id="step-4-pass-the-wafid-medical-check-item-1"></a>**Book the slip yourself** at [wafid.com](https://wafid.com/en/book-appointment/): press Book an Appointment, choose Bangladesh, your city and Saudi Arabia <sup>[67](#o67)</sup>; Standard (USD 10, centre assigned) or Premium (USD 25, you choose centre and date) <sup>[39](#o39)</sup>; enter your details exactly as in your passport, typing the passport number twice, choose Work Visa, enter the code sent to you and tick the box confirming the details are correct <sup>[39](#o39)</sup>. Pay by card (expiry as year then month) <sup>[67](#o67)</sup> and print the slip; to reprint it, open Print GCC slip and enter your passport number and nationality <sup>[67](#o67)</sup>.
-2. <a id="step-4-pass-the-wafid-medical-check-item-2"></a>**Go to the centre straight away** with the slip <sup>[67](#o67)</sup>. It takes your photo and fingerprints at reception and again during the tests <sup>[N215](#n215)</sup>. You pay for the tests at the centre; the Council doesn't set that fee <sup>[N215](#n215)</sup>. Pay no more than about Tk 8,500-9,000 there <sup>[N118](#n118), [N120](#n120)</sup>; most workers pay at least Tk 17,000-20,000, as centres find "problems" to extract money <sup>[N123](#n123)</sup>.
-3. <a id="step-4-pass-the-wafid-medical-check-item-3"></a>**Check the result** on [Wafid status search](https://wafid.com/en/medical-status-search/) with your passport number and nationality, or the slip number; it can take up to 26 days <sup>[67](#o67)</sup>.
-4. <a id="step-4-pass-the-wafid-medical-check-item-4"></a>**If a detail is wrong,** ask the centre for a free change request and note its number and date <sup>[67](#o67)</sup>. If the report runs out before the visa is issued, you can book a new appointment 2 months after the report's date <sup>[67](#o67)</sup>.
-5. <a id="step-4-pass-the-wafid-medical-check-item-5"></a>**If you paid but got no slip,** email support@wafid.com with <sup>[67](#o67)</sup>:
+1. <a id="step-4-pass-the-wafid-medical-check-item-1"></a>**Book the slip yourself** at [wafid.com](https://wafid.com/en/book-appointment/): press Book an Appointment, choose Bangladesh, your city and Saudi Arabia <sup>[74](#o74)</sup>; Standard (USD 10, centre assigned) or Premium (USD 25, you choose centre and date) <sup>[39](#o39)</sup>; enter your details exactly as in your passport, typing the passport number twice, choose Work Visa, enter the code sent to you and tick the box confirming the details are correct <sup>[39](#o39)</sup>. Pay by card (expiry as year then month) <sup>[74](#o74)</sup> and print the slip; to reprint it, open Print GCC slip and enter your passport number and nationality <sup>[74](#o74)</sup>.
+2. <a id="step-4-pass-the-wafid-medical-check-item-2"></a>**Go to the centre straight away** with the slip <sup>[74](#o74)</sup>. It takes your photo and fingerprints at reception and again during the tests <sup>[N215](#n215)</sup>. You pay for the tests at the centre; the Council doesn't set that fee <sup>[N215](#n215)</sup>. Pay no more than about Tk 8,500-9,000 there <sup>[N118](#n118), [N120](#n120)</sup>; most workers pay at least Tk 17,000-20,000, as centres find "problems" to extract money <sup>[N123](#n123)</sup>.
+3. <a id="step-4-pass-the-wafid-medical-check-item-3"></a>**Check the result** on [Wafid status search](https://wafid.com/en/medical-status-search/) with your passport number and nationality, or the slip number; it can take up to 26 days <sup>[74](#o74)</sup>.
+4. <a id="step-4-pass-the-wafid-medical-check-item-4"></a>**If a detail is wrong,** ask the centre for a free change request and note its number and date <sup>[74](#o74)</sup>. If the report runs out before the visa is issued, you can book a new appointment 2 months after the report's date <sup>[74](#o74)</sup>.
+5. <a id="step-4-pass-the-wafid-medical-check-item-5"></a>**If you paid but got no slip,** email support@wafid.com with <sup>[74](#o74)</sup>:
 
    - your nationality;
    - passport number;
@@ -1083,31 +1087,31 @@ Wafid is the Gulf Health Council's online booking for the health check everyone 
 
 #### 2.5.1 Don't buy a "fit" result
 
-Agencies and brokers sell fit reports for about Tk 20,000-30,000, but Saudi Arabia tests you again on arrival and sends a worker found unfit home at their own cost <sup>[N118](#n118), [68 (2021)](#o68), [24](#o24)</sup>. Some centres declare people unfit, then ask for a bribe to change it <sup>[N123](#n123)</sup>.
+Agencies and brokers sell fit reports for about Tk 20,000-30,000, but Saudi Arabia tests you again on arrival and sends a worker found unfit home at their own cost <sup>[N118](#n118), [75 (2021)](#o75), [24](#o24)</sup>. Some centres declare people unfit, then ask for a bribe to change it <sup>[N123](#n123)</sup>.
 
 <a id="if-you-are-declared-unfit-or-overcharged"></a>
 
 #### 2.5.2 If you are declared unfit or overcharged
 
-**If you are declared unfit** (for example HIV, hepatitis B or C, tuberculosis, organ failure, uncontrolled blood pressure or diabetes, cancer) <sup>[67](#o67)</sup>, you can't retake the test for 3 months <sup>[N216](#n216)</sup>.
+**If you are declared unfit** (for example HIV, hepatitis B or C, tuberculosis, organ failure, uncontrolled blood pressure or diabetes, cancer) <sup>[74](#o74)</sup>, you can't retake the test for 3 months <sup>[N216](#n216)</sup>.
 
 **If the result is wrong, the test was done badly or the centre demanded extra money:**
 
-1. <a id="if-you-are-declared-unfit-or-overcharged-item-1"></a>**Complain in writing to the Gulf Health Council within 2 weeks of the test;** late or anonymous complaints are refused <sup>[68 (2021)](#o68)</sup>. Use the Complaint Form at the end of the [Wafid regulations](https://wafid.com/static/pdf/Regulations%20of%20Medical%20Examination%20of%20Expatriates%20Coming%20to%20GCC%20States%20for%20Work%20or%20Residence.pdf) <sup>[68 (2021)](#o68)</sup>, giving <sup>[68 (2021)](#o68)</sup>:
+1. <a id="if-you-are-declared-unfit-or-overcharged-item-1"></a>**Complain in writing to the Gulf Health Council within 2 weeks of the test;** late or anonymous complaints are refused <sup>[75 (2021)](#o75)</sup>. Use the Complaint Form at the end of the [Wafid regulations](https://wafid.com/static/pdf/Regulations%20of%20Medical%20Examination%20of%20Expatriates%20Coming%20to%20GCC%20States%20for%20Work%20or%20Residence.pdf) <sup>[75 (2021)](#o75)</sup>, giving <sup>[75 (2021)](#o75)</sup>:
 
    - your contact details;
    - the centre's name and city;
    - what happened;
    - any proof (receipts, messages, another lab's report).
 
-   Send it <sup>[68 (2021)](#o68), [69](#o69)</sup>:
+   Send it <sup>[75 (2021)](#o75), [76](#o76)</sup>:
 
    - to info@ghc.sa;
    - by post to P.O. Box 7431, Riyadh 11462, Saudi Arabia;
    - by hand to its office on Samha Street, Diplomatic Quarter, Riyadh (920020885).
 
-   It says within 3 working days whether it accepts the complaint and decides within 30 days; the decision is final, and a centre at fault can be warned, re-checked, suspended or closed <sup>[68 (2021)](#o68)</sup>. Its Grievance Committee hears migrants' appeals <sup>[N216](#n216)</sup>.
-2. <a id="if-you-are-declared-unfit-or-overcharged-item-2"></a>**In Bangladesh, complain about overcharging** to the Ministry of Expatriates' Welfare's Enforcement-2 branch with your receipts, your full address and the centre's name and address (route: see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money), item 5) <sup>[N118](#n118), [70](#o70)</sup>.
+   It says within 3 working days whether it accepts the complaint and decides within 30 days; the decision is final, and a centre at fault can be warned, re-checked, suspended or closed <sup>[75 (2021)](#o75)</sup>. Its Grievance Committee hears migrants' appeals <sup>[N216](#n216)</sup>.
+2. <a id="if-you-are-declared-unfit-or-overcharged-item-2"></a>**In Bangladesh, complain about overcharging** to the Ministry of Expatriates' Welfare's Enforcement-2 branch with your receipts, your full address and the centre's name and address (route: see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money), item 5) <sup>[N118](#n118), [77](#o77)</sup>.
 
 > **Need to know**
 > - What is the official fee for the tests in Bangladesh?
@@ -1165,18 +1169,18 @@ Apply for police clearance first: it takes 7-15 working days, some agencies won'
 - a scan of its information page attested by a first-class gazetted officer <sup>[20](#o20)</sup>;
 - if it shows no address, an attested NID, birth registration or ward councillor's certificate <sup>[20](#o20)</sup>;
 - a mobile number;
-- Tk 1,500 <sup>[20](#o20), [71](#o71)</sup>.
+- Tk 1,500 <sup>[20](#o20), [78](#o78)</sup>.
 
 1. <a id="step-6-give-the-agency-your-papers-for-the-visa-start-before-step-5-item-1"></a>**Register** with your mobile number and click Apply <sup>[20](#o20)</sup>. Forgot the password: SMS PCC PR and your mobile number to 26969 <sup>[20](#o20)</sup>.
 2. <a id="step-6-give-the-agency-your-papers-for-the-visa-start-before-step-5-item-2"></a>**Fill in the form** (personal details, then current and permanent addresses) and upload the scans; as your current address give the permanent or emergency address written in your passport, since the police check you at your current address, in that district or city <sup>[20](#o20)</sup>. Check everything on the last page before you submit: nothing can be changed after <sup>[20](#o20)</sup>. Keep the reference number <sup>[20](#o20)</sup>.
-3. <a id="step-6-give-the-agency-your-papers-for-the-visa-start-before-step-5-item-3"></a>**Pay Tk 1,500** by treasury challan at Bangladesh Bank or Sonali Bank (code 1-7301-0001-2681), or by card with a service charge <sup>[20](#o20), [71](#o71)</sup>.
+3. <a id="step-6-give-the-agency-your-papers-for-the-visa-start-before-step-5-item-3"></a>**Pay Tk 1,500** by treasury challan at Bangladesh Bank or Sonali Bank (code 1-7301-0001-2681), or by card with a service charge <sup>[20](#o20), [78](#o78)</sup>.
 4. <a id="step-6-give-the-agency-your-papers-for-the-visa-start-before-step-5-item-4"></a>**Track it:** SMS PCC S and your reference number to 26969 <sup>[20](#o20)</sup>. It takes about 7-10 working days in Dhaka, 10-15 elsewhere <sup>[N221](#n221)</sup>.
 5. <a id="step-6-give-the-agency-your-papers-for-the-visa-start-before-step-5-item-5"></a>**Collect it** at Ready for Delivery <sup>[N221](#n221)</sup>: from the Metropolitan Police headquarters counter in a metropolitan city, or the Police Clearance Cell at the District Superintendent of Police's office elsewhere <sup>[N221](#n221)</sup>, with a copy of your passport or application; someone collecting for you needs your authorisation letter <sup>[20](#o20)</sup>.
-6. <a id="step-6-give-the-agency-your-papers-for-the-visa-start-before-step-5-item-6"></a>**If delayed,** call 01320001824 or 01320001825 (Sunday to Thursday, 9 am to 5 pm) or email help.pcc@police.gov.bd <sup>[20](#o20)</sup>; DMP in Dhaka: 01320037339, 01320037329 <sup>[72](#o72)</sup>.
+6. <a id="step-6-give-the-agency-your-papers-for-the-visa-start-before-step-5-item-6"></a>**If delayed,** call 01320001824 or 01320001825 (Sunday to Thursday, 9 am to 5 pm) or email help.pcc@police.gov.bd <sup>[20](#o20)</sup>; DMP in Dhaka: 01320037339, 01320037329 <sup>[79](#o79)</sup>.
 
 *Check it is real:* apply only on pcc.police.gov.bd, never through a middleman; forged certificates have been sold with QR codes leading to a fake site <sup>[N222](#n222)</sup>.
 
-**If the job needs your education certificates,** apostille them on [MyGov](https://www.mygov.bd/services?category=sector&data=service-sector-67): you get an SMS and download the e-Apostille from your MyGov dashboard <sup>[N223](#n223), [73](#o73)</sup>. It costs Tk 200 per page online and takes up to 5 days; track it on [MyGov application status](https://www.mygov.bd/application-latest-status) <sup>[N224](#n224), [73](#o73)</sup>. If it isn't done in 5 working days, contact the Foreign Ministry's e-Apostille office, Segunbagicha, Dhaka (+8802-223381852, dgcnw@mofa.gov.bd) <sup>[73](#o73)</sup>, then complain on [grs.gov.bd](https://www.grs.gov.bd/), the government's complaint system <sup>[N224](#n224)</sup>. Saudi Arabia accepts apostilles without embassy attestation; anyone can check one by its QR code <sup>[N225 (2022)](#n225), [N223](#n223)</sup>. In January 2025 Bangladesh told Saudi officials that attestation of professional certificates at the Saudi embassy in Dhaka was delayed because the embassy had no cultural attaché, and they promised a quick solution <sup>[N59](#n59)</sup>.
+**If the job needs your education certificates,** apostille them on [MyGov](https://www.mygov.bd/services?category=sector&data=service-sector-67): you get an SMS and download the e-Apostille from your MyGov dashboard <sup>[N223](#n223), [80](#o80)</sup>. It costs Tk 200 per page online and takes up to 5 days; track it on [MyGov application status](https://www.mygov.bd/application-latest-status) <sup>[N224](#n224), [80](#o80)</sup>. If it isn't done in 5 working days, contact the Foreign Ministry's e-Apostille office, Segunbagicha, Dhaka (+8802-223381852, dgcnw@mofa.gov.bd) <sup>[80](#o80)</sup>, then complain on [grs.gov.bd](https://www.grs.gov.bd/), the government's complaint system <sup>[N224](#n224)</sup>. Saudi Arabia accepts apostilles without embassy attestation; anyone can check one by its QR code <sup>[N225 (2022)](#n225), [N223](#n223)</sup>. In January 2025 Bangladesh told Saudi officials that attestation of professional certificates at the Saudi embassy in Dhaka was delayed because the embassy had no cultural attaché, and they promised a quick solution <sup>[N59](#n59)</sup>.
 
 > **Need to know**
 > - Do professional certificates still need attestation at the Saudi embassy in Dhaka, or does the apostille replace it?
@@ -1193,10 +1197,10 @@ The embassy charges nothing <sup>[N226 (2022)](#n226)</sup>, the employer pays t
 
 Check the sponsor and occupation on your visa before you pay the rest and again before you fly (what a household sponsor means: see [Who the sponsor is](#who-the-sponsor-is); which occupations are free-visa signs: see [Avoid a "free visa"](#avoid-a-free-visa)). The Saudi labour ministry also cancels visas applied for on fake demand letters <sup>[N13](#n13)</sup>.
 
-**You'll need:** the visa number (10 digits, different from the application number) or application number, and your passport number; before the agency files the MOFA, use the sponsor's Saudi ID, iqama or CR number instead (see [If a relative or friend offers you a visa, item 1: Check the visa and the sponsor before paying anything](#if-a-relative-or-friend-offers-you-a-visa-item-1)) <sup>[52](#o52), [N142 (2024)](#n142)</sup>.
+**You'll need:** the visa number (10 digits, different from the application number) or application number, and your passport number; before the agency files the MOFA, use the sponsor's Saudi ID, iqama or CR number instead (see [If a relative or friend offers you a visa, item 1: Check the visa and the sponsor before paying anything](#if-a-relative-or-friend-offers-you-a-visa-item-1)) <sup>[59](#o59), [N142 (2024)](#n142)</sup>.
 
-1. <a id="step-7-check-the-visa-yourself-item-1"></a>**Online:** on [KSA Visa Track Application](https://ksavisa.sa/track-application), the Saudi Foreign Ministry's platform, enter the number, your passport number and the captcha, and press Track my application <sup>[52](#o52)</sup>. Press View to see your occupation, sponsor, visa type, validity and length of stay <sup>[N142 (2024)](#n142)</sup>.
-2. <a id="step-7-check-the-visa-yourself-item-2"></a>**At BMET or your DEMO:** take copies of the visa and the passport's visa page to BMET at 89/2 Kakrail, Dhaka-1000, or your DEMO (addresses: see [Step 1: Find a real job](#step-1-find-a-real-job), While you look, item 1) <sup>[50](#o50)</sup>; BMET checks it online, free, within 3 working days <sup>[1](#o1), [22](#o22)</sup>. BMET also has a visa-check app on Google Play <sup>[1](#o1)</sup>.
+1. <a id="step-7-check-the-visa-yourself-item-1"></a>**Online:** on [KSA Visa Track Application](https://ksavisa.sa/track-application), the Saudi Foreign Ministry's platform, enter the number, your passport number and the captcha, and press Track my application <sup>[59](#o59)</sup>. Press View to see your occupation, sponsor, visa type, validity and length of stay <sup>[N142 (2024)](#n142)</sup>.
+2. <a id="step-7-check-the-visa-yourself-item-2"></a>**At BMET or your DEMO:** take copies of the visa and the passport's visa page to BMET at 89/2 Kakrail, Dhaka-1000, or your DEMO (addresses: see [Step 1: Find a real job](#step-1-find-a-real-job), While you look, item 1) <sup>[57](#o57)</sup>; BMET checks it online, free, within 3 working days <sup>[1](#o1), [22](#o22)</sup>. BMET also has a visa-check app on Google Play <sup>[1](#o1)</sup>.
 3. <a id="step-7-check-the-visa-yourself-item-3"></a>**If the visa is fake, refused or cancelled,** use the complaint route (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)).
 
 > **Need to know**
@@ -1211,25 +1215,25 @@ Check the sponsor and occupation on your visa before you pay the rest and again 
 
 #### 2.9.1 Do the compulsory 3-day pre-departure orientation (PDO)
 
-The orientation is compulsory, lasts 3 days and costs Tk 200 (Tk 100 plus a Tk 100 platform charge); get BMET clearance within 3 months of its certificate or do it again <sup>[22](#o22), [N121](#n121), [74 (2022)](#o74)</sup>. It covers migration, laws, work, safety and health abroad <sup>[22](#o22), [75 (2024)](#o75)</sup>.
+The orientation is compulsory, lasts 3 days and costs Tk 200 (Tk 100 plus a Tk 100 platform charge); get BMET clearance within 3 months of its certificate or do it again <sup>[22](#o22), [N121](#n121), [81 (2022)](#o81)</sup>. It covers migration, laws, work, safety and health abroad <sup>[22](#o22), [82 (2024)](#o82)</sup>.
 
 **You'll need,**
-at TTC Munshiganj <sup>[75 (2024)](#o75)</sup>:
+at TTC Munshiganj <sup>[82 (2024)](#o82)</sup>:
 
 - your OEP registration;
 - copies of your passport and visa;
 - proof of a bank account in your name (a cheque leaf or deposit slip copy) and one in a family member's.
 
-1. <a id="do-the-compulsory-3-day-pre-departure-orientation-pdo-item-1"></a>**Enrol** at any TTC or Institute of Marine Technology <sup>[74 (2022)](#o74)</sup>: apply on OEP and download the [enrolment card](https://www.oep.gov.bd/pdo-enrollment-card) <sup>[22](#o22), [76](#o76)</sup>. In August 2025 the adviser, Asif Nazrul, said the interim government had shut the private Ami Probashi app and built its own online platform, on which BMET issues emigration clearance fully online <sup>[N227](#n227)</sup>. The app's route, if it still works: verify your passport, open PDO Training, choose a TTC and batch, pay Tk 100 plus a Tk 100 platform charge by bKash or Nagad, and download the admit card, which you show on the first day <sup>[N121](#n121)</sup>.
+1. <a id="do-the-compulsory-3-day-pre-departure-orientation-pdo-item-1"></a>**Enrol** at any TTC or Institute of Marine Technology <sup>[81 (2022)](#o81)</sup>: apply on OEP and download the [enrolment card](https://www.oep.gov.bd/pdo-enrollment-card) <sup>[22](#o22), [83](#o83)</sup>. In August 2025 the adviser, Asif Nazrul, said the interim government had shut the private Ami Probashi app and built its own online platform, on which BMET issues emigration clearance fully online <sup>[N227](#n227)</sup>. The app's route, if it still works: verify your passport, open PDO Training, choose a TTC and batch, pay Tk 100 plus a Tk 100 platform charge by bKash or Nagad, and download the admit card, which you show on the first day <sup>[N121](#n121)</sup>.
 
    > **Need to know**
    > - Does the Ami Probashi app still enrol workers in the PDO, and is the Tk 100 platform charge also taken on OEP?
 
-2. <a id="do-the-compulsory-3-day-pre-departure-orientation-pdo-item-2"></a>**Attend all 3 days** (TTC Munshiganj: 9 am to 5 pm) <sup>[75 (2024)](#o75)</sup>.
-3. <a id="do-the-compulsory-3-day-pre-departure-orientation-pdo-item-3"></a>**Download the certificate** from [OEP](https://www.oep.gov.bd/pdo-certificate) <sup>[76](#o76)</sup>; the centre's office corrects errors <sup>[75 (2024)](#o75)</sup>.
-4. <a id="do-the-compulsory-3-day-pre-departure-orientation-pdo-item-4"></a>**Get BMET clearance within 3 months** of the certificate's date, or redo the orientation <sup>[74 (2022)](#o74)</sup>.
+2. <a id="do-the-compulsory-3-day-pre-departure-orientation-pdo-item-2"></a>**Attend all 3 days** (TTC Munshiganj: 9 am to 5 pm) <sup>[82 (2024)](#o82)</sup>.
+3. <a id="do-the-compulsory-3-day-pre-departure-orientation-pdo-item-3"></a>**Download the certificate** from [OEP](https://www.oep.gov.bd/pdo-certificate) <sup>[83](#o83)</sup>; the centre's office corrects errors <sup>[82 (2024)](#o82)</sup>.
+4. <a id="do-the-compulsory-3-day-pre-departure-orientation-pdo-item-4"></a>**Get BMET clearance within 3 months** of the certificate's date, or redo the orientation <sup>[81 (2022)](#o81)</sup>.
 
-If anyone offers to get you through a course or clearance for money, call the police on 999, free and open 24 hours <sup>[22](#o22), [66](#o66)</sup>, or complain to BMET (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) <sup>[44](#o44)</sup>.
+If anyone offers to get you through a course or clearance for money, call the police on 999, free and open 24 hours <sup>[22](#o22), [73](#o73)</sup>, or complain to BMET (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) <sup>[44](#o44)</sup>.
 
 > **Need to know**
 > - What is BMET's own document list for the PDO?
@@ -1238,14 +1242,14 @@ If anyone offers to get you through a course or clearance for money, call the po
 
 #### 2.9.2 Get BMET clearance
 
-BMET clearance is the emigration clearance, on a smart card <sup>[22](#o22), [1](#o1)</sup>. The clearance enrols you in the Welfare Board and its migrant insurance <sup>[21](#o21), [22](#o22)</sup>, and the card gets you the worker air fare (see [Before you fly](#before-you-fly)) and a PKB loan (see [If you need to borrow](#if-you-need-to-borrow)) <sup>[N205](#n205), [23](#o23)</sup>. A worker who leaves without it has to join the Board from Saudi Arabia to get its help (see [Welfare Board sign-up if you left without BMET clearance](#welfare-board-sign-up-if-you-left-without-bmet-clearance)) <sup>[77](#o77)</sup>.
+BMET clearance is the emigration clearance, on a smart card <sup>[22](#o22), [1](#o1)</sup>. The clearance enrols you in the Welfare Board and its migrant insurance <sup>[21](#o21), [22](#o22)</sup>, and the card gets you the worker air fare (see [Before you fly](#before-you-fly)) and a PKB loan (see [If you need to borrow](#if-you-need-to-borrow)) <sup>[N205](#n205), [23](#o23)</sup>. A worker who leaves without it has to join the Board from Saudi Arabia to get its help (see [Welfare Board sign-up if you left without BMET clearance](#welfare-board-sign-up-if-you-left-without-bmet-clearance)) <sup>[84](#o84)</sup>.
 
 **Use the agency.** For Saudi Arabia only recruiting agencies the Saudi embassy has approved can process visas and send workers, and once the okala is filed the visa sits in the agency's name, so the agency applies for the clearance <sup>[7](#o7), [N104 (2022)](#n104)</sup>. It takes 3 working days <sup>[1](#o1)</sup>.
 
-1. <a id="get-bmet-clearance-item-1"></a>**Do the orientation first** and get clearance within 3 months of its certificate (see [Do the compulsory 3-day pre-departure orientation](#do-the-compulsory-3-day-pre-departure-orientation-pdo)) <sup>[74 (2022)](#o74)</sup>.
+1. <a id="get-bmet-clearance-item-1"></a>**Do the orientation first** and get clearance within 3 months of its certificate (see [Do the compulsory 3-day pre-departure orientation](#do-the-compulsory-3-day-pre-departure-orientation-pdo)) <sup>[81 (2022)](#o81)</sup>.
 2. <a id="get-bmet-clearance-item-2"></a>**Give BMET's own fingerprint,** the bio-enrolment ("bio finger"), for the clearance card; this is a second fingerprint after the Tasheer one, and the agency then gets the card <sup>[N120](#n120)</sup>.
 3. <a id="get-bmet-clearance-item-3"></a>**Pay the fees:** the Wage Earners' Welfare Board's Tk 5,500 welfare fee and the one-time Tk 1,000 insurance premium (5 years, Tk 10 lakh on death) <sup>[21](#o21), [N228](#n228), [22](#o22)</sup>, the Tk 250 clearance and smart card fee, and income tax: Tk 500 for a single visa; group visas Tk 1,200 skilled, Tk 800 unskilled <sup>[1](#o1)</sup>. The agency hands BMET the welfare fee as a pay order and the tax as a challan (list below) <sup>[1](#o1)</sup>. Agencies expect you to settle their bill before they take the clearance and buy the ticket <sup>[N120](#n120)</sup>.
-4. <a id="get-bmet-clearance-item-4"></a>**Download the card** from [OEP](https://www.oep.gov.bd/employee-card) <sup>[76](#o76)</sup>.
+4. <a id="get-bmet-clearance-item-4"></a>**Download the card** from [OEP](https://www.oep.gov.bd/employee-card) <sup>[83](#o83)</sup>.
 
 The agency applies with these <sup>[1](#o1)</sup>:
 
@@ -1261,7 +1265,7 @@ If it isn't done <sup>[1](#o1)</sup>:
 1. Contact BMET's Director (Emigration), diremi@bmet.gov.bd, 01711-135901.
 2. Then the Additional Director General (Employment), adgemp@bmet.gov.bd, 02-48321949; in Chattogram, 01913631797.
 
-**Applying without an agency.** BMET's charter lets a worker with a visa he got himself apply alone <sup>[1](#o1)</sup>, but for a Saudi visa it isn't confirmed that BMET accepts this (see Need to know below), so don't plan on it. The charter's route is the emigration branch, 89/2 Kakrail, Dhaka-1000, or the Chattogram DEMO, Sarkari Karjo Bhaban-2, Agrabad (+8802333321639, democtg76@gmail.com), in 3 working days, with <sup>[1](#o1), [22](#o22), [78](#o78)</sup>:
+**Applying without an agency.** BMET's charter lets a worker with a visa he got himself apply alone <sup>[1](#o1)</sup>, but for a Saudi visa it isn't confirmed that BMET accepts this (see Need to know below), so don't plan on it. The charter's route is the emigration branch, 89/2 Kakrail, Dhaka-1000, or the Chattogram DEMO, Sarkari Karjo Bhaban-2, Agrabad (+8802333321639, democtg76@gmail.com), in 3 working days, with <sup>[1](#o1), [22](#o22), [85](#o85)</sup>:
 
 - an application;
 - the visa copy;
@@ -1341,7 +1345,7 @@ A "free" (azad) visa is a real visa bought from a sponsor who has no job for you
 
 **What happens on arrival.** OKUP (Ovibashi Karmi Unnayan Program, a migrant workers' organisation) surveyed 1,084 households of workers who went to Kuwait, Oman, Qatar, the UAE and Saudi Arabia in 2022 (released October 2025): 43% got no work and 57% got a work permit; 21% found no work and paid about Tk 1.5 lakh more for an iqama, 4% paid Tk 44,000 to get work, 4% came home at their own cost, and 14% could not pay for a permit or the trip home and stayed on undocumented <sup>[N44](#n44)</sup>. A case: Md. Habib Khan (21) of Nabakalas, Matlab Dakshin, Chandpur, borrowed Tk 5.5 lakh and went in November 2023 on a free visa through a Narayanganj broker, Md. Rashed; after working a while at a residential hotel in Mecca he left, then under a local broker got only occasional small jobs with little pay and spent most of his time idle, according to his family and local sources <sup>[N239](#n239)</sup>.
 
-Have the papers checked (see [Before you pay anyone](#before-you-pay-anyone)) <sup>[22](#o22)</sup>; report the seller to BMET or the ministry (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) or on the ministry hotline 16135 (+880 9610102030 from abroad) <sup>[1](#o1), [70](#o70), [22](#o22)</sup>; in an emergency call 999, the police emergency number <sup>[66](#o66)</sup>.
+Have the papers checked (see [Before you pay anyone](#before-you-pay-anyone)) <sup>[22](#o22)</sup>; report the seller to BMET or the ministry (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) or on the ministry hotline 16135 (+880 9610102030 from abroad) <sup>[1](#o1), [77](#o77), [22](#o22)</sup>; in an emergency call 999, the police emergency number <sup>[73](#o73)</sup>.
 
 <a id="after-you-arrive"></a>
 
@@ -1355,7 +1359,7 @@ You enter on a 3-month permit; within it the employer must get your iqama and wo
 
 *The renewal medical:* in Saudi Arabia and other Gulf countries, HIV is usually found at the compulsory medical check for work-permit renewal or when a sick worker goes to hospital, after which the visa is cancelled and the worker is quickly sent home; in one case a Bangladeshi construction worker in an unnamed Middle Eastern country was sent home within a few days of testing positive, with no chance to discuss treatment or counselling <sup>[N241](#n241)</sup>.
 
-*No iqama after 90 days:* complain to the labour ministry on 19911 (Sunday to Thursday, 8 am to 5 pm) <sup>[24](#o24), [79](#o79)</sup>; then take the steps for unpaid wages (see [If you aren't paid](#if-you-arent-paid)) and call the embassy labour wing on 8001000125 <sup>[80](#o80)</sup>.
+*No iqama after 90 days:* complain to the labour ministry on 19911 (Sunday to Thursday, 8 am to 5 pm) <sup>[24](#o24), [86](#o86)</sup>; then take the steps for unpaid wages (see [If you aren't paid](#if-you-arent-paid)) and call the embassy labour wing on 8001000125 <sup>[87](#o87)</sup>.
 
 <a id="set-up-absher-and-check-your-qiwa-contract"></a>
 
@@ -1363,7 +1367,7 @@ You enter on a 3-month permit; within it the employer must get your iqama and wo
 
 Do both in your first week <sup>[N236](#n236)</sup>.
 
-**Set up Absher,** the Interior Ministry's portal for your iqama, visas and appointments <sup>[81](#o81)</sup>.
+**Set up Absher,** the Interior Ministry's portal for your iqama, visas and appointments <sup>[88](#o88)</sup>.
 
 **You'll need**
 <sup>[N130](#n130)</sup>:
@@ -1387,7 +1391,7 @@ Support: 920020405 <sup>[N130](#n130)</sup>.
 - Nafath.
 
 1. Register at [sso.qiwa.sa](https://sso.qiwa.sa/en/registration) and confirm your identity with Nafath <sup>[N236](#n236)</sup>.
-2. The employer sends the contract to your account. What you approve there is the record of your pay and terms, so before approving check that the job title and wage match your attested contract ([Step 2: See the attested demand letter](#step-2-see-the-attested-demand-letter)) and what you were promised, understand every term, and keep a copy <sup>[N236](#n236), [82](#o82), [10](#o10)</sup>.
+2. The employer sends the contract to your account. What you approve there is the record of your pay and terms, so before approving check that the job title and wage match your attested contract ([Step 2: See the attested demand letter](#step-2-see-the-attested-demand-letter)) and what you were promised, understand every term, and keep a copy <sup>[N236](#n236), [89](#o89), [10](#o10)</sup>.
 
 Support: 920000105, support@qiwa.sa <sup>[N236](#n236)</sup>.
 
@@ -1395,7 +1399,7 @@ Support: 920000105, support@qiwa.sa <sup>[N236](#n236)</sup>.
 
 #### 2.11.3 Welfare Board sign-up if you left without BMET clearance
 
-**If you came without BMET clearance,** join the Welfare Board from Saudi Arabia to get its insurance and help: apply at [portal.wewb.gov.bd](https://portal.wewb.gov.bd/) with your passport and proof you work legally; the embassy labour wing processes it and you pay the riyal equivalent of Tk 6,500, life insurance included <sup>[83](#o83)</sup>.
+**If you came without BMET clearance,** join the Welfare Board from Saudi Arabia to get its insurance and help: apply at [portal.wewb.gov.bd](https://portal.wewb.gov.bd/) with your passport and proof you work legally; the embassy labour wing processes it and you pay the riyal equivalent of Tk 6,500, life insurance included <sup>[90](#o90)</sup>.
 
 > **Need to know**
 > - How much in riyals does the labour wing now charge for Welfare Board membership?
@@ -1429,7 +1433,7 @@ There is no minimum wage for foreign workers; the contract wage is what you can 
 Recruitment, iqama and work permit fees and renewals, job-title changes, exit and re-entry visas, transfer fees and your ticket home at the contract's end are the employer's and can't be taken from your pay <sup>[10](#o10), [36](#o36)</sup>. Some brokers, small kafils (sponsors) and labour-supply companies still cut the iqama and health-insurance cost from wages <sup>[N129](#n129)</sup>. If the health-insurance premium is taken: see Housing, food and health care.
 
 **What can be taken**
-These rules come from the Labour Law (Royal Decree M/51 of 27 September 2005), in the English text on the labour ministry's website <sup>[51 (2023)](#o51)</sup>. Amendments to the law took effect on 19 February 2025 <sup>[N144 (2024)](#n144)</sup>. Without your written consent the employer may deduct only what the law lists, such as repayment of its loan (at most 10% of the wage), fines for your violations and damage you cause <sup>[51 (2023)](#o51)</sup>. A fine for one violation is at most five days' wage, and fines taken in one month are at most five days' wage <sup>[51 (2023)](#o51)</sup>. For loss or damage you cause, by your own fault, to the employer's machinery or products, the employer may take what repair costs but at most five days' wage a month <sup>[51 (2023)](#o51)</sup>. You can dispute the claim or the amount at the labour court within 15 work days of the employer telling you; if the court finds for you, the employer must return what it took wrongly within seven days <sup>[51 (2023)](#o51)</sup>. All deductions together may not exceed half your wage, unless the labour court allows more <sup>[51 (2023)](#o51)</sup>.
+These rules come from the Labour Law (Royal Decree M/51 of 27 September 2005), in the English text on the labour ministry's website <sup>[58 (2023)](#o58)</sup>. Amendments to the law took effect on 19 February 2025 <sup>[N144 (2024)](#n144)</sup>. Without your written consent the employer may deduct only what the law lists, such as repayment of its loan (at most 10% of the wage), fines for your violations and damage you cause <sup>[58 (2023)](#o58)</sup>. A fine for one violation is at most five days' wage, and fines taken in one month are at most five days' wage <sup>[58 (2023)](#o58)</sup>. For loss or damage you cause, by your own fault, to the employer's machinery or products, the employer may take what repair costs but at most five days' wage a month <sup>[58 (2023)](#o58)</sup>. You can dispute the claim or the amount at the labour court within 15 work days of the employer telling you; if the court finds for you, the employer must return what it took wrongly within seven days <sup>[58 (2023)](#o58)</sup>. All deductions together may not exceed half your wage, unless the labour court allows more <sup>[58 (2023)](#o58)</sup>.
 
 > **Need to know**
 > - Did the February 2025 amendments change the deduction and fine limits (Articles 70, 91, 92 and 93)?
@@ -1447,7 +1451,7 @@ What a new Bangladeshi recruit is really paid: see [What the job pays](#what-the
 
 #### 2.12.3 Hours, rest and leave
 
-You work at most 8 hours a day and 48 a week (6 and 36 for Muslims in Ramadan), never over 12 a day in total <sup>[10](#o10), [27](#o27)</sup>, with a break of at least 30 minutes after 5 hours in a row <sup>[10](#o10)</sup>. From 15 June to 15 September, no private-sector work in direct sun from 12 noon to 3 pm; report a breach on 19911 or in the labour ministry's app (see [Where to complain](#where-to-complain)) <sup>[84](#o84), [85](#o85), [86](#o86)</sup>. Heat stroke (confusion, slurred speech, fainting, seizures, very high temperature, hot dry or drenched skin) kills if treatment is delayed: get emergency care, move the person into shade, take off outer clothing and cool them with water <sup>[N243](#n243)</sup>. Headache, nausea, dizziness, weakness and heavy sweating are heat exhaustion: get out of the heat, drink and get checked at a clinic <sup>[N243](#n243)</sup>. Migration research bodies said in October 2026 that many Bangladeshis in the Middle East work in construction in extreme daytime heat, which can damage the kidneys, brain and other organs, worsen breathing, heart, diabetes and kidney disease, and cause premature death <sup>[N244](#n244)</sup>.
+You work at most 8 hours a day and 48 a week (6 and 36 for Muslims in Ramadan), never over 12 a day in total <sup>[10](#o10), [27](#o27)</sup>, with a break of at least 30 minutes after 5 hours in a row <sup>[10](#o10)</sup>. From 15 June to 15 September, no private-sector work in direct sun from 12 noon to 3 pm; report a breach on 19911 or in the labour ministry's app (see [Where to complain](#where-to-complain)) <sup>[91](#o91), [92](#o92), [93](#o93)</sup>. Heat stroke (confusion, slurred speech, fainting, seizures, very high temperature, hot dry or drenched skin) kills if treatment is delayed: get emergency care, move the person into shade, take off outer clothing and cool them with water <sup>[N243](#n243)</sup>. Headache, nausea, dizziness, weakness and heavy sweating are heat exhaustion: get out of the heat, drink and get checked at a clinic <sup>[N243](#n243)</sup>. Migration research bodies said in October 2026 that many Bangladeshis in the Middle East work in construction in extreme daytime heat, which can damage the kidneys, brain and other organs, worsen breathing, heart, diabetes and kidney disease, and cause premature death <sup>[N244](#n244)</sup>.
 
 **Overtime**
 Overtime pays your full hourly wage plus half the basic hourly wage per extra hour; public-holiday work counts as overtime <sup>[10](#o10)</sup>.
@@ -1466,19 +1470,19 @@ Overtime pays your full hourly wage plus half the basic hourly wage per extra ho
 The employer gives housing and transport or allowances for them <sup>[10](#o10)</sup>; food only if the contract says so <sup>[27](#o27)</sup>. In August 2025 the adviser, Asif Nazrul, said he had seen migrant workers at one place in Saudi Arabia living in conditions worse than anyone lives in Bangladesh's worst slum <sup>[N102](#n102)</sup>. The workers killed in the 9 August 2026 fire at a Riyadh sofa factory were asleep in the factory, and its main gate was locked from outside so they could not get out, according to the uncle of one of them <sup>[N122](#n122)</sup>.
 
 **Health insurance**
-The employer must insure you, but the cover doesn't pay for serious illness, so go only if you are fit <sup>[10](#o10), [24](#o24)</sup>. Check your cover with the Council of Health Insurance's Insurance Information Inquiry at [chi.gov.sa](https://www.chi.gov.sa/en/ServicesDirectory/Pages/Eservices-CheckInsurance.aspx) <sup>[87](#o87)</sup>.
+The employer must insure you, but the cover doesn't pay for serious illness, so go only if you are fit <sup>[10](#o10), [24](#o24)</sup>. Check your cover with the Council of Health Insurance's Insurance Information Inquiry at [chi.gov.sa](https://www.chi.gov.sa/en/ServicesDirectory/Pages/Eservices-CheckInsurance.aspx) <sup>[94](#o94)</sup>.
 
 > **Need to know**
 > - Which number does the check ask for (iqama or passport)?
 > - What does the result show?
 
-If you aren't insured or the premium is taken from your pay, complain at [care.chi.gov.sa](https://care.chi.gov.sa/) (guest or account) with your details, the employer's contact details, what happened and scanned proof; it is handled within 15 working days without naming you to the employer <sup>[88 (2024)](#o88)</sup>.
+If you aren't insured or the premium is taken from your pay, complain at [care.chi.gov.sa](https://care.chi.gov.sa/) (guest or account) with your details, the employer's contact details, what happened and scanned proof; it is handled within 15 working days without naming you to the employer <sup>[95 (2024)](#o95)</sup>.
 
 <a id="your-passport-1"></a>
 
 #### 2.12.5 Your passport
 
-No employer may keep your passport or iqama, not even "for safekeeping"; the fine is SR 5,000, though sponsors still commonly do it <sup>[10](#o10), [N127 (2024)](#n127), [24](#o24)</sup>. To complain, call 19911 <sup>[79](#o79)</sup> or use the labour ministry's Beneficiary Page ([selfservice.hrsd.gov.sa](https://selfservice.hrsd.gov.sa/node/)) <sup>[10](#o10)</sup>: [hrsd.gov.sa](https://www.hrsd.gov.sa/en/ministry-services/services/client-page) > Contact Us > Beneficiary Page > Start the Service > log in with Nafath > Complaints > Add a Request; choose the sector and categories, fill in the fields, press Send <sup>[89 (2024)](#o89)</sup>. The page needs a ministry or Absher account, is free, answered within 5 days, and also in the ministry's app <sup>[90](#o90)</sup>.
+No employer may keep your passport or iqama, not even "for safekeeping"; the fine is SR 5,000, though sponsors still commonly do it <sup>[10](#o10), [N127 (2024)](#n127), [24](#o24)</sup>. To complain, call 19911 <sup>[86](#o86)</sup> or use the labour ministry's Beneficiary Page ([selfservice.hrsd.gov.sa](https://selfservice.hrsd.gov.sa/node/)) <sup>[10](#o10)</sup>: [hrsd.gov.sa](https://www.hrsd.gov.sa/en/ministry-services/services/client-page) > Contact Us > Beneficiary Page > Start the Service > log in with Nafath > Complaints > Add a Request; choose the sector and categories, fill in the fields, press Send <sup>[96 (2024)](#o96)</sup>. The page needs a ministry or Absher account, is free, answered within 5 days, and also in the ministry's app <sup>[97](#o97)</sup>.
 
 <a id="staying-long-term"></a>
 
@@ -1494,7 +1498,7 @@ You can stay as long as you have a contract and a valid iqama, which the employe
 
 #### 2.13.2 Pension
 
-There is no Saudi pension for foreign workers: GOSI, the Saudi social insurance agency, covers them only for work injuries <sup>[91](#o91)</sup>; you get end-of-service pay instead ([Leaving at the end of the job](#leaving-at-the-end-of-the-job)) <sup>[10](#o10)</sup>. On the Bangladesh side, the foreign minister told Bangladeshis in Madinah in June 2024 that the government had launched a special pension scheme for expatriates whose benefit even people aged 55 can take, and that offshore banking lets expatriates open dollar accounts easily <sup>[N245 (2024)](#n245)</sup>.
+There is no Saudi pension for foreign workers: GOSI, the Saudi social insurance agency, covers them only for work injuries <sup>[98](#o98)</sup>; you get end-of-service pay instead ([Leaving at the end of the job](#leaving-at-the-end-of-the-job)) <sup>[10](#o10)</sup>. On the Bangladesh side, the foreign minister told Bangladeshis in Madinah in June 2024 that the government had launched a special pension scheme for expatriates whose benefit even people aged 55 can take, and that offshore banking lets expatriates open dollar accounts easily <sup>[N245 (2024)](#n245)</sup>.
 
 > **Need to know**
 > - What is the expatriates' pension scheme called, what does it cost, and how does a worker in Saudi Arabia join it?
@@ -1505,9 +1509,9 @@ There is no Saudi pension for foreign workers: GOSI, the Saudi social insurance 
 
 **Passport.** To renew it at a Bangladesh mission:
 
-1. Book "E-Passport Service" on [passportriyadh.com/appointment](https://passportriyadh.com/appointment/), at the embassy in Riyadh or another city, with your name, phone and passport number <sup>[92](#o92)</sup>.
-2. Fill in the form online <sup>[93](#o93)</sup>.
-3. Bring your old passport and your NID or an online birth registration certificate in English <sup>[93](#o93)</sup>.
+1. Book "E-Passport Service" on [passportriyadh.com/appointment](https://passportriyadh.com/appointment/), at the embassy in Riyadh or another city, with your name, phone and passport number <sup>[99](#o99)</sup>.
+2. Fill in the form online <sup>[100](#o100)</sup>.
+3. Bring your old passport and your NID or an online birth registration certificate in English <sup>[100](#o100)</sup>.
 
 A worker's 48-page, 5-year e-passport costs SR 125 (SR 190 urgent), a 10-year one SR 210 <sup>[N246 (2024)](#n246)</sup>.
 
@@ -1520,7 +1524,7 @@ Renew before it runs low: an exit and re-entry visa needs your passport valid 90
 > - How do you pay?
 > - What is the Jeddah consulate's booking route?
 
-**NID.** If you are over 16 and never had one, fill in the form at [services.nidw.gov.bd](https://services.nidw.gov.bd/nid-pub/), then on the appointment date hand in the documents at the mission and give a photo, fingerprints, iris scan and signature <sup>[94](#o94)</sup>; missions in Saudi Arabia had begun NID registration by July 2025 <sup>[N248](#n248)</sup>. A mission can't correct an existing NID <sup>[94](#o94)</sup>.
+**NID.** If you are over 16 and never had one, fill in the form at [services.nidw.gov.bd](https://services.nidw.gov.bd/nid-pub/), then on the appointment date hand in the documents at the mission and give a photo, fingerprints, iris scan and signature <sup>[101](#o101)</sup>; missions in Saudi Arabia had begun NID registration by July 2025 <sup>[N248](#n248)</sup>. A mission can't correct an existing NID <sup>[101](#o101)</sup>.
 
 > **Need to know**
 > - How do you book NID registration at the Riyadh embassy or Jeddah consulate?
@@ -1579,7 +1583,7 @@ You must be in Saudi Arabia, with <sup>[30](#o30), [N140](#n140)</sup>:
 
 #### 2.13.6 Bringing your family
 
-Most new Bangladeshi labourers can't bring family to live: family residence is open only to a worker whose permit is graded skilled, and elementary jobs such as cleaners and labourers, the jobs most new Bangladeshi labourers do, are graded basic (the full rules, including the salary needed: see [Family residence](#family-residence)) <sup>[95](#o95), [82](#o82), [N9](#n9)</sup>. Any worker's family can visit for up to 90 days (conditions: see [Family visit visa](#family-visit-visa)) <sup>[96](#o96)</sup>. Each work permit is graded High-skilled, Skilled or Basic on the employer's Qiwa account; you can ask for a wrong grade to be corrected, which depends on the job title in your Qiwa contract being right <sup>[82](#o82)</sup>.
+Most new Bangladeshi labourers can't bring family to live: family residence is open only to a worker whose permit is graded skilled, and elementary jobs such as cleaners and labourers, the jobs most new Bangladeshi labourers do, are graded basic (the full rules, including the salary needed: see [Family residence](#family-residence)) <sup>[102](#o102), [89](#o89), [N9](#n9)</sup>. Any worker's family can visit for up to 90 days (conditions: see [Family visit visa](#family-visit-visa)) <sup>[103](#o103)</sup>. Each work permit is graded High-skilled, Skilled or Basic on the employer's Qiwa account; you can ask for a wrong grade to be corrected, which depends on the job title in your Qiwa contract being right <sup>[89](#o89)</sup>.
 
 > **Need to know**
 > - Can a worker see their own grade?
@@ -1613,7 +1617,7 @@ Most new Bangladeshi labourers can't bring family to live: family residence is o
 
 #### 2.14.1 Driving
 
-If you cause a crash that kills someone, the family can claim blood money (diya): a Riyadh court ordered an uninsured foreign driver to pay SR 300,000 per person killed and kept him in prison until he paid <sup>[N263 (2012)](#n263)</sup>. Compulsory motor insurance pays victims up to SR 10 million, but the insurer can take that money back from a driver without the right class of licence or with an expired one <sup>[97 (2020)](#o97)</sup>.
+If you cause a crash that kills someone, the family can claim blood money (diya): a Riyadh court ordered an uninsured foreign driver to pay SR 300,000 per person killed and kept him in prison until he paid <sup>[N263 (2012)](#n263)</sup>. Compulsory motor insurance pays victims up to SR 10 million, but the insurer can take that money back from a driver without the right class of licence or with an expired one <sup>[104 (2020)](#o104)</sup>.
 
 **Cases**
 
@@ -1629,7 +1633,7 @@ If you cause a crash that kills someone, the family can claim blood money (diya)
 
 #### 2.14.2 If you or a relative is arrested
 
-**If you are arrested.** The court provides an interpreter, but you can't choose your own <sup>[N258](#n258)</sup>. Saudi Arabia's Law of Criminal Procedure, which Prothom Alo dates to 2013, gives a defendant the right to legal assistance during investigation and trial and prohibits torture <sup>[N86](#n86)</sup>. Bangladesh and Saudi Arabia are both parties to the Vienna Convention on Consular Relations, under whose Article 36 the detaining country must, at the prisoner's request, inform the prisoner's consulate without delay and allow consular assistance; it was not clear whether the two Bangladeshis executed in 2026 had asked <sup>[N261](#n261)</sup>. Don't count on the embassy knowing about your case: Saudi authorities may not tell it, even about a death sentence, even one carried out <sup>[N258](#n258)</sup>, and no lawyer was arranged for the two Bangladeshis executed in 2026 <sup>[N268](#n268)</sup>. The embassy's labour wing line is 8001000125 <sup>[80](#o80)</sup>.
+**If you are arrested.** The court provides an interpreter, but you can't choose your own <sup>[N258](#n258)</sup>. Saudi Arabia's Law of Criminal Procedure, which Prothom Alo dates to 2013, gives a defendant the right to legal assistance during investigation and trial and prohibits torture <sup>[N86](#n86)</sup>. Bangladesh and Saudi Arabia are both parties to the Vienna Convention on Consular Relations, under whose Article 36 the detaining country must, at the prisoner's request, inform the prisoner's consulate without delay and allow consular assistance; it was not clear whether the two Bangladeshis executed in 2026 had asked <sup>[N261](#n261)</sup>. Don't count on the embassy knowing about your case: Saudi authorities may not tell it, even about a death sentence, even one carried out <sup>[N258](#n258)</sup>, and no lawyer was arranged for the two Bangladeshis executed in 2026 <sup>[N268](#n268)</sup>. The embassy's labour wing line is 8001000125 <sup>[87](#o87)</sup>.
 
 **What happens in practice.** In cases of foreigners facing death sentences, ESOHR documented no professional interpreters, no legal aid, defendants not understanding the proceedings and no effective chance to defend themselves; prisoners said death-row inmates were briefly isolated and cut off before being taken suddenly for execution <sup>[N255](#n255)</sup>. ESOHR also found that death-row prisoners in Khamis Mushait, Najran and Tabuk prisons often did not know when their sentence was upheld or their pardon plea rejected <sup>[N86](#n86)</sup>. Amnesty International found (July 2025) that many of 25 foreigners convicted of drug offences went through the system alone, did not understand or did not receive the court papers and charges, got no consular help, and gave confessions without adequate interpreters or lawyers <sup>[N86](#n86)</sup>.
 
@@ -1638,7 +1642,7 @@ If you cause a crash that kills someone, the family can claim blood money (diya)
 
 **A case.** Shakil Mia (28) of Kishoreganj went to Saudi Arabia in 2019 on borrowed money through Altab Recruiting Agency of Banani, Dhaka, left his workplace because of complications with his employer over his iqama, and was arrested by Saudi police while working illegally and jailed, his uncle said <sup>[N269](#n269)</sup>. From jail he told his family he needed about Tk 2 lakh for bail to come home, and his father said they borrowed and sent about Tk 1.8 lakh to a lawyer in Saudi Arabia; Shakil died in custody on 15 May 2026 after, his family said, an air conditioner exploded and the smoke left him unable to breathe <sup>[N269](#n269)</sup>.
 
-**If a relative or friend is arrested.** Report it to the labour wing, either on its online form, choosing the jail problem type, describing it in Bangla or English and attaching the person's iqama and passport copies <sup>[56](#o56)</sup>, or on 8001000125 <sup>[80](#o80)</sup>. Ask the mission for legal help; neither family of the two executed in 2026 had done so <sup>[N258](#n258)</sup>. In October 2026 the Jeddah consulate wrote to the Saudi ministry about two Bangladeshis whose families had reported that security forces arrested them without the families knowing why or where <sup>[N270](#n270)</sup>.
+**If a relative or friend is arrested.** Report it to the labour wing, either on its online form, choosing the jail problem type, describing it in Bangla or English and attaching the person's iqama and passport copies <sup>[63](#o63)</sup>, or on 8001000125 <sup>[87](#o87)</sup>. Ask the mission for legal help; neither family of the two executed in 2026 had done so <sup>[N258](#n258)</sup>. In October 2026 the Jeddah consulate wrote to the Saudi ministry about two Bangladeshis whose families had reported that security forces arrested them without the families knowing why or where <sup>[N270](#n270)</sup>.
 
 **Calls and notice.** Nazrul Islam, one of the two executed in 2026, was arrested about eight months after arriving; his family learned of it a month later, he could phone his parents for one to two minutes about once a month from prison, and on the day of execution someone from Saudi Arabia phoned the family to tell them <sup>[N176](#n176)</sup>. Saudi law has no clear rule on advance notice of an execution to the prisoner or family: families told Amnesty International that at most the prisoner can phone 24 hours before, and many learned of the execution from other prisoners' calls or from the media after the interior ministry announced it <sup>[N86](#n86)</sup>.
 
@@ -1686,12 +1690,12 @@ If you cause a crash that kills someone, the family can claim blood money (diya)
 
 #### 2.15.1 If you aren't paid
 
-File within 12 months <sup>[98](#o98)</sup>. You can claim unpaid wages, overtime, leave pay and end-of-service pay. Act in this order.
+File within 12 months <sup>[105](#o105)</sup>. You can claim unpaid wages, overtime, leave pay and end-of-service pay. Act in this order.
 
 1. <a id="if-you-arent-paid-item-1"></a>**Collect proof:** your Qiwa contract, bank statements, payslips, messages about pay, and a list of missing months and amounts <sup>[N278](#n278), [10](#o10)</sup>. Sign nothing saying you were paid <sup>[10](#o10)</sup>.
 
 2. <a id="if-you-arent-paid-item-2"></a>**File a friendly-settlement claim with the labour ministry.** Every wage claim starts here; unsettled claims go to the labour court <sup>[10](#o10), [33 (2024)](#o33)</sup>. Claims recover money slowly, and wage-theft victims are rarely paid, sometimes only after years <sup>[N279](#n279)</sup>.
-   You'll need <sup>[33 (2024)](#o33), [99 (2024)](#o99), [98](#o98)</sup>:
+   You'll need <sup>[33 (2024)](#o33), [106 (2024)](#o106), [105](#o105)</sup>:
 
    - your iqama number;
    - a phone for SMS codes (a Bangladeshi number can be added);
@@ -1700,18 +1704,18 @@ File within 12 months <sup>[98](#o98)</sup>. You can claim unpaid wages, overtim
    - each claim with months and amounts;
    - proof as PDF, JPG, JPEG, TIF or PNG files up to 5 MB each.
 
-   1. On the [Friendly Settlement service page](https://www.hrsd.gov.sa/en/ministry-services/services/269970) press Start Service and log in to the Individual Portal <sup>[98](#o98), [33 (2024)](#o33), [99 (2024)](#o99)</sup>.
-   2. Choose Amicable Settlement Lawsuit Filing, check your details, pick your employer (or Another Establishment to type it), enter the job details and the settlement office for your city, add each claim with its amount, attach proof, tick the declaration and press Submit Claim <sup>[33 (2024)](#o33), [98](#o98)</sup>. Keep it short, with dates, amounts and a list of attachments <sup>[N278](#n278)</sup>. Template: "I worked for [company] as [job] from [date]. My contract wage is SR [amount] a month. I have not been paid for [months], a total of SR [amount]. I ask for these wages to be paid. Attached: contract, bank statements, messages." You get a claim number at once and the review result by SMS within 48 hours <sup>[99 (2024)](#o99)</sup>. Settlement is meant to take 21 working days <sup>[33 (2024)](#o33)</sup>.
-   3. Join the session by Webex video call and show your iqama; there is no interpreter for non-Arabic speakers <sup>[99 (2024)](#o99)</sup>. The settlement service is offered in Arabic, English and Urdu <sup>[98](#o98)</sup>. If you miss it the claim is dismissed, but you can reopen it from My Claims within 21 working days <sup>[33 (2024)](#o33), [99 (2024)](#o99)</sup>. If the employer doesn't come, its services are suspended and a new date is set; if it keeps not coming, you can move employer without its consent and the claim goes to court <sup>[33 (2024)](#o33)</sup>. An attorney, including an embassy attorney, can file the claim for you with a power of attorney number <sup>[99 (2024)](#o99)</sup>.
+   1. On the [Friendly Settlement service page](https://www.hrsd.gov.sa/en/ministry-services/services/269970) press Start Service and log in to the Individual Portal <sup>[105](#o105), [33 (2024)](#o33), [106 (2024)](#o106)</sup>.
+   2. Choose Amicable Settlement Lawsuit Filing, check your details, pick your employer (or Another Establishment to type it), enter the job details and the settlement office for your city, add each claim with its amount, attach proof, tick the declaration and press Submit Claim <sup>[33 (2024)](#o33), [105](#o105)</sup>. Keep it short, with dates, amounts and a list of attachments <sup>[N278](#n278)</sup>. Template: "I worked for [company] as [job] from [date]. My contract wage is SR [amount] a month. I have not been paid for [months], a total of SR [amount]. I ask for these wages to be paid. Attached: contract, bank statements, messages." You get a claim number at once and the review result by SMS within 48 hours <sup>[106 (2024)](#o106)</sup>. Settlement is meant to take 21 working days <sup>[33 (2024)](#o33)</sup>.
+   3. Join the session by Webex video call and show your iqama; there is no interpreter for non-Arabic speakers <sup>[106 (2024)](#o106)</sup>. The settlement service is offered in Arabic, English and Urdu <sup>[105](#o105)</sup>. If you miss it the claim is dismissed, but you can reopen it from My Claims within 21 working days <sup>[33 (2024)](#o33), [106 (2024)](#o106)</sup>. If the employer doesn't come, its services are suspended and a new date is set; if it keeps not coming, you can move employer without its consent and the claim goes to court <sup>[33 (2024)](#o33)</sup>. An attorney, including an embassy attorney, can file the claim for you with a power of attorney number <sup>[106 (2024)](#o106)</sup>.
    4. If settled, print the settlement report from My Lawsuits <sup>[33 (2024)](#o33)</sup>; if not, the claim goes to the labour court on Najiz, the Justice Ministry's online court system <sup>[10](#o10), [33 (2024)](#o33)</sup>.
 
    > **Need to know**
    > - How does a foreign worker first create the Individual Portal login (Nafath or Absher)?
-   > - Does filing cost SR 0 or SR 100 <sup>[98](#o98), [33 (2024)](#o33)</sup>?
+   > - Does filing cost SR 0 or SR 100 <sup>[105](#o105), [33 (2024)](#o33)</sup>?
    > - May an interpreter or the labour wing join the session?
    > - How do you enforce a settlement the employer ignores?
 
-3. <a id="if-you-arent-paid-item-3"></a>**At the same time, ask the Bangladesh Embassy's labour wing for help.** It advises workers in disputes and goes to the labour court with them <sup>[62](#o62)</sup>. Call free on 8001000125 in Saudi Arabia or 0114195300 (extensions 401-403), or email counselorriyadh@probashi.gov.bd or labourwing.riyadh@yahoo.com <sup>[80](#o80)</sup>. Or use its [online service request form](https://www.bangladeshembassy.org.sa/srspub/): name, mobile, city, iqama and passport numbers, the problem type (for wages, the housing, food and wage one), a description in Bangla or English, and copies of your iqama and passport <sup>[56](#o56)</sup>. Template: "I am [name], iqama [number], working for [company] in [city]. I have not been paid since [month]. I have filed a friendly-settlement claim, number [number]. Please help me with the hearing." Office: 8039 Dareen Street, Diplomatic Quarter, Riyadh <sup>[62](#o62)</sup>.
+3. <a id="if-you-arent-paid-item-3"></a>**At the same time, ask the Bangladesh Embassy's labour wing for help.** It advises workers in disputes and goes to the labour court with them <sup>[69](#o69)</sup>. Call free on 8001000125 in Saudi Arabia or 0114195300 (extensions 401-403), or email counselorriyadh@probashi.gov.bd or labourwing.riyadh@yahoo.com <sup>[87](#o87)</sup>. Or use its [online service request form](https://www.bangladeshembassy.org.sa/srspub/): name, mobile, city, iqama and passport numbers, the problem type (for wages, the housing, food and wage one), a description in Bangla or English, and copies of your iqama and passport <sup>[63](#o63)</sup>. Template: "I am [name], iqama [number], working for [company] in [city]. I have not been paid since [month]. I have filed a friendly-settlement claim, number [number]. Please help me with the hearing." Office: 8039 Dareen Street, Diplomatic Quarter, Riyadh <sup>[69](#o69)</sup>.
 
    > **Need to know**
    > - What are its office hours?
@@ -1724,17 +1728,17 @@ File within 12 months <sup>[98](#o98)</sup>. You can claim unpaid wages, overtim
    > **Need to know**
    > - Which firm did the ministry appoint in Saudi Arabia, and how does a worker reach it?
 
-4. <a id="if-you-arent-paid-item-4"></a>**From Bangladesh, a relative can ask the government to act.** Send the Ministry of Expatriates' Welfare (Welfare-1 branch, saswelfare@probashi.gov.bd, 02-41030251) a short application saying what happened and the wages, allowances or insurance owed, with <sup>[70](#o70)</sup>:
+4. <a id="if-you-arent-paid-item-4"></a>**From Bangladesh, a relative can ask the government to act.** Send the Ministry of Expatriates' Welfare (Welfare-1 branch, saswelfare@probashi.gov.bd, 02-41030251) a short application saying what happened and the wages, allowances or insurance owed, with <sup>[77](#o77)</sup>:
 
    - copies of your passport, iqama and BMET smart card;
    - your Saudi ID number;
    - the employer's name and full address.
 
-   It is free, and within 7 working days the ministry asks the labour wing and the Wage Earners' Welfare Board to act <sup>[70](#o70)</sup>. Template: "My [brother], [name], passport [number], works for [company], [address], Saudi Arabia. He has not been paid since [month]; SR [amount] is owed. Copies attached. Please ask the labour wing in Riyadh to recover his wages." If nothing happens, contact the head of its Mission and Welfare wing: 02-41030219, 01711427769, adsmission@probashi.gov.bd <sup>[70](#o70)</sup>. OKUP (01842773300) gives free legal advice and helps families take cases <sup>[N280](#n280)</sup>.
+   It is free, and within 7 working days the ministry asks the labour wing and the Wage Earners' Welfare Board to act <sup>[77](#o77)</sup>. Template: "My [brother], [name], passport [number], works for [company], [address], Saudi Arabia. He has not been paid since [month]; SR [amount] is owed. Copies attached. Please ask the labour wing in Riyadh to recover his wages." If nothing happens, contact the head of its Mission and Welfare wing: 02-41030219, 01711427769, adsmission@probashi.gov.bd <sup>[77](#o77)</sup>. OKUP (01842773300) gives free legal advice and helps families take cases <sup>[N280](#n280)</sup>.
 
-5. <a id="if-you-arent-paid-item-5"></a>**If the whole company has stopped paying, claim wage insurance.** It pays only when the employer hasn't paid 80% or more of its workers for over 6 months, after friendly settlement <sup>[100 (2024)](#o100)</sup>: up to 6 months' unpaid wages at your Qiwa contract rate and up to SR 1,000 for a ticket home, at most SR 17,500, not end-of-service pay <sup>[100 (2024)](#o100)</sup>. You can claim in Saudi Arabia, even after changing employer <sup>[100 (2024)](#o100)</sup>; domestic, seasonal, temporary and farm workers aren't covered <sup>[100 (2024)](#o100)</sup>.
+5. <a id="if-you-arent-paid-item-5"></a>**If the whole company has stopped paying, claim wage insurance.** It pays only when the employer hasn't paid 80% or more of its workers for over 6 months, after friendly settlement <sup>[107 (2024)](#o107)</sup>: up to 6 months' unpaid wages at your Qiwa contract rate and up to SR 1,000 for a ticket home, at most SR 17,500, not end-of-service pay <sup>[107 (2024)](#o107)</sup>. You can claim in Saudi Arabia, even after changing employer <sup>[107 (2024)](#o107)</sup>; domestic, seasonal, temporary and farm workers aren't covered <sup>[107 (2024)](#o107)</sup>.
 
-   You'll need <sup>[100 (2024)](#o100)</sup>:
+   You'll need <sup>[107 (2024)](#o107)</sup>:
 
    - the claim form and declaration;
    - proof of the last wage received;
@@ -1743,10 +1747,10 @@ File within 12 months <sup>[98](#o98)</sup>. You can claim unpaid wages, overtim
    - your iqama copy;
    - your final exit visa, for the ticket.
 
-   1. Check your cover with your iqama number at [labor.aletihad.sa](https://labor.aletihad.sa/), run by the insurer Al-Etihad Cooperative Insurance (free phone 800 3040 110) <sup>[100 (2024)](#o100), [101](#o101)</sup>.
-   2. Claim in its Worker Portal (Submit Claim) with your iqama or border number and mobile, saying whether you have left Saudi Arabia <sup>[101](#o101)</sup>.
-   3. You or a legal representative send the documents listed under You'll need above <sup>[100 (2024)](#o100)</sup>.
-   4. The employer has 10 working days to object <sup>[100 (2024)](#o100)</sup>.
+   1. Check your cover with your iqama number at [labor.aletihad.sa](https://labor.aletihad.sa/), run by the insurer Al-Etihad Cooperative Insurance (free phone 800 3040 110) <sup>[107 (2024)](#o107), [108](#o108)</sup>.
+   2. Claim in its Worker Portal (Submit Claim) with your iqama or border number and mobile, saying whether you have left Saudi Arabia <sup>[108](#o108)</sup>.
+   3. You or a legal representative send the documents listed under You'll need above <sup>[107 (2024)](#o107)</sup>.
+   4. The employer has 10 working days to object <sup>[107 (2024)](#o107)</sup>.
 
    Most wage-theft cases fall outside these rules <sup>[N279](#n279)</sup>.
 
@@ -1766,7 +1770,7 @@ Huroob ("running away") is a Qiwa report that you stopped coming to work: your s
 
 These are the rules for company workers on Qiwa; for a domestic worker, see [Work visa: domestic worker](#work-visa-domestic-worker), If something goes wrong.
 
-1. <a id="if-your-employer-reports-you-absent-huroob-item-1"></a>**Check your status often** on your Absher dashboard ("Absent from Work" or blocked services) <sup>[N202](#n202)</sup> or, with your iqama number or passport number and nationality, on the ministry's [expatriate employee inquiry](https://es.hrsd.gov.sa/services/inquiry/nonsaudiempinquiry.aspx) <sup>[102](#o102)</sup>. The SMS alert may not arrive if your number isn't linked to the government system <sup>[32 (2022)](#o32), [N127 (2024)](#n127)</sup>.
+1. <a id="if-your-employer-reports-you-absent-huroob-item-1"></a>**Check your status often** on your Absher dashboard ("Absent from Work" or blocked services) <sup>[N202](#n202)</sup> or, with your iqama number or passport number and nationality, on the ministry's [expatriate employee inquiry](https://es.hrsd.gov.sa/services/inquiry/nonsaudiempinquiry.aspx) <sup>[109](#o109)</sup>. The SMS alert may not arrive if your number isn't linked to the government system <sup>[32 (2022)](#o32), [N127 (2024)](#n127)</sup>.
 2. <a id="if-your-employer-reports-you-absent-huroob-item-2"></a>**Within 60 days, move or leave:** transfer on Qiwa if you have been in Saudi Arabia over 12 months, or issue yourself a final exit visa on Absher and go home <sup>[32 (2022)](#o32), [N283](#n283)</sup>. Do nothing and you stay "absent" and illegal, and leaving that way brings a 3-5 year re-entry ban <sup>[32 (2022)](#o32), [N151](#n151)</sup>. A final exit visa needs <sup>[30](#o30)</sup>:
 
    - you in Saudi Arabia;
@@ -1782,7 +1786,7 @@ These are the rules for company workers on Qiwa; for a domestic worker, see [Wor
    > - How long is a worker's own final exit visa valid?
 
 3. <a id="if-your-employer-reports-you-absent-huroob-item-3"></a>**After 60 days,** if you have been in Saudi Arabia over 12 months, a new employer can still move you on Qiwa, paying overdue permit fees <sup>[N282](#n282), [N284](#n284)</sup>; otherwise apply to the embassy's Special Exit Programme (who it covers and how: see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[9](#o9)</sup>.
-4. <a id="if-your-employer-reports-you-absent-huroob-item-4"></a>**If the report is false:** employers file false huroob reports to exploit workers; the burden of proof is on you, and some workers are asked for bribes to withdraw it <sup>[N150 (2022)](#n150)</sup>. Tell the labour wing on its online form (see [If you aren't paid, item 3: At the same time, ask the Bangladesh Embassy's labour wing for help](#if-you-arent-paid-item-3)), choosing the huroob problem type, or the court or jail type if you are also accused of a crime <sup>[56](#o56)</sup>.
+4. <a id="if-your-employer-reports-you-absent-huroob-item-4"></a>**If the report is false:** employers file false huroob reports to exploit workers; the burden of proof is on you, and some workers are asked for bribes to withdraw it <sup>[N150 (2022)](#n150)</sup>. Tell the labour wing on its online form (see [If you aren't paid, item 3: At the same time, ask the Bangladesh Embassy's labour wing for help](#if-you-arent-paid-item-3)), choosing the huroob problem type, or the court or jail type if you are also accused of a crime <sup>[63](#o63)</sup>.
 
    > **Need to know**
    > - Can friendly settlement or the labour court cancel a false report?
@@ -1796,14 +1800,14 @@ Anyone offering to remove a huroob for a fee is a scammer; a real change shows o
 
 Which route takes which problem:
 
-- **A right broken at work** (hours, heat, housing, leave): report it in the labour ministry's (Ministry of Human Resources and Social Development) app, on Google Play and the App Store, or in Tawakkalna, the Saudi government app: service Reporting Violations of Labor Regulations, sign in with Absher, pick the report type, give the workplace location, company details and proof; it is free, the ministry acts within 3 days and the status shows in the app <sup>[86](#o86)</sup>.
+- **A right broken at work** (hours, heat, housing, leave): report it in the labour ministry's (Ministry of Human Resources and Social Development) app, on Google Play and the App Store, or in Tawakkalna, the Saudi government app: service Reporting Violations of Labor Regulations, sign in with Absher, pick the report type, give the workplace location, company details and proof; it is free, the ministry acts within 3 days and the status shows in the app <sup>[93](#o93)</sup>.
 - **Money owed:** friendly settlement ([If you aren't paid](#if-you-arent-paid)) <sup>[10](#o10)</sup>.
-- **Help from Bangladesh's own officials:** the embassy labour wing, free on 8001000125 or through its online form ([If you aren't paid, item 3: At the same time, ask the Bangladesh Embassy's labour wing for help](#if-you-arent-paid-item-3)) <sup>[80](#o80), [56](#o56)</sup>.
-- **No iqama, or questions about your rights:** the ministry help line 19911, Sunday to Thursday 8 am to 5 pm, Arabic and English <sup>[103 (2024)](#o103), [24](#o24)</sup>.
-- **No health insurance, or the premium taken from your pay:** care.chi.gov.sa (see Housing, food and health care) <sup>[88 (2024)](#o88)</sup>.
+- **Help from Bangladesh's own officials:** the embassy labour wing, free on 8001000125 or through its online form ([If you aren't paid, item 3: At the same time, ask the Bangladesh Embassy's labour wing for help](#if-you-arent-paid-item-3)) <sup>[87](#o87), [63](#o63)</sup>.
+- **No iqama, or questions about your rights:** the ministry help line 19911, Sunday to Thursday 8 am to 5 pm, Arabic and English <sup>[110 (2024)](#o110), [24](#o24)</sup>.
+- **No health insurance, or the premium taken from your pay:** care.chi.gov.sa (see Housing, food and health care) <sup>[95 (2024)](#o95)</sup>.
 - **Passport or iqama kept by the employer:** the Beneficiary Page (see [Your passport](#your-passport-1)) <sup>[10](#o10)</sup>.
 - **A false absence report:** see ["If your employer reports you absent (huroob)"](#if-your-employer-reports-you-absent-huroob).
-- **A woman who needs a safe place to stay:** the labour wings run safe homes for women in Riyadh, Jeddah and Madinah, with the Wage Earners' Welfare Board paying staff, food and treatment; a worker or her family applies, free, through the district administration's probashi kallyan (expatriate welfare) branch, the DEMO or directly to the Board, which writes to the embassy <sup>[104 (2024)](#o104), [77](#o77)</sup>. In September 2026 the state minister for expatriates' welfare, Md Nurul Haque, said a safe home runs in Saudi Arabia <sup>[N116](#n116)</sup>, and in the same month parliament was told there are two safe homes in Saudi Arabia <sup>[N83](#n83)</sup>. On the Saudi side, the government had tasked an organisation called Sakan with housing and legal help for foreign workers in difficulty, stopped its funding in 2023, and now has another organisation, Samasco, do this work, the labour ministry's spokesperson told the New York Times; three Kenyan women in a Samasco shelter said they would not be allowed home unless each paid USD 400, and Samasco did not respond <sup>[N117](#n117)</sup>.
+- **A woman who needs a safe place to stay:** the labour wings run safe homes for women in Riyadh, Jeddah and Madinah, with the Wage Earners' Welfare Board paying staff, food and treatment; a worker or her family applies, free, through the district administration's probashi kallyan (expatriate welfare) branch, the DEMO or directly to the Board, which writes to the embassy <sup>[111 (2024)](#o111), [84](#o84)</sup>. In September 2026 the state minister for expatriates' welfare, Md Nurul Haque, said a safe home runs in Saudi Arabia <sup>[N116](#n116)</sup>, and in the same month parliament was told there are two safe homes in Saudi Arabia <sup>[N83](#n83)</sup>. On the Saudi side, the government had tasked an organisation called Sakan with housing and legal help for foreign workers in difficulty, stopped its funding in 2023, and now has another organisation, Samasco, do this work, the labour ministry's spokesperson told the New York Times; three Kenyan women in a Samasco shelter said they would not be allowed home unless each paid USD 400, and Samasco did not respond <sup>[N117](#n117)</sup>.
 
 **Inspections.** In May 2024 an assistant deputy minister at the labour ministry, Faisal Al-Dafayan, told the Bangladesh embassy that the ministry had recently appointed 1,200 labour inspectors to act on workers' complaints, and that they resolved about 10 lakh complaints in 2023 <sup>[N74 (2024)](#n74)</sup>.
 
@@ -1826,11 +1830,11 @@ You'll need:
 - any earlier complaints against them <sup>[44](#o44)</sup>;
 - proof such as receipts and the contract <sup>[1](#o1)</sup>.
 
-1. <a id="if-an-agency-broker-or-relative-takes-your-money-item-1"></a>**File online** on OEP's complaint system (BMET's "online complaint" link goes to employee.oep.gov.bd); you or your family can upload documents and follow progress <sup>[N178](#n178), [105](#o105)</sup>.
+1. <a id="if-an-agency-broker-or-relative-takes-your-money-item-1"></a>**File online** on OEP's complaint system (BMET's "online complaint" link goes to employee.oep.gov.bd); you or your family can upload documents and follow progress <sup>[N178](#n178), [112](#o112)</sup>.
 2. <a id="if-an-agency-broker-or-relative-takes-your-money-item-2"></a>**Or on paper:** fill in BMET's [complaint form (Form Ka)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/fe647f3d68c14792a15f496990376a8a.PDF) with the reason and what happened, sign or thumbprint it, and hand it with copies of your proof to BMET (89/2 Kakrail, Dhaka-1000), your DEMO, or the Bangladesh Embassy's labour wing if abroad <sup>[44](#o44), [22](#o22)</sup>.
 3. <a id="if-an-agency-broker-or-relative-takes-your-money-item-3"></a>**No action in 30 working days:** write to BMET's complaint officer, the Director (Employment), diremi@bmet.gov.bd, 01711111544, who has 3 months <sup>[1](#o1)</sup>.
 4. <a id="if-an-agency-broker-or-relative-takes-your-money-item-4"></a>**Then** appeal to the Secretary, Ministry of Expatriates' Welfare, secretary@probashi.gov.bd, 02-41030444 (+880 2 41030444 from abroad), who has 1 month; then [grs.gov.bd](https://www.grs.gov.bd/), 3 months <sup>[1](#o1)</sup>.
-5. <a id="if-an-agency-broker-or-relative-takes-your-money-item-5"></a>**Or go to the ministry directly:** its Enforcement-2 branch, sasenforcement@probashi.gov.bd or 02-41030255, with an application, proof, your full address and the agency's name, RL number and address; free, action within 3-5 working days, settlement meant within 30 working days <sup>[70](#o70)</sup>. Hotline 16135, or +880 9610102030 from abroad <sup>[22](#o22)</sup>.
+5. <a id="if-an-agency-broker-or-relative-takes-your-money-item-5"></a>**Or go to the ministry directly:** its Enforcement-2 branch, sasenforcement@probashi.gov.bd or 02-41030255, with an application, proof, your full address and the agency's name, RL number and address; free, action within 3-5 working days, settlement meant within 30 working days <sup>[77](#o77)</sup>. Hotline 16135, or +880 9610102030 from abroad <sup>[22](#o22)</sup>.
 
 **Free legal help:** OKUP (Ovibashi Karmi Unnayan Program, a migrant workers' organisation), 01842773300, gives legal advice and helps file a case <sup>[N280](#n280)</sup>.
 
@@ -1838,19 +1842,19 @@ You'll need:
 > - What is the menu path to OEP's complaint form?
 > - Does a paper complaint get a receipt or complaint number?
 > - How do you follow up a paper complaint?
-> - Does IOM in Dhaka take up individual complaints (the ILO doesn't <sup>[106](#o106)</sup>)?
+> - Does IOM in Dhaka take up individual complaints (the ILO doesn't <sup>[113](#o113)</sup>)?
 
-**If the relative cheats you, call the government legal aid helpline 16699 before going to the thana (police station)** <sup>[107](#o107)</sup>. The law reaches the relative, but it can reach you too. Section 31 of the Overseas Employment and Migrants Act 2013 (OEMA) makes it a crime for any person, not only an agency, to take money with a false promise of a job abroad or to keep a migrant's passport or visa: up to 5 years and a fine of at least Tk 1 lakh <sup>[108 (2013)](#o108)</sup>. These offences are cognisable, non-bailable and can't be settled privately <sup>[109 (2013)](#o109)</sup>. But section 33 makes buying or selling a visa inside Bangladesh an offence for any person, 2 to 7 years' rigorous imprisonment and at least Tk 3 lakh, so a worker who paid for a visa can be accused too, and the seller will say so <sup>[110](#o110)</sup>.
+**If the relative cheats you, call the government legal aid helpline 16699 before going to the thana (police station)** <sup>[114](#o114)</sup>. The law reaches the relative, but it can reach you too. Section 31 of the Overseas Employment and Migrants Act 2013 (OEMA) makes it a crime for any person, not only an agency, to take money with a false promise of a job abroad or to keep a migrant's passport or visa: up to 5 years and a fine of at least Tk 1 lakh <sup>[115 (2013)](#o115)</sup>. These offences are cognisable, non-bailable and can't be settled privately <sup>[116 (2013)](#o116)</sup>. But section 33 makes buying or selling a visa inside Bangladesh an offence for any person, 2 to 7 years' rigorous imprisonment and at least Tk 3 lakh, so a worker who paid for a visa can be accused too, and the seller will say so <sup>[117](#o117)</sup>.
 
 All of these routes can run at once:
 
-- **Free legal help first.** OEMA gives people cheated in the name of migration a right to legal aid <sup>[111 (2013)](#o111)</sup>. Call the government legal aid helpline 16699 (from abroad +8809612316699) <sup>[107](#o107), [112](#o112)</sup>, or apply at the District Legal Aid Office in the district judge court building <sup>[N285 (2023)](#n285)</sup>, which also mediates fraud and money disputes free for people earning up to Tk 1 lakh a year <sup>[N285 (2023)](#n285)</sup>. OKUP, 01842773300, helps families file cases <sup>[N280](#n280)</sup>.
+- **Free legal help first.** OEMA gives people cheated in the name of migration a right to legal aid <sup>[118 (2013)](#o118)</sup>. Call the government legal aid helpline 16699 (from abroad +8809612316699) <sup>[114](#o114), [119](#o119)</sup>, or apply at the District Legal Aid Office in the district judge court building <sup>[N285 (2023)](#n285)</sup>, which also mediates fraud and money disputes free for people earning up to Tk 1 lakh a year <sup>[N285 (2023)](#n285)</sup>. OKUP, 01842773300, helps families file cases <sup>[N280](#n280)</sup>.
 - **Name the people in Bangladesh who took the money.** When the relative lives in Saudi Arabia, his family at home usually received the payment, as with the Banshkhali man's wife and the Bishwanath family <sup>[N200](#n200), [N195](#n195)</sup>. Complain against each person named on the bank and bKash records, not only the man abroad <sup>[N200](#n200)</sup>.
 - **Village salish (সালিস) or the Union Parishad chairman.** Most families go here first, and it rarely returns the money: in Natore a salish ordered the man to repay Tk 1 lakh to each family, a fraction of what they paid, and he ignored it; in Bishwanath the accused ignored three notices, and the chairman certified the victims to go to court <sup>[N208 (2023)](#n208), [N195](#n195)</sup>. BRAC's migration programme runs social arbitration instead, where volunteers and local leaders press the broker to repay <sup>[N286](#n286)</sup>.
-- **Village court (গ্রাম আদালত)** at the Union Parishad, for money owed under an agreement, receipt or other document, up to Tk 3 lakh since 2024: apply on Form 1 with a Tk 20 fee <sup>[113 (2024)](#o113), [N287](#n287)</sup>.
-- **Complain to BMET or the ministry against the relative by name.** Section 41 lets anyone harmed complain against any person, not only an agency; the inquiry is meant to take 30 working days, and section 43 lets the government recover the money and pay it to you <sup>[114 (2013)](#o114), [115 (2013)](#o115)</sup>. Use the agency complaint route (["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money), items 1-5), giving the person's name, age, parents' names and address <sup>[44](#o44)</sup>. BMET settled 2,054 complaints and recovered nearly Tk 9.92 crore in 2025 <sup>[N288](#n288)</sup>, but it pays on the official cost of the job, the legal maximum of Tk 1.65 lakh (see [The legal maximum and what people really pay](#the-legal-maximum-and-what-people-really-pay)), rather than what you paid, and can't enforce its decision <sup>[N8](#n8), [N188 (2019)](#n188)</sup>.
+- **Village court (গ্রাম আদালত)** at the Union Parishad, for money owed under an agreement, receipt or other document, up to Tk 3 lakh since 2024: apply on Form 1 with a Tk 20 fee <sup>[120 (2024)](#o120), [N287](#n287)</sup>.
+- **Complain to BMET or the ministry against the relative by name.** Section 41 lets anyone harmed complain against any person, not only an agency; the inquiry is meant to take 30 working days, and section 43 lets the government recover the money and pay it to you <sup>[121 (2013)](#o121), [122 (2013)](#o122)</sup>. Use the agency complaint route (["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money), items 1-5), giving the person's name, age, parents' names and address <sup>[44](#o44)</sup>. BMET settled 2,054 complaints and recovered nearly Tk 9.92 crore in 2025 <sup>[N288](#n288)</sup>, but it pays on the official cost of the job, the legal maximum of Tk 1.65 lakh (see [The legal maximum and what people really pay](#the-legal-maximum-and-what-people-really-pay)), rather than what you paid, and can't enforce its decision <sup>[N8](#n8), [N188 (2019)](#n188)</sup>.
 - **Police case (FIR) at the thana** under OEMA section 31, or under the human trafficking law if the person was sold, confined or forced to work <sup>[N206](#n206)</sup>. Expect resistance: in Natore the officer in charge refused nine complaints, saying the men hadn't gone abroad legally so the money wasn't the police's job <sup>[N208 (2023)](#n208)</sup>.
-- **If the police won't register it, file a complaint case (সি.আর. মামলা, CR case) at the magistrate's court,** as the Bishwanath victims did at the Senior Judicial Magistrate's court in Sylhet <sup>[N195](#n195)</sup>. A first-class judicial magistrate tries OEMA offences, and the trial is meant to end within 4 months of charges, extendable by 2 <sup>[116 (2013)](#o116)</sup>. You can sue for compensation in a civil court alongside <sup>[117 (2013)](#o117)</sup>.
+- **If the police won't register it, file a complaint case (সি.আর. মামলা, CR case) at the magistrate's court,** as the Bishwanath victims did at the Senior Judicial Magistrate's court in Sylhet <sup>[N195](#n195)</sup>. A first-class judicial magistrate tries OEMA offences, and the trial is meant to end within 4 months of charges, extendable by 2 <sup>[123 (2013)](#o123)</sup>. You can sue for compensation in a civil court alongside <sup>[124 (2013)](#o124)</sup>.
 - **Or file at the Human Trafficking Offence Suppression Tribunal,** where the person was sold, confined or forced to work. Families have filed there directly: in two October 2024 Barishal cases the judge ordered the local police station's officer in charge to record the complaint as an FIR, and in the SJ Group case also ordered an investigation report <sup>[N238 (2024)](#n238)</sup>; in April 2025 the Rajbari tribunal ordered PBI (the Police Bureau of Investigation) Faridpur to investigate a wife's case <sup>[N289](#n289)</sup>.
 
 Relatives, friends and neighbours with connections are the people who most often cheat migrants, which is why victims avoid the courts: in a survey of 5,400 households in Kalihati, Tangail, 40% of migrant households had been defrauded and 19% had paid and never gone <sup>[N188 (2019)](#n188)</sup>.
@@ -1890,9 +1894,9 @@ Your employer is only notified and can't refuse <sup>[N140](#n140)</sup>. These 
    > **Need to know**
    > - Does any official service match foreign workers already in Saudi Arabia with employers?
 
-2. <a id="if-you-want-to-change-employer-item-2"></a>**Accept its offer on Qiwa:** log in with Nafath, open the offer, check the job title and wage, accept or reject <sup>[N293](#n293), [118](#o118)</sup>.
-3. <a id="if-you-want-to-change-employer-item-3"></a>**Your employer is notified and your notice runs,** unless waived <sup>[118](#o118), [N140](#n140)</sup>.
-4. <a id="if-you-want-to-change-employer-item-4"></a>**The new employer completes the move;** once approved, the new work permit is issued at once, at no cost to you <sup>[118](#o118), [10](#o10), [N140](#n140)</sup>.
+2. <a id="if-you-want-to-change-employer-item-2"></a>**Accept its offer on Qiwa:** log in with Nafath, open the offer, check the job title and wage, accept or reject <sup>[N293](#n293), [125](#o125)</sup>.
+3. <a id="if-you-want-to-change-employer-item-3"></a>**Your employer is notified and your notice runs,** unless waived <sup>[125](#o125), [N140](#n140)</sup>.
+4. <a id="if-you-want-to-change-employer-item-4"></a>**The new employer completes the move;** once approved, the new work permit is issued at once, at no cost to you <sup>[125](#o125), [10](#o10), [N140](#n140)</sup>.
 
 Keep working for your current employer until Qiwa shows the move is done, or you may never get a permit and stay illegal <sup>[N127 (2024)](#n127)</sup>. Never share your Absher or Qiwa password or SMS codes, even with your employer <sup>[N127 (2024)](#n127)</sup>. Some employers block moves by cancelling the iqama with a final exit visa or accusing the worker of theft or debt, and some new employers wrongly ask for the old employer's approval <sup>[N127 (2024)](#n127), [N140](#n140)</sup>; if blocked, file friendly settlement <sup>[N284](#n284)</sup>.
 
@@ -1914,7 +1918,7 @@ You can resign before a fixed-term contract ends, and since 2025 the employer ca
 **What you pay if you leave early.** The employer pays your ticket home, also when it ends the contract in a trial period; you pay it only if you are unfit for the work or quit without a valid reason <sup>[36](#o36), [10](#o10)</sup>. For what you are still owed, see [Leaving at the end of the job, item 4: Collect what you are owed](#leaving-at-the-end-of-the-job-item-4).
 
 **Leaving without notice**
-You may stop work without notice and keep all your rights if the employer doesn't meet its duties (for example, doesn't pay), moves you to another job without consent, assaults or mistreats you, leaves a known serious danger unfixed, or lied about the job when you signed <sup>[10](#o10), [51 (2023)](#o51)</sup>. If you just stop coming to work, the employer can report you absent (see ["If your employer reports you absent (huroob)"](#if-your-employer-reports-you-absent-huroob)) <sup>[32 (2022)](#o32)</sup> and, after a written warning, dismiss you without end-of-service pay for over 30 days' absence in a contract year or 15 in a row <sup>[10](#o10)</sup>.
+You may stop work without notice and keep all your rights if the employer doesn't meet its duties (for example, doesn't pay), moves you to another job without consent, assaults or mistreats you, leaves a known serious danger unfixed, or lied about the job when you signed <sup>[10](#o10), [58 (2023)](#o58)</sup>. If you just stop coming to work, the employer can report you absent (see ["If your employer reports you absent (huroob)"](#if-your-employer-reports-you-absent-huroob)) <sup>[32 (2022)](#o32)</sup> and, after a written warning, dismiss you without end-of-service pay for over 30 days' absence in a contract year or 15 in a row <sup>[10](#o10)</sup>.
 
 <a id="leaving-at-the-end-of-the-job"></a>
 
@@ -1923,15 +1927,15 @@ You may stop work without notice and keep all your rights if the employer doesn'
 1. <a id="leaving-at-the-end-of-the-job-item-1"></a>**Check for a travel ban before you book.** An unpaid loan, credit card, rent or a cheque given as security can bring a court travel ban of up to 3 years per order <sup>[N294](#n294)</sup>. A ban shows in Absher's travel ban enquiry, and the debt case on Najiz, the Justice Ministry's portal (log in with Nafath) <sup>[N294](#n294)</sup>.
 2. <a id="leaving-at-the-end-of-the-job-item-2"></a>**Give notice** (how much: see [If you resign or are dismissed](#if-you-resign-or-are-dismissed)).
 3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**Get your final exit visa yourself** on Absher or Qiwa, without the employer's consent; the employer is notified, and you bear the consequences of any breach of contract <sup>[29](#o29)</sup>. Conditions: see ["If your employer reports you absent (huroob)"](#if-your-employer-reports-you-absent-huroob), item 2 <sup>[30](#o30)</sup>.
-4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Collect what you are owed** within 1 week of the contract ending, or 2 if you ended it <sup>[51 (2023)](#o51)</sup>. End-of-service pay is half a month's last wage per year for the first 5 years and a full month per later year, part-years counted <sup>[10](#o10)</sup>; if you resign, you get a third after 2 to 5 years, two-thirds after 5 to 10, all after 10 <sup>[10](#o10)</sup>. Untaken leave is paid <sup>[10](#o10)</sup>.
+4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Collect what you are owed** within 1 week of the contract ending, or 2 if you ended it <sup>[58 (2023)](#o58)</sup>. End-of-service pay is half a month's last wage per year for the first 5 years and a full month per later year, part-years counted <sup>[10](#o10)</sup>; if you resign, you get a third after 2 to 5 years, two-thirds after 5 to 10, all after 10 <sup>[10](#o10)</sup>. Untaken leave is paid <sup>[10](#o10)</sup>.
 5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**Get your service certificate,** free, with your dates, job and last wage, and your papers back <sup>[10](#o10)</sup>. Or issue it yourself: qiwa.sa > Individual Account > Employment Certificates (Suggested Actions) > Apply Now > Service Certificate > select the job > Next Step > submit; it is approved at once for download <sup>[N281](#n281), [N295 (2024)](#n295)</sup>.
-6. <a id="leaving-at-the-end-of-the-job-item-6"></a>**The employer pays your ticket home** <sup>[10](#o10)</sup>. Under Saudi labour law the employer or the Saudi government must bear a worker's cost of going home, and the labour ministry's spokesperson, Mike Goldstein, told the New York Times in 2025 that under no circumstances will a worker bear it; returned (Kenyan and Ugandan) workers and labour-rights groups said workers are in practice forced to pay, and those who cannot are sometimes held <sup>[N117](#n117)</sup>. If anything is unpaid, file friendly settlement within 12 months <sup>[98](#o98)</sup>.
+6. <a id="leaving-at-the-end-of-the-job-item-6"></a>**The employer pays your ticket home** <sup>[10](#o10)</sup>. Under Saudi labour law the employer or the Saudi government must bear a worker's cost of going home, and the labour ministry's spokesperson, Mike Goldstein, told the New York Times in 2025 that under no circumstances will a worker bear it; returned (Kenyan and Ugandan) workers and labour-rights groups said workers are in practice forced to pay, and those who cannot are sometimes held <sup>[N117](#n117)</sup>. If anything is unpaid, file friendly settlement within 12 months <sup>[105](#o105)</sup>.
 
 <a id="work-visa-domestic-worker"></a>
 
 ## 3 Work visa: domestic worker
 
-This visa is for work in a Saudi household, in one of 14 listed domestic jobs such as housemaid, private driver, nanny, cook or gardener <sup>[6 (2024)](#o6)</sup>. Domestic workers fall outside the Saudi Labour Law; the Domestic Workers Regulation sets their rights <sup>[31 (2024)](#o31), [119](#o119)</sup>. Musaned, the labour ministry's domestic-worker platform, handles contracts and pay <sup>[6 (2024)](#o6), [120](#o120)</sup>. The employer pays recruitment (up to SR 11,750 to the recruitment office for a Bangladeshi worker), the iqama, work permit and transfer fees <sup>[121 (2024)](#o121), [119](#o119)</sup>. A woman domestic worker pays nothing: her agency may take no migration cost from her <sup>[3](#o3)</sup>, and Saudi recruitment offices may take no commission from any domestic worker, before or after she starts work <sup>[6 (2024)](#o6)</sup>. No skill test is needed <sup>[N15](#n15)</sup>. You can change employer without consent only in listed cases (see [Work visa: domestic worker](#work-visa-domestic-worker), If something goes wrong) <sup>[31 (2024)](#o31)</sup>. Men going as house drivers: see [House drivers](#house-drivers).
+This visa is for work in a Saudi household, in one of 14 listed domestic jobs such as housemaid, private driver, nanny, cook or gardener <sup>[6 (2024)](#o6)</sup>. Domestic workers fall outside the Saudi Labour Law; the Domestic Workers Regulation sets their rights <sup>[31 (2024)](#o31), [126](#o126)</sup>. Musaned, the labour ministry's domestic-worker platform, handles contracts and pay <sup>[6 (2024)](#o6), [127](#o127)</sup>. The employer pays recruitment (up to SR 11,750 to the recruitment office for a Bangladeshi worker), the iqama, work permit and transfer fees <sup>[128 (2024)](#o128), [126](#o126)</sup>. A woman domestic worker pays nothing: her agency may take no migration cost from her <sup>[3](#o3)</sup>, and Saudi recruitment offices may take no commission from any domestic worker, before or after she starts work <sup>[6 (2024)](#o6)</sup>. No skill test is needed <sup>[N15](#n15)</sup>. You can change employer without consent only in listed cases (see [Work visa: domestic worker](#work-visa-domestic-worker), If something goes wrong) <sup>[31 (2024)](#o31)</sup>. Men going as house drivers: see [House drivers](#house-drivers).
 
 > **Need to know**
 > - What may an agency lawfully charge a man going as a house driver or other male domestic worker?
@@ -1940,14 +1944,14 @@ This visa is for work in a Saudi household, in one of 14 listed domestic jobs su
 
 ### 3.1 Step 1: Check you qualify
 
-Most rules below are for women. Under the Saudi embassy's 2019 rules a man going as a house driver or other male domestic worker must be 21 to 60, and a driver needs a valid driving licence (see [House drivers](#house-drivers)) <sup>[11 (2019)](#o11), [119](#o119)</sup>.
+Most rules below are for women. Under the Saudi embassy's 2019 rules a man going as a house driver or other male domestic worker must be 21 to 60, and a driver needs a valid driving licence (see [House drivers](#house-drivers)) <sup>[11 (2019)](#o11), [126](#o126)</sup>.
 
-- **Age.** A woman must be 25 to 45 for BMET clearance <sup>[1](#o1)</sup>; the housekeeping course (see [Step 3: Do the one-month housekeeping course (women)](#step-3-do-the-one-month-housekeeping-course-women)) takes women 25 to 45, returnees up to 50 <sup>[122](#o122)</sup>. Saudi law bans domestic workers under 21, and the contract normally ends at 60 <sup>[119](#o119)</sup>.
-- **Children, health, education, consent** <sup>[122](#o122), [1](#o1)</sup>:
-  - A woman whose youngest child is under 6, who is pregnant, or who has a contagious or incurable disease can't join the course <sup>[122](#o122)</sup>.
-  - She needs class 5 (can be relaxed) and must read and write <sup>[122](#o122)</sup>.
-  - She needs a no-objection letter from her legal guardian for the course and BMET clearance <sup>[122](#o122), [1](#o1)</sup>.
-- **Never let anyone change your age.** Agents forge a second birth certificate to get a passport for an under-age girl <sup>[N296 (2020)](#n296)</sup>. Check the birth certificate the passport will use at [everify.bdris.gov.bd](https://everify.bdris.gov.bd/), the birth registration office's check page, with the 17-digit birth registration number and the real date of birth <sup>[123](#o123)</sup>. If an agent offers to change the age, call the Probashi call centre on 16135 <sup>[77](#o77)</sup>.
+- **Age.** A woman must be 25 to 45 for BMET clearance <sup>[1](#o1)</sup>; the housekeeping course (see [Step 3: Do the one-month housekeeping course (women)](#step-3-do-the-one-month-housekeeping-course-women)) takes women 25 to 45, returnees up to 50 <sup>[129](#o129)</sup>. Saudi law bans domestic workers under 21, and the contract normally ends at 60 <sup>[126](#o126)</sup>.
+- **Children, health, education, consent** <sup>[129](#o129), [1](#o1)</sup>:
+  - A woman whose youngest child is under 6, who is pregnant, or who has a contagious or incurable disease can't join the course <sup>[129](#o129)</sup>.
+  - She needs class 5 (can be relaxed) and must read and write <sup>[129](#o129)</sup>.
+  - She needs a no-objection letter from her legal guardian for the course and BMET clearance <sup>[129](#o129), [1](#o1)</sup>.
+- **Never let anyone change your age.** Agents forge a second birth certificate to get a passport for an under-age girl <sup>[N296 (2020)](#n296)</sup>. Check the birth certificate the passport will use at [everify.bdris.gov.bd](https://everify.bdris.gov.bd/), the birth registration office's check page, with the 17-digit birth registration number and the real date of birth <sup>[130](#o130)</sup>. If an agent offers to change the age, call the Probashi call centre on 16135 <sup>[84](#o84)</sup>.
 
   > **Need to know**
   > - Which office takes a report of a forged birth certificate used for a passport?
@@ -1960,7 +1964,7 @@ Most rules below are for women. Under the Saudi embassy's 2019 rules a man going
    1. Ask for the ministry's approval letter (memo number and date) and check the agency's name and RL (recruiting licence) number are in it <sup>[3](#o3)</sup>.
    2. Check the licence is active on OEP (see [Work visa: company worker](#work-visa-company-worker), [Step 1, item 1: Ask licensed agencies what Saudi jobs they have, and check each one](#step-1-find-a-real-job-item-1)).
 
-   Complaints about agencies: sasenforcement@probashi.gov.bd, 02-41030255 <sup>[70](#o70)</sup>.
+   Complaints about agencies: sasenforcement@probashi.gov.bd, 02-41030255 <sup>[77](#o77)</sup>.
 
    > **Need to know**
    > - Does the ministry publish one current list of all agencies approved to send women domestic workers?
@@ -1968,7 +1972,7 @@ Most rules below are for women. Under the Saudi embassy's 2019 rules a man going
    > - How can a worker confirm an approval letter is genuine?
 
 2. <a id="step-2-find-the-job-through-an-approved-agency-item-2"></a>**Pay nothing.** Any request to a woman for money for the visa, ticket, training or "processing" breaks the approval conditions <sup>[3](#o3)</sup>; complain as for a company worker (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)).
-3. <a id="step-2-find-the-job-through-an-approved-agency-item-3"></a>**Get the job in writing before leaving:** contract terms, type of work, workplace, wage and rest periods <sup>[6 (2024)](#o6)</sup>; the wage is the one in the unified contract you both sign <sup>[6 (2024)](#o6)</sup>. The Arabic text is official and must be translated into a language you understand; get the Bangla translation before signing <sup>[119](#o119)</sup>. If the agency won't show the contract or its Bangla translation, or the terms differ from what you were told, don't sign, and complain as for a company worker (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) <sup>[70](#o70)</sup>.
+3. <a id="step-2-find-the-job-through-an-approved-agency-item-3"></a>**Get the job in writing before leaving:** contract terms, type of work, workplace, wage and rest periods <sup>[6 (2024)](#o6)</sup>; the wage is the one in the unified contract you both sign <sup>[6 (2024)](#o6)</sup>. The Arabic text is official and must be translated into a language you understand; get the Bangla translation before signing <sup>[126](#o126)</sup>. If the agency won't show the contract or its Bangla translation, or the terms differ from what you were told, don't sign, and complain as for a company worker (see ["If an agency, broker or relative takes your money"](#if-an-agency-broker-or-relative-takes-your-money)) <sup>[77](#o77)</sup>.
 
    > **Need to know**
    > - How can a worker in Bangladesh see her Musaned contract herself before departure?
@@ -1979,7 +1983,7 @@ Most rules below are for women. Under the Saudi embassy's 2019 rules a man going
 
 ### 3.3 Step 3: Do the one-month housekeeping course (women)
 
-The course is compulsory for women going as domestic workers and runs at BMET's Technical Training Centres (TTCs) <sup>[122](#o122)</sup>. Brokers sell course certificates; don't buy one <sup>[N297 (2018)](#n297)</sup>.
+The course is compulsory for women going as domestic workers and runs at BMET's Technical Training Centres (TTCs) <sup>[129](#o129)</sup>. Brokers sell course certificates; don't buy one <sup>[N297 (2018)](#n297)</sup>.
 
 The length and the order have been in flux. BAIRA (the Bangladesh Association of International Recruiting Agencies, the agencies' trade body) said in January 2025 that the training for women going abroad had gone from one month to two <sup>[N298](#n298)</sup>. At a meeting on 30 January 2025 Bangladesh promised Saudi Arabia to shorten domestic-worker training while improving its quality <sup>[N59](#n59)</sup>. In May 2025 the expatriates' welfare adviser, Asif Nazrul, told Saudi Arabia's vice minister of human resources that women would finish the one-month training before getting the Saudi visa and be sent within two weeks of the visa after a short training <sup>[N78](#n78)</sup>.
 
@@ -1987,26 +1991,26 @@ The length and the order have been in flux. BAIRA (the Bangladesh Association of
 > - Is the housekeeping course one month or two in 2026?
 > - Must a woman finish the course before her Saudi visa is issued, and does a short training follow the visa?
 
-1. <a id="step-3-do-the-one-month-housekeeping-course-women-item-1"></a>**Gather your papers;** bring the originals to the interview <sup>[122](#o122)</sup>:
+1. <a id="step-3-do-the-one-month-housekeeping-course-women-item-1"></a>**Gather your papers;** bring the originals to the interview <sup>[129](#o129)</sup>:
    - your class 5 certificate (if any)
    - your guardian's no-objection letter
    - a photocopy of your birth certificate, NID or passport
-2. <a id="step-3-do-the-one-month-housekeeping-course-women-item-2"></a>**Apply on OEP** ([employee.oep.gov.bd](https://employee.oep.gov.bd/employee/login-with-otp)) <sup>[57](#o57)</sup>:
+2. <a id="step-3-do-the-one-month-housekeeping-course-women-item-2"></a>**Apply on OEP** ([employee.oep.gov.bd](https://employee.oep.gov.bd/employee/login-with-otp)) <sup>[64](#o64)</sup>:
    1. Log in with your mobile number and code.
    2. Open Training, then Trade/Skills.
    3. Choose division, district and centre, and press Search.
    4. Pick the housekeeping course, press Apply, then Process to Enroll and Confirm. "My Course" shows your applications.
 
-   You pay the fee and choose the centre and start date online, from BMET's admission calendar <sup>[122](#o122)</sup>.
+   You pay the fee and choose the centre and start date online, from BMET's admission calendar <sup>[129](#o129)</sup>.
 
    > **Need to know**
    > - What is the housekeeping course fee?
    > - What is the course's exact name in the OEP list?
 
-3. <a id="step-3-do-the-one-month-housekeeping-course-women-item-3"></a>**Interview** in person at the TTC: a committee checks your original papers and that you can read and write <sup>[122](#o122)</sup>.
-4. <a id="step-3-do-the-one-month-housekeeping-course-women-item-4"></a>**Live at the centre for one month** (24 working days), attending 90% of sessions; it covers cooking, appliances, language, culture, personal safety, reaching the police and embassy, and first aid <sup>[122](#o122)</sup>.
-5. <a id="step-3-do-the-one-month-housekeeping-course-women-item-5"></a>**Pass the final test:** 100 marks, pass mark 70%, 30 for language and 30 for practical work <sup>[122](#o122)</sup>.
-6. <a id="step-3-do-the-one-month-housekeeping-course-women-item-6"></a>**Download the certificate** online; it is valid 2 years. If you haven't gone abroad within 2 to 3 years, do a 3-day refresher; after 3 years, the full course. A returnee with a year abroad does the refresher <sup>[122](#o122)</sup>.
+3. <a id="step-3-do-the-one-month-housekeeping-course-women-item-3"></a>**Interview** in person at the TTC: a committee checks your original papers and that you can read and write <sup>[129](#o129)</sup>.
+4. <a id="step-3-do-the-one-month-housekeeping-course-women-item-4"></a>**Live at the centre for one month** (24 working days), attending 90% of sessions; it covers cooking, appliances, language, culture, personal safety, reaching the police and embassy, and first aid <sup>[129](#o129)</sup>.
+5. <a id="step-3-do-the-one-month-housekeeping-course-women-item-5"></a>**Pass the final test:** 100 marks, pass mark 70%, 30 for language and 30 for practical work <sup>[129](#o129)</sup>.
+6. <a id="step-3-do-the-one-month-housekeeping-course-women-item-6"></a>**Download the certificate** online; it is valid 2 years. If you haven't gone abroad within 2 to 3 years, do a 3-day refresher; after 3 years, the full course. A returnee with a year abroad does the refresher <sup>[129](#o129)</sup>.
 
 <a id="step-4-medical-check-visa-and-bmet-clearance"></a>
 
@@ -2014,7 +2018,7 @@ The length and the order have been in flux. BAIRA (the Bangladesh Association of
 
 1. <a id="step-4-medical-check-visa-and-bmet-clearance-item-1"></a>**Medical check, Tasheer fingerprints and checking the visa:** as in Work visa: company worker, [Step 4: Pass the Wafid medical check](#step-4-pass-the-wafid-medical-check) (the Wafid medical check), [Step 5: Give fingerprints at the Tasheer visa centre](#step-5-give-fingerprints-at-the-tasheer-visa-centre) and [Step 7: Check the visa yourself](#step-7-check-the-visa-yourself).
 2. <a id="step-4-medical-check-visa-and-bmet-clearance-item-2"></a>**BMET clearance** as for a company worker (see [Get BMET clearance](#get-bmet-clearance)), also bringing proof of age and the guardian's letter <sup>[1](#o1)</sup>.
-3. <a id="step-4-medical-check-visa-and-bmet-clearance-item-3"></a>**Before you fly,** save the embassy labour wing's free line 8001000125 <sup>[N299](#n299), [80](#o80)</sup> and the Probashi call centre 16135 (+880 9610102030 from abroad) <sup>[77](#o77), [83](#o83)</sup>, in your phone and on paper.
+3. <a id="step-4-medical-check-visa-and-bmet-clearance-item-3"></a>**Before you fly,** save the embassy labour wing's free line 8001000125 <sup>[N299](#n299), [87](#o87)</sup> and the Probashi call centre 16135 (+880 9610102030 from abroad) <sup>[84](#o84), [90](#o90)</sup>, in your phone and on paper.
 
 <a id="how-many-women-go"></a>
 
@@ -2026,35 +2030,35 @@ Women going abroad for work fell from 1,05,466 in 2022 to 76,108 in 2023 and 61,
 
 ### 3.6 Scams
 
-Age changes (see [Step 1: Check you qualify](#step-1-check-you-qualify)), bought certificates (see [Step 3: Do the one-month housekeeping course (women)](#step-3-do-the-one-month-housekeeping-course-women)) and fees taken from women (see [Step 2: Find the job through an approved agency](#step-2-find-the-job-through-an-approved-agency)) are covered at their steps <sup>[N296 (2020)](#n296), [N297 (2018)](#n297), [3](#o3)</sup>. Brokers also sell house-driver and domestic-worker visas from households that need no one; the worker arrives to no job, and working elsewhere is illegal <sup>[N235 (2024)](#n235), [119](#o119)</sup>.
+Age changes (see [Step 1: Check you qualify](#step-1-check-you-qualify)), bought certificates (see [Step 3: Do the one-month housekeeping course (women)](#step-3-do-the-one-month-housekeeping-course-women)) and fees taken from women (see [Step 2: Find the job through an approved agency](#step-2-find-the-job-through-an-approved-agency)) are covered at their steps <sup>[N296 (2020)](#n296), [N297 (2018)](#n297), [3](#o3)</sup>. Brokers also sell house-driver and domestic-worker visas from households that need no one; the worker arrives to no job, and working elsewhere is illegal <sup>[N235 (2024)](#n235), [126](#o126)</sup>.
 
 <a id="your-rights-at-work-1"></a>
 
 ### 3.7 Your rights at work
 
 - **Who arranges what:** the employer pays your medical test, iqama and renewal, and health insurance or treatment <sup>[6 (2024)](#o6)</sup>. The Saudi recruitment office must tell you the work and pay, and house and support you if you leave or refuse the employer <sup>[6 (2024)](#o6)</sup>.
-- **Contract on Musaned:** you get an SMS link, enter your residence number and the code sent to you, and accept within 5 days; it is free (Musaned 920002866) <sup>[124](#o124)</sup>.
-- **Insurance:** a contract made through a recruitment office on Musaned is insured for its first two years <sup>[125 (2023)](#o125)</sup>. It covers:
-  - permanent disability from an accident <sup>[125 (2023)](#o125)</sup>
-  - your unpaid wages if the employer dies or is disabled <sup>[125 (2023)](#o125)</sup>
-  - sending your body and belongings home if you die <sup>[125 (2023)](#o125)</sup>
-- **Probation:** probation lasts up to 90 days; either side may end the contract <sup>[119](#o119)</sup>.
-- **Hours:** you work at most 10 hours a day, with a half-hour break after every 5 hours, at least 8 hours' continuous rest, and one paid day off a week <sup>[119](#o119)</sup>.
-- **Pay:** you are paid the contract wage monthly, into a bank account or digital wallet in your name linked to Musaned through your mobile and iqama numbers <sup>[6 (2024)](#o6), [120](#o120)</sup>. At most a quarter can be deducted, only for damage you caused, an advance or an official order <sup>[119](#o119)</sup>. The Saudi-Bangladesh recruitment agreement set SR 800 a month <sup>[126 (2015)](#o126)</sup>; that agreement was signed on 10 February 2015, and the SR 800 was about half the SR 1,500 minimum the Philippines agreed in May 2013, according to a Prothom Alo column <sup>[N274](#n274)</sup>.
+- **Contract on Musaned:** you get an SMS link, enter your residence number and the code sent to you, and accept within 5 days; it is free (Musaned 920002866) <sup>[131](#o131)</sup>.
+- **Insurance:** a contract made through a recruitment office on Musaned is insured for its first two years <sup>[132 (2023)](#o132)</sup>. It covers:
+  - permanent disability from an accident <sup>[132 (2023)](#o132)</sup>
+  - your unpaid wages if the employer dies or is disabled <sup>[132 (2023)](#o132)</sup>
+  - sending your body and belongings home if you die <sup>[132 (2023)](#o132)</sup>
+- **Probation:** probation lasts up to 90 days; either side may end the contract <sup>[126](#o126)</sup>.
+- **Hours:** you work at most 10 hours a day, with a half-hour break after every 5 hours, at least 8 hours' continuous rest, and one paid day off a week <sup>[126](#o126)</sup>.
+- **Pay:** you are paid the contract wage monthly, into a bank account or digital wallet in your name linked to Musaned through your mobile and iqama numbers <sup>[6 (2024)](#o6), [127](#o127)</sup>. At most a quarter can be deducted, only for damage you caused, an advance or an official order <sup>[126](#o126)</sup>. The Saudi-Bangladesh recruitment agreement set SR 800 a month <sup>[133 (2015)](#o133)</sup>; that agreement was signed on 10 February 2015, and the SR 800 was about half the SR 1,500 minimum the Philippines agreed in May 2013, according to a Prothom Alo column <sup>[N274](#n274)</sup>.
 
   > **Need to know**
   > - Is SR 800 a month still the agreed wage for a Bangladeshi domestic worker?
 
-- **Housing, food and contact:** the employer must give you suitable housing and food or a food allowance <sup>[119](#o119)</sup>; the employer must let you contact your family and the embassy, and may not keep your passport, papers or belongings <sup>[119](#o119)</sup>. The expatriates' welfare minister told parliament on 5 April 2026 that Bangladesh's agreement with Saudi Arabia secures a woman domestic worker's right to keep a mobile phone, so she can alert her family, the embassy or the ministry at any time <sup>[N300](#n300)</sup>.
-- **Leave:** you get up to 30 days' sick leave a year with a medical report, 15 on full pay, the rest on half <sup>[119](#o119)</sup>; after two years, if you renew, 30 days' paid leave and a return ticket <sup>[119](#o119)</sup>.
-- **Only your own job:** the employer may not make you work for others or in another job <sup>[119](#o119)</sup>. If you work for anyone else yourself: up to SR 2,000 fine, a work ban or both <sup>[119](#o119)</sup>; working on your own account, SR 10,000 and deportation <sup>[6 (2024)](#o6)</sup>.
-- **At the end:** you get your wages and dues within a week, or two if you end the contract, and end-of-service pay of one month's wage per four years <sup>[119](#o119)</sup>. Ending the contract without a valid reason costs two months' wages to the other side unless the contract says otherwise <sup>[119](#o119)</sup>; if you leave without one, you pay your ticket home <sup>[119](#o119)</sup>.
+- **Housing, food and contact:** the employer must give you suitable housing and food or a food allowance <sup>[126](#o126)</sup>; the employer must let you contact your family and the embassy, and may not keep your passport, papers or belongings <sup>[126](#o126)</sup>. The expatriates' welfare minister told parliament on 5 April 2026 that Bangladesh's agreement with Saudi Arabia secures a woman domestic worker's right to keep a mobile phone, so she can alert her family, the embassy or the ministry at any time <sup>[N300](#n300)</sup>.
+- **Leave:** you get up to 30 days' sick leave a year with a medical report, 15 on full pay, the rest on half <sup>[126](#o126)</sup>; after two years, if you renew, 30 days' paid leave and a return ticket <sup>[126](#o126)</sup>.
+- **Only your own job:** the employer may not make you work for others or in another job <sup>[126](#o126)</sup>. If you work for anyone else yourself: up to SR 2,000 fine, a work ban or both <sup>[126](#o126)</sup>; working on your own account, SR 10,000 and deportation <sup>[6 (2024)](#o6)</sup>.
+- **At the end:** you get your wages and dues within a week, or two if you end the contract, and end-of-service pay of one month's wage per four years <sup>[126](#o126)</sup>. Ending the contract without a valid reason costs two months' wages to the other side unless the contract says otherwise <sup>[126](#o126)</sup>; if you leave without one, you pay your ticket home <sup>[126](#o126)</sup>.
 
 <a id="if-something-goes-wrong-1"></a>
 
 ### 3.8 If something goes wrong
 
-**You can end the contract and keep your rights** if the employer breaks the contract, lied about the work, assaults you or behaves immorally towards you, gives you dangerous work or rents you out <sup>[119](#o119)</sup>. But don't just walk out (see If you are reported absent). Only your employer can issue your final exit visa <sup>[N145](#n145)</sup>.
+**You can end the contract and keep your rights** if the employer breaks the contract, lied about the work, assaults you or behaves immorally towards you, gives you dangerous work or rents you out <sup>[126](#o126)</sup>. But don't just walk out (see If you are reported absent). Only your employer can issue your final exit visa <sup>[N145](#n145)</sup>.
 
 **If you are reported absent (huroob).** Leaving without telling anyone can bring an absence (huroob) report, which makes you illegal <sup>[N301 (2024)](#n301), [31 (2024)](#o31)</sup>. The employer can withdraw it within 15 days of filing, after which it is final <sup>[31 (2024)](#o31)</sup>. The company-worker rules in "If your employer reports you absent (huroob)" (60 days to transfer, issuing your own final exit) are for company workers on Qiwa, not for you <sup>[N145](#n145)</sup>. If you must leave, go to the embassy or consulate (Complain in this order, item 2). Going home once the report is final: see [Going home without valid papers](#going-home-without-valid-papers).
 
@@ -2071,19 +2075,19 @@ Any other move: see Domestic worker to another household and Domestic worker to 
 
 **Complain in this order:**
 
-1. <a id="if-something-goes-wrong-1-item-1"></a>**The embassy labour wing.** Call 8001000125 free in Saudi Arabia <sup>[N299](#n299), [80](#o80)</sup>, or use the form at [bangladeshembassy.org.sa/srspub](https://www.bangladeshembassy.org.sa/srspub/) <sup>[56](#o56)</sup>. *You'll need* <sup>[56](#o56)</sup>:
+1. <a id="if-something-goes-wrong-1-item-1"></a>**The embassy labour wing.** Call 8001000125 free in Saudi Arabia <sup>[N299](#n299), [87](#o87)</sup>, or use the form at [bangladeshembassy.org.sa/srspub](https://www.bangladeshembassy.org.sa/srspub/) <sup>[63](#o63)</sup>. *You'll need* <sup>[63](#o63)</sup>:
    - name, mobile and city
    - iqama or border number, and passport number
    - the problem type ("domestic worker problems" or "food, housing and pay problems")
    - a detailed description in Bangla or English
    - photos of your iqama and passport, if you have them
 
-   For example: "I am a housemaid in [city]. My employer [name, phone] hasn't paid me for [N] months and keeps my passport. Please help me get my wages and go home." <sup>[56](#o56)</sup> Follow up on the "Your answer (SRS)" page ([bangladeshembassy.org.sa/srspub/index.php/main/viewrecord/](https://www.bangladeshembassy.org.sa/srspub/index.php/main/viewrecord/)) by reference, iqama or mobile number <sup>[127](#o127), [62](#o62)</sup>. Jeddah consulate labour wing: +966 12 689 6276 ext 131 <sup>[128](#o128)</sup>.
-2. <a id="if-something-goes-wrong-1-item-2"></a>**If you must leave the house, go to the embassy or consulate,** not to a stranger: 8039 Dareen Street, Diplomatic Quarter, Riyadh <sup>[9](#o9)</sup>. The labour wings run safe homes for women in Riyadh, Jeddah and Madinah, paid for by the Wage Earners' Welfare Board <sup>[104 (2024)](#o104), [77](#o77)</sup>; women in the deportation centre or embassy safe home have waited over a month, sometimes 3-6 months, to fly (2020) <sup>[N302 (2020)](#n302)</sup>. In September 2026 the state minister for expatriates' welfare said a safe home runs in Saudi Arabia <sup>[N116](#n116)</sup>, and in the same month parliament was told there are two safe homes in Saudi Arabia <sup>[N83](#n83)</sup>.
+   For example: "I am a housemaid in [city]. My employer [name, phone] hasn't paid me for [N] months and keeps my passport. Please help me get my wages and go home." <sup>[63](#o63)</sup> Follow up on the "Your answer (SRS)" page ([bangladeshembassy.org.sa/srspub/index.php/main/viewrecord/](https://www.bangladeshembassy.org.sa/srspub/index.php/main/viewrecord/)) by reference, iqama or mobile number <sup>[134](#o134), [69](#o69)</sup>. Jeddah consulate labour wing: +966 12 689 6276 ext 131 <sup>[135](#o135)</sup>.
+2. <a id="if-something-goes-wrong-1-item-2"></a>**If you must leave the house, go to the embassy or consulate,** not to a stranger: 8039 Dareen Street, Diplomatic Quarter, Riyadh <sup>[9](#o9)</sup>. The labour wings run safe homes for women in Riyadh, Jeddah and Madinah, paid for by the Wage Earners' Welfare Board <sup>[111 (2024)](#o111), [84](#o84)</sup>; women in the deportation centre or embassy safe home have waited over a month, sometimes 3-6 months, to fly (2020) <sup>[N302 (2020)](#n302)</sup>. In September 2026 the state minister for expatriates' welfare said a safe home runs in Saudi Arabia <sup>[N116](#n116)</sup>, and in the same month parliament was told there are two safe homes in Saudi Arabia <sup>[N83](#n83)</sup>.
 
    > **Need to know**
    > - How many safe homes do the labour wings run in Saudi Arabia now, and in which cities?
-3. <a id="if-something-goes-wrong-1-item-3"></a>**The Saudi labour ministry.** File online through its "File a domestic labour lawsuit" service; the company-worker settlement service doesn't take domestic cases <sup>[129 (2024)](#o129), [98](#o98)</sup>. File within 12 months of the contract ending; the ministry tries to settle within 5 working days, then a committee or the labour court decides <sup>[119](#o119), [6 (2024)](#o6), [129 (2024)](#o129)</sup>. Musaned: 920002866 <sup>[124](#o124)</sup>. The labour wing helps settle disputes and attends court with workers <sup>[62](#o62)</sup>.
+3. <a id="if-something-goes-wrong-1-item-3"></a>**The Saudi labour ministry.** File online through its "File a domestic labour lawsuit" service; the company-worker settlement service doesn't take domestic cases <sup>[136 (2024)](#o136), [105](#o105)</sup>. File within 12 months of the contract ending; the ministry tries to settle within 5 working days, then a committee or the labour court decides <sup>[126](#o126), [6 (2024)](#o6), [136 (2024)](#o136)</sup>. Musaned: 920002866 <sup>[131](#o131)</sup>. The labour wing helps settle disputes and attends court with workers <sup>[69](#o69)</sup>.
 
    > **Need to know**
    > - What is the link to the "File a domestic labour lawsuit" service?
@@ -2091,12 +2095,12 @@ Any other move: see Domestic worker to another household and Domestic worker to 
    > - Does it work without Absher?
 
 4. <a id="if-something-goes-wrong-1-item-4"></a>**From Bangladesh, a relative can act,** if the worker can't use a phone freely <sup>[N301 (2024)](#n301)</sup>; the labour wing can then trace the employer and recover wages <sup>[N303 (2022)](#n303)</sup>. The routes:
-   - **A woman worker's case:** apply to the Ministry of Expatriates' Welfare, Welfare-2 branch (aswelfare@probashi.gov.bd), describing what happened, with copies of her passport, BMET smart card and iqama, the agency's details and the accused person's mobile and email; it's free, and within 7 working days the ministry writes to the labour wing or BMET <sup>[70](#o70)</sup>.
-   - **To bring her home:** apply the same way with proof she is a migrant worker, her workplace and home address in Saudi Arabia, the agency's name and address and the employer's mobile <sup>[70](#o70)</sup>.
-   - **Unpaid wages of any worker, man or woman:** use the Welfare-1 branch route (see [If you aren't paid, item 4: From Bangladesh, a relative can ask the government to act](#if-you-arent-paid-item-4)) <sup>[70](#o70)</sup>.
-   - **If nothing happens:** write to the Joint Secretary (Mission and Welfare), 02-41030219, adsmission@probashi.gov.bd <sup>[70](#o70)</sup>.
-   - **A safe-home place:** a relative can request one, free, through the probashi kallyan (expatriates' welfare) branch at the Deputy Commissioner's office, the DEMO or the Welfare Board <sup>[77](#o77)</sup>.
-   - **Advice:** Probashi call centre 16135 <sup>[77](#o77)</sup>.
+   - **A woman worker's case:** apply to the Ministry of Expatriates' Welfare, Welfare-2 branch (aswelfare@probashi.gov.bd), describing what happened, with copies of her passport, BMET smart card and iqama, the agency's details and the accused person's mobile and email; it's free, and within 7 working days the ministry writes to the labour wing or BMET <sup>[77](#o77)</sup>.
+   - **To bring her home:** apply the same way with proof she is a migrant worker, her workplace and home address in Saudi Arabia, the agency's name and address and the employer's mobile <sup>[77](#o77)</sup>.
+   - **Unpaid wages of any worker, man or woman:** use the Welfare-1 branch route (see [If you aren't paid, item 4: From Bangladesh, a relative can ask the government to act](#if-you-arent-paid-item-4)) <sup>[77](#o77)</sup>.
+   - **If nothing happens:** write to the Joint Secretary (Mission and Welfare), 02-41030219, adsmission@probashi.gov.bd <sup>[77](#o77)</sup>.
+   - **A safe-home place:** a relative can request one, free, through the probashi kallyan (expatriates' welfare) branch at the Deputy Commissioner's office, the DEMO or the Welfare Board <sup>[84](#o84)</sup>.
+   - **Advice:** Probashi call centre 16135 <sup>[84](#o84)</sup>.
 5. <a id="if-something-goes-wrong-1-item-5"></a>**Legal help.** OKUP gives free legal advice and help filing cases: 01842773300 <sup>[N280](#n280)</sup>.
 
 <a id="if-you-are-sexually-abused"></a>
@@ -2104,7 +2108,7 @@ Any other move: see Domestic worker to another household and Domestic worker to 
 #### 3.8.1 If you are sexually abused
 
 1. <a id="if-you-are-sexually-abused-item-1"></a>**Get out to the embassy or consulate safe home** (Complain in this order, item 2).
-2. <a id="if-you-are-sexually-abused-item-2"></a>**Report it** on 1919, the labour ministry's abuse-reporting line, which takes reports of physical, psychological or sexual abuse round the clock, in confidence <sup>[130](#o130)</sup>, and to the embassy labour wing on 8001000125 (Complain in this order, item 1).
+2. <a id="if-you-are-sexually-abused-item-2"></a>**Report it** on 1919, the labour ministry's abuse-reporting line, which takes reports of physical, psychological or sexual abuse round the clock, in confidence <sup>[137](#o137)</sup>, and to the embassy labour wing on 8001000125 (Complain in this order, item 1).
 3. <a id="if-you-are-sexually-abused-item-3"></a>**Know the risk if you are pregnant:** sex outside marriage is a crime there, and hospitals can report a pregnancy outside marriage to the police, even one from rape <sup>[N304 (2024)](#n304)</sup>. Ugandan domestic worker Farida Nassanga told the New York Times (2025) that her employer's husband raped her, and when she became pregnant the employer blamed her and put her on a flight home <sup>[N117](#n117)</sup>.
 
 > **Need to know**
@@ -2143,10 +2147,10 @@ Bangladesh's foreign ministry told a parliamentary committee in October 2026 tha
 
 ### 3.9 House drivers
 
-A house driver is a domestic worker in law, even if he was promised a company job: everything under Work visa: domestic worker applies to him, including working only for the household on the visa and depending on the employer for his exit visa (see [Work visa: domestic worker](#work-visa-domestic-worker), If something goes wrong) <sup>[6 (2024)](#o6), [8](#o8), [N54 (2020)](#n54), [119](#o119)</sup>.
+A house driver is a domestic worker in law, even if he was promised a company job: everything under Work visa: domestic worker applies to him, including working only for the household on the visa and depending on the employer for his exit visa (see [Work visa: domestic worker](#work-visa-domestic-worker), If something goes wrong) <sup>[6 (2024)](#o6), [8](#o8), [N54 (2020)](#n54), [126](#o126)</sup>.
 
-- **Cost and pay.** Agencies have asked Tk 4-6 lakh for a house-driver visa <sup>[N133](#n133)</sup>, though the employer pays recruitment (see [Work visa: domestic worker](#work-visa-domestic-worker)) <sup>[119](#o119), [6 (2024)](#o6)</sup>. Get any payment agreed in writing and pay only into the agency's bank account (see [Before you pay anyone](#before-you-pay-anyone)). New private drivers earn about SR 1,500-1,800 a month <sup>[N133](#n133)</sup>.
-- **Check the visa.** Brokers promise a company job and send the worker as a private driver, or never arrange the licence <sup>[N133](#n133)</sup>. Check the visa (see [Work visa: company worker](#work-visa-company-worker), [Step 7: Check the visa yourself](#step-7-check-the-visa-yourself)); it shows the occupation and the sponsor's name <sup>[52](#o52), [N142 (2024)](#n142)</sup>. The occupation must be private driver and the sponsor the household you were told about <sup>[6 (2024)](#o6), [N142 (2024)](#n142)</sup>.
+- **Cost and pay.** Agencies have asked Tk 4-6 lakh for a house-driver visa <sup>[N133](#n133)</sup>, though the employer pays recruitment (see [Work visa: domestic worker](#work-visa-domestic-worker)) <sup>[126](#o126), [6 (2024)](#o6)</sup>. Get any payment agreed in writing and pay only into the agency's bank account (see [Before you pay anyone](#before-you-pay-anyone)). New private drivers earn about SR 1,500-1,800 a month <sup>[N133](#n133)</sup>.
+- **Check the visa.** Brokers promise a company job and send the worker as a private driver, or never arrange the licence <sup>[N133](#n133)</sup>. Check the visa (see [Work visa: company worker](#work-visa-company-worker), [Step 7: Check the visa yourself](#step-7-check-the-visa-yourself)); it shows the occupation and the sponsor's name <sup>[59](#o59), [N142 (2024)](#n142)</sup>. The occupation must be private driver and the sponsor the household you were told about <sup>[6 (2024)](#o6), [N142 (2024)](#n142)</sup>.
 
   > **Need to know**
   > - How is "private driver" written in Arabic on the visa?
@@ -2165,11 +2169,11 @@ A house driver is a domestic worker in law, even if he was promised a company jo
 
 ## 4 Umrah visa
 
-The Umrah visa is a pilgrimage visa for Muslims, bought only through a licensed agency (item 1 below) <sup>[N307](#n307), [N308](#n308)</sup>. It doesn't allow work or staying on for Hajj <sup>[131](#o131), [N309 (2024)](#n309)</sup>; for what working on it brings, see [Tourist visa](#tourist-visa), Can you work?
+The Umrah visa is a pilgrimage visa for Muslims, bought only through a licensed agency (item 1 below) <sup>[N307](#n307), [N308](#n308)</sup>. It doesn't allow work or staying on for Hajj <sup>[138](#o138), [N309 (2024)](#n309)</sup>; for what working on it brings, see [Tourist visa](#tourist-visa), Can you work?
 
-It is issued all year except the Hajj season (15 Dhul Qa'dah to 15 Dhul Hijjah) <sup>[131](#o131)</sup>. It costs USD 80 plus USD 10.50 visa service fee, USD 10.50 insurance service fee and the insurance; it is single entry, valid 90 days, with a stay of up to 90 days <sup>[131](#o131)</sup>. Packages cost about Tk 1.2 lakh to Tk 3 lakh or more <sup>[N310](#n310)</sup>.
+It is issued all year except the Hajj season (15 Dhul Qa'dah to 15 Dhul Hijjah) <sup>[138](#o138)</sup>. It costs USD 80 plus USD 10.50 visa service fee, USD 10.50 insurance service fee and the insurance; it is single entry, valid 90 days, with a stay of up to 90 days <sup>[138](#o138)</sup>. Packages cost about Tk 1.2 lakh to Tk 3 lakh or more <sup>[N310](#n310)</sup>.
 
-1. <a id="umrah-visa-item-1"></a>**Choose a licensed agency.** Bangladeshis can't apply on Nusuk, the Saudi Umrah platform, themselves <sup>[N307](#n307), [131](#o131)</sup>. Pay only an agency on the Ministry of Religious Affairs' yearly list of licensed Hajj and Umrah agencies, on its website and [hajj.gov.bd](https://hajj.gov.bd/) <sup>[N308](#n308)</sup>. Fake agencies advertise on Facebook and YouTube <sup>[N308](#n308)</sup>.
+1. <a id="umrah-visa-item-1"></a>**Choose a licensed agency.** Bangladeshis can't apply on Nusuk, the Saudi Umrah platform, themselves <sup>[N307](#n307), [138](#o138)</sup>. Pay only an agency on the Ministry of Religious Affairs' yearly list of licensed Hajj and Umrah agencies, on its website and [hajj.gov.bd](https://hajj.gov.bd/) <sup>[N308](#n308)</sup>. Fake agencies advertise on Facebook and YouTube <sup>[N308](#n308)</sup>.
 2. <a id="umrah-visa-item-2"></a>**Give the agency your papers;** the agent books a Nusuk-approved hotel and transport <sup>[N307](#n307)</sup>. *You'll need* <sup>[N307](#n307)</sup>:
    - a passport valid 6 months with 2 blank pages
    - a white-background photo
@@ -2180,14 +2184,14 @@ It is issued all year except the Hajj season (15 Dhul Qa'dah to 15 Dhul Hijjah) 
 
    > **Need to know**
    > - Do Bangladeshi Umrah agencies still ask women for proof of a mahram relationship, and do they refuse women travelling without one?
-3. <a id="umrah-visa-item-3"></a>**Enrol face and fingerprints** after applying, in Saudi Visa Bio, the Foreign Ministry's free app on Google Play and the App Store, with your email and a photo of your passport; anyone 6 or older, under-18s with an adult <sup>[132](#o132), [N307](#n307)</sup>.
+3. <a id="umrah-visa-item-3"></a>**Enrol face and fingerprints** after applying, in Saudi Visa Bio, the Foreign Ministry's free app on Google Play and the App Store, with your email and a photo of your passport; anyone 6 or older, under-18s with an adult <sup>[139](#o139), [N307](#n307)</sup>.
 4. <a id="umrah-visa-item-4"></a>**Travel within 30 days** of issue, or the visa is cancelled <sup>[N313](#n313)</sup>.
 
 **Umrah visas used for trafficking.** According to the CID (the police Criminal Investigation Department), a ring promising jobs in Russia at Tk 2 to 2.5 lakh a month first sent 10 Bangladeshis to Saudi Arabia on Umrah visas, had them perform Umrah, then took them to Russia, where they were sold on and forced to fight against Ukraine; one, Humayun Kabir of Singra, Natore, was killed and another badly injured (February 2025) <sup>[N314](#n314)</sup>. A second group of 10 refused to go on once they learned recruits were forced to fight; their passports were taken, so they could neither work in Saudi Arabia nor go home, the CID said in February and again in June 2025 <sup>[N314](#n314), [N315](#n315)</sup>.
 
 **Pilgrims hurt or stranded in October 2026.** Of the 24 Bangladeshis injured in the attack on Riyadh airport on 10 October 2026, 13 had come on Umrah visas, according to Foreign Ministry sources citing the embassy, which was in touch with the hospitals over their treatment <sup>[N25](#n25)</sup>. On 19 October 2026 the expatriates' welfare minister said many Umrah pilgrims were stranded in Saudi Arabia, many unable to return because of flight cancellations, and would be brought home when the situation normalised <sup>[N32](#n32)</sup>.
 
-**If the agency cheats you,** write to the Secretary, Ministry of Religious Affairs, with what you paid, when and how, what wasn't delivered, and the agency's name, licence number and address; the ministry can order a refund within 7 working days or act against the agency <sup>[133](#o133)</sup>. Hajj and Umrah section: +880 2 55100899, morahajsection@gmail.com <sup>[133](#o133)</sup>.
+**If the agency cheats you,** write to the Secretary, Ministry of Religious Affairs, with what you paid, when and how, what wasn't delivered, and the agency's name, licence number and address; the ministry can order a refund within 7 working days or act against the agency <sup>[140](#o140)</sup>. Hajj and Umrah section: +880 2 55100899, morahajsection@gmail.com <sup>[140](#o140)</sup>.
 
 > **Need to know**
 > - Can a refused Umrah visa be appealed, and how?
@@ -2204,8 +2208,8 @@ Hajj visas are issued only within Bangladesh's yearly quota, through the Ministr
 > - How is the opening of pre-registration announced?
 > - What does the Route to Makkah Initiative change for a pilgrim leaving from Bangladesh?
 
-1. <a id="hajj-visa-item-1"></a>**Pre-register:** Tk 30,000, with NID or passport (birth registration under 18) <sup>[134](#o134)</sup>.
-   - Government package: on [hajj.gov.bd](https://hajj.gov.bd/) or at a DC office, Islamic Foundation office, Union Digital Centre or the Dhaka Hajj Office <sup>[134](#o134)</sup>.
+1. <a id="hajj-visa-item-1"></a>**Pre-register:** Tk 30,000, with NID or passport (birth registration under 18) <sup>[141](#o141)</sup>.
+   - Government package: on [hajj.gov.bd](https://hajj.gov.bd/) or at a DC office, Islamic Foundation office, Union Digital Centre or the Dhaka Hajj Office <sup>[141](#o141)</sup>.
    - Private package: through a licensed agency on the ministry's list <sup>[N308](#n308)</sup>.
 2. <a id="hajj-visa-item-2"></a>**Primary registration:** deposit Tk 3.5 lakh <sup>[N317](#n317)</sup>.
    - Government package: at any Sonali Bank branch with a voucher <sup>[N317](#n317)</sup>.
@@ -2215,8 +2219,8 @@ Hajj visas are issued only within Bangladesh's yearly quota, through the Ministr
    > **Need to know**
    > - Is the sacrifice still paid on top of the package for Hajj 2027, and how much?
    > - To what date must passports be valid for Hajj 2027?
-4. <a id="hajj-visa-item-4"></a>**Give the agency your passport and registration certificate, and do biometrics** in Saudi Visa Bio <sup>[134](#o134)</sup>.
-5. <a id="hajj-visa-item-5"></a>**Collect passport, ticket, visa, ID card and luggage tags** before the flight <sup>[134](#o134)</sup>.
+4. <a id="hajj-visa-item-4"></a>**Give the agency your passport and registration certificate, and do biometrics** in Saudi Visa Bio <sup>[141](#o141)</sup>.
+5. <a id="hajj-visa-item-5"></a>**Collect passport, ticket, visa, ID card and luggage tags** before the flight <sup>[141](#o141)</sup>.
 
 **Choosing a package.** Pilgrims who had performed Hajj several times said in November 2024 <sup>[N318 (2024)](#n318)</sup>:
 
@@ -2232,7 +2236,7 @@ Hajj visas are issued only within Bangladesh's yearly quota, through the Ministr
 
 Hajj on any other visa brings up to SR 20,000 fine, deportation and a ban of up to 10 years <sup>[N321](#n321)</sup>. For Hajj 2025, from 1 Zilqad (29 April) to 14 Zilhajj (10 June), Saudi Arabia barred anyone from entering or staying in Makkah and the holy sites without a permit to work at the holy sites, a Makkah-registered iqama or an official Hajj permit, and said visit-visa holders would be closely watched <sup>[N77](#n77)</sup>.
 
-**Questions and complaints:** helpline 16136 (+880 9602666707 from abroad in office hours) <sup>[134](#o134)</sup>; against a private agency that took money and didn't deliver, complain as for an Umrah agency (see [Umrah visa](#umrah-visa), If the agency cheats you) <sup>[133](#o133)</sup>.
+**Questions and complaints:** helpline 16136 (+880 9602666707 from abroad in office hours) <sup>[141](#o141)</sup>; against a private agency that took money and didn't deliver, complain as for an Umrah agency (see [Umrah visa](#umrah-visa), If the agency cheats you) <sup>[140](#o140)</sup>.
 
 > **Need to know**
 > - What is the Hajj office's complaint route for services missing during Hajj?
@@ -2241,21 +2245,21 @@ Hajj on any other visa brings up to SR 20,000 fine, deportation and a ban of up 
 
 ## 6 Family residence
 
-A worker whose work permit is graded skilled (or high-skilled) can bring a spouse, sons under 25 and unmarried daughters to live in Saudi Arabia <sup>[95](#o95), [82](#o82)</sup>. Skilled means occupational groups 4 to 8 with pay above a ministry threshold and professional accreditation <sup>[82](#o82)</sup>. Elementary jobs (occupational group 9), and jobs in groups 1 to 8 paid below the skilled wage threshold, are graded basic <sup>[82](#o82)</sup>; whether basic-grade workers can bring family is not known (see the Need to know below). Each permit's grade shows in the employer's Qiwa account and can be corrected ([Bringing your family](#bringing-your-family)) <sup>[82](#o82)</sup>.
+A worker whose work permit is graded skilled (or high-skilled) can bring a spouse, sons under 25 and unmarried daughters to live in Saudi Arabia <sup>[102](#o102), [89](#o89)</sup>. Skilled means occupational groups 4 to 8 with pay above a ministry threshold and professional accreditation <sup>[89](#o89)</sup>. Elementary jobs (occupational group 9), and jobs in groups 1 to 8 paid below the skilled wage threshold, are graded basic <sup>[89](#o89)</sup>; whether basic-grade workers can bring family is not known (see the Need to know below). Each permit's grade shows in the employer's Qiwa account and can be corrected ([Bringing your family](#bringing-your-family)) <sup>[89](#o89)</sup>.
 
-The family can get entry visas with the worker's work visa, finishing residence after arrival <sup>[95](#o95)</sup>. Besides the visa fee (item 4), each dependant costs SR 400 a month after the first 90 days <sup>[N322](#n322)</sup>. For relatives to come for up to 90 days instead, see [Family visit visa](#family-visit-visa).
+The family can get entry visas with the worker's work visa, finishing residence after arrival <sup>[102](#o102)</sup>. Besides the visa fee (item 4), each dependant costs SR 400 a month after the first 90 days <sup>[N322](#n322)</sup>. For relatives to come for up to 90 days instead, see [Family visit visa](#family-visit-visa).
 
 > **Need to know**
 > - Did the skilled-grade rule replace the SR 3,500 GOSI salary condition?
 > - Do basic-level workers get family residence visas at all?
 
-1. <a id="family-residence-item-1"></a>**Check you qualify:** a skilled or high-skilled grade on your permit <sup>[95](#o95), [82](#o82)</sup>; one guide also asks for a salary of at least SR 3,500 a month on your GOSI record (see the Need to know above) <sup>[N322](#n322)</sup>.
+1. <a id="family-residence-item-1"></a>**Check you qualify:** a skilled or high-skilled grade on your permit <sup>[102](#o102), [89](#o89)</sup>; one guide also asks for a salary of at least SR 3,500 a month on your GOSI record (see the Need to know above) <sup>[N322](#n322)</sup>.
 2. <a id="family-residence-item-2"></a>**Prepare the papers in Bangladesh,** attested and translated into Arabic <sup>[N322](#n322)</sup>:
    - the marriage certificate
    - children's birth certificates
    - your degree certificate
 
-   An apostille replaces embassy legalisation between the two countries <sup>[135](#o135), [136](#o136)</sup>; get one on [mygov.bd](https://www.mygov.bd/) as in Work visa: company worker, [Step 6: Give the agency your papers for the visa (start before Step 5)](#step-6-give-the-agency-your-papers-for-the-visa-start-before-step-5) <sup>[N223](#n223)</sup>.
+   An apostille replaces embassy legalisation between the two countries <sup>[142](#o142), [143](#o143)</sup>; get one on [mygov.bd](https://www.mygov.bd/) as in Work visa: company worker, [Step 6: Give the agency your papers for the visa (start before Step 5)](#step-6-give-the-agency-your-papers-for-the-visa-start-before-step-5) <sup>[N223](#n223)</sup>.
 
    > **Need to know**
    > - Do Absher and the Saudi embassy accept an apostille instead of attestation for these papers?
@@ -2282,13 +2286,13 @@ A dependant can work in health or education through Ajeer (see [Family dependant
 
 **Saudi registration:** register the baby on Absher (My Services, Services, Civil Affairs, Newborn Registration) within 30 days, or pay a fine <sup>[N324](#n324)</sup>.
 
-**Nationality:** a child of a Bangladeshi parent is Bangladeshi <sup>[137](#o137)</sup>.
+**Nationality:** a child of a Bangladeshi parent is Bangladeshi <sup>[144](#o144)</sup>.
 
 **Bangladeshi birth registration and passport:**
 
-1. <a id="if-a-baby-is-born-in-saudi-arabia-item-1"></a>**Get the Saudi birth certificate** (Shahada Milad) <sup>[138](#o138)</sup>.
-2. <a id="if-a-baby-is-born-in-saudi-arabia-item-2"></a>**Get a Bangladeshi birth registration** at the Jeddah consulate or at a parent's permanent address, with Saudi Arabia as place of birth <sup>[138](#o138)</sup>.
-3. <a id="if-a-baby-is-born-in-saudi-arabia-item-3"></a>**Apply for the passport** at [passport.gov.bd](http://www.passport.gov.bd/) with <sup>[138](#o138)</sup>:
+1. <a id="if-a-baby-is-born-in-saudi-arabia-item-1"></a>**Get the Saudi birth certificate** (Shahada Milad) <sup>[145](#o145)</sup>.
+2. <a id="if-a-baby-is-born-in-saudi-arabia-item-2"></a>**Get a Bangladeshi birth registration** at the Jeddah consulate or at a parent's permanent address, with Saudi Arabia as place of birth <sup>[145](#o145)</sup>.
+3. <a id="if-a-baby-is-born-in-saudi-arabia-item-3"></a>**Apply for the passport** at [passport.gov.bd](http://www.passport.gov.bd/) with <sup>[145](#o145)</sup>:
    - the Saudi birth certificate
    - copies of both parents' passports and iqamas
    - the Bangladeshi birth certificate
@@ -2311,7 +2315,7 @@ A dependant can work in health or education through Ajeer (see [Family dependant
 
 ## 7 Family visit visa
 
-The family visit visa lets you visit a relative working in Saudi Arabia for up to 90 days; it is valid 90 days and costs USD 80 plus USD 21 service fees and insurance <sup>[96](#o96)</sup>. Your relative applies for it and the employer approves it <sup>[15](#o15)</sup>. It doesn't allow work and can't become a job ([Changing visa type](#changing-visa-type)) <sup>[N159 (2022)](#n159), [6 (2024)](#o6)</sup>. Bangladeshis without a US, UK or Schengen visit visa apply through a visa service centre <sup>[96](#o96)</sup>. Umrah is allowed, Hajj is not <sup>[96](#o96)</sup>. A visitor on a personal or family visit visa who absconds or goes missing can be reported by the host on Absher Individuals, from 7 to 14 days after the visa expires, Prothom Alo reported in January 2025 <sup>[N131](#n131)</sup>. Around the Hajj season Saudi Arabia can suspend these visas and order holders out, on pain of fines and a ban <sup>[N325](#n325)</sup>.
+The family visit visa lets you visit a relative working in Saudi Arabia for up to 90 days; it is valid 90 days and costs USD 80 plus USD 21 service fees and insurance <sup>[103](#o103)</sup>. Your relative applies for it and the employer approves it <sup>[15](#o15)</sup>. It doesn't allow work and can't become a job ([Changing visa type](#changing-visa-type)) <sup>[N159 (2022)](#n159), [6 (2024)](#o6)</sup>. Bangladeshis without a US, UK or Schengen visit visa apply through a visa service centre <sup>[103](#o103)</sup>. Umrah is allowed, Hajj is not <sup>[103](#o103)</sup>. A visitor on a personal or family visit visa who absconds or goes missing can be reported by the host on Absher Individuals, from 7 to 14 days after the visa expires, Prothom Alo reported in January 2025 <sup>[N131](#n131)</sup>. Around the Hajj season Saudi Arabia can suspend these visas and order holders out, on pain of fines and a ban <sup>[N325](#n325)</sup>.
 
 > **Need to know**
 > - Will Saudi Arabia suspend family visit visas again before Hajj 2027?
@@ -2334,22 +2338,22 @@ The family visit visa lets you visit a relative working in Saudi Arabia for up t
 
 ## 8 Tourist visa
 
-Bangladeshis can get a tourist visa through Tasheer or as a package visa from an approved seller; the online e-visa needs a US, UK or Schengen visit visa <sup>[96](#o96), [139](#o139), [140](#o140), [141](#o141)</sup>. It is not a work visa (see [Can you work?](#can-you-work)).
+Bangladeshis can get a tourist visa through Tasheer or as a package visa from an approved seller; the online e-visa needs a US, UK or Schengen visit visa <sup>[103](#o103), [146](#o146), [147](#o147), [148](#o148)</sup>. It is not a work visa (see [Can you work?](#can-you-work)).
 
-**Through Tasheer:** the visa costs USD 80 plus USD 21 service fees and insurance, and lasts 90 days <sup>[96](#o96), [139](#o139)</sup>.
+**Through Tasheer:** the visa costs USD 80 plus USD 21 service fees and insurance, and lasts 90 days <sup>[103](#o103), [146](#o146)</sup>.
 
-**Package visa:** this is an instant e-visa sold with confirmed flights and hotel by a travel agent approved by Saudi Arabia's Ministry of Tourism, open to Bangladeshis <sup>[140](#o140), [141](#o141)</sup>. It must include a round-trip flight and a licensed 4-star-plus hotel, at least SR 4,000 per adult for two days plus SR 1,000 a day after <sup>[141](#o141)</sup>. Buy only from a partner listed on [Visit Saudi](https://www.visitsaudi.com/en/campaigns/package-visa) <sup>[141](#o141)</sup>:
+**Package visa:** this is an instant e-visa sold with confirmed flights and hotel by a travel agent approved by Saudi Arabia's Ministry of Tourism, open to Bangladeshis <sup>[147](#o147), [148](#o148)</sup>. It must include a round-trip flight and a licensed 4-star-plus hotel, at least SR 4,000 per adult for two days plus SR 1,000 a day after <sup>[148](#o148)</sup>. Buy only from a partner listed on [Visit Saudi](https://www.visitsaudi.com/en/campaigns/package-visa) <sup>[148](#o148)</sup>:
 
 - Reserval ([reserval.com/packagevisa](https://www.reserval.com/packagevisa))
 - Almosafer
 - webook.com ([webook.com/en/e-visa](https://webook.com/en/e-visa))
 - Almatar ([almatar.com](https://almatar.com/en/?visaType=tourist-visa))
 
-1. Choose the package <sup>[141](#o141)</sup>.
-2. Upload passport details and a photo <sup>[141](#o141)</sup>.
-3. Pay; an automatic check follows <sup>[141](#o141)</sup>.
+1. Choose the package <sup>[148](#o148)</sup>.
+2. Upload passport details and a photo <sup>[148](#o148)</sup>.
+3. Pay; an automatic check follows <sup>[148](#o148)</sup>.
 
-The visa is issued within 48 hours, valid 3 months, single entry, unchangeable after issue <sup>[140](#o140)</sup>.
+The visa is issued within 48 hours, valid 3 months, single entry, unchangeable after issue <sup>[147](#o147)</sup>.
 
 **If refused:**
 
@@ -2369,11 +2373,11 @@ Brokers sell 3-month tourist visas as jobs with a "15-month iqama", and the work
 
 ## 9 Business visit visa
 
-The business visit visa is for meetings, conferences and partnerships, not a permanent work contract; a "business visa" for a factory job is illegal work <sup>[142](#o142), [6 (2024)](#o6)</sup>. It costs USD 80 plus USD 10.50 visa service fee, USD 10.50 insurance service fee and the insurance; single entry lasts 90 days and multiple entry a year, with stays up to 90 days <sup>[142](#o142)</sup>.
+The business visit visa is for meetings, conferences and partnerships, not a permanent work contract; a "business visa" for a factory job is illegal work <sup>[149](#o149), [6 (2024)](#o6)</sup>. It costs USD 80 plus USD 10.50 visa service fee, USD 10.50 insurance service fee and the insurance; single entry lasts 90 days and multiple entry a year, with stays up to 90 days <sup>[149](#o149)</sup>.
 
-1. <a id="business-visit-visa-item-1"></a>**Get the invitation letter** from the Saudi business <sup>[142](#o142)</sup>.
+1. <a id="business-visit-visa-item-1"></a>**Get the invitation letter** from the Saudi business <sup>[149](#o149)</sup>.
 2. <a id="business-visit-visa-item-2"></a>**Apply through Tasheer** <sup>[N106](#n106)</sup>.
-3. <a id="business-visit-visa-item-3"></a>**Get the visa** 1-2 working days after the letter and the application <sup>[142](#o142)</sup>.
+3. <a id="business-visit-visa-item-3"></a>**Get the visa** 1-2 working days after the letter and the application <sup>[149](#o149)</sup>.
 
 > **Need to know**
 > - What documents does a business visit visa application need?
@@ -2384,7 +2388,7 @@ The business visit visa is for meetings, conferences and partnerships, not a per
 
 ## 10 Student visa
 
-Applying on [studyinsaudi.sa](https://studyinsaudi.sa/), the Ministry of Education's platform, is free; agents who charge to apply are not authorised <sup>[N327](#n327)</sup>. Official Saudi sites end in .sa or gov.sa <sup>[143](#o143)</sup>. Full scholarships have covered tuition, airfare, housing, meals, books and a stipend <sup>[144](#o144), [N328](#n328)</sup>; a June 2024 Prothom Alo guide put the stipend at about SR 840 a month, with free housing and medical care, a yearly return ticket home and a preparation allowance, and said some universities give married students a family visa and quarters <sup>[N329 (2024)](#n329)</sup>. Universities that take foreign students include the Islamic University of Madinah, King Abdulaziz University in Jeddah, Umm Al-Qura University in Makkah and Taibah University in Madinah <sup>[N329 (2024)](#n329)</sup>. King Fahd University, a public university in Dhahran, offered Bangladeshis full scholarships for master's and PhD study in 2024, free to apply, covering tuition, a monthly stipend, housing, health insurance, textbooks, flights and cafeteria meals <sup>[N330 (2024)](#n330)</sup>. It asked for a four-year bachelor's for a master's or a two-year master's for a PhD, and IELTS or TOEFL, transcripts, three reference letters, a CV, a photo, a research proposal and a one-page statement of purpose; the 2024 deadline was 29 June <sup>[N330 (2024)](#n330)</sup>. Applications are taken only in windows; the last one closed on 6 October 2026 <sup>[N327](#n327)</sup>.
+Applying on [studyinsaudi.sa](https://studyinsaudi.sa/), the Ministry of Education's platform, is free; agents who charge to apply are not authorised <sup>[N327](#n327)</sup>. Official Saudi sites end in .sa or gov.sa <sup>[150](#o150)</sup>. Full scholarships have covered tuition, airfare, housing, meals, books and a stipend <sup>[151](#o151), [N328](#n328)</sup>; a June 2024 Prothom Alo guide put the stipend at about SR 840 a month, with free housing and medical care, a yearly return ticket home and a preparation allowance, and said some universities give married students a family visa and quarters <sup>[N329 (2024)](#n329)</sup>. Universities that take foreign students include the Islamic University of Madinah, King Abdulaziz University in Jeddah, Umm Al-Qura University in Makkah and Taibah University in Madinah <sup>[N329 (2024)](#n329)</sup>. King Fahd University, a public university in Dhahran, offered Bangladeshis full scholarships for master's and PhD study in 2024, free to apply, covering tuition, a monthly stipend, housing, health insurance, textbooks, flights and cafeteria meals <sup>[N330 (2024)](#n330)</sup>. It asked for a four-year bachelor's for a master's or a two-year master's for a PhD, and IELTS or TOEFL, transcripts, three reference letters, a CV, a photo, a research proposal and a one-page statement of purpose; the 2024 deadline was 29 June <sup>[N330 (2024)](#n330)</sup>. Applications are taken only in windows; the last one closed on 6 October 2026 <sup>[N327](#n327)</sup>.
 
 > **Need to know**
 > - When does the next application window open?
@@ -2403,22 +2407,22 @@ Applying on [studyinsaudi.sa](https://studyinsaudi.sa/), the Ministry of Educati
    > - Must a Bangladeshi first pass the Arabic diploma, or can a student with IELTS 5.5 enter a degree taught in English directly?
    > - Does a woman still need a mahram's iqama to apply?
 
-2. <a id="student-visa-item-2"></a>**Apply** to up to 5 universities, 3 programmes each <sup>[N327](#n327)</sup>, uploading <sup>[143](#o143)</sup>:
+2. <a id="student-visa-item-2"></a>**Apply** to up to 5 universities, 3 programmes each <sup>[N327](#n327)</sup>, uploading <sup>[150](#o150)</sup>:
    - a valid passport
    - a medical report showing no infectious disease
    - attested certificates
    - whatever the university asks
 
-   Only contact details can be changed after submitting <sup>[143](#o143)</sup>. The June 2024 guide described the papers as PDFs of at most 200 KB: a passport valid at least two years; a white-background photo without cap or glasses; a medical fitness certificate from the civil surgeon or any medical centre; a character certificate from the Islamic Foundation, two known scholars or a college teacher; and HSC or Alim certificates and mark sheets translated into Arabic at an approved centre, notarised, then attested by the Islamic Foundation, the education board, the education and foreign ministries and finally the Saudi embassy in Bangladesh <sup>[N329 (2024)](#n329)</sup>.
+   Only contact details can be changed after submitting <sup>[150](#o150)</sup>. The June 2024 guide described the papers as PDFs of at most 200 KB: a passport valid at least two years; a white-background photo without cap or glasses; a medical fitness certificate from the civil surgeon or any medical centre; a character certificate from the Islamic Foundation, two known scholars or a college teacher; and HSC or Alim certificates and mark sheets translated into Arabic at an approved centre, notarised, then attested by the Islamic Foundation, the education board, the education and foreign ministries and finally the Saudi embassy in Bangladesh <sup>[N329 (2024)](#n329)</sup>.
 
    > **Need to know**
    > - Does an apostille now replace the attestation chain for study certificates, as it does for work papers?
-3. <a id="student-visa-item-3"></a>**Wait for the decision,** which comes only through the platform: the university approves, then it and the ministry complete admission; a rejection means a requirement wasn't met <sup>[143](#o143)</sup>. Help: a support ticket on the platform <sup>[143](#o143)</sup>.
+3. <a id="student-visa-item-3"></a>**Wait for the decision,** which comes only through the platform: the university approves, then it and the ministry complete admission; a rejection means a requirement wasn't met <sup>[150](#o150)</sup>. Help: a support ticket on the platform <sup>[150](#o150)</sup>.
 
    > **Need to know**
    > - How can a student confirm an admission letter directly with the university?
 
-4. <a id="student-visa-item-4"></a>**Get the study visa,** renewed yearly <sup>[144](#o144)</sup>. It needs <sup>[144](#o144)</sup>:
+4. <a id="student-visa-item-4"></a>**Get the study visa,** renewed yearly <sup>[151](#o151)</sup>. It needs <sup>[151](#o151)</sup>:
    - admission from an accredited institution
    - proof of funds or a scholarship
    - a medical report
@@ -2483,7 +2487,7 @@ This visa is for Saudia passengers flying through Saudi Arabia, open to Banglade
 
 ### 11.4 Premium Residency
 
-Premium Residency is residence not tied to an employer, sold by the Premium Residency Center at pr.gov.sa; its products are for people of exceptional competence or talent, business investors, entrepreneurs and property owners, plus a limited- or unlimited-duration residence <sup>[145](#o145)</sup>.
+Premium Residency is residence not tied to an employer, sold by the Premium Residency Center at pr.gov.sa; its products are for people of exceptional competence or talent, business investors, entrepreneurs and property owners, plus a limited- or unlimited-duration residence <sup>[152](#o152)</sup>.
 
 > **Need to know**
 > - What does Premium Residency cost?
@@ -2493,12 +2497,12 @@ Premium Residency is residence not tied to an employer, sold by the Premium Resi
 
 ### 11.5 Medical treatment visa
 
-The medical treatment visa, for treatment in Saudi Arabia, costs USD 80 plus two USD 10.50 digital-service fees and the insurance, priced by the insurer you choose; a single-entry visa lasts 90 days and a multiple-entry one a year, with stays up to 90 days; processing takes a minute to 3 working days; it doesn't allow Hajj <sup>[146](#o146)</sup>.
+The medical treatment visa, for treatment in Saudi Arabia, costs USD 80 plus two USD 10.50 digital-service fees and the insurance, priced by the insurer you choose; a single-entry visa lasts 90 days and a multiple-entry one a year, with stays up to 90 days; processing takes a minute to 3 working days; it doesn't allow Hajj <sup>[153](#o153)</sup>.
 
-Bangladeshis without a US, UK or Schengen visa, or US, UK, EU or Gulf residence, apply in two steps <sup>[146](#o146)</sup>:
+Bangladeshis without a US, UK or Schengen visa, or US, UK, EU or Gulf residence, apply in two steps <sup>[153](#o153)</sup>:
 
-1. <a id="medical-treatment-visa-item-1"></a>**Apply on ksavisa.sa** <sup>[146](#o146)</sup>.
-2. <a id="medical-treatment-visa-item-2"></a>**Then go through a visa service centre or the Saudi embassy** <sup>[146](#o146)</sup>. Tasheer runs the visa centre in Dhaka (see [Work visa: company worker](#work-visa-company-worker), [Step 5: Give fingerprints at the Tasheer visa centre](#step-5-give-fingerprints-at-the-tasheer-visa-centre)) <sup>[N218 (2023)](#n218), [N217 (2023)](#n217)</sup>.
+1. <a id="medical-treatment-visa-item-1"></a>**Apply on ksavisa.sa** <sup>[153](#o153)</sup>.
+2. <a id="medical-treatment-visa-item-2"></a>**Then go through a visa service centre or the Saudi embassy** <sup>[153](#o153)</sup>. Tasheer runs the visa centre in Dhaka (see [Work visa: company worker](#work-visa-company-worker), [Step 5: Give fingerprints at the Tasheer visa centre](#step-5-give-fingerprints-at-the-tasheer-visa-centre)) <sup>[N218 (2023)](#n218), [N217 (2023)](#n217)</sup>.
 
 > **Need to know**
 > - What documents does the medical treatment visa need?
@@ -2514,7 +2518,7 @@ Bangladeshis without a US, UK or Schengen visa, or US, UK, EU or Gulf residence,
 
 ### 12.1 Visit, tourist, Umrah or business visa to work
 
-**Family visit, tourist and business visit visas:** all three are visit visas <sup>[96](#o96), [139](#o139), [142](#o142)</sup>, and a visit visa can't be changed to an iqama; anyone charging to "convert" one is lying <sup>[N159 (2022)](#n159)</sup>. Family visitors may not work at all <sup>[N159 (2022)](#n159)</sup>.
+**Family visit, tourist and business visit visas:** all three are visit visas <sup>[103](#o103), [146](#o146), [149](#o149)</sup>, and a visit visa can't be changed to an iqama; anyone charging to "convert" one is lying <sup>[N159 (2022)](#n159)</sup>. Family visitors may not work at all <sup>[N159 (2022)](#n159)</sup>.
 
 **Umrah visa:** it may not be used for work <sup>[N309 (2024)](#n309)</sup>.
 
@@ -2531,14 +2535,14 @@ For what working on a tourist or Umrah visa brings, see [Tourist visa](#tourist-
 
 ### 12.2 Family dependant to work
 
-A spouse or mahram (a close male guardian relative) on a dependant iqama can work for a health or education employer, staying on the family sponsorship, through Ajeer ([ajeer.qiwa.sa](https://ajeer.qiwa.sa)) <sup>[33 (2024)](#o33), [147 (2024)](#o147)</sup>.
+A spouse or mahram (a close male guardian relative) on a dependant iqama can work for a health or education employer, staying on the family sponsorship, through Ajeer ([ajeer.qiwa.sa](https://ajeer.qiwa.sa)) <sup>[33 (2024)](#o33), [154 (2024)](#o154)</sup>.
 
 1. <a id="family-dependant-to-work-item-1"></a>**You'll need** <sup>[33 (2024)](#o33), [N323 (2024)](#n323)</sup>:
    - valid iqamas for you and the main worker;
    - age 18 or over;
    - any licence the job requires;
    - an offer from a health or education employer rated low green or higher on Nitaqat, the Saudisation rating.
-2. <a id="family-dependant-to-work-item-2"></a>**The employer issues the contract on Ajeer** (Contracts, Issue Contract, Contracting Service Between Workforce, Ajeer Accompanying Service); once approved, Ajeer issues your work permit, free <sup>[33 (2024)](#o33), [N323 (2024)](#n323)</sup>. If it stalls, call Ajeer on 920011040 or the labour ministry on 19911 <sup>[147 (2024)](#o147), [103 (2024)](#o103)</sup>.
+2. <a id="family-dependant-to-work-item-2"></a>**The employer issues the contract on Ajeer** (Contracts, Issue Contract, Contracting Service Between Workforce, Ajeer Accompanying Service); once approved, Ajeer issues your work permit, free <sup>[33 (2024)](#o33), [N323 (2024)](#n323)</sup>. If it stalls, call Ajeer on 920011040 or the labour ministry on 19911 <sup>[154 (2024)](#o154), [110 (2024)](#o110)</sup>.
 
    > **Need to know**
    > - How long does Ajeer take to issue the work permit after the employer issues the contract?
@@ -2551,7 +2555,7 @@ A spouse or mahram (a close male guardian relative) on a dependant iqama can wor
 
 ### 12.3 Domestic worker to another household
 
-A transfer is done on Musaned ([musaned.gov.sa](https://musaned.gov.sa)) <sup>[33 (2024)](#o33)</sup>. You pay nothing: the service is free and the employer bears transfer fees; payments between employers go through Musaned, capped at SR 16,188 for a Bangladeshi worker <sup>[33 (2024)](#o33), [119](#o119), [N335 (2023)](#n335)</sup>.
+A transfer is done on Musaned ([musaned.gov.sa](https://musaned.gov.sa)) <sup>[33 (2024)](#o33)</sup>. You pay nothing: the service is free and the employer bears transfer fees; payments between employers go through Musaned, capped at SR 16,188 for a Bangladeshi worker <sup>[33 (2024)](#o33), [126](#o126), [N335 (2023)](#n335)</sup>.
 
 1. <a id="domestic-worker-to-another-household-item-1"></a>**You'll need** <sup>[N335 (2023)](#n335), [33 (2024)](#o33)</sup>:
    - the agreement of your current employer, you and the new employer;
@@ -2569,7 +2573,7 @@ A transfer is done on Musaned ([musaned.gov.sa](https://musaned.gov.sa)) <sup>[3
 > **Need to know**
 > - How does a domestic worker ask the ministry for a transfer in one of these cases, and how long does it take?
 
-**If your employer refuses or there is a money dispute,** file a free claim with the domestic workers' dispute committees on the ministry's Individuals Portal or unified app (My Services, Settlement Claims for Domestic Workers) with your original iqama or passport <sup>[33 (2024)](#o33)</sup>. Musaned: 920002866 <sup>[124](#o124)</sup>; embassy labour wing, free: 8001000125 <sup>[80](#o80)</sup>.
+**If your employer refuses or there is a money dispute,** file a free claim with the domestic workers' dispute committees on the ministry's Individuals Portal or unified app (My Services, Settlement Claims for Domestic Workers) with your original iqama or passport <sup>[33 (2024)](#o33)</sup>. Musaned: 920002866 <sup>[131](#o131)</sup>; embassy labour wing, free: 8001000125 <sup>[87](#o87)</sup>.
 
 <a id="domestic-worker-to-a-company-job"></a>
 
@@ -2582,7 +2586,7 @@ Yes, but only in your first year: after your iqama is renewed the request is ref
    - your mobile number, to which Qiwa sends the request.
 2. <a id="domestic-worker-to-a-company-job-item-2"></a>**The company requests the transfer on Qiwa,** naming your new job <sup>[N292 (2022)](#n292)</sup>.
 3. <a id="domestic-worker-to-a-company-job-item-3"></a>**Qiwa sends you an SMS;** approve or reject it within 10 days <sup>[N292 (2022)](#n292)</sup>.
-4. <a id="domestic-worker-to-a-company-job-item-4"></a>**Your household employer is then asked to agree** <sup>[N292 (2022)](#n292)</sup>. Qiwa support: 920000105 <sup>[148](#o148)</sup>.
+4. <a id="domestic-worker-to-a-company-job-item-4"></a>**Your household employer is then asked to agree** <sup>[N292 (2022)](#n292)</sup>. Qiwa support: 920000105 <sup>[155](#o155)</sup>.
 
    > **Need to know**
    > - What happens to the transfer request if the household employer refuses?
@@ -2593,7 +2597,7 @@ Yes, but only in your first year: after your iqama is renewed the request is ref
 
 ### 12.5 Changing the job title on the permit
 
-Only an employer in the platinum or green Nitaqat band can change it, on Qiwa (Change expatriate profession); it is free and takes effect at once, but a job reserved for Saudis can't be given to a foreign worker <sup>[148](#o148), [36](#o36)</sup>. Since January 2026, titles including sales representative, marketing specialist and procurement manager can't be given to foreign workers this way <sup>[N336](#n336)</sup>.
+Only an employer in the platinum or green Nitaqat band can change it, on Qiwa (Change expatriate profession); it is free and takes effect at once, but a job reserved for Saudis can't be given to a foreign worker <sup>[155](#o155), [36](#o36)</sup>. Since January 2026, titles including sales representative, marketing specialist and procurement manager can't be given to foreign workers this way <sup>[N336](#n336)</sup>.
 
 > **Need to know**
 > - What can a worker do if the employer refuses to change the job title on the iqama?
@@ -2604,7 +2608,7 @@ Only an employer in the platinum or green Nitaqat band can change it, on Qiwa (C
 
 Saudi Arabia has no asylum system, hasn't signed the 1951 Refugee Convention and generally doesn't grant asylum <sup>[N337](#n337)</sup>. People there illegally, including pilgrimage overstayers, are refused refugee status and deported <sup>[N337](#n337)</sup>. The only protection is UNHCR, the UN refugee agency: people it recognises may stay temporarily, with valid identity papers, until resettled or returned; those without travel documents are sometimes detained indefinitely <sup>[N337](#n337)</sup>.
 
-Apply by email to saprstaf@unhcr.org with <sup>[149](#o149)</sup>:
+Apply by email to saprstaf@unhcr.org with <sup>[156](#o156)</sup>:
 
 - your full name;
 - family members' names;
@@ -2613,7 +2617,7 @@ Apply by email to saprstaf@unhcr.org with <sup>[149](#o149)</sup>:
 - any earlier UNHCR registration;
 - the reason.
 
-Toll-free line 009668001000281, Sunday, Tuesday and Thursday <sup>[149](#o149)</sup>. The Riyadh office, in the Diplomatic Quarter, is by appointment only <sup>[149](#o149)</sup>.
+Toll-free line 009668001000281, Sunday, Tuesday and Thursday <sup>[156](#o156)</sup>. The Riyadh office, in the Diplomatic Quarter, is by appointment only <sup>[156](#o156)</sup>.
 
 <a id="sending-money-home"></a>
 
@@ -2623,7 +2627,7 @@ Toll-free line 009668001000281, Sunday, Tuesday and Thursday <sup>[149](#o149)</
 
 **The numbers.** Saudi Arabia was the largest source of Bangladesh's remittances in 2025, 15.52% of USD 32.82 billion, according to RMMRU (the Refugee and Migratory Movements Research Unit), and Bangladesh Bank's governor called it the biggest source of remittances and foreign currency in October 2025 <sup>[N66](#n66), [N79](#n79)</sup>. By Bangladesh Bank figures it had fallen from USD 4.54 billion in 2021-22, when it was first, to USD 3.76 billion in 2022-23, and then by USD 1.03 billion, about 27%, in 2023-24, to fourth place <sup>[N341 (2024)](#n341), [N70 (2024)](#n70)</sup>. In March 2024 RMMRU's founding chair Tasneem Siddiqui put the fall down to many sending through hundi, over the gap in exchange rates and distrust of banks, and to many workers who had recently gone on legal visas not getting jobs <sup>[N341 (2024)](#n341)</sup>. In March 2025 the governor said not all Saudi remittances come straight to Bangladesh: a dishonest ring buys them in Saudi Arabia, routes them through Dubai, hoards them and sells them to Bangladeshi banks at a higher price <sup>[N342](#n342)</sup>.
 
-**Compare costs** on the World Bank's price comparison, [remittanceprices.worldbank.org/corridor/SA/BD](https://remittanceprices.worldbank.org/corridor/SA/BD). Sending SR 750 cost <sup>[150](#o150)</sup>:
+**Compare costs** on the World Bank's price comparison, [remittanceprices.worldbank.org/corridor/SA/BD](https://remittanceprices.worldbank.org/corridor/SA/BD). Sending SR 750 cost <sup>[157](#o157)</sup>:
 
 - about 7-9% through STC Pay, TeleMoney, Western Union or MoneyGram; STC Pay delivers in under an hour to cash pickup, a bank account or a mobile wallet;
 - about 15-16% at bank branches, which charge SR 75.
@@ -2655,9 +2659,9 @@ The limit is Tk 2.5 lakh per transfer, as many times as you like <sup>[N343](#n3
 
 **If money doesn't arrive or goes to the wrong number:**
 
-1. Complain to the sender company and bKash (16247) <sup>[N343](#n343), [151](#o151)</sup>.
-2. Then complain to the company's complaint cell <sup>[151](#o151)</sup>.
-3. Then complain to Bangladesh Bank's Customer Interest Protection Centre (16236 during office hours on working days, bb.cipc@bb.org.bd, or its online form) with a description, your name, address and phone, and the provider's final reply; a relative needs your written authorisation <sup>[151](#o151)</sup>.
+1. Complain to the sender company and bKash (16247) <sup>[N343](#n343), [158](#o158)</sup>.
+2. Then complain to the company's complaint cell <sup>[158](#o158)</sup>.
+3. Then complain to Bangladesh Bank's Customer Interest Protection Centre (16236 during office hours on working days, bb.cipc@bb.org.bd, or its online form) with a description, your name, address and phone, and the provider's final reply; a relative needs your written authorisation <sup>[158](#o158)</sup>.
 
 <a id="going-home-without-valid-papers"></a>
 
@@ -2665,7 +2669,7 @@ The limit is Tk 2.5 lakh per transfer, as many times as you like <sup>[N343](#n3
 
 Without a valid iqama, the way out is the Bangladesh Embassy's Special Exit Programme (SEP), if your sponsor's labour office is covered (see item 1 below) <sup>[9](#o9)</sup>. There is no time limit; workers have waited months, mostly without work <sup>[N346 (2023)](#n346)</sup>.
 
-Overstaying any visa can bring a fine up to SR 50,000, up to 6 months in prison and deportation <sup>[152](#o152)</sup>. The re-entry ban, from departure, is usually 3 to 5 years for overstaying or huroob (the employer's report that a worker is absent from work) and 3 to 10 years for working on a tourist or Umrah visa <sup>[N151](#n151)</sup>. Leaving without a legitimate reason means paying your own ticket <sup>[36](#o36)</sup>.
+Overstaying any visa can bring a fine up to SR 50,000, up to 6 months in prison and deportation <sup>[159](#o159)</sup>. The re-entry ban, from departure, is usually 3 to 5 years for overstaying or huroob (the employer's report that a worker is absent from work) and 3 to 10 years for working on a tourist or Umrah visa <sup>[N151](#n151)</sup>. Leaving without a legitimate reason means paying your own ticket <sup>[36](#o36)</sup>.
 
 **To leave through SEP:**
 
@@ -2687,12 +2691,12 @@ Overstaying any visa can bring a fine up to SR 50,000, up to 6 months in prison 
 > - Must Saudi fines be paid before SEP issues an exit visa?
 > - What can a worker do if an SEP application is refused?
 
-**Sponsors under the Makkah, Madinah, Tabuk, Asir, Jazan, Najran or Al Baha labour office** aren't covered by SEP <sup>[9](#o9)</sup>. Contact the Jeddah consulate's labour wing ([Contacts](#contacts)) <sup>[153](#o153)</sup>. Workers seeking special exit, and domestic workers, call the consulate's toll-free hotline, 8002440051, from Jeddah and from outside it, to get the labour welfare wing's service <sup>[N81](#n81)</sup>.
+**Sponsors under the Makkah, Madinah, Tabuk, Asir, Jazan, Najran or Al Baha labour office** aren't covered by SEP <sup>[9](#o9)</sup>. Contact the Jeddah consulate's labour wing ([Contacts](#contacts)) <sup>[160](#o160)</sup>. Workers seeking special exit, and domestic workers, call the consulate's toll-free hotline, 8002440051, from Jeddah and from outside it, to get the labour welfare wing's service <sup>[N81](#n81)</sup>.
 
 > **Need to know**
 > - What is the exit procedure for a worker without valid papers whose sponsor is under the Makkah, Madinah, Tabuk, Asir, Jazan, Najran or Al Baha labour office?
 
-**Women domestic workers,** excluded from SEP (item 1), can report their case on the labour wing's online form ([bangladeshembassy.org.sa/srspub](https://www.bangladeshembassy.org.sa/srspub/)), choosing the domestic worker problem type <sup>[56](#o56)</sup>; how they get an exit visa is not known. In May and June 2025 the expatriates' welfare adviser and his ministry said that, after his talks in Saudi Arabia, a chance had been created to regularise women workers living there illegally, giving no procedure, deadline or cost <sup>[N347](#n347), [N91](#n91)</sup>; the ministry's one-year report in August 2025 said measures had been taken to regularise irregular women workers in Saudi Arabia, Jordan and Oman <sup>[N92](#n92)</sup>.
+**Women domestic workers,** excluded from SEP (item 1), can report their case on the labour wing's online form ([bangladeshembassy.org.sa/srspub](https://www.bangladeshembassy.org.sa/srspub/)), choosing the domestic worker problem type <sup>[63](#o63)</sup>; how they get an exit visa is not known. In May and June 2025 the expatriates' welfare adviser and his ministry said that, after his talks in Saudi Arabia, a chance had been created to regularise women workers living there illegally, giving no procedure, deadline or cost <sup>[N347](#n347), [N91](#n91)</sup>; the ministry's one-year report in August 2025 said measures had been taken to regularise irregular women workers in Saudi Arabia, Jordan and Oman <sup>[N92](#n92)</sup>.
 
 > **Need to know**
 > - How does a woman domestic worker without valid papers get an exit visa?
@@ -2700,14 +2704,14 @@ Overstaying any visa can bring a fine up to SR 50,000, up to 6 months in prison 
 
 **Any other papers problem:**
 
-1. Use the embassy's online form at [bangladeshembassy.org.sa/srspub](https://www.bangladeshembassy.org.sa/srspub/), choosing the problem (huroob, no iqama, in jail, salary, domestic worker), describing it in Bangla or English and attaching iqama and passport copies <sup>[56](#o56)</sup>.
-2. If there's no reply, call the labour wing free on 8001000125 <sup>[80](#o80)</sup>.
-3. Then have a relative write to the ministry (see [Help from Bangladesh](#help-from-bangladesh)) <sup>[70](#o70)</sup>.
+1. Use the embassy's online form at [bangladeshembassy.org.sa/srspub](https://www.bangladeshembassy.org.sa/srspub/), choosing the problem (huroob, no iqama, in jail, salary, domestic worker), describing it in Bangla or English and attaching iqama and passport copies <sup>[63](#o63)</sup>.
+2. If there's no reply, call the labour wing free on 8001000125 <sup>[87](#o87)</sup>.
+3. Then have a relative write to the ministry (see [Help from Bangladesh](#help-from-bangladesh)) <sup>[77](#o77)</sup>.
 
 > **Need to know**
 > - How long does the embassy take to reply to the online request form?
 
-**Without a passport** you need a travel permit (outpass) from the embassy's passport wing <sup>[N348](#n348), [80](#o80)</sup>. Either <sup>[80](#o80), [92](#o92)</sup>:
+**Without a passport** you need a travel permit (outpass) from the embassy's passport wing <sup>[N348](#n348), [87](#o87)</sup>. Either <sup>[87](#o87), [99](#o99)</sup>:
 
 - call 8001000126 free; or
 - book "Consular & Welfare Service" at [passportriyadh.com/appointment](https://passportriyadh.com/appointment/) with your name, phone, passport number and OID number.
@@ -2724,21 +2728,21 @@ In a deportation centre, see [If you are detained](#if-you-are-detained).
 
 ### 15.1 Help from Bangladesh
 
-A relative in Bangladesh can ask the Ministry of Expatriates' Welfare, free, to have the worker brought home; within 7 working days the ministry asks the embassy, the Welfare Board or BMET to do it <sup>[70](#o70)</sup>.
+A relative in Bangladesh can ask the Ministry of Expatriates' Welfare, free, to have the worker brought home; within 7 working days the ministry asks the embassy, the Welfare Board or BMET to do it <sup>[77](#o77)</sup>.
 
-1. <a id="help-from-bangladesh-item-1"></a>**You'll need** <sup>[70](#o70)</sup>:
+1. <a id="help-from-bangladesh-item-1"></a>**You'll need** <sup>[77](#o77)</sup>:
    - proof the person is a migrant worker (passport, BMET smart card, iqama or work permit copies);
    - the Saudi workplace and home addresses;
    - the agency's name and address;
    - the employer's mobile number.
-2. <a id="help-from-bangladesh-item-2"></a>**Send an application** describing what happened, with these papers, to the Ministry of Expatriates' Welfare, Welfare-2 branch (aswelfare@probashi.gov.bd) <sup>[70](#o70)</sup>.
-3. <a id="help-from-bangladesh-item-3"></a>**If nothing happens within 7 working days,** write to the head of its Mission and Welfare wing (adsmission@probashi.gov.bd, 02-41030219, 01711427769) <sup>[70](#o70)</sup>.
+2. <a id="help-from-bangladesh-item-2"></a>**Send an application** describing what happened, with these papers, to the Ministry of Expatriates' Welfare, Welfare-2 branch (aswelfare@probashi.gov.bd) <sup>[77](#o77)</sup>.
+3. <a id="help-from-bangladesh-item-3"></a>**If nothing happens within 7 working days,** write to the head of its Mission and Welfare wing (adsmission@probashi.gov.bd, 02-41030219, 01711427769) <sup>[77](#o77)</sup>.
 
 <a id="amnesties-and-grace-periods"></a>
 
 ### 15.2 Amnesties and grace periods
 
-The last known window to leave without a fine ended on 18 April 2026 <sup>[N162](#n162)</sup>. In it, people whose visit, Umrah or final exit visa expired on 25 February 2026 could leave without a fine by going to the airport with a ticket <sup>[N162](#n162)</sup>; the embassy's notice of 23 March 2026 listed every kind of visit visa, Umrah, transit and final exit visas past their validity on 25 February, and warned that anyone not leaving by 18 April could face serious legal trouble and punishment <sup>[N349](#n349)</sup>. The embassy announces such windows on [bangladeshembassy.org.sa/notice.html](https://www.bangladeshembassy.org.sa/notice.html); check it for a new one <sup>[N162](#n162), [154](#o154)</sup>.
+The last known window to leave without a fine ended on 18 April 2026 <sup>[N162](#n162)</sup>. In it, people whose visit, Umrah or final exit visa expired on 25 February 2026 could leave without a fine by going to the airport with a ticket <sup>[N162](#n162)</sup>; the embassy's notice of 23 March 2026 listed every kind of visit visa, Umrah, transit and final exit visas past their validity on 25 February, and warned that anyone not leaving by 18 April could face serious legal trouble and punishment <sup>[N349](#n349)</sup>. The embassy announces such windows on [bangladeshembassy.org.sa/notice.html](https://www.bangladeshembassy.org.sa/notice.html); check it for a new one <sup>[N162](#n162), [161](#o161)</sup>.
 
 Separately, until the end of 2026 an employer can regularise a work permit that expired more than 12 months ago or was never issued within 6 months of joining; cases not regularised then face legal measures <sup>[N163](#n163)</sup>. On 30 June 2026 the embassy relayed this labour ministry call on its verified Facebook page: work permits (rukhsa amal) expired over 12 months, or not issued over 6 months after entry or transfer, must be issued or renewed within 2026, or legal action follows <sup>[N350](#n350)</sup>.
 
@@ -2755,7 +2759,7 @@ Bangladesh's expatriates' welfare adviser said on 31 May 2025 that Saudi Arabia 
 
 ### 15.3 If you are detained
 
-People picked up in raids have usually been held one to two weeks in a deportation centre, then flown straight home, often with nothing <sup>[N160 (2024)](#n160)</sup>. Jabbar, a worker without papers who believed the police would send him home if they caught him, gave himself up; they took his fingerprints and released him, leaving him with no money for food, his wife said (May 2025) <sup>[N164](#n164)</sup>. Embassy officials visit the centres and issue your travel permit there <sup>[N348](#n348)</sup>; for legal help or to tell your family, see [Work visa: company worker](#work-visa-company-worker), If you or a relative is arrested <sup>[56](#o56), [80](#o80)</sup>. Wages owed can still be claimed after you leave: wage insurance if the whole company stopped paying (see [If you aren't paid, item 5: If the whole company has stopped paying, claim wage insurance](#if-you-arent-paid-item-5)), or a relative's application to the ministry's Welfare-1 branch (see [If you aren't paid, item 4: From Bangladesh, a relative can ask the government to act](#if-you-arent-paid-item-4)) <sup>[101](#o101), [70](#o70)</sup>.
+People picked up in raids have usually been held one to two weeks in a deportation centre, then flown straight home, often with nothing <sup>[N160 (2024)](#n160)</sup>. Jabbar, a worker without papers who believed the police would send him home if they caught him, gave himself up; they took his fingerprints and released him, leaving him with no money for food, his wife said (May 2025) <sup>[N164](#n164)</sup>. Embassy officials visit the centres and issue your travel permit there <sup>[N348](#n348)</sup>; for legal help or to tell your family, see [Work visa: company worker](#work-visa-company-worker), If you or a relative is arrested <sup>[63](#o63), [87](#o87)</sup>. Wages owed can still be claimed after you leave: wage insurance if the whole company stopped paying (see [If you aren't paid, item 5: If the whole company has stopped paying, claim wage insurance](#if-you-arent-paid-item-5)), or a relative's application to the ministry's Welfare-1 branch (see [If you aren't paid, item 4: From Bangladesh, a relative can ask the government to act](#if-you-arent-paid-item-4)) <sup>[108](#o108), [77](#o77)</sup>.
 
 > **Need to know**
 > - Can a friendly-settlement claim be filed, or continued, from Bangladesh after deportation?
@@ -2770,7 +2774,7 @@ Embassy efforts freed 49,503 Bangladeshis from 20 countries in 2012-2016, 17,335
 
 ### 16.1 If a worker dies in Saudi Arabia
 
-1. <a id="if-a-worker-dies-in-saudi-arabia-item-1"></a>**Call the embassy:** +966570212180, or the labour wing free on 8001000125 <sup>[N299](#n299), [80](#o80)</sup>. It registers the death, follows up with the employer and the authorities, and issues the no-objection certificate (NOC) needed for burial or repatriation <sup>[62](#o62)</sup>.
+1. <a id="if-a-worker-dies-in-saudi-arabia-item-1"></a>**Call the embassy:** +966570212180, or the labour wing free on 8001000125 <sup>[N299](#n299), [87](#o87)</sup>. It registers the death, follows up with the employer and the authorities, and issues the no-objection certificate (NOC) needed for burial or repatriation <sup>[69](#o69)</sup>.
 
    The cause of death is recorded in Saudi Arabia, usually as "natural", and Bangladesh does not check it (see [The recorded cause of death](#the-recorded-cause-of-death)) <sup>[N161](#n161)</sup>. If the worker had no valid papers, bringing the body home takes much longer <sup>[N161](#n161)</sup>.
 
@@ -2780,8 +2784,8 @@ Embassy efforts freed 49,503 Bangladeshis from 20 countries in 2012-2016, 17,335
 
 2. <a id="if-a-worker-dies-in-saudi-arabia-item-2"></a>**Ask Bangladesh to bring the body home, or say you want burial in Saudi Arabia.** Under Saudi rules the employer pays to prepare and fly the body home unless the family agrees to burial there <sup>[36](#o36)</sup>. The assistant director of the Faridpur Probashi Kallyan (expatriate welfare) Centre said in June 2026 that the company usually sends the body home and gives other help, and that if it won't, the government brings the body home on the family's application <sup>[N352](#n352)</sup>. On the Bangladesh side, the route depends on the worker's papers:
 
-   - **The worker left with BMET clearance or joined the Welfare Board through the embassy:** tell the Wage Earners' Welfare Board (Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Dhaka) whether the family wants the body brought home or buried in Saudi Arabia <sup>[77](#o77)</sup>. The Board pays to bring the body home, relays the family's wish to the embassy and follows up until the body arrives, free <sup>[N161](#n161), [77](#o77)</sup>. A district welfare centre also takes written applications: in March 2025 the Mymensingh centre's assistant director said it would forward a father's written application to the Board, which would then make all arrangements <sup>[N126](#n126)</sup>.
-   - **The worker had neither, including workers without valid papers:** the family can still apply to the Welfare Board, which asks the ministry to pay <sup>[N161](#n161)</sup>. The ministry's Welfare-2 branch (aswelfare@probashi.gov.bd) also takes applications by email for irregular, undocumented and destitute workers under a 2022 policy; free, action within 7 working days <sup>[70](#o70)</sup>. **You'll need** <sup>[70](#o70)</sup>:
+   - **The worker left with BMET clearance or joined the Welfare Board through the embassy:** tell the Wage Earners' Welfare Board (Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Dhaka) whether the family wants the body brought home or buried in Saudi Arabia <sup>[84](#o84)</sup>. The Board pays to bring the body home, relays the family's wish to the embassy and follows up until the body arrives, free <sup>[N161](#n161), [84](#o84)</sup>. A district welfare centre also takes written applications: in March 2025 the Mymensingh centre's assistant director said it would forward a father's written application to the Board, which would then make all arrangements <sup>[N126](#n126)</sup>.
+   - **The worker had neither, including workers without valid papers:** the family can still apply to the Welfare Board, which asks the ministry to pay <sup>[N161](#n161)</sup>. The ministry's Welfare-2 branch (aswelfare@probashi.gov.bd) also takes applications by email for irregular, undocumented and destitute workers under a 2022 policy; free, action within 7 working days <sup>[77](#o77)</sup>. **You'll need** <sup>[77](#o77)</sup>:
      - a description;
      - the cause of death;
      - the death certificate;
@@ -2797,7 +2801,7 @@ Embassy efforts freed 49,503 Bangladeshis from 20 countries in 2012-2016, 17,335
    > - How long does the Board take to get the body home?
 
    BRAC, a Bangladeshi development organisation, helps families apply through its Migration Programme ([At Dhaka airport](#at-dhaka-airport)) <sup>[N353](#n353), [N161](#n161)</sup>. Union Parishad (local council) chairmen and UNOs have also helped families gather the papers and reach the Board or the ministry <sup>[N264](#n264), [N265](#n265), [N354](#n354), [N355](#n355)</sup>.
-3. <a id="if-a-worker-dies-in-saudi-arabia-item-3"></a>**At the airport,** the Board's desk calls the family, hands over the body at cargo with a Tk 35,000 cheque for transport and burial, and its ambulance carries the body from Dhaka, Chattogram or Sylhet airport, free <sup>[1](#o1), [77](#o77)</sup>. **You'll need** <sup>[77](#o77), [1](#o1)</sup>:
+3. <a id="if-a-worker-dies-in-saudi-arabia-item-3"></a>**At the airport,** the Board's desk calls the family, hands over the body at cargo with a Tk 35,000 cheque for transport and burial, and its ambulance carries the body from Dhaka, Chattogram or Sylhet airport, free <sup>[1](#o1), [84](#o84)</sup>. **You'll need** <sup>[84](#o84), [1](#o1)</sup>:
    - the worker's passport copy;
    - death certificate;
    - NOC;
@@ -2874,19 +2878,19 @@ Saudi law doesn't guarantee that the body of an executed person is handed over: 
 
 ### 16.2 What the family can claim
 
-- **Tk 3 lakh Welfare Board grant,** for workers who left with BMET clearance or joined the Board through the embassy; the Board writes listing the papers <sup>[104 (2024)](#o104), [77](#o77)</sup>. **You'll need** <sup>[77](#o77)</sup>:
+- **Tk 3 lakh Welfare Board grant,** for workers who left with BMET clearance or joined the Board through the embassy; the Board writes listing the papers <sup>[111 (2024)](#o111), [84](#o84)</sup>. **You'll need** <sup>[84](#o84)</sup>:
   - a family-members certificate from the Union Parishad chairman, mayor or councillor;
   - an undertaking on Tk 400 non-judicial stamp paper (samples on [wewb.gov.bd](https://www.wewb.gov.bd/));
   - a statement of the receiving account at any scheduled bank showing account and routing numbers;
   - 2 passport-size colour photos of each heir.
 
-  Send them to the Board; it is free and pays into the account, with an SMS, within 60 working days of complete papers <sup>[77](#o77)</sup>, though families often have to chase it repeatedly <sup>[N161](#n161)</sup>. In April 2026 the Board also gave one family Tk 50,000 in cash at the funeral, on top of the Tk 35,000, with the Tk 3 lakh to follow <sup>[N19](#n19)</sup>.
+  Send them to the Board; it is free and pays into the account, with an SMS, within 60 working days of complete papers <sup>[84](#o84)</sup>, though families often have to chase it repeatedly <sup>[N161](#n161)</sup>. In April 2026 the Board also gave one family Tk 50,000 in cash at the funeral, on top of the Tk 35,000, with the Tk 3 lakh to follow <sup>[N19](#n19)</sup>.
 
   > **Need to know**
   > - When does the Board pay Tk 50,000 in cash at the funeral, and to which families?
-- **Tk 10 lakh life insurance,** for workers who left with BMET clearance from 1 January 2023, covering 5 years from the BMET card's issue <sup>[155](#o155)</sup>. No application if the body comes home; if buried in Saudi Arabia or died after returning, apply at [portal.wewb.gov.bd](https://portal.wewb.gov.bd/) or the Board with the BMET card and passport copy; free, paid within 30 working days <sup>[77](#o77)</sup>. Claims recorded as suicide are often rejected. Middlemen offer to speed up payouts for a large cut; the claim is free and needs no middleman <sup>[N228](#n228)</sup>. Amirun Begum of Narsingdi, who went in November 2022 (before this insurance began), died in September 2023 by suicide, by the Saudi death certificate; when her father asked at Probashi Kallyan Bhaban in Dhaka in January 2024 about the Tk 3 lakh, a staff member looked at the certificate and said that because she had killed herself she wouldn't get the insurance money <sup>[N358 (2024)](#n358)</sup>.
-- **Compensation and unpaid wages from Saudi Arabia.** With the heirs' power of attorney, the embassy pursues them in Saudi courts and sends the money through BMET <sup>[62](#o62)</sup>. The ambassador said at the embassy's National Expatriates' Day meeting (reported January 2024) that the embassy had contracted two Saudi law firms to recover dead workers' unpaid wages and dues, and that Tk 33 crore owed to the families of 65 dead Bangladeshis had been recovered and sent home the previous December <sup>[N57 (2024)](#n57)</sup>. The Board tells the family when compensation is possible; the family prepares a power of attorney (the Board's legal cell helps) and the same four papers as for the grant; the Board pays heirs within 60 working days of receiving the money, free <sup>[77](#o77)</sup>. A relative can also email the ministry (aswelfare@probashi.gov.bd) with proof of migrant status, the employer's name and full address and what is owed; it instructs the embassy and Board within 7 working days, free <sup>[70](#o70)</sup>.
-- **GOSI work-death compensation.** For a work-injury death, GOSI's work-injury insurance (who it covers: Injured or ill) pays the family 84 times the average monthly wage registered with it, plus repatriation <sup>[156](#o156)</sup>. Claim at a GOSI office (toll-free 199044), or from Bangladesh through the embassy with a power of attorney, as for compensation and unpaid wages above <sup>[157](#o157), [62](#o62), [77](#o77)</sup>.
+- **Tk 10 lakh life insurance,** for workers who left with BMET clearance from 1 January 2023, covering 5 years from the BMET card's issue <sup>[162](#o162)</sup>. No application if the body comes home; if buried in Saudi Arabia or died after returning, apply at [portal.wewb.gov.bd](https://portal.wewb.gov.bd/) or the Board with the BMET card and passport copy; free, paid within 30 working days <sup>[84](#o84)</sup>. Claims recorded as suicide are often rejected. Middlemen offer to speed up payouts for a large cut; the claim is free and needs no middleman <sup>[N228](#n228)</sup>. Amirun Begum of Narsingdi, who went in November 2022 (before this insurance began), died in September 2023 by suicide, by the Saudi death certificate; when her father asked at Probashi Kallyan Bhaban in Dhaka in January 2024 about the Tk 3 lakh, a staff member looked at the certificate and said that because she had killed herself she wouldn't get the insurance money <sup>[N358 (2024)](#n358)</sup>.
+- **Compensation and unpaid wages from Saudi Arabia.** With the heirs' power of attorney, the embassy pursues them in Saudi courts and sends the money through BMET <sup>[69](#o69)</sup>. The ambassador said at the embassy's National Expatriates' Day meeting (reported January 2024) that the embassy had contracted two Saudi law firms to recover dead workers' unpaid wages and dues, and that Tk 33 crore owed to the families of 65 dead Bangladeshis had been recovered and sent home the previous December <sup>[N57 (2024)](#n57)</sup>. The Board tells the family when compensation is possible; the family prepares a power of attorney (the Board's legal cell helps) and the same four papers as for the grant; the Board pays heirs within 60 working days of receiving the money, free <sup>[84](#o84)</sup>. A relative can also email the ministry (aswelfare@probashi.gov.bd) with proof of migrant status, the employer's name and full address and what is owed; it instructs the embassy and Board within 7 working days, free <sup>[77](#o77)</sup>.
+- **GOSI work-death compensation.** For a work-injury death, GOSI's work-injury insurance (who it covers: Injured or ill) pays the family 84 times the average monthly wage registered with it, plus repatriation <sup>[163](#o163)</sup>. Claim at a GOSI office (toll-free 199044), or from Bangladesh through the embassy with a power of attorney, as for compensation and unpaid wages above <sup>[164](#o164), [69](#o69), [84](#o84)</sup>.
 
   > **Need to know**
   > - Which papers does GOSI need from the family for a work-death claim?
@@ -2896,47 +2900,47 @@ Saudi law doesn't guarantee that the body of an executed person is handed over: 
 
 ### 16.3 Injured or ill
 
-**To get home:** if you are injured or seriously ill in Saudi Arabia, you or your family apply to the Welfare Board with BMET clearance or membership and a passport copy; free, the Board gets the embassy to bring the worker home, sometimes into hospital, and the airport desk takes them to hospital by ambulance <sup>[77](#o77), [1](#o1)</sup>.
+**To get home:** if you are injured or seriously ill in Saudi Arabia, you or your family apply to the Welfare Board with BMET clearance or membership and a passport copy; free, the Board gets the embassy to bring the worker home, sometimes into hospital, and the airport desk takes them to hospital by ambulance <sup>[84](#o84), [1](#o1)</sup>.
 
 **To get home without valid papers:** the Board can't help directly; it forwards the family's application to the ministry, which writes to the embassy's labour wing <sup>[N373](#n373)</sup>. An employer's case against the worker can hold up the return, as in Mizanur Rahman's case below <sup>[N373](#n373)</sup>.
 
-**Treatment in Saudi Arabia:** the employer must insure you, but the cover doesn't pay for serious illness (see Housing, food and health care) <sup>[10](#o10), [24](#o24)</sup>. A company worker gets up to 120 days' sick leave a year, 30 at full pay, 60 at three-quarters, 30 unpaid <sup>[10](#o10)</sup>; a domestic worker up to 30 days with a medical report, 15 on full pay, the rest on half <sup>[119](#o119)</sup>.
+**Treatment in Saudi Arabia:** the employer must insure you, but the cover doesn't pay for serious illness (see Housing, food and health care) <sup>[10](#o10), [24](#o24)</sup>. A company worker gets up to 120 days' sick leave a year, 30 at full pay, 60 at three-quarters, 30 unpaid <sup>[10](#o10)</sup>; a domestic worker up to 30 days with a medical report, 15 on full pay, the rest on half <sup>[126](#o126)</sup>.
 
-**Treatment of a work injury:** the rules in this paragraph come from the Social Insurance Law of 2024 (Royal Decree M/273 of 2 July 2024), in force from the day after it was issued <sup>[156](#o156)</sup>. That law does not apply to a worker who already had GOSI contribution periods from before it came into force and has not been paid compensation for them; the earlier Social Insurance Law (Royal Decree M/33 of 3/9/1421 Hijri, 2000) still applies to such a worker <sup>[156](#o156)</sup>. Under the 2024 law, GOSI covers a work injury only if it happened after your GOSI registration was complete, or within the time the rules give the employer to register you (or you, if the employer refuses or delays) <sup>[156](#o156)</sup>. If covered, GOSI gives medical care for as long as your condition needs it, at the hospitals and clinics it specifies <sup>[156](#o156)</sup>. If the injury was reported in the way and within the time the rules set, then for each day you can't work, holidays included, from the day after the injury, GOSI pays a daily allowance of 100% of your daily registered wage in the month before the month of the injury, 75% while it pays for your treatment in any hospital, medical centre or the like <sup>[156](#o156)</sup>. The allowance stops when you can work again, recover or die, or when permanent disability is established <sup>[156](#o156)</sup>.
+**Treatment of a work injury:** the rules in this paragraph come from the Social Insurance Law of 2024 (Royal Decree M/273 of 2 July 2024), in force from the day after it was issued <sup>[163](#o163)</sup>. That law does not apply to a worker who already had GOSI contribution periods from before it came into force and has not been paid compensation for them; the earlier Social Insurance Law (Royal Decree M/33 of 3/9/1421 Hijri, 2000) still applies to such a worker <sup>[163](#o163)</sup>. Under the 2024 law, GOSI covers a work injury only if it happened after your GOSI registration was complete, or within the time the rules give the employer to register you (or you, if the employer refuses or delays) <sup>[163](#o163)</sup>. If covered, GOSI gives medical care for as long as your condition needs it, at the hospitals and clinics it specifies <sup>[163](#o163)</sup>. If the injury was reported in the way and within the time the rules set, then for each day you can't work, holidays included, from the day after the injury, GOSI pays a daily allowance of 100% of your daily registered wage in the month before the month of the injury, 75% while it pays for your treatment in any hospital, medical centre or the like <sup>[163](#o163)</sup>. The allowance stops when you can work again, recover or die, or when permanent disability is established <sup>[163](#o163)</sup>.
 
 > **Need to know**
 > - What are the time limits and method for registering a worker and for reporting a work injury to GOSI?
 > - What medical care, daily allowance and lump sums does the earlier Social Insurance Law (2000) give a worker who was registered with GOSI before July 2024?
 
-**GOSI work-injury compensation:** GOSI insures workers against work injury at the employer's cost; domestic workers only if its board decides so <sup>[91](#o91), [156](#o156)</sup>. If a work injury leaves 50-99% or total permanent disability, GOSI pays a non-Saudi worker a lump sum; claim at a GOSI office (toll-free 199044) <sup>[157](#o157)</sup>. Under the 2024 law (for who it covers, see Treatment of a work injury), the monthly benefit behind the lump sum is 100% of your average registered wage over the three months before the month of the injury for total disability, or that times your disability percentage for 50% or more <sup>[156](#o156)</sup>. The lump sum is 84 times that monthly benefit for total disability and 60 times for partial disability <sup>[156](#o156)</sup>. Below 50% disability you get a lump sum of 60 times the partial-disability monthly benefit if you were 45 or under on the day of the injury <sup>[156](#o156)</sup>. If you were older, take off one month's benefit for each year over 45, counting part of a year of six months or more as a full year <sup>[156](#o156)</sup>. Whatever the age, the under-50% lump sum is at least 36 times the assumed monthly benefit <sup>[156](#o156)</sup>.
+**GOSI work-injury compensation:** GOSI insures workers against work injury at the employer's cost; domestic workers only if its board decides so <sup>[98](#o98), [163](#o163)</sup>. If a work injury leaves 50-99% or total permanent disability, GOSI pays a non-Saudi worker a lump sum; claim at a GOSI office (toll-free 199044) <sup>[164](#o164)</sup>. Under the 2024 law (for who it covers, see Treatment of a work injury), the monthly benefit behind the lump sum is 100% of your average registered wage over the three months before the month of the injury for total disability, or that times your disability percentage for 50% or more <sup>[163](#o163)</sup>. The lump sum is 84 times that monthly benefit for total disability and 60 times for partial disability <sup>[163](#o163)</sup>. Below 50% disability you get a lump sum of 60 times the partial-disability monthly benefit if you were 45 or under on the day of the injury <sup>[163](#o163)</sup>. If you were older, take off one month's benefit for each year over 45, counting part of a year of six months or more as a full year <sup>[163](#o163)</sup>. Whatever the age, the under-50% lump sum is at least 36 times the assumed monthly benefit <sup>[163](#o163)</sup>.
 
 > **Need to know**
 > - Are domestic workers now covered by GOSI work-injury insurance?
 > - Which papers does GOSI need, and how long does it take to pay?
 > - Can a worker who has already come home claim from Bangladesh through the embassy?
 
-**Treatment money after coming home:** the Board pays up to Tk 2 lakh <sup>[77](#o77)</sup>; a Board assistant director said in June 2025 that it could give a registered worker up to Tk 1.5 lakh quickly <sup>[N374](#n374)</sup>.
+**Treatment money after coming home:** the Board pays up to Tk 2 lakh <sup>[84](#o84)</sup>; a Board assistant director said in June 2025 that it could give a registered worker up to Tk 1.5 lakh quickly <sup>[N374](#n374)</sup>.
 
 > **Need to know**
 > - Is the Board's treatment grant after coming home up to Tk 2 lakh or up to Tk 1.5 lakh?
 
-**You'll need** <sup>[77](#o77)</sup>:
+**You'll need** <sup>[84](#o84)</sup>:
 
 - BMET clearance card or membership;
 - passport copy;
 - medical papers;
 - a 6R colour photo.
 
-Apply on the Board's portal, at a district welfare centre or at the Board; it checks by video call and pays within 60 working days <sup>[77](#o77)</sup>.
+Apply on the Board's portal, at a district welfare centre or at the Board; it checks by video call and pays within 60 working days <sup>[84](#o84)</sup>.
 
-**Disability insurance:** permanent disability within the 5 years pays 10% to 100% of Tk 10 lakh <sup>[22](#o22), [77](#o77)</sup>. **You'll need** <sup>[77](#o77)</sup>:
+**Disability insurance:** permanent disability within the 5 years pays 10% to 100% of Tk 10 lakh <sup>[22](#o22), [84](#o84)</sup>. **You'll need** <sup>[84](#o84)</sup>:
 
 - BMET clearance card;
 - passport copy;
 - medical papers;
 - a 6R photo showing the disability.
 
-Apply free at the Board, paid within 30 working days (Deputy Director Welfare-2, +88 02 48317085, 01321-158354, dd.welfare2@wewb.gov.bd) <sup>[77](#o77)</sup>.
+Apply free at the Board, paid within 30 working days (Deputy Director Welfare-2, +88 02 48317085, 01321-158354, dd.welfare2@wewb.gov.bd) <sup>[84](#o84)</sup>.
 
 **What illness costs.** An OKUP (Ovibashi Karmi Unnayan Program, a migrant workers' organisation) study in December 2024 found returnees came back with back pain, workplace injuries, heart disease, kidney problems, cancer, high blood pressure, tumours and skin disease; some borrowed from home for treatment, and many came home because they couldn't get treatment <sup>[N115 (2024)](#n115)</sup>.
 
@@ -2950,13 +2954,13 @@ Apply free at the Board, paid within 30 working days (Deputy Director Welfare-2,
 
 ### 16.4 Job lost within 6 months
 
-If you lose the job within 6 months and come home, the migrant worker insurance pays Tk 50,000 <sup>[22](#o22), [77](#o77)</sup>. **You'll need** <sup>[77](#o77)</sup>:
+If you lose the job within 6 months and come home, the migrant worker insurance pays Tk 50,000 <sup>[22](#o22), [84](#o84)</sup>. **You'll need** <sup>[84](#o84)</sup>:
 
 - BMET clearance card;
 - passport copy;
 - copies of the departure and arrival stamp pages.
 
-Apply free at the Board, paid within 30 working days (01712-107301, jahanwewb@gmail.com) <sup>[77](#o77)</sup>. Illness from before leaving isn't covered, and those returning for serious illness are often refused <sup>[N228](#n228)</sup>.
+Apply free at the Board, paid within 30 working days (01712-107301, jahanwewb@gmail.com) <sup>[84](#o84)</sup>. Illness from before leaving isn't covered, and those returning for serious illness are often refused <sup>[N228](#n228)</sup>.
 
 Shariful Islam of Tangail went in October 2023 at a cost of Tk 5 lakh, worked 22 days, was detained by police and sent home on an outpass in December; in January 2024 he said he didn't know why he was sent back or whether he had paid for insurance, and that he had applied nowhere and nobody had told him to <sup>[N358 (2024)](#n358)</sup>.
 
@@ -2964,7 +2968,7 @@ Shariful Islam of Tangail went in October 2023 at a cost of Tk 5 lakh, worked 22
 
 ### 16.5 If the Board doesn't deliver
 
-Complain in this order <sup>[77](#o77)</sup>:
+Complain in this order <sup>[84](#o84)</sup>:
 
 1. The officer named for the service.
 2. The Board's grievance officer (+88 02 55138267, 01684-501891, azizwelfare@gmail.com, 30 working days).
@@ -2975,7 +2979,7 @@ Complain in this order <sup>[77](#o77)</sup>:
 
 ### 16.6 Mental health
 
-The Saudi Health Ministry's psychological consultation line, 920033360, takes calls from anyone in Saudi Arabia, 8 am to 8 pm (Saturday from 1 pm) <sup>[158](#o158)</sup>. After coming home, BRAC's Migration Programme gives counselling ([At Dhaka airport](#at-dhaka-airport)) <sup>[N353](#n353)</sup>.
+The Saudi Health Ministry's psychological consultation line, 920033360, takes calls from anyone in Saudi Arabia, 8 am to 8 pm (Saturday from 1 pm) <sup>[165](#o165)</sup>. After coming home, BRAC's Migration Programme gives counselling ([At Dhaka airport](#at-dhaka-airport)) <sup>[N353](#n353)</sup>.
 
 In an OKUP (Ovibashi Karmi Unnayan Program, a migrant workers' organisation) survey presented in December 2024 of 1,096 returnees from six Middle East countries who came for health services, 55% had come back from Saudi Arabia and 48% came with mental health problems, more often men; domestic workers reported mental problems most <sup>[N115 (2024)](#n115)</sup>. Khokon Howlader of Mirzaganj, Patuakhali, seven or eight years in Saudi Arabia, hanged himself on 24 September 2024 while on a video call with his wife and twin sons, the family said; his body reached Dhaka 22 days later <sup>[N376 (2024)](#n376)</sup>.
 
@@ -2992,18 +2996,18 @@ In an OKUP (Ovibashi Karmi Unnayan Program, a migrant workers' organisation) sur
 
 ### 17.1 What you can bring home
 
-- Duty-free yearly: 2 used phones and 1 new; 100 g gold and 200 g silver jewellery, at most 12 pieces of one kind; 200 cigarettes; and household items such as a TV up to 29 inches <sup>[159](#o159)</sup>.
-- Gold: up to 117 g (10 tola), or one 10-tola bar, once a year if declared, at Tk 5,000 duty per tola; more is confiscated and undeclared bars mean arrest and a criminal case <sup>[159](#o159)</sup>.
-- No alcohol on a Bangladeshi passport; goods to sell are seized <sup>[159](#o159)</sup>.
-- Cash over USD 10,000 or equivalent: declare at customs on the FMJ form (the foreign-currency declaration form) <sup>[159](#o159)</sup>.
+- Duty-free yearly: 2 used phones and 1 new; 100 g gold and 200 g silver jewellery, at most 12 pieces of one kind; 200 cigarettes; and household items such as a TV up to 29 inches <sup>[166](#o166)</sup>.
+- Gold: up to 117 g (10 tola), or one 10-tola bar, once a year if declared, at Tk 5,000 duty per tola; more is confiscated and undeclared bars mean arrest and a criminal case <sup>[166](#o166)</sup>.
+- No alcohol on a Bangladeshi passport; goods to sell are seized <sup>[166](#o166)</sup>.
+- Cash over USD 10,000 or equivalent: declare at customs on the FMJ form (the foreign-currency declaration form) <sup>[166](#o166)</sup>.
 
-Declare goods on the form given on the plane, or at the custom house beside the airport within 7 days <sup>[159](#o159)</sup>. Customs: 13600 <sup>[159](#o159)</sup>.
+Declare goods on the form given on the plane, or at the custom house beside the airport within 7 days <sup>[166](#o166)</sup>. Customs: 13600 <sup>[166](#o166)</sup>.
 
 <a id="at-dhaka-airport"></a>
 
 ### 17.2 At Dhaka airport
 
-- The Probashi Kallyan (expatriate welfare) desk helps with immigration, customs and the airline, free, and takes complaints from returnees abused or cheated abroad (+88 02 8901040, 01321-158352) <sup>[77](#o77), [N251](#n251)</sup>.
+- The Probashi Kallyan (expatriate welfare) desk helps with immigration, customs and the airline, free, and takes complaints from returnees abused or cheated abroad (+88 02 8901040, 01321-158352) <sup>[84](#o84), [N251](#n251)</sup>.
 - Women returning within a year after abuse, torture or fraud get Tk 5,000 there. Bring <sup>[1](#o1)</sup>:
   - passport;
   - BMET clearance;
@@ -3019,14 +3023,14 @@ Declare goods on the form given on the plane, or at the custom house beside the 
 
 ### 17.3 A place to stay
 
-- The Welfare Board's Wage Earners' Centre near Shahjalal airport: book at [wec.wewb.gov.bd](http://wec.wewb.gov.bd/wewb-centre/booking/search) or in person with BMET clearance or Board membership, passport copy and ticket; Tk 100 to register, Tk 200 a night, free airport transport (01321-158301, bwec@wewb.gov.bd) <sup>[77](#o77)</sup>.
-- The airport's Probashi Lounge gives workers with BMET clearance food at up to 30% off and free wifi, phone and printing <sup>[77](#o77)</sup>.
+- The Welfare Board's Wage Earners' Centre near Shahjalal airport: book at [wec.wewb.gov.bd](http://wec.wewb.gov.bd/wewb-centre/booking/search) or in person with BMET clearance or Board membership, passport copy and ticket; Tk 100 to register, Tk 200 a night, free airport transport (01321-158301, bwec@wewb.gov.bd) <sup>[84](#o84)</sup>.
+- The airport's Probashi Lounge gives workers with BMET clearance food at up to 30% off and free wifi, phone and printing <sup>[84](#o84)</sup>.
 
 <a id="legal-help-at-home"></a>
 
 ### 17.4 Legal help at home
 
-For legal help inside Bangladesh, for example if your family is threatened, apply to your district probashi kallyan centre or the Board, which asks the local administration to act, free <sup>[77](#o77)</sup>. The centres are listed with contacts under "District Probashi Kallyan Centre list" on [wewb.gov.bd](https://wewb.gov.bd/) <sup>[160](#o160)</sup>.
+For legal help inside Bangladesh, for example if your family is threatened, apply to your district probashi kallyan centre or the Board, which asks the local administration to act, free <sup>[84](#o84)</sup>. The centres are listed with contacts under "District Probashi Kallyan Centre list" on [wewb.gov.bd](https://wewb.gov.bd/) <sup>[167](#o167)</sup>.
 
 **Kidnapping for ransom.** On 11 January 2025 a gang of expatriate Bangladeshis kidnapped Russell, a Bangladeshi long resident in Saudi Arabia, from Riyadh, tortured him and got his family to pay Tk 35 lakh ransom into a bank account the gang gave, according to Khilgaon police in Dhaka <sup>[N378](#n378)</sup>. After his father-in-law filed a case at Khilgaon police station on 21 January, police arrested three men in Lakshmipur and Brahmanbaria on 31 January, and Tk 12 lakh of the ransom was frozen by court order <sup>[N378](#n378)</sup>.
 
@@ -3038,15 +3042,15 @@ For legal help inside Bangladesh, for example if your family is threatened, appl
 
 ### 17.5 Reintegration loan (PKB)
 
-The Probashi Kallyan Bank (PKB) reintegration loan for starting a business lends up to Tk 50 lakh over up to 10 years at 9% simple interest <sup>[161](#o161)</sup>.
+The Probashi Kallyan Bank (PKB) reintegration loan for starting a business lends up to Tk 50 lakh over up to 10 years at 9% simple interest <sup>[168](#o168)</sup>.
 
-Security depends on the amount <sup>[161](#o161)</sup>:
+Security depends on the amount <sup>[168](#o168)</sup>:
 
 - up to Tk 3 lakh: no collateral;
 - Tk 3-5 lakh: a co-guarantee;
 - above that: a registered land mortgage.
 
-1. <a id="reintegration-loan-pkb-item-1"></a>**You'll need** <sup>[161](#o161)</sup>:
+1. <a id="reintegration-loan-pkb-item-1"></a>**You'll need** <sup>[168](#o168)</sup>:
    - the free application form;
    - 3 passport-size photos;
    - passport and NID copies;
@@ -3063,7 +3067,7 @@ Security depends on the amount <sup>[161](#o161)</sup>:
    > **Need to know**
    > - How does a guarantor get a CIB report?
 
-2. <a id="reintegration-loan-pkb-item-2"></a>**Apply at the PKB branch where the business is** <sup>[161](#o161)</sup>; fees are 0.5% processing and 0.5% documentation, each at most Tk 15,000, and the decision comes within 15 working days of a complete application (16238, or +880 9677-787878 from abroad) <sup>[161](#o161)</sup>.
+2. <a id="reintegration-loan-pkb-item-2"></a>**Apply at the PKB branch where the business is** <sup>[168](#o168)</sup>; fees are 0.5% processing and 0.5% documentation, each at most Tk 15,000, and the decision comes within 15 working days of a complete application (16238, or +880 9677-787878 from abroad) <sup>[168](#o168)</sup>.
 3. <a id="reintegration-loan-pkb-item-3"></a>**If the branch doesn't resolve a problem,** complain in this order:
    1. PKB's grievance officer, the General Manager (Administration and Accounts) (gm2@pkb.gov.bd, +88-02-48321195, 30 working days) <sup>[41](#o41)</sup>.
    2. Its Deputy Managing Director (dmd@pkb.gov.bd, +88-02-48319468, 20 working days) <sup>[41](#o41)</sup>.
@@ -3077,37 +3081,37 @@ Security depends on the amount <sup>[161](#o161)</sup>:
 ## 18 Contacts
 
 - **Bangladesh Embassy, Riyadh,** 8039 Dareen Street, Diplomatic Quarter; 0114195300 <sup>[9](#o9)</sup>.
-  - Labour wing: 8001000125 (free inside Saudi Arabia) or 0114195300 ext. 401-403 <sup>[80](#o80)</sup>.
-  - Passport wing: 8001000126 <sup>[80](#o80)</sup>.
-  - Diplomatic wing: 8001000124 <sup>[80](#o80)</sup>.
+  - Labour wing: 8001000125 (free inside Saudi Arabia) or 0114195300 ext. 401-403 <sup>[87](#o87)</sup>.
+  - Passport wing: 8001000126 <sup>[87](#o87)</sup>.
+  - Diplomatic wing: 8001000124 <sup>[87](#o87)</sup>.
   - Deaths: +966570212180 <sup>[N299](#n299)</sup>.
-  - Labour counsellor: 0114550406, counselorriyadh@probashi.gov.bd <sup>[128](#o128)</sup>. In October 2025 the ambassador was Md. Delwar Hossain, the deputy chief of mission S M Nazmul Hasan and the labour counsellor Muhammad Rezae Rabbi <sup>[N99](#n99)</sup>.
-  - Online requests: [bangladeshembassy.org.sa/srspub](https://www.bangladeshembassy.org.sa/srspub/) <sup>[56](#o56)</sup>.
-  - Notices: [bangladeshembassy.org.sa/notice.html](https://www.bangladeshembassy.org.sa/notice.html) <sup>[154](#o154)</sup>.
-  - Appointments: [passportriyadh.com/appointment](https://passportriyadh.com/appointment/) <sup>[92](#o92)</sup>.
+  - Labour counsellor: 0114550406, counselorriyadh@probashi.gov.bd <sup>[135](#o135)</sup>. In October 2025 the ambassador was Md. Delwar Hossain, the deputy chief of mission S M Nazmul Hasan and the labour counsellor Muhammad Rezae Rabbi <sup>[N99](#n99)</sup>.
+  - Online requests: [bangladeshembassy.org.sa/srspub](https://www.bangladeshembassy.org.sa/srspub/) <sup>[63](#o63)</sup>.
+  - Notices: [bangladeshembassy.org.sa/notice.html](https://www.bangladeshembassy.org.sa/notice.html) <sup>[161](#o161)</sup>.
+  - Appointments: [passportriyadh.com/appointment](https://passportriyadh.com/appointment/) <sup>[99](#o99)</sup>.
 - **Bangladesh Consulate General, Jeddah,** Old Makkah Road, Kilo-3, Bab Al Khalil, Al-Nazlah Al-Sharqiyah <sup>[N379](#n379)</sup>.
-  - Head of Chancery: +966126881740, hoc.jeddah@mofa.gov.bd <sup>[153](#o153)</sup>.
-  - Labour wing counsellor: +966501365198, counselorjeddah@probashi.gov.bd <sup>[153](#o153)</sup>.
-  - Labour wing first secretary: +966126335082, fsjeddah@probashi.gov.bd <sup>[153](#o153)</sup>.
+  - Head of Chancery: +966126881740, hoc.jeddah@mofa.gov.bd <sup>[160](#o160)</sup>.
+  - Labour wing counsellor: +966501365198, counselorjeddah@probashi.gov.bd <sup>[160](#o160)</sup>.
+  - Labour wing first secretary: +966126335082, fsjeddah@probashi.gov.bd <sup>[160](#o160)</sup>.
   - Toll-free hotline: 8002440051, free, every day 8 am to 9 pm Saudi time except weekly and other holidays <sup>[N81](#n81)</sup>. It began in April 2019 as a pilot under an agreement between the ministry and the ILO (International Labour Organization), is now funded by the Wage Earners' Welfare Board, and had taken more than 2 lakh calls by October 2025; a worker in Bisha said it took several tries to get through and operators couldn't check his e-passport status, telling him to check online himself <sup>[N81](#n81)</sup>.
 - **Bangladesh Hajj Office, Jeddah** (under Bangladesh's Ministry of Religious Affairs): missionhajj@gmail.com <sup>[N380](#n380)</sup>. It advertises some posts to Bangladeshis in Saudi Arabia with a valid iqama and passport: in October 2026, protocol assistant and computer operator cum interpreter at SR 4,425-6,875, caretaker cum night guard at SR 2,815-5,090 and drivers at SR 3,250-5,525 a month, age limit 32 <sup>[N380](#n380)</sup>. Applications go by hand or by email, with a handwritten application and CV, 2 passport photos, iqama and passport copies and attested copies of certificates <sup>[N380](#n380)</sup>.
-- **Probashi call centre (Welfare Board):** 16135 free from Bangladesh, +880 9610102030 from abroad, pbcc@wewb.gov.bd <sup>[77](#o77), [83](#o83)</sup>.
+- **Probashi call centre (Welfare Board):** 16135 free from Bangladesh, +880 9610102030 from abroad, pbcc@wewb.gov.bd <sup>[84](#o84), [90](#o90)</sup>.
 - **Ministry of Expatriates' Welfare:**
-  - Unpaid wages and insurance: Welfare-1, saswelfare@probashi.gov.bd, 02-41030251 <sup>[70](#o70)</sup>.
-  - Deaths, return home and women workers: Welfare-2, aswelfare@probashi.gov.bd <sup>[70](#o70)</sup>.
-  - Escalation: Mission and Welfare wing head, adsmission@probashi.gov.bd, 02-41030219 <sup>[70](#o70)</sup>.
-- **Airport Probashi Kallyan desk, Dhaka:** +88 02 8901040, 01321-158352, welfaredesk@gmail.com <sup>[77](#o77)</sup>.
+  - Unpaid wages and insurance: Welfare-1, saswelfare@probashi.gov.bd, 02-41030251 <sup>[77](#o77)</sup>.
+  - Deaths, return home and women workers: Welfare-2, aswelfare@probashi.gov.bd <sup>[77](#o77)</sup>.
+  - Escalation: Mission and Welfare wing head, adsmission@probashi.gov.bd, 02-41030219 <sup>[77](#o77)</sup>.
+- **Airport Probashi Kallyan desk, Dhaka:** +88 02 8901040, 01321-158352, welfaredesk@gmail.com <sup>[84](#o84)</sup>.
 - **BRAC Information Center, Dhaka airport:** 01700797182, 01700797183 <sup>[N377](#n377)</sup>.
-- **Probashi Kallyan Bank:** 16238, +880 9677-787878 from abroad <sup>[161](#o161)</sup>.
-- **Bangladesh Bank complaints (banks, bKash):** 16236, bb.cipc@bb.org.bd <sup>[151](#o151)</sup>.
-- **Hajj and Umrah helpline (Bangladesh):** 16136, +880 9602666707 from abroad, office hours <sup>[134](#o134)</sup>.
-- **Saudi labour ministry (MHRSD):** 19911, Sunday to Thursday, 8 am to 5 pm, Arabic and English; for Bangla, the embassy labour wing's 8001000125 <sup>[103 (2024)](#o103), [79](#o79), [80](#o80)</sup>. Online complaints via its e-services, answered within 5 working days; report labour-law breaches through its Labor Law Violation e-service <sup>[79](#o79), [33 (2024)](#o33)</sup>.
-  - Qiwa: 920000105 <sup>[148](#o148)</sup>.
-  - Ajeer: 920011040, [ajeer.qiwa.sa](https://ajeer.qiwa.sa) <sup>[147 (2024)](#o147)</sup>.
-  - Musaned (domestic workers): 920002866 <sup>[124](#o124)</sup>.
-- **Saudi police:** 911 in Makkah, Madinah, Riyadh and the Eastern region; 999 elsewhere <sup>[152](#o152)</sup>.
-- **GOSI (Saudi social insurance):** 199044, toll-free <sup>[157](#o157)</sup>.
-- **UNHCR, Riyadh:** 009668001000281, toll-free; saprstaf@unhcr.org <sup>[149](#o149)</sup>.
+- **Probashi Kallyan Bank:** 16238, +880 9677-787878 from abroad <sup>[168](#o168)</sup>.
+- **Bangladesh Bank complaints (banks, bKash):** 16236, bb.cipc@bb.org.bd <sup>[158](#o158)</sup>.
+- **Hajj and Umrah helpline (Bangladesh):** 16136, +880 9602666707 from abroad, office hours <sup>[141](#o141)</sup>.
+- **Saudi labour ministry (MHRSD):** 19911, Sunday to Thursday, 8 am to 5 pm, Arabic and English; for Bangla, the embassy labour wing's 8001000125 <sup>[110 (2024)](#o110), [86](#o86), [87](#o87)</sup>. Online complaints via its e-services, answered within 5 working days; report labour-law breaches through its Labor Law Violation e-service <sup>[86](#o86), [33 (2024)](#o33)</sup>.
+  - Qiwa: 920000105 <sup>[155](#o155)</sup>.
+  - Ajeer: 920011040, [ajeer.qiwa.sa](https://ajeer.qiwa.sa) <sup>[154 (2024)](#o154)</sup>.
+  - Musaned (domestic workers): 920002866 <sup>[131](#o131)</sup>.
+- **Saudi police:** 911 in Makkah, Madinah, Riyadh and the Eastern region; 999 elsewhere <sup>[159](#o159)</sup>.
+- **GOSI (Saudi social insurance):** 199044, toll-free <sup>[164](#o164)</sup>.
+- **UNHCR, Riyadh:** 009668001000281, toll-free; saprstaf@unhcr.org <sup>[156](#o156)</sup>.
 
 <a id="references"></a>
 
@@ -3126,7 +3130,7 @@ Security depends on the amount <sup>[161](#o161)</sup>:
 7. <a id="o7"></a>BMET (forwarded by BAIRA), 24 Sep 2025. [সৌদি দূতাবাসের তালিকাভুক্ত রিক্রুটিং এজেন্সিসমূহের তালিকা সরবরাহ প্রসঙ্গে (BMET letter 24 Sep 2025, BAIRA notice 9 Oct 2025)](https://www.baira.org.bd/media/notice/0ISmLr3PlEjV5VXTW3Qj.pdf). Accessed 8 Nov 2026. Possibly outdated.
 8. <a id="o8"></a>Ministry of Human Resources and Social Development (Saudi Arabia). [Labor Law](https://www.hrsd.gov.sa/en/node/5575978). Accessed 7 Nov 2026. Undated: possibly outdated.
 9. <a id="o9"></a>Embassy of Bangladesh, Riyadh. [Special Exit Programme (final exit visa for expired iqama or huroob)](https://www.bangladeshembassy.org.sa/sepsrv.html). Accessed 7 Nov 2026. Undated: possibly outdated.
-10. <a id="o10"></a>Saudi Ministry of Human Resources and Social Development (MHRSD), Dec 2025. [Awareness guide on the rights and duties of employers and workers](https://www.hrsd.gov.sa/sites/default/files/2025-12/awareness-guide-on-the-rights-and-duties-of-employers-and-workers---1-.pdf). Accessed 7 Nov 2026.
+10. <a id="o10"></a>Saudi Ministry of Human Resources and Social Development (MHRSD), Dec 2025. [Awareness guide on the rights and duties of employers and workers](https://www.hrsd.gov.sa/sites/default/files/2025-12/awareness-guide-on-the-rights-and-duties-of-employers-and-workers---1-.pdf). Accessed 7 Nov 2026. Possibly outdated.
 11. <a id="o11"></a>Royal Embassy of Saudi Arabia, Dhaka, 9 May 2019. [Working Visa requirements](https://embassies.mofa.gov.sa/sites/Bangladesh/EN/AboutDiplomaticMission/Visas/Pages/WorkVisa.aspx). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 20 Jul 2025: [https://web.archive.org/web/20250720183536/https://embassies.mofa.gov.sa/sites/Bangladesh/EN/AboutDiplomaticMission/Visas/Pages/WorkVisa.aspx](https://web.archive.org/web/20250720183536/https://embassies.mofa.gov.sa/sites/Bangladesh/EN/AboutDiplomaticMission/Visas/Pages/WorkVisa.aspx). Possibly outdated.
 12. <a id="o12"></a>BMET, Jan 2026. [Skills Verification Test: frequently asked questions (Bangla)](https://bmet.gov.bd/pages/miscellaneous-infos). Accessed 7 Nov 2026.
 13. <a id="o13"></a>Saudi Ministry of Human Resources and Social Development (MHRSD), 8 Sep 2026. [طلب إصدار التأشيرات (Visa issuance request)](https://www.hrsd.gov.sa/ministry-services/services/%D8%B7%D9%84%D8%A8-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%A3%D8%B4%D9%8A%D8%B1%D8%A7%D8%AA). Accessed 7 Nov 2026.
@@ -3138,7 +3142,7 @@ Security depends on the amount <sup>[161](#o161)</sup>:
 19. <a id="o19"></a>District Employment and Manpower Office, Sylhet (BMET), 17 Aug 2025. [BMET registration process for aspiring migrants (Bangla)](http://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 7 Nov 2026. Possibly outdated.
 20. <a id="o20"></a>Bangladesh Police. [Online police clearance certificate system](https://pcc.police.gov.bd/ords/f?p=500). Accessed 7 Nov 2026. Undated: possibly outdated.
 21. <a id="o21"></a>Ministry of Expatriates' Welfare and Overseas Employment, 20 Sep 2026. [Circular re-fixing the Wage Earners' Welfare Board welfare fee (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/5786d973-9426-4c21-acd0-d62583342517.pdf). Accessed 7 Nov 2026.
-22. <a id="o22"></a>BMET and Ministry of Expatriates' Welfare, Dec 2025. [Safe migration leaflet (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/98db1e08e0654b68843c08c81a892444.pdf). Accessed 7 Nov 2026.
+22. <a id="o22"></a>BMET and Ministry of Expatriates' Welfare, Dec 2025. [Safe migration leaflet (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/98db1e08e0654b68843c08c81a892444.pdf). Accessed 7 Nov 2026. Possibly outdated.
 23. <a id="o23"></a>Probashi Kallyan Bank, 23 Sep 2026. [Migration loan (Bangla)](https://pkb.gov.bd/pages/static-pages/6922dca4933eb65569e11660). Accessed 7 Nov 2026.
 24. <a id="o24"></a>Embassy of India, Riyadh, 26 Oct 2026. [Employment in Saudi Arabia: FAQs](https://www.eoiriyadh.gov.in/page/employment-in-saudi-arabia-faqs/). Accessed 7 Nov 2026.
 25. <a id="o25"></a>BMET, 8 Dec 2025. [Recruitment Permission Check List SA-RL0484-2025-600166 (God Gift International, Saudi Arabia)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/af963190e8d444c9ba2c0efcaa9c7c14.pdf). Accessed 7 Nov 2026.
@@ -3162,122 +3166,129 @@ Security depends on the amount <sup>[161](#o161)</sup>:
 43. <a id="o43"></a>BMET, Overseas Employment Platform. [Recruiting agency list](https://www.oep.gov.bd/agencies). Accessed 7 Nov 2026. Undated: possibly outdated.
 44. <a id="o44"></a>BMET. [Complaint application form (Form Ka) for settlement by arbitration (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/fe647f3d68c14792a15f496990376a8a.PDF). Accessed 7 Nov 2026. Undated: possibly outdated.
 45. <a id="o45"></a>Saudi Central Bank (SAMA), 4 Nov 2020. [Instructions to replace the commercial register number with the unified number starting with 7 (Arabic)](https://rulebook.sama.gov.sa/sites/default/files/en_net_file_store/SAMA_EN_4843_VER1.pdf). Accessed 7 Nov 2026. Possibly outdated.
-46. <a id="o46"></a>Saudi Ministry of Commerce. [Query about commercial registration data](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=91). Accessed 7 Nov 2026. Undated: possibly outdated.
-47. <a id="o47"></a>BMET, 5 Nov 2026. [Miscellaneous information: permission letters found by searching 'Saudi' (Bangla)](https://bmet.gov.bd/pages/miscellaneous-infos?search=%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF&page_size=100). Accessed 7 Nov 2026.
-48. <a id="o48"></a>BMET, 5 Nov 2026. [Miscellaneous information: recruiting agencies' recruitment permissions (Bangla)](https://bmet.gov.bd/pages/miscellaneous-infos?filters=%7B%22miscellaneous_info_type%22%3A%20%226922d90c81fc96cef9eb0b8f%22%7D&page_size=100). Accessed 7 Nov 2026.
-49. <a id="o49"></a>BMET (Bureau of Manpower, Employment and Training), 10 Sep 2026. [List of district employment and manpower offices (Bangla)](https://bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c). Accessed 7 Nov 2026.
-50. <a id="o50"></a>BMET, Aug 2026. [List of 64 District Employment and Manpower Offices](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/d7fb5c62-ff62-4ff6-97d2-382edbd67ff9.pdf). Accessed 7 Nov 2026.
-51. <a id="o51"></a>MHRSD, Feb 2023. [Labor Law (English text)](https://www.hrsd.gov.sa/sites/default/files/2023-02/Labor.pdf). Accessed 7 Nov 2026. Possibly outdated.
-52. <a id="o52"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Track your application](https://ksavisa.sa/track-application#fc). Accessed 7 Nov 2026. Undated: possibly outdated.
-53. <a id="o53"></a>Musaned (Ministry of Human Resources and Social Development), 4 Dec 2025. [Visa Status Inquiry](https://musaned.gov.sa/en/services/visa-status-inquiry#fc). Accessed 8 Nov 2026.
-54. <a id="o54"></a>Saudi Ministry of Foreign Affairs. [تفويض مكتب استقدام على تأشيرة عمل (Authorising a recruitment office on a work visa)](https://www.mofa.gov.sa/ar/eservices/Pages/svc4.aspx). Accessed 8 Nov 2026. Undated: possibly outdated.
-55. <a id="o55"></a>Bangladesh Embassy, Riyadh. [E-Demand Attestation user manual](https://beriyadh.org/welcome_page/download/user_manual.pdf). Accessed 7 Nov 2026. Undated: possibly outdated.
-56. <a id="o56"></a>Bangladesh Embassy, Riyadh. [Labour Welfare Wing online service request (complaint form)](https://www.bangladeshembassy.org.sa/srspub/). Accessed 7 Nov 2026. Undated: possibly outdated.
-57. <a id="o57"></a>Technical Training Centre, Joypurhat (BMET), Jan 2026. [How to register on OEP and enrol in a TTC course (Bangla flowchart)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-ttc-joypurhat/2026/1/a0fe79c1-78a6-46e3-91e0-08c6879b583b.pdf). Accessed 7 Nov 2026.
-58. <a id="o58"></a>BMET, Overseas Employment Platform. [Overseas Employment Platform home page](https://www.oep.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
-59. <a id="o59"></a>BMET, 16 Oct 2025. [Warning notice on training and skill tests for Saudi-bound workers (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/020e1ac166b04746a217bcb488a1af68.pdf). Accessed 7 Nov 2026. Possibly outdated.
-60. <a id="o60"></a>Technical Training Centre, Gaibandha (BMET), 23 May 2026. [Admission notice, 3-month courses, July 2026 session (Bangla)](https://ttc.gaibandha.gov.bd/pages/notices/6a1171662de6aeac14f7e3b4). Accessed 7 Nov 2026.
-61. <a id="o61"></a>BMET (Bureau of Manpower, Employment and Training). [Trades and seats at each IMT and TTC (Bangla)](https://bmet.gov.bd/pages/static-pages/6922dc3c933eb65569e0f2b7). Accessed 7 Nov 2026. Undated: possibly outdated.
-62. <a id="o62"></a>Embassy of Bangladesh, Riyadh. [Services provided by the Labour Welfare Wing](https://www.bangladeshembassy.org.sa/labourwing.html). Accessed 7 Nov 2026. Undated: possibly outdated.
-63. <a id="o63"></a>BMET, Mar 2026. [TTC-wise occupations tested under SVP (Bangla, Word file)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/2/dc7e2b1f-5458-4a46-9197-958e2cd8941e.docx). Accessed 7 Nov 2026.
-64. <a id="o64"></a>Central Training Institute, Gazipur (BRTC). [Home page (Bangla)](https://brtcti.gazipur.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
-65. <a id="o65"></a>BMET, 15 Dec 2025. [Takamol warning poster for Saudi-bound workers (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/bc1db8a34f904fde87d6e8b77b07c80c.pdf). Accessed 7 Nov 2026.
-66. <a id="o66"></a>Police Telecom, Bangladesh Police. [National Emergency Service 999](https://telecom-police.portal.gov.bd/pages/static-pages/695e3b0cc4774958d7b72321). Accessed 7 Nov 2026. Undated: possibly outdated.
-67. <a id="o67"></a>Gulf Health Council (Wafid programme). [Wafid: frequently asked questions](https://wafid.com/en/faq/). Accessed 7 Nov 2026. Undated: possibly outdated.
-68. <a id="o68"></a>Gulf Health Council, 21 Oct 2021. [Regulations of Medical Examination of Expatriates Coming to GCC States for Work or Residence (sixth version)](https://wafid.com/static/pdf/Regulations%20of%20Medical%20Examination%20of%20Expatriates%20Coming%20to%20GCC%20States%20for%20Work%20or%20Residence.pdf). Accessed 7 Nov 2026. Possibly outdated.
-69. <a id="o69"></a>Gulf Health Council. [Contact us](https://www.ghc.sa/en/contact-us/). Accessed 7 Nov 2026. Undated: possibly outdated.
-70. <a id="o70"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 7 Nov 2026.
-71. <a id="o71"></a>Rajshahi Metropolitan Police / Special Branch, 23 Oct 2025. [Re-fixed police clearance fee (notice images)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rmp/2024/12/a2f0c820de1e4df684a91ad119e72825.png). Accessed 7 Nov 2026. Possibly outdated.
-72. <a id="o72"></a>Dhaka Metropolitan Police. [DMP police clearance one stop service hotline](https://dmp.gov.bd/online-police-clearance/). Accessed 7 Nov 2026. Undated: possibly outdated.
-73. <a id="o73"></a>Ministry of Foreign Affairs, Bangladesh. [e-Apostille: A Digital Initiative for Document Authentication](https://mofa-servicedirectory.apostille.mygov.bd/eapostille). Accessed 7 Nov 2026. Undated: possibly outdated.
-74. <a id="o74"></a>BMET (memo forwarded by BAIRA), 10 May 2022. [PDO certificate valid for 3 months (Bangla)](https://www.baira.org.bd/media/notice/PUi0gB2d4f8YoCsNlFdj.pdf). Accessed 7 Nov 2026. Possibly outdated.
-75. <a id="o75"></a>Technical Training Centre, Munshiganj (BMET), 27 Oct 2024. [3-day pre-departure orientation programme (PDO) (Bangla)](https://ttc.munshiganj.gov.bd/pages/static-pages/6995d1a635ce18e1c07a908d). Accessed 7 Nov 2026. Possibly outdated.
-76. <a id="o76"></a>BMET (Overseas Employment Platform). [Download PDO certificate](https://www.oep.gov.bd/pdo-certificate). Accessed 7 Nov 2026. Undated: possibly outdated.
-77. <a id="o77"></a>Wage Earners' Welfare Board, Sep 2026. [Citizen Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 7 Nov 2026.
-78. <a id="o78"></a>District Employment and Manpower Office, Chattogram. [Contact](https://bmet.chittagong.gov.bd/pages/static-pages/6990cf2435ce18e1c07199f3). Accessed 7 Nov 2026. Undated: possibly outdated.
-79. <a id="o79"></a>Saudi Ministry of Human Resources and Social Development (MHRSD). [Contact us](https://www.hrsd.gov.sa/en/contact-us). Accessed 7 Nov 2026. Undated: possibly outdated.
-80. <a id="o80"></a>Embassy of Bangladesh, Riyadh. [Contact](https://www.bangladeshembassy.org.sa/contact.html). Accessed 7 Nov 2026. Undated: possibly outdated.
-81. <a id="o81"></a>Saudi Embassy, Dhaka. [E-services (Absher, Najiz, visas)](https://bd.saudiembassy.sa/en/eServices/Pages/default.aspx). Accessed 7 Nov 2026. Undated: possibly outdated.
-82. <a id="o82"></a>Saudi Ministry of Human Resources and Social Development, 28 May 2025. [Guidelines for classification of work permits by skill level](https://www.hrsd.gov.sa/sites/default/files/2025-07/guidelines-for-classification-of-work-permits-by-skill-categories---updated-version---28-may-2025.pdf). Accessed 7 Nov 2026. Possibly outdated.
-83. <a id="o83"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Membership registration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 6 Nov 2026.
-84. <a id="o84"></a>MHRSD, 15 Sep 2026. [Conclusion of the 2026 ban on work under direct sunlight](https://www.hrsd.gov.sa/en/media-center/news/%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1%C2%A0%D9%81%D8%AA%D8%B1%D8%A9%C2%A0%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%C2%A0%D9%82%D8%B1%D8%A7%D8%B1%C2%A0%D8%AD%D8%B8%D8%B1%C2%A0%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%AD%D8%AA%C2%A0%D8%A3%D8%B4%D8%B9%D8%A9%C2%A0%D8%A7%D9%84%D8%B4%D9%85%D8%B3%C2%A0). Accessed 7 Nov 2026.
-85. <a id="o85"></a>National Council for Occupational Safety and Health (Saudi Arabia), Jun 2025. [Implementation of the decision to ban work under direct sunlight begins](https://www.ncosh.gov.sa/en/media-center/news/implementation-of-the-decision-to-ban-work-under-direct-sunlight-begins/). Accessed 7 Nov 2026. Possibly outdated.
-86. <a id="o86"></a>Saudi Ministry of Human Resources and Social Development. [Reporting Violations of Labor Regulations](https://www.hrsd.gov.sa/en/ministry-services/services/%D8%B1%D8%B5%D8%AF-%D8%A8%D9%84%D8%A7%D8%BA%D8%A7%D8%AA-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84). Accessed 7 Nov 2026. Undated: possibly outdated.
-87. <a id="o87"></a>Council of Health Insurance, 14 Jan 2026. [Insurance Information Inquiry](https://www.chi.gov.sa/en/ServicesDirectory/Pages/Eservices-CheckInsurance.aspx). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 14 Jan 2026: [https://web.archive.org/web/20260114090019/https://www.chi.gov.sa/en/ServicesDirectory/pages/eservices-checkinsurance.aspx](https://web.archive.org/web/20260114090019/https://www.chi.gov.sa/en/ServicesDirectory/pages/eservices-checkinsurance.aspx).
-88. <a id="o88"></a>Council of Health Insurance, 14 Oct 2024. [File a Complaint Against Your Employer](https://www.chi.gov.sa/en/servicesdirectory/pages/complaintagaistemployerfinsured.aspx). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 8 May 2025: [https://web.archive.org/web/20250508204037/https://www.chi.gov.sa/en/ServicesDirectory/Pages/ComplaintAgaistEmployerFInsured.aspx](https://web.archive.org/web/20250508204037/https://www.chi.gov.sa/en/ServicesDirectory/Pages/ComplaintAgaistEmployerFInsured.aspx). Possibly outdated.
-89. <a id="o89"></a>Saudi Ministry of Human Resources and Social Development, 20 Nov 2024. [User Guide: Access to Beneficiary Page](https://www.hrsd.gov.sa/sites/default/files/2024-11/User%20Guide%20%E2%80%93%20Access%20to%20Beneficiary%20Page.pdf). Accessed 7 Nov 2026. Possibly outdated.
-90. <a id="o90"></a>Ministry of Human Resources and Social Development. [Client page (Complaints and Reports)](https://www.hrsd.gov.sa/en/ministry-services/services/client-page). Accessed 7 Nov 2026. Undated: possibly outdated.
-91. <a id="o91"></a>General Organization for Social Insurance (GOSI). [Employer FAQs](https://www.gosi.gov.sa/GOSIOnline/FAQ_Employer&locale=en_US). Accessed 7 Nov 2026. Undated: possibly outdated.
-92. <a id="o92"></a>Embassy of Bangladesh, Riyadh (appointment site). [Book an appointment: e-passport and consular & welfare service](https://passportriyadh.com/appointment/). Accessed 7 Nov 2026. Undated: possibly outdated.
-93. <a id="o93"></a>Embassy of Bangladesh, Riyadh. [Instructions for filling in the e-passport form (Bangla)](https://www.bangladeshembassy.org.sa/epassport.html). Accessed 7 Nov 2026. Undated: possibly outdated.
-94. <a id="o94"></a>Embassy of Bangladesh, Stockholm (Ministry of Foreign Affairs). [NID requirements (Bangla)](https://stockholm.mofa.gov.bd/pages/static-pages/nid-requirements-sp4cpn-6a6cad36c202d618dd5a35ef). Accessed 7 Nov 2026. Undated: possibly outdated.
-95. <a id="o95"></a>Saudi Press Agency, 6 Oct 2026. [Saudi Arabia allows skilled workers to process family visas alongside work permits](https://www.spa.gov.sa/en/N2694399). Accessed 7 Nov 2026.
-96. <a id="o96"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Family and Friends visit visa](https://ksavisa.sa/visa/family/details). Accessed 7 Nov 2026. Undated: possibly outdated.
-97. <a id="o97"></a>Saudi Central Bank (SAMA), unified policy wording published by Liva Insurance, Sep 2020. [The Unified Compulsory Motor Insurance Policy](https://www.livainsurance.sa/sites/default/files/2020-09/Policy%20Wording%20-%20Motor%20Third%20Party.pdf). Accessed 7 Nov 2026. Possibly outdated.
-98. <a id="o98"></a>Saudi Ministry of Human Resources and Social Development. [Friendly settlement for labour disputes](https://www.hrsd.gov.sa/en/ministry-services/services/269970). Accessed 7 Nov 2026. Undated: possibly outdated.
-99. <a id="o99"></a>MHRSD, May 2024. [User Guide, Wedi system: Friendly Settlement Service](https://www.hrsd.gov.sa/sites/default/files/2024-05/weddi%20UM.pdf). Accessed 7 Nov 2026. Possibly outdated.
-100. <a id="o100"></a>MHRSD, Oct 2024. [Guidelines for the Expatriate Worker Wage Insurance Service for Private Sector Defaults](https://www.hrsd.gov.sa/sites/default/files/2024-10/Guideline%20for%20the%20Insurance%20Product%20to%20Guarantee%20the%20Rights%20and%20Entitlements%20of%20Expatriate%20Workers%20in%20the%20Private%20Sector.pdf). Accessed 7 Nov 2026. Possibly outdated.
-101. <a id="o101"></a>Al-Etihad Cooperative Insurance (MHRSD wage insurance). [Insurance Policy for the Rights and Dues of Non-Saudi Employees: Coverage Check and Worker Portal](https://labor.aletihad.sa/). Accessed 7 Nov 2026. Undated: possibly outdated.
-102. <a id="o102"></a>MHRSD. [Inquiry about an expatriate employee (e-service)](https://es.hrsd.gov.sa/services/inquiry/nonsaudiempinquiry.aspx). Accessed 7 Nov 2026. Undated: possibly outdated.
-103. <a id="o103"></a>Saudi Ministry of Human Resources and Social Development (MHRSD), 6 May 2024. [19911 Unified Call Centre received over 4 million calls in 2023](https://www.hrsd.gov.sa/en/media-center/news/22032024). Accessed 7 Nov 2026. Possibly outdated.
-104. <a id="o104"></a>Wage Earners' Welfare Board, Dec 2024. [Annual Report 2023-2024 (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 7 Nov 2026. Possibly outdated.
-105. <a id="o105"></a>BMET. [Online complaint (e-service link to OEP)](https://bmet.gov.bd/pages/internal-eservices/%E0%A6%85%E0%A6%A8%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97-ff7e39-6922d97ddbfbab28ce04d2d9). Accessed 7 Nov 2026. Undated: possibly outdated.
-106. <a id="o106"></a>International Labour Organization. [Complaint procedure (Article 26)](https://www.ilo.org/international-labour-standards/ilo-supervisory-system-special-procedures/complaint-procedure-art26). Accessed 7 Nov 2026. Undated: possibly outdated.
-107. <a id="o107"></a>National Legal Aid Services Organization, 30 Mar 2026. [National helpline 16699](https://nlaso.gov.bd/pages/static-pages/69ca4e8234fc363bf320ca55). Accessed 9 Nov 2026.
-108. <a id="o108"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 31: Penalty for sending workers abroad illegally, taking money, etc. (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43321.html). Accessed 8 Nov 2026. Possibly outdated.
-109. <a id="o109"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 39: Cognisability and compoundability of offences (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43338.html). Accessed 8 Nov 2026. Possibly outdated.
-110. <a id="o110"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division). [Overseas Employment and Migrants Act 2013, section 33: penalty for buying or selling demand letters, visas or work permits](http://bdlaws.minlaw.gov.bd/act-1131/section-43327.html). Accessed 8 Nov 2026. Undated: possibly outdated.
-111. <a id="o111"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 27: Legal aid (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43299.html). Accessed 8 Nov 2026. Possibly outdated.
-112. <a id="o112"></a>National Legal Aid Services Organization. [NLASO home page](https://nlaso.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
-113. <a id="o113"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 1 Jan 2024. [Village Courts (Amendment) Act 2024 (Bangla)](http://bdlaws.minlaw.gov.bd/act-details-1488.html). Accessed 8 Nov 2026. Possibly outdated.
-114. <a id="o114"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 41: Complaint to the government (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43340.html). Accessed 8 Nov 2026. Possibly outdated.
-115. <a id="o115"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 43: Recovery of money taken illegally (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43307.html). Accessed 8 Nov 2026. Possibly outdated.
-116. <a id="o116"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 38: Trial (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43337.html). Accessed 8 Nov 2026. Possibly outdated.
-117. <a id="o117"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 28: Right to file a civil suit (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43301.html). Accessed 8 Nov 2026. Possibly outdated.
-118. <a id="o118"></a>MHRSD, 8 Sep 2026. [Transfer of services from another employer (Freedom of movement)](https://www.hrsd.gov.sa/en/ministry-services/services/%D9%86%D9%82%D9%84-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D9%86-%D8%B5%D8%A7%D8%AD%D8%A8-%D8%B9%D9%85%D9%84-%D8%A2%D8%AE%D8%B1-%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%82%D9%84). Accessed 7 Nov 2026.
-119. <a id="o119"></a>Musaned (Ministry of Human Resources and Social Development). [Domestic Workers Regulation (Labor Education)](https://musaned.gov.sa/en/labor-education). Accessed 7 Nov 2026. Undated: possibly outdated.
-120. <a id="o120"></a>Saudi Ministry of Human Resources and Social Development, 21 Jan 2026. [Final stage of mandatory electronic salary transfer for domestic workers](https://www.hrsd.gov.sa/en/media-center/news/%D9%82%D8%B1%D8%A7%D8%B1-%D8%A5%D9%84%D8%B2%D8%A7%D9%85-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%B1%D9%88%D8%A7%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7). Accessed 7 Nov 2026.
-121. <a id="o121"></a>Ministry of Human Resources and Social Development (Saudi Arabia), 15 Jan 2024. [Reducing the maximum limits for costs of recruiting domestic labor services](https://www.hrsd.gov.sa/en/media-center/news/150120241). Accessed 7 Nov 2026. Possibly outdated.
-122. <a id="o122"></a>Ministry of Expatriates' Welfare and Overseas Employment, 26 Aug 2025. [Housekeeping Training Policy (Revised) 2023, issued 26 Aug 2025 (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/e0eeac5e241d42ae9c371c106778d65a.pdf). Accessed 7 Nov 2026. Possibly outdated.
-123. <a id="o123"></a>Office of the Registrar General, Birth and Death Registration. [Birth record verification (everify.bdris.gov.bd)](https://everify.bdris.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
-124. <a id="o124"></a>Saudi Ministry of Human Resources and Social Development. [Electronic documentation of domestic labour contracts (Musaned)](https://www.hrsd.gov.sa/en/ministry-services/services/833342). Accessed 7 Nov 2026. Undated: possibly outdated.
-125. <a id="o125"></a>Ministry of Human Resources and Social Development (Saudi Arabia), 25 Dec 2023. [Insurance of domestic labor contracts through Musaned](https://www.hrsd.gov.sa/en/media-center/news/251220231). Accessed 7 Nov 2026. Possibly outdated.
-126. <a id="o126"></a>Saudi Press Agency, 11 Feb 2015. [Kingdom signs agreement with Bangladesh organizing recruitment of domestic workers](https://www.spa.gov.sa/7621c73aac#fc). Accessed 7 Nov 2026. Possibly outdated.
-127. <a id="o127"></a>Embassy of Bangladesh, Riyadh. [Online Service Request System: your answer (search)](https://www.bangladeshembassy.org.sa/srspub/index.php/main/viewrecord/). Accessed 7 Nov 2026. Undated: possibly outdated.
-128. <a id="o128"></a>Wage Earners' Welfare Board, 6 Oct 2025. [List of Labour Welfare Wings and officers in Bangladesh missions abroad (archived)](https://wewb.portal.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 11 Mar 2026: [https://web.archive.org/web/20260311061946/https://wewb.portal.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0](https://web.archive.org/web/20260311061946/https://wewb.portal.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0). Possibly outdated.
-129. <a id="o129"></a>Saudi Ministry of Human Resources and Social Development, 3 Oct 2024. [Domestic labour disputes to be filed online and decided by labour courts (Arabic)](https://www.hrsd.gov.sa/ar/media-center/news/021020241). Accessed 7 Nov 2026. Possibly outdated.
-130. <a id="o130"></a>Ministry of Human Resources and Social Development (Saudi Arabia). [Family Protection Department](https://www.hrsd.gov.sa/en/ministry/about-ministry/about-us/ministry-sectors/767581). Accessed 7 Nov 2026. Undated: possibly outdated.
-131. <a id="o131"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Umrah visa](https://ksavisa.sa/visa/umrah/details). Accessed 7 Nov 2026. Undated: possibly outdated.
-132. <a id="o132"></a>Ministry of Foreign Affairs KSA (Google Play listing). [Saudi Visa Bio](https://play.google.com/store/apps/details?id=sa.gov.mofa.saudivisabio&hl=en_US). Accessed 7 Nov 2026. Undated: possibly outdated.
-133. <a id="o133"></a>Ministry of Religious Affairs, Umrah branch (via ehaj.hajj.gov.bd), 23 Apr 2026. [Letter to an agency on a pilgrim's complaint of Umrah fraud and unreturned money](https://ehaj.hajj.gov.bd/news/uploads/69ea08276a7000.435969001776945191.pdf). Accessed 7 Nov 2026.
-134. <a id="o134"></a>Ministry of Religious Affairs, Bangladesh. [Hajj portal: pre-registration and registration (Bangla)](https://hajj.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
-135. <a id="o135"></a>Hague Conference on Private International Law (HCCH). [Status table: Apostille Convention](https://www.hcch.net/en/instruments/conventions/status-table/?cid=41). Accessed 7 Nov 2026. Undated: possibly outdated.
-136. <a id="o136"></a>Hague Conference on Private International Law (HCCH). [Apostille Convention: Bangladesh accession and objections](https://www.hcch.net/en/instruments/conventions/status-table/notifications/?csid=1533&disp=type). Accessed 7 Nov 2026. Undated: possibly outdated.
-137. <a id="o137"></a>Government of Bangladesh (Laws of Bangladesh). [Citizenship Act 1951](https://bdlaws.minlaw.gov.bd/act-print-242.html). Accessed 7 Nov 2026. Undated: possibly outdated.
-138. <a id="o138"></a>Consulate General of Bangladesh, Jeddah. [How to apply for e-passport for a new born baby](https://jeddah.mofa.gov.bd/pages/static-pages/how-to-apply-for-mrp-for-a-new-born-baby-7c3890-6952669f35ce18e1c05aa690). Accessed 7 Nov 2026. Undated: possibly outdated.
-139. <a id="o139"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Tourism visa](https://ksavisa.sa/visa/tourism/details). Accessed 7 Nov 2026. Undated: possibly outdated.
-140. <a id="o140"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Package Visa](https://ksavisa.sa/packages). Accessed 7 Nov 2026. Undated: possibly outdated.
-141. <a id="o141"></a>Saudi Tourism Authority (Visit Saudi). [Discover Saudi in One Package (package visa)](https://www.visitsaudi.com/en/campaigns/package-visa#fc). Accessed 7 Nov 2026. Undated: possibly outdated.
-142. <a id="o142"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Business visit visa](https://ksavisa.sa/visa/business-visit/details). Accessed 7 Nov 2026. Undated: possibly outdated.
-143. <a id="o143"></a>Ministry of Education, Saudi Arabia (Study in Saudi). [Frequently Asked Questions](https://studyinsaudi.sa/en/Faq). Accessed 7 Nov 2026. Undated: possibly outdated.
-144. <a id="o144"></a>Saudi Ministry of Education. [Study in Saudi: visa and pathways](https://studyinsaudi.sa/en/VisaOptions). Accessed 7 Nov 2026. Undated: possibly outdated.
-145. <a id="o145"></a>Premium Residency Center. [Saudi Premium Residency products](https://pr.gov.sa/en). Accessed 7 Nov 2026. Undated: possibly outdated.
-146. <a id="o146"></a>Saudi Ministry of Foreign Affairs (KSA Visa platform). [Medical visit visa](https://ksavisa.sa/visa/medical/details). Accessed 7 Nov 2026. Undated: possibly outdated.
-147. <a id="o147"></a>MHRSD, Aug 2024. [Directory of Services Provided to Expatriates 2024 (August edition)](https://www.hrsd.gov.sa/sites/default/files/2024-08/Guide%20to%20Services%20Provided%20for%20Expatriates.pdf). Accessed 7 Nov 2026. Possibly outdated.
-148. <a id="o148"></a>Saudi Ministry of Human Resources and Social Development (MHRSD). [Change expatriate profession (service page)](https://www.hrsd.gov.sa/en/ministry-services/services/70102). Accessed 7 Nov 2026. Undated: possibly outdated.
-149. <a id="o149"></a>UNHCR Saudi Arabia, 5 Mar 2026. [Contact us - UNHCR Kingdom of Saudi Arabia](https://help.unhcr.org/ksa/en/contact-us/). Accessed 7 Nov 2026.
-150. <a id="o150"></a>World Bank, 2 Sep 2025. [Remittance Prices Worldwide: Saudi Arabia to Bangladesh (Q3 2025)](https://remittanceprices.worldbank.org/corridor/SA/BD). Accessed 7 Nov 2026. Possibly outdated.
-151. <a id="o151"></a>Bangladesh Bank. [Customer Interest Protection Centre (CIPC)](https://www.bb.org.bd/en/index.php/services/cipc_procedure). Accessed 7 Nov 2026. Undated: possibly outdated.
-152. <a id="o152"></a>Saudi Press Agency (SPA), quoting the Ministry of Interior, 27 Apr 2026. [Fine of up to SAR 50,000, prison up to six months and deportation for visa overstayers](https://spa.gov.sa/en/N2572721). Accessed 7 Nov 2026.
-153. <a id="o153"></a>Consulate General of Bangladesh, Jeddah. [Officers Profile](https://jeddah.mofa.gov.bd/pages/officers-profile). Accessed 7 Nov 2026. Undated: possibly outdated.
-154. <a id="o154"></a>Embassy of Bangladesh, Riyadh. [Notice](https://www.bangladeshembassy.org.sa/notice.html). Accessed 7 Nov 2026. Undated: possibly outdated.
-155. <a id="o155"></a>Wage Earners' Welfare Board, 1 Jan 2026. [Notice to migrant workers on insurance (image) (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/1/765079f5-04a8-4db9-ad33-031a1ba2d2eb.jpg). Accessed 7 Nov 2026.
-156. <a id="o156"></a>Bureau of Experts at the Council of Ministers (published by MISA), Jul 2025. [Social Insurance Law, Royal Decree M/273 of 26/12/1445H (official translation)](https://misa.gov.sa/app/uploads/2025/07/Social-Insurance-Law.pdf). Accessed 7 Nov 2026. Possibly outdated.
-157. <a id="o157"></a>General Organization for Social Insurance (GOSI). [Occupational Hazard services](https://www.gosi.gov.sa/GOSIOnline/Occupational_Hazard&locale=en_US). Accessed 7 Nov 2026. Undated: possibly outdated.
-158. <a id="o158"></a>Ministry of Health (Saudi Arabia). [(MOH) and Psychiatric Patient](https://www.moh.gov.sa/en/ministry/information-and-services/pages/psychiatry.aspx). Accessed 7 Nov 2026. Undated: possibly outdated.
-159. <a id="o159"></a>Hazrat Shahjalal International Airport (Customs House, Dhaka), Jun 2025. [Customs, HSIA: baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 7 Nov 2026. Possibly outdated.
-160. <a id="o160"></a>Wage Earners' Welfare Board. [District Probashi Kallyan Centre list](https://wewb.gov.bd/pages/officers?filters=%7B%22officer_category%22%3A%20%226922d30281fc96cef9e9b762%22%7D). Accessed 7 Nov 2026. Undated: possibly outdated.
-161. <a id="o161"></a>Probashi Kallyan Bank (PKB), 23 Sep 2026. [Reintegration loan (Bangla)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 7 Nov 2026.
+46. <a id="o46"></a>Saudi Ministry of Commerce, 9 Apr 2026. [Inquire about commercial register data (service form)](https://mc.gov.sa/en/eservices/Pages/Commercial-data.aspx). Accessed 5 Dec 2026.
+47. <a id="o47"></a>Saudi Ministry of Commerce, 9 Apr 2026. [خدمة الاستعلام عن بيانات السجل التجاري (service form, Arabic)](https://mc.gov.sa/ar/eservices/Pages/Commercial-data.aspx). Accessed 5 Dec 2026.
+48. <a id="o48"></a>Zakat, Tax and Customs Authority (ZATCA), 10 Jun 2026. [User Manual - VAT Registration Verification](https://zatca.gov.sa/en/eServices/UserManual/Pages/UserManual-007.aspx). Accessed 5 Dec 2026.
+49. <a id="o49"></a>Zakat, Tax and Customs Authority (ZATCA), 22 Sep 2026. [Verify the Current VAT Registration Status of Any Business](https://zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx). Accessed 5 Dec 2026.
+50. <a id="o50"></a>Zakat, Tax and Customs Authority (ZATCA). [التحقق من التسجيل في ضريبة القيمة المضافة (user manual, PDF)](https://zatca.gov.sa/ar/eServices/Documents/%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%82%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D9%81%D9%8A%20VAT.pdf). Accessed 5 Dec 2026. Undated: possibly outdated.
+51. <a id="o51"></a>Zakat, Tax and Customs Authority (ZATCA), 26 Oct 2026. [VAT Registration for Individuals](https://zatca.gov.sa/en/eServices/Pages/eServices-002.aspx). Accessed 5 Dec 2026.
+52. <a id="o52"></a>Saudi Ministry of Commerce, 25 May 2025. [The new commercial register form is one page, with all its data reached by scanning the QR code](https://mc.gov.sa/ar/mediacenter/News/Pages/25-05-25-01.aspx). Accessed 5 Dec 2026. Possibly outdated.
+53. <a id="o53"></a>Saudi Ministry of Commerce. [Query about commercial registration data](https://mc.gov.sa/en/eservices/Pages/ServiceDetails.aspx?sID=91). Accessed 7 Nov 2026. Undated: possibly outdated.
+54. <a id="o54"></a>BMET, 5 Nov 2026. [Miscellaneous information: permission letters found by searching 'Saudi' (Bangla)](https://bmet.gov.bd/pages/miscellaneous-infos?search=%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF&page_size=100). Accessed 7 Nov 2026.
+55. <a id="o55"></a>BMET, 5 Nov 2026. [Miscellaneous information: recruiting agencies' recruitment permissions (Bangla)](https://bmet.gov.bd/pages/miscellaneous-infos?filters=%7B%22miscellaneous_info_type%22%3A%20%226922d90c81fc96cef9eb0b8f%22%7D&page_size=100). Accessed 7 Nov 2026.
+56. <a id="o56"></a>BMET (Bureau of Manpower, Employment and Training), 10 Sep 2026. [List of district employment and manpower offices (Bangla)](https://bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c). Accessed 7 Nov 2026.
+57. <a id="o57"></a>BMET, Aug 2026. [List of 64 District Employment and Manpower Offices](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/d7fb5c62-ff62-4ff6-97d2-382edbd67ff9.pdf). Accessed 7 Nov 2026.
+58. <a id="o58"></a>MHRSD, Feb 2023. [Labor Law (English text)](https://www.hrsd.gov.sa/sites/default/files/2023-02/Labor.pdf). Accessed 7 Nov 2026. Possibly outdated.
+59. <a id="o59"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Track your application](https://ksavisa.sa/track-application#fc). Accessed 7 Nov 2026. Undated: possibly outdated.
+60. <a id="o60"></a>Musaned (Ministry of Human Resources and Social Development), 4 Dec 2025. [Visa Status Inquiry](https://musaned.gov.sa/en/services/visa-status-inquiry#fc). Accessed 8 Nov 2026. Possibly outdated.
+61. <a id="o61"></a>Saudi Ministry of Foreign Affairs. [تفويض مكتب استقدام على تأشيرة عمل (Authorising a recruitment office on a work visa)](https://www.mofa.gov.sa/ar/eservices/Pages/svc4.aspx). Accessed 8 Nov 2026. Undated: possibly outdated.
+62. <a id="o62"></a>Bangladesh Embassy, Riyadh. [E-Demand Attestation user manual](https://beriyadh.org/welcome_page/download/user_manual.pdf). Accessed 7 Nov 2026. Undated: possibly outdated.
+63. <a id="o63"></a>Bangladesh Embassy, Riyadh. [Labour Welfare Wing online service request (complaint form)](https://www.bangladeshembassy.org.sa/srspub/). Accessed 7 Nov 2026. Undated: possibly outdated.
+64. <a id="o64"></a>Technical Training Centre, Joypurhat (BMET), Jan 2026. [How to register on OEP and enrol in a TTC course (Bangla flowchart)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-ttc-joypurhat/2026/1/a0fe79c1-78a6-46e3-91e0-08c6879b583b.pdf). Accessed 7 Nov 2026.
+65. <a id="o65"></a>BMET, Overseas Employment Platform. [Overseas Employment Platform home page](https://www.oep.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
+66. <a id="o66"></a>BMET, 16 Oct 2025. [Warning notice on training and skill tests for Saudi-bound workers (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/020e1ac166b04746a217bcb488a1af68.pdf). Accessed 7 Nov 2026. Possibly outdated.
+67. <a id="o67"></a>Technical Training Centre, Gaibandha (BMET), 23 May 2026. [Admission notice, 3-month courses, July 2026 session (Bangla)](https://ttc.gaibandha.gov.bd/pages/notices/6a1171662de6aeac14f7e3b4). Accessed 7 Nov 2026.
+68. <a id="o68"></a>BMET (Bureau of Manpower, Employment and Training). [Trades and seats at each IMT and TTC (Bangla)](https://bmet.gov.bd/pages/static-pages/6922dc3c933eb65569e0f2b7). Accessed 7 Nov 2026. Undated: possibly outdated.
+69. <a id="o69"></a>Embassy of Bangladesh, Riyadh. [Services provided by the Labour Welfare Wing](https://www.bangladeshembassy.org.sa/labourwing.html). Accessed 7 Nov 2026. Undated: possibly outdated.
+70. <a id="o70"></a>BMET, Mar 2026. [TTC-wise occupations tested under SVP (Bangla, Word file)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/2/dc7e2b1f-5458-4a46-9197-958e2cd8941e.docx). Accessed 7 Nov 2026.
+71. <a id="o71"></a>Central Training Institute, Gazipur (BRTC). [Home page (Bangla)](https://brtcti.gazipur.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
+72. <a id="o72"></a>BMET, 15 Dec 2025. [Takamol warning poster for Saudi-bound workers (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/bc1db8a34f904fde87d6e8b77b07c80c.pdf). Accessed 7 Nov 2026.
+73. <a id="o73"></a>Police Telecom, Bangladesh Police. [National Emergency Service 999](https://telecom-police.portal.gov.bd/pages/static-pages/695e3b0cc4774958d7b72321). Accessed 7 Nov 2026. Undated: possibly outdated.
+74. <a id="o74"></a>Gulf Health Council (Wafid programme). [Wafid: frequently asked questions](https://wafid.com/en/faq/). Accessed 7 Nov 2026. Undated: possibly outdated.
+75. <a id="o75"></a>Gulf Health Council, 21 Oct 2021. [Regulations of Medical Examination of Expatriates Coming to GCC States for Work or Residence (sixth version)](https://wafid.com/static/pdf/Regulations%20of%20Medical%20Examination%20of%20Expatriates%20Coming%20to%20GCC%20States%20for%20Work%20or%20Residence.pdf). Accessed 7 Nov 2026. Possibly outdated.
+76. <a id="o76"></a>Gulf Health Council. [Contact us](https://www.ghc.sa/en/contact-us/). Accessed 7 Nov 2026. Undated: possibly outdated.
+77. <a id="o77"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 7 Nov 2026.
+78. <a id="o78"></a>Rajshahi Metropolitan Police / Special Branch, 23 Oct 2025. [Re-fixed police clearance fee (notice images)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rmp/2024/12/a2f0c820de1e4df684a91ad119e72825.png). Accessed 7 Nov 2026. Possibly outdated.
+79. <a id="o79"></a>Dhaka Metropolitan Police. [DMP police clearance one stop service hotline](https://dmp.gov.bd/online-police-clearance/). Accessed 7 Nov 2026. Undated: possibly outdated.
+80. <a id="o80"></a>Ministry of Foreign Affairs, Bangladesh. [e-Apostille: A Digital Initiative for Document Authentication](https://mofa-servicedirectory.apostille.mygov.bd/eapostille). Accessed 7 Nov 2026. Undated: possibly outdated.
+81. <a id="o81"></a>BMET (memo forwarded by BAIRA), 10 May 2022. [PDO certificate valid for 3 months (Bangla)](https://www.baira.org.bd/media/notice/PUi0gB2d4f8YoCsNlFdj.pdf). Accessed 7 Nov 2026. Possibly outdated.
+82. <a id="o82"></a>Technical Training Centre, Munshiganj (BMET), 27 Oct 2024. [3-day pre-departure orientation programme (PDO) (Bangla)](https://ttc.munshiganj.gov.bd/pages/static-pages/6995d1a635ce18e1c07a908d). Accessed 7 Nov 2026. Possibly outdated.
+83. <a id="o83"></a>BMET (Overseas Employment Platform). [Download PDO certificate](https://www.oep.gov.bd/pdo-certificate). Accessed 7 Nov 2026. Undated: possibly outdated.
+84. <a id="o84"></a>Wage Earners' Welfare Board, Sep 2026. [Citizen Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 7 Nov 2026.
+85. <a id="o85"></a>District Employment and Manpower Office, Chattogram. [Contact](https://bmet.chittagong.gov.bd/pages/static-pages/6990cf2435ce18e1c07199f3). Accessed 7 Nov 2026. Undated: possibly outdated.
+86. <a id="o86"></a>Saudi Ministry of Human Resources and Social Development (MHRSD). [Contact us](https://www.hrsd.gov.sa/en/contact-us). Accessed 7 Nov 2026. Undated: possibly outdated.
+87. <a id="o87"></a>Embassy of Bangladesh, Riyadh. [Contact](https://www.bangladeshembassy.org.sa/contact.html). Accessed 7 Nov 2026. Undated: possibly outdated.
+88. <a id="o88"></a>Saudi Embassy, Dhaka. [E-services (Absher, Najiz, visas)](https://bd.saudiembassy.sa/en/eServices/Pages/default.aspx). Accessed 7 Nov 2026. Undated: possibly outdated.
+89. <a id="o89"></a>Saudi Ministry of Human Resources and Social Development, 28 May 2025. [Guidelines for classification of work permits by skill level](https://www.hrsd.gov.sa/sites/default/files/2025-07/guidelines-for-classification-of-work-permits-by-skill-categories---updated-version---28-may-2025.pdf). Accessed 7 Nov 2026. Possibly outdated.
+90. <a id="o90"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Membership registration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 6 Nov 2026.
+91. <a id="o91"></a>MHRSD, 15 Sep 2026. [Conclusion of the 2026 ban on work under direct sunlight](https://www.hrsd.gov.sa/en/media-center/news/%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1%C2%A0%D9%81%D8%AA%D8%B1%D8%A9%C2%A0%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%C2%A0%D9%82%D8%B1%D8%A7%D8%B1%C2%A0%D8%AD%D8%B8%D8%B1%C2%A0%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%AD%D8%AA%C2%A0%D8%A3%D8%B4%D8%B9%D8%A9%C2%A0%D8%A7%D9%84%D8%B4%D9%85%D8%B3%C2%A0). Accessed 7 Nov 2026.
+92. <a id="o92"></a>National Council for Occupational Safety and Health (Saudi Arabia), Jun 2025. [Implementation of the decision to ban work under direct sunlight begins](https://www.ncosh.gov.sa/en/media-center/news/implementation-of-the-decision-to-ban-work-under-direct-sunlight-begins/). Accessed 7 Nov 2026. Possibly outdated.
+93. <a id="o93"></a>Saudi Ministry of Human Resources and Social Development. [Reporting Violations of Labor Regulations](https://www.hrsd.gov.sa/en/ministry-services/services/%D8%B1%D8%B5%D8%AF-%D8%A8%D9%84%D8%A7%D8%BA%D8%A7%D8%AA-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D9%84). Accessed 7 Nov 2026. Undated: possibly outdated.
+94. <a id="o94"></a>Council of Health Insurance, 14 Jan 2026. [Insurance Information Inquiry](https://www.chi.gov.sa/en/ServicesDirectory/Pages/Eservices-CheckInsurance.aspx). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 14 Jan 2026: [https://web.archive.org/web/20260114090019/https://www.chi.gov.sa/en/ServicesDirectory/pages/eservices-checkinsurance.aspx](https://web.archive.org/web/20260114090019/https://www.chi.gov.sa/en/ServicesDirectory/pages/eservices-checkinsurance.aspx).
+95. <a id="o95"></a>Council of Health Insurance, 14 Oct 2024. [File a Complaint Against Your Employer](https://www.chi.gov.sa/en/servicesdirectory/pages/complaintagaistemployerfinsured.aspx). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 8 May 2025: [https://web.archive.org/web/20250508204037/https://www.chi.gov.sa/en/ServicesDirectory/Pages/ComplaintAgaistEmployerFInsured.aspx](https://web.archive.org/web/20250508204037/https://www.chi.gov.sa/en/ServicesDirectory/Pages/ComplaintAgaistEmployerFInsured.aspx). Possibly outdated.
+96. <a id="o96"></a>Saudi Ministry of Human Resources and Social Development, 20 Nov 2024. [User Guide: Access to Beneficiary Page](https://www.hrsd.gov.sa/sites/default/files/2024-11/User%20Guide%20%E2%80%93%20Access%20to%20Beneficiary%20Page.pdf). Accessed 7 Nov 2026. Possibly outdated.
+97. <a id="o97"></a>Ministry of Human Resources and Social Development. [Client page (Complaints and Reports)](https://www.hrsd.gov.sa/en/ministry-services/services/client-page). Accessed 7 Nov 2026. Undated: possibly outdated.
+98. <a id="o98"></a>General Organization for Social Insurance (GOSI). [Employer FAQs](https://www.gosi.gov.sa/GOSIOnline/FAQ_Employer&locale=en_US). Accessed 7 Nov 2026. Undated: possibly outdated.
+99. <a id="o99"></a>Embassy of Bangladesh, Riyadh (appointment site). [Book an appointment: e-passport and consular & welfare service](https://passportriyadh.com/appointment/). Accessed 7 Nov 2026. Undated: possibly outdated.
+100. <a id="o100"></a>Embassy of Bangladesh, Riyadh. [Instructions for filling in the e-passport form (Bangla)](https://www.bangladeshembassy.org.sa/epassport.html). Accessed 7 Nov 2026. Undated: possibly outdated.
+101. <a id="o101"></a>Embassy of Bangladesh, Stockholm (Ministry of Foreign Affairs). [NID requirements (Bangla)](https://stockholm.mofa.gov.bd/pages/static-pages/nid-requirements-sp4cpn-6a6cad36c202d618dd5a35ef). Accessed 7 Nov 2026. Undated: possibly outdated.
+102. <a id="o102"></a>Saudi Press Agency, 6 Oct 2026. [Saudi Arabia allows skilled workers to process family visas alongside work permits](https://www.spa.gov.sa/en/N2694399). Accessed 7 Nov 2026.
+103. <a id="o103"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Family and Friends visit visa](https://ksavisa.sa/visa/family/details). Accessed 7 Nov 2026. Undated: possibly outdated.
+104. <a id="o104"></a>Saudi Central Bank (SAMA), unified policy wording published by Liva Insurance, Sep 2020. [The Unified Compulsory Motor Insurance Policy](https://www.livainsurance.sa/sites/default/files/2020-09/Policy%20Wording%20-%20Motor%20Third%20Party.pdf). Accessed 7 Nov 2026. Possibly outdated.
+105. <a id="o105"></a>Saudi Ministry of Human Resources and Social Development. [Friendly settlement for labour disputes](https://www.hrsd.gov.sa/en/ministry-services/services/269970). Accessed 7 Nov 2026. Undated: possibly outdated.
+106. <a id="o106"></a>MHRSD, May 2024. [User Guide, Wedi system: Friendly Settlement Service](https://www.hrsd.gov.sa/sites/default/files/2024-05/weddi%20UM.pdf). Accessed 7 Nov 2026. Possibly outdated.
+107. <a id="o107"></a>MHRSD, Oct 2024. [Guidelines for the Expatriate Worker Wage Insurance Service for Private Sector Defaults](https://www.hrsd.gov.sa/sites/default/files/2024-10/Guideline%20for%20the%20Insurance%20Product%20to%20Guarantee%20the%20Rights%20and%20Entitlements%20of%20Expatriate%20Workers%20in%20the%20Private%20Sector.pdf). Accessed 7 Nov 2026. Possibly outdated.
+108. <a id="o108"></a>Al-Etihad Cooperative Insurance (MHRSD wage insurance). [Insurance Policy for the Rights and Dues of Non-Saudi Employees: Coverage Check and Worker Portal](https://labor.aletihad.sa/). Accessed 7 Nov 2026. Undated: possibly outdated.
+109. <a id="o109"></a>MHRSD. [Inquiry about an expatriate employee (e-service)](https://es.hrsd.gov.sa/services/inquiry/nonsaudiempinquiry.aspx). Accessed 7 Nov 2026. Undated: possibly outdated.
+110. <a id="o110"></a>Saudi Ministry of Human Resources and Social Development (MHRSD), 6 May 2024. [19911 Unified Call Centre received over 4 million calls in 2023](https://www.hrsd.gov.sa/en/media-center/news/22032024). Accessed 7 Nov 2026. Possibly outdated.
+111. <a id="o111"></a>Wage Earners' Welfare Board, Dec 2024. [Annual Report 2023-2024 (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 7 Nov 2026. Possibly outdated.
+112. <a id="o112"></a>BMET. [Online complaint (e-service link to OEP)](https://bmet.gov.bd/pages/internal-eservices/%E0%A6%85%E0%A6%A8%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97-ff7e39-6922d97ddbfbab28ce04d2d9). Accessed 7 Nov 2026. Undated: possibly outdated.
+113. <a id="o113"></a>International Labour Organization. [Complaint procedure (Article 26)](https://www.ilo.org/international-labour-standards/ilo-supervisory-system-special-procedures/complaint-procedure-art26). Accessed 7 Nov 2026. Undated: possibly outdated.
+114. <a id="o114"></a>National Legal Aid Services Organization, 30 Mar 2026. [National helpline 16699](https://nlaso.gov.bd/pages/static-pages/69ca4e8234fc363bf320ca55). Accessed 9 Nov 2026.
+115. <a id="o115"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 31: Penalty for sending workers abroad illegally, taking money, etc. (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43321.html). Accessed 8 Nov 2026. Possibly outdated.
+116. <a id="o116"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 39: Cognisability and compoundability of offences (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43338.html). Accessed 8 Nov 2026. Possibly outdated.
+117. <a id="o117"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division). [Overseas Employment and Migrants Act 2013, section 33: penalty for buying or selling demand letters, visas or work permits](http://bdlaws.minlaw.gov.bd/act-1131/section-43327.html). Accessed 8 Nov 2026. Undated: possibly outdated.
+118. <a id="o118"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 27: Legal aid (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43299.html). Accessed 8 Nov 2026. Possibly outdated.
+119. <a id="o119"></a>National Legal Aid Services Organization. [NLASO home page](https://nlaso.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
+120. <a id="o120"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 1 Jan 2024. [Village Courts (Amendment) Act 2024 (Bangla)](http://bdlaws.minlaw.gov.bd/act-details-1488.html). Accessed 8 Nov 2026. Possibly outdated.
+121. <a id="o121"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 41: Complaint to the government (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43340.html). Accessed 8 Nov 2026. Possibly outdated.
+122. <a id="o122"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 43: Recovery of money taken illegally (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43307.html). Accessed 8 Nov 2026. Possibly outdated.
+123. <a id="o123"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 38: Trial (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43337.html). Accessed 8 Nov 2026. Possibly outdated.
+124. <a id="o124"></a>Laws of Bangladesh (Legislative and Parliamentary Affairs Division), 27 Oct 2013. [Overseas Employment and Migrants Act 2013, section 28: Right to file a civil suit (Bangla)](http://bdlaws.minlaw.gov.bd/act-1131/section-43301.html). Accessed 8 Nov 2026. Possibly outdated.
+125. <a id="o125"></a>MHRSD, 8 Sep 2026. [Transfer of services from another employer (Freedom of movement)](https://www.hrsd.gov.sa/en/ministry-services/services/%D9%86%D9%82%D9%84-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D9%86-%D8%B5%D8%A7%D8%AD%D8%A8-%D8%B9%D9%85%D9%84-%D8%A2%D8%AE%D8%B1-%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%82%D9%84). Accessed 7 Nov 2026.
+126. <a id="o126"></a>Musaned (Ministry of Human Resources and Social Development). [Domestic Workers Regulation (Labor Education)](https://musaned.gov.sa/en/labor-education). Accessed 7 Nov 2026. Undated: possibly outdated.
+127. <a id="o127"></a>Saudi Ministry of Human Resources and Social Development, 21 Jan 2026. [Final stage of mandatory electronic salary transfer for domestic workers](https://www.hrsd.gov.sa/en/media-center/news/%D9%82%D8%B1%D8%A7%D8%B1-%D8%A5%D9%84%D8%B2%D8%A7%D9%85-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%B1%D9%88%D8%A7%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7). Accessed 7 Nov 2026.
+128. <a id="o128"></a>Ministry of Human Resources and Social Development (Saudi Arabia), 15 Jan 2024. [Reducing the maximum limits for costs of recruiting domestic labor services](https://www.hrsd.gov.sa/en/media-center/news/150120241). Accessed 7 Nov 2026. Possibly outdated.
+129. <a id="o129"></a>Ministry of Expatriates' Welfare and Overseas Employment, 26 Aug 2025. [Housekeeping Training Policy (Revised) 2023, issued 26 Aug 2025 (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/e0eeac5e241d42ae9c371c106778d65a.pdf). Accessed 7 Nov 2026. Possibly outdated.
+130. <a id="o130"></a>Office of the Registrar General, Birth and Death Registration. [Birth record verification (everify.bdris.gov.bd)](https://everify.bdris.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
+131. <a id="o131"></a>Saudi Ministry of Human Resources and Social Development. [Electronic documentation of domestic labour contracts (Musaned)](https://www.hrsd.gov.sa/en/ministry-services/services/833342). Accessed 7 Nov 2026. Undated: possibly outdated.
+132. <a id="o132"></a>Ministry of Human Resources and Social Development (Saudi Arabia), 25 Dec 2023. [Insurance of domestic labor contracts through Musaned](https://www.hrsd.gov.sa/en/media-center/news/251220231). Accessed 7 Nov 2026. Possibly outdated.
+133. <a id="o133"></a>Saudi Press Agency, 11 Feb 2015. [Kingdom signs agreement with Bangladesh organizing recruitment of domestic workers](https://www.spa.gov.sa/7621c73aac#fc). Accessed 7 Nov 2026. Possibly outdated.
+134. <a id="o134"></a>Embassy of Bangladesh, Riyadh. [Online Service Request System: your answer (search)](https://www.bangladeshembassy.org.sa/srspub/index.php/main/viewrecord/). Accessed 7 Nov 2026. Undated: possibly outdated.
+135. <a id="o135"></a>Wage Earners' Welfare Board, 6 Oct 2025. [List of Labour Welfare Wings and officers in Bangladesh missions abroad (archived)](https://wewb.portal.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 11 Mar 2026: [https://web.archive.org/web/20260311061946/https://wewb.portal.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0](https://web.archive.org/web/20260311061946/https://wewb.portal.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0). Possibly outdated.
+136. <a id="o136"></a>Saudi Ministry of Human Resources and Social Development, 3 Oct 2024. [Domestic labour disputes to be filed online and decided by labour courts (Arabic)](https://www.hrsd.gov.sa/ar/media-center/news/021020241). Accessed 7 Nov 2026. Possibly outdated.
+137. <a id="o137"></a>Ministry of Human Resources and Social Development (Saudi Arabia). [Family Protection Department](https://www.hrsd.gov.sa/en/ministry/about-ministry/about-us/ministry-sectors/767581). Accessed 7 Nov 2026. Undated: possibly outdated.
+138. <a id="o138"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Umrah visa](https://ksavisa.sa/visa/umrah/details). Accessed 7 Nov 2026. Undated: possibly outdated.
+139. <a id="o139"></a>Ministry of Foreign Affairs KSA (Google Play listing). [Saudi Visa Bio](https://play.google.com/store/apps/details?id=sa.gov.mofa.saudivisabio&hl=en_US). Accessed 7 Nov 2026. Undated: possibly outdated.
+140. <a id="o140"></a>Ministry of Religious Affairs, Umrah branch (via ehaj.hajj.gov.bd), 23 Apr 2026. [Letter to an agency on a pilgrim's complaint of Umrah fraud and unreturned money](https://ehaj.hajj.gov.bd/news/uploads/69ea08276a7000.435969001776945191.pdf). Accessed 7 Nov 2026.
+141. <a id="o141"></a>Ministry of Religious Affairs, Bangladesh. [Hajj portal: pre-registration and registration (Bangla)](https://hajj.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
+142. <a id="o142"></a>Hague Conference on Private International Law (HCCH). [Status table: Apostille Convention](https://www.hcch.net/en/instruments/conventions/status-table/?cid=41). Accessed 7 Nov 2026. Undated: possibly outdated.
+143. <a id="o143"></a>Hague Conference on Private International Law (HCCH). [Apostille Convention: Bangladesh accession and objections](https://www.hcch.net/en/instruments/conventions/status-table/notifications/?csid=1533&disp=type). Accessed 7 Nov 2026. Undated: possibly outdated.
+144. <a id="o144"></a>Government of Bangladesh (Laws of Bangladesh). [Citizenship Act 1951](https://bdlaws.minlaw.gov.bd/act-print-242.html). Accessed 7 Nov 2026. Undated: possibly outdated.
+145. <a id="o145"></a>Consulate General of Bangladesh, Jeddah. [How to apply for e-passport for a new born baby](https://jeddah.mofa.gov.bd/pages/static-pages/how-to-apply-for-mrp-for-a-new-born-baby-7c3890-6952669f35ce18e1c05aa690). Accessed 7 Nov 2026. Undated: possibly outdated.
+146. <a id="o146"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Tourism visa](https://ksavisa.sa/visa/tourism/details). Accessed 7 Nov 2026. Undated: possibly outdated.
+147. <a id="o147"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Package Visa](https://ksavisa.sa/packages). Accessed 7 Nov 2026. Undated: possibly outdated.
+148. <a id="o148"></a>Saudi Tourism Authority (Visit Saudi). [Discover Saudi in One Package (package visa)](https://www.visitsaudi.com/en/campaigns/package-visa#fc). Accessed 7 Nov 2026. Undated: possibly outdated.
+149. <a id="o149"></a>Saudi Ministry of Foreign Affairs (KSA Visa). [Business visit visa](https://ksavisa.sa/visa/business-visit/details). Accessed 7 Nov 2026. Undated: possibly outdated.
+150. <a id="o150"></a>Ministry of Education, Saudi Arabia (Study in Saudi). [Frequently Asked Questions](https://studyinsaudi.sa/en/Faq). Accessed 7 Nov 2026. Undated: possibly outdated.
+151. <a id="o151"></a>Saudi Ministry of Education. [Study in Saudi: visa and pathways](https://studyinsaudi.sa/en/VisaOptions). Accessed 7 Nov 2026. Undated: possibly outdated.
+152. <a id="o152"></a>Premium Residency Center. [Saudi Premium Residency products](https://pr.gov.sa/en). Accessed 7 Nov 2026. Undated: possibly outdated.
+153. <a id="o153"></a>Saudi Ministry of Foreign Affairs (KSA Visa platform). [Medical visit visa](https://ksavisa.sa/visa/medical/details). Accessed 7 Nov 2026. Undated: possibly outdated.
+154. <a id="o154"></a>MHRSD, Aug 2024. [Directory of Services Provided to Expatriates 2024 (August edition)](https://www.hrsd.gov.sa/sites/default/files/2024-08/Guide%20to%20Services%20Provided%20for%20Expatriates.pdf). Accessed 7 Nov 2026. Possibly outdated.
+155. <a id="o155"></a>Saudi Ministry of Human Resources and Social Development (MHRSD). [Change expatriate profession (service page)](https://www.hrsd.gov.sa/en/ministry-services/services/70102). Accessed 7 Nov 2026. Undated: possibly outdated.
+156. <a id="o156"></a>UNHCR Saudi Arabia, 5 Mar 2026. [Contact us - UNHCR Kingdom of Saudi Arabia](https://help.unhcr.org/ksa/en/contact-us/). Accessed 7 Nov 2026.
+157. <a id="o157"></a>World Bank, 2 Sep 2025. [Remittance Prices Worldwide: Saudi Arabia to Bangladesh (Q3 2025)](https://remittanceprices.worldbank.org/corridor/SA/BD). Accessed 7 Nov 2026. Possibly outdated.
+158. <a id="o158"></a>Bangladesh Bank. [Customer Interest Protection Centre (CIPC)](https://www.bb.org.bd/en/index.php/services/cipc_procedure). Accessed 7 Nov 2026. Undated: possibly outdated.
+159. <a id="o159"></a>Saudi Press Agency (SPA), quoting the Ministry of Interior, 27 Apr 2026. [Fine of up to SAR 50,000, prison up to six months and deportation for visa overstayers](https://spa.gov.sa/en/N2572721). Accessed 7 Nov 2026.
+160. <a id="o160"></a>Consulate General of Bangladesh, Jeddah. [Officers Profile](https://jeddah.mofa.gov.bd/pages/officers-profile). Accessed 7 Nov 2026. Undated: possibly outdated.
+161. <a id="o161"></a>Embassy of Bangladesh, Riyadh. [Notice](https://www.bangladeshembassy.org.sa/notice.html). Accessed 7 Nov 2026. Undated: possibly outdated.
+162. <a id="o162"></a>Wage Earners' Welfare Board, 1 Jan 2026. [Notice to migrant workers on insurance (image) (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/1/765079f5-04a8-4db9-ad33-031a1ba2d2eb.jpg). Accessed 7 Nov 2026.
+163. <a id="o163"></a>Bureau of Experts at the Council of Ministers (published by MISA), Jul 2025. [Social Insurance Law, Royal Decree M/273 of 26/12/1445H (official translation)](https://misa.gov.sa/app/uploads/2025/07/Social-Insurance-Law.pdf). Accessed 7 Nov 2026. Possibly outdated.
+164. <a id="o164"></a>General Organization for Social Insurance (GOSI). [Occupational Hazard services](https://www.gosi.gov.sa/GOSIOnline/Occupational_Hazard&locale=en_US). Accessed 7 Nov 2026. Undated: possibly outdated.
+165. <a id="o165"></a>Ministry of Health (Saudi Arabia). [(MOH) and Psychiatric Patient](https://www.moh.gov.sa/en/ministry/information-and-services/pages/psychiatry.aspx). Accessed 7 Nov 2026. Undated: possibly outdated.
+166. <a id="o166"></a>Hazrat Shahjalal International Airport (Customs House, Dhaka), Jun 2025. [Customs, HSIA: baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 7 Nov 2026. Possibly outdated.
+167. <a id="o167"></a>Wage Earners' Welfare Board. [District Probashi Kallyan Centre list](https://wewb.gov.bd/pages/officers?filters=%7B%22officer_category%22%3A%20%226922d30281fc96cef9e9b762%22%7D). Accessed 7 Nov 2026. Undated: possibly outdated.
+168. <a id="o168"></a>Probashi Kallyan Bank (PKB), 23 Sep 2026. [Reintegration loan (Bangla)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 7 Nov 2026.
 
 <a id="needs-an-official-source"></a>
 

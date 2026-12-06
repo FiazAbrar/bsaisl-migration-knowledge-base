@@ -1,7 +1,8 @@
 /**
- * Every fixed message the bot sends, in English and Bangla. AI answers follow the person's own language
- * and script (prompts/system.md); these fixed texts go by the script of their message: Bangla script gets
- * Bangla, anything else English. Texts are Markdown (`**bold**`); each channel converts it to its own format.
+ * Every fixed message the bot sends, in English and Bangla. With AI answers on, everything is in Bangla, as
+ * the answers are (prompts/system.md, Language); in test mode these texts go by the script of the message:
+ * Bangla script gets Bangla, anything else English (Conversation.replyLang). Numbers use English digits, as
+ * the AI answers do. Texts are Markdown (`**bold**`); each channel converts it to its own format.
  */
 
 import type { RefusalReason } from "../guard/guard.ts";
@@ -36,6 +37,10 @@ interface Messages {
   noMatch: (guide: string) => string;
   closest: (guide: string) => string;
   sendText: string;
+  /** sendText when the bot can read photos and PDFs. */
+  sendTextOrFile: string;
+  /** History note for a file that wasn't read. */
+  fileNote: string;
   tooLong: string;
   personalRemoved: string;
   error: string;
@@ -64,6 +69,9 @@ export const MESSAGES: Record<Lang, Messages> = {
       `Guide: **${guide}**. I couldn't find a section that matches your words. Try other words, or English keywords.`,
     closest: (guide) => `Closest sections in the **${guide}** guide:`,
     sendText: "Please send your question as a text message.",
+    sendTextOrFile:
+      "Please send your question as a text message. I can also check a photo, screenshot or PDF of a job offer, contract, visa or company-register result.",
+    fileNote: "[Sent a document]",
     tooLong: `Please send a shorter question, under ${MAX_CHARS} characters.`,
     personalRemoved:
       "For your safety, I removed what looked like an ID, passport, card or phone number from your message. Never share these in a chat.",
@@ -84,8 +92,8 @@ export const MESSAGES: Record<Lang, Messages> = {
       "প্রথমে দেশের নাম লিখুন, তারপর প্রশ্ন করুন, যেমন: **সৌদি আরব**, তারপর **মেডিকেলের খরচ**।\n" +
       "নতুন করে শুরু করতে **reset** লিখুন, আর আপনার সব তথ্য মুছতে **আমার তথ্য মুছে দিন** লিখুন।",
     privacy: (link) =>
-      "গোপনীয়তা: পরের বার সাহায্য করতে আপনার অবস্থা নিয়ে একটি ছোট নোট আপনার শেষ বার্তার পর ১২ মাস, " +
-      "আর আমাদের বার্তাগুলো ৯০ দিন রাখা হয়। কখনো আপনার এনআইডি, পাসপোর্ট বা ব্যাংকের তথ্য পাঠাবেন না। " +
+      "গোপনীয়তা: পরের বার সাহায্য করতে আপনার অবস্থা নিয়ে একটি ছোট নোট আপনার শেষ বার্তার পর 12 মাস, " +
+      "আর আমাদের বার্তাগুলো 90 দিন রাখা হয়। কখনো আপনার এনআইডি, পাসপোর্ট বা ব্যাংকের তথ্য পাঠাবেন না। " +
       `সব মুছতে যেকোনো সময় **আমার তথ্য মুছে দিন** লিখুন।${link ? ` বিস্তারিত: ${link}` : ""}`,
     deleted: "এই বটের সঙ্গে আপনার কথোপকথন ও তথ্য মুছে ফেলা হয়েছে।",
     reset: "ঠিক আছে, নতুন করে শুরু করি। কোন দেশ নিয়ে জানতে চান?",
@@ -98,7 +106,10 @@ export const MESSAGES: Record<Lang, Messages> = {
       `গাইড: **${guide}**। আপনার কথার সঙ্গে মেলে এমন অংশ পাইনি। অন্য শব্দে, বা ইংরেজি শব্দে চেষ্টা করুন।`,
     closest: (guide) => `**${guide}** গাইডের সবচেয়ে কাছের অংশ:`,
     sendText: "দয়া করে আপনার প্রশ্নটি লিখে পাঠান।",
-    tooLong: `দয়া করে প্রশ্নটি ছোট করে পাঠান, ${bnDigits(MAX_CHARS)} অক্ষরের কম।`,
+    sendTextOrFile:
+      "দয়া করে আপনার প্রশ্নটি লিখে পাঠান। চাকরির অফার, চুক্তি, ভিসা বা কোম্পানি নিবন্ধনের ফলাফলের ছবি, স্ক্রিনশট বা PDF পাঠালে আমি সেটাও যাচাই করতে পারি।",
+    fileNote: "[একটি কাগজ পাঠিয়েছেন]",
+    tooLong: `দয়া করে প্রশ্নটি ছোট করে পাঠান, ${MAX_CHARS} অক্ষরের কম।`,
     personalRemoved:
       "আপনার নিরাপত্তার জন্য বার্তা থেকে এনআইডি, পাসপোর্ট, কার্ড বা ফোন নম্বরের মতো নম্বরটি সরিয়ে দিয়েছি। চ্যাটে এগুলো কখনো পাঠাবেন না।",
     error: "দুঃখিত, একটা সমস্যা হয়েছে। এক মিনিট পরে আবার চেষ্টা করুন।",

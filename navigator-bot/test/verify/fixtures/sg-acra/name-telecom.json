@@ -1,0 +1,53 @@
+{
+  "success": true,
+  "result": {
+    "records": [
+      {
+        "uen": "199503026C",
+        "uen_status_desc": "Deregistered",
+        "entity_name": "ASIA-PACIFIC MOBILE TELECOMMUNICATIONS (SINGAPORE) PTE LTD",
+        "entity_type_desc": "Local Company",
+        "uen_issue_date": "1995-04-29",
+        "reg_street_name": "CUPPAGE ROAD",
+        "reg_postal_code": "229469"
+      },
+      {
+        "uen": "199700575E",
+        "uen_status_desc": "Deregistered",
+        "entity_name": "OMNI TELECOMMUNICATIONS (SINGAPORE) PTE LTD",
+        "entity_type_desc": "Local Company",
+        "uen_issue_date": "1997-01-25",
+        "reg_street_name": "ORCHARD ROAD",
+        "reg_postal_code": "238874"
+      },
+      {
+        "uen": "200002047W",
+        "uen_status_desc": "Deregistered",
+        "entity_name": "AT&T TELECOMMUNICATIONS SERVICES SINGAPORE PTE LTD",
+        "entity_type_desc": "Local Company",
+        "uen_issue_date": "2000-03-11",
+        "reg_street_name": "ROBINSON ROAD",
+        "reg_postal_code": "068909"
+      },
+      {
+        "uen": "53014731M",
+        "uen_status_desc": "Deregistered",
+        "entity_name": "WHYMOBILE TELECOMMUNICATIONS (SINGAPORE)",
+        "entity_type_desc": "Sole Proprietorship/ Partnership",
+        "uen_issue_date": "2004-02-25",
+        "reg_street_name": "SCOTTS ROAD",
+        "reg_postal_code": "228213"
+      },
+      {
+        "uen": "199201624D",
+        "uen_status_desc": "Registered",
+        "entity_name": "SINGAPORE TELECOMMUNICATIONS LIMITED",
+        "entity_type_desc": "Local Company",
+        "uen_issue_date": "1992-03-28",
+        "reg_street_name": "EUNOS ROAD 8",
+        "reg_postal_code": "408600"
+      }
+    ],
+    "total": 15
+  }
+}

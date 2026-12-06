@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "result": {
+    "records": [
+      {
+        "uen": "196800306E",
+        "uen_status_desc": "Registered",
+        "entity_name": "DBS BANK LTD.",
+        "entity_type_desc": "Local Company",
+        "uen_issue_date": "1968-07-16",
+        "reg_street_name": "MARINA BOULEVARD",
+        "reg_postal_code": "018982"
+      }
+    ],
+    "total": 1
+  }
+}
