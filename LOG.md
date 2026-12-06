@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Visa check for 15 destinations (chat and API) · agent for the BSAISL team
+
+- **Why:** asked for a visa check like the employer check: build it where an official site allows it, guide people step by step everywhere else, and say what is needed for the rest.
+- **Done:**
+  - `navigator-bot/src/visa/`: a catalogue of the 15 countries (Saudi Arabia, Malaysia, Qatar, UAE, Maldives, Kuwait, Italy, Kyrgyzstan, Cambodia, Singapore, Oman, Jordan, South Korea, Japan, Brunei) in English and Bangla, with 16 official checks (page, what to type, good and bad results, why the bot can't do it), fallbacks and warnings, each citing fact ids from the country guides.
+  - Two automatic sources, both on: Malaysia's foreign worker application status, and the Maldives Xpat work permit check. The Xpat Terms of Use forbid republishing its material; switched on anyway at the team's request, permission to be asked later.
+  - Screenshot checks for guided countries: the AI transcribes the result page into fixed fields; fixed rules check the site, status, visa type, expiry and number.
+  - Chat flow ("check visa" / "ভিসা যাচাই") and `/api/v1/visa/*`, behind `VISA_CHECK` (off by default).
+- **Where:** `navigator-bot/src/visa/`, `src/conversation/visa-flow.ts`, `src/web/visa-api.ts`, wiring in `pipeline.ts`, `app.ts`, `server.ts`, `config.ts`; tests in `test/visa/`, `test/conversation/visa-flow.test.ts`, `test/web/visa-api.test.ts`; plan in `visa-verification/build-plan.md`.
+- **Checked by:** 484 tests pass (41 new), typecheck and lint clean. A test checks every fact id in the catalogue exists in the guide's `facts.csv`. Live probes with made-up details only: Malaysia and the Maldives answer "not found" with no CAPTCHA; Saudi HRSD, Qatar MOI, GDRFA, Oman ROP and Singapore MOM show CAPTCHA or login. Not committed or pushed.
+- **Tried and dropped:** calling Malaysia's `/eservices/main?pra` (it redirects with a session id, which the HTTP client refuses); the bot uses `/eservices/myPra` directly.
+- **Open:** what a found record looks like on both sites (fixtures are made up; needs a consented real test); the Maldives Department of Foreign Labour's written OK (switch the source off if it objects); telling Malaysian Immigration; BMET visa-check access for Saudi Arabia, Qatar, UAE and Singapore; KVAC/VFS terms for South Korea. Bangla text not yet read by a native speaker.
+
 ## 2026-12-06 · Employer check: Bangla next to Belarusian and Cambodian status and town · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon asked for the same glosses as Jordan, Serbia and Mongolia for Belarus and Cambodia.
