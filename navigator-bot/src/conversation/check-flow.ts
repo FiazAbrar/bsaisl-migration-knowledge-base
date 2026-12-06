@@ -202,18 +202,28 @@ export class CheckFlow {
     return startsCheck(text) || this.numberStart(text) !== undefined;
   }
 
-  /** Ranges of `text` to keep out of personal-number masking: a valid company number at the number step. */
+  /**
+   * Ranges of `text` to keep out of personal-number masking: a valid company number at the number step, or in
+   * a message that starts a check with its country and number (also mid-check, where it starts over).
+   */
   keepSpans(text: string, user: UserRecord): [number, number][] {
     const state = this.state(user);
-    const country = state
-      ? state.step === "number"
-        ? state.country
-        : undefined
-      : this.numberStart(text)?.country.id;
+    const started =
+      !state || isTrigger(text) || this.startsWithCountry(text) ? this.numberStart(text) : undefined;
+    const country = started?.country.id ?? (state?.step === "number" ? state.country : undefined);
     return country ? numberSpans(text, this.formats(country)) : [];
   }
 
-  /** A short message that names a country's number ("UEN") and holds a valid one: start there. */
+  /** A short message that starts a check and names a country it can check. */
+  private startsWithCountry(text: string): boolean {
+    return startsCheck(text) && this.deps.verifier.detectCountry(text) !== undefined;
+  }
+
+  /**
+   * A short message that holds a valid company number and says whose: it names the country's number ("UEN"),
+   * or it starts a check and names the country ("Check this Jordan company: national number 200012583").
+   * Start there, without asking for the number again.
+   */
   private numberStart(text: string): { country: CountryInfo; number: string } | undefined {
     const said = normalise(text);
     if (said.split(" ").length > MAX_LOOSE_WORDS || looksLikeQuestion(text)) return undefined;
@@ -223,7 +233,10 @@ export class CheckFlow {
       const number = findNumber(text, this.formats(country.id));
       if (number) return { country, number };
     }
-    return undefined;
+    if (!startsCheck(text)) return undefined;
+    const country = this.deps.verifier.detectCountry(text);
+    const number = country ? findNumber(text, this.formats(country.id)) : undefined;
+    return country && number ? { country, number } : undefined;
   }
 
   /**
@@ -233,7 +246,8 @@ export class CheckFlow {
   async handle(input: CheckTurn): Promise<string | null> {
     const said = normalise(input.text);
     const state = this.state(input.user);
-    const restart = !state || isTrigger(input.text);
+    // A new check mid-check ("Check this Jordan company: …") starts over; a trigger alone does too.
+    const restart = !state || isTrigger(input.text) || this.startsWithCountry(input.text);
     // Bangla script always gets Bangla; Latin letters (often just a company name) keep the check's language.
     // With AI answers on, input.lang is always "bn" (Conversation.replyLang), so the check runs in Bangla.
     const lang = restart || input.lang === "bn" ? input.lang : (state.lang ?? input.lang);
@@ -248,7 +262,7 @@ export class CheckFlow {
 
     if (!state || restart) {
       const started = this.numberStart(turn.text);
-      if (started && !isTrigger(turn.text)) {
+      if (started) {
         const { country, number } = started;
         await this.save(turn.userKey, {
           step: "name",
@@ -260,7 +274,13 @@ export class CheckFlow {
         return `${country.name[turn.lang]}: ${number}\n${t.askName(true)}`;
       }
       const country = this.deps.verifier.detectCountry(turn.text);
-      if (country) return this.askNumber(turn, country);
+      if (country) {
+        // "Check this Jordan company: البنك العربي": the name after the colon, checked at once.
+        const name = startsCheck(turn.text) ? nameAfterColon(turn.text) : undefined;
+        const script = name && /[ঀ-৿]/.test(name) && !this.acceptsLocalScript(country.id);
+        if (name && !script && isSearchableName(name)) return this.run(turn, country.id, undefined, name);
+        return this.askNumber(turn, country);
+      }
       const guided = this.guidedCountry(turn.text);
       if (guided) return this.guide(turn, guided);
       await this.save(turn.userKey, { step: "country", lang: turn.lang, at: this.now() });
@@ -435,6 +455,23 @@ export class CheckFlow {
   private acceptsLocalScript(country: string): boolean {
     return this.deps.verifier.sourcesFor(country).some((s) => s.manifest.scripts.includes("local"));
   }
+}
+
+/**
+ * The text after the last colon, when it reads as a name: "Check this Jordan company: البنك العربي". Not a
+ * number that failed its format ("national number 12345"): that one is asked for again.
+ */
+function nameAfterColon(text: string): string | undefined {
+  const i = Math.max(text.lastIndexOf(":"), text.lastIndexOf("："));
+  const rest =
+    i >= 0
+      ? text
+          .slice(i + 1)
+          .trim()
+          .slice(0, 120)
+      : "";
+  if (!/\p{L}/u.test(rest) || /\d{4,}|\bnumber\b|\bno\.|নম্বর|নং/iu.test(rest)) return undefined;
+  return rest;
 }
 
 export function isTrigger(text: string): boolean {

@@ -18,6 +18,17 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Employer check chat: number or name in the first message · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's WhatsApp test of Jordan. "Check this Jordan company: national number 200012583" was answered by asking for the number. A second "Check this Jordan company: …" sent mid-check didn't start over, so the next message was taken as the name.
+- **Done:**
+  - A message that starts a check, names the country and holds a valid company number goes straight to the name question (it was asking for the number again). The number is kept out of personal-number masking.
+  - A new "check … company" message that names a country starts the check over, even mid-check.
+  - A name after a colon ("Check this Jordan company: البنك العربي") is searched at once. Text with 4+ digits or a number word after the colon is not a name: the number is asked for again.
+- **Where:** `navigator-bot/src/conversation/check-flow.ts`; tests in `test/conversation/check-flow.test.ts`.
+- **Checked by:** 439 tests pass, typecheck and lint clean. The WhatsApp test also showed Jordan answering from Render (Singapore): 200999991 gave "couldn't confirm" with CCD's sole-trader note, so the "not yet seen from Render" item in the entry below is closed.
+- **Open:** re-test on WhatsApp after the deploy: 200012583 should be found active, and البنك العربي found by name.
+
 ## 2026-12-06 · Employer check: Jordan and Brunei automatic · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon's go-ahead ("Yes, build both") to switch on Jordan and Brunei, which publish no terms, with the Maldives limits: one search per person's request, at most one every 2 s, result lists only, nothing stored, the registry told, switched off if it objects.
