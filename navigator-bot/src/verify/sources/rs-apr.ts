@@ -66,6 +66,112 @@ J/LdTC0VaJ+lSR+7k+6h3usVo1OXybt5lV9hC+Ymqg==
 -----END CERTIFICATE-----
 `;
 
+/** Serbian Cyrillic → the official Latin alphabet (one fixed letter for each). */
+const SR_LATIN: Record<string, string> = {
+  а: "a",
+  б: "b",
+  в: "v",
+  г: "g",
+  д: "d",
+  ђ: "đ",
+  е: "e",
+  ж: "ž",
+  з: "z",
+  и: "i",
+  ј: "j",
+  к: "k",
+  л: "l",
+  љ: "lj",
+  м: "m",
+  н: "n",
+  њ: "nj",
+  о: "o",
+  п: "p",
+  р: "r",
+  с: "s",
+  т: "t",
+  ћ: "ć",
+  у: "u",
+  ф: "f",
+  х: "h",
+  ц: "c",
+  ч: "č",
+  џ: "dž",
+  ш: "š",
+};
+
+/** "НОВИ САД" → "Novi Sad", "Београд (град)" → "Beograd (grad)": each word capitalised as the register has it. */
+export function srLatin(text: string): string {
+  return text.replace(/\p{L}+/gu, (word) => {
+    const latin = [...word.toLowerCase()].map((ch) => SR_LATIN[ch] ?? ch).join("");
+    const capital = word[0] !== word[0]?.toLowerCase();
+    return capital ? latin[0]?.toUpperCase() + latin.slice(1) : latin;
+  });
+}
+
+const STATUS_GLOSS: Record<string, Record<"en" | "bn", string>> = {
+  Активан: { en: "active", bn: "সক্রিয়" },
+  "У ликвидацији": { en: "in liquidation", bn: "অবসায়ন চলছে" },
+  "У принудној ликвидацији": { en: "in forced liquidation", bn: "বাধ্যতামূলক অবসায়ন চলছে" },
+  "У стечају": { en: "in bankruptcy", bn: "দেউলিয়া প্রক্রিয়ায়" },
+};
+
+/** Municipalities of the cities of Belgrade and Niš, by their Latin name: the city is added to the gloss. */
+const BELGRADE = new Set([
+  "Barajevo",
+  "Voždovac",
+  "Vračar",
+  "Grocka",
+  "Zvezdara",
+  "Zemun",
+  "Lazarevac",
+  "Mladenovac",
+  "Novi Beograd",
+  "Obrenovac",
+  "Palilula (Beograd)",
+  "Rakovica",
+  "Savski Venac",
+  "Sopot",
+  "Stari Grad",
+  "Surčin",
+  "Čukarica",
+  "Beograd (grad)",
+]);
+const NIS = new Set(["Medijana", "Palilula (Niš)", "Pantelej", "Crveni Krst", "Niška Banja", "Niš (grad)"]);
+/** Bangla names of the cities with the most companies. */
+const CITY_BN: Record<string, string> = {
+  "Novi Sad": "নোভি সাদ",
+  Subotica: "সুবোতিৎসা",
+  Kragujevac: "ক্রাগুয়েভাৎস",
+  Pančevo: "পানচেভো",
+  Čačak: "চাচাক",
+  Šabac: "শাবাৎস",
+  Kraljevo: "ক্রালিয়েভো",
+  Zrenjanin: "জ্রেনিয়ানিন",
+  "Novi Pazar": "নোভি পাজার",
+  Valjevo: "ভালিয়েভো",
+  Kruševac: "ক্রুশেভাৎস",
+  Leskovac: "লেস্কোভাৎস",
+  Smederevo: "স্মেদেরেভো",
+  Sombor: "সোম্বর",
+};
+
+/** The meaning of a status word, or a municipality's Latin name with its city: "НОВИ БЕОГРАД (Novi Beograd, Belgrade)". */
+function glossRs(word: string, lang: "en" | "bn"): string | undefined {
+  const status = STATUS_GLOSS[word];
+  if (status) return status[lang];
+  if (!/[Ѐ-ӿ]/.test(word)) return undefined;
+  const latin = srLatin(word);
+  const city = BELGRADE.has(latin)
+    ? { en: "Belgrade", bn: "বেলগ্রেড" }
+    : NIS.has(latin)
+      ? { en: "Niš", bn: "নিশ" }
+      : CITY_BN[latin]
+        ? { en: "", bn: CITY_BN[latin] as string }
+        : undefined;
+  return city?.[lang] ? `${latin}, ${city[lang]}` : latin;
+}
+
 export const manifest: SourceManifest = {
   id: "rs-apr",
   version: "1",
@@ -105,6 +211,7 @@ export const manifest: SourceManifest = {
     en: "APR's open list is updated about once a month, so a change in the last few weeks may not show.",
     bn: "APR-এর খোলা তালিকা মাসে প্রায় একবার হালনাগাদ হয়, তাই গত কয়েক সপ্তাহের পরিবর্তন না-ও দেখা যেতে পারে।",
   },
+  gloss: glossRs,
   statusMap: {
     Активан: "active",
     "У ликвидацији": "distressed",

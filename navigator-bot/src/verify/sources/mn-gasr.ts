@@ -25,6 +25,44 @@ import { mapStatus, searchLocal } from "./local.ts";
 
 const URL_CSV = "https://opendata.burtgel.gov.mn/api/v1/downloads/entities.csv";
 
+/** Status words and the registry units (Ulaanbaatar and the 21 provinces, Orkhon), in English and Bangla. */
+const GLOSSES: Record<string, Record<"en" | "bn", string>> = {
+  Хэвийн: { en: "normal, active", bn: "স্বাভাবিক, সক্রিয়" },
+  "Хориг тавьсан": { en: "barred", bn: "নিষেধাজ্ঞা দেওয়া" },
+  "Хэсэгчилсэн хориг тавьсан": { en: "partly barred", bn: "আংশিক নিষেধাজ্ঞা দেওয়া" },
+  "Татан бууж байна": { en: "being liquidated", bn: "অবসায়ন চলছে" },
+  "Улсын бүртгэлээс хасагдсан": {
+    en: "removed from the state register, closed",
+    bn: "সরকারি নিবন্ধন থেকে বাদ, বন্ধ",
+  },
+  "Татан буугдсан": { en: "liquidated, closed", bn: "অবসায়িত, বন্ধ" },
+  Нэгдсэн: { en: "merged, closed", bn: "একীভূত, বন্ধ" },
+  Нийлүүлсэн: { en: "merged into another company, closed", bn: "অন্য কোম্পানিতে যুক্ত, বন্ধ" },
+  Хуваасан: { en: "split up, closed", bn: "বিভক্ত, বন্ধ" },
+  Улаанбаатар: { en: "Ulaanbaatar", bn: "উলানবাটার" },
+  Орхон: { en: "Orkhon", bn: "অরখোন" },
+  "Дархан-Уул": { en: "Darkhan-Uul", bn: "দারখান-উল" },
+  Ховд: { en: "Khovd", bn: "খোভদ" },
+  Өмнөговь: { en: "Umnugovi", bn: "উমনুগোবি" },
+  Сэлэнгэ: { en: "Selenge", bn: "সেলেঙ্গে" },
+  Хөвсгөл: { en: "Khuvsgul", bn: "খুভসগুল" },
+  Төв: { en: "Tuv", bn: "তুভ" },
+  Дорнод: { en: "Dornod", bn: "দরনদ" },
+  Увс: { en: "Uvs", bn: "উভস" },
+  Өвөрхангай: { en: "Uvurkhangai", bn: "উভুরখাংগাই" },
+  Хэнтий: { en: "Khentii", bn: "খেন্তি" },
+  Завхан: { en: "Zavkhan", bn: "জাভখান" },
+  Баянхонгор: { en: "Bayankhongor", bn: "বায়ানখোংগর" },
+  "Баян-Өлгий": { en: "Bayan-Ulgii", bn: "বায়ান-উলগি" },
+  Архангай: { en: "Arkhangai", bn: "আরখাংগাই" },
+  Дорноговь: { en: "Dornogovi", bn: "দরনোগোবি" },
+  Булган: { en: "Bulgan", bn: "বুলগান" },
+  "Говь-Алтай": { en: "Govi-Altai", bn: "গোবি-আলতাই" },
+  Дундговь: { en: "Dundgovi", bn: "দুন্দগোবি" },
+  Сүхбаатар: { en: "Sukhbaatar", bn: "সুখবাটার" },
+  Говьсүмбэр: { en: "Govisumber", bn: "গোবিসুম্বের" },
+};
+
 export const manifest: SourceManifest = {
   id: "mn-gasr",
   version: "1",
@@ -60,6 +98,7 @@ export const manifest: SourceManifest = {
     en: "A few Mongolian entities have no number in the open data, and companies registered today appear tomorrow. Before paying, ask the agency for the company's state registration certificate and check the number on it.",
     bn: "ওপেন ডেটায় অল্প কিছু সত্তার নম্বর নেই, আর আজ নিবন্ধিত কোম্পানি আসে পরদিন। টাকা দেওয়ার আগে এজেন্সির কাছে কোম্পানির রাষ্ট্রীয় নিবন্ধন সনদ চান এবং তাতে নম্বরটি মিলিয়ে দেখুন।",
   },
+  gloss: (word, lang) => GLOSSES[word]?.[lang],
   statusMap: {
     Хэвийн: "active",
     "Хориг тавьсан": "distressed",

@@ -165,8 +165,8 @@ describe("Jordan (jo-ccd)", () => {
     expect(bn).toContain("عمان (আম্মান)");
     expect(renderResult(r, [joCcd.manifest], "en")).toContain("قائمة (active)");
     // Spelling variants and an unknown word: the variant gets its meaning, the unknown word shows as is.
-    expect(joCcd.manifest.glosses?.["العقبه"]?.bn).toBe("আকাবা");
-    expect(joCcd.manifest.glosses?.["اربد"]?.en).toBe("Irbid");
+    expect(joCcd.manifest.gloss?.("العقبه", "bn")).toBe("আকাবা");
+    expect(joCcd.manifest.gloss?.("اربد", "en")).toBe("Irbid");
   });
 
   it("keeps no phone numbers in its saved pages", () => {

@@ -105,8 +105,8 @@ export function safeText(s: string, max = 120): string {
 
 /** A register's word with its meaning, when the source gives one: "قائمة (সক্রিয়)". */
 function glossed(word: string, m: SourceManifest | undefined, lang: Lang, max: number): string {
-  const meaning = m?.glosses?.[word.trim()]?.[lang];
-  return meaning ? `${safeText(word, max)} (${meaning})` : safeText(word, max);
+  const meaning = m?.gloss?.(word.trim(), lang);
+  return meaning ? `${safeText(word, max)} (${safeText(meaning, 80)})` : safeText(word, max);
 }
 
 function details(r: RegistryRecord, lang: Lang, m?: SourceManifest): string[] {
@@ -117,7 +117,12 @@ function details(r: RegistryRecord, lang: Lang, m?: SourceManifest): string[] {
     `${t.status}: ${glossed(r.statusRaw, m, lang, 60)}`,
   ];
   const place = r.address ?? r.town;
-  if (place) lines.push(`${t.address}: ${glossed(place, m, lang, 120)}`);
+  // A full address starts with its town (Mongolia: "Улаанбаатар, Баянзүрх, …"): the town's meaning follows it.
+  const townMeaning = r.address && r.town ? m?.gloss?.(r.town.trim(), lang) : undefined;
+  if (place)
+    lines.push(
+      `${t.address}: ${townMeaning ? `${safeText(place)} (${safeText(townMeaning, 80)})` : glossed(place, m, lang, 120)}`,
+    );
   if (r.incorporatedOn) lines.push(`${t.since}: ${safeText(r.incorporatedOn, 20)}`);
   return lines.map((l) => `- ${l}`);
 }

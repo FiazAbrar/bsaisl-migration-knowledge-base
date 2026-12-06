@@ -135,7 +135,7 @@ export const manifest: SourceManifest = {
     en: "CCD's register holds companies only. A sole trader (individual establishment) has a national establishment number too, but is registered with the Ministry of Industry, Trade and Supply, not CCD. Before paying, ask the agency which kind of business the employer is and for its registration certificate, and check the number on it.",
     bn: "CCD-র নিবন্ধনে শুধু কোম্পানি থাকে। একক মালিকানার ব্যবসারও (individual establishment) ন্যাশনাল এস্টাবলিশমেন্ট নম্বর থাকে, কিন্তু সেটি CCD-তে নয়, শিল্প, বাণিজ্য ও সরবরাহ মন্ত্রণালয়ে নিবন্ধিত। টাকা দেওয়ার আগে এজেন্সির কাছে জানতে চান নিয়োগকর্তা কোন ধরনের ব্যবসা, আর তার নিবন্ধন সনদ চান; তাতে নম্বরটি মিলিয়ে দেখুন।",
   },
-  glosses: GLOSSES,
+  gloss: (word, lang) => GLOSSES[word]?.[lang],
   statusMap: {
     قائمة: "active",
     "تحت التصفية": "distressed",

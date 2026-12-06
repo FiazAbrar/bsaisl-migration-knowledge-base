@@ -69,10 +69,10 @@ export interface SourceManifest {
   /** Shown with every "found and active" from this source, when its status is coarse. */
   foundCaveat?: Record<Lang, string>;
   /**
-   * Meanings of the register's own words the answer shows (status, town) when they are in a script the person
-   * may not read: "قائمة" is shown as "قائمة (সক্রিয়)". Keyed by the exact word as the register writes it.
+   * The meaning of a register's own word the answer shows (status, town) when it is in a script the person
+   * may not read: "قائمة" is shown as "قائمة (সক্রিয়)". Undefined for a word it doesn't know.
    */
-  glosses?: Record<string, Record<Lang, string>>;
+  gloss?: (word: string, lang: Lang) => string | undefined;
   /** Registry status value → shared status. Anything not listed counts as "unknown" and is logged. */
   statusMap: Record<string, Status>;
   rateLimit: { perSecond: number };

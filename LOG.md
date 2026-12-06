@@ -18,6 +18,18 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Employer check: Bangla next to Serbian and Mongolian status and town · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon asked for the same glosses as Jordan's for Mongolia and Serbia, whose answers show Cyrillic only.
+- **Done:**
+  - The manifest's word list is now a lookup (`gloss(word, lang)`), so a source can work a meaning out as well as list it.
+  - **Serbia:** its 4 status words in Bangla and English. All 192 municipalities in the file are shown in the official Latin spelling, worked out letter by letter ("САВСКИ ВЕНАЦ (Savski Venac, বেলগ্রেড)"). Belgrade's 18 and Niš's 6 municipalities add the city; the 14 cities with the most companies add their Bangla name.
+  - **Mongolia:** its 9 status words, plus Ulaanbaatar and the 22 provinces. The full address starts with the province, so the province's meaning follows the address: "Улаанбаатар, Хан-Уул, … (উলানবাটার)".
+  - The values were taken from the loaded registers on Neon (every status and town in use), not guessed.
+- **Where:** `navigator-bot/src/verify/types.ts`, `answer.ts`, `sources/rs-apr.ts`, `sources/mn-gasr.ts`, `sources/jo-ccd.ts`; tests in `test/verify/sources-ro-rs-mn.test.ts` and `sources-bn-jo.test.ts`.
+- **Checked by:** 442 tests pass, typecheck and lint clean. Live answers from Neon in Bangla: Serbia 17162543 "Активан (সক্রিয়)", "САВСКИ ВЕНАЦ (Savski Venac, বেলগ্রেড)"; Mongolia 2693321 "Хэвийн (স্বাভাবিক, সক্রিয়)" with "(উলানবাটার)"; Mongolia 2000229 "Татан буугдсан (অবসায়িত, বন্ধ)" with "(সেলেঙ্গে)". All 192 Serbian municipalities transliterate with no Cyrillic left.
+- **Open:** the Bangla spellings of place names are phonetic and unchecked by a Serbian or Mongolian speaker.
+
 ## 2026-12-06 · Employer check: Bangla next to Jordan's Arabic status and city · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon's WhatsApp test showed Jordan's status (قائمة) and governorate (عمان) in Arabic only.

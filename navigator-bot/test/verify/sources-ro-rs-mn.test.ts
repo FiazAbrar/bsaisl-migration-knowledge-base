@@ -9,10 +9,10 @@ import { type Database, openDatabase } from "../../src/db/client.ts";
 import { PgRegisterStore } from "../../src/db/register-store.ts";
 import { refreshBulk } from "../../src/verify/bulk.ts";
 import { searchKey, searchWords, toLatin } from "../../src/verify/core/fold.ts";
-import { createVerifier } from "../../src/verify/index.ts";
+import { createVerifier, renderResult } from "../../src/verify/index.ts";
 import { mnGasr, toStoredRow } from "../../src/verify/sources/mn-gasr.ts";
 import { normaliseCui, roAnaf } from "../../src/verify/sources/ro-anaf.ts";
-import { readCompanies, rsApr } from "../../src/verify/sources/rs-apr.ts";
+import { readCompanies, rsApr, srLatin } from "../../src/verify/sources/rs-apr.ts";
 import type { BulkContext, Source, StoredRow } from "../../src/verify/types.ts";
 import { fixture } from "./helpers.ts";
 
@@ -174,6 +174,29 @@ describe("downloaded registers in the database", () => {
     expect(byName.sources[0]?.candidates[0]?.record.id).toBe("2693321");
     const closed = await verifier([mnGasr]).check({ country: "mn", number: "2000229" });
     expect(closed.reason).toBe("closed");
+  });
+
+  it("shows Cyrillic status and town with their meaning: Bangla, English, Serbian Latin", async () => {
+    const rs = await verifier([rsApr]).check({ country: "rs", number: "17162543" });
+    const rsBn = renderResult(rs, [rsApr.manifest], "bn");
+    expect(rsBn).toContain("Активан (সক্রিয়)");
+    expect(rsBn).toMatch(/ঠিকানা: \S.* \([A-Za-zČčĆćĐđŠšŽž ()]+(, [^)]+)?\)/);
+    expect(renderResult(rs, [rsApr.manifest], "en")).toContain("Активан (active)");
+
+    const mn = await verifier([mnGasr]).check({ country: "mn", number: "2693321" });
+    const mnBn = renderResult(mn, [mnGasr.manifest], "bn");
+    expect(mnBn).toContain("Хэвийн (স্বাভাবিক, সক্রিয়)");
+    expect(mnBn).toMatch(/ঠিকানা: Улаанбаатар.*\(উলানবাটার\)/);
+  });
+
+  it("spells Serbian Cyrillic in the official Latin letters, and adds the city of a Belgrade municipality", () => {
+    expect(srLatin("НОВИ САД")).toBe("Novi Sad");
+    expect(srLatin("Београд (град)")).toBe("Beograd (grad)");
+    expect(srLatin("ЋУПРИЈА ЉИГ ЏЕП")).toBe("Ćuprija Ljig Džep");
+    expect(rsApr.manifest.gloss?.("НОВИ БЕОГРАД", "bn")).toBe("Novi Beograd, বেলগ্রেড");
+    expect(rsApr.manifest.gloss?.("ПАЛИЛУЛА (НИШ)", "en")).toBe("Palilula (Niš), Niš");
+    expect(rsApr.manifest.gloss?.("ЉИГ", "bn")).toBe("Ljig");
+    expect(rsApr.manifest.gloss?.("Already Latin", "bn")).toBeUndefined();
   });
 
   it("answers 'couldn't check' while a register has never been loaded", async () => {
