@@ -4,7 +4,7 @@
  */
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { createVerifier } from "../../src/verify/index.ts";
+import { createVerifier, renderResult } from "../../src/verify/index.ts";
 import { bnOcp, normaliseBn, searchText } from "../../src/verify/sources/bn-ocp.ts";
 import { joCcd, readForm, readResults } from "../../src/verify/sources/jo-ccd.ts";
 import { fixture } from "./helpers.ts";
@@ -156,6 +156,17 @@ describe("Jordan (jo-ccd)", () => {
     expect(found.chosen?.record.id).toBe("200012583");
     const latin = await check({ nameLatin: "Arab Bank" });
     expect(latin.verdict).toBe("cannot_check");
+  });
+
+  it("shows the Arabic status and governorate with their meaning in Bangla and English", async () => {
+    const r = await check({ number: "200012583" });
+    const bn = renderResult(r, [joCcd.manifest], "bn");
+    expect(bn).toContain("قائمة (সক্রিয়)");
+    expect(bn).toContain("عمان (আম্মান)");
+    expect(renderResult(r, [joCcd.manifest], "en")).toContain("قائمة (active)");
+    // Spelling variants and an unknown word: the variant gets its meaning, the unknown word shows as is.
+    expect(joCcd.manifest.glosses?.["العقبه"]?.bn).toBe("আকাবা");
+    expect(joCcd.manifest.glosses?.["اربد"]?.en).toBe("Irbid");
   });
 
   it("keeps no phone numbers in its saved pages", () => {

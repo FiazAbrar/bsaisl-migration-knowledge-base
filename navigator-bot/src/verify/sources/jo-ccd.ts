@@ -64,6 +64,42 @@ zP3pGJ9FCbMHmMLLyuBd+uCWvVcF2ogYAawufChS/PT61D9rqzPRS5I2uqa3tmIT
 const BY_NUMBER = `${BASE}/search/bylink11`;
 const BY_NAME = `${BASE}/Search/bylink12`;
 
+/** Each word also under the spellings CCD's pages mix: final ة or ه, and إ/أ or plain ا. */
+function withVariants(words: Record<string, Record<"en" | "bn", string>>) {
+  const out: Record<string, Record<"en" | "bn", string>> = {};
+  for (const [w, meaning] of Object.entries(words)) {
+    for (const v of [
+      w,
+      w.replace(/ة/g, "ه"),
+      w.replace(/[إأ]/g, "ا"),
+      w.replace(/ة/g, "ه").replace(/[إأ]/g, "ا"),
+    ])
+      out[v] = meaning;
+  }
+  return out;
+}
+
+/** Status words and the 12 governorates (المحافظة column), in Bangla and English. */
+const GLOSSES = withVariants({
+  قائمة: { en: "active", bn: "সক্রিয়" },
+  "تحت التصفية": { en: "under liquidation", bn: "অবসায়ন চলছে" },
+  مفسوخة: { en: "dissolved, closed", bn: "বিলুপ্ত, বন্ধ" },
+  مشطوبة: { en: "struck off, closed", bn: "নিবন্ধন বাতিল, বন্ধ" },
+  دمجت: { en: "merged into another company, closed", bn: "অন্য কোম্পানির সাথে একীভূত, বন্ধ" },
+  عمان: { en: "Amman", bn: "আম্মান" },
+  إربد: { en: "Irbid", bn: "ইরবিদ" },
+  الزرقاء: { en: "Zarqa", bn: "জারকা" },
+  البلقاء: { en: "Balqa", bn: "বালকা" },
+  مادبا: { en: "Madaba", bn: "মাদাবা" },
+  الكرك: { en: "Karak", bn: "কারাক" },
+  الطفيلة: { en: "Tafilah", bn: "তাফিলা" },
+  معان: { en: "Ma'an", bn: "মাআন" },
+  العقبة: { en: "Aqaba", bn: "আকাবা" },
+  المفرق: { en: "Mafraq", bn: "মাফরাক" },
+  جرش: { en: "Jerash", bn: "জেরাশ" },
+  عجلون: { en: "Ajloun", bn: "আজলুন" },
+});
+
 export const manifest: SourceManifest = {
   id: "jo-ccd",
   version: "1",
@@ -99,6 +135,7 @@ export const manifest: SourceManifest = {
     en: "CCD's register holds companies only. A sole trader (individual establishment) has a national establishment number too, but is registered with the Ministry of Industry, Trade and Supply, not CCD. Before paying, ask the agency which kind of business the employer is and for its registration certificate, and check the number on it.",
     bn: "CCD-র নিবন্ধনে শুধু কোম্পানি থাকে। একক মালিকানার ব্যবসারও (individual establishment) ন্যাশনাল এস্টাবলিশমেন্ট নম্বর থাকে, কিন্তু সেটি CCD-তে নয়, শিল্প, বাণিজ্য ও সরবরাহ মন্ত্রণালয়ে নিবন্ধিত। টাকা দেওয়ার আগে এজেন্সির কাছে জানতে চান নিয়োগকর্তা কোন ধরনের ব্যবসা, আর তার নিবন্ধন সনদ চান; তাতে নম্বরটি মিলিয়ে দেখুন।",
   },
+  glosses: GLOSSES,
   statusMap: {
     قائمة: "active",
     "تحت التصفية": "distressed",

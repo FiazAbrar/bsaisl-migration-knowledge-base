@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Employer check: Bangla next to Jordan's Arabic status and city · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's WhatsApp test showed Jordan's status (قائمة) and governorate (عمان) in Arabic only.
+- **Done:** a source can now give meanings for its own words (`glosses` in the manifest). The answer shows them in brackets, in the person's language: "قائمة (সক্রিয়)", "عمان (আম্মান)". Jordan has its five status words and all 12 governorates, under CCD's mixed spellings (ة/ه, إ/أ/ا). A word without a meaning shows as before.
+- **Where:** `navigator-bot/src/verify/types.ts`, `answer.ts`, `sources/jo-ccd.ts`; test in `test/verify/sources-bn-jo.test.ts`.
+- **Checked by:** 440 tests pass, typecheck and lint clean. The WhatsApp re-test before this change passed all three Jordan cases (200012583 found active, 200999991 "couldn't confirm", البنك العربي found by name), which closes the open item in the entry below.
+
 ## 2026-12-06 · Employer check chat: number or name in the first message · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon's WhatsApp test of Jordan. "Check this Jordan company: national number 200012583" was answered by asking for the number. A second "Check this Jordan company: …" sent mid-check didn't start over, so the next message was taken as the name.

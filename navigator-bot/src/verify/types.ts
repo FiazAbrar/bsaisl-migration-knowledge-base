@@ -68,6 +68,11 @@ export interface SourceManifest {
   weakNumberMiss?: Record<Lang, string>;
   /** Shown with every "found and active" from this source, when its status is coarse. */
   foundCaveat?: Record<Lang, string>;
+  /**
+   * Meanings of the register's own words the answer shows (status, town) when they are in a script the person
+   * may not read: "قائمة" is shown as "قائمة (সক্রিয়)". Keyed by the exact word as the register writes it.
+   */
+  glosses?: Record<string, Record<Lang, string>>;
   /** Registry status value → shared status. Anything not listed counts as "unknown" and is logged. */
   statusMap: Record<string, Status>;
   rateLimit: { perSecond: number };
