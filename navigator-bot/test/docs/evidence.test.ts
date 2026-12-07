@@ -20,6 +20,7 @@ import type { DocReader, DocReading } from "../../src/docs/reader.ts";
 import { Guard } from "../../src/guard/guard.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { MemoryStore } from "../../src/memory/store.ts";
+import { CATALOG as REAL_CATALOG } from "../../src/verify/catalog.ts";
 import type { CountryCatalogEntry } from "../../src/verify/catalog-types.ts";
 import { createVerifier } from "../../src/verify/index.ts";
 import { hashKey, registerVerifyApi } from "../../src/web/verify-api.ts";
@@ -43,6 +44,8 @@ const CATALOG: CountryCatalogEntry[] = [
     aliases: ["saudi arabia", "saudi", "সৌদি"],
     guide: "saudi-arabia",
     mode: "guided",
+    // The real Saudi number format (unified or CR number, 10 digits).
+    companyNumbers: REAL_CATALOG.find((c) => c.id === "sa")?.companyNumbers ?? [],
     official: [
       {
         authority: { en: "ZATCA VAT check", bn: "ZATCA ভ্যাট যাচাই" },
@@ -326,6 +329,47 @@ describe("the whole workflow in the chat", () => {
     expect(answer?.text).toContain("mc.gov.sa");
     expect(answer?.text).not.toContain("Only a person can search");
     expect(await state()).toBeNull();
+  });
+
+  it("'Check this Saudi company: <unified number>' keeps the number and compares the screenshot with it", async () => {
+    const reader = new Reader();
+    const c = chat(reader);
+    // 10 digits, like an NID: kept because it starts a Saudi check, never masked away.
+    const steps = await say(c, "Check this Saudi company: 7001234567");
+    expect(steps?.text).toContain("**7001234567**");
+    expect(openEvidence(await state())).toEqual({ country: "sa", number: "7001234567" });
+
+    reader.next = reading({ companies: [company({ number: "7009999999", name: "Other Co" })] });
+    const shot = await send(c);
+    expect(shot?.text).toContain("🚩");
+    expect(shot?.text).toContain("7009999999");
+  });
+
+  it("a name after the colon is the company to compare; a bare number later is added to the session", async () => {
+    const reader = new Reader();
+    const c = chat(reader);
+    const steps = await say(c, "check company saudi: Al Faisal Trading");
+    expect(steps?.text).toContain("**Al Faisal Trading**");
+    expect(openEvidence(await state())).toEqual({ country: "sa", name: "Al Faisal Trading" });
+
+    user = `${user}-b`;
+    const plain = await say(c, "check company saudi");
+    expect(plain?.text).toContain("unified number (10 digits starting with 7)");
+    const noted = await say(c, "1010123456");
+    expect(noted?.text).toContain("Noted: **1010123456**");
+    expect(openEvidence(await state())).toEqual({ country: "sa", number: "1010123456" });
+
+    reader.next = reading({ companies: [company()] });
+    const shot = await send(c);
+    expect(shot?.text).not.toContain("🚩");
+    expect(await state()).toBeNull();
+  });
+
+  it("outside a Saudi check, a bare 10-digit number is still removed as a possible NID", async () => {
+    const c = chat(new Reader());
+    const r = await say(c, "1010123456");
+    expect(r?.text ?? "").not.toContain("Noted");
+    expect(await state()).toBeFalsy();
   });
 
   it("job offer → session for its employer; screenshot of another company → red flag", async () => {

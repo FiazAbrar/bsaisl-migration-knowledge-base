@@ -3,7 +3,7 @@
  * (company-verification/automation-research.md). The API returns this guidance when there is no
  * automatic source, so a caller can always tell the person their next step.
  */
-import type { Lang } from "./types.ts";
+import type { Lang, NumberFormat } from "./types.ts";
 
 /**
  * - automatic: a source in sources.ts searches it (when switched on);
@@ -59,6 +59,12 @@ export interface CountryCatalogEntry {
   mode: CheckMode;
   /** For guided countries, and as a second check elsewhere. */
   official?: OfficialCheck[];
+  /**
+   * For guided countries: the company number people type (Saudi Arabia's 10-digit unified or CR number). It is
+   * kept out of personal-number masking in a check for this country, and saved in the screenshot session so
+   * the screenshot can be compared with it.
+   */
+  companyNumbers?: NumberFormat[];
   /** For fallback countries: what to do instead, short lines. */
   fallback?: Record<Lang, string[]>;
   /** Rules a job document can break, each cited in the country's knowledge-base guide. */

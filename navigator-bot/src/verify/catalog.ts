@@ -45,6 +45,20 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     ],
     guide: "saudi-arabia",
     mode: "guided",
+    // The unified number (700…, on the CR certificate and in ZATCA's check) and the CR number: 10 digits.
+    companyNumbers: [
+      {
+        label: {
+          en: "unified number (10 digits starting with 7) or CR number (10 digits)",
+          bn: "ইউনিফায়েড নম্বর (7 দিয়ে শুরু, 10 সংখ্যা) বা সিআর নম্বর (10 সংখ্যা)",
+        },
+        find: /\b[1-57]\d{9}\b/,
+        normalise: (raw) => {
+          const d = raw.replace(/[\s.-]/g, "");
+          return /^[1-57]\d{9}$/.test(d) ? d : undefined;
+        },
+      },
+    ],
     // The Ministry of Commerce's company search (mc.gov.sa … Commercial-data.aspx) now starts with a Nafath
     // login for a Saudi ID or Iqama holder (tested from Bangladesh, 5 Dec 2026): a worker can't use it, and
     // typing a company number there sends a login request to whoever holds that ID. Never point people to it.

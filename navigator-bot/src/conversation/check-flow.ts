@@ -12,7 +12,7 @@
  * the bot gives the official page and steps and asks for a screenshot of the result, which the document
  * check then reads and compares (src/docs/evidence.ts). The bot never touches those CAPTCHAs.
  */
-import { EVIDENCE_ASK, evidenceState } from "../docs/evidence.ts";
+import { EVIDENCE_ASK, type Expected, evidenceState, openEvidence } from "../docs/evidence.ts";
 import type { Guard } from "../guard/guard.ts";
 import type { Channel, MemoryStore, UserRecord } from "../memory/store.ts";
 import type { CountryCatalogEntry } from "../verify/catalog-types.ts";
@@ -141,6 +141,11 @@ const T = {
     limit: "You've reached today's limit of company checks. Please try again tomorrow.",
     failed: "Sorry, the check didn't work. Please try again in a few minutes.",
     withYourHelp: "With your help (you search the official page, I check your screenshot):",
+    willCompare: (what: string) => `I'll check that your screenshot shows this company: **${what}**.`,
+    sendNumberToo: (label: string) =>
+      `If you have the company's ${label}, send it now too, so I can check the screenshot is the same company.`,
+    noted: (n: string) =>
+      `Noted: **${n}**. When you have searched, send the screenshot and I'll check it shows this company.`,
   },
   bn: {
     askCountry: (list: string) =>
@@ -162,6 +167,10 @@ const T = {
     limit: "আজকের কোম্পানি যাচাইয়ের সীমা শেষ। দয়া করে আগামীকাল আবার চেষ্টা করুন।",
     failed: "দুঃখিত, যাচাই করা গেল না। কয়েক মিনিট পরে আবার চেষ্টা করুন।",
     withYourHelp: "আপনার সাহায্যে (আপনি সরকারি পেজে খুঁজবেন, আমি আপনার স্ক্রিনশট যাচাই করব):",
+    willCompare: (what: string) => `স্ক্রিনশটে এই কোম্পানিটিই আছে কি না, মিলিয়ে দেখব: **${what}**।`,
+    sendNumberToo: (label: string) =>
+      `কোম্পানির ${label} আপনার কাছে থাকলে এখনই পাঠান, যাতে স্ক্রিনশটে একই কোম্পানি আছে কি না মিলিয়ে দেখতে পারি।`,
+    noted: (n: string) => `লিখে রাখলাম: **${n}**। খোঁজা শেষ হলে স্ক্রিনশট পাঠান, এই কোম্পানিটিই আছে কি না মিলিয়ে দেখব।`,
   },
 };
 
@@ -199,15 +208,23 @@ export class CheckFlow {
   /** Does this message belong to an employer check: a way to start one, or an answer to its question? */
   wants(text: string, user: UserRecord): boolean {
     if (this.state(user) !== undefined) return true;
-    return startsCheck(text) || this.numberStart(text) !== undefined;
+    return (
+      startsCheck(text) ||
+      this.numberStart(text) !== undefined ||
+      this.evidenceNumber(text, user) !== undefined
+    );
   }
 
   /**
    * Ranges of `text` to keep out of personal-number masking: a valid company number at the number step, or in
-   * a message that starts a check with its country and number (also mid-check, where it starts over).
+   * a message that starts a check with its country and number (also mid-check, where it starts over); for a
+   * country only a person can search, its company number when the check starts or while its screenshot
+   * session is open (a Saudi unified number has as many digits as an NID).
    */
   keepSpans(text: string, user: UserRecord): [number, number][] {
     const state = this.state(user);
+    const guided = this.guidedStart(text) ?? (state ? undefined : this.evidenceNumber(text, user)?.entry);
+    if (guided?.companyNumbers) return numberSpans(text, guided.companyNumbers);
     const started =
       !state || isTrigger(text) || this.startsWithCountry(text) ? this.numberStart(text) : undefined;
     const country = started?.country.id ?? (state?.step === "number" ? state.country : undefined);
@@ -217,6 +234,28 @@ export class CheckFlow {
   /** A short message that starts a check and names a country it can check. */
   private startsWithCountry(text: string): boolean {
     return startsCheck(text) && this.deps.verifier.detectCountry(text) !== undefined;
+  }
+
+  /** A short message that starts a check for a country only a person can search ("Check this Saudi company"). */
+  private guidedStart(text: string): CountryCatalogEntry | undefined {
+    if (!startsCheck(text) || this.deps.verifier.detectCountry(text)) return undefined;
+    return this.guidedCountry(text);
+  }
+
+  /**
+   * A company number sent on its own while a screenshot session is open ("7001234567"): it is added to the
+   * session, so the screenshot can be compared with it.
+   */
+  private evidenceNumber(
+    text: string,
+    user: UserRecord,
+  ): { entry: CountryCatalogEntry; expected: Expected; number: string } | undefined {
+    if (!this.deps.readsScreenshots || startsCheck(text) || looksLikeQuestion(text)) return undefined;
+    if (normalise(text).split(" ").length > MAX_LOOSE_WORDS) return undefined;
+    const expected = openEvidence(user.checkFlow, this.now());
+    const entry = expected && (this.deps.catalog ?? []).find((c) => c.id === expected.country);
+    const number = entry ? findNumber(text, entry.companyNumbers ?? []) : undefined;
+    return entry && expected && number ? { entry, expected, number } : undefined;
   }
 
   /**
@@ -247,7 +286,11 @@ export class CheckFlow {
     const said = normalise(input.text);
     const state = this.state(input.user);
     // A new check mid-check ("Check this Jordan company: …") starts over; a trigger alone does too.
-    const restart = !state || isTrigger(input.text) || this.startsWithCountry(input.text);
+    const restart =
+      !state ||
+      isTrigger(input.text) ||
+      this.startsWithCountry(input.text) ||
+      this.guidedStart(input.text) !== undefined;
     // Bangla script always gets Bangla; Latin letters (often just a company name) keep the check's language.
     // With AI answers on, input.lang is always "bn" (Conversation.replyLang), so the check runs in Bangla.
     const lang = restart || input.lang === "bn" ? input.lang : (state.lang ?? input.lang);
@@ -258,6 +301,15 @@ export class CheckFlow {
     if (isCancel(said)) {
       await this.save(turn.userKey, null);
       return t.cancelled;
+    }
+
+    // A company number for the open screenshot session: remember it for the comparison.
+    const added = state ? undefined : this.evidenceNumber(turn.text, turn.user);
+    if (added) {
+      await this.deps.store.setCheckFlow(turn.userKey, {
+        ...evidenceState({ ...added.expected, number: added.number }, turn.lang, this.now()),
+      });
+      return t.noted(added.number);
     }
 
     if (!state || restart) {
@@ -446,10 +498,26 @@ export class CheckFlow {
       await this.save(turn.userKey, null);
       return res.message;
     }
+    // The company the person named when starting ("Check this Saudi company: 7001234567", or a name after a
+    // colon): the screenshot is compared with it. Without one, ask for the number where the country has one.
+    const formats = entry.companyNumbers ?? [];
+    const number = findNumber(turn.text, formats);
+    const name = !number && startsCheck(turn.text) ? nameAfterColon(turn.text) : undefined;
     await this.deps.store.setCheckFlow(turn.userKey, {
-      ...evidenceState({ country: entry.id }, turn.lang, this.now()),
+      ...evidenceState(
+        { country: entry.id, ...(number ? { number } : {}), ...(name ? { name } : {}) },
+        turn.lang,
+        this.now(),
+      ),
     });
-    return `${res.message}\n\n${EVIDENCE_ASK[turn.lang]}`;
+    const t = T[turn.lang];
+    const company =
+      number || name
+        ? t.willCompare(number ?? name ?? "")
+        : formats[0]
+          ? t.sendNumberToo(formats[0].label[turn.lang])
+          : "";
+    return [res.message, company, EVIDENCE_ASK[turn.lang]].filter(Boolean).join("\n\n");
   }
 
   private acceptsLocalScript(country: string): boolean {

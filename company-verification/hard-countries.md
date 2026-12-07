@@ -25,7 +25,7 @@ Paid and permission-based routes for the rest: `paid-access-plan.md`.
 
 ## Hard: a person must check, until the government gives access
 
-The bot already answers these with the official page and steps (`needs_your_step`). Next for all of them: **screenshot reading**. The person searches the official page, sends a screenshot, and the bot reads the name and status. No CAPTCHA is touched by us.
+The bot answers these with the official page and steps (`needs_your_step`), then **reads the person's screenshot** (built 5 Dec): the person searches the official page and solves any CAPTCHA themselves, sends a screenshot, and the bot checks the website, the status, and that it is the company asked about. No CAPTCHA is touched by us. Since 7 Dec, a Saudi unified or CR number typed in the chat ("Check this Saudi company: 7001234567") is kept for that comparison. Still to do: test with real phone screenshots from the Saudi, Kuwait and UAE pages.
 
 - **Saudi Arabia** (No. 1)
   - **Blocker:** the Ministry of Commerce search has an image CAPTCHA. The paid Wathq API needs an account holder with a Saudi ID or Iqama and searches by CR number only. BMET letters carry no CR number.
