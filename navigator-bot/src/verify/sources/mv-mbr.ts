@@ -84,7 +84,12 @@ export const manifest: SourceManifest = {
     en: "The Maldives register finds a number only in its exact printed form (for example C-0024/1988), so check it is typed exactly as on the letter.",
     bn: "মালদ্বীপের নিবন্ধন তালিকা নম্বরটি শুধু হুবহু ছাপা রূপে খুঁজে পায় (যেমন C-0024/1988), তাই চিঠিতে যেভাবে লেখা ঠিক সেভাবে লিখেছেন কি না দেখুন।",
   },
-  healthCheck: { number: "C-0024/1988", expectId: "C-0024/1988" },
+  healthCheck: {
+    number: "C-0024/1988",
+    expectId: "C-0024/1988",
+    // From 6 Dec 2026 the register answers GitHub's US servers with HTTP 403; it answers from Dhaka.
+    notFromGitHub: "the register refuses GitHub's servers (HTTP 403)",
+  },
   enabled: true,
 };
 

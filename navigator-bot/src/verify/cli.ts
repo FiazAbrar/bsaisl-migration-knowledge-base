@@ -72,6 +72,10 @@ async function health(): Promise<number> {
       console.log(`SKIP ${m.id.padEnd(14)} no database here (the bot checks it after each load)`);
       continue;
     }
+    if (process.env.GITHUB_ACTIONS === "true" && m.healthCheck.notFromGitHub) {
+      console.log(`SKIP ${m.id.padEnd(14)} ${m.healthCheck.notFromGitHub}`);
+      continue;
+    }
     const unmapped: string[] = [];
     const verifier = createVerifier({
       sources: [source],

@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Employer check health: the Maldives skipped on GitHub, where its register now answers 403 · agent for Angkon-Dutta-Joy
+
+- **Why:** The daily "Employer check health" run failed on 6 and 7 Dec (it passed on 5 Dec). The log (run 47799144614) shows every register OK except the Maldives (mv-mbr): "HTTP 403" in 125 ms, from GitHub's US servers. From Dhaka the same search is found active. The "Bot checks" failure the same day (66820b9) was an import-order lint error, already fixed by 24093da.
+- **Done:** A source's `healthCheck` can say `notFromGitHub` (why); the health run skips it on GitHub with that reason, as it already skips the downloaded registers. Set for the Maldives.
+- **Where:** `navigator-bot/src/verify/types.ts`, `src/verify/cli.ts`, `src/verify/sources/mv-mbr.ts`.
+- **Checked by:** `verify:health` with GITHUB_ACTIONS=true from Dhaka: the Maldives shows SKIP, the rest OK (Jordan times out from Dhaka, as always). 241 employer-check tests pass; type check and biome clean.
+- **Open:** Whether the bot's own server (Render, Singapore) is also refused by the Maldives register: the last Maldives search in the bot's log is 5 Dec. To test on WhatsApp: "check company maldives C-0024/1988". If it is refused too, the Maldives check must be switched off until fixed.
+
 ## 2026-12-07 · Screenshot check: with several licences on one number, no one row is shown as "the" company · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon's live UAE test ("Check this UAE company: 107585" plus Invest in Dubai's list) gave the right warning naming both licences, but the top line named only the first row (The Four Provinces FZ-LLC) and a ✅ said "the company" was active. Someone whose visa names the other company could take that ✅ as theirs.

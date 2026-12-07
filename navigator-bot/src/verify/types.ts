@@ -86,8 +86,11 @@ export interface SourceManifest {
    */
   intermediateCa?: string;
   terms: Terms;
-  /** A company that must always be found: the daily live check. */
-  healthCheck: { name?: string; number?: string; expectId: string };
+  /**
+   * A company that must always be found: the daily live check. `notFromGitHub`: why the register can't be
+   * searched from GitHub's servers (the daily run), which then skips it; the bot still logs every failed search.
+   */
+  healthCheck: { name?: string; number?: string; expectId: string; notFromGitHub?: string };
   enabled: boolean;
 }
 
