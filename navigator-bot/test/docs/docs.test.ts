@@ -71,6 +71,7 @@ function reading(over: Partial<DocReading> = {}): DocReading {
     legible: true,
     country: "sg",
     websiteShown: "",
+    pageResult: "result",
     companies: [],
     job: {
       title: "",

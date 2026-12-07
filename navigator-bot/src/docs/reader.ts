@@ -84,6 +84,11 @@ export const DocReadingSchema = z.object({
   websiteShown: text(200).describe(
     "A web address or domain visible in the image (address bar, header), else empty",
   ),
+  pageResult: z
+    .enum(["result", "no_record", "error", "form_only", "not_a_page"])
+    .describe(
+      "A web page: result (it shows a record), no_record (the search ran and found nothing), error (an error message instead of an answer), form_only (only the search form, no answer). not_a_page for a paper document or photo",
+    ),
   companies: z.array(Company).max(5),
   job: z
     .object({
@@ -121,6 +126,8 @@ Transcribe what is there into the fields. Rules:
 - nameLatin: the one field where you write something not shown: the Latin spelling of a name written only in another script. Spell what is written; never replace it with another company's name.
 - kind: registry_result only for a search result on a government register or authority's own page; a search engine, social media or a news page is other.
 - websiteShown: only an address you can actually see in the image.
+- pageResult: error for a message such as تعذر التحقق من طلبك ("your request could not be verified"), "try again", "invalid captcha", "session expired". no_record for "no records found", "not registered", لا توجد نتائج.
+- On a search page, take company details only from the answer the page gives, never from the search box or form fields: those are only what the person typed. With no answer (error, form_only), leave companies empty.
 - Do not copy any person's name, or any passport, national ID, visa, phone or bank account number. Company details only.
 - signs: only what the document itself shows (e.g. fees to be paid into a person's own account, a visit or tourist visa for a job, edits or mismatched fonts on numbers or names, an employer name that differs between two places, the employer or agency keeping the worker's passport, a payment with no receipt). Do not judge whether the document is genuine.
 - If the image is unreadable, set legible to false and leave the rest empty.

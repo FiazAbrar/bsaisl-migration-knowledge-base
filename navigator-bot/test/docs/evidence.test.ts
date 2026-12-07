@@ -85,6 +85,7 @@ function reading(over: Partial<DocReading> = {}): DocReading {
     legible: true,
     country: "sa",
     websiteShown: "https://qr.mc.gov.sa/cr/7001234567",
+    pageResult: "result",
     companies: [],
     job: {
       title: "",
@@ -287,6 +288,51 @@ describe("assess with an evidence session", () => {
     expect(ids(a)).toEqual({ official_site: "ok", status: "ok", same_company: "ok" });
     expect(a.comparison).toBe("same_name_read");
     expect(a.message).toContain('reads "Almarai Company"');
+  });
+
+  it("a ZATCA error page asks for a new search: no ✅, no comparison, the session stays open", async () => {
+    const zatca = "zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx";
+    // Even if the reader still copied the number typed in the search box, it must not count as a match.
+    const typed = company({ name: "", number: "7001486898", status: "", statusMeaning: "unknown" });
+    const a = await assess(reading({ websiteShown: zatca, pageResult: "error", companies: [typed] }), {
+      ...opts(),
+      expected: { country: "sa", number: "7001486898" },
+    });
+    expect(ids(a)).toEqual({ search_result: "could_not_check" });
+    expect(a.risk).toBe("unknown");
+    expect(a.comparison).toBeUndefined();
+    expect(a.message).toContain("The search didn't work");
+    expect(a.message).toContain("https://zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx");
+    expect(a.message).not.toContain("same company");
+
+    const form = await assess(reading({ websiteShown: zatca, pageResult: "form_only", companies: [typed] }), {
+      ...opts(),
+      expected: { country: "sa", number: "7001486898" },
+    });
+    expect(ids(form)).toEqual({ search_result: "could_not_check" });
+    expect(form.message).toContain("only the search form");
+
+    // An error page on a look-alike site is still a red flag.
+    const fake = await assess(
+      reading({ websiteShown: "zatca-gov-sa.com/lookup", pageResult: "error", companies: [] }),
+      { ...opts(), expected: { country: "sa", number: "7001486898" } },
+    );
+    expect(ids(fake)).toEqual({ official_site: "red_flag", search_result: "could_not_check" });
+  });
+
+  it("no record found: says so with what a good result looks like, and doesn't compare", async () => {
+    const a = await assess(
+      reading({
+        websiteShown: "zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx",
+        pageResult: "no_record",
+        companies: [],
+      }),
+      { ...opts(), expected: { country: "sa", number: "7001486898" } },
+    );
+    expect(ids(a)).toEqual({ official_site: "ok", status: "warning" });
+    expect(a.message).toContain("The register found nothing for this search.");
+    expect(a.message).toContain("a good result is: Registered with VAT: Yes");
+    expect(a.comparison).toBeUndefined();
   });
 
   it("a search-engine screenshot sent for the session says it isn't the register, and keeps the session", async () => {

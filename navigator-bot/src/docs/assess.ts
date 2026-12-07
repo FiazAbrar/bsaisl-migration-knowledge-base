@@ -109,6 +109,11 @@ const T = {
     same: "It is the same company you asked about.",
     sameRead: (shown: string, read: string) =>
       `The name "${shown}" reads "${read}": the company you asked about.`,
+    searchError: (url: string) =>
+      `The search didn't work: the page shows an error, not a result. Search again (solve the check again if it asks), then send a screenshot of the result: ${url}`,
+    formOnly: (url: string) =>
+      `The screenshot shows only the search form, not a result. Press the search button, then send a screenshot of the result: ${url}`,
+    noRecord: "The register found nothing for this search.",
     notRegister: (url: string) =>
       `This isn't a result page of the official register, so it doesn't show the company is registered. Search the official one yourself and send a screenshot of the result: ${url}`,
     differentNumber: (shown: string, asked: string) =>
@@ -195,6 +200,11 @@ const T = {
     same: "এটি আপনি যে কোম্পানির কথা জিজ্ঞেস করেছিলেন, সেই কোম্পানিই।",
     sameRead: (shown: string, read: string) =>
       `"${shown}" নামটি পড়লে হয় "${read}": আপনি যে কোম্পানির কথা জিজ্ঞেস করেছিলেন, সেটিই।`,
+    searchError: (url: string) =>
+      `খোঁজাটি কাজ করেনি: পাতায় ফলাফলের বদলে একটি ত্রুটির বার্তা দেখাচ্ছে। আবার খুঁজুন (যাচাইয়ের ধাপ চাইলে আবার করুন), তারপর ফলাফলের স্ক্রিনশট পাঠান: ${url}`,
+    formOnly: (url: string) =>
+      `স্ক্রিনশটে শুধু খোঁজার ফর্ম দেখা যাচ্ছে, ফলাফল নয়। খোঁজার বোতাম চাপুন, তারপর ফলাফলের স্ক্রিনশট পাঠান: ${url}`,
+    noRecord: "এই খোঁজে নিবন্ধন তালিকায় কিছু পাওয়া যায়নি।",
     notRegister: (url: string) =>
       `এটি সরকারি নিবন্ধন তালিকার খোঁজের ফল নয়, তাই কোম্পানিটি নিবন্ধিত কি না তা এতে বোঝা যায় না। সরকারি তালিকায় নিজে খুঁজুন, আর ফলাফলের স্ক্রিনশট পাঠান: ${url}`,
     differentNumber: (shown: string, asked: string) =>
@@ -305,6 +315,17 @@ function officialHosts(entry: CountryCatalogEntry, service: VerifyService): stri
   return [...new Set(hosts.filter((h): h is string => Boolean(h)).map((h) => h.replace(/^www\./, "")))];
 }
 
+/** The official check whose page the screenshot shows (Saudi Arabia has a tax check and a visa check), else the first. */
+function checkShown(entry: CountryCatalogEntry | undefined, shown: string | undefined) {
+  const pageHost = (o: { url?: string }) => (o.url ? hostOf(o.url) : undefined);
+  return (
+    entry?.official?.find((o) => {
+      const h = pageHost(o);
+      return Boolean(shown && h && isOfficialHost(shown, [h]));
+    }) ?? entry?.official?.[0]
+  );
+}
+
 function officialPage(entry: CountryCatalogEntry, service: VerifyService): string | undefined {
   return (
     entry.official?.find((o) => o.url)?.url ??
@@ -381,7 +402,18 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
   const shown = hostOf(reading.websiteShown);
   const onOfficialSite = Boolean(shown && entry && isOfficialHost(shown, officialHosts(entry, service)));
   const isScreenshot = reading.kind === "registry_result" || onOfficialSite;
-  if (isScreenshot) {
+  // The page gave no answer (an error, or only the form): nothing to read or compare. Ask for a new search,
+  // and keep the session open. Anything read from the form would be what the person typed, not the register.
+  const noAnswer = isScreenshot && (reading.pageResult === "error" || reading.pageResult === "form_only");
+  if (noAnswer) {
+    const page = checkShown(entry, shown)?.url ?? (entry ? officialPage(entry, service) : undefined) ?? "";
+    if (shown && entry && !onOfficialSite) add("official_site", "red_flag", t.siteWrong(shown, page));
+    add(
+      "search_result",
+      "could_not_check",
+      reading.pageResult === "error" ? t.searchError(page) : t.formOnly(page),
+    );
+  } else if (isScreenshot) {
     const page = entry ? officialPage(entry, service) : undefined;
     if (shown && entry) {
       if (onOfficialSite) add("official_site", "ok", t.siteOk(shown));
@@ -389,24 +421,19 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     } else if (page) add("official_site", "warning", t.siteUnseen(page));
     else add("official_site", "warning", t.siteUnknown);
 
-    if (reading.kind === "registry_result") {
+    const good = checkShown(entry, shown)?.goodResult[lang];
+    const goodText = good ? ` ${t.goodResult(good)}` : "";
+    if (reading.pageResult === "no_record") add("status", "warning", `${t.noRecord}${goodText}`);
+    else if (reading.kind === "registry_result") {
       const meaning = company?.statusMeaning ?? "unknown";
       if (meaning === "active") add("status", "ok", t.statusActive(status ?? ""));
-      else if (meaning === "unknown") {
-        // The good result of the check whose page this is (Saudi Arabia has a tax check and a visa check).
-        const pageHost = (o: { url?: string }) => (o.url ? hostOf(o.url) : undefined);
-        const check =
-          entry?.official?.find((o) => {
-            const h = pageHost(o);
-            return Boolean(shown && h && isOfficialHost(shown, [h]));
-          }) ?? entry?.official?.[0];
-        const good = check?.goodResult[lang];
-        add("status", "warning", `${t.statusUnknown(status ?? "")}${good ? ` ${t.goodResult(good)}` : ""}`);
-      } else add("status", "red_flag", t.statusBad(status ?? meaning));
+      else if (meaning === "unknown") add("status", "warning", `${t.statusUnknown(status ?? "")}${goodText}`);
+      else add("status", "red_flag", t.statusBad(status ?? meaning));
     }
 
-    // The person's own search for an open session: is it the company they asked about?
-    if (opts.expected) {
+    // The person's own search for an open session: is it the company they asked about? Only an answer the
+    // page gave counts: with no record found there is nothing to compare.
+    if (opts.expected && reading.pageResult !== "no_record") {
       comparison = compareWithExpected(opts.expected, {
         name: name ?? undefined,
         nameLocal: nameLocal ?? undefined,

@@ -18,6 +18,20 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Screenshot check: an error page or a bare search form is never a match · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's Petro Rabigh screenshot (7001486898) showed ZATCA's error "تعذر التحقق من طلبك. يرجى المحاولة مرة أخرى" ("your request could not be verified, please try again"; the reCAPTCHA failed or expired), not a result. In test 3 the bot still said ✅ same company, because it read the number from the search box: that is only what the person typed. In test 2 it said only that the status wasn't visible.
+- **Done:**
+  - The reader says what the page shows (`pageResult`): a result, no record, an error, only the form, or not a web page. It takes company details only from the page's answer, never from the search box.
+  - An error or a bare form: no website ✅, no status, no comparison; risk "unknown". The person is told the search didn't work (or wasn't sent) and to search again, with the page's link. The screenshot session stays open. On a look-alike site it is still 🚩.
+  - No record found: a warning with what a good result looks like (for ZATCA, the SAR 375,000 note and the QR code), and no comparison.
+  - Angkon re-tested the previous fix on WhatsApp: test 4 (Almarai by name against the Arabic-only page) passed with ✅ "شركة المراعي" reads "Almarai Company"; test 5 (a screenshot of almarai.com) got the warning with the ZATCA link.
+- **Where:** `navigator-bot/src/docs/reader.ts`, `src/docs/assess.ts`; tests in `test/docs/evidence.test.ts`, `test/docs/docs.test.ts`.
+- **Checked by:** 492 tests pass, typecheck clean, lint clean on the changed files. New tests: a ZATCA error page with the typed number still read gives no ✅ and no comparison; a bare form; an error page on a look-alike site stays 🚩; no record found.
+- **Open:** Re-test on WhatsApp with the Petro Rabigh error screenshot, then a fresh successful search for 7001486898.
+
+---
+
 ## 2026-12-07 · Screenshot check: Arabic names matched to Latin ones; a non-register screenshot is flagged · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon tested Saudi screenshot reading on WhatsApp with the ZATCA VAT check (Almarai, unified number 7001360630; Petro Rabigh, 7001486898). Test 1 (number, same company) passed. Test 4: "check company saudi: Almarai" against ZATCA's Arabic-only "شركة المراعي" said the names couldn't be compared (different alphabets). Test 5: a Google results page sent for the session got only "risk unknown", with no word that it isn't the register.
