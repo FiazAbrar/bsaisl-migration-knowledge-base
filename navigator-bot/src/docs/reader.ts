@@ -79,6 +79,9 @@ const Company = z.object({
     "Licence or registration expiry date as a Gregorian YYYY-MM-DD. A Hijri date (e.g. 1447/03/10 هـ): convert it only if you are sure, else leave empty",
   ),
   city: text(80),
+  issuer: text(120).describe(
+    'The authority that issued the licence or registration, if shown (e.g. a "Licensing authority" column), else empty',
+  ),
   role: z.enum(["employer", "recruiting_agency", "other"]),
 });
 
@@ -123,7 +126,7 @@ export type DocReading = z.infer<typeof DocReadingSchema>;
 
 /** Longest text kept from any field, and most items kept from each list. */
 const MAX_FIELD = 300;
-const MAX_ITEMS = { companies: 5, payments: 5, signs: 8 } as const;
+const MAX_ITEMS = { companies: 8, payments: 5, signs: 8 } as const;
 
 /** Cuts a reading to sane sizes (the schema itself sets no limits; see `text`). */
 export function clampReading(r: DocReading): DocReading {
@@ -152,6 +155,7 @@ Transcribe what is there into the fields. Rules:
 - nameLatin: the one field where you write something not shown: the Latin spelling of a name written only in another script. Spell what is written; never replace it with another company's name.
 - kind: registry_result only for a search result on a government register or authority's own page; a search engine, social media or a news page is other.
 - websiteShown: only an address you can actually see in the image.
+- A list of search results: one entry in companies per row, top to bottom (at most 8), each with its own number, name, status and issuer.
 - pageResult: error for a message such as تعذر التحقق من طلبك ("your request could not be verified"), "try again", "invalid captcha", "session expired". no_record for "no records found", "not registered", لا توجد نتائج.
 - On a search page, take company details only from the answer the page gives, never from the search box or form fields: those are only what the person typed. With no answer (error, form_only), leave companies empty.
 - Do not copy any person's name, or any passport, national ID, visa, phone or bank account number. Company details only.

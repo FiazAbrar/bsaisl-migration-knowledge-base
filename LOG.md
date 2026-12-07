@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Screenshot check: a list of results is read row by row and the row asked about is chosen; UAE steps from the real page · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's screenshot of Invest in Dubai's search for "107585" shows a list of 14 results, not one record. Two rows have licence 107585: "The Four Provinces FZ-LLC" (Dubai Development Authority, DDA) and "EMIRATES ISLAMIC BANK P.J.S.C." (Department of Economy and Tourism, DET). The bot took the first row. **Correction:** the earlier entries today call 107585 "Emirates Investment Bank". The Dubai Islamic Bank circular's "EIB" is Emirates Islamic Bank, which the DET row confirms. My mistake. The WhatsApp tests still showed what they claimed: U3, asking for "Emirates Investment Bank", rightly gave 🚩.
+- **Done:**
+  - The reader reads a list of results one row per company (up to 8), each with its number, name, status and the issuing authority (new field `issuer`).
+  - With a company asked about, the bot checks the row with that number, and that name if one was asked, even if it isn't first. In the UAE, if several rows share the number and no name was asked, it names each one with its authority and asks the person to find the one on their visa. A name that is on no row with the number is 🚩.
+  - UAE steps and good result from the real page: one search box (licence number, DUL number or name), a list of rows, find the row whose License No. and Business Name match; good result "Active" under License Status, "Cancelled" means no longer valid. The page covers DET and free-zone (DDA) licences, so "mainland" is dropped from its name. It opens in a browser in Bangladesh.
+- **Where:** `navigator-bot/src/docs/reader.ts`, `src/docs/assess.ts`, `src/verify/catalog.ts`; tests in `test/docs/evidence.test.ts`, `test/docs/docs.test.ts`.
+- **Checked by:** 497 tests pass, typecheck and lint clean. New test on the real list: number only → both 107585 rows named with their authorities; "Emirates Islamic Bank" → the DET row, ✅ and Active; "Dubai Islamic Bank" → 🚩. The reader, run locally on Angkon's screenshot, returned all six rows with authority and status, and left out the names of the four rows that are people.
+- **Open:** Re-test on WhatsApp: `Check this UAE company: 107585` with the list screenshot (expect both rows named), and `check company dubai: Emirates Islamic Bank` (expect ✅).
+
+---
+
 ## 2026-12-07 · UAE screenshot check passes on WhatsApp · agent for Angkon-Dutta-Joy
 
 - **Why:** to record the UAE re-test.

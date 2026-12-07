@@ -97,6 +97,7 @@ const company = (over: Partial<DocReading["companies"][number]> = {}): DocReadin
   statusMeaning: "unknown",
   expiry: "",
   city: "Singapore",
+  issuer: "",
   role: "employer",
   ...over,
 });
@@ -111,12 +112,12 @@ describe("document checks (assess)", () => {
     const r = clampReading(
       reading({
         country: " KW ",
-        companies: Array.from({ length: 7 }, () => company({ name: long })),
+        companies: Array.from({ length: 10 }, () => company({ name: long })),
         signs: Array.from({ length: 9 }, () => ({ code: "looks_edited" as const, detail: long })),
       }),
     );
     expect(r.country).toBe("kw");
-    expect(r.companies).toHaveLength(5);
+    expect(r.companies).toHaveLength(8);
     expect(r.companies[0]?.name.length).toBe(300);
     expect(r.companies[0]?.name.startsWith("Mobile Telecommunications Company K.S.C.")).toBe(true);
     expect(r.signs).toHaveLength(8);

@@ -28,7 +28,13 @@ import {
 } from "../verify/lookup.ts";
 import type { VerifyService } from "../verify/service.ts";
 import type { Lang } from "../verify/types.ts";
-import { type Comparison, compareWithExpected, EVIDENCE_ASK, type Expected } from "./evidence.ts";
+import {
+  type Comparison,
+  canonNumber,
+  compareWithExpected,
+  EVIDENCE_ASK,
+  type Expected,
+} from "./evidence.ts";
 import type { DocReading } from "./reader.ts";
 
 export type CheckOutcome = "ok" | "warning" | "red_flag" | "could_not_check";
@@ -114,6 +120,8 @@ const T = {
     formOnly: (url: string) =>
       `The screenshot shows only the search form, not a result. Press the search button, then send a screenshot of the result: ${url}`,
     noRecord: "The register found nothing for this search.",
+    severalSameNumber: (rows: string) =>
+      `Several licences on this page have this number: ${rows}. Different authorities give the same number to different companies. Find the one whose name is on your visa and job offer, and check its status.`,
     sameNumberCheckName: (shown: string) =>
       `The number is the same. But here different authorities can give the same number to different companies, so check the name too: the screenshot shows "${shown}". It must be the company on your visa and job offer.`,
     sameNumberOtherName: (shown: string, asked: string) =>
@@ -211,6 +219,8 @@ const T = {
     formOnly: (url: string) =>
       `স্ক্রিনশটে শুধু খোঁজার ফর্ম দেখা যাচ্ছে, ফলাফল নয়। খোঁজার বোতাম চাপুন, তারপর ফলাফলের স্ক্রিনশট পাঠান: ${url}`,
     noRecord: "এই খোঁজে নিবন্ধন তালিকায় কিছু পাওয়া যায়নি।",
+    severalSameNumber: (rows: string) =>
+      `এই পাতায় একাধিক লাইসেন্সের এই নম্বর: ${rows}। ভিন্ন ভিন্ন কর্তৃপক্ষ ভিন্ন কোম্পানিকে একই নম্বর দেয়। যেটির নাম আপনার ভিসা ও চাকরির প্রস্তাবপত্রে আছে, সেটি খুঁজে নিন, আর তার অবস্থা (স্ট্যাটাস) দেখুন।`,
     sameNumberCheckName: (shown: string) =>
       `নম্বর একই। কিন্তু এখানে ভিন্ন ভিন্ন কর্তৃপক্ষ ভিন্ন কোম্পানিকে একই নম্বর দিতে পারে, তাই নামও মিলিয়ে দেখুন: স্ক্রিনশটে "${shown}" দেখা যাচ্ছে। এটি আপনার ভিসা ও চাকরির প্রস্তাবপত্রের কোম্পানিই হতে হবে।`,
     sameNumberOtherName: (shown: string, asked: string) =>
@@ -351,6 +361,39 @@ const clean = (s: string | undefined, max = 120) => {
 };
 
 /** The company the document is about: the employer first, else the first one with a name or number. */
+type Row = DocReading["companies"][number];
+
+/** A row's name with the authority that issued it, when shown: "The Four Provinces FZ-LLC (Dubai Development Authority - DDA)". */
+function rowLabel(c: Row): string {
+  const name = clean(c.name) ?? clean(c.nameLocal) ?? clean(c.number, 40) ?? "";
+  const issuer = clean(c.issuer, 80);
+  return issuer ? `${name} (${issuer})` : name;
+}
+
+/**
+ * The company a screenshot is about. A search can return a list (Dubai's licence search: 14 rows for one
+ * number): with a company asked about, take the row with its number and, if a name was asked, its name.
+ * Also returns every row with the number asked about.
+ */
+function chooseCompany(r: DocReading, expected: Expected | undefined): { company?: Row; sameNumber: Row[] } {
+  const named = r.companies.filter((c) => c.name.trim() || c.nameLocal.trim() || c.number.trim());
+  if (!expected || named.length <= 1) return { company: mainCompany(r), sameNumber: [] };
+  const asked = expected.number ? canonNumber(expected.number) : "";
+  const sameNumber = asked ? named.filter((c) => canonNumber(c.number) === asked) : [];
+  const pool = sameNumber.length ? sameNumber : named;
+  if (expected.name) {
+    const byName = pool.find((c) => {
+      const o = compareWithExpected(
+        { country: expected.country, name: expected.name },
+        { name: c.name, nameLocal: c.nameLocal, nameLatin: c.nameLatin },
+      ).outcome;
+      return o === "same_name" || o === "same_name_read";
+    });
+    if (byName) return { company: byName, sameNumber };
+  }
+  return { company: pool[0], sameNumber };
+}
+
 function mainCompany(r: DocReading) {
   const named = r.companies.filter((c) => c.name.trim() || c.nameLocal.trim() || c.number.trim());
   return named.find((c) => c.role === "employer") ?? named[0];
@@ -399,7 +442,7 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     (reading.country ? findCountry(reading.country, catalog) : undefined) ??
     (opts.expected ? findCountry(opts.expected.country, catalog) : undefined) ??
     (opts.countryHint ? findCountry(opts.countryHint, catalog) : undefined);
-  const company = mainCompany(reading);
+  const { company, sameNumber } = chooseCompany(reading, opts.expected);
   const name = clean(company?.name);
   const nameLocal = clean(company?.nameLocal);
   const nameLatin = clean(company?.nameLatin);
@@ -470,7 +513,10 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
         if (o === "same_name" || o === "same_name_read") add("same_company", "ok", t.same);
         else if (o === "different_name" && shownName && opts.expected.name)
           add("same_company", "red_flag", t.sameNumberOtherName(shownName, opts.expected.name));
-        else if (shownName) add("same_company", "warning", t.sameNumberCheckName(shownName));
+        else if (sameNumber.length > 1)
+          add("same_company", "warning", t.severalSameNumber(sameNumber.map(rowLabel).join("; ")));
+        else if (shownName && company)
+          add("same_company", "warning", t.sameNumberCheckName(rowLabel(company)));
         else add("same_company", "warning", t.nothingShown);
       } else if (c.outcome === "same_number" || c.outcome === "same_name") add("same_company", "ok", t.same);
       else if (c.outcome === "same_name_read") add("same_company", "ok", t.sameRead(c.shown, c.read));

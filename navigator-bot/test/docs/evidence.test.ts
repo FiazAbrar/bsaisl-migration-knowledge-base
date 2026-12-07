@@ -111,6 +111,7 @@ const company = (over: Partial<DocReading["companies"][number]> = {}): DocReadin
   statusMeaning: "active",
   expiry: "",
   city: "Riyadh",
+  issuer: "",
   role: "employer",
   ...over,
 });
@@ -381,34 +382,56 @@ describe("assess with an evidence session", () => {
     expect(ids(await assess(google, opts()))).toEqual({});
   });
 
-  it("UAE: the same licence number also needs the same name (authorities reuse numbers)", async () => {
-    const dubai = (over: Partial<DocReading["companies"][number]> = {}) =>
-      reading({
-        country: "ae",
-        websiteShown: "app.invest.dubai.ae/search-license",
-        companies: [
-          company({ name: "The Four Provinces FZ-LLC", number: "107585", status: "Active", ...over }),
-        ],
-      });
+  it("UAE: from a list of licences, the row asked about is chosen; a shared number needs the name", async () => {
+    // Invest in Dubai's list for "107585", as seen on 7 Dec 2026.
+    const row = (name: string, number: string, issuer: string, status = "Active") =>
+      company({ name, number, issuer, status, statusMeaning: status === "Active" ? "active" : "closed" });
+    const fourProvinces = row("The Four Provinces FZ-LLC", "107585", "Dubai Development Authority - DDA");
+    const bank = row("EMIRATES ISLAMIC BANK P.J.S.C.", "107585", "Department of Economy and Tourism - DET");
+    const other = row(
+      "ALEXANDER DMITRIEV [DXB/V17585]",
+      "1402774",
+      "Department of Economy and Tourism - DET",
+    );
+    const list = (...companies: DocReading["companies"]) =>
+      reading({ country: "ae", websiteShown: "app.invest.dubai.ae/search-license", companies });
     const uae = { ...opts(), catalog: REAL_CATALOG };
-    // Only the number was asked about: the person is shown the name to check.
-    const numberOnly = await assess(dubai(), { ...uae, expected: { country: "ae", number: "107585" } });
+
+    // Only the number was asked about: both licences with it are named, with who issued them.
+    const numberOnly = await assess(list(fourProvinces, bank, other), {
+      ...uae,
+      expected: { country: "ae", number: "107585" },
+    });
     expect(ids(numberOnly).same_company).toBe("warning");
-    expect(numberOnly.message).toContain('the screenshot shows "The Four Provinces FZ-LLC"');
-    expect(numberOnly.risk).toBe("medium");
-    // A different name with the same number is a red flag.
-    const other = await assess(dubai(), {
+    expect(numberOnly.message).toContain("Several licences on this page have this number");
+    expect(numberOnly.message).toContain("The Four Provinces FZ-LLC (Dubai Development Authority - DDA)");
+    expect(numberOnly.message).toContain(
+      "EMIRATES ISLAMIC BANK P.J.S.C. (Department of Economy and Tourism - DET)",
+    );
+
+    // The name was asked too: that row is the one checked, even though it isn't first.
+    const byName = await assess(list(fourProvinces, bank, other), {
       ...uae,
-      expected: { country: "ae", number: "107585", name: "Emirates Investment Bank" },
+      expected: { country: "ae", number: "107585", name: "Emirates Islamic Bank" },
     });
-    expect(ids(other).same_company).toBe("red_flag");
-    expect(other.message).toContain('not "Emirates Investment Bank"');
-    // The same name and number: same company.
-    const same = await assess(dubai(), {
+    expect(ids(byName)).toMatchObject({ same_company: "ok", status: "ok" });
+    expect(byName.company?.name).toBe("EMIRATES ISLAMIC BANK P.J.S.C.");
+
+    // A name that is on no row with the number: a red flag.
+    const wrong = await assess(list(fourProvinces, bank), {
       ...uae,
-      expected: { country: "ae", number: "107585", name: "The Four Provinces FZ LLC" },
+      expected: { country: "ae", number: "107585", name: "Dubai Islamic Bank" },
     });
-    expect(ids(same).same_company).toBe("ok");
+    expect(ids(wrong).same_company).toBe("red_flag");
+
+    // One row with the number and no name asked: the person is shown the name and authority to check.
+    const single = await assess(list(fourProvinces), {
+      ...uae,
+      expected: { country: "ae", number: "107585" },
+    });
+    expect(ids(single).same_company).toBe("warning");
+    expect(single.message).toContain('"The Four Provinces FZ-LLC (Dubai Development Authority - DDA)"');
+
     // Elsewhere a number match is still enough.
     const saudi = await assess(reading({ companies: [company()] }), {
       ...uae,

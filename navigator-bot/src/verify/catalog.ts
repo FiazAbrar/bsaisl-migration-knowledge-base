@@ -344,7 +344,7 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     ],
     guide: "united-arab-emirates",
     mode: "guided",
-    // A Dubai trade licence number: 5 to 7 digits (Emirates Investment Bank 107585, Emaar Development 543667,
+    // A Dubai trade licence number: 5 to 7 digits (Emirates Islamic Bank 107585, Emaar Development 543667,
     // in offer documents). As for Kuwait, a short number counts only at the end of the message: after a colon,
     // after "licence" or "number", or on its own, never from inside a name.
     companyNumbers: [
@@ -360,37 +360,39 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
         },
       },
     ],
-    // Seen 7 Dec 2026: Emirates Investment Bank's Dubai licence is 107585, but Invest in Dubai's search for 107585
-    // shows "The Four Provinces FZ-LLC", a free-zone company with the same number.
+    // Seen 7 Dec 2026: Invest in Dubai's search for 107585 lists Emirates Islamic Bank (Department of Economy and
+    // Tourism, DET) and "The Four Provinces FZ-LLC" (Dubai Development Authority, DDA): the same number.
     numbersNotUnique: true,
     official: [
       // Abu Dhabi's Tahaqaq licence check (tamm.abudhabi/wb/ded/tahaqaq) now redirects to a UAE PASS login
       // (seen from Bangladesh, 5 Dec 2026): a worker abroad can't use it, so it is in the fallback, not here.
       {
         authority: {
-          en: "Invest in Dubai: licence search (mainland Dubai)",
-          bn: "Invest in Dubai: লাইসেন্স সার্চ (দুবাই মেইনল্যান্ড)",
+          en: "Invest in Dubai: licence search (Dubai)",
+          bn: "Invest in Dubai: লাইসেন্স সার্চ (দুবাই)",
         },
         url: "https://app.invest.dubai.ae/search-license",
         steps: {
+          // The page as seen on 7 Dec 2026: "Search License Information", one search box, and a list of results
+          // (DUL No., License No., Licensing Authority, Business Name in English and Arabic, License Status).
           en: [
-            "For a company licensed in mainland Dubai (not a free zone).",
-            "Type the licence number, the Dubai Unified License (DUL) number, or the company's name in English or Arabic.",
-            "Solve the picture check (hCaptcha) and search.",
+            "In the search box, type the licence number, the Dubai Unified License (DUL) number, or the company's name. Press the magnifier. If a picture check (hCaptcha) appears, solve it.",
+            "A list appears. Find the row whose License No. and Business Name are the ones on your visa and job offer: different authorities give the same number to different companies.",
+            "Check that row's Licensing Authority and License Status.",
           ],
           bn: [
-            "দুবাই মেইনল্যান্ডে (ফ্রি জোন নয়) লাইসেন্স পাওয়া কোম্পানির জন্য।",
-            "লাইসেন্স নম্বর, Dubai Unified License (DUL) নম্বর, অথবা ইংরেজি বা আরবিতে কোম্পানির নাম লিখুন।",
-            "ছবির যাচাই (hCaptcha) সমাধান করে খুঁজুন।",
+            "সার্চ বক্সে লাইসেন্স নম্বর, Dubai Unified License (DUL) নম্বর, অথবা কোম্পানির নাম লিখুন। ম্যাগনিফায়ার (খোঁজার চিহ্ন) চাপুন। ছবির যাচাই (hCaptcha) এলে সমাধান করুন।",
+            "একটি তালিকা আসবে। যে সারির License No. আর Business Name আপনার ভিসা ও চাকরির প্রস্তাবপত্রের সাথে মেলে, সেটি খুঁজুন: ভিন্ন ভিন্ন কর্তৃপক্ষ ভিন্ন কোম্পানিকে একই নম্বর দেয়।",
+            "সেই সারির Licensing Authority আর License Status দেখুন।",
           ],
         },
         goodResult: {
-          en: "The licence appears under the same company name as on your job offer. We have not yet seen the status words this page uses.",
-          bn: "চাকরির অফারের নামের সাথে একই নামে লাইসেন্সটি আসবে। এই পেজ স্ট্যাটাস কোন শব্দে দেখায় তা আমরা এখনো দেখিনি।",
+          en: '"Active" under License Status, on the row with your employer\'s name and licence number. "Cancelled" means the licence is no longer valid.',
+          bn: 'আপনার নিয়োগকর্তার নাম ও লাইসেন্স নম্বরের সারিতে License Status-এ "Active"। "Cancelled" মানে লাইসেন্সটি আর বৈধ নয়।',
         },
         whyManual: {
-          en: "A picture check (hCaptcha) and a bot blocker on every search. The page refused our test from Bangladesh; someone in the UAE may need to open it. The UAE's federal register needs a UAE Pass login.",
-          bn: "প্রতিবার খোঁজায় ছবির যাচাই (hCaptcha) ও বট-ঠেকানো ব্যবস্থা আছে। বাংলাদেশ থেকে আমাদের পরীক্ষায় পেজটি খোলেনি; আমিরাতে থাকা কাউকে দিয়ে খোলাতে হতে পারে। আমিরাতের কেন্দ্রীয় রেজিস্টার দেখতে UAE Pass লগইন লাগে।",
+          en: "A picture check (hCaptcha) and a bot blocker stop programs, but the page opens in a browser in Bangladesh. The UAE's federal register needs a UAE Pass login.",
+          bn: "ছবির যাচাই (hCaptcha) ও বট-ঠেকানো ব্যবস্থা প্রোগ্রাম আটকায়, তবে বাংলাদেশ থেকে ব্রাউজারে পেজটি খোলে। আমিরাতের কেন্দ্রীয় রেজিস্টার দেখতে UAE Pass লগইন লাগে।",
         },
       },
     ],
