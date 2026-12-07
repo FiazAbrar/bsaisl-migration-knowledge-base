@@ -18,6 +18,94 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-06 · Visa check for 15 destinations (chat and API) · agent for the BSAISL team
+
+- **Why:** asked for a visa check like the employer check: build it where an official site allows it, guide people step by step everywhere else, and say what is needed for the rest.
+- **Done:**
+  - `navigator-bot/src/visa/`: a catalogue of the 15 countries (Saudi Arabia, Malaysia, Qatar, UAE, Maldives, Kuwait, Italy, Kyrgyzstan, Cambodia, Singapore, Oman, Jordan, South Korea, Japan, Brunei) in English and Bangla, with 16 official checks (page, what to type, good and bad results, why the bot can't do it), fallbacks and warnings, each citing fact ids from the country guides.
+  - Two automatic sources, both on: Malaysia's foreign worker application status, and the Maldives Xpat work permit check. The Xpat Terms of Use forbid republishing its material; switched on anyway at the team's request, permission to be asked later.
+  - Screenshot checks for guided countries: the AI transcribes the result page into fixed fields; fixed rules check the site, status, visa type, expiry and number.
+  - Chat flow ("check visa" / "ভিসা যাচাই") and `/api/v1/visa/*`, behind `VISA_CHECK` (off by default).
+- **Where:** `navigator-bot/src/visa/`, `src/conversation/visa-flow.ts`, `src/web/visa-api.ts`, wiring in `pipeline.ts`, `app.ts`, `server.ts`, `config.ts`; tests in `test/visa/`, `test/conversation/visa-flow.test.ts`, `test/web/visa-api.test.ts`; plan in `visa-verification/build-plan.md`.
+- **Checked by:** 484 tests pass (41 new), typecheck and lint clean. A test checks every fact id in the catalogue exists in the guide's `facts.csv`. Live probes with made-up details only: Malaysia and the Maldives answer "not found" with no CAPTCHA; Saudi HRSD, Qatar MOI, GDRFA, Oman ROP and Singapore MOM show CAPTCHA or login. Not committed or pushed.
+- **Tried and dropped:** calling Malaysia's `/eservices/main?pra` (it redirects with a session id, which the HTTP client refuses); the bot uses `/eservices/myPra` directly.
+- **Open:** what a found record looks like on both sites (fixtures are made up; needs a consented real test); the Maldives Department of Foreign Labour's written OK (switch the source off if it objects); telling Malaysian Immigration; BMET visa-check access for Saudi Arabia, Qatar, UAE and Singapore; KVAC/VFS terms for South Korea. Bangla text not yet read by a native speaker.
+
+## 2026-12-06 · Employer check: Bangla next to Belarusian and Cambodian status and town · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon asked for the same glosses as Jordan, Serbia and Mongolia for Belarus and Cambodia.
+- **Done:**
+  - **Belarus:** its 3 Russian status words in Bangla and English. The register gives only a full Russian address, so the town ("г. …") and region ("… область") are picked out of it and their meaning follows the address: "… г. Солигорск, ул. Коржа, дом 5 (Soligorsk, মিনস্ক অঞ্চল)". Towns are shown in Latin letters; Minsk and the five regional capitals also get Bangla; the six regions get English and Bangla.
+  - **Cambodia:** the register is already in English, so Bangla only: "Registered (APPROVED) (নিবন্ধিত, সক্রিয়)" and the 25 provinces ("Phnom Penh (নমপেন)"), matched however the province is spelled (spaces, accents, "Capital").
+- **Where:** `navigator-bot/src/verify/sources/by-grp.ts`, `sources/kh-moc.ts`; tests in `test/verify/source-by-grp.test.ts` and `sources-cy-mv-kh-fj.test.ts`.
+- **Checked by:** 443 tests pass, typecheck and lint clean. Live from Dhaka in Bangla: Belarus UNP 600122610 and Cambodia 00003077 show the lines above.
+- **Open:** Belarusian addresses that name neither "г." nor a region (villages written another way) show without a gloss. Bangla place spellings are phonetic, unchecked by a native speaker.
+
+## 2026-12-06 · Employer check: Bangla next to Serbian and Mongolian status and town · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon asked for the same glosses as Jordan's for Mongolia and Serbia, whose answers show Cyrillic only.
+- **Done:**
+  - The manifest's word list is now a lookup (`gloss(word, lang)`), so a source can work a meaning out as well as list it.
+  - **Serbia:** its 4 status words in Bangla and English. All 192 municipalities in the file are shown in the official Latin spelling, worked out letter by letter ("САВСКИ ВЕНАЦ (Savski Venac, বেলগ্রেড)"). Belgrade's 18 and Niš's 6 municipalities add the city; the 14 cities with the most companies add their Bangla name.
+  - **Mongolia:** its 9 status words, plus Ulaanbaatar and the 22 provinces. The full address starts with the province, so the province's meaning follows the address: "Улаанбаатар, Хан-Уул, … (উলানবাটার)".
+  - The values were taken from the loaded registers on Neon (every status and town in use), not guessed.
+- **Where:** `navigator-bot/src/verify/types.ts`, `answer.ts`, `sources/rs-apr.ts`, `sources/mn-gasr.ts`, `sources/jo-ccd.ts`; tests in `test/verify/sources-ro-rs-mn.test.ts` and `sources-bn-jo.test.ts`.
+- **Checked by:** 442 tests pass, typecheck and lint clean. Live answers from Neon in Bangla: Serbia 17162543 "Активан (সক্রিয়)", "САВСКИ ВЕНАЦ (Savski Venac, বেলগ্রেড)"; Mongolia 2693321 "Хэвийн (স্বাভাবিক, সক্রিয়)" with "(উলানবাটার)"; Mongolia 2000229 "Татан буугдсан (অবসায়িত, বন্ধ)" with "(সেলেঙ্গে)". All 192 Serbian municipalities transliterate with no Cyrillic left.
+- **Open:** the Bangla spellings of place names are phonetic and unchecked by a Serbian or Mongolian speaker.
+
+## 2026-12-06 · Employer check: Bangla next to Jordan's Arabic status and city · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's WhatsApp test showed Jordan's status (قائمة) and governorate (عمان) in Arabic only.
+- **Done:** a source can now give meanings for its own words (`glosses` in the manifest). The answer shows them in brackets, in the person's language: "قائمة (সক্রিয়)", "عمان (আম্মান)". Jordan has its five status words and all 12 governorates, under CCD's mixed spellings (ة/ه, إ/أ/ا). A word without a meaning shows as before.
+- **Where:** `navigator-bot/src/verify/types.ts`, `answer.ts`, `sources/jo-ccd.ts`; test in `test/verify/sources-bn-jo.test.ts`.
+- **Checked by:** 440 tests pass, typecheck and lint clean. The WhatsApp re-test before this change passed all three Jordan cases (200012583 found active, 200999991 "couldn't confirm", البنك العربي found by name), which closes the open item in the entry below.
+
+## 2026-12-06 · Employer check chat: number or name in the first message · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's WhatsApp test of Jordan. "Check this Jordan company: national number 200012583" was answered by asking for the number. A second "Check this Jordan company: …" sent mid-check didn't start over, so the next message was taken as the name.
+- **Done:**
+  - A message that starts a check, names the country and holds a valid company number goes straight to the name question (it was asking for the number again). The number is kept out of personal-number masking.
+  - A new "check … company" message that names a country starts the check over, even mid-check.
+  - A name after a colon ("Check this Jordan company: البنك العربي") is searched at once. Text with 4+ digits or a number word after the colon is not a name: the number is asked for again.
+- **Where:** `navigator-bot/src/conversation/check-flow.ts`; tests in `test/conversation/check-flow.test.ts`.
+- **Checked by:** 439 tests pass, typecheck and lint clean. The WhatsApp test also showed Jordan answering from Render (Singapore): 200999991 gave "couldn't confirm" with CCD's sole-trader note, so the "not yet seen from Render" item in the entry below is closed.
+- **Open:** re-test on WhatsApp after the deploy: 200012583 should be found active, and البنك العربي found by name.
+
+## 2026-12-06 · Employer check: Jordan and Brunei automatic · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's go-ahead ("Yes, build both") to switch on Jordan and Brunei, which publish no terms, with the Maldives limits: one search per person's request, at most one every 2 s, result lists only, nothing stored, the registry told, switched off if it objects.
+- **Done:**
+  - **Brunei** (bn-ocp): the One Common Portal's public entity search (JSON), by name or RC/P number. Reads name, number, type, status and district only, never addresses (a business name is often a sole trader's home). Struck off, ceased, removed or dissolved = closed.
+  - **Jordan** (jo-ccd, No. 7): CCD's two ASP.NET search pages (9-digit national establishment number; Arabic name). Each search opens the page, then posts its form back with the session cookie. Reads name, number, type, status and governorate; never capital or phones. A name in English letters only is "couldn't check" (names are Arabic only). A number CCD doesn't have is "couldn't confirm": sole traders have national numbers but register with the Ministry of Industry, Trade and Supply.
+  - **Why Jordan failed before:** portal.ccd.gov.jo doesn't send its intermediate certificate (RapidSSL TLS RSA CA G1). The HTTP client now takes a source's missing intermediate (`intermediateCa`) and adds it to the usual roots; verification stays on, an expired certificate is still refused.
+  - **HTTP client:** a per-search cookie jar (`cookies`).
+  - **Health run:** the daily GitHub check skips the downloaded registers (Serbia, Mongolia), which live in the bot's database.
+  - **Docs:** `hard-countries.md` (Jordan and Brunei live); notice emails 4a (Brunei ROCBN) and 4b (Jordan CCD) in `email-drafts.md`, not sent.
+- **Where:** `navigator-bot/src/verify/` (sources/bn-ocp.ts, sources/jo-ccd.ts, core/http.ts, types.ts, sources.ts, core/match.ts, cli.ts); tests `test/verify/sources-bn-jo.test.ts`, `core.test.ts`, `contract.test.ts`; fixtures `test/verify/fixtures/{bn-ocp,jo-ccd}` (Jordan's are real replies with page state shortened and phone numbers blanked); `biome.json` skips saved HTML fixtures.
+- **Checked by:** 437 tests pass, typecheck and lint clean. Brunei live from Dhaka: RC00003275 found active, a closed company a red flag, "Baiduri Bank Sdn Bhd" found. Jordan live from GitHub's US servers (Dhaka can't reach .gov.jo): number 200012583 found البنك العربي, active; 200999991 came back with CCD's "لا يوجد نتائج" (no results); the name البنك العربي gave 3 companies.
+- **Tried and dropped:** probing Jordan from Dhaka (times out) and through Firecrawl (out of credits); the throwaway branch `probe/jordan` ran the probes on GitHub and is deleted.
+- **Open:**
+  - Jordan not yet seen answering from Render (Singapore). Check with a WhatsApp test once deployed; if it times out there, switch jo-ccd off.
+  - No closed Jordanian company in the fixtures: the closed and liquidation status words (مفسوخة, مشطوبة, تحت التصفية) come from research, not a seen reply. An unknown word is logged and gives "couldn't confirm".
+  - Send emails 4a and 4b (contacts still to find).
+
+## 2026-12-06 · Employer check: Romania, Serbia and Mongolia automatic; paid-access plan · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **Romania** (ro-anaf): ANAF's public taxpayer service, by fiscal code (CUI) only, with its check digit. Under ANAF's own limit of 1 request a second. Deregistered = closed; declared inactive = warning.
+  - **Serbia** (rs-apr, No. 11): APR's open-data file (58 MB, 134,203 companies, cut-off 30 Nov) loaded into Neon and searched there. Closed companies and sole traders aren't in the file, so a missing number is "couldn't confirm". The server's missing intermediate certificate is supplied in code; verification stays on.
+  - **Mongolia** (mn-gasr, No. 20): GASR's open-data entities.csv (159 MB, about 350,000 entities). Only that file; never persons.csv. Cyrillic names get a Latin spelling, so a name typed in English letters can still find a candidate.
+  - **Downloaded registers:** new tables `register_rows` and `register_loads` (migration 0002). A load is written under a new batch and switched in only when complete; a load under 80% of the last one is refused. A register never loaded, or 3 times older than allowed, answers "couldn't check", never "not found".
+  - **Refresh:** the bot loads missing or old registers 3 minutes after start-up, then daily (Serbia monthly, Mongolia every two weeks). By hand: `npm run verify -- load`.
+  - **Paid access:** `company-verification/paid-access-plan.md`, a proposal for BRAC (pilot about USD 3,000 a year: Wathq Basic via a Saudi partner, SSM Search for flagged Malaysian employers, Mauritius MNS, Italy and Portugal pay per use). Evidence in `research/paid-access.md`.
+- **Where:** `navigator-bot/src/verify/` (sources/ro-anaf, rs-apr, mn-gasr, local; bulk.ts; core/fold.ts; types, service, cli), `src/db/` (schema, register-store), `src/app.ts`, `drizzle/0002_register_rows.sql`, tests in `test/verify/`; `company-verification/`.
+- **Checked by:** 410 tests pass (new: folding, check digits, file reader, store on PGlite, refresh rules), typecheck and lint clean. Live from Dhaka: Serbia (134,203 rows, 76 s) and Mongolia (348,571 rows, 3.5 min) loaded into Neon; `verify:health` OK for all 9 registers (Serbia and Mongolia answer in about 110 ms); Romania RO14399840 found active; a Serbian number not in the file gave "couldn't confirm"; "Khaan bank" typed in Latin found ХААН банк.
+- **Database size:** 189 MB after the load (Neon's free plan allows 512 MB). A reload briefly holds two copies of one register (Mongolia about 100 MB).
+- **Tried and dropped:** Serbia's check digit (mod 11) matched all but 1 of 134,203 numbers, so it isn't enforced. Name search with two-letter words ("a.d.") missed companies, so they are only used when nothing longer is typed.
+- **Open:**
+  - Jordan and Brunei: no terms published. Need a go-ahead (as for the Maldives) before building.
+  - Browser Use: `company-verification/browser-use-guide.md` shows how to try it with OpenRouter and opencode, for exploring and repairing registers. It stops at every CAPTCHA (a person solves it, or the run ends); nothing was built.
+  - The paid plan needs BRAC's decisions (budget, signer, Saudi partner).
 ## 2026-12-06 · Review of the bot changes of 4 to 6 Dec (document reading, employer check, AI answers) · agent for FiazAbrar
 
 - **Done:** reviewed everything under `navigator-bot/` from `c37409af` to `f16ba98a` (about 8,400 lines) in three separate reviews. 7 important and 14 minor findings, each with file, line and an example: `passes/2026-12-06-bot-review/findings.md`. Nothing fixed yet.

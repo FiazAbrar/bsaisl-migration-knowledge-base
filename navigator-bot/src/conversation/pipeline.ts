@@ -6,6 +6,8 @@
  * silence. Channels turn the reply's *bold* into their own format.
  * An employer check ("check company", src/conversation/check-flow.ts) takes over after the abuse limits
  * while it lasts; it may send one "checking…" message (`progress`) before its reply.
+ * A visa check ("check visa", src/conversation/visa-flow.ts) works the same way and comes first; a
+ * screenshot sent while its screenshot session is open goes to it (src/visa/screenshot.ts).
  * A photo, screenshot or PDF goes to the document check (src/docs/flow.ts) when it is on.
  */
 
@@ -15,12 +17,14 @@ import { type Guard, MAX_CHARS } from "../guard/guard.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel, MemoryStore } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
+import { openVisaEvidence } from "../visa/screenshot.ts";
 import { type Answerer, countryList, guideName } from "./answerer.ts";
 import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
 import { bilingual, detectLang, type Lang, MESSAGES } from "./i18n.ts";
 import { charCount, cleanText, maskPersonal } from "./safeguards.ts";
+import type { VisaFlow } from "./visa-flow.ts";
 
 export interface IncomingMessage {
   channel: Channel;
@@ -58,6 +62,8 @@ export interface ConversationDeps {
   checkFlow?: CheckFlow;
   /** Reading photos, screenshots and PDFs (only when DOC_READING is on and the AI is connected). */
   docFlow?: DocFlow;
+  /** The visa check (only when VISA_CHECK is on). */
+  visaFlow?: VisaFlow;
 }
 
 export interface HandleOptions {
@@ -82,8 +88,9 @@ export class Conversation {
   }
 
   async handle(msg: IncomingMessage, opts: HandleOptions = {}): Promise<Reply | null> {
-    const sendText = bilingual((m) => (this.deps.docFlow ? m.sendTextOrFile : m.sendText));
-    if (msg.kind === "file" && msg.file && this.deps.docFlow) return this.handleFile(msg, msg.file, opts);
+    const readsFiles = Boolean(this.deps.docFlow || this.deps.visaFlow?.readsScreenshots);
+    const sendText = bilingual((m) => (readsFiles ? m.sendTextOrFile : m.sendText));
+    if (msg.kind === "file" && msg.file && readsFiles) return this.handleFile(msg, msg.file, opts);
     if (msg.kind !== "text") return { text: sendText, lang: "bn" };
     const text = cleanText(msg.text ?? "");
     if (!text) return { text: sendText, lang: "bn" };
@@ -114,6 +121,31 @@ export class Conversation {
     if (!decision.ok) return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
 
     const { user, isNew } = await store.touch(msg.userKey);
+    const visa = this.deps.visaFlow;
+    if (visa?.wants(text, user)) {
+      const { text: visaText, masked: visaMasked } = maskPersonal(text, visa.keepSpans(text, user));
+      const answer = await visa.handle({
+        channel: msg.channel,
+        userKey: msg.userKey,
+        text: visaText,
+        lang,
+        user,
+        ...(opts.progress ? { progress: opts.progress } : {}),
+      });
+      if (answer !== null) {
+        // The visa details are never kept: the history gets a one-line note instead.
+        await store.addTurn(msg.userKey, "user", answer.note ?? visaText);
+        await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
+        const parts = [
+          visaMasked ? m.personalRemoved : "",
+          answer.text,
+          isNew ? m.privacy(this.deps.privacyLink) : "",
+        ];
+        return { text: parts.filter(Boolean).join("\n\n"), lang };
+      }
+      // Not an answer: the visa check has ended (its state is cleared). Carry on as usual.
+      user.checkFlow = null;
+    }
     const flow = this.deps.checkFlow;
     const inCheck = flow?.wants(text, user) ?? false;
     let { text: safeText, masked } = maskPersonal(text, inCheck && flow ? flow.keepSpans(text, user) : []);
@@ -201,7 +233,6 @@ export class Conversation {
     opts: HandleOptions,
   ): Promise<Reply | null> {
     const flow = this.deps.docFlow;
-    if (!flow) return null;
     const caption = cleanText(msg.text ?? "");
     const lang = this.replyLang(caption);
     const m = MESSAGES[lang];
@@ -212,6 +243,32 @@ export class Conversation {
 
     const { user, isNew } = await store.touch(msg.userKey);
     const { text: safeCaption, masked } = maskPersonal(caption);
+    const visaExpected = openVisaEvidence(user.checkFlow);
+    if (visaExpected && this.deps.visaFlow?.readsScreenshots) {
+      const answer = await this.deps.visaFlow.handleScreenshot({
+        channel: msg.channel,
+        userKey: msg.userKey,
+        lang,
+        file,
+        expected: visaExpected,
+        ...(safeCaption ? { caption: safeCaption } : {}),
+        ...(opts.progress ? { progress: opts.progress } : {}),
+      });
+      if (answer.close) await store.setCheckFlow(msg.userKey, null);
+      await store.addTurn(
+        msg.userKey,
+        "user",
+        [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
+      );
+      await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
+      const parts = [
+        masked ? m.personalRemoved : "",
+        answer.text,
+        isNew ? m.privacy(this.deps.privacyLink) : "",
+      ];
+      return { text: parts.filter(Boolean).join("\n\n"), lang };
+    }
+    if (!flow) return { text: bilingual((mm) => mm.sendText), lang: "bn" };
     const kb = this.deps.kb();
     const guide = user.country && kb.guide(user.country) ? user.country : undefined;
     const expected = openEvidence(user.checkFlow);

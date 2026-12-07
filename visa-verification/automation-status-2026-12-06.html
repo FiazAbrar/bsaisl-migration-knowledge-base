@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Visa check: status by country</title>
+<style>
+  body { font-family: "Segoe UI", system-ui, sans-serif; color: #1f2328; margin: 0; padding: 36px; background: #fff; width: 1528px; }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  .sub { color: #57606a; font-size: 17px; margin-bottom: 22px; }
+  table { border-collapse: collapse; width: 100%; font-size: 17px; }
+  th { background: #24292f; color: #fff; text-align: left; padding: 13px 13px; font-weight: 600; }
+  td { padding: 12px 13px; border-bottom: 1px solid #d0d7de; vertical-align: top; }
+  tr.on td { background: #effbf1; }
+  tr.off td { background: #fff8e5; }
+  .b-on { color: #1a7f37; font-weight: 600; }
+  .b-off { color: #9a6700; font-weight: 600; }
+  .b-guided { color: #0969da; font-weight: 600; }
+  .b-advice { color: #6e7781; font-weight: 600; }
+  .t-free { color: #0969da; font-weight: 600; }
+  .t-perm { color: #9a6700; font-weight: 600; }
+  .t-block { color: #cf222e; font-weight: 600; }
+  .t-unknown { color: #6e7781; font-weight: 600; }
+  .t-none { color: #6e7781; font-weight: 600; }
+  .foot { color: #57606a; font-size: 15px; margin-top: 18px; line-height: 1.5; }
+  th:nth-child(1) { width: 13%; } th:nth-child(2) { width: 15%; } th:nth-child(3) { width: 31%; } th:nth-child(4) { width: 29%; } th:nth-child(5) { width: 12%; }
+</style>
+</head>
+<body>
+<h1>Visa check: status by country</h1>
+<div class="sub">Migration Pathway Navigator bot · 6 December 2026 · built and tested locally, not yet switched on (VISA_CHECK) or pushed</div>
+<table>
+  <thead><tr><th>Country</th><th>Built</th><th>What the bot does now</th><th>To make it automatic</th><th>Type</th></tr></thead>
+  <tbody>
+    <tr class="on"><td>Malaysia</td><td class="b-on">Automatic, on</td><td>Bot checks Immigration's page itself (employer's reg. no. + application no.); explains the status in Bangla (LULUS = approved, TOLAK = rejected…)</td><td>Tell Immigration (JIM); one consented real record to confirm the "found" page</td><td class="t-free">Free, built</td></tr>
+    <tr class="on"><td>Maldives</td><td class="b-on">Automatic, on</td><td>Bot checks the Xpat work permit page itself (work permit no. + first name); shows status, employer, job and expiry</td><td>On without permission (Xpat's terms forbid reuse): ask the Department of Foreign Labour, switch off if it objects; one consented test permit</td><td class="t-free">Free, built</td></tr>
+    <tr><td>Saudi Arabia</td><td class="b-guided">Guided</td><td>Steps for the KSA Visa tracker (and HRSD after arrival); bot checks the person's screenshot</td><td>Access to BMET's visa check, or the Foreign Ministry's</td><td class="t-perm">Permission</td></tr>
+    <tr><td>Qatar</td><td class="b-guided">Guided</td><td>Steps for the Interior Ministry's Visa Inquiry; bot checks the screenshot</td><td>Access to BMET's visa check, or MOI's</td><td class="t-perm">Permission</td></tr>
+    <tr><td>UAE</td><td class="b-guided">Guided</td><td>Steps for GDRFA Dubai, ICP and MOHRE; bot checks the screenshot</td><td>Access to BMET's visa check, or ICP / GDRFA's</td><td class="t-perm">Permission</td></tr>
+    <tr><td>Singapore</td><td class="b-guided">Guided</td><td>Steps for MOM's work-pass check and ICA; bot checks the screenshot</td><td>Access to BMET's visa check, or MOM's</td><td class="t-perm">Permission</td></tr>
+    <tr><td>Kyrgyzstan</td><td class="b-guided">Guided</td><td>Steps for the e-Visa status page; bot checks the screenshot</td><td>Ask the Foreign Ministry (e-visa@mfa.gov.kg)</td><td class="t-perm">Permission</td></tr>
+    <tr><td>Cambodia</td><td class="b-guided">Guided</td><td>Steps for the e-visa page; bot checks the screenshot. Work permit: advice only</td><td>Ask the E-Visa Office; work permit has no online check</td><td class="t-perm">Permission</td></tr>
+    <tr><td>South Korea</td><td class="b-guided">Guided</td><td>Steps for the KVAC tracker and EPS; bot checks the screenshot</td><td>Test the KVAC tracker (no CAPTCHA seen); review VFS's terms</td><td class="t-unknown">Unknown</td></tr>
+    <tr><td>Oman</td><td class="b-guided">Guided</td><td>Steps for the ROP e-visa tracker; bot checks the screenshot. Work visa: advice only</td><td>None open: work-visa status is in the sponsor's login only</td><td class="t-block">Blocked</td></tr>
+    <tr><td>Kuwait</td><td class="b-advice">Advice</td><td>What to do instead (BMET, embassy labour wing, warnings)</td><td>No online check for the Article 18 work visa</td><td class="t-none">No public check</td></tr>
+    <tr><td>Jordan</td><td class="b-advice">Advice</td><td>What to do instead</td><td>Interior Ministry portal needs an account; no worker check</td><td class="t-none">No public check</td></tr>
+    <tr><td>Brunei</td><td class="b-advice">Advice</td><td>What to do instead (+ the High Commission's attestation)</td><td>No e-visa; attestation by the High Commission only</td><td class="t-none">No public check</td></tr>
+    <tr><td>Italy</td><td class="b-advice">Advice</td><td>What to do instead (email the Embassy with the nulla osta)</td><td>No nulla osta lookup; VFS form needs an emailed code</td><td class="t-none">No public check</td></tr>
+    <tr><td>Japan</td><td class="b-advice">Advice</td><td>What to do instead (e-COE must come from @rasens-immi.moj.go.jp)</td><td>No COE or visa lookup</td><td class="t-none">No public check</td></tr>
+  </tbody>
+</table>
+<div class="foot">2 automatic and on · 8 guided with a screenshot check · 5 advice only.<br>
+Screenshot check: the bot reads the result page and checks the website (official or look-alike), the status, the visa type (a visit visa for a job is a red flag), the expiry and the number; it warns that screenshots can be edited. Every country also gets BMET's free visa check (3 working days) and "don't pay before the visa is checked". Chat ("check visa" / "ভিসা যাচাই") and API (/api/v1/visa/*). 484 tests pass.</div>
+</body>
+</html>

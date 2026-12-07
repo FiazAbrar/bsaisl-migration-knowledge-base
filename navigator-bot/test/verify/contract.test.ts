@@ -6,7 +6,7 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { COUNTRIES, SOURCES } from "../../src/verify/sources.ts";
-import { type SourceContext, STATUSES } from "../../src/verify/types.ts";
+import { type RegisterStore, type SourceContext, STATUSES, type StoredRow } from "../../src/verify/types.ts";
 import { fixture } from "./helpers.ts";
 
 const fixtureDir = (id: string) => new URL(`./fixtures/${id}/`, import.meta.url);
@@ -44,15 +44,32 @@ describe.each(SOURCES.map((s) => [s.manifest.id, s] as const))("source %s", (id,
 
   it.each(files)("turns the saved reply %s into valid records, all statuses mapped", async (file) => {
     const unmapped: string[] = [];
+    const saved = () => fixture(id, file.replace(/\.json$/, ""));
+    // A downloaded register's fixtures are the rows its loader keeps, served by a stand-in store.
+    const store: RegisterStore = {
+      byNumber: async () => saved() as StoredRow[],
+      byName: async () => ({ rows: saved() as StoredRow[], total: (saved() as StoredRow[]).length }),
+      loaded: async () => ({ rowCount: 1, loadedAt: new Date("2026-12-01T00:00:00Z") }),
+      replace: async () => 0,
+    };
     const ctx: SourceContext = {
       http: {
-        json: async <T>() => fixture(id, file.replace(/\.json$/, "")) as T,
+        json: async <T>() => saved() as T,
         text: async () => readFileSync(new URL(file, fixtureDir(id)), "utf8"),
       },
       now: () => new Date("2026-12-02T00:00:00Z"),
       onUnmappedStatus: (_id, raw) => unmapped.push(raw),
+      ...(source.bulk ? { store } : {}),
     };
-    const { records } = await source.search({ name: "x" }, ctx);
+    // A number-only register is asked for its health-check number; a register of Arabic or Cyrillic
+    // names only, for a name in that script.
+    const name = m.scripts.includes("latin") ? "x" : "ع";
+    // A search page's saved number reply comes from its number search (a different page from the name search).
+    const byNumber = !m.searchBy.name || (file.endsWith(".html") && file.startsWith("number-"));
+    const query = byNumber ? { number: m.healthCheck.number ?? "" } : { name };
+    const { records } = await source.search(query, ctx);
+    if (source.bulk || file.replace(/\.(json|html)$/, "") === `number-${m.healthCheck.number}`)
+      expect(records.length).toBeGreaterThan(0);
     expect(unmapped).toEqual([]);
     for (const r of records) {
       expect(r.name).toBeTruthy();

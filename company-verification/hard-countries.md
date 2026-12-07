@@ -1,6 +1,6 @@
 # Employer check: what each hard country needs
 
-Status on 5 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-clearance report) plus Malaysia. The API is `POST /api/v1/verify` on the navigator bot. Research behind each line: `automation-research.md` and `research/`.
+Status on 6 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-clearance report) plus Malaysia. The API is `POST /api/v1/verify` on the navigator bot. Research behind each line: `automation-research.md` and `research/`.
 
 ## Live: the bot searches the register itself
 
@@ -9,24 +9,18 @@ Status on 5 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-
 - **Cambodia** (No. 13): Ministry of Commerce search. Switched on 5 Dec; the ministry is being told (email 4).
 - **Cyprus** (No. 18): Registrar of Companies search. Its disclaimer sets no limit on reuse.
 - **Belarus** (No. 19): the tax ministry's State Register of Payers, by UNP (taxpayer number) only. Switched on 5 Dec after BRAC's go-ahead on sanctions. Its name search is behind a CAPTCHA, so it isn't used: the worker needs the employer's UNP.
-- Outside the top 20: **France**.
+- **Serbia** (No. 11): APR's open-data file of companies, loaded into our database monthly and searched there (6 Dec). It leaves out closed companies and sole traders, so a number it doesn't have is "couldn't confirm", never a red flag.
+- **Jordan** (No. 7): the Companies Control Department (CCD) search pages, by 9-digit national establishment number or Arabic name (6 Dec; CCD is being told, email 4b). .gov.jo sites time out from Bangladesh, so it can only be tested from the bot's server or GitHub. Sole traders aren't in CCD's register, so a missing number is "couldn't confirm".
+- **Mongolia** (No. 20): GASR's open-data file of legal entities, loaded every two weeks (6 Dec). Names are Cyrillic only; the 7-digit register number is the sure search.
+- Outside the top 20: **France**, **Romania** (ANAF's taxpayer service, by fiscal code only; 6 Dec), and **Brunei** (the One Common Portal's entity search, by name or RC/P number; switched on 6 Dec, the registry is being told, email 4a).
+
+Paid and permission-based routes for the rest: `paid-access-plan.md`.
 
 ## Close: free data, needs building
 
-- **Jordan** (No. 7)
-  - **Blocker:** the Companies Control Department search has no CAPTCHA, but every .gov.jo site times out from our network. It answers from US and Singapore test servers.
-  - **Needs:** cookie support in our HTTP client, then a first test from Render (Singapore). About 2 days.
-  - **Who:** us.
-- **Serbia** (No. 11)
-  - **Blocker:** APR's search page blocks programs; its open data is a bulk file.
-  - **Needs:** a nightly load of the bulk file into our database (Neon). About a week.
-  - **Who:** us. Serbia's server also needs its missing intermediate TLS certificate added on our side.
-- **Mongolia** (No. 20)
-  - **Needs:** the same as Serbia: load GASR's open data file into our database. About a week.
-  - **Who:** us.
 - **Fiji** (No. 16)
   - **Blocker:** the terms forbid reuse "without the prior written approval of the Government". The search also needs cookies.
-  - **Needs:** written approval (email 5), then cookie support (shared with Jordan).
+  - **Needs:** written approval (email 5). Cookie support is now built (used by Jordan).
   - **Who:** the Registrar of Companies, then us.
 
 ## Hard: a person must check, until the government gives access

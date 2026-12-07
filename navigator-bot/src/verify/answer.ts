@@ -103,15 +103,26 @@ export function safeText(s: string, max = 120): string {
   return flat.length > max ? `${flat.slice(0, max - 1)}…` : flat;
 }
 
-function details(r: RegistryRecord, lang: Lang): string[] {
+/** A register's word with its meaning, when the source gives one: "قائمة (সক্রিয়)". */
+function glossed(word: string, m: SourceManifest | undefined, lang: Lang, max: number): string {
+  const meaning = m?.gloss?.(word.trim(), lang);
+  return meaning ? `${safeText(word, max)} (${safeText(meaning, 80)})` : safeText(word, max);
+}
+
+function details(r: RegistryRecord, lang: Lang, m?: SourceManifest): string[] {
   const t = T[lang];
   const lines = [
     ...(r.name ? [`${t.name}: ${safeText(r.name)}`] : []),
     `${t.number}: ${safeText(r.id, 40)}`,
-    `${t.status}: ${safeText(r.statusRaw, 60)}`,
+    `${t.status}: ${glossed(r.statusRaw, m, lang, 60)}`,
   ];
   const place = r.address ?? r.town;
-  if (place) lines.push(`${t.address}: ${safeText(place)}`);
+  // A full address starts with its town (Mongolia: "Улаанбаатар, Баянзүрх, …"): the town's meaning follows it.
+  const townMeaning = r.address && r.town ? m?.gloss?.(r.town.trim(), lang) : undefined;
+  if (place)
+    lines.push(
+      `${t.address}: ${townMeaning ? `${safeText(place)} (${safeText(townMeaning, 80)})` : glossed(place, m, lang, 120)}`,
+    );
   if (r.incorporatedOn) lines.push(`${t.since}: ${safeText(r.incorporatedOn, 20)}`);
   return lines.map((l) => `- ${l}`);
 }
@@ -172,7 +183,7 @@ export function renderResult(result: CheckResult, manifests: readonly SourceMani
             t.which,
             ...shown.map(
               (c) =>
-                `- ${safeText(c.record.name)} (${safeText(c.record.id, 40)}), ${safeText(c.record.statusRaw, 40)}${c.record.town ? `, ${safeText(c.record.town, 40)}` : ""}`,
+                `- ${safeText(c.record.name)} (${safeText(c.record.id, 40)}), ${glossed(c.record.statusRaw, primary, lang, 40)}${c.record.town ? `, ${glossed(c.record.town, primary, lang, 40)}` : ""}`,
             ),
           ].join("\n"),
         );
@@ -191,11 +202,11 @@ export function renderResult(result: CheckResult, manifests: readonly SourceMani
       break;
   }
 
-  if (result.chosen) parts.push(details(result.chosen.record, lang).join("\n"));
-  // A coarse register ("Registered" only): say what "active" there can't show.
   const chosenSource = manifests.find((m) =>
     result.sources.some((s) => s.sourceId === m.id && s.candidates[0] === result.chosen),
   );
+  if (result.chosen) parts.push(details(result.chosen.record, lang, chosenSource).join("\n"));
+  // A coarse register ("Registered" only): say what "active" there can't show.
   if (result.verdict === "found_active" && chosenSource?.foundCaveat)
     parts.push(chosenSource.foundCaveat[lang]);
   // Checked by number with no name to compare (none sent, or one in another alphabet): the person must

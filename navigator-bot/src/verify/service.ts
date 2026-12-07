@@ -25,6 +25,7 @@ import type {
   CheckRequest,
   CheckResult,
   HttpLike,
+  RegisterStore,
   RegistryRecord,
   SearchResult,
   Source,
@@ -42,6 +43,8 @@ export interface VerifyOptions {
   sources?: readonly Source[];
   now?: () => Date;
   cache?: TtlCache<CheckResult>;
+  /** Downloaded registers, for sources searched locally (Serbia, Mongolia). */
+  store?: RegisterStore;
   /** A registry status value no manifest maps: the source needs updating. */
   onUnmappedStatus?: (sourceId: string, raw: string) => void;
   onSourceError?: (sourceId: string, err: unknown) => void;
@@ -124,6 +127,7 @@ export class VerifyService {
       http: this.opts.http,
       now: this.now,
       onUnmappedStatus: (id, raw) => this.opts.onUnmappedStatus?.(id, raw),
+      ...(this.opts.store ? { store: this.opts.store } : {}),
     };
     let found: SearchResult;
     try {
@@ -219,10 +223,13 @@ export class VerifyService {
   }
 }
 
-/** The record's best name match, trying its former names too (not acronyms: see the sources). */
+/**
+ * The record's best name match, trying its former names too (not acronyms: see the sources), and its Latin
+ * spelling when the register writes names in another alphabet (Mongolia). Name searches only.
+ */
 function bestNameMatch(query: string, record: RegistryRecord) {
   let best = matchName(query, record.name);
-  for (const former of record.formerNames ?? []) {
+  for (const former of [...(record.formerNames ?? []), ...(record.latinName ? [record.latinName] : [])]) {
     const m = matchName(query, former);
     if (bandRank(m.band) > bandRank(best.band)) best = m;
   }

@@ -34,6 +34,98 @@ const API = "https://grp.nalog.gov.by/api/grp-public/data";
 const PUBLIC = "https://grp.nalog.gov.by/grp";
 const UNP = /^\d{9}$/;
 
+/** Russian (and Belarusian і, ў) in Latin letters, as on Belarusian passports' common spelling of places. */
+const RU_LATIN: Record<string, string> = {
+  а: "a",
+  б: "b",
+  в: "v",
+  г: "g",
+  д: "d",
+  е: "e",
+  ё: "yo",
+  ж: "zh",
+  з: "z",
+  и: "i",
+  й: "y",
+  к: "k",
+  л: "l",
+  м: "m",
+  н: "n",
+  о: "o",
+  п: "p",
+  р: "r",
+  с: "s",
+  т: "t",
+  у: "u",
+  ф: "f",
+  х: "kh",
+  ц: "ts",
+  ч: "ch",
+  ш: "sh",
+  щ: "shch",
+  ъ: "",
+  ы: "y",
+  ь: "",
+  э: "e",
+  ю: "yu",
+  я: "ya",
+  і: "i",
+  ў: "w",
+};
+const ruLatin = (word: string) => {
+  const latin = [...word.toLowerCase()].map((ch) => RU_LATIN[ch] ?? ch).join("");
+  return latin.replace(/(^|-)\p{L}/gu, (s) => s.toUpperCase());
+};
+
+/** The six regions (oblasts), by the first word of "… область". */
+const REGIONS: Record<string, Record<"en" | "bn", string>> = {
+  Брестская: { en: "Brest region", bn: "ব্রেস্ট অঞ্চল" },
+  Витебская: { en: "Vitebsk region", bn: "ভিতেবস্ক অঞ্চল" },
+  Гомельская: { en: "Gomel region", bn: "গোমেল অঞ্চল" },
+  Гродненская: { en: "Grodno region", bn: "গ্রোদনো অঞ্চল" },
+  Минская: { en: "Minsk region", bn: "মিনস্ক অঞ্চল" },
+  Могилевская: { en: "Mogilev region", bn: "মোগিলিওভ অঞ্চল" },
+  Могилёвская: { en: "Mogilev region", bn: "মোগিলিওভ অঞ্চল" },
+};
+/** Bangla for Minsk and the regional capitals; other towns are shown in Latin letters. */
+const CITY_BN: Record<string, string> = {
+  Минск: "মিনস্ক",
+  Брест: "ব্রেস্ট",
+  Витебск: "ভিতেবস্ক",
+  Гомель: "গোমেল",
+  Гродно: "গ্রোদনো",
+  Могилев: "মোগিলিওভ",
+  Могилёв: "মোগিলিওভ",
+};
+
+/**
+ * The town and region in a payer's address, as one key for the gloss: "Республика Беларусь, Минская область,
+ * г. Солигорск, ул. Коржа, дом 5" → "Солигорск, Минская". Undefined when the address names neither.
+ */
+export function placeOf(address: string): string | undefined {
+  const city = /(?:^|[\s,])г\.\s*([А-ЯЁІЎ][А-Яа-яЁёІіЎў-]+)/u.exec(address)?.[1];
+  const region = /(\p{Lu}\p{Ll}+ая)\s+обл/u.exec(address)?.[1];
+  const parts = [city, region && REGIONS[region] ? region : undefined].filter(Boolean);
+  return parts.length ? parts.join(", ") : undefined;
+}
+
+const STATUS_GLOSS: Record<string, Record<"en" | "bn", string>> = {
+  Действующий: { en: "active", bn: "সক্রিয়" },
+  "В процессе ликвидации": { en: "being liquidated", bn: "অবসায়ন চলছে" },
+  Ликвидирован: { en: "liquidated, closed", bn: "অবসায়িত, বন্ধ" },
+};
+
+function glossBy(word: string, lang: "en" | "bn"): string | undefined {
+  const status = STATUS_GLOSS[word];
+  if (status) return status[lang];
+  const out = word.split(", ").map((part) => {
+    const region = REGIONS[part];
+    if (region) return region[lang];
+    return lang === "bn" && CITY_BN[part] ? `${ruLatin(part)}, ${CITY_BN[part]}` : ruLatin(part);
+  });
+  return out.join(", ");
+}
+
 export const manifest: SourceManifest = {
   id: "by-grp",
   version: "1",
@@ -62,6 +154,7 @@ export const manifest: SourceManifest = {
     en: "Belarus's register of taxpayers covers every company and sole trader with a UNP (taxpayer number). It can only be searched by UNP, not by name, so ask the agency for the employer's UNP.",
     bn: "বেলারুশের করদাতা রেজিস্টারে UNP (করদাতা নম্বর) থাকা সব কোম্পানি ও একক ব্যবসায়ী থাকে। এখানে শুধু UNP দিয়ে খোঁজা যায়, নাম দিয়ে নয়, তাই এজেন্সির কাছে নিয়োগকর্তার UNP চান।",
   },
+  gloss: glossBy,
   statusMap: {
     Действующий: "active",
     "В процессе ликвидации": "distressed",
@@ -111,6 +204,7 @@ export const byGrp: Source = {
     const statusRaw = row.vkods ?? "";
     const status = manifest.statusMap[statusRaw];
     if (!status) ctx.onUnmappedStatus(manifest.id, statusRaw);
+    const town = row.vpadres ? placeOf(row.vpadres) : undefined;
     const record: RegistryRecord = {
       name: row.vnaimp ?? row.vnaimk ?? "",
       ...(row.vnaimk && row.vnaimk !== row.vnaimp ? { formerNames: [row.vnaimk] } : {}),
@@ -118,6 +212,7 @@ export const byGrp: Source = {
       status: status ?? "unknown",
       statusRaw,
       ...(row.vpadres ? { address: row.vpadres } : {}),
+      ...(town ? { town } : {}),
       ...(row.dreg ? { incorporatedOn: row.dreg } : {}),
       sourceUrl: PUBLIC,
       fetchedAt: ctx.now().toISOString(),

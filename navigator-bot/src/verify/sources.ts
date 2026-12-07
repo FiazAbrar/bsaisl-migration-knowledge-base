@@ -4,16 +4,34 @@
  * Banglish). Checklist: company-verification/build-plan.md, section 8.
  */
 import { CATALOG } from "./catalog.ts";
+import { bnOcp } from "./sources/bn-ocp.ts";
 import { byGrp } from "./sources/by-grp.ts";
 import { cyDrcor } from "./sources/cy-drcor.ts";
 import { fjRoc } from "./sources/fj-roc.ts";
 import { frRne } from "./sources/fr-rne.ts";
+import { joCcd } from "./sources/jo-ccd.ts";
 import { khMoc } from "./sources/kh-moc.ts";
+import { mnGasr } from "./sources/mn-gasr.ts";
 import { mvMbr } from "./sources/mv-mbr.ts";
+import { roAnaf } from "./sources/ro-anaf.ts";
+import { rsApr } from "./sources/rs-apr.ts";
 import { sgAcra } from "./sources/sg-acra.ts";
 import type { Lang, Source } from "./types.ts";
 
-export const SOURCES: readonly Source[] = [frRne, sgAcra, cyDrcor, mvMbr, khMoc, fjRoc, byGrp];
+export const SOURCES: readonly Source[] = [
+  frRne,
+  sgAcra,
+  cyDrcor,
+  mvMbr,
+  khMoc,
+  fjRoc,
+  byGrp,
+  roAnaf,
+  rsApr,
+  mnGasr,
+  bnOcp,
+  joCcd,
+];
 
 export interface CountryInfo {
   /** Country id used by the sources (ISO 3166-1 alpha-2, lower case). */

@@ -29,6 +29,49 @@ const API = "https://newapi-businessregistration.moc.gov.kh/front/public/search/
 const PUBLIC = "https://www.businessregistration.moc.gov.kh/en/view-instance";
 const LIMIT = 20;
 
+/** Bangla for the 25 provinces (the register names them in English), keyed without spaces, hyphens or case. */
+const PROVINCE_BN: Record<string, string> = {
+  phnompenh: "নমপেন",
+  banteaymeanchey: "বান্তেই মিয়েনচেই",
+  battambang: "বাত্তামবাং",
+  kampongcham: "কামপং চাম",
+  kampongchhnang: "কামপং ছনাং",
+  kampongspeu: "কামপং স্পিউ",
+  kampongthom: "কামপং থম",
+  kampot: "কামপোট",
+  kandal: "কান্দাল",
+  kep: "কেপ",
+  kohkong: "কোহ কং",
+  kratie: "ক্রাচেহ",
+  mondulkiri: "মন্ডলকিরি",
+  oddarmeanchey: "উদ্দার মিয়েনচেই",
+  pailin: "পাইলিন",
+  preahsihanouk: "প্রেয়াহ সিহানুক",
+  sihanoukville: "প্রেয়াহ সিহানুক",
+  preahvihear: "প্রেয়াহ ভিহিয়ার",
+  preyveng: "প্রে ভেং",
+  pursat: "পুরসাত",
+  ratanakkiri: "রতনকিরি",
+  ratanakiri: "রতনকিরি",
+  siemreap: "সিয়েম রিপ",
+  stungtreng: "স্টুং ট্রেং",
+  svayrieng: "স্বাই রিয়েং",
+  takeo: "তাকেও",
+  tboungkhmum: "ত্বং খমুম",
+};
+
+/** Bangla only: the register's words are already English. */
+function glossKh(word: string, lang: "en" | "bn"): string | undefined {
+  if (lang !== "bn") return undefined;
+  if (word === "Registered (APPROVED)") return "নিবন্ধিত, সক্রিয়";
+  const key = word
+    .normalize("NFD")
+    .replace(/[^A-Za-z]/g, "")
+    .toLowerCase()
+    .replace(/(province|city|capital)$/, "");
+  return PROVINCE_BN[key];
+}
+
 export const manifest: SourceManifest = {
   id: "kh-moc",
   version: "1",
@@ -63,6 +106,7 @@ export const manifest: SourceManifest = {
     en: "Cambodia's Ministry of Commerce search shows only registered companies. A company that has closed may simply be missing from it, so not finding a name is a weak sign, and a closed company can't be told apart from one that was never registered. Names are matched from their first word, so type the name as it starts.",
     bn: "কম্বোডিয়ার বাণিজ্য মন্ত্রণালয়ের খোঁজে শুধু নিবন্ধিত কোম্পানি দেখায়। বন্ধ হয়ে যাওয়া কোম্পানি এতে না-ও থাকতে পারে, তাই নাম না পাওয়া দুর্বল সংকেত, আর কোম্পানিটি বন্ধ হয়েছে নাকি কখনো নিবন্ধিতই ছিল না, তা বোঝা যায় না। নাম প্রথম শব্দ থেকে মেলানো হয়, তাই নামটি যেভাবে শুরু হয় সেভাবে লিখুন।",
   },
+  gloss: glossKh,
   statusMap: { APPROVED: "active" },
   // No published limit; Cloudflare in front. Keep it slow.
   rateLimit: { perSecond: 0.5 },

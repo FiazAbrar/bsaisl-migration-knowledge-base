@@ -98,6 +98,44 @@ describe("employer check flow", () => {
     expect(r3?.text).toContain("Found in the official register, and active");
   });
 
+  it("takes the number from the message that starts the check, country named (WhatsApp test, 6 Dec)", async () => {
+    const c = conversation();
+    const r1 = await c.handle(msg("Check this France company: SIREN number 380 129 866"));
+    expect(r1?.text).toContain("380129866");
+    expect(r1?.text).toContain("company's name");
+    expect(r1?.text).not.toContain("do you have the company's registration number");
+
+    user = `${user}-b`;
+    const r2 = await c.handle(msg("check company france 380129866"));
+    expect(r2?.text).toContain("380129866");
+    expect(r2?.text).toContain("company's name");
+
+    // A country with no valid number in the message still asks for it.
+    user = `${user}-c`;
+    const r3 = await c.handle(msg("check company france 12345"));
+    expect(r3?.text).toContain("do you have the company's registration number");
+  });
+
+  it("a new 'check this <country> company: …' mid-check starts over, and a name after the colon is searched", async () => {
+    const c = conversation();
+    const progress = vi.fn(async (_text: string) => undefined);
+    await c.handle(msg("Check this France company: SIREN number 380129866"));
+    // Mid-check (name step), a new check with another number starts over with that number.
+    const r2 = await c.handle(msg("Check this France company: SIREN number 552 081 317"));
+    expect(r2?.text).toContain("552081317");
+    expect(r2?.text).toContain("company's name");
+    // Mid-check again, a new check with a name after the colon runs at once on that name.
+    const r3 = await c.handle(msg("Check this France company: Orange"), { progress });
+    expect(progress).toHaveBeenCalledOnce();
+    expect(r3?.text).toContain("380129866");
+    expect((await store.get(user))?.checkFlow ?? null).toBeNull();
+
+    // A number that fails its format is asked for again, never searched as a name.
+    user = `${user}-b`;
+    const r4 = await c.handle(msg("Check this France company: SIREN number 12345"));
+    expect(r4?.text).toContain("do you have the company's registration number");
+  });
+
   it("a bare number without its label word is not a check", async () => {
     const c = conversation();
     const r = await c.handle(msg("380129866"));

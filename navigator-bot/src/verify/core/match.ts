@@ -24,6 +24,7 @@ const LEGAL: Record<string, { canon: string; family?: string }> = {
   pvt: { canon: "pvt", family: "limited" },
   private: { canon: "pvt", family: "limited" },
   sdn: { canon: "sdn", family: "limited" },
+  sendirian: { canon: "sdn", family: "limited" },
   bhd: { canon: "bhd", family: "limited" },
   berhad: { canon: "bhd", family: "limited" },
   llc: { canon: "llc", family: "limited" },
@@ -35,6 +36,16 @@ const LEGAL: Record<string, { canon: string; family?: string }> = {
   srl: { canon: "srl", family: "limited" },
   bv: { canon: "bv", family: "limited" },
   wll: { canon: "wll", family: "limited" },
+  doo: { canon: "doo", family: "limited" },
+  // Mongolian forms, in Cyrillic and in the Latin spelling of core/fold.ts: ХХК (LLC), ХК (joint-stock);
+  // "ГХО" marks foreign investment.
+  ххк: { canon: "llc", family: "limited" },
+  khkhk: { canon: "llc", family: "limited" },
+  hhk: { canon: "llc", family: "limited" },
+  хк: { canon: "jsc", family: "public" },
+  khk: { canon: "jsc", family: "public" },
+  гхо: { canon: "gho" },
+  gho: { canon: "gho" },
   plc: { canon: "plc", family: "public" },
   sa: { canon: "sa", family: "public" },
   spa: { canon: "spa", family: "public" },
@@ -79,6 +90,10 @@ const JOIN: [RegExp, string][] = [
   [/\bs a\b$/g, "sa"],
   [/\bl l c\b/g, "llc"],
   [/\bl l p\b/g, "llp"],
+  // Serbian forms, written out in APR's register: "društvo sa ograničenom odgovornošću" is a d.o.o.,
+  // "akcionarsko društvo" an a.d. (joint-stock company).
+  [/\bdrustvo sa ogranicenom odgovornoscu\b/g, "doo"],
+  [/\bakcionarsko drustvo\b/g, "jsc"],
 ];
 
 const SMALL_WORDS = new Set([

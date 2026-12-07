@@ -26,6 +26,9 @@ import { type MemoryStore, userKey } from "./memory/store.ts";
 import { describeError, logger } from "./ops/logger.ts";
 import { CATALOG } from "./verify/catalog.ts";
 import type { VerifyService } from "./verify/service.ts";
+import { VISA_CATALOG } from "./visa/catalog.ts";
+import { type VisaReader, visaEvidenceSecret } from "./visa/screenshot.ts";
+import type { VisaService } from "./visa/service.ts";
 import {
   COOKIE,
   clientIp,
@@ -39,6 +42,7 @@ import {
   verifyTurnstile,
 } from "./web/security.ts";
 import { parseApiKeys, registerVerifyApi } from "./web/verify-api.ts";
+import { registerVisaApi } from "./web/visa-api.ts";
 
 export const WEB_DIST = path.join(BOT_ROOT, "web", "dist");
 const MAX_WEB_IN_FLIGHT = 4; // web answers worked on at once, so the open page can't starve WhatsApp
@@ -61,6 +65,9 @@ export interface ServerDeps {
   verifier?: VerifyService;
   /** Reads photos and PDFs (POST /api/v1/document), when the AI is connected. */
   docReader?: DocReader;
+  /** The visa checker (VISA_CHECK), and its screenshot reader when the AI is connected. */
+  visaChecker?: VisaService;
+  visaReader?: VisaReader;
 }
 
 /** The hashed IP of the web request that carried each session's latest message (read by the handler). */
@@ -155,6 +162,15 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
       ...(deps.docReader ? { docs: { reader: deps.docReader, maxBytes: config.docs.maxBytes } } : {}),
       evidenceSecret: evidenceSecret(config.userHashSecret),
     });
+    // After the employer-check API, so its key check and limits cover these routes too.
+    if (deps.visaChecker)
+      registerVisaApi(app, {
+        service: deps.visaChecker,
+        catalog: VISA_CATALOG,
+        maxBytes: config.docs.maxBytes,
+        evidenceSecret: visaEvidenceSecret(config.userHashSecret),
+        ...(deps.visaReader ? { reader: deps.visaReader } : {}),
+      });
   }
 
   // ---------- health ----------

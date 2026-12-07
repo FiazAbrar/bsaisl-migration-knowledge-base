@@ -1,0 +1,26 @@
+[
+  {
+    "id": "17162543",
+    "name": "Preduzeće za telekomunikacije Telekom Srbija akcionarsko društvo, Beograd",
+    "statusRaw": "Активан",
+    "legalForm": "Акционарско друштво",
+    "town": "САВСКИ ВЕНАЦ",
+    "incorporatedOn": "1997-05-23"
+  },
+  {
+    "id": "20084693",
+    "name": "DRUŠTVO ZA ISTRAŽIVANJE, PROIZVODNJU, PRERADU, DISTRIBUCIJU I PROMET NAFTE I NAFTNIH DERIVATA I ISTRAŽIVANJE I PROIZVODNJU PRIRODNOG GASA NAFTNA INDUSTRIJA SRBIJE A.D. NOVI SAD",
+    "statusRaw": "Активан",
+    "legalForm": "Акционарско друштво",
+    "town": "НОВИ САД",
+    "incorporatedOn": "2005-10-01"
+  },
+  {
+    "id": "08774633",
+    "name": "DRUŠTVO SA OGRANIČENOM ODGOVORNOŠĆU ZA PROIZVODNJU I TRGOVINU RUBIKON TRADE, KAČAREVO",
+    "statusRaw": "Активан",
+    "legalForm": "Друштво са ограниченом одговорношћу",
+    "town": "ПАНЧЕВО",
+    "incorporatedOn": "2002-12-23"
+  }
+]
