@@ -18,6 +18,16 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Screenshot check: the reader's answer limit raised, so a list of results isn't cut off · agent for Angkon-Dutta-Joy
+
+- **Why:** After 570daee0 went live, the live bot answered Angkon's Dubai list screenshot (14 results for "107585") with "couldn't read the file". Run locally on the same screenshot with the reader's settings: anthropic/claude-sonnet-5.5 used 1,361 of the 1,500 answer tokens; anthropic/claude-haiku-5.5 failed with "could not parse the response" (its answer was cut off at the limit). Reading a list row by row, with the issuer on each, made the answer longer.
+- **Done:** The reader's answer limit is 4,000 tokens (was 1,500). Only what the model writes is billed, so short documents cost the same.
+- **Where:** `navigator-bot/src/docs/reader.ts`.
+- **Checked by:** Haiku with the new limit read the screenshot twice in a row: all six rows, with licence number, name (people left out), authority and status. Document tests pass. Which model Render uses for reading (DOC_MODEL, else LLM_SMALL_MODEL) isn't visible from here.
+- **Open:** Re-run the two UAE tests on WhatsApp.
+
+---
+
 ## 2026-12-07 · Screenshot check: a list of results is read row by row and the row asked about is chosen; UAE steps from the real page · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon's screenshot of Invest in Dubai's search for "107585" shows a list of 14 results, not one record. Two rows have licence 107585: "The Four Provinces FZ-LLC" (Dubai Development Authority, DDA) and "EMIRATES ISLAMIC BANK P.J.S.C." (Department of Economy and Tourism, DET). The bot took the first row. **Correction:** the earlier entries today call 107585 "Emirates Investment Bank". The Dubai Islamic Bank circular's "EIB" is Emirates Islamic Bank, which the DET row confirms. My mistake. The WhatsApp tests still showed what they claimed: U3, asking for "Emirates Investment Bank", rightly gave 🚩.
