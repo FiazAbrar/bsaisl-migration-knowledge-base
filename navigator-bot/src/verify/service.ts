@@ -191,20 +191,17 @@ export class VerifyService {
     const match = results.find((r) => r.outcome === "match");
     if (match) {
       const chosen = match.candidates[0] as Candidate;
+      // A closed or failing company is a red flag whatever name was typed: check the status first, so a brand
+      // name never hides it behind "couldn't confirm".
+      if (chosen.record.status === "closed") return out("red_flag", "closed", chosen);
+      if (chosen.record.status === "distressed") return out("red_flag", "distressed", chosen);
       if (match.searchedBy === "number" && match.nameCheck) {
         if (match.nameCheck === "none") return out("cannot_confirm", "number_name_mismatch", chosen);
         if (match.nameCheck === "possible") return out("cannot_confirm", "name_differs", chosen);
       }
-      switch (chosen.record.status) {
-        case "closed":
-          return out("red_flag", "closed", chosen);
-        case "distressed":
-          return out("red_flag", "distressed", chosen);
-        case "unknown":
-          return out("cannot_confirm", "status_unknown", chosen);
-        default:
-          return out("found_active", "active", chosen);
-      }
+      return chosen.record.status === "unknown"
+        ? out("cannot_confirm", "status_unknown", chosen)
+        : out("found_active", "active", chosen);
     }
     // Without a match, any failed source means we can't say more.
     if (results.some((r) => r.outcome === "unavailable")) return out("cannot_check", "source_unavailable");

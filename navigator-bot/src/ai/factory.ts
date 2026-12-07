@@ -11,6 +11,7 @@ import type { ConversationDeps } from "../conversation/pipeline.ts";
 import type { Guard } from "../guard/guard.ts";
 import type { MemoryStore } from "../memory/store.ts";
 import { AiAnswerer } from "./answerer.ts";
+import type { CheckDeps } from "./check-tools.ts";
 import { createMemoryUpdater } from "./memory.ts";
 
 export interface AnswererSetup {
@@ -34,13 +35,17 @@ export function openRouterModel(apiKey: string, model: string, fallback?: string
   });
 }
 
-export function createAnswerer(config: Config, deps: { store: MemoryStore; guard: Guard }): AnswererSetup {
+export function createAnswerer(
+  config: Config,
+  deps: { store: MemoryStore; guard: Guard; checks?: CheckDeps },
+): AnswererSetup {
   const { ai } = config;
   if (!ai.apiKey) return { answerer: new TestModeAnswerer() };
   const answerer = new AiAnswerer({
     model: openRouterModel(ai.apiKey, ai.model, ai.fallbackModel),
     maxOutputTokens: ai.maxOutputTokens,
     timeoutMs: ai.timeoutMs,
+    ...(deps.checks ? { checks: deps.checks } : {}),
   });
   const afterAnswer = createMemoryUpdater({
     model: openRouterModel(ai.apiKey, ai.smallModel),

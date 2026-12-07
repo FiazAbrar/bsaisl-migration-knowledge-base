@@ -95,6 +95,7 @@ const schema = z.object({
 
   // Reading photos, screenshots and PDFs people send (src/docs): on when the AI is connected.
   DOC_READING: flag(true),
+  DOC_AGENT: flag(true), // the answering AI judges files itself; off = the fixed document check replies
   DOC_MODEL: optionalText, // a vision model; default LLM_SMALL_MODEL
   DOC_MAX_MB: int(10, 1),
 });
@@ -144,7 +145,7 @@ export interface Config {
   };
   sentry: { dsn: string | undefined; environment: string };
   /** Reading photos, screenshots and PDFs (src/docs). */
-  docs: { enabled: boolean; model: string; maxBytes: number };
+  docs: { enabled: boolean; agent: boolean; model: string; maxBytes: number };
   /** The employer check: "check company" looks the employer up in official registers. */
   employerCheck: { enabled: boolean };
   /** The visa check: "check visa" in the chat, and /api/v1/visa/* when API keys are set. */
@@ -248,6 +249,7 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
     sentry: { dsn: e.SENTRY_DSN, environment: e.SENTRY_ENVIRONMENT ?? env },
     docs: {
       enabled: e.DOC_READING && Boolean(e.OPENROUTER_API_KEY),
+      agent: e.DOC_AGENT,
       model: e.DOC_MODEL ?? e.LLM_SMALL_MODEL ?? e.LLM_MODEL ?? "",
       maxBytes: e.DOC_MAX_MB * 1024 * 1024,
     },

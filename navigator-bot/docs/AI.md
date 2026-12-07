@@ -55,8 +55,39 @@ Malaysia about 440 KB, and it would be sent with every message. A contents list 
 token.
 
 **Language.** Answers are always in Bangla script, whatever the person writes in (`prompts/system.md`,
-Language). The fixed texts (welcome, privacy notice, errors) are not written by the AI: they go by the
-message's script (`src/conversation/i18n.ts`).
+Language). The fixed texts (welcome, privacy notice, errors, `src/conversation/i18n.ts`) are not written by
+the AI; with the AI on they are in Bangla too (`Conversation.replyLang`), and in test mode they go by the
+message's script.
+
+## Judging a photo or PDF
+
+With the AI on and `DOC_AGENT` on (the default), a photo, screenshot or PDF goes to the answering AI, not
+to a separate fixed check. The design, the research behind it and what is still open are in
+`passes/2026-12-07-agentic-docs/README.md`.
+
+- **How the AI sees the file.** Code puts the file into the conversation as the result of a
+  `look_at_document` tool call, labelled as untrusted content. Tool results are the channel Anthropic
+  recommends for third-party content, and OpenRouter passes images in tool results through to Claude
+  (tested 7 Dec 2026). Forcing the model to call the tool itself (`toolChoice`) was refused by the provider.
+- **Its tools** (`src/ai/check-tools.ts`), next to the guide tools:
+  - `check_document_facts`: the model writes down what the paper says; the fixed checks in
+    `src/docs/assess.ts` run on it (fee cap, money to a personal account, the employer in the official
+    register, expiry, passport kept).
+  - `check_agency`: BMET's agency licence list (`data/oep-agency-list-*.csv`) and the permission letters in
+    `agencies/activity.csv` (`src/agencies/registry.ts`).
+  - `check_company`: an employer in its country's register (`src/verify/lookup.ts`).
+  - `record_risk`: the AI's verdict, high, medium, no_signs or cannot_assess.
+- **The floor** (`src/ai/verdict.ts`). Code writes the risk line at the top of the reply: the higher of the
+  AI's verdict and what the fixed checks found. Red flags the AI's verdict left out are added, and a
+  no_signs verdict always says a photo is not proof. The AI can raise the risk, never lower it below the
+  fixed checks.
+- **Limits.** One register check per document counts against the person's daily limit. The file is never
+  stored; history keeps "[Sent a document: kind; risk level]".
+- **Testing.** `npm run eval:docs` runs made-up papers (`evals/documents/cases.ts`) through the real AI and
+  counts missed scams separately from false alarms.
+
+`DOC_AGENT=off` goes back to the fixed document check (`src/docs/flow.ts`), which `POST /api/v1/document`
+still uses.
 
 ## Prompt caching
 

@@ -46,6 +46,9 @@ export function isPlaceholder(text: string): boolean {
 /** A photo, screenshot or PDF the bot can read; photos without a type are taken as JPEG (Telegram). */
 export function readableFile(a: Attachment): IncomingFile | undefined {
   if (a.type !== "image" && a.type !== "file") return undefined;
+  // Stickers arrive as WebP images: named "sticker" on WhatsApp, unnamed on Telegram (where photos are JPEG
+  // and sent files carry a name). They are not documents.
+  if (a.name === "sticker" || (a.mimeType === "image/webp" && !a.name)) return undefined;
   const mediaType = readableType(a.mimeType ?? (a.type === "image" ? "image/jpeg" : undefined));
   const { data, fetchData } = a;
   if (!mediaType || (!fetchData && !data)) return undefined;

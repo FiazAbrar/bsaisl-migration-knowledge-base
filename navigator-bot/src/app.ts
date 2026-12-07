@@ -3,6 +3,7 @@
  * src/main.ts runs it; tests build it with their own settings.
  */
 import type { Hono } from "hono";
+import { AgencyRegistry } from "./agencies/registry.ts";
 import { createAnswerer, openRouterModel } from "./ai/factory.ts";
 import { type Bot, createBot } from "./channels/bot.ts";
 import { channelOf, MessageHandler, toIncoming } from "./channels/handler.ts";
@@ -86,7 +87,6 @@ export async function buildApp({
   const store = new MemoryStore(database.db);
   const guard = new Guard(database.db);
   const inbox = new Inbox(database.db);
-  const { answerer, afterAnswer } = createAnswerer(config, { store, guard });
   // Reads photos, screenshots and PDFs (chat and API), when the AI is connected.
   const docReader =
     config.docs.enabled && config.ai.apiKey && config.docs.model
@@ -102,6 +102,29 @@ export async function buildApp({
     config.employerCheck.enabled || config.verifyApi.keys || docReader
       ? createVerifier({ store: registers, warn: (details, message) => logger.warn(details, message) })
       : undefined;
+  // Recruiting agencies on BMET's licence list, from the knowledge-base repo; reloaded with the guides.
+  let agencies = await AgencyRegistry.load(config.kb.dir).catch((err) => {
+    logger.warn({ err: describeError(err) }, "Agency list not loaded");
+    return AgencyRegistry.empty();
+  });
+  let agenciesLoaded = Date.now();
+  const currentAgencies = () => {
+    if (Date.now() - agenciesLoaded > 6 * 3600_000) {
+      agenciesLoaded = Date.now();
+      AgencyRegistry.load(config.kb.dir)
+        .then((loaded) => {
+          if (loaded.size) agencies = loaded;
+        })
+        .catch(() => undefined);
+    }
+    return agencies;
+  };
+  // The AI's tools: the guides, and with the document checks on, the registers, the agency list and files.
+  const { answerer, afterAnswer } = createAnswerer(config, {
+    store,
+    guard,
+    ...(config.docs.enabled ? { checks: { verifier, catalog: CATALOG, agencies: currentAgencies } } : {}),
+  });
   const docFlow =
     docReader && verifier
       ? new DocFlow({ reader: docReader, verifier, catalog: CATALOG, guard, maxBytes: config.docs.maxBytes })
@@ -142,6 +165,7 @@ export async function buildApp({
     ...(afterAnswer ? { afterAnswer } : {}),
     ...(checkFlow ? { checkFlow } : {}),
     ...(docFlow ? { docFlow } : {}),
+    ...(config.docs.enabled && config.docs.agent ? { aiFiles: { maxBytes: config.docs.maxBytes } } : {}),
     ...(visaFlow ? { visaFlow } : {}),
   });
   const webIps = new WebIpRegistry();

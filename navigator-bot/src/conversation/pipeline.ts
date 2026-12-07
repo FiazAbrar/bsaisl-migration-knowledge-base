@@ -15,10 +15,10 @@ import { evidenceState, openEvidence } from "../docs/evidence.ts";
 import type { DocFlow, IncomingFile } from "../docs/flow.ts";
 import { type Guard, MAX_CHARS } from "../guard/guard.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
-import type { Channel, MemoryStore } from "../memory/store.ts";
+import type { Channel, MemoryStore, UserRecord } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { openVisaEvidence } from "../visa/screenshot.ts";
-import { type Answerer, countryList, guideName } from "./answerer.ts";
+import { type Answer, type Answerer, countryList, guideName } from "./answerer.ts";
 import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
@@ -62,6 +62,8 @@ export interface ConversationDeps {
   checkFlow?: CheckFlow;
   /** Reading photos, screenshots and PDFs (only when DOC_READING is on and the AI is connected). */
   docFlow?: DocFlow;
+  /** The answering AI judges files itself (src/ai/check-tools.ts); the largest file accepted. */
+  aiFiles?: { maxBytes: number };
   /** The visa check (only when VISA_CHECK is on). */
   visaFlow?: VisaFlow;
 }
@@ -88,7 +90,9 @@ export class Conversation {
   }
 
   async handle(msg: IncomingMessage, opts: HandleOptions = {}): Promise<Reply | null> {
-    const readsFiles = Boolean(this.deps.docFlow || this.deps.visaFlow?.readsScreenshots);
+    const readsFiles = Boolean(
+      this.aiReadsFiles() || this.deps.docFlow || this.deps.visaFlow?.readsScreenshots,
+    );
     const sendText = bilingual((m) => (readsFiles ? m.sendTextOrFile : m.sendText));
     if (msg.kind === "file" && msg.file && readsFiles) return this.handleFile(msg, msg.file, opts);
     if (msg.kind !== "text") return { text: sendText, lang: "bn" };
@@ -268,6 +272,8 @@ export class Conversation {
       ];
       return { text: parts.filter(Boolean).join("\n\n"), lang };
     }
+    if (this.aiReadsFiles())
+      return this.answerFile(msg, file, opts, { user, isNew, caption: safeCaption, masked, lang });
     if (!flow) return { text: bilingual((mm) => mm.sendText), lang: "bn" };
     const kb = this.deps.kb();
     const guide = user.country && kb.guide(user.country) ? user.country : undefined;
@@ -300,6 +306,101 @@ export class Conversation {
       isNew ? m.privacy(this.deps.privacyLink) : "",
     ];
     return { text: parts.filter(Boolean).join("\n\n"), lang, ...(guide ? { country: guide } : {}) };
+  }
+
+  private aiReadsFiles(): boolean {
+    return Boolean(this.deps.aiFiles && this.deps.answerer.mode === "ai");
+  }
+
+  /**
+   * A file for the answering AI: it looks at it, runs the checks it judges useful (the fixed document checks,
+   * registers, the agency list, the guides) and gives a verdict, with the fixed checks as a floor
+   * (src/ai/verdict.ts). The file goes to the AI provider only; history keeps a one-line note.
+   */
+  private async answerFile(
+    msg: IncomingMessage,
+    file: IncomingFile,
+    opts: HandleOptions,
+    s: { user: UserRecord; isNew: boolean; caption: string; masked: boolean; lang: Lang },
+  ): Promise<Reply | null> {
+    const { store, guard } = this.deps;
+    const { user, isNew, caption, masked, lang } = s;
+    const m = MESSAGES[lang];
+    const maxBytes = this.deps.aiFiles?.maxBytes ?? 0;
+    const mb = Math.floor(maxBytes / (1024 * 1024));
+    if (file.size !== undefined && file.size > maxBytes) return { text: m.fileTooBig(mb), lang };
+    if (opts.progress) await opts.progress(m.fileReading).catch(() => undefined);
+    let data: Uint8Array;
+    try {
+      data = await file.fetch();
+    } catch (err) {
+      logger.warn({ err: describeError(err), channel: msg.channel }, "Could not download a sent file");
+      return { text: m.fileFailed, lang };
+    }
+    if (data.byteLength > maxBytes) return { text: m.fileTooBig(mb), lang };
+
+    const kb = this.deps.kb();
+    const country = user.country && kb.guide(user.country) ? user.country : undefined;
+    const expected = openEvidence(user.checkFlow);
+    const context = await buildContext(store, user, this.deps.contextTokenBudget);
+    // One register check per document against the person's daily limit, however often the AI calls the tool.
+    let taken = false;
+    const checkLimit = {
+      take: async () => {
+        if (taken) return true;
+        taken = (await guard.employerCheck(msg.channel, msg.userKey)).ok;
+        return taken;
+      },
+      refund: async () => {
+        if (!taken) return;
+        taken = false;
+        await guard.refundEmployerCheck(msg.channel, msg.userKey).catch(() => undefined);
+      },
+    };
+    let answer: Answer;
+    try {
+      answer = await this.deps.answerer.answer({
+        channel: msg.channel,
+        userKey: msg.userKey,
+        text: caption,
+        lang,
+        country,
+        kb,
+        context,
+        file: { data, mediaType: file.mediaType },
+        ...(expected ? { expected } : {}),
+        checkLimit,
+      });
+      if (answer.costUsd) await guard.addCost(msg.channel, answer.costUsd);
+    } catch (err) {
+      logger.error({ err: describeError(err), channel: msg.channel }, "Answering a file failed");
+      return { text: m.error, lang };
+    }
+    // The evidence session: opened when only the person can search the employer's register, closed when a
+    // screenshot answered it (as in src/docs/flow.ts).
+    const assessment = answer.document?.assessment;
+    const evidence = assessment?.evidence ?? (assessment?.comparison ? null : undefined);
+    if (evidence !== undefined)
+      await store.setCheckFlow(msg.userKey, evidence ? { ...evidenceState(evidence, lang) } : null);
+    const kind = assessment?.kind ?? "document";
+    await store.addTurn(
+      msg.userKey,
+      "user",
+      [m.fileJudged(kind, answer.document?.risk ?? "unknown"), caption].filter(Boolean).join(" "),
+    );
+    await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
+    if (this.deps.afterAnswer) {
+      const task = this.deps
+        .afterAnswer({ userKey: msg.userKey, lang, channel: msg.channel })
+        .catch((err) => logger.warn({ err: describeError(err) }, "Updating the profile or summary failed"));
+      if (this.deps.defer) this.deps.defer(task);
+    }
+    const parts = [
+      masked ? m.personalRemoved : "",
+      answer.text,
+      isNew ? m.privacy(this.deps.privacyLink) : "",
+    ];
+    return { text: parts.filter(Boolean).join("\n\n"), lang, ...(country ? { country } : {}) };
   }
 
   /** The welcome (Telegram /start, or a first "hi"), with the privacy notice for a new person. */

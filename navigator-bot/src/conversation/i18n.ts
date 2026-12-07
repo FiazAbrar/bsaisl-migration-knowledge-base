@@ -41,6 +41,11 @@ interface Messages {
   sendTextOrFile: string;
   /** History note for a file that wasn't read. */
   fileNote: string;
+  /** History note for a file the AI judged. */
+  fileJudged: (kind: string, risk: string) => string;
+  fileTooBig: (mb: number) => string;
+  fileReading: string;
+  fileFailed: string;
   tooLong: string;
   personalRemoved: string;
   error: string;
@@ -72,6 +77,10 @@ export const MESSAGES: Record<Lang, Messages> = {
     sendTextOrFile:
       "Please send your question as a text message. I can also check a photo, screenshot or PDF of a job offer, contract, visa or company-register result.",
     fileNote: "[Sent a document]",
+    fileJudged: (kind, risk) => `[Sent a document: ${kind}; risk ${risk}]`,
+    fileTooBig: (mb) => `That file is too large. Please send a photo, screenshot or PDF under ${mb} MB.`,
+    fileReading: "Looking at your document… this can take up to a minute.",
+    fileFailed: "Sorry, I couldn't open that file just now. Please send it again in a few minutes.",
     tooLong: `Please send a shorter question, under ${MAX_CHARS} characters.`,
     personalRemoved:
       "For your safety, I removed what looked like an ID, passport, card or phone number from your message. Never share these in a chat.",
@@ -109,6 +118,10 @@ export const MESSAGES: Record<Lang, Messages> = {
     sendTextOrFile:
       "দয়া করে আপনার প্রশ্নটি লিখে পাঠান। চাকরির অফার, চুক্তি, ভিসা বা কোম্পানি নিবন্ধনের ফলাফলের ছবি, স্ক্রিনশট বা PDF পাঠালে আমি সেটাও যাচাই করতে পারি।",
     fileNote: "[একটি কাগজ পাঠিয়েছেন]",
+    fileJudged: (kind, risk) => `[একটি কাগজ পাঠিয়েছেন: ${kind}; ঝুঁকি ${risk}]`,
+    fileTooBig: (mb) => `ফাইলটি অনেক বড়। ${mb} MB-এর কম ছবি, স্ক্রিনশট বা PDF পাঠান।`,
+    fileReading: "আপনার কাগজটি দেখছি… এক মিনিট পর্যন্ত লাগতে পারে।",
+    fileFailed: "দুঃখিত, ফাইলটি এখন খোলা গেল না। কয়েক মিনিট পরে আবার পাঠান।",
     tooLong: `দয়া করে প্রশ্নটি ছোট করে পাঠান, ${MAX_CHARS} অক্ষরের কম।`,
     personalRemoved:
       "আপনার নিরাপত্তার জন্য বার্তা থেকে এনআইডি, পাসপোর্ট, কার্ড বা ফোন নম্বরের মতো নম্বরটি সরিয়ে দিয়েছি। চ্যাটে এগুলো কখনো পাঠাবেন না।",
