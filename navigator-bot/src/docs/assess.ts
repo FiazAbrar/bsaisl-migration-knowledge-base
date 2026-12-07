@@ -373,11 +373,15 @@ function rowLabel(c: Row): string {
 /**
  * The company a screenshot is about. A search can return a list (Dubai's licence search: 14 rows for one
  * number): with a company asked about, take the row with its number and, if a name was asked, its name.
- * Also returns every row with the number asked about.
+ * Also returns every row with the number asked about, and whether several rows have it and none has the name
+ * asked about (`unsure`): then no one row is "the" company, and nothing is said about any one row.
  */
-function chooseCompany(r: DocReading, expected: Expected | undefined): { company?: Row; sameNumber: Row[] } {
+function chooseCompany(
+  r: DocReading,
+  expected: Expected | undefined,
+): { company?: Row; sameNumber: Row[]; unsure: boolean } {
   const named = r.companies.filter((c) => c.name.trim() || c.nameLocal.trim() || c.number.trim());
-  if (!expected || named.length <= 1) return { company: mainCompany(r), sameNumber: [] };
+  if (!expected || named.length <= 1) return { company: mainCompany(r), sameNumber: [], unsure: false };
   const asked = expected.number ? canonNumber(expected.number) : "";
   const sameNumber = asked ? named.filter((c) => canonNumber(c.number) === asked) : [];
   const pool = sameNumber.length ? sameNumber : named;
@@ -389,9 +393,9 @@ function chooseCompany(r: DocReading, expected: Expected | undefined): { company
       ).outcome;
       return o === "same_name" || o === "same_name_read";
     });
-    if (byName) return { company: byName, sameNumber };
+    if (byName) return { company: byName, sameNumber, unsure: false };
   }
-  return { company: pool[0], sameNumber };
+  return { company: pool[0], sameNumber, unsure: sameNumber.length > 1 };
 }
 
 function mainCompany(r: DocReading) {
@@ -442,7 +446,7 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     (reading.country ? findCountry(reading.country, catalog) : undefined) ??
     (opts.expected ? findCountry(opts.expected.country, catalog) : undefined) ??
     (opts.countryHint ? findCountry(opts.countryHint, catalog) : undefined);
-  const { company, sameNumber } = chooseCompany(reading, opts.expected);
+  const { company, sameNumber, unsure } = chooseCompany(reading, opts.expected);
   const name = clean(company?.name);
   const nameLocal = clean(company?.nameLocal);
   const nameLatin = clean(company?.nameLatin);
@@ -479,7 +483,8 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     const good = checkShown(entry, shown)?.goodResult[lang];
     const goodText = good ? ` ${t.goodResult(good)}` : "";
     if (reading.pageResult === "no_record") add("status", "warning", `${t.noRecord}${goodText}`);
-    else if (reading.kind === "registry_result") {
+    // Several licences with the number: the warning below asks the person to check the status of their own.
+    else if (reading.kind === "registry_result" && !unsure) {
       const meaning = company?.statusMeaning ?? "unknown";
       if (meaning === "active") add("status", "ok", t.statusActive(status ?? ""));
       else if (meaning === "unknown") add("status", "warning", `${t.statusUnknown(status ?? "")}${goodText}`);
@@ -536,7 +541,7 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
   }
 
   // An expired licence or registration, on any document.
-  const expiry = company?.expiry?.trim();
+  const expiry = unsure ? undefined : company?.expiry?.trim();
   // Gregorian dates only: a Hijri date copied as it is (year 14xx) would wrongly look long expired.
   if (expiry && /^(19|20)\d{2}-\d{2}-\d{2}$/.test(expiry) && Date.parse(expiry) < now().getTime()) {
     add("expired", "red_flag", t.expired(expiry));
@@ -619,8 +624,12 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     add(s.code, RED_SIGNS.has(s.code) ? "red_flag" : "warning", text);
   }
 
-  const shownCompany =
-    name || nameLocal || number
+  // Several licences with the number and none chosen: show only the number they share.
+  const shownCompany = unsure
+    ? number
+      ? { number }
+      : undefined
+    : name || nameLocal || number
       ? {
           ...(name || nameLocal ? { name: name ?? nameLocal } : {}),
           ...(number ? { number } : {}),

@@ -408,6 +408,10 @@ describe("assess with an evidence session", () => {
     expect(numberOnly.message).toContain(
       "EMIRATES ISLAMIC BANK P.J.S.C. (Department of Economy and Tourism - DET)",
     );
+    // No one row is "the" company: no ✅ for the first row's status, and only the shared number on top.
+    expect(ids(numberOnly).status).toBeUndefined();
+    expect(numberOnly.company).toEqual({ number: "107585" });
+    expect(numberOnly.message).not.toContain("shows the company as active");
 
     // The name was asked too: that row is the one checked, even though it isn't first.
     const byName = await assess(list(fourProvinces, bank, other), {

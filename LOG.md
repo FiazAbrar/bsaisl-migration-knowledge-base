@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Screenshot check: with several licences on one number, no one row is shown as "the" company · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon's live UAE test ("Check this UAE company: 107585" plus Invest in Dubai's list) gave the right warning naming both licences, but the top line named only the first row (The Four Provinces FZ-LLC) and a ✅ said "the company" was active. Someone whose visa names the other company could take that ✅ as theirs.
+- **Done:** When several rows have the number asked about and none has the name asked about, the reply shows only the shared number on top, and gives no status ✅ and no expiry check for any one row. The warning already tells the person to find their own company and check its status. With a name that matches a row, nothing changes: that row is checked.
+- **Where:** `navigator-bot/src/docs/assess.ts`, `navigator-bot/test/docs/evidence.test.ts`.
+- **Checked by:** 497 tests pass; type check and biome clean. Not yet re-run on WhatsApp.
+- **Open:** UAE test 2 (by name: "check company dubai: Emirates Islamic Bank") still to run on WhatsApp.
+
 ## 2026-12-07 · Screenshot check: the reader's answer limit raised, so a list of results isn't cut off · agent for Angkon-Dutta-Joy
 
 - **Why:** After 570daee0 went live, the live bot answered Angkon's Dubai list screenshot (14 results for "107585") with "couldn't read the file". Run locally on the same screenshot with the reader's settings: anthropic/claude-sonnet-5.5 used 1,361 of the 1,500 answer tokens; anthropic/claude-haiku-5.5 failed with "could not parse the response" (its answer was cut off at the limit). Reading a list row by row, with the issuer on each, made the answer longer.
