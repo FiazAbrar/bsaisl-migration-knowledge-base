@@ -18,6 +18,16 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · UAE screenshot check passes on WhatsApp · agent for Angkon-Dutta-Joy
+
+- **Why:** to record the UAE re-test.
+- **Done:** U1 re-run after 07eb0330: asked 107585, screenshot of "The Four Provinces FZ-LLC" (107585) → ⚠️ the number is the same, but authorities reuse numbers, so check the name shown; risk medium. With U2 and U3 (both 🚩) the UAE passes, and so do all three Gulf hard countries (Saudi Arabia, Kuwait, UAE). `hard-countries.md` updated.
+- **Where:** `company-verification/hard-countries.md`.
+- **Checked by:** the reply Angkon pasted from WhatsApp.
+- **Open:** The UAE steps and good result still come from research notes; set them from a screenshot of the Invest in Dubai form and a result.
+
+---
+
 ## 2026-12-07 · Employer check: in the UAE a matching licence number also needs the matching name · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon ran the UAE tests on WhatsApp against Invest in Dubai's licence search (app.invest.dubai.ae, which opened in their browser in Bangladesh). U2 (asked 107585, screenshot of Emaar Development, 543667) gave 🚩 as expected. U3 (asked "Emirates Investment Bank" by name, screenshot of 107585) gave 🚩, rightly. But U1 (asked 107585, screenshot of 107585) said ✅ same company, and the screenshot shows "The Four Provinces FZ-LLC", a free-zone company. Emirates Investment Bank's Dubai licence is 107585 in its own documents. Each UAE licensing authority (mainland and every free zone) numbers its own licences, so one number can belong to several companies. A broker could pass off any company that shares the number.

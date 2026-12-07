@@ -25,7 +25,7 @@ Paid and permission-based routes for the rest: `paid-access-plan.md`.
 
 ## Hard: a person must check, until the government gives access
 
-The bot answers these with the official page and steps (`needs_your_step`), then **reads the person's screenshot** (built 5 Dec): the person searches the official page and solves any CAPTCHA themselves, sends a screenshot, and the bot checks the website, the status, and that it is the company asked about. No CAPTCHA is touched by us. Since 7 Dec, a Saudi unified or CR number typed in the chat ("Check this Saudi company: 7001234567") is kept for that comparison. Tested on WhatsApp with real screenshots on 7 Dec: Saudi Arabia (ZATCA: same company, wrong company 🚩, Arabic name, error page, Google page) and Kuwait (MOCI: same company, wrong company 🚩 with a court-order warning, by name). Still to test: UAE.
+The bot answers these with the official page and steps (`needs_your_step`), then **reads the person's screenshot** (built 5 Dec): the person searches the official page and solves any CAPTCHA themselves, sends a screenshot, and the bot checks the website, the status, and that it is the company asked about. No CAPTCHA is touched by us. Since 7 Dec, a Saudi unified or CR number typed in the chat ("Check this Saudi company: 7001234567") is kept for that comparison. Tested on WhatsApp with real screenshots on 7 Dec: Saudi Arabia (ZATCA: same company, wrong company 🚩, Arabic name, error page, Google page) and Kuwait (MOCI: same company, wrong company 🚩 with a court-order warning, by name) and the UAE (Invest in Dubai: same number now asks to check the name, other number 🚩, other name 🚩). All three Gulf hard countries pass.
 
 - **Saudi Arabia** (No. 1)
   - **Blocker:** the Ministry of Commerce search has an image CAPTCHA. The paid Wathq API needs an account holder with a Saudi ID or Iqama and searches by CR number only. BMET letters carry no CR number.
@@ -40,7 +40,7 @@ The bot answers these with the official page and steps (`needs_your_step`), then
   - **Needs:** data access from MOCI. We have no contact address yet.
   - **Who:** BRAC, through the Bangladesh embassy labour wing in Kuwait.
 - **UAE** (No. 6)
-  - **Blocker:** the Dubai search has hCaptcha, and the federal register needs a UAE Pass login. The Abu Dhabi Tahaqaq licence check has no CAPTCHA but needs a session token.
+  - **Blocker:** the Dubai search has hCaptcha, and the federal register needs a UAE Pass login. Screenshot reading works (tested 7 Dec); the page opens in a browser in Bangladesh. One licence number can belong to several companies (mainland and free zones), so the bot also checks the name. The Abu Dhabi Tahaqaq licence check has no CAPTCHA but needs a session token.
   - **Needs:** permission from Abu Dhabi (TAMM) to use Tahaqaq. That covers Abu Dhabi licences only.
   - **Who:** the Abu Dhabi Department of Economic Development.
 - **Italy** (No. 8)
