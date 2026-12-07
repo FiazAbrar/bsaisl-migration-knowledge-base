@@ -13,6 +13,7 @@
  * All names and numbers on the papers are made up, except the recruiting agencies, which are picked at run
  * time from BMET's licence list (an active one, a cancelled one) so check_agency has something real to find.
  */
+/* biome-ignore-all lint/suspicious/noConsole: a command-line tool prints to the console */
 import { execFileSync } from "node:child_process";
 import { existsSync, readdirSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
