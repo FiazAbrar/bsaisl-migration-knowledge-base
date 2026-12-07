@@ -77,10 +77,10 @@ to a separate fixed check. The design, the research behind it and what is still 
     `agencies/activity.csv` (`src/agencies/registry.ts`).
   - `check_company`: an employer in its country's register (`src/verify/lookup.ts`).
   - `record_risk`: the AI's verdict, high, medium, no_signs or cannot_assess.
-- **The floor** (`src/ai/verdict.ts`). Code writes the risk line at the top of the reply: the higher of the
-  AI's verdict and what the fixed checks found. Red flags the AI's verdict left out are added, and a
-  no_signs verdict always says a photo is not proof. The AI can raise the risk, never lower it below the
-  fixed checks.
+- **The verdict is the AI's** (`src/ai/verdict.ts`). Code only writes it as a fixed risk line at the top of
+  the reply. The fixed checks are evidence the AI weighs, not a floor under its verdict: a decision of
+  7 Dec 2026, to trust the model's reasoning and give it the context it needs. The document test set
+  (`npm run eval:docs`) is what shows whether that context is enough.
 - **Limits.** One register check per document counts against the person's daily limit. The file is never
   stored; history keeps "[Sent a document: kind; risk level]".
 - **Testing.** `npm run eval:docs` runs made-up papers (`evals/documents/cases.ts`) through the real AI and

@@ -17,7 +17,7 @@ import { type CheckDeps, type CheckSession, checkTools, openedDocument } from ".
 import { unsupportedNumbers } from "./numbers.ts";
 import { systemPromptParts } from "./prompt.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
-import { decide, withVerdict } from "./verdict.ts";
+import { riskOf, withVerdict } from "./verdict.ts";
 
 export const MAX_STEPS = 8;
 const NO_TEXT = "The model returned no text";
@@ -156,23 +156,21 @@ export class AiAnswerer implements Answerer {
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = retry.text;
     }
-    // A document, or an offer the AI judged: code writes the risk line, and the fixed checks' floor.
+    // A document, or an offer the AI judged: its verdict as a fixed risk line at the top.
     let final = text;
     let document: Answer["document"];
     if (input.file || checks.risk) {
-      const verdict = decide(checks.risk, checks.assessment);
-      final = withVerdict(text, verdict, checks.assessment, input.lang);
+      const risk = riskOf(checks.risk);
+      final = withVerdict(text, risk, input.lang);
       document = {
-        risk: verdict.risk,
+        risk,
         ...(checks.risk ? { agentRisk: checks.risk } : {}),
         ...(checks.reasons ? { reasons: checks.reasons } : {}),
         ...(checks.assessment ? { assessment: checks.assessment } : {}),
       };
       logger.info(
         {
-          risk: verdict.risk,
-          agentRisk: checks.risk,
-          raised: verdict.raised,
+          risk,
           rulesRisk: checks.assessment?.risk,
           looked: checks.lookedAtDocument,
         },

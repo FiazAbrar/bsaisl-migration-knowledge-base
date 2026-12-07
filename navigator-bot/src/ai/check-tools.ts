@@ -1,12 +1,12 @@
 /**
  * The AI's checking tools, next to its guide tools (src/ai/tools.ts). The AI decides when to use them and
- * judges the result as a whole; code keeps a floor under its verdict (src/ai/verdict.ts).
+ * judges the result as a whole; its verdict (record_risk) becomes the risk line (src/ai/verdict.ts).
  *
  * - look_at_document: the photo or PDF the person sent, handed to the model as a tool result, which is the
  *   channel Anthropic recommends for untrusted content. Only offered when a file came with the message.
  * - check_document_facts: the model writes down what the document says (DocReadingSchema); fixed checks
  *   then run on it (src/docs/assess.ts): fee cap, money to a personal account, the employer in the official
- *   register, and so on. Their red flags become the verdict's floor.
+ *   register, and so on: evidence the AI weighs.
  * - check_company: an employer in its country's official register (src/verify/lookup.ts).
  * - check_agency: a Bangladeshi recruiting agency's licence on BMET's list, and its permission letters.
  * - record_risk: the AI's own verdict on a document or offer.
@@ -176,7 +176,7 @@ export function checkTools(deps: CheckDeps, turn: CheckTurn, session: CheckSessi
                 }
               : {}),
             ...(assessment.comparison ? { screenshot_vs_company_asked_about: assessment.comparison } : {}),
-            note: "These are fixed checks on your own transcription. Red flags here are always shown to the person.",
+            note: "Fixed checks on your own transcription. Weigh them with everything else you know.",
           });
         } catch (err) {
           await turn.limit?.refund();

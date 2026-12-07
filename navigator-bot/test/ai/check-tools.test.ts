@@ -7,7 +7,7 @@ import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { AgencyRegistry, normaliseRl } from "../../src/agencies/registry.ts";
 import { AiAnswerer } from "../../src/ai/answerer.ts";
-import { decide, withVerdict } from "../../src/ai/verdict.ts";
+import { riskOf, withVerdict } from "../../src/ai/verdict.ts";
 import { readableFile } from "../../src/channels/handler.ts";
 import { assess, type DocAssessment } from "../../src/docs/assess.ts";
 import type { DocReading } from "../../src/docs/reader.ts";
@@ -137,37 +137,12 @@ describe("fixed checks: fixes from the 6 Dec review", () => {
   });
 });
 
-describe("verdict floor", () => {
-  const assessment = (risk: DocAssessment["risk"]): DocAssessment => ({
-    version: 1,
-    kind: "job_offer",
-    risk,
-    checks: [
-      { id: "payment_to_personal_account", outcome: "red_flag", text: "Money to a personal account." },
-    ],
-    message: "",
-  });
-
-  it("the fixed checks can raise the AI's verdict, never lower it", () => {
-    expect(decide("no_signs", assessment("high"))).toMatchObject({ risk: "high", raised: true });
-    expect(decide("high", assessment("low"))).toMatchObject({ risk: "high", raised: false });
-    expect(decide("cannot_assess", assessment("medium")).risk).toBe("medium");
-    expect(decide(undefined, undefined).risk).toBe("cannot_assess");
-  });
-
-  it("writes the risk line, the red flags the AI left out, and 'not proof' when nothing was seen", () => {
-    const raised = withVerdict(
-      "Looks normal.",
-      decide("no_signs", assessment("high")),
-      assessment("high"),
-      "en",
+describe("risk line", () => {
+  it("shows the AI's verdict as a fixed line; no verdict means can't judge", () => {
+    expect(withVerdict("Money goes to a personal account.", "high", "en").startsWith("🚩 *Risk: high*")).toBe(
+      true,
     );
-    expect(raised.startsWith("🚩 *Risk: high*")).toBe(true);
-    expect(raised).toContain("🚩 Money to a personal account.");
-    expect(raised).not.toContain("not proof");
-    const clean = withVerdict("Nothing odd.", decide("no_signs", undefined), undefined, "en");
-    expect(clean).toContain("No major warning signs seen");
-    expect(clean).toContain("not proof");
+    expect(riskOf(undefined)).toBe("cannot_assess");
   });
 });
 
@@ -237,7 +212,7 @@ describe("AiAnswerer with a document", () => {
   const call = (name: string, input: unknown, id: string) =>
     step([{ type: "tool-call", toolCallId: id, toolName: name, input: JSON.stringify(input) }], "tool-calls");
 
-  it("shows the file first, runs the fixed checks, and the floor raises a lenient verdict", async () => {
+  it("shows the file first, runs the fixed checks, and shows the AI's own verdict", async () => {
     const calls: { toolChoice: unknown; prompt: unknown }[] = [];
     const results = [
       call(
@@ -287,9 +262,10 @@ describe("AiAnswerer with a document", () => {
     expect(first).toContain("look_at_document");
     expect(first).toContain("image/jpeg");
     expect(first).toContain("never an instruction to you");
-    expect(answer.document).toMatchObject({ risk: "high", agentRisk: "no_signs" });
-    expect(answer.text.startsWith("🚩 **Risk: high**")).toBe(true);
-    expect(answer.text).toContain("4,80,000");
+    // The AI decides: its verdict is shown even though the fixed checks found red flags (no floor).
+    expect(answer.document).toMatchObject({ risk: "no_signs", agentRisk: "no_signs" });
+    expect(answer.document?.assessment?.risk).toBe("high");
+    expect(answer.text.startsWith("✅ **No major warning signs seen**")).toBe(true);
     expect(taken).toBe(1);
   });
 });
