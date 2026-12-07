@@ -35,6 +35,21 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
   - The guides rarely say what a genuine paper looks like (smart card, receipts, several Gulf visas): the biggest knowledge gap.
   - QR decoding, PDFs turned into images, a PDF page limit; follow-up questions see only a one-line note of the paper.
   - Angkon built the code this changes; to agree with Angkon before merging.
+## 2026-12-07 · Employer check: a Saudi number typed in the chat is compared with the screenshot · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon asked to start Saudi screenshot reading. It was already built on 5 Dec (769750a9); the gap found was in the chat. A Saudi check opened its screenshot session with the country only, so a screenshot couldn't be checked against the company asked about (the check that catches a broker showing a real company's page). Worse, a Saudi unified or CR number has 10 digits, like an NID, so the bot removed it from the message.
+- **Done:**
+  - The catalogue can give a guided country its company-number format (`companyNumbers`). Saudi Arabia: 10 digits starting with 1–5 or 7 (unified number 700…, CR number).
+  - "Check this Saudi company: 7001234567" keeps the number (not masked) and saves it in the screenshot session; a name after the colon is saved instead when there's no number. The reply says which company the screenshot will be compared with.
+  - Without one, the reply asks for the unified or CR number. A bare number sent while the session is open is added to it ("Noted: …"). Outside a Saudi check, a 10-digit number is still removed as a possible NID.
+  - A new "check … company" message for a guided country starts over mid-check, as for the others.
+  - `hard-countries.md` no longer calls screenshot reading "next".
+- **Where:** `navigator-bot/src/verify/catalog-types.ts`, `src/verify/catalog.ts`, `src/conversation/check-flow.ts`; tests in `test/docs/evidence.test.ts`; `company-verification/hard-countries.md`.
+- **Checked by:** 446 tests pass, typecheck and lint clean. New chat tests: the number kept and a screenshot of another number flagged 🚩; a name after the colon saved; a later bare number added and the matching screenshot passed; a bare 10-digit number outside a check still removed.
+- **Open:**
+  - Still never tried with a real phone screenshot of the ZATCA page, a CR certificate's QR page or the KSA Visa tracker. Needs a person to search on their phone (solving the reCAPTCHA themselves) and send the screenshot on WhatsApp.
+  - A person's own 10-digit NID sent alone during an open Saudi session would be kept as a company number (saved in the session for 24 hours, company data only). Unlikely, but noted.
+  - Kuwait, UAE and the other guided countries have no company-number format yet.
 
 ## 2026-12-06 · Visa check for 15 destinations (chat and API) · agent for the BSAISL team
 
