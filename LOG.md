@@ -28,7 +28,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Where:** `navigator-bot/src/verify/catalog.ts`; tests in `test/docs/evidence.test.ts`.
 - **Checked by:** 493 tests pass, typecheck clean. New test: the number after a colon, after CR, on its own and in Bangla digits; not from inside a name, not a bare trigger, not 7 digits.
 - **Open:**
-  - Angkon to open the MOCI page, solve the puzzle himself, and send screenshots of the form and of the results for 26066 and 36025. Then fix the steps, the good result and the status words.
+  - Angkon to open the MOCI page, solve the puzzle themselves, and send screenshots of the form and of the results for 26066 and 36025. Then fix the steps, the good result and the status words.
   - Whether MOCI also searches by the central establishment number or the licence number.
 
 ---
