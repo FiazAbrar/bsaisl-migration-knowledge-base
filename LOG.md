@@ -18,6 +18,23 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Screenshot check: Arabic names matched to Latin ones; a non-register screenshot is flagged · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon tested Saudi screenshot reading on WhatsApp with the ZATCA VAT check (Almarai, unified number 7001360630; Petro Rabigh, 7001486898). Test 1 (number, same company) passed. Test 4: "check company saudi: Almarai" against ZATCA's Arabic-only "شركة المراعي" said the names couldn't be compared (different alphabets). Test 5: a Google results page sent for the session got only "risk unknown", with no word that it isn't the register.
+- **Done:**
+  - The reader gives a Latin spelling (`nameLatin`) of a company name shown only in another script. It doesn't know the name asked about, so it can't bend the spelling toward it.
+  - The comparison uses that spelling when the scripts differ. Words are run together, "al", "el" and Arabic company-form words ("Sharikat", "Mu'assasat") are dropped, then compared letter by letter. "Almarai", "Al-Marai Co." and "Sharikat Al Marai" are the same; Rabigh Refining is a different name (🚩). The reply shows both: the name "شركة المراعي" reads "Almarai Company".
+  - The reader is told that a search engine, social media or news page is not a register result.
+  - With a screenshot session open, a page that isn't a register result gets a warning (not a red flag): it shows the website it is from, or says it isn't the official register's result page, and gives the official page. The session stays open for the real screenshot.
+- **Where:** `navigator-bot/src/docs/reader.ts`, `src/docs/evidence.ts`, `src/docs/assess.ts`; tests in `test/docs/evidence.test.ts`, `test/docs/docs.test.ts`.
+- **Checked by:** 490 tests pass, typecheck clean, lint clean on the changed files. New tests: four Latin spellings of Almarai match, Rabigh doesn't, and with no Latin spelling it's still left to the person; the full ZATCA screenshot passes by name; a Google screenshot with and without an address warns and keeps the session.
+- **Open:**
+  - Re-test 4 and 5 on WhatsApp after the deploy.
+  - Test 2 (Petro Rabigh's ZATCA screenshot) showed no name, number or status. We don't know what the page showed; a screenshot will tell whether the reader missed it.
+  - A name typed in Bangla script ("আলমারাই") is still not compared with a Latin or Arabic name.
+
+---
+
 ## 2026-12-07 · Employer check: a Saudi number typed in the chat is compared with the screenshot · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon asked to start Saudi screenshot reading. It was already built on 5 Dec (769750a9); the gap found was in the chat. A Saudi check opened its screenshot session with the country only, so a screenshot couldn't be checked against the company asked about (the check that catches a broker showing a real company's page). Worse, a Saudi unified or CR number has 10 digits, like an NID, so the bot removed it from the message.

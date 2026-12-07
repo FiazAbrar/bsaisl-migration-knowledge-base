@@ -14,7 +14,7 @@
  * (no server storage, survives restarts): base64url(JSON) + "." + HMAC-SHA256.
  */
 import { createHmac, timingSafeEqual } from "node:crypto";
-import { matchName, sameScript } from "../verify/core/match.ts";
+import { cleanName, jaroWinkler, matchName, sameScript } from "../verify/core/match.ts";
 import type { Lang } from "../verify/types.ts";
 
 export const EVIDENCE_TTL_MS = 24 * 3600_000;
@@ -100,6 +100,8 @@ export function readToken(secret: string, token: string, now: number = Date.now(
 
 export type Comparison =
   | { outcome: "same_number" | "same_name" }
+  /** Same name, read across alphabets: the screenshot's name and its Latin spelling, for the person to see. */
+  | { outcome: "same_name_read"; shown: string; read: string }
   | { outcome: "similar_name" | "different_name"; shown: string; asked: string }
   | { outcome: "different_number"; shown: string; asked: string }
   | { outcome: "not_comparable"; asked: string }
@@ -108,9 +110,53 @@ export type Comparison =
 /** Registration numbers compared without spaces, dashes, dots or case ("1010-123 456" = "1010123456"). */
 export const canonNumber = (n: string) => n.toUpperCase().replace(/[^0-9A-Z]/g, "");
 
+/** Arabic company-form words as they come out in Latin letters ("Sharikat Almarai"): not part of the name. */
+const READ_FORMS = new Set([
+  "sharikat",
+  "sharika",
+  "sharikah",
+  "sherkat",
+  "muassasat",
+  "muassasa",
+  "muassasah",
+  "mu",
+  "assasat",
+]);
+
+/** A name as one string of letters, for names read across alphabets: "Al-Marai Co." and "Almarai" → "marai". */
+export function readKey(name: string): string {
+  return cleanName(name)
+    .core.filter((w) => !READ_FORMS.has(w))
+    .map((w) => (w.length > 4 ? w.replace(/^(al|el)/, "") : w))
+    .join("");
+}
+
+/**
+ * The name asked about against the Latin spelling the reader gave for a name shown in another script
+ * (شركة المراعي → "Almarai Company"). Spellings vary ("Al Marai", "Almarai"), so the words are compared run
+ * together, then letter by letter.
+ */
+function compareRead(asked: string, shownLocal: string, read: string): Comparison {
+  const a = readKey(asked);
+  const b = readKey(read);
+  if (!a || !b) return { outcome: "not_comparable", asked };
+  const band = matchName(asked, read).band;
+  const close = jaroWinkler(a, b);
+  const shown = `${shownLocal} (${read})`;
+  if (a === b || band === "exact" || band === "strong" || close >= 0.92)
+    return { outcome: "same_name_read", shown: shownLocal, read };
+  if (band === "possible" || close >= 0.8) return { outcome: "similar_name", shown, asked };
+  return { outcome: "different_name", shown, asked };
+}
+
 export function compareWithExpected(
   expected: Expected,
-  shown: { name?: string | undefined; nameLocal?: string | undefined; number?: string | undefined },
+  shown: {
+    name?: string | undefined;
+    nameLocal?: string | undefined;
+    nameLatin?: string | undefined;
+    number?: string | undefined;
+  },
 ): Comparison {
   const askedNumber = expected.number ? canonNumber(expected.number) : "";
   const shownNumber = shown.number ? canonNumber(shown.number) : "";
@@ -126,7 +172,13 @@ export function compareWithExpected(
   const asked = expected.name ?? expected.number ?? "";
   if (!expected.name) return { outcome: "not_comparable", asked };
   const candidate = [shown.name, shown.nameLocal].find((n) => n && sameScript(expected.name ?? "", n));
-  if (!candidate) return { outcome: "not_comparable", asked };
+  if (!candidate) {
+    // Only another alphabet is shown: compare with the reader's Latin spelling of it, if there is one.
+    const local = shown.nameLocal || shown.name;
+    if (local && shown.nameLatin && sameScript(expected.name, shown.nameLatin))
+      return compareRead(expected.name, local, shown.nameLatin);
+    return { outcome: "not_comparable", asked };
+  }
   const band = matchName(expected.name, candidate).band;
   if (band === "exact" || band === "strong") return { outcome: "same_name" };
   if (band === "possible") return { outcome: "similar_name", shown: candidate, asked: expected.name };

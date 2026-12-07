@@ -89,6 +89,7 @@ function reading(over: Partial<DocReading> = {}): DocReading {
 const company = (over: Partial<DocReading["companies"][number]> = {}): DocReading["companies"][number] => ({
   name: "DBS BANK LTD.",
   nameLocal: "",
+  nameLatin: "",
   number: "196800306E",
   numberLabel: "UEN",
   status: "",

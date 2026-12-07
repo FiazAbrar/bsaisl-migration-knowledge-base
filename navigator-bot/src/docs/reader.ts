@@ -61,6 +61,9 @@ const Company = z.object({
     "The company's name exactly as written, in Latin letters if written so; else empty",
   ),
   nameLocal: text(160).describe("The name in another script (Arabic, Cyrillic, Greek, Khmer…) if shown"),
+  nameLatin: text(160).describe(
+    "Only when the name is shown in another script and not in Latin letters: how it is usually written in Latin letters (e.g. شركة المراعي → Almarai Company); else empty",
+  ),
   number: text(60).describe("Its registration, CR, licence or UEN number exactly as printed, else empty"),
   numberLabel: text(60).describe('The label printed next to that number, e.g. "CR No.", "UEN"'),
   status: text(80).describe("The status words exactly as shown, in their own language, else empty"),
@@ -115,6 +118,8 @@ const INSTRUCTIONS = `You read one document that a Bangladeshi migrant worker se
 Transcribe what is there into the fields. Rules:
 - Copy company names, numbers and status words exactly as shown. Never guess or fill in what you can't read: leave it as an empty string (or 0 for numbers).
 - statusMeaning: active for words like Active, Registered, Live, نشط, قائم, فعال, Действующий, or a Yes beside Registered (Saudi tax authority: "Registered with VAT: Yes"); closed for Deregistered, Struck off, Cancelled, Dissolved, مشطوب, ملغى, منتهي القيد, Ликвидирован; in_liquidation for liquidation or winding up; suspended for suspended or frozen; expired for an expired licence or CR. Otherwise unknown.
+- nameLatin: the one field where you write something not shown: the Latin spelling of a name written only in another script. Spell what is written; never replace it with another company's name.
+- kind: registry_result only for a search result on a government register or authority's own page; a search engine, social media or a news page is other.
 - websiteShown: only an address you can actually see in the image.
 - Do not copy any person's name, or any passport, national ID, visa, phone or bank account number. Company details only.
 - signs: only what the document itself shows (e.g. fees to be paid into a person's own account, a visit or tourist visa for a job, edits or mismatched fonts on numbers or names, an employer name that differs between two places, the employer or agency keeping the worker's passport, a payment with no receipt). Do not judge whether the document is genuine.

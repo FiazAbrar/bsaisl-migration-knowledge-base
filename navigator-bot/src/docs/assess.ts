@@ -107,6 +107,10 @@ const T = {
     registryDown: "The official register didn't answer just now. Please try again later.",
     registryHeading: "**Register check:**",
     same: "It is the same company you asked about.",
+    sameRead: (shown: string, read: string) =>
+      `The name "${shown}" reads "${read}": the company you asked about.`,
+    notRegister: (url: string) =>
+      `This isn't a result page of the official register, so it doesn't show the company is registered. Search the official one yourself and send a screenshot of the result: ${url}`,
     differentNumber: (shown: string, asked: string) =>
       `The screenshot shows number ${shown}, but the company you asked about has ${asked}. It may be a different company: ask the agency why.`,
     differentName: (shown: string, asked: string) =>
@@ -189,6 +193,10 @@ const T = {
     registryDown: "সরকারি নিবন্ধন তালিকা এখন সাড়া দেয়নি। পরে আবার চেষ্টা করুন।",
     registryHeading: "**নিবন্ধন তালিকায় যাচাই:**",
     same: "এটি আপনি যে কোম্পানির কথা জিজ্ঞেস করেছিলেন, সেই কোম্পানিই।",
+    sameRead: (shown: string, read: string) =>
+      `"${shown}" নামটি পড়লে হয় "${read}": আপনি যে কোম্পানির কথা জিজ্ঞেস করেছিলেন, সেটিই।`,
+    notRegister: (url: string) =>
+      `এটি সরকারি নিবন্ধন তালিকার খোঁজের ফল নয়, তাই কোম্পানিটি নিবন্ধিত কি না তা এতে বোঝা যায় না। সরকারি তালিকায় নিজে খুঁজুন, আর ফলাফলের স্ক্রিনশট পাঠান: ${url}`,
     differentNumber: (shown: string, asked: string) =>
       `স্ক্রিনশটে নম্বর ${shown} দেখা যাচ্ছে, কিন্তু আপনি যে কোম্পানির কথা জিজ্ঞেস করেছিলেন তার নম্বর ${asked}। এটি অন্য কোম্পানি হতে পারে: এজেন্সির কাছে কারণ জানতে চান।`,
     differentName: (shown: string, asked: string) =>
@@ -361,6 +369,7 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
   const company = mainCompany(reading);
   const name = clean(company?.name);
   const nameLocal = clean(company?.nameLocal);
+  const nameLatin = clean(company?.nameLatin);
   const number = clean(company?.number, 40);
   const status = clean(company?.status, 60);
   let comparison: Comparison | undefined;
@@ -401,10 +410,12 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
       comparison = compareWithExpected(opts.expected, {
         name: name ?? undefined,
         nameLocal: nameLocal ?? undefined,
+        nameLatin: nameLatin ?? undefined,
         number: number ?? undefined,
       });
       const c = comparison;
       if (c.outcome === "same_number" || c.outcome === "same_name") add("same_company", "ok", t.same);
+      else if (c.outcome === "same_name_read") add("same_company", "ok", t.sameRead(c.shown, c.read));
       else if (c.outcome === "different_number")
         add("same_company", "red_flag", t.differentNumber(c.shown, c.asked));
       else if (c.outcome === "different_name")
@@ -413,6 +424,11 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
       else if (c.outcome === "not_comparable") add("same_company", "warning", t.notComparable(c.asked));
       else if (c.outcome === "nothing_shown") add("same_company", "warning", t.nothingShown);
     }
+  } else if (opts.expected && reading.kind === "other" && entry) {
+    // Sent while a search on the official page is awaited, but it isn't one (a search engine, a social media
+    // page): say so, and keep the session open for the real screenshot. Not a red flag: nothing is faked.
+    const page = officialPage(entry, service) ?? "";
+    add("official_site", "warning", shown ? t.siteWrong(shown, page) : t.notRegister(page));
   }
 
   // An expired licence or registration, on any document.

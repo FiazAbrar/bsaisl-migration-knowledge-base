@@ -102,6 +102,7 @@ function reading(over: Partial<DocReading> = {}): DocReading {
 const company = (over: Partial<DocReading["companies"][number]> = {}): DocReading["companies"][number] => ({
   name: "Al Noor Cleaning Services LLC",
   nameLocal: "",
+  nameLatin: "",
   number: "1010123456",
   numberLabel: "CR No.",
   status: "Active",
@@ -157,6 +158,25 @@ describe("comparing a screenshot with the company asked about", () => {
     expect(compareWithExpected(asked, { nameLocal: "مؤسسة النور للتنظيف" }).outcome).toBe("not_comparable");
     expect(compareWithExpected(asked, {}).outcome).toBe("nothing_shown");
     expect(compareWithExpected({ country: "sa" }, { name: "X" }).outcome).toBe("nothing_asked");
+  });
+  it("compares across alphabets through the reader's Latin spelling", () => {
+    const asked = { country: "sa", name: "Almarai" };
+    const local = "شركة المراعي";
+    for (const read of ["Almarai Company", "Al-Marai Co.", "Sharikat Al Marai", "ALMARAI"]) {
+      expect(compareWithExpected(asked, { nameLocal: local, nameLatin: read })).toEqual({
+        outcome: "same_name_read",
+        shown: local,
+        read,
+      });
+    }
+    expect(
+      compareWithExpected(asked, {
+        nameLocal: "شركة رابغ للتكرير والبتروكيماويات",
+        nameLatin: "Rabigh Refining and Petrochemical Company",
+      }).outcome,
+    ).toBe("different_name");
+    // No Latin spelling given: still left to the person.
+    expect(compareWithExpected(asked, { nameLocal: local }).outcome).toBe("not_comparable");
   });
 });
 
@@ -246,6 +266,47 @@ describe("assess with an evidence session", () => {
     );
     expect(ids(a).same_company).toBe("warning");
     expect(a.message).toContain("Al Noor Cleaning Services LLC");
+  });
+
+  it("an Arabic-only ZATCA screenshot matches a Latin name through its Latin spelling", async () => {
+    const a = await assess(
+      reading({
+        websiteShown: "zatca.gov.sa/en/eServices/Pages/TaxpayerLookup.aspx",
+        companies: [
+          company({
+            name: "",
+            nameLocal: "شركة المراعي",
+            nameLatin: "Almarai Company",
+            number: "",
+            status: "Yes",
+          }),
+        ],
+      }),
+      { ...opts(), expected: { country: "sa", name: "Almarai" } },
+    );
+    expect(ids(a)).toEqual({ official_site: "ok", status: "ok", same_company: "ok" });
+    expect(a.comparison).toBe("same_name_read");
+    expect(a.message).toContain('reads "Almarai Company"');
+  });
+
+  it("a search-engine screenshot sent for the session says it isn't the register, and keeps the session", async () => {
+    const google = reading({
+      kind: "other",
+      websiteShown: "google.com/search?q=almarai",
+      companies: [company({ name: "Almarai", number: "", status: "", statusMeaning: "unknown" })],
+    });
+    const a = await assess(google, { ...opts(), expected: { country: "sa", name: "Almarai" } });
+    expect(ids(a)).toEqual({ official_site: "warning" });
+    expect(a.message).toContain("google.com, which is not the official register");
+    expect(a.message).toContain("zatca.gov.sa");
+    expect(a.comparison).toBeUndefined();
+    const noAddress = await assess(
+      { ...google, websiteShown: "" },
+      { ...opts(), expected: { country: "sa", name: "Almarai" } },
+    );
+    expect(noAddress.message).toContain("isn't a result page of the official register");
+    // Without an open session, an ordinary document is left as it was.
+    expect(ids(await assess(google, opts()))).toEqual({});
   });
 
   it("where the bot can search, a screenshot is double-checked in the register", async () => {
