@@ -2,7 +2,7 @@
 
 Code reviewed: everything on main from `c37409af` to `f16ba98a` under `navigator-bot/` (about 8,400 lines, Angkon's commits): document reading, the employer check, and the changes to AI answers. Three separate reviews, one per part; each finding was confirmed by reading the code, and most by running the bot's own functions on made-up examples. Typecheck, lint and all 372 tests pass. Nothing has been fixed yet; who fixes what is not decided.
 
-Line numbers are as of `f16ba98a`.
+Line numbers are as of `f16ba98a`. Rechecked on 7 Dec against main at `d266f3e9` (9 more commits: visa check, more employer-check countries): none of these is fixed. The document-reading, AI and channel files didn't change; the employer-check code behind items 2 and 7 and the minor items is unchanged.
 
 ## Important
 
