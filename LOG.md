@@ -18,6 +18,16 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Kuwait screenshot check passes on WhatsApp · agent for Angkon-Dutta-Joy
+
+- **Why:** to record the Kuwait test results.
+- **Done:** Angkon ran the three Kuwait tests on WhatsApp against MOCI's company search. K1 (asked Kuwait Finance House, CR 26066, screenshot of 26066): official site, "Effective", same company, low risk. K2 (asked 26066, screenshot of Zain, 36025): 🚩 other number, plus the court-order warning ("Execution Seizure") and "Effective". K3 (asked "Kuwait Finance House" by name, screenshot of 26066): same company by name. A Google screenshot sent by mistake got the "not the official register" warning with the MOCI link. `hard-countries.md` updated.
+- **Where:** `company-verification/hard-countries.md`.
+- **Checked by:** the replies Angkon pasted from WhatsApp.
+- **Open:** UAE (Dubai licence search) is the last hard country not yet tested with real screenshots.
+
+---
+
 ## 2026-12-07 · Screenshot check: a long field no longer breaks a reading; court orders on a company are flagged; Kuwait's good result · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon ran the Kuwait tests on WhatsApp. K1 (Kuwait Finance House, CR 26066) passed: official site, "Effective", same company. K2 (asked 26066, searched Zain, 36025) got "couldn't read the file". Run locally on Angkon's screenshot, the reader failed with "response did not match schema": Zain's name on MOCI is "Mobile Telecommunications Company K.S.C. - Execution Seizure in Favor of the Director of the Judicial Fees Department - …", past the schema's 160-character name limit, so the whole reading was thrown away.
