@@ -315,8 +315,9 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
           ],
         },
         goodResult: {
-          en: "The company appears under the same name as on your visa. We have not yet seen the status words this page uses.",
-          bn: "ভিসার নামের সাথে একই নামে কোম্পানিটি আসবে। এই পেজ স্ট্যাটাস কোন শব্দে দেখায় তা আমরা এখনো দেখিনি।",
+          // Seen 7 Dec 2026 for Kuwait Finance House (26066) and Zain (36025): "the condition: Effective".
+          en: '"Effective" next to "the condition", and the same company name and Commercial Registration Number as on your visa. A note after the name such as "Execution Seizure" is a court order against the company: ask the agency about it.',
+          bn: '"the condition"-এর পাশে "Effective", আর কোম্পানির নাম ও Commercial Registration Number আপনার ভিসার সাথে একই। নামের পরে "Execution Seizure"-এর মতো কিছু লেখা থাকলে তা কোম্পানির বিরুদ্ধে আদালতের আদেশ: এজেন্সির কাছে জানতে চান।',
         },
         whyManual: {
           en: "A CAPTCHA puzzle before every search.",

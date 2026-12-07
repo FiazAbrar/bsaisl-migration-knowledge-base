@@ -18,6 +18,20 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Screenshot check: a long field no longer breaks a reading; court orders on a company are flagged; Kuwait's good result · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon ran the Kuwait tests on WhatsApp. K1 (Kuwait Finance House, CR 26066) passed: official site, "Effective", same company. K2 (asked 26066, searched Zain, 36025) got "couldn't read the file". Run locally on Angkon's screenshot, the reader failed with "response did not match schema": Zain's name on MOCI is "Mobile Telecommunications Company K.S.C. - Execution Seizure in Favor of the Director of the Judicial Fees Department - …", past the schema's 160-character name limit, so the whole reading was thrown away.
+- **Done:**
+  - The reader schema sets no length limits. Lengths are cut after reading instead (`clampReading`): 300 characters a field; 5 companies, 5 payments and 8 signs.
+  - A note the register adds to a name ("Execution Seizure in Favor of …", حجز تنفيذي) is left out of the name and reported as a new sign, `court_order_on_company`. It is a warning: the register notes a court order on the company (its money or property held to pay a debt); ask the agency before paying.
+  - "Effective" is listed as an active status word for the reader.
+  - Kuwait's good result: "Effective" next to "the condition", the same name and Commercial Registration Number, and what an "Execution Seizure" note means.
+- **Where:** `navigator-bot/src/docs/reader.ts`, `src/docs/assess.ts`, `src/verify/catalog.ts`; tests in `test/docs/docs.test.ts`.
+- **Checked by:** 495 tests pass, typecheck and lint clean. Re-ran the reader locally (anthropic/claude-sonnet-5.5, the local model; Render's may differ) on the K2 screenshot: it now returns the name "Mobile Telecommunications Company K.S.C.", number 36025, "Effective" (active) and the court-order sign.
+- **Open:** Re-send K2 on WhatsApp (expect 🚩 for the other number, and the court-order warning), then run K3 (by name).
+
+---
+
 ## 2026-12-07 · Employer check: Kuwait's company search link fixed · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon opened the Kuwait link the bot gives (info.ereg.moci.gov.kw/COMPANY_SEARCH.aspx), solved the puzzle and got "404 - File or directory not found". The page has moved.

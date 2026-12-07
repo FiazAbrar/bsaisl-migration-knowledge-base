@@ -51,10 +51,15 @@ export const SIGN_CODES = [
   "unrealistic_promise",
   "passport_kept_by_employer",
   "no_receipt",
+  "court_order_on_company",
 ] as const;
 
-/** Plain strings, "" when not shown: Anthropic allows at most 16 nullable fields in a schema. */
-const text = (max: number) => z.string().max(max);
+/**
+ * Plain strings, "" when not shown: Anthropic allows at most 16 nullable fields in a schema. No length limit
+ * in the schema: one over-long field (a Kuwaiti company name with a court notice in it runs past 200
+ * characters) would throw the whole reading away. Lengths are cut after reading instead (`clampReading`).
+ */
+const text = (_typicalMax: number) => z.string();
 
 const Company = z.object({
   name: text(160).describe(
@@ -89,7 +94,7 @@ export const DocReadingSchema = z.object({
     .describe(
       "A web page: result (it shows a record), no_record (the search ran and found nothing), error (an error message instead of an answer), form_only (only the search form, no answer). not_a_page for a paper document or photo",
     ),
-  companies: z.array(Company).max(5),
+  companies: z.array(Company),
   job: z
     .object({
       title: text(120),
@@ -109,27 +114,48 @@ export const DocReadingSchema = z.object({
         payTo: z.enum(["company_account", "personal_account", "cash", "unknown"]),
       }),
     )
-    .max(5)
     .describe("Money the worker is asked to pay or has paid"),
   signs: z
-    .array(z.object({ code: z.enum(SIGN_CODES), detail: z.string().max(200) }))
-    .max(8)
+    .array(z.object({ code: z.enum(SIGN_CODES), detail: z.string() }))
     .describe("Only warning signs you can see in the document itself, each with what you saw"),
 });
 export type DocReading = z.infer<typeof DocReadingSchema>;
 
+/** Longest text kept from any field, and most items kept from each list. */
+const MAX_FIELD = 300;
+const MAX_ITEMS = { companies: 5, payments: 5, signs: 8 } as const;
+
+/** Cuts a reading to sane sizes (the schema itself sets no limits; see `text`). */
+export function clampReading(r: DocReading): DocReading {
+  const cut = <T>(v: T): T => {
+    if (typeof v === "string") return v.slice(0, MAX_FIELD) as T;
+    if (Array.isArray(v)) return v.map(cut) as T;
+    if (v && typeof v === "object")
+      return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, cut(x)])) as T;
+    return v;
+  };
+  const c = cut(r);
+  return {
+    ...c,
+    country: c.country.trim().toLowerCase().slice(0, 2),
+    companies: c.companies.slice(0, MAX_ITEMS.companies),
+    payments: c.payments.slice(0, MAX_ITEMS.payments),
+    signs: c.signs.slice(0, MAX_ITEMS.signs),
+  };
+}
+
 const INSTRUCTIONS = `You read one document that a Bangladeshi migrant worker sent to a safety helpline: a screenshot of a government company-register search, a job offer, an employment contract, a visa, a BMET permission letter, a demand letter, a receipt, or something else.
 
 Transcribe what is there into the fields. Rules:
-- Copy company names, numbers and status words exactly as shown. Never guess or fill in what you can't read: leave it as an empty string (or 0 for numbers).
-- statusMeaning: active for words like Active, Registered, Live, نشط, قائم, فعال, Действующий, or a Yes beside Registered (Saudi tax authority: "Registered with VAT: Yes"); closed for Deregistered, Struck off, Cancelled, Dissolved, مشطوب, ملغى, منتهي القيد, Ликвидирован; in_liquidation for liquidation or winding up; suspended for suspended or frozen; expired for an expired licence or CR. Otherwise unknown.
+- Copy company names, numbers and status words exactly as shown. A note the register adds to a name (e.g. "- Execution Seizure in Favor of …", حجز تنفيذي) is not part of the name: leave it out of name and report it as the sign court_order_on_company. Never guess or fill in what you can't read: leave it as an empty string (or 0 for numbers).
+- statusMeaning: active for words like Active, Registered, Live, Effective, نشط, قائم, فعال, Действующий, or a Yes beside Registered (Saudi tax authority: "Registered with VAT: Yes"); closed for Deregistered, Struck off, Cancelled, Dissolved, مشطوب, ملغى, منتهي القيد, Ликвидирован; in_liquidation for liquidation or winding up; suspended for suspended or frozen; expired for an expired licence or CR. Otherwise unknown.
 - nameLatin: the one field where you write something not shown: the Latin spelling of a name written only in another script. Spell what is written; never replace it with another company's name.
 - kind: registry_result only for a search result on a government register or authority's own page; a search engine, social media or a news page is other.
 - websiteShown: only an address you can actually see in the image.
 - pageResult: error for a message such as تعذر التحقق من طلبك ("your request could not be verified"), "try again", "invalid captcha", "session expired". no_record for "no records found", "not registered", لا توجد نتائج.
 - On a search page, take company details only from the answer the page gives, never from the search box or form fields: those are only what the person typed. With no answer (error, form_only), leave companies empty.
 - Do not copy any person's name, or any passport, national ID, visa, phone or bank account number. Company details only.
-- signs: only what the document itself shows (e.g. fees to be paid into a person's own account, a visit or tourist visa for a job, edits or mismatched fonts on numbers or names, an employer name that differs between two places, the employer or agency keeping the worker's passport, a payment with no receipt). Do not judge whether the document is genuine.
+- signs: only what the document itself shows (e.g. fees to be paid into a person's own account, a visit or tourist visa for a job, edits or mismatched fonts on numbers or names, an employer name that differs between two places, the employer or agency keeping the worker's passport, a payment with no receipt, a seizure, attachment, freeze or other court order noted on the company's register record). Do not judge whether the document is genuine.
 - If the image is unreadable, set legible to false and leave the rest empty.
 - Empty means "" for text and 0 for numbers.`;
 
@@ -184,6 +210,6 @@ export class AiDocReader implements DocReader {
       maxRetries: 2,
       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
     });
-    return { reading: result.output, costUsd: costOf(result.providerMetadata) };
+    return { reading: clampReading(result.output), costUsd: costOf(result.providerMetadata) };
   }
 }

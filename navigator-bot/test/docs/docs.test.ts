@@ -8,7 +8,7 @@ import { Conversation } from "../../src/conversation/pipeline.ts";
 import type { Database } from "../../src/db/client.ts";
 import { assess, hostOf, isOfficialHost } from "../../src/docs/assess.ts";
 import { DocFlow, type IncomingFile } from "../../src/docs/flow.ts";
-import { type DocReader, type DocReading, readableType } from "../../src/docs/reader.ts";
+import { clampReading, type DocReader, type DocReading, readableType } from "../../src/docs/reader.ts";
 import { Guard } from "../../src/guard/guard.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { MemoryStore } from "../../src/memory/store.ts";
@@ -106,6 +106,34 @@ const ids = (a: { checks: { id: string; outcome: string }[] }) =>
   Object.fromEntries(a.checks.map((c) => [c.id, c.outcome]));
 
 describe("document checks (assess)", () => {
+  it("a long field or a long list is cut, never refused (a Kuwaiti name with a court notice runs past 200)", () => {
+    const long = `Mobile Telecommunications Company K.S.C. - ${"Execution Seizure in Favor of the Director ".repeat(10)}`;
+    const r = clampReading(
+      reading({
+        country: " KW ",
+        companies: Array.from({ length: 7 }, () => company({ name: long })),
+        signs: Array.from({ length: 9 }, () => ({ code: "looks_edited" as const, detail: long })),
+      }),
+    );
+    expect(r.country).toBe("kw");
+    expect(r.companies).toHaveLength(5);
+    expect(r.companies[0]?.name.length).toBe(300);
+    expect(r.companies[0]?.name.startsWith("Mobile Telecommunications Company K.S.C.")).toBe(true);
+    expect(r.signs).toHaveLength(8);
+  });
+
+  it("a court order noted on the register record is a warning, with what it means", async () => {
+    const a = await assess(
+      reading({
+        companies: [company()],
+        signs: [{ code: "court_order_on_company", detail: "Execution Seizure" }],
+      }),
+      opts(),
+    );
+    expect(ids(a).court_order_on_company).toBe("warning");
+    expect(a.message).toContain("court order on this company");
+  });
+
   it("a contract from an active registered employer is low risk", async () => {
     const a = await assess(reading({ companies: [company()] }), opts());
     expect(a.risk).toBe("low");

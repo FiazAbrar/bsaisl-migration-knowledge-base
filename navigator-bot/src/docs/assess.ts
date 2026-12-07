@@ -150,6 +150,8 @@ const T = {
         "It says the employer or agency will keep your passport. Your passport stays with you: don't sign until this is taken out.",
       no_receipt:
         "It says no receipt will be given for a payment. Pay only the licensed agency, by bank, and only with a receipt in the agency's name.",
+      court_order_on_company:
+        'The register notes a court order on this company (for example "Execution Seizure": its money or property is held to pay a debt). Ask the agency about it before you pay.',
     },
     passportBanned: (country: string) =>
       `It says the employer will keep your passport. In ${country} the law never allows this: don't sign until it is taken out.`,
@@ -239,6 +241,8 @@ const T = {
         "এতে লেখা আছে, নিয়োগকর্তা বা এজেন্সি আপনার পাসপোর্ট রেখে দেবে। পাসপোর্ট আপনার কাছেই থাকবে: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।",
       no_receipt:
         "এতে লেখা আছে, টাকার রসিদ দেওয়া হবে না। শুধু লাইসেন্সপ্রাপ্ত এজেন্সিকে ব্যাংকের মাধ্যমে টাকা দিন, আর এজেন্সির নামে রসিদ নিন।",
+      court_order_on_company:
+        'নিবন্ধন তালিকায় এই কোম্পানির ওপর আদালতের একটি আদেশ লেখা আছে (যেমন "Execution Seizure": দেনা শোধের জন্য এর টাকা বা সম্পদ আটকে রাখা হয়েছে)। টাকা দেওয়ার আগে এজেন্সির কাছে এ বিষয়ে জানতে চান।',
     },
     passportBanned: (country: string) =>
       `এতে লেখা আছে, নিয়োগকর্তা আপনার পাসপোর্ট রেখে দেবে। ${country}-এ আইন কখনোই এটি করতে দেয় না: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।`,
