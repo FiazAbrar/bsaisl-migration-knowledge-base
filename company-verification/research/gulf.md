@@ -166,7 +166,8 @@ Researched 4 Dec 2026. Started from sheet1/sheet4 rows (hand-tested 1 Dec 2026).
 **Tier: D (registry search behind an AWS WAF CAPTCHA); labour E**
 
 1. **Best route:** MOCI eReg "COMPANY_SEARCH" (https://info.ereg.moci.gov.kw/COMPANY_SEARCH.aspx). On 4 Dec from BD it returned `HTTP 405` with header `x-amzn-waf-action: captcha` and the AWS WAF "Human Verification" page: "you need to verify that you're not a robot by solving a CAPTCHA puzzle". → guided self-check.
-2. **Endpoint and test:** the form behind the WAF was not seen. No JSON endpoint was found. moci.gov.kw home loads (200) and links to this page.
+   - **7 Dec 2026:** the old address now gives 404 behind the puzzle. The page moved to https://info.ereg.moci.gov.kw/WebPages/COMPANY_SEARCH.aspx. Seen in a person's browser in Bangladesh: "Inquiry about partnerships, joint-stock companies, and sole proprietorships", with four fields (Civil entity number, Central number, Registry number, Company Name) and an "inquiry" button. MOCI's other e-services moved to the ONE MOCI portal (login) in November 2026.
+2. **Endpoint and test:** the form behind the WAF was not seen until 7 Dec (see above). No JSON endpoint was found. moci.gov.kw home loads (200) and links to this page.
 3. **Search by:** unknown. The form wasn't visible.
 4. **Status values:** unknown.
 5. **Key, cost, limits:** unknown. AWS WAF CAPTCHA is risk-based: it can be triggered by IP reputation or region, so a Kuwait IP might not see it. Not tested.

@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Employer check: Kuwait's company search link fixed · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon opened the Kuwait link the bot gives (info.ereg.moci.gov.kw/COMPANY_SEARCH.aspx), solved the puzzle and got "404 - File or directory not found". The page has moved.
+- **Done:**
+  - The link is now https://info.ereg.moci.gov.kw/WebPages/COMPANY_SEARCH.aspx. Angkon opened it and sent a screenshot of the form: "Inquiry about partnerships, joint-stock companies, and sole proprietorships", with Civil entity number, Central number, Registry number and Company Name, and an "inquiry" button.
+  - The steps now name the real fields: the CR number goes in "Registry number", or the name in "Company Name", then "inquiry". The puzzle step says "if it shows one".
+  - `research/gulf.md` records the move. MOCI's other e-services went to the ONE MOCI portal, which needs a login, in November 2026; the company search stayed public.
+- **Where:** `navigator-bot/src/verify/catalog.ts`, `company-verification/research/gulf.md`.
+- **Checked by:** 493 tests pass, typecheck clean. The new page itself was opened only in Angkon's browser; our server still gets the AWS WAF puzzle (HTTP 405).
+- **Open:** The result page and its status words are still unseen. Run tests K1 to K3 (KFH 26066, Zain 36025) on WhatsApp, then fix the good result.
+
+---
+
 ## 2026-12-07 · Employer check: a Kuwait CR number typed in the chat is kept for the screenshot · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon asked to start Kuwait screenshot testing, after Saudi passed on WhatsApp (tests 1 to 5, the error page and the Arabic name). Kuwait had no company-number format, so "Check this Kuwait company: 26066" saved no number to compare the screenshot with.

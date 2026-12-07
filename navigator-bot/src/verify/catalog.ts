@@ -296,16 +296,21 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
           en: "Ministry of Commerce and Industry (MOCI): company search",
           bn: "বাণিজ্য ও শিল্প মন্ত্রণালয় (MOCI): কোম্পানি সার্চ",
         },
-        url: "https://info.ereg.moci.gov.kw/COMPANY_SEARCH.aspx",
+        // Moved under /WebPages/ (the old /COMPANY_SEARCH.aspx gives 404). Form seen in a person's browser on
+        // 7 Dec 2026: "Inquiry about partnerships, joint-stock companies, and sole proprietorships", with
+        // Civil entity number, Central number, Registry number and Company Name, and an "inquiry" button.
+        url: "https://info.ereg.moci.gov.kw/WebPages/COMPANY_SEARCH.aspx",
         steps: {
           en: [
-            'Open the page and solve the "Human Verification" puzzle (CAPTCHA).',
-            "Type the company's name or registration number in the search form.",
+            'Open the page. If it shows a "Human Verification" puzzle (CAPTCHA), solve it.',
+            'Type the commercial registration (CR) number in "Registry number", or the company\'s name in "Company Name".',
+            'Press "inquiry".',
             "Check that the company shown has the same name as on your visa.",
           ],
           bn: [
-            'পেজটি খুলে "Human Verification" ধাঁধাটি (CAPTCHA) সমাধান করুন।',
-            "সার্চ ফর্মে কোম্পানির নাম বা নিবন্ধন নম্বর লিখুন।",
+            'পেজটি খুলুন। "Human Verification" ধাঁধা (CAPTCHA) এলে সমাধান করুন।',
+            '"Registry number" ঘরে কমার্শিয়াল রেজিস্ট্রেশন (সিআর) নম্বর, অথবা "Company Name" ঘরে কোম্পানির নাম লিখুন।',
+            '"inquiry" চাপুন।',
             "যে কোম্পানি আসে, তার নাম আপনার ভিসার নামের সাথে মিলিয়ে দেখুন।",
           ],
         },
