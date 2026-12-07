@@ -21,6 +21,7 @@ import { Guard } from "../../src/guard/guard.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { MemoryStore } from "../../src/memory/store.ts";
 import { CATALOG as REAL_CATALOG } from "../../src/verify/catalog.ts";
+import { findNumber } from "../../src/verify/core/ids.ts";
 import type { CountryCatalogEntry } from "../../src/verify/catalog-types.ts";
 import { createVerifier } from "../../src/verify/index.ts";
 import { hashKey, registerVerifyApi } from "../../src/web/verify-api.ts";
@@ -116,6 +117,19 @@ const company = (over: Partial<DocReading["companies"][number]> = {}): DocReadin
 const ids = (a: { checks: { id: string; outcome: string }[] }) =>
   Object.fromEntries(a.checks.map((c) => [c.id, c.outcome]));
 const opts = () => ({ service: verifier(), catalog: CATALOG, lang: "en" as const });
+
+describe("Kuwait's CR number in the chat", () => {
+  const formats = REAL_CATALOG.find((c) => c.id === "kw")?.companyNumbers ?? [];
+  it("is taken after a colon, after CR or number, or on its own; never from inside a name", () => {
+    expect(findNumber("Check this Kuwait company: 26066", formats)).toBe("26066");
+    expect(findNumber("check company kuwait CR 36025", formats)).toBe("36025");
+    expect(findNumber("26066", formats)).toBe("26066");
+    expect(findNumber("নম্বর ২৬০৬৬", formats)).toBe("26066");
+    expect(findNumber("Check this Kuwait company: Al Sayer 2000", formats)).toBeUndefined();
+    expect(findNumber("check company kuwait", formats)).toBeUndefined();
+    expect(findNumber("Check this Kuwait company: 1234567", formats)).toBeUndefined();
+  });
+});
 
 describe("evidence tokens", () => {
   const secret = "s3cret";

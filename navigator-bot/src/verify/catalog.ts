@@ -274,6 +274,22 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     aliases: ["kuwait", "kuweit", "koweit", "কুয়েত"],
     guide: "kuwait",
     mode: "guided",
+    // The commercial registration (CR) number: short (Kuwait Finance House 26066, Zain 36025, Gulf Bank 8347,
+    // in their own filings). Short numbers are common in names ("… 2000 Co."), so it counts only at the end of
+    // the message, after a colon, after "CR" or "number", or on its own.
+    companyNumbers: [
+      {
+        label: {
+          en: "commercial registration (CR) number (up to 6 digits)",
+          bn: "কমার্শিয়াল রেজিস্ট্রেশন (সিআর) নম্বর (৬ সংখ্যা পর্যন্ত)",
+        },
+        find: /(?:^|:|\b(?:cr|no|number)\b\.?|সিআর|নম্বর|নং)\s*\d{3,6}\s*$/i,
+        normalise: (raw) => {
+          const d = raw.replace(/\D/g, "");
+          return /^\d{3,6}$/.test(d) ? d : undefined;
+        },
+      },
+    ],
     official: [
       {
         authority: {

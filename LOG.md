@@ -18,6 +18,21 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Employer check: a Kuwait CR number typed in the chat is kept for the screenshot · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon asked to start Kuwait screenshot testing, after Saudi passed on WhatsApp (tests 1 to 5, the error page and the Arabic name). Kuwait had no company-number format, so "Check this Kuwait company: 26066" saved no number to compare the screenshot with.
+- **Done:**
+  - Kuwait's catalogue entry has a company-number format: the commercial registration (CR) number, 3 to 6 digits (Kuwait Finance House 26066, Zain 36025, Gulf Bank 8347, from their own offer documents and accounts).
+  - Short numbers often appear in names ("Al Sayer 2000"), so the number counts only at the end of the message: after a colon, after "CR", "no." or "number" (নম্বর, নং, সিআর), or on its own.
+  - MOCI's company search (info.ereg.moci.gov.kw/COMPANY_SEARCH.aspx) still answers our server with AWS WAF's CAPTCHA page (HTTP 405, `x-amzn-waf-action: captcha`, 7 Dec), so we have never seen its form or status words. Steps and the good result stay as they were until a person's screenshots show them.
+- **Where:** `navigator-bot/src/verify/catalog.ts`; tests in `test/docs/evidence.test.ts`.
+- **Checked by:** 493 tests pass, typecheck clean. New test: the number after a colon, after CR, on its own and in Bangla digits; not from inside a name, not a bare trigger, not 7 digits.
+- **Open:**
+  - Angkon to open the MOCI page, solve the puzzle himself, and send screenshots of the form and of the results for 26066 and 36025. Then fix the steps, the good result and the status words.
+  - Whether MOCI also searches by the central establishment number or the licence number.
+
+---
+
 ## 2026-12-07 · Screenshot check: an error page or a bare search form is never a match · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon's Petro Rabigh screenshot (7001486898) showed ZATCA's error "تعذر التحقق من طلبك. يرجى المحاولة مرة أخرى" ("your request could not be verified, please try again"; the reCAPTCHA failed or expired), not a result. In test 3 the bot still said ✅ same company, because it read the number from the search box: that is only what the person typed. In test 2 it said only that the status wasn't visible.
