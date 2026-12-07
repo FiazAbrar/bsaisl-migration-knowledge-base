@@ -21,7 +21,16 @@ import { compareCounts, KnowledgeBase } from "./index.ts";
 const run = promisify(execFile);
 
 /** Any guide anywhere in the repository; never the source archives or the bot's own folder. */
-export const SPARSE_PATTERNS = ["doc.md", "facts.csv", "sources.csv", "!/navigator-bot/", "!sources/"];
+export const SPARSE_PATTERNS = [
+  "doc.md",
+  "facts.csv",
+  "sources.csv",
+  // The agency licence list and permission letters, for the AI's check_agency tool (src/agencies/registry.ts).
+  "/data/oep-agency-list-*.csv",
+  "/agencies/activity.csv",
+  "!/navigator-bot/",
+  "!sources/",
+];
 
 export interface KbBaseline {
   commit: string | undefined;

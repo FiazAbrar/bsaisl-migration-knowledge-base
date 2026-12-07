@@ -3,6 +3,10 @@
  * - TestModeAnswerer (no AI key): lists the closest sections of the chosen guide, as before.
  * - AiAnswerer (src/ai/answerer.ts): searches and reads the guides with the AI model.
  */
+import type { AttachedFile, CheckLimit } from "../ai/check-tools.ts";
+import type { AgentRisk } from "../ai/verdict.ts";
+import type { DocAssessment } from "../docs/assess.ts";
+import type { Expected } from "../docs/evidence.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel } from "../memory/store.ts";
 import type { ConversationContext } from "./context.ts";
@@ -18,6 +22,22 @@ export interface AnswerInput {
   country: string | undefined;
   kb: KnowledgeBase;
   context: ConversationContext;
+  /** A photo, screenshot or PDF sent with this message (AI mode only). */
+  file?: AttachedFile;
+  /** An open evidence session: the company the person was asked to search for themselves. */
+  expected?: Expected;
+  /** The daily limit on register checks, for the AI's checking tools. */
+  checkLimit?: CheckLimit;
+}
+
+/** The AI's verdict on a document or offer, when it gave one (src/ai/verdict.ts). */
+export interface DocumentVerdict {
+  risk: AgentRisk;
+  /** The AI's own verdict before the fixed checks' floor. */
+  agentRisk?: AgentRisk;
+  reasons?: string[];
+  /** The fixed checks on the document, when they ran. */
+  assessment?: DocAssessment;
 }
 
 export interface Answer {
@@ -26,6 +46,8 @@ export interface Answer {
   costUsd?: number;
   /** How the AI reached the answer (for the evals and logs; never shown to people). */
   trace?: AnswerTrace;
+  /** Set when the AI judged a document or offer. */
+  document?: DocumentVerdict;
 }
 
 export interface AnswerTrace {

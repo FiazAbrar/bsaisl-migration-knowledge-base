@@ -13,9 +13,11 @@ import {
 } from "ai";
 import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts";
 import { logger } from "../ops/logger.ts";
+import { type CheckDeps, type CheckSession, checkTools, openedDocument } from "./check-tools.ts";
 import { unsupportedNumbers } from "./numbers.ts";
 import { systemPromptParts } from "./prompt.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
+import { riskOf, withVerdict } from "./verdict.ts";
 
 export const MAX_STEPS = 8;
 const NO_TEXT = "The model returned no text";
@@ -26,6 +28,14 @@ export interface AiAnswererOptions {
   timeoutMs: number;
   /** Extra options passed to the provider (OpenRouter: privacy and usage accounting). */
   providerOptions?: Record<string, Record<string, unknown>>;
+  /** The checking tools (src/ai/check-tools.ts): registers, the agency list, documents. */
+  checks?: CheckDeps;
+}
+
+/** What the model sees as the person's message when a file came with it. */
+export function fileMessage(text: string, mediaType: string): string {
+  const what = mediaType === "application/pdf" ? "a PDF" : "a photo or screenshot";
+  return `[The person sent ${what}.]${text ? `\n${text}` : ""}`;
 }
 
 /** The prompt asks for WhatsApp-style *bold*; replies are Markdown, where bold is **bold**. */
@@ -76,6 +86,8 @@ export class AiAnswerer implements Answerer {
 
   async answer(input: AnswerInput): Promise<Answer> {
     const session: ToolSession = { seen: [], sections: [] };
+    // The checking tools share `seen`, so numbers quoted from a document or a register pass the number check.
+    const checks: CheckSession = { seen: session.seen };
     const parts = systemPromptParts(input.kb, {
       context: input.context,
       country: input.country,
@@ -97,15 +109,19 @@ export class AiAnswerer implements Answerer {
         (t): ModelMessage =>
           t.role === "user" ? { role: "user", content: t.text } : { role: "assistant", content: t.text },
       ),
-      { role: "user", content: input.text },
+      { role: "user", content: input.file ? fileMessage(input.text, input.file.mediaType) : input.text },
+      // The file, as if the model had already opened it with look_at_document: it arrives as a tool result,
+      // the channel Anthropic recommends for untrusted content, and every step sees it. (Forcing that first
+      // tool call with toolChoice is refused by some providers when the model reasons.)
+      ...(input.file ? openedDocument(input.file) : []),
     ];
 
     // Now and then the model ends without writing a reply (seen once in 41 eval answers): try once more
     // before the person gets an error message.
-    const first = await this.generate(system, messages, input, session).catch((err: Error) => {
+    const first = await this.generate(system, messages, input, session, checks).catch((err: Error) => {
       if (err.message !== NO_TEXT) throw err;
       logger.warn("The model returned no text; asking again");
-      return this.generate(system, messages, input, session);
+      return this.generate(system, messages, input, session, checks);
     });
     let { text, cost } = first;
     const usage = { steps: first.steps, inputTokens: first.inputTokens, outputTokens: first.outputTokens };
@@ -129,6 +145,7 @@ export class AiAnswerer implements Answerer {
         ],
         input,
         session,
+        checks,
       );
       cost += retry.cost;
       usage.steps += retry.steps;
@@ -139,9 +156,31 @@ export class AiAnswerer implements Answerer {
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = retry.text;
     }
+    // A document, or an offer the AI judged: its verdict as a fixed risk line at the top.
+    let final = text;
+    let document: Answer["document"];
+    if (input.file || checks.risk) {
+      const risk = riskOf(checks.risk);
+      final = withVerdict(text, risk, input.lang);
+      document = {
+        risk,
+        ...(checks.risk ? { agentRisk: checks.risk } : {}),
+        ...(checks.reasons ? { reasons: checks.reasons } : {}),
+        ...(checks.assessment ? { assessment: checks.assessment } : {}),
+      };
+      logger.info(
+        {
+          risk,
+          rulesRisk: checks.assessment?.risk,
+          looked: checks.lookedAtDocument,
+        },
+        "AI verdict",
+      );
+    }
     return {
-      text: tidyAnswer(text),
+      text: tidyAnswer(final),
       costUsd: cost,
+      ...(document ? { document } : {}),
       trace: {
         seen: session.seen,
         sections: session.sections,
@@ -158,12 +197,34 @@ export class AiAnswerer implements Answerer {
     messages: ModelMessage[],
     input: AnswerInput,
     session: ToolSession,
+    checks: CheckSession,
   ): Promise<{ text: string; cost: number; steps: number; inputTokens: number; outputTokens: number }> {
+    const countryHint = input.country
+      ? this.opts.checks?.catalog.find((c) => c.guide === input.country)?.id
+      : undefined;
+    const tools = {
+      ...guideTools(input.kb, session),
+      ...(this.opts.checks
+        ? checkTools(
+            this.opts.checks,
+            {
+              channel: input.channel,
+              lang: input.lang,
+              file: input.file,
+              countryHint,
+              expected: input.expected,
+              limit: input.checkLimit,
+            },
+            checks,
+          )
+        : {}),
+    };
     const result = await generateText({
       model: this.opts.model,
       instructions: system,
       messages,
-      tools: guideTools(input.kb, session),
+      tools,
+      // With a file, the first step always opens it, so the model judges what it actually sees.
       stopWhen: stepCountIs(MAX_STEPS),
       maxOutputTokens: this.opts.maxOutputTokens,
       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),

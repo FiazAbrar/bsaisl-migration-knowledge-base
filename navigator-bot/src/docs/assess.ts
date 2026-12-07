@@ -309,10 +309,24 @@ const clean = (s: string | undefined, max = 120) => {
   return t ? t : undefined;
 };
 
-/** The company the document is about: the employer first, else the first one with a name or number. */
+/**
+ * The company the document is about: the employer first, else the first named company that isn't the
+ * Bangladeshi recruiting agency (an agency's letterhead is not the employer, and isn't in the destination's
+ * register).
+ */
 function mainCompany(r: DocReading) {
   const named = r.companies.filter((c) => c.name.trim() || c.nameLocal.trim() || c.number.trim());
-  return named.find((c) => c.role === "employer") ?? named[0];
+  return named.find((c) => c.role === "employer") ?? named.find((c) => c.role !== "recruiting_agency");
+}
+
+const TOTAL = /\b(total|grand total|sum|in all)\b|মোট|সর্বমোট/i;
+
+/** The taka asked for: a line marked as the total if there is one, else the lines added up. */
+function takaAsked(r: DocReading): number {
+  const taka = r.payments.filter((p) => TAKA.test(p.currency.trim()) && p.amount > 0);
+  const totals = taka.filter((p) => TOTAL.test(p.purpose));
+  if (totals.length) return Math.max(...totals.map((p) => p.amount));
+  return taka.reduce((sum, p) => sum + p.amount, 0);
 }
 
 function payText(r: DocReading): string {
@@ -371,7 +385,12 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
   // tracker) whose address shows. Whose website, what status, the same company as asked about.
   const shown = hostOf(reading.websiteShown);
   const onOfficialSite = Boolean(shown && entry && isOfficialHost(shown, officialHosts(entry, service)));
-  const isScreenshot = reading.kind === "registry_result" || onOfficialSite;
+  // An official address printed on a job offer, contract or visa doesn't make it a screenshot of the register:
+  // scammers print government addresses on fake papers. It does when the person was asked for a screenshot
+  // of their own search (an open evidence session), e.g. of Saudi Arabia's visa tracker.
+  const isScreenshot =
+    reading.kind === "registry_result" ||
+    (onOfficialSite && (opts.expected !== undefined || !EMPLOYER_KINDS.has(reading.kind)));
   if (isScreenshot) {
     const page = entry ? officialPage(entry, service) : undefined;
     if (shown && entry) {
@@ -469,14 +488,12 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     if (p.payTo === "personal_account") add("payment_to_personal_account", "red_flag", t.personalAccount);
     else if (p.payTo === "cash") add("payment_cash", "warning", t.cash);
   }
-  const takaAsked = reading.payments
-    .filter((p) => TAKA.test(p.currency.trim()) && p.amount > 0)
-    .reduce((sum, p) => sum + p.amount, 0);
-  if (rules?.feeCapBdt && takaAsked > rules.feeCapBdt) {
+  const asked = takaAsked(reading);
+  if (rules?.feeCapBdt && asked > rules.feeCapBdt) {
     add(
       "fee_over_cap",
       "red_flag",
-      t.feeOverCap(formatTaka(takaAsked), formatTaka(rules.feeCapBdt), countryName),
+      t.feeOverCap(formatTaka(asked), formatTaka(rules.feeCapBdt), countryName),
     );
   } else if (reading.payments.length > 0) add("payment", "warning", t.payment);
 

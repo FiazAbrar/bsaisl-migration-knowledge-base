@@ -51,6 +51,12 @@ describe("Belarus (by-grp)", () => {
     expect(winding.reason).toBe("distressed");
   });
 
+  it("a closed company is a red flag even when the name typed differs (review fix, 6 Dec)", async () => {
+    const r = await verifier().check({ country: "by", number: "190542043", nameLocal: "Ромашка Плюс" });
+    expect(r.verdict).toBe("red_flag");
+    expect(r.reason).toBe("closed");
+  });
+
   it("treats the register's HTTP 400 'no data' as a number that isn't there, not an outage", async () => {
     const r = await verifier().check({ country: "by", number: "600122611" });
     expect(r.reason).toBe("number_not_found");
