@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Employer check: in the UAE a matching licence number also needs the matching name · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon ran the UAE tests on WhatsApp against Invest in Dubai's licence search (app.invest.dubai.ae, which opened in their browser in Bangladesh). U2 (asked 107585, screenshot of Emaar Development, 543667) gave 🚩 as expected. U3 (asked "Emirates Investment Bank" by name, screenshot of 107585) gave 🚩, rightly. But U1 (asked 107585, screenshot of 107585) said ✅ same company, and the screenshot shows "The Four Provinces FZ-LLC", a free-zone company. Emirates Investment Bank's Dubai licence is 107585 in its own documents. Each UAE licensing authority (mainland and every free zone) numbers its own licences, so one number can belong to several companies. A broker could pass off any company that shares the number.
+- **Done:**
+  - Catalogue entries can say their numbers are not unique (`numbersNotUnique`); the UAE does.
+  - There, a screenshot with the same number also needs the same name. Same name (or an Arabic name read as the same): ✅. Another name: 🚩, saying authorities reuse numbers. No name asked about (only a number typed in the chat): a warning that shows the name on the screenshot and asks the person to check it against their visa and job offer.
+  - Other countries are unchanged: a number match is still enough.
+- **Where:** `navigator-bot/src/verify/catalog-types.ts`, `src/verify/catalog.ts`, `src/docs/assess.ts`; tests in `test/docs/evidence.test.ts`.
+- **Checked by:** 497 tests pass, typecheck and lint clean. New test: number only → warning with the name; same number, other name → 🚩; same number and name → ✅; Saudi number match still ✅.
+- **Open:** Re-run U1 on WhatsApp (expect a warning naming "The Four Provinces FZ-LLC"). The UAE steps and good result still describe the page from research notes; set them from Angkon's screenshot of the form and a result. Status word seen so far: "Active".
+
+---
+
 ## 2026-12-07 · Employer check: a Dubai trade licence number typed in the chat is kept for the screenshot · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon asked to start the UAE screenshot tests, after Saudi Arabia and Kuwait passed. The UAE had no company-number format, so "Check this UAE company: 107585" saved no number to compare the screenshot with.

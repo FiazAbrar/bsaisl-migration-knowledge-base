@@ -65,6 +65,11 @@ export interface CountryCatalogEntry {
    * the screenshot can be compared with it.
    */
   companyNumbers?: NumberFormat[];
+  /**
+   * The same number can belong to different companies here (the UAE: each licensing authority, mainland or
+   * free zone, numbers its own licences). A screenshot with the same number then also needs the same name.
+   */
+  numbersNotUnique?: boolean;
   /** For fallback countries: what to do instead, short lines. */
   fallback?: Record<Lang, string[]>;
   /** Rules a job document can break, each cited in the country's knowledge-base guide. */

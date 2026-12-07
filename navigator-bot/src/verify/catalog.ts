@@ -360,6 +360,9 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
         },
       },
     ],
+    // Seen 7 Dec 2026: Emirates Investment Bank's Dubai licence is 107585, but Invest in Dubai's search for 107585
+    // shows "The Four Provinces FZ-LLC", a free-zone company with the same number.
+    numbersNotUnique: true,
     official: [
       // Abu Dhabi's Tahaqaq licence check (tamm.abudhabi/wb/ded/tahaqaq) now redirects to a UAE PASS login
       // (seen from Bangladesh, 5 Dec 2026): a worker abroad can't use it, so it is in the fallback, not here.

@@ -381,6 +381,42 @@ describe("assess with an evidence session", () => {
     expect(ids(await assess(google, opts()))).toEqual({});
   });
 
+  it("UAE: the same licence number also needs the same name (authorities reuse numbers)", async () => {
+    const dubai = (over: Partial<DocReading["companies"][number]> = {}) =>
+      reading({
+        country: "ae",
+        websiteShown: "app.invest.dubai.ae/search-license",
+        companies: [
+          company({ name: "The Four Provinces FZ-LLC", number: "107585", status: "Active", ...over }),
+        ],
+      });
+    const uae = { ...opts(), catalog: REAL_CATALOG };
+    // Only the number was asked about: the person is shown the name to check.
+    const numberOnly = await assess(dubai(), { ...uae, expected: { country: "ae", number: "107585" } });
+    expect(ids(numberOnly).same_company).toBe("warning");
+    expect(numberOnly.message).toContain('the screenshot shows "The Four Provinces FZ-LLC"');
+    expect(numberOnly.risk).toBe("medium");
+    // A different name with the same number is a red flag.
+    const other = await assess(dubai(), {
+      ...uae,
+      expected: { country: "ae", number: "107585", name: "Emirates Investment Bank" },
+    });
+    expect(ids(other).same_company).toBe("red_flag");
+    expect(other.message).toContain('not "Emirates Investment Bank"');
+    // The same name and number: same company.
+    const same = await assess(dubai(), {
+      ...uae,
+      expected: { country: "ae", number: "107585", name: "The Four Provinces FZ LLC" },
+    });
+    expect(ids(same).same_company).toBe("ok");
+    // Elsewhere a number match is still enough.
+    const saudi = await assess(reading({ companies: [company()] }), {
+      ...uae,
+      expected: { country: "sa", number: "1010123456" },
+    });
+    expect(ids(saudi).same_company).toBe("ok");
+  });
+
   it("where the bot can search, a screenshot is double-checked in the register", async () => {
     const a = await assess(
       reading({

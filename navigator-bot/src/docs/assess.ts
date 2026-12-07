@@ -114,6 +114,10 @@ const T = {
     formOnly: (url: string) =>
       `The screenshot shows only the search form, not a result. Press the search button, then send a screenshot of the result: ${url}`,
     noRecord: "The register found nothing for this search.",
+    sameNumberCheckName: (shown: string) =>
+      `The number is the same. But here different authorities can give the same number to different companies, so check the name too: the screenshot shows "${shown}". It must be the company on your visa and job offer.`,
+    sameNumberOtherName: (shown: string, asked: string) =>
+      `The number is the same, but the screenshot shows "${shown}", not "${asked}". Here different authorities can give the same number to different companies: this may be another company. Ask the agency why.`,
     notRegister: (url: string) =>
       `This isn't a result page of the official register, so it doesn't show the company is registered. Search the official one yourself and send a screenshot of the result: ${url}`,
     differentNumber: (shown: string, asked: string) =>
@@ -207,6 +211,10 @@ const T = {
     formOnly: (url: string) =>
       `স্ক্রিনশটে শুধু খোঁজার ফর্ম দেখা যাচ্ছে, ফলাফল নয়। খোঁজার বোতাম চাপুন, তারপর ফলাফলের স্ক্রিনশট পাঠান: ${url}`,
     noRecord: "এই খোঁজে নিবন্ধন তালিকায় কিছু পাওয়া যায়নি।",
+    sameNumberCheckName: (shown: string) =>
+      `নম্বর একই। কিন্তু এখানে ভিন্ন ভিন্ন কর্তৃপক্ষ ভিন্ন কোম্পানিকে একই নম্বর দিতে পারে, তাই নামও মিলিয়ে দেখুন: স্ক্রিনশটে "${shown}" দেখা যাচ্ছে। এটি আপনার ভিসা ও চাকরির প্রস্তাবপত্রের কোম্পানিই হতে হবে।`,
+    sameNumberOtherName: (shown: string, asked: string) =>
+      `নম্বর একই, কিন্তু স্ক্রিনশটে "${shown}" দেখা যাচ্ছে, "${asked}" নয়। এখানে ভিন্ন ভিন্ন কর্তৃপক্ষ ভিন্ন কোম্পানিকে একই নম্বর দিতে পারে: এটি অন্য কোম্পানি হতে পারে। এজেন্সির কাছে কারণ জানতে চান।`,
     notRegister: (url: string) =>
       `এটি সরকারি নিবন্ধন তালিকার খোঁজের ফল নয়, তাই কোম্পানিটি নিবন্ধিত কি না তা এতে বোঝা যায় না। সরকারি তালিকায় নিজে খুঁজুন, আর ফলাফলের স্ক্রিনশট পাঠান: ${url}`,
     differentNumber: (shown: string, asked: string) =>
@@ -445,7 +453,26 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
         number: number ?? undefined,
       });
       const c = comparison;
-      if (c.outcome === "same_number" || c.outcome === "same_name") add("same_company", "ok", t.same);
+      // Where a number can belong to several companies (the UAE), a matching number also needs the name.
+      const shownName = name ?? nameLocal;
+      if (c.outcome === "same_number" && entry?.numbersNotUnique) {
+        const byName = opts.expected.name
+          ? compareWithExpected(
+              { country: opts.expected.country, name: opts.expected.name },
+              {
+                name: name ?? undefined,
+                nameLocal: nameLocal ?? undefined,
+                nameLatin: nameLatin ?? undefined,
+              },
+            )
+          : undefined;
+        const o = byName?.outcome;
+        if (o === "same_name" || o === "same_name_read") add("same_company", "ok", t.same);
+        else if (o === "different_name" && shownName && opts.expected.name)
+          add("same_company", "red_flag", t.sameNumberOtherName(shownName, opts.expected.name));
+        else if (shownName) add("same_company", "warning", t.sameNumberCheckName(shownName));
+        else add("same_company", "warning", t.nothingShown);
+      } else if (c.outcome === "same_number" || c.outcome === "same_name") add("same_company", "ok", t.same);
       else if (c.outcome === "same_name_read") add("same_company", "ok", t.sameRead(c.shown, c.read));
       else if (c.outcome === "different_number")
         add("same_company", "red_flag", t.differentNumber(c.shown, c.asked));
