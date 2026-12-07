@@ -344,6 +344,22 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     ],
     guide: "united-arab-emirates",
     mode: "guided",
+    // A Dubai trade licence number: 5 to 7 digits (Emirates Investment Bank 107585, Emaar Development 543667,
+    // in offer documents). As for Kuwait, a short number counts only at the end of the message: after a colon,
+    // after "licence" or "number", or on its own, never from inside a name.
+    companyNumbers: [
+      {
+        label: {
+          en: "trade licence number (5 to 7 digits)",
+          bn: "ট্রেড লাইসেন্স নম্বর (৫ থেকে ৭ সংখ্যা)",
+        },
+        find: /(?:^|:|\b(?:licen[cs]e|no|number)\b\.?|লাইসেন্স|নম্বর|নং)\s*\d{5,7}\s*$/i,
+        normalise: (raw) => {
+          const d = raw.replace(/\D/g, "");
+          return /^\d{5,7}$/.test(d) ? d : undefined;
+        },
+      },
+    ],
     official: [
       // Abu Dhabi's Tahaqaq licence check (tamm.abudhabi/wb/ded/tahaqaq) now redirects to a UAE PASS login
       // (seen from Bangladesh, 5 Dec 2026): a worker abroad can't use it, so it is in the fallback, not here.

@@ -18,6 +18,16 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-07 · Employer check: a Dubai trade licence number typed in the chat is kept for the screenshot · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon asked to start the UAE screenshot tests, after Saudi Arabia and Kuwait passed. The UAE had no company-number format, so "Check this UAE company: 107585" saved no number to compare the screenshot with.
+- **Done:** The UAE's catalogue entry has a company-number format: the Dubai trade licence number, 5 to 7 digits (Emirates Investment Bank 107585, from Dubai Islamic Bank's shareholder circular; Emaar Development 543667, from its offer document). As for Kuwait, it counts only at the end of the message: after a colon, after "licence", "license", "no." or "number" (লাইসেন্স, নম্বর, নং), or on its own.
+- **Where:** `navigator-bot/src/verify/catalog.ts`; tests in `test/docs/evidence.test.ts`.
+- **Checked by:** 496 tests pass, typecheck and lint clean. Invest in Dubai's licence search (app.invest.dubai.ae/search-license) answers our server with Akamai's 403 (7 Dec), so its form, results and status words are still unseen.
+- **Open:** Angkon to open the page in a browser (solving hCaptcha themselves), send screenshots of the form and of 107585's result, and run the WhatsApp tests. Then fix the steps and the good result. Abu Dhabi and free-zone licences are not covered by this page.
+
+---
+
 ## 2026-12-07 · Kuwait screenshot check passes on WhatsApp · agent for Angkon-Dutta-Joy
 
 - **Why:** to record the Kuwait test results.

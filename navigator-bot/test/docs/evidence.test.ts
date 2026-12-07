@@ -118,6 +118,18 @@ const ids = (a: { checks: { id: string; outcome: string }[] }) =>
   Object.fromEntries(a.checks.map((c) => [c.id, c.outcome]));
 const opts = () => ({ service: verifier(), catalog: CATALOG, lang: "en" as const });
 
+describe("a Dubai trade licence number in the chat", () => {
+  const formats = REAL_CATALOG.find((c) => c.id === "ae")?.companyNumbers ?? [];
+  it("is taken after a colon, after licence or number, or on its own; never from inside a name", () => {
+    expect(findNumber("Check this UAE company: 107585", formats)).toBe("107585");
+    expect(findNumber("check company dubai licence 543667", formats)).toBe("543667");
+    expect(findNumber("1455636", formats)).toBe("1455636");
+    expect(findNumber("Check this UAE company: Star 2000 General Trading", formats)).toBeUndefined();
+    expect(findNumber("Check this UAE company: 1234", formats)).toBeUndefined();
+    expect(findNumber("Check this UAE company: 12345678", formats)).toBeUndefined();
+  });
+});
+
 describe("Kuwait's CR number in the chat", () => {
   const formats = REAL_CATALOG.find((c) => c.id === "kw")?.companyNumbers ?? [];
   it("is taken after a colon, after CR or number, or on its own; never from inside a name", () => {
