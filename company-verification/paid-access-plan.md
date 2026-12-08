@@ -336,7 +336,7 @@ None is in the 2026 top 20 in `hard-countries.md`.
 
 ## Decisions needed
 
-1. Approve up to USD 3,285 (BDT 4.10 lakh) for the paid sources in the top 15 destinations: Saudi Arabia (first 90 days), Italy, Portugal and Mauritius. If Wathq confirms Basic first, Basic is bought instead (USD 2,058 for a full year of all four); otherwise the rest of the Saudi year comes back for decision.
+1. Approve up to USD 3,285 (BDT 4.10 lakh) for the paid sources in the top 15 destinations: Saudi Arabia (first 90 days), Italy, Portugal and Mauritius. If Wathq confirms Basic first, Basic is bought instead (USD 2,058 for a full year of all four); otherwise the rest of the Saudi year comes back for decision. If no Saudi account is possible, the Saudi money is not spent.
 2. Malaysia: every check automatic (USD 4,424 a year), flagged cases only (USD 1,092), or wait until recruitment volume returns?
 3. Who at BRAC signs agreements, holds accounts and approves payments?
 4. Approve looking for a partner in Saudi Arabia to hold a Wathq account, only after Wathq agrees in writing. Does BRAC have contacts there?
