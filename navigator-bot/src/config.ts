@@ -97,7 +97,23 @@ const schema = z.object({
   DOC_READING: flag(true),
   DOC_MODEL: optionalText, // a vision model; default LLM_SMALL_MODEL
   DOC_MAX_MB: int(10, 1),
+
+  // Voice notes (src/voice): transcribed by an audio model, then answered as typed text. On when the AI is
+  // connected; off = VOICE_NOTES=off.
+  VOICE_NOTES: flag(true),
+  VOICE_MODEL: optionalText, // an OpenRouter model that takes audio input; default DEFAULT_VOICE_MODEL
+  VOICE_MAX_MB: int(5, 1),
+  VOICE_MAX_SECONDS: int(120, 5),
 });
+
+/**
+ * Gemini Flash-Lite through OpenRouter: takes Ogg/Opus voice notes as they come from WhatsApp and Telegram,
+ * and costs about $0.002 a minute of speech (docs/AI.md, Voice notes).
+ */
+export const DEFAULT_VOICE_MODEL = "google/gemini-3.5-flash-lite";
+
+/** An OpenRouter model id: "provider/model", optionally with a ":variant" (e.g. ":free"). */
+const MODEL_ID = /^~?[a-z0-9][\w.-]*\/[\w.-]+(?::[\w.-]+)?$/i;
 
 export type Env = z.infer<typeof schema>;
 
@@ -145,6 +161,8 @@ export interface Config {
   sentry: { dsn: string | undefined; environment: string };
   /** Reading photos, screenshots and PDFs (src/docs). */
   docs: { enabled: boolean; model: string; maxBytes: number };
+  /** Transcribing voice notes (src/voice). */
+  voice: { enabled: boolean; model: string; maxBytes: number; maxSeconds: number };
   /** The employer check: "check company" looks the employer up in official registers. */
   employerCheck: { enabled: boolean };
   /** The visa check: "check visa" in the chat, and /api/v1/visa/* when API keys are set. */
@@ -178,6 +196,12 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
 
   if (e.OPENROUTER_API_KEY && !e.LLM_MODEL) {
     throw new ConfigError("With OPENROUTER_API_KEY set, LLM_MODEL must name the OpenRouter model to use.");
+  }
+
+  if (e.VOICE_MODEL && !MODEL_ID.test(e.VOICE_MODEL)) {
+    throw new ConfigError(
+      `VOICE_MODEL must be an OpenRouter model id that takes audio, like ${DEFAULT_VOICE_MODEL}.`,
+    );
   }
 
   const appSecret = e.WHATSAPP_APP_SECRET ?? e.META_APP_SECRET;
@@ -250,6 +274,12 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
       enabled: e.DOC_READING && Boolean(e.OPENROUTER_API_KEY),
       model: e.DOC_MODEL ?? e.LLM_SMALL_MODEL ?? e.LLM_MODEL ?? "",
       maxBytes: e.DOC_MAX_MB * 1024 * 1024,
+    },
+    voice: {
+      enabled: e.VOICE_NOTES && Boolean(e.OPENROUTER_API_KEY),
+      model: e.VOICE_MODEL ?? DEFAULT_VOICE_MODEL,
+      maxBytes: e.VOICE_MAX_MB * 1024 * 1024,
+      maxSeconds: e.VOICE_MAX_SECONDS,
     },
     employerCheck: { enabled: e.EMPLOYER_CHECK },
     visaCheck: { enabled: e.VISA_CHECK },

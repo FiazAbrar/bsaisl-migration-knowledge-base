@@ -17,6 +17,8 @@ import { readableType } from "../docs/reader.ts";
 import type { Inbox } from "../memory/inbox.ts";
 import { type Channel, userKey } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
+import type { IncomingAudio } from "../voice/flow.ts";
+import { audioType } from "../voice/transcriber.ts";
 
 export interface HandlerDeps {
   conversation: Conversation;
@@ -63,22 +65,60 @@ export function readableFile(a: Attachment): IncomingFile | undefined {
 }
 
 /**
+ * A voice note or audio file (WhatsApp "audio/ogg; codecs=opus", Telegram voice "audio/ogg", Telegram audio
+ * MP3 or M4A, also when sent as a document). `durationS` comes from the channel's own message where it says
+ * (Telegram's `voice.duration` / `audio.duration`). The audio is downloaded only when it is transcribed.
+ */
+export function audioFile(a: Attachment, durationS?: number): IncomingAudio | undefined {
+  const mime = a.mimeType?.toLowerCase();
+  if (a.type !== "audio" && !(a.type === "file" && mime?.startsWith("audio/"))) return undefined;
+  const { data, fetchData } = a;
+  if (!fetchData && !data) return undefined;
+  return {
+    // A voice note without a type is Telegram's or WhatsApp's own: Ogg/Opus.
+    mediaType: mime ? audioType(mime) : "audio/ogg",
+    ...(a.size !== undefined ? { size: a.size } : {}),
+    ...(durationS !== undefined ? { durationS } : {}),
+    fetch: async () => {
+      const raw = fetchData ? await fetchData() : data;
+      if (raw instanceof Blob) return new Uint8Array(await raw.arrayBuffer());
+      if (raw instanceof ArrayBuffer) return new Uint8Array(raw);
+      if (raw) return new Uint8Array(raw.buffer, raw.byteOffset, raw.byteLength);
+      throw new Error("The attachment has no data");
+    },
+  };
+}
+
+/** Telegram says how long a voice message or audio file is; WhatsApp doesn't. */
+function durationOf(raw: unknown): number | undefined {
+  const r = raw as { voice?: { duration?: unknown }; audio?: { duration?: unknown } } | null | undefined;
+  const d = r?.voice?.duration ?? r?.audio?.duration;
+  return typeof d === "number" && Number.isFinite(d) ? d : undefined;
+}
+
+/**
  * What the person sent, as the conversation sees it. A readable photo or PDF becomes a "file" (the first one,
- * if several came together), with any typed text as its caption.
+ * if several came together), with any typed text as its caption. Otherwise voice notes become "voice", with
+ * any typed text kept alongside.
  */
 export function toIncoming(
   channel: Channel,
   key: string,
-  messages: readonly Pick<Message, "text" | "attachments">[],
+  messages: readonly (Pick<Message, "text" | "attachments"> & { raw?: unknown })[],
   ipKey?: string,
 ): IncomingMessage {
   const texts = messages.map((m) => m.text.trim()).filter((t) => t && !isPlaceholder(t));
   const base = { channel, userKey: key, ...(ipKey ? { ipKey } : {}) };
+  const typed = texts.length ? { text: texts.join("\n") } : {};
   const file = messages
     .flatMap((m) => m.attachments ?? [])
     .map(readableFile)
     .find((f) => f !== undefined);
-  if (file) return { ...base, kind: "file", file, ...(texts.length ? { text: texts.join("\n") } : {}) };
+  if (file) return { ...base, kind: "file", file, ...typed };
+  const audio = messages.flatMap((m) =>
+    (m.attachments ?? []).map((a) => audioFile(a, durationOf(m.raw))).filter((a) => a !== undefined),
+  );
+  if (audio.length) return { ...base, kind: "voice", audio, ...typed };
   if (texts.length === 0) return { ...base, kind: "other" };
   return { ...base, kind: "text", text: texts.join("\n") };
 }

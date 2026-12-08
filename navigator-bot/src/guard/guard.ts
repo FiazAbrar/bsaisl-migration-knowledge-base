@@ -13,6 +13,7 @@
  * - Web, all visitors together: GUARD_WEB_ALL_PER_MINUTE 200 [60].
  * - "reset" and "delete my data": GUARD_COMMANDS_PER_MINUTE 30, never counted toward the daily limit.
  * - Employer checks (each one calls outside registers): GUARD_CHECKS_PER_DAY 10 per person.
+ * - Voice messages transcribed (each one goes to the audio model): GUARD_VOICE_PER_DAY 30 [20] per person.
  * - AI spending per channel per day (USD): BUDGET_WEB_USD 3, BUDGET_WHATSAPP_USD 10, BUDGET_TELEGRAM_USD 3.
  *   When one channel's budget is spent only that channel pauses.
  *
@@ -43,6 +44,7 @@ export const DEFAULT_LIMITS = {
   GUARD_WEB_ALL_PER_MINUTE: 200,
   GUARD_COMMANDS_PER_MINUTE: 30,
   GUARD_CHECKS_PER_DAY: 10,
+  GUARD_VOICE_PER_DAY: 30,
   BUDGET_WEB_USD: 3,
   BUDGET_WHATSAPP_USD: 10,
   BUDGET_TELEGRAM_USD: 3,
@@ -156,7 +158,23 @@ export class Guard {
 
   /** Give back an employer check that couldn't be done (the register was down), so it doesn't count. */
   async refundEmployerCheck(channel: Channel, user: string): Promise<void> {
-    const key = `${channel}:chk:${user}:${DAY}:${bucket(DAY, this.now())}`;
+    await this.refundDaily(`${channel}:chk:${user}`);
+  }
+
+  /** Before transcribing one voice message, which goes to the audio model: a per-person daily limit. */
+  async voice(channel: Channel, user: string): Promise<Decision> {
+    return this.apply([
+      { key: `${channel}:voice:${user}`, windowS: DAY, limit: limit("GUARD_VOICE_PER_DAY"), reason: "day" },
+    ]);
+  }
+
+  /** Give back a voice message that couldn't be downloaded or transcribed, so it doesn't count. */
+  async refundVoice(channel: Channel, user: string): Promise<void> {
+    await this.refundDaily(`${channel}:voice:${user}`);
+  }
+
+  private async refundDaily(rule: string): Promise<void> {
+    const key = `${rule}:${DAY}:${bucket(DAY, this.now())}`;
     await this.db
       .update(guardCounts)
       .set({ n: sql`greatest(${guardCounts.n} - 1, 0)` })
