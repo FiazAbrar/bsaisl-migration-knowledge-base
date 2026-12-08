@@ -17,21 +17,23 @@ Terms used throughout:
 
 ## The ask
 
-- **Budget:** approve USD 7,709 (BDT 9.63 lakh, Bangladeshi taka; 1 lakh = 100,000) for the pilot. It pays for one year in Malaysia, Mauritius, Italy and Portugal, and for the first 90 days in Saudi Arabia.
-  - It includes Saudi and Mauritian VAT. It leaves out Italian and Portuguese VAT, any Malaysian service tax, bank and card fees, and partner fees.
-  - Malaysia is USD 4,424 of it (57%): every Malaysian check made automatic, at an assumed 100 a month. A cheaper choice is to pay only for the cases a person flags (USD 1,092); the pilot is then USD 4,377 (BDT 5.47 lakh).
-  - The rest of the Saudi year comes back for decision after the 90 days. Full-year total: USD 16,909 on prepaid plans (360 days), or USD 9,089 if the last 270 days move to Wathq's Basic package (if still sold; price to confirm). If Wathq confirms Basic before the first plan is bought, the pilot buys Basic instead: USD 6,482 for the full year.
-- **Partners:** approve looking for a partner in Saudi Arabia (with a Saudi ID or Iqama, the residence permit) and one in South Korea to hold an account for BRAC, under a written agreement, but only if Wathq, and for Korea the tax service's data office, first confirms in writing that such an account may serve BRAC's bot.
+- **Priority:** money is limited, so the top 15 destinations (by Bangladeshi workers, OEP 2026) come first, and the rest only when money or volume allows. Of the top 15, five are already automatic (Singapore, Maldives, Jordan, Serbia, Cambodia); four have a paid route (Saudi Arabia, Italy, Portugal, Mauritius); four need only permission (Qatar, Kuwait, UAE, Iraq); Laos (recruitment suspended) and Lebanon (no usable register) have nothing to buy.
+- **Budget, top 15:** approve USD 3,285 (BDT 4.10 lakh, Bangladeshi taka; 1 lakh = 100,000): one year of Italy, Portugal and Mauritius, and the first 90 days of Saudi Arabia.
+  - It includes Saudi and Mauritian VAT. It leaves out Italian and Portuguese VAT, bank and card fees, and partner fees.
+  - Saudi Arabia is USD 3,067 of it, one 90-day prepaid plan. If Wathq confirms its Basic package (billed for what is used) before the plan is bought, Basic is bought instead: USD 2,058 for a full year of all four.
+  - The rest of the Saudi year comes back for decision after the 90 days. Year-1 total for the four: USD 12,485 on prepaid plans (USD 9,200 more), or USD 4,665 if the last 270 days move to Basic (USD 1,380 more; if still sold, price to confirm).
+- **Malaysia, a separate choice:** no 2026 rank, because recruitment is only reopening. Either every Malaysian check automatic (USD 4,424, BDT 5.53 lakh, a year), only the cases a person flags (USD 1,092), or wait until recruitment volume returns and keep the screenshot check. With Malaysia the budget is USD 7,709 (BDT 9.63 lakh), or USD 4,377 (BDT 5.47 lakh) with flagged cases only.
+- **Partners:** approve looking for a partner in Saudi Arabia (with a Saudi ID or Iqama, the residence permit) to hold a Wathq account for BRAC, under a written agreement, but only if Wathq first confirms in writing that such an account may serve BRAC's bot. South Korea (outside the top 15) can follow the same way later, once the tax service's data office says yes.
 - **Requests:** approve sending the requests and applications under Timeline in BRAC's name.
 - **Signatory:** name one person at BRAC to sign data agreements, hold vendor accounts and approve each payment.
-- **Legal review:** of the Wathq, SSM Search (Infomina) and MNS terms before BRAC signs or pays, and advice on Russia.
+- **Legal review:** of the Wathq and MNS terms (and SSM Search's, from Infomina, if Malaysia is chosen) before BRAC signs or pays, and advice on Russia.
 - **Payment:** a BRAC card that can pay in Mauritian rupees, and a way to pay a Saudi bank transfer or SADAD bill (Saudi bill payment).
 - **Russia:** whether the bot may query Russia's tax-service register automatically, and whether BRAC may ever pay the Russian treasury. Belarus's tax register was switched on 5 Dec on the team's internal go-ahead on sanctions; please confirm or reverse that with this decision.
 - **Unchanged rule:** we never solve or bypass a CAPTCHA, nor pay anyone to.
 
 Nothing is sent, applied for or paid in BRAC's name until these are approved. Our own tests (Timeline, step 0) need no approval.
 
-**What approval changes for workers:** checks become automatic in Saudi Arabia (for the first 90 days, then as decided), Malaysia, Mauritius, Italy and Portugal, instead of a screenshot check or general advice. The free applications add company status in the UK, name search in Japan and, with a partner, automatic checks in South Korea. **If not approved:** the bot keeps its screenshot checks and advice in those countries; the 13 automatic countries are not affected. **Report back:** we report use, cost and replies to management after the first Saudi 90 days.
+**What approval changes for workers:** checks become automatic in Saudi Arabia (for the first 90 days, then as decided), Mauritius, Italy and Portugal (and Malaysia, if chosen), instead of a screenshot check or general advice. The free applications add company status in the UK, name search in Japan and, with a partner, automatic checks in South Korea. **If not approved:** the bot keeps its screenshot checks and advice in those countries; the 13 automatic countries are not affected. **Report back:** we report use, cost and replies to management after the first Saudi 90 days.
 
 ## Where we stand
 
@@ -276,7 +278,9 @@ None is in the 2026 top 20 in `hard-countries.md`.
 - Saudi prices include 15% VAT. Mauritius prices include VAT. Italy and Portugal are shown before VAT. Whether Malaysian service tax applies is unknown.
 - Health checks on paid sources cost nothing: they use a free call where one exists (Wathq's status call) and otherwise watch the errors on real checks, with no paid test calls.
 
-**Pilot: USD 7,709 (BDT 9.63 lakh).** One year everywhere except Saudi Arabia, which is costed for its first 90 days.
+**Top 15 first: USD 3,285 (BDT 4.10 lakh).** Saudi Arabia 3,067 + Italy 59 + Portugal 78 + Mauritius 81 = 3,285. With Basic from the start: 1,840 + 59 + 78 + 81 = USD 2,058 (BDT 2.57 lakh). Rest of the Saudi year: 3,285 + 9,200 = USD 12,485 (BDT 15.6 lakh) prepaid, or 3,285 + 1,380 = USD 4,665 (BDT 5.83 lakh) on Basic. At scale: 12,267 + 320 + 391 + 81 = USD 13,059 (BDT 16.3 lakh) a year, or USD 9,992 (BDT 12.5 lakh) with Basic.
+
+**With Malaysia: USD 7,709 (BDT 9.63 lakh).** One year everywhere except Saudi Arabia, which is costed for its first 90 days.
 - Saudi Arabia, Wathq: USD 3,067. One 90-day prepaid plan: SAR 10,000 + 15% = SAR 11,500.
 - Malaysia, SSM Search: USD 4,424. 1,200 checks × 15.40 = 18,480 points; minus the plan's 1,165 = 17,315 extra points at RM 1 each (to confirm); plus the RM 1,088 plan = RM 18,403.
 - Mauritius, MNS Mini 25: USD 81 (MUR 3,800, paid in rupees).
@@ -321,12 +325,10 @@ None is in the 2026 top 20 in `hard-countries.md`.
 
 0. **Now, before approval (our own tests, no cost):** one WhatsApp check each for the Maldives (does its register refuse our server?), the UK, Japan, and the eight screenshot countries not yet tried. Test from our server: Dubai Pulse.
 1. **Week 1 after approval:**
-   - Apply: Companies House key, NTA Web-API ID, OpenCorporates licence.
-   - Send: draft 1 (Qatar).
-   - Update, then send: draft 2 (Wathq: new questions), draft 6 (MNS: address and questions), draft 7 (SSM e-Info: contact form, API name).
-   - Write and send: Infomina and MyData SSM (Malaysia), The KYB and Lean Technologies (Saudi Arabia), the NTS data office (South Korea), Oman, Bahrain, Iraq, OpenAPI, InfoCamere.
+   - Top 15 first. Send: draft 1 (Qatar). Update, then send: draft 2 (Wathq: new questions), draft 6 (MNS: address and questions). Write and send: The KYB and Lean Technologies (Saudi Arabia), Iraq, OpenAPI, InfoCamere.
+   - The rest, which cost nothing but time. Apply: Companies House key, NTA Web-API ID, OpenCorporates licence. Write and send: the NTS data office (South Korea), Oman, Bahrain. If Malaysia is chosen: update and send draft 7 (SSM e-Info: contact form, API name), and write to Infomina and MyData SSM.
    - Ask BRAC's lawyers to review the Wathq, Infomina and MNS terms, and to advise on Russia.
-2. **Weeks 2–4:** send draft 3 (Maldives), changed if the test shows the register refuses our server. If Dubai Pulse answered our server, send its permission request. BRAC's signatory asks the Kuwait labour wing to approach MOCI. Get answers from Wathq, Infomina, MNS, OpenAPI and the NTS data office; look for the Saudi and Korean partners only where the answer allows it. Find addresses for drafts 4, 4a, 4b, 5 and 8, and send them.
+2. **Weeks 2–4:** send draft 3 (Maldives), changed if the test shows the register refuses our server. If Dubai Pulse answered our server, send its permission request. BRAC's signatory asks the Kuwait labour wing to approach MOCI. Get answers from Wathq, Infomina, MNS, OpenAPI and the NTS data office; look for the Saudi partner only where the answer allows it (the Korean one later, the same way). Find addresses for drafts 4, 4a, 4b, 5 and 8, and send them.
 3. **Month 2:** build what the answers allow, each switched off until its permission arrives: OpenAPI (Italy, Portugal), Companies House (UK), the NTA Web-API (Japan), and Wathq on its 30 free trial queries once an account holder is in place (the trial needs a Wathq account, which needs a Saudi ID or Iqama).
 4. **Month 3:** as each written permission arrives, pay for that plan and switch the source on. MNS (Mauritius) and SSM Search (Malaysia) are built only after their approval and purchase, because their APIs open only after payment (SSM Search's only with the PRO PLUS plan). The NTS API (Korea) is built once a partner holds the key.
 5. **After the Saudi 90 days:** report use, cost and replies to management, with the Saudi full-year choice.
@@ -334,9 +336,10 @@ None is in the 2026 top 20 in `hard-countries.md`.
 
 ## Decisions needed
 
-1. Approve the pilot: USD 7,709 (BDT 9.63 lakh) with every Malaysian check automatic, or USD 4,377 (BDT 5.47 lakh) with Malaysia's flagged cases only. Saudi Arabia is covered for 90 days; the rest of the Saudi year comes back for decision.
-2. Who at BRAC signs agreements, holds accounts and approves payments?
-3. Approve looking for partners in Saudi Arabia and South Korea to hold an account, only after the providers agree in writing. Does BRAC have contacts there?
-4. May we send the requests in BRAC's name?
-5. Legal review of the Wathq, SSM Search and MNS terms and advice on Russia, and a way to pay in Mauritian rupees and by Saudi bank transfer or SADAD.
-6. Russia: may the bot query Russia's tax-service register automatically, and may BRAC ever pay the Russian treasury?
+1. Approve USD 3,285 (BDT 4.10 lakh) for the paid sources in the top 15 destinations: Saudi Arabia (first 90 days), Italy, Portugal and Mauritius. The rest of the Saudi year comes back for decision.
+2. Malaysia: every check automatic (USD 4,424 a year), flagged cases only (USD 1,092), or wait until recruitment volume returns?
+3. Who at BRAC signs agreements, holds accounts and approves payments?
+4. Approve looking for a partner in Saudi Arabia to hold a Wathq account, only after Wathq agrees in writing. Does BRAC have contacts there?
+5. May we send the requests in BRAC's name?
+6. Legal review of the Wathq and MNS terms (and SSM Search's, if Malaysia is chosen), and a way to pay in Mauritian rupees and by Saudi bank transfer or SADAD.
+7. Russia: may the bot query Russia's tax-service register automatically, and may BRAC ever pay the Russian treasury? And confirm or reverse the Belarus go-ahead.
