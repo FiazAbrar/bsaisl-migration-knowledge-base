@@ -41,7 +41,7 @@ Research of 4 Dec 2026. Seven agents researched the 48 countries in the sheet, i
 
 ### Paid official APIs (A$)
 
-- **Saudi Arabia:** Wathq API, by commercial registration (CR) or unified number only, no name search. Prepaid plans start at SAR 5,000 plus VAT, with a 100-inquiry free trial. Sign-up needs a Saudi ID or Iqama, so a partner in Saudi Arabia must hold the account. The developer portal only opens from Saudi IP addresses.
+- **Saudi Arabia:** Wathq API, by commercial registration (CR) or unified number only, no name search. Prepaid plans start at SAR 5,000 plus VAT, with a free trial (30 queries in 30 days on 8 Dec). Sign-up needs a Saudi ID or Iqama, so a partner in Saudi Arabia must hold the account. The developer portal only opens from Saudi IP addresses.
 - **South Africa:** CIPC Companies API. Access must be approved by CIPC; from search snippets only, R1,200, R6,000 or R198,000 a year after a free 100-call sandbox. Ask Data@cipc.co.za whether a Bangladeshi organisation can sign up.
 - **Malaysia:** SSM e-Info "Corporate Integration Data" API, price on enquiry only. Single profiles cost RM15.40.
 
@@ -56,7 +56,7 @@ Research of 4 Dec 2026. Seven agents researched the 48 countries in the sheet, i
 - **Kyrgyzstan:** `record.minjust.gov.kg/register/api/v1/record`, by tax number or a Russian name word. States: REGISTERED, REREGISTERED, LIQUIDATED.
 - **Fiji:** the JSON behind the registry's "Buy Information" search, by name or number. FIJI AIRWAYS SERVICES came back ACTIVE. The terms forbid reproducing content without approval: email the Registrar first.
 - **Germany:** individual lookups are allowed, up to 60 an hour; systematic copying is forbidden. No API. It timed out from here: test from Render.
-- **Abu Dhabi (UAE):** the TAMM Tahaqaq JSON endpoint, by licence number, no CAPTCHA, but it needs the page's session token. Not tested (see Decisions).
+- **Abu Dhabi (UAE):** the TAMM Tahaqaq JSON endpoint, by licence number, no CAPTCHA, but it needs the page's session token. Not tested (see Decisions). Update 8 Dec: by 5 Dec it redirects to a UAE PASS login (`captcha-inventory.md`), so there is no route now.
 - **Qatar Financial Centre only:** the QFC register works by form post, but it covers only QFC firms and its terms bar storing results.
 - **Iraq, Kurdistan Region only:** public JSON that confirms a trade name exists, nothing more.
 

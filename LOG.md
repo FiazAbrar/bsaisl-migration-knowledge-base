@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-08 · Employer check: paid-access and permission plan rewritten, checked twice blind · agent for Angkon-Dutta-Joy
+
+- **Done:** `company-verification/paid-access-plan.md` rewritten as a proposal to BRAC management: per country, what is live now, the paid API or permission needed, cost, who acts, fallback; budget (pilot USD 7,709 with Saudi Arabia for 90 days, USD 16,909 with a full Saudi year, USD 6,482 if Wathq Basic is still sold; scale USD 35,252 a year), rules, timeline and decisions. New `paid-access-sources.md` traces every price, limit, address and rule to a file line or a live page read on 8 Dec. Draft 1 (Qatar) now also asks about MOCI's Business Map. `hard-countries.md` and `automation-research.md` brought in line (Saudi: Nafath login and 700 unified number; Abu Dhabi Tahaqaq behind UAE PASS, no route; Malaysia: SSM Search's published price; Portugal: only someone in Portugal can open the record; Wathq trial is 30 queries).
+- **Where:** `company-verification/paid-access-plan.md`, `paid-access-sources.md`, `email-drafts.md`, `hard-countries.md`, `automation-research.md`.
+- **Checked by:** two independent blind checkers who hadn't seen the research, each re-reading the live pages (Wathq from a Saudi location, SSM Search, MNS, OpenAPI, data.go.kr, NTA, Companies House, OpenCorporates) and every cited file line and sum. Check 1 found 13 problems (Saudi costed for 90 days but called a year; 7,709 against 7,710; stale draft questions; missing countries; Korea, Mauritius currency, OpenCorporates eligibility, Wathq cancellation and payment). Check 2 found 18 (the screenshot check runs in 11 countries, not 4; Indonesia, China, Hungary, Spain aren't in the bot; old CR numbers cost SAR 7; Dubai Pulse data last updated 2024; SSM Search's "substitute service" clause and business-owner data; jargon). All fixed; the new facts re-read live on 8 Dec. All sums verified by both.
+- **Open:** not verified by anyone: the OEP 2026 report behind the country ranks (not in the repo), Wathq's Saudi ID rule and SAR 2 conversion price, Portugal's €25, CIPC prices, Dubai Pulse (times out from Dhaka). Management decisions listed at the end of the plan. Screenshot checks for Italy, Laos, Mauritius, Russia, Malaysia, South Korea, Oman and Bahrain not yet tested on WhatsApp.
+
 ## 2026-12-08 · Bot: voice notes are written down and answered as if typed · agent for Angkon-Dutta-Joy
 
 - **Why:** many people who want to work abroad can't type well; a voice note got "please send text".

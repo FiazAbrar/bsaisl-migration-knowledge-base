@@ -30,9 +30,9 @@ Paid and permission-based routes for the rest: `paid-access-plan.md`.
 The bot answers these with the official page and steps (`needs_your_step`), then **reads the person's screenshot** (built 5 Dec): the person searches the official page and solves any CAPTCHA themselves, sends a screenshot, and the bot checks the website, the status, and that it is the company asked about. No CAPTCHA is touched by us. Since 7 Dec, a Saudi unified or CR number typed in the chat ("Check this Saudi company: 7001234567") is kept for that comparison. Tested on WhatsApp with real screenshots on 7 Dec: Saudi Arabia (ZATCA: same company, wrong company 🚩, Arabic name, error page, Google page) and Kuwait (MOCI: same company, wrong company 🚩 with a court-order warning, by name) and the UAE (Invest in Dubai: same number now asks to check the name, other number 🚩, other name 🚩). All three Gulf hard countries pass.
 
 - **Saudi Arabia** (No. 1)
-  - **Blocker:** the Ministry of Commerce search has an image CAPTCHA. The paid Wathq API needs an account holder with a Saudi ID or Iqama and searches by CR number only. BMET letters carry no CR number.
-  - **Needs:** a Saudi partner to hold a Wathq account (prepaid plan from SAR 5,000; 30 free trial queries), and a way to get the CR number (ask agencies to give it).
-  - **Who:** BRAC, through a Saudi partner. Ask sales@wathq.sa about non-profit access (email 2).
+  - **Blocker:** the Ministry of Commerce search needs a Nafath login (Saudi ID or Iqama). The paid Wathq API needs an account holder with a Saudi ID or Iqama and searches by number only, never by name: active companies only by the unified number (starts with 700). BMET letters carry no CR or unified number.
+  - **Needs:** a Saudi partner to hold a Wathq account (prepaid plan from SAR 5,000; 30 free trial queries), Wathq's consent to show results to workers, and a way to get the unified number (ask agencies to give it). Costs and questions: `paid-access-plan.md`.
+  - **Who:** BRAC, through a Saudi partner. Ask sales@wathq.sa (email 2, to be rewritten first: see `paid-access-plan.md`).
 - **Qatar** (No. 3)
   - **Blocker:** the MOCI register needs a Qatari ID login and the company's consent.
   - **Needs:** a data-access agreement with MOCI (email 1).
@@ -42,17 +42,17 @@ The bot answers these with the official page and steps (`needs_your_step`), then
   - **Needs:** data access from MOCI. We have no contact address yet.
   - **Who:** BRAC, through the Bangladesh embassy labour wing in Kuwait.
 - **UAE** (No. 6)
-  - **Blocker:** the Dubai search has hCaptcha, and the federal register needs a UAE Pass login. Screenshot reading works (tested 7 Dec); the page opens in a browser in Bangladesh. One licence number can belong to several companies (mainland and free zones), so the bot also checks the name. The Abu Dhabi Tahaqaq licence check has no CAPTCHA but needs a session token.
-  - **Needs:** permission from Abu Dhabi (TAMM) to use Tahaqaq. That covers Abu Dhabi licences only.
-  - **Who:** the Abu Dhabi Department of Economic Development.
+  - **Blocker:** the Dubai search has hCaptcha, and the federal register needs a UAE Pass login. Screenshot reading works (tested 7 Dec); the page opens in a browser in Bangladesh. One licence number can belong to several companies (mainland and free zones), so the bot also checks the name. Abu Dhabi's Tahaqaq licence check redirected to a UAE PASS login by 5 Dec, so there is no Abu Dhabi route now.
+  - **Needs:** for Dubai mainland, a test of Dubai Pulse's open licence dataset from our server, then its permission request (`paid-access-plan.md`).
+  - **Who:** us.
 - **Italy** (No. 8)
   - **Blocker:** Registro Imprese has invisible reCAPTCHA; only InfoCamere's paid service is open to programs.
   - **Needs:** a decision on paying for it (price unknown). Low volume, so screenshot reading is enough for now.
   - **Who:** BRAC.
 - **Portugal** (No. 9)
   - **Blocker:** the public search has reCAPTCHA. The *certidão permanente* (the official company record) opens only with the company's access code.
-  - **Needs:** the agency to give the worker the access code. The bot can then guide the worker to open the record.
-  - **Who:** the agencies.
+  - **Needs:** the agency to give the worker the access code. The register site refuses connections from Bangladesh, so someone in Portugal must open the record (`captcha-inventory.md`).
+  - **Who:** the agencies, and a contact in Portugal.
 - **Laos** (No. 12)
   - **Blocker:** the ministry's data service is for state agencies only. Recruitment of Bangladeshis is suspended to the end of 2026.
   - **Needs:** nothing now; the route is closed.
@@ -70,9 +70,9 @@ The bot answers these with the official page and steps (`needs_your_step`), then
   - **Needs:** a sanctions decision first (as for Belarus), then FNS's position.
   - **Who:** BRAC.
 - **Malaysia** (reopening)
-  - **Blocker:** SSM e-Search has reCAPTCHA; SSM's data service for programs is paid (price on request).
-  - **Needs:** a quote from SSM, and a decision to pay.
-  - **Who:** BRAC (email 7).
+  - **Blocker:** SSM e-Search has reCAPTCHA. SSM's own data service for programs is paid, price on request. SSM Search (Infomina, certified by SSM) has a published price: RM 1,088 a year, whose 1,165 S-Points cover about 75 profiles at 15.40 each; more points at RM 1 each (to confirm).
+  - **Needs:** Infomina's and SSM's written permission, and a decision to pay (`paid-access-plan.md`).
+  - **Who:** BRAC (email 7, and an email to Infomina).
 
 ## No usable register
 

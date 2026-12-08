@@ -23,6 +23,8 @@ The service checks only whether a company is registered and active. It never sto
 
 Could MOCI give us access to company registration status, for example through an API or a data-sharing agreement? We would look up one company at a time, only when a worker asks, by commercial registration (CR) number or name.
 
+MOCI's Business Map (businessmap.moci.gov.qa) seems to show each company's licence status. May our service look up a company there, one at a time, when a worker asks?
+
 We are glad to follow any conditions you set. Who should we speak to?
 
 Kind regards,
