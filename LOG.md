@@ -18,6 +18,22 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-08 · Bot: voice notes are written down and answered as if typed · agent for Angkon-Dutta-Joy
+
+- **Why:** many people who want to work abroad can't type well; a voice note got "please send text".
+- **Done:**
+  - A WhatsApp voice note (`audio/ogg; codecs=opus`), Telegram voice message (`audio/ogg`) or audio file (MP3, M4A, AAC, WAV, FLAC) is downloaded, sent to `VOICE_MODEL` (default `google/gemini-3.5-flash-lite`, $0.30 per million audio tokens and $2.50 per million output: about $0.002 a minute) as an AI SDK `file` part, which the OpenRouter provider sends as base64 `input_audio`, format `ogg`. No conversion, no ffmpeg. The `codecs=opus` part is dropped first: the provider refuses a media type with it (read in its source).
+  - The model returns `{ text, language, clear }`: exactly what was said, in the script of the language spoken, never translated or answered, numbers as digits. The reply starts with "🎤 আমি শুনলাম: “…”" (or "🎤 I heard: “…”" for Latin script), then the transcript goes down the same path as typed text: guides, an open employer or visa check, commands. Personal numbers are masked in the echo and the history as for typed text.
+  - Silence or unclear speech, an over-size (5 MB) or over-length (2 min) note, an unplayable type (AMR, WebM), a failed download or model error, and the daily limit each get a short Bangla + English reply. Length comes from Telegram, or for WhatsApp from the Ogg file itself (last page's granule position), before the model is called.
+  - New `GUARD_VOICE_PER_DAY` (default 30) on top of the message limits; failed notes are given back; cost goes to the channel's daily budget. Settings `VOICE_NOTES` (off switch), `VOICE_MODEL` (checked to be an OpenRouter id), `VOICE_MAX_MB`, `VOICE_MAX_SECONDS`.
+  - Privacy notice (`docs/PRIVACY.md` and `web/privacy.html`): voice goes to the AI service to be written down and isn't kept; the text is kept like a typed message.
+- **Where:** `navigator-bot/src/voice/` (new: `transcriber.ts`, `flow.ts`), `src/channels/handler.ts`, `src/conversation/pipeline.ts`, `src/guard/guard.ts`, `src/config.ts`, `src/app.ts`, `.env.example`, `README.md`, `docs/AI.md`, `docs/PRIVACY.md`, `web/privacy.html`; tests `test/voice/voice.test.ts`.
+- **Checked by:** 19 new tests with a fake transcriber (WhatsApp and Telegram attachment shapes, echo + identical handling to the typed message, Bangla echo and masking, unclear, too big, too long from Telegram and from the Ogg file, unsupported type, daily limit and refund, cost, a voice answer inside an open employer check); 516 tests pass, typecheck and biome clean. Live: one transcription of a 15-second Ogg/Opus note (Windows speech, English, through ffmpeg as WhatsApp encodes) was sent; OpenRouter refused it with 402 because the local key has $0.18 left of its $25 limit and audio needs $0.50 of headroom. The request body showed the audio sent as `input_audio`, format `ogg`. The Ogg length reader gave 15.20 s (ffprobe 15.21 s).
+- **Tried and dropped:** using `DOC_MODEL`/`LLM_SMALL_MODEL` for voice (Claude models take no audio); counting voice against `GUARD_CHECKS_PER_DAY` (10 a day is too few for someone who can only speak).
+- **Open:** (1) Raise the OpenRouter key's limit (Angkon), then run one live transcription; the Render key may have the same problem. (2) Test real WhatsApp and Telegram voice notes in Bangla with regional accents (Sylheti, Chittagonian) and Banglish; check company names and numbers come out right. (3) A voice note sent with a photo is not written down (the photo is checked). (4) After a restart, an unanswered voice note is answered "please send text" (the inbox keeps only typed text).
+
+---
+
 ## 2026-12-07 · Employer check health: the Maldives skipped on GitHub, where its register now answers 403 · agent for Angkon-Dutta-Joy
 
 - **Why:** The daily "Employer check health" run failed on 6 and 7 Dec (it passed on 5 Dec). The log (run 47799144614) shows every register OK except the Maldives (mv-mbr): "HTTP 403" in 125 ms, from GitHub's US servers. From Dhaka the same search is found active. The "Bot checks" failure the same day (66820b9) was an import-order lint error, already fixed by 24093da.

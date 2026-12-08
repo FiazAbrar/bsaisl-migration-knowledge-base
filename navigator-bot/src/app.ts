@@ -27,6 +27,8 @@ import { CATALOG } from "./verify/catalog.ts";
 import { createVerifier, refreshBulk, USER_AGENT } from "./verify/index.ts";
 import { createVisaChecker, VISA_CATALOG } from "./visa/index.ts";
 import { AiVisaReader } from "./visa/screenshot.ts";
+import { VoiceFlow } from "./voice/flow.ts";
+import { AiTranscriber } from "./voice/transcriber.ts";
 import { sessionId } from "./web/security.ts";
 
 export interface App {
@@ -131,6 +133,19 @@ export async function buildApp({
         ...(visaReader ? { reader: visaReader } : {}),
       })
     : undefined;
+  // Voice notes, transcribed by an audio model and then answered as if typed.
+  const voiceFlow =
+    config.voice.enabled && config.ai.apiKey
+      ? new VoiceFlow({
+          transcriber: new AiTranscriber({
+            model: openRouterModel(config.ai.apiKey, config.voice.model),
+            timeoutMs: Math.max(config.ai.timeoutMs, 60_000),
+          }),
+          guard,
+          maxBytes: config.voice.maxBytes,
+          maxSeconds: config.voice.maxSeconds,
+        })
+      : undefined;
   const conversation = new Conversation({
     kb: () => kb.current,
     store,
@@ -143,6 +158,7 @@ export async function buildApp({
     ...(checkFlow ? { checkFlow } : {}),
     ...(docFlow ? { docFlow } : {}),
     ...(visaFlow ? { visaFlow } : {}),
+    ...(voiceFlow ? { voiceFlow } : {}),
   });
   const webIps = new WebIpRegistry();
   const handler = new MessageHandler({

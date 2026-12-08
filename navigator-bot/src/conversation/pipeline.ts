@@ -9,6 +9,8 @@
  * A visa check ("check visa", src/conversation/visa-flow.ts) works the same way and comes first; a
  * screenshot sent while its screenshot session is open goes to it (src/visa/screenshot.ts).
  * A photo, screenshot or PDF goes to the document check (src/docs/flow.ts) when it is on.
+ * A voice note is transcribed (src/voice/flow.ts) when voice is on, then answered exactly as if it had been
+ * typed, with a "🎤 I heard: …" echo on top so the person can correct a misheard number or name.
  */
 
 import { evidenceState, openEvidence } from "../docs/evidence.ts";
@@ -18,6 +20,7 @@ import type { KnowledgeBase } from "../kb/index.ts";
 import type { Channel, MemoryStore } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { openVisaEvidence } from "../visa/screenshot.ts";
+import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
 import { type Answerer, countryList, guideName } from "./answerer.ts";
 import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
@@ -32,11 +35,15 @@ export interface IncomingMessage {
   userKey: string;
   /** Web only: the visitor's IP address, hashed. */
   ipKey?: string;
-  /** "file" for a readable photo, screenshot or PDF; "other" for voice notes, stickers and the rest. */
-  kind: "text" | "file" | "other";
-  /** The typed text; for a file, its caption. */
+  /**
+   * "file" for a readable photo, screenshot or PDF; "voice" for voice notes and audio; "other" for stickers,
+   * videos and the rest.
+   */
+  kind: "text" | "file" | "voice" | "other";
+  /** The typed text; for a file, its caption; for voice, anything typed with it. */
   text?: string;
   file?: IncomingFile;
+  audio?: readonly IncomingAudio[];
 }
 
 export interface Reply {
@@ -64,6 +71,8 @@ export interface ConversationDeps {
   docFlow?: DocFlow;
   /** The visa check (only when VISA_CHECK is on). */
   visaFlow?: VisaFlow;
+  /** Transcribing voice notes (only when VOICE_NOTES is on and the AI is connected). */
+  voiceFlow?: VoiceFlow;
 }
 
 export interface HandleOptions {
@@ -91,34 +100,75 @@ export class Conversation {
     const readsFiles = Boolean(this.deps.docFlow || this.deps.visaFlow?.readsScreenshots);
     const sendText = bilingual((m) => (readsFiles ? m.sendTextOrFile : m.sendText));
     if (msg.kind === "file" && msg.file && readsFiles) return this.handleFile(msg, msg.file, opts);
+    if (msg.kind === "voice" && msg.audio?.length && this.deps.voiceFlow)
+      return this.handleVoice(msg, msg.audio, this.deps.voiceFlow, opts);
     if (msg.kind !== "text") return { text: sendText, lang: "bn" };
     const text = cleanText(msg.text ?? "");
     if (!text) return { text: sendText, lang: "bn" };
+    return this.respond(msg, text, opts);
+  }
+
+  /**
+   * A voice note: the abuse limits, then transcribe it (src/voice/flow.ts) and answer the transcript as if it
+   * had been typed. Anything typed with it comes first.
+   */
+  private async handleVoice(
+    msg: IncomingMessage,
+    audio: readonly IncomingAudio[],
+    voice: VoiceFlow,
+    opts: HandleOptions,
+  ): Promise<Reply | null> {
+    const typed = cleanText(msg.text ?? "");
+    const lang = this.replyLang(typed);
+    const decision = await this.deps.guard.check(msg.channel, msg.userKey, msg.ipKey);
+    if (!decision.ok)
+      return decision.notify ? { text: MESSAGES[lang].refusal[decision.reason ?? "minute"], lang } : null;
+    const result = await voice.transcribe({ channel: msg.channel, userKey: msg.userKey, audio });
+    if (!result.ok) return { text: result.text, lang: "bn" };
+    const said = cleanText(result.text);
+    const text = [typed, said].filter(Boolean).join("\n");
+    return this.respond(msg, text, opts, { lang: detectLang(said) });
+  }
+
+  /**
+   * A typed message, or a voice note's transcript (`voice`: already counted against the limits, and its
+   * length checked by the voice flow). A voice reply starts with what was heard, masked as it was used.
+   */
+  private async respond(
+    msg: IncomingMessage,
+    text: string,
+    opts: HandleOptions,
+    voice?: { lang: Lang },
+  ): Promise<Reply | null> {
     const lang = this.replyLang(text);
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
+    const out = <R extends Reply | null>(reply: R, shown: string): R =>
+      reply && voice ? { ...reply, text: `${heard(shown, voice.lang)}\n\n${reply.text}` } : reply;
 
     const command = parseCommand(text);
     if (command) {
       const decision = await guard.command(msg.channel, msg.userKey);
       if (!decision.ok)
-        return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
+        return out(decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null, text);
       if (command === "delete") {
         await store.forget(msg.userKey);
-        return { text: m.deleted, lang };
+        return out({ text: m.deleted, lang }, text);
       }
       if (command === "reset") {
         await store.forget(msg.userKey);
-        return { text: m.reset, lang };
+        return out({ text: m.reset, lang }, text);
       }
       const { isNew } = await store.touch(msg.userKey);
-      return { text: this.welcome(lang, isNew), lang };
+      return out({ text: this.welcome(lang, isNew), lang }, text);
     }
 
-    if (charCount(text) > MAX_CHARS) return { text: m.tooLong, lang };
-
-    const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
-    if (!decision.ok) return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
+    if (!voice) {
+      if (charCount(text) > MAX_CHARS) return { text: m.tooLong, lang };
+      const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
+      if (!decision.ok)
+        return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
+    }
 
     const { user, isNew } = await store.touch(msg.userKey);
     const visa = this.deps.visaFlow;
@@ -141,7 +191,7 @@ export class Conversation {
           answer.text,
           isNew ? m.privacy(this.deps.privacyLink) : "",
         ];
-        return { text: parts.filter(Boolean).join("\n\n"), lang };
+        return out({ text: parts.filter(Boolean).join("\n\n"), lang }, visaText);
       }
       // Not an answer: the visa check has ended (its state is cleared). Carry on as usual.
       user.checkFlow = null;
@@ -168,7 +218,7 @@ export class Conversation {
           answer,
           isNew ? m.privacy(this.deps.privacyLink) : "",
         ];
-        return { text: parts.filter(Boolean).join("\n\n"), lang };
+        return out({ text: parts.filter(Boolean).join("\n\n"), lang }, safeText);
       }
       // Not an answer to the check's question: the check has ended. Answer the message as usual below,
       // masked without the check's exception for company numbers.
@@ -182,7 +232,7 @@ export class Conversation {
         ? MESSAGES[lang].welcomeBack(guideName(kb, current, lang))
         : this.welcome(lang, isNew);
       await store.addTurn(msg.userKey, "bot", reply);
-      return { text: reply, lang };
+      return out({ text: reply, lang }, safeText);
     }
 
     // The guide: one named in this message, else the one chosen earlier (if it still exists).
@@ -207,7 +257,7 @@ export class Conversation {
       if (answer.costUsd) await guard.addCost(msg.channel, answer.costUsd);
     } catch (err) {
       logger.error({ err: describeError(err), channel: msg.channel }, "Answering failed");
-      return { text: m.error, lang, ...(country ? { country } : {}) };
+      return out({ text: m.error, lang, ...(country ? { country } : {}) }, safeText);
     }
 
     const parts = [
@@ -223,7 +273,7 @@ export class Conversation {
         .catch((err) => logger.warn({ err: describeError(err) }, "Updating the profile or summary failed"));
       if (this.deps.defer) this.deps.defer(task);
     }
-    return { text: reply, lang, ...(country ? { country } : {}) };
+    return out({ text: reply, lang, ...(country ? { country } : {}) }, safeText);
   }
 
   /** A photo, screenshot or PDF: the abuse limits, then read and check it (src/docs/flow.ts). */

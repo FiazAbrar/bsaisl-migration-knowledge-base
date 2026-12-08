@@ -29,9 +29,39 @@ Vercel's [AI SDK](https://ai-sdk.dev) (`ai`), which runs the tool loop.
 | `LLM_MODEL` | Answers | `anthropic/claude-sonnet-5.5` | $2 / $10 |
 | `LLM_SMALL_MODEL` | The profile card and the running summary | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
 | `LLM_FALLBACK_MODEL` | Used if the main model fails | empty | |
+| `VOICE_MODEL` | Writing down voice notes | `google/gemini-3.5-flash-lite` (default) | $0.30 audio / $2.50 |
 
-Prices are OpenRouter's list prices on 3 Dec 2026 (`https://openrouter.ai/api/v1/models`). Model ids are
-OpenRouter's; that same address lists them all.
+Prices are OpenRouter's list prices on 3 Dec 2026 (`VOICE_MODEL`: 8 Dec 2026)
+(`https://openrouter.ai/api/v1/models`). Model ids are OpenRouter's; that same address lists them all.
+
+## Voice notes
+
+A voice note is written down by `VOICE_MODEL` (`src/voice/transcriber.ts`), echoed back ("🎤 আমি শুনলাম: …",
+so the person can correct a misheard number or name) and then answered exactly as if it had been typed:
+the same guides, the same employer and visa checks.
+
+- **Model.** Any OpenRouter model whose `architecture.input_modalities` includes `audio`. The default,
+  Gemini 3.5 Flash-Lite, is the newest of Google's cheap Flash-Lite models; Gemini models take audio at 32
+  tokens a second, so a minute of speech is about 1,920 input tokens ($0.0006) plus the written text (a few
+  hundred tokens, about $0.0015): roughly **$0.002 a minute**. `google/gemini-3.1-flash-lite` costs about the
+  same; the Flash and Pro models cost 3 to 10 times more.
+- **How the audio is sent.** As the AI SDK's `file` part with the audio's media type; the OpenRouter provider
+  turns it into base64 `input_audio` with a format (ogg, mp3, m4a, aac, wav, flac). WhatsApp voice notes
+  ("audio/ogg; codecs=opus") and Telegram voice messages ("audio/ogg") go as `ogg`, unconverted; the
+  `codecs` part is dropped first, because the provider refuses a media type with it. AMR and WebM are refused
+  with a message; no ffmpeg is needed.
+- **The prompt** asks for exactly what was said, in the script of the language spoken (Bangla in Bangla
+  script, English in English, mixed as said), never translated, summarised or answered; numbers as digits;
+  names and registration numbers exactly; and `clear: false` with no text for silence, music or noise.
+  The answer is structured (`{ text, language, clear }`). Thinking is turned off (`reasoning.effort:
+  "minimal"`).
+- **Limits.** `VOICE_MAX_MB` (5) and `VOICE_MAX_SECONDS` (120), checked before the model is called: the
+  size and length Telegram gives, else the downloaded size and, for Ogg, the length read from the file.
+  `GUARD_VOICE_PER_DAY` (30) per person; each note's cost goes to the channel's daily budget. Up to 3 notes
+  sent together are joined into one message.
+- **OpenRouter needs $0.50 of headroom for audio.** A request with audio is refused (402) when the key's
+  remaining limit is under $0.50; the person is then told to try later or type.
+- **Off:** `VOICE_NOTES=off`; voice notes then get "please send text", as before.
 
 ## How an answer is found
 
@@ -104,7 +134,8 @@ open more sections cost more. Each answer's tokens, cache reads and writes, and 
 
 All in `.env.example`, with explanations: `OPENROUTER_API_KEY`, `LLM_MODEL`, `LLM_SMALL_MODEL`,
 `LLM_FALLBACK_MODEL`, `LLM_TIMEOUT_MS`, `LLM_MAX_OUTPUT_TOKENS`, `CONTEXT_TOKEN_BUDGET` (how much of the
-conversation the model sees, besides the profile card and summary), `EVAL_MODELS`, `BUDGET_*_USD`.
+conversation the model sees, besides the profile card and summary), `EVAL_MODELS`, `BUDGET_*_USD`,
+`VOICE_NOTES`, `VOICE_MODEL`, `VOICE_MAX_MB`, `VOICE_MAX_SECONDS`, `GUARD_VOICE_PER_DAY`.
 
 ## Comparing models and prompts
 

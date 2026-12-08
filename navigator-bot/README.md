@@ -37,7 +37,9 @@ The bot reads the guides from the repository it sits in and keeps its memory in 
 
 Every channel goes through the same steps (`src/conversation/pipeline.ts`):
 
-1. Not text (voice, photo) → "please send text" in Bangla and English.
+1. A voice note is written down (`src/voice/`, see Voice notes below) and then goes through every step below
+   as if typed; a photo or PDF goes to the document check. Anything else (sticker, video) → "please send
+   text" in Bangla and English.
 2. Commands: `reset`, `delete my data` (also in Bangla, and `/start`, `/reset`, `/delete` on Telegram).
 3. Messages over 500 characters are refused; then the abuse limits (`src/guard/guard.ts`).
 4. Phone, NID, passport and card numbers are removed before anything is stored or sent to the AI.
@@ -79,6 +81,27 @@ words, not in Bangla script, mixed digits, "Tk", no source line, citation ids sh
 steps) and by a judge model that sees the guide text the AI opened (required points, forbidden points,
 faithful to the text, each fact kept to its group and country). `--prompt <file>` runs another version of
 the prompt, to compare. See `docs/AI.md`, Comparing models and prompts.
+
+## Voice notes
+
+Many people can't type well, so a WhatsApp or Telegram voice message (or an audio file) is answered too. On
+when `OPENROUTER_API_KEY` is set; `VOICE_NOTES=off` switches it off.
+
+1. The bot downloads the note and sends it to `VOICE_MODEL` (default `google/gemini-3.5-flash-lite`, about
+   $0.002 a minute), which writes down exactly what was said: Bangla in Bangla script, English in English,
+   mixed as said, never translated or answered; numbers as digits.
+2. The reply starts with what it heard (**🎤 আমি শুনলাম: “…”** or **🎤 I heard: “…”**, in the language spoken),
+   so a misheard number or company name can be corrected, then answers exactly as if the text had been typed:
+   the guides, an open employer or visa check, everything. Notes sent together are joined (up to 3).
+3. Silence, music or speech it can't make out → "please send it again or type", in Bangla and English. Over
+   `VOICE_MAX_MB` (5) or `VOICE_MAX_SECONDS` (120) → "please send a shorter one", before the model is called.
+
+- Limits: `GUARD_VOICE_PER_DAY` per person (default 30) on top of the message limits; each note's cost counts
+  towards the channel's daily AI budget. A note that couldn't be downloaded or written down isn't counted.
+- Privacy: the recording goes to the AI provider and is never stored or logged; the text is kept like a
+  typed message (personal numbers removed first). Logs give only length, language and "clear or not".
+- A voice note sent with a photo: the photo is checked, the voice note is not written down.
+- Model choice, formats and cost: `docs/AI.md`, Voice notes. Tests: `test/voice/`.
 
 ## Employer check
 
@@ -262,6 +285,7 @@ and number, Telegram token, OpenRouter key, Postgres address and Sentry project.
 - `src/memory/` people and messages (hashed, with retention), the restart inbox
 - `src/verify/` the employer check: registers, matching, verdicts, answers (`src/conversation/check-flow.ts` asks the questions)
 - `src/visa/` the visa check: official sources, the 15-country catalogue, verdicts, screenshot checks (`src/conversation/visa-flow.ts` asks the questions)
+- `src/voice/` voice notes: limits, transcription, the "I heard" echo
 - `src/guard/` abuse limits and daily AI budgets · `src/ai/` model, tools, prompt, number check, memory updates
 - `src/db/` database schema and connection (migrations in `drizzle/`) · `src/ops/` logging and Sentry
 - `src/web/` web session security · `web/` the chat page · `prompts/` the system prompt · `evals/` questions and runner
