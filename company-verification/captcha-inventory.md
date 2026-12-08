@@ -1,6 +1,6 @@
 # CAPTCHA inventory and how the employer check handles it
 
-Status 5 Dec 2026. The same data is in the bot (`navigator-bot/src/verify/access.ts`) and in `GET /api/v1/countries` (field `access`). Evidence for each line: `hard-countries.md` and `research/`.
+Status 8 Dec 2026. The same data is in the bot (`navigator-bot/src/verify/access.ts`) and in `GET /api/v1/countries` (field `access`). Evidence for each line: `hard-countries.md` and `research/`.
 
 ## The decision
 
@@ -77,6 +77,9 @@ The countries:
 - **Bahrain**
   - Barrier: none technical.
   - Authorized route: the ministry's permission to search Sijilat by program.
+- **South Korea**
+  - Barrier: the terms of the data portal. Hometax's status check needs no login, but only a person can use it.
+  - Authorized route: the tax service's free status API on data.go.kr, whose key only a Korean national or Korean-registered business can hold: a partner in Korea, if the tax service agrees (`paid-access-plan.md`).
 - **Belarus** (live, by UNP)
   - Barrier: only its name search has an image CAPTCHA. The bot doesn't use that search.
 
@@ -113,7 +116,7 @@ After the Saudi Ministry of Commerce search turned out to need a Nafath login, e
 - **Searched with no login, results seen:** Italy (Registro Imprese free search: name, town, activity, "Registrata"), Russia (EGRUL by INN), Bahrain (Sijilat: CR, name, dates, status), Laos (eBRS list), Saudi Arabia (ZATCA VAT check, by Angkon).
 - **Page opened with no login, search not tried:** Laos NED, Russia Transparent Business, Qatar QFC (now at eservices.qfc.qa), Mauritius (the search hung in our browser).
 - **CAPTCHA before the search, so not seen past it:** Kuwait (AWS WAF), Oman (image), Malaysia (reCAPTCHA), Dubai (hCaptcha). A person needs to run one search on each to rule out a login after the CAPTCHA.
-- The countries the bot searches itself (Singapore, Maldives, Jordan, Serbia, Cambodia, Belarus, Mongolia, France, Brunei, Romania, Cyprus, Japan; Fiji is built but switched off) were not re-tested: the bot's own searches would fail if they needed a login.
+- The countries the bot searches itself (Singapore, Maldives, Jordan, Serbia, Cambodia, Belarus, Mongolia, France, Brunei, Romania, Cyprus, the UK, Japan; Fiji is built but switched off) were not re-tested: the bot's own searches would fail if they needed a login.
 
 ## Terms of the pages we send workers to
 

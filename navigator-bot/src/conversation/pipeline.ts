@@ -102,7 +102,9 @@ export class Conversation {
     if (msg.kind === "file" && msg.file && readsFiles) return this.handleFile(msg, msg.file, opts);
     if (msg.kind === "voice" && msg.audio?.length && this.deps.voiceFlow)
       return this.handleVoice(msg, msg.audio, this.deps.voiceFlow, opts);
-    if (msg.kind !== "text") return { text: sendText, lang: "bn" };
+    // Voice notes off: anything typed with the note is still answered.
+    const typedWithVoice = msg.kind === "voice" && cleanText(msg.text ?? "") !== "";
+    if (msg.kind !== "text" && !typedWithVoice) return { text: sendText, lang: "bn" };
     const text = cleanText(msg.text ?? "");
     if (!text) return { text: sendText, lang: "bn" };
     return this.respond(msg, text, opts);
@@ -120,11 +122,19 @@ export class Conversation {
   ): Promise<Reply | null> {
     const typed = cleanText(msg.text ?? "");
     const lang = this.replyLang(typed);
+    if (charCount(typed) > MAX_CHARS) return { text: MESSAGES[lang].tooLong, lang };
     const decision = await this.deps.guard.check(msg.channel, msg.userKey, msg.ipKey);
     if (!decision.ok)
       return decision.notify ? { text: MESSAGES[lang].refusal[decision.reason ?? "minute"], lang } : null;
     const result = await voice.transcribe({ channel: msg.channel, userKey: msg.userKey, audio });
-    if (!result.ok) return { text: result.text, lang: "bn" };
+    if (!result.ok) {
+      if (!typed) return { text: result.text, lang: "bn" };
+      // The note couldn't be used, but the person also typed: say why, then answer what they typed.
+      const answer = await this.respond(msg, typed, opts, { lang, echo: false });
+      return answer
+        ? { ...answer, text: `${result.text}\n\n${answer.text}` }
+        : { text: result.text, lang: "bn" };
+    }
     const said = cleanText(result.text);
     const text = [typed, said].filter(Boolean).join("\n");
     return this.respond(msg, text, opts, { lang: detectLang(said) });
@@ -132,19 +142,22 @@ export class Conversation {
 
   /**
    * A typed message, or a voice note's transcript (`voice`: already counted against the limits, and its
-   * length checked by the voice flow). A voice reply starts with what was heard, masked as it was used.
+   * length checked by the voice flow). A voice reply starts with what was heard, masked as it was used
+   * (`echo: false`: text typed with a voice note that couldn't be used, already counted, shown without echo).
    */
   private async respond(
     msg: IncomingMessage,
     text: string,
     opts: HandleOptions,
-    voice?: { lang: Lang },
+    voice?: { lang: Lang; echo?: false },
   ): Promise<Reply | null> {
     const lang = this.replyLang(text);
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
     const out = <R extends Reply | null>(reply: R, shown: string): R =>
-      reply && voice ? { ...reply, text: `${heard(shown, voice.lang)}\n\n${reply.text}` } : reply;
+      reply && voice && voice.echo !== false
+        ? { ...reply, text: `${heard(shown, voice.lang)}\n\n${reply.text}` }
+        : reply;
 
     const command = parseCommand(text);
     if (command) {

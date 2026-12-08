@@ -32,6 +32,12 @@ export interface NumberFormat {
   find: RegExp;
   /** The number in its canonical form, or undefined if it isn't valid (wrong length or check digit). */
   normalise: (raw: string) => string | undefined;
+  /**
+   * The number has 13 or more digits (Japan's corporate number), so it is the length of an NID or a bank card.
+   * Set this to keep a valid one (check digit included) out of masking while the person is answering that
+   * country's number question; without it such numbers are always masked.
+   */
+  long?: true;
 }
 
 export interface Terms {

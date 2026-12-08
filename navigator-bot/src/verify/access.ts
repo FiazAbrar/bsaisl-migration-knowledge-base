@@ -1,6 +1,6 @@
 /**
  * Why a program can't search each register a person can: the CAPTCHA or login in the way, and the
- * authorized route that would let the bot search it itself. Seen on our tests on 4–5 Dec 2026; sources in
+ * authorized route that would let the bot search it itself. Seen on our tests on 4–8 Dec 2026; sources in
  * company-verification/captcha-inventory.md, hard-countries.md and research/.
  *
  * The bot never solves, skips or hands off these checks to a solving service: that breaks the registers'
@@ -49,15 +49,15 @@ export const ACCESS: Readonly<Record<string, RegisterAccess>> = {
   ae: {
     barrier: ["hcaptcha", "login", "session_token"],
     authorizedRoute: {
-      en: "None open now: Abu Dhabi's Tahaqaq licence check moved behind a UAE PASS login (Dec 2026). Dubai has hCaptcha; the federal register needs UAE PASS.",
-      bn: "এখন খোলা পথ নেই: আবুধাবির Tahaqaq লাইসেন্স যাচাইয়ে এখন UAE PASS লগইন লাগে (ডিসেম্বর ২০২৬)। দুবাইয়ে hCaptcha; ফেডারেল তালিকায় UAE PASS লাগে।",
+      en: "None open now for Abu Dhabi: its Tahaqaq licence check moved behind a UAE PASS login (Dec 2026); the federal register needs UAE PASS. For Dubai mainland, Dubai Pulse's open licence data, still to test (it needs a permission request).",
+      bn: "আবুধাবির জন্য এখন খোলা পথ নেই: Tahaqaq লাইসেন্স যাচাইয়ে এখন UAE PASS লগইন লাগে (ডিসেম্বর ২০২৬); ফেডারেল তালিকায়ও UAE PASS লাগে। দুবাই মূল ভূখণ্ডের জন্য Dubai Pulse-এর খোলা লাইসেন্স-তথ্য, এখনো পরীক্ষা হয়নি (অনুমতির আবেদন লাগে)।",
     },
   },
   it: {
     barrier: ["recaptcha_enterprise"],
     authorizedRoute: {
-      en: "InfoCamere's paid company-data service.",
-      bn: "InfoCamere-এর টাকা দিয়ে নেওয়া কোম্পানি-তথ্যসেবা।",
+      en: "InfoCamere's paid company-data service, or the paid reseller OpenAPI (by VAT number or tax code).",
+      bn: "InfoCamere-এর টাকা দিয়ে নেওয়া কোম্পানি-তথ্যসেবা, অথবা টাকা দিয়ে নেওয়া OpenAPI (VAT নম্বর বা কর কোড দিয়ে)।",
     },
   },
   pt: {
@@ -93,8 +93,8 @@ export const ACCESS: Readonly<Record<string, RegisterAccess>> = {
   my: {
     barrier: ["recaptcha"],
     authorizedRoute: {
-      en: "SSM's paid data service for programs (price on request).",
-      bn: "SSM-এর টাকা দিয়ে নেওয়া তথ্যসেবা (দাম জানতে চাইতে হবে)।",
+      en: "SSM Search (run by Infomina, certified by SSM): a paid API by registration number, with Infomina's and SSM's approval. Or SSM's own paid data service (price on request).",
+      bn: "SSM Search (Infomina চালায়, SSM-এর স্বীকৃত): নিবন্ধন নম্বর দিয়ে টাকা দিয়ে নেওয়া API, Infomina ও SSM-এর অনুমতি লাগে। অথবা SSM-এর নিজের টাকা দিয়ে নেওয়া তথ্যসেবা (দাম জানতে চাইতে হবে)।",
     },
   },
   ro: {
@@ -107,8 +107,8 @@ export const ACCESS: Readonly<Record<string, RegisterAccess>> = {
   om: {
     barrier: ["image_captcha"],
     authorizedRoute: {
-      en: "Not researched yet: ask the Ministry of Commerce, Industry and Investment Promotion.",
-      bn: "এখনো খোঁজা হয়নি: বাণিজ্য, শিল্প ও বিনিয়োগ মন্ত্রণালয়ের কাছে জানতে চাইতে হবে।",
+      en: "No API or paid plan found: a data-sharing agreement with the Ministry of Commerce, Industry and Investment Promotion.",
+      bn: "কোনো API বা টাকা দিয়ে নেওয়া সেবা পাওয়া যায়নি: বাণিজ্য, শিল্প ও বিনিয়োগ প্রসার মন্ত্রণালয়ের সঙ্গে তথ্য বিনিময় চুক্তি।",
     },
   },
   bh: {
@@ -116,6 +116,15 @@ export const ACCESS: Readonly<Record<string, RegisterAccess>> = {
     authorizedRoute: {
       en: "Permission from the Ministry of Industry and Commerce to search Sijilat from a program.",
       bn: "Sijilat প্রোগ্রাম দিয়ে খোঁজার জন্য শিল্প ও বাণিজ্য মন্ত্রণালয়ের অনুমতি।",
+    },
+  },
+  kr: {
+    // Hometax's status check needs no login, but only a person can use it. The tax service's free API on
+    // data.go.kr gives a key only to Korean nationals or businesses registered with it (8 Dec 2026).
+    barrier: ["terms"],
+    authorizedRoute: {
+      en: "The National Tax Service's free business-status API on data.go.kr; only a Korean national or Korean-registered business can hold the key, so a partner in Korea, if the tax service agrees.",
+      bn: "data.go.kr-এ জাতীয় কর সেবার বিনা খরচের ব্যবসা-অবস্থা API; API কী শুধু কোরিয়ার নাগরিক বা সেখানে নিবন্ধিত ব্যবসা পায়, তাই কর সেবা রাজি হলে কোরিয়ায় একজন অংশীদার।",
     },
   },
 };

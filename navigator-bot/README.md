@@ -41,7 +41,8 @@ Every channel goes through the same steps (`src/conversation/pipeline.ts`):
    as if typed; a photo or PDF goes to the document check. Anything else (sticker, video) → "please send
    text" in Bangla and English.
 2. Commands: `reset`, `delete my data` (also in Bangla, and `/start`, `/reset`, `/delete` on Telegram).
-3. Messages over 500 characters are refused; then the abuse limits (`src/guard/guard.ts`).
+3. Typed messages over 500 characters are refused (each voice note's transcript may be up to 2,000, and up to
+   3 notes are joined); then the abuse limits (`src/guard/guard.ts`).
 4. Phone, NID, passport and card numbers are removed before anything is stored or sent to the AI.
 5. The guide is the country named in the message, or the one chosen earlier.
 6. The answer: with `OPENROUTER_API_KEY` set, the AI searches and reads the guides and answers following
@@ -95,11 +96,16 @@ when `OPENROUTER_API_KEY` is set; `VOICE_NOTES=off` switches it off.
    the guides, an open employer or visa check, everything. Notes sent together are joined (up to 3).
 3. Silence, music or speech it can't make out → "please send it again or type", in Bangla and English. Over
    `VOICE_MAX_MB` (5) or `VOICE_MAX_SECONDS` (120) → "please send a shorter one", before the model is called.
+   Compressed audio whose length can't be read (MP3, M4A, AAC on WhatsApp) is capped at 24 kB a second of that
+   length instead (WAV and FLAC only by `VOICE_MAX_MB`); a transcript over 2,000 characters, or cut off by the
+   model, also gets "shorter one" and isn't counted. If a note can't be used but text was typed with it, the
+   reply says why and answers the text.
 
 - Limits: `GUARD_VOICE_PER_DAY` per person (default 30) on top of the message limits; each note's cost counts
   towards the channel's daily AI budget. A note that couldn't be downloaded or written down isn't counted.
 - Privacy: the recording goes to the AI provider and is never stored or logged; the text is kept like a
-  typed message (personal numbers removed first). Logs give only length, language and "clear or not".
+  typed message (personal numbers removed first). Numbers spoken aloud reach the transcription model before
+  they can be removed, so the privacy notice asks people not to say them. Logs give only length, language and "clear or not".
 - A voice note sent with a photo: the photo is checked, the voice note is not written down.
 - Model choice, formats and cost: `docs/AI.md`, Voice notes. Tests: `test/voice/`.
 
@@ -112,11 +118,14 @@ from fixed Bangla/English templates (no AI): found and active, a red flag (close
 number that belongs to another name), couldn't confirm (name not found, several similar names), or couldn't check
 (register down). Every answer links to the register, gives the date and says it doesn't prove the job is real.
 
-- Countries searched automatically: France and Singapore (ACRA open data). Each register is one file in
+- Countries searched automatically: the 13 with a source switched on in `src/verify/sources/` (`enabled: true`;
+  list in `company-verification/hard-countries.md`). Each register is one file in
   `src/verify/sources/`; the shared core does matching, limits, caching and wording. Adding a country:
   `company-verification/build-plan.md`, section 8.
 - Only the company's name or number is sent to the register. During the number question a valid company number
-  is kept out of personal-number masking; everything else is still masked.
+  is kept out of personal-number masking (a 13-digit one only for Japan, whose format is marked `long`);
+  everything else is still masked. A register searched by name only (UK) skips the number question; one
+  searched by number only (Japan, Belarus, Romania) ends the check on "no" and says to get the number.
 - Limits: `GUARD_CHECKS_PER_DAY` per person (default 10); each register has its own pace and pauses itself
   after repeated failures. Results are cached (24 h found, 1 h not found; failures never).
 - Each check is logged in `verify_log` without the person (12 months), to review quality and spot scam names.

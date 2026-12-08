@@ -93,6 +93,8 @@ export const manifest: SourceManifest = {
       },
       find: /(?<!\d)\d{13}(?!\d)/,
       normalise: normaliseCorporateNumber,
+      // 13 digits, as long as an old NID: kept from masking only at Japan's number question, check digit valid.
+      long: true,
     },
   ],
   scripts: ["local", "latin"],
@@ -155,9 +157,10 @@ export function parseRecord(html: string): JpRecord | undefined {
   if (html.includes("対象の法人番号は存在しません")) return undefined;
   // Only the latest information, not the change history below it.
   const latestAt = html.indexOf("最新情報");
-  const historyAt = html.indexOf("変更履歴情報");
+  // The page's <meta name="description"> also says 変更履歴情報: look only after the latest block starts.
+  const historyAt = html.indexOf("変更履歴情報", latestAt);
   if (latestAt < 0) throw new Error("Unexpected reply from the NTA corporate number site");
-  const latest = html.slice(latestAt, historyAt > latestAt ? historyAt : undefined);
+  const latest = html.slice(latestAt, historyAt >= 0 ? historyAt : undefined);
   const state = field(latest, "状態");
   const closed = state.match(/^(登記記録の閉鎖等(?:（[^）]+）)?)/);
   return Record_.parse({

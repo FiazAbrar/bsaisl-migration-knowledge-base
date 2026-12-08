@@ -11,13 +11,20 @@ import { Guard } from "../../src/guard/guard.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { MemoryStore } from "../../src/memory/store.ts";
 import { createVerifier } from "../../src/verify/index.ts";
-import { heard, type IncomingAudio, VOICE_TEXTS, VoiceFlow } from "../../src/voice/flow.ts";
+import {
+  heard,
+  type IncomingAudio,
+  MAX_TRANSCRIPT_CHARS,
+  VOICE_TEXTS,
+  VoiceFlow,
+} from "../../src/voice/flow.ts";
 import {
   audioType,
   oggDurationSeconds,
   type TranscribeInput,
   type Transcriber,
   type Transcript,
+  TranscriptTooLongError,
 } from "../../src/voice/transcriber.ts";
 import { memoryDb } from "../helpers/db.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
@@ -351,6 +358,91 @@ describe("voice notes in the chat", () => {
   it("with voice off, a voice note gets the old 'send text' reply", async () => {
     const reply = await chat().conversation.handle(voiceMsg([note()]));
     expect(reply?.text).toContain(MESSAGES.en.sendText);
+  });
+
+  it("review 8 Dec: text typed with a voice note keeps the 500-character limit", async () => {
+    const transcriber = new FakeTranscriber(said("hello"));
+    const reply = await chat(transcriber).conversation.handle(voiceMsg([note()], user, "x ".repeat(400)));
+    expect(reply?.text).toBe(MESSAGES.en.tooLong);
+    expect(transcriber.calls).toHaveLength(0);
+  });
+
+  it("review 8 Dec: with voice off, text typed with a voice note is still answered", async () => {
+    const reply = await chat().conversation.handle(
+      voiceMsg([note()], user, "Saudi Arabia medical test cost"),
+    );
+    expect(reply?.text).not.toContain(MESSAGES.en.sendText);
+  });
+
+  it("review 8 Dec: the transcript limit is per note, so three long notes together are answered", async () => {
+    const long = "word ".repeat(300).trim();
+    const transcriber = new FakeTranscriber(said(long), said(long), said(long));
+    const reply = await chat(transcriber).conversation.handle(voiceMsg([note(), note(), note()]));
+    expect(reply?.text).toContain("🎤 I heard");
+    const tooLong = new FakeTranscriber(said("w".repeat(MAX_TRANSCRIPT_CHARS + 1)));
+    const refused = await chat(tooLong).conversation.handle(voiceMsg([note()]));
+    expect(refused?.text).toContain("too long");
+  });
+
+  it("review 8 Dec: audio whose length can't be read is capped by size before the model", async () => {
+    const transcriber = new FakeTranscriber(said("hello"));
+    const { conversation } = chat(transcriber, { maxBytes: 5 * 1024 * 1024, maxSeconds: 10 });
+    // 10 s × 24,000 bytes = 240,000: a 300,000-byte MP3 with no length is refused as too long.
+    const reply = await conversation.handle(
+      voiceMsg([note({ mediaType: "audio/mpeg" }, new Uint8Array(300_000))]),
+    );
+    expect(reply?.text).toContain("too long");
+    expect(transcriber.calls).toHaveLength(0);
+    const small = await conversation.handle(
+      voiceMsg([note({ mediaType: "audio/mpeg" }, new Uint8Array(100_000))]),
+    );
+    expect(small?.text).toContain("🎤 I heard");
+  });
+
+  it("review 8 Dec: a transcript cut off by the model's output cap is 'too long', and the note is given back", async () => {
+    vi.stubEnv("GUARD_VOICE_PER_DAY", "1");
+    const { conversation } = chat(new FakeTranscriber(new TranscriptTooLongError()));
+    const cut = await conversation.handle(voiceMsg([note()]));
+    expect(cut?.text).toContain("too long");
+    const next = await chat(new FakeTranscriber(said("hello"))).conversation.handle(voiceMsg([note()]));
+    expect(next?.text).toContain("🎤 I heard");
+  });
+
+  it("review 8 Dec: the daily limit reached mid-batch answers the notes already written down", async () => {
+    vi.stubEnv("GUARD_VOICE_PER_DAY", "1");
+    const transcriber = new FakeTranscriber(said("first note"), said("second note"));
+    const reply = await chat(transcriber).conversation.handle(voiceMsg([note(), note()]));
+    expect(reply?.text).toContain("first note");
+    expect(transcriber.calls).toHaveLength(1);
+  });
+
+  it("review 8 Dec: a note that can't be used still gets the typed text answered", async () => {
+    const transcriber = new FakeTranscriber(said("hello"));
+    const reply = await chat(transcriber).conversation.handle(
+      voiceMsg([note({ mediaType: undefined })], user, "Saudi Arabia medical test cost"),
+    );
+    expect(reply?.text).toContain(VOICE_TEXTS.en.unsupported);
+    expect(reply?.text).not.toContain("🎤 I heard");
+    expect(reply?.text.length).toBeGreaterThan(VOICE_TEXTS.en.unsupported.length + 40);
+  });
+
+  it("review 8 Dec: WAV isn't held to the compressed-audio size cap", async () => {
+    const transcriber = new FakeTranscriber(said("hello"));
+    const { conversation } = chat(transcriber, { maxBytes: 5 * 1024 * 1024, maxSeconds: 10 });
+    const reply = await conversation.handle(
+      voiceMsg([note({ mediaType: "audio/wav" }, new Uint8Array(300_000))]),
+    );
+    expect(reply?.text).toContain("🎤 I heard");
+  });
+
+  it("review 8 Dec: a transcript over the limit isn't counted against the daily voice limit", async () => {
+    vi.stubEnv("GUARD_VOICE_PER_DAY", "1");
+    const long = await chat(
+      new FakeTranscriber(said("w".repeat(MAX_TRANSCRIPT_CHARS + 1))),
+    ).conversation.handle(voiceMsg([note()]));
+    expect(long?.text).toContain("too long");
+    const next = await chat(new FakeTranscriber(said("hello"))).conversation.handle(voiceMsg([note()]));
+    expect(next?.text).toContain("🎤 I heard");
   });
 
   it("the echo collapses line breaks into one line", () => {

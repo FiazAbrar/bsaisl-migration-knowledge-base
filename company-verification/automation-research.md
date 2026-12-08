@@ -17,7 +17,7 @@ Research of 4 Dec 2026. Seven agents researched the 48 countries in the sheet, i
 
 ### Free, works now (A)
 
-- **United Kingdom:** Companies House API (free key, 600 requests per 5 minutes) and the Home Office sponsor register CSV (10.9 MB, working days). The CSV has no company number, so the sponsor check matches by name and town.
+- **United Kingdom:** Companies House API (free key, 600 requests per 5 minutes) and the Home Office sponsor register CSV (10.9 MB, working days). The CSV has no company number, so the sponsor check matches by name and town. Update 8 Dec: built and switched on; the bot searches by name only and shows the town (`navigator-bot/src/verify/sources/gb-sponsors.ts`).
 - **France:** built (recherche-entreprises.api.gouv.fr).
 - **Singapore:** ACRA data on data.gov.sg, searched live through `datastore_search` by UEN (Unique Entity Number) or name. No key: 4 searches per 10 seconds. DBS 196800306E came back Registered.
 - **Ireland:** CRO open data, CKAN `datastore_search`, no key, daily. Ryanair DAC 104547 came back "Normal". Labour list: the DETE employment-permit spreadsheet (about 9,096 employers, by name).
@@ -70,7 +70,7 @@ Research of 4 Dec 2026. Seven agents researched the 48 countries in the sheet, i
 
 The person opens the official page, types the CAPTCHA, and sends a screenshot; the bot reads it.
 
-- **Saudi Arabia** (free Ministry of Commerce search; Wathq is the paid alternative), **Kuwait** (AWS WAF CAPTCHA; worth one test from a Kuwaiti IP), **Oman**, **Malaysia** (by registration number only), **Dubai** (hCaptcha), **Indonesia**, **Mauritius**, **China**, **Italy**, **Hungary**, **Portugal**, **Spain**.
+- **Saudi Arabia** (free Ministry of Commerce search; Wathq is the paid alternative; update 8 Dec: that search now needs a Nafath login, so the screenshot check uses ZATCA's VAT check), **Kuwait** (AWS WAF CAPTCHA; worth one test from a Kuwaiti IP), **Oman**, **Malaysia** (by registration number only), **Dubai** (hCaptcha), **Indonesia**, **Mauritius**, **China**, **Italy**, **Hungary**, **Portugal**, **Spain**.
 - **Lebanon:** only the Beirut Chamber's member directory, behind reCAPTCHA, with no number or status.
 
 ### Fallback only (E)
@@ -115,7 +115,7 @@ Of the biggest destinations for Bangladeshi workers, a free automated check work
 
 - **Saudi Arabia:** pay for Wathq (from SAR 5,000) and find a Saudi partner to hold the account, or use the guided self-check only?
 - **Malaysia:** ask SSM for the API price?
-- **Session tokens:** may the checker reuse the session token a public page hands out (Abu Dhabi TAMM, Sri Lanka, DMCC)? It isn't a CAPTCHA or a login, but it isn't a documented API either.
+- **Session tokens:** may the checker reuse the session token a public page hands out (Abu Dhabi TAMM, Sri Lanka, DMCC)? It isn't a CAPTCHA or a login, but it isn't a documented API either. Update 8 Dec: Abu Dhabi TAMM is off the list (it now redirects to UAE PASS); Sri Lanka and DMCC remain.
 - **BMET:** who asks BMET or OEP for the permission-letter data, now that the public posts have stopped?
 - **Partners:** an in-country partner unlocks Saudi Arabia (Wathq), South Korea (tax API) and Austria. Is that worth pursuing?
 

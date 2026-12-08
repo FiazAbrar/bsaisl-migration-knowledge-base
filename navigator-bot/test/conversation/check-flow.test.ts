@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { TestModeAnswerer } from "../../src/conversation/answerer.ts";
 import { CheckFlow, isTrigger, startsCheck } from "../../src/conversation/check-flow.ts";
@@ -5,11 +6,14 @@ import { MESSAGES } from "../../src/conversation/i18n.ts";
 import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
 import { maskPersonal, REMOVED } from "../../src/conversation/safeguards.ts";
 import type { Database } from "../../src/db/client.ts";
+import { PgRegisterStore } from "../../src/db/register-store.ts";
 import { verifyLog } from "../../src/db/schema.ts";
 import { Guard } from "../../src/guard/guard.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { MemoryStore } from "../../src/memory/store.ts";
 import { createVerifier } from "../../src/verify/index.ts";
+import { foldSponsors, gbSponsors } from "../../src/verify/sources/gb-sponsors.ts";
+import { jpNta } from "../../src/verify/sources/jp-nta.ts";
 import { memoryDb } from "../helpers/db.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
 import { frenchFetch } from "../verify/helpers.ts";
@@ -373,5 +377,79 @@ describe("employer check flow, second review", () => {
     for (const text of ["check company france", "no"]) await c.handle(msg(text));
     await c.handle(msg("KI Group"));
     expect(calls).toHaveLength(1);
+  });
+});
+
+describe("employer check flow, review of 8 Dec", () => {
+  const jpPage = (name: string) =>
+    readFileSync(new URL(`../verify/fixtures/jp-nta/${name}.html`, import.meta.url), "utf8");
+  const jpFetch: typeof fetch = async (input) => {
+    const n = new URL(String(input)).searchParams.get("selHouzinNo");
+    const body = n === "5010001008846" ? jpPage("number-5010001008846") : jpPage("number-none");
+    return new Response(body, { status: 200, headers: { "Content-Type": "text/html; charset=UTF-8" } });
+  };
+
+  function withVerifier(verifier: ReturnType<typeof createVerifier>) {
+    const guard = new Guard(database.db);
+    return new Conversation({
+      kb: () => kb,
+      store,
+      guard,
+      answerer: new TestModeAnswerer(),
+      contextTokenBudget: 3000,
+      checkFlow: new CheckFlow({ verifier, store, guard }),
+    });
+  }
+
+  it("Japan: the 13-digit corporate number is kept at the number question and checked", async () => {
+    const c = withVerifier(createVerifier({ sources: [jpNta], fetchFn: jpFetch }));
+    const r1 = await c.handle(msg("check company japan"));
+    expect(r1?.text).toContain("Corporate number");
+    const r2 = await c.handle(msg("5010001008846"));
+    expect(r2?.text).not.toContain(MESSAGES.en.personalRemoved);
+    expect(r2?.text).toContain("company's name");
+    const r3 = await c.handle(msg("skip"));
+    expect(r3?.text).toContain("MUFG Bank");
+  });
+
+  it("Japan: a 13-digit number outside the number question, or failing the check digit, is still removed", async () => {
+    expect(maskPersonal("my nid 5010001008846").text).toContain(REMOVED);
+    const c = withVerifier(createVerifier({ sources: [jpNta], fetchFn: jpFetch }));
+    await c.handle(msg("check company japan"));
+    const r = await c.handle(msg("5010001008847"));
+    expect(r?.text).toContain(MESSAGES.en.personalRemoved);
+  });
+
+  it("Japan: 'no number' ends the check and says to get the number, instead of a search that can't run", async () => {
+    const c = withVerifier(createVerifier({ sources: [jpNta], fetchFn: jpFetch }));
+    await c.handle(msg("check company japan"));
+    const r = await c.handle(msg("no"));
+    expect(r?.text).toContain("can only be checked by the company's");
+    expect((await store.get(user))?.checkFlow).toBeNull();
+  });
+
+  it("UK: the sponsor register has no number, so the name is asked for straight away and searched", async () => {
+    const register = new PgRegisterStore(database.db);
+    async function* rows() {
+      yield* foldSponsors([
+        {
+          "Organisation Name": "BRAC Saajan Exchange Limited",
+          "Town/City": "Birmingham",
+          County: "West Midlands",
+          "Type & Rating": "Worker (A rating)",
+          Route: "Skilled Worker",
+        },
+      ]);
+    }
+    await register.replace("gb-sponsors", rows(), () => "2026-12-07");
+    const c = withVerifier(createVerifier({ sources: [gbSponsors], store: register }));
+    const r1 = await c.handle(msg("check company uk"));
+    expect(r1?.text).toContain("send the company's name");
+    expect(r1?.text).not.toContain("registration number");
+    const r2 = await c.handle(msg("BRAC Saajan Exchange Limited"));
+    expect(r2?.text).toContain("BRAC Saajan Exchange Limited");
+    // A Bangla name after the colon: told at once to use English letters.
+    const r3 = await c.handle(msg("check uk company: ব্র্যাক সাজন"));
+    expect(r3?.text).toContain("ইংরেজি অক্ষরে");
   });
 });

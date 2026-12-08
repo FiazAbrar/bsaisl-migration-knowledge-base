@@ -13,7 +13,7 @@
  * messages "audio/ogg" (Opus); the parameters are dropped here, because the provider refuses a media type
  * with them. Other types (AMR, WebM) are not sent.
  */
-import { generateText, type LanguageModel, Output } from "ai";
+import { generateText, type LanguageModel, NoObjectGeneratedError, Output } from "ai";
 import { z } from "zod";
 import { costOf } from "../ai/answerer.ts";
 
@@ -116,6 +116,14 @@ export interface TranscribeResult {
   costUsd: number;
 }
 
+/** The model ran out of output room before the transcript ended: the recording is too long. */
+export class TranscriptTooLongError extends Error {
+  constructor() {
+    super("Transcript cut off at the output limit");
+    this.name = "TranscriptTooLongError";
+  }
+}
+
 export interface Transcriber {
   transcribe(input: TranscribeInput): Promise<TranscribeResult>;
 }
@@ -153,6 +161,10 @@ export class AiTranscriber implements Transcriber {
       providerOptions: { openrouter: { reasoning: { effort: "minimal", exclude: true } } },
       maxRetries: 2,
       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
+    }).catch((err: unknown) => {
+      if (NoObjectGeneratedError.isInstance(err) && err.finishReason === "length")
+        throw new TranscriptTooLongError();
+      throw err;
     });
     const t = result.output;
     const text = t.text.trim();

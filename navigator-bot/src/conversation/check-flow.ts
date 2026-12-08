@@ -130,6 +130,10 @@ const T = {
       `${country}: do you have the company's registration number (${labels})? It is often on the job offer or the BMET permission letter.\nSend the number, or send **no**.`,
     badNumber: (labels: string) =>
       `That doesn't look like a valid ${labels}. Please check it and send it again, or send **no**.`,
+    askNameOnly: (country: string) =>
+      `${country}: send the company's name, exactly as written on your job offer or BMET permission letter.`,
+    numberOnly: (country: string, labels: string) =>
+      `${country} can only be checked by the company's ${labels}. Ask the agency or the employer for it, then send **check company** again.`,
     askName: (canSkip: boolean) =>
       "Now send the company's name, exactly as written on your job offer or BMET permission letter." +
       (canSkip ? "\n(Send **skip** to check the number only.)" : ""),
@@ -156,6 +160,10 @@ const T = {
     askNumber: (country: string, labels: string) =>
       `${country}: কোম্পানির নিবন্ধন নম্বর (${labels}) কি আপনার কাছে আছে? এটি প্রায়ই চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে থাকে।\nনম্বরটি পাঠান, অথবা **না** লিখুন।`,
     badNumber: (labels: string) => `এটি সঠিক ${labels} মনে হচ্ছে না। নম্বরটি মিলিয়ে আবার পাঠান, অথবা **না** লিখুন।`,
+    askNameOnly: (country: string) =>
+      `${country}: কোম্পানির নাম পাঠান, চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে যেভাবে লেখা আছে ঠিক সেভাবে।`,
+    numberOnly: (country: string, labels: string) =>
+      `${country}-এর কোম্পানি শুধু ${labels} দিয়ে যাচাই করা যায়। এজেন্সি বা নিয়োগকর্তার কাছ থেকে নম্বরটি নিন, তারপর আবার **কোম্পানি যাচাই** লিখুন।`,
     askName: (canSkip: boolean) =>
       "এবার কোম্পানির নাম পাঠান, চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে যেভাবে লেখা আছে ঠিক সেভাবে।" +
       (canSkip ? "\n(শুধু নম্বর যাচাই করতে **বাদ** লিখুন।)" : ""),
@@ -330,8 +338,11 @@ export class CheckFlow {
         // "Check this Jordan company: البنك العربي": the name after the colon, checked at once.
         const name = startsCheck(turn.text) ? nameAfterColon(turn.text) : undefined;
         const script = name && /[ঀ-৿]/.test(name) && !this.acceptsLocalScript(country.id);
-        if (name && !script && isSearchableName(name)) return this.run(turn, country.id, undefined, name);
-        return this.askNumber(turn, country);
+        if (name && !script && isSearchableName(name) && this.byName(country.id))
+          return this.run(turn, country.id, undefined, name);
+        const asked = await this.askNumber(turn, country);
+        // A Bangla name for a register that only has Latin names: say so now, not after the next reply.
+        return script && this.formats(country.id).length === 0 ? t.latinOnly : asked;
       }
       const guided = this.guidedCountry(turn.text);
       if (guided) return this.guide(turn, guided);
@@ -356,6 +367,12 @@ export class CheckFlow {
     const country = state.country as string;
     if (state.step === "number") {
       if (NO.includes(said)) {
+        if (!this.byName(country)) {
+          await this.save(turn.userKey, null);
+          const named =
+            this.deps.verifier.countries().find((c) => c.id === country)?.name[turn.lang] ?? country;
+          return t.numberOnly(named, this.labels(country, turn.lang));
+        }
         await this.save(turn.userKey, { step: "name", country, lang: turn.lang, at: this.now() });
         return t.askName(false);
       }
@@ -392,6 +409,11 @@ export class CheckFlow {
   }
 
   private async askNumber(turn: CheckTurn, country: CountryInfo): Promise<string> {
+    // A register with no company number (the UK sponsor list) is searched by name: ask for it straight away.
+    if (this.formats(country.id).length === 0) {
+      await this.save(turn.userKey, { step: "name", country: country.id, lang: turn.lang, at: this.now() });
+      return T[turn.lang].askNameOnly(country.name[turn.lang]);
+    }
     await this.save(turn.userKey, { step: "number", country: country.id, lang: turn.lang, at: this.now() });
     return T[turn.lang].askNumber(country.name[turn.lang], this.labels(country.id, turn.lang));
   }
@@ -451,6 +473,11 @@ export class CheckFlow {
 
   private async save(userKey: string, state: FlowState | null): Promise<void> {
     await this.deps.store.setCheckFlow(userKey, state as Record<string, unknown> | null);
+  }
+
+  /** Whether any register for the country can be searched by name. */
+  private byName(country: string): boolean {
+    return this.deps.verifier.sourcesFor(country).some((src) => src.manifest.searchBy.name);
   }
 
   private formats(country: string) {

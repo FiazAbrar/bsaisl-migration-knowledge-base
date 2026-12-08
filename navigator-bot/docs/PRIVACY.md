@@ -14,7 +14,7 @@ The Migration Navigator answers questions about working abroad from Bangladesh, 
 - **Voice messages you send:** we don't keep the recording. It is sent to the AI service to be written down as text, then dropped. The text is then treated exactly like a message you typed (kept for 90 days, with ID, passport, card and phone numbers removed first).
 - **Employer checks:** when you use "check company", we keep a record of the country, the company name or number you sent and the result, with nothing that links it to you, to check the checker works and to spot employer names used in scams. Deleted after 12 months.
 
-Numbers that look like a phone, national ID (NID), passport or bank card number are removed from your message before it is stored or sent to the AI service. Please never send passwords, bank or card numbers, NID or passport numbers.
+Numbers that look like a phone, national ID (NID), passport or bank card number are removed from your message before it is stored or sent to the AI service. Please never send passwords, bank or card numbers, NID or passport numbers. In a voice message, numbers can only be removed after it has been written down, so please don't say these numbers aloud.
 
 ## How long we keep it
 - Messages: deleted after **90 days**.

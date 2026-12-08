@@ -15,7 +15,12 @@ import type { Lang } from "../conversation/i18n.ts";
 import type { Guard } from "../guard/guard.ts";
 import type { Channel } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
-import { type AudioType, oggDurationSeconds, type Transcriber } from "./transcriber.ts";
+import {
+  type AudioType,
+  oggDurationSeconds,
+  type Transcriber,
+  TranscriptTooLongError,
+} from "./transcriber.ts";
 
 export interface IncomingAudio {
   /** undefined: an audio type the model can't take (AMR, WebM). */
@@ -51,6 +56,13 @@ export type VoiceResult =
 export const MAX_NOTES = 3;
 /** Longest transcript taken: about what 2 minutes of speech gives. Over it, a shorter note is asked for. */
 export const MAX_TRANSCRIPT_CHARS = 2000;
+/**
+ * Compressed audio whose length can't be read (an MP3, M4A or AAC forwarded on WhatsApp) is capped by size
+ * instead: 24,000 bytes a second (192 kbit/s) times VOICE_MAX_SECONDS, so a long low-quality file can't run
+ * for many minutes at the model's cost. WAV and FLAC are far bigger per second, so VOICE_MAX_MB is their cap.
+ */
+export const UNKNOWN_LENGTH_BYTES_PER_SECOND = 24_000;
+const COMPRESSED: readonly string[] = ["audio/mpeg", "audio/mp4", "audio/aac"];
 
 const minutes = (s: number, unit: { min: string; sec: string }) =>
   s % 60 === 0 ? `${s / 60} ${unit.min}` : `${s} ${unit.sec}`;
@@ -122,7 +134,11 @@ export class VoiceFlow {
     for (const note of notes) {
       const mediaType = note.mediaType as AudioType;
       const decision = await guard.voice(turn.channel, turn.userKey);
-      if (!decision.ok) return this.problem("limit");
+      // The daily limit reached mid-batch: answer the notes already written down.
+      if (!decision.ok) {
+        if (said.length) break;
+        return this.problem("limit");
+      }
       let data: Uint8Array;
       try {
         data = await note.fetch();
@@ -137,6 +153,14 @@ export class VoiceFlow {
       }
       const durationS = note.durationS ?? (mediaType === "audio/ogg" ? oggDurationSeconds(data) : undefined);
       if (durationS !== undefined && durationS > maxSeconds) {
+        await refund();
+        return this.problem("too_long");
+      }
+      if (
+        durationS === undefined &&
+        COMPRESSED.includes(mediaType) &&
+        data.byteLength > maxSeconds * UNKNOWN_LENGTH_BYTES_PER_SECOND
+      ) {
         await refund();
         return this.problem("too_long");
       }
@@ -155,8 +179,17 @@ export class VoiceFlow {
           },
           "Voice message transcribed",
         );
+        if ([...transcript.text].length > MAX_TRANSCRIPT_CHARS) {
+          // Not usable, like a note cut off below: given back, as the README says for notes not written down.
+          await refund();
+          return this.problem("too_long");
+        }
         if (transcript.clear && transcript.text) said.push(transcript.text);
       } catch (err) {
+        if (err instanceof TranscriptTooLongError) {
+          await refund();
+          return this.problem("too_long");
+        }
         logger.warn(
           { err: describeError(err), channel: turn.channel },
           "Transcribing a voice message failed",
@@ -167,7 +200,6 @@ export class VoiceFlow {
     }
     const text = said.join("\n").trim();
     if (!text) return this.problem("unclear");
-    if ([...text].length > MAX_TRANSCRIPT_CHARS) return this.problem("too_long");
     return { ok: true, text };
   }
 }

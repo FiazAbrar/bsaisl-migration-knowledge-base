@@ -22,7 +22,7 @@ Paid and permission-based routes for the rest: `paid-access-plan.md`.
 
 - **Fiji** (No. 16)
   - **Blocker:** the terms forbid reuse "without the prior written approval of the Government".
-  - **Now:** built and switched off; the chat says it can't check Fiji yet and gives general advice (the web API says "coming soon").
+  - **Now:** built and switched off; the chat says it can't check Fiji yet and gives general advice (the web API says an automatic check is being set up).
   - **Needs:** written approval (email 5; address not found).
   - **Who:** the Registrar of Companies, then us.
 
@@ -67,6 +67,16 @@ The bot answers these with the official page and steps (`needs_your_step`), then
   - **Now (8 Dec):** screenshot check. The worker checks the business registration number on Hometax (no login) and sends a screenshot; the bot also says EPS jobs go only through BOESL.
   - **Needs:** a Korean partner to hold a data.go.kr key, or a bigger database.
   - **Who:** BRAC.
+- **Oman** (no rank)
+  - **Blocker:** the register search has an image CAPTCHA; no API or paid plan found.
+  - **Now:** screenshot check (not yet tested on WhatsApp).
+  - **Needs:** a data-sharing agreement with the commerce ministry, MOCIIP (info@tejarah.gov.om).
+  - **Who:** us, then BRAC.
+- **Bahrain** (no rank)
+  - **Blocker:** none technical: the Sijilat search has no CAPTCHA or login, but no permission for programs.
+  - **Now:** screenshot check (not yet tested on WhatsApp).
+  - **Needs:** the Ministry of Industry and Commerce's permission (ir@moic.gov.bh).
+  - **Who:** us.
 - **Russia** (No. 17)
   - **Blocker:** the FNS search can show a CAPTCHA, and there are no rules on automated use.
   - **Needs:** a sanctions decision first (as for Belarus), then FNS's position.
@@ -78,7 +88,7 @@ The bot answers these with the official page and steps (`needs_your_step`), then
 
 ## No usable register
 
-- **Iraq** (No. 10): the Ministry of Trade search returns nothing. Ask Br@mot.gov.iq whether it works.
+- **Iraq** (No. 10): the Ministry of Trade search returns nothing. Ask Br@mot.gov.iq whether a data feed exists.
 - **Lebanon** (No. 14): the commercial-register search returns empty pages, and its terms forbid reuse.
 - **Congo** (outside the top 20 in 2026): no public search. ACPCE (infos@acpce.cg) can confirm a registration.
 
