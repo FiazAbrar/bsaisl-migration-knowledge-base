@@ -41,10 +41,10 @@ The countries:
   - Barriers: Dubai has hCaptcha, and the federal register needs a UAE Pass login.
   - Abu Dhabi's Tahaqaq check now redirects to a UAE PASS login (5 Dec 2026). The bot no longer sends people there.
   - A look-alike site, tamabudhabi.com, uses the Tahaqaq name. It isn't the government's.
-  - Authorized route: none open now.
+  - Authorized route: none open now for Abu Dhabi; for Dubai mainland, Dubai Pulse's open licence data, still to test (`paid-access-plan.md`).
 - **Italy** (No. 8)
   - Barrier: invisible reCAPTCHA Enterprise.
-  - Authorized route: InfoCamere's paid service.
+  - Authorized route: InfoCamere's paid service, or the reseller OpenAPI (`paid-access-plan.md`).
 - **Portugal** (No. 9)
   - Barrier: reCAPTCHA.
   - The whole conservatoria.justica.gov.pt site refuses connections from Bangladesh ("The page cannot be displayed"), on home broadband and on 4G (5 Dec 2026). It opens from the US and Portugal.
@@ -73,7 +73,7 @@ The countries:
   - Authorized route: not researched yet (ONRC).
 - **Oman**
   - Barrier: image CAPTCHA.
-  - Authorized route: not researched yet.
+  - Authorized route: no API or paid plan found; a data-sharing agreement with the commerce ministry (`paid-access-plan.md`).
 - **Bahrain**
   - Barrier: none technical.
   - Authorized route: the ministry's permission to search Sijilat by program.
@@ -113,7 +113,7 @@ After the Saudi Ministry of Commerce search turned out to need a Nafath login, e
 - **Searched with no login, results seen:** Italy (Registro Imprese free search: name, town, activity, "Registrata"), Russia (EGRUL by INN), Bahrain (Sijilat: CR, name, dates, status), Laos (eBRS list), Saudi Arabia (ZATCA VAT check, by Angkon).
 - **Page opened with no login, search not tried:** Laos NED, Russia Transparent Business, Qatar QFC (now at eservices.qfc.qa), Mauritius (the search hung in our browser).
 - **CAPTCHA before the search, so not seen past it:** Kuwait (AWS WAF), Oman (image), Malaysia (reCAPTCHA), Dubai (hCaptcha). A person needs to run one search on each to rule out a login after the CAPTCHA.
-- The countries the bot searches itself (Singapore, Maldives, Jordan, Serbia, Cambodia, Fiji, Belarus, Mongolia, France, Brunei, Japan) were not re-tested: the bot's own searches would fail if they needed a login.
+- The countries the bot searches itself (Singapore, Maldives, Jordan, Serbia, Cambodia, Belarus, Mongolia, France, Brunei, Romania, Cyprus, Japan; Fiji is built but switched off) were not re-tested: the bot's own searches would fail if they needed a login.
 
 ## Terms of the pages we send workers to
 

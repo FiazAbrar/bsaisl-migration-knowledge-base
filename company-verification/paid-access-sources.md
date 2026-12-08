@@ -2,19 +2,19 @@
 
 One line per number, price, limit, address and rule in the plan: the claim → its source. For fact-checkers.
 
-**How to read it.** Paths are relative to `company-verification/`. "file:N" is a line number in that file as of 8 Dec 2026. "Live, 8 Dec" means read on 8 Dec 2026 by this author: Firecrawl with a Saudi IP for wathq.sa, curl from Dhaka for the rest unless stated. "Arithmetic" lines are the plan's own sums, worked from the sourced inputs.
+**How to read it.** Paths are relative to `company-verification/`. "file:N" is a line number in that file as of 8 Dec 2026. `hard-countries.md` and `email-drafts.md` change often, so they are cited by section, not line. "Live, 8 Dec" means read on 8 Dec 2026 by this author: Firecrawl with a Saudi IP for wathq.sa, curl from Dhaka for the rest unless stated. "Arithmetic" lines are the plan's own sums, worked from the sourced inputs.
 
 ## Status (Where we stand)
 
 - 13 automatic countries, and Belarus by UNP only, Romania by fiscal code only → `hard-countries.md` (Live); switched on in code: `navigator-bot/src/verify/sources/*.ts`, `enabled: true` in bn-ocp, by-grp, cy-drcor, fr-rne, gb-sponsors, jo-ccd, jp-nta, kh-moc, mn-gasr, mv-mbr, ro-anaf, rs-apr, sg-acra (checked 8 Dec). UK and Japan pushed in commit 0306df30; live: https://navigator-bot-i1tv.onrender.com/health showed kb_commit "1989d9e" (after 0306df30) on 8 Dec.
 - Maldives answers GitHub's US servers with HTTP 403 since 6 Dec; works from Dhaka; Render test pending → `../LOG.md` entry of 7 Dec "Employer check health: the Maldives skipped on GitHub".
-- Notices drafted, not sent; only the Maldives address known (business@1500help.mv) → `email-drafts.md:3,53,75,97,119`.
-- Screenshot check for Saudi Arabia (ZATCA), Kuwait (MOCI), UAE (Invest in Dubai, DET and DDA), tested on WhatsApp 7 Dec → `hard-countries.md:28`; DET and DDA rows → `../LOG.md` entry "a list of results is read row by row" (7 Dec).
+- Notices drafted, not sent; only the Maldives address known (business@1500help.mv) → `email-drafts.md` drafts 3, 4, 4a, 4b ("To:" lines).
+- Screenshot check for Saudi Arabia (ZATCA), Kuwait (MOCI), UAE (Invest in Dubai, DET and DDA), tested on WhatsApp 7 Dec → `hard-countries.md` (intro of "Hard: a person must check"); DET and DDA rows → `../LOG.md` entry "a list of results is read row by row" (7 Dec).
 - UK and Japan automatic, South Korea screenshot check, 8 Dec → `navigator-bot/src/verify/catalog.ts:1068` (gb, mode "automatic"), `:1133` (jp, "automatic"), `:1200` (kr, "guided"); `../LOG.md` entry of 8 Dec "UK sponsor register and Japan corporate number automatic; South Korea by screenshot". Korea not yet tested on WhatsApp.
 - Terms explained in the plan (API, CAPTCHA brands, CSV, NGO) are standard definitions, not sourced claims.
 - Screenshot check in 11 countries: mode "guided" in `navigator-bot/src/verify/catalog.ts` for sa (:57), kw (:286), ae (:356), it (:476), la (:597), mu (:748), ru (:817), my (:993), kr (:1200), om (:1285), bh (:1322); every guided country gets the page and steps, then a screenshot request → `navigator-bot/src/conversation/check-flow.ts` (`guide()`). Fallback mode: qa, pt, iq, lb, cg. WhatsApp tests on 7 Dec for Saudi Arabia, Kuwait, UAE only → `hard-countries.md` (Hard section).
 - Countries not in the catalogue get a "not researched" answer → `navigator-bot/src/verify/catalog.ts` (no entry for id, cn, hu, es, cd).
-- Rank order "OEP's 2026 country-clearance report" → `hard-countries.md:3`; ranks per country → `hard-countries.md`. The report itself is not in the repo. Malaysia, Oman, Bahrain, UK, Japan and South Korea have no rank there.
+- Rank order "OEP's 2026 country-clearance report" → `hard-countries.md` (opening line); ranks per country → `hard-countries.md`. The report itself is not in the repo. Malaysia, Oman, Bahrain, UK, Japan and South Korea have no rank there.
 
 ## Saudi Arabia
 
@@ -25,8 +25,8 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - `/info` returns name, status, headquarters city → `research/paid-access.md:65`.
 - Active records only by the unified number (700); old CR number only for struck-off records → `research/paid-access.md:59-62`.
 - Converting the old CR number costs SAR 2 (so SAR 7 a check with `/info`) → `research/paid-access.md:53,62`.
-- BMET letters carry no CR number → `hard-countries.md:31`; `research/cross-country.md:76`.
-- Bot keeps a Saudi number typed in the chat since 7 Dec → `hard-countries.md:28`.
+- BMET letters carry no CR number → `hard-countries.md` (Saudi Arabia block); `research/cross-country.md:76`.
+- Bot keeps a Saudi number typed in the chat since 7 Dec → `hard-countries.md` (intro of "Hard: a person must check").
 - `/info` SAR 5.00, `/status` SAR 0.00 per successful query → live, 8 Dec, https://wathq.sa/pricing ("Get Basic Commercial Registration Data GET /info/{id} 5.00"; "Get Commercial Registration Status GET /status/{id} 0.00").
 - "Prices do not include VAT" → live, 8 Dec, https://wathq.sa/pricing.
 - Saudi VAT 15% → zatca.gov.sa/en/RulesRegulations/VAT/Pages/About-Vat.aspx, search snippet read 8 Dec: "the VAT rate was increased to 15% on all taxable goods and services".
@@ -44,16 +44,16 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - Terms: account "is personal" → `research/paid-access.md:81` (wathq.sa/terms-and-conditions v1.2, 25 Jan 2026). Not re-read 8 Dec.
 - Payment: bank transfer or SADAD (packages); Mada, Visa, Mastercard, Apple Pay, SADAD (Basic invoices) → live, 8 Dec, https://wathq.sa/faq ("through bank transfer or through SADAD system"; "How to pay the basic package invoices? Through Mada,Visa ,Master card ,Apple pay and SADAD system").
 - Basic can't be cancelled; unused months not charged → live, 8 Dec, https://wathq.sa/faq ("Can I unsubscribe at any time? Cancellation is not possible, when the package is not used and there is no inquiries through it, no invoices will be charged").
-- sales@wathq.sa → live, 8 Dec, https://wathq.sa/faq; draft 2 → `email-drafts.md:32-47`.
-- Draft 2 asks for the "Commercial Registration status service" and three questions (`email-drafts.md:40-46`). Question 1 (Saudi ID or Iqama) is answered by `research/paid-access.md:71-72`; question 3 (name search) by `research/paid-access.md:66`. `/info`, not `/status`, gives the name → `research/paid-access.md:63-65`. The new questions (Basic, non-profit price, consent, a partner's account) follow from the FAQ and terms lines above.
+- sales@wathq.sa → live, 8 Dec, https://wathq.sa/faq; draft 2 → `email-drafts.md` draft 2.
+- Draft 2 asks for the "Commercial Registration status service" and three questions (`email-drafts.md` draft 2). Question 1 (Saudi ID or Iqama) is answered by `research/paid-access.md:71-72`; question 3 (name search) by `research/paid-access.md:66`. `/info`, not `/status`, gives the name → `research/paid-access.md:63-65`. The new questions (Basic, non-profit price, consent, a partner's account) follow from the FAQ and terms lines above.
 - The KYB and Lean Technologies resell Wathq data; prices by sales/demo only → `research/paid-access.md:88-93`.
 - QR code on the CR certificate as a guided check → `captcha-inventory.md:31`.
 
 ## Qatar
 
-- Tawtheeq login and company consent → `hard-countries.md:35`; `research/gulf.md:133`.
+- Tawtheeq login and company consent → `research/gulf.md:133`; `hard-countries.md` (Qatar block: "Qatari ID login").
 - Regulatory Record Report, Aug 2026: licence status, violations, closures; Tawtheeq login; company approval; fee not stated → `research/paid-access.md:167-172` (qatarlaw.com, 25 Aug 2026, not an official page).
-- Daem@moci.gov.qa, draft 1 (asks about data access and the Business Map) → `email-drafts.md:13-27`.
+- Daem@moci.gov.qa, draft 1 (asks about data access and the Business Map) → `email-drafts.md` draft 1.
 - Business Map: beta, "for informational purposes only", terms silent on reuse, labels suggest licence status per company → `research/laos-mongolia-congo.md:96-102`.
 - QFC register free, QFC firms only → `research/gulf.md:134,146`.
 
@@ -62,15 +62,15 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - AWS WAF CAPTCHA → `captcha-inventory.md:38`; `research/gulf.md:168`.
 - No API, paid plan or data-sharing programme found → `research/paid-access.md:181`.
 - Other e-services moved to ONE MOCI login, Nov 2026 → `research/gulf.md:169`.
-- No contact address; through the labour wing → `hard-countries.md:40-41`.
+- No contact address; through the labour wing → `hard-countries.md` (Kuwait block).
 
 ## UAE
 
-- One licence number can belong to several companies; name also checked → `hard-countries.md:43`.
+- One licence number can belong to several companies; name also checked → `hard-countries.md` (UAE block).
 - Dubai Pulse dataset "ded_license_master-open", mainland only, not free zones; last updated 22 Apr 2024 per a snippet → `research/gulf.md:87`; 27 Jul 2024 per a bayanat.ae snippet → `research/paid-access.md:199`.
 - API versions "require a permission request"; "within 14days" (snippet) → `research/gulf.md:87,103`.
 - Timed out from Dhaka on 6 Dec → `research/paid-access.md:197`; on 8 Dec → live, curl from Dhaka to https://www.dubaipulse.gov.ae/…/ded_license_master-open, no response in 20 s.
-- Federal register needs UAE PASS → `hard-countries.md:43`; `captcha-inventory.md:41`.
+- Federal register needs UAE PASS → `hard-countries.md` (UAE block); `captcha-inventory.md:41`.
 - Tahaqaq behind UAE PASS, seen 5 Dec; the bot no longer sends people there → `captcha-inventory.md:42,110`.
 - Dubai developer portal for government entities and service providers → `research/paid-access.md:204`.
 
@@ -80,7 +80,7 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - No API or paid plan; open data totals only → `research/paid-access.md:214-215`; `research/gulf.md:208`.
 - MOCIIP runs the register → `research/gulf.md:197`. (The name "Ministry of Commerce, Industry and Investment Promotion" is the plan's expansion of MOCIIP.)
 - info@tejarah.gov.om → `research/gulf.md:214`; `research/paid-access.md:216`.
-- Oman and Bahrain not in the 2026 top 20 → `hard-countries.md:3-80` (neither has a rank).
+- Oman and Bahrain not in the 2026 top 20 → `hard-countries.md` (whole file) (neither has a rank).
 
 ## Malaysia
 
@@ -98,7 +98,7 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - 500 a month: 6,000 × 15.40 = 92,400; − 1,165 = 91,235; + 1,088 = RM 92,323; ÷ 4.16 = USD 22,193 → arithmetic (same assumption).
 - Prior approval of Infomina and CCM (SSM) for API products; personal, non-sublicensable licence; no access "on another website or server" without Infomina's prior written permission; no training AI models without permission → live, 8 Dec, https://ssmsearch.com/docs/terms_of_service.pdf (downloaded with curl, read with pdftotext; clause after "PLUS or PREMIUM corporate plan").
 - customercare@ssmsearch.com → live, 8 Dec, https://ssmsearch.com/corporate.
-- SSM e-Info "Corporate Integration Data", price on enquiry; contact form ssm-einfo.my/contact → `research/paid-access.md:119,122`; draft 7 has a placeholder address and doesn't name that API → `email-drafts.md:175-186`.
+- SSM e-Info "Corporate Integration Data", price on enquiry; contact form ssm-einfo.my/contact → `research/paid-access.md:119,122`; draft 7 has a placeholder address and doesn't name that API → `email-drafts.md` draft 7.
 - Flagged-cases option: 25 profiles a month → `research/paid-access.md:159` (its RM 4,700 used older figures); recomputed: 300 × 15.40 = 4,620; − 1,165 = 3,455; + 1,088 = RM 4,543; ÷ 4.16 = USD 1,092 → arithmetic.
 - Malaysian service tax: not checked; listed as a question and under "Not included".
 
@@ -116,22 +116,22 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - Staff buy from outside Bangladesh → `research/paid-access.md:246`.
 - OpenAPI "Company Start – Portugal": €0.06 + VAT single request; "no free requests available"; by VAT number or NIPC; status ACTIVE, CEASED → live, 8 Dec, https://openapi.com/products/company-start-portugal.
 - 100 a month: 1,200 × €0.06 = €72; ÷ 0.920 = USD 78 → arithmetic.
-- Fallback via access code → `captcha-inventory.md:56`; `hard-countries.md:51-53`.
+- Fallback via access code → `captcha-inventory.md:56`; `hard-countries.md` (Portugal block).
 
 ## Iraq, Laos, Lebanon
 
-- Iraq search returns nothing; Br@mot.gov.iq → `hard-countries.md:72`; `research/mena-africa.md:140`.
+- Iraq search returns nothing; Br@mot.gov.iq → `hard-countries.md` (No usable register: Iraq); `research/mena-africa.md:140`.
 - Laos web service only for state agencies under a signed MOU → `research/laos-mongolia-congo.md:31`.
-- Laos recruitment suspended to end 2026 → `hard-countries.md:55`.
-- Lebanon empty pages; terms forbid reuse → `hard-countries.md:73`.
+- Laos recruitment suspended to end 2026 → `hard-countries.md` (Laos block).
+- Lebanon empty pages; terms forbid reuse → `hard-countries.md` (No usable register: Lebanon).
 
 ## Mauritius
 
-- Cloudflare Turnstile; MNS runs CBRD search → `captcha-inventory.md:62-63`; `hard-countries.md:58-59`.
+- Cloudflare Turnstile; MNS runs CBRD search → `captcha-inventory.md:62-63`; `hard-countries.md` (Mauritius block).
 - CBRIS Basic Mini 25: 25,000 calls/yr, MUR 3,800; "All prices are inclusive of VAT"; "Credit Card for payment in MUR"; "Payment in USD can only be made by Bank Transfer"; "All our charges are non-refundable" → live, 8 Dec, https://mns.mu/pricing-for-apimall/ (Firecrawl).
 - mnsmail@mns.mu → live, 8 Dec, https://mns.mu/pricing-for-apimall/ (page header).
 - That CBRIS Basic is the name and status search is unconfirmed → `research/paid-access.md:260`.
-- Draft 6 has a placeholder address → `email-drafts.md:162`.
+- Draft 6 has a placeholder address → `email-drafts.md` draft 6.
 - Mini packages in MUR only; CBRIS Basic 500,000 calls MUR 40,000 or USD 2,500; card for MUR, USD by bank transfer only → live, 8 Dec, https://mns.mu/pricing-for-apimall/ ("CBRIS Basic (Mini Packages) | Package | MUR"; "Basic (500,000 calls/yr) | 40,000 | 2,500"; "Credit Card for payment in MUR"; "Payment in USD can only be made by Bank Transfer").
 - MUR 3,800 ÷ 46.7 = USD 81 → arithmetic.
 
@@ -139,8 +139,8 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 
 - Source built, switched off → `navigator-bot/src/verify/sources/fj-roc.ts:90` (`enabled: false`).
 - No CAPTCHA → `research/americas-oceania.md:197`.
-- "prior written approval of the Government" → `research/americas-oceania.md:217`; `hard-countries.md:22`.
-- Draft 5, address not found → `email-drafts.md:139-141`.
+- "prior written approval of the Government" → `research/americas-oceania.md:217`; `hard-countries.md` (Fiji block).
+- Draft 5, address not found → `email-drafts.md` draft 5.
 
 ## Russia
 
@@ -149,7 +149,7 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - Bulk subscription RUB 150,000 a year → `research/serbia-russia-belarus.md:106`.
 - Paid to the Russian treasury; legal advice first → `research/serbia-russia-belarus.md:10,108`.
 - RUB 150,000 ÷ 83.2 = USD 1,803 → arithmetic.
-- Sanctions decision first → `hard-countries.md:63`.
+- Sanctions decision first → `hard-countries.md` (Russia block).
 
 ## Bahrain
 
@@ -208,13 +208,13 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - Indonesia, China, Hungary, Spain: guided self-check → `automation-research.md:73`; not in the bot's catalogue (above).
 - Democratic Republic of the Congo: rccm.cd works in a browser, proof-of-work check and anti-robot policy; ask GUCE (guce@guichetunique.cd) → `research/laos-mongolia-congo.md:82,94,110`.
 - India (login; open-data API timed out), Iran (unreachable; sanctions) → `automation-research.md:78`.
-- Congo: no public search; ACPCE (infos@acpce.cg) can confirm a registration → `hard-countries.md:81`.
+- Congo: no public search; ACPCE (infos@acpce.cg) can confirm a registration → `hard-countries.md` (No usable register: Congo).
 
 ## Cross-country
 
-- BMET stopped posting after 10 Dec 2025; data behind agency login at raims.oep.gov.bd → `hard-countries.md:80`; `research/paid-access.md:315`; `research/cross-country.md:88-89`.
+- BMET stopped posting after 10 Dec 2025; data behind agency login at raims.oep.gov.bd → `hard-countries.md` (BMET permission letters); `research/paid-access.md:315`; `research/cross-country.md:88-89`.
 - Letter ties employer to agency, visa number, salary → `research/cross-country.md:110`.
-- Draft 8 has no address ("[BMET Director General's office]") → `email-drafts.md:190-199`.
+- Draft 8 has no address ("[BMET Director General's office]") → `email-drafts.md` draft 8.
 - OpenCorporates free "at-scale access" for NGOs → live, 8 Dec, https://opencorporates.com/pricing/; Permitted Users are those "conducting public benefit research", at OpenCorporates' "sole discretion"; our use may not count as research → `research/cross-country.md:32`; ODbL share-alike → `research/cross-country.md:33`; contact form → `research/paid-access.md:278`.
 - OpenCorporates holdings: Malaysia 1,309,308; Bahrain 70,576; Mauritius 168,707; none for SA, QA, KW, OM, JO → `research/cross-country.md:35-38`.
 - GLEIF 1 of 16 → `research/cross-country.md:16`.
@@ -258,7 +258,26 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 
 - Wathq: Saudi ID or Iqama needed to register; terms v1.2 wording; Basic per-call prices; `/crNationalNumber` SAR 2 (not on the first page of the 8 Dec price list).
 - Portugal certidão €25.
-- Qatar Regulatory Record Report (news site only).
+- Qatar Regulatory Record Report (a law firm's site only).
 - Dubai Pulse permission terms (search snippet only).
 - South Africa CIPC prices (search snippets only).
 - Every line under "Other countries": from the 4 Dec research files.
+
+## Added after blind check 3 (8 Dec)
+
+- Live bot runs code from after the UK and Japan commit → live, 8 Dec, https://navigator-bot-i1tv.onrender.com/privacy shows "writes down any voice message you send as text", added in commit 1989d9e, which comes after 0306df30 (UK, Japan). `/health` `kb_commit` is the knowledge-base commit, not the code version. Not yet tried on WhatsApp → `../LOG.md` entry of 8 Dec (Open).
+- Fiji: catalogue mode "automatic" (`navigator-bot/src/verify/catalog.ts:785`), source `enabled: false` (`navigator-bot/src/verify/sources/fj-roc.ts:90`), so the bot says a check is being set up and gives the official page → `navigator-bot/src/verify/lookup.ts:79,92,199-204`.
+- Maldives refusal is HTTP 403 → `navigator-bot/src/verify/sources/mv-mbr.ts:91`; switch off if the server is refused too → `../LOG.md` entry of 7 Dec (Open).
+- Wathq prepaid renewal after 80% of credit or validity; start date = payment date → live, 8 Dec, https://wathq.sa/faq ("the option to renew the subscription is available if 80% of the transactions balance has been exhausted or after 80% of the validity of the balance on the chosen plan has been exhausted"; "The subscription start date is the same as the invoice payment date").
+- 90-day plan unused share: 300 checks × SAR 5 = SAR 1,500 of SAR 10,500; 1 − 1,500 ÷ 10,500 = 86% → arithmetic. Old-CR checks in the pilot: 300 × SAR 7 = SAR 2,100 → arithmetic.
+- Basic price matched by position, to confirm → `research/paid-access.md:33`.
+- The KYB "Powered by Wathq"; Lean "pulled live from MoC", built for Saudi fintechs → `research/paid-access.md:88-93`.
+- UAE free zones: DIFC browser only, ADGM terms forbid automation, DMCC directory has no licence number or status → `research/gulf.md:88-90`; session-token question → `automation-research.md:118`.
+- Iraq, Kurdistan Region: public JSON confirms a trade name exists only → `automation-research.md:61`; `research/mena-africa.md:110,119`.
+- FNS search answered test searches by script → `research/serbia-russia-belarus.md:75,84` (Route 1, live tests of 4 Dec).
+- Malaysia: MyData SSM API, price through sales, support@mydata-ssm.com.my → `research/paid-access.md:123-128`; MyGDX, government agencies only → `research/paid-access.md:146-147`.
+- data.go.kr also has child members under 14 → `research/east-south-asia.md:131`; so the plan says "Korean nationals or NTS-registered businesses".
+- Austria: or ask the Ministry of Justice (BMJ) → `research/europe.md:163`.
+- Denmark "normalt … tre ugers behandlingstid" → `research/europe.md:248`.
+- DR Congo: BunkerWeb proof-of-work plus anti-robot policy → `research/laos-mongolia-congo.md:110`.
+- OpenCorporates UAE chamber directories: Abu Dhabi 1,297, Dubai 1,552 (1,297 + 1,552 = 2,849) → `research/cross-country.md:36`.

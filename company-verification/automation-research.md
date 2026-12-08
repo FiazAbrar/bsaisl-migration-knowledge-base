@@ -41,7 +41,7 @@ Research of 4 Dec 2026. Seven agents researched the 48 countries in the sheet, i
 
 ### Paid official APIs (A$)
 
-- **Saudi Arabia:** Wathq API, by commercial registration (CR) or unified number only, no name search. Prepaid plans start at SAR 5,000 plus VAT, with a free trial (30 queries in 30 days on 8 Dec). Sign-up needs a Saudi ID or Iqama, so a partner in Saudi Arabia must hold the account. The developer portal only opens from Saudi IP addresses.
+- **Saudi Arabia:** Wathq API, by number only, no name search: active companies only by the unified number (700…); an old commercial registration (CR) number finds only struck-off companies (`research/paid-access.md:59-62`). Prepaid plans start at SAR 5,000 plus VAT, with a free trial (30 queries in 30 days on 8 Dec). Sign-up needs a Saudi ID or Iqama, so a partner in Saudi Arabia must hold the account. The developer portal only opens from Saudi IP addresses.
 - **South Africa:** CIPC Companies API. Access must be approved by CIPC; from search snippets only, R1,200, R6,000 or R198,000 a year after a free 100-call sandbox. Ask Data@cipc.co.za whether a Bangladeshi organisation can sign up.
 - **Malaysia:** SSM e-Info "Corporate Integration Data" API, price on enquiry only. Single profiles cost RM15.40.
 

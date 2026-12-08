@@ -5,24 +5,25 @@ Status on 8 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-
 ## Live: the bot searches the register itself
 
 - **Singapore** (No. 2): ACRA open data, data.gov.sg.
-- **Maldives** (No. 4): Business Registry search. Switched on 5 Dec; the registry is being told (email 3).
-- **Cambodia** (No. 13): Ministry of Commerce search. Switched on 5 Dec; the ministry is being told (email 4).
+- **Maldives** (No. 4): Business Registry search. Switched on 5 Dec; notice to the registry drafted, not sent (email 3). Its register refuses GitHub's servers (HTTP 403) since 6 Dec; whether it refuses the bot's server is not yet tested.
+- **Cambodia** (No. 13): Ministry of Commerce search. Switched on 5 Dec; notice to the ministry drafted, not sent (email 4: address not found).
 - **Cyprus** (No. 18): Registrar of Companies search. Its disclaimer sets no limit on reuse.
 - **Belarus** (No. 19): the tax ministry's State Register of Payers, by UNP (taxpayer number) only. Switched on 5 Dec after BRAC's go-ahead on sanctions. Its name search is behind a CAPTCHA, so it isn't used: the worker needs the employer's UNP.
 - **Serbia** (No. 11): APR's open-data file of companies, loaded into our database monthly and searched there (6 Dec). It leaves out closed companies and sole traders, so a number it doesn't have is "couldn't confirm", never a red flag.
-- **Jordan** (No. 7): the Companies Control Department (CCD) search pages, by 9-digit national establishment number or Arabic name (6 Dec; CCD is being told, email 4b). .gov.jo sites time out from Bangladesh, so it can only be tested from the bot's server or GitHub. Sole traders aren't in CCD's register, so a missing number is "couldn't confirm".
+- **Jordan** (No. 7): the Companies Control Department (CCD) search pages, by 9-digit national establishment number or Arabic name (6 Dec; notice to CCD drafted, not sent: email 4b, address not found). .gov.jo sites time out from Bangladesh, so it can only be tested from the bot's server or GitHub. Sole traders aren't in CCD's register, so a missing number is "couldn't confirm".
 - **Mongolia** (No. 20): GASR's open-data file of legal entities, loaded every two weeks (6 Dec). Names are Cyrillic only; the 7-digit register number is the sure search.
-- Outside the top 20: **France**, **Romania** (ANAF's taxpayer service, by fiscal code only; 6 Dec), and **Brunei** (the One Common Portal's entity search, by name or RC/P number; switched on 6 Dec, the registry is being told, email 4a).
+- Outside the top 20: **France**, **Romania** (ANAF's taxpayer service, by fiscal code only; 6 Dec), and **Brunei** (the One Common Portal's entity search, by name or RC/P number; switched on 6 Dec; notice drafted, not sent: email 4a, address not found).
 - **United Kingdom** (8 Dec): the Home Office register of licensed sponsors (workers), a free GOV.UK CSV loaded into our database weekly and searched by name. An employer not on it can't sponsor a work visa; a B rating is a red flag. Companies House (company status) needs a free API key we haven't registered yet.
 - **Japan** (8 Dec): the National Tax Agency's corporate-number site, by the 13-digit corporate number only (one public record page per check; terms: Public Data License 1.0). Name search needs the NTA Web-API's free application ID (2 weeks to a month).
 
 Paid and permission-based routes for the rest: `paid-access-plan.md`.
 
-## Close: free data, needs building
+## Close: built, waiting for permission
 
 - **Fiji** (No. 16)
-  - **Blocker:** the terms forbid reuse "without the prior written approval of the Government". The search also needs cookies.
-  - **Needs:** written approval (email 5). Cookie support is now built (used by Jordan).
+  - **Blocker:** the terms forbid reuse "without the prior written approval of the Government".
+  - **Now:** built and switched off; the bot says a check is being set up and gives the official page.
+  - **Needs:** written approval (email 5; address not found).
   - **Who:** the Registrar of Companies, then us.
 
 ## Hard: a person must check, until the government gives access
@@ -46,8 +47,9 @@ The bot answers these with the official page and steps (`needs_your_step`), then
   - **Needs:** for Dubai mainland, a test of Dubai Pulse's open licence dataset from our server, then its permission request (`paid-access-plan.md`).
   - **Who:** us.
 - **Italy** (No. 8)
-  - **Blocker:** Registro Imprese has invisible reCAPTCHA; only InfoCamere's paid service is open to programs.
-  - **Needs:** a decision on paying for it (price unknown). Low volume, so screenshot reading is enough for now.
+  - **Blocker:** Registro Imprese has invisible reCAPTCHA. Open to programs only for pay: InfoCamere's service (price unknown) or the reseller OpenAPI (€0.05 a call).
+  - **Now:** screenshot check (not yet tested on WhatsApp).
+  - **Needs:** a decision on paying (`paid-access-plan.md`).
   - **Who:** BRAC.
 - **Portugal** (No. 9)
   - **Blocker:** the public search has reCAPTCHA. The *certidão permanente* (the official company record) opens only with the company's access code.
