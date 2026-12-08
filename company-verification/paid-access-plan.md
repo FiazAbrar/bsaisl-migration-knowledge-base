@@ -17,7 +17,7 @@ Terms used throughout:
 
 ## The ask
 
-- **Priority:** money is limited, so the top 15 destinations (by Bangladeshi workers, OEP 2026) come first, and the rest only when money or volume allows. Of the top 15, five are already automatic (Singapore, Maldives, Jordan, Serbia, Cambodia); four have a paid route (Saudi Arabia, Italy, Portugal, Mauritius); four need only permission (Qatar, Kuwait, UAE, Iraq); Laos (recruitment suspended) and Lebanon (no usable register) have nothing to buy.
+- **Priority:** money is limited, so the top 15 destinations (by Bangladeshi workers, OEP 2026) come first, and the rest only when money or volume allows. Of the top 15, five are already automatic (Singapore, Maldives, Jordan, Serbia, Cambodia); four have a paid route (Saudi Arabia, Italy, Portugal, Mauritius); three need only permission (Qatar, Kuwait, UAE); Laos (recruitment suspended), Lebanon and Iraq (no usable register; for Iraq we ask whether a data feed exists) have nothing to buy.
 - **Budget, top 15:** approve USD 3,285 (BDT 4.10 lakh, Bangladeshi taka; 1 lakh = 100,000): one year of Italy, Portugal and Mauritius, and the first 90 days of Saudi Arabia.
   - It includes Saudi and Mauritian VAT. It leaves out Italian and Portuguese VAT, bank and card fees, and partner fees.
   - Saudi Arabia is USD 3,067 of it, one 90-day prepaid plan. If Wathq confirms its Basic package (billed for what is used) before the plan is bought, Basic is bought instead: USD 2,058 for a full year of all four.
