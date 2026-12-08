@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-08 · Permission plan PDF checked blind again, clarity and coverage fixes · agent for Angkon-Dutta-Joy
+
+- **Done:** three blind checkers read the top-15 PDF (numbers, facts against plan and code, a cold read as a manager). None found a wrong figure, rank or address. Fixed in the PDF: the ask reads "up to USD 3,285", and Basic is bought instead if Wathq confirms it (USD 2,058 a year); Malaysia marked optional; Wathq, MNS, BMET and MyData SSM explained where first used; "permission only" countries no longer read as free; Legal reviews every source BRAC signs for or pays (OpenAPI and the Saudi partner agreement added); draft 7 to be updated first; Malaysia's approvals split correctly (Infomina alone gives permission to show results; personal licence, no AI training); Korea's data office is phoned (no email known); the NTA ID waits for a Japanese reader; Laos's real reason (state agencies only); Qatar's address is a feedback inbox; the rules carry the plan's terms-review, "ready to switch on" and health-check lines and now sit after the top-15 steps; UK, Japan, Korea, Oman and Bahrain marked outside the top 20; RUB and ZAR rates added; the timeline no longer splits across pages. Still 5 pages.
+- **Where:** `company-verification/paid-access-plan.md` (legal review, decision 1, Week 1, Qatar address); `navigator-bot/src/verify/sources/by-grp.ts` (comment now says the Belarus go-ahead was the team's internal one, to be confirmed by management). The PDF is outside the repo.
+- **Checked by:** every amount, address, phone and percentage in the new PDF re-matched to the plan files by script (none missing); pages rendered and looked at.
+- **Tried and dropped:** smaller margins alone (still 6 pages); the rules moved instead.
+- **Open:** management's seven decisions; a decision date and a named contact person, which only BRAC can give.
+
 ## 2026-12-08 · Permission plan reordered: top 15 destinations first, Malaysia a separate choice · agent for Angkon-Dutta-Joy
 
 - **Done:** at the user's request (money is limited), the plan now asks first for the paid sources in Bangladesh's top 15 destinations (OEP 2026 ranks in `hard-countries.md`): Saudi Arabia for 90 days, Italy, Portugal and Mauritius, USD 3,285 (BDT 4.10 lakh), or USD 2,058 for a full year if Wathq's Basic package is confirmed. Malaysia (no 2026 rank, recruitment reopening) became its own decision: USD 4,424, USD 1,092 for flagged cases, or wait. The Korean partner moves to later. The ask, budget, timeline (top 15 first in Week 1) and decisions (now 7) in `paid-access-plan.md` are rewritten to match; the new sums are in `paid-access-sources.md`. The PDF for management was rewritten shorter and cleaner (5 pages): a top-15 table with status, next step and cost; one short block for each top-15 action; one table for the rest.

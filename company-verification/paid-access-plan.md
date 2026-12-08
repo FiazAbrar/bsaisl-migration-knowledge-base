@@ -26,7 +26,7 @@ Terms used throughout:
 - **Partners:** approve looking for a partner in Saudi Arabia (with a Saudi ID or Iqama, the residence permit) to hold a Wathq account for BRAC, under a written agreement, but only if Wathq first confirms in writing that such an account may serve BRAC's bot. South Korea (outside the top 15) can follow the same way later, once the tax service's data office says yes.
 - **Requests:** approve sending the requests and applications under Timeline in BRAC's name.
 - **Signatory:** name one person at BRAC to sign data agreements, hold vendor accounts and approve each payment.
-- **Legal review:** of the Wathq and MNS terms (and SSM Search's, from Infomina, if Malaysia is chosen) before BRAC signs or pays, and advice on Russia.
+- **Legal review:** of the terms of every source BRAC signs for or pays (Wathq, OpenAPI, MNS; SSM Search's, from Infomina, if Malaysia is chosen) and of the Saudi partner agreement, before BRAC signs or pays, and advice on Russia.
 - **Payment:** a BRAC card that can pay in Mauritian rupees, and a way to pay a Saudi bank transfer or SADAD bill (Saudi bill payment).
 - **Russia:** whether the bot may query Russia's tax-service register automatically, and whether BRAC may ever pay the Russian treasury. Belarus's tax register was switched on 5 Dec on the team's internal go-ahead on sanctions; please confirm or reverse that with this decision.
 - **Unchanged rule:** we never solve or bypass a CAPTCHA, nor pay anyone to.
@@ -78,7 +78,7 @@ Ordered by the number of Bangladeshi workers, using the rank in OEP's 2026 count
   - MOCI's "Regulatory Record Report" shows licence status, violations and closures, but needs a Tawtheeq login, and the company must approve each request. Its fee is not stated. Source: a Qatari law firm's site (August 2026), not yet confirmed on an official page.
   - MOCI's Business Map (businessmap.moci.gov.qa, in beta) may show each company's licence status. It says its data is "for informational purposes only", and its terms say nothing on reuse.
 - **Needs:** a data-access agreement with MOCI, or its permission to use the Business Map.
-- **Who acts:** we email Daem@moci.gov.qa (draft 1, ready; it asks about both).
+- **Who acts:** we email Daem@moci.gov.qa (draft 1, ready; it asks about both). It is the Business Map's feedback address, the only one found, so the email may need forwarding inside MOCI.
 - **Fallback:** the Qatar Financial Centre (QFC) register, free but only for QFC finance and professional firms; asking the employer, through the agency, for the Regulatory Record Report; the Bangladesh embassy labour wing.
 
 ### Kuwait (No. 5)
@@ -326,7 +326,7 @@ None is in the 2026 top 20 in `hard-countries.md`.
 0. **Now, before approval (our own tests, no cost):** one WhatsApp check each for the Maldives (does its register refuse our server?), the UK, Japan, and the eight screenshot countries not yet tried. Test from our server: Dubai Pulse.
 1. **Week 1 after approval:**
    - Top 15 first. Send: draft 1 (Qatar). Update, then send: draft 2 (Wathq: new questions), draft 6 (MNS: address and questions). Write and send: The KYB and Lean Technologies (Saudi Arabia), Iraq, OpenAPI, InfoCamere.
-   - The rest, which cost nothing but time. Apply: Companies House key, NTA Web-API ID, OpenCorporates licence. Write and send: the NTS data office (South Korea), Oman, Bahrain. If Malaysia is chosen: update and send draft 7 (SSM e-Info: contact form, API name), and write to Infomina and MyData SSM.
+   - The rest, which cost nothing but time. Apply: Companies House key, OpenCorporates licence; the NTA Web-API ID once someone who reads Japanese is found. Phone the NTS data office (South Korea; no email known). Write and send: Oman, Bahrain. If Malaysia is chosen: update and send draft 7 (SSM e-Info: contact form, API name), and write to Infomina and MyData SSM.
    - Ask BRAC's lawyers to review the Wathq, Infomina and MNS terms, and to advise on Russia.
 2. **Weeks 2–4:** send draft 3 (Maldives), changed if the test shows the register refuses our server. If Dubai Pulse answered our server, send its permission request. BRAC's signatory asks the Kuwait labour wing to approach MOCI. Get answers from Wathq, Infomina, MNS, OpenAPI and the NTS data office; look for the Saudi partner only where the answer allows it (the Korean one later, the same way). Find addresses for drafts 4, 4a, 4b, 5 and 8, and send them.
 3. **Month 2:** build what the answers allow, each switched off until its permission arrives: OpenAPI (Italy, Portugal), Companies House (UK), the NTA Web-API (Japan), and Wathq on its 30 free trial queries once an account holder is in place (the trial needs a Wathq account, which needs a Saudi ID or Iqama).
@@ -336,10 +336,10 @@ None is in the 2026 top 20 in `hard-countries.md`.
 
 ## Decisions needed
 
-1. Approve USD 3,285 (BDT 4.10 lakh) for the paid sources in the top 15 destinations: Saudi Arabia (first 90 days), Italy, Portugal and Mauritius. The rest of the Saudi year comes back for decision.
+1. Approve up to USD 3,285 (BDT 4.10 lakh) for the paid sources in the top 15 destinations: Saudi Arabia (first 90 days), Italy, Portugal and Mauritius. If Wathq confirms Basic first, Basic is bought instead (USD 2,058 for a full year of all four); otherwise the rest of the Saudi year comes back for decision.
 2. Malaysia: every check automatic (USD 4,424 a year), flagged cases only (USD 1,092), or wait until recruitment volume returns?
 3. Who at BRAC signs agreements, holds accounts and approves payments?
 4. Approve looking for a partner in Saudi Arabia to hold a Wathq account, only after Wathq agrees in writing. Does BRAC have contacts there?
 5. May we send the requests in BRAC's name?
-6. Legal review of the Wathq and MNS terms (and SSM Search's, if Malaysia is chosen), and a way to pay in Mauritian rupees and by Saudi bank transfer or SADAD.
+6. Legal review of the terms of Wathq, OpenAPI and MNS (and SSM Search's, if Malaysia is chosen) and of the Saudi partner agreement, and a way to pay in Mauritian rupees and by Saudi bank transfer or SADAD.
 7. Russia: may the bot query Russia's tax-service register automatically, and may BRAC ever pay the Russian treasury? And confirm or reverse the Belarus go-ahead.

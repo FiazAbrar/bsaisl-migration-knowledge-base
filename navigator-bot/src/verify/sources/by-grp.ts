@@ -16,7 +16,8 @@
  *   is shown; nothing is stored.
  *
  * Terms: none published; the ministry publishes the example URL for public use. Switched on 5 Dec 2026 after
- * BRAC's go-ahead on Belarus (a free government register; no payment or contract involved).
+ * the team's internal go-ahead on Belarus (a free government register; no payment or contract involved), to be
+ * confirmed or reversed by BRAC management with the Russia decision.
  */
 
 import { z } from "zod";
