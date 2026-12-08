@@ -183,7 +183,7 @@ Dear Sir or Madam,
 
 BRAC is a Bangladeshi non-profit. We are building a free service that helps Bangladeshi workers check that their Malaysian employer is a registered, active company before they pay recruiters.
 
-Could SSM tell us its options and prices for looking up company status by registration number or name through a data service? Our volume would be low: a few hundred lookups a month to begin with.
+Could SSM tell us its options and prices for looking up company status by registration number or name through a data service? Our volume would be low: about 100 lookups a month to begin with.
 
 Kind regards,
 

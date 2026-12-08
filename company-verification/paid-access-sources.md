@@ -6,14 +6,14 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 
 ## Status (Where we stand)
 
-- 13 automatic countries, and Belarus by UNP only, Romania by fiscal code only → `hard-countries.md` (Live); switched on in code: `navigator-bot/src/verify/sources/*.ts`, `enabled: true` in bn-ocp, by-grp, cy-drcor, fr-rne, gb-sponsors, jo-ccd, jp-nta, kh-moc, mn-gasr, mv-mbr, ro-anaf, rs-apr, sg-acra (checked 8 Dec). UK and Japan pushed in commit 0306df30; live: https://navigator-bot-i1tv.onrender.com/health showed kb_commit "1989d9e" (after 0306df30) on 8 Dec.
+- 13 automatic countries, and Belarus by UNP only, Romania by fiscal code only → `hard-countries.md` (Live); switched on in code: `navigator-bot/src/verify/sources/*.ts`, `enabled: true` in bn-ocp, by-grp, cy-drcor, fr-rne, gb-sponsors, jo-ccd, jp-nta, kh-moc, mn-gasr, mv-mbr, ro-anaf, rs-apr, sg-acra (checked 8 Dec). UK and Japan pushed in commit 0306df30; the live bot runs that code → "Live bot runs code from after the UK and Japan commit" under "Added after blind check 3".
 - Maldives answers GitHub's US servers with HTTP 403 since 6 Dec; works from Dhaka; Render test pending → `../LOG.md` entry of 7 Dec "Employer check health: the Maldives skipped on GitHub".
 - Notices drafted, not sent; only the Maldives address known (business@1500help.mv) → `email-drafts.md` drafts 3, 4, 4a, 4b ("To:" lines).
 - Screenshot check for Saudi Arabia (ZATCA), Kuwait (MOCI), UAE (Invest in Dubai, DET and DDA), tested on WhatsApp 7 Dec → `hard-countries.md` (intro of "Hard: a person must check"); DET and DDA rows → `../LOG.md` entry "a list of results is read row by row" (7 Dec).
 - UK and Japan automatic, South Korea screenshot check, 8 Dec → `navigator-bot/src/verify/catalog.ts:1068` (gb, mode "automatic"), `:1133` (jp, "automatic"), `:1200` (kr, "guided"); `../LOG.md` entry of 8 Dec "UK sponsor register and Japan corporate number automatic; South Korea by screenshot". Korea not yet tested on WhatsApp.
 - Terms explained in the plan (API, CAPTCHA brands, CSV, NGO) are standard definitions, not sourced claims.
-- Screenshot check in 11 countries: mode "guided" in `navigator-bot/src/verify/catalog.ts` for sa (:57), kw (:286), ae (:356), it (:476), la (:597), mu (:748), ru (:817), my (:993), kr (:1200), om (:1285), bh (:1322); every guided country gets the page and steps, then a screenshot request → `navigator-bot/src/conversation/check-flow.ts` (`guide()`). Fallback mode: qa, pt, iq, lb, cg. WhatsApp tests on 7 Dec for Saudi Arabia, Kuwait, UAE only → `hard-countries.md` (Hard section).
-- Countries not in the catalogue get a "not researched" answer → `navigator-bot/src/verify/catalog.ts` (no entry for id, cn, hu, es, cd).
+- Screenshot check in 11 countries: mode "guided" in `navigator-bot/src/verify/catalog.ts` for sa (:57), kw (:286), ae (:356), it (:476), la (:597), mu (:748), ru (:817), my (:993), kr (:1200), om (:1285), bh (:1322); every guided country gets the page and steps, then a screenshot request → `navigator-bot/src/conversation/check-flow.ts` (`guide()`). Fallback mode: qa, pt, iq, lb, cg. If the first message names such a country, the chat first asks "Which country is the employer in?" → `navigator-bot/src/conversation/check-flow.ts:336-339`; naming it again gets the "can't check" reply (below). WhatsApp tests on 7 Dec for Saudi Arabia, Kuwait, UAE only → `hard-countries.md` (Hard section).
+- "No check, every other country": in the chat, a country with no enabled source and no screenshot check (Fiji, the fallback countries qa, pt, iq, lb, cg, and countries not in the catalogue, such as id, cn, hu, es, cd) gets the reply "I can't check companies in that country automatically yet. I can check: … For other countries, ask the agency for the employer's registration certificate, and ask the Bangladesh embassy's labour wing to confirm the employer." → `navigator-bot/src/conversation/check-flow.ts:126-128` (text), `:349-352` (`detectCountry` finds only enabled sources; `guidedCountry` only guided entries). The web API (`lookup()`) answers "coming soon" or "not researched" instead → `navigator-bot/src/verify/lookup.ts:79,92,199-204`; the plan describes the chat.
 - Rank order "OEP's 2026 country-clearance report" → `hard-countries.md` (opening line); ranks per country → `hard-countries.md`. The report itself is not in the repo. Malaysia, Oman, Bahrain, UK, Japan and South Korea have no rank there.
 
 ## Saudi Arabia
@@ -39,15 +39,21 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - New plan list shows only Trial, Prepaid, Enterprise → live, 8 Dec, https://wathq.sa/pricing.
 - FAQ still describes Basic → live, 8 Dec, https://wathq.sa/faq ("four types of packages: the trail package, the basic package, the prepaid package, and the enterprise package").
 - Trial 30 queries in 30 days → live, 8 Dec, https://wathq.sa/pricing ("30 free queries for 30 days"); once per subscriber → https://wathq.sa/faq ("will not be able to subscribe again to the trail package").
-- Only Saudi ID or Iqama holders can register → `research/paid-access.md:71-72` (wathq.sa `main.js`, 6 Dec). Not re-checked 8 Dec.
+- Only Saudi ID or Iqama holders can register → `research/paid-access.md:71-72` (wathq.sa `main.js`, 6 Dec). Re-checked 8 Dec in wathq.sa `main.js` ("Version : 5.20.0"): the sign-up identity form has `nationalId:["",[T.required,T.pattern("^[0-9]{10}$"),kt.nationalId()]]`, checked with `validateSAID`, the Saudi ID and Iqama number check.
 - FAQ: "The data shall not be used for political and commercial purposes and the customer undertakes to limit the use of the service to him personally and for purposes related to the use of the Service, and not to seek any commercial or personal benefit from the use without the express consent of the service provider" → live, 8 Dec, https://wathq.sa/faq.
-- Terms: account "is personal" → `research/paid-access.md:81` (wathq.sa/terms-and-conditions v1.2, 25 Jan 2026). Not re-read 8 Dec.
+- Terms: "The account assigned to the Service Applicant is personal and may only be used by the Service Applicant or its authorized representatives." → wathq.sa `main.js`, downloaded 8 Dec (the terms text is built into the site's script); first seen 6 Dec → `research/paid-access.md:81` (terms v1.2, 25 Jan 2026).
 - Payment: bank transfer or SADAD (packages); Mada, Visa, Mastercard, Apple Pay, SADAD (Basic invoices) → live, 8 Dec, https://wathq.sa/faq ("through bank transfer or through SADAD system"; "How to pay the basic package invoices? Through Mada,Visa ,Master card ,Apple pay and SADAD system").
 - Basic can't be cancelled; unused months not charged → live, 8 Dec, https://wathq.sa/faq ("Can I unsubscribe at any time? Cancellation is not possible, when the package is not used and there is no inquiries through it, no invoices will be charged").
 - sales@wathq.sa → live, 8 Dec, https://wathq.sa/faq; draft 2 → `email-drafts.md` draft 2.
 - Draft 2 asks for the "Commercial Registration status service" and three questions (`email-drafts.md` draft 2). Question 1 (Saudi ID or Iqama) is answered by `research/paid-access.md:71-72`; question 3 (name search) by `research/paid-access.md:66`. `/info`, not `/status`, gives the name → `research/paid-access.md:63-65`. The new questions (Basic, non-profit price, consent, a partner's account) follow from the FAQ and terms lines above.
 - The KYB and Lean Technologies resell Wathq data; prices by sales/demo only → `research/paid-access.md:88-93`.
 - QR code on the CR certificate as a guided check → `captcha-inventory.md:31`.
+
+## The ask
+
+- Belarus switched on 5 Dec on the team's go-ahead ("The user gave the go-ahead on sanctions"), not a BRAC management decision → `../LOG.md` entry of 5 Dec (Belarus, `by-grp`); so the plan asks management to confirm it with the Russia decision.
+- Draft 2 already asks "Is there a non-profit or low-volume plan below the SAR 5,000 prepaid minimum?" → `email-drafts.md` draft 2, question 2.
+- Draft 7's "To:" is a placeholder; SSM e-Info is reached by contact form → `email-drafts.md` draft 7; `research/paid-access.md:122`.
 
 ## Qatar
 
@@ -90,7 +96,7 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - No name-search endpoint → `research/paid-access.md:138`; live, 8 Dec, https://ssmsearch.com/catalog (no search endpoint listed).
 - Company profile includes officers and shareholders; business profile includes owners → live, 8 Dec, https://ssmsearch.com/catalog ("(e) Details of company officers & secretary", "(f) Information of shareholder details"; Business Profile "(m) Detailed information of current & previous business owners").
 - Terms forbid using the service "to create or attempt to create a substitute or similar service or product to the Platform" → live, 8 Dec, https://ssmsearch.com/docs/terms_of_service.pdf (clause (c), read with pdftotext).
-- PRO PLUS RM 1,088/365 days, 1,088 S-Points + 77 bonus, "Access to API", only plan with API → live, 8 Dec, https://ssmsearch.com/corporate (PAY PER USE, PRO LITE and PRO say "Without API Access").
+- PRO PLUS RM 1,088/365 days, 1,088 S-Points + 77 bonus, "Access to API", only listed plan with API → live, 8 Dec, https://ssmsearch.com/corporate (PAY PER USE, PRO LITE and PRO say "Without API Access"). The terms also name a PREMIUM plan ("the PLUS or PREMIUM corporate plan") → `research/paid-access.md:140`.
 - 1 S-Point = RM 1.00 → live, 8 Dec, https://ssmsearch.com/corporate.
 - Company and business profile 15.40 S-Points per request → live, 8 Dec, https://ssmsearch.com/catalog.
 - About 75 checks from the plan's points: 1,165 ÷ 15.40 = 75.6 → arithmetic.
@@ -98,7 +104,7 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - 500 a month: 6,000 × 15.40 = 92,400; − 1,165 = 91,235; + 1,088 = RM 92,323; ÷ 4.16 = USD 22,193 → arithmetic (same assumption).
 - Prior approval of Infomina and CCM (SSM) for API products; personal, non-sublicensable licence; no access "on another website or server" without Infomina's prior written permission; no training AI models without permission → live, 8 Dec, https://ssmsearch.com/docs/terms_of_service.pdf (downloaded with curl, read with pdftotext; clause after "PLUS or PREMIUM corporate plan").
 - customercare@ssmsearch.com → live, 8 Dec, https://ssmsearch.com/corporate.
-- SSM e-Info "Corporate Integration Data", price on enquiry; contact form ssm-einfo.my/contact → `research/paid-access.md:119,122`; draft 7 has a placeholder address and doesn't name that API → `email-drafts.md` draft 7.
+- SSM e-Info "Corporate Integration Data", price on enquiry; contact form ssm-einfo.my/contact → `research/paid-access.md:119,122`; draft 7 has a placeholder address and doesn't name that API → `email-drafts.md` draft 7 (its volume line now says about 100 lookups a month, matching the plan's assumption).
 - Flagged-cases option: 25 profiles a month → `research/paid-access.md:159` (its RM 4,700 used older figures); recomputed: 300 × 15.40 = 4,620; − 1,165 = 3,455; + 1,088 = RM 4,543; ÷ 4.16 = USD 1,092 → arithmetic.
 - Malaysian service tax: not checked; listed as a question and under "Not included".
 
@@ -112,7 +118,7 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 ## Portugal
 
 - reCAPTCHA; register site refuses Bangladesh → `captcha-inventory.md:49-50`.
-- Certidão permanente €25 for 1 year → `research/paid-access.md:245` (registo.justica.gov.pt and eportugal.gov.pt, via WebSearch summary, 6 Dec). Not re-checked: eportugal.gov.pt failed TLS through Firecrawl on 8 Dec and returned no text to curl.
+- Certidão permanente €25 for 1 year → `research/paid-access.md:245` (registo.justica.gov.pt and eportugal.gov.pt, via WebSearch summary, 6 Dec). On 8 Dec a Firecrawl search snippet of justica.gov.pt ("Pedir certidão permanente de associação") showed the table "Certidão permanente de registo comercial … 1 ano … 25€"; the commercial page itself returned 503 ("Em manutenção"), so it was not read in full.
 - Staff buy from outside Bangladesh → `research/paid-access.md:246`.
 - OpenAPI "Company Start – Portugal": €0.06 + VAT single request; "no free requests available"; by VAT number or NIPC; status ACTIVE, CEASED → live, 8 Dec, https://openapi.com/products/company-start-portugal.
 - 100 a month: 1,200 × €0.06 = €72; ÷ 0.920 = USD 78 → arithmetic.
@@ -127,6 +133,7 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 
 ## Mauritius
 
+- MNS API access only "after successful registration and payment" → `research/paid-access.md:253`; so Timeline step 4 builds MNS after purchase.
 - Cloudflare Turnstile; MNS runs CBRD search → `captcha-inventory.md:62-63`; `hard-countries.md` (Mauritius block).
 - CBRIS Basic Mini 25: 25,000 calls/yr, MUR 3,800; "All prices are inclusive of VAT"; "Credit Card for payment in MUR"; "Payment in USD can only be made by Bank Transfer"; "All our charges are non-refundable" → live, 8 Dec, https://mns.mu/pricing-for-apimall/ (Firecrawl).
 - mnsmail@mns.mu → live, 8 Dec, https://mns.mu/pricing-for-apimall/ (page header).
@@ -161,8 +168,8 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 
 - Sponsor register CSV, updated on working days → `research/europe.md:58`. The bot reloads it weekly → `navigator-bot/src/verify/sources/gb-sponsors.ts` (`maxAgeDays: 7`).
 - 7 Dec file, 10,907,938 bytes → live, 8 Dec, https://www.gov.uk/api/content/government/publications/register-of-licensed-sponsors-workers (`details.attachments[0]`: `…Web_Register_-_2026-12-07.csv`, `file_size` 10907938).
-- No company number; match by name and town → `research/europe.md:59-60`.
-- Companies House key free → `automation-research.md:20`; `build-plan.md:135`. (The authorisation guide read 8 Dec states no fee either way.)
+- No company number; the bot searches by name only and shows the town → `navigator-bot/src/verify/sources/gb-sponsors.ts:13` ("searched by name only"); `research/europe.md:59-60`.
+- Companies House API "free of charge" → live, 8 Dec, https://www.api.gov.uk/ch/companies-house/ ("The Companies House API provides access to all of the public data we hold on companies free of charge"); also `automation-research.md:20`; `build-plan.md:135`.
 - "up to 600 requests within a five-minute period" → live, 8 Dec, https://developer-specs.company-information.service.gov.uk/guides/rateLimiting.
 - User account, then "register the application … as an API Key application" → live, 8 Dec, https://developer.company-information.service.gov.uk/get-started and https://developer-specs.company-information.service.gov.uk/guides/authorisation.
 
@@ -184,6 +191,7 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - Free ("비용부과유무 무료"); approval automatic ("개발단계 : 자동승인 / 운영단계 : 자동승인"); "1회 100건, 1일 100만건 제한" → live, 8 Dec, https://www.data.go.kr/data/15081808/openapi.do.
 - Account types: Korean nationals 14+ ("만 14세 이상 내국인"), NTS-registered businesses ("국세청에 등록된 사업자"); identity verification step ("본인인증") → live, 8 Dec, https://www.data.go.kr/uim/login/signupView.do.
 - Scope of permitted use: no restriction ("이용허락범위 제한 없음") → live, 8 Dec, https://www.data.go.kr/data/15081808/openapi.do (section "이용 조건 및 라이선스 정보").
+- NTS data office ("국세청 기획조정관실 국세데이터담당관실"), telephone "+82-44-204-2370" → live, 8 Dec, https://www.data.go.kr/data/15081808/openapi.do (page metadata `creator.contactPoint`).
 - Now: Hometax screenshot check, no login; EPS only through BOESL → `navigator-bot/src/verify/catalog.ts:1194` onwards (kr, mode "guided"); `hard-countries.md` South Korea block.
 - NPS file: Korean names, enrolled/withdrawn, first 6 of 10 digits, free, no key → `research/east-south-asia.md:113,152`; 588,075 rows, 115 MB, too big for the free database → `hard-countries.md` South Korea block.
 
@@ -230,10 +238,11 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 
 ## Budget
 
-- Exchange rates → live, 8 Dec, https://open.er-api.com/v6/latest/USD ("time_last_update_utc": Tue, 08 Dec 2026 00:02:31 +0000): SAR 3.75, MYR 4.163628, MUR 46.726955, EUR 0.920296, GBP 0.76957, ZAR 17.395945, RUB 83.169242, DZD 138.537081. Rounded in the plan. Cross-check, ECB rates for 7 Dec via https://api.frankfurter.dev: EUR 0.92039, GBP 0.77009, MYR 4.163, ZAR 17.396.
+- Exchange rates → live, 8 Dec, https://open.er-api.com/v6/latest/USD ("time_last_update_utc": Tue, 08 Dec 2026 00:02:31 +0000): BDT 124.936455, SAR 3.75, MYR 4.163628, MUR 46.726955, EUR 0.920296, GBP 0.76957, ZAR 17.395945, RUB 83.169242, DZD 138.537081. Rounded in the plan. Cross-check, ECB rates for 7 Dec via https://api.frankfurter.dev: EUR 0.92039, GBP 0.77009, MYR 4.163, ZAR 17.396.
 - Volumes 100 and 500 a month → the plan's assumption (the 6 Dec research also assumed 100 and 500: `research/paid-access.md:107`).
 - Saudi pilot, one 90-day plan: SAR 10,000 × 1.15 = SAR 11,500; ÷ 3.75 = USD 3,067 → arithmetic.
 - Saudi with Basic, 100 a month: 1,200 × SAR 5 = SAR 6,000; × 1.15 = SAR 6,900; ÷ 3.75 = USD 1,840 → arithmetic.
+- Rest of the Saudi year after the 90-day plan: prepaid, three more plans: SAR 30,000 × 1.15 = SAR 34,500; ÷ 3.75 = USD 9,200; 7,709 + 9,200 = 16,909. Basic: 9 months × 100 = 900 checks × SAR 5 = SAR 4,500; × 1.15 = SAR 5,175; ÷ 3.75 = USD 1,380; 7,709 + 1,380 = 9,089; × 124.9 = BDT 11.35 lakh, shown as 11.4 → arithmetic.
 - Saudi with Basic, 500 a month: 6,000 × SAR 5 = SAR 30,000; × 1.15 = SAR 34,500; ÷ 3.75 = USD 9,200 → arithmetic.
 - Saudi prepaid capacity: SAR 10,000 + 5% = SAR 10,500 ÷ SAR 5 = 2,100 checks per 90 days; 500 a month × 3 = 1,500 → arithmetic.
 - Malaysia, Italy, Portugal, Mauritius lines → see their sections above.
@@ -244,6 +253,10 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - Portugal certidão €25 ÷ 0.920 = USD 27 → arithmetic.
 - Old CR numbers: +SAR 2 × 1.15 ÷ 3.75 per check; 1,200 checks = USD 736; 6,000 = USD 3,680; prepaid credit SAR 10,500 ÷ SAR 7 = 1,500 checks per 90 days = 500 a month → arithmetic.
 - Malaysia share of the pilot: 4,424 ÷ 7,709 = 57% → arithmetic.
+- Flagged-cases pilot: 3,067 + 1,092 + 81 + 59 + 78 = 4,377 → arithmetic.
+- Taka (1 lakh = 100,000), at BDT 124.9: 7,709 → 9.63 lakh; 4,377 → 5.47 lakh; 16,909 → 21.1 lakh; 6,482 → 8.10 lakh; 35,252 → 44.0 lakh → arithmetic.
+- Every USD figure is worked from the rounded rates shown in the plan (so a reader can repeat it); at the unrounded rates Malaysia would be USD 4,420 and 22,174, a difference under 0.1%.
+- OpenCorporates £2,250 ÷ 0.770 = USD 2,922 → arithmetic.
 - Scale sum 12,267 + 22,193 + 81 + 320 + 391 = 35,252; with Basic 9,200 + 22,193 + 81 + 320 + 391 = 32,185 → arithmetic.
 - Mauritius prices include VAT → live, 8 Dec, https://mns.mu/pricing-for-apimall/. Italy and Portugal "+ VAT" → live, 8 Dec, openapi.com pages above.
 
@@ -252,12 +265,13 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - First five rules carried from the 6 Dec draft (`paid-access-plan.md` of 6 Dec, "Rules for every paid or agreed source"; `git show HEAD:company-verification/paid-access-plan.md`).
 - No personal data (owners, managers, shareholders) → also `build-plan.md:40`.
 - No CAPTCHA solving → `captcha-inventory.md:7`.
-- "Monthly" spending cap and "BRAC pays the vendor directly" are new proposals in this draft.
+- "Monthly" spending cap, "BRAC pays the vendor directly", the health check that costs nothing (free call or real-check errors), and paying for a plan only once its permission has arrived are new proposals in this draft. Reasons for the last: Wathq plans start on the payment date (FAQ line under Saudi Arabia); MNS "All our charges are non-refundable" (Mauritius).
+- "What approval changes for workers", "If not approved" and "Report back" in The ask follow from the per-country "Now" and "Route" lines; the report after 90 days is a new proposal.
 
 ## Not re-checked on 8 Dec (figures kept from earlier research)
 
-- Wathq: Saudi ID or Iqama needed to register; terms v1.2 wording; Basic per-call prices; `/crNationalNumber` SAR 2 (not on the first page of the 8 Dec price list).
-- Portugal certidão €25.
+- Wathq: Basic per-call prices; `/crNationalNumber` SAR 2 (not on the first page of the 8 Dec price list).
+- Portugal certidão €25: snippet only (the page was under maintenance).
 - Qatar Regulatory Record Report (a law firm's site only).
 - Dubai Pulse permission terms (search snippet only).
 - South Africa CIPC prices (search snippets only).
@@ -265,8 +279,8 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 
 ## Added after blind check 3 (8 Dec)
 
-- Live bot runs code from after the UK and Japan commit → live, 8 Dec, https://navigator-bot-i1tv.onrender.com/privacy shows "writes down any voice message you send as text", added in commit 1989d9e, which comes after 0306df30 (UK, Japan). `/health` `kb_commit` is the knowledge-base commit, not the code version. Not yet tried on WhatsApp → `../LOG.md` entry of 8 Dec (Open).
-- Fiji: catalogue mode "automatic" (`navigator-bot/src/verify/catalog.ts:785`), source `enabled: false` (`navigator-bot/src/verify/sources/fj-roc.ts:90`), so the bot says a check is being set up and gives the official page → `navigator-bot/src/verify/lookup.ts:79,92,199-204`.
+- Live bot runs code from after the UK and Japan commit → live, 8 Dec, https://navigator-bot-i1tv.onrender.com/privacy shows "writes down any voice message you send as text", added in commit b743b2ad and merged to main by 1989d9ec, which also contains 0306df30 (UK, Japan); Render deploys main. `/health` `kb_commit` is the knowledge-base commit, not the code version. Not yet tried on WhatsApp → `../LOG.md` entry of 8 Dec (Open).
+- Fiji: catalogue mode "automatic" (`navigator-bot/src/verify/catalog.ts:785`), source `enabled: false` (`navigator-bot/src/verify/sources/fj-roc.ts:90`), so the web API says a check is being set up (`navigator-bot/src/verify/lookup.ts:79,92,199-204`), and the chat gives the "can't check" reply with general advice (Status section above).
 - Maldives refusal is HTTP 403 → `navigator-bot/src/verify/sources/mv-mbr.ts:91`; switch off if the server is refused too → `../LOG.md` entry of 7 Dec (Open).
 - Wathq prepaid renewal after 80% of credit or validity; start date = payment date → live, 8 Dec, https://wathq.sa/faq ("the option to renew the subscription is available if 80% of the transactions balance has been exhausted or after 80% of the validity of the balance on the chosen plan has been exhausted"; "The subscription start date is the same as the invoice payment date").
 - 90-day plan unused share: 300 checks × SAR 5 = SAR 1,500 of SAR 10,500; 1 − 1,500 ÷ 10,500 = 86% → arithmetic. Old-CR checks in the pilot: 300 × SAR 7 = SAR 2,100 → arithmetic.

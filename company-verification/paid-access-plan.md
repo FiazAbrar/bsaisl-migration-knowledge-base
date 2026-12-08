@@ -1,74 +1,77 @@
 # Employer check: what we need to pay for or ask permission for, country by country
 
-Proposal for BRAC management, 8 December 2026. It replaces the draft of 6 December. Every price, limit, address and rule is traced to its source in `paid-access-sources.md`. Background: `hard-countries.md`, `research/paid-access.md`, `captcha-inventory.md`, `automation-research.md`. "Draft 2" means section 2 of `email-drafts.md`.
+Proposal for BRAC management, 8 December 2026, from the BSAISL team (BRAC Student AI Solutions Lab) at BRAC IT ("we" below). It replaces the draft of 6 December. Every price, limit, address and rule is traced to its source in `paid-access-sources.md`. Background: `hard-countries.md`, `research/paid-access.md`, `captcha-inventory.md`, `automation-research.md`. "Draft 2" means section 2 of `email-drafts.md`.
 
 The employer check is the part of the Navigator bot that looks up the employer named in a job offer in the destination country's official company register. Where the bot can't search a register itself, the person searches the official page on their own phone and sends a screenshot, which the bot reads and compares (the "screenshot check").
 
 Terms used throughout:
-- **API:** a connection through which a program asks another organisation's system for data.
+- **API:** a connection through which a program asks another organisation's system for data. One check uses one call.
 - **CAPTCHA:** the "type the letters you see" or picture-puzzle test that keeps programs out of a website. reCAPTCHA (Google), hCaptcha, AWS WAF (Amazon) and Turnstile (Cloudflare) are brands of it.
 - **CSV:** a spreadsheet file that programs can read.
 - **NGO:** non-governmental organisation, such as BRAC.
 - **VAT:** value added tax.
 - **BMET:** the Bureau of Manpower, Employment and Training, Bangladesh's overseas-employment office. OEP, its Overseas Employment Platform, is where its records now sit.
 - **Permission letter:** BMET's approval of a job order, naming the employer, the recruiting agency and the salary.
-- **Wathq:** the Saudi Ministry of Commerce's paid company-data service. Its "Basic package" bills only for what is used.
-- **Daily health check:** a test the bot runs every day to see that each register still answers.
+- **Wathq:** the Saudi Ministry of Commerce's paid company-data service, run by the company Thiqah Business Services. Its "Basic package" bills each month only for what was used.
+- **Health check:** a test the bot runs every day to see that each register still answers.
 
 ## The ask
 
-- **Budget:** approve a pilot estimated at USD 7,709, before taxes and partner fees (see Budget). It pays for one year in Malaysia, Mauritius, Italy and Portugal, and for the first 90 days in Saudi Arabia. A full Saudi year on prepaid plans raises it to USD 16,909. If Wathq (Saudi Arabia) still sells its Basic package, a full Saudi year costs USD 1,840 and the whole pilot USD 6,482.
-  - Not in the estimate: Italian and Portuguese VAT, any Malaysian service tax, partner fees.
-  - Malaysia is USD 4,424 of it (57%), and assumes extra points can be bought at RM 1 each, still to confirm.
-- **Partners:** approve looking for a partner in Saudi Arabia with a Saudi ID or Iqama (residence permit) to hold the Wathq account, and a partner in South Korea to hold the tax-status API key, each under a written agreement with BRAC.
-- **Requests:** approve sending the access requests and applications listed under Timeline, in BRAC's name.
+- **Budget:** approve USD 7,709 (BDT 9.63 lakh, Bangladeshi taka; 1 lakh = 100,000) for the pilot. It pays for one year in Malaysia, Mauritius, Italy and Portugal, and for the first 90 days in Saudi Arabia.
+  - It includes Saudi and Mauritian VAT. It leaves out Italian and Portuguese VAT, any Malaysian service tax, bank and card fees, and partner fees.
+  - Malaysia is USD 4,424 of it (57%): every Malaysian check made automatic, at an assumed 100 a month. A cheaper choice is to pay only for the cases a person flags (USD 1,092); the pilot is then USD 4,377 (BDT 5.47 lakh).
+  - The rest of the Saudi year comes back for decision after the 90 days. Full-year total: USD 16,909 on prepaid plans (360 days), or USD 9,089 if the last 270 days move to Wathq's Basic package (if still sold; price to confirm). If Wathq confirms Basic before the first plan is bought, the pilot buys Basic instead: USD 6,482 for the full year.
+- **Partners:** approve looking for a partner in Saudi Arabia (with a Saudi ID or Iqama, the residence permit) and one in South Korea to hold an account for BRAC, under a written agreement, but only if Wathq, and for Korea the tax service's data office, first confirms in writing that such an account may serve BRAC's bot.
+- **Requests:** approve sending the requests and applications under Timeline in BRAC's name.
 - **Signatory:** name one person at BRAC to sign data agreements, hold vendor accounts and approve each payment.
-- **Russia:** a decision on sanctions, as was made for Belarus.
+- **Legal review:** of the Wathq, SSM Search (Infomina) and MNS terms before BRAC signs or pays, and advice on Russia.
+- **Payment:** a BRAC card that can pay in Mauritian rupees, and a way to pay a Saudi bank transfer or SADAD bill (Saudi bill payment).
+- **Russia:** whether the bot may query Russia's tax-service register automatically, and whether BRAC may ever pay the Russian treasury. Belarus's tax register was switched on 5 Dec on the team's internal go-ahead on sanctions; please confirm or reverse that with this decision.
 - **Unchanged rule:** we never solve or bypass a CAPTCHA, nor pay anyone to.
 
-Nothing is sent or applied for in BRAC's name until these are approved. Our own tests (Timeline, "Now, before approval") need no approval.
+Nothing is sent, applied for or paid in BRAC's name until these are approved. Our own tests (Timeline, step 0) need no approval.
+
+**What approval changes for workers:** checks become automatic in Saudi Arabia (for the first 90 days, then as decided), Malaysia, Mauritius, Italy and Portugal, instead of a screenshot check or general advice. The free applications add company status in the UK, name search in Japan and, with a partner, automatic checks in South Korea. **If not approved:** the bot keeps its screenshot checks and advice in those countries; the 13 automatic countries are not affected. **Report back:** we report use, cost and replies to management after the first Saudi 90 days.
 
 ## Where we stand
 
-- **Automatic, 13 countries:** Singapore, Maldives, Cambodia, Cyprus, Belarus (by UNP tax number only), France, Jordan, Serbia, Mongolia, Romania (by fiscal code only), Brunei, and, switched on 8 Dec, the UK (Home Office sponsor list, by name) and Japan (by 13-digit corporate number). The live bot runs the UK and Japan code; neither has been tried on WhatsApp yet, and the UK list's first load on the server is not yet confirmed.
+- **Automatic, 13 countries:** Singapore, Maldives, Cambodia, Cyprus, Belarus (by its taxpayer number only), France, Jordan, Serbia, Mongolia, Romania (by fiscal code only), Brunei, and, switched on 8 Dec, the UK (Home Office sponsor list, by name) and Japan (by 13-digit corporate number). The live bot runs the UK and Japan code; neither has been tried on WhatsApp yet.
   - Since 6 Dec the Maldives register refuses the US computers that run our daily health check (HTTP error 403: access refused). It still answers from Dhaka. Whether it refuses the bot's own server (Render, in Singapore) is not yet known: one check on WhatsApp will show it. If it does, the Maldives check must be switched off.
   - Notices to the registers are drafted but not sent: Maldives (draft 3), Cambodia (draft 4), Brunei (draft 4a), Jordan (draft 4b). Only the Maldives address is known.
 - **Screenshot check, 11 countries:** the bot gives the official page and steps, then asks for a screenshot of the result, which it reads and compares.
-  - Tested on WhatsApp with real screenshots on 7 Dec: Saudi Arabia (ZATCA VAT check), Kuwait (Ministry of Commerce and Industry, MOCI) and the UAE (Invest in Dubai, which covers Department of Economy and Tourism (DET) and Dubai Development Authority (DDA) licences).
+  - Tested on WhatsApp with real screenshots on 7 Dec: Saudi Arabia (the VAT check of ZATCA, the tax authority), Kuwait (Ministry of Commerce and Industry, MOCI) and the UAE (Invest in Dubai, which covers Department of Economy and Tourism (DET) and Dubai Development Authority (DDA) licences).
   - Built, not yet tested on WhatsApp: Italy, Laos, Mauritius, Russia, Malaysia, South Korea, Oman, Bahrain.
-- **Built, switched off until permission:** Fiji. The bot says a check is being set up and gives the official page.
-- **Fallback steps only** (no search a person can use): Qatar, Portugal, Iraq, Lebanon, Republic of the Congo.
-- **Any other country:** the bot says it hasn't researched it yet.
+- **No check, every other country:** the chat asks which country the employer is in; when the person names one of these, it says it can't check that country yet, and tells the person to ask the agency for the employer's registration certificate and the Bangladesh embassy's labour wing to confirm the employer. This covers Qatar, Portugal, Iraq, Lebanon and the Republic of the Congo (no search a person can use), and Fiji (built, switched off until permission).
 
 ## Per country
 
-Ordered by the number of Bangladeshi workers, using the rank in OEP's 2026 country-clearance report as given in `hard-countries.md` Countries with no rank there come after the ranked ones. Of the automatic countries, only the UK and Japan appear here, because each still has an application to make.
+Ordered by the number of Bangladeshi workers, using the rank in OEP's 2026 country-clearance report as given in `hard-countries.md`. Countries with no rank there come after the ranked ones. Of the automatic countries, only the UK and Japan appear here, because each still has an application to make.
 
 ### Saudi Arabia (No. 1)
 
-- **Now:** screenshot check of ZATCA's VAT check (ZATCA is the tax authority). The Ministry of Commerce's own company search needs a Nafath login (Saudi Arabia's national sign-in, with a Saudi ID or Iqama).
-- **Route:** Wathq's API, run by Thiqah Business Services.
+- **Now:** screenshot check of ZATCA's VAT check. The Ministry of Commerce's own company search needs a Nafath login (Saudi Arabia's national sign-in, with a Saudi ID or Iqama).
+- **Route:** Wathq.
   - It searches by number only, never by name.
-  - Two of its services matter: `/status` is free but returns no company name, so it can't confirm the employer; `/info` returns the name, status and city.
-  - Active companies are found only by the unified national number, which starts with 700. The old CR (commercial registration) number finds only struck-off companies. Converting it costs SAR 2 a check, so a check that starts from an old CR number costs SAR 7.
-  - BMET permission letters carry no CR number. The worker must get it from the agency or the contract. Since 7 Dec the bot keeps a Saudi number typed in the chat.
+  - Two calls matter: the status call is free but gives no company name, so it can't confirm the employer; the company-details call gives the name, status and city.
+  - Active companies are found only by the unified national number, which starts with 700. The old CR (commercial registration) number finds only struck-off companies. Converting it was priced at SAR 2 (Saudi riyals) a check on 6 Dec (to confirm), so a check that starts from an old CR number would cost SAR 7.
+  - BMET permission letters carry no CR number. The worker must get the number from the agency. Since 7 Dec the bot keeps a Saudi number typed in the chat.
 - **Cost:**
-  - `/info`: SAR 5 a check. `/status`: SAR 0. Prices exclude VAT, which is 15%.
-  - Prepaid plans: SAR 5,000 for 30 days, SAR 10,000 (+5% credit) for 90 days, SAR 50,000 (+8%) for 180 days, SAR 100,000 (+10%) and SAR 150,000 (+12%) for a year. Unused credit expires with the plan. Paid by bank transfer or SADAD (Saudi bill payment).
-  - Four 90-day plans (360 days): SAR 40,000, or SAR 46,000 with VAT: USD 12,267. A plan can be renewed or changed only once 80% of its credit or 80% of its time is used, and a new plan starts on the day it is paid (FAQ). Whether unused days or credit carry over is not stated: ask.
-  - One 90-day plan holds SAR 10,500 of credit, enough for 2,100 checks. At 100 checks a month the pilot uses about 300, so about 86% of the credit would expire unused. The smallest plan (SAR 5,000 for 30 days) lasts too short a time for a pilot.
-  - Basic package: billed monthly for what was used the month before. Invoices can also be paid by card. It can't be cancelled (FAQ: "Cancellation is not possible"), but a month with no use costs nothing. Its price page was readable on 6 Dec and gave SAR 5 for `/info` up to 1,000 a month; that price was read by matching names to prices by their position on the page, so it is still to confirm with Wathq. On 8 Dec that page and the old developer portal redirect to the new site, whose plan list shows only Trial, Prepaid and Enterprise. The FAQ still describes Basic.
+  - Company-details call: SAR 5 a check. Status call: SAR 0. Prices exclude VAT, which is 15%.
+  - Prepaid plans: pay SAR 5,000 for 30 days; pay SAR 10,000 and get SAR 10,500 to spend over 90 days; SAR 50,000 (+8%) for 180 days; SAR 100,000 (+10%) and SAR 150,000 (+12%) for a year. Unused credit expires with the plan. Paid by bank transfer or SADAD.
+  - The pilot: one 90-day plan, SAR 11,500 with VAT, USD 3,067. It holds enough for 2,100 checks; at 100 a month the pilot uses about 300, so about 86% of the credit would expire unused. The 30-day plan is too short for a pilot.
+  - Four 90-day plans (360 days): SAR 40,000, or SAR 46,000 with VAT: USD 12,267. Wathq's FAQ page says a plan can be renewed or changed only once 80% of its credit or 80% of its time is used, and a new plan starts on the day it is paid. Whether unused days or credit carry over is not stated: ask.
+  - Basic package: billed monthly for what was used the month before. Its invoices can also be paid by card. It can't be cancelled (FAQ: "Cancellation is not possible"), but a month with no use costs nothing. On 6 Dec its price page gave SAR 5 for the company-details call up to 1,000 a month; to confirm, because that page now redirects to the new site, whose plan list shows only Trial, Prepaid and Enterprise. The FAQ still describes Basic.
   - Free trial: 30 queries in 30 days, once per subscriber.
 - **Needs:**
-  - An account holder with a Saudi ID or Iqama: only those can register.
-  - Wathq's written consent to show results to workers. Its FAQ says the data "shall not be used for political and commercial purposes", that the customer limits use to "him personally", and seeks no "commercial or personal benefit" without the provider's "express consent". Its terms say the account "is personal".
-- **Who acts:** BRAC finds the partner. We email sales@wathq.sa with draft 2, rewritten first: it asks for the free status service (we need `/info`) and two questions our research has answered. The new questions: is Basic still sold to new accounts, and at what price? Is there a non-profit price? Will Wathq consent in writing to showing `/info` results to workers? May a partner's account serve BRAC's bot? Do unused days and credit carry over when a prepaid plan is renewed?
+  - An account holder with a Saudi ID or Iqama: the sign-up form asks for that number.
+  - Wathq's written consent to show results to workers. Its FAQ says the data "shall not be used for political and commercial purposes", that the customer limits use to "him personally", and seeks no "commercial or personal benefit" without the provider's "express consent". Its terms say the account "is personal and may only be used by the Service Applicant or its authorized representatives".
+- **Who acts:** we email sales@wathq.sa with draft 2, rewritten first: it asks for the free status call (we need the company-details call) and two questions our research has answered; it keeps its question on a non-profit or low-volume plan. The new questions: is Basic still sold to new accounts, and at what price? Will Wathq consent in writing to showing results to workers? May a partner's account serve BRAC's bot, for example with BRAC as the partner's authorised representative? Do unused days and credit carry over when a prepaid plan is renewed? BRAC looks for the partner only after Wathq says yes.
 - **Alternative:** two companies that sell Saudi company data and need no Saudi ID from us. The KYB says its data is "Powered by Wathq"; Lean Technologies says its company profile is "pulled live from MoC" (the Ministry of Commerce) and is built for Saudi financial firms. Prices by sales only. Ask each its price and whether showing results to the public is allowed.
 - **Fallback:** the screenshot check (live) and the QR code on the CR certificate.
 
 ### Qatar (No. 3)
 
-- **Now:** fallback steps only. MOCI's company register needs a Tawtheeq login (Qatari national ID) and the company's consent.
+- **Now:** no check (general advice). The register of Qatar's Ministry of Commerce and Industry (MOCI) needs a Tawtheeq login (Qatari national ID) and the company's consent.
 - **Route:** none paid.
   - MOCI's "Regulatory Record Report" shows licence status, violations and closures, but needs a Tawtheeq login, and the company must approve each request. Its fee is not stated. Source: a Qatari law firm's site (August 2026), not yet confirmed on an official page.
   - MOCI's Business Map (businessmap.moci.gov.qa, in beta) may show each company's licence status. It says its data is "for informational purposes only", and its terms say nothing on reuse.
@@ -78,19 +81,19 @@ Ordered by the number of Bangladeshi workers, using the rank in OEP's 2026 count
 
 ### Kuwait (No. 5)
 
-- **Now:** screenshot check of MOCI's company search, behind an AWS WAF CAPTCHA.
-- **Route:** no API, paid plan or data-sharing programme found. MOCI's other e-services moved behind the ONE MOCI login in November 2026.
+- **Now:** screenshot check of the company search of Kuwait's MOCI, behind an AWS WAF CAPTCHA.
+- **Route:** no API, paid plan or data-sharing programme found. MOCI's other online services moved behind the ONE MOCI login in November 2026.
 - **Needs:** data access from MOCI. No contact address found.
-- **Who acts:** BRAC, through the Bangladesh embassy labour wing in Kuwait. No draft yet.
+- **Who acts:** BRAC's signatory asks the Bangladesh embassy labour wing in Kuwait to approach MOCI. No draft yet.
 - **Fallback:** the screenshot check (live).
 
 ### UAE (No. 6)
 
 - **Now:** screenshot check of Invest in Dubai's licence search (hCaptcha). One licence number can belong to several companies, so the bot also checks the name.
-- **Route:** Dubai Pulse's open dataset of Dubai mainland trade licences ("ded_license_master-open"). Dubai Pulse is the Dubai government's open-data site. Its API versions need a permission request, answered "within 14days" per a search snippet. Untested: dubaipulse.gov.ae timed out from Dhaka on 6 and 8 Dec.
-  - Search snippets show the dataset last updated in 2024 (22 Apr or 27 Jul). Whether it is still kept current must be checked.
-  - It would not cover free zones, Abu Dhabi or the other emirates.
-  - Free zones: DIFC's public register works only in a real browser; ADGM's terms forbid automation; DMCC's business directory shows no licence number or status and needs a session token from its page (whether reusing that token is allowed is an open question).
+- **Route:** Dubai Pulse, the Dubai government's open-data site, has a dataset of Dubai mainland trade licences. Its API versions need a permission request, answered "within 14days" according to a search result. Untested: dubaipulse.gov.ae timed out from Dhaka on 6 and 8 Dec.
+  - The dataset may be old: a search result shows it last updated on 22 Apr 2024, and another shows Dubai Pulse's licence datasets updated on 27 Jul 2024. Whether it is still kept current must be checked.
+  - It would not cover the free zones (business areas with their own registers), Abu Dhabi or the other emirates.
+  - Free zones: the register of DIFC (Dubai International Financial Centre) works only in a full web browser; the terms of ADGM (Abu Dhabi Global Market) forbid automated use; the business directory of DMCC (Dubai Multi Commodities Centre) shows no licence number or status.
   - The federal National Economic Register needs a UAE PASS login (the UAE's national sign-in).
   - Abu Dhabi: no route now. Its Tahaqaq licence check redirected to UAE PASS by 5 Dec.
   - Dubai's developer portal is for government entities and service providers.
@@ -101,29 +104,29 @@ Ordered by the number of Bangladeshi workers, using the rank in OEP's 2026 count
 
 ### Italy (No. 8)
 
-- **Now:** screenshot check (not yet tested on WhatsApp) of Registro Imprese, Italy's business register, whose free search has an invisible reCAPTCHA Enterprise.
+- **Now:** screenshot check (not yet tested on WhatsApp) of Registro Imprese, Italy's business register, whose free search has an invisible reCAPTCHA.
 - **Route:**
   - Official: the paid web services of InfoCamere, the chambers of commerce's company that runs the register, sold by contract. No published price. Whether a foreign NGO can sign is unknown.
-  - Reseller: "Start Company Data – Italy" from OpenAPI, an Italian data company (its name, not a kind of API), by VAT number or tax code, no name search. It returns name, registered office and status (Active, Registered, Inactive, Suspended, In Registration, Ceased). It names its source only as the Business Register.
-- **Cost:** OpenAPI €0.05 plus VAT a call. The page says 30 free calls a month in one place and 10 in another. At 100 checks a month: €54 a year plus VAT (USD 59), counting 10 free.
+  - Reseller: "Start Company Data – Italy" from OpenAPI, an Italian data company (its name, not a kind of API), by VAT number or tax code, no name search. It returns name, registered office and status (Active, Registered, Inactive, Suspended, In Registration, Ceased). It names its sources only as the Business Register and the Chamber of Commerce, with no licence stated.
+- **Cost (euros):** OpenAPI €0.05 plus VAT a check. The page says 30 free checks a month in one place and 10 in another. At 100 checks a month: €54 a year plus VAT (USD 59), counting 10 free.
 - **Needs:** OpenAPI's confirmation of its licence for register data and of our right to show results to workers. InfoCamere's price and eligibility.
 - **Who acts:** us. No drafts yet.
 - **Fallback:** the screenshot check.
 
 ### Portugal (No. 9)
 
-- **Now:** fallback steps only. The public search has reCAPTCHA, and the register site refuses connections from Bangladesh.
+- **Now:** no check (general advice). The public search has reCAPTCHA, and the register site refuses connections from Bangladesh.
 - **Route:**
-  - Official: the *certidão permanente* (official company record) bought online, €25 for one year. Staff could buy one per suspect employer, but only through an internet connection outside Bangladesh, because the site refuses Bangladesh. Not automatic.
-  - Reseller: OpenAPI's "Company Start – Portugal", by VAT number (NIPC), returns name and status (ACTIVE, CEASED).
-- **Cost:** OpenAPI €0.06 plus VAT a call, no free calls. At 100 checks a month: €72 a year plus VAT (USD 78).
+  - Official: the *certidão permanente* (official online company record), €25 per company for one year of access. It could be bought, one per suspect employer, by a colleague or partner in Portugal. Not automatic.
+  - Reseller: OpenAPI's "Company Start – Portugal", by VAT number (NIPC, the company's tax number), returns name and status (for example ACTIVE, CEASED).
+- **Cost:** OpenAPI €0.06 plus VAT a check, no free checks. At 100 checks a month: €72 a year plus VAT (USD 78).
 - **Needs:** the same confirmations from OpenAPI as for Italy.
 - **Who acts:** us.
 - **Fallback:** someone in Portugal opens the certidão permanente with the access code the agency gives.
 
 ### Iraq (No. 10)
 
-No paid or permission route. The Ministry of Trade's public search returns nothing. Ask Br@mot.gov.iq whether a data feed exists. The Kurdistan Region's business portal (business.digital.gov.krd) has a public search that confirms only that a trade name exists, with no status; not built. The bot gives fallback steps.
+No paid or permission route. The Ministry of Trade's public search returns nothing. Ask Br@mot.gov.iq whether a data feed exists. The Kurdistan Region's business portal (business.digital.gov.krd) has a public search that confirms only that a trade name exists, with no status; not built. The bot gives general advice.
 
 ### Laos (No. 12)
 
@@ -131,52 +134,52 @@ No paid or permission route for us. The ministry's web service is open only to s
 
 ### Lebanon (No. 14)
 
-No route. The commercial-register search returns empty pages, and its terms forbid reuse. The bot gives fallback steps.
+No route. The commercial-register search returns empty pages, and its terms forbid reuse. The bot gives general advice.
 
 ### Mauritius (No. 15)
 
-- **Now:** screenshot check (not yet tested on WhatsApp) of the CBRD search (Corporate and Business Registration Department), which has a Turnstile check.
-- **Route:** the APIMall (online shop for data services) of Mauritius Network Services (MNS), which runs the CBRD search.
-- **Cost:** the package MNS calls "CBRIS Basic" Mini 25: 25,000 calls a year for MUR 3,800, VAT included (USD 81). Non-refundable.
-  - The Mini packages are priced in rupees only. Rupees can be paid by card; US dollars only by bank transfer. Where MNS shows both currencies, the dollar price is far higher (CBRIS Basic, 500,000 calls: MUR 40,000 or USD 2,500). So USD 81 holds only if BRAC pays in rupees by card.
+- **Now:** screenshot check (not yet tested on WhatsApp) of the search of the CBRD (Corporate and Business Registration Department), which has a Turnstile check.
+- **Route:** the online shop for data services ("APIMall") of Mauritius Network Services (MNS), which runs the CBRD search.
+- **Cost (Mauritian rupees, MUR):** the package MNS calls "CBRIS Basic" Mini 25: 25,000 checks a year for MUR 3,800, VAT included (USD 81). Non-refundable.
+  - The Mini packages are priced in rupees only. Rupees can be paid by card; US dollars only by bank transfer. Where MNS shows both currencies, the dollar price is far higher (CBRIS Basic, 500,000 checks: MUR 40,000 or USD 2,500). So USD 81 holds only if BRAC pays in rupees by card.
 - **Needs:** MNS's confirmation that CBRIS Basic is the company name and status search, that a foreign card can pay in rupees, and permission to show results to workers.
 - **Who acts:** we email mnsmail@mns.mu with draft 6, updated first: put in the address (the draft still has a placeholder) and ask the three questions above.
 - **Fallback:** the screenshot check.
 
 ### Fiji (No. 16)
 
-- **Now:** built, switched off: the bot says a check is being set up and gives the official page. The search has no CAPTCHA.
+- **Now:** built, switched off until permission; the chat gives general advice. The search has no CAPTCHA.
 - **Route:** the Registrar of Companies' own search, free.
 - **Needs:** the Government's "prior written approval", required by the terms of digitalFIJI, the government's online services site.
-- **Who acts:** the Registrar. Draft 5 is ready; the address is not found.
-- **Fallback:** official page and steps.
+- **Who acts:** we send draft 5 once the Registrar's address is found; the Registrar approves.
+- **Fallback:** general advice.
 
 ### Russia (No. 17)
 
 - **Now:** screenshot check (not yet tested on WhatsApp).
-- **Route:** the Federal Tax Service (FNS) search answered our test searches by program, and is free by law. It has no automation terms and a CAPTCHA that can switch on. The official bulk subscription costs RUB 150,000 a year (USD 1,803), paid to the Russian treasury.
-- **Needs:** a BRAC decision on sanctions first, as for Belarus, and legal advice before any payment.
+- **Route:** the search of the Federal Tax Service (FNS) answered our test searches, and is free by law. It has no rules on automated use, and a CAPTCHA that can switch on. The official bulk subscription costs RUB 150,000 (Russian roubles) a year (USD 1,803), paid to the Russian treasury.
+- **Needs:** a BRAC decision on sanctions first (The ask), and legal advice before any payment.
 - **Who acts:** BRAC.
 
 ### Malaysia (no rank; recruitment reopening)
 
 - **Now:** screenshot check (not yet tested on WhatsApp) of SSM e-Search (SSM is the Companies Commission of Malaysia), which has a reCAPTCHA and searches by number only.
-- **Route:** SSM Search, run by Infomina Berhad and "certified by" SSM. It is the only Malaysian API with a published price.
+- **Route:** SSM Search, run by the company Infomina Berhad and "certified by" SSM. It is the only Malaysian API with a published price.
   - Lookups are by registration number. There is no name search.
   - A company profile also returns officers and shareholders; a business profile (sole owners and partnerships) returns current and previous owners. We would drop them.
-- **Cost:**
-  - PRO PLUS plan: RM 1,088 a year, with 1,088 S-Points plus 77 bonus (1 S-Point = RM 1). It is the only plan with API access.
+- **Cost (Malaysian ringgit, RM):**
+  - PRO PLUS plan: RM 1,088 a year, with 1,088 S-Points plus 77 bonus (1 S-Point = RM 1). It is the only listed plan with API access (the terms also name a PREMIUM plan, not listed: ask).
   - Company or business profile: 15.40 S-Points a check, so the plan's points cover about 75 checks.
-  - At 100 checks a month: RM 18,403 a year, USD 4,424. At 500 a month: RM 92,323, USD 22,193.
-  - A cheaper option: pay only for the cases a person flags, say 25 profiles a month (our assumption): 300 × 15.40 = 4,620 points; minus 1,165 = 3,455; plus RM 1,088 = RM 4,543 (USD 1,092) a year. The budget uses 100 a month, so that every Malaysian check is automatic.
-  - Ask Infomina: can extra S-Points be bought at RM 1 each on PRO PLUS? Is Malaysian service tax (SST) added?
+  - At 100 checks a month: RM 18,403 a year, USD 4,424. At 500 a month: RM 92,323, USD 22,193. The 100 a month is the same assumption as for every country; we have no Malaysian demand figures yet.
+  - Cheaper choice: pay only for the cases a person flags, say 25 profiles a month (our assumption): 300 × 15.40 = 4,620 points; minus 1,165 = 3,455; plus RM 1,088 = RM 4,543 (USD 1,092) a year.
+  - Ask Infomina: can extra S-Points be bought at RM 1 each on PRO PLUS, and do they expire with the plan? Is Malaysian service tax (SST) added?
 - **Needs:**
   - Prior approval of Infomina and SSM before any API use.
   - Infomina's prior written permission to show results "on another website or server", which covers our bot.
   - The licence is personal and can't be passed on to others. No training AI models on the data without Infomina's permission.
   - The terms forbid using the service "to create or attempt to create a substitute or similar service". Ask Infomina whether our bot counts.
-- **Other routes:** MyData SSM, another SSM data seller, has an API priced by sales (support@mydata-ssm.com.my). MyGDX, the Malaysian government's data exchange, lists an SSM status API, but it is for government agencies: a route only government to government, for example through the Bangladesh High Commission.
-- **Who acts:** BRAC signs. We email customercare@ssmsearch.com and MyData SSM (no drafts yet). We ask SSM the price of its own "Corporate Integration Data" API through the e-Info contact form (ssm-einfo.my/contact), with draft 7, updated first: it still has a placeholder address and doesn't name that API.
+- **Other routes:** MyData SSM, another seller of SSM data, has an API priced by sales (support@mydata-ssm.com.my). MyGDX, the Malaysian government's data exchange, lists an SSM status service, but it is for government agencies: a route only government to government, for example through the Bangladesh High Commission.
+- **Who acts:** BRAC signs. We email customercare@ssmsearch.com and MyData SSM (no drafts yet). We ask SSM the price of its own "Corporate Integration Data" API through the contact form of its data-sales service, e-Info (ssm-einfo.my/contact), with draft 7, updated first: its "To:" line is a placeholder (it goes through the contact form) and it doesn't name that API.
 - **Fallback:** the screenshot check.
 
 ### Oman (no rank)
@@ -196,8 +199,8 @@ No route. The commercial-register search returns empty pages, and its terms forb
 
 ### United Kingdom (no rank)
 
-- **Now:** switched on 8 Dec (not yet tried on WhatsApp): the Home Office register of licensed sponsors, a free CSV the Home Office updates on working days (10.9 MB on 7 Dec); the bot reloads it weekly. It has no company number, so the bot matches by name and town.
-- **Route:** the API of Companies House, the UK company register, adds whether a company is active, by company number. Free key, up to 600 requests in five minutes.
+- **Now:** switched on 8 Dec (not yet tried on WhatsApp): the Home Office register of licensed sponsors, a free CSV the Home Office updates on working days; the bot reloads it weekly. It has no company number, so the bot searches by name and shows the town.
+- **Route:** the API of Companies House, the UK company register, adds whether a company is active, by company number. Free of charge, up to 600 requests in five minutes.
 - **Needs:** a Companies House user account, then an "API Key" application on its site for developers.
 - **Who acts:** us.
 - **Fallback:** the sponsor register alone (live).
@@ -209,71 +212,71 @@ No route. The commercial-register search returns empty pages, and its terms forb
 - **Cost:** free.
 - **Needs:**
   - An application ID through NTA's online form: name, email and phone. It takes "２週間から１か月程度" (about 2 weeks to a month).
-  - All procedures and enquiries are in Japanese (terms, Article 14).
+  - All procedures and enquiries are in Japanese (terms, Article 14), so someone who reads Japanese must handle it (to find; cost not included).
   - A service using it must show NTA's notice that the content is not guaranteed by NTA.
-- **Who acts:** us, with someone who reads Japanese.
-- **Fallback:** the record page by number (live). NTA's free monthly bulk file (257 MB zipped, 5.6 million companies) is too big for the bot's database.
+- **Who acts:** us.
+- **Fallback:** the record page by number (live). NTA's free bulk file is too big for the bot's database.
 
 ### South Korea (no rank)
 
 - **Now:** screenshot check (not yet tested on WhatsApp): the person checks the 10-digit business registration number on Hometax, the National Tax Service (NTS) site (no login), and sends a screenshot. The bot also says jobs under EPS (Korea's Employment Permit System) go only through BOESL, the government's recruiting agency.
 - **Route:** the NTS business-status API on data.go.kr, Korea's public-data portal: active, suspended or closed, by business number.
 - **Cost:** free. Approval is automatic. 100 numbers a call, 1,000,000 a day. The API page sets no limit on how the data may be used ("이용허락범위 제한 없음").
-- **Needs:** a data.go.kr account, open only to Korean nationals or businesses registered with NTS, with identity verification. So a Korean partner must hold the key.
-  - Ask: may a partner's key serve BRAC's bot? The research found no rule on it either way.
-- **Who acts:** BRAC finds the partner. No draft yet.
-- **Fallback:** the screenshot check. The National Pension Service's free monthly workplace file (588,075 rows, 115 MB, Korean names, only 6 of the 10 digits) is too big for the bot's database.
+- **Needs:** a data.go.kr account, open only to Korean nationals or businesses registered with NTS, with identity verification. So a partner in Korea would have to hold the key.
+- **Who acts:** we ask the NTS data office named on the API page (+82 44-204-2370) whether a partner's key may serve BRAC's bot. BRAC looks for the partner only after a yes.
+- **Fallback:** the screenshot check. The National Pension Service's free workplace file is too big for the bot's database and shows only 6 of the 10 digits.
 
 ### Other countries with a paid or permission route
 
 None of these is in the 2026 top 20 in `hard-countries.md`. Each costs nothing but time unless a price is given.
 
-- **Denmark:** access for programs to the CVR (Denmark's central business register) is free. Approval normally takes three weeks ("normalt … tre ugers behandlingstid"). Ask cvrselvbetjening@erst.dk whether a foreign NGO can apply.
+- **Denmark:** access for programs to the CVR (Denmark's central business register) is free. Approval normally takes three weeks. Ask cvrselvbetjening@erst.dk whether a foreign NGO can apply.
 - **Greece:** the open-data API of GEMI (Greece's general commercial register), free key after the registry accepts a form. Foreign eligibility unknown.
-- **New Zealand:** the NZBN (New Zealand Business Number) API: "There is no fee". Approval may need further information.
+- **New Zealand:** the API of the NZBN (New Zealand Business Number) register: "There is no fee". Approval may need further information.
 - **Taiwan:** the company API works, but users must file a notification form and register the server's IP address (its internet address).
-- **Australia:** the company dataset needs no key. ABN Lookup (the Australian Business Number search) needs a free GUID (registration ID), sent by email after accepting its agreement.
+- **Australia:** the company dataset needs no key. ABN Lookup (the Australian Business Number search) needs a free registration ID, sent by email after accepting its agreement.
 - **Austria:** a free company-data API, but applying needs ID Austria, the national e-ID. So an Austrian partner would apply, unless the Ministry of Justice lets a foreign NGO apply without it (ask).
-- **South Africa:** the Companies API of CIPC (Companies and Intellectual Property Commission), Starter tier R1,200 a year (USD 69), production access on approval. Prices are from search snippets only. Ask Data@cipc.co.za whether a Bangladeshi organisation can subscribe.
-- **Thailand:** the open API of DBD (Department of Business Development) needs no key but refuses Bangladesh. Test from our server. DBD's data-exchange service needs a Thai ID.
+- **South Africa:** the Companies API of CIPC (Companies and Intellectual Property Commission), Starter tier R1,200 (South African rand) a year (USD 69), live use after approval. Prices are from search results only. Ask Data@cipc.co.za whether a Bangladeshi organisation can subscribe.
+- **Thailand:** the open API of DBD (Department of Business Development) needs no key but refuses connections from Bangladesh. Ask DBD whether we may use it before testing it from our server. DBD's data-exchange service needs a Thai ID, according to a search result.
 - **Nepal and Sri Lanka:** free searches with no terms (Nepal) or a token in the page (Sri Lanka). Ask each registrar first.
-- **Algeria:** the Sidjilcom register needs a paid login, from DZD 3,000 a year (USD 22), with a foreign sign-up option. Staff checks only, not automatic.
+- **Algeria:** the Sidjilcom register needs a paid login, from DZD 3,000 (Algerian dinars) a year (USD 22), with a foreign sign-up option. Staff checks only, not automatic.
 - **Egypt:** search needs an Egyptian national ID and payment. Only an in-country partner can pull an extract.
+- **Democratic Republic of the Congo:** the register search (rccm.cd) works in a browser but has an anti-robot check and policy. A screenshot check is possible but not built. Ask GUCE, its one-stop business office (guce@guichetunique.cd), for access.
 
-### Countries that need no payment or permission request
+### Countries with no paid route proposed
 
-For completeness. None is in the 2026 top 20 in `hard-countries.md`.
+None is in the 2026 top 20 in `hard-countries.md`.
 
 - **Free, no request needed, not built yet:** Ireland (company register open data), Canada (federal corporations file), the US states of New York and Texas (open data), Germany (single lookups allowed, up to 60 an hour; no copying the register), Kyrgyzstan (Ministry of Justice register). Cost: build time only.
 - **Bulgaria:** the registry site has its own data feed, found but untested; it may work only in a browser.
-- **CAPTCHA and no paid route found:** Indonesia, China, Hungary, Spain. A screenshot check is possible but not built: the bot doesn't know these countries yet.
-- **Democratic Republic of the Congo:** the register search (rccm.cd) works in a browser, but has an anti-robot check and policy. A screenshot check is possible but not built. Ask GUCE, its one-stop business office (guce@guichetunique.cd), for access.
+- **CAPTCHA; paid routes not researched:** Indonesia, China, Hungary, Spain. A screenshot check is possible but not built.
 - **No route:** India (login needed; the open-data API timed out), Iran (unreachable; sanctions), Republic of the Congo (no public search; ACPCE, the business-creation agency, infos@acpce.cg, can confirm a registration by email).
 
 ## Cross-country routes
 
 - **BMET permission letters (draft 8):** each letter ties the employer to the agency, the visa number and the salary. BMET stopped posting them after 10 Dec 2025. The data now sits in OEP's system (raims.oep.gov.bd), behind an agency login. Ask BMET to resume posting or share a feed. Draft 8 needs the Director General's office address first.
-- **OpenCorporates public-benefit licence:** free "at-scale access" for "journalists, NGOs and academics who are conducting public benefit research", at OpenCorporates' sole discretion; apply by its contact form. Our use is a public service, not research, so whether BRAC qualifies is unclear. Data is under the ODbL (Open Database License: share-alike, with attribution). It holds Malaysia (1,309,308 companies), Bahrain (70,576) and Mauritius (168,707), and nothing for Saudi Arabia, Qatar, Kuwait, Oman or Jordan.
-- **GLEIF** (the global register of LEIs, Legal Entity Identifiers): free, but it found 1 of 16 real employers from BMET letters. A bonus line only.
+- **OpenCorporates** (a UK company that collects company registers worldwide) **public-benefit licence:** free "at-scale access" for "journalists, NGOs and academics who are conducting public benefit research", at OpenCorporates' sole discretion; apply by its contact form. Our use is a public service, not research, so whether BRAC qualifies is unclear. Its data is under the Open Database License: anything we republish from it must carry the same licence and credit OpenCorporates. It holds Malaysia (1,309,308 companies), Bahrain (70,576) and Mauritius (168,707), and nothing for Saudi Arabia, Qatar, Kuwait, Oman or Jordan.
+- **GLEIF** (the global register of LEIs, Legal Entity Identifiers): free, but it found 1 of 16 real employers from BMET letters, so it can only add an extra line to a check.
 
 ## Not recommended
 
-- **CAPTCHA-solving services, or AI browsers that solve CAPTCHAs:** against the registers' terms and the CAPTCHA providers', and a register can block our server for every country.
+- **CAPTCHA-solving services, or AI browsers that solve CAPTCHAs:** against the registers' terms and the CAPTCHA providers', and a register or CAPTCHA provider can then block our server altogether.
 - **Didit, an identity and business-check company (USD 2 a Gulf check):** outside 10 Asia-Pacific markets its data comes from unnamed "commercial registry databases", not the national registers.
 - **Credit-report companies (Creditsafe, Dun & Bradstreet, Orbis):** sales quotes only, and credit reports, not live register checks.
-- **OpenCorporates paid plans (from £2,250 a year):** no Gulf company register beyond Bahrain; for the UAE only the Abu Dhabi and Dubai chambers' member directories (about 2,850 companies).
-- **Topograph, a company-data reseller, for Malaysia:** it says it reads SSM e-Search, which has a reCAPTCHA. Don't use it until it explains how.
+- **OpenCorporates paid plans (from £2,250, about USD 2,922, a year):** no Gulf company register beyond Bahrain; for the UAE only the Abu Dhabi and Dubai chambers' member directories (about 2,850 companies).
+- **Topograph, a company-data reseller, for Malaysia:** it says it reads SSM e-Search, which has a reCAPTCHA; how it does so is not known, so it is not proposed.
 - **Fill Easy, a document-ordering service:** manual extracts priced per order (Kuwait among them), taking hours or days. Staff use at most.
 
 ## Budget
 
 **Assumptions:**
 - Volume: 100 checks a month in each paid country for the pilot, 500 for scale. Both are our assumptions, not measured demand.
-- Exchange rates, open.er-api.com, 8 Dec 2026, rounded: USD 1 = SAR 3.75 = RM (Malaysian ringgit) 4.16 = MUR 46.7 = EUR 0.920 = ZAR 17.4 = RUB 83.2 = DZD 138.5.
-- Saudi checks start from a 700 unified number (SAR 5). Each check from an old CR number costs SAR 2 more. In the 90-day prepaid pilot that costs nothing extra (300 × SAR 7 = SAR 2,100, inside the SAR 10,500 credit). If every check needed it: a full year on Basic costs USD 736 more, and USD 3,680 more at scale; on prepaid at scale, 500 such checks a month use all of each plan's credit.
+- Exchange rates, open.er-api.com, 8 Dec 2026, rounded: USD 1 = BDT 124.9 = SAR 3.75 = RM 4.16 = MUR 46.7 = EUR 0.920 = GBP 0.770 = ZAR 17.4 = RUB 83.2 = DZD 138.5.
+- Saudi checks start from a 700 unified number (SAR 5). Each check from an old CR number would cost SAR 2 more (to confirm). In the 90-day pilot that costs nothing extra: 300 × SAR 7 = SAR 2,100, inside the SAR 10,500 credit. If every check needed it: a full year on Basic costs USD 736 more, and USD 3,680 more at scale; on prepaid at scale, 500 such checks a month use all of each plan's credit.
 - Saudi prices include 15% VAT. Mauritius prices include VAT. Italy and Portugal are shown before VAT. Whether Malaysian service tax applies is unknown.
+- Health checks on paid sources cost nothing: they use a free call where one exists (Wathq's status call) and otherwise watch the errors on real checks, with no paid test calls.
 
-**Pilot: USD 7,709.** One year everywhere except Saudi Arabia, which is costed for its first 90 days.
+**Pilot: USD 7,709 (BDT 9.63 lakh).** One year everywhere except Saudi Arabia, which is costed for its first 90 days.
 - Saudi Arabia, Wathq: USD 3,067. One 90-day prepaid plan: SAR 10,000 + 15% = SAR 11,500.
 - Malaysia, SSM Search: USD 4,424. 1,200 checks × 15.40 = 18,480 points; minus the plan's 1,165 = 17,315 extra points at RM 1 each (to confirm); plus the RM 1,088 plan = RM 18,403.
 - Mauritius, MNS Mini 25: USD 81 (MUR 3,800, paid in rupees).
@@ -281,54 +284,59 @@ For completeness. None is in the 2026 top 20 in `hard-countries.md`.
 - Portugal, OpenAPI: USD 78. 1,200 × €0.06 = €72.
 - UK, Japan, South Korea, OpenCorporates licence, free applications: USD 0.
 - Sum: 3,067 + 4,424 + 81 + 59 + 78 = 7,709.
+- With Malaysia's flagged cases only: 3,067 + 1,092 + 81 + 59 + 78 = USD 4,377 (BDT 5.47 lakh).
 
-**Pilot with a full Saudi year:**
-- Prepaid: four 90-day plans (360 days, SAR 46,000 with VAT), USD 12,267. Pilot total 12,267 + 4,424 + 81 + 59 + 78 = USD 16,909.
-- Basic, if still sold (price to confirm): 1,200 checks × SAR 5 = SAR 6,000, + 15% = SAR 6,900, USD 1,840. Pilot total 1,840 + 4,424 + 81 + 59 + 78 = USD 6,482.
-- Decide after the first 90 days, or once Wathq answers on Basic.
+**The rest of the Saudi year (decided later):**
+- Prepaid: three more 90-day plans (360 days in all), SAR 34,500 with VAT, USD 9,200. Full-year total 7,709 + 9,200 = USD 16,909 (BDT 21.1 lakh).
+- Basic after the 90 days, if still sold (price to confirm): about 900 checks (9 months × 100) × SAR 5 = SAR 4,500, + 15% = SAR 5,175, USD 1,380. Full-year total 7,709 + 1,380 = USD 9,089 (BDT 11.4 lakh).
+- Basic from the start, if Wathq confirms it before the first plan is bought: 1,200 checks × SAR 5 = SAR 6,000, + 15% = SAR 6,900, USD 1,840. Full-year total 1,840 + 4,424 + 81 + 59 + 78 = USD 6,482 (BDT 8.10 lakh).
 
-**Scale, per year: USD 35,252.**
+**Scale, per year: USD 35,252 (BDT 44.0 lakh).**
 - Saudi Arabia: USD 12,267, four 90-day plans (360 days). Each holds SAR 10,500 of credit, enough for 2,100 checks; 500 a month uses 1,500. With Basic: 6,000 × SAR 5 = SAR 30,000, + 15% = SAR 34,500, USD 9,200.
 - Malaysia: USD 22,193. 6,000 × 15.40 = 92,400 points; minus 1,165 = 91,235 extra; plus RM 1,088 = RM 92,323.
-- Mauritius: USD 81. Mini 25 still covers 6,000 calls.
+- Mauritius: USD 81. Mini 25 still covers 6,000 checks.
 - Italy: USD 320. (6,000 − 120) × €0.05 = €294.
 - Portugal: USD 391. 6,000 × €0.06 = €360.
 - Sum: 12,267 + 22,193 + 81 + 320 + 391 = 35,252. With Saudi Basic: 32,185.
 
 **Not included:**
-- Partner fees in Saudi Arabia and South Korea; staff time.
-- Prices still unknown: InfoCamere (Italy), SSM's own API (Malaysia), Malaysian service tax, MNS's price if paid in dollars.
+- Partner fees in Saudi Arabia and South Korea (not yet known); staff time; bank and card fees.
+- Prices still unknown: InfoCamere (Italy), SSM's own API and MyData SSM (Malaysia), Malaysian service tax, MNS's price if paid in dollars, Italian and Portuguese VAT.
 - Russia's bulk subscription, RUB 150,000 (USD 1,803) a year, only after a sanctions decision.
-- Portugal's certidão permanente, €25 (USD 27) for each record staff buy.
+- Portugal's certidão permanente, €25 (USD 27) for each record bought.
 - South Africa, USD 69 a year if needed.
 
 ## Rules for every paid or agreed source
 
 - Written permission to show results to workers, before the source is switched on.
-- Terms read and recorded in the source's file, as for every free register.
+- Terms read, reviewed by BRAC's lawyers where BRAC signs or pays, and recorded in the source's file, as for every free register.
+- A plan is paid for only once its written permission has arrived and the source is ready to switch on, because paid plans start running from the day of payment and MNS's charges are non-refundable.
 - Only company data is sent: never the worker's name, passport or phone.
 - No personal data kept from results: owners, officers and shareholders are dropped.
-- Each source has a daily health check and a monthly spending cap.
-- A partner's account is held under a written agreement with BRAC. BRAC pays the vendor directly.
+- Each source has a health check that costs nothing, and a monthly spending cap set by BRAC's signatory (by default, the budgeted amount).
+- A partner's account is used only where the provider has agreed in writing, under a written agreement with BRAC. BRAC pays the vendor directly.
 - No CAPTCHA is solved or bypassed, by us or by anyone we pay.
 
 ## Timeline
 
-0. **Now, before approval (our own tests, no cost):** one WhatsApp check each for the Maldives (does its register refuse our server?), the UK, Japan, and the eight screenshot countries not yet tried. Test from our server: Dubai Pulse and Thailand's DBD.
+0. **Now, before approval (our own tests, no cost):** one WhatsApp check each for the Maldives (does its register refuse our server?), the UK, Japan, and the eight screenshot countries not yet tried. Test from our server: Dubai Pulse.
 1. **Week 1 after approval:**
    - Apply: Companies House key, NTA Web-API ID, OpenCorporates licence.
    - Send: draft 1 (Qatar).
-   - Update, then send: draft 2 (Wathq: new questions), draft 6 (MNS: address and questions), draft 7 (SSM: address and API name).
-   - Write and send: Infomina and MyData SSM (Malaysia), The KYB and Lean Technologies (Saudi Arabia), Oman, Bahrain, Iraq, OpenAPI, InfoCamere.
-2. **Weeks 2–4:** send draft 3 (Maldives), changed if the test shows the register refuses our server. If Dubai Pulse answered our server, send its permission request. Find the Saudi and Korean partners. Ask the Kuwait labour wing to approach MOCI. Get answers from Wathq, Infomina and MNS. Find addresses for drafts 4, 4a, 4b, 5 and 8, and send them.
-3. **Month 2 (January 2027):** build Wathq and SSM Search, switched off until permission arrives. Test Wathq on its 30 trial queries.
-4. **Month 3:** switch on each source as its written permission arrives. After the Saudi 90-day plan, decide on a full year.
-5. **When a country's volume justifies it:** the applications under "Other countries with a paid or permission route".
+   - Update, then send: draft 2 (Wathq: new questions), draft 6 (MNS: address and questions), draft 7 (SSM e-Info: contact form, API name).
+   - Write and send: Infomina and MyData SSM (Malaysia), The KYB and Lean Technologies (Saudi Arabia), the NTS data office (South Korea), Oman, Bahrain, Iraq, OpenAPI, InfoCamere.
+   - Ask BRAC's lawyers to review the Wathq, Infomina and MNS terms, and to advise on Russia.
+2. **Weeks 2–4:** send draft 3 (Maldives), changed if the test shows the register refuses our server. If Dubai Pulse answered our server, send its permission request. BRAC's signatory asks the Kuwait labour wing to approach MOCI. Get answers from Wathq, Infomina, MNS, OpenAPI and the NTS data office; look for the Saudi and Korean partners only where the answer allows it. Find addresses for drafts 4, 4a, 4b, 5 and 8, and send them.
+3. **Month 2:** build what the answers allow, each switched off until its permission arrives: Wathq (on its 30 free trial queries), OpenAPI (Italy, Portugal), Companies House (UK) and the NTA Web-API (Japan).
+4. **Month 3:** as each written permission arrives, pay for that plan and switch the source on. MNS (Mauritius) and SSM Search (Malaysia) are built only after their approval and purchase, because their APIs open only after payment (SSM Search's only with the PRO PLUS plan). The NTS API (Korea) is built once a partner holds the key.
+5. **After the Saudi 90 days:** report use, cost and replies to management, with the Saudi full-year choice.
+6. **When a country's volume justifies it:** the applications under "Other countries with a paid or permission route".
 
 ## Decisions needed
 
-1. Approve the pilot estimate of USD 7,709 (Saudi Arabia for 90 days), or USD 16,909 with a full Saudi year, both before taxes and partner fees.
+1. Approve the pilot: USD 7,709 (BDT 9.63 lakh) with every Malaysian check automatic, or USD 4,377 (BDT 5.47 lakh) with Malaysia's flagged cases only. Saudi Arabia is covered for 90 days; the rest of the Saudi year comes back for decision.
 2. Who at BRAC signs agreements, holds accounts and approves payments?
-3. Does BRAC have a contact in Saudi Arabia, and one in South Korea, who could hold an account?
+3. Approve looking for partners in Saudi Arabia and South Korea to hold an account, only after the providers agree in writing. Does BRAC have contacts there?
 4. May we send the requests in BRAC's name?
-5. Russia: a sanctions decision, as was made for Belarus.
+5. Legal review of the Wathq, SSM Search and MNS terms and advice on Russia, and a way to pay in Mauritian rupees and by Saudi bank transfer or SADAD.
+6. Russia: may the bot query Russia's tax-service register automatically, and may BRAC ever pay the Russian treasury?

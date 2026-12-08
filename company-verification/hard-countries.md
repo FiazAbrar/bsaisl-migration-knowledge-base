@@ -8,7 +8,7 @@ Status on 8 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-
 - **Maldives** (No. 4): Business Registry search. Switched on 5 Dec; notice to the registry drafted, not sent (email 3). Its register refuses GitHub's servers (HTTP 403) since 6 Dec; whether it refuses the bot's server is not yet tested.
 - **Cambodia** (No. 13): Ministry of Commerce search. Switched on 5 Dec; notice to the ministry drafted, not sent (email 4: address not found).
 - **Cyprus** (No. 18): Registrar of Companies search. Its disclaimer sets no limit on reuse.
-- **Belarus** (No. 19): the tax ministry's State Register of Payers, by UNP (taxpayer number) only. Switched on 5 Dec after BRAC's go-ahead on sanctions. Its name search is behind a CAPTCHA, so it isn't used: the worker needs the employer's UNP.
+- **Belarus** (No. 19): the tax ministry's State Register of Payers, by UNP (taxpayer number) only. Switched on 5 Dec after the team's internal go-ahead on sanctions (to be confirmed by BRAC management with the Russia decision in `paid-access-plan.md`). Its name search is behind a CAPTCHA, so it isn't used: the worker needs the employer's UNP.
 - **Serbia** (No. 11): APR's open-data file of companies, loaded into our database monthly and searched there (6 Dec). It leaves out closed companies and sole traders, so a number it doesn't have is "couldn't confirm", never a red flag.
 - **Jordan** (No. 7): the Companies Control Department (CCD) search pages, by 9-digit national establishment number or Arabic name (6 Dec; notice to CCD drafted, not sent: email 4b, address not found). .gov.jo sites time out from Bangladesh, so it can only be tested from the bot's server or GitHub. Sole traders aren't in CCD's register, so a missing number is "couldn't confirm".
 - **Mongolia** (No. 20): GASR's open-data file of legal entities, loaded every two weeks (6 Dec). Names are Cyrillic only; the 7-digit register number is the sure search.
@@ -22,7 +22,7 @@ Paid and permission-based routes for the rest: `paid-access-plan.md`.
 
 - **Fiji** (No. 16)
   - **Blocker:** the terms forbid reuse "without the prior written approval of the Government".
-  - **Now:** built and switched off; the bot says a check is being set up and gives the official page.
+  - **Now:** built and switched off; the chat says it can't check Fiji yet and gives general advice (the web API says "coming soon").
   - **Needs:** written approval (email 5; address not found).
   - **Who:** the Registrar of Companies, then us.
 
