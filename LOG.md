@@ -18,6 +18,18 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-08 · Employer check: UK sponsor register and Japan corporate number automatic; South Korea by screenshot · agent for Angkon-Dutta-Joy
+
+- **Done:**
+  - **UK** (`gb-sponsors`): the Home Office register of licensed sponsors (workers). The GOV.UK content API gives the day's CSV (142,596 rows for 127,336 organisations and towns on 7 Dec), loaded weekly into the register store and searched by name. Rows of one organisation (one per route) are folded into one; a Worker licence's rating is shown before a Temporary Worker one. A, Premium, SME+ and Provisional ratings are active; B rating is a red flag (no new visas). The list has no number: its internal id is never shown, and the answer doesn't ask for a number. The answer says an employer not on the list can't sponsor a UK work visa, and that a CoS must never be bought.
+  - **Japan** (`jp-nta`): the National Tax Agency's corporate-number site, by the 13-digit number (check digit verified), one public record page per check. A 状態 line (登記記録の閉鎖等) means closed; none means open. The registered English name is shown and compared with a name typed in English. The answer points to the OTIT and ISA lists for whether the employer may hire foreign workers, and cites the site as its licence (PDL 1.0) asks.
+  - **South Korea:** screenshot check (mode guided). Hometax's business status check by the 10-digit business registration number (check digit verified; no login; opens from Bangladesh); the reader knows 계속사업자, 휴업, 폐업 and "not registered". A second entry says EPS jobs go only through BOESL. Not automatic: the NTS API key needs a Korean account, and the pension workplace file (588,075 rows) would overfill the free database (190 MB of 512 MB used now; a reload doubles a register for a while).
+  - Answers: a source with no numbers shows no number line; Japan's registered English name shows as its own line.
+- **Where:** `navigator-bot/src/verify/sources/gb-sponsors.ts`, `jp-nta.ts`, `sources.ts`, `answer.ts`, `catalog.ts` (Korea), `src/docs/reader.ts`; tests `test/verify/source-gb-sponsors.test.ts`, `source-jp-nta.test.ts`, `test/docs/evidence.test.ts`, fixtures; `company-verification/hard-countries.md` (also the Wathq trial is 30 queries, not 100).
+- **Checked by:** 521 tests pass; type check clean. Live from Dhaka: the real sponsor CSV (7 Dec) folds to 127,336 rows with every rating mapped, and the health-check sponsor's id matches; Japan 5010001008846 (MUFG Bank) found active, 7010401109754 (merged 2024) closed, 7000012050002 (NTA) found. The UK register loads on the bot's server after deploy (not loaded by hand: production database).
+- **Tried and dropped:** Japan's name search through the site's own form (returns the form again; needs its session); Hometax's old status endpoint (empty reply); loading Japan's 5.6 million-row bulk file (too big for the database).
+- **Open:** Companies House API key (free; someone must register). NTA Web-API application ID for Japan name search. Korea: a Korean partner for the NTS key, or a bigger database. Test UK, Japan and Korea on WhatsApp.
+
 ## 2026-12-07 · Employer check health: the Maldives skipped on GitHub, where its register now answers 403 · agent for Angkon-Dutta-Joy
 
 - **Why:** The daily "Employer check health" run failed on 6 and 7 Dec (it passed on 5 Dec). The log (run 47799144614) shows every register OK except the Maldives (mv-mbr): "HTTP 403" in 125 ms, from GitHub's US servers. From Dhaka the same search is found active. The "Bot checks" failure the same day (66820b9) was an import-order lint error, already fixed by 24093da.

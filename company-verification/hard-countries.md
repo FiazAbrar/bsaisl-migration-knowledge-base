@@ -1,6 +1,6 @@
 # Employer check: what each hard country needs
 
-Status on 6 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-clearance report) plus Malaysia. The API is `POST /api/v1/verify` on the navigator bot. Research behind each line: `automation-research.md` and `research/`.
+Status on 8 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-clearance report) plus Malaysia. The API is `POST /api/v1/verify` on the navigator bot. Research behind each line: `automation-research.md` and `research/`.
 
 ## Live: the bot searches the register itself
 
@@ -13,6 +13,8 @@ Status on 6 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-
 - **Jordan** (No. 7): the Companies Control Department (CCD) search pages, by 9-digit national establishment number or Arabic name (6 Dec; CCD is being told, email 4b). .gov.jo sites time out from Bangladesh, so it can only be tested from the bot's server or GitHub. Sole traders aren't in CCD's register, so a missing number is "couldn't confirm".
 - **Mongolia** (No. 20): GASR's open-data file of legal entities, loaded every two weeks (6 Dec). Names are Cyrillic only; the 7-digit register number is the sure search.
 - Outside the top 20: **France**, **Romania** (ANAF's taxpayer service, by fiscal code only; 6 Dec), and **Brunei** (the One Common Portal's entity search, by name or RC/P number; switched on 6 Dec, the registry is being told, email 4a).
+- **United Kingdom** (8 Dec): the Home Office register of licensed sponsors (workers), a free GOV.UK CSV loaded into our database weekly and searched by name. An employer not on it can't sponsor a work visa; a B rating is a red flag. Companies House (company status) needs a free API key we haven't registered yet.
+- **Japan** (8 Dec): the National Tax Agency's corporate-number site, by the 13-digit corporate number only (one public record page per check; terms: Public Data License 1.0). Name search needs the NTA Web-API's free application ID (2 weeks to a month).
 
 Paid and permission-based routes for the rest: `paid-access-plan.md`.
 
@@ -29,7 +31,7 @@ The bot answers these with the official page and steps (`needs_your_step`), then
 
 - **Saudi Arabia** (No. 1)
   - **Blocker:** the Ministry of Commerce search has an image CAPTCHA. The paid Wathq API needs an account holder with a Saudi ID or Iqama and searches by CR number only. BMET letters carry no CR number.
-  - **Needs:** a Saudi partner to hold a Wathq account (prepaid plan from SAR 5,000; 100 free trial calls), and a way to get the CR number (ask agencies to give it).
+  - **Needs:** a Saudi partner to hold a Wathq account (prepaid plan from SAR 5,000; 30 free trial queries), and a way to get the CR number (ask agencies to give it).
   - **Who:** BRAC, through a Saudi partner. Ask sales@wathq.sa about non-profit access (email 2).
 - **Qatar** (No. 3)
   - **Blocker:** the MOCI register needs a Qatari ID login and the company's consent.
@@ -58,6 +60,11 @@ The bot answers these with the official page and steps (`needs_your_step`), then
   - **Blocker:** a Cloudflare Turnstile check on the CBRD search.
   - **Needs:** API access from MNS, which runs the CBRD site and has an "APIMall".
   - **Who:** MNS (email 6).
+- **South Korea**
+  - **Blocker:** the tax service's status API (data.go.kr) gives keys only to Korean nationals and Korean-registered businesses. The pension service's free workplace file (588,075 rows, 115 MB, name in Korean, only 6 of 10 number digits) is too big for our free database plan.
+  - **Now (8 Dec):** screenshot check. The worker checks the business registration number on Hometax (no login) and sends a screenshot; the bot also says EPS jobs go only through BOESL.
+  - **Needs:** a Korean partner to hold a data.go.kr key, or a bigger database.
+  - **Who:** BRAC.
 - **Russia** (No. 17)
   - **Blocker:** the FNS search can show a CAPTCHA, and there are no rules on automated use.
   - **Needs:** a sanctions decision first (as for Belarus), then FNS's position.

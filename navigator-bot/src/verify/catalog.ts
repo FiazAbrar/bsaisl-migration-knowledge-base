@@ -27,6 +27,16 @@ const RU_FNS_WHY: Text = {
   bn: "যেকোনো সময় ছবির যাচাই (CAPTCHA) চালু হতে পারে, আর প্রোগ্রাম দিয়ে এই সার্চ ব্যবহারের কোনো নিয়ম আমরা পাইনি, তাই বট এটি খোঁজে না।",
 };
 
+/** A Korean business registration number (사업자등록번호), checked by its check digit, as 10 digits. */
+export function normaliseKoreanBizNo(raw: string): string | undefined {
+  const d = raw.replace(/[\s.-]/g, "");
+  if (!/^\d{10}$/.test(d)) return undefined;
+  const w = [1, 3, 7, 1, 3, 7, 1, 3, 5];
+  let sum = w.reduce((acc, weight, i) => acc + Number(d[i]) * weight, 0);
+  sum += Math.floor((Number(d[8]) * 5) / 10);
+  return (10 - (sum % 10)) % 10 === Number(d[9]) ? d : undefined;
+}
+
 export const CATALOG: readonly CountryCatalogEntry[] = [
   {
     id: "sa",
@@ -1185,9 +1195,79 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     name: { en: "South Korea", bn: "দক্ষিণ কোরিয়া" },
     aliases: ["south korea", "korea", "koriya", "seoul", "eps korea", "দক্ষিণ কোরিয়া", "কোরিয়া"],
     guide: "south-korea",
-    mode: "automatic",
-    evidence: "research/east-south-asia.md § South Korea (National Pension Service workplace file only)",
-    checkedOn: "2026-12-04",
+    // Not automatic: the tax service's status API (data.go.kr) needs a Korean account, and the pension
+    // service's workplace file (588,075 rows, 115 MB) is too big for the bot's database plan (8 Dec 2026).
+    mode: "guided",
+    // The business registration number (사업자등록번호): 10 digits, printed 3-2-5, the last a check digit.
+    companyNumbers: [
+      {
+        label: {
+          en: "business registration number, 사업자등록번호 (10 digits, e.g. 124-81-00998)",
+          bn: "ব্যবসা নিবন্ধন নম্বর, 사업자등록번호 (10 সংখ্যা, যেমন 124-81-00998)",
+        },
+        find: /(?<!\d)\d{3}[\s-]?\d{2}[\s-]?\d{5}(?!\d)/,
+        normalise: normaliseKoreanBizNo,
+      },
+    ],
+    official: [
+      {
+        // research/east-south-asia.md § South Korea, route 3; result wording from the NTS status service.
+        authority: {
+          en: "Hometax (Korea's National Tax Service): business status check, by the business registration number",
+          bn: "হোমট্যাক্স (কোরিয়ার জাতীয় কর সেবা): ব্যবসার অবস্থা যাচাই, ব্যবসা নিবন্ধন নম্বর দিয়ে",
+        },
+        url: "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&tmIdx=43&tm2lIdx=4306000000&tm3lIdx=4306080000",
+        steps: {
+          en: [
+            "Ask for the employer's business registration number (사업자등록번호, 10 digits). It is on the employer's business registration certificate (사업자등록증).",
+            "Open the page. No login is needed. The page is in Korean.",
+            "Type the 10 digits in the box (사업자등록번호) and press 조회 (Search).",
+          ],
+          bn: [
+            "নিয়োগকর্তার ব্যবসা নিবন্ধন নম্বর (사업자등록번호, 10 সংখ্যা) চান। এটি নিয়োগকর্তার ব্যবসা নিবন্ধন সনদে (사업자등록증) থাকে।",
+            "পেজটি খুলুন। লগইন লাগে না। পেজটি কোরিয়ান ভাষায়।",
+            "বক্সে (사업자등록번호) 10টি সংখ্যা লিখে 조회 (খুঁজুন) চাপুন।",
+          ],
+        },
+        goodResult: {
+          en: "It shows the tax type (for example 부가가치세 일반과세자, a general VAT taxpayer) and no 휴업 (suspended) or 폐업 (closed). \"국세청에 등록되어 있지 않은 사업자등록번호\" means the number is not registered with the tax service.",
+          bn: "করের ধরন দেখাবে (যেমন 부가가치세 일반과세자, সাধারণ ভ্যাটদাতা), আর 휴업 (সাময়িক বন্ধ) বা 폐업 (বন্ধ) লেখা থাকবে না। \"국세청에 등록되어 있지 않은 사업자등록번호\" মানে নম্বরটি কর সেবায় নিবন্ধিত নয়।",
+        },
+        whyManual: {
+          en: "The tax service's data service for programs needs a Korean account.",
+          bn: "প্রোগ্রামের জন্য কর সেবার তথ্যসেবায় কোরিয়ান অ্যাকাউন্ট লাগে।",
+        },
+      },
+      {
+        // countries/south-korea guide: only BOESL sends EPS workers; it has no agent and takes no cash.
+        authority: {
+          en: "EPS jobs: BOESL, the government's recruiting company, is the only one that may send you",
+          bn: "EPS চাকরি: সরকারি রিক্রুটিং প্রতিষ্ঠান BOESL-ই একমাত্র প্রতিষ্ঠান যে আপনাকে পাঠাতে পারে",
+        },
+        url: "https://eps.boesl.gov.bd",
+        steps: {
+          en: [
+            "Korea's factory, farm and fishing jobs (EPS, E-9 visa) go only through BOESL.",
+            "Register only on eps.boesl.gov.bd when BOESL announces a round; once you are on the roster, track it on www.eps.go.kr.",
+          ],
+          bn: [
+            "কোরিয়ার কারখানা, খামার ও মাছ ধরার চাকরি (EPS, E-9 ভিসা) শুধু BOESL-এর মাধ্যমে হয়।",
+            "BOESL রাউন্ড ঘোষণা করলে শুধু eps.boesl.gov.bd-তে নিবন্ধন করুন; রোস্টারে নাম উঠলে www.eps.go.kr-এ অবস্থা দেখুন।",
+          ],
+        },
+        goodResult: {
+          en: "Any agency or person selling a \"Korea visa\" outside BOESL is a scam: BOESL has no agent and takes no cash.",
+          bn: "BOESL-এর বাইরে কোনো এজেন্সি বা ব্যক্তি \"কোরিয়া ভিসা\" বিক্রি করলে তা প্রতারণা: BOESL-এর কোনো দালাল নেই, আর নগদ টাকা নেয় না।",
+        },
+        whyManual: {
+          en: "This is a rule, not a register.",
+          bn: "এটি একটি নিয়ম, কোনো নিবন্ধন তালিকা নয়।",
+        },
+      },
+    ],
+    evidence:
+      "research/east-south-asia.md § South Korea (Hometax, NTS API, NPS file); countries/south-korea (BOESL, EPS)",
+    checkedOn: "2026-12-08",
   },
   {
     id: "ro",

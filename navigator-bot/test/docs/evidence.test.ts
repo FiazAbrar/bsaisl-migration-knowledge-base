@@ -144,6 +144,37 @@ describe("Kuwait's CR number in the chat", () => {
   });
 });
 
+describe("South Korea's business registration number", () => {
+  const formats = REAL_CATALOG.find((c) => c.id === "kr")?.companyNumbers ?? [];
+  it("is taken as printed (3-2-5) or run together, and only with a right check digit", () => {
+    expect(findNumber("Check this Korea company: 124-81-00998", formats)).toBe("1248100998");
+    expect(findNumber("1248100998", formats)).toBe("1248100998");
+    expect(findNumber("Check this Korea company: 124-81-00997", formats)).toBeUndefined();
+    expect(findNumber("my phone 01712345678", formats)).toBeUndefined();
+  });
+
+  it("reads a Hometax screenshot: the same number, still in business", async () => {
+    const shot = reading({
+      country: "kr",
+      websiteShown: "hometax.go.kr",
+      companies: [
+        company({
+          name: "",
+          number: "124-81-00998",
+          status: "부가가치세 일반과세자",
+          statusMeaning: "active",
+        }),
+      ],
+    });
+    const a = await assess(shot, {
+      ...opts(),
+      catalog: REAL_CATALOG,
+      expected: { country: "kr", number: "1248100998" },
+    });
+    expect(ids(a)).toMatchObject({ official_site: "ok", status: "ok", same_company: "ok" });
+  });
+});
+
 describe("evidence tokens", () => {
   const secret = "s3cret";
   it("round-trips, and refuses a changed or expired token", () => {

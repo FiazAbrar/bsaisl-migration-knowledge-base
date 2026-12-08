@@ -39,6 +39,7 @@ const T = {
       "**Couldn't check right now: the register didn't answer.** Please try again later, or check yourself:",
     noSource: "**I can't check companies in this country automatically yet.**",
     name: "Name",
+    englishName: "Registered English name",
     number: "Number",
     status: "Status in the register",
     address: "Address",
@@ -75,6 +76,7 @@ const T = {
     unavailable: "**এখন যাচাই করা গেল না: নিবন্ধন তালিকার সাইট সাড়া দেয়নি।** পরে আবার চেষ্টা করুন, অথবা নিজে দেখুন:",
     noSource: "**এই দেশের কোম্পানি এখনো স্বয়ংক্রিয়ভাবে যাচাই করতে পারি না।**",
     name: "নাম",
+    englishName: "নিবন্ধিত ইংরেজি নাম",
     number: "নম্বর",
     status: "তালিকায় অবস্থা",
     address: "ঠিকানা",
@@ -113,7 +115,10 @@ function details(r: RegistryRecord, lang: Lang, m?: SourceManifest): string[] {
   const t = T[lang];
   const lines = [
     ...(r.name ? [`${t.name}: ${safeText(r.name)}`] : []),
-    `${t.number}: ${safeText(r.id, 40)}`,
+    // Japan: the English name a company registered beside its Japanese one.
+    ...(r.extra?.englishName ? [`${t.englishName}: ${safeText(r.extra.englishName)}`] : []),
+    // A list with no numbers (the UK sponsor register) has only an internal id: not shown.
+    ...(m?.searchBy.number === false ? [] : [`${t.number}: ${safeText(r.id, 40)}`]),
     `${t.status}: ${glossed(r.statusRaw, m, lang, 60)}`,
   ];
   const place = r.address ?? r.town;
@@ -161,7 +166,7 @@ export function renderResult(result: CheckResult, manifests: readonly SourceMani
     case "name_not_found":
       parts.push(t.nameNotFound);
       if (primary) parts.push(primary.coverage[lang]);
-      parts.push(t.sendNumber);
+      if (primary?.searchBy.number !== false) parts.push(t.sendNumber);
       break;
     case "name_differs":
       parts.push(t.nameDiffers);
@@ -183,12 +188,12 @@ export function renderResult(result: CheckResult, manifests: readonly SourceMani
             t.which,
             ...shown.map(
               (c) =>
-                `- ${safeText(c.record.name)} (${safeText(c.record.id, 40)}), ${glossed(c.record.statusRaw, primary, lang, 40)}${c.record.town ? `, ${glossed(c.record.town, primary, lang, 40)}` : ""}`,
+                `- ${safeText(c.record.name)}${primary?.searchBy.number === false ? "" : ` (${safeText(c.record.id, 40)})`}, ${glossed(c.record.statusRaw, primary, lang, 40)}${c.record.town ? `, ${glossed(c.record.town, primary, lang, 40)}` : ""}`,
             ),
           ].join("\n"),
         );
       }
-      parts.push(t.sendNumber);
+      if (primary?.searchBy.number !== false) parts.push(t.sendNumber);
       break;
     }
     case "status_unknown":

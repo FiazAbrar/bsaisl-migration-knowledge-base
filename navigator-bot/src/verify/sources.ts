@@ -9,7 +9,9 @@ import { byGrp } from "./sources/by-grp.ts";
 import { cyDrcor } from "./sources/cy-drcor.ts";
 import { fjRoc } from "./sources/fj-roc.ts";
 import { frRne } from "./sources/fr-rne.ts";
+import { gbSponsors } from "./sources/gb-sponsors.ts";
 import { joCcd } from "./sources/jo-ccd.ts";
+import { jpNta } from "./sources/jp-nta.ts";
 import { khMoc } from "./sources/kh-moc.ts";
 import { mnGasr } from "./sources/mn-gasr.ts";
 import { mvMbr } from "./sources/mv-mbr.ts";
@@ -31,6 +33,8 @@ export const SOURCES: readonly Source[] = [
   mnGasr,
   bnOcp,
   joCcd,
+  gbSponsors,
+  jpNta,
 ];
 
 export interface CountryInfo {
