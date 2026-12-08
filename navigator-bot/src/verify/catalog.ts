@@ -1230,8 +1230,8 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
           ],
         },
         goodResult: {
-          en: "It shows the tax type (for example 부가가치세 일반과세자, a general VAT taxpayer) and no 휴업 (suspended) or 폐업 (closed). \"국세청에 등록되어 있지 않은 사업자등록번호\" means the number is not registered with the tax service.",
-          bn: "করের ধরন দেখাবে (যেমন 부가가치세 일반과세자, সাধারণ ভ্যাটদাতা), আর 휴업 (সাময়িক বন্ধ) বা 폐업 (বন্ধ) লেখা থাকবে না। \"국세청에 등록되어 있지 않은 사업자등록번호\" মানে নম্বরটি কর সেবায় নিবন্ধিত নয়।",
+          en: 'It shows the tax type (for example 부가가치세 일반과세자, a general VAT taxpayer) and no 휴업 (suspended) or 폐업 (closed). "국세청에 등록되어 있지 않은 사업자등록번호" means the number is not registered with the tax service.',
+          bn: 'করের ধরন দেখাবে (যেমন 부가가치세 일반과세자, সাধারণ ভ্যাটদাতা), আর 휴업 (সাময়িক বন্ধ) বা 폐업 (বন্ধ) লেখা থাকবে না। "국세청에 등록되어 있지 않은 사업자등록번호" মানে নম্বরটি কর সেবায় নিবন্ধিত নয়।',
         },
         whyManual: {
           en: "The tax service's data service for programs needs a Korean account.",
@@ -1256,8 +1256,8 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
           ],
         },
         goodResult: {
-          en: "Any agency or person selling a \"Korea visa\" outside BOESL is a scam: BOESL has no agent and takes no cash.",
-          bn: "BOESL-এর বাইরে কোনো এজেন্সি বা ব্যক্তি \"কোরিয়া ভিসা\" বিক্রি করলে তা প্রতারণা: BOESL-এর কোনো দালাল নেই, আর নগদ টাকা নেয় না।",
+          en: 'Any agency or person selling a "Korea visa" outside BOESL is a scam: BOESL has no agent and takes no cash.',
+          bn: 'BOESL-এর বাইরে কোনো এজেন্সি বা ব্যক্তি "কোরিয়া ভিসা" বিক্রি করলে তা প্রতারণা: BOESL-এর কোনো দালাল নেই, আর নগদ টাকা নেয় না।',
         },
         whyManual: {
           en: "This is a rule, not a register.",

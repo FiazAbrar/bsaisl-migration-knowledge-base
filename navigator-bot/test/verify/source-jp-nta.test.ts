@@ -24,7 +24,11 @@ function fetchPages(calls: string[] = []): typeof fetch {
     calls.push(url);
     const n = new URL(url).searchParams.get("selHouzinNo");
     const body =
-      n === "5010001008846" ? page("number-5010001008846") : n === "7010401109754" ? page("number-7010401109754") : page("number-none");
+      n === "5010001008846"
+        ? page("number-5010001008846")
+        : n === "7010401109754"
+          ? page("number-7010401109754")
+          : page("number-none");
     return new Response(body, { status: 200, headers: { "Content-Type": "text/html; charset=UTF-8" } });
   };
 }
