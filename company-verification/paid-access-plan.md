@@ -58,7 +58,7 @@ Ordered by the number of Bangladeshi workers, using the rank in OEP's 2026 count
 - **Cost:**
   - Company-details call: SAR 5 a check. Status call: SAR 0. Prices exclude VAT, which is 15%.
   - Prepaid plans: pay SAR 5,000 for 30 days; pay SAR 10,000 and get SAR 10,500 to spend over 90 days; SAR 50,000 (+8%) for 180 days; SAR 100,000 (+10%) and SAR 150,000 (+12%) for a year. Unused credit expires with the plan. Paid by bank transfer or SADAD.
-  - The pilot: one 90-day plan, SAR 11,500 with VAT, USD 3,067. It holds enough for 2,100 checks; at 100 a month the pilot uses about 300, so about 86% of the credit would expire unused. The 30-day plan is too short for a pilot.
+  - The pilot: one 90-day plan, SAR 11,500 with VAT, USD 3,067. It holds enough for 2,100 checks; at 100 a month the pilot uses about 300, so about 86% of the credit (about USD 2,600 of the USD 3,067) would expire unused. The 30-day plan is too short for a pilot.
   - Four 90-day plans (360 days): SAR 40,000, or SAR 46,000 with VAT: USD 12,267. Wathq's FAQ page says a plan can be renewed or changed only once 80% of its credit or 80% of its time is used, and a new plan starts on the day it is paid. Whether unused days or credit carry over is not stated: ask.
   - Basic package: billed monthly for what was used the month before. Its invoices can also be paid by card. It can't be cancelled (FAQ: "Cancellation is not possible"), but a month with no use costs nothing. On 6 Dec its price page gave SAR 5 for the company-details call up to 1,000 a month; to confirm, because that page now redirects to the new site, whose plan list shows only Trial, Prepaid and Enterprise. The FAQ still describes Basic.
   - Free trial: 30 queries in 30 days, once per subscriber.
@@ -272,7 +272,7 @@ None is in the 2026 top 20 in `hard-countries.md`.
 **Assumptions:**
 - Volume: 100 checks a month in each paid country for the pilot, 500 for scale. Both are our assumptions, not measured demand.
 - Exchange rates, open.er-api.com, 8 Dec 2026, rounded: USD 1 = BDT 124.9 = SAR 3.75 = RM 4.16 = MUR 46.7 = EUR 0.920 = GBP 0.770 = ZAR 17.4 = RUB 83.2 = DZD 138.5.
-- Saudi checks start from a 700 unified number (SAR 5). Each check from an old CR number would cost SAR 2 more (to confirm). In the 90-day pilot that costs nothing extra: 300 × SAR 7 = SAR 2,100, inside the SAR 10,500 credit. If every check needed it: a full year on Basic costs USD 736 more, and USD 3,680 more at scale; on prepaid at scale, 500 such checks a month use all of each plan's credit.
+- Saudi checks start from a 700 unified number (SAR 5). Each check from an old CR number would cost SAR 2 more (to confirm). In the 90-day pilot that costs nothing extra: 300 × SAR 7 = SAR 2,100, inside the SAR 10,500 credit. If every check needed it: a full year on Basic costs USD 736 more (USD 552 more if Basic starts after the 90 days), and USD 3,680 more at scale; on prepaid at scale, 500 such checks a month use all of each plan's credit.
 - Saudi prices include 15% VAT. Mauritius prices include VAT. Italy and Portugal are shown before VAT. Whether Malaysian service tax applies is unknown.
 - Health checks on paid sources cost nothing: they use a free call where one exists (Wathq's status call) and otherwise watch the errors on real checks, with no paid test calls.
 
@@ -310,7 +310,7 @@ None is in the 2026 top 20 in `hard-countries.md`.
 
 - Written permission to show results to workers, before the source is switched on.
 - Terms read, reviewed by BRAC's lawyers where BRAC signs or pays, and recorded in the source's file, as for every free register.
-- A plan is paid for only once its written permission has arrived and the source is ready to switch on, because paid plans start running from the day of payment and MNS's charges are non-refundable.
+- A plan is paid for only once its written permission has arrived and the source is ready to switch on, because paid plans start running from the day of payment and MNS's charges are non-refundable. MNS and SSM Search open their APIs only after payment, so they are built right after it.
 - Only company data is sent: never the worker's name, passport or phone.
 - No personal data kept from results: owners, officers and shareholders are dropped.
 - Each source has a health check that costs nothing, and a monthly spending cap set by BRAC's signatory (by default, the budgeted amount).
@@ -327,7 +327,7 @@ None is in the 2026 top 20 in `hard-countries.md`.
    - Write and send: Infomina and MyData SSM (Malaysia), The KYB and Lean Technologies (Saudi Arabia), the NTS data office (South Korea), Oman, Bahrain, Iraq, OpenAPI, InfoCamere.
    - Ask BRAC's lawyers to review the Wathq, Infomina and MNS terms, and to advise on Russia.
 2. **Weeks 2–4:** send draft 3 (Maldives), changed if the test shows the register refuses our server. If Dubai Pulse answered our server, send its permission request. BRAC's signatory asks the Kuwait labour wing to approach MOCI. Get answers from Wathq, Infomina, MNS, OpenAPI and the NTS data office; look for the Saudi and Korean partners only where the answer allows it. Find addresses for drafts 4, 4a, 4b, 5 and 8, and send them.
-3. **Month 2:** build what the answers allow, each switched off until its permission arrives: Wathq (on its 30 free trial queries), OpenAPI (Italy, Portugal), Companies House (UK) and the NTA Web-API (Japan).
+3. **Month 2:** build what the answers allow, each switched off until its permission arrives: OpenAPI (Italy, Portugal), Companies House (UK), the NTA Web-API (Japan), and Wathq on its 30 free trial queries once an account holder is in place (the trial needs a Wathq account, which needs a Saudi ID or Iqama).
 4. **Month 3:** as each written permission arrives, pay for that plan and switch the source on. MNS (Mauritius) and SSM Search (Malaysia) are built only after their approval and purchase, because their APIs open only after payment (SSM Search's only with the PRO PLUS plan). The NTS API (Korea) is built once a partner holds the key.
 5. **After the Saudi 90 days:** report use, cost and replies to management, with the Saudi full-year choice.
 6. **When a country's volume justifies it:** the applications under "Other countries with a paid or permission route".

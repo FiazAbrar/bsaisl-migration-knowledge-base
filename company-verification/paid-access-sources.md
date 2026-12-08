@@ -251,7 +251,7 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - Mauritius scale: Mini 25 covers 25,000 calls; 6,000 needed → arithmetic.
 - Pilot sum 3,067 + 4,424 + 81 + 59 + 78 = 7,709 (Saudi Arabia for 90 days); full Saudi year on prepaid 12,267 + 4,424 + 81 + 59 + 78 = 16,909; full Saudi year on Basic 1,840 + 4,424 + 81 + 59 + 78 = 6,482 → arithmetic.
 - Portugal certidão €25 ÷ 0.920 = USD 27 → arithmetic.
-- Old CR numbers: +SAR 2 × 1.15 ÷ 3.75 per check; 1,200 checks = USD 736; 6,000 = USD 3,680; prepaid credit SAR 10,500 ÷ SAR 7 = 1,500 checks per 90 days = 500 a month → arithmetic.
+- Old CR numbers: +SAR 2 × 1.15 ÷ 3.75 per check; 1,200 checks = USD 736; pilot credit unused: 1 − (300 × SAR 5) ÷ SAR 10,500 = 86%, × USD 3,067 = about USD 2,600; 900 checks (Basic after the 90 days) = USD 552; 6,000 = USD 3,680; prepaid credit SAR 10,500 ÷ SAR 7 = 1,500 checks per 90 days = 500 a month → arithmetic.
 - Malaysia share of the pilot: 4,424 ÷ 7,709 = 57% → arithmetic.
 - Flagged-cases pilot: 3,067 + 1,092 + 81 + 59 + 78 = 4,377 → arithmetic.
 - Taka (1 lakh = 100,000), at BDT 124.9: 7,709 → 9.63 lakh; 4,377 → 5.47 lakh; 16,909 → 21.1 lakh; 6,482 → 8.10 lakh; 35,252 → 44.0 lakh → arithmetic.

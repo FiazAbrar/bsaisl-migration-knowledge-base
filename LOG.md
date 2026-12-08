@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-08 · Permission and paid-access plan as a PDF for BRAC management, checked blind · agent for Angkon-Dutta-Joy
+
+- **Done:** made a 5-page PDF of `company-verification/paid-access-plan.md` for BRAC management (decisions, who does what, per-country routes, timeline, budget, rules). Two blind checkers read it: one against the plan and sources, one cold as a manager. Neither found a wrong number, address or draft number. Fixed in the PDF: the year-1 totals (USD 16,909 / 9,089 / 6,482) labelled as all-country totals with the added amounts; Korea's daily cap (1,000,000) instead of "no limit"; the 86% unused Saudi credit; the Saudi 700-number and old-CR points; one owner each for partners (management) and BMET draft 8 (team); terms and country lists explained up front; Legal and Finance split into their own decisions; "Still to confirm" kept to budget items; quotation marks only for exact quotes; UK and Japan "not yet tried on WhatsApp"; Austria's exception; Congo moved out of "free applications"; a MyData SSM address that broke across lines. Fixed in the plan too: Wathq's free trial needs an account holder first (Month 2); MNS and SSM Search are built right after payment (rule clashed with the timeline); the old-CR cost on the Basic-after-90-days option (USD 552) and the unused Saudi credit (about USD 2,600), with their arithmetic in `paid-access-sources.md`.
+- **Where:** `company-verification/paid-access-plan.md`, `paid-access-sources.md`. The PDF is not in the repo (sent to the user; HTML source in the session scratchpad).
+- **Checked by:** two blind checkers; every amount, email and phone in the final PDF text re-matched against the plan and sources by script.
+- **Open:** the PDF says "draft texts available on request"; BRAC management's answers on the seven decisions.
+
 ## 2026-12-08 · Today's work re-checked by blind reviewers; bot fixes for Japan, UK and voice notes · agent for Angkon-Dutta-Joy
 
 - **Done:** two blind reviewers re-checked everything done today (the bot code since b743b2ad, and the company-verification docs and LOG), a third checked the fixes. Real problems fixed:
