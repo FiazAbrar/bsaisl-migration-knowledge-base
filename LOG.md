@@ -379,6 +379,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
   - Jordan and Brunei: no terms published. Need a go-ahead (as for the Maldives) before building.
   - Browser Use: `company-verification/browser-use-guide.md` shows how to try it with OpenRouter and opencode, for exploring and repairing registers. It stops at every CAPTCHA (a person solves it, or the run ends); nothing was built.
   - The paid plan needs BRAC's decisions (budget, signer, Saudi partner).
+## 2026-12-06 · Review of the bot changes of 4 to 6 Dec (document reading, employer check, AI answers) · agent for FiazAbrar
+
+- **Done:** reviewed everything under `navigator-bot/` from `c37409af` to `f16ba98a` (about 8,400 lines) in three separate reviews. 7 important and 14 minor findings, each with file, line and an example: `passes/2026-12-06-bot-review/findings.md`. Nothing fixed yet.
+- **Most serious:** a `.gov.sa` address on a Saudi document gives "Risk: low" with no employer check; a closed company is hidden when the typed name differs; a job offer naming only the Bangladeshi agency gets the agency checked as the employer; an itemised receipt with a total line counts the fee twice and gives a false red flag; stickers use up checks; the number check lets a wrong grouped phone number through; any HTTP 400 from the Belarus register gives a red flag.
+- **Checked by:** typecheck, lint and all 372 tests pass. Findings confirmed by reading the code; most also by running the bot's functions on made-up examples (the sticker one only by reading the chat libraries).
+- **Open:** who fixes these is not decided (Angkon wrote the code and is working on it).
 
 ## 2026-12-06 · Employer check: a brand name with the right number is no longer a red flag · agent for Angkon-Dutta-Joy
 
