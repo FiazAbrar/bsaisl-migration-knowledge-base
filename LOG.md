@@ -18,11 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
-## 2026-12-12 · Temporary Dubai Pulse probe on the live bot · agent for Angkon-Dutta-Joy
+## 2026-12-12 · Dubai Pulse tested from the live bot's server · agent for Angkon-Dutta-Joy
 
 - **Done:** at the user's request, a temporary route `GET /debug/dubai-pulse` (`navigator-bot/src/web/probe-dubai.ts`) fetches five fixed public URLs (Dubai Pulse home, its trade-licence dataset page, its Dubai Economy and Tourism page, its API host, and Data.Dubai) from the bot's own server and reports status, time, title and licence links. Nothing from the request is fetched; the result is cached for a minute. To be removed right after the test.
-- **Checked by:** 3 new tests; 556 tests pass, typecheck and lint clean.
-- **Open:** the result, and removing the route.
+- **Result:** the Dubai Pulse website (www.dubaipulse.gov.ae) does not connect from our server either (timeout, three pages); it seems to open only from inside the UAE. Its API server (api.dubaipulse.gov.ae) answers both our server and Dhaka, and asks for a key (HTTP 401 for the licence dataset). Data.Dubai rejects our server as well as Bangladesh. So the route needs an API key, requested on a website that opens only from the UAE.
+- **Removed:** the route and its tests were taken out right after the test and redeployed; `server.ts` is back as before.
+- **Where:** `company-verification/paid-access-plan.md`, `paid-access-sources.md`, `hard-countries.md`, `captcha-inventory.md`.
+- **Checked by:** 3 tests while the route existed (556 passed); after removal 553 pass, typecheck and lint clean.
+- **Open:** someone in the UAE to open Dubai Pulse's request page, or a support email for it.
 
 ## 2026-12-11 · Employer check tested through the live chat: Japan, UK, Maldives · agent for Angkon-Dutta-Joy
 

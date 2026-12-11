@@ -92,7 +92,11 @@ Ordered by the number of Bangladeshi workers, using the rank in OEP's 2026 count
 ### UAE (No. 6)
 
 - **Now:** screenshot check of Invest in Dubai's licence search (hCaptcha). One licence number can belong to several companies, so the bot also checks the name.
-- **Route:** Dubai Pulse, the Dubai government's open-data site, has a dataset of Dubai mainland trade licences. Its API versions need a permission request, answered "within 14days" according to a search result. Untested: dubaipulse.gov.ae timed out from Dhaka on 6, 8 and 11 Dec, and from Firecrawl's servers on 11 Dec. Dubai's newer data site, Data.Dubai (data.dubai), rejects requests from Bangladesh ("The requested URL was rejected", 11 Dec).
+- **Route:** Dubai Pulse, the Dubai government's open-data site, has a dataset of Dubai mainland trade licences. Its API versions need a permission request, answered "within 14days" according to a search result. Tested from our server (Render, Singapore) on 12 Dec:
+  - The website www.dubaipulse.gov.ae does not connect from our server either (connection timed out after about 10 seconds, three pages). It also timed out from Dhaka on 6, 8 and 11 Dec and from Firecrawl's servers. It seems to open only from inside the UAE.
+  - The API server api.dubaipulse.gov.ae does answer, from our server and from Dhaka. Asked for the licence dataset (`/open/dubai-economy-and-tourism/ded_license_master-open`) without a key, it answers "Unauthorized application request" (HTTP 401). It answers the same for a made-up dataset name, so this does not show the dataset still exists.
+  - So the data can be reached once Dubai Pulse issues an API key; the barrier is getting the key, since the website where it is requested won't open outside the UAE.
+  - Dubai's newer data site, Data.Dubai (data.dubai), rejects requests from Bangladesh and from our server ("The requested URL was rejected").
   - The dataset may be old: a search result shows it last updated on 22 Apr 2024, and another shows Dubai Pulse's licence datasets updated on 27 Jul 2024. Whether it is still kept current must be checked.
   - It would not cover the free zones (business areas with their own registers), Abu Dhabi or the other emirates.
   - Free zones: the register of DIFC (Dubai International Financial Centre) works only in a full web browser; the terms of ADGM (Abu Dhabi Global Market) forbid automated use; the business directory of DMCC (Dubai Multi Commodities Centre) shows no licence number or status.
@@ -100,7 +104,7 @@ Ordered by the number of Bangladeshi workers, using the rank in OEP's 2026 count
   - Abu Dhabi: no route now. Its Tahaqaq licence check redirected to UAE PASS by 5 Dec.
   - Dubai's developer portal is for government entities and service providers.
 - **Cost:** free, if the dataset is live and open.
-- **Needs:** a test from our server (Render has no shell on the free plan, so this needs a small temporary check in the bot and a deploy); then the permission request on Dubai Pulse.
+- **Needs:** an API key from Dubai Pulse. Its request page needs someone in the UAE (for example the Bangladesh Consulate in Dubai's labour wing, or a BRAC contact there) to open it, or an email address for Dubai Pulse's support, which we haven't found.
 - **Who acts:** us, after the server test. No draft yet.
 - **Fallback:** the screenshot check (live).
 
@@ -323,12 +327,12 @@ None is in the 2026 top 20 in `hard-countries.md`.
 
 ## Timeline
 
-0. **Now, before approval (our own tests, no cost):** one WhatsApp check each for the Maldives, the UK and Japan (done 11 Dec through the live chat: all three found; the Maldives register answers our server), and the eight screenshot countries not yet tried (these need AI credit to read the screenshot). Test from our server: Dubai Pulse (still to do: it needs a deploy).
+0. **Now, before approval (our own tests, no cost):** one WhatsApp check each for the Maldives, the UK and Japan (done 11 Dec through the live chat: all three found; the Maldives register answers our server), and the eight screenshot countries not yet tried (these need AI credit to read the screenshot). Test from our server: Dubai Pulse (done 12 Dec: the website doesn't open from our server; the API server answers but needs a key).
 1. **Week 1 after approval:**
    - Top 15 first. Send: draft 1 (Qatar). Update, then send: draft 2 (Wathq: new questions), draft 6 (MNS: address and questions). Write and send: The KYB and Lean Technologies (Saudi Arabia), Iraq, OpenAPI, InfoCamere.
    - The rest, which cost nothing but time. Apply: Companies House key, OpenCorporates licence; the NTA Web-API ID once someone who reads Japanese is found. Phone the NTS data office (South Korea; no email known). Write and send: Oman, Bahrain. If Malaysia is chosen: update and send draft 7 (SSM e-Info: contact form, API name), and write to Infomina and MyData SSM.
    - Ask BRAC's lawyers to review the Wathq, OpenAPI and MNS terms (and Infomina's, if Malaysia is chosen), and to advise on Russia.
-2. **Weeks 2–4:** send draft 3 (Maldives); the 11 Dec test showed the register answers our server, so it goes as drafted. If Dubai Pulse answered our server, send its permission request. BRAC's signatory asks the Kuwait labour wing to approach MOCI. Get answers from Wathq, Infomina, MNS, OpenAPI and the NTS data office; look for the Saudi partner only where the answer allows it (the Korean one later, the same way). Find addresses for drafts 4, 4a, 4b, 5 and 8, and send them.
+2. **Weeks 2–4:** send draft 3 (Maldives); the 11 Dec test showed the register answers our server, so it goes as drafted. Ask someone in the UAE to open Dubai Pulse's request page and ask for an API key for the licence dataset. BRAC's signatory asks the Kuwait labour wing to approach MOCI. Get answers from Wathq, Infomina, MNS, OpenAPI and the NTS data office; look for the Saudi partner only where the answer allows it (the Korean one later, the same way). Find addresses for drafts 4, 4a, 4b, 5 and 8, and send them.
 3. **Month 2:** build what the answers allow, each switched off until its permission arrives: OpenAPI (Italy, Portugal), Companies House (UK), the NTA Web-API (Japan), and Wathq on its 30 free trial queries once an account holder is in place (the trial needs a Wathq account, which needs a Saudi ID or Iqama).
 4. **Month 3:** as each written permission arrives, pay for that plan and switch the source on. MNS (Mauritius) and SSM Search (Malaysia) are built only after their approval and purchase, because their APIs open only after payment (SSM Search's only with the PRO PLUS plan). The NTS API (Korea) is built once a partner holds the key.
 5. **After the Saudi 90 days:** report use, cost and replies to management, with the Saudi full-year choice.

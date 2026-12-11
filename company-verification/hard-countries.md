@@ -44,7 +44,7 @@ The bot answers these with the official page and steps (`needs_your_step`), then
   - **Who:** BRAC, through the Bangladesh embassy labour wing in Kuwait.
 - **UAE** (No. 6)
   - **Blocker:** the Dubai search has hCaptcha, and the federal register needs a UAE Pass login. Screenshot reading works (tested 7 Dec); the page opens in a browser in Bangladesh. One licence number can belong to several companies (mainland and free zones), so the bot also checks the name. Abu Dhabi's Tahaqaq licence check redirected to a UAE PASS login by 5 Dec, so there is no Abu Dhabi route now.
-  - **Needs:** for Dubai mainland, a test of Dubai Pulse's open licence dataset from our server, then its permission request (`paid-access-plan.md`).
+  - **Needs:** for Dubai mainland, an API key from Dubai Pulse. Its API server answers our server (tested 12 Dec); its website, where the key is requested, opens only from the UAE (`paid-access-plan.md`).
   - **Who:** us.
 - **Italy** (No. 8)
   - **Blocker:** Registro Imprese has invisible reCAPTCHA. Open to programs only for pay: InfoCamere's service (price unknown) or the reseller OpenAPI (€0.05 a call).

@@ -29,7 +29,6 @@ import type { VerifyService } from "./verify/service.ts";
 import { VISA_CATALOG } from "./visa/catalog.ts";
 import { type VisaReader, visaEvidenceSecret } from "./visa/screenshot.ts";
 import type { VisaService } from "./visa/service.ts";
-import { registerDubaiProbe } from "./web/probe-dubai.ts";
 import {
   COOKIE,
   clientIp,
@@ -173,9 +172,6 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
         ...(deps.visaReader ? { reader: deps.visaReader } : {}),
       });
   }
-
-  // TEMPORARY: Dubai Pulse reachability test from this server (remove after the test).
-  registerDubaiProbe(app);
 
   // ---------- health ----------
   app.get("/health", (c) => {

@@ -76,6 +76,8 @@ One line per number, price, limit, address and rule in the plan: the claim → i
 - Dubai Pulse dataset "ded_license_master-open", mainland only, not free zones; last updated 22 Apr 2024 per a snippet → `research/gulf.md:87`; 27 Jul 2024 per a bayanat.ae snippet → `research/paid-access.md:199`.
 - API versions "require a permission request"; "within 14days" (snippet) → `research/gulf.md:87,103`.
 - Timed out from Dhaka on 6 Dec → `research/paid-access.md:197`; on 8 Dec → live, curl from Dhaka to https://www.dubaipulse.gov.ae/…/ded_license_master-open, no response in 20 s.
+- From our server (Render, Singapore) on 12 Dec, through a temporary bot route (commit dedd3d79, removed after): www.dubaipulse.gov.ae home, the dataset page and the organisation page each failed with UND_ERR_CONNECT_TIMEOUT (about 10.5 s); https://api.dubaipulse.gov.ae/ answered 200 ("Integration Server Administrator" page); https://data.dubai/ answered "Request Rejected".
+- From Dhaka on 12 Dec: https://api.dubaipulse.gov.ae/open/dubai-economy-and-tourism/ded_license_master-open → HTTP 401 "Unauthorized application request" (service SDG-DDADS-OpenAPI); the same 401 for a made-up dataset name; the token address /oauth/client_credential/accesstoken refuses GET (405).
 - Federal register needs UAE PASS → `hard-countries.md` (UAE block); `captcha-inventory.md:41`.
 - Tahaqaq behind UAE PASS, seen 5 Dec; the bot no longer sends people there → `captcha-inventory.md:42,110`.
 - Dubai developer portal for government entities and service providers → `research/paid-access.md:204`.

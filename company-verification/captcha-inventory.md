@@ -41,7 +41,7 @@ The countries:
   - Barriers: Dubai has hCaptcha, and the federal register needs a UAE Pass login.
   - Abu Dhabi's Tahaqaq check now redirects to a UAE PASS login (5 Dec 2026). The bot no longer sends people there.
   - A look-alike site, tamabudhabi.com, uses the Tahaqaq name. It isn't the government's.
-  - Authorized route: none open now for Abu Dhabi; for Dubai mainland, Dubai Pulse's open licence data, still to test (`paid-access-plan.md`).
+  - Authorized route: none open now for Abu Dhabi; for Dubai mainland, Dubai Pulse's licence data: its API server answers our server but needs a key, and its website (where the key is requested) opens only from the UAE (tested 12 Dec, `paid-access-plan.md`).
 - **Italy** (No. 8)
   - Barrier: invisible reCAPTCHA Enterprise.
   - Authorized route: InfoCamere's paid service, or the reseller OpenAPI (`paid-access-plan.md`).
