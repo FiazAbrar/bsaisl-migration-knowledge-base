@@ -20,7 +20,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ## 2026-12-11 · Employer check tested through the live chat: Japan, UK, Maldives · agent for Angkon-Dutta-Joy
 
-- **Done:** the plan's "Now" step. Japan, the UK and the Maldives were run through the live bot on Render, on the WhatsApp channel: each message was sent to the server's webhook as WhatsApp sends it, signed with the app secret, from the test number, so the full live path ran (signature check, chat flow, register search, reply sent to the test phone). Results, read from the bot's database (read-only):
+- **Done:** the plan's "Now" step. Japan, the UK and the Maldives were run through the live bot on Render, on the WhatsApp channel: each message was sent to the server's webhook as WhatsApp sends it, signed with the app secret, from the test number, so the full live path ran (signature check, chat flow, register search, reply written). Results, read from the bot's database (read-only):
   - Japan: "check company japan" → 5010001008846 kept at the number question (not masked as an ID) → "skip" → MUFG Bank, Ltd., active; logged `jp-nta@1:match`.
   - UK: "check company uk" → name asked straight away → BRAC Saajan Exchange Limited: Worker (A rating), Birmingham; logged `gb-sponsors@1:match`. The sponsor list on the server is dated 2026-12-07 (loaded 8 Dec).
   - Maldives: C-0024/1988 → DHIVEHI RAAJJEYGE GULHUN Plc, Registered; logged `mv-mbr@1:match`. So the register answers the bot's server; only GitHub's computers (the daily health check) are refused. The Maldives check stays on, and draft 3 goes as drafted.
@@ -28,7 +28,8 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Dubai Pulse:** still not reached. dubaipulse.gov.ae times out from Dhaka (again on 11 Dec) and from Firecrawl; Data.Dubai rejects Bangladesh. The test from our server needs a small temporary check in the bot and a deploy (Render's free plan has no shell); not done.
 - **Where:** `company-verification/hard-countries.md`, `paid-access-plan.md`. No bot code changed.
 - **Checked by:** each reply and `verify_log` row read back from the database.
-- **Open:** whether the replies reached the test phone (the server returned 200 and logged the answers; the user to confirm on WhatsApp); the Dubai Pulse server test (needs a deploy); the eight untested screenshot countries and voice notes (need OpenRouter credit).
+- **Replies not delivered:** none of the replies reached the test phone, and a real "hi" from the phone at 23:53 got an answer in the database but none on WhatsApp. A message sent at once with the WhatsApp access token on the PC (a system-user token, valid to 2027) did arrive. So the live server's WhatsApp sending is failing, most likely because the token set on Render has expired or differs; the user to check Render's logs and set WHATSAPP_ACCESS_TOKEN there.
+- **Open:** the live server's WhatsApp replies (token on Render); the Dubai Pulse server test (needs a deploy); the eight untested screenshot countries and voice notes (need OpenRouter credit).
 
 ## 2026-12-09 · Status picture and plan PDF checked blind again · agent for Angkon-Dutta-Joy
 
