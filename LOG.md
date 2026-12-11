@@ -26,6 +26,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Where:** `company-verification/paid-access-plan.md`, `paid-access-sources.md`, `hard-countries.md`, `captcha-inventory.md`.
 - **Checked by:** 3 tests while the route existed (556 passed); after removal 553 pass, typecheck and lint clean.
 - **Open:** someone in the UAE to open Dubai Pulse's request page, or a support email for it.
+- **Also:** the UK and Japan lines in `paid-access-plan.md` no longer say "not yet tried on WhatsApp" (tried 11 Dec).
 
 ## 2026-12-11 · Employer check tested through the live chat: Japan, UK, Maldives · agent for Angkon-Dutta-Joy
 

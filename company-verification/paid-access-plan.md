@@ -205,7 +205,7 @@ No route. The commercial-register search returns empty pages, and its terms forb
 
 ### United Kingdom (no rank)
 
-- **Now:** switched on 8 Dec (not yet tried on WhatsApp): the Home Office register of licensed sponsors, a free CSV the Home Office updates on working days; the bot reloads it weekly. It has no company number, so the bot searches by name and shows the town.
+- **Now:** switched on 8 Dec (tried through the live chat on 11 Dec: found): the Home Office register of licensed sponsors, a free CSV the Home Office updates on working days; the bot reloads it weekly. It has no company number, so the bot searches by name and shows the town.
 - **Route:** the API of Companies House, the UK company register, adds whether a company is active, by company number. Free of charge, up to 600 requests in five minutes.
 - **Needs:** a Companies House user account, then an "API Key" application on its site for developers.
 - **Who acts:** us.
@@ -213,7 +213,7 @@ No route. The commercial-register search returns empty pages, and its terms forb
 
 ### Japan (no rank)
 
-- **Now:** switched on 8 Dec (not yet tried on WhatsApp), by 13-digit corporate number, on the National Tax Agency (NTA) public record page. No CAPTCHA.
+- **Now:** switched on 8 Dec (tried through the live chat on 11 Dec: found), by 13-digit corporate number, on the National Tax Agency (NTA) public record page. No CAPTCHA.
 - **Route:** the NTA Web-API, which also searches by name, including registered English names.
 - **Cost:** free.
 - **Needs:**
