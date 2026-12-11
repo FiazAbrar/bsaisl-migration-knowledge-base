@@ -38,7 +38,7 @@ Nothing is sent, applied for or paid in BRAC's name until these are approved. Ou
 ## Where we stand
 
 - **Automatic, 13 countries:** Singapore, Maldives, Cambodia, Cyprus, Belarus (by its taxpayer number only), France, Jordan, Serbia, Mongolia, Romania (by fiscal code only), Brunei, and, switched on 8 Dec, the UK (Home Office sponsor list, by name) and Japan (by 13-digit corporate number). The live bot runs the UK and Japan code; neither has been tried on WhatsApp yet.
-  - Since 6 Dec the Maldives register refuses the US computers that run our daily health check (HTTP error 403: access refused). It still answers from Dhaka. Whether it refuses the bot's own server (Render, in Singapore) is not yet known: one check on WhatsApp will show it. If it does, the Maldives check must be switched off.
+  - Since 6 Dec the Maldives register refuses the US computers that run our daily health check (HTTP error 403: access refused). It still answers from Dhaka, and it answers the bot's own server (Render, in Singapore): C-0024/1988 was found through the live chat on 11 Dec. The Maldives check stays on; only the daily health check is refused.
   - Notices to the registers are drafted but not sent: Maldives (draft 3), Cambodia (draft 4), Brunei (draft 4a), Jordan (draft 4b). Only the Maldives address is known.
 - **Screenshot check, 11 countries:** the bot gives the official page and steps, then asks for a screenshot of the result, which it reads and compares.
   - Tested on WhatsApp with real screenshots on 7 Dec: Saudi Arabia (the VAT check of ZATCA, the tax authority), Kuwait (Ministry of Commerce and Industry, MOCI) and the UAE (Invest in Dubai, which covers Department of Economy and Tourism (DET) and Dubai Development Authority (DDA) licences).
@@ -92,7 +92,7 @@ Ordered by the number of Bangladeshi workers, using the rank in OEP's 2026 count
 ### UAE (No. 6)
 
 - **Now:** screenshot check of Invest in Dubai's licence search (hCaptcha). One licence number can belong to several companies, so the bot also checks the name.
-- **Route:** Dubai Pulse, the Dubai government's open-data site, has a dataset of Dubai mainland trade licences. Its API versions need a permission request, answered "within 14days" according to a search result. Untested: dubaipulse.gov.ae timed out from Dhaka on 6 and 8 Dec.
+- **Route:** Dubai Pulse, the Dubai government's open-data site, has a dataset of Dubai mainland trade licences. Its API versions need a permission request, answered "within 14days" according to a search result. Untested: dubaipulse.gov.ae timed out from Dhaka on 6, 8 and 11 Dec, and from Firecrawl's servers on 11 Dec. Dubai's newer data site, Data.Dubai (data.dubai), rejects requests from Bangladesh ("The requested URL was rejected", 11 Dec).
   - The dataset may be old: a search result shows it last updated on 22 Apr 2024, and another shows Dubai Pulse's licence datasets updated on 27 Jul 2024. Whether it is still kept current must be checked.
   - It would not cover the free zones (business areas with their own registers), Abu Dhabi or the other emirates.
   - Free zones: the register of DIFC (Dubai International Financial Centre) works only in a full web browser; the terms of ADGM (Abu Dhabi Global Market) forbid automated use; the business directory of DMCC (Dubai Multi Commodities Centre) shows no licence number or status.
@@ -100,7 +100,7 @@ Ordered by the number of Bangladeshi workers, using the rank in OEP's 2026 count
   - Abu Dhabi: no route now. Its Tahaqaq licence check redirected to UAE PASS by 5 Dec.
   - Dubai's developer portal is for government entities and service providers.
 - **Cost:** free, if the dataset is live and open.
-- **Needs:** a test from our server; then the permission request on Dubai Pulse.
+- **Needs:** a test from our server (Render has no shell on the free plan, so this needs a small temporary check in the bot and a deploy); then the permission request on Dubai Pulse.
 - **Who acts:** us, after the server test. No draft yet.
 - **Fallback:** the screenshot check (live).
 
@@ -323,12 +323,12 @@ None is in the 2026 top 20 in `hard-countries.md`.
 
 ## Timeline
 
-0. **Now, before approval (our own tests, no cost):** one WhatsApp check each for the Maldives (does its register refuse our server?), the UK, Japan, and the eight screenshot countries not yet tried. Test from our server: Dubai Pulse.
+0. **Now, before approval (our own tests, no cost):** one WhatsApp check each for the Maldives, the UK and Japan (done 11 Dec through the live chat: all three found; the Maldives register answers our server), and the eight screenshot countries not yet tried (these need AI credit to read the screenshot). Test from our server: Dubai Pulse (still to do: it needs a deploy).
 1. **Week 1 after approval:**
    - Top 15 first. Send: draft 1 (Qatar). Update, then send: draft 2 (Wathq: new questions), draft 6 (MNS: address and questions). Write and send: The KYB and Lean Technologies (Saudi Arabia), Iraq, OpenAPI, InfoCamere.
    - The rest, which cost nothing but time. Apply: Companies House key, OpenCorporates licence; the NTA Web-API ID once someone who reads Japanese is found. Phone the NTS data office (South Korea; no email known). Write and send: Oman, Bahrain. If Malaysia is chosen: update and send draft 7 (SSM e-Info: contact form, API name), and write to Infomina and MyData SSM.
    - Ask BRAC's lawyers to review the Wathq, OpenAPI and MNS terms (and Infomina's, if Malaysia is chosen), and to advise on Russia.
-2. **Weeks 2–4:** send draft 3 (Maldives), changed if the test shows the register refuses our server. If Dubai Pulse answered our server, send its permission request. BRAC's signatory asks the Kuwait labour wing to approach MOCI. Get answers from Wathq, Infomina, MNS, OpenAPI and the NTS data office; look for the Saudi partner only where the answer allows it (the Korean one later, the same way). Find addresses for drafts 4, 4a, 4b, 5 and 8, and send them.
+2. **Weeks 2–4:** send draft 3 (Maldives); the 11 Dec test showed the register answers our server, so it goes as drafted. If Dubai Pulse answered our server, send its permission request. BRAC's signatory asks the Kuwait labour wing to approach MOCI. Get answers from Wathq, Infomina, MNS, OpenAPI and the NTS data office; look for the Saudi partner only where the answer allows it (the Korean one later, the same way). Find addresses for drafts 4, 4a, 4b, 5 and 8, and send them.
 3. **Month 2:** build what the answers allow, each switched off until its permission arrives: OpenAPI (Italy, Portugal), Companies House (UK), the NTA Web-API (Japan), and Wathq on its 30 free trial queries once an account holder is in place (the trial needs a Wathq account, which needs a Saudi ID or Iqama).
 4. **Month 3:** as each written permission arrives, pay for that plan and switch the source on. MNS (Mauritius) and SSM Search (Malaysia) are built only after their approval and purchase, because their APIs open only after payment (SSM Search's only with the PRO PLUS plan). The NTS API (Korea) is built once a partner holds the key.
 5. **After the Saudi 90 days:** report use, cost and replies to management, with the Saudi full-year choice.

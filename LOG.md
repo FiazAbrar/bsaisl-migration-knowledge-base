@@ -18,6 +18,18 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-11 · Employer check tested through the live chat: Japan, UK, Maldives · agent for Angkon-Dutta-Joy
+
+- **Done:** the plan's "Now" step. Japan, the UK and the Maldives were run through the live bot on Render, on the WhatsApp channel: each message was sent to the server's webhook as WhatsApp sends it, signed with the app secret, from the test number, so the full live path ran (signature check, chat flow, register search, reply sent to the test phone). Results, read from the bot's database (read-only):
+  - Japan: "check company japan" → 5010001008846 kept at the number question (not masked as an ID) → "skip" → MUFG Bank, Ltd., active; logged `jp-nta@1:match`.
+  - UK: "check company uk" → name asked straight away → BRAC Saajan Exchange Limited: Worker (A rating), Birmingham; logged `gb-sponsors@1:match`. The sponsor list on the server is dated 2026-12-07 (loaded 8 Dec).
+  - Maldives: C-0024/1988 → DHIVEHI RAAJJEYGE GULHUN Plc, Registered; logged `mv-mbr@1:match`. So the register answers the bot's server; only GitHub's computers (the daily health check) are refused. The Maldives check stays on, and draft 3 goes as drafted.
+  - Replies use WhatsApp bold (the adapter turns `**` into `*`).
+- **Dubai Pulse:** still not reached. dubaipulse.gov.ae times out from Dhaka (again on 11 Dec) and from Firecrawl; Data.Dubai rejects Bangladesh. The test from our server needs a small temporary check in the bot and a deploy (Render's free plan has no shell); not done.
+- **Where:** `company-verification/hard-countries.md`, `paid-access-plan.md`. No bot code changed.
+- **Checked by:** each reply and `verify_log` row read back from the database.
+- **Open:** whether the replies reached the test phone (the server returned 200 and logged the answers; the user to confirm on WhatsApp); the Dubai Pulse server test (needs a deploy); the eight untested screenshot countries and voice notes (need OpenRouter credit).
+
 ## 2026-12-09 · Status picture and plan PDF checked blind again · agent for Angkon-Dutta-Joy
 
 - **Done:** two more blind checkers (PDF v4; status picture against code, LOG and the PDF). No wrong figure, count, date, contact or draft number. Fixed in both: the old-CR extra is "up to USD 736" (only if every check needs an old number); the Maldives register refuses the US-based computers that run our daily health check and still answers from Dhaka (the team's own tests aren't refused). PDF: Week 1 says drafts 2 and 6 are updated before sending; the Russia/Belarus row gives each its own step; "USD" added to Malaysia's flagged-case cost. Picture: the UAE screenshot check is one page (Invest in Dubai licence search); the Jordan footnote no longer says its data leaves out closed firms (only sole traders); the name-search footnote says "where the register allows it"; the Saudi row says "first 90 days" and carries the CR caveat; NEW tags on Belarus, Fiji and Russia (reworded today); Congo marked outside the top 20; the voice limits said plainly; the Maldives test written like the others. PDF still 5 pages.

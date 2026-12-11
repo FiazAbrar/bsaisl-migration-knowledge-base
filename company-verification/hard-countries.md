@@ -5,7 +5,7 @@ Status on 8 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-
 ## Live: the bot searches the register itself
 
 - **Singapore** (No. 2): ACRA open data, data.gov.sg.
-- **Maldives** (No. 4): Business Registry search. Switched on 5 Dec; notice to the registry drafted, not sent (email 3). Its register refuses GitHub's servers (HTTP 403) since 6 Dec; whether it refuses the bot's server is not yet tested.
+- **Maldives** (No. 4): Business Registry search. Switched on 5 Dec; notice to the registry drafted, not sent (email 3). Its register refuses GitHub's servers (HTTP 403) since 6 Dec, but answers the bot's server: C-0024/1988 found through the live chat on 11 Dec.
 - **Cambodia** (No. 13): Ministry of Commerce search. Switched on 5 Dec; notice to the ministry drafted, not sent (email 4: address not found).
 - **Cyprus** (No. 18): Registrar of Companies search. Its disclaimer sets no limit on reuse.
 - **Belarus** (No. 19): the tax ministry's State Register of Payers, by UNP (taxpayer number) only. Switched on 5 Dec after the team's internal go-ahead on sanctions (to be confirmed by BRAC management with the Russia decision in `paid-access-plan.md`). Its name search is behind a CAPTCHA, so it isn't used: the worker needs the employer's UNP.
@@ -13,8 +13,8 @@ Status on 8 Dec 2026, for Bangladesh's top 20 destinations of 2026 (OEP country-
 - **Jordan** (No. 7): the Companies Control Department (CCD) search pages, by 9-digit national establishment number or Arabic name (6 Dec; notice to CCD drafted, not sent: email 4b, address not found). .gov.jo sites time out from Bangladesh, so it can only be tested from the bot's server or GitHub. Sole traders aren't in CCD's register, so a missing number is "couldn't confirm".
 - **Mongolia** (No. 20): GASR's open-data file of legal entities, loaded every two weeks (6 Dec). Names are Cyrillic only; the 7-digit register number is the sure search.
 - Outside the top 20: **France**, **Romania** (ANAF's taxpayer service, by fiscal code only; 6 Dec), and **Brunei** (the One Common Portal's entity search, by name or RC/P number; switched on 6 Dec; notice drafted, not sent: email 4a, address not found).
-- **United Kingdom** (8 Dec): the Home Office register of licensed sponsors (workers), a free GOV.UK CSV loaded into our database weekly and searched by name. An employer not on it can't sponsor a work visa; a B rating is a red flag. Companies House (company status) needs a free API key we haven't registered yet.
-- **Japan** (8 Dec): the National Tax Agency's corporate-number site, by the 13-digit corporate number only (one public record page per check; terms: Public Data License 1.0). Name search needs the NTA Web-API's free application ID (2 weeks to a month).
+- **United Kingdom** (8 Dec): the Home Office register of licensed sponsors (workers), a free GOV.UK CSV loaded into our database weekly and searched by name. An employer not on it can't sponsor a work visa; a B rating is a red flag. Companies House (company status) needs a free API key we haven't registered yet. Tested through the live chat on 11 Dec: BRAC Saajan Exchange Limited found (Birmingham, A rating).
+- **Japan** (8 Dec): the National Tax Agency's corporate-number site, by the 13-digit corporate number only (one public record page per check; terms: Public Data License 1.0). Name search needs the NTA Web-API's free application ID (2 weeks to a month). Tested through the live chat on 11 Dec: 5010001008846 kept at the number question and found (MUFG Bank, active).
 
 Paid and permission-based routes for the rest: `paid-access-plan.md`.
 
