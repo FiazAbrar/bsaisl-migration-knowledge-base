@@ -66,7 +66,9 @@ const TRIGGERS = [
 const COMPANY_WORD =
   /\b(company|companies|employer|kompani|kompany|companir|company[rt]?)\b|কোম্পানি|কোম্পানী|নিয়োগকর্তা/u;
 const CHECK_WORD =
-  /\b(check|checking|verify|verification|verified|confirm|jachai|jachay|jachaai|jacai)\b|যাচাই|চেক|ভেরিফাই/u;
+  /\b(check|checking|verify|verification|verified|confirm|jachai|jachay|jachaai|jacai|heck|chek|chk|cheak|chack|chec|verfy|varify)\b|যাচাই|চেক|ভেরিফাই/u;
+/** A trigger typed with one letter wrong or missing ("heck company oman", "check compny"). */
+const TYPO_TRIGGER = /^(c?hec?k|chek|chk|cheak|chack)\s+(compan(y|i)|compny|comapny|copmany|kompani)(\s|$)/;
 const MAX_LOOSE_WORDS = 10;
 /** Words that name one country's company number: "201527252G UEN" alone starts a Singapore check. */
 const NUMBER_WORDS: Record<string, RegExp> = {
@@ -109,6 +111,24 @@ function isCancel(said: string): boolean {
 }
 
 const SKIP = ["skip", "no", "na", "বাদ", "বাদ দিন", "না"];
+/** Short replies that are not a company's name. */
+const NOT_A_NAME = new Set([
+  "ok",
+  "okay",
+  "thanks",
+  "thank you",
+  "yes",
+  "hi",
+  "hello",
+  "done",
+  "wait",
+  "searching",
+  "ঠিক আছে",
+  "ধন্যবাদ",
+  "হ্যাঁ",
+  "আচ্ছা",
+  "ok thanks",
+]);
 
 function normalise(text: string): string {
   return text
@@ -150,6 +170,8 @@ const T = {
       `If you have the company's ${label}, send it now too, so I can check the screenshot is the same company.`,
     noted: (n: string) =>
       `Noted: **${n}**. When you have searched, send the screenshot and I'll check it shows this company.`,
+    sendNameToo:
+      "Send me the company's name now, exactly as written on your job offer or BMET permission letter, so I can check the screenshot shows the same company.",
   },
   bn: {
     askCountry: (list: string) =>
@@ -179,6 +201,8 @@ const T = {
     sendNumberToo: (label: string) =>
       `কোম্পানির ${label} আপনার কাছে থাকলে এখনই পাঠান, যাতে স্ক্রিনশটে একই কোম্পানি আছে কি না মিলিয়ে দেখতে পারি।`,
     noted: (n: string) => `লিখে রাখলাম: **${n}**। খোঁজা শেষ হলে স্ক্রিনশট পাঠান, এই কোম্পানিটিই আছে কি না মিলিয়ে দেখব।`,
+    sendNameToo:
+      "কোম্পানির নামটি এখনই পাঠান, চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে যেভাবে লেখা আছে ঠিক সেভাবে, যাতে স্ক্রিনশটে একই কোম্পানি আছে কি না মিলিয়ে দেখতে পারি।",
   },
 };
 
@@ -219,7 +243,8 @@ export class CheckFlow {
     return (
       startsCheck(text) ||
       this.numberStart(text) !== undefined ||
-      this.evidenceNumber(text, user) !== undefined
+      this.evidenceNumber(text, user) !== undefined ||
+      this.evidenceName(text, user) !== undefined
     );
   }
 
@@ -264,6 +289,32 @@ export class CheckFlow {
     const entry = expected && (this.deps.catalog ?? []).find((c) => c.id === expected.country);
     const number = entry ? findNumber(text, entry.companyNumbers ?? []) : undefined;
     return entry && expected && number ? { entry, expected, number } : undefined;
+  }
+
+  /**
+   * The company's name, sent right after the bot asked for it in a screenshot session ("Fincantieri"): it is
+   * added to the session, so the screenshot is compared with it (12 Dec 2026: without this, the name went to
+   * the guide answerer and a list of results was judged by its first row). Only while the question is open
+   * (30 minutes), only once, and not a question, a greeting or a new check.
+   */
+  private evidenceName(text: string, user: UserRecord): { expected: Expected; name: string } | undefined {
+    if (!this.deps.readsScreenshots || startsCheck(text) || looksLikeQuestion(text)) return undefined;
+    const raw = user.checkFlow as { askName?: unknown; at?: unknown } | null;
+    if (!raw || raw.askName !== true || typeof raw.at !== "number" || this.now() - raw.at > EXPIRE_MS)
+      return undefined;
+    const expected = openEvidence(user.checkFlow, this.now());
+    if (!expected || expected.name || expected.number) return undefined;
+    const lines = text
+      .split("\n")
+      .map((l) => l.trim())
+      .filter(Boolean);
+    const name = (lines.at(-1) ?? "").slice(0, 120);
+    const said = normalise(name);
+    if (NOT_A_NAME.has(said) || SKIP.includes(said) || NO.includes(said) || isCancel(said)) return undefined;
+    if (this.guidedCountry(name) && said.split(" ").length <= 2) return undefined;
+    // A number is the number's business (evidenceNumber), not a name.
+    if (/^[\d\s\-/.]+$/.test(name)) return undefined;
+    return isSearchableName(name) ? { expected, name } : undefined;
   }
 
   /**
@@ -318,6 +369,15 @@ export class CheckFlow {
         ...evidenceState({ ...added.expected, number: added.number }, turn.lang, this.now()),
       });
       return t.noted(added.number);
+    }
+
+    // A company name for the open screenshot session, when the bot asked for one: remember it too.
+    const namedNow = state ? undefined : this.evidenceName(turn.text, turn.user);
+    if (namedNow) {
+      await this.deps.store.setCheckFlow(turn.userKey, {
+        ...evidenceState({ ...namedNow.expected, name: namedNow.name }, turn.lang, this.now()),
+      });
+      return t.noted(namedNow.name);
     }
 
     if (!state || restart) {
@@ -536,6 +596,8 @@ export class CheckFlow {
         turn.lang,
         this.now(),
       ),
+      // The bot asks for the company (below): its name may come next (evidenceName).
+      ...(number || name ? {} : { askName: true }),
     });
     const t = T[turn.lang];
     const company =
@@ -543,7 +605,7 @@ export class CheckFlow {
         ? t.willCompare(number ?? name ?? "")
         : formats[0]
           ? t.sendNumberToo(formats[0].label[turn.lang])
-          : "";
+          : t.sendNameToo;
     return [res.message, company, EVIDENCE_ASK[turn.lang]].filter(Boolean).join("\n\n");
   }
 
@@ -571,7 +633,7 @@ function nameAfterColon(text: string): string | undefined {
 
 export function isTrigger(text: string): boolean {
   const said = normalise(text);
-  return TRIGGERS.some((w) => said === w || said.startsWith(`${w} `));
+  return TRIGGERS.some((w) => said === w || said.startsWith(`${w} `)) || TYPO_TRIGGER.test(said);
 }
 
 /**

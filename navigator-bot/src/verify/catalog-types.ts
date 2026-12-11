@@ -70,6 +70,11 @@ export interface CountryCatalogEntry {
    * free zone, numbers its own licences). A screenshot with the same number then also needs the same name.
    */
   numbersNotUnique?: boolean;
+  /**
+   * The register's result shows no status word: a company is active unless an end date is shown (Russia's
+   * EGRUL list). A screenshot with no status and no end date then counts as active.
+   */
+  activeWithoutStatus?: boolean;
   /** For fallback countries: what to do instead, short lines. */
   fallback?: Record<Lang, string[]>;
   /** Rules a job document can break, each cited in the country's knowledge-base guide. */

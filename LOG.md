@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-12 · Screenshot company checks: the seven fixes from the WhatsApp tests · agent for Angkon-Dutta-Joy
+
+- **Done** (at the user's "fix and deploy"), in `navigator-bot/`:
+  1. A list of results is no longer judged by its first row (`chooseCompany` in `src/docs/assess.ts`). Rows with the number asked about count (a branch counts: "11700-3" for "11700"), then rows with the name (same, then close). One company left, or rows that are one record (same number, status and name, as Mauritius showed C934 twice): it is judged. Several different ones: the bot lists up to six (name, number, status, a passed expiry date), judges none, and asks for the exact name and number from the papers. None match: it says none of the N companies is the one asked about. The UAE keeps its strict rule (only the same name picks a row) and its red flag for a number listed only under other names.
+  2. Screenshot countries with no number format (Italy, Mauritius, Oman, Bahrain, Laos, Russia, Malaysia): the bot asks for the company's name and keeps the next short reply as the name, once, within 30 minutes ("ok", "thanks", greetings, numbers, questions and new checks are not taken) (`src/conversation/check-flow.ts`).
+  3. Status words: the reader now counts Registrata, Existing, In force, ساري and Действующая организация as active, reads translated pages (Google Translate) the same way, reports an end date (Russia) as closed, and keeps every row of a list separately (`src/docs/reader.ts`). A fixed word list backs it when the model says "unknown" (EXISTING came back unknown on the live bot). Russia (`activeWithoutStatus` in the catalogue): no status word and no end date counts as active.
+  4. A passed expiry date shows in the row list; for a single chosen row the existing expiry check applies.
+  5. Catalogue (`src/verify/catalog.ts`): Malaysia's good result says EXISTING, Oman's says نشط with an expiry not passed; Korea warns Hometax may not answer from Bangladesh; Laos puts eBRS first and says NED may not open.
+  6. The Bangla eps.go.kr link no longer takes in "-এ".
+  7. Typos start a check: heck, chek, chk, cheak, chack, chec, verfy, varify; and "check compny" and the like.
+- **Checked by:** 7 new tests built from the 12 Dec screenshots (Italy, Bahrain, Mauritius, a name on no row, EXISTING and translated "active", Russia, and the Italy chat with the name question and a typo). All 560 tests pass; types and lint clean. Not yet retested on WhatsApp.
+- **Open:** the user to retest on WhatsApp: Bahrain (CR 11700, then 11700-3), Italy (name), Mauritius, Malaysia, and one Google-translated page.
+
 ## 2026-12-12 · Screenshot company checks tested on WhatsApp: eight countries · agent for Angkon-Dutta-Joy
 
 - **Done:** the user ran the eight screenshot countries on WhatsApp from Dhaka (Malaysia, South Korea, Russia, Italy, Mauritius, Oman, Bahrain, Laos), solving any CAPTCHA themselves; the agent guided each step and read the replies. An agent attempt through Claude in Chrome was stopped by the user: its wide desktop screenshot of SSM was twice "not readable" on the live bot, though the same image read right locally with Sonnet 5.5 and Haiku 5.5; a phone screenshot of the same result read right.

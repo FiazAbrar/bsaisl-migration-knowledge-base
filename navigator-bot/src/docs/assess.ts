@@ -137,6 +137,12 @@ const T = {
     notComparable: (asked: string) =>
       `I can't compare the names (different alphabets). Check that this is the company on your papers: ${asked}.`,
     nothingShown: "I couldn't see a company name or number in the screenshot.",
+    severalRows: (rows: string) =>
+      `This page shows several companies or entries: ${rows}. I can't tell which one is your employer, so I haven't judged any of them. Find the one with the exact name and number on your visa or BMET permission letter (with any branch number, such as -3), and check its status. You can also send me its name, then a screenshot of just that one.`,
+    noneMatch: (asked: string, n: number) =>
+      `None of the ${n} companies on this page is "${asked}". Search again with the name or number exactly as on your papers, and send a screenshot of the result. If it still isn't there, ask the agency why.`,
+    noEndDate:
+      "No end date is shown, so the register counts the company as active (this register shows no status word).",
     personalAccount:
       "Money is to be paid into a person's own account. Pay fees only to the licensed agency's bank account, and get a receipt in the agency's name.",
     cash: "Money is to be paid in cash. Pay only by bank to the licensed agency, and get a receipt.",
@@ -236,6 +242,11 @@ const T = {
     notComparable: (asked: string) =>
       `নাম দুটি ভিন্ন বর্ণমালায়, তাই মেলাতে পারছি না। এটি আপনার কাগজের কোম্পানি কি না দেখুন: ${asked}।`,
     nothingShown: "স্ক্রিনশটে কোম্পানির নাম বা নম্বর দেখা যাচ্ছে না।",
+    severalRows: (rows: string) =>
+      `এই পাতায় একাধিক কোম্পানি বা এন্ট্রি দেখা যাচ্ছে: ${rows}। এর কোনটি আপনার নিয়োগকর্তা, আমি বুঝতে পারছি না, তাই কোনোটির বিষয়ে রায় দিইনি। আপনার ভিসা বা বিএমইটি অনুমতিপত্রে যে নাম ও নম্বর আছে (শাখা নম্বরসহ, যেমন -3), হুবহু সেটি খুঁজে নিন, আর তার অবস্থা (স্ট্যাটাস) দেখুন। চাইলে কোম্পানির নাম পাঠান, তারপর শুধু সেটির একটি স্ক্রিনশট পাঠান।`,
+    noneMatch: (asked: string, n: number) =>
+      `এই পাতার ${n}টি কোম্পানির কোনোটিই "${asked}" নয়। আপনার কাগজে যেভাবে আছে, হুবহু সেই নাম বা নম্বর দিয়ে আবার খুঁজুন, আর ফলাফলের স্ক্রিনশট পাঠান। তবুও না পেলে এজেন্সির কাছে কারণ জানতে চান।`,
+    noEndDate: "কোনো বন্ধের তারিখ দেখানো নেই, তাই নিবন্ধন তালিকায় কোম্পানিটি চালু (এই তালিকা কোনো স্ট্যাটাস শব্দ দেখায় না)।",
     personalAccount:
       "টাকা একজন ব্যক্তির নিজের অ্যাকাউন্টে দিতে বলা হয়েছে। ফি শুধু লাইসেন্সপ্রাপ্ত এজেন্সির ব্যাংক অ্যাকাউন্টে দিন, আর এজেন্সির নামে রসিদ নিন।",
     cash: "টাকা নগদে দিতে বলা হয়েছে। শুধু ব্যাংকের মাধ্যমে লাইসেন্সপ্রাপ্ত এজেন্সিকে দিন, আর রসিদ নিন।",
@@ -371,31 +382,98 @@ function rowLabel(c: Row): string {
 }
 
 /**
- * The company a screenshot is about. A search can return a list (Dubai's licence search: 14 rows for one
- * number): with a company asked about, take the row with its number and, if a name was asked, its name.
- * Also returns every row with the number asked about, and whether several rows have it and none has the name
- * asked about (`unsure`): then no one row is "the" company, and nothing is said about any one row.
+ * The company a screenshot is about. A search often returns a list (Dubai's licence search: 14 rows for one
+ * number; "Fincantieri" in Italy: 61 companies; Bahrain's CR 11700: branches -2, -3 and -4). The first row is
+ * never taken on trust (12 Dec 2026: it named the wrong company in Italy, Mauritius and Bahrain):
+ * - with a company asked about: the rows with its number (a branch of it counts: "11700-3" for "11700"), then
+ *   those with its name. One left, or several that agree (same number and status): that one. Several that
+ *   differ: `several`, and nothing is said about any one row. None: `noneMatch`.
+ * - nothing asked about: one company (or rows that agree) is that one; several different ones are `several`.
+ * A paper document (a job offer naming an employer and an agency) keeps its employer.
  */
 function chooseCompany(
   r: DocReading,
   expected: Expected | undefined,
-): { company?: Row; sameNumber: Row[]; unsure: boolean } {
+  /** Numbers shared by different companies (the UAE): only the same name picks a row. */
+  strictNames = false,
+): { company?: Row; sameNumber: Row[]; several: Row[]; noneMatch: boolean } {
   const named = r.companies.filter((c) => c.name.trim() || c.nameLocal.trim() || c.number.trim());
-  if (!expected || named.length <= 1) return { company: mainCompany(r), sameNumber: [], unsure: false };
-  const asked = expected.number ? canonNumber(expected.number) : "";
-  const sameNumber = asked ? named.filter((c) => canonNumber(c.number) === asked) : [];
-  const pool = sameNumber.length ? sameNumber : named;
-  if (expected.name) {
-    const byName = pool.find((c) => {
-      const o = compareWithExpected(
+  const one = (company: Row | undefined, sameNumber: Row[] = []) => ({
+    ...(company ? { company } : {}),
+    sameNumber,
+    several: [],
+    noneMatch: false,
+  });
+  if (named.length <= 1 || r.kind !== "registry_result") return one(mainCompany(r));
+  const asked = expected?.number ? canonNumber(expected.number) : "";
+  const sameNumber = asked ? named.filter((c) => numberMatches(c.number, asked)) : [];
+  if (asked && !sameNumber.length && !expected?.name) return { sameNumber, several: [], noneMatch: true };
+  let pool = sameNumber.length ? sameNumber : named;
+  if (expected?.name) {
+    const outcome = (c: Row) =>
+      compareWithExpected(
         { country: expected.country, name: expected.name },
         { name: c.name, nameLocal: c.nameLocal, nameLatin: c.nameLatin },
       ).outcome;
-      return o === "same_name" || o === "same_name_read";
-    });
-    if (byName) return { company: byName, sameNumber, unsure: false };
+    const same = pool.filter((c) => ["same_name", "same_name_read"].includes(outcome(c)));
+    // A short or trading name ("Batelco" for "BAHRAIN TELECOMMUNICATION CO. B.S.C. (BATELCO)") is only close.
+    const close = pool.filter((c) => outcome(c) === "similar_name");
+    const unclear = pool.filter((c) => outcome(c) === "not_comparable");
+    if (same.length) pool = same;
+    else if (close.length && !strictNames) pool = close;
+    else if (!unclear.length || strictNames)
+      // The number is there but under other names: the borrowed-number trick (judged in assess).
+      return { sameNumber, several: [], noneMatch: true };
   }
-  return { company: pool[0], sameNumber, unsure: sameNumber.length > 1 };
+  if (agree(pool)) return one(pool[0], sameNumber);
+  return { sameNumber, several: pool, noneMatch: false };
+}
+
+/** A row's number is the one asked about, or a numbered branch of it ("11700-3" for "11700"). */
+function numberMatches(shown: string, asked: string): boolean {
+  if (canonNumber(shown) === asked) return true;
+  const base = shown.trim().split(/\s*[-/]\s*\d{1,3}$/)[0] ?? "";
+  return base !== shown.trim() && canonNumber(base) === asked;
+}
+
+/** Rows that are one company: the same number and the same status (a list that shows one record twice). */
+function agree(rows: readonly Row[]): boolean {
+  if (rows.length <= 1) return true;
+  const key = (c: Row) => `${canonNumber(c.number)}|${statusMeaning(c)}|${cleanName(c)}`;
+  return new Set(rows.map(key)).size === 1;
+}
+
+const cleanName = (c: Row) => (c.name || c.nameLocal).trim().toLowerCase().replace(/\s+/g, " ");
+
+/**
+ * What a row's status means. The reader's own call, else these status words seen on registers (12 Dec 2026:
+ * SSM's "EXISTING" came back "unknown" two times in three), also as a browser translates them.
+ */
+const ACTIVE_WORDS =
+  /^(active|existing|live|registered|registrata|in force|effective|نشط|قائم|فعال|ساري|действующ)|일반과세자|간이과세자|계속사업자/iu;
+const NOT_ACTIVE = /휴업|폐업|deleted|struck|cancel|dissolv|liquidat|suspend|expired|прекращ|недействит/iu;
+function statusMeaning(c: Row): Row["statusMeaning"] {
+  if (c.statusMeaning !== "unknown") return c.statusMeaning;
+  const s = c.status.trim();
+  return s && ACTIVE_WORDS.test(s) && !NOT_ACTIVE.test(s) ? "active" : "unknown";
+}
+
+/** A row in a list for the person: name (authority), number, status, and a passed expiry date. */
+function rowLine(c: Row, now: Date): string {
+  const number = clean(c.number, 40);
+  const status = clean(c.status, 60);
+  const exp = c.expiry.trim();
+  const expired =
+    /^(19|20)\d{2}-\d{2}-\d{2}$/.test(exp) && Date.parse(exp) < now.getTime() ? ` (expired ${exp})` : "";
+  return [rowLabel(c), number, status ? `${status}${expired}` : expired.trim()].filter(Boolean).join(", ");
+}
+
+/** Up to six rows, then how many more. */
+function rowList(rows: readonly Row[], now: Date, lang: Lang): string {
+  const shown = rows.slice(0, 6).map((c) => rowLine(c, now));
+  const more = rows.length - shown.length;
+  const tail = more > 0 ? (lang === "bn" ? `; আরও ${more}টি` : `; and ${more} more`) : "";
+  return `${shown.join("; ")}${tail}`;
 }
 
 function mainCompany(r: DocReading) {
@@ -446,7 +524,13 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     (reading.country ? findCountry(reading.country, catalog) : undefined) ??
     (opts.expected ? findCountry(opts.expected.country, catalog) : undefined) ??
     (opts.countryHint ? findCountry(opts.countryHint, catalog) : undefined);
-  const { company, sameNumber, unsure } = chooseCompany(reading, opts.expected);
+  const { company, sameNumber, several, noneMatch } = chooseCompany(
+    reading,
+    opts.expected,
+    entry?.numbersNotUnique,
+  );
+  // Several different companies, or none that is the one asked about: no one row is judged.
+  const unsure = several.length > 0 || noneMatch;
   const name = clean(company?.name);
   const nameLocal = clean(company?.nameLocal);
   const nameLatin = clean(company?.nameLatin);
@@ -485,15 +569,31 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     if (reading.pageResult === "no_record") add("status", "warning", `${t.noRecord}${goodText}`);
     // Several licences with the number: the warning below asks the person to check the status of their own.
     else if (reading.kind === "registry_result" && !unsure) {
-      const meaning = company?.statusMeaning ?? "unknown";
+      const meaning = company ? statusMeaning(company) : "unknown";
       if (meaning === "active") add("status", "ok", t.statusActive(status ?? ""));
+      else if (meaning === "unknown" && !status && company && entry?.activeWithoutStatus)
+        add("status", "ok", t.noEndDate);
       else if (meaning === "unknown") add("status", "warning", `${t.statusUnknown(status ?? "")}${goodText}`);
       else add("status", "red_flag", t.statusBad(status ?? meaning));
+    }
+    if (several.length) {
+      const rows = rowList(several, now(), lang);
+      add(
+        "same_company",
+        "warning",
+        entry?.numbersNotUnique && sameNumber.length > 1 ? t.severalSameNumber(rows) : t.severalRows(rows),
+      );
+    } else if (noneMatch && opts.expected?.name && sameNumber.length) {
+      const rows = rowList(sameNumber, now(), lang);
+      add("same_company", "red_flag", t.sameNumberOtherName(rows, opts.expected.name));
+    } else if (noneMatch && opts.expected) {
+      const asked = opts.expected.name ?? opts.expected.number ?? "";
+      add("same_company", "warning", t.noneMatch(asked, reading.companies.length));
     }
 
     // The person's own search for an open session: is it the company they asked about? Only an answer the
     // page gave counts: with no record found there is nothing to compare.
-    if (opts.expected && reading.pageResult !== "no_record") {
+    if (opts.expected && reading.pageResult !== "no_record" && !unsure) {
       comparison = compareWithExpected(opts.expected, {
         name: name ?? undefined,
         nameLocal: nameLocal ?? undefined,
@@ -625,9 +725,13 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
   }
 
   // Several licences with the number and none chosen: show only the number they share.
+  const shared =
+    several.length && new Set(several.map((c) => canonNumber(c.number))).size === 1
+      ? clean(several[0]?.number, 40)
+      : undefined;
   const shownCompany = unsure
-    ? number
-      ? { number }
+    ? shared
+      ? { number: shared }
       : undefined
     : name || nameLocal || number
       ? {

@@ -592,6 +592,57 @@ describe("the whole workflow in the chat", () => {
     expect(await state()).toBeNull();
   });
 
+  it("Italy (no number format): the bot asks for the name, keeps it, and picks that row from a list", async () => {
+    const italy = REAL_CATALOG.find((e) => e.id === "it");
+    if (!italy) throw new Error("no Italy in the catalogue");
+    const reader = new Reader();
+    const guard = new Guard(database.db);
+    const v = verifier();
+    const c = new Conversation({
+      kb: () => kb,
+      store,
+      guard,
+      answerer: new TestModeAnswerer(),
+      contextTokenBudget: 3000,
+      checkFlow: new CheckFlow({
+        verifier: v,
+        store,
+        guard,
+        catalog: [...CATALOG, italy],
+        readsScreenshots: true,
+      }),
+      docFlow: new DocFlow({ reader, verifier: v, catalog: [...CATALOG, italy], guard, maxBytes: 1024 }),
+    });
+    // 12 Dec 2026: "heck company oman" went to the guide answerer; a one-letter slip still starts the check.
+    const steps = await say(c, "heck company italy");
+    expect(steps?.text).toContain("registroimprese.it");
+    expect(steps?.text).toContain("Send me the company's name now");
+    // "ok" is not a name.
+    await say(c, "ok");
+    expect(openEvidence(await state())).toEqual({ country: "it" });
+    const noted = await say(c, "Fincantieri S.p.A.");
+    expect(noted?.text).toContain("Noted: **Fincantieri S.p.A.**");
+    expect(openEvidence(await state())).toEqual({ country: "it", name: "Fincantieri S.p.A." });
+    // A second short message is not taken as the name again.
+    expect(
+      await c.handle({ channel: "telegram", userKey: user, kind: "text", text: "Cantieri Navali" }),
+    ).not.toMatchObject({
+      text: expect.stringContaining("Noted"),
+    });
+
+    const row = (name: string, city: string) =>
+      company({ name, number: "", status: "Registrata", statusMeaning: "active", city, role: "other" });
+    reader.next = reading({
+      country: "it",
+      websiteShown: "registroimprese.it",
+      companies: [row("Fin.Cantieri S.R.L.", "Forli"), row("Fincantieri S.P.A.", "Trieste")],
+    });
+    const shot = await send(c);
+    expect(shot?.text).toContain("Fincantieri S.P.A.");
+    expect(shot?.text).not.toContain("Fin.Cantieri S.R.L.");
+    expect(shot?.text).toContain("It is the same company you asked about.");
+  });
+
   it("outside a Saudi check, a bare 10-digit number is still removed as a possible NID", async () => {
     const c = chat(new Reader());
     const r = await say(c, "1010123456");
@@ -712,5 +763,138 @@ describe("the real catalogue", () => {
     ]);
     // A paper check has no link but still needs hosts, to recognise the page its QR code opens.
     expect(sa?.official?.[1]?.hosts).toContain("gov.sa");
+  });
+});
+
+describe("a screenshot of a list of search results (WhatsApp tests, 12 Dec 2026)", () => {
+  const real = { ...opts(), catalog: REAL_CATALOG, now: () => new Date("2026-12-12T00:00:00Z") };
+  const row = (
+    name: string,
+    number: string,
+    status: string,
+    over: Partial<DocReading["companies"][number]> = {},
+  ) => company({ name, number, status, statusMeaning: "unknown", city: "", role: "other", ...over });
+
+  it("Italy: several companies and none asked about: none is judged, all are listed", async () => {
+    const a = await assess(
+      reading({
+        country: "it",
+        websiteShown: "registroimprese.it",
+        companies: [
+          row("Fin.Cantieri S.R.L.", "", "Registrata", { statusMeaning: "active" }),
+          row("Fincantieri S.P.A.", "", "Registrata", { statusMeaning: "active", city: "Trieste" }),
+        ],
+      }),
+      real,
+    );
+    expect(ids(a).status).toBeUndefined();
+    expect(ids(a).same_company).toBe("warning");
+    expect(a.message).toContain("Fin.Cantieri S.R.L.");
+    expect(a.message).toContain("Fincantieri S.P.A.");
+    expect(a.message).toContain("I can't tell which one is your employer");
+    expect(a.company).toBeUndefined();
+    expect(a.risk).toBe("medium");
+  });
+
+  it("Bahrain: branches of the CR asked about, with different statuses, are listed, not judged", async () => {
+    const batelco = (n: string, status: string, expiry: string) =>
+      row("BAHRAIN TELECOMMUNICATION CO. B.S.C. (BATELCO)", n, status, { expiry });
+    const list = reading({
+      country: "bh",
+      websiteShown: "sijilat.bh/public-search-cr/search-cr-2.aspx",
+      companies: [
+        batelco("11700-2", "DELETED WITH PAYMENT", "2024-04-06"),
+        batelco("11700-3", "ACTIVE", "2028-04-06"),
+        batelco("11700-4", "DELETED WITH PAYMENT", "2020-04-06"),
+      ],
+    });
+    const byBase = await assess(list, {
+      ...real,
+      expected: { country: "bh", number: "11700", name: "Batelco" },
+    });
+    expect(ids(byBase)).toMatchObject({ same_company: "warning" });
+    expect(ids(byBase).status).toBeUndefined();
+    expect(ids(byBase).expired).toBeUndefined();
+    expect(byBase.message).toContain("11700-3, ACTIVE");
+    expect(byBase.message).toContain("11700-2, DELETED WITH PAYMENT (expired 2024-04-06)");
+    expect(byBase.risk).not.toBe("high");
+
+    // The exact branch asked about: that one is judged.
+    const exact = await assess(list, { ...real, expected: { country: "bh", number: "11700-3" } });
+    expect(ids(exact)).toMatchObject({ same_company: "ok", status: "ok" });
+    expect(exact.risk).toBe("low");
+  });
+
+  it("Mauritius: the same record twice counts as one company", async () => {
+    const mcb = () => row("THE MAURITIUS COMMERCIAL BANK LIMITED", "C934", "LIVE");
+    const a = await assess(
+      reading({ country: "mu", websiteShown: "onlinesearch.mns.global", companies: [mcb(), mcb()] }),
+      real,
+    );
+    expect(ids(a).status).toBe("ok");
+    expect(a.company?.number).toBe("C934");
+  });
+
+  it("a name asked about that no row has: search again, nothing judged", async () => {
+    const a = await assess(
+      reading({
+        country: "it",
+        websiteShown: "registroimprese.it",
+        companies: [
+          row("Fin.Cantieri S.R.L.", "", "Registrata"),
+          row("Cantieri Navali Srl", "", "Registrata"),
+        ],
+      }),
+      { ...real, expected: { country: "it", name: "Fincantieri S.p.A." } },
+    );
+    expect(ids(a).same_company).toBe("warning");
+    expect(a.message).toContain('None of the 2 companies on this page is "Fincantieri S.p.A."');
+    expect(ids(a).status).toBeUndefined();
+  });
+
+  it("status words: EXISTING (Malaysia) and a translated 'active' count as active even when the reader said unknown", async () => {
+    for (const [country, site, status] of [
+      ["my", "ssm.com.my", "EXISTING"],
+      ["om", "business.gov.om", "active"],
+      ["om", "business.gov.om", "نشط"],
+    ] as const) {
+      const a = await assess(
+        reading({ country, websiteShown: site, companies: [row("Some Company", "3813-K", status)] }),
+        real,
+      );
+      expect(ids(a).status, `${country} ${status}`).toBe("ok");
+    }
+    const deleted = await assess(
+      reading({
+        country: "bh",
+        websiteShown: "sijilat.bh",
+        companies: [row("X", "1-2", "DELETED WITH PAYMENT")],
+      }),
+      real,
+    );
+    expect(ids(deleted).status).toBe("warning");
+  });
+
+  it("Russia: no status word and no end date is an active company", async () => {
+    const a = await assess(
+      reading({
+        country: "ru",
+        websiteShown: "egrul.nalog.ru/index.html",
+        companies: [row('ПУБЛИЧНОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО "СБЕРБАНК РОССИИ"', "1027700132195", "")],
+      }),
+      real,
+    );
+    expect(ids(a).status).toBe("ok");
+    expect(a.message).toContain("No end date is shown");
+    // Elsewhere a missing status is still "couldn't see".
+    const it = await assess(
+      reading({
+        country: "it",
+        websiteShown: "registroimprese.it",
+        companies: [row("Fincantieri S.P.A.", "", "")],
+      }),
+      real,
+    );
+    expect(ids(it).status).toBe("warning");
   });
 });

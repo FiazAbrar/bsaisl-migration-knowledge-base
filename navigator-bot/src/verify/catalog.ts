@@ -598,33 +598,6 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     official: [
       {
         authority: {
-          en: "Ministry of Industry and Commerce (MoIC): National Enterprise Database (NED) search",
-          bn: "শিল্প ও বাণিজ্য মন্ত্রণালয় (MoIC): ন্যাশনাল এন্টারপ্রাইজ ডেটাবেস (NED) সার্চ",
-        },
-        url: "http://ned.moic.gov.la/Search.asp?lang=EN",
-        steps: {
-          en: [
-            "Type the company's name in English or Lao, or its enterprise number (10 characters, e.g. 0100002344) or tax number (TIN, 12 digits).",
-            'If it says the search "returned too many records", type more of the name.',
-            "Open the record and check that the name and province match your papers. If a company has more than one entry, the one with the latest registration date is the current one.",
-          ],
-          bn: [
-            "কোম্পানির নাম ইংরেজি বা লাও ভাষায় লিখুন, অথবা এন্টারপ্রাইজ নম্বর (10 অক্ষর, যেমন 0100002344) বা কর নম্বর (TIN, 12 সংখ্যা) লিখুন।",
-            '"returned too many records" লেখা এলে নামের আরও বেশি অংশ লিখুন।',
-            "রেকর্ডটি খুলে নাম ও প্রদেশ আপনার কাগজের সাথে মিলিয়ে দেখুন। একই কোম্পানির একাধিক এন্ট্রি থাকলে যেটির নিবন্ধনের তারিখ সবচেয়ে নতুন, সেটিই বর্তমান।",
-          ],
-        },
-        goodResult: {
-          en: 'Status "Active". "Suspended Enterprise Registration Certificate" means the registration is suspended; "Cancelled" with a date means closed.',
-          bn: 'স্ট্যাটাস "Active"। "Suspended Enterprise Registration Certificate" মানে নিবন্ধন স্থগিত; তারিখসহ "Cancelled" মানে বন্ধ।',
-        },
-        whyManual: {
-          en: "It is not a secure (https) page, so type nothing there but the company's name or number. Its rules on automated use are unclear, and the ministry opens its data service only to state agencies, so the bot does not search it.",
-          bn: "এটি সুরক্ষিত (https) পেজ নয়, তাই সেখানে কোম্পানির নাম বা নম্বর ছাড়া আর কিছু লিখবেন না। প্রোগ্রাম দিয়ে ব্যবহারের নিয়ম স্পষ্ট নয়, আর মন্ত্রণালয় তার ডেটা সেবা শুধু সরকারি সংস্থাকে দেয়, তাই বট এটি খোঁজে না।",
-        },
-      },
-      {
-        authority: {
           en: "Ministry of Industry and Commerce (MoIC): eBRS public search (electronic Business Registration System)",
           bn: "শিল্প ও বাণিজ্য মন্ত্রণালয় (MoIC): eBRS পাবলিক সার্চ (ইলেকট্রনিক ব্যবসা নিবন্ধন ব্যবস্থা)",
         },
@@ -644,6 +617,35 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
         whyManual: {
           en: "It only works in a browser, and we found no rules on automated use, so the bot does not search it.",
           bn: "এটি শুধু ব্রাউজারে কাজ করে, আর প্রোগ্রাম দিয়ে ব্যবহারের কোনো নিয়ম আমরা পাইনি, তাই বট এটি খোঁজে না।",
+        },
+      },
+      {
+        authority: {
+          en: "Ministry of Industry and Commerce (MoIC): National Enterprise Database (NED) search",
+          bn: "শিল্প ও বাণিজ্য মন্ত্রণালয় (MoIC): ন্যাশনাল এন্টারপ্রাইজ ডেটাবেস (NED) সার্চ",
+        },
+        url: "http://ned.moic.gov.la/Search.asp?lang=EN",
+        steps: {
+          en: [
+            "Type the company's name in English or Lao, or its enterprise number (10 characters, e.g. 0100002344) or tax number (TIN, 12 digits).",
+            'If it says the search "returned too many records", type more of the name.',
+            "Open the record and check that the name and province match your papers. If a company has more than one entry, the one with the latest registration date is the current one.",
+            "From Bangladesh this page may not open (it timed out on 12 Dec 2026). Then use the eBRS search.",
+          ],
+          bn: [
+            "কোম্পানির নাম ইংরেজি বা লাও ভাষায় লিখুন, অথবা এন্টারপ্রাইজ নম্বর (10 অক্ষর, যেমন 0100002344) বা কর নম্বর (TIN, 12 সংখ্যা) লিখুন।",
+            '"returned too many records" লেখা এলে নামের আরও বেশি অংশ লিখুন।',
+            "রেকর্ডটি খুলে নাম ও প্রদেশ আপনার কাগজের সাথে মিলিয়ে দেখুন। একই কোম্পানির একাধিক এন্ট্রি থাকলে যেটির নিবন্ধনের তারিখ সবচেয়ে নতুন, সেটিই বর্তমান।",
+            "বাংলাদেশ থেকে এই পাতা না-ও খুলতে পারে (12 ডিসেম্বর 2026-এ খোলেনি)। তখন eBRS সার্চ ব্যবহার করুন।",
+          ],
+        },
+        goodResult: {
+          en: 'Status "Active". "Suspended Enterprise Registration Certificate" means the registration is suspended; "Cancelled" with a date means closed.',
+          bn: 'স্ট্যাটাস "Active"। "Suspended Enterprise Registration Certificate" মানে নিবন্ধন স্থগিত; তারিখসহ "Cancelled" মানে বন্ধ।',
+        },
+        whyManual: {
+          en: "It is not a secure (https) page, so type nothing there but the company's name or number. Its rules on automated use are unclear, and the ministry opens its data service only to state agencies, so the bot does not search it.",
+          bn: "এটি সুরক্ষিত (https) পেজ নয়, তাই সেখানে কোম্পানির নাম বা নম্বর ছাড়া আর কিছু লিখবেন না। প্রোগ্রাম দিয়ে ব্যবহারের নিয়ম স্পষ্ট নয়, আর মন্ত্রণালয় তার ডেটা সেবা শুধু সরকারি সংস্থাকে দেয়, তাই বট এটি খোঁজে না।",
         },
       },
     ],
@@ -815,6 +817,8 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
     name: { en: "Russia", bn: "রাশিয়া" },
     aliases: ["russia", "rashia", "rasia", "rossiya", "moscow", "রাশিয়া", "রুশ"],
     mode: "guided",
+    // EGRUL's result list prints no status word: a company is active unless an end date is shown (12 Dec 2026).
+    activeWithoutStatus: true,
     official: [
       {
         authority: {
@@ -1011,8 +1015,8 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
           ],
         },
         goodResult: {
-          en: "The number brings up the same company name as on your demand letter. We have not yet seen the status words this page uses; for full details, SSM e-Info sells a Company Profile for RM15.40.",
-          bn: "নম্বরটি দিলে ডিমান্ড লেটারের মতো একই কোম্পানির নাম আসবে। এই পেজ স্ট্যাটাস কোন শব্দে দেখায় তা আমরা এখনো দেখিনি; পুরো তথ্যের জন্য SSM e-Info থেকে RM15.40-এ Company Profile কেনা যায়।",
+          en: 'The number brings up the same company name as on your demand letter, with status "EXISTING" (registered and active). For full details, SSM e-Info sells a Company Profile for RM15.40.',
+          bn: 'নম্বরটি দিলে ডিমান্ড লেটারের মতো একই কোম্পানির নাম আসবে, স্ট্যাটাস "EXISTING" (নিবন্ধিত ও চালু)। পুরো তথ্যের জন্য SSM e-Info থেকে RM15.40-এ Company Profile কেনা যায়।',
         },
         whyManual: {
           en: "A Google check (reCAPTCHA) on every search. SSM's data service for programs is paid, price on request.",
@@ -1222,11 +1226,13 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
             "Ask for the employer's business registration number (사업자등록번호, 10 digits). It is on the employer's business registration certificate (사업자등록증).",
             "Open the page. No login is needed. The page is in Korean.",
             "Type the 10 digits in the box (사업자등록번호) and press 조회 (Search).",
+            "From Bangladesh the search may keep loading with no answer (seen on 12 Dec 2026). Then try again later, or ask someone in Korea to search it for you.",
           ],
           bn: [
             "নিয়োগকর্তার ব্যবসা নিবন্ধন নম্বর (사업자등록번호, 10 সংখ্যা) চান। এটি নিয়োগকর্তার ব্যবসা নিবন্ধন সনদে (사업자등록증) থাকে।",
             "পেজটি খুলুন। লগইন লাগে না। পেজটি কোরিয়ান ভাষায়।",
             "বক্সে (사업자등록번호) 10টি সংখ্যা লিখে 조회 (খুঁজুন) চাপুন।",
+            "বাংলাদেশ থেকে খুঁজলে পাতাটি উত্তর ছাড়াই ঘুরতে (লোড হতে) পারে (12 ডিসেম্বর 2026-এ এমন দেখা গেছে)। তখন পরে আবার চেষ্টা করুন, অথবা কোরিয়ায় থাকা কাউকে খুঁজে দিতে বলুন।",
           ],
         },
         goodResult: {
@@ -1252,7 +1258,7 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
           ],
           bn: [
             "কোরিয়ার কারখানা, খামার ও মাছ ধরার চাকরি (EPS, E-9 ভিসা) শুধু BOESL-এর মাধ্যমে হয়।",
-            "BOESL রাউন্ড ঘোষণা করলে শুধু eps.boesl.gov.bd-তে নিবন্ধন করুন; রোস্টারে নাম উঠলে www.eps.go.kr-এ অবস্থা দেখুন।",
+            "BOESL রাউন্ড ঘোষণা করলে শুধু eps.boesl.gov.bd-তে নিবন্ধন করুন; রোস্টারে নাম উঠলে www.eps.go.kr ওয়েবসাইটে অবস্থা দেখুন।",
           ],
         },
         goodResult: {
@@ -1303,8 +1309,8 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
           ],
         },
         goodResult: {
-          en: "The company appears under the same name as on your visa. We have not yet seen the status words this page uses.",
-          bn: "ভিসার নামের সাথে একই নামে কোম্পানিটি আসবে। এই পেজ স্ট্যাটাস কোন শব্দে দেখায় তা আমরা এখনো দেখিনি।",
+          en: 'The company appears under the same name as on your visa, with commercial-register status "نشط" (active) and an expiry date that has not passed.',
+          bn: 'ভিসার নামের সাথে একই নামে কোম্পানিটি আসবে, স্ট্যাটাস "نشط" (চালু), আর মেয়াদ শেষের তারিখ (تاريخ الانتهاء) পার হয়ে যায়নি।',
         },
         whyManual: {
           en: "A picture check (CAPTCHA) on every search.",
