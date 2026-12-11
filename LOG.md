@@ -28,8 +28,9 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Dubai Pulse:** still not reached. dubaipulse.gov.ae times out from Dhaka (again on 11 Dec) and from Firecrawl; Data.Dubai rejects Bangladesh. The test from our server needs a small temporary check in the bot and a deploy (Render's free plan has no shell); not done.
 - **Where:** `company-verification/hard-countries.md`, `paid-access-plan.md`. No bot code changed.
 - **Checked by:** each reply and `verify_log` row read back from the database.
-- **Replies not delivered:** none of the replies reached the test phone, and a real "hi" from the phone at 23:53 got an answer in the database but none on WhatsApp. A message sent at once with the WhatsApp access token on the PC (a system-user token, valid to 2027) did arrive. So the live server's WhatsApp sending is failing, most likely because the token set on Render has expired or differs; the user to check Render's logs and set WHATSAPP_ACCESS_TOKEN there.
-- **Open:** the live server's WhatsApp replies (token on Render); the Dubai Pulse server test (needs a deploy); the eight untested screenshot countries and voice notes (need OpenRouter credit).
+- **Replies not delivered:** none of the replies reached the test phone, and a real "hi" from the phone at 23:53 got an answer in the database but none on WhatsApp. A message sent at once with the WhatsApp access token on the PC (a system-user token, valid to 2027) did arrive. So the live server's WhatsApp sending was failing because of the token set on Render. The user replaced WHATSAPP_ACCESS_TOKEN on Render with the PC's system-user token; the three tests were run again at 23:57–23:59, all three found again, and the replies reached the test phone (the user pasted them back), bold and "searching…" notes included.
+- **Lesson:** WhatsApp delivers ordinary replies only within 24 hours of the person's last real message, so a test sent straight to the webhook reaches the phone only after the phone has written to the bot that day.
+- **Open:** the Dubai Pulse server test (needs a deploy); the eight untested screenshot countries and voice notes (need OpenRouter credit).
 
 ## 2026-12-09 · Status picture and plan PDF checked blind again · agent for Angkon-Dutta-Joy
 
