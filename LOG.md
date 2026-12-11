@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-12 · Temporary Dubai Pulse probe on the live bot · agent for Angkon-Dutta-Joy
+
+- **Done:** at the user's request, a temporary route `GET /debug/dubai-pulse` (`navigator-bot/src/web/probe-dubai.ts`) fetches five fixed public URLs (Dubai Pulse home, its trade-licence dataset page, its Dubai Economy and Tourism page, its API host, and Data.Dubai) from the bot's own server and reports status, time, title and licence links. Nothing from the request is fetched; the result is cached for a minute. To be removed right after the test.
+- **Checked by:** 3 new tests; 556 tests pass, typecheck and lint clean.
+- **Open:** the result, and removing the route.
+
 ## 2026-12-11 · Employer check tested through the live chat: Japan, UK, Maldives · agent for Angkon-Dutta-Joy
 
 - **Done:** the plan's "Now" step. Japan, the UK and the Maldives were run through the live bot on Render, on the WhatsApp channel: each message was sent to the server's webhook as WhatsApp sends it, signed with the app secret, from the test number, so the full live path ran (signature check, chat flow, register search, reply written). Results, read from the bot's database (read-only):
