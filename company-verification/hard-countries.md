@@ -48,7 +48,8 @@ The bot answers these with the official page and steps (`needs_your_step`), then
   - **Who:** us.
 - **Italy** (No. 8)
   - **Blocker:** Registro Imprese has invisible reCAPTCHA. Open to programs only for pay: InfoCamere's service (price unknown) or the reseller OpenAPI (€0.05 a call).
-  - **Now:** screenshot check (not yet tested on WhatsApp).
+  - **Now:** screenshot check.
+  - **Tested on WhatsApp (12 Dec, from Dhaka):** the search opens from Bangladesh. "Fincantieri" lists several companies; the bot judged the first row (Fin.Cantieri S.R.L., Forlì, a different company) and said nothing about the others. The chat never asked for the company's name.
   - **Needs:** a decision on paying (`paid-access-plan.md`).
   - **Who:** BRAC.
 - **Portugal** (No. 9)
@@ -58,30 +59,37 @@ The bot answers these with the official page and steps (`needs_your_step`), then
 - **Laos** (No. 12)
   - **Blocker:** the ministry's data service is for state agencies only. Recruitment of Bangladeshis is suspended to the end of 2026.
   - **Needs:** nothing now; the route is closed.
+  - **Tested on WhatsApp (12 Dec, from Dhaka):** NED (ned.moic.gov.la) times out from Bangladesh; eBRS public search works. "Lao Telecom" → Lao Telecommunication Public Company, Active, read right (it was the first row).
 - **Mauritius** (No. 15)
   - **Blocker:** a Cloudflare Turnstile check on the CBRD search.
+  - **Tested on WhatsApp (12 Dec, from Dhaka):** no check appeared this time. "Mauritius Commercial Bank" lists four entries; the bot judged the first (a business name, P8838, type UNKNOWN), not the bank (C934).
   - **Needs:** API access from MNS, which runs the CBRD site and has an "APIMall".
   - **Who:** MNS (email 6).
 - **South Korea**
   - **Blocker:** the tax service's status API (data.go.kr) gives keys only to Korean nationals and Korean-registered businesses. The pension service's free workplace file (588,075 rows, 115 MB, name in Korean, only 6 of 10 number digits) is too big for our free database plan.
   - **Now (8 Dec):** screenshot check. The worker checks the business registration number on Hometax (no login) and sends a screenshot; the bot also says EPS jobs go only through BOESL.
+  - **Tested on WhatsApp (12 Dec, from Dhaka):** Hometax loads but its search never answers from Bangladesh. The bot handled the empty page right (asked for a new search). Its eps.go.kr link swallows the Bangla "-এ" and breaks.
   - **Needs:** a Korean partner to hold a data.go.kr key, or a bigger database.
   - **Who:** BRAC.
 - **Oman** (no rank)
   - **Blocker:** the register search has an image CAPTCHA; no API or paid plan found.
-  - **Now:** screenshot check (not yet tested on WhatsApp).
+  - **Now:** screenshot check.
+  - **Tested on WhatsApp (12 Dec, from Dhaka):** the search opens from Bangladesh. Status word in Arabic: نشط (active), read right, also with Google Translate on. "Omantel" lists two companies; the bot judged the first. One row was "active" with a licence expiry date already past (25/12/2025), not flagged.
   - **Needs:** a data-sharing agreement with the commerce ministry, MOCIIP (info@tejarah.gov.om).
   - **Who:** us, then BRAC.
 - **Bahrain** (no rank)
   - **Blocker:** none technical: the Sijilat search has no CAPTCHA or login, but no permission for programs.
-  - **Now:** screenshot check (not yet tested on WhatsApp).
+  - **Now:** screenshot check.
+  - **Tested on WhatsApp (12 Dec, from Dhaka):** Sijilat opens from Bangladesh. "Batelco" lists CR 11700 with branch numbers -2 (DELETED WITH PAYMENT), -3 (ACTIVE), -4 (DELETED WITH PAYMENT); the bot judged -2 and said high risk for an active company.
   - **Needs:** the Ministry of Industry and Commerce's permission (ir@moic.gov.bh).
   - **Who:** us.
 - **Russia** (No. 17)
   - **Blocker:** the FNS search can show a CAPTCHA, and there are no rules on automated use.
+  - **Tested on WhatsApp (12 Dec, from Dhaka):** egrul.nalog.ru opens from Bangladesh, no CAPTCHA seen. Sberbank read right (no officer's name copied), but medium risk: the result list prints no status word (a company is active when no closing date shows).
   - **Needs:** a sanctions decision first (as for Belarus), then FNS's position.
   - **Who:** BRAC.
 - **Malaysia** (reopening)
+  - **Tested on WhatsApp (12 Dec, from Dhaka):** SSM e-Search opens from Bangladesh (reCAPTCHA solved by the person). A phone screenshot of 3813-K (Maybank) was read right; the status word is EXISTING, which the bot didn't count as active (medium risk). A wide desktop screenshot sent through WhatsApp Web was twice not readable.
   - **Blocker:** SSM e-Search has reCAPTCHA. SSM's own data service for programs is paid, price on request. SSM Search (Infomina, certified by SSM) has a published price: RM 1,088 a year, whose 1,165 S-Points cover about 75 profiles at 15.40 each; more points at RM 1 each (to confirm).
   - **Needs:** Infomina's and SSM's written permission, and a decision to pay (`paid-access-plan.md`).
   - **Who:** BRAC (email 7, and an email to Infomina).

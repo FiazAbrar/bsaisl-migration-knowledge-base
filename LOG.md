@@ -18,6 +18,23 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-12 · Screenshot company checks tested on WhatsApp: eight countries · agent for Angkon-Dutta-Joy
+
+- **Done:** the user ran the eight screenshot countries on WhatsApp from Dhaka (Malaysia, South Korea, Russia, Italy, Mauritius, Oman, Bahrain, Laos), solving any CAPTCHA themselves; the agent guided each step and read the replies. An agent attempt through Claude in Chrome was stopped by the user: its wide desktop screenshot of SSM was twice "not readable" on the live bot, though the same image read right locally with Sonnet 5.5 and Haiku 5.5; a phone screenshot of the same result read right.
+- **Results** (per country in `company-verification/hard-countries.md`): every screenshot was read and the official site recognised. Registers that don't answer from Bangladesh: Hometax (Korea; search never returns) and NED (Laos; eBRS works). Status words seen: EXISTING (SSM), LIVE (Mauritius), نشط (Oman), ACTIVE / DELETED WITH PAYMENT (Bahrain), Active (Laos), Registrata (Italy); Russia's list prints none.
+- **Bugs found, not yet fixed (code and deploy wait for the user's yes):**
+  1. A result list with several companies: the bot judges the first row and says nothing about the rest (`chooseCompany` in `navigator-bot/src/docs/assess.ts` returns `pool[0]` when no company was given). Wrong company named in Italy, Mauritius and Bahrain; in Bahrain a deleted branch (11700-2) made an active company "high risk". Bahrain needs branch numbers matched (11700-2, -3, -4).
+  2. Countries whose steps don't ask for a number (Italy, Mauritius, Oman, Bahrain, Laos, Russia, Malaysia) never ask for the company's name, so a typed name goes to the guide answerer and there is nothing to compare the screenshot with.
+  3. Active status words not counted as active: EXISTING (Malaysia); Russia's "no closing date shown". Both gave medium risk for active companies. The catalogue still says "we haven't seen the status words" for Malaysia and Oman.
+  4. An "active" row with a licence expiry date already past (Oman) is not flagged.
+  5. Hometax (Korea) and NED (Laos) don't answer from Bangladesh; the steps should say so (and put eBRS first for Laos).
+  6. The eps.go.kr link in the Korea steps takes in the Bangla "-এ" and breaks.
+  7. A typo ("heck company oman") went to the guide answerer, which said no Oman register link exists.
+- **Decided:** the screenshot check must also work on pages translated by Google Translate (tested on Oman: translated "active" and the original نشط both read right).
+- **Where:** `company-verification/hard-countries.md`, `paid-access-plan.md`. No bot code changed.
+- **Checked by:** the bot's replies as pasted by the user, against the user's screenshots; the Malaysia reading reproduced locally with the bot's reader.
+- **Open:** fixes 1–7.
+
 ## 2026-12-12 · Dubai Pulse tested from the live bot's server · agent for Angkon-Dutta-Joy
 
 - **Done:** at the user's request, a temporary route `GET /debug/dubai-pulse` (`navigator-bot/src/web/probe-dubai.ts`) fetches five fixed public URLs (Dubai Pulse home, its trade-licence dataset page, its Dubai Economy and Tourism page, its API host, and Data.Dubai) from the bot's own server and reports status, time, title and licence links. Nothing from the request is fetched; the result is cached for a minute. To be removed right after the test.

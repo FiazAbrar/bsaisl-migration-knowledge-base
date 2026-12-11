@@ -327,7 +327,7 @@ None is in the 2026 top 20 in `hard-countries.md`.
 
 ## Timeline
 
-0. **Now, before approval (our own tests, no cost):** one WhatsApp check each for the Maldives, the UK and Japan (done 11 Dec through the live chat: all three found; the Maldives register answers our server), and the eight screenshot countries not yet tried (these need AI credit to read the screenshot). Test from our server: Dubai Pulse (done 12 Dec: the website doesn't open from our server; the API server answers but needs a key).
+0. **Now, before approval (our own tests, no cost):** one WhatsApp check each for the Maldives, the UK and Japan (done 11 Dec through the live chat: all three found; the Maldives register answers our server), and the eight screenshot countries (done 12 Dec on WhatsApp from Dhaka: all read, but the bot judges the first row of a result list, so it named the wrong company in Italy, Mauritius and Bahrain; fixes listed in `LOG.md`, 12 Dec). Test from our server: Dubai Pulse (done 12 Dec: the website doesn't open from our server; the API server answers but needs a key).
 1. **Week 1 after approval:**
    - Top 15 first. Send: draft 1 (Qatar). Update, then send: draft 2 (Wathq: new questions), draft 6 (MNS: address and questions). Write and send: The KYB and Lean Technologies (Saudi Arabia), Iraq, OpenAPI, InfoCamere.
    - The rest, which cost nothing but time. Apply: Companies House key, OpenCorporates licence; the NTA Web-API ID once someone who reads Japanese is found. Phone the NTS data office (South Korea; no email known). Write and send: Oman, Bahrain. If Malaysia is chosen: update and send draft 7 (SSM e-Info: contact form, API name), and write to Infomina and MyData SSM.
