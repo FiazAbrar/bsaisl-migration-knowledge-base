@@ -643,6 +643,58 @@ describe("the whole workflow in the chat", () => {
     expect(shot?.text).toContain("It is the same company you asked about.");
   });
 
+  it("Bahrain: a list of branches, then the branch number, then the same screenshot: that branch is judged", async () => {
+    const bahrain = REAL_CATALOG.find((e) => e.id === "bh");
+    if (!bahrain) throw new Error("no Bahrain in the catalogue");
+    const reader = new Reader();
+    const guard = new Guard(database.db);
+    const v = verifier();
+    const catalog = [...CATALOG, bahrain];
+    const c = new Conversation({
+      kb: () => kb,
+      store,
+      guard,
+      answerer: new TestModeAnswerer(),
+      contextTokenBudget: 3000,
+      checkFlow: new CheckFlow({ verifier: v, store, guard, catalog, readsScreenshots: true }),
+      docFlow: new DocFlow({ reader, verifier: v, catalog, guard, maxBytes: 1024 }),
+    });
+    await say(c, "check company bahrain");
+    expect((await say(c, "Batelco"))?.text).toContain("Noted: **Batelco**");
+    const batelco = (n: string, status: string, statusMeaning: "active" | "closed", expiry: string) =>
+      company({
+        name: "BAHRAIN TELECOMMUNICATION CO. B.S.C. (BATELCO)",
+        number: n,
+        status,
+        statusMeaning,
+        expiry,
+        city: "",
+      });
+    const list = reading({
+      country: "bh",
+      websiteShown: "https://www.sijilat.bh/public-search-cr/search-cr-2.aspx",
+      companies: [
+        company({ name: "BEYON B.S.C", number: "11700-1", status: "ACTIVE", city: "" }),
+        batelco("11700-2", "DELETED WITH PAYMENT", "closed", "2024-04-06"),
+        batelco("11700-3", "ACTIVE", "active", "2028-04-06"),
+      ],
+    });
+    reader.next = list;
+    const first = await send(c);
+    expect(first?.text).toContain("I haven't judged any of them");
+    expect(first?.text).toContain("Send me that number");
+    expect(first?.text).not.toContain("BEYON");
+    // The session stays open; a Bangladeshi phone number is not taken as the register number.
+    expect((await say(c, "01712345678"))?.text ?? "").not.toContain("Noted");
+    expect((await say(c, "11700-3"))?.text).toContain("Noted: **11700-3**");
+    expect(openEvidence(await state())).toEqual({ country: "bh", name: "Batelco", number: "11700-3" });
+    reader.next = list;
+    const second = await send(c);
+    expect(second?.text).not.toContain("I haven't judged");
+    expect(second?.text).toContain("11700-3");
+    expect(second?.text).not.toContain("🚩");
+  });
+
   it("outside a Saudi check, a bare 10-digit number is still removed as a possible NID", async () => {
     const c = chat(new Reader());
     const r = await say(c, "1010123456");

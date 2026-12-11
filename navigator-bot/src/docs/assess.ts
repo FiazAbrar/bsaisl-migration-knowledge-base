@@ -137,8 +137,8 @@ const T = {
     notComparable: (asked: string) =>
       `I can't compare the names (different alphabets). Check that this is the company on your papers: ${asked}.`,
     nothingShown: "I couldn't see a company name or number in the screenshot.",
-    severalRows: (rows: string) =>
-      `This page shows several companies or entries: ${rows}. I can't tell which one is your employer, so I haven't judged any of them. Find the one with the exact name and number on your visa or BMET permission letter (with any branch number, such as -3), and check its status. You can also send me its name, then a screenshot of just that one.`,
+    severalRows: (rows: string, named: boolean) =>
+      `This page shows several companies or entries: ${rows}. I can't tell which one is your employer, so I haven't judged any of them. Find the one with the exact name and number on your visa or BMET permission letter (with any branch number, such as -3), and check its status. ${named ? "Send me that number" : "Send me that name or number"}, then the screenshot again, and I'll check that one.`,
     noneMatch: (asked: string, n: number) =>
       `None of the ${n} companies on this page is "${asked}". Search again with the name or number exactly as on your papers, and send a screenshot of the result. If it still isn't there, ask the agency why.`,
     noEndDate:
@@ -242,8 +242,8 @@ const T = {
     notComparable: (asked: string) =>
       `নাম দুটি ভিন্ন বর্ণমালায়, তাই মেলাতে পারছি না। এটি আপনার কাগজের কোম্পানি কি না দেখুন: ${asked}।`,
     nothingShown: "স্ক্রিনশটে কোম্পানির নাম বা নম্বর দেখা যাচ্ছে না।",
-    severalRows: (rows: string) =>
-      `এই পাতায় একাধিক কোম্পানি বা এন্ট্রি দেখা যাচ্ছে: ${rows}। এর কোনটি আপনার নিয়োগকর্তা, আমি বুঝতে পারছি না, তাই কোনোটির বিষয়ে রায় দিইনি। আপনার ভিসা বা বিএমইটি অনুমতিপত্রে যে নাম ও নম্বর আছে (শাখা নম্বরসহ, যেমন -3), হুবহু সেটি খুঁজে নিন, আর তার অবস্থা (স্ট্যাটাস) দেখুন। চাইলে কোম্পানির নাম পাঠান, তারপর শুধু সেটির একটি স্ক্রিনশট পাঠান।`,
+    severalRows: (rows: string, named: boolean) =>
+      `এই পাতায় একাধিক কোম্পানি বা এন্ট্রি দেখা যাচ্ছে: ${rows}। এর কোনটি আপনার নিয়োগকর্তা, আমি বুঝতে পারছি না, তাই কোনোটির বিষয়ে রায় দিইনি। আপনার ভিসা বা বিএমইটি অনুমতিপত্রে যে নাম ও নম্বর আছে (শাখা নম্বরসহ, যেমন -3), হুবহু সেটি খুঁজে নিন, আর তার অবস্থা (স্ট্যাটাস) দেখুন। ${named ? "সেই নম্বরটি" : "সেই নাম বা নম্বর"} আমাকে পাঠান, তারপর স্ক্রিনশটটি আবার পাঠান, আমি সেটি যাচাই করে দেব।`,
     noneMatch: (asked: string, n: number) =>
       `এই পাতার ${n}টি কোম্পানির কোনোটিই "${asked}" নয়। আপনার কাগজে যেভাবে আছে, হুবহু সেই নাম বা নম্বর দিয়ে আবার খুঁজুন, আর ফলাফলের স্ক্রিনশট পাঠান। তবুও না পেলে এজেন্সির কাছে কারণ জানতে চান।`,
     noEndDate: "কোনো বন্ধের তারিখ দেখানো নেই, তাই নিবন্ধন তালিকায় কোম্পানিটি চালু (এই তালিকা কোনো স্ট্যাটাস শব্দ দেখায় না)।",
@@ -459,18 +459,19 @@ function statusMeaning(c: Row): Row["statusMeaning"] {
 }
 
 /** A row in a list for the person: name (authority), number, status, and a passed expiry date. */
-function rowLine(c: Row, now: Date): string {
+function rowLine(c: Row, now: Date, lang: Lang): string {
   const number = clean(c.number, 40);
   const status = clean(c.status, 60);
   const exp = c.expiry.trim();
+  const word = lang === "bn" ? "মেয়াদ শেষ" : "expired";
   const expired =
-    /^(19|20)\d{2}-\d{2}-\d{2}$/.test(exp) && Date.parse(exp) < now.getTime() ? ` (expired ${exp})` : "";
+    /^(19|20)\d{2}-\d{2}-\d{2}$/.test(exp) && Date.parse(exp) < now.getTime() ? ` (${word} ${exp})` : "";
   return [rowLabel(c), number, status ? `${status}${expired}` : expired.trim()].filter(Boolean).join(", ");
 }
 
 /** Up to six rows, then how many more. */
 function rowList(rows: readonly Row[], now: Date, lang: Lang): string {
-  const shown = rows.slice(0, 6).map((c) => rowLine(c, now));
+  const shown = rows.slice(0, 6).map((c) => rowLine(c, now, lang));
   const more = rows.length - shown.length;
   const tail = more > 0 ? (lang === "bn" ? `; আরও ${more}টি` : `; and ${more} more`) : "";
   return `${shown.join("; ")}${tail}`;
@@ -581,7 +582,9 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
       add(
         "same_company",
         "warning",
-        entry?.numbersNotUnique && sameNumber.length > 1 ? t.severalSameNumber(rows) : t.severalRows(rows),
+        entry?.numbersNotUnique && sameNumber.length > 1
+          ? t.severalSameNumber(rows)
+          : t.severalRows(rows, Boolean(opts.expected?.name)),
       );
     } else if (noneMatch && opts.expected?.name && sameNumber.length) {
       const rows = rowList(sameNumber, now(), lang);

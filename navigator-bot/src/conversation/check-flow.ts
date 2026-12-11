@@ -111,6 +111,9 @@ function isCancel(said: string): boolean {
 }
 
 const SKIP = ["skip", "no", "na", "বাদ", "বাদ দিন", "না"];
+/** A register number typed on its own: digits, maybe a letter or two and a branch ("11700-3", "C934", "3813-K"). */
+const REGISTER_NUMBER = /^(?=(?:\D*\d){3})[A-Za-z]{0,3}[ -]?\d[\d .\-/]{1,20}[A-Za-z]?$/;
+const BD_PHONE = /^(\+?88)?01\d{9}$/;
 /** Short replies that are not a company's name. */
 const NOT_A_NAME = new Set([
   "ok",
@@ -297,18 +300,32 @@ export class CheckFlow {
    * the guide answerer and a list of results was judged by its first row). Only while the question is open
    * (30 minutes), only once, and not a question, a greeting or a new check.
    */
-  private evidenceName(text: string, user: UserRecord): { expected: Expected; name: string } | undefined {
+  private evidenceName(
+    text: string,
+    user: UserRecord,
+  ): { expected: Expected; name?: string; number?: string } | undefined {
     if (!this.deps.readsScreenshots || startsCheck(text) || looksLikeQuestion(text)) return undefined;
-    const raw = user.checkFlow as { askName?: unknown; at?: unknown } | null;
-    if (!raw || raw.askName !== true || typeof raw.at !== "number" || this.now() - raw.at > EXPIRE_MS)
-      return undefined;
     const expected = openEvidence(user.checkFlow, this.now());
-    if (!expected || expected.name || expected.number) return undefined;
+    if (!expected || expected.number) return undefined;
     const lines = text
       .split("\n")
       .map((l) => l.trim())
       .filter(Boolean);
     const name = (lines.at(-1) ?? "").slice(0, 120);
+    // A register number in a country with no number format ("11700-3", "C934", "3813-K"): kept while the
+    // session has none, also after a list screenshot (the bot then asks for the branch number). Not a
+    // Bangladeshi phone number.
+    if (
+      lines.length === 1 &&
+      REGISTER_NUMBER.test(name) &&
+      !BD_PHONE.test(name.replace(/[\s-]/g, "")) &&
+      !(this.deps.catalog ?? []).find((e) => e.id === expected.country)?.companyNumbers?.length
+    )
+      return { expected, number: name };
+    const raw = user.checkFlow as { askName?: unknown; at?: unknown } | null;
+    if (!raw || raw.askName !== true || typeof raw.at !== "number" || this.now() - raw.at > EXPIRE_MS)
+      return undefined;
+    if (expected.name) return undefined;
     const said = normalise(name);
     if (NOT_A_NAME.has(said) || SKIP.includes(said) || NO.includes(said) || isCancel(said)) return undefined;
     if (this.guidedCountry(name) && said.split(" ").length <= 2) return undefined;
@@ -375,9 +392,17 @@ export class CheckFlow {
     const namedNow = state ? undefined : this.evidenceName(turn.text, turn.user);
     if (namedNow) {
       await this.deps.store.setCheckFlow(turn.userKey, {
-        ...evidenceState({ ...namedNow.expected, name: namedNow.name }, turn.lang, this.now()),
+        ...evidenceState(
+          {
+            ...namedNow.expected,
+            ...(namedNow.name ? { name: namedNow.name } : {}),
+            ...(namedNow.number ? { number: namedNow.number } : {}),
+          },
+          turn.lang,
+          this.now(),
+        ),
       });
-      return t.noted(namedNow.name);
+      return t.noted(namedNow.number ?? namedNow.name ?? "");
     }
 
     if (!state || restart) {

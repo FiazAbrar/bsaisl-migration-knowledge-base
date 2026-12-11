@@ -29,7 +29,8 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
   6. The Bangla eps.go.kr link no longer takes in "-এ".
   7. Typos start a check: heck, chek, chk, cheak, chack, chec, verfy, varify; and "check compny" and the like.
 - **Checked by:** 7 new tests built from the 12 Dec screenshots (Italy, Bahrain, Mauritius, a name on no row, EXISTING and translated "active", Russia, and the Italy chat with the name question and a typo). All 560 tests pass; types and lint clean. Not yet retested on WhatsApp.
-- **Open:** the user to retest on WhatsApp: Bahrain (CR 11700, then 11700-3), Italy (name), Mauritius, Malaysia, and one Google-translated page.
+- **Live test, same night (agent, through the WhatsApp API: signed test messages and an uploaded screenshot):** the typo "heck company italy" started the check and the name was noted; a Sijilat screenshot of CR 11700 (branches -1 BEYON to -5) listed the four Batelco branches, left BEYON out and judged none. It showed three more bugs, fixed in a second commit: the Bangla reply had the English word "expired"; a register number typed after a list ("11700-3") was ignored in countries with no number format (now kept, not a Bangladeshi phone number); the reply asked for the name again when it had one.
+- **Open:** the rest of the live retest (Bahrain branch number, Mauritius, Malaysia, a translated page). The reader misread dates on a small, blurry screenshot (06/04/2028 as 2026-04-08); to check with a sharp one.
 
 ## 2026-12-12 · Screenshot company checks tested on WhatsApp: eight countries · agent for Angkon-Dutta-Joy
 
