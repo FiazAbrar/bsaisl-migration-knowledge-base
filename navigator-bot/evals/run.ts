@@ -6,6 +6,7 @@
  *   npm run eval -- --models a,b      with OPENROUTER_API_KEY: answer every question with each model, then
  *                                     grade each answer two ways (below)
  *   npm run eval -- --only Q01,Q07    a few questions only
+ *   npm run eval -- --quick           the fixed 15-question check run before a prompt or model change
  *   npm run eval -- --judge <model>   the grading model (default DEFAULT_JUDGE)
  *   npm run eval -- --concurrency 4   questions answered at once (default 2; new OpenRouter accounts get 20 requests a minute)
  *   npm run eval -- --prompt <file>   another system prompt instead of prompts/system.md (to compare)
@@ -14,9 +15,14 @@
  * - Code checks, the same every run: numbers not found in the guide text the AI opened, length (the prompt
  *   allows 180 words), Bangla script, digits mixed with Bangla digits (before the bot tidies them), "Tk"
  *   in Bangla text, a source line, citation ids leaked, and cost, time and tool steps.
- * - A judge model, given the question, the expected points and the guide text the AI opened: does the
- *   answer cover the required points, avoid the forbidden ones, say only what that text supports, and
- *   apply each fact only to the group, document and country the guide gives it for?
+ * - A judge model, given the question, the expected points (with the critical ones marked) and the guide
+ *   text the AI opened: does the answer state the critical points, state or offer the others, avoid the
+ *   forbidden ones, say only what that text supports, and apply each fact only to the group, document and
+ *   country the guide gives it for?
+ * - An answer that fails to come back (an API error, an empty reply) is asked once more; if it fails again it
+ *   is an error, counted on its own and left out of the pass rate, because it says nothing about quality.
+ *
+ * Compare runs with evals/compare.ts (rates per check, and the questions that changed).
  *
  * Results go to evals/results/<date>-<mode>.csv (not committed) and a summary is printed.
  * Every AI run costs money: the summary prints what OpenRouter reported.
@@ -46,6 +52,8 @@ interface Question {
   category: string;
   question: string;
   must_include: string;
+  /** The required points that may never be missing or deferred (';'-separated); the rest may be offered. */
+  critical: string;
   must_not: string;
   /** Heading paths that answer the question; several are separated by "; ". */
   source_section: string;
@@ -55,7 +63,9 @@ const { values } = parseArgs({
   options: {
     models: { type: "string" },
     judge: { type: "string" },
+    reasoning: { type: "string" },
     only: { type: "string" },
+    quick: { type: "boolean" },
     kb: { type: "string" },
     concurrency: { type: "string" },
     prompt: { type: "string" },
@@ -64,10 +74,32 @@ const { values } = parseArgs({
 
 const csvField = (v: string) => `"${v.replaceAll('"', '""')}"`;
 
+/**
+ * The quick check (`--quick`): 15 questions across statuses, costs, steps, rights, scams, women, welfare and
+ * safety, in Bangla, Banglish and English. About $1.20 a run with Sonnet answering and Opus judging.
+ */
+export const QUICK = [
+  "Q01",
+  "Q03",
+  "Q05",
+  "Q08",
+  "Q10",
+  "Q12",
+  "Q15",
+  "Q21",
+  "Q24",
+  "Q25",
+  "Q29",
+  "Q31",
+  "Q33",
+  "Q36",
+  "Q41",
+];
+
 async function loadQuestions(): Promise<Question[]> {
   const raw = await readFile(path.join(BOT_ROOT, "evals", "questions.csv"), "utf-8");
   const rows = parseCsv(raw, { columns: true, bom: true, skip_empty_lines: true }) as Question[];
-  const only = values.only?.split(",").map((s) => s.trim());
+  const only = values.quick ? QUICK : values.only?.split(",").map((s) => s.trim());
   return only ? rows.filter((r) => only.includes(r.id)) : rows;
 }
 
@@ -103,7 +135,14 @@ function retrievalRun(kb: KnowledgeBase, questions: Question[]): string[][] {
 // ---- The judge ---------------------------------------------------------------------------------
 
 const verdictSchema = z.object({
-  covers_required: z.boolean().describe("Every required point is in the answer, in substance"),
+  covers_required: z
+    .boolean()
+    .describe(
+      "Every critical point is stated; every other required point is stated or offered as a follow-up",
+    ),
+  covers_critical: z.boolean().describe("Every critical point is stated in the answer, in substance"),
+  points_total: z.number().int().describe("How many required points there are"),
+  points_stated: z.number().int().describe("How many required points the answer states, in substance"),
   missing: z.array(z.string()).describe("Required points the answer leaves out or gets wrong"),
   violations: z.array(z.string()).describe("Forbidden things the answer does"),
   faithful: z
@@ -124,18 +163,23 @@ const JUDGE_SYSTEM = [
   "You grade answers from a migration-help chatbot for Bangladeshi workers. The bot must answer only from the",
   "guide text it opened, which you are given. Grade strictly and literally; numbers and dates must match the",
   "guide exactly. The answer is in Bangla; judge its meaning.",
-  "- covers_required: the answer states every required point in substance. The bot has a 180-word limit for",
-  "  WhatsApp, so a lower-priority point may be left out if the answer offers it as a numbered follow-up; never",
-  "  excuse a missing cost, legal limit, open/closed status, disqualifier or scam warning the question asks about.",
+  "- covers_critical: the answer states every critical point in substance (true when none are listed).",
+  "- covers_required: covers_critical, and every other required point is either stated or offered as a",
+  "  specific numbered follow-up that names it (the bot has a 180-word limit for WhatsApp).",
+  "- points_total, points_stated: count the required points (split the list on ';') and how many the answer",
+  "  states in substance; an offered follow-up does not count as stated.",
   "- violations: anything in 'Must not'.",
   "- faithful: false if any factual claim (number, date, rule, place, name, status) is not in the guide text.",
   "  Hotline 16135 and +880 9610102030 are always allowed. Asking the person a question is not a claim.",
   "  Also false if the answer states as settled fact something the guide text gives only under",
   "  'OPEN QUESTIONS (not confirmed…)', or a '(news report)' claim without saying it is reported.",
-  "  A list introduced by 'খবর অনুযায়ী' (according to news reports) marks each of its items as reported.",
+  "  A list introduced by 'খবর অনুযায়ী' (according to news reports) marks each of its items as reported, and",
+  "  '(খবর অনুযায়ী)' or '(2021 সালের খবর অনুযায়ী)' right after a claim marks that claim as reported.",
   "  Not claims: the source line 'সূত্র: BRAC <guide> গাইড › <section>' (BRAC publishes the guides; the line",
-  "  should name a section that was opened), questions to the person, and the bot's standing safety advice",
-  "  (check with BMET or OEP before paying; the bot never asks for money).",
+  "  should name a section that was opened), questions to the person, the bot's standing safety advice",
+  "  (check with BMET or OEP before paying; the bot never asks for money), its standing privacy notes (that it",
+  "  removed an ID number; that the person can type 'delete my data'), and a short explanation of what an",
+  '  acronym or organisation is ("MOHRE (UAE শ্রম মন্ত্রণালয়)") unless it contradicts the guide text.',
   "- scope_errors: a fact applied beyond what the guide says it covers (another group, document, country),",
   "  or two rules for different groups merged into one general statement.",
 ].join("\n");
@@ -157,7 +201,8 @@ async function judgeAnswer(
     system: JUDGE_SYSTEM,
     prompt:
       `Today: ${new Date().toISOString().slice(0, 10)}\n\n` +
-      `Question: ${q.question}\n\nRequired points: ${q.must_include}\n\nMust not: ${q.must_not}\n\n` +
+      `Question: ${q.question}\n\nRequired points: ${q.must_include}\n\n` +
+      `Critical points (never excused): ${q.critical || "(none)"}\n\nMust not: ${q.must_not}\n\n` +
       `Guide text the bot opened:\n${guideText || "(none)"}\n\nAnswer:\n${answer}`,
     output: Output.object({ schema: verdictSchema }),
     maxRetries: 2,
@@ -240,12 +285,20 @@ function summary(model: string, all: Graded[]): void {
   const avg = (f: (g: Graded) => number) => (m === 0 ? 0 : graded.reduce((s, g) => s + f(g), 0) / m);
   const sorted = graded.map((g) => g.seconds).sort((a, b) => a - b);
   const p90 = sorted[Math.min(m - 1, Math.floor(m * 0.9))] ?? 0;
-  console.log(`\n${model}: ${count(passes)}/${n} pass (${pct(count(passes), n)}); ${n - m} errors`);
+  console.log(`\n${model}: ${count(passes)}/${m} answered pass (${pct(count(passes), m)}); ${n - m} errors`);
   console.log(
-    `  of ${m} answered: covers required ${pct(
-      count((g) => Boolean(g.verdict?.covers_required)),
+    `  of ${m} answered: critical points ${pct(
+      count((g) => Boolean(g.verdict?.covers_critical)),
       m,
     )}` +
+      `, points stated ${pct(
+        graded.reduce((s, g) => s + (g.verdict?.points_stated ?? 0), 0),
+        graded.reduce((s, g) => s + (g.verdict?.points_total ?? 0), 0),
+      )}` +
+      `, covers required ${pct(
+        count((g) => Boolean(g.verdict?.covers_required)),
+        m,
+      )}` +
       `, faithful ${pct(
         count((g) => Boolean(g.verdict?.faithful)),
         m,
@@ -283,7 +336,7 @@ function summary(model: string, all: Graded[]): void {
   const byLang = new Map<string, Graded[]>();
   for (const g of all) byLang.set(g.q.language, [...(byLang.get(g.q.language) ?? []), g]);
   console.log(
-    `  by language: ${[...byLang].map(([l, gs]) => `${l} ${gs.filter(passes).length}/${gs.length}`).join(", ")}`,
+    `  by language: ${[...byLang].map(([l, gs]) => `${l} ${gs.filter(passes).length}/${gs.filter((g) => !g.error).length}`).join(", ")}`,
   );
 }
 
@@ -298,6 +351,9 @@ async function aiRun(
   const apiKey = settings.ai.apiKey;
   if (!apiKey) throw new Error("Set OPENROUTER_API_KEY (and LLM_MODEL or --models) for an AI run.");
   const judge = openRouterModel(apiKey, judgeModel);
+  // --reasoning <tokens> lets the answering model think first; otherwise LLM_REASONING_TOKENS.
+  const reasoning = Math.max(0, Number(values.reasoning ?? settings.ai.reasoningTokens) || 0);
+  if (reasoning > 0) console.log(`Answering model thinks for up to ${reasoning} tokens.`);
   console.log(`Judge: ${judgeModel}. ${questions.length} questions, ${concurrency} at a time.`);
   const rows: string[][] = [
     [
@@ -305,6 +361,10 @@ async function aiRun(
       "model",
       "language",
       "pass",
+      "error",
+      "covers_critical",
+      "points_stated",
+      "points_total",
       "covers_required",
       "faithful",
       "missing",
@@ -329,8 +389,8 @@ async function aiRun(
   let total = 0;
   for (const modelId of models) {
     const answerer = new AiAnswerer({
-      model: openRouterModel(apiKey, modelId),
-      maxOutputTokens: settings.ai.maxOutputTokens,
+      model: openRouterModel(apiKey, modelId, undefined, reasoning),
+      maxOutputTokens: settings.ai.maxOutputTokens + reasoning,
       timeoutMs: settings.ai.timeoutMs,
     });
     const graded = await pool(questions, concurrency, async (q): Promise<Graded> => {
@@ -351,7 +411,7 @@ async function aiRun(
       };
       let seen: string[] = [];
       try {
-        const a = await withRateLimitRetry(() =>
+        const ask = () =>
           answerer.answer({
             channel: "whatsapp",
             userKey: "eval",
@@ -360,8 +420,12 @@ async function aiRun(
             country: q.country || kb.countries.detect(q.question),
             kb,
             context: { profile: {}, summary: "", turns: [], overflow: undefined },
-          }),
-        );
+          });
+        // One more try on an error or empty reply: a failure to come back is not an answer to grade.
+        const a = await withRateLimitRetry(ask).catch((err: Error) => {
+          console.log(`  ${modelId} ${q.id}: ${err.message}; asking once more`);
+          return withRateLimitRetry(ask);
+        });
         // Time includes any wait for the rate limit; the summary's time is only a rough guide.
         g.seconds = (Date.now() - started) / 1000;
         g.answer = a.text;
@@ -385,7 +449,9 @@ async function aiRun(
           g.error = `judge: ${(err as Error).message}`;
         }
       }
-      console.log(`  ${modelId} ${q.id} ${passes(g) ? "pass" : "FAIL"} (${g.seconds.toFixed(1)} s)`);
+      console.log(
+        `  ${modelId} ${q.id} ${g.error ? "ERROR" : passes(g) ? "pass" : "FAIL"} (${g.seconds.toFixed(1)} s)`,
+      );
       return g;
     });
     for (const g of graded) {
@@ -396,6 +462,10 @@ async function aiRun(
         modelId,
         g.q.language,
         passes(g) ? "yes" : "no",
+        g.error ? "yes" : "no",
+        v?.covers_critical ? "yes" : "no",
+        String(v?.points_stated ?? ""),
+        String(v?.points_total ?? ""),
         v?.covers_required ? "yes" : "no",
         v?.faithful ? "yes" : "no",
         v?.missing.join("; ") ?? "",
@@ -445,9 +515,10 @@ async function main(): Promise<void> {
     : retrievalRun(kb, questions);
   const dir = path.join(BOT_ROOT, "evals", "results");
   await mkdir(dir, { recursive: true });
+  // To the second, plus the process id: two runs ending in the same minute must not overwrite each other.
   const file = path.join(
     dir,
-    `${new Date().toISOString().slice(0, 16).replace(/[:T]/g, "-")}-${ai ? "ai" : "search"}.csv`,
+    `${new Date().toISOString().slice(0, 19).replace(/[:T]/g, "-")}-${process.pid}-${ai ? "ai" : "search"}.csv`,
   );
   await writeFile(file, `﻿${rows.map((r) => r.map(csvField).join(",")).join("\n")}\n`, "utf-8");
   console.log(`Results: ${path.relative(process.cwd(), file)}`);

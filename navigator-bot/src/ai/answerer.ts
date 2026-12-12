@@ -15,10 +15,14 @@ import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts"
 import { logger } from "../ops/logger.ts";
 import { unsupportedNumbers } from "./numbers.ts";
 import { systemPromptParts } from "./prompt.ts";
+import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
 
 export const MAX_STEPS = 8;
 const NO_TEXT = "The model returned no text";
+const CUT_OFF =
+  "[Automatic check, not from the person] Your reply was cut off at the length limit. Write the whole " +
+  "answer again, shorter: under 180 words, with its source line.";
 
 export interface AiAnswererOptions {
   model: LanguageModel;
@@ -59,6 +63,30 @@ export function tidyAnswer(text: string): string {
   return toMarkdownBold(banglaNewsMarkers(englishDigits(text.trim()))).replace(/\n{3,}/g, "\n\n");
 }
 
+const CACHE_5M = { openrouter: { cacheControl: { type: "ephemeral" } } };
+
+/**
+ * The step's messages with one 5-minute cache point, on the newest message, so the next step reads the
+ * whole conversation and the tool results so far from the cache. Earlier points are taken off: Anthropic
+ * allows four in all, and the system part already has two.
+ */
+export function withCachePoint(messages: ModelMessage[]): ModelMessage[] {
+  return messages.map((m, i) => {
+    const { openrouter, ...otherProviders } = (m.providerOptions ?? {}) as Record<
+      string,
+      Record<string, unknown>
+    >;
+    const { cacheControl: _dropped, ...restOpenrouter } = openrouter ?? {};
+    const kept = {
+      ...otherProviders,
+      ...(Object.keys(restOpenrouter).length > 0 ? { openrouter: restOpenrouter } : {}),
+    };
+    if (i === messages.length - 1) return { ...m, providerOptions: { ...kept, ...CACHE_5M } } as ModelMessage;
+    const { providerOptions: _old, ...rest } = m;
+    return (Object.keys(kept).length > 0 ? { ...rest, providerOptions: kept } : rest) as ModelMessage;
+  });
+}
+
 /** What the model was charged, when the provider reports it (OpenRouter usage accounting). */
 export function costOf(providerMetadata: unknown): number {
   const cost = (providerMetadata as { openrouter?: { usage?: { cost?: unknown } } } | undefined)?.openrouter
@@ -75,22 +103,23 @@ export class AiAnswerer implements Answerer {
   }
 
   async answer(input: AnswerInput): Promise<Answer> {
-    const session: ToolSession = { seen: [], sections: [] };
+    const session: ToolSession = { seen: [], sections: [], ids: [] };
     const parts = systemPromptParts(input.kb, {
       context: input.context,
       country: input.country,
       channel: input.channel,
     });
     // A cache point at the end of the fixed part, kept 1 hour, so every conversation reuses it (reads cost
-    // a tenth of normal input on Anthropic; a 1-hour write costs 2x, but this part is written rarely). The
-    // automatic 5-minute one set on the model covers this person's part and the tool steps.
+    // a tenth of normal input on Anthropic; a 1-hour write costs 2x, but this part is written rarely). A
+    // 5-minute one ends this person's part, and each tool step moves one onto the newest message (see
+    // withCachePoint): the zero-retention routes (Google Vertex, Amazon Bedrock) honour only explicit points.
     const system: SystemModelMessage[] = [
       {
         role: "system",
         content: parts.fixed,
         providerOptions: { openrouter: { cacheControl: { type: "ephemeral", ttl: "1h" } } },
       },
-      { role: "system", content: parts.conversation },
+      { role: "system", content: parts.conversation, providerOptions: CACHE_5M },
     ];
     const messages: ModelMessage[] = [
       ...input.context.turns.map(
@@ -109,7 +138,27 @@ export class AiAnswerer implements Answerer {
     });
     let { text, cost } = first;
     const usage = { steps: first.steps, inputTokens: first.inputTokens, outputTokens: first.outputTokens };
-    let unsupported = unsupportedNumbers(text, session.seen);
+    // A reply that stopped at the output cap ends mid-sentence: ask once for a shorter one.
+    if (first.cutOff) {
+      logger.warn("The answer was cut off at the length limit; asking again");
+      const again = await this.generate(
+        system,
+        [...messages, { role: "assistant", content: text }, { role: "user", content: CUT_OFF }],
+        input,
+        session,
+      ).catch(() => undefined);
+      if (again) {
+        text = again.text;
+        cost += again.cost;
+        usage.steps += again.steps;
+        usage.inputTokens += again.inputTokens;
+        usage.outputTokens += again.outputTokens;
+      }
+    }
+    // A number the person wrote (a dalal's price, their age) may be repeated back; so may one from the
+    // conversation so far.
+    const checkedAgainst = () => [...session.seen, input.text, ...input.context.turns.map((t) => t.text)];
+    let unsupported = unsupportedNumbers(text, checkedAgainst());
     const retried = unsupported.length > 0;
     if (retried) {
       const missing = unsupported;
@@ -134,13 +183,13 @@ export class AiAnswerer implements Answerer {
       usage.steps += retry.steps;
       usage.inputTokens += retry.inputTokens;
       usage.outputTokens += retry.outputTokens;
-      unsupported = unsupportedNumbers(retry.text, session.seen);
+      unsupported = unsupportedNumbers(retry.text, checkedAgainst());
       if (unsupported.length > 0)
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = retry.text;
     }
     return {
-      text: tidyAnswer(text),
+      text: tidyAnswer(withSourceNames(text, input.kb, session.ids)),
       costUsd: cost,
       trace: {
         seen: session.seen,
@@ -158,13 +207,25 @@ export class AiAnswerer implements Answerer {
     messages: ModelMessage[],
     input: AnswerInput,
     session: ToolSession,
-  ): Promise<{ text: string; cost: number; steps: number; inputTokens: number; outputTokens: number }> {
+  ): Promise<{
+    text: string;
+    cost: number;
+    steps: number;
+    inputTokens: number;
+    outputTokens: number;
+    cutOff: boolean;
+  }> {
     const result = await generateText({
       model: this.opts.model,
       instructions: system,
       messages,
       tools: guideTools(input.kb, session),
       stopWhen: stepCountIs(MAX_STEPS),
+      prepareStep: ({ stepNumber, messages: stepMessages }) => ({
+        messages: withCachePoint(stepMessages),
+        // On the last step allowed, no more tools: the model must write its reply rather than stop without one.
+        ...(stepNumber >= MAX_STEPS - 1 ? { toolChoice: "none" as const } : {}),
+      }),
       maxOutputTokens: this.opts.maxOutputTokens,
       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
       maxRetries: 1,
@@ -190,6 +251,7 @@ export class AiAnswerer implements Answerer {
       steps: result.steps.length,
       inputTokens: u.inputTokens ?? 0,
       outputTokens: u.outputTokens ?? 0,
+      cutOff: result.finishReason === "length",
     };
   }
 }

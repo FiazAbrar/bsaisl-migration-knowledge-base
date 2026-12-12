@@ -14,25 +14,58 @@ export interface ToolSession {
   seen: string[];
   /** Heading paths of the sections opened, in order (for the evals and logs). */
   sections: string[];
+  /** Ids of the sections opened, for the source line. */
+  ids: number[];
 }
 
 /** Most sections one read_sections call opens (each is at most 900 words). */
 export const MAX_SECTIONS_PER_READ = 6;
 
+/** A section shorter than this is mostly a lead-in, so reading it also lists the sections under it. */
+export const SHORT_PARENT_WORDS = 60;
+
 /**
  * A guide's contents as an indented list, one line per section: `[id] heading`, indented by depth,
- * with "(part n)" on the second and later parts of a long section. About 1,000 to 3,000 tokens a guide.
+ * with "(part n)" on the second and later parts of a long section. A heading with no text of its own (a
+ * visa's H2 over its steps) is not a section, so it has no id, but it is listed as a label so the sections
+ * under it read in context. About 1,000 to 3,000 tokens a guide.
  */
 export function contentsList(kb: KnowledgeBase, slug: string): string {
-  return kb
-    .contents(slug)
-    .map((s) => {
-      const headings = s.path.split(" > ");
-      const depth = Math.max(0, headings.length - 1);
-      const part = s.part > 1 ? ` (part ${s.part})` : "";
-      return `${"  ".repeat(depth)}[${s.id}] ${headings.at(-1)}${part}`;
-    })
-    .join("\n");
+  const lines: string[] = [];
+  const listed = new Set<string>();
+  for (const s of kb.contents(slug)) {
+    const headings = s.path.split(" > ");
+    for (let i = 1; i < headings.length; i++) {
+      const parent = headings.slice(0, i).join(" > ");
+      if (listed.has(parent)) continue;
+      listed.add(parent);
+      lines.push(`${"  ".repeat(i - 1)}${headings[i - 1]}`);
+    }
+    listed.add(s.path);
+    const depth = Math.max(0, headings.length - 1);
+    const part = s.part > 1 ? ` (part ${s.part})` : "";
+    lines.push(`${"  ".repeat(depth)}[${s.id}] ${headings.at(-1)}${part}`);
+  }
+  return lines.join("\n");
+}
+
+/**
+ * The sections directly under a short one (a lead-in only), as "[id] heading", so the model sees that the
+ * text it wants is one level down. Empty for a section of SHORT_PARENT_WORDS or more. Opening them all
+ * instead was tried (12 Dec 2026): answers read up to 17 sections, cost 31% more, and passed no more often.
+ */
+export function subsectionsOf(kb: KnowledgeBase, id: number): string[] {
+  const s = kb.section(id);
+  if (!s || s.words >= SHORT_PARENT_WORDS) return [];
+  const depth = s.path.split(" > ").length + 1;
+  const out: string[] = [];
+  for (let next = id + 1; ; next++) {
+    const c = kb.section(next);
+    if (!c || c.slug !== s.slug || !c.path.startsWith(`${s.path} > `)) break;
+    const headings = c.path.split(" > ");
+    if (headings.length === depth && c.part === 1) out.push(`[${c.id}] ${headings.at(-1)}`);
+  }
+  return out;
 }
 
 export function guideTools(kb: KnowledgeBase, session: ToolSession) {
@@ -53,7 +86,8 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession) {
     read_sections: tool({
       description:
         `Open up to ${MAX_SECTIONS_PER_READ} sections in full, by their [id] from a contents list, with ` +
-        "each section's sources. Open everything you need in one call where you can.",
+        "each section's sources. Open everything you need in one call where you can. A short section that " +
+        "leads into others lists them under subsections: open the ones the question needs.",
       inputSchema: z.object({
         section_ids: z.array(z.number().int().positive()).min(1).max(MAX_SECTIONS_PER_READ),
       }),
@@ -68,6 +102,7 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession) {
             .map(
               (f) => `${f.publisher || "unknown"} (${[f.sourceType, f.pageDate].filter(Boolean).join(", ")})`,
             );
+          const subsections = subsectionsOf(kb, id);
           const opened = {
             section_id: id,
             guide: s.guide,
@@ -75,8 +110,11 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession) {
             part: s.part,
             text: s.text,
             sources: [...new Set(sources)].join("; "),
+            // A short lead-in: the answer is usually in a section under it.
+            ...(subsections.length > 0 ? { subsections: subsections.join("; ") } : {}),
           };
           session.seen.push(JSON.stringify(opened));
+          session.ids.push(id);
           session.sections.push(`${s.slug} > ${s.path}${s.part > 1 ? ` (part ${s.part})` : ""}`);
           return opened;
         }),

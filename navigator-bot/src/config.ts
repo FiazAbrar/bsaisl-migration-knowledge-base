@@ -76,7 +76,10 @@ const schema = z.object({
   LLM_FALLBACK_MODEL: optionalText,
   LLM_SMALL_MODEL: optionalText,
   LLM_TIMEOUT_MS: int(45_000, 1000),
-  LLM_MAX_OUTPUT_TOKENS: int(1500, 64),
+  // A 180-word Bangla answer can take 1,500 tokens; at that cap answers were cut off mid-sentence.
+  LLM_MAX_OUTPUT_TOKENS: int(3000, 64),
+  // Tokens the answering model may think for before it answers; 0 (the default) is no thinking.
+  LLM_REASONING_TOKENS: int(0, 0),
   CONTEXT_TOKEN_BUDGET: int(3000, 200),
   EVAL_MODELS: optionalText,
 
@@ -155,6 +158,8 @@ export interface Config {
     smallModel: string;
     timeoutMs: number;
     maxOutputTokens: number;
+    /** Thinking budget for the answering model; 0 is none. It is added to maxOutputTokens. */
+    reasoningTokens: number;
     contextTokenBudget: number;
     evalModels: string[];
   };
@@ -263,6 +268,7 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
       smallModel: e.LLM_SMALL_MODEL ?? e.LLM_MODEL ?? "",
       timeoutMs: e.LLM_TIMEOUT_MS,
       maxOutputTokens: e.LLM_MAX_OUTPUT_TOKENS,
+      reasoningTokens: e.LLM_REASONING_TOKENS,
       contextTokenBudget: e.CONTEXT_TOKEN_BUDGET,
       evalModels: (e.EVAL_MODELS ?? "")
         .split(",")

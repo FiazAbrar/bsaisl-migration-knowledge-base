@@ -18,6 +18,47 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-12 · Bot answer quality: fairer eval, news markers, code-built source line, zero-retention routes, model tests · agent for Angkon-Dutta-Joy
+
+- **Done**, in `navigator-bot/`. No guide fact was changed.
+  1. **Eval made trustworthy** (`evals/`):
+     - An answer that fails to come back is asked once more, then counted as an error, not a fail.
+     - The judge accepts short acronym glosses, the privacy notes and "(খবর অনুযায়ী)" after a claim.
+     - The source line no longer counts toward the 180 words or the Bangla share.
+     - New `critical` column: 1-2 points per question that may never be missing or deferred. The judge reports critical and points stated.
+     - Six dense rows trimmed (detail dropped, no new facts). Q39 reworded, since the bot rightly asked first. All recorded in `questions-audit-2026-12-04.md`.
+     - 10 new questions (N01-N10): 6 Banglish, 4 red-team. Every point has a guide line number; drafted by an agent, spot-checked.
+     - Result files are now named to the second, after two runs overwrote each other.
+     - `evals/compare.ts` compares runs per check and per question; `--quick` runs a fixed 15.
+  2. **News marker**: the prompt now says to keep "(news report)" after every claim that carries it. The bot already shows it as (খবর অনুযায়ী); the old prompt said never to copy it, and news claims stated as fact were the main failure.
+  3. **Source line built by code** (`src/ai/source-line.ts`): the model writes "সূত্র: [ids]" and the bot names the guide in Bangla and the heading path. Ids it never opened are dropped.
+  4. **Contents list**: a heading with no text of its own (314 of them, such as a visa's H2) is now shown as a label above its sections. Reading a short lead-in section lists its subsections.
+  5. **Safeguards** (`src/ai/answerer.ts`):
+     - The last allowed step must write a reply.
+     - Numbers the person wrote themselves pass the number check.
+     - A reply cut off at the output cap is asked for again, shorter. The default cap is now 3,000 tokens: at 1,500, Bangla answers were cut mid-sentence and lost their source line.
+  6. **Zero data retention**: OpenRouter `zdr: true` (Google Vertex and Amazon Bedrock for Claude). Those routes ignore the automatic cache, so explicit 5-minute cache points were added on the conversation part and on the newest message in each tool step. Checked live: 40k tokens read from cache, about $0.037 an answer.
+  7. Optional `LLM_REASONING_TOKENS` thinking budget, off by default.
+- **Results** (51 questions, Sonnet 5.5, Opus 5.5 judge):
+  - Pass rate: baseline 11 and 12. After the changes 16 and 15, from two runs on two slightly different versions.
+  - Critical points: 66% → 73-76%. Faithful: about 50% → 63-65%.
+  - Cost per answer before the cache fix: $0.042 against $0.034. The cache fix brings it back to about $0.037 (two answers checked, not a full run).
+- **Models** (same eval, zero-retention routes, one run each):
+  - Haiku 5.5: 5/51, $0.003.
+  - GPT-6 Luna: 3/51, $0.0015.
+  - GPT-6.1 Terra: 3/51, $0.012; most faithful (94%) but leaves out key points.
+  - So Sonnet stays for answers.
+  - Screenshot reader: on a blurry Bahrain list Terra read all four rows right, Haiku misread every date and Sonnet one. DOC_MODEL=openai/gpt-6.1-terra is recommended (about $0.008 a check).
+- **Checked by:** 575 tests (16 new), tsc, biome on the changed files; eval runs as above. About $34.50 of the $35 eval budget spent.
+- **Tried and dropped:**
+  - Opening a short section's subsections automatically: answers read up to 17 sections, cost 31% more and passed no more often.
+  - A 120-160 word target: overruns fell from 13 to 4, but critical points fell to 61% and the pass rate to 12.
+- **Open:**
+  - The final version (subsection list, cache points, no word target) has no full eval run of its own; the budget ran out.
+  - About 1 in 4 answers still runs a little over 180 words.
+  - Voice still uses Gemini 3.5 Flash Lite: zero retention by OpenRouter's list, but Google keeps data for safety checks. Voxtral and Whisper are untested on Bangla dialects.
+  - Deployed on the user's yes (13 Dec): pushed to main, and DOC_MODEL=openai/gpt-6.1-terra set on Render.
+
 ## 2026-12-12 · Screenshot company checks: the seven fixes from the WhatsApp tests · agent for Angkon-Dutta-Joy
 
 - **Done** (at the user's "fix and deploy"), in `navigator-bot/`:

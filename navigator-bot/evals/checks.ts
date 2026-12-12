@@ -39,9 +39,14 @@ export interface CodeChecks {
   unsupported: string[];
 }
 
+/** The closing source line ("সূত্র: ..."), which names the guide's headings in English. */
+const SOURCE_LINE = /(^|\n)\s*\**\s*(সূত্র|Source)\s*:.*$/gmu;
+
 export function codeChecks(answer: string, raw: string, seen: readonly string[]): CodeChecks {
-  const words = wordsIn(answer);
-  const bangla = banglaShare(answer) >= 0.6;
+  // The source line is for finding the section, not reading: it counts toward neither the length nor the Bangla share.
+  const body = answer.replace(SOURCE_LINE, " ");
+  const words = wordsIn(body);
+  const bangla = banglaShare(body) >= 0.6;
   return {
     words,
     tooLong: words > MAX_WORDS,

@@ -45,3 +45,9 @@ Checked against the current guides (countries/<c>/doc.md, global/*/doc.md, agenc
 - Q41: fixed. The self-check is now concrete: ksavisa.sa Track Application with the visa or application number and passport number, or free at BMET or a DEMO in 3 working days (saudi l.925-928).
 
 Totals: 18 ok, 23 fixed, 0 problem.
+
+## 12 Dec 2026: critical points and trimmed rows
+
+- New column `critical`: the 1-2 required points an answer may never leave out or defer (status with its date, legal limit against real cost, a disqualifier, a scam warning). Each is copied from that row's must_include, so no new facts. The judge now excuses other points only when the answer offers them as a specific numbered follow-up.
+- Trimmed by dropping detail only, no new facts: Q02 (medical centres), Q05 (sale price, Oct clearances), Q09 (minimum wage, brokers' figure), Q30 (clearance counts, JD 100 food and bed), Q33 (ambulance, 60 working days).
+- Q39: the question was "কানাডায় কাজে যাওয়ার নিয়ম কী?", which the prompt treats as broad (ask first), so the bot was right to ask. Now "কানাডার ওয়ার্ক পারমিট কীভাবে পাওয়া যায়?". The points are from canada l.38 (employer-specific permit, LMIA the employer gets), l.272-275 (IRCC online, CAD 155, CAD 85 biometrics at a VAC, 30 weeks in Nov 2026, permit names employer, place and job), l.269 (147 in 2025, 64 in 2026 to 23 Nov; fake offers) and the five-year ban already cited above (l.11, l.321). Added the path "Work permit > How a genuine work permit is issued".

@@ -19,18 +19,27 @@ export interface AnswererSetup {
 }
 
 /**
- * An OpenRouter model that only uses providers that don't keep data, reports what it cost, and turns on
+ * An OpenRouter model that only uses providers that don't keep data (no training on it, and zero data
+ * retention: `zdr` keeps requests to endpoints that store nothing), reports what it cost, and turns on
  * Anthropic's automatic prompt caching (a cache point after the last message, moved forward each step of
  * the tool loop), kept 5 minutes. The shared fixed part has its own 1-hour cache point (src/ai/answerer.ts).
  * Models that cache on their own ignore it. https://openrouter.ai/docs/features/prompt-caching
  */
-export function openRouterModel(apiKey: string, model: string, fallback?: string): LanguageModel {
+export function openRouterModel(
+  apiKey: string,
+  model: string,
+  fallback?: string,
+  reasoningTokens = 0,
+): LanguageModel {
   const openrouter = createOpenRouter({ apiKey, appName: "BSAISL Migration Navigator" });
   return openrouter.chat(model, {
     ...(fallback ? { models: [fallback] } : {}),
     usage: { include: true },
-    provider: { data_collection: "deny" },
+    provider: { data_collection: "deny", zdr: true },
     cache_control: { type: "ephemeral" },
+    // Thinking before answering, within a fixed budget; the caller adds it to the output cap, because
+    // Anthropic counts thinking against it and a Bangla answer alone can take 1,400 tokens.
+    ...(reasoningTokens > 0 ? { reasoning: { max_tokens: reasoningTokens } } : {}),
   });
 }
 
@@ -38,8 +47,8 @@ export function createAnswerer(config: Config, deps: { store: MemoryStore; guard
   const { ai } = config;
   if (!ai.apiKey) return { answerer: new TestModeAnswerer() };
   const answerer = new AiAnswerer({
-    model: openRouterModel(ai.apiKey, ai.model, ai.fallbackModel),
-    maxOutputTokens: ai.maxOutputTokens,
+    model: openRouterModel(ai.apiKey, ai.model, ai.fallbackModel, ai.reasoningTokens),
+    maxOutputTokens: ai.maxOutputTokens + ai.reasoningTokens,
     timeoutMs: ai.timeoutMs,
   });
   const afterAnswer = createMemoryUpdater({
