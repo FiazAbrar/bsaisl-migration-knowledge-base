@@ -59,6 +59,9 @@ async function load(): Promise<number> {
 
 const warn = (details: Record<string, unknown>, message: string) => console.error(`  ! ${message}`, details);
 
+/** How long the health check waits before trying an unavailable register again. */
+const UNAVAILABLE_PAUSE_MS = 30_000;
+
 async function health(): Promise<number> {
   let failed = 0;
   const opened = await openStore();
@@ -86,11 +89,20 @@ async function health(): Promise<number> {
       },
     });
     const started = Date.now();
-    const result = await verifier.check({
+    const query = {
       country: m.country,
       ...(m.healthCheck.number ? { number: m.healthCheck.number } : {}),
       ...(m.healthCheck.name ? { nameLatin: m.healthCheck.name } : {}),
-    });
+    };
+    let result = await verifier.check(query);
+    // A register that is only busy or briefly down (429, 5xx, a timeout, already retried once at once) gets one
+    // more try after a pause, so a short outage doesn't fail the day; a changed page fails at once.
+    let retried = false;
+    if (result.reason === "source_unavailable") {
+      await new Promise((r) => setTimeout(r, UNAVAILABLE_PAUSE_MS));
+      result = await verifier.check(query);
+      retried = true;
+    }
     const found = result.sources.some((s) =>
       s.candidates.some((c) => c.record.id === m.healthCheck.expectId),
     );
@@ -102,7 +114,7 @@ async function health(): Promise<number> {
     const ok = found && shapeOk && result.verdict === "found_active" && unmapped.length === 0;
     if (!ok) failed++;
     console.log(
-      `${ok ? "OK  " : "FAIL"} ${m.id.padEnd(14)} ${Date.now() - started} ms  ${result.verdict}/${result.reason}`,
+      `${ok ? "OK  " : "FAIL"} ${m.id.padEnd(14)} ${Date.now() - started} ms  ${result.verdict}/${result.reason}${retried ? " (tried again after a pause)" : ""}`,
     );
   }
   await opened?.close();

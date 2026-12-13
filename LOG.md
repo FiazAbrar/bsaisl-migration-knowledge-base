@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-13 · Employer check health run: one more try after a pause for a busy register · agent for Angkon-Dutta-Joy
+
+- **Why:** the daily "Employer check health" run on GitHub failed on 13 Dec (run 49124096044, issue #20). Brunei's register (bn-ocp) answered HTTP 429, too many requests, to GitHub's server, and the immediate retry in `src/verify/core/http.ts` was refused too. The same check passed from Dhaka. The bot's code and its "Bot checks" runs were not affected: all three pushes of the day passed.
+- **Done:** `npm run verify:health` (`navigator-bot/src/verify/cli.ts`) now tries a register again after 30 seconds when the result is "source unavailable" (429, 5xx, timeout), and marks the line "(tried again after a pause)". A changed page or a missing company still fails at once. The bot's own checks are unchanged: a person is waiting there.
+- **Checked by:** tsc and biome; a local run: 12 registers OK, Jordan (jo-ccd) timed out from Dhaka twice, 30 seconds apart, and was reported FAIL as it should be (it answered GitHub's server the same morning).
+- **Open:** issue #20 stays open until a run passes. If Jordan or Brunei keep failing, give them a `notFromGitHub` note as Maldives has.
+
 ## 2026-12-13 · Bot: WhatsApp and Telegram buttons (follow-up choices, "was this useful?") and a weekly review query · agent for Angkon-Dutta-Joy
 
 - **Done**, in `navigator-bot/`. No guide fact and no prompt text changed.
