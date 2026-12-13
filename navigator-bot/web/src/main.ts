@@ -9,7 +9,7 @@
  */
 import { charCount, cleanText, maskPersonal } from "../../src/conversation/safeguards.ts";
 import { readReply } from "./stream.ts";
-import { type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
+import { CHECKS, type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
 
 const MIN_GAP_MS = 1500; // shortest time between two sends from this page
 const REQUEST_TIMEOUT_MS = 90_000;
@@ -60,6 +60,10 @@ const forgetBtn = el<HTMLButtonElement>("forget");
 const botCheckEl = el("bot-check");
 const welcomeTpl = el<HTMLTemplateElement>("tpl-welcome");
 const sideTopics = document.querySelector<HTMLElement>('[data-topics="list"]');
+const sideChecks = document.querySelector<HTMLElement>('[data-checks="list"]');
+const attachBtn = el<HTMLButtonElement>("attach");
+const fileInput = el<HTMLInputElement>("file-input");
+const attachmentEl = el("attachment");
 
 let lang: Lang = loadLang();
 let maxChars = Number(input.getAttribute("maxlength")) || 500;
@@ -73,6 +77,20 @@ let sessionPromise: Promise<void> | null = null;
 let turnstileWidget: string | null = null;
 let turnstileWaiter: { resolve: (t: string) => void; reject: (e: Error) => void } | null = null;
 let conversationId = newId();
+let fileMaxBytes = 0; // the largest photo or PDF the server reads (0: none), from /api/config
+
+/** A photo or PDF waiting to go with the next message. Read only in this page, then sent once. */
+interface PendingFile {
+  blob: Blob;
+  name: string;
+  mediaType: string;
+  preview?: string; // an object URL for a photo's thumbnail
+}
+let pendingFile: PendingFile | null = null;
+
+const PHOTO_MAX_SIDE = 1600; // pixels: enough to read a visa or contract, far less data than a phone photo
+const READABLE_PHOTOS = ["image/jpeg", "image/png", "image/webp", "image/gif"];
+const SOURCE_LINE = /(^|\n)\s*\**\s*(সূত্র|Source)\s*:/u;
 
 function newId(): string {
   return crypto.randomUUID ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
@@ -112,6 +130,8 @@ function applyLang(): void {
   langBtn.setAttribute("lang", lang === "bn" ? "en" : "bn");
   langBtn.setAttribute("aria-label", t("langLabel"));
   renderTopics(sideTopics, "row");
+  renderChecks(sideChecks, "row");
+  renderAttachment();
   renderWelcome();
   renderGuide();
   showTheme();
@@ -255,6 +275,31 @@ function renderTopics(container: HTMLElement | null, kind: "row" | "card"): void
   }
 }
 
+/** The check buttons: the company and visa checks start with their words; "photo" opens the file picker. */
+function renderChecks(container: HTMLElement | null, kind: "row" | "card"): void {
+  if (!container) return;
+  container.replaceChildren();
+  for (const check of CHECKS) {
+    if (check.id === "photo" && !fileMaxBytes) continue;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = kind === "row" ? "topic-row" : "topic-card";
+    b.disabled = busy;
+    const ic = document.createElement("span");
+    ic.className = "topic-icon";
+    ic.appendChild(icon(check.icon));
+    const label = document.createElement("span");
+    label.textContent = t(`check_${check.id}` as StrKey);
+    b.append(ic, label);
+    b.addEventListener("click", () => {
+      closeMenu(false);
+      if (check.id === "photo") fileInput.click();
+      else void send(t(`check_${check.id}_cmd` as StrKey));
+    });
+    container.appendChild(b);
+  }
+}
+
 function renderCountries(container: HTMLElement): void {
   container.replaceChildren();
   for (const c of countries) {
@@ -298,6 +343,7 @@ function renderWelcome(): void {
   const grid = node.querySelector<HTMLElement>("[data-countries]");
   if (grid) renderCountries(grid);
   renderTopics(node.querySelector<HTMLElement>('[data-topics="grid"]'), "card");
+  renderChecks(node.querySelector<HTMLElement>('[data-checks="grid"]'), "card");
   const old = feed.querySelector(".welcome");
   if (old) old.replaceWith(node);
   else feed.prepend(node);
@@ -370,8 +416,8 @@ function scrollToEnd(): void {
 function addMessage(
   role: "user" | "bot",
   text: string,
-  { error = false } = {},
-): { row: HTMLElement; bubble: HTMLElement } {
+  { error = false, file }: { error?: boolean; file?: PendingFile } = {},
+): { row: HTMLElement; bubble: HTMLElement; meta: HTMLElement } {
   const row = document.createElement("div");
   row.className = `msg msg-${role}${error ? " msg-error" : ""}`;
   const body = document.createElement("div");
@@ -380,6 +426,7 @@ function addMessage(
   bubble.className = "bubble";
   if (role === "bot") renderRich(bubble, text);
   else bubble.textContent = text;
+  if (file) bubble.appendChild(fileTag(file));
   const meta = document.createElement("div");
   meta.className = "meta";
   const who = document.createElement("span");
@@ -390,12 +437,79 @@ function addMessage(
   time.textContent = formatTime(now);
   meta.append(who, document.createTextNode("·"), time);
   if (role === "bot" && !error && navigator.clipboard) meta.appendChild(copyButton(bubble));
+  if (role === "bot" && !error) meta.appendChild(shareButton(bubble));
   body.append(bubble, meta);
   if (role === "bot") row.appendChild(avatar());
   row.appendChild(body);
   feed.appendChild(row);
   scrollToEnd();
-  return { row, bubble };
+  return { row, bubble, meta };
+}
+
+/** The line under a sent message naming the photo or PDF that went with it. */
+function fileTag(file: PendingFile): HTMLElement {
+  const tag = document.createElement("span");
+  tag.className = "msg-file";
+  if (file.preview) {
+    const img = document.createElement("img");
+    img.src = file.preview;
+    img.alt = "";
+    tag.appendChild(img);
+  } else tag.appendChild(icon("i-clip"));
+  const name = document.createElement("span");
+  name.textContent = file.name;
+  tag.appendChild(name);
+  return tag;
+}
+
+/** "Send on WhatsApp": opens WhatsApp with the answer and this page's address, for the person to send on. */
+function shareButton(bubble: HTMLElement): HTMLButtonElement {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "copy-btn";
+  const label = document.createElement("span");
+  label.textContent = t("share");
+  b.append(icon("i-share"), label);
+  b.addEventListener("click", () => {
+    // biome-ignore lint/performance/useDomNodeTextContent: line breaks matter in the shared text
+    const text = `${bubble.innerText.slice(0, 1800)}\n\n${location.origin}`;
+    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+  });
+  return b;
+}
+
+/** 👍/👎 under the latest factual answer; the server stores it with that answer (/api/rate). */
+function addRating(meta: HTMLElement): void {
+  for (const old of feed.querySelectorAll(".rate")) old.remove();
+  const box = document.createElement("span");
+  box.className = "rate";
+  const ask = document.createElement("span");
+  ask.textContent = t("rateAsk");
+  box.appendChild(ask);
+  for (const [rating, ic, labelKey] of [
+    ["up", "i-up", "rateUp"],
+    ["down", "i-down", "rateDown"],
+  ] as const) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "rate-btn";
+    b.setAttribute("aria-label", t(labelKey));
+    b.title = t(labelKey);
+    b.appendChild(icon(ic));
+    b.addEventListener("click", async () => {
+      for (const x of box.querySelectorAll("button")) x.disabled = true;
+      try {
+        const res = await post("/api/rate", { rating });
+        const data = res.ok ? await readJson(res) : null;
+        if (data?.ok !== true) throw new Error("not stored");
+        box.replaceChildren(document.createTextNode(t(rating === "up" ? "rateThanks" : "rateSorry")));
+      } catch {
+        box.remove(); // a rating that didn't go through isn't worth an error message
+      }
+    });
+    box.appendChild(b);
+  }
+  meta.appendChild(box);
 }
 
 function copyButton(bubble: HTMLElement): HTMLButtonElement {
@@ -463,7 +577,7 @@ function refreshInput(): void {
   const n = charCount(input.value);
   counter.textContent = `${n}/${maxChars}`;
   counter.classList.toggle("near", n > maxChars * 0.9);
-  sendBtn.disabled = busy || !cleanText(input.value) || n > maxChars;
+  sendBtn.disabled = busy || (!cleanText(input.value) && !pendingFile) || n > maxChars;
 }
 
 function setBusy(on: boolean): void {
@@ -471,6 +585,7 @@ function setBusy(on: boolean): void {
   form.setAttribute("aria-busy", on ? "true" : "false");
   for (const b of document.querySelectorAll<HTMLButtonElement>(".country, .topic-card, .topic-row"))
     b.disabled = on;
+  attachBtn.disabled = on;
   newChatBtn.disabled = on;
   forgetBtn.disabled = on;
   refreshInput();
@@ -488,6 +603,108 @@ form.addEventListener("submit", (e) => {
   e.preventDefault();
   void send(input.value, { fromInput: true });
 });
+
+// ---------- photo or PDF ----------
+
+attachBtn.addEventListener("click", () => fileInput.click());
+fileInput.addEventListener("change", () => {
+  const file = fileInput.files?.[0];
+  fileInput.value = ""; // choosing the same file again still fires "change"
+  if (file) void chooseFile(file);
+});
+
+/** Take a chosen photo (made smaller, to save data) or PDF, or say why not. */
+async function chooseFile(file: File): Promise<void> {
+  setStatus("");
+  const mb = Math.floor(fileMaxBytes / (1024 * 1024));
+  let chosen: PendingFile | null = null;
+  if (file.type === "application/pdf") {
+    chosen = { blob: file, name: file.name || "document.pdf", mediaType: file.type };
+  } else if (file.type.startsWith("image/")) {
+    const small = await shrinkPhoto(file);
+    if (small) chosen = { blob: small, name: file.name || "photo.jpg", mediaType: "image/jpeg" };
+    else if (READABLE_PHOTOS.includes(file.type))
+      chosen = { blob: file, name: file.name || "photo", mediaType: file.type };
+  }
+  if (!chosen) return setStatus(t("fileType"));
+  if (chosen.blob.size > fileMaxBytes) return setStatus(t("fileTooBig", { mb }));
+  clearFile();
+  if (chosen.mediaType.startsWith("image/")) chosen.preview = URL.createObjectURL(chosen.blob);
+  pendingFile = chosen;
+  renderAttachment();
+  refreshInput();
+  input.focus();
+}
+
+/** A photo redrawn at most PHOTO_MAX_SIDE pixels on its longest side, as JPEG; undefined if it can't be read. */
+async function shrinkPhoto(file: File): Promise<Blob | undefined> {
+  try {
+    const bitmap = await createImageBitmap(file);
+    const scale = Math.min(1, PHOTO_MAX_SIDE / Math.max(bitmap.width, bitmap.height));
+    const canvas = document.createElement("canvas");
+    canvas.width = Math.round(bitmap.width * scale);
+    canvas.height = Math.round(bitmap.height * scale);
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return undefined;
+    ctx.fillStyle = "#fff"; // a transparent PNG would turn black as JPEG
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+    bitmap.close();
+    return (await new Promise<Blob | null>((r) => canvas.toBlob(r, "image/jpeg", 0.85))) ?? undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+function clearFile(): void {
+  if (pendingFile?.preview) URL.revokeObjectURL(pendingFile.preview);
+  pendingFile = null;
+  renderAttachment();
+  refreshInput();
+}
+
+/** The chip above the message box: the photo's thumbnail or "PDF", its name, "never stored", and ✕. */
+function renderAttachment(): void {
+  attachBtn.hidden = !fileMaxBytes;
+  attachmentEl.replaceChildren();
+  attachmentEl.hidden = !pendingFile;
+  if (!pendingFile) return;
+  const thumb = document.createElement("span");
+  thumb.className = "att-thumb";
+  if (pendingFile.preview) {
+    const img = document.createElement("img");
+    img.src = pendingFile.preview;
+    img.alt = "";
+    thumb.appendChild(img);
+  } else thumb.textContent = "PDF";
+  const text = document.createElement("span");
+  text.className = "att-text";
+  const name = document.createElement("span");
+  name.className = "att-name";
+  name.textContent = pendingFile.name;
+  const note = document.createElement("small");
+  note.textContent = t("fileNote");
+  text.append(name, note);
+  const remove = document.createElement("button");
+  remove.type = "button";
+  remove.className = "icon-btn att-remove";
+  remove.setAttribute("aria-label", t("removeFile"));
+  remove.appendChild(icon("i-close"));
+  remove.addEventListener("click", () => {
+    clearFile();
+    input.focus();
+  });
+  attachmentEl.append(thumb, text, remove);
+}
+
+function dataUrl(blob: Blob): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result));
+    reader.onerror = () => reject(reader.error ?? new Error("read"));
+    reader.readAsDataURL(blob);
+  });
+}
 
 // ---------- server ----------
 
@@ -549,6 +766,12 @@ async function loadConfig(): Promise<void> {
       }
       if (typeof data.guides_updated === "string" && /^\d{4}-\d{2}-\d{2}$/.test(data.guides_updated)) {
         guidesUpdated = data.guides_updated;
+      }
+      const fileMax = Number(data.file_max_bytes);
+      if (Number.isInteger(fileMax) && fileMax >= 0 && fileMax <= 50 * 1024 * 1024) {
+        fileMaxBytes = fileMax;
+        renderChecks(sideChecks, "row");
+        renderAttachment();
       }
       if (Array.isArray(data.countries)) {
         countries = data.countries.filter(validCountry).slice(0, 40);
@@ -633,12 +856,14 @@ function errorText(status: number, data: Record<string, unknown> | null): string
   return t("server");
 }
 
-function chatBody(text: string) {
-  // Only the new message: the server keeps the conversation itself.
+function chatBody(text: string, file?: { mediaType: string; url: string; filename: string }) {
+  // Only the new message: the server keeps the conversation itself. A photo or PDF goes along as a data URL.
+  const parts: Record<string, string>[] = text ? [{ type: "text", text }] : [];
+  if (file) parts.push({ type: "file", ...file });
   return {
     id: conversationId,
     trigger: "submit-message",
-    messages: [{ id: newId(), role: "user", parts: [{ type: "text", text }] }],
+    messages: [{ id: newId(), role: "user", parts }],
   };
 }
 
@@ -660,21 +885,24 @@ async function send(
   { fromInput = false, silent = false, noNewSession = false } = {},
 ): Promise<void> {
   const text = cleanText(raw);
-  if (!text || busy) return;
+  const file = fromInput ? pendingFile : null;
+  if ((!text && !file) || busy) return;
   if (charCount(text) > maxChars) {
     setStatus(t("tooLong", { n: maxChars }));
     return;
   }
-  if (fromInput && looksPersonal(text) && !window.confirm(t("piiWarn"))) return;
+  if (fromInput && text && looksPersonal(text) && !window.confirm(t("piiWarn"))) return;
   const now = Date.now();
   if (!silent && now - lastSend < MIN_GAP_MS) return;
   if (!silent) lastSend = now;
 
   setStatus("");
   setBusy(true);
-  if (!silent) addMessage("user", text);
+  if (!silent) addMessage("user", text, file ? { file } : {});
   if (fromInput) {
     input.value = "";
+    pendingFile = null; // sent with this message; its thumbnail stays in the sent bubble
+    renderAttachment();
     refreshInput();
   }
   let typing: HTMLElement | null = silent ? null : showTyping();
@@ -682,19 +910,24 @@ async function send(
   try {
     // Use the cookie we may already have. Ask for a new session only when the server says there is
     // none, so reloading the page doesn't use up a shared network's session allowance.
-    let res = await post("/api/chat", chatBody(text));
+    const body = chatBody(
+      text,
+      file ? { mediaType: file.mediaType, url: await dataUrl(file.blob), filename: file.name } : undefined,
+    );
+    let res = await post("/api/chat", body);
     if (res.status === 401 && !noNewSession) {
       await ensureSession(true);
-      res = await post("/api/chat", chatBody(text));
+      res = await post("/api/chat", body);
     }
     if (!res.ok || !res.body) throw new HttpError(res.status, await readJson(res));
     let bubble: HTMLElement | null = null;
+    let meta: HTMLElement | null = null;
     const reply = await readReply(res.body, (soFar) => {
       if (silent) return;
       if (!bubble) {
         typing?.remove();
         typing = null;
-        bubble = addMessage("bot", soFar).bubble;
+        ({ bubble, meta } = addMessage("bot", soFar));
       } else {
         renderRich(bubble, soFar);
         scrollToEnd();
@@ -702,6 +935,7 @@ async function send(
     });
     restore = false;
     if (!silent && !reply) addMessage("bot", t("busy"), { error: true }); // the server sent nothing back
+    if (meta && SOURCE_LINE.test(reply)) addRating(meta);
     void refreshGuide();
   } catch (e) {
     if (!silent) {
@@ -716,6 +950,10 @@ async function send(
   } finally {
     typing?.remove();
     if (restore && !input.value) input.value = text; // keep the question so it can be resent
+    if (restore && file && !pendingFile) {
+      pendingFile = file; // and the file, so it can be resent too
+      renderAttachment();
+    }
     setBusy(false);
     if (fromInput) input.focus();
   }

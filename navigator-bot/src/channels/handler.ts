@@ -146,6 +146,30 @@ function durationOf(raw: unknown): number | undefined {
 }
 
 /**
+ * The photo or PDF sent from the web page: the AI SDK's file part, a base64 data URL in the message itself
+ * (`raw.parts`), which the web adapter passes on without making it an attachment. Read in memory, never stored.
+ */
+export function webFiles(raw: unknown): Attachment[] {
+  const parts = (raw as { parts?: unknown } | null | undefined)?.parts;
+  if (!Array.isArray(parts)) return [];
+  const files: Attachment[] = [];
+  for (const part of parts as { type?: unknown; url?: unknown; mediaType?: unknown; filename?: unknown }[]) {
+    if (part?.type !== "file" || typeof part.url !== "string") continue;
+    const m = /^data:([\w.+-]+\/[\w.+-]+)(?:;[\w=.+-]+)*;base64,([A-Za-z0-9+/=\s]+)$/.exec(part.url);
+    if (!m?.[1] || !m[2]) continue;
+    const data = Buffer.from(m[2], "base64");
+    files.push({
+      type: m[1].startsWith("image/") ? "image" : "file",
+      mimeType: m[1],
+      data,
+      size: data.byteLength,
+      ...(typeof part.filename === "string" ? { name: part.filename.slice(0, 120) } : {}),
+    });
+  }
+  return files;
+}
+
+/**
  * What the person sent, as the conversation sees it. A readable photo or PDF becomes a "file" (the first one,
  * if several came together), with any typed text as its caption. Otherwise voice notes become "voice", with
  * any typed text kept alongside.
@@ -160,7 +184,7 @@ export function toIncoming(
   const base = { channel, userKey: key, ...(ipKey ? { ipKey } : {}) };
   const typed = texts.length ? { text: texts.join("\n") } : {};
   const file = messages
-    .flatMap((m) => m.attachments ?? [])
+    .flatMap((m) => [...(m.attachments ?? []), ...(channel === "web" ? webFiles(m.raw) : [])])
     .map(readableFile)
     .find((f) => f !== undefined);
   if (file) return { ...base, kind: "file", file, ...typed };

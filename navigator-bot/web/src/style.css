@@ -634,3 +634,45 @@ textarea:focus-visible { outline: none; }  /* the whole input shell shows focus 
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .chat { scroll-behavior: auto; }
 }
+
+/* ---------- Photo or PDF, share and rating ---------- */
+.attach-btn {
+  flex: none; width: 42px; height: 42px; border: 0; border-radius: 50%;
+  display: grid; place-items: center; background: transparent;
+  color: var(--ink-soft); cursor: pointer; font-size: 21px;
+}
+.attach-btn:hover:not(:disabled) { background: var(--magenta-tint); color: var(--magenta-ink); }
+.attach-btn:disabled { opacity: 0.5; cursor: default; }
+.attach-btn[hidden] { display: none; }
+
+.attachment {
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 6px 8px; padding: 8px 8px 8px 10px; max-width: 420px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow);
+}
+.attachment[hidden] { display: none; }
+.att-thumb {
+  flex: none; width: 44px; height: 44px; border-radius: 10px; overflow: hidden;
+  display: grid; place-items: center;
+  background: var(--magenta-tint); color: var(--magenta-ink); font-size: 0.72rem; font-weight: 700;
+}
+.att-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.att-text { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; line-height: 1.3; }
+.att-name { font-size: 0.86rem; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.att-text small { font-size: 0.72rem; color: var(--ink-muted); }
+.icon-btn.att-remove { flex: none; width: 34px; height: 34px; }
+
+.msg-file { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 0.82rem; opacity: 0.9; }
+.msg-file:first-child { margin-top: 0; }
+.msg-file img { width: 56px; height: 56px; border-radius: 8px; object-fit: cover; }
+.msg-file svg { font-size: 15px; }
+
+.meta { flex-wrap: wrap; }
+.rate { display: inline-flex; align-items: center; gap: 2px; margin-left: 6px; }
+.rate > span { margin-right: 2px; }
+.rate-btn {
+  display: grid; place-items: center; width: 30px; height: 30px;
+  border: 1px solid transparent; border-radius: 999px; background: none;
+  color: var(--ink-muted); cursor: pointer; font-size: 15px;
+}
+.rate-btn:hover:not(:disabled) { border-color: var(--line); color: var(--magenta-ink); }

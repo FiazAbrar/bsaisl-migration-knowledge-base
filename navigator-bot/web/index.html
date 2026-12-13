@@ -41,6 +41,13 @@
     <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5zM8.5 7.5h7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
     <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.7 12h18.6M12 2.7c2.6 2.6 3.8 5.7 3.8 9.3s-1.2 6.7-3.8 9.3c-2.6-2.6-3.8-5.7-3.8-9.3S9.4 5.3 12 2.7z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><path d="m20.5 11.5-8.2 8.2a5.2 5.2 0 0 1-7.4-7.4l8.6-8.6a3.5 3.5 0 0 1 4.9 4.9l-8.5 8.5a1.7 1.7 0 0 1-2.5-2.5l7.8-7.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h2l1.6-2.2h5.8L16.5 6h2A2.5 2.5 0 0 1 21 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5.5A1.5 1.5 0 0 1 5.5 4h8A1.5 1.5 0 0 1 15 5.5V21M15 10h3.5a1.5 1.5 0 0 1 1.5 1.5V21M2.5 21h19M8 8h3M8 12h3M8 16h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-passport" viewBox="0 0 24 24"><rect x="5" y="2.8" width="14" height="18.4" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="3.3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 16.5h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 0-7.4 12.7L3.5 20.5l4.3-1.1A8.5 8.5 0 1 0 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9.2c0 3 2.6 5.6 5.6 5.6l1-1.5-2-1-1 1a3.7 3.7 0 0 1-2-2l1-1-1-2z" fill="currentColor"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M7.5 10.5v9.5H4.5v-9.5zM7.5 10.5 11 3.5a2 2 0 0 1 2 2V9h5.6a2 2 0 0 1 2 2.3l-1.3 7A2 2 0 0 1 17.3 20H7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M16.5 13.5V4h3v9.5zM16.5 13.5 13 20.5a2 2 0 0 1-2-2V15H5.4a2 2 0 0 1-2-2.3l1.3-7A2 2 0 0 1 6.7 4h9.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   </svg>
 
   <div class="app">
@@ -64,6 +71,8 @@
       </div>
 
       <nav class="sb-body" aria-labelledby="sb-topics-title">
+        <h2 class="sb-label" data-i18n="checksTitle">Check before you pay</h2>
+        <div class="sb-topics sb-checks" data-checks="list"></div>
         <h2 id="sb-topics-title" class="sb-label" data-i18n="topicsTitle">What I can help with</h2>
         <div class="sb-topics" data-topics="list"></div>
       </nav>
@@ -122,7 +131,12 @@
       <footer class="composer">
         <form id="composer" class="composer-inner" novalidate>
           <div id="bot-check" class="bot-check"></div>
+          <div id="attachment" class="attachment" hidden></div>
           <div class="input-shell">
+            <input type="file" id="file-input" class="sr-only" accept="image/*,application/pdf" tabindex="-1" aria-hidden="true">
+            <button type="button" id="attach" class="attach-btn" hidden data-i18n-label="attach" aria-label="Attach a photo or PDF">
+              <svg aria-hidden="true"><use href="#i-clip"/></svg>
+            </button>
             <label for="composer-input" class="sr-only" data-i18n="inputLabel">Your question</label>
             <textarea id="composer-input" rows="1" maxlength="500" autocomplete="off" spellcheck="true"
                       enterkeyhint="send" placeholder="Type your question…" data-i18n-placeholder="placeholder"></textarea>
@@ -178,6 +192,10 @@
       <div class="welcome-section" data-section="countries">
         <h3 class="section-label" data-w="chooseCountry"></h3>
         <div class="country-grid" data-countries></div>
+      </div>
+      <div class="welcome-section">
+        <h3 class="section-label" data-w="checksTitle"></h3>
+        <div class="topic-grid" data-checks="grid"></div>
       </div>
       <div class="welcome-section welcome-topics">
         <h3 class="section-label" data-w="orAsk"></h3>

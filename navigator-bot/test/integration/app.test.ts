@@ -262,6 +262,22 @@ describe("web chat", () => {
 
     const me = await app.http.request("/api/me", { headers: { cookie } });
     expect(await me.json()).toEqual({ country: "saudi-arabia" });
+
+    // 👍/👎 rates this chat's latest answer; anything else is refused.
+    const rate = (body: string, headers: Record<string, string> = { cookie }) =>
+      app.http.request("/api/rate", {
+        method: "POST",
+        body,
+        headers: { "content-type": "application/json", ...headers },
+      });
+    expect(await (await rate(JSON.stringify({ rating: "up" }))).json()).toEqual({ ok: true });
+    expect((await rate(JSON.stringify({ rating: "great" }))).status).toBe(400);
+    expect((await rate(JSON.stringify({ rating: "up" }), {})).status).toBe(401);
+  });
+
+  it("says files aren't read on the web when document reading is off", async () => {
+    const config = (await (await app.http.request("/api/config")).json()) as { file_max_bytes: number };
+    expect(config.file_max_bytes).toBe(0);
   });
 
   it("refuses requests from another website", async () => {

@@ -220,6 +220,12 @@ over the AI SDK's message stream protocol (`src/server.ts` → Chat SDK's web ad
   `delete my data`. Requests from other websites are refused.
 - **Behind a proxy** (Render, ngrok, Cloudflare) set `PROXY_IP_HEADER`, or every visitor shares one IP limit.
   The header is believed only from `TRUSTED_PROXIES` (default: this machine and private networks).
+- **Checks and files.** "Check before you pay" buttons start the company and visa checks. The 📎 button (and
+  "Send a photo of a paper") takes a photo or PDF: the page redraws a photo at most 1600 pixels wide as JPEG to
+  save data, shows it in a chip with ✕, and sends it inside the message as a data URL, up to `DOC_MAX_MB`
+  (shown only when document reading is on). The server reads it in memory with the same check as WhatsApp.
+- **Under each answer:** copy, "Send on WhatsApp" (opens WhatsApp with the answer and the page address), and on
+  the latest factual answer 👍/👎 (`POST /api/rate`), stored like a WhatsApp rating.
 - **Turn it off** with `WEB_CHAT=off`.
 
 ## Abuse limits and AI budgets

@@ -1,6 +1,13 @@
 /** Every text on the web page, in English and Bangla. Keys are used by index.html (data-i18n) and main.ts. */
 
 // Topic buttons: icon id in index.html, and text keys below (topic_<id> label, topicq_<id> question).
+// Check buttons: the company and visa checks start with their words (check_<id>_cmd); "photo" opens the file picker.
+export const CHECKS = [
+  { id: "company", icon: "i-building" },
+  { id: "visa", icon: "i-passport" },
+  { id: "photo", icon: "i-camera" },
+] as const;
+
 export const TOPICS = [
   { id: "cost", icon: "i-cost" },
   { id: "steps", icon: "i-steps" },
@@ -38,6 +45,24 @@ const STRINGS = {
     chooseCountry: "Choose a country",
     orAsk: "Or ask about",
     topicsTitle: "What I can help with",
+    checksTitle: "Check before you pay",
+    check_company: "Check a foreign company",
+    check_company_cmd: "check company",
+    check_visa: "Check a visa",
+    check_visa_cmd: "check visa",
+    check_photo: "Send a photo of a paper",
+    attach: "Attach a photo or PDF",
+    removeFile: "Remove the file",
+    fileNote: "Read to check it, never stored",
+    fileTooBig: "This file is too big. Send one under {mb} MB.",
+    fileType: "Send a photo (JPG or PNG) or a PDF.",
+    sentFile: "Sent a file",
+    share: "Send on WhatsApp",
+    rateAsk: "Useful?",
+    rateUp: "Yes, useful",
+    rateDown: "Not useful",
+    rateThanks: "Thank you!",
+    rateSorry: "Thanks. Write what was missing or wrong, and I'll try again.",
     helpTitle: "Need help now?",
     helpFree: "free from Bangladesh",
     helpAbroad: "from abroad",
@@ -130,6 +155,24 @@ const STRINGS = {
     copied: "কপি হয়েছে",
     piiWarn:
       "আপনার বার্তায় এনআইডি, পাসপোর্ট, কার্ড বা ফোন নম্বরের মতো কিছু আছে। নিরাপত্তার জন্য এখানে এগুলো দেবেন না। তবুও পাঠাবেন?",
+    checksTitle: "টাকা দেওয়ার আগে যাচাই করুন",
+    check_company: "বিদেশি কোম্পানি যাচাই",
+    check_company_cmd: "কোম্পানি যাচাই",
+    check_visa: "ভিসা যাচাই",
+    check_visa_cmd: "ভিসা যাচাই",
+    check_photo: "কাগজের ছবি পাঠান",
+    attach: "ছবি বা PDF যুক্ত করুন",
+    removeFile: "ফাইলটি সরান",
+    fileNote: "যাচাইয়ের জন্য পড়া হয়, রাখা হয় না",
+    fileTooBig: "ফাইলটি অনেক বড়। {mb} MB-এর কম ফাইল দিন।",
+    fileType: "ছবি (JPG বা PNG) অথবা PDF পাঠান।",
+    sentFile: "একটি ফাইল পাঠিয়েছেন",
+    share: "WhatsApp-এ পাঠান",
+    rateAsk: "কাজে লেগেছে?",
+    rateUp: "হ্যাঁ, কাজে লেগেছে",
+    rateDown: "কাজে লাগেনি",
+    rateThanks: "ধন্যবাদ!",
+    rateSorry: "জানানোর জন্য ধন্যবাদ। কী বাকি ছিল বা ভুল ছিল, লিখে জানান, আমি আবার চেষ্টা করব।",
     topic_cost: "আইনি খরচ ও আসল খরচ",
     topicq_cost: "যেতে আইনত কত খরচ, আর মানুষ আসলে কত দেয়?",
     topic_steps: "কাজের ভিসা পাওয়ার ধাপ",

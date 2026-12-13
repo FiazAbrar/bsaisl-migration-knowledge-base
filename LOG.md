@@ -18,6 +18,15 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-13 · Web chat: photo and PDF upload, company and visa check buttons, share to WhatsApp, 👍/👎 · agent for Angkon-Dutta-Joy
+
+- **Why:** the website had no file upload, no way into the company and visa checks, and no rating or sharing. A research pass over open-source chat UIs (Vercel's chatbot, Open WebUI, LibreChat) and migrant-worker products (Just Good Work, Shuvayatra, Golden Dreams, Jugalbandi) picked these as the most useful for low effort; voice input and read-aloud are left for a second batch.
+- **Done:**
+  - `web/`: a "Check before you pay" section in the sidebar and on the welcome screen (company check, visa check, send a photo of a paper); a 📎 button that takes a photo or PDF, redraws a photo at most 1600 px as JPEG to save data, shows a chip with a thumbnail, the name, "read to check it, never stored" and ✕, and gives plain errors for a wrong type or a file over the limit; "Send on WhatsApp" under each answer; 👍/👎 on the latest factual answer.
+  - Server: a web message's file part (a data URL) is read in memory as the attachment, so the WhatsApp document check answers it unchanged (`webFiles` in `src/channels/handler.ts`); `/api/chat` takes up to `DOC_MAX_MB` when document reading is on; `/api/config` says the limit; `POST /api/rate` stores 👍/👎 for the session's latest answer; the page's CSP allows `blob:` images for the thumbnail. No file or photo is stored.
+- **Checked by:** tsc, biome on the changed files, 599 tests (new: web file parts read and others ignored, `/api/rate` accepted, refused and without a session, `file_max_bytes` off). A local copy (in-memory database, web channel only, real OpenRouter key) in the browser pane: the company-check button started the check; a 3000×2000 test job-offer image was shrunk, sent and read, with the cash demand and fee flagged and the employer looked up in Singapore's register; a factual answer got 👍/👎 and the tap was thanked; share opened wa.me with the answer and the page address; a text file and an 11 MB PDF got their errors; the chip fits a 375 px phone screen. About $0.10 of AI.
+- **Open:** a live check after deploy. Batch 2: voice input (recorded in the page, sent to the transcriber WhatsApp uses) and read-aloud. Web answers still show follow-up choices as "write 1 / 2" text, with no buttons.
+
 ## 2026-12-13 · Bot: "help" with examples and a three-button menu; company check takes a name typed at the number question · agent for Angkon-Dutta-Joy
 
 - **Why:** a live chat test of 26 messages on WhatsApp (`navigator-bot/evals/live-chat-2026-12-13.md`). Answers were right, but asked "what can you do?" the bot said it can't check visas (the prompt line predated the checks), nothing told people what to type, and the company check refused "Keppel Shipyard" typed at the number question.

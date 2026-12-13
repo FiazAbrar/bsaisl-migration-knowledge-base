@@ -6,6 +6,7 @@
  *   GET  /                the web chat page                   GET  /privacy   the privacy notice
  *   GET  /api/config      what the page needs to start        POST /api/session  bot check → session cookie
  *   POST /api/chat        one web message (AI SDK stream)     GET  /api/me    the guide this chat is about
+ *   POST /api/rate        👍/👎 on this chat's latest answer
  */
 import { existsSync } from "node:fs";
 import path from "node:path";
@@ -48,6 +49,7 @@ export const WEB_DIST = path.join(BOT_ROOT, "web", "dist");
 const MAX_WEB_IN_FLIGHT = 4; // web answers worked on at once, so the open page can't starve WhatsApp
 const SESSION_BODY_MAX = 4096;
 const CHAT_BODY_MAX = 16 * 1024;
+const RATE_BODY_MAX = 256;
 const WEBHOOK_BODY_MAX = 1024 * 1024;
 
 export interface ServerDeps {
@@ -95,7 +97,7 @@ const CSP = [
   "frame-src https://challenges.cloudflare.com",
   "connect-src 'self'",
   "style-src 'self'",
-  "img-src 'self' data:",
+  "img-src 'self' data: blob:", // blob: the thumbnail of a photo chosen to send
   "object-src 'none'",
   "base-uri 'none'",
   "form-action 'none'",
@@ -244,8 +246,30 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
         max_chars: MAX_CHARS,
         countries: k ? k.countries.buttons() : [],
         guides_updated: k?.meta.guidesUpdated ?? null,
+        // The largest photo or PDF the chat takes (0: files aren't read here).
+        file_max_bytes: deps.docReader ? config.docs.maxBytes : 0,
       });
     });
+
+    // 👍/👎 under the web chat's latest answer, stored like a WhatsApp rating (docs/feedback-review.sql).
+    app.post(
+      "/api/rate",
+      bodyLimit({ maxSize: RATE_BODY_MAX, onError: (c) => c.json({ error: "too_large" }, 413) }),
+      async (c) => {
+        if (forbidden(c)) return c.json({ error: "forbidden" }, 403);
+        const sid = sessionOf(c);
+        if (!sid) return c.json({ error: "no_session" }, 401);
+        const body = (await c.req.json().catch(() => null)) as { rating?: unknown } | null;
+        const rating = body?.rating;
+        if (rating !== "up" && rating !== "down") return c.json({ error: "bad_rating" }, 400);
+        const key = userKey(`web:${sid}`, config.userHashSecret);
+        const decision = await guard.command("web", key);
+        if (!decision.ok) return c.json({ error: "busy" }, 429);
+        const latest = (await store.recentTurns(key, 4)).filter((t) => t.role === "bot").at(-1);
+        const stored = latest ? await store.rate(key, latest.id, rating) : false;
+        return c.json({ ok: stored });
+      },
+    );
 
     app.post(
       "/api/session",
@@ -286,7 +310,11 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
 
     app.post(
       "/api/chat",
-      bodyLimit({ maxSize: CHAT_BODY_MAX, onError: (c) => c.json({ error: "too_large" }, 413) }),
+      // A photo or PDF comes inside the message as base64 (a third larger), when files are read here.
+      bodyLimit({
+        maxSize: deps.docReader ? Math.ceil((config.docs.maxBytes * 4) / 3) + CHAT_BODY_MAX : CHAT_BODY_MAX,
+        onError: (c) => c.json({ error: "too_large" }, 413),
+      }),
       async (c) => {
         if (forbidden(c)) return c.json({ error: "forbidden" }, 403);
         const sid = sessionOf(c);
