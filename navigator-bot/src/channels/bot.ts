@@ -89,6 +89,8 @@ export function createBot({ config, handler, pool, webUser }: BotOptions): Bot {
   });
 
   chat.onDirectMessage((thread, message, _channel, context) => handler.onMessage(thread, message, context));
+  // Taps on the buttons under a reply (follow-up choices and "was this useful?").
+  chat.onAction(["choice", "rate"], (event) => handler.onAction(event));
 
   if (config.telegram) {
     chat.onSlashCommand(["/start", "/reset", "/delete"], async (event) => {

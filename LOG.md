@@ -18,6 +18,29 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-13 · Bot: WhatsApp and Telegram buttons (follow-up choices, "was this useful?") and a weekly review query · agent for Angkon-Dutta-Joy
+
+- **Done**, in `navigator-bot/`. No guide fact and no prompt text changed.
+  - **Follow-up choice buttons:** when an answer ends with numbered choices ("…জানতে **1** লিখুন, …**2**"), a short second message carries them as buttons ("1. মেডিকেল"). A tap is answered exactly as if the digit had been typed, through the inbox like any message (`src/conversation/buttons.ts`, `src/channels/handler.ts`).
+  - **"এই উত্তর কি কাজে লেগেছে?" (yes / no):** asked under a person's first factual answer (one with a source line), then one in every `FEEDBACK_EVERY` (default 3; 0 = off). Not shown with choice buttons, on the web chat or in test mode.
+    - A tap is stored in a new `feedback` table, one row per answer, and only for the person whose answer it is.
+    - Each rating is deleted with the answer it rates (90 days, or "delete my data").
+    - After "no", the bot asks what was missing or wrong.
+  - **Database:** migration `drizzle/0003_feedback.sql` adds the table only; nothing existing changes. It runs by itself at start-up.
+  - **Privacy notice** (`docs/PRIVACY.md`, `web/privacy.html`) now lists the ratings.
+  - **Weekly review** (`docs/feedback-review.sql`), four queries to paste into Neon:
+    - the week's numbers;
+    - every "no", with the question and what the person wrote next;
+    - 10 random answers;
+    - questions asked by more than one person.
+- **Checked by:** 588 tests (13 new); tsc; biome on the changed files. The four review queries were run against a test database with sample ratings. Labels were checked on real answer endings from the eval, all within WhatsApp's 20 characters. Telegram's encoded button data is 38 bytes at most, within its 64. Not yet tried on a real phone.
+- **Tried and dropped (same day):** a prompt rule asking problem answers (not paid, passport kept, permit expired) to keep the law and its penalty, time limits, complaint ways and each option's condition.
+  - On the 12 problem questions, points kept stayed at 67% (earlier runs: 61-69%); critical points were 7 of 12 (earlier: 4-8).
+  - The rule was reverted.
+  - These questions miss points because 4-5 required points don't fit in 180 words, not because the bot ignores them. Real users' ratings will show whether longer answers are needed.
+  - Also found: Banglish questions open the right sections; their low pass rate comes from being mostly problem questions.
+- **Open:** a live WhatsApp test of both button types after deploy; the first weekly review once ratings come in.
+
 ## 2026-12-12 · Bot answer quality: fairer eval, news markers, code-built source line, zero-retention routes, model tests · agent for Angkon-Dutta-Joy
 
 - **Done**, in `navigator-bot/`. No guide fact was changed.

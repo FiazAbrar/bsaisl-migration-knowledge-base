@@ -22,6 +22,7 @@ import { describeError, logger } from "../ops/logger.ts";
 import { openVisaEvidence } from "../visa/screenshot.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
 import { type Answerer, countryList, guideName } from "./answerer.ts";
+import { type Buttons, followUpChoices, type RatingSampler } from "./buttons.ts";
 import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
@@ -51,6 +52,8 @@ export interface Reply {
   lang: Lang;
   /** The guide this conversation is about, for the web page's guide chip. */
   country?: string;
+  /** Buttons to show under the reply, where the channel has them (conversation/buttons.ts). */
+  buttons?: Buttons;
 }
 
 export interface ConversationDeps {
@@ -73,6 +76,8 @@ export interface ConversationDeps {
   visaFlow?: VisaFlow;
   /** Transcribing voice notes (only when VOICE_NOTES is on and the AI is connected). */
   voiceFlow?: VoiceFlow;
+  /** Which answers get "was this useful?" (FEEDBACK_EVERY); never without it. */
+  ratingSampler?: RatingSampler;
 }
 
 export interface HandleOptions {
@@ -279,14 +284,31 @@ export class Conversation {
       isNew ? m.privacy(this.deps.privacyLink) : "",
     ];
     const reply = parts.filter(Boolean).join("\n\n");
-    await store.addTurn(msg.userKey, "bot", answerText);
+    const turnId = await store.addTurn(msg.userKey, "bot", answerText);
+    const buttons = this.buttonsFor(msg, answerText, turnId);
     if (this.deps.afterAnswer) {
       const task = this.deps
         .afterAnswer({ userKey: msg.userKey, lang, channel: msg.channel })
         .catch((err) => logger.warn({ err: describeError(err) }, "Updating the profile or summary failed"));
       if (this.deps.defer) this.deps.defer(task);
     }
-    return out({ text: reply, lang, ...(country ? { country } : {}) }, safeText);
+    return out(
+      { text: reply, lang, ...(country ? { country } : {}), ...(buttons ? { buttons } : {}) },
+      safeText,
+    );
+  }
+
+  /**
+   * Buttons under an AI answer, on WhatsApp and Telegram: its numbered follow-up choices if it offers them;
+   * else, for a factual answer (one with a source line), sometimes "was this useful?".
+   */
+  private buttonsFor(msg: IncomingMessage, answer: string, turnId: number): Buttons | undefined {
+    if (msg.channel === "web" || this.deps.answerer.mode !== "ai") return undefined;
+    const choices = followUpChoices(answer);
+    if (choices.length > 0) return { kind: "choices", choices };
+    const factual = /(^|\n)\s*\**\s*(সূত্র|Source)\s*:/u.test(answer);
+    if (factual && turnId > 0 && this.deps.ratingSampler?.next(msg.userKey)) return { kind: "rate", turnId };
+    return undefined;
   }
 
   /** A photo, screenshot or PDF: the abuse limits, then read and check it (src/docs/flow.ts). */

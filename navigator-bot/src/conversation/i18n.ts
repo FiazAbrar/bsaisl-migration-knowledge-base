@@ -45,6 +45,14 @@ interface Messages {
   personalRemoved: string;
   error: string;
   refusal: Record<RefusalReason, string>;
+  /** Above the follow-up choice buttons (conversation/buttons.ts). */
+  choose: string;
+  /** "Was this useful?" and its two buttons (20 characters at most), then the replies to a tap. */
+  rateAsk: string;
+  rateYes: string;
+  rateNo: string;
+  rateThanks: string;
+  rateSorry: string;
 }
 
 export const MESSAGES: Record<Lang, Messages> = {
@@ -76,6 +84,12 @@ export const MESSAGES: Record<Lang, Messages> = {
     personalRemoved:
       "For your safety, I removed what looked like an ID, passport, card or phone number from your message. Never share these in a chat.",
     error: "Sorry, something went wrong. Please try again in a minute.",
+    choose: "Tap to choose:",
+    rateAsk: "Was this answer useful?",
+    rateYes: "Yes",
+    rateNo: "No",
+    rateThanks: "Thank you!",
+    rateSorry: "Thank you for telling us. Write what was missing or wrong, and I'll try again.",
     refusal: {
       minute: "You're sending messages very fast. Please wait a minute, then ask again.",
       day: `You've reached today's limit of questions. Please come back tomorrow. ${HELP_LINE.en}`,
@@ -113,6 +127,12 @@ export const MESSAGES: Record<Lang, Messages> = {
     personalRemoved:
       "আপনার নিরাপত্তার জন্য বার্তা থেকে এনআইডি, পাসপোর্ট, কার্ড বা ফোন নম্বরের মতো নম্বরটি সরিয়ে দিয়েছি। চ্যাটে এগুলো কখনো পাঠাবেন না।",
     error: "দুঃখিত, একটা সমস্যা হয়েছে। এক মিনিট পরে আবার চেষ্টা করুন।",
+    choose: "বেছে নিতে চাপুন:",
+    rateAsk: "এই উত্তর কি কাজে লেগেছে?",
+    rateYes: "হ্যাঁ",
+    rateNo: "না",
+    rateThanks: "ধন্যবাদ!",
+    rateSorry: "জানানোর জন্য ধন্যবাদ। কী বাকি ছিল বা ভুল ছিল, লিখে জানান, আমি আবার চেষ্টা করব।",
     refusal: {
       minute: "আপনি খুব দ্রুত বার্তা পাঠাচ্ছেন। এক মিনিট অপেক্ষা করে আবার জিজ্ঞেস করুন।",
       day: `আজকের প্রশ্নের সীমা শেষ। দয়া করে আগামীকাল আবার আসুন। ${HELP_LINE.bn}`,

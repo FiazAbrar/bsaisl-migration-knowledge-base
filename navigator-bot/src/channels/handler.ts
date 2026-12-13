@@ -8,9 +8,23 @@
  *
  * Messages that arrive while the previous one is being answered are handed over together by Chat SDK
  * (`context.skipped`); they are answered as one question, so nothing is lost.
+ *
+ * On WhatsApp and Telegram a reply may come with buttons (conversation/buttons.ts), posted as a second,
+ * short message: the answer's follow-up choices, or "was this useful?". A tap arrives at `onAction`.
  */
-import type { Attachment, Message, MessageContext, Thread } from "chat";
-import { MESSAGES } from "../conversation/i18n.ts";
+import {
+  type ActionEvent,
+  Actions,
+  type Attachment,
+  Button,
+  Card,
+  CardText,
+  type Message,
+  type MessageContext,
+  type Thread,
+} from "chat";
+import type { Buttons } from "../conversation/buttons.ts";
+import { type Lang, MESSAGES } from "../conversation/i18n.ts";
 import type { Conversation, IncomingMessage } from "../conversation/pipeline.ts";
 import type { IncomingFile } from "../docs/flow.ts";
 import { readableType } from "../docs/reader.ts";
@@ -26,6 +40,8 @@ export interface HandlerDeps {
   userHashSecret: string;
   /** Web only: the hashed IP address of the request that carried a message. */
   ipKeyFor?: (threadId: string) => string | undefined;
+  /** Stores a "was this useful?" tap (MemoryStore.rate); false if the answer isn't this person's. */
+  rate?: (userKey: string, turnId: number, rating: "up" | "down") => Promise<boolean>;
   onError?: (err: unknown, channel: Channel) => void;
 }
 
@@ -89,6 +105,27 @@ export function audioFile(a: Attachment, durationS?: number): IncomingAudio | un
   };
 }
 
+/** The short message carrying a reply's buttons. A choice sends its digit back; a rating, "up:<turn id>". */
+export function buttonsCard(buttons: Buttons, lang: Lang) {
+  const m = MESSAGES[lang];
+  if (buttons.kind === "choices")
+    return Card({
+      children: [
+        CardText(m.choose),
+        Actions(buttons.choices.map((c) => Button({ id: "choice", label: c.label, value: c.digit }))),
+      ],
+    });
+  return Card({
+    children: [
+      CardText(m.rateAsk),
+      Actions([
+        Button({ id: "rate", label: m.rateYes, value: `up:${buttons.turnId}` }),
+        Button({ id: "rate", label: m.rateNo, value: `down:${buttons.turnId}` }),
+      ]),
+    ],
+  });
+}
+
 /** Telegram says how long a voice message or audio file is; WhatsApp doesn't. */
 function durationOf(raw: unknown): number | undefined {
   const r = raw as { voice?: { duration?: unknown }; audio?: { duration?: unknown } } | null | undefined;
@@ -150,6 +187,44 @@ export class MessageHandler {
     await this.answer(thread, incoming, inboxId);
   }
 
+  /**
+   * A button tap (Chat SDK's onAction). A choice is answered exactly as if its digit had been typed, through
+   * the inbox like any message; a rating is stored with the answer and thanked.
+   */
+  async onAction(
+    event: Pick<ActionEvent, "actionId" | "value" | "threadId" | "messageId" | "user" | "thread">,
+  ) {
+    const channel = channelOf(event.threadId);
+    const thread = event.thread;
+    if (!channel || channel === "web" || !thread || event.user.isMe) return;
+    const key = userKey(`${channel}:${event.user.userId}`, this.deps.userHashSecret);
+    const value = event.value ?? "";
+    if (event.actionId === "choice" && /^[1-3]$/.test(value)) {
+      const incoming: IncomingMessage = { channel, userKey: key, kind: "text", text: value };
+      const inboxId = `${channel}:${event.messageId}`;
+      const fresh = await this.deps.inbox.receive({
+        id: inboxId,
+        channel,
+        threadId: thread.id,
+        userKey: key,
+        text: value,
+      });
+      if (!fresh) return;
+      void thread.startTyping().catch(() => undefined);
+      await this.answer(thread, incoming, inboxId);
+      return;
+    }
+    const rating = /^(up|down):(\d+)$/.exec(value);
+    if (event.actionId === "rate" && rating && this.deps.rate) {
+      const stored = await this.deps.rate(key, Number(rating[2]), rating[1] as "up" | "down").catch((err) => {
+        logger.warn({ err: describeError(err), channel }, "Could not store a rating");
+        return false;
+      });
+      const m = MESSAGES[this.deps.conversation.replyLang("")];
+      if (stored) await thread.post({ markdown: rating[1] === "up" ? m.rateThanks : m.rateSorry });
+    }
+  }
+
   /** Telegram's /start, /reset and /delete arrive as commands rather than messages. */
   async onCommand(
     post: (text: string) => Promise<unknown>,
@@ -173,6 +248,11 @@ export class MessageHandler {
       const reply = await this.deps.conversation.handle(incoming, progress ? { progress } : {});
       if (reply) await thread.post({ markdown: reply.text });
       await this.deps.inbox.done(inboxId);
+      if (reply?.buttons && incoming.channel !== "web")
+        // The answer is already sent; buttons that fail to post are only logged.
+        await thread.post(buttonsCard(reply.buttons, reply.lang)).catch((err) => {
+          logger.warn({ err: describeError(err), channel: incoming.channel }, "Could not post buttons");
+        });
     } catch (err) {
       logger.error({ err: describeError(err), channel: incoming.channel }, "Could not answer a message");
       this.deps.onError?.(err, incoming.channel);

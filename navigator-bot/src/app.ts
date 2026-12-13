@@ -8,6 +8,7 @@ import { type Bot, createBot } from "./channels/bot.ts";
 import { channelOf, MessageHandler, toIncoming } from "./channels/handler.ts";
 import { registerTelegramWebhook } from "./channels/telegram-setup.ts";
 import type { Config } from "./config.ts";
+import { RatingSampler } from "./conversation/buttons.ts";
 import { CheckFlow } from "./conversation/check-flow.ts";
 import { Conversation } from "./conversation/pipeline.ts";
 import { VisaFlow } from "./conversation/visa-flow.ts";
@@ -159,6 +160,7 @@ export async function buildApp({
     ...(docFlow ? { docFlow } : {}),
     ...(visaFlow ? { visaFlow } : {}),
     ...(voiceFlow ? { voiceFlow } : {}),
+    ratingSampler: new RatingSampler(config.feedback.every),
   });
   const webIps = new WebIpRegistry();
   const handler = new MessageHandler({
@@ -166,6 +168,7 @@ export async function buildApp({
     inbox,
     userHashSecret: config.userHashSecret,
     ipKeyFor: (threadId) => webIps.forThread(threadId),
+    rate: (key, turnId, rating) => store.rate(key, turnId, rating),
     onError: (err, channel) => captureError(err, { channel }),
   });
   const bot = createBot({

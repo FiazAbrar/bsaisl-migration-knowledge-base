@@ -8,7 +8,7 @@
 import { createHmac } from "node:crypto";
 import { and, asc, desc, eq, gt, lt, sql } from "drizzle-orm";
 import type { Db } from "../db/client.ts";
-import { turns, users, verifyLog } from "../db/schema.ts";
+import { feedback, turns, users, verifyLog } from "../db/schema.ts";
 
 export const TURN_RETENTION_DAYS = 90;
 export const USER_RETENTION_DAYS = 365;
@@ -109,6 +109,24 @@ export class MemoryStore {
   async addTurn(key: string, role: "user" | "bot", text: string): Promise<number> {
     const rows = await this.db.insert(turns).values({ userKey: key, role, text }).returning({ id: turns.id });
     return rows[0]?.id ?? 0;
+  }
+
+  /**
+   * Store "was this useful?" for one of this person's answers; a second tap replaces the first. False when
+   * the turn isn't this person's answer (or is gone), so a forged button can't rate someone else's.
+   */
+  async rate(key: string, turnId: number, rating: "up" | "down"): Promise<boolean> {
+    const own = await this.db
+      .select({ id: turns.id })
+      .from(turns)
+      .where(and(eq(turns.id, turnId), eq(turns.userKey, key), eq(turns.role, "bot")))
+      .limit(1);
+    if (own.length === 0) return false;
+    await this.db
+      .insert(feedback)
+      .values({ turnId, rating })
+      .onConflictDoUpdate({ target: feedback.turnId, set: { rating, createdAt: new Date() } });
+    return true;
   }
 
   /** The newest turns (up to `limit`), oldest first, after turn id `afterId`. */

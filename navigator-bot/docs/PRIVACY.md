@@ -1,6 +1,6 @@
 # Privacy Policy – Migration Navigator (test version)
 
-Last updated: 8 December 2026
+Last updated: 13 December 2026
 
 The Migration Navigator answers questions about working abroad from Bangladesh, using guides researched by the BSAISL team. You can use it on WhatsApp, on Telegram and on its web page. It is a prototype under development. The same text is published on the bot's web page at `/privacy` (`web/privacy.html`); keep the two the same.
 
@@ -12,6 +12,7 @@ The Migration Navigator answers questions about working abroad from Bangladesh, 
 - **Counters** that limit how many messages one person or network can send. They are deleted after about a day.
 - **Documents you send** (a photo, screenshot or PDF): we don't keep the file. It is sent to the AI service to be read, then dropped. We keep only a one-line note of what kind of document it was and the bot's reply.
 - **Voice messages you send:** we don't keep the recording. It is sent to the AI service to be written down as text, then dropped. The text is then treated exactly like a message you typed (kept for 90 days, with ID, passport, card and phone numbers removed first).
+- **Your answer to "Was this answer useful?"** (yes or no, on WhatsApp and Telegram): kept with that answer, to improve the answers, and deleted with it (after 90 days, or when you delete your data).
 - **Employer checks:** when you use "check company", we keep a record of the country, the company name or number you sent and the result, with nothing that links it to you, to check the checker works and to spot employer names used in scams. Deleted after 12 months.
 
 Numbers that look like a phone, national ID (NID), passport or bank card number are removed from your message before it is stored or sent to the AI service. Please never send passwords, bank or card numbers, NID or passport numbers. In a voice message, numbers can only be removed after it has been written down, so please don't say these numbers aloud.

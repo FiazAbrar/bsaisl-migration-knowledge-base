@@ -48,6 +48,22 @@ export const turns = pgTable(
 );
 
 /**
+ * "Was this answer useful?" (conversation/buttons.ts): one rating per answer, the bot's turn it rates.
+ * It goes when that turn goes (90 days, or "delete my data"), so it never outlives the answer.
+ */
+export const feedback = pgTable(
+  "feedback",
+  {
+    turnId: bigint("turn_id", { mode: "number" })
+      .primaryKey()
+      .references(() => turns.id, { onDelete: "cascade" }),
+    rating: text("rating", { enum: ["up", "down"] }).notNull(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [index("feedback_created_at").on(t.createdAt)],
+);
+
+/**
  * Messages received but not yet answered, so a restart can't lose a reply. A row is deleted as soon as
  * the reply is sent; anything left after a crash is answered at start-up (or dropped after an hour).
  */

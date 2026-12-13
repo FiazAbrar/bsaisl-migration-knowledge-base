@@ -1,0 +1,253 @@
+import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
+import { buttonsCard, MessageHandler } from "../../src/channels/handler.ts";
+import type { Answerer } from "../../src/conversation/answerer.ts";
+import { choiceLabel, followUpChoices, MAX_LABEL, RatingSampler } from "../../src/conversation/buttons.ts";
+import { MESSAGES } from "../../src/conversation/i18n.ts";
+import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
+import type { Database } from "../../src/db/client.ts";
+import { Guard } from "../../src/guard/guard.ts";
+import { KnowledgeBase } from "../../src/kb/index.ts";
+import { Inbox } from "../../src/memory/inbox.ts";
+import { MemoryStore, userKey } from "../../src/memory/store.ts";
+import { memoryDb } from "../helpers/db.ts";
+import { makeKb } from "../helpers/kb-fixture.ts";
+
+describe("followUpChoices", () => {
+  it("reads the choices at the end of a real answer, ignoring the source line after them", () => {
+    const answer =
+      "কিছু কথা।\n\n" +
+      'নিয়োগকর্তা বদলের ধাপ জানতে **1** লিখুন, "পালিয়েছে" রিপোর্ট হলে কী করবেন জানতে **2**।\n\n' +
+      "**সূত্র:** BRAC কাতার গাইড › Work visa";
+    expect(followUpChoices(answer)).toEqual([
+      { digit: "1", label: "1. নিয়োগকর্তা বদলের" },
+      { digit: "2", label: "2. পালিয়েছে রিপোর্ট" },
+    ]);
+  });
+
+  it("takes the words after the digit when none come before it", () => {
+    expect(followUpChoices("আরও জানতে লিখুন: **1** মেডিকেল, **2** ভিসা").map((c) => c.label)).toEqual([
+      "1. মেডিকেল",
+      "2. ভিসা",
+    ]);
+    expect(followUpChoices("Reply *1* for the medical, *2* for the visa.").map((c) => c.label)).toEqual([
+      "1. medical",
+      "2. visa",
+    ]);
+  });
+
+  it("finds no choices in one offer, a numbered step list, or digits out of order", () => {
+    expect(followUpChoices("অনুমতিপত্র কীভাবে খুঁজবেন জানতে **1** লিখুন।")).toEqual([]);
+    expect(followUpChoices("1. প্রথম ধাপ\n2. দ্বিতীয় ধাপ")).toEqual([]);
+    expect(followUpChoices("**2** বা **1** লিখুন")).toEqual([]);
+    expect(followUpChoices("Bold **1** here.\n\nNothing offered at the end.")).toEqual([]);
+  });
+
+  it("keeps every label within WhatsApp's 20 characters, on whole words, or the digit alone", () => {
+    expect(choiceLabel("1", "বাসার কাজের অধিকার জানতে")).toBe("1. বাসার কাজের");
+    expect(choiceLabel("2", "অতিদীর্ঘশব্দযাসাধারণতকখনোআসেনা")).toBe("2");
+    for (const c of followUpChoices("খুব লম্বা একটা বিষয় যেটা জানতে চান **1**, আরেকটা লম্বা বিষয় **2**"))
+      expect(c.label.length).toBeLessThanOrEqual(MAX_LABEL);
+  });
+});
+
+describe("RatingSampler", () => {
+  it("asks about the first answer, then one in every n, per person", () => {
+    const s = new RatingSampler(3);
+    expect([1, 2, 3, 4, 5, 6, 7].map(() => s.next("a"))).toEqual([
+      true,
+      false,
+      false,
+      true,
+      false,
+      false,
+      true,
+    ]);
+    expect(s.next("b")).toBe(true);
+    expect(new RatingSampler(0).next("a")).toBe(false);
+    expect(new RatingSampler(1).next("a") && new RatingSampler(1).next("a")).toBe(true);
+  });
+});
+
+describe("buttonsCard", () => {
+  it("sends the digit back for a choice, and up/down with the answer's turn for a rating", () => {
+    const choices = JSON.stringify(
+      buttonsCard({ kind: "choices", choices: [{ digit: "1", label: "1. মেডিকেল" }] }, "bn"),
+    );
+    expect(choices).toContain('"id":"choice"');
+    expect(choices).toContain('"value":"1"');
+    expect(choices).toContain(MESSAGES.bn.choose);
+    const rate = JSON.stringify(buttonsCard({ kind: "rate", turnId: 42 }, "bn"));
+    expect(rate).toContain('"value":"up:42"');
+    expect(rate).toContain('"value":"down:42"');
+    expect(rate).toContain(MESSAGES.bn.rateAsk);
+  });
+});
+
+// --- With a database: the pipeline, the handler and the store together ---
+
+let kb: KnowledgeBase;
+let cleanupKb: () => Promise<void>;
+let database: Database;
+let store: MemoryStore;
+let inbox: Inbox;
+let n = 0;
+
+beforeAll(async () => {
+  const fixture = await makeKb();
+  cleanupKb = fixture.cleanup;
+  kb = await KnowledgeBase.build(fixture.dir);
+  database = await memoryDb();
+});
+afterAll(async () => {
+  await database.close();
+  await cleanupKb();
+});
+beforeEach(() => {
+  store = new MemoryStore(database.db);
+  inbox = new Inbox(database.db);
+  n++;
+});
+
+/** An AI-mode answerer that replies with a fixed text. */
+const ai = (text: string): Answerer => ({ mode: "ai", answer: async () => ({ text }) });
+const FACTUAL = "উত্তর।\n\n*সূত্র:* BRAC সৌদি আরব গাইড › Background";
+const CHOICES = "উত্তর।\n\nমেডিকেল জানতে **1** লিখুন, ভিসা জানতে **2**।\n\n*সূত্র:* BRAC সৌদি আরব গাইড › Step 1";
+
+function conversation(answerer: Answerer, every = 3) {
+  return new Conversation({
+    kb: () => kb,
+    store,
+    guard: new Guard(database.db),
+    answerer,
+    contextTokenBudget: 3000,
+    ratingSampler: new RatingSampler(every),
+  });
+}
+const msg = (
+  key: string,
+  text: string,
+  channel: IncomingMessage["channel"] = "whatsapp",
+): IncomingMessage => ({
+  channel,
+  userKey: key,
+  kind: "text",
+  text,
+});
+
+describe("Conversation buttons", () => {
+  it("offers an answer's choices as buttons", async () => {
+    const reply = await conversation(ai(CHOICES)).handle(msg(`c${n}`, "saudi medical"));
+    expect(reply?.buttons).toEqual({
+      kind: "choices",
+      choices: [
+        { digit: "1", label: "1. মেডিকেল" },
+        { digit: "2", label: "2. ভিসা" },
+      ],
+    });
+  });
+
+  it("asks 'was this useful?' about a factual answer, with its stored turn", async () => {
+    const key = `r${n}`;
+    const reply = await conversation(ai(FACTUAL)).handle(msg(key, "saudi cost"));
+    expect(reply?.buttons?.kind).toBe("rate");
+    const turnId = reply?.buttons?.kind === "rate" ? reply.buttons.turnId : 0;
+    const turns = await store.recentTurns(key, 5);
+    expect(turns.find((t) => t.id === turnId)?.role).toBe("bot");
+  });
+
+  it("shows no buttons on the web, in test mode, or with ratings off on an answer without choices", async () => {
+    expect((await conversation(ai(FACTUAL)).handle(msg(`w${n}`, "saudi", "web")))?.buttons).toBeUndefined();
+    expect((await conversation(ai(FACTUAL), 0).handle(msg(`o${n}`, "saudi")))?.buttons).toBeUndefined();
+    const test: Answerer = { mode: "test", answer: async () => ({ text: CHOICES }) };
+    expect((await conversation(test).handle(msg(`t${n}`, "saudi")))?.buttons).toBeUndefined();
+  });
+});
+
+describe("MemoryStore.rate", () => {
+  it("stores one rating per answer, replaced by a second tap, and refuses someone else's answer", async () => {
+    const key = `s${n}`;
+    await store.touch(key);
+    await store.touch(`other${n}`);
+    const asked = await store.addTurn(key, "user", "q");
+    const answered = await store.addTurn(key, "bot", "a");
+    expect(await store.rate(key, answered, "up")).toBe(true);
+    expect(await store.rate(key, answered, "down")).toBe(true);
+    expect(await store.rate(`other${n}`, answered, "up")).toBe(false);
+    expect(await store.rate(key, asked, "up")).toBe(false);
+    const rows = await database.db.execute(`select rating from feedback where turn_id = ${answered}`);
+    expect((rows as unknown as { rows: { rating: string }[] }).rows.map((r) => r.rating)).toEqual(["down"]);
+    // "delete my data" takes the rating with the answer.
+    await store.forget(key);
+    const left = await database.db.execute(
+      `select count(*)::int as n from feedback where turn_id = ${answered}`,
+    );
+    expect((left as unknown as { rows: { n: number }[] }).rows[0]?.n).toBe(0);
+  });
+});
+
+describe("MessageHandler", () => {
+  const SECRET = "test-secret";
+  function setup(answerer: Answerer) {
+    const conv = conversation(answerer);
+    const handler = new MessageHandler({
+      conversation: conv,
+      inbox,
+      userHashSecret: SECRET,
+      rate: (k, t, r) => store.rate(k, t, r),
+    });
+    const posted: unknown[] = [];
+    const thread = {
+      id: "whatsapp:p:u",
+      post: vi.fn(async (m: unknown) => void posted.push(m)),
+      startTyping: vi.fn(async () => undefined),
+    };
+    return { handler, posted, thread };
+  }
+  const event = (actionId: string, value: string, userId: string, thread: unknown) =>
+    ({
+      actionId,
+      value,
+      threadId: "whatsapp:p:u",
+      messageId: `tap-${n}-${value}`,
+      user: { userId, isMe: false },
+      thread,
+    }) as never;
+
+  it("posts the buttons after the answer, as a second message", async () => {
+    const { handler, posted, thread } = setup(ai(CHOICES));
+    await handler.answer(thread as never, msg(`h${n}`, "saudi"), `whatsapp:in-${n}`);
+    expect(posted).toHaveLength(2);
+    expect((posted[0] as { markdown: string }).markdown.startsWith(CHOICES)).toBe(true);
+    expect(JSON.stringify(posted[1])).toContain('"value":"2"');
+  });
+
+  it("answers a tapped choice as if its digit had been typed", async () => {
+    const asked: string[] = [];
+    const answerer: Answerer = {
+      mode: "ai",
+      answer: async (input) => {
+        asked.push(input.text);
+        return { text: "মেডিকেলের ধাপ।" };
+      },
+    };
+    const { handler, posted, thread } = setup(answerer);
+    await handler.onAction(event("choice", "1", `wa${n}`, thread));
+    expect(asked).toEqual(["1"]);
+    expect((posted[0] as { markdown: string }).markdown.startsWith("মেডিকেলের ধাপ।")).toBe(true);
+    // Anything but 1-3 is ignored.
+    await handler.onAction(event("choice", "9", `wa${n}`, thread));
+    expect(asked).toHaveLength(1);
+  });
+
+  it("stores a rating from the person whose answer it is, and thanks them", async () => {
+    const { handler, posted, thread } = setup(ai(FACTUAL));
+    const key = userKey(`whatsapp:wa-r${n}`, SECRET);
+    await store.touch(key);
+    const turn = await store.addTurn(key, "bot", "a");
+    await handler.onAction(event("rate", `down:${turn}`, `wa-r${n}`, thread));
+    expect(posted).toEqual([{ markdown: MESSAGES.bn.rateSorry }]);
+    // Someone else's tap on that answer is neither stored nor thanked.
+    await handler.onAction(event("rate", `up:${turn}`, `stranger${n}`, thread));
+    expect(posted).toHaveLength(1);
+  });
+});

@@ -107,6 +107,10 @@ const schema = z.object({
   VOICE_MODEL: optionalText, // an OpenRouter model that takes audio input; default DEFAULT_VOICE_MODEL
   VOICE_MAX_MB: int(5, 1),
   VOICE_MAX_SECONDS: int(120, 5),
+
+  // "Was this answer useful?" buttons (WhatsApp, Telegram): asked about the first factual answer, then one in
+  // every FEEDBACK_EVERY; 0 = never. Follow-up choice buttons are always shown.
+  FEEDBACK_EVERY: int(3, 0),
 });
 
 /**
@@ -168,6 +172,8 @@ export interface Config {
   docs: { enabled: boolean; model: string; maxBytes: number };
   /** Transcribing voice notes (src/voice). */
   voice: { enabled: boolean; model: string; maxBytes: number; maxSeconds: number };
+  /** "Was this useful?": one factual answer in `every` per person (0: never). */
+  feedback: { every: number };
   /** The employer check: "check company" looks the employer up in official registers. */
   employerCheck: { enabled: boolean };
   /** The visa check: "check visa" in the chat, and /api/v1/visa/* when API keys are set. */
@@ -287,6 +293,7 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
       maxBytes: e.VOICE_MAX_MB * 1024 * 1024,
       maxSeconds: e.VOICE_MAX_SECONDS,
     },
+    feedback: { every: e.FEEDBACK_EVERY },
     employerCheck: { enabled: e.EMPLOYER_CHECK },
     visaCheck: { enabled: e.VISA_CHECK },
     verifyApi: { keys: e.VERIFY_API_KEYS, perMinute: e.VERIFY_API_PER_MINUTE, perDay: e.VERIFY_API_PER_DAY },
