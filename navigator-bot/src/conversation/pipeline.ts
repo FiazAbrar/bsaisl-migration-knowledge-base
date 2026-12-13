@@ -27,6 +27,7 @@ import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
 import { type Abilities, bilingual, detectLang, type Lang, MESSAGES } from "./i18n.ts";
+import { languageAsked, onlyAsksLanguage } from "./language.ts";
 import { charCount, cleanText, maskPersonal } from "./safeguards.ts";
 import type { VisaFlow } from "./visa-flow.ts";
 
@@ -93,12 +94,19 @@ export class Conversation {
   }
 
   /**
-   * The language of the fixed texts. AI answers are always in Bangla (prompts/system.md, Language), so the
-   * texts around them are too: a person who taps "Saudi Arabia" or writes Banglish shouldn't get an English
+   * The reply's language. English if the person asked for it (`chosen`, kept in users.reply_lang; see
+   * conversation/language.ts). Otherwise AI answers are in Bangla (prompts/system.md, Language), and so are
+   * the texts around them: a person who taps "Saudi Arabia" or writes Banglish shouldn't get an English
    * privacy notice. Test mode follows the message's script, because its replies quote the English guides.
    */
-  replyLang(text: string): Lang {
+  replyLang(text: string, chosen?: string | null): Lang {
+    if (chosen === "en") return "en";
     return this.deps.answerer.mode === "ai" ? "bn" : detectLang(text);
+  }
+
+  /** The language this person chose earlier, if any. */
+  private async chosenLang(userKey: string): Promise<string | null | undefined> {
+    return (await this.deps.store.get(userKey))?.replyLang;
   }
 
   async handle(msg: IncomingMessage, opts: HandleOptions = {}): Promise<Reply | null> {
@@ -126,7 +134,7 @@ export class Conversation {
     opts: HandleOptions,
   ): Promise<Reply | null> {
     const typed = cleanText(msg.text ?? "");
-    const lang = this.replyLang(typed);
+    const lang = this.replyLang(typed, await this.chosenLang(msg.userKey));
     if (charCount(typed) > MAX_CHARS) return { text: MESSAGES[lang].tooLong, lang };
     const decision = await this.deps.guard.check(msg.channel, msg.userKey, msg.ipKey);
     if (!decision.ok)
@@ -156,7 +164,9 @@ export class Conversation {
     opts: HandleOptions,
     voice?: { lang: Lang; echo?: false },
   ): Promise<Reply | null> {
-    const lang = this.replyLang(text);
+    // "English please" or "বাংলায় বলুন" sets the language from this message on.
+    const asked = languageAsked(text);
+    const lang = asked ?? this.replyLang(text, await this.chosenLang(msg.userKey));
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
     const out = <R extends Reply | null>(reply: R, shown: string): R =>
@@ -187,6 +197,19 @@ export class Conversation {
       return out({ text: reply, lang, ...(menu ? { buttons: menu } : {}) }, text);
     }
 
+    if (asked && onlyAsksLanguage(text)) {
+      const decision = await guard.command(msg.channel, msg.userKey);
+      if (!decision.ok)
+        return out(decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null, text);
+      const { isNew } = await store.touch(msg.userKey);
+      await store.setReplyLang(msg.userKey, asked === "en" ? "en" : null);
+      await store.addTurn(msg.userKey, "user", text);
+      await store.addTurn(msg.userKey, "bot", m.langSet);
+      const reply = [m.langSet, isNew ? m.privacy(this.deps.privacyLink) : ""].filter(Boolean).join("\n\n");
+      const menu = this.menu(msg);
+      return out({ text: reply, lang, ...(menu ? { buttons: menu } : {}) }, text);
+    }
+
     if (!voice) {
       if (charCount(text) > MAX_CHARS) return { text: m.tooLong, lang };
       const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
@@ -195,6 +218,8 @@ export class Conversation {
     }
 
     const { user, isNew } = await store.touch(msg.userKey);
+    if (asked && (asked === "en") !== (user.replyLang === "en"))
+      await store.setReplyLang(msg.userKey, asked === "en" ? "en" : null);
     const visa = this.deps.visaFlow;
     if (visa?.wants(text, user)) {
       const { text: visaText, masked: visaMasked } = maskPersonal(text, visa.keepSpans(text, user));
@@ -349,7 +374,7 @@ export class Conversation {
   ): Promise<Reply | null> {
     const flow = this.deps.docFlow;
     const caption = cleanText(msg.text ?? "");
-    const lang = this.replyLang(caption);
+    const lang = this.replyLang(caption, await this.chosenLang(msg.userKey));
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
     if (charCount(caption) > MAX_CHARS) return { text: m.tooLong, lang };

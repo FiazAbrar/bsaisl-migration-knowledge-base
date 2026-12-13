@@ -139,6 +139,53 @@ describe("Conversation", () => {
     await conversation(costly).handle(msg("Malaysia visa"));
     expect((await guard.spending()).whatsapp.spentUsd).toBeCloseTo(before + 0.25);
   });
+
+  it("answers in English once asked, until asked for Bangla", async () => {
+    const langs: string[] = [];
+    const ai: Answerer = {
+      mode: "ai",
+      answer: async (input) => {
+        langs.push(input.lang);
+        return { text: "answer" };
+      },
+    };
+    const c = conversation(ai);
+    const set = await c.handle(msg("English please"));
+    expect(set?.lang).toBe("en");
+    expect(set?.text).toContain(MESSAGES.en.langSet);
+    expect(langs).toEqual([]); // a bare request isn't sent to the AI
+    expect((await store.get(user))?.replyLang).toBe("en");
+
+    // From now on: English answers and English fixed texts, even for a message in Bangla.
+    expect((await c.handle(msg("মালয়েশিয়া ভিসা")))?.lang).toBe("en");
+    expect((await c.handle(msg("help")))?.text).toContain("Some ways to use me");
+    expect(langs).toEqual(["en"]);
+
+    const back = await c.handle(msg("বাংলায় বলুন"));
+    expect(back?.text).toBe(MESSAGES.bn.langSet);
+    expect((await store.get(user))?.replyLang).toBeNull();
+    await c.handle(msg("Malaysia visa"));
+    expect(langs).toEqual(["en", "bn"]);
+  });
+
+  it("answers a question that also asks for English, in English", async () => {
+    const langs: string[] = [];
+    const ai: Answerer = {
+      mode: "ai",
+      answer: async (input) => {
+        langs.push(input.lang);
+        return { text: "answer" };
+      },
+    };
+    const reply = await conversation(ai).handle(msg("Saudi visa cost? English please"));
+    expect(reply?.text).toContain("answer");
+    expect(langs).toEqual(["en"]);
+    expect((await store.get(user))?.replyLang).toBe("en");
+    // A question about English changes nothing.
+    await conversation(ai).handle(msg("বাংলায় বলুন"));
+    await conversation(ai).handle(msg("Do I need an English test for Korea?"));
+    expect(langs).toEqual(["en", "bn"]);
+  });
 });
 
 describe("buildContext", () => {

@@ -145,7 +145,20 @@ langBtn.addEventListener("click", () => {
     // not saved; still applies to this visit
   }
   applyLang();
+  langPending = true;
+  void syncLang();
 });
+
+// Answers follow the page's language button. The choice is sent when it changes and again after "New chat"
+// or "Delete my data" (which clear it on the server); if there is no chat yet, before the first message.
+let langPending = false;
+
+/** Tells the bot which language to answer in (POST /api/lang), once. A failure tries again next message. */
+async function syncLang(): Promise<void> {
+  if (!langPending) return;
+  const res = await post("/api/lang", { lang }).catch(() => null);
+  if (res?.ok) langPending = false;
+}
 
 // ---------- colour theme: follow the phone, light or dark ----------
 
@@ -835,6 +848,9 @@ function ensureSession(force = false): Promise<void> {
     }
     const res = await post("/api/session", { turnstile_token: token });
     if (!res.ok) throw new HttpError(res.status, await readJson(res));
+    // A new chat starts in Bangla: tell it if the page is in English.
+    if (lang === "en") langPending = true;
+    await syncLang();
   })();
   sessionPromise.catch(() => {
     sessionPromise = null;
@@ -914,6 +930,7 @@ async function send(
       text,
       file ? { mediaType: file.mediaType, url: await dataUrl(file.blob), filename: file.name } : undefined,
     );
+    if (!silent) await syncLang();
     let res = await post("/api/chat", body);
     if (res.status === 401 && !noNewSession) {
       await ensureSession(true);
@@ -965,6 +982,7 @@ newChatBtn.addEventListener("click", async () => {
   if (busy) return;
   closeMenu(false);
   await send("reset", { silent: true, noNewSession: true }); // clears the server-side memory, if any
+  if (lang === "en") langPending = true;
   conversationId = newId();
   currentSlug = null;
   setStatus("");
@@ -976,7 +994,10 @@ newChatBtn.addEventListener("click", async () => {
 
 forgetBtn.addEventListener("click", () => {
   if (busy) return;
-  if (window.confirm(t("confirmForget"))) void send(t("forgetCommand"));
+  if (window.confirm(t("confirmForget")))
+    void send(t("forgetCommand")).then(() => {
+      if (lang === "en") langPending = true;
+    });
 });
 
 // ---------- start ----------

@@ -23,6 +23,14 @@ const SHARED_BN: Record<string, string> = {
 };
 const COUNTRY_BN = new Map(DISPLAY.map(([slug, , bn]) => [slug, bn]));
 
+const COUNTRY_EN = new Map(DISPLAY.map(([slug, en]) => [slug, en]));
+
+/** "BRAC Saudi Arabia guide" for a guide id: for a reply in English. */
+export function guideNameEn(kb: KnowledgeBase, slug: string): string {
+  const title = kb.guide(slug)?.title ?? slug;
+  return `BRAC ${COUNTRY_EN.get(slug) ?? (title.split(":")[0] ?? title).trim()} guide`;
+}
+
 /** "BRAC সৌদি আরব গাইড" for a guide id; the English title if no Bangla name is known. */
 export function guideNameBn(kb: KnowledgeBase, slug: string): string {
   const name = COUNTRY_BN.get(slug) ?? SHARED_BN[slug] ?? kb.guide(slug)?.title ?? slug;
@@ -36,7 +44,12 @@ const ID_LINE = /^[ \t]*\**[ \t]*(?:সূত্র|Source)[ \t]*:?[ \t]*\**[ \t
  * Replaces the model's "সূত্র: [ids]" line with names. Ids it never opened (`opened`) are dropped; if none is
  * left, so is the line. A source line written another way is left as it is.
  */
-export function withSourceNames(text: string, kb: KnowledgeBase, opened: readonly number[]): string {
+export function withSourceNames(
+  text: string,
+  kb: KnowledgeBase,
+  opened: readonly number[],
+  lang: "en" | "bn" = "bn",
+): string {
   const m = ID_LINE.exec(text);
   if (!m) return text;
   const ids = [...new Set([...(m[1] ?? "").matchAll(/\d+/g)].map((d) => Number(d[0])))]
@@ -51,7 +64,8 @@ export function withSourceNames(text: string, kb: KnowledgeBase, opened: readonl
     if (!list.includes(path)) list.push(path);
     byGuide.set(s.slug, list);
   }
-  const named = [...byGuide].map(([slug, paths]) => `${guideNameBn(kb, slug)} › ${paths.join("; ")}`);
-  const line = named.length > 0 ? `*সূত্র:* ${named.join(" | ")}` : "";
+  const guide = lang === "en" ? guideNameEn : guideNameBn;
+  const named = [...byGuide].map(([slug, paths]) => `${guide(kb, slug)} › ${paths.join("; ")}`);
+  const line = named.length > 0 ? `*${lang === "en" ? "Source" : "সূত্র"}:* ${named.join(" | ")}` : "";
   return `${text.slice(0, m.index)}${line}${text.slice(m.index + m[0].length)}`.trimEnd();
 }

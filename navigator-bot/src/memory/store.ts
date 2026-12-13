@@ -35,6 +35,8 @@ export interface UserRecord {
   summarisedTo: number;
   /** Where the person is in an employer check, or null. */
   checkFlow: Record<string, unknown> | null;
+  /** "en" when the person asked for English answers; null or absent means Bangla. */
+  replyLang?: string | null;
   createdAt: Date;
   lastSeen: Date;
 }
@@ -70,6 +72,7 @@ export class MemoryStore {
         summary: users.summary,
         summarisedTo: users.summarisedTo,
         checkFlow: users.checkFlow,
+        replyLang: users.replyLang,
         createdAt: users.createdAt,
         lastSeen: users.lastSeen,
         // Postgres: xmax is 0 on a freshly inserted row and set when an existing row was updated.
@@ -88,6 +91,11 @@ export class MemoryStore {
 
   async setCountry(key: string, slug: string): Promise<void> {
     await this.db.update(users).set({ country: slug }).where(eq(users.userKey, key));
+  }
+
+  /** "en" for answers in English; null for Bangla (the default). */
+  async setReplyLang(key: string, lang: "en" | null): Promise<void> {
+    await this.db.update(users).set({ replyLang: lang }).where(eq(users.userKey, key));
   }
 
   async setProfile(key: string, profile: Record<string, unknown>): Promise<void> {

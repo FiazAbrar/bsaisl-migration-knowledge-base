@@ -6,6 +6,7 @@
  *   GET  /                the web chat page                   GET  /privacy   the privacy notice
  *   GET  /api/config      what the page needs to start        POST /api/session  bot check → session cookie
  *   POST /api/chat        one web message (AI SDK stream)     GET  /api/me    the guide this chat is about
+ *   POST /api/lang        answers in English or Bangla, from the page's language button
  *   POST /api/rate        👍/👎 on this chat's latest answer
  */
 import { existsSync } from "node:fs";
@@ -268,6 +269,26 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
         const latest = (await store.recentTurns(key, 4)).filter((t) => t.role === "bot").at(-1);
         const stored = latest ? await store.rate(key, latest.id, rating) : false;
         return c.json({ ok: stored });
+      },
+    );
+
+    // The page's English/বাংলা button: answers follow it, as if the person had written "English" or "Bangla".
+    app.post(
+      "/api/lang",
+      bodyLimit({ maxSize: RATE_BODY_MAX, onError: (c) => c.json({ error: "too_large" }, 413) }),
+      async (c) => {
+        if (forbidden(c)) return c.json({ error: "forbidden" }, 403);
+        const sid = sessionOf(c);
+        if (!sid) return c.json({ error: "no_session" }, 401);
+        const body = (await c.req.json().catch(() => null)) as { lang?: unknown } | null;
+        const lang = body?.lang;
+        if (lang !== "en" && lang !== "bn") return c.json({ error: "bad_lang" }, 400);
+        const key = userKey(`web:${sid}`, config.userHashSecret);
+        const decision = await guard.command("web", key);
+        if (!decision.ok) return c.json({ error: "busy" }, 429);
+        await store.touch(key);
+        await store.setReplyLang(key, lang === "en" ? "en" : null);
+        return c.json({ ok: true });
       },
     );
 

@@ -28,6 +28,8 @@ export const users = pgTable("users", {
   summarisedTo: bigint("summarised_to", { mode: "number" }).notNull().default(0),
   /** Where the person is in an employer check (src/conversation/check-flow.ts), or null. */
   checkFlow: jsonb("check_flow").$type<Record<string, unknown> | null>(),
+  /** "en" when the person asked for answers in English; null means Bangla, the default. */
+  replyLang: text("reply_lang"),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   lastSeen: timestamp("last_seen", { withTimezone: true }).notNull().defaultNow(),
 });

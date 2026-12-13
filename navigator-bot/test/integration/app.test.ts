@@ -273,6 +273,17 @@ describe("web chat", () => {
     expect(await (await rate(JSON.stringify({ rating: "up" }))).json()).toEqual({ ok: true });
     expect((await rate(JSON.stringify({ rating: "great" }))).status).toBe(400);
     expect((await rate(JSON.stringify({ rating: "up" }), {})).status).toBe(401);
+
+    // The page's language button sets the answers' language.
+    const setLang = (body: string, headers: Record<string, string> = { cookie }) =>
+      app.http.request("/api/lang", {
+        method: "POST",
+        body,
+        headers: { "content-type": "application/json", ...headers },
+      });
+    expect(await (await setLang(JSON.stringify({ lang: "en" }))).json()).toEqual({ ok: true });
+    expect((await setLang(JSON.stringify({ lang: "fr" }))).status).toBe(400);
+    expect((await setLang(JSON.stringify({ lang: "en" }), {})).status).toBe(401);
   });
 
   it("says files aren't read on the web when document reading is off", async () => {

@@ -42,6 +42,9 @@ Every channel goes through the same steps (`src/conversation/pipeline.ts`):
    text" in Bangla and English.
 2. Commands: `help` (examples of what to ask, with buttons for the company and visa checks on WhatsApp and
    Telegram), `reset`, `delete my data` (also in Bangla, and `/start`, `/help`, `/reset`, `/delete` on Telegram).
+   **Language:** answers are in Bangla unless the person asks for English ("English please", "reply in English",
+   "english e bolen", "ইংরেজিতে বলুন"); the choice is kept (`users.reply_lang`) until they ask for Bangla or reset.
+   A question about English ("do I need an English test?") changes nothing (`src/conversation/language.ts`).
 3. Typed messages over 500 characters are refused (each voice note's transcript may be up to 2,000, and up to
    3 notes are joined); then the abuse limits (`src/guard/guard.ts`).
 4. Phone, NID, passport and card numbers are removed before anything is stored or sent to the AI.
@@ -224,6 +227,7 @@ over the AI SDK's message stream protocol (`src/server.ts` → Chat SDK's web ad
   "Send a photo of a paper") takes a photo or PDF: the page redraws a photo at most 1600 pixels wide as JPEG to
   save data, shows it in a chip with ✕, and sends it inside the message as a data URL, up to `DOC_MAX_MB`
   (shown only when document reading is on). The server reads it in memory with the same check as WhatsApp.
+- **Language button.** English/বাংলা switches the page and the answers (`POST /api/lang`), also after "New chat".
 - **Under each answer:** copy, "Send on WhatsApp" (opens WhatsApp with the answer and the page address), and on
   the latest factual answer 👍/👎 (`POST /api/rate`), stored like a WhatsApp rating.
 - **Turn it off** with `WEB_CHAT=off`.

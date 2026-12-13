@@ -35,6 +35,8 @@ function sharedContents(kb: KnowledgeBase): string {
 }
 
 export interface PromptContext {
+  /** "en" when the person asked for answers in English (conversation/language.ts); Bangla otherwise. */
+  lang?: "en" | "bn";
   context: ConversationContext;
   country: string | undefined;
   channel: string;
@@ -73,6 +75,10 @@ export function systemPromptParts(
 
   const memory: string[] = [];
   memory.push(`Channel: ${ctx.channel}.`);
+  if (ctx.lang === "en")
+    memory.push(
+      "Reply language: English. This person asked for answers in English: reply in plain, simple English (short sentences, everyday words), not Bangla.",
+    );
   if (ctx.country) memory.push(`Guide chosen in this conversation: ${ctx.country}.`);
   const card = profileCard(ctx.context.profile);
   if (card)

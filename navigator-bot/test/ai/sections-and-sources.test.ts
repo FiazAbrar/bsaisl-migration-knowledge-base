@@ -88,6 +88,13 @@ describe("source line", () => {
     );
   });
 
+  it("names the guide in English for a reply in English", () => {
+    const open = idOf("saudi-arabia", "Background > Is it open now?");
+    expect(withSourceNames(`It is open.\n\nSource: [${open}]`, kb, [open], "en")).toBe(
+      "It is open.\n\n*Source:* BRAC Saudi Arabia guide › Background › Is it open now?",
+    );
+  });
+
   it("keeps sections of one guide together and separates guides", () => {
     const open = idOf("saudi-arabia", "Background > Is it open now?");
     const step = idOf("saudi-arabia", "Work visa > Step 1: Find a job");
@@ -127,7 +134,7 @@ describe("AiAnswerer safeguards", () => {
     channel: "whatsapp" as const,
     userKey: "u",
     text,
-    lang: "en" as const,
+    lang: "bn" as const,
     country: "saudi-arabia",
     kb,
     context: { profile: {}, summary: "", turns: [], overflow: undefined },

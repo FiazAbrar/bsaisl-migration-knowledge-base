@@ -18,6 +18,18 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-13 · Bot: answers in English when the person asks for it · agent for Angkon-Dutta-Joy
+
+- **Why:** the bot answered only in Bangla, even to someone who asked for English. Decision (Angkon, 13 Dec): Bangla by default; English only when the person asks.
+- **Done:**
+  - `src/conversation/language.ts` hears a request for English or Bangla in English, Banglish and Bangla ("English please", "reply in English", "can you speak English?", "english e bolen", "ইংরেজিতে বলুন", "বাংলায় বলুন", "Bangla") and leaves questions about English alone ("do I need an English test?", "ইংরেজি বলতে পারি না…"). A bare request gets a one-line confirmation without an AI call; a request inside a question is answered in the new language.
+  - The choice is kept per person in a new column, `users.reply_lang` (migration `drizzle/0004_reply_lang.sql`, applied at start-up), until they ask for Bangla, reset or delete their data. While it is English: the AI gets "Reply language: English" in the conversation part of the prompt (the cached fixed part stays the same for everyone), the source line reads "Source: BRAC Saudi Arabia guide › …", "(news report)" stays in English, and every fixed text (help, privacy, checks) is in English.
+  - `prompts/system.md`: the Language rule allows that one exception. Help texts mention **English** / **Bangla**.
+  - Website: the English/বাংলা button also switches the answers (`POST /api/lang`), sent when it changes and again after "New chat" or "Delete my data".
+  - Evals: questions are now asked as the bot would get them (Bangla unless the question asks for English); before, every question in Latin letters, Banglish included, was marked English, which made no difference until now.
+- **Checked by:** tsc, biome, 608 tests (new: 27 request and non-request messages; English kept across messages and Bangla restored; a question with "English please" answered in English; English source line; "(news report)" kept; the prompt line only when asked; `/api/lang` accepted, refused and without a session). Local copy in the browser pane (temporary database, real AI, about $0.15): "English please" → the English confirmation; "saudi jete koto taka lage?" → an English answer with an English source line and "(news report)" markers; the page set to English then "New chat" → "qatar jete ki ki lage?" answered in English; the page back to Bangla → the next answer in Bangla. Found and fixed during that test: the language button did nothing after a page reload.
+- **Open:** the eval has no English-request questions yet; English answers are not judged.
+
 ## 2026-12-13 · Web chat: photo and PDF upload, company and visa check buttons, share to WhatsApp, 👍/👎 · agent for Angkon-Dutta-Joy
 
 - **Why:** the website had no file upload, no way into the company and visa checks, and no rating or sharing. A research pass over open-source chat UIs (Vercel's chatbot, Open WebUI, LibreChat) and migrant-worker products (Just Good Work, Shuvayatra, Golden Dreams, Jugalbandi) picked these as the most useful for low effort; voice input and read-aloud are left for a second batch.

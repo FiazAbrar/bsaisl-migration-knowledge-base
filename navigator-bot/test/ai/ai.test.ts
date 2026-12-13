@@ -117,6 +117,14 @@ describe("helpers", () => {
       "ফেরত পাঠানো হয় (খবর অনুযায়ী)। আগে (2021 সালের খবর অনুযায়ী)",
     );
   });
+  it("keeps the news marker in English in a reply in English", () => {
+    expect(tidyAnswer("Brokers charge more (news report).", "en")).toBe("Brokers charge more (news report).");
+  });
+  it("tells the AI to answer in English only when the person asked", () => {
+    const ctx = { context: emptyContext, country: undefined, channel: "whatsapp" };
+    expect(systemPrompt(kb, { ...ctx, lang: "en" })).toContain("Reply language: English.");
+    expect(systemPrompt(kb, ctx)).not.toContain("Reply language: English.");
+  });
   it("reads OpenRouter's reported cost", () => {
     expect(costOf({ openrouter: { usage: { cost: 0.0123 } } })).toBe(0.0123);
     expect(costOf(undefined)).toBe(0);

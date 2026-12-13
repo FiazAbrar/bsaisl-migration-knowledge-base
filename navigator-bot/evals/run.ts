@@ -39,6 +39,7 @@ import { openRouterModel } from "../src/ai/factory.ts";
 import { usePromptFile } from "../src/ai/prompt.ts";
 import { BOT_ROOT, config } from "../src/config.ts";
 import { closestSections } from "../src/conversation/answerer.ts";
+import { languageAsked } from "../src/conversation/language.ts";
 import { KnowledgeBase } from "../src/kb/index.ts";
 import { type CodeChecks, codeChecks, MAX_WORDS } from "./checks.ts";
 
@@ -416,7 +417,8 @@ async function aiRun(
             channel: "whatsapp",
             userKey: "eval",
             text: q.question,
-            lang: /[ঀ-৿]/.test(q.question) ? "bn" : "en",
+            // As the bot: Bangla unless the question asks for English (src/conversation/language.ts).
+            lang: languageAsked(q.question) ?? "bn",
             country: q.country || kb.countries.detect(q.question),
             kb,
             context: { profile: {}, summary: "", turns: [], overflow: undefined },

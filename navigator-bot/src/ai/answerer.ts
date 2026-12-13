@@ -58,9 +58,13 @@ export function banglaNewsMarkers(text: string): string {
     .replace(/\(news report\)/gi, "(খবর অনুযায়ী)");
 }
 
-/** The final reply: English digits, news markers in Bangla, WhatsApp bold as Markdown bold, no stray blank lines. */
-export function tidyAnswer(text: string): string {
-  return toMarkdownBold(banglaNewsMarkers(englishDigits(text.trim()))).replace(/\n{3,}/g, "\n\n");
+/**
+ * The final reply: English digits, news markers in Bangla (an English reply keeps "(news report)"), WhatsApp
+ * bold as Markdown bold, no stray blank lines.
+ */
+export function tidyAnswer(text: string, lang: "en" | "bn" = "bn"): string {
+  const digits = englishDigits(text.trim());
+  return toMarkdownBold(lang === "en" ? digits : banglaNewsMarkers(digits)).replace(/\n{3,}/g, "\n\n");
 }
 
 const CACHE_5M = { openrouter: { cacheControl: { type: "ephemeral" } } };
@@ -105,6 +109,7 @@ export class AiAnswerer implements Answerer {
   async answer(input: AnswerInput): Promise<Answer> {
     const session: ToolSession = { seen: [], sections: [], ids: [] };
     const parts = systemPromptParts(input.kb, {
+      lang: input.lang,
       context: input.context,
       country: input.country,
       channel: input.channel,
@@ -189,7 +194,7 @@ export class AiAnswerer implements Answerer {
       text = retry.text;
     }
     return {
-      text: tidyAnswer(withSourceNames(text, input.kb, session.ids)),
+      text: tidyAnswer(withSourceNames(text, input.kb, session.ids, input.lang), input.lang),
       costUsd: cost,
       trace: {
         seen: session.seen,

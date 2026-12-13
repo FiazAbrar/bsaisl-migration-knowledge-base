@@ -45,6 +45,8 @@ interface Messages {
   privacy: (link: string | undefined) => string;
   deleted: string;
   reset: string;
+  /** After "English please" or "বাংলায় বলুন" (conversation/language.ts), in the language now chosen. */
+  langSet: string;
   whichCountry: (countries: string) => string;
   testMode: string;
   guideChosen: (guide: string) => string;
@@ -89,7 +91,7 @@ export const MESSAGES: Record<Lang, Messages> = {
         can.files ? "• Send a **photo or PDF** of a job offer, contract or visa, and I'll check it." : "",
         can.voice ? "• Send your question as a **voice message**." : "",
         "Say the country, the job, and whether you are a man or a woman: the answer will fit you better.",
-        "Start over: **reset**. Erase your data: **delete my data**.",
+        "Answers in Bangla: **Bangla**. Start over: **reset**. Erase your data: **delete my data**.",
         HELP_LINE.en,
       ]
         .filter(Boolean)
@@ -104,6 +106,7 @@ export const MESSAGES: Record<Lang, Messages> = {
       `Send **delete my data** at any time to erase everything.${link ? ` More: ${link}` : ""}`,
     deleted: "Your conversation history with this bot has been deleted.",
     reset: "OK, let's start again. Which country are you asking about?",
+    langSet: "OK, I'll answer in English from now on. To switch back to Bangla, send **Bangla**.",
     whichCountry: (countries) => `Which country are you asking about? I have guides for: ${countries}.`,
     testMode: "(Test mode: AI answers are not connected yet.)",
     guideChosen: (guide) => `OK, the **${guide}** guide. What would you like to know?`,
@@ -153,7 +156,7 @@ export const MESSAGES: Record<Lang, Messages> = {
         can.files ? "• চাকরির অফার, চুক্তি বা ভিসার **ছবি বা PDF** পাঠান, আমি সেটা যাচাই করব।" : "",
         can.voice ? "• **ভয়েস মেসেজে** প্রশ্ন বলতে পারেন।" : "",
         "কোন দেশ, কী কাজ, আর আপনি নারী না পুরুষ, লিখলে উত্তর আপনার সঙ্গে বেশি মিলবে।",
-        "নতুন করে শুরু: **reset**। সব তথ্য মুছতে: **আমার তথ্য মুছে দিন**।",
+        "উত্তর ইংরেজিতে চাইলে: **English**। নতুন করে শুরু: **reset**। সব তথ্য মুছতে: **আমার তথ্য মুছে দিন**।",
         HELP_LINE.bn,
       ]
         .filter(Boolean)
@@ -168,6 +171,7 @@ export const MESSAGES: Record<Lang, Messages> = {
       `সব মুছতে যেকোনো সময় **আমার তথ্য মুছে দিন** লিখুন।${link ? ` বিস্তারিত: ${link}` : ""}`,
     deleted: "এই বটের সঙ্গে আপনার কথোপকথন ও তথ্য মুছে ফেলা হয়েছে।",
     reset: "ঠিক আছে, নতুন করে শুরু করি। কোন দেশ নিয়ে জানতে চান?",
+    langSet: "ঠিক আছে, এখন থেকে বাংলায় উত্তর দেব। ইংরেজিতে চাইলে **English** লিখুন।",
     whichCountry: (countries) => `কোন দেশ নিয়ে জানতে চান? যেসব দেশের গাইড আছে: ${countries}।`,
     testMode: "(পরীক্ষামূলক: এআই উত্তর এখনো চালু হয়নি।)",
     guideChosen: (guide) => `ঠিক আছে, **${guide}** গাইড। কী জানতে চান?`,
