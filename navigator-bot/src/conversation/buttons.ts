@@ -28,8 +28,31 @@ const TRAILING =
   /(?:\s*(?:জানতে|দেখতে|জানার জন্য|এর জন্য|-এর জন্য|জন্য|লিখুন|লিখে পাঠান|পাঠান|চাইলে|reply|send|type|for))+$/iu;
 const EDGE_PUNCTUATION = /^[\s,،।:;.\-–]+|[\s,،।:;.\-–]+$/g;
 
+/** Where one choice's words end: a comma, a full stop or question mark, or "and" between choices. */
+const CLAUSE_BREAK = /[,،।;?!\n]|\s(?:আর|এবং|and)\s/u;
+/** Words that tie a digit to its choice: "**1** লিখলে মেডিকেল", "**1** for the medical", "**1** = ভিসা". */
+const TIE = /^\s*(?:লিখলে|লিখুন|লিখে পাঠান|চাপলে|চাপুন|পাঠালে|দিলে|for|=|-|–|:)\s*/iu;
+const firstClause = (s: string) => s.split(CLAUSE_BREAK)[0] ?? "";
+/** Words that only point at the words before them ("…চলে, তা জানতে **1**") or join choices: not a name. */
+const POINTER = /^(?:তা|তাহলে|তা হলে|উত্তরে|এটা|সেটা|এ বিষয়ে|বা|অথবা|or|and|then)$/iu;
+
+/** The words naming a choice before its digit: the last clause, or the one before it when that is "তা". */
+function lastClause(s: string): string {
+  const parts = s.split(/(,|،)|[।;?!\n]|\s(?:আর|এবং|and)\s/u);
+  const clauses = parts.filter((p) => p !== undefined && p !== "," && p !== "،");
+  const last = clauses.at(-1) ?? "";
+  if (!POINTER.test(clean(last))) return last;
+  // "…চলে, তা জানতে": the clause before the comma names it; after a question or full stop, nothing does.
+  const commaBefore = parts.at(-2) === "," || parts.at(-2) === "،";
+  return commaBefore ? (clauses.at(-2) ?? "") : "";
+}
+
 function clean(s: string): string {
-  const bare = s.replace(/[*_"“”]/g, "").replace(EDGE_PUNCTUATION, "");
+  const bare = s
+    .replace(/\([^)]*\)?/g, " ")
+    .replace(/[*_"“”]/g, "")
+    .replace(/\s+/g, " ")
+    .replace(EDGE_PUNCTUATION, "");
   return bare.replace(LEADING, "").replace(TRAILING, "").replace(EDGE_PUNCTUATION, "").trim();
 }
 
@@ -37,7 +60,9 @@ function clean(s: string): string {
 export function choiceLabel(digit: string, phrase: string): string {
   const prefix = `${digit}. `;
   let label = "";
-  for (const word of clean(phrase).split(/\s+/).filter(Boolean)) {
+  const words = clean(phrase);
+  if (POINTER.test(words)) return digit;
+  for (const word of words.split(/\s+/).filter(Boolean)) {
     const next = label ? `${label} ${word}` : word;
     if (prefix.length + next.length > MAX_LABEL) break;
     label = next;
@@ -59,17 +84,21 @@ export function followUpChoices(text: string): Choice[] {
   const digits = marks.map((m) => m[2]);
   if (digits.length < 2 || digits.some((d, i) => d !== String(i + 1))) return [];
   return marks.map((m, i) => {
-    const start = i === 0 ? 0 : (marks[i - 1]?.index ?? 0) + (marks[i - 1]?.[0].length ?? 0);
-    // The words naming a choice come before its digit ("…জানতে **1** লিখুন"), after the last comma.
-    const before =
-      last
-        .slice(start, m.index)
-        .split(/[,،।;\n]/)
-        .at(-1) ?? "";
-    // …or after it ("লিখুন: **1** মেডিকেল, **2** ভিসা").
-    const after = last.slice((m.index ?? 0) + m[0].length).split(/[,،।;\n]|\*{1,2}[1-3]/)[0] ?? "";
     const digit = m[2] ?? String(i + 1);
-    const fromBefore = choiceLabel(digit, before);
+    const start = i === 0 ? 0 : (marks[i - 1]?.index ?? 0) + (marks[i - 1]?.[0].length ?? 0);
+    // The words after the digit name the choice when they come with it ("**1** লিখলে মেডিকেল",
+    // "লিখুন: **1** মেডিকেল"); "…জানতে **1** লিখুন" leaves only filler there, so the words before it count.
+    const rest = last.slice((m.index ?? 0) + m[0].length).split(/\*{1,2}[1-3]|_{1,2}[1-3]/)[0] ?? "";
+    // "**1** (কোম্পানির কাজ)" or "**1** লিখুন (কোম্পানি বদলের ধাপ)": the brackets name it.
+    const bracketed = /^\s*(?:লিখুন|লিখলে)?\s*\(([^)]+)\)/u.exec(rest)?.[1];
+    if (bracketed) {
+      const label = choiceLabel(digit, bracketed);
+      if (label !== digit) return { digit, label };
+    }
+    const after = firstClause(rest);
+    const tied = TIE.test(after) ? choiceLabel(digit, after.replace(TIE, "")) : digit;
+    if (tied !== digit) return { digit, label: tied };
+    const fromBefore = choiceLabel(digit, lastClause(last.slice(start, m.index)));
     return { digit, label: fromBefore !== digit ? fromBefore : choiceLabel(digit, after) };
   });
 }

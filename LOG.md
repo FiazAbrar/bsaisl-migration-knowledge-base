@@ -39,7 +39,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
   - The rule was reverted.
   - These questions miss points because 4-5 required points don't fit in 180 words, not because the bot ignores them. Real users' ratings will show whether longer answers are needed.
   - Also found: Banglish questions open the right sections; their low pass rate comes from being mostly problem questions.
-- **Open:** a live WhatsApp test of both button types after deploy; the first weekly review once ratings come in.
+- **Live test** (13 Dec, after deploy, signed test webhooks from the test number):
+  - a question got an answer with choices, stored with its turn;
+  - a tap on "1" was answered as the typed digit (the medical step);
+  - a "no" tap was stored in `feedback`, and a tap on someone else's answer was refused.
+  - One live answer wrote its choices as "**1** লিখলে মেডিকেল", which gave wrong labels. The parser now also reads choices named after the digit, in brackets, or before "তা", and shows the digit alone when nothing names a choice.
+  - Over the 398 answers from the day's eval runs, 147 offered choices, and no label is a stray word any more.
+  - The test left one "no" rating on a test answer in the live table; it goes with that answer after 90 days.
+- **Open:** how the buttons look on the test phone (checked by the user); the first weekly review once ratings come in.
 
 ## 2026-12-12 · Bot answer quality: fairer eval, news markers, code-built source line, zero-retention routes, model tests · agent for Angkon-Dutta-Joy
 

@@ -35,6 +35,39 @@ describe("followUpChoices", () => {
     ]);
   });
 
+  it("reads '**1** লিখলে মেডিকেল' after a question, and choices joined by 'আর'", () => {
+    const live = "কোন ধাপ বিস্তারিত জানতে চান? **1** লিখলে মেডিকেল, **2** লিখলে ভিসা যাচাই।";
+    expect(followUpChoices(live).map((c) => c.label)).toEqual(["1. মেডিকেল", "2. ভিসা যাচাই"]);
+    const joined = "মেডিকেল জানতে **1** লিখুন আর ভিসা জানতে **2** লিখুন।";
+    expect(followUpChoices(joined).map((c) => c.label)).toEqual(["1. মেডিকেল", "2. ভিসা"]);
+    const unfit = "আনফিট বা বাড়তি টাকা চাইলে কী করবেন জানতে **1** লিখুন, পরের ধাপ (ভিসা যাচাই) জানতে **2**।";
+    expect(followUpChoices(unfit).map((c) => c.label)).toEqual(["1. আনফিট বা বাড়তি", "2. পরের ধাপ"]);
+  });
+
+  it("doesn't take the next choice's words for a choice offered with 'বা'", () => {
+    expect(followUpChoices("মেডিকেল জানতে **1** বা ভিসা জানতে **2** লিখুন।").map((c) => c.label)).toEqual([
+      "1. মেডিকেল",
+      "2. ভিসা",
+    ]);
+  });
+
+  it("reads choices named in brackets, or before 'তা', and shows the digit alone when nothing names it", () => {
+    const labels = (t: string) => followUpChoices(t).map((c) => c.label);
+    expect(labels("উত্তরে লিখুন **1** (কোম্পানির কাজ) বা **2** (বাসার কাজ)।")).toEqual(["1. কোম্পানির কাজ", "2. বাসার কাজ"]);
+    expect(labels("আরও জানতে **1** লিখুন (কোম্পানি বদলানোর ধাপ), অথবা **2** (পলাতক রিপোর্ট হলে কী করবেন)।")).toEqual([
+      "1. কোম্পানি বদলানোর",
+      "2. পলাতক রিপোর্ট হলে",
+    ]);
+    expect(labels("ঘটনাটা কীভাবে চলে, তা জানতে **1** লিখুন। আপনার খরচ কত পড়বে, তা জানতে **2** লিখুন।")).toEqual([
+      "1. ঘটনাটা কীভাবে চলে",
+      "2. আপনার খরচ কত",
+    ]);
+    expect(labels("সমস্যা কি বেতনের? তাহলে **1** লিখুন। দেশে ফেরার উপায় জানতে **2** লিখুন।")).toEqual([
+      "1",
+      "2. দেশে ফেরার উপায়",
+    ]);
+  });
+
   it("finds no choices in one offer, a numbered step list, or digits out of order", () => {
     expect(followUpChoices("অনুমতিপত্র কীভাবে খুঁজবেন জানতে **1** লিখুন।")).toEqual([]);
     expect(followUpChoices("1. প্রথম ধাপ\n2. দ্বিতীয় ধাপ")).toEqual([]);
