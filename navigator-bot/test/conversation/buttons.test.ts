@@ -114,6 +114,31 @@ describe("buttonsCard", () => {
     expect(rate).toContain('"value":"down:42"');
     expect(rate).toContain(MESSAGES.bn.rateAsk);
   });
+
+  it("sends a menu item's name back, under labels that fit WhatsApp's 20 characters", () => {
+    const menu = JSON.stringify(buttonsCard({ kind: "menu", items: ["company", "visa", "help"] }, "bn"));
+    expect(menu).toContain('"id":"menu"');
+    for (const v of ["company", "visa", "help"]) expect(menu).toContain(`"value":"${v}"`);
+    expect(menu).toContain(MESSAGES.bn.menuAsk);
+    for (const lang of ["bn", "en"] as const) {
+      const m = MESSAGES[lang];
+      for (const label of [m.menuCompany, m.menuVisa, m.menuHelp])
+        expect(label.length).toBeLessThanOrEqual(20);
+    }
+  });
+});
+
+describe("help text", () => {
+  it("offers only what is switched on, and always ends with the urgent-help numbers", () => {
+    const all = { company: true, visa: true, files: true, voice: true };
+    const full = MESSAGES.bn.help(all);
+    for (const words of ["**কোম্পানি যাচাই**", "**ভিসা যাচাই**", "**ছবি বা PDF**", "**ভয়েস মেসেজে**"])
+      expect(full).toContain(words);
+    const none = MESSAGES.bn.help({ company: false, visa: false, files: false, voice: false });
+    expect(none).not.toContain("কোম্পানি যাচাই");
+    expect(none).not.toContain("ভয়েস");
+    for (const text of [full, none, MESSAGES.en.help(all)]) expect(text).toMatch(/16135[^\n]*$/);
+  });
 });
 
 // --- With a database: the pipeline, the handler and the store together ---
@@ -194,6 +219,18 @@ describe("Conversation buttons", () => {
     const test: Answerer = { mode: "test", answer: async () => ({ text: CHOICES }) };
     expect((await conversation(test).handle(msg(`t${n}`, "saudi")))?.buttons).toBeUndefined();
   });
+
+  it("answers 'help' with the examples and a menu, and greets with the menu, never on the web", async () => {
+    const conv = conversation(ai(FACTUAL));
+    const help = await conv.handle(msg(`help${n}`, "সাহায্য"));
+    expect(help?.text).toContain(
+      MESSAGES.bn.help({ company: false, visa: false, files: false, voice: false }),
+    );
+    // No check is switched on in this conversation: the menu offers only the examples.
+    expect(help?.buttons).toEqual({ kind: "menu", items: ["help"] });
+    expect((await conv.handle(msg(`hi${n}`, "hi")))?.buttons).toEqual({ kind: "menu", items: ["help"] });
+    expect((await conv.handle(msg(`hw${n}`, "help", "web")))?.buttons).toBeUndefined();
+  });
 });
 
 describe("MemoryStore.rate", () => {
@@ -269,6 +306,26 @@ describe("MessageHandler", () => {
     expect((posted[0] as { markdown: string }).markdown.startsWith("মেডিকেলের ধাপ।")).toBe(true);
     // Anything but 1-3 is ignored.
     await handler.onAction(event("choice", "9", `wa${n}`, thread));
+    expect(asked).toHaveLength(1);
+  });
+
+  it("answers a tapped menu item as if its words had been typed, and ignores an unknown one", async () => {
+    const asked: string[] = [];
+    const answerer: Answerer = {
+      mode: "ai",
+      answer: async (input) => {
+        asked.push(input.text);
+        return { text: "উত্তর।" };
+      },
+    };
+    const { handler, posted, thread } = setup(answerer);
+    await handler.onAction(event("menu", "help", `wm${n}`, thread));
+    expect((posted[0] as { markdown: string }).markdown).toContain("যেভাবে আমাকে ব্যবহার করতে পারেন");
+    expect(asked).toEqual([]);
+    // With no company check switched on, the words reach the AI, as typed words would.
+    await handler.onAction(event("menu", "company", `wm${n}`, thread));
+    expect(asked).toEqual(["কোম্পানি যাচাই"]);
+    await handler.onAction(event("menu", "toString", `wm${n}`, thread));
     expect(asked).toHaveLength(1);
   });
 

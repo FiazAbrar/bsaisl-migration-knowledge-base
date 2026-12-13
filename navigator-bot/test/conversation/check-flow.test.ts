@@ -325,6 +325,33 @@ describe("employer check flow", () => {
     expect(new URL(calls[0] as string).searchParams.get("q")).toBe("Thomas Cook Voyages");
   });
 
+  it("a company name sent instead of the number is searched; chat at that step is not", async () => {
+    const calls: string[] = [];
+    const c = new Conversation({
+      kb: () => kb,
+      store,
+      guard: new Guard(database.db),
+      answerer: new TestModeAnswerer(),
+      contextTokenBudget: 3000,
+      checkFlow: new CheckFlow({
+        verifier: createVerifier({ fetchFn: frenchFetch({ calls }) }),
+        store,
+        guard: new Guard(database.db),
+      }),
+    });
+    await c.handle(msg("check company france"));
+    await c.handle(msg("Société Générale"));
+    expect(new URL(calls[0] as string).searchParams.get("q")).toBe("Société Générale");
+    await c.handle(msg("check company france"));
+    expect((await c.handle(msg("thomas cook voyages sarl")))?.text).not.toContain(
+      "doesn't look like a valid",
+    );
+    expect(calls).toHaveLength(2);
+    await c.handle(msg("check company france"));
+    expect((await c.handle(msg("hello there")))?.text).toContain("doesn't look like a valid");
+    expect(calls).toHaveLength(2);
+  });
+
   it("H3: a check the register couldn't answer doesn't use up the daily limit", async () => {
     vi.stubEnv("GUARD_CHECKS_PER_DAY", "1");
     const c = conversation({ fail: true });

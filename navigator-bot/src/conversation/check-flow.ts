@@ -110,6 +110,25 @@ function isCancel(said: string): boolean {
   return CANCEL.includes(said) || (words.length <= 4 && ["cancel", "বাতিল"].some((w) => words.includes(w)));
 }
 
+/** Words that make a phrase a company's name: "Al Noor Trading", "keppel shipyard ltd". */
+const LEGAL_FORM =
+  /\b(?:ltd|limited|llc|l\.l\.c|co|company|corp|corporation|inc|plc|pte|sdn|bhd|gmbh|sarl|sas|srl|s\.r\.l|est|establishment|trading|contracting|group|holding|holdings|industries|enterprise|enterprises|services|international|construction|factory|hotel|hospital)\b/i;
+
+/**
+ * A company name typed where the number was asked ("Keppel Shipyard"), not chat ("hello there"): Latin
+ * letters only, with every word capitalised or a company word in it.
+ */
+function looksLikeCompanyName(text: string): boolean {
+  const words = text.split(/\s+/).filter(Boolean);
+  if (
+    words.length === 0 ||
+    words.length > 8 ||
+    !/^\p{Script=Latin}[\p{Script=Latin} .,&'()\-/]*$/u.test(text)
+  )
+    return false;
+  return LEGAL_FORM.test(text) || words.every((w) => /^[\p{Lu}&(]/u.test(w));
+}
+
 const SKIP = ["skip", "no", "na", "বাদ", "বাদ দিন", "না"];
 /** A register number typed on its own: digits, maybe a letter or two and a branch ("11700-3", "C934", "3813-K"). */
 const REGISTER_NUMBER = /^(?=(?:\D*\d){3})[A-Za-z]{0,3}[ -]?\d[\d .\-/]{1,20}[A-Za-z]?$/;
@@ -150,7 +169,7 @@ const T = {
       `I can't check companies in that country automatically yet. I can check: ${list}.\n` +
       "For other countries, ask the agency for the employer's registration certificate, and ask the Bangladesh embassy's labour wing to confirm the employer. Send a country name, or **cancel**.",
     askNumber: (country: string, labels: string) =>
-      `${country}: do you have the company's registration number (${labels})? It is often on the job offer or the BMET permission letter.\nSend the number, or send **no**.`,
+      `${country}: do you have the company's registration number? It looks like: ${labels}. It is often on the job offer or the BMET permission letter.\nSend the number, or send **no**.`,
     badNumber: (labels: string) =>
       `That doesn't look like a valid ${labels}. Please check it and send it again, or send **no**.`,
     askNameOnly: (country: string) =>
@@ -183,7 +202,7 @@ const T = {
       `ওই দেশের কোম্পানি এখনো স্বয়ংক্রিয়ভাবে যাচাই করতে পারি না। যেসব দেশের পারি: ${list}।\n` +
       "অন্য দেশের ক্ষেত্রে এজেন্সির কাছে নিয়োগকর্তার নিবন্ধন সনদ চান, এবং বাংলাদেশ দূতাবাসের শ্রম উইংয়ের কাছে নিয়োগকর্তাকে নিশ্চিত করতে বলুন। একটি দেশের নাম লিখুন, অথবা **বাতিল** লিখুন।",
     askNumber: (country: string, labels: string) =>
-      `${country}: কোম্পানির নিবন্ধন নম্বর (${labels}) কি আপনার কাছে আছে? এটি প্রায়ই চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে থাকে।\nনম্বরটি পাঠান, অথবা **না** লিখুন।`,
+      `${country}: কোম্পানির নিবন্ধন নম্বর কি আপনার কাছে আছে? নম্বরটি এমন: ${labels}। এটি প্রায়ই চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে থাকে।\nনম্বরটি পাঠান, অথবা **না** লিখুন।`,
     badNumber: (labels: string) => `এটি সঠিক ${labels} মনে হচ্ছে না। নম্বরটি মিলিয়ে আবার পাঠান, অথবা **না** লিখুন।`,
     askNameOnly: (country: string) =>
       `${country}: কোম্পানির নাম পাঠান, চাকরির প্রস্তাব বা বিএমইটি অনুমতিপত্রে যেভাবে লেখা আছে ঠিক সেভাবে।`,
@@ -462,6 +481,24 @@ export class CheckFlow {
         return t.askName(false);
       }
       const number = findNumber(turn.text, this.formats(country));
+      // A company name sent instead of the number: search by it, as if "no" came first.
+      const typedName = (
+        turn.text
+          .split("\n")
+          .map((l) => l.trim())
+          .filter(Boolean)
+          .at(-1) ?? ""
+      ).slice(0, 120);
+      if (
+        !number &&
+        !/\d/.test(typedName) &&
+        looksLikeCompanyName(typedName) &&
+        !NOT_A_NAME.has(said) &&
+        this.byName(country) &&
+        isSearchableName(typedName) &&
+        (!/[ঀ-৿]/.test(typedName) || this.acceptsLocalScript(country))
+      )
+        return this.run(turn, country, undefined, typedName);
       if (!number) return this.miss(turn, state, t.badNumber(this.labels(country, turn.lang)));
       await this.save(turn.userKey, { step: "name", country, number, lang: turn.lang, at: this.now() });
       return t.askName(true);
@@ -577,7 +614,10 @@ export class CheckFlow {
     const auto = this.deps.verifier.countries().map((c) => c.name[lang]);
     const guided = this.guidedCountries().map((c) => c.name[lang]);
     const t = T[lang];
-    return guided.length ? `${auto.join(", ")}. ${t.withYourHelp} ${guided.join(", ")}` : auto.join(", ");
+    const stop = lang === "bn" ? "।" : ".";
+    return guided.length
+      ? `${auto.join(", ")}${stop} ${t.withYourHelp} ${guided.join(", ")}`
+      : auto.join(", ");
   }
 
   /** Countries whose official search only a person can use (CAPTCHA, login), with steps to give. */

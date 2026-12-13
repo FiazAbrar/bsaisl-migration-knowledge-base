@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-13 · Bot: "help" with examples and a three-button menu; company check takes a name typed at the number question · agent for Angkon-Dutta-Joy
+
+- **Why:** a live chat test of 26 messages on WhatsApp (`navigator-bot/evals/live-chat-2026-12-13.md`). Answers were right, but asked "what can you do?" the bot said it can't check visas (the prompt line predated the checks), nothing told people what to type, and the company check refused "Keppel Shipyard" typed at the number question.
+- **Done:** a fixed, free `help` command (help, menu, examples, সাহায্য, মেনু, উদাহরণ, /help) with examples in Bangla and English that lists only what is switched on and ends with the 16135 urgent-help line, since someone in trouble may type just "সাহায্য". The greeting and welcome point to it. On WhatsApp and Telegram, the greeting and help carry three buttons (কোম্পানি যাচাই, ভিসা যাচাই, উদাহরণ দেখুন); a tap is handled as if the words were typed. Telegram's command menu gains /help. `prompts/system.md` line 13 now says the two checks exist and how to start them. The company check searches a name sent at the number question when it looks like a name (Latin script, every word capitalised or a legal-form word such as Ltd or Sdn Bhd). Its number question no longer nests brackets, and its country list ends with "।" in Bangla. No guide fact changed.
+- **Checked by:** tsc, biome on the changed files, 596 tests (new: the menu card, the help text per switch, help and greeting buttons and none on the web, menu taps, a name at the number step searched and "hello there" not).
+- **Open:** the live check after deploy. The other problems in the test file: long answers (145 to 190 words), mixed date formats, 12 to 20 seconds per answer, and whether English questions should get English answers.
+
 ## 2026-12-13 · Employer check health run: one more try after a pause for a busy register · agent for Angkon-Dutta-Joy
 
 - **Why:** the daily "Employer check health" run on GitHub failed on 13 Dec (run 49124096044, issue #20). Brunei's register (bn-ocp) answered HTTP 429, too many requests, to GitHub's server, and the immediate retry in `src/verify/core/http.ts` was refused too. The same check passed from Dhaka. The bot's code and its "Bot checks" runs were not affected: all three pushes of the day passed.

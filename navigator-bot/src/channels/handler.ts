@@ -23,7 +23,7 @@ import {
   type MessageContext,
   type Thread,
 } from "chat";
-import type { Buttons } from "../conversation/buttons.ts";
+import { type Buttons, MENU_WORDS, type MenuItem } from "../conversation/buttons.ts";
 import { type Lang, MESSAGES } from "../conversation/i18n.ts";
 import type { Conversation, IncomingMessage } from "../conversation/pipeline.ts";
 import type { IncomingFile } from "../docs/flow.ts";
@@ -105,9 +105,21 @@ export function audioFile(a: Attachment, durationS?: number): IncomingAudio | un
   };
 }
 
-/** The short message carrying a reply's buttons. A choice sends its digit back; a rating, "up:<turn id>". */
+/**
+ * The short message carrying a reply's buttons. A choice sends its digit back; a rating, "up:<turn id>"; a
+ * menu item, its name ("company").
+ */
 export function buttonsCard(buttons: Buttons, lang: Lang) {
   const m = MESSAGES[lang];
+  if (buttons.kind === "menu") {
+    const label = { company: m.menuCompany, visa: m.menuVisa, help: m.menuHelp };
+    return Card({
+      children: [
+        CardText(m.menuAsk),
+        Actions(buttons.items.map((item) => Button({ id: "menu", label: label[item], value: item }))),
+      ],
+    });
+  }
   if (buttons.kind === "choices")
     return Card({
       children: [
@@ -188,8 +200,9 @@ export class MessageHandler {
   }
 
   /**
-   * A button tap (Chat SDK's onAction). A choice is answered exactly as if its digit had been typed, through
-   * the inbox like any message; a rating is stored with the answer and thanked.
+   * A button tap (Chat SDK's onAction). A choice is answered exactly as if its digit had been typed, and a
+   * menu item as if its words had been, through the inbox like any message; a rating is stored with the
+   * answer and thanked.
    */
   async onAction(
     event: Pick<ActionEvent, "actionId" | "value" | "threadId" | "messageId" | "user" | "thread">,
@@ -199,15 +212,21 @@ export class MessageHandler {
     if (!channel || channel === "web" || !thread || event.user.isMe) return;
     const key = userKey(`${channel}:${event.user.userId}`, this.deps.userHashSecret);
     const value = event.value ?? "";
-    if (event.actionId === "choice" && /^[1-3]$/.test(value)) {
-      const incoming: IncomingMessage = { channel, userKey: key, kind: "text", text: value };
+    const typed =
+      event.actionId === "choice" && /^[1-3]$/.test(value)
+        ? value
+        : event.actionId === "menu" && Object.hasOwn(MENU_WORDS, value)
+          ? MENU_WORDS[value as MenuItem][this.deps.conversation.replyLang("")]
+          : undefined;
+    if (typed) {
+      const incoming: IncomingMessage = { channel, userKey: key, kind: "text", text: typed };
       const inboxId = `${channel}:${event.messageId}`;
       const fresh = await this.deps.inbox.receive({
         id: inboxId,
         channel,
         threadId: thread.id,
         userKey: key,
-        text: value,
+        text: typed,
       });
       if (!fresh) return;
       void thread.startTyping().catch(() => undefined);
@@ -225,7 +244,7 @@ export class MessageHandler {
     }
   }
 
-  /** Telegram's /start, /reset and /delete arrive as commands rather than messages. */
+  /** Telegram's /start, /help, /reset and /delete arrive as commands rather than messages. */
   async onCommand(
     post: (text: string) => Promise<unknown>,
     channel: Channel,

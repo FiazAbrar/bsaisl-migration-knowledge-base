@@ -22,11 +22,11 @@ import { describeError, logger } from "../ops/logger.ts";
 import { openVisaEvidence } from "../visa/screenshot.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
 import { type Answerer, countryList, guideName } from "./answerer.ts";
-import { type Buttons, followUpChoices, type RatingSampler } from "./buttons.ts";
+import { type Buttons, followUpChoices, type MenuItem, type RatingSampler } from "./buttons.ts";
 import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
 import { buildContext } from "./context.ts";
-import { bilingual, detectLang, type Lang, MESSAGES } from "./i18n.ts";
+import { type Abilities, bilingual, detectLang, type Lang, MESSAGES } from "./i18n.ts";
 import { charCount, cleanText, maskPersonal } from "./safeguards.ts";
 import type { VisaFlow } from "./visa-flow.ts";
 
@@ -178,7 +178,13 @@ export class Conversation {
         return out({ text: m.reset, lang }, text);
       }
       const { isNew } = await store.touch(msg.userKey);
-      return out({ text: this.welcome(lang, isNew), lang }, text);
+      const menu = this.menu(msg);
+      const reply = command === "help" ? m.help(this.abilities()) : this.welcome(lang, isNew);
+      if (command === "help") {
+        await store.addTurn(msg.userKey, "user", text);
+        await store.addTurn(msg.userKey, "bot", reply);
+      }
+      return out({ text: reply, lang, ...(menu ? { buttons: menu } : {}) }, text);
     }
 
     if (!voice) {
@@ -250,7 +256,8 @@ export class Conversation {
         ? MESSAGES[lang].welcomeBack(guideName(kb, current, lang))
         : this.welcome(lang, isNew);
       await store.addTurn(msg.userKey, "bot", reply);
-      return out({ text: reply, lang }, safeText);
+      const menu = this.menu(msg);
+      return out({ text: reply, lang, ...(menu ? { buttons: menu } : {}) }, safeText);
     }
 
     // The guide: one named in this message, else the one chosen earlier (if it still exists).
@@ -309,6 +316,29 @@ export class Conversation {
     const factual = /(^|\n)\s*\**\s*(সূত্র|Source)\s*:/u.test(answer);
     if (factual && turnId > 0 && this.deps.ratingSampler?.next(msg.userKey)) return { kind: "rate", turnId };
     return undefined;
+  }
+
+  /** What is switched on here, for the help text and the menu. */
+  private abilities(): Abilities {
+    const d = this.deps;
+    return {
+      company: Boolean(d.checkFlow),
+      visa: Boolean(d.visaFlow),
+      files: Boolean(d.docFlow),
+      voice: Boolean(d.voiceFlow),
+    };
+  }
+
+  /** The greeting's and help's menu buttons on WhatsApp and Telegram: the checks that are on, and examples. */
+  private menu(msg: IncomingMessage): Buttons | undefined {
+    if (msg.channel === "web") return undefined;
+    const can = this.abilities();
+    const items: MenuItem[] = [
+      ...(can.company ? ["company" as const] : []),
+      ...(can.visa ? ["visa" as const] : []),
+      "help",
+    ];
+    return { kind: "menu", items };
   }
 
   /** A photo, screenshot or PDF: the abuse limits, then read and check it (src/docs/flow.ts). */

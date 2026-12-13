@@ -89,11 +89,11 @@ export function createBot({ config, handler, pool, webUser }: BotOptions): Bot {
   });
 
   chat.onDirectMessage((thread, message, _channel, context) => handler.onMessage(thread, message, context));
-  // Taps on the buttons under a reply (follow-up choices and "was this useful?").
-  chat.onAction(["choice", "rate"], (event) => handler.onAction(event));
+  // Taps on the buttons under a reply (follow-up choices, "was this useful?" and the greeting's menu).
+  chat.onAction(["choice", "rate", "menu"], (event) => handler.onAction(event));
 
   if (config.telegram) {
-    chat.onSlashCommand(["/start", "/reset", "/delete"], async (event) => {
+    chat.onSlashCommand(["/start", "/reset", "/delete", "/help"], async (event) => {
       const raw = event.raw as { chat?: { type?: string } } | undefined;
       if (raw?.chat?.type !== "private") return; // groups and channels are ignored
       await handler.onCommand(

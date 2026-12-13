@@ -87,7 +87,7 @@ describe("Conversation", () => {
     // A greeting later is a greeting, not a search ("his" stems to "hi").
     const hi = await c.handle(msg("hi"));
     expect(hi?.text).toBe(
-      "Hello again! We were talking about the **Saudi Arabia** guide. Ask your question, or name another country.",
+      "Hello again! We were talking about the **Saudi Arabia** guide. Ask your question, or name another country. For examples, send **help**.",
     );
   });
 

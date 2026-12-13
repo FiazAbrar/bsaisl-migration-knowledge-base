@@ -40,7 +40,8 @@ Every channel goes through the same steps (`src/conversation/pipeline.ts`):
 1. A voice note is written down (`src/voice/`, see Voice notes below) and then goes through every step below
    as if typed; a photo or PDF goes to the document check. Anything else (sticker, video) → "please send
    text" in Bangla and English.
-2. Commands: `reset`, `delete my data` (also in Bangla, and `/start`, `/reset`, `/delete` on Telegram).
+2. Commands: `help` (examples of what to ask, with buttons for the company and visa checks on WhatsApp and
+   Telegram), `reset`, `delete my data` (also in Bangla, and `/start`, `/help`, `/reset`, `/delete` on Telegram).
 3. Typed messages over 500 characters are refused (each voice note's transcript may be up to 2,000, and up to
    3 notes are joined); then the abuse limits (`src/guard/guard.ts`).
 4. Phone, NID, passport and card numbers are removed before anything is stored or sent to the AI.
@@ -199,7 +200,7 @@ Bangla/English templates (no AI words a result). Plan, rules and what each count
 5. Optional: `/setdescription` and `/setuserpic`.
 
 As it starts, the bot points Telegram at `https://<PUBLIC_DOMAIN>/telegram` (skipped when already set) and adds
-the `/start`, `/reset` and `/delete` menu in English and Bangla. Then open `t.me/<username>` and press **Start**.
+the `/start`, `/help`, `/reset` and `/delete` menu in English and Bangla. Then open `t.me/<username>` and press **Start**.
 
 - Telegram signs each delivery with a secret derived from the token; anything else is refused.
 - Only private chats are answered; groups are ignored.

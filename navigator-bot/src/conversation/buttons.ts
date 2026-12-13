@@ -3,7 +3,9 @@
  * - the answer's numbered follow-up choices ("…জানতে **1** লিখুন, …**2**"), as tap-to-reply buttons that
  *   send the digit, so a tap works exactly like typing it;
  * - otherwise, now and then, "was this answer useful?" (yes / no), stored with the answer (memory/store.ts
- *   `rate`) for the weekly review (docs/feedback-review.sql).
+ *   `rate`) for the weekly review (docs/feedback-review.sql);
+ * - under a greeting and "help", a menu: company check, visa check, examples. A tap sends the words that
+ *   start it (`MENU_WORDS`), so it works exactly like typing them.
  * WhatsApp allows 3 reply buttons with titles of 20 characters, and a short text above them.
  */
 
@@ -14,7 +16,19 @@ export interface Choice {
   label: string;
 }
 
-export type Buttons = { kind: "choices"; choices: Choice[] } | { kind: "rate"; turnId: number };
+export type MenuItem = "company" | "visa" | "help";
+
+export type Buttons =
+  | { kind: "choices"; choices: Choice[] }
+  | { kind: "rate"; turnId: number }
+  | { kind: "menu"; items: MenuItem[] };
+
+/** What a menu tap sends, as if typed: the start words of each check (check-flow.ts, visa-flow.ts) and "help". */
+export const MENU_WORDS: Record<MenuItem, Record<"en" | "bn", string>> = {
+  company: { en: "check company", bn: "কোম্পানি যাচাই" },
+  visa: { en: "check visa", bn: "ভিসা যাচাই" },
+  help: { en: "help", bn: "সাহায্য" },
+};
 
 /** WhatsApp's limit on a reply button's title. */
 export const MAX_LABEL = 20;

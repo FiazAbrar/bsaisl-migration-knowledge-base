@@ -25,8 +25,23 @@ export const HELP_LINE: Record<Lang, string> = {
   bn: "জরুরি সাহায্যের জন্য ফোন করুন 16135 (বাংলাদেশ থেকে বিনামূল্যে), বিদেশ থেকে +880 9610102030।",
 };
 
+/** What the bot can do here, so the examples and buttons offer only what is switched on. */
+export interface Abilities {
+  company: boolean;
+  visa: boolean;
+  files: boolean;
+  voice: boolean;
+}
+
 interface Messages {
   welcome: (countries: string) => string;
+  /** The examples sent for "help" (commands.ts), ending with the urgent-help numbers. */
+  help: (can: Abilities) => string;
+  /** Above the greeting's buttons (conversation/buttons.ts), and their labels (20 characters at most). */
+  menuAsk: string;
+  menuCompany: string;
+  menuVisa: string;
+  menuHelp: string;
   privacy: (link: string | undefined) => string;
   deleted: string;
   reset: string;
@@ -60,8 +75,29 @@ export const MESSAGES: Record<Lang, Messages> = {
     welcome: (countries) =>
       "Hello! I answer questions about going abroad to work, from BRAC's guides for Bangladeshi workers.\n" +
       `I have guides for: ${countries}.\n` +
-      "Tell me the country, then ask your question, for example: **Saudi Arabia**, then **medical check cost**.\n" +
+      "Ask your question with the country, for example: **How much does it cost to go to Malaysia?**\n" +
+      "To check a company or a visa, and for more examples, send **help**.\n" +
       "Send **reset** to start over, or **delete my data** to erase your history.",
+    help: (can) =>
+      [
+        "Some ways to use me:",
+        "• Ask a question in Bangla, Banglish or English, for example: **How much does it cost to go to Malaysia?** or **dalal 3 lakh chaiche, thik ache?**",
+        can.company
+          ? "• **check company**: I look up the foreign employer in the official company register."
+          : "",
+        can.visa ? "• **check visa**: I help you check that your visa is real." : "",
+        can.files ? "• Send a **photo or PDF** of a job offer, contract or visa, and I'll check it." : "",
+        can.voice ? "• Send your question as a **voice message**." : "",
+        "Say the country, the job, and whether you are a man or a woman: the answer will fit you better.",
+        "Start over: **reset**. Erase your data: **delete my data**.",
+        HELP_LINE.en,
+      ]
+        .filter(Boolean)
+        .join("\n"),
+    menuAsk: "Tap one, or type your question:",
+    menuCompany: "Check a company",
+    menuVisa: "Check a visa",
+    menuHelp: "Examples",
     privacy: (link) =>
       "Privacy: to help you next time, I keep a short note about your situation for 12 months after your last " +
       "message, and our messages for 90 days. Never send your NID, passport or bank details. " +
@@ -72,7 +108,7 @@ export const MESSAGES: Record<Lang, Messages> = {
     testMode: "(Test mode: AI answers are not connected yet.)",
     guideChosen: (guide) => `OK, the **${guide}** guide. What would you like to know?`,
     welcomeBack: (guide) =>
-      `Hello again! We were talking about the **${guide}** guide. Ask your question, or name another country.`,
+      `Hello again! We were talking about the **${guide}** guide. Ask your question, or name another country. For examples, send **help**.`,
     noMatch: (guide) =>
       `Guide: **${guide}**. I couldn't find a section that matches your words. Try other words, or English keywords.`,
     closest: (guide) => `Closest sections in the **${guide}** guide:`,
@@ -103,8 +139,29 @@ export const MESSAGES: Record<Lang, Messages> = {
     welcome: (countries) =>
       "হ্যালো! বিদেশে কাজে যাওয়া নিয়ে আপনার প্রশ্নের উত্তর দিই, বাংলাদেশি কর্মীদের জন্য ব্র্যাকের গাইড থেকে।\n" +
       `যেসব দেশের গাইড আছে: ${countries}।\n` +
-      "প্রথমে দেশের নাম লিখুন, তারপর প্রশ্ন করুন, যেমন: **সৌদি আরব**, তারপর **মেডিকেলের খরচ**।\n" +
+      "দেশের নামসহ প্রশ্ন লিখুন, যেমন: **মালয়েশিয়া যেতে কত টাকা লাগে?**\n" +
+      "কোম্পানি বা ভিসা যাচাই করতে আর আরও উদাহরণ দেখতে **সাহায্য** লিখুন।\n" +
       "নতুন করে শুরু করতে **reset** লিখুন, আর আপনার সব তথ্য মুছতে **আমার তথ্য মুছে দিন** লিখুন।",
+    help: (can) =>
+      [
+        "যেভাবে আমাকে ব্যবহার করতে পারেন:",
+        "• বাংলা, Banglish বা English-এ প্রশ্ন করুন, যেমন: **মালয়েশিয়া যেতে কত টাকা লাগে?** বা **dalal 3 lakh chaiche, thik ache?**",
+        can.company
+          ? "• **কোম্পানি যাচাই** লিখুন: বিদেশের নিয়োগকর্তার কোম্পানি সরকারি নিবন্ধন তালিকায় আছে কি না দেখব।"
+          : "",
+        can.visa ? "• **ভিসা যাচাই** লিখুন: আপনার ভিসা আসল কি না যাচাই করতে সাহায্য করব।" : "",
+        can.files ? "• চাকরির অফার, চুক্তি বা ভিসার **ছবি বা PDF** পাঠান, আমি সেটা যাচাই করব।" : "",
+        can.voice ? "• **ভয়েস মেসেজে** প্রশ্ন বলতে পারেন।" : "",
+        "কোন দেশ, কী কাজ, আর আপনি নারী না পুরুষ, লিখলে উত্তর আপনার সঙ্গে বেশি মিলবে।",
+        "নতুন করে শুরু: **reset**। সব তথ্য মুছতে: **আমার তথ্য মুছে দিন**।",
+        HELP_LINE.bn,
+      ]
+        .filter(Boolean)
+        .join("\n"),
+    menuAsk: "বোতাম চাপুন, অথবা প্রশ্ন লিখুন:",
+    menuCompany: "কোম্পানি যাচাই",
+    menuVisa: "ভিসা যাচাই",
+    menuHelp: "উদাহরণ দেখুন",
     privacy: (link) =>
       "গোপনীয়তা: পরের বার সাহায্য করতে আপনার অবস্থা নিয়ে একটি ছোট নোট আপনার শেষ বার্তার পর 12 মাস, " +
       "আর আমাদের বার্তাগুলো 90 দিন রাখা হয়। কখনো আপনার এনআইডি, পাসপোর্ট বা ব্যাংকের তথ্য পাঠাবেন না। " +
@@ -115,7 +172,7 @@ export const MESSAGES: Record<Lang, Messages> = {
     testMode: "(পরীক্ষামূলক: এআই উত্তর এখনো চালু হয়নি।)",
     guideChosen: (guide) => `ঠিক আছে, **${guide}** গাইড। কী জানতে চান?`,
     welcomeBack: (guide) =>
-      `আবার স্বাগতম! আমরা **${guide}** গাইড নিয়ে কথা বলছিলাম। আপনার প্রশ্ন লিখুন, অথবা অন্য দেশের নাম লিখুন।`,
+      `আবার স্বাগতম! আমরা **${guide}** গাইড নিয়ে কথা বলছিলাম। আপনার প্রশ্ন লিখুন, অথবা অন্য দেশের নাম লিখুন। উদাহরণ দেখতে **সাহায্য** লিখুন।`,
     noMatch: (guide) =>
       `গাইড: **${guide}**। আপনার কথার সঙ্গে মেলে এমন অংশ পাইনি। অন্য শব্দে, বা ইংরেজি শব্দে চেষ্টা করুন।`,
     closest: (guide) => `**${guide}** গাইডের সবচেয়ে কাছের অংশ:`,
