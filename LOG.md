@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-14 · Web chat: retry the bot check once before showing "couldn't confirm you're human" · agent for Angkon-Dutta-Joy
+
+- **Why:** on a phone, Angkon's first voice message got "আপনি মানুষ কি না নিশ্চিত করা যায়নি" and the next one worked: the Cloudflare bot check (Turnstile) failed once, and the page gave up on the first failure.
+- **Done:** when a new chat session starts, the page now tries the check twice (a fresh check after a failed one, or after the server refuses the token) before showing the message. The server logs Cloudflare's reason code when a check fails (like `timeout-or-duplicate`; nothing personal), so the cause can be read in Render's logs.
+- **Checked:** 3 new tests of the server's check (accepted, refused or another site's token, Cloudflare unreachable); 614 tests pass. The page's retry isn't tested in a browser here: the local copy has no Turnstile key.
+- **Open:** read the reason codes in Render's logs after a few days; if the check keeps failing, a longer wait or a different mode may be needed.
+
 ## 2026-12-14 · Web chat: the 🎤 button could never use the microphone · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon reported voice messages didn't record on the live site even after allowing the microphone.

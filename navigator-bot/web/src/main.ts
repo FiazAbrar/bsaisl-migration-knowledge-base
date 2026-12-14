@@ -1070,17 +1070,27 @@ async function botCheckToken(): Promise<string> {
 function ensureSession(force = false): Promise<void> {
   if (sessionPromise && !force) return sessionPromise;
   sessionPromise = (async () => {
-    let token = "";
-    if (siteKey) {
-      setStatus(t("checking"));
-      try {
-        token = await botCheckToken();
-      } finally {
-        setStatus("");
+    // The bot check sometimes fails once on a phone (slow network, a timed-out check), then passes:
+    // try twice before telling the person.
+    for (let attempt = 1; ; attempt++) {
+      let token = "";
+      if (siteKey) {
+        setStatus(t("checking"));
+        try {
+          token = await botCheckToken();
+        } catch (e) {
+          if (attempt < 2) continue;
+          throw e;
+        } finally {
+          setStatus("");
+        }
       }
+      const res = await post("/api/session", { turnstile_token: token });
+      if (res.ok) break;
+      const data = await readJson(res);
+      if (attempt < 2 && data?.error === "bot_check") continue;
+      throw new HttpError(res.status, data);
     }
-    const res = await post("/api/session", { turnstile_token: token });
-    if (!res.ok) throw new HttpError(res.status, await readJson(res));
     // A new chat starts in Bangla: tell it if the page is in English.
     if (lang === "en") langPending = true;
     await syncLang();

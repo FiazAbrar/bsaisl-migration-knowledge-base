@@ -6,6 +6,7 @@
 import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import { BlockList, isIP } from "node:net";
 import { userKey } from "../memory/store.ts";
+import { logger } from "../ops/logger.ts";
 
 export const COOKIE = "nav_sid";
 export const SESSION_SECONDS = 24 * 3600;
@@ -125,9 +126,22 @@ export async function verifyTurnstile(
       body: new URLSearchParams({ secret, response: token, remoteip: remoteIp }),
       signal: AbortSignal.timeout(8000),
     });
-    const data = (await res.json()) as { success?: boolean; hostname?: string };
-    return data.success === true && (!expectedHostname || data.hostname === expectedHostname);
-  } catch {
+    const data = (await res.json()) as {
+      success?: boolean;
+      hostname?: string;
+      "error-codes"?: unknown;
+    };
+    const ok = data.success === true && (!expectedHostname || data.hostname === expectedHostname);
+    // Cloudflare's reason codes (like "timeout-or-duplicate") say why a check failed; nothing personal.
+    if (!ok) {
+      logger.warn(
+        { codes: data["error-codes"], hostnameMatches: data.hostname === expectedHostname },
+        "Bot check failed",
+      );
+    }
+    return ok;
+  } catch (err) {
+    logger.warn({ err: err instanceof Error ? err.name : "unknown" }, "Bot check could not be verified");
     return false;
   }
 }
