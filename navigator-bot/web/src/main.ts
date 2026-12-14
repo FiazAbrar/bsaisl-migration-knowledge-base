@@ -639,8 +639,18 @@ async function startRecording(): Promise<void> {
   let stream: MediaStream;
   try {
     stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-  } catch {
-    setStatus(t("voiceDenied"));
+  } catch (err) {
+    const name = err instanceof DOMException ? err.name : "";
+    // Blocked by the person or the browser; no microphone; anything else (in-app browsers, for one).
+    setStatus(
+      t(
+        name === "NotAllowedError" || name === "SecurityError"
+          ? "voiceDenied"
+          : name === "NotFoundError"
+            ? "voiceNoMic"
+            : "voiceFailed",
+      ),
+    );
     return;
   }
   // Ogg/Opus where the browser records it (the bot takes it as is); anything else becomes WAV below.

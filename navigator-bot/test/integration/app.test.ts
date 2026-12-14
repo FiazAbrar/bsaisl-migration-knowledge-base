@@ -286,6 +286,12 @@ describe("web chat", () => {
     expect((await setLang(JSON.stringify({ lang: "en" }), {})).status).toBe(401);
   });
 
+  it("lets the page itself use the microphone, for voice messages", async () => {
+    const res = await app.http.request("/");
+    expect(res.headers.get("permissions-policy")).toContain("microphone=(self)");
+    expect(res.headers.get("permissions-policy")).toContain("camera=()");
+  });
+
   it("says files aren't read on the web when document reading is off", async () => {
     const config = (await (await app.http.request("/api/config")).json()) as {
       file_max_bytes: number;

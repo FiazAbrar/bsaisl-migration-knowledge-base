@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-14 · Web chat: the 🎤 button could never use the microphone · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon reported voice messages didn't record on the live site even after allowing the microphone.
+- **Done:** the server's security header told browsers that no page on the site may use the microphone (`Permissions-Policy: microphone=()`), so the browser refused whatever the person chose. It now allows the site itself (`microphone=(self)`); camera and location stay off. The page's message when the microphone fails now says why: blocked (how to turn it back on), no microphone, or something else.
+- **Checked:** on the live site, the browser reported the microphone as not allowed for the page; on a local copy with the change, allowed. A test checks the header. 611 tests pass; lint clean.
+- **Open:** a real recording on a phone after deploy (the test browser here can't use a microphone).
+
 ## 2026-12-14 · Web chat: voice messages, "Listen", follow-up choices as buttons; English choice labels · agent for Angkon-Dutta-Joy
 
 - **Why:** the rest of the website work (batch 2) and the web's missing choice buttons. Angkon said on 14 Dec to keep Gemini for voice if it works well, so web voice uses the same transcriber as WhatsApp (Gemini 3.5 Flash-Lite).

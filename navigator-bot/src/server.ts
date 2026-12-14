@@ -141,7 +141,8 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
       xFrameOptions: "DENY",
       referrerPolicy: "no-referrer",
       strictTransportSecurity: false,
-      permissionsPolicy: { camera: [], microphone: [], geolocation: [] },
+      // The web chat records voice messages (🎤), so this site may use the microphone; nothing else may.
+      permissionsPolicy: { camera: [], microphone: ["self"], geolocation: [] },
     }),
   );
   app.use("*", async (c, next) => {
