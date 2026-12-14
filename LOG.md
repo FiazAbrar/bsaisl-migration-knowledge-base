@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-14 · Bot evals: ten questions to check the bot by hand; cheaper models tried · agent for Angkon-Dutta-Joy
+
+- **Done:** `navigator-bot/evals/manual-check-10.md`: ten questions (Bangla, Banglish, English) to send to the live bot, each with what a right answer must say, may add and must not say, taken from `evals/questions.csv` (checked against the guides on 4 Dec).
+- **Tried and dropped:** cheaper answer models on the 15 quick questions, judged by GPT-6.1 Terra (14 Dec, about $3.20 in all). Must-know points covered: Sonnet 73%, Muse Spark 1.3 33%, DeepSeek V4 Pro 33% (and only 7% faithful to the guide). A prompt tuned for Muse lifted it on those 15 questions but not on 15 unseen ones (33% both ways, Sonnet 47%), so the experiment was deleted. Measured Sonnet's cost per answer (about $0.037): 45% the guide sections it opens, 33% the answer, 12% the cached instructions; caching already works.
+- **Open:** opening fewer sections (estimated 10-20% cheaper) and a cheap-model-for-simple-questions mix are untested.
+
 ## 2026-12-14 · Web chat: retry the bot check once before showing "couldn't confirm you're human" · agent for Angkon-Dutta-Joy
 
 - **Why:** on a phone, Angkon's first voice message got "আপনি মানুষ কি না নিশ্চিত করা যায়নি" and the next one worked: the Cloudflare bot check (Turnstile) failed once, and the page gave up on the first failure.
