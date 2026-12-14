@@ -7,6 +7,7 @@
  * - Icons are fixed shapes in index.html, referenced by fixed ids from this file; nothing from the server.
  * - No keys live here: the page talks only to its own server (/api/...), which holds the secrets.
  */
+import { followUpChoices } from "../../src/conversation/buttons.ts";
 import { charCount, cleanText, maskPersonal } from "../../src/conversation/safeguards.ts";
 import { readReply } from "./stream.ts";
 import { CHECKS, type Lang, STR, type StrKey, TOPICS } from "./strings.ts";
@@ -62,6 +63,7 @@ const welcomeTpl = el<HTMLTemplateElement>("tpl-welcome");
 const sideTopics = document.querySelector<HTMLElement>('[data-topics="list"]');
 const sideChecks = document.querySelector<HTMLElement>('[data-checks="list"]');
 const attachBtn = el<HTMLButtonElement>("attach");
+const micBtn = el<HTMLButtonElement>("mic");
 const fileInput = el<HTMLInputElement>("file-input");
 const attachmentEl = el("attachment");
 
@@ -78,6 +80,7 @@ let turnstileWidget: string | null = null;
 let turnstileWaiter: { resolve: (t: string) => void; reject: (e: Error) => void } | null = null;
 let conversationId = newId();
 let fileMaxBytes = 0; // the largest photo or PDF the server reads (0: none), from /api/config
+let voiceMaxSeconds = 0; // the longest voice message the server writes down (0: voice off), from /api/config
 
 /** A photo or PDF waiting to go with the next message. Read only in this page, then sent once. */
 interface PendingFile {
@@ -451,6 +454,7 @@ function addMessage(
   meta.append(who, document.createTextNode("·"), time);
   if (role === "bot" && !error && navigator.clipboard) meta.appendChild(copyButton(bubble));
   if (role === "bot" && !error) meta.appendChild(shareButton(bubble));
+  if (role === "bot" && !error && canSpeak()) meta.appendChild(listenButton(bubble));
   body.append(bubble, meta);
   if (role === "bot") row.appendChild(avatar());
   row.appendChild(body);
@@ -468,7 +472,7 @@ function fileTag(file: PendingFile): HTMLElement {
     img.src = file.preview;
     img.alt = "";
     tag.appendChild(img);
-  } else tag.appendChild(icon("i-clip"));
+  } else tag.appendChild(icon(file.mediaType.startsWith("audio/") ? "i-mic" : "i-clip"));
   const name = document.createElement("span");
   name.textContent = file.name;
   tag.appendChild(name);
@@ -489,6 +493,32 @@ function shareButton(bubble: HTMLElement): HTMLButtonElement {
     window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
   });
   return b;
+}
+
+/**
+ * The answer's numbered follow-up choices ("…reply **1** …, **2** …") as buttons under it, read the same way
+ * as on WhatsApp (src/conversation/buttons.ts). A tap sends the digit. Only the latest answer has them.
+ */
+function addChoices(bubble: HTMLElement, reply: string): void {
+  // The privacy notice follows a first answer; the choices are in the answer before it.
+  const answer = reply
+    .split(/\n\s*\n/)
+    .filter((p) => !/^\**\s*(গোপনীয়তা|Privacy)\s*:/u.test(p.trim()))
+    .join("\n\n");
+  const choices = followUpChoices(answer);
+  if (choices.length < 2) return;
+  const box = document.createElement("div");
+  box.className = "choices";
+  for (const c of choices) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "choice-btn";
+    b.textContent = c.label;
+    b.addEventListener("click", () => void send(c.digit));
+    box.appendChild(b);
+  }
+  bubble.after(box);
+  scrollToEnd();
 }
 
 /** 👍/👎 under the latest factual answer; the server stores it with that answer (/api/rate). */
@@ -523,6 +553,193 @@ function addRating(meta: HTMLElement): void {
     box.appendChild(b);
   }
   meta.appendChild(box);
+}
+
+// ---------- read an answer aloud (the phone's own text-to-speech) ----------
+
+/** A voice for the page's language on this phone, if any (Bangla voices are missing on many computers). */
+function speechVoice(): SpeechSynthesisVoice | undefined {
+  if (!("speechSynthesis" in window)) return undefined;
+  return window.speechSynthesis
+    .getVoices()
+    .find((v) => v.lang.toLowerCase().startsWith(lang === "bn" ? "bn" : "en"));
+}
+
+// Phones load their voices after the page; asking once starts that.
+if ("speechSynthesis" in window) window.speechSynthesis.getVoices();
+
+function canSpeak(): boolean {
+  return speechVoice() !== undefined;
+}
+
+/** "Listen": reads the answer aloud, without its source line; a second tap stops it. */
+function listenButton(bubble: HTMLElement): HTMLButtonElement {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "copy-btn";
+  const ic = icon("i-speak");
+  const label = document.createElement("span");
+  label.textContent = t("listen");
+  b.append(ic, label);
+  const reset = () => {
+    label.textContent = t("listen");
+    ic.firstElementChild?.setAttribute("href", "#i-speak");
+  };
+  b.addEventListener("click", () => {
+    const synth = window.speechSynthesis;
+    if (b.dataset.speaking) {
+      synth.cancel();
+      return;
+    }
+    synth.cancel(); // one answer at a time
+    // biome-ignore lint/performance/useDomNodeTextContent: line breaks become pauses
+    const text = bubble.innerText.replace(/\n\s*(সূত্র|Source)\s*:[\s\S]*$/u, "").trim();
+    const say = new SpeechSynthesisUtterance(text);
+    const voice = speechVoice();
+    if (voice) {
+      say.voice = voice;
+      say.lang = voice.lang;
+    }
+    say.rate = 0.95;
+    say.onend = say.onerror = () => {
+      delete b.dataset.speaking;
+      reset();
+    };
+    b.dataset.speaking = "1";
+    label.textContent = t("listenStop");
+    ic.firstElementChild?.setAttribute("href", "#i-stop");
+    synth.speak(say);
+  });
+  return b;
+}
+
+// ---------- voice messages: recorded here, written down by the bot like a WhatsApp voice note ----------
+
+const OGG_OPUS = "audio/ogg;codecs=opus";
+let recorder: MediaRecorder | null = null;
+let recordTimer = 0;
+let recordStart = 0;
+
+function renderMic(): void {
+  micBtn.hidden =
+    voiceMaxSeconds === 0 || typeof MediaRecorder === "undefined" || !navigator.mediaDevices?.getUserMedia;
+}
+
+function clock(s: number): string {
+  return `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+}
+
+micBtn.addEventListener("click", () => {
+  if (recorder) stopRecording();
+  else void startRecording();
+});
+
+async function startRecording(): Promise<void> {
+  if (busy || recorder) return;
+  let stream: MediaStream;
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  } catch {
+    setStatus(t("voiceDenied"));
+    return;
+  }
+  // Ogg/Opus where the browser records it (the bot takes it as is); anything else becomes WAV below.
+  const rec = MediaRecorder.isTypeSupported(OGG_OPUS)
+    ? new MediaRecorder(stream, { mimeType: OGG_OPUS })
+    : new MediaRecorder(stream);
+  const chunks: Blob[] = [];
+  rec.ondataavailable = (e) => {
+    if (e.data.size) chunks.push(e.data);
+  };
+  rec.onstop = () => {
+    for (const track of stream.getTracks()) track.stop();
+    void finishRecording(new Blob(chunks, { type: rec.mimeType }), (Date.now() - recordStart) / 1000);
+  };
+  recorder = rec;
+  recordStart = Date.now();
+  rec.start();
+  micBtn.classList.add("recording");
+  micBtn.setAttribute("aria-label", t("voiceStop"));
+  micBtn.querySelector("use")?.setAttribute("href", "#i-stop");
+  setStatus(t("recording", { time: clock(0) }));
+  recordTimer = window.setInterval(() => {
+    const s = (Date.now() - recordStart) / 1000;
+    setStatus(t("recording", { time: clock(s) }));
+    if (s >= voiceMaxSeconds) stopRecording();
+  }, 250);
+}
+
+function stopRecording(): void {
+  window.clearInterval(recordTimer);
+  const rec = recorder;
+  recorder = null;
+  micBtn.classList.remove("recording");
+  micBtn.setAttribute("aria-label", t("voice"));
+  micBtn.querySelector("use")?.setAttribute("href", "#i-mic");
+  setStatus("");
+  if (rec && rec.state !== "inactive") rec.stop();
+}
+
+async function finishRecording(blob: Blob, seconds: number): Promise<void> {
+  if (seconds < 1 || blob.size === 0) {
+    setStatus(t("voiceShort"));
+    return;
+  }
+  let audio = blob;
+  let mediaType = "audio/ogg";
+  if (!blob.type.startsWith("audio/ogg")) {
+    try {
+      audio = await toWav(blob);
+      mediaType = "audio/wav";
+    } catch {
+      setStatus(t("voiceFailed"));
+      return;
+    }
+  }
+  await send("", { file: { blob: audio, name: `🎤 ${clock(seconds)}`, mediaType } });
+}
+
+/**
+ * WebM or MP4 (what most browsers record) as 16 kHz mono WAV, which the transcriber takes: about 32 KB a
+ * second, so 2 minutes stay under the 5 MB voice limit.
+ */
+async function toWav(blob: Blob): Promise<Blob> {
+  const ctx = new AudioContext();
+  let decoded: AudioBuffer;
+  try {
+    decoded = await ctx.decodeAudioData(await blob.arrayBuffer());
+  } finally {
+    void ctx.close();
+  }
+  const rate = 16_000;
+  const offline = new OfflineAudioContext(1, Math.max(1, Math.ceil(decoded.duration * rate)), rate);
+  const source = offline.createBufferSource();
+  source.buffer = decoded;
+  source.connect(offline.destination);
+  source.start();
+  const samples = (await offline.startRendering()).getChannelData(0);
+  const view = new DataView(new ArrayBuffer(44 + samples.length * 2));
+  const ascii = (at: number, s: string) => {
+    for (let i = 0; i < s.length; i++) view.setUint8(at + i, s.charCodeAt(i));
+  };
+  ascii(0, "RIFF");
+  view.setUint32(4, 36 + samples.length * 2, true);
+  ascii(8, "WAVE");
+  ascii(12, "fmt ");
+  view.setUint32(16, 16, true); // format chunk size
+  view.setUint16(20, 1, true); // PCM
+  view.setUint16(22, 1, true); // mono
+  view.setUint32(24, rate, true);
+  view.setUint32(28, rate * 2, true); // bytes a second
+  view.setUint16(32, 2, true); // bytes a sample
+  view.setUint16(34, 16, true); // bits a sample
+  ascii(36, "data");
+  view.setUint32(40, samples.length * 2, true);
+  for (let i = 0; i < samples.length; i++) {
+    const v = Math.max(-1, Math.min(1, samples[i] ?? 0));
+    view.setInt16(44 + i * 2, v < 0 ? v * 0x8000 : v * 0x7fff, true);
+  }
+  return new Blob([view], { type: "audio/wav" });
 }
 
 function copyButton(bubble: HTMLElement): HTMLButtonElement {
@@ -599,6 +816,7 @@ function setBusy(on: boolean): void {
   for (const b of document.querySelectorAll<HTMLButtonElement>(".country, .topic-card, .topic-row"))
     b.disabled = on;
   attachBtn.disabled = on;
+  micBtn.disabled = on;
   newChatBtn.disabled = on;
   forgetBtn.disabled = on;
   refreshInput();
@@ -780,6 +998,11 @@ async function loadConfig(): Promise<void> {
       if (typeof data.guides_updated === "string" && /^\d{4}-\d{2}-\d{2}$/.test(data.guides_updated)) {
         guidesUpdated = data.guides_updated;
       }
+      const voiceMax = Number(data.voice_max_seconds);
+      if (Number.isInteger(voiceMax) && voiceMax >= 0 && voiceMax <= 600) {
+        voiceMaxSeconds = voiceMax;
+        renderMic();
+      }
       const fileMax = Number(data.file_max_bytes);
       if (Number.isInteger(fileMax) && fileMax >= 0 && fileMax <= 50 * 1024 * 1024) {
         fileMaxBytes = fileMax;
@@ -898,10 +1121,15 @@ async function refreshGuide(): Promise<void> {
 
 async function send(
   raw: string,
-  { fromInput = false, silent = false, noNewSession = false } = {},
+  {
+    fromInput = false,
+    silent = false,
+    noNewSession = false,
+    file: recorded,
+  }: { fromInput?: boolean; silent?: boolean; noNewSession?: boolean; file?: PendingFile } = {},
 ): Promise<void> {
   const text = cleanText(raw);
-  const file = fromInput ? pendingFile : null;
+  const file = recorded ?? (fromInput ? pendingFile : null);
   if ((!text && !file) || busy) return;
   if (charCount(text) > maxChars) {
     setStatus(t("tooLong", { n: maxChars }));
@@ -914,7 +1142,10 @@ async function send(
 
   setStatus("");
   setBusy(true);
-  if (!silent) addMessage("user", text, file ? { file } : {});
+  if (!silent) {
+    for (const old of feed.querySelectorAll(".choices")) old.remove();
+    addMessage("user", text, file ? { file } : {});
+  }
   if (fromInput) {
     input.value = "";
     pendingFile = null; // sent with this message; its thumbnail stays in the sent bubble
@@ -952,6 +1183,7 @@ async function send(
     });
     restore = false;
     if (!silent && !reply) addMessage("bot", t("busy"), { error: true }); // the server sent nothing back
+    if (bubble) addChoices(bubble, reply);
     if (meta && SOURCE_LINE.test(reply)) addRating(meta);
     void refreshGuide();
   } catch (e) {

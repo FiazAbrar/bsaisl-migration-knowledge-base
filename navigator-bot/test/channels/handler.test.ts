@@ -66,4 +66,17 @@ describe("webFiles", () => {
     const raw = { parts: [part(`data:image/png;base64,${png.toString("base64")}`)] };
     expect(toIncoming("whatsapp", "u", [{ text: "hi", attachments: [], raw }]).kind).toBe("text");
   });
+
+  it("takes a voice recording from the web page as a voice note", async () => {
+    const wav = Buffer.from("RIFF....WAVEfmt ");
+    const raw = {
+      parts: [
+        { type: "file", mediaType: "audio/wav", url: `data:audio/wav;base64,${wav.toString("base64")}` },
+      ],
+    };
+    const incoming = toIncoming("web", "u", [{ text: "", attachments: [], raw }]);
+    expect(incoming.kind).toBe("voice");
+    expect(incoming.audio?.[0]?.mediaType).toBe("audio/wav");
+    expect(Buffer.from((await incoming.audio?.[0]?.fetch()) ?? [])).toEqual(wav);
+  });
 });

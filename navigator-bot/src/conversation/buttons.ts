@@ -43,16 +43,20 @@ const TRAILING =
 const EDGE_PUNCTUATION = /^[\s,،।:;.\-–]+|[\s,،।:;.\-–]+$/g;
 
 /** Where one choice's words end: a comma, a full stop or question mark, or "and" between choices. */
-const CLAUSE_BREAK = /[,،।;?!\n]|\s(?:আর|এবং|and)\s/u;
-/** Words that tie a digit to its choice: "**1** লিখলে মেডিকেল", "**1** for the medical", "**1** = ভিসা". */
-const TIE = /^\s*(?:লিখলে|লিখুন|লিখে পাঠান|চাপলে|চাপুন|পাঠালে|দিলে|for|=|-|–|:)\s*/iu;
+const CLAUSE_BREAK = /[,،।;?!\n]|\.\s|\s(?:আর|এবং|and)\s/u;
+/**
+ * Words that tie a digit to its choice: "**1** লিখলে মেডিকেল", "**1** for the medical", "**1** to see the
+ * fees", "**1** = ভিসা".
+ */
+const TIE =
+  /^\s*(?:লিখলে|লিখুন|লিখে পাঠান|চাপলে|চাপুন|পাঠালে|দিলে|for|to (?:see|learn|know|get|read|find out)|to|=|-|–|:)\s*/iu;
 const firstClause = (s: string) => s.split(CLAUSE_BREAK)[0] ?? "";
 /** Words that only point at the words before them ("…চলে, তা জানতে **1**") or join choices: not a name. */
 const POINTER = /^(?:তা|তাহলে|তা হলে|উত্তরে|এটা|সেটা|এ বিষয়ে|বা|অথবা|or|and|then)$/iu;
 
 /** The words naming a choice before its digit: the last clause, or the one before it when that is "তা". */
 function lastClause(s: string): string {
-  const parts = s.split(/(,|،)|[।;?!\n]|\s(?:আর|এবং|and)\s/u);
+  const parts = s.split(/(,|،)|[।;?!\n]|\.\s|\s(?:আর|এবং|and)\s/u);
   const clauses = parts.filter((p) => p !== undefined && p !== "," && p !== "،");
   const last = clauses.at(-1) ?? "";
   if (!POINTER.test(clean(last))) return last;

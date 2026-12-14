@@ -228,8 +228,13 @@ over the AI SDK's message stream protocol (`src/server.ts` → Chat SDK's web ad
   save data, shows it in a chip with ✕, and sends it inside the message as a data URL, up to `DOC_MAX_MB`
   (shown only when document reading is on). The server reads it in memory with the same check as WhatsApp.
 - **Language button.** English/বাংলা switches the page and the answers (`POST /api/lang`), also after "New chat".
-- **Under each answer:** copy, "Send on WhatsApp" (opens WhatsApp with the answer and the page address), and on
-  the latest factual answer 👍/👎 (`POST /api/rate`), stored like a WhatsApp rating.
+- **Under each answer:** copy, "Send on WhatsApp" (opens WhatsApp with the answer and the page address),
+  "Listen" (the phone's own text-to-speech, shown only when the phone has a voice for the page's language), the
+  follow-up choices as buttons (read as on WhatsApp, `followUpChoices`), and on the latest factual answer 👍/👎
+  (`POST /api/rate`), stored like a WhatsApp rating.
+- **Voice messages.** The 🎤 button records up to `VOICE_MAX_SECONDS`; Ogg/Opus is sent as is, anything else
+  (most browsers record WebM or MP4) is turned into 16 kHz mono WAV in the page. It goes inside the message like a
+  photo and is written down by the same transcriber as WhatsApp voice notes; never stored.
 - **Turn it off** with `WEB_CHAT=off`.
 
 ## Abuse limits and AI budgets

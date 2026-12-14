@@ -676,3 +676,38 @@ textarea:focus-visible { outline: none; }  /* the whole input shell shows focus 
   color: var(--ink-muted); cursor: pointer; font-size: 15px;
 }
 .rate-btn:hover:not(:disabled) { border-color: var(--line); color: var(--magenta-ink); }
+
+/* Follow-up choices under the latest answer (tap = send the digit). */
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+.choice-btn {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--magenta-ink);
+  background: var(--surface);
+  color: var(--magenta-ink);
+  cursor: pointer;
+}
+.choice-btn:hover,
+.choice-btn:focus-visible {
+  background: var(--magenta);
+  color: var(--on-magenta);
+}
+
+/* The voice button while recording. */
+.mic-btn.recording {
+  color: var(--danger);
+  animation: mic-pulse 1.2s ease-in-out infinite;
+}
+@keyframes mic-pulse {
+  50% { opacity: 0.45; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mic-btn.recording { animation: none; }
+}

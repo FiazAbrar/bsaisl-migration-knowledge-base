@@ -68,6 +68,18 @@ describe("followUpChoices", () => {
     ]);
   });
 
+  it("reads choices in an English answer, each ending at its full stop", () => {
+    const labels = (t: string) => followUpChoices(t).map((c) => c.label);
+    expect(
+      labels(
+        "Reply **1** for the fees you pay in Bangladesh, step by step. Reply **2** to learn how to check an agency.",
+      ),
+    ).toEqual(["1. fees you pay in", "2. how to check an"]);
+    expect(
+      labels("Reply **1** to see the legal fees step by step. Reply **2** to see how to check an offer."),
+    ).toEqual(["1. legal fees step", "2. how to check an"]);
+  });
+
   it("finds no choices in one offer, a numbered step list, or digits out of order", () => {
     expect(followUpChoices("অনুমতিপত্র কীভাবে খুঁজবেন জানতে **1** লিখুন।")).toEqual([]);
     expect(followUpChoices("1. প্রথম ধাপ\n2. দ্বিতীয় ধাপ")).toEqual([]);

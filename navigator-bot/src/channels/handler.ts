@@ -159,7 +159,7 @@ export function webFiles(raw: unknown): Attachment[] {
     if (!m?.[1] || !m[2]) continue;
     const data = Buffer.from(m[2], "base64");
     files.push({
-      type: m[1].startsWith("image/") ? "image" : "file",
+      type: m[1].startsWith("image/") ? "image" : m[1].startsWith("audio/") ? "audio" : "file",
       mimeType: m[1],
       data,
       size: data.byteLength,
@@ -183,13 +183,18 @@ export function toIncoming(
   const texts = messages.map((m) => m.text.trim()).filter((t) => t && !isPlaceholder(t));
   const base = { channel, userKey: key, ...(ipKey ? { ipKey } : {}) };
   const typed = texts.length ? { text: texts.join("\n") } : {};
-  const file = messages
-    .flatMap((m) => [...(m.attachments ?? []), ...(channel === "web" ? webFiles(m.raw) : [])])
+  // The web page sends a photo, PDF or voice recording inside the message (webFiles).
+  const attached = messages.map((m) => ({
+    raw: m.raw,
+    attachments: [...(m.attachments ?? []), ...(channel === "web" ? webFiles(m.raw) : [])],
+  }));
+  const file = attached
+    .flatMap((m) => m.attachments)
     .map(readableFile)
     .find((f) => f !== undefined);
   if (file) return { ...base, kind: "file", file, ...typed };
-  const audio = messages.flatMap((m) =>
-    (m.attachments ?? []).map((a) => audioFile(a, durationOf(m.raw))).filter((a) => a !== undefined),
+  const audio = attached.flatMap((m) =>
+    m.attachments.map((a) => audioFile(a, durationOf(m.raw))).filter((a) => a !== undefined),
   );
   if (audio.length) return { ...base, kind: "voice", audio, ...typed };
   if (texts.length === 0) return { ...base, kind: "other" };

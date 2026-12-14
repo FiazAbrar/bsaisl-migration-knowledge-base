@@ -287,8 +287,12 @@ describe("web chat", () => {
   });
 
   it("says files aren't read on the web when document reading is off", async () => {
-    const config = (await (await app.http.request("/api/config")).json()) as { file_max_bytes: number };
+    const config = (await (await app.http.request("/api/config")).json()) as {
+      file_max_bytes: number;
+      voice_max_seconds: number;
+    };
     expect(config.file_max_bytes).toBe(0);
+    expect(config.voice_max_seconds).toBe(0);
   });
 
   it("refuses requests from another website", async () => {

@@ -71,6 +71,8 @@ export interface ServerDeps {
   /** The visa checker (VISA_CHECK), and its screenshot reader when the AI is connected. */
   visaChecker?: VisaService;
   visaReader?: VisaReader;
+  /** True when voice messages are written down (VOICE, with the AI connected). */
+  voice?: boolean;
 }
 
 /** The hashed IP of the web request that carried each session's latest message (read by the handler). */
@@ -232,6 +234,9 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
   if (config.web.enabled) {
     const web = bot.webhooks.web;
     if (!web) throw new Error("Web adapter missing");
+    const voiceOn = Boolean(deps.voice);
+    // The largest photo, PDF or recording a web message may carry.
+    const fileMax = Math.max(deps.docReader ? config.docs.maxBytes : 0, voiceOn ? config.voice.maxBytes : 0);
     const forbidden = (c: Context) =>
       !sameSite(
         c.req.header("sec-fetch-site"),
@@ -249,6 +254,8 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
         guides_updated: k?.meta.guidesUpdated ?? null,
         // The largest photo or PDF the chat takes (0: files aren't read here).
         file_max_bytes: deps.docReader ? config.docs.maxBytes : 0,
+        // Voice messages recorded in the page, written down like WhatsApp voice notes (0: off).
+        voice_max_seconds: voiceOn ? config.voice.maxSeconds : 0,
       });
     });
 
@@ -331,9 +338,9 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
 
     app.post(
       "/api/chat",
-      // A photo or PDF comes inside the message as base64 (a third larger), when files are read here.
+      // A photo, PDF or voice recording comes inside the message as base64 (a third larger), when read here.
       bodyLimit({
-        maxSize: deps.docReader ? Math.ceil((config.docs.maxBytes * 4) / 3) + CHAT_BODY_MAX : CHAT_BODY_MAX,
+        maxSize: fileMax > 0 ? Math.ceil((fileMax * 4) / 3) + CHAT_BODY_MAX : CHAT_BODY_MAX,
         onError: (c) => c.json({ error: "too_large" }, 413),
       }),
       async (c) => {

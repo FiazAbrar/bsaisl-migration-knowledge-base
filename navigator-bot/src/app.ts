@@ -196,6 +196,7 @@ export async function buildApp({
       ...(fetchFn ? { fetchFn } : {}),
       ...(verifier ? { verifier } : {}),
       ...(docReader ? { docReader } : {}),
+      ...(voiceFlow ? { voice: true } : {}),
       ...(visaChecker ? { visaChecker } : {}),
       ...(visaReader ? { visaReader } : {}),
     },

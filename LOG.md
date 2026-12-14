@@ -18,6 +18,18 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-14 · Web chat: voice messages, "Listen", follow-up choices as buttons; English choice labels · agent for Angkon-Dutta-Joy
+
+- **Why:** the rest of the website work (batch 2) and the web's missing choice buttons. Angkon said on 14 Dec to keep Gemini for voice if it works well, so web voice uses the same transcriber as WhatsApp (Gemini 3.5 Flash-Lite).
+- **Done:**
+  - 🎤 in the message box (shown when voice notes are on): records up to 2 minutes; Ogg/Opus goes as is, anything else (Chrome and most phones record WebM, Safari MP4) is turned into 16 kHz mono WAV in the page (about 32 KB a second, under the 5 MB voice limit). It travels inside the chat message like a photo; the server takes a web audio part as a voice note (`webFiles`, `toIncoming`), so the WhatsApp voice flow answers it with "🎤 I heard: …". `/api/config` gives `voice_max_seconds`; the chat body limit is the larger of the document and voice limits.
+  - "Listen" under each answer reads it aloud with the phone's own text-to-speech, without the source line, one answer at a time; hidden when the phone has no voice for the page's language.
+  - The answer's follow-up choices are buttons on the web too, read by the same `followUpChoices` as WhatsApp (imported into the page); a tap sends the digit, and only the latest answer keeps them. The privacy notice after a first answer no longer hides them.
+  - `followUpChoices` reads English answers properly (for WhatsApp too, since English answers are new): a full stop ends a choice, and "to see / to learn" tie a digit to its words. "Reply **1** to see the legal fees…" was labelled "to see the legal" for both buttons; now "1. legal fees step", "2. how to check an".
+- **Checked by:** tsc, biome, 610 tests (new: a web WAV part becomes a voice note; `voice_max_seconds` off in test mode; English labels). Local copy in the browser pane (temporary database, real AI, about $0.10): a 3.6 s clip spoken by Windows text-to-speech fed to the page in place of the microphone; Chromium recorded WebM, the page made WAV, the bot wrote it down word for word ("How much does it cost to go to Malaysia for work?") and answered; a first answer with the privacy notice showed its choice buttons; tapping the first sent "1" and got the right follow-up, and the old buttons went; "Listen" showed on an English answer and was hidden on Bangla ones (this computer has no Bangla voice).
+- **Also researched (no change):** OpenRouter's Auto router. Not for answers: its pool favours the cheap models that failed our 12 Dec evals, a model switch loses our Anthropic prompt cache, our provider order turns its sticky routing off, it adds about 0.65 s, and nothing is published on its Bangla. Suggested instead: a `models` fallback list and "ZDR only" in the OpenRouter privacy settings.
+- **Open:** not yet tried on a real phone or with real Bangla speech; Safari's MP4 path is untested.
+
 ## 2026-12-13 · Bot: answers in English when the person asks for it · agent for Angkon-Dutta-Joy
 
 - **Why:** the bot answered only in Bangla, even to someone who asked for English. Decision (Angkon, 13 Dec): Bangla by default; English only when the person asks.
