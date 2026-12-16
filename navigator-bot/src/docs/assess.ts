@@ -11,6 +11,8 @@
  * - a screenshot sent for such a search: is it the same company as asked about (number, else name). In those
  *   countries the person's own search is the register check, so the bot doesn't look it up again; where the
  *   bot can search, it does, which also catches an edited screenshot;
+ * - a work permit issued abroad: its validity, age and type code against the country's rules, and who can
+ *   confirm it (src/verify/catalog.ts, `rules.workPermit`);
  * - money: fees to a person's own account, cash, any fee at all (get a receipt);
  * - warning signs the reader saw (a visit visa for a job, pressure to pay fast, edits).
  *
@@ -18,7 +20,7 @@
  * names, numbers, status words and the job title are shown, cleaned like any registry text.
  */
 import { safeText } from "../verify/answer.ts";
-import type { CountryCatalogEntry } from "../verify/catalog-types.ts";
+import type { CountryCatalogEntry, WorkPermitRules } from "../verify/catalog-types.ts";
 import {
   type EffectiveMode,
   effectiveMode,
@@ -74,6 +76,7 @@ const KIND: Record<DocReading["kind"], Record<Lang, string>> = {
   employment_contract: { en: "an employment contract", bn: "চাকরির চুক্তিপত্র" },
   visa: { en: "a visa", bn: "ভিসা" },
   permission_letter: { en: "a BMET permission letter", bn: "বিএমইটি অনুমতিপত্র" },
+  work_permit: { en: "a work permit", bn: "বিদেশের কাজের অনুমতিপত্র" },
   demand_letter: { en: "a demand letter", bn: "ডিমান্ড লেটার" },
   receipt: { en: "a receipt", bn: "টাকার রসিদ" },
   id_document: { en: "an ID document", bn: "পরিচয়পত্র" },
@@ -175,6 +178,14 @@ const T = {
       `It says the employer will keep your passport. In ${country} the law never allows this: don't sign until it is taken out.`,
     feeOverCap: (paid: string, cap: string, country: string) =>
       `It asks for Tk ${paid}. The government's maximum cost for ${country} is Tk ${cap}, everything included, and your BMET permission letter may set it lower.`,
+    permitTooLong: (permit: string, months: number, max: number) =>
+      `It says it is valid for ${months} months, but a ${permit} is valid for at most ${max} months from the day it is issued. Don't pay anyone until the issuing office or the embassy has confirmed it.`,
+    permitOld: (permit: string, date: string, max: number, olderOk: string) =>
+      `It was issued on ${date}. A ${permit} is valid for at most ${max} months, so it may have expired. ${olderOk}`,
+    permitEnded: (date: string) =>
+      `The date on it passed on ${date}. Ask the issuing office if it is still valid.`,
+    permitCheck:
+      "I can't confirm a foreign work permit from a photo. Ask the country's embassy or the office that issued it before you pay.",
     hoursOver: (hours: number, max: number, domestic: number | undefined) =>
       `It says ${hours} hours a day. Normal hours are at most ${max} a day${domestic ? ` (${domestic} for house workers)` : ""}; any more is overtime and must be paid extra.`,
     hoursOverDomestic: (hours: number, max: number) =>
@@ -277,6 +288,14 @@ const T = {
       `এতে লেখা আছে, নিয়োগকর্তা আপনার পাসপোর্ট রেখে দেবে। ${country}-এ আইন কখনোই এটি করতে দেয় না: এই শর্ত বাদ না দেওয়া পর্যন্ত সই করবেন না।`,
     feeOverCap: (paid: string, cap: string, country: string) =>
       `এতে ${paid} টাকা চাওয়া হয়েছে। ${country}-এর জন্য সরকার-নির্ধারিত সর্বোচ্চ খরচ সব মিলিয়ে ${cap} টাকা, আর আপনার বিএমইটি অনুমতিপত্রে এর চেয়েও কম লেখা থাকতে পারে।`,
+    permitTooLong: (permit: string, months: number, max: number) =>
+      `এতে মেয়াদ ${months} মাস লেখা, কিন্তু ${permit} ইস্যুর দিন থেকে সর্বোচ্চ ${max} মাস বৈধ থাকে। যে অফিস এটি দিয়েছে তারা বা দূতাবাস নিশ্চিত না করা পর্যন্ত কাউকে টাকা দেবেন না।`,
+    permitOld: (permit: string, date: string, max: number, olderOk: string) =>
+      `এটি ইস্যু হয়েছে ${date} তারিখে। ${permit} সর্বোচ্চ ${max} মাস বৈধ থাকে, তাই এর মেয়াদ শেষ হয়ে থাকতে পারে। ${olderOk}`,
+    permitEnded: (date: string) =>
+      `এতে লেখা মেয়াদ ${date} তারিখে শেষ হয়েছে। এখনো বৈধ কি না, যে অফিস দিয়েছে তাদের কাছে জানুন।`,
+    permitCheck:
+      "ছবি দেখে বিদেশের কাজের অনুমতিপত্র নিশ্চিত করা যায় না। টাকা দেওয়ার আগে ওই দেশের দূতাবাস বা যে অফিস এটি দিয়েছে, তাদের কাছে যাচাই করুন।",
     hoursOver: (hours: number, max: number, domestic: number | undefined) =>
       `এতে দিনে ${hours} ঘণ্টা কাজের কথা আছে। স্বাভাবিক কাজের সময় দিনে সর্বোচ্চ ${max} ঘণ্টা${domestic ? ` (গৃহকর্মীদের ${domestic} ঘণ্টা)` : ""}; এর বেশি হলে তা ওভারটাইম, আর তার জন্য বাড়তি টাকা দিতে হবে।`,
     hoursOverDomestic: (hours: number, max: number) =>
@@ -313,6 +332,7 @@ const EMPLOYER_KINDS = new Set([
   "employment_contract",
   "visa",
   "permission_letter",
+  "work_permit",
   "demand_letter",
 ]);
 const ICON: Record<CheckOutcome, string> = { ok: "✅", warning: "⚠️", red_flag: "🚩", could_not_check: "❔" };
@@ -650,6 +670,8 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
     add("expired", "red_flag", t.expired(expiry));
   }
 
+  if (reading.kind === "work_permit") checkPermit(reading.permit, entry?.rules?.workPermit, now(), lang, add);
+
   // The employer: in the official register?
   let registry: LookupResponse | undefined;
   if (EMPLOYER_KINDS.has(reading.kind) && !name && !nameLocal && !number) {
@@ -751,6 +773,40 @@ export async function assess(reading: DocReading, opts: AssessOptions): Promise<
   const done = finish(reading, opts, checks, entry, shownCompany, registry, evidence, isScreenshot);
   return comparison ? { ...done, comparison: comparison.outcome } : done;
 }
+
+/** A work permit issued abroad against what the country's guide says about one (Italy's nulla osta). */
+function checkPermit(
+  p: DocReading["permit"],
+  rules: WorkPermitRules | undefined,
+  now: Date,
+  lang: Lang,
+  add: (id: string, outcome: CheckOutcome, text: string) => void,
+): void {
+  const t = T[lang];
+  const day = (s: string) =>
+    /^20\d{2}-\d{2}-\d{2}$/.test(s.trim()) && !Number.isNaN(Date.parse(s.trim())) ? s.trim() : undefined;
+  const issued = day(p.issuedOn);
+  const until = day(p.validUntil);
+  if (rules) {
+    const name = rules.name[lang];
+    if (p.validMonths > rules.maxMonths)
+      add("permit_validity", "red_flag", t.permitTooLong(name, p.validMonths, rules.maxMonths));
+    if (issued) {
+      const last = new Date(issued);
+      last.setUTCMonth(last.getUTCMonth() + rules.maxMonths);
+      if (last.getTime() < now.getTime())
+        add("permit_old", "warning", t.permitOld(name, issued, rules.maxMonths, rules.olderOk[lang]));
+    }
+    const code = p.typeCode.toUpperCase().replace(/[^A-Z]+/g, "/");
+    const known = rules.codes?.find((c) => c.code === code.replace(/^\/|\/$/g, ""));
+    if (known) add("permit_code", "warning", known.text[lang]);
+    add("permit_check", "could_not_check", rules.check[lang]);
+  } else add("permit_check", "could_not_check", t.permitCheck);
+  if (until && Date.parse(until) < now.getTime() - DAY_MS)
+    add("permit_ended", "warning", t.permitEnded(until));
+}
+
+const DAY_MS = 24 * 60 * 60 * 1000;
 
 function finish(
   reading: DocReading,

@@ -1,6 +1,6 @@
 /**
  * Reads a photo, screenshot or PDF a person sends (a company-register result, job offer, contract, visa,
- * BMET permission letter, receipt) with a vision model, into a fixed shape (DocReading). The model only
+ * BMET permission letter, foreign work permit, receipt) with a vision model, into a fixed shape (DocReading). The model only
  * transcribes and labels: it never judges whether a document is real. The checks and every word the person
  * is told come from src/docs/assess.ts, from fixed templates.
  *
@@ -34,6 +34,7 @@ export const DOC_KINDS = [
   "employment_contract",
   "visa",
   "permission_letter",
+  "work_permit",
   "demand_letter",
   "receipt",
   "id_document",
@@ -108,6 +109,18 @@ export const DocReadingSchema = z.object({
       contractMonths: z.number().describe("0 if not shown"),
     })
     .describe("The job offered; empty strings and zeros if there is no job in the document"),
+  permit: z
+    .object({
+      issuedOn: text(20).describe(
+        "The day it was issued, as YYYY-MM-DD (05/01/2026 in Europe is 2026-01-05)",
+      ),
+      validUntil: text(20).describe("The last day it is valid, as YYYY-MM-DD, only if a date is printed"),
+      validMonths: z.number().describe("Its validity in months, only if the paper says so; 0 if not shown"),
+      typeCode: text(10).describe(
+        "Only the letters of its type code in the reference number (P-RM/L/N/2026/123456 → L/N); never the number itself",
+      ),
+    })
+    .describe("Only for a work_permit; empty strings and 0 for every other document"),
   payments: z
     .array(
       z.object({
@@ -147,7 +160,7 @@ export function clampReading(r: DocReading): DocReading {
   };
 }
 
-const INSTRUCTIONS = `You read one document that a Bangladeshi migrant worker sent to a safety helpline: a screenshot of a government company-register search, a job offer, an employment contract, a visa, a BMET permission letter, a demand letter, a receipt, or something else.
+const INSTRUCTIONS = `You read one document that a Bangladeshi migrant worker sent to a safety helpline: a screenshot of a government company-register search, a job offer, an employment contract, a visa, a BMET permission letter, a work permit issued abroad (such as Italy's nulla osta), a demand letter, a receipt, or something else.
 
 Transcribe what is there into the fields. Rules:
 - Copy company names, numbers and status words exactly as shown. A note the register adds to a name (e.g. "- Execution Seizure in Favor of …", حجز تنفيذي) is not part of the name: leave it out of name and report it as the sign court_order_on_company. Never guess or fill in what you can't read: leave it as an empty string (or 0 for numbers).
@@ -155,6 +168,7 @@ Transcribe what is there into the fields. Rules:
 - Several companies or entries on one page (a list of search results, or several branches of one registration number such as 11700-2 and 11700-3): one entry in companies per row, each with its own number exactly as printed (with any branch suffix), status, expiry and issuer. Never merge rows or pick one.
 - nameLatin: the one field where you write something not shown: the Latin spelling of a name written only in another script. Spell what is written; never replace it with another company's name.
 - kind: registry_result only for a search result on a government register or authority's own page; a search engine, social media or a news page is other.
+- kind: permission_letter only for a letter from Bangladesh's BMET or its ministry. A paper in which another country's authority allows an employer to hire a foreign worker (Italy's "Nulla Osta al lavoro", a work permit, a calling visa approval) is work_permit; fill in permit for it.
 - websiteShown: only an address you can actually see in the image.
 - A list of search results: one entry in companies per row, top to bottom (at most 8), each with its own number, name, status and issuer.
 - pageResult: error for a message such as تعذر التحقق من طلبك ("your request could not be verified"), "try again", "invalid captcha", "session expired". no_record for "no records found", "not registered", لا توجد نتائج, 국세청에 등록되어 있지 않은 사업자등록번호.

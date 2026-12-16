@@ -96,6 +96,7 @@ function reading(over: Partial<DocReading> = {}): DocReading {
       hoursPerDay: 0,
       contractMonths: 0,
     },
+    permit: { issuedOn: "", validUntil: "", validMonths: 0, typeCode: "" },
     payments: [],
     signs: [],
     ...over,

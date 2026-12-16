@@ -18,11 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-16 · Bot: five fixes from an end-to-end Italy test; a check for foreign work permits · agent for Angkon-Dutta-Joy
+
+- **Why:** Angkon asked if the bot is really useful to someone who knows nothing and wants to work in Italy. A 14-message test on a local copy, with eight of the same questions put to Gemini and GPT with web search, showed it is more exact on Bangladesh costs and steps, but weaker when the person must decide about a dalal.
+- **Done, document check:** a new document type, a work permit issued abroad (Italy's nulla osta was called a "BMET permission letter"). For Italy it checks the validity (more than 6 months is a red flag), the age, and the L/N code brokers sell, and says how to have it checked; the rules and their fact ids are in `src/verify/catalog.ts` (`rules.workPermit`), so other countries can be added.
+- **Done, answer rules (`prompts/system.md`):** says not to pay until checked when someone asks whether to pay (whether to go stays their choice); asks for a photo of a paper and offers the company check; writes "as of" dates as তথ্য অনুযায়ী, not পর্যন্ত, and uses the date the status was checked; looks again before saying the guide has nothing; names every open work route for someone who would take any job; month names in Bangla.
+- **Checked:** 618 tests pass on main plus these changes (4 new). The Italy questions were asked again after the fixes, and Saudi cost, PKB loan, Malaysia and Qatar questions once each. Each was asked once, so wording will vary; the full eval was not run. The test paper was made up.
+- **Open:** replies are still often over the 180-word limit. The company-check text for Italy still mentions a BMET permission letter, which a worker with their own visa may not have. Missing from the Italy guide: living costs, how to find an employer, how to join the Article 23 courses, the flight price.
+
 ## 2026-12-14 · Bot evals: ten questions to check the bot by hand; cheaper models tried · agent for Angkon-Dutta-Joy
 
 - **Done:** `navigator-bot/evals/manual-check-10.md`: ten questions (Bangla, Banglish, English) to send to the live bot, each with what a right answer must say, may add and must not say, taken from `evals/questions.csv` (checked against the guides on 4 Dec).
-- **Tried and dropped:** cheaper answer models on the 15 quick questions, judged by GPT-6.1 Terra (14 Dec, about $3.20 in all). Must-know points covered: Sonnet 73%, Muse Spark 1.3 33%, DeepSeek V4 Pro 33% (and only 7% faithful to the guide). A prompt tuned for Muse lifted it on those 15 questions but not on 15 unseen ones (33% both ways, Sonnet 47%), so the experiment was deleted. Measured Sonnet's cost per answer (about $0.037): 45% the guide sections it opens, 33% the answer, 12% the cached instructions; caching already works.
-- **Open:** opening fewer sections (estimated 10-20% cheaper) and a cheap-model-for-simple-questions mix are untested.
+- **Tried and dropped:** cheaper answer models on the 15 quick questions, judged by GPT-6.1 Terra (14 Dec, about $3.20 in all). Must-know points covered: Sonnet 73%, Muse Spark 1.3 33%, DeepSeek V4 Pro 33% (and only 7% faithful to the guide). A prompt tuned for Muse lifted it on those 15 questions but not on 15 unseen ones (33% both ways, Sonnet 47%), so the experiment was deleted. Measured Sonnet's cost per answer (about $0.037): 45% writing instructions and opened sections to the cache, 33% the answer, 12% reading the cached instructions, 10% other input; caching already works. Corrected 16 Dec: the guide sections it opens (about 6 per answer) are about 29% of the cost, not 45%.
+- **Open:** opening fewer sections (about 10% cheaper for 4 instead of 6; corrected 16 Dec) and a cheap-model-for-simple-questions mix are untested.
 
 ## 2026-12-14 · Web chat: retry the bot check once before showing "couldn't confirm you're human" · agent for Angkon-Dutta-Joy
 

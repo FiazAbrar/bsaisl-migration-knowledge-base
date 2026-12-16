@@ -503,6 +503,30 @@ export const CATALOG: readonly CountryCatalogEntry[] = [
         },
       },
     ],
+    rules: {
+      workPermit: {
+        name: { en: "nulla osta", bn: "nulla osta (কাজের অনুমতিপত্র)" },
+        maxMonths: 6,
+        olderOk: {
+          en: "Registering it on VFS's work-visa form stops it expiring: ask for proof that it was registered in your name.",
+          bn: "VFS-এর কাজের ভিসার ফর্মে নিবন্ধন করা থাকলে মেয়াদ শেষ হয় না: আপনার নামে নিবন্ধনের প্রমাণ চান।",
+        },
+        codes: [
+          {
+            code: "L/N",
+            text: {
+              en: 'Its number has the code L/N. The Embassy says this code is for highly qualified jobs, and warns about brokers who sell an "L/N carta blu": very few Bangladeshis with one got the visa.',
+              bn: 'এর নম্বরে L/N কোড আছে। দূতাবাস বলে, এই কোড উচ্চ দক্ষতার কাজের জন্য, আর যে দালালরা "L/N carta blu" বিক্রি করে তাদের থেকে সাবধান করে: এটি নিয়ে খুব কম বাংলাদেশিই ভিসা পেয়েছেন।',
+            },
+          },
+        ],
+        check: {
+          en: "No public website checks a nulla osta by its number. Email it to the Italian Embassy in Dhaka, visti.dhaka@esteri.it, and ask the employer for the emails it got from the immigration desk (SUI). Your name, sex and date of birth on it must be exactly as in your passport.",
+          bn: "নম্বর দিয়ে nulla osta যাচাইয়ের কোনো সরকারি ওয়েবসাইট নেই। এটি ঢাকার ইতালীয় দূতাবাসে ইমেইল করুন: visti.dhaka@esteri.it। নিয়োগকর্তার কাছে ইতালির অভিবাসন অফিসের (SUI) পাঠানো ইমেইলগুলো চান। এতে আপনার নাম, লিঙ্গ ও জন্মতারিখ পাসপোর্টের সঙ্গে হুবহু মিলতে হবে।",
+        },
+      },
+      facts: ["W0037", "W0127", "M0013", "M0014", "M0015", "QA0027", "QA0028", "W0129"],
+    },
     evidence: "research/europe.md § Italy",
     checkedOn: "2026-12-04",
   },

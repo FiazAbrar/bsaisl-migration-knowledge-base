@@ -12,6 +12,7 @@ import { clampReading, type DocReader, type DocReading, readableType } from "../
 import { Guard } from "../../src/guard/guard.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { MemoryStore } from "../../src/memory/store.ts";
+import { CATALOG as REAL_CATALOG } from "../../src/verify/catalog.ts";
 import type { CountryCatalogEntry } from "../../src/verify/catalog-types.ts";
 import { createVerifier } from "../../src/verify/index.ts";
 import { hashKey, registerVerifyApi } from "../../src/web/verify-api.ts";
@@ -81,6 +82,7 @@ function reading(over: Partial<DocReading> = {}): DocReading {
       hoursPerDay: 0,
       contractMonths: 0,
     },
+    permit: { issuedOn: "", validUntil: "", validMonths: 0, typeCode: "" },
     payments: [],
     signs: [],
     ...over,
@@ -336,6 +338,65 @@ describe("document checks (assess)", () => {
     });
     expect(a.country?.id).toBe("sg");
     expect(a.registry?.verdict).toBe("found_active");
+  });
+
+  describe("a work permit issued abroad (Italy's nulla osta)", () => {
+    const opts = (lang: "en" | "bn" = "en") => ({
+      service: verifier(),
+      catalog: REAL_CATALOG,
+      lang,
+      now: () => new Date("2026-12-16T00:00:00Z"),
+    });
+    const nullaOsta = (permit: Partial<DocReading["permit"]>) =>
+      reading({
+        kind: "work_permit",
+        country: "it",
+        companies: [company({ name: "TEST EDILIZIA SRL", number: "", role: "employer" })],
+        permit: { issuedOn: "", validUntil: "", validMonths: 0, typeCode: "", ...permit },
+      });
+    const outcomes = (a: Awaited<ReturnType<typeof assess>>) =>
+      Object.fromEntries(a.checks.map((c) => [c.id, c.outcome]));
+
+    it("12 months' validity is a red flag: the law allows six", async () => {
+      const a = await assess(
+        nullaOsta({ issuedOn: "2026-01-05", validMonths: 12, typeCode: "L/N" }),
+        opts("bn"),
+      );
+      expect(outcomes(a)).toMatchObject({
+        permit_validity: "red_flag",
+        permit_old: "warning",
+        permit_code: "warning",
+        permit_check: "could_not_check",
+      });
+      expect(a.risk).toBe("high");
+      expect(a.message).toContain("বিদেশের কাজের অনুমতিপত্র");
+      expect(a.message).toContain("সর্বোচ্চ 6 মাস");
+      expect(a.message).toContain("visti.dhaka@esteri.it");
+      expect(a.message).not.toContain("যা পড়লাম:** বিএমইটি");
+    });
+
+    it("a recent one within six months gets no warning, only how to have it checked", async () => {
+      const a = await assess(nullaOsta({ issuedOn: "2026-10-05", validMonths: 6, typeCode: "L/Q" }), opts());
+      expect(outcomes(a)).toEqual({ permit_check: "could_not_check", registry: "could_not_check" });
+      expect(a.risk).toBe("unknown");
+    });
+
+    it("an old one may still count if it was registered at VFS: a warning, not a red flag", async () => {
+      const a = await assess(nullaOsta({ issuedOn: "2026-06-01" }), opts());
+      expect(outcomes(a).permit_old).toBe("warning");
+      expect(a.message).toContain("VFS");
+      expect(a.risk).toBe("medium");
+    });
+
+    it("another country's permit: says who can confirm it, and ignores a date it can't read", async () => {
+      const a = await assess(
+        { ...nullaOsta({ issuedOn: "05/01/2026", validMonths: 24 }), country: "sg" },
+        opts(),
+      );
+      expect(outcomes(a).permit_check).toBe("could_not_check");
+      expect(outcomes(a).permit_validity).toBeUndefined();
+      expect(outcomes(a).permit_old).toBeUndefined();
+    });
   });
 
   it("an unreadable photo says so and checks nothing", async () => {

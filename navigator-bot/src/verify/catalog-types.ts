@@ -35,6 +35,19 @@ export interface OfficialCheck {
   whyManual: Record<Lang, string>;
 }
 
+/** What the country's guide says a genuine work permit looks like, and how to have one checked. */
+export interface WorkPermitRules {
+  name: Record<Lang, string>;
+  /** Longest validity from the day of issue, in months. */
+  maxMonths: number;
+  /** What can keep an older one valid, as a full sentence. */
+  olderOk: Record<Lang, string>;
+  /** Type codes (letters only) that brokers misuse, and what to know about each. */
+  codes?: { code: string; text: Record<Lang, string> }[];
+  /** How to have it checked, as full sentences. */
+  check: Record<Lang, string>;
+}
+
 export interface CountryRules {
   /** Most hours a day the labour law allows for most jobs. */
   maxHoursPerDay?: number;
@@ -44,6 +57,8 @@ export interface CountryRules {
   feeCapBdt?: number;
   /** The law never lets the employer keep the worker's passport. */
   passportKeepingBanned?: boolean;
+  /** The work permission an employer there gets for the worker (Italy's nulla osta). */
+  workPermit?: WorkPermitRules;
   /** The fact ids behind these numbers (countries/<guide>/facts.csv). */
   facts: string[];
 }
