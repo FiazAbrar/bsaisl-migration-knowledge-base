@@ -7,6 +7,7 @@ import {
   tidyAnswer,
   toMarkdownBold,
   withCachePoint,
+  withoutGarbledSympathy,
 } from "../../src/ai/answerer.ts";
 import { createMemoryUpdater } from "../../src/ai/memory.ts";
 import { significantNumbers, unsupportedNumbers } from "../../src/ai/numbers.ts";
@@ -203,7 +204,9 @@ describe("AiAnswerer", () => {
   });
 
   it("asks again when the answer has a number the guides don't contain", async () => {
+    const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const { model, prompts } = scripted([
+      toolCall("read_sections", { section_ids: [section?.id] }, "c1"),
       text("The fee is 999,999 taka."),
       text("I couldn't confirm the fee in the guide."),
     ]);
@@ -211,9 +214,38 @@ describe("AiAnswerer", () => {
       input("fee?"),
     );
     expect(answer.text).toBe("I couldn't confirm the fee in the guide.");
-    expect(JSON.stringify(prompts.at(-1))).toContain("999999");
+    const again = prompts.at(-1) as { role: string }[];
+    expect(JSON.stringify(again.filter((m) => m.role === "system"))).toContain("999999");
+    // The draft is not in the conversation, so the model can't answer it as if the person had written it.
+    expect(JSON.stringify(again)).not.toContain("999,999");
+    expect(again.filter((m) => m.role !== "system")).toHaveLength(1);
+    expect(JSON.stringify(again.at(-1))).toContain("fee?");
     expect(answer.trace?.retried).toBe(true);
     expect(answer.trace?.unsupported).toEqual([]);
+  });
+
+  it("asks again when a question about money was answered without opening a guide", async () => {
+    const section = kb.sections.find((s) => s.path.includes("Is it open now"));
+    const { model, prompts } = scripted([
+      text("Don't pay until it is checked."),
+      toolCall("read_sections", { section_ids: [section?.id] }, "c1"),
+      text("Reports say fees are capped at 165,000 taka."),
+    ]);
+    const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
+      input("dalal wants 500,000 taka, ok?"),
+    );
+    expect(answer.text).toBe("Reports say fees are capped at 165,000 taka.");
+    expect(JSON.stringify(prompts.at(-1))).toContain("without opening any guide section");
+    expect(answer.trace?.sections).toHaveLength(1);
+  });
+
+  it("leaves a reply without figures alone when no guide was needed", async () => {
+    const { model } = scripted([text("You're welcome.")]);
+    const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
+      input("thanks"),
+    );
+    expect(answer.text).toBe("You're welcome.");
+    expect(answer.trace?.steps).toBe(1);
   });
 
   it("asks once more when the model ends without a reply", async () => {
@@ -271,5 +303,23 @@ describe("withCachePoint", () => {
     const first = withCachePoint([{ role: "user", content: "hi" }, results("a", "b", "c")]);
     const next = withCachePoint([...first, results("d", "e")]);
     expect(marks(next)).toEqual([false, false, false, false, false, true]);
+  });
+});
+
+describe("withoutGarbledSympathy", () => {
+  it("drops an opening that repeats how long it has been", () => {
+    expect(withoutGarbledSympathy("দুই বছর খবর না পেয়ে থাকা খুব কষ্টের। আজই ফোন করুন।")).toBe("আজই ফোন করুন।");
+    expect(withoutGarbledSympathy("সাত মাস এভাবে থাকা খুব কঠিন। তবু পথ আছে।")).toBe("পথ আছে।");
+  });
+
+  it("keeps sympathy without a time, and openings that say more", () => {
+    for (const t of [
+      "খবর না পেয়ে অপেক্ষা করা খুব কঠিন। আজই ফোন করুন।",
+      "দুই বছর ধরে চাপ, তাই আজই 16699 নম্বরে ফোন করুন। এটা ফ্রি।",
+      "সাত মাস পার হলে জরিমানা হয়, এটা ভয়ের। ফোন করুন।",
+      "আপনার ভয়টা ঠিক: কৃষি ভিসায় 9 মাস পরে ফিরতে হয়। কাগজ দেখুন।",
+      "দুই বছর খবর না পেয়ে থাকা খুব কষ্টের।",
+    ])
+      expect(withoutGarbledSympathy(t)).toBe(t);
   });
 });

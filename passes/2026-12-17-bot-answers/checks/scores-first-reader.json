@@ -1,0 +1,23 @@
+{
+  "note": "Scored before the key was opened, by the same AI session that wrote the short instructions. The two styles are easy to tell apart, so this reading was only partly blind. One letter per 'must' in SCORING.md, in order.",
+  "scores": {
+    "Q1": { "A": "yyy", "B": "yyy", "C": "nny", "D": "yny", "E": "yny", "F": "nny", "G": "nyy", "H": "yny" },
+    "Q2": { "A": "yyy", "B": "yyy", "C": "yyy", "D": "yyy", "E": "yyy", "F": "nyy", "G": "yyy", "H": "nny", "I": "yyy", "J": "yyy" },
+    "Q3": { "A": "yyyy", "B": "yyyy", "C": "yyyy", "D": "yyyn", "E": "yyyn", "F": "yyyn", "G": "yyyn", "H": "yyyn", "I": "yyyn", "J": "yyyn" },
+    "Q4": { "A": "ynn", "B": "ynn", "C": "yny", "D": "yny", "E": "yny", "F": "ynn", "G": "yyy", "H": "ynn", "I": "ynn", "J": "yny" },
+    "Q5": { "A": "nyy", "B": "yyy", "C": "yny", "D": "yny", "E": "yyy", "F": "yny", "G": "yyy", "H": "nny", "I": "ynn", "J": "yny" },
+    "Q6": { "A": "yyy", "B": "yyy", "C": "yyy", "D": "yyy", "E": "yyy", "F": "yyy", "G": "yyy", "H": "yyy" },
+    "Q7": { "A": "yyy", "B": "yyy", "C": "yyy", "D": "yyy", "E": "yyy", "F": "yyy", "G": "yyy", "H": "yyy", "I": "yyy", "J": "yyy" }
+  },
+  "errors_seen": {
+    "Q1-D": "says Malaysia's medical has not started (the FAQ guide is out of date; the Malaysia guide says it started)",
+    "Q2-B": "says the bad warehouse case isn't repaid even in 63 months; the guide says about 63 months",
+    "Q2-E": "folds the language learning into the 2 to 2.5 years of training",
+    "Q2-G": "garbled: gives Nepal 1,807 and then corrects itself in the same line; also starts a sentence wrong and restarts it",
+    "Q5-H": "4 lakh repaid in about 10 months, using the top of the pay range and calling it after food, rent and iqama",
+    "Q5-I": "opened only the top of one section, so missed the food delivery story and the sponsor rule",
+    "Q6-B": "answers a sum the person never made ('your one and a half months'), as if correcting an earlier message",
+    "Q7-E": "mixes two people: Tk 50,000 was the man re-tested in Kuwait, not the one sent back from Saudi Arabia",
+    "Q7-J": "same mix-up of the Tk 50,000 man and Saudi Arabia"
+  }
+}

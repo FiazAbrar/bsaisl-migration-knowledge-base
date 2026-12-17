@@ -154,16 +154,21 @@ About 72,900 people: Saudi Arabia 64,100 (38,800 of them women), Kuwait 4,300, Q
 
 You should pay nothing (Saudi Arabia guide, Step 2: Find the job through an approved agency). Many women do pay (Saudi Arabia guide, Women domestic workers: the money should run the other way). Women who later complained to BMET had paid Tk 31,900 on average <sup>[N17](#n17)</sup>. One woman's family mortgaged land to pay a broker Tk 80,000 <sup>[N18](#n18)</sup>. She worked eight months in Saudi Arabia and was never paid <sup>[N18](#n18)</sup>.
 
+**Pay.** The agreement Saudi Arabia and Bangladesh made in 2015 set SR 800 a month (about Tk 26,400) (Saudi Arabia guide, Work visa: domestic worker, Your rights at work). Two women on video were paid between SR 800 and SR 1,200 (about Tk 26,400 to 39,600) <sup>[N19](#n19), [7:20](https://www.youtube.com/watch?v=sS7S2WicXN8&t=440s), [9:01](https://www.youtube.com/watch?v=sS7S2WicXN8&t=541s), [N20 (2023)](#n20), [4:08](https://www.youtube.com/watch?v=uc9imWpdn30&t=248s)</sup>. You are owed the pay written in your contract, so see that figure before you go (Saudi Arabia guide, Work visa: domestic worker, Your rights at work).
+
+> **Need to know**
+> - Is SR 800 a month still the agreed wage, and what do contracts signed in 2026 say?
+
 Women on video tell of both kinds of home. This shows what can happen, but not how often.
 
 **Good homes**
 
-- A woman who had come home (Ei probash, January 2023) got SR 800 the first month and SR 1,200 from the next <sup>[N19 (2023)](#n19), [4:08](https://www.youtube.com/watch?v=uc9imWpdn30&t=248s)</sup>. She was happy for 19 months <sup>[N19 (2023)](#n19), [0:46](https://www.youtube.com/watch?v=uc9imWpdn30&t=46s)</sup>.
-- A house worker still there had almost 15 years with one family in 2022 (Zharna Vlogs, December 2022) <sup>[N20 (2022)](#n20), [3:48](https://www.youtube.com/watch?v=wRJgVjv9Q58&t=228s)</sup>.
+- A woman who had come home (Ei probash, January 2023) got SR 800 the first month and SR 1,200 from the next <sup>[N20 (2023)](#n20), [4:08](https://www.youtube.com/watch?v=uc9imWpdn30&t=248s)</sup>. She was happy for 19 months <sup>[N20 (2023)](#n20), [0:46](https://www.youtube.com/watch?v=uc9imWpdn30&t=46s)</sup>.
+- A house worker still there had almost 15 years with one family in 2022 (Zharna Vlogs, December 2022) <sup>[N21 (2022)](#n21), [3:48](https://www.youtube.com/watch?v=wRJgVjv9Q58&t=228s)</sup>.
 
 **In between**
 
-- Arju, a house worker there for over ten years (her own channel Probashi Meye Arju, November 2026), is paid on time, by bank <sup>[N21](#n21), [6:20](https://www.youtube.com/watch?v=sS7S2WicXN8&t=380s)</sup>. But she was told SR 1,200 and got SR 1,000 <sup>[N21](#n21), [7:20](https://www.youtube.com/watch?v=sS7S2WicXN8&t=440s)</sup>, and reaching SR 1,200 took about ten years <sup>[N21](#n21), [9:01](https://www.youtube.com/watch?v=sS7S2WicXN8&t=541s)</sup>. She says herself it isn't a fully good place <sup>[N21](#n21), [13:51](https://www.youtube.com/watch?v=sS7S2WicXN8&t=831s)</sup>.
+- Arju, a house worker there for over ten years (her own channel Probashi Meye Arju, November 2026), is paid on time, by bank <sup>[N19](#n19), [6:20](https://www.youtube.com/watch?v=sS7S2WicXN8&t=380s)</sup>. But she was told SR 1,200 and got SR 1,000 <sup>[N19](#n19), [7:20](https://www.youtube.com/watch?v=sS7S2WicXN8&t=440s)</sup>, and reaching SR 1,200 took about ten years <sup>[N19](#n19), [9:01](https://www.youtube.com/watch?v=sS7S2WicXN8&t=541s)</sup>. She says herself it isn't a fully good place <sup>[N19](#n19), [13:51](https://www.youtube.com/watch?v=sS7S2WicXN8&t=831s)</sup>.
 
 **Bad homes**
 
@@ -200,7 +205,7 @@ About 25,300 of those cleared for house work in Saudi Arabia in 2026 were men <s
 
 **Is there real work?** For some, yes. The 19-year-old works for his sponsor from 7 to 4 <sup>[N25 (2021)](#n25), [1:50](https://www.youtube.com/watch?v=geobCPR3rxw&t=110s)</sup>. Another man looks after his sponsor's party house (Saudi 360 Lifestyle, December 2021) <sup>[N26 (2021)](#n26), [0:15](https://www.youtube.com/watch?v=W3G6ExPvIQg&t=15s)</sup>. A third, there since 2008, is a building caretaker (Amirul Mahmud, November 2024) <sup>[N27 (2024)](#n27), [3:12](https://www.youtube.com/watch?v=fKp-kmO51r4&t=192s)</sup>. But some sponsors need no one, and charge the man SR 300 to 500 a month to work elsewhere, says the presenter of the channel Muhammad official (December 2025) <sup>[N28](#n28), [4:17](https://www.youtube.com/watch?v=MVNvNqHdhPw&t=257s)</sup>.
 
-**Pay.** SR 1,000 to 1,300, the presenter of Muhammad official said in December 2025 <sup>[N28](#n28), [2:37](https://www.youtube.com/watch?v=MVNvNqHdhPw&t=157s), [3:16](https://www.youtube.com/watch?v=MVNvNqHdhPw&t=196s)</sup>. He also encourages outside work, which is illegal. The 19-year-old got SR 1,500 without food and kept SR 1,000 to 1,200 <sup>[N25 (2021)](#n25), [0:35](https://www.youtube.com/watch?v=geobCPR3rxw&t=35s)</sup>. At that rate Tk 4.2 lakh takes about 11 to 13 months to earn back, with SR 1,000 at Tk 32,000 <sup>[N21](#n21), [2:13](https://www.youtube.com/watch?v=sS7S2WicXN8&t=133s)</sup>. Both the price and the pay are from 2021; only the exchange rate is today's.
+**Pay.** SR 1,000 to 1,300, the presenter of Muhammad official said in December 2025 <sup>[N28](#n28), [2:37](https://www.youtube.com/watch?v=MVNvNqHdhPw&t=157s), [3:16](https://www.youtube.com/watch?v=MVNvNqHdhPw&t=196s)</sup>. He also encourages outside work, which is illegal. The 19-year-old got SR 1,500 without food and kept SR 1,000 to 1,200 <sup>[N25 (2021)](#n25), [0:35](https://www.youtube.com/watch?v=geobCPR3rxw&t=35s)</sup>. At that rate Tk 4.2 lakh takes about 11 to 13 months to earn back, with SR 1,000 at Tk 32,000 <sup>[N19](#n19), [2:13](https://www.youtube.com/watch?v=sS7S2WicXN8&t=133s)</sup>. Both the price and the pay are from 2021; only the exchange rate is today's.
 
 **Outside work.** A man on this visa pays his sponsor SR 300 a month and works in a hotel, says his friend, who runs the channel Somrat Official (June 2024) <sup>[N29 (2024)](#n29), [1:55](https://www.youtube.com/watch?v=iqcAj8dImuI&t=115s)</sup>. The rule forbids it: work only for that household, or you can be fined, banned or deported (Saudi Arabia guide, Work visa: domestic worker, Your rights at work).
 
@@ -587,7 +592,7 @@ About 26,900 people: Saudi Arabia 16,600, Portugal 1,300, Kuwait 1,300, Maldives
 
 ## 12 Masonry, tiling and plaster
 
-About 10,000 people: Maldives 2,000, UAE 1,800, Singapore 1,100, Qatar 1,000, Fiji 1,000 <sup>[1](#o1)</sup>. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia <sup>[2](#o2)</sup> (Saudi Arabia guide, Step 3: Pass the skill test) ask for a trade test, Malaysia for a skills certificate (Malaysia guide, Skill tests and narrower job orders).
+About 10,000 people: Maldives 2,000, UAE 1,800, Singapore 1,100, Qatar 1,000, Fiji 1,000 <sup>[1](#o1)</sup>. UAE visas have since almost stopped: 120 people cleared for all jobs in November <sup>[1](#o1)</sup>. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia <sup>[2](#o2)</sup> (Saudi Arabia guide, Step 3: Pass the skill test) ask for a trade test, Malaysia for a skills certificate (Malaysia guide, Skill tests and narrower job orders).
 
 <a id="sewing-and-tailoring"></a>
 
@@ -653,7 +658,7 @@ About 4,300 people: Singapore 1,900, Maldives 400, Qatar 400 <sup>[1](#o1)</sup>
 
 ## 16 Electrical work
 
-About 3,300 people: Singapore 900, Qatar 700, UAE 600, Maldives 300 <sup>[1](#o1)</sup>. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia <sup>[2](#o2)</sup> (Saudi Arabia guide, Step 3: Pass the skill test) ask for a test. Jordan bars foreigners from wiring (Jordan guide, Professions closed to foreigners). The Maldives is to end employers' places for electricians after two years, by a rule of December 2025 (Maldives guide, Jobs closing to foreigners).
+About 3,300 people: Singapore 900, Qatar 700, UAE 600, Maldives 300 <sup>[1](#o1)</sup>. UAE visas have since almost stopped: 120 people cleared for all jobs in November <sup>[1](#o1)</sup>. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia <sup>[2](#o2)</sup> (Saudi Arabia guide, Step 3: Pass the skill test) ask for a test. Jordan bars foreigners from wiring (Jordan guide, Professions closed to foreigners). The Maldives is to end employers' places for electricians after two years, by a rule of December 2025 (Maldives guide, Jobs closing to foreigners).
 
 <a id="plumbing-and-pipes"></a>
 
@@ -677,7 +682,7 @@ About 1,700 people: Saudi Arabia 400, Qatar 300, Maldives 200, Singapore 200, Fi
 
 ## 20 AC and cooling
 
-About 900 people, just over half of them to Qatar and the UAE (about 240 each) <sup>[1](#o1)</sup>.
+About 900 people, just over half of them to Qatar and the UAE (about 240 each) <sup>[1](#o1)</sup>. UAE visas have since almost stopped: 120 people cleared for all jobs in November <sup>[1](#o1)</sup>.
 
 <a id="phone-mobile-and-electronics-repair"></a>
 
@@ -752,9 +757,9 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n16"></a>N16. Saudi Life Guide, 23 Nov 2026. [Small Business Levy Exemption in Saudi Arabia Ends 21 January 2027: Who Is Affected](https://saudilifeguide.com/?p=3153). Accessed 17 Dec 2026.
 - <a id="n17"></a>N17. bdnews24.com, 25 Nov 2026. [OKUP review of 85 migrant workers complaints to BMET](https://bangla.bdnews24.com/bangladesh/b101opkbva). Accessed 17 Dec 2026.
 - <a id="n18"></a>N18. Bangla Tribune, 27 Nov 2026. [ফিরে আসেন নারী কর্মী, দেশে এসে আরেক যুদ্ধ](https://www.banglatribune.com/others/983510/%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A7%87%E0%A6%A8-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A7%87%E0%A6%95-%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7). Accessed 17 Dec 2026.
-- <a id="n19"></a>N19. Ei probash (YouTube), 18 Jan 2023. [সৌদি আরবে বাংলাদেশী মেয়েরা বাসা বাড়িতে কাজের ভিসায় গেলে কি ঘটনা ঘটে, গোপন তথ্য ফাঁস করলেন](https://www.youtube.com/watch?v=uc9imWpdn30). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n20"></a>N20. Zharna Vlogs (YouTube), 15 Dec 2022. [সৌদিয়ানরা কাজের মেয়েদের সাথে কেমন ব্যবহার করে জেনে নিন Saudi Arabia](https://www.youtube.com/watch?v=wRJgVjv9Q58). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n21"></a>N21. প্রবাসী মেয়ে আরজু (YouTube), 10 Nov 2026. [সৌদি আরবে গৃহকর্মীদের বেতন কত? | Saudi Housemaid Salary 2026 🇸🇦 | #dailyvlog](https://www.youtube.com/watch?v=sS7S2WicXN8). Accessed 17 Dec 2026.
+- <a id="n19"></a>N19. প্রবাসী মেয়ে আরজু (YouTube), 10 Nov 2026. [সৌদি আরবে গৃহকর্মীদের বেতন কত? | Saudi Housemaid Salary 2026 🇸🇦 | #dailyvlog](https://www.youtube.com/watch?v=sS7S2WicXN8). Accessed 17 Dec 2026.
+- <a id="n20"></a>N20. Ei probash (YouTube), 18 Jan 2023. [সৌদি আরবে বাংলাদেশী মেয়েরা বাসা বাড়িতে কাজের ভিসায় গেলে কি ঘটনা ঘটে, গোপন তথ্য ফাঁস করলেন](https://www.youtube.com/watch?v=uc9imWpdn30). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n21"></a>N21. Zharna Vlogs (YouTube), 15 Dec 2022. [সৌদিয়ানরা কাজের মেয়েদের সাথে কেমন ব্যবহার করে জেনে নিন Saudi Arabia](https://www.youtube.com/watch?v=wRJgVjv9Q58). Accessed 17 Dec 2026. Possibly outdated.
 - <a id="n22"></a>N22. Probash Khabor (প্রবাস খবর ) (YouTube), 9 Jan 2025. [সৌদি ফেরত নারীর নি-র্যা-তনের লো/ম/হ/র্ষক বর্ণনা | Probash Jiboner Golpo | Probash Khabor](https://www.youtube.com/watch?v=7HXeZhF-HiY). Accessed 17 Dec 2026. Possibly outdated.
 - <a id="n23"></a>N23. Notun Shomoy (YouTube), 13 Sep 2025. [সৌদিতে ভয়াবহ নির্যাতনের বর্ননা দিলেন ভুক্তভোগী প্রবাসী নারী](https://www.youtube.com/watch?v=AQcdEMupCrk). Accessed 17 Dec 2026. Possibly outdated.
 - <a id="n24"></a>N24. BBC News বাংলা (YouTube), 24 Feb 2026. [সৌদি আরবে যৌন নির্যাতনের পর গর্ভবতী, দেশে ফিরে বিপদগ্রস্ত বাংলাদেশি নারী | BBC Bangla](https://www.youtube.com/watch?v=gfQMrop31wI). Accessed 17 Dec 2026.
