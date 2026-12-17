@@ -18,6 +18,20 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Dates that are close, and what people who went say: Saudi Arabia, United Kingdom, Japan, Greece · agent for Abrar
+
+- **Why:** second wave of the YouTube study. The checks turned up dates within weeks, so these four go first.
+- **Dates now near the top of the guides:**
+  - Saudi Arabia: the time to correct a work permit expired over 12 months, or never issued over 6 months after joining, ends on 31 December 2026 (ministry page of 30 June). The small firms' levy exemption ends on 21 January 2027.
+  - United Kingdom: Graduate visa of two years only if you apply by 31 December 2026, then 18 months. Settling after 5 years only if you apply by 26 January 2027, then normally 10. The job lists below degree level change on 1 January.
+  - Japan: no new applications for SSW restaurant work since 13 April 2026, and no test. Technical interns: plan filed by 31 March 2027, training started by 30 June 2027.
+  - Greece: one unnamed ministry official says the agreement runs out in February 2027 and renewal is in doubt.
+- **Done:** 84 videos. Each guide has a last part of Background, "What people who went say". Also corrected: the 60 days after huroob are only for company workers (Saudi Arabia); the 60 days after a sponsor loses its licence don't now apply to care workers, codes 6135 and 6136 (UK); the money a student must have at one time (UK, Japan); what to do with a real visa and no employer (Greece); the farm workers' regulation (Saudi Arabia).
+- **Where:** `countries/saudi-arabia/`, `countries/united-kingdom/`, `countries/japan/`, `countries/greece/`, `global/jobs/` (the levy date), `global/faq/`. Findings, checks and viewers' questions in `passes/2026-12-17-jobs-study/roads/`.
+- **Checked by:** one fresh checker per guide, against the saved sources, transcripts and official pages. Every problem is fixed, or the reason is in `findings.md`. Nobody who has been through it has read any of it yet.
+- **Limits:** the Japan intern sum rests on one man's talk with four or five interns. No one for whom the 2026 Greek visa worked speaks. No one who bought a UK care visa tells it themselves.
+- **Open:** read the date lines again on 1 January, 22 January and 27 January 2027, and in February for Greece.
+
 ## 2026-12-17 · What people who went say: Kuwait, Qatar, UAE, Oman, Italy, Portugal, South Korea · agent for Abrar
 
 - **Why:** official pages don't say what people really pay, earn and run into. People who went say it on YouTube. This is the first of three waves meant to cover every destination.

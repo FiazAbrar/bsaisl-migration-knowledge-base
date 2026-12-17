@@ -79,3 +79,16 @@ Facts logged but not cited from this pass: XK0071 (2024 GREAT round, superseded 
 - 2023 irregular arrivals in Europe (40,000+, 15,000+ in Italy) and the 2017 EU-Bangladesh return SOP: global Illegal routes.
 - Postal voting for 1.5 to 2 crore expatriates, first time: global FAQ.
 - Second pass: nothing held; every usable fact in the 11 articles was UK-specific.
+
+## What people say, and the rules of December 2026 (17 December 2026, prefix YT)
+
+19 YouTube videos, read in full (passes/2026-12-17-jobs-study/roads/united-kingdom/), then every rule read again on GOV.UK. A fresh checker went through the draft: `check.md` in the same folder.
+
+**Changed in the doc:** the dates at the top; money to show (£1,570 and £1,203); the Graduate visa deadline; settling after 10 years; the job lists of 31 December and 1 January; the 60 days and who they don't apply to; student visa odds; the Financial Times' 23.5% (a withdrawal rate, settled from Home Office rows); clearances for 2025 and 2026; work for asylum seekers (Immigration Rules 360A, not the salary list); new parts on the Seasonal Worker visa and restaurant jobs.
+
+**To look at again:**
+- After 1 and 27 January 2027: take out the old dates and lists, and read the Skilled Worker pages again.
+- The rule that care workers' visas aren't cut is temporary: see "Cancellation and curtailment of permission" on GOV.UK.
+- That an application to settle made by 26 January 2027 goes by the old rules is our reading of HC 791. The sentence doesn't use the word settlement.
+
+**Pages we could not download:** GOV.UK guidance on the National Referral Mechanism (404).
