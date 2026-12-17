@@ -143,3 +143,36 @@ cbsa-nr-fraud-five-2026-10,https://www.canada.ca/en/border-services-agency/news/
 vfs-can-bgd-centre,https://visa.vfsglobal.com/bgd/en/can/attend-centre,2026-11-24,200,text/html,wayback:20231206013401,vfs-can-bgd-centre.html;vfs-can-bgd-centre.md
 vfs-can-bgd-home,https://visa.vfsglobal.com/bgd/en/can,2026-11-24,200,text/html; charset=utf-8,wayback:20260220210144,vfs-can-bgd-home.html;vfs-can-bgd-home.md
 ircc-od-study-permits-citz,https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-TR-Study-IS_CITZ.csv,2026-11-24,200,application/octet-stream,curl,ircc-od-study-permits-citz.html;ircc-od-study-permits-citz.md
+esdc-low-wage-requirements-FAILED,https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage/low/requirements.html,2026-12-17,000,,curl,
+esdc-refusal-to-process-FAILED,https://www.canada.ca/en/employment-social-development/services/foreign-workers/refusal.html,2026-12-17,000,,curl,
+ircc-od-tfwp-citz-FAILED,https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-TR-Work-TFWP_CITZ.csv,2026-12-17,404,text/html,curl,
+esdc-refusal-to-process-FAILED,https://www.canada.ca/en/employment-social-development/services/foreign-workers/refusal,2026-12-17,000,,curl,
+esdc-low-wage-FAILED,https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage/low.html,2026-12-17,000,,curl,
+esdc-refusal-to-process,https://www.canada.ca/en/employment-social-development/services/foreign-workers/refusal.html,2026-12-17,200,text/html;charset=utf-8,wayback:20261217120908,esdc-refusal-to-process.html;esdc-refusal-to-process.md
+esdc-low-wage-requirements,https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage/low/requirements.html,2026-12-17,200,text/html;charset=utf-8,wayback:20261207125002,esdc-low-wage-requirements.html;esdc-low-wage-requirements.md
+ircc-notice-visitor-wp-ended,https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/ends-tpp-allowing-visitors-apply-work-permits-within-country.html,2026-12-17,200,text/html;charset=utf-8,wayback:20260731010736,ircc-notice-visitor-wp-ended.html;ircc-notice-visitor-wp-ended.md
+ircc-od-tfwp-citz,https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-TR-Work-TFWP-CITZ.csv,2026-12-17,200,application/octet-stream,curl,ircc-od-tfwp-citz.html;ircc-od-tfwp-citz.md
+ircc-od-imp-citz,https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-TR-Work-IMP-CITZ.csv,2026-12-17,200,application/octet-stream,curl,ircc-od-imp-citz.html;ircc-od-imp-citz.md
+yt-0G78hImf3io,https://www.youtube.com/watch?v=0G78hImf3io,2026-12-17,200,,manual,yt-0G78hImf3io.md
+yt-BEnbYRE0huk,https://www.youtube.com/watch?v=BEnbYRE0huk,2026-12-17,200,,manual,yt-BEnbYRE0huk.md
+yt-CjB6RMRUD08,https://www.youtube.com/watch?v=CjB6RMRUD08,2026-12-17,200,,manual,yt-CjB6RMRUD08.md
+yt-DLRn4223gWk,https://www.youtube.com/watch?v=DLRn4223gWk,2026-12-17,200,,manual,yt-DLRn4223gWk.md
+yt-G-CXUetQqIM,https://www.youtube.com/watch?v=G-CXUetQqIM,2026-12-17,200,,manual,yt-G-CXUetQqIM.md
+yt-GKbslQQLObQ,https://www.youtube.com/watch?v=GKbslQQLObQ,2026-12-17,200,,manual,yt-GKbslQQLObQ.md
+yt-Q7Vrl4GDZKQ,https://www.youtube.com/watch?v=Q7Vrl4GDZKQ,2026-12-17,200,,manual,yt-Q7Vrl4GDZKQ.md
+yt-UkLJpcuJOIA,https://www.youtube.com/watch?v=UkLJpcuJOIA,2026-12-17,200,,manual,yt-UkLJpcuJOIA.md
+yt-WVe6Wx13Rvw,https://www.youtube.com/watch?v=WVe6Wx13Rvw,2026-12-17,200,,manual,yt-WVe6Wx13Rvw.md
+yt-XHj42itSSvU,https://www.youtube.com/watch?v=XHj42itSSvU,2026-12-17,200,,manual,yt-XHj42itSSvU.md
+yt-c_ad7m0YxgM,https://www.youtube.com/watch?v=c_ad7m0YxgM,2026-12-17,200,,manual,yt-c_ad7m0YxgM.md
+yt-lp6akxoAtvc,https://www.youtube.com/watch?v=lp6akxoAtvc,2026-12-17,200,,manual,yt-lp6akxoAtvc.md
+yt-vtccaByqQr8,https://www.youtube.com/watch?v=vtccaByqQr8,2026-12-17,200,,manual,yt-vtccaByqQr8.md
+yt-w5cqn48A7KM,https://www.youtube.com/watch?v=w5cqn48A7KM,2026-12-17,200,,manual,yt-w5cqn48A7KM.md
+yt-y-VwOAOrkAE,https://www.youtube.com/watch?v=y-VwOAOrkAE,2026-12-17,200,,manual,yt-y-VwOAOrkAE.md
+yt-jEohzYxEJAw,https://www.youtube.com/watch?v=jEohzYxEJAw,2026-12-17,200,,manual,yt-jEohzYxEJAw.md
+oep-canada-clearances-2026-12-17,https://www.oep.gov.bd/reports/country-clearance,2026-12-17,200,,manual,oep-canada-clearances-2026-12-17.txt
+esdc-nr-tfwp-reforms-2026-11,https://www.canada.ca/en/employment-social-development/news/2026/11/government-of-canada-announces-targeted-reforms-to-the-temporary-foreign-worker-program-to-respond-to-labour-market-needs.html,2026-12-17,200,text/html;charset=utf-8,wayback:20261214170915,esdc-nr-tfwp-reforms-2026-11.html;esdc-nr-tfwp-reforms-2026-11.md
+esdc-wage-threshold,https://www.canada.ca/en/employment-social-development/services/foreign-workers/median-wage.html,2026-12-17,200,text/html;charset=utf-8,wayback:20261217120530,esdc-wage-threshold.html;esdc-wage-threshold.md
+umanitoba-tuition-2025-26,https://umanitoba.ca/institutional-analysis/sites/institutional-analysis/files/2025-11/average-tuition-rates-2025-2026-estimated-accessible-pdf.pdf,2026-12-17,200,application/pdf,curl,umanitoba-tuition-2025-26.pdf;umanitoba-tuition-2025-26.txt
+umanitoba-board-2026-04-16,https://umanitoba.ca/governance/sites/governance/files/2026-04/2026_04_16_board_open_agenda_addendum-materials.pdf,2026-12-17,200,application/pdf,curl,umanitoba-board-2026-04-16.pdf;umanitoba-board-2026-04-16.txt
+boc-usd-cad-2026-12,https://www.bankofcanada.ca/valet/observations/FXUSDCAD/csv?recent=3,2026-12-17,200,text/csv; charset=utf-8,curl,boc-usd-cad-2026-12.html;boc-usd-cad-2026-12.md
+bb-fx-rate-sheet-2026-11-11,https://www.bb.org.bd/econdata/exchange_rate/exchange_rate_11_11_2026.pdf,2026-12-17,200,,manual,bb-fx-rate-sheet-2026-11-11.txt

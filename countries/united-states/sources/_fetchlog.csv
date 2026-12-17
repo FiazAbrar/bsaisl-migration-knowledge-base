@@ -103,3 +103,37 @@ bal-75-country-vacated,https://www.bal.com/immigration-news/united-states-federa
 usemb-dhaka-family-immigration,https://bd.usembassy.gov/family-based-immigration/,2026-11-23,200,text/html; charset=UTF-8,curl,usemb-dhaka-family-immigration.html;usemb-dhaka-family-immigration.md
 usemb-dhaka-educationusa-FAILED,https://bd.usembassy.gov/education-culture/educationusa-2/,2026-11-23,404,text/html; charset=UTF-8,curl,
 doj-saifullah-extradition-FAILED,https://www.justice.gov/opa/pr/bangladeshi-national-extradited-brazil-human-smuggling-charges,2026-11-23,404,text/html; charset=UTF-8,curl,
+bu-visa-integrity-fee,https://www.bu.edu/isso/2026/05/19/visa-integrity-fee/,2026-12-17,200,text/html; charset=UTF-8,curl,bu-visa-integrity-fee.html;bu-visa-integrity-fee.md
+bu-ds-rule-vacated,https://www.bu.edu/isso/2026/11/16/judge-vacates-the-elimination-of-d-s-rule/,2026-12-17,200,text/html; charset=UTF-8,curl,bu-ds-rule-vacated.html;bu-ds-rule-vacated.md
+bdnews-2026-11-iv,https://bdnews24.com/bangladesh/36fe687c47aa,2026-12-17,200,text/html; charset=utf-8,curl,bdnews-2026-11-iv.html;bdnews-2026-11-iv.md
+nydol-min-wage,https://dol.ny.gov/minimum-wage-0,2026-12-17,200,text/html; charset=utf-8,curl,nydol-min-wage.html;nydol-min-wage.md
+dos-dhaka-iv-supplement-2026-10-FAILED,https://travel.state.gov/content/dam/visas/iv-dv-supplemental/DHK-Dhaka_10-8-2026.pdf,2026-12-17,403,text/html; charset=UTF-8,curl,
+ecfr-20cfr-656-12,https://www.ecfr.gov/current/title-20/chapter-V/part-656/subpart-C/section-656.12,2026-12-17,200,text/html; charset=utf-8,curl,ecfr-20cfr-656-12.html;ecfr-20cfr-656-12.md
+yt-2jForcKYxuc,https://www.youtube.com/watch?v=2jForcKYxuc,2026-12-17,200,,manual,yt-2jForcKYxuc.md
+yt-5x_VDHa8ipg,https://www.youtube.com/watch?v=5x_VDHa8ipg,2026-12-17,200,,manual,yt-5x_VDHa8ipg.md
+yt-76lrW6RmH3A,https://www.youtube.com/watch?v=76lrW6RmH3A,2026-12-17,200,,manual,yt-76lrW6RmH3A.md
+yt-9eOArzXylLk,https://www.youtube.com/watch?v=9eOArzXylLk,2026-12-17,200,,manual,yt-9eOArzXylLk.md
+yt-B4VZOusUulo,https://www.youtube.com/watch?v=B4VZOusUulo,2026-12-17,200,,manual,yt-B4VZOusUulo.md
+yt-BRIwFvKik6U,https://www.youtube.com/watch?v=BRIwFvKik6U,2026-12-17,200,,manual,yt-BRIwFvKik6U.md
+yt-IaPDtaR0Qf0,https://www.youtube.com/watch?v=IaPDtaR0Qf0,2026-12-17,200,,manual,yt-IaPDtaR0Qf0.md
+yt-LP8GELqQVDU,https://www.youtube.com/watch?v=LP8GELqQVDU,2026-12-17,200,,manual,yt-LP8GELqQVDU.md
+yt-PFLNTDF0Y5M,https://www.youtube.com/watch?v=PFLNTDF0Y5M,2026-12-17,200,,manual,yt-PFLNTDF0Y5M.md
+yt-YztsV2n0tes,https://www.youtube.com/watch?v=YztsV2n0tes,2026-12-17,200,,manual,yt-YztsV2n0tes.md
+yt-bo_-DNMq5kc,https://www.youtube.com/watch?v=bo_-DNMq5kc,2026-12-17,200,,manual,yt-bo_-DNMq5kc.md
+yt-damNjRoRSDE,https://www.youtube.com/watch?v=damNjRoRSDE,2026-12-17,200,,manual,yt-damNjRoRSDE.md
+yt-syVeL7UaicQ,https://www.youtube.com/watch?v=syVeL7UaicQ,2026-12-17,200,,manual,yt-syVeL7UaicQ.md
+yt-yQB4paRuEp8,https://www.youtube.com/watch?v=yQB4paRuEp8,2026-12-17,200,,manual,yt-yQB4paRuEp8.md
+yt-yWG6fN3RoSw,https://www.youtube.com/watch?v=yWG6fN3RoSw,2026-12-17,200,,manual,yt-yWG6fN3RoSw.md
+oep-usa-clearances-2026-12-17,https://www.oep.gov.bd/reports/country-clearance,2026-12-17,200,,manual,oep-usa-clearances-2026-12-17.txt
+fr-2025-12-19-proclamation-10998,https://www.govinfo.gov/content/pkg/FR-2025-12-19/html/2025-23570.htm,2026-12-17,200,text/html,curl,fr-2025-12-19-proclamation-10998.html;fr-2025-12-19-proclamation-10998.md
+uscis-eb3,https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-third-preference-eb-3,2026-12-17,200,text/html; charset=utf-8,curl,uscis-eb3.html;uscis-eb3.md
+usc-8-1806-visa-integrity-fee,https://uscode.house.gov/us/usc/t8/s1806/,2026-12-17,200,text/html,curl,usc-8-1806-visa-integrity-fee.html;usc-8-1806-visa-integrity-fee.md
+bizlegal-iv-order-2026-12,https://bizlegalservices.com/2026/12/15/court-orders-halt-to-visa-processing-pause/,2026-12-17,200,text/html; charset=UTF-8,curl,bizlegal-iv-order-2026-12.html;bizlegal-iv-order-2026-12.md
+bu-wage-rule-2026-12,https://www.bu.edu/isso/2026/12/14/final-rule-increases-minimum-wages/,2026-12-17,200,text/html; charset=UTF-8,curl,bu-wage-rule-2026-12.html;bu-wage-rule-2026-12.md
+nyc-true-cost-of-living-2026,https://www.nyc.gov/assets/equity/downloads/pdf/2026%20NYC%20TCOL%20Measure_4%206%2026.pdf,2026-12-17,200,application/pdf,curl,nyc-true-cost-of-living-2026.pdf;nyc-true-cost-of-living-2026.txt
+mit-living-wage-queens,https://livingwage.mit.edu/counties/36081,2026-12-17,200,text/html; charset=utf-8,curl,mit-living-wage-queens.html;mit-living-wage-queens.md
+clinic-75-country-guide-FAILED,https://www.cliniclegal.org/resources/clinic-v-rubio-75-country-visa-pause-was-vacated,2026-12-17,403,text/html; charset=UTF-8,curl,
+clinic-order-2026-12-FAILED,https://www.cliniclegal.org/press-releases/clinic-welcomes-court-order-requiring-state-department-act-visas-refused-under-75,2026-12-17,403,text/html; charset=UTF-8,curl,
+icef-ds-vacated-2026-11,https://monitor.icef.com/2026/11/breaking-news-us-court-strikes-down-rule-that-would-have-ended-duration-of-status-d-s-for-international-students/,2026-12-17,200,text/html; charset=UTF-8,curl,icef-ds-vacated-2026-11.html;icef-ds-vacated-2026-11.md
+legalaidnyc-iv-order-2026-12,https://legalaidnyc.org/wp-content/uploads/2026/12/Court-Orders-Trump-Vance-Administration-to-Process-Visas-Previously-Refused-Due-to-Vacated-75-Country-Visa-Ban.pdf,2026-12-17,200,application/pdf,curl,legalaidnyc-iv-order-2026-12.pdf;legalaidnyc-iv-order-2026-12.txt
+bb-fx-rate-sheet-2026-11-11,https://www.bb.org.bd/econdata/exchange_rate/exchange_rate_11_11_2026.pdf,2026-12-17,200,,manual,bb-fx-rate-sheet-2026-11-11.txt
