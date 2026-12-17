@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Bot: may say what the facts mean for the person · agent for Abrar
+
+- **Why:** the bot should be like someone who cares about the person. "No advice or opinions of your own" came from the rules for writing the country docs and made it list facts and step back.
+- **Done:** in `prompts/system.md`, that rule is replaced: the bot compares options, says what fits the person and says when a deal looks bad, from guide facts and what they told it; the choice stays theirs. It still never recommends an agency, calls an offer safe or guesses a fact. The rule stays for the docs (CLAUDE.md).
+- **Checked by:** not yet; no evals run. Abrar is trying it by hand.
+- **Open:** the bot still may not calculate its own figures, so it can't work out how long a debt takes to repay.
+
 ## 2026-12-17 · Bot: a first reply that talks about the person, not the bot · agent for Abrar
 
 - **Why:** Abrar wrote "hello ami bidesh jaite chae" and got an introduction, all 21 countries, a warning about paying, a numbered form and a privacy paragraph. It read as robotic and off-putting.
