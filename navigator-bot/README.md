@@ -255,7 +255,7 @@ in `../KB-STRUCTURE.md`. The web page's
 country buttons and their Bangla names are in `src/kb/countries.ts`.
 
 On a server, `KB_REPO` makes the bot fetch the guides from GitHub: a shallow, sparse copy of only the files it
-reads (each `doc.md`, `facts.csv`, `sources.csv`; never the `sources/` archives), refreshed every
+reads (each `doc.md`, `facts.csv`, `sources.csv`, and `global/videos.csv`; never the `sources/` archives), refreshed every
 `KB_SYNC_MINUTES`. A knowledge-base push goes live within 15 minutes, with no redeploy.
 
 **Safe swap.** A new version replaces the old one only if no guide disappeared and none with 20 or more sections

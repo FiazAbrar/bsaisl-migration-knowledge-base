@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { citationMarker, MAX_WORDS, OPEN_QUESTIONS_LABEL, parseDoc, splitLong } from "../../src/kb/parse.ts";
+import {
+  citationMarker,
+  type FactKinds,
+  MAX_WORDS,
+  OPEN_QUESTIONS_LABEL,
+  parseDoc,
+  splitLong,
+} from "../../src/kb/parse.ts";
 import { SAUDI_DOC } from "../helpers/kb-fixture.ts";
 
 const kinds = new Map([
@@ -19,14 +26,18 @@ describe("citationMarker", () => {
     expect(citationMarker(["N0003"], kinds)).toBe(" (news report, 2023)");
     expect(citationMarker(["A0004"], kinds)).toBe(" (2022)");
   });
-  it("marks what only YouTube videos say, so it isn't taken for a news report", () => {
-    const videos = new Map<string, { sourceType: string; year: string; video?: boolean }>([
+  it("says who speaks in a video, with the fact's id only when the video may be sent", () => {
+    const videos: FactKinds = new Map<string, NonNullable<ReturnType<FactKinds["get"]>>>([
       ...kinds,
-      ["V0001", { sourceType: "news", year: "2026", video: true }],
-      ["V0002", { sourceType: "news", year: "2022", video: true }],
+      ["V0001", { sourceType: "news", year: "2026", video: { speaker: "worker", send: true } }],
+      ["V0002", { sourceType: "news", year: "2022", video: { speaker: "seller", send: false } }],
+      ["V0003", { sourceType: "news", year: "2026", video: { speaker: "", send: false } }],
     ]);
-    expect(citationMarker(["V0001"], videos)).toBe(" (YouTube video)");
-    expect(citationMarker(["V0002"], videos)).toBe(" (YouTube video, 2022)");
+    expect(citationMarker(["V0001"], videos)).toBe(" (video V0001, worker)");
+    expect(citationMarker(["V0002"], videos)).toBe(" (video, seller, 2022)");
+    expect(citationMarker(["V0003"], videos)).toBe(" (video)");
+    // Of several videos, the one that may be sent is named.
+    expect(citationMarker(["V0002", "V0001"], videos)).toBe(" (video V0001, worker)");
     expect(citationMarker(["V0001", "N0002"], videos)).toBe(" (news report)");
     expect(citationMarker(["V0001", "A0001"], videos)).toBe("");
   });

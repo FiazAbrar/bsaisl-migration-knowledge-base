@@ -564,7 +564,7 @@ function listenButton(bubble: HTMLElement): HTMLButtonElement {
     }
     synth.cancel(); // one answer at a time
     // biome-ignore lint/performance/useDomNodeTextContent: line breaks become pauses
-    const text = bubble.innerText.replace(/\n\s*(সূত্র|Source)\s*:[\s\S]*$/u, "").trim();
+    const text = bubble.innerText.replace(/\n\s*(🎥|(সূত্র|Source)\s*:)[\s\S]*$/u, "").trim();
     const say = new SpeechSynthesisUtterance(text);
     const voice = speechVoice();
     if (voice) {

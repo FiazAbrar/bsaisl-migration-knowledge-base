@@ -17,6 +17,7 @@ import { unsupportedNumbers } from "./numbers.ts";
 import { countrySummaries, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
+import { withVideo } from "./video-line.ts";
 
 export const MAX_STEPS = 8;
 const NO_TEXT = "The model returned no text";
@@ -50,15 +51,13 @@ export function englishDigits(text: string): string {
 }
 
 /**
- * The guides' marker for a news-only claim, "(news report)" or "(news report, 2021)", sometimes slips into a
- * Bangla reply as is. It is kept, in Bangla, so the claim still reads as a report.
+ * The guides' marker for a news-only claim, "(news report)" or "(news report, 2021)", in Bangla: the reply keeps
+ * it where the guide doesn't name the paper, so the claim still reads as a report.
  */
 export function banglaNewsMarkers(text: string): string {
   return text
     .replace(/\(news report, (\d{4})\)/gi, "($1 সালের খবর অনুযায়ী)")
-    .replace(/\(news report\)/gi, "(খবর অনুযায়ী)")
-    .replace(/\(YouTube video, (\d{4})\)/gi, "($1 সালের ইউটিউব ভিডিও থেকে)")
-    .replace(/\(YouTube video\)/gi, "(ইউটিউব ভিডিও থেকে)");
+    .replace(/\(news report\)/gi, "(খবর অনুযায়ী)");
 }
 
 /**
@@ -229,8 +228,9 @@ export class AiAnswerer implements Answerer {
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = retry.text;
     }
+    const withVideoLink = withVideo(text, input.kb, session.ids, input.lang);
     return {
-      text: tidyAnswer(withSourceNames(text, input.kb, session.ids, input.lang), input.lang),
+      text: tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang), input.lang),
       costUsd: cost,
       trace: {
         seen: session.seen,

@@ -2,7 +2,7 @@
  * Keeps the guides the bot answers from up to date, safely.
  *
  * With KB_REPO set (servers), the bot keeps its own sparse git copy of only the files it reads (each doc.md,
- * facts.csv and sources.csv, never sources/ or the bot) and fetches the branch every KB_SYNC_MINUTES; a new
+ * facts.csv and sources.csv, and global/videos.csv, never sources/ or the bot) and fetches the branch every KB_SYNC_MINUTES; a new
  * commit is read and swapped in. Without KB_REPO (a local PC) it reads KB_DIR and re-reads it on the same
  * schedule when a doc.md changed.
  *
@@ -17,11 +17,19 @@ import path from "node:path";
 import { promisify } from "node:util";
 import { describeError, logger } from "../ops/logger.ts";
 import { compareCounts, KnowledgeBase } from "./index.ts";
+import { VIDEOS_FILE } from "./videos.ts";
 
 const run = promisify(execFile);
 
 /** Any guide anywhere in the repository; never the source archives or the bot's own folder. */
-export const SPARSE_PATTERNS = ["doc.md", "facts.csv", "sources.csv", "!/navigator-bot/", "!sources/"];
+export const SPARSE_PATTERNS = [
+  "doc.md",
+  "facts.csv",
+  "sources.csv",
+  `/${VIDEOS_FILE}`,
+  "!/navigator-bot/",
+  "!sources/",
+];
 
 export interface KbBaseline {
   commit: string | undefined;

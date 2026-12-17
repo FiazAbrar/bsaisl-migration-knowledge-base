@@ -8,10 +8,11 @@ import { createHash } from "node:crypto";
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
-import { parse as parseCsv } from "csv-parse/sync";
 import { countryButtons } from "./countries.ts";
+import { readRows } from "./csv.ts";
 import { discover, type GuideKind } from "./discover.ts";
 import { type FactKinds, parseDoc } from "./parse.ts";
+import { loadVideos, maySend, VIDEOS_FILE, type Video, videoIn } from "./videos.ts";
 
 const run = promisify(execFile);
 
@@ -60,11 +61,19 @@ export class KnowledgeBase {
   readonly guides: readonly Guide[];
   readonly sections: readonly Section[];
   private readonly facts: Map<string, Fact>;
+  private readonly videos: ReadonlyMap<string, Video>;
 
-  private constructor(meta: KbMeta, guides: Guide[], sections: Section[], facts: Fact[]) {
+  private constructor(
+    meta: KbMeta,
+    guides: Guide[],
+    sections: Section[],
+    facts: Fact[],
+    videos: ReadonlyMap<string, Video>,
+  ) {
     this.meta = meta;
     this.guides = guides;
     this.sections = sections;
+    this.videos = videos;
     this.facts = new Map(facts.map((f) => [`${f.slug}\u0000${f.id}`, f]));
   }
 
@@ -75,6 +84,12 @@ export class KnowledgeBase {
     const guides: Guide[] = [];
     const sections: Section[] = [];
     const facts: Fact[] = [];
+    let videos = new Map<string, Video>();
+    try {
+      videos = await loadVideos(kbDir);
+    } catch (err) {
+      warnings.push(`${VIDEOS_FILE} unreadable (${(err as Error).name}); no video is offered`);
+    }
 
     for (const file of files) {
       let factRows: Fact[] = [];
@@ -84,14 +99,25 @@ export class KnowledgeBase {
         warnings.push(`${file.slug}: facts.csv unreadable (${(err as Error).name}); sources not labelled`);
       }
       const kinds: FactKinds = new Map(
-        factRows.map((f) => [
-          f.id,
-          {
-            sourceType: f.sourceType,
-            year: f.pageDate.slice(0, 4),
-            video: /^https:\/\/(www\.)?youtube\.com\//.test(f.url),
-          },
-        ]),
+        factRows.map((f) => {
+          const link = videoIn(f.url);
+          const video = link && videos.get(link.id);
+          return [
+            f.id,
+            {
+              sourceType: f.sourceType,
+              year: f.pageDate.slice(0, 4),
+              ...(link
+                ? {
+                    video: {
+                      speaker: video?.speaker ?? "",
+                      send: link.seconds !== undefined && maySend(video),
+                    },
+                  }
+                : {}),
+            },
+          ];
+        }),
       );
       let raw: Buffer;
       try {
@@ -132,7 +158,7 @@ export class KnowledgeBase {
       commit,
       warnings,
     };
-    return new KnowledgeBase(meta, guides, sections, facts);
+    return new KnowledgeBase(meta, guides, sections, facts, videos);
   }
 
   /** Number of sections per guide, used to refuse a broken update. */
@@ -172,20 +198,16 @@ export class KnowledgeBase {
     return factIds.map((id) => this.facts.get(`${slug}\u0000${id}`)).filter((f) => f !== undefined);
   }
 
+  /** The link to the moment in a video that backs a fact, or nothing if the video may not be sent (videos.ts). */
+  videoLink(slug: string, factId: string): string | undefined {
+    const link = videoIn(this.facts.get(`${slug}\u0000${factId}`)?.url ?? "");
+    if (link?.seconds === undefined || !maySend(this.videos.get(link.id))) return undefined;
+    return `https://youtu.be/${link.id}?t=${link.seconds}`;
+  }
+
   info(): KbMeta & { sections: number; guides: number } {
     return { ...this.meta, sections: this.sections.length, guides: this.guides.length };
   }
-}
-
-/** A CSV file's rows. Lines may end in either way, even mixed in one file, as when a tool adds rows to an old file. */
-function readRows(csv: string): Record<string, string>[] {
-  return parseCsv(csv, {
-    columns: true,
-    bom: true,
-    skip_empty_lines: true,
-    relax_column_count: true,
-    record_delimiter: ["\r\n", "\n"],
-  });
 }
 
 export async function loadFacts(folder: string, slug: string): Promise<Fact[]> {
