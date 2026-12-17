@@ -17,6 +17,8 @@ const MARK = new RegExp(
   `\\s*\\((?:YouTube |ইউটিউব )?(?:[Vv]ideo|ভিডিও)(?: ${FACT_ID})?(?:,[^)\\n]*)?\\)|\\s*\\[(?:[a-z][a-z-]*[\\s,:]+)?${FACT_ID}(?:\\s*,\\s*${FACT_ID})*\\]`,
   "gu",
 );
+/** A mark whose video may be sent: its fact id and who speaks. */
+export const VIDEO_MARK = new RegExp(`\\(video (${FACT_ID})(?:, ([a-z]+))?[^)]*\\)`);
 // A link to YouTube the model wrote or copied from an earlier answer.
 const OWN_LINE = /^.*🎥.*$/gmu;
 const OWN_LINK = /\s*<?https?:\/\/(?:[\w-]+\.)*(?:youtube\.com|youtu\.be)\/[^\s)>\]]*>?/giu;

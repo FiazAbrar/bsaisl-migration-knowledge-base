@@ -12,6 +12,8 @@ export interface Video {
   /** worker, returned, student, news, presenter, seller...; empty when nobody noted it. */
   speaker: string;
   ownStory: boolean;
+  /** It went well for him. */
+  wentWell: boolean;
   /** 1 to 5, as judged by whoever watched it. */
   worth: number;
 }
@@ -30,7 +32,12 @@ export async function loadVideos(kbDir: string): Promise<Map<string, Video>> {
       if (!r.id) throw new Error("videos.csv has a row with no id");
       return [
         r.id,
-        { speaker: r.who_speaks ?? "", ownStory: r.own_story === "yes", worth: Number(r.worth) || 0 },
+        {
+          speaker: r.who_speaks ?? "",
+          ownStory: r.own_story === "yes",
+          wentWell: r.outcome === "good",
+          worth: Number(r.worth) || 0,
+        },
       ];
     }),
   );
@@ -48,8 +55,12 @@ export function videoIn(url: string): { id: string; seconds: number | undefined 
 /** People who can tell their own story. Sellers, agencies and course trainers are not here, so never sent. */
 const TELLS_OWN_STORY = new Set(["worker", "returned", "student", "trainee", "presenter", "helper"]);
 
-/** A video worth a person's time: someone telling his own story, or a news report. */
+/**
+ * A video worth a person's time: someone telling his own story, or a news report. Not one where it all went well:
+ * under an answer that said don't pay, the bot put a man content with the same kind of visa (18 Dec 2026), and one
+ * man's luck is never a reason to pay.
+ */
 export function maySend(v: Video | undefined): boolean {
-  if (!v || v.worth < 4) return false;
+  if (!v || v.worth < 4 || v.wentWell) return false;
   return v.speaker === "news" || (v.ownStory && TELLS_OWN_STORY.has(v.speaker));
 }

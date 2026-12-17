@@ -1,4 +1,5 @@
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { guideTools, type ToolSession } from "../../src/ai/tools.ts";
 import { withVideo } from "../../src/ai/video-line.ts";
 import { followUpChoices } from "../../src/conversation/buttons.ts";
 import { headCounts } from "../../src/kb/check.ts";
@@ -15,20 +16,22 @@ const FACTS: [id: string, video: string, time: string][] = [
   ["YT0006", "dull0000001", "&t=10s"],
   ["YT0007", "news0000001", "&t=0s"],
   ["YT0008", "hearsay0001", "&t=10s"],
+  ["YT0009", "happy000001", "&t=10s"],
 ];
-const VIDEOS = `id,channel,title,date,who_speaks,own_story,worth
-worker00001,A,"Pay, hours",2026-01-01,worker,yes,5
-seller00001,B,Visa,2026-01-01,seller,yes,5
-nobody00001,C,Visa,2026-01-01,,,
-dull0000001,D,Visa,2026-01-01,worker,yes,3
-news0000001,E,Visa,2026-01-01,news,no,4
-hearsay0001,F,Visa,2026-01-01,presenter,no,5
+const VIDEOS = `id,channel,title,date,who_speaks,own_story,outcome,worth
+worker00001,A,"Pay, hours",2026-01-01,worker,yes,bad,5
+seller00001,B,Visa,2026-01-01,seller,yes,bad,5
+nobody00001,C,Visa,2026-01-01,,,,
+dull0000001,D,Visa,2026-01-01,worker,yes,bad,3
+news0000001,E,Visa,2026-01-01,news,no,bad,4
+hearsay0001,F,Visa,2026-01-01,presenter,no,bad,5
+happy000001,G,Visa,2026-01-01,worker,yes,good,5
 `;
 const DOC = `# Oman: guide
 
 ## Pay
 
-${FACTS.map(([id]) => `A sentence [${id}].`).join("\n\n")}
+${FACTS.map(([id]) => `A mason waited for his wages [${id}].`).join("\n\n")}
 
 ## Other
 
@@ -62,7 +65,7 @@ describe("marks in the text the model reads", () => {
   it("give a video's id only when it may be sent, and who speaks", () => {
     const marks = (kb.section(pay)?.text.match(/\(.*?\)/g) ?? []).join(" ");
     expect(marks).toBe(
-      "(video YT0001, worker) (video, seller) (video, worker) (video) (video) (video, worker) (video YT0007, news) (video, presenter)",
+      "(video YT0001, worker) (video, seller) (video, worker) (video) (video) (video, worker) (video YT0007, news) (video, presenter) (video, worker)",
     );
   });
 });
@@ -81,8 +84,8 @@ describe("video line", () => {
       `উত্তর\n\n🎥 নিজে শুনুন: https://youtu.be/worker00001?t=51\n\n*সূত্র:* [${pay}]`,
     );
   });
-  it("is dropped for a seller, no time, an unlisted or unnamed speaker, hearsay, or low worth", () => {
-    for (const id of ["YT0002", "YT0003", "YT0004", "YT0005", "YT0006", "YT0008", "YT9999"])
+  it("is dropped for a seller, no time, an unlisted or unnamed speaker, hearsay, low worth, or a story that went well", () => {
+    for (const id of ["YT0002", "YT0003", "YT0004", "YT0005", "YT0006", "YT0008", "YT0009", "YT9999"])
       expect(withVideo(ask(id), kb, [pay]), id).toBe("উত্তর");
   });
   it("is dropped when no opened section cites the fact, or the guide is another one", () => {
@@ -94,6 +97,25 @@ describe("video line", () => {
     const out = withVideo("উত্তর\nভিডিও: [oman YT0002]\nভিডিও: [oman YT0001, oman YT0007]", kb, [pay]);
     expect(out.match(/youtu/g)).toHaveLength(1);
     expect(out).toContain("worker00001");
+  });
+});
+
+describe("the videos the model may choose from", () => {
+  const open = async (id: number, case_words: string[]) => {
+    const session: ToolSession = { seen: [], sections: [], ids: [] };
+    const out = await guideTools(kb, session).read_sections.execute?.(
+      { section_ids: [id], case_words },
+      { toolCallId: "t", messages: [], context: {} as never },
+    );
+    return JSON.stringify(out);
+  };
+  it("come with the line that offers them, when they are close to the person's case", async () => {
+    const out = await open(pay, ["mason", "wages"]);
+    expect(out).toContain("ভিডিও: [oman YT0001]");
+    expect(out).not.toContain("ভিডিও: [oman YT0002]");
+  });
+  it("are left out when nothing read is close", async () => {
+    expect(await open(pay, ["nurse", "diploma"])).not.toContain("one_video_to_hear");
   });
 });
 

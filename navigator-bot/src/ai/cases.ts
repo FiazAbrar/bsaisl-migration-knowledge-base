@@ -57,13 +57,15 @@ function clipped(line: string, tests: readonly RegExp[]): string {
 
 /**
  * The lines that match best, rarest words counting most. Only the guides in `slugs` are searched, so one
- * country's case is never given for another's; sections in `skip` were just read in full.
+ * country's case is never given for another's; sections in `skip` were just read in full. `only` narrows it to
+ * lines that qualify, and then one shared word is enough.
  */
 export function casesLike(
   kb: KnowledgeBase,
   words: readonly string[],
   slugs: ReadonlySet<string>,
   skip: ReadonlySet<number>,
+  only?: (section: Section, line: string) => boolean,
 ): CaseLine[] {
   const tests = termsOf(words);
   if (tests.length === 0) return [];
@@ -86,12 +88,13 @@ export function casesLike(
       own.forEach((hit, i) => {
         if (hit) counts[i] = (counts[i] ?? 0) + 1;
       });
-      if (!skip.has(section.id) && own.some(Boolean)) lines.push({ section, line, own, heading });
+      if (!skip.has(section.id) && own.some(Boolean) && (only?.(section, line) ?? true))
+        lines.push({ section, line, own, heading });
     }
   }
   const weight = counts.map((c) => Math.log(1 + total / (1 + c)));
   // A line has to share two of the words, itself or with its heading, unless only one was given.
-  const need = Math.min(2, tests.length);
+  const need = only ? 1 : Math.min(2, tests.length);
   // One everyday word on its own ("waiting") finds everything and nothing.
   if (tests.length === 1 && (counts[0] ?? 0) > 25) return [];
   const scored = lines

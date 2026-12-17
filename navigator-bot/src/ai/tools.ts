@@ -9,6 +9,7 @@ import { z } from "zod";
 import type { KnowledgeBase } from "../kb/index.ts";
 import { casesLike } from "./cases.ts";
 import { courseResults, officesNear } from "./near.ts";
+import { VIDEO_MARK } from "./video-line.ts";
 
 export interface ToolSession {
   /** Text of everything the tools returned for this question. */
@@ -96,7 +97,7 @@ No stock lines. "Don't pay until it is checked", "send a photo of the paper" and
 
 About their own situation, that is one chat message of plain sentences, at most 130 words, no bullets and no bold. If they said it was too much or too hard, three to five short sentences. If they asked how or where to do something, what it costs, or to compare, give that in full: the exact place or web page, the steps, the cost, and say so if it is free.
 
-Always: spell their words correctly in your reply (আপনার স্বামী, never their "সামি"). If they didn't name the country, and their words make one likely (the currency, ইকামা, the price), answer for that one and say in the same sentence that you are assuming it; if nothing points to one, give what holds everywhere, and ask. Nothing you already sent is sent again, and what they corrected stays corrected. Call whoever is offering what the person calls them, not a relative unless they said so. A claim marked (video) is told with who says it, in plain words ("সেখানকার এক কর্মী বলেন"), one person's case stays one person's case, never "many". An official price comes with what people really pay. A job's pay is that job's own. A date that has passed, or a closure that has ended, is history: don't turn it into a doubt about today. Before you say the guide has nothing on something, look in the text above again. If the promised work isn't the work on the visa, or isn't for the sponsor, say what the guide says about working outside the visa. If they already paid someone for a visa: free legal help before the police, with its number, and don't state as missing a receipt or an agency they didn't say is missing. Say nothing about whether your earlier replies were in the guide: they were checked.`;
+Always: spell their words correctly in your reply (আপনার স্বামী, never their "সামি"). If they didn't name the country, and their words make one likely (the currency, ইকামা, the price), answer for that one and say in the same sentence that you are assuming it; if nothing points to one, give what holds everywhere, and ask. Nothing you already sent is sent again, and what they corrected stays corrected. Call whoever is offering what the person calls them, not a relative unless they said so. A claim marked (video) is told with who says it, in plain words ("সেখানকার এক কর্মী বলেন"), without "ভিডিওতে" or "ইউটিউবে". One person's case stays one person's case, never "many". An official price comes with what people really pay. A job's pay is that job's own. A date that has passed, or a closure that has ended, is history: don't turn it into a doubt about today. Before you say the guide has nothing on something, look in the text above again. If the promised work isn't the work on the visa, or isn't for the sponsor, say what the guide says about working outside the visa. If they already paid someone for a visa: free legal help before the police, with its number, and don't state as missing a receipt or an agency they didn't say is missing. Say nothing about whether your earlier replies were in the guide: they were checked.`;
 
 /** Guides about agencies by name, or about services: a match there is not somebody's own case. */
 const NOT_CASES = new Set(["agencies", "services", "money"]);
@@ -133,6 +134,43 @@ function closestCases(
         section: section.path,
         text: line,
       })),
+    },
+  ];
+}
+
+/** Most videos the model is shown to choose one from. */
+const MAX_VIDEOS = 3;
+
+/**
+ * The videos behind what was just read that come closest to this person's case, each with the line that offers it
+ * (video-line.ts). Told only to look out for one, the model never did: 0 of 26 answers (18 Dec 2026).
+ */
+function videosToHear(
+  kb: KnowledgeBase,
+  session: ToolSession,
+  words: readonly string[],
+): { one_video_to_hear: { when: string; choices: { line: string; who: string; about: string }[] } }[] {
+  const read = new Set(session.ids);
+  const slugs = new Set(session.ids.map((id) => kb.section(id)?.slug ?? ""));
+  const found = casesLike(kb, words, slugs, new Set(), (s, line) => read.has(s.id) && VIDEO_MARK.test(line));
+  const choices = new Map<string, { line: string; who: string; about: string }>();
+  for (const { section, line } of found) {
+    const [, fact = "", who = ""] = VIDEO_MARK.exec(line) ?? [];
+    const link = kb.videoLink(section.slug, fact);
+    if (link && choices.size < MAX_VIDEOS)
+      choices.set(link, { line: `ভিডিও: [${section.slug} ${fact}]`, who, about: line });
+  }
+  if (choices.size === 0) return [];
+  return [
+    {
+      one_video_to_hear: {
+        when:
+          "This person can hear it for himself. If one of these speaks of what they are about to do (the same country " +
+          "and kind of work or visa, or the same trick), your reply tells in a few words what he went through, and ends " +
+          "with its line, copied as it is, just above " +
+          "the source line. If none does, leave it out.",
+        choices: [...choices.values()],
+      },
     },
   ];
 }
@@ -235,6 +273,8 @@ export function guideTools(kb: KnowledgeBase, session: ToolSession) {
         ...nearThem(kb, session, district),
         ...aboutCourses(kb, session, section_ids, [what_they_need ?? "", ...(case_words ?? [])]),
         { before_you_write: BEFORE_YOU_WRITE },
+        // Last, because what comes last is followed best.
+        ...videosToHear(kb, session, case_words ?? []),
       ],
     }),
   };

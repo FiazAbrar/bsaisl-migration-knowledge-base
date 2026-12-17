@@ -6,7 +6,7 @@ Reads passes/*/roads/*/videos.csv. A video only transcribed is added from its tr
 the speaker: the bot never sends those. Left out, so never sent: videos whose `why` says held back or not used, other
 videos of a channel that also has a seller's video, and those in LEAVE_OUT."""
 import csv, glob, os, re
-COLS = ["id", "channel", "title", "date", "who_speaks", "own_story", "worth"]
+COLS = ["id", "channel", "title", "date", "who_speaks", "own_story", "outcome", "worth"]
 LEAVE_OUT = {  # read in `why` and `what_it_holds`, 17 Dec 2026
     "PXZ1twE__8I": "offers to pass people on to visa sellers", "7Nc1h_zmpsk": "asks people to contact him about coming",
     "PVofPm3QDP8": "offers to help followers come", "X4uexoQjSRY": "said to be a broker now",
