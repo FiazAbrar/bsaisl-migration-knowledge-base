@@ -28,6 +28,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Also corrected:** the number cleared for the 12 countries in Irregular routes (about 61,000 to 30 October 2026; the paper's figure stopped on 1 March); the FAQ's line on the embassy in Bucharest; closed countries in Dalal scams.
 - **Where:** `global/other-destinations/`, `global/faq/`, `global/dalal-scams/`, `global/illegal-routes/`, `passes/2026-12-17-jobs-study/` (with the list of sixty kinds of video to look for next, in `atlas/`, and the page of the video dashboard, in `dashboard/`).
 - **Checked by:** one fresh checker per group, against the saved sources, transcripts, laws and official pages. Every problem is fixed, or the reason is in `findings.md`. Nobody who has been through it has read any of it yet.
+- **Put back:** details that had been dropped from Portugal and Oman when old and new text were joined earlier today. From now on nothing is taken out of a guide: what is out of date is corrected, with the date.
 - **Limits:** Romania's embassy site in New Delhi didn't open. Bosnia's stop rests on news quoting the embassy. "Sent back at the airport" in Serbia is one voice.
 - **Open:** after 31 December, see whether Romania gives more time; after 6 January, Bosnia.
 

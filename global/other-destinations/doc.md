@@ -400,7 +400,7 @@ The Bangladesh Embassy in Paris is at 109 Avenue Henri Martin, 75116 Paris; the 
 
 ### Is it open, and how people go
 
-Yes, but only with a job first. Bangladesh cleared 7,968 people for Portugal from 1 January to 16 December 2026, against 4,940 in 2025 [YT0135]. Over half had a job name that doesn't say the work: "A Casual Worker" or "Worker" [YT0136]. Portugal has no embassy in Bangladesh, so people apply in New Delhi [GO0061].
+Yes, but only with a job first. Bangladesh cleared 7,968 people for Portugal from 1 January to 16 December 2026, against 4,940 in 2025 [YT0135]. Over half had a job name that doesn't say the work: "A Casual Worker" or "Worker" [YT0136]. Portugal has no embassy in Bangladesh, so people apply in New Delhi [GO0061]. Talks on a Portuguese mission in Dhaka never produced one [GO0062].
 
 **The main work visa is the D1.** You need a work contract for at least 12 months, signed by you and the company [YT0141]. The visa isn't for looking for work [YT0001]. The steps:
 
@@ -434,7 +434,7 @@ It costs EUR 99.80 for the request and EUR 85.80 for the card, at the lower rate
 
 **Going home.** In December 2026 the government announced a voluntary plan to help Bangladeshis go home if they lose a job or can't renew a card [YT0022]. The minister said it could be tied to visa policy [YT0173]. No forced return of people living there legally was announced [YT0024].
 
-**Bringing family.** A resident must have held a residence permit for at least 2 years before asking to bring family. This has been the law since 23 October 2025. Spouses, minor children and highly qualified workers are among the exceptions [OD0155, OD0156, OD0157]. Family who may come: the spouse, minor children, dependent adult children who are single and studying in Portugal, and dependent parents of the resident or spouse [OD0146]. They must attend Portuguese language training after they come [OD0158]. A spouse's card lasts 15 months if the couple lived together for at least 18 months just before arrival [YT0177]. The steps:
+**Bringing family.** A resident must have held a residence permit for at least 2 years before asking to bring family. This has been the law since 23 October 2025; parliament passed it on 30 September [GO0125]. Spouses, minor children and highly qualified workers are among the exceptions [OD0155, OD0156, OD0157]. Family who may come: the spouse, minor children, dependent adult children who are single and studying in Portugal, and dependent parents of the resident or spouse [OD0146]. They must attend Portuguese language training after they come [OD0158]. A spouse's card lasts 15 months if the couple lived together for at least 18 months just before arrival [YT0177]. The steps:
 
 1. The resident books an appointment and applies in person at any AIMA office, on AIMA's form [OD0143]. Bring the residence permit, an authenticated copy of the relative's passport, authenticated birth or marriage certificates, the sworn address statement with the landlord's declaration or property record, proof of income, and the relative's criminal record [OD0144, OD0145].
 2. Within 90 days of AIMA's approval notice, the relative applies for a D6 (family reunification) visa through the Portuguese embassy in New Delhi. After 90 days the approval is lost [OD0148, OD0149].
@@ -488,6 +488,8 @@ Much of this part and the next comes from 19 videos, 2022 to November 2026. Abou
 **There is little work.** You have to look for it yourself [YT0102]. A presenter said in November 2026 that you may find none for five or six months [YT0108]. Bring money to live on for six months [YT0061].
 
 **The card is slow.** It takes six or seven months, and longer for some [YT0040]. In December 2026 a Bangladeshi who had been there nearly two years still had none [YT0025].
+
+**A harder mood.** In October 2025 a billboard of the Chega party in Montijo, with its leader André Ventura, read "This is not Bangladesh", part of its anti-immigration campaign [GO0145]. The Casa do Bangladesh organisation said the matter had come to the attention of the Bangladesh embassy and government [GO0146].
 
 **Labour firms keep part of the pay.** Two farm workers say the same: Portuguese companies paid them properly, while Asian labour firms paid late or kept back days and tax [YT0075, YT0077, YT0115].
 

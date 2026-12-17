@@ -470,7 +470,7 @@ Before the suspension, many men arrived without a confirmed job and stayed joble
 
 This comes from 21 YouTube videos on 15 channels, October 2022 to November 2026. About seven people tell their own or their son's story. The rest are presenters, news channels, farm owners and one agency. One man made three of these videos and another made four. It can't show how often things happen, and people who lost everything rarely make videos.
 
-**Is it open?** A little. Bangladesh cleared 441 people for Oman in November 2026 and 564 from 1 to 16 December <sup>[3](#o3)</sup>. Before the stop it was about 10,000 a month <sup>[25](#o25)</sup>. The biggest group in December was fishermen, 197 <sup>[3](#o3)</sup>. 87 were masons, helpers and plumbers <sup>[3](#o3)</sup>. For farm work, only an Omani farm owner with an approval can bring you <sup>[N4](#n4)</sup>. For fishing, we found no public rule on who can bring you. So real visas exist, and that makes false ones easier to sell.
+**Is it open?** A little. Bangladesh cleared 441 people for Oman in November 2026 and 564 from 1 to 16 December <sup>[3](#o3)</sup>. Before the stop it was about 10,000 a month <sup>[25](#o25)</sup>. In 2026 it went from none in April to 219 in October <sup>[44](#o44)</sup>. The biggest group in December was fishermen, 197 <sup>[3](#o3)</sup>. 87 were masons, helpers and plumbers <sup>[3](#o3)</sup>. For farm work, only an Omani farm owner with an approval can bring you <sup>[N4](#n4)</sup>. For fishing, we found no public rule on who can bring you. So real visas exist, and that makes false ones easier to sell.
 
 "It opens soon" has been said all year. In January Oman's minister said two months <sup>[N10](#n10)</sup>. On 5 October a news title said "this month". The video said general visas were closed, then advertised flats <sup>[N42](#n42), [0:53](https://www.youtube.com/watch?v=dLOiW1l_hXo&t=53s), [1:17](https://www.youtube.com/watch?v=dLOiW1l_hXo&t=77s)</sup>. In November a presenter hoped for January and gave no source <sup>[N43](#n43), [4:35](https://www.youtube.com/watch?v=l7vYDJQocFQ&t=275s)</sup>. This talk brings viewers and visa customers. Don't pay or borrow because of it.
 
@@ -504,7 +504,7 @@ One presenter says fishing pays little but gives no figure <sup>[N56](#n56), [0:
 - *Goes well:* you paid Tk 2.5 lakh <sup>[N44](#n44), [8:04](https://www.youtube.com/watch?v=Z-vlCeoLNf8&t=484s)</sup> and earn RO 100 with food and room <sup>[N50](#n50), [14:06](https://www.youtube.com/watch?v=IqWpQox4VuU&t=846s), [15:56](https://www.youtube.com/watch?v=IqWpQox4VuU&t=956s)</sup>. You spend RO 10 on phone and small things, our guess. About Tk 29,000 is left each month. The debt takes about 9 months.
 - *Goes badly:* you paid Tk 4 lakh <sup>[N44](#n44), [8:04](https://www.youtube.com/watch?v=Z-vlCeoLNf8&t=484s)</sup>, earn RO 100 and spend about RO 35 on all living costs, which a man on a farm calls tight <sup>[N51](#n51), [0:13](https://www.youtube.com/watch?v=A_CpU_HkPcY&t=13s)</sup>. About Tk 21,000 is left. The debt takes about 19 months.
 
-Ask who pays renewal too. An individual farm owner's ministry fee is RO 141 or RO 241 a worker <sup>[44](#o44)</sup>. Oman's leaflet says the employer pays <sup>[14](#o14)</sup>.
+Ask who pays renewal too. An individual farm owner's ministry fee is RO 141 or RO 241 a worker <sup>[45](#o45)</sup>. Oman's leaflet says the employer pays <sup>[14](#o14)</sup>.
 
 **What decides it.** We think it is three things: an employer who really needs you, a price you can clear in the first year, and who pays for food and renewal. The mall worker and the gardener had a steady employer. The "free visa" men had none. This rests on few people, mostly ones who stayed.
 
@@ -530,30 +530,30 @@ Then check the papers and pay through the bank ([Work visa: company worker](#wor
 
 ## 3 Visas not open to Bangladeshis
 
-Everything outside the June 2024 exemptions is closed by the October 2023 suspension (see Is it open now) <sup>[N2 (2023)](#n2), [N3 (2024)](#n3)</sup>. On 9 November 2026 ROP's online eligibility check offered a Bangladesh passport holder living outside the GCC only one visa he can get without a sponsor: the 33A Property Owner Visa, for someone who has bought a home in an approved tourist complex <sup>[45](#o45)</sup>.
+Everything outside the June 2024 exemptions is closed by the October 2023 suspension (see Is it open now) <sup>[N2 (2023)](#n2), [N3 (2024)](#n3)</sup>. On 9 November 2026 ROP's online eligibility check offered a Bangladesh passport holder living outside the GCC only one visa he can get without a sponsor: the 33A Property Owner Visa, for someone who has bought a home in an approved tourist complex <sup>[46](#o46)</sup>.
 
 These schemes exist but are closed to a Bangladesh passport holder, or open only in the narrow cases shown:
 
-- **14-day visa-free entry:** visitors from more than 100 countries and regions may stay up to 14 days without a visa, if they show a passport valid 6 months, a return ticket, a confirmed hotel booking, health insurance and enough money <sup>[46](#o46)</sup>. Bangladesh is on neither ROP list: List 1 (80 countries that need no tourist visa at all) and List 2 (24 nationalities, including India, Bhutan and the Maldives, who qualify only with a valid US, Canada, Australia, UK, Japan or Schengen visa) <sup>[47](#o47), [46](#o46)</sup>. The 14-day stay can't be extended or changed into any residence visa <sup>[46](#o46)</sup>. A Bangladeshi spouse or child of an exempt national can enter with them under the same exemption <sup>[46](#o46)</sup>.
-- **Unsponsored Tourist Visit Visa (type 26, 10 days for RO 5 or 30 days for RO 20, applied for online by the visitor himself):** only for nationals of the countries ROP specifies; Indian nationals, for example, get it with a valid Schengen, US, UK, Canada, Australia or Japan visa, and Nepali spouses and children of eligible travellers get it too, but Bangladesh nationals are offered none of its forms <sup>[48](#o48), [49](#o49), [50](#o50), [45](#o45)</sup>. This is the visa Oman's Foreign Ministry calls the usual one for tourists <sup>[46](#o46)</sup>.
-- **One-year multiple-entry visit visa (type 36, RO 50, up to one month per stay):** only for nationals of designated countries; not offered to Bangladeshis <sup>[48](#o48), [51](#o51), [45](#o45)</sup>.
-- **Oman/Qatar and Dubai/Oman common visas (types 20 and 21):** only for the eligible nationalities that entered Qatar or Dubai first; not offered to Bangladeshis <sup>[48](#o48), [45](#o45)</sup>.
-- **Unsponsored Patient Visa (type 35)** for someone with a medical problem: not offered to Bangladeshis (see [Medical treatment visit](#medical-treatment-visit)) <sup>[48](#o48), [45](#o45)</sup>.
-- **Truck Driver Visa (12B):** offered online to Pakistani, Indian and Nepali drivers, not to Bangladeshis <sup>[52](#o52), [49](#o49), [50](#o50), [45](#o45)</sup>.
+- **14-day visa-free entry:** visitors from more than 100 countries and regions may stay up to 14 days without a visa, if they show a passport valid 6 months, a return ticket, a confirmed hotel booking, health insurance and enough money <sup>[47](#o47)</sup>. Bangladesh is on neither ROP list: List 1 (80 countries that need no tourist visa at all) and List 2 (24 nationalities, including India, Bhutan and the Maldives, who qualify only with a valid US, Canada, Australia, UK, Japan or Schengen visa) <sup>[48](#o48), [47](#o47)</sup>. The 14-day stay can't be extended or changed into any residence visa <sup>[47](#o47)</sup>. A Bangladeshi spouse or child of an exempt national can enter with them under the same exemption <sup>[47](#o47)</sup>.
+- **Unsponsored Tourist Visit Visa (type 26, 10 days for RO 5 or 30 days for RO 20, applied for online by the visitor himself):** only for nationals of the countries ROP specifies; Indian nationals, for example, get it with a valid Schengen, US, UK, Canada, Australia or Japan visa, and Nepali spouses and children of eligible travellers get it too, but Bangladesh nationals are offered none of its forms <sup>[49](#o49), [50](#o50), [51](#o51), [46](#o46)</sup>. This is the visa Oman's Foreign Ministry calls the usual one for tourists <sup>[47](#o47)</sup>.
+- **One-year multiple-entry visit visa (type 36, RO 50, up to one month per stay):** only for nationals of designated countries; not offered to Bangladeshis <sup>[49](#o49), [52](#o52), [46](#o46)</sup>.
+- **Oman/Qatar and Dubai/Oman common visas (types 20 and 21):** only for the eligible nationalities that entered Qatar or Dubai first; not offered to Bangladeshis <sup>[49](#o49), [46](#o46)</sup>.
+- **Unsponsored Patient Visa (type 35)** for someone with a medical problem: not offered to Bangladeshis (see [Medical treatment visit](#medical-treatment-visit)) <sup>[49](#o49), [46](#o46)</sup>.
+- **Truck Driver Visa (12B):** offered online to Pakistani, Indian and Nepali drivers, not to Bangladeshis <sup>[53](#o53), [50](#o50), [51](#o51), [46](#o46)</sup>.
 - **Changing a visit or tourist visa into a work visa inside Oman:** stopped for every nationality from 31 October 2023; a visitor who finds a job must leave and come back on a work visa, and for Bangladeshis the work visa itself is suspended (see [Background](#background)) <sup>[N2 (2023)](#n2), [N22 (2023)](#n22)</sup>.
-- **Short Work Visa (type 24) and Contractor Visit Visa (type 13):** short visas an Omani employer requests for temporary work or for a pre-employment test; they fall under the October 2023 suspension and are not in the June 2024 exemptions <sup>[53](#o53), [N2 (2023)](#n2), [N3 (2024)](#n3)</sup>.
+- **Short Work Visa (type 24) and Contractor Visit Visa (type 13):** short visas an Omani employer requests for temporary work or for a pre-employment test; they fall under the October 2023 suspension and are not in the June 2024 exemptions <sup>[54](#o54), [N2 (2023)](#n2), [N3 (2024)](#n3)</sup>.
 
 > **Need to know**
 > - Has ROP lifted the suspension for any further category since June 2024, for example the 5,000 agricultural worker visas announced in August 2026? <sup>[N3 (2024)](#n3), [N13](#n13)</sup>
-> - Does ROP still treat Bangladesh as a restricted nationality for the sponsored tourist visa (type 6) and the express visa (type 8), or can an Omani sponsor now get them through the e-visa system? <sup>[53](#o53), [45](#o45)</sup>
+> - Does ROP still treat Bangladesh as a restricted nationality for the sponsored tourist visa (type 6) and the express visa (type 8), or can an Omani sponsor now get them through the e-visa system? <sup>[54](#o54), [46](#o46)</sup>
 
-**Open without any visa:** holders of Bangladeshi diplomatic, official, special and service passports, under an agreement in force since 14 July 2022 <sup>[54](#o54)</sup>.
+**Open without any visa:** holders of Bangladeshi diplomatic, official, special and service passports, under an agreement in force since 14 July 2022 <sup>[55](#o55)</sup>.
 
 <a id="work-visa-company-worker"></a>
 
 ## 4 Work visa: company worker
 
-Oman's stop on new visas, from 31 October 2023, has not been lifted, and none of the categories exempted in June 2024 is a low-skilled job (see Is it open now) <sup>[N2 (2023)](#n2), [N3 (2024)](#n3), [N25 (2024)](#n25)</sup>. The openings for ordinary workers are narrow: the 5,000 farm-worker quota for members of Omani agricultural associations ([Step 1: Check that your route is open](#step-1-check-that-your-route-is-open)), which the Bangladesh Embassy in Muscat said was not a general reopening, and fishing, where BMET cleared 197 people from 1 to 16 December 2026 <sup>[N4](#n4), [N59](#n59), [3](#o3)</sup>. BMET also cleared 376 people as builders in November 2025; we don't know under what permission <sup>[3](#o3)</sup>. In all BMET cleared 219 workers for Oman in October 2026, 441 in November and 564 from 1 to 16 December, against about 10,000 Bangladeshis a month before the suspension <sup>[55](#o55), [3](#o3), [N25 (2024)](#n25)</sup>.
+Oman's stop on new visas, from 31 October 2023, has not been lifted, and none of the categories exempted in June 2024 is a low-skilled job (see Is it open now) <sup>[N2 (2023)](#n2), [N3 (2024)](#n3), [N25 (2024)](#n25)</sup>. The openings for ordinary workers are narrow: the 5,000 farm-worker quota for members of Omani agricultural associations ([Step 1: Check that your route is open](#step-1-check-that-your-route-is-open)), which the Bangladesh Embassy in Muscat said was not a general reopening, and fishing, where BMET cleared 197 people from 1 to 16 December 2026 <sup>[N4](#n4), [N59](#n59), [3](#o3)</sup>. BMET also cleared 376 people as builders in November 2025; we don't know under what permission <sup>[3](#o3)</sup>. In all BMET cleared 219 workers for Oman in October 2026, 441 in November and 564 from 1 to 16 December, against about 10,000 Bangladeshis a month before the suspension <sup>[44](#o44), [3](#o3), [N25 (2024)](#n25)</sup>.
 
 So the steps below are written for the route as it works when a visa is issued: today that means an exempt profession, the farm-worker quota, or the few fishing and building jobs being cleared; for anyone else they describe the route as it worked before 31 October 2023 and will work if the suspension is lifted. The employer gets a labour authorisation from the MoL (Ministry of Labour) and the employment visa from the ROP; in Bangladesh the worker takes the Wafid medical (the Gulf states' pre-departure health check), the employer's papers are attested at the Bangladesh Embassy in Muscat, and BMET gives emigration clearance; in Oman the worker takes a second medical and gets a resident card <sup>[56](#o56), [57](#o57), [58 (2023)](#o58), [7](#o7), [59](#o59), [60](#o60)</sup>.
 
@@ -569,7 +569,7 @@ So the steps below are written for the route as it works when a visa is issued: 
 
 #### 4.1.1 What Omani law says
 
-Under the Labour Law (Royal Decree 53/2023), only an MoL-licensed recruiter may recruit non-Omani workers, and it is prohibited to take any amount from the recruited worker for employing him <sup>[20](#o20)</sup>. Breaking this carries 10 days to a month in prison and/or a fine of RO 1,000 to 2,000, and the licence is cancelled or suspended for at least a year <sup>[20](#o20)</sup>. The employer pays the MoL fees for the labour authorisation and work permit: per worker RO 301 (category 1 occupations), RO 251 (category 2) or RO 201 (category 3), cut by 30% if the firm meets its Omanisation quota (the required share of Omani staff) and doubled if it does not ([Step 4: The employer gets the labour authorisation from MoL](#step-4-the-employer-gets-the-labour-authorisation-from-mol)) <sup>[44](#o44), [N60](#n60)</sup>. The ROP visa costs RO 20 <sup>[56](#o56)</sup>, the medical form in Oman RO 30 <sup>[59](#o59)</sup> and the resident card RO 5 a year <sup>[N61](#n61)</sup>.
+Under the Labour Law (Royal Decree 53/2023), only an MoL-licensed recruiter may recruit non-Omani workers, and it is prohibited to take any amount from the recruited worker for employing him <sup>[20](#o20)</sup>. Breaking this carries 10 days to a month in prison and/or a fine of RO 1,000 to 2,000, and the licence is cancelled or suspended for at least a year <sup>[20](#o20)</sup>. The employer pays the MoL fees for the labour authorisation and work permit: per worker RO 301 (category 1 occupations), RO 251 (category 2) or RO 201 (category 3), cut by 30% if the firm meets its Omanisation quota (the required share of Omani staff) and doubled if it does not ([Step 4: The employer gets the labour authorisation from MoL](#step-4-the-employer-gets-the-labour-authorisation-from-mol)) <sup>[45](#o45), [N60](#n60)</sup>. The ROP visa costs RO 20 <sup>[56](#o56)</sup>, the medical form in Oman RO 30 <sup>[59](#o59)</sup> and the resident card RO 5 a year <sup>[N61](#n61)</sup>.
 
 > **Need to know**
 > - Does the Labour Law's ban on taking "any amounts" from workers stop the employer itself, not only a recruiter, from recovering the MoL, ROP and medical fees from the worker <sup>[20](#o20)</sup>?
@@ -603,12 +603,12 @@ Pay the agency only through the bank, into the agency's own account, and keep ev
 
 ### 4.2 Step 1: Check that your route is open
 
-1. <a id="step-1-check-that-your-route-is-open-item-1"></a>**Exempt professions.** If you are a physician, engineer, nurse, teacher or accountant, the Oman Embassy in Dhaka takes the application, coordinates with the ROP, needs documents "duly attested" to prove you belong to the category, and takes one to four weeks <sup>[N3 (2024)](#n3)</sup>. The Embassy is at Plot No. 1, Road No. 68, Gulshan 2, Dhaka; +880 2-984 0398, +880 2-984 0332, dhaka@fm.gov.om <sup>[54](#o54)</sup>.
+1. <a id="step-1-check-that-your-route-is-open-item-1"></a>**Exempt professions.** If you are a physician, engineer, nurse, teacher or accountant, the Oman Embassy in Dhaka takes the application, coordinates with the ROP, needs documents "duly attested" to prove you belong to the category, and takes one to four weeks <sup>[N3 (2024)](#n3)</sup>. The Embassy is at Plot No. 1, Road No. 68, Gulshan 2, Dhaka; +880 2-984 0398, +880 2-984 0332, dhaka@fm.gov.om <sup>[55](#o55)</sup>.
 
    > **Need to know**
    > - Where and how does a Bangladeshi engineer or nurse lodge an exempt-category work visa at the Oman Embassy in Dhaka, and what attestation does it want?
 
-2. <a id="step-1-check-that-your-route-is-open-item-2"></a>**Farm workers (the 5,000 quota).** Only Omani farm owners can apply, not you <sup>[N4](#n4)</sup>. In August 2026 the Omani Agricultural Association's Al Dhahirah branch took applications from members who had paid its RO 25 annual fee, with their farm-holding (hiyaza) certificate, ID card, a valid MoL work permit and their 2026/27 cultivation form, from 9 to 20 August at its office in Al Murtafa'a, Ibri <sup>[N4](#n4)</sup>. A Sanad office owner (Sanad offices are Oman's licensed government-services counters) told the Oman Observer that each governorate or association can recruit up to 330 workers within the 5,000 <sup>[N4](#n4)</sup>. An individual farm owner's MoL fee is RO 141 a worker for up to 3 workers and RO 241 for 4 or more <sup>[44](#o44)</sup>. The association's number is 99413998 <sup>[N4](#n4)</sup>. For fishing, we found no public rule on who can bring you.
+2. <a id="step-1-check-that-your-route-is-open-item-2"></a>**Farm workers (the 5,000 quota).** Only Omani farm owners can apply, not you <sup>[N4](#n4)</sup>. In August 2026 the Omani Agricultural Association's Al Dhahirah branch took applications from members who had paid its RO 25 annual fee, with their farm-holding (hiyaza) certificate, ID card, a valid MoL work permit and their 2026/27 cultivation form, from 9 to 20 August at its office in Al Murtafa'a, Ibri <sup>[N4](#n4)</sup>. A Sanad office owner (Sanad offices are Oman's licensed government-services counters) told the Oman Observer that each governorate or association can recruit up to 330 workers within the 5,000 <sup>[N4](#n4)</sup>. An individual farm owner's MoL fee is RO 141 a worker for up to 3 workers and RO 241 for 4 or more <sup>[45](#o45)</sup>. The association's number is 99413998 <sup>[N4](#n4)</sup>. For fishing, we found no public rule on who can bring you.
 3. <a id="step-1-check-that-your-route-is-open-item-3"></a>**Everyone else.** The Bangladesh Embassy in Muscat warned on 12 August 2026 against social-media claims that "Oman's labour market has opened", "mass visas have started" or "free visas are being given", and asked people not to pay anyone on that basis <sup>[N59](#n59)</sup>. Check any offer with the Embassy, the Ministry of Expatriates' Welfare, BMET or the Omani authorities <sup>[N59](#n59)</sup>.
 4. <a id="step-1-check-that-your-route-is-open-item-4"></a>**Age.** You must be at least 21 for an Oman employment visa <sup>[56](#o56), [62](#o62)</sup>.
 5. <a id="step-1-check-that-your-route-is-open-item-5"></a>**Omanisation.** An employer may recruit a non-Omani only if no Omani has the skills, it meets its Omanisation plan and quota, and the worker's skills are needed; some occupations are closed to non-Omanis, and MoL can suspend labour authorisations for others <sup>[20](#o20)</sup>. MoL also lists occupations that need a certificate to practise <sup>[20](#o20)</sup>.
@@ -709,8 +709,8 @@ Pay the agency only through the bank, into the agency's own account, and keep ev
 
 ### 4.5 Step 4: The employer gets the labour authorisation from MoL
 
-1. <a id="step-4-the-employer-gets-the-labour-authorisation-from-mol-item-1"></a>**The employer applies to MoL** for a labour authorisation: MoL's written approval to bring a non-Omani worker for a named occupation, valid 24 months and not renewable <sup>[44](#o44)</sup>. MoL grants it only under the Omanisation conditions in [Step 1: Check that your route is open](#step-1-check-that-your-route-is-open) <sup>[20](#o20)</sup>.
-2. <a id="step-4-the-employer-gets-the-labour-authorisation-from-mol-item-2"></a>**The employer pays after approval:** RO 301, 251 or 201 per worker by occupation category, under Ministerial Decision 602/2025, in force since 15 February 2026 <sup>[44](#o44), [N60](#n60), [88](#o88)</sup>. The fee is refundable, or a new licence costs RO 1, if you fail the medical, if the ROP refuses the visa, or if the employer sends you home within 90 days <sup>[44](#o44), [N60](#n60)</sup>.
+1. <a id="step-4-the-employer-gets-the-labour-authorisation-from-mol-item-1"></a>**The employer applies to MoL** for a labour authorisation: MoL's written approval to bring a non-Omani worker for a named occupation, valid 24 months and not renewable <sup>[45](#o45)</sup>. MoL grants it only under the Omanisation conditions in [Step 1: Check that your route is open](#step-1-check-that-your-route-is-open) <sup>[20](#o20)</sup>.
+2. <a id="step-4-the-employer-gets-the-labour-authorisation-from-mol-item-2"></a>**The employer pays after approval:** RO 301, 251 or 201 per worker by occupation category, under Ministerial Decision 602/2025, in force since 15 February 2026 <sup>[45](#o45), [N60](#n60), [88](#o88)</sup>. The fee is refundable, or a new licence costs RO 1, if you fail the medical, if the ROP refuses the visa, or if the employer sends you home within 90 days <sup>[45](#o45), [N60](#n60)</sup>.
 3. <a id="step-4-the-employer-gets-the-labour-authorisation-from-mol-item-3"></a>**The contract.** It must be written in Arabic (or with an approved Arabic copy attached), in two copies, one for you, and approved by MoL; registering it costs the employer RO 1 <sup>[20](#o20), [N60](#n60)</sup>. A fixed-term contract may not exceed 5 years <sup>[20](#o20)</sup>. If there is no written contract you can prove your rights by any means <sup>[20](#o20)</sup>.
 
    > **Need to know**
@@ -735,7 +735,7 @@ What happens in practice: a former official of BAIRA (the Bangladesh Association
 2. <a id="step-6-the-employer-gets-the-employment-visa-from-the-rop-check-it-item-2"></a>**What you get.** An employment visa for a worker aged 21 or over holding an MoL work permit, valid for 2 years from stamping and multi-entry <sup>[62](#o62), [56](#o56)</sup>. Your gender and occupation must match the labour permit <sup>[56](#o56)</sup>.
 3. <a id="step-6-the-employer-gets-the-employment-visa-from-the-rop-check-it-item-3"></a>**Check it.** Only the sponsor can see the status, by logging in to its eVisa account ("Find Visa Application"), and it can reprint the approved visa as a PDF by passport number <sup>[92](#o92)</sup>. Ask the employer for that PDF, and call the ROP eVisa centre on +968 22848200 from Bangladesh (80080011 in Oman) or email Info-OmaneVisa@rop.gov.om <sup>[92](#o92)</sup>.
 
-4. <a id="step-6-the-employer-gets-the-employment-visa-from-the-rop-check-it-item-4"></a>**If it is refused.** ROP can reject any application without giving a reason <sup>[93](#o93)</sup>. The employer then gets back its MoL fee, or a new labour authorisation for RO 1 ([Step 4: The employer gets the labour authorisation from MoL](#step-4-the-employer-gets-the-labour-authorisation-from-mol)) <sup>[44](#o44), [N60](#n60)</sup>.
+4. <a id="step-6-the-employer-gets-the-employment-visa-from-the-rop-check-it-item-4"></a>**If it is refused.** ROP can reject any application without giving a reason <sup>[93](#o93)</sup>. The employer then gets back its MoL fee, or a new labour authorisation for RO 1 ([Step 4: The employer gets the labour authorisation from MoL](#step-4-the-employer-gets-the-labour-authorisation-from-mol)) <sup>[45](#o45), [N60](#n60)</sup>.
 
    > **Need to know**
    > - Is there any ROP page where a worker can check an Oman employment visa with his own passport number?
@@ -793,13 +793,13 @@ What happens in practice: a former official of BAIRA (the Bangladesh Association
 
 ### 4.9 Step 8: After you arrive
 
-1. <a id="step-8-after-you-arrive-item-1"></a>**The medical in Oman.** The employer gets your medical form on MoH's eHealth Portal or at a Sanad office for RO 30, or RO 40 for a food handler; it is valid for 30 days <sup>[59](#o59)</sup>. You show the QR code it generates at the nearest private medical centre that does labour screening <sup>[59](#o59)</sup>. The Ministry of Health re-examines every arriving worker, and a centre in Bangladesh that passed an unfit worker can be penalised <sup>[90 (2021)](#o90)</sup>. If you are found unfit on first arrival, MoL rules govern your return home and the employer can recover its fee <sup>[20](#o20), [44](#o44)</sup>.
+1. <a id="step-8-after-you-arrive-item-1"></a>**The medical in Oman.** The employer gets your medical form on MoH's eHealth Portal or at a Sanad office for RO 30, or RO 40 for a food handler; it is valid for 30 days <sup>[59](#o59)</sup>. You show the QR code it generates at the nearest private medical centre that does labour screening <sup>[59](#o59)</sup>. The Ministry of Health re-examines every arriving worker, and a centre in Bangladesh that passed an unfit worker can be penalised <sup>[90 (2021)](#o90)</sup>. If you are found unfit on first arrival, MoL rules govern your return home and the employer can recover its fee <sup>[20](#o20), [45](#o45)</sup>.
 2. <a id="step-8-after-you-arrive-item-2"></a>**The resident card within 30 days.** Every resident must get a resident card from the ROP within 30 days of entry, in person, with the application form, the original passport and the medical form <sup>[60](#o60)</sup>. It costs RO 5 for each year of validity, up to 10 years, and RO 20 to replace; renew it within 30 days of expiry <sup>[N61](#n61)</sup>. The ROP page lists a fine of 10 for each month of delay <sup>[60](#o60)</sup>. MoL's guidance calls this card your "labour card" <sup>[14](#o14)</sup>.
 
    > **Need to know**
    > - Does ROP charge RO 5 a year for a resident card (Decision 157/2025), or still RO 6 for one year and RO 11 for two, as its resident-card page says <sup>[N61](#n61), [60](#o60)</sup>?
 
-3. <a id="step-8-after-you-arrive-item-3"></a>**Worker registration.** The employer must register your data with MoL; it is fined RO 10 a month from your arrival if late, up to RO 500 <sup>[44](#o44), [N60](#n60)</sup>.
+3. <a id="step-8-after-you-arrive-item-3"></a>**Worker registration.** The employer must register your data with MoL; it is fined RO 10 a month from your arrival if late, up to RO 500 <sup>[45](#o45), [N60](#n60)</sup>.
 4. <a id="step-8-after-you-arrive-item-4"></a>**Check it was done.** MoL's free "Check Your Employment Record in the Private Sector" service on gov.om shows which companies you are registered with <sup>[101](#o101)</sup>. If your labour or resident card is not done within a month, tell your direct boss, and call MoL on 80077000 <sup>[14](#o14)</sup>. You are entitled to a copy of your contract <sup>[14](#o14)</sup>. Your employer may keep your passport only with your written consent <sup>[20](#o20)</sup>.
 
    > **Need to know**
@@ -818,7 +818,7 @@ What happens in practice: a former official of BAIRA (the Bangladesh Association
 #### 4.9.1 Where to get help, by stage
 
 - **In Bangladesh, before you pay:** BMET's workers' complaint cell, by application with proof to the Director General, free, 30 working days <sup>[7](#o7)</sup>; Probash-Bondhu 16135 <sup>[11](#o11)</sup>.
-- **Before an exempt-profession visa:** the Oman Embassy in Dhaka, +880 2-984 0398, dhaka@fm.gov.om <sup>[54](#o54)</sup>.
+- **Before an exempt-profession visa:** the Oman Embassy in Dhaka, +880 2-984 0398, dhaka@fm.gov.om <sup>[55](#o55)</sup>.
 - **About an Oman visa offer:** the Embassy in Muscat's labour wing ([Step 3: Find a real job and check the papers](#step-3-find-a-real-job-and-check-the-papers)) <sup>[85](#o85)</sup>; the Embassy said it posts any reopening on its Facebook page and website <sup>[N59](#n59)</sup>.
 - **At BMET clearance:** BMET Director (Emigration) ([Step 7: Orientation, BMET clearance, insurance, a loan and the flight](#step-7-orientation-bmet-clearance-insurance-a-loan-and-the-flight)) <sup>[7](#o7)</sup>.
 - **In Oman:** MoL 80077000 <sup>[14](#o14)</sup>; MoH customer care +968 24441999 for the medical <sup>[59](#o59)</sup>; the Embassy's line for workers' problems, +968 24603514, 8:30 am to 4:30 pm <sup>[13](#o13)</sup>; the Embassy's Expatriate Service Cell, WhatsApp +968 91980621, consularmuscat@gmail.com, and its 24-hour hotline +968 91997852 for extreme emergencies only, such as an accident that has just happened <sup>[12](#o12), [13](#o13)</sup>.
@@ -1604,15 +1604,15 @@ One woman sent home in 2021 had become pregnant during abuse, was handed to the 
 
 ## 6 Visit visa (tourist, family and friends)
 
-ROP issues every visit visa through its e-visa portal, evisa.rop.gov.om, where four kinds of visa are on offer: the unsponsored tourist visa, the sponsored tourist visa, the tourist visa for GCC residents and the express visa <sup>[46](#o46), [92](#o92)</sup>. "Unsponsored" means the visitor applies alone; "sponsored" means a hotel, a licensed tour company or a relative resident in Oman applies for him and is responsible for him <sup>[87](#o87), [141](#o141), [53](#o53)</sup>. A Bangladeshi visitor cannot work on any of them (see [Can you work?](#can-you-work)) <sup>[20](#o20)</sup>.
+ROP issues every visit visa through its e-visa portal, evisa.rop.gov.om, where four kinds of visa are on offer: the unsponsored tourist visa, the sponsored tourist visa, the tourist visa for GCC residents and the express visa <sup>[47](#o47), [92](#o92)</sup>. "Unsponsored" means the visitor applies alone; "sponsored" means a hotel, a licensed tour company or a relative resident in Oman applies for him and is responsible for him <sup>[87](#o87), [141](#o141), [54](#o54)</sup>. A Bangladeshi visitor cannot work on any of them (see [Can you work?](#can-you-work)) <sup>[20](#o20)</sup>.
 
 What a Bangladeshi can get now depends on where he lives:
 
 - **Living in a GCC country (Bahrain, Kuwait, Qatar, Saudi Arabia or the UAE):** the 29A GCC Resident Visa, if his job is on ROP's approved list, or the 29B or 28B companion visas (Route A) <sup>[142](#o142), [N3 (2024)](#n3)</sup>.
-- **Living in Bangladesh, visiting a relative in Oman:** the family visit visa, sponsored by the relative, one of the categories exempted in June 2024 (Route B) <sup>[53](#o53), [N3 (2024)](#n3)</sup>.
+- **Living in Bangladesh, visiting a relative in Oman:** the family visit visa, sponsored by the relative, one of the categories exempted in June 2024 (Route B) <sup>[54](#o54), [N3 (2024)](#n3)</sup>.
 - **Living in Bangladesh, as a tourist:** only as a "high-income tourist" under the June 2024 exemption, through a sponsored tourist visa from a licensed Omani tour company or through the Oman Embassy in Dhaka (Route C) <sup>[N3 (2024)](#n3), [141](#o141)</sup>.
 
-The unsponsored tourist visa that most nationalities use is not open to Bangladeshis (see [Visas not open to Bangladeshis](#visas-not-open-to-bangladeshis)) <sup>[45](#o45)</sup>.
+The unsponsored tourist visa that most nationalities use is not open to Bangladeshis (see [Visas not open to Bangladeshis](#visas-not-open-to-bangladeshis)) <sup>[46](#o46)</sup>.
 
 <a id="how-the-e-visa-portal-works-all-routes"></a>
 
@@ -1685,7 +1685,7 @@ If your job is not on the list, you can still go on a **29B** if you travel with
 
 ### 6.3 Route B: Family visit visa (a relative in Oman sponsors you)
 
-A relative of an Omani citizen, or of a foreigner living in Oman, can be granted a family visit visa at the sponsor's request and on his responsibility <sup>[53](#o53)</sup>. On Oman's government portal gov.om it appears as "Get Family Visa": for relatives such as a foreign employee's parents or siblings, at the authorities' discretion and at the request and on the responsibility of the employer <sup>[149](#o149)</sup>. Family visas are one of the categories exempted from the Bangladesh suspension in June 2024 <sup>[N3 (2024)](#n3)</sup>.
+A relative of an Omani citizen, or of a foreigner living in Oman, can be granted a family visit visa at the sponsor's request and on his responsibility <sup>[54](#o54)</sup>. On Oman's government portal gov.om it appears as "Get Family Visa": for relatives such as a foreign employee's parents or siblings, at the authorities' discretion and at the request and on the responsibility of the employer <sup>[149](#o149)</sup>. Family visas are one of the categories exempted from the Bangladesh suspension in June 2024 <sup>[N3 (2024)](#n3)</sup>.
 
 <a id="step-1-the-sponsor-checks-he-qualifies"></a>
 
@@ -1697,7 +1697,7 @@ A relative of an Omani citizen, or of a foreigner living in Oman, can be granted
 > **Need to know**
 > - Does the gov.om condition that "the sponsored individual's family (spouse and children)" must live in Oman mean the resident sponsor's own family? <sup>[149](#o149)</sup>
 > - What minimum salary or job grade must a Bangladeshi resident have to sponsor a family visit? <sup>[149](#o149)</sup>
-> - Can a resident sponsor a sibling or a friend, or only parents? <sup>[53](#o53), [149](#o149)</sup>
+> - Can a resident sponsor a sibling or a friend, or only parents? <sup>[54](#o54), [149](#o149)</sup>
 
 <a id="step-2-gather-the-papers"></a>
 
@@ -1725,7 +1725,7 @@ Papers for the exempted categories must be duly attested to prove eligibility <s
 
 > **Need to know**
 > - Does ROP now accept a Bangladeshi family visit application online from the sponsor, or only through the Oman Embassy in Dhaka? <sup>[N3 (2024)](#n3), [91](#o91)</sup>
-> - What are the embassy's visa hours, fee and submission counter, and does VFS Global now take these applications? <sup>[150](#o150), [54](#o54)</sup>
+> - What are the embassy's visa hours, fee and submission counter, and does VFS Global now take these applications? <sup>[150](#o150), [55](#o55)</sup>
 
 <a id="step-4-check-and-travel"></a>
 
@@ -1740,18 +1740,18 @@ Papers for the exempted categories must be duly attested to prove eligibility <s
 
 #### 6.3.5 How long you can stay
 
-Three months, renewable for up to one more month <sup>[53](#o53)</sup>. Extending a visit visa costs RO 20 and needs a passport valid at least 6 months <sup>[151](#o151)</sup>. A stay of more than three months needs a residence visa (see [Family joining visa](#family-joining-visa-spouse-and-children)) <sup>[N86 (2021)](#n86)</sup>.
+Three months, renewable for up to one more month <sup>[54](#o54)</sup>. Extending a visit visa costs RO 20 and needs a passport valid at least 6 months <sup>[151](#o151)</sup>. A stay of more than three months needs a residence visa (see [Family joining visa](#family-joining-visa-spouse-and-children)) <sup>[N86 (2021)](#n86)</sup>.
 
 <a id="route-c-sponsored-tourist-visa-tour-company-for-high-income-tourists"></a>
 
 ### 6.4 Route C: Sponsored tourist visa (tour company) for "high-income tourists"
 
-A tour company licensed for tourism activities can sponsor a 30-day tourist visa, extendable for a similar period, for any nationality; it costs RO 5 for 10 days or RO 20 for 30 days <sup>[141](#o141)</sup>. Nationals of countries not on ROP's List 1, such as Bangladesh, must give extra documents <sup>[141](#o141), [47](#o47)</sup>. A sponsored tourist visa must be used within three months of issue <sup>[92](#o92)</sup>. The June 2024 exemption allows visas for "high-income tourists" only <sup>[N3 (2024)](#n3)</sup>. In May 2026 Oman's ambassador in Dhaka met VFS Global (a private visa-application company) to organise the processing of visa-exempt applications for business and tourism <sup>[150](#o150)</sup>.
+A tour company licensed for tourism activities can sponsor a 30-day tourist visa, extendable for a similar period, for any nationality; it costs RO 5 for 10 days or RO 20 for 30 days <sup>[141](#o141)</sup>. Nationals of countries not on ROP's List 1, such as Bangladesh, must give extra documents <sup>[141](#o141), [48](#o48)</sup>. A sponsored tourist visa must be used within three months of issue <sup>[92](#o92)</sup>. The June 2024 exemption allows visas for "high-income tourists" only <sup>[N3 (2024)](#n3)</sup>. In May 2026 Oman's ambassador in Dhaka met VFS Global (a private visa-application company) to organise the processing of visa-exempt applications for business and tourism <sup>[150](#o150)</sup>.
 
 > **Need to know**
 > - What counts as a "high-income tourist" (bank balance, income, travel history)? <sup>[N3 (2024)](#n3)</sup>
 > - Which extra documents does ROP require from nationals outside List 1? <sup>[141](#o141)</sup>
-> - Are Omani tour companies currently getting sponsored tourist visas approved for Bangladeshis, and at what price? <sup>[141](#o141), [45](#o45)</sup>
+> - Are Omani tour companies currently getting sponsored tourist visas approved for Bangladeshis, and at what price? <sup>[141](#o141), [46](#o46)</sup>
 
 <a id="at-muscat-airport"></a>
 
@@ -1762,17 +1762,17 @@ A tour company licensed for tourism activities can sponsor a 30-day tourist visa
 - **Where you stay is reported:** hotels, and any place housing a foreigner, must report their foreign guests to the police every day <sup>[N86 (2021)](#n86)</sup>.
 
 > **Need to know**
-> - What do ROP officers at Muscat airport ask a Bangladeshi visa holder to show (return ticket, hotel booking, cash, sponsor's details)? <sup>[143](#o143), [46](#o46)</sup>
+> - What do ROP officers at Muscat airport ask a Bangladeshi visa holder to show (return ticket, hotel booking, cash, sponsor's details)? <sup>[143](#o143), [47](#o47)</sup>
 > - Does Bangladesh immigration at Dhaka airport stop first-time travellers on Oman visit visas? <sup>[N22 (2023)](#n22)</sup>
 
 <a id="insurance"></a>
 
 ### 6.6 Insurance
 
-Health insurance is required of visa-free visitors <sup>[46](#o46)</sup>.
+Health insurance is required of visa-free visitors <sup>[47](#o47)</sup>.
 
 > **Need to know**
-> - Does ROP require health insurance for a Bangladeshi on a family or tourist visit visa, and which insurers are accepted? <sup>[46](#o46)</sup>
+> - Does ROP require health insurance for a Bangladeshi on a family or tourist visit visa, and which insurers are accepted? <sup>[47](#o47)</sup>
 
 <a id="can-you-work"></a>
 
@@ -1806,7 +1806,7 @@ Bangladeshis seldom go to Oman as tourists, but many have gone on visit visas, a
 
 #### 6.9.2 Fake e-visas and fake documents
 
-Check any visa on ROP's Track Your Application page (Route A, [Step 3: Check the visa and travel](#step-3-check-the-visa-and-travel)); a visa that doesn't show there isn't real <sup>[148](#o148)</sup>. The only official portal is evisa.rop.gov.om, and its fees are RO 5 to RO 30 for visit visas <sup>[46](#o46), [143](#o143), [141](#o141), [149](#o149)</sup>.
+Check any visa on ROP's Track Your Application page (Route A, [Step 3: Check the visa and travel](#step-3-check-the-visa-and-travel)); a visa that doesn't show there isn't real <sup>[148](#o148)</sup>. The only official portal is evisa.rop.gov.om, and its fees are RO 5 to RO 30 for visit visas <sup>[47](#o47), [143](#o143), [141](#o141), [149](#o149)</sup>.
 
 **Tried by migrants:** giving false information or untrue documents (a fake bank statement, a fake relationship certificate, a fake hotel booking) to get any Oman visa is punished by 1 month to 3 years in prison and/or a fine of RO 100 to 500 <sup>[N86 (2021)](#n86)</sup>. A foreigner deported from Oman can't get an entry visa for two years <sup>[N86 (2021)](#n86)</sup>.
 
@@ -1815,28 +1815,28 @@ Check any visa on ROP's Track Your Application page (Route A, [Step 3: Check the
 ### 6.10 Where to get help
 
 - **Visa questions and payment problems:** ROP e-visa call centre, 80080011 (toll-free in Oman) or +968 22848200, Info-OmaneVisa@rop.gov.om, 07:00 to 21:00 Oman time <sup>[87](#o87)</sup>.
-- **Exempted-category applications from Bangladesh:** Embassy of the Sultanate of Oman, Plot No. 1, Road No. 68, Dhaka; dhaka@fm.gov.om; +880 2-984 0398 or +880 2-984 0332 <sup>[54](#o54)</sup>.
+- **Exempted-category applications from Bangladesh:** Embassy of the Sultanate of Oman, Plot No. 1, Road No. 68, Dhaka; dhaka@fm.gov.om; +880 2-984 0398 or +880 2-984 0332 <sup>[55](#o55)</sup>.
 - **In trouble in Oman:** Embassy of Bangladesh, Way 3052, Building 4207, Shatti Al Qurum, Muscat; mission.muscat@mofa.gov.bd; +968 24698336, 24698098 or 24634798 <sup>[152](#o152)</sup>.
 
 <a id="business-visit"></a>
 
 ## 7 Business visit
 
-Oman has several visas for business visitors, all requested by a sponsor in Oman: the Business Visit Visa (type 5) and the Business Man Visa (type 10) for a professional or business person, the sponsored multiple-entry visit visa (type 11) for certain occupations, and the Express Visa (type 8) <sup>[53](#o53)</sup>. Investors are one of the categories exempted from the Bangladesh suspension in June 2024, and the exempted professions include doctors, engineers, nurses, teachers and accountants <sup>[N3 (2024)](#n3)</sup>. In May 2026 Oman's embassy in Dhaka discussed with VFS Global how to organise visa-exempt applications for business and tourism <sup>[150](#o150)</sup>.
+Oman has several visas for business visitors, all requested by a sponsor in Oman: the Business Visit Visa (type 5) and the Business Man Visa (type 10) for a professional or business person, the sponsored multiple-entry visit visa (type 11) for certain occupations, and the Express Visa (type 8) <sup>[54](#o54)</sup>. Investors are one of the categories exempted from the Bangladesh suspension in June 2024, and the exempted professions include doctors, engineers, nurses, teachers and accountants <sup>[N3 (2024)](#n3)</sup>. In May 2026 Oman's embassy in Dhaka discussed with VFS Global how to organise visa-exempt applications for business and tourism <sup>[150](#o150)</sup>.
 
 <a id="express-visa"></a>
 
 ### 7.1 Express visa
 
-For businessmen, or holders of rare, high-level professions, at a local sponsor's request <sup>[53](#o53)</sup>. It can also be issued through Oman's embassies abroad <sup>[153](#o153)</sup>.
+For businessmen, or holders of rare, high-level professions, at a local sponsor's request <sup>[54](#o54)</sup>. It can also be issued through Oman's embassies abroad <sup>[153](#o153)</sup>.
 
 1. <a id="express-visa-item-1"></a>**The Omani company applies** on the e-visa portal through its PRO, with your passport copy, your photo and its request letter <sup>[153](#o153), [91](#o91)</sup>.
 2. <a id="express-visa-item-2"></a>**You must be outside Oman,** hold no other valid Oman visa and have a passport valid at least 6 months <sup>[153](#o153)</sup>.
 3. <a id="express-visa-item-3"></a>**The fee is RO 30** <sup>[153](#o153)</sup>.
 4. <a id="express-visa-item-4"></a>**Check the visa** on ROP's Track Your Application page (Visit visa, Route A, [Step 3: Find a real job and check the papers](#step-3-find-a-real-job-and-check-the-papers)) <sup>[148](#o148)</sup>.
-5. <a id="express-visa-item-5"></a>**Use it within one month** of issue; it is single entry <sup>[92](#o92), [53](#o53)</sup>.
+5. <a id="express-visa-item-5"></a>**Use it within one month** of issue; it is single entry <sup>[92](#o92), [54](#o54)</sup>.
 
-**Stay:** up to 3 weeks, extendable by 1 week <sup>[53](#o53)</sup>.
+**Stay:** up to 3 weeks, extendable by 1 week <sup>[54](#o54)</sup>.
 
 <a id="multiple-entry-visit-visa"></a>
 
@@ -1848,14 +1848,14 @@ Costs RO 50; you must be outside Oman, hold no other valid visa and have a passp
 
 ### 7.3 Official visits and events
 
-- **Official Visit Visa (type 7):** at the request of the government body you are visiting; three months, renewable for the same period <sup>[53](#o53)</sup>.
-- **Festivals Visa (type 22):** to take part in a festival or exhibition approved by the Ministry of Commerce and Industry <sup>[53](#o53)</sup>.
+- **Official Visit Visa (type 7):** at the request of the government body you are visiting; three months, renewable for the same period <sup>[54](#o54)</sup>.
+- **Festivals Visa (type 22):** to take part in a festival or exhibition approved by the Ministry of Commerce and Industry <sup>[54](#o54)</sup>.
 
 **Can you work?** No: business visitors are bound by the work-permit rule under Visit visa, Can you work? <sup>[20](#o20)</sup>.
 
 > **Need to know**
-> - Does ROP issue the express, business visit or multiple-entry visit visa to Bangladeshis now, through a sponsor's e-visa account or only through the Oman Embassy in Dhaka? <sup>[53](#o53), [N3 (2024)](#n3)</sup>
-> - What do the Business Visit Visa (type 5) and Business Man Visa (type 10) cost, and how long do they allow? <sup>[53](#o53)</sup>
+> - Does ROP issue the express, business visit or multiple-entry visit visa to Bangladeshis now, through a sponsor's e-visa account or only through the Oman Embassy in Dhaka? <sup>[54](#o54), [N3 (2024)](#n3)</sup>
+> - What do the Business Visit Visa (type 5) and Business Man Visa (type 10) cost, and how long do they allow? <sup>[54](#o54)</sup>
 
 <a id="scams-3"></a>
 
@@ -1871,7 +1871,7 @@ A business or express visa sold with a job works like the visit visa sold as a j
 ### 7.5 Where to get help
 
 - **Visa questions:** ROP e-visa call centre, 80080011 (toll-free in Oman) or +968 22848200, Info-OmaneVisa@rop.gov.om, 07:00 to 21:00 Oman time <sup>[87](#o87)</sup>.
-- **Applying from Bangladesh in an exempted category (investor or professional):** Embassy of the Sultanate of Oman, Plot No. 1, Road No. 68, Dhaka; dhaka@fm.gov.om; +880 2-984 0398 or +880 2-984 0332 <sup>[N3 (2024)](#n3), [54](#o54)</sup>.
+- **Applying from Bangladesh in an exempted category (investor or professional):** Embassy of the Sultanate of Oman, Plot No. 1, Road No. 68, Dhaka; dhaka@fm.gov.om; +880 2-984 0398 or +880 2-984 0332 <sup>[N3 (2024)](#n3), [55](#o55)</sup>.
 - **In trouble in Oman:** Embassy of Bangladesh in Muscat; mission.muscat@mofa.gov.bd; +968 24698336 <sup>[152](#o152)</sup>.
 
 <a id="student-visa"></a>
@@ -1962,10 +1962,10 @@ Transfer passengers at Muscat International Airport stay in the transfer area: t
 
 Muscat airport says a transit passenger may enter Oman if the stopover is at least 6 hours, and advises calling ROP first on +968 2451 8746 to check the requirements <sup>[159](#o159)</sup>. Two transit visas exist:
 
-- **Airport Transit Visa (type 23):** requested by your airline for passengers passing through Oman; up to 72 hours, single entry, RO 5; you need enough money and an onward ticket, and a passport valid at least 6 months <sup>[48](#o48), [160](#o160)</sup>.
-- **Short Transit Visa (type 27):** to cross Oman by land to a neighbouring country within five days, for nationals of, or holders of a valid visa for, that country <sup>[48](#o48)</sup>.
+- **Airport Transit Visa (type 23):** requested by your airline for passengers passing through Oman; up to 72 hours, single entry, RO 5; you need enough money and an onward ticket, and a passport valid at least 6 months <sup>[49](#o49), [160](#o160)</sup>.
+- **Short Transit Visa (type 27):** to cross Oman by land to a neighbouring country within five days, for nationals of, or holders of a valid visa for, that country <sup>[49](#o49)</sup>.
 
-Ship crews joining or leaving a ship through an Omani airport get a Sailor's Transit Visa, requested by the ship's agent, for up to seven days <sup>[53](#o53)</sup>.
+Ship crews joining or leaving a ship through an Omani airport get a Sailor's Transit Visa, requested by the ship's agent, for up to seven days <sup>[54](#o54)</sup>.
 
 **Can you work?** No: a transit visa gives no right to work, and any work needs a work permit first (see Visit visa, Can you work?) <sup>[20](#o20)</sup>.
 
@@ -1983,20 +1983,20 @@ Ship crews joining or leaving a ship through an Omani airport get a Sailor's Tra
 
 ## 10 Medical treatment visit
 
-Oman has a Patient Visa (type 35) for a short visit by someone with a medical problem; it is listed among the unsponsored visas, and ROP's e-visa eligibility check offers a Bangladeshi living outside the GCC no unsponsored visa except the 33A Property Owner Visa <sup>[48](#o48), [45](#o45)</sup>. A sponsored Emergency Visa (type 30) allows a short visit in an emergency <sup>[53](#o53)</sup>. Patients are not among the categories exempted from the Bangladesh suspension in June 2024 <sup>[N3 (2024)](#n3)</sup>.
+Oman has a Patient Visa (type 35) for a short visit by someone with a medical problem; it is listed among the unsponsored visas, and ROP's e-visa eligibility check offers a Bangladeshi living outside the GCC no unsponsored visa except the 33A Property Owner Visa <sup>[49](#o49), [46](#o46)</sup>. A sponsored Emergency Visa (type 30) allows a short visit in an emergency <sup>[54](#o54)</sup>. Patients are not among the categories exempted from the Bangladesh suspension in June 2024 <sup>[N3 (2024)](#n3)</sup>.
 
 **Can you work?** No: any work needs a work permit first (see Visit visa, Can you work?) <sup>[20](#o20)</sup>.
 
 **Where to get help:**
 - **Visa questions:** ROP e-visa call centre, 80080011 (toll-free in Oman) or +968 22848200, Info-OmaneVisa@rop.gov.om, 07:00 to 21:00 Oman time <sup>[87](#o87)</sup>.
-- **Applying from Bangladesh:** Embassy of the Sultanate of Oman, Plot No. 1, Road No. 68, Dhaka; dhaka@fm.gov.om; +880 2-984 0398 or +880 2-984 0332 <sup>[54](#o54)</sup>.
+- **Applying from Bangladesh:** Embassy of the Sultanate of Oman, Plot No. 1, Road No. 68, Dhaka; dhaka@fm.gov.om; +880 2-984 0398 or +880 2-984 0332 <sup>[55](#o55)</sup>.
 
 > **Need to know**
-> - Can an Omani hospital sponsor a Bangladeshi patient, and on which visa? <sup>[48](#o48), [53](#o53)</sup>
-> - What do the Patient and Emergency visas cost and allow? <sup>[48](#o48), [53](#o53)</sup>
-> - What are the steps and papers for a Bangladeshi patient (hospital letter, medical reports, proof of funds), and how long does it take? <sup>[48](#o48)</sup>
-> - Does the Oman Embassy in Dhaka accept Emergency Visa requests, for example for a relative of a worker who is critically ill or has died in Oman? <sup>[53](#o53), [N3 (2024)](#n3)</sup>
-> - Are agents in Bangladesh selling "medical visas" to Oman as a way to work there? <sup>[48](#o48)</sup>
+> - Can an Omani hospital sponsor a Bangladeshi patient, and on which visa? <sup>[49](#o49), [54](#o54)</sup>
+> - What do the Patient and Emergency visas cost and allow? <sup>[49](#o49), [54](#o54)</sup>
+> - What are the steps and papers for a Bangladeshi patient (hospital letter, medical reports, proof of funds), and how long does it take? <sup>[49](#o49)</sup>
+> - Does the Oman Embassy in Dhaka accept Emergency Visa requests, for example for a relative of a worker who is critically ill or has died in Oman? <sup>[54](#o54), [N3 (2024)](#n3)</sup>
+> - Are agents in Bangladesh selling "medical visas" to Oman as a way to work there? <sup>[49](#o49)</sup>
 
 <a id="family-joining-visa-spouse-and-children"></a>
 
@@ -2167,7 +2167,7 @@ When your residence moves to a new employer, your family's joining residence mov
 
 ## 12 Investor and long-term residence
 
-Oman has three long-stay routes that do not need an employer: the Golden Residency for investors, the property-owner residence, and the older investor visa <sup>[167](#o167), [N97](#n97), [N94 (2021)](#n94)</sup>. Investors are among the categories exempted from the ban on new visas for Bangladeshis <sup>[N3 (2024)](#n3)</sup>. For a Bangladeshi not living in another Gulf state, ROP's eVisa wizard lists only one visa that needs no sponsor: the 33A property owner visa, for the owner of a housing unit in an approved tourist complex (RO 50, two years) <sup>[45](#o45)</sup>.
+Oman has three long-stay routes that do not need an employer: the Golden Residency for investors, the property-owner residence, and the older investor visa <sup>[167](#o167), [N97](#n97), [N94 (2021)](#n94)</sup>. Investors are among the categories exempted from the ban on new visas for Bangladeshis <sup>[N3 (2024)](#n3)</sup>. For a Bangladeshi not living in another Gulf state, ROP's eVisa wizard lists only one visa that needs no sponsor: the 33A property owner visa, for the owner of a housing unit in an approved tourist complex (RO 50, two years) <sup>[46](#o46)</sup>.
 
 <a id="golden-residency-10-years"></a>
 
@@ -2250,7 +2250,7 @@ Every route above needs at least RO 200,000 invested, RO 4,000 a month in fixed 
 
 - **Golden Residency applications:** the official portal, omanresidence.gov.om, where applications are tracked <sup>[167](#o167)</sup>.
 - **Visa questions:** ROP e-visa call centre, 80080011 (toll-free in Oman) or +968 22848200, Info-OmaneVisa@rop.gov.om, 07:00 to 21:00 Oman time <sup>[87](#o87)</sup>.
-- **Applying from Bangladesh as an investor:** Embassy of the Sultanate of Oman, Plot No. 1, Road No. 68, Dhaka; dhaka@fm.gov.om; +880 2-984 0398 or +880 2-984 0332 <sup>[N3 (2024)](#n3), [54](#o54)</sup>.
+- **Applying from Bangladesh as an investor:** Embassy of the Sultanate of Oman, Plot No. 1, Road No. 68, Dhaka; dhaka@fm.gov.om; +880 2-984 0398 or +880 2-984 0332 <sup>[N3 (2024)](#n3), [55](#o55)</sup>.
 
 <a id="changing-visa-type"></a>
 
@@ -2851,7 +2851,7 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 
 ### 20.2 Oman's offices in Bangladesh
 
-- **Embassy of the Sultanate of Oman, Dhaka:** Plot No. 1, Road No. 68, Gulshan 2, Dhaka; +880 2-984 0398, +880 2-984 0332; dhaka@fm.gov.om <sup>[54](#o54)</sup>.
+- **Embassy of the Sultanate of Oman, Dhaka:** Plot No. 1, Road No. 68, Gulshan 2, Dhaka; +880 2-984 0398, +880 2-984 0332; dhaka@fm.gov.om <sup>[55](#o55)</sup>.
 
 > **Need to know**
 > - Does Oman use a visa application centre in Dhaka, and what are the Oman Embassy's consular hours?
@@ -2930,18 +2930,18 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 41. <a id="o41"></a>Gov.om, Ministry of Labour, 5 Aug 2025. [File Desertion Report](https://gov.om/en/w/file-desertion-report). Accessed 9 Nov 2026. Possibly outdated.
 42. <a id="o42"></a>Gov.om (Unified Government Services Portal), Ministry of Labour, 23 Feb 2025. [Submit your resignation through the Ministry of Labor's website](https://gov.om/en/w/submit-your-resignation-through-the-ministry-of-labor-s-website). Accessed 9 Nov 2026. Possibly outdated.
 43. <a id="o43"></a>Gov.om, Ministry of Labour, 25 Aug 2026. [Transfer Non-Omani Workers Services](https://gov.om/en/w/transfer-non-omani-workers-services-). Accessed 9 Nov 2026.
-44. <a id="o44"></a>Ministry of Labour, Oman, 26 Oct 2025. [Ministerial Decision 602/2025 issuing the Regulation on Labour Authorisation and Work-Practice Licence (Official Gazette 1619, PDF)](https://staff.mol.gov.om/DSMVD/CMS/WebSiteRegulations/27102025 100212 م_ys243zz4aieoxu2xaqrpwqid2025920252222قرار وزاري  تنظيم ترخيص العمل وترخيص مزاولة العمل 2025-602.pdf#firecrawl). Accessed 10 Nov 2026. Possibly outdated.
-45. <a id="o45"></a>Royal Oman Police, eVisa, 9 Nov 2026. [Visa Eligibility Wizard (Unsponsored Visas): result for a Bangladesh national not resident in the GCC](https://evisa.rop.gov.om/visa-eligibility#eligibility-bangladesh). Accessed 9 Nov 2026.
-46. <a id="o46"></a>Ministry of Foreign Affairs, Sultanate of Oman, 22 Sep 2026. [Entry visas](https://www.fm.gov.om/en/visitors/entry-visas/). Accessed 9 Nov 2026.
-47. <a id="o47"></a>Royal Oman Police. [List of countries whose citizens are allowed to enter the Sultanate of Oman with a tourist visa](https://www.rop.gov.om/english/VisaExempt.aspx). Accessed 9 Nov 2026. Undated: possibly outdated.
-48. <a id="o48"></a>Royal Oman Police, eVisa. [View Visa Types: visit unsponsored visas](https://evisa.rop.gov.om/types-of-visa#visit-unsponsored). Accessed 9 Nov 2026. Undated: possibly outdated.
-49. <a id="o49"></a>Royal Oman Police, eVisa, 9 Nov 2026. [Visa Eligibility Wizard (Unsponsored Visas): result for an India national not resident in the GCC](https://evisa.rop.gov.om/visa-eligibility#eligibility-india). Accessed 9 Nov 2026.
-50. <a id="o50"></a>Royal Oman Police, eVisa, 9 Nov 2026. [Visa Eligibility Wizard (Unsponsored Visas): result for a Nepal national not resident in the GCC](https://evisa.rop.gov.om/visa-eligibility#eligibility-nepal). Accessed 9 Nov 2026.
-51. <a id="o51"></a>Gov.om (Royal Oman Police service), 5 Aug 2025. [Get One Year Tourist Visit Visa](https://gov.om/en/w/get-one-year-tourist-visit-visa). Accessed 9 Nov 2026. Possibly outdated.
-52. <a id="o52"></a>Royal Oman Police, eVisa, 9 Nov 2026. [Visa Eligibility Wizard (Unsponsored Visas): result for a Pakistan national not resident in the GCC](https://evisa.rop.gov.om/visa-eligibility#eligibility-pakistan). Accessed 9 Nov 2026.
-53. <a id="o53"></a>Royal Oman Police, eVisa. [View Visa Types: visit sponsored visas](https://evisa.rop.gov.om/types-of-visa#visit-sponsored). Accessed 9 Nov 2026. Undated: possibly outdated.
-54. <a id="o54"></a>Ministry of Foreign Affairs, Sultanate of Oman. [Embassy of the Sultanate of Oman, Dhaka, Bangladesh](https://www.fm.gov.om/en/missions/om-bd-dhaka-em/). Accessed 9 Nov 2026. Undated: possibly outdated.
-55. <a id="o55"></a>BMET (Overseas Employment Platform), 9 Nov 2026. [Country clearance report, Oman, by month, Jan 2025 to 8 Nov 2026](https://www.oep.gov.bd/reports/country-clearance?draw=1&start=0&length=-1&approval_date_from=2025-01-01&approval_date_to=2026-11-08&by=month). Accessed 9 Nov 2026.
+44. <a id="o44"></a>BMET (Overseas Employment Platform), 9 Nov 2026. [Country clearance report, Oman, by month, Jan 2025 to 8 Nov 2026](https://www.oep.gov.bd/reports/country-clearance?draw=1&start=0&length=-1&approval_date_from=2025-01-01&approval_date_to=2026-11-08&by=month). Accessed 9 Nov 2026.
+45. <a id="o45"></a>Ministry of Labour, Oman, 26 Oct 2025. [Ministerial Decision 602/2025 issuing the Regulation on Labour Authorisation and Work-Practice Licence (Official Gazette 1619, PDF)](https://staff.mol.gov.om/DSMVD/CMS/WebSiteRegulations/27102025 100212 م_ys243zz4aieoxu2xaqrpwqid2025920252222قرار وزاري  تنظيم ترخيص العمل وترخيص مزاولة العمل 2025-602.pdf#firecrawl). Accessed 10 Nov 2026. Possibly outdated.
+46. <a id="o46"></a>Royal Oman Police, eVisa, 9 Nov 2026. [Visa Eligibility Wizard (Unsponsored Visas): result for a Bangladesh national not resident in the GCC](https://evisa.rop.gov.om/visa-eligibility#eligibility-bangladesh). Accessed 9 Nov 2026.
+47. <a id="o47"></a>Ministry of Foreign Affairs, Sultanate of Oman, 22 Sep 2026. [Entry visas](https://www.fm.gov.om/en/visitors/entry-visas/). Accessed 9 Nov 2026.
+48. <a id="o48"></a>Royal Oman Police. [List of countries whose citizens are allowed to enter the Sultanate of Oman with a tourist visa](https://www.rop.gov.om/english/VisaExempt.aspx). Accessed 9 Nov 2026. Undated: possibly outdated.
+49. <a id="o49"></a>Royal Oman Police, eVisa. [View Visa Types: visit unsponsored visas](https://evisa.rop.gov.om/types-of-visa#visit-unsponsored). Accessed 9 Nov 2026. Undated: possibly outdated.
+50. <a id="o50"></a>Royal Oman Police, eVisa, 9 Nov 2026. [Visa Eligibility Wizard (Unsponsored Visas): result for an India national not resident in the GCC](https://evisa.rop.gov.om/visa-eligibility#eligibility-india). Accessed 9 Nov 2026.
+51. <a id="o51"></a>Royal Oman Police, eVisa, 9 Nov 2026. [Visa Eligibility Wizard (Unsponsored Visas): result for a Nepal national not resident in the GCC](https://evisa.rop.gov.om/visa-eligibility#eligibility-nepal). Accessed 9 Nov 2026.
+52. <a id="o52"></a>Gov.om (Royal Oman Police service), 5 Aug 2025. [Get One Year Tourist Visit Visa](https://gov.om/en/w/get-one-year-tourist-visit-visa). Accessed 9 Nov 2026. Possibly outdated.
+53. <a id="o53"></a>Royal Oman Police, eVisa, 9 Nov 2026. [Visa Eligibility Wizard (Unsponsored Visas): result for a Pakistan national not resident in the GCC](https://evisa.rop.gov.om/visa-eligibility#eligibility-pakistan). Accessed 9 Nov 2026.
+54. <a id="o54"></a>Royal Oman Police, eVisa. [View Visa Types: visit sponsored visas](https://evisa.rop.gov.om/types-of-visa#visit-sponsored). Accessed 9 Nov 2026. Undated: possibly outdated.
+55. <a id="o55"></a>Ministry of Foreign Affairs, Sultanate of Oman. [Embassy of the Sultanate of Oman, Dhaka, Bangladesh](https://www.fm.gov.om/en/missions/om-bd-dhaka-em/). Accessed 9 Nov 2026. Undated: possibly outdated.
 56. <a id="o56"></a>Royal Oman Police. [Visa Types](https://www.rop.gov.om/english/Visas.aspx). Accessed 9 Nov 2026. Undated: possibly outdated.
 57. <a id="o57"></a>Ministry of Health, Oman. [Pre-Arrival Medical Report Attestation Service](https://www.moh.gov.om/en/services/individuals/medical-fitness-examination/pre-arrival-medical-report-attestation-service/). Accessed 9 Nov 2026. Undated: possibly outdated.
 58. <a id="o58"></a>BMET, 22 Aug 2023. [Recruitment permission, Oman (bmet-perm-om-rl1027-2023-08)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/59e5da7ab2cd4c5390742f76f9c8f491.pdf). Accessed 9 Nov 2026. Possibly outdated.
