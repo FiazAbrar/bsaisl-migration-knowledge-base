@@ -66,13 +66,13 @@ We can't interview people, so we read what they have already said in public. Tes
 
 **How we keep it honest**
 
-1. Test the speakers first. Ask what each channel says about things we know officially (fees, legal minimums, rules). A channel that gets those wrong counts for less on the rest.
+1. Judge the channel as well as the video (`channels.csv`): does the speaker live there, do they sell visas, what do viewers say about them, and are they right about things we know officially (fees, legal minimums, rules)? Subscribers and views are noted but prove nothing: many large channels belong to agencies.
 2. Mark everyone who sells. A seller is good evidence of how selling works and poor evidence of how good the job is.
 3. Search for the bad and the good outcome in equal measure, with the search words written down. Otherwise the search decides the answer.
-4. No agent can listen, so the words come from machines. YouTube's own Bangla captions are used to find useful videos. Every video we use is then transcribed again from its sound by a speech model (tested 17 Dec: $0.007 for five minutes, with times and speakers). A number counts only if both agree. A person who speaks Bangla listens to a random 20 of those numbers, and we report how many were wrong.
+4. No agent can listen, so the words come from machines. YouTube's own Bangla captions are used to find useful videos. Every video we use is then transcribed again from its sound by a speech model (tested 17 Dec: $0.007 for five minutes, with times and speakers; seven models compared on one clip). Whole videos, not extracts: the useful things are often said in passing. When the two differ on a number, it is marked and not used unless the rest of what the person says settles it. A person who speaks Bangla listens to a random 20 of those numbers, and we report how many were wrong.
    Workers say "taka" for the local money: "80 taka" from a driver in Kuwait is 80 dinar. YouTube's captions even write it as ৳80. Every amount is recorded with the currency it must be, and marked when that is our reading.
 5. The same story on several channels is one story.
-6. Stop on a road when ten new people add nothing new, and say how many were read.
+6. Index every relevant video first, from titles and free captions (`videos.csv`). Then transcribe in full only those clearly worth it, best first, never more than five, and stop when another would add nothing the captions don't already give. Good outcomes, bad outcomes and the selling side must all be covered, by transcript or by captions. Captions and comments widen the net. Say how many were read and whether the last ones still added anything new.
 
 **What it can show:** the different things that happen to people on a road, and what decides which. **What it can't:** how often each happens, or anything about people who never speak online: women in private homes, the worst trapped, those who died, and most who paid and never left. For those, news, courts and NGOs are all we have, and the answer must say so.
 
