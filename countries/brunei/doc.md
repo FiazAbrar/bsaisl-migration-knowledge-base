@@ -247,21 +247,21 @@ This comes from six YouTube videos on five channels, February 2023 to October 20
 
 **What it costs, and who gets it.** BOESL takes Tk 44,850 or Tk 56,350, and you pay the visa fee and the Dhaka medical yourself [KB0001, KB0002]. We found no total from anyone who paid it. Our sums use Tk 1 lakh, which is our guess.
 
-People in Brunei still hear other prices. In January 2026 a driver there for 12 years said brokers take Tk 2.5 to 4 lakh, and that it takes two years to earn back [YT0016, YT0017]. The government way costs little, he said [YT0029]. Another man had heard of Tk 5 lakh even "the government way", because brokers take it [YT0015]. BOESL has no agents and takes no cash [KB0009]. So anyone who asks for lakhs in BOESL's name isn't BOESL.
+People in Brunei still hear other prices. In January 2026 a Bangladeshi driver there for 12 years told the channel Man From Bangladesh that brokers take Tk 2.5 to 4 lakh, and that it takes two years to earn back [YT0016, YT0017]. The government way costs little, he said [YT0029]. Another man in the same video, there about three and a half years, had heard of Tk 5 lakh even "the government way", because brokers take it [YT0015]. BOESL has no agents and takes no cash [KB0009]. So anyone who asks for lakhs in BOESL's name isn't BOESL.
 
-**The interview.** One man applied in 2024. A text message with his date came about a month later [YT0023]. He was asked by video call which tools and materials his trade uses [YT0024]. He had seven or eight years in Brunei and still wasn't picked [YT0025]. He says he first went there without learning a trade [YT0030]. He suspects a ring, but has no proof, and thought so before he went [YT0026]. Be ready to name the tools and steps of the trade you apply for.
+**The interview.** Sumon Khan, who had worked in Brunei before, applied in 2024 and filmed it (his own channel, October 2024). A text message with his date came about a month later [YT0023]. He was asked by video call which tools and materials his trade uses [YT0024]. He had seven or eight years there and still wasn't picked [YT0025]. He says he first went there without learning a trade [YT0030]. He suspects a ring, but has no proof, and thought so before he went [YT0026]. Be ready to name the tools and steps of the trade you apply for.
 
 **What people find**
 
-- **Pay by the day.** A building worker on film in October 2026 gets BND 20 a day [YT0004]. He also asks viewers who want to come to contact him [YT0031]. Don't: only BOESL may send you [R0107]. A man there over three years says Chinese companies pay a labourer BND 35 to 40 a day, and Bangladeshi-run ones BND 30 to 35 [YT0012, YT0028]. BOESL's notices offer BND 20 to 22 [KB0003], so plan on that.
-- **Rain.** At Bangladeshi-run companies, he says, no work means no pay that day [YT0013].
-- **The first month's pay is held back,** the building worker says [YT0007].
-- **Medical and insurance.** He says workers pay these [YT0008]. The agreement with BOESL says the employer pays [C0112].
-- **No work at first.** In 2023 a man said newcomers may sit for one or two months [YT0019]. That was before BOESL became the only way.
+- **Pay by the day.** Hasibur, a Bangladeshi building worker there, gets BND 20 a day (Probashi Hasibur, October 2026) [YT0004]. He also asks viewers who want to come to contact him [YT0031]. Don't: only BOESL may send you [R0107]. A man there about three and a half years (interviewed by Man From Bangladesh, January 2026) says Chinese companies pay a labourer BND 35 to 40 a day, and Bangladeshi-run ones BND 30 to 35 [YT0012, YT0028]. BOESL's notices offer BND 20 to 22 [KB0003], so plan on that.
+- **Rain.** At Bangladeshi-run companies, says the same man, no work means no pay that day [YT0013].
+- **The first month's pay is held back,** says Hasibur, the building worker (April 2026) [YT0007].
+- **Medical and insurance.** Hasibur says workers pay these (April 2026) [YT0008]. The agreement with BOESL says the employer pays [C0112].
+- **No work at first.** In February 2023 Arif, a Bangladeshi five years in Brunei, said on his channel BdArif Bruneii that newcomers may sit for one or two months [YT0019]. That was before BOESL became the only way.
 
-**What one man sent home.** The building worker sent BND 465 in one month, about Tk 44,000 [YT0005, YT0006]. He doesn't say what his full pay was. He puts living costs at Tk 10,000 to 15,000 [YT0011]. Another man says Tk 20,000 at the very least [YT0014].
+**What a building worker sent home.** Hasibur sent BND 465 in one month (Probashi Hasibur, October 2026), about Tk 44,000 [YT0005, YT0006]. He doesn't say what his full pay was. He puts living costs at Tk 10,000 to 15,000 [YT0011]. The man there about three and a half years (interviewed by Man From Bangladesh, January 2026) says Tk 20,000 at the very least [YT0014].
 
-**A worked sum.** BND 1 is Tk 95, the rate he got at the counter [YT0006]. We count interest at 24% a year, the most a microcredit NGO may charge [YT0027].
+**A worked sum.** BND 1 is Tk 95, the rate Hasibur got at the counter [YT0006]. We count interest at 24% a year, the most a microcredit NGO may charge [YT0027].
 
 - *Goes well:* you paid Tk 1 lakh in all (our guess). You work 26 days [YT0010] at BND 20 for 8 hours. That is about Tk 49,000. You spend Tk 15,000. The first month's pay is held back. The debt is gone after about five months.
 - *Goes badly:* you paid a broker Tk 4 lakh. You have no work for two months, then one month's pay is held back. After that you get 20 days a month (our guess) and spend Tk 20,000. About Tk 18,000 is left. The debt takes about three and a half years. The contract is for two.
@@ -313,7 +313,7 @@ Under the MoC every Brunei agency signs with BOESL, the employer pays [R0082, R0
 - the employment visa fee and the employment pass fee;
 - the High Commission's visa attestation fee: BND 15 a worker (written "B$" in the source) [R0103];
 - the medical examination in Brunei;
-- medical insurance and workmen's compensation insurance [R0077] (one worker said in April 2026 that he paid the medical and insurance himself [YT0008]; if you are asked to, ask to see your contract);
+- medical insurance and workmen's compensation insurance [R0077] (Hasibur, a Bangladeshi building worker there, said on his channel Probashi Hasibur in April 2026 that he paid the medical and insurance himself [YT0008]; if you are asked to, ask to see your contract);
 - local transport;
 - an open round-trip air ticket, Dhaka to Brunei and back [R0074];
 - free food or a food allowance, free housing and medicine [R0078].
@@ -1164,7 +1164,7 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 2. **Compensation in Brunei.** Under the 1984 text of Cap 74, permanent total incapacity pays 60 months' earnings or BND 36,000, whichever is less, but at least BND 12,000; permanent partial incapacity a proportionate share; temporary incapacity, a periodic payment of two-thirds of monthly earnings, capped at BND 400 a month, less whatever the worker can still earn [B0199, B0200, B0201]. An insurer's 2021 policy sheet still cites the 1984 edition and also covers medical expenses up to BND 10,000 per worker, at government hospitals and clinics only [KD0002, KD0004]. The money is paid into the Labour Commissioner's hands, not straight to the worker [B0203].
 3. **How the claim runs.** The company reports to the Labour Department; the Labour Department gets a medical report from RIPAS (Raja Isteri Pengiran Anak Saleha Hospital, the main government hospital) or the treating hospital and assesses it; the High Commission helps; and the money is sent to the beneficiary in Bangladesh through Brunei's Foreign Ministry and its High Commission in Dhaka [B0129].
 4. **Hospital visits.** The High Commission made 30 hospital visits to Bangladeshis in 2024, 25 in 2025 and 6 in 2026 to October [B0136].
-5. **Going home sick or injured.** On the worker's or family's application, WEWB asks the High Commission to bring the worker home [B0032]. A free ambulance from Dhaka and Chattogram airports takes sick or injured returnees on request [B0033].
+5. **Going home sick or injured.** On the worker's or family's application, WEWB asks the High Commission to bring the worker home [B0032]. The Board's ambulance from Dhaka and Chattogram airports takes sick or injured returnees on request [B0033]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 6. **Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment [B0034, B0035].
 7. **The JBC insurance.** It pays the full Tk 10 lakh for total permanent disability, and for partial disability a share, for example 90% for a whole arm or leg and 50% for one eye [B0099, B0098]. WEWB checks the claim papers and recommends it to JBC [B0100].
 
@@ -1215,7 +1215,7 @@ A Bangladeshi worker who died in 2022 while being treated at RIPAS, undocumented
 At Dhaka, Chattogram and Sylhet airports, WEWB's Probashi Kallyan (expatriate welfare) desks meet returning workers [B0105, B0053, B0054, B0055].
 
 1. **Leaving Brunei with cash.** Declare BND 15,000 or more (see Carrying cash out of Brunei) [B0226].
-2. **At the airport in Bangladesh.** The desks help with customs clearance and lost luggage, take complaints from abused or cheated returnees and give Tk 5,000 to women back within 1 year after abuse or fraud [B0051, B0052, B0105]. A free ambulance from Dhaka and Chattogram airports takes sick or injured returnees on the family's application [B0033]. Desks:
+2. **At the airport in Bangladesh.** The desks help with customs clearance and lost luggage, take complaints from abused or cheated returnees and give Tk 5,000 to women back within 1 year after abuse or fraud [B0051, B0052, B0105]. The Board's ambulance from Dhaka and Chattogram airports takes sick or injured returnees on the family's application [B0033]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. Desks:
    - Dhaka: +88 02 8901040, +880 1971 430203, welfaredesk@gmail.com [B0053].
    - Chattogram: +880 2333300957, +880 1912542185, pkd.chattogram@wewb.gov.bd [B0054].
    - Sylhet: 01321158330, 01973-898375, pkdsylhet@gmail.com [B0055].

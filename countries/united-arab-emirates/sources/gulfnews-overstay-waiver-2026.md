@@ -1,0 +1,242 @@
+![](//www.googleadservices.com/pagead/conversion/440377969/?value=&label=f7LFCNH6kNQcEPHE_tEB&url=&guid=ON&script=0)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjMycHgiIGhlaWdodD0iMzJweCIgdmlld2JveD0iMCAwIDMyIDMyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjaGFtYnVyZ2VyIiAvPjwvc3ZnPg==)
+
+[![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTgwIiBoZWlnaHQ9IjI2IiB2aWV3Ym94PSIwIDAgMzUwIDUxIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik04MC4wNCAyNi45MTA2VjI4Ljk1ODFIODEuNjc4QzgzLjAzNDQgMjguOTU4MSA4NC45MTEyIDI5LjA1MTkgODQuOTExMiAzMi4yMTY5VjQwLjI5NThDODMuODc5IDQwLjUzNDcgODIuMzM0OCA0MC44MjQ3IDgwLjg0MTkgNDAuODI0N0M3My4wNzg3IDQwLjgyNDcgNjguODcyOSAzMy42NzU3IDY4Ljg3MjkgMjUuNTk2OEM2OC44NzI5IDE3LjUxNzkgNzEuMzk4MSAxMC41NjUyIDgwLjE5MzYgMTAuNTY1MkM4NS41NzY2IDEwLjU2NTIgODkuNTAwOSAxMy45NjkgODkuNTUyMSAxOS43MTA0SDkyLjc3NjhMOTMuMDU4NCA5LjgzMTQ5Qzg4Ljk4OTEgOC41MTc3MSA4NC4wMzI1IDcuMzQ4OTYgNzkuMzA2MyA3LjM0ODk2QzY1Ljc4NDYgNy4zNDg5NiA2MC4xNzEyIDE2LjQ0MyA2MC4xNzEyIDI1LjU0NTdDNjAuMTcxMiAzNy4zMDk5IDY4LjI2NzIgNDMuNzMzOCA3OS4xMTg3IDQzLjczMzhDODQuMDgzNyA0My43MzM4IDkwLjM5NjcgNDIuMzc3NCA5My4wNTg0IDQxLjU5MjVWMzIuMjA4NEM5My4wNTg0IDI5LjA0MzQgOTQuOTM1MiAyOC45NDk1IDk2LjI4MzEgMjguOTQ5NUg5Ny4xMjc2VjI2LjkwMjFDOTQuNDE0OCAyNy4wNDcxIDkxLjY1MDcgMjcuMTkyMSA4OC41MTk4IDI3LjE5MjFDODUuMzg5IDI3LjE5MjEgODIuNjI0OSAyNy4wNDcxIDgwLjA0ODUgMjYuOTAyMUw4MC4wNCAyNi45MTA2WiIgZmlsbD0iIzAwMkU2RSIgLz48cGF0aCBkPSJNMTIyLjAzIDcuOTg4NzlWMTAuMDI3N0MxMjUuNzc1IDEwLjA3ODkgMTI2LjA5OSAxMS4wNTE0IDEyNi4wOTkgMTMuMDkwM1YyOS4wMDA3QzEyNi4wOTkgMzUuOTEwOCAxMjMuODk4IDM5LjM1NzQgMTE3LjM1NSAzOS4zNTc0QzExMi40NDEgMzkuMzU3NCAxMDkuMDcxIDM3LjMxIDEwOS4wNzEgMzEuNzY0OFYxMy4wOTAzQzEwOS4wNzEgMTEuMDQyOSAxMDkuNDA0IDEwLjA3MDQgMTEzLjE0IDEwLjAyNzdWNy45ODg3OUMxMTAuNDM2IDguMTMzODIgMTA3LjY3MiA4LjI4NzM4IDEwNS4wMDIgOC4yODczOEMxMDIuMzMyIDguMjg3MzggOTkuNTc2MSA4LjEzMzgyIDk3LjE5NTkgNy45ODg3OVYxMC4wMjc3QzEwMC42MDggMTAuMDc4OSAxMDAuOTQxIDExLjA1MTQgMTAwLjk0MSAxMy4wOTAzVjMxLjA4MjNDMTAwLjk0MSA0MS4zNDUxIDEwNi44MzYgNDMuNzI1MyAxMTUuNDQ0IDQzLjcyNTNDMTIyLjM3MSA0My43MjUzIDEyOS4xOTYgNDAuNzU2NSAxMjkuMTk2IDI5LjMzMzRWMTMuMDgxOEMxMjkuMTk2IDExLjAzNDQgMTI5LjUyIDEwLjA2MTggMTMyLjI4NCAxMC4wMTkyVjcuOTgwMjZDMTMwLjc0IDguMTI1MjkgMTI5LjEwMiA4LjI3ODg0IDEyNy41MTUgOC4yNzg4NEMxMjUuNTk2IDguMjc4ODQgMTIzLjcyNyA4LjEyNTI5IDEyMi4wMzggNy45ODAyNkwxMjIuMDMgNy45ODg3OVoiIGZpbGw9IiMwMDJFNkUiIC8+PHBhdGggZD0iTTE0OS44MTUgNDAuNDgzNUMxNDcuMTAzIDQwLjQ4MzUgMTQ3LjA2IDM5Ljk0NiAxNDcuMDYgMzguNDg3MlYxMy4wOTg5QzE0Ny4wNiAxMS4wNTE0IDE0Ny4zODQgMTAuMDc4OSAxNTEuOTY1IDEwLjAzNjJWNy45ODg3OUMxNDguNDA4IDguMTMzODIgMTQ1LjY1MiA4LjI3ODg0IDE0Mi45ODIgOC4yNzg4NEMxNDAuMzEyIDguMjc4ODQgMTM3LjU1NiA4LjEzMzgyIDEzNC44NDMgNy45ODg3OVYxMC4wMzYyQzEzOC41OCAxMC4wNzg5IDEzOC45MTMgMTEuMDYgMTM4LjkxMyAxMy4wOTg5VjM4LjAwMUMxMzguOTEzIDQwLjAzOTkgMTM4LjU4IDQxLjAyMDkgMTM0LjU2MiA0MS4wNjM2VjQzLjExMUMxMzguNzI1IDQyLjk2NiAxNDMuNDk0IDQyLjgxMjUgMTQ4LjczMiA0Mi44MTI1QzE1My42NDYgNDIuODEyNSAxNTguMDM5IDQyLjk1NzUgMTYxLjk3MiA0My4xMTFDMTYyLjQ4NCAzOS43NDk4IDE2My4xNDEgMzYuMjk0NyAxNjMuOTg1IDMyLjgzOTdIMTYxLjY5OUMxNjAuNDM3IDM5LjQwODYgMTU1LjQ3MSA0MC40NzUgMTQ5LjgxNSA0MC40NzVWNDAuNDgzNVoiIGZpbGw9IiMwMDJFNkUiIC8+PHBhdGggZD0iTTE3OC4xMTMgOC4yODczOEMxNzMuNzYyIDguMjg3MzggMTY5LjQxMSA4LjE0MjM0IDE2NS4xNTQgNy45OTczMVYxMC4wNDQ4QzE2OC44OTkgMTAuMDg3NCAxNjkuMjMyIDExLjA2ODUgMTY5LjIzMiAxMy4xMDc0VjM4LjAwOTVDMTY5LjIzMiA0MC4wNDg0IDE2OC44OTkgNDEuMDI5NSAxNjQuODgxIDQxLjA3MjFWNDMuMTE5NkMxNjcuODI0IDQyLjk3NDYgMTcwLjgxOSA0Mi44MjEgMTczLjQzOCA0Mi44MjFDMTc2LjA1NyA0Mi44MjEgMTc5LjM4NCA0Mi45NjYgMTgyLjQ3MiA0My4xMTk2VjQxLjA3MjFDMTc3LjcwMyA0MS4wMjEgMTc3LjM3MSA0MC4wNDg0IDE3Ny4zNzEgMzguMDA5NVYyNi43NzQxSDE4MS43NjRDMTg0Ljg5NSAyNi43NzQxIDE4Ni4zOTYgMjcuMzU0MiAxODYuNDM5IDMwLjgwOTNWMzIuMjY4MUgxODguNDAxQzE4OC4yNTYgMzAuNzA2OSAxODguMTIgMjguNDI5MiAxODguMTIgMjYuMDkxN0MxODguMTIgMjMuNzU0MSAxODguMjU2IDIxLjQ2NzggMTg4LjQwMSAxOS45MTUySDE4Ni40MzlDMTg2LjQzOSAyMy45NTAzIDE4NS4xMjUgMjQuNDM2NiAxODEuMzg5IDI0LjQzNjZIMTc3LjM2MlYxMi4xMjYzQzE3Ny4zNjIgMTAuNjE2NCAxNzguNzYxIDEwLjYxNjMgMTgwLjg2OCAxMC42MTYzQzE4NS43MzkgMTAuNjE2MyAxODkuMDA3IDEwLjgxMjYgMTg5LjI4OCAxNi44NDRIMTkxLjYyNkMxOTEuNDM4IDE0LjYwODkgMTkxLjI1MSAxMC45MDY0IDE5MS4yNTEgNy45ODg3OUMxODYuODQ4IDguMTMzODIgMTgyLjQ5OCA4LjI3ODg0IDE3OC4xMDQgOC4yNzg4NEwxNzguMTEzIDguMjg3MzhaIiBmaWxsPSIjMDAyRTZFIiAvPjxwYXRoIGQ9Ik0yMzQuODI3IDcuOTg4NzlWMTAuMDM2MkMyMzguOTkgMTAuMDg3NCAyMzkuMzE0IDExLjA2IDIzOS4zMTQgMTMuMDk4OVYzMC4zMTQ1SDIzOS4yMkwyMjEuOTExIDcuOTg4NzlDMjE5Ljg0NyA4LjEzMzgyIDIxNy44NDIgOC4yODczOCAyMTUuODI4IDguMjg3MzhDMjEzLjgxNSA4LjI4NzM4IDIxMS44NTMgOC4xNDIzNSAyMDkuODQ4IDcuOTg4NzlWMTAuMDM2MkgyMTAuNDAzQzIxMS4zODQgMTAuMDM2MiAyMTIuOTI4IDEwLjMyNjMgMjEzLjgxNSAxMS41NDYyVjM4LjAwOTVDMjEzLjgxNSA0MC4wNDg0IDIxMy40OTEgNDEuMDIxIDIwOS4zMjggNDEuMDcyMVY0My4xMTk2QzIxMS40NzggNDIuOTY2IDIxMy42NzkgNDIuODIxIDIxNS4zNTkgNDIuODIxQzIxNy4wNCA0Mi44MjEgMjE5LjI0MSA0Mi45NjYgMjIxLjM5MSA0My4xMTk2VjQxLjA3MjFDMjE3LjIyNyA0MS4wMjEgMjE2LjkwMyA0MC4wNDg0IDIxNi45MDMgMzguMDA5NVYxNS4wMDEzSDIxNi45OTdMMjM4LjU2NCA0My4xMTk2SDI0Mi40MDNWMTMuMDk4OUMyNDIuNDAzIDExLjA1MTQgMjQyLjcyNyAxMC4wODc0IDI0NS45MDkgMTAuMDM2MlY3Ljk4ODc5QzI0NC43NCA4LjEzMzgyIDI0Mi41MzkgOC4yODczOCAyNDAuODU4IDguMjg3MzhDMjM5LjE3OCA4LjI4NzM4IDIzNi45NzcgOC4xNDIzNSAyMzQuODI3IDcuOTg4NzlaIiBmaWxsPSIjMDAyRTZFIiAvPjxwYXRoIGQ9Ik0yNjQuNjI2IDQwLjE5MzRIMjYyLjU3QzI2MS4yMTMgNDAuMTkzNCAyNjAuNTU3IDM5LjcwNzIgMjYwLjU1NyAzOC4yOTk2VjI2LjE4NTVIMjY0LjMwMkMyNjguMDQ3IDI2LjE4NTUgMjY5LjM1MiAyNy4xNTggMjY5LjM1MiAzMS4xOTMySDI3MS4zMjNDMjcxLjE3OCAyOS42NDA1IDI3MS4wNDEgMjcuMzQ1NyAyNzEuMDQxIDI1LjAxNjdDMjcxLjA0MSAyMi42ODc4IDI3MS4xODYgMjAuNzM0MSAyNzEuMzIzIDE5LjE4MTVIMjY5LjM1MkMyNjkuMzUyIDIyLjg3NTQgMjY4LjA0NyAyMy44NDggMjY0LjMwMiAyMy44NDhIMjYwLjU1N1YxMi4wNzUyQzI2MC41NTcgMTEuMDUxNCAyNjAuODgxIDEwLjYxNjMgMjYyLjEwMSAxMC42MTYzSDI2NC4wNjNDMjY4LjkyNiAxMC42MTYzIDI3Mi4yMDEgMTAuODEyNiAyNzIuNDgzIDE2Ljk0NjRIMjc0LjgyQzI3NC42NDEgMTQuNjA4OSAyNzQuNDQ1IDEwLjkxNDkgMjc0LjQ0NSA3Ljk5NzMxQzI3MC4wNTIgOC4xNDIzNCAyNjUuNzAxIDguMjg3MzggMjYxLjI5OSA4LjI4NzM4QzI1Ni44OTcgOC4yODczOCAyNTIuNTk3IDguMTQyMzQgMjQ4LjM0IDcuOTk3MzFWMTAuMDQ0OEMyNTIuMDg1IDEwLjA4NzQgMjUyLjQwOSAxMS4wNjg1IDI1Mi40MDkgMTMuMTA3NFYzOC4wMDk1QzI1Mi40MDkgNDAuMDQ4NCAyNTIuMDg1IDQxLjAyOTUgMjQ3LjkxNCA0MS4wNzIxVjQzLjExOTZDMjUyLjU5NyA0Mi45NzQ2IDI1Ny4zMTUgNDIuODIxIDI2MS45OSA0Mi44MjFDMjY2LjY2NSA0Mi44MjEgMjcxLjAyNCA0Mi45NjYgMjc1LjU1NCA0My4xMTk2QzI3Ni4wMjMgMzkuOTAzNCAyNzYuNTM1IDM2LjY4NzIgMjc3LjM4IDMzLjUzMDdIMjc1LjEzNkMyNzQuMDEgMzkuNDE3MSAyNzAuMDQzIDQwLjE5MzQgMjY0LjYwOSA0MC4xOTM0SDI2NC42MjZaIiBmaWxsPSIjMDAyRTZFIiAvPjxwYXRoIGQ9Ik0zMjUuMjkgNy45ODg3OUMzMjMuNzAzIDguMTMzODIgMzIyLjE1OSA4LjI4NzM4IDMyMC41NzIgOC4yODczOEMzMTkuMDcxIDguMjg3MzggMzE2Ljg3IDguMTMzODIgMzE1LjAwMiA3Ljk4ODc5VjEwLjAzNjJIMzE2LjExOUMzMTcuNjYzIDEwLjAzNjIgMzE4LjY5NiAxMC4yNzUxIDMxOC42OTYgMTEuMzVDMzE4LjY5NiAxMi4zMjI2IDMxOC40MTQgMTMuMjAxMiAzMTguMDM5IDE0LjQxMjdMMzExLjQ0NCAzNC45MzgzSDMxMS4zNUwzMDYuOTU3IDE0Ljg0NzdDMzA2LjU4MiAxMy4wNDc3IDMwNi4zNDMgMTIuMTE3OCAzMDYuMzQzIDExLjM0MTVDMzA2LjM0MyAxMC40NjI4IDMwNy4yMzggMTAuMDI3NyAzMDguODY4IDEwLjAyNzdIMzA5LjcxMlY3Ljk4MDI2QzMwNy4wNTEgOC4xMjUyOSAzMDQuMzI5IDguMjc4ODQgMzAxLjY2OCA4LjI3ODg0QzI5OS4yMzYgOC4yNzg4NCAyOTYuNzU0IDguMTI1MjkgMjk0LjMyMiA3Ljk4MDI2VjEwLjAyNzdIMjk1LjM5N0MyOTcuNDYyIDEwLjAyNzcgMjk3LjgyOSAxMC4zMTc4IDI5OC40MzQgMTIuNzU3NkwyOTkuNjU0IDE3LjU2OTFMMjk0LjUwMiAzNC4xNTM1SDI5NC40MDhMMjg4Ljc1MiAxNC4yMTY0QzI4OC40MjggMTMuMDk4OSAyODguMTg5IDExLjk4MTMgMjg4LjE4OSAxMS40NDM5QzI4OC4xODkgMTAuODEyNiAyODguMjQgMTAuMjIzOSAyODkuNDk0IDEwLjAzNjJIMjkwLjQzMlY3Ljk4ODc5QzI4OC4xMzcgOC4xMzM4MiAyODUuODk0IDguMjg3MzggMjgzLjU5OSA4LjI4NzM4QzI4MS4zMDQgOC4yODczOCAyNzguODMgOC4xMzM4MiAyNzYuNDQxIDcuOTg4NzlWMTAuMTMwMUMyNzkuMDA5IDEwLjEzMDEgMjc5LjI0OCAxMC41NjUyIDI4MC4yNzIgMTMuODc1MkwyODkuMjA0IDQzLjQwMTFIMjk0LjQ1TDMwMS4wNDUgMjMuMjE2N0gzMDEuMTQ3TDMwNi40MzcgNDMuNDAxMUgzMTEuNjc1TDMyMS4zMTUgMTQuMDcxNEMzMjIuMTA4IDExLjY4MjcgMzIzLjA4OSAxMC4wMzYyIDMyNS4yOSAxMC4wMzYyVjcuOTg4NzlaIiBmaWxsPSIjMDAyRTZFIiAvPjxwYXRoIGQ9Ik0zMzEuODE2IDE0Ljk1MDFDMzMxLjgxNiAxMS40NDM5IDMzNC40NzggMTAuMjgzNiAzMzcuMTkxIDEwLjI4MzZDMzQyLjc2MiAxMC4yODM2IDM0NC4yMDMgMTMuMzk3NSAzNDQuMzQ4IDE4LjM2MjVIMzQ3LjIwNkwzNDcuNjI0IDguNzczNjRDMzQ0LjI1NSA4LjA5OTY5IDM0MC43OTEgNy4zNjYwMyAzMzcuMzI3IDcuMzY2MDNDMzI5Ljk4MiA3LjM2NjAzIDMyNS4wNzcgMTEuMTYyMyAzMjUuMDc3IDE3Ljc3MzlDMzI1LjA3NyAzMC4yODA0IDM0Mi40MzcgMjcuNjUyOCAzNDIuNDM3IDM1LjkxOTRDMzQyLjQzNyAzOS4xNzgyIDMzOS4yOTggNDAuNTM0NyAzMzUuODM0IDQwLjUzNDdDMzMwLjMxNSA0MC41MzQ3IDMyOC4yMTYgMzYuMjA5NCAzMjguMjE2IDMwLjkwMzFIMzI0Ljg0NkMzMjQuODQ2IDMzLjcyNjkgMzI0LjgwNCAzNy44NTU5IDMyNC42MDggNDAuNjc5N0MzMjcuNzkgNDIuNTczNiAzMzIuNDY1IDQzLjc0MjMgMzM2LjExNiA0My43NDIzQzM0My4yNzMgNDMuNzQyMyAzNDkuNDUgNDAuMzM4NSAzNDkuNDUgMzIuMTY1N0MzNDkuNDUgMTkuNDIwNCAzMzEuODE2IDIxLjk5NjcgMzMxLjgxNiAxNC45NTAxWiIgZmlsbD0iIzAwMkU2RSIgLz48cGF0aCBkPSJNNDguMDgyOCAyNC45NEM0Ny45MTIxIDE4LjI1MTYgNDQuOTYwNCAxMi4yNjI4IDQwLjMzNjYgOC4wODI2M0MzNS43MTI4IDcuMTE4NjIgMzAuNjg4IDExLjY4MjcgMjcuOTkyMiAxMy4yNjk1QzI0LjY1NjYgMTUuMjMxNiAxOC42NTA3IDE5LjU2NTQgMTQuNzg2MiAyMC44MzY1QzE1LjE3IDIxLjI0NiAxNS40Njg2IDIxLjYyMTQgMTUuODE4NCAyMS45MkMxNy4yMDkgMjMuMDgwMiAxOC44NzI1IDIzLjUxNTMgMjAuNjI5OSAyMy40MDQ0QzIyLjcxMTUgMjMuMjc2NCAyNC43OTMxIDIzLjAxMTkgMjYuODc0NiAyMi44MTU3QzI2Ljk5NDEgMjIuODA3MiAyNy4xMTM1IDIyLjgxNTcgMjcuMzk1IDIyLjgxNTdDMjYuOTAwMiAyMy4zNzg4IDI2LjUyNDggMjMuODkwNiAyNS44MzM4IDIzLjgxMzlDMjQuNTYyNyAyMy42NjAzIDIzLjY4NCAyNC4xMTI0IDIyLjk0MTggMjUuMTg3M0MyMS42NTM2IDI3LjA3MjcgMjAuMjYzMSAyNi4zNDc2IDE5LjMxNjEgMjUuMTk1OUMxNy42NzgyIDIzLjIwODEgMTUuMzU3NyAyMi43MTMzIDEzLjE1NjcgMjQuMDY5OEMxMS43NTc2IDI0LjkzMTQgMTAuNDUyNCAyNS45NTUyIDkuMTgxMjYgMjYuOTk1OUM4LjI0Mjg0IDI3Ljc2MzcgNy45NjEzMyAyOC44NTU3IDguMjM0MzIgMzAuMDVDOC40NDc1OSAzMC45ODg1IDguNjg2NDYgMzEuOTE4MyA4LjkxNjggMzIuODQ4MkM4Ljk3NjUxIDMyLjg0ODIgOS4wMzYyMyAzMi44Mzk3IDkuMDk1OTUgMzIuODIyNkM5LjE0NzEzIDMyLjYzNDkgOS4xODk3OSAzMi40NTU4IDkuMjQwOTggMzIuMjY4MUM5LjU0ODEgMzEuMDM5NiAxMC40MzUzIDMwLjQxNjkgMTEuNTUyOSAzMC4wNDE1QzExLjY2MzggMzAuMDA3NCAxMS44MTczIDMwLjAzMyAxMS45MjgzIDMwLjA3NTZDMTMuMDU0MyAzMC40ODUxIDE0LjEzNzggMzAuMjYzMyAxNS4yMTI3IDI5Ljg0NTNDMTcuMzExMyAyOS4wMzQ5IDE5LjQ1MjYgMjguNDk3NCAyMS43MzA0IDI4Ljk0MUMyMS43NDc1IDI4Ljk0MSAyMS43NzMxIDI4Ljk1ODEgMjEuODc1NCAyOS4wMTc4QzE5Ljc4NTMgMjkuODUzOCAxNy40MjIyIDI5LjUzODIgMTUuNDYwMSAzMC44ODYxQzE2Ljg1OTIgMzEuMTY3NiAxOC4xOSAzMS40NDA2IDE5LjQ4NjcgMzAuOTU0M0MyMi4xMjI4IDI5Ljk3MzMgMjQuODM1NyAyOS44NDUzIDI3LjYxNjggMjkuODQ1M0MzMS41OTIzIDI5Ljg0NTMgMzQuNzc0NCAyOC4yMzI5IDM2Ljk0OTggMjQuODAzNUMzNy4wMDEgMjQuNzE4MSAzNy4wNzc3IDI0LjY0OTkgMzcuMjM5OCAyNC40NTM3QzM3LjI3MzkgMjYuMDc0NiAzNy4wNTIxIDI3LjQ4MjIgMzYuMTczNCAyOC44NjQyQzM2LjQ5NzYgMjguODk4NCAzNi43NDUgMjguOTI0IDM2Ljk4MzkgMjguOTQxQzQwLjYwOTYgMjkuMTYyOCA0My45MDI2IDI4LjIwNzMgNDYuNzYwNSAyNS45ODA3QzQ3LjE5NTUgMjUuNjM5NSA0Ny42MjIxIDI1LjI4OTcgNDguMDQ4NiAyNC45MzE0TDQ4LjA4MjggMjQuOTRaTTMzLjU2MjkgNC43NzI1OUMzMi4wMjc0IDMuMDgzNDQgMjguNTU1MiAyLjQ3Nzc0IDI2Ljc4OTMgMi4xMTA5MUMyNi4wNDcxIDIuMDQyNjYgMjUuMzA0OSAyIDI0LjU0NTYgMkMxMS41NDQ0IDIgMSAxMi41NDQ0IDEgMjUuNTQ1N0MxIDM4LjU0NjkgMTEuNTQ0NCA0OS4wOTEzIDI0LjU0NTYgNDkuMDkxM0MzNi4yMjQ2IDQ5LjA5MTMgNDUuOTE1OSA0MC41OTQ0IDQ3Ljc2NzEgMjkuNDM1OEM0Ny41Nzk0IDI5LjU4MDggNDcuNDAwMyAyOS43MzQ0IDQ3LjIyMTEgMjkuODcwOUM0NC44ODM2IDMxLjYzNjggNDIuMDUxMyAzMi4xMDYgMzkuMTUwOCAzMi4xNTcyQzM3LjAzNTEgMzIuMTkxMyAzNC45MTk0IDMyLjMxMDggMzIuODAzNyAzMi4zMTkzQzMxLjA4ODkgMzIuMzI3OCAyOS4zNjU3IDMyLjE5MTMgMjcuNjUwOSAzMi4xOTk4QzI2LjEwNjggMzIuMTk5OCAyNC41NzEyIDMyLjI5MzcgMjMuMDM1NyAzMi4zNzA1QzIyLjcyIDMyLjM4NzUgMjIuMzg3MyAzMi41MDcgMjIuMDg4NyAzMi42NTJDMjAuMjIwNCAzMy41MzkyIDE4LjMwOTUgMzMuNzUyNSAxNi4zMDQ3IDMzLjIxNUMxNS4xMjc0IDMyLjg5OTQgMTMuOTMzIDMyLjc4ODUgMTIuNzA0NiAzMi45Njc3QzExLjAzMjUgMzMuMjE1MSAxMC42OTk4IDM0LjMyNDEgMTEuMDY2NiAzNS43MjMyQzExLjIwMzEgMzYuMjM1IDExLjUyNzMgMzYuODA2NiAxMC45MjE2IDM3LjEzOTNDMTAuMzE1OSAzNy40NzIgOS45MDY0IDM2LjkzNDYgOS41MzEwMyAzNi41NTA3QzguMDI5NTcgMzQuOTcyNCA2LjY5ODczIDMzLjI3NDggNi4xMTg2MiAzMS4xMTY0QzUuNDEwNTQgMjguNDgwMyA2LjM3NDU1IDI2LjA2NjEgOC43NzE3NyAyNC40MTFDOS4xMTMwMSAyNC4xNzIyIDkuNDg4MzggMjMuOTc1OSA5LjgzODE1IDIzLjc1NDFDMTEuMTYwNSAyMi45NDM3IDEyLjAwNSAyMS44MDkxIDEyLjA5ODkgMjAuMjMwOEMxMi4xMjQ1IDE5LjcxODkgMTIuMzU0OCAxOS40NTQ1IDEyLjc1NTggMTkuMTk4NkMxNy43OTc2IDE1Ljk5OTQgMzQuODUxMSA1LjM1MjcgMzMuNTggNC43NDY5OUwzMy41NjI5IDQuNzcyNTlaIiBmaWxsPSIjMDAyRTZFIiAvPjwvc3ZnPg==)](/)[![](https://images.assettype.com/gulfnews/2026-09-18/l3x0ukro/gn-logo-sonic-dark-blue.svg)](/)
+
+- [DUBAI 26°C](https://gulfnews.com/weather)
+- [GOLD/FOREX](https://gulfnews.com/gold-forex)
+- [PRAYER TIMES](https://gulfnews.com/prayer-times)
+
+[NEWSLETTERS](https://gulfnews.com/newsletter)
+
+[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjMwcHgiIGhlaWdodD0iMzBweCIgdmlld2JveD0iMCAwIDMyIDMyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjZXBhcGVyIiAvPjwvc3ZnPg==)](https://epaper.gulfnews.com/)
+
+[EPAPER](https://epaper.gulfnews.com/)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjMycHgiIGhlaWdodD0iMzJweCIgdmlld2JveD0iMCAwIDMyIDMyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2VhcmNoIiAvPjwvc3ZnPg==)
+
+[GOLD/FOREX](https://gulfnews.com/gold-forex)
+
+[DUBAI 26°C](https://gulfnews.com/weather)
+
+[PRAYER TIMES](https://gulfnews.com/prayer-times)
+
+[](/living-in-uae)
+
+LIVING IN UAE
+
+[](/living-in-uae)
+
+LIVING IN UAE
+
+- [VISA+IMMIGRATION](https://gulfnews.com/living-in-uae/visa-immigration)
+- [HOUSING](https://gulfnews.com/living-in-uae/housing)
+- [PHONE+INTERNET](https://gulfnews.com/living-in-uae/telephone-internet)
+- [BANKING](https://gulfnews.com/living-in-uae/banking)
+- [TRANSPORT](https://gulfnews.com/living-in-uae/transport)
+- [HEALTH](https://gulfnews.com/living-in-uae/health)
+- [EDUCATION](https://gulfnews.com/living-in-uae/education)
+- [RELOCATE](https://gulfnews.com/living-in-uae/relocate)
+- [ASK US](https://gulfnews.com/living-in-uae/ask-us)
+- [SAFETY+SECURITY](https://gulfnews.com/living-in-uae/safety-security)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6IzU5NkU3OSIgd2lkdGg9IjMycHgiIGhlaWdodD0iMzJweCIgdmlld2JveD0iMCAwIDMyIDMyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2hhcmUtZmFjZWJvb2siIC8+PC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6IzU5NkU3OSIgd2lkdGg9IjMycHgiIGhlaWdodD0iMzJweCIgdmlld2JveD0iMCAwIDMyIDMyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2hhcmUteCIgLz48L3N2Zz4=)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6IzU5NkU3OSIgd2lkdGg9IjMycHgiIGhlaWdodD0iMzJweCIgdmlld2JveD0iMCAwIDMyIDMyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2hhcmUtd2hhdHNhcHAiIC8+PC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjMycHgiIGhlaWdodD0iMzJweCIgdmlld2JveD0iMCAwIDMyIDMyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2hhcmUtbGluayIgLz48L3N2Zz4=)![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjMycHgiIGhlaWdodD0iMzJweCIgdmlld2JveD0iMCAwIDMyIDMyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2hhcmUtbWVudSIgLz48L3N2Zz4=)
+
+[Living in UAE](https://gulfnews.com/living-in-uae) /
+
+[Visa+Immigration](https://gulfnews.com/living-in-uae/visa-immigration)
+
+# UAE overstay fine waiver 2026: Who qualifies and how to check your status
+
+Everything you need to know about the ICP’s new exemption rules
+
+Last updated: March 05, 2026 \| 14:34
+
+[Zainab Husain](/author/zainab-husain), Features Writer
+
+3 MIN READ
+
+[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjI0IiB2aWV3Ym94PSIwIDAgMjQgMjQiPjx1c2UgaHJlZj0iL2d1bGZuZXdzL2Fzc2V0cy9zdmctc3ByaXRlLTU4ZDAzYjNmMTQ2NmYxZDQ3NWEwZDM3MjY0ZmU4ZmMyLnN2ZyNnb29nbGUiIC8+PC9zdmc+)](https://google.com/preferences/source?q=gulfnews.com)
+
+Add as a preferred source on Google
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjEwMHB4IiBoZWlnaHQ9IjM0cHgiIHZpZXdib3g9IjAgMCAxMDAgMzQiPjx1c2UgaHJlZj0iL2d1bGZuZXdzL2Fzc2V0cy9zdmctc3ByaXRlLTU4ZDAzYjNmMTQ2NmYxZDQ3NWEwZDM3MjY0ZmU4ZmMyLnN2ZyNmb2xsb3ciIC8+PC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjM0cHgiIGhlaWdodD0iMzRweCIgdmlld2JveD0iMCAwIDM0IDM0Ij48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2hhcmUtZmFjZWJvb2siIC8+PC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjM0cHgiIGhlaWdodD0iMzRweCIgdmlld2JveD0iMCAwIDM0IDM0Ij48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2hhcmUteCIgLz48L3N2Zz4=)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjM0cHgiIGhlaWdodD0iMzRweCIgdmlld2JveD0iMCAwIDM0IDM0Ij48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2hhcmUtd2hhdHNhcHAiIC8+PC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjM0cHgiIGhlaWdodD0iMzRweCIgdmlld2JveD0iMCAwIDM0IDM0Ij48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2hhcmUtbGluayIgLz48L3N2Zz4=)![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjM0cHgiIGhlaWdodD0iMzRweCIgdmlld2JveD0iMCAwIDM0IDM0Ij48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjc2hhcmUtbWVudSIgLz48L3N2Zz4=)
+
+![For illustrative purposes only.](//media.assettype.com/gulfnews%2F2026-03-05%2Fwujldrzg%2Fgulfnewsimport20190809190809-terminal-1-dubai-airport16c76dae0bflarge.avif?w=480&auto=format%2Ccompress&fit=max)
+
+For illustrative purposes only.
+
+Virendra Saklani/Guf News
+
+Dubai: The UAE has stepped in to protect travellers caught up in the regional airspace disruptions. The Federal Authority for Identity, Citizenship, Customs and Ports Security (ICP) announced on Wednesday, March 4, [that overstay fines will be waived](https://gulfnews.com/uae/federal-authority-for-identity-citizenship-waives-overstay-fines-for-those-affected-by-airspace-closure-1.500463502) for anyone unable to depart due to the closure of airspace and the temporary suspension of flights. 
+
+### Also Read: [UAE airlines continue limited operations as regular flights remain disrupted](/business/aviation/uae-airlines-continue-limited-operations-as-regular-flights-remain-disrupted-1.500462687)
+
+## **Who qualifies for the fine exemption?**
+
+The waiver applies to fines incurred on or after **February 28, 2026**, and covers the following groups:
+
+- **Departure permit holders** who exceeded their permitted grace period
+
+- **Visit and tourist visa holders** whose duration of stay has lapsed
+
+- **Cancelled residency permit holders** whose departure was hindered following cancellation
+
+The authority affirmed that the decision was made in response to circumstances entirely beyond travellers' control, which prevented them from departing the country on their scheduled dates due to flight suspensions or rescheduling.
+
+The exemption ensures that affected travellers' legal status can be addressed without imposing any financial burden arising from these exceptional circumstances.
+
+## **How to check your UAE visa status online**
+
+If you need to [check your visa status](https://gulfnews.com/living-in-uae/visa-immigration/how-to-check-your-uae-visa-status-and-expiry-online-1.500394132) or expiry, the process differs depending on which emirate issued your visa.
+
+**Dubai visas (GDRFA)**
+
+If your visa was issued in Dubai, check it through the GDRFA website - www.gdrfad.gov.ae
+
+1.  Select the visa status service from the homepage
+
+2.  Choose your search method - by application number, file number, or other options
+
+3.  Enter the required details, complete the Captcha, and click Search
+
+**All other emirates (ICP)**
+
+For visas issued in Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, or Fujairah, use the ICP online services platform - smartservices.icp.gov.ae
+
+1.  Go to Public Services → File Validity
+
+2.  Choose your search method (file number or passport information)
+
+3.  Select your visa type: Residency or Visa (for visit visas)
+
+4.  Enter your UID, file number, Emirates ID, or passport number — plus your date of birth
+
+5.  Complete the Captcha and click Search
+
+**What you'll see in the results:** Your file number, Unified ID (UID), visa status, and issue and expiry dates.
+
+## **UAE flight updates**
+
+Due to ongoing regional airspace disruptions, [UAE carriers have adjusted schedules across major airports](https://gulfnews.com/business/aviation/uae-flights-update-march-5-what-travellers-need-to-know-1.500463801). While most regular flights remain suspended, limited and special services are operating to support passengers with confirmed bookings, repatriation needs, cargo, and essential travel.
+
+UAE passengers are returning via special and charter flights, including direct services from Dubai and Fujairah Airport, as well as flights via Oman Air and Salam Air. While most regular flights remain paused, limited services continue to repatriate residents and tourists, with normal airport operations gradually resuming.
+
+Limited flights have resumed at Dubai (DXB, DWC), Abu Dhabi (AUH), Sharjah (SHJ), and Ras Al Khaimah (RKT). Passengers should only travel with a confirmed departure, as schedules remain subject to change.
+
+As per the latest update, Emirates has confirmed that [more than 100 flights will depart from Dubai and return](https://gulfnews.com/business/aviation/emirates-to-operate-limited-flights-until-further-notice-100-flights-to-depart-dubai-on-march-5-6-1.500464219). These services will carry passengers travelling to their final destinations, as well as essential cargo including perishables and pharmaceuticals.
+
+***Stay updated: Get the latest faster by downloading the Gulf News app - it's completely free. [Click here for Apple](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fapps.apple.com%2Fbf%2Fapp%2Fgulf-news-latest-uae-news%2Fid716643133&data=05%7C02%7Cdgokulan%40gulfnews.com%7C850b85888fb94e4f1c7908de79ad21b4%7C2aff9a6f941d427ebc3e6b8404db8d2d%7C0%7C0%7C639081982503003385%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ggGs6GFBjUXLuj2nyIGyryHvGXDU03vUSezoeXwiN%2Fo%3D&reserved=0) or [here for Android](https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.gulfnews.newsapp%26hl%3Den&data=05%7C02%7Cdgokulan%40gulfnews.com%7C850b85888fb94e4f1c7908de79ad21b4%7C2aff9a6f941d427ebc3e6b8404db8d2d%7C0%7C0%7C639081982503016521%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=75b0KuDmM1nu6mlyWCGNCENWulZ7Hd4TRDZHOd1JBMM%3D&reserved=0). You can also find it on the Huawei AppGallery.***
+
+Also In This Package
+
+[](/world/mena/qatar-says-air-defence-systems-intercepting-missile-attack-statement-1.500464188)
+
+Qatar: Air defence systems intercepting missile attack
+
+![Qatar air defence systems intercepting missile attack: statement](//media.assettype.com/gulfnews%2F2025-12-18%2Fc4tuebgr%2Fnewsml_afp_com_20251218T091013Z_doc_88hh82l.jpeg?w=320&auto=format%2Ccompress&fit=max)
+
+[](/business/aviation/dubai-airports-ceo-gives-status-update-on-dxb-dwc-as-uae-repatriates-visitors-1.500464120)
+
+Dubai Airports CEO gives status update on DXB, DWC
+
+![Dubai Airports CEO gives status update on DXB, DWC as UAE repatriates visitors](//media.assettype.com/gulfnews%2F2026-03-05%2Fv4lj3dh1%2FPAUL-AT-DXB.png?w=320&auto=format%2Ccompress&fit=max)
+
+[](/world/asia/philippines/philippines-thanks-uae-as-first-batch-of-overseas-filipinos-safely-returns-1.500463925)
+
+Philippines thanks UAE as Filipinos return home
+
+![Philippines thanks UAE as first batch of overseas Filipinos safely returns](//media.assettype.com/gulfnews%2F2026-03-05%2Fxb1orlxw%2Fdmw.jpg?w=320&auto=format%2Ccompress&fit=max)
+
+[](/business/aviation/air-india-offers-free-rescheduling-and-refunds-amid-middle-east-tensions-1.500463846)
+
+Air India offers free rescheduling and refunds
+
+![Air India offers free rescheduling and refunds amid Middle East tensions](//media.assettype.com/gulfnews%2F2024-11-29%2Fjiyzcsa9%2FWIN_AIR_INDIA_1588076949284_171c0c32f25_original_ratio.jpg?rect=200%2C0%2C600%2C450&w=320&auto=format%2Ccompress&fit=max)
+
+## Get Updates on Topics You Choose![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjQwIiBoZWlnaHQ9IjMyIiB2aWV3Ym94PSIwIDAgMTYgMTYiPjx1c2UgaHJlZj0iL2d1bGZuZXdzL2Fzc2V0cy9zdmctc3ByaXRlLTU4ZDAzYjNmMTQ2NmYxZDQ3NWEwZDM3MjY0ZmU4ZmMyLnN2ZyNlbnZlbG9wZSIgLz48L3N2Zz4=)
+
+Daily Briefing
+
+Cheques & Balances
+
+Weekend Unwind
+
+Sport Report
+
+The Abu Dhabi Edit
+
+Mark's Message
+
+By signing up, you agree to our [Privacy Policy](/about-gulf-news/privacy-policy) and [Terms of Use](/about-gulf-news/term-conditions).
+
+GET UPDATES
+
+Up Next![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjI0cHgiIGhlaWdodD0iMjRweCIgdmlld2JveD0iMCAwIDE2IDE2Ij48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjcG9pbnQtYXJyb3ciIC8+PC9zdmc+)
+
+Related Stories
+
+[](/uae/government/uae-launches-unified-digital-service-for-document-issuance-and-attestation-1.500787420)
+
+![The Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) and the Ministry of Foreign Affairs launched a unified digital service for document issuance and attestation, streamlining processes and enhancing customer convenience through seamless integration.](//media.assettype.com/gulfnews%2F2026-12-17%2Fnnrheblx%2FICP-Issuance-and-attestation-service.png?w=320&auto=format%2Ccompress&fit=max)
+
+UAE launches unified digital document attestation
+
+2h ago![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNHB4IiBoZWlnaHQ9IjEycHgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjYiIHI9IjEiIGZpbGw9IiM1OTZlNzkiPjwvY2lyY2xlPjwvc3ZnPg==)2m read
+
+[](/uae/world-cup-iran-war-and-gta-6-what-did-the-uae-search-for-most-in-2026-1.500780805)
+
+![How did the UAE search online in 2026? AI and longer queries change the game](//media.assettype.com/gulfnews%2F2024-11-18%2Fjewcsint%2FGoogle_search_182834d11eb_original_ratio.jpg?w=320&auto=format%2Ccompress&fit=max)
+
+What was the UAE curious about in 2026? Google reveals
+
+4m read
+
+[](/world/asia/search-for-long-missing-flight-mh370-resumes-raising-fresh-hopes-1.500773029)
+
+![Flight officer Rayan Gharazeddine scans the water in the southern Indian Ocean off Australia from a Royal Australian Air Force AP-3C Orion during a search for the missing Malaysia Airlines Flight MH370 on March 22, 2014. ](//media.assettype.com/gulfnews%2F2025-12-31%2F2nxnfy56%2Fpreview.jpg?w=320&auto=format%2Ccompress&fit=max)
+
+Search for missing MH370 resumes, raising fresh hopes
+
+2m read
+
+[](/business/markets/uae-adds-five-billionaires-in-2026-combined-wealth-rises-47-to-248-billion-1.500771602)
+
+![The combined fortune of billionaires in the UAE increased by \$79.3 billion from \$168.7 billion in 2025, while the number of billionaires in the country grew by more than 26 per cent.](//media.assettype.com/gulfnews%2F2026-12-04%2F427lgm8g%2FUAE?w=320&auto=format%2Ccompress&fit=max)
+
+UAE billionaire wealth rises to \$248 billion in a year
+
+2m read
+
+Go back to top
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjI0cHgiIGhlaWdodD0iMjRweCIgdmlld2JveD0iMCAwIDE2IDE2Ij48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjYXJyb3ctdXAiIC8+PC9zdmc+)
+
+Network links:[GN Store](https://store.gulfnews.com/)
+
+[About Gulf News](https://gulfnews.com/about-gulf-news)[Terms & Conditions](https://gulfnews.com/about-gulf-news/term-conditions)[Reach by GN](https://gulfnews.com/gn-reach)[Sitemap](https://gulfnews.com/site-map)[Contact us](https://gulfnews.com/contact-us)[Privacy Policy](https://gulfnews.com/about-gulf-news/privacy-policy)[GN Focus](https://gulfnews.com/gn-focus)[Have your say](https://gulfnews.com/have-your-say)[Work with us](https://gulfnews.com/work-with-us)[Advertise with us](https://advertising.gulfnews.com/)[Gulf News epaper](https://epaper.gulfnews.com/UI/)[Printing Services](https://printing.gulfnews.com/?utm_source=gn&utm_medium=footerlogo)
+
+Find us on social
+
+[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjQycHgiIGhlaWdodD0iNDJweCIgdmlld2JveD0iMCAwIDQyIDQyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjaW5zdGFncmFtIiAvPjwvc3ZnPg==)](https://www.instagram.com/gulfnews/)[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjQycHgiIGhlaWdodD0iNDJweCIgdmlld2JveD0iMCAwIDQyIDQyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjZmFjZWJvb2siIC8+PC9zdmc+)](https://www.facebook.com/GulfNews.UAE/)[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjQycHgiIGhlaWdodD0iNDJweCIgdmlld2JveD0iMCAwIDQyIDQyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjeCIgLz48L3N2Zz4=)](https://x.com/gulf_news)[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjQycHgiIGhlaWdodD0iNDJweCIgdmlld2JveD0iMCAwIDQyIDQyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjeW91dHViZSIgLz48L3N2Zz4=)](https://www.youtube.com/GulfNewsTV)[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjQycHgiIGhlaWdodD0iNDJweCIgdmlld2JveD0iMCAwIDQyIDQyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjd2hhdHNhcHAiIC8+PC9zdmc+)](https://www.whatsapp.com/channel/0029Va23xpxEFeXuMgVqck3B)[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjQycHgiIGhlaWdodD0iNDJweCIgdmlld2JveD0iMCAwIDQyIDQyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjdGVsZWdyYW0iIC8+PC9zdmc+)](https://t.me/gulfnewsUAE)[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjQycHgiIGhlaWdodD0iNDJweCIgdmlld2JveD0iMCAwIDQyIDQyIj48dXNlIGhyZWY9Ii9ndWxmbmV3cy9hc3NldHMvc3ZnLXNwcml0ZS01OGQwM2IzZjE0NjZmMWQ0NzVhMGQzNzI2NGZlOGZjMi5zdmcjbGlua2VkaW4iIC8+PC9zdmc+)](https://www.linkedin.com/company/gulf-news/)
+
+Download our app
+
+[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjE0My41OTdweCIgaGVpZ2h0PSI0OHB4IiB2aWV3Ym94PSIwIDAgMTQzLjU5NyA0OCI+PHVzZSBocmVmPSIvZ3VsZm5ld3MvYXNzZXRzL3N2Zy1zcHJpdGUtNThkMDNiM2YxNDY2ZjFkNDc1YTBkMzcyNjRmZThmYzIuc3ZnI2FwcC1zdG9yZSIgLz48L3N2Zz4=)](https://apps.apple.com/ae/app/gulf-news/id716643133)[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjE2MS44MjBweCIgaGVpZ2h0PSI0OHB4IiB2aWV3Ym94PSIwIDAgMTYxLjgyMCA0OCI+PHVzZSBocmVmPSIvZ3VsZm5ld3MvYXNzZXRzL3N2Zy1zcHJpdGUtNThkMDNiM2YxNDY2ZjFkNDc1YTBkMzcyNjRmZThmYzIuc3ZnI2dvb2dsZS1wbGF5IiAvPjwvc3ZnPg==)](https://play.google.com/store/apps/details?id=com.gulfnews.newsapp)[![](data:image/svg+xml;base64,PHN2ZyBjbGFzcyBzdHlsZT0iY29sb3I6I0RFRTNFNiIgd2lkdGg9IjE2MHB4IiBoZWlnaHQ9IjQ4cHgiIHZpZXdib3g9IjAgMCAxNjAgNDgiPjx1c2UgaHJlZj0iL2d1bGZuZXdzL2Fzc2V0cy9zdmctc3ByaXRlLTU4ZDAzYjNmMTQ2NmYxZDQ3NWEwZDM3MjY0ZmU4ZmMyLnN2ZyNhcHAtZ2FsbGVyeSIgLz48L3N2Zz4=)](https://appgallery.huawei.com/#/app/C101497957)
+
+© Al Nisr Publishing LLC 2026. All rights reserved.

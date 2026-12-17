@@ -126,7 +126,7 @@ The contract of stay commits the employer to pay your journey home [W0067]. Work
 
 #### What people really pay
 
-- **Tk 25 to 26 lakh for a sponsor visa, Tk 12 to 16 lakh for a farm visa:** what brokers ask, says one man who had paid them, in September 2026 [YT0001].
+- **Tk 25 to 26 lakh for a sponsor visa, Tk 12 to 16 lakh for a farm visa:** what brokers ask, says a Bangladeshi who had paid them himself (Amir Bike64, September 2026) [YT0001].
 - **USD 10,000 to 15,000 (about Tk 12.4 to 18.7 lakh):** what brokers charge, the Embassy's November 2026 seminar heard [N0034, G0077].
 - **EUR 15,000 (about Tk 20.9 lakh):** what Prime Minister Meloni said migrants paid for click days, and the work-visa price of the 2025 embassy bribery ring [N0101, N0078, G0001].
 - **EUR 7,000 up front and as much again on the visa (about Tk 19.5 lakh in all):** a Gazipur man in 2025 [N0115, D0090, G0001].
@@ -158,7 +158,7 @@ Families sell land, pool savings and take bank loans: the Madaripur man took loa
 - **Hotels:** EUR 1,412.60 a month (about Tk 1.97 lakh) at the lowest level, paid 14 times a year [L0040, L0042, G0001].
 - **Cleaning:** EUR 1,413.50 a month (about Tk 1.97 lakh) full-time [L0046, G0001].
 
-Full tables are under Your rights at work. In practice, unskilled or seasonal workers earn at most Tk 1 to 1.5 lakh a month, and skilled workers EUR 1,500 to 2,500 (about Tk 2.1 to 3.5 lakh) [N0146, N0147, G0001]. Wages must be paid through a bank or post office, never in cash, and an employer who pays cash is fined EUR 1,000 to 5,000 [G0057, G0058]. Room and food took about EUR 300 to 400 (about Tk 42,000 to 56,000) a month in 2024, two workers said [YT0031, YT0018, G0001]. Income tax and the end of tax deductions for family in Bangladesh: see Sending money home.
+Full tables are under Your rights at work. In practice, unskilled or seasonal workers earn at most Tk 1 to 1.5 lakh a month, and skilled workers EUR 1,500 to 2,500 (about Tk 2.1 to 3.5 lakh) [N0146, N0147, G0001]. Wages must be paid through a bank or post office, never in cash, and an employer who pays cash is fined EUR 1,000 to 5,000 [G0057, G0058]. Room and food took about EUR 300 to 400 (about Tk 42,000 to 56,000) a month in 2024, said a car washer in Rome (interviewed by Voice Bangla, May 2024) and a restaurant worker in Italy (interviewed by Nadim Uddin Vlog's, June 2024) [YT0031, YT0018, G0001]. Income tax and the end of tax deductions for family in Bangladesh: see Sending money home.
 
 #### What goes unpaid
 
@@ -233,38 +233,38 @@ This comes from 18 YouTube videos, 2022 to 2026. Ten men speak about their own l
 
 **What it costs now, and who takes it**
 
-- One man said in September 2026 that brokers ask Tk 25 to 26 lakh for a sponsor visa and Tk 12 to 16 lakh for a farm ("agriculture") visa [YT0001]. He is one voice, and he praises some agencies under his video. The visa itself costs Tk 21,830 at VFS [M0018, M0019, M0020]. The rest goes to middlemen, and the Embassy says paying one can get your visa cancelled [K0012].
-- He had filed three or four times, at Tk 50,000 to 1 lakh each, and got nothing back [YT0002]. The paper he was shown was someone else's, with his name put in [YT0003].
-- In 2023, says a video maker in Italy, a man he knew paid Tk 17 lakh when a nulla osta came. It was fake. After he filed it, the broker, who lived in Italy, stopped answering [YT0004, YT0005].
-- People who filed in 2023 and 2024 were still waiting in July 2025 [YT0006] (see Status).
+- A Bangladeshi who paid brokers himself said in September 2026 (Amir Bike64) that brokers ask Tk 25 to 26 lakh for a sponsor visa and Tk 12 to 16 lakh for a farm ("agriculture") visa [YT0001]. He is one voice, and he praises some agencies under his video. The visa itself costs Tk 21,830 at VFS [M0018, M0019, M0020]. The rest goes to middlemen, and the Embassy says paying one can get your visa cancelled [K0012].
+- The same man had filed three or four times, at Tk 50,000 to 1 lakh each, and got nothing back [YT0002]. The paper he was shown was someone else's, with his name put in [YT0003].
+- In 2023, says Abir Raihan, who makes videos in Italy (Abir Raihan yash, May 2023), a man he knew paid Tk 17 lakh when a nulla osta came. It was fake. After he filed it, the broker, who lived in Italy, stopped answering [YT0004, YT0005].
+- People who filed in 2023 and 2024 were still waiting in July 2025, said a man at a protest over the visas (interviewed by Probashe Banglar Jibon) [YT0006] (see Status).
 
 **A real visa, and no job**
 
-- One man spent Tk 22 lakh to go on a farm visa through a broker, Tk 10 lakh of it borrowed [YT0068, YT0069, YT0008]. He found no work in Rome for seven months [YT0009], and his sister says he never told the family [YT0010]. He died by suicide [YT0070]. Nobody can know all his reasons.
+- A Bangladeshi whose story DBC News told in January 2024 spent Tk 22 lakh to go on a farm visa through a broker, Tk 10 lakh of it borrowed [YT0068, YT0069, YT0008]. He found no work in Rome for seven months [YT0009], and his sister says he never told the family [YT0010]. He died by suicide [YT0070]. Nobody can know all his reasons.
 - **If debt or having no work is weighing on you,** tell one person today: someone you live with, or your family. They would rather know. If you think about ending your life, call 112 now [V0042], or Telefono Amico, an Italian listening line, day and night: 02 2327 2327 [YT0063]. They may not speak Bangla.
-- A video maker in Italy says he has seen many come on a sponsor visa and get no papers, because the employer never did them [YT0011]. When it works, the first permit takes two or three months in a small place and about a year or more in a city [YT0012].
-- A video maker in Milan says people ask him about deals like this: the seller brings you, with no employer and no papers [YT0036]. Don't accept that.
+- The Bangladeshi in Italy who runs the channel Online World History says (November 2025) he has seen many come on a sponsor visa and get no papers, because the employer never did them [YT0011]. When it works, the first permit takes two or three months in a small place and about a year or more in a city [YT0012].
+- Naim Khan, who makes videos in Milan (Creation of Naim Khan, November 2025), says people ask him about deals like this: the seller brings you, with no employer and no papers [YT0036]. Don't accept that.
 
 **Work, hours and pay**
 
-- **New, no papers:** a Bangladeshi owner pays EUR 700 to 1,000 a month for 9 to 12 hours a day, six or seven days a week, a factory worker said in 2023. Italian owners pay more: EUR 1,000 to 1,300 [YT0045, YT0046, YT0065]. Another man said EUR 5 to 6 an hour in 2024 [YT0016].
-- **Farm work when new:** years ago, one man found only 10 to 15 days a month, for four or five months [YT0013].
-- **Vineyard:** EUR 6.50 an hour in 2025, in a video that looks rehearsed [YT0022]. The overseer says EUR 5 [YT0066]. This worker's contract says 4 hours, but he works five or six, and mornings on another farm too [YT0023, YT0024, YT0067]. He spent Tk 12 lakh to come; he doesn't say how he came. After a year and a half he still couldn't pay his debt [YT0025, YT0026].
-- **Restaurants in Rome, October 2026:** EUR 1,000 to 1,200 a month for washing dishes [YT0027]. Waiters in the tourist area start at EUR 1,600 to 2,000, with English and Italian [YT0028, YT0029]. This is one video maker who praises the work and gives no hours.
-- **Factory, with papers:** EUR 8.90 an hour in 2023, five days a week [YT0047].
-- **New shipyard welder, with papers:** EUR 8 to 9 an hour in 2024, no room or food, says a video maker [YT0030]. Some got less (see What goes unpaid).
+- **New, no papers:** a Bangladeshi owner pays EUR 700 to 1,000 a month for 9 to 12 hours a day, six or seven days a week, said a Bangladeshi factory worker in Italy in February 2023 (his channel Nazim Rana). Italian owners pay more: EUR 1,000 to 1,300 [YT0045, YT0046, YT0065]. A restaurant worker said EUR 5 to 6 an hour in June 2024 (interviewed by Nadim Uddin Vlog's) [YT0016].
+- **Farm work when new:** years ago, the man who runs Online World History (January 2026) found only 10 to 15 days a month, for four or five months [YT0013].
+- **Vineyard:** EUR 6.50 an hour in 2025, says a Bangladeshi vineyard worker in a video that looks rehearsed (interviewed by SB travel, February 2025) [YT0022]. The overseer says EUR 5 [YT0066]. This worker's contract says 4 hours, but he works five or six, and mornings on another farm too [YT0023, YT0024, YT0067]. He spent Tk 12 lakh to come; he doesn't say how he came. After a year and a half he still couldn't pay his debt [YT0025, YT0026].
+- **Restaurants in Rome, October 2026:** EUR 1,000 to 1,200 a month for washing dishes [YT0027]. Waiters in the tourist area start at EUR 1,600 to 2,000, with English and Italian [YT0028, YT0029]. This is from the man in Rome who runs Probashi Bangla Express, who praises the work and gives no hours.
+- **Factory, with papers:** EUR 8.90 an hour in 2023, five days a week, said the factory worker of February 2023 (Nazim Rana) [YT0047].
+- **New shipyard welder, with papers:** EUR 8 to 9 an hour in 2024, no room or food, says the man in Milan who runs Skr Europe (February 2024) [YT0030]. Some got less (see What goes unpaid).
 - **Selling:** a stall needs a licence [YT0042]. On beaches, police take your goods [YT0019].
 
 **What is left each month**
 
-Two men put room and food at about EUR 300 to 400 a month in 2024 [YT0031, YT0018]. These sums leave out interest, at EUR 1 = Tk 139.6 [G0001].
+The car washer in Rome (interviewed by Voice Bangla) and the restaurant worker (interviewed by Nadim Uddin Vlog's) put room and food at about EUR 300 to 400 a month in 2024 [YT0031, YT0018]. These sums leave out interest, at EUR 1 = Tk 139.6 [G0001].
 
 - **Goes well:** you pay Tk 25 lakh [YT0001] and the employer is real. At EUR 1,000 to 1,200 a month [YT0027], after EUR 400 for living, the debt takes about two to two and a half years, if you are never without work.
 - **Goes badly:** there is no employer. You get EUR 5.50 an hour [YT0016], 12 days a month [YT0013], 8 hours a day (our guess): about EUR 530. After EUR 400 for living, about Tk 18,000 is left. In a month with no work, the debt grows by about Tk 56,000. Seven such months add about Tk 3.9 lakh.
 
 **The sea route**
 
-Two men from Madaripur came through Libya. One said in January 2022 that he paid Tk 15 lakh [YT0037], after being told Tk 2.5 lakh would cover the crossing [YT0039]. The boy who slept beside him died on a later boat [YT0038]. The other was shut in crowded houses for about three months [YT0044]. He begs people not to come [YT0040]. Prices are higher now (see Irregular routes, and where an irregular stay ends).
+Two men from Madaripur came through Libya. One, aged 21, said in January 2022 (interviewed by Mizan Lifestyle) that he paid Tk 15 lakh [YT0037], after being told Tk 2.5 lakh would cover the crossing [YT0039]. The boy who slept beside him died on a later boat [YT0038]. The other was shut in crowded houses for about three months (interviewed by Sk's World, March 2025) [YT0044]. He begs people not to come [YT0040]. Prices are higher now (see Irregular routes, and where an irregular stay ends).
 
 **What decides it**
 
@@ -280,7 +280,7 @@ We think one thing matters most: an employer in Italy who really needs you and s
 
 - **Cheated:** complain as in "Work visa: Decreto Flussi worker (non-seasonal)", Step 1, item 7.
 - **The employer won't sign, or can't be found:** act in the first days. Ask for the permit within 8 working days of entering [W0060], keep proof that it isn't your fault [W0038], and ask in writing for a job-seeking permit, with a lawyer or a union. It is often refused, and a new job alone doesn't fix it. The steps, and what the courts say, are in If the employer never signs.
-- **"Just claim asylum":** two video makers tell people this [YT0035, YT0064]. Asylum is for people in danger at home, not for a missing employer [A0106]. In 2025 Italy refused about 89% of Bangladeshi claims [A0039]. A refusal is also an order to leave and an entry ban [A0087]. An asylum permit can't become a work permit [A0030]. If you are in real danger at home, ask, and tell the truth (see Asylum).
+- **"Just claim asylum":** Naim Khan in Milan (Creation of Naim Khan, November 2025) and the factory worker who runs Nazim Rana (February 2023) tell people this [YT0035, YT0064]. Asylum is for people in danger at home, not for a missing employer [A0106]. In 2025 Italy refused about 89% of Bangladeshi claims [A0039]. A refusal is also an order to leave and an entry ban [A0087]. An asylum permit can't become a work permit [A0030]. If you are in real danger at home, ask, and tell the truth (see Asylum).
 
 > **Need to know**
 > - Of the Bangladeshis who landed on a 2025 or 2026 visa, how many found the employer waiting? (The counts show permit requests, not real jobs.)
@@ -560,7 +560,7 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
 
 > **Need to know**
 > - Can a worker check an Italian visa sticker's number online, or only by writing to visti.dhaka@esteri.it?
-> - What does a forged nulla osta sold in Dhaka typically get wrong (protocol number, SUI name, QR code)? In one case it was a real paper with the name changed [YT0003].
+> - What does a forged nulla osta sold in Dhaka typically get wrong (protocol number, SUI name, QR code)? A Bangladeshi who had paid brokers said in September 2026 that his was a real paper with the name changed (Amir Bike64) [YT0003].
 
 **If any check fails:** complain as in Step 1, item 7 [B0139]. Neither the Embassy nor VFS asks for money beyond the published fees or holds a passport against your will, and the Embassy says such cases should be reported to the authorities [M0007].
 
@@ -2150,7 +2150,7 @@ In Italy, INAIL (Istituto nazionale per l'assicurazione contro gli infortuni sul
 2. **Tell the employer at once,** even for a small injury; if you don't and the employer doesn't know, the days before the employer learns of it are not paid [L0059, L0060].
 3. **Know what INAIL pays while you can't work:** see Injury at work [L0061, L0062].
 4. **If the employer won't report the injury or you worked off the books,** a patronato serves workers working legally in Italy, and the national anti-trafficking helpline, 800 290 290, takes calls from victims of exploitation, anonymously, 24 hours a day [L0012, D0114].
-5. **Going home injured.** Welfare Board membership covers bringing home workers in distress, and the Board's ambulance takes injured or sick workers free from Dhaka or Chattogram airport [B0107, B0169].
+5. **Going home injured.** Welfare Board membership covers bringing home workers in distress, and the Board's ambulance takes injured or sick workers from Dhaka or Chattogram airport [B0107, B0169]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 
 > **Need to know**
 > - Who issues the INAIL injury certificate (the hospital emergency department or the family doctor), and must the worker keep or send a copy?
@@ -2180,7 +2180,7 @@ These steps are for a relative or friend in Italy and the family in Bangladesh.
    > - How many days does the mission take to issue the nulla osta?
    > - How does a family arrange burial in Italy instead?
 
-3. **At Dhaka airport,** the Welfare Board's desk gives a Tk 35,000 cheque for transport and burial, and its ambulance carries the body free from Dhaka or Chattogram airport [B0108, B0137, B0169].
+3. **At Dhaka airport,** the Welfare Board's desk gives a Tk 35,000 cheque for transport and burial, and its ambulance carries the body from Dhaka or Chattogram airport [B0108, B0137, B0169]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 4. **The Tk 3 lakh grant.** The Welfare Board pays the family of a member who dies abroad a Tk 3 lakh grant [B0107]. Bangladeshis in Italy aged 18 to 65 can become members at the Embassy or Consulate (see Help from the Bangladesh Embassy in Rome and Consulate in Milan) [B0122, B0105, B0082].
 5. **The insurance.** Workers who left with BMET (Bureau of Manpower, Employment and Training) clearance since 1 January 2023 are insured for Tk 10 lakh for 5 years [ZZ0001], bought with a one-time Tk 1,000 premium paid at clearance ("Work visa: Decreto Flussi worker (non-seasonal)", Step 6) [B0131, B0132]. Call 16135 (+8809610102030 from abroad) to start a claim [B0144].
 6. **Italian pension.** If the worker died after pensionable age, the family can get a survivors' pension under the general rules [L0010].
@@ -2223,7 +2223,7 @@ In September 2025 a 21-year-old from Rajoir, Madaripur, who had reached Italy fr
   - Up to 2 used mobile phones and 1 new phone once a year, without duty or tax [G0074].
   - At most 117 g (10 tola) of gold, one bar, once a year, declared at customs [G0075].
   - Declare foreign currency over USD 10,000 on the FMJ form [G0076].
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet help with customs clearance and lost luggage, and take complaints from workers coming home after abuse or fraud [B0167, B0168, B0137]. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: 01913631797; Sylhet: 01558277904 [B0170, B0138]. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers get a free ambulance from Dhaka or Chattogram airport [B0137, B0169].
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet help with customs clearance and lost luggage, and take complaints from workers coming home after abuse or fraud [B0167, B0168, B0137]. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists); Sylhet: 01558277904 [B0170, B0138]. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers get the Board's ambulance from Dhaka or Chattogram airport [B0137, B0169]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 - **A place to stay.** The Wage Earners' Centre near Shahjalal airport costs Tk 100 to enter and Tk 200 a night; book at wec.wewb.gov.bd [B0171]. The Probashi Lounge at Shahjalal airport gives free wifi and telephone and cheaper food to workers who show BMET clearance or Welfare Board membership [B0172].
 - **If your family needs legal help in Bangladesh,** apply to the Welfare Board directly, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or the DEMO (District Employment and Manpower Office, BMET's district office) [B0173].
 - **A business loan.** Probashi Kallyan Bank (PKB, the government bank for migrants) lends returnees up to Tk 50 lakh, up to Tk 3 lakh without collateral; you need an up-to-date trade licence [B0165, B0166]. Helpline 16238, or +880 9677-787878 from abroad [B0164].
@@ -2319,7 +2319,7 @@ You can renew when 6 months or less are left [B0087]. If your passport is lost i
 - **BMET:** 89/2 Kakrail, Dhaka-1000; complaints against a recruiting agency, in writing with evidence, to the Director General, free, 30 working days [B0174, B0139]. Director (Emigration): +8802222222415, 01711-135901, diremi@bmet.gov.bd; Additional Director General (Employment): 02-48321949, 01720105492, adgemp@bmet.gov.bd [B0135].
 - **Ministry of Expatriates' Welfare:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000; grievance officer 02-41030224, 01712992086, adsadmin@probashi.gov.bd, 30 working days [B0175, B0177].
 - **Wage Earners' Welfare Board:** Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka [B0176].
-- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com [B0170, B0138].
+- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists), pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com [B0170, B0138].
 - **PKB:** 16238, or +880 9677-787878 from abroad [B0164].
 - **Passport helpline, 24 hours:** 16445, or 09666716445 from abroad [B0151].
 - **Italian Embassy, Dhaka,** visa queries: visti.dhaka@esteri.it [W0106, B0069].

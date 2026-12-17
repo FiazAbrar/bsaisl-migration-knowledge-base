@@ -1,0 +1,955 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<title>멀티게시판 공지사항 상세조회 &lt; HI KOREA</title>
+	<meta charset="utf-8">
+	<meta name="title" content="멀티게시판 공지사항 상세조회">
+	<meta name="author" content="하이코리아">
+	<meta name="keywords" content="하이코리아">
+	<meta name="robots" content="noindex, follow">
+
+
+
+
+<link rel="stylesheet" type="text/css" href="/common/css/jquery-ui.css" />
+<link rel="stylesheet" type="text/css" href="/common/css/ptg/style.css?ver=2026111601"/>
+ 
+
+<script src="/common/js/ptg/jquery-1.12.2.min.js"></script>
+<script src="/common/js/ptg/jquery-ui.min.js"></script>
+<script src="/common/js/ptg/jquery-ui-1.10.4.custom.js"></script>
+<script src="/common/js/jquery.form.js"></script>
+<script src="/common/js/jquery.fileDownload.js"></script>
+<script src="/common/js/ptg/jquery.bxslider.js"></script>
+
+
+<script src="/common/js/g4f_string.js"></script>
+<script src="/common/js/g4f_gVariable.js"></script>
+<script src="/common/js/g4f_message.js"></script>
+<script src="/common/js/g4f_common.js"></script>
+<script src="/common/js/encodeX.js"></script>
+<script src="/common/js/globalUtils.js"></script>
+<script src="/common/js/common.js?var=20260723"></script>
+<script src="/common/js/dateUtils.js"></script> 
+<script src="/common/js/stringUtils.js"></script>
+
+
+<script src="/common/js/ptg/placeholders.js"></script>
+
+
+<script  src="/common/js/ecv.js"></script>
+
+
+<script src="/common/js/tinymce/tinymce.min.js"></script>
+
+<script src="/common/js/ptg/common_pub.js?ver=20261116"></script>
+<script>
+gfv_seLang = 'EN';
+console.log("gfv_seLang >>> " + gfv_seLang);
+$(document).ready(function() {
+	// UI 공통
+	// 모든 화면에서 사용
+	ctrlUi();
+	preventBack();
+});
+</script> 
+<script type="text/javascript">
+//<![CDATA[
+$(document).ready(function(){
+	
+	$(document).ready(function() {
+		document.title = 'Notice 상세' + "< 뉴스.공지 < 하이코리아";
+	});
+	
+	
+	$("#boardListR").on("click", function(){
+		//history.go(-2);
+		/* var comSubmit = new ComSubmit("updateForm");
+		comSubmit.setUrl("/board/BoardListR.pt");
+		comSubmit.tran(); */
+		var comSubmit = new ComSubmit("updateForm");
+		comSubmit.setUrl("/board/BoardListR.pt");
+		comSubmit.tran();
+	});
+	
+	$("#goPrint").on("click", function(){
+		var initBody;
+	 	
+		window.onbeforeprint = function(){
+			initBody = document.body.innerHTML;
+			document.body.innerHTML = document.getElementById('content').innerHTML;
+		};
+		
+		window.onafterprint = function(){
+			document.body.innerHTML = initBody;
+			var comSubmit = new ComSubmit("updateForm");
+			comSubmit.setUrl("/board/BoardDetailR.pt");
+			comSubmit.tran();
+		};  
+		
+		window.print();
+				
+	});
+	
+	$("#boardUpdate").on("click", function(){
+		var comSubmit = new ComSubmit();
+		comSubmit.setUrl("/board/BoardUpdate.pt");
+		comSubmit.addParam("page", $("#page").val());
+		comSubmit.addParam("NTCCTT_SEQ", $("#NTCCTT_SEQ").val());
+		comSubmit.addParam("BBS_SEQ", $("#BBS_SEQ").val());
+		comSubmit.addParam("BBS_GB_CD", $("#BBS_GB_CD").val());
+		comSubmit.tran();
+	})
+
+  	$("#boardDeleteD").on("click",function(){
+  		gfn_confirm('삭제하시겠습니까?', function(){
+  			var comSubmit = new ComSubmit("updateForm");
+  			comSubmit.setUrl("/board/BoardDeleteFrom.pt");
+  			comSubmit.tran();
+		}, function(){
+			gfn_alert('Cancelled', function(){});
+			return;
+		});
+	});
+	
+  	$("#boardSesDeleteD").on("click",function(){
+  		gfn_confirm('삭제하시겠습니까?', function(){
+  			var comSubmit = new ComSubmit("updateForm");
+  			comSubmit.setUrl("/samples/SesQnaDelete.pt");
+  			comSubmit.tran();
+		}, function(){
+			gfn_alert('Cancelled', function(){});
+			return;
+		});
+	});
+	
+	$("#boardComments").on("click",function(){
+		var comSubmit = new ComSubmit();
+		comSubmit.setUrl("/board/BoardComments.pt");
+		comSubmit.addParam("page", $("#page").val());
+		comSubmit.addParam("NTCCTT_SEQ", $("#NTCCTT_SEQ").val());
+		comSubmit.addParam("BBS_SEQ", $("#BBS_SEQ").val());
+		comSubmit.addParam("CREA_USER_ID", $("#CREA_USER_ID").val());
+		comSubmit.addParam("BBS_SEQ_GB_CD", $("#BBS_SEQ_GB_CD").val());
+		comSubmit.tran();
+	});
+});
+
+//ECM 파일다운로드 Ajax 
+function fileDownEcmAjax(fileIndex){
+	
+	//$("#apndFilePath").val($("#apndFilePath"+fileIndex).val());
+	$("#fileId").val($("#fileId"+fileIndex).val());
+	$("#oriFileNm").val($("#oriFileNm"+fileIndex).val()); 
+	var locUrl = $("#apndFilePath").val()+$("#oriFileNm").val();
+	//alert(locUrl);
+	 $.ajax({
+		type		: "post",
+		data		: $("#fileDownForm").serialize(),
+		url			: "/fileDownEcmAjax.pt",
+		success: function(rs){
+			location.href = "/fileDownload.pt?filePath="+encodeURI(locUrl);
+		},
+		error : function (rs){}
+	});	  
+}
+
+//]]>
+</script>
+</head>
+<body>
+<!-- 전체 메뉴 -->
+
+<!-- //전체 메뉴 -->
+<div id="wrapper">
+	<!-- header -->
+	
+
+
+
+
+
+    <script>
+        var anyidAdaptor = anyidAdaptor || {};
+      
+        /*
+ 	   anyidAdaptor.orgLoginTest = function(data){
+ 		  alert("orgLoginTest 테스트");
+ 		  let jsonObject = new Object();
+          jsonObject.txId = data.txId;
+          jsonObject.ssob = data.ssob;
+          jsonObject.userSeCd = data.userSeCd;
+          jsonObject.afData = data.afData;
+          let jsonStr = JSON.stringify(jsonObject);
+          
+          let encodedString = btoa(jsonStr);
+          console.log("origin::::"+window.location.origin);
+          console.log("agencyContextPath::::"+anyidAdaptor.agencyContextPath);
+          //var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/anyid/users/niClearApi";
+          console.log("data.ssob::::"+data.ssob);
+          console.log("data.txId::::"+data.txId);
+          console.log("data.userSeCd::::"+data.userSeCd);
+          console.log("jsonStr::::"+jsonStr);
+          
+          var xhr = new XMLHttpRequest();
+          xhr.open("POST", anyidAdaptor.agencyContextPath + "/memb/AnyIdLogin.pt", true);
+          xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+
+          let ssobEnc = btoa(data.ssob);
+          console.log("anyidAdaptor.orgLogin data.ssob::::"+data.ssob);
+          console.log("anyidAdaptor.orgLogin data.ssobEnc::::"+ssobEnc);
+          var postData = "data=" + encodedString + "&ssob=" + ssobEnc + "&txId=" + data.txId;
+          console.log("anyidAdaptor.orgLogin NOSSO orgLogin  userCheck() xhr.send SEND data::::"+data);
+          xhr.send(postData);
+       }
+        */
+ 	   
+ 	  /*이용기관 수정 영역 Start*/ 
+	   anyidAdaptor.orgLogin = function(data){
+	    	console.log("anyidAdaptor.orgLogin START");
+	        let jsonObject = new Object();
+	        jsonObject.txId = data.txId;
+	        jsonObject.ssob = data.ssob;
+	        jsonObject.userSeCd = data.userSeCd;
+	        jsonObject.afData = data.afData;
+	        
+	        let jsonStr = JSON.stringify(jsonObject);
+	        let encodedString = btoa(jsonStr);
+	        
+	        var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/memb/AnyIdLogin.pt";
+	        var urlWithParams = baseUrl + "?data=" + encodedString;
+
+	        window.location.href = urlWithParams;
+	        console.log("anyidAdaptor.orgLogin END");
+        }
+	    /*이용기관 수정 영역 End*/ 
+        
+        /*이용기관 문구수정 영역 Start*/
+        anyidAdaptor.JoinConfirm = function(portalJoinUri, memberData){
+            if(!confirm('Any-ID 사용자등록 하시겠습니까?')) {
+                //anyidAdaptor.orgLogin();
+                anyidAdaptor.orgLogin(anyidAdaptor.certData);
+                return;
+            }else{
+                anyidAdaptor.receiveAnyIdJoin(portalJoinUri, memberData);
+            }
+        }
+        /*이용기관 문구수정 영역 End*/
+        
+        anyidAdaptor.portalJoinUri = "";
+        anyidAdaptor.certData = null;
+        anyidAdaptor.ssoByPass = "0";
+        anyidAdaptor.niRegYn = "";
+        anyidAdaptor.agencyContextPath = "";
+        
+        
+        anyidAdaptor.success = function(data){
+            if(anyidAdaptor.ssoByPass != 0 || !data.useSso) {
+                anyidAdaptor.orgLogin(data);
+            } else {
+                anyidAdaptor.certData = data;
+                anyidAdaptor.userCheck();
+            }  
+        }
+        
+        anyidAdaptor.userCheck = function(){
+            var xhr = new XMLHttpRequest();
+            xhr.open("POST", anyidAdaptor.agencyContextPath + "/oidc/userCheck", true);
+            xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState === 4 && xhr.status === 200) {
+                    var response = JSON.parse(xhr.responseText);
+                    if (response.success) {
+                        anyidAdaptor.ssoLogin();
+                    } else {
+                        setTimeout(function() {
+                            anyidAdaptor.receiveAnyIdJoin(response.uri, response.data);
+                        }, 100);  
+                    }
+                }
+            };
+            let jsonObject = new Object();
+            jsonObject.txId = anyidAdaptor.certData.txId;
+            jsonObject.ssob = anyidAdaptor.certData.ssob;
+            jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+            
+            let jsonStr = JSON.stringify(jsonObject);
+            let encodedString = btoa(jsonStr);
+ 
+            var data = "data=" + encodedString + "&txId=" + anyidAdaptor.certData.txId;
+            xhr.send(data);
+            
+        }
+
+        //anyid가입
+        anyidAdaptor.receiveAnyIdJoin = function(portalJoinUri, memberData){
+            var url = portalJoinUri+encodeURIComponent(memberData);
+            anyidAdaptor.popup(url,"openAnyIdRegistUserIdv",700,740);
+
+            window.addEventListener("message", function(event) {
+                var result;
+                try {
+                    result = JSON.parse(event.data);
+                } catch (error) {
+                    console.error("Received message is not valid JSON:", error);
+                    return;
+                }
+                
+                if(!result.funcName || (result.funcName !== "trmsAgreComplete" && result.funcName !== "registUserComplete")) {
+                    return;
+                }
+                if(result.status === "success") {
+                    if(result.trmsAgreYn == "Y"){
+                        anyidAdaptor.ssoLogin();
+                    }else{
+                        anyidAdaptor.orgLogin(anyidAdaptor.certData);
+                    }
+                }else{
+                    
+                    anyidAdaptor.orgLogin(anyidAdaptor.certData);
+                }
+
+            }, false);
+        }
+
+        // 팝업 호출
+        anyidAdaptor.popup = function(url, name, width, height){
+            let left = (screen.width) ? (screen.width-width)/2 : 0;
+            let top = (screen.height) ? (screen.height-height)/2 : 0;
+            let popup=window.open(url, name ,"resizable=yes,toolbar=no,scrollbars=yes,location=no,top="+top+"px,left="+left+"px,width="+width+"px,height="+height+"px");
+            if(popup){
+                popup.focus();
+            }
+        }
+
+        anyidAdaptor.ssoLogin = function(){
+        	console.log("anyidAdaptor.ssoLogin START");
+            let jsonObject = new Object();
+            jsonObject.txId = anyidAdaptor.certData.txId;
+            jsonObject.ssob = anyidAdaptor.certData.ssob;
+            jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+            jsonObject.afData = anyidAdaptor.certData.afData;
+  
+            let jsonStr = JSON.stringify(jsonObject);            
+            let encodedString = btoa(jsonStr);
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogin";
+            
+            var urlWithParams = baseUrl + "?data=" + encodedString;
+            window.location.href = urlWithParams;
+            console.log("anyidAdaptor.ssoLogin END");
+            
+        }
+        
+        anyidAdaptor.ssoLoginPageSub = function(baseUrl, endPoint, acrValues){
+        	console.log("anyidAdaptor.ssoLoginPageSub START");
+            var subUrl = "";
+            
+            if (endPoint && endPoint.trim() !== "") {
+                subUrl = "?endPoint=" + encodeURIComponent(endPoint);
+            }
+            
+            if (!acrValues && acrValues.trim() == "") {
+                acrValues = "3";
+            }
+            
+            if (acrValues && acrValues.trim() !== "") {
+                if(subUrl == ""){
+                    subUrl = "?";
+                }else{
+                    subUrl = subUrl + "&";
+                }
+                subUrl = subUrl + "acrValues=" + acrValues;
+            }
+
+            window.location.replace(baseUrl+subUrl);
+        }
+        
+        /**/
+        anyidAdaptor.ssoLogout = function(endPoint) {
+            endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogout";
+            baseUrl = baseUrl + "?endPoint=" + encodeURIComponent(endPoint);
+            window.location.replace(baseUrl);
+        }
+        /**/
+        anyidAdaptor.reAuthLevel = function(endPoint, acrValues){
+            endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/reAuthLevel";
+            anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues);
+
+        }
+        /**/
+        anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
+        	console.log("anyidAdaptor.ssoLoginPage START");
+            endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
+            endPoint ='/memb/AnyIdSsoLogin.pt';  //추가, SSO인증시 호출 END POINT
+            anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues);
+            console.log("anyidAdaptor.ssoLoginPage END");
+        }
+        
+        /**/
+        anyidAdaptor.ssoSvcToSvc = function(url, endPoint){
+            var baseUrl = url + "/oidc/svcToSvc?endPoint=" + encodeURIComponent(endPoint);
+            window.open(baseUrl, "_blank");
+        }
+
+        
+    </script>
+
+	<div class="skip">
+		<ul>
+			<li><a href="#content">본문 바로가기</a></li>
+		</ul>
+	</div>
+	<div id="header" >
+		<div class="guide-nuri-box">
+			<div class="inner">
+				<span> <img src="/common/images/ptg/common/top_direct1.png" alt="태극기" style="margin-top: -2px;"> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 
+												
+					<a href="javascript:void(0)" onclick='anyidAdaptor.ssoLoginPage("/memb/AnyIdLogin.pt","")' title="로그인" style="color:#f2f2f2" aria-hidden="true" tabindex="-1">..</a>
+				
+				</span>
+			</div>
+		</div>
+		<div class="top">
+			<div class="inner">
+				<div class="fr">
+					<ul class="list_header_top">				
+						<li class="pt5">
+							
+						</li>
+						<li class="pt5">
+							
+							
+								<a href="/memb/MembLoginR.pt" title="로그인">Log in </a>
+							
+							
+						</li>
+						<li class="pt5">
+							
+								<a href="/memb/stipDetailRM.pt" title="회원가입">Create your account </a>
+							
+								
+						</li>
+						<li class="pt5">
+							<a href="/guide/G4FIntroR.pt" title="이용안내">Guide</a>
+						</li >
+						<li class="pt5">
+							<a href="/cnslt/faq/FaqListR.pt" title="고객센터">Customer Center</a>
+						</li>
+						
+						<li>
+							<div class="combo select_language">
+								<ul>
+								
+								
+								
+									<li><a href="" onclick="gfn_setLocale('kr'); return false;" id="lang_kr" title="한국어">한국어</a></li>
+									<li class="selected_lang"><a href="" onclick="gfn_setLocale('en'); return false;" id="lang_en" title="ENGLISH(Select)">ENGLISH</a></li>
+									<li><a href="" onclick="gfn_setLocale('ch'); return false;" id="lang_ch" title="中文">中文</a></li>
+								
+								
+								
+								</ul>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="gnb">
+			<!-- 통합 검색 -->
+			<div id="search_all">
+				<div class="inner">					
+					<div class="sec_search">
+						<div class="form_input">
+							<div class="fl">
+								<div class="search_option">Integrated Search</div>
+							</div>
+							<div class="fr">
+								<input type="text" name="search" class="search_word" title="Search for" placeholder="Enter keyword" />
+								<a href="javascript:;" class="btn_search_all" title="Search"><span class="sr-only">Search</span></a>
+							</div>
+						</div>
+					</div>
+					<div class="btn_top">
+						<a href="javascript:;" class="btn_close_search_all"><span class="sr-only">Close Integrated search</span></a>
+					</div>
+				</div>
+			</div>
+			<!-- //통합 검색 -->
+			<div class="inner">
+				<div class="img_sub_header"></div>
+
+				<div class="menu">
+					<h1>
+					<a href="/" title="Hi Korea">Hi Korea</a>
+					</h1>
+					<div class="fr">
+						<nav>
+						<ul class="list_gnb" id="gnb" role="menubar">
+							<li>
+								<a role="menuitem" href="javascript:void(0);" aria-expanded="false" aria-haspopup="true">Petition Application</a>
+								<ul role="menu">
+									<li role="none">
+										<a href="/cvlappl/CvlapplStep1.pt" title="e-Application">e-Application</a>
+									</li>
+									<li role="none">
+										<a href="/resv/ResvIntroR.pt" title="Reserve Visit">Reserve Visit</a>
+									</li>
+									
+									<li role="none">
+										<a href="/cvlappl/CvlapplAgentInfo.pt" title="출입국민원 대행기관 이용">출입국민원 대행기관 이용</a>
+									</li>
+									<li role="none">
+										<a href="/prefcard/PrefCardMain.pt" title="Immigration VIP Card</br>(Staff only)">Immigration VIP Card</br>(Staff only)</a>
+									</li>								
+									<li role="none">
+									<!-- 2021.03.15 민원신청 온라인 상륙허가 메뉴 황경희계장님 요청으로 주석 해제  -->
+										<a href="/online/Landing.pt">온라인 상륙허가</a>  
+									</li>
+									
+								</ul>
+							</li>
+							<li>
+								<a role="menuitem" href="javascript:void(0);" aria-expanded="false" aria-haspopup="true">Information Lookup</a>
+								<ul role="menu">
+									<li role="none">
+										<a role="menuitem" href="javascript:void(0);" aria-expanded="false" aria-haspopup="true">Enquiry submission result </a>
+										<ul role="menu">
+											<li role="none">
+												<a href="/mypage/MypgCvlapplPageR.pt" title="e-Application">e-Application</a>
+											</li>
+											<li role="none">
+												<a href="/mypage/MypgResvPageR.pt" title="Reserve Visit">Reserve Visit</a>
+											</li>
+											<li role="none">
+												<a target="_blank" href="https://www.visa.go.kr/openPage.do?MENU_ID=10301" title="Confirmation of Visa Issuance(Open new window)">Confirmation of Visa Issuance</a>
+											</li>
+											<li role="none">
+												<a href="/mypage/MypgCvlapplRfgPageR.pt">Refugee Appeal Application</a>
+											</li>
+											
+										</ul>
+									</li>
+									<li role="none">
+										<!-- <a href="javascript:;" title="기타 조회 서비스">기타 조회 서비스</a> -->
+										<a role="menuitem" href="javascript:void(0);" aria-expanded="false" aria-haspopup="true" >Other Services</a>
+										<ul role="menu">
+											<li role="none">
+												<a href="/gvrnsrch/GvrnSrchPageR.pt" title="Office Directory">Office Directory</a>
+											</li>
+											<li role="none">
+												<a href="/info/InfoFrnRegIdChkIdentityPageR.pt" title="Check Registration Card Validity" >Check Registration Card Validity</a>
+											</li>
+											<li role="none">
+												<a href="/info/InfoFrnReportLostPageR.pt" title="Report loss of residence card (cancel report)" >Report loss of residence card (cancel report)</a>
+											</li>
+											
+											<li role="none">
+												<a href="/info/InfoFrnJobIdentityPageR.pt" title="Eligibility check for foreign employment">Eligibility check for foreign employment</a>
+											</li>
+											<li role="none">
+												<a href="/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=208" title="Registered Agencies for Civil Petitions">Registered Agencies for Civil Petitions</a>
+											</li>
+											<li role="none">
+												<a href="/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=365&page=1" title="Medical Institutions Designated by MOJ">Medical Institutions Designated by MOJ</a>
+											</li>
+											
+											<li role="none">
+												<a href="/info/CheckExprYmdByPassNoR.pt" title="Expiry Date check">Expiry Date check</a>
+											</li>
+											
+											<li role="none">
+												<a href="/info/BabySitterIdentityPageR.pt" title="Search Qualified Foreign Babysitter">Search Qualified Foreign Babysitter</a>
+											</li>
+											
+											<li role="none">
+												<a href="/info/OtherMyCvlapplPageR.pt" title="Search Integrated Report of Change in Employment">Search Integrated Report of Change in Employment</a>
+											</li>
+											<li role="none">
+												<a href="/info/PermFormIssCnfrmR.pt" title="Confirm e-Application Certificate Issuance">Confirm e-Application Certificate Issuance</a>
+											</li>
+											
+											<li role="none">
+												<a href="/info/ProhibitionSearchIdentityPageR.pt" title="Prohibition Departure<br>(Korean only)" >Prohibition Departure<br>(Korean only)</a>
+											</li>
+											
+											<li role="none">
+												<a href="/info/CvlapplNltR.pt" title="국적심사 진행상황 조회">국적심사 진행상황 조회</a>
+											</li>
+											
+										</ul>
+									</li>
+								</ul>
+							</li>
+							
+							<li>
+								<a role="menuitem" href="javascript:void(0);" aria-expanded="false" aria-haspopup="true">Smart Entry Service</a>
+								<ul role="menu">
+									<li role="none">
+										<a role="menuitem" href="javascript:void(0);" aria-expanded="false" aria-haspopup="true" title="SES Information">SES Information</a>
+										<ul>
+											<li role="none">
+												<a href="/ses/SesInfoR.pt" title="Smart Entry Service">Smart Entry Service</a>
+											</li>
+											<li role="none">
+												<a href="/ses/SesObjectR.pt" title="Eligibility">Eligibility</a>
+											</li>
+											<li role="none">
+												<a href="/ses/SesUseStepR.pt" title="How to use SES Auto-gate">How to use SES Auto-gate</a>
+											</li>
+											<li role="none">
+												<a href="/ses/SesCenterR.pt" title="SES Center and Location" >SES Center and Location</a>
+											</li>
+										</ul>
+									</li>
+									<li>
+										<a role="menuitem" href="javascript:void(0);" aria-expanded="false" aria-haspopup="true" >Mutual Use</a>
+										<ul role="menu">
+											<li role="none">
+												<a href="/ses/GeApplInfoR.pt" title="Korea·US">Korea·US(SeS-GE)</a>
+											</li>
+											<li role="none">
+												<a href="/ses/sesecn/EcnApplInfoR.pt" title="SES/e-Channel">SES/e-Channel</a>
+											</li>
+											<li role="none">
+												<a href="/ses/sesapc/ApcApplInfoR.pt" title="SES-APC">SES-APC</a>
+											</li>
+											<li role="none">
+												<a href="/ses/sesegt/EgtApplInfoR.pt" title="SES/e-Gate">SES/e-Gate</a>
+											</li>
+											<li role="none">
+												<a href="/ses/seseyp/EypApplInfoR.pt" title="SES-EasyPASS">SES-EasyPASS</a>
+											</li>
+										</ul>
+									</li>
+									
+								</ul>
+							</li>
+							
+							<li>
+								<a role="menuitem" href="javascript:void(0);" aria-expanded="false" aria-haspopup="true">Information sharing corner</a>
+								<ul role="menu">
+									<li role="none">
+										<a href="/info/NavigatorGuide.pt" title="VISA NAVIGATOR<br>(Customized Stay Guide)" >VISA NAVIGATOR<br>(Customized Stay Guide)</a>
+									</li>
+									
+									<li role="none">
+										<a href="/info/InfoDatail.pt?CAT_SEQ=7215&PARENT_ID=1585" title="동포 맞춤형 길라잡이" >동포 맞춤형 길라잡이</a>
+									</li>
+									
+									
+									<li role="none">
+										<a href="/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1" title="Information Manual by Status of Stay
+" >Information Manual by Status of Stay
+</a>
+									</li>
+									
+									<li role="none">
+										<a target="_blank" title="Living in Korea(Open new window)" href="http://korea.net" >Living in Korea</a>
+									</li>
+									<li role="none">
+									
+										<a href="/info/InfoMain.pt" title="Immigration/Stay Guide">Immigration/Stay Guide</a>
+									
+									
+									</li>
+									<li role="none">
+										<a href="/info/InfoDatail.pt?CAT_SEQ=2026&PARENT_ID=147" title="Nationality/Naturalization Guide" >Nationality/Naturalization Guide</a>
+									</li>
+									<li role="none">
+										<a target="_blank" title="Social Integration(Open new window)" href="http://www.socinet.go.kr" >Social Integration</a>
+									</li>
+									
+									<li role="none">
+										<a href="/info/InfoSkilMainR.pt" title="Technology-based Start-Up Immigration" >Technology-based Start-Up Immigration</a>
+									</li>
+									
+									<li role="none">
+										<a target="_blank" title="Immigrant Investor(Open new window)" href="http://www.visa.go.kr">Immigrant Investor</a>
+									</li>
+									<li role="none">
+										<a target="_blank" title="Investment(Open new window)" href="http://www.investkorea.org">Investment</a>
+									</li>
+									<li role="none">
+										<a target="_blank" title="Employment Support(Open new window)" href="http://www.eps.go.kr">Employment Support</a>
+									</li>
+									
+									<li role="none">
+										<a href="/guide/LawLink.pt" title="Immigration Laws and Regulations" >Immigration Laws and Regulations</a>
+									</li>
+									<li role="none">
+										<a href="https://hikorea.go.kr/bix5/shares/4b2e1e226e5ae81abafa859bbf63fa91" target="_blank"  title="빅데이터 분석·시각화" >빅데이터 분석·시각화</a>
+									</li>
+									
+									<li role="none">
+										<a target="_blank" title="Employment Visa(E-7) Guide(Open new window)" href="http://www.immigration.go.kr/sites/immigration/file/e7guide.html">Employment Visa(E-7) Guide</a>
+									</li>
+								</ul>
+							</li>
+							<li role="none">
+								<a role="menuitem" href="javascript:void(0);" aria-expanded="false" aria-haspopup="true">News & Announcements</a>
+								<ul role="menu">
+									<li role="none">
+										<a href="/board/BoardListR.pt?BBS_GB_CD=BS10&BBS_SEQ=2" title="Notice" >Notice</a>
+									</li>
+									<li role="none">
+										<a target="_blank" title="Press release(Open new window)" href="http://www.immigration.go.kr/immigration/1502/subview.do" >Press release</a>
+									</li>
+									<li role="none">
+										<a target="_blank" title="Data Library(Open new window)" href="http://www.immigration.go.kr/immigration/1569/subview.do" >Data Library</a>
+									</li>
+									<li role="none">
+										<a href="/board/BoardListR.pt?BBS_GB_CD=BS10&BBS_SEQ=41" title="Application form" >Application form</a>
+									</li>
+									<li role="none">
+										<a target="_blank" title="Newsletter (Open new window)" href="http://www.immigration.go.kr/immigration/1477/subview.do" >Newsletter </a>
+									</li>									
+																
+								
+								</ul>
+							</li>
+						</ul>
+						</nav>
+					</div>
+				</div>
+				
+				<div class="textbox_sub">
+					<div class="row_top">HiKorea</div>
+					<!-- 1depth 에 따라 text 내용 구분
+					민원신청 -->
+					<div class="row_bottom">provides convenient online application services.</div>
+					
+				</div>
+				
+				
+			</div>
+		</div>
+	</div>
+	<!-- //header -->
+	<!-- //header -->
+	<!-- container -->
+	<div id="container">
+		<div class="inner">
+			<!-- side -->
+			
+			<div id="side">
+				<div class="lnb">
+<h1 class="box_sz_bd"><span >News & Announcements</span></h1>
+<ul class="list_lnb">
+<li class="active">
+<a href="/board/BoardNtcListR.pt" ><span style='font-size:16px'>Notice</span></a>
+</li>
+<li class="main_li_seq201">
+<a target='_BLANK' title='새창열림' href="http://www.immigration.go.kr/immigration/1502/subview.do" ><span style='font-size:16px'>Press release</span></a>
+</li>
+<li class="main_li_seq202">
+<a target='_BLANK' title='새창열림' href="http://www.immigration.go.kr/immigration/1569/subview.do" ><span style='font-size:16px'>Data Library</span></a>
+</li>
+<li class="main_li_seq5169">
+<a href="/board/BoardApplicationListR.pt" ><span style='font-size:16px'>Application form</span></a>
+</li>
+<li class="main_li_seq203">
+<a target='_BLANK' title='새창열림' href="http://www.immigration.go.kr/immigration/1477/subview.do" ><span style='font-size:16px'>Newsletter </span></a>
+</li>
+</ul>
+</div>
+</div>
+
+			<!-- //side -->
+			<!-- content -->
+			<div id="content">
+				<div class="section_title">
+					<div class="location_bar">
+						<div class="location">
+							<span><a  title="null" class="home">null</a></span> <span><a href="/board/BoardListR.pt" title="News & Announcements">News & Announcements</a></span> <span><a href="/board/BoardNtcListR.pt" title="Notice" class="current">Notice</a></span> 
+						</div>
+					</div>
+					<h1>Notice</h1>
+				</div>
+				<div class="section_content">
+					<!-- content box -->
+					<div class="grp_content">
+						<form name="updateForm" id="updateForm" method="post">
+							<!--List Start -->
+							<input type="hidden" name="page" id="page" value="1"/>
+							<input type="hidden" name="BBS_SEQ" id="BBS_SEQ" value="2"/>
+							<input type="hidden" name="BBS_GB_CD" id="BBS_GB_CD" value="BS10"/>
+							<input type="hidden" name="NTCCTT_SEQ" id="NTCCTT_SEQ" value="1531"/>
+							
+								<input type="hidden" name="apndList" id="apndList" value="[]"/>
+							
+							
+							<table class="grid">							
+								<caption>
+									<strong>Notice 상세보기</strong>
+								</caption>
+								<colgroup>
+									<col style="width:20%;">
+									<col style="width:80%;">
+								</colgroup>
+								<tbody>
+									
+										
+										<input type="hidden" name="BBS_SEQ_GB_CD0" id="BBS_SEQ_GB_CD0" value="HIKOREA"/>
+										<tr>
+											<th scope="row">Subject</th>
+											<td>Notice and Apology Regarding a Possible Personal Information Leak</td>
+										</tr>
+										<tr>
+											<th scope="row">Name</th>
+											<td>HiKorea</td>
+										</tr>								
+										
+										
+											<tr>
+												<th scope="row">Type</th>
+												<td>HIKOREA</td>
+											</tr>
+										
+										
+											<tr style="display:none">
+												<th scope="row">Email address</th>
+												<td></td>
+											</tr>
+											<tr style="display:none">
+												<th scope="row">Homepage</th>
+												<td></td>
+											</tr>								
+											<tr>
+												<th scope="row" class="tdLabel">Attachment</th>
+												<td>
+													 
+												</td>
+											</tr>
+											<tr>
+												<td colspan="2"> <p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>First of all, we sincerely apologize for the concern caused to all users of the Ministry of Justice's HiKOREA service.</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-size:= 2pt;=>&nbsp;</p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>A possible leak of personal information has been identified in the HiKOREA system managed and operated by our organization. In accordance with Article 34(2) of the Personal Information Protection Act, we hereby inform you of the relevant facts and of measures to prevent damage.</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=>&nbsp;</p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=>    </p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-weight:= bold;= font-size:= 12pt;=><b>1. Date, Time and Circumstances of the Suspected Leak</b></span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-weight:= bold;=font-size:= 6pt;=>    </p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-weight:= bold;= font-size:= 12pt;=>- Date and time: </span><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>Around 11:35 (KST), December 14, 2026</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -13.9pt;=font-family:= 함초롬돋움;=font-weight:= bold;=font-size:= 13pt;=>- Circumstances: </span><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -13.9pt;=font-family:= 함초롬돋움;=font-size:= 13pt;=>Unauthorized external access to the HiKOREA system was confirmed as a result of an abnormal access attack.</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-weight:= bold;=font-size:= 6pt;=>    </p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt=8.6pt= 8pt=56.1pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=0pt;= color:=rgb(0,= 0,=0);= line-height:=150%;= text-indent:=-23.6pt;=> <span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>※ </span><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>We are currently conducting further investigation, together with the relevant authorities, into the circumstances and cause of the suspected leak.</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-size:= 6pt;=>    </p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=>&nbsp;</p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-weight:= bold;= font-size:= 12pt;=><b>2. Personal Information Items That May Have Been Leaked</b></span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-size:= 5pt;=>    </p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>Passport number, Nationality, Date of birth, Status of stay, Expiry date of stay (5 items in total)</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-size:= 6pt;=>&nbsp;</p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt=8.6pt= 43.8pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= 0pt;=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=text-indent:= -17.5pt;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>※ </span><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>The items above are those identified to date as possibly leaked. We will provide further notice once it is confirmed whether a leak has occurred.</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-size:= 6pt;=>    </p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 5pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><b>&nbsp;</b></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 5pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-weight:= bold;= font-size:= 12pt;=><b>3. Response Measures Taken by the Ministry of Justice</b></span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 5pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-weight:= bold;=font-size:= 5pt;=>    </p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>Immediately upon becoming aware of the suspected personal information leak, we have been taking the following measures to prevent further damage:</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=>&nbsp;</p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -13.2pt;=font-family:= 함초롬돋움;=font-weight:= bold;=font-size:= 13pt;=>- Emergency security measures: </span><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -13.2pt;=font-family:= 함초롬돋움;=font-size:= 13pt;=>Blocking of unauthorized external access, inspection and remediation of related security vulnerabilities, and an emergency security inspection of the entire system</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-weight:= bold;= font-size:= 12pt;=>- Incident investigation: </span><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>Investigation into the circumstances and scope of the suspected leak, and checking for the possibility of additional leaks</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -12.4pt;=font-family:= 함초롬돋움;=font-weight:= bold;=font-size:= 13pt;=>- Report to relevant authorities: </span><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -12.4pt;=font-family:= 함초롬돋움;=font-size:= 13pt;=>The matter has been reported to the Personal Information Protection Commission</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-weight:= bold;= font-size:= 12pt;=>- Prevention of recurrence: </span><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>Review of the information system security framework and strengthened management and supervision of personal information protection</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= text-align:=justify;= vertical-align:=baseline;= color:=rgb(0,= 0,=0);= line-height:=150%;= letter-spacing:=-0.2pt;=>    </p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=>&nbsp;</p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-weight:= bold;= font-size:= 12pt;=><b>4. Measures You Can Take to Prevent Secondary Damage</b></span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-weight:= bold;=font-size:= 5pt;=>    </p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>The personal information that may have been leaked could be misused for secondary damage such as smishing, voice phishing, and impersonation calls or emails. Please take note of the following:</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0px;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= 0pt;=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=>&nbsp;</p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0px;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= 0pt;=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -26.3pt;=font-family:= 함초롬돋움;=font-size:= 13pt;=>(1)&nbsp;</span><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -26.3pt;=font-family:= 함초롬돋움;=font-size:= 13pt;=>Do not click on links (URLs) or open attachments contained in text messages or emails from unknown or suspicious sources.&nbsp;</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0px;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= 0pt;=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -26.3pt;=font-family:= 함초롬돋움;=font-size:= 13pt;=>(2)</span>&nbsp;<span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -26pt;=font-family:= 함초롬돋움;=font-size:= 13pt;=>Beware of anyone impersonating the Korea Immigration Service of the Ministry of Justice or the Seoul Immigration Office and requesting personal information, financial information, passwords or money.</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0px;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= 0pt;=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -26pt;=font-family:= 함초롬돋움;=font-size:= 13pt;=>(3)&nbsp;</span><span style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=text-indent:= -26pt;=font-family:= 함초롬돋움;=font-size:= 13pt;=>If you receive a suspicious call or text message, please verify its authenticity through the contact details or email address posted on the official website of the organization concerned.</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt=8.6pt= 60.8pt;=text-align:= justify;=vertical-align:= baseline;=color:= rgb(0,=0,= 0);=line-height:= 150%;=text-indent:= -26pt;=letter-spacing:= -0.5pt;=font-weight:= bold;=font-size:= 6pt;=>    </p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>If you find any indication that your personal information has been stolen or your identity has been used fraudulently, please report it to the relevant authorities immediately.</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=>&nbsp;</p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-size:= 6pt;=>    </p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-weight:= bold;= font-size:= 12pt;=><b>5. Contacts for Damage Reports and Inquiries</b></span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=color:= rgb(0,=0,= 0);=line-height:= 150%;=font-size:= 13pt;=>    </p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>For inquiries about damage relief procedures or any other matters, please contact the department below. We will do our utmost to guide and support you.</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>- Responsible department: Immigration Contact Center, Ministry of Justice</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>- Call center number: 1345 (from overseas: +82-2-1345)</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>- Personal information infringement reports and counseling: 118, no area code required (privacy.kisa.or.kr)</span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>- Personal Information Dispute Mediation Committee: 1833-6972 (www.kopico.go.kr)</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 140%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>- Secondary damage prevention lookup service: “Find My Leaked Information” (kidc.eprivacy.go.kr)</span></p><p class=2 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= 0pt;=font-size:= 13pt;=color:= rgb(0,=0,= 0);=line-height:= 140%;=text-indent:=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>- Identity verification history lookup and website account deletion requests (privacy.go.kr)</span></p><p class=2 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= 0pt;=font-size:= 13pt;=color:= rgb(0,=0,= 0);=line-height:= 140%;=text-indent:=>&nbsp;</p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=letter-spacing:= color:=rgb(0,= 0,=0);= line-height:=150%;=>    </p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-size:= 12pt;=>We once again sincerely apologize for the concern this possible leak of your valuable personal information has caused you. We solemnly promise to comprehensively review and strengthen our technical and administrative security measures so that such an incident never happens again.</span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=>&nbsp;</p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8.9pt;=text-align:= justify;=vertical-align:= baseline;=color:= rgb(0,=0,= 0);=line-height:= 150%;=letter-spacing:= -0.4pt;=font-weight:= bold;=font-size:= 7pt;=>    </p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-weight:= bold;= font-size:= 12pt;=><b>December 15, 2026</b></span></p><p class=1 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 0pt;=margin:= 0pt=8.6pt= 8pt=8.9pt;= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=line-height:= 150%;=><span style=font-family: 맑은= 고딕;= letter-spacing:= 0pt;= font-weight:= bold;= font-size:= 12pt;=><b>Seoul Immigration Office, Ministry of Justice</b></span></p><p class=0 style=font-family: 맑은= 고딕;= font-size:= 12pt;= 160%;=margin:= 0pt;=text-indent:= text-align:=justify;= vertical-align:=baseline;= letter-spacing:=font-size:= 10pt;=color:= rgb(0,=0,= 0);=>    </p><div id=hwpEditorBoardContent class=hwp_editor_board_content data-hjsonver=1.0 data-jsonlen=41036></div><p style=font-family: 맑은= 고딕;= font-size:= 12pt;=>&nbsp;</p> </td>
+											</tr>
+										
+									
+								</tbody>
+							</table>
+						</form>
+					</div>
+					<!--List End -->
+					<!-- button -->
+					<div class="grp_button">
+						<button id="boardListR" type="button" class="btn_blue">List</button>
+						<button id="goPrint" class="btn_blue" type="button" >Print</button>
+						
+							
+						
+					</div>
+					<!-- button -->	
+				</div>
+			</div>
+		</div>
+		<form name="fileDownForm" id="fileDownForm">
+			<input type="hidden" name="apndFilePath" id="apndFilePath" value=""/>
+			<input type="hidden" name="fileId" id="fileId" value=""/>
+			<input type="hidden" name="oriFileNm" id="oriFileNm" value=""/>
+			<input type="hidden" name="downloadUrl" />
+		</form>
+	</div>
+
+ 
+	<p id="btn_go_top"><a href="#" aria-label="문서 처음으로 이동,TOP">TOP</a></p>
+	<div id="footer">
+		<div class="list_footer_menu">
+			<div class="inner">
+				<div>
+					<a href="/guide/UsrInfoPttPlcyR.pt"><span style="color: #0619a0;"><b><u>Privacy policy</u></b></span></a>
+				</div>
+				
+				<div>
+					<a href="/guide/WebAccessGuide.pt">Web accessibility policy</a>
+				</div>
+				
+				<div>
+					<a href="http://152.99.88.171" target="_blank" title="Open new window">Remote access</a>
+				</div>
+				<div>
+					<a href="javascript:;">Related websites</a>
+				</div>
+				<div>
+					<a href="javascript:;">Local/provincial government</a>
+				</div>
+			</div>
+		</div>
+		<div class="information">
+			<div class="inner">
+				<div class="main_logo">
+					<img src="/common/images/ptg/common/moj_logo.png" alt="태극 문양" style="margin-top: -16px;">
+					<span class="number">1345</span>
+				</div>
+				<div>
+					
+						<span class="address">(13809) 경기도 과천시 관문로 47 정부과천청사 (1동)</span>
+					
+					
+					
+				</div>
+				<div class="contact">
+					<div class="fl">
+						<span class="info">The 1345 Immigration Contact Center  : 1345 (Mon–Fri 09:00–22:00, excluding public holidays, Call Charge)</span>
+						<div class="link_sns">
+							<a href="http://www.facebook.com/immigration.kr" target="_blank" class="facebook" title="Open new window">
+								<span class="blind">Facebook</span>
+							</a>
+						</div>
+					</div>
+					<div class="fr">
+						<div class="combo download_viewer">
+							<div class="selected">
+								<a href="#this" class="acrobat" title="다운로드 목록 열기">다운로드</a>
+							</div>
+							<div class="expand">
+								<a href="http://get.adobe.com/kr/reader/" class="acrobat" title="새창열림 " target="_blank">Download Acrobat</a>
+								<a href="http://www.microsoft.com/downloads/ko-kr/details.aspx?FamilyID=1cd6acf9-ce06-4e1c-8dcf-f33f669dbc3a&amp;DisplayLang=ko" class="excel" title="새창열림" target="_blank">Download Excel</a>
+								<a href="http://www.hancom.co.kr/downLoad.downPU.do?mcd=001" class="hangeul" title="새창열림" target="_blank">Download Hangeul</a>
+								<a href="ttp://www.microsoft.com/downloads/ko-kr/details.aspx?FamilyID=3657ce88-7cfa-457a-9aec-f4f827f20cac&amp;DisplayLang=ko" class="word" title="새창열림" target="_blank">Download Word</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="contact">
+					<div class="fl">
+						<span>(Overseas inquiry) +82-2-1345, +82-2-6908-1345~6</span>
+						
+						<span class="fax_number">(FAX민원) 1577-1346</span>
+						
+						
+						
+					</div>
+				</div>
+				<div class="copyright">
+					<span>Copyright ⓒ 2020 HI KOREA. All rights Reserved.</span>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	
+<!-- <script type="text/javascript" src="/TouchEn/nxKey/js/TouchEnNx.js"></script> -->	
+<form style="display: none" name="frmCmmAuth" id="frmCmmAuth" method="post" action="/"></form>
+</div>
+</body>
+</html>
+

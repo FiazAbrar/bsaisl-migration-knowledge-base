@@ -1,0 +1,21 @@
+guide,question,answered,fact ids
+saudi-arabia,Does a paper complaint get a receipt or complaint number?,half,"dalal-scams MR0010, MR0011, MR0093 (OKUP: every complainant had an acknowledgement; no one says what number it carries)"
+saudi-arabia,How do you follow up a paper complaint?,half,"dalal-scams MR0010 (91% had to ask again and again, in person); PV0012 for the online one"
+saudi-arabia,"Has any family recovered visa money from a relative through BRAC's arbitration, a village court, a police case or BMET?",half,"dalal-scams MR0017 (WARBE: Tk 1.5 lakh at most, not only relatives); nobody found who got it from a relative"
+saudi-arabia,"If so, how much did they recover and how long did it take?",half,"dalal-scams MR0005, MR0006, MR0014, MR0017"
+saudi-arabia,How long does the local administration take to act?,no,
+singapore,"Where does a cheated worker file a criminal case under the 2013 Act (the local police station, a court or BMET), and has any Singapore broker been convicted under it?",half,"dalal-scams S0169, MR0032, MR0097, MR0025 (where: police station or magistrate; no conviction found)"
+dalal-scams,"How does a cheated worker bring a complaint to the union or upazila grievance committee, and which ones actually meet?",half,"MR0036-MR0042, MR0095-MR0098, MR0103-MR0107 (the village court, which is a court in law; nothing found on the committees)"
+dalal-scams,"Does WARBE Development Foundation mediate refunds for walk-in complainants, and at which offices?",half,"MR0017, MR0018 (two sources disagree)"
+dalal-scams,"Does BRAC's Migration Welfare Centre take walk-in fraud cases, and at which addresses?",no,
+dalal-scams,"Which CID or police anti-trafficking unit phone number takes complaints directly from families, and does it answer?",no,
+dalal-scams,"How does a worker whose passport was seized in a BMET raid claim it back from BMET's custody, and at which office?",half,"MR0077, MR0082 (a written complaint; the desk is not known)"
+dalal-scams,"What is the address of the Ministry's open complaint email announced in October 2026, and is it live?",half,"MR0100 (minister.expat@gmail.com, since September 2026; we can't tell if it is the one announced in October)"
+faq,"What is the number of the law ministry's legal-help hotline for migrants, and have the migrants' courts opened?",yes,"faq MR0003, MR0005, MR0006 (16699, +8809612316699; the courts are still a draft)"
+malaysia,What has happened to those stranded on 31 May 2024 who got neither a refund nor a flight?,no,
+cambodia,"Has any Bangladeshi trafficked into a Cambodian compound got money back from an agency through a BMET complaint, or compensation through the courts?",no,
+kyrgyzstan,"Did any of the 180 returnees of September 2025 get wages or compensation, or file a case against the agencies or brokers who sent them?",no,
+united-arab-emirates,"Can a complaint against a recruiting agency be filed with BMET online, and which form does it use?",yes,dalal-scams PV0001-PV0012 (from the portal pass)
+italy,Under which law (the Prevention and Suppression of Human Trafficking Act 2012 or the Overseas Employment and Migrants Act 2013) and at which court should a family file?,half,"dalal-scams VS0009, S0169 (held for ransom: the 2026 trafficking act, police station or tribunal)"
+malaysia,"Which court and case type does a worker use against an agency or broker?",yes,"dalal-scams S0169, MR0025, MR0036, MR0103, MR0046"
+malaysia,"Where does a worker file at the village court?",yes,"malaysia MR0001; dalal-scams MR0041"

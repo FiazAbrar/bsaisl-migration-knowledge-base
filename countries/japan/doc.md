@@ -24,7 +24,7 @@ Yes, but few go: BMET (the Bureau of Manpower, Employment and Training) cleared 
 
 ### What it really costs
 
-The tests, VFS charge and BMET fees come to about Tk 14,000 to 17,000; a BMET training-centre principal said in June 2026 that the government-approved total is Tk 148,500 [R0191, R0192, R0194, R0283, R0036, R0033, R0038, R0037, C0119]. People in videos from 2025 and 2026 speak of Tk 5 to 11 lakh for work visas and at most Tk 12 to 14 lakh for the student road; few of them paid it themselves (see What people who went say) [YT0001, YT0002, YT0003, YT0004, YT0005, YT0006]. In 2019 RAB (the Rapid Action Battalion) said an unauthorised agency took Tk 8 lakh a person [C0146]. Pay agencies only by bank, into their own account, and keep receipts [R0046].
+The tests, VFS charge and BMET fees come to about Tk 14,000 to 17,000; a BMET training-centre principal said in June 2026 that the government-approved total is Tk 148,500 [R0191, R0192, R0194, R0283, R0036, R0033, R0038, R0037, C0119]. Four channels, in videos from 2025 and 2026 (Japan Bangladesh Vlog, Medul From Zero, Real Japan Experience and Abdexplores), speak of Tk 5 to 11 lakh for work visas and at most Tk 12 to 14 lakh for the student road; few of them paid it themselves (see What people who went say) [YT0001, YT0002, YT0003, YT0004, YT0005, YT0006]. In 2019 RAB (the Rapid Action Battalion) said an unauthorised agency took Tk 8 lakh a person [C0146]. Pay agencies only by bank, into their own account, and keep receipts [R0046].
 
 ### Three scams to watch for
 
@@ -253,13 +253,13 @@ The problems Bangladeshis meet are paying brokers for jobs that do not exist, in
 
 This comes from 21 YouTube videos on 15 channels, January 2024 to November 2026. Seven people tell their own story: six came as students, one works in a care house. The rest are presenters and sellers. No technical intern or SSW worker here tells us their own pay, and nobody who was sent home speaks. It can't show how often things happen.
 
-"The agency owner" is one man in Japan with two Japanese centres in Bangladesh. He sells the student road and work-visa courses, and still warns against borrowing for the student road.
+"The agency owner" is one Bangladeshi in Japan, who runs the channel Japan Bangladesh Vlog (videos of September and October 2026) and has two Japanese centres in Bangladesh. He sells the student road and work-visa courses, and still warns against borrowing for the student road.
 
 **What it costs now**
 
-- **Student:** at most Tk 12 to 14 lakh with the first year's fees, say two men in one video (April 2026) [YT0006]. The agency owner's own charge is Tk 80,000, after the visa [YT0007].
-- **Technical intern:** a new intern told the agency owner he had spent Tk 5 lakh in all [YT0001]. A presenter says Tk 7 to 10 lakh [YT0004]. The agency owner has heard of Tk 11 lakh [YT0002]. The government's 2019 rule for interns was no cost at all [C0129].
-- **SSW:** Tk 5 to 7 lakh, says an engineer in Japan (2025); at least Tk 6 to 7 lakh, says the agency owner [YT0005, YT0003]. Neither man paid it himself.
+- **Student:** at most Tk 12 to 14 lakh with the first year's fees, say two Bangladeshis who came as students about four years ago (Abdexplores, April 2026) [YT0006]. The agency owner's own charge is Tk 80,000, after the visa [YT0007].
+- **Technical intern:** a new intern told the agency owner he had spent Tk 5 lakh in all [YT0001]. The presenter of Medul From Zero says Tk 7 to 10 lakh (June 2026) [YT0004]. The agency owner has heard of Tk 11 lakh [YT0002]. The government's 2019 rule for interns was no cost at all [C0129].
+- **SSW:** Tk 5 to 7 lakh, says an engineer in Japan who makes videos (Real Japan Experience, July 2025); at least Tk 6 to 7 lakh, says the agency owner [YT0005, YT0003]. Neither man paid it himself.
 
 In June 2026 the head of a government training centre gave Tk 1,48,500 as the approved cost for workers [C0119]. If you are asked for more, don't pay until BMET has checked it.
 
@@ -271,11 +271,11 @@ In June 2026 the head of a government training centre gave Tk 1,48,500 as the ap
 
 **What students found**
 
-It can go well. One man came in 2018 after a polytechnic diploma, studied Japanese and then cars, and now works for a car company [YT0051, YT0052]. Fees and rules were different then. After HSC, expect at least four years of study, says the agency owner [YT0063].
+It can go well. A Bangladeshi (Tanbeers Tabi, February 2024) came in 2018 after a polytechnic diploma, studied Japanese and then cars, and now works for a car company [YT0051, YT0052]. Fees and rules were different then. After HSC, expect at least four years of study, says the agency owner [YT0063].
 
-Some find work within a month, but many need three or four, he says [YT0014]. With N5 you can do almost nothing, says one who came to Osaka [YT0029]. New workers don't get the full 28 hours: one earned ¥50,000 in his first month and paid ¥35,000 rent [YT0028, YT0026, YT0027].
+Some find work within a month, but many need three or four, the agency owner says [YT0014]. With N5 you can do almost nothing, says a language student in Osaka (Moazz in japan, January 2024) [YT0029]. New workers don't get the full 28 hours: a new student in a restaurant (Resist Mahedi, August 2025) earned ¥50,000 in his first month and paid ¥35,000 rent [YT0028, YT0026, YT0027].
 
-The full 28 hours by day pays ¥115,000 to 140,000 a month, says the agency owner [YT0016, YT0017]. A student there since 2023 says ¥130,000 to 150,000 [YT0024]. Living in a shared room costs ¥50,000 to 70,000 [YT0018, YT0023].
+The full 28 hours by day pays ¥115,000 to 140,000 a month, says the agency owner [YT0016, YT0017]. Mahabub, a student there since 2023, says (Mahabub IN Japan, June 2025) ¥130,000 to 150,000 [YT0024]. Living in a shared room costs ¥50,000 to 70,000 [YT0018, YT0023].
 
 **A student's first year** (¥1,000 is about Tk 782 [KA0001]; the months of work are our guess)
 
@@ -286,7 +286,7 @@ The full 28 hours by day pays ¥115,000 to 140,000 a month, says the agency owne
 | Second year's fee [YT0020] | ¥750,000 | ¥750,000 | ¥800,000 |
 | Short | ¥100,000 (Tk 78,000) | ¥520,000 (Tk 4.1 lakh) | ¥750,000 (Tk 5.9 lakh) |
 
-Most of these figures come from one man, the agency owner. Health insurance and setting up a room are not counted, so the real gap is bigger. The student there since 2023 is more hopeful, but he counts no months without work.
+Most of these figures come from one man, the agency owner. Health insurance and setting up a room are not counted, so the real gap is bigger. Mahabub, the student there since 2023, is more hopeful, but he counts no months without work.
 
 After language school it gets harder. A vocational college costs about ¥1,300,000 in the first year [V0121]. Twelve months at ¥130,000, less your living, leaves about ¥780,000. You would be about ¥520,000 (Tk 4.1 lakh) short again.
 
@@ -308,7 +308,7 @@ Then the fee is lost and the debt stays. If your sum only works with more hours,
 
 **What interns keep**
 
-**This sum rests on one man's talk with four or five interns, and on prices told second-hand. Use it to test your own numbers, not as what will happen.** The interns told him in 2025 that they save ¥50,000 to 80,000 a month [YT0035].
+**This sum rests on one engineer's talk with four or five interns (Real Japan Experience, May 2025), and on prices told second-hand. Use it to test your own numbers, not as what will happen.** The interns told him that they save ¥50,000 to 80,000 a month [YT0035].
 
 | | Goes well | Goes badly |
 |---|---|---|
@@ -321,7 +321,7 @@ You may save little for the first six months to a year, says the agency owner [Y
 
 Check the pay you are offered: 160 hours at the lowest minimum wage is about ¥174,000 before deductions [C0094].
 
-**The intern road is closing.** A new intern can still come only if the company applies for the training plan by 31 March 2027 and the training starts by 30 June 2027 [YT0074]. The COE alone takes four to five months after the contract, says a presenter [YT0078]. If someone sells you an intern place now, ask for proof that the plan has been filed before you pay. If you are only starting Japanese, plan for SSW or the new system, ESD, where fees to the sending organisation may not pass two months' basic pay [R0119, C0074].
+**The intern road is closing.** A new intern can still come only if the company applies for the training plan by 31 March 2027 and the training starts by 30 June 2027 [YT0074]. The COE alone takes four to five months after the contract, says the presenter of Medul From Zero (June 2026) [YT0078]. If someone sells you an intern place now, ask for proof that the plan has been filed before you pay. If you are only starting Japanese, plan for SSW or the new system, ESD, where fees to the sending organisation may not pass two months' basic pay [R0119, C0074].
 
 **What decides it**
 
@@ -336,11 +336,11 @@ A worker road has no school fee and allows full-time work. But you first study f
    - The restaurant test for SSW (i) is not being held in any country, and no date is set for either to start again [YT0066, YT0067].
    - If you applied before 13 April, you aren't refused, but you may wait long. On 10 December 2026 Japan was at those received by 4 March [YT0069].
    - If you already hold SSW for restaurant work, you can renew and change to another restaurant [YT0071, YT0072].
-2. **Don't hand over your passport, certificates or money for an interview.** Some agencies take them, with Tk 50,000, and no interview comes, says a man in Japan who follows the trade [YT0044].
-3. **Pay an SSW agency after the visa, not before.** The same man in Japan says money normally changes hands after the COE or the visa [YT0048]. A COE doesn't guarantee a visa [V0050]. If the agency wants money at the COE, first get the contract, the amount and the refund rule in writing. Pay by bank into the agency's own account and keep receipts [R0046].
-4. **Never use a made-up bank statement.** One man wrote in 2024 that he was asked Tk 30,000 for one [YT0008]. A teacher in Japan said in November 2026 that seven students had just lost their visas over their papers; we couldn't check it [YT0010]. Japan can cancel your visa for it [V0127].
+2. **Don't hand over your passport, certificates or money for an interview.** Some agencies take them, with Tk 50,000, and no interview comes, says the man in Japan who runs Mirza no Nikki and follows the trade (March 2026) [YT0044].
+3. **Pay an SSW agency after the visa, not before.** The man who runs Mirza no Nikki says money normally changes hands after the COE or the visa [YT0048]. A COE doesn't guarantee a visa [V0050]. If the agency wants money at the COE, first get the contract, the amount and the refund rule in writing. Pay by bank into the agency's own account and keep receipts [R0046].
+4. **Never use a made-up bank statement.** A Bangladeshi wrote in 2024 that he was asked Tk 30,000 for one; the channel Just Bidyut read it out (October 2024) [YT0008]. Tanvir, who teaches Japanese in Japan, said in November 2026 (Tanvir Sensei) that seven students had just lost their visas over their papers; we couldn't check it [YT0010]. Japan can cancel your visa for it [V0127].
 5. **Student:** choose a fee of ¥700,000 to 750,000 a year [YT0020]. Carry living money for four months, about ¥280,000 (Tk 2.2 lakh). Have someone who can pay up to ¥520,000 (Tk 4.1 lakh) of the second year's fee without a loan.
-6. **Don't go on a tourist visa to work.** It is illegal [V0037]. A student tells of a young man who paid over Tk 15 lakh and is stuck [YT0049].
+6. **Don't go on a tourist visa to work.** It is illegal [V0037]. One of the two men on Abdexplores (April 2026) tells of a young man he knows who paid over Tk 15 lakh and is stuck [YT0049].
 
 **If you have already paid or gone**
 
@@ -430,7 +430,7 @@ Pay any agency only through the bank, into the agency's own account, and keep ev
    - linen supply (added in January 2026) [R0065, KB0005];
    - warehousing and resource circulation (added in January 2026; they start only once preparations are complete) [R0065, R0066, KB0003, KB0004].
 3. **Extra rules in some fields:** nursing care needs the Nursing Care Japanese Language Evaluation Test as well as JLPT N4 or JFT-Basic; taxi and bus drivers and train operators need JLPT N3 or higher [R0070, R0152, R0153].
-4. **Which tests are held in Bangladesh:** Bangladesh had November 2026 dates for JFT-Basic and the SSW (i) tests in long-term care, building cleaning, construction, automobile transportation and agriculture, and December dates for all of these tests except agriculture [R0146, R0147, R0148, R0149, R0208]. JFT-Basic runs again in Bangladesh from 1 December 2026 to 15 January 2027 [R0183]. For other fields, ISA says you can enter Japan on a Temporary Visitor (short-stay) visa and take the test there, or take it in another country that holds it [R0166]. You can't work on that visa, and a pass doesn't promise a job [V0037, R0184]. Sellers also offer test trips to other countries, such as Nepal, Vietnam, Pakistan or India, for Tk 1.5 to 3 lakh, says a man in Japan who follows the trade (March 2026) [YT0045].
+4. **Which tests are held in Bangladesh:** Bangladesh had November 2026 dates for JFT-Basic and the SSW (i) tests in long-term care, building cleaning, construction, automobile transportation and agriculture, and December dates for all of these tests except agriculture [R0146, R0147, R0148, R0149, R0208]. JFT-Basic runs again in Bangladesh from 1 December 2026 to 15 January 2027 [R0183]. For other fields, ISA says you can enter Japan on a Temporary Visitor (short-stay) visa and take the test there, or take it in another country that holds it [R0166]. You can't work on that visa, and a pass doesn't promise a job [V0037, R0184]. Sellers also offer test trips to other countries, such as Nepal, Vietnam, Pakistan or India, for Tk 1.5 to 3 lakh, says the man in Japan who runs Mirza no Nikki and follows the trade (March 2026) [YT0045].
 5. **What SSW (i) does not allow:** no side jobs, no family on SSW (i), and no move to a different field without passing that field's skills test [R0165, R0071, R0160, R0145].
 
 ### Step 2: Learn Japanese and pass JFT-Basic or JLPT N4
@@ -682,6 +682,8 @@ Under the Ministry's agreement with IM Japan (the International Manpower Develop
 1. **Japanese:** the Bangladesh Embassy in Tokyo says trainees need at least 160 hours of Japanese or JLPT N5 (N4 for caregivers), are 18 or older (18 to 35 preferred), and usually need no formal education [R0238].
 2. **Check the sending organisation** on OTIT's list of approved sending organisations for Bangladesh, which gives each one's OTIT number, RL number, address and contact person [R0210, R0215]. OTIT also lists organisations whose approval ended [R0215].
 3. **Watch for the state recruiter's calls.** BOESL, the state recruiting company, advertises its own intern recruitment, such as its September 2026 call for skilled women technical interns as nursing caregivers in Japan; its office and hotline are under Contacts (see In Bangladesh) [B0280, B0256, B0257].
+
+   That call was for one woman aged 18 to 35 with SSC, JLPT N4 or JFT-Basic and experience in the work, on a three-year contract at 8 hours a day and JPY 1,76,244 a month in all (about Tk 1,36,000). The company gives a room and both air fares; food, gas and electricity are yours [WN0001]. Applications closed on 10 September 2026 [WN0001]. You apply at brms.boesl.gov.bd, pay BOESL Tk 56,350 by pay order and file your own visa application at VFS [WN0002].
 
 > **Need to know**
 > - What did BOESL's September 2026 caregiver intern call require, what does BOESL charge, and how does a candidate apply?
@@ -1519,7 +1521,7 @@ ISA's April 2026 rules name the case of an employer forcing a student to work mo
 The law caps work at 28 hours a week, and the school reports breaches to immigration (see Part-time work) [V0089, V0107]. ISA asks for the sponsor's bank balance, how it was built up over a year, and their income, not the student's expected earnings (Step 3) [V0112, V0113].
 
 > **Need to know**
-> - What do Bangladeshi language students in Japan earn from 28 hours a week, shown by payslips? Two men in videos say ¥115,000 to 150,000 a month for full hours by day (see What people who went say) [YT0016, YT0017, YT0024].
+> - What do Bangladeshi language students in Japan earn from 28 hours a week, shown by payslips? An agency owner in Japan (Japan Bangladesh Vlog, October 2026) and a student there since 2023 (Mahabub IN Japan, June 2025) say ¥115,000 to 150,000 a month for full hours by day (see What people who went say) [YT0016, YT0017, YT0024].
 > - Which Dhaka agencies have been prosecuted for Japan student-visa fraud?
 
 ### After graduation: job-hunting visa
@@ -2085,7 +2087,7 @@ Students, people on visitor visas and others who went to Japan without BMET clea
 ### If you are injured or fall ill
 
 1. **In Japan,** claim workers' accident insurance (see If you are injured at work).
-2. **Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home and in special cases helps with hospital admission [B0191]. A free ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [B0192].
+2. **Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home and in special cases helps with hospital admission [B0191]. The Board's ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [B0192]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 3. **Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment; apply within 1 year of return with medical reports, prescriptions, a bank statement and copies of the passport and arrival stamp [B0189, B0190].
 
    > **Need to know**
@@ -2105,7 +2107,7 @@ Students, people on visitor visas and others who went to Japan without BMET clea
    > - What does it cost now to fly an embalmed body from Tokyo to Dhaka, and who pays in practice for a technical intern or SSW worker: the employer, the supervising organisation, the Embassy or WEWB?
    > - Where can a Muslim be buried in Japan, and at what cost?
 4. **The family in Bangladesh asks for help.** WEWB takes the family's choice (body home or burial in Japan) to the Embassy and follows the case, free [B0178, B0179]. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status and the death certificate; free, 7 working days [B0180]. Probash-Bondhu call centre: 16135, +8809610102030 from abroad [B0181].
-5. **At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free, collectable within 3 months [B0176, B0177]. Bring the deceased's passport copy, a heirship certificate from the local chairman or councillor, the NID of the wife, father or mother, the death certificate, the NOC (no-objection certificate), the original airway bill and BMET clearance or membership proof, if any [B0177]. A free ambulance is available on request [B0192].
+5. **At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free, collectable within 3 months [B0176, B0177]. Bring the deceased's passport copy, a heirship certificate from the local chairman or councillor, the NID of the wife, father or mother, the death certificate, the NOC (no-objection certificate), the original airway bill and BMET clearance or membership proof, if any [B0177]. The Board's ambulance is available on request [B0192]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 6. **The Tk 3 lakh grant.** WEWB pays the family Tk 3 lakh if the worker had clearance or membership and died in the country the clearance was for [B0170, B0171]. If the family took the airport cheque, no separate application is needed; if the worker was cremated or buried in Japan, apply within 1 year to WEWB's Director General or the district welfare centre [B0172]. It goes to the spouse, children and parents, or, for an unmarried worker with no living parents, to full siblings, paid into the family's bank account by BEFTN (electronic transfer) [B0173, B0175]. The family applies with [B0174]:
    - A family-members certificate from the union council chairman, mayor or city councillor, countersigned by the UNO (sub-district chief officer).
    - An undertaking on Tk 400 non-judicial stamp paper.

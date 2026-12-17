@@ -16,7 +16,7 @@ Laos is closed to new Bangladeshi workers until at least 31 December 2026, so do
 
 **In the Balkans,** don't pay for Bosnia or Croatia now. Bosnia's embassy in New Delhi has stopped signing work visas for Bangladeshis until at least 6 January 2027, news quoting the embassy says [BQ0162, BQ0163]. Croatia has in practice given almost none since early 2025 [BQ0093, BQ0150]. Serbia is partly open: each person needs the ministry's approval, and 1,870 were cleared after that order, but many there work for supply companies that keep much of the pay or have no work [BQ0004, BQ0120, BQ0027, BQ0034]. North Macedonia is open, at about EUR 390 to 424 a month in hand [BQ0064, BQ0086, BQ0146]. Slovenia takes a few hundred people a year, and Kosovo, Albania and Montenegro almost nobody [BQ0103, BQ0115, BQ0116, BQ0117].
 
-For work, Bangladesh cleared 5,990 people for Iraq from 1 January to 16 December 2026, mostly as cleaners, and since 4 November each one needs the ministry's approval [LQ0006, LQ0011, LQ0004]. Clearance doesn't show that Iraq lets them work, and Iraq is not safe: the UK tells its own people never to go to several provinces, and to the rest only if they must [LQ0013, LQ0014]. People whose papers have ended in Kurdistan can pay 25% of the fine until 31 December 2026 [LQ0021, LQ0022]. Others went through relatives already there, some working irregularly, with deaths from fire, missiles, poisoning and murder over unpaid wages [GO0116, GO0130, GO0131, GO0217, GO0126, GO0179]; Bangladesh and Iraq signed an MoU (memorandum of understanding) in October 2025 for recruitment on embassy-attested demand letters [GO0161, GO0142]. In November 2025 Bangladesh asked Bahrain to reopen visas for Bangladeshis, and Bahrain said it was reopening them step by step, but in July 2026 new labour visas were still frozen, as they had been since 2018 [GO0149, GO0151, OD0113]. Since 1 January 2025 Hungary approves employment visa applications only from listed countries, and Bangladesh is not among them [OD0172, OD0173]. In one South Africa case, brokers took an 18-year-old overland through Ethiopia and Zimbabwe and news of his death came the night he arrived, in February 2026 [GO0212, GO0213, GO0193]. Portugal takes people who already have a work contract: 7,968 were cleared from 1 January to 16 December 2026, but people there say it cost up to Tk 28 lakh and work is scarce [YT0135, YT0095, YT0102]. In Spain, Portugal and France there are settled communities; Spain's 2026 regularisation, for people who arrived before 1 January 2026, closed on 30 June 2026 [OD0058, GO0349]. Before it, about 20,000 Bangladeshis were expected to gain [GO0155]; how many got a permit isn't known. Portugal has made residence renewals harder and, since October 2025, requires a resident to have held a residence permit for 2 years before bringing family, with exceptions including spouses and minor children [GO0140, OD0156, OD0157].
+For work, Bangladesh cleared 5,990 people for Iraq from 1 January to 16 December 2026, mostly as cleaners, and since 4 November each one needs the ministry's approval [LQ0006, LQ0011, LQ0004]. Clearance doesn't show that Iraq lets them work, and Iraq is not safe: the UK tells its own people never to go to several provinces, and to the rest only if they must [LQ0013, LQ0014]. People whose papers have ended in Kurdistan can pay 25% of the fine until 31 December 2026 [LQ0021, LQ0022]. Others went through relatives already there, some working irregularly, with deaths from fire, missiles, poisoning and murder over unpaid wages [GO0116, GO0130, GO0131, GO0217, GO0126, GO0179]; Bangladesh and Iraq signed an MoU (memorandum of understanding) in October 2025 for recruitment on embassy-attested demand letters [GO0161, GO0142]. In November 2025 Bangladesh asked Bahrain to reopen visas for Bangladeshis, and Bahrain said it was reopening them step by step, but in July 2026 new labour visas were still frozen, as they had been since 2018 [GO0149, GO0151, OD0113]. Since 1 January 2025 Hungary approves employment visa applications only from listed countries, and Bangladesh is not among them [OD0172, OD0173]. In one South Africa case, brokers took an 18-year-old overland through Ethiopia and Zimbabwe and news of his death came the night he arrived, in February 2026 [GO0212, GO0213, GO0193]. Portugal takes people who already have a work contract: 7,968 were cleared from 1 January to 16 December 2026, but a man who had come about two months before said it cost him about Tk 28 lakh and work is scarce (interviewed by BJB21, November 2026) [YT0135, YT0095, YT0102]. In Spain, Portugal and France there are settled communities; Spain's 2026 regularisation, for people who arrived before 1 January 2026, closed on 30 June 2026 [OD0058, GO0349]. Before it, about 20,000 Bangladeshis were expected to gain [GO0155]; how many got a permit isn't known. Portugal has made residence renewals harder and, since October 2025, requires a resident to have held a residence permit for 2 years before bringing family, with exceptions including spouses and minor children [GO0140, OD0156, OD0157].
 
 For study, Australia, Ireland, Germany, Austria, Taiwan, Denmark, New Zealand, Cyprus, Egypt and China all take Bangladeshi students, several of them through embassies in New Delhi [GO0038, GO0029, GO0055]. Australia and Denmark tightened student rules in 2025-26; both limited family members, Australia also targeted course-hopping, and Denmark named Bangladesh and Nepal outright, and in January 2026 Australia put Bangladesh in its highest-risk student visa category [GO0255, GO0263, GO0132, GO0316]. What goes wrong most in this reporting: a family pays a dalal for "Australia" and the young man is flown to Nepal or Kazakhstan, held and beaten for more money, and returned with the family in debt [GO0187, GO0224, GO0238, GO0239]; and workers die abroad, after which the body takes weeks or months to come home [GO0218, GO0129].
 
@@ -39,7 +39,7 @@ For study, Australia, Ireland, Germany, Austria, Taiwan, Denmark, New Zealand, C
 
 **The kind of course matters.** In those 12 months, about 9 in 100 got the visa for a vocational course (24 of 262), 53 in 100 for a university course, and 92 in 100 for a research degree [FQ0185, FQ0186, FQ0187]. The numbers come from a company that reuses the government's data. They count decisions, so they aren't your own chance. Bangladesh stayed in the highest-risk group when the list was renewed on 30 September 2026 [FQ0089].
 
-**Choose the university you will stay at.** Until 30 June 2027 no other university or college may take you in the first 12 months of your main course, unless your own university releases you [FQ0190, FQ0192]. From 1 July 2027 it is six months again [FQ0191]. Two students say many pay their way by moving to a cheap college [FQ0193, FQ0194]. Don't plan on it: the rule now blocks it for a year, and the government says it wants to end moves to lower courses [GO0255].
+**Choose the university you will stay at.** Until 30 June 2027 no other university or college may take you in the first 12 months of your main course, unless your own university releases you [FQ0190, FQ0192]. From 1 July 2027 it is six months again [FQ0191]. A Bangladeshi student ten months there says paying your own way works only for those who move to a cheaper college (interviewed by the channel Bangladeshi Migrant in Australia, March 2026) [FQ0193]. Zihad, two years in Australia, says most students move to one (his channel Travel With Zihad, August 2026) [FQ0194]. Don't plan on it: the rule now blocks it for a year, and the government says it wants to end moves to lower courses [GO0255].
 
 Before the rules got harder, in 2022-23, Australia gave more than 166,000 of 179,000 student visas asked for, all nationalities [GO0003]. In May 2024 the two foreign ministers discussed skilled workers from Bangladesh and seasonal work for Bangladeshis, and Bangladesh asked for help under TAFE (Australia's Technical and Further Education system) to train people at its TTCs (Technical Training Centres) [GO0008, GO0009]. For what the real work visas need and how Australia work-visa frauds operate, see "Fake Australia and Canada work visas" in the Dalal scams doc.
 
@@ -89,12 +89,12 @@ This comes from seven videos, January 2025 to November 2026. Six students speak 
 
 **The money to show.** Take a master's in business at Flinders University, at AUD 44,200 a year [FQ0134]. Other universities can cost more or less. With AUD 29,710 to live on and AUD 2,000 to travel, you must show AUD 75,910 for the first year, about Tk 62 lakh [OD0006, OD0009, OD0010, FQ0135]. The visa fee of AUD 2,500, about Tk 2 lakh, is on top [OD0017].
 
-**Work doesn't pay the fee.** A student ten months in Australia and one two years there say the same: a job can pay for a room and food, not for a university's whole fee [FQ0100, FQ0101].
+**Work doesn't pay the fee.** A student ten months in Australia says a job can't pay both living and fees at the top universities (interviewed by the channel Bangladeshi Migrant in Australia, March 2026) [FQ0100]. Zihad, a student two years there, says a job can pay your living or part of the fee, not the whole fee (Travel With Zihad, August 2026) [FQ0101].
 
 - **Pay by law:** AUD 26.44 an hour from July 2026, and at least AUD 33.05 for casual work [FQ0090, FQ0091]. Many food delivery riders on apps must get AUD 31.30 for each hour on a job. Waiting time isn't paid by this rule [FQ0092].
 - **Hours by law:** 48 in two weeks while the course runs [OD0001].
-- **Cash jobs** paid AUD 19 to 20 an hour in 2025, below today's legal minimum [FQ0105]. Working more hours than your visa allows is illegal, also when it is paid in cash, and can cost you the visa [OD0001, FQ0108]. In January 2025 one student said jobs were hard to find [FQ0106].
-- **Living** costs AUD 1,500 to 1,800 a month, says a student near Sydney (2025) [FQ0103]. Rooms are hard to find in Sydney and Melbourne [FQ0102].
+- **Cash jobs** paid AUD 19 to 20 an hour in 2025, below today's legal minimum [FQ0105]. Working more hours than your visa allows is illegal, also when it is paid in cash, and can cost you the visa [OD0001, FQ0108]. In January 2025 Imran Hossain, a student there, said jobs were hard to find (Imran Hossain From Australia) [FQ0106].
+- **Living** costs AUD 1,500 to 1,800 a month, says a student near Sydney (Ontor is On, November 2025) [FQ0103]. Rooms are hard to find in Sydney and Melbourne [FQ0102].
 
 **Two sums for a two-year master's.** They are ours, at Tk 82 to a dollar [FQ0135]. Nothing is sent home. Tax, health insurance and yearly fee rises are left out, which makes real life worse. Better pay for casual work and longer hours in the holidays are left out too, which makes it better.
 
@@ -118,7 +118,7 @@ A Bangladeshi doctoral researcher at Curtin University wrote in August 2026 that
 
 ### What goes wrong
 
-- **Fingerprints prove nothing.** A driver says he was cheated five times over Canada and Australia. One man even sent him to give his fingerprints for Australia in Sylhet. Then the man took Tk 1 lakh and turned off his phone [FQ0109, FQ0110, FQ0111]. He filed a case, and learned that the bank account belonged to someone who had died [FQ0195, FQ0112]. He tells this on a visa adviser's channel. Anyone can be sent to give fingerprints.
+- **Fingerprints prove nothing.** A driver from Bangladesh says he was cheated five times over Canada and Australia. One of the cheats even sent him to give his fingerprints for Australia in Sylhet. Then the man took Tk 1 lakh and turned off his phone [FQ0109, FQ0110, FQ0111]. He filed a case, and learned that the bank account belonged to someone who had died [FQ0195, FQ0112]. He tells this on the channel of C M Aminul Bahar, who sells visa advice (July 2025). Anyone can be sent to give fingerprints.
 - **A boss sells you a sponsorship.** Asking a worker for money for a visa sponsorship is against the law in Australia [FQ0098].
 
 The commonest case in this reporting is a family paying a dalal for Australia and the young man being flown somewhere else and held for ransom [GO0187, GO0224]. Both cases below are from Bagherpara, Jashore, and both families filed cases at Jashore's Human Trafficking and Migrant Smuggling Prevention and Suppression Tribunal-1 [GO0207, GO0244]. For the pattern, see "A flight to a different country first" in the Dalal scams doc.
@@ -187,7 +187,7 @@ Call the Embassy first and ask which one fits you (+964 782 788 3680, also on Wh
 
 **What Iraq itself says.** In March 2024 its labour minister said the Cabinet had banned Bangladeshi workers from coming, yet tens of thousands had come, many without papers [OD0117]. We found no source that says the ban was lifted. Far fewer people registered for papers in a 45-day offer than were in the country [OD0118]. He said foreigners should come only as skilled workers, to help people with special needs, or one for each Iraqi on a project [OD0119]. In February 2026 the ministry said a foreigner must have rare skills that no Iraqi can offer [LQ0018].
 
-**What the visa really is.** Of 5,959 men cleared in 2026, 3,896 had "cleaner" on the paper and 1,575 "a casual worker" [LQ0011]. A presenter says most people fly in on a "multiple visa" (December 2025), but he gives no source [LQ0040]. Don't work on a visit or tourist visa. It is illegal: you can be deported and banned for two years [LQ0019].
+**What the visa really is.** Of 5,959 men cleared in 2026, 3,896 had "cleaner" on the paper and 1,575 "a casual worker" [LQ0011]. The presenter of the channel 제주 귤, who makes videos on Iraq visas, says most people fly in on a "multiple visa" (December 2025), but he gives no source [LQ0040]. Don't work on a visit or tourist visa. It is illegal: you can be deported and banned for two years [LQ0019].
 
 Others went through relatives already there: one man through a cousin, another through his father [GO0116, GO0180, GO0182].
 
@@ -203,16 +203,16 @@ Some of this part and the next comes from ten YouTube videos on eight channels, 
 
 - **The official maximum.** The last one we found for a man is Tk 1,29,540, air fare included, from 2019 [LQ0003]. Nobody says what the new cleaners really pay.
 - **What two families paid.** One man paid Tk 7.25 lakh through his cousin in 2025, and in four months could send home only Tk 60,000 [GO0116, GO0118]. Another family borrowed about Tk 10 lakh in October 2025 [GO0182].
-- **A visit visa is not a cheap way in.** Brokers took Tk 4.5 to 5.5 lakh, a presenter said in May 2025, and it gives no right to work. Without a card, people feared even going to the market [LQ0036, LQ0038].
-- **The promise.** An advert from January 2026: city cleaner, US$350 a month for eight hours a day, with food, room and residence card, for two years [LQ0028, LQ0029]. This is a seller's word. We found nobody who was really paid this.
-- **One man's real month.** A helper in a car showroom in Erbil, Kurdistan, gets US$500, or about US$600 with tips (July 2026). The work is very heavy: 11 to 12 hours with no fixed meal or rest time, and Friday off. He pays over US$50 for a bed and US$100 to 150 for food [LQ0030, LQ0031, LQ0079, LQ0032, LQ0033]. He had been in that job about two months, and doesn't say which country he is from [LQ0080].
+- **A visit visa is not a cheap way in.** Brokers took Tk 4.5 to 5.5 lakh, the presenter of Probashi kallyan tv said in May 2025, and it gives no right to work. Without a card, people feared even going to the market [LQ0036, LQ0038].
+- **The promise.** An advert on the channel VISA INFO, from January 2026: city cleaner, US$350 a month for eight hours a day, with food, room and residence card, for two years [LQ0028, LQ0029]. This is a seller's word. We found nobody who was really paid this.
+- **A showroom helper's real month.** Israil, a helper in a car showroom in Erbil, Kurdistan, gets US$500, or about US$600 with tips (his channel Israil Sk, July 2026). The work is very heavy: 11 to 12 hours with no fixed meal or rest time, and Friday off. He pays over US$50 for a bed and US$100 to 150 for food [LQ0030, LQ0031, LQ0079, LQ0032, LQ0033]. He had been in that job about two months, and doesn't say which country he is from [LQ0080].
 
 **A worked sum on US$350.** US$1 is Tk 124 [LQ0001]. US$50 a month for small things is our guess.
 
 - *If the advert is true,* with food, room and card given: Tk 37,000 is left each month. Every Tk 1 lakh you pay takes about 2 months 3 weeks to earn back, without interest. At the official maximum that is about 3 and a half months. At Tk 5 lakh it is about 1 year 2 months.
 - *If it goes badly:* you borrowed Tk 7.25 lakh at 24% a year, the most a microcredit NGO may charge [LQ0002]. You get no pay for three months and buy your own food, then go on buying it. Tk 25,000 is left each month. It takes about 4 years 10 months. When a two-year contract ends you still owe about Tk 6 lakh.
 
-**What decides it.** We think three things: the place (war and kidnapping), whether a real employer pays you, and whether you get a valid residence card. Without the card you can be deported, and in 2022 gangs chose people whose card had ended [LQ0044]. One man there says police in Baghdad and Basra pick people up even with a card [LQ0035]. This is our own view, from few people.
+**What decides it.** We think three things: the place (war and kidnapping), whether a real employer pays you, and whether you get a valid residence card. Without the card you can be deported, and in 2022 gangs chose people whose card had ended [LQ0044]. Israil, the showroom helper in Erbil, says police in Baghdad and Basra pick people up even with a card (Israil Sk, December 2025) [LQ0035]. This is our own view, from few people.
 
 **Before you pay:**
 
@@ -227,8 +227,8 @@ Some of this part and the next comes from ten YouTube videos on eight channels, 
 ### What goes wrong
 
 - **Held for ransom.** We found cases from 2021 and 2022, by at least three groups, and arrests up to August 2023 [LQ0043, LQ0067, LQ0071]. We found no newer case. It may not have stopped: one leader was still in Iraq in 2023 [LQ0074].
-  - **How it starts:** an offer from another Bangladeshi. One man was told US$500 a month for eight hours a day, and a residence card [LQ0041, LQ0042]. Another was promised Europe [LQ0056]. In 2022 they picked people whose card had ended, because those people were afraid of the police [LQ0044, LQ0045].
-  - **What happened to them:** one man was held for 29 days, made to pay again and again, and got out after paying. His wife borrowed at interest [LQ0043, LQ0076, LQ0075, LQ0050]. In three other cases the gang asked for more once it was paid [LQ0052, LQ0069, LQ0072]. A father paid Tk 10 lakh and his son was still missing when the report was made [LQ0055]. One man who refused to ask his family for money was killed [LQ0048]. One got his chains open and escaped [LQ0073].
+  - **How it starts:** an offer from another Bangladeshi. A worker in Iraq who was held for ransom had been told US$500 a month for eight hours a day, and a residence card (the crime programme Cyber Life, on the channel Munzurul Karim, April 2022) [LQ0041, LQ0042]. Another, who had lost his job in Iraq, was promised Europe (ATN News, August 2021) [LQ0056]. In 2022 they picked people whose card had ended, because those people were afraid of the police [LQ0044, LQ0045].
+  - **What happened to them:** the worker who spoke on Cyber Life was held for 29 days, made to pay again and again, and got out after paying. His wife borrowed at interest, she told The Daily Star (April 2022) [LQ0043, LQ0076, LQ0075, LQ0050]. In three other cases the gang asked for more once it was paid [LQ0052, LQ0069, LQ0072]. A father, a fish seller, paid Tk 10 lakh and his son was still missing when ATN News made its report (August 2021) [LQ0055]. A Bangladeshi who refused to ask his family for money was killed, Cyber Life said [LQ0048]. One got his chains open and escaped [LQ0073].
   - **What worked:** in June 2022 a father went to the Dhaka police's counter-terrorism unit, CTTC. They arrested two members in Dhaka and Narayanganj, and the gang then let men go in Iraq: two at first, seven by the next day's report [LQ0067, LQ0068, LQ0070].
 - **Caught without papers.** Iraq deported 43,986 foreigners in 2025, and 32,457 more from 1 January to 19 October 2026, over 20,000 of them from Baghdad [LQ0078, LQ0016]. Most of those held in January 2026 had come legally and stayed too long [LQ0017]. No source says how many were Bangladeshi.
 - **Unpaid, then killed, Baghdad, September 2025.** Azad, 47, a tailor from Goalanda, Rajbari, went on 24 June 2025; relatives said his cousin left him at a hotel in Kazimiya, Baghdad, and he took work in a house [GO0116, GO0130]. He was not paid for more than three months, and on 12 September the house owner killed him in an argument over it; the body was found six days later and the owner surrendered and confessed [GO0131, GO0117, GO0119].
@@ -242,7 +242,7 @@ Some of this part and the next comes from ten YouTube videos on eight channels, 
 
 **Your family gets a call for money?**
 
-1. Don't refuse and don't shout at the caller. A man has been killed over this [LQ0048]. Say you are collecting the money.
+1. Don't refuse and don't shout at the caller. A Bangladeshi has been killed over this (Cyber Life, on the channel Munzurul Karim, April 2022) [LQ0048]. Say you are collecting the money.
 2. Go to the police station in Bangladesh at once, the same hour if you can. Ask them to bring in CTTC in Dhaka, who handled a case like this in 2022 [LQ0067].
 3. Take the caller's number, the bKash or bank numbers, the videos, his passport copy and his last address in Iraq.
 4. Message the Embassy on WhatsApp too.
@@ -278,9 +278,9 @@ The Bangladesh Embassy in Tehran is at No. 7, 12 Metri Esdasi, 1st Alley, 64th S
 
 ### Is it open, and how people go
 
-**A job in Spain from Bangladesh: almost closed.** Bangladesh cleared 1 person for work there from 1 January to 16 December 2026, and 4 in 2025 [FQ0001]. The employer in Spain must ask for your permit, with a work contract [FQ0003]. Spain's seasonal workers came from 17 countries in 2025, and Bangladesh wasn't one [FQ0002]. A Bangladeshi who runs a media page in Madrid knows no businessman there who can bring workers [FQ0030].
+**A job in Spain from Bangladesh: almost closed.** Bangladesh cleared 1 person for work there from 1 January to 16 December 2026, and 4 in 2025 [FQ0001]. The employer in Spain must ask for your permit, with a work contract [FQ0003]. Spain's seasonal workers came from 17 countries in 2025, and Bangladesh wasn't one [FQ0002]. The Bangladeshi who runs the media page Voice of Madrid knows no businessman there who can bring workers (August 2026) [FQ0030].
 
-**What is sold as a "Spain work visa" is often a permit for another country.** In one video from 2026, a rider in Madrid had a permit for Croatia, where the company was closed. Getting to Spain cost him Tk 23 lakh in all [FQ0035, FQ0034]. Another had a visa for Malta, for about Tk 17 lakh [FQ0139, FQ0140]. Another country's permit doesn't let you work in Spain. Without Spain's own permit the work is illegal [FQ0004].
+**What is sold as a "Spain work visa" is often a permit for another country.** Two Bangladeshi delivery riders in Madrid told their stories to Hasan Bro in March 2026. One, from Habiganj, had a permit for Croatia, where the company was closed. Getting to Spain cost him Tk 23 lakh in all [FQ0035, FQ0034]. The other had a visa for Malta, for about Tk 17 lakh [FQ0139, FQ0140]. Another country's permit doesn't let you work in Spain. Without Spain's own permit the work is illegal [FQ0004].
 
 **If you already live in Spain without papers.** The 2026 regularisation is over. Anyone who says it is still open and asks for money is cheating you [OD0058, FQ0041]. The ordinary roads, called *arraigo* (roots), are open today. You need:
 
@@ -337,9 +337,9 @@ This part comes from nine videos, March 2024 to October 2026. Two riders and a s
 
 **What people say they get:**
 
-- **With papers,** restaurant work paid EUR 1,140 to 1,200 a month in 2025, says a presenter [FQ0042]. In August 2026 people with a permit weren't finding work, says a man in Madrid [FQ0031].
-- **Without papers,** a shop gives EUR 400 to 800 a month for 14 hours a day, says a man who works in one in Barcelona [FQ0037]. It is illegal.
-- **On another person's delivery account,** one rider says EUR 1,000 to 1,100 is left after tax and EUR 300 rent for the account, on an app with fixed pay [FQ0137, FQ0036]. Other owners take EUR 400 to 500 [FQ0183]. This is illegal too, and some owners don't pay the rider [FQ0117]. Room and food take EUR 600. He saves EUR 200 to 300 at most [FQ0113, FQ0114]. Another rider says a newcomer waits two to three months for any work [FQ0141].
+- **With papers,** restaurant work paid EUR 1,140 to 1,200 a month in 2025, says Lakmina Jesmin Soma, who asked Bangladeshis there (her own channel, March 2025) [FQ0042]. In August 2026 people with a permit weren't finding work, says the Bangladeshi who runs Voice of Madrid [FQ0031].
+- **Without papers,** a shop gives EUR 400 to 800 a month for 14 hours a day, says a Bangladeshi shop worker in Barcelona, seven years in Spain (interviewed by Hasan Bro, December 2025) [FQ0037]. It is illegal.
+- **On another person's delivery account,** the rider from Habiganj, who works in Madrid (interviewed by Hasan Bro, March 2026), says EUR 1,000 to 1,100 is left after tax and EUR 300 rent for the account, on an app with fixed pay [FQ0137, FQ0036]. Other owners take EUR 400 to 500 [FQ0183]. This is illegal too, and some owners don't pay the rider [FQ0117]. Room and food take EUR 600. He saves EUR 200 to 300 at most [FQ0113, FQ0114]. Another rider in the same video says a newcomer waits two to three months for any work [FQ0141].
 
 **How it can end:** working with no permit and no residence can bring a fine of EUR 501 to 10,000, or removal from Spain [FQ0172, FQ0173, FQ0174]. The owner can close the account or keep your pay, and you have no contract to show.
 
@@ -348,15 +348,15 @@ This part comes from nine videos, March 2024 to October 2026. Two riders and a s
 - **At his best,** the rider saves EUR 300 a month, about Tk 40,000. If his Tk 23 lakh were a loan at 24% a year, the most a microcredit NGO may charge, the interest alone would be Tk 46,000 a month [LQ0002]. He would never pay it back.
 - **If it goes badly:** six months without work (our guess), with EUR 600 a month for room and food, and EUR 800 for a false address. The debt is then about Tk 29 lakh, or Tk 32 lakh with interest. A shop pays at most EUR 800, so EUR 200 is left. Even with no interest that is almost nine years. At EUR 400 he can't even pay for his room and food.
 
-He says it himself: don't come on a loan [FQ0118].
+The rider says it himself: don't come on a loan [FQ0118].
 
-**What decides it.** We think it is whether you hold Spain's own permit before you travel. This rests on the law and on three men's stories.
+**What decides it.** We think it is whether you hold Spain's own permit before you travel. This rests on the law and on the stories of three men, two riders in Madrid and a shop worker in Barcelona.
 
 ### What goes wrong
 
 - **The address is cancelled.** Newcomers pay EUR 700 to 800 for an address at the town hall. Three months later they find it cancelled [FQ0115, FQ0116]. Giving a false address to the town hall is an offence too [FQ0175, FQ0173].
 - **The contract is bought.** Job contracts for the papers are sold for EUR 4,000 to 5,000 [FQ0039, FQ0138]. Don't buy one. A pretend job for a foreigner is a very serious offence, with a fine of EUR 10,001 or more [FQ0145, FQ0146]. Some bosses give a real contract free to a man who has worked for them [FQ0184].
-- **Money is asked for before the visa.** If someone wants Tk 15 to 20 lakh first, stop [FQ0032]. Pay nothing until you have spoken to the employer yourself and seen Spain's permit in your own name. Even a man who sells visa files says nothing moves without a real job offer [FQ0033].
+- **Money is asked for before the visa.** If someone wants Tk 15 to 20 lakh first, stop [FQ0032]. Pay nothing until you have spoken to the employer yourself and seen Spain's permit in your own name. Even the man who runs the channel Moon Raj Chowdhury, and gives a WhatsApp number for his visa team under the video, says nothing moves without a real job offer (October 2026) [FQ0033].
 - **Paying for "help".** The president of the Bangladesh Association in Spain told people not to pay anyone promising help with the regularisation before the final bulletin came out [GO0158].
 - **Seafarers held, 2020-2024.** Five Bangladeshi crew of the ship MV Karar were detained by Spain's coast guard with 19 other foreigners on suspicion of smuggling drugs from Colombia, held in custody from 20 March 2020, and bailed on 24 April 2024 on condition they attend hearings and do not leave Spain [GO0013, GO0014, GO0010]. The embassy in Madrid said it pressed Spanish ministries for a quick hearing [GO0002].
 
@@ -494,7 +494,7 @@ The embassy in Manama held a consular camp on a weekly holiday: on 24 April 2026
 
 Bangladesh cleared 4,360 people for Cyprus in 2025 and 2,798 from 1 January to 16 December 2026 [CQ0001]. The count doesn't say which side they went to. Most had a job name that doesn't say the work, such as "a casual worker" [CQ0003]. A clearance is permission to leave. It doesn't show who flew or found the job.
 
-**A work permit in the Republic.** The employer applies for it, after the Labour Department stamps the contract [CQ0014]. Almost every real company interviews you by video call on WhatsApp, says a video maker there. You need basic English [CQ0102, CQ0174]. An agency that films you "for the company" isn't the same thing. Since November 2026, people in general jobs no longer need special approval to stay beyond four years, says a newspaper [CQ0059].
+**A work permit in the Republic.** The employer applies for it, after the Labour Department stamps the contract [CQ0014]. Almost every real company interviews you by video call on WhatsApp, says the man who runs the channel Shakib Everything from Cyprus (June 2026). You need basic English [CQ0102, CQ0174]. An agency that films you "for the company" isn't the same thing. Since November 2026, people in general jobs no longer need special approval to stay beyond four years, says a newspaper [CQ0059].
 
 **The student permit in the Republic,** from the EU's immigration portal and Cyprus's Department of Higher Education:
 
@@ -523,10 +523,10 @@ Much of this part and the next comes from 13 videos, 2023 to November 2026. Thre
 
 **The student road is sold as a work road. The sums don't work.**
 
-- **To go:** Tk 15 to 16 lakh in all, with the first fee, says a man there (November 2026) [CQ0076].
+- **To go:** Tk 15 to 16 lakh in all, with the first fee, says a Bangladeshi living there who makes videos on the student visa (Guide Man, November 2026) [CQ0076].
 - **Every year after that:** about EUR 3,000 for a college, up to EUR 5,000 for a university. You pay it when you renew your card [CQ0088, CQ0089]. That is Tk 4.2 to 7 lakh [CQ0027].
 - **To live, sharing a home:** EUR 360 to 400 a month in Larnaca, 410 to 450 in Nicosia, 460 to 500 in Limassol [CQ0085, CQ0086, CQ0084].
-- **Work:** one man walked 8 km to ask for a job and didn't get it. He did building work first, then found event work after four or five months [CQ0092, CQ0091]. Don't copy that: neither job is on the list, so it is illegal for a student. Many lose their jobs in winter [CQ0082].
+- **Work:** a man who studied there for about a year walked 8 km to ask for a job and didn't get it. He did building work first, then found event work after four or five months (interviewed by Jack Sargey, August 2026) [CQ0092, CQ0091]. Don't copy that: neither job is on the list, so it is illegal for a student. Many lose their jobs in winter [CQ0082].
 
 Our sums for the first 12 months in Nicosia, at EUR 430 a month to live:
 
@@ -537,10 +537,10 @@ You may hear of students who earn EUR 950 to 1,400. They work 8 or 9 hours a day
 
 **If you can't pay the next fee,** your card isn't renewed and you have no right to stay. Don't wait for that day. Four months before the card ends, count what you have. Ask the college in writing for instalments or a cheaper course. If the answer is no, go home while your card is still good.
 
-**A work permit in the Republic** costs Tk 13 to 15 lakh, says the same man [CQ0077]. The minimum wage is EUR 979 a month, then EUR 1,088 after six months with the same employer [CQ0062]. After deductions, EUR 1,088 is EUR 963 [CQ0169]. It doesn't cover hotel, house or farm work [CQ0063]. People speak of EUR 800 to 1,200 [CQ0111, CQ0107].
+**A work permit in the Republic** costs Tk 13 to 15 lakh, says the same man who speaks on Guide Man (November 2026) [CQ0077]. The minimum wage is EUR 979 a month, then EUR 1,088 after six months with the same employer [CQ0062]. After deductions, EUR 1,088 is EUR 963 [CQ0169]. It doesn't cover hotel, house or farm work [CQ0063]. Two men who make videos on Cyprus speak of EUR 800 to 1,200 (Europe Journey, January 2026; Shakib Everything, June 2026) [CQ0111, CQ0107].
 
 - **Goes well:** you paid Tk 15 lakh, and Tk 1 lakh for the ticket and papers (our guess). You take home about EUR 870 at first and EUR 960 after six months, and live on EUR 430. About Tk 65,000 a month is left. It takes two years to earn back, or nearly three if you borrowed it all at 24%. If you take home EUR 800, it takes about two years and seven months, or four years with the loan.
-- **Goes badly:** you are let go after two months and find nothing. You fly home owing about Tk 16 to 17 lakh. If you stay and use a lawyer to change employer, that can cost EUR 3,000 to 4,000 more, a video maker says [CQ0106].
+- **Goes badly:** you are let go after two months and find nothing. You fly home owing about Tk 16 to 17 lakh. If you stay and use a lawyer to change employer, that can cost EUR 3,000 to 4,000 more, says the man who runs Shakib Everything from Cyprus (June 2026) [CQ0106].
 
 **House and farm work in the Republic.** It has 33,919 foreign house workers, mainly from Nepal, Sri Lanka, the Philippines, India and Vietnam [CQ0061]. From Bangladesh, 116 people with a house-work name on the clearance and 136 farm workers were cleared in 2026 [CQ0177, CQ0003]. We found no video by anyone in either job.
 
@@ -548,28 +548,28 @@ You may hear of students who earn EUR 950 to 1,400. They work 8 or 9 hours a day
 - **Farm work:** we found no official pay. The US report says some foreign farm workers are forced to work. It says some agencies exploit workers, and that after the permit ends, traffickers use debts, threats and held-back pay and papers to control them [CQ0162, CQ0163].
 - Before you pay, get the pay, the hours, the day off and the room written in the stamped contract.
 
-**The north.** Farm and student visas were the only ones open in September 2026 [CQ0119]. Brokers ask Tk 13 to 14 lakh [CQ0118]. Another man there says newcomers paid Tk 15 to 20 lakh [CQ0126]. The official wage from January 2026 was 60,618 lira a month, 52,738 after deductions [CQ0170]. The real pay is lower, all three video makers there say:
+**The north.** Three Bangladeshis who live there tell about it on their own channels. Farm and student visas were the only ones open in September 2026, says Tulok (Tulok Jeba) [CQ0119]. Brokers ask Tk 13 to 14 lakh [CQ0118]. Nishad Patwari (Unseen Cyprus, September 2026) says newcomers paid Tk 15 to 20 lakh [CQ0126]. The official wage from January 2026 was 60,618 lira a month, 52,738 after deductions [CQ0170]. The real pay is lower, all three say:
 
-- Farm workers are promised 60,000 lira a month with room and food, and get 30,000 to 40,000 [CQ0112, CQ0113].
-- Small restaurants pay 28,000 to 30,000 lira for 13 to 14 hours a day, and let people go in winter [CQ0130, CQ0131].
-- A new worker without the language gets about Tk 80,000 to 90,000 [CQ0127].
+- Farm workers are promised 60,000 lira a month with room and food, and get 30,000 to 40,000, says Tulok (August 2026) [CQ0112, CQ0113].
+- Small restaurants pay 28,000 to 30,000 lira for 13 to 14 hours a day, and let people go in winter, says the man who runs Rafin On Going (April 2026) [CQ0130, CQ0131].
+- A new worker without the language gets about Tk 80,000 to 90,000, says Nishad [CQ0127].
 - A job there costs extra: EUR 500 to 3,000 to a job broker [CQ0115].
 
-**If it goes well in the north,** you send home Tk 60,000 to 70,000 a month. That is one man's figure [CQ0128]. Tk 18 lakh then takes over two years to earn back, or about three and a half if you borrowed it. That needs work every month. Two or three months without work in winter, or EUR 1,000 to a job broker, adds months.
+**If it goes well in the north,** you send home Tk 60,000 to 70,000 a month. That figure is from Nishad Patwari alone, who lives there (Unseen Cyprus, September 2026) [CQ0128]. Tk 18 lakh then takes over two years to earn back, or about three and a half if you borrowed it. That needs work every month. Two or three months without work in winter, or EUR 1,000 to a job broker, adds months.
 
 **If it goes badly:** a farm worker paid EUR 8,000 (Tk 11 lakh) in 2024. He got 24,000 lira in his first month, 7,000 in his second, and then nothing [CQ0066, CQ0067]. The legal wage then was 33,926 lira [CQ0176].
 
-**What decides it.** In the Republic, we think it is your English and your skill. People who can't follow orders or do the job are let go within weeks [CQ0108, CQ0104]. For a student it is the family's money: it must cover two years of fees and living without any wage. In the north we can't name anything that makes it safe. Two men who live there tell others not to come [CQ0158, CQ0129]. A third says only trained cooks should, for restaurant work [CQ0157].
+**What decides it.** In the Republic, we think it is your English and your skill. People who can't follow orders or do the job are let go within weeks [CQ0108, CQ0104]. For a student it is the family's money: it must cover two years of fees and living without any wage. In the north we can't name anything that makes it safe. Two men who live there, Tulok (Tulok Jeba, August 2026) and Nishad (Unseen Cyprus, September 2026), tell others not to come [CQ0158, CQ0129]. A third, who runs Rafin On Going (April 2026), says only trained cooks should, for restaurant work [CQ0157].
 
 ### What goes wrong
 
-- **False visas for the Republic.** A video maker says most work visas sent to him were false. They look real even when you scan them [CQ0099, CQ0100]. He says some people got clearance with them, flew, and were sent back [CQ0101]. So a scan or a clearance isn't proof. Find the company's number yourself, not from the broker, and ask if it hired you. He also says to take the visa to the BMET office yourself and have it checked [CQ0173].
+- **False visas for the Republic.** The man who runs the channel Shakib Everything from Cyprus says most work visas sent to him were false (June 2026). They look real even when you scan them [CQ0099, CQ0100]. He says some people got clearance with them, flew, and were sent back [CQ0101]. So a scan or a clearance isn't proof. Find the company's number yourself, not from the broker, and ask if it hired you. He also says to take the visa to the BMET office yourself and have it checked [CQ0173].
 - **You are released.** "Release" (রিলিজ) means the company lets you go. The permit is for one employer [CQ0010]. You may move only in the same kind of job, with a release paper from the old employer [CQ0011]. A house worker may also move to farm work [CQ0012]. Some companies let people go when the summer ends [CQ0109].
-- **False papers for a student card.** New students need a rental contract and a bank account, and bank dates are months away [CQ0078]. Some used false papers, and police took some of them, perhaps eleven; the man who says it isn't sure of the number [CQ0095]. Using a false paper is a crime, even if an agent made it.
+- **False papers for a student card.** New students need a rental contract and a bank account, and bank dates are months away [CQ0078]. Some used false papers, and police took some of them, perhaps eleven; the man who says it, who studied there for about a year (interviewed by Jack Sargey, August 2026), isn't sure of the number [CQ0095]. Using a false paper is a crime, even if an agent made it.
 - **Shahriar Ahmed Emon, Larnaca, June 2026.** He enrolled online from home and went on a student visa three months earlier. He needed Tk 40,000-50,000 a month from home, so he looked for work [GO0243, GO0231]. On 11 June he told his mother he had a night job starting that evening, and disappeared after 9 pm [GO0248, GO0247]. Unknown people used his WhatsApp to demand 35,000 euros from his father; the family agreed to pay Tk 5 lakh but were refused proof he was alive [GO0228, GO0232]. His buried body was found in the Kofinou area ten days after he left; police arrested a Bangladeshi, Shahin Babu, 22, whose information led to the body and knife, and relatives said police told them he was stabbed the night he vanished [GO0246, GO0229, GO0230]. The Raipura upazila executive officer said no official word had come from the embassy [GO0233].
 - **A job from someone you don't know.** Before you go to a new job, get the company's name and address, go first by day, and tell a friend where you are. If someone says they hold your relative, call the police in Cyprus at once (112 [CQ0159]).
 - **Sent back from the airport in the north.** Officers return people who they think came to work, not study [CQ0120, CQ0121].
-- **The visa in the north is cancelled without a word.** One man says many companies cancel it after a month or two, while your paper still says one year [CQ0114]. The fine then grows every day, he said in 2023 [CQ0124].
+- **The visa in the north is cancelled without a word.** Tulok, a Bangladeshi who lives there, says many companies cancel it after a month or two, while your paper still says one year (Tulok Jeba, August 2026) [CQ0114]. The fine then grows every day, he said in July 2023 [CQ0124].
 - **Forced work on farms in the north.** In summer 2024 about 600 people from Bangladesh and Pakistan were reported exploited on citrus farms there. Agencies had charged them EUR 8,000. Their passports were taken and their pay was held back [CQ0020, CQ0021]. UN experts said they had been promised jobs in the Republic or the EU [CQ0065].
 
 **Before you pay:**
@@ -581,7 +581,7 @@ You may hear of students who earn EUR 950 to 1,400. They work 8 or 9 hours a day
 
 ### Help and contacts
 
-**You are in the Republic and were let go.** The clock is short: one month, says a video maker [CQ0104]. We couldn't open the migration department's own page. Ask for the release paper in writing, read the date on it before you sign, and keep a copy. In that month you need more than a promise: the new employer must have approval to hire a foreigner, and your new contract must be signed and stamped [CQ0011]. You can change employer at most three times [CQ0011]. If the month is nearly over and you have no stamped contract, go to the migration office or a lawyer before it ends, not after. Your employer had to give a bank guarantee for your trip home [CQ0013]. Don't just leave the job: a report that you ran away can cancel your card [CQ0097].
+**You are in the Republic and were let go.** The clock is short: one month, says the man who runs Shakib Everything from Cyprus (June 2026) [CQ0104]. We couldn't open the migration department's own page. Ask for the release paper in writing, read the date on it before you sign, and keep a copy. In that month you need more than a promise: the new employer must have approval to hire a foreigner, and your new contract must be signed and stamped [CQ0011]. You can change employer at most three times [CQ0011]. If the month is nearly over and you have no stamped contract, go to the migration office or a lawyer before it ends, not after. Your employer had to give a bank guarantee for your trip home [CQ0013]. Don't just leave the job: a report that you ran away can cancel your card [CQ0097].
 
 **You are in the Republic and aren't paid,** or the hours are against your contract. Call +357 7777 8577, the line for broken terms of work [CQ0015]. You don't have to give your name [CQ0064].
 
@@ -590,7 +590,7 @@ You may hear of students who earn EUR 950 to 1,400. They work 8 or 9 hours a day
 **You are in the north.** If you are in danger, get to a safe place first. Know this before you complain: in 2024 the north sent away everyone who might have been a trafficking victim, and workers who went to the police were sent back to the camps [CQ0025, CQ0175]. So talk first to one of the two groups that helped farm workers that year: the Refugee Rights Association (MHD) or the Human Rights Platform [CQ0068, CQ0161]. We couldn't confirm a phone number for either.
 
 - Keep photos of your passport, visa, contract and pay messages with your family.
-- Each month, ask the employer to show you that your visa is live and your social insurance is paid. One man there says both can stop without a word [CQ0114, CQ0172].
+- Each month, ask the employer to show you that your visa is live and your social insurance is paid. Tulok, a Bangladeshi who lives there, says both can stop without a word (Tulok Jeba, August 2026) [CQ0114, CQ0172].
 - If your visa has ended or been cancelled, the fine grows every day [CQ0124]. Ask a lawyer or one of the groups at once how to leave legally, by air, the way you came.
 - **Don't cross to the south.** It is illegal for you, and you can be fined and refused entry or exit [CQ0026]. Anyone who offers to take you across is a smuggler.
 
@@ -635,9 +635,9 @@ A permit usually lasts one year [CQ0036]. If the permit is refused, you have onl
 
 Much of this part and the next comes from 8 videos, 2020 to November 2026. Two workers and two students who live or lived in Malta speak. The others are video makers, and one is an agency with a happy client. No woman speaks, nor anyone who lost a job there. It can't show how often things happen.
 
-**What brokers ask.** We have one recent price, and it is weak: Tk 9 to 12 lakh, from a video maker who covers many countries and doesn't say he went (December 2025) [CQ0143]. In 2022 another said Tk 8 to 15 lakh [CQ0149]. The first calls a "sure" job for Tk 3 or 4 lakh almost always false [CQ0144]. A low price isn't proof that it is true. With the two courses, the visa, insurance and a ticket, the official side is near Tk 2 lakh (our estimate). Maltese law forbids employers and licensed agencies to charge you for the job, says a recruitment firm there [CQ0075]. So ask what the rest is for.
+**What brokers ask.** We have one recent price, and it is weak: Tk 9 to 12 lakh, from the man who runs Ranga Lifestyle, who covers many countries and doesn't say he went (December 2025) [CQ0143]. In August 2022 Sarwar Hossain, who makes videos in France, said Tk 8 to 15 lakh (Life in France) [CQ0149]. Ranga Lifestyle calls a "sure" job for Tk 3 or 4 lakh almost always false [CQ0144]. A low price isn't proof that it is true. With the two courses, the visa, insurance and a ticket, the official side is near Tk 2 lakh (our estimate). Maltese law forbids employers and licensed agencies to charge you for the job, says a recruitment firm there [CQ0075]. So ask what the rest is for.
 
-**Pay.** The minimum wage in 2026 is EUR 229.44 a week, about EUR 994 a month before tax and insurance [CQ0054]. A man who came from Dubai says people get EUR 1,200 to 1,400 [CQ0134]. A student got EUR 6 an hour, and says most new people start at EUR 5 [CQ0138]. He was at work before his card came, which is illegal. EUR 5 is below the law: the lowest is EUR 5.74 an hour [CQ0055].
+**Pay.** The minimum wage in 2026 is EUR 229.44 a week, about EUR 994 a month before tax and insurance [CQ0054]. A Bangladeshi who came to Malta from Dubai says people get EUR 1,200 to 1,400 (Kafyat ullah Vlogs, May 2026) [CQ0134]. A student one month in Malta got EUR 6 an hour in a restaurant, and says most new people start at EUR 5 (Tracing with HASAN, March 2026) [CQ0138]. He was at work before his card came, which is illegal. EUR 5 is below the law: the lowest is EUR 5.74 an hour [CQ0055].
 
 **Living costs.** A shared room is EUR 300 to 600 and food EUR 250 to 350 a month [CQ0145]. In 2024 a shared bed was EUR 250 to 300 [CQ0140]. From January 2027 the bus is to cost you EUR 33 a month [CQ0180]. Rent takes a big part of the pay [CQ0137].
 
@@ -647,11 +647,11 @@ Much of this part and the next comes from 8 videos, 2020 to November 2026. Two w
 - **On the minimum wage:** you take home about EUR 900 (our guess). About Tk 16,000 is left. It takes seven years. If you borrowed it all, you never pay it back: the interest is about Tk 27,000 a month.
 - **Goes badly:** the company drops you after two months. You live two months without pay, and a new permit costs EUR 600 or more. If you borrowed it all and pay for the permit too, you owe about Tk 17 to 18 lakh after four months.
 
-**What decides it.** We think it is the employer and your English. The permit is tied to the employer, the first interview tests your English, and a new job must be found in weeks. One man got his job through a friend in Malta and a video interview, with no agent [CQ0152].
+**What decides it.** We think it is the employer and your English. The permit is tied to the employer, the first interview tests your English, and a new job must be found in weeks. Tanzil Hossain, who had worked six years in a Dubai shop, got his job through a friend in Malta and a video interview, with no agent (his channel Europe Update, May 2020) [CQ0152].
 
 ### What goes wrong
 
-- **More people than jobs.** A video maker said in 2022 that agents brought 15 people for five jobs, and ten had no work or room [CQ0150]. In 2021 another said people were sent home after inspectors found such companies [CQ0151]. Both are old. Ask the company directly how many it is hiring, and for what.
+- **More people than jobs.** Sarwar Hossain, who makes videos in France, said in August 2022 that agents brought 15 people for five jobs, and ten had no work or room (Life in France) [CQ0150]. In October 2021 the man who runs Stv Max said people were sent home after inspectors found such companies [CQ0151]. Both are old. Ask the company directly how many it is hiring, and for what.
 - **You lose your job without knowing.** A company can cancel you and not tell you [CQ0135]. See "If you lose your job in Malta" below: you have weeks, not months.
 - **Work without papers.** Work before the receipt or licence comes is illegal [CQ0039, CQ0056]. You can lose your permit and be sent home.
 - **Winter.** Jobs are easy to find in summer and hard in winter [CQ0139].
@@ -736,9 +736,9 @@ When the file is complete you get a receipt that lets you work [FQ0153]. Keep pr
 
 Every letter gives your own time limit. Take it to a lawyer or a free association the day it comes.
 
-**Asylum is not a way to get a job.** It is for people who would be in danger at home. Bangladesh is now on the EU's list of safe countries [FQ0056]. People from those countries go through a fast procedure in France [FQ0142]. A man who was refused says almost nobody from Bangladesh gets it, as far as he knows [FQ0075, FQ0167]. If you are in real danger at home, you have the right to ask. Get free legal help first. Asylum seekers may not work without a permit [FQ0128].
+**Asylum is not a way to get a job.** It is for people who would be in danger at home. Bangladesh is now on the EU's list of safe countries [FQ0056]. People from those countries go through a fast procedure in France [FQ0142]. A Bangladeshi in France who was refused says almost nobody from Bangladesh gets it, as far as he knows (interviewed by Mahmudul Hassan, January 2026) [FQ0075, FQ0167]. If you are in real danger at home, you have the right to ask. Get free legal help first. Asylum seekers may not work without a permit [FQ0128].
 
-**Leaving a legal job in another EU country for France?** You lose that job and can't go back to it, warns a Bangladeshi woman there [FQ0085]. In France you then have no right to work.
+**Leaving a legal job in another EU country for France?** You lose that job and can't go back to it, warns the Bangladeshi woman in France who runs the channel Maghfira In France (June 2024) [FQ0085]. In France you then have no right to work.
 
 > **Need to know**
 > - What will the new instructions ask for, and how will files still open on 1 January be judged?
@@ -759,11 +759,11 @@ This part comes from a study of 1,004 delivery riders and from four videos, Janu
 
 The apps ask for a selfie every week and block the account if the face is wrong [FQ0074]. So you can lose the work in one day. A police check can also end with an order to leave France, because you have no right to be there or to work [FQ0201]. These hours don't count for the shortage-job road [FQ0050]. The study was done by a doctors' charity with riders' support groups, and the apps don't agree with it.
 
-**Other work without papers.** A newcomer in 2022 got EUR 1,200 a month for nine and a half hours a day, six days a week [FQ0083, FQ0084].
+**Other work without papers.** A newcomer in a Thai restaurant got EUR 1,200 a month for nine and a half hours a day, six days a week (sayem euro vlogs, January 2022) [FQ0083, FQ0084].
 
-**Two men who asked for asylum.** One came in 2017. His case was closed and the allowance stopped [FQ0078]. In 2022 he sold fruit on the street, the police took his goods, and he hadn't been home for five years [FQ0077, FQ0079, FQ0080]. The other was refused after about half a year. In January 2026 he had waited over a year for the court, working 12 to 13 hours for what others get for eight. Has he hope? "Not at all" [FQ0126, FQ0127, FQ0129, FQ0076].
+**Two men who asked for asylum.** One, a street seller, came in 2017, he said in August 2022 (interviewed by SR Selim reja). His case was closed and the allowance stopped [FQ0078]. In 2022 he sold fruit on the street, the police took his goods, and he hadn't been home for five years [FQ0077, FQ0079, FQ0080]. The other was refused after about half a year (interviewed by Mahmudul Hassan, January 2026). In January 2026 he had waited over a year for the court, working 12 to 13 hours for what others get for eight. Has he hope? "Not at all" [FQ0126, FQ0127, FQ0129, FQ0076].
 
-**What decides it.** We think it is one thing: whether you arrive with a French permit for a real job. Without it, the work that is left can't pay back a loan. People spend Tk 10 to 20 lakh to come, an interviewer said in 2022 [FQ0082]. On Tk 15 lakh at 24% a year, the most a microcredit NGO may charge, the interest alone is Tk 30,000 a month, about EUR 220 [LQ0002, FQ0136]. This rests on one large study and three men.
+**What decides it.** We think it is one thing: whether you arrive with a French permit for a real job. Without it, the work that is left can't pay back a loan. People spend Tk 10 to 20 lakh to come, said the man who interviewed the street seller in 2022 (SR Selim reja) [FQ0082]. On Tk 15 lakh at 24% a year, the most a microcredit NGO may charge, the interest alone is Tk 30,000 a month, about EUR 220 [LQ0002, FQ0136]. This rests on one large study and three men.
 
 ### What goes wrong
 
@@ -841,9 +841,9 @@ It costs EUR 99.80 for the request and EUR 85.80 for the card, at the lower rate
 
 Much of this part and the next comes from 19 videos, 2022 to November 2026. About fifteen men and at least six women who live or lived in Portugal speak. It can't show how often things happen. Nobody who lost all their money speaks, nor anyone from the farms of Odemira.
 
-**What people pay.** In 2025 nobody came for under Tk 20 lakh and many paid Tk 22 to 25 lakh, says a man who asked around [YT0058, YT0059]. In July 2026 agencies asked for Tk 25 to 26 lakh [YT0088]. A man who arrived in autumn 2026 paid about Tk 28 lakh. It took nine months and one refusal [YT0095, YT0096].
+**What people pay.** In 2025 nobody came for under Tk 20 lakh and many paid Tk 22 to 25 lakh, says a Bangladeshi living there who asked others (Portugal Probashi, December 2025) [YT0058, YT0059]. In July 2026 agencies asked for Tk 25 to 26 lakh [YT0088]. A man who arrived in autumn 2026, interviewed at Porto airport, paid about Tk 28 lakh. It took nine months and one refusal (interviewed by BJB21, November 2026) [YT0095, YT0096].
 
-**What is asked for later,** as a video maker in Portugal listed it in 2025:
+**What is asked for later,** as Manaf, who lives in Portugal, listed it (Learn with Manaf, April 2025):
 
 - the India trip and your air ticket [YT0056, YT0057];
 - EUR 500 to 1,000 to meet you at the airport [YT0052];
@@ -857,11 +857,11 @@ Much of this part and the next comes from 19 videos, 2022 to November 2026. Abou
 
 **Pay and hours as people tell them:**
 
-- **Farm.** One man got EUR 45 a day for 8 hours picking apples, with a room of his own for EUR 100 a month (2025) [YT0072, YT0073, YT0074]. Some months have only 15 days' work [YT0100]. Slow berry pickers are kept only for the two seasons [YT0114].
+- **Farm.** A farm worker with a Portuguese company got EUR 45 a day for 8 hours picking apples, with a room of his own for EUR 100 a month (Europe Theke Rakib Bolsi, October 2025) [YT0072, YT0073, YT0074]. Some months have only 15 days' work [YT0100]. Slow berry pickers are kept only for the two seasons [YT0114].
 - **Restaurant or shop.** With a Bangladeshi owner it may be 60 to 80 hours a week for the minimum wage or less [YT0065]. Kitchen helpers can reach EUR 1,200 to 1,500, and chefs EUR 1,500 to 2,000 [YT0067, YT0068].
-- **Food delivery.** One rider says EUR 30 to 50 a day by electric bicycle, for 8 to 10 hours, before the cost of the bicycle (2026) [YT0083]. He made EUR 15 on his first day [YT0085]. There are more riders than orders [YT0034].
+- **Food delivery.** A Bangladeshi with about a year of deliveries in Portugal says EUR 30 to 50 a day by electric bicycle, for 8 to 10 hours, before the cost of the bicycle (The Travelar With Selim, October 2026) [YT0083]. He made EUR 15 on his first day [YT0085]. There are more riders than orders [YT0034].
 
-**Women** were 90 of the 7,968 people cleared in 2026 [YT0138]. One said in 2022 that restaurant and shop work is very heavy, and office work is very hard to get without the card [YT0131, YT0132].
+**Women** were 90 of the 7,968 people cleared in 2026 [YT0138]. One who had been in Portugal a year and a half said in July 2022 (interviewed by Rasel Ahammed PT) that restaurant and shop work is very heavy, and office work is very hard to get without the card [YT0131, YT0132].
 
 **Rooms.** A bed in a shared Lisbon room costs about EUR 200 a month [YT0046]. In 2024 that could mean six people in the room [YT0118]. Outside Lisbon a bed is about EUR 150 [YT0047].
 
@@ -873,23 +873,23 @@ Much of this part and the next comes from 19 videos, 2022 to November 2026. Abou
 
 ### What goes wrong
 
-**The company isn't there.** Many who come can't find the company on their contract, a video maker said in 2025 [YT0110]. Another heard in July 2026 that a man with a D1 visa was sent back from Porto airport because officers couldn't reach his employer [YT0062].
+**The company isn't there.** Many who come can't find the company on their contract, said the man in Portugal who runs Euro World By Khan (June 2025) [YT0110]. Nayem Hasan, who makes videos in Lisbon, heard in July 2026 (Nayem Hasan Vlog) that a man with a D1 visa was sent back from Porto airport because officers couldn't reach his employer [YT0062].
 
-**There is little work.** You have to look for it yourself [YT0102]. A presenter said in November 2026 that you may find none for five or six months [YT0108]. Bring money to live on for six months [YT0061].
+**There is little work.** You have to look for it yourself [YT0102]. The presenter of Europe Guide By A.R, who guides people to Europe but doesn't live in Portugal, said in November 2026 that you may find none for five or six months [YT0108]. Bring money to live on for six months [YT0061].
 
-**The card is slow.** It takes six or seven months, and longer for some [YT0040]. In December 2026 a Bangladeshi who had been there nearly two years still had none [YT0025].
+**The card is slow.** It takes six or seven months, and longer for some [YT0040]. In December 2026 a Bangladeshi who had been there nearly two years told bdnews24 he still had none [YT0025].
 
 **A harder mood.** In October 2025 a billboard of the Chega party in Montijo, with its leader André Ventura, read "This is not Bangladesh", part of its anti-immigration campaign [GO0145]. The Casa do Bangladesh organisation said the matter had come to the attention of the Bangladesh embassy and government [GO0146].
 
-**Labour firms keep part of the pay.** Two farm workers say the same: Portuguese companies paid them properly, while Asian labour firms paid late or kept back days and tax [YT0075, YT0077, YT0115].
+**Labour firms keep part of the pay.** The apple picker above (Europe Theke Rakib Bolsi, October 2025) and a Bangladeshi supervisor on a raspberry farm near Tavira (interviewed by Nayem Hasan Vlog, May 2024) say the same: Portuguese companies paid them properly, while Asian labour firms paid late or kept back days and tax [YT0075, YT0077, YT0115].
 
-**What decides it.** We think three things: a real employer who answers the phone, a trade or a relative who can find you work, and money that isn't borrowed. Your visa, your entry and your card all rest on the employer. After that, work goes to people who know a trade or know someone [YT0043, YT0109]. Three men there warn against a loan, or say the money can't be earned back [YT0049, YT0098, YT0121]. Many people have left for other European countries once they had the passport [YT0071]. At 10 years, that reason is weaker. The man who did best, with five shops, came in 2019 by the road that is now closed. He worked 28 months without a day off, then got about EUR 25,000 from family and friends [YT0124, YT0127, YT0128].
+**What decides it.** We think three things: a real employer who answers the phone, a trade or a relative who can find you work, and money that isn't borrowed. Your visa, your entry and your card all rest on the employer. After that, work goes to people who know a trade or know someone [YT0043, YT0109]. Three men there warn against a loan, or say the money can't be earned back: Manaf (Learn with Manaf, January 2026), the newcomer at Porto airport (interviewed by BJB21, November 2026) and a man six months in Lisbon (Adventures of Mani Rahman, March 2024) [YT0049, YT0098, YT0121]. Many people have left for other European countries once they had the passport [YT0071]. At 10 years, that reason is weaker. The man who did best, a Bangladeshi with five small shops (interviewed by Ashraful's Vlog, July 2025), came in 2019 by the road that is now closed. He worked 28 months without a day off, then got about EUR 25,000 from family and friends [YT0124, YT0127, YT0128].
 
 **Before you pay:**
 
 - Speak to the owner yourself. Ask what the work is, where you will sleep, and who meets you.
 - Ask him for the embassy's reply about your date. The embassy always confirms with the company [YT0140].
-- Pay nothing large until VFS has emailed the date to you, and the biggest part only when you hold the visa. No agent can decide a date [YT0006]. In November 2026 a newcomer said appointments were off [YT0103]. A presenter who guides people to Europe said few come out and most companies are refused [YT0105].
+- Pay nothing large until VFS has emailed the date to you, and the biggest part only when you hold the visa. No agent can decide a date [YT0006]. In November 2026 the newcomer at Porto airport said appointments were off (interviewed by BJB21) [YT0103]. The presenter of Europe Guide By A.R, who guides people to Europe, said few come out and most companies are refused (the same month) [YT0105].
 - Get in writing who pays for India, the ticket, the numbers, the lawyer, the address paper, the tax and the card.
 - "Visa only, no job"? Don't go. The visa isn't for looking for work [YT0001].
 
@@ -899,7 +899,7 @@ Much of this part and the next comes from 19 videos, 2022 to November 2026. Abou
 
 - **You aren't paid, or the hours are too long.** You have the same rights as a Portuguese worker [YT0163]. Keep your signed contract, every pay slip and a list of the days you worked. Complain to ACT, the government's labour inspectors. It is free, and they keep your name secret [YT0170]. Fill in the form online, where you log in with your tax number and password, or take it to the ACT office for the place you work [YT0178]. For questions, call 300 069 300 on working days, 9:00 to 12:30 [YT0169].
 - **You need someone who speaks Bangla.** The government had a free telephone interpreter service with Bangla on its list in 2024: 808 257 257 from a landline or +351 218 106 191 from a mobile, on working days, 9:00 to 19:00 [YT0171, YT0172].
-- **The company has gone.** One man says AIMA takes another company's contract of 6 months or more if you explain why [YT0111]. AIMA's own page doesn't say this, so ask AIMA first.
+- **The company has gone.** The man in Portugal who runs Euro World By Khan (June 2025) says AIMA takes another company's contract of 6 months or more if you explain why [YT0111]. AIMA's own page doesn't say this, so ask AIMA first.
 - **Your card is coming.** Give an address where you can collect it yourself.
 
 **AIMA:** +351 217 115 000, Monday to Friday 8:00 to 20:00 [OD0147].
@@ -935,7 +935,7 @@ Egypt's other government scholarships for international students are applied for
 
 ### Is it open, and how people go
 
-**For work: no, not through an agency or broker.** Thailand and Bangladesh have no agreement on sending workers, said a Bangladeshi who has lived in Pattaya for about 20 years and runs a business there, in August 2026 [SQ0001]. That month Bangladesh's minister said one could be signed soon [SQ0012], and the state minister asked Thailand to recruit through BOESL [SQ0013]. In July the two sides talked of about 10,000 jobs [SQ0011]. We found no report that it was signed by 17 December 2026. The Thai side also raised Bangladeshis who overstay or use Thailand to reach other countries [SQ0014]. So a misused tourist visa can harm the workers who come later. Bangladesh cleared three people for Thailand from 1 January to 16 December 2026 [SQ0015].
+**For work: no, not through an agency or broker.** Thailand and Bangladesh have no agreement on sending workers, said a Bangladeshi restaurant owner who has lived in Pattaya for about 20 years (interviewed by the channel Shishir Sikto UNCUT, August 2026) [SQ0001]. That month Bangladesh's minister said one could be signed soon [SQ0012], and the state minister asked Thailand to recruit through BOESL [SQ0013]. In July the two sides talked of about 10,000 jobs [SQ0011]. We found no report that it was signed by 17 December 2026. The Thai side also raised Bangladeshis who overstay or use Thailand to reach other countries [SQ0014]. So a misused tourist visa can harm the workers who come later. Bangladesh cleared three people for Thailand from 1 January to 16 December 2026 [SQ0015].
 
 **One lawful way exists, for a person an employer there really wants.** The employer first gets an approval letter from Thailand's labour ministry [SQ0009]. You then apply yourself for a Non-Immigrant B visa on thaievisa.go.th; the fee is Tk 9,000 [OD0127]. You need a work permit before you start work [SQ0008]. The page we took this from has no date, so ask the Thai embassy in Dhaka for today's papers. If you work without a permit you can be fined THB 5,000 to 50,000, sent home, and refused a work permit for two years [SQ0080].
 
@@ -962,13 +962,13 @@ A DTV application must be approved by the embassy before the fee is paid; the DT
 
 ### What goes wrong
 
-**A "Thailand work visa" is the bait.** Anyone who offers you a work visa or permit for Thailand is a broker who will take your money, the Pattaya businessman says [SQ0002]. The exception is an employer who can show you the labour ministry's letter with your name on it. The businessman gains nothing by warning you: he would like Bangladeshi staff, but has to hire others [SQ0003].
+**A "Thailand work visa" is the bait.** Anyone who offers you a work visa or permit for Thailand is a broker who will take your money, says the Bangladeshi restaurant owner in Pattaya (interviewed by the channel Shishir Sikto UNCUT, August 2026) [SQ0002]. The exception is an employer who can show you the labour ministry's letter with your name on it. He gains nothing by warning you: he would like Bangladeshi staff, but has to hire others [SQ0003].
 
-**Tk 1.8 to 2 lakh for a visit visa is a sign of something else.** He puts the whole visit visa at Tk 8,000 to 9,000 with an agency's charge [SQ0007]. Brokers who ask far more may be moving people on to Cambodia [SQ0005]. On a tourist visa you must go home again [SQ0004].
+**Tk 1.8 to 2 lakh for a visit visa is a sign of something else.** The restaurant owner puts the whole visit visa at Tk 8,000 to 9,000 with an agency's charge [SQ0007]. Brokers who ask far more may be moving people on to Cambodia [SQ0005]. On a tourist visa you must go home again [SQ0004].
 
-**Malaysia or "a better country" through Thailand.** Crossing without papers is illegal. People who are caught go to jail in Thailand, he says [SQ0006].
+**Malaysia or "a better country" through Thailand.** Crossing without papers is illegal. People who are caught go to jail in Thailand, the restaurant owner says [SQ0006].
 
-**Myanmar.** A news report in October 2026 tells the pattern: an IT or customer service job at USD 800 to 1,500 a month, a fee of Tk 4 to 8 lakh, and a car waiting at Bangkok airport [SQ0016, SQ0017, SQ0018]. The car goes to the border, and the job is forced online cheating (see "Cambodia, Myanmar and Laos: scam compounds" in the Illegal routes doc). If a driver won't say where he is going, stay inside the airport, among people. Go to the airport police or an immigration officer, and call the embassy.
+**Myanmar.** A Jamuna TV report of October 2026 tells the pattern: an IT or customer service job at USD 800 to 1,500 a month, a fee of Tk 4 to 8 lakh, and a car waiting at Bangkok airport [SQ0016, SQ0017, SQ0018]. The car goes to the border, and the job is forced online cheating (see "Cambodia, Myanmar and Laos: scam compounds" in the Illegal routes doc). If a driver won't say where he is going, stay inside the airport, among people. Go to the airport police or an immigration officer, and call the embassy.
 
 **Visit visas.** The Thai official warned that papers submitted through agents should be checked, that there could be fines, and that an applicant with forged or false documents may be blacklisted [GO0086]. In May 2026 tourism sector people said Thai visas were taking a long time and applications were regularly refused, some even from people who had held a Thai visa before [GO0362].
 
@@ -995,11 +995,11 @@ Before that Laos grew fast. 4,034 people were cleared in 2026 up to 16 December,
 
 ### What it costs and pays
 
-This comes from one presenter who sends people to Laos, the men he filmed at one building site, and news reports. He says good things about Laos, so his warnings count for more than his praise. The men's labour supplier stood beside them while they spoke.
+This comes from the presenter of Time to Travel Bangla, who sends people to Laos, the men he filmed at one building site there (videos of July and August 2026), and news reports. He says good things about Laos, so his warnings count for more than his praise. The men's labour supplier stood beside them while they spoke.
 
-- **Cost:** a foreman he sent paid Tk 3.5 lakh [SQ0032]. The stranded men paid Tk 4.5 to 6 lakh [SQ0029]. At Dhaka airport he met men who had paid Tk 8.5 lakh and thought Laos was in Europe [SQ0040]. It is a poor country in Asia, next to Thailand.
-- **Who keeps part of the pay:** most people go through a labour supplier [SQ0069]. He says the site pays USD 600 to 700 and the worker gets USD 400 to 450, and some USD 350 [SQ0042, SQ0041, SQ0105].
-- **Pay on site:** one man got USD 460 in a month, with nothing for days without work [SQ0036, SQ0037]. No one gives his hours.
+- **Cost:** a foreman the presenter sent paid Tk 3.5 lakh [SQ0032]. The stranded men paid Tk 4.5 to 6 lakh [SQ0029]. At Dhaka airport the presenter met men who had paid Tk 8.5 lakh and thought Laos was in Europe [SQ0040]. It is a poor country in Asia, next to Thailand.
+- **Who keeps part of the pay:** most people go through a labour supplier [SQ0069]. The presenter says the site pays USD 600 to 700 and the worker gets USD 400 to 450, and some USD 350 [SQ0042, SQ0041, SQ0105].
+- **Pay on site:** a worker at the site he filmed got USD 460 in a month, with nothing for days without work [SQ0036, SQ0037]. No one gives his hours.
 
 **A worked sum, for before Laos closed.** It is not open now. USD 1 is Tk 124 [LQ0001]. Interest at 24% a year is the most a microcredit NGO may charge [LQ0002].
 
@@ -1010,11 +1010,11 @@ This comes from one presenter who sends people to Laos, the men he filmed at one
 
 - **The supplier runs off with the pay.** At the site he filmed, one had left with the pay of 25 men [SQ0038]. Two of the men there were still owed for earlier sites: two months, and a month and a half [SQ0034, SQ0035].
 - **Another job, or none** [SQ0043].
-- **No residence card.** Some stay on illegally [SQ0044]. One supplier says putting a worker's late papers right costs him USD 800, with fines [SQ0039].
+- **No residence card.** Some stay on illegally [SQ0044]. The labour supplier at the site he filmed says putting a worker's late papers right costs him USD 800, with fines [SQ0039].
 - **Held from the first day.** The 20 men say their passports were taken as they left the airport and they were kept in a house for over two months, with no work and little food [SQ0098, SQ0031]. They are told to pay again to get the passports back [SQ0030]. The men who arranged it blame each other and say money is owed [SQ0101]. On 23 November the house owner told them to leave [SQ0099]. We don't know what happened next.
 - **Scam compounds** hold people in Laos too (see "Cambodia, Myanmar and Laos: scam compounds" in the Illegal routes doc).
 
-**What decides it.** We think it is who holds your pay and your papers. At the site he filmed, the owner now hands over wages only if they are paid out in front of her and the men [SQ0075]. One man who is still owed for an earlier site has been paid there [SQ0076]. This rests on one site and one presenter.
+**What decides it.** We think it is who holds your pay and your papers. At the site he filmed, the owner now hands over wages only if they are paid out in front of her and the men [SQ0075]. A worker there who is still owed for an earlier site has been paid there [SQ0076]. This rests on one site and the presenter of Time to Travel Bangla (August 2026).
 
 **Before you pay:** don't, while Laos is closed. If it opens again, see the embassy's check of the company and the ministry's approval first. Get in writing who pays you, and who makes the residence card and by when.
 
@@ -1048,12 +1048,12 @@ This comes from one presenter who sends people to Laos, the men he filmed at one
 
 ### What goes wrong
 
-About nine men tell the same story in three videos from 2024 and 2025. All went through brokers. We don't know how common it is.
+About nine men tell the same story in three videos from 2024 and 2025: one who came home (JA MOHON, June 2025), a group stranded outside the embassy in Hanoi (Asian Television, January 2025) and a group leaving from Ho Chi Minh City airport (filmed by Rahman TR, October 2024). All went through brokers. We don't know how common it is.
 
 - **A visa of three months or less, and a promise.** They were told a work permit or a residence card would follow. It didn't [SQ0056, SQ0060].
-- **Little or no pay.** One paid Tk 3.5 lakh, was promised Tk 40,000 a month and got about Tk 25,000 [SQ0055, SQ0057]. Another says he worked 19 hours a day for Tk 22,000 to 24,000 [SQ0059], and that living took Tk 12,000 to 15,000 of it [SQ0106].
-- **Locked in.** Men at Ho Chi Minh City airport in 2024 said they had been held and had to escape [SQ0107, SQ0108].
-- **"Wait a little longer."** One broker said this until the visa was nearly over [SQ0077]. The man bought his own ticket and left two days before it ended [SQ0058, SQ0109]. He still lost his Tk 3.5 lakh.
+- **Little or no pay.** The man who came home paid Tk 3.5 lakh, was promised Tk 40,000 a month and got about Tk 25,000 [SQ0055, SQ0057]. One of the group in Hanoi says he worked 19 hours a day for Tk 22,000 to 24,000 [SQ0059], and that living took Tk 12,000 to 15,000 of it [SQ0106].
+- **Locked in.** Men at Ho Chi Minh City airport in October 2024 said they had been held and had to escape [SQ0107, SQ0108].
+- **"Wait a little longer."** The broker of the man who came home said this until the visa was nearly over [SQ0077]. The man bought his own ticket and left two days before it ended [SQ0058, SQ0109]. He still lost his Tk 3.5 lakh.
 
 "Go now, the card comes later" means no. Working on such a visa is illegal [SQ0079], and it is you who is fined.
 
@@ -1092,15 +1092,15 @@ Much of this comes from eight YouTube videos on six channels, 2024 to November 2
 
 **What it should cost.** The High Commission says Tk 2 to 2.5 lakh in all, with the air fare, medical, BMET clearance and the agent's profit, and never more than Tk 2.75 lakh [IQ0173]. Some figures on its page are old. BOESL's own list in May 2026 was longer: a service charge of Tk 44,850 by pay order, air fare of Tk 2.2 to 2.4 lakh, agent fee Tk 20,000, job placement Tk 15,000, work permit legalisation Tk 15,000 and verification Tk 10,000 [GO0192]. That is about Tk 3.25 to 3.45 lakh.
 
-**What people pay.** A man who came in spring 2026 speaks of Tk 6 to 7 lakh [IQ0079]. Show your agency the High Commission's figure and ask what the rest is for.
+**What people pay.** Rakibul Islam, who came in spring 2026, speaks of Tk 6 to 7 lakh (his channel Probash Life BD, June 2026) [IQ0079]. Show your agency the High Commission's figure and ask what the rest is for.
 
 **Pay, with the hours.** FJD 1 is Tk 53.55 [IQ0140].
 
 - **The law:** at least FJD 5.00 an hour since 1 April 2025 [IQ0168]. The High Commission gives FJD 6.50 as the lowest [IQ0175].
 - **Usual,** says the High Commission: FJD 1,200 to 1,300 a month, more for the very skilled [IQ0174].
 - **BOESL's jobs:** most trades FJD 6.50 to 7.50 an hour [GO0190]. At 48 hours a week that is about Tk 72,000 to 83,500 a month. Heavy vehicle drivers got FJD 250 to 350 a week [GO0189].
-- **The man above** gives FJD 5.50 an hour as the lowest. About Tk 54,000 a month comes in, and Tk 40,000 is left after food [IQ0080, IQ0081, IQ0082]. He doesn't give his hours. A full 48-hour week would bring about Tk 61,000.
-- **A building site in Nadi (December 2024):** FJD 50 for a day of eight hours [IQ0102].
+- **Rakibul Islam, the newcomer above,** gives FJD 5.50 an hour as the lowest. About Tk 54,000 a month comes in, and Tk 40,000 is left after food [IQ0080, IQ0081, IQ0082]. He doesn't give his hours. A full 48-hour week would bring about Tk 61,000.
+- **A building worker in Nadi, interviewed by Boni Amin (December 2024):** FJD 50 for a day of eight hours [IQ0102].
 
 **Living.** The company gives a shared room, cooking things and transport, and pays water, power and gas, says the High Commission. This must be in your contract [IQ0205]. Food is FJD 400 to 500 a month if you cook together [IQ0176].
 
@@ -1111,7 +1111,7 @@ Much of this comes from eight YouTube videos on six channels, 2024 to November 2
 
 ### What goes wrong
 
-**"First Fiji, then Australia" is a lie.** A Fiji permit gives you no right to enter or work in Australia or New Zealand. The High Commission says the same: whoever promises it is lying [IQ0180]. A crane driver paid Tk 6 lakh [IQ0088]. He was told a job in Australia would follow in a few months [IQ0087]. He got 88 dollars for six days' work, where he had been promised 550 [IQ0089]. He was as good as a prisoner for two and a half months [IQ0187], and came home after his family had sold what they had [IQ0090]. A second man, who answered a Facebook advert, hurt his foot in a garage and wasn't taken to a doctor [IQ0188]. The television report (February 2024) said more than 100 others were stuck [IQ0092]. A travel agency with no licence had given false contracts and sent people on another agency's clearance [IQ0093, IQ0094]. So a clearance alone doesn't prove the job.
+**"First Fiji, then Australia" is a lie.** A Fiji permit gives you no right to enter or work in Australia or New Zealand. The High Commission says the same: whoever promises it is lying [IQ0180]. A crane driver told Channel 24 that he paid Tk 6 lakh [IQ0088]. He was told a job in Australia would follow in a few months [IQ0087]. He got 88 dollars for six days' work, where he had been promised 550 [IQ0089]. He was as good as a prisoner for two and a half months [IQ0187], and came home after his family had sold what they had [IQ0090]. A second man, who answered a Facebook advert, hurt his foot in a garage and wasn't taken to a doctor [IQ0188]. The Channel 24 report (February 2024) said more than 100 others were stuck [IQ0092]. A travel agency with no licence had given false contracts and sent people on another agency's clearance [IQ0093, IQ0094]. So a clearance alone doesn't prove the job.
 
 **Less pay than you were promised, even through a legal agency.** Fiji's director of labour standards said so in July 2026, and named Bangladesh as an example [IQ0070]. Fiji's Human Rights Commission said in October 2025 that workers sign one contract in Bangladesh and find things different in Fiji, and some sign blank paper [IQ0161, IQ0162]. Never sign a blank page. Keep a photo of every page you sign, and send it to your family.
 
@@ -1127,15 +1127,15 @@ In the three years to March 2026 the labour ministry recorded 147 cases from mig
 
 - **False permits are common.** Fiji's head of immigration said so in July 2026, about agents in India [IQ0159]. Officers question arriving workers, and a permit doesn't guarantee entry [IQ0160].
 - **Ask for the Terms and Conditions form.** You and the employer must both sign it by hand, in front of a notary or similar witness [IQ0172]. It says who pays your way home. If nobody shows it to you, ask why before you pay.
-- **Ask for the High Commission's check.** It verifies work permits when the agency in Bangladesh sends the permit, contract, demand letter and its licence, for AUD 15 [IQ0185]. Ask to see its answer. A man who sends workers says it refuses weak companies, and then no clearance comes [IQ0099].
+- **Ask for the High Commission's check.** It verifies work permits when the agency in Bangladesh sends the permit, contract, demand letter and its licence, for AUD 15 [IQ0185]. Ask to see its answer. A man who sends workers to Fiji says (Rajdhani 24, July 2026) it refuses weak companies, and then no clearance comes [IQ0099].
 - **Check the permit letter yourself** at immihub.immigration.gov.fj, under Permit Letter Verification [OD0196].
 - **For a building job,** ask the name and place of the project.
-- **Visa in a month or two?** Don't believe it. A worker there says four to six months [IQ0084]. A man who makes videos about Fiji says at least four to five, and for some up to ten [IQ0145, IQ0186].
-- **Ask to speak to the employer yourself.** The same video maker says the owner interviews workers, in English or Hindi [IQ0098]. That is one man's word, from 2024. A call proves little on its own, because a cheat can fake it. No call at all is a warning.
-- **An offer letter isn't a visa,** he says [IQ0097]. Some agencies show forged papers and then ask for the clearance and ticket money [IQ0095].
+- **Visa in a month or two?** Don't believe it. Rakibul Islam, a newcomer in Fiji, says four to six months (Probash Life BD, November 2026) [IQ0084]. The man who makes videos about Fiji on the channel Sohel Rana says at least four to five, and for some up to ten (September 2024) [IQ0145, IQ0186].
+- **Ask to speak to the employer yourself.** The same video maker says the owner interviews workers, in English or Hindi [IQ0098]. That is his word alone, from 2024. A call proves little on its own, because a cheat can fake it. No call at all is a warning.
+- **An offer letter isn't a visa,** says the same video maker [IQ0097]. Some agencies show forged papers and then ask for the clearance and ticket money [IQ0095].
 - **A shop, packing or hotel job** that needs no skill, for a high price? Be very careful. Few people are cleared for these.
 
-**When the contract ends.** You go home unless the company renews [IQ0083]. Renewal is the company's job and costs you nothing. Remind it three to four months before the end [IQ0179]. One man there says more people are being sent back after three years now [IQ0085]. Don't plan on a second contract.
+**When the contract ends.** You go home unless the company renews [IQ0083]. Renewal is the company's job and costs you nothing. Remind it three to four months before the end [IQ0179]. A Bangladeshi in Fiji says (interviewed by Vibes OF fiji, October 2026) more people are being sent back after three years now [IQ0085]. Don't plan on a second contract.
 
 **Changing company.** Not during the contract. If the company has no work and releases you, you may move to another, but only after Immigration permits it [IQ0177].
 
@@ -1181,6 +1181,10 @@ On 1 November 2025 immigration police at Dhaka airport stopped 22 of 30 workers 
 
 Nepal still gives Bangladeshis a visa on arrival, tourism sector people said in May 2026; a ticket under Tk 40,000 is hard to find [GO0363]. As SAARC citizens, Bangladeshis get a free visa of up to 30 days on their first visit in a visa year; after that a multiple-entry tourist visa costs US$30 for 15 days, US$50 for 30 days or US$125 for 90 days [OD0207, OD0208]. An extension costs US$45 for at least 15 days plus US$3 for each extra day, with a late fine of US$5 a day [OD0209]. The Bangladesh Embassy in Kathmandu is at Basundhara, Ward No. 3, Chakrapath, phone +977 1 4970130 [OD0210]. Brokers have flown young men promised Australia to Kathmandu instead and held them there for ransom (see Australia) [GO0187, GO0201].
 
+## Hong Kong
+
+BOESL, the government's own recruiting agency, sends women for house work. Its May 2026 notice asked for 150 women aged 22 to 45 with Cantonese or English and two years' experience, at HKD 5,100 a month, for Tk 1,85,510 paid to BOESL [WN0001]. The rest is in the For women going abroad to work guide, Hong Kong.
+
 ## Mauritius
 
 ### Is it open, and how people go
@@ -1200,9 +1204,9 @@ The Prime Minister's office also checks each new application for a Bangladeshi [
 
 ### What it costs and pays
 
-This comes from nine YouTube videos on five channels, February 2025 to September 2026. One man gives garment pay, and two supermarket workers give their own. One video maker who lives there made five of the nine. No woman speaks, nor anyone who wasn't paid. It can't show how often things happen.
+This comes from nine YouTube videos on five channels, February 2025 to September 2026. A Bangladeshi who works there gives garment pay (Shimul Vlog 65), and two supermarket workers give their own (interviewed by Mauritius Bangla Explorer). The video maker who runs Mauritius Bd and lives there made five of the nine. No woman speaks, nor anyone who wasn't paid. It can't show how often things happen.
 
-**What people pay.** Some pay Tk 4 lakh, some Tk 5 lakh, some more, the video maker said in August 2026 [IQ0040]. By Mauritian law it should be nothing. The wait can be 20 to 45 days, or six to nine months [IQ0042].
+**What people pay.** Some pay Tk 4 lakh, some Tk 5 lakh, some more, the man who runs Mauritius Bd and lives there said in August 2026 [IQ0040]. By Mauritian law it should be nothing. The wait can be 20 to 45 days, or six to nine months [IQ0042].
 
 **The floor.** The legal minimum is Rs 17,745 a month since 1 January 2026 [IQ0153]. It was Rs 17,110 in 2025 [IQ0018]. It has gone up each January for two years, so ask for the new figure if you sign in 2027. Don't sign for less.
 
@@ -1210,16 +1214,16 @@ This comes from nine YouTube videos on five channels, February 2025 to September
 
 | Work | Hours | Pay a month |
 |---|---|---|
-| Garment factory (September 2026) | 5 days a week [IQ0057]. Nobody gives the hours a day | Basic Rs 17,745, which is the legal minimum. With overtime Rs 18,000 to 23,000 [IQ0053, IQ0056] |
-| Supermarket, after six years (October 2025) | 8 a day for the basic [IQ0058] | Basic Rs 19,500. With everything Rs 30,000 to 32,000 [IQ0059] |
-| Building, the video maker's figures (May 2026) | Morning to evening [IQ0052] | Helper Rs 12,000 to 18,000, most of it below the legal minimum. Good mason Rs 25,000 to 35,000 [IQ0050, IQ0051] |
+| Garment factory (Shimul Vlog 65, September 2026) | 5 days a week [IQ0057]. Nobody gives the hours a day | Basic Rs 17,745, which is the legal minimum. With overtime Rs 18,000 to 23,000 [IQ0053, IQ0056] |
+| Supermarket, after six years (interviewed by Mauritius Bangla Explorer, October 2025) | 8 a day for the basic [IQ0058] | Basic Rs 19,500. With everything Rs 30,000 to 32,000 [IQ0059] |
+| Building, figures of the man who runs Mauritius Bd (May 2026) | Morning to evening [IQ0052] | Helper Rs 12,000 to 18,000, most of it below the legal minimum. Good mason Rs 25,000 to 35,000 [IQ0050, IQ0051] |
 
 We found no one who tells his own pay from a building site or a hotel.
 
-- **What is cut.** The man who gives garment pay says about Rs 3,000 goes for room and food [IQ0054]. The guide lets up to Rs 3,000 count inside the minimum wage, but its English and French texts say opposite things about garment factories [IQ0018]. Ask the Unit below. A social contribution also comes off [IQ0149]. Nothing may be cut for uniforms, safety gear or tools [IQ0021]. Your pay slip must show every cut [IQ0019].
-- **Overtime.** Count on the basic pay only. The video maker says most of the time there is none in garments, or very little (February 2025) [IQ0155]. Where there was, it paid a little under Rs 90 an hour [IQ0055]. On a day with more than two hours of it, a free meal or Rs 85 is due [IQ0023].
-- **Dormitory and food.** Each worker must have his own bed [IQ0022]. The video maker says company food is so bad that men buy their own [IQ0049].
-- **What you spend.** Rs 4,000 a month goes on phone, soap and the like, even if you eat the company's food, he says. With food of your own it is Rs 8,000 [IQ0047, IQ0048]. For a building worker he says Rs 10,000 to 12,000 [IQ0156]. The two supermarket workers say they send home about Tk 60,000 to 65,000 a month [IQ0142].
+- **What is cut.** The man who runs Shimul Vlog 65 and gives garment pay says about Rs 3,000 goes for room and food [IQ0054]. The guide lets up to Rs 3,000 count inside the minimum wage, but its English and French texts say opposite things about garment factories [IQ0018]. Ask the Unit below. A social contribution also comes off [IQ0149]. Nothing may be cut for uniforms, safety gear or tools [IQ0021]. Your pay slip must show every cut [IQ0019].
+- **Overtime.** Count on the basic pay only. The man who runs Mauritius Bd says most of the time there is none in garments, or very little (February 2025) [IQ0155]. Where there was, it paid a little under Rs 90 an hour [IQ0055]. On a day with more than two hours of it, a free meal or Rs 85 is due [IQ0023].
+- **Dormitory and food.** Each worker must have his own bed [IQ0022]. The same man says company food is so bad that men buy their own [IQ0049].
+- **What you spend.** Rs 4,000 a month goes on phone, soap and the like, even if you eat the company's food, says the man who runs Mauritius Bd. With food of your own it is Rs 8,000 [IQ0047, IQ0048]. For a building worker he says Rs 10,000 to 12,000 [IQ0156]. The two supermarket workers say they send home about Tk 60,000 to 65,000 a month [IQ0142].
 
 **A worked sum for a garment worker,** before the social contribution, with interest at 24% a year, the most a microcredit NGO may charge [LQ0002]. All three take Rs 3,000 for room and food off the pay.
 
@@ -1272,30 +1276,30 @@ We found no one who tells his own pay from a building site or a hotel.
 3. Ask for the Gainful Occupation Permit (GOP), the work permit. It is for one job with one employer [IQ0109]. In 2019 the Consulate of Seychelles in Dhaka had to endorse it [IQ0194]. Ask if it has. Seychelles' Employment Department (below) can tell you if the GOP is real.
 4. Ask for the contract: the job, pay, hours, days off, room, food money, tax, ticket home. By the 2019 rules you need it attested by Seychelles' Employment Department before you may enter, with the smart card, a police clearance and the GOP [IQ0193].
 
-**How the permit works.** Only an employer can apply [IQ0107]. He must advertise the job and show that no local person is available [IQ0108]. Immigration takes three months, sometimes four, says a Bangladeshi who works there [IQ0122]. The 2019 agreement also asks you to speak basic English [IQ0196].
+**How the permit works.** Only an employer can apply [IQ0107]. He must advertise the job and show that no local person is available [IQ0108]. Immigration takes three months, sometimes four, says Sharif Hossain, a Bangladeshi who works there (his own channel, November 2026) [IQ0122]. The 2019 agreement also asks you to speak basic English [IQ0196].
 
 **What is false**
 
-- "Come as a tourist, we change it to a work permit." Agencies do promise this [IQ0120]. It can't be changed there, says the same man [IQ0121]. Working without a GOP is an offence [IQ0111].
+- "Come as a tourist, we change it to a work permit." Agencies do promise this [IQ0120]. It can't be changed there, Sharif Hossain says (October 2025) [IQ0121]. Working without a GOP is an offence [IQ0111].
 - Adverts for 100 building workers, or for many cleaners or shop staff [IQ0118]. Be very careful with these. In 2026 only 6 people were cleared with a cleaning job on the paper and 17 with a shop or store job [IQ0106].
-- Forged GOPs. He found the same number on two people's papers [IQ0143].
+- Forged GOPs. Sharif Hossain found the same number on two people's papers (February 2026) [IQ0143].
 
 ### What it costs and pays
 
-This comes from eight YouTube videos on three channels, May 2025 to November 2026. Two men who work there speak, and one of them made five of the videos. The third is a presenter. No mason, no woman and no one who came home speaks. The first man calls the agencies fake [IQ0201] and says he sells no visas [IQ0203]. He also says that people like him find jobs there for others [IQ0202]. So weigh what he says about agencies. It can't show how often things happen.
+This comes from eight YouTube videos on three channels, May 2025 to November 2026. Two Bangladeshis who work there speak: Sharif Hossain, who made five of the videos, and Ashik (AR ASHIK VLOGS). The third is the presenter of K Danger2, who doesn't say he lives there. No mason, no woman and no one who came home speaks. Sharif Hossain calls the agencies fake [IQ0201] and says he sells no visas [IQ0203]. He also says that people like him find jobs there for others [IQ0202]. So weigh what he says about agencies. It can't show how often things happen.
 
-**What people pay to go.** We don't know. Neither worker says what he paid. The presenter says Tk 2.5 to 3 lakh at most, and gives no source [IQ0138]. Under the 2019 agreement most of it should be nothing.
+**What people pay to go.** We don't know. Neither worker says what he paid. The presenter of K Danger2 says Tk 2.5 to 3 lakh at most (October 2026), and gives no source [IQ0138]. Under the 2019 agreement most of it should be nothing.
 
 **Pay, with the hours.** SCR 1 is Tk 8.80 [IQ0141].
 
 - **The law:** at least SCR 40.95 an hour (August 2026) [IQ0116]. For 8 hours a day, six days a week, that is about SCR 8,500 a month, or Tk 75,000.
-- **Farm, building, garden, cleaning (2025):** SCR 8,000 to 9,000 a month for 8 hours a day, says the first man [IQ0124]. On farms that is six days a week [IQ0125]. So this is about the minimum. For a 48-hour week, SCR 8,000 is below it.
+- **Farm, building, garden, cleaning (2025):** SCR 8,000 to 9,000 a month for 8 hours a day, says Sharif Hossain [IQ0124]. On farms that is six days a week [IQ0125]. So this is about the minimum. For a 48-hour week, SCR 8,000 is below it.
 - **Restaurant (2025):** 9 to 10 hours a day, SCR 9,000 to 12,000 or more [IQ0127].
-- **The second man's own month (2025):** SCR 14,802 with overtime, SCR 12,931 after tax [IQ0130, IQ0131]. Other months it is SCR 10,000 to 14,000 [IQ0133]. He doesn't name his job or hours.
+- **Ashik's own month (AR ASHIK VLOGS, May 2025):** SCR 14,802 with overtime, SCR 12,931 after tax [IQ0130, IQ0131]. Other months it is SCR 10,000 to 14,000 [IQ0133]. He doesn't name his job or hours.
 
 **What comes off, and what you spend:**
 
-- Tax: 15% of basic pay under SCR 10,000, says the second man [IQ0132]. From SCR 8,500 that leaves 7,225, or about Tk 64,000.
+- Tax: 15% of basic pay under SCR 10,000, says Ashik [IQ0132]. From SCR 8,500 that leaves 7,225, or about Tk 64,000.
 - Room: the company gives it [IQ0134]. By the 2019 agreement it also pays for medical care [IQ0195].
 - Food: where the company doesn't cook, it gives SCR 1,000 to 2,000 a month [IQ0126, IQ0134]. Nobody says if that is enough.
 - Phone: about SCR 500 [IQ0128].
@@ -1305,9 +1309,9 @@ Nobody says what is left to send home. Ask someone who works for that company no
 ### What goes wrong
 
 - **Unpaid wages and mistreatment have happened before.** Seychelles took no new Bangladeshi workers for a year from October 2018, after several cases of mistreatment by employers [IQ0191]. In 2018 a Bangladeshi there got three years in prison for trafficking four people. He had cheated them of money and forced them to work [IQ0200].
-- **Late pay.** In 2026 the first man said one building company owned by a Bangladeshi pays only every three months, and sends home those who complain [IQ0136, IQ0137]. He says it pays them off when they go [IQ0204]. This is his accusation. We haven't heard the company.
+- **Late pay.** In February 2026 Sharif Hossain, who works there, said on his channel that one building company owned by a Bangladeshi pays only every three months, and sends home those who complain [IQ0136, IQ0137]. He says it pays them off when they go [IQ0204]. This is his accusation. We haven't heard the company.
 - **You can't just change jobs.** Since 2021 only workers made redundant, or whose contract has ended, can be considered for a new employer [IQ0115]. If your GOP is cancelled or runs out, you can be sent home as a "prohibited immigrant" [IQ0112].
-- **Little time for your own papers.** The first man gets half a working day a month to go to the bank and immigration [IQ0129]. Some companies give public holidays and some don't [IQ0135].
+- **Little time for your own papers.** Sharif Hossain gets half a working day a month to go to the bank and immigration [IQ0129]. Some companies give public holidays and some don't [IQ0135].
 
 ### Help and contacts
 
@@ -1336,14 +1340,14 @@ On Monday 31 August 2026 Indonesia's navy detained 16 migrants, 8 of them Bangla
 **The visa for work is the long-stay D visa:**
 
 1. **The employer gets your work permit approved in Bulgaria first.** Only then do you ask for the visa [RQ0090].
-2. **You take the visa papers to India.** Bulgaria has no embassy in Bangladesh, and its embassy in New Delhi covers Bangladesh [OD0182]. A centre planned for Dhaka in 2024 [GO0097] hasn't opened for work visas, as far as we can find. A Bangladeshi video maker in Bulgaria said in July 2026 that you can't get the visa from Bangladesh [RQ0105]. A study adviser was told the same about student visas in September 2026 [RQ0091].
-3. **Hand them in at a VFS centre there.** VFS is the company that takes visa papers for the embassy. Since November 2025 it takes Bulgaria's long-stay visa papers in New Delhi, Kolkata, Mumbai, Chennai, Bengaluru and Ahmedabad [RQ0176, RQ0179]. The interview is by video at the centre [RQ0177], a few days later, the video maker says [RQ0108]. Book on visa.vfsglobal.com/ind/en/bgr [RQ0179]. The embassy's news doesn't name Bangladesh [RQ0178], and an undated VFS page sends Bangladeshis to the embassy [RQ0180]. So email consular.delhi@mfa.bg first [OD0183]. Ask which centre takes a Bangladeshi passport and which Indian visa you need, and keep the answer.
+2. **You take the visa papers to India.** Bulgaria has no embassy in Bangladesh, and its embassy in New Delhi covers Bangladesh [OD0182]. A centre planned for Dhaka in 2024 [GO0097] hasn't opened for work visas, as far as we can find. The Bangladeshi in Bulgaria who runs the channel RAJU 3.0, and helps a company bring workers, said in July 2026 that you can't get the visa from Bangladesh [RQ0105]. A study adviser was told the same about student visas in September 2026 [RQ0091].
+3. **Hand them in at a VFS centre there.** VFS is the company that takes visa papers for the embassy. Since November 2025 it takes Bulgaria's long-stay visa papers in New Delhi, Kolkata, Mumbai, Chennai, Bengaluru and Ahmedabad [RQ0176, RQ0179]. The interview is by video at the centre [RQ0177], a few days later, says the man who runs RAJU 3.0 [RQ0108]. Book on visa.vfsglobal.com/ind/en/bgr [RQ0179]. The embassy's news doesn't name Bangladesh [RQ0178], and an undated VFS page sends Bangladeshis to the embassy [RQ0180]. So email consular.delhi@mfa.bg first [OD0183]. Ask which centre takes a Bangladeshi passport and which Indian visa you need, and keep the answer.
 4. **You pay the visa fee, EUR 100** [RQ0088].
 5. **After you land, ask for the residence permit** at the migration office, at least 2 weeks before your visa ends. The visa lasts 6 months [RQ0089].
 
-The video maker says it takes five to seven months in all [RQ0112].
+The man who runs RAJU 3.0 says it takes five to seven months in all (August 2026) [RQ0112].
 
-**The seasonal visa is different.** One presenter says it is the common one, for six or nine months. He says you get no long-stay card, and when it ends you are there illegally if you stay [RQ0124, RQ0125]. Ask which visa you are paying for.
+**The seasonal visa is different.** The presenter of Nazmul The Great says (June 2026) it is the common one, for six or nine months. He says you get no long-stay card, and when it ends you are there illegally if you stay [RQ0124, RQ0125]. Ask which visa you are paying for.
 
 **What Schengen changed.** Bulgaria joined fully on 1 January 2025 [RQ0181]. With a residence permit you can visit the other Schengen countries for up to 90 days in any 180 [RQ0063]. It isn't a permit to work there.
 
@@ -1354,11 +1358,11 @@ The video maker says it takes five to seven months in all [RQ0112].
 
 ### What it costs and pays
 
-This part and the next use six videos, May 2025 to October 2026, from three channels. One man made four of them, and he helps a company bring workers [RQ0114]. The only people who tell of their own work visa are newcomers, two days after landing [RQ0123]. It can't show how often things happen. Nobody who wasn't paid speaks, no woman, and nobody who came home.
+This part and the next use six videos, May 2025 to October 2026, from three channels. A Bangladeshi in Bulgaria made four of them on his channel RAJU 3.0, and he helps a company bring workers [RQ0114]. The only people who tell of their own work visa are newcomers, two days after landing [RQ0123]. It can't show how often things happen. Nobody who wasn't paid speaks, no woman, and nobody who came home.
 
-**What people pay.** In August 2026 people were paying from Tk 8 lakh up to 17, 18 or 20 lakh, the video maker says [RQ0109]. The price grows with each middleman [RQ0110]. For a seasonal visa, agencies take Tk 12 to 14 lakh, another presenter says [RQ0124]. A man who came from Dubai in 2025 paid Tk 8 to 9 lakh in all [RQ0118]. A man with him paid only after the visa came [RQ0121].
+**What people pay.** In August 2026 people were paying from Tk 8 lakh up to 17, 18 or 20 lakh, says the man who runs RAJU 3.0 [RQ0109]. The price grows with each middleman [RQ0110]. For a seasonal visa, agencies take Tk 12 to 14 lakh, says the presenter of Nazmul The Great (June 2026) [RQ0124]. A man who came from Dubai to a plastic packaging factory in 2025 paid Tk 8 to 9 lakh in all (interviewed by RAJU 3.0, May 2025) [RQ0118]. A newcomer at the same factory paid only after the visa came [RQ0121].
 
-**Pay.** The minimum is EUR 620.20 a month before deductions, for full-time work, or EUR 3.74 an hour [RQ0092]. Factory workers normally got EUR 550 to 600 in 2025, for 8 hours a day and 5 days a week, with food and a room from the company [RQ0113, RQ0115]. That comes from the man who helps bring workers. Another presenter also gives EUR 550 to 600, and EUR 800 to 1,000 with a skill [RQ0126]. An offer of EUR 2,000 to 3,000 for ordinary work is a warning sign [RQ0128].
+**Pay.** The minimum is EUR 620.20 a month before deductions, for full-time work, or EUR 3.74 an hour [RQ0092]. Factory workers normally got EUR 550 to 600 in 2025, for 8 hours a day and 5 days a week, with food and a room from the company [RQ0113, RQ0115]. That comes from the man who runs RAJU 3.0 and helps bring workers (June 2025). The presenter of Nazmul The Great also gives EUR 550 to 600, and EUR 800 to 1,000 with a skill (June 2026) [RQ0126]. An offer of EUR 2,000 to 3,000 for ordinary work is a warning sign [RQ0128].
 
 **What is left.** These sums are ours. At the minimum, we guess about EUR 480 reaches you after tax and insurance. India, the visa and the ticket add about Tk 2 lakh to the price (our guess).
 
@@ -1367,24 +1371,24 @@ This part and the next use six videos, May 2025 to October 2026, from three chan
 
 ### What goes wrong
 
-**You bought the wrong visa.** People don't know which visa is seasonal, a presenter says, and agencies don't tell them [RQ0124].
+**You bought the wrong visa.** People don't know which visa is seasonal, the presenter of Nazmul The Great says (June 2026), and agencies don't tell them [RQ0124].
 
-**You can't get to India, or can't get a date.** In May 2025 about 17 Bangladeshis had come to one factory. All came from the Middle East, and none from Bangladesh [RQ0119]. The video maker says dates at the visa centres are sold for Tk 20,000 to 50,000 [RQ0107]. Don't buy one. Book on the VFS site, and write to the embassy if you can't.
+**You can't get to India, or can't get a date.** In May 2025 about 17 Bangladeshis had come to one factory. All came from the Middle East, and none from Bangladesh [RQ0119]. The man in Bulgaria who runs RAJU 3.0 says (July 2026) dates at the visa centres are sold for Tk 20,000 to 50,000 [RQ0107]. Don't buy one. Book on the VFS site, and write to the embassy if you can't.
 
 **The visa can be refused with every paper right.** So don't pay much before it [RQ0111].
 
-**You leave a better job for it.** One newcomer had earned 4,000 to 5,000 dirhams a month in Dubai [RQ0122].
+**You leave a better job for it.** A newcomer at a factory in Varna had earned 4,000 to 5,000 dirhams a month in Dubai (interviewed by RAJU 3.0, May 2025) [RQ0122].
 
 **Leaving the job for Italy or another country.** Don't. Working there on a Bulgarian permit is illegal, and it ends your papers: when you leave the job, your right to stay in Bulgaria ends too. The new 3 months to find another job are only for someone who registers as out of work in Bulgaria [RQ0170].
 
-**What decides it.** We think two things: a year-round visa, not a seasonal one, and a company that really gives food and a room. At Bulgarian pay, the room decides if anything is left. This rests mostly on one man who helps bring workers, so check it with someone who works there.
+**What decides it.** We think two things: a year-round visa, not a seasonal one, and a company that really gives food and a room. At Bulgarian pay, the room decides if anything is left. This rests mostly on the man who runs RAJU 3.0 and helps bring workers, so check it with someone who works there.
 
 **Before you pay:**
 
 1. **See the work permit** and ask: how many months, seasonal or not?
 2. **Speak to the company yourself.** Ask the pay before and after tax, the hours, and if food and the room are free. Get it in the contract.
 3. **Find a Bangladeshi who has worked there for a year,** not through the broker. Ask what reaches his bank each month.
-4. **When to pay:** before the visa, only official fees. One newcomer paid only after his visa came [RQ0121]. Try for more: most of the money waits until you have started work, in writing. If they refuse both, don't go.
+4. **When to pay:** before the visa, only official fees. A newcomer at a factory in Varna paid only after his visa came (interviewed by RAJU 3.0, May 2025) [RQ0121]. Try for more: most of the money waits until you have started work, in writing. If they refuse both, don't go.
 
 These four are our own advice.
 
@@ -1448,7 +1452,7 @@ It isn't for people who came on a student or visit visa [RQ0146], or who crossed
 
 ### Is it open, and how people go
 
-**Open again, but only just.** A new law started on 27 April 2026 [RQ0032]. In mid-September the government's website stopped taking requests for ordinary jobs, after a court suspended the list of allowed jobs [RQ0005]. On 11 November the labour minister said it works again [RQ0006]. Three days later a Bangladeshi video maker in Bucharest said no permit had started yet, though agencies were already taking files and money [RQ0075].
+**Open again, but only just.** A new law started on 27 April 2026 [RQ0032]. In mid-September the government's website stopped taking requests for ordinary jobs, after a court suspended the list of allowed jobs [RQ0005]. On 11 November the labour minister said it works again [RQ0006]. Three days later the Bangladeshi in Bucharest who runs the channel Parvez The European said no permit had started yet, though agencies were already taking files and money [RQ0075].
 
 Bangladesh cleared 9,863 people for Romania in 2023, 1,155 in 2025, and 1,376 from 1 January to 16 December 2026 [RQ0058]. A clearance is permission to leave. It doesn't show who flew or who found the job.
 
@@ -1460,7 +1464,7 @@ Bangladesh cleared 9,863 people for Romania in 2023, 1,155 in 2025, and 1,376 fr
 4. **You pay the visa fee, EUR 300** [RQ0011].
 5. **After you land, ask the immigration office for the residence permit.** The visa lasts 90 days [RQ0014]. Hand in the papers at least 30 days before it ends [RQ0154]. The permit follows your contract, for at most 2 years at a time [RQ0017].
 
-**Where the embassy is.** Romania has no visa office in Dhaka [RQ0041]. A presenter said in December 2026 that work visas and the interview are in New Delhi [RQ0078]. One man whose company refused him at the airport in Romania also had his interview in India [RQ0166]. So you need an Indian visa. For student and family visas, the papers can also go to Kuala Lumpur, Hanoi or Bangkok [OD0188].
+**Where the embassy is.** Romania has no visa office in Dhaka [RQ0041]. The presenter of Chanchal Insight said in December 2026 that work visas and the interview are in New Delhi [RQ0078]. A Bangladeshi whose company refused him at the airport in Romania also had his interview in India (Vlogs by Rafik, September 2025) [RQ0166]. So you need an Indian visa. For student and family visas, the papers can also go to Kuala Lumpur, Hanoi or Bangkok [OD0188].
 
 **Was your permit asked for before 27 April 2026?** The old rules still apply [RQ0012]. You must ask for the visa within 180 days of the day the employer got the permit [RQ0013]. Find out that date now.
 
@@ -1476,15 +1480,15 @@ Bangladesh cleared 9,863 people for Romania in 2023, 1,155 in 2025, and 1,376 fr
 
 This part and the next use eight videos, April 2025 to December 2026, and one news investigation. Five people tell of their own lives. It can't show how often things happen. No woman speaks, and nobody who came under the new law.
 
-**What people pay.** Brokers were asking for Tk 10 to 16 lakh in December 2026, a presenter says [RQ0077]. A man who landed in July 2024 paid over EUR 10,000, about Tk 14 lakh. EUR 8,000 went to the agency in Bangladesh, and EUR 700 to 800 to the trip to India [RQ0048, RQ0064].
+**What people pay.** Brokers were asking for Tk 10 to 16 lakh in December 2026, the presenter of Chanchal Insight says [RQ0077]. A man who landed in July 2024 paid over EUR 10,000, about Tk 14 lakh. EUR 8,000 went to the agency in Bangladesh, and EUR 700 to 800 to the trip to India [RQ0048, RQ0064].
 
 **What the law allows.** A Romanian agency may take no fee and no deposit from you [RQ0008]. An agency in Bangladesh may take only what Bangladesh's law allows [RQ0009]. The ministry's limit was Tk 1.65 lakh on the government route in 2020, and Tk 4.22 lakh in one agency's permit in 2022 [RQ0045, RQ0046]. We found no newer limit. The visa, the journey and your housing are your own cost, unless the job offer says otherwise [RQ0010].
 
-**How long it takes.** One man handed in his papers in 2024 and got the visa in September 2026, on a 2025 permit [RQ0080, RQ0079, RQ0167]. His agency stood beside him when he told it.
+**How long it takes.** A man flying to a loading job handed in his papers in 2024 and got the visa in September 2026, on a 2025 permit [RQ0080, RQ0079, RQ0167]. His agency stood beside him when he told it to Probashi TV (December 2026).
 
-**Pay.** The minimum is 4,325 lei a month for a 40-hour week. About 2,699 lei (Tk 77,000) reaches you [RQ0035, RQ0036]. That is at Tk 28.39 to a leu, the rate in April 2026 [RQ0062]. Agencies often tell you the pay before tax [RQ0055]. A bed in a flat shared by three costs about 700 lei, and food at least 700 (May 2026) [RQ0072, RQ0073].
+**Pay.** The minimum is 4,325 lei a month for a 40-hour week. About 2,699 lei (Tk 77,000) reaches you [RQ0035, RQ0036]. That is at Tk 28.39 to a leu, the rate in April 2026 [RQ0062]. Agencies often tell you the pay before tax [RQ0055]. A bed in a flat shared by three costs about 700 lei, and food at least 700, says a Bangladeshi who has lived in Bucharest since about 2022 (Parvez The European, May 2026) [RQ0072, RQ0073].
 
-**Food delivery (2025).** With an agency, 10 to 12 hours a day, 22 days a month, for 2,500 to 3,500 lei with room and food [RQ0083]. Some men ride on their own account. A permit for a job with one employer doesn't cover that. The only second job the law allows is a part-time contract with another employer, up to 4 hours a day [RQ0020]. Other work is illegal and can cost you your papers.
+**Food delivery.** A Bangladeshi in Romania says (Dulal Vlogs, April 2025): with an agency, 10 to 12 hours a day, 22 days a month, for 2,500 to 3,500 lei with room and food [RQ0083]. Some men ride on their own account. A permit for a job with one employer doesn't cover that. The only second job the law allows is a part-time contract with another employer, up to 4 hours a day [RQ0020]. Other work is illegal and can cost you your papers.
 
 **What is left.** These sums are ours. They start from Tk 15 lakh: Tk 13 lakh to the broker, and about Tk 2 lakh for India, the visa and the ticket (the ticket is a guess). The permit card adds about Tk 24,000 each time [RQ0152, RQ0153].
 
@@ -1493,13 +1497,13 @@ This part and the next use eight videos, April 2025 to December 2026, and one ne
 
 ### What goes wrong
 
-**The company doesn't want you.** One man had the visa and the clearance, and had paid in full [RQ0065, RQ0069]. At the airport in Romania, officers asked his company. It said it had no job for him. Nine Bangladeshis had landed together. They were held for a day and flown home [RQ0067, RQ0068]. His agency said that about 22 Bangladeshis had run from that company to Italy before [RQ0066]. He told this in September 2025.
+**The company doesn't want you.** Rafik, who tells his own story on his channel Vlogs by Rafik, had the visa and the clearance, and had paid in full [RQ0065, RQ0069]. At the airport in Romania, officers asked his company. It said it had no job for him. Nine Bangladeshis had landed together. They were held for a day and flown home [RQ0067, RQ0068]. His agency said that about 22 Bangladeshis had run from that company to Italy before [RQ0066]. He told this in September 2025.
 
 **The company isn't there.** The man who paid over EUR 10,000 found no sign of it when he landed [RQ0049]. It had one employee [RQ0054]. He was sent to a cement factory, told to work over 12 hours a day, and asked for his passport [RQ0050]. He refused to give it up and asked the immigration office for help, but says he got little [RQ0168]. The agency in Bangladesh said its job ended when he landed [RQ0053].
 
 **Leaving the job for Italy or another country.** Don't. It ends your papers. Your right to stay in Romania rests on your job there. When the job ends, it lasts at most 90 days more [RQ0024]. Your papers give you no right to work anywhere else [RQ0019], so you would have no legal status in either country. Your employer must report you after more than 3 working days away [RQ0028], and you can be sent back and banned [RQ0158]. The man above left within two weeks. In February 2026 he was in Rome, working without a contract [RQ0052]. Those who come after you can pay for it too, as the nine men did.
 
-**What decides it.** We think it is a company that knows your name and is waiting for you. Next is the loan: at the minimum pay, a full loan may never be paid back. This rests on two men's stories, one man's living costs and our sum.
+**What decides it.** We think it is a company that knows your name and is waiting for you. Next is the loan: at the minimum pay, a full loan may never be paid back. This rests on the stories of two men who went, the living costs of a man in Bucharest, and our sum.
 
 **Before you pay:**
 
@@ -1511,7 +1515,7 @@ This part and the next use eight videos, April 2025 to December 2026, and one ne
 2. **Write to the agency's email in that list.** Ask if they know your broker and have a job for you.
 3. **Ask for the contract in a language you read.** It should show pay before and after tax, hours, room, and who pays for the visa and ticket.
 4. **When to pay:** before the visa, only official fees. Agree in writing that most of the money waits until you have started work. If they refuse, don't go.
-5. **No deposit.** One travel agency says you must leave it Tk 2 lakh as security [RQ0081]. We found no such duty in the law.
+5. **No deposit.** Eurozone Travel Agency of Bogura says (May 2026) you must leave it Tk 2 lakh as security [RQ0081]. We found no such duty in the law.
 6. **Before you fly, speak to the company yourself** [RQ0070]. Ask who meets you, and ask for an email that says they expect you.
 
 Points 2 to 4 are our own advice.
@@ -1549,8 +1553,8 @@ Points 2 to 4 are our own advice.
 **Partly, and it can stop at any time.** Serbia isn't in the European Union.
 
 - **Bangladesh's side.** On 4 November 2026 the expatriates' welfare ministry told BMET, the government office that clears workers to leave, to clear nobody for Serbia without its approval [BQ0004]. People are still being cleared: 1,870 from 5 November to 16 December, after the order [BQ0120]. The total for 2026 is 5,247, against 3,648 in 2025 [BQ0001]. A clearance doesn't show who flew, who was let in or who found the job.
-- **A visa alone isn't enough.** In September 2026 several hundred people with Serbian visas couldn't leave, because BMET gave no clearance. They had spent Tk 10 to 12 lakh [BQ0005]. Agency owners said the visas could be cancelled, and that getting the money back was uncertain [BQ0006].
-- **Serbia's side.** One video maker said on 10 December 2026 that Serbia is sending people back from the airport, both newcomers and people returning from leave [BQ0007]. He says most had a fake company, or one that doesn't answer when the officers call [BQ0121, BQ0008]. He says some residence cards are being cancelled too [BQ0009]. He is the only one we found who says this. There is no official word and no news report.
+- **A visa alone isn't enough.** In September 2026 several hundred people with Serbian visas couldn't leave, because BMET gave no clearance. They had spent Tk 10 to 12 lakh (Ekhon TV) [BQ0005]. Agency owners told Ekhon TV the visas could be cancelled, and that getting the money back was uncertain [BQ0006].
+- **Serbia's side.** The man who runs the channel Shakib Everything, who lives in Cyprus, said on 10 December 2026 that Serbia is sending people back from the airport, both newcomers and people returning from leave [BQ0007]. He says most had a fake company, or one that doesn't answer when the officers call [BQ0121, BQ0008]. He says some residence cards are being cancelled too [BQ0009]. He is the only one we found who says this. There is no official word and no news report.
 - **A visa doesn't promise entry.** By law, border police can refuse you, for example if you have no health insurance or they doubt the purpose of your stay [BQ0122, BQ0123]. They must give the reasons in writing, and you can appeal [BQ0124, BQ0125].
 - **If you live in Serbia and plan to come home on leave,** first ask your company in writing if your permit is valid, and if it will answer the border police. This is our own advice.
 - **Forged visas.** In November 2026 police in Chattogram found 5,000 forged Serbian visas with one man [BQ0060]. His ring offered Serbia for Tk 6 lakh and took the money first. The forgery came out at the airport [BQ0059]. BMET's online visa check doesn't cover Serbia [BQ0058].
@@ -1564,19 +1568,19 @@ Points 2 to 4 are our own advice.
 
 ### What it costs and pays
 
-This part comes from nine videos, 2025 to December 2026. Six men living in Serbia speak, on three channels. No woman who works there speaks, nor anyone who came home. Only 10 of the 5,247 people cleared in 2026 were women [BQ0003]. It can't show how often things happen.
+This part comes from nine videos, 2025 to December 2026. Six men living in Serbia speak, on three channels: Saju in Europe, Guru Europe Diary and Europe Sohel. No woman who works there speaks, nor anyone who came home. Only 10 of the 5,247 people cleared in 2026 were women [BQ0003]. It can't show how often things happen.
 
-**What people pay:** Tk 12 to 13 lakh in April 2026 [BQ0029], and Tk 14 to 15 lakh in December [BQ0010]. One man's agent took EUR 300 more after he landed, for giving him work [BQ0030]. The visa itself costs EUR 52 [BQ0141].
+**What people pay:** Tk 12 to 13 lakh, said a worker in Serbia in April 2026 (Saju in Europe) [BQ0029], and Tk 14 to 15 lakh in December (Shakib Everything) [BQ0010]. The worker says an agent took EUR 300 more from a man from his area after he landed, for giving him work [BQ0030]. The visa itself costs EUR 52 [BQ0141].
 
-**Who you really work for.** Two men who make videos there say 97% or 99% of these jobs are with a supply company [BQ0025, BQ0026]. It hires you, sends you to a factory, kitchen or building site, and takes the pay first.
+**Who you really work for.** Two men living there say 97% or 99% of these jobs are with a supply company: one runs a page for Bangladeshis in Serbia (interviewed by Saju in Europe, May 2026), the other is a worker (Guru Europe Diary, November 2025) [BQ0025, BQ0026]. It hires you, sends you to a factory, kitchen or building site, and takes the pay first.
 
 **Pay and hours:**
 
-- **The basic:** EUR 550 to 600 a month for 8 hours a day, 5 days a week, says one man (August 2026) [BQ0032]. He says the supply company mostly keeps the money for extra hours and Saturdays [BQ0033, BQ0034]. Where it does pay for them, people get EUR 700 to 900 [BQ0136].
-- **Restaurant helper, Belgrade (2025):** 8 to 10 hours a day [BQ0038]. The restaurant pays EUR 1,200 for him. He gets EUR 550. The rest goes on his room, food, travel and tax, and to the company [BQ0035, BQ0036, BQ0037, BQ0133]. He says these companies pay late [BQ0134].
-- **Warehouse of a Chinese factory (2025):** 400 dinars an hour, about EUR 3.40 at our own rate of 117 dinars to a euro. The shift is from 8 am to 8.30 pm [BQ0041, BQ0042]. At 12 paid hours for 26 days that is about EUR 1,070 a month (our sum). The man who filmed there says this factory has the longest hours and pays a little better than others [BQ0137].
+- **The basic:** EUR 550 to 600 a month for 8 hours a day, 5 days a week, says a Bangladeshi living there (Europe Sohel, August 2026) [BQ0032]. He says the supply company mostly keeps the money for extra hours and Saturdays [BQ0033, BQ0034]. Where it does pay for them, people get EUR 700 to 900 [BQ0136].
+- **Restaurant helper, Belgrade (interviewed by Guru Europe Diary, June 2025):** 8 to 10 hours a day [BQ0038]. The restaurant pays EUR 1,200 for him. He gets EUR 550. The rest goes on his room, food, travel and tax, and to the company [BQ0035, BQ0036, BQ0037, BQ0133]. He says these companies pay late [BQ0134].
+- **Warehouse worker at a Chinese sofa factory (interviewed by Saju in Europe, April 2025):** 400 dinars an hour, about EUR 3.40 at our own rate of 117 dinars to a euro. The shift is from 8 am to 8.30 pm [BQ0041, BQ0042]. At 12 paid hours for 26 days that is about EUR 1,070 a month (our sum). The man who filmed there says this factory has the longest hours and pays a little better than others [BQ0137].
 
-**Rooms.** One visitor saw 10 to 12 men in a room in 2025, with one bathroom [BQ0043].
+**Rooms.** The man who runs the channel MrShifat, who visited Serbia but doesn't live there, saw 10 to 12 men in a room in August 2025, with one bathroom [BQ0043].
 
 **How long to earn it back?** These sums are ours, at EUR 1 = Tk 139.6 [BQ0063].
 
@@ -1585,7 +1589,7 @@ This part comes from nine videos, 2025 to December 2026. Six men living in Serbi
 
 ### What goes wrong
 
-- **No work, or no pay.** Many have work one month and none the next, or lose a month's pay, says a man who runs a page for Bangladeshis there [BQ0027].
+- **No work, or no pay.** Many have work one month and none the next, or lose a month's pay, says a man in Serbia who runs a page for Bangladeshis there (interviewed by Saju in Europe, May 2026) [BQ0027].
 - **A name on paper.** More than 40 Bangladeshis came to a Chinese tyre factory in June 2025 [BQ0045]. Their contracts named a middleman company [BQ0047]. Rights groups say they got less than the legal minimum, about USD 660 a month, and that the employer held their passports for months [BQ0046, BQ0048]. With legal help some got their unpaid wages, and all got their passports back [BQ0049].
 - **"Body contract".** Some agencies say openly that they will only take you to Serbia, with no work [BQ0044]. Don't go. Your right to stay rests on a job. Going on to Italy without a visa is illegal, and people die on the way (see "Irregular routes, and where an irregular stay ends" in the Italy guide).
 
@@ -1608,7 +1612,7 @@ Points 2 to 5 are our own advice.
 - **Look at the date your visa ends, today.** The permit must be asked for before it. If the company does nothing, the law lets you apply yourself [BQ0013, BQ0014]. You need a contract for it, so see a lawyer weeks before that date. After it, we found no lawful way to start again from inside Serbia.
 - **The company drops you, and you have the permit.** You have 30 days from the end of your contract to sign a new one [BQ0017]. You can ask to change employer yourself, online. The employment service answers within 10 days of a complete request [BQ0018, BQ0019], so ask in the first two weeks. Don't start the new job before it agrees [BQ0020]. If it refuses, you can appeal [BQ0126].
 - **The company drops you, and you have only the visa.** This is the weakest place to be. You can't change employer while on the work visa, a labour ministry official said in May 2026, as a Serbian news site reports it. If you don't get the permit, the employer must arrange and pay for your way home, it says [BQ0127, BQ0128]. Ask the company for this in writing. See a lawyer, and don't work for someone else meanwhile.
-- **"You must stay six months first."** One worker says a supply company must let you go after six or seven months [BQ0040]. His own contract with it was for six months [BQ0135]. The two laws we read set no such wait. Read your own contract.
+- **"You must stay six months first."** The restaurant helper in Belgrade (interviewed by Guru Europe Diary, June 2025) says a supply company must let you go after six or seven months [BQ0040]. His own contract with it was for six months [BQ0135]. The two laws we read set no such wait. Read your own contract.
 - **After 30 days with no contract,** you can lose the right to stay. You can be given at most 30 days to leave, and be banned from coming back [BQ0021]. An appeal must go in within 15 days, in Serbian, with a fee [BQ0022, BQ0129]. It doesn't stop an order to leave [BQ0119].
 - **You aren't paid.** Keep your contract, every payment and a list of your days and hours. Even an employer who used you without papers must pay you all he owes [BQ0024]. The law then presumes at least three months of work, unless the opposite is shown [BQ0132]. Complain to the labour inspection: +381 11 303 8677, working days 7.30 am to 3.30 pm [BQ0130], or 0800 300 307 in Serbia for work without papers [BQ0131]. Give the company's exact name and address. If your own papers aren't in order, ask a lawyer or ASTRA first.
 - **Your passport is held, you are threatened or forced to work.** Get to a safe place first. Then call ASTRA, which helps exploited people: +381 11 785 0000, or 0800 101 201 free in Serbia, Monday to Friday, 9 am to 5 pm, or write to sos@astra.rs [BQ0050, BQ0051]. At other times, go to the police. A person thought to be trafficked can be allowed to stay 90 days [BQ0052].
@@ -1628,13 +1632,13 @@ We read the law in Serbian on a law publisher's page. Newer changes may be missi
 
 **Yes, but the year's places can run out.** North Macedonia isn't in the European Union. Bangladesh cleared 1,711 people for it from 1 January to 16 December 2026, against 967 in 2025 [BQ0064]. A clearance doesn't show who flew or who found the job. More than half had a job name that doesn't say the work: "casual worker", "worker" or "general labour" [BQ0065]. It isn't on the lists we saw of 12 countries that need the ministry's approval [BQ0004, BQ0101, BQ0113, BQ0114].
 
-**How it works.** The company asks for you. The Employment Agency checks the quota and gives its opinion, and the interior ministry decides [BQ0068]. The quota for all foreigners was 10,000 permits in 2026 [BQ0067]. It counts renewals too [BQ0144]. One news site says it was raised to 13,000 during the year [BQ0143]. By 19 August the agency had given 1,837 opinions on Bangladeshis [BQ0066]. In November a man who used to work there, and has since left, said the quota was finished, so people with a work permit couldn't get the approval they need for a visa [BQ0089, BQ0091]. We couldn't confirm it. Bangladesh still cleared 156 people from 5 November to 16 December [BQ0145]. Before you pay, ask in which year's quota you are.
+**How it works.** The company asks for you. The Employment Agency checks the quota and gives its opinion, and the interior ministry decides [BQ0068]. The quota for all foreigners was 10,000 permits in 2026 [BQ0067]. It counts renewals too [BQ0144]. One news site says it was raised to 13,000 during the year [BQ0143]. By 19 August the agency had given 1,837 opinions on Bangladeshis [BQ0066]. In November a Bangladeshi who used to work there, at a company in Bitola, and has since left, said (VLOG LOVER BD) the quota was finished, so people with a work permit couldn't get the approval they need for a visa [BQ0089, BQ0091]. We couldn't confirm it. Bangladesh still cleared 156 people from 5 November to 16 December [BQ0145]. Before you pay, ask in which year's quota you are.
 
-**The visa** goes through the embassy in New Delhi, which also covers Bangladesh [BQ0069, BQ0071]. One video maker says you don't have to go there: the agency can hand in your papers [BQ0071]. A man who went says it can also be by interview in India [BQ0148]. If the agency does it, you may never see what was handed in. Ask for a copy of every page.
+**The visa** goes through the embassy in New Delhi, which also covers Bangladesh [BQ0069, BQ0071]. The man who runs the channel MrShifat, who doesn't live there, says (August 2026) you don't have to go there: the agency can hand in your papers [BQ0071]. A man from Tangail who went in February 2026 says it can also be by interview in India (interviewed by SULTAN EUROPASS, April 2026) [BQ0148]. If the agency does it, you may never see what was handed in. Ask for a copy of every page.
 
 **Fake permits nearly closed this road.** In October 2025 the ambassador said Bangladeshis had been given no work permits for two months, and that visas might stop altogether [BQ0069]. Bangladesh still cleared 128 people in September and 178 in October [BQ0142]. Unnamed diplomats said about 90% of the permits Bangladeshis showed were fake [BQ0070].
 
-**The journey.** One man's permit took three and a half to four months, and his visa a month and a half more [BQ0081, BQ0082]. When he flew in February 2026, he was asked in Dhaka for a confirmed return ticket [BQ0083]. In Skopje the police kept his group at the airport until the company owner came [BQ0084]. Another man says his group got out on its papers alone, in under an hour [BQ0147]. Carry the company's address and a phone number that someone answers.
+**The journey.** The permit of the man from Tangail took three and a half to four months, and his visa a month and a half more (interviewed by SULTAN EUROPASS, April 2026) [BQ0081, BQ0082]. When he flew in February 2026, he was asked in Dhaka for a confirmed return ticket [BQ0083]. In Skopje the police kept his group at the airport until the company owner came [BQ0084]. Sultan, who runs the channel, says his own group got out on its papers alone, in 40 to 50 minutes [BQ0147]. Carry the company's address and a phone number that someone answers.
 
 > **Need to know**
 > - Is the 2026 quota finished, and when do places for 2027 open?
@@ -1644,10 +1648,10 @@ We read the law in Serbian on a law publisher's page. Newer changes may be missi
 
 ### What it costs and pays
 
-This comes from five videos, 2026. Two men tell of their own work or journey. The other speakers are video makers. Nobody who found no work speaks, and no woman.
+This comes from five videos, 2026. Two men tell of their own work or journey: one who worked at a company in Bitola (VLOG LOVER BD) and a man from Tangail who had just arrived (interviewed by SULTAN EUROPASS). The others, who run MrShifat and Dream Europe lifestyle, make videos about visas and life there. Nobody who found no work speaks, and no woman.
 
-- **Cost.** The man who flew in February 2026 paid Tk 11 to 11.5 lakh, and spent Tk 12 to 12.5 lakh in all [BQ0079, BQ0080]. By August many agencies asked Tk 12 lakh. The year before it was Tk 7 to 8 lakh [BQ0072, BQ0073].
-- **Pay and hours.** One man got EUR 390 a month for seven hours a day, at a big company that also paid for his room and food [BQ0086, BQ0087, BQ0088]. The legal minimum in hand has been 26,046 denars a month since March 2026, about EUR 424 (our sum) [BQ0146]. The EUR 580 that a video maker gives is before tax [BQ0077]. So a contract for full-time work that leaves you less than 26,046 denars is below the legal minimum.
+- **Cost.** The man from Tangail, who flew in February 2026, paid Tk 11 to 11.5 lakh, and spent Tk 12 to 12.5 lakh in all [BQ0079, BQ0080]. By August many agencies asked Tk 12 lakh. The year before it was Tk 7 to 8 lakh [BQ0072, BQ0073].
+- **Pay and hours.** The man in Bitola got EUR 390 a month for seven hours a day, at a big company that also paid for his room and food [BQ0086, BQ0087, BQ0088]. The legal minimum in hand has been 26,046 denars a month since March 2026, about EUR 424 (our sum) [BQ0146]. The EUR 580 given by MrShifat (August 2026) is before tax [BQ0077]. So a contract for full-time work that leaves you less than 26,046 denars is below the legal minimum.
 - **The work** is mostly building work, through a third party [BQ0074]. You must show that you have done it before [BQ0075].
 - **Food and room.** Food costs EUR 100 to 150 a month in Skopje [BQ0092]. A supply company usually gives the room or the food, not both [BQ0078].
 
@@ -1658,9 +1662,9 @@ This comes from five videos, 2026. Two men tell of their own work or journey. Th
 
 ### What goes wrong
 
-Not everyone gets work, says the video maker who still tells people to come [BQ0076]. The man who earned EUR 390 had left for Italy by May 2026 [BQ0086, BQ0091]. Going on like that without a visa is illegal, and people die on the way (see "Irregular routes, and where an irregular stay ends" in the Italy guide).
+Not everyone gets work, says the man who runs MrShifat, who still tells people to come (August 2026) [BQ0076]. The man who earned EUR 390 had left for Italy by May 2026 [BQ0086, BQ0091]. Going on like that without a visa is illegal, and people die on the way (see "Irregular routes, and where an irregular stay ends" in the Italy guide).
 
-**What decides it.** We think it is a building trade you can prove, and a company that pays for both room and food. The pay is too low to carry a big loan. This is our own view, from two men and a sum.
+**What decides it.** We think it is a building trade you can prove, and a company that pays for both room and food. The pay is too low to carry a big loan. This is our own view, from the two men above and a sum.
 
 **Before you pay:**
 
@@ -1688,7 +1692,7 @@ This is our own advice. For questions, call 16135 [BQ0056].
 
 **Why.** Croatian news said in January 2025 that of 12,400 Bangladeshis given a visa and work permit in one year, 8,000 never arrived [BQ0149]. It said Croatia had in practice stopped giving them permits and visas [BQ0150]. We found no official notice, and no news that this has ended. Employers have become unwilling too, The Business Standard wrote in June 2026 [BQ0100].
 
-**Videos still sell it.** One from April 2026 says Croatia has 200,000 places and a large share for Bangladeshis [BQ0099]. The clearances show nothing like that. In November 2026 another said it is opening slowly, because two or three people he knows of have permits. Even he says they are stuck at BMET, and that nobody should file papers now [BQ0097, BQ0098].
+**Videos still sell it.** One from April 2026, by Ranga Lifestyle, says Croatia has 200,000 places and a large share for Bangladeshis [BQ0099]. The clearances show nothing like that. In November 2026 the man who runs MrShifat, who doesn't live there, said it is opening slowly, because two or three people he knows of have permits. Even he says they are stuck at BMET, and that nobody should file papers now [BQ0097, BQ0098].
 
 **If someone offers you Croatia:** ask for the name of one person who got a BMET clearance for it this year. Then call 16135 [BQ0056]. One newspaper's list of the 12 countries that need the ministry's approval has Croatia on it [BQ0101]. Others don't [BQ0004, BQ0114].
 
@@ -1721,7 +1725,7 @@ Bangladesh cleared 281 people for Bosnia from 1 January to 16 December 2026 [BQ0
 
 **If you have already paid,** ask to see the visa, not the permit. Ask in writing for your money back if there is no visa by a date you both sign. Keep every receipt. For advice call 16135 [BQ0056].
 
-**An agency may offer to send you through Qatar or Saudi Arabia instead,** to ask for the visa there. One agency owner did this before the stop [BQ0110]. The stop is for workers from Bangladesh, and we don't know if another Bosnian embassy would take you. Don't buy a Gulf visa for this. You pay twice, and you can be left there in debt, without lawful work.
+**An agency may offer to send you through Qatar or Saudi Arabia instead,** to ask for the visa there. An agency owner who sells Bosnia jobs on the channel Deshi Bhai On Blue Fire did this before the stop (August 2026) [BQ0110]. The stop is for workers from Bangladesh, and we don't know if another Bosnian embassy would take you. Don't buy a Gulf visa for this. You pay twice, and you can be left there in debt, without lawful work.
 
 **What it paid before the stop,** in that seller's words: EUR 400 to 600 a month, and EUR 800 for a welder [BQ0112]. He gave no hours. We found nobody who works there and tells about it.
 
@@ -1737,7 +1741,7 @@ Bangladesh cleared 281 people for Bosnia from 1 January to 16 December 2026 [BQ0
 
 **How it works.** The Slovenian embassy is in New Delhi. It asks the employer to file the permit request in Slovenia [BQ0168]. You must have the first residence permit before you enter [BQ0169]. If you need a long-stay visa (D), you must hand in the request yourself, and it costs EUR 77 [BQ0170, BQ0171]. Asking for a first permit at the embassy costs EUR 102 [BQ0172].
 
-**What people ask for it.** One video maker says it costs Tk 13 to 14 lakh, and that the visa itself is a small part of that [BQ0105, BQ0106]. We found nobody who works in Slovenia and tells about it.
+**What people ask for it.** The man who runs the channel Probashi Shahin says (May 2026) it costs Tk 13 to 14 lakh, and that the visa itself is a small part of that [BQ0105, BQ0106]. We found nobody who works in Slovenia and tells about it.
 
 **"Go on a tourist visa and find work"** is a trap. You may not work on it, and you can be sent home.
 
@@ -1751,7 +1755,7 @@ The Bangladesh Embassy in Vienna also covers Slovenia [OD0180].
 
 ### Is it open, and how people go
 
-**Almost nobody goes now.** From 1 January to 16 December 2026 Bangladesh cleared nobody for Kosovo, 5 people for Albania and 10 for Montenegro [BQ0115, BQ0116, BQ0117]. In 2024 it was 549 for Kosovo and 231 for Albania [BQ0115, BQ0116]. A video maker said in August 2026 that visas for these three aren't given [BQ0118]. Two newspapers' lists of the 12 countries that need the ministry's approval have Kosovo on them [BQ0113, BQ0114].
+**Almost nobody goes now.** From 1 January to 16 December 2026 Bangladesh cleared nobody for Kosovo, 5 people for Albania and 10 for Montenegro [BQ0115, BQ0116, BQ0117]. In 2024 it was 549 for Kosovo and 231 for Albania [BQ0115, BQ0116]. The man who runs the channel MrShifat said in August 2026 that visas for these three aren't given [BQ0118]. Two newspapers' lists of the 12 countries that need the ministry's approval have Kosovo on them [BQ0113, BQ0114].
 
 If someone offers you a job in one of them, treat it as false until you have proof. Ask for the name of one person cleared for it this year, and call 16135 [BQ0056]. The Bangladesh Embassy in Rome covers Montenegro [BQ0053].
 
@@ -1782,9 +1786,9 @@ This part and the next come from 12 YouTube videos on ten channels, 2025 and 202
 
 **How a worker ends up in the army.** We found four ways.
 
-1. **Straight after landing.** The group of 30 in May 2026 were told to sign for a SIM card, a bank card and a residence card. The papers were in Russian [XQ0042]. One of them had no SIM or internet to translate them [XQ0010]. They understood only in the army camp [XQ0043]. The agency told them on the phone not to worry [XQ0044]. The next night their phones and passports were taken [XQ0045].
-2. **When the job goes bad.** A man was promised US$600 for 8 hours and got US$400 for 12 [XQ0056]. Months later he was told his visa was ending, and to choose: the war or Bangladesh [XQ0058, XQ0059]. He had debts, so he said yes [XQ0188]. An army car came after one phone call [XQ0060]. Then he begged to be let go. The others begged the officer too, and he was left behind [XQ0061]. They kept his passport for a week and tried to take him again, and then he was flown home [XQ0190]. Two men from his company were confirmed dead and a third was missing [XQ0189]. He says the agency's man gets RUB 10 lakh, about Tk 15 lakh, for each man he hands over [XQ0062, XQ0040].
-3. **By choosing it, for money.** One man left a cold oil-company job and joined [XQ0068]. He was told he could do electronic work in the army, away from the front [XQ0191]. His commander said the contract was for an infantry battalion and that he had been cheated [XQ0069]. He was paid, but his friend was killed [XQ0070, XQ0071]. Bangladesh restricts its citizens from joining Russia's army [XQ0027].
+1. **Straight after landing.** The group of 30 in May 2026 were told to sign for a SIM card, a bank card and a residence card. The papers were in Russian [XQ0042]. One of them, who later got home and told Kalbela News (September 2026), had no SIM or internet to translate them [XQ0010]. They understood only in the army camp [XQ0043]. The agency told them on the phone not to worry [XQ0044]. The next night their phones and passports were taken [XQ0045].
+2. **When the job goes bad.** A Bangladeshi worker who came home told Jamuna TV (December 2025) he was promised US$600 for 8 hours and got US$400 for 12 [XQ0056]. Months later he was told his visa was ending, and to choose: the war or Bangladesh [XQ0058, XQ0059]. He had debts, so he said yes [XQ0188]. An army car came after one phone call [XQ0060]. Then he begged to be let go. The others begged the officer too, and he was left behind [XQ0061]. They kept his passport for a week and tried to take him again, and then he was flown home [XQ0190]. Two men from his company were confirmed dead and a third was missing [XQ0189]. He says the agency's man gets RUB 10 lakh, about Tk 15 lakh, for each man he hands over [XQ0062, XQ0040].
+3. **By choosing it, for money.** A Bangladeshi electrician left a cold oil-company job and joined, he told Prothom Alo (November 2025) [XQ0068]. He was told he could do electronic work in the army, away from the front [XQ0191]. His commander said the contract was for an infantry battalion and that he had been cheated [XQ0069]. He was paid, but his friend was killed [XQ0070, XQ0071]. Bangladesh restricts its citizens from joining Russia's army [XQ0027].
 4. **In police custody.** Men held by the police, or in a detention centre for foreigners, were told that signing for the army would spare them prosecution. Some were threatened with torture if they didn't sign [XQ0156, XQ0157].
 
 Russia says everyone signs freely [XQ0009]. A UN inquiry found deception and force (see "Russia: recruited into the war" in the Illegal routes doc).
@@ -1793,10 +1797,10 @@ Russia says everyone signs freely [XQ0009]. A UN inquiry found deception and for
 
 - **Any paper in Russian before you have it translated,** even "for the SIM", "for the bank" or "for the card". Before you sign anything, photograph it and send it home. The army contract is called **контракт о прохождении военной службы** [XQ0030]. Whoever signs it promises to fight [XQ0154].
 - **Anything because it says "one year".** Don't count on that. Under a decree of 2022 these contracts go on until Russia ends its mobilisation, its call-up for the war, and it has not ended it. The decree makes no exception for foreigners [XQ0175, XQ0176].
-- **A blank paper or blank stamp in Bangladesh.** One agency took a signature that way. Later it said the family knew he was going to the war [XQ0081].
-- **A power of attorney,** a paper that lets someone act for you. With it brokers took the right to a man's death and injury money [XQ0079].
+- **A blank paper or blank stamp in Bangladesh.** One agency took a signature that way, a family told BBC News Bangla (March 2026). Later it said the family knew he was going to the war [XQ0081].
+- **A power of attorney,** a paper that lets someone act for you. With it brokers took the right to a man's death and injury money, BBC News Bangla reported (March 2026) [XQ0079].
 
-If someone threatens to kill you, stay alive first. A wife says her husband was threatened like that until he signed [XQ0075]. He was later killed. A signature made in fear is not your fault.
+If someone threatens to kill you, stay alive first. A wife told BBC News Bangla (March 2026) her husband was threatened like that until he signed [XQ0075]. He was later killed. A signature made in fear is not your fault.
 
 **One paper is normal.** The Russian Embassy says workers sign before a notary that they may not join the army, or change their workplace without permission [XQ0008]. Read it in Bangla first. Keep a copy with you and one at home. It shows what you agreed to. It doesn't protect you.
 
@@ -1809,38 +1813,38 @@ If someone threatens to kill you, stay alive first. A wife says her husband was 
 - the name Alabuga, a zone where Russia makes attack drones [XQ0177]. The 120 men sent in July 2025 were put to building work for a firm of that name, not the firm on their clearance [XQ0025, XQ0159, XQ0160, XQ0178]. We don't know that they worked at the drone plant;
 - a place near Ukraine. The UK warns of drone attacks there, near large cities and at infrastructure sites [XQ0032].
 
-**Left with no job.** The 120 men were being sent home after six months [XQ0025]. One got three months' work and two months' pay [XQ0066]. Nine others, who came in December 2025, got no work, and their visas and permits were not renewed. Two are held by the police and seven live in a garage [XQ0020, XQ0021, XQ0022]. On 13 December 2026 the ambassador gave the agency's owner one week to bring the seven home, so until about 20 December. After that, he said, the embassy would go to the Russian police [XQ0024]. The labour officer said he would report the agency to the ministry [XQ0195]. We don't know yet what happened.
+**Left with no job.** The 120 men were being sent home after six months [XQ0025]. One told Desh TV News on landing in Dhaka (January 2026) that he got three months' work and two months' pay [XQ0066]. Nine others, who came in December 2025, got no work, and their visas and permits were not renewed. Two are held by the police and seven live in a garage [XQ0020, XQ0021, XQ0022]. On 13 December 2026 the ambassador gave the agency's owner one week to bring the seven home, so until about 20 December. After that, he said, the embassy would go to the Russian police [XQ0024]. The labour officer said he would report the agency to the ministry [XQ0195]. We don't know yet what happened.
 
 ### What it costs and pays
 
-**Cost.** The people here paid Tk 7.5 to 10 lakh, mostly borrowed [XQ0023, XQ0055, XQ0067]. A presenter says Tk 7 to 8 lakh for sewing work [XQ0097].
+**Cost.** The people here paid Tk 7.5 to 10 lakh, mostly borrowed [XQ0023, XQ0055, XQ0067]. Ankit, who makes videos in Russia, says Tk 7 to 8 lakh for sewing work (Ankit in Russia, October 2025) [XQ0097].
 
-**Is any job real?** Yes, some. Russia gave Bangladeshis 9,300 work permits in 2025 [XQ0005]. One man has sewed short trousers there for eight or nine months, paid by the piece. He says it is fairly good but gives no amount [XQ0105, XQ0106]. Of his group of five, one had to leave when his permit was not renewed [XQ0104]. BOESL, the government agency, has sent people too. A newspaper said in August 2026 that its 426 workers were all safe [XQ0013]. In October a BOESL official said one of its workers had become involved in the war [XQ0173].
+**Is any job real?** Yes, some. Russia gave Bangladeshis 9,300 work permits in 2025 [XQ0005]. A Bangladeshi sewing worker has made short trousers there for eight or nine months, paid by the piece. He says it is fairly good but gives no amount (Garments Live, July 2026) [XQ0105, XQ0106]. Of his group of five, one had to leave when his permit was not renewed [XQ0104]. BOESL, the government agency, has sent people too. A newspaper said in August 2026 that its 426 workers were all safe [XQ0013]. In October a BOESL official said one of its workers had become involved in the war [XQ0173].
 
 **The work itself can kill.** A fire at the Amur gas complex on 25 August 2026 killed 15 people, four of them Bangladeshis. Another Bangladeshi died in a fire at a shipyard [XQ0179, XQ0180].
 
 | Work | Hours | Pay a month |
 |---|---|---|
-| Sewing (2025), a presenter | 12, with 1.5 hours of breaks, Sunday free [XQ0094, XQ0096] | Most RUB 40,000 to 45,000, the best 55,000 to 60,000, by the piece; room and food money given [XQ0093, XQ0192, XQ0095] |
-| Skilled building work (2025), a man working there | Not said | RUB 50,000 to 80,000 [XQ0102] |
-| Building helper (2025), the same man | Not said | RUB 40,000 to 50,000 [XQ0101] |
-| Farm or poultry (2025), the same man | Not said | Under RUB 50,000 [XQ0103] |
-| Electricians and welders used as helpers (2026), the presenter about two men he knows | 11 | Promised US$1,300; got RUB 40,000 at most, after cuts and tax [XQ0086, XQ0087, XQ0088, XQ0193, XQ0090] |
-| Welders and electricians used as labourers in Irkutsk (2026), the same presenter | Not said | About RUB 20,000 [XQ0194] |
-| Welders sent to cut firewood (2026), the same presenter | 12 | RUB 20,000 to 25,000 [XQ0092] |
+| Sewing, says Ankit (Ankit in Russia, October 2025) | 12, with 1.5 hours of breaks, Sunday free [XQ0094, XQ0096] | Most RUB 40,000 to 45,000, the best 55,000 to 60,000, by the piece; room and food money given [XQ0093, XQ0192, XQ0095] |
+| Skilled building work, says a Bangladeshi on a work site there (Sabbir Official, October 2025) | Not said | RUB 50,000 to 80,000 [XQ0102] |
+| Building helper (2025), the same worker | Not said | RUB 40,000 to 50,000 [XQ0101] |
+| Farm or poultry (2025), the same worker | Not said | Under RUB 50,000 [XQ0103] |
+| Electricians and welders used as helpers (January 2026), Ankit about two men he knows | 11 | Promised US$1,300; got RUB 40,000 at most, after cuts and tax [XQ0086, XQ0087, XQ0088, XQ0193, XQ0090] |
+| Welders and electricians used as labourers in Irkutsk (2026), Ankit | Not said | About RUB 20,000 [XQ0194] |
+| Welders sent to cut firewood (2026), Ankit | 12 | RUB 20,000 to 25,000 [XQ0092] |
 
-The men in the fifth row lose RUB 10,000 for a sick day, and get nothing for days when drone attacks stop the work [XQ0089]. The presenter doesn't say if the sewing pay is before or after tax.
+The men in the fifth row lose RUB 10,000 for a sick day, and get nothing for days when drone attacks stop the work [XQ0089]. Ankit doesn't say if the sewing pay is before or after tax.
 
 **A worked sum.** RUB 1 is Tk 1.51 [XQ0040]. Interest is 24% a year, the most a microcredit NGO may charge [LQ0002].
 
-- *Goes well,* in sewing: you paid Tk 8 lakh and earn RUB 42,500. The factory takes back RUB 3,000 a month [XQ0098]. You spend Tk 5,000, our guess. About Tk 54,500 is left. The debt takes 15 months without interest, 18 with it. But the first visa is for one year, and you pay for the next one [XQ0099]. The man in the second story expected a year and got five months [XQ0063].
+- *Goes well,* in sewing: you paid Tk 8 lakh and earn RUB 42,500. The factory takes back RUB 3,000 a month [XQ0098]. You spend Tk 5,000, our guess. About Tk 54,500 is left. The debt takes 15 months without interest, 18 with it. But the first visa is for one year, and you pay for the next one [XQ0099]. The worker who spoke to Jamuna TV expected a year and got five months [XQ0063].
 - *Goes badly,* as for the man sent home: you paid Tk 7.5 lakh and get two months' pay in six months, about Tk 1.2 lakh. You come home owing about Tk 7.2 lakh. We counted his two months at the sewing wage and nothing for food, so the truth is worse.
 
 Neither sum counts the chance of the war. No wage pays for that.
 
-**Sending money home is hard.** The law isn't the main problem. Russia's central bank lets even people from "unfriendly" countries send their wages abroad until 7 June 2027 [XQ0181]. The problem is finding a service that does it. In August 2026 the well-known KoronaPay sent money from Russia only to China, Kyrgyzstan, Turkey and Uzbekistan [XQ0182]. We found no bank or service that says it sends to Bangladesh. A presenter said in January 2025 that people used hundi, money passed outside the banks [XQ0111]. Hundi is illegal, and the dealer can keep your money [XQ0112]. Before you go, ask the employer in writing how its Bangladeshi workers send money. If there is no legal way, you can't pay your debt from there. Keep your own card and PIN. Brokers have held men's PINs [XQ0085].
+**Sending money home is hard.** The law isn't the main problem. Russia's central bank lets even people from "unfriendly" countries send their wages abroad until 7 June 2027 [XQ0181]. The problem is finding a service that does it. In August 2026 the well-known KoronaPay sent money from Russia only to China, Kyrgyzstan, Turkey and Uzbekistan [XQ0182]. We found no bank or service that says it sends to Bangladesh. The man who runs Ashraful's Vlog said in January 2025 that people used hundi, money passed outside the banks [XQ0111]. Hundi is illegal, and the dealer can keep your money [XQ0112]. Before you go, ask the employer in writing how its Bangladeshi workers send money. If there is no legal way, you can't pay your debt from there. Keep your own card and PIN. Brokers have held men's PINs [XQ0085].
 
-**What decides it.** We think nobody can tell from the papers. **The embassy's attestation, its stamp on the employer's request, did not protect anyone here.** The nine men left with no work had attested papers and clearance [XQ0020]. The group of 30 had no attestation, and were cleared all the same, in another agency's name [XQ0015, XQ0158]. A BRAC officer says they had the government's permission too [XQ0187]. Bad papers tell you to stop. Good papers don't tell you it is safe.
+**What decides it.** We think nobody can tell from the papers. **The embassy's attestation, its stamp on the employer's request, did not protect anyone here.** The nine men left with no work had attested papers and clearance [XQ0020]. The group of 30 had no attestation, and were cleared all the same, in another agency's name [XQ0015, XQ0158]. A BRAC officer told Kalbela News (September 2026) they had the government's permission too [XQ0187]. Bad papers tell you to stop. Good papers don't tell you it is safe.
 
 **If you still mean to go, before you pay:**
 
@@ -1877,16 +1881,16 @@ None of this makes you safe.
 
 **You have signed, or you are in a camp.** If you still have a phone, and only when nobody can see you, send your family one short message: your full name, the town, the date, and "I was made to sign". Don't send photos, your unit or your live location. A man was beaten when he was seen calling home [XQ0169]. Russia gives heavy sentences for sharing information about its army [XQ0186]. Ask your family not to post it online. They should send it only to the embassy, the ministries and BRAC.
 
-Most of the men we know of who came home reached the embassy while they were in Russia, in hospital or on leave [XQ0049, XQ0050, XQ0072]. It often doesn't work. One man was sent back to the front after treatment and lost a hand, and now soldiers guard his hospital [XQ0161, XQ0162]. The man who came home on leave says that way was closed later [XQ0073]. One man did flee the front and reach the embassy, before February 2025 [XQ0168]. Two others were caught the next day. In October they were still digging bunkers near the front [XQ0018, XQ0163, XQ0164]. We can't tell you that running is safer. If you are in hospital, ask for the embassy as soon as you can speak.
+Most of the men we know of who came home reached the embassy while they were in Russia, in hospital or on leave [XQ0049, XQ0050, XQ0072]. It often doesn't work. One man was sent back to the front after treatment and lost a hand, and now soldiers guard his hospital [XQ0161, XQ0162]. The electrician who came home on leave told Prothom Alo (November 2025) that way was closed later [XQ0073]. One man did flee the front and reach the embassy, before February 2025 [XQ0168]. Two others were caught the next day. In October they were still digging bunkers near the front [XQ0018, XQ0163, XQ0164]. We can't tell you that running is safer. If you are in hospital, ask for the embassy as soon as you can speak.
 
 **If you are the family**
 
 1. Act the same day. Once he is at the front, it is very hard to get him back. A family of the group of 30 phoned the embassy on 18 May 2026, eleven days after the flight. The embassy wrote to Russia on 25 May. The men were still sent in [XQ0165, XQ0048].
 2. Send one message to the embassy with his name, passport number, visa, BMET card, agency, last place and last call. Don't put his messages or photos on Facebook.
 3. Apply in writing to the Foreign Ministry and to the Expatriates' Welfare Ministry. Call 16135 [SQ0078]. Keep the stamped copy.
-4. Go to BRAC's Migration Programme. It helped one man with his travel pass and ticket [XQ0052]. Its information centre is opposite Dhaka airport: Rahman Villa, 402 Ashkona, 01700797182 or 01700797183 [XQ0174].
+4. Go to BRAC's Migration Programme. It helped one man of the group of 30 with his travel pass and ticket (Kalbela News, September 2026) [XQ0052]. Its information centre is opposite Dhaka airport: Rahman Villa, 402 Ashkona, 01700797182 or 01700797183 [XQ0174].
 5. No word from him? The Red Cross looks for missing people, free. Ask the Red Crescent in Bangladesh for a "tracing request": 684-686 Red Crescent Sarak, Bara Maghbazar, Dhaka, +880 2 48310188, or its office in your district [XQ0185, XQ0039]. Inside Russia the number is 8 800 600 92 69 [XQ0038].
-6. Don't pay anyone who says he can move him to a safe place. One man agreed to pay RUB 3 lakh and is missing [XQ0080].
+6. Don't pay anyone who says he can move him to a safe place. A Bangladeshi in the army agreed to pay RUB 3 lakh and is missing, his family told BBC News Bangla (March 2026) [XQ0080].
 7. File a case against the agency and the broker. See "Where victims and families get help" in the Illegal routes doc.
 
 For a death, see "Bodies and compensation" in the same doc.
@@ -1899,11 +1903,11 @@ For a death, see "Bodies and compensation" in the same doc.
 
 Before that it grew fast: 809 people in 2025 and 2,675 in 2026, 1,041 of them in July alone [XQ0113, XQ0114, XQ0115]. Most had only "casual worker", "worker" or "general labour" on the paper [XQ0116]. We found nobody sent in 2026 who tells how it went.
 
-**Belarus is not in the European Union, and it is not a first step to it.** Crossing from Belarus into Poland or Lithuania without a visa is illegal, and it can kill. One Bangladeshi sent this way in 2024 was turned back by both sides, was left in the forest, and was later found dead [XQ0170, XQ0171, XQ0172]. Workers in Belarus tell of another who spent Tk 50 lakh trying, has no papers now and can't go home [XQ0196]. If an agency says Belarus is the first step to Europe, walk away.
+**Belarus is not in the European Union, and it is not a first step to it.** Crossing from Belarus into Poland or Lithuania without a visa is illegal, and it can kill. One Bangladeshi sent this way in 2024 was turned back by both sides, was left in the forest, and was later found dead [XQ0170, XQ0171, XQ0172]. Two Bangladeshis in Belarus, filmed by the channel Mr. Darshonik in December 2024, tell of another who spent Tk 50 lakh trying, has no papers now and can't go home [XQ0196]. If an agency says Belarus is the first step to Europe, walk away.
 
 The UK government tells its people not to go to Belarus at all. It sees a low risk that the war spreads there [XQ0117, XQ0118].
 
-**A tourist visa is not a work visa.** A presenter said in June 2025 that agencies promise a work permit and send people on a tourist visa [XQ0126]. Working on a tourist visa is illegal. You can be sent home with the debt.
+**A tourist visa is not a work visa.** The presenter of Deshi Bhai On Fire said in June 2025 that agencies promise a work permit and send people on a tourist visa [XQ0126]. Working on a tourist visa is illegal. You can be sent home with the debt.
 
 > **Need to know**
 > - What happened to the 1,041 people cleared in July 2026?
@@ -1911,15 +1915,15 @@ The UK government tells its people not to go to Belarus at all. It sees a low ri
 
 ### What it costs and pays
 
-This comes from four videos on four channels. Only one worker speaks. The man filming him wants more Bangladeshis to come [XQ0197], so he has reason to speak well of it.
+This comes from four videos on four channels. Only one worker tells of his pay, a packer in a carton factory. The man filming him (Mr. Darshonik) wants more Bangladeshis to come [XQ0197], so he has reason to speak well of it.
 
-- **Cost:** three presenters say Tk 7 to 10 lakh [XQ0124, XQ0127, XQ0129].
-- **One worker's pay (December 2024):** a packer gets BYN 1,300, or about BYN 2,200 with overtime [XQ0120, XQ0121]. He doesn't give his hours. The company stopped giving him a room, so he pays BYN 270 [XQ0122, XQ0155]. Food and other things cost him US$100 at most [XQ0153].
-- **Don't trust round figures.** One presenter says EUR 100 to 150 at most, another EUR 500 to 700 [XQ0128, XQ0125]. The country's average was BYN 3,120 before tax in October 2026 [XQ0119].
+- **Cost:** the presenters of three channels say Tk 7 to 10 lakh: Probashi Shahin (June 2026), Deshi Bhai On Fire and InfoBangla (both June 2025) [XQ0124, XQ0127, XQ0129].
+- **A packer's pay (filmed by Mr. Darshonik, December 2024):** a Bangladeshi packer in a carton factory gets BYN 1,300, or about BYN 2,200 with overtime [XQ0120, XQ0121]. He doesn't give his hours. The company stopped giving him a room, so he pays BYN 270 [XQ0122, XQ0155]. Food and other things cost him US$100 at most [XQ0153].
+- **Don't trust round figures.** Deshi Bhai On Fire says EUR 100 to 150 at most (June 2025), Probashi Shahin EUR 500 to 700 (June 2026) [XQ0128, XQ0125]. The country's average was BYN 3,120 before tax in October 2026 [XQ0119].
 
 **A worked sum.** BYN 1 is Tk 41.6 and US$1 is Tk 124 [XQ0041, LQ0001]. You paid Tk 8.5 lakh. Interest is 24% a year, the most a microcredit NGO may charge [LQ0002].
 
-- *Goes well:* he and the man filming him say Tk 50,000 a month can be saved, with overtime [XQ0152]. The debt takes 17 months, or 21 with interest.
+- *Goes well:* the packer and the man filming him say Tk 50,000 a month can be saved, with overtime [XQ0152]. The debt takes 17 months, or 21 with interest.
 - *Basic pay only:* about Tk 30,000 is left. The debt takes 28 months, or about 41 with interest.
 - *Goes badly:* you arrive on a tourist visa and can't work legally. You owe all of it, and Tk 17,000 more each month.
 
@@ -1937,7 +1941,7 @@ This comes from four videos on four channels. Only one worker speaks. The man fi
 
 **We would wait. 59 men sent there are being brought home this month.** They say they were held, not paid in full, and some were beaten. See "What goes wrong" below.
 
-**It is open on paper.** BMET gives the permission, and Mongolia is not among the 12 countries that need the ministry's approval for each demand letter [LQ0004]. So there is one check fewer than for Russia. Bangladesh has no embassy there to visit the workplace [XQ0144]. In November 2025 a TV reporter could find no real office for one Mongolian employer or for its Dhaka agency, though BMET had allowed 290 men [XQ0203, XQ0204]. We found no word that clearances will stop because of the 59.
+**It is open on paper.** BMET gives the permission, and Mongolia is not among the 12 countries that need the ministry's approval for each demand letter [LQ0004]. So there is one check fewer than for Russia. Bangladesh has no embassy there to visit the workplace [XQ0144]. In November 2025 Ekhon TV reported that a Mongolian employer, LB Platinum Line, has no real office, though BMET had allowed 290 men to go to it [XQ0203]. Its reporter didn't find the Dhaka agency, Starling International (RL-2400), at its address in Purana Paltan. The managing director said by phone he would give the new address, and hung up [XQ0204]. We found no word that clearances will stop because of the 59.
 
 Bangladesh cleared 440 people in 2025 and 2,493 from 1 January to 16 December 2026: 270 in November, and 41 in the first half of December [XQ0130, XQ0131, XQ0132].
 
@@ -1947,9 +1951,9 @@ Bangladesh cleared 440 people in 2025 and 2,493 from 1 January to 16 December 20
 ### What it costs and pays
 
 - **What the 59 paid:** two of them say over Tk 5 lakh each [XQ0133].
-- **The official maximum:** we don't know it. One TV report gives a total that works out at about Tk 8.3 lakh each [XQ0205, XQ0203]. We could not confirm it.
+- **The official maximum:** we don't know it. An Ekhon TV report (November 2025) gives a total that works out at about Tk 8.3 lakh each [XQ0205, XQ0203]. We could not confirm it.
 - **What the government agency offered:** BOESL sent 12 men on 1 November 2026 at US$400 a month, US$4 a day for food, and a free room, for two years [XQ0207]. Compare any bigger promise with this.
-- **What a man who lives there says** (August 2026): people told US$500 to 600 for 8 hours may get US$350 for 10 to 12 [XQ0146]. Hardly anybody is paid for overtime [XQ0148]. You sign a new contract there, and the one from Bangladesh isn't used [XQ0147]. So read the pay and hours again before you sign.
+- **What a Bangladeshi who lives there says** (Raselup, August 2026): people told US$500 to 600 for 8 hours may get US$350 for 10 to 12 [XQ0146]. Hardly anybody is paid for overtime [XQ0148]. You sign a new contract there, and the one from Bangladesh isn't used [XQ0147]. So read the pay and hours again before you sign.
 
 **A worked sum.** You paid Tk 5.1 lakh [XQ0133]. US$1 is Tk 124 [LQ0001]. Interest is 24% a year, the most a microcredit NGO may charge [LQ0002].
 
