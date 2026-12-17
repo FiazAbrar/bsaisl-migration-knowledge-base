@@ -26,6 +26,10 @@ describe("citationMarker", () => {
     expect(citationMarker(["N0003"], kinds)).toBe(" (news report, 2023)");
     expect(citationMarker(["A0004"], kinds)).toBe(" (2022)");
   });
+  it("adds no old year when a newer source, official or not, backs the same sentence", () => {
+    expect(citationMarker(["A0004", "N0002"], kinds)).toBe("");
+    expect(citationMarker(["A0004", "N0003"], kinds)).toBe(" (2023)");
+  });
   it("says who speaks in a video, with the fact's id only when the video may be sent", () => {
     const videos: FactKinds = new Map<string, NonNullable<ReturnType<FactKinds["get"]>>>([
       ...kinds,

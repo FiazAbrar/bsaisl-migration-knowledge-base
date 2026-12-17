@@ -23,6 +23,300 @@ How far the state's own offices reach: Mohiuddin Ahmed, a Canada-based analyst, 
 
 **Migrants' records.** TechGlobal Institute (TGI), a technology research institute, claims in a report covering January 2023 to May 2026 that in one incident the Ministry of Expatriates' Welfare's database put migrants' passports, NIDs (national identity cards), e-TINs (tax numbers) and financial and banking documents at risk of exposure together, and that there were three attempts to break into the migrant workers' database, which holds the data of more than 10 lakh workers, within about six weeks in April and May 2026 [GV0228, GV0229].
 
+### Government offices and training centres near you
+
+Every district has a DEMO (District Employment and Manpower Office, BMET's local office) and at least one government training centre: a TTC (Technical Training Centre) or an IMT (Institute of Marine Technology). What the DEMO does: see "How do I register on OEP?" and "How do I check my visa is real?" in the Frequently asked questions about going abroad doc. How to apply for a course: see "How do I join a TTC course?" in the same doc.
+
+**Call before you travel.** The numbers are from the lists BMET updated on 10 September and 11 October 2026, and many are the mobile of the officer in charge, who can be moved. Where only a town is given, BMET prints no more than that. Storeys are counted from the ground, so the 2nd storey is one flight up. "Courses" are the main ones each centre took people into between July 2024 and June 2025, not a promise that one is open now [LO0283]; computer, design, beauty, batik and food-processing courses are left out, and a centre with no courses named here had none in BMET's table. Ask three things:
+
+- when the next batch of that course starts, and what it costs;
+- whether there is a stipend;
+- how many people from the last batch are working abroad, and in which country.
+
+#### How many from each course got work abroad
+
+A course is not a job. Of the people BMET's centres took in from July 2022 to June 2025, BMET's table shows this many employed abroad (our sums, rounded) [LO0280]:
+
+- **Plumbing:** about 17 of every 100 who took the course.
+- **Welding:** about 16 of every 100 who took the course.
+- **Driving:** about 14 of every 100 who took the course.
+- **Masonry; electrical work:** about 13 of every 100 who took each course.
+- **Car repair; AC and fridge repair:** about 11 of every 100 who took each course.
+- **Korean:** about 10 of every 100 who took the course.
+- **Electronics and phone repair:** about 8 of every 100 who took the course.
+- **Sewing machine operation:** about 7 of every 100 who took the course.
+- **Computer and design:** about 6 of every 100 who took the course.
+- **Tailoring:** about 4 of every 100 who took the course.
+- **Japanese:** about 15 of every 100, leaving out the IM Japan technical intern course at TTC Manikganj, where all 555 went [LO0282].
+- **Housekeeping:** 4 of every 100 at the Mohila TTC in Dhaka, about 85 of every 100 at the other centres together [LO0281]. Women going to the Middle East for domestic work must take this course (see "What is the housekeeping course?" in the Frequently asked questions about going abroad doc).
+
+Treat these as rough. Centres differ widely, and the table doesn't say whether people went to a job in the trade they learned [LO0283].
+
+> **Need to know**
+> - Does a TTC help its trainees find a job abroad, or only give the certificate?
+
+#### Offices and training centres in Dhaka division
+
+- **Dhaka**
+  - District office (DEMO): Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna; 02-55138684, 01817-675801 [LO0001].
+  - Bangladesh-German TTC: Mirpur-2; 01404-413148, 01715-029096 [LO0075]. Courses: driving, electrical work, housekeeping, car repair, AC and fridge repair, sewing machine operation, English language, welding, tailoring, Korean language, plumbing and pipe fitting, German language, Cantonese with housekeeping [LO0076].
+  - Bangladesh-Korea TTC: Darus Salam, Mirpur; 02-48031107, 01711-731248 [LO0077]. Courses: driving, machine shop (lathe, CNC), AC and fridge repair, plumbing and pipe fitting, electrical work, welding, Korean language, sewing machine operation, car repair, Japanese language, electronics and phone repair, housekeeping, masonry and rod binding [LO0078].
+  - Mohila (women's) TTC: Darus Salam, Mirpur; 01710-490997 [LO0097]. Courses: housekeeping, tailoring, electronics and phone repair, driving, English language, Korean language, Japanese language, sewing machine operation, AC and fridge repair [LO0098].
+  - TTC Keraniganj: Hazratpur, Keraniganj; 02-7760037, 01711-986019 [LO0144]. Courses: housekeeping, driving, electrical work, sewing machine operation, electronics and phone repair, AC and fridge repair, welding [LO0145].
+- **Faridpur**
+  - District office (DEMO): 23/23 Rathkhola (beside the old bus stand); 0631-62620, 01748-949529 [LO0002].
+  - IMT Faridpur: Beribadh, Chunaghata, Faridpur Sadar; 01781-173431 [LO0066].
+  - TTC Faridpur: Sree Angan; 01716-280022, 01733-527941 [LO0083]. Courses: driving, electrical work, masonry and rod binding, AC and fridge repair, welding, sewing machine operation, plumbing and pipe fitting, Japanese language, machine shop (lathe, CNC), car repair, Korean language, electronics and phone repair [LO0084].
+  - TTC Alfadanga: Kamargram, Alfadanga; 01964-087993 [LO0219]. Courses: electrical work, driving, AC and fridge repair [LO0220].
+  - TTC Nagarkanda: Nagarkanda; 01712-585555 [LO0221]. Courses: driving, electrical work, sewing machine operation [LO0222].
+- **Gopalganj**
+  - District office (DEMO): Combined Government Office Building, level 8; 02-479961638, 01748-949529 [LO0003].
+  - TTC Gopalganj: Dhaka-Khulna highway, Ghonapara; 01724-524267 [LO0153]. Courses: driving, electrical work, AC and fridge repair, tailoring, welding, Korean language, sewing machine operation, car repair, Japanese language, housekeeping [LO0154].
+  - TTC Tungipara: Gimadanga, Tungipara; 01714-773428 [LO0225]. Courses: electrical work, driving [LO0226].
+- **Kishoreganj**
+  - District office (DEMO): Gaital (beside the Circuit House); 02-997761712, 01715-412465 [LO0004].
+  - TTC Kishoreganj: Katabaria; 01712-769871 [LO0173]. Courses: driving, electrical work, plumbing and pipe fitting, sewing machine operation, machine shop (lathe, CNC), car repair, housekeeping, Korean language [LO0174].
+  - TTC Mithamain: Mithamain; 01731-925605 [LO0229]. Courses: tailoring, sewing machine operation, driving, electrical work, welding [LO0230].
+- **Manikganj**
+  - District office (DEMO): 49 Beutha Main Road; 02-7710230, 01678-024180 [LO0005].
+  - TTC Manikganj: Beula, Manikganj Sadar; 02-996612025, 01726-020454 [LO0175]. Courses: electrical work, driving, English language, car repair, Korean language, Japanese language, tailoring, sewing machine operation, housekeeping [LO0176].
+  - TTC Singair: Singair; 01911-410959 [LO0231]. Courses: electrical work, masonry and rod binding, plumbing and pipe fitting, sewing machine operation [LO0232].
+- **Munshiganj**
+  - District office (DEMO): Bogdadia Plaza, holding 681 (old 345), Bagmamudali Para, Sadar Road; 02-7620185, 01727-331874 [LO0006].
+  - IMT Munshiganj: Borlia, Tongibari; 01816-342594 [LO0071]. Courses: welding, Korean language, diploma in marine technology or shipbuilding, Japanese language [LO0072].
+  - TTC Munshiganj Sadar: Bara Keowar, Munshiganj Sadar; 01768-295957 [LO0233]. Courses: electrical work, sewing machine operation, driving [LO0234].
+- **Narsingdi**
+  - District office (DEMO): Collectorate Karmachari Kallyan Samity Bhaban; 02-224452362, 01912-676727 [LO0007].
+  - TTC Narsingdi: Shibpur; 01818-481126 [LO0130]. Courses: driving, housekeeping, electrical work, AC and fridge repair, Japanese language, electronics and phone repair, welding, Korean language, car repair [LO0131].
+  - TTC Monohardi: Gotashia Union, Monohardi; 01712-460321 [LO0245]. Courses: electrical work, sewing machine operation, driving [LO0246].
+- **Tangail**
+  - District office (DEMO): Ashekpur, Dhaka Road; 0921-63395, 01716-160580 [LO0008].
+  - TTC Tangail: Nagar Jalphai; 02-997753240, 01712-284092 [LO0107]. Courses: driving, electrical work, electronics and phone repair, Japanese language, Korean language, car repair, welding, housekeeping, AC and fridge repair, masonry and rod binding, plumbing and pipe fitting, scaffolding, machine shop (lathe, CNC), carpentry, cooking, baking and food service [LO0108].
+  - TTC Kalihati: Kalihati; 01714-313623 [LO0241]. Courses: driving, electrical work, masonry and rod binding [LO0242].
+  - TTC Nagarpur: Nagarpur; 01714-202338 [LO0243]. Courses: driving, electrical work, car repair [LO0244].
+- **Gazipur**
+  - District office (DEMO): Mohsin Mina Bhaban, D-174/2, Jor Pukur Road, Maddhyapara, Joydebpur; 0751-64015, 01914-818180 [LO0009].
+  - TTC Kapasia: Kapasia; 01739-994524 [LO0223]. Courses: electrical work, sewing machine operation, driving [LO0224].
+- **Narayanganj**
+  - District office (DEMO): on the TTC campus, Narayanganj Sadar; 01727-331874 [LO0010].
+  - BIMT (Bangladesh Institute of Marine Technology): Bandar; 01404-413144, 01892-555266 [LO0065].
+  - TTC Narayanganj Sadar: Narayanganj Sadar; 01715-552310 [LO0237]. Courses: electrical work, sewing machine operation [LO0238].
+- **Rajbari**
+  - District office (DEMO): at the TTC, Rajbari; 01715-867938 [LO0011].
+  - TTC Rajbari: Aladipur; email rajbarittc@gmail.com [LO0163]. Courses: driving, electrical work, sewing machine operation, machine shop (lathe, CNC), welding, housekeeping [LO0164].
+- **Madaripur**
+  - District office (DEMO): at the TTC, Madaripur; 01718-737111 [LO0012].
+  - TTC Madaripur: 01720-609580 [LO0195]. Courses: driving, welding, electronics and phone repair, sewing machine operation, electrical work, Japanese language [LO0196].
+- **Shariatpur**
+  - District office (DEMO): at the TTC, Shariatpur; 01716-522911, 01616-522911 [LO0013].
+  - TTC Shariatpur: 01712-088229, 01404-413206 [LO0187]. Courses: electrical work, sewing machine operation, car repair, welding, electronics and phone repair [LO0188].
+
+#### Offices and training centres in Mymensingh division
+
+- **Mymensingh**
+  - District office (DEMO): Maitri Tower (2nd storey), 28 Madan Babu Road, Golpukur Par; 02-996662996, 01938-988097 [LO0014].
+  - TTC Mymensingh: Maskanda; 01710-834885, 01689-016992 [LO0091]. Courses: driving, electrical work, masonry and rod binding, sewing machine operation, plumbing and pipe fitting, English language, Korean language, Japanese language, housekeeping, car repair, welding, AC and fridge repair, electronics and phone repair, general mechanics [LO0092].
+  - TTC Haluaghat: Darshapar, Haluaghat; 01717-255570 [LO0235]. Courses: electrical work, sewing machine operation, driving [LO0236].
+- **Jamalpur**
+  - District office (DEMO): Vocational Mor, Bajrapur; 01788-686631 [LO0015].
+  - TTC Jamalpur: Beltia; 01818-959342, 01760-355592 [LO0111]. Courses: driving, electrical work, AC and fridge repair, welding, electronics and phone repair, car repair [LO0112].
+  - TTC Melandaha: Fulchhinna, Melandaha; 01846-780000 [LO0227]. Courses: sewing machine operation, electrical work, driving [LO0228].
+- **Netrokona**
+  - District office (DEMO): Bhai Bhai Mansion, Hosenpur, Dhaka bus stand; 01715-412465 [LO0016].
+  - TTC Netrokona: 01711-979417 [LO0191]. Courses: driving, electrical work, welding, sewing machine operation, tailoring, Japanese language [LO0192].
+- **Sherpur**
+  - District office (DEMO): on the Sherpur Sadar TTC campus, Kanashakhola; 01938-988097, 01746-763582 [LO0017].
+  - TTC Sherpur: Ganapaddi, Nakla; 01914-040453 [LO0150].
+  - TTC Sherpur Sadar: Maddhyabayra, Sherpur Sadar; 01712-488039 [LO0239]. Courses: electrical work, sewing machine operation, driving [LO0240].
+
+#### Offices and training centres in Chattogram division
+
+- **Chattogram**
+  - District office (DEMO): CGO Building no. 2, Agrabad; 031-720881, 01913-631797 [LO0018].
+  - Bangladesh-Korea TTC: Nasirabad; 01814-102512 [LO0079]. Courses: machine shop (lathe, CNC), car repair, driving, electronics and phone repair, AC and fridge repair, plumbing and pipe fitting, sewing machine operation, Korean language, Japanese language, solar electrical work, welding, tailoring, carpentry, motorcycle repair [LO0080].
+  - Mohila (women's) TTC: Nasirabad; 02-41380186, 01990-198268 [LO0140]. Courses: driving, tailoring, sewing machine operation, housekeeping, cooking, baking and food service [LO0141].
+  - TTC Raozan: Chikdair, Raozan; 01739-350092 [LO0207]. Courses: sewing machine operation, electrical work [LO0208].
+  - TTC Sandwip: ward 8, Sandwip municipality; 01918-635049 [LO0209]. Courses: electrical work, driving [LO0210].
+- **Khagrachhari**
+  - District office (DEMO): Halima Manzil, Shantinagar Road, Khagrachhari municipality; 0371-61959, 01936-993651 [LO0019].
+  - TTC Khagrachhari: Golabari; 0371-61899, 01732-676089 [LO0126]. Courses: sewing machine operation, driving, electrical work, AC and fridge repair, welding, electronics and phone repair, Cantonese with housekeeping, housekeeping [LO0127].
+- **Rangamati**
+  - District office (DEMO): Bijoy Sarani, Kalindipur; 02-333304583, 01822-069402 [LO0020].
+  - TTC Rangamati: College Gate; 01711-780114 [LO0087]. Courses: electrical work, car repair, plumbing and pipe fitting, sewing machine operation, welding, driving, tailoring, Japanese language, electronics and phone repair [LO0088].
+- **Bandarban**
+  - District office (DEMO): Timber Trade Bhaban, Gorosthan Masjid Road; 0361-62387, 01822-069402 [LO0021].
+  - TTC Bandarban: Meghla; 01711-971858 [LO0119].
+- **Cox's Bazar**
+  - District office (DEMO): in front of the Deputy Commissioner's office; 0341-52208, 01936-993651 [LO0022].
+  - TTC Ramu: Ramu; 01817-714880 [LO0217]. Courses: electrical work, sewing machine operation, tailoring [LO0218].
+- **Cumilla**
+  - District office (DEMO): Chandla House, 25 Bagichagaon; 081-65487, 01404-413111 [LO0023].
+  - TTC Cumilla: Kotbari; 02-334436718, 01711-947860 [LO0085]. Courses: electrical work, driving, AC and fridge repair, plumbing and pipe fitting, car repair, welding, electronics and phone repair, sewing machine operation, housekeeping, Cantonese with housekeeping, masonry and rod binding [LO0086].
+  - TTC Chauddagram: Chauddagram; 01819-893254 [LO0211]. Courses: electrical work, AC and fridge repair, driving [LO0212].
+  - TTC Nangalkot: Nangalkot; 01718-409112 [LO0213]. Courses: electrical work, sewing machine operation, driving [LO0214].
+  - TTC Daudkandi: Daudkandi; 01752-617938 [LO0215]. Courses: tailoring, electrical work, plumbing and pipe fitting [LO0216].
+- **Brahmanbaria**
+  - District office (DEMO): at the TTC, Brahmanbaria; 01619-324262 [LO0024].
+  - TTC Brahmanbaria: Chinair, Brahmanbaria Sadar; 01938-369327 [LO0148]. Courses: electrical work, car repair, sewing machine operation, welding, electronics and phone repair, machine shop (lathe, CNC) [LO0149].
+- **Chandpur**
+  - District office (DEMO): Sadar Upazila Muktijoddha Complex Bhaban, Baburhat; 02-337742888, 01716-372417 [LO0025].
+  - IMT Chandpur: Gachhtala, beside the Dakatia river bridge; 01775-948662 [LO0073]. Courses: diploma in marine technology or shipbuilding, electrical work, machine shop (lathe, CNC), welding [LO0074].
+  - TTC Chandpur Sadar: Chandpur Sadar; 01920-814916, 01724-251030 [LO0205]. Courses: electrical work, driving, sewing machine operation [LO0206].
+- **Noakhali**
+  - District office (DEMO): Saleha Tower (Agrani Bank building, 3rd and 4th storeys), holding 306, Datter Hat Road, Noakhali Sadar; 0321-61312, 01742-820988 [LO0026].
+  - TTC Noakhali: Gabua; 0321-62863, 01843-673245 [LO0117]. Courses: electrical work, driving, sewing machine operation, plumbing and pipe fitting, welding [LO0118].
+- **Lakshmipur**
+  - District office (DEMO): at the TTC, Lakshmipur; 01742-820988 [LO0027].
+  - TTC Lakshmipur: Masim Nagar; 0381-61958, 01816-920434 [LO0128]. Courses: driving, AC and fridge repair, electronics and phone repair, electrical work, tailoring, welding, Korean language, sewing machine operation [LO0129].
+- **Feni**
+  - District office (DEMO): House 377 (ground floor), Shaheed Sangbadik Selina Parvin Road; 02-334474146, 01867-631048 [LO0028].
+  - TTC Feni: Kashimpur, Feni Sadar; 01538-140073 [LO0199]. Courses: driving, electrical work, electronics and phone repair [LO0200].
+
+#### Offices and training centres in Rajshahi division
+
+- **Rajshahi**
+  - District office (DEMO): RD Bhaban (2nd storey), TTC campus, Sapura; 02-588801495, 01404-413120 [LO0029].
+  - TTC Rajshahi: Sapura; 01715-150336 [LO0081]. Courses: electrical work, driving, welding, car repair, AC and fridge repair, tailoring, electronics and phone repair, sewing machine operation, tiles and marble, machine shop (lathe, CNC), cooking, baking and food service [LO0082].
+  - Mohila (women's) TTC: Sapura; 02-47860880, 01712-313424 [LO0138]. Courses: cooking, baking and food service, tailoring, sewing machine operation, electronics and phone repair [LO0139].
+  - TTC Mohanpur: Mohanpur; 01711-902064 [LO0261].
+- **Bogura**
+  - District office (DEMO): beside the Convention Centre, Malatinagar; 02-589904650, 01745-851542 [LO0030].
+  - TTC Bogura: Nishindara, Santahar Road; 02-588813391 [LO0093]. Courses: electrical work, AC and fridge repair, tailoring, crane, forklift and road roller, driving, plumbing and pipe fitting, car repair, electronics and phone repair, sewing machine operation, masonry and rod binding, welding [LO0094].
+- **Pabna**
+  - District office (DEMO): Kafil Uddin Para, Chartala Mor; 02-588805131, 01716-186362 [LO0031].
+  - TTC Pabna: Lakshminathpur, Rajapur; 01721-801903 [LO0105]. Courses: car repair, driving, electrical work, AC and fridge repair, welding, English language, electronics and phone repair, cooking, baking and food service, sewing machine operation, Japanese language [LO0106].
+  - TTC Sujanagar: Bhabanipur, Sujanagar; 01718-910275 [LO0259]. Courses: electrical work, driving [LO0260].
+- **Sirajganj**
+  - District office (DEMO): holding 90/1, Kazipur road crossing, Sayadhangara; 02-588830287, 01749-229076 [LO0032].
+  - IMT Sirajganj: Mulibari, Saydabad; 01716-038018 [LO0069]. Courses: diploma in marine technology or shipbuilding [LO0070].
+  - TTC Sirajganj Sadar: Sirajganj Sadar; 01712-126755 [LO0262]. Courses: electrical work, driving, tailoring [LO0263].
+  - TTC Kamarkhanda: Dhopakandi, Kamarkhanda; 01714-717012 [LO0264]. Courses: driving, plumbing and pipe fitting, AC and fridge repair [LO0265].
+- **Chapainawabganj**
+  - District office (DEMO): 249 Shahibag (Circuit House Mor); 0781-53091, 01727-318353 [LO0033].
+  - TTC Chapainawabganj: Chapainawabganj Sadar; 01715-294771 [LO0124]. Courses: English language, electrical work, sewing machine operation, Korean language, car repair, electronics and phone repair, Japanese language, cooking, baking and food service, AC and fridge repair, crane, forklift and road roller, masonry and rod binding [LO0125].
+- **Joypurhat**
+  - District office (DEMO): Saudagar House, Jamalganj Road; 0571-62131, 01718-995510 [LO0034].
+  - TTC Joypurhat: Hanail; 01726-826318 [LO0169]. Courses: electrical work, electronics and phone repair, car repair, driving, sewing machine operation, Korean language, tailoring, Japanese language [LO0170].
+- **Naogaon**
+  - District office (DEMO): at the TTC, Naogaon; 01731-331136 [LO0035].
+  - TTC Naogaon: 02-587747316, 01407-021220 [LO0189]. Courses: driving, electrical work, car repair, machine shop (lathe, CNC), Korean language, Japanese language [LO0190].
+  - TTC Raninagar: Raninagar; 01715-545930 [LO0255]. Courses: driving, electrical work, masonry and rod binding [LO0256].
+- **Natore**
+  - District office (DEMO): at the TTC, Natore; 01710-866489 [LO0036].
+  - TTC Natore: Naldanga; 01928-717828, 01717-138455 [LO0132]. Courses: driving, AC and fridge repair, electronics and phone repair, electrical work, sewing machine operation, car repair [LO0133].
+  - TTC Singra: Singra; 01712-990937 [LO0257]. Courses: electrical work, electronics and phone repair, driving [LO0258].
+
+#### Offices and training centres in Khulna division
+
+- **Khulna**
+  - District office (DEMO): Fatema Villa, 105/19Ka Majid Sarani, Thana Road, Sonadanga; 02-477726594, 01782-173902 [LO0037].
+  - TTC Khulna: Teligati; 041-2870047, 01716-966627 [LO0089]. Courses: driving, electronics and phone repair, AC and fridge repair, tailoring, electrical work, sewing machine operation, machine shop (lathe, CNC), plumbing and pipe fitting, welding, Japanese language, car repair, masonry and rod binding [LO0090].
+  - Mohila (women's) TTC: Teligati; 02-477733139, 01712-806707 [LO0134]. Courses: tailoring, electronics and phone repair, cooking, baking and food service [LO0135].
+  - TTC Dighalia: Senhati, Dighalia; 01715-107077 [LO0251]. Courses: electrical work, driving, AC and fridge repair [LO0252].
+  - TTC Paikgachha: Paikgachha; 01711-751474 [LO0253]. Courses: electrical work [LO0254].
+- **Jashore**
+  - District office (DEMO): Plot 64, Sector 2, holding 5, New Market, Dhaka Road; 0421-66916, 01911-931431 [LO0038].
+  - TTC Jashore: beside the Khulna bus stand; 01404-708998 [LO0099]. Courses: driving, electrical work, car repair, electronics and phone repair, English language, AC and fridge repair, Korean language, tailoring, housekeeping [LO0100].
+  - TTC Keshabpur: Keshabpur; 01685-454774 [LO0249]. Courses: driving, electrical work, AC and fridge repair [LO0250].
+- **Jhenaidah**
+  - District office (DEMO): 982 Circuit House Road, Chaklapara; 02-477747152, 01740-849525 [LO0039].
+  - TTC Jhenaidah: Arappur (beside the Cadet College); 02-477746534, 01716-599162 [LO0146]. Courses: driving, electrical work, tailoring, welding, masonry and rod binding [LO0147].
+- **Chuadanga**
+  - District office (DEMO): House 5, Road 5, Sadar Hospital Road; 02-477788215, 01688-752228 [LO0040].
+  - TTC Chuadanga: Darshana Road, Bhimrulla; 02-477787056, 01711-712029 [LO0151]. Courses: driving, welding, electrical work, masonry and rod binding, car repair, sewing machine operation, tailoring [LO0152].
+- **Kushtia**
+  - District office (DEMO): Matrichhaya, 7/9 PTI Road; 071-73386, 01740-849525 [LO0041].
+  - TTC Kushtia: Chourhas, BSCIC Road; 071-62512, 01404-413179, 01712-052139 [LO0103]. Courses: driving, electrical work, AC and fridge repair, sewing machine operation, car repair, plumbing and pipe fitting, tailoring, masonry and rod binding [LO0104].
+- **Satkhira**
+  - District office (DEMO): Shaheed Nazmul Sarani, Master Para Mor, Katia; 02479-950182, 01782-173902 [LO0042].
+  - TTC Satkhira: Binerpota; 01404-413204 [LO0183]. Courses: electrical work, electronics and phone repair, tailoring, welding, driving, car repair, sewing machine operation [LO0184].
+- **Bagerhat**
+  - District office (DEMO): at the Institute of Marine Technology, Bagerhat; 01672-704533 [LO0043].
+  - IMT Bagerhat: Chitali, Baitpur, Bagerhat Sadar; 01717-745702 [LO0067]. Courses: diploma in marine technology or shipbuilding, caregiving, welding, electrical work, machine shop (lathe, CNC) [LO0068].
+  - TTC Chitalmari: Chitalmari; 01730-264266 [LO0247]. Courses: electrical work, driving, electronics and phone repair [LO0248].
+- **Meherpur**
+  - District office (DEMO): at the TTC, Meherpur; 01737-513425 [LO0044].
+  - TTC Meherpur: 02-479918045 [LO0193]. Courses: driving, electronics and phone repair, electrical work, masonry and rod binding, tailoring, machine shop (lathe, CNC) [LO0194].
+- **Narail**
+  - District office (DEMO): SA Bhaban (3rd storey), Rupganj Bazar, Jashore Road; 01716-379817 [LO0045].
+  - TTC Narail: Dumurtala; email prin.ttc.narail@bmet.gov.bd [LO0155]. Courses: driving, car repair, electrical work, plumbing and pipe fitting, tailoring, welding [LO0156].
+- **Magura**
+  - District office (DEMO): at the TTC, Magura; 01924-659342 [LO0046].
+  - TTC Magura: 01624-713133, 01818-057752 [LO0179]. Courses: electrical work, car repair, driving, tailoring, machine shop (lathe, CNC), electronics and phone repair, Japanese language [LO0180].
+
+#### Offices and training centres in Barishal division
+
+- **Barishal**
+  - District office (DEMO): Muslim Para, Choumatha, opposite Government Syed Hatem Ali College; 0431-63643, 01715-851533 [LO0047].
+  - TTC Barishal: C&B Road; 0431-65072, 01712-754483 [LO0095]. Courses: driving, electrical work, car repair, welding, masonry and rod binding, AC and fridge repair, tailoring, English language, electronics and phone repair, hospitality [LO0096].
+  - Mohila (women's) TTC: C&B Road; 02-478861476, 01819-911361 [LO0136]. Courses: sewing machine operation, driving, tailoring, electronics and phone repair [LO0137].
+  - TTC Gournadi: Gournadi; BMET's list has no working contact, so ask the district office [LO0201]. Courses: electrical work, masonry and rod binding, AC and fridge repair [LO0202].
+- **Barguna**
+  - District office (DEMO): Rashid Bhaban, College Branch Road; 0448-62256, 01939-658808 [LO0048].
+  - TTC Barguna: Police Line Road; 0448-51355, 01716-445746 [LO0177]. Courses: driving, electrical work, welding, sewing machine operation, masonry and rod binding, electronics and phone repair [LO0178].
+- **Bhola**
+  - District office (DEMO): Talukdar Sarak, Kalinath Bazar, 4th storey; 01715-851533 [LO0049].
+  - TTC Bhola: Joynagar, Banglabazar; 01711-198979 [LO0165]. Courses: driving, electrical work, electronics and phone repair, sewing machine operation, welding [LO0166].
+- **Patuakhali**
+  - District office (DEMO): 19/1 Kalikapur, Chhoto Chourasta, above Khandakar Motors (2nd storey); 01939-658808 [LO0050].
+  - TTC Patuakhali: Patuakhali Sadar; 02-478835676 [LO0101]. Courses: electrical work, AC and fridge repair, electronics and phone repair, car repair, tailoring, driving, Japanese language, Korean language [LO0102].
+  - TTC Dashmina: Dashmina; 01715-743075 [LO0203]. Courses: electrical work, driving [LO0204].
+- **Jhalokathi**
+  - District office (DEMO): at the TTC, Jhalokathi; 01972-223364 [LO0051].
+  - TTC Jhalokathi: Bikna; 01818-426124 [LO0157]. Courses: driving, electrical work, welding, sewing machine operation, car repair, electronics and phone repair, tailoring, housekeeping [LO0158].
+- **Pirojpur**
+  - District office (DEMO): at the TTC, Pirojpur; 01672-704533 [LO0052].
+  - TTC Pirojpur: Bypass, Muktarkathi; 01718-438863 [LO0171]. Courses: electronics and phone repair, electrical work, masonry and rod binding, tailoring [LO0172].
+
+#### Offices and training centres in Rangpur division
+
+- **Rangpur**
+  - District office (DEMO): House 16, Road 1, Madrasa Road, Kotwali; 02-589962452, 01712-298389 [LO0053].
+  - TTC Rangpur: Taluk Dharmadas; 0521-57070 [LO0109]. Courses: driving, tailoring, electrical work, electronics and phone repair, car repair, AC and fridge repair, welding, English language, Korean language, Japanese language, sewing machine operation [LO0110].
+  - TTC Gangachara: Gangachara; 01715-468855 [LO0268]. Courses: driving, electrical work, sewing machine operation [LO0269].
+  - TTC Pirganj: Mokimpur, Pirganj; 01713-412599 [LO0270]. Courses: electrical work, electronics and phone repair, driving [LO0271].
+- **Gaibandha**
+  - District office (DEMO): DB Road, Sadullapur road crossing; 0541-51842, 01712-298389 [LO0054].
+  - TTC Gaibandha: Kholahati, Gaibandha Sadar; 01845-771293 [LO0181]. Courses: car repair, driving, electrical work, tailoring, welding, AC and fridge repair, sewing machine operation, machine shop (lathe, CNC), plumbing and pipe fitting, Japanese language, masonry and rod binding, electronics and phone repair [LO0182].
+- **Panchagarh**
+  - District office (DEMO): Collector Road, Panchagarh Sadar; 02-589942077, 01755-429814 [LO0055].
+  - TTC Panchagarh: Baganbari, Mirgarh; 02-589941439, 01727-499178 [LO0167]. Courses: electronics and phone repair, electrical work, sewing machine operation, driving, welding [LO0168].
+- **Dinajpur**
+  - District office (DEMO): holding 122 (2nd storey), Mission Road, beside the Shishu Academy and public library; 0531-65059, 01755-429814 [LO0056].
+  - TTC Dinajpur: Mata Sagar, Sheikhpura; 02-588817678, 01750-746706 [LO0113]. Courses: driving, electrical work, car repair, electronics and phone repair, sewing machine operation, AC and fridge repair, plumbing and pipe fitting, welding, Japanese language [LO0114].
+  - TTC Khansama: Khansama; 01718-677399 [LO0272]. Courses: tailoring, sewing machine operation, driving, electrical work [LO0273].
+- **Nilphamari**
+  - District office (DEMO): at the TTC, Nilphamari; 01713-711084 [LO0057].
+  - TTC Nilphamari: Kukhapara; 01712-070563 [LO0161]. Courses: machine shop (lathe, CNC), sewing machine operation, AC and fridge repair, car repair, electrical work, welding, electronics and phone repair, masonry and rod binding, housekeeping, crane, forklift and road roller [LO0162].
+- **Lalmonirhat**
+  - District office (DEMO): at the TTC, Lalmonirhat; 01724-672117 [LO0058].
+  - TTC Lalmonirhat: Lalmonirhat Sadar; 01752-544431 [LO0120]. Courses: AC and fridge repair, electrical work, sewing machine operation, electronics and phone repair, driving, welding [LO0121].
+  - TTC Hatibandha: Hatibandha; 01712-991138 [LO0266]. Courses: electronics and phone repair, electrical work, masonry and rod binding, driving [LO0267].
+- **Thakurgaon**
+  - District office (DEMO): at the TTC, Thakurgaon; 01713-711084 [LO0059].
+  - TTC Thakurgaon: Thakurgaon Sadar; 0561-53599, 01712-800449 [LO0122]. Courses: electrical work, AC and fridge repair, sewing machine operation, car repair, electronics and phone repair [LO0123].
+- **Kurigram**
+  - District office (DEMO): at the TTC, Kurigram; 01724-672117 [LO0060].
+  - TTC Kurigram: Technical Mor; 0581-62537 [LO0159]. Courses: driving, masonry and rod binding, AC and fridge repair, electrical work, sewing machine operation, Japanese language, electronics and phone repair, welding, car repair [LO0160].
+
+#### Offices and training centres in Sylhet division
+
+- **Sylhet**
+  - District office (DEMO): House 1, Road 41, Block C, Uposhohor; 0821-717534, 01677-555393 [LO0061].
+  - TTC Sylhet: Alampur; 02-996643456, 01930-842074 [LO0115]. Courses: cooking, baking and food service, car repair, electrical work, electronics and phone repair, AC and fridge repair, plumbing and pipe fitting [LO0116].
+  - Mohila (women's) TTC: Alampur; 02-997700266, 01915-770757 [LO0142]. Courses: driving, tailoring, sewing machine operation, electronics and phone repair [LO0143].
+  - TTC Fenchuganj: Fenchuganj; 01714-882739 [LO0278]. Courses: driving, masonry and rod binding, electrical work [LO0279].
+- **Moulvibazar**
+  - District office (DEMO): 968 Shamshernagar Road, Saiyarpur; 02-41110306, 01915-080936 [LO0062].
+  - TTC Moulvibazar: 01715-211672 [LO0185]. Courses: electrical work, machine shop (lathe, CNC), plumbing and pipe fitting, tailoring, masonry and rod binding, sewing machine operation [LO0186].
+  - TTC Barlekha: Barlekha; 01712-137283 [LO0276]. Courses: electrical work, masonry and rod binding [LO0277].
+- **Habiganj**
+  - District office (DEMO): on the TTC campus, Habiganj; 01714-875658, 01915-080936 [LO0063].
+  - TTC Habiganj Sadar: Habiganj Sadar; 01550-002687 [LO0274]. Courses: electrical work, AC and fridge repair, masonry and rod binding [LO0275].
+- **Sunamganj**
+  - District office (DEMO): at the TTC, Sunamganj; 01677-555393 [LO0064].
+  - TTC Sunamganj: Haluargaon; 01772-003545 [LO0197]. Courses: electrical work, welding, electronics and phone repair, car repair [LO0198].
+
 ### The Probashi card
 
 The Probashi card, its announced benefits and the July 2026 pilot plan (Janata Bank first, then Probashi Kallyan Bank) are in "The Probashi Card" in the Sending money home doc [GV0213]. In short:

@@ -85,6 +85,11 @@ About 72,900 people: Saudi Arabia 64,100 (38,800 of them women), Kuwait 4,300, Q
 
 You should pay nothing (Saudi Arabia guide, Step 2: Find the job through an approved agency). Many women do pay (Saudi Arabia guide, Women domestic workers: the money should run the other way). Women who later complained to BMET had paid Tk 31,900 on average [JN0001]. One woman's family mortgaged land to pay a broker Tk 80,000 [JN0003]. She worked eight months in Saudi Arabia and was never paid [JN0004].
 
+**Pay.** The agreement Saudi Arabia and Bangladesh made in 2015 set SR 800 a month (about Tk 26,400) (Saudi Arabia guide, Work visa: domestic worker, Your rights at work). Two women on video were paid between SR 800 and SR 1,200 (about Tk 26,400 to 39,600) [JH0001, JH0002, JH0006]. You are owed the pay written in your contract, so see that figure before you go (Saudi Arabia guide, Work visa: domestic worker, Your rights at work).
+
+> **Need to know**
+> - Is SR 800 a month still the agreed wage, and what do contracts signed in 2026 say?
+
 Women on video tell of both kinds of home. This shows what can happen, but not how often.
 
 **Good homes**
@@ -486,7 +491,7 @@ About 26,900 people: Saudi Arabia 16,600, Portugal 1,300, Kuwait 1,300, Maldives
 
 ## Masonry, tiling and plaster
 
-About 10,000 people: Maldives 2,000, UAE 1,800, Singapore 1,100, Qatar 1,000, Fiji 1,000 [JC0009]. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia [JC0033, JC0034] (Saudi Arabia guide, Step 3: Pass the skill test) ask for a trade test, Malaysia for a skills certificate (Malaysia guide, Skill tests and narrower job orders).
+About 10,000 people: Maldives 2,000, UAE 1,800, Singapore 1,100, Qatar 1,000, Fiji 1,000 [JC0009]. UAE visas have since almost stopped: 120 people cleared for all jobs in November [JC0027]. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia [JC0033, JC0034] (Saudi Arabia guide, Step 3: Pass the skill test) ask for a trade test, Malaysia for a skills certificate (Malaysia guide, Skill tests and narrower job orders).
 
 ## Sewing and tailoring
 
@@ -542,7 +547,7 @@ About 4,300 people: Singapore 1,900, Maldives 400, Qatar 400 [JC0012]. Singapore
 
 ## Electrical work
 
-About 3,300 people: Singapore 900, Qatar 700, UAE 600, Maldives 300 [JC0013]. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia [JC0036] (Saudi Arabia guide, Step 3: Pass the skill test) ask for a test. Jordan bars foreigners from wiring (Jordan guide, Professions closed to foreigners). The Maldives is to end employers' places for electricians after two years, by a rule of December 2025 (Maldives guide, Jobs closing to foreigners).
+About 3,300 people: Singapore 900, Qatar 700, UAE 600, Maldives 300 [JC0013]. UAE visas have since almost stopped: 120 people cleared for all jobs in November [JC0027]. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia [JC0036] (Saudi Arabia guide, Step 3: Pass the skill test) ask for a test. Jordan bars foreigners from wiring (Jordan guide, Professions closed to foreigners). The Maldives is to end employers' places for electricians after two years, by a rule of December 2025 (Maldives guide, Jobs closing to foreigners).
 
 ## Plumbing and pipes
 
@@ -558,7 +563,7 @@ About 1,700 people: Saudi Arabia 400, Qatar 300, Maldives 200, Singapore 200, Fi
 
 ## AC and cooling
 
-About 900 people, just over half of them to Qatar and the UAE (about 240 each) [JC0017].
+About 900 people, just over half of them to Qatar and the UAE (about 240 each) [JC0017]. UAE visas have since almost stopped: 120 people cleared for all jobs in November [JC0027].
 
 ## Phone, mobile and electronics repair
 

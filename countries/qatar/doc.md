@@ -257,7 +257,7 @@ Since 2020 the law ties you to the employer only to enter Qatar and to keep your
 - **Entering.** A work entry permit is granted only under a contract with the employer recruiting you, and a visa can't be moved, sold or traded [W0031, W0032]. Before your RP is issued, the visa can move to another employer only with MOL's approval [R0028].
 - **Renewing.** The employer alone must renew the RP, within 90 days of its expiry (Work visa: company worker, Step 7, item 2) [W0037, L0100]. If it doesn't, you, not the employer, take the punishment [QE0001].
 - **Quitting.** You give one month's written notice in your first two years and two months after that, or leave at once with full end-of-service gratuity if the employer breaks the contract or the law [L0006, L0007, L0010].
-- **Changing employer.** No NOC (no-objection certificate) is needed; you apply to MOL while your RP is valid or expired less than 90 days, the new employer's registration must be active, and MOL decides after the current employer is told and may comment (If you want to change employer, item 4) [L0210, R0001, R0002, L0185, L0186]. Most employers hiring inside Qatar still ask for a resignation letter signed by the old employer, which workers call the "release paper" [QE0008, QE0018, F0060]; some old employers charged QR 5,000 to 15,000 (Tk 1.7 to 5.1 lakh) for it, even after the contract had ended [QE0002, QE0012]. Before starting a change, check for an absconding report (see If your employer reports you absent; how to check is still a Need to know there) [L0224].
+- **Changing employer.** No NOC (no-objection certificate) is needed; you apply to MOL while your RP is valid or expired less than 90 days (or later, if it expired for reasons beyond your control: see An expired RP) [RX0001], the new employer's registration must be active, and MOL decides after the current employer is told and may comment (If you want to change employer, item 4) [L0210, R0001, R0002, L0185, L0186]. Most employers hiring inside Qatar still ask for a resignation letter signed by the old employer, which workers call the "release paper" [QE0008, QE0018, F0060]; some old employers charged QR 5,000 to 15,000 (Tk 1.7 to 5.1 lakh) for it, even after the contract had ended [QE0002, QE0012]. Before starting a change, check for an absconding report (see If your employer reports you absent; how to check is still a Need to know there) [L0224].
 - **Leaving Qatar.** There is no exit permit [L0209]. What holds people back is a passport the employer keeps, dues they lose by leaving, and the ticket: the employer must pay the ticket home only at the end of service, and leaving without serving notice bars a new Qatar work permit for one year [F0061, L0016, L0009]. Workers have been made to sign, by thumbprint, papers saying they received dues they were never paid [H0036]. Domestic workers must tell the employer 72 hours before leaving, which gives an abusive employer time to retaliate [L0214, QE0011].
 
 > **Need to know**
@@ -285,7 +285,13 @@ Stopping work for your employer without the MOL transfer (see If you want to cha
 
 #### An expired RP
 
-If the employer lets your RP lapse, you, not the employer, take the punishment [QE0001]: late renewal costs QR 10 a day up to QR 6,000 (Work visa: company worker, Step 7, item 2) [L0121]. More than 90 days after expiry you can no longer change employer and must leave Qatar; staying on is settled at QR 12,000 [R0002, L0111, L0120]. Without a valid QID you can't get a health card [L0149]. Qatar's last grace period, three months from 9 February 2025, let people without valid papers leave (see Going home without valid papers) [L0192, L0193].
+If the employer lets your RP lapse, you, not the employer, take the punishment [QE0001]: late renewal costs QR 10 a day up to QR 6,000 (Work visa: company worker, Step 7, item 2) [L0121]. By law you must leave Qatar within 90 days after it expires; staying on is settled at QR 12,000 [L0111, L0120]. Without a valid QID you can't get a health card [L0149]. Qatar's last grace period, three months from 9 February 2025, let people without valid papers leave (see Going home without valid papers) [L0192, L0193].
+
+**If it was your employer who didn't renew it,** changing employer may still be open after 90 days: the limit doesn't apply when the RP expired for reasons beyond your control [RX0001]. Ask MOL, on its hotline 16505 [W0070], or complain in any of the ways in If you aren't paid, are abused or your passport is taken, item 2. You don't need a paper from the employer to change (see If you want to change employer) [L0210].
+
+> **Need to know**
+> - When the employer didn't renew the RP, does MOL accept that as "beyond your control" and allow a change of employer after 90 days [RX0001]?
+> - Who then pays the QR 10 a day for late renewal, the worker or the employer who didn't renew [L0121]?
 
 #### The "free visa"
 
@@ -1345,7 +1351,7 @@ Since 2020 you can move to another employer without your current employer's cons
 **Notice**
 During probation, give the current employer one month's written notice; the new employer compensates it for the ticket and recruitment fees, up to two months' basic salary [L0004]. After probation, notice is one month during your first two years of work and two months after that [L0006, L0007]. If you give less, you pay the employer your basic wage for the part not given [L0008]. The current employer can waive or shorten the notice on MOL's platform [L0191].
 
-1. **Check first:** your RP must be valid or expired less than 90 days ago [R0002], and no absconding report must have been filed against you (see If your employer reports you absent) [F0060, L0224].
+1. **Check first:** your RP must be valid or expired less than 90 days ago, unless it expired for reasons beyond your control (see An expired RP) [R0002, RX0001], and no absconding report must have been filed against you (see If your employer reports you absent) [F0060, L0224].
 
    > **Need to know**
    > - What is MOL's official eligibility list, beyond press reports that MOL requires no ban on you or the company, an active registration for the new employer, no other change request pending, no non-compete restriction, a valid QID and a local mobile number in your own name [L0185, L0188]?
@@ -1650,7 +1656,7 @@ Contest it at once (Work visa: company worker, If your employer reports you abse
 
 #### Ending the job and changing employer
 
-You don't need your employer's NOC to change employer, though whether MOL's e-service accepts domestic workers is not known [E0049, L0210, S0056]: you notify MOL, with an RP that is valid or expired less than 90 days, as in Work visa: company worker (see If you want to change employer) [R0001, R0002]. The employer may dismiss you without notice or that year's end-of-service pay if you break the law or the contract [E0022]. You may leave early and keep full end-of-service pay if the employer breaks the law or the contract, lied about the terms, assaults you (or a family member does), or ignores a serious known danger [E0023].
+You don't need your employer's NOC to change employer, though whether MOL's e-service accepts domestic workers is not known [E0049, L0210, S0056]: you notify MOL, with an RP that is valid or expired less than 90 days (or later, if it expired for reasons beyond your control) [RX0001], as in Work visa: company worker (see If you want to change employer) [R0001, R0002]. The employer may dismiss you without notice or that year's end-of-service pay if you break the law or the contract [E0022]. You may leave early and keep full end-of-service pay if the employer breaks the law or the contract, lied about the terms, assaults you (or a family member does), or ignores a serious known danger [E0023].
 
 > **Need to know**
 > - Does MOL's change-of-employer e-service accept domestic workers, logging in under "Labors and Individuals"? [S0056, R0001]
