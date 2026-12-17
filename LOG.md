@@ -26,7 +26,7 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Where:** `navigator-bot/` (`src/ai/video-line.ts`, `src/kb/videos.ts`), `tools/build_videos.py`, which builds `global/videos.csv` (1015 videos, 75 with no speaker named): run it after adding videos. Answers of main and the branch: `passes/2026-12-17-who-said-it/samples.md`.
 - **Checked by:** all bot tests and the guide check. 40 answers read by the agent that built it, not by a fresh checker or a person. Who sells was taken from our lists, not listened to again.
 - **Tried and dropped:** only telling the AI it may offer a video: 0 of 26 answers did.
-- **Open:** it offers few, and not the same each time. "(খবর অনুযায়ী)" is still common, as the guides seldom name the paper. Nothing is live: Abrar reads the samples first. They were made before #46 and #47, which add delivery riders by country and scrap.
+- **Open:** it offers few, and not the same each time. "(খবর অনুযায়ী)" is still common, as the guides seldom name the paper. Nothing is live: Abrar reads the samples first.
 
 ## 2026-12-18 · The money before, the family during, and coming home after · agent for Abrar
 
