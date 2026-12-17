@@ -106,6 +106,23 @@ export function unsupportedNumbers(answer: string, sources: readonly string[]): 
   }
 }
 
+/**
+ * Ratios turned over: the source says "17 of every 100" and the answer "17 জনে 1 জন" (1 in 17). Returns the source's
+ * number for each.
+ */
+export function turnedRatios(answer: string, sources: readonly string[]): string[] {
+  const known = sources.join("\n");
+  return [
+    ...asciiDigits(answer).matchAll(/(\d+)\s*জনে(?:র মধ্যে)?\s*(?:প্রায়\s*)?(?:1|এক)\s*জন|\b1 in (\d+)\b/g),
+  ]
+    .map((m) => m[1] ?? m[2] ?? "")
+    .filter(
+      (n) =>
+        new RegExp(`\\b${n}(?:%| per ?cent| (?:in|of|out of)(?: every)? 100\\b)`).test(known) &&
+        !new RegExp(`\\b(?:1|one) (?:in|of|out of)(?: every)? ${n}\\b`, "i").test(known),
+    );
+}
+
 /** Web addresses, with or without https: "ksavisa.sa/track-application", not the Bangla ending stuck to it. */
 const ADDRESS = /(?:https?:\/\/)?(?:www\.)?((?:[a-z0-9-]+\.)+[a-z]{2,}(?:\/[\w\-./?=&%#~:+]*)?)/gi;
 

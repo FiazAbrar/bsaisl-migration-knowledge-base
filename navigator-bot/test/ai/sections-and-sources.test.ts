@@ -90,6 +90,13 @@ describe("source line", () => {
     );
   });
 
+  it("18 Dec: reads ids written without brackets, so none is shown", () => {
+    const open = idOf("saudi-arabia", "Background > Is it open now?");
+    expect(withSourceNames(`খোলা আছে।\n\nসূত্র: ${open}, 9999`, kb, [open])).toBe(
+      "খোলা আছে।\n\n*সূত্র:* BRAC সৌদি আরব গাইড › Background › Is it open now?",
+    );
+  });
+
   it("names the guide in English for a reply in English", () => {
     const open = idOf("saudi-arabia", "Background > Is it open now?");
     expect(withSourceNames(`It is open.\n\nSource: [${open}]`, kb, [open], "en")).toBe(

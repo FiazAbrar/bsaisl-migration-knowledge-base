@@ -218,8 +218,12 @@ describe("AiAnswerer", () => {
     expect(JSON.stringify(again.filter((m) => m.role === "system"))).toContain("999999");
     // The draft is not in the conversation, so the model can't answer it as if the person had written it.
     expect(JSON.stringify(again)).not.toContain("999,999");
-    expect(again.filter((m) => m.role !== "system")).toHaveLength(1);
-    expect(JSON.stringify(again.at(-1))).toContain("fee?");
+    // What it looked up is, so it needn't be looked up twice.
+    expect(again.filter((m) => m.role !== "system").map((m) => m.role)).toEqual([
+      "user",
+      "assistant",
+      "tool",
+    ]);
     expect(answer.trace?.retried).toBe(true);
     expect(answer.trace?.unsupported).toEqual([]);
   });

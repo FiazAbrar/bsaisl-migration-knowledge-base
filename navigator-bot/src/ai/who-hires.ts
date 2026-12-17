@@ -36,7 +36,7 @@ function tally(rows: readonly Clearance[], key: (r: Clearance) => string): [stri
   return [...by].sort(([, a], [, b]) => b.total - a.total);
 }
 
-/** Fewer than this under the exact job's name: nobody's road, so how such work is found has to come from elsewhere. */
+/** Fewer than this under their own trade's name: nobody's road, so the guides can't say much about it. */
 const FEW = 200;
 
 /** "nearly stopped" when the last three months run at under a fifth of the months before them. */
@@ -65,6 +65,20 @@ export function openSection(kb: KnowledgeBase, country: string): number | undefi
   )?.id;
 }
 
+/** The words to look for in job names, from the start of a word: "recycl" finds "Recycling Worker". */
+function wordTests(words: readonly string[]): RegExp[] {
+  return words
+    .map((w) => w.trim().toLowerCase())
+    .filter((w) => w.length > 2)
+    .map((w) => new RegExp(`(?<![a-z])${w.replace(/[^a-z0-9 ]/g, ".")}`, "i"));
+}
+
+/** Hardly anyone goes under these names. */
+export function isRare(data: Clearances, words: readonly string[]): boolean {
+  const tests = wordTests(words);
+  return sum(data.rows.filter((r) => tests.some((t) => t.test(r.job))).flatMap((r) => r.byMonth)) < FEW;
+}
+
 export function whoHires(
   kb: KnowledgeBase,
   data: Clearances,
@@ -77,10 +91,7 @@ export function whoHires(
   const out: string[] = [];
   const countries = new Set<string>();
 
-  const tests = words
-    .map((w) => w.trim().toLowerCase())
-    .filter((w) => w.length > 2)
-    .map((w) => new RegExp(`(?<![a-z])${w.replace(/[^a-z0-9 ]/g, ".")}`, "i"));
+  const tests = wordTests(words);
   if (tests.length > 0) {
     const jobs = tally(
       data.rows.filter((r) => tests.some((t) => t.test(r.job))),
@@ -94,11 +105,6 @@ export function whoHires(
     );
     if (jobs.length > MAX_JOBS)
       out.push(`- and ${sum(jobs.slice(MAX_JOBS).map(([, t]) => t.total))} more people under other names`);
-    if (sum(jobs.map(([, t]) => t.total)) < FEW)
-      out.push(
-        "- So few go under this name that the guides can't say much. Call web_search now: what this work is called " +
-          "where it is done, which companies hire for it, and how people find it, in a country that is open.",
-      );
     for (const [name] of jobs.slice(0, 4)) countries.add(name.replace(/^".*", /, ""));
   }
   for (const group of groups.length > 0 ? groups : [undefined]) {

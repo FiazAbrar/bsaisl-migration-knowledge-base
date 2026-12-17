@@ -13,7 +13,7 @@ import {
 } from "ai";
 import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts";
 import { describeError, logger } from "../ops/logger.ts";
-import { hasAmount, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
+import { hasAmount, turnedRatios, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
 import { countrySummaries, promptTemplate, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
@@ -194,6 +194,8 @@ interface Generated {
   inputTokens: number;
   outputTokens: number;
   cutOff: boolean;
+  /** What it looked up on the way: its tool calls and their results, without the reply. */
+  read: ModelMessage[];
 }
 
 export class AiAnswerer implements Answerer {
@@ -204,7 +206,7 @@ export class AiAnswerer implements Answerer {
   }
 
   async answer(input: AnswerInput): Promise<Answer> {
-    const session: ToolSession = { seen: [], sections: [], ids: [] };
+    const session: ToolSession = { seen: [], sections: [], ids: [], startedAt: Date.now() };
     const parts = systemPromptParts(input.kb, {
       lang: input.lang,
       context: input.context,
@@ -240,11 +242,14 @@ export class AiAnswerer implements Answerer {
     let { text, cost } = first;
     const usage = { steps: first.steps, inputTokens: first.inputTokens, outputTokens: first.outputTokens };
     /** Asks for the reply once more, with a note on what was wrong; if that fails, the draft stands. */
+    let read = first.read;
     const again = async (note: string) => {
-      const next = await this.generate(askAgain(system, note), messages, input, session).catch(
+      // What it looked up stays in front of it, so the second try is one step, not the whole search once more.
+      const next = await this.generate(askAgain(system, note), [...messages, ...read], input, session).catch(
         () => undefined,
       );
       if (!next) return;
+      read = [...read, ...next.read];
       text = next.text;
       cost += next.cost;
       usage.steps += next.steps;
@@ -270,14 +275,22 @@ export class AiAnswerer implements Answerer {
       input.text,
       ...input.context.turns.map((t) => t.text),
     ];
+    // Ids in square brackets are for the source and video lines: code checks those by itself, and a section id it
+    // didn't open was taken for an invented figure, which cost a whole second try.
+    const badNumbers = () =>
+      unsupportedNumbers(
+        text.replace(/\[[^\]\n]*\]|(?:সূত্র|Source)[:* \t]+[\d, ]+$/gm, " "),
+        checkedAgainst(),
+      );
     const badLinks = () => unsupportedLinks(text, [...checkedAgainst(), promptTemplate()]);
-    let unsupported = unsupportedNumbers(text, checkedAgainst());
+    let unsupported = badNumbers();
     const links = badLinks();
+    const turned = turnedRatios(text, checkedAgainst());
     const wrongScript = input.lang === "bn" && notInBangla(text);
-    const retried = unsupported.length > 0 || links.length > 0 || wrongScript;
+    const retried = unsupported.length > 0 || links.length > 0 || turned.length > 0 || wrongScript;
     if (retried) {
       logger.warn(
-        { numbers: unsupported.length, links: links.length, wrongScript },
+        { numbers: unsupported.length, links: links.length, turned: turned.length, wrongScript },
         "Answer failed a check; asking again",
       );
       await again(
@@ -289,12 +302,15 @@ export class AiAnswerer implements Answerer {
           links.length > 0 &&
             `A first draft gave web addresses that are in nothing it read: ${links.join(", ")}. Give only an ` +
               "address you find in a guide or a search result.",
+          turned.length > 0 &&
+            `A first draft turned a ratio over: what you read says ${turned.map((n) => `${n} of every 100`).join(", ")}. ` +
+              'Write it as "প্রতি 100 জনে … জন".',
           wrongScript && "A first draft wasn't in Bangla. Write it in Bangla, in Bangla script.",
         ]
           .filter(Boolean)
           .join("\n\n"),
       );
-      unsupported = unsupportedNumbers(text, checkedAgainst());
+      unsupported = badNumbers();
       if (unsupported.length > 0)
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = withoutLinks(text, badLinks());
@@ -371,6 +387,10 @@ export class AiAnswerer implements Answerer {
       inputTokens: u.inputTokens ?? 0,
       outputTokens: u.outputTokens ?? 0,
       cutOff: result.finishReason === "length",
+      read: result.responseMessages.slice(
+        0,
+        result.responseMessages.findLastIndex((m) => m.role === "tool") + 1,
+      ),
     };
   }
 }
