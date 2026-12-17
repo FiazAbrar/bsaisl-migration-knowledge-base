@@ -28,7 +28,7 @@ The bot reads these columns: `id`, `url`, `source_type` (`official`, `news`, `of
 
 ## Changes that need care
 
-- **New country:** add `countries/<country>/` with `doc.md`, `facts.csv` and `sources.csv`. Nothing else to do. To add Bangla names or city names people type for it (like "দুবাই" for the UAE), edit `ALIASES` and `DISPLAY` in `navigator-bot/src/kb/countries.ts`.
+- **New country:** add `countries/<country>/` with `doc.md`, `facts.csv` and `sources.csv`. Nothing else to do. To give its button on the web page a Bangla name, add it to `DISPLAY` in `navigator-bot/src/kb/countries.ts`.
 - **Renaming, moving, splitting or deleting a guide:** the check on the pull request ("Bot can read the guides") will flag the old guide as gone. Say in the pull request that it's on purpose. Once merged, the live bot refuses the new version until someone confirms it (on the host: set `KB_ACCEPT_COMMIT` to that commit, then remove it), so tell the bot team first.
 - **Cutting a large part of a guide:** the same check fails if a guide with 20 or more sections loses more than half of them.
 

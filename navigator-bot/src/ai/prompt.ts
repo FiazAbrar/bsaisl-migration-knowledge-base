@@ -94,7 +94,6 @@ export function systemPromptParts(
     memory.push(
       "Reply language: English. This person asked for answers in English: reply in plain, simple English (short sentences, everyday words), not Bangla.",
     );
-  if (ctx.country) memory.push(`Guide chosen in this conversation: ${ctx.country}.`);
   const card = profileCard(ctx.context.profile);
   if (card)
     memory.push(`What you know about this person from earlier messages (may be out of date):\n${card}`);

@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Bot: the code no longer guesses which country a message is about · agent for Abrar
+
+- **Why:** a list of country names, matched letter by letter, picked the first one in each message and told the AI "guide chosen". "I live in Dubai, I want to go to Germany" became the UAE, and ordinary spellings such as ইটালি matched nothing. It dates from November, before the AI could see every guide.
+- **Done:** when the AI answers, nothing is guessed: not for answers, greetings or file checks. The list stays only for the test mode without AI.
+- **Checked by:** all 618 tests.
+- **Open:** the test mode itself (a keyword search that answers when there is no AI key), and a similar word list in the company check.
+
 ## 2026-12-17 · Jobs guide: Saudi cleaning, Saudi warehouse work and the Maldives · agent for Abrar
 
 - **Why:** the three largest groups the guide had no real part on, about 145,000 people in 2026.
