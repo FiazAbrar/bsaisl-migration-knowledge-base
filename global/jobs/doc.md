@@ -83,10 +83,42 @@ About 72,900 people: Saudi Arabia 64,100 (38,800 of them women), Kuwait 4,300, Q
 
 About 48,400 people: Kuwait 19,600, Qatar 14,400, Saudi Arabia 10,100, UAE 2,600. A driver visa is not a driving licence.
 
-- **Kuwait:** foreigners are asked for two years in Kuwait, KD 600 a month and a degree to get a licence; only government drivers are excused on arrival. Since 7 December 2026 foreigners get no new licences, with no end date *(news report)*. Reports don't say whether hired drivers are exempt. Ask how you will legally drive before you pay.
+- **Kuwait:** see the next part.
 - **Saudi Arabia:** company drivers need the skill test as well as a Saudi licence.
 - **UAE:** visas have almost stopped (4,442 cleared in September for all jobs, 120 in November).
 - **Singapore:** service and factory firms may hire as heavy-vehicle drivers only people who already held a Singapore licence for them on 1 September 2025. Building and plant firms have their own driver jobs.
+
+### Driving in Kuwait
+
+About 19,600 Bangladeshis were cleared as drivers in 2026, up from under 600 a month in spring to 3,323 in November.
+
+**New licences are stopped.** On 7 December 2026 Kuwait's interior minister paused new driving licences for all foreigners while the rules are rewritten, with no date for starting again *(news report)*. We found nothing that says drivers on a driver visa are let through, and one Bangladeshi there says even people in the middle of the test can't get theirs. Until it opens again, a new driver may arrive and be unable to drive. Before paying, ask the employer in writing: what will I do, and what will I be paid, until I have a licence?
+
+**Before the stop, drivers on a driver visa did get licences,** through their employer. From men who drive there:
+
+1. Fingerprints, then a medical.
+2. Passport, visa and Bangladesh licence go to the Bangladesh Embassy for a paper.
+3. The employer gets the permission form (istimara, এস্তেমারা).
+4. Eye test, a written test of about 20 questions, then the driving test. You get about five or six tries.
+
+A man who came 8 or 9 months before he was filmed said you sit without work until the licence comes, and that without the employer's help or a Kuwaiti's backing (wasta) it is very hard. Another said it takes about a month and a half to two months, and that changing from cleaner to driver had cost him about KD 1,000.
+
+**The official rule is for private licences.** It asks foreigners for two years in Kuwait, KD 600 a month and a degree. The exceptions name drivers of government bodies, and household workers who change to driver after two years with the same sponsor. They don't name drivers of private companies, yet those men say they got licences. Don't be told the rule makes it impossible, or that it doesn't matter.
+
+**Don't use a fake Bangladesh licence.** One driver says people without one hand in a "duplicate". That is forgery, and the minister gave licences obtained without proper tests as a reason for the stop.
+
+**Company driver or house driver?**
+
+- **Company (visa 18):** fixed hours and overtime, and you can later move to another company. Food is usually your own. One man working for a company at a ministry works two shifts, 16 hours, for KD 150 a month.
+- **House (visa 20, "khadem"):** food and room are usually given, but no fixed hours: you go whenever the family calls, and may clean the car and water the garden. It depends on the family. You can only move to another house. New drivers were getting about KD 80 in 2024, one house driver said; the Bangladesh Embassy's minimum since August 2025 is KD 150. Kuwait limited new household visas to ten other countries in June 2026, and whether that stops house drivers is not confirmed.
+
+**What people pay:** a house driver said the owner doesn't take money for the visa; the person who passes it on sets the price, often Tk 3 to 5 lakh, sometimes 7. One man paid Tk 12 to 13 lakh for a khadem visa that had passed through two or three hands. His roommate came on a company visa through his uncle for Tk 2.5 lakh. So ask how many people the visa has passed through.
+
+In Kuwait people say "taka" for dinar: "80 taka" means KD 80.
+
+> **Need to know**
+> - Since 7 December 2026, can a man on a new driver visa get a licence at all?
+> - What are the 3,000 or more men cleared as drivers each month doing when they arrive?
 
 ## Farming, gardening and animals
 

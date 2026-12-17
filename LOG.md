@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Jobs guide: driving in Kuwait; Kuwait guide's licence line corrected · agent for Abrar
+
+- **Why:** 19,600 people were cleared as drivers in 2026, while Kuwait limits licences for foreigners.
+- **Done:** a part on driving in Kuwait: the stop on new licences since 7 December 2026, how drivers got theirs before it, company against house drivers, what people pay. From five videos transcribed in full, the interior ministry's published conditions and news.
+- **Corrected:** this morning's version said foreigners need two years, KD 600 and a degree and only government drivers are excused, as if no one else could drive. Men on driver visas did get licences through employers. The Kuwait guide said "professional drivers" are exempt; the ministry's list names only drivers of government bodies, general delegates and household workers after two years.
+- **Checked by:** not yet checked independently.
+- **Open:** whether new driver visas can still lead to a licence. The Kuwait guide's README and .docx are not rebuilt.
+
 ## 2026-12-17 · New shared guide: jobs abroad by what you can do; Saudi load-unload test corrected · agent for Abrar
 
 - **Why:** people come with "this is what I can do", and the guides are organised by visa. The bot told a phone repairer the guides had nothing.
