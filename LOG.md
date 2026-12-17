@@ -22,7 +22,8 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 - **Why:** the guide said the 2021 agreement ends on 31 December. It ends on 18 December. Recruitment has just restarted, so people are deciding now.
 - **Done:** the date, everywhere the guide says it: a protocol extending it by a year was agreed but not signed on 13 December, and a new agreement is aimed for by March 2027. The first 103 workers landed on 27 November. Tk 1,54,000 is reported as the most a private agency may charge (one TV report ties it to BOESL; the order itself was not found). Clearances to 15 December. A new last part of Background, "What people who went say", from 21 YouTube videos, with two worked sums and what to ask before paying.
-- **Where:** `countries/malaysia/`. The method and the trace come with the next pull request, in `passes/2026-12-17-jobs-study/`.
+- **Also:** the FAQ said in two places that the medical tests were not approved. They began in November; both lines are corrected, with the first flight and the maximum price.
+- **Where:** `countries/malaysia/`, `global/faq/`. The method and the trace come with the next pull request, in `passes/2026-12-17-jobs-study/`.
 - **Checked by:** a fresh checker who had not seen the work went through the cited sentences against the saved sources and the sums again. About ten problems, all fixed. Nobody who has been through it has read it yet.
 - **Open:** whether the protocol is signed; whether any private agency has sent workers yet, and at what price.
 
