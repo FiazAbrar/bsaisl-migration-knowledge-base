@@ -19,6 +19,7 @@ import {
 /** What the bot remembers about a person between chats: kept 12 months after their last message. */
 export const users = pgTable("users", {
   userKey: text("user_key").primaryKey(),
+  /** No longer used: the AI works out the country itself. Dropping the column needs a migration. */
   country: text("country"),
   /** The profile card (destination, job, stage, money paid, agency, worries): see src/memory/profile.ts. */
   profile: jsonb("profile").$type<Record<string, unknown>>().notNull().default({}),

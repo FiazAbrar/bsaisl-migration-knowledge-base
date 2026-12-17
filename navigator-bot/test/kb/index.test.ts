@@ -1,7 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import path from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { compareCounts, KnowledgeBase, snippet, terms } from "../../src/kb/index.ts";
+import { compareCounts, KnowledgeBase } from "../../src/kb/index.ts";
 import { type KbBaseline, KbService } from "../../src/kb/service.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
 
@@ -33,48 +33,6 @@ describe("KnowledgeBase.build", () => {
 
   it("counts sections per guide", () => {
     expect(kb.sectionCounts()).toEqual({ "saudi-arabia": 4, malaysia: 1, faq: 1 });
-  });
-});
-
-describe("KnowledgeBase.search", () => {
-  it("finds sections within one guide, headings first", () => {
-    const hits = kb.search("medical test", "saudi-arabia");
-    expect(hits[0]?.path).toBe("Work visa > Step 2: Medical test");
-    expect(hits.every((h) => h.slug === "saudi-arabia")).toBe(true);
-  });
-
-  it("matches any of the words and stems English", () => {
-    expect(kb.search("calling visas", "malaysia")[0]?.path).toBe("Work visa > Step 1: Calling visa");
-  });
-
-  it("doesn't match or show open questions", () => {
-    expect(kb.search("house driver Dhaka", "saudi-arabia")).toEqual([]);
-    const hit = kb.search("corridor open", "saudi-arabia")[0];
-    expect(hit?.path).toBe("Background > Is it open now?");
-    expect(hit?.snippet).not.toContain("OPEN QUESTIONS");
-  });
-
-  it("returns nothing for stopwords only", () => {
-    expect(kb.search("what is the")).toEqual([]);
-  });
-
-  it("matches Bangla words whole, vowel signs included", async () => {
-    const extra = await makeKb({ "countries/oman/doc.md": "# Oman\n\n## ভিসা খরচ\n\nভিসার খরচ কত টাকা\n" });
-    const k = await KnowledgeBase.build(extra.dir);
-    expect(k.search("ভিসা", "oman")[0]?.path).toBe("ভিসা খরচ");
-    await extra.cleanup();
-  });
-});
-
-describe("helpers", () => {
-  it("stems English terms and keeps Bangla", () => {
-    expect(terms("Visas ভিসা")).toEqual(["visa", "ভিসা"]);
-  });
-  it("cuts a snippet around the query words", () => {
-    const text = `${"filler ".repeat(40)}the medical test is here ${"filler ".repeat(40)}`;
-    const s = snippet(text, terms("medical"), 6);
-    expect(s).toContain("medical");
-    expect(s.startsWith("…")).toBe(true);
   });
 });
 

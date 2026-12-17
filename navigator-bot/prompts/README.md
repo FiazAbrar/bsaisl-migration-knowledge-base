@@ -38,7 +38,7 @@ as rules piled up, and a short prompt beat it in A/B tests.
 ## What the prompt can't do: build these into the AI step
 
 Prompting alone did not stop other teams' bots from inventing phone numbers or slipping past rules.
-When the AI is connected, add these in code:
+These belong in code:
 
 1. **Number and link check:** every amount, phone number and website in a reply must appear in the guide
    text the tools returned for that question. If one doesn't, regenerate the reply or remove it.

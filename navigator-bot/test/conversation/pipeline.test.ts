@@ -1,5 +1,5 @@
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
-import { type Answerer, TestModeAnswerer } from "../../src/conversation/answerer.ts";
+import type { Answerer } from "../../src/conversation/answerer.ts";
 import { buildContext, estimateTokens } from "../../src/conversation/context.ts";
 import { MESSAGES } from "../../src/conversation/i18n.ts";
 import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
@@ -7,8 +7,10 @@ import type { Database } from "../../src/db/client.ts";
 import { Guard, MAX_CHARS } from "../../src/guard/guard.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { MemoryStore } from "../../src/memory/store.ts";
+import { StandInAnswerer } from "../helpers/answerer.ts";
 import { memoryDb } from "../helpers/db.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
+import { askedForEnglish } from "../helpers/people.ts";
 
 let kb: KnowledgeBase;
 let cleanupKb: () => Promise<void>;
@@ -34,7 +36,7 @@ beforeEach(() => {
 });
 afterEach(() => vi.unstubAllEnvs());
 
-function conversation(answerer: Answerer = new TestModeAnswerer()) {
+function conversation(answerer: Answerer = new StandInAnswerer()) {
   return new Conversation({
     kb: () => kb,
     store,
@@ -63,47 +65,49 @@ describe("Conversation", () => {
   it("welcomes a first 'hi' in two lines, and keeps the privacy link for help", async () => {
     const c = conversation();
     const reply = await c.handle(msg("hi"));
-    expect(reply?.text).toBe(MESSAGES.en.welcome);
+    expect(reply?.text).toBe(MESSAGES.bn.welcome);
     expect((await c.handle(msg("help")))?.text).toContain("https://bot.example/privacy");
   });
 
   it("doesn't add a privacy notice to a new person's first answer", async () => {
-    const ai: Answerer = { mode: "ai", answer: async () => ({ text: "উত্তর" }) };
+    const ai: Answerer = { answer: async () => ({ text: "উত্তর" }) };
     expect((await conversation(ai).handle(msg("ami bidesh jaite chai")))?.text).toBe("উত্তর");
   });
 
-  it("replies in Bangla to Bangla", async () => {
-    const reply = await conversation().handle(msg("হাই"));
-    expect(reply?.lang).toBe("bn");
-    expect(reply?.text).toBe(MESSAGES.bn.welcome);
+  it("replies in Bangla, whatever the person writes in, unless they asked for English", async () => {
+    const answerer = new StandInAnswerer();
+    const c = conversation(answerer);
+    for (const text of ["হাই", "hi"]) {
+      const reply = await c.handle(msg(text));
+      expect(reply?.lang).toBe("bn");
+      expect(reply?.text).toBe(MESSAGES.bn.welcome);
+    }
+    expect((await c.handle(msg("How much does a Saudi visa cost?")))?.lang).toBe("bn");
+    await askedForEnglish(store, user);
+    expect((await c.handle(msg("hi")))?.text).toBe(MESSAGES.en.welcome);
+    expect((await c.handle(msg("ভিসার খরচ কত?")))?.lang).toBe("en");
+    expect(answerer.inputs.map((i) => i.lang)).toEqual(["bn", "en"]);
   });
 
-  it("remembers the guide and searches it", async () => {
-    const c = conversation();
-    const first = await c.handle(msg("Saudi Arabia"));
-    expect(first?.text).toContain("OK, the **Saudi Arabia** guide.");
-    expect(first?.country).toBe("saudi-arabia");
-    const second = await c.handle(msg("medical test"));
-    expect(second?.text).toContain("Closest sections in the **Saudi Arabia** guide:");
-    expect(second?.text).toContain("**Work visa > Step 2: Medical test**");
-    expect((await store.get(user))?.country).toBe("saudi-arabia");
-    // A greeting later is a greeting, not a search ("his" stems to "hi").
-    const hi = await c.handle(msg("hi"));
-    expect(hi?.text).toBe(
-      "Hello again! We were talking about the **Saudi Arabia** guide. Ask your question, or name another country. For examples, send **help**.",
-    );
-  });
-
-  it("asks which country when none is known, and ignores a saved guide that no longer exists", async () => {
-    await store.touch(user);
-    await store.setCountry(user, "atlantis");
-    const reply = await conversation().handle(msg("visa fees"));
-    expect(reply?.text).toContain("Which country are you asking about?");
+  it("gives the AI each question with the conversation so far, and answers a later greeting itself", async () => {
+    const answerer = new StandInAnswerer();
+    const c = conversation(answerer);
+    expect((await c.handle(msg("Saudi Arabia")))?.text).toBe("stand-in answer");
+    await c.handle(msg("medical test"));
+    expect(answerer.inputs.map((i) => i.text)).toEqual(["Saudi Arabia", "medical test"]);
+    expect(answerer.inputs[1]?.context.turns.map((t) => [t.role, t.text])).toEqual([
+      ["user", "Saudi Arabia"],
+      ["bot", "stand-in answer"],
+    ]);
+    expect((await c.handle(msg("hi")))?.text).toBe(MESSAGES.bn.welcome);
+    expect(answerer.inputs).toHaveLength(2);
   });
 
   it("removes personal numbers before storing and says so", async () => {
-    const reply = await conversation().handle(msg("Malaysia, my passport is AB1234567"));
-    expect(reply?.text).toContain(MESSAGES.en.personalRemoved);
+    const answerer = new StandInAnswerer();
+    const reply = await conversation(answerer).handle(msg("Malaysia, my passport is AB1234567"));
+    expect(reply?.text).toContain(MESSAGES.bn.personalRemoved);
+    expect(answerer.inputs.map((i) => i.text)).toEqual(["Malaysia, my passport is [number removed]"]);
     const turns = await store.recentTurns(user, 10);
     expect(turns[0]?.text).toBe("Malaysia, my passport is [number removed]");
   });
@@ -111,7 +115,7 @@ describe("Conversation", () => {
   it("deletes everything on 'delete my data' and starts over on 'reset'", async () => {
     const c = conversation();
     await c.handle(msg("Malaysia"));
-    expect((await c.handle(msg("reset")))?.text).toBe(MESSAGES.en.reset);
+    expect((await c.handle(msg("reset")))?.text).toBe(MESSAGES.bn.reset);
     expect(await store.get(user)).toBeUndefined();
     await c.handle(msg("Malaysia"));
     expect((await c.handle(msg("আমার তথ্য মুছে দিন")))?.text).toBe(MESSAGES.bn.deleted);
@@ -120,23 +124,23 @@ describe("Conversation", () => {
 
   it("refuses long messages every time, and floods only once", async () => {
     const c = conversation();
-    expect((await c.handle(msg("x".repeat(MAX_CHARS + 1))))?.text).toBe(MESSAGES.en.tooLong);
+    expect((await c.handle(msg("x".repeat(MAX_CHARS + 1))))?.text).toBe(MESSAGES.bn.tooLong);
     vi.stubEnv("GUARD_WHATSAPP_PER_MINUTE", "1");
     await c.handle(msg("Malaysia"));
-    expect((await c.handle(msg("calling visa")))?.text).toBe(MESSAGES.en.refusal.minute);
+    expect((await c.handle(msg("calling visa")))?.text).toBe(MESSAGES.bn.refusal.minute);
     expect(await c.handle(msg("calling visa"))).toBeNull();
   });
 
   it("answers /start with the welcome", async () => {
     const reply = await conversation().handle(msg("/start@NavigatorBot", { channel: "telegram" }));
-    expect(reply?.text).toBe(MESSAGES.en.welcome);
+    expect(reply?.text).toBe(MESSAGES.bn.welcome);
   });
 
   it("apologises when answering fails, and records AI cost", async () => {
-    const failing: Answerer = { mode: "ai", answer: () => Promise.reject(new Error("model down")) };
-    // With AI answers (always Bangla), the fixed texts are Bangla too, even for a message in English.
+    const failing: Answerer = { answer: () => Promise.reject(new Error("model down")) };
+    // The fixed texts are in Bangla too, even for a message in English.
     expect((await conversation(failing).handle(msg("Malaysia visa")))?.text).toBe(MESSAGES.bn.error);
-    const costly: Answerer = { mode: "ai", answer: async () => ({ text: "answer", costUsd: 0.25 }) };
+    const costly: Answerer = { answer: async () => ({ text: "answer", costUsd: 0.25 }) };
     const guard = new Guard(database.db);
     const before = (await guard.spending()).whatsapp.spentUsd;
     await conversation(costly).handle(msg("Malaysia visa"));
@@ -146,7 +150,6 @@ describe("Conversation", () => {
   it("answers in English once asked, until asked for Bangla", async () => {
     const langs: string[] = [];
     const ai: Answerer = {
-      mode: "ai",
       answer: async (input) => {
         langs.push(input.lang);
         return { text: "answer" };
@@ -174,7 +177,6 @@ describe("Conversation", () => {
   it("answers a question that also asks for English, in English", async () => {
     const langs: string[] = [];
     const ai: Answerer = {
-      mode: "ai",
       answer: async (input) => {
         langs.push(input.lang);
         return { text: "answer" };

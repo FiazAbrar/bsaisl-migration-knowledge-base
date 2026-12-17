@@ -53,7 +53,6 @@ const scrim = el("scrim");
 const menuBtn = el<HTMLButtonElement>("menu-btn");
 const menuCloseBtn = el<HTMLButtonElement>("menu-close");
 const guideChip = el<HTMLButtonElement>("guide-chip");
-const guideLabel = el("guide-label");
 const themeIcon = document.getElementById("theme-icon") as unknown as SVGUseElement;
 const newChatBtn = el<HTMLButtonElement>("new-chat");
 const forgetBtn = el<HTMLButtonElement>("forget");
@@ -70,7 +69,6 @@ let lang: Lang = loadLang();
 let maxChars = 20_000;
 let siteKey = "";
 let countries: Country[] = [];
-let currentSlug: string | null = null; // the guide the server is answering from, as it last told us
 let guidesUpdated = ""; // YYYY-MM-DD from /api/config
 let busy = false;
 let lastSend = 0;
@@ -135,7 +133,6 @@ function applyLang(): void {
   renderChecks(sideChecks, "row");
   renderAttachment();
   renderWelcome();
-  renderGuide();
   showTheme();
 }
 
@@ -221,31 +218,13 @@ document.addEventListener("keydown", (e) => {
 });
 narrow.addEventListener("change", () => closeMenu(false));
 
-// ---------- the guide in use ----------
-
-function countryName(slug: string | null): string {
-  const c = countries.find((x) => x.slug === slug);
-  return c ? (lang === "bn" ? c.bn : c.en) : "";
-}
-
-function renderGuide(): void {
-  const name = countryName(currentSlug);
-  guideLabel.textContent = name || t("noCountry");
-  guideChip.classList.toggle("empty", !name);
-  for (const b of document.querySelectorAll<HTMLButtonElement>(".country")) {
-    const on = b.dataset.slug === currentSlug;
-    b.classList.toggle("active", on);
-    b.setAttribute("aria-pressed", on ? "true" : "false");
-  }
-}
+// ---------- the country list ----------
 
 guideChip.addEventListener("click", () => {
   const section = feed.querySelector('[data-section="countries"]');
   if (!section) return;
   section.scrollIntoView({ block: "center" });
-  const first =
-    section.querySelector<HTMLElement>(".country.active") ?? section.querySelector<HTMLElement>(".country");
-  first?.focus({ preventScroll: true });
+  section.querySelector<HTMLElement>(".country")?.focus({ preventScroll: true });
 });
 
 // ---------- building blocks (text only, never HTML) ----------
@@ -321,7 +300,6 @@ function renderCountries(container: HTMLElement): void {
     const b = document.createElement("button");
     b.type = "button";
     b.className = "country";
-    b.dataset.slug = c.slug;
     b.disabled = busy;
     const name = lang === "bn" ? c.bn : c.en;
     b.textContent = name;
@@ -330,7 +308,6 @@ function renderCountries(container: HTMLElement): void {
   }
   const section = container.closest<HTMLElement>(".welcome-section");
   if (section) section.hidden = countries.length === 0;
-  renderGuide();
 }
 
 function formatDate(iso: string): string {
@@ -1117,19 +1094,6 @@ function chatBody(text: string, file?: { mediaType: string; url: string; filenam
   };
 }
 
-async function refreshGuide(): Promise<void> {
-  try {
-    const res = await fetch("/api/me", { credentials: "same-origin", cache: "no-store" });
-    const data = res.ok ? await readJson(res) : null;
-    if (data && (typeof data.country === "string" || data.country === null)) {
-      currentSlug = countries.some((c) => c.slug === data.country) ? (data.country as string) : null;
-      renderGuide();
-    }
-  } catch {
-    // the chip just stays as it was
-  }
-}
-
 async function send(
   raw: string,
   {
@@ -1196,7 +1160,6 @@ async function send(
     if (!silent && !reply) addMessage("bot", t("busy"), { error: true }); // the server sent nothing back
     if (bubble) addChoices(bubble, reply);
     if (meta && SOURCE_LINE.test(reply)) addRating(meta);
-    void refreshGuide();
   } catch (e) {
     if (!silent) {
       const msg =
@@ -1227,7 +1190,6 @@ newChatBtn.addEventListener("click", async () => {
   await send("reset", { silent: true, noNewSession: true }); // clears the server-side memory, if any
   if (lang === "en") langPending = true;
   conversationId = newId();
-  currentSlug = null;
   setStatus("");
   feed.replaceChildren();
   renderWelcome();

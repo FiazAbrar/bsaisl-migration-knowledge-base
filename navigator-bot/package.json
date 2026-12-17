@@ -37,7 +37,6 @@
     "@electric-sql/pglite": "0.6.0",
     "@hono/node-server": "2.1.11",
     "@openrouter/ai-sdk-provider": "3.1.0",
-    "@orama/orama": "3.1.18",
     "@sentry/node": "11.17.0",
     "ai": "7.0.180",
     "chat": "4.45.0",

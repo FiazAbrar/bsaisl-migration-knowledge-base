@@ -178,8 +178,8 @@ beforeEach(() => {
   n++;
 });
 
-/** An AI-mode answerer that replies with a fixed text. */
-const ai = (text: string): Answerer => ({ mode: "ai", answer: async () => ({ text }) });
+/** An answerer that replies with a fixed text. */
+const ai = (text: string): Answerer => ({ answer: async () => ({ text }) });
 const FACTUAL = "উত্তর।\n\n*সূত্র:* BRAC সৌদি আরব গাইড › Background";
 const CHOICES = "উত্তর।\n\nমেডিকেল জানতে **1** লিখুন, ভিসা জানতে **2**।\n\n*সূত্র:* BRAC সৌদি আরব গাইড › Step 1";
 
@@ -225,11 +225,10 @@ describe("Conversation buttons", () => {
     expect(turns.find((t) => t.id === turnId)?.role).toBe("bot");
   });
 
-  it("shows no buttons on the web, in test mode, or with ratings off on an answer without choices", async () => {
+  it("shows no buttons on the web, or with ratings off on an answer without choices", async () => {
     expect((await conversation(ai(FACTUAL)).handle(msg(`w${n}`, "saudi", "web")))?.buttons).toBeUndefined();
     expect((await conversation(ai(FACTUAL), 0).handle(msg(`o${n}`, "saudi")))?.buttons).toBeUndefined();
-    const test: Answerer = { mode: "test", answer: async () => ({ text: CHOICES }) };
-    expect((await conversation(test).handle(msg(`t${n}`, "saudi")))?.buttons).toBeUndefined();
+    expect((await conversation(ai(CHOICES)).handle(msg(`t${n}`, "saudi", "web")))?.buttons).toBeUndefined();
   });
 
   it("answers 'help' with the examples and a menu, and greets with the menu, never on the web", async () => {
@@ -306,7 +305,6 @@ describe("MessageHandler", () => {
   it("answers a tapped choice as if its digit had been typed", async () => {
     const asked: string[] = [];
     const answerer: Answerer = {
-      mode: "ai",
       answer: async (input) => {
         asked.push(input.text);
         return { text: "মেডিকেলের ধাপ।" };
@@ -324,7 +322,6 @@ describe("MessageHandler", () => {
   it("answers a tapped menu item as if its words had been typed, and ignores an unknown one", async () => {
     const asked: string[] = [];
     const answerer: Answerer = {
-      mode: "ai",
       answer: async (input) => {
         asked.push(input.text);
         return { text: "উত্তর।" };

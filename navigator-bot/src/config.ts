@@ -89,12 +89,12 @@ const schema = z.object({
   VERIFY_API_PER_MINUTE: int(30, 1),
   VERIFY_API_PER_DAY: int(1000, 1),
 
-  // Reading photos, screenshots and PDFs people send (src/docs): on when the AI is connected.
+  // Reading photos, screenshots and PDFs people send (src/docs): on unless DOC_READING=off.
   DOC_READING: flag(true),
   DOC_MAX_MB: int(10, 1),
 
-  // Voice notes (src/voice): transcribed by an audio model, then answered as typed text. On when the AI is
-  // connected; off = VOICE_NOTES=off.
+  // Voice notes (src/voice): transcribed by an audio model, then answered as typed text. On unless
+  // VOICE_NOTES=off.
   VOICE_NOTES: flag(true),
   VOICE_MAX_MB: int(5, 1),
   VOICE_MAX_SECONDS: int(120, 5),
@@ -169,6 +169,18 @@ export interface Config {
 }
 
 export class ConfigError extends Error {}
+
+/**
+ * The AI key. The server can't answer anyone without it, so it checks here and refuses to start; commands
+ * that don't use the AI (kb:check, db:migrate, ...) never call this and need no key.
+ */
+export function requireAiKey(config: Config): string {
+  if (!config.ai.apiKey)
+    throw new ConfigError(
+      "OPENROUTER_API_KEY must be set: the bot can't answer without the AI (see .env.example).",
+    );
+  return config.ai.apiKey;
+}
 
 /** The Telegram webhook secret, derived from the bot token when not set (no extra secret to manage). */
 export function telegramSecretFor(botToken: string): string {

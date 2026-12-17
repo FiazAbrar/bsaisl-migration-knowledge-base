@@ -2,6 +2,8 @@ import { createHmac } from "node:crypto";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
 import { type App, buildApp } from "../../src/app.ts";
 import { loadConfig, telegramSecretFor } from "../../src/config.ts";
+import { MESSAGES } from "../../src/conversation/i18n.ts";
+import { StandInAnswerer } from "../helpers/answerer.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
 
 const APP_SECRET = "test-app-secret";
@@ -54,6 +56,7 @@ async function waitFor<T>(find: () => T | undefined, ms = 8000): Promise<T> {
   }
 }
 
+const answerer = new StandInAnswerer("Stand-in answer about **Malaysia**.");
 let app: App;
 let cleanupKb: () => Promise<void>;
 
@@ -71,7 +74,7 @@ beforeAll(async () => {
     WHATSAPP_VERIFY_TOKEN: VERIFY,
     TELEGRAM_BOT_TOKEN: TG_TOKEN,
   });
-  app = await buildApp({ config, memoryDatabase: true, skipTelegramSetup: true });
+  app = await buildApp({ config, memoryDatabase: true, skipTelegramSetup: true, answerer });
 });
 
 afterAll(async () => {
@@ -121,7 +124,6 @@ describe("/health", () => {
     expect(await res.json()).toMatchObject({
       status: "ok",
       database: "pglite",
-      ai: "test",
       kb_guides: 3,
       kb_commit: "local",
       channels: { whatsapp: true, telegram: true, web: true },
@@ -158,19 +160,21 @@ describe("WhatsApp", () => {
     expect((await app.http.request("/webhook", { method: "POST", body, headers })).status).toBe(200);
     const sent = await waitFor(() =>
       calls.find(
-        (c) => c.url.endsWith("/1234567890/messages") && JSON.stringify(c.body).includes("Calling visa"),
+        (c) => c.url.endsWith("/1234567890/messages") && JSON.stringify(c.body).includes("Stand-in answer"),
       ),
     );
-    expect(JSON.stringify(sent.body)).toContain("Closest sections in the *Malaysia* guide");
+    expect(JSON.stringify(sent.body)).toContain("Stand-in answer about *Malaysia*."); // bold, as WhatsApp writes it
     await new Promise((r) => setTimeout(r, 300));
-    const replies = calls.filter((c) => JSON.stringify(c.body).includes("Closest sections"));
+    const replies = calls.filter((c) => JSON.stringify(c.body).includes("Stand-in answer"));
     expect(replies).toHaveLength(1);
+    expect(answerer.inputs.map((i) => i.text)).toEqual(["Malaysia calling visa"]);
   });
 });
 
 describe("WhatsApp voice notes and photos", () => {
-  it("asks for text instead of searching the guides for '[Voice message]'", async () => {
+  it("asks for text instead of giving the AI '[Voice message]'", async () => {
     calls.length = 0;
+    const asked = answerer.inputs.length;
     const body = whatsappRaw({
       from: "15551234567",
       id: "wamid.voice1",
@@ -185,7 +189,8 @@ describe("WhatsApp voice notes and photos", () => {
         (c) => c.url.endsWith("/1234567890/messages") && JSON.stringify(c.body).includes("as a text message"),
       ),
     );
-    expect(JSON.stringify(sent.body)).not.toContain("Closest sections");
+    expect(JSON.stringify(sent.body)).not.toContain("Stand-in answer");
+    expect(answerer.inputs).toHaveLength(asked);
   });
 });
 
@@ -219,9 +224,7 @@ describe("Telegram", () => {
       },
     });
     expect(res.status).toBe(200);
-    const sent = await waitFor(() =>
-      calls.find((c) => JSON.stringify(c.body).includes("Ask me anything about going abroad")),
-    );
+    const sent = await waitFor(() => calls.find((c) => JSON.stringify(c.body).includes(MESSAGES.bn.welcome)));
     expect(sent.url).toContain("api.telegram.org");
   });
 });
@@ -258,10 +261,8 @@ describe("web chat", () => {
     });
     expect(chat.status).toBe(200);
     const stream = await chat.text();
-    expect(stream).toContain("Medical test");
-
-    const me = await app.http.request("/api/me", { headers: { cookie } });
-    expect(await me.json()).toEqual({ country: "saudi-arabia" });
+    expect(stream).toContain("Stand-in answer about **Malaysia**.");
+    expect(answerer.inputs.at(-1)).toMatchObject({ channel: "web", text: "Saudi medical test" });
 
     // 👍/👎 rates this chat's latest answer; anything else is refused.
     const rate = (body: string, headers: Record<string, string> = { cookie }) =>

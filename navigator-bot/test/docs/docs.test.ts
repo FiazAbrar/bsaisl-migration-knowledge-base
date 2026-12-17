@@ -2,7 +2,6 @@ import { readFileSync } from "node:fs";
 import { Hono } from "hono";
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { readableFile, toIncoming } from "../../src/channels/handler.ts";
-import { TestModeAnswerer } from "../../src/conversation/answerer.ts";
 import { MESSAGES } from "../../src/conversation/i18n.ts";
 import { Conversation } from "../../src/conversation/pipeline.ts";
 import type { Database } from "../../src/db/client.ts";
@@ -16,8 +15,10 @@ import { CATALOG as REAL_CATALOG } from "../../src/verify/catalog.ts";
 import type { CountryCatalogEntry } from "../../src/verify/catalog-types.ts";
 import { createVerifier } from "../../src/verify/index.ts";
 import { hashKey, registerVerifyApi } from "../../src/web/verify-api.ts";
+import { StandInAnswerer } from "../helpers/answerer.ts";
 import { memoryDb } from "../helpers/db.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
+import { askedForEnglish } from "../helpers/people.ts";
 
 const dbs = readFileSync(new URL("../verify/fixtures/sg-acra/number-dbs.json", import.meta.url), "utf8");
 const none = readFileSync(new URL("../verify/fixtures/sg-acra/none.json", import.meta.url), "utf8");
@@ -485,9 +486,10 @@ describe("documents in the chat", () => {
     await database.close();
     await cleanupKb();
   });
-  beforeEach(() => {
+  beforeEach(async () => {
     store = new MemoryStore(database.db);
     user = `doc-user-${++n}`;
+    await askedForEnglish(store, user); // Bangla is the default; these tests read the English texts
   });
 
   const file = (size?: number): IncomingFile => ({
@@ -505,7 +507,7 @@ describe("documents in the chat", () => {
       kb: () => kb,
       store,
       guard,
-      answerer: new TestModeAnswerer(),
+      answerer: new StandInAnswerer(),
       contextTokenBudget: 3000,
       ...(docFlow ? { docFlow } : {}),
     });
