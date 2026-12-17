@@ -50,7 +50,7 @@ Six roads, chosen because they are large, differ from each other, and have a lab
 | Singapore, construction | about 53,000 | What is left after the price |
 | Jordan, garment factory | about 13,400 | Our one cheap road: is it as good as it looks? |
 
-We can't interview people, so we read what they have already said in public. Tested on 17 Dec 2026 with four Bangla videos about Saudi loaders and Kuwait drivers: workers describe the job, the hours and the price in detail, and one man in Kuwait says how he prices a visa he resells. Below the videos, people about to leave ask what they are afraid of.
+We can't interview people, so we read what they have already said in public. Tested on 17 Dec 2026 with four Bangla videos about Saudi loaders and Kuwait drivers: workers describe the job, the hours and the price in detail, and one man in Kuwait explains how someone there who gets a visa from an owner sets the price himself. Below the videos, people about to leave ask what they are afraid of.
 
 **Where we look.** At least three kinds for every road, chosen because they lean in different directions:
 
@@ -69,7 +69,8 @@ We can't interview people, so we read what they have already said in public. Tes
 1. Test the speakers first. Ask what each channel says about things we know officially (fees, legal minimums, rules). A channel that gets those wrong counts for less on the rest.
 2. Mark everyone who sells. A seller is good evidence of how selling works and poor evidence of how good the job is.
 3. Search for the bad and the good outcome in equal measure, with the search words written down. Otherwise the search decides the answer.
-4. Captions are machine-made. Every number we use is checked by listening to that moment.
+4. No agent can listen, so the words come from machines. YouTube's own Bangla captions are used to find useful videos. Every video we use is then transcribed again from its sound by a speech model (tested 17 Dec: $0.007 for five minutes, with times and speakers). A number counts only if both agree. A person who speaks Bangla listens to a random 20 of those numbers, and we report how many were wrong.
+   Workers say "taka" for the local money: "80 taka" from a driver in Kuwait is 80 dinar. YouTube's captions even write it as ৳80. Every amount is recorded with the currency it must be, and marked when that is our reading.
 5. The same story on several channels is one story.
 6. Stop on a road when ten new people add nothing new, and say how many were read.
 
