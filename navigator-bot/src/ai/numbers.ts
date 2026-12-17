@@ -1,6 +1,7 @@
 /**
  * The number check (prompts/README.md, code-side safeguard 1): every amount, phone number, date or year in
- * an answer must appear in the guide text the AI read for that question. A wrong fee can cost someone a
+ * an answer must appear in the guide text the AI read for that question, or follow from numbers shown in
+ * the answer (a sum). A wrong fee can cost someone a
  * year's income, so an answer that fails is regenerated once with the offending numbers named.
  */
 
@@ -39,11 +40,63 @@ export function significantNumbers(text: string): string[] {
   return [...out];
 }
 
-/** Numbers in the answer that appear nowhere in the sources (compared digit by digit). */
+/** A number's size in words, right after it ("5 লাখ", "20 হাজার", "3 lakh"). */
+const SCALES: readonly [RegExp, number][] = [
+  [/^\s*(?:হাজার|hajar|thousand)/iu, 1_000],
+  [/^\s*(?:লাখ|লক্ষ|lakh)/iu, 100_000],
+  [/^\s*(?:কোটি|crore)/iu, 10_000_000],
+];
+
+interface Amount {
+  digits: string;
+  value: number;
+}
+
+/** The amounts in an answer, with their value: no phone numbers, years or list numbering ("1. …"). */
+function amounts(text: string): Amount[] {
+  const t = asciiDigits(text).replace(/^\s*\**\d{1,2}[.)]\s/gm, " ");
+  const out: Amount[] = [];
+  for (const m of t.matchAll(/\+?\d(?:\d|[,.](?=\d))*/g)) {
+    const raw = m[0];
+    if (PHONE_LIKE.test(raw) || /^(?:19|20)\d{2}$/.test(raw)) continue;
+    const after = t.slice(m.index + raw.length);
+    const scale = SCALES.find(([word]) => word.test(after))?.[1] ?? 1;
+    const value = Number(raw.replaceAll(",", "")) * scale;
+    if (Number.isFinite(value) && value > 0) out.push({ digits: raw.replace(/\D/g, ""), value });
+  }
+  return out;
+}
+
+/** Is `n` the sum, difference, product or quotient of two of these numbers, give or take 1% for rounding? */
+function follows(n: number, from: readonly number[]): boolean {
+  const near = (x: number) => Math.abs(x - n) <= n * 0.01;
+  return from.some((a, i) =>
+    from.some((b, j) => {
+      if (i === j) return false;
+      // Small numbers can't be added or taken away: "500 - 2" would let any number close to 500 through.
+      if (a >= 100 && b >= 100 && (near(a + b) || near(a - b))) return true;
+      return b >= 2 && (near(a * b) || near(a / b));
+    }),
+  );
+}
+
+/**
+ * Numbers in the answer that appear nowhere in the sources (compared digit by digit) and don't follow from
+ * the answer's other numbers either: a sum is fine when the numbers it comes from are shown.
+ */
 export function unsupportedNumbers(answer: string, sources: readonly string[]): string[] {
   const haystack = new Set(sources.flatMap(significantNumbers));
   const joined = asciiDigits(sources.join("\n")).replace(/\D/g, " ");
-  return significantNumbers(answer).filter(
+  let missing = significantNumbers(answer).filter(
     (n) => !ALWAYS_ALLOWED.has(n) && !haystack.has(n) && !joined.includes(n),
   );
+  if (missing.length === 0) return missing;
+  const all = amounts(answer);
+  // A worked-out number can feed the next sum ("20,000 × 24 = 4,80,000, less 1,65,000…"), so repeat.
+  for (;;) {
+    const known = [...new Set(all.filter((a) => !missing.includes(a.digits)).map((a) => a.value))];
+    const left = missing.filter((n) => !all.some((a) => a.digits === n && follows(a.value, known)));
+    if (left.length === missing.length) return missing;
+    missing = left;
+  }
 }

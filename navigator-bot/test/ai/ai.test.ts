@@ -98,6 +98,19 @@ describe("numbers check", () => {
     );
     expect(unsupportedNumbers("The cap is 200,000 taka.", ["capped at 165,000 taka"])).toEqual(["200000"]);
   });
+
+  it("accepts a sum whose numbers are shown, and still catches an invented one", () => {
+    const guide = ["wage SR 1,000 a month", "people pay Tk 4-5 lakh", "one riyal is Tk 33"];
+    expect(unsupportedNumbers("SR 1,000 × 33 = 33,000 টাকা। 24 মাসে 7,92,000 টাকা।", guide)).toEqual([]);
+    expect(unsupportedNumbers("5 লাখ থেকে 1,50,000 দিলে থাকে 3,50,000", [...guide, "1,50,000"])).toEqual([]);
+    expect(unsupportedNumbers("বেতন SR 1,000, ভিসা ফি 47,500 টাকা", guide)).toEqual(["47500"]);
+    // List numbering, phone numbers and years don't make a number "worked out".
+    expect(unsupportedNumbers("1. SR 1,000\n2. ফি 2,000", guide)).toEqual(["2000"]);
+    expect(unsupportedNumbers("2 বার 1,000, ফোন 01711123456, 2031 সাল", guide)).toEqual([
+      "01711123456",
+      "2031",
+    ]);
+  });
 });
 
 describe("helpers", () => {

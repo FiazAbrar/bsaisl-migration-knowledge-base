@@ -23,7 +23,9 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Why:** the bot should be like someone who cares about the person. "No advice or opinions of your own" came from the rules for writing the country docs and made it list facts and step back.
 - **Done:** in `prompts/system.md`, that rule is replaced: the bot compares options, says what fits the person and says when a deal looks bad, from guide facts and what they told it; the choice stays theirs. It still never recommends an agency, calls an offer safe or guesses a fact. The rule stays for the docs (CLAUDE.md).
 - **Checked by:** not yet; no evals run. Abrar is trying it by hand.
-- **Open:** the bot still may not calculate its own figures, so it can't work out how long a debt takes to repay.
+- **Done, sums:** the bot may now work sums out (how long a debt takes to repay, what is left each month) from the guide's figures and the person's own, showing them. The number check accepts a number that follows from others shown in the answer (within 1%) and still sends invented ones back (`src/ai/numbers.ts`).
+- **Done, opening:** someone who doesn't know where to start is asked about themselves in their own words (what they do, what they know, why they want to go), not their sex and age; then the bot gives real options before asking more.
+- **Open:** an invented number can slip past the check if it happens to match a sum of others in the answer. The bot sees one country's contents at a time, so comparing countries for a person may be weak.
 
 ## 2026-12-17 · Bot: a first reply that talks about the person, not the bot · agent for Abrar
 

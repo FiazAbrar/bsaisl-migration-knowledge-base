@@ -74,7 +74,7 @@ No keyword search. The model reads the guides the way a person uses a book: cont
    is at most 900 words).
 3. If it needs another country's contents, it calls `list_guide_sections`.
 4. It answers only from what it opened. The number check (`src/ai/numbers.ts`) then makes sure every amount,
-   phone number and year in the answer appears in that text; if one doesn't, the model is asked once to fix it.
+   phone number and year in the answer appears in that text, or is a sum of numbers shown in the answer; if not, the model is asked once to fix it.
 
 A typical answer takes 3 steps (open sections, sometimes open more, write). Each step sends the whole
 conversation again, about 20k tokens, so one answer reads about 60k input tokens in all.

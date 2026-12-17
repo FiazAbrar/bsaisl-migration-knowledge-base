@@ -177,7 +177,8 @@ export class AiAnswerer implements Answerer {
             role: "user",
             content:
               `[Automatic check, not from the person] These numbers in your reply are not in the guide text you ` +
-              `read: ${missing.join(", ")}. Check them in the guides and correct them, or remove them. ` +
+              `read: ${missing.join(", ")}. Check them in the guides and correct them, or remove them. If you worked one out yourself, keep ` +
+              "it if the sum is right, and show the numbers it comes from. " +
               "Reply again with the full corrected answer only.",
           },
         ],
