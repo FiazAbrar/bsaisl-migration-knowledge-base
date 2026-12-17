@@ -135,6 +135,8 @@ The Ministry's permission letters set the most the agency may take; how to read 
 
 #### What people really pay
 
+What workers there say they paid, what they found and how long the money takes to come back: see "Working in the Maldives" in the Jobs abroad guide.
+
 - **2023 survey:** workers paid an average of Tk 205,997, from Tk 32,000 to Tk 3,75,000 [N0123, N0062].
 - **New arrivals, April 2024:** workers flying to Malé told a reporter they had paid Tk 2.5 to 3.5 lakh each, on promises of Tk 40,000 to 60,000 a month with food and housing [R0056, R0057].
 - **One 2024 deal:** a Chattogram man's deal was Tk 4.6 lakh (Tk 2.6 lakh paid, Tk 2 lakh more due on the visa) [N0094].

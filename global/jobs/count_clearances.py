@@ -31,7 +31,7 @@ def count(months="2026", country=None, groups=None, label=None, sex=None):
 
 def top(n, **k):
     t = {c: count(country=c, **k) for c in {r[1] for r in ROWS}}
-    return "; ".join(f"{c} {v:,}" for c, v in sorted(t.items(), key=lambda x: -x[1])[:n])
+    return "; ".join(f"{c} {v:,}" for c, v in sorted(t.items(), key=lambda x: (-x[1], x[0]))[:n])
 
 
 def by_month(months, **k):
@@ -68,10 +68,15 @@ SINGLE COUNTS
 Women cleared for house work in Saudi Arabia, {PERIOD}: {count(country=KSA, groups=NO_TRADE[-1:], sex='female'):,}.
 No trade in Jordan, {PERIOD}: {count(country='Jordan', groups=NO_TRADE):,} people, {count(country='Jordan', groups=NO_TRADE, sex='female'):,} of them recorded as women.
 Job name "Loading Unloading Labour" in Saudi Arabia, {PERIOD}: {count(country=KSA, label='Loading Unloading Labour'):,}.
+Job names "Packaging Worker", "Warehouse Worker" and "Product sorter" in Saudi Arabia, {PERIOD}: {count(country=KSA, label='Packaging Worker'):,}; {count(country=KSA, label='Warehouse Worker'):,}; {count(country=KSA, label='Product sorter'):,}.
+Cleaning in Saudi Arabia, {PERIOD}: {count(country=KSA, groups=['Cleaning']):,} in all, {count(country=KSA, groups=['Cleaning'], sex='female'):,} of them recorded as women. Offices and buildings {count(country=KSA, label='Office and Facility Cleaning Worker')+count(country=KSA, label='Office and Facility Cleaner'):,}; streets {count(country=KSA, label='Street Clean Worker'):,}; water tanks {count(country=KSA, label='Water tank cleaning worker'):,}; gardens {count(country=KSA, label='Garden Clean Worker'):,}; hospitals {count(country=KSA, label='Hospital Cleaning Labour'):,}, {count(country=KSA, label='Hospital Cleaning Labour', sex='female'):,} of them recorded as women.
 Job names "Factory Worker" and "Machine Operator" in Jordan, {PERIOD}: {count(country='Jordan', label='Factory Worker') + count(country='Jordan', label='Machine Operator'):,}.
+Maldives, {PERIOD}, job name that does not say the work (such as "Labour" or "General Labour"): {count(country='Maldives', groups=['Label does not say the work']):,}. Hotel and waiting work {count(country='Maldives', groups=['Waiter, coffee and hotel work']):,}; carpentry {count(country='Maldives', groups=['Carpentry and furniture']):,}; masonry and tiling {count(country='Maldives', groups=['Masonry, tiling and plastering']):,}; cleaning {count(country='Maldives', groups=['Cleaning']):,}; shops {count(country='Maldives', groups=['Shop and sales work']):,}; building labour {count(country='Maldives', groups=['Building labour']):,}.
 Job name "Domestic Worker" in Kuwait, November 2026: {count(months='2026-11', country='Kuwait', label='Domestic Worker'):,}.
 
 BY MONTH (2026-12 is 1 to 16 December)
+Job names "Packaging Worker", "Warehouse Worker" and "Product sorter" together in Saudi Arabia: {'; '.join(f"{m} {sum(count(months=m, country=KSA, label=j) for j in ('Packaging Worker', 'Warehouse Worker', 'Product sorter')):,}" for m in ['2025-12'] + M26)}.
+Cleaning in Saudi Arabia: {by_month(M26, country=KSA, groups=['Cleaning'])}.
 Driving in Kuwait: {by_month(M26, country='Kuwait', groups=['Driving'])}.
 Driving in Qatar: {by_month(M26, country='Qatar', groups=['Driving'])}.
 United Arab Emirates, all jobs: {by_month(M26, country=UAE)}.

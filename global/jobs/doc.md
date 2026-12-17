@@ -203,6 +203,107 @@ A door installer started at S$1,000 to 1,200 a month [JS0041] and makes S$2,500 
 > - How long do people wait for an IPA after passing?
 > - What do new workers pay for a bed, and what do they earn on days without work?
 
+## Cleaning
+
+### Cleaning work in Saudi Arabia
+
+About 46,700 people were cleared for this in 2026, 3,550 of them women: offices and buildings 19,500, streets 8,600, water tanks 4,900, gardens 3,700, hospitals 2,200 (900 of them women) [JC0048]. Since March it has been steady, at about 2,600 to 4,700 a month [JC0049].
+
+**Price.** Three cleaners paid Tk 4.7 to 5.5 lakh, the latest in 2022 [JB0001, JB0011, JB0054]. Most men now pay Tk 4 to 5 lakh for any job (Saudi Arabia guide, In one minute).
+
+**Pay, hours and food**
+
+A technician who has been there since 2009 says most firms pay cleaners far less than people are told: SR 600 to 800 at the very most [JB0075], and SR 550 to 600 in hospitals [JB0076]. In May 2026 he said it is best not to come on a cleaner visa for SR 700 to 1,000 [JB0039]. Others give higher figures:
+
+- **Offices:** SR 800 to 1,200 for eight hours, says a man who cleaned outdoors there himself (December 2025) [JB0040, JB0041, JB0042]. No office cleaner told his own story.
+- **Streets (baladiya, বলদিয়া), for a contractor:** one man gets SR 650 for 10 hours, and food costs him SR 400 to 600 of it (2023) [JB0006, JB0007, JB0008]. A presenter says SR 500 to 700 with food, for 8 to 12 hours, with no day off (2025) [JB0022, JB0023, JB0024]. The law gives you one a week (Saudi Arabia guide, Hours, rest and leave).
+- **Streets, for the municipality itself:** SR 900 to 1,200 for eight hours, without food [JB0021, JB0013]. But the visa costs Tk 8 to 9 lakh, says a man who has one (2024) [JB0018]. In March 2025 a presenter had heard of brokers asking Tk 9 to 10 lakh [JB0028]. Posted in the desert, you need at least four years to earn back Tk 8 lakh, the man says [JB0015]. His own Tk 5.5 lakh took 27 months, most of them as a driver [JB0014, JB0017]. Don't borrow Tk 8 lakh for it, he says [JB0016]. The first pay can take three or four months [JB0025].
+- **Hospitals:** SR 800 to 1,000 for eight hours, without food, or SR 1,500 for 12, says a presenter who asked a cleaner (2023) [JB0046, JB0047]. A job sold as 10 hours can be 12 [JB0049]. Add two hours for the journey [JB0050].
+- **The Makkah mosque:** SR 400 for eight hours, with food and room, says a cleaner there (2025) [JB0058]. Many can't send money home for six months, he says [JB0060].
+
+**Promised one thing, given another**
+
+- Agencies say SR 1,100 to 1,200 and the contract says SR 500 to 600, says the same technician [JB0031, JB0032]. You may first see it on the day you fly [JB0033].
+- One man was promised electrical work at SR 1,800. The day before his flight he was told it was cleaning [JB0062, JB0063]. He slept on the stairs, waited six weeks for work, and got SR 1,000 for eight hours from a labour supplier, without the food he was promised [JB0062, JB0064, JB0065].
+- Some office cleaning visas are sold as driving work [JB0044].
+
+**Does the pay come?** Three cleaners said yes [JB0009, JB0056, JB0067]. But many labour suppliers hold back one or two months, a presenter says [JB0069]. Pay can also stop when the firm loses its cleaning contract [JB0027]. Hospitals use such firms too [JB0048].
+
+**Tips and side work**
+
+- One Makkah cleaner, interviewed by a visa seller, says tips are SR 20 to 50 a day, sometimes 100 or 150 [JB0061]. Another says postings change every three months, and some, such as the toilets, bring none [JB0059]. Don't count on tips.
+- Working for anyone else is illegal, even after your shift (Saudi Arabia guide, What ties you to the employer). If caught, you can be sent home [JB0071].
+
+**Iqama.** The employer must pay. At the municipality workers pay SR 500 a year, one says [JB0012]. The rules forbid that (Saudi Arabia guide, Pay and deductions).
+
+**Women.** Brokers promise hospital work and put some women in private houses, a presenter says [JH0030]. Check that the visa says hospital cleaning and names a company.
+
+**Ask before paying**
+
+1. Can I have the contract now? What pay does it say?
+2. Is food included? If not, take off SR 400 to 600.
+3. How many hours, and which day is off?
+4. Who is the sponsor, and where will I clean?
+5. Who pays me if the firm loses that contract?
+
+If it goes wrong, complain before you leave the job. Walking out can get you reported absent, which makes you illegal (Saudi Arabia guide, If something goes wrong).
+
+> **Need to know**
+> - What do water tank and garden cleaners earn?
+> - How do women in hospital cleaning get on?
+> - What does each cleaning visa sell for in late 2026?
+
+## Warehouse, packing and shops
+
+### Warehouse, packing and shop-floor work in Saudi Arabia
+
+**These visas have nearly dried up.** 24,549 people were cleared under these names in January 2026, and 530 in November [JW0002]. We don't know why, so treat an offer made now with extra care.
+
+The work is real, but these job names don't prove a job is waiting. From 1 January to 16 December 2026, 26,700 people were cleared as "Packaging Worker", 26,400 as "Warehouse Worker" and 1,700 as "Product sorter" [JW0001]. Nearly three in four were cleared in January and February [JW0002]. We found nobody on video who said he went on a visa with one of these names.
+
+**Who you would really work for**
+
+Often a labour supplier. One man who films there says most supermarket staff belong to suppliers [JW0024]. A second says Panda, the supermarket chain, gives direct visas to Nepalis but not Bangladeshis [JW0032], so a firm here selling "direct Panda" is a supplier [JW0033]. A rider for Noon, the online shop, says all its people come through suppliers [JW0012]. We have not checked this with either company.
+
+- A man 20 days into a Panda shop [JW0005] says his supplier brings the pay there [JW0010]. But through a supplier, he says, you may or may not end up at Panda: it's luck [JW0009]. He doesn't say which country he is from.
+- The Noon rider says most suppliers don't pay properly [JW0015].
+- The first man says about 150 people were brought for a courier firm under another firm's licence. Only 35 to 40 got work there [JW0029].
+- A packing worker said in May 2026 that his warehouse had gone from over 400 workers to 65 (Saudi Arabia guide, Current situation).
+- A woman told she was going to Qatar [JH0011] landed in Saudi Arabia. Her job was to be in a hypermarket [JW0053], but she was kept in the owner's house [JH0012]. She says she was abused there after the first month [JH0013] and came home without three months' pay [JH0014].
+
+**Pay, with the hours**
+
+| Work | Pay a month | Hours a day | Food |
+|---|---|---|---|
+| Panda shop, June 2025 | SR 1,400 [JW0007] | 11 [JW0006] | from the pay |
+| Noon rider, new men, June 2026 | SR 1,700 [JW0013] | not said | your own [JW0014] |
+| Agency advert, warehouse, January 2026 | SR 1,200 | 12 [JW0043] | your own [JW0044] |
+
+The Noon row is motorcycle delivery, at least 18 to 20 orders a day [JW0017]. The rider himself says it is best not to come for it [JW0016]. A man who films there says new men in Noon's warehouse get SR 1,700 to 2,000 for eight hours (August 2026) [JW0036]; that is not a worker's own pay.
+
+Recruiters put most low-skilled pay at SR 800 to 1,000 (Saudi Arabia guide, What the job pays). By law, hours over 8 a day are overtime with extra pay (Saudi Arabia guide, Hours, rest and leave).
+
+One man in a small shop, on a visa that was free from his uncle, was content in 2023: SR 2,000 for 12 hours a day [JW0018, JW0019], no day off [JW0020], room, food and iqama paid [JW0021]. But he had come as a house driver [JW0023], and that visa doesn't allow shop work (Saudi Arabia guide, If a relative or friend offers you a visa).
+
+**The work:** finding, scanning, packing and labelling goods [JW0037], on your feet [JW0038]. The advert adds loading lorries at night [JW0045] and asks for basic English [JW0046].
+
+**The price:** nobody gave one for these visas. Agencies put Saudi jobs at Tk 3.5 to 5 lakh in 2026 (Saudi Arabia guide, The legal maximum and what people really pay). The employer must pay the iqama (আকামা, residence card) every year (Saudi Arabia guide, The iqama: the employer's bill).
+
+**The skill test:** BMET's early 2026 list has warehouse worker at Bogura, Noakhali and Narsingdi TTCs [JW0003], and packaging worker at Khulna, Madaripur and Pabna [JW0004]. Fee and booking: Saudi Arabia guide, Step 3: Pass the skill test.
+
+**Before you pay, ask**
+
+1. Whose name is on the visa as sponsor? An interview isn't proof: if the visa then names another company, it is a supplier, one man who films there says [JW0040]. The visa and the BMET card should both name the firm you were promised, says another: if the card names a different one, don't go [JW0031].
+2. Which shop or warehouse will I work in, and can I speak to someone there now? A visa seller says a supplier's visa won't say "supplier", only his firm's name [JL0062]. Another says nobody can be fully sure from Bangladesh [JW0049].
+3. If it is a supplier, who pays me when there is no work? Will I have an Ajeer permit (Saudi Arabia guide, What ties you to the employer)?
+4. Who pays the iqama, for how many months, and each year after?
+
+If pay stops, don't just stop going: you can be reported absent and become illegal (Saudi Arabia guide, If your employer reports you absent (huroob)). How to claim: Saudi Arabia guide, If you aren't paid.
+
+> **Need to know**
+> - What do people pay for these visas in 2026?
+> - How many find the job named on the visa?
+
 ## Driving
 
 About 48,400 people: Kuwait 19,600, Qatar 14,400, Saudi Arabia 10,100, UAE 2,600 [JC0006]. A driver visa is not a driving licence.
@@ -282,6 +383,67 @@ Another man filmed streets full of parked cars during Eid in May 2026 and said t
 > - How many new drivers never get a licence, and what happens to them?
 > - Who usually pays the driving school for a house driver?
 
+## Any work in the Maldives
+
+### Working in the Maldives
+
+About 39,400 people were cleared for the Maldives in 2026 [JC0003]. For 13,900 of them the job name says only "Labour" or similar [JV0001]. This comes from 14 videos, mostly by men who work there. They show what can happen, not how often.
+
+**What it costs**
+
+Newcomers now pay Tk 5 to 6 lakh, said a tiler there in June 2026 [JV0007] and a TV report in April [JV0004]. The 2023 survey average was Tk 2.06 lakh. In 2024 the government let two agencies charge Tk 95,000 and Tk 1,15,000 (Maldives guide, What you pay, and what you earn and keep).
+
+**Raids.** In May 2026 a room cleaner who has been there eight years said many people were being caught [JV0055], and told others not to come for now [JV0062]. Ask someone there what it is like today before you pay.
+
+**Arriving with no job**
+
+- There is no free visa. Every visa is in a company's name [JV0010], and working for anyone else is illegal (Maldives guide, When there is no job: the "free visa"). One worker's video says you may do any job on it [JV0024]. That is wrong.
+- About 30 men sent in late 2025 had no work after eight months, a TV report said [JV0016]. The man accused of sending them says this is false [JV0064]. One said his visa was cancelled after three months [JV0017]. Another came home after five and a half months [JV0018].
+- A hotel worker waited many months for his job [JV0020].
+- Most people new on a free visa start in building work, says a vlogger who is new there himself [JV0023].
+
+**"Resort job"**
+
+- **The resort's own staff** get USD 350 to 520 basic [JV0045], plus a service charge. At a five-star resort that can reach about USD 1,000, says a room cleaner of eight years [JV0046]. Getting in is very hard, he says [JV0047].
+- **An outside firm's worker** is what brokers sell for Tk 5 to 6 lakh: food and a room, but no service charge [JV0048]. Pay is USD 325 to 350, says another resort worker. He says resorts hire nobody straight from Bangladesh [JV0049].
+
+**Pay and hours**
+
+| Work, with a company | A month |
+|---|---|
+| Labourer | MVR 5,500 [JV0028] |
+| Mason | MVR 7,000 to 7,500 [JV0027] |
+| Restaurant | USD 300 to 350 [JV0041], plus tips |
+| Shop (he doesn't say if food and room are free) | about MVR 5,000 [JV0040] |
+
+- The building figures are from November 2025, with food, room and visa paid [JV0029]. By April 2026 labourers' pay had been cut, the vlogger said [JV0060].
+- Building work was 10 to 12 hours a day in 2024, with overtime pay rare on islands [JV0032, JV0033]. That year over 70% of workers surveyed did more than 54 hours a week (Maldives guide, What the job pays).
+- Building firms hold back two or three months' pay, and some never pay it, the vlogger says [JV0038, JV0063]. Some men he knows ran and left four or five months' pay behind [JV0039].
+- These building figures are workers' own. Government job orders show less: USD 250 to 300 for labourers and USD 325 to 350 for trades (Maldives guide, Step 1: Find a real job).
+
+**Dollars on paper, rufiyaa in hand**
+
+Pay is often set in dollars but paid in rufiyaa at 15.42. Buying a dollar back costs MVR 18 to 20, a businessman there said in September 2026 [JV0050, JV0051]. So USD 350 buys back only USD 270 to 300. A new building worker can send home Tk 25,000 to 30,000 a month [JV0035].
+
+**The permit**
+
+- Your employer must pay the permit fee, MVR 350 a month. If it stops, you become illegal, and anyone found with fees unpaid is to be deported at once (Maldives guide, What ties you to the employer; Undocumented workers: regularisation).
+- People who arrange their own papers get three or six months at a time, one worker says [JV0054].
+- Don't just walk out, even if you aren't paid. Your employer can report you missing, and you can be detained and deported. Complain first, or change employer the legal way (Maldives guide, If you aren't paid; If you want to change employer). If the permit fee goes unpaid for a month, you may be able to change employer without your employer's consent.
+
+**Trades that are closing**
+
+Employers lose their places for electricians and hairdressers in December 2027. Taxi drivers and food-shop cashiers are already closed (Maldives guide, Jobs closing to foreigners; Is it open now, and who can go?).
+
+**Who does better:** people with a trade. One tiler there about ten years makes Tk 50,000 to 60,000 a month, with food and room [JV0044].
+
+**Ask first:** which company is on the permit, and will I work for it? Who pays the fee? Dollars or rufiyaa? Check the permit before you pay the rest (Maldives guide, Step 5: Check your permit and visa are real).
+
+> **Need to know**
+> - How many arrive and find no job?
+> - What hours do shops and restaurants work?
+> - What do room and food cost?
+
 ## How long until you get your money back
 
 Worked examples from the prices and pay above, sending home everything that is left. They leave out interest, which can make it much longer, and what you would have earned at home. They show how the sum works, not what will happen to you.
@@ -293,10 +455,13 @@ Worked examples from the prices and pay above, sending home everything that is l
 | **Kuwait, company driver** (before new licences stopped) | about 7 to 8 months: paid Tk 2.5 lakh through an uncle, a very rare price [JL0114, JX0010], 2 months of waiting [JL0094], then KD 150 for 16 hours a day [JL0101] | about 28 months: paid Tk 12 lakh, the price of a khadem visa [JL0112], 3 months of waiting (our guess), then KD 150 for 16 hours a day [JL0101] |
 | **Saudi Arabia, load-unload** | about 24 months: paid Tk 4 lakh [JL0027], work from the first month at SR 1,100 [JL0006], free room (our guess), and someone else pays every iqama. If you pay for it yourself each year, even at SR 7,500 [JL0052], the debt is never paid: you keep only about SR 6,000 a year | never within a two-year contract: paid Tk 5.5 lakh (between the prices above [JL0038, JL0026]), 6 months without work [JL0010], then SR 800, a seller's figure for low pay [JL0059] |
 | **Singapore, building work** | about 13 months: paid Tk 9.5 lakh [JS0002] and S$1,500 for the test [JS0016], then S$1,100 a month [JS0030] with work until 10 every night and no days off | about 66 months: paid Tk 14 lakh [JS0003], then S$468 a month with no overtime [JS0022]. About 33 months at the survey's S$690. Sent home after a year, you would still be about Tk 11.5 lakh short |
+| **Maldives, building labourer** | about 20 to 30 months: paid Tk 5.5 lakh [JV0002], work from the first month (our guess) at USD 300 (Maldives guide, Step 1: Find a real job) to MVR 5,500 [JV0028], 10 to 12 hours a day, food, room and permit paid by the company [JV0029] | on a "free visa", in practice never: paid Tk 6 lakh [JV0007], 5 months without work [JV0021], then your own room, food and permit |
 | **Saudi Arabia, man on a household visa** | about 11 to 13 months: paid Tk 4.2 lakh (2021 price) [JH0032], then keeps SR 1,000 to 1,200 [JH0035] | we found no price for 2026, and no one who told us about waiting without work |
+| **Saudi Arabia, office cleaning** | about 28 months, longer than most contracts: paid Tk 4 lakh [JB0073], then SR 1,000 for 8 hours (our guess, inside SR 800 to 1,200 [JB0040]), lowest food cost, employer pays the iqama. About 45 months with ordinary food costs | street cleaning for a contractor, never within a two-year contract: paid Tk 5 lakh [JB0001], 2 months of waiting [JB0004], then SR 650 for 10 hours [JB0006, JB0007] |
+| **Saudi Arabia, warehouse or shop** | about 18 months: paid Tk 4.25 lakh (Saudi Arabia guide, The legal maximum and what people really pay), 1 month of waiting (our guess), then SR 1,400 for 11 hours [JW0007, JW0006], employer pays the iqama | about 63 months: paid Tk 5 lakh, 3 months of waiting (our guess), then SR 1,200 for 12 hours [JW0043]. Never if you pay for your own iqama |
 | **Jordan, woman in a garment factory** | about 2 months: paid Tk 40,000 (Jordan guide, What people really pay), then JD 170 with overtime [JJ0013] | about 5 months: paid Tk 80,000, then JD 130 with no overtime, less about JD 34 for social security, phone and small things. About 15 months at the Tk 2.5 lakh one man paid a broker [JJ0001] |
 
-What we assumed: money spent while waiting (QR 300 to 400 of pocket money is all a new house driver gets), food and phone each month (about KD 30 in Kuwait, SR 550 to 600 in Saudi Arabia, S$250 in Singapore) and QR 200 of own spending in Qatar. In taka: QR 1 is about 34, SR 1 about 32 to 33, KD 1 about 403, S$1 about 97, JD 1 about 170.
+What we assumed: money spent while waiting (QR 300 to 400 of pocket money is all a new house driver gets), food and phone each month (about KD 30 in Kuwait, SR 550 to 600 in Saudi Arabia, S$250 in Singapore) and QR 200 of own spending in Qatar. In taka: QR 1 is about 34, SR 1 about 32 to 33, KD 1 about 403, S$1 about 97, JD 1 about 170. For the Maldives we used what workers say they get, about Tk 5 to 6 for MVR 1.
 
 **What changes the answer most:** the price you pay, the months you wait without pay, and who pays for the residence card every year.
 

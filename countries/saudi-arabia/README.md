@@ -519,6 +519,8 @@ On a free visa the worker pays the whole iqama renewal himself, SR 8,000-12,000 
 
 #### 1.4.5 What the job pays
 
+What workers say about pay, hours and who they really worked for, and how long the money takes to come back: see "Cleaning work in Saudi Arabia" and "Warehouse, packing and shop-floor work in Saudi Arabia" in the Jobs abroad guide.
+
 Nearly 80% of those going are cleaners, loaders and other low-skilled workers on SR 800-1,000 by recruiters' account, and cleaners promised SR 1,000-1,200 often get no more than SR 500 <sup>[N9](#n9), [N12](#n12)</sup>. Foreign Minister Hasan Mahmud told parliament on 1 July 2024 that West Asia is the source of 60% of Bangladesh's remittances and that about 60% of the Bangladeshi workers employed there are semi-skilled or unskilled <sup>[N132 (2024)](#n132)</sup>. Saudi Arabia sets no minimum wage for foreign workers; the contract wage is what counts <sup>[N127 (2024)](#n127)</sup>. Monthly wages in BMET's 2025 permission letters <sup>[5](#o5), [25](#o25), [26](#o26)</sup>:
 - kitchen workers: SR 800 plus SR 200 for food;
 - construction labourers: SR 1,100 with food and housing;
