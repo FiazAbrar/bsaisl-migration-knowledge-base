@@ -695,6 +695,9 @@ The price often rises after you start paying. A furniture-factory worker who arr
 - **Restaurant:** about RM2,500 with overtime, and food is free, workers at a small roadside restaurant told Eman Khan (his own channel, October 2026) [YT0040, YT0041].
 - **Factory:** a 2024 payslip that Manik Shah, a factory operator, read out on his channel (June 2024) shows about 343 hours in a month for RM2,551 [YT0022, YT0023, YT0024, YT0025]. By law he looks RM200 to 500 short (our sum). Check yours: see What the job pays: a correct payslip.
 
+- **Five-star hotel, Kuala Lumpur, through an agent:** RM2,500 for 12 hours, with three free meals and four days off a month. Other agents pay RM2,000 to 2,800 for the same work. The minimum of RM1,700 with four hours of overtime on 26 days would be about RM2,975 (our sum; see What the job pays: a correct payslip). Sixteen men share one floor, four to a room (Probashi Bhai Saab, August 2025) [WK0006, WK0005, WK0008, WK0007, WK0003, WK0004].
+
+**What living costs:** RM600 to 650 a month if you eat from the canteen, about RM800 if you cook, with phone and small things, says Bipul, a worker there (Bipul bd vlogs, May 2025) [WK0002, WK0001].
 Two workers say they send home Tk 50,000 or a little more a month: the factory worker two years there (interviewed by Tazuddin Hawlader, October 2025) and Bipul, who makes videos (Bipul bd vlogs, November 2026) [YT0020, YT0056]. The factory worker says it is better not to come than to pay Tk 5 to 6 lakh [YT0018]. Bipul says come.
 
 **Two sums, each with a Tk 7 lakh debt.** RM1 is Tk 30.6 [YI0024]. Interest here is 24% a year, the most a microcredit NGO may charge [YI0021].

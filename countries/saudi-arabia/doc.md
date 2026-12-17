@@ -265,6 +265,8 @@ Brokers sell guaranteed "fit" results from the Wafid medical check (the Gulf hea
 
 The Saudi employer is meant to pay nearly every cost, and the legal maximum a worker may pay is Tk 1.65 lakh in all; yet a man pays two to three times that, about Tk 5 lakh on average and up to Tk 9 lakh, mostly borrowed [C0020, A0013, A0014, SJ0025]. Most of the jobs pay SR 800-1,000 a month [SJ0007]; a man on SR 800 who buys his own food and phone keeps at most SR 250 (Tk 8,250) (see What reaches home, and how long the debt takes) [SM0008]. The rule and the whole cost: see The legal maximum and what people really pay.
 
+Men from other countries pay less for the same jobs. Transparency International Bangladesh (TIB) found in 2017 that a Saudi visa cost a Bangladeshi SR 7,000-15,000, a Pakistani SR 3,000-5,000, an Indian SR 1,000-1,500 and a Nepali SR 500-800 [RB0054]. Bangladeshis who left for Saudi Arabia in 2015 to 2018 needed 19.7 months of earnings to recover the whole cost of going, on lower pay [WK0030]. In Nepal's government survey of 2023, men back from Saudi Arabia had needed about four months of earnings to recover the whole cost of going [WK0012].
+
 #### What the visa, medical and fingerprints really cost
 - The visa: it costs the Saudi sponsor about SR 2,000 to issue, the sponsor sells it for Tk 1-1.5 lakh, and with each commission on the way the worker ends up paying three or four times the original price [SB0006, SI0037, SB0007]. On a genuine company visa you should pay only the Bangladesh-side fees, about Tk 19,800 in all until 20 December 2026 and about Tk 20,000 from 21 December, plus the skill test and passport (who pays the ticket: see Who pays what; what it costs on a relative's visa: see If a relative or friend offers you a visa, What it costs, official against real) [A0028, RB0021, B0052, PF0001, RB0024, B0166, A0011, A0012, B0096]. A free visa (also called an azad visa, আযাদ ভিসা) is the scam visa with no real job [SM0045]; what it costs: see the same section. What men who died in the 2026 Riyadh factory fire had paid: see The Riyadh factory fire [SP0722, SP0723].
 - The medical: the set fee is about Tk 10,000, but most workers pay double or more; a worker declared unfit pays Tk 30,000-80,000 for a "fit" report, and many make a "contract" (কন্ট্রাক্ট) with a broker in advance to be passed [SJ0013, SJ0014]. A bought "fit" report can get you deported (see The medical) [B0031].
@@ -319,6 +321,8 @@ Nearly 80% of those going are cleaners, loaders and other low-skilled workers on
 - carpenters, masons, steel fixers, electricians and painters: SR 1,200 plus SR 300 for food;
 - heavy equipment operators: SR 1,500.
 
+On video, a labourer on a big site in Jeddah got SR 2,200 for 7 am to 5 pm with an hour's break, after two years in the country and 15 days on that site, so not a starter's pay [WK0031, WK0032] (MK Musa Ahmed, October 2022) [WK0019, WK0018], and scaffolders, whose work is dangerous, got SR 1,200-1,300 (Gaffar Miah Official, October 2022) [WK0021, WK0022].
+
 New house drivers get about SR 1,500-1,800, one guide says [D0077]; the Bangladeshi there who runs Sojib Vlog 11 said SR 1,200-1,500 in May 2026 [YT0062]. A writer from King Saud University in Riyadh wrote in December 2024 that most Bangladeshis in Saudi Arabia are seen doing low-level work because they lack Arabic, while Indian and Pakistani workers with Arabic are hired for office jobs [SP0154, SP0155, SP0156].
 
 #### What it costs to live
@@ -329,8 +333,13 @@ A worker living outside a camp needs about SR 1,450-2,650 a month (November 2026
 - transport: SR 150-300;
 - phone and internet: SR 50-100.
 
+A worker with a company room spends less, two men there say (2025):
+
+- **Shuvo (Shuvo Bangla Khan, August):** SR 500 if you buy all your food and live hard, SR 600 with internet and a cold drink [WK0005, WK0006]. On SR 1,000 that leaves SR 400 to 500.
+- **Sabbir, two years in a restaurant (Sabbir On The Way, September):** SR 300 for food. He got SR 1,844 and keeps SR 1,400; about SR 2,000 is usual, he says [WK0028, WK0029]. It was SR 350 to 400 less than the month before, because he overslept and missed overtime [WK0027, WK0003, WK0001, WK0004, WK0002].
+
 > **Need to know**
-> - What does a worker in a labour camp whose contract gives no food spend a month on a shared mess in 2026?
+> - What does a share of a camp mess cost a month in 2026, when the contract gives no food?
 
 #### What reaches home, and how long the debt takes
 
@@ -1536,7 +1545,7 @@ For everything else, or if your contract doesn't count, act in this order.
 
 1. **Collect proof:** your Qiwa contract, bank statements, payslips, messages about pay, and a list of missing months and amounts [C0143, C0016]. Sign nothing saying you were paid [C0025].
 
-2. **File a friendly-settlement claim with the labour ministry.** Every claim that can't go straight to Najiz (above) starts here; unsettled claims go to the labour court [C0024, C0039]. Claims recover money slowly, and wage-theft victims are rarely paid, sometimes only after years [C0085].
+2. **File a friendly-settlement claim with the labour ministry.** Every claim that can't go straight to Najiz (above) starts here; unsettled claims go to the labour court [C0024, C0039]. Claims recover money slowly, and wage-theft victims are rarely paid, sometimes only after years [C0085]. But filing alone can move a sponsor: a worker filing for four months' pay in August 2023 said two restaurant men had just filed and were called at once to settle, and a friend of his had won SR 52,000, of which the lawyer took SR 6,000 or more [WK0025] (Bagher Nati). Both he and the friend had moved to a new employer before they filed [WK0023, WK0024]; if you still work for the one you are claiming against, see If you want to change employer [WK0007, WK0011, WK0009, WK0010].
    You'll need [C0039, C0048, C0034, C0049, C0043]:
 
    - your iqama number;
@@ -1553,7 +1562,7 @@ For everything else, or if your contract doesn't count, act in this order.
 
    > **Need to know**
    > - How does a foreign worker first create the Individual Portal login (Nafath or Absher)?
-   > - Does filing cost SR 0 or SR 100 [C0036, C0037]?
+   > - Does the ministry itself charge SR 0 or SR 100 [C0036, C0037]? (In August 2023 a service office beside the court took SR 100 to fill in the claim for a worker, so the SR 100 may be the office's own charge [WK0008].)
    > - May an interpreter or the labour wing join the session?
    > - How do you enforce a settlement the employer ignores?
 

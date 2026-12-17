@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="keywords" content="" />
+        <meta name="description" content="" />
+        <link rel="icon" type="image/png" sizes="" href="img/fav.ico" />
+        <title>VFS Global</title>
+        <link href="css/bootstrap.min.css" rel="stylesheet" />
+        <link href="css/style.css" rel="stylesheet" />
+        <link href="css/responsive.css" rel="stylesheet" />
+		<link href="font-awesome/css/font-awesome.css" rel="stylesheet" />
+		<script type="text/javascript" src="js/jquery.min.js"></script>
+	<script type="text/javascript" src="js/appJS/common.js"></script>
+	<script type="text/javascript" src="js/appJS/common_functions.js"></script>
+	<script type="text/javascript" src="js/appJS/services.js"></script>
+	<script type="text/javascript" src="js/appJS/main.js"></script>
+
+    </head>
+    <body class="bg-light">
+        
+        <nav class="navbar navbar-expand-sm navbar-dark border-bottom fixed-top bg-header">
+            <div class="container">
+                
+                <a class="navbar-brand" href="index.html"><img src="img/vfs_logo3.png" alt="mdo" class="first-logo img-fluid" /></a>
+
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="navbar-right" id="mynavbar">
+                    <ul class="nav navbar-nav navbar-right mr-auto">
+                        <li>
+                            <div class="row">
+                                <div class="col-sm-12">
+                                    <select id="ddlLanguage" class="form-select form-control" aria-label="Default select example" onchange="onChangeLanguage(this.value)">
+                                        <option value="1">English</option>
+                                        <option value="2">Italian</option>
+                                    </select>        
+                                </div>
+                            </div>
+                        </li>
+                    </ul>                         
+                </div>
+
+            </div>
+        </nav>
+
+        <!-- Nav End -->
+
+        <!-- Main Start -->
+        <div id="main">
+            <section class="main-one position-relative overflow-hidden text-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="popup-form form-border">
+                                <div class="popup-cont-form fullform">
+                                    <form id="mainForm" autocomplete="off" method="post" name="mainForm" action="">
+                                        <input type="hidden" id="session_id" name="session_id" />
+                                        <input type="hidden" id="session_token" name="session_token" />
+                                        <!--<h5 class="mb-4"><span id="otp_header">VFS Global Login</span></h5>-->
+										
+										<div class="header_login mb-4">
+											<span><h5 class="mb-4"><span id="otp_header">VFS Global Login</span></h5></span>
+											<span>
+												<button type="button" id="btnLogin" class="btn btn-flex-login" onClick="CustomerLogin()">Login</button>
+											</span>
+										</div>
+										<div class="form-group row">
+                                            <label class="col-sm-12 col-form-label"><span id="spanMsgFirst" class="star_required">This webform portal is for new visa applications only. If you have a pending application at the Embassy of Italy, do not apply through this portal and wait to be called in by VFS</span></label>
+											
+											<label class="col-sm-12 col-form-label"><span id="spanMsgSec" >Attention: Italian Law Decree 145/2024 introduced the requirement for confirmation of the job offer by the employer in Italy. Such confirmation will be requested by the SUI (Sportello Unico per l’Immigrazione) to the employer once the visa application has been carried out, and must be provided within 7 days.</span></label>
+                                                
+                                        </div>
+                                        <div id="divMain">
+                                            <div class="form-group row">
+                                                <label class="col-sm-12 col-form-label" id="email_id"><span id="otp_email_id">Please enter the email id to receive the OTP1</span><span class="star_required">*</span></label>
+                                                <div class="col-sm-12">
+                                                    <input type="email" id="txtEmail" name="email" style="font-size: 18px !important;color: #000000;padding: 8px 12px;border: 1px solid #5f717d;font-family: 'Inter', sans-serif !important;" class="ot-form-control form-control" required>
+                                                </div>
+                                            </div>
+											
+											<div id="divBtnVerify" class="form-group row pt-2">
+                                                <div class="col-sm-12">
+                                                    <button class="w-100 btn btn-primary btn-lg login-btn" type="button" id="btnVerify" onClick="EmailVerify()">Verify</button>
+                                                </div>
+                                            </div>
+											<div id="divOTP" style="display:none;">
+                                            <div class="form-group row pt-2" id="divcaptcha">
+                                                <label for="inputPassword" class="col-sm-12 col-form-label" id="enter_captcha"><span id="captcha">Enter Captcha1 :</span><span class="star_required">*</span></label>
+                                                <div class="col-sm-12">
+                                                    <input type="text" id="txtCaptcha" class="form-control" />
+                                                    <br />
+                                                    <img src="" id="captchaImg" width="200" height="60"/>
+                                                    <br />
+                                                </div>
+                                            </div>
+											
+                                            <div class="form-group row mt-2" id="divbtnOTP">
+                                                <div class="col-sm-12">
+                                                    <button class="w-100 btn btn-primary btn-lg login-btn" type="button" id="btnOTP" onClick="GetOTP()">Get One Time Password</button>
+                                                </div>
+                                            </div>
+											<div id="divValidateOTP" style="display:none;">
+											<div class="form-group row pt-2 pb-2">
+                                                <label for="password" class="form-label">Enter One Time Password <span class="star_required">*</span></label>
+                                                <div class="input-group">
+                                                    <input type="password" class="form-control" id="txtValidateOTP" autocomplete="new-password" />
+                                                    <span class="input-group-append">
+                                                        <span class="input-group-text bg-light d-block" id="togglePassword">
+                                                            <i class="fa fa-eye-slash" aria-hidden="true" id="toggleIcon" onClick="ToggleOTP()"></i>
+                                                        </span>
+                                                    </span>
+                                                </div>
+                                                <span id="timer"></span>
+                                            </div>
+											<!--<div class="form-group row pt-2" >
+                                                <label class="col-sm-12 col-form-label" id="enter_otp">Enter1 Password <span class="star_required">*</span></label>
+                                                <div class="col-sm-12">
+                                                    <input type="text" id="txtValidateOTP" class="form-control" />
+                                                     <span id="timer"></span>
+                                                </div>
+                                            </div>-->
+											
+											<div class="form-group row mt-2">
+                                                <div class="col-sm-12">
+                                                    <button class="w-100 btn btn-primary btn-lg login-btn" type="button" id="btnValidateOTP" onClick="ValidateOTP()">Validate One Time Password</button>
+                                                </div>
+                                            </div>
+											</div>
+											
+											<div class="form-group row" id="divbtnResendOTP" style="display:none;">
+                                                <div class="col-sm-12">
+                                                    <button class="w-100 btn btn-primary btn-lg login-btn" type="button" id="btnResendOTP" onClick="ResendOTP()">Resend One Time Password</button>
+                                                </div>
+                                            </div>
+											
+
+                                            <div class="form-group form-check row pt-4" style="display:none;">
+                                                <label><span id="privacy_policy1">Please read our</span> <a id="privacyNotice" href="https://www.vfsglobal.com/en/general/privacy-notice.html?from_section=0" target="_blank" rel="noopener noreferrer"><span id="privacy_policy2">Privacy Notice</span></a><span id="privacy_policy3"> which explains how we use your personal data.</span></label>
+												
+                                                <label class="form-check-label pt-2">
+                                                <input class="form-check-input" type="checkbox" name="remember"><span id="consent">I consent to the processing of my personal data in support of my visa application, as detailed in the VFS Privacy Notice. This includes information necessary for related services and communications.</span><span class="star_required"></label>
+                                            </div>
+
+                                            
+											</div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- Main End -->
+
+        <footer class="footer mt-auto p-3 border-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12 text-left"><p>Copyright © VFS Global. All Rights Reserved.</p></div>
+                </div>
+            </div>
+        </footer>
+<div id="loader"></div>
+        <script src="js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>

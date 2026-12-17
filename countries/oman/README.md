@@ -1154,10 +1154,12 @@ Your wage is late if it is not in your bank account within 3 days of the end of 
 7. <a id="if-you-arent-paid-item-7"></a>**Dismissed?** Complain to MOL within 30 days of being told <sup>[20](#o20)</sup>. Dismissal for complaining is unfair dismissal, unless the complaint was vexatious, and the court then orders reinstatement or 3 to 12 months' gross wage, plus gratuity, notice pay and insurance contributions <sup>[20](#o20)</sup>.
 8. <a id="if-you-arent-paid-item-8"></a>**The Embassy.** See Help from the Bangladesh Embassy below.
 
+**One case that was won.** An Indian worker at Althawat Holding LLC, where a man on a basic RO 60 got less than RO 100 for 12 hours every day, filed through a Sanad office in Ruwi for RO 3 in July 2023 <sup>[N83 (2024)](#n83), [11:16](https://www.youtube.com/watch?v=RGVricO5WWI&t=676s), [1:35](https://www.youtube.com/watch?v=RGVricO5WWI&t=95s)</sup>. The company stayed away from the first three hearings, on 1, 10 and 15 August <sup>[N83 (2024)](#n83), [3:13](https://www.youtube.com/watch?v=RGVricO5WWI&t=193s)</sup>. The last one was first set about six months away; the men asked at the court for half an hour and got it within a week <sup>[N83 (2024)](#n83), [13:37](https://www.youtube.com/watch?v=RGVricO5WWI&t=817s), [13:02](https://www.youtube.com/watch?v=RGVricO5WWI&t=782s)</sup>. The order went his way, and he was paid at the airport on leaving <sup>[N83 (2024)](#n83), [12:20](https://www.youtube.com/watch?v=RGVricO5WWI&t=740s)</sup>. The case ended the job: the permit was cancelled and they went home <sup>[N83 (2024)](#n83), [10:16](https://www.youtube.com/watch?v=RGVricO5WWI&t=616s)</sup>. In a friend's like case the order was RO 131 and the ticket <sup>[N83 (2024)](#n83), [9:38](https://www.youtube.com/watch?v=RGVricO5WWI&t=578s)</sup>. Before he filed, the company had asked for RO 500 to 1,000 to let them go; after it, it threatened him with jail <sup>[N83 (2024)](#n83), [16:10](https://www.youtube.com/watch?v=RGVricO5WWI&t=970s)</sup> (Voicetak job info, July 2024) <sup>[N83 (2024)](#n83), [12:36](https://www.youtube.com/watch?v=RGVricO5WWI&t=756s)</sup>.
+
 In practice, observers report that MOL remedies are unpredictable and often slow, and that officials commonly side with employers <sup>[N58](#n58)</sup>.
 
 > **Need to know**
-> - How long do MOL settlement and the labour court take in practice for a Bangladeshi worker?
+> - How long do MOL settlement and the labour court usually take for a Bangladeshi worker? One Indian's case took about a month or more in 2023.
 > - Is there a fund that pays workers when an employer cannot, as Qatar's WSIF (Workers' Support and Insurance Fund) does?
 
 <a id="if-you-are-injured-or-fall-ill"></a>
@@ -1197,7 +1199,7 @@ A work-abandonment ("desertion") report is filed by the employer on MOL's "File 
 
 ##### What it can lead to
 
-An absconding charge is an "immigration block" that stops you leaving Oman until cleared <sup>[N58](#n58)</sup>. Workers who fled abusive employers have been arrested for absconding <sup>[N58](#n58)</sup>. Working for someone else meanwhile is the "free visa" offence above <sup>[20](#o20)</sup>. Under the 2018 decision an approved report also costs you your end-of-service pay, stops any other job or transfer, and bars you from coming back <sup>[N83 (2018)](#n83)</sup>.
+An absconding charge is an "immigration block" that stops you leaving Oman until cleared <sup>[N58](#n58)</sup>. Workers who fled abusive employers have been arrested for absconding <sup>[N58](#n58)</sup>. Working for someone else meanwhile is the "free visa" offence above <sup>[20](#o20)</sup>. Under the 2018 decision an approved report also costs you your end-of-service pay, stops any other job or transfer, and bars you from coming back <sup>[N84 (2018)](#n84)</sup>.
 
 <a id="checking-and-clearing-it"></a>
 
@@ -1211,14 +1213,14 @@ An absconding charge is an "immigration block" that stops you leaving Oman until
    5. Press "Options", then "Show Details", to read the date, the reason and whether the employer paid for your ticket <sup>[N82](#n82), [6:07](https://www.youtube.com/watch?v=74nfLuhrAzA&t=367s), [7:36](https://www.youtube.com/watch?v=74nfLuhrAzA&t=456s)</sup>.
 
    MOL also puts notices of these reports on a page anyone can open, mol.gov.om/DesertionsAdvertisement. Search it by passport number or civil number; a notice shows the date you are said to have left and the employer <sup>[121](#o121)</sup>. Your family in Bangladesh can look there too. If nothing comes up, that doesn't prove there is no report: the sure check is the list in step 4. MOL's "Check Your Employment Record in the Private Sector" service shows which companies you are registered with <sup>[103](#o103)</sup>.
-2. <a id="checking-and-clearing-it-item-2"></a>**Appeal within 60 days, better the same week.** A 2018 ministry decision gives the worker 60 days from the day the report was approved <sup>[N83 (2018)](#n83)</sup>. MOL's page today names no limit, so a late appeal may still be taken, but don't rely on it <sup>[120](#o120)</sup>. A report whose status is "Approved" can be appealed: in the same list press "Options", then "Submit Grievance Request", and attach your proof (pay slips, your complaint, proof you were at work) <sup>[120](#o120), [N82](#n82), [6:07](https://www.youtube.com/watch?v=74nfLuhrAzA&t=367s), [15](#o15)</sup>. You can do all of it on the phone. MOL's page lists no fee and gives one to two weeks for an answer <sup>[120](#o120)</sup>. A Sanad office can also do it for you <sup>[120](#o120)</sup>. But if your card has expired or you have worked elsewhere, do it online rather than walk into an office: workers who ran from abusive employers have been arrested for absconding <sup>[N58](#n58)</sup>.
+2. <a id="checking-and-clearing-it-item-2"></a>**Appeal within 60 days, better the same week.** A 2018 ministry decision gives the worker 60 days from the day the report was approved <sup>[N84 (2018)](#n84)</sup>. MOL's page today names no limit, so a late appeal may still be taken, but don't rely on it <sup>[120](#o120)</sup>. A report whose status is "Approved" can be appealed: in the same list press "Options", then "Submit Grievance Request", and attach your proof (pay slips, your complaint, proof you were at work) <sup>[120](#o120), [N82](#n82), [6:07](https://www.youtube.com/watch?v=74nfLuhrAzA&t=367s), [15](#o15)</sup>. You can do all of it on the phone. MOL's page lists no fee and gives one to two weeks for an answer <sup>[120](#o120)</sup>. A Sanad office can also do it for you <sup>[120](#o120)</sup>. But if your card has expired or you have worked elsewhere, do it online rather than walk into an office: workers who ran from abusive employers have been arrested for absconding <sup>[N58](#n58)</sup>.
 3. <a id="checking-and-clearing-it-item-3"></a>**Complain first if you can.** If you left because of unpaid wages or abuse, file an MOL complaint before or as soon as you leave; the government shelter only takes people with absconding charges who had complained first <sup>[N58](#n58)</sup>.
 4. <a id="checking-and-clearing-it-item-4"></a>**Ask the Embassy's labour wing** (below).
 
-MOL's 2025 amnesty let workers and employers cancel work-abandonment reports without fines until 31 December 2025, and MOL said no applications would be taken after that date <sup>[N84](#n84)</sup>.
+MOL's 2025 amnesty let workers and employers cancel work-abandonment reports without fines until 31 December 2025, and MOL said no applications would be taken after that date <sup>[N85](#n85)</sup>.
 
 > **Need to know**
-> - Is the 60-day limit of Ministerial Decision 270/2018 still applied, now that the Labour Law is new <sup>[N83 (2018)](#n83)</sup>?
+> - Is the 60-day limit of Ministerial Decision 270/2018 still applied, now that the Labour Law is new <sup>[N84 (2018)](#n84)</sup>?
 > - What happens to the worker while the appeal runs: can he work, and can he be arrested?
 > - How often do workers win these appeals?
 
@@ -1234,7 +1236,7 @@ MOL's 2025 amnesty let workers and employers cancel work-abandonment reports wit
 
 > **Need to know**
 > - Does the labour wing go with workers to MOL hearings or pay for a lawyer, and how often?
-> - Does the Embassy run a toll-free line or open house, as India's embassy does (24/7 toll-free 80071234 and a monthly open house) <sup>[N85](#n85)</sup>?
+> - Does the Embassy run a toll-free line or open house, as India's embassy does (24/7 toll-free 80071234 and a monthly open house) <sup>[N86](#n86)</sup>?
 
 <a id="changing-employer-or-leaving"></a>
 
@@ -1248,7 +1250,7 @@ MOL's 2025 amnesty let workers and employers cancel work-abandonment reports wit
 
 ##### No permission needed at the end of the contract
 
-Since 1 January 2021 your residence can move to another employer licensed to recruit once you show that your contract has ended or been terminated and the government has approved the new contract; your old employer's NOC (no-objection certificate) is no longer needed, and your family's residence moves with you if they meet the residence conditions <sup>[123 (2020)](#o123), [124 (2021)](#o124)</sup>. MOL still has to approve the transfer <sup>[N58](#n58)</sup>. Changing before the contract ends still needs the employer's agreement, and some employers demand illegal "release fees" for it <sup>[N58](#n58), [N20](#n20), [3:36](https://www.youtube.com/watch?v=a1h_tbrO6aI&t=216s)</sup>. There is one more way out: since October 2025, if your contract isn't registered within 30 days of your work permit's renewal, you may move to another employer <sup>[N86](#n86)</sup>. See whether it is registered as in [Step 8, item 5: Approve your contract yourself, free](#step-8-after-you-arrive-item-5).
+Since 1 January 2021 your residence can move to another employer licensed to recruit once you show that your contract has ended or been terminated and the government has approved the new contract; your old employer's NOC (no-objection certificate) is no longer needed, and your family's residence moves with you if they meet the residence conditions <sup>[123 (2020)](#o123), [124 (2021)](#o124)</sup>. MOL still has to approve the transfer <sup>[N58](#n58)</sup>. Changing before the contract ends still needs the employer's agreement, and some employers demand illegal "release fees" for it <sup>[N58](#n58), [N20](#n20), [3:36](https://www.youtube.com/watch?v=a1h_tbrO6aI&t=216s)</sup>. There is one more way out: since October 2025, if your contract isn't registered within 30 days of your work permit's renewal, you may move to another employer <sup>[N87](#n87)</sup>. See whether it is registered as in [Step 8, item 5: Approve your contract yourself, free](#step-8-after-you-arrive-item-5).
 
 <a id="notice"></a>
 
@@ -1307,7 +1309,7 @@ Your annual leave is under Your rights at work <sup>[105](#o105)</sup>. You are 
 
 ### 4.17 Bringing your family
 
-A worker can bring a spouse and children under 21 on the family joining visa; who qualifies (the salary threshold is unsettled), the papers and the steps are under Family joining visa <sup>[126](#o126), [127](#o127), [N87 (2023)](#n87)</sup>.
+A worker can bring a spouse and children under 21 on the family joining visa; who qualifies (the salary threshold is unsettled), the papers and the steps are under Family joining visa <sup>[126](#o126), [127](#o127), [N88 (2023)](#n88)</sup>.
 
 <a id="work-visa-domestic-worker"></a>
 
@@ -1321,7 +1323,7 @@ Domestic work in Oman covers 12 jobs done for a household: housemaid, nanny, pri
 > - Has Oman's Ministry of Labour or the ROP issued any Bangladeshi housemaid or house-driver visas since June 2024, and under which exemption?
 > - Do the reopened farm-worker visas come under MD 574/2025 (domestic workers) or the Labour Law?
 
-**How many went before the suspension.** Oman was the second-largest destination for Bangladeshi women after Saudi Arabia: 52,626 women went from 1991 to 2015, 16,980 in 2015 alone, 17,654 in 2019, 10,035 in 2021 and 15,759 in 2022 <sup>[N88 (2016)](#n88), [N7 (2021)](#n7), [N89 (2023)](#n89)</sup>. Of the 6,636 women cleared in 2023, 2,936 went as House Keeper, 1,702 as Servant, 1,199 as House Worker and 357 as Housekeeping Attendant <sup>[134 (2023)](#o134)</sup>. The districts sending most were Habiganj (561), Sunamganj (482), Dhaka (409) and Moulvibazar (329) <sup>[129 (2023)](#o129)</sup>.
+**How many went before the suspension.** Oman was the second-largest destination for Bangladeshi women after Saudi Arabia: 52,626 women went from 1991 to 2015, 16,980 in 2015 alone, 17,654 in 2019, 10,035 in 2021 and 15,759 in 2022 <sup>[N89 (2016)](#n89), [N7 (2021)](#n7), [N90 (2023)](#n90)</sup>. Of the 6,636 women cleared in 2023, 2,936 went as House Keeper, 1,702 as Servant, 1,199 as House Worker and 357 as Housekeeping Attendant <sup>[134 (2023)](#o134)</sup>. The districts sending most were Habiganj (561), Sunamganj (482), Dhaka (409) and Moulvibazar (329) <sup>[129 (2023)](#o129)</sup>.
 
 **Men as domestic workers.** Men go as house drivers, cooks, gardeners and "servants" under the same regulation <sup>[128](#o128), [N69](#n69)</sup>. In 2023 BMET cleared 4,484 people for Oman as Servant (1,702 of them women), 3,662 as Private Service, 1,294 as Cook, 330 as Driver and 74 as Gardener, out of 127,822 in all <sup>[135 (2023)](#o135), [136 (2023)](#o136)</sup>.
 
@@ -1343,7 +1345,7 @@ Households with a disabled or elderly member who needs care, or on the Social Pr
 
 **The worker pays nothing in Oman.** The employer may take no money from the worker for recruiting, employing or transferring her, and a recruitment office may take no fee from her <sup>[128](#o128), [140](#o140)</sup>. A deduction from wages can only be for damage she caused, a court or official order, or an interest-free loan agreed in writing, and never more than a quarter of the wage <sup>[128](#o128)</sup>.
 
-**The worker pays nothing in Bangladesh.** An agency approved to send women domestic workers may take no migration cost from her <sup>[141](#o141)</sup>. The Ministry of Expatriates' Welfare's 2016 guideline for Oman-bound housemaids also made their migration free, the employer paying <sup>[N88 (2016)](#n88)</sup>.
+**The worker pays nothing in Bangladesh.** An agency approved to send women domestic workers may take no migration cost from her <sup>[141](#o141)</sup>. The Ministry of Expatriates' Welfare's 2016 guideline for Oman-bound housemaids also made their migration free, the employer paying <sup>[N89 (2016)](#n89)</sup>.
 
 **In practice,** domestic workers still paid fees to home-country agents linked to Omani offices, and those who tried to leave were often made to pay a "release fee" to reimburse the employer or agency <sup>[N58](#n58)</sup>. From 1 January 2027, a recruitment office may claim its recruitment costs from a worker who leaves the employer without a legal reason or assaults the family, up to the amount it refunded the employer <sup>[140](#o140)</sup>.
 
@@ -1409,7 +1411,7 @@ You'll need <sup>[142](#o142)</sup>:
 ### 5.6 Step 4: Go only through an approved agency
 
 1. <a id="step-4-go-only-through-an-approved-agency-item-1"></a>**Women: use one of the 21 approved agencies.** On 1 September 2025 the Ministry of Expatriates' Welfare approved 21 licensed agencies to send women domestic workers abroad <sup>[141](#o141)</sup>. Each deposits Tk 15 lakh with BMET, keeps at least one woman on its office staff, takes no migration cost from you and signs an undertaking that its licence can be cancelled if you are abused at work <sup>[141](#o141)</sup>.
-2. <a id="step-4-go-only-through-an-approved-agency-item-2"></a>**The 2016 guideline for Oman.** The Ministry of Expatriates' Welfare's guideline for Oman-bound housemaids, effective 16 October 2016, also has your legal guardian and the agency sign affidavits on Tk 300 stamp paper <sup>[N88 (2016)](#n88)</sup>.
+2. <a id="step-4-go-only-through-an-approved-agency-item-2"></a>**The 2016 guideline for Oman.** The Ministry of Expatriates' Welfare's guideline for Oman-bound housemaids, effective 16 October 2016, also has your legal guardian and the agency sign affidavits on Tk 300 stamp paper <sup>[N89 (2016)](#n89)</sup>.
 3. <a id="step-4-go-only-through-an-approved-agency-item-3"></a>**If an agency asks you for money,** complain to the BMET Director General with proof at BMET's complaint cell; it is free and decided within 30 working days <sup>[7](#o7)</sup>.
 
 > **Need to know**
@@ -1420,14 +1422,14 @@ You'll need <sup>[142](#o142)</sup>:
 ### 5.7 Step 5: Check the job, the employer and the contract
 
 1. <a id="step-5-check-the-job-the-employer-and-the-contract-item-1"></a>**The job offer.** Ask for the written offer signed by the employer, with the duties, conditions and wage, before you agree <sup>[140](#o140)</sup>.
-2. <a id="step-5-check-the-job-the-employer-and-the-contract-item-2"></a>**The wage.** Bangladesh's minimum for Oman housemaids was set at RO 90 a month (Tk 18,000) in 2016 and agreed with Oman, and the sponsor had to earn at least RO 1,000 a month <sup>[N88 (2016)](#n88), [N7 (2021)](#n7)</sup>. Agents have been heard advising employers to pay first-timers RO 80 <sup>[N7 (2021)](#n7)</sup>. India, by comparison, makes an Omani employer of an Indian housemaid lodge a RO 1,100 bank guarantee <sup>[N90](#n90)</sup>.
+2. <a id="step-5-check-the-job-the-employer-and-the-contract-item-2"></a>**The wage.** Bangladesh's minimum for Oman housemaids was set at RO 90 a month (Tk 18,000) in 2016 and agreed with Oman, and the sponsor had to earn at least RO 1,000 a month <sup>[N89 (2016)](#n89), [N7 (2021)](#n7)</sup>. Agents have been heard advising employers to pay first-timers RO 80 <sup>[N7 (2021)](#n7)</sup>. India, by comparison, makes an Omani employer of an Indian housemaid lodge a RO 1,100 bank guarantee <sup>[N91](#n91)</sup>.
 3. <a id="step-5-check-the-job-the-employer-and-the-contract-item-3"></a>**The contract.** It must be written in Arabic in two copies, one for you, and may have a copy in another language <sup>[128](#o128)</sup>. It must state <sup>[128](#o128)</sup>:
    - both sides' details
    - start date and probation
    - the work and where it is done
    - hours and rest
    - the monthly wage and its payment date
-4. <a id="step-5-check-the-job-the-employer-and-the-contract-item-4"></a>**Embassy attestation.** Under the rules reported in December 2016 for hiring Bangladeshi housemaids from January 2017, the contract between you and the employer had to be attested by the Bangladesh Embassy in Oman, and the employer paid your travel and insurance <sup>[N91 (2016)](#n91)</sup>.
+4. <a id="step-5-check-the-job-the-employer-and-the-contract-item-4"></a>**Embassy attestation.** Under the rules reported in December 2016 for hiring Bangladeshi housemaids from January 2017, the contract between you and the employer had to be attested by the Bangladesh Embassy in Oman, and the employer paid your travel and insurance <sup>[N92 (2016)](#n92)</sup>.
 
 > **Need to know**
 > - Is the 2016 Oman housemaid guideline (RO 90 minimum, RO 1,000 sponsor income, embassy attestation) still in force, and has the minimum been raised?
@@ -1580,13 +1582,13 @@ You may end the contract at once, keeping all your rights including end-of-servi
 - the employer or a family member assaults you or commits an immoral act towards you
 - there is a serious danger to your safety or health that the employer knows of and has not removed
 
-In the past, police returned some women to employers or agents, and some were beaten after <sup>[N92 (2016)](#n92)</sup>. Domestic workers who flee are also at risk of sex trafficking <sup>[N58](#n58)</sup>. An employer can report you absent after 7 days through MOL's "File Desertion Report" service, which can lead to deportation, a work ban or a criminal complaint <sup>[41](#o41), [N92 (2016)](#n92)</sup>.
+In the past, police returned some women to employers or agents, and some were beaten after <sup>[N93 (2016)](#n93)</sup>. Domestic workers who flee are also at risk of sex trafficking <sup>[N58](#n58)</sup>. An employer can report you absent after 7 days through MOL's "File Desertion Report" service, which can lead to deportation, a work ban or a criminal complaint <sup>[41](#o41), [N93 (2016)](#n93)</sup>.
 
 <a id="shelters"></a>
 
 #### 5.13.3 Shelters
 
-1. <a id="shelters-item-1"></a>**Bangladesh safe homes.** The Wage Earners' Welfare Board (WEWB) lists a safe house in Oman <sup>[145](#o145)</sup>, and the state minister told parliament in September 2026 that one is running in Muscat <sup>[N93](#n93)</sup>. An ILO study published in 2021 found the Embassy running two safe homes in Muscat with places for 60 women and paid an Omani law firm to fight cases while women stayed there <sup>[N7 (2021)](#n7)</sup>. Your family can ask for safe-house help free, directly at WEWB or through the district's DEMO (District Employment and Manpower Office); call 16135, or +8809610102030 from abroad <sup>[145](#o145)</sup>.
+1. <a id="shelters-item-1"></a>**Bangladesh safe homes.** The Wage Earners' Welfare Board (WEWB) lists a safe house in Oman <sup>[145](#o145)</sup>, and the state minister told parliament in September 2026 that one is running in Muscat <sup>[N94](#n94)</sup>. An ILO study published in 2021 found the Embassy running two safe homes in Muscat with places for 60 women and paid an Omani law firm to fight cases while women stayed there <sup>[N7 (2021)](#n7)</sup>. Your family can ask for safe-house help free, directly at WEWB or through the district's DEMO (District Employment and Manpower Office); call 16135, or +8809610102030 from abroad <sup>[145](#o145)</sup>.
 2. <a id="shelters-item-2"></a>**Oman's government shelter.** The Ministry of Social Development's shelter takes up to 50 women; residents leave only with a chaperone, and someone with an "absconding" charge is admitted only if she complained against the employer first <sup>[N58](#n58)</sup>.
 3. <a id="shelters-item-3"></a>**Trafficking hotlines.** The ROP's trafficking hotline, MOL's labour hotline and the shelter hotline run 24 hours, with Bengali speakers on request, though observers report unanswered calls <sup>[N58](#n58)</sup>.
 4. <a id="shelters-item-4"></a>**No NGO shelters.** There are no NGOs in Oman giving migrant women shelter <sup>[N7 (2021)](#n7)</sup>.
@@ -1618,7 +1620,7 @@ The employer pays your dues within 5 days of your last day if you transfer to an
 - The employer can dismiss you without end-of-service pay for assault, over 3 days' unexcused absence in a row or 7 in a year, a serious breach or a conviction <sup>[128](#o128)</sup>.
 - You cannot leave Oman with an "absconding" charge, overstay fines or a sponsorship not cancelled <sup>[N58](#n58)</sup>.
 
-One woman sent home in 2021 had become pregnant during abuse, was handed to the police and gave birth in a deportation camp <sup>[N94 (2021)](#n94)</sup>.
+One woman sent home in 2021 had become pregnant during abuse, was handed to the police and gave birth in a deportation camp <sup>[N95 (2021)](#n95)</sup>.
 
 <a id="visit-visa-tourist-family-and-friends"></a>
 
@@ -1760,7 +1762,7 @@ Papers for the exempted categories must be duly attested to prove eligibility <s
 
 #### 6.3.5 How long you can stay
 
-Three months, renewable for up to one more month <sup>[54](#o54)</sup>. Extending a visit visa costs RO 20 and needs a passport valid at least 6 months <sup>[155](#o155)</sup>. A stay of more than three months needs a residence visa (see [Family joining visa](#family-joining-visa-spouse-and-children)) <sup>[N95 (2021)](#n95)</sup>.
+Three months, renewable for up to one more month <sup>[54](#o54)</sup>. Extending a visit visa costs RO 20 and needs a passport valid at least 6 months <sup>[155](#o155)</sup>. A stay of more than three months needs a residence visa (see [Family joining visa](#family-joining-visa-spouse-and-children)) <sup>[N96 (2021)](#n96)</sup>.
 
 <a id="route-c-sponsored-tourist-visa-tour-company-for-high-income-tourists"></a>
 
@@ -1777,9 +1779,9 @@ A tour company licensed for tourism activities can sponsor a 30-day tourist visa
 
 ### 6.5 At Muscat airport
 
-- **Passport:** valid at least 6 months on entry; by law an entry visa must expire at least 30 days before the passport does <sup>[93](#o93), [N95 (2021)](#n95)</sup>.
+- **Passport:** valid at least 6 months on entry; by law an entry visa must expire at least 30 days before the passport does <sup>[93](#o93), [N96 (2021)](#n96)</sup>.
 - **The officer decides:** a valid visa does not guarantee entry; entry is at the discretion of the ROP officer at the port of entry <sup>[148](#o148)</sup>.
-- **Where you stay is reported:** hotels, and any place housing a foreigner, must report their foreign guests to the police every day <sup>[N95 (2021)](#n95)</sup>.
+- **Where you stay is reported:** hotels, and any place housing a foreigner, must report their foreign guests to the police every day <sup>[N96 (2021)](#n96)</sup>.
 
 > **Need to know**
 > - What do ROP officers at Muscat airport ask a Bangladeshi visa holder to show (return ticket, hotel booking, cash, sponsor's details)? <sup>[148](#o148), [47](#o47)</sup>
@@ -1798,7 +1800,7 @@ Health insurance is required of visa-free visitors <sup>[47](#o47)</sup>.
 
 ### 6.7 Can you work?
 
-No. A non-Omani may not start any work in Oman before getting a work permit, and the permit requires legal entry and a contract with a licensed employer <sup>[20](#o20)</sup>. A foreigner who works without a permit, or for anyone other than the employer authorised to employ him, faces 10 days to a month in prison and/or a fine of RO 1,000 to 2,000, cancellation of any permit, deportation and a ban from entering Oman <sup>[20](#o20)</sup>. Since 31 October 2023 a tourist or visit visa can't be converted into a work visa inside Oman, for any nationality (see [Visas not open to Bangladeshis](#visas-not-open-to-bangladeshis)) <sup>[N2 (2023)](#n2), [N23 (2023)](#n23)</sup>. A sponsor who cannot produce his visitor, or say where he is, within a month of being asked is fined up to RO 500 <sup>[N95 (2021)](#n95)</sup>.
+No. A non-Omani may not start any work in Oman before getting a work permit, and the permit requires legal entry and a contract with a licensed employer <sup>[20](#o20)</sup>. A foreigner who works without a permit, or for anyone other than the employer authorised to employ him, faces 10 days to a month in prison and/or a fine of RO 1,000 to 2,000, cancellation of any permit, deportation and a ban from entering Oman <sup>[20](#o20)</sup>. Since 31 October 2023 a tourist or visit visa can't be converted into a work visa inside Oman, for any nationality (see [Visas not open to Bangladeshis](#visas-not-open-to-bangladeshis)) <sup>[N2 (2023)](#n2), [N23 (2023)](#n23)</sup>. A sponsor who cannot produce his visitor, or say where he is, within a month of being asked is fined up to RO 500 <sup>[N96 (2021)](#n96)</sup>.
 
 <a id="if-the-visa-is-refused"></a>
 
@@ -1828,7 +1830,7 @@ Bangladeshis seldom go to Oman as tourists, but many have gone on visit visas, a
 
 Check any visa on ROP's Track Your Application page (Route A, [Step 3: Check the visa and travel](#step-3-check-the-visa-and-travel)); a visa that doesn't show there isn't real <sup>[94](#o94)</sup>. The only official portal is evisa.rop.gov.om, and its fees are RO 5 to RO 30 for visit visas <sup>[47](#o47), [148](#o148), [146](#o146), [153](#o153)</sup>.
 
-**Tried by migrants:** giving false information or untrue documents (a fake bank statement, a fake relationship certificate, a fake hotel booking) to get any Oman visa is punished by 1 month to 3 years in prison and/or a fine of RO 100 to 500 <sup>[N95 (2021)](#n95)</sup>. A foreigner deported from Oman can't get an entry visa for two years <sup>[N95 (2021)](#n95)</sup>.
+**Tried by migrants:** giving false information or untrue documents (a fake bank statement, a fake relationship certificate, a fake hotel booking) to get any Oman visa is punished by 1 month to 3 years in prison and/or a fine of RO 100 to 500 <sup>[N96 (2021)](#n96)</sup>. A foreigner deported from Oman can't get an entry visa for two years <sup>[N96 (2021)](#n96)</sup>.
 
 <a id="where-to-get-help"></a>
 
@@ -1881,7 +1883,7 @@ Costs RO 50; you must be outside Oman, hold no other valid visa and have a passp
 
 ### 7.4 Scams
 
-A business or express visa sold with a job works like the visit visa sold as a job (see Visit visa, Scams): no visitor may work in Oman without a work permit, and since 31 October 2023 no visit visa can be converted into a work visa inside Oman <sup>[20](#o20), [N2 (2023)](#n2)</sup>. Giving false papers, such as a fake company invitation, to get any Oman visa is punished by 1 month to 3 years in prison and/or a fine of RO 100 to 500 <sup>[N95 (2021)](#n95)</sup>.
+A business or express visa sold with a job works like the visit visa sold as a job (see Visit visa, Scams): no visitor may work in Oman without a work permit, and since 31 October 2023 no visit visa can be converted into a work visa inside Oman <sup>[20](#o20), [N2 (2023)](#n2)</sup>. Giving false papers, such as a fake company invitation, to get any Oman visa is punished by 1 month to 3 years in prison and/or a fine of RO 100 to 500 <sup>[N96 (2021)](#n96)</sup>.
 
 > **Need to know**
 > - What business-visa scams are reported for Bangladeshis going to Oman, and what do brokers charge for a "business visa"? <sup>[N3 (2024)](#n3)</sup>
@@ -1907,7 +1909,7 @@ An Oman student visa is requested by a licensed educational or training institut
 
 ### 8.1 Step 1: Choose an institution licensed to take foreign students
 
-The institution needs the authorities' approval to host students from abroad <sup>[159](#o159)</sup>. Universities that say they arrange student visas include Middle East College and the National University of Science and Technology in Muscat, and Muscat College <sup>[N96](#n96), [N97 (2024)](#n97), [N98 (2021)](#n98)</sup>.
+The institution needs the authorities' approval to host students from abroad <sup>[159](#o159)</sup>. Universities that say they arrange student visas include Middle East College and the National University of Science and Technology in Muscat, and Muscat College <sup>[N97](#n97), [N98 (2024)](#n98), [N99 (2021)](#n99)</sup>.
 
 > **Need to know**
 > - Where does MoHERI publish its current list of licensed institutions approved to host foreign students? <sup>[159](#o159), [161](#o161)</sup>
@@ -1918,8 +1920,8 @@ The institution needs the authorities' approval to host students from abroad <su
 
 Examples of what institutions ask:
 
-- **Middle East College:** passport valid 6 months, a medical report approved by Oman's Ministry of Health, two photos, one year of medical insurance issued in Oman, an advance registration fee of RO 1,000 (later counted against tuition), a refundable security deposit of RO 250 and a visa processing fee of RO 35 <sup>[N96](#n96)</sup>.
-- **Muscat College:** 8 photos (4 x 6 cm), passport copy, the guardians' passports, a no-objection letter from the guardian, a medical fitness certificate endorsed by Oman's Ministry of Health (required of Bangladeshis), a registration letter and a refundable RO 500 payment <sup>[N98 (2021)](#n98)</sup>.
+- **Middle East College:** passport valid 6 months, a medical report approved by Oman's Ministry of Health, two photos, one year of medical insurance issued in Oman, an advance registration fee of RO 1,000 (later counted against tuition), a refundable security deposit of RO 250 and a visa processing fee of RO 35 <sup>[N97](#n97)</sup>.
+- **Muscat College:** 8 photos (4 x 6 cm), passport copy, the guardians' passports, a no-objection letter from the guardian, a medical fitness certificate endorsed by Oman's Ministry of Health (required of Bangladeshis), a registration letter and a refundable RO 500 payment <sup>[N99 (2021)](#n99)</sup>.
 
 ROP's own list adds two 6 x 4 cm photos, a medical certificate for nationals of Bangladesh and ten other countries, and copies of the institution's approval to host foreign students and its commercial registration <sup>[159](#o159)</sup>.
 
@@ -1927,7 +1929,7 @@ ROP's own list adds two 6 x 4 cm photos, a medical certificate for nationals of 
 
 ### 8.3 Step 3: The institution applies to ROP
 
-The fee is RO 30 <sup>[160](#o160)</sup>. Middle East College says the visa takes 10 to 15 working days after all documents are in <sup>[N96](#n96)</sup>. The decision is ROP's, and a university is not responsible for a refusal <sup>[N97 (2024)](#n97)</sup>.
+The fee is RO 30 <sup>[160](#o160)</sup>. Middle East College says the visa takes 10 to 15 working days after all documents are in <sup>[N97](#n97)</sup>. The decision is ROP's, and a university is not responsible for a refusal <sup>[N98 (2024)](#n98)</sup>.
 
 <a id="step-4-check-and-travel-1"></a>
 
@@ -1939,29 +1941,29 @@ Check the visa on ROP's Track Your Application page (Visit visa, Route A, [Step 
 
 ### 8.5 How long you can stay
 
-The visa allows a stay of 1 to 2 years from entry, multiple entry, renewable while you keep studying with a letter from the institution <sup>[159](#o159)</sup>. Middle East College renews yearly; National University issues 2 years at a time <sup>[N96](#n96), [N97 (2024)](#n97)</sup>.
+The visa allows a stay of 1 to 2 years from entry, multiple entry, renewable while you keep studying with a letter from the institution <sup>[159](#o159)</sup>. Middle East College renews yearly; National University issues 2 years at a time <sup>[N97](#n97), [N98 (2024)](#n98)</sup>.
 
 <a id="family"></a>
 
 ### 8.6 Family
 
-Muscat College says a student can apply for a spouse and children under 21 to join; National University normally sponsors no family, and its students can't sponsor parents <sup>[N98 (2021)](#n98), [N97 (2024)](#n97)</sup>.
+Muscat College says a student can apply for a spouse and children under 21 to join; National University normally sponsors no family, and its students can't sponsor parents <sup>[N99 (2021)](#n99), [N98 (2024)](#n98)</sup>.
 
 <a id="can-you-work-1"></a>
 
 ### 8.7 Can you work?
 
-No. National University says students may not work full-time or part-time on a student visa, except for a study-related internship with its no-objection letter <sup>[N97 (2024)](#n97)</sup>. Working without a permit carries the penalties under Visit visa, Can you work? <sup>[20](#o20)</sup>.
+No. National University says students may not work full-time or part-time on a student visa, except for a study-related internship with its no-objection letter <sup>[N98 (2024)](#n98)</sup>. Working without a permit carries the penalties under Visit visa, Can you work? <sup>[20](#o20)</sup>.
 
 <a id="scams-4"></a>
 
 ### 8.8 Scams
 
-Check that the institution is licensed by MoHERI, which handles complaints against private institutions <sup>[161](#o161)</sup>. A fee to an agent for a "student visa with a job" is a warning sign: students can't work <sup>[N97 (2024)](#n97)</sup>.
+Check that the institution is licensed by MoHERI, which handles complaints against private institutions <sup>[161](#o161)</sup>. A fee to an agent for a "student visa with a job" is a warning sign: students can't work <sup>[N98 (2024)](#n98)</sup>.
 
 > **Need to know**
-> - What student-visa scams are reported for Bangladeshis going to Oman? <sup>[N97 (2024)](#n97)</sup>
-> - Is there an appeal if a student visa is refused? <sup>[N97 (2024)](#n97)</sup>
+> - What student-visa scams are reported for Bangladeshis going to Oman? <sup>[N98 (2024)](#n98)</sup>
+> - Is there an appeal if a student visa is refused? <sup>[N98 (2024)](#n98)</sup>
 
 <a id="where-to-get-help-2"></a>
 
@@ -2024,7 +2026,7 @@ Oman has a Patient Visa (type 35) for a short visit by someone with a medical pr
 
 A foreign worker living in Oman can bring a husband or wife and children under 21 on the Royal Oman Police (ROP) "joining relatives" (family joining) visa; the family member then lives in Oman on a residence that depends on the worker's own valid residence <sup>[126](#o126)</sup>. The employer asks for the visa with a letter taking responsibility for the family member <sup>[126](#o126)</sup>.
 
-**Is it open to Bangladeshis?** Yes. When Oman stopped issuing new visas to Bangladeshis on 31 October 2023, family visas were among the categories it exempted in June 2024, and a July 2026 Bangladeshi guide still lists family joining visas for Bangladeshis living in Oman as open <sup>[N3 (2024)](#n3), [N26 (2024)](#n26), [N99](#n99)</sup>. Applications from Bangladesh are handled with the Oman Embassy in Dhaka in coordination with ROP, need fully attested documents, and take one to four weeks <sup>[N3 (2024)](#n3)</sup>.
+**Is it open to Bangladeshis?** Yes. When Oman stopped issuing new visas to Bangladeshis on 31 October 2023, family visas were among the categories it exempted in June 2024, and a July 2026 Bangladeshi guide still lists family joining visas for Bangladeshis living in Oman as open <sup>[N3 (2024)](#n3), [N26 (2024)](#n26), [N100](#n100)</sup>. Applications from Bangladesh are handled with the Oman Embassy in Dhaka in coordination with ROP, need fully attested documents, and take one to four weeks <sup>[N3 (2024)](#n3)</sup>.
 
 > **Need to know**
 > - Does ROP still route a Bangladeshi family-joining application through the Oman Embassy in Dhaka in 2026, or does the employer apply in Oman like for other nationalities? <sup>[N3 (2024)](#n3)</sup>
@@ -2037,10 +2039,10 @@ A foreign worker living in Oman can bring a husband or wife and children under 2
 
 #### 11.1.1 The worker (sponsor)
 
-ROP's English family-joining page and its Arabic family-visa page say the worker must hold a senior job by the unified Gulf (GCC) job classification, rent housing in his own or his employer's name, and earn at least RO 600 a month <sup>[127](#o127), [165](#o165)</sup>. An ROP official said in February 2023 that the threshold had been cut from RO 350 to RO 150, and that the employer can also decide whether the worker may have his family with him <sup>[N87 (2023)](#n87)</sup>. ROP's service page on Gov.om (the government services portal), updated May 2026, and ROP's Arabic family-joining page list no salary threshold; Gov.om asks only for a valid passport, the worker's valid residence and a letter from the employer taking responsibility <sup>[126](#o126), [166](#o166)</sup>.
+ROP's English family-joining page and its Arabic family-visa page say the worker must hold a senior job by the unified Gulf (GCC) job classification, rent housing in his own or his employer's name, and earn at least RO 600 a month <sup>[127](#o127), [165](#o165)</sup>. An ROP official said in February 2023 that the threshold had been cut from RO 350 to RO 150, and that the employer can also decide whether the worker may have his family with him <sup>[N88 (2023)](#n88)</sup>. ROP's service page on Gov.om (the government services portal), updated May 2026, and ROP's Arabic family-joining page list no salary threshold; Gov.om asks only for a valid passport, the worker's valid residence and a letter from the employer taking responsibility <sup>[126](#o126), [166](#o166)</sup>.
 
 > **Need to know**
-> - What monthly salary does ROP actually apply in 2026 when a Bangladeshi worker sponsors his family: RO 150, RO 350, RO 600 or none? <sup>[127](#o127), [165](#o165), [166](#o166), [N87 (2023)](#n87)</sup>
+> - What monthly salary does ROP actually apply in 2026 when a Bangladeshi worker sponsors his family: RO 150, RO 350, RO 600 or none? <sup>[127](#o127), [165](#o165), [166](#o166), [N88 (2023)](#n88)</sup>
 > - Can a worker in a labour-category job (cleaner, labourer, driver) sponsor family if his salary meets the threshold? <sup>[127](#o127)</sup>
 > - Does ROP check the salary through the Ministry of Labour (MoL) contract record or the bank statements? <sup>[127](#o127)</sup>
 > - Can a domestic worker, who is employed by a household, sponsor a spouse or child at all? <sup>[126](#o126)</sup>
@@ -2050,14 +2052,14 @@ ROP's English family-joining page and its Arabic family-visa page say the worker
 #### 11.1.2 Who can come
 
 - the spouse <sup>[126](#o126)</sup>;
-- children under 21: a child's residence ends at 21 unless the child gets a residence of its own, and the Director General of Passports and Residence can waive the age limit for humanitarian reasons <sup>[95](#o95), [N100 (2019)](#n100)</sup>;
-- the authority decides case by case for children over 21 <sup>[N100 (2019)](#n100)</sup>.
+- children under 21: a child's residence ends at 21 unless the child gets a residence of its own, and the Director General of Passports and Residence can waive the age limit for humanitarian reasons <sup>[95](#o95), [N101 (2019)](#n101)</sup>;
+- the authority decides case by case for children over 21 <sup>[N101 (2019)](#n101)</sup>.
 
 <a id="parents"></a>
 
 #### 11.1.3 Parents
 
-The family joining visa does not cover parents <sup>[126](#o126), [62](#o62)</sup>. ROP can, at its discretion, give a separate family visa (RO 30) for a worker's parents or siblings, on the employer's request and responsibility, if the worker's own spouse and children live in Oman <sup>[153](#o153), [62](#o62)</sup>. The employer applies with the relative's photo and passport copy, the worker's passport and resident card copies, proof of relationship, the employment contract and an application letter <sup>[153](#o153)</sup>. Parents can also come on the visit visa for relatives, requested by the employer on its responsibility: up to three months from entry plus one month's extension, single entry, RO 20 <sup>[167](#o167)</sup>. An investor, a property owner or a Golden Residency holder can bring parents on joining residence (see [Investor and long-term residence](#investor-and-long-term-residence)) <sup>[62](#o62), [N101](#n101)</sup>.
+The family joining visa does not cover parents <sup>[126](#o126), [62](#o62)</sup>. ROP can, at its discretion, give a separate family visa (RO 30) for a worker's parents or siblings, on the employer's request and responsibility, if the worker's own spouse and children live in Oman <sup>[153](#o153), [62](#o62)</sup>. The employer applies with the relative's photo and passport copy, the worker's passport and resident card copies, proof of relationship, the employment contract and an application letter <sup>[153](#o153)</sup>. Parents can also come on the visit visa for relatives, requested by the employer on its responsibility: up to three months from entry plus one month's extension, single entry, RO 20 <sup>[167](#o167)</sup>. An investor, a property owner or a Golden Residency holder can bring parents on joining residence (see [Investor and long-term residence](#investor-and-long-term-residence)) <sup>[62](#o62), [N102](#n102)</sup>.
 
 > **Need to know**
 > - Is the family visa for a worker's parents followed by a residence card, and for how long, or is it only a visit? <sup>[153](#o153), [62](#o62)</sup>
@@ -2078,7 +2080,7 @@ She gets a joining visa at her husband's request on a certificate from the Minis
 - Attesting the marriage certificate at Oman's Foreign Ministry: RO 10 <sup>[79](#o79)</sup>
 - Processing: one to four weeks for Bangladeshi applications <sup>[N3 (2024)](#n3)</sup>
 
-The visa must be used to enter Oman within three months of issue <sup>[N100 (2019)](#n100)</sup>. Late renewal or late registration of the residence costs RO 50 <sup>[127](#o127)</sup>.
+The visa must be used to enter Oman within three months of issue <sup>[N101 (2019)](#n101)</sup>. Late renewal or late registration of the residence costs RO 50 <sup>[127](#o127)</sup>.
 
 > **Need to know**
 > - What does a Sanad office (licensed government-services typing centre) charge to type and submit a family joining application? <sup>[126](#o126)</sup>
@@ -2133,7 +2135,7 @@ ROP wants the marriage certificate authenticated by Oman's Ministry of Foreign A
 ### 11.6 Step 4: Check the visa and travel
 
 1. <a id="step-4-check-the-visa-and-travel-item-1"></a>**Check the visa is real** with ROP's eVisa call centre: 80080011 inside Oman or +968 22848200 from abroad, or Info-omanevisa@rop.gov.om, 7 am to 9 pm <sup>[87](#o87)</sup>.
-2. <a id="step-4-check-the-visa-and-travel-item-2"></a>**Enter within three months of issue** <sup>[N100 (2019)](#n100)</sup>. A valid visa does not guarantee entry: the passport officer can refuse entry on public-interest grounds <sup>[95](#o95)</sup>.
+2. <a id="step-4-check-the-visa-and-travel-item-2"></a>**Enter within three months of issue** <sup>[N101 (2019)](#n101)</sup>. A valid visa does not guarantee entry: the passport officer can refuse entry on public-interest grounds <sup>[95](#o95)</sup>.
 
 <a id="step-5-after-you-arrive"></a>
 
@@ -2142,7 +2144,7 @@ ROP wants the marriage certificate authenticated by Oman's Ministry of Foreign A
 1. <a id="step-5-after-you-arrive-item-1"></a>**Medical fitness exam for adults.** For each family member aged 16 or over, buy the medical form on the Ministry of Health eHealth portal or at a Sanad office (RO 30), then go to a private screening centre with the QR code; the form is valid 30 days <sup>[59](#o59)</sup>.
 2. <a id="step-5-after-you-arrive-item-2"></a>**Resident card within 30 days of entry.** Each family member must get a resident card in person at an ROP civil status office within 30 days; a late application is fined <sup>[60](#o60), [127](#o127)</sup>. Bring the passport and the medical form <sup>[60](#o60)</sup>. The card costs RO 5 for each year of validity and can be valid up to 10 years, for categories the Director General sets; renew within 30 days of expiry <sup>[N62](#n62)</sup>.
 3. <a id="step-5-after-you-arrive-item-3"></a>**Renew in Oman.** The family member must be in Oman to renew the residence <sup>[95](#o95)</sup>.
-4. <a id="step-5-after-you-arrive-item-4"></a>**School.** In November 2025 a founding member of a Bangladeshi community association wrote that Bangladesh School Muscat is run under Oman's Ministry of Education rules by five parents' representatives elected for two years and three Embassy representatives, that its fees are much lower than other international schools in Muscat, that about 1,000 families send their children there, and that parents were dissatisfied with its teaching standard <sup>[N102](#n102)</sup>.
+4. <a id="step-5-after-you-arrive-item-4"></a>**School.** In November 2025 a founding member of a Bangladeshi community association wrote that Bangladesh School Muscat is run under Oman's Ministry of Education rules by five parents' representatives elected for two years and three Embassy representatives, that its fees are much lower than other international schools in Muscat, that about 1,000 families send their children there, and that parents were dissatisfied with its teaching standard <sup>[N103](#n103)</sup>.
 
 > **Need to know**
 > - For how many years does ROP issue a dependant's resident card in 2026: the length of the worker's own residence, or longer? <sup>[N62](#n62)</sup>
@@ -2151,13 +2153,13 @@ ROP wants the marriage certificate authenticated by Oman's Ministry of Foreign A
 
 ### 11.8 Can a spouse work?
 
-Not on the joining residence: ROP allows an employee to work only for his or her own sponsor <sup>[95](#o95)</sup>. The authority can convert a visa into a work visa inside Oman if the conditions are met and the fee is paid (see [Changing visa type](#changing-visa-type), "Family dependant to work") <sup>[N103 (2021)](#n103)</sup>.
+Not on the joining residence: ROP allows an employee to work only for his or her own sponsor <sup>[95](#o95)</sup>. The authority can convert a visa into a work visa inside Oman if the conditions are met and the fee is paid (see [Changing visa type](#changing-visa-type), "Family dependant to work") <sup>[N104 (2021)](#n104)</sup>.
 
 <a id="if-you-change-employer-or-lose-the-job"></a>
 
 ### 11.9 If you change employer or lose the job
 
-When your residence moves to a new employer, your family's joining residence moves with it if they still meet the conditions; until the move is done, your first employer stays responsible <sup>[N104 (2020)](#n104)</sup>. The family visa needs the worker's own valid residence <sup>[126](#o126)</sup>.
+When your residence moves to a new employer, your family's joining residence moves with it if they still meet the conditions; until the move is done, your first employer stays responsible <sup>[N105 (2020)](#n105)</sup>. The family visa needs the worker's own valid residence <sup>[126](#o126)</sup>.
 
 > **Need to know**
 > - How many days do dependants have to leave or change status after the sponsoring worker's residence is cancelled? <sup>[126](#o126)</sup>
@@ -2166,7 +2168,7 @@ When your residence moves to a new employer, your family's joining residence mov
 
 ### 11.10 Scams
 
-- **Fake nikahnamas.** Giving false information or forged documents to register a civil-status event in Oman is a crime punishable by prison, a fine of up to RO 500, or both <sup>[N105 (1999)](#n105)</sup>.
+- **Fake nikahnamas.** Giving false information or forged documents to register a civil-status event in Oman is a crime punishable by prison, a fine of up to RO 500, or both <sup>[N106 (1999)](#n106)</sup>.
 
   > **Need to know**
   > - Are broker rings using fake nikahnamas to bring Bangladeshi women to Oman on family visas and then put them to work as domestic workers, as Facebook pages in Oman allege, and has ROP or the Embassy acted on it?
@@ -2187,7 +2189,7 @@ When your residence moves to a new employer, your family's joining residence mov
 
 ## 12 Investor and long-term residence
 
-Oman has three long-stay routes that do not need an employer: the Golden Residency for investors, the property-owner residence, and the older investor visa <sup>[171](#o171), [N106](#n106), [N103 (2021)](#n103)</sup>. Investors are among the categories exempted from the ban on new visas for Bangladeshis <sup>[N3 (2024)](#n3)</sup>. For a Bangladeshi not living in another Gulf state, ROP's eVisa wizard lists only one visa that needs no sponsor: the 33A property owner visa, for the owner of a housing unit in an approved tourist complex (RO 50, two years) <sup>[46](#o46)</sup>.
+Oman has three long-stay routes that do not need an employer: the Golden Residency for investors, the property-owner residence, and the older investor visa <sup>[171](#o171), [N107](#n107), [N104 (2021)](#n104)</sup>. Investors are among the categories exempted from the ban on new visas for Bangladeshis <sup>[N3 (2024)](#n3)</sup>. For a Bangladeshi not living in another Gulf state, ROP's eVisa wizard lists only one visa that needs no sponsor: the 33A property owner visa, for the owner of a housing unit in an approved tourist complex (RO 50, two years) <sup>[46](#o46)</sup>.
 
 <a id="golden-residency-10-years"></a>
 
@@ -2197,32 +2199,32 @@ Oman has three long-stay routes that do not need an employer: the Golden Residen
 
 #### 12.1.1 Who qualifies
 
-The Golden Residency, launched in Salalah on 31 August 2025 by the Ministry of Commerce, Industry and Investment Promotion (MOCIIP), gives 10 years' residence through any one of seven routes, each starting from RO 200,000 <sup>[N101](#n101), [N107](#n107)</sup>:
+The Golden Residency, launched in Salalah on 31 August 2025 by the Ministry of Commerce, Industry and Investment Promotion (MOCIIP), gives 10 years' residence through any one of seven routes, each starting from RO 200,000 <sup>[N102](#n102), [N108](#n108)</sup>:
 - a company at least one year old, with the applicant's stake in its assets worth RO 200,000 or more;
-- completed property with a title deed in an Integrated Tourism Complex (ITC) <sup>[N101](#n101)</sup>;
+- completed property with a title deed in an Integrated Tourism Complex (ITC) <sup>[N102](#n102)</sup>;
 - government development bonds;
 - listed shares;
-- a fixed bank deposit placed for five years <sup>[N101](#n101)</sup>;
+- a fixed bank deposit placed for five years <sup>[N102](#n102)</sup>;
 - a company employing 50 or more Omanis;
 - nomination as partner or senior professional by a company registered under the Foreign Investment Law.
 
-A separate 5-year retiree route is reported for people aged 60 or over with a fixed monthly income of at least RO 4,000, at least two years' past work in Oman and six months of Omani bank statements <sup>[N108](#n108), [N109](#n109)</sup>. Another route is reported for people who have lived in Oman legally and continuously for at least 15 years, with no absence over 90 days in any year <sup>[N109](#n109)</sup>.
+A separate 5-year retiree route is reported for people aged 60 or over with a fixed monthly income of at least RO 4,000, at least two years' past work in Oman and six months of Omani bank statements <sup>[N109](#n109), [N110](#n110)</sup>. Another route is reported for people who have lived in Oman legally and continuously for at least 15 years, with no absence over 90 days in any year <sup>[N110](#n110)</sup>.
 
 > **Need to know**
-> - Does a 5-year tier (RO 250,000 investment, or the retiree route) still exist alongside the RO 200,000 10-year route launched in August 2025? <sup>[N108](#n108), [N101](#n101)</sup>
-> - Does the 15-year long-residence route exist on the official portal, does it need any investment or income, and can a long-serving worker use it? <sup>[N109](#n109)</sup>
+> - Does a 5-year tier (RO 250,000 investment, or the retiree route) still exist alongside the RO 200,000 10-year route launched in August 2025? <sup>[N109](#n109), [N102](#n102)</sup>
+> - Does the 15-year long-residence route exist on the official portal, does it need any investment or income, and can a long-serving worker use it? <sup>[N110](#n110)</sup>
 
-Applicants are reported to need to be 21 or over, with a clean record, good health and proof of accommodation in Oman <sup>[N109](#n109)</sup>. The residency covers first-degree family members with no limit on number or age, and the holder may employ up to three domestic workers and issue visit visas for relatives <sup>[N101](#n101)</sup>.
+Applicants are reported to need to be 21 or over, with a clean record, good health and proof of accommodation in Oman <sup>[N110](#n110)</sup>. The residency covers first-degree family members with no limit on number or age, and the holder may employ up to three domestic workers and issue visit visas for relatives <sup>[N102](#n102)</sup>.
 
 <a id="how-to-apply"></a>
 
 #### 12.1.2 How to apply
 
-1. <a id="how-to-apply-item-1"></a>**Apply on the official portal,** omanresidence.gov.om (applications at portal.omanresidence.gov.om), which is run with the operator Migrate World; upload the documents and track the application there <sup>[171](#o171), [N107](#n107)</sup>.
-2. <a id="how-to-apply-item-2"></a>**Pay the application fee,** reported as RO 551 for 10 years and RO 326 for 5 years, plus medical, insurance, attestation and translation costs <sup>[N109](#n109)</sup>.
-3. <a id="how-to-apply-item-3"></a>**Wait for review** by Invest Oman and ROP, reported at three to six weeks for a complete file; then give biometrics at ROP and collect the card <sup>[N109](#n109)</sup>.
+1. <a id="how-to-apply-item-1"></a>**Apply on the official portal,** omanresidence.gov.om (applications at portal.omanresidence.gov.om), which is run with the operator Migrate World; upload the documents and track the application there <sup>[171](#o171), [N108](#n108)</sup>.
+2. <a id="how-to-apply-item-2"></a>**Pay the application fee,** reported as RO 551 for 10 years and RO 326 for 5 years, plus medical, insurance, attestation and translation costs <sup>[N110](#n110)</sup>.
+3. <a id="how-to-apply-item-3"></a>**Wait for review** by Invest Oman and ROP, reported at three to six weeks for a complete file; then give biometrics at ROP and collect the card <sup>[N110](#n110)</sup>.
 
-Golden Residency gives no direct route to citizenship <sup>[N109](#n109)</sup>.
+Golden Residency gives no direct route to citizenship <sup>[N110](#n110)</sup>.
 
 > **Need to know**
 > - Which phone number or office of Invest Oman or MOCIIP answers Golden Residency questions? <sup>[171](#o171)</sup>
@@ -2231,33 +2233,33 @@ Golden Residency gives no direct route to citizenship <sup>[N109](#n109)</sup>.
 
 ### 12.2 Investor visa and residence (older route)
 
-The investor visa is for a foreigner investing in Oman on a certificate from the competent authority, and must be used within one year of issue <sup>[N103 (2021)](#n103)</sup>. Its fees <sup>[N103 (2021)](#n103)</sup>:
+The investor visa is for a foreigner investing in Oman on a certificate from the competent authority, and must be used within one year of issue <sup>[N104 (2021)](#n104)</sup>. Its fees <sup>[N104 (2021)](#n104)</sup>:
 - 10-year investor visa RO 500, renewed at RO 500 every three years;
 - 5-year investor visa RO 300, renewed at RO 300 every three years;
 - spouse and first-degree relatives: RO 100 (10-year) or RO 50 (5-year), renewed at the same rate every three years.
 
-Investor-joining relatives are exempt from the age limit <sup>[N103 (2021)](#n103)</sup>. An investor who wants to live and work in his own company needs an MoL labour permit stamped "investor", the commercial register, Chamber of Commerce membership, and, for a Bangladeshi, a medical certificate attested by the Ministry of Health <sup>[172](#o172)</sup>. A foreigner planning to invest can also get a one-year multiple-entry visa, extendable, allowing stays of up to three months each time, with his spouse and children <sup>[N103 (2021)](#n103)</sup>.
+Investor-joining relatives are exempt from the age limit <sup>[N104 (2021)](#n104)</sup>. An investor who wants to live and work in his own company needs an MoL labour permit stamped "investor", the commercial register, Chamber of Commerce membership, and, for a Bangladeshi, a medical certificate attested by the Ministry of Health <sup>[172](#o172)</sup>. A foreigner planning to invest can also get a one-year multiple-entry visa, extendable, allowing stays of up to three months each time, with his spouse and children <sup>[N104 (2021)](#n104)</sup>.
 
 <a id="property-owner-residence"></a>
 
 ### 12.3 Property-owner residence
 
-Since June 2026 a foreigner who owns a real-estate unit, registered or still being registered, gets owner residence without a sponsor on a certificate from the competent authority, and the owner visa requires entry within three months of issue <sup>[N106](#n106)</sup>. A buyer of building land or of a unit not yet registered can get a multiple-entry visa without a sponsor, valid 6 to 12 months and extendable, with stays of up to three months each time, for himself, his spouse and first-degree relatives <sup>[N106](#n106)</sup>. The owner's spouse and first-degree relatives, parents included, get a joining visa without a sponsor for RO 50, with the property registry copy and letters from the Ministry of Housing and Urban Planning and the authority over the property's location <sup>[173](#o173), [62](#o62)</sup>. The residence ends, with the family's, when the property is sold or passes to someone else <sup>[N106](#n106)</sup>.
+Since June 2026 a foreigner who owns a real-estate unit, registered or still being registered, gets owner residence without a sponsor on a certificate from the competent authority, and the owner visa requires entry within three months of issue <sup>[N107](#n107)</sup>. A buyer of building land or of a unit not yet registered can get a multiple-entry visa without a sponsor, valid 6 to 12 months and extendable, with stays of up to three months each time, for himself, his spouse and first-degree relatives <sup>[N107](#n107)</sup>. The owner's spouse and first-degree relatives, parents included, get a joining visa without a sponsor for RO 50, with the property registry copy and letters from the Ministry of Housing and Urban Planning and the authority over the property's location <sup>[173](#o173), [62](#o62)</sup>. The residence ends, with the family's, when the property is sold or passes to someone else <sup>[N107](#n107)</sup>.
 
 > **Need to know**
-> - What does a property have to be worth for owner residence after Decision 87/2026: is there a minimum price outside the Golden Residency? <sup>[N106](#n106)</sup>
+> - What does a property have to be worth for owner residence after Decision 87/2026: is there a minimum price outside the Golden Residency? <sup>[N107](#n107)</sup>
 
 <a id="what-is-realistic-for-bangladeshis"></a>
 
 ### 12.4 What is realistic for Bangladeshis
 
-Every route above needs at least RO 200,000 invested, RO 4,000 a month in fixed income, or property bought in Oman <sup>[N101](#n101), [N108](#n108), [N106](#n106)</sup>. Legal residence in Oman comes only through work, investment or family <sup>[174](#o174)</sup>.
+Every route above needs at least RO 200,000 invested, RO 4,000 a month in fixed income, or property bought in Oman <sup>[N102](#n102), [N109](#n109), [N107](#n107)</sup>. Legal residence in Oman comes only through work, investment or family <sup>[174](#o174)</sup>.
 
 <a id="scams-6"></a>
 
 ### 12.5 Scams
 
-- **Fake "investor visa" agents.** The only official application channel is the Golden Residency portal on the .gov.om domain, run with Migrate World <sup>[171](#o171), [N107](#n107)</sup>. The smallest investment route starts at RO 200,000 <sup>[N101](#n101)</sup>.
+- **Fake "investor visa" agents.** The only official application channel is the Golden Residency portal on the .gov.om domain, run with Migrate World <sup>[171](#o171), [N108](#n108)</sup>. The smallest investment route starts at RO 200,000 <sup>[N102](#n102)</sup>.
 
   > **Need to know**
   > - Which fake investor or "business visa" offers for Oman are reported in Bangladesh, and what do they cost?
@@ -2276,32 +2278,32 @@ Every route above needs at least RO 200,000 invested, RO 4,000 a month in fixed 
 
 ## 13 Changing visa type
 
-ROP's Executive Regulation of the Foreigners' Residence Law lets the authority convert any entry visa into any visa followed by residence, including a work visa, if its conditions are met, under its rules and after the fee is paid <sup>[N103 (2021)](#n103)</sup>. Since 31 October 2023, ROP has suspended converting tourist and visit visas to work visas for all nationalities, so a visitor who gets a job must leave Oman, get the work visa and come back <sup>[N3 (2024)](#n3), [N110 (2023)](#n110)</sup>. ROP allows a resident to work only for his or her own sponsor <sup>[95](#o95)</sup>.
+ROP's Executive Regulation of the Foreigners' Residence Law lets the authority convert any entry visa into any visa followed by residence, including a work visa, if its conditions are met, under its rules and after the fee is paid <sup>[N104 (2021)](#n104)</sup>. Since 31 October 2023, ROP has suspended converting tourist and visit visas to work visas for all nationalities, so a visitor who gets a job must leave Oman, get the work visa and come back <sup>[N3 (2024)](#n3), [N111 (2023)](#n111)</sup>. ROP allows a resident to work only for his or her own sponsor <sup>[95](#o95)</sup>.
 
 <a id="visit-visa-to-work"></a>
 
 ### 13.1 Visit visa to work
 
-Not allowed inside Oman <sup>[N3 (2024)](#n3), [N110 (2023)](#n110)</sup>. Leave, let the employer get the work visa (RO 20, under an MoL work permit whose profession and gender match the visa), and re-enter (see [Work visa: company worker](#work-visa-company-worker)) <sup>[175](#o175)</sup>. For a Bangladeshi this works only in a category exempt from the 2023 visa ban, such as doctor, engineer, nurse, teacher or accountant <sup>[N3 (2024)](#n3)</sup>. Overstaying a visit visa costs RO 10 a day <sup>[118](#o118)</sup>. A Bangladeshi guide warns that going on a visit visa to look for work risks fines and a ban <sup>[N99](#n99)</sup>.
+Not allowed inside Oman <sup>[N3 (2024)](#n3), [N111 (2023)](#n111)</sup>. Leave, let the employer get the work visa (RO 20, under an MoL work permit whose profession and gender match the visa), and re-enter (see [Work visa: company worker](#work-visa-company-worker)) <sup>[175](#o175)</sup>. For a Bangladeshi this works only in a category exempt from the 2023 visa ban, such as doctor, engineer, nurse, teacher or accountant <sup>[N3 (2024)](#n3)</sup>. Overstaying a visit visa costs RO 10 a day <sup>[118](#o118)</sup>. A Bangladeshi guide warns that going on a visit visa to look for work risks fines and a ban <sup>[N100](#n100)</sup>.
 
 <a id="family-dependant-to-work"></a>
 
 ### 13.2 Family dependant to work
 
-The authority can convert a family joining visa into a work visa inside Oman under the general conversion rule <sup>[N103 (2021)](#n103)</sup>. The October 2023 suspension named tourist and visit visas <sup>[N3 (2024)](#n3)</sup>, but one adviser reported it also covering dependent visitor visas <sup>[N110 (2023)](#n110)</sup>.
+The authority can convert a family joining visa into a work visa inside Oman under the general conversion rule <sup>[N104 (2021)](#n104)</sup>. The October 2023 suspension named tourist and visit visas <sup>[N3 (2024)](#n3)</sup>, but one adviser reported it also covering dependent visitor visas <sup>[N111 (2023)](#n111)</sup>.
 
 > **Need to know**
-> - Can a spouse on joining residence move to a work visa inside Oman in 2026, and what does ROP charge? <sup>[N103 (2021)](#n103), [N3 (2024)](#n3)</sup>
+> - Can a spouse on joining residence move to a work visa inside Oman in 2026, and what does ROP charge? <sup>[N104 (2021)](#n104), [N3 (2024)](#n3)</sup>
 > - Which MoL and ROP e-services are used, and does the new employer need a new labour licence? <sup>[N61](#n61)</sup>
 
 <a id="changing-employer-without-an-noc"></a>
 
 ### 13.3 Changing employer without an NOC
 
-Since 1 January 2021 a worker whose contract has ended can move to another licensed employer without the first employer's no-objection certificate (NOC); the steps and fees are under Work visa: company worker, "Changing employer or leaving" <sup>[N104 (2020)](#n104)</sup>.
+Since 1 January 2021 a worker whose contract has ended can move to another licensed employer without the first employer's no-objection certificate (NOC); the steps and fees are under Work visa: company worker, "Changing employer or leaving" <sup>[N105 (2020)](#n105)</sup>.
 
 > **Need to know**
-> - MoL's transfer e-service lists "approval (previous sponsor)" as a step: can a worker whose contract has ended move without that approval, and how? <sup>[43](#o43), [N104 (2020)](#n104)</sup>
+> - MoL's transfer e-service lists "approval (previous sponsor)" as a step: can a worker whose contract has ended move without that approval, and how? <sup>[43](#o43), [N105 (2020)](#n105)</sup>
 
 <a id="domestic-worker-to-a-company-job"></a>
 
@@ -2323,20 +2325,20 @@ The profession on a work licence can be changed only from a lower to a higher fe
 
 ## 14 Asylum
 
-Oman is not a party to the 1951 Refugee Convention or its 1967 Protocol and has no law or regulations for asylum-seekers or refugees <sup>[174](#o174)</sup>. Its only route is political asylum, granted by Sultani order to a foreigner pursued by a foreign government for political reasons that threaten his life or freedom <sup>[N111 (1995)](#n111), [174](#o174)</sup>. The law names no other ground: economic hardship, unpaid wages or a lost job do not qualify <sup>[N111 (1995)](#n111)</sup>.
+Oman is not a party to the 1951 Refugee Convention or its 1967 Protocol and has no law or regulations for asylum-seekers or refugees <sup>[174](#o174)</sup>. Its only route is political asylum, granted by Sultani order to a foreigner pursued by a foreign government for political reasons that threaten his life or freedom <sup>[N112 (1995)](#n112), [174](#o174)</sup>. The law names no other ground: economic hardship, unpaid wages or a lost job do not qualify <sup>[N112 (1995)](#n112)</sup>.
 
 <a id="what-the-law-says"></a>
 
 ### 14.1 What the law says
 
-- A foreigner pursued by a non-Omani authority for political reasons that threaten his life or freedom may ask for political asylum, if the reasons do not conflict with Oman's general policy or Islamic beliefs (Foreigners' Residence Law, Article 24) <sup>[N111 (1995)](#n111)</sup>.
-- The asylum lasts only until the danger has passed <sup>[N111 (1995)](#n111)</sup>.
-- The minister responsible for foreign affairs organises refugee matters with the competent authorities <sup>[N111 (1995)](#n111)</sup>.
-- Asylum is granted by Sultani order, and the refugee gets a special card (Article 25) <sup>[N111 (1995)](#n111)</sup>.
-- A refugee may not take part in any political activity (Article 26) <sup>[N111 (1995)](#n111)</sup>.
-- Asylum can be withdrawn or restricted at any time and the refugee expelled, but not to a country where his life or freedom is at risk (Article 27) <sup>[N111 (1995)](#n111)</sup>.
-- The Basic Statute (Oman's constitution) forbids extraditing political refugees <sup>[N112 (2021)](#n112)</sup>.
-- A refugee without a passport can be given a travel pass to leave Oman (Article 21) <sup>[N111 (1995)](#n111)</sup>.
+- A foreigner pursued by a non-Omani authority for political reasons that threaten his life or freedom may ask for political asylum, if the reasons do not conflict with Oman's general policy or Islamic beliefs (Foreigners' Residence Law, Article 24) <sup>[N112 (1995)](#n112)</sup>.
+- The asylum lasts only until the danger has passed <sup>[N112 (1995)](#n112)</sup>.
+- The minister responsible for foreign affairs organises refugee matters with the competent authorities <sup>[N112 (1995)](#n112)</sup>.
+- Asylum is granted by Sultani order, and the refugee gets a special card (Article 25) <sup>[N112 (1995)](#n112)</sup>.
+- A refugee may not take part in any political activity (Article 26) <sup>[N112 (1995)](#n112)</sup>.
+- Asylum can be withdrawn or restricted at any time and the refugee expelled, but not to a country where his life or freedom is at risk (Article 27) <sup>[N112 (1995)](#n112)</sup>.
+- The Basic Statute (Oman's constitution) forbids extraditing political refugees <sup>[N113 (2021)](#n113)</sup>.
+- A refugee without a passport can be given a travel pass to leave Oman (Article 21) <sup>[N112 (1995)](#n112)</sup>.
 
 <a id="unhcr"></a>
 
@@ -2358,26 +2360,26 @@ A child born in Oman to Bangladeshi parents is registered with ROP's Directorate
 
 ### 15.1 Step 1: Register the birth with ROP and get the Omani birth certificate
 
-Registration needs the birth notice, the live-birth form <sup>[N105 (1999)](#n105), [178](#o178)</sup>.
+Registration needs the birth notice, the live-birth form <sup>[N106 (1999)](#n106), [178](#o178)</sup>.
 
-1. <a id="step-1-register-the-birth-with-rop-and-get-the-omani-birth-certificate-item-1"></a>**Report the birth within two weeks** to the civil registrar of ROP's Directorate General of Civil Status, on the set form with the live-birth form <sup>[N105 (1999)](#n105), [176](#o176)</sup>. The father reports it if present; then, in order, an adult relative present at the birth, an adult living with the mother, the doctor or midwife, the hospital director, the area's sheikh, and last the mother; no one else may report it <sup>[N105 (1999)](#n105)</sup>.
-2. <a id="step-1-register-the-birth-with-rop-and-get-the-omani-birth-certificate-item-2"></a>**Bring** the birth notice, both parents' identification papers and the original marriage contract, and appear in person <sup>[178](#o178), [176](#o176)</sup>. The report gives the baby's name and sex and each parent's name, civil number, nationality, religion, address and job <sup>[N105 (1999)](#n105)</sup>.
+1. <a id="step-1-register-the-birth-with-rop-and-get-the-omani-birth-certificate-item-1"></a>**Report the birth within two weeks** to the civil registrar of ROP's Directorate General of Civil Status, on the set form with the live-birth form <sup>[N106 (1999)](#n106), [176](#o176)</sup>. The father reports it if present; then, in order, an adult relative present at the birth, an adult living with the mother, the doctor or midwife, the hospital director, the area's sheikh, and last the mother; no one else may report it <sup>[N106 (1999)](#n106)</sup>.
+2. <a id="step-1-register-the-birth-with-rop-and-get-the-omani-birth-certificate-item-2"></a>**Bring** the birth notice, both parents' identification papers and the original marriage contract, and appear in person <sup>[178](#o178), [176](#o176)</sup>. The report gives the baby's name and sex and each parent's name, civil number, nationality, religion, address and job <sup>[N106 (1999)](#n106)</sup>.
 3. <a id="step-1-register-the-birth-with-rop-and-get-the-omani-birth-certificate-item-3"></a>**Pay RO 2 for the certificate,** RO 1 for each extra copy <sup>[178](#o178)</sup>.
-4. <a id="step-1-register-the-birth-with-rop-and-get-the-omani-birth-certificate-item-4"></a>**The registrar records the baby and gives it a civil number** within seven days of the report <sup>[N105 (1999)](#n105)</sup>.
+4. <a id="step-1-register-the-birth-with-rop-and-get-the-omani-birth-certificate-item-4"></a>**The registrar records the baby and gives it a civil number** within seven days of the report <sup>[N106 (1999)](#n106)</sup>.
 
-Not reporting a birth is punishable by up to one year in prison, a fine of up to RO 200, or both <sup>[N105 (1999)](#n105)</sup>.
+Not reporting a birth is punishable by up to one year in prison, a fine of up to RO 200, or both <sup>[N106 (1999)](#n106)</sup>.
 
 <a id="step-2-register-the-birth-with-the-bangladesh-embassy-in-muscat"></a>
 
 ### 15.2 Step 2: Register the birth with the Bangladesh Embassy in Muscat
 
-Registration is free within 45 days of birth and RO 2 after; corrections and copies cost RO 2 each <sup>[169](#o169), [179](#o179)</sup>. Bangladesh requires births to be registered within 45 days <sup>[N113 (2022)](#n113)</sup>.
+Registration is free within 45 days of birth and RO 2 after; corrections and copies cost RO 2 each <sup>[169](#o169), [179](#o179)</sup>. Bangladesh requires births to be registered within 45 days <sup>[N114 (2022)](#n114)</sup>.
 
-1. <a id="step-2-register-the-birth-with-the-bangladesh-embassy-in-muscat-item-1"></a>**Apply on bdris.gov.bd** (Bangladesh's online birth registration system), linked from the Embassy's website; choose Bangladesh Embassy and Oman, Muscat as the registration office <sup>[177](#o177), [N113 (2022)](#n113)</sup>.
-2. <a id="step-2-register-the-birth-with-the-bangladesh-embassy-in-muscat-item-2"></a>**Enter the baby's name** in Bangla and in English capital letters, with the parents' birth-registration and NID numbers <sup>[N113 (2022)](#n113)</sup>.
-3. <a id="step-2-register-the-birth-with-the-bangladesh-embassy-in-muscat-item-3"></a>**Submit and print the form;** keep the application number to track it <sup>[N113 (2022)](#n113)</sup>.
+1. <a id="step-2-register-the-birth-with-the-bangladesh-embassy-in-muscat-item-1"></a>**Apply on bdris.gov.bd** (Bangladesh's online birth registration system), linked from the Embassy's website; choose Bangladesh Embassy and Oman, Muscat as the registration office <sup>[177](#o177), [N114 (2022)](#n114)</sup>.
+2. <a id="step-2-register-the-birth-with-the-bangladesh-embassy-in-muscat-item-2"></a>**Enter the baby's name** in Bangla and in English capital letters, with the parents' birth-registration and NID numbers <sup>[N114 (2022)](#n114)</sup>.
+3. <a id="step-2-register-the-birth-with-the-bangladesh-embassy-in-muscat-item-3"></a>**Submit and print the form;** keep the application number to track it <sup>[N114 (2022)](#n114)</sup>.
 4. <a id="step-2-register-the-birth-with-the-bangladesh-embassy-in-muscat-item-4"></a>**If the baby is 46 days or older, pay RO 2** to the Embassy account "Birth and Death Registration Fee, Embassy of Bangladesh, Muscat", 0423006444760022, at any Bank Muscat branch or by online transfer; write your name and passport number or OID in the reference, keep the yellow receipt, and avoid ATM or cash-deposit machines <sup>[169](#o169), [86](#o86)</sup>. The Embassy takes no cash <sup>[86](#o86)</sup>.
-5. <a id="step-2-register-the-birth-with-the-bangladesh-embassy-in-muscat-item-5"></a>**Book a schedule and attend.** Book on amardutabashmuscat.org or the Embassy's online form (forms.gle/CYHtStaaKWC1afwN6) and come on the date given, about 15 days after the bdris application, with the printed form and the parents' passport copies <sup>[86](#o86), [168](#o168), [N113 (2022)](#n113)</sup>.
+5. <a id="step-2-register-the-birth-with-the-bangladesh-embassy-in-muscat-item-5"></a>**Book a schedule and attend.** Book on amardutabashmuscat.org or the Embassy's online form (forms.gle/CYHtStaaKWC1afwN6) and come on the date given, about 15 days after the bdris application, with the printed form and the parents' passport copies <sup>[86](#o86), [168](#o168), [N114 (2022)](#n114)</sup>.
 
 > **Need to know**
 > - What is the Muscat Embassy's own document list for a birth registration (its process page returns an error)? <sup>[177](#o177)</sup>
@@ -2407,13 +2409,13 @@ A child of a resident worker gets joining residence like any child under 21 (see
 
 > **Need to know**
 > - Within how many days of birth must a newborn's residence visa be issued, and what is the late fine? <sup>[127](#o127)</sup>
-> - Can a mother on a work visa sponsor her baby, and must her employer agree? <sup>[N100 (2019)](#n100)</sup>
+> - Can a mother on a work visa sponsor her baby, and must her employer agree? <sup>[N101 (2019)](#n101)</sup>
 
 <a id="if-the-parents-are-not-married"></a>
 
 ### 15.5 If the parents are not married
 
-Sex between a man and a woman without a marriage contract is a crime in Oman: six months to three years in prison for both, at least two years if either is married <sup>[N80 (2018)](#n80)</sup>. If neither has a spouse or guardian in Oman, the Public Prosecution may prosecute or deport them <sup>[N80 (2018)](#n80)</sup>. The birth registration needs the original marriage contract, and an illegitimate child is registered only under procedures set by regulation in line with Islamic Sharia <sup>[178](#o178), [N105 (1999)](#n105)</sup>. A woman who aborts her own pregnancy faces six months to three years in prison <sup>[N80 (2018)](#n80)</sup>. In Gulf countries, hospitals must admit a woman in labour, but the baby's birth certificate, travel documents and exit clearance are held until the hospital bill is paid or, in some countries, a marriage certificate is shown <sup>[N114 (2020)](#n114)</sup>. Anyone who finds an abandoned newborn must hand it to the police <sup>[N105 (1999)](#n105)</sup>.
+Sex between a man and a woman without a marriage contract is a crime in Oman: six months to three years in prison for both, at least two years if either is married <sup>[N80 (2018)](#n80)</sup>. If neither has a spouse or guardian in Oman, the Public Prosecution may prosecute or deport them <sup>[N80 (2018)](#n80)</sup>. The birth registration needs the original marriage contract, and an illegitimate child is registered only under procedures set by regulation in line with Islamic Sharia <sup>[178](#o178), [N106 (1999)](#n106)</sup>. A woman who aborts her own pregnancy faces six months to three years in prison <sup>[N80 (2018)](#n80)</sup>. In Gulf countries, hospitals must admit a woman in labour, but the baby's birth certificate, travel documents and exit clearance are held until the hospital bill is paid or, in some countries, a marriage certificate is shown <sup>[N115 (2020)](#n115)</sup>. Anyone who finds an abandoned newborn must hand it to the police <sup>[N106 (1999)](#n106)</sup>.
 
 > **Need to know**
 > - How does an unmarried Bangladeshi mother in Oman get a birth certificate and a travel document for her baby, and does the Embassy issue a travel permit for such a baby?
@@ -2422,7 +2424,7 @@ Sex between a man and a woman without a marriage contract is a crime in Oman: si
 
 ### 15.6 Domestic workers
 
-A domestic worker found pregnant before she starts work can be returned to the recruitment office, which must send her home within 10 days <sup>[N115](#n115)</sup>. Domestic workers often hide pregnancies until labour <sup>[N114 (2020)](#n114)</sup>; one woman sent home in 2021 had become pregnant through abuse, was handed to the police and gave birth in a deportation camp <sup>[N94 (2021)](#n94)</sup>. Where sex outside marriage is a crime, migrant women risk prosecution, prison and deportation <sup>[N114 (2020)](#n114)</sup>.
+A domestic worker found pregnant before she starts work can be returned to the recruitment office, which must send her home within 10 days <sup>[N116](#n116)</sup>. Domestic workers often hide pregnancies until labour <sup>[N115 (2020)](#n115)</sup>; one woman sent home in 2021 had become pregnant through abuse, was handed to the police and gave birth in a deportation camp <sup>[N95 (2021)](#n95)</sup>. Where sex outside marriage is a crime, migrant women risk prosecution, prison and deportation <sup>[N115 (2020)](#n115)</sup>.
 
 > **Need to know**
 > - Who sponsors the residence of a baby born in Oman to a domestic worker?
@@ -2435,7 +2437,7 @@ A domestic worker found pregnant before she starts work can be returned to the r
 
 ### 16.1 Your bank account in Oman and the Wage Protection System
 
-Your employer has paid your wage only once it is transferred into your own account at a local bank or financial institution licensed by the Central Bank of Oman (CBO) <sup>[20](#o20)</sup>. Under the Wage Protection System (WPS, the Ministry of Labour's electronic check that private employers pay wages), the transfer must be made within three days of the end of the wage period <sup>[N116](#n116)</sup>. An employer whose worker has an absconding report approved more than 30 days ago, or whose work has stopped for over 30 days because of a labour dispute, is exempt <sup>[N116](#n116)</sup>.
+Your employer has paid your wage only once it is transferred into your own account at a local bank or financial institution licensed by the Central Bank of Oman (CBO) <sup>[20](#o20)</sup>. Under the Wage Protection System (WPS, the Ministry of Labour's electronic check that private employers pay wages), the transfer must be made within three days of the end of the wage period <sup>[N117](#n117)</sup>. An employer whose worker has an absconding report approved more than 30 days ago, or whose work has stopped for over 30 days because of a labour dispute, is exempt <sup>[N117](#n117)</sup>.
 
 > **Need to know**
 > - Which banks open salary accounts for low-wage Bangladeshi workers, with what minimum balance and monthly fee, and does the employer open them or the worker?
@@ -2445,34 +2447,34 @@ Your employer has paid your wage only once it is transferred into your own accou
 
 ### 16.2 Send through a bank or licensed exchange house, never hundi
 
-Bangladesh's government asks workers to send money only through legal channels, never hundi (informal transfer through unlicensed agents) <sup>[10](#o10)</sup>. Money sent through legal channels earns the receiver a 2.5% government cash incentive, sometimes with a further 2.5% from the bank, and the 2026-27 budget keeps the government incentive <sup>[N117](#n117), [180](#o180)</sup>.
+Bangladesh's government asks workers to send money only through legal channels, never hundi (informal transfer through unlicensed agents) <sup>[10](#o10)</sup>. Money sent through legal channels earns the receiver a 2.5% government cash incentive, sometimes with a further 2.5% from the bank, and the 2026-27 budget keeps the government incentive <sup>[N118](#n118), [180](#o180)</sup>.
 
-In Oman, nobody may carry out any financial activity without a CBO licence, and money services, including exchange and remittances, are a financial activity under the Banking Law of 2025 <sup>[181](#o181)</sup>. Doing it without a licence carries 3 months to 3 years in jail, a fine of RO 250 to 600 (RO is the Omani rial) for each day of the offence, or both, and the court closes the premises and confiscates the equipment <sup>[181](#o181)</sup>. Police enforce this against people who send money for other workers: in August 2026 Al Buraimi police arrested an Asian national for making international transfers through unlicensed apps for a group of expatriate workers in return for a fee <sup>[N118](#n118)</sup>.
+In Oman, nobody may carry out any financial activity without a CBO licence, and money services, including exchange and remittances, are a financial activity under the Banking Law of 2025 <sup>[181](#o181)</sup>. Doing it without a licence carries 3 months to 3 years in jail, a fine of RO 250 to 600 (RO is the Omani rial) for each day of the offence, or both, and the court closes the premises and confiscates the equipment <sup>[181](#o181)</sup>. Police enforce this against people who send money for other workers: in August 2026 Al Buraimi police arrested an Asian national for making international transfers through unlicensed apps for a group of expatriate workers in return for a fee <sup>[N119](#n119)</sup>.
 
 You'll need:
-- For a bKash wallet: the receiver's bKash number and full name exactly as registered <sup>[N117](#n117)</sup>.
+- For a bKash wallet: the receiver's bKash number and full name exactly as registered <sup>[N118](#n118)</sup>.
 - For a bank account: your own or a relative's account in Bangladesh <sup>[182](#o182)</sup>.
 
 1. <a id="send-through-a-bank-or-licensed-exchange-house-never-hundi-item-1"></a>**Check the exchange house is licensed.** The CBO's list of money exchange companies (cbo.gov.om/Pages/MoneyExchangeCompanies.aspx) names 17, each with its address and phone: Unimoni, Musandam Exchange, Mustafa Sultan Exchange, Lakhoos Exchange, Oman Exchange, Purshottam Kanji Exchange, Hamdan Exchange, Gulf Overseas Exchange, Modern Exchange, Lulu Exchange, Global Money Exchange, Wasel Exchange, Al Jadeed Exchange, Travelex, Joyalukkas Exchange, Al Amana International Exchange and First Exchange <sup>[183](#o183)</sup>.
 
    > **Need to know**
-   > - Are "Oman International Exchange" and "Gulf Exchange Oman", which bKash lists as partners, licensed by the CBO under another name, when neither is on the CBO's list <sup>[N117](#n117), [183](#o183)</sup>?
+   > - Are "Oman International Exchange" and "Gulf Exchange Oman", which bKash lists as partners, licensed by the CBO under another name, when neither is on the CBO's list <sup>[N118](#n118), [183](#o183)</sup>?
 
-2. <a id="send-through-a-bank-or-licensed-exchange-house-never-hundi-item-2"></a>**Choose the channel.** bKash's partners for sending from Oman are Al Jadeed Exchange, Bank Muscat, Global Money Exchange, Hamdan Exchange, Mustafa Sultan Exchange, Joyalukkas, Purshottam Kanji Exchange, Unimoni, Oman International Exchange, Gulf Exchange Oman, Western Union and MoneyGram <sup>[N117](#n117)</sup>. To send to a Nagad wallet, use a Nagad partner agent, bank or exchange house, including Western Union by agent, app or website; the receiver gets an SMS showing the money and the 2.5% incentive <sup>[N119](#n119)</sup>. To send straight into a bank account, use a bank or exchange house with a "drawing arrangement" with a Bangladeshi bank <sup>[182](#o182)</sup>.
+2. <a id="send-through-a-bank-or-licensed-exchange-house-never-hundi-item-2"></a>**Choose the channel.** bKash's partners for sending from Oman are Al Jadeed Exchange, Bank Muscat, Global Money Exchange, Hamdan Exchange, Mustafa Sultan Exchange, Joyalukkas, Purshottam Kanji Exchange, Unimoni, Oman International Exchange, Gulf Exchange Oman, Western Union and MoneyGram <sup>[N118](#n118)</sup>. To send to a Nagad wallet, use a Nagad partner agent, bank or exchange house, including Western Union by agent, app or website; the receiver gets an SMS showing the money and the 2.5% incentive <sup>[N120](#n120)</sup>. To send straight into a bank account, use a bank or exchange house with a "drawing arrangement" with a Bangladeshi bank <sup>[182](#o182)</sup>.
 
    > **Need to know**
    > - Which exchange houses in Oman pay into Nagad wallets?
 
 3. <a id="send-through-a-bank-or-licensed-exchange-house-never-hundi-item-3"></a>**Know the cost: small transfers cost more.** Bangladesh Bank's survey put the average cost of sending up to USD 200 from Oman at 6.06% in January-March and 6.77% in April-June 2026, the highest of the ten countries it lists; the average across all amounts sent from Oman was 1.39% and 1.40% <sup>[184](#o184)</sup>. Across all countries that quarter, it cost 2.94% for up to USD 200, 0.94% for USD 201-500 and 0.50% above USD 500 <sup>[184](#o184)</sup>.
-4. <a id="send-through-a-bank-or-licensed-exchange-house-never-hundi-item-4"></a>**Send.** For bKash, go to a partner branch or agent with the receiver's bKash number and registered name and hand over the cash; up to Tk 2.5 lakh per transfer, as often as you like <sup>[N117](#n117)</sup>. Banks in Bangladesh credit remittances within 3 days at most <sup>[182](#o182)</sup>.
-5. <a id="send-through-a-bank-or-licensed-exchange-house-never-hundi-item-5"></a>**The family collects.** bKash money can be cashed out at BRAC Bank, City Bank and Q-Cash ATM booths for Tk 7 per thousand <sup>[N117](#n117)</sup>.
+4. <a id="send-through-a-bank-or-licensed-exchange-house-never-hundi-item-4"></a>**Send.** For bKash, go to a partner branch or agent with the receiver's bKash number and registered name and hand over the cash; up to Tk 2.5 lakh per transfer, as often as you like <sup>[N118](#n118)</sup>. Banks in Bangladesh credit remittances within 3 days at most <sup>[182](#o182)</sup>.
+5. <a id="send-through-a-bank-or-licensed-exchange-house-never-hundi-item-5"></a>**The family collects.** bKash money can be cashed out at BRAC Bank, City Bank and Q-Cash ATM booths for Tk 7 per thousand <sup>[N118](#n118)</sup>.
 
 > **Need to know**
-> - Does money used to buy Wage Earner Development Bonds, freelancing income, gifts, trade payments or donations get the 2.5% incentive, when a bank's 2025 guide says not <sup>[N120](#n120)</sup>?
+> - Does money used to buy Wage Earner Development Bonds, freelancing income, gifts, trade payments or donations get the 2.5% incentive, when a bank's 2025 guide says not <sup>[N121](#n121)</sup>?
 > - What does a hundi dealer in Oman pay per rial against the exchange houses' rate in 2026, and how do the "unlicensed apps" police arrest people for work?
 
 **If something goes wrong:**
-- bKash helpline: 16247, or +88-02-55663001 from a country not listed <sup>[N117](#n117)</sup>.
+- bKash helpline: 16247, or +88-02-55663001 from a country not listed <sup>[N118](#n118)</sup>.
 - Royal Oman Police (ROP) emergency line: 9999 <sup>[15](#o15)</sup>.
 
 <a id="money-from-oman-by-year"></a>
@@ -2548,17 +2550,17 @@ You'll need <sup>[190 (2024)](#o190)</sup>:
 
 ## 17 Going home without valid papers
 
-A Bangladeshi in Oman without a valid passport goes home on a Travel Permit (an "outpass", a one-way document home) from the Bangladesh Embassy in Muscat, whose Expatriate Service Cell handles out passes alongside body repatriation, legal help, accidents and illness <sup>[N121 (2020)](#n121), [13](#o13), [12](#o12)</sup>.
+A Bangladeshi in Oman without a valid passport goes home on a Travel Permit (an "outpass", a one-way document home) from the Bangladesh Embassy in Muscat, whose Expatriate Service Cell handles out passes alongside body repatriation, legal help, accidents and illness <sup>[N122 (2020)](#n122), [13](#o13), [12](#o12)</sup>.
 
 <a id="what-staying-on-costs-you"></a>
 
 ### 17.1 What staying on costs you
 
 - **Overstay fine.** ROP charges RO 20 a day on an expired residence visa and RO 10 a day on an expired visit visa, paid on departure <sup>[118](#o118)</sup>. ROP collects it once you are more than 30 days past the expiry of a residence visa, or more than 24 hours past a visit visa <sup>[117](#o117)</sup>.
-- **Criminal penalty.** Failing without an acceptable excuse to apply to renew your residence in time carries 7 days to 3 months in jail, a fine of RO 10 to 500, or both <sup>[N95 (2021)](#n95)</sup>. You must apply to renew 15 days before the residence expires, and renewal can be refused without reasons <sup>[N95 (2021)](#n95)</sup>. Not leaving after being told your renewal was refused carries 1 month to 3 years and RO 100 to 500 <sup>[N95 (2021)](#n95)</sup>. For the late-renewal offence and the others in articles 42 to 45 of the Foreigners' Residence Law, the Inspector General of Police and Customs may drop the case if you pay a settlement of no more than half the maximum fine <sup>[N95 (2021)](#n95)</sup>.
+- **Criminal penalty.** Failing without an acceptable excuse to apply to renew your residence in time carries 7 days to 3 months in jail, a fine of RO 10 to 500, or both <sup>[N96 (2021)](#n96)</sup>. You must apply to renew 15 days before the residence expires, and renewal can be refused without reasons <sup>[N96 (2021)](#n96)</sup>. Not leaving after being told your renewal was refused carries 1 month to 3 years and RO 100 to 500 <sup>[N96 (2021)](#n96)</sup>. For the late-renewal offence and the others in articles 42 to 45 of the Foreigners' Residence Law, the Inspector General of Police and Customs may drop the case if you pay a settlement of no more than half the maximum fine <sup>[N96 (2021)](#n96)</sup>.
 - **Your employer's fines.** The employer pays the Ministry of Labour RO 10 a month for a late work-permit renewal, and RO 15 (an individual employer) or RO 20 (a company) a month for not correcting a worker's status, each capped at RO 500 per worker <sup>[N61](#n61), [114](#o114)</sup>. The status-correction fine runs until the worker leaves, is transferred, is reported absent, his death is registered or his visa changed <sup>[N61](#n61)</sup>. No fines run while a complaint for his dues, filed after the contract ended, awaits final judgment, while his passport is held by a government body or his embassy, or while he is in prison under a sentence <sup>[N61](#n61), [114](#o114)</sup>.
-- **Lost passport.** Report it at once to the nearest police station, and go to the competent authority yourself or through your sponsor within 24 hours; your residence ends if no replacement is shown within three months <sup>[N95 (2021)](#n95)</sup>.
-- **Kept from leaving.** A foreigner under an enforceable judgment, an arrest order or a court travel ban cannot leave until it is settled, and a creditor holding a court judgment can ask for a travel ban until the debt is paid <sup>[N95 (2021)](#n95)</sup>.
+- **Lost passport.** Report it at once to the nearest police station, and go to the competent authority yourself or through your sponsor within 24 hours; your residence ends if no replacement is shown within three months <sup>[N96 (2021)](#n96)</sup>.
+- **Kept from leaving.** A foreigner under an enforceable judgment, an arrest order or a court travel ban cannot leave until it is settled, and a creditor holding a court judgment can ask for a travel ban until the debt is paid <sup>[N96 (2021)](#n96)</sup>.
 
 > **Need to know**
 > - Is the RO 20 a day on an expired residence visa capped, and how does it relate to ROP's RO 50 fine for a late residence-permit renewal <sup>[127](#o127)</sup>?
@@ -2568,11 +2570,11 @@ A Bangladeshi in Oman without a valid passport goes home on a Travel Permit (an 
 
 ### 17.2 Amnesties and grace periods
 
-The Ministry of Labour's last grace period ran from 1 February 2025 and let people renew labour cards, cancel absconding ("work abandonment") reports, transfer workers' services and settle repatriation-ticket costs without penalties <sup>[N122](#n122)</sup>. It waived fines and debts worth more than RO 60 million, including fines on labour cards expired and unused for over seven years and repatriation-ticket debts from 2017 and earlier <sup>[N122](#n122)</sup>. Applications went through the Ministry of Labour's website and its approved service channels <sup>[N122](#n122)</sup>. In the 2020 window, workers registered on the Ministry's website or at the nearest Sanad office (licensed government-services counters) <sup>[N121 (2020)](#n121)</sup>. Fines were waived only on condition of renewing the work permit and paying the next period's fees, cancelling the worker's service, transferring services, or paying the worker's repatriation ticket <sup>[N123](#n123)</sup>. ROP ran a matching window: residents could renew residence or transfer employment without penalties for expired entry or residence permits, after Ministry of Labour verification, and those leaving Oman for good were exempted from fines on expired non-work visas <sup>[N124](#n124)</sup>. The deadline, first 31 July 2025, was extended to 31 December 2025 as an "additional and final" grace period, with legal and administrative consequences promised after it <sup>[N125](#n125), [N124](#n124)</sup>. No requests after December 2025 were to be considered <sup>[N123](#n123), [N84](#n84)</sup>. The same initiative cancelled work cards inactive for more than 10 years with no service requests <sup>[N123](#n123)</sup>. In February 2026 Oman's labour minister said about RO 100 million in labour fines had been waived during 2025 <sup>[N126](#n126)</sup>. In January 2026 Bangladesh's expatriates' welfare adviser praised Oman's move to regularise undocumented Bangladeshis without fines <sup>[N10](#n10)</sup>.
+The Ministry of Labour's last grace period ran from 1 February 2025 and let people renew labour cards, cancel absconding ("work abandonment") reports, transfer workers' services and settle repatriation-ticket costs without penalties <sup>[N123](#n123)</sup>. It waived fines and debts worth more than RO 60 million, including fines on labour cards expired and unused for over seven years and repatriation-ticket debts from 2017 and earlier <sup>[N123](#n123)</sup>. Applications went through the Ministry of Labour's website and its approved service channels <sup>[N123](#n123)</sup>. In the 2020 window, workers registered on the Ministry's website or at the nearest Sanad office (licensed government-services counters) <sup>[N122 (2020)](#n122)</sup>. Fines were waived only on condition of renewing the work permit and paying the next period's fees, cancelling the worker's service, transferring services, or paying the worker's repatriation ticket <sup>[N124](#n124)</sup>. ROP ran a matching window: residents could renew residence or transfer employment without penalties for expired entry or residence permits, after Ministry of Labour verification, and those leaving Oman for good were exempted from fines on expired non-work visas <sup>[N125](#n125)</sup>. The deadline, first 31 July 2025, was extended to 31 December 2025 as an "additional and final" grace period, with legal and administrative consequences promised after it <sup>[N126](#n126), [N125](#n125)</sup>. No requests after December 2025 were to be considered <sup>[N124](#n124), [N85](#n85)</sup>. The same initiative cancelled work cards inactive for more than 10 years with no service requests <sup>[N124](#n124)</sup>. In February 2026 Oman's labour minister said about RO 100 million in labour fines had been waived during 2025 <sup>[N127](#n127)</sup>. In January 2026 Bangladesh's expatriates' welfare adviser praised Oman's move to regularise undocumented Bangladeshis without fines <sup>[N10](#n10)</sup>.
 
-During the 2025 window, the Embassy planned a consular tour to Salalah for priority passport enrolment, with sign-up through an online form and a published serial list <sup>[N127](#n127)</sup>.
+During the 2025 window, the Embassy planned a consular tour to Salalah for priority passport enrolment, with sign-up through an online form and a published serial list <sup>[N128](#n128)</sup>.
 
-Fake amnesty news circulates: a Bangla news site on 16 September 2026 ran an "Oman" amnesty with a 1 October deadline whose text in fact describes ASEZA, the authority of Jordan's Aqaba zone, and people leaving Jordan <sup>[N128](#n128)</sup>.
+Fake amnesty news circulates: a Bangla news site on 16 September 2026 ran an "Oman" amnesty with a 1 October deadline whose text in fact describes ASEZA, the authority of Jordan's Aqaba zone, and people leaving Jordan <sup>[N129](#n129)</sup>.
 
 > **Need to know**
 > - Has the Ministry of Labour or ROP opened, or signalled, any new grace period or fines waiver since 31 December 2025?
@@ -2592,11 +2594,11 @@ A close relative in Bangladesh can ask the Ministry of Expatriates' Welfare to h
 
 ### 17.4 Step 1: Get a passport or Travel Permit
 
-In the 2020 exit window, the Embassy said a worker with a valid passport needed no Travel Permit, and one with an expired passport could renew it at the Embassy instead <sup>[N121 (2020)](#n121)</sup>. A labourer's new 48-page, 5-year passport at the Embassy costs RO 12.700, or RO 19.100 urgent <sup>[179](#o179)</sup>.
+In the 2020 exit window, the Embassy said a worker with a valid passport needed no Travel Permit, and one with an expired passport could renew it at the Embassy instead <sup>[N122 (2020)](#n122)</sup>. A labourer's new 48-page, 5-year passport at the Embassy costs RO 12.700, or RO 19.100 urgent <sup>[179](#o179)</sup>.
 
 1. <a id="step-1-get-a-passport-or-travel-permit-item-1"></a>**Book.** Every Embassy service is booked: pay any fee first at Bank Muscat, then fill in the online form (forms.gle/CYHtStaaKWC1afwN6, also through amardutabashmuscat.org) and come on the schedule and serial number the Embassy publishes <sup>[86](#o86), [168](#o168)</sup>.
 2. <a id="step-1-get-a-passport-or-travel-permit-item-2"></a>**Pay by bank, never cash.** Since 1 December 2025 the Embassy takes no cash <sup>[86](#o86)</sup>. Pay at any Bank Muscat branch or by mobile app into the account for the service, writing the main part of your name and your passport number or OID (Omani resident card number) in the reference, and keep the yellow receipt <sup>[86](#o86), [169](#o169)</sup>. A wrong account or wrong amount causes serious trouble <sup>[86](#o86)</sup>.
-3. <a id="step-1-get-a-passport-or-travel-permit-item-3"></a>**Fill in the Travel Permit form** and submit it at the Embassy; collect the permit on the date given (the 2020 procedure) <sup>[N121 (2020)](#n121)</sup>. In 2020 the Embassy said the Travel Permit service was completely free and warned against paying any middleman or broker <sup>[N121 (2020)](#n121)</sup>.
+3. <a id="step-1-get-a-passport-or-travel-permit-item-3"></a>**Fill in the Travel Permit form** and submit it at the Embassy; collect the permit on the date given (the 2020 procedure) <sup>[N122 (2020)](#n122)</sup>. In 2020 the Embassy said the Travel Permit service was completely free and warned against paying any middleman or broker <sup>[N122 (2020)](#n122)</sup>.
 
 > **Need to know**
 > - What is the Travel Permit fee now, when the Embassy's fee lists of March and June 2026 give none <sup>[169](#o169), [179](#o179)</sup>?
@@ -2610,9 +2612,9 @@ In the 2020 exit window, the Embassy said a worker with a valid passport needed 
 
 ### 17.5 Step 2: Pay the fines and fly
 
-1. <a id="step-2-pay-the-fines-and-fly-item-1"></a>**Settle the work permit with the Ministry of Labour.** In the 2025 window, work-card fines were waived only if the permit was renewed with the next period's fees, the worker's service was cancelled or transferred, or his repatriation ticket was paid <sup>[N123](#n123)</sup>; outside a window, the employer's late fines stand ([What staying on costs you](#what-staying-on-costs-you)) <sup>[N61](#n61)</sup>.
+1. <a id="step-2-pay-the-fines-and-fly-item-1"></a>**Settle the work permit with the Ministry of Labour.** In the 2025 window, work-card fines were waived only if the permit was renewed with the next period's fees, the worker's service was cancelled or transferred, or his repatriation ticket was paid <sup>[N124](#n124)</sup>; outside a window, the employer's late fines stand ([What staying on costs you](#what-staying-on-costs-you)) <sup>[N61](#n61)</sup>.
 2. <a id="step-2-pay-the-fines-and-fly-item-2"></a>**Pay the ROP exit fine online** before the airport: fill in ROP's Online Exit Penalty Payment form, pay online, print the receipt and show it at the exit desk; the payment is not refunded, and ROP can reject the form without giving reasons <sup>[117](#o117)</sup>.
-3. <a id="step-2-pay-the-fines-and-fly-item-3"></a>**Fly.** In the 2020 exit scheme, leavers reported to the Ministry of Labour counter at Muscat International Airport 7 hours before the flight with the ticket and the passport or Embassy-signed Travel Permit <sup>[N121 (2020)](#n121)</sup>.
+3. <a id="step-2-pay-the-fines-and-fly-item-3"></a>**Fly.** In the 2020 exit scheme, leavers reported to the Ministry of Labour counter at Muscat International Airport 7 hours before the flight with the ticket and the passport or Embassy-signed Travel Permit <sup>[N122 (2020)](#n122)</sup>.
 4. <a id="step-2-pay-the-fines-and-fly-item-4"></a>**The ticket.** At the end of a contract, the employer must send the worker home within 60 days <sup>[20](#o20)</sup>; if the worker refuses to go, the Ministry sends him at its own cost and recovers it from the employer <sup>[N41 (2023)](#n41)</sup>. A worker who sues for his dues may stay in Oman until the case is decided <sup>[N41 (2023)](#n41)</sup>.
 
 > **Need to know**
@@ -2622,7 +2624,7 @@ In the 2020 exit window, the Embassy said a worker with a valid passport needed 
 
 ### 17.6 If you are detained
 
-A foreigner ordered deported is told to leave by his own means within the time in the order; if he does not, he is removed by force and can be held for up to two weeks to carry it out <sup>[N95 (2021)](#n95)</sup>. If he has affairs to settle, he gets one month, renewable, against a personal guarantee <sup>[N95 (2021)](#n95)</sup>. A foreigner who entered illegally is removed at his own cost or the cost of whoever brought him in or employed him <sup>[N95 (2021)](#n95)</sup>, and a worker employed without authorisation is deported at the employing party's expense <sup>[20](#o20)</sup>. A court can order deportation for any offence under the residence law <sup>[N95 (2021)](#n95)</sup>.
+A foreigner ordered deported is told to leave by his own means within the time in the order; if he does not, he is removed by force and can be held for up to two weeks to carry it out <sup>[N96 (2021)](#n96)</sup>. If he has affairs to settle, he gets one month, renewable, against a personal guarantee <sup>[N96 (2021)](#n96)</sup>. A foreigner who entered illegally is removed at his own cost or the cost of whoever brought him in or employed him <sup>[N96 (2021)](#n96)</sup>, and a worker employed without authorisation is deported at the employing party's expense <sup>[20](#o20)</sup>. A court can order deportation for any offence under the residence law <sup>[N96 (2021)](#n96)</sup>.
 
 > **Need to know**
 > - Where are Oman's deportation holding centres, can the Embassy visit them, and how long do Bangladeshis wait there in 2026?
@@ -2631,7 +2633,7 @@ A foreigner ordered deported is told to leave by his own means within the time i
 
 ### 17.7 Bans after you leave
 
-A foreigner who was deported can be given an entry visa only after two years, and then only with the special permission of the Inspector General of Police and Customs <sup>[N95 (2021)](#n95)</sup>. Anyone removed or deported is put on the list of people not wanted in Oman <sup>[N95 (2021)](#n95)</sup>. A worker caught working without authorisation is deported and barred from entering Oman <sup>[20](#o20)</sup>.
+A foreigner who was deported can be given an entry visa only after two years, and then only with the special permission of the Inspector General of Police and Customs <sup>[N96 (2021)](#n96)</sup>. Anyone removed or deported is put on the list of people not wanted in Oman <sup>[N96 (2021)](#n96)</sup>. A worker caught working without authorisation is deported and barred from entering Oman <sup>[20](#o20)</sup>.
 
 > **Need to know**
 > - Does a worker who pays his overstay fine and leaves on his own, without a deportation order, face any ban on coming back?
@@ -2642,7 +2644,7 @@ A foreigner who was deported can be given an entry visa only after two years, an
 
 WEWB pays grants and helps with the migrant insurance for workers who left with BMET clearance or joined the Board <sup>[193](#o193), [98 (2024)](#o98)</sup>. The Embassy's Expatriate Service Cell handles body repatriation, legal help, accidents and illness <sup>[13](#o13)</sup>. Bangladesh's labour wings recovered Tk 127.6 crore (1 crore is Tk 10 million) in 1,852 cases of death compensation, wages and benefits in 2023-24 <sup>[97 (2024)](#o97)</sup>.
 
-Of 17,871 bodies of migrant workers brought home from July 2016 to June 2022, 1,893 came from Oman, against 5,666 from Saudi Arabia and 1,913 from the UAE <sup>[N129](#n129)</sup>. For comparison, 387 Indian nationals died in Oman in 2024 <sup>[32 (2024)](#o32)</sup>. From all countries, a record 5,038 bodies came home in 2025, after 4,813 in 2024 <sup>[N130](#n130), [N129](#n129)</sup>, and 4,060 from January to September 2026, more than 14 a day <sup>[N131](#n131)</sup>. In the first nine months of 2026, 66% came with "natural death" written as the cause <sup>[N131](#n131)</sup>. A regular worker's body comes home roughly on time, but an irregular worker's takes much longer <sup>[N131](#n131)</sup>.
+Of 17,871 bodies of migrant workers brought home from July 2016 to June 2022, 1,893 came from Oman, against 5,666 from Saudi Arabia and 1,913 from the UAE <sup>[N130](#n130)</sup>. For comparison, 387 Indian nationals died in Oman in 2024 <sup>[32 (2024)](#o32)</sup>. From all countries, a record 5,038 bodies came home in 2025, after 4,813 in 2024 <sup>[N131](#n131), [N130](#n130)</sup>, and 4,060 from January to September 2026, more than 14 a day <sup>[N132](#n132)</sup>. In the first nine months of 2026, 66% came with "natural death" written as the cause <sup>[N132](#n132)</sup>. A regular worker's body comes home roughly on time, but an irregular worker's takes much longer <sup>[N132](#n132)</sup>.
 
 > **Need to know**
 > - How many Bangladeshi workers died in Oman each year from 2023 to 2026, and of what causes?
@@ -2693,7 +2695,7 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
    > - What does air freight of a body from Muscat or Salalah to Dhaka or Sylhet cost in 2026, and who pays it in practice for a worker whose sponsor has disappeared?
 
 6. <a id="if-a-worker-dies-item-6"></a>**Burial in Oman instead.** The family must give a no-objection letter for local burial <sup>[198](#o198)</sup>. WEWB takes the family's choice (body home or burial in Oman) to the mission and follows the case until the body arrives, free <sup>[200](#o200), [201](#o201)</sup>.
-7. <a id="if-a-worker-dies-item-7"></a>**The family in Bangladesh can ask for help.** The family has to apply; if the worker left with BMET clearance or joined the Board through the mission, the Board pays to bring the body home, and if not, the family can still apply and the Board passes it to the Ministry, which pays from a yearly budget <sup>[N131](#n131)</sup>. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status (passport, work permit, smart card or foreign ID) and the death certificate; free, 7 working days <sup>[144](#o144)</sup>. Probash-Bondhu: 16135, +8809610102030 from abroad <sup>[11](#o11)</sup>.
+7. <a id="if-a-worker-dies-item-7"></a>**The family in Bangladesh can ask for help.** The family has to apply; if the worker left with BMET clearance or joined the Board through the mission, the Board pays to bring the body home, and if not, the family can still apply and the Board passes it to the Ministry, which pays from a yearly budget <sup>[N132](#n132)</sup>. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status (passport, work permit, smart card or foreign ID) and the death certificate; free, 7 working days <sup>[144](#o144)</sup>. Probash-Bondhu: 16135, +8809610102030 from abroad <sup>[11](#o11)</sup>.
 8. <a id="if-a-worker-dies-item-8"></a>**At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free and at once, collectable within 3 months <sup>[202](#o202), [203](#o203)</sup>. The Board's ambulance from Dhaka and Chattogram airports is available on request <sup>[195](#o195)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[196](#o196)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. You'll need <sup>[203](#o203), [202](#o202), [7](#o7)</sup>:
    - The deceased's passport copy.
    - A heirship certificate from the local chairman or commissioner.
@@ -2714,7 +2716,7 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 
     > **Need to know**
     > - What are JBC's official claim form, document list and exclusions <sup>[98 (2024)](#o98)</sup>?
-    > - Must the family apply for the death payment, or does it reach the worker's bank account without an application, as a 2024 news report says <sup>[N132 (2024)](#n132)</sup>?
+    > - Must the family apply for the death payment, or does it reach the worker's bank account without an application, as a 2024 news report says <sup>[N133 (2024)](#n133)</sup>?
 
 11. <a id="if-a-worker-dies-item-11"></a>**Money owed in Oman.** For a road accident there is no post-mortem, and compensation or blood money (diya, paid under Islamic law) is pursued through lawyers, for which the family sends an original power of attorney and a legal-heir certificate <sup>[198](#o198)</sup>. WEWB's legal cell helps the heirs prepare the power of attorney; the family gives a family-members certificate, a Tk 400 non-judicial stamp undertaking, a bank statement with routing number and 2 colour photos of each heir <sup>[205](#o205)</sup>. The Embassy authenticates a power of attorney for RO 3.900 for the first 5 pages <sup>[169](#o169)</sup>. The next of kin can also apply to the Ministry at aswelfare@probashi.gov.bd with proof of status, employer details and amounts owed; free; the Ministry writes to the mission and WEWB within 7 working days <sup>[144](#o144)</sup>.
 
@@ -2725,11 +2727,11 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 
 #### 18.3.1 Cases
 
-- **Salalah, February 2024.** Md Babul (30), of Sonagazi, Feni, a supervisor at a company for eight years and due home on 22 February, was killed when another vehicle hit the private car taking him to work; others with him were injured <sup>[N133 (2024)](#n133)</sup>. His uncle said the family did not know how to bring the body home and hoped for government help <sup>[N133 (2024)](#n133)</sup>.
-- **Muscat, April 2025.** Sabul Mia (39), of Biswanath, Sylhet, about nine years abroad, was one of four men driving to work when, his relatives said, the driver fell asleep and the vehicle crashed in the Amla-Ibri area, killing three on the spot <sup>[N134](#n134)</sup>. The family heard through a man from their area living in Oman; the body was in a hospital morgue while they arranged to bring it home <sup>[N134](#n134)</sup>.
-- **Duqm, October 2025.** Seven fishermen from Sandwip, Chattogram, who worked on fishing boats, died on 8 October when the vehicle taking them home after days at sea collided head-on with another vehicle in the Sidra area, relatives said; Duqm police investigated <sup>[N135](#n135), [N136](#n136)</sup>. The bodies reached Chattogram's Shah Amanat airport on a Biman flight on 18 October, and the Sandwip upazila (sub-district) administration held a joint funeral prayer <sup>[N136](#n136)</sup>.
-- **Salalah, January 2026.** On 9 January the wife, son and son-in-law of Md Shafiul Alam, of Fatikchhari, Chattogram, a Bangladeshi in business in Oman whose family had long lived there, were killed when their car hit a camel and overturned on the way back from visiting a shrine; a woman and a child were in hospital in critical condition <sup>[N137](#n137)</sup>.
-- **Muladdah, May 2026.** Four brothers from Rangunia, Chattogram, died in their car; Royal Oman Police investigated, and Prothom Alo reported carbon monoxide from the AC exhaust while the engine ran, and that ROP warned people not to sleep in closed cars <sup>[N138](#n138)</sup>. Relatives said they were driving back from shopping, phoned that they could not breathe and were going to hospital, and were found dead in the car in front of a hospital <sup>[N36](#n36)</sup>. Leaders of the Chattogram Samity Oman (a district association of Bangladeshis in Oman) said the four had set out from Barka for Muladdah in the evening; after 8 pm one sent a relative a voice message and their location saying they could not get out of the car and had foam at the nose and mouth; local people found them unconscious in a car parked in front of a clinic and called the police <sup>[N139](#n139)</sup>. The association and the Embassy worked to bring the bodies home, and the Rangunia upazila administration helped <sup>[N138](#n138), [N36](#n36)</sup>. The association's president said the relatives and the association would pay to send the bodies home, because the Oman government would not bear the cost of a death that was not a road accident <sup>[N139](#n139)</sup>.
+- **Salalah, February 2024.** Md Babul (30), of Sonagazi, Feni, a supervisor at a company for eight years and due home on 22 February, was killed when another vehicle hit the private car taking him to work; others with him were injured <sup>[N134 (2024)](#n134)</sup>. His uncle said the family did not know how to bring the body home and hoped for government help <sup>[N134 (2024)](#n134)</sup>.
+- **Muscat, April 2025.** Sabul Mia (39), of Biswanath, Sylhet, about nine years abroad, was one of four men driving to work when, his relatives said, the driver fell asleep and the vehicle crashed in the Amla-Ibri area, killing three on the spot <sup>[N135](#n135)</sup>. The family heard through a man from their area living in Oman; the body was in a hospital morgue while they arranged to bring it home <sup>[N135](#n135)</sup>.
+- **Duqm, October 2025.** Seven fishermen from Sandwip, Chattogram, who worked on fishing boats, died on 8 October when the vehicle taking them home after days at sea collided head-on with another vehicle in the Sidra area, relatives said; Duqm police investigated <sup>[N136](#n136), [N137](#n137)</sup>. The bodies reached Chattogram's Shah Amanat airport on a Biman flight on 18 October, and the Sandwip upazila (sub-district) administration held a joint funeral prayer <sup>[N137](#n137)</sup>.
+- **Salalah, January 2026.** On 9 January the wife, son and son-in-law of Md Shafiul Alam, of Fatikchhari, Chattogram, a Bangladeshi in business in Oman whose family had long lived there, were killed when their car hit a camel and overturned on the way back from visiting a shrine; a woman and a child were in hospital in critical condition <sup>[N138](#n138)</sup>.
+- **Muladdah, May 2026.** Four brothers from Rangunia, Chattogram, died in their car; Royal Oman Police investigated, and Prothom Alo reported carbon monoxide from the AC exhaust while the engine ran, and that ROP warned people not to sleep in closed cars <sup>[N139](#n139)</sup>. Relatives said they were driving back from shopping, phoned that they could not breathe and were going to hospital, and were found dead in the car in front of a hospital <sup>[N36](#n36)</sup>. Leaders of the Chattogram Samity Oman (a district association of Bangladeshis in Oman) said the four had set out from Barka for Muladdah in the evening; after 8 pm one sent a relative a voice message and their location saying they could not get out of the car and had foam at the nose and mouth; local people found them unconscious in a car parked in front of a clinic and called the police <sup>[N140](#n140)</sup>. The association and the Embassy worked to bring the bodies home, and the Rangunia upazila administration helped <sup>[N139](#n139), [N36](#n36)</sup>. The association's president said the relatives and the association would pay to send the bodies home, because the Oman government would not bear the cost of a death that was not a road accident <sup>[N140](#n140)</sup>.
 
 <a id="if-you-lose-the-job"></a>
 
@@ -2819,7 +2821,7 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 
 ### 19.2 Support after return
 
-1. <a id="support-after-return-item-1"></a>**PKB rehabilitation loan.** Returnees starting a project can borrow up to Tk 50 lakh from PKB (Probashi Kallyan Bank, the state bank for migrants): up to Tk 3 lakh without collateral, Tk 3-5 lakh with collateral, above Tk 5 lakh against a registered mortgage; up to 10 years at 9% simple interest; decided within 15 working days <sup>[213](#o213)</sup>. Fees: 0.50% processing and 0.50% documentation, each at most Tk 15,000; no service charge <sup>[213](#o213)</sup>. In 2021 only about 2% of pandemic returnees got PKB's special reintegration loan; a study blamed lack of staff, poor promotion and a short grace period <sup>[N140 (2021)](#n140)</sup>, and a returnee said its many conditions put him off <sup>[N140 (2021)](#n140)</sup>.
+1. <a id="support-after-return-item-1"></a>**PKB rehabilitation loan.** Returnees starting a project can borrow up to Tk 50 lakh from PKB (Probashi Kallyan Bank, the state bank for migrants): up to Tk 3 lakh without collateral, Tk 3-5 lakh with collateral, above Tk 5 lakh against a registered mortgage; up to 10 years at 9% simple interest; decided within 15 working days <sup>[213](#o213)</sup>. Fees: 0.50% processing and 0.50% documentation, each at most Tk 15,000; no service charge <sup>[213](#o213)</sup>. In 2021 only about 2% of pandemic returnees got PKB's special reintegration loan; a study blamed lack of staff, poor promotion and a short grace period <sup>[N141 (2021)](#n141)</sup>, and a returnee said its many conditions put him off <sup>[N141 (2021)](#n141)</sup>.
 
    **You'll need** <sup>[213](#o213)</sup>:
    - The bank's free application form, at the branch in the project area.
@@ -2897,7 +2899,7 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 - **Wage Earners' Centre, Dhaka:** 01310 350555, 01754 715720 <sup>[207](#o207)</sup>.
 - **Shahjalal airport customs emergency:** +88 01319-056591 <sup>[210](#o210)</sup>.
 - **National Pension Authority:** 16131, +88 09610 900800, support@upension.gov.bd <sup>[189](#o189)</sup>.
-- **bKash:** 16247, or +88-02-55663001 from abroad <sup>[N117](#n117)</sup>.
+- **bKash:** 16247, or +88-02-55663001 from abroad <sup>[N118](#n118)</sup>.
 
 <a id="references"></a>
 
@@ -3217,61 +3219,62 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n80"></a>N80. Ministry of Justice and Legal Affairs text (via Qanoon.om), 11 Jan 2018. [Penal Code, Royal Decree 7/2018](https://qanoon.om/p/2018/rd2018007/). Accessed 10 Nov 2026. Possibly outdated.
 - <a id="n81"></a>N81. Oman Observer, 18 Aug 2026. [Expat arrested for illegal remittance service](https://www.omanobserver.om/article/1194667/oman/rop/expat-arrested-for-illegal-remittance-service). Accessed 10 Nov 2026.
 - <a id="n82"></a>N82. Mohammad Rony Miah (YouTube), 23 Sep 2026. [ওমানে পতাকা বল্ক কিভাবে চেক করবেন /How to Oman Resident card block check / Mohammad Rony Miah / oman](https://www.youtube.com/watch?v=74nfLuhrAzA). Accessed 17 Dec 2026.
-- <a id="n83"></a>N83. Gulf Labour Markets and Migration (GLMM), Gulf Research Center, 12 Sep 2018. [Oman: Ministerial Decision No. 270/2018 issuing the regulations for reporting absconding non-Omani workers](https://gulfmigration.grc.net/oman-ministerial-decision-no-270-2018issuing-the-regulations-for-reporting-absconding-non-omani-workers/). Accessed 18 Dec 2026. Possibly outdated.
-- <a id="n84"></a>N84. Oman Observer, Jul 2025. [Labour status correction grace period extended till December 31](https://www.omanobserver.om/article/1174158/oman/labour/labour-status-correction-grace-period-extended-till-december-31). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n85"></a>N85. Embassy of India, Muscat, 9 Nov 2026. [Labour Complaints (Community Welfare Wing)](https://www.indemb-oman.gov.in/page/labour-complaints/). Accessed 10 Nov 2026.
-- <a id="n86"></a>N86. DLA Piper, 29 Oct 2025. [Switching jobs eased for expats without registered employment](https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2025/switching-jobs-eased-for-expats-without-registered-employment). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n87"></a>N87. Times of Oman, 15 Feb 2023. [Minimum salary needed to bring expat families slashed](https://timesofoman.com/article/127017-minimum-salary-needed-to-bring-expat-families-slashed). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n88"></a>N88. New Age, 25 Oct 2016. [Tk 18,000 fixed as minimum wage](https://www.newagebd.net/print/article/1415). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n89"></a>N89. Prothom Alo English, Jan 2023. [Anatomy of overseas employment and remittance in 2022](https://en.prothomalo.com/bangladesh/mhegatw36a). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n90"></a>N90. Embassy of India, Muscat, 9 Nov 2026. [Housemaid Recruitment](https://www.indemb-oman.gov.in/page/housemaid-recruitment/). Accessed 9 Nov 2026.
-- <a id="n91"></a>N91. BD24Live, 16 Dec 2016. [ওমানে বাংলাদেশি নতুন নারী গৃহকর্মীর বেতন দ্বিগুণ হচ্ছে (Minimum pay of new Bangladeshi women domestic workers in Oman to double)](https://www.bd24live.com/bangla/article/113240/index.html). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n92"></a>N92. Human Rights Watch, 13 Jul 2016. [Oman: Domestic Workers Trafficked, Trapped](https://www.hrw.org/news/2016/07/13/oman-domestic-workers-trafficked-trapped). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n93"></a>N93. PortuBangla (citing BSS), 8 Sep 2026. [30 labour welfare wings in 27 countries, parliament told (Bangla)](https://portubangla.com/bangladesh-labour-welfare-wings-27-countries/). Accessed 17 Dec 2026.
-- <a id="n94"></a>N94. The Daily Star Bangla, 9 Jun 2021. [সৌদিতে নিপীড়ন, সন্তান নিয়ে দেশে ফিরলেন আরও এক গৃহকর্মী (Abused in Saudi Arabia, another domestic worker returns with her child)](https://bangla.thedailystar.net/%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%96%E0%A6%AC%E0%A6%B0/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%AA%E0%A7%80%E0%A7%9C%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95-%E0%A6%97%E0%A7%83%E0%A6%B9%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80-230073). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n95"></a>N95. Qanoon.om (consolidated text of Royal Decree 16/95, amended to RD 60/2021), 2021. [قانون إقامة الأجانب (معدل) (Foreigners' Residence Law, consolidated)](https://qanoon.om/p/1995/l1995016/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n96"></a>N96. Middle East College, Muscat. [Student Visa](https://mec.edu.om/en/student-visa/). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n97"></a>N97. National University of Science and Technology, Oman, 17 Dec 2024. [FAQs for International Students](https://nu.edu.om/faqs-for-international-students/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n98"></a>N98. Muscat College, 3 Nov 2021. [Student Visa](https://muscatcollege.edu.om/student-visa/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n99"></a>N99. VisaBangla (guide site), 4 Jul 2026. [ওমানের ভিসা পরিস্থিতি ২০২৬ (Oman visa situation 2026)](https://www.visabangla.com/news/oman-visa-status-2026.html). Accessed 9 Nov 2026.
-- <a id="n100"></a>N100. Royal Oman Police (via Qanoon.om), 15 Jan 2019. [Decision 35/2019 amending the Executive Regulation of the Foreigners' Residence Law](https://qanoon.om/p/2019/rop20190035/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n101"></a>N101. Oman Observer, 31 Aug 2025. [Oman launches 10-year Golden Residency](https://www.omanobserver.om/article/1175841/business/economy/oman-launches-10-year-golden-residency). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n102"></a>N102. Prothom Alo, 24 Nov 2025. [বাংলাদেশ স্কুল মাসকাট বাংলাদেশিদের প্রত্যাশা পূরণ করুক](https://www.prothomalo.com/education/campus/l56j2cq6z1). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n103"></a>N103. Royal Oman Police (via Qanoon.om), 21 Oct 2021. [Decision 234/2021 amending the Executive Regulation of the Foreigners' Residence Law](https://qanoon.om/p/2021/rop20210234/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n104"></a>N104. Royal Oman Police (via Qanoon.om), 31 May 2020. [Decision 157/2020 amending the Executive Regulation of the Foreigners' Residence Law](https://qanoon.om/p/2020/rop20200157/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n105"></a>N105. Ministry of Justice and Legal Affairs text (via Qanoon.om), 4 Oct 1999. [Civil Status Law, Royal Decree 66/99](https://qanoon.om/p/1999/rd1999066/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n106"></a>N106. Royal Oman Police (via Qanoon.om), 21 Jun 2026. [Decision 87/2026 amending the Executive Regulation of the Foreigners' Residence Law](https://qanoon.om/p/2026/rop20260087/). Accessed 9 Nov 2026.
-- <a id="n107"></a>N107. Migrate World (Golden Residency programme operator). [Oman Golden Visa (omangoldenvisa.com)](https://www.omangoldenvisa.com/). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n108"></a>N108. Deloitte Middle East, 4 Sep 2025. [Introduction of a Golden Visa Program for Investors](https://www.deloitte.com/middle-east/en/services/tax/perspectives/introduction-of-a-golden-visa-program-for-investors.html). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n109"></a>N109. UGlobal, 28 Oct 2026. [Oman: Residency and citizenship by investment programs](https://uglobal.com/immigration/oman/). Accessed 10 Nov 2026.
-- <a id="n110"></a>N110. Fragomen, 8 Nov 2023. [Oman: In-Country Conversion of Visitor to Employment Visa No Longer Possible](https://www.fragomen.com/insights/Oman-in-country-conversion-of-visitor-to-employment-visa-no-longer-possible.html). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n111"></a>N111. Ministry of Justice and Legal Affairs text (via Qanoon.om), 22 Feb 1995. [Foreigners' Residence Law, Royal Decree 16/95](https://qanoon.om/p/1995/rd1995016/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n112"></a>N112. Ministry of Justice and Legal Affairs text (via Qanoon.om), 11 Jan 2021. [Basic Statute of the State, Royal Decree 6/2021](https://qanoon.om/p/2021/rd2021006/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n113"></a>N113. Jagonews24, 21 Aug 2022. [প্রবাসীরা জন্মনিবন্ধন করবেন যেভাবে (How expatriates register a birth)](https://www.jagonews24.com/feature/news/787704). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n114"></a>N114. Migrant-Rights.org, Aug 2020. [Born into uncertainty: migrant women and their newborns (Ali Mohamed)](https://www.mrrors.org/documents/Born-into-Uncertainty-1.pdf). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n115"></a>N115. Ministry of Labour, Oman (Arabic text as published in Official Gazette 1669, via Qanoon), 11 Oct 2026. [Ministerial Decision 390/2026 issuing the Regulation on Recruiting Non-Omani Manpower](https://qanoon.om/p/2026/mol20260390/). Accessed 9 Nov 2026.
-- <a id="n116"></a>N116. KPMG, Jan 2025. [Oman – Ministry of Labour Updates Wage Protection System (GMS Flash Alert 2025-024)](https://kpmg.com/xx/en/our-insights/gms-flash-alert/flash-alert-2025-024.html). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n117"></a>N117. bKash. [Money Transfer Service (Oman partners)](https://www.bkash.com/en/products-services/remittance/money-transfer-service). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n118"></a>N118. Times of Oman, Aug 2026. [Al Buraimi police arrest Asian national over unlicensed money transfers](https://timesofoman.com/article/175749-al-buraimi-police-arrest-asian-national-over-unlicensed-money-transfers). Accessed 10 Nov 2026.
-- <a id="n119"></a>N119. Nagad (Bangladesh Post Office digital financial service). [Remittance](https://nagad.com.bd/en/services/?service=remittance). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n120"></a>N120. Mutual Trust Bank PLC, 14 May 2025. [Government Incentive on Wage Earners' Remittance](https://www.mutualtrustbank.com/government-incentive-on-wage-earners-remittance/). Accessed 8 Nov 2026. Possibly outdated.
-- <a id="n121"></a>N121. AkashJatra, 16 Nov 2020. [Outpass service for leaving Oman will be completely free: Bangladesh Embassy](https://akashjatra.com/%E0%A6%93%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%89%E0%A6%9F%E0%A6%AA%E0%A6%BE%E0%A6%B8-%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE-%E0%A6%A6/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n122"></a>N122. Oman Observer, 8 Jul 2025. [Visa renewal grace period without fines ends on July 31](https://www.omanobserver.om/article/1173150/oman/labour/visa-renewal-grace-period-without-fines-ends-on-july-31). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n123"></a>N123. Oman Observer, 9 Dec 2025. [Deadline nears for status correction of non-Omani workers](https://www.omanobserver.om/article/1180880/oman/labour/deadline-nears-for-status-correction-of-non-omani-workers). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n124"></a>N124. Oman Observer, 6 Nov 2025. [ROP announces final grace period for residents to rectify status](https://www.omanobserver.om/article/1179279/oman/rop/rop-announces-final-grace-period-for-residents-to-rectify-status). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n125"></a>N125. Times of Oman, Jul 2025. [Oman extends labour status correction period until December](https://timesofoman.com/article/160988-oman-extends-labour-status-correction-period-until-december). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n126"></a>N126. Gulf News, 9 Feb 2026. [Oman waives OMR100 million in labour fines](https://gulfnews.com/world/gulf/oman-waives-omr100-million-in-labour-fines-1.500437237). Accessed 10 Nov 2026.
-- <a id="n127"></a>N127. Amader Shomoy, 2 Jun 2025. [Good news for illegal expatriates in Oman: chance to become legal without fines](https://www.amadershomoy.com/migrants/article/149143). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n128"></a>N128. Jago Bangla, 16 Sep 2026. [Big good news for illegal foreign workers in Oman (text describes Jordan's ASEZA scheme)](https://www.jagobangla.com/probas/27604). Accessed 9 Nov 2026.
-- <a id="n129"></a>N129. The Daily Star Bangla, 24 Jan 2025. [Record 4,813 migrant workers' bodies came home last year](https://bangla.thedailystar.net/abroad/news-645726). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n130"></a>N130. Alap, 20 Jul 2026. [Every day 14 migrant workers' bodies come home](https://www.alap.news/nrb/1890/why-bangladeshi-migrant-workers-are-dying-abroad). Accessed 10 Nov 2026.
-- <a id="n131"></a>N131. Prothom Alo, 6 Oct 2026. [প্রবাসী শ্রমিকের মৃত্যু: দিনে গড়ে ১৪টির বেশি মরদেহ এসেছে, কোন দেশে বেশি (migrant worker deaths: more than 14 bodies a day)](https://www.prothomalo.com/bangladesh/1ojrmbhc8u). Accessed 9 Nov 2026.
-- <a id="n132"></a>N132. Prothom Alo, 22 Jan 2024. [প্রবাসে কেবল মৃত্যু হলেই বিমার টাকা সহজে পায় অভিবাসী কর্মী (Migrant workers easily get insurance money only when they die abroad)](https://www.prothomalo.com/bangladesh/e5seget393). Accessed 8 Nov 2026. Possibly outdated.
-- <a id="n133"></a>N133. Prothom Alo, 16 Feb 2024. [সংসারে সচ্ছলতা এনে দিয়ে বাড়িতে ফেরা হলো না ওমানপ্রবাসী বাবলুর](https://www.prothomalo.com/bangladesh/district/vftsujdbde). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n134"></a>N134. Prothom Alo, 4 Apr 2025. [সিলেটের এক প্রবাসী মধ্যপ্রাচ্যে সহকর্মীর হাতে খুন, আরেকজন দুর্ঘটনায় নিহত](https://www.prothomalo.com/bangladesh/district/5rx007z5wi). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n135"></a>N135. Prothom Alo, 8 Oct 2025. [ওমানে সড়ক দুর্ঘটনায় সন্দ্বীপের সাত প্রবাসীর মৃত্যু](https://www.prothomalo.com/bangladesh/district/zioctegr9q). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n136"></a>N136. Prothom Alo, 18 Oct 2025. [ওমানে নিহত সন্দ্বীপের সাত প্রবাসীর লাশ দেশে ফিরল](https://www.prothomalo.com/bangladesh/district/nngijhcwzw). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n137"></a>N137. Prothom Alo, 10 Jan 2026. [ওমানে উটের ধাক্কায় গাড়ি উল্টে বাংলাদেশি এক পরিবারের তিন সদস্য নিহত](https://www.prothomalo.com/bangladesh/district/5peqsmxglq). Accessed 23 Nov 2026.
-- <a id="n138"></a>N138. Prothom Alo, 16 May 2026. [ওমানে গাড়িতে গ্যাসে বাংলাদেশি চার ভাইয়ের মৃত্যু](https://www.prothomalo.com/bangladesh/district/omaane-gaarrite-gyaase-baanlaadeshi-caar-bhaaiyyer-mrtyu). Accessed 23 Nov 2026.
-- <a id="n139"></a>N139. Prothom Alo, 16 May 2026. [বিষাক্ত গ্যাসেই মৃত্যু চার ভাইয়ের, আবদ্ধ গাড়িতে না ঘুমানোর অনুরোধ ওমান পুলিশের](https://www.prothomalo.com/bangladesh/district/htpm118idj). Accessed 23 Nov 2026.
-- <a id="n140"></a>N140. The Business Standard, 2 Jun 2021. [Only 2% returnee migrants received reintegration loan](https://www.tbsnews.net/bangladesh/migration/only-2-returnee-migrants-received-reintegration-loan-254932). Accessed 8 Nov 2026. Possibly outdated.
+- <a id="n83"></a>N83. Voicetak job info (YouTube), 29 Jul 2024. [Oman labour court case | A to Z process | ओमान में लेबर कोर्ट में केस कैसे करें| #labourlaw #oman](https://www.youtube.com/watch?v=RGVricO5WWI). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n84"></a>N84. Gulf Labour Markets and Migration (GLMM), Gulf Research Center, 12 Sep 2018. [Oman: Ministerial Decision No. 270/2018 issuing the regulations for reporting absconding non-Omani workers](https://gulfmigration.grc.net/oman-ministerial-decision-no-270-2018issuing-the-regulations-for-reporting-absconding-non-omani-workers/). Accessed 18 Dec 2026. Possibly outdated.
+- <a id="n85"></a>N85. Oman Observer, Jul 2025. [Labour status correction grace period extended till December 31](https://www.omanobserver.om/article/1174158/oman/labour/labour-status-correction-grace-period-extended-till-december-31). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n86"></a>N86. Embassy of India, Muscat, 9 Nov 2026. [Labour Complaints (Community Welfare Wing)](https://www.indemb-oman.gov.in/page/labour-complaints/). Accessed 10 Nov 2026.
+- <a id="n87"></a>N87. DLA Piper, 29 Oct 2025. [Switching jobs eased for expats without registered employment](https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2025/switching-jobs-eased-for-expats-without-registered-employment). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n88"></a>N88. Times of Oman, 15 Feb 2023. [Minimum salary needed to bring expat families slashed](https://timesofoman.com/article/127017-minimum-salary-needed-to-bring-expat-families-slashed). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n89"></a>N89. New Age, 25 Oct 2016. [Tk 18,000 fixed as minimum wage](https://www.newagebd.net/print/article/1415). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n90"></a>N90. Prothom Alo English, Jan 2023. [Anatomy of overseas employment and remittance in 2022](https://en.prothomalo.com/bangladesh/mhegatw36a). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n91"></a>N91. Embassy of India, Muscat, 9 Nov 2026. [Housemaid Recruitment](https://www.indemb-oman.gov.in/page/housemaid-recruitment/). Accessed 9 Nov 2026.
+- <a id="n92"></a>N92. BD24Live, 16 Dec 2016. [ওমানে বাংলাদেশি নতুন নারী গৃহকর্মীর বেতন দ্বিগুণ হচ্ছে (Minimum pay of new Bangladeshi women domestic workers in Oman to double)](https://www.bd24live.com/bangla/article/113240/index.html). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n93"></a>N93. Human Rights Watch, 13 Jul 2016. [Oman: Domestic Workers Trafficked, Trapped](https://www.hrw.org/news/2016/07/13/oman-domestic-workers-trafficked-trapped). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n94"></a>N94. PortuBangla (citing BSS), 8 Sep 2026. [30 labour welfare wings in 27 countries, parliament told (Bangla)](https://portubangla.com/bangladesh-labour-welfare-wings-27-countries/). Accessed 17 Dec 2026.
+- <a id="n95"></a>N95. The Daily Star Bangla, 9 Jun 2021. [সৌদিতে নিপীড়ন, সন্তান নিয়ে দেশে ফিরলেন আরও এক গৃহকর্মী (Abused in Saudi Arabia, another domestic worker returns with her child)](https://bangla.thedailystar.net/%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%96%E0%A6%AC%E0%A6%B0/%E0%A6%B8%E0%A7%8C%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%AA%E0%A7%80%E0%A7%9C%E0%A6%A8-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AB%E0%A6%BF%E0%A6%B0%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%8F%E0%A6%95-%E0%A6%97%E0%A7%83%E0%A6%B9%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80-230073). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n96"></a>N96. Qanoon.om (consolidated text of Royal Decree 16/95, amended to RD 60/2021), 2021. [قانون إقامة الأجانب (معدل) (Foreigners' Residence Law, consolidated)](https://qanoon.om/p/1995/l1995016/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n97"></a>N97. Middle East College, Muscat. [Student Visa](https://mec.edu.om/en/student-visa/). Accessed 10 Nov 2026. Undated: possibly outdated.
+- <a id="n98"></a>N98. National University of Science and Technology, Oman, 17 Dec 2024. [FAQs for International Students](https://nu.edu.om/faqs-for-international-students/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n99"></a>N99. Muscat College, 3 Nov 2021. [Student Visa](https://muscatcollege.edu.om/student-visa/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n100"></a>N100. VisaBangla (guide site), 4 Jul 2026. [ওমানের ভিসা পরিস্থিতি ২০২৬ (Oman visa situation 2026)](https://www.visabangla.com/news/oman-visa-status-2026.html). Accessed 9 Nov 2026.
+- <a id="n101"></a>N101. Royal Oman Police (via Qanoon.om), 15 Jan 2019. [Decision 35/2019 amending the Executive Regulation of the Foreigners' Residence Law](https://qanoon.om/p/2019/rop20190035/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n102"></a>N102. Oman Observer, 31 Aug 2025. [Oman launches 10-year Golden Residency](https://www.omanobserver.om/article/1175841/business/economy/oman-launches-10-year-golden-residency). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n103"></a>N103. Prothom Alo, 24 Nov 2025. [বাংলাদেশ স্কুল মাসকাট বাংলাদেশিদের প্রত্যাশা পূরণ করুক](https://www.prothomalo.com/education/campus/l56j2cq6z1). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n104"></a>N104. Royal Oman Police (via Qanoon.om), 21 Oct 2021. [Decision 234/2021 amending the Executive Regulation of the Foreigners' Residence Law](https://qanoon.om/p/2021/rop20210234/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n105"></a>N105. Royal Oman Police (via Qanoon.om), 31 May 2020. [Decision 157/2020 amending the Executive Regulation of the Foreigners' Residence Law](https://qanoon.om/p/2020/rop20200157/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n106"></a>N106. Ministry of Justice and Legal Affairs text (via Qanoon.om), 4 Oct 1999. [Civil Status Law, Royal Decree 66/99](https://qanoon.om/p/1999/rd1999066/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n107"></a>N107. Royal Oman Police (via Qanoon.om), 21 Jun 2026. [Decision 87/2026 amending the Executive Regulation of the Foreigners' Residence Law](https://qanoon.om/p/2026/rop20260087/). Accessed 9 Nov 2026.
+- <a id="n108"></a>N108. Migrate World (Golden Residency programme operator). [Oman Golden Visa (omangoldenvisa.com)](https://www.omangoldenvisa.com/). Accessed 10 Nov 2026. Undated: possibly outdated.
+- <a id="n109"></a>N109. Deloitte Middle East, 4 Sep 2025. [Introduction of a Golden Visa Program for Investors](https://www.deloitte.com/middle-east/en/services/tax/perspectives/introduction-of-a-golden-visa-program-for-investors.html). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n110"></a>N110. UGlobal, 28 Oct 2026. [Oman: Residency and citizenship by investment programs](https://uglobal.com/immigration/oman/). Accessed 10 Nov 2026.
+- <a id="n111"></a>N111. Fragomen, 8 Nov 2023. [Oman: In-Country Conversion of Visitor to Employment Visa No Longer Possible](https://www.fragomen.com/insights/Oman-in-country-conversion-of-visitor-to-employment-visa-no-longer-possible.html). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n112"></a>N112. Ministry of Justice and Legal Affairs text (via Qanoon.om), 22 Feb 1995. [Foreigners' Residence Law, Royal Decree 16/95](https://qanoon.om/p/1995/rd1995016/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n113"></a>N113. Ministry of Justice and Legal Affairs text (via Qanoon.om), 11 Jan 2021. [Basic Statute of the State, Royal Decree 6/2021](https://qanoon.om/p/2021/rd2021006/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n114"></a>N114. Jagonews24, 21 Aug 2022. [প্রবাসীরা জন্মনিবন্ধন করবেন যেভাবে (How expatriates register a birth)](https://www.jagonews24.com/feature/news/787704). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n115"></a>N115. Migrant-Rights.org, Aug 2020. [Born into uncertainty: migrant women and their newborns (Ali Mohamed)](https://www.mrrors.org/documents/Born-into-Uncertainty-1.pdf). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n116"></a>N116. Ministry of Labour, Oman (Arabic text as published in Official Gazette 1669, via Qanoon), 11 Oct 2026. [Ministerial Decision 390/2026 issuing the Regulation on Recruiting Non-Omani Manpower](https://qanoon.om/p/2026/mol20260390/). Accessed 9 Nov 2026.
+- <a id="n117"></a>N117. KPMG, Jan 2025. [Oman – Ministry of Labour Updates Wage Protection System (GMS Flash Alert 2025-024)](https://kpmg.com/xx/en/our-insights/gms-flash-alert/flash-alert-2025-024.html). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n118"></a>N118. bKash. [Money Transfer Service (Oman partners)](https://www.bkash.com/en/products-services/remittance/money-transfer-service). Accessed 10 Nov 2026. Undated: possibly outdated.
+- <a id="n119"></a>N119. Times of Oman, Aug 2026. [Al Buraimi police arrest Asian national over unlicensed money transfers](https://timesofoman.com/article/175749-al-buraimi-police-arrest-asian-national-over-unlicensed-money-transfers). Accessed 10 Nov 2026.
+- <a id="n120"></a>N120. Nagad (Bangladesh Post Office digital financial service). [Remittance](https://nagad.com.bd/en/services/?service=remittance). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n121"></a>N121. Mutual Trust Bank PLC, 14 May 2025. [Government Incentive on Wage Earners' Remittance](https://www.mutualtrustbank.com/government-incentive-on-wage-earners-remittance/). Accessed 8 Nov 2026. Possibly outdated.
+- <a id="n122"></a>N122. AkashJatra, 16 Nov 2020. [Outpass service for leaving Oman will be completely free: Bangladesh Embassy](https://akashjatra.com/%E0%A6%93%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%87-%E0%A6%86%E0%A6%89%E0%A6%9F%E0%A6%AA%E0%A6%BE%E0%A6%B8-%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A6%BE-%E0%A6%A6/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n123"></a>N123. Oman Observer, 8 Jul 2025. [Visa renewal grace period without fines ends on July 31](https://www.omanobserver.om/article/1173150/oman/labour/visa-renewal-grace-period-without-fines-ends-on-july-31). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n124"></a>N124. Oman Observer, 9 Dec 2025. [Deadline nears for status correction of non-Omani workers](https://www.omanobserver.om/article/1180880/oman/labour/deadline-nears-for-status-correction-of-non-omani-workers). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n125"></a>N125. Oman Observer, 6 Nov 2025. [ROP announces final grace period for residents to rectify status](https://www.omanobserver.om/article/1179279/oman/rop/rop-announces-final-grace-period-for-residents-to-rectify-status). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n126"></a>N126. Times of Oman, Jul 2025. [Oman extends labour status correction period until December](https://timesofoman.com/article/160988-oman-extends-labour-status-correction-period-until-december). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n127"></a>N127. Gulf News, 9 Feb 2026. [Oman waives OMR100 million in labour fines](https://gulfnews.com/world/gulf/oman-waives-omr100-million-in-labour-fines-1.500437237). Accessed 10 Nov 2026.
+- <a id="n128"></a>N128. Amader Shomoy, 2 Jun 2025. [Good news for illegal expatriates in Oman: chance to become legal without fines](https://www.amadershomoy.com/migrants/article/149143). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n129"></a>N129. Jago Bangla, 16 Sep 2026. [Big good news for illegal foreign workers in Oman (text describes Jordan's ASEZA scheme)](https://www.jagobangla.com/probas/27604). Accessed 9 Nov 2026.
+- <a id="n130"></a>N130. The Daily Star Bangla, 24 Jan 2025. [Record 4,813 migrant workers' bodies came home last year](https://bangla.thedailystar.net/abroad/news-645726). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n131"></a>N131. Alap, 20 Jul 2026. [Every day 14 migrant workers' bodies come home](https://www.alap.news/nrb/1890/why-bangladeshi-migrant-workers-are-dying-abroad). Accessed 10 Nov 2026.
+- <a id="n132"></a>N132. Prothom Alo, 6 Oct 2026. [প্রবাসী শ্রমিকের মৃত্যু: দিনে গড়ে ১৪টির বেশি মরদেহ এসেছে, কোন দেশে বেশি (migrant worker deaths: more than 14 bodies a day)](https://www.prothomalo.com/bangladesh/1ojrmbhc8u). Accessed 9 Nov 2026.
+- <a id="n133"></a>N133. Prothom Alo, 22 Jan 2024. [প্রবাসে কেবল মৃত্যু হলেই বিমার টাকা সহজে পায় অভিবাসী কর্মী (Migrant workers easily get insurance money only when they die abroad)](https://www.prothomalo.com/bangladesh/e5seget393). Accessed 8 Nov 2026. Possibly outdated.
+- <a id="n134"></a>N134. Prothom Alo, 16 Feb 2024. [সংসারে সচ্ছলতা এনে দিয়ে বাড়িতে ফেরা হলো না ওমানপ্রবাসী বাবলুর](https://www.prothomalo.com/bangladesh/district/vftsujdbde). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n135"></a>N135. Prothom Alo, 4 Apr 2025. [সিলেটের এক প্রবাসী মধ্যপ্রাচ্যে সহকর্মীর হাতে খুন, আরেকজন দুর্ঘটনায় নিহত](https://www.prothomalo.com/bangladesh/district/5rx007z5wi). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n136"></a>N136. Prothom Alo, 8 Oct 2025. [ওমানে সড়ক দুর্ঘটনায় সন্দ্বীপের সাত প্রবাসীর মৃত্যু](https://www.prothomalo.com/bangladesh/district/zioctegr9q). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n137"></a>N137. Prothom Alo, 18 Oct 2025. [ওমানে নিহত সন্দ্বীপের সাত প্রবাসীর লাশ দেশে ফিরল](https://www.prothomalo.com/bangladesh/district/nngijhcwzw). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n138"></a>N138. Prothom Alo, 10 Jan 2026. [ওমানে উটের ধাক্কায় গাড়ি উল্টে বাংলাদেশি এক পরিবারের তিন সদস্য নিহত](https://www.prothomalo.com/bangladesh/district/5peqsmxglq). Accessed 23 Nov 2026.
+- <a id="n139"></a>N139. Prothom Alo, 16 May 2026. [ওমানে গাড়িতে গ্যাসে বাংলাদেশি চার ভাইয়ের মৃত্যু](https://www.prothomalo.com/bangladesh/district/omaane-gaarrite-gyaase-baanlaadeshi-caar-bhaaiyyer-mrtyu). Accessed 23 Nov 2026.
+- <a id="n140"></a>N140. Prothom Alo, 16 May 2026. [বিষাক্ত গ্যাসেই মৃত্যু চার ভাইয়ের, আবদ্ধ গাড়িতে না ঘুমানোর অনুরোধ ওমান পুলিশের](https://www.prothomalo.com/bangladesh/district/htpm118idj). Accessed 23 Nov 2026.
+- <a id="n141"></a>N141. The Business Standard, 2 Jun 2021. [Only 2% returnee migrants received reintegration loan](https://www.tbsnews.net/bangladesh/migration/only-2-returnee-migrants-received-reintegration-loan-254932). Accessed 8 Nov 2026. Possibly outdated.

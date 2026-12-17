@@ -472,7 +472,7 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
 **Check it is real:**
 
 1. **On the portal.** On [evisa.e-gov.kg](https://www.evisa.e-gov.kg/) open Services, then Check status, and enter the reference number: it shows the status of the application [W0043, V0091].
-2. **The QR code.** The permit carries a QR code that can be read [W0027].
+2. **The QR code.** The permit carries a QR code that can be read [W0027]. We don't know what the permit's own code opens. The code on a Kyrgyz e-visa opens a page on www.evisa.e-gov.kg with your photo, passport number and the company's name (Visa Point, August 2025) [EV0001, EV0002]. If yours opens any other site, ask the MFA (item 4) before you pay.
 3. **The details.** Your name and passport number, the employer, the type of work, the position and the period must match what you were promised; a permit from a different company is not the same job, and it cannot be moved to another employer [W0141, L0108].
 4. **Ask the MFA directly.** Visa Center hotline (WhatsApp): +996703428865; Consular Department 24-hour hotline: +996999312002; e-visa@mfa.gov.kg; 10 Togolok-Moldo Street, Bishkek; Monday to Friday, 9 am to 6 pm [W0046, W0047, W0045, W0048]. You can send this message [W0044, W0049]:
 
@@ -1051,7 +1051,7 @@ To apply at a Kyrgyz embassy instead (the ambassador in New Delhi is also accred
 > **Need to know**
 > - Does the e-Visa portal or its bank add a card or service charge on top of the 3,589 som consular fee for a 30-day single-entry e-visa?
 
-**Check it is real:** On evisa.e-gov.kg, Services, "Check status", enter your reference number [V0091]. At the border, show the same passport the visa was issued on: another passport does not let you cross [V0030].
+**Check it is real:** On evisa.e-gov.kg, Services, "Check status", enter your reference number [V0091]. Or scan the QR code on the e-visa, as Saiful Islam of Visa Point, a Bangladeshi visa channel, shows (August 2025). A real one opens www.evisa.e-gov.kg or evisa.e-gov.kg, and the next sign after ".kg" is a slash (/). If anything else stands between ".kg" and the slash, it is another site. You should see your photo, passport number and visa number [EV0001, EV0002]. If another site opens, or "not found", he says the visa is false [EV0003]. Then type the address yourself, www.evisa.e-gov.kg, and check the reference number under "Check status". Ask the Visa Center (see Contacts) before you pay or fly. At the border, show the same passport the visa was issued on: another passport does not let you cross [V0030].
 
 **If it fails:** The reasons for a refusal are not explained, and the fee is not refunded [V0025, V0026, V0082]. If the portal returns your application for corrections, open Services, "Check the status", enter the reference number, correct the lines marked in red and submit [V0087]; do it within 30 calendar days or the application is annulled [V0027]. If you chose the wrong visa category, ask for a refund within 15 working days of the last return of the application [V0028]. After a refusal you may apply again once your documents are in order [V0007]. The e-visa helpline is +996 703 428 865 or +996 999 312 002 [V0086].
 

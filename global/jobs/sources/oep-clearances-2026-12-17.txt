@@ -44,6 +44,9 @@ Job names "Packaging Worker", "Warehouse Worker" and "Product sorter" in Saudi A
 Cleaning in Saudi Arabia, 1 January to 16 December 2026: 46,700 in all, 3,550 of them recorded as women. Offices and buildings 19,488; streets 8,625; water tanks 4,937; gardens 3,715; hospitals 2,191, 911 of them recorded as women.
 Job names "Factory Worker" and "Machine Operator" in Jordan, 1 January to 16 December 2026: 10,270.
 Maldives, 1 January to 16 December 2026, job name that does not say the work (such as "Labour" or "General Labour"): 13,929. Hotel and waiting work 3,135; carpentry 2,644; masonry and tiling 2,004; cleaning 1,909; shops 1,730; building labour 1,692.
+Delivery riders and delivery men (job names "Delivery Bike Ryders", "Delivery Man", "Motorcycle Driver", "FOOD DELIVERY WORKER", "Delivery Ryders", "COURIER", "Driver-Motorcycle", "Lunch Delivery Staff"), 1 January to 16 December 2026: 2,020 in all. United Arab Emirates (UAE) 788; Maldives 585; Serbia 350; Saudi Arabia 109; Romania 68; Moldova 50; Qatar 33.
+Scrap and recycling (job names "Collector Scrap", "Scrap Metal Handler", "SORTER OF RECYLED RAW MATERIALS"), 1 January to 16 December 2026: 72 in all. Russian Federation 28; Saudi Arabia 18; Belarus 11; Qatar 8; Romania 4; Seychelles 3.
+Rubbish collection (job names "Garbage Collector", "Garbage Truck Driver") in Saudi Arabia, 1 January to 16 December 2026: 142 collectors and 368 lorry drivers.
 Job name "Domestic Worker" in Kuwait, November 2026: 463.
 
 BY MONTH (2026-12 is 1 to 16 December)
@@ -52,5 +55,8 @@ Cleaning in Saudi Arabia: 2026-01 6,745; 2026-02 3,783; 2026-03 3,321; 2026-04 3
 Driving in Kuwait: 2026-01 967; 2026-02 599; 2026-03 520; 2026-04 545; 2026-05 631; 2026-06 1,229; 2026-07 2,125; 2026-08 2,126; 2026-09 3,024; 2026-10 2,717; 2026-11 3,320; 2026-12 1,797.
 Driving in Qatar: 2026-01 1,181; 2026-02 714; 2026-03 765; 2026-04 307; 2026-05 1,962; 2026-06 1,340; 2026-07 2,054; 2026-08 1,897; 2026-09 1,849; 2026-10 923; 2026-11 951; 2026-12 435.
 United Arab Emirates, all jobs: 2026-01 1,446; 2026-02 1,267; 2026-03 904; 2026-04 1,401; 2026-05 2,103; 2026-06 2,219; 2026-07 4,021; 2026-08 4,227; 2026-09 4,442; 2026-10 951; 2026-11 120; 2026-12 23.
+Delivery riders and delivery men, United Arab Emirates: 2026-01 0; 2026-02 0; 2026-03 0; 2026-04 0; 2026-05 107; 2026-06 120; 2026-07 134; 2026-08 46; 2026-09 323; 2026-10 58; 2026-11 0; 2026-12 0.
+Delivery riders and delivery men, Maldives: 2026-01 47; 2026-02 10; 2026-03 24; 2026-04 35; 2026-05 28; 2026-06 22; 2026-07 54; 2026-08 60; 2026-09 67; 2026-10 79; 2026-11 102; 2026-12 57.
+Delivery riders and delivery men, Serbia: 2026-01 30; 2026-02 14; 2026-03 1; 2026-04 28; 2026-05 21; 2026-06 0; 2026-07 3; 2026-08 4; 2026-09 1; 2026-10 0; 2026-11 73; 2026-12 175.
 Oman, all jobs: 2026-01 12; 2026-02 4; 2026-03 1; 2026-04 0; 2026-05 16; 2026-06 3; 2026-07 49; 2026-08 96; 2026-09 27; 2026-10 219; 2026-11 441; 2026-12 564.
 Malaysia, all jobs: 2026-01 135; 2026-02 67; 2026-03 172; 2026-04 158; 2026-05 191; 2026-06 66; 2026-07 212; 2026-08 164; 2026-09 305; 2026-10 65; 2026-11 528; 2026-12 1,648.

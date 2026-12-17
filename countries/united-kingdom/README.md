@@ -2,7 +2,7 @@
 
 # United Kingdom: migration guide
 
-Sources checked up to 17 Dec 2026.
+Sources checked up to 18 Dec 2026.
 
 How Bangladeshis go to the United Kingdom (UK), visa by visa, as of 17 December 2026. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
 
@@ -288,8 +288,11 @@ The University of East Anglia also said it had started withdrawing offers to stu
 
 ### 2.2 Step 1: Get an offer and a CAS
 
-1. Check the university is on the Home Office's register of licensed student sponsors on GOV.UK; only a licensed sponsor can issue a CAS <sup>[23](#o23)</sup>.
-2. Apply to the university and get an unconditional offer; the university then sends the CAS reference number <sup>[23](#o23)</sup>.
+1. Check the university is on the Home Office's register of licensed student sponsors on GOV.UK; only a licensed sponsor can issue a CAS <sup>[23](#o23)</sup>. Open the [register of student sponsors](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) and press "Download CSV" (a small file, 117 KB) <sup>[34](#o34)</sup>. On a phone, open the file in the free Google Sheets app, tap the three dots, then "Find and replace", and type the name. On a computer use Ctrl+F. Don't use "View online": it shows only the first 1,000 rows, so Manchester, Oxford and many others are missing from it <sup>[35](#o35)</sup>. Look once before you pay anything, and again just before you apply <sup>[N28](#n28), [3:55](https://www.youtube.com/watch?v=ZNk9b3iRZAI&t=235s)</sup>. A university can lose its place: on 3 December 2026 the Home Office took away Buckinghamshire New University's licence, because 73% of its sponsored students finished their course and 85% must <sup>[36](#o36)</sup>. If you hold an offer there, it can't give you a CAS now: choose another university. If you already study there, you don't have to stop at once, and many can finish <sup>[36](#o36)</sup>. Speak to the university first about a new sponsor <sup>[36](#o36)</sup>. From 2027 a traffic-light rating will show how each university does <sup>[36](#o36)</sup>.
+2. Apply to the university and get an unconditional offer; the university then sends the CAS reference number <sup>[23](#o23)</sup>. **Is the offer or CAS real?** The Honest Migrant, a Bangla channel on migration fraud, gives these checks (October 2026):
+   - No agent or consultancy can make a CAS <sup>[N28](#n28), [1:37](https://www.youtube.com/watch?v=ZNk9b3iRZAI&t=97s)</sup>. Write to the admissions office, with the address on the university's own website, and ask if a CAS was issued in your name <sup>[N28](#n28), [4:10](https://www.youtube.com/watch?v=ZNk9b3iRZAI&t=250s)</sup>. If the agent says there is no need, or tries to stop you, stop there <sup>[N28](#n28), [4:13](https://www.youtube.com/watch?v=ZNk9b3iRZAI&t=253s)</sup>.
+   - The course, the dates, the fee and the sponsor licence number must be exactly as in the offer letter <sup>[N28](#n28), [4:43](https://www.youtube.com/watch?v=ZNk9b3iRZAI&t=283s)</sup>.
+   - Pay tuition only to the university's account, never to a person's <sup>[N28](#n28), [6:13](https://www.youtube.com/watch?v=ZNk9b3iRZAI&t=373s)</sup>.
 3. Russell Group universities (an association of 24 leading UK universities) check applications before they issue the CAS, with an extra approval step and a mandatory review by a second person <sup>[N16](#n16)</sup>. They check:
    - **academic certificates** directly with the institution that issued them <sup>[N16](#n16)</sup>;
    - **English test results** with the test provider <sup>[N16](#n16)</sup>;
@@ -303,11 +306,11 @@ The University of East Anglia also said it had started withdrawing offers to stu
 
 1. <a id="step-2-gather-the-money-english-and-tb-certificate-item-1"></a>**Money:** hold the first year's tuition (up to 9 months, the amount shown on the CAS) plus £1,570 a month for up to 9 months for a course in London or £1,203 a month elsewhere <sup>[23](#o23), [19](#o19)</sup>. It was £1,529 and £1,171 until late November 2026. With a £16,000 fee outside London that is about Tk 44 lakh at one time, and with a £17,000 fee in London about Tk 51 lakh (see [What people who went say](#what-people-who-went-say)). What you have paid the university counts. The account must be yours, your parent's or your partner's <sup>[28](#o28)</sup>. The money must sit in the account for at least 28 days in a row, and the 28-day period must end within 31 days of the visa application <sup>[23](#o23)</sup>. A student with a loan or a sponsor brings a letter from the lender or sponsor <sup>[23](#o23)</sup>. Each partner or child coming too needs £845 a month (London) or £680 a month (elsewhere) on top <sup>[23](#o23)</sup>.
 2. <a id="step-2-gather-the-money-english-and-tb-certificate-item-2"></a>**English:** for a degree course, show English at level B2 of the CEFR (Common European Framework of Reference) with a SELT (Secure English Language Test) from an approved provider, or, for a degree taught in English outside the UK, an Ecctis assessment code confirming it <sup>[23](#o23)</sup>. A university may assess a degree-level student's English itself and ask for a different test <sup>[23](#o23)</sup>.
-3. <a id="step-2-gather-the-money-english-and-tb-certificate-item-3"></a>**Tuberculosis (TB) test:** anyone coming for 6 months or more who has lived in Bangladesh needs a chest x-ray at a Home Office-approved clinic; the certificate is valid 6 months <sup>[34](#o34), [35](#o35), [36](#o36)</sup>. Approved clinics:
-   - **Dhaka:** Green Crescent Health Services, 60 Park Road, Baridhara Diplomatic Zone, no appointment needed, Saturday to Thursday 9am to 5pm, Tk 5,500 at 11 and over, Tk 3,500 under 11 <sup>[36](#o36)</sup>; IOM Migration Health Assessment Center, UN House, 1st floor, House 1, Road 88, Gulshan 2, Sunday to Thursday 8:30am to 5pm, USD 70 (USD 30 under 11) paid in taka <sup>[36](#o36)</sup>.
-   - **Chattogram:** Green Crescent Medical Diagnostic, 13th floor, Khan Plaza, 1407 SK Mujib Road, Agrabad <sup>[36](#o36)</sup>.
-   - **Sylhet:** Green Crescent MediLab, Time Square Building, Shibgonj Point, Sub-City, Sonarpara <sup>[36](#o36)</sup>.
-   - **What to bring:** passport or NID (national identity card), a photocopy of it, the fee and any earlier chest x-ray or TB reports; the fee is not refunded if the visa is refused <sup>[36](#o36)</sup>.
+3. <a id="step-2-gather-the-money-english-and-tb-certificate-item-3"></a>**Tuberculosis (TB) test:** anyone coming for 6 months or more who has lived in Bangladesh needs a chest x-ray at a Home Office-approved clinic; the certificate is valid 6 months <sup>[37](#o37), [38](#o38), [39](#o39)</sup>. Approved clinics:
+   - **Dhaka:** Green Crescent Health Services, 60 Park Road, Baridhara Diplomatic Zone, no appointment needed, Saturday to Thursday 9am to 5pm, Tk 5,500 at 11 and over, Tk 3,500 under 11 <sup>[39](#o39)</sup>; IOM Migration Health Assessment Center, UN House, 1st floor, House 1, Road 88, Gulshan 2, Sunday to Thursday 8:30am to 5pm, USD 70 (USD 30 under 11) paid in taka <sup>[39](#o39)</sup>.
+   - **Chattogram:** Green Crescent Medical Diagnostic, 13th floor, Khan Plaza, 1407 SK Mujib Road, Agrabad <sup>[39](#o39)</sup>.
+   - **Sylhet:** Green Crescent MediLab, Time Square Building, Shibgonj Point, Sub-City, Sonarpara <sup>[39](#o39)</sup>.
+   - **What to bring:** passport or NID (national identity card), a photocopy of it, the fee and any earlier chest x-ray or TB reports; the fee is not refunded if the visa is refused <sup>[39](#o39)</sup>.
 
 > **Need to know**
 > - Which Bangladeshi banks' statements does UKVI accept? It may check them with the bank, and refuse the visa if it can't <sup>[28](#o28)</sup>.
@@ -317,10 +320,10 @@ The University of East Anglia also said it had started withdrawing offers to stu
 ### 2.4 Step 3: Apply for the visa
 
 1. Apply online on GOV.UK with the CAS number; the fee is £558 plus the health surcharge of £776 for each year of the visa (a visa of up to 18 months pays one and a half years) <sup>[23](#o23), [25](#o25)</sup>.
-2. Prove identity, either by scanning the passport with the "UK Immigration: ID Check" app or by giving fingerprints and a photo at a UK visa application centre (listed on GOV.UK's "Find a visa application centre" page); bring the passport, which is returned the same day <sup>[23](#o23)</sup>. Book the centre only after applying online; most centres offer free appointments within 5 working days, some charge £76.50 <sup>[37](#o37)</sup>.
+2. Prove identity, either by scanning the passport with the "UK Immigration: ID Check" app or by giving fingerprints and a photo at a UK visa application centre (listed on GOV.UK's "Find a visa application centre" page); bring the passport, which is returned the same day <sup>[23](#o23)</sup>. Book the centre only after applying online; most centres offer free appointments within 5 working days, some charge £76.50 <sup>[40](#o40)</sup>.
 3. Expect a decision in about 3 weeks; UKVI contacts the applicant if documents need verifying or an interview is needed <sup>[23](#o23)</sup>. In the September 2026 intake many of Global Admission's students were called for a UKVI interview; once the university was told of the interview it reassessed the application and withdrew its sponsorship, which happened to about 20 of the firm's students <sup>[N1](#n1)</sup>. The firm's consultant claimed several hundred students from Bangladesh faced the same in that intake <sup>[N1](#n1)</sup>.
 4. **If you withdraw:** the fee is refunded only if UKVI has not started processing <sup>[23](#o23)</sup>.
-5. **If refused:** where the refusal letter allows it, ask for an administrative review online within 28 days for £80; it can take 12 months or more, and making any new visa application cancels it <sup>[38](#o38)</sup>.
+5. **If refused:** where the refusal letter allows it, ask for an administrative review online within 28 days for £80; it can take 12 months or more, and making any new visa application cancels it <sup>[41](#o41)</sup>.
 
 > **Need to know**
 > - Where exactly are the UK visa application centres in Bangladesh (Dhaka, Sylhet, Chattogram), who runs them, and what are their hours and optional paid services?
@@ -332,13 +335,13 @@ The University of East Anglia also said it had started withdrawing offers to stu
 
 Since 15 July 2025 Bangladeshi students get an eVisa, a digital record of the visa, instead of a sticker in the passport <sup>[N8](#n8), [23](#o23)</sup>. Before you fly:
 
-1. Create a UKVI account on GOV.UK ("Get access to your eVisa"), using a phone number and email you will keep, your passport and the visa application number (the GWF or UAN on Home Office emails) <sup>[39](#o39)</sup>. Confirming identity needs a smartphone app <sup>[39](#o39)</sup>. Each family member needs their own account <sup>[39](#o39)</sup>.
-2. Link the passport you will travel on to the account and check the eVisa shows the right status; an airline may refuse boarding if the details are wrong <sup>[40](#o40)</sup>.
-3. If asked for proof at check-in or the border, sign in and get a share code; a travel share code lasts 90 days and can be reused <sup>[40](#o40)</sup>.
+1. Create a UKVI account on GOV.UK ("Get access to your eVisa"), using a phone number and email you will keep, your passport and the visa application number (the GWF or UAN on Home Office emails) <sup>[42](#o42)</sup>. Confirming identity needs a smartphone app <sup>[42](#o42)</sup>. If yours can't run it, use a relative's or friend's phone, with their permission: your data isn't kept on it <sup>[N29](#n29), [1:32](https://www.youtube.com/watch?v=qHpgBAP0xGM&t=92s)</sup>. Each family member needs their own account <sup>[42](#o42)</sup>. You make the account for your child <sup>[N29](#n29), [0:40](https://www.youtube.com/watch?v=qHpgBAP0xGM&t=40s)</sup>.
+2. Link the passport you will travel on to the account and check the eVisa shows the right status; an airline may refuse boarding if the details are wrong <sup>[43](#o43)</sup>.
+3. If asked for proof at check-in or the border, sign in and get a share code; a travel share code lasts 90 days and can be reused <sup>[43](#o43)</sup>.
 4. Carry a printed or digital copy of the eVisa approval letter, and update your passport in the UKVI account if you get a new one <sup>[N8](#n8)</sup>.
 5. Travel no earlier than the start date on the visa; on a course over 6 months you may arrive up to 1 month before it starts <sup>[23](#o23)</sup>.
 
-**Pre-departure briefing:** the British Council holds an online "Study UK Pre-departure Briefing" for Bangladeshi students with UK offers; in 2025 it ran on 29 July from 3:30 to 5:30 pm <sup>[N28](#n28)</sup>. UKVI representatives give the latest on the visa process and take questions, alongside universities and BUILA (the British Universities International Liaison Association) <sup>[N28](#n28)</sup>. It covers packing, budgeting, travel and settling in, and how to use UK health care, insurance and mental health support <sup>[N28](#n28)</sup>. Students register through a link in the announcement and get joining details by email <sup>[N28](#n28)</sup>.
+**Pre-departure briefing:** the British Council holds an online "Study UK Pre-departure Briefing" for Bangladeshi students with UK offers; in 2025 it ran on 29 July from 3:30 to 5:30 pm <sup>[N30](#n30)</sup>. UKVI representatives give the latest on the visa process and take questions, alongside universities and BUILA (the British Universities International Liaison Association) <sup>[N30](#n30)</sup>. It covers packing, budgeting, travel and settling in, and how to use UK health care, insurance and mental health support <sup>[N30](#n30)</sup>. Students register through a link in the announcement and get joining details by email <sup>[N30](#n30)</sup>.
 
 <a id="working-during-and-after-your-studies"></a>
 
@@ -347,7 +350,7 @@ Since 15 July 2025 Bangladeshi students get an eVisa, a digital record of the vi
 1. A full-time degree-level student at a university with a track record of compliance may work up to 20 hours a week in term-time and full time in breaks; below degree level the limit is 10 hours, and other study allows no work <sup>[29](#o29)</sup>.
 2. Students may not be self-employed, work as entertainers or professional sportspeople, or fill a permanent full-time job <sup>[29](#o29)</sup>.
 3. A student who wants to move into care work inside the UK must first work legally in the job for that sponsor for 3 months, can't bring family, and must do it before 22 July 2028 <sup>[10](#o10), [15](#o15), [2](#o2)</sup>.
-4. Students may also work in a placement that is an assessed part of the course <sup>[N29 (2024)](#n29)</sup>.
+4. Students may also work in a placement that is an assessed part of the course <sup>[N31 (2024)](#n31)</sup>.
 5. A student on a course of 12 months or longer keeps permission for 4 months after the course ends; to stay on, switch to the Graduate visa in that time (see [Graduate visa](#graduate-visa)) <sup>[29](#o29), [23](#o23)</sup>.
 
 <a id="bringing-family"></a>
@@ -377,20 +380,20 @@ Three UK scholarship schemes reported for Bangladeshis pay for postgraduate stud
 
 #### 2.9.1 Commonwealth Scholarship
 
-Commonwealth Scholarships, funded by the UK government through the Commonwealth Scholarship Commission (CSC), pay for Bangladeshis to study at UK universities <sup>[N9 (2024)](#n9)</sup>. Each pays return airfare, full tuition, a stipend of £1,712 a month (£2,000 in London) and a study travel grant; scholars must return home afterwards and may not switch to a Graduate or other visa <sup>[41](#o41)</sup>. 26 Bangladeshis won one in 2024, for universities including Oxford, Cambridge, SOAS (University of London), Warwick and Edinburgh; 1,867 have received a Commonwealth Scholarship or Fellowship since 1960 <sup>[N9 (2024)](#n9)</sup>. Every scheme is highly competitive and needs an outstanding academic record <sup>[N9 (2024)](#n9)</sup>.
+Commonwealth Scholarships, funded by the UK government through the Commonwealth Scholarship Commission (CSC), pay for Bangladeshis to study at UK universities <sup>[N9 (2024)](#n9)</sup>. Each pays return airfare, full tuition, a stipend of £1,712 a month (£2,000 in London) and a study travel grant; scholars must return home afterwards and may not switch to a Graduate or other visa <sup>[44](#o44)</sup>. 26 Bangladeshis won one in 2024, for universities including Oxford, Cambridge, SOAS (University of London), Warwick and Edinburgh; 1,867 have received a Commonwealth Scholarship or Fellowship since 1960 <sup>[N9 (2024)](#n9)</sup>. Every scheme is highly competitive and needs an outstanding academic record <sup>[N9 (2024)](#n9)</sup>.
 
 **Master's scholarships:**
 
-1. Apply for admission to the UK university first <sup>[41](#o41)</sup>.
-2. Apply both on the CSC's online system, CSC Central, and to Bangladesh's nominating agency, the Secondary and Higher Education Division of the Ministry of Education, Dhaka (tel +880 258160106, ds_stp@moedu.gov.bd); the CSC takes no direct applications and charges no fee <sup>[41](#o41), [42](#o42)</sup>.
-3. For the 2027/28 round the CSC deadline was 16:00 UK time on 20 October 2026, nominations go to the CSC by December, and results come by July 2027 <sup>[41](#o41)</sup>.
+1. Apply for admission to the UK university first <sup>[44](#o44)</sup>.
+2. Apply both on the CSC's online system, CSC Central, and to Bangladesh's nominating agency, the Secondary and Higher Education Division of the Ministry of Education, Dhaka (tel +880 258160106, ds_stp@moedu.gov.bd); the CSC takes no direct applications and charges no fee <sup>[44](#o44), [45](#o45)</sup>.
+3. For the 2027/28 round the CSC deadline was 16:00 UK time on 20 October 2026, nominations go to the CSC by December, and results come by July 2027 <sup>[44](#o44)</sup>.
 
-**PhD for public university teachers:** in August 2024 the scheme invited full-time faculty members of Bangladesh's public universities to apply for a UK PhD <sup>[N30 (2024)](#n30)</sup>. The themes were science and technology for development; health systems and capacity; global development; global peace, security and governance; resilience and response to crises; and access, inclusion and opportunity <sup>[N30 (2024)](#n30)</sup>. Applicants needed an upper second-class (2:1) honours degree or equivalent CGPA, or a lower second (2:2) plus a relevant postgraduate or master's degree <sup>[N30 (2024)](#n30)</sup>.
+**PhD for public university teachers:** in August 2024 the scheme invited full-time faculty members of Bangladesh's public universities to apply for a UK PhD <sup>[N32 (2024)](#n32)</sup>. The themes were science and technology for development; health systems and capacity; global development; global peace, security and governance; resilience and response to crises; and access, inclusion and opportunity <sup>[N32 (2024)](#n32)</sup>. Applicants needed an upper second-class (2:1) honours degree or equivalent CGPA, or a lower second (2:2) plus a relevant postgraduate or master's degree <sup>[N32 (2024)](#n32)</sup>.
 
-1. Get a nomination from your university's Registrar's office <sup>[N30 (2024)](#n30)</sup>.
-2. Put together all academic certificates and mark sheets, the language test result, one passport-size photo and the hard copy of the nomination <sup>[N30 (2024)](#n30)</sup>.
-3. Send them to the Secretary, University Grants Commission of Bangladesh (UGC), room 610, Agargaon administrative area, Sher-e-Bangla Nagar, Dhaka, and email a PDF of the documents to iccugcbd@gmail.com; the 2024 deadline was 15 September, with details on www.ugc.gov.bd <sup>[N30 (2024)](#n30)</sup>.
-4. Only shortlisted candidates are called for interview <sup>[N30 (2024)](#n30)</sup>.
+1. Get a nomination from your university's Registrar's office <sup>[N32 (2024)](#n32)</sup>.
+2. Put together all academic certificates and mark sheets, the language test result, one passport-size photo and the hard copy of the nomination <sup>[N32 (2024)](#n32)</sup>.
+3. Send them to the Secretary, University Grants Commission of Bangladesh (UGC), room 610, Agargaon administrative area, Sher-e-Bangla Nagar, Dhaka, and email a PDF of the documents to iccugcbd@gmail.com; the 2024 deadline was 15 September, with details on www.ugc.gov.bd <sup>[N32 (2024)](#n32)</sup>.
+4. Only shortlisted candidates are called for interview <sup>[N32 (2024)](#n32)</sup>.
 
 > **Need to know**
 > - What is the Ministry of Education's own deadline and selection process for Commonwealth Master's nominations each year?
@@ -399,7 +402,7 @@ Commonwealth Scholarships, funded by the UK government through the Commonwealth 
 
 #### 2.9.2 GREAT Scholarship
 
-The GREAT Scholarship is given by the UK government's GREAT Britain Campaign with the British Council and funded by the host universities; each is worth £10,000 towards a postgraduate degree, open to students from 15 countries including Bangladesh <sup>[N31 (2024)](#n31), [N10](#n10)</sup>. For 2025-26 the universities were Aston, Cranfield, Keele, Liverpool John Moores, Loughborough, Robert Gordon, Manchester, Ulster, Exeter, Plymouth and Surrey <sup>[N10](#n10)</sup>.
+The GREAT Scholarship is given by the UK government's GREAT Britain Campaign with the British Council and funded by the host universities; each is worth £10,000 towards a postgraduate degree, open to students from 15 countries including Bangladesh <sup>[N33 (2024)](#n33), [N10](#n10)</sup>. For 2025-26 the universities were Aston, Cranfield, Keele, Liverpool John Moores, Loughborough, Robert Gordon, Manchester, Ulster, Exeter, Plymouth and Surrey <sup>[N10](#n10)</sup>.
 
 **Who can apply:** a Bangladeshi citizen with a completed bachelor's degree, interest in the subject and the English level the university requires, willing to join the GREAT scholars' network and act as an ambassador for the scheme <sup>[N10](#n10)</sup>.
 
@@ -417,7 +420,7 @@ The British Council's Women in STEM scholarship (STEM is science, technology, en
 
 ### 2.10 Visa fraud and the 10-year ban
 
-Under the Immigration Rules, an application must be refused where the applicant used deception, such as false documents or false statements, and anyone who used deception is banned from entering the UK for 10 years <sup>[14](#o14)</sup>. The British High Commissioner in Dhaka, Sarah Cooke, repeated the 10-year ban for visa fraud or an illegal route in November 2025 <sup>[N15](#n15)</sup>. The UK refers applicants and agents caught with forged papers to the Bangladeshi police; in 2011 a visa forgery factory in Sylhet was shut down after a UK officer in Dhaka spotted a fake visa <sup>[43 (2011)](#o43)</sup>. The High Commission says it welcomes genuine applications made only through official channels <sup>[N15](#n15)</sup>. For fake admission and visa offers from study-abroad firms, see "Study-abroad firms that take the fee" in the Dalal scams doc.
+Under the Immigration Rules, an application must be refused where the applicant used deception, such as false documents or false statements, and anyone who used deception is banned from entering the UK for 10 years <sup>[14](#o14)</sup>. The British High Commissioner in Dhaka, Sarah Cooke, repeated the 10-year ban for visa fraud or an illegal route in November 2025 <sup>[N15](#n15)</sup>. The UK refers applicants and agents caught with forged papers to the Bangladeshi police; in 2011 a visa forgery factory in Sylhet was shut down after a UK officer in Dhaka spotted a fake visa <sup>[46 (2011)](#o46)</sup>. The High Commission says it welcomes genuine applications made only through official channels <sup>[N15](#n15)</sup>. For fake admission and visa offers from study-abroad firms, see "Study-abroad firms that take the fee" in the Dalal scams doc.
 
 **Red flags the High Commission names:** a guaranteed visa for an extra fee; a job without the right qualifications; fast processing; a request for payment before the visa application; a request to send documents to someone claiming to be from the Home Office; a job offer that comes with a "work permit" <sup>[N15](#n15), [24 (2021)](#o24)</sup>. A genuine employer directs the worker to apply on GOV.UK <sup>[24 (2021)](#o24)</sup>. Visa crime can be reported to the Home Office online, anonymously if wished <sup>[24 (2021)](#o24)</sup>.
 
@@ -466,13 +469,17 @@ Don't let anyone hurry you into paying "before the rule changes". A real employe
 
 ### 4.2 Step 1: Check the employer and the certificate
 
-1. Look the employer up in the Home Office's register of licensed sponsors for workers, published on GOV.UK <sup>[15](#o15)</sup>.
+1. Look the employer up in the Home Office's register of licensed sponsors for workers, published on GOV.UK <sup>[15](#o15)</sup>. Open the [register](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers), press "Download CSV" (10.4 MB) and search it for the exact name <sup>[47](#o47)</sup>. On a phone, open the file in the free Google Sheets app, tap the three dots, then "Find and replace", and type the name. On a computer use Ctrl+F. Don't use "View online": it shows only the first 1,000 of about 142,000 rows <sup>[48](#o48)</sup>. If the name isn't there, ask the company for its legal name: a hotel's name and its company's name can differ <sup>[N34](#n34), [3:09](https://www.youtube.com/watch?v=eHw45jlZ_30&t=189s)</sup>. See if the town and the route fit your offer. **A name on the list isn't proof.** A cheat can copy a real company's name from the same list, and that company may never have offered you a job, says Shahzeb, who makes Urdu videos in the UK (Desi Boy in UK, December 2026) <sup>[N34](#n34), [1:03](https://www.youtube.com/watch?v=eHw45jlZ_30&t=63s)</sup>.
 2. For a care job in England, check the employer is also registered with the Care Quality Commission (CQC) on cqc.org.uk <sup>[15](#o15)</sup>.
-3. The certificate of sponsorship is an electronic record with a reference number, not a paper document; it shows the employer's name and sponsor licence number <sup>[15](#o15)</sup>. The employer, not the worker, pays for the sponsor licence (£611 for small businesses, £1,682 for larger ones) <sup>[15](#o15)</sup>.
+3. The certificate of sponsorship is an electronic record with a reference number, not a paper document; it shows the employer's name and sponsor licence number <sup>[15](#o15)</sup>. So a PDF from a broker proves nothing. We found no website where you can check the number. Ask the company, with the contact on its own website and not the one the broker gives <sup>[N34](#n34), [4:06](https://www.youtube.com/watch?v=eHw45jlZ_30&t=246s)</sup>:
+
+   "Hello, I have received a job offer in your company's name. Could you please confirm whether your team issued this offer and whether the recruiter is authorised to act for you? Could you also tell me how to confirm securely whether a certificate of sponsorship has been assigned to me?" <sup>[N34](#n34), [6:00](https://www.youtube.com/watch?v=eHw45jlZ_30&t=360s)</sup>
+
+   No answer isn't a yes <sup>[N34](#n34), [6:27](https://www.youtube.com/watch?v=eHw45jlZ_30&t=387s)</sup>. Don't pay until the company itself confirms. The employer, not the worker, pays for the sponsor licence (£611 for small businesses, £1,682 for larger ones) <sup>[15](#o15)</sup>.
 4. A request for a "registration fee" or a job offer that comes bundled with a "work permit" are scam signs the British High Commission lists (see [Visa fraud and the 10-year ban](#visa-fraud-and-the-10-year-ban)) <sup>[24 (2021)](#o24)</sup>.
 
 > **Need to know**
-> - Can a worker ask UKVI or the employer to confirm a CoS reference number is genuine before applying, and how?
+> - Does UKVI answer a worker who asks if a CoS number is genuine before he applies?
 
 <a id="step-2-apply"></a>
 
@@ -517,7 +524,7 @@ In a job below degree level started after 22 July 2025, you can't bring a partne
 
 ### 4.7 If your sponsor gives no work or loses its licence
 
-**If you are in danger,** get to safety and call 999. If your passport or pay is held, or you are made to pay to keep your visa, call the Modern Slavery Helpline, 08000 121 700 <sup>[N32](#n32)</sup>, or the Fair Work Agency, 0800 432 0804. That call is free, Monday to Friday 9am to 5pm, and they can get an interpreter <sup>[44](#o44)</sup>. They don't tell the employer who you are <sup>[44](#o44)</sup>. If the Home Office recognises you as a victim of modern slavery, you can work for anyone until your visa ends <sup>[18](#o18)</sup>. Wait for that in writing.
+**If you are in danger,** get to safety and call 999. If your passport or pay is held, or you are made to pay to keep your visa, call the Modern Slavery Helpline, 08000 121 700 <sup>[N35](#n35)</sup>, or the Fair Work Agency, 0800 432 0804. That call is free, Monday to Friday 9am to 5pm, and they can get an interpreter <sup>[49](#o49)</sup>. They don't tell the employer who you are <sup>[49](#o49)</sup>. If the Home Office recognises you as a victim of modern slavery, you can work for anyone until your visa ends <sup>[18](#o18)</sup>. Wait for that in writing.
 
 **The sponsor gives you no work.** Don't just leave. It must report you after more than 10 working days away without permission <sup>[27](#o27)</sup>, and a visa can be ended at once if you stop work with no good reason <sup>[6](#o6)</sup>. Keep your contract and pay slips, and look for a new sponsor now (see [Changing employer](#changing-employer)).
 
@@ -528,9 +535,9 @@ In a job below degree level started after 22 July 2025, you can't bring a partne
 
 Then, step by step:
 
-1. <a id="if-your-sponsor-gives-no-work-or-loses-its-licence-item-1"></a>**No letter yet:** look for a new sponsor today, and read your email and spam folder every day. The 60 days start the day the email is sent, not the day you open it <sup>[45](#o45)</sup>. You can't live on another job meanwhile: the extra 20 hours are only for people still doing their sponsored job <sup>[10](#o10)</sup>.
-2. <a id="if-your-sponsor-gives-no-work-or-loses-its-licence-item-2"></a>**The letter has come:** find the end date in it. Before that date you must have applied for a visa you qualify for. A job offer alone isn't enough <sup>[27](#o27)</sup>. If your family's visas were cut too, they must also apply by then <sup>[N33](#n33), [3:11](https://www.youtube.com/watch?v=ubb1MAmruQQ&t=191s)</sup>. The adviser on TV3 Bangla (June 2026) says that if you get a new visa before any letter comes, the family keep theirs <sup>[N33](#n33), [2:58](https://www.youtube.com/watch?v=ubb1MAmruQQ&t=178s)</sup>. Ask a registered adviser.
-3. <a id="if-your-sponsor-gives-no-work-or-loses-its-licence-item-3"></a>**Care workers in England** can get free help to find a sponsor. Email the team for your region, with your name, address, phone number and the name of your sponsor <sup>[46](#o46)</sup>. London: london.internationalrecruits@camden.gov.uk <sup>[46](#o46)</sup>. West Midlands, with Birmingham: info@revoked.support <sup>[46](#o46)</sup>. The other regions are in the table on the same page. The page is from May 2025, and the money for the help runs to March 2027 <sup>[47](#o47)</sup>.
+1. <a id="if-your-sponsor-gives-no-work-or-loses-its-licence-item-1"></a>**No letter yet:** look for a new sponsor today, and read your email and spam folder every day. The 60 days start the day the email is sent, not the day you open it <sup>[50](#o50)</sup>. You can't live on another job meanwhile: the extra 20 hours are only for people still doing their sponsored job <sup>[10](#o10)</sup>.
+2. <a id="if-your-sponsor-gives-no-work-or-loses-its-licence-item-2"></a>**The letter has come:** find the end date in it. Before that date you must have applied for a visa you qualify for. A job offer alone isn't enough <sup>[27](#o27)</sup>. If your family's visas were cut too, they must also apply by then <sup>[N36](#n36), [3:11](https://www.youtube.com/watch?v=ubb1MAmruQQ&t=191s)</sup>. The adviser on TV3 Bangla (June 2026) says that if you get a new visa before any letter comes, the family keep theirs <sup>[N36](#n36), [2:58](https://www.youtube.com/watch?v=ubb1MAmruQQ&t=178s)</sup>. Ask a registered adviser.
+3. <a id="if-your-sponsor-gives-no-work-or-loses-its-licence-item-3"></a>**Care workers in England** can get free help to find a sponsor. Email the team for your region, with your name, address, phone number and the name of your sponsor <sup>[51](#o51)</sup>. London: london.internationalrecruits@camden.gov.uk <sup>[51](#o51)</sup>. West Midlands, with Birmingham: info@revoked.support <sup>[51](#o51)</sup>. The other regions are in the table on the same page. The page is from May 2025, and the money for the help runs to March 2027 <sup>[52](#o52)</sup>.
 4. <a id="if-your-sponsor-gives-no-work-or-loses-its-licence-item-4"></a>**You can't apply in time:** leave before the end date. If you are already late, leaving by yourself and paying your own ticket is much better than being removed. Up to 30 days late is ignored. Later means a 12-month ban <sup>[14](#o14)</sup>. If you stay, you can be detained and removed, and refused a visa for 10 years <sup>[27](#o27)</sup>. An asylum claim that isn't true doesn't fix it (see [False asylum stories and the advisers who sell them](#false-asylum-stories-and-the-advisers-who-sell-them)).
 
 **You have the visa but are still in Bangladesh.** If the sponsor loses its licence before you travel, your visa is cancelled <sup>[27](#o27)</sup>. If you are still waiting for a decision, you are refused <sup>[27](#o27)</sup>. Look for the company in the register of licensed sponsors on the day you buy the ticket, and again before you fly (see [Step 1: Check the employer and the certificate](#step-1-check-the-employer-and-the-certificate)).
@@ -554,10 +561,10 @@ Victims who tried to stay on legally now risk being sent home <sup>[N2 (2024)](#
 
 ## 5 Seasonal Worker visa
 
-A visa for farm work: picking fruit, vegetables or flowers for up to 6 months, or poultry work from 2 October to 31 December <sup>[48](#o48)</sup>. Bangladeshis hardly get it. They got 40 in 2024, 13 in 2025 (14 were refused) and none from January to September 2026 <sup>[8](#o8)</sup>. All nationalities together got 38,724 in 2025 <sup>[8](#o8)</sup>.
+A visa for farm work: picking fruit, vegetables or flowers for up to 6 months, or poultry work from 2 October to 31 December <sup>[53](#o53)</sup>. Bangladeshis hardly get it. They got 40 in 2024, 13 in 2025 (14 were refused) and none from January to September 2026 <sup>[8](#o8)</sup>. All nationalities together got 38,724 in 2025 <sup>[8](#o8)</sup>.
 
-- You need a certificate of sponsorship from a UK sponsor, which can't charge you for it <sup>[27](#o27)</sup>. The visa costs £340 <sup>[48](#o48)</sup>.
-- You can't change to a permanent job, take a second job or bring family <sup>[48](#o48)</sup>.
+- You need a certificate of sponsorship from a UK sponsor, which can't charge you for it <sup>[27](#o27)</sup>. The visa costs £340 <sup>[53](#o53)</sup>.
+- You can't change to a permanent job, take a second job or bring family <sup>[53](#o53)</sup>.
 
 If someone in Bangladesh sells you this visa, be very careful. Ask which UK sponsor will issue the certificate, find it in the register of licensed sponsors, and write to it yourself before you pay anyone.
 
@@ -569,13 +576,13 @@ If someone in Bangladesh sells you this visa, be very careful. Ask which UK spon
 ## 6 Visas not open to Bangladeshis
 
 - **Care worker or senior care worker visa from abroad:** closed since 22 July 2025 <sup>[10](#o10), [9](#o9)</sup>.
-- **Restaurant work:** cooks, waiters and kitchen helpers can't be sponsored at all <sup>[49](#o49)</sup>. Chefs and restaurant managers can't get a first work visa, from Bangladesh or from inside the UK. They are below degree level, and they aren't on today's lists or on the one that starts on 1 January 2027 <sup>[49](#o49), [5](#o5), [4](#o4)</sup>.
+- **Restaurant work:** cooks, waiters and kitchen helpers can't be sponsored at all <sup>[54](#o54)</sup>. Chefs and restaurant managers can't get a first work visa, from Bangladesh or from inside the UK. They are below degree level, and they aren't on today's lists or on the one that starts on 1 January 2027 <sup>[54](#o54), [5](#o5), [4](#o4)</sup>.
 
 <a id="visa-brake"></a>
 
 ### 6.1 Visa brake
 
-Since 26 March 2026 the UK refuses all Student visas from outside the UK for nationals of Afghanistan, Cameroon, Myanmar and Sudan, and Skilled Worker visas for Afghans, because many holders later claimed asylum; Bangladesh is not on the list <sup>[17](#o17)</sup>. The brake applies even to applicants who already hold a CAS or CoS <sup>[17](#o17)</sup>. Bangladesh was among the six nationalities that made up 46% of asylum claimants in the year to June 2026, and 4,789 of its 5,769 claimants had held a visa or other permission first <sup>[50](#o50), [12](#o12)</sup>.
+Since 26 March 2026 the UK refuses all Student visas from outside the UK for nationals of Afghanistan, Cameroon, Myanmar and Sudan, and Skilled Worker visas for Afghans, because many holders later claimed asylum; Bangladesh is not on the list <sup>[17](#o17)</sup>. The brake applies even to applicants who already hold a CAS or CoS <sup>[17](#o17)</sup>. Bangladesh was among the six nationalities that made up 46% of asylum claimants in the year to June 2026, and 4,789 of its 5,769 claimants had held a visa or other permission first <sup>[55](#o55), [12](#o12)</sup>.
 
 <a id="asylum"></a>
 
@@ -584,11 +591,11 @@ Since 26 March 2026 the UK refuses all Student visas from outside the UK for nat
 Asylum claims by Bangladeshis rose from 4,483 in 2022 to 7,225 in 2024 and 6,419 in 2025 <sup>[12](#o12)</sup>. Of the 5,769 Bangladeshis who claimed in the year to June 2026, 4,789 had held a visa or other permission first: 1,083 a study visa, 3,113 a work visa and 497 a visitor visa <sup>[12](#o12)</sup>. Of 8,657 Bangladeshis who got a first decision that year, 822 were granted and 7,835 refused; the Home Office's grant rate, counted by case (main applicants only), was 11% <sup>[12](#o12)</sup>. Refused claimants are returned to Bangladesh under the May 2024 agreement (see [Removal to Bangladesh](#removal-to-bangladesh)) <sup>[13 (2024)](#o13)</sup>. For claims built on a false story, and the UK's penalties for asylum fraud, see "Asylum claims built on a false story" in the Illegal routes doc.
 
 1. <a id="asylum-item-1"></a>**Claiming:** claim on arrival or as soon as you fear return; a late claim is more likely to be refused <sup>[16](#o16)</sup>. From inside the UK, call the asylum registration appointment line to book a screening interview; the claim is registered only once screening is done <sup>[16](#o16)</sup>.
-2. <a id="asylum-item-2"></a>**While waiting:** no work, unless the claim has waited over 12 months through no fault of yours, and then only in jobs at degree level or above on the skilled occupations list, not self-employed; apply free on form PTW1 to the Home Office's Permission to Work Team (AsylumPTW@homeoffice.gov.uk) <sup>[16](#o16), [51](#o51), [52](#o52)</sup>. Someone who claims while a work visa is still valid usually keeps the right to work; claiming after it expired ends it <sup>[51](#o51)</sup>. A destitute claimant can get housing, chosen by the Home Office and unlikely to be in London, and £49.18 a week per person on a debit card <sup>[53](#o53)</sup>. Migrant Help UK answers free on 0808 801 0503, Monday to Friday 8am to 8pm, with a 24-hour emergency line <sup>[54](#o54)</sup>.
+2. <a id="asylum-item-2"></a>**While waiting:** no work, unless the claim has waited over 12 months through no fault of yours, and then only in jobs at degree level or above on the skilled occupations list, not self-employed; apply free on form PTW1 to the Home Office's Permission to Work Team (AsylumPTW@homeoffice.gov.uk) <sup>[16](#o16), [56](#o56), [57](#o57)</sup>. Someone who claims while a work visa is still valid usually keeps the right to work; claiming after it expired ends it <sup>[56](#o56)</sup>. A destitute claimant can get housing, chosen by the Home Office and unlikely to be in London, and £49.18 a week per person on a debit card <sup>[58](#o58)</sup>. Migrant Help UK answers free on 0808 801 0503, Monday to Friday 8am to 8pm, with a 24-hour emergency line <sup>[59](#o59)</sup>.
 3. <a id="asylum-item-3"></a>**If granted:** people who claimed from 2 March 2026 get 30 months' permission and must apply to renew within 28 days of expiry if they still need protection; earlier claimants get 5 years <sup>[16](#o16)</sup>.
 4. <a id="asylum-item-4"></a>**If refused:** leave, appeal within the time allowed, or face detention without warning and removal <sup>[16](#o16)</sup>. A claim may not be considered at all if the person passed through a safe third country <sup>[16](#o16)</sup>.
 
-In November 2025 the UK was preparing a major change to its asylum policy, modelled on Denmark's <sup>[N34](#n34)</sup>.
+In November 2025 the UK was preparing a major change to its asylum policy, modelled on Denmark's <sup>[N37](#n37)</sup>.
 
 <a id="false-asylum-stories-and-the-advisers-who-sell-them"></a>
 
@@ -633,7 +640,7 @@ Under the agreement announced on 16 May 2024, the UK returns refused asylum seek
 
 ## 9 British citizenship and its removal
 
-The UK can remove a British citizen's citizenship if the government considers that the person is eligible for another country's citizenship, even if they have never lived there <sup>[N35](#n35)</sup>. A December 2025 report by the Runnymede Trust and Reprieve, two UK rights and research organisations, said about 9 million people, about 13% of the UK's population, could lose citizenship this way, with people tied to Pakistan, Bangladesh, Somalia, Nigeria, North Africa and the Middle East most at risk <sup>[N35](#n35)</sup>. Shamima Begum, born in the UK, lost her citizenship on the claim that she was a Bangladeshi citizen, which the Bangladesh government denied <sup>[N35](#n35)</sup>. In December 2025 the Conservative and Reform UK parties were talking of plans that could force lakhs of people living legally in the UK to leave <sup>[N35](#n35)</sup>.
+The UK can remove a British citizen's citizenship if the government considers that the person is eligible for another country's citizenship, even if they have never lived there <sup>[N38](#n38)</sup>. A December 2025 report by the Runnymede Trust and Reprieve, two UK rights and research organisations, said about 9 million people, about 13% of the UK's population, could lose citizenship this way, with people tied to Pakistan, Bangladesh, Somalia, Nigeria, North Africa and the Middle East most at risk <sup>[N38](#n38)</sup>. Shamima Begum, born in the UK, lost her citizenship on the claim that she was a Bangladeshi citizen, which the Bangladesh government denied <sup>[N38](#n38)</sup>. In December 2025 the Conservative and Reform UK parties were talking of plans that could force lakhs of people living legally in the UK to leave <sup>[N38](#n38)</sup>.
 
 <a id="sending-money-home"></a>
 
@@ -645,15 +652,15 @@ Migrants in the UK sent about USD 3.5 billion home in the first nine months of F
 
 ## 11 Voting in Bangladesh elections from the UK
 
-For the national election after November 2025, Bangladeshis and British Bangladeshis in the UK could register for a postal vote from 29 November to 3 December 2025 <sup>[N36](#n36)</sup>.
+For the national election after November 2025, Bangladeshis and British Bangladeshis in the UK could register for a postal vote from 29 November to 3 December 2025 <sup>[N39](#n39)</sup>.
 
-**Who could register:** a Bangladeshi by birth or descent with a valid passport or NID, proof of a current address abroad, and, if already a voter, the same details updated <sup>[N36](#n36)</sup>.
+**Who could register:** a Bangladeshi by birth or descent with a valid passport or NID, proof of a current address abroad, and, if already a voter, the same details updated <sup>[N39](#n39)</sup>.
 
-1. Download the Election Commission's "Nagorik" app on a smartphone <sup>[N36](#n36)</sup>.
-2. Enter your NID details, passport number and UK address <sup>[N36](#n36)</sup>.
-3. Once the Election Commission accepts the request, the ballot comes by post; fill it in and post it back within the set time <sup>[N36](#n36)</sup>.
+1. Download the Election Commission's "Nagorik" app on a smartphone <sup>[N39](#n39)</sup>.
+2. Enter your NID details, passport number and UK address <sup>[N39](#n39)</sup>.
+3. Once the Election Commission accepts the request, the ballot comes by post; fill it in and post it back within the set time <sup>[N39](#n39)</sup>.
 
-The Bangladesh High Commission in London posted the steps, infographics and video tutorials on its website and Facebook page <sup>[N36](#n36)</sup>.
+The Bangladesh High Commission in London posted the steps, infographics and video tutorials on its website and Facebook page <sup>[N39](#n39)</sup>.
 
 > **Need to know**
 > - Will postal voting from the UK be offered again for later elections, and when does registration open?
@@ -662,18 +669,18 @@ The Bangladesh High Commission in London posted the steps, infographics and vide
 
 ## 12 Online harassment from other Bangladeshis
 
-Several Bangladeshi women living in the UK told the BBC in 2024 that a Bangladeshi man living in the Paris suburbs, Hasan Sayed, with thousands of TikTok followers, trolled them <sup>[N37 (2024)](#n37)</sup>. Victims alleged he took their personal photos and details from social media, put them in trolling videos, and on TikTok live mocked them and threatened rape and murder <sup>[N37 (2024)](#n37)</sup>. What victims tried, and what happened:
+Several Bangladeshi women living in the UK told the BBC in 2024 that a Bangladeshi man living in the Paris suburbs, Hasan Sayed, with thousands of TikTok followers, trolled them <sup>[N40 (2024)](#n40)</sup>. Victims alleged he took their personal photos and details from social media, put them in trolling videos, and on TikTok live mocked them and threatened rape and murder <sup>[N40 (2024)](#n40)</sup>. What victims tried, and what happened:
 
-- **Police and platform reports:** many complained to police in the UK and France and reported to the platforms, without result <sup>[N37 (2024)](#n37)</sup>. TikTok told one victim, Kamrul Islam of Staffordshire, that the videos did not breach its community guidelines, and the police gave him no hope <sup>[N37 (2024)](#n37)</sup>.
-- **Mass reporting by followers:** Masuma, a victim in Wales, had a video calling her a sex worker taken down only after her followers reported it again and again, when the damage was already done <sup>[N37 (2024)](#n37)</sup>.
-- **UK embassy in the harasser's country:** in February 2023 Kamrul went to the UK embassy in Paris, which put him in touch with an English-speaking French lawyer; the lawyer filed a complaint with the Paris public prosecutor's office, and said a final outcome would take a long time <sup>[N37 (2024)](#n37)</sup>.
-- **Information Commissioner's Office (ICO, the UK's data-protection regulator):** in April 2023 Kamrul went to the ICO, which found the content very worrying and disagreed with the platforms' reasons <sup>[N37 (2024)](#n37)</sup>. Citing misuse of children's personal data, it told TikTok, YouTube and Facebook to remove the videos within seven days, and the three said they would delete content against their guidelines and block the accounts <sup>[N37 (2024)](#n37)</sup>. Kamrul said he still had to contact TikTok almost daily about new accounts, and effective action was not always taken <sup>[N37 (2024)](#n37)</sup>.
+- **Police and platform reports:** many complained to police in the UK and France and reported to the platforms, without result <sup>[N40 (2024)](#n40)</sup>. TikTok told one victim, Kamrul Islam of Staffordshire, that the videos did not breach its community guidelines, and the police gave him no hope <sup>[N40 (2024)](#n40)</sup>.
+- **Mass reporting by followers:** Masuma, a victim in Wales, had a video calling her a sex worker taken down only after her followers reported it again and again, when the damage was already done <sup>[N40 (2024)](#n40)</sup>.
+- **UK embassy in the harasser's country:** in February 2023 Kamrul went to the UK embassy in Paris, which put him in touch with an English-speaking French lawyer; the lawyer filed a complaint with the Paris public prosecutor's office, and said a final outcome would take a long time <sup>[N40 (2024)](#n40)</sup>.
+- **Information Commissioner's Office (ICO, the UK's data-protection regulator):** in April 2023 Kamrul went to the ICO, which found the content very worrying and disagreed with the platforms' reasons <sup>[N40 (2024)](#n40)</sup>. Citing misuse of children's personal data, it told TikTok, YouTube and Facebook to remove the videos within seven days, and the three said they would delete content against their guidelines and block the accounts <sup>[N40 (2024)](#n40)</sup>. Kamrul said he still had to contact TikTok almost daily about new accounts, and effective action was not always taken <sup>[N40 (2024)](#n40)</sup>.
 
 **Complaining to the ICO:**
 
-1. Complain to the platform or organisation first and keep a copy <sup>[55 (2024)](#o55)</sup>.
-2. File online on the ICO website with the organisation's email address and that copy; the ICO helpline is 0303 123 1113 <sup>[55 (2024)](#o55)</sup>.
-3. Complaints were being assigned to a case officer within 14 weeks <sup>[55 (2024)](#o55)</sup>.
+1. Complain to the platform or organisation first and keep a copy <sup>[60 (2024)](#o60)</sup>.
+2. File online on the ICO website with the organisation's email address and that copy; the ICO helpline is 0303 123 1113 <sup>[60 (2024)](#o60)</sup>.
+3. Complaints were being assigned to a case officer within 14 weeks <sup>[60 (2024)](#o60)</sup>.
 
 > **Need to know**
 > - Does the ICO act on videos misusing an adult's personal data when no children are involved?
@@ -682,10 +689,10 @@ Several Bangladeshi women living in the UK told the BBC in 2024 that a Banglades
 
 ## 13 Contacts
 
-- **Bangladesh High Commission, London:** 28 Queen's Gate, London SW7 5JA; telephone +44 20 7584 0081 to 0084 <sup>[56 (2022)](#o56)</sup>. Consular hours Monday to Thursday 10:30 to 13:00 and 14:00 to 16:00, Friday 10:30 to 12:30 and 14:00 to 16:00; appointments are mandatory for passport, NID, NVR (No Visa Required) and power-of-attorney services <sup>[57](#o57), [58](#o58)</sup>. Consular hotline +44 7466 576150, WhatsApp text and voice messages only, no calls <sup>[58](#o58)</sup>. Consular matters: mca@bhclondon.org.uk; welfare: welfare.london@mofa.gov.bd <sup>[59](#o59)</sup>. It no longer accepts MRP (machine-readable passport) reissues and directs people to the e-passport <sup>[58](#o58)</sup>. There is also an Assistant High Commission in Manchester <sup>[58](#o58)</sup>.
-- **British High Commission, Dhaka:** United Nations Road, Baridhara, Dhaka 1212, open to the public by appointment only <sup>[60](#o60)</sup>.
-- **UK visa application centres in Bangladesh:** book only after applying online on GOV.UK <sup>[37](#o37)</sup>.
-- **Migrant Help UK (asylum seekers):** 0808 801 0503, free <sup>[54](#o54)</sup>.
+- **Bangladesh High Commission, London:** 28 Queen's Gate, London SW7 5JA; telephone +44 20 7584 0081 to 0084 <sup>[61 (2022)](#o61)</sup>. Consular hours Monday to Thursday 10:30 to 13:00 and 14:00 to 16:00, Friday 10:30 to 12:30 and 14:00 to 16:00; appointments are mandatory for passport, NID, NVR (No Visa Required) and power-of-attorney services <sup>[62](#o62), [63](#o63)</sup>. Consular hotline +44 7466 576150, WhatsApp text and voice messages only, no calls <sup>[63](#o63)</sup>. Consular matters: mca@bhclondon.org.uk; welfare: welfare.london@mofa.gov.bd <sup>[64](#o64)</sup>. It no longer accepts MRP (machine-readable passport) reissues and directs people to the e-passport <sup>[63](#o63)</sup>. There is also an Assistant High Commission in Manchester <sup>[63](#o63)</sup>.
+- **British High Commission, Dhaka:** United Nations Road, Baridhara, Dhaka 1212, open to the public by appointment only <sup>[65](#o65)</sup>.
+- **UK visa application centres in Bangladesh:** book only after applying online on GOV.UK <sup>[40](#o40)</sup>.
+- **Migrant Help UK (asylum seekers):** 0808 801 0503, free <sup>[59](#o59)</sup>.
 - **British Council:** held the 2024 Commonwealth Scholars' pre-departure briefing <sup>[N9 (2024)](#n9)</sup>.
 
 > **Need to know**
@@ -732,33 +739,38 @@ Several Bangladeshi women living in the UK told the BBC in 2024 that a Banglades
 31. <a id="o31"></a>GOV.UK, 18 Nov 2026. [Employment agencies and businesses](https://www.gov.uk/employment-agencies-and-businesses). Accessed 17 Dec 2026.
 32. <a id="o32"></a>Home Office, 25 Nov 2026. [Domestic abuse: how to get help](https://www.gov.uk/guidance/domestic-abuse-how-to-get-help). Accessed 17 Dec 2026.
 33. <a id="o33"></a>GOV.UK, 18 Sep 2026. [Find an immigration adviser](https://www.gov.uk/find-an-immigration-adviser). Accessed 23 Nov 2026.
-34. <a id="o34"></a>UK Visas and Immigration (GOV.UK), 12 Mar 2025. [Bangladesh: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-bangladesh). Accessed 23 Nov 2026. Possibly outdated.
-35. <a id="o35"></a>UK Visas and Immigration (GOV.UK), 27 Oct 2026. [Tuberculosis tests for visa applicants](https://www.gov.uk/tb-test-visa/print). Accessed 23 Nov 2026.
-36. <a id="o36"></a>UK Visas and Immigration (GOV.UK), 12 Mar 2025. [Tuberculosis testing in Bangladesh](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-bangladesh/tuberculosis-testing-in-bangladesh). Accessed 23 Nov 2026. Possibly outdated.
-37. <a id="o37"></a>UK Visas and Immigration (GOV.UK), 19 Nov 2026. [Find a visa application centre](https://www.gov.uk/find-a-visa-application-centre). Accessed 23 Nov 2026.
-38. <a id="o38"></a>Home Office (GOV.UK), 9 Sep 2026. [Ask for a visa administrative review](https://www.gov.uk/ask-for-a-visa-administrative-review/print). Accessed 23 Nov 2026.
-39. <a id="o39"></a>UK Visas and Immigration (GOV.UK), 13 Nov 2026. [eVisas: set up a UKVI account to access your eVisa](https://www.gov.uk/get-access-evisa). Accessed 23 Nov 2026.
-40. <a id="o40"></a>UK Visas and Immigration (GOV.UK), 13 Nov 2026. [eVisas: travel with your eVisa](https://www.gov.uk/evisa/travel-with-evisa). Accessed 23 Nov 2026.
-41. <a id="o41"></a>Commonwealth Scholarship Commission in the UK, Oct 2026. [Commonwealth Master's Scholarships](https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/). Accessed 23 Nov 2026.
-42. <a id="o42"></a>Commonwealth Scholarship Commission in the UK. [National nominating agencies](https://cscuk.fcdo.gov.uk/national-nominating-agencies/). Accessed 23 Nov 2026. Undated: possibly outdated.
-43. <a id="o43"></a>Home Office (GOV.UK), 24 Jun 2011. [Eight arrests as Bangladesh visa forgery factory is shut down](https://www.gov.uk/government/news/eight-arrests-as-bangladesh-visa-forgery-factory-is-shut-down). Accessed 23 Nov 2026. Possibly outdated.
-44. <a id="o44"></a>Fair Work Agency, 19 Nov 2026. [How to report serious abuse or exploitation at work](https://www.gov.uk/guidance/how-to-report-serious-abuse-or-exploitation-at-work). Accessed 17 Dec 2026.
-45. <a id="o45"></a>Home Office, 8 Dec 2025. [Part Suitability: additional grounds for cancellation of entry clearance and permission (version 3.0)](https://assets.publishing.service.gov.uk/media/6936f51992da4705a575d43e/Part_Suitability_Additional_grounds_for_cancellation_of_entry_clearance_and_permission.pdf). Accessed 17 Dec 2026. Possibly outdated.
-46. <a id="o46"></a>Department of Health and Social Care, 12 May 2025. [Support offer to international ASC workers whose employer's sponsor licence has been revoked](https://www.gov.uk/government/publications/support-offer-to-international-asc-workers-whose-employers-sponsor-licence-has-been-revoked/support-offer-to-international-asc-workers-whose-employers-sponsor-licence-has-been-revoked). Accessed 17 Dec 2026. Possibly outdated.
-47. <a id="o47"></a>Department of Health and Social Care, 14 Apr 2026. [International recruitment regional fund for the adult social care sector 2026 to 2027](https://www.gov.uk/government/publications/international-recruitment-regional-fund-for-the-adult-social-care-sector-2026-to-2027). Accessed 17 Dec 2026.
-48. <a id="o48"></a>GOV.UK, 17 Dec 2026. [Seasonal Worker visa (Temporary Work), printable version](https://www.gov.uk/seasonal-worker-visa/print). Accessed 17 Dec 2026.
-49. <a id="o49"></a>UK Visas and Immigration, 22 Jul 2025. [Skilled Worker visa: eligible occupations and codes](https://www.gov.uk/government/publications/skilled-worker-visa-eligible-occupations/skilled-worker-visa-eligible-occupations-and-codes). Accessed 17 Dec 2026. Possibly outdated.
-50. <a id="o50"></a>Home Office, 27 Aug 2026. [Immigration system statistics, year ending June 2026: How many people claim asylum in the UK?](https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk). Accessed 23 Nov 2026.
-51. <a id="o51"></a>Home Office (GOV.UK), 19 Oct 2026. [Working in the UK whilst an asylum case is considered](https://www.gov.uk/government/publications/working-whilst-an-asylum-claim-is-considered/working-in-the-uk-whilst-an-asylum-case-is-considered). Accessed 24 Nov 2026.
-52. <a id="o52"></a>Home Office, 10 Dec 2026. [Immigration Rules part 11B: asylum](https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-11b). Accessed 17 Dec 2026.
-53. <a id="o53"></a>Home Office (GOV.UK), 13 Nov 2026. [Asylum support](https://www.gov.uk/asylum-support/print). Accessed 23 Nov 2026.
-54. <a id="o54"></a>Home Office (GOV.UK), 13 Nov 2026. [Asylum helplines](https://www.gov.uk/asylum-helplines). Accessed 24 Nov 2026.
-55. <a id="o55"></a>Information Commissioner's Office, 1 Oct 2024. [Make a complaint about how an organisation has used your personal information (archived)](https://ico.org.uk/make-a-complaint/data-protection-complaints/data-protection-complaints/). Accessed 23 Nov 2026. Archived copy, Wayback Machine, 1 Oct 2024: [https://web.archive.org/web/20241001023811/https://ico.org.uk/make-a-complaint/data-protection-complaints/data-protection-complaints/](https://web.archive.org/web/20241001023811/https://ico.org.uk/make-a-complaint/data-protection-complaints/data-protection-complaints/). Possibly outdated.
-56. <a id="o56"></a>Ministry of Foreign Affairs, Bangladesh, 19 Aug 2022. [Bangladesh missions abroad (archived)](https://mofa.portal.gov.bd/site/page/013ad4d9-5f3b-4b29-b772-6af04c351095). Accessed 23 Nov 2026. Archived copy, Wayback Machine, 19 Aug 2022: [https://web.archive.org/web/20220819172650/https://mofa.portal.gov.bd/site/page/013ad4d9-5f3b-4b29-b772-6af04c351095](https://web.archive.org/web/20220819172650/https://mofa.portal.gov.bd/site/page/013ad4d9-5f3b-4b29-b772-6af04c351095). Possibly outdated.
-57. <a id="o57"></a>Bangladesh High Commission, London, 2026. [Office hours and list of holidays 2026](https://bhclondon.org.uk/list-of-holidays). Accessed 23 Nov 2026.
-58. <a id="o58"></a>Bangladesh High Commission, London, Nov 2026. [Bangladesh High Commission London: home page](https://bhclondon.org.uk/). Accessed 23 Nov 2026.
-59. <a id="o59"></a>Bangladesh High Commission, London. [List of Officers](https://bhclondon.org.uk/list-of-officers). Accessed 23 Nov 2026. Undated: possibly outdated.
-60. <a id="o60"></a>Foreign, Commonwealth & Development Office (GOV.UK), 12 Nov 2026. [British High Commission Dhaka](https://www.gov.uk/world/organisations/british-high-commission-dhaka). Accessed 23 Nov 2026.
+34. <a id="o34"></a>UK Home Office, 17 Dec 2026. [Register of licensed sponsors: students](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students). Accessed 18 Dec 2026.
+35. <a id="o35"></a>UK Home Office, 17 Dec 2026. [Register of student sponsors: preview page](https://www.gov.uk/csv-preview/6b23af13151adcdc01d0c9b4/SP_-_Student_and_Child_Student_Web_Register_-_2026-12-17.csv). Accessed 18 Dec 2026.
+36. <a id="o36"></a>UK Home Office, 3 Dec 2026. [Buckinghamshire New University's student sponsor licence revoked](https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked). Accessed 18 Dec 2026.
+37. <a id="o37"></a>UK Visas and Immigration (GOV.UK), 12 Mar 2025. [Bangladesh: tuberculosis test clinics for a UK visa](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-bangladesh). Accessed 23 Nov 2026. Possibly outdated.
+38. <a id="o38"></a>UK Visas and Immigration (GOV.UK), 27 Oct 2026. [Tuberculosis tests for visa applicants](https://www.gov.uk/tb-test-visa/print). Accessed 23 Nov 2026.
+39. <a id="o39"></a>UK Visas and Immigration (GOV.UK), 12 Mar 2025. [Tuberculosis testing in Bangladesh](https://www.gov.uk/government/publications/tuberculosis-test-for-a-uk-visa-clinics-in-bangladesh/tuberculosis-testing-in-bangladesh). Accessed 23 Nov 2026. Possibly outdated.
+40. <a id="o40"></a>UK Visas and Immigration (GOV.UK), 19 Nov 2026. [Find a visa application centre](https://www.gov.uk/find-a-visa-application-centre). Accessed 23 Nov 2026.
+41. <a id="o41"></a>Home Office (GOV.UK), 9 Sep 2026. [Ask for a visa administrative review](https://www.gov.uk/ask-for-a-visa-administrative-review/print). Accessed 23 Nov 2026.
+42. <a id="o42"></a>UK Visas and Immigration (GOV.UK), 13 Nov 2026. [eVisas: set up a UKVI account to access your eVisa](https://www.gov.uk/get-access-evisa). Accessed 23 Nov 2026.
+43. <a id="o43"></a>UK Visas and Immigration (GOV.UK), 13 Nov 2026. [eVisas: travel with your eVisa](https://www.gov.uk/evisa/travel-with-evisa). Accessed 23 Nov 2026.
+44. <a id="o44"></a>Commonwealth Scholarship Commission in the UK, Oct 2026. [Commonwealth Master's Scholarships](https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/). Accessed 23 Nov 2026.
+45. <a id="o45"></a>Commonwealth Scholarship Commission in the UK. [National nominating agencies](https://cscuk.fcdo.gov.uk/national-nominating-agencies/). Accessed 23 Nov 2026. Undated: possibly outdated.
+46. <a id="o46"></a>Home Office (GOV.UK), 24 Jun 2011. [Eight arrests as Bangladesh visa forgery factory is shut down](https://www.gov.uk/government/news/eight-arrests-as-bangladesh-visa-forgery-factory-is-shut-down). Accessed 23 Nov 2026. Possibly outdated.
+47. <a id="o47"></a>UK Home Office, 17 Dec 2026. [Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers). Accessed 18 Dec 2026.
+48. <a id="o48"></a>UK Home Office, 17 Dec 2026. [Register of worker sponsors: preview page](https://www.gov.uk/csv-preview/6b23af53151adcdc01d0c9b5/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-17.csv). Accessed 18 Dec 2026.
+49. <a id="o49"></a>Fair Work Agency, 19 Nov 2026. [How to report serious abuse or exploitation at work](https://www.gov.uk/guidance/how-to-report-serious-abuse-or-exploitation-at-work). Accessed 17 Dec 2026.
+50. <a id="o50"></a>Home Office, 8 Dec 2025. [Part Suitability: additional grounds for cancellation of entry clearance and permission (version 3.0)](https://assets.publishing.service.gov.uk/media/6936f51992da4705a575d43e/Part_Suitability_Additional_grounds_for_cancellation_of_entry_clearance_and_permission.pdf). Accessed 17 Dec 2026. Possibly outdated.
+51. <a id="o51"></a>Department of Health and Social Care, 12 May 2025. [Support offer to international ASC workers whose employer's sponsor licence has been revoked](https://www.gov.uk/government/publications/support-offer-to-international-asc-workers-whose-employers-sponsor-licence-has-been-revoked/support-offer-to-international-asc-workers-whose-employers-sponsor-licence-has-been-revoked). Accessed 17 Dec 2026. Possibly outdated.
+52. <a id="o52"></a>Department of Health and Social Care, 14 Apr 2026. [International recruitment regional fund for the adult social care sector 2026 to 2027](https://www.gov.uk/government/publications/international-recruitment-regional-fund-for-the-adult-social-care-sector-2026-to-2027). Accessed 17 Dec 2026.
+53. <a id="o53"></a>GOV.UK, 17 Dec 2026. [Seasonal Worker visa (Temporary Work), printable version](https://www.gov.uk/seasonal-worker-visa/print). Accessed 17 Dec 2026.
+54. <a id="o54"></a>UK Visas and Immigration, 22 Jul 2025. [Skilled Worker visa: eligible occupations and codes](https://www.gov.uk/government/publications/skilled-worker-visa-eligible-occupations/skilled-worker-visa-eligible-occupations-and-codes). Accessed 17 Dec 2026. Possibly outdated.
+55. <a id="o55"></a>Home Office, 27 Aug 2026. [Immigration system statistics, year ending June 2026: How many people claim asylum in the UK?](https://www.gov.uk/government/statistics/immigration-system-statistics-year-ending-june-2026/how-many-people-claim-asylum-in-the-uk). Accessed 23 Nov 2026.
+56. <a id="o56"></a>Home Office (GOV.UK), 19 Oct 2026. [Working in the UK whilst an asylum case is considered](https://www.gov.uk/government/publications/working-whilst-an-asylum-claim-is-considered/working-in-the-uk-whilst-an-asylum-case-is-considered). Accessed 24 Nov 2026.
+57. <a id="o57"></a>Home Office, 10 Dec 2026. [Immigration Rules part 11B: asylum](https://www.gov.uk/guidance/immigration-rules/immigration-rules-part-11b). Accessed 17 Dec 2026.
+58. <a id="o58"></a>Home Office (GOV.UK), 13 Nov 2026. [Asylum support](https://www.gov.uk/asylum-support/print). Accessed 23 Nov 2026.
+59. <a id="o59"></a>Home Office (GOV.UK), 13 Nov 2026. [Asylum helplines](https://www.gov.uk/asylum-helplines). Accessed 24 Nov 2026.
+60. <a id="o60"></a>Information Commissioner's Office, 1 Oct 2024. [Make a complaint about how an organisation has used your personal information (archived)](https://ico.org.uk/make-a-complaint/data-protection-complaints/data-protection-complaints/). Accessed 23 Nov 2026. Archived copy, Wayback Machine, 1 Oct 2024: [https://web.archive.org/web/20241001023811/https://ico.org.uk/make-a-complaint/data-protection-complaints/data-protection-complaints/](https://web.archive.org/web/20241001023811/https://ico.org.uk/make-a-complaint/data-protection-complaints/data-protection-complaints/). Possibly outdated.
+61. <a id="o61"></a>Ministry of Foreign Affairs, Bangladesh, 19 Aug 2022. [Bangladesh missions abroad (archived)](https://mofa.portal.gov.bd/site/page/013ad4d9-5f3b-4b29-b772-6af04c351095). Accessed 23 Nov 2026. Archived copy, Wayback Machine, 19 Aug 2022: [https://web.archive.org/web/20220819172650/https://mofa.portal.gov.bd/site/page/013ad4d9-5f3b-4b29-b772-6af04c351095](https://web.archive.org/web/20220819172650/https://mofa.portal.gov.bd/site/page/013ad4d9-5f3b-4b29-b772-6af04c351095). Possibly outdated.
+62. <a id="o62"></a>Bangladesh High Commission, London, 2026. [Office hours and list of holidays 2026](https://bhclondon.org.uk/list-of-holidays). Accessed 23 Nov 2026.
+63. <a id="o63"></a>Bangladesh High Commission, London, Nov 2026. [Bangladesh High Commission London: home page](https://bhclondon.org.uk/). Accessed 23 Nov 2026.
+64. <a id="o64"></a>Bangladesh High Commission, London. [List of Officers](https://bhclondon.org.uk/list-of-officers). Accessed 23 Nov 2026. Undated: possibly outdated.
+65. <a id="o65"></a>Foreign, Commonwealth & Development Office (GOV.UK), 12 Nov 2026. [British High Commission Dhaka](https://www.gov.uk/world/organisations/british-high-commission-dhaka). Accessed 23 Nov 2026.
 
 <a id="needs-an-official-source"></a>
 
@@ -795,13 +807,16 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n25"></a>N25. TV3 Bangla (YouTube), 10 Jul 2023. [কেয়ার ভিসা নিয়ে এসে ভোগান্তিতে](https://www.youtube.com/watch?v=zSzic4hkLes). Accessed 17 Dec 2026. Possibly outdated.
 - <a id="n26"></a>N26. 2A NEWS (YouTube), 15 Jul 2023. [যে ৩টি সমস্যায় জর্জরিত কেয়ার ভিসা](https://www.youtube.com/watch?v=P4xdjKzNWfo). Accessed 17 Dec 2026. Possibly outdated.
 - <a id="n27"></a>N27. BB TV (YouTube), 4 Feb 2025. [লন্ডনে বাংলাদেশি অল্প বয়সী মেয়েদের প্র‍'তারণার এক কঠিন জীবন।  UK Bangladeshi Women | BBTV](https://www.youtube.com/watch?v=1h8t5-c94hY). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n28"></a>N28. Prothom Alo, 26 Jul 2025. [যুক্তরাজ্যগামী বাংলাদেশি শিক্ষার্থীদের জন্য ব্রিটিশ কাউন্সিলের প্রিডিপারচার ব্রিফিং](https://www.prothomalo.com/education/higher-education/aygc55wulu). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n29"></a>N29. Prothom Alo, 4 Jul 2024. [বিদেশে পড়াশোনার সঙ্গে কাজের সুযোগ, এই পাঁচ দেশ হতে পারে গন্তব্য](https://www.prothomalo.com/education/higher-education/6ngsgospii). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n30"></a>N30. Prothom Alo, 18 Aug 2024. [যুক্তরাজ্যের কমনওয়েলথ স্কলারশিপ: পিএইচডি প্রোগ্রামে বাংলাদেশিদের সুযোগ](https://www.prothomalo.com/education/scholarship/mdp8cv2mv4). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n31"></a>N31. Prothom Alo, 24 Mar 2024. [বাংলাদেশিদের জন্য যুক্তরাজ্যর গ্রেট স্কলারশিপ, প্রতিটি বৃত্তি ১০ হাজার পাউন্ডের](https://www.prothomalo.com/education/scholarship/txnt3um7do). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n32"></a>N32. Unseen (UK charity). [UK Modern Slavery & Exploitation Helpline](https://www.modernslaveryhelpline.org/). Accessed 17 Dec 2026. Undated: possibly outdated.
-- <a id="n33"></a>N33. TV3 Bangla (YouTube), 17 Jun 2026. [কোম্পানি রিভোকড, কিন্তু ৬০ দিনের চিঠি আসেনি— এখন কী করবেন? | TV3Bangla](https://www.youtube.com/watch?v=ubb1MAmruQQ). Accessed 17 Dec 2026.
-- <a id="n34"></a>N34. Prothom Alo, 18 Nov 2025. [যুক্তরাজ্যে অভিবাসন নীতির ব্যাপক পরিবর্তন, বাংলাদেশিদের ওপর কী প্রভাব পড়বে](https://www.prothomalo.com/video/international/af9ubu1t1f). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n35"></a>N35. Prothom Alo, 13 Dec 2025. [যুক্তরাজ্যে নাগরিকত্ব হারাতে পারেন বাংলাদেশি, পাকিস্তানি, ভারতীয় বংশোদ্ভূতসহ ৯০ লাখ মানুষ](https://www.prothomalo.com/world/ljvyonxb5h). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n36"></a>N36. Prothom Alo, 25 Nov 2025. [প্রবাসীদের ভোটার নিবন্ধনে উৎসাহিত করতে লন্ডনে প্রচার](https://www.prothomalo.com/bangladesh/3qw8lp8b6l). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n37"></a>N37. Prothom Alo, 2 Apr 2024. [টিকটকে ট্রলের শিকার হয়ে যুক্তরাজ্য-ফ্রান্সে যন্ত্রণার জীবন বাংলাদেশি নারীদের](https://www.prothomalo.com/world/europe/sjrdz52mhz). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n28"></a>N28. The Honest Migrant (YouTube), 24 Oct 2026. [অফার লেটার হাতে পেলেই খুশি হবেন না — আসল না নকল, যাচাইয়ের ৫টি নিয়ম](https://www.youtube.com/watch?v=ZNk9b3iRZAI). Accessed 17 Dec 2026.
+- <a id="n29"></a>N29. Home Office (YouTube), 17 Jun 2026. [How to Create a UK Visas and Immigration (UKVI) Account to Access Your eVisa](https://www.youtube.com/watch?v=qHpgBAP0xGM). Accessed 17 Dec 2026.
+- <a id="n30"></a>N30. Prothom Alo, 26 Jul 2025. [যুক্তরাজ্যগামী বাংলাদেশি শিক্ষার্থীদের জন্য ব্রিটিশ কাউন্সিলের প্রিডিপারচার ব্রিফিং](https://www.prothomalo.com/education/higher-education/aygc55wulu). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n31"></a>N31. Prothom Alo, 4 Jul 2024. [বিদেশে পড়াশোনার সঙ্গে কাজের সুযোগ, এই পাঁচ দেশ হতে পারে গন্তব্য](https://www.prothomalo.com/education/higher-education/6ngsgospii). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n32"></a>N32. Prothom Alo, 18 Aug 2024. [যুক্তরাজ্যের কমনওয়েলথ স্কলারশিপ: পিএইচডি প্রোগ্রামে বাংলাদেশিদের সুযোগ](https://www.prothomalo.com/education/scholarship/mdp8cv2mv4). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n33"></a>N33. Prothom Alo, 24 Mar 2024. [বাংলাদেশিদের জন্য যুক্তরাজ্যর গ্রেট স্কলারশিপ, প্রতিটি বৃত্তি ১০ হাজার পাউন্ডের](https://www.prothomalo.com/education/scholarship/txnt3um7do). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n34"></a>N34. Desi Boy in UK (YouTube), 13 Dec 2026. [UK CoS Letter Real or Fake? How to Check a UK Job Offer Before You Pay | Urdu #uk](https://www.youtube.com/watch?v=eHw45jlZ_30). Accessed 17 Dec 2026.
+- <a id="n35"></a>N35. Unseen (UK charity). [UK Modern Slavery & Exploitation Helpline](https://www.modernslaveryhelpline.org/). Accessed 17 Dec 2026. Undated: possibly outdated.
+- <a id="n36"></a>N36. TV3 Bangla (YouTube), 17 Jun 2026. [কোম্পানি রিভোকড, কিন্তু ৬০ দিনের চিঠি আসেনি— এখন কী করবেন? | TV3Bangla](https://www.youtube.com/watch?v=ubb1MAmruQQ). Accessed 17 Dec 2026.
+- <a id="n37"></a>N37. Prothom Alo, 18 Nov 2025. [যুক্তরাজ্যে অভিবাসন নীতির ব্যাপক পরিবর্তন, বাংলাদেশিদের ওপর কী প্রভাব পড়বে](https://www.prothomalo.com/video/international/af9ubu1t1f). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n38"></a>N38. Prothom Alo, 13 Dec 2025. [যুক্তরাজ্যে নাগরিকত্ব হারাতে পারেন বাংলাদেশি, পাকিস্তানি, ভারতীয় বংশোদ্ভূতসহ ৯০ লাখ মানুষ](https://www.prothomalo.com/world/ljvyonxb5h). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n39"></a>N39. Prothom Alo, 25 Nov 2025. [প্রবাসীদের ভোটার নিবন্ধনে উৎসাহিত করতে লন্ডনে প্রচার](https://www.prothomalo.com/bangladesh/3qw8lp8b6l). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n40"></a>N40. Prothom Alo, 2 Apr 2024. [টিকটকে ট্রলের শিকার হয়ে যুক্তরাজ্য-ফ্রান্সে যন্ত্রণার জীবন বাংলাদেশি নারীদের](https://www.prothomalo.com/world/europe/sjrdz52mhz). Accessed 23 Nov 2026. Possibly outdated.

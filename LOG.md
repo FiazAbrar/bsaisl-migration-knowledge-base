@@ -18,6 +18,35 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-18 · What the work really is and what is left each month; delivery riders by country · agent for Abrar
+
+- **Why:** people ask what the body does all day, where they sleep, and what is really left. The jobs guide told prices and offers, not this. A delivery rider who asked the bot got only Qatar.
+- **Done:** 61 videos read in full, 49 cited, with three studies (Equidem on riders, Nepal's cost survey of 2023, Vital Signs on heat) and three news pages.
+  - Jobs guide, new: "What is left at the end of the month" (seven men's months in one table, what Nepalis and Indians pay, rooms and food, what worked when pay stopped); a working day for building, herding, restaurants, guards, cleaning in Kuwait and Qatar, a welder, a house driver; "Delivery riders: which countries, and what it costs" with counts by month, and "Riding for a food app"; "Scrap, recycling and rubbish".
+  - UAE: no rider cleared in November or the first half of December 2026, after 323 in September. Serbia: 175 in half of December. Scrap: 72 people in all of 2026.
+  - Serbia: since 27 June 2026 a throttle e-bike is a moped (licence, registration, insurance, helmet). Nepal's 4.1 months for Saudi Arabia against Bangladesh's 19.7.
+  - Country guides corrected: Qatar (rooms, guards), Kuwait (new cleaners still on KD 75 in November 2025; Captech paid once through the Embassy, deported after a strike), UAE (guards, labourer, rider costs in 2026), Saudi Arabia (food with a company room, what each nation pays for a visa), Oman (a wage case won, with dates and fee), Singapore, Malaysia; pointers in Maldives and Other destinations.
+- **Where:** `global/jobs` (facts WK; `count_clearances.py` now counts riders and scrap), the guides above, `passes/2026-12-17-jobs-study/roads/work-money/` (`findings.md`, `videos.csv`, `answered.csv`, transcripts).
+- **Checked by:** build, `kb:check`, every WK quote against the saved files, minutes against YouTube's captions for six videos. A fresh checker found 21 points (`check.md`); all fixed, and `findings.md` says where our wording differs. Main's `global/jobs` merged in.
+- **Tried and dropped:** presenters who read a script; a video that says Maldives resorts pay workers up to Tk 5 lakh; income claims of Tk 2 lakh for riders.
+- **Limits:** one man's month is not an average, and men who are doing well film more. The Bangladesh and Nepal cost surveys cover different years.
+- **Open:** a full payslip for 2026; a Bangladeshi rider in the Maldives; how many sent to Serbia for delivery really deliver; why the UAE stopped clearing riders.
+
+---
+
+## 2026-12-18 · Checking papers and booking for Italy, Japan, the UK and seven more, from how-to videos · agent for Abrar
+
+- **Why:** the guides said what to check, but not which button to press. Two payment and login rules had also changed.
+- **Done:** 35 videos (2020 to December 2026) transcribed, 31 cited, checked against the official sites. 164 facts (EV).
+  - Italy: seeing the nulla osta in the employer's own ALI account, word by word; the post-office kit; the permit's status; booking the Questura; a missed or late fingerprint date. SPID needs an Italian identity card, not the permesso.
+  - Japan: bKash and Nagad no longer pay for the tests (Prometric, 17 September 2026); the care test is two tests; a COE lasts three months from its date; the waiting line; ISA's list of 822 schools; the residence card app; a false Japan visa.
+  - UK: checking an offer, a CAS and a CoS; Buckinghamshire New University lost its student licence on 3 December 2026.
+  - Romania: the free check of a visa sticker, and what is known about the permit. Shorter: Greece, Kyrgyzstan, Brunei, Portugal.
+- **Where:** `countries/italy`, `japan`, `united-kingdom`, `greece`, `kyrgyzstan`, `brunei`, `global/other-destinations`; `passes/2026-12-17-jobs-study/roads/portals-europe/` (`findings.md`, `videos.csv`, `answered.csv`: 1 question answered, 8 half, 6 not).
+- **Checked by:** build, quotes against the saved files, minutes against YouTube's captions where there are any. A fresh checker found 20 problems (`check.md`), all dealt with. `kb:check` passes.
+- **Tried and dropped:** nothing new for Germany and Cambodia in the videos that could be opened. YouTube refused five videos.
+- **Open:** the transcription account ran out of credit on 17 December (OpenRouter 402), so the pictures of some videos are unread. No video shows a forged nulla osta's mistakes or the price of a VFS date in Dhaka.
+
 ## 2026-12-18 · Who said it: a guest is no longer mistaken for the channel's owner · agent for Abrar
 
 - **Done:** every point in the fresh reader's check, then the same kinds everywhere. Where the speaker isn't the channel's owner, the guides now say "interviewed by X", "told X" or "filmed by X" (about 140 places). Rakib Khan, who runs both Rakib On Camera and tGal, is one source under one name (Qatar, Germany, Jobs, FAQ). Bp Shojib Khan's own visa is told as his, with the note that his channel advertises Saudi visas. "Trainer" is gone from the Saudi skill test. Sajib is told by what his video shows, with his own denial that he trades in visas. Canada 176, Jobs 88, Departure 140 and the two loan lines of Aslam now say what the source says.

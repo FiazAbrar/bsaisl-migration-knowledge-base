@@ -794,7 +794,7 @@ Yes, but only with a job first. Bangladesh cleared 7,968 people for Portugal fro
 
 **The main work visa is the D1.** You need a work contract for at least 12 months, signed by you and the company [YT0141]. The visa isn't for looking for work [YT0001]. The steps:
 
-1. **The company asks for your appointment.** You can't book a date yourself at VFS, the embassy's visa centre [YT0003]. The owner must write to the Portuguese embassy in New Delhi, which decides the date [YT0004, YT0006]. VFS then sends the date to your own email [YT0005].
+1. **The company asks for your appointment.** You can't book a date yourself at VFS, the embassy's visa centre [YT0003]. The owner must write to the Portuguese embassy in New Delhi, which decides the date [YT0004, YT0006]. VFS then sends the date to your own email [YT0005]. AIMA now checks the company before it may ask for a date, and the whole wait is at least two months, says Europe Guide By A.R, a Bangla channel on Europe visas (October 2026) [EV0001, EV0002]. If your agency says that all dates are closed, ask it to show you the official notice [EV0003].
 2. **You get your papers ready:**
    - the signed contract [YT0141];
    - travel insurance of at least EUR 30,000 for the whole stay [YT0142];
@@ -1187,6 +1187,8 @@ BOESL, the government's own recruiting agency, sends women for house work. Its M
 
 ## Mauritius
 
+What women who sewed there say: For women going abroad to work guide, Mauritius.
+
 ### Is it open, and how people go
 
 **Yes, for some work.** Mauritius stopped new work permits for Bangladeshis in 2023, because many had left their employer to work illegally [IQ0006]. It began again in September 2025 in trades short of workers, "notably" bakery, textiles and printing [IQ0007]. Its labour minister told parliament this, a newspaper reported on 3 July 2026. 3,841 people were cleared from 1 January to 16 December 2026, against 31 in all of 2025 [IQ0001]. The biggest job name was "machine operator", 799, which doesn't say what machine [IQ0003]. About 510 were masons, 330 were for bakeries and 130 had a shop or store job [IQ0004, IQ0154]. 99 were women [IQ0002]. A clearance is permission to leave. It doesn't show who flew, who found the job or who was paid. Almost everyone there on these papers is new, so nobody knows yet how it ends.
@@ -1470,6 +1472,15 @@ Bangladesh cleared 9,863 people for Romania in 2023, 1,155 in 2025, and 1,376 fr
 
 **What Schengen changed.** Romania joined fully on 1 January 2025 [RQ0181]. With a residence permit you can visit the other member countries for up to 90 days in any 180 [RQ0063]. With only the 90-day work visa, ask the immigration office before you travel. Neither lets you work there: your papers are for an employer in Romania [RQ0019].
 
+**Is the permit or visa real?**
+
+- **The visa, free:** open [eviza.mae.ro/CheckVisaSticker](https://eviza.mae.ro/CheckVisaSticker), type the 9 digits of the sticker number ("ROU" is already there) and your passport number [EV0004]. "There are no results for your query" is a bad sign: pay nothing and don't fly until the embassy has answered you [EV0016]. "The service is currently unavailable" says nothing about your visa: try again later [EV0017]. Do this before you pay the rest, and before you fly.
+- **The work permit:** we know of no page that proves it by its number. The World Travel BD, a Bangladeshi travel channel, looked and found none (August 2026) [EV0007]. Only the immigration office that gave it can prove it:
+  1. Find the office named on the permit, and its email, on igi.mai.gov.ro [EV0011]. Write your name, your passport number, the employer, the permit's number and its date, and ask how to confirm that it is real. If they can't tell you, ask the employer to get the confirmation from them [EV0012].
+  2. Don't send your passport or money to anyone who offers to "verify" it in five minutes [EV0014].
+  3. **An account on portaligi.mai.gov.ro isn't a check.** Europe Icon Travel, an agency that sells Romanian permits, shows it as one (January 2026). It types the CNP, the personal number on the permit, into the profile of its own account [EV0005]. Some minutes later the profile shows that person's name, birth date and passport. It shows no permit, employer or job [EV0015]. So your own name there proves only that the number is yours, and no answer proves nothing. Another man's name is a bad sign [EV0006]. The World Travel BD also says not to take that site for a permit check [EV0013]. Never type someone else's number.
+- **The company:** a real company proves only that it exists, not that it hired you [EV0008]. Write to it yourself (see "Before you pay" below).
+
 **Free summer course** in Romanian language and culture: in 2026 people applied by 15 May, by email to ro.summercourses@edu.gov.ro and international@edu.gov.ro [GO0185]. The notice came through Romania's embassy in New Delhi [GO0186].
 
 > **Need to know**
@@ -1482,7 +1493,7 @@ This part and the next use eight videos, April 2025 to December 2026, and one ne
 
 **What people pay.** Brokers were asking for Tk 10 to 16 lakh in December 2026, the presenter of Chanchal Insight says [RQ0077]. A man who landed in July 2024 paid over EUR 10,000, about Tk 14 lakh. EUR 8,000 went to the agency in Bangladesh, and EUR 700 to 800 to the trip to India [RQ0048, RQ0064].
 
-**What the law allows.** A Romanian agency may take no fee and no deposit from you [RQ0008]. An agency in Bangladesh may take only what Bangladesh's law allows [RQ0009]. The ministry's limit was Tk 1.65 lakh on the government route in 2020, and Tk 4.22 lakh in one agency's permit in 2022 [RQ0045, RQ0046]. We found no newer limit. The visa, the journey and your housing are your own cost, unless the job offer says otherwise [RQ0010].
+**What the law allows.** A Romanian agency may take no fee and no deposit from you [RQ0008]. An agency in Bangladesh may take only what Bangladesh's law allows [RQ0009]. The ministry's limit was Tk 1.65 lakh on the government route in 2020, and Tk 4.22 lakh in one agency's permit in 2022 [RQ0045, RQ0046]. We found no newer limit. The visa, the journey and your housing are your own cost, unless the job offer says otherwise [RQ0010]. If the employer gives the room, the rent may be at most 25% of your pay after tax [EV0009]. An agency must give you the main facts of the job at least 10 days before you arrive, in a language you know [EV0010].
 
 **How long it takes.** A man flying to a loading job handed in his papers in 2024 and got the visa in September 2026, on a 2025 permit [RQ0080, RQ0079, RQ0167]. His agency stood beside him when he told it to Probashi TV (December 2026).
 
@@ -1578,6 +1589,7 @@ This part comes from nine videos, 2025 to December 2026. Six men living in Serbi
 
 - **The basic:** EUR 550 to 600 a month for 8 hours a day, 5 days a week, says a Bangladeshi living there (Europe Sohel, August 2026) [BQ0032]. He says the supply company mostly keeps the money for extra hours and Saturdays [BQ0033, BQ0034]. Where it does pay for them, people get EUR 700 to 900 [BQ0136].
 - **Restaurant helper, Belgrade (interviewed by Guru Europe Diary, June 2025):** 8 to 10 hours a day [BQ0038]. The restaurant pays EUR 1,200 for him. He gets EUR 550. The rest goes on his room, food, travel and tax, and to the company [BQ0035, BQ0036, BQ0037, BQ0133]. He says these companies pay late [BQ0134].
+- **Food delivery:** you pay the company about 3,000 dinars a day for room, bicycle and tax before you keep anything, says a rider from Rajshahi there (Euro TV 24, December 2025) [WK0001]. Since 27 June 2026 a bike that can move without pedalling counts as a moped: it needs at least an AM driving licence, registration, insurance and a helmet [WK0003, WK0004, WK0005]. Many sent for it are given other work, says Shahidul, who films in Serbia (Shahidul Islam Italy, December 2025) [WK0002]. See "Delivery riders: which countries, and what it costs" in the Jobs abroad guide.
 - **Warehouse worker at a Chinese sofa factory (interviewed by Saju in Europe, April 2025):** 400 dinars an hour, about EUR 3.40 at our own rate of 117 dinars to a euro. The shift is from 8 am to 8.30 pm [BQ0041, BQ0042]. At 12 paid hours for 26 days that is about EUR 1,070 a month (our sum). The man who filmed there says this factory has the longest hours and pays a little better than others [BQ0137].
 
 **Rooms.** The man who runs the channel MrShifat, who visited Serbia but doesn't live there, saw 10 to 12 men in a room in August 2025, with one bathroom [BQ0043].
