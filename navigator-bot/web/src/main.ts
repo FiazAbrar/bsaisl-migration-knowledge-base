@@ -44,7 +44,6 @@ const feed = el("feed");
 const form = el<HTMLFormElement>("composer");
 const input = el<HTMLTextAreaElement>("composer-input");
 const sendBtn = el<HTMLButtonElement>("send");
-const counter = el("counter");
 const statusEl = el("status");
 const langBtn = el<HTMLButtonElement>("lang-toggle");
 const langLabel = el("lang-label");
@@ -68,7 +67,7 @@ const fileInput = el<HTMLInputElement>("file-input");
 const attachmentEl = el("attachment");
 
 let lang: Lang = loadLang();
-let maxChars = Number(input.getAttribute("maxlength")) || 500;
+let maxChars = 20_000;
 let siteKey = "";
 let countries: Country[] = [];
 let currentSlug: string | null = null; // the guide the server is answering from, as it last told us
@@ -810,8 +809,6 @@ function refreshInput(): void {
     if (want > 160) input.style.overflowY = "auto";
   }
   const n = charCount(input.value);
-  counter.textContent = `${n}/${maxChars}`;
-  counter.classList.toggle("near", n > maxChars * 0.9);
   sendBtn.disabled = busy || (!cleanText(input.value) && !pendingFile) || n > maxChars;
 }
 
@@ -995,7 +992,6 @@ async function loadConfig(): Promise<void> {
       const n = Number(data.max_chars);
       if (Number.isInteger(n) && n > 0 && n <= 5000) {
         maxChars = n;
-        input.setAttribute("maxlength", String(n));
       }
       if (typeof data.turnstile_site_key === "string" && /^[\w-]{1,100}$/.test(data.turnstile_site_key)) {
         siteKey = data.turnstile_site_key;

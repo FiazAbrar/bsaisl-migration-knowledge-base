@@ -49,7 +49,7 @@ import { registerVisaApi } from "./web/visa-api.ts";
 export const WEB_DIST = path.join(BOT_ROOT, "web", "dist");
 const MAX_WEB_IN_FLIGHT = 4; // web answers worked on at once, so the open page can't starve WhatsApp
 const SESSION_BODY_MAX = 4096;
-const CHAT_BODY_MAX = 16 * 1024;
+const CHAT_BODY_MAX = 256 * 1024;
 const RATE_BODY_MAX = 256;
 const WEBHOOK_BODY_MAX = 1024 * 1024;
 

@@ -9,7 +9,7 @@ import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
-import { MODELS } from "./ai/models.ts";
+import { AI_TIMEOUT_MS, HISTORY_TOKENS, MODELS } from "./ai/models.ts";
 
 /** The navigator-bot folder (this file is navigator-bot/src/config.ts). */
 export const BOT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -73,12 +73,8 @@ const schema = z.object({
   DATABASE_URL: optionalText,
 
   OPENROUTER_API_KEY: optionalText,
-  LLM_TIMEOUT_MS: int(45_000, 1000),
-  // A 180-word Bangla answer can take 1,500 tokens; at that cap answers were cut off mid-sentence.
-  LLM_MAX_OUTPUT_TOKENS: int(3000, 64),
   // Tokens the answering model may think for before it answers; 0 (the default) is no thinking.
   LLM_REASONING_TOKENS: int(0, 0),
-  CONTEXT_TOKEN_BUDGET: int(3000, 200),
 
   SENTRY_DSN: optionalText,
   SENTRY_ENVIRONMENT: optionalText,
@@ -153,8 +149,7 @@ export interface Config {
     model: string;
     smallModel: string;
     timeoutMs: number;
-    maxOutputTokens: number;
-    /** Thinking budget for the answering model; 0 is none. It is added to maxOutputTokens. */
+    /** Thinking budget for the answering model; 0 is none. */
     reasoningTokens: number;
     contextTokenBudget: number;
   };
@@ -252,10 +247,9 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
       apiKey: e.OPENROUTER_API_KEY,
       model: MODELS.answer,
       smallModel: MODELS.memory,
-      timeoutMs: e.LLM_TIMEOUT_MS,
-      maxOutputTokens: e.LLM_MAX_OUTPUT_TOKENS,
+      timeoutMs: AI_TIMEOUT_MS,
       reasoningTokens: e.LLM_REASONING_TOKENS,
-      contextTokenBudget: e.CONTEXT_TOKEN_BUDGET,
+      contextTokenBudget: HISTORY_TOKENS,
     },
     sentry: { dsn: e.SENTRY_DSN, environment: e.SENTRY_ENVIRONMENT ?? env },
     docs: {
