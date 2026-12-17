@@ -16,7 +16,7 @@
 - yABkcGfghVA: praises firms by name. Nothing used.
 - lsObTgbWWvc: not there, and promises to name an agency next. Nothing used.
 
-**Selling:** no one in the 19 kept offers a visa. Two descriptions and two men invite questions. I left out the businessman's claims that nearly everyone is now legal and that nobody on a visa can become illegal.
+**Selling:** I read the start of every description by hand (the first 900 characters); none offers a visa. `seller_check.py` found no visa offer in the speech, but YouTube blocked it from reading descriptions. The vlogger and the worker who makes videos invite people to contact them; the worker says he doesn't know visa prices. I left out the businessman's claims that nearly everyone is now legal and that nobody on a visa can become illegal.
 
 ## 2. By date
 

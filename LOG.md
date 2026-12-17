@@ -24,6 +24,8 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Done:** a part on each from 60 videos transcribed in full and the country guides, with worked sums and every fact sourced. Pointers from the Saudi and Maldives guides. The bot knows the new parts exist. `passes/2026-12-17-jobs-study/ROAD.md` says how to do one road from start to finish.
 - **What stands out:** Saudi warehouse and packing visas have nearly dried up (24,549 cleared in January, 530 in November; we don't know why). Saudi cleaning is steady but badly paid: even the good case takes longer than most contracts.
 - **Checked by:** an independent checker for each part. They sent back 25 problems, all fixed but one small one. The worst: the Maldives part left out a worker's warning about raids; the cleaning part left out a technician who says most firms pay far less; the advice on the BMET card would have passed a supplier's visa; the bad warehouse sum used the cheapest food. They read the transcripts, not the audio.
+- **Maldives guide:** it turned pay into taka at the official rate, about a third more than workers get. It now says so.
+- **Sellers:** YouTube refused 15 of the warehouse videos' descriptions, so only their transcripts were checked for signs of selling. `seller_check.py` no longer lets a refused run erase earlier results.
 - **Counts:** `count_clearances.py` gives the same order every time now when two countries tie; four old quotes were updated to match.
 - **Open:** what people pay for the warehouse visas; any woman, tank cleaner or garden cleaner in their own words; one Maldives video YouTube would not give us.
 

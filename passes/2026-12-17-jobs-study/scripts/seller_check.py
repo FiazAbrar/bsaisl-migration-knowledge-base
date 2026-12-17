@@ -22,6 +22,9 @@ for f, d in zip(files, D):
     said = [k for k in ("phone or WhatsApp", "offers a visa or job") if re.search(SIGNS[k], body, re.I)]
     hit = next((re.sub(r"\s+", " ", d[max(0, m.start() - 70):m.end() + 70]) for k in here for m in [re.search(SIGNS[k], d, re.I)] if m), "")
     out.append({"road": f.split("/")[-3], "id": os.path.basename(f)[:-3], "channel": ch, "description_read": "no" if d is None else "yes", "signs_in_description": "; ".join(here), "signs_in_speech": "; ".join(said), "words": re.sub(r"[+]?[\d০-৯][\d০-৯ -]{8,}", "[number]", re.sub(r"[\w.+-]+@[\w-]+\.\w+", "[email]", hit))})
+# YouTube sometimes refuses: never let a description that couldn't be read replace one read before.
+before = {r["id"]: r for r in csv.DictReader(open(HERE + "/roads/seller-signs.csv", encoding="utf-8"))} if os.path.exists(HERE + "/roads/seller-signs.csv") else {}
+out = [before[o["id"]] if o["description_read"] == "no" and before.get(o["id"], {}).get("description_read") == "yes" else o for o in out]
 with open(HERE + "/roads/seller-signs.csv", "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=out[0].keys()); w.writeheader(); w.writerows(out)
 print(len(out), "videos;", sum(o["description_read"] == "no" for o in out), "descriptions not read")
