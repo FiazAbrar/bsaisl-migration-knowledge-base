@@ -1,0 +1,4659 @@
+Justice by
+procedure?
+A legal and institutional audit
+of BMET arbitration for migrant
+workers in Bangladesh
+From complaint handling to effective remedy
+
+November 2026
+
+Justice by
+Procedure?
+A legal and institutional audit
+of BMET arbitration for migrant
+workers in Bangladesh
+From complaint handling to effective remedy
+Shakirul Islam, November 2026
+
+About The Author
+Shakirul Islam is a migrant activist and a
+researcher. Shakirul is the founding chair of
+Ovibashi Karmi Unnayan Program (OKUP),
+a grassroots migrants’ organisation.
+
+How to cite this report
+Islam, S. (2026). Justice by Procedure?
+A Legal and Institutional Audit of BMET Arbitration
+for Migrant Workers in Bangladesh
+From Complaint Handling to Effective Remedy.
+Ovibashi Karmi Unnayan Program (OKUP).
+
+Disclaimer
+
+This publication was produced under the project titled
+‘Collective Action for Improving Migrants’ Rights and
+Access to Justice (CLAIM)’ with the financial support of the
+Ministry for Foreign Affairs of Finland, Caritas Finland, and
+the Catholic Agency For Overseas Development (CAFOD).
+Its contents are the sole responsibility of OKUP and do not
+necessarily reflect the views of the donors.
+Copyright
+
+Ovibashi Karmi Unnayan Program (OKUP)
+Sawdagor Garden, 466, Nayapara, Post Office Road, Dania,
+Dhaka – 1236, Bangladesh
+Email: okup.ent@gmail.com
+Website: www.okup.org.bd
+Contact Number: +88 01842 773300
+Photos
+Riaz Uddin, OKUP
+
+Acknowledgements
+Ovibashi Karmi Unnayan Program (OKUP) extends its sincere gratitude to all
+returnee migrant workers who participated in this study - for their resilience,
+courage, and relentless hard work. Driven by the aspiration to build better lives
+for their families, these individuals navigate the complexities of international
+migration, too often enduring profound structural challenges, excessive
+workloads, wage exploitation, and substandard living conditions. We honour
+them not only as workers but as survivors who have overcome physical abuse,
+psychological trauma, and gender-based violence.
+We sincerely acknowledge the key role and hard work of Shakirul Islam
+who conducted this study. We also acknowledge the contribution of OKUP
+team members, particularly Jhumur Biswas (Case Management Officer),
+Nurjahan Akter Rupa (Monitoring, Evaluation, and Learning Officer), and
+Md. Shahibuzzaman (Project Manager, CLAIM) for their exceptional efforts in
+delivering assistance to migrant workers and their families, and for maintaining
+rigorous, systematic documentation of every complaint. We also extend our
+appreciation to Riaz Uddin (Communication Manager) for providing the
+photographic documentation featured in this report.
+We are deeply grateful to the government officials who participated in the
+key informant interviews, and representatives of civil society organisations in
+Bangladesh for their valuable technical insights and contributions.
+We offer our sincere gratitude to our colleagues at CAFOD - specifically Richard
+Sloman, Philip Talman, and Clare Cole for their editing support and Mary Gorton
+for designing the report.
+Finally, we gratefully acknowledge the generous financial support provided
+by the Ministry for Foreign Affairs of Finland, Caritas Finland, and CAFOD. This
+funding enabled the implementation of the project, “Collective Action for
+Improving Migrants’ Rights and Access to Justice (CLAIM)”. The project
+remains dedicated to equipping and empowering Bangladeshi migrant workers,
+particularly women and girls and their communities, fostering resilience against
+unsafe migration, human trafficking, and forced labour, while actively advocating
+for robust rights protection within an enabling legal environment.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+“
+
+They promised me work at a
+madrasa, but I ended up in a
+factory. Getting compensation
+showed me that complaining
+was worth it.
+
+Md. Sohag Hossain Minu
+
+at the wheel of the auto-rickshaw
+he now drives for a living in Ghior,
+Manikganj. He was promised
+madrasa work in Saudi Arabia, but he
+was put to work in a factory instead.
+His complaint was upheld when files
+went missing between the DEMO
+and BMET offices. A new application
+at BMET in Dhaka led to a hearing in
+June 2025, and mediation recovered
+BDT 50,000 in compensation from
+the recruiting agency.
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+Contents
+1. Executive summary
+
+2
+
+1.1 Background
+
+2
+
+1.2 Key findings
+
+2
+
+1.3 Key recommendations
+
+4
+
+2. Introduction and study background
+
+6
+
+2.1 The Labour Migration, Development and Rights Paradox
+
+6
+
+2.2 Why Another Access-to-Justice Study?
+
+6
+
+2.3 Goal and Objectives of the Study
+
+6
+
+2.4 Key Study Questions
+
+8
+
+3. Methodology and analytical framework
+
+9
+
+3.1 Methodology
+
+9
+
+3.2 Limitations of the study
+
+10
+
+4. The legal and policy benchmark: what does the law require?
+
+12
+
+4.1 Constitutional framework: foundation of protection and fair treatment
+
+12
+
+4.2 International normative frameworks: protecting migrant workers’ rights, including access to
+justice and remedies
+
+12
+
+4.3 Statutory, regulatory and administrative framework: legal rights to protection and remedy for
+Bangladeshi migrant workers
+
+12
+
+5. Violations across the migration cycle: Lived experiences of Bangladeshi migrant
+workers
+16
+5.1 Profile of migrant workers seeking justice
+
+16
+
+6. From procedure to practice: migrant workers’ experiences in BMET arbitration 24
+6.1 From complaint to case outcome: migrants’ pathways through BMET arbitration
+
+24
+
+6.2 Experiencing the arbitration process: registration, investigation and hearings
+
+24
+
+6.3 Disposal of complaints
+
+30
+
+6.4 Compensation and remedies in practice
+
+31
+
+7. The justice gap: legal, procedural and practice
+
+34
+
+7.1 Regulatory lacunae and structural dilution of justice
+
+34
+
+7.2 Procedural practice gaps in BMET arbitration
+
+36
+
+8. Ground lessons: Institutional architecture for migrant workers’ justice and remedies 40
+8.1 Key ground lessons (extracting the truth from the data)
+
+40
+
+8.2 Statutory alignment: reconceptualizing the redress architecture for migrant workers
+
+41
+
+8.3 Access to justice and remedy architecture for migrant workers in South Asia
+
+41
+
+9. Strategic recommendations for systemic reforms
+
+44
+
+9.1 Immediate procedural reforms
+
+44
+
+9.2 Institutional reform: from administrative disposal to independent adjudication
+
+44
+
+9.3 Legal and regulatory reform
+
+45
+
+9.4 Legal aid, judicial referral and support services
+
+45
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+1.
+
+Executive Summary
+1.1 Background
+
+1.2 Key findings
+
+Labour migration is a key macroeconomic pillar
+of Bangladesh’s development, driving household
+solvency and providing a critical source of foreign
+exchange earnings. However, despite this
+substantial contribution, migrant workers often
+face unethical recruitment practices, exploitation,
+violations of rights, abuse and entrapment in cycles
+of indebtedness. Gaps in the regulatory framework
+mean that their fundamental rights and dignity
+are not protected, and significant barriers exist in
+accessing justice when violations occur.
+
+The study of 85 migrant workers’ complaints
+reveals a persistent gap between Bangladesh’s
+legal protections and migrants’ actual access
+to justice. The findings demonstrate that
+vulnerabilities originating in recruitment are
+frequently carried into destination-country
+employment and are further compounded by
+weaknesses in the grievance redress system.
+Formal access to a complaint mechanism does not
+necessarily translate into effective remedy.
+
+High exposure to human trafficking and forced
+labour undermines the development gains from
+migration. Improving the redress mechanism
+would help make the economic and social benefits
+generated by Bangladesh’s migrant workforce
+sustainable.
+This report is based on the findings of OKUP’s
+action research conducted between November
+2024 and June 2026. It documents the journey of
+85 complaints filed by migrant workers through
+the arbitration process. It also gathers the
+perspectives of arbitrators, government officials,
+legal experts and other civil society representatives.
+The study seeks to establish the extent to which
+arbitration, in law, procedure and practice, can
+deliver fair, timely and impartial justice and
+effective remedies to migrant workers. It reviews
+key legislation, identifies legal and procedural
+gaps and makes recommendations to strengthen
+the institutional framework so that it provides
+adequate and enforceable redress.
+The study adopts a mixed-method, case-based
+and process-tracing approach. It systematically
+tracks 85 migrant complaints supported by
+OKUP between November 2024 and June 2026,
+examining their trajectories from complaint filing
+through investigation, hearings, settlement or
+adjudication, and implementation of remedies.
+The analysis combines structured data collected
+through Kobo Toolbox, in-depth case studies of 20
+selected cases, and two focus group discussions
+with 12 migrant workers. It is complemented
+by a review of the relevant legal and procedural
+framework. For triangulation of the findings from
+migrant workers, six key informant interviews with
+DEMO and BMET officials, and consultations with
+23 civil society representatives and legal experts
+were conducted.
+
+2
+
+The profile data of the complainants (50 male and
+35 female) show that the majority are of working
+age between 25 and 38, have limited formal
+education (82% are educated to Class 8 or below),
+with disadvantage particularly pronounced among
+women. 86% of the cohort migrated to Saudi
+Arabia through the official channel.
+Key findings are:
+
+Widespread violations in recruitment result
+in a foundation for exploitation
+n Pre-departure safeguards were frequently
+
+breached: 91% did not receive a legally required
+employment contract before departure, while
+allegations included forged medical (18%) and
+pre-departure orientation (15%) certificates.
+n All male workers reported paying recruitment fees
+
+substantially above government-set rates, while
+40% of women domestic workers who should not
+bear recruitment costs, also reported paying fees.
+
+Deception at recruitment translated into
+serious rights violations in destination
+countries
+n 62% of 50 male migrant workers had substantial
+
+occupational mismatches between promised types
+of employment, visa designation and actual
+employment, while 32% were denied work permits.
+n 72% did not receive written employment
+
+contracts, 78% reported job deception, 68%
+salary deception, and 42% exploitation.
+n More than half reported serious forms of abuse,
+
+including confinement, movement restrictions,
+poor food or accommodation, torture and denial
+of medical care.
+n Among women domestic workers, the
+
+pattern was even more severe: all reported
+wage exploitation, 86% salary deception, 97%
+mental torture, 77% physical torture, and 89%
+confinement or isolation.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+Violations both at recruitment and
+employment stages often resulted in severe
+consequences and premature return
+n 40% of the complainants returned to
+
+Bangladesh within six months, before
+completing their initial contracts.
+
+Emphasis on settlement undermines
+substantive remedies
+n 28 of the 85 cases were resolved during the study
+
+period, 5 were discontinued and 52 remained
+pending despite the complainants having
+attended between one and three hearings.
+
+n Premature return compounded financial losses
+
+n Compensation, where settlements are reached,
+
+and indebtedness and, particularly for women,
+was associated with stigma, family rejection and
+social insecurity.
+
+averaged only around 15% of migration costs
+for men and 12% for women, far below the
+actual economic and personal losses associated
+with recruitment fees, debt, unpaid wages,
+premature return and abuse. The absence of
+a standardised loss-assessment methodology
+leaves compensation vulnerable to negotiation
+and unequal bargaining power.
+
+Access to BMET’s grievance mechanism
+remained highly dependent on external
+support
+n All complainants received acknowledgement
+
+of their complaints, yet applications were
+reportedly lost from official records and had to
+be resubmitted exposing a gap between formal
+registration and reliable case management.
+n Case progression depended heavily on
+
+migrant workers’ ability to prepare documents,
+communicate with officials and repeatedly
+follow up. This creates a significant access-tojustice barrier for workers with limited education,
+resources and institutional knowledge.
+
+Formal investigation function is weak or
+largely absent in practice
+n No separately documented investigation was
+
+identified across the 85 tracked complaints.
+The mechanism appears to operate mainly as
+a hearing-and-settlement process rather than
+structured fact-finding. This causes problems
+where liability is disputed, informal sub-agents
+are involved, records are incomplete or the
+parties give conflicting accounts.
+
+Procedural safeguards are not consistently
+translated into practice
+n Despite a legal requirement to hold a hearing
+
+within 30 working days (6 weeks), 44% of the
+complaints took up to 12 weeks and 29% had
+not been called at all. Reliance on telephone
+communication to notify parties of hearings
+rather than formal written notices created
+additional uncertainty and weakened procedural
+documentation.
+
+Gaps between legal authority and
+institutional practice
+n Although the Overseas Employment and
+
+Migrants Act 2013 provides a basis for addressing
+recruitment fraud and deception, subsequent
+administrative practice has placed considerable
+emphasis on mediation and settlement.
+n The 2023 General Office Order (revised
+
+2024) allows investigation officers to act as
+arbitration officers which raises issues regarding
+institutional separation and impartiality. At
+the same time, mechanisms for enforcing
+compensation, including recovery from
+agency licence deposits, appear to be weak or
+underutilised.
+
+Administrative case closure is not equated
+with justice
+n Evidence shows that weak investigation,
+
+procedural delays, unequal participation,
+inadequate loss assessment, pressure to
+settle, and poor enforcement undermine legal
+safeguards. These gaps raise a fundamental
+concern about whether the existing grievance
+redress system can deliver fair process, adequate
+remedy and effective accountability to migrant
+workers.
+
+n Recruiting agencies frequently failed to attend
+
+hearings (15%), while complainants reported
+unequal participation, pressure to settle and
+behaviour that they perceived as intimidating or
+dismissive.
+
+3
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+1.3 Key Recommendations
+
+Institutional Reforms: Short-term to Long-term
+
+The study recommends a phased reform agenda
+to shift Bangladesh’s migrant grievance redress
+system from case disposal to effective justice and
+remedy:
+
+n Establish a dedicated BMET Arbitration Wing
+
+Immediate Procedural Reforms
+n Separate investigation, mediation and
+
+adjudication within BMET to strengthen
+impartiality, prevent conflicts of interest and
+ensure evidence-based decisions.
+n Make mediation rights-based and time-bound,
+
+with automatic referral to formal adjudication
+when mediation fails, recruiting agents do not
+participate, or serious statutory violations are
+identified.
+n Establish an integrated national case-
+
+management system with unique case tracking,
+documented case histories, timely notifications
+and transparent monitoring of case progression.
+n Introduce a standardised Loss Assessment
+
+Matrix to determine compensation based on
+recruitment fees, debt-related costs, unpaid
+wages, repatriation and other demonstrable
+losses, reducing arbitrary or inadequate
+settlements.
+
+4
+
+with clear institutional separation of complaint
+intake, investigation, mediation and adjudication
+as an immediate reform, with a longer-term
+transition to an independent Migrant Workers’
+Justice Tribunal empowered to adjudicate
+claims, order compensation and enforce
+remedies.
+n Establish a proportionate multi-track justice
+
+mechanism to distinguish contractual disputes,
+recruitment fraud, serious rights violations, wage
+and compensation claims, and destinationcountry violations, ensuring that serious offences
+are not reduced to informal settlement.
+
+Legal and Regulatory Reforms
+n Provide a clear statutory basis for “Arbitration”
+
+and appeals instead of “Mediation”, including
+review of Section 41 of the Overseas Employment
+and Migrants Act 2013, and align subordinate
+orders and procedures with the parent
+legislation.
+n Strengthen enforcement of remedies through
+
+effective compensation recovery mechanisms
+and ensure timely referral to judicial, legal
+aid, welfare and support services where
+administrative remedies are insufficient.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+“
+
+What did I actually ask for?
+Just my basic rights and
+justice for what was stolen
+from me.
+
+Reba Akter at home in Ghior,
+Manikganj. In November 2024,
+she filed a complaint against her
+recruiting agency at the District
+Employment and Manpower Office
+(DEMO) in Manikganj. She had come
+back from Saudi Arabia with three
+months’ wages unpaid after being
+made to work more than 14 hours
+a day with barely any food or rest.
+When her application was lost, she
+submitted it again at BMET in Dhaka
+with OKUP’s support, and in June
+2025 she received BDT 30,000 in
+compensation.
+5
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+2. Introduction and study background
+2.1 The Labour Migration,
+
+Development and Rights
+Paradox
+
+Labour migration is a foundational macroeconomic
+pillar of Bangladesh’s development paradigm. The
+sustained deployment of human labour serves
+as a primary engine for household solvency and
+a vital source of foreign exchange. In the 2024–25
+fiscal year, Bangladesh recorded a landmark
+US$30.3 billion in workers’ remittances equivalent
+to 6.57% of Gross Domestic Product (GDP) in 2025.
+This highlights the macroeconomy’s structural
+dependency on outbound migration.
+However, this vital economic contribution stands
+in stark contrast to a profound regulatory deficit in
+protecting the fundamental rights and dignity of
+migrant workers. The contemporary recruitment
+apparatus imposes severe, asymmetric financial
+and human costs on workers and their families.
+Data from the 2022 Labour Force Survey reveals
+that average recruitment costs in Bangladesh
+equal an exorbitant 14.6 months of a worker’s
+foreign income (15.1 months for male and 7.8
+months for female cohorts1). Correspondingly, a
+2020 Bangladesh Bureau of Statistics (BBS) report
+indicates that a migrant worker requires at least
+17 months of overseas labour simply to break even
+against initial migration expenses.
+Empirical evidence from the Ovibashi Karmi
+Unnayan Program (OKUP) demonstrates how
+these upfront financial burdens inevitably evolve
+into sequential, multi-stage cycles of exploitation.
+OKUP’s 2019 study of 110 returnee female migrant
+workers revealed that 90% were denied written
+employment contracts, 61% suffered physical
+torture by foreign employers, and 86% were
+prematurely repatriated without receiving their
+contractually mandated wages. The research also
+exposed systematic forgery in medical tests and
+pre-departure training certifications. These findings
+demonstrate that pre-departure fraud, extortionate
+fees, and contract deception are not isolated
+infractions, but structural prerequisites that enable
+subsequent wage theft, workplace abuse, and
+forced repatriation.
+Consequently, the problem extends far beyond
+individual grievances. Unregulated recruitment
+practices actively erode developmental gains
+by trapping families in cycles of high-interest
+debt, unrecovered fees, and lost wages, while
+increasing workers’ exposure to human trafficking
+and forced labour. This creates a profound
+development–rights paradox: the state derives
+1 Labour Force Survey 2022, Published in October 2023
+6
+
+massive economic capital and social stability from
+labour migration, while individual workers and
+their families bear a disproportionate share of the
+systemic risks and institutional costs.
+Within this context, access to justice cannot be
+treated merely as a mechanism for resolving
+private disputes. For a state that governs, licenses,
+and profits from labour migration, providing
+recourse is a binding statutory obligation. Effective
+redress must move beyond administrative
+case processing to actively recover financial
+losses, enforce strict accountability on corporate
+recruitment actors, and deter predatory practices.
+Strengthening legal redress safeguards the longterm economic sustainability of Bangladesh’s
+migrant workforce.
+Ultimately, the defining question for contemporary
+policymakers is not how much migrant workers
+contribute to national development, but what the
+state legally owes them when its own regulatory
+apparatus fails to protect their fundamental rights.
+
+2.2 Why Another Access-to-Justice
+
+Study?
+
+Access to justice is an inalienable, rights-based
+component of migration governance. For over
+a decade, OKUP has systematically generated
+empirical evidence mapping the barriers that
+prevent migrant workers from achieving justice. This
+research methodology has progressively evolved
+from documenting localised migrant experiences
+to conducting rigorous structural critiques of
+Bangladesh’s legal and administrative architecture.
+OKUP’s foundational 2013 study, A Critical Review:
+Legal Redress and Health Services for Bangladeshi
+Migrant Workers, first mapped systemic barriers
+
+to legal recourse, raising a core question: why
+does the state’s administrative redress system
+consistently fail to protect migrant workers? The
+2019 inquiry deepened this critique through an
+analysis of the Overseas Employment and Migrants
+Act 2013, the Expatriate Welfare and Overseas
+Employment Policy 2016, and the Overseas
+Employment and Migration Management Rules
+2017. Evaluating the experiences of 110 returnee
+female migrant workers alongside 24 formal
+Bureau of Manpower, Employment and Training
+(BMET) arbitration files, the study exposed a major
+divide between statutory rights on paper and a
+worker’s actual ability to recover damages. These
+findings directly shaped national policy dialogue,
+prompting calls for decentralised legal procedures
+and a specialised administrative arbitration wing.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+OKUP continued this structural analysis through
+its 2021 study, Access to Justice for Bangladeshi
+Migrant Workers: Opportunities and Challenges,
+which evaluated the limits of the administrative
+justice framework. The subsequent 2025 study,
+A Far Cry from Justice for Migrants: A Critical
+Analysis of Migrants’ Experiences in the Arbitration
+System in Bangladesh, expanded the empirical
+dataset by conducting a longitudinal analysis
+of 114 formal BMET arbitration complaints filed
+between January 2023 and October 2024. The
+2025 report exposed chronic institutional backlogs,
+revealing that 61% of all registered complaints
+remained completely unresolved by December
+2024. Concurrently, the study marked a key
+administrative shift: the introduction of the 2023
+BMET Office Order on Disposal and Redressal
+of Migrants’ Complaints through Arbitration,
+which established detailed parameters governing
+complaint channels, investigation protocols,
+arbitration mandates, and processing timelines.
+The BMET Office Order establishes a critical new
+context for regulatory evaluation. The research
+objective can no longer be limited to confirming
+whether migrant workers possess a formal intake
+channel through which to lodge complaints.
+Rather, the analysis must evaluate whether the
+administrative mechanism functions in compliance
+with legal safeguards established for worker
+protection, and whether it is structurally capable of
+delivering effective financial and legal remedies.
+This distinction is central to the present study.
+That a complaint is formally registered, heard,
+or marked as “disposed” by administrative staff
+does not mean that justice has been achieved.
+The structural effectiveness of a public arbitration
+mechanism must be audited against international
+legal standards of due process, absolute impartiality,
+strict timeline compliance, adequacy of financial
+compensation, enforceability, and post-disposal
+accountability. This requires evaluating not only
+complainant vulnerabilities, but also institutional
+bureaucratic practice, the separation of adjudicative
+functions, and the actual execution of final decisions.
+This study therefore represents a necessary
+structural evolution in access-to-justice research.
+Rather than examining access primarily from
+the perspective of system entry, it conducts
+a comprehensive audit of the internal justice
+mechanism itself. By integrating the applicable
+sub-statutory administrative framework,
+systematic case tracking, longitudinal
+documentation of active hearings, institutional
+perspectives, and expert legal evidence, this report
+7
+
+evaluates the gap between law, procedure, and
+actual outcomes.
+Consequently, it shifts the national research and
+policy debate away from the superficial question,
+“Do migrant workers have access to a complaint
+mechanism?” toward the fundamental question:
+“Is the state’s administrative mechanism
+structurally capable of delivering justice?”
+It uncovers the roots of the gap between legal
+standards and institutional practice, and outlines
+the systemic reforms required to move BMET
+arbitration beyond basic file management toward
+a transparent, accountable, and rights-based
+migrant justice architecture in Bangladesh.
+
+2.3 Goal and Objectives of the Study
+Overall Goal
+The study aims to generate empirical evidence to
+inform an effective, accountable, and rights-based
+institutional framework for delivering justice to
+Bangladeshi migrant workers who experience
+rights violations and recruitment exploitation
+during the migration cycle.
+
+Specific Objectives
+The study seeks to:
+n Examine the legal, policy, and administrative
+
+structures governing migrant workers’ access to
+remedy to establish clear standards for assessing
+BMET arbitration.
+n Evaluate the implementation and integrity
+
+of BMET arbitration across all stages of the
+complaint lifecycle - from registration and
+investigation to hearings, decisions, settlements,
+and enforcement.
+n Assess the independence, impartiality,
+
+competence, accountability, and conflict-ofinterest safeguards within the BMET arbitration
+system.
+n Assess whether arbitration outcomes provide
+
+adequate, proportionate, timely, and enforceable
+remedies relative to actual losses, accounting for
+gender-specific experiences.
+n Compare migrant workers’ lived experiences of
+
+arbitration against the rights and procedural
+guarantees enshrined in applicable legal
+frameworks.
+n Develop actionable recommendations for legal,
+
+procedural, and institutional reform to create a
+robust, rights-based migrant justice mechanism
+in Bangladesh.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+2.4 Key Study Questions
+The introduction of the 2023 BMET Office Order,
+revised in 2024 provides an important opportunity
+to assess whether these procedural reforms have
+resulted in a fairer and more effective system in
+practice. This study shifts the focus from asking,
+“Do migrant workers have access to a complaint
+mechanism?” to the more fundamental question,
+“Is the mechanism itself capable of delivering
+justice?”
+At its core, the study examines the relationship
+between law, procedure, institutional practice,
+and justice outcomes. It explores what the legal
+and procedural framework requires, how BMET
+arbitration operates in practice, where gaps and
+inconsistencies emerge, and how this affects
+migrant workers’ ability to secure fair, timely, and
+effective remedies. The central research question is
+therefore:
+To what extent is BMET arbitration, in law,
+procedure and practice, capable of delivering
+fair, timely and impartial justice and effective
+remedies to migrant workers?
+
+8
+
+The central question is examined through five
+interconnected areas of inquiry:
+1. What legal and procedural standards govern
+BMET arbitration, and are they sufficient to
+guarantee fair, effective remedies?
+2. To what extent are these standards followed
+across all stages from filing, investigation, notice
+of hearings, timelines, and enforcement?
+3. Does the system provide adequate safeguards
+for independence, impartiality, competence,
+accountability, and conflict management?
+4. Are arbitration outcomes (settlements and
+compensation) adequate, proportionate, timely,
+and enforceable relative to the losses suffered?
+5. What legal and institutional reforms are needed
+to convert BMET arbitration into a rightsbased justice mechanism and how feasible are
+alternative models like a dedicated arbitration
+unit or an independent tribunal?
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+3. Methodology and analytical framework
+3.1 Methodology
+The study adopts a mixed-methods, case-based,
+process-tracing approach. Rather than evaluating
+access to justice solely through migrants’
+perceptions or static policy reviews, the study
+documents the trajectory of 85 individual migrant
+complaints through the BMET arbitration system
+between November 2024 and June 2026. It assesses
+procedural integrity at every stage from initial violation
+and complaint filing to investigation, hearings,
+settlement, adjudication, and final enforcement.
+The empirical foundation rests on the systematic
+evaluation of these 85 complaint files. Each
+complaint was treated as a distinct case study rather
+than a standard survey response. Using a structured
+questionnaire deployed via Kobo Toolbox, data was
+collected on recruitment dynamics (fees incurred,
+nature of violations, actors involved) and quantifiable
+
+harms (extorted recruitment fees, debt bondage,
+lost wages, and broader economic damages).
+From this dataset, 20 cases involving male and
+female workers were critically analysed to illustrate
+distinct procedural and justice trajectories.
+Additionally, two focus group discussions were
+conducted in Manikganj and Munshiganj districts
+with 12 male and female migrant workers whose
+complaints were either resolved, unresolved, or
+pending.
+A central methodological feature is direct case
+accompaniment and longitudinal process-tracing.
+OKUP supported participating migrant workers in
+filing their complaints and systematically tracked
+each case across all administrative stages. The
+study documented processing durations, party
+attendance, evidentiary handling, reasons for
+adjournment, decision types, and the degree to
+which remedies were executed.
+
+Study Participants
+Main study cohort
+
+DEMO-level arbitrators
+
+85 returnee migrant workers
+
+4
+
+male
+
+50
+
+Key informant interviews on
+implementation of arbitration
+procedures at ﬁeld/DEMO level
+
+35
+
+male
+
+female
+
+Assessment of violations, harms, complaints and access to justice
+using structured questionnaire/ Kobo Toolbox
+
+from which...
+Two focus group
+discussions
+One in
+Manikganj
+
+BMET-level arbitrators
+
+In-depth case studies
+
+1
+
+One in
+Munshiganj
+
+male
+
+1
+
+female
+
+Key informant interviews on arbitration
+procedures, institutional practice,
+capacity and decision-making
+
+CSO reps and legal experts
+
+6
+
+male
+
+6
+
+female
+
+Experiences of migrants
+whose complaints were resolved
+or are still ongoing through
+BMET arbitration
+
+9
+
+13
+
+male
+
+7
+
+female
+
+Tracing different arbitration
+trajectories, including settlement,
+disposal, unresolved cases and
+implementation of remedies
+
+9
+
+male
+
+14
+
+female
+
+Consultation on legal adequacy,
+procedural fairness,
+institutional independence and reform
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+Alongside empirical case-tracking, the study
+undertook a systematic review of the legal
+and procedural framework governing migrant
+grievances. This included the Overseas Employment
+and Migrants Act 2013 (and subsequent
+amendments), the Expatriate Welfare and Overseas
+Employment Policy 2016, the Overseas Employment
+and Migration Management Rules 2017, and
+relevant administrative instructions, notably the
+2023 BMET Office Order on Complaint Redressal
+(revised 2024). This legal framework established the
+benchmark standards against which arbitration
+performance was evaluated, assessing due process,
+impartiality, accessibility, timeliness, remedy
+adequacy, and enforcement capacity.
+Six key informant interviews were conducted
+with system officials comprising four District
+Employment and Manpower Office (DEMO)
+arbitrators and two BMET arbitrators. These
+interviews provided qualitative insights into how
+administrative rules are operationalised, focusing
+on institutional independence, conflicts of interest,
+decision-making authority, accountability, oversight,
+enforcement, and the structural separation
+between BMET’s regulatory and adjudicative roles.
+The study also consulted 23 representatives of
+civil society organisations and legal experts with
+experience in migration, labour rights, access
+to justice and legal remedies. They provided an
+independent assessment of the adequacy and
+implementation of the arbitration framework and
+helped test the emerging findings from the case
+and institutional analysis. They also contributed to
+identifying possible institutional and legal reforms
+and alternative approaches to strengthening
+migrant workers’ access to justice.
+The study does not rely on a single source of
+evidence. Instead, it uses triangulation to strengthen
+the credibility of its findings by comparing evidence
+from 85 migrant complaints with observations of
+the arbitration process, institutional perspectives
+from DEMO and BMET officials, and the views of
+civil society and legal experts. Where inconsistencies
+emerge, they are analysed as part of understanding
+how the system functions in practice.
+
+3.2 Limitations of the Study
+While this study provides a comprehensive,
+longitudinal audit of the law, procedure, and
+practice within the BMET arbitration framework,
+certain methodological and operational constraints
+must be noted when interpreting the findings.
+
+10
+
+n Sample Size Constraints and Spatial
+
+Concentration: While the intensive tracking
+of 85 OKUP-supported case files allows for
+precise process-tracing, the sample size remains
+relatively small compared to the total volume of
+national grievances. Consequently, while these
+findings accurately map systemic administrative
+trends, they may not fully capture localised
+procedural variations across all 64 districts or
+the unique institutional realities of other major
+labour-receiving countries.
+
+n Institutional Selection and Representation
+
+Bias: A primary feature of the methodology
+is direct case accompaniment. As all 85
+participating migrant workers received technical,
+legal, and administrative assistance from OKUP
+from the initial stage onward, the cohort does
+not represent the unassisted migrant population
+who may face different experiences to those
+documented in this study.
+
+n Information Asymmetry and the Exclusion of
+
+Destination-Side Actors: Due to cross-border
+jurisdictional barriers, this study evaluates the
+justice trajectory primarily from the domestic
+administrative perspective, omitting evidence
+from destination-country employers, foreign
+agencies, or host-state authorities. Consequently,
+while the dataset relies heavily on returnee
+testimonies and domestic records, the immediate
+analysis cannot fully capture the external structural
+drivers operating within destination states.
+
+n Qualitative Asymmetry in Key Informant
+
+Interviews (KIIs): While data triangulation
+minimised bias, the limited sample of six
+government interviews means this perspective
+is inherently bound by self-reporting. Internal
+ministerial workflows, political pressures, and
+staffing constraints are analysed primarily
+through their outward operational impacts rather
+than exhaustive internal institutional access.
+
+n Longitudinal Temporal Boundaries: Because
+
+the empirical tracking window was restricted to a
+20-month regulatory window between November
+2024 and June 2026, the final execution/outcome/
+result of the 67% of cases that remain unresolved
+could not be fully captured. The dataset therefore
+represents a snapshot of administrative workflows
+under the revised Office Orders which cannot
+account for long-term compliance behaviours or
+subsequent policy modifications enacted after
+the study period.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+“
+
+My family borrowed money
+just to keep me there.
+Getting that money back
+meant a lot to us.
+
+Md. Akash Mia, 22, from Ghior,
+Manikganj, reflected in an autorickshaw mirror. He went to Saudi
+Arabia on a cleaner’s visa in July
+2024 and was left without work for
+45 days. He was told to pay for his
+own stay and had to pay an extra
+BDT 75,000, borrowed from his
+family. The agency kept his passport
+and documents. He was later held
+in jail for 10 days and sent home in
+October 2024. His arbitration case
+was settled in October 2025, and
+he recovered BDT 75,000 from the
+recruiting agency.
+11
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+4. The legal and policy benchmark
+What does the law require?
+This chapter establishes the legal and policy benchmark for assessing
+migrants’ access to justice. The purpose is not simply to catalogue
+these instruments, but to identify what the State does when a migrant
+worker’s rights are violated, and a complaint is filed. The resulting
+benchmark will be used to examine whether “Arbitration” administered
+by the Bureau of Manpower Employment and Training (BMET) complies
+with the law in practice.
+
+4.1 Constitutional framework:
+
+foundation of protection and fair
+treatment
+
+The Bangladesh Constitution ensures equality
+before the law and equal protection of the law
+(Art. 27) for every citizen. Constitutional guarantees
+concerning the protection of law, life and personal
+liberty (Art. 31), non-discrimination, including gender
+equality (Art. 28) and access to legal protection (Art.
+44 and Art. 102) provide a broader standard of lawful
+and non-arbitrary treatment by public authorities.
+The Constitution establishes that a migrant’s
+status as an overseas worker should not diminish
+their right to seek redress when rights are violated:
+migrant workers are entitled to equal protection
+when in Bangladesh or abroad. This is particularly
+relevant to an administrative mechanism like
+“Arbitration”. Although it may not constitute
+judicial proceedings in the conventional sense,
+arbitrators must respect principles of legality,
+equality and fair treatment.
+
+4.2 International normative
+
+frameworks: protecting migrant
+workers’ rights, including access
+to justice and remedies
+
+Bangladesh ratified the International Convention
+on the Protection of the Rights of All Migrant
+Workers and Members of Their Families (ICRMW)
+in 2011. The Convention requires Bangladesh to
+protect migrant workers from violence, injury,
+threats and intimidation, including by private
+actors, and to ensure due legal procedures and fair
+verification (Arts. 16(2) - (3)).
+As a Champion Country of the Global Compact for
+Migration (GCM), Bangladesh has also committed
+to ensuring migrants’ access to complaint and
+redress mechanisms and affordable, independent
+legal assistance (Objectives 6(j) and 7(g)).
+Bangladesh is also party to key ILO migrationrelated conventions, including Conventions Nos.
+
+12
+
+97 and 143, which promote migrant workers’
+rights and protection from abusive recruitment
+and employment practices. ILO Convention No.
+86 provides guidance on fair recruitment and
+employment matching. Convention No. 189 on
+domestic workers - although not yet ratified by
+Bangladesh - sets important standards for equal
+labour protection.
+The IOM Migration Governance Framework,
+to which Bangladesh is committed as an IOM
+Member State, further promotes migrants’
+socioeconomic well-being, effective responses
+to crisis-related mobility, and safe, orderly and
+dignified migration.
+Taken together, these commitments establish
+a clear international framework for protecting
+migrant workers’ rights and ensuring accessible,
+fair and effective remedies.
+
+4.3 Statutory, regulatory and
+
+administrative framework: legal
+rights to protection and remedy
+for Bangladeshi migrant workers
+
+The Arbitration mechanism administered by the
+BMET establishes the standard of State protection
+for migrant workers, without forsaking the right
+to file a civil or criminal litigation to the court. This
+requires a critical review against the statutory
+policy framework: Expatriate Welfare and Overseas
+Employment Policy, 2016; the statutory principal
+foundation - Overseas Employment and Migrants
+Act, 2013; the key administrative procedures and
+operational framework - Overseas Employment
+and Migration Management Rules, 2017; and the
+BMET administrative orders/directions, including
+the 2023 Office Order on Disposal and Redressal of
+Migrants’ Complaints through Arbitration (revised
+2024).
+
+4.3.1 Expatriate Welfare and Overseas
+Employment Policy, 2016
+The Expatriate Welfare and Overseas
+Employment Policy, 2016 provides the framework
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+for Bangladesh’s management of overseas
+employment and migrant welfare. The policy
+states commitment to ensuring safe and orderly
+migration, rights-based protection, dignity, welfare,
+accountability, access to support and remedy with
+a particular focus on women and their protection.
+The sub-section on ‘safe migration’ outlines that
+the State shall continue its efforts to strengthen
+the legal protection system for the migrant
+workers who become victims of abuse and
+exploitation at home and abroad (Art. 1.8.2).
+Furthermore, the sub-section on ‘labour migration
+governance’ highlights the importance of signing
+a Bilateral Agreement (BLA) and a Memorandum
+of Understanding (MoU) to ensure protection of
+overseas migrant workers abroad. The policy states
+that the ‘Labour Wings’ in Bangladesh embassies
+shall monitor the implementation of employment
+contracts; work environments; and provide legal
+aid, financial and social assistance, and counselling
+(Art. 1.8.6).
+
+4.3.2 Overseas Employment and Migrant
+Act 2013
+The Overseas Employment and Migrant Act 2013
+provides the foundation for regulating overseas
+employment and protecting migrant workers.
+The Act creates legal architecture through which
+violations may be addressed and defines recruiting
+agents’ duties to ensure safe and fair recruitment.
+It makes recruiting agents liable for signing
+employment contracts between the workers and
+employers, and for bearing all responsibilities
+arising from the employment contract (Art 22).
+The Act recognises migrants’ rights to legal aid
+(Art. 27), and to civil suits against any violations of
+the employment contract (Art. 28). The Act defines
+offences, penalties against offences, and trial
+procedures.
+Most importantly, the Act protects, without
+forsaking the right to file a criminal case, the
+right to file a complaint by any aggrieved person
+against any fraud, extortion, or any breach of
+the employment contract against any person
+(including a recruiting agent). [Art. 41(1)]. Subsection Art. 41(2) clarifies that the government will
+appoint an authority to complete an investigation
+into a complaint within 30 working days. Subarticle Art. 41(3) states that if the investigation
+finds the complaint to be true, the government
+or the authorities or the person authorised for
+investigation, shall dispose of the complaint
+“directly” or through “Arbitration (Salish)”
+within three months of the completion of the
+13
+
+investigation. Sub-article Art. 41 (4), however, states
+that the procedures for resolving complaints
+through “Arbitration” under sub-section (3) shall be
+prescribed by Rules.
+The Act states that the government can recover
+extorted amounts or any amount illegally charged
+in violation of provisions of this Act either by a
+written notification to any person or recruiting
+agent, or by filing a money recovery suit following
+necessary investigation (Art 43). The money
+recovered or collected under the sub-section 43(1),
+shall be given to the aggrieved person.
+Following the 2023 amendment of the Act the
+government adopted “Sub-agent Regulation
+Rules” in January 2026 which state that the
+licensed recruiting agents shall register sub-agents
+under their licence.
+
+4.3.3 Overseas Employment and Migration
+Management Rules, 2017
+The government enacted the Overseas
+Employment and Migration Management Rules in
+2017 in response to the Overseas Employment and
+Migrant Act 2013 sub-section 41(4) provision that
+“Arbitration (Salish) shall be prescribed by Rules”.
+Article 15(1) of the Rules designate responsibilities
+to an appointed official of the BMET to dispose of
+the filed complaint. Article 15(2)(a) states that the
+authorised BMET official shall issue written notice
+to each party concerned, outlining the date, time
+and location of a hearing. They can attend either
+themselves or send someone on their behalf and
+should bring relevant evidence. The following
+sub-section states that the authorised officer shall
+dispose of the complaint based on the hearings
+of both parties, and if needed, testimony from a
+third person as well as submitted documents and
+proofs. The officer is responsible for submitting a
+written report of the “complaint disposal” to the
+government and the BMET and sending a copy to
+each party.
+The Rules (Art. 16) state that either party can appeal
+within 30 working days if they are aggrieved by the
+decision. The government will resolve the appeal
+within 30 working days of submission, and thereby
+the government’s decision shall be treated as the
+final binding ruling.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+4.3.4 BMET Office Order on Disposal and
+Redressal of Migrants’ Complaints
+through Salish or Mediation 2023
+(Revised 2024)
+The BMET Office Order 2023, revised in 2024,
+establishes a more structured framework for
+migrant complaint handling, covering jurisdiction,
+filing, investigation, hearing, Salish/mediation,
+disposal, appeal and administrative oversight.
+It therefore provides an important procedural
+benchmark for assessing whether BMET delivers
+remedies that are fair, timely, accessible and
+effective, rather than merely disposing of cases.
+n Scope and jurisdiction of complaints
+
+The Order covers complaints relating to deception,
+harassment, unlawful receipt of money, false
+assurances, contractual violations and other
+recruitment-related grievances (para. 5). It broadly
+recognises affected migrant workers, authorised
+representatives and organisations acting on their
+behalf as complainants, while complaints may be
+directed against recruiting agents, their associates
+or other responsible persons or organisations (para.
+6). Complaints may be submitted to BMET, DEMOs,
+the concerned Ministry, Bangladesh Missions
+abroad and, where available, electronically (para. 7).
+This provides multiple entry points and a relatively
+broad jurisdictional basis for seeking redress.
+n Filing, representation and documentation
+
+The Order formalises complaint filing and permits
+migrants to act personally or through an authorised
+representative under a prescribed power of attorney
+(para. 8). It requires identification and supporting
+documents, including NID, passport and BMET
+SMART Card, or relevant recruiting agent information
+where the SMART Card is unavailable. These
+requirements support verification and traceability,
+although their practical accessibility for vulnerable or
+undocumented complainants warrants examination.
+n Investigation and separation of functions
+
+Investigation is established as a distinct procedural
+stage, assigned to designated BMET, DEMO or other
+authorised officials (para. 9). The 2023 framework
+initially distinguished the investigation and Salish
+functions, an important safeguard for impartial
+fact-finding. The 2024 revision, however, allows an
+investigation officer, where considered necessary
+for disposal, to perform the Salish function. This
+weakens functional separation and raises concerns
+about impartiality, conflict of interest and the
+independence of fact-finding from settlement.
+14
+
+n Evidence, investigation and time limits
+
+The Order requires complaint registration,
+notice to parties, hearings and consideration of
+documentary and testimonial evidence (para.
+10). Investigations are expected to be completed
+within 30 days of filing (para. 10.5). Where a
+complaint is substantiated, the investigation
+officer prepares an evidence-based report and
+recommends appropriate action and, where
+relevant, compensation (para. 10.6). However, the
+Order provides limited guidance on assessing
+loss, damage and the appropriate level of
+compensation, leaving considerable discretion in
+determining remedies.
+n Salish/mediation and informed consent
+
+The Order permits Salish/mediation where one
+or both parties express interest in amicable
+settlement (para. 10.8). The Salish officer is required
+to facilitate discussion, clarify the dispute and
+procedures, maintain impartiality and assist parties
+in reaching an agreed settlement (paras. 11, 12 and
+15). While consensual settlement can provide a
+quicker remedy, settlement should not be equated
+with justice. Its legitimacy depends on informed
+and voluntary consent, particularly given the
+significant bargaining and information imbalance
+that may exist between migrant workers and
+recruiting agents, and on whether the settlement
+adequately addresses the harm suffered.
+n Hearing and procedural safeguards
+
+The framework provides for notice, participation,
+representation, submission of evidence and
+documentation of hearings (paras. 10 and 12).
+Hearings may be postponed within specified
+limits, including up to seven working days for nonappearance (para.14). The audit should therefore
+assess not simply whether hearings occurred, but
+whether migrants had a meaningful opportunity
+to understand the case, present and challenge
+evidence, respond to the opposing party and
+participate effectively in the process.
+n Decision, remedy and enforcement
+
+The Order provides for documented settlement
+and disposal, including recommendations for
+compensation. However, it does not establish
+sufficiently clear standards for assessing or
+enforcing remedies. It provides limited guidance
+on recovery of recruitment fees, migration-related
+debt, unpaid wages, lost employment, return
+costs, and other economic or non-economic
+harm. Nor does it establish a sufficiently detailed
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+mechanism to ensure implementation of agreed
+or awarded remedies. Consequently, case disposal
+may occur without effective remedy, highlighting
+the distinction between procedural closure and
+substantive justice.
+n Appeal and accountability
+
+An aggrieved party may appeal within 30 working
+days, with disposal expected within a further 30
+
+working days; the Government’s decision is final
+(para. 13.1). While this provides an important review
+mechanism, its effectiveness depends on the
+independence and quality of review, reasoned
+decisions, communication of outcomes and actual
+implementation of remedies. The audit should
+therefore examine whether appeal functions
+as a meaningful safeguard or merely another
+procedural stage in case disposal.
+
+Legal and Procedural Benchmark Matrix for BMET Arbitration
+Area of audit &
+provision
+
+Key legal & procedural
+Standard
+
+Responsible Critical evaluation question
+authority
+
+1. Jurisdiction
+
+Mandates broad intake covering
+recruitment fraud, extortion,
+false promises, and employment
+contract breaches via Salish or
+direct administrative orders.
+
+Government/
+BMET/
+DEMO
+
+Is the legal character of BMET’s
+dispute-resolution function sufficiently
+broad and clearly defined to
+encompass all principal migration
+violations?
+
+Requires experienced officers. The
+2024 revision permits an investigator
+to perform Salish functions when
+“necessary for disposal.”
+
+BMET/
+DEMO/
+Ministry
+
+Does combining fact-finding and
+mediation roles under a single officer
+create systemic conflicts of interest
+and weaken structural impartiality?
+
+OEMA 2013,
+Art. 41(1), 41(3);
+Office Order, Para 5
+2. Independence &
+impartiality
+Office Order, Para 9 &
+11 (Revised 2024)
+3. Investigation
+OEMA 2013, Art. 41(2);
+Rules 2017, Art. 15(2);
+Office Order, Para 9,
+10 & 10.6
+4. Hearing & due
+process
+Rules 2017, Art. 15(2)
+(a); Office Order, Para
+10.2–10.4, 12, 14
+5. Remedy &
+compensation
+OEMA 2013, Art. 41(3),
+43; Office Order, Para
+10.6, 11
+6. Enforcement
+OEMA 2013, Art. 43;
+Rules 2017, Art. 15(2);
+Office Order, Para 12
+7. Accountability &
+transparency
+Rules 2017, Art. 15(2),
+16; Office Order,
+Para 10, 13.
+8. Institutional
+architecture
+
+Mandates evidence-based,
+Authorised
+documented investigations to be
+Investigating
+completed within a strict 30-working- Officer
+day statutory timeline, resulting in
+formal remedy recommendations.
+
+Are investigations completed
+within the statutory timeframe,
+and do reports systematically
+connect fact-finding to
+proportional restitution?
+
+Guarantees written notices specifying
+date/time/place, equal rights to
+representation, an auditable hearing
+record, and a maximum 7-day limit
+on adjournments.
+
+Presiding
+Salish or
+Arbitration
+Officer
+
+Are hearings operated as
+substantive, evidence-driven
+fact-finding processes, or do they
+function merely as pressure-driven
+settlement proceedings?
+
+Empowers authorities to recover
+extorted funds via direct order or
+Salish. Note: The sub-statutory
+framework omits clear criteria for
+assessing actual losses.
+
+BMET/
+Ministry/
+Salish Officer
+
+In the absence of an objective losscalculation matrix, can a settlement
+be considered "justice" if it fails to
+reflect the migrant's actual economic
+harm?
+
+Requires formal documentation of
+all disposals and mandates moneyrecovery proceedings to ensure that
+administrative decisions yield actual
+financial restitution.
+
+BMET/
+Government
+Executive
+
+Does a post-disposal tracking
+mechanism exist to enforce
+compliance and penalise recruiting
+agents who fail to honour signed
+agreements?
+
+Mandates traceable complaint
+receipts (Form "Ga"), monthly
+reporting to the Ministry's
+Enforcement Wing, and a 30-day
+window for independent appeals.
+
+BMET/
+Ministry
+Enforcement
+Wing
+
+Are final disposal reports
+systematically provided to the
+complainants, and does the
+appeal structure offer a genuinely
+independent review?
+
+Ministry of
+Expatriate
+Welfare/
+BMET
+
+Is the BMET, as the primary
+licensing regulator of recruiting
+agencies, structurally positioned
+to independently adjudicate
+complaints against them?
+
+Allocates dispute-resolution
+tasks across the Ministry, BMET,
+OEMA 2013, Art.41(2)(3); and DEMO, with final appellate
+Rules 2017, Art. 15; Office review resting with the central
+government.
+Order, Para 9, 11, 13.1
+
+15
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+5. Violations across the migration cycle:
+Lived experiences of Bangladeshi migrant workers
+This chapter critically analyses the lived experiences of 85 migrant
+workers who filed complaints through BMET arbitration with OKUP’s
+support between November 2024 and June 2026. Drawing on caselevel data it examines the whole migration cycle, evidencing violations
+experienced pre-departure, post-arrival, and in the destination countries.
+It also presents a general profile of Bangladeshi migrant workers.
+
+5.1 Profile of migrant workers
+
+9–10 or higher, and just one respondent had
+graduate-level education
+
+seeking justice
+
+Age: Of the 85 respondents, 55 (65%) were aged 25 –
+38 years. A further 17 (20%) were above 38 years.
+85% of the respondents were aged 25 years or
+above, indicating that the cases largely involve
+migrants in their economically active years at the
+time of migration and when they sought redress
+through the BMET arbitration mechanism
+
+Sex: Of the 85 respondents, 50 (59%) were male,
+and 35 (41%) were female.
+Education: 59 (69%) had education only up to Class
+1–8, while a further 11 (13%) could only sign their
+names. Consequently, 70 respondents (82%) had
+either very limited literacy or no education beyond
+Class 8. This disadvantage was pronounced among
+female migrants: 94% had education at Class 8 or
+below, compared with 74% of male respondents.
+Only 15 respondents (18%) had completed Class
+
+Workers’ origin district: Among 17 districts
+from where migrant workers filed complaints,
+Manikganj represents the largest share: 32 (38%) of
+the 85 respondents, followed by Narsingdi with 14
+(16%) and Faridpur and Munshiganj with 10 (12%)
+respondents each.These four districts account for
+97% of the female cohort, while male respondents
+are more geographically dispersed.
+Major destination countries: Saudi Arabia is the
+top host, accounting for 73 (86%) of the 85 migrants
+who filed a complaint against violations in the
+migration cycle. 34 of 35 female migrants (97%) had
+returned from Saudi Arabia, as had 39 of 50 male
+migrants (78%). The remaining migrants returned
+from Malaysia (6%), the United Arab Emirates (4 %),
+Singapore (2%), Jordan (1%) and Cambodia (1%).
+
+Age
+
+Sex
+
+Education
+
+Up to class 8
+
+74%
+
+of males
+
+59%
+male
+
+41%
+
+female
+
+15%
+15% 65% 20%
+18-24
+years
+
+25-38
+years
+
+primary
+could
+school
+only
+to
+sign name class 8
+
+13%
+
+over 38
+years
+
+District of origin
+
+38%
+
+16%
+
+from Narsingdi
+
+12%
+
+12%
+
+from Munshiganj
+
+97%
+
+of females came from these 4 districts
+
+16
+
+69%
+
+18%
+
+graduate
+level
+ONLY 1
+
+94%
+
+of females
+
+Major destination countries
+
+from Manikganj
+
+from Faridpur
+
+class 9
+to 10 or
+higher
+
+86%
+
+Saudi Arabia
+
+69%
+
+6%
+
+Malaysia
+
+34 females
+39 males
+
+4% UAE 2% Singapore 1% Jordan 1% Cambodia
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+5.2 Violations across the migration
+
+cycle: what brought migrants to
+BMET arbitration
+
+“
+
+I spent BDT 500,000, mostly borrowed,
+to migrate to Saudi Arabia for a promised
+restaurant job paying 1,600 Riyal. The
+agency gave me no written contract,
+and my visa listed me as a ‘loading and
+unloading worker.’ When I questioned this,
+they replied, “This is how the system works.
+Whatever is written on your visa, it doesn’t
+matter, you will work in a restaurant.”
+Trusting them, I arrived in the holy land to
+fulfil my dream. Suddenly, they failed to
+provide me with the promised job and kept
+me in a room, threatening me with arrest by
+the police, and demanding I not create any
+problems for them. They beat me physically
+and gave me limited food. After having such
+a horrible time for nearly three months, I
+was allowed to go out. I went to a distant
+relative and tried to find a job there. With
+no hope, and in fear of being caught by the
+police, I returned, buying a ticket myself
+with money that I had brought from home.
+A male migrant worker (T5)
+
+This testimony is illustrative of the type of violations
+experienced by all 85 returnees included in
+the study during the migration cycle. These
+included a false promise; illegal and excessive
+recruitment fees; no written employment contract;
+occupational misrepresentation or substitution;
+denial of the promised employment; threats,
+physical abuse and inadequate living conditions;
+wage violations; denial of work permits leading to
+irregular status; and police detention. For many
+this ultimately resulted in premature return.
+
+17
+
+5.2.1 Violations at Pre-departure Stage
+n Promised employment, visa designation
+
+and actual employment for male migrant
+workers
+
+Data reveals substantial occupational mismatches
+between promised employment, visa designation
+and actual employment. A worker promised
+sales work had a loading/ unloading visa and
+subsequently worked in a motorcycle workshop,
+while another worker promised driving work had
+a driving visa but reportedly worked cleaning a
+bakery. Similarly, workers who were promised
+cleaning work were reportedly employed in
+construction-related work or other forms of labour.
+These cases demonstrate that occupational
+substitution occurs at multiple points rather than a
+single recruitment-stage misrepresentation.
+Of the 50 male workers the promised employment
+was most commonly in cleaning-related work
+(24), followed by construction/technical trades
+(6), restaurant/food-related work (6), and
+other categories. In contrast, the actual visa
+documentation was dominated by loading/
+unloading or general labour (22 cases), while 13
+visas identified cleaning-related occupations
+and 7 identified either construction-related or
+electrical occupations. This represents a major shift
+in occupational designation between recruitment
+and formal documentation.
+Alarmingly, 25 of the 50 male workers (50%)
+reported obtaining no job at all after arrival in the
+destination country. This means that half of the
+cases did not simply involve a mismatch between
+occupations. The non-existence of the promised
+employment meant that migrant workers were
+victims of serious fraud and deception.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+Occupational discrepancies between
+promised employment, visa designation
+and actual employment of male migrants
+Promised job
+Cleaner/
+cleaning-related
+
+Construction/
+technical trades
+
+Restaurant/
+food-related
+
+Loading/
+general labour
+
+Driving
+
+Sales/
+commercial
+
+Agriculture/
+gardening
+
+Actual visa
+
+Actual job
+
+24
+
+13
+
+9
+
+6
+
+7
+
+6
+
+6
+
+–
+
+2
+
+4
+
+22
+
+3
+
+2
+
+–
+
+–
+
+1
+
+–
+
+1
+
+1
+
+–
+
+n Promised employment, visa designation
+
+and actual employment for female migrant
+workers
+
+Amongst female migrant workers, 91% (32 out
+of 35) were promised domestic work, provided
+with a domestic work visa and deployed as a
+domestic worker.The remaining 9% experienced
+different forms of occupational mismatch. In
+one case, a hospital cleaner job was promised,
+“cleaner” was recorded on the visa, but the female
+migrant was ultimately deployed as a domestic
+worker. In another case, a female migrant was
+promised domestic work, had a visa as a “cleaner”
+but ended up as a domestic worker. In the third
+case, beauty parlour work was promised, the visa
+stated “domestic worker”, and the actual job was
+domestic work.
+Most female migrant workers find consistency
+between the employment promised at
+recruitment, the occupation recorded on the
+visa, and the work performed in the destination
+country. Nevertheless, occupational consistency
+alone may not ensure decent or rights-compliant
+employment.
+
+“
+
+I went to Saudi Arabia to work as a
+domestic worker in one house, but I was
+forced to work in two houses and worked
+almost 18 hours a day. My employer did not
+pay me my salary for three months. When
+my son became very sick, I begged them to
+let me return home, but they did not allow
+me to leave. I came back to Bangladesh
+only after my son had passed away.”
+Female migrant worker (T15)
+
+1
+
+n Illegal practices in signing job contracts by
+
+migrant workers
+
+Domestic work/
+housework
+
+Electronic/
+electrical
+
+1
+
+1
+
+–
+
+5
+
+7
+
+1
+
+25
+Not been able to migrate
+2
+Total male respondents 50
+No job obtained
+
+18
+
+One of the mandatory conditions for obtaining
+emigration clearance and the BMET SMART Card is
+the submission of a ‘Written Job Contract” between
+the migrant and the employer by the recruiting
+agent [Art. 22, OEMA 2013]. However, 91% of the 85
+returnee migrants claimed they were not provided
+with any written job contract before migration. Of
+those, 94% were female (33 of 35) and 88% were
+male (44 of 50).
+Of the 9% (6% among females, 12% among males)
+who reported receiving a job contract before
+migration, 25% claimed they received the job
+contract a few days before their flight, while 75%
+claimed they received it a few hours before their flight.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+In both cases they could not read and understand
+the contracts properly as they were written in
+Arabic and English.
+n Forgery of medical test certificates
+
+A mandatory precondition for a work visa
+application is the submission of a medical test
+from the medical centres accredited by destination
+countries. Unscrupulous recruitment agents and
+sub-agents often commit fraud and exploit migrant
+workers in doing medical tests. Data from the 85
+migrants reveals that the agent or the sub-agent
+collected money for medical tests from all outgoing
+migrants (BDT 10,000 – 15,000 per migrant), but
+nearly 18% (9% of females, 24% of males) did not
+actually have any tests. Migrants’ testimonies reveal
+that agents and sub-agents falsify medical test
+reports and sometimes lie about the reports to
+extract additional payments from the migrants.
+This results in further violations and exploitative
+conditions.
+
+“
+
+Motivated by a local dalal, I decided
+to migrate to Singapore for construction
+work, expecting to earn BDT 70,000 a
+month. After arriving, the agent sent me
+for another medical test and told me I had
+HIV/AIDS but refused to show me the report.
+I was sent back to Bangladesh within 11
+days. Subsequent tests by several doctors
+confirmed that I was HIV-negative. The
+experience caused severe psychological
+distress, and I realised I had been cheated
+and left with more than BDT 200,000 in
+migration-related debt.
+Male migrant worker (T2)
+
+n Forgery of Pre-Departure Orientation (PDO)
+
+certificates
+
+in a PDO, whilst 85% of migrants obtained
+certificates through attending PDO. The incidence
+of obtaining a false certificate is higher among
+female domestic workers (23%) than male migrants
+(10%).
+n Illegal charge of exorbitant migration fees
+
+The Bangladesh government has fixed a
+maximum migration fee for several major
+destination countries. This amount is inclusive
+of the medical test, PDO, welfare service, health
+insurance, emigration clearance, the BMET SMART
+Card, the recruiting agents’ service charge, and
+the cost of the flight, etc. According to the OEMA
+2013, charging more than the government-fixed
+amount for migration is illegal. However, all 50
+male migrants who filed complaints to the BMET
+Arbitration claimed they paid exorbitant fees that
+were several times the government fixed rate.
+The male workers who migrated to Saudi Arabia
+paid nearly 3 times the government fixed cost,
+those bound for Malaysia paid nearly 6 times more,
+and those who went to the UAE and Jordan paid
+4 times more. The Singapore-bound migrants
+paid the highest migration fees (BDT 700,000) of
+any traditional labour destination for Bangladeshi
+workers and is around three times higher than
+the government-fixed rate. The Bangladesh
+government has not fixed any migration cost for
+Cambodia, but the migrants in this study paid BDT
+550,000. This is higher than all other destinations
+with the exception of Singapore that has a fixed
+cost.
+The findings indicate that there is a significant gap
+between the government-regulated fee structure
+and the actual financial burden borne by migrant
+workers. Such excessive charges can increase
+indebtedness and expose workers to greater
+economic vulnerability, undermining the economic
+benefits of migration.
+
+A Pre-Departure Orientation certificate is
+mandatory to obtain BMET emigration clearance.
+The PDO is run by BMET-administered Technical
+Training Centres (TTC) throughout Bangladesh. For
+female domestic workers migrating for the first
+time, the TTCs run a 30-day residential PDO course
+on housekeeping. Males and domestic workers
+who have already migrated once complete a threeday PDO. The recruiting agents, or sub-agents/dalal
+help migrant workers enrol for the PDOs as part of
+their recruitment package.
+The study data reveals that 15% of the 85 migrants
+obtained certificates illegally without participating
+19
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+Government fixed recruitment fees vs. actual charge by recruiting agents for
+male migrant workers
+Destination country
+
+Government’s fixed
+fees (BDT)
+
+Average actual charge
+
+Times
+
+Saudi Arabia
+
+165,000
+
+475,000
+
+2.8 times
+
+Malaysia
+
+79,890
+
+462,000
+
+5.8 times
+
+UAE
+
+107,780
+
+456,000
+
+4.2 times
+
+Singapore2
+
+262,267
+
+700,000
+
+2.7 times
+
+Jordan
+
+102,780
+
+433,333
+
+4.2 times
+
+-
+
+550,000
+
+-
+
+Cambodia3
+
+Although most female domestic workers were not
+5.2.2 Post-arrival Stage Violations faced by
+charged ‘migration costs’ since employers are legally
+Bangladeshi Migrant Workers
+mandated to cover them, 40% of female migrants
+Both female and male migrant workers
+paid a ‘recruitment cost’, which averaged BDT 31,900.
+experienced multiple violations after arrival, but
+the patterns and intensity differed by gender.
+I migrated to Saudi Arabia because
+Female workers reported more severe and
+of my poor financial condition. I paid BDT
+widespread violations related to wage deception
+and contractual and labour-rights violations. Male
+50,000 for my migration, which I arranged
+workers reported violations related to denial of a
+through a loan. Later, I came to know that
+work permit, the absence of a written job contract,
+female domestic workers did not have to
+and deception concerning the type of promised
+pay migration costs. After reaching Saudi
+job and salary. The post-arrival violations are
+Arabia, I faced many problems, and two
+often interconnected with unethical recruitment
+months of my salary remained unpaid.
+practices. The denial of a work permit means that a
+Female migrant worker (FGD 1)
+migrant has an irregular immigration status, which
+often pushes them into accepting a job without a
+contract, salary deception and wage exploitation.
+These reinforce workers’ vulnerability and make
+it more difficult to challenge violations or secure
+effective remedies.
+
+“
+
+2 Additional to recruitment costs, the government fixed costs
+of BDT 120,800 for special training for Singapore bound
+migrant workers. So, the total recruitment cost for Singapore
+fixed at BDT 262,267 (BDT 141,470+BDT 120,800)
+3 As Cambodia is not a traditional destination for Bangladeshi
+migrants the government has not fixed a recruitment fee.
+20
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+Violations faced by Bangladeshi migrant workers in post-arrival stage
+Denial of work permits
+
+Deception regarding
+promised job
+
+78%
+of men
+
+32%
+
+of men
+
+Deception regarding
+promised salary
+
+9%
+
+of women
+
+68%
+
+54%
+
+of men
+
+of women
+
+Wage exploitation
+
+Denial of written
+job contract
+
+86%
+
+of women
+
+Returned before
+end of contract
+
+57%
+
+of women
+
+40%
+42%
+of men
+
+100%
+
+of women
+
+72%
+
+of men
+
+n Post-arrival stage violations faced by
+
+female migrant workers
+
+Wage exploitation has been reported by all 35
+female workers (100%). This is accompanied by
+deception regarding the promised salary reported
+by 30 females (86%), indicating a strong connection
+between expectations established during
+recruitment and the wages ultimately received. The
+combination of salary deception and subsequent
+wage exploitation are central to the financial harm
+experienced by female migrants post-arrival.
+More than half of the female migrants (54%)
+were denied a work permit after arrival. A lack of
+employment-status documentation constrained
+female migrants’ (especially domestic workers)
+ability to seek protection.
+Deception regarding the promised job was less
+frequent, reported by only 9% of female migrants.
+83% of female migrant workers were denied a
+written employment contract which left them
+with limited documentary evidence of the agreed
+occupation, salary and employment conditions.
+This hampered their subsequent ability to
+demonstrate what had been promised and pursue
+21
+
+83%
+
+of men
+
+of women
+
+effective remedies. The multiple violations meant
+that the promised economic and employment
+conditions were unmet, and the risk of salary
+deception and wage exploitation increased.
+These findings show that female migrants often
+faced several problems at the same time, including
+wage exploitation, restricted movement and abuse.
+Together, these violations made it harder for them
+to protect their rights, challenge mistreatment and
+seek an effective remedy.
+n Post-arrival stage violations faced by male
+
+migrant workers
+
+Male migrant workers experienced multiple and
+overlapping violations across the migration and
+employment cycle rather than isolated breaches.
+32% of 50 male migrants claimed that they were
+denied work permits which is common practice
+in the recruitment system. Testimonies of many
+male migrants reveal that although they were
+recruited on valid visas, they were dumped into a
+crowded room on arrival, joining others who had
+arrived before them. They were provided with
+limited food and their movement was restricted.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+Some were given a job but often not their
+promised one, while others were forced onto the
+street empty-handed without a work permit.
+The most frequently reported violations among
+male migrant workers were denial of a written job
+contract (72 %) deception regarding promised
+salary (68%), and deception regarding promised
+job (78%). Without a written contract, workers have
+limited ability to verify the terms of employment,
+including the salary, working conditions and other
+entitlements. This often resulted in being denied
+their salary or suddenly dismissed.
+
+These recruitment-related problems frequently
+extended into the employment relationship,
+triggering violations related to wage exploitation,
+denial of labour rights, and workplace
+exploitation. Among male migrant workers,
+82%reported mental torture, threats/intimidation
+(70%), poor food (56 %), poor accommodation
+(62 %), and movement restriction/ confinement/
+isolation (48 %). Notably, 32% of male migrant
+workers did not receive treatment for a workplace
+injury or accident.
+
+Type of labour rights violation
+Mental torture
+
+82%
+of men
+
+Threat/intimidation
+
+97%
+
+of women
+
+Physical torture
+
+20%
+of men
+
+77%
+
+of women
+
+80%
+
+of men
+
+of women
+
+Not proper accommodation
+
+22
+
+77%
+
+of women
+
+32%
+
+83%
+
+of men
+
+of women
+
+Movement Restriction/
+conﬁnement/isolation
+
+56%
+
+of men
+
+of men
+
+No treatment for workplace
+injury/accident
+
+Not enough food
+
+62%
+
+70%
+
+66%
+
+48%
+
+89%
+
+of men
+
+of women
+
+Return before contract ending
+
+40%
+of men
+
+57%
+of men
+
+of women
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+n Returns before the end of the initial contract
+
+The violations at all stages of the migration cycle
+led to serious consequences including forced
+return before the end of the initial two-year
+contract. 40% of all respondents returned within
+
+six months of arrival (43% of all women and 38%
+of men), often resulting in depression, debt, and
+a burden on the family. Female migrant workers
+often suffered stigma, disrespect and rejection
+both from family and society.
+
+Untimely returns before ending initial contract
+Returned in
+less than
+6 months
+
+38%
+
+6 – 12 months
+
+12 – 24 months
+
+32%
+
+20%
+
+Over 24 months
+
+Not yet returned
+
+–
+
+6%
+
+4% of men had not been able to migrate
+Returned in
+less than
+6 months
+
+43%
+
+6 – 12 months
+
+12 – 24 months
+
+17%
+
+26%
+
+Over 24 months
+
+Not yet returned
+
+11%
+
+3%
+
+“
+
+They told me I was going
+home on vacation. I did
+not know my visa had
+already been cancelled.
+
+Shahnaz Parvin at the help
+desk of the District Employment
+and Manpower Office (DEMO) in
+Manikganj. She went to Saudi Arabia
+as a domestic worker in January
+2024 without a written contract. She
+worked 12–13 hours a day without
+enough food or medical care, and
+was sent home on a cancelled visa
+that she had been told was a threemonth vacation, with three months’
+wages unpaid. With OKUP’s support,
+she filed an arbitration case at the
+Manikganj DEMO office in May 2025,
+and through mediation she received
+BDT 20,000 in compensation.
+23
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+6. From procedure to practice:
+Migrant workers’ experiences in BMET arbitration
+This chapter highlights experiences of 85 migrant workers who went
+through the longitudinal case tracking and qualitative accounts that
+examined how the formal procedures established for BMET arbitration
+operate in practice. Rather than treating each complaint simply as an
+administrative case, the analysis follows the migrant worker’s justice
+trajectory from the original violation and resulting harm, through the
+pursuit of redress, to the eventual outcome. It assesses whether the
+BMET arbitration mechanism operates in accordance with principles of
+independence, impartiality and due process, and whether the process
+delivers timely and effective remedies that are proportionate to the
+harm suffered.
+
+6.1 From complaint to case
+
+outcome: migrants’ pathways
+through BMET arbitration
+
+Between November 2024 and June 2026, OKUP
+supported 85 migrant workers to file complaints
+through the BMET arbitration mechanism. Most
+complaints, 66 cases (78%), were submitted
+through District Employment and Manpower
+Offices (DEMOs) across several districts, including
+Cumilla, Faridpur, Narayanganj, Narsingdi,
+Manikganj, Munshiganj, and Satkhira/ Khulna.
+A further 17 complaints (20%) were filed directly
+with the BMET Arbitration Cell, while the
+remaining 2 cases (2%) were submitted to the
+Ministry of Expatriate Welfare and Overseas
+Employment.
+
+Complaint channels
+DEMO
+
+68%
+of men
+
+91%
+
+of women
+
+BMET
+
+MoEWOE
+
+of men
+
+of men
+
+28%
+
+9%
+
+of women
+
+4%
+
+0%
+
+of women
+
+6.2 Experiencing the arbitration
+
+process: registration,
+investigation and hearings
+
+6.2.1 Complaint registration
+Existing legal frameworks provide multiple
+channels to file complaints either in person or
+electronically. Under the framework (Para. 6.1/
+BMET Office Order 2023/2024) migrant workers
+individually, or their authorised representatives
+via a “power of attorney”, can file specific types
+of grievances. These can be submitted in a
+descriptive written format or using the prescribed
+form directly to the Ministry, BMET, DEMO, or
+Bangladesh Missions.
+Migrant workers are neither aware of the process,
+nor capable of writing a descriptive application,
+or filling out the prescribed form. While all
+85 migrants covered in the study technically
+
+24
+
+submitted their applications individually,
+they relied heavily on assistance for drafting,
+documentation, and follow-up. The practice of
+migrant workers’ representation by “power of
+attorney” is not yet accepted or practised officially.
+Data indicates that around one third of
+complainants faced challenges filing complaints
+to the concerned authorities, particularly at
+DEMO and the BMET. Nearly 32% of unresolved
+complainants reported that their complaint was
+not received willingly, compared with one quarter
+of resolved cases.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+“
+
+On the very first day I submitted
+my application, the officer responsible
+for receiving complaints threw my file
+away. Although they finally accepted my
+application, when I later went to DEMO to
+ask about my hearing date, they could not
+find my application and even denied that I
+had submitted it. When I showed them the
+receipt copy, they checked their records and
+informed me that the investigation report
+had already been sent to BMET.
+Male migrant worker (FGD 1)
+
+The official records of complaint registration create
+an administrative audit trail of the complaint
+and provide reassurance to the complainant.
+All 85 migrants reported that they had received
+an acknowledgement receipt after filing the
+complaint. However, 10 complainants (9 unresolved
+and 1 resolved) claimed their applications were
+lost in the official record book, particularly at the
+DEMOs. They had to re-submit their complaints.
+This indicates that preservation and tracking of
+the complaint after registration are unreliable,
+demonstrating a distinction between formal
+registration and effective case management.
+
+“
+
+I submitted my application at the DEMO
+office, but later, when I went to follow up on
+my case, they could not find my application
+in their records. Even after I showed them
+the acknowledgement receipt copy as proof
+of submission, they could not immediately
+trace my application.
+Female migrant worker (T3)
+
+6.2.2 Investigation
+Under the 2023 Office Order, the investigation
+is intended to produce an evidence-based
+report, including recommendations concerning
+measures and compensation. It explains who the
+investigation officer will be, and how they will be
+selected but does not mention a clear process
+for a separate investigation. However, the Order
+mentions that the investigation officer will take a
+“higher level of cautiousness” for those complaints
+which are deemed non-compoundable to them,
+with any further explanation of how to implement
+this in practice.
+The absence of a separately documented
+investigation into all 85 complaints raises a
+25
+
+fundamental question as to whether BMET
+arbitration is operating primarily as a hearing-andsettlement process rather than as a structured
+fact-finding process. This question is particularly
+important when the respondent disputes liability,
+when a sub-agent is involved, when documentary
+evidence is incomplete, or when the migrant and
+recruiting agency provide conflicting accounts.
+
+6.2.3 Notices
+Article 15(2)(a) of the Migration Management
+Rules 2017 requires the authorised BMET official to
+issue written notices to all parties, directing them
+to attend a hearing, either in person or through
+a representative, at a specified date, time, and
+location, with relevant evidence. Paragraph 10.2
+of the 2023 Office Order further specifies that the
+investigating officer must issue an official notice to
+each party indicating the hearing date.
+Across 85 complaints, 22% (5 female, 14 male) were
+provided with a written ‘Notice’ of a hearing, while
+more than double (48%) (14 female, 27 male) were
+provided with notice for a hearing by telephone
+call. Significantly, 30% (16 female, 9 male) had
+not received any notice – either by telephone or
+written, when the report was prepared in August
+2026.
+The data suggests a strong reliance on telephone
+communication rather than formal written notices.
+While telephone contact can make the process
+faster and more accessible, particularly for migrants
+with limited access to formal correspondence,
+heavy reliance on this method weakens procedural
+documentation. The data from the 85 cases raises
+questions about whether notice was properly
+served, what information was communicated,
+whether sufficient time was provided to prepare
+for hearings, and whether respondents received
+equivalent and verifiable notice. It also creates
+risks when contact numbers change or become
+inactive. Telephone communication can be a useful
+supplementary tool, but it should not replace a
+reliable, documented system for serving notices
+and communicating case updates.
+
+“
+
+I did not get any written notice. In the
+afternoon, I received a phone call saying
+that my hearing would be the next day. I
+had to arrange everything within a short
+time and attend the hearing.
+Male migrant worker (T19)
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+6.2.4 Hearing
+
+Follow-up records of the complaints
+
+n Follow-up for obtaining hearings of the
+
+complaints
+
+The relevant legal framework ensures that the
+concerned authority will hold hearings for each
+complaint within the stipulated timeframe, and
+notify each party about the hearing dates, place
+and time.
+The study found that, except for 8 of the 85
+complaints, hearing notices were issued only after
+complainants followed up with the responsible
+officer. All 28 resolved cases involved at least one
+follow-up, compared with 86% of unresolved cases.
+Overall, 32% of complaints (27 cases) required one
+follow-up, 52% (44 cases) required two to three
+follow-ups, and 16% (14 cases) required more than
+three. As a result, 68% of complaints (58 cases),
+including 68% of resolved cases (19 of 28), required
+two or more follow-ups before a hearing was
+scheduled.
+The gender-disaggregated data suggests
+that female complainants constituted a
+disproportionately large share of the unresolved
+cases requiring repeated follow-up. 19 of the 27
+unresolved female cases (70%) required two or
+more follow-ups, compared with 20 of the 30
+unresolved male cases (67%). Despite follow-up
+support and repeated efforts, as mentioned earlier,
+25 cases (of which 16 were filed by female migrants)
+were still awaiting their first hearing.
+This shows that resolution was not necessarily
+achieved through a single administrative
+interaction. A substantial proportion of migrants, or
+the organisations supporting them had to engage
+repeatedly with the authorities to pursue their
+complaints. This makes procedural persistence
+an informal condition of the process, resulting in
+additional financial costs, travel burdens, time and
+opportunity costs, information asymmetry, and a
+risk that migrants with fewer resources abandon
+their complaints.
+
+“
+
+After months of running from office to
+office only to be told that my application
+was lost…
+
+26
+
+Female migrant worker (T9)
+
+Resolved complaints
+Number of follow-ups
+
+Once
+
+2 – 3 times
+
+Over 3 times
+
+Once
+
+2 – 3 times
+
+Over 3 times
+
+25%
+7%
+
+29%
+18%
+
+18%
+3%
+
+Unresolved complaints
+Number of follow-ups
+
+Once
+
+2 – 3 times
+
+Over 3 times
+
+Once
+
+2 – 3 times
+
+Over 3 times
+
+18%
+
+14%
+
+31%
+
+23%
+
+3%
+
+11%
+
+n Delay/time required for obtaining hearings
+
+of the complaints
+
+The 2023 Office Order requires investigations,
+including hearings, to be completed within 30
+working days of a complaint being filed. For
+this report, 30 working days are calculated as
+approximately six weeks, excluding weekends.
+The formal availability of arbitration does not
+consistently translate into timely procedural access.
+The study data indicates that 29% of complaints
+were never called for a hearing, despite the
+statutory stipulation of 30 working days, and 13%
+of complaints took more than 30 weeks. Only
+20% of complaints obtained a hearing within the
+stipulated 30 working days, and 24% within 7 –
+12 weeks. Hearings for the remaining 14% of the
+complaints took between 13 and 30 weeks.
+Among the resolved complaints (28 cases), the
+largest group -11 cases (39%) - obtained a hearing
+within 7–12 weeks, followed by 7 cases (25%) that
+took more than 30 weeks. So although some
+complaints progressed within a relatively short
+period, a significant proportion of resolved cases
+experienced prolonged waiting times.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+The pending cases show a more serious procedural
+barrier. 25 of the 57 pending complaints (44%)
+had never been called for a hearing, meaning
+that nearly half of all pending cases had not even
+reached the hearing stage. A further 14 cases
+(25%) were still awaiting hearings within 1–6 weeks,
+while 9 (16%) had been pending for 7–12 weeks.
+Importantly, 4 pending cases (7%) had already
+waited more than 30 weeks. This suggests that
+delay is not confined to the final resolution of
+complaints; in many cases, access to the hearing
+itself is delayed or does not occur.
+Overall, the distribution shows that 37 complaints
+(44%) obtained hearings within 12 weeks, while
+11 complaints (13%) took more than 30 weeks.
+
+The most significant finding, however, is that
+25 complaints (29%) had never been called for a
+hearing. This points to a procedural gap between
+the formal availability of arbitration and its practical
+operation: filing a complaint does not necessarily
+translate into timely access to a hearing.
+From an access-to-justice perspective, these delays
+can have consequences beyond administrative
+inconvenience. Migrant workers seeking remedies
+may face continuing financial losses, debt, loss of
+employment, and difficulty maintaining contact
+with the authorities. Prolonged or absent hearings
+may also discourage complainants from pursuing
+their claims, particularly those with limited
+financial resources or who need to migrate again
+for their livelihood.
+
+Time required for obtaining hearings
+1 – 6 weeks
+
+3 cases
+resolved
+
+14 cases
+pending
+
+7 – 12 weeks
+
+11 cases
+resolved
+
+9 cases
+pending
+
+13 – 18 weeks
+
+5 cases
+resolved
+
+3 cases
+pending
+
+19 – 24 weeks
+
+2 cases
+resolved
+
+1 case
+
+pending
+25 – 30 weeks
+
+0 cases
+resolved
+
+1 case
+
+pending
+Over 30 weeks
+
+7cases
+resolved
+
+4 cases
+pending
+
+Never been called for hearing
+
+25 cases
+pending
+
+27
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+“
+
+I paid everything I had for a
+job that was never there.
+I am still waiting for justice.
+
+Md. Jahidul Islam, 46, at a
+local market in Ghior, Manikganj,
+where he now works as a sales
+representative for a soap company
+to support his family. He paid BDT
+550,000 to migrate to Cambodia
+in November 2025. He never got
+the job he was promised; he was
+given lower-paid construction work
+instead, and that stopped after two
+months. He returned in March 2026
+and has claimed BDT 600,000 at the
+Manikganj DEMO office. After two
+hearings, his case is still unresolved.
+28
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+6.2.5 Procedural compliance and fairness in
+hearings
+The 2023 Office Order (as revised in 2024) requires
+investigation officers to exercise “higher level of
+cautiousness” when handling non-compoundable
+complaints, but it does not specify how this
+requirement should be implemented. It also lacks
+safeguards to ensure procedural compliance
+or accountability for conducting fair and
+impartial hearings. The revised Order also allows
+investigation officers to serve concurrently as
+arbitration officers, potentially creating a conflict of
+interest.
+n Equal participation in hearings
+
+Testimonies from migrant workers suggest that
+they have limited opportunities to participate
+actively in hearings. While recruiting agencies are
+routinely allowed to send representatives, migrant
+workers are often not afforded the same option.
+This disparity can create a significant imbalance
+between the parties and may limit migrants’
+effective participation.
+More than 15% of complainants reported that
+recruiting agencies failed to attend hearings
+without prior notice. While such absences can
+delay proceedings and prolong case resolution,
+there seem to be no formal consequences for
+agencies that do not notify the authorities or
+complainants in advance. As a result, migrant
+workers may face extended periods of uncertainty
+and increased pressure to accept lower
+settlement offers.
+
+“
+
+The DEMO survey officer told me that
+agencies spend crores of taka to get their
+licences and do not have time to waste
+coming for arbitration over just BDT 10,000
+or 20,000. She advised me to take whatever
+amount the agency was willing to provide
+as compensation. During the hearing, I felt
+that DEMO gave me only two minutes to
+explain my problems, while the agency was
+given around 20 minutes to present its side.
+Sometimes, I felt that even DEMO did not
+have enough power to take action against
+the recruiting agency. The agency refused
+to respond to DEMO’s calls, stating instead,
+‘You can refer the case to BMET. We will deal
+with it there.
+Female migrant worker (FGD 1)
+
+29
+
+Many migrant workers also reported that recruiting
+agents or their representatives dominate hearing
+discussions and adopt an aggressive approach.
+They report being given limited opportunity
+to present their grievances, while agency
+representatives routinely reject responsibility
+for recruitment- and post-recruitment-related
+violations.
+n Impartiality and fact-finding in hearings
+
+A key procedural concern is the absence of
+safeguards to ensure fair and impartial hearings
+at the DEMO, BMET, or Ministry levels. The current
+process lacks a robust fact-finding mechanism,
+with discussions often facilitated by general staff
+rather than authorised investigation or arbitration
+officers. Many migrant workers reported that
+staff tended to favour recruiting agencies and
+focused on procedural deficiencies in submitted
+documents rather than examining the underlying
+evidence.
+Complainants also reported that presiding officers
+rarely intervened when agency representatives
+used abusive language or made legal threats.
+Several workers stated that officers endorsed
+agencies’ claims that their responsibility extends
+only to BMET emigration clearance, not the wider
+recruitment process, and encouraged acceptance
+of lower settlement offers.
+Some migrants further reported being told that
+if they rejected an agency’s initial offer, their case
+would be referred to the central BMET office.
+Interviews with government officials confirmed
+that such referrals occur. As referrals can involve
+additional time, costs, and uncertainty, some
+migrant workers reported accepting settlements
+they considered inadequate rather than pursuing
+their claims further.
+Finally, female migrant workers reported that
+recruiting agents often used abusive language
+and blamed them for the violations they had
+experienced, sometimes in the presence of
+presiding officers. Despite the reported offensive
+and degrading conduct, officers were often
+perceived as taking little or no action to intervene
+or address the behaviour.
+
+“
+
+They told me, “You went abroad
+for free, and now you are asking for
+compensation? You are demanding money
+as if it is your father’s property”.
+Female migrant worker (FGD 1)
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+6.3 Disposal of complaints
+6.3.1 Forms of disposal
+Under the 2023 Office Order, authorised BMET
+officials may resolve complaints through an order
+or Salish (mediation) where appropriate. The 2024
+amendment further authorises investigation
+officers to act as arbitration officers and dispose of
+complaints at either the DEMO or BMET level.
+Of the 85 complaints examined between
+November 2024 and June 2026, 28 were resolved,
+52 remained pending, and 5 were discontinued.
+Of the resolved cases, 22 (8 female, 14 male) were
+concluded at the DEMO level and 6 (all male)
+at the BMET level. Four complainants (2 female
+and 2 male) withdrew their complaints due to
+remigration, while one male migrant worker
+resolved his dispute directly with the recruiting
+agency.
+In 3 cases, DEMO or BMET officers referred
+complainants to negotiate directly with recruiting
+agencies, although these cases were subsequently
+recorded as resolved by the respective offices.
+Migrant workers who experienced direct
+negotiations frequently reported pressure to
+accept settlement offers through intimidation,
+threats, or misleading promises. Some stated that
+agencies initially promised higher compensation
+to secure signatures on mediation documents and
+photographs as evidence of settlement but later
+paid lower amounts without any further review or
+verification.
+
+“
+
+The DEMO officer called me for a
+hearing three months after I filed my
+complaint, but nobody from the recruiting
+agency attended. I was told to file the
+complaint directly with BMET. The BMET
+officer immediately called the agency and
+instructed them to settle the complaint
+for BDT 50,000. The agency offered me
+BDT 50,000 against my demand for BDT
+260,000 and warned that I might lose even
+that amount if I refused. With no other
+option, I agreed. They photographed me
+holding BDT 50,000 and made me sign a
+stamp paper but actually paid me only BDT
+30,000. I had no way to challenge them
+after signing.
+Male migrant worker (FGD 2)
+
+30
+
+6.3.2 Current disposal status of the
+complaints
+The study found that 52 complaints remained
+unresolved: 32% of complainants had attended
+at least one hearing; 52% had attended two to
+three hearings, and 16% had attended more than
+three. Despite repeated participation, many had
+not received a decision several weeks beyond the
+stipulated timeframe.
+A key reason for delay to these cases was the
+non-attendance of recruiting agents at hearings.
+The DEMO or BMET had limited options beyond
+referring the complaint to the Ministry for further
+action.
+Although the law allows the Ministry to recover
+compensation from a recruiting agency’s
+licence deposit, there is little evidence that this
+mechanism is used in practice to compensate
+migrant workers leaving complaints unresolved for
+extended periods.
+
+“
+
+I filed a complaint at DEMO in August
+2025 against the recruiting agent for fraud,
+breach of contract and illegal fees. After
+repeated follow-ups, I received a hearing
+date in December. The agency offered BDT
+30,000 and was absent at the next two
+BMET hearings. Later, the officer told me
+they would pay BDT 50,000 and warned me
+that I was not satisfied with the amount,
+the complaint would be forwarded to the
+Ministry for further consideration. The
+officer added that I might face difficulties
+travelling from my home district to Dhaka
+before cutting the call. I have received no
+update since January 2026.
+Male migrant worker (T14)
+
+A substantial share of unresolved complaints,
+nearly 44%, had never been scheduled for a
+hearing or received notice to appear. This appears
+to be a significant factor in the continued delay
+of case resolution, despite repeated follow-ups by
+complainants. While DEMO and BMET officers
+do not generally cite workload pressures as a
+constraint, many migrant workers attributed
+prolonged delays to perceived close relationships
+between recruiting agents and officials, which they
+believed contributed to their complaints remaining
+pending for extended periods.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+“
+
+I filed a complaint at DEMO on 12 March
+2025, but during follow-up I was told my
+application could not be found and had to
+resubmit it. Because travelling to the DEMO
+office is costly and time-consuming, I could
+not follow up further. Ten months later, I
+have received no notice or update.
+
+Compensation received
+
+for the 28 resolved complaints
+
+28
+
+received compensation
+
+Female migrant worker (T3)
+
+Finally, discontinued complaints do not necessarily
+indicate that complainants have obtained justice.
+Instead, they may reflect barriers in the complaint
+process and can contribute to reduced confidence
+in the institution and its administrative procedures.
+
+Less than 15,000 BDT
+
+6.4 Compensation and remedies in
+
+practice
+
+The Overseas Employment and Migrants Act
+2013 provides for penalties in cases of fraud
+and deception during the recruitment process,
+including imprisonment of up to five years and
+a minimum fine of BDT 100,000. However, the
+2023 Office Order does not establish a separate
+compensation framework or structured remedy
+mechanism. Instead, it emphasises resolving
+complaints through Salish (mediation) and written
+agreements between the parties.
+In practice, compensation often depends on
+the willingness of recruiting agencies to settle
+claims. Agencies frequently deny liability, arguing
+that their role was limited to obtaining BMET
+emigration clearance. Migrant workers reported
+facing pressure, harassment, and disrespectful
+treatment during mediation, and many felt
+compelled to accept settlements they considered
+inadequate.
+
+Between 15,000 – 30,000 BDT
+
+Between 30,000 – 50,000 BDT
+
+Between 50,000 – 100,000 BDT
+
+Between 100,000 – 200,000 BDT
+
+Over 200,000 BDT
+
+Of the 28 resolved complaints, half (12 male and
+2 female migrants) resulted in compensation of
+between BDT 30,000 and BDT 50,000. Most female
+migrants (5 of 8) received between BDT 15,000 and
+BDT 30,000. Five male migrants received between
+BDT 50,000 and BDT 100,000, while one female
+migrant received the highest settlement amount,
+BDT 145,000.
+
+31
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+The profile of complainant migrant workers shows
+a significant difference in migration costs. Female
+migrants paid BDT 31,900 on average to migrate,
+compared with BDT 458,000 for male migrants.
+Around two-thirds of complainants (19 female
+and 41 male) financed these costs through loans
+from banks, microfinance institutions, or local
+moneylenders, often paying interest. In addition to
+recruitment costs, many reported financial losses
+related to work permits, unpaid wages, workplace
+injuries, return travel, and other migration-related
+expenses. Failed migration also resulted in
+psychological distress and social stigma.
+The data indicates that compensation obtained
+through Salish (mediation) covered only about
+15% of average migration costs for male migrants
+and 12% for female migrants. These relatively low
+settlement amounts therefore need to be assessed
+against migrants’ actual losses and claims, as
+well as the basis on which compensation was
+determined. From an access-to-justice perspective,
+this raises the question of whether a case should
+be considered “resolved” solely because a partial
+payment has been recovered.
+
+32
+
+“
+
+I spent around BDT 450,000 to migrate
+to Saudi Arabia, but after arriving, I was
+left without work for months and had to
+rely on my family to survive. During the
+hearing, the agency offered me just BDT
+75,000. I demanded at least BDT 150,000
+to cover my massive losses, but the agency
+refused, stopped attending hearings, and
+ignored my calls. I visited the DEMO office
+repeatedly for updates, but officials warned
+me that if my case escalated to the central
+BMET, I would lose the opportunity to
+explain my situation openly. Out of fear that
+I would lose even the BDT 75,000 offer after
+months of waiting, I felt forced to give in.
+Male migrant worker (FGD 1)
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+“
+
+I worked from before dawn
+until midnight and could not
+even call my family. I only
+want the wages I earned.
+
+Majeda at home in Munshiganj.
+As a domestic worker in Saudi
+Arabia, she was made to work up
+to 21 hours a day. She was locked
+inside the house, cut off from her
+family, and her passport was kept
+from her. She was sent home in
+August 2025 without five months’
+salary. The DEMO office accepted
+her complaint only after she
+followed up five times, and she
+is now claiming BDT 150,000 in
+unpaid wages.
+33
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+7. The justice gap:
+Legal, procedural and practice
+This chapter examines the justice gap facing migrant workers by
+reviewing the legal framework governing migration, recruitment,
+protection, and remedies for migration-related violations. It assesses
+both the formal procedures and the practical operation of the BMET
+arbitration system, from filing complaints to securing remedies.
+The findings reveal a significant gap between regulatory intent and
+implementation. Although grievance redress mechanisms exist, migrant
+workers often bear substantial procedural, financial, and administrative
+burdens. As a result, formal safeguards do not always translate into
+accessible, timely, transparent, and equitable access to justice.
+
+7.1 Regulatory lacunae and
+
+structural dilution of justice
+
+The grievance redress framework for migrant
+workers in Bangladesh reveals a significant
+gap between legal safeguards and their
+implementation. While the Overseas Employment
+and Migrants Act, 2013 establishes offences,
+penalties, and procedures for addressing
+recruitment-related violations, its implementation
+through BMET administrative orders exposes
+important regulatory weaknesses. A key challenge
+lies in Section 41 of the Act, which mandates
+arbitration, but provides little guidance on how
+the process should be conducted. This procedural
+gap has been filled through administrative rules
+and office orders, resulting in a system that relies
+heavily on informal settlement mechanisms rather
+than clear statutory procedures.
+To address this gap, administrative orders
+have introduced concepts such as mediation,
+compromise, and appeals against arbitration
+decisions. However, these mechanisms are not
+explicitly grounded in Section 41 of the Act, raising
+questions about their legal basis and consistency
+with the statutory framework.
+A further concern is the weakening of institutional
+safeguards during dispute resolution. The original
+2023 Office Order maintained a separation
+between investigation and mediation functions,
+helping to preserve objectivity in the handling of
+complaints. The subsequent amendment allows
+investigation officers to act as arbitration officers
+when considered necessary, combining factfinding and dispute resolution roles. This may
+create potential conflicts of interest and reduce the
+independence of the process.
+
+prescribes penalties for violations, the Office Order
+focuses primarily on mediated settlements and
+does not establish clear criteria for assessing losses
+or calculating compensation. As a result, key costs
+borne by migrant workers, such as recruitment
+fees, migration-related debt, unpaid wages, return
+costs, and other harms, may not be systematically
+considered when settlements are reached.
+This emphasis on negotiated settlement can create
+challenges where there are significant differences
+in bargaining power between migrant workers
+and recruiting agencies. In such circumstances,
+settlement outcomes may not always reflect the
+full extent of losses experienced by migrants.
+Finally, the framework faces enforcement
+challenges. While it sets out timelines for
+investigations and appeals, it provides limited
+mechanisms to ensure that agreed or ordered
+remedies are fully implemented. Consequently,
+administrative closure of a case does not
+necessarily guarantee effective redress.
+Overall, the current framework appears to prioritise
+the disposal of cases over the delivery of effective
+remedies. Strengthening procedural safeguards,
+institutional independence, compensation
+standards, and enforcement mechanisms would
+help ensure that grievance redress processes
+provide meaningful access to justice for migrant
+workers.
+
+The framework also provides limited guidance
+on determining remedies. Although the Act
+
+34
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+Legal gaps in migrant workers’ access to BMET Arbitration
+
+35
+
+Key area of
+jurisdiction
+
+Key legal standard
+
+Responsible
+provision
+
+Responsible
+authority
+
+Key legal gap / regulatory
+lacuna
+
+Investigation
+& adjudication
+independence
+
+Absolute separation
+of powers between
+objective fact-finding
+and dispute resolution
+to prevent institutional
+conflicts of interest.
+
+Overseas
+Employment
+and Migrants
+Act 2013 vs.
+Subsequent
+Office Order
+Revision
+
+Presiding
+investigation
+officers/ BMET
+
+The revised framework allows
+the same investigation officer
+to conduct fact-finding and
+perform Salish (mediation)
+functions. This sacrifices
+structural neutrality, introducing
+severe conflicts of interest driven
+by administrative pressure to
+clear backlogs.
+
+Remediation
+& loss
+assessment
+
+Remedies must
+be effective, legally
+sound, and directly
+proportionate to actual
+financial, economic,
+and non-economic
+harm suffered.
+
+Overseas
+Employment
+and Migrants
+Act 2013
+(Mandated
+Penalties) vs.
+BMET Office
+Order
+
+BMET/
+Arbitrating
+Staff
+
+The framework is completely
+silent on how to assess core
+economic harms (illegal
+recruitment fees, high-interest
+migration debt, unpaid wages,
+return costs). This converts
+compensation into an arbitrary
+figure detached from the true
+scale of exploitation.
+
+Due process &
+settlement
+
+Dispute resolution
+must rely on genuinely
+voluntary, fully informed,
+and equitable consent
+without administrative
+coercion.
+
+BMET
+Office Order
+(Settlement
+framework)
+
+BMET/
+Mediation
+Officers
+
+By over-indexing on informal
+mediation within a severe
+power imbalance, the state
+treats justice as a transaction.
+This forces vulnerable migrants
+to accept inadequate, minor
+settlements against their will.
+
+Enforcement
+& remedy
+delivery
+
+Legally binding
+settlement
+agreements and final
+administrative appeal
+decisions must be fully
+enforceable with clear
+execution powers.
+
+BMET
+Office Order
+(Timelines,
+disposal,
+and appeal
+windows)
+
+BMET/
+Appellate
+Authority/
+Government
+
+The framework provides
+no actionable execution
+mechanisms or punitive tools
+to compel recruiting agents
+to honour signed agreements,
+creating a deceptive illusion of
+“case disposal” without actual
+“justice delivery.”
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+7.2 Procedural Practice Gaps in
+
+BMET Arbitration
+
+The BMET arbitration system operates through
+formal administrative procedures, yet important
+structural weaknesses often place the burden of
+pursuing justice on migrant workers. Challenges
+begin at the complaint registration stage.
+Although all 85 complaints in this study were
+eventually filed, nearly 30% of complainants
+encountered procedural obstacles, and 10 cases
+required resubmission after files were lost.
+This suggests that access to the system often
+depends on persistent follow-up by migrants and
+supporting organisations rather than a reliable
+administrative tracking process. These challenges
+are compounded by the notification system: only
+22% of parties received formal written notices,
+while 48% were notified by telephone, limiting
+procedural documentation and verification.
+Additional concerns arise during the investigation
+and hearing stages. The 2024 amendment allows
+investigation officers to also act as arbitration
+officers, reducing the separation between factfinding and dispute resolution functions. At the
+same time, progressing a complaint often requires
+active follow-up by complainants. Only 9% of
+cases received a hearing notice without followup, while all resolved cases and 86% of unresolved
+cases required complainants to contact officials
+repeatedly to advance their claims.
+
+Delays further affect the effectiveness of the
+process. Although the framework envisages
+resolution within 30 working days, only 20% of
+complaints obtained a hearing within this period.
+Nearly 30% were never called to a hearing, and
+some cases remained pending for more than 30
+weeks. These delays can increase the financial
+and personal burdens faced by migrant workers.
+Even when hearings take place, complainants
+reported significant disparities in participation.
+Recruiting agencies were often represented by
+agents or legal representatives, and more than 15%
+of complainants reported agency non-attendance
+without apparent consequences.
+The study also raises questions about the
+adequacy of remedies. Half of all resolved cases
+resulted in settlements of between BDT 30,000
+and BDT 50,000, while most female migrants
+received less than BDT 30,000. On average,
+settlements covered only around 15% of migration
+costs for male migrants and 12% for female
+migrants. As compensation is largely determined
+through mediation rather than clear assessment
+criteria, settlement amounts do not necessarily
+reflect the full extent of migrants’ financial
+losses. Limited mechanisms for enforcing
+settlements further weaken the effectiveness
+of the system. Consequently, the administrative
+closure of a case does not always correspond to
+the delivery of a meaningful remedy or effective
+access to justice.
+
+Procedural gaps in migrant workers’ access to BMET arbitration
+Legal and
+Key procedural
+procedural
+standards
+requirement
+
+Practice
+
+Evidence
+
+Compliance/Gap
+
+Complaint
+registration
+
+Formal filing was
+possible, but
+migrants often
+needed assistance
+and follow-up;
+some applications
+were reportedly
+lost
+
+• 85 complaints filed
+
+Partial compliance
+formal access exists, but
+practical accessibility
+and case-record
+management remain
+weak.
+
+Telephone
+calls often
+replaced written
+notices, leaving
+documentation
+incomplete
+
+• 22% received “written
+notice”
+
+Complaints may be
+filed through DEMO/
+BMET; provide receipt/
+acknowledgement of
+complaint registration.
+
+Notice
+
+36
+
+Formal written
+notice circulates to
+parties for hearing
+specifying date,
+time and place, with
+relevant documents
+as evidence.
+
+• ~30% reported
+difficulties/
+unwillingness during
+filing
+• 10 cases reported
+lost applications and
+required resubmission
+
+• 48% received phone
+calls
+• Short telephone
+notice left inadequate
+time for migrants to
+prepare
+
+Partial/inconsistent
+compliance
+accessible
+communication but
+weak procedural
+traceability.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+Legal and
+procedural
+requirement
+
+Key procedural
+standards
+
+Practice
+
+Evidence
+
+Compliance/Gap
+
+Investigation
+
+A designated officer
+must investigate
+complaints by
+reviewing all
+relevant evidence
+and documents.
+
+Investigation
+functions are
+frequently
+combined with
+settlement
+processes rather
+than being kept
+strictly separate.
+
+The 2024 amendment
+merged roles, allowing
+investigation officers
+to also handle Salish
+(settlement) functions.
+
+Significant procedural
+gap
+combining objective
+fact-finding with
+dispute resolution
+weakens institutional
+independence.
+
+Hearing and
+due process
+
+Systemic
+notification:
+Authorities must
+notify all parties
+proactively about
+hearing date, time,
+and location.
+
+Hearings are
+rarely initiated
+by authorities;
+complainants
+must repeatedly
+follow up to
+secure a hearing
+date.
+
+• 9.4% of complaints
+(8/85) received hearing
+notice without active
+follow-up
+
+Non-compliance
+procedural persistence
+acts as an informal
+barrier, burdening of
+administrative tracking
+shifted to vulnerable
+migrants.
+
+Timeline for hearing:
+complete
+investigation,
+including all
+hearings, must be
+concluded within 30
+working days from
+the date of filing.
+
+Chronic and
+prolonged delays
+in obtaining
+hearings, with
+many cases
+stalled before the
+hearing stage
+even begins.
+
+• Only 20% of all
+complaints obtained
+a hearing within 30
+working days (6-week)
+limit.
+
+Non-compliance
+delay and lengthy
+process trap migrant
+workers in cycles of
+financial loss, debt, and
+unemployment.
+
+Hearings must
+ensure an equitable
+environment where
+both parties have
+equal rights to
+representation,
+participation, and a
+fair opportunity to
+speak.
+
+Severe
+institutional
+power imbalance
+between
+recruiting agents
+and migrants.
+
+• Over 15% of agencies fail
+to appear at hearings
+without prior notice or
+official penalty
+
+Procedural Inequity
+maintaining a balanced
+administrative process,
+unpenalised agency
+absences force
+prolonged delays,
+driving migrants to
+accept inadequate,
+minor settlements.
+
+Remedy and
+Remedies must
+compensation be effective,
+legally sound, and
+proportionate to
+actual financial
+losses.
+
+37
+
+• 100% of resolved and
+86% of unresolved cases
+required manual
+follow-ups.
+
+• Agents routinely utilise
+representatives, while
+migrant workers are yet
+to be allowed the same
+• Agents use aggressive
+behaviour, dominate
+the room, and block
+migrants from sharing
+grievances
+
+Coerced, substatutory
+mediation:
+remedies
+dependent
+on agent
+willingness,
+where workers
+are pressured
+via harassment
+and threats
+into accepting
+minimal sums.
+
+• 50% of disposed cases
+settled for just BDT
+30,000–50,000
+• 62.5% of female
+migrants received
+below BDT 30,000
+• Male compensation
+covered only 15% of their
+average migration cost,
+while female covered
+just 12% of theirs.
+
+Coerced Settlement
+The 2023 administrative
+framework undermines
+the 2013 Act’s statutory
+protections by shifting
+legal enforcement to
+informal mediation
+which legalises substandard settlements.
+
+• Two-thirds of workers
+carried high-interest
+debt from banks, MFIs,
+or local money lenders
+to fund migration.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+38
+
+Legal and
+procedural
+requirement
+
+Key procedural
+standards
+
+Practice
+
+Evidence
+
+Compliance/Gap
+
+Enforcement
+
+Government
+must recover
+extorted funds via
+money-recovery
+proceedings,
+document
+outcomes,
+and monitor
+implementation.
+
+Authorities treat
+signed mediation
+forms as the
+final endpoint,
+and close files
+upon agreement
+without tracking
+actual payments
+or penalising noncompliant agents.
+
+• High rates of
+unimplemented
+compensation orders
+
+Impunitive noncompliance
+existing framework does
+not define immediate
+administrative penalties
+or automated legal
+escalations for noncompliant agencies.
+
+Complaint disposals
+and resolution
+outcomes must be
+comprehensively
+documented,
+tracked, and
+reported to the
+Government
+and the BMET to
+ensure institutional
+oversight.
+
+Disposals are
+recorded primarily
+to close files within
+the department,
+rather than to
+feed into an
+ongoing oversight
+or compliance
+monitoring system.
+
+• Sub-agent Regulation
+Rules 2026, Art.
+15(2) (mandating
+documentation and
+reporting to BMET/
+Govt).
+
+• Zero institutional
+mechanisms to
+compel agent
+payment post-hearing
+• Complete absence of
+systemic post-disposal
+monitoring.
+
+Lack of Post-Disposal
+Monitoring
+once a complaint is
+formally marked as
+“disposed”, there is
+no traceable tracking
+system to verify, leaving
+a systematic failure in
+regulatory oversight.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+“
+
+I did not have the
+papers to prove what
+they promised me.
+Anyone going abroad
+should keep every
+document.
+
+Miyad Ahmed in Munshiganj.
+He paid BDT 750,000 to work as an
+office cleaner in Singapore, with
+a promised salary of BDT 70,000
+a month. Instead, he was made
+to sign a contract for roughly BDT
+45,000 a month, and he never
+received the promised pay, overtime
+or training. At his hearing, eight
+months after his complaint, the
+recruiting agency did not appear,
+and he was told he did not have
+enough documents to claim any
+further remedy.
+39
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+8. Ground lessons:
+Institutional architecture for migrant workers’ justice and remedies
+Building on the empirical findings and regulatory analysis presented in
+the previous chapters, Chapter 7 serves as the practical and strategic
+culmination of this study. Rather than revisiting the procedural delays
+identified in Chapter 5 or the legal and regulatory gaps examined
+in Chapter 6, it synthesises these findings into a set of evidencebased lessons on the realities of migrant workers’ access to justice.
+Key institutional challenges are highlighted and priority areas for
+meaningful reform identified.
+
+8.1 Key ground lessons (extracting
+
+the truth from the data)
+
+Lesson 1: The illusion of efficiency and the
+deceptive metrics of “disposal”
+A key weakness of the BMET grievance mechanism
+is its reliance on case disposal as a measure of
+institutional performance. In practice, the number
+of complaints marked as “disposed” or “resolved” is
+often treated as an indicator of efficiency. However,
+the evidence suggests that administrative closure
+does not necessarily correspond to the delivery of
+effective remedies.
+Of the 28 complaints classified as resolved, half
+resulted in settlements of between BDT 30,000
+and 50,000. Recovery amounts were generally
+lower for female migrants, with 71% receiving
+less than BDT 30,000. Compared with average
+migration costs, these settlements covered only
+around 15% of costs for male migrants and 12% for
+female migrants.
+The findings suggest a gap between case closure
+and actual redress. Once a mediation agreement
+is signed, complaints are typically recorded as
+resolved, yet there are limited mechanisms to
+monitor compliance with settlement terms or
+address non-payment. As a result, the disposal of a
+complaint may reflect administrative completion
+rather than the full recovery of losses or the
+effective enforcement of remedies.
+
+Lesson 2: Shifting the Administrative Burden
+and Procedural Persistence as a Barrier
+BMET arbitration places responsibility on migrant
+workers to move complaints forward. The system
+therefore relies on external pressure to function,
+regardless of existing pathways to file complaints.
+Only 9% of complainants who did not follow up
+with their presiding officers received a hearing
+notice, whereas the majority of closed cases
+required intensive, repeat follow-ups by the
+migrants themselves or supporting organisations.
+
+40
+
+This need for external pressure prevents the
+poorest and most vulnerable migrants achieving
+justice. Over 60% of complainants were forced
+to follow up two times or more just to secure a
+hearing date. These interactions take considerable
+time, effort and money, all of which have a
+particular effect on migrant workers: 82% of
+complainants have limited literacy or no education
+beyond Class 8, and approximately two-thirds have
+high-interest debt from local money lenders.
+The cost of travel between rural villages and urban
+offices, coupled with taking time off work makes
+follow-up a luxury: poorer migrants are often
+forced to abandon complaints entirely. What is
+designed to be a public recourse mechanism
+becomes a test of endurance which filters out
+those who cannot afford to lobby the state to get
+a hearing.
+
+Lesson 3: The Danger of Power Imbalance
+and Coerced Compromise
+Even if a complaint reaches the hearing stage,
+unresolved power imbalances undermine
+principles of due process and equal participation.
+Recruiting agents are allowed legal representatives,
+whereas migrant workers are frequently denied
+equivalent representation rights. Agencies will
+often fail to appear at hearings without prior notice
+and avoid official penalties in over 15% of cases: by
+exploiting institutional leniency they stall resolution
+and keep migrants in a state of uncertainty.
+This structural inequity allows agents to
+dominate the proceedings, use aggressive
+behaviour, and deny recruitment liabilities
+directly in front of presiding officials. Rather than
+correcting this imbalance by applying
+strict loss-assessment criteria or enforcing
+the explicit statutory penalties outlined in the
+Overseas Employment and Migrant Act 2013,
+BMET staff act as passive bystanders.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+In many instances, general staff members run
+discussions, remain silent during verbal abuse, and
+prioritise finding administrative faults to dismiss
+complaints on the spot based strictly on submitted
+paperwork.
+Emphasis on informal Salish (mediation) without
+clear guidelines makes arbitration transactional
+rather than justice-orientated. Officers threaten
+unrepresented migrants with lengthy referrals to
+the central BMET, pressuring those migrants into
+accepting inadequate settlements. In these cases,
+“consent” is a result of coercion and administrative
+fatigue meaning that the justice mechanism
+prevents corporate agencies from being held
+accountable.
+
+8.2 Statutory alignment:
+
+reconceptualizing the redress
+architecture for migrant
+workers
+
+The evidence in Chapters 4 and 5 reveals a
+systemic failure rooted in legal ambiguity. When
+investigation, voluntary settlement and binding
+adjudication are blurred, migrant workers are
+disadvantaged. To address the “hybrid mess”
+and the ultra vires risks identified in Chapter 6,
+Bangladesh must establish a clear, independent
+dispute-resolution pathway for overseas migrant
+workers.
+The central weakness is the procedural gap in
+section 41 of the Overseas Employment and
+Migrants Act 2013. Although the Act mandates
+“arbitration”, it does not specify how this process
+should operate. Proper arbitration is rightsbased: an independent decision maker considers
+evidence, determines liability and issues a legally
+binding award.
+In the absence of a statutory procedure,
+administrative authorities have relied on ad
+hoc Office Orders that introduce distinct, nonadjudicative concepts such as “mediation”
+and “compromise”. Mediation is voluntary and
+interest based. A neutral facilitator helps the
+parties negotiate but cannot impose an outcome;
+settlement depends on their voluntary agreement.
+By combining arbitration and mediation without
+clear statutory authority, BMET has created an
+unstable framework that could be challenged
+by well-resourced recruiting agencies and struck
+down as ultra vires.
+
+41
+
+Section 41 should therefore be amended to define
+each dispute-resolution mechanism and establish
+clear procedures, responsibilities and timelines.
+It should distinguish rights-based adjudication
+from voluntary compromise and clarify when each
+process applies.
+Field evidence also shows that recruiting agents
+often dominate BMET proceedings because of
+significant power imbalances within a highly
+organised, multi-crore recruitment system. The
+law must require officials to distinguish binding
+arbitration from negotiated settlement and
+expressly authorise enforcement of final financial
+awards.
+Embedding these definitions, safeguards and
+enforcement powers in the Act would provide a
+legally sound basis for migrant-worker redress,
+withstand judicial scrutiny and strengthen access
+to effective remedies.
+
+8.3 Access to justice and remedy
+
+architecture for migrant workers
+in South Asia
+
+Regional comparisons show that Bangladesh’s
+administrative challenges are not unique. However,
+Nepal, Sri Lanka and India have developed distinct
+institutional responses. Their models demonstrate
+how separating adjudicative functions, integrating
+administrative systems and using digital case
+tracking can overcome the limitations of informal
+mediation.
+
+The Nepal Model: Institutionalizing Judicial
+Accountability
+Nepal sets a regional benchmark for institutional
+independence through its dedicated Foreign
+Employment Tribunal. Unlike Bangladesh’s
+hybrid administrative model, Nepal separates
+adjudication from executive complaint handling.
+Specialised, state-appointed judges can issue
+binding judgments, impose criminal penalties
+and order full financial restitution.
+Although the Tribunal faces case backlogs, its
+separation of powers offers a clear lesson: effective
+remedies require enforceable judicial authority.
+Removing adjudication from general ministry staff
+reduces the risk of coerced, informal settlements
+and strengthens accountability within a rightsbased framework.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+The Sri Lanka Model: Eliminating
+Administrative Redundancy
+
+The India Model: Advanced Digital Tracking
+and Contract Traceability
+
+Sri Lanka addresses fragmented oversight
+through a single, centralised complaintmanagement system. Unlike Bangladesh’s
+overlapping structures across DEMO, BMET and
+the Ministry, Sri Lanka records all grievances in
+one national database, linked to embassies and
+labour counsellors through a dedicated mobile
+application.
+
+India leads the region in technological oversight of
+labour migration through its e-Migrate and Madad
+portals. This digital infrastructure establishes an
+end-to-end tracking system that logs a worker’s
+foreign employer, verified contract, and real-time
+complaint status on a transparent public platform.
+By automating registration and updates, the
+system eliminates the tedious manual follow-ups
+that often burden workers elsewhere in the region.
+Families and civil society groups can monitor cases
+directly, holding officials accountable through
+system-generated timestamps.
+
+This integration creates a continuous record for
+each complaint. Whether filed at home or abroad,
+case information is accessible across diplomatic
+and ministerial levels, enabling coordinated action
+and reducing lost files and information gaps.
+For Bangladesh, this model shows how a unified
+digital system can break down institutional silos,
+improve efficiency and strengthen cross-border
+accountability.
+
+However, the model faces a major structural
+bottleneck: India lacks a specialised labour
+tribunal. Once a dispute moves beyond digital
+intake, it enters the slow general civil court system.
+Ultimately, digital tracking is highly effective for
+transparency, but it requires an accelerated, binding
+adjudication process to deliver timely justice.
+
+South Asian regional governance reform blueprints
+
+42
+
+The Nepal model
+
+The Sri Lanka model
+
+The India model
+
+Specialised foreign
+employment tribunal
+
+Uniﬁed, centralised
+complaint database
+
+Integrated nationwide
+digital tracking portals
+
+Judicial teeth
+
+Eliminates
+redundancy
+
+Real-time
+transparency
+
+Administrative
+backlog
+
+Operational
+strain
+
+Slow civil courts
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+“
+
+I believed that if I went to
+Saudi Arabia and worked
+hard, I could earn enough
+money to improve our
+situation. That hope
+gave me the courage to
+go abroad.
+
+Amena Begum at home in
+Munshiganj. River erosion had
+already taken her home when she
+went to Saudi Arabia as a domestic
+worker. There she worked from
+5:30 a.m. to 11 p.m. and was
+physically assaulted when she
+asked for her wages. She returned
+in April 2026 with around BDT
+175,000 in unpaid wages. OKUP
+gave her health and legal support,
+and in June 2026 she filed a
+complaint at the Munshiganj
+DEMO office. She is still waiting
+for a hearing date.
+43
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+9. Strategic recommendations for systemic reforms
+The findings of this study demonstrate a persistent gap between the
+statutory framework governing migrant workers’ rights and the justice
+they experience in practice. Evidence from workers’ cases, case-tracking
+data and legal and institutional analysis indicates that the existing
+grievance redress system often prioritises case disposal over effective
+remedy. Procedural delays, overlapping institutional functions, weak
+investigation, inadequate compensation, limited enforcement and unclear
+legal authority collectively constrain migrant workers’ access to justice.
+The recommendations below therefore move beyond isolated
+administrative improvements. They propose a phased, evidencelinked reform pathway addressing immediate procedural weaknesses,
+institutional architecture, statutory gaps and access to legal and
+welfare services.
+
+9.1 Immediate procedural reforms
+n Separate investigation from mediation
+
+BMET should immediately separate investigative
+and mediation functions. Officers responsible for
+investigating a complaint should not conduct
+Salish or mediation in the same case to ensure
+impartiality and prevent conflicts of interest.
+n Make mediation rights-based and time-bound
+
+Mediation should be rights-based and completed
+within a specific timeframe. Where mediation
+fails, including absence from the recruiting agents
+concerned, or involves serious statutory violations,
+the case should automatically proceed to formal
+adjudication. Settlements should not waive
+workers’ non-negotiable statutory rights.
+n Establish an integrated case-management
+
+system
+
+BMET should introduce an integrated national
+complaint-management system providing each
+case with a unique, system-generated tracking
+number, a complete case history and timestamped notifications of hearings, decisions and
+required actions, and strengthen case monitoring
+and institutional accountability.
+n Introduce a Loss Assessment Matrix for
+
+compensation
+
+A standardised, evidence-based Loss Assessment
+Matrix should be used for determining appropriate
+financial loss. It should transparently assess
+recruitment fees paid by migrants, debt-related
+costs, unpaid wages, repatriation and other
+demonstrable losses, providing a consistent basis
+for fair compensation and reducing arbitrary
+settlements.
+44
+
+9.2 Institutional reform: from
+
+administrative disposal to
+independent adjudication
+
+n Establish a dedicated BMET Arbitration
+
+Wing as an immediate institutional reform
+
+A dedicated and structurally separated arbitration
+wing should be established within BMET, with
+clear separation between complaint intake,
+investigation, mediation and adjudication, serving
+as an interim institutional arrangement.
+n Develop a specialised Migrant Justice
+
+Tribunal as a long-term reform
+
+The Government should progressively establish an
+independent, specialised Migrant Workers’ Justice
+Tribunal with statutory authority to adjudicate
+migrant-related claims, order compensation and
+enforce its decisions. The institutional transition
+should be informed by an assessment of the
+performance and limitations of the dedicated
+BMET arbitration mechanism.
+n Establish a proportionate multi-track
+
+justice pathway
+
+Complaints should be classified according to
+their nature and routed to the appropriate legal
+pathway. Recruitment fraud and statutory
+violations should receive formal investigation and
+adjudication, while serious rights abuses should
+be referred to criminal justice authorities; and
+wage and compensation claims should receive
+expedited determination. Cases involving violations
+in destination countries should be subject to
+coordinated action between domestic authorities,
+Labour Wings and relevant foreign institutions.
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+n Strengthen enforcement of compensation
+
+awards
+
+The Government should enhance a financial
+security mechanism for recruiting agencies,
+including an appropriate escrow or equivalent
+guarantee arrangement, from which enforceable
+compensation awards may be recovered where
+agencies fail to comply. Any such mechanism
+should operate under clear statutory safeguards
+and due-process requirements.
+
+9.3 Legal and regulatory reform
+n Establish a clear statutory basis for
+
+“Arbitration”
+
+The legal framework should clearly distinguish
+interest-based mediation from rights-based
+arbitration or adjudication. This must have an
+explicit statutory foundation. Section 41 of the
+Overseas Employment and Migrants Act 2013
+should therefore be reviewed and amended, where
+necessary, to provide a clear legal framework for
+complaint resolution through legally binding
+arbitration.
+n Align subordinate regulations with the
+
+9.4 Legal aid, judicial referral and
+
+support services
+
+n Strengthen referral to judicial remedies
+
+Complaints involving non-compoundable offences,
+serious rights violations or matters beyond the
+lawful scope of administrative settlement should
+be referred promptly to the appropriate judicial
+or criminal justice authorities. The opportunities
+created by the Legal Aid Services Act 2026
+should be utilised to facilitate access to legal
+representation and formal remedies through
+District Legal Aid Committees.
+n Establish mandatory referral to welfare and
+
+support services
+
+Where a complaint reveals needs extending
+beyond compensation or adjudication, including
+emergency assistance, medical care, psychosocial
+support, repatriation or social protection, the
+concerned authority should refer the worker to
+the Wage Earners’ Welfare Board and relevant
+government services before final case closure,
+with referral and follow-up recorded in the casemanagement system.
+
+parent legislation
+
+The General Order on Disposal and Redressal of
+Migrants’ Complaints through Salish or Mediation
+(2023) should be reviewed and revised to ensure
+consistency with the governing legislation, and
+establish legally valid procedures for decisions,
+settlements and appeals.
+
+45
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+“
+
+I borrowed money to build a
+future abroad and came back
+with only debt. Now
+I am waiting for my case
+to be heard.
+
+Md Anis Miah outside the
+District Employment and Manpower
+Office (DEMO) in Manikganj, holding
+the papers for his complaint. He took
+a loan to pay a broker BDT 460,000
+for a job in Saudi Arabia that never
+gave him proper work or pay, and he
+came home in December 2025 after
+22 days in detention. Through OKUP
+he has applied for legal aid. His
+complaint at the Manikganj DEMO is
+still waiting for a hearing date.
+46
+
+Justice by Procedure? A Legal and Institutional Audit of BMET Arbitration for Migrant Workers in Bangladesh
+
+OKUP advocates for the human rights of all migrant
+workers across the borders including the rights
+of movement, rights of employment, rights of
+dignity, and the rights of health. The fundamental
+guiding principle of OKUP is the centrality of
+migrant workers in the migration discourse at all
+levels through unity, capacity enhancement, and
+leadership development.
+
+This publication has been produced with the assistance of
+the Ministry for Foreign Affairs of Finland, Caritas Finland,
+and CAFOD. The contents of this publication are the sole
+responsibility of OKUP and can in no way be taken to reflect
+the views of the Ministry for Foreign Affairs of Finland,
+Caritas Finland or CAFOD.
+
+Ovibashi Karmi Unnayan Program (OKUP)
+
+Sawdagor Garden, 466, Nayapara, Post Office Road,
+Dania, Dhaka – 1236, Bangladesh
+Tel: +88 02 7553737 Mob: +88 01842 773300
+Email: okup.ent@gmail.com www.okup.org.bd
+
+The Catholic Agency for Overseas Development (CAFOD)
+is the official aid agency of the Catholic Church in England
+and Wales and part of Caritas International.
+Charity no 1160384 and a company limited by guarantee
+no 09387398.
+Registered office: Romero House
+55 Westminster Bridge Road, London SE1 7JB
+Tel: + 44 7095 5348 Email: cafod@cafod.org.uk cafod.org.uk
+
+Caritas Finland
+is the Finnish arm of the international aid organisation
+of the Catholic Church.
+Kuusitie 6, 00270, Helsinki, Finland
+Tel: +358 400 911 874 Email: caritas@caritas.fi
+
+

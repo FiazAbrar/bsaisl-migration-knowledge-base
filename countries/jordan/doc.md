@@ -184,7 +184,7 @@ What workers say is left at month end, and how long the money takes to come back
   - March 2025, Tusker: Tk 21,311 [PD0025];
   - July 2026, Tusker: Tk 22,500 [A0083];
   - September 2026: USD 183.61, about Tk 22,587 [PD0031].
-- **What workers report.** Women told at BOESL training they would get JD 125 to 150 received JD 99 to 130 (2023) [A0092]. An operator's basic was about Tk 18,000, or Tk 25,000 to 30,000 with overtime (2023) [A0058].
+- **What workers report.** Women told at BOESL training they would get JD 125 to 150 received JD 99 to 130 (2023) [A0092]. An operator's basic was about Tk 18,000, or Tk 25,000 to 30,000 with overtime (2023) [A0058]. A sewing worker from Narail, a year in Jordan, said Tk 26,000, and up to Tk 30,000 with more overtime (Somota Global Vlogs, May 2024) [WN0002].
 
 At JD 130, about Tk 22,000, a Tk 40,000 to 60,000 recruitment cost equals two to three months' cash pay [A0023, A0018, A0089].
 
@@ -201,7 +201,8 @@ Wage information, use and deductions was the most common pay violation in 2024, 
 Factories must house all migrant workers, mostly in dormitories [A0037]. In 2024, 66% of factories were cited on dormitory safety and health, and 36% for lacking cooking space, so workers cook in their rooms, a practice linked to dissatisfaction with factory food [A0036, A0038].
 
 > **Need to know**
-> - How many women share a dormitory room in 2026, and is the food given in kind or as an allowance?
+> - How many women share a dormitory room in 2026? A sewing worker from Narail said ten (Somota Global Vlogs, May 2024) [WN0003].
+> - Is the food given in kind or as an allowance?
 
 #### Money sent home
 
@@ -440,8 +441,16 @@ This happens in Jordan, between the factory, MOL and MOI [G0052, G0058].
 2. **It pays the work permit fee in advance.** After approval it pays the fee (JD 225 plus JD 50, Who pays what); the approval lasts four months, and the permit's year starts from your entry into Jordan [G0056, G0063, G0064].
 3. **It gets your entry visa from MOI.** Jordan's visas are issued only through MOI's e-services, eservices.moi.gov.jo, and since July 2023 work visas and work residence are applied for online there [G0071, G0072]. BMET's letter records the factory's block visa number, the number of visas and their issue date [G0037].
 
+   **Check your visa yourself, free.** ITBD.Canada, a visa company, showed this with a Jordan group visa in October 2025 [AV0002]:
+
+   1. Open the Ministry of Interior's e-services site, [eservices.moi.gov.jo](https://eservices.moi.gov.jo/MOI_EVISA/), and press "Visa Search" [AV0001]. On 17 December 2026 it didn't open for us from outside Jordan; if that happens, try again later.
+   2. Search in one of two ways: by the visa or application number on your visa copy [AV0003], or by your passport number and date of birth [AV0004, AV0006].
+   3. Answer the small question on the page (a sum, or which number is lowest) and press "Search" [AV0004, AV0008].
+   4. A real visa shows its number, your name, your nationality and how long it is valid [AV0005].
+
+   If nothing comes up, it isn't proof that the visa is false. The YouTube channel Ctq360 said in January 2025 that only BOESL can check the visas of the workers it sends [AV0007]; ITBD.Canada found a group visa online in October 2025 [AV0002]. If BOESL is sending you, ask BOESL. If anyone else is, ask before you pay or fly.
+
    > **Need to know**
-   > - Can a worker check her own Jordan work visa on eservices.moi.gov.jo, and with which number?
    > - If MOL refuses the factory's recruitment approval or MOI the visa, is there an appeal, and is the worker told?
    > - Is MOL's list of nationalities "restricted by the Residence Law", for which its approval lasts four months instead of two, the same as MOI's restricted list that includes Bangladesh [G0069, V0002]?
 
@@ -960,7 +969,7 @@ For the first 90 days after the worker enters Jordan (or 30 days after she moves
    4. Download and print the certificate online [D0080]. It is valid 2 years for a first departure; if it is 2 to 3 years old you do a 3-day refresher, and if older the full course again; returnees with at least a year abroad do the 3-day refresher [D0080].
 
    > **Need to know**
-   > - What is the housekeeping course fee in taka?
+   > - Is the housekeeping course fee the same at every centre? Keraniganj TTC charged Tk 8,770 in July 2026, with a bed and food (Skills and training guide, For women).
 
 ### Step 3: Choose an approved agency
 
@@ -1098,7 +1107,7 @@ A domestic worker who married a Jordanian and switched to a housewife's residenc
 2. **Complain to MOL** by phone, WhatsApp or the Hemayah platform (complaint.hemayeh.jo), as in Work visa: garment and factory worker, If something goes wrong, steps 3 and 4; the Embassy or an NGO can file for you [H0190, D0199]. In person, MOL's citizen service centre takes domestic-worker requests: phone 06 2221258, info@mol.gov.jo, Sunday to Thursday 8:30 am to 3:30 pm [D0070].
 3. **What MOL does.** It calls you and the household in, hearing you separately and in confidence [D0039]. A complaint about where you live leads to a visit by a male and a female inspector, with the household's consent [D0040]. A household found in breach gets a week to fix it, then can be barred from hiring [D0041].
 4. **Trafficking.** The Ministry of Social Development's Dar Karama shelter takes trafficking victims, including people who refer themselves, and gives psychological, medical and legal help; stays are up to two months, can be extended, and do not depend on helping the police [D0158, D0161, D0160]. It has 35 places, 20 of them for women, and served 133 people in 2024 [D0159]. MOL and the police anti-trafficking unit run the hotline, but interpreters for Asian languages are not always there [D0164].
-5. **The Bangladesh Embassy** in Amman: +962 6 5529192/3, mission.amman@mofa.gov.bd [D0148, D0149]. WEWB lists a Bangladesh safe house for women in Jordan [D0089].
+5. **The Bangladesh Embassy** in Amman: +962 6 5529192/3, mission.amman@mofa.gov.bd [D0148, D0149]. WEWB lists a Bangladesh safe house for women in Jordan [D0089], but the state minister named only Riyadh, Jeddah and Muscat in parliament in September 2026, so ask the Embassy before you count on one in Amman [WN0001].
 6. **From Bangladesh.** Your family can ask WEWB for safe-house help, free, directly or through the district commissioner's expatriate welfare section or the District Employment and Manpower Office (DEMO); WEWB writes to the Embassy (call centre 16135; +8809610102030 from abroad) [D0090]. You or a close relative can report harassment to the Ministry of Expatriates' Welfare at aswelfare@probashi.gov.bd with your passport, smart card and residence permit copies and the agency's details; it is free and dealt with in 7 working days [D0085].
 7. **Legal aid.** Tamkeen, Madinah Munawwarah Street, building 197, 3rd floor, offices 306-307, Amman; +962 6 5539501 [D0204, D0205].
 
@@ -1950,7 +1959,7 @@ Everyone aged 16 or over working under Jordan's Labour Law is covered by the SSC
    > **Need to know**
    > - How does a worker who has gone home to Bangladesh apply to the SSC to swap a disability pension for the lump sum, and how is it paid [KF0041]?
 5. **Sick leave and medical costs.** You get 14 fully paid sick days a year with a doctor's report, plus 14 more if you are in hospital or a medical committee certifies it [R0216]. In the garment sector the collective agreement makes the employer pay doctor's fees, tests and medicines, including outside the zone, and forbids deducting them from wages [R0215].
-6. **Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home and in special cases helps with hospital admission [R0036]. A free ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [R0037].
+6. **Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home and in special cases helps with hospital admission [R0036]. The Board's ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [R0037]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 7. **Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment; apply within 1 year of return with medical reports and prescriptions, a bank statement, a copy of the arrival stamp and the passport [R0038, R0039].
 8. **The insurance.** It pays 100% of Tk 10 lakh for total permanent disability, and for partial disability [R0101, R0102, R0103]:
    - 90%: whole arm or leg.
@@ -1973,7 +1982,7 @@ Everyone aged 16 or over working under Jordan's Labour Law is covered by the SSC
    > - Who pays to send home the body of a domestic worker, or of a worker with no valid contract or employer: the household, the recruiting agency, or the Bangladesh government?
    > - How long does the release of a body from the National Institute of Forensic Medicine usually take?
 4. **The family in Bangladesh can ask for help.** WEWB takes the family's choice (body home or burial in Jordan) to the Embassy and follows the case until the body arrives, free [R0040, R0041]. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status (passport, work permit or residence card) and the death certificate; free, 7 working days [R0106]. Probash-Bondhu: 16135, +8809610102030 from abroad [R0042].
-5. **At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free and at once; it must be collected within 3 months of the body's arrival [R0044, R0043]. A free ambulance from Dhaka and Chattogram airports is available on request [R0037]. You'll need [R0044, R0043]:
+5. **At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free and at once; it must be collected within 3 months of the body's arrival [R0044, R0043]. The Board's ambulance from Dhaka and Chattogram airports is available on request [R0037]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. You'll need [R0044, R0043]:
    - The deceased's passport copy.
    - A heirship certificate from the local chairman or commissioner.
    - The NID of the wife, father or mother.

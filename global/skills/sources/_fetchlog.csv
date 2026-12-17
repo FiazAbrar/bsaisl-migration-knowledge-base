@@ -1,0 +1,69 @@
+name,url,access_date,http_status,content_type,method,files
+tbs-ttc-failing,https://www.tbsnews.net/node/1422406,2026-12-17,200,text/html; charset=utf-8,curl,tbs-ttc-failing.html;tbs-ttc-failing.md
+tbs-ttc-overhaul,https://www.tbsnews.net/node/1422556,2026-12-17,200,text/html; charset=utf-8,curl,tbs-ttc-overhaul.html;tbs-ttc-overhaul.md
+tbs-bbs-cost,https://www.tbsnews.net/bangladesh/migration/it-takes-expats-176-months-recoup-recruitment-cost-bbs-159871,2026-12-17,200,text/html; charset=utf-8,curl,tbs-bbs-cost.html;tbs-bbs-cost.md
+dt-highest-costs,https://www.dhakatribune.com/bangladesh/399203/highest-costs-lowest-returns-bangladeshi,2026-12-17,200,text/html; charset=utf-8,curl,dt-highest-costs.html;dt-highest-costs.md
+iza-dp18912,https://docs.iza.org/dp18912.pdf,2026-12-17,200,application/pdf,curl,iza-dp18912.pdf;iza-dp18912.txt
+bss-brtc-438844,https://www.bssnews.net/news/438844,2026-12-17,200,text/html; charset=UTF-8,curl,bss-brtc-438844.html;bss-brtc-438844.md
+bss-brtc-445923,https://www.bssnews.net/news/445923,2026-12-17,200,text/html; charset=UTF-8,curl,bss-brtc-445923.html;bss-brtc-445923.md
+risingbd-kapasia-FAILED,https://www.risingbd.com/bangladesh/news/662841,2026-12-17,403,text/html; charset=UTF-8,curl,
+bmet-trades,https://bmet.gov.bd/pages/static-pages/6922dc3c933eb65569e0f2b7,2026-12-17,200,text/html; charset=utf-8,curl,bmet-trades.html;bmet-trades.md
+pksf-sicip,https://pksf.org.bd/skills-for-industry-competitiveness-and-innovation-program-sicip/,2026-12-17,200,text/html; charset=UTF-8,curl,pksf-sicip.html;pksf-sicip.md
+kikkawa-FAILED,https://ageconsearch.umn.edu/record/284897/files/Aiko%20Kikkawa.pdf,2026-12-17,202,text/html; charset=UTF-8,curl,
+wti-skill,https://www.wti.org/media/filer_public/fb/1f/fb1f761a-ade9-464f-85d1-6ef9412d855f/wp_2016_11_skill_training_bangladesh.pdf,2026-12-17,200,application/pdf,curl,wti-skill.pdf;wti-skill.txt
+jugantor-ttc-FAILED,https://www.jugantor.com/viewers-opinion/1176775,2026-12-17,403,text/html; charset=UTF-8,curl,
+tbs-costly-training,https://www.tbsnews.net/bangladesh/costly-training-scant-results-how-skills-projects-keep-failing-deliver-jobs-1256266,2026-12-17,200,text/html; charset=utf-8,curl,tbs-costly-training.html;tbs-costly-training.md
+bkttc-home,https://bkttc.dhaka.gov.bd/,2026-12-17,200,text/html; charset=utf-8,curl,bkttc-home.html;bkttc-home.md
+bgttc-home,https://bgttc.dhaka.gov.bd/,2026-12-17,200,text/html; charset=utf-8,curl,bgttc-home.html;bgttc-home.md
+bgttc-notices,https://bgttc.dhaka.gov.bd/pages/notices,2026-12-17,200,text/html; charset=utf-8,curl,bgttc-notices.html;bgttc-notices.md
+sicip-home-FAILED,https://sicip.gov.bd/,2026-12-17,000,,curl,
+nsda-home,https://nsda.gov.bd/,2026-12-17,200,text/html; charset=utf-8,curl,nsda-home.html;nsda-home.md
+bkttc-driving-dec26,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkttc-dhaka/2026/11/c694e246-c71a-42f1-9619-45cb706b8e87.pdf,2026-12-17,200,application/pdf,curl,bkttc-driving-dec26.pdf;bkttc-driving-dec26.txt
+bkttc-korean-nov26,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkttc-dhaka/2026/10/d4583f85-4729-4508-b549-6c4882adac72.pdf,2026-12-17,200,application/pdf,curl,bkttc-korean-nov26.pdf;bkttc-korean-nov26.txt
+bkttc-arabic-nov26,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkttc-dhaka/2026/10/a1c6eca3-5898-4f6d-81cb-c2ea005d176c.pdf,2026-12-17,200,application/pdf,curl,bkttc-arabic-nov26.pdf;bkttc-arabic-nov26.txt
+bkttc-sicip-dec26,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkttc-dhaka/2026/11/f4e4999a-1bae-4512-81e9-f04656bb708c.pdf,2026-12-17,200,application/pdf,curl,bkttc-sicip-dec26.pdf;bkttc-sicip-dec26.txt
+bkttc-11trades-nov26,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkttc-dhaka/2026/10/8268af99-c9ca-44de-b7a2-2409fa029aa0.pdf,2026-12-17,200,application/pdf,curl,bkttc-11trades-nov26.pdf;bkttc-11trades-nov26.txt
+tbs-svp-no-gain,https://www.tbsnews.net/bangladesh/migration/saudi-skill-test-gets-costlier-low-paid-bangladeshi-workers-see-no-wage-gain,2026-12-17,200,text/html; charset=utf-8,curl,tbs-svp-no-gain.html;tbs-svp-no-gain.md
+wb-safer-migration,https://documents1.worldbank.org/curated/en/903161585816440273/pdf/Towards-Safer-and-More-Productive-Migration-for-South-Asia.pdf,2026-12-17,200,application/pdf;charset=utf-8,curl,wb-safer-migration.pdf;wb-safer-migration.txt
+mobarak-lottery,https://economics.yale.edu/sites/default/files/2023-10/mobarak-et-al-2023-returns-to-international-migration-evidence-from-a-bangladesh-malaysia-visa-lottery.pdf,2026-12-17,200,application/pdf,curl,mobarak-lottery.pdf;mobarak-lottery.txt
+cgd-nepal-FAILED,https://www.cgdev.org/blog/91-return-investment-why-donors-should-invest-skills-migration,2026-12-17,403,text/html; charset=UTF-8,curl,
+bgttc-takamol-dec26,https://bgttc.dhaka.gov.bd/pages/notices/6b05485716fb3d6bd1f2d6c1,2026-12-17,200,,manual,bgttc-takamol-dec26.jpg;bgttc-takamol-dec26.md
+bgttc-sicip-nov26,https://bgttc.dhaka.gov.bd/pages/notices/6af59bdeeaa39c8ddfd967a5,2026-12-17,200,,manual,bgttc-sicip-nov26.jpeg;bgttc-sicip-nov26.md
+bbs-cost-survey-2020-training,https://www.ilo.org/wcmsp5/groups/public/---asia/---ro-bangkok/---ilo-dhaka/documents/publication/wcms_766198.pdf#training,2026-12-17,200,,manual,bbs-cost-survey-2020-training.md
+risingbd-kapasia,https://www.risingbd.com/bangladesh/news/662841,2026-12-17,200,text/html; charset=UTF-8,wayback:20260914130629,risingbd-kapasia.html;risingbd-kapasia.md
+yt-0z4BfjPfbzc,https://www.youtube.com/watch?v=0z4BfjPfbzc,2026-12-17,200,,manual,yt-0z4BfjPfbzc.md
+yt-130ps9g2X3I,https://www.youtube.com/watch?v=130ps9g2X3I,2026-12-17,200,,manual,yt-130ps9g2X3I.md
+yt-3oS0h8wfO0k,https://www.youtube.com/watch?v=3oS0h8wfO0k,2026-12-17,200,,manual,yt-3oS0h8wfO0k.md
+yt-6GcXpifBa3c,https://www.youtube.com/watch?v=6GcXpifBa3c,2026-12-17,200,,manual,yt-6GcXpifBa3c.md
+yt-7P32MqK-v-8,https://www.youtube.com/watch?v=7P32MqK-v-8,2026-12-17,200,,manual,yt-7P32MqK-v-8.md
+yt-BDK9JGBMTJo,https://www.youtube.com/watch?v=BDK9JGBMTJo,2026-12-17,200,,manual,yt-BDK9JGBMTJo.md
+yt-Es161w9EqWs,https://www.youtube.com/watch?v=Es161w9EqWs,2026-12-17,200,,manual,yt-Es161w9EqWs.md
+yt-GH9JRuJtdck,https://www.youtube.com/watch?v=GH9JRuJtdck,2026-12-17,200,,manual,yt-GH9JRuJtdck.md
+yt-Io4AneZEwUw,https://www.youtube.com/watch?v=Io4AneZEwUw,2026-12-17,200,,manual,yt-Io4AneZEwUw.md
+yt-Ip-5YX57qqk,https://www.youtube.com/watch?v=Ip-5YX57qqk,2026-12-17,200,,manual,yt-Ip-5YX57qqk.md
+yt-J1JRrwbMUdY,https://www.youtube.com/watch?v=J1JRrwbMUdY,2026-12-17,200,,manual,yt-J1JRrwbMUdY.md
+yt-JeGw1xneORA,https://www.youtube.com/watch?v=JeGw1xneORA,2026-12-17,200,,manual,yt-JeGw1xneORA.md
+yt-M_HUXOCWy74,https://www.youtube.com/watch?v=M_HUXOCWy74,2026-12-17,200,,manual,yt-M_HUXOCWy74.md
+yt-Nm7LmShmOLE,https://www.youtube.com/watch?v=Nm7LmShmOLE,2026-12-17,200,,manual,yt-Nm7LmShmOLE.md
+yt-ODWsJofbUmc,https://www.youtube.com/watch?v=ODWsJofbUmc,2026-12-17,200,,manual,yt-ODWsJofbUmc.md
+yt-OzEQbyhDH3g,https://www.youtube.com/watch?v=OzEQbyhDH3g,2026-12-17,200,,manual,yt-OzEQbyhDH3g.md
+yt-QdBBr91b1cg,https://www.youtube.com/watch?v=QdBBr91b1cg,2026-12-17,200,,manual,yt-QdBBr91b1cg.md
+yt-RDVgKRq8O2U,https://www.youtube.com/watch?v=RDVgKRq8O2U,2026-12-17,200,,manual,yt-RDVgKRq8O2U.md
+yt-SEp4l73QHpw,https://www.youtube.com/watch?v=SEp4l73QHpw,2026-12-17,200,,manual,yt-SEp4l73QHpw.md
+yt-SmWnthp2KH8,https://www.youtube.com/watch?v=SmWnthp2KH8,2026-12-17,200,,manual,yt-SmWnthp2KH8.md
+yt-THXpsAxl-OE,https://www.youtube.com/watch?v=THXpsAxl-OE,2026-12-17,200,,manual,yt-THXpsAxl-OE.md
+yt-Z0py2FIXrr4,https://www.youtube.com/watch?v=Z0py2FIXrr4,2026-12-17,200,,manual,yt-Z0py2FIXrr4.md
+yt-aQ6aU-FiHdQ,https://www.youtube.com/watch?v=aQ6aU-FiHdQ,2026-12-17,200,,manual,yt-aQ6aU-FiHdQ.md
+yt-iRHt6MJ-3YQ,https://www.youtube.com/watch?v=iRHt6MJ-3YQ,2026-12-17,200,,manual,yt-iRHt6MJ-3YQ.md
+yt-jJDI9ytJr00,https://www.youtube.com/watch?v=jJDI9ytJr00,2026-12-17,200,,manual,yt-jJDI9ytJr00.md
+yt-jXcuBcpAzeo,https://www.youtube.com/watch?v=jXcuBcpAzeo,2026-12-17,200,,manual,yt-jXcuBcpAzeo.md
+yt-nJJy1e95uUQ,https://www.youtube.com/watch?v=nJJy1e95uUQ,2026-12-17,200,,manual,yt-nJJy1e95uUQ.md
+yt-nsHBR7CEB20,https://www.youtube.com/watch?v=nsHBR7CEB20,2026-12-17,200,,manual,yt-nsHBR7CEB20.md
+yt-oKcOmKEZyqM,https://www.youtube.com/watch?v=oKcOmKEZyqM,2026-12-17,200,,manual,yt-oKcOmKEZyqM.md
+yt-rkuo12among,https://www.youtube.com/watch?v=rkuo12among,2026-12-17,200,,manual,yt-rkuo12among.md
+yt-sDj5wMb8EpQ,https://www.youtube.com/watch?v=sDj5wMb8EpQ,2026-12-17,200,,manual,yt-sDj5wMb8EpQ.md
+yt-sxo0VaG7zMM,https://www.youtube.com/watch?v=sxo0VaG7zMM,2026-12-17,200,,manual,yt-sxo0VaG7zMM.md
+yt-tsamQLMNbY0,https://www.youtube.com/watch?v=tsamQLMNbY0,2026-12-17,200,,manual,yt-tsamQLMNbY0.md
+yt-y_d9HG3i_wc,https://www.youtube.com/watch?v=y_d9HG3i_wc,2026-12-17,200,,manual,yt-y_d9HG3i_wc.md
+bgttc-japanese-dec26,https://bgttc.dhaka.gov.bd/pages/notices/6b163ca557923c56b71a5704,2026-12-17,200,,manual,bgttc-japanese-dec26.jpg;bgttc-japanese-dec26.md
+pa-2026-10-07-i2lbimbt15,https://www.prothomalo.com/chakri/employment/i2lbimbt15,2026-12-18,200,,manual,pa-2026-10-07-i2lbimbt15.md

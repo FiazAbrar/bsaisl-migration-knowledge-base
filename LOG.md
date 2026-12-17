@@ -18,6 +18,66 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-18 · For women going abroad to work: a new guide from women's own words and the studies that counted · agent for Abrar
+
+- **Why:** in the 581 videos read before, women hardly spoke, and the guides answer a woman's questions mostly with rules.
+- **Done:** new guide `global/women`: who decides, keeping her own pay, the children, the middleman, the course, the first days in the house, the phone, the key, more than one house, harassment, pregnancy, what the family can do, the safe home, the factory in Jordan and Mauritius, Hong Kong, carers, coming home. From 35 videos (27 cited) and 11 studies and reports read on the organisations' own pages.
+- **Corrected:** "94% abused, 47% sexually" now says it is 34 women who had asked OKUP for legal help (Saudi guide, FAQ); Tk 31,900 is what the 40% who paid gave, not all (Jobs); safe homes are Riyadh, Jeddah and Muscat by parliament in September 2026 (Saudi, FAQ, Jordan, Oman, Kuwait, Qatar); BOESL's September 2026 call for a carer in Japan (Japan); Hong Kong is a new short part in Other destinations; a woman's own pay and room in a Jordan factory (Jobs, Jordan).
+- **Where:** `global/women/` (facts WM), facts WN in the guides above, pointers in `global/services`, a line in `KB-STRUCTURE.md`, `README.md` and the bot's list of guide names; `passes/2026-12-17-jobs-study/roads/women/` (findings, videos, questions, `answered.csv`: 2 answered, 11 half, 46 not).
+- **Checked by:** build, `kb:check`, every quote against its saved file, the two BOESL notices read from the page image. A fresh checker on 18 December sent back 25 points (`roads/women/check.md`): the Saudi deadline (60 days, not 15), contacts with addresses for seven countries, the jail in two rescue stories, the 799 deaths and the BILS figures are now in; what wasn't followed is in `findings.md`. Not yet by a woman who has been through it. Nobody called the numbers.
+- **Tried and dropped:** a government desk study that says women pay Tk 2 to 5 lakh (nothing supports it); "87% unpaid" in a newspaper on the BILS study (not in the study); advice to slip out at night.
+- **Open:** nobody tells of the agency's house in Dhaka, of the safe home from inside, of nursing or of hospital cleaning. `CLAUDE.md` and the bot's prompt don't name the guide yet: for Abrar to decide.
+
+## 2026-12-17 · When it goes badly wrong abroad: the first hour, the first day, the first week · agent for Abrar
+
+- **Why:** the bot had rules and tables for an injury, an arrest or a death, but not what a worker or his family does first, who really answers, and how it went for others.
+- **Done:** in Services, a new part for each case: hurt at work, held by the police, a woman in danger, ended papers, no word from him, a scam compound, ransom, someone who can't go on, the debt that stays; with numbers for the first hour by country. The part on deaths has the first hour to the first week, Dhaka airport step by step, wages owed abroad and whom to give the power of attorney, and the second post-mortem. From 38 videos (21 where people or families tell it themselves), RMMRU, Human Rights Watch and official pages.
+- **New:** CID's trafficking hotline 01320-017060 and its page where the name stays secret; the embassy in Tripoli's labour numbers; the myGov forms for a worker in jail abroad and for a woman in danger; Red Crescent tracing; a helpline in Bangla for someone thinking of suicide.
+- **Corrected:** the price of the Welfare Board's ambulance (its page said free in April 2026, "according to the policy" on 30 November; 15 country guides and the FAQ); the Malaysia mission's number 0934 is its fax; the Chattogram desk's number in 7 guides; emergency numbers for Kuwait (112) and Saudi ambulances (997); in the Saudi guide, the injured worker must tell the employer within seven days; the FAQ's answer on arrest now starts with what to do.
+- **Where:** `global/services`, `global/faq`, `global/illegal-routes`, `countries/saudi-arabia`, one line in 14 other country guides; facts TR; `passes/2026-12-17-jobs-study/roads/trouble/` (findings, videos, answered, for-others).
+- **Checked by:** build, `kb:check`, every quote against its saved source, and a fresh checker on 18 December (`check.md`): his points on ransom, phone numbers that work from Bangladesh, Abiron's case, legal help and the seven days in Saudi Arabia are fixed; what was not done is at the end of `findings.md`. Nobody called the numbers.
+- **Tried and dropped:** YouTube searches for a Gulf injury that was paid, and for someone who came back from wanting to end his life: nobody tells it. Interviews needed.
+- **Open:** where bodies are handed over once the third terminal opens; the ambulance's price; whether the Bangla helpline can be reached from abroad; how the Barishal man's 20-year case ended.
+
+## 2026-12-17 · Apps and government sites in Malaysia, Singapore, the Maldives, Jordan and South Korea, from how-to videos and the sites themselves · agent for Abrar
+
+- **Why:** the guides named the checks but not what a worker taps, where the number he needs is printed, or what comes back.
+- **Done:** 39 videos transcribed, 27 cited (22 of them from 2026); each step compared with the public pages where they opened. New facts AV in each guide.
+  - Malaysia: reading a calling paper on Immigration's status page (the old address is closed), checking the eVISA and the ePass, the FWCMS list of centres (51 on 6 November, 50 on 17 December), the MiGRAMS slip, a free look at a company, the day of going home under PRM 2.0 and the ban that follows, sending money with Merchantrade, WFW is free.
+  - Singapore: what a real IPA check shows, the free company check on Bizfile, changing company without consent as one worker did it, TWC2's advice for a salary claim, DBS/POSB to bKash.
+  - Maldives: what the permit check shows and where the number is, Immigration's public visa check by passport number, and the 7 days to pay the deposit when changing employer (since 13 December 2026).
+  - Jordan: checking a visa by visa number or passport number.
+  - South Korea: someone got into HiKorea on 14 December 2026; a leak of passport numbers is possible, not confirmed, and the Visa Portal was attacked too; its checks now need an account; the EPS site in Bangla, and "Mediation" against "Hired".
+- **Where:** the five guides; `passes/2026-12-17-jobs-study/roads/portals-asia/` (transcripts, searches, `answered.csv`: 9 questions answered, 10 half, 9 not; `findings.md`).
+- **Checked by:** build, `kb:check`, quotes checked against the saved files. A fresh checker went through it on 18 December (`check.md`) and every point was dealt with: the advice on a bigger compound no longer steers people away from PRM 2.0, the steps that end at an Immigration office carry the detention warning, and four video dates were corrected.
+- **Tried and dropped:** a video that tells people to send their passport number to a Gmail address "of Immigration" (the guide warns against it); advice to hide whose money is sent, and to show a printed booking that isn't a real ticket. YouTube refused the picture of several videos, so their steps come from the sound.
+- **Open:** Jordan's Interior Ministry site, Malaysia's labour department and PERKESO did not open for us. No video found of a worker using the WFW app, Hemayah, a SOCSO claim as a foreigner, or Korea's labour office.
+
+## 2026-12-17 · Learning a trade before going abroad: a new guide · agent for Abrar
+
+- **Why:** people ask whether to train first, and the answer was spread over ten guides, without what it costs, what it pays or how often it leads abroad.
+- **Done:** new guide `global/skills/`: the answer in one minute, choosing a trade, government and private centres, what is open now, the tests that count, the trade-test day, learning on the job, driving, first words, courses for women. From 34 videos (28 cited), the Dhaka centres' own notices of November and December 2026, and studies.
+  - The main finding: a tradesman earns more than his helper on the same site, but nobody has shown that a course gets a Bangladeshi that job. BMET's own table (Services guide) puts those who got work abroad at 4 to 17 of every 100 trainees, by trade.
+  - New for other guides: the Saudi test at Khulna TTC suspended since 15 November 2026; the BRTC driver training running since May 2026; one centre's price for the housekeeping course (Tk 8,770).
+- **Where:** `global/skills/`; pointers and reworded open questions in jobs, FAQ, services, Dalal scams and the Saudi, Kuwait, Maldives, Qatar, Malaysia, UAE, Oman, Jordan, Singapore, South Korea and Japan guides; the lists in `README.md`, `CLAUDE.md`, `KB-STRUCTURE.md`; a Bangla name for the guide in `navigator-bot/src/ai/source-line.ts`; `passes/2026-12-17-jobs-study/roads/skills/` (1 question answered, 14 half, 16 not; step-by-step application and all test and payment dates for the January 2027 round added after the check). Facts TR (SK and SL were taken).
+- **Checked by:** build, `kb:check`, quotes checked against the saved files, times of the main quotes checked against YouTube's captions, and a fresh checker (`roads/skills/check.md`), every point dealt with.
+- **Tried and dropped:** a Nepal study of trade certificates (the page refused to load). YouTube refused one BRTC interview video twice.
+- **Open:** the table of courses open now goes out of date after 29 December 2026. Nobody found who trained at a TTC and works abroad in that trade.
+
+## 2026-12-17 · Apps and government sites in Qatar, Kuwait, Oman and the UAE, from how-to videos and the sites themselves · agent for Abrar
+
+- **Why:** the guides named many services but could not say what a worker taps, or where he sees a report or a ban against him.
+- **Done:** 48 videos transcribed, 43 cited (34 of them from 2026); new facts GV in each guide. The steps went into the parts where each task belongs.
+  - Qatar: seeing a travel ban in Metrash and on MOI's site, and who can lift it; the address and steps of the complaint platform, and a morning at the Sanaiya labour office; NAS account; contract after a change of employer; Ooredoo Money.
+  - Kuwait: MOI's visa status enquiry; the work permit with the salary on it in Sahel (KD 1); complaint and absence checks; fines; multiple-trip exit permit.
+  - Oman: seeing and appealing a work-abandonment report without PKI, with one to two weeks for an answer; approving and re-reading the contract; checking a visa and a permit application from Bangladesh.
+  - UAE: what ICP's page asks and answers; the MOL paper's QR code and MB number; following a complaint; filing by phone; leaving when the employer won't cancel; labour card fines; travel ban check.
+- **Wrong or old before:** Oman said only the sponsor can see the visa status; Qatar led with 90 days to leave after cancellation (an MOI officer said 14 at a webinar on 15 June 2026); Kuwait said MOI's enquiry is for visit visas only.
+- **Where:** `countries/qatar`, `countries/kuwait`, `countries/oman`, `countries/united-arab-emirates`; `passes/2026-12-17-jobs-study/roads/portals-gulf/` (transcripts, `findings.md`, `videos.csv`, `answered.csv`: 10 questions answered, 16 half, 11 not).
+- **Checked by:** build, `kb:check`, quotes checked against the saved files, and a fresh checker (`check.md`, 22 points, all dealt with; see the end of `findings.md`).
+- **Tried and dropped:** web addresses read from the picture are often wrong, so addresses come only from the sites. The saved copy of MOL Oman's public notices has its rows removed: they carry private people's names and passport numbers.
+- **Open:** the labour ministries of Qatar and Kuwait and the UAE's MOHRE could not be opened from here, so their steps rest on the videos and the guides' older saved pages. Seven videos were refused by YouTube (listed in `findings.md`).
+
 ## 2026-12-17 · How brokers and false agencies work, step by step, from videos · agent for Abrar
 
 - **Why:** our guides told each trick by itself. A person in the middle of a deal needs to know which moment he is in, and where to stop.

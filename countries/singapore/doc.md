@@ -402,6 +402,8 @@ Get these ready before the employer applies: the Work Permit can't outlast your 
 
 ### Step 3: The skills test
 
+What private training centres promise, and how to check one: Skills and training guide, Private centres.
+
 Before you pay a training centre, read "Building work in Singapore" in the Jobs abroad guide: in September and October 2026 two men in Singapore said on video that tests in Bangladesh were stopped or had almost no places. We could not confirm this officially.
 
 #### Construction: the SEC(K)
@@ -481,6 +483,17 @@ In practice, TWC2 often sees IPAs naming a Singapore EA the worker never met; th
 3. Check the "Under revocation / suspension / surveillance" tab for agencies to avoid [R0256].
 4. If someone says he works for an EA, ask for his registration card (name, registration number, EA) and match it to the Directory [R0253]. Unlicensed agents charge high fees and may not deliver the job [R0254].
 
+#### Check the Singapore company
+
+Check the employer named on your offer or IPA on Bizfile, the official company register of ACRA (Accounting and Corporate Regulatory Authority). It is free and needs no login [AV0006].
+
+1. Open [www.bizfile.gov.sg](https://www.bizfile.gov.sg/) and choose the "Entity" tab [AV0035].
+2. Type the company's name or its UEN (its registration number) and press "Search" [AV0035].
+3. Press "More information" [AV0035]. You see whether the company is live and its registered address [AV0036, AV0005].
+4. Compare the name and address with your offer and, later, with the employer's name on MOM's page (Step 5, item 4). Its Business Profile, with the owners and directors, costs S$5.50 [AV0007]; you don't need it to see that the company exists.
+
+A real company on Bizfile doesn't prove it offered you a job. Only the IPA check does that (Step 5, item 4) [R0237].
+
 #### Check the Bangladeshi agency
 
 1. **Is it licensed?** Open www.oep.gov.bd/agencies (free) and find the agency by its RL (recruiting licence) number; the row shows its name, address, office phone, licence status and validity date [L0002]. A real row reads, for example, "RL2638, S NABIHA OVERSEAS, 46, KAMAL ATATURK AVENUE, (6th FLOOR) Banani C/A, Dhaka-1213 ... Active, 11/Oct/2029" [L0005]. Go no further unless the status is Active: of 2,863 agencies listed in November 2026, 2,204 were Active and the rest Expired, Cancelled, Suspended or "Server Locked" [L0003]. A licence can show "Cancelled" while its validity date is years ahead [L0004]. Recruiting after a licence is cancelled is an offence [L0008].
@@ -504,11 +517,13 @@ Employers often hire on the recommendation of migrant workers [R0231], and worke
 4. **Check it is real, before paying anything.** Open MOM's "Check work pass and application status", service2.mom.gov.sg/workpass/enquiry: no login, available in Bengali [R0237, R0242].
    1. Enter your date of birth and passport number, or the FIN (Foreign Identification Number) printed on the IPA [R0238, R0244].
    2. Read the status of applications made in the last 6 months; to see the salary MOM holds for you, enter the Date of Application from the IPA [R0243, R0239].
+
+      **What you see.** Choose বাংলা, then "Start". The man behind the YouTube channel Technical Tauhid checked his brother's IPA this way in May 2026. A real one shows a green "Valid" and "Your application has been approved" [AV0001]. The expiry date there is the last day to enter Singapore [AV0002]. The Date of Application is at the top of the IPA [AV0003]. After you type it, the page shows the basic salary, the employer's name and the job [AV0004]. All three must match what you were promised.
    3. Save the result as a PDF; it is stamped with the date and time of your check [R0243].
    4. For a second check, go to BMET in Dhaka or your DEMO: BMET checks job visas free within 3 working days and checks Singapore's online [B0045, B0047]. BMET's charter of September 2026 says it has a visa-check app on Google Play [B0045], but on 17 December 2026 we found none by BMET there [PV0001]. The apps called "BMET" and "BMET Check" belong to private firms in India and the UAE: don't type your passport number into them. Bring the visa (for Singapore, the IPA) and, where it applies, a copy of the passport page with the visa stamp [B0046].
 5. **If the job or salary differs from what you were promised,** contact the employer or EA before you travel; you may refuse the offer [R0240, R0241]. Your name and passport details on the IPA must match your passport exactly, or you will be refused entry; the employer must correct any error [R0073].
 6. **Mind the deadline.** The IPA states how long it is valid: the window to enter Singapore [R0089]. The employer can extend it once, by up to 1 month, at least 1 week before it expires [R0090].
-7. **If MOM rejects the application,** only the employer or the EA that applied can appeal, in myMOM Portal, within 30 days of the rejection; MOM won't take an appeal from you, and 90% of appeals are decided within 3 weeks [KG0038, KG0040, KG0039, KG0041].
+7. **If MOM rejects the application,** only the employer or the EA that applied can appeal, in myMOM Portal, within 30 days of the rejection; MOM won't take an appeal from you, and 90% of appeals are decided within 3 weeks [KG0038, KG0040, KG0039, KG0041]. Ask for a copy of MOM's "rejection advisory", which gives the reason; the employer or EA sees it in myMOM Portal [AV0009]. An appeal with the same information changes nothing, says Amader Khobor 24 TV (September 2026) [AV0010]. Don't pay for one application after another until you know the reason.
 
 > **Need to know**
 > - How long is a Work Permit IPA usually valid from its date of issue?
@@ -600,7 +615,7 @@ Construction workers must then take the Construction Safety Orientation Course (
 
 1. **The employer issues the permit within 14 days of your arrival** and pays S$35 [R0076, R0077]. You must finish all the post-arrival steps in your IPA within those 14 days [R0117]. The employer gets a notification letter, valid 1 month, which lets you start work and travel while you wait for the card, and says whether you must register fingerprints [R0078].
 2. **If required, register fingerprints and photo within 1 week** at MOM Services Centre, Hall C, by appointment the employer makes [R0079]. Bring your original passport, the appointment letter, the notification letter and a phone with a Singapore number and the Singpass and SGWorkPass apps installed [R0080]. MOM takes your fingerprints and photo, opens your Singpass account (Singapore's government login) and helps you set up both apps [R0081].
-3. **Set up SGWorkPass,** MOM's app for Android, iPhone and Huawei, with a step-by-step guide in Bengali [R0233, R0245]. Log in with Singpass to see your digital work pass and employment details; tap "Employment Info" to see the salary MOM holds for you, updated 1 working day after the employer reports a change [R0082, R0234, R0235]. Show the digital pass or the card whenever a public officer asks [R0066].
+3. **Set up SGWorkPass,** MOM's app for Android, iPhone and Huawei, with a step-by-step guide in Bengali [R0233, R0245]. Open it, choose "I am in Singapore on a work pass" and confirm [AV0008]. Log in with Singpass to see your digital work pass and employment details; tap "Employment Info" to see the salary MOM holds for you, updated 1 working day after the employer reports a change [R0082, R0234, R0235]. Show the digital pass or the card whenever a public officer asks [R0066].
 4. **Receive the card** within 5 working days of registration, at the address the employer gave [R0083]. After 2 failed deliveries it can be collected at MOM Services Centre, Hall C, after 3 working days [R0084].
 
 > **Need to know**
@@ -977,6 +992,13 @@ You'll need:
 6. **If mediation fails, go to the Employment Claims Tribunals (ECT).** An unresolved claim is issued a claim referral certificate [E0254]. File at the ECT, part of the State Courts, within 4 weeks, online on CJTS, using Singpass or a CJTS Pass if you have no Singpass [E0268, E0271]. Have PDF copies of your passport and pass, the claim referral certificate, the employer's latest ACRA (company registry) profile and your supporting documents [KC0022]. The fee is S$30 for a claim of S$10,000 or less and S$60 above [E0269]. While filing, pick a Case Management Conference (CMC) date, the earliest 3 to 4 weeks away, and the language you need an interpreter for [KC0018, KC0019]. Print the Notice of CMC and serve it on the employer within 7 days of filing, then file a declaration of service with proof, such as a registered post slip [KC0020, KC0021]. At the CMC a registrar tries to settle the dispute; if that fails, the case goes to a hearing before a tribunal magistrate [KC0023]. Lawyers are not allowed [E0270]. Evidence must be in English or come with a certified translation, and interpretation into Bengali is free [E0276, E0275].
 7. **Get paid.** An ECT order can be enforced like a District Court order [E0273]. If the employer goes bust or disappears, Work Permit holders may be paid from the S$5,000 security bond, but this works only for claims up to S$5,000 [E0312, E0174].
 
+**Before the first meeting,** from TWC2's advice video in Bangla (2018):
+
+- A salary claim covers basic pay, overtime and money wrongly taken from your pay, such as "renewal money" or "savings money" [AV0038]. Money you paid an agent is not part of it. Complain about that separately: another department of MOM handles it [AV0022, AV0023].
+- Go to TWC2 before the TADM meeting. It works out with you exactly how much you are owed [AV0024].
+- If the employer shows a paper you have never seen, such as a contract with your signature, ask for a copy [AV0025].
+- TADM and the ECT have Bangla interpreters. Use them [AV0026].
+
 In practice, in 2025, 88% of salary claims were settled at TADM mediation, 12% went to the ECT, and over 90% of claimants were fully paid; MOM restricts foreign hiring by employers who don't pay [E0278, E0279, E0280]. The whole process, from e-Negotiation to filing at the ECT, usually takes six months or less [E0283]. Workers whose employers became insolvent or vanished often recovered nothing even after winning, and many felt pressured to accept less at mediation just to get some money and start working again [E0311, E0284]. Workers with COE letters often end up paying unlicensed Bangladeshi job fixers to find a transfer job, some get the letter extended several times while others get only a short window, and employers can tell from the letter that the worker has filed a claim [E0291, E0292, E0293]. In a 2025 case, a migrant worker got a Special Pass and a COE letter from TADM, and after three mediation sessions failed, the ECT ruled for him and he was paid in full [E0285]. In October 2026, about 230 workers, many of them Bangladeshi, of two process-sector companies, Process Maintenance Solutions and Jurong Technical & Construction, were owed up to two months' pay; MOM opened an investigation, and MWC fed about 90 of them, briefed them in Bengali and, with MOM, sped up their change of employer, while warning that the companies might not be able to pay [E0396, E0405, E0397, E0402, E0398, E0399]. One of them, earning S$600 a month and repaying a S$9,000 bank loan taken to pay his agent, had his Work Permit, valid to July 2027, cancelled without a reason [E0404, E0403].
 
 > **Need to know**
@@ -1057,6 +1079,17 @@ You can move to a new employer without leaving Singapore only within your own se
 
 > **Need to know**
 > - Must a no-consent transfer permit be issued within 7 days of the old permit expiring (MOM's roles table, all sectors) or within 14 days (MOM's construction transfer steps) [KC0032, E0352]?
+
+**How one worker did it without his company's consent.** Siraj, a Bangladeshi worker in Singapore, showed his papers on his channel Siraj vlog in June 2026. His permit ended on 6 June; his new company applied on 15 May [AV0014, AV0013]. What he says to watch:
+
+- You have only 19 days to apply, not 40 [AV0015]. The new company must apply no later than 21 days before your permit ends [E0351]. Siraj's was close to the edge. Find the new company before the 40th day.
+- Companies bring the renewal paper six weeks to two months before the permit ends [AV0016]. If you sign it, you can't move, he says [AV0017]. You may ask for time to think; read what you sign.
+- Your company gets a message as soon as the new one applies [AV0018]. If it cancels your permit before the new IPA is approved, you must go home [AV0019]. So ask the new company to have every paper ready before it applies.
+- Once the new IPA is approved, the old company can no longer stop you, he says [AV0037]. If it takes you to the airport anyway, see If your employer tries to send you home early.
+- When 10 to 12 days are left, he says, write to the office that you have a new IPA and ask for the pay you are owed [AV0020].
+- The new company takes you for a medical first [AV0021].
+
+Two more points from the channel Amader Khobor 24 TV (October 2026): don't stop work before you hold the new IPA [AV0011], and if you find the new company yourself, you need pay no broker anything [AV0012].
 
 If MOM has approved a new employer and tells your current employer not to send you home, it must not [E0358]. Moving to a related company (such as a subsidiary) also needs your employer's consent and must stay within the sector [E0357].
 
@@ -1304,7 +1337,7 @@ Together, for a first-time helper, that leaves women aged 25 to 45 who have pass
 
 > **Need to know**
 > - Does BMET require the housekeeping course for women going to Singapore as domestic workers?
-> - What is the course fee in taka?
+> - Is the housekeeping course fee the same at every centre? Keraniganj TTC charged Tk 8,770 in July 2026, with a bed and food (Skills and training guide, For women).
 
 ### Step 3: Find a real job
 
@@ -2396,6 +2429,15 @@ You'll need:
 
    Bangladesh Bank's own survey put the average cost from Singapore for up to USD 200 at 2.51% in January-March and 1.76% in April-June 2026 [B0218].
 4. **Send.** For bKash, go to a partner branch or agent with the receiver's bKash number and registered name and hand over the cash; up to Tk 2.5 lakh per transfer, as often as you like [B0214, B0215]. Banks in Bangladesh credit remittances within 3 days at most [B0073].
+   **From the DBS/POSB app to bKash,** as Siraj showed on Siraj vlog in August 2026:
+
+   1. Log in and tap "Overseas transfer" (if you don't see it, tap "More") [AV0027]. Tap "+", and choose Bangladesh and "To bKash wallet".
+   2. Type the personal bKash number without the first 0, the name on that account, your relationship and the district. An agent's number doesn't work [AV0030].
+   3. A new receiver is added only after 12 hours, for your safety [AV0031]. So add your family before payday.
+   4. Choose the receiver, type the amount and choose "Family Maintenance". The app shows the rate first: S$1 was Tk 95.13 on 2 August 2026 [AV0032].
+   5. You can send from S$10; his daily limit was S$2,000 [AV0033]. The app says whether it arrives the same day or the next working day [AV0034].
+
+   The app charged no fee [AV0028]. A remittance booth takes S$5, he says [AV0029]. Compare the rate too: a worse rate can cost more than the fee.
 5. **The family collects.** bKash money can be cashed out at BRAC Bank, City Bank and Q-Cash ATM booths for Tk 7 per thousand [B0215].
 
 > **Need to know**
@@ -2518,7 +2560,7 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 ### If you are injured or fall ill
 
 1. **Treatment and compensation in Singapore.** Under Singapore's rules the employer arranges treatment for a worker hurt at work, and the High Commission contacts MOM or the company to help with hospital admission and legal compensation; the work injury compensation claim itself is under If something goes wrong [B0211].
-2. **Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the mission to bring the worker home and in special cases helps with hospital admission [B0108]. A free ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [B0109].
+2. **Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the mission to bring the worker home and in special cases helps with hospital admission [B0108]. The Board's ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [B0109]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 3. **Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment; apply within 1 year of return with medical reports and prescriptions, a bank statement, a copy of the arrival stamp and the passport [B0110, B0111].
 4. **The insurance.** It pays 100% of Tk 10 lakh for total permanent disability, and for partial disability [B0051, B0112, B0053]:
    - 90%: whole arm or leg.
@@ -2544,7 +2586,7 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 
    If the death was accidental or work-related, add the police report; then give the name, colour NID or passport copy and phone of the family member receiving the body at Shahjalal airport, Dhaka, and the NOC is issued [B0195, B0196]. Labour and welfare wing: +65 6661 0279, 6255 0075, singaporelabourwing@yahoo.com.sg [B0197].
 3. **The family in Bangladesh can ask for help.** The family has to apply; if the worker left with BMET clearance or joined the Board through the mission, the Board pays to bring the body home, and if not, the family can still apply and the Board passes it to the Ministry, which pays from a yearly budget [B0316]. WEWB takes the family's choice (body home or burial in Singapore) to the mission and follows the case until the body arrives, free [B0114, B0115]. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status (passport, work permit, smart card or foreign ID) and the death certificate; free, 7 working days [B0116]. Probash-Bondhu: 16135, +8809610102030 from abroad [B0005].
-4. **At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free and at once, collectable within 3 months [B0117, B0118]. A free ambulance from Dhaka and Chattogram airports is available on request [B0109]. You'll need [B0118, B0117, B0174]:
+4. **At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free and at once, collectable within 3 months [B0117, B0118]. The Board's ambulance from Dhaka and Chattogram airports is available on request [B0109]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. You'll need [B0118, B0117, B0174]:
    - The deceased's passport copy.
    - A heirship certificate from the local chairman or commissioner.
    - The NID of the wife, father or mother.
