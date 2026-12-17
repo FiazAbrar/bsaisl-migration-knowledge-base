@@ -1,0 +1,542 @@
+[
+ {
+  "group": "Portals, apps and checking papers",
+  "kind": "Portals and apps, screen recordings",
+  "there": "Plenty",
+  "questions": 224,
+  "serious": 33,
+  "take": "How to open an account and do each task, checked against the official site",
+  "careful": "The biggest group. The answer is on the screen, not in the sound"
+ },
+ {
+  "group": "Portals, apps and checking papers",
+  "kind": "Is this paper real: checks on screen",
+  "there": "Plenty",
+  "questions": 61,
+  "serious": 28,
+  "take": "Each check, step by step, for every country; what a false result looks like",
+  "careful": "Often a travel shop's channel"
+ },
+ {
+  "group": "Portals, apps and checking papers",
+  "kind": "Labour supplier or real company",
+  "there": "Plenty",
+  "questions": 20,
+  "serious": 15,
+  "take": "Signs that the company on the visa only lends men out",
+  "careful": "Some sell 'direct' visas"
+ },
+ {
+  "group": "Portals, apps and checking papers",
+  "kind": "Contract: what it says and what I got",
+  "there": "Plenty",
+  "questions": 6,
+  "serious": 2,
+  "take": "How to read your own contract before and after",
+  "careful": "Screen recordings for Saudi"
+ },
+ {
+  "group": "Portals, apps and checking papers",
+  "kind": "Changing employer, step by step",
+  "there": "Plenty",
+  "questions": 28,
+  "serious": 19,
+  "take": "Each screen of the transfer",
+  "careful": "Filmed on a phone; rules change fast"
+ },
+ {
+  "group": "Portals, apps and checking papers",
+  "kind": "Passport and age problems",
+  "there": "Plenty",
+  "questions": 0,
+  "serious": 0,
+  "take": "The lawful correction, days and cost",
+  "careful": "Some sell false corrections"
+ },
+ {
+  "group": "Scams, brokers, agencies, getting money back",
+  "kind": "Mid-deal: the wait",
+  "there": "Almost nothing",
+  "questions": 75,
+  "serious": 23,
+  "take": "Comments under visa videos; what is said at each month of delay",
+  "careful": "No one films the wait itself. Viewers' comments are full of it."
+ },
+ {
+  "group": "Scams, brokers, agencies, getting money back",
+  "kind": "Brokers in their own words",
+  "there": "Almost nothing",
+  "questions": 135,
+  "serious": 105,
+  "take": "What their adverts and TV hidden cameras show. The rest needs interviews",
+  "careful": "Brokers don't confess on YouTube. Sermons and comedy come up instead"
+ },
+ {
+  "group": "Scams, brokers, agencies, getting money back",
+  "kind": "TV investigations",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 1,
+  "take": "The trick step by step, prices, names only as reported",
+  "careful": "TV stations; old episodes: say the year"
+ },
+ {
+  "group": "Scams, brokers, agencies, getting money back",
+  "kind": "Raids, arrests, courts",
+  "there": "A little",
+  "questions": 17,
+  "serious": 12,
+  "take": "How the ring worked, how people found the police",
+  "careful": "Police and TV; arrests aren't guilt"
+ },
+ {
+  "group": "Scams, brokers, agencies, getting money back",
+  "kind": "Village hearings and refunds",
+  "there": "A little",
+  "questions": 20,
+  "serious": 11,
+  "take": "Who got money back, how much, how long, with which paper",
+  "careful": "Lawyers explain; almost no one shows money coming back"
+ },
+ {
+  "group": "Scams, brokers, agencies, getting money back",
+  "kind": "Study consultancies that cheat",
+  "there": "Almost nothing",
+  "questions": 14,
+  "serious": 12,
+  "take": "Promise, payment, excuse, what was recovered",
+  "careful": "Search words failed; TV has some"
+ },
+ {
+  "group": "Scams, brokers, agencies, getting money back",
+  "kind": "Lawyers explain",
+  "there": "Plenty",
+  "questions": 3,
+  "serious": 2,
+  "take": "Which law, which court, cost, papers",
+  "careful": "Lawyers also look for clients"
+ },
+ {
+  "group": "Scams, brokers, agencies, getting money back",
+  "kind": "Adverts for jobs themselves",
+  "there": "Plenty",
+  "questions": 0,
+  "serious": 0,
+  "take": "What is promised, the words used, prices asked: so the bot knows the pitch",
+  "careful": "Evidence of what sellers say, never advice"
+ },
+ {
+  "group": "Scams, brokers, agencies, getting money back",
+  "kind": "Hajj and umrah visas used for work",
+  "there": "Plenty",
+  "questions": 2,
+  "serious": 1,
+  "take": "That it is illegal, and how it ends",
+  "careful": "Small channels"
+ },
+ {
+  "group": "Scams, brokers, agencies, getting money back",
+  "kind": "Talk shows and experts",
+  "there": "Almost nothing",
+  "questions": 0,
+  "serious": 0,
+  "take": "Experts' reasons, not facts",
+  "careful": "Search words failed; talk shows exist"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "Trade tests and interviews, filmed",
+  "there": "Plenty",
+  "questions": 13,
+  "serious": 7,
+  "take": "What is asked, how the day goes, who fails",
+  "careful": "Training centres sell courses"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "Medical: unfit, and what next",
+  "there": "Plenty",
+  "questions": 6,
+  "serious": 0,
+  "take": "What fails a person, treatment, testing again",
+  "careful": "Doctors are good; 'contact medical' sellers are fraud"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "Airport: going out, offloaded",
+  "there": "Plenty",
+  "questions": 30,
+  "serious": 19,
+  "take": "Questions asked, papers, why people are stopped",
+  "careful": "'Airport contract' sellers are fraud"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "Airport: coming back, customs",
+  "there": "Plenty",
+  "questions": 7,
+  "serious": 3,
+  "take": "What is free, what they ask for, harassment",
+  "careful": "Rules change each July"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "First language: words for work",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 0,
+  "take": "The fifty words a man needs in week one",
+  "careful": "Teachers"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "TTC from inside",
+  "there": "A little",
+  "questions": 10,
+  "serious": 1,
+  "take": "Machines, teachers, who got a job, what the paper was worth",
+  "careful": "TV good news; trainees rarely"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "Skills that pay: learning a trade abroad",
+  "there": "A little",
+  "questions": 0,
+  "serious": 0,
+  "take": "How a helper became an electrician, years, pay",
+  "careful": "Presenters"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "Driving abroad",
+  "there": "Plenty",
+  "questions": 10,
+  "serious": 2,
+  "take": "Lessons, tries, cost, the computer test",
+  "careful": "Workers and schools"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "Hong Kong and BOESL free routes",
+  "there": "Plenty",
+  "questions": 2,
+  "serious": 2,
+  "take": "Being called, cost with proof, waiting",
+  "careful": "One man's channel follows BOESL closely"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "Minorities, disability, older workers",
+  "there": "Plenty",
+  "questions": 0,
+  "serious": 0,
+  "take": "Age limits by country and job",
+  "careful": "Agencies"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "Loan: bank, NGO, moneylender",
+  "there": "A little",
+  "questions": 12,
+  "serious": 10,
+  "take": "Real terms, guarantor, what happens when a payment is missed",
+  "careful": "Bank loan how-tos are many; debt stories few"
+ },
+ {
+  "group": "Getting ready and leaving: skills, TTC, tests, medical, airport",
+  "kind": "NGOs: awareness drama, songs",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 1,
+  "take": "How others explain it simply",
+  "careful": "IOM's film is good; the rest is drama"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "What the work really is: a day on the job",
+  "there": "Plenty",
+  "questions": 28,
+  "serious": 12,
+  "take": "What the body does all day: heat, height, weight, hours",
+  "careful": "Workers; cheerful ones are over-represented"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Rooms, camps, food",
+  "there": "Plenty",
+  "questions": 18,
+  "serious": 3,
+  "take": "Men to a room, water, kitchen, distance",
+  "careful": "Some are company adverts"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Payslip and savings month by month",
+  "there": "Plenty",
+  "questions": 78,
+  "serious": 50,
+  "take": "Pay after cuts, month by month",
+  "careful": "Workers; few show a payslip"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Getting paid: labour court, strikes",
+  "there": "A little",
+  "questions": 31,
+  "serious": 21,
+  "take": "Where the claim is made, how long, what was paid",
+  "careful": "Presenters on the rules; few winners"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Injury, illness, compensation",
+  "there": "A little",
+  "questions": 16,
+  "serious": 13,
+  "take": "What to do in the first hour, the doctor's paper, what was paid",
+  "careful": "One or two men in Singapore know it well"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Delivery riders",
+  "there": "Plenty",
+  "questions": 0,
+  "serious": 0,
+  "take": "Real income after fuel, fines and rent; crashes",
+  "careful": "Riders film themselves"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Students who work",
+  "there": "Plenty",
+  "questions": 14,
+  "serious": 6,
+  "take": "Weeks without work, hours, fees",
+  "careful": "Many are consultancies"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Workers of other countries, same company",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 0,
+  "take": "Same company, same room, another price: proof of what is overpaid",
+  "careful": "Nepali, Indian, Pakistani workers in the same companies"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Employers speaking",
+  "there": "A little",
+  "questions": 0,
+  "serious": 0,
+  "take": "What employers test for",
+  "careful": "Recruiters film interviews as adverts"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Remittance, hundi, bKash",
+  "there": "Plenty",
+  "questions": 30,
+  "serious": 9,
+  "take": "Closed accounts, false apps, real rates",
+  "careful": "Apps advertise"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Second-timers and movers",
+  "there": "Almost nothing",
+  "questions": 14,
+  "serious": 9,
+  "take": "What people do differently the second time",
+  "careful": "Search words failed"
+ },
+ {
+  "group": "The work and the money",
+  "kind": "Seafarers and fishing boats",
+  "there": "Almost nothing",
+  "questions": 0,
+  "serious": 0,
+  "take": "Ask people, or TV reports",
+  "careful": "Nothing useful came up"
+ },
+ {
+  "group": "Trouble: jail, papers ended, held, death",
+  "kind": "Death abroad: what families did",
+  "there": "Plenty",
+  "questions": 16,
+  "serious": 9,
+  "take": "Papers, days, who pays, what the family received",
+  "careful": "Presenters; families rarely"
+ },
+ {
+  "group": "Trouble: jail, papers ended, held, death",
+  "kind": "Jail, detention, deportation",
+  "there": "A little",
+  "questions": 71,
+  "serious": 56,
+  "take": "First phone call, papers, days held, how the ticket came",
+  "careful": "TV; few prisoners speak"
+ },
+ {
+  "group": "Trouble: jail, papers ended, held, death",
+  "kind": "Amnesty and going home without papers",
+  "there": "Plenty",
+  "questions": 13,
+  "serious": 6,
+  "take": "Steps, cost, the ban, for each country",
+  "careful": "Presenters there; rules change fast"
+ },
+ {
+  "group": "Trouble: jail, papers ended, held, death",
+  "kind": "Law changes and raids on the street",
+  "there": "A little",
+  "questions": 0,
+  "serious": 0,
+  "take": "Where checks happen; nothing that helps hiding",
+  "careful": "Short clips"
+ },
+ {
+  "group": "Trouble: jail, papers ended, held, death",
+  "kind": "Scam compounds",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 1,
+  "take": "The first message, the move, the way out",
+  "careful": "TV and survivors"
+ },
+ {
+  "group": "Trouble: jail, papers ended, held, death",
+  "kind": "Sold to the war",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 1,
+  "take": "The paper signed, who sent him, who got out",
+  "careful": "TV; families"
+ },
+ {
+  "group": "Trouble: jail, papers ended, held, death",
+  "kind": "Libya and the sea: those who came back",
+  "there": "Plenty",
+  "questions": 7,
+  "serious": 7,
+  "take": "Recruiter, price, what the family was told",
+  "careful": "TV and survivors. Hold back route details"
+ },
+ {
+  "group": "Trouble: jail, papers ended, held, death",
+  "kind": "Embassies live, ambassadors answer",
+  "there": "A little",
+  "questions": 24,
+  "serious": 6,
+  "take": "Answers given in public, with the date",
+  "careful": "TV clips; embassies use Facebook more"
+ },
+ {
+  "group": "Trouble: jail, papers ended, held, death",
+  "kind": "Host governments in Bangla",
+  "there": "A little",
+  "questions": 0,
+  "serious": 0,
+  "take": "Official rules in Bangla",
+  "careful": "MOM and others post more on their own sites"
+ },
+ {
+  "group": "Trouble: jail, papers ended, held, death",
+  "kind": "Insurance, pension, Welfare Board",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 0,
+  "take": "What was applied for and what was received",
+  "careful": "Presenters, dates wrong at times"
+ },
+ {
+  "group": "Women",
+  "kind": "Women: domestic workers speaking",
+  "there": "Plenty",
+  "questions": 25,
+  "serious": 20,
+  "take": "How she was recruited, who helped her out, and the good houses too",
+  "careful": "TV picks the worst cases"
+ },
+ {
+  "group": "Women",
+  "kind": "Women: factories and choosing to go",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 1,
+  "take": "Targets, dormitory, pay, how the interview goes",
+  "careful": "Some channels recruit"
+ },
+ {
+  "group": "Women",
+  "kind": "Nurses, caregivers, skilled women",
+  "there": "A little",
+  "questions": 3,
+  "serious": 3,
+  "take": "Real pay and exams for nurses and caregivers",
+  "careful": "Agencies"
+ },
+ {
+  "group": "Family, mind, coming home",
+  "kind": "Wives, parents, children at home",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 0,
+  "take": "Who holds the money, what families agree beforehand",
+  "careful": "Long talk shows; entertainment"
+ },
+ {
+  "group": "Family, mind, coming home",
+  "kind": "Loneliness, depression, suicide",
+  "there": "Almost nothing",
+  "questions": 0,
+  "serious": 0,
+  "take": "Interviews, not YouTube",
+  "careful": "Songs and sermons. Real voices are missing"
+ },
+ {
+  "group": "Family, mind, coming home",
+  "kind": "Coming home with nothing",
+  "there": "A little",
+  "questions": 0,
+  "serious": 0,
+  "take": "What went wrong first; asked again a year later is rare",
+  "careful": "Short TV clips at the airport"
+ },
+ {
+  "group": "Family, mind, coming home",
+  "kind": "Coming home and making it",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 0,
+  "take": "Money put in, money lost, years",
+  "careful": "'Ten ideas' videos are useless; farm visits are good"
+ },
+ {
+  "group": "Family, mind, coming home",
+  "kind": "Those who decided not to go",
+  "there": "A little",
+  "questions": 0,
+  "serious": 0,
+  "take": "The same money used at home",
+  "careful": "Motivation talk"
+ },
+ {
+  "group": "The bigger picture",
+  "kind": "Policy, rules and news explained",
+  "there": "Plenty",
+  "questions": 1,
+  "serious": 0,
+  "take": "Only dates and decisions, then checked",
+  "careful": "News, fast and often wrong a month later"
+ },
+ {
+  "group": "The bigger picture",
+  "kind": "Documentaries from outside",
+  "there": "Plenty",
+  "questions": 0,
+  "serious": 0,
+  "take": "Money trail above the village: officials, agencies, employers",
+  "careful": "Al Jazeera, DW, BBC: well checked"
+ }
+]

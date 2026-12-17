@@ -251,7 +251,7 @@ The product is a "work permit" or "work-permit visa" for an Eastern European cou
 
 ### The path
 
-- **Legal entry, then onward.** Workers go legally to a cheaper EU country such as Romania, lose the job or the papers, and move on to Italy [I0299]. One man paid EUR 300 more for the Romanian nulla osta (permission) he needed to change jobs, then flew to Italy to join a cousin, Romania now being in the Schengen area (the EU zone without border checks) [I0045, I0046].
+- **Legal entry, then onward.** Workers go legally to a cheaper EU country such as Romania, lose the job or the papers, and move on to Italy [I0299]. One man paid EUR 300 more for the Romanian nulla osta (permission) he needed to change jobs, then left for Italy to join a cousin [I0045]. Leaving the job to work in another country ends your papers (see "Romania" in the Other destinations doc).
 - **Overland from Greece.** Faridul Alam, who had reached Greece from Dubai through Iran and Turkey (see From the Gulf overland through Iran and Turkey to Greece), said that at the end of 2014 he left Athens by bus with two or three other Bangladeshis for Macedonia, then Serbia, then Hungary, where the bus of Afghan, Pakistani and Bangladeshi refugees was taken to a refugee camp; he then left for Austria and Germany, and in the Czech Republic police held him eight to ten days and took the money and papers in his bag and pockets and did not return them [LB0100, LB0101, LB0102]. Sujan Mia, who had also come from the Gulf, said that, finding no chance of legal work in the countries he passed through, he went back to Greece and from there travelled through Bulgaria, Albania and Bosnia and across Italy to France, where he worked about four years and eight months and tried to regularise; though he paid tax and completed the process, he was caught before he got legal papers and came back to Bangladesh [LB0248, LB0249].
 - **Overland through Bosnia.** In September 2026 Bosnian border police stopped 96 people, 36 of them Bangladeshis, crossing illegally at Bistrica near Gradiska, and seized two boats [I0280, I0281]; the police said the groups were preparing to use the boats to cross the Sava river on the border, and that the first group of 63 held 23 Bangladeshis and 40 Pakistanis [GI0281, GI0280].
 - **Refused, then the boat.** A Cumilla man spent three years trying Serbia, Romania, Slovenia and Belarus legally, was refused every time, then went irregularly [I0282].
@@ -270,7 +270,7 @@ The product is a "work permit" or "work-permit visa" for an Eastern European cou
 
 - **The Balkan route:** Frontex recorded more than 4,900 irregular border crossings on the Balkan route in January to July 2026, 26% fewer than a year earlier [GI0279].
 - **Legal flows:** 18,220 Bangladeshis migrated legally to Europe from January to 25 June 2026 [I0302].
-- **The risky "new" countries:** from January 2025 to 30 October 2026, 44,122 Bangladeshis got BMET clearance for 12 countries the Ministry now restricts, 27,647 of them for Cambodia, Russia, Laos and Belarus [I0113]. Cambodia, Russia, Laos and Belarus are on the lowest tier (Tier 3) of the US State Department's 2026 Trafficking in Persons report [I0080].
+- **The risky "new" countries:** from January 2025 to 30 October 2026, about 61,000 Bangladeshis got BMET clearance for 12 countries the Ministry now restricts, about 35,200 of them for Cambodia, Russia, Laos and Belarus [BQ0001]. Cambodia, Russia, Laos and Belarus are on the lowest tier (Tier 3) of the US State Department's 2026 Trafficking in Persons report [I0080].
 - **Visa processing:** applications for several European countries are handled by embassies outside Bangladesh, mainly in India [I0304].
 
 ### The law
@@ -283,7 +283,7 @@ The product is a "work permit" or "work-permit visa" for an Eastern European cou
 Report a fake permit offer to BMET or the CID (see Where victims and families get help) [I0224, I0361]. People in the sector told Prothom Alo in November 2026 that workers interested in jobs in the 12 restricted countries should hold back from any payment or final decision until the appointment letter, the Ministry's approval and the emigration clearance have all been confirmed [RU0190].
 
 > **Need to know**
-> - What is the street price in 2026 of a Serbia, Croatia or Romania "work permit" sold in Dhaka or Sylhet, and how is it paid?
+> - What is the street price in 2026 of a Serbia or Romania "work permit" alone, sold in Dhaka or Sylhet, and how is it paid?
 > - Is anyone still being sent through Russia and Belarus to cross into Poland or Lithuania in 2025 and 2026, and what does that leg cost?
 > - What is the exact list of 12 countries in the Ministry's 4 November 2026 letter?
 

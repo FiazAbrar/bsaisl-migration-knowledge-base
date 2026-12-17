@@ -1,0 +1,15 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR ROMANIA AND BULGARIA, BY YEAR AND JOB NAME
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026. Added up from the saved monthly counts (passes/2026-12-17-jobs-study/map/clearances.csv). The counts begin in July 2022. December 2026 is counted to the 16th. Job names that differ only in capital letters are added together.
+
+A clearance is permission to leave. It doesn't show that the person flew, what work they found or what they earned. Some names don't say the work at all.
+
+Cleared for Romania: 2023: 9,863; 2024: 3,546; 2025: 1,155; 1 January to 16 December 2026: 1,376.
+2026, Romania, women: 44. 2026, Romania, men: 1,332.
+2026, Romania, biggest job names: a casual worker 443; worker 237; general labour 136; delivery man 43; general/unskilled workers 29; waiter 25; general worker 24; courier 20; agent 18; labour 18; welding 18; kitchen worker 17; mig welder 3g 17; a builder 14; agriculture labour 12; building / construction helper 12; unqualified construction worker / muncitor necalificat în construcții 10; packaging worker 9; assistant cook 8.
+Romania by month: 2025-07: 89; 2025-08: 77; 2025-09: 110; 2025-10: 118; 2025-11: 140; 2025-12: 230; 2026-01: 167; 2026-02: 118; 2026-03: 126; 2026-04: 163; 2026-05: 122; 2026-06: 68; 2026-07: 58; 2026-08: 71; 2026-09: 116; 2026-10: 106; 2026-11: 210; 2026-12: 51.
+
+Cleared for Bulgaria: 2023: 359; 2024: 463; 2025: 284; 1 January to 16 December 2026: 352.
+2026, Bulgaria, women: 22. 2026, Bulgaria, men: 330.
+2026, Bulgaria, biggest job names: a casual worker 205; worker 35; tailor 19; general labour 18; machine operator 10; shop assistant 9; construction worker 8; kitchen worker 8; cleaner 7; industry equipment technician 7; labour 5.
+Bulgaria by month: 2025-07: 24; 2025-08: 32; 2025-09: 55; 2025-10: 9; 2025-11: 38; 2025-12: 61; 2026-01: 32; 2026-02: 20; 2026-03: 8; 2026-04: 22; 2026-05: 21; 2026-06: 19; 2026-07: 38; 2026-08: 8; 2026-09: 43; 2026-10: 43; 2026-11: 70; 2026-12: 28.

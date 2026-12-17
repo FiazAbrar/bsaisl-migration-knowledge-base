@@ -1,10 +1,14 @@
 # Other destinations
 
-Countries with no doc of their own yet where Bangladeshis go, or are sold a way to go, for work, study or refuge, as of November 2026, one section per country. This version is built from Prothom Alo reporting, with official sources added for every country section except Bahrain and Indonesia, where none was found. The Portugal section, updated in December 2026, also uses YouTube videos by Bangladeshis who live there. So do the Iraq, Thailand, Laos and Vietnam sections, written or updated in the same month. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
+Countries with no doc of their own yet where Bangladeshis go, or are sold a way to go, for work, study or refuge, as of November 2026, one section per country. This version is built from Prothom Alo reporting, with official sources added for every country section except Bahrain and Indonesia, where none was found. The Portugal section, updated in December 2026, also uses YouTube videos by Bangladeshis who live there. So do the Iraq, Thailand, Laos, Vietnam, Romania and Bulgaria sections, written or updated in the same month. The Serbia, North Macedonia, Croatia, Bosnia and Herzegovina, Slovenia, and Kosovo, Albania and Montenegro sections are new in December 2026; they rest on the government's clearance counts, laws, news and videos. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
 
 ## In one minute
 
 Laos is closed to new Bangladeshi workers until at least 31 December 2026, so don't pay for it: people still go with clearance, and at least 20 found no company and no job [SQ0093, SQ0024, SQ0028]. For Vietnam each worker now needs the ministry's approval, and people who went on short visas through brokers were cheated [SQ0050, SQ0056, SQ0057]. Thailand has no labour agreement with Bangladesh, so a "Thailand work visa" from a broker is false [SQ0001, SQ0002].
+
+**Romania:** if your work papers ended, you have no order to leave and you gave your address by 27 June 2026, your new employer must send the request by 31 December 2026 (see If your papers have ended) [RQ0029, RQ0030, RQ0132, RQ0142]. If you missed June, ask a lawyer or the Bangladesh Embassy before you go to an immigration office: people with an order to leave were held there and flown home, a legal aid group says [RQ0137, RQ0138]. New requests for ordinary jobs are open again since 11 November 2026, only through a licensed agency or employer, whose name you can look up free [RQ0006, RQ0003, RQ0007]. **Bulgaria:** since 5 December 2026, if you lose the job, register at the Employment Agency within 7 working days, then tell Migration within 3 days [RQ0101, RQ0170]. In both, leaving the job to work in Italy or another country ends your papers.
+
+**In the Balkans,** don't pay for Bosnia or Croatia now. Bosnia's embassy in New Delhi has stopped signing work visas for Bangladeshis until at least 6 January 2027, news quoting the embassy says [BQ0162, BQ0163]. Croatia has in practice given almost none since early 2025 [BQ0093, BQ0150]. Serbia is partly open: each person needs the ministry's approval, and 1,870 were cleared after that order, but many there work for supply companies that keep much of the pay or have no work [BQ0004, BQ0120, BQ0027, BQ0034]. North Macedonia is open, at about EUR 390 to 424 a month in hand [BQ0064, BQ0086, BQ0146]. Slovenia takes a few hundred people a year, and Kosovo, Albania and Montenegro almost nobody [BQ0103, BQ0115, BQ0116, BQ0117].
 
 For work, Bangladesh cleared 5,990 people for Iraq from 1 January to 16 December 2026, mostly as cleaners, and since 4 November each one needs the ministry's approval [LQ0006, LQ0011, LQ0004]. Clearance doesn't show that Iraq lets them work, and Iraq is not safe: the UK tells its own people never to go to several provinces, and to the rest only if they must [LQ0013, LQ0014]. People whose papers have ended in Kurdistan can pay 25% of the fine until 31 December 2026 [LQ0021, LQ0022]. Others went through relatives already there, some working irregularly, with deaths from fire, missiles, poisoning and murder over unpaid wages [GO0116, GO0130, GO0131, GO0217, GO0126, GO0179]; Bangladesh and Iraq signed an MoU (memorandum of understanding) in October 2025 for recruitment on embassy-attested demand letters [GO0161, GO0142]. In November 2025 Bangladesh asked Bahrain to reopen visas for Bangladeshis, and Bahrain said it was reopening them step by step, but in July 2026 new labour visas were still frozen, as they had been since 2018 [GO0149, GO0151, OD0113]. Fiji takes small numbers through BOESL, the government recruiting company [GO0188], and Mauritius agreed in principle in June 2026 to reopen its closed market [GO0221]. Since 1 January 2025 Hungary approves employment visa applications only from listed countries, and Bangladesh is not among them [OD0172, OD0173]. In one South Africa case, brokers took an 18-year-old overland through Ethiopia and Zimbabwe and news of his death came the night he arrived, in February 2026 [GO0212, GO0213, GO0193]. Portugal takes people who already have a work contract: 7,968 were cleared from 1 January to 16 December 2026, but people there say it cost up to Tk 28 lakh and work is scarce [YT0135, YT0095, YT0102]. In Spain, Portugal and France there are settled communities; Spain's 2026 regularisation could cover about 20,000 Bangladeshis who arrived before 1 January 2026 [GO0155, GO0349], while Portugal has made residence renewals harder and, since October 2025, requires a resident to have held a residence permit for 2 years before bringing family, with exceptions including spouses and minor children [GO0140, OD0156, OD0157].
 
@@ -733,21 +737,429 @@ On Monday 31 August 2026 Indonesia's navy detained 16 migrants, 8 of them Bangla
 
 ### Is it open, and how people go
 
-In December 2024 Bulgaria let Bangladeshi students apply for visas at its embassies in Hanoi and Jakarta, agreed to take work visa applications at convenient embassies, and confirmed a VFS visa service would start in Dhaka [GO0096, GO0097].
+**Open, for small numbers.** Bangladesh cleared 463 people for Bulgaria in 2024, 284 in 2025, and 352 from 1 January to 16 December 2026 [RQ0085]. Over half had "a casual worker" on the paper, which doesn't say the work [RQ0086]. A clearance is permission to leave. It doesn't show who flew or who found the job.
 
-Bulgaria has no functioning embassy in Bangladesh; its embassy in New Delhi covers Bangladesh [OD0182]. It is at 16/17 Chandragupta Marg, Chanakyapuri, New Delhi 110021; the consular office takes visa applications Monday to Thursday 10:00 to 15:00, by appointment booked only by email at consular.delhi@mfa.bg, phone +91 966 776 5100 [OD0184, OD0183]. Bangladesh's embassy in Bucharest, Romania, covers Bulgaria (see Romania) [OD0185].
+**The visa for work is the long-stay D visa:**
+
+1. **The employer gets your work permit approved in Bulgaria first.** Only then do you ask for the visa [RQ0090].
+2. **You take the visa papers to India.** Bulgaria has no embassy in Bangladesh, and its embassy in New Delhi covers Bangladesh [OD0182]. A centre planned for Dhaka in 2024 [GO0097] hasn't opened for work visas, as far as we can find. A Bangladeshi video maker in Bulgaria said in July 2026 that you can't get the visa from Bangladesh [RQ0105]. A study adviser was told the same about student visas in September 2026 [RQ0091].
+3. **Hand them in at a VFS centre there.** VFS is the company that takes visa papers for the embassy. Since November 2025 it takes Bulgaria's long-stay visa papers in New Delhi, Kolkata, Mumbai, Chennai, Bengaluru and Ahmedabad [RQ0176, RQ0179]. The interview is by video at the centre [RQ0177], a few days later, the video maker says [RQ0108]. Book on visa.vfsglobal.com/ind/en/bgr [RQ0179]. The embassy's news doesn't name Bangladesh [RQ0178], and an undated VFS page sends Bangladeshis to the embassy [RQ0180]. So email consular.delhi@mfa.bg first [OD0183]. Ask which centre takes a Bangladeshi passport and which Indian visa you need, and keep the answer.
+4. **You pay the visa fee, EUR 100** [RQ0088].
+5. **After you land, ask for the residence permit** at the migration office, at least 2 weeks before your visa ends. The visa lasts 6 months [RQ0089].
+
+The video maker says it takes five to seven months in all [RQ0112].
+
+**The seasonal visa is different.** One presenter says it is the common one, for six or nine months. He says you get no long-stay card, and when it ends you are there illegally if you stay [RQ0124, RQ0125]. Ask which visa you are paying for.
+
+**What Schengen changed.** Bulgaria joined fully on 1 January 2025 [RQ0181]. With a residence permit you can visit the other Schengen countries for up to 90 days in any 180 [RQ0063]. It isn't a permit to work there.
+
+**Students:** in December 2024 Bulgaria let Bangladeshi students apply at its embassies in Hanoi and Jakarta, and agreed to take work visa applications at convenient embassies [GO0096, GO0097]. We found nobody who used that for work.
 
 > **Need to know**
-> - Has the VFS centre for Bulgaria opened in Dhaka, and does BMET clear workers for Bulgaria?
+> - Has any Bangladeshi been sent from VFS to the embassy, or the other way round, in 2026?
+
+### What it costs and pays
+
+This part and the next use six videos, May 2025 to October 2026, from three channels. One man made four of them, and he helps a company bring workers [RQ0114]. The only people who tell of their own work visa are newcomers, two days after landing [RQ0123]. It can't show how often things happen. Nobody who wasn't paid speaks, no woman, and nobody who came home.
+
+**What people pay.** In August 2026 people were paying from Tk 8 lakh up to 17, 18 or 20 lakh, the video maker says [RQ0109]. The price grows with each middleman [RQ0110]. For a seasonal visa, agencies take Tk 12 to 14 lakh, another presenter says [RQ0124]. A man who came from Dubai in 2025 paid Tk 8 to 9 lakh in all [RQ0118]. A man with him paid only after the visa came [RQ0121].
+
+**Pay.** The minimum is EUR 620.20 a month before deductions, for full-time work, or EUR 3.74 an hour [RQ0092]. Factory workers normally got EUR 550 to 600 in 2025, for 8 hours a day and 5 days a week, with food and a room from the company [RQ0113, RQ0115]. That comes from the man who helps bring workers. Another presenter also gives EUR 550 to 600, and EUR 800 to 1,000 with a skill [RQ0126]. An offer of EUR 2,000 to 3,000 for ordinary work is a warning sign [RQ0128].
+
+**What is left.** These sums are ours. At the minimum, we guess about EUR 480 reaches you after tax and insurance. India, the visa and the ticket add about Tk 2 lakh to the price (our guess).
+
+- **Goes well:** you paid Tk 16 lakh: Tk 14 lakh, the middle of the range, and the Tk 2 lakh. The company gives food and a room. After EUR 80 of small costs (our guess), EUR 400 is left, about Tk 56,000 [RQ0064]. With one month without pay, you earn it back in about 2 years and 6 months. If you borrowed it all at 24% a year, the most a microcredit NGO may charge [LQ0002], about 3 years and 9 months. If you pay for your own room and food, at EUR 300 (our guess), only about EUR 100 is left. Then it takes over 9 years, and a full loan is never paid.
+- **Goes badly:** you paid Tk 15 lakh for a seasonal visa of six months. Even with full pay, food and a room, you save about Tk 3.4 lakh. You go home about Tk 11.6 lakh short, or about Tk 13.5 lakh with loan interest.
+
+### What goes wrong
+
+**You bought the wrong visa.** People don't know which visa is seasonal, a presenter says, and agencies don't tell them [RQ0124].
+
+**You can't get to India, or can't get a date.** In May 2025 about 17 Bangladeshis had come to one factory. All came from the Middle East, and none from Bangladesh [RQ0119]. The video maker says dates at the visa centres are sold for Tk 20,000 to 50,000 [RQ0107]. Don't buy one. Book on the VFS site, and write to the embassy if you can't.
+
+**The visa can be refused with every paper right.** So don't pay much before it [RQ0111].
+
+**You leave a better job for it.** One newcomer had earned 4,000 to 5,000 dirhams a month in Dubai [RQ0122].
+
+**Leaving the job for Italy or another country.** Don't. Working there on a Bulgarian permit is illegal, and it ends your papers: when you leave the job, your right to stay in Bulgaria ends too. The new 3 months to find another job are only for someone who registers as out of work in Bulgaria [RQ0170].
+
+**What decides it.** We think two things: a year-round visa, not a seasonal one, and a company that really gives food and a room. At Bulgarian pay, the room decides if anything is left. This rests mostly on one man who helps bring workers, so check it with someone who works there.
+
+**Before you pay:**
+
+1. **See the work permit** and ask: how many months, seasonal or not?
+2. **Speak to the company yourself.** Ask the pay before and after tax, the hours, and if food and the room are free. Get it in the contract.
+3. **Find a Bangladeshi who has worked there for a year,** not through the broker. Ask what reaches his bank each month.
+4. **When to pay:** before the visa, only official fees. One newcomer paid only after his visa came [RQ0121]. Try for more: most of the money waits until you have started work, in writing. If they refuse both, don't go.
+
+These four are our own advice.
+
+### Help and contacts
+
+**The company drops you.** A new law of 1 December 2026 gives you time, if you are quick. It took effect on 5 December, a law firm says [RQ0101]. It is so new that we don't know how offices apply it.
+
+- **Within 7 working days** after the job ends, register at the Employment Agency (Агенция по заетостта) [RQ0170].
+- **Within 3 days of that,** tell the Migration Directorate, or the Migration office at the regional police [RQ0170, RQ0175]. If you don't, you can lose your right to stay [RQ0173]. Keep proof of both.
+- **You have 3 months without work,** counted together over the whole life of your permit, not 3 months each time. It is 6 months if you have held the permit for more than two years [RQ0169].
+- **You were badly exploited:** if an authority finds that your working conditions were especially exploitative, you get 3 more months [RQ0171]. So complain to the Labour Inspectorate early.
+- **You find a new employer in that time:** if you start work with him, you may stay until the new permit is decided [RQ0172].
+- **You want to change employer:** only after 6 months with the first one, or earlier if the Labour Inspectorate has found that he broke labour law [RQ0174]. Don't resign before the new route is clear [RQ0099].
+- **Your job ended before 5 December:** the old rule may apply, and your right to stay may have ended that day [RQ0098]. See a lawyer now.
+- **Seasonal workers** aren't covered by these rules [RQ0100]. See a lawyer before your visa ends.
+
+**Not paid, or too many hours:** the General Labour Inspectorate, 0700 17 670, or a complaint form on gli.government.bg [RQ0103].
+
+**In danger, locked in, or your passport is taken:** get to a safe place, then call 112, free [RQ0130]. Then the Bangladesh Embassy in Bucharest, Romania, which also covers Bulgaria [OD0185]: consular service +40 753 385 877, office +40 374 469 050, mission.bucharest@mofa.gov.bd [OD0187, OD0186].
+
+**Bulgaria's embassy in New Delhi:** 16/17 Chandragupta Marg, Chanakyapuri, New Delhi 110021 [OD0184]. Phone +91 966 776 5100, consular.delhi@mfa.bg. Its own page still gives visa hours, Monday to Thursday, 10:00 to 15:00, by email appointment [OD0183]. The page is undated and VFS now takes the papers, so ask first.
+
+**From Bangladesh:** 16135, free [SQ0078].
+
+> **Need to know**
+> - How much of EUR 620.20 reaches a worker's bank after tax and insurance?
+> - What is the most an agency in Bangladesh may charge for Bulgaria?
+> - Which office of the Employment Agency does a foreign worker go to, and with which papers?
+> - Has any Bangladeshi used the new 3 months to find another job?
 
 ## Romania
 
-### Is it open, and how people go
+### If your papers have ended
 
-Romania's government offers a free summer course in Romanian language and culture; in 2026 applications went by email to ro.summercourses@edu.gov.ro and international@edu.gov.ro by 15 May, notified through Romania's embassy in New Delhi [GO0185, GO0186]. Romania's embassy in New Delhi normally receives Bangladeshis' visa applications; since December 2025 student and family reunification visa files can also be handed in at Romania's missions in Kuala Lumpur, Hanoi and Bangkok [OD0188]. The Bangladesh Embassy in Bucharest is at Strada Dr. Burgehlea nr. 5, Sector 2, Bucharest 030167; office +40 374 469 050, consular service +40 753 385 877, email mission.bucharest@mofa.gov.bd [OD0187, OD0186].
+There is one way back, and it closes on **31 December 2026** [RQ0029, RQ0131]. It is only for people who:
+
+- came on a work visa or had a residence permit for work, and it ended [RQ0146];
+- have no return decision (an order to leave) against them [RQ0029], and no alert in the Schengen system [RQ0031];
+- **and** gave their address at an immigration office by 27 June 2026 [RQ0030, RQ0132].
+
+It isn't for people who came on a student or visit visa [RQ0146], or who crossed the border illegally [RQ0185].
+
+**You gave your address in time:**
+
+- **A new employer, or his agency, must send the request** on workinromania.gov.ro. You can't send it yourself [RQ0142]. Ask him today for the date and proof that it was sent. He must be on the list "R.A.S.": look him up on the same site, under "Registre". The job must be on the shortage list: look under "Ocupații deficitare" [RQ0184]. The site was closed for these requests from mid-September, but is open again since 11 November [RQ0005, RQ0006]. So "the site is closed" is no reason to wait.
+- **Have ready:** your passport (if it has ended, proof that you asked the Embassy for a new one) [RQ0143], the paper you got when you gave your address [RQ0140], your new contract, your police certificate [RQ0147], and proof that the fees are paid [RQ0144]. The immigration office's page gives 265 lei for the card, and EUR 120 as a consular fee for a first work permit [RQ0152, RQ0153]. Ask if you must pay both.
+- **Don't start work yet.** Your start date is set only after the new permit is given [RQ0145].
+- **In Bucharest,** the immigration office takes papers at Grand Arena Mall, Bulevardul Metalurgiei 12-18, Sector 4, on working days from 08:30 to 14:30. For work questions: +40 21 303 7080, extension 36106, or dimb.igi@mai.gov.ro [RQ0155, RQ0157, RQ0156, RQ0186].
+
+**You missed June, or you aren't sure:**
+
+- **We found no second chance.** The immigration office closed that step [RQ0133]. 231 Bangladeshis had come in time [RQ0134]. Don't pay anyone who says he can still put you on the list.
+- **Don't walk into an immigration office unchecked.** First ask a lawyer or the Bangladesh Embassy to find out if there is a return decision against you. The Embassy's consular service: +40 753 385 877 [OD0186]. A Romanian legal aid group said in May 2026 that some people learned of theirs only at the desk. They were held, their phones were taken, and they left on the first plane [RQ0137, RQ0138]. The office says it rules out that people don't know [RQ0139]. A lawyer can check with your written authority, but it costs a lot [RQ0141].
+- In June the office said people with no return decision who came to declare their address wouldn't be sent back [RQ0135]. We found no such promise for people who come now.
+- **If you go home,** a return decision can come with a ban on coming back [RQ0158]. After up to a year without papers it is usually 6 months to 1 year, and longer stays bring longer bans [RQ0183, RQ0159]. If you don't leave by the date in the decision, one year is added [RQ0160].
+- Staying and working without papers can end in being taken out under escort: 554 foreigners were, from January to November 2026 [RQ0136].
 
 > **Need to know**
-> - Where do Bangladeshis now lodge Romanian work visas (only New Delhi, or also Kuala Lumpur, Hanoi or Bangkok), and how long is the wait for an appointment?
+> - Will Romania give more time after 31 December, or take people who missed June? We found nothing on 17 December 2026.
+> - Has any Bangladeshi got a new permit this way yet?
+
+### Is it open, and how people go
+
+**Open again, but only just.** A new law started on 27 April 2026 [RQ0032]. In mid-September the government's website stopped taking requests for ordinary jobs, after a court suspended the list of allowed jobs [RQ0005]. On 11 November the labour minister said it works again [RQ0006]. Three days later a Bangladeshi video maker in Bucharest said no permit had started yet, though agencies were already taking files and money [RQ0075].
+
+Bangladesh cleared 9,863 people for Romania in 2023, 1,155 in 2025, and 1,376 from 1 January to 16 December 2026 [RQ0058]. A clearance is permission to leave. It doesn't show who flew or who found the job.
+
+**The visa for ordinary work is the D/AM2:**
+
+1. **The employer offers a job from the shortage list.** He must be in the government's register of employers [RQ0002].
+2. **A licensed agency in Romania, or a licensed employer, sends the request** on workinromania.gov.ro. You can't send it yourself [RQ0003].
+3. **You go in person to the embassy** and give fingerprints [RQ0004]. Bring a police certificate, translated and legalised, and travel health insurance of at least EUR 30,000 [RQ0164, RQ0163]. You may also have to show money equal to the minimum pay for 90 days, about 12,975 lei or Tk 3.7 lakh [RQ0165, RQ0035].
+4. **You pay the visa fee, EUR 300** [RQ0011].
+5. **After you land, ask the immigration office for the residence permit.** The visa lasts 90 days [RQ0014]. Hand in the papers at least 30 days before it ends [RQ0154]. The permit follows your contract, for at most 2 years at a time [RQ0017].
+
+**Where the embassy is.** Romania has no visa office in Dhaka [RQ0041]. A presenter said in December 2026 that work visas and the interview are in New Delhi [RQ0078]. One man whose company refused him at the airport in Romania also had his interview in India [RQ0166]. So you need an Indian visa. For student and family visas, the papers can also go to Kuala Lumpur, Hanoi or Bangkok [OD0188].
+
+**Was your permit asked for before 27 April 2026?** The old rules still apply [RQ0012]. You must ask for the visa within 180 days of the day the employer got the permit [RQ0013]. Find out that date now.
+
+**What Schengen changed.** Romania joined fully on 1 January 2025 [RQ0181]. With a residence permit you can visit the other member countries for up to 90 days in any 180 [RQ0063]. With only the 90-day work visa, ask the immigration office before you travel. Neither lets you work there: your papers are for an employer in Romania [RQ0019].
+
+**Free summer course** in Romanian language and culture: in 2026 people applied by 15 May, by email to ro.summercourses@edu.gov.ro and international@edu.gov.ro [GO0185]. The notice came through Romania's embassy in New Delhi [GO0186].
+
+> **Need to know**
+> - Has any Bangladeshi got a D/AM2 visa from a request sent after 11 November 2026?
+> - How long is the wait for a date at the embassy in New Delhi? Its own website didn't open for us.
+
+### What it costs and pays
+
+This part and the next use eight videos, April 2025 to December 2026, and one news investigation. Five people tell of their own lives. It can't show how often things happen. No woman speaks, and nobody who came under the new law.
+
+**What people pay.** Brokers were asking for Tk 10 to 16 lakh in December 2026, a presenter says [RQ0077]. A man who landed in July 2024 paid over EUR 10,000, about Tk 14 lakh. EUR 8,000 went to the agency in Bangladesh, and EUR 700 to 800 to the trip to India [RQ0048, RQ0064].
+
+**What the law allows.** A Romanian agency may take no fee and no deposit from you [RQ0008]. An agency in Bangladesh may take only what Bangladesh's law allows [RQ0009]. The ministry's limit was Tk 1.65 lakh on the government route in 2020, and Tk 4.22 lakh in one agency's permit in 2022 [RQ0045, RQ0046]. We found no newer limit. The visa, the journey and your housing are your own cost, unless the job offer says otherwise [RQ0010].
+
+**How long it takes.** One man handed in his papers in 2024 and got the visa in September 2026, on a 2025 permit [RQ0080, RQ0079, RQ0167]. His agency stood beside him when he told it.
+
+**Pay.** The minimum is 4,325 lei a month for a 40-hour week. About 2,699 lei (Tk 77,000) reaches you [RQ0035, RQ0036]. That is at Tk 28.39 to a leu, the rate in April 2026 [RQ0062]. Agencies often tell you the pay before tax [RQ0055]. A bed in a flat shared by three costs about 700 lei, and food at least 700 (May 2026) [RQ0072, RQ0073].
+
+**Food delivery (2025).** With an agency, 10 to 12 hours a day, 22 days a month, for 2,500 to 3,500 lei with room and food [RQ0083]. Some men ride on their own account. A permit for a job with one employer doesn't cover that. The only second job the law allows is a part-time contract with another employer, up to 4 hours a day [RQ0020]. Other work is illegal and can cost you your papers.
+
+**What is left.** These sums are ours. They start from Tk 15 lakh: Tk 13 lakh to the broker, and about Tk 2 lakh for India, the visa and the ticket (the ticket is a guess). The permit card adds about Tk 24,000 each time [RQ0152, RQ0153].
+
+- **Goes well:** the job is real and pays the minimum. After room, food and 250 lei of small costs (our guess), about 1,050 lei is left, Tk 30,000. With the permit card and one month without pay, it takes about 4 and a half years to earn the money back. A permit lasts at most 2 years, so it must be renewed twice. With a free room it takes about 2 years and 8 months. If you borrowed it all at 24% a year, the most a microcredit NGO may charge [LQ0002], the interest alone is Tk 30,000 a month. Without a free room you never finish paying. With one it takes over 4 years.
+- **Goes badly:** there is no job. Three months of room and food cost about Tk 1.4 lakh, and interest is Tk 90,000. Then your right to stay ends, and you owe about Tk 17 lakh, and the ticket home if nobody pays it.
+
+### What goes wrong
+
+**The company doesn't want you.** One man had the visa and the clearance, and had paid in full [RQ0065, RQ0069]. At the airport in Romania, officers asked his company. It said it had no job for him. Nine Bangladeshis had landed together. They were held for a day and flown home [RQ0067, RQ0068]. His agency said that about 22 Bangladeshis had run from that company to Italy before [RQ0066]. He told this in September 2025.
+
+**The company isn't there.** The man who paid over EUR 10,000 found no sign of it when he landed [RQ0049]. It had one employee [RQ0054]. He was sent to a cement factory, told to work over 12 hours a day, and asked for his passport [RQ0050]. He refused to give it up and asked the immigration office for help, but says he got little [RQ0168]. The agency in Bangladesh said its job ended when he landed [RQ0053].
+
+**Leaving the job for Italy or another country.** Don't. It ends your papers. Your right to stay in Romania rests on your job there. When the job ends, it lasts at most 90 days more [RQ0024]. Your papers give you no right to work anywhere else [RQ0019], so you would have no legal status in either country. Your employer must report you after more than 3 working days away [RQ0028], and you can be sent back and banned [RQ0158]. The man above left within two weeks. In February 2026 he was in Rome, working without a contract [RQ0052]. Those who come after you can pay for it too, as the nine men did.
+
+**What decides it.** We think it is a company that knows your name and is waiting for you. Next is the loan: at the minimum pay, a full loan may never be paid back. This rests on two men's stories, one man's living costs and our sum.
+
+**Before you pay:**
+
+1. **Look up two names yourself, free.** Ask for the exact name of the company you will work for and of the licensed agency in Romania, and each one's number (CUI). Open workinromania.gov.ro and choose "Registre". Open the right list, type the name or number in the box "Caută după denumire sau CUI", and press "Caută".
+   - The **company** must be in "R.A.S.", the list of registered employers: 706 firms on 17 December 2026 [RQ0002, RQ0161].
+   - The **agency** must be in "R.A.P.S.", the list of licensed agencies: 88 firms. It also gives most agencies' email [RQ0007].
+   - If they say there is no agency, the company must also be in "R.A.A." [RQ0151]. Only 9 firms were there [RQ0162].
+   - If a name is missing, don't pay. If it is there, that still doesn't prove they have a job for you. A cheat can use a real name [RQ0076].
+2. **Write to the agency's email in that list.** Ask if they know your broker and have a job for you.
+3. **Ask for the contract in a language you read.** It should show pay before and after tax, hours, room, and who pays for the visa and ticket.
+4. **When to pay:** before the visa, only official fees. Agree in writing that most of the money waits until you have started work. If they refuse, don't go.
+5. **No deposit.** One travel agency says you must leave it Tk 2 lakh as security [RQ0081]. We found no such duty in the law.
+6. **Before you fly, speak to the company yourself** [RQ0070]. Ask who meets you, and ask for an email that says they expect you.
+
+Points 2 to 4 are our own advice.
+
+### Help and contacts
+
+**Your papers have already ended?** The last day is 31 December 2026 (see If your papers have ended).
+
+**The company drops you, or there is no job:**
+
+- **You have at most 90 days** from the day the end of your job is registered [RQ0024, RQ0025]. If the job never began, count from your visa: look at its last day today.
+- **In the first week,** write to the agency and the employer, and tell the Embassy.
+- **You came under the new law, through an agency:** within the 90 days the agency must try to show you at least two other jobs [RQ0026]. In your first two years you can change only through it [RQ0023]. If nothing is found, the agency or the licensed employer must pay your way home [RQ0027]. If you refuse a job without a good reason, it tells the immigration office [RQ0150].
+- **You got your permit under the old law** (most people there today): you can move to a new employer without that agency. The new employer sends the request [RQ0148, RQ0149, RQ0142]. We didn't find that anyone must pay your ticket home.
+- **You want to leave a bad employer:** you must wait 6 months, unless he seriously breaks the contract [RQ0021, RQ0022]. Get advice and proof first. Don't just stop going: he must report you [RQ0028].
+- **Complain about wages early.** After the 90 days you may have to leave before the case is settled [RQ0044].
+
+**Not paid, or too many hours:** write to the Labour Inspectorate office of your county. Phones and emails are on inspectiamuncii.ro, under "Contact" [RQ0040]. Pay must go to your own bank account [RQ0034]. Keep the statements, the contract and a list of your hours. Rent to the employer can't be over a quarter of your net pay [RQ0033].
+
+**In danger, locked in, or your passport is taken:** get to a safe place, then call 112, free [RQ0130]. The anti-trafficking agency is on 0800 800 678, free in Romania, or +40 21 313 3100 from abroad [RQ0037, RQ0038].
+
+**Bangladesh Embassy in Bucharest:** Strada Dr. Burghelea nr. 5, Sector 2, Bucharest 030167. Office +40 374 469 050, consular service +40 753 385 877, mission.bucharest@mofa.gov.bd [OD0187, OD0186].
+
+**From Bangladesh:** 16135, free [SQ0078].
+
+> **Need to know**
+> - What is the most an agency in Bangladesh may charge for Romania now?
+> - Who pays for the residence permit, and did its fee change with the new law?
+> - Has an agency given any Bangladeshi two new job offers, or a ticket home, under the new law?
+
+## Serbia
+
+### Is it open, and how people go
+
+**Partly, and it can stop at any time.** Serbia isn't in the European Union.
+
+- **Bangladesh's side.** On 4 November 2026 the expatriates' welfare ministry told BMET, the government office that clears workers to leave, to clear nobody for Serbia without its approval [BQ0004]. People are still being cleared: 1,870 from 5 November to 16 December, after the order [BQ0120]. The total for 2026 is 5,247, against 3,648 in 2025 [BQ0001]. A clearance doesn't show who flew, who was let in or who found the job.
+- **A visa alone isn't enough.** In September 2026 several hundred people with Serbian visas couldn't leave, because BMET gave no clearance. They had spent Tk 10 to 12 lakh [BQ0005]. Agency owners said the visas could be cancelled, and that getting the money back was uncertain [BQ0006].
+- **Serbia's side.** One video maker said on 10 December 2026 that Serbia is sending people back from the airport, both newcomers and people returning from leave [BQ0007]. He says most had a fake company, or one that doesn't answer when the officers call [BQ0121, BQ0008]. He says some residence cards are being cancelled too [BQ0009]. He is the only one we found who says this. There is no official word and no news report.
+- **A visa doesn't promise entry.** By law, border police can refuse you, for example if you have no health insurance or they doubt the purpose of your stay [BQ0122, BQ0123]. They must give the reasons in writing, and you can appeal [BQ0124, BQ0125].
+- **If you live in Serbia and plan to come home on leave,** first ask your company in writing if your permit is valid, and if it will answer the border police. This is our own advice.
+- **Forged visas.** In November 2026 police in Chattogram found 5,000 forged Serbian visas with one man [BQ0060]. His ring offered Serbia for Tk 6 lakh and took the money first. The forgery came out at the airport [BQ0059]. BMET's online visa check doesn't cover Serbia [BQ0058].
+
+**The steps in Serbian law.** You enter on a work visa, visa D, which lasts 90 to 180 days [BQ0012]. After you arrive, and before that visa ends, you or your company must apply online for the "single permit" to live and work [BQ0013, BQ0014]. If you apply in time, you may stay and work until the decision [BQ0015]. The permit lasts up to three years and can be renewed [BQ0016].
+
+> **Need to know**
+> - Is Serbia turning people back at Belgrade airport now, how many, and why?
+> - Must you hand in the passport yourself? The Serbian embassy in New Delhi takes passports on working days except Friday, 11 am to 1 pm, with printed copies of the online application [BQ0140]. It doesn't say who may bring them.
+> - What is the most an agency may lawfully charge for Serbia?
+
+### What it costs and pays
+
+This part comes from nine videos, 2025 to December 2026. Six men living in Serbia speak, on three channels. No woman who works there speaks, nor anyone who came home. Only 10 of the 5,247 people cleared in 2026 were women [BQ0003]. It can't show how often things happen.
+
+**What people pay:** Tk 12 to 13 lakh in April 2026 [BQ0029], and Tk 14 to 15 lakh in December [BQ0010]. One man's agent took EUR 300 more after he landed, for giving him work [BQ0030]. The visa itself costs EUR 52 [BQ0141].
+
+**Who you really work for.** Two men who make videos there say 97% or 99% of these jobs are with a supply company [BQ0025, BQ0026]. It hires you, sends you to a factory, kitchen or building site, and takes the pay first.
+
+**Pay and hours:**
+
+- **The basic:** EUR 550 to 600 a month for 8 hours a day, 5 days a week, says one man (August 2026) [BQ0032]. He says the supply company mostly keeps the money for extra hours and Saturdays [BQ0033, BQ0034]. Where it does pay for them, people get EUR 700 to 900 [BQ0136].
+- **Restaurant helper, Belgrade (2025):** 8 to 10 hours a day [BQ0038]. The restaurant pays EUR 1,200 for him. He gets EUR 550. The rest goes on his room, food, travel and tax, and to the company [BQ0035, BQ0036, BQ0037, BQ0133]. He says these companies pay late [BQ0134].
+- **Warehouse of a Chinese factory (2025):** 400 dinars an hour, about EUR 3.40 at our own rate of 117 dinars to a euro. The shift is from 8 am to 8.30 pm [BQ0041, BQ0042]. At 12 paid hours for 26 days that is about EUR 1,070 a month (our sum). The man who filmed there says this factory has the longest hours and pays a little better than others [BQ0137].
+
+**Rooms.** One visitor saw 10 to 12 men in a room in 2025, with one bathroom [BQ0043].
+
+**How long to earn it back?** These sums are ours, at EUR 1 = Tk 139.6 [BQ0063].
+
+- **Goes well: about 1 year 8 months.** You pay Tk 13 lakh and wait one month for work [BQ0039]. You get EUR 550 every month, with room and food. You spend EUR 50 (our guess), and Tk 69,800 is left. If you borrowed it all at 24% a year, the most a microcredit NGO may charge [BQ0062], it takes about 2 years 2 months. This needs full pay every month and a permit that lasts that long.
+- **Goes badly: never.** You pay Tk 15 lakh and EUR 300 for work. You wait three months [BQ0028], and buy food at EUR 100 a month (our guess). With interest you owe about Tk 16.8 lakh. Then you are paid every second month [BQ0027]. About Tk 24,000 a month is left, but the interest is about Tk 33,600. The debt grows.
+
+### What goes wrong
+
+- **No work, or no pay.** Many have work one month and none the next, or lose a month's pay, says a man who runs a page for Bangladeshis there [BQ0027].
+- **A name on paper.** More than 40 Bangladeshis came to a Chinese tyre factory in June 2025 [BQ0045]. Their contracts named a middleman company [BQ0047]. Rights groups say they got less than the legal minimum, about USD 660 a month, and that the employer held their passports for months [BQ0046, BQ0048]. With legal help some got their unpaid wages, and all got their passports back [BQ0049].
+- **"Body contract".** Some agencies say openly that they will only take you to Serbia, with no work [BQ0044]. Don't go. Your right to stay rests on a job. Going on to Italy without a visa is illegal, and people die on the way (see "Irregular routes, and where an irregular stay ends" in the Italy guide).
+
+**What decides it.** We think it is the supply company: whether it has work every month, pays you, and applies for your permit in time. This is our own view, from a few men and one report. It is why a real visa proves little.
+
+**Before you pay:**
+
+1. Call 16135 [BQ0056]. Ask if the ministry has approved this agency and this company for Serbia. People in the trade say to pay nothing until the job letter, the approval and the clearance are all confirmed [BQ0061].
+2. Ask for the contract. Is the company on it a supply company? Who pays you, for which hours? What do you get in a month with no work? Who pays for the room and food? What does the workplace make, and does it handle explosives or chemicals?
+3. Speak to someone working for that company now. Find him yourself. Ask if he was paid every month, and for Saturdays.
+4. Get in writing who meets you at the airport, and carry that person's number and your health insurance paper.
+5. Agree in writing that most of the money waits until you are working and the permit has been applied for. If they refuse, don't go. Never borrow the whole price.
+
+Points 2 to 5 are our own advice.
+
+### Help and contacts
+
+**If you are already there:**
+
+- **Look at the date your visa ends, today.** The permit must be asked for before it. If the company does nothing, the law lets you apply yourself [BQ0013, BQ0014]. You need a contract for it, so see a lawyer weeks before that date. After it, we found no lawful way to start again from inside Serbia.
+- **The company drops you, and you have the permit.** You have 30 days from the end of your contract to sign a new one [BQ0017]. You can ask to change employer yourself, online. The employment service answers within 10 days of a complete request [BQ0018, BQ0019], so ask in the first two weeks. Don't start the new job before it agrees [BQ0020]. If it refuses, you can appeal [BQ0126].
+- **The company drops you, and you have only the visa.** This is the weakest place to be. You can't change employer while on the work visa, a labour ministry official said in May 2026, as a Serbian news site reports it. If you don't get the permit, the employer must arrange and pay for your way home, it says [BQ0127, BQ0128]. Ask the company for this in writing. See a lawyer, and don't work for someone else meanwhile.
+- **"You must stay six months first."** One worker says a supply company must let you go after six or seven months [BQ0040]. His own contract with it was for six months [BQ0135]. The two laws we read set no such wait. Read your own contract.
+- **After 30 days with no contract,** you can lose the right to stay. You can be given at most 30 days to leave, and be banned from coming back [BQ0021]. An appeal must go in within 15 days, in Serbian, with a fee [BQ0022, BQ0129]. It doesn't stop an order to leave [BQ0119].
+- **You aren't paid.** Keep your contract, every payment and a list of your days and hours. Even an employer who used you without papers must pay you all he owes [BQ0024]. The law then presumes at least three months of work, unless the opposite is shown [BQ0132]. Complain to the labour inspection: +381 11 303 8677, working days 7.30 am to 3.30 pm [BQ0130], or 0800 300 307 in Serbia for work without papers [BQ0131]. Give the company's exact name and address. If your own papers aren't in order, ask a lawyer or ASTRA first.
+- **Your passport is held, you are threatened or forced to work.** Get to a safe place first. Then call ASTRA, which helps exploited people: +381 11 785 0000, or 0800 101 201 free in Serbia, Monday to Friday, 9 am to 5 pm, or write to sos@astra.rs [BQ0050, BQ0051]. At other times, go to the police. A person thought to be trafficked can be allowed to stay 90 days [BQ0052].
+- **If you were in Barič on 12 December 2026.** Explosions at an explosives factory there, near Belgrade, killed a Bangladeshi and hurt others [BQ0138]. Serbia's ombudsman says some of the foreign workers now have no travel papers [BQ0139]. If your passport is lost, tell the embassy in Rome now. Ask for an interpreter, and don't sign a paper you can't read.
+
+**Bangladesh Embassy in Rome** also covers Serbia [BQ0053]: +39 06 808 3595, emergencies +39 3511 766 537 [BQ0054, BQ0055].
+
+> **Need to know**
+> - Does the labour inspection answer in English, and can a complaint put your stay at risk?
+> - Has anyone whose company never applied got a permit through a new employer?
+
+We read the law in Serbian on a law publisher's page. Newer changes may be missing, so ask a lawyer.
+
+## North Macedonia
+
+### Is it open, and how people go
+
+**Yes, but the year's places can run out.** North Macedonia isn't in the European Union. Bangladesh cleared 1,711 people for it from 1 January to 16 December 2026, against 967 in 2025 [BQ0064]. A clearance doesn't show who flew or who found the job. More than half had a job name that doesn't say the work: "casual worker", "worker" or "general labour" [BQ0065]. It isn't on the lists we saw of 12 countries that need the ministry's approval [BQ0004, BQ0101, BQ0113, BQ0114].
+
+**How it works.** The company asks for you. The Employment Agency checks the quota and gives its opinion, and the interior ministry decides [BQ0068]. The quota for all foreigners was 10,000 permits in 2026 [BQ0067]. It counts renewals too [BQ0144]. One news site says it was raised to 13,000 during the year [BQ0143]. By 19 August the agency had given 1,837 opinions on Bangladeshis [BQ0066]. In November a man who used to work there, and has since left, said the quota was finished, so people with a work permit couldn't get the approval they need for a visa [BQ0089, BQ0091]. We couldn't confirm it. Bangladesh still cleared 156 people from 5 November to 16 December [BQ0145]. Before you pay, ask in which year's quota you are.
+
+**The visa** goes through the embassy in New Delhi, which also covers Bangladesh [BQ0069, BQ0071]. One video maker says you don't have to go there: the agency can hand in your papers [BQ0071]. A man who went says it can also be by interview in India [BQ0148]. If the agency does it, you may never see what was handed in. Ask for a copy of every page.
+
+**Fake permits nearly closed this road.** In October 2025 the ambassador said Bangladeshis had been given no work permits for two months, and that visas might stop altogether [BQ0069]. Bangladesh still cleared 128 people in September and 178 in October [BQ0142]. Unnamed diplomats said about 90% of the permits Bangladeshis showed were fake [BQ0070].
+
+**The journey.** One man's permit took three and a half to four months, and his visa a month and a half more [BQ0081, BQ0082]. When he flew in February 2026, he was asked in Dhaka for a confirmed return ticket [BQ0083]. In Skopje the police kept his group at the airport until the company owner came [BQ0084]. Another man says his group got out on its papers alone, in under an hour [BQ0147]. Carry the company's address and a phone number that someone answers.
+
+> **Need to know**
+> - Is the 2026 quota finished, and when do places for 2027 open?
+> - When does the embassy in New Delhi ask for an interview instead of taking the papers from the agency?
+> - How can you check a permit yourself?
+> - How long does the first permit last?
+
+### What it costs and pays
+
+This comes from five videos, 2026. Two men tell of their own work or journey. The other speakers are video makers. Nobody who found no work speaks, and no woman.
+
+- **Cost.** The man who flew in February 2026 paid Tk 11 to 11.5 lakh, and spent Tk 12 to 12.5 lakh in all [BQ0079, BQ0080]. By August many agencies asked Tk 12 lakh. The year before it was Tk 7 to 8 lakh [BQ0072, BQ0073].
+- **Pay and hours.** One man got EUR 390 a month for seven hours a day, at a big company that also paid for his room and food [BQ0086, BQ0087, BQ0088]. The legal minimum in hand has been 26,046 denars a month since March 2026, about EUR 424 (our sum) [BQ0146]. The EUR 580 that a video maker gives is before tax [BQ0077]. So a contract for full-time work that leaves you less than 26,046 denars is below the legal minimum.
+- **The work** is mostly building work, through a third party [BQ0074]. You must show that you have done it before [BQ0075].
+- **Food and room.** Food costs EUR 100 to 150 a month in Skopje [BQ0092]. A supply company usually gives the room or the food, not both [BQ0078].
+
+**How long to earn it back?** These sums are ours, at EUR 1 = Tk 139.6 [BQ0063].
+
+- **Goes well: about 2 years 3 months.** You spend Tk 12.5 lakh and wait one month for work (our guess). You get EUR 390 every month with room and food, and spend EUR 40 (our guess). About Tk 48,900 is left. If you borrowed it all at 24% a year [BQ0062], it takes about 3 years 3 months.
+- **Goes badly: never.** You wait three months for work, with food at EUR 125 a month. You then owe about Tk 13.8 lakh. After that you have work only half the time, at the same pay, and buy your own food. About Tk 9,800 a month is left, but the interest is about Tk 27,600.
+
+### What goes wrong
+
+Not everyone gets work, says the video maker who still tells people to come [BQ0076]. The man who earned EUR 390 had left for Italy by May 2026 [BQ0086, BQ0091]. Going on like that without a visa is illegal, and people die on the way (see "Irregular routes, and where an irregular stay ends" in the Italy guide).
+
+**What decides it.** We think it is a building trade you can prove, and a company that pays for both room and food. The pay is too low to carry a big loan. This is our own view, from two men and a sum.
+
+**Before you pay:**
+
+1. Ask for the permit, the approval and the contract, with the company's name and address. Phone the company yourself.
+2. Speak to a Bangladeshi who works there now. Ask how many days he worked last month, and what reached his hand.
+3. Pay nothing large for a "work permit" alone. It isn't a visa, and most of those shown in 2025 were said to be fake [BQ0070].
+4. Agree in writing on a date when you get your money back if there is no visa, and that most of the money waits until you are working. If they refuse, don't go.
+
+This is our own advice. For questions, call 16135 [BQ0056].
+
+### Help and contacts
+
+**If you are already there and have no work,** look at the end date on your visa or card today, and see a lawyer before it. Don't start a new job until you know the permit allows it. We haven't read North Macedonia's law on this. From abroad, the Bangladesh ministry's hotline is +880 9610102030 [BQ0057].
+
+> **Need to know**
+> - What happens to your permit if the company drops you, and how many days do you have?
+> - Which Bangladesh embassy covers North Macedonia?
+> - Which helpline there takes calls about unpaid work or a held passport?
+
+## Croatia
+
+### Is it open, and how people go
+
+**In practice, no. Don't pay anyone for Croatia now.** Bangladesh cleared 3,937 people for Croatia in 2024. In 2025 it was 482, nearly all of them by March. From 1 January to 16 December 2026 it was one person [BQ0093, BQ0094].
+
+**Why.** Croatian news said in January 2025 that of 12,400 Bangladeshis given a visa and work permit in one year, 8,000 never arrived [BQ0149]. It said Croatia had in practice stopped giving them permits and visas [BQ0150]. We found no official notice, and no news that this has ended. Employers have become unwilling too, The Business Standard wrote in June 2026 [BQ0100].
+
+**Videos still sell it.** One from April 2026 says Croatia has 200,000 places and a large share for Bangladeshis [BQ0099]. The clearances show nothing like that. In November 2026 another said it is opening slowly, because two or three people he knows of have permits. Even he says they are stuck at BMET, and that nobody should file papers now [BQ0097, BQ0098].
+
+**If someone offers you Croatia:** ask for the name of one person who got a BMET clearance for it this year. Then call 16135 [BQ0056]. One newspaper's list of the 12 countries that need the ministry's approval has Croatia on it [BQ0101]. Others don't [BQ0004, BQ0114].
+
+### Help and contacts
+
+**If you are already there and lose your job,** you don't lose your permit at once. The law has given you time since 4 June 2026:
+
+- **Within five days of your last day,** tell the Croatian Employment Service (HZZ) [BQ0154]. If you don't, or you refuse the work it offers, it tells the police [BQ0156], and you can lose the permit.
+- **How long you may be without work.** Up to three months if your permit is for less than two years, and up to six if it is for longer [BQ0152, BQ0153]. The law doesn't say which holds for exactly two years, so count on three. All your gaps on one permit are added together. After that time the permit ends [BQ0157].
+- **You weren't paid, or were badly used?** You can get three months more, but you must prove it [BQ0155]. Keep your contract, payments and a list of your hours.
+- **Changing employer.** On your first permit from abroad, you can change after six months of work, or sooner if you weren't paid [BQ0158, BQ0159]. The new employer must tell the police within three days of signing [BQ0160]. Start only when the employment service has agreed [BQ0161].
+
+See a lawyer early. We read the law in Croatian, and a seasonal permit may have other rules.
+
+**The Bangladesh Embassy in The Hague** covers Croatia [BQ0151].
+
+> **Need to know**
+> - Has Croatia said officially that it stopped visas for Bangladeshis, and until when?
+> - Are people already there getting their permits renewed?
+
+## Bosnia and Herzegovina
+
+### Is it open, and how people go
+
+**No, not now. Don't pay anyone for Bosnia.** In November 2026 its embassy in New Delhi, which also covers Bangladesh, stopped signing work visas for Bangladeshis [BQ0162]. The stop lasts until at least 6 January 2027 [BQ0163, BQ0167]. It doesn't end by itself on that day: the embassy says it goes on through 2027 unless Bosnian offices begin to report how many places are taken [BQ0164]. No new interview dates will open in the coming months [BQ0166]. All this is from news that quotes the embassy. We found no page of Bosnia's government about it.
+
+**A real work permit doesn't help now.** Offices in Bosnia went on giving permits after the year's limit was passed [BQ0165]. Without the visa you can't go in.
+
+Bangladesh cleared 281 people for Bosnia from 1 January to 16 December 2026 [BQ0107]. Most (184) were cleared as "casual worker", which doesn't say the work [BQ0108]. One newspaper's list of the 12 countries that need the ministry's approval has Bosnia on it [BQ0113].
+
+**If you have already paid,** ask to see the visa, not the permit. Ask in writing for your money back if there is no visa by a date you both sign. Keep every receipt. For advice call 16135 [BQ0056].
+
+**An agency may offer to send you through Qatar or Saudi Arabia instead,** to ask for the visa there. One agency owner did this before the stop [BQ0110]. The stop is for workers from Bangladesh, and we don't know if another Bosnian embassy would take you. Don't buy a Gulf visa for this. You pay twice, and you can be left there in debt, without lawful work.
+
+**What it paid before the stop,** in that seller's words: EUR 400 to 600 a month, and EUR 800 for a welder [BQ0112]. He gave no hours. We found nobody who works there and tells about it.
+
+> **Need to know**
+> - Has Bosnia started giving visas again after 6 January 2027?
+> - Does the job last all year, and who pays for the room and food?
+
+## Slovenia
+
+### Is it open, and how people go
+
+**Yes, for a few.** Bangladesh cleared 402 people for Slovenia from 1 January to 16 December 2026, against 247 in 2025 [BQ0103]. Building workers (63) and welders (60) were among the biggest named trades [BQ0104]. A clearance doesn't show who flew or who found the job. Employers there are becoming unwilling to hire Bangladeshis, because many leave [BQ0100].
+
+**How it works.** The Slovenian embassy is in New Delhi. It asks the employer to file the permit request in Slovenia [BQ0168]. You must have the first residence permit before you enter [BQ0169]. If you need a long-stay visa (D), you must hand in the request yourself, and it costs EUR 77 [BQ0170, BQ0171]. Asking for a first permit at the embassy costs EUR 102 [BQ0172].
+
+**What people ask for it.** One video maker says it costs Tk 13 to 14 lakh, and that the visa itself is a small part of that [BQ0105, BQ0106]. We found nobody who works in Slovenia and tells about it.
+
+**"Go on a tourist visa and find work"** is a trap. You may not work on it, and you can be sent home.
+
+The Bangladesh Embassy in Vienna also covers Slovenia [OD0180].
+
+> **Need to know**
+> - Must you travel to New Delhi for the permit card?
+> - What do Bangladeshi welders and building workers really earn there, for which hours?
+
+## Kosovo, Albania and Montenegro
+
+### Is it open, and how people go
+
+**Almost nobody goes now.** From 1 January to 16 December 2026 Bangladesh cleared nobody for Kosovo, 5 people for Albania and 10 for Montenegro [BQ0115, BQ0116, BQ0117]. In 2024 it was 549 for Kosovo and 231 for Albania [BQ0115, BQ0116]. A video maker said in August 2026 that visas for these three aren't given [BQ0118]. Two newspapers' lists of the 12 countries that need the ministry's approval have Kosovo on them [BQ0113, BQ0114].
+
+If someone offers you a job in one of them, treat it as false until you have proof. Ask for the name of one person cleared for it this year, and call 16135 [BQ0056]. The Bangladesh Embassy in Rome covers Montenegro [BQ0053].
 
 ## Algeria
 

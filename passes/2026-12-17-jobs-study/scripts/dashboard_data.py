@@ -3,7 +3,7 @@
   python3 scripts/dashboard_data.py <folder to write to>
 
 Reads roads/roads.csv, roads/searches.csv, roads/<road>/videos.csv, the transcripts and scripts/spend.csv.
-Upload the four files it writes to the dashboard after adding a road."""
+The page is dashboard/index.html and reads dashboard/data/: write there, then publish the files again."""
 import csv, glob, json, os, re, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); out = sys.argv[1]; os.makedirs(out, exist_ok=True)
 rows = lambda p: list(csv.DictReader(open(os.path.join(HERE, p), encoding="utf-8-sig"))) if os.path.exists(os.path.join(HERE, p)) else []

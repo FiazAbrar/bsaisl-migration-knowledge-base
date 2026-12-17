@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · What people who went say: Romania, Bulgaria and the Balkans · agent for Abrar
+
+- **Why:** third wave of the YouTube study. Romania goes first: 31 December 2026 is the last day for people whose work papers ended.
+- **Done:** in Other destinations, Romania and Bulgaria are rewritten, and Serbia, North Macedonia, Croatia, Bosnia and Herzegovina, Slovenia, and Kosovo, Albania and Montenegro are new.
+  - Romania: only people who gave their address by 27 June, with no order to leave, and the new employer files. Everyone else should check for an order to leave before going to an immigration office. How to look up an employer and an agency free.
+  - Bulgaria: 7 working days and 3 days after losing a job, since 5 December 2026.
+  - Bosnia: work visas for Bangladeshis reported stopped until at least 6 January 2027. Croatia: shut in practice. Serbia: partly open, with the ministry's approval. North Macedonia: open, low pay.
+- **Also corrected:** the number cleared for the 12 countries in Irregular routes (about 61,000 to 30 October 2026; the paper's figure stopped on 1 March); the FAQ's line on the embassy in Bucharest; closed countries in Dalal scams.
+- **Where:** `global/other-destinations/`, `global/faq/`, `global/dalal-scams/`, `global/illegal-routes/`, `passes/2026-12-17-jobs-study/` (with the list of sixty kinds of video to look for next, in `atlas/`, and the page of the video dashboard, in `dashboard/`).
+- **Checked by:** one fresh checker per group, against the saved sources, transcripts, laws and official pages. Every problem is fixed, or the reason is in `findings.md`. Nobody who has been through it has read any of it yet.
+- **Limits:** Romania's embassy site in New Delhi didn't open. Bosnia's stop rests on news quoting the embassy. "Sent back at the airport" in Serbia is one voice.
+- **Open:** after 31 December, see whether Romania gives more time; after 6 January, Bosnia.
+
 ## 2026-12-17 · What people who went say: United States, Canada, Lebanon, Iraq, Brunei, Cambodia, Thailand, Laos, Vietnam · agent for Abrar
 
 - **Why:** the rest of the second wave of the YouTube study. Kurdistan's offer to people with ended papers stops on 31 December 2026.

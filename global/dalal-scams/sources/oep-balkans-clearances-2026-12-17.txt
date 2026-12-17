@@ -1,0 +1,45 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR EIGHT BALKAN COUNTRIES, BY YEAR, MONTH AND JOB NAME
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026. Added up from the saved monthly counts (passes/2026-12-17-jobs-study/map/clearances.csv). December 2026 is counted to the 16th. Job names that differ only in capital letters are added together.
+
+A clearance is permission to leave. It doesn't show that the person flew, what work they found or what they earned. Some names don't say the work at all.
+
+Cleared for Serbia: 2022 (from June): 140; 2023: 260; 2024: 1,284; 2025: 3,648; 1 January to 16 December 2026: 5,247.
+Serbia, 2026, women: 10. Serbia, 2026, men: 5,237.
+Serbia, 2026, biggest job names: a casual worker 931; cleaner 750; building / construction helper 706; worker 395; a builder 249; cleaning labour 243; general labour 206; agriculture labour 197; construction labour 159; delivery bike ryders 145; delivery man 98; labour 92.
+Serbia, by month: 2025-01: 69; 2025-02: 84; 2025-03: 213; 2025-04: 268; 2025-05: 490; 2025-06: 393; 2025-07: 390; 2025-08: 431; 2025-09: 326; 2025-10: 198; 2025-11: 458; 2025-12: 328; 2026-01: 256; 2026-02: 346; 2026-03: 151; 2026-04: 544; 2026-05: 447; 2026-06: 494; 2026-07: 545; 2026-08: 187; 2026-09: 40; 2026-10: 272; 2026-11: 1,133; 2026-12: 832.
+
+Cleared for North Macedonia: 2022 (from June): 0; 2023: 11; 2024: 530; 2025: 967; 1 January to 16 December 2026: 1,711.
+North Macedonia, 2026, women: 22. North Macedonia, 2026, men: 1,689.
+North Macedonia, 2026, biggest job names: a casual worker 417; worker 329; general labour 262; shuttering carpenter 116; construction worker 60; carpenter 53; cleaner 43; welding 34; mechanics 25; tiler 22; steel fixer 21; labour 20.
+North Macedonia, by month: 2025-01: 86; 2025-02: 31; 2025-03: 44; 2025-04: 37; 2025-05: 81; 2025-06: 74; 2025-07: 38; 2025-08: 82; 2025-09: 128; 2025-10: 178; 2025-11: 67; 2025-12: 121; 2026-01: 77; 2026-02: 75; 2026-03: 46; 2026-04: 164; 2026-05: 239; 2026-06: 173; 2026-07: 206; 2026-08: 184; 2026-09: 172; 2026-10: 172; 2026-11: 155; 2026-12: 48.
+
+Cleared for Croatia: 2022 (from June): 738; 2023: 2,238; 2024: 3,937; 2025: 482; 1 January to 16 December 2026: 1.
+Croatia, 2026, women: 0. Croatia, 2026, men: 1.
+Croatia, 2026, biggest job names: a casual worker 1.
+Croatia, by month: 2025-01: 300; 2025-02: 98; 2025-03: 81; 2025-04: 1; 2025-05: 1; 2025-10: 1; 2026-04: 1.
+
+Cleared for Slovenia: 2022 (from June): 22; 2023: 130; 2024: 288; 2025: 247; 1 January to 16 December 2026: 402.
+Slovenia, 2026, women: 6. Slovenia, 2026, men: 396.
+Slovenia, 2026, biggest job names: a casual worker 73; construction worker 63; welding 60; worker 27; a builder 17; welding supervisor 13; general worker 11; production worker 10; cleaner 10; co@ welding 9; assistant cook 7; construction assistant 7.
+Slovenia, by month: 2025-01: 20; 2025-02: 11; 2025-03: 20; 2025-04: 16; 2025-05: 22; 2025-06: 19; 2025-07: 31; 2025-08: 17; 2025-09: 24; 2025-10: 12; 2025-11: 18; 2025-12: 37; 2026-01: 12; 2026-02: 21; 2026-03: 19; 2026-04: 17; 2026-05: 15; 2026-06: 23; 2026-07: 42; 2026-08: 48; 2026-09: 57; 2026-10: 47; 2026-11: 65; 2026-12: 36.
+
+Cleared for Bosnia and Herzegovina: 2022 (from June): 38; 2023: 140; 2024: 239; 2025: 165; 1 January to 16 December 2026: 281.
+Bosnia and Herzegovina, 2026, women: 0. Bosnia and Herzegovina, 2026, men: 281.
+Bosnia and Herzegovina, 2026, biggest job names: a casual worker 184; worker 35; steel fixer 26; general labour 9; warehouse worker 7; rebar worker 6; agent 3; carpenter 3; labour 1; carpenter (a grade) 1; director 1; air host 1.
+Bosnia and Herzegovina, by month: 2025-01: 28; 2025-02: 40; 2025-03: 5; 2025-04: 17; 2025-05: 2; 2025-06: 1; 2025-08: 13; 2025-09: 13; 2025-10: 6; 2025-11: 18; 2025-12: 22; 2026-01: 5; 2026-02: 2; 2026-03: 8; 2026-04: 30; 2026-05: 113; 2026-06: 10; 2026-07: 4; 2026-08: 6; 2026-09: 9; 2026-10: 52; 2026-11: 35; 2026-12: 7.
+
+Cleared for Kosovo: 2022 (from June): 3; 2023: 619; 2024: 549; 2025: 20; 1 January to 16 December 2026: 0.
+Kosovo, 2026, women: 0. Kosovo, 2026, men: 0.
+Kosovo, 2026, biggest job names: none.
+Kosovo, by month: 2025-03: 2; 2025-04: 1; 2025-05: 10; 2025-07: 7.
+
+Cleared for Montenegro: 2022 (from June): 0; 2023: 48; 2024: 7; 2025: 29; 1 January to 16 December 2026: 10.
+Montenegro, 2026, women: 0. Montenegro, 2026, men: 10.
+Montenegro, 2026, biggest job names: cook 3; general labour 2; construction worker 2; auto lubricator and washing labour 1; construction assistan worker 1; auto electrician 1.
+Montenegro, by month: 2025-03: 10; 2025-04: 10; 2025-06: 7; 2025-07: 1; 2025-10: 1; 2026-04: 6; 2026-09: 2; 2026-10: 2.
+
+Cleared for Albania: 2022 (from June): 206; 2023: 340; 2024: 231; 2025: 17; 1 January to 16 December 2026: 5.
+Albania, 2026, women: 0. Albania, 2026, men: 5.
+Albania, 2026, biggest job names: a casual worker 5.
+Albania, by month: 2025-03: 2; 2025-04: 4; 2025-05: 1; 2025-06: 5; 2025-08: 5; 2026-02: 5.
