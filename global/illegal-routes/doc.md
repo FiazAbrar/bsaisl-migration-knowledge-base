@@ -270,7 +270,7 @@ The product is a "work permit" or "work-permit visa" for an Eastern European cou
 
 - **The Balkan route:** Frontex recorded more than 4,900 irregular border crossings on the Balkan route in January to July 2026, 26% fewer than a year earlier [GI0279].
 - **Legal flows:** 18,220 Bangladeshis migrated legally to Europe from January to 25 June 2026 [I0302].
-- **The risky "new" countries:** from January 2025 to 30 October 2026, 44,122 Bangladeshis got BMET clearance for 12 countries the Ministry now restricts, 27,647 of them for Cambodia, Russia, Laos and Belarus [I0113]. Cambodia, Russia, Laos and Belarus are on the lowest tier (Tier 3) of the US State Department's 2026 Trafficking in Persons report [I0080].
+- **The risky "new" countries:** from January 2025 to 30 October 2026, about 61,000 Bangladeshis got BMET clearance for 12 countries the Ministry now restricts, about 35,200 of them for Cambodia, Russia, Laos and Belarus [BQ0001]. Cambodia, Russia, Laos and Belarus are on the lowest tier (Tier 3) of the US State Department's 2026 Trafficking in Persons report [I0080].
 - **Visa processing:** applications for several European countries are handled by embassies outside Bangladesh, mainly in India [I0304].
 
 ### The law
@@ -283,7 +283,7 @@ The product is a "work permit" or "work-permit visa" for an Eastern European cou
 Report a fake permit offer to BMET or the CID (see Where victims and families get help) [I0224, I0361]. People in the sector told Prothom Alo in November 2026 that workers interested in jobs in the 12 restricted countries should hold back from any payment or final decision until the appointment letter, the Ministry's approval and the emigration clearance have all been confirmed [RU0190].
 
 > **Need to know**
-> - What is the street price in 2026 of a Serbia, Croatia or Romania "work permit" sold in Dhaka or Sylhet, and how is it paid?
+> - What is the street price in 2026 of a Serbia or Romania "work permit" alone, sold in Dhaka or Sylhet, and how is it paid?
 > - Is anyone still being sent through Russia and Belarus to cross into Poland or Lithuania in 2025 and 2026, and what does that leg cost?
 > - What is the exact list of 12 countries in the Ministry's 4 November 2026 letter?
 

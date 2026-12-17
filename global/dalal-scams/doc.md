@@ -448,7 +448,7 @@ At least 4,226 Bangladeshi women took China's Q-1 family visa in 2020-2025: 35 i
 - a contract wage higher than what is really paid: in Romania, a legal expert said in 2026 that the contract filed for the visa often differs from the one signed on arrival and shows a much higher salary [S0009]; in Malta, an Identity Malta source said in 2024 that recruits earn much less than their contracts declare [S0013];
 - Romania sold as a stepping stone: in 2023 the Bangladesh ambassador to Romania said agencies encourage people who go there to move on to another country and process any file that pays more [S0150].
 
-**Check before paying:** BMET's free visa check (see Fake visa, demand letter or job offer) [S0158]. Since 4 Nov 2026, BMET must not clear workers for Serbia without the ministry's approval [S0127].
+**Check before paying:** BMET's online visa check doesn't cover these countries: it covers only Saudi Arabia, Qatar, Bahrain, Singapore and the UAE [S0158]. Call the ministry's hotline, 16135, and ask if the agency and the employer are approved [S0048]. Since 4 Nov 2026, BMET must not clear workers for Serbia without the ministry's approval [S0127].
 
 **Cases:**
 
@@ -457,13 +457,19 @@ At least 4,226 Bangladeshi women took China's Q-1 family visa in 2020-2025: 35 i
 - Late 2023 to Mar 2024: Sajal Baidya, 35, of Jagannathpur, Sunamganj, back from Saudi Arabia for about three years, lost Tk 6 lakh trying to go to Romania through a dalal a few months before March 2024, then engaged another dalal to go to Italy for Tk 13 lakh, a relative said; he died under a train at Kulaura station, Moulvibazar, on 6 March 2024, and the railway police officer in charge said that, from talking to relatives, it appeared he had killed himself [OA0033, OA0034, OA0035].
 - July 2024 (reported Feb 2026): a Bangladeshi paid EUR 8,000 commission to a Bangladeshi agency for a Romania transport job; on arrival the company was not there [S0007, S0008].
 - July 2024: The Shift reported that Dhaka agencies were offering Maltese employers workers at EUR 600 a month, below Malta's EUR 925 minimum wage, plus a EUR 1,500 "gift" per worker [VS0046, VS0045, S0012].
-- Reported 28 Oct 2025: the embassies of Serbia and North Macedonia, having found fake work permits in visa applications, had issued no work permits to Bangladeshis for two months, and diplomatic sources said about 90% of the permits Bangladeshi applicants submitted to North Macedonia's embassy were fake, with the same situation in Serbia [S0001, S0002].
+- Reported 28 Oct 2025: the embassies of Serbia and North Macedonia, having found fake work permits in visa applications, had issued no work permits to Bangladeshis for two months, and diplomatic sources said about 90% of the permits Bangladeshi applicants submitted to North Macedonia's embassy were fake, with the same situation in Serbia [S0001, S0002]. Both have opened again: from 1 January to 16 December 2026 Bangladesh cleared 1,711 people for North Macedonia and 5,247 for Serbia [BQ0005, BQ0006].
+
+**Closed now, so anyone selling it is probably lying (December 2026):**
+
+- **Bosnia:** its embassy in New Delhi has stopped signing work visas for Bangladeshis until at least 6 January 2027, according to news quoting the embassy [BQ0001, BQ0002].
+- **Croatia:** news there said in January 2025 that it had in practice stopped permits and visas for Bangladeshis [BQ0003]. Bangladesh cleared 3,937 people for it in 2024, and one from 1 January to 16 December 2026 [BQ0004].
+
+**What people paid for Serbia in 2026:** Tk 10 to 15 lakh for the whole trip [BQ0007, BQ0008, BQ0009]. For Serbia, North Macedonia and the other Balkan countries, see the Other destinations doc.
 
 **What to do:** in Romania a worker has a 90-day window by law to find a new job and get a new work permit, and a migrant caught working illegally is deported under escort [S0010, S0011]. In Bangladesh, see File a police case [S0159].
 
 > **Need to know**
-> - What does a Serbia, Croatia or Malta work permit sell for in Dhaka in 2026?
-> - Did Croatia suspend work visas for Bangladeshis, and is it still suspended?
+> - What does a Serbia or Malta work permit alone sell for in Dhaka in 2026?
 
 ## Fake Australia and Canada work visas
 
