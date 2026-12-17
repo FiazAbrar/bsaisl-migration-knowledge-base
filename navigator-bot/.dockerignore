@@ -7,7 +7,6 @@ data/
 web/dist/
 coverage/
 test/
-evals/
 docs/
 *.md
 !prompts/*.md

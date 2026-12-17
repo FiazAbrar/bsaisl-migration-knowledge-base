@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Bot: graded questions removed · agent for Abrar
+
+- **Why:** they scored answers on facts, length and staying inside the guide, and said nothing about whether an answer helps the person. Abrar judges the bot by talking to it; a new set will be built from answers he finds good.
+- **Done:** `evals/` (51 questions, the grader, the comparison script, the hand-check lists), its test, the `npm run eval` command and its settings are gone. Commit `44426942` on main has them all.
+- **Checked by:** lint, types and tests.
+- **Open:** Angkon built these and should know before this branch is merged. Pull request #22 adds its own document tests under `evals/documents/`, which this doesn't touch.
+
 ## 2026-12-17 · Bot: may say what the facts mean for the person · agent for Abrar
 
 - **Why:** the bot should be like someone who cares about the person. "No advice or opinions of your own" came from the rules for writing the country docs and made it list facts and step back.

@@ -27,7 +27,6 @@ The bot reads the guides from the repository it sits in and keeps its memory in 
 | `npm run build:web` | Build the web chat page into `web/dist` (`npm run dev:web` for live editing) |
 | `npm run kb:index` | Read every guide and print its section count |
 | `npm run kb:check -- --base origin/main` | The pull-request check: would the bot refuse this version of the guides? |
-| `npm run eval` | Evaluation questions: search hit rate, or with an AI key, graded answers per model |
 | `npm run verify -- fr "orange"` | Employer check from the command line (live registers; `--number`, `--json`, `--lang bn`) |
 | `npm run verify:health` | Search each register's known company; exit 1 if one fails |
 | `npm run verify -- load [source] [--force]` | Download the registers published as one file (Serbia, Mongolia) into the database (`DATABASE_URL`); the bot also does this itself, daily |
@@ -77,16 +76,6 @@ limits and settings) is in [docs/AI.md](docs/AI.md). In short: the model gets th
 its prompt, opens the sections it needs with read-only tools (`read_sections`, `list_guide_sections`; no
 web, no keyword search), answers in Bangla only from what it opened, and a number check holds it to the
 guide's figures. About $0.03 to $0.04 an answer with Sonnet 5.5 once the prompt is cached.
-
-**Without an AI key** `npm run eval` is free and checks test mode's search only, per language: does it show an
-expected section (`source_section`, several separated by `;`) among its 3 results? When a guide's headings
-change, update `source_section` for the questions on that guide.
-
-**With an AI key** each answer is graded by code (numbers not in the guide text the AI opened, over 180
-words, not in Bangla script, mixed digits, "Tk", no source line, citation ids shown; cost, time and tool
-steps) and by a judge model that sees the guide text the AI opened (required points, forbidden points,
-faithful to the text, each fact kept to its group and country). `--prompt <file>` runs another version of
-the prompt, to compare. See `docs/AI.md`, Comparing models and prompts.
 
 ## Voice notes
 
@@ -314,5 +303,5 @@ and number, Telegram token, OpenRouter key, Postgres address and Sentry project.
 - `src/voice/` voice notes: limits, transcription, the "I heard" echo
 - `src/guard/` abuse limits and daily AI budgets · `src/ai/` model, tools, prompt, number check, memory updates
 - `src/db/` database schema and connection (migrations in `drizzle/`) · `src/ops/` logging and Sentry
-- `src/web/` web session security · `web/` the chat page · `prompts/` the system prompt · `evals/` questions and runner
+- `src/web/` web session security · `web/` the chat page · `prompts/` the system prompt
 - `test/` Vitest tests: unit, database (embedded Postgres) and end-to-end channel tests with Meta and Telegram faked

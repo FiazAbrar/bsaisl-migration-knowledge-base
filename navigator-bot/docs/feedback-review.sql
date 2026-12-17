@@ -1,7 +1,6 @@
 -- Weekly answer review: paste each query into Neon's SQL editor (project navigator-bot), read-only.
 -- Ratings come from the "Was this answer useful?" buttons (src/conversation/buttons.ts). Each rating is
 -- deleted with the answer it rates (90 days, or "delete my data"), so only recent weeks can be reviewed.
--- Every "no" that turns out to be a real fault becomes a question in evals/questions.csv.
 
 -- 1. The week in numbers: answers, ratings, and the share rated "no".
 select

@@ -12,7 +12,7 @@ import type { KnowledgeBase } from "../kb/index.ts";
 export interface ToolSession {
   /** Text of everything the tools returned for this question. */
   seen: string[];
-  /** Heading paths of the sections opened, in order (for the evals and logs). */
+  /** Heading paths of the sections opened, in order (for the logs). */
   sections: string[];
   /** Ids of the sections opened, for the source line. */
   ids: number[];

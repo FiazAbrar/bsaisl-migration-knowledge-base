@@ -24,7 +24,7 @@ export interface Answer {
   text: string;
   /** What the AI call cost, for the daily budget. */
   costUsd?: number;
-  /** How the AI reached the answer (for the evals and logs; never shown to people). */
+  /** How the AI reached the answer (for the logs; never shown to people). */
   trace?: AnswerTrace;
 }
 
@@ -64,7 +64,7 @@ export function guideName(kb: KnowledgeBase, slug: string, lang: Lang): string {
   return (title.split(":")[0] ?? title).trim();
 }
 
-/** Test mode's search: the message, country names removed, in the chosen guide. Shared with the evals. */
+/** Test mode's search: the message, country names removed, in the chosen guide. */
 export function closestSections(kb: KnowledgeBase, text: string, country: string, limit = 3) {
   return kb.search(kb.countries.strip(text), country, limit);
 }
