@@ -1,6 +1,6 @@
 /**
  * Answers with the AI model (through OpenRouter, so models can be compared and swapped by setting
- * LLM_MODEL). The model picks sections from the guides' contents lists and reads them with read-only tools, then answers following
+ * models.ts). The model picks sections from the guides' contents lists and reads them with read-only tools, then answers following
  * prompts/system.md. Code-side safeguards: a step limit, an output-length cap, a timeout with a fallback
  * model, providers that don't keep data, cost recorded against the daily budget, and the number check.
  */

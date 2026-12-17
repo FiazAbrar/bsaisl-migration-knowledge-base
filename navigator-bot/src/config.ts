@@ -9,6 +9,7 @@ import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
+import { MODELS } from "./ai/models.ts";
 
 /** The navigator-bot folder (this file is navigator-bot/src/config.ts). */
 export const BOT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -72,9 +73,6 @@ const schema = z.object({
   DATABASE_URL: optionalText,
 
   OPENROUTER_API_KEY: optionalText,
-  LLM_MODEL: optionalText,
-  LLM_FALLBACK_MODEL: optionalText,
-  LLM_SMALL_MODEL: optionalText,
   LLM_TIMEOUT_MS: int(45_000, 1000),
   // A 180-word Bangla answer can take 1,500 tokens; at that cap answers were cut off mid-sentence.
   LLM_MAX_OUTPUT_TOKENS: int(3000, 64),
@@ -97,13 +95,11 @@ const schema = z.object({
 
   // Reading photos, screenshots and PDFs people send (src/docs): on when the AI is connected.
   DOC_READING: flag(true),
-  DOC_MODEL: optionalText, // a vision model; default LLM_SMALL_MODEL
   DOC_MAX_MB: int(10, 1),
 
   // Voice notes (src/voice): transcribed by an audio model, then answered as typed text. On when the AI is
   // connected; off = VOICE_NOTES=off.
   VOICE_NOTES: flag(true),
-  VOICE_MODEL: optionalText, // an OpenRouter model that takes audio input; default DEFAULT_VOICE_MODEL
   VOICE_MAX_MB: int(5, 1),
   VOICE_MAX_SECONDS: int(120, 5),
 
@@ -116,10 +112,8 @@ const schema = z.object({
  * Gemini Flash-Lite through OpenRouter: takes Ogg/Opus voice notes as they come from WhatsApp and Telegram,
  * and costs about $0.002 a minute of speech (docs/AI.md, Voice notes).
  */
-export const DEFAULT_VOICE_MODEL = "google/gemini-3.5-flash-lite";
 
 /** An OpenRouter model id: "provider/model", optionally with a ":variant" (e.g. ":free"). */
-const MODEL_ID = /^~?[a-z0-9][\w.-]*\/[\w.-]+(?::[\w.-]+)?$/i;
 
 export type Env = z.infer<typeof schema>;
 
@@ -157,7 +151,6 @@ export interface Config {
   ai: {
     apiKey: string | undefined;
     model: string;
-    fallbackModel: string | undefined;
     smallModel: string;
     timeoutMs: number;
     maxOutputTokens: number;
@@ -201,16 +194,6 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
   if (!userHashSecret) throw new ConfigError("USER_HASH_SECRET must be set (see .env.example).");
   if (env === "production" && userHashSecret.length < 32) {
     throw new ConfigError("USER_HASH_SECRET must be at least 32 characters.");
-  }
-
-  if (e.OPENROUTER_API_KEY && !e.LLM_MODEL) {
-    throw new ConfigError("With OPENROUTER_API_KEY set, LLM_MODEL must name the OpenRouter model to use.");
-  }
-
-  if (e.VOICE_MODEL && !MODEL_ID.test(e.VOICE_MODEL)) {
-    throw new ConfigError(
-      `VOICE_MODEL must be an OpenRouter model id that takes audio, like ${DEFAULT_VOICE_MODEL}.`,
-    );
   }
 
   const appSecret = e.WHATSAPP_APP_SECRET ?? e.META_APP_SECRET;
@@ -267,9 +250,8 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
     databaseUrl: e.DATABASE_URL,
     ai: {
       apiKey: e.OPENROUTER_API_KEY,
-      model: e.LLM_MODEL ?? "",
-      fallbackModel: e.LLM_FALLBACK_MODEL,
-      smallModel: e.LLM_SMALL_MODEL ?? e.LLM_MODEL ?? "",
+      model: MODELS.answer,
+      smallModel: MODELS.memory,
       timeoutMs: e.LLM_TIMEOUT_MS,
       maxOutputTokens: e.LLM_MAX_OUTPUT_TOKENS,
       reasoningTokens: e.LLM_REASONING_TOKENS,
@@ -278,12 +260,12 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
     sentry: { dsn: e.SENTRY_DSN, environment: e.SENTRY_ENVIRONMENT ?? env },
     docs: {
       enabled: e.DOC_READING && Boolean(e.OPENROUTER_API_KEY),
-      model: e.DOC_MODEL ?? e.LLM_SMALL_MODEL ?? e.LLM_MODEL ?? "",
+      model: MODELS.documents,
       maxBytes: e.DOC_MAX_MB * 1024 * 1024,
     },
     voice: {
       enabled: e.VOICE_NOTES && Boolean(e.OPENROUTER_API_KEY),
-      model: e.VOICE_MODEL ?? DEFAULT_VOICE_MODEL,
+      model: MODELS.voice,
       maxBytes: e.VOICE_MAX_MB * 1024 * 1024,
       maxSeconds: e.VOICE_MAX_SECONDS,
     },

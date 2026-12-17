@@ -70,19 +70,19 @@ for 7 days. Messages sent while one is being answered are answered together.
 
 ## The AI step
 
-Set `OPENROUTER_API_KEY` and `LLM_MODEL` (an OpenRouter model id). Everything about the AI (the OpenRouter
+Set `OPENROUTER_API_KEY`. The models are chosen in `src/ai/models.ts`. Everything about the AI (the OpenRouter
 account and spend, models and prices, how an answer is found, prompt caching, measured cost per answer,
 limits and settings) is in [docs/AI.md](docs/AI.md). In short: the model gets the guides' contents lists in
 its prompt, opens the sections it needs with a read-only tool (`read_sections`; no
 web, no keyword search), answers in Bangla only from what it opened, and a number check holds it to the
-guide's figures. About $0.03 to $0.04 an answer with Sonnet 5.5 once the prompt is cached.
+guide's figures. About $0.01 to $0.02 an answer with Haiku 5.5 (two questions, 17 Dec 2026).
 
 ## Voice notes
 
 Many people can't type well, so a WhatsApp or Telegram voice message (or an audio file) is answered too. On
 when `OPENROUTER_API_KEY` is set; `VOICE_NOTES=off` switches it off.
 
-1. The bot downloads the note and sends it to `VOICE_MODEL` (default `google/gemini-3.5-flash-lite`, about
+1. The bot downloads the note and sends it to the voice model (`src/ai/models.ts`, `google/gemini-3.5-flash-lite`, about
    $0.002 a minute), which writes down exactly what was said: Bangla in Bangla script, English in English,
    mixed as said, never translated or answered; numbers as digits.
 2. The reply starts with what it heard (**🎤 আমি শুনলাম: “…”** or **🎤 I heard: “…”**, in the language spoken),
@@ -281,7 +281,7 @@ Enter each value from `.env.example` as an environment variable on Render:
 - WhatsApp: `WHATSAPP_PHONE_NUMBER_ID`, `WHATSAPP_ACCESS_TOKEN`, `WHATSAPP_APP_SECRET`, `WHATSAPP_VERIFY_TOKEN`
   (keep the same verify token), `WHATSAPP_BUSINESS_ACCOUNT_ID`.
 - Telegram: `TELEGRAM_BOT_TOKEN`. Web: `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, the public `GUARD_*` values.
-- Recommended: `SENTRY_DSN`. Later: `OPENROUTER_API_KEY`, `LLM_MODEL`.
+- Recommended: `SENTRY_DSN`. Later: `OPENROUTER_API_KEY`.
 
 **Switching Meta to the new address.** In the Meta app: WhatsApp > Configuration > Webhook > Edit. Callback URL
 `https://<host>/webhook`, the same verify token, Verify and save; check the `messages` field is subscribed.

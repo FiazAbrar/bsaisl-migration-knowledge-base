@@ -26,17 +26,17 @@ Vercel's [AI SDK](https://ai-sdk.dev) (`ai`), which runs the tool loop.
 
 | Setting | Use | Now (Dec 2026) | Price per million tokens (input / output) |
 |---|---|---|---|
-| `LLM_MODEL` | Answers | `anthropic/claude-sonnet-5.5` | $2 / $10 |
-| `LLM_SMALL_MODEL` | The profile card and the running summary | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
-| `LLM_FALLBACK_MODEL` | Used if the main model fails | empty | |
-| `VOICE_MODEL` | Writing down voice notes | `google/gemini-3.5-flash-lite` (default) | $0.30 audio / $2.50 |
+| `answer` | Answers | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
+| `memory` | The profile card and the running summary | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
+| `documents` | Reading photos and PDFs | `anthropic/claude-haiku-5.5` | $0.10 / $0.50 |
+| `voice` | Writing down voice notes | `google/gemini-3.5-flash-lite` (default) | $0.30 audio / $2.50 |
 
-Prices are OpenRouter's list prices on 3 Dec 2026 (`VOICE_MODEL`: 8 Dec 2026)
+Prices are OpenRouter's list prices on 3 Dec 2026 (voice: 8 Dec 2026)
 (`https://openrouter.ai/api/v1/models`). Model ids are OpenRouter's; that same address lists them all.
 
 ## Voice notes
 
-A voice note is written down by `VOICE_MODEL` (`src/voice/transcriber.ts`), echoed back ("🎤 আমি শুনলাম: …",
+A voice note is written down by the voice model (`src/voice/transcriber.ts`), echoed back ("🎤 আমি শুনলাম: …",
 so the person can correct a misheard number or name) and then answered exactly as if it had been typed:
 the same guides, the same employer and visa checks.
 
@@ -127,12 +127,11 @@ open more sections cost more. Each answer's tokens, cache reads and writes, and 
 - At most 8 tool steps per answer (`MAX_STEPS`, `src/ai/answerer.ts`).
 - `LLM_MAX_OUTPUT_TOKENS` (default 1,500) caps each step's output. Bangla takes many more tokens than English:
   at 900, Bangla answers were cut off mid-line.
-- `LLM_TIMEOUT_MS` (default 45 seconds), then `LLM_FALLBACK_MODEL` if set.
+- `LLM_TIMEOUT_MS` (default 45 seconds).
 - Messages over 500 characters are refused before they reach the model.
 
 ## Settings
 
-All in `.env.example`, with explanations: `OPENROUTER_API_KEY`, `LLM_MODEL`, `LLM_SMALL_MODEL`,
-`LLM_FALLBACK_MODEL`, `LLM_TIMEOUT_MS`, `LLM_MAX_OUTPUT_TOKENS`, `CONTEXT_TOKEN_BUDGET` (how much of the
+All in `.env.example`, with explanations: `OPENROUTER_API_KEY`, `LLM_TIMEOUT_MS`, `LLM_MAX_OUTPUT_TOKENS`, `CONTEXT_TOKEN_BUDGET` (how much of the
 conversation the model sees, besides the profile card and summary), `BUDGET_*_USD`,
-`VOICE_NOTES`, `VOICE_MODEL`, `VOICE_MAX_MB`, `VOICE_MAX_SECONDS`, `GUARD_VOICE_PER_DAY`.
+`VOICE_NOTES`, `VOICE_MAX_MB`, `VOICE_MAX_SECONDS`, `GUARD_VOICE_PER_DAY`.

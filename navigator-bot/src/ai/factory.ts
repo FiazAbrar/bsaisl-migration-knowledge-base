@@ -1,7 +1,7 @@
 /**
  * Picks how questions are answered: with the AI model when OPENROUTER_API_KEY is set, otherwise the
- * test mode that lists the closest guide sections. Model ids are OpenRouter's (LLM_MODEL,
- * LLM_FALLBACK_MODEL, LLM_SMALL_MODEL), so models can be compared and changed without code changes.
+ * test mode that lists the closest guide sections. The models are chosen in
+ * models.ts.
  */
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
 import type { LanguageModel } from "ai";
@@ -25,15 +25,9 @@ export interface AnswererSetup {
  * the tool loop), kept 5 minutes. The shared fixed part has its own 1-hour cache point (src/ai/answerer.ts).
  * Models that cache on their own ignore it. https://openrouter.ai/docs/features/prompt-caching
  */
-export function openRouterModel(
-  apiKey: string,
-  model: string,
-  fallback?: string,
-  reasoningTokens = 0,
-): LanguageModel {
+export function openRouterModel(apiKey: string, model: string, reasoningTokens = 0): LanguageModel {
   const openrouter = createOpenRouter({ apiKey, appName: "BSAISL Migration Navigator" });
   return openrouter.chat(model, {
-    ...(fallback ? { models: [fallback] } : {}),
     usage: { include: true },
     provider: { data_collection: "deny", zdr: true },
     cache_control: { type: "ephemeral" },
@@ -47,7 +41,7 @@ export function createAnswerer(config: Config, deps: { store: MemoryStore; guard
   const { ai } = config;
   if (!ai.apiKey) return { answerer: new TestModeAnswerer() };
   const answerer = new AiAnswerer({
-    model: openRouterModel(ai.apiKey, ai.model, ai.fallbackModel, ai.reasoningTokens),
+    model: openRouterModel(ai.apiKey, ai.model, ai.reasoningTokens),
     maxOutputTokens: ai.maxOutputTokens + ai.reasoningTokens,
     timeoutMs: ai.timeoutMs,
   });

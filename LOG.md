@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Bot: models chosen in the code; answers now from Haiku 5.5 · agent for Abrar
+
+- **Why:** which model answers people is a decision to review and test, not a server setting. And Sonnet had become costly with the longer prompt.
+- **Done:** `navigator-bot/src/ai/models.ts` is the only place models are chosen. `LLM_MODEL`, `LLM_SMALL_MODEL`, `LLM_FALLBACK_MODEL`, `DOC_MODEL` and `VOICE_MODEL` on a server are now ignored and can be deleted there; the key stays. Answers move from Sonnet 5.5 to Haiku 5.5.
+- **Checked by:** tests. The same two real questions to both, once each: Haiku $0.020 and $0.009, Sonnet $0.403 and $0.066 (first figure uncached). Both answered sensibly. Haiku was less careful: it said house-driver visas in Kuwait are closed to Bangladeshis where the guide says that isn't confirmed, and it left out how to complain and get money back.
+- **Open:** two questions are not a test. Watch Haiku on facts that the guide marks as not confirmed.
+
 ## 2026-12-17 · Jobs guide: driving in Kuwait; Kuwait guide's licence line corrected · agent for Abrar
 
 - **Why:** 19,600 people were cleared as drivers in 2026, while Kuwait limits licences for foreigners.
