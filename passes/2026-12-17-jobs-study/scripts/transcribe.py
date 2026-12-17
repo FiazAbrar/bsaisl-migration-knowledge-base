@@ -17,7 +17,7 @@ PASS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEDGER = os.path.join(PASS, "scripts", "spend.csv")
 ENV = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(PASS))), "kb-agent", "navigator-bot", ".env")
 ASK = ("Write down exactly what is said in this recording, in Bangla script, from the first second to the last. Start each "
-       "turn with [m:ss] and the speaker (A, B, C). Write numbers as digits. Keep English and Arabic words as they are said. "
+       "turn with the time as minutes and seconds in square brackets, like [0:07] or [3:42], and the speaker (A, B, C). Write numbers as digits. Keep English and Arabic words as they are said. "
        "Don't translate, summarise, correct or skip anything. Write [unclear] where you can't make it out.")
 
 
@@ -68,6 +68,7 @@ def shift(text, by):
     def f(m):
         t = int(m.group(1)) * 60 + int(m.group(2)) + by
         return f"[{t // 60}:{t % 60:02d}]"
+    text = re.sub(r"\[\s*(\d+)m?:(\d+)s?\s*\]", r"[\1:\2]", text)
     return re.sub(r"\[\s*(\d+):(\d+)\s*\]", f, text)
 
 
