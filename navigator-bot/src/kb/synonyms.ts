@@ -4,7 +4,7 @@
  * the AI translates first, but these help it too). Country names are handled in countries.ts.
  *
  * Bangla keys also match with a suffix ("ভিসার", "ভিসায়" → "ভিসা"); Banglish keys match whole words only.
- * Add a word here when the eval or real questions show search missing it; keep the English to words
+ * Add a word here when real questions show search missing it; keep the English to words
  * the guides really use.
  */
 

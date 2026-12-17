@@ -18,6 +18,61 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Jobs guide: driving in Kuwait; Kuwait guide's licence line corrected · agent for Abrar
+
+- **Why:** 19,600 people were cleared as drivers in 2026, while Kuwait limits licences for foreigners.
+- **Done:** a part on driving in Kuwait: the stop on new licences since 7 December 2026, how drivers got theirs before it, company against house drivers, what people pay. From five videos transcribed in full, the interior ministry's published conditions and news.
+- **Corrected:** this morning's version said foreigners need two years, KD 600 and a degree and only government drivers are excused, as if no one else could drive. Men on driver visas did get licences through employers. The Kuwait guide said "professional drivers" are exempt; the ministry's list names only drivers of government bodies, general delegates and household workers after two years.
+- **Checked by:** not yet checked independently.
+- **Open:** whether new driver visas can still lead to a licence. The Kuwait guide's README and .docx are not rebuilt.
+
+## 2026-12-17 · New shared guide: jobs abroad by what you can do; Saudi load-unload test corrected · agent for Abrar
+
+- **Why:** people come with "this is what I can do", and the guides are organised by visa. The bot told a phone repairer the guides had nothing.
+- **Done:** `global/jobs/doc.md`: for 14 kinds of work and "no trade", how many people were cleared from 1 January to 16 December 2026, where, and what stops them; doors nearly shut; dangers. From the government's clearance report, grouped by hand. The bot's prompt points to it. In the Saudi guide, the line that load-unload visas need no skill test is corrected.
+- **Where:** branch `first-reply`; the study behind it is on branch `visa-chains`, `passes/2026-12-17-jobs-study/`.
+- **Checked by:** an independent checker recalculated the counts (all right but one rounding) and opened the sources of the barriers named here; its corrections are in. Asked the bot the phone-repair question once before and once after.
+- **Open:** a first version to try in the bot: sources are links, not fact ids, and the docs are not rebuilt (no README or .docx for it yet). The load-unload part rests on about 25 people's public accounts on YouTube and nine videos transcribed in full, not yet checked independently (two key claims were checked against the captions).
+
+## 2026-12-17 · Bot: sees the contents of every guide at once · agent for Abrar
+
+- **Why:** it saw only the shared guides' contents and the chosen country's, so a question across countries meant fetching contents guide by guide.
+- **Done:** the contents of all guides (3,633 sections, each with its number and heading) are in the prompt. `list_guide_sections` is gone; `read_sections` is the only tool and opens up to 10 sections from any mix of guides.
+- **Checked by:** asked the model one question once (a phone repairer asking where the trade is worth something): it opened three FAQ sections, 19 seconds. The prompt grew from about 34,000 to 84,000 tokens: $0.37 for that uncached answer. Cached answers are estimated to cost $0.02-0.03 more each; not measured.
+- **Open:** the guides say almost nothing about which trade is wanted where and what it pays; nothing at all on phone repair. The bot also missed that Korean factories take people for electronics, because that line sits under a heading that doesn't say so ("Step 1: Check you qualify"). If cost matters, shorten the index.
+
+## 2026-12-17 · Bot: sees every country's "In one minute" summary; shows choices to someone who doesn't know where to start · agent for Abrar
+
+- **Why:** "I don't know where to go" got questions back. The bot only saw one country's contents at a time, so it couldn't compare countries.
+- **Done:** every country guide's "In one minute" section goes into the prompt automatically (`src/ai/prompt.ts`, about 5,900 words, cached). Someone who hasn't chosen a country is shown three to five real choices with pay, real cost and the deciding condition, then asked which looks possible.
+- **Checked by:** asked the model that one message once: five countries, figures from the summaries, 10 seconds, $0.15 uncached. Not run more than once.
+- **Tried and dropped:** a handwritten comparison page with a test against the guides: a second copy to maintain. Giving the AI the existing keyword search back: for "cheapest country to go" it finds the UAE golden visa first, for "mobile phone repair technician job" bKash.
+- **Open:** search by meaning over all guide sections. Korea's summary gives pay only in won, so the bot left it out (about Tk 2 lakh a month at the guide's own rate). It said Jordan is "only" for women; the guide says almost only.
+
+## 2026-12-17 · Bot: graded questions removed · agent for Abrar
+
+- **Why:** they scored answers on facts, length and staying inside the guide, and said nothing about whether an answer helps the person. Abrar judges the bot by talking to it; a new set will be built from answers he finds good.
+- **Done:** `evals/` (51 questions, the grader, the comparison script, the hand-check lists), its test, the `npm run eval` command and its settings are gone. Commit `44426942` on main has them all.
+- **Checked by:** lint, types and tests.
+- **Open:** Angkon built these and should know before this branch is merged. Pull request #22 adds its own document tests under `evals/documents/`, which this doesn't touch.
+
+## 2026-12-17 · Bot: may say what the facts mean for the person · agent for Abrar
+
+- **Why:** the bot should be like someone who cares about the person. "No advice or opinions of your own" came from the rules for writing the country docs and made it list facts and step back.
+- **Done:** in `prompts/system.md`, that rule is replaced: the bot compares options, says what fits the person and says when a deal looks bad, from guide facts and what they told it; the choice stays theirs. It still never recommends an agency, calls an offer safe or guesses a fact. The rule stays for the docs (CLAUDE.md).
+- **Checked by:** not yet; no evals run. Abrar is trying it by hand.
+- **Done, sums:** the bot may now work sums out (how long a debt takes to repay, what is left each month) from the guide's figures and the person's own, showing them. The number check accepts a number that follows from others shown in the answer (within 1%) and still sends invented ones back (`src/ai/numbers.ts`).
+- **Done, opening:** someone who doesn't know where to start is asked about themselves in their own words (what they do, what they know, why they want to go), not their sex and age; then the bot gives real options before asking more.
+- **Open:** an invented number can slip past the check if it happens to match a sum of others in the answer. The bot sees one country's contents at a time, so comparing countries for a person may be weak.
+
+## 2026-12-17 · Bot: a first reply that talks about the person, not the bot · agent for Abrar
+
+- **Why:** Abrar wrote "hello ami bidesh jaite chae" and got an introduction, all 21 countries, a warning about paying, a numbered form and a privacy paragraph. It read as robotic and off-putting.
+- **Done:** the first reply responds to what the person said and asks one question. It no longer introduces itself, lists countries or warns about money nobody mentioned; it says it is BRAC's AI assistant when asked. For broad questions it asks one thing at a time instead of a numbered list of three (`prompts/system.md`). The fixed welcome ("hi", `/start`) is two sentences.
+- **Done, privacy:** the privacy paragraph is no longer added to a new person's first answer. `help` says what is remembered and how to erase it, with the link; the web page now links to `/privacy` next to "Delete my data".
+- **Checked by:** lint, types and all tests pass. The new prompt has not been run through the evals; Abrar is trying it by hand.
+- **Open:** whether people on WhatsApp and Telegram need to be told about privacy before a public launch, since they now see it only in `help`. How long chats are kept (90 days; on the web a session lasts 24 hours): Abrar wants them kept like WhatsApp.
+
 ## 2026-12-16 · Bot: five fixes from an end-to-end Italy test; a check for foreign work permits · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon asked if the bot is really useful to someone who knows nothing and wants to work in Italy. A 14-message test on a local copy, with eight of the same questions put to Gemini and GPT with web search, showed it is more exact on Bangladesh costs and steps, but weaker when the person must decide about a dalal.

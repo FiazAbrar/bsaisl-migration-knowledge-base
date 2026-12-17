@@ -81,7 +81,6 @@ const schema = z.object({
   // Tokens the answering model may think for before it answers; 0 (the default) is no thinking.
   LLM_REASONING_TOKENS: int(0, 0),
   CONTEXT_TOKEN_BUDGET: int(3000, 200),
-  EVAL_MODELS: optionalText,
 
   SENTRY_DSN: optionalText,
   SENTRY_ENVIRONMENT: optionalText,
@@ -165,7 +164,6 @@ export interface Config {
     /** Thinking budget for the answering model; 0 is none. It is added to maxOutputTokens. */
     reasoningTokens: number;
     contextTokenBudget: number;
-    evalModels: string[];
   };
   sentry: { dsn: string | undefined; environment: string };
   /** Reading photos, screenshots and PDFs (src/docs). */
@@ -276,10 +274,6 @@ export function loadConfig(source: NodeJS.ProcessEnv = process.env): Config {
       maxOutputTokens: e.LLM_MAX_OUTPUT_TOKENS,
       reasoningTokens: e.LLM_REASONING_TOKENS,
       contextTokenBudget: e.CONTEXT_TOKEN_BUDGET,
-      evalModels: (e.EVAL_MODELS ?? "")
-        .split(",")
-        .map((m) => m.trim())
-        .filter(Boolean),
     },
     sentry: { dsn: e.SENTRY_DSN, environment: e.SENTRY_ENVIRONMENT ?? env },
     docs: {

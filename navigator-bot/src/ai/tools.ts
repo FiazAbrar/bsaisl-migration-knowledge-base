@@ -1,9 +1,8 @@
 /**
- * The only things the AI can do: read a guide's contents list, and open sections from it. Both read-only,
- * both from the bot's own copy of the guides; no web access, no keyword search. The chosen country's
- * contents list is already in the system prompt (src/ai/prompt.ts), so for most questions the AI goes
- * straight to read_sections. Every section text returned is also collected (`seen`), so the answer's
- * numbers can be checked against what the AI actually read.
+ * The only thing the AI can do: open sections of the guides by number. Read-only, from the bot's own copy of
+ * the guides; no web access. The contents of every guide are already in the system prompt
+ * (src/ai/prompt.ts), so it picks the sections there. Every section text returned is also collected
+ * (`seen`), so the answer's numbers can be checked against what the AI actually read.
  */
 import { tool } from "ai";
 import { z } from "zod";
@@ -12,14 +11,14 @@ import type { KnowledgeBase } from "../kb/index.ts";
 export interface ToolSession {
   /** Text of everything the tools returned for this question. */
   seen: string[];
-  /** Heading paths of the sections opened, in order (for the evals and logs). */
+  /** Heading paths of the sections opened, in order (for the logs). */
   sections: string[];
   /** Ids of the sections opened, for the source line. */
   ids: number[];
 }
 
 /** Most sections one read_sections call opens (each is at most 900 words). */
-export const MAX_SECTIONS_PER_READ = 6;
+export const MAX_SECTIONS_PER_READ = 10;
 
 /** A section shorter than this is mostly a lead-in, so reading it also lists the sections under it. */
 export const SHORT_PARENT_WORDS = 60;
@@ -69,23 +68,10 @@ export function subsectionsOf(kb: KnowledgeBase, id: number): string[] {
 }
 
 export function guideTools(kb: KnowledgeBase, session: ToolSession) {
-  const guideIds = kb.guides.map((g) => g.slug);
-
   return {
-    list_guide_sections: tool({
-      description:
-        "The contents list of one guide: every section's [id] and heading, indented by level. Use it for a " +
-        "shared guide, or for a country whose contents are not already in your instructions.",
-      inputSchema: z.object({ guide: z.string().describe(`Guide id, one of: ${guideIds.join(", ")}`) }),
-      execute: async ({ guide }) =>
-        guideIds.includes(guide)
-          ? { guide, contents: contentsList(kb, guide) }
-          : { error: `No guide called '${guide}'. Guides: ${guideIds.join(", ")}` },
-    }),
-
     read_sections: tool({
       description:
-        `Open up to ${MAX_SECTIONS_PER_READ} sections in full, by their [id] from a contents list, with ` +
+        `Open up to ${MAX_SECTIONS_PER_READ} sections in full, by their [id] from the contents, from any mix of guides, with ` +
         "each section's sources. Open everything you need in one call where you can. A short section that " +
         "leads into others lists them under subsections: open the ones the question needs.",
       inputSchema: z.object({

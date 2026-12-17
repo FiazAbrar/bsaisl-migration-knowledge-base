@@ -21,7 +21,7 @@ import type { Channel, MemoryStore } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { openVisaEvidence } from "../visa/screenshot.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
-import { type Answerer, countryList, guideName } from "./answerer.ts";
+import { type Answerer, guideName } from "./answerer.ts";
 import { type Buttons, followUpChoices, type MenuItem, type RatingSampler } from "./buttons.ts";
 import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
@@ -63,7 +63,7 @@ export interface ConversationDeps {
   guard: Guard;
   answerer: Answerer;
   contextTokenBudget: number;
-  /** Link to the privacy notice, shown in the first reply. */
+  /** Link to the privacy notice, shown in "help". */
   privacyLink?: string;
   /** Runs work after the reply is sent (profile and summary updates). */
   defer?: (task: Promise<unknown>) => void;
@@ -187,9 +187,9 @@ export class Conversation {
         await store.forget(msg.userKey);
         return out({ text: m.reset, lang }, text);
       }
-      const { isNew } = await store.touch(msg.userKey);
+      await store.touch(msg.userKey);
       const menu = this.menu(msg);
-      const reply = command === "help" ? m.help(this.abilities()) : this.welcome(lang, isNew);
+      const reply = command === "help" ? m.help(this.abilities(), this.deps.privacyLink) : m.welcome;
       if (command === "help") {
         await store.addTurn(msg.userKey, "user", text);
         await store.addTurn(msg.userKey, "bot", reply);
@@ -201,11 +201,11 @@ export class Conversation {
       const decision = await guard.command(msg.channel, msg.userKey);
       if (!decision.ok)
         return out(decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null, text);
-      const { isNew } = await store.touch(msg.userKey);
+      await store.touch(msg.userKey);
       await store.setReplyLang(msg.userKey, asked === "en" ? "en" : null);
       await store.addTurn(msg.userKey, "user", text);
       await store.addTurn(msg.userKey, "bot", m.langSet);
-      const reply = [m.langSet, isNew ? m.privacy(this.deps.privacyLink) : ""].filter(Boolean).join("\n\n");
+      const reply = m.langSet;
       const menu = this.menu(msg);
       return out({ text: reply, lang, ...(menu ? { buttons: menu } : {}) }, text);
     }
@@ -217,7 +217,7 @@ export class Conversation {
         return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
     }
 
-    const { user, isNew } = await store.touch(msg.userKey);
+    const { user } = await store.touch(msg.userKey);
     if (asked && (asked === "en") !== (user.replyLang === "en"))
       await store.setReplyLang(msg.userKey, asked === "en" ? "en" : null);
     const visa = this.deps.visaFlow;
@@ -235,11 +235,7 @@ export class Conversation {
         // The visa details are never kept: the history gets a one-line note instead.
         await store.addTurn(msg.userKey, "user", answer.note ?? visaText);
         await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
-        const parts = [
-          visaMasked ? m.personalRemoved : "",
-          answer.text,
-          isNew ? m.privacy(this.deps.privacyLink) : "",
-        ];
+        const parts = [visaMasked ? m.personalRemoved : "", answer.text];
         return out({ text: parts.filter(Boolean).join("\n\n"), lang }, visaText);
       }
       // Not an answer: the visa check has ended (its state is cleared). Carry on as usual.
@@ -262,11 +258,7 @@ export class Conversation {
       if (answer !== null) {
         await store.addTurn(msg.userKey, "user", safeText);
         await store.addTurn(msg.userKey, "bot", answer);
-        const parts = [
-          masked ? m.personalRemoved : "",
-          answer,
-          isNew ? m.privacy(this.deps.privacyLink) : "",
-        ];
+        const parts = [masked ? m.personalRemoved : "", answer];
         return out({ text: parts.filter(Boolean).join("\n\n"), lang }, safeText);
       }
       // Not an answer to the check's question: the check has ended. Answer the message as usual below,
@@ -279,7 +271,7 @@ export class Conversation {
       const current = user.country && kb.guide(user.country) ? user.country : undefined;
       const reply = current
         ? MESSAGES[lang].welcomeBack(guideName(kb, current, lang))
-        : this.welcome(lang, isNew);
+        : MESSAGES[lang].welcome;
       await store.addTurn(msg.userKey, "bot", reply);
       const menu = this.menu(msg);
       return out({ text: reply, lang, ...(menu ? { buttons: menu } : {}) }, safeText);
@@ -310,11 +302,7 @@ export class Conversation {
       return out({ text: m.error, lang, ...(country ? { country } : {}) }, safeText);
     }
 
-    const parts = [
-      masked ? m.personalRemoved : "",
-      answerText,
-      isNew ? m.privacy(this.deps.privacyLink) : "",
-    ];
+    const parts = [masked ? m.personalRemoved : "", answerText];
     const reply = parts.filter(Boolean).join("\n\n");
     const turnId = await store.addTurn(msg.userKey, "bot", answerText);
     const buttons = this.buttonsFor(msg, answerText, turnId);
@@ -381,7 +369,7 @@ export class Conversation {
     const decision = await guard.check(msg.channel, msg.userKey, msg.ipKey);
     if (!decision.ok) return decision.notify ? { text: m.refusal[decision.reason ?? "minute"], lang } : null;
 
-    const { user, isNew } = await store.touch(msg.userKey);
+    const { user } = await store.touch(msg.userKey);
     const { text: safeCaption, masked } = maskPersonal(caption);
     const visaExpected = openVisaEvidence(user.checkFlow);
     if (visaExpected && this.deps.visaFlow?.readsScreenshots) {
@@ -401,11 +389,7 @@ export class Conversation {
         [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
       );
       await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
-      const parts = [
-        masked ? m.personalRemoved : "",
-        answer.text,
-        isNew ? m.privacy(this.deps.privacyLink) : "",
-      ];
+      const parts = [masked ? m.personalRemoved : "", answer.text];
       return { text: parts.filter(Boolean).join("\n\n"), lang };
     }
     if (!flow) return { text: bilingual((mm) => mm.sendText), lang: "bn" };
@@ -434,18 +418,7 @@ export class Conversation {
       [answer.note || m.fileNote, safeCaption].filter(Boolean).join(" "),
     );
     await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
-    const parts = [
-      masked ? m.personalRemoved : "",
-      answer.text,
-      isNew ? m.privacy(this.deps.privacyLink) : "",
-    ];
+    const parts = [masked ? m.personalRemoved : "", answer.text];
     return { text: parts.filter(Boolean).join("\n\n"), lang, ...(guide ? { country: guide } : {}) };
-  }
-
-  /** The welcome (Telegram /start, or a first "hi"), with the privacy notice for a new person. */
-  private welcome(lang: Lang, isNew: boolean): string {
-    const m = MESSAGES[lang];
-    const welcome = m.welcome(countryList(this.deps.kb(), lang));
-    return isNew ? `${welcome}\n\n${m.privacy(this.deps.privacyLink)}` : welcome;
   }
 }

@@ -220,7 +220,7 @@ describe("Telegram", () => {
     });
     expect(res.status).toBe(200);
     const sent = await waitFor(() =>
-      calls.find((c) => JSON.stringify(c.body).includes("I answer questions")),
+      calls.find((c) => JSON.stringify(c.body).includes("Ask me anything about going abroad")),
     );
     expect(sent.url).toContain("api.telegram.org");
   });

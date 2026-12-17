@@ -60,19 +60,22 @@ describe("Conversation", () => {
     expect(reply?.text).toContain(MESSAGES.en.sendText);
   });
 
-  it("welcomes a first 'hi' with the country list and the privacy notice", async () => {
-    const reply = await conversation().handle(msg("hi"));
-    expect(reply?.text).toContain("I have guides for: Saudi Arabia, Malaysia");
-    expect(reply?.text).toContain("Privacy:");
-    expect(reply?.text).toContain("https://bot.example/privacy");
-    // Second time: no privacy notice.
-    expect((await conversation().handle(msg("hello")))?.text).not.toContain("Privacy:");
+  it("welcomes a first 'hi' in two lines, and keeps the privacy link for help", async () => {
+    const c = conversation();
+    const reply = await c.handle(msg("hi"));
+    expect(reply?.text).toBe(MESSAGES.en.welcome);
+    expect((await c.handle(msg("help")))?.text).toContain("https://bot.example/privacy");
+  });
+
+  it("doesn't add a privacy notice to a new person's first answer", async () => {
+    const ai: Answerer = { mode: "ai", answer: async () => ({ text: "উত্তর" }) };
+    expect((await conversation(ai).handle(msg("ami bidesh jaite chai")))?.text).toBe("উত্তর");
   });
 
   it("replies in Bangla to Bangla", async () => {
     const reply = await conversation().handle(msg("হাই"));
     expect(reply?.lang).toBe("bn");
-    expect(reply?.text).toContain("যেসব দেশের গাইড আছে: সৌদি আরব, মালয়েশিয়া");
+    expect(reply?.text).toBe(MESSAGES.bn.welcome);
   });
 
   it("remembers the guide and searches it", async () => {
@@ -126,7 +129,7 @@ describe("Conversation", () => {
 
   it("answers /start with the welcome", async () => {
     const reply = await conversation().handle(msg("/start@NavigatorBot", { channel: "telegram" }));
-    expect(reply?.text).toContain("Hello! I answer questions");
+    expect(reply?.text).toBe(MESSAGES.en.welcome);
   });
 
   it("apologises when answering fails, and records AI cost", async () => {

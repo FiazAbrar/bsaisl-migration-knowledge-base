@@ -23,7 +23,6 @@
     "kb:check": "node src/kb/cli.ts check",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "node --env-file-if-exists=.env src/db/migrate.ts",
-    "eval": "node --env-file-if-exists=.env evals/run.ts",
     "retention": "node --env-file-if-exists=.env src/memory/retention-cli.ts",
     "verify": "node --env-file-if-exists=.env src/verify/cli.ts",
     "verify:health": "node --env-file-if-exists=.env src/verify/cli.ts health",

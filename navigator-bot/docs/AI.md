@@ -67,14 +67,14 @@ the same guides, the same employer and visa checks.
 
 No keyword search. The model reads the guides the way a person uses a book: contents first, then the pages.
 
-1. The system prompt holds the contents list of every shared guide (FAQ, dalal scams, departure, agencies
-   and the others), and, once the country is known, that country's. Each line is a section's `[id]` and
-   heading, indented under its parent.
-2. The model picks sections by their headings and opens them with `read_sections` (up to 6 a call; a section
-   is at most 900 words).
-3. If it needs another country's contents, it calls `list_guide_sections`.
+1. The system prompt holds the contents of every guide, shared and country: each section's `[id]` and heading,
+   indented under its parent (the country guides' part is about 50,000 tokens, cached). It also holds every country guide's own "In one
+   minute" summary, so the bot can compare countries without opening 21 guides.
+2. The model picks sections by their headings and opens them with `read_sections`, up to 10 a call, from any
+   mix of guides (a section is at most 900 words).
+3. If what it read points elsewhere or doesn't answer the question, it opens more.
 4. It answers only from what it opened. The number check (`src/ai/numbers.ts`) then makes sure every amount,
-   phone number and year in the answer appears in that text; if one doesn't, the model is asked once to fix it.
+   phone number and year in the answer appears in that text, or is a sum of numbers shown in the answer; if not, the model is asked once to fix it.
 
 A typical answer takes 3 steps (open sections, sometimes open more, write). Each step sends the whole
 conversation again, about 20k tokens, so one answer reads about 60k input tokens in all.
@@ -134,23 +134,5 @@ open more sections cost more. Each answer's tokens, cache reads and writes, and 
 
 All in `.env.example`, with explanations: `OPENROUTER_API_KEY`, `LLM_MODEL`, `LLM_SMALL_MODEL`,
 `LLM_FALLBACK_MODEL`, `LLM_TIMEOUT_MS`, `LLM_MAX_OUTPUT_TOKENS`, `CONTEXT_TOKEN_BUDGET` (how much of the
-conversation the model sees, besides the profile card and summary), `EVAL_MODELS`, `BUDGET_*_USD`,
+conversation the model sees, besides the profile card and summary), `BUDGET_*_USD`,
 `VOICE_NOTES`, `VOICE_MODEL`, `VOICE_MAX_MB`, `VOICE_MAX_SECONDS`, `GUARD_VOICE_PER_DAY`.
-
-## Comparing models and prompts
-
-Set `EVAL_MODELS=model-a,model-b` (or pass `--models`) and run `npm run eval`: each model answers every
-question in `evals/questions.csv`, 4 at a time (`--concurrency`). Each answer is graded twice:
-
-- **By code**, the same every run (`evals/checks.ts`): numbers not found in the guide text the AI opened,
-  over 180 words, not in Bangla script, Bangla and English digits mixed (before the bot's tidy-up), "Tk" in
-  Bangla text, no source line, citation ids shown, plus cost, time and tool steps.
-- **By a judge model** (`--judge`, default `anthropic/claude-opus-5.5`, a stronger model than the one
-  answering), given the question, `must_include`, `must_not` and the guide text the AI opened: does the
-  answer cover the required points, avoid the forbidden ones, say only what that text supports, and keep
-  each fact to the group, document and country the guide gives it for?
-
-An answer passes only if all of these hold. `--prompt <file>` answers with another version of
-`prompts/system.md`, so a prompt change is measured against the current one on the same questions.
-Results go to `evals/results/` (not committed), one row per answer with the reasons. Every run costs money;
-the summary prints the total.

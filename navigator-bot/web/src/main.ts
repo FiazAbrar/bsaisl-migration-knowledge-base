@@ -500,12 +500,7 @@ function shareButton(bubble: HTMLElement): HTMLButtonElement {
  * as on WhatsApp (src/conversation/buttons.ts). A tap sends the digit. Only the latest answer has them.
  */
 function addChoices(bubble: HTMLElement, reply: string): void {
-  // The privacy notice follows a first answer; the choices are in the answer before it.
-  const answer = reply
-    .split(/\n\s*\n/)
-    .filter((p) => !/^\**\s*(গোপনীয়তা|Privacy)\s*:/u.test(p.trim()))
-    .join("\n\n");
-  const choices = followUpChoices(answer);
+  const choices = followUpChoices(reply);
   if (choices.length < 2) return;
   const box = document.createElement("div");
   box.className = "choices";
