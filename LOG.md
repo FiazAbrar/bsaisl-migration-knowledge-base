@@ -18,6 +18,15 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Malaysia: the agreement runs out on 18 December, and what people who went say · agent for Abrar
+
+- **Why:** the guide said the 2021 agreement ends on 31 December. It ends on 18 December. Recruitment has just restarted, so people are deciding now.
+- **Done:** the date, everywhere the guide says it: a protocol extending it by a year was agreed but not signed on 13 December, and a new agreement is aimed for by March 2027. The first 103 workers landed on 27 November. Tk 1,54,000 is reported as the most a private agency may charge (one TV report ties it to BOESL; the order itself was not found). Clearances to 15 December. A new last part of Background, "What people who went say", from 21 YouTube videos, with two worked sums and what to ask before paying.
+- **Also:** the FAQ said in two places that the medical tests were not approved. They began in November; both lines are corrected, with the first flight and the maximum price.
+- **Where:** `countries/malaysia/`, `global/faq/`. The method and the trace come with the next pull request, in `passes/2026-12-17-jobs-study/`.
+- **Checked by:** a fresh checker who had not seen the work went through the cited sentences against the saved sources and the sums again. About ten problems, all fixed. Nobody who has been through it has read it yet.
+- **Open:** whether the protocol is signed; whether any private agency has sent workers yet, and at what price.
+
 ## 2026-12-17 · Fix: the bot couldn't read the facts of ten guides · agent for Abrar
 
 - **What went wrong:** `facts.py` added rows with one kind of line ending to files that use the other, and the bot's reader gave up on the mix. In ten guides, among them Saudi Arabia, Germany, Japan and the UAE, it lost the marks that tell an official fact from a news report or a video. Guides and answers still worked. The pull-request check said OK, because the problem was only a warning on the bot's health page.
