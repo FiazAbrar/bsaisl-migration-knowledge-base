@@ -67,14 +67,12 @@ the same guides, the same employer and visa checks.
 
 No keyword search. The model reads the guides the way a person uses a book: contents first, then the pages.
 
-1. The system prompt holds the contents list of every shared guide (FAQ, dalal scams, departure, agencies
-   and the others), and, once the country is known, that country's. Each line is a section's `[id]` and
-   heading, indented under its parent.
-   It also holds every country guide's own "In one minute" summary (about 5,900 words in all), so the bot can
-   compare countries without opening 21 guides.
-2. The model picks sections by their headings and opens them with `read_sections` (up to 6 a call; a section
-   is at most 900 words).
-3. If it needs another country's contents, it calls `list_guide_sections`.
+1. The system prompt holds the contents of every guide, shared and country: each section's `[id]` and heading,
+   indented under its parent (the country guides' part is about 50,000 tokens, cached). It also holds every country guide's own "In one
+   minute" summary, so the bot can compare countries without opening 21 guides.
+2. The model picks sections by their headings and opens them with `read_sections`, up to 10 a call, from any
+   mix of guides (a section is at most 900 words).
+3. If what it read points elsewhere or doesn't answer the question, it opens more.
 4. It answers only from what it opened. The number check (`src/ai/numbers.ts`) then makes sure every amount,
    phone number and year in the answer appears in that text, or is a sum of numbers shown in the answer; if not, the model is asked once to fix it.
 

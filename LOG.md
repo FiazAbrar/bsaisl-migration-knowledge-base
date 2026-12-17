@@ -18,6 +18,13 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Bot: sees the contents of every guide at once · agent for Abrar
+
+- **Why:** it saw only the shared guides' contents and the chosen country's, so a question across countries meant fetching contents guide by guide.
+- **Done:** the contents of all guides (3,633 sections, each with its number and heading) are in the prompt. `list_guide_sections` is gone; `read_sections` is the only tool and opens up to 10 sections from any mix of guides.
+- **Checked by:** asked the model one question once (a phone repairer asking where the trade is worth something): it opened three FAQ sections, 19 seconds. The prompt grew from about 34,000 to 84,000 tokens: $0.37 for that uncached answer. Cached answers are estimated to cost $0.02-0.03 more each; not measured.
+- **Open:** the guides say almost nothing about which trade is wanted where and what it pays; nothing at all on phone repair. The bot also missed that Korean factories take people for electronics, because that line sits under a heading that doesn't say so ("Step 1: Check you qualify"). If cost matters, shorten the index.
+
 ## 2026-12-17 · Bot: sees every country's "In one minute" summary; shows choices to someone who doesn't know where to start · agent for Abrar
 
 - **Why:** "I don't know where to go" got questions back. The bot only saw one country's contents at a time, so it couldn't compare countries.

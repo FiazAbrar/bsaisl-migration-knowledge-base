@@ -21,10 +21,10 @@ export function promptTemplate(): string {
 
 const title = (t: string) => (t.split(":")[0] ?? t).trim();
 
-/** Contents lists of every shared guide (about 4,300 tokens in all). Same for everyone, so it caches. */
-function sharedContents(kb: KnowledgeBase): string {
+/** The contents of every guide of one kind: each section's [id] and heading. Same for everyone, so it caches. */
+function contentsOf(kb: KnowledgeBase, kind: "shared" | "country"): string {
   return kb
-    .listGuides("shared")
+    .listGuides(kind)
     .map((g) => `### ${title(g.title)} (${g.slug})\n${contentsList(kb, g.slug)}`)
     .join("\n\n");
 }
@@ -63,8 +63,8 @@ export function systemPrompt(kb: KnowledgeBase, ctx: PromptContext, today = new 
 
 /**
  * The system prompt in two parts. `fixed` is the same for everyone on a given day (rules, guide list,
- * shared contents): the answerer marks it for prompt caching so every conversation reuses it.
- * `conversation` is this person's: memory and the chosen country's contents.
+ * every guide's contents): the answerer marks it for prompt caching so every conversation reuses it.
+ * `conversation` is this person's: memory and the chosen country.
  */
 export function systemPromptParts(
   kb: KnowledgeBase,
@@ -85,7 +85,8 @@ export function systemPromptParts(
     .replaceAll("{{SHARED_GUIDES}}", shared)
     .replaceAll("{{COUNTRY_SUMMARIES}}", countrySummaries(kb))
     .replaceAll("{{KB_BUILT_AT}}", kb.meta.guidesUpdated)
-    .replaceAll("{{SHARED_CONTENTS}}", sharedContents(kb));
+    .replaceAll("{{SHARED_CONTENTS}}", contentsOf(kb, "shared"))
+    .replaceAll("{{COUNTRY_CONTENTS}}", contentsOf(kb, "country"));
 
   const memory: string[] = [];
   memory.push(`Channel: ${ctx.channel}.`);
@@ -98,11 +99,5 @@ export function systemPromptParts(
   if (card)
     memory.push(`What you know about this person from earlier messages (may be out of date):\n${card}`);
   if (ctx.context.summary) memory.push(`Summary of the earlier conversation:\n${ctx.context.summary}`);
-  const guide = ctx.country ? kb.guide(ctx.country) : undefined;
-  if (guide)
-    memory.push(
-      `Contents of the ${title(guide.title)} guide (${guide.slug}). Open sections with read_sections and their [id]:\n` +
-        contentsList(kb, guide.slug),
-    );
   return { fixed: filled, conversation: `## This conversation\n\n${memory.join("\n\n")}` };
 }

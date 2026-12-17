@@ -73,7 +73,7 @@ for 7 days. Messages sent while one is being answered are answered together.
 Set `OPENROUTER_API_KEY` and `LLM_MODEL` (an OpenRouter model id). Everything about the AI (the OpenRouter
 account and spend, models and prices, how an answer is found, prompt caching, measured cost per answer,
 limits and settings) is in [docs/AI.md](docs/AI.md). In short: the model gets the guides' contents lists in
-its prompt, opens the sections it needs with read-only tools (`read_sections`, `list_guide_sections`; no
+its prompt, opens the sections it needs with a read-only tool (`read_sections`; no
 web, no keyword search), answers in Bangla only from what it opened, and a number check holds it to the
 guide's figures. About $0.03 to $0.04 an answer with Sonnet 5.5 once the prompt is cached.
 

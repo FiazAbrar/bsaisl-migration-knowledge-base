@@ -162,6 +162,9 @@ describe("helpers", () => {
     expect(prompt).toContain(`[${malaysia?.id}] ${malaysia?.heading}`);
     expect(prompt).toContain("## Shared guides: contents");
     expect(prompt).toContain("## The countries in one minute");
+    // Every country's contents, not only the chosen one's.
+    const saudi = kb.sections.find((s) => s.slug === "saudi-arabia");
+    expect(prompt).toContain(`[${saudi?.id}] ${saudi?.heading}`);
   });
 });
 
@@ -179,7 +182,6 @@ describe("AiAnswerer", () => {
   it("opens sections from the contents, answers from them and adds up the cost", async () => {
     const section = kb.sections.find((s) => s.path.includes("Is it open now"));
     const { model, prompts } = scripted([
-      toolCall("list_guide_sections", { guide: "saudi-arabia" }, "c1"),
       toolCall("read_sections", { section_ids: [section?.id] }, "c2"),
       text("Reports say fees are capped at *165,000 taka*."),
     ]);
@@ -190,7 +192,7 @@ describe("AiAnswerer", () => {
     expect(answer.costUsd).toBeCloseTo(0.005);
     expect(JSON.stringify(prompts.at(-1))).toContain("165,000 taka (news report)");
     expect(answer.trace?.sections).toEqual([`${section?.slug} > ${section?.path}`]);
-    expect(answer.trace?.steps).toBe(3);
+    expect(answer.trace?.steps).toBe(2);
     expect(answer.trace?.retried).toBe(false);
   });
 
