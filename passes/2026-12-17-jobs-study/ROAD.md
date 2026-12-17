@@ -1,5 +1,7 @@
 # How to do one road, start to finish
 
+**Hard rule: no paid API** (OpenRouter or any other) unless the job can't be done without it and Abrar has said yes to that run and its price. Read, sort, check and write yourself.
+
 For the person or agent given one road. The question: if someone like me takes this road, what really happens? Read `SOURCING.md` too; both bind you. Work from this folder. Don't commit. Don't edit any `doc.md`, `LOG.md`, `roads/roads.csv` or `roads/searches.csv`.
 
 1. **Wait for the transcripts** in `roads/<road>/transcripts/` (`.done` appears when all are in). Read every one in full. They are Bangla, made by a machine.
