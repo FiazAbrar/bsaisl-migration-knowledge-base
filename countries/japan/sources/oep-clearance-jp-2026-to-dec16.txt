@@ -1,0 +1,10 @@
+PEOPLE CLEARED FOR JAPAN, 1 JANUARY TO 16 DECEMBER 2026
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026.
+Added up from the whole report (passes/2026-12-17-jobs-study/map/clearances.csv). December is counted to the 16th.
+A clearance is permission to leave. It doesn't show that the person flew, got in, or found work.
+
+Japan, all jobs, 1 January to 16 December 2026: 2,114 people, 1,791 men and 323 women. Japan is 23rd among countries.
+Japan, 1 to 16 December 2026: 119 people, 111 men and 8 women.
+Japan, 1 January to 31 December 2025: 1,564 people, 1,359 men and 205 women.
+All countries, all jobs, 1 January to 16 December 2026: 707,397 people.

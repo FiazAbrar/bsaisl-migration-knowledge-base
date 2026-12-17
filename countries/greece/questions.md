@@ -4,21 +4,24 @@ These are the questions the Greece doc can't yet answer, grouped by the doc's se
 
 ## Background
 
+- On what exact day does the MoU run out, and has it been renewed?
 - How many Bangladeshis have received a Greek seasonal or dependent-employment D visa through the Dhaka centre each year since 2023?
-- How many Bangladeshis did BMET (Bureau of Manpower, Employment and Training) clear for Greece each year from 2022 to 2026?
 - How does a Greek farm employer get the name and passport copy of a Bangladeshi worker in Bangladesh: through relatives already in Greece, BOESL (Bangladesh Overseas Employment and Services Limited, the government's recruiting company), or private agencies, and what do they charge?
-- What does a Bangladeshi farm worker in Manolada actually earn a day, with papers and without, and how much goes on housing?
+- What does a Bangladeshi farm worker on a seasonal visa actually earn a day, and how much goes on housing?
 - What does a broker or agency in Bangladesh charge for arranging a Greek employer's approval?
-- How long may a seasonal worker whose contract ends early stay in Greece to find a new employer, and how is the new contract registered on the permit?
+- How long may a seasonal worker on the permit stay in Greece without work while looking for a new employer?
+- What is the most an agency may lawfully charge for Greece?
+- What happened to the men who complained in March 2026?
 
 ## Work visa: seasonal worker under the 2022 MoU
 
 - Can the worker in Bangladesh get a copy or reference number of the employer's approval to check it is real before paying anyone?
 - Must the worker also get BMET clearance and a smart card for Greece, and is a BMET permission letter issued for Greek employers?
 - Does the Embassy apply the MoU's rules to Bangladeshis (passport valid two years after applying, contract of at least one year) or only GVCW's general 1.5-year passport rule?
-- Must a Bangladeshi applicant travel to New Delhi for the interview and the Dente medical, and what does the medical cost?
+- Which Indian visa is right for the interview and the Dente medical in New Delhi, and what does the medical cost?
 - How long does a seasonal work visa take from lodging in Dhaka to passport return?
-- Where and how does a seasonal worker apply for the residence permit after arrival, and what does it cost?
+- Has anyone whose employer was false got an extension or a permit through a new employer?
+- Who gives free legal help to stranded farm workers in Athens and Patras, and in which languages?
 
 ## Regularisation of Bangladeshis already in Greece
 
@@ -35,7 +38,7 @@ These are the questions the Greece doc can't yet answer, grouped by the doc's se
 ## Asylum
 
 - Was the July 2025 suspension renewed after October 2025, or can a Bangladeshi landing on Crete in 2026 lodge an asylum claim?
-- Does Greece list Bangladesh as a safe country of origin, and what share of Bangladeshi asylum claims did it reject in 2025?
+- Is Bangladesh on Greece's written list of safe countries of origin?
 
 ## Living without papers and deportation
 
@@ -43,7 +46,7 @@ These are the questions the Greece doc can't yet answer, grouped by the doc's se
 
 ## Work and life in Greece
 
-- Where does a farm worker in Manolada complain if not paid: the Labour Inspectorate (SEPE) office in Patras or Pyrgos, or elsewhere, and in which language?
+- In which languages does the Labour Inspectorate take complaints, which office covers Manolada, and does it tell the police about a worker without papers?
 
 ## If a worker dies in Greece
 
@@ -51,4 +54,4 @@ These are the questions the Greece doc can't yet answer, grouped by the doc's se
 
 ## Contacts
 
-- Does the Bangladesh Embassy in Athens have a labour welfare wing, and what is its phone number?
+- What is the phone number of the labour secretary at the Bangladesh Embassy in Athens?

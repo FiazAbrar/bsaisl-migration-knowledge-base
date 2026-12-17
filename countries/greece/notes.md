@@ -73,3 +73,12 @@ See the ledger (xledger-greece.json): the October 2026 Habiganj sinking and the 
 - Bangladesh Embassy Athens contact and wing-wise contact pages: the site's menu links are empty in the saved HTML; the address and phones were read from the letterhead of a scanned notice. Should prove the labour wing's existence and phone. Suggested name: bd-athens-contact.
 
 - **Visa-centre contractors as sources (24 Nov 2026):** GVCW, the company the Greek embassy appoints to take visa applications in Dhaka, is kept as an official source for the checklist, fees and payment rules it publishes on the embassy's behalf, the same treatment as IVAC for India and VFS for Canada and the UK. Its pages are not laws; where a ministry page states the same rule, the ministry page is cited instead.
+
+## What people say, and the law on seasonal work, 2026-12-17
+
+- 22 YouTube videos read for the jobs study (passes/2026-12-17-jobs-study/roads/greece/). Facts YT0001 to YT0096. Lines that could help someone travel, stay or work against the law were cut from sources/yt-*.
+- **How many went:** news says about 500 or fewer in two years; the clearance report has 802 for 2024 and 2025. A clearance isn't an arrival. Both are shown.
+- **End of the MoU:** one unnamed official says February 2027 (bdnews24, 11 December 2026). Article 16 counts five years from entry into force, a date we don't have. Law 5038/2023 covers seasonal workers of every country, so the official's "legal travel would end" may be too strong.
+- **Leaving after five years:** the MoU says so; Article 66(7) of Law 5038/2023 allows renewal up to ten years in all. Not settled for Bangladeshis.
+- **Law 5038/2023** was read in its April 2023 text, Articles 23 and 63 to 66. Law 5275/2026 changes Articles 27 and 82, not 63, 64 or 66. Other laws since 2023 weren't checked.
+- Not opened: gov.gr's labour complaint page (403).
