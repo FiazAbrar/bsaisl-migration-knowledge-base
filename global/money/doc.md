@@ -1,10 +1,83 @@
 # Sending money home
 
-How people working abroad send money to Bangladesh, what it costs, the official incentive, the hundi trade and its risks, and what customs allows on the way home, as of November 2026. Each country's own doc gives what is specific to sending money from that country. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
+How people working abroad send money to Bangladesh, what it costs, the official incentive, the hundi trade and its risks, and what customs allows on the way home, as of November 2026. It also tells how to pay for the journey without ruining the family, who should hold the money at home, and how people lose it (December 2026). Each country's own doc gives what is specific to sending money from that country. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
 
 ## In one minute
 
 A new worker usually needs six months to a year abroad before sending money home, experts told Prothom Alo in 2024 [GM0005]. Money then comes one of two ways. Through a bank, an exchange house or a mobile wallet such as bKash, it earns the family the government's 2.5% cash incentive; from October 2023 banks added another 2.5% of their own, until they stopped in May 2024, and in September 2024 the government's 2.5% was the only incentive paid [GM0001, GM0039, GM0059, GM0122]. Through hundi, the informal and illegal money-transfer trade, an agent abroad takes the worker's riyals or dirhams and a partner in Bangladesh pays the family in taka, often at a better rate, through networks that reach remote villages, and sometimes on credit [GM0007, GM0006, GM0010, GM0011]. Workers who borrowed heavily to go are pulled to whichever channel pays more, because they want to clear the debt fast [GM0009]. Banker Mamun Rashid wrote in 2024 that the foreign currency hundi collects stays abroad, where it is used for under-invoicing, tax evasion on imports or moving assets out of Bangladesh [GM0050]. In 2024 a former finance minister put the legal share at only 51% of the money migrants send [GM0045]. The gap between the bank rate and the hundi rate decides much of this, and it moves: in December 2023 a migrant got Tk 109.50 a dollar through a bank, while hundi paid more; in May 2024, after Bangladesh Bank changed how the rate is set, a remittance dollar fetched about Tk 120 with the government incentive, and from late August 2024 banks agreed to pay exchange houses no more than Tk 120 a dollar [GM0001, GM0007, GM0059, GM0112]. When the official rate was allowed to rise in 2024, legal remittances grew and the gap with hundi narrowed a lot, economic analyst Mamun Rashid wrote [GM0108]. In September 2024 Bangladesh Bank's governor said that, for the first time, a remittance dollar fetched more at a bank than on the open market; by December 2024 banks were paying up to Tk 127.50, and that month migrants sent USD 2.639 billion, the most ever [GM0150, GM0164, GM0169]. In March 2025, before Eid-ul-Fitr, USD 3.29 billion came, a new monthly record; bankers put the rise in legal remittances mainly down to less money laundering [GM0206, GM0199]. In May 2025 Bangladesh Bank left the dollar rate to the market to meet the conditions of its IMF (International Monetary Fund) loan; by late June 2025 banks were paying exchange houses Tk 122.70 to Tk 122.80 a dollar (see How the rate is set) [GM0208, GM0219]. Fiscal year 2024-25 brought a record of about USD 30.33 billion, and calendar 2025 USD 32.82 billion [GM0234, GM0257]. In January 2026 the dollar traded at Tk 122 to Tk 123, and people in banking said the government's 2.5% incentive together with the market-based rate had narrowed the gap between the hundi and bank rates [GM0262, GM0260]. In March 2026 migrants sent USD 3.75 billion, a new monthly record, during Eid-ul-Fitr and the war of the United States and Israel with Iran, and in fiscal year 2025-26 USD 35.59 billion, the most ever [GM0288, GM0289, GM0352]. In the 2026-27 budget speech of 11 June 2026 the finance minister said the 2.5% incentive would continue [OM0105]. Sending USD 200 from Saudi Arabia, Qatar, Oman, Kuwait, Malaysia or Singapore cost from about 3.4% to 9% of the amount through money transfer firms in July to September 2025, and up to about 16% through some banks (see What sending costs) [OM0048, OM0045, OM0022, OM0031]. From June to October 2026 monthly remittances stayed below USD 3 billion [GM0358, GM0342]. In late October 2026 banks traded dollars among themselves at up to Tk 123.99 and bought cash dollars from returnees at Tk 123 to Tk 125.50, while Motijheel money changers paid up to Tk 128 (see What a remittance dollar fetched) [GM0360, GM0361, GM0362, GM0363]. A government "Probashi Card" for migrants, starting as a Janata Bank debit card, was due to be piloted from September 2026; Prothom Alo reported on 5 September 2026 that it had not yet been introduced and was still being prepared, and in October 2026 the state minister for expatriates' welfare said it was being piloted in four to five countries and that a 3% incentive for cardholders was planned (see The Probashi Card) [GM0329, GM0351, GM0425, GM0426, GM0381, GM0379]. Since 1 December 2024 a migrant can put any amount into the Wage Earners' Development Bond, a government savings bond paying 9 to 12% free of income tax (see Wage Earners' Development Bond) [GM0130, OM0051, OM0056, OM0057]. A migrant can also join the government's universal pension through its Probash scheme, paying from abroad in foreign currency (see Pension) [OM0062, OM0065].
+
+## Paying for the journey
+
+This part is about money before the first pay comes. People tell it on video and to newspapers. They show what can happen, not how often.
+
+### Three sums to write down before you borrow
+
+1. **The whole cost.** Not only the visa: the passport, the medical, the ticket, the clothes, and the interest until it is paid back.
+2. **The first months with nothing.** An electrician from Pabna, about twenty years in Saudi Arabia, says: don't come on a loan thinking you will pay the instalments from there. It can be six months or a year before you can pay anything (Kebria RJ, January 2026) [HM0015]. A PKB manager says the same of many borrowers: four or five months or longer without work, with about Tk 14,000 due each month (FAQ, Can I get a government loan to go abroad?). Five such months are Tk 70,000. Put that aside before you fly, or don't take the loan yet.
+3. **What the house eats.** Count rice, school, medicine and the old loans for six months. When the electrician went in 2002, his family had sold a bigha for Tk 60,000 and borrowed the rest [HM0013]. For years he could send almost nothing. His parents and sister went two or three days at a time without food, and nobody told him until he came home [HM0014].
+
+If the three sums together are more than you can find without selling the house or the last land, wait. Look for a cheaper country or a licensed agency with a lower price, or learn a trade first (Skills and training guide). Waiting a year costs less than losing the land.
+
+### Which money to use first
+
+Take them in this order, and stop when you have enough:
+
+1. **What you have saved,** and jewellery you can spare.
+2. **Family who ask no interest.** Write it down all the same: how much, and when it is paid back. A loan from a brother can break a family too.
+3. **PKB, the government bank for migrants:** up to Tk 3 lakh at 9% simple interest (Services guide, The PKB migration loan). It pays out only after the visa and the clearance card. So an agency that wants all its money before that can't be paid from it. A man who wanted to go to Saudi Arabia says that he was asked for Tk 12,000 and a government officer's cheques first (News Flash 71, May 2025) [HM0006, HM0007]. What it should really cost is in the Services guide, What borrowers say.
+4. **A microcredit NGO:** it may charge at most 24% a year (FAQ, Should I borrow from a moneylender?). The weekly or monthly instalment starts at once, long before your first pay.
+5. **A moneylender is last, or never.** In a survey of 2020 most such debt cost 50 to 150% a year (the same part of the FAQ).
+
+**Never borrow from the person who sells you the job,** and take no loan he "arranges". An engineer who works at PKB showed ten loan files that the bank had cancelled in one day, because the guarantors' bank statements were false. One borrower said an agency had promised all ten of them the loan and prepared the papers (RIFAT OVI - Life Talks, October 2025) [HM0008, HM0009]. The borrower signs for a false paper, not the agency. Go to the branch yourself [HM0010].
+
+### The guarantor carries it too
+
+The bank will ask for someone who can pay if you can't. Tell him the truth before he signs:
+
+- **He can be made to pay all of it, not half.** The bank sues both of you together. The court takes from your property first and then from his. If he pays, the judgment passes to him, and he can collect from you (Artha Rin Adalat Act 2003, section 6(5)) [HM0001, HM0079, HM0080].
+- His name goes on Bangladesh Bank's credit list when you stop paying, and the court can sell his property [HM0002]. On 31 August 2025 guarantors were being sued in 10,211 cases in Dhaka's loan courts, The Business Standard found [HM0003, HM0081]. Those loans come to about Tk 7 crore each on average, far bigger than yours. We found no case about a PKB loan.
+- So agree now: who pays the instalment if your first pay is late, from which account, and who tells him.
+
+### If you give land against money
+
+**The one safe step, whatever the answers below turn out to be:** before you sign anything or take the money, show the draft to the government's free legal aid. Call **16699**, free in Bangladesh, or **+8809612316699** from abroad, at the price of the call. Advice is free for anyone (Services guide, Free legal help from the government).
+
+This is the old way in the village. You get the money, the lender gets the land and its harvest, and you get the land back when you return the whole sum [HM0011]. The Pabna electrician's father did it plot by plot to pay for seed and fertiliser. The debt never became smaller by itself. In the end the only ways out were to pay all of it at once, or to sell the land, often to the man who already had it [HM0012].
+
+**That is the custom. For a farmer's land the law says something better** (State Acquisition and Tenancy Act 1950, sections 95 and 95A):
+
+- **Seven years at most.** The lender may hold the land for no longer, whatever you agreed [HM0059].
+- **Then it comes back without a taka.** The loan and its interest count as paid by the harvest of those years [HM0060]. This is sure only for a registered paper of the right kind.
+- **If you want it back sooner,** you pay only for the years that are left [HM0061]. You took Tk 70,000 for seven years and want it back after four: you pay three sevenths, Tk 30,000. (Our own sum.)
+- **Only one kind is allowed:** the complete usufructuary mortgage, in Bangla **খায়খালাসী বন্ধক** (khai-khalasi) [HM0087]. "Complete" means that the harvest pays off the whole loan. Any other kind is void [HM0059, HM0062].
+- **It must be registered** at the sub-registry office. A paper that isn't registered is void [HM0062].
+- **If he won't give the land back,** you can apply to the magistrate, or to an officer the government has named for it, who can order him to [HM0063].
+
+A man from Fulbaria, Mymensingh, did it for a job abroad and lost about Tk 18 lakh in eight months (Amin Agro, July 2026) [HM0016].
+
+- Never give the plot with the house on it.
+- Have it written as a **complete** usufructuary mortgage, **খায়খালাসী বন্ধক**, for a fixed number of years, seven at most, and **registered**. It must say that the harvest of those years pays off the whole loan, and that the land then comes back with nothing to pay. If it says that you must return the money, it isn't the kind the law allows, and it is void.
+- A private paper on a stamp isn't enough. Write in how much money, which plot and until when. Keep a copy.
+- Don't sign a sale deed "only as security". If you have already signed one with a promise to sell back, take both papers to legal aid. The law treats a sale with an agreement to sell back as such a mortgage, for seven years at most [HM0064].
+- **If your land is with a lender now,** look at the date. If seven years have passed, go to legal aid with whatever paper you have, before you pay anything. Don't take the land back by force.
+
+> **Need to know**
+> - What does the court do when the old paper was never registered, as in most villages? A legal aid lawyer should confirm.
+> - A paper for longer than seven years: is it void, or does it count as seven years? The law's text leaves it unclear. Section 95(3) says void. Section 95A counts land given for a fixed time against money as a mortgage for seven years at most, whatever the paper says [HM0062, HM0064]. A lawyer should confirm.
+> - Who takes the application today, where the law says "Subdivisional Magistrate"?
+
+### If you can't pay an instalment
+
+- **Speak first.** Go to the branch, or send your guarantor, before the date and not after it. Say what happened and what you can pay.
+- **Know the clock.** Since 1 April 2025 a bank loan is overdue from the day after the date, the managing director of Mutual Trust Bank explained (The Business Standard, December 2024) [HM0004]. After about three months it is a classified loan, the first of three steps. After six months it is doubtful, after twelve it is bad [HM0078]. An overdue loan already shows on the credit list, and penal interest may be added [HM0005]. This is for banks. An NGO has its own rules: ask for them in writing.
+- **Pay something each month and keep the slip.** A man who lost what he had earned in South Korea, and then his shop, owes Tk 20 lakh. He earns Tk 500 to 1,000 a day on foot, and the day he was filmed he had just paid Tk 7,000 into the bank. He was afraid of a court case if he didn't pay Tk 20,000 that month (Traveler Mijan, September 2026) [HM0024].
+- **Don't take a new loan to pay the old one.** When a second NGO comes to the door, stop and talk to the first.
+- If you came home within six months of taking a PKB loan, or the borrower has died, part or all of it can be written off (Services guide, The loan risk cover).
+- If the debt makes someone say that he can't go on: Services guide, If someone says he can't go on. A debt can be talked about. He can't be replaced.
+
+> **Need to know**
+> - What does PKB really do after the third missed instalment: whom does it call, and has it ever given more time to a man who found no work?
+> - What does a moneylender ask in 2026 in your district, by the month, and what does he take when it isn't paid?
 
 ## Ways to send money and what each costs
 
@@ -83,6 +156,25 @@ To cash out remittance money at an ATM:
 
 > **Need to know**
 > - Are bKash's cash-out charges (Tk 7 per Tk 1,000 at partner ATMs, Tk 18.50 at an agent, Tk 14.90 at a Priyo agent) unchanged in November 2026, and what do Nagad and Rocket charge to cash out remittance money?
+
+### False money apps
+
+A man in Riyadh put his money into an app that copied TapTap Send. The screen showed Tk 10.9 lakh, and he can't get it. A man from the next village tells how it went (hasan tech probashi, June 2025) [HM0034]:
+
+1. He saw an advert on Facebook. It promised him a business and cashback, not just a cheap transfer [HM0086]. He installed the app and gave it his ID.
+2. He sent SR 50, then SR 200. Both arrived [HM0035].
+3. The app gave more than Tk 33 for a riyal when the banks gave Tk 32.30 to 32.50 [HM0036].
+4. He put in SR 6,000. It showed on the screen, but didn't move. They told him to put in more to free it. He put in SR 10,000, then more, until he had no more [HM0037].
+
+What to take from it:
+
+- **A small sum that arrives proves nothing.** It is the bait.
+- **Money that needs more money to be set free is gone.** Stop there.
+- Install a money app only from Google Play or the App Store, from a link on the company's own website. Never from an advert, a message or a file someone sends.
+- Check that the company works in your country. The real TapTap Send did not open accounts in Saudi Arabia at that time, the video maker says [HM0038].
+- Never read out a code that comes by SMS. A family lost Tk 1.5 lakh when someone took over their son's imo account in Italy and asked them for money in his name (News24, June 2021) [HM0039]. If he asks for money by message, call him and hear his voice.
+
+If it has happened: call your bank's number at once and ask them to stop the transfer, then go to the police where you are. Keep the screenshots.
 
 ### Sending to a charity or institution at home
 
@@ -252,6 +344,20 @@ In July 2024 many migrants in the Middle East were reported to be buying gold ba
 - **Incentive alone:** a Prothom Alo editorial of November 2024 said the incentive announced when the dollar crisis grew did little, because nothing effective was done to stop hundi [GM0157].
 - **Ease:** an unskilled worker in Dubai, rather than go through an exchange house's complicated process, makes one phone call to a hundi operator, agrees a rate and the family is paid, Unilever Consumer Care chairman Masud Khan wrote in September 2024 [GM0125]. Selim Reza of North South University's Centre for Migration Studies wrote in May 2026 that hundi is still popular in many cases because it is fast and often seems more profitable, and that the complexity and cost of legal channels add to this [GM0297].
 
+### If the family's bKash or Nagad is stopped
+
+The family often doesn't know that the money came by hundi. They see only a bKash number they don't know.
+
+- **What the state did.** In November 2022 the BFIU, the unit against money laundering, stopped cash-out from 230 bKash, Nagad, Upay and Rocket accounts that had received hundi. Money could come in. It could not go out [HM0040]. The holders were sent to the company's customer centre [HM0041].
+- **What it looks for:** money after midnight, an account with only money in or only money out, four transactions in a minute [HM0042].
+- **What to do:** go to the customer centre with the NID and the phone. Bring the slip from the exchange house or the bank abroad, if you have one. With real remittance you have a paper. With hundi you have none. Pay nobody who says he can open it.
+- **It can also happen to people who did nothing.** In November 2026 a large number of accounts in Gopalganj were blocked after unrest there, and people couldn't take out their own money [HM0043].
+
+So don't keep the month's food money, or your savings, in one wallet only.
+
+> **Need to know**
+> - How long did the 230 families wait for their money, and did all of them get it?
+
 ### After the change of government
 
 The chief adviser of the interim government, Muhammad Yunus, called on migrants in his first address to the nation to send more through legal channels [GM0167]. Bankers said in October 2024 that the campaign of July-August not to send money legally had turned into a campaign to send it legally, and many were using banks [GM0152]. In January 2025 Bangladesh Bank's spokesperson Husne Ara Shikha said hundi had come somewhat under control because money laundering had fallen, and that banks were working harder to collect remittances to settle overdue foreign debts; Mutual Trust Bank's managing director Syed Mahbubur Rahman said less careless bank lending had cut laundering and so brought hundi under control [GM0171, GM0172]. In March 2025 bankers said migrants were choosing legal channels mainly because laundering had fallen [GM0199]; CPD (the Centre for Policy Dialogue, a private research body) research director Khondaker Golam Moazzem said in March 2025 that lower demand for laundering and hundi may have raised legal remittances [GM0204], and in June 2025 people in the sector credited the government's tough action against illegal channels together with the incentive [GM0217]. Mamun Rashid wrote in May 2025 that six banks owned by S Alam had acted almost as a cartel in the Middle East and Far East, collecting migrants' foreign currency and keeping it abroad for laundering or under-invoicing, giving workers advance loans before they went abroad and buying their currency at a higher price; he said this had stopped, so remittances were rising [GM0221, GM0222]. In January 2026 people in banking said the 2.5% incentive and the market-based exchange rate had narrowed the gap between the hundi and bank rates, so migrants were sending through banks instead of taking the risk of hundi [GM0260]. In February 2026 people in banking said hundi had shrunk because money laundering had fallen, and that a bank exchange rate stable for several months had drawn more money into legal channels [GM0284]. In September 2026 economists Jyoti Rahman and Asif Khan wrote that after the political change of 2024 the taka was stable and the reason to use hundi had effectively gone, so formal remittances reached record levels [GM0366]. In July 2026 former Bangladesh Bank chief economist Mustafa K Mujeri said a main reason for the rise in remittances was that less money came through hundi, through which money used to be laundered; the gap between the legal and illegal dollar price had narrowed, and sending and receiving money legally had become easier [GM0314, GM0315].
@@ -309,6 +415,8 @@ A Prothom Alo personal-finance piece of 4 March 2026, written as the Middle East
 
 ### Land and houses at home
 
+Land is what most people trust, and it can pay. A man who worked in South Korea bought land near Boalmari, Faridpur, in 2010-11 at Tk 8,000 a decimal. It is now worth Tk 50,000 to one lakh (Khamar BD, November 2026) [HM0051]. But somebody must guard it.
+
 A large part of the money migrants send goes into buying land or building houses, and because the owner is usually abroad, this often leads to land grabbing, forged papers, boundary and inheritance disputes and court cases, often against close relatives, Selim Reza of North South University's Centre for Migration Studies wrote in July 2026 [GM0319, GM0318, GM0320]. On 13 October 2026 the State Minister for Expatriates' Welfare and Overseas Employment, Md Nurul Haque, said the government planned, after talks with the land and law ministries, to resolve migrants' land disputes on priority within seven days [GM0382].
 
 One case, as reported in September 2025:
@@ -318,7 +426,68 @@ One case, as reported in September 2025:
 - **The police:** the station's officer-in-charge said they had his written complaint and would act after looking into it [GM0389].
 
 > **Need to know**
-> - How can a worker abroad register land in his own name and give a relative a power of attorney safely, and where can he get legal help with a property dispute from abroad?
+> - Where can a worker abroad get legal help with a property dispute?
+
+**Buying land in your own name while you are abroad**
+
+**The one safe step, whatever the answers below turn out to be:** before you sign anything or send money, show the draft to the government's free legal aid. Call **16699**, free in Bangladesh, or **+8809612316699** from abroad, at the price of the call. Advice is free for anyone (Services guide, Free legal help from the government).
+
+Whoever's name is on the registered deed owns the land (see Who holds the money at home, point 5). So the deed must name you as the buyer, whoever goes to the office for you.
+
+1. **Best: buy on leave, and sign yourself.** The buyer's photo, signature and left thumb print go on the deed beside the seller's [HM0067]. Let the papers be checked while you are still away, and keep the last day for the sub-registry office. Pay when the deed is signed.
+2. **If it can't wait, ask the sub-registry office first** whether someone with your power of attorney may sign as the buyer for you. The law doesn't say so plainly (see Need to know below). If the office says yes, give one person a power of attorney for this one thing. The paper names the plot, the price and the seller. It says that he may sign the purchase in your name, and that he may not sell, mortgage or lend. Have a lawyer or the legal aid office write it. If you change your mind, end it by registered letter with 30 days' notice, and tell the seller and the sub-registry office the same day. What he did before the notice still binds you [HM0090].
+3. **You sign it at the embassy or consulate, yourself** [HM0068, HM0070]. Dubai, as an example (December 2026): two sets of the paper on the government's form (Form 3), your passport or NID and a copy, a copy of his passport or NID, two photos of each of you, and for land the latest tax receipt (dakhila) and record of rights (khatian), which the seller has [HM0072]. AED 37 for up to five pages, ready in three working days [HM0071]. Other embassies have their own list and price: ask before you take a day off.
+4. **Send the original and its copy home at once.** Since February 2025 they must be sent within six months of the day the embassy authenticates them, bdnews24 reported in November 2025 [HM0088]. We haven't seen the gazette itself.
+   - **From the day the paper arrives in Bangladesh** the person you named has two months for the Ministry of Foreign Affairs, three for the stamp, and four for the sub-registry office where that applies [HM0091]. The High Court says that this holds for every kind of power of attorney signed abroad [HM0069]. Without it the paper can be worth nothing.
+   - London asks for the ministry within 60 days of **signing** [HM0089]. So count from the day you sign, and you are safe either way.
+   - **Start the stamp early.** In one case the treasury office in Dhaka took five months. The sub-registrar then refused the paper as too late, and it took a High Court order in December 2025 to have it registered [HM0092].
+5. **Ask for a photo of the deed the same day.** Read the buyer's name before anything else: yours, as on your NID, with your father's name and the plot number.
+6. **Then the mutation (namjari)** at the land office, also in your name, and the land tax paid in your name every year.
+
+> **Need to know**
+> - May someone with a power of attorney sign, and give his thumb print, in the buyer's place? It is uncertain. The law wants the photo, signature and thumb print of both parties on the deed, and doesn't say whether the buyer's attorney may give them [HM0067]. Ask at that office before you pay. A lawyer should confirm.
+> - The gazette of 12 February 2025 that changed the rules for powers of attorney: we haven't seen it. The report doesn't name the two, three and four months among the changes. A lawyer should confirm.
+
+### Who holds the money at home
+
+Nearly everyone who lost his money in these stories lost it to someone he loved. They all say the same thing: it was never written down, and it was all in somebody else's name.
+
+**What happened**
+
+- **Father, mother and sister.** A man from Bhola, 17 years in the Gulf, says he sent about Tk 5.5 crore to their three accounts. He built a large house there. In 2026 he married and asked for one bhori of the 15 bhori of gold he had bought. The quarrel began with that. Now he can't enter the house, and he has spent two days in custody in a case for Tk 16 lakh (Prothom News and Star News, October 2026) [HM0017, HM0018, HM0019, HM0052]. This is his side: the family did not answer the reporters. A local representative says that each side in turn has refused to sit down for a settlement [HM0083]. Neighbours had warned him for years. He had not believed them [HM0020]. A man with 12 years in Oman writes under the film that his mother and sisters keep him out of his house too, with five cases against him [HM0058].
+- **The manager.** A man who worked in South Korea from 2009 to 2013 sent Tk 70 lakh. Most of it went to the manager of the family's shop, month after month. When he came home the goods and the cash were gone. He doesn't blame his father, "an honest man" (Traveler Mijan, September 2026) [HM0021].
+- **A brother's children.** A man he worked with sent his father about Tk 1 crore. The father built a two-storey house and wrote it over to them [HM0022].
+- **A wife's account.** A man from Sirajganj, eight years in Malaysia, put everything and the savings plans in his wife's name. When the marriage broke he took bank papers for Tk 95 lakh to court. The case was dismissed: not proved, the magistrate said [HM0084]. Afterwards his lawyer told him that such a case doesn't work against a wife (RJ Nirob, October 2026) [HM0025, HM0026]. This is his side of a divorce.
+
+Wives lose it the same way, when a husband or a father keeps their pay (guide For women going abroad to work, Keep the pay in your own name). So this isn't about who is good or bad. It is about one person having all of it.
+
+**Two who arranged it well** (they wrote under these videos in October and November 2026)
+
+- A man who had worked abroad: "My money came to my own account. The mason's money went through one person I trusted. So nobody smelled the rest." They are all still on good terms [HM0056].
+- A wife: her husband first gave everything to his mother and brother, and got nothing back. Now there is one account in his name and two in hers. "We are well" [HM0057].
+
+**What people who thought about it do**
+
+1. **Your own account first.** Open it before you fly, in your name alone, with your phone number. A worker can open one with no money in it (see Foreign-currency accounts in Bangladeshi banks). Nobody else has the card, the PIN or a signed cheque.
+2. **The same sum home every month.** A man abroad who makes videos says: if you can send Tk 20,000, send Tk 20,000 every month and say that this is all. The house learns to live on it. If you send Tk 50,000, Tk 50,000 goes (Arif Jahan, June 2020) [HM0031]. Send it to the person who runs the kitchen: what the house needs, and no more [HM0028].
+3. **Save on pay day, before you send** [HM0032]. The man back from South Korea says: keep a quarter of it for yourself, until you die, and touch it for nobody. "However good a person is, never give anybody all of it" [HM0023].
+4. **Tell them that you save, and why.** If you send everything, nobody will believe you later when you say you have nothing [HM0033]. If you hide the savings, they find out, and then nothing you say is believed.
+5. **Land and house in your own name,** or in both names, husband and wife. Then her part is hers for good, whoever paid. Whoever's name is on the registered deed owns the land. The law forbids buying land in another's name for yourself. If you paid and the deed names your brother, the law takes it that you paid for his good, and no court may hear proof that you meant it for yourself (Land Reform Act 2023, section 5) [HM0065, HM0066]. How to do it from abroad: Land and houses at home, Buying land in your own name while you are abroad. Pay the seller straight into his own bank account, not through a relative, and keep every slip, a Dhaka lawyer says (Bangladesh Legal Support Program, July 2022) [HM0029, HM0030].
+6. **Once a year, count it together.** On leave or by video: what came, what it became, whose name is on it. Do it in the good years.
+7. **Name who gets it if you die,** on every account, and tell that person.
+
+**If you and your wife save together:** ask the bank for an account where both must sign to take money out. With the other kind, either one can empty it. She needs an account of her own too. It is fair to her, and it is safer for both.
+
+**If it has already gone wrong.** Money given to a wife is seen as upkeep of the family, the same lawyer says, so a court gives little of it back [HM0027]. Money given to in-laws or others as a loan, or for something they then didn't do, is different: with the bank papers you can bring a case, he says [HM0030].
+
+**If the land was already bought and registered in a relative's name, it is his or hers by law** [HM0066]. The way back is that they register it to you, for example as a gift or a sale. So ask while everyone is on good terms, and do it at the sub-registry office, not on paper between you. A house you built on your father's land stands on his land: ask him now to register your part to you.
+
+If they refuse, collect the papers first, then go to legal aid, before you go to the house. In Sirajganj the quarrel ended in blows and then in a dowry case against the man, which was later found false, he says [HM0054, HM0085]. In Bhola the cases came first: he found two when he came home on leave, went to jail, and was beaten when he came to the house after that, he says [HM0019, HM0055, HM0082].
+
+> **Need to know**
+> - Which families agreed about the money before he left, and what did they agree? We found many who wish they had, and only a few who did.
+> - Has a worker got back money or a house from his parents or brother through the village court or legal aid?
+> - What can a man still claim, if anything, for land he paid for and a house he built, when the deed is in a relative's name? A lawyer should confirm.
 
 ### Money left with relatives
 
@@ -337,7 +506,19 @@ To join and pay:
 3. Pay each month in foreign currency, by credit or debit card or online banking gateway, or from the bank account in Bangladesh he sends remittances to; taka payments from abroad are not accepted [OM0065, OM0069]. Card and mobile-wallet providers charge a service fee that does not go into the pension [OM0076]. If the full contribution is sent, the government's remittance incentive is added to the pension account on top [OM0068].
 4. If a payment is late, pay within a month to avoid a penalty; after that a late fee of 1% a day applies, and three missed payments in a row suspend the account until the arrears and fees are paid [OM0075].
 
-What he gets: from age 60, a monthly pension for life into a bank account or mobile wallet, free of income tax; it cannot be taken as a lump sum [OM0072, OM0126, OM0116]. Deposits cannot be cashed early, but he can borrow up to half of them with the authority's approval [OM0073]. If he stops paying, he still gets a pension on what he paid; if he dies before pension age, the nominee gets the whole amount at once; if he dies while drawing the pension, the nominee gets it until the date he would have turned 75 [OM0074, OM0077]. The highest profit rate credited for 2024-25 was 11.61% [OM0067]. The authority's helpdesk is 16131 or +88 09610 900800, 9 am to 5 pm Bangladesh time [OM0066].
+What he gets: from age 60, a monthly pension for life into a bank account or mobile wallet, free of income tax; for long it could not be taken as a lump sum (see the changes below) [OM0072, OM0126, OM0116]. Deposits cannot be cashed early, but he can borrow up to half of them with the authority's approval [OM0073]. If he stops paying, he still gets a pension on what he paid; if he dies before pension age, the nominee gets the whole amount at once; if he dies while drawing the pension, the nominee gets it until the date he would have turned 75 [OM0074, OM0077]. The board raised this to 80 on 17 September 2026, bdnews24 and Prothom Alo reported, but the Authority's own page still says 75 [HM0048, HM0076]. The highest profit rate credited for 2024-25 was 11.61% [OM0067]. The authority's helpdesk is 16131 or +88 09610 900800, 9 am to 5 pm Bangladesh time [OM0066].
+
+**Changed since, and not yet on every page:**
+
+- **Part of it as one sum.** In May 2025 the Authority's board decided that at 60 you may take 30% of what you have saved at once [HM0046]. The lowest monthly payment in Probash became Tk 1,000 [HM0049]. The Authority's own question page, read on 18 December 2026, still says that nothing can be taken as one sum except a loan [HM0075].
+- **If you die.** On 17 September 2026 the board raised the nominee's limit from 75 to 80 years and set the profit rate for 2025-26 at up to 11.72%, bdnews24 reported [HM0048]. The Authority's page still says 75 [HM0076].
+- **Not approved:** leaving the scheme after five years for someone who can't go on. The board talked about it on 17 September 2026 and didn't approve it [HM0047, HM0073].
+- **Not decided:** a pension from 55 [HM0074].
+- **Loans:** the Authority's page says that you can borrow half. Prothom Alo writes that loans were still only being discussed in September 2026 [HM0077].
+
+We found no changed rule for the 30% or the 80 years. So call 16131 before you count on them, and ask: "Has the rule been changed, and are loans being given yet?"
+
+**Who joins.** By September 2026 only 1,171 people abroad had joined, 97 of them women [HM0044]. A man in Saudi Arabia who makes videos calls it a risk and asks people to do the sum. Pay Tk 5,000 a month for 30 years and you have put in Tk 18 lakh. At about Tk 65,000 a month, the first 27 months only give you back your own money, and it all begins many years from now (Tareq im tv, April 2026) [HM0050]. Subscribers also say that a bank deposit pays more [HM0053]. What a bank doesn't give is a payment every month for as long as you live. The hard part is this: you can't take the money out when you come home at 40 and need it. Prothom Alo writes that someone who stops paying can in effect lose it; the Authority's own page says that he still gets a pension on what he paid [HM0045, OM0074]. So put in only what you will never need before you are 60, and keep your coming-home money somewhere else.
 
 ## Remittance numbers, kept short
 

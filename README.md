@@ -32,10 +32,11 @@ For all countries:
 - [Dalal scams](global/dalal-scams/): the tricks brokers and fake agencies use, how to spot each, and where to complain
 - [Departure bottlenecks](global/departure/): passports, police clearance, the Gulf medical, BMET clearance, offloading and bribes at the airport, refused entry and deportation
 - [Illegal routes](global/illegal-routes/): the irregular routes people are sold, how they end, and the law and help in Bangladesh
-- [Sending money home](global/money/): ways to send and what each costs, the incentive, exchange rates, hundi, the Wage Earners' Development Bond and the Probashi Card
+- [Sending money home](global/money/): paying for the journey, who holds the money at home, ways to send and what each costs, the incentive, exchange rates, hundi, the Wage Earners' Development Bond and the Probashi Card
 - [Skills and training before you go](global/skills/): whether a trade pays, which one, where to learn it and what it costs, the tests that count, the trade-test day, learning on the job abroad, courses for women
 - [Services for migrants and their families](global/services/): training, loans, the Welfare Board, help in a war or disaster, deaths abroad, reintegration
 - [For women going abroad to work](global/women/): deciding, keeping your own pay, the first days in the house, harassment and pregnancy, the embassy's safe home, the factory, coming home
+- [Coming home with something](global/coming-home/): when to come home, what returnees did with their savings and what they lost, running a business from abroad, not going at all, going again, who got which help
 - [Other destinations](global/other-destinations/): 23 countries with no doc of their own yet, from Prothom Alo reporting
 
 Each country and global folder has the same files:
