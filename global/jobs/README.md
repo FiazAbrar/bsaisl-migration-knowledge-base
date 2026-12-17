@@ -23,26 +23,32 @@ How many Bangladeshis were cleared to go for each kind of work from 1 January to
   - [4.2 Men on the household visa (amel manzil, আমেল মঞ্জিল)](#men-on-the-household-visa-amel-manzil-আমল-মঞজল)
 - [5 Building work](#building-work)
   - [5.1 Building work in Singapore](#building-work-in-singapore)
-- [6 Driving](#driving)
-  - [6.1 Driving in Kuwait](#driving-in-kuwait)
-  - [6.2 Driving in Qatar](#driving-in-qatar)
-- [7 How long until you get your money back](#how-long-until-you-get-your-money-back)
-  - [7.1 How to work it out for yourself](#how-to-work-it-out-for-yourself)
-- [8 Farming, gardening and animals](#farming-gardening-and-animals)
-- [9 Masonry, tiling and plaster](#masonry-tiling-and-plaster)
-- [10 Sewing and tailoring](#sewing-and-tailoring)
-  - [10.1 Sewing in a factory in Jordan](#sewing-in-a-factory-in-jordan)
-- [11 Cooking and baking](#cooking-and-baking)
-- [12 Welding](#welding)
-- [13 Electrical work](#electrical-work)
-- [14 Plumbing and pipes](#plumbing-and-pipes)
-- [15 Barbering and hairdressing](#barbering-and-hairdressing)
-- [16 Vehicle repair](#vehicle-repair)
-- [17 AC and cooling](#ac-and-cooling)
-- [18 Phone, mobile and electronics repair](#phone-mobile-and-electronics-repair)
-- [19 Caring for old, sick or young people](#caring-for-old-sick-or-young-people)
-- [20 Doors that are nearly shut](#doors-that-are-nearly-shut)
-- [21 Dangers](#dangers)
+- [6 Cleaning](#cleaning)
+  - [6.1 Cleaning work in Saudi Arabia](#cleaning-work-in-saudi-arabia)
+- [7 Warehouse, packing and shops](#warehouse-packing-and-shops)
+  - [7.1 Warehouse, packing and shop-floor work in Saudi Arabia](#warehouse-packing-and-shop-floor-work-in-saudi-arabia)
+- [8 Driving](#driving)
+  - [8.1 Driving in Kuwait](#driving-in-kuwait)
+  - [8.2 Driving in Qatar](#driving-in-qatar)
+- [9 Any work in the Maldives](#any-work-in-the-maldives)
+  - [9.1 Working in the Maldives](#working-in-the-maldives)
+- [10 How long until you get your money back](#how-long-until-you-get-your-money-back)
+  - [10.1 How to work it out for yourself](#how-to-work-it-out-for-yourself)
+- [11 Farming, gardening and animals](#farming-gardening-and-animals)
+- [12 Masonry, tiling and plaster](#masonry-tiling-and-plaster)
+- [13 Sewing and tailoring](#sewing-and-tailoring)
+  - [13.1 Sewing in a factory in Jordan](#sewing-in-a-factory-in-jordan)
+- [14 Cooking and baking](#cooking-and-baking)
+- [15 Welding](#welding)
+- [16 Electrical work](#electrical-work)
+- [17 Plumbing and pipes](#plumbing-and-pipes)
+- [18 Barbering and hairdressing](#barbering-and-hairdressing)
+- [19 Vehicle repair](#vehicle-repair)
+- [20 AC and cooling](#ac-and-cooling)
+- [21 Phone, mobile and electronics repair](#phone-mobile-and-electronics-repair)
+- [22 Caring for old, sick or young people](#caring-for-old-sick-or-young-people)
+- [23 Doors that are nearly shut](#doors-that-are-nearly-shut)
+- [24 Dangers](#dangers)
 - [References](#references)
 
 <a id="how-to-read-this"></a>
@@ -272,9 +278,118 @@ A door installer started at S$1,000 to 1,200 a month <sup>[N30](#n30), [8:34](ht
 > - How long do people wait for an IPA after passing?
 > - What do new workers pay for a bed, and what do they earn on days without work?
 
+<a id="cleaning"></a>
+
+## 6 Cleaning
+
+<a id="cleaning-work-in-saudi-arabia"></a>
+
+### 6.1 Cleaning work in Saudi Arabia
+
+About 46,700 people were cleared for this in 2026, 3,550 of them women: offices and buildings 19,500, streets 8,600, water tanks 4,900, gardens 3,700, hospitals 2,200 (900 of them women) <sup>[1](#o1)</sup>. Since March it has been steady, at about 2,600 to 4,700 a month <sup>[1](#o1)</sup>.
+
+**Price.** Three cleaners paid Tk 4.7 to 5.5 lakh, the latest in 2022 <sup>[N42 (2021)](#n42), [0:33](https://www.youtube.com/watch?v=jmC1E32Vte8&t=33s), [N43 (2024)](#n43), [0:26](https://www.youtube.com/watch?v=jcRLUaWzYJ8&t=26s), [N44 (2022)](#n44), [3:23](https://www.youtube.com/watch?v=HzC8ORj7ZJk&t=203s)</sup>. Most men now pay Tk 4 to 5 lakh for any job (Saudi Arabia guide, In one minute).
+
+**Pay, hours and food**
+
+A technician who has been there since 2009 says most firms pay cleaners far less than people are told: SR 600 to 800 at the very most <sup>[N45](#n45), [9:52](https://www.youtube.com/watch?v=9Vap9axlkHc&t=592s)</sup>, and SR 550 to 600 in hospitals <sup>[N45](#n45), [10:00](https://www.youtube.com/watch?v=9Vap9axlkHc&t=600s)</sup>. In May 2026 he said it is best not to come on a cleaner visa for SR 700 to 1,000 <sup>[N46](#n46), [13:05](https://www.youtube.com/watch?v=S3PuL9DVyaU&t=785s)</sup>. Others give higher figures:
+
+- **Offices:** SR 800 to 1,200 for eight hours, says a man who cleaned outdoors there himself (December 2025) <sup>[N47](#n47), [1:42](https://www.youtube.com/watch?v=pnvMN3tD9rc&t=102s), [1:05](https://www.youtube.com/watch?v=pnvMN3tD9rc&t=65s), [N48 (2023)](#n48), [2:56](https://www.youtube.com/watch?v=QOMOjUYBQR8&t=176s)</sup>. No office cleaner told his own story.
+- **Streets (baladiya, বলদিয়া), for a contractor:** one man gets SR 650 for 10 hours, and food costs him SR 400 to 600 of it (2023) <sup>[N49 (2023)](#n49), [1:11](https://www.youtube.com/watch?v=hDkmvub37KM&t=71s), [1:30](https://www.youtube.com/watch?v=hDkmvub37KM&t=90s), [3:27](https://www.youtube.com/watch?v=hDkmvub37KM&t=207s)</sup>. A presenter says SR 500 to 700 with food, for 8 to 12 hours, with no day off (2025) <sup>[N50](#n50), [7:50](https://www.youtube.com/watch?v=sD3GQrzDNSk&t=470s), [8:46](https://www.youtube.com/watch?v=sD3GQrzDNSk&t=526s), [8:20](https://www.youtube.com/watch?v=sD3GQrzDNSk&t=500s)</sup>. The law gives you one a week (Saudi Arabia guide, Hours, rest and leave).
+- **Streets, for the municipality itself:** SR 900 to 1,200 for eight hours, without food <sup>[N50](#n50), [1:48](https://www.youtube.com/watch?v=sD3GQrzDNSk&t=108s), [N43 (2024)](#n43), [1:10](https://www.youtube.com/watch?v=jcRLUaWzYJ8&t=70s)</sup>. But the visa costs Tk 8 to 9 lakh, says a man who has one (2024) <sup>[N51 (2024)](#n51), [0:43](https://www.youtube.com/watch?v=zxCVmrfZJ_U&t=43s)</sup>. In March 2025 a presenter had heard of brokers asking Tk 9 to 10 lakh <sup>[N52](#n52), [0:28](https://www.youtube.com/watch?v=cv4FbZcmZSU&t=28s)</sup>. Posted in the desert, you need at least four years to earn back Tk 8 lakh, the man says <sup>[N43 (2024)](#n43), [2:06](https://www.youtube.com/watch?v=jcRLUaWzYJ8&t=126s)</sup>. His own Tk 5.5 lakh took 27 months, most of them as a driver <sup>[N43 (2024)](#n43), [2:15](https://www.youtube.com/watch?v=jcRLUaWzYJ8&t=135s), [2:31](https://www.youtube.com/watch?v=jcRLUaWzYJ8&t=151s)</sup>. Don't borrow Tk 8 lakh for it, he says <sup>[N43 (2024)](#n43), [2:41](https://www.youtube.com/watch?v=jcRLUaWzYJ8&t=161s)</sup>. The first pay can take three or four months <sup>[N50](#n50), [5:57](https://www.youtube.com/watch?v=sD3GQrzDNSk&t=357s)</sup>.
+- **Hospitals:** SR 800 to 1,000 for eight hours, without food, or SR 1,500 for 12, says a presenter who asked a cleaner (2023) <sup>[N53 (2023)](#n53), [1:35](https://www.youtube.com/watch?v=5wyGFF0cfaw&t=95s), [3:04](https://www.youtube.com/watch?v=5wyGFF0cfaw&t=184s)</sup>. A job sold as 10 hours can be 12 <sup>[N53 (2023)](#n53), [5:46](https://www.youtube.com/watch?v=5wyGFF0cfaw&t=346s)</sup>. Add two hours for the journey <sup>[N54 (2023)](#n54), [1:44](https://www.youtube.com/watch?v=T6RSYmvnph4&t=104s)</sup>.
+- **The Makkah mosque:** SR 400 for eight hours, with food and room, says a cleaner there (2025) <sup>[N55](#n55), [1:06](https://www.youtube.com/watch?v=hM3bFzTBQ9w&t=66s)</sup>. Many can't send money home for six months, he says <sup>[N55](#n55), [1:47](https://www.youtube.com/watch?v=hM3bFzTBQ9w&t=107s)</sup>.
+
+**Promised one thing, given another**
+
+- Agencies say SR 1,100 to 1,200 and the contract says SR 500 to 600, says the same technician <sup>[N45](#n45), [2:46](https://www.youtube.com/watch?v=9Vap9axlkHc&t=166s), [4:14](https://www.youtube.com/watch?v=9Vap9axlkHc&t=254s)</sup>. You may first see it on the day you fly <sup>[N45](#n45), [4:04](https://www.youtube.com/watch?v=9Vap9axlkHc&t=244s)</sup>.
+- One man was promised electrical work at SR 1,800. The day before his flight he was told it was cleaning <sup>[N56 (2023)](#n56), [1:22](https://www.youtube.com/watch?v=lyWT3edhm2o&t=82s), [3:07](https://www.youtube.com/watch?v=lyWT3edhm2o&t=187s)</sup>. He slept on the stairs, waited six weeks for work, and got SR 1,000 for eight hours from a labour supplier, without the food he was promised <sup>[N56 (2023)](#n56), [1:22](https://www.youtube.com/watch?v=lyWT3edhm2o&t=82s), [1:44](https://www.youtube.com/watch?v=lyWT3edhm2o&t=104s), [1:53](https://www.youtube.com/watch?v=lyWT3edhm2o&t=113s)</sup>.
+- Some office cleaning visas are sold as driving work <sup>[N57](#n57), [0:42](https://www.youtube.com/watch?v=bpqY0STAmDg&t=42s)</sup>.
+
+**Does the pay come?** Three cleaners said yes <sup>[N49 (2023)](#n49), [1:53](https://www.youtube.com/watch?v=hDkmvub37KM&t=113s), [N44 (2022)](#n44), [0:29](https://www.youtube.com/watch?v=HzC8ORj7ZJk&t=29s), [N56 (2023)](#n56), [3:41](https://www.youtube.com/watch?v=lyWT3edhm2o&t=221s)</sup>. But many labour suppliers hold back one or two months, a presenter says <sup>[N58](#n58), [4:12](https://www.youtube.com/watch?v=JFmmQi83PSs&t=252s)</sup>. Pay can also stop when the firm loses its cleaning contract <sup>[N50](#n50), [7:30](https://www.youtube.com/watch?v=sD3GQrzDNSk&t=450s)</sup>. Hospitals use such firms too <sup>[N53 (2023)](#n53), [4:10](https://www.youtube.com/watch?v=5wyGFF0cfaw&t=250s)</sup>.
+
+**Tips and side work**
+
+- One Makkah cleaner, interviewed by a visa seller, says tips are SR 20 to 50 a day, sometimes 100 or 150 <sup>[N59 (2024)](#n59), [5:02](https://www.youtube.com/watch?v=jupkjaEIIlA&t=302s)</sup>. Another says postings change every three months, and some, such as the toilets, bring none <sup>[N55](#n55), [2:05](https://www.youtube.com/watch?v=hM3bFzTBQ9w&t=125s)</sup>. Don't count on tips.
+- Working for anyone else is illegal, even after your shift (Saudi Arabia guide, What ties you to the employer). If caught, you can be sent home <sup>[N53 (2023)](#n53), [2:15](https://www.youtube.com/watch?v=5wyGFF0cfaw&t=135s)</sup>.
+
+**Iqama.** The employer must pay. At the municipality workers pay SR 500 a year, one says <sup>[N43 (2024)](#n43), [1:02](https://www.youtube.com/watch?v=jcRLUaWzYJ8&t=62s)</sup>. The rules forbid that (Saudi Arabia guide, Pay and deductions).
+
+**Women.** Brokers promise hospital work and put some women in private houses, a presenter says <sup>[N60 (2023)](#n60), [3:12](https://www.youtube.com/watch?v=42sk40zIFkQ&t=192s)</sup>. Check that the visa says hospital cleaning and names a company.
+
+**Ask before paying**
+
+1. Can I have the contract now? What pay does it say?
+2. Is food included? If not, take off SR 400 to 600.
+3. How many hours, and which day is off?
+4. Who is the sponsor, and where will I clean?
+5. Who pays me if the firm loses that contract?
+
+If it goes wrong, complain before you leave the job. Walking out can get you reported absent, which makes you illegal (Saudi Arabia guide, If something goes wrong).
+
+> **Need to know**
+> - What do water tank and garden cleaners earn?
+> - How do women in hospital cleaning get on?
+> - What does each cleaning visa sell for in late 2026?
+
+<a id="warehouse-packing-and-shops"></a>
+
+## 7 Warehouse, packing and shops
+
+<a id="warehouse-packing-and-shop-floor-work-in-saudi-arabia"></a>
+
+### 7.1 Warehouse, packing and shop-floor work in Saudi Arabia
+
+**These visas have nearly dried up.** 24,549 people were cleared under these names in January 2026, and 530 in November <sup>[1](#o1)</sup>. We don't know why, so treat an offer made now with extra care.
+
+The work is real, but these job names don't prove a job is waiting. From 1 January to 16 December 2026, 26,700 people were cleared as "Packaging Worker", 26,400 as "Warehouse Worker" and 1,700 as "Product sorter" <sup>[1](#o1)</sup>. Nearly three in four were cleared in January and February <sup>[1](#o1)</sup>. We found nobody on video who said he went on a visa with one of these names.
+
+**Who you would really work for**
+
+Often a labour supplier. One man who films there says most supermarket staff belong to suppliers <sup>[N61](#n61), [5:11](https://www.youtube.com/watch?v=4KYDFhvKpig&t=311s)</sup>. A second says Panda, the supermarket chain, gives direct visas to Nepalis but not Bangladeshis <sup>[N62](#n62), [1:55](https://www.youtube.com/watch?v=MQAsA8Kip40&t=115s)</sup>, so a firm here selling "direct Panda" is a supplier <sup>[N62](#n62), [2:22](https://www.youtube.com/watch?v=MQAsA8Kip40&t=142s)</sup>. A rider for Noon, the online shop, says all its people come through suppliers <sup>[N63](#n63), [0:40](https://www.youtube.com/watch?v=u4OnI4IV4Cg&t=40s)</sup>. We have not checked this with either company.
+
+- A man 20 days into a Panda shop <sup>[N64](#n64), [0:08](https://www.youtube.com/watch?v=HN3WXr_7LJI&t=8s)</sup> says his supplier brings the pay there <sup>[N64](#n64), [0:58](https://www.youtube.com/watch?v=HN3WXr_7LJI&t=58s)</sup>. But through a supplier, he says, you may or may not end up at Panda: it's luck <sup>[N64](#n64), [0:32](https://www.youtube.com/watch?v=HN3WXr_7LJI&t=32s)</sup>. He doesn't say which country he is from.
+- The Noon rider says most suppliers don't pay properly <sup>[N63](#n63), [3:45](https://www.youtube.com/watch?v=u4OnI4IV4Cg&t=225s)</sup>.
+- The first man says about 150 people were brought for a courier firm under another firm's licence. Only 35 to 40 got work there <sup>[N65](#n65), [14:14](https://www.youtube.com/watch?v=jQ8yvh8ilDg&t=854s)</sup>.
+- A packing worker said in May 2026 that his warehouse had gone from over 400 workers to 65 (Saudi Arabia guide, Current situation).
+- A woman told she was going to Qatar <sup>[N21](#n21), [1:21](https://www.youtube.com/watch?v=7HXeZhF-HiY&t=81s)</sup> landed in Saudi Arabia. Her job was to be in a hypermarket <sup>[N21](#n21), [5:41](https://www.youtube.com/watch?v=7HXeZhF-HiY&t=341s)</sup>, but she was kept in the owner's house <sup>[N21](#n21), [5:47](https://www.youtube.com/watch?v=7HXeZhF-HiY&t=347s)</sup>. She says she was abused there after the first month <sup>[N21](#n21), [3:52](https://www.youtube.com/watch?v=7HXeZhF-HiY&t=232s)</sup> and came home without three months' pay <sup>[N21](#n21), [18:49](https://www.youtube.com/watch?v=7HXeZhF-HiY&t=1129s)</sup>.
+
+**Pay, with the hours**
+
+| Work | Pay a month | Hours a day | Food |
+|---|---|---|---|
+| Panda shop, June 2025 | SR 1,400 <sup>[N64](#n64), [2:23](https://www.youtube.com/watch?v=HN3WXr_7LJI&t=143s)</sup> | 11 <sup>[N64](#n64), [0:17](https://www.youtube.com/watch?v=HN3WXr_7LJI&t=17s)</sup> | from the pay |
+| Noon rider, new men, June 2026 | SR 1,700 <sup>[N63](#n63), [5:09](https://www.youtube.com/watch?v=u4OnI4IV4Cg&t=309s)</sup> | not said | your own <sup>[N63](#n63), [1:52](https://www.youtube.com/watch?v=u4OnI4IV4Cg&t=112s)</sup> |
+| Agency advert, warehouse, January 2026 | SR 1,200 | 12 <sup>[N66](#n66), [2:35](https://www.youtube.com/watch?v=JXcKts9TKwg&t=155s)</sup> | your own <sup>[N66](#n66), [2:41](https://www.youtube.com/watch?v=JXcKts9TKwg&t=161s)</sup> |
+
+The Noon row is motorcycle delivery, at least 18 to 20 orders a day <sup>[N63](#n63), [1:19](https://www.youtube.com/watch?v=u4OnI4IV4Cg&t=79s)</sup>. The rider himself says it is best not to come for it <sup>[N63](#n63), [4:18](https://www.youtube.com/watch?v=u4OnI4IV4Cg&t=258s)</sup>. A man who films there says new men in Noon's warehouse get SR 1,700 to 2,000 for eight hours (August 2026) <sup>[N67](#n67), [1:57](https://www.youtube.com/watch?v=J0wmDMAzs4M&t=117s)</sup>; that is not a worker's own pay.
+
+Recruiters put most low-skilled pay at SR 800 to 1,000 (Saudi Arabia guide, What the job pays). By law, hours over 8 a day are overtime with extra pay (Saudi Arabia guide, Hours, rest and leave).
+
+One man in a small shop, on a visa that was free from his uncle, was content in 2023: SR 2,000 for 12 hours a day <sup>[N68 (2023)](#n68), [4:08](https://www.youtube.com/watch?v=1Q0kkF3HfYs&t=248s), [2:59](https://www.youtube.com/watch?v=1Q0kkF3HfYs&t=179s)</sup>, no day off <sup>[N68 (2023)](#n68), [2:30](https://www.youtube.com/watch?v=1Q0kkF3HfYs&t=150s)</sup>, room, food and iqama paid <sup>[N68 (2023)](#n68), [4:23](https://www.youtube.com/watch?v=1Q0kkF3HfYs&t=263s)</sup>. But he had come as a house driver <sup>[N68 (2023)](#n68), [1:33](https://www.youtube.com/watch?v=1Q0kkF3HfYs&t=93s)</sup>, and that visa doesn't allow shop work (Saudi Arabia guide, If a relative or friend offers you a visa).
+
+**The work:** finding, scanning, packing and labelling goods <sup>[N67](#n67), [1:23](https://www.youtube.com/watch?v=J0wmDMAzs4M&t=83s)</sup>, on your feet <sup>[N67](#n67), [4:23](https://www.youtube.com/watch?v=J0wmDMAzs4M&t=263s)</sup>. The advert adds loading lorries at night <sup>[N66](#n66), [3:42](https://www.youtube.com/watch?v=JXcKts9TKwg&t=222s)</sup> and asks for basic English <sup>[N66](#n66), [3:00](https://www.youtube.com/watch?v=JXcKts9TKwg&t=180s)</sup>.
+
+**The price:** nobody gave one for these visas. Agencies put Saudi jobs at Tk 3.5 to 5 lakh in 2026 (Saudi Arabia guide, The legal maximum and what people really pay). The employer must pay the iqama (আকামা, residence card) every year (Saudi Arabia guide, The iqama: the employer's bill).
+
+**The skill test:** BMET's early 2026 list has warehouse worker at Bogura, Noakhali and Narsingdi TTCs <sup>[2](#o2)</sup>, and packaging worker at Khulna, Madaripur and Pabna <sup>[2](#o2)</sup>. Fee and booking: Saudi Arabia guide, Step 3: Pass the skill test.
+
+**Before you pay, ask**
+
+1. Whose name is on the visa as sponsor? An interview isn't proof: if the visa then names another company, it is a supplier, one man who films there says <sup>[N67](#n67), [2:56](https://www.youtube.com/watch?v=J0wmDMAzs4M&t=176s)</sup>. The visa and the BMET card should both name the firm you were promised, says another: if the card names a different one, don't go <sup>[N65](#n65), [15:12](https://www.youtube.com/watch?v=jQ8yvh8ilDg&t=912s)</sup>.
+2. Which shop or warehouse will I work in, and can I speak to someone there now? A visa seller says a supplier's visa won't say "supplier", only his firm's name <sup>[N3](#n3), [3:05](https://www.youtube.com/watch?v=tU9Pk7xEltc&t=185s)</sup>. Another says nobody can be fully sure from Bangladesh <sup>[N69](#n69), [3:29](https://www.youtube.com/watch?v=sE0gIuJHxf8&t=209s)</sup>.
+3. If it is a supplier, who pays me when there is no work? Will I have an Ajeer permit (Saudi Arabia guide, What ties you to the employer)?
+4. Who pays the iqama, for how many months, and each year after?
+
+If pay stops, don't just stop going: you can be reported absent and become illegal (Saudi Arabia guide, If your employer reports you absent (huroob)). How to claim: Saudi Arabia guide, If you aren't paid.
+
+> **Need to know**
+> - What do people pay for these visas in 2026?
+> - How many find the job named on the visa?
+
 <a id="driving"></a>
 
-## 6 Driving
+## 8 Driving
 
 About 48,400 people: Kuwait 19,600, Qatar 14,400, Saudi Arabia 10,100, UAE 2,600 <sup>[1](#o1)</sup>. A driver visa is not a driving licence.
 
@@ -285,35 +400,35 @@ About 48,400 people: Kuwait 19,600, Qatar 14,400, Saudi Arabia 10,100, UAE 2,600
 
 <a id="driving-in-kuwait"></a>
 
-### 6.1 Driving in Kuwait
+### 8.1 Driving in Kuwait
 
 About 19,600 Bangladeshis were cleared as drivers in 2026, up from between 520 and 631 a month in March to May to 3,320 in November <sup>[1](#o1)</sup>.
 
-**New licences are stopped, and people who already have one may have to pass the test again** <sup>[N42](#n42)</sup>. On 7 December 2026 Kuwait's interior minister paused new driving licences for foreigners while the rules are rewritten <sup>[N42](#n42)</sup>, with no date for starting again <sup>[N42](#n42)</sup>. We found nothing that says drivers on a driver visa are let through, and one Bangladeshi there says even people who already have a test date can't get theirs <sup>[N43](#n43), [1:40](https://www.youtube.com/watch?v=KTyeEI7rXcU&t=100s)</sup>. Until it opens again, a new driver may arrive and be unable to drive. Before paying, ask the employer in writing: what will I do, and what will I be paid, until I have a licence?
+**New licences are stopped, and people who already have one may have to pass the test again** <sup>[N70](#n70)</sup>. On 7 December 2026 Kuwait's interior minister paused new driving licences for foreigners while the rules are rewritten <sup>[N70](#n70)</sup>, with no date for starting again <sup>[N70](#n70)</sup>. We found nothing that says drivers on a driver visa are let through, and one Bangladeshi there says even people who already have a test date can't get theirs <sup>[N71](#n71), [1:40](https://www.youtube.com/watch?v=KTyeEI7rXcU&t=100s)</sup>. Until it opens again, a new driver may arrive and be unable to drive. Before paying, ask the employer in writing: what will I do, and what will I be paid, until I have a licence?
 
 **Before the stop, drivers on a driver visa did get licences,** through their employer. From men who drive there:
 
-1. Fingerprints, then a medical <sup>[N44](#n44), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>.
-2. Your passport and a copy of your Bangladesh licence <sup>[N45](#n45), [3:52](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=232s)</sup>, and a paper from the Bangladesh Embassy <sup>[N45](#n45), [2:40](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=160s)</sup>.
-3. The permission form (istimara, এস্তেমারা) comes out <sup>[N44](#n44), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>. You also need papers from the company <sup>[N45](#n45), [2:47](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=167s)</sup>.
-4. Eye test <sup>[N44](#n44), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>, then an appointment for the driving test, 15 to 30 days later <sup>[N44](#n44), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>.
-5. On the day, a computer test of 20 questions on traffic rules <sup>[N44](#n44), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>, about 17 or 18 right to pass <sup>[N44](#n44), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>. You can practise it online first <sup>[N44](#n44), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>.
-6. Then the driving: a ramp, signals, stops and parking <sup>[N44](#n44), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>. You get about five or six tries <sup>[N44](#n44), [1:20](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=80s), [N45](#n45), [3:37](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=217s)</sup>.
+1. Fingerprints, then a medical <sup>[N72](#n72), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>.
+2. Your passport and a copy of your Bangladesh licence <sup>[N73](#n73), [3:52](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=232s)</sup>, and a paper from the Bangladesh Embassy <sup>[N73](#n73), [2:40](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=160s)</sup>.
+3. The permission form (istimara, এস্তেমারা) comes out <sup>[N72](#n72), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>. You also need papers from the company <sup>[N73](#n73), [2:47](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=167s)</sup>.
+4. Eye test <sup>[N72](#n72), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>, then an appointment for the driving test, 15 to 30 days later <sup>[N72](#n72), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>.
+5. On the day, a computer test of 20 questions on traffic rules <sup>[N72](#n72), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>, about 17 or 18 right to pass <sup>[N72](#n72), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>. You can practise it online first <sup>[N72](#n72), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>.
+6. Then the driving: a ramp, signals, stops and parking <sup>[N72](#n72), [2:42](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=162s)</sup>. You get about five or six tries <sup>[N72](#n72), [1:20](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=80s), [N73](#n73), [3:37](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=217s)</sup>.
 
-A man who came 8 or 9 months before he was filmed in 2026 <sup>[N44](#n44), [0:18](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=18s)</sup> said you sit without work until the licence comes <sup>[N44](#n44), [0:29](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=29s)</sup>, and that without the employer's help or a Kuwaiti's backing (wasta) it is very hard <sup>[N44](#n44), [1:20](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=80s)</sup>. Another said in 2025 that it takes about a month and a half to two months <sup>[N45](#n45), [2:58](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=178s)</sup>, and that changing from cleaner to driver <sup>[N45](#n45), [0:59](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=59s)</sup> had cost him about KD 2,500 in all <sup>[N45](#n45), [1:26](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=86s)</sup>, about KD 1,000 of it for the driving <sup>[N45](#n45), [1:32](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=92s)</sup>, after six years in Kuwait <sup>[N45](#n45), [6:36](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=396s)</sup>.
+A man who came 8 or 9 months before he was filmed in 2026 <sup>[N72](#n72), [0:18](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=18s)</sup> said you sit without work until the licence comes <sup>[N72](#n72), [0:29](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=29s)</sup>, and that without the employer's help or a Kuwaiti's backing (wasta) it is very hard <sup>[N72](#n72), [1:20](https://www.youtube.com/watch?v=k9VDTmPK1Xs&t=80s)</sup>. Another said in 2025 that it takes about a month and a half to two months <sup>[N73](#n73), [2:58](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=178s)</sup>, and that changing from cleaner to driver <sup>[N73](#n73), [0:59](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=59s)</sup> had cost him about KD 2,500 in all <sup>[N73](#n73), [1:26](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=86s)</sup>, about KD 1,000 of it for the driving <sup>[N73](#n73), [1:32](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=92s)</sup>, after six years in Kuwait <sup>[N73](#n73), [6:36](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=396s)</sup>.
 
 **The official rule is for private licences.** It asks foreigners for two years in Kuwait, KD 600 a month and a degree. The exceptions name drivers of government bodies who hold a licence from home, and household workers who change to driver after two years with the same sponsor (Kuwait guide, Driving licences). They don't name drivers of private companies, yet those men say they got licences. Don't be told the rule makes it impossible, or that it doesn't matter.
 
-**Don't use a fake Bangladesh licence.** One driver says people without one hand in a "duplicate" <sup>[N45](#n45), [2:40](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=160s)</sup>. That is forgery, and the minister spoke of licences obtained without the required tests when he announced the stop <sup>[N42](#n42)</sup>.
+**Don't use a fake Bangladesh licence.** One driver says people without one hand in a "duplicate" <sup>[N73](#n73), [2:40](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=160s)</sup>. That is forgery, and the minister spoke of licences obtained without the required tests when he announced the stop <sup>[N70](#n70)</sup>.
 
 **Company driver or house driver?**
 
-- **Company (visa 18):** fixed hours and overtime <sup>[N46 (2023)](#n46), [7:17](https://www.youtube.com/watch?v=O5r2b6yUMx0&t=437s)</sup>, and you can later move to another company <sup>[N46 (2023)](#n46), [1:47](https://www.youtube.com/watch?v=O5r2b6yUMx0&t=107s)</sup>, says a house driver of seven and a half years (2023). Food is usually your own <sup>[N45](#n45), [4:25](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=265s)</sup>. One man working for a company at a ministry <sup>[N45](#n45), [0:40](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=40s)</sup> works two shifts, 16 hours a day, for KD 150 a month <sup>[N45](#n45), [2:08](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=128s)</sup>. The Embassy's minimum of KD 150 is for 8 hours (Kuwait guide, What the job pays).
-- **House (visa 20, "khadem"):** the owner gives food and room <sup>[N47 (2024)](#n47), [3:44](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=224s)</sup>, but there are no fixed hours: you go whenever the family calls <sup>[N46 (2023)](#n46), [7:23](https://www.youtube.com/watch?v=O5r2b6yUMx0&t=443s)</sup>. It depends on the family <sup>[N46 (2023)](#n46), [4:14](https://www.youtube.com/watch?v=O5r2b6yUMx0&t=254s)</sup>. You can only move to another house <sup>[N46 (2023)](#n46), [3:06](https://www.youtube.com/watch?v=O5r2b6yUMx0&t=186s)</sup>. New drivers were getting about KD 80 in 2024, one house driver said <sup>[N47 (2024)](#n47), [3:30](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=210s)</sup>; the Bangladesh Embassy's minimum since August 2025 is KD 150 (Kuwait guide, What the job pays). New household visas have been closed to Bangladeshis since June 2026 (Kuwait guide, Who can go now). Don't pay for a khadem visa unless the Bangladesh Embassy in Kuwait confirms it in writing.
+- **Company (visa 18):** fixed hours and overtime <sup>[N74 (2023)](#n74), [7:17](https://www.youtube.com/watch?v=O5r2b6yUMx0&t=437s)</sup>, and you can later move to another company <sup>[N74 (2023)](#n74), [1:47](https://www.youtube.com/watch?v=O5r2b6yUMx0&t=107s)</sup>, says a house driver of seven and a half years (2023). Food is usually your own <sup>[N73](#n73), [4:25](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=265s)</sup>. One man working for a company at a ministry <sup>[N73](#n73), [0:40](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=40s)</sup> works two shifts, 16 hours a day, for KD 150 a month <sup>[N73](#n73), [2:08](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=128s)</sup>. The Embassy's minimum of KD 150 is for 8 hours (Kuwait guide, What the job pays).
+- **House (visa 20, "khadem"):** the owner gives food and room <sup>[N75 (2024)](#n75), [3:44](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=224s)</sup>, but there are no fixed hours: you go whenever the family calls <sup>[N74 (2023)](#n74), [7:23](https://www.youtube.com/watch?v=O5r2b6yUMx0&t=443s)</sup>. It depends on the family <sup>[N74 (2023)](#n74), [4:14](https://www.youtube.com/watch?v=O5r2b6yUMx0&t=254s)</sup>. You can only move to another house <sup>[N74 (2023)](#n74), [3:06](https://www.youtube.com/watch?v=O5r2b6yUMx0&t=186s)</sup>. New drivers were getting about KD 80 in 2024, one house driver said <sup>[N75 (2024)](#n75), [3:30](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=210s)</sup>; the Bangladesh Embassy's minimum since August 2025 is KD 150 (Kuwait guide, What the job pays). New household visas have been closed to Bangladeshis since June 2026 (Kuwait guide, Who can go now). Don't pay for a khadem visa unless the Bangladesh Embassy in Kuwait confirms it in writing.
 
-**What people pay:** a house driver said in 2024 that the owner doesn't take money for the visa <sup>[N47 (2024)](#n47), [2:52](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=172s)</sup>; the person who passes it on sets the price <sup>[N47 (2024)](#n47), [2:13](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=133s)</sup>, Tk 3 to 5 lakh <sup>[N47 (2024)](#n47), [2:39](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=159s), [2:13](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=133s)</sup>, sometimes 7 <sup>[N47 (2024)](#n47), [0:54](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=54s)</sup>. One man, not a driver, paid Tk 12 to 13 lakh for a khadem visa <sup>[N48](#n48), [1:51](https://www.youtube.com/watch?v=50VrGstxgeE&t=111s)</sup> that had passed through two or three hands <sup>[N48](#n48), [3:27](https://www.youtube.com/watch?v=50VrGstxgeE&t=207s)</sup>. His roommate, a salesman, came on a company visa through his uncle <sup>[N48](#n48), [0:58](https://www.youtube.com/watch?v=50VrGstxgeE&t=58s)</sup> for Tk 2.5 lakh <sup>[N48](#n48), [0:45](https://www.youtube.com/watch?v=50VrGstxgeE&t=45s)</sup>, which the man filming had never heard of before <sup>[N48](#n48), [1:01](https://www.youtube.com/watch?v=50VrGstxgeE&t=61s)</sup>. Through a broker it takes Tk 10 to 15 lakh, the video says <sup>[N48](#n48), [4:57](https://www.youtube.com/watch?v=50VrGstxgeE&t=297s)</sup>. So ask how many people the visa has passed through.
+**What people pay:** a house driver said in 2024 that the owner doesn't take money for the visa <sup>[N75 (2024)](#n75), [2:52](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=172s)</sup>; the person who passes it on sets the price <sup>[N75 (2024)](#n75), [2:13](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=133s)</sup>, Tk 3 to 5 lakh <sup>[N75 (2024)](#n75), [2:39](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=159s), [2:13](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=133s)</sup>, sometimes 7 <sup>[N75 (2024)](#n75), [0:54](https://www.youtube.com/watch?v=yNQVJ3xTqGw&t=54s)</sup>. One man, not a driver, paid Tk 12 to 13 lakh for a khadem visa <sup>[N76](#n76), [1:51](https://www.youtube.com/watch?v=50VrGstxgeE&t=111s)</sup> that had passed through two or three hands <sup>[N76](#n76), [3:27](https://www.youtube.com/watch?v=50VrGstxgeE&t=207s)</sup>. His roommate, a salesman, came on a company visa through his uncle <sup>[N76](#n76), [0:58](https://www.youtube.com/watch?v=50VrGstxgeE&t=58s)</sup> for Tk 2.5 lakh <sup>[N76](#n76), [0:45](https://www.youtube.com/watch?v=50VrGstxgeE&t=45s)</sup>, which the man filming had never heard of before <sup>[N76](#n76), [1:01](https://www.youtube.com/watch?v=50VrGstxgeE&t=61s)</sup>. Through a broker it takes Tk 10 to 15 lakh, the video says <sup>[N76](#n76), [4:57](https://www.youtube.com/watch?v=50VrGstxgeE&t=297s)</sup>. So ask how many people the visa has passed through.
 
-In Kuwait people say "taka" for dinar <sup>[N45](#n45), [1:43](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=103s)</sup>: "80 taka" means KD 80.
+In Kuwait people say "taka" for dinar <sup>[N73](#n73), [1:43](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=103s)</sup>: "80 taka" means KD 80.
 
 > **Need to know**
 > - Since 7 December 2026, can a man on a new driver visa get a licence at all?
@@ -321,65 +436,133 @@ In Kuwait people say "taka" for dinar <sup>[N45](#n45), [1:43](https://www.youtu
 
 <a id="driving-in-qatar"></a>
 
-### 6.2 Driving in Qatar
+### 8.2 Driving in Qatar
 
 About 14,400 Bangladeshis were cleared as drivers in 2026 <sup>[1](#o1)</sup>. Clearances fell from about 1,900 a month in July to September to 951 in November <sup>[1](#o1)</sup>.
 
 **A driver visa is not a licence, and the licence takes months.** A man who drives there goes through it step by step:
 
-1. Enrol in a driving school: QR 2,850 for ordinary enrolment in January 2026, he says <sup>[N49](#n49), [5:38](https://www.youtube.com/watch?v=DllMVUHSKPg&t=338s)</sup>. Other sources give QR 3,300 to 4,000 for a full course (Qatar guide, If you go as a driver).
-2. Study the rules on an app for about a month, then a computer test <sup>[N49](#n49), [6:10](https://www.youtube.com/watch?v=DllMVUHSKPg&t=370s)</sup>. A new try costs QR 50 <sup>[N49](#n49), [6:17](https://www.youtube.com/watch?v=DllMVUHSKPg&t=377s)</sup>.
-3. Wait for lessons: one to three months <sup>[N49](#n49), [6:37](https://www.youtube.com/watch?v=DllMVUHSKPg&t=397s)</sup>, because so many people are enrolled <sup>[N49](#n49), [6:49](https://www.youtube.com/watch?v=DllMVUHSKPg&t=409s)</sup>.
-4. 40 lessons for the full course <sup>[N49](#n49), [7:45](https://www.youtube.com/watch?v=DllMVUHSKPg&t=465s)</sup>, often two to four days a week <sup>[N49](#n49), [7:37](https://www.youtube.com/watch?v=DllMVUHSKPg&t=457s)</sup>.
-5. Wait two weeks to a month and a half for the road test <sup>[N49](#n49), [8:11](https://www.youtube.com/watch?v=DllMVUHSKPg&t=491s)</sup>, parking first <sup>[N49](#n49), [9:00](https://www.youtube.com/watch?v=DllMVUHSKPg&t=540s)</sup>.
+1. Enrol in a driving school: QR 2,850 for ordinary enrolment in January 2026, he says <sup>[N77](#n77), [5:38](https://www.youtube.com/watch?v=DllMVUHSKPg&t=338s)</sup>. Other sources give QR 3,300 to 4,000 for a full course (Qatar guide, If you go as a driver).
+2. Study the rules on an app for about a month, then a computer test <sup>[N77](#n77), [6:10](https://www.youtube.com/watch?v=DllMVUHSKPg&t=370s)</sup>. A new try costs QR 50 <sup>[N77](#n77), [6:17](https://www.youtube.com/watch?v=DllMVUHSKPg&t=377s)</sup>.
+3. Wait for lessons: one to three months <sup>[N77](#n77), [6:37](https://www.youtube.com/watch?v=DllMVUHSKPg&t=397s)</sup>, because so many people are enrolled <sup>[N77](#n77), [6:49](https://www.youtube.com/watch?v=DllMVUHSKPg&t=409s)</sup>.
+4. 40 lessons for the full course <sup>[N77](#n77), [7:45](https://www.youtube.com/watch?v=DllMVUHSKPg&t=465s)</sup>, often two to four days a week <sup>[N77](#n77), [7:37](https://www.youtube.com/watch?v=DllMVUHSKPg&t=457s)</sup>.
+5. Wait two weeks to a month and a half for the road test <sup>[N77](#n77), [8:11](https://www.youtube.com/watch?v=DllMVUHSKPg&t=491s)</sup>, parking first <sup>[N77](#n77), [9:00](https://www.youtube.com/watch?v=DllMVUHSKPg&t=540s)</sup>.
 
-Pass the first time and it takes about five or six months <sup>[N49](#n49), [8:33](https://www.youtube.com/watch?v=DllMVUHSKPg&t=513s)</sup>. Fail and you do more lessons and wait again <sup>[N49](#n49), [8:44](https://www.youtube.com/watch?v=DllMVUHSKPg&t=524s)</sup>. **So a dalal who promises a licence in three months is not telling you the truth,** he says <sup>[N49](#n49), [2:04](https://www.youtube.com/watch?v=DllMVUHSKPg&t=124s)</sup>.
+Pass the first time and it takes about five or six months <sup>[N77](#n77), [8:33](https://www.youtube.com/watch?v=DllMVUHSKPg&t=513s)</sup>. Fail and you do more lessons and wait again <sup>[N77](#n77), [8:44](https://www.youtube.com/watch?v=DllMVUHSKPg&t=524s)</sup>. **So a dalal who promises a licence in three months is not telling you the truth,** he says <sup>[N77](#n77), [2:04](https://www.youtube.com/watch?v=DllMVUHSKPg&t=124s)</sup>.
 
-A licence from another Gulf country lets you go straight to the test <sup>[N50](#n50), [2:18](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=138s)</sup>. A Bangladeshi one can't be exchanged, but a smart-card licence may let you take a half course of 20 lessons (Qatar guide, If you go as a driver).
+A licence from another Gulf country lets you go straight to the test <sup>[N78](#n78), [2:18](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=138s)</sup>. A Bangladeshi one can't be exchanged, but a smart-card licence may let you take a half course of 20 lessons (Qatar guide, If you go as a driver).
 
 **Read the job on the visa first.** Some jobs can't get a car licence in Qatar, such as builder, plumber, cook, waiter, guard and farm worker. The official list isn't published. The job is printed in Arabic, so have someone read it (Qatar guide, What the visa says decides your rights).
 
 **House driver**
 
-- **Pay:** about QR 1,200 to 1,300 at first <sup>[N50](#n50), [6:49](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=409s)</sup>, later QR 1,500 to 1,800 <sup>[N50](#n50), [4:05](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=245s)</sup>, says a house driver. Food <sup>[N50](#n50), [7:06](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=426s)</sup> and a room <sup>[N50](#n50), [7:10](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=430s)</sup> usually come with it. The legal minimum is QR 1,000 (Qatar guide, What the job pays, and how workers live).
-- **Before the licence** you may get only QR 300 to 400 a month as pocket money <sup>[N51](#n51), [2:14](https://www.youtube.com/watch?v=8j5vaqTsVsw&t=134s)</sup>, and if you fail three times the sponsor may send you home <sup>[N51](#n51), [1:52](https://www.youtube.com/watch?v=8j5vaqTsVsw&t=112s)</sup>, says one man who makes videos about these visas.
-- **The work:** no fixed hours <sup>[N50](#n50), [3:03](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=183s)</sup> and no weekly day off <sup>[N50](#n50), [8:38](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=518s)</sup>, the house driver says, though the law gives you one (Qatar guide, Hours, rest and leave). You come when called, even while eating <sup>[N50](#n50), [8:13](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=493s)</sup>. A big family means one trip after another <sup>[N50](#n50), [4:59](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=299s)</sup>, and you may wash the cars <sup>[N50](#n50), [8:59](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=539s)</sup> and the yard <sup>[N50](#n50), [9:23](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=563s)</sup>.
-- **Changing job:** the man who explained the licence steps says you now can't move to another employer for the first year <sup>[N49](#n49), [12:26](https://www.youtube.com/watch?v=DllMVUHSKPg&t=746s)</sup>. The law does allow it (Qatar guide, If you want to change employer), so this is what he found in practice.
-- **The visa itself is free** <sup>[N50](#n50), [5:56](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=356s)</sup>. The same house driver says the sponsor takes no money at all <sup>[N50](#n50), [5:36](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=336s)</sup>; people who pass it on ask for Tk 1.5 to 3 lakh <sup>[N50](#n50), [6:14](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=374s)</sup>, and more when it goes through several hands <sup>[N50](#n50), [6:26](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=386s)</sup>. In April 2026 the man who makes videos put the price at Tk 3 to 3.5 lakh <sup>[N51](#n51), [0:49](https://www.youtube.com/watch?v=8j5vaqTsVsw&t=49s)</sup>.
+- **Pay:** about QR 1,200 to 1,300 at first <sup>[N78](#n78), [6:49](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=409s)</sup>, later QR 1,500 to 1,800 <sup>[N78](#n78), [4:05](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=245s)</sup>, says a house driver. Food <sup>[N78](#n78), [7:06](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=426s)</sup> and a room <sup>[N78](#n78), [7:10](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=430s)</sup> usually come with it. The legal minimum is QR 1,000 (Qatar guide, What the job pays, and how workers live).
+- **Before the licence** you may get only QR 300 to 400 a month as pocket money <sup>[N79](#n79), [2:14](https://www.youtube.com/watch?v=8j5vaqTsVsw&t=134s)</sup>, and if you fail three times the sponsor may send you home <sup>[N79](#n79), [1:52](https://www.youtube.com/watch?v=8j5vaqTsVsw&t=112s)</sup>, says one man who makes videos about these visas.
+- **The work:** no fixed hours <sup>[N78](#n78), [3:03](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=183s)</sup> and no weekly day off <sup>[N78](#n78), [8:38](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=518s)</sup>, the house driver says, though the law gives you one (Qatar guide, Hours, rest and leave). You come when called, even while eating <sup>[N78](#n78), [8:13](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=493s)</sup>. A big family means one trip after another <sup>[N78](#n78), [4:59](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=299s)</sup>, and you may wash the cars <sup>[N78](#n78), [8:59](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=539s)</sup> and the yard <sup>[N78](#n78), [9:23](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=563s)</sup>.
+- **Changing job:** the man who explained the licence steps says you now can't move to another employer for the first year <sup>[N77](#n77), [12:26](https://www.youtube.com/watch?v=DllMVUHSKPg&t=746s)</sup>. The law does allow it (Qatar guide, If you want to change employer), so this is what he found in practice.
+- **The visa itself is free** <sup>[N78](#n78), [5:56](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=356s)</sup>. The same house driver says the sponsor takes no money at all <sup>[N78](#n78), [5:36](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=336s)</sup>; people who pass it on ask for Tk 1.5 to 3 lakh <sup>[N78](#n78), [6:14](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=374s)</sup>, and more when it goes through several hands <sup>[N78](#n78), [6:26](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=386s)</sup>. In April 2026 the man who makes videos put the price at Tk 3 to 3.5 lakh <sup>[N79](#n79), [0:49](https://www.youtube.com/watch?v=8j5vaqTsVsw&t=49s)</sup>.
 
-**"Licence and all" packages for food delivery.** Dalals sell these for Tk 4.5 to 6 lakh <sup>[N49](#n49), [2:04](https://www.youtube.com/watch?v=DllMVUHSKPg&t=124s), [1:31](https://www.youtube.com/watch?v=DllMVUHSKPg&t=91s), [1:37](https://www.youtube.com/watch?v=DllMVUHSKPg&t=97s)</sup>: the visa and a licence <sup>[N49](#n49), [0:18](https://www.youtube.com/watch?v=DllMVUHSKPg&t=18s)</sup> in three months <sup>[N49](#n49), [2:04](https://www.youtube.com/watch?v=DllMVUHSKPg&t=124s)</sup>, then delivery work <sup>[N49](#n49), [2:33](https://www.youtube.com/watch?v=DllMVUHSKPg&t=153s)</sup>, says the driver who explained the licence steps. Ask who pays if you fail, and who pays for food and room after the third month: about Tk 20,000 to 25,000 a month <sup>[N49](#n49), [4:15](https://www.youtube.com/watch?v=DllMVUHSKPg&t=255s)</sup>. After six months on a company visa you may also have to pay for your residence card, up to about QR 3,000 <sup>[N49](#n49), [9:46](https://www.youtube.com/watch?v=DllMVUHSKPg&t=586s)</sup>.
+**"Licence and all" packages for food delivery.** Dalals sell these for Tk 4.5 to 6 lakh <sup>[N77](#n77), [2:04](https://www.youtube.com/watch?v=DllMVUHSKPg&t=124s), [1:31](https://www.youtube.com/watch?v=DllMVUHSKPg&t=91s), [1:37](https://www.youtube.com/watch?v=DllMVUHSKPg&t=97s)</sup>: the visa and a licence <sup>[N77](#n77), [0:18](https://www.youtube.com/watch?v=DllMVUHSKPg&t=18s)</sup> in three months <sup>[N77](#n77), [2:04](https://www.youtube.com/watch?v=DllMVUHSKPg&t=124s)</sup>, then delivery work <sup>[N77](#n77), [2:33](https://www.youtube.com/watch?v=DllMVUHSKPg&t=153s)</sup>, says the driver who explained the licence steps. Ask who pays if you fail, and who pays for food and room after the third month: about Tk 20,000 to 25,000 a month <sup>[N77](#n77), [4:15](https://www.youtube.com/watch?v=DllMVUHSKPg&t=255s)</sup>. After six months on a company visa you may also have to pay for your residence card, up to about QR 3,000 <sup>[N77](#n77), [9:46](https://www.youtube.com/watch?v=DllMVUHSKPg&t=586s)</sup>.
 
-**What a delivery rider keeps.** One rider's own count for July 2026: about QR 10 an order <sup>[N52](#n52), [0:18](https://www.youtube.com/watch?v=euHQYKb0fDs&t=18s)</sup>, and about QR 1,800 to 1,900 a month in costs <sup>[N52](#n52), [1:56](https://www.youtube.com/watch?v=euHQYKb0fDs&t=116s)</sup>: room 300 <sup>[N52](#n52), [0:35](https://www.youtube.com/watch?v=euHQYKb0fDs&t=35s)</sup>, food 300 to 400 <sup>[N52](#n52), [0:55](https://www.youtube.com/watch?v=euHQYKb0fDs&t=55s)</sup>, bike 650 <sup>[N52](#n52), [1:12](https://www.youtube.com/watch?v=euHQYKb0fDs&t=72s)</sup>, fuel 300 to 400 and phone 100 <sup>[N52](#n52), [1:27](https://www.youtube.com/watch?v=euHQYKb0fDs&t=87s)</sup>. At 300 orders he keeps QR 1,100 to 1,200 <sup>[N52](#n52), [2:15](https://www.youtube.com/watch?v=euHQYKb0fDs&t=135s)</sup> (Tk 36,000 to 40,000 <sup>[N52](#n52), [2:26](https://www.youtube.com/watch?v=euHQYKb0fDs&t=146s)</sup>). At 400 orders, about QR 2,000 <sup>[N52](#n52), [2:34](https://www.youtube.com/watch?v=euHQYKb0fDs&t=154s)</sup> (Tk 65,000 to 70,000 <sup>[N52](#n52), [2:45](https://www.youtube.com/watch?v=euHQYKb0fDs&t=165s)</sup>). Many do only 100 to 150 orders, he says <sup>[N52](#n52), [2:45](https://www.youtube.com/watch?v=euHQYKb0fDs&t=165s)</sup>. At QR 10 each that doesn't cover the costs. He says a man who works hard is out at least 14 hours a day <sup>[N52](#n52), [3:19](https://www.youtube.com/watch?v=euHQYKb0fDs&t=199s)</sup>.
+**What a delivery rider keeps.** One rider's own count for July 2026: about QR 10 an order <sup>[N80](#n80), [0:18](https://www.youtube.com/watch?v=euHQYKb0fDs&t=18s)</sup>, and about QR 1,800 to 1,900 a month in costs <sup>[N80](#n80), [1:56](https://www.youtube.com/watch?v=euHQYKb0fDs&t=116s)</sup>: room 300 <sup>[N80](#n80), [0:35](https://www.youtube.com/watch?v=euHQYKb0fDs&t=35s)</sup>, food 300 to 400 <sup>[N80](#n80), [0:55](https://www.youtube.com/watch?v=euHQYKb0fDs&t=55s)</sup>, bike 650 <sup>[N80](#n80), [1:12](https://www.youtube.com/watch?v=euHQYKb0fDs&t=72s)</sup>, fuel 300 to 400 and phone 100 <sup>[N80](#n80), [1:27](https://www.youtube.com/watch?v=euHQYKb0fDs&t=87s)</sup>. At 300 orders he keeps QR 1,100 to 1,200 <sup>[N80](#n80), [2:15](https://www.youtube.com/watch?v=euHQYKb0fDs&t=135s)</sup> (Tk 36,000 to 40,000 <sup>[N80](#n80), [2:26](https://www.youtube.com/watch?v=euHQYKb0fDs&t=146s)</sup>). At 400 orders, about QR 2,000 <sup>[N80](#n80), [2:34](https://www.youtube.com/watch?v=euHQYKb0fDs&t=154s)</sup> (Tk 65,000 to 70,000 <sup>[N80](#n80), [2:45](https://www.youtube.com/watch?v=euHQYKb0fDs&t=165s)</sup>). Many do only 100 to 150 orders, he says <sup>[N80](#n80), [2:45](https://www.youtube.com/watch?v=euHQYKb0fDs&t=165s)</sup>. At QR 10 each that doesn't cover the costs. He says a man who works hard is out at least 14 hours a day <sup>[N80](#n80), [3:19](https://www.youtube.com/watch?v=euHQYKb0fDs&t=199s)</sup>.
 
-Another man filmed streets full of parked cars during Eid in May 2026 and said there are more cars than people <sup>[N53](#n53), [2:14](https://www.youtube.com/watch?v=s-LfW1EXHCo&t=134s)</sup> and no passengers <sup>[N53](#n53), [1:45](https://www.youtube.com/watch?v=s-LfW1EXHCo&t=105s)</sup>.
+Another man filmed streets full of parked cars during Eid in May 2026 and said there are more cars than people <sup>[N81](#n81), [2:14](https://www.youtube.com/watch?v=s-LfW1EXHCo&t=134s)</sup> and no passengers <sup>[N81](#n81), [1:45](https://www.youtube.com/watch?v=s-LfW1EXHCo&t=105s)</sup>.
 
 > **Need to know**
 > - How many new drivers never get a licence, and what happens to them?
 > - Who usually pays the driving school for a house driver?
 
+<a id="any-work-in-the-maldives"></a>
+
+## 9 Any work in the Maldives
+
+<a id="working-in-the-maldives"></a>
+
+### 9.1 Working in the Maldives
+
+About 39,400 people were cleared for the Maldives in 2026 <sup>[1](#o1)</sup>. For 13,900 of them the job name says only "Labour" or similar <sup>[1](#o1)</sup>. This comes from 14 videos, mostly by men who work there. They show what can happen, not how often.
+
+**What it costs**
+
+Newcomers now pay Tk 5 to 6 lakh, said a tiler there in June 2026 <sup>[N82](#n82), [22:41](https://www.youtube.com/watch?v=d2fSPNmPYlI&t=1361s)</sup> and a TV report in April <sup>[N83](#n83), [0:47](https://www.youtube.com/watch?v=a8qGkhaJ2Zo&t=47s)</sup>. The 2023 survey average was Tk 2.06 lakh. In 2024 the government let two agencies charge Tk 95,000 and Tk 1,15,000 (Maldives guide, What you pay, and what you earn and keep).
+
+**Raids.** In May 2026 a room cleaner who has been there eight years said many people were being caught <sup>[N84](#n84), [1:45](https://www.youtube.com/watch?v=yytFExlZujk&t=105s)</sup>, and told others not to come for now <sup>[N84](#n84), [0:06](https://www.youtube.com/watch?v=yytFExlZujk&t=6s)</sup>. Ask someone there what it is like today before you pay.
+
+**Arriving with no job**
+
+- There is no free visa. Every visa is in a company's name <sup>[N85](#n85), [1:37](https://www.youtube.com/watch?v=F_3uxsmTNRA&t=97s)</sup>, and working for anyone else is illegal (Maldives guide, When there is no job: the "free visa"). One worker's video says you may do any job on it <sup>[N86](#n86), [2:31](https://www.youtube.com/watch?v=_8bnboGFqgM&t=151s)</sup>. That is wrong.
+- About 30 men sent in late 2025 had no work after eight months, a TV report said <sup>[N87](#n87), [1:18](https://www.youtube.com/watch?v=8LugPJQc8Eg&t=78s)</sup>. The man accused of sending them says this is false <sup>[N87](#n87), [3:11](https://www.youtube.com/watch?v=8LugPJQc8Eg&t=191s)</sup>. One said his visa was cancelled after three months <sup>[N87](#n87), [1:53](https://www.youtube.com/watch?v=8LugPJQc8Eg&t=113s)</sup>. Another came home after five and a half months <sup>[N87](#n87), [2:35](https://www.youtube.com/watch?v=8LugPJQc8Eg&t=155s)</sup>.
+- A hotel worker waited many months for his job <sup>[N88](#n88), [0:15](https://www.youtube.com/watch?v=r8BMy1Yot9o&t=15s)</sup>.
+- Most people new on a free visa start in building work, says a vlogger who is new there himself <sup>[N89](#n89), [1:17](https://www.youtube.com/watch?v=jBYl5bUoLDo&t=77s)</sup>.
+
+**"Resort job"**
+
+- **The resort's own staff** get USD 350 to 520 basic <sup>[N90](#n90), [2:14](https://www.youtube.com/watch?v=NTpWTay-HT8&t=134s)</sup>, plus a service charge. At a five-star resort that can reach about USD 1,000, says a room cleaner of eight years <sup>[N90](#n90), [2:31](https://www.youtube.com/watch?v=NTpWTay-HT8&t=151s)</sup>. Getting in is very hard, he says <sup>[N90](#n90), [2:37](https://www.youtube.com/watch?v=NTpWTay-HT8&t=157s)</sup>.
+- **An outside firm's worker** is what brokers sell for Tk 5 to 6 lakh: food and a room, but no service charge <sup>[N84](#n84), [3:20](https://www.youtube.com/watch?v=yytFExlZujk&t=200s)</sup>. Pay is USD 325 to 350, says another resort worker. He says resorts hire nobody straight from Bangladesh <sup>[N91](#n91), [2:22](https://www.youtube.com/watch?v=RqS_5jYq39I&t=142s)</sup>.
+
+**Pay and hours**
+
+| Work, with a company | A month |
+|---|---|
+| Labourer | MVR 5,500 <sup>[N92](#n92), [3:45](https://www.youtube.com/watch?v=GgvQSkKkR0E&t=225s)</sup> |
+| Mason | MVR 7,000 to 7,500 <sup>[N92](#n92), [3:18](https://www.youtube.com/watch?v=GgvQSkKkR0E&t=198s)</sup> |
+| Restaurant | USD 300 to 350 <sup>[N86](#n86), [0:00](https://www.youtube.com/watch?v=_8bnboGFqgM&t=0s)</sup>, plus tips |
+| Shop (he doesn't say if food and room are free) | about MVR 5,000 <sup>[N89](#n89), [2:40](https://www.youtube.com/watch?v=jBYl5bUoLDo&t=160s)</sup> |
+
+- The building figures are from November 2025, with food, room and visa paid <sup>[N92](#n92), [3:51](https://www.youtube.com/watch?v=GgvQSkKkR0E&t=231s)</sup>. By April 2026 labourers' pay had been cut, the vlogger said <sup>[N93](#n93), [2:45](https://www.youtube.com/watch?v=eMOD2aKpJCk&t=165s)</sup>.
+- Building work was 10 to 12 hours a day in 2024, with overtime pay rare on islands <sup>[N94 (2024)](#n94), [2:11](https://www.youtube.com/watch?v=x6LiMDfNwtI&t=131s), [2:01](https://www.youtube.com/watch?v=x6LiMDfNwtI&t=121s)</sup>. That year over 70% of workers surveyed did more than 54 hours a week (Maldives guide, What the job pays).
+- Building firms hold back two or three months' pay, and some never pay it, the vlogger says <sup>[N89](#n89), [0:44](https://www.youtube.com/watch?v=jBYl5bUoLDo&t=44s), [0:48](https://www.youtube.com/watch?v=jBYl5bUoLDo&t=48s)</sup>. Some men he knows ran and left four or five months' pay behind <sup>[N89](#n89), [2:11](https://www.youtube.com/watch?v=jBYl5bUoLDo&t=131s)</sup>.
+- These building figures are workers' own. Government job orders show less: USD 250 to 300 for labourers and USD 325 to 350 for trades (Maldives guide, Step 1: Find a real job).
+
+**Dollars on paper, rufiyaa in hand**
+
+Pay is often set in dollars but paid in rufiyaa at 15.42. Buying a dollar back costs MVR 18 to 20, a businessman there said in September 2026 <sup>[N95](#n95), [10:54](https://www.youtube.com/watch?v=93O-ME4nVJI&t=654s), [11:02](https://www.youtube.com/watch?v=93O-ME4nVJI&t=662s)</sup>. So USD 350 buys back only USD 270 to 300. A new building worker can send home Tk 25,000 to 30,000 a month <sup>[N93](#n93), [2:39](https://www.youtube.com/watch?v=eMOD2aKpJCk&t=159s)</sup>.
+
+**The permit**
+
+- Your employer must pay the permit fee, MVR 350 a month. If it stops, you become illegal, and anyone found with fees unpaid is to be deported at once (Maldives guide, What ties you to the employer; Undocumented workers: regularisation).
+- People who arrange their own papers get three or six months at a time, one worker says <sup>[N82](#n82), [26:37](https://www.youtube.com/watch?v=d2fSPNmPYlI&t=1597s)</sup>.
+- Don't just walk out, even if you aren't paid. Your employer can report you missing, and you can be detained and deported. Complain first, or change employer the legal way (Maldives guide, If you aren't paid; If you want to change employer). If the permit fee goes unpaid for a month, you may be able to change employer without your employer's consent.
+
+**Trades that are closing**
+
+Employers lose their places for electricians and hairdressers in December 2027. Taxi drivers and food-shop cashiers are already closed (Maldives guide, Jobs closing to foreigners; Is it open now, and who can go?).
+
+**Who does better:** people with a trade. One tiler there about ten years makes Tk 50,000 to 60,000 a month, with food and room <sup>[N82](#n82), [22:03](https://www.youtube.com/watch?v=d2fSPNmPYlI&t=1323s)</sup>.
+
+**Ask first:** which company is on the permit, and will I work for it? Who pays the fee? Dollars or rufiyaa? Check the permit before you pay the rest (Maldives guide, Step 5: Check your permit and visa are real).
+
+> **Need to know**
+> - How many arrive and find no job?
+> - What hours do shops and restaurants work?
+> - What do room and food cost?
+
 <a id="how-long-until-you-get-your-money-back"></a>
 
-## 7 How long until you get your money back
+## 10 How long until you get your money back
 
 Worked examples from the prices and pay above, sending home everything that is left. They leave out interest, which can make it much longer, and what you would have earned at home. They show how the sum works, not what will happen to you.
 
 | Road | If it goes well | If it goes badly |
 |---|---|---|
-| **Qatar, house driver** | about 12 months: paid Tk 3 lakh <sup>[N51](#n51), [0:49](https://www.youtube.com/watch?v=8j5vaqTsVsw&t=49s)</sup>, licence in 5 months <sup>[N49](#n49), [8:33](https://www.youtube.com/watch?v=DllMVUHSKPg&t=513s)</sup>, then QR 1,500 <sup>[N50](#n50), [4:05](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=245s)</sup> | about 16 months: paid Tk 3.5 lakh <sup>[N51](#n51), [0:49](https://www.youtube.com/watch?v=8j5vaqTsVsw&t=49s)</sup>, 6 months of waiting <sup>[N49](#n49), [8:33](https://www.youtube.com/watch?v=DllMVUHSKPg&t=513s)</sup>, then QR 1,200 <sup>[N50](#n50), [6:49](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=409s)</sup>. About 20 months if you also pay the driving school (up to QR 4,000) |
-| **Qatar, licence package and food delivery** | about 12 months: paid Tk 4.5 lakh <sup>[N49](#n49), [2:04](https://www.youtube.com/watch?v=DllMVUHSKPg&t=124s)</sup>, 5 months of waiting <sup>[N49](#n49), [8:33](https://www.youtube.com/watch?v=DllMVUHSKPg&t=513s)</sup>, then 400 orders a month <sup>[N52](#n52), [2:34](https://www.youtube.com/watch?v=euHQYKb0fDs&t=154s)</sup> | about 27 months: paid Tk 5.5 lakh <sup>[N49](#n49), [1:31](https://www.youtube.com/watch?v=DllMVUHSKPg&t=91s)</sup>, 7 months of waiting <sup>[N49](#n49), [9:31](https://www.youtube.com/watch?v=DllMVUHSKPg&t=571s)</sup>, then 300 orders a month <sup>[N52](#n52), [2:15](https://www.youtube.com/watch?v=euHQYKb0fDs&t=135s)</sup> and up to QR 3,000 for the residence card. At 150 orders a month, never |
-| **Kuwait, company driver** (before new licences stopped) | about 7 to 8 months: paid Tk 2.5 lakh through an uncle, a very rare price <sup>[N48](#n48), [0:45](https://www.youtube.com/watch?v=50VrGstxgeE&t=45s), [1:01](https://www.youtube.com/watch?v=50VrGstxgeE&t=61s)</sup>, 2 months of waiting <sup>[N45](#n45), [2:58](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=178s)</sup>, then KD 150 for 16 hours a day <sup>[N45](#n45), [2:08](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=128s)</sup> | about 28 months: paid Tk 12 lakh, the price of a khadem visa <sup>[N48](#n48), [1:51](https://www.youtube.com/watch?v=50VrGstxgeE&t=111s)</sup>, 3 months of waiting (our guess), then KD 150 for 16 hours a day <sup>[N45](#n45), [2:08](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=128s)</sup> |
+| **Qatar, house driver** | about 12 months: paid Tk 3 lakh <sup>[N79](#n79), [0:49](https://www.youtube.com/watch?v=8j5vaqTsVsw&t=49s)</sup>, licence in 5 months <sup>[N77](#n77), [8:33](https://www.youtube.com/watch?v=DllMVUHSKPg&t=513s)</sup>, then QR 1,500 <sup>[N78](#n78), [4:05](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=245s)</sup> | about 16 months: paid Tk 3.5 lakh <sup>[N79](#n79), [0:49](https://www.youtube.com/watch?v=8j5vaqTsVsw&t=49s)</sup>, 6 months of waiting <sup>[N77](#n77), [8:33](https://www.youtube.com/watch?v=DllMVUHSKPg&t=513s)</sup>, then QR 1,200 <sup>[N78](#n78), [6:49](https://www.youtube.com/watch?v=B0HP0wYs0GI&t=409s)</sup>. About 20 months if you also pay the driving school (up to QR 4,000) |
+| **Qatar, licence package and food delivery** | about 12 months: paid Tk 4.5 lakh <sup>[N77](#n77), [2:04](https://www.youtube.com/watch?v=DllMVUHSKPg&t=124s)</sup>, 5 months of waiting <sup>[N77](#n77), [8:33](https://www.youtube.com/watch?v=DllMVUHSKPg&t=513s)</sup>, then 400 orders a month <sup>[N80](#n80), [2:34](https://www.youtube.com/watch?v=euHQYKb0fDs&t=154s)</sup> | about 27 months: paid Tk 5.5 lakh <sup>[N77](#n77), [1:31](https://www.youtube.com/watch?v=DllMVUHSKPg&t=91s)</sup>, 7 months of waiting <sup>[N77](#n77), [9:31](https://www.youtube.com/watch?v=DllMVUHSKPg&t=571s)</sup>, then 300 orders a month <sup>[N80](#n80), [2:15](https://www.youtube.com/watch?v=euHQYKb0fDs&t=135s)</sup> and up to QR 3,000 for the residence card. At 150 orders a month, never |
+| **Kuwait, company driver** (before new licences stopped) | about 7 to 8 months: paid Tk 2.5 lakh through an uncle, a very rare price <sup>[N76](#n76), [0:45](https://www.youtube.com/watch?v=50VrGstxgeE&t=45s), [1:01](https://www.youtube.com/watch?v=50VrGstxgeE&t=61s)</sup>, 2 months of waiting <sup>[N73](#n73), [2:58](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=178s)</sup>, then KD 150 for 16 hours a day <sup>[N73](#n73), [2:08](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=128s)</sup> | about 28 months: paid Tk 12 lakh, the price of a khadem visa <sup>[N76](#n76), [1:51](https://www.youtube.com/watch?v=50VrGstxgeE&t=111s)</sup>, 3 months of waiting (our guess), then KD 150 for 16 hours a day <sup>[N73](#n73), [2:08](https://www.youtube.com/watch?v=L0GRdR_fIUU&t=128s)</sup> |
 | **Saudi Arabia, load-unload** | about 24 months: paid Tk 4 lakh <sup>[N8](#n8), [1:32](https://www.youtube.com/watch?v=reMLbiGQeeo&t=92s)</sup>, work from the first month at SR 1,100 <sup>[N7](#n7)</sup>, free room (our guess), and someone else pays every iqama. If you pay for it yourself each year, even at SR 7,500 <sup>[N4 (2024)](#n4), [3:27](https://www.youtube.com/watch?v=EihIdIIRAqk&t=207s)</sup>, the debt is never paid: you keep only about SR 6,000 a year | never within a two-year contract: paid Tk 5.5 lakh (between the prices above <sup>[N10](#n10), [0:28](https://www.youtube.com/watch?v=d8ybrC2wVk4&t=28s), [N7](#n7)</sup>), 6 months without work <sup>[N7](#n7)</sup>, then SR 800, a seller's figure for low pay <sup>[N3](#n3), [5:21](https://www.youtube.com/watch?v=tU9Pk7xEltc&t=321s)</sup> |
 | **Singapore, building work** | about 13 months: paid Tk 9.5 lakh <sup>[N33](#n33), [4:51](https://www.youtube.com/watch?v=ecuHzweXghY&t=291s)</sup> and S$1,500 for the test <sup>[N33](#n33), [5:20](https://www.youtube.com/watch?v=ecuHzweXghY&t=320s)</sup>, then S$1,100 a month <sup>[N33](#n33), [3:01](https://www.youtube.com/watch?v=ecuHzweXghY&t=181s)</sup> with work until 10 every night and no days off | about 66 months: paid Tk 14 lakh <sup>[N34](#n34), [0:56](https://www.youtube.com/watch?v=7CrXRkc9uaM&t=56s)</sup>, then S$468 a month with no overtime <sup>[N37 (2023)](#n37), [1:14](https://www.youtube.com/watch?v=oVRdN51KR5Y&t=74s)</sup>. About 33 months at the survey's S$690. Sent home after a year, you would still be about Tk 11.5 lakh short |
+| **Maldives, building labourer** | about 20 to 30 months: paid Tk 5.5 lakh <sup>[N96](#n96), [0:44](https://www.youtube.com/watch?v=OOdjIhxuxYA&t=44s)</sup>, work from the first month (our guess) at USD 300 (Maldives guide, Step 1: Find a real job) to MVR 5,500 <sup>[N92](#n92), [3:45](https://www.youtube.com/watch?v=GgvQSkKkR0E&t=225s)</sup>, 10 to 12 hours a day, food, room and permit paid by the company <sup>[N92](#n92), [3:51](https://www.youtube.com/watch?v=GgvQSkKkR0E&t=231s)</sup> | on a "free visa", in practice never: paid Tk 6 lakh <sup>[N82](#n82), [22:41](https://www.youtube.com/watch?v=d2fSPNmPYlI&t=1361s)</sup>, 5 months without work <sup>[N88](#n88), [1:59](https://www.youtube.com/watch?v=r8BMy1Yot9o&t=119s)</sup>, then your own room, food and permit |
 | **Saudi Arabia, man on a household visa** | about 11 to 13 months: paid Tk 4.2 lakh (2021 price) <sup>[N24 (2021)](#n24), [2:50](https://www.youtube.com/watch?v=geobCPR3rxw&t=170s)</sup>, then keeps SR 1,000 to 1,200 <sup>[N24 (2021)](#n24), [0:35](https://www.youtube.com/watch?v=geobCPR3rxw&t=35s)</sup> | we found no price for 2026, and no one who told us about waiting without work |
-| **Jordan, woman in a garment factory** | about 2 months: paid Tk 40,000 (Jordan guide, What people really pay), then JD 170 with overtime <sup>[N54](#n54), [2:08](https://www.youtube.com/watch?v=Q8CtlK2a958&t=128s)</sup> | about 5 months: paid Tk 80,000, then JD 130 with no overtime, less about JD 34 for social security, phone and small things. About 15 months at the Tk 2.5 lakh one man paid a broker <sup>[N55](#n55), [0:24](https://www.youtube.com/watch?v=EeQadwq_a4A&t=24s)</sup> |
+| **Saudi Arabia, office cleaning** | about 28 months, longer than most contracts: paid Tk 4 lakh <sup>[N46](#n46), [10:18](https://www.youtube.com/watch?v=S3PuL9DVyaU&t=618s)</sup>, then SR 1,000 for 8 hours (our guess, inside SR 800 to 1,200 <sup>[N47](#n47), [1:42](https://www.youtube.com/watch?v=pnvMN3tD9rc&t=102s)</sup>), lowest food cost, employer pays the iqama. About 45 months with ordinary food costs | street cleaning for a contractor, never within a two-year contract: paid Tk 5 lakh <sup>[N42 (2021)](#n42), [0:33](https://www.youtube.com/watch?v=jmC1E32Vte8&t=33s)</sup>, 2 months of waiting <sup>[N49 (2023)](#n49), [0:57](https://www.youtube.com/watch?v=hDkmvub37KM&t=57s)</sup>, then SR 650 for 10 hours <sup>[N49 (2023)](#n49), [1:11](https://www.youtube.com/watch?v=hDkmvub37KM&t=71s), [1:30](https://www.youtube.com/watch?v=hDkmvub37KM&t=90s)</sup> |
+| **Saudi Arabia, warehouse or shop** | about 18 months: paid Tk 4.25 lakh (Saudi Arabia guide, The legal maximum and what people really pay), 1 month of waiting (our guess), then SR 1,400 for 11 hours <sup>[N64](#n64), [2:23](https://www.youtube.com/watch?v=HN3WXr_7LJI&t=143s), [0:17](https://www.youtube.com/watch?v=HN3WXr_7LJI&t=17s)</sup>, employer pays the iqama | about 63 months: paid Tk 5 lakh, 3 months of waiting (our guess), then SR 1,200 for 12 hours <sup>[N66](#n66), [2:35](https://www.youtube.com/watch?v=JXcKts9TKwg&t=155s)</sup>. Never if you pay for your own iqama |
+| **Jordan, woman in a garment factory** | about 2 months: paid Tk 40,000 (Jordan guide, What people really pay), then JD 170 with overtime <sup>[N97](#n97), [2:08](https://www.youtube.com/watch?v=Q8CtlK2a958&t=128s)</sup> | about 5 months: paid Tk 80,000, then JD 130 with no overtime, less about JD 34 for social security, phone and small things. About 15 months at the Tk 2.5 lakh one man paid a broker <sup>[N98](#n98), [0:24](https://www.youtube.com/watch?v=EeQadwq_a4A&t=24s)</sup> |
 
-What we assumed: money spent while waiting (QR 300 to 400 of pocket money is all a new house driver gets), food and phone each month (about KD 30 in Kuwait, SR 550 to 600 in Saudi Arabia, S$250 in Singapore) and QR 200 of own spending in Qatar. In taka: QR 1 is about 34, SR 1 about 32 to 33, KD 1 about 403, S$1 about 97, JD 1 about 170.
+What we assumed: money spent while waiting (QR 300 to 400 of pocket money is all a new house driver gets), food and phone each month (about KD 30 in Kuwait, SR 550 to 600 in Saudi Arabia, S$250 in Singapore) and QR 200 of own spending in Qatar. In taka: QR 1 is about 34, SR 1 about 32 to 33, KD 1 about 403, S$1 about 97, JD 1 about 170. For the Maldives we used what workers say they get, about Tk 5 to 6 for MVR 1.
 
 **What changes the answer most:** the price you pay, the months you wait without pay, and who pays for the residence card every year.
 
 <a id="how-to-work-it-out-for-yourself"></a>
 
-### 7.1 How to work it out for yourself
+### 10.1 How to work it out for yourself
 
 1. <a id="how-to-work-it-out-for-yourself-item-1"></a>**What you pay:** visa, ticket, medical, test and everything else.
 2. <a id="how-to-work-it-out-for-yourself-item-2"></a>**Months without pay** after you arrive, and what you spend in each.
@@ -391,57 +574,57 @@ Then compare that with how long the contract and the residence card last.
 
 <a id="farming-gardening-and-animals"></a>
 
-## 8 Farming, gardening and animals
+## 11 Farming, gardening and animals
 
-About 26,900 people: Saudi Arabia 16,600, Portugal 1,300, Kuwait 1,300, Maldives 1,200 <sup>[1](#o1)</sup>. Portugal's visa goes through New Delhi (Other destinations guide, Portugal). In Oman only a farm owner with an approval can bring you (Oman guide, Step 1: Check that your route is open). In September 2026 a Bangladeshi minister said Oman wanted 5,000 farm workers and 5,000 fisheries workers and an agreement had been signed, with details still to be settled <sup>[N56](#n56)</sup>.
+About 26,900 people: Saudi Arabia 16,600, Portugal 1,300, Kuwait 1,300, Maldives 1,200 <sup>[1](#o1)</sup>. Portugal's visa goes through New Delhi (Other destinations guide, Portugal). In Oman only a farm owner with an approval can bring you (Oman guide, Step 1: Check that your route is open). In September 2026 a Bangladeshi minister said Oman wanted 5,000 farm workers and 5,000 fisheries workers and an agreement had been signed, with details still to be settled <sup>[N99](#n99)</sup>.
 
 > **Need to know**
 > - Do herders and farm hands going to Saudi Arabia need the skill test?
 
 <a id="masonry-tiling-and-plaster"></a>
 
-## 9 Masonry, tiling and plaster
+## 12 Masonry, tiling and plaster
 
 About 10,000 people: Maldives 2,000, UAE 1,800, Singapore 1,100, Qatar 1,000, Fiji 1,000 <sup>[1](#o1)</sup>. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia <sup>[2](#o2)</sup> (Saudi Arabia guide, Step 3: Pass the skill test) ask for a trade test, Malaysia for a skills certificate (Malaysia guide, Skill tests and narrower job orders).
 
 <a id="sewing-and-tailoring"></a>
 
-## 10 Sewing and tailoring
+## 13 Sewing and tailoring
 
-About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000 <sup>[1](#o1)</sup>. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory <sup>[1](#o1)</sup>. In Jordan the government agency BOESL takes women, mostly aged 20 to 35 (21 to 39 on some notices), who pass a sewing test (Jordan guide, Who qualifies; Step 1: Find a real job). Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army <sup>[N57](#n57)</sup>.
+About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000 <sup>[1](#o1)</sup>. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory <sup>[1](#o1)</sup>. In Jordan the government agency BOESL takes women, mostly aged 20 to 35 (21 to 39 on some notices), who pass a sewing test (Jordan guide, Who qualifies; Step 1: Find a real job). Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army <sup>[N100](#n100)</sup>.
 
 <a id="sewing-in-a-factory-in-jordan"></a>
 
-### 10.1 Sewing in a factory in Jordan
+### 13.1 Sewing in a factory in Jordan
 
 Most of this comes from one man who came through a broker and now sews outside the factories. Treat it as one person's view. No woman in these videos speaks freely about her own pay or dormitory. Two were interviewed, inside their factory.
 
 **BOESL or a broker**
 
-- **BOESL**, the government agency, has no brokers, and you should pay almost nothing (Jordan guide, The cap). The man, who didn't use it, says it can take a year to a year and a half <sup>[N58](#n58), [3:42](https://www.youtube.com/watch?v=vQX4vFwGR34&t=222s)</sup> and picks perhaps 10 to 20 people out of 1,000 to 2,000 <sup>[N58](#n58), [2:03](https://www.youtube.com/watch?v=vQX4vFwGR34&t=123s)</sup>.
-- **A broker** cost him about Tk 2 to 2.5 lakh <sup>[N55](#n55), [0:24](https://www.youtube.com/watch?v=EeQadwq_a4A&t=24s)</sup>, and kept most of it <sup>[N55](#n55), [1:25](https://www.youtube.com/watch?v=EeQadwq_a4A&t=85s)</sup>. Women report paying less (Jordan guide, What people really pay). A broker gives no proof of your cash <sup>[N58](#n58), [1:43](https://www.youtube.com/watch?v=vQX4vFwGR34&t=103s)</sup>.
-- Brokers promise Tk 50,000 to 1 lakh a month, with nothing in writing <sup>[N58](#n58), [2:28](https://www.youtube.com/watch?v=vQX4vFwGR34&t=148s)</sup>.
+- **BOESL**, the government agency, has no brokers, and you should pay almost nothing (Jordan guide, The cap). The man, who didn't use it, says it can take a year to a year and a half <sup>[N101](#n101), [3:42](https://www.youtube.com/watch?v=vQX4vFwGR34&t=222s)</sup> and picks perhaps 10 to 20 people out of 1,000 to 2,000 <sup>[N101](#n101), [2:03](https://www.youtube.com/watch?v=vQX4vFwGR34&t=123s)</sup>.
+- **A broker** cost him about Tk 2 to 2.5 lakh <sup>[N98](#n98), [0:24](https://www.youtube.com/watch?v=EeQadwq_a4A&t=24s)</sup>, and kept most of it <sup>[N98](#n98), [1:25](https://www.youtube.com/watch?v=EeQadwq_a4A&t=85s)</sup>. Women report paying less (Jordan guide, What people really pay). A broker gives no proof of your cash <sup>[N101](#n101), [1:43](https://www.youtube.com/watch?v=vQX4vFwGR34&t=103s)</sup>.
+- Brokers promise Tk 50,000 to 1 lakh a month, with nothing in writing <sup>[N101](#n101), [2:28](https://www.youtube.com/watch?v=vQX4vFwGR34&t=148s)</sup>.
 
 **What you get at month end**
 
-Basic pay is JD 130 in cash, plus food and a bed (Jordan guide, What the job pays). About Tk 22,000 <sup>[N54](#n54), [1:02](https://www.youtube.com/watch?v=Q8CtlK2a958&t=62s)</sup>.
+Basic pay is JD 130 in cash, plus food and a bed (Jordan guide, What the job pays). About Tk 22,000 <sup>[N97](#n97), [1:02](https://www.youtube.com/watch?v=Q8CtlK2a958&t=62s)</sup>.
 
-- **With two hours' overtime a day:** about JD 170 to 180 in busy months, he says <sup>[N54](#n54), [2:08](https://www.youtube.com/watch?v=Q8CtlK2a958&t=128s)</sup>. Some factories give none for two to four months <sup>[N54](#n54), [2:48](https://www.youtube.com/watch?v=Q8CtlK2a958&t=168s)</sup>.
-- **In 2024**, on a basic of JD 125, he said most got Tk 21,000 to 23,000 in all <sup>[N59 (2024)](#n59), [2:25](https://www.youtube.com/watch?v=w9gloMrb6J4&t=145s)</sup>, and Tk 30,000 at most <sup>[N59 (2024)](#n59), [2:18](https://www.youtube.com/watch?v=w9gloMrb6J4&t=138s)</sup>.
-- Insurance money is taken monthly and comes back with more when you go home, he says <sup>[N59 (2024)](#n59), [1:30](https://www.youtube.com/watch?v=w9gloMrb6J4&t=90s)</sup>. You have to claim it (Jordan guide, Leaving at the end of the job).
+- **With two hours' overtime a day:** about JD 170 to 180 in busy months, he says <sup>[N97](#n97), [2:08](https://www.youtube.com/watch?v=Q8CtlK2a958&t=128s)</sup>. Some factories give none for two to four months <sup>[N97](#n97), [2:48](https://www.youtube.com/watch?v=Q8CtlK2a958&t=168s)</sup>.
+- **In 2024**, on a basic of JD 125, he said most got Tk 21,000 to 23,000 in all <sup>[N102 (2024)](#n102), [2:25](https://www.youtube.com/watch?v=w9gloMrb6J4&t=145s)</sup>, and Tk 30,000 at most <sup>[N102 (2024)](#n102), [2:18](https://www.youtube.com/watch?v=w9gloMrb6J4&t=138s)</sup>.
+- Insurance money is taken monthly and comes back with more when you go home, he says <sup>[N102 (2024)](#n102), [1:30](https://www.youtube.com/watch?v=w9gloMrb6J4&t=90s)</sup>. You have to claim it (Jordan guide, Leaving at the end of the job).
 
 **The work**
 
-- He says those chosen have three to four years of sewing <sup>[N60](#n60), [0:53](https://www.youtube.com/watch?v=mjP4r_pbtMI&t=53s)</sup>. People who trained but never worked in a factory may spend a month or two on helper tasks <sup>[N60](#n60), [2:57](https://www.youtube.com/watch?v=mjP4r_pbtMI&t=177s)</sup>.
-- In 2022 one company employee described days from 7 am <sup>[N61 (2022)](#n61), [1:48](https://www.youtube.com/watch?v=LnRx8WV0r4c&t=108s)</sup> to 6 pm <sup>[N61 (2022)](#n61), [1:58](https://www.youtube.com/watch?v=LnRx8WV0r4c&t=118s)</sup>, no leave when ill <sup>[N61 (2022)](#n61), [0:42](https://www.youtube.com/watch?v=LnRx8WV0r4c&t=42s)</sup>, and women skipping meals to reach the target <sup>[N61 (2022)](#n61), [2:21](https://www.youtube.com/watch?v=LnRx8WV0r4c&t=141s)</sup>. By law you get 14 days' paid sick leave a year with a doctor's report (Jordan guide, Hours, rest and leave).
+- He says those chosen have three to four years of sewing <sup>[N103](#n103), [0:53](https://www.youtube.com/watch?v=mjP4r_pbtMI&t=53s)</sup>. People who trained but never worked in a factory may spend a month or two on helper tasks <sup>[N103](#n103), [2:57](https://www.youtube.com/watch?v=mjP4r_pbtMI&t=177s)</sup>.
+- In 2022 one company employee described days from 7 am <sup>[N104 (2022)](#n104), [1:48](https://www.youtube.com/watch?v=LnRx8WV0r4c&t=108s)</sup> to 6 pm <sup>[N104 (2022)](#n104), [1:58](https://www.youtube.com/watch?v=LnRx8WV0r4c&t=118s)</sup>, no leave when ill <sup>[N104 (2022)](#n104), [0:42](https://www.youtube.com/watch?v=LnRx8WV0r4c&t=42s)</sup>, and women skipping meals to reach the target <sup>[N104 (2022)](#n104), [2:21](https://www.youtube.com/watch?v=LnRx8WV0r4c&t=141s)</sup>. By law you get 14 days' paid sick leave a year with a doctor's report (Jordan guide, Hours, rest and leave).
 
 **Going home**
 
-The company pays your ticket after three years (Jordan guide, What ties you to the employer). A line worker can't pay for a ticket sooner on that pay, the employee said <sup>[N61 (2022)](#n61), [4:11](https://www.youtube.com/watch?v=LnRx8WV0r4c&t=251s)</sup>.
+The company pays your ticket after three years (Jordan guide, What ties you to the employer). A line worker can't pay for a ticket sooner on that pay, the employee said <sup>[N104 (2022)](#n104), [4:11](https://www.youtube.com/watch?v=LnRx8WV0r4c&t=251s)</sup>.
 
 **Working outside the factory**
 
-In April 2025 the man said he saved JD 300 to 350 a month <sup>[N62](#n62), [4:04](https://www.youtube.com/watch?v=p7zWfIQLrHE&t=244s)</sup>. His first month outside brought only JD 110 to 115, before room and food <sup>[N62](#n62), [2:07](https://www.youtube.com/watch?v=p7zWfIQLrHE&t=127s)</sup>; learning took a year and a half <sup>[N62](#n62), [4:47](https://www.youtube.com/watch?v=p7zWfIQLrHE&t=287s)</sup>. He doesn't mention the risk: deportation, and no work in Jordan for at least five years (Jordan guide, Working without a permit or for another employer).
+In April 2025 the man said he saved JD 300 to 350 a month <sup>[N105](#n105), [4:04](https://www.youtube.com/watch?v=p7zWfIQLrHE&t=244s)</sup>. His first month outside brought only JD 110 to 115, before room and food <sup>[N105](#n105), [2:07](https://www.youtube.com/watch?v=p7zWfIQLrHE&t=127s)</sup>; learning took a year and a half <sup>[N105](#n105), [4:47](https://www.youtube.com/watch?v=p7zWfIQLrHE&t=287s)</sup>. He doesn't mention the risk: deportation, and no work in Jordan for at least five years (Jordan guide, Working without a permit or for another employer).
 
 **Who does well:** people who pay little, sew fast and get steady overtime.
 
@@ -454,72 +637,72 @@ In April 2025 the man said he saved JD 300 to 350 a month <sup>[N62](#n62), [4:0
 
 <a id="cooking-and-baking"></a>
 
-## 11 Cooking and baking
+## 14 Cooking and baking
 
 About 7,400 people: Qatar 1,900, Saudi Arabia 1,900, Kuwait 1,600, Maldives 900 <sup>[1](#o1)</sup>. Saudi Arabia asks for a skill test for cooks on company visas <sup>[2](#o2)</sup> (Saudi Arabia guide, Step 3: Pass the skill test).
 
 <a id="welding"></a>
 
-## 12 Welding
+## 15 Welding
 
 About 4,300 people: Singapore 1,900, Maldives 400, Qatar 400 <sup>[1](#o1)</sup>. Singapore asks for a trade test for building work (Singapore guide, Construction: the SEC(K)).
 
 <a id="electrical-work"></a>
 
-## 13 Electrical work
+## 16 Electrical work
 
 About 3,300 people: Singapore 900, Qatar 700, UAE 600, Maldives 300 <sup>[1](#o1)</sup>. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia <sup>[2](#o2)</sup> (Saudi Arabia guide, Step 3: Pass the skill test) ask for a test. Jordan bars foreigners from wiring (Jordan guide, Professions closed to foreigners). The Maldives is to end employers' places for electricians after two years, by a rule of December 2025 (Maldives guide, Jobs closing to foreigners).
 
 <a id="plumbing-and-pipes"></a>
 
-## 14 Plumbing and pipes
+## 17 Plumbing and pipes
 
 About 2,800 people: Singapore 900, Maldives 500, Cambodia 300, Qatar 300 <sup>[1](#o1)</sup>. Singapore (Singapore guide, Construction: the SEC(K)) and Saudi Arabia <sup>[2](#o2)</sup> (Saudi Arabia guide, Step 3: Pass the skill test) ask for a test. For Cambodia, read the warning under "Dangers".
 
 <a id="barbering-and-hairdressing"></a>
 
-## 15 Barbering and hairdressing
+## 18 Barbering and hairdressing
 
 About 1,900 people: Saudi Arabia 1,200, Maldives 300, Qatar 300 <sup>[1](#o1)</sup>. Saudi Arabia asks for a test <sup>[2](#o2)</sup> (Saudi Arabia guide, Step 3: Pass the skill test). The Maldives is to end employers' places for hairdressers after two years, by a rule of December 2025 (Maldives guide, Jobs closing to foreigners).
 
 <a id="vehicle-repair"></a>
 
-## 16 Vehicle repair
+## 19 Vehicle repair
 
 About 1,700 people: Saudi Arabia 400, Qatar 300, Maldives 200, Singapore 200, Fiji 200 <sup>[1](#o1)</sup>. Saudi Arabia asks for a test <sup>[2](#o2)</sup> (Saudi Arabia guide, Step 3: Pass the skill test). Jordan bars foreigners from car repair (Jordan guide, Professions closed to foreigners).
 
 <a id="ac-and-cooling"></a>
 
-## 17 AC and cooling
+## 20 AC and cooling
 
 About 900 people, just over half of them to Qatar and the UAE (about 240 each) <sup>[1](#o1)</sup>.
 
 <a id="phone-mobile-and-electronics-repair"></a>
 
-## 18 Phone, mobile and electronics repair
+## 21 Phone, mobile and electronics repair
 
 Almost closed. About 400 people went for phone, electronics or telecom repair: Saudi Arabia 200, Maldives 100 <sup>[1](#o1)</sup>. Saudi Arabia has kept selling and repairing phones for Saudis since 2016 <sup>[5 (2016)](#o5)</sup>, so a "mobile technician" visa there needs a hard look. So few people go for this that you should compare the roads above too. South Korean factories take Bangladeshis for electrical and electronics work through BOESL, with a Korean language test first (South Korea guide, Step 1: Check you qualify); experience in repair does not replace the test.
 
 <a id="caring-for-old-sick-or-young-people"></a>
 
-## 19 Caring for old, sick or young people
+## 22 Caring for old, sick or young people
 
 About 500 people: Saudi Arabia 200, and about 100 each in the Maldives, Japan and Qatar <sup>[1](#o1)</sup>. Japan asks for two Japanese tests and a care test (Japan guide, Step 1: Check you qualify and choose your field).
 
 <a id="doors-that-are-nearly-shut"></a>
 
-## 20 Doors that are nearly shut
+## 23 Doors that are nearly shut
 
 - **UAE:** 4,442 cleared in September 2026, 951 in October, 120 in November, 23 in the first half of December <sup>[1](#o1)</sup>. No published ban (UAE guide, Is it open now, and who can go?). Since July 2026 the UAE has also cancelled the visas of Bangladeshis who already worked there, 5,000 by the government's count on 13 October, without a formal explanation (UAE guide, Visas cancelled while home on leave).
 - **Oman:** no ordinary new visas since 31 October 2023, apart from a farm-worker quota (Oman guide, Can you go now?). In 2026, about 580 people were cleared for farm work there and 400 for fishing and ship work <sup>[1](#o1)</sup>.
 - **Kuwait:** new household visas and new driving licences, see above.
-- **Malaysia is opening, not shut:** the first 103 workers landed on 27 November 2026 <sup>[N63](#n63)</sup>; 528 were cleared in November and 1,648 in the first half of December <sup>[1](#o1)</sup>.
+- **Malaysia is opening, not shut:** the first 103 workers landed on 27 November 2026 <sup>[N106](#n106)</sup>; 528 were cleared in November and 1,648 in the first half of December <sup>[1](#o1)</sup>.
 
 <a id="dangers"></a>
 
-## 21 Dangers
+## 24 Dangers
 
-- **Cambodia, Laos and Vietnam:** people promised jobs have been locked up and forced into online fraud <sup>[N64](#n64)</sup>.
+- **Cambodia, Laos and Vietnam:** people promised jobs have been locked up and forced into online fraud <sup>[N107](#n107)</sup>.
 - **Russia:** see [Sewing and tailoring](#sewing-and-tailoring).
 - **Lebanon:** under attack in 2026; two Bangladeshi workers were killed in May (Lebanon guide, Status).
 
@@ -586,26 +769,69 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n39"></a>N39. Bs Tuhin (YouTube), 19 Oct 2022. [৯ লক্ষ টাকা খরচ করে সিঙ্গাপুরে / সাপ্লাই কোম্পানির ইতিহাস / Singapore Supply Company @Bstuhin](https://www.youtube.com/watch?v=PuGjn3t-8ho). Accessed 17 Dec 2026. Possibly outdated.
 - <a id="n40"></a>N40. nuruzzaman bd (YouTube), 26 Apr 2025. [সিঙ্গাপুর থেকে ১ বছর পর দেশে পাঠিয়ে দেয় কেন? #সিঙ্গাপুর #ভিসা #কাজ #singapore #visa #job #update](https://www.youtube.com/watch?v=89PI7egaCpM). Accessed 17 Dec 2026. Possibly outdated.
 - <a id="n41"></a>N41. Hello Visa BD (YouTube), 17 Sep 2023. [ট্রেনিং সেন্টারে ভর্তি হলে পরীক্ষা দিয়ে ফেল করলে টাকা মার](https://www.youtube.com/watch?v=GPbBsBzL8I0). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n42"></a>N42. Gulf News, 8 Dec 2026. [Kuwait suspends driving licences for expats, plans to retest existing drivers](https://gulfnews.com/world/gulf/kuwait/kuwait-suspends-driving-licences-for-expats-plans-to-retest-existing-drivers-1.500775780). Accessed 17 Dec 2026.
-- <a id="n43"></a>N43. KUWAIT INfORMATION (YouTube), 13 Dec 2026. [কুয়েতে ড্রাইভিং লাইসেন্স বন্ধ! এবার কি ড্রাইভারদের চাকরির চাহিদা বাড়বে? বড় ঘোষণা ২০২৬](https://www.youtube.com/watch?v=KTyeEI7rXcU). Accessed 17 Dec 2026.
-- <a id="n44"></a>N44. Monir Mirza Eid (YouTube), 1 Jun 2026. [কুয়েতে ড্রাইভিং লাইসেন্স করতে বর্তমানে কী কী লাগে | কোম্পানির ড্রাইভার সুযোগ সুবিধা কী কী](https://www.youtube.com/watch?v=k9VDTmPK1Xs). Accessed 17 Dec 2026.
-- <a id="n45"></a>N45. BD Jahangir Vlog (YouTube), 27 Aug 2025. [কুয়েত কোম্পানিতে ড্রাইভিং কাজে বেতনও ডিউটি কেমন | KUWAIT Driving Job salary | Kuwait Visa News](https://www.youtube.com/watch?v=L0GRdR_fIUU). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n46"></a>N46. Saifuddin Chowdhury Vlogs (YouTube), 12 Aug 2023. [কুয়েতে হাউস ড্রাইভার না কোম্পানি ড্রাইভার কোন টাতে আসা ভালো। Kuwait house driver vs company driver.](https://www.youtube.com/watch?v=O5r2b6yUMx0). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n47"></a>N47. Monir Mirza Eid (YouTube), 4 May 2024. [কুয়েত ড্রাইভার ভিসা কেমন | বেতন কত ডিউটি কত ঘন্টা বিস্তারিত | Kuwait house driver visa | job Kuwait](https://www.youtube.com/watch?v=yNQVJ3xTqGw). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n48"></a>N48. BD Jahangir Vlog (YouTube), 12 Oct 2026. [একজন কুয়েত আসছে আড়াই লাখে | অন্যজন ১৩ লাখে 😱 প্রবাসীদের বাস্তব গল্প | Kuwait Visa Price](https://www.youtube.com/watch?v=50VrGstxgeE). Accessed 17 Dec 2026.
-- <a id="n49"></a>N49. Travelling Vlog Uk Gulf (YouTube), 12 Jan 2026. [লাইসেন্স কন্টাক্ট করে আসা কতটা ঝুঁকিপূর্ণ? | Real Experience / Dalal Warning Bangladesh 🇧🇩](https://www.youtube.com/watch?v=DllMVUHSKPg). Accessed 17 Dec 2026.
-- <a id="n50"></a>N50. Johirul Network (YouTube), 8 Aug 2025. [Qatar House driver Job 🚘 কাতারে হাউজ ড্রাইভারের কাজের বেতার কত সুযোগ-সুবিধা কেমন #qatar #driverjobs](https://www.youtube.com/watch?v=B0HP0wYs0GI). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n51"></a>N51. Ranga Lifestyle (YouTube), 15 Apr 2026. [কাতার হাউস ড্রাইভিং ভিসা: ৩ লক্ষ ৩০ হাজার টাকা দেওয়ার আগে সাবধান! | Qatar House Driver Visa 2026 🇧🇭](https://www.youtube.com/watch?v=8j5vaqTsVsw). Accessed 17 Dec 2026.
-- <a id="n52"></a>N52. Shakil কাতার প্রবাসী 🇶🇦 (YouTube), 22 Jul 2026. [কাতার ফুড ডেলিভারি ফ্রিল্যান্সার সিস্টেমে ইনকাম কতো থাকে এবং মিনিমাম খরচ কতো ! হিসেব দেখুন](https://www.youtube.com/watch?v=euHQYKb0fDs). Accessed 17 Dec 2026.
-- <a id="n53"></a>N53. K Danger2 (YouTube), 28 May 2026. [কাতারে ড্রাইভিং ভিসা নাকি টাকা উড়ে বর্তমানে বাস্তবতা কতটুকু সত্য | Qatar driving visa update 2026](https://www.youtube.com/watch?v=s-LfW1EXHCo). Accessed 17 Dec 2026.
-- <a id="n54"></a>N54. Hello Tourist (YouTube), 22 Sep 2025. [জর্ডানে নতুন আসবেন তাদের সর্বনিম্ন বেতন কত হাজার টাকা হয় 💵🤭🤔🇯🇴 || Jordan Garment  workers salary](https://www.youtube.com/watch?v=Q8CtlK2a958). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n55"></a>N55. Hello Tourist (YouTube), 27 May 2025. [জর্ডানের ছেলে আসতে গার্মেন্টসের কত খরচ হয়, ফ্রি ভিসা সম্পর্কে বলবো 🇯🇴 ✈️|| Jordan Garment Visa Pric](https://www.youtube.com/watch?v=EeQadwq_a4A). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n56"></a>N56. Migrantimes, 14 Sep 2026. [Bangladesh Says Oman Wants 10,000 Agriculture, Fisheries Workers](https://migrantimes.com/labour-employment/14-09-2026/bangladesh-says-oman-wants-10000-agriculture-fisheries-workers). Accessed 17 Dec 2026.
-- <a id="n57"></a>N57. The Daily Star via Asia News Network, 28 Oct 2026. [UN probe says Bangladeshis among nationals of 29 countries trafficked into Russian army](https://asianews.network/?p=310903). Accessed 17 Dec 2026.
-- <a id="n58"></a>N58. Hello Tourist (YouTube), 20 Nov 2026. [জর্ডানে আস্তে বোয়েসেল  না দালালের মাধ্যমে আসলে ভালো হবে 🇯🇴 || Jordan work visa from Bangladesh2026](https://www.youtube.com/watch?v=vQX4vFwGR34). Accessed 17 Dec 2026.
-- <a id="n59"></a>N59. Hello Tourist (YouTube), 24 Aug 2024. [জর্ডানে  যারা বাংলাদেশ থেকে নতুন আসবেন তাদের বেতন কত হবে || New Garment Workers  salary Jordan](https://www.youtube.com/watch?v=w9gloMrb6J4). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n60"></a>N60. Hello Tourist (YouTube), 11 Aug 2026. [জর্ডানের বাংলাদেশ থেকে যেসব হেল্পার আসে তাদের বেতন কত 🇯🇴✈️🇧🇩 || Jordan Garment helper selery 2026](https://www.youtube.com/watch?v=mjP4r_pbtMI). Accessed 17 Dec 2026.
-- <a id="n61"></a>N61. Somota Global Vlogs (YouTube), 24 Nov 2022. [গার্মেন্টসে কাজের চাপ কেমন? জর্ডান প্রবাস জীবন](https://www.youtube.com/watch?v=LnRx8WV0r4c). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n62"></a>N62. Hello Tourist (YouTube), 12 Apr 2025. [জর্ডানে কিভাবে আমি প্রতি মাসে এত টাকা ইনকাম করি 🇧🇩✈️ 🇯🇴 || New Jordan Garment Workers Salary 2025](https://www.youtube.com/watch?v=p7zWfIQLrHE). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n63"></a>N63. The Financial Express (bdnews24.com), 27 Nov 2026. [Cost-free migration to Malaysia: 103 of 112 workers in first batch arrive](https://thefinancialexpress.com.bd/trade/cost-free-migration-to-malaysia-103-of-112-workers-in-first-batch-arrive). Accessed 17 Dec 2026.
-- <a id="n64"></a>N64. Prothom Alo English, 5 Nov 2026. [No clearance without ministry approval to send workers to Russia, 11 other countries](https://en.prothomalo.com/bangladesh/75jhz7gvl6). Accessed 17 Dec 2026.
+- <a id="n42"></a>N42. Saudi vs Bangla vlog (YouTube), 13 Dec 2021. [visa information সৌদি বলদিয়া বিসা দালাল সব খায় টাকা .Saudi vs Bangla vlog](https://www.youtube.com/watch?v=jmC1E32Vte8). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n43"></a>N43. Bp shojib khan (YouTube), 12 Jul 2024. [সরকারি বলদিয়া ভিসা বেতন 1200 রিয়াল আসার আগে ভিডিওটা দেখেন এই কথা দালাল কখনো বলবে না Work Visa 2024](https://www.youtube.com/watch?v=jcRLUaWzYJ8). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n44"></a>N44. Imrul Activity (YouTube), 21 Dec 2022. [কাবা ঘরের নতুন ক্লিনারদের বেতন শুনুন। বাংলাদেশ ও ইন্ডিয়ানদের বেতনের পার্থক্য কত দেখুন |](https://www.youtube.com/watch?v=HzC8ORj7ZJk). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n45"></a>N45. Basic Bangla Tech (YouTube), 15 May 2025. [সৌদি আরব" ক্লিনার ভিসায় বেতন কতো | সৌদি ক্লিনার ভিসা ইনকাম কেমন | সৌদি ক্লিনার কম্পানির বেতন কতো,](https://www.youtube.com/watch?v=9Vap9axlkHc). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n46"></a>N46. Basic Bangla Tech (YouTube), 22 May 2026. [বর্তমানে সৌদি আরব কোম্পানীর বেতন ৭০০-১৫০০ কেমন হবে? | Saudi Company Salary Update 2026](https://www.youtube.com/watch?v=S3PuL9DVyaU). Accessed 17 Dec 2026.
+- <a id="n47"></a>N47. Somrat Official (YouTube), 6 Dec 2025. [সৌদি আরব অফিস ক্লিনার কাজ কেমন ? বেতন কত ডিউটি কয় ঘণ্টা | সুযোগ-সুবিধা কেমন | Cleaner Job Saudi arab](https://www.youtube.com/watch?v=pnvMN3tD9rc). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n48"></a>N48. Somrat Official (YouTube), 17 Jul 2023. [সৌদি আরবে ক্লিনার কাজের বেতন কত ?? কোন ক্লিনারে আসলে ভালো হবে | প্রবাসি সম্রাট](https://www.youtube.com/watch?v=QOMOjUYBQR8). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n49"></a>N49. Saudi electric work-সৌদি কারেন্টের কাজ (YouTube), 8 Sep 2023. [সৌদি আরব বলোদিয়া রোড ক্লিনার কাজে কি সুবিধা ও অসুবিধা | বিস্তারিত জানুন এই ভিডিওতে](https://www.youtube.com/watch?v=hDkmvub37KM). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n50"></a>N50. ALi Official Bd (YouTube), 6 Jan 2025. [সরকারি বলদিয়া এবং কোম্পানি বলদিয়া কোনটি কেমন ২০২৫ ।।  সৌদি বলদিয়া কাজ ২০২৫](https://www.youtube.com/watch?v=sD3GQrzDNSk). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n51"></a>N51. Bp shojib khan (YouTube), 21 Nov 2024. [সৌদি আরব সিটি ক্লিনার বলদিয়া ভিসা 500 রিয়াল বেতন আসার পর কিভাবে ইনকাম করবেন দেখুন 2025](https://www.youtube.com/watch?v=zxCVmrfZJ_U). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n52"></a>N52. প্রবাস বার্তা 24. (YouTube), 16 Mar 2025. [সৌদি আরবে মিনিস্টারি বলদিয়া কাজে আসছে ১০ লক্ষ টাকা ভিসা| City cleaner work Saudi Arab](https://www.youtube.com/watch?v=cv4FbZcmZSU). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n53"></a>N53. ALi Official Bd (YouTube), 7 Oct 2023. [সৌদি হসপিটাল ক্লিনার ভিসা সম্পর্কে বিস্তারিত জানুন / হসপিটাল ক্লিনার সৌদি আরব / Hospital Cleaner](https://www.youtube.com/watch?v=5wyGFF0cfaw). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n54"></a>N54. Hossain Bhai - হোসাইন ভাই (YouTube), 19 Jan 2023. [সৌদি হসপিটাল ক্লিনারদের বেতন এবং সুযোগ সুবিধা সম্পর্কে জানুন | Saudi Hospital cleaners Visa info..](https://www.youtube.com/watch?v=T6RSYmvnph4). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n55"></a>N55. Raihan Blog636 (YouTube), 11 Oct 2025. [🕋 মক্কার ক্লিনার — পরিশ্রমে গড়া বাংলাদেশিদের জীবন | Makkah Cleaner Bangladeshi Life Story#SaudiArab](https://www.youtube.com/watch?v=hM3bFzTBQ9w). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n56"></a>N56. Imrul Activity (YouTube), 25 Feb 2023. [কাবা ঘরের খাদেমদের বেতন দেখুন | বর্তমানে তারা কেন বিপদে | কাবাঘরের খাদেমদের বেতন কত শুনুন |](https://www.youtube.com/watch?v=lyWT3edhm2o). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n57"></a>N57. Saudi Points (YouTube), 24 May 2025. [Office And Facility Cleaning Worker এই ভিসার মানে কি?](https://www.youtube.com/watch?v=bpqY0STAmDg). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n58"></a>N58. Rittik IN KSA (YouTube), 21 Mar 2025. [সৌদি আরবের সাপ্লাই কোম্পানিতে বেতন ও সুযোগ-সুবিধা](https://www.youtube.com/watch?v=JFmmQi83PSs). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n59"></a>N59. SOHI VISA (YouTube), 2 Feb 2024. [মক্কার ক্লিনার কাজ। বেতন থেকে হাদিয়া বেশি । সরাসরি  তার থেকে শুনুন](https://www.youtube.com/watch?v=jupkjaEIIlA). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n60"></a>N60. Toufik Alahi Official (YouTube), 15 Sep 2023. [সৌদি আরব মহিলাদের কাজের ভিসা 😁 মহিলাদের ভিসার ভালো মন্দ দিক](https://www.youtube.com/watch?v=42sk40zIFkQ). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n61"></a>N61. Basic Bangla Tech (YouTube), 8 Mar 2025. [সৌদি আরব" সুপার মার্কেটের কাজ কেমন ও সুযোগ সুবিধা কেমন || saudi super market job salary, #saudijobs](https://www.youtube.com/watch?v=4KYDFhvKpig). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n62"></a>N62. 𝐑𝐀𝐒𝐔𝐋 𝐓𝐕 𝐊𝐒𝐀 (YouTube), 24 Jun 2026. [✅ সৌদিতে পান্ডা মার্কেটের ভিসায় আসতে চান? সাপ্লাই - নাকি ডাইরেক্ট কোম্পানি|বিপদে পরার আগে জেনে আসুন❗](https://www.youtube.com/watch?v=MQAsA8Kip40). Accessed 17 Dec 2026.
+- <a id="n63"></a>N63. Saudi Info BD Masud (YouTube), 14 Jun 2026. [দা*লাল যদি বলে নুন কোম্পানিতে কাফালা করে দিবো | তাহলে আপনার জন্য পুরো ভিডিওটা | সাবধান!](https://www.youtube.com/watch?v=u4OnI4IV4Cg). Accessed 17 Dec 2026.
+- <a id="n64"></a>N64. Sahaban bangla vlog (YouTube), 21 Jun 2025. [Hyper panda saudi arab।✅️ হাইপার পান্ডা কাজ। supermarket job in saudi arab। panda job interview 💥](https://www.youtube.com/watch?v=HN3WXr_7LJI). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n65"></a>N65. Basic Bangla Tech (YouTube), 13 Jan 2025. [সৌদি আরবে লজিস্টিক কোম্পানির ভিসা কেমন" | সৌদি আরবে লজিস্টিক কোম্পানির কাজ/বেতন ডিউটি সম্পর্কে তথ্য"](https://www.youtube.com/watch?v=jQ8yvh8ilDg). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n66"></a>N66. tGal (YouTube), 28 Jan 2026. [১২০০ রিয়্যাল বেসিক বেতনে ওয়্যারহাউস ওয়ার্কার ভিসায় সৌদি আরব। ডাইরেক্ট কোম্পানির নামে ভিসা।](https://www.youtube.com/watch?v=JXcKts9TKwg). Accessed 17 Dec 2026.
+- <a id="n67"></a>N67. Rittik IN KSA (YouTube), 9 Aug 2026. [সৌদি আরবে নুন কোম্পানির কাজ কেমন? | Noon Company Saudi Arabia 2026 | বেতন, কাজ ও সুবিধা](https://www.youtube.com/watch?v=J0wmDMAzs4M). Accessed 17 Dec 2026.
+- <a id="n68"></a>N68. Shahin Hossain Official (YouTube), 14 Dec 2023. [সৌদিতে সুপার শপের কাজ সম্পর্কে ছোট্ট একটি সাক্ষাৎকার। interview about the work of Super Shop inSaudi](https://www.youtube.com/watch?v=1Q0kkF3HfYs). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n69"></a>N69. Toufik Alahi Official (YouTube), 11 Aug 2025. [সাপ্লাই কোম্পানি ভিসা চেনার সহজ উপায় || কোম্পানি ভিসা ভালো নাকি ফ্রি ভিসা](https://www.youtube.com/watch?v=sE0gIuJHxf8). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n70"></a>N70. Gulf News, 8 Dec 2026. [Kuwait suspends driving licences for expats, plans to retest existing drivers](https://gulfnews.com/world/gulf/kuwait/kuwait-suspends-driving-licences-for-expats-plans-to-retest-existing-drivers-1.500775780). Accessed 17 Dec 2026.
+- <a id="n71"></a>N71. KUWAIT INfORMATION (YouTube), 13 Dec 2026. [কুয়েতে ড্রাইভিং লাইসেন্স বন্ধ! এবার কি ড্রাইভারদের চাকরির চাহিদা বাড়বে? বড় ঘোষণা ২০২৬](https://www.youtube.com/watch?v=KTyeEI7rXcU). Accessed 17 Dec 2026.
+- <a id="n72"></a>N72. Monir Mirza Eid (YouTube), 1 Jun 2026. [কুয়েতে ড্রাইভিং লাইসেন্স করতে বর্তমানে কী কী লাগে | কোম্পানির ড্রাইভার সুযোগ সুবিধা কী কী](https://www.youtube.com/watch?v=k9VDTmPK1Xs). Accessed 17 Dec 2026.
+- <a id="n73"></a>N73. BD Jahangir Vlog (YouTube), 27 Aug 2025. [কুয়েত কোম্পানিতে ড্রাইভিং কাজে বেতনও ডিউটি কেমন | KUWAIT Driving Job salary | Kuwait Visa News](https://www.youtube.com/watch?v=L0GRdR_fIUU). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n74"></a>N74. Saifuddin Chowdhury Vlogs (YouTube), 12 Aug 2023. [কুয়েতে হাউস ড্রাইভার না কোম্পানি ড্রাইভার কোন টাতে আসা ভালো। Kuwait house driver vs company driver.](https://www.youtube.com/watch?v=O5r2b6yUMx0). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n75"></a>N75. Monir Mirza Eid (YouTube), 4 May 2024. [কুয়েত ড্রাইভার ভিসা কেমন | বেতন কত ডিউটি কত ঘন্টা বিস্তারিত | Kuwait house driver visa | job Kuwait](https://www.youtube.com/watch?v=yNQVJ3xTqGw). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n76"></a>N76. BD Jahangir Vlog (YouTube), 12 Oct 2026. [একজন কুয়েত আসছে আড়াই লাখে | অন্যজন ১৩ লাখে 😱 প্রবাসীদের বাস্তব গল্প | Kuwait Visa Price](https://www.youtube.com/watch?v=50VrGstxgeE). Accessed 17 Dec 2026.
+- <a id="n77"></a>N77. Travelling Vlog Uk Gulf (YouTube), 12 Jan 2026. [লাইসেন্স কন্টাক্ট করে আসা কতটা ঝুঁকিপূর্ণ? | Real Experience / Dalal Warning Bangladesh 🇧🇩](https://www.youtube.com/watch?v=DllMVUHSKPg). Accessed 17 Dec 2026.
+- <a id="n78"></a>N78. Johirul Network (YouTube), 8 Aug 2025. [Qatar House driver Job 🚘 কাতারে হাউজ ড্রাইভারের কাজের বেতার কত সুযোগ-সুবিধা কেমন #qatar #driverjobs](https://www.youtube.com/watch?v=B0HP0wYs0GI). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n79"></a>N79. Ranga Lifestyle (YouTube), 15 Apr 2026. [কাতার হাউস ড্রাইভিং ভিসা: ৩ লক্ষ ৩০ হাজার টাকা দেওয়ার আগে সাবধান! | Qatar House Driver Visa 2026 🇧🇭](https://www.youtube.com/watch?v=8j5vaqTsVsw). Accessed 17 Dec 2026.
+- <a id="n80"></a>N80. Shakil কাতার প্রবাসী 🇶🇦 (YouTube), 22 Jul 2026. [কাতার ফুড ডেলিভারি ফ্রিল্যান্সার সিস্টেমে ইনকাম কতো থাকে এবং মিনিমাম খরচ কতো ! হিসেব দেখুন](https://www.youtube.com/watch?v=euHQYKb0fDs). Accessed 17 Dec 2026.
+- <a id="n81"></a>N81. K Danger2 (YouTube), 28 May 2026. [কাতারে ড্রাইভিং ভিসা নাকি টাকা উড়ে বর্তমানে বাস্তবতা কতটুকু সত্য | Qatar driving visa update 2026](https://www.youtube.com/watch?v=s-LfW1EXHCo). Accessed 17 Dec 2026.
+- <a id="n82"></a>N82. Unseen AFRICA (YouTube), 14 Jun 2026. [🇲🇻 মালদ্বীপে বাংলাদেশিদের জীবন কেমন? প্রতি ৫ জনে ১ জন বাংলাদেশি | Salary, Visa, Job & Business](https://www.youtube.com/watch?v=d2fSPNmPYlI). Accessed 17 Dec 2026.
+- <a id="n83"></a>N83. SOMOY TV (YouTube), 29 Apr 2026. [মালদ্বীপে ভিসা জটিলতায়  চরম ভোগান্তিতে প্রবাসীরা | Visa | Maldives | Somoy TV](https://www.youtube.com/watch?v=a8qGkhaJ2Zo). Accessed 17 Dec 2026.
+- <a id="n84"></a>N84. Mk Vlogs Kaiom (YouTube), 20 May 2026. [২০২৬ সালে মালদ্বীপের কাজের ভিসা! 🇲🇻 বাংলাদেশিদের জন্য আসল সত্যিটা কী? | Maldives Work Permit 2026.](https://www.youtube.com/watch?v=yytFExlZujk). Accessed 17 Dec 2026.
+- <a id="n85"></a>N85. DailyLife2121 (YouTube), 2 Jun 2026. [Maldives Free Visa Truth Explained | মালদ্বীপে আসতে আসলে কী লাগে 2026](https://www.youtube.com/watch?v=F_3uxsmTNRA). Accessed 17 Dec 2026.
+- <a id="n86"></a>N86. Sd Faruk Maldives (YouTube), 12 Oct 2025. [মালদ্বীপে রেস্টুরেন্টে কত ঘন্টা ডিউটি করতে হয় এবং কি কত টাকা স্যালারি বিস্তারিত ভিডিওতে](https://www.youtube.com/watch?v=_8bnboGFqgM). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n87"></a>N87. Star News (YouTube), 30 Aug 2026. [৩ মাসের ভিসায় মালদ্বীপে, ৮ মাসেও কাজ নেই—দায় নেবে কে? | Maldives Visa Fraud | Star News](https://www.youtube.com/watch?v=8LugPJQc8Eg). Accessed 17 Dec 2026.
+- <a id="n88"></a>N88. islam 360 Lifestyle (YouTube), 9 Dec 2025. [মালদ্বীপ আমি হোটেলের কিচেনের কাজ করে বেতন কত পাই,যারা নতুন আসবেন তাদের উদ্দেশ্য কিছু কথা, maldives](https://www.youtube.com/watch?v=r8BMy1Yot9o). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n89"></a>N89. DailyLife2121 (YouTube), 5 Sep 2026. [মালদ্বীপে ডলারের লোভে পড়ে আসবেন না! 😱 কনস্ট্রাকশন কাজে আসলে কত বেতন পাওয়া যায়? 🇲🇻(@DailyLife2121)](https://www.youtube.com/watch?v=jBYl5bUoLDo). Accessed 17 Dec 2026.
+- <a id="n90"></a>N90. Mk Vlogs Kaiom (YouTube), 6 May 2026. [মালদ্বীপে রিসোর্ট হাউসকিপিং কাজ ও বেতন কত? | Maldives Resort Housekeeping Job Salary 2026](https://www.youtube.com/watch?v=NTpWTay-HT8). Accessed 17 Dec 2026.
+- <a id="n91"></a>N91. Rajib Ahamed Chef (YouTube), 22 Oct 2025. [মালদ্বীপের রিসোর্ট এর ভিসা খোলা আছে কিনা || মালদ্বীপ আসতে কত টাকা লাগে এখন || Rajib Ahamed chaf](https://www.youtube.com/watch?v=RqS_5jYq39I). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n92"></a>N92. Sd Faruk Maldives (YouTube), 28 Nov 2025. [মালদ্বীপে কোন কাজে কত টাকা বেতন বিস্তারিত ভিডিওতে](https://www.youtube.com/watch?v=GgvQSkKkR0E). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n93"></a>N93. DailyLife2121 (YouTube), 10 Apr 2026. [মালদ্বীপে রাজমিস্ত্রী কাজ 🇲🇻 | কত বেতন? কিভাবে আসবেন Maldives Mason Job 2026 | Salary + Visa](https://www.youtube.com/watch?v=eMOD2aKpJCk). Accessed 17 Dec 2026.
+- <a id="n94"></a>N94. Rajib Ahamed Chef (YouTube), 5 Feb 2024. [মালদ্বীপ কনস্টেশনের কাজে কত টাকা বেতন || How much salary for constancy work Maldives || Rajib Ahamed](https://www.youtube.com/watch?v=x6LiMDfNwtI). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n95"></a>N95. BanglaVision NEWS (YouTube), 17 Sep 2026. [মালদ্বীপে বাংলাদেশিরা কেমন আছে, বৈধভাবে যাওয়ার সহজ পথ, চাকরি, বেতন ও আয়-রোজগরের সুযোগ কতটা?](https://www.youtube.com/watch?v=93O-ME4nVJI). Accessed 17 Dec 2026.
+- <a id="n96"></a>N96. Antora Vision (YouTube), 30 Apr 2025. [মালদ্বীপ আমি ৫ লাখ টাকা দিয়ে আরছি | Maldives Visa Update | মালদ্বীপ ভিসা আপডেট | মালদ্বীপ ভিসার খবর](https://www.youtube.com/watch?v=OOdjIhxuxYA). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n97"></a>N97. Hello Tourist (YouTube), 22 Sep 2025. [জর্ডানে নতুন আসবেন তাদের সর্বনিম্ন বেতন কত হাজার টাকা হয় 💵🤭🤔🇯🇴 || Jordan Garment  workers salary](https://www.youtube.com/watch?v=Q8CtlK2a958). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n98"></a>N98. Hello Tourist (YouTube), 27 May 2025. [জর্ডানের ছেলে আসতে গার্মেন্টসের কত খরচ হয়, ফ্রি ভিসা সম্পর্কে বলবো 🇯🇴 ✈️|| Jordan Garment Visa Pric](https://www.youtube.com/watch?v=EeQadwq_a4A). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n99"></a>N99. Migrantimes, 14 Sep 2026. [Bangladesh Says Oman Wants 10,000 Agriculture, Fisheries Workers](https://migrantimes.com/labour-employment/14-09-2026/bangladesh-says-oman-wants-10000-agriculture-fisheries-workers). Accessed 17 Dec 2026.
+- <a id="n100"></a>N100. The Daily Star via Asia News Network, 28 Oct 2026. [UN probe says Bangladeshis among nationals of 29 countries trafficked into Russian army](https://asianews.network/?p=310903). Accessed 17 Dec 2026.
+- <a id="n101"></a>N101. Hello Tourist (YouTube), 20 Nov 2026. [জর্ডানে আস্তে বোয়েসেল  না দালালের মাধ্যমে আসলে ভালো হবে 🇯🇴 || Jordan work visa from Bangladesh2026](https://www.youtube.com/watch?v=vQX4vFwGR34). Accessed 17 Dec 2026.
+- <a id="n102"></a>N102. Hello Tourist (YouTube), 24 Aug 2024. [জর্ডানে  যারা বাংলাদেশ থেকে নতুন আসবেন তাদের বেতন কত হবে || New Garment Workers  salary Jordan](https://www.youtube.com/watch?v=w9gloMrb6J4). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n103"></a>N103. Hello Tourist (YouTube), 11 Aug 2026. [জর্ডানের বাংলাদেশ থেকে যেসব হেল্পার আসে তাদের বেতন কত 🇯🇴✈️🇧🇩 || Jordan Garment helper selery 2026](https://www.youtube.com/watch?v=mjP4r_pbtMI). Accessed 17 Dec 2026.
+- <a id="n104"></a>N104. Somota Global Vlogs (YouTube), 24 Nov 2022. [গার্মেন্টসে কাজের চাপ কেমন? জর্ডান প্রবাস জীবন](https://www.youtube.com/watch?v=LnRx8WV0r4c). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n105"></a>N105. Hello Tourist (YouTube), 12 Apr 2025. [জর্ডানে কিভাবে আমি প্রতি মাসে এত টাকা ইনকাম করি 🇧🇩✈️ 🇯🇴 || New Jordan Garment Workers Salary 2025](https://www.youtube.com/watch?v=p7zWfIQLrHE). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n106"></a>N106. The Financial Express (bdnews24.com), 27 Nov 2026. [Cost-free migration to Malaysia: 103 of 112 workers in first batch arrive](https://thefinancialexpress.com.bd/trade/cost-free-migration-to-malaysia-103-of-112-workers-in-first-batch-arrive). Accessed 17 Dec 2026.
+- <a id="n107"></a>N107. Prothom Alo English, 5 Nov 2026. [No clearance without ministry approval to send workers to Russia, 11 other countries](https://en.prothomalo.com/bangladesh/75jhz7gvl6). Accessed 17 Dec 2026.

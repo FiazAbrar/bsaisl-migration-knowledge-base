@@ -6,7 +6,7 @@ Sources checked up to 23 Nov 2026.
 
 How to go to the Maldives on a Bangladeshi passport, visa by visa, step by step. A raised number such as 3 is an official source; N3 is a news, NGO, research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed. "You'll need:" lists what to have before starting a procedure.
 
-Tk is the Bangladeshi taka (1 lakh is Tk 100,000); MVR is the Maldivian rufiyaa, converted throughout at MVR1 = about Tk 8.06, from the Maldives Monetary Authority's (MMA, the central bank) rate of MVR 15.42 per US dollar and Bangladesh Bank's Tk 124.35 per dollar on 8 November 2026 <sup>[1](#o1), [2](#o2)</sup>. Dollars bought on the street in Malé cost far more (see Sending money home) <sup>[N1](#n1)</sup>. BMET (Bureau of Manpower, Employment and Training) is the Bangladesh government agency that registers people who want to work abroad and gives them emigration clearance <sup>[3](#o3), [4](#o4)</sup>. In the Maldives, the Ministry of Homeland Security, Labour and Technology issues work quotas, work permits and the Work Permit Entry Pass a new worker must hold on arrival, through its online system Xpat (xpat.egov.mv) <sup>[5](#o5), [6](#o6), [N2](#n2), [7](#o7)</sup>. Maldives Immigration issues visas and runs IMUGA (imuga.immigration.gov.mv), its online portal <sup>[8](#o8)</sup>. Every Bangladeshi worker needs the permit and Entry Pass before flying; a Bangladeshi visitor gets a free 30-day tourist visa on arrival, which never allows work <sup>[9 (2011)](#o9), [6](#o6), [10](#o10)</sup>.
+Tk is the Bangladeshi taka (1 lakh is Tk 100,000); MVR is the Maldivian rufiyaa, converted throughout at MVR1 = about Tk 8.06, from the Maldives Monetary Authority's (MMA, the central bank) rate of MVR 15.42 per US dollar and Bangladesh Bank's Tk 124.35 per dollar on 8 November 2026 <sup>[1](#o1), [2](#o2)</sup>. Dollars bought on the street in Malé cost far more (see Sending money home) <sup>[N1](#n1)</sup>. So pay shown in taka here is more than what reaches home: workers say they get only about Tk 5 to 6 for MVR 1 (see "Working in the Maldives" in the Jobs abroad guide). BMET (Bureau of Manpower, Employment and Training) is the Bangladesh government agency that registers people who want to work abroad and gives them emigration clearance <sup>[3](#o3), [4](#o4)</sup>. In the Maldives, the Ministry of Homeland Security, Labour and Technology issues work quotas, work permits and the Work Permit Entry Pass a new worker must hold on arrival, through its online system Xpat (xpat.egov.mv) <sup>[5](#o5), [6](#o6), [N2](#n2), [7](#o7)</sup>. Maldives Immigration issues visas and runs IMUGA (imuga.immigration.gov.mv), its online portal <sup>[8](#o8)</sup>. Every Bangladeshi worker needs the permit and Entry Pass before flying; a Bangladeshi visitor gets a free 30-day tourist visa on arrival, which never allows work <sup>[9 (2011)](#o9), [6](#o6), [10](#o10)</sup>.
 
 <a id="contents"></a>
 
@@ -326,7 +326,7 @@ A Maldives work permit ties you to the company that applied for it <sup>[24 (202
 
 ### 1.4 What you pay, and what you earn and keep
 
-Two 2024 Ministry permission letters set different maximums the agency may take: ZM Tours and Travels' letter set Tk 95,000, for a job where the employer paid the airfare both ways <sup>[11 (2024)](#o11)</sup>; Siam's letter set Tk 1,15,000, for a job where it paid one way <sup>[12 (2024)](#o12)</sup>. Workers reported paying Tk 3 to 4 lakh in 2024 <sup>[N5 (2024)](#n5)</sup>, against average pay of MVR 6,760 (about Tk 54,500) a month <sup>[N6 (2024)](#n6)</sup>.
+Two 2024 Ministry permission letters set different maximums the agency may take: ZM Tours and Travels' letter set Tk 95,000, for a job where the employer paid the airfare both ways <sup>[11 (2024)](#o11)</sup>; Siam's letter set Tk 1,15,000, for a job where it paid one way <sup>[12 (2024)](#o12)</sup>. Workers reported paying Tk 3 to 4 lakh in 2024 <sup>[N5 (2024)](#n5)</sup>, against average pay of MVR 6,760 a month <sup>[N6 (2024)](#n6)</sup>: about Tk 54,500 at the official rate, but about Tk 34,000 to 42,000 at the rates workers say they get.
 
 > **Need to know**
 > - How many months does a Maldives worker on MVR 6,000-7,000 need to repay a Tk 3-4 lakh deal in 2026?
@@ -340,6 +340,8 @@ The Ministry's permission letters set the most the agency may take; how to read 
 <a id="what-people-really-pay"></a>
 
 #### 1.4.2 What people really pay
+
+What workers there say they paid, what they found and how long the money takes to come back: see "Working in the Maldives" in the Jobs abroad guide.
 
 - **2023 survey:** workers paid an average of Tk 205,997, from Tk 32,000 to Tk 3,75,000 <sup>[N4 (2023)](#n4)</sup>.
 - **New arrivals, April 2024:** workers flying to Malé told a reporter they had paid Tk 2.5 to 3.5 lakh each, on promises of Tk 40,000 to 60,000 a month with food and housing <sup>[N37 (2024)](#n37)</sup>.
@@ -2335,7 +2337,7 @@ The Bangladesh High Commission is at Plot 10982, Street 16, Nirolhu Magu, Hulhum
 
 1. <a id="o1"></a>Maldives Monetary Authority (MMA Statistics Database), 30 Sep 2026. [Exchange rates: United States dollar (MMA reference rate)](https://database.mma.gov.mv/viya/series/4039). Accessed 8 Nov 2026.
 2. <a id="o2"></a>Bangladesh Bank, 8 Nov 2026. [Foreign Exchange Rate sheet, 8 November 2026](https://www.bb.org.bd/econdata/exchange_rate/exchange_rate_08_11_2026.pdf). Accessed 8 Nov 2026.
-3. <a id="o3"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [Notice on BMET registration](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 8 Nov 2026.
+3. <a id="o3"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [Notice on BMET registration](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 8 Nov 2026. Possibly outdated.
 4. <a id="o4"></a>BMET, 30 Sep 2026. [Citizen Charter (Bangla), page updated 30 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/65cae7ff-a58f-426d-b90c-d524620b8cbc.pdf). Accessed 8 Nov 2026.
 5. <a id="o5"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 15 Sep 2026. [System Announcements and Notices](https://xpat.egov.mv/Home/NotificationsView). Accessed 8 Nov 2026.
 6. <a id="o6"></a>Maldives Immigration, 6 Sep 2026. [Work Visa Service](https://immigration.gov.mv/visa/work-visa). Accessed 8 Nov 2026.
@@ -2416,7 +2418,7 @@ The Bangladesh High Commission is at Plot 10982, Street 16, Nirolhu Magu, Hulhum
 81. <a id="o81"></a>Bureau of Manpower, Employment and Training (BMET). [PDO certificate download](https://training.oep.gov.bd/pdo-certificate). Accessed 8 Nov 2026. Undated: possibly outdated.
 82. <a id="o82"></a>Ministry of Expatriates' Welfare and Overseas Employment, 20 Sep 2026. [Circular: Wage Earners' Welfare Board welfare fee re-fixed](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/5786d973-9426-4c21-acd0-d62583342517.pdf). Accessed 8 Nov 2026.
 83. <a id="o83"></a>Wage Earners' Welfare Board. [Membership / BMET clearance check (portal)](https://portal.wewb.gov.bd/bmet-wewbm-check). Accessed 8 Nov 2026. Undated: possibly outdated.
-84. <a id="o84"></a>High Commission of Bangladesh, Malé, 10 Dec 2025. [WEWB Membership](https://male.mofa.gov.bd/pages/static-pages/6952667335ce18e1c05a9362). Accessed 8 Nov 2026.
+84. <a id="o84"></a>High Commission of Bangladesh, Malé, 10 Dec 2025. [WEWB Membership](https://male.mofa.gov.bd/pages/static-pages/6952667335ce18e1c05a9362). Accessed 8 Nov 2026. Possibly outdated.
 85. <a id="o85"></a>Maldives Civil Aviation Authority, 15 Dec 2024. [Air Transport Circular AT 01/2024: Customs requirements for passenger and crew at entry, transit and departure](https://www.caa.gov.mv/attachments/mMHtTZLT0BWlXO8wUVGIlDnt7GQLOMAHSqIl4l5i.pdf). Accessed 8 Nov 2026. Possibly outdated.
 86. <a id="o86"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 23 Aug 2022. [Xpat System: Work Permit Medical user guide](https://xpat.egov.mv/Home/ViewAnnouncement/89). Accessed 8 Nov 2026. Possibly outdated.
 87. <a id="o87"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 4 Jan 2024. [Revised Work Permit Medical Requirements and Related Procedures](https://xpat.egov.mv/downloads/medical_requirement_details_v2.pdf). Accessed 8 Nov 2026. Possibly outdated.
@@ -2431,7 +2433,7 @@ The Bangladesh High Commission is at Plot 10982, Street 16, Nirolhu Magu, Hulhum
 96. <a id="o96"></a>Maldives Immigration, 6 Sep 2026. [Dependent Visa](https://immigration.gov.mv/visa/dependent). Accessed 8 Nov 2026.
 97. <a id="o97"></a>Maldives Immigration, 10 Sep 2026. [Sponsorship Declaration](https://immigration.gov.mv/visa/sponsorship-declaration). Accessed 8 Nov 2026.
 98. <a id="o98"></a>Maldives Immigration. [Maldives Immigration Act 2007 (Law No. 1/2007), English translation](https://www.immigration.gov.mv/api/download-files/file/The-Maldives_Immigration-Act-2007-English.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-99. <a id="o99"></a>The President's Office (Maldives), 6 Dec 2025. [President ratifies the Third Amendment to the Drugs Act](https://presidency.gov.mv/Press/Article/35837). Accessed 8 Nov 2026.
+99. <a id="o99"></a>The President's Office (Maldives), 6 Dec 2025. [President ratifies the Third Amendment to the Drugs Act](https://presidency.gov.mv/Press/Article/35837). Accessed 8 Nov 2026. Possibly outdated.
 100. <a id="o100"></a>High Commission of Bangladesh, Malé, 4 Sep 2025. [Wing Wise Contacts](https://male.mofa.gov.bd/pages/static-pages/695266b035ce18e1c05aacc6). Accessed 8 Nov 2026. Possibly outdated.
 101. <a id="o101"></a>Ministry of Homeland Security, Labour and Technology (Maldives), 12 Jan 2026. [Xpat System User Guide: Mass Legalization Program](https://xpat.egov.mv/Home/ViewAnnouncement/159). Accessed 8 Nov 2026.
 102. <a id="o102"></a>Maldives Immigration. [Passports of absconding or missing expatriates (held at Immigration)](https://www.immigration.gov.mv/api/download-files/file/List-of-Passports-held-at-Immigration.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
@@ -2509,7 +2511,7 @@ The Bangladesh High Commission is at Plot 10982, Street 16, Nirolhu Magu, Hulhum
 These facts come only from news or third-party sources. Each needs an official source, or a reviewer's confirmation, before the Navigator uses it.
 
 - <a id="n1"></a>N1. Adhadhu, 13 Aug 2026. [Black market dollar rate hits record MVR 22.45](https://adhadhu.com/85426). Accessed 8 Nov 2026.
-- <a id="n2"></a>N2. Atoll Times, 16 Dec 2025. [Maldives to end foreign worker quotas in key professions](https://atolltimes.mv/post/news/14406). Accessed 8 Nov 2026.
+- <a id="n2"></a>N2. Atoll Times, 16 Dec 2025. [Maldives to end foreign worker quotas in key professions](https://atolltimes.mv/post/news/14406). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n3"></a>N3. Atoll Times, 15 Oct 2025. [AG says no loss to state from renegotiated Bastinet agreement](https://atolltimes.mv/post/news/13786). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n4"></a>N4. RMMRU (Refugee and Migratory Movements Research Unit), 1 Jul 2023. [Migration Dynamics of Bangladesh and the Maldives Corridor](https://www.rmmru.org/newsite/wp-content/uploads/2024/01/Migration-Dynamics-of-Bangladesh-and-the-Maldives-Corridor.pdf). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n5"></a>N5. Dhaka Tribune, 24 May 2024. [Maldives bans hiring workers from Bangladesh](https://www.dhakatribune.com/business/347298/maldives-bans-hiring-workers-from-bangladesh). Accessed 8 Nov 2026. Possibly outdated.
@@ -2519,7 +2521,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n9"></a>N9. MV+ (plus.mv), 2 Apr 2026. [Ministry Extends Mass Legalisation Program Deadline to 2 May](https://www.plus.mv/?p=161212). Accessed 8 Nov 2026.
 - <a id="n10"></a>N10. Atoll Times, 1 Apr 2026. [Govt extends deadline for expat worker legalisation programme](https://atolltimes.mv/post/news/15400). Accessed 8 Nov 2026.
 - <a id="n11"></a>N11. The Edition, 4 Mar 2025. [Govt tightens restrictions on Bangladeshi worker entry over trafficking fears](https://edition.mv/news/39830). Accessed 8 Nov 2026. Possibly outdated.
-- <a id="n12"></a>N12. Corporate Maldives, 15 Dec 2025. [New Regulation Sets Out Requirements for Immigrant Workers and Employers](https://corporatemaldives.com/?p=75575). Accessed 8 Nov 2026.
+- <a id="n12"></a>N12. Corporate Maldives, 15 Dec 2025. [New Regulation Sets Out Requirements for Immigrant Workers and Employers](https://corporatemaldives.com/?p=75575). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n13"></a>N13. Atoll Times, 22 May 2024. [Maldives suspends expat recruitment from Bangladesh amid fake documents probe](https://atolltimes.mv/post/news/8530). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n14"></a>N14. Bangla TV, 23 Oct 2026. [High Commission urges Bangladeshis not to stay silent if cheated in Maldives](https://banglatv.tv/news/2026/10/112966/). Accessed 8 Nov 2026.
 - <a id="n15"></a>N15. Dhaka Tribune, 21 Jul 2026. [Maldives looks beyond labour, eyes skilled Bangladeshi professionals](https://www.dhakatribune.com/bangladesh/415676/maldives-looks-beyond-labour-eyes-skilled). Accessed 8 Nov 2026.
@@ -2555,8 +2557,8 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n45"></a>N45. Prothom Alo, 12 Mar 2025. [সার্কভুক্ত দেশের বাণিজ্য, কে বেশি লাভবান, বাংলাদেশ নাকি ভারত](https://www.prothomalo.com/business/economics/mqmxger8sc). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n46"></a>N46. Daily Sun (BSS report), 23 Oct 2026. [BB consider opening local bank branches in Maldives to boost remittances](https://www.daily-sun.com/business/904966). Accessed 8 Nov 2026.
 - <a id="n47"></a>N47. Atoll Times, 2 May 2024. [Maldives begins 3 year program to regularize undocumented expats](https://atolltimes.mv/post/news/8353). Accessed 8 Nov 2026. Possibly outdated.
-- <a id="n48"></a>N48. Corporate Maldives, 15 Dec 2025. [New Regulation Sets Out Requirements for Immigrant Workers and Employers](https://corporatemaldives.com/?p=75575). Accessed 8 Nov 2026.
-- <a id="n49"></a>N49. The Edition, 16 Dec 2025. [Amended Expatriate Employment Regulations published](https://edition.mv/news/46778). Accessed 8 Nov 2026.
+- <a id="n48"></a>N48. Corporate Maldives, 15 Dec 2025. [New Regulation Sets Out Requirements for Immigrant Workers and Employers](https://corporatemaldives.com/?p=75575). Accessed 8 Nov 2026. Possibly outdated.
+- <a id="n49"></a>N49. The Edition, 16 Dec 2025. [Amended Expatriate Employment Regulations published](https://edition.mv/news/46778). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n50"></a>N50. International Labour Organization, 1 Sep 2024. [Maldives: regulatory framework governing migrant workers (updated September 2024)](https://www.ilo.org/sites/default/files/2024-12/Regulatory%20Framework%20-%20Migrant%20Workers%20-%20Maldives%20-%20SriLanka%20-%202024.pdf). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n51"></a>N51. Maldives Independent, 15 Feb 2025. [What is Operation Kurangi?](https://maldivesindependent.com/explainer/what-is-operation-kurangi-9c87). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n52"></a>N52. The Edition, 29 Jul 2026. [Immigration detains 20 undocumented expatriates at Hulhumale Rashu Market](https://edition.mv/news/52941). Accessed 8 Nov 2026.
@@ -2590,7 +2592,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n80"></a>N80. Atoll Times, 12 Nov 2022. [Maldives assures India, Bangladesh of thorough fire probe](https://atolltimes.mv/post/news/1097). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n81"></a>N81. PSM News, 11 Nov 2022. [President calls for inspection of accommodations for foreign workers](https://psmnews.mv/en/111919). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n82"></a>N82. PSM News (state broadcaster), 13 Oct 2023. [Foreigners can withdraw pension funds when leaving Maldives](https://psmnews.mv/en/127247). Accessed 8 Nov 2026. Possibly outdated.
-- <a id="n83"></a>N83. The Edition, 16 Dec 2025. [Amended Expatriate Employment Regulations published](https://edition.mv/news/46778). Accessed 8 Nov 2026.
+- <a id="n83"></a>N83. The Edition, 16 Dec 2025. [Amended Expatriate Employment Regulations published](https://edition.mv/news/46778). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n84"></a>N84. All India Radio News, 23 Apr 2026. [NCB issued advisory for Indian travellers on new anti-narcotics laws in Maldives](https://newsonair.gov.in/ncb-issued-advisory-for-indian-travellers-on-new-anti-narcotics-laws-in-maldives/). Accessed 8 Nov 2026.
 - <a id="n85"></a>N85. UK Foreign, Commonwealth and Development Office, 12 Aug 2026. [Maldives travel advice: safety and security (laws and cultural differences)](https://www.gov.uk/foreign-travel-advice/maldives/safety-and-security). Accessed 8 Nov 2026.
 - <a id="n86"></a>N86. The Edition, 7 Dec 2024. [55 foreign workers detained by Immigration over protesting against unpaid salaries](https://edition.mv/news/38027). Accessed 8 Nov 2026. Possibly outdated.
@@ -2600,7 +2602,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n90"></a>N90. CTL Strategies (Maldives law firm), 1 Sep 2026. [First Amendment to the Foreign Currency Act Ratified into Law](https://www.ctlstrategies.com/?p=10072). Accessed 8 Nov 2026.
 - <a id="n91"></a>N91. The Standard Maldives, 31 Aug 2026. [Police bust alleged illegal dollar network, six expatriates detained over MVR 54 million, USD 1.6 million](https://standard.mv/police-bust-alleged-illegal-dollar-network-six-expatriates-detained-over-mvr-54-million-usd-1-6-million/). Accessed 8 Nov 2026.
 - <a id="n92"></a>N92. MMTV, 18 Apr 2026. [Police hand over 38 expatriates to Immigration over alleged illicit activities](https://en.mmtv.mv/9379). Accessed 8 Nov 2026.
-- <a id="n93"></a>N93. The Edition, 16 Dec 2025. [Amended Expatriate Employment Regulations published](https://edition.mv/news/46778). Accessed 8 Nov 2026.
+- <a id="n93"></a>N93. The Edition, 16 Dec 2025. [Amended Expatriate Employment Regulations published](https://edition.mv/news/46778). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n94"></a>N94. MV+ (plus.mv), 3 Oct 2024. [Government Enforces Fees for Reporting Missing Migrant Workers](https://plus.mv/?p=103719). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n95"></a>N95. MV+ (plus.mv), 27 Apr 2025. [Labour Relations Authority Probes Over 2,450 Migrant Worker Cases](https://www.plus.mv/?p=124823). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n96"></a>N96. Public Interest Law Centre (PILC), 1 Jun 2024. [From Vulnerability to Exploitation: Bangladeshi Migrant Workers in the Maldives](https://www.pilcmv.org/_files/ugd/9ca427_b4cf128c23504e18bcb1e5abac5057cd.pdf). Accessed 8 Nov 2026. Possibly outdated.
@@ -2609,7 +2611,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n99"></a>N99. Tradenet Maldives Corporation (oneGov operator), 9 Oct 2023. [Press Release: Introducing First-ever 'Teacher Licence' Service on oneGov](https://news.tradenet.com.mv/p/press-release-introducing-firstever-teacher-licence-service-onegov). Accessed 9 Nov 2026. Possibly outdated.
 - <a id="n100"></a>N100. The Daily Star, 7 Jun 2023. [Workers in Maldives: 47pc don't get promised wages](https://www.thedailystar.net/nrb/migration/news/workers-maldives-47pc-dont-get-promised-wages-3340726). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n101"></a>N101. Minivan News, 17 Aug 2010. [Exploitation of Bangladeshi workers worth hundreds of millions, says former High Commissioner](https://minivannewsarchive.com/society/exploitation-of-bangladeshi-workers-worth-hundreds-of-millions-says-former-high-commissioner-10365). Accessed 8 Nov 2026. Possibly outdated.
-- <a id="n102"></a>N102. MV+ (plus.mv), 15 Dec 2025. [Gov't Issues Regulation Outlining Rules for Immigrant Workers](https://www.plus.mv/?p=150765). Accessed 8 Nov 2026.
+- <a id="n102"></a>N102. MV+ (plus.mv), 15 Dec 2025. [Gov't Issues Regulation Outlining Rules for Immigrant Workers](https://www.plus.mv/?p=150765). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n103"></a>N103. US Department of State (via ecoi.net), 19 Jul 2022. [2022 Trafficking in Persons Report: Maldives](https://www.ecoi.net/de/dokument/2077782.html). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n104"></a>N104. Minivan News, 1 Sep 2014. [Tag: domestic servants (Immigration department discontinues quota for house maids; Government not lifting expat worker limits)](https://minivannewsarchive.com/tag/domestic-servants). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n105"></a>N105. Dhaka Post, 7 Oct 2025. [বাংলাদেশি পাসপোর্ট মানেই 'সন্দেহ', বন্ধ হচ্ছে ভিসা](https://www.dhakapost.com/exclusive/400177). Accessed 8 Nov 2026. Possibly outdated.

@@ -1,6 +1,13 @@
 import { MockLanguageModelV4 } from "ai/test";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { AiAnswerer, costOf, englishDigits, tidyAnswer, toMarkdownBold } from "../../src/ai/answerer.ts";
+import {
+  AiAnswerer,
+  costOf,
+  englishDigits,
+  tidyAnswer,
+  toMarkdownBold,
+  withCachePoint,
+} from "../../src/ai/answerer.ts";
 import { createMemoryUpdater } from "../../src/ai/memory.ts";
 import { significantNumbers, unsupportedNumbers } from "../../src/ai/numbers.ts";
 import { systemPrompt } from "../../src/ai/prompt.ts";
@@ -236,5 +243,34 @@ describe("memory updater", () => {
     expect(user?.profile).toEqual({ destination: "Malaysia", stage: "papers in progress" });
     expect(user?.summary).toBe("They are getting papers for Malaysia.");
     expect(user?.summarisedTo).toBeGreaterThan(0);
+  });
+});
+
+describe("withCachePoint", () => {
+  // OpenRouter sends each tool result as its own message and gives it the message's mark, or else its own.
+  const marks = (messages: ReturnType<typeof withCachePoint>) =>
+    messages.flatMap((m) => {
+      const own = JSON.stringify(m.providerOptions ?? {}).includes("cacheControl");
+      if (m.role !== "tool") return [own];
+      return m.content.map((part) => own || JSON.stringify(part).includes("cacheControl"));
+    });
+  const results = (...ids: string[]) => ({
+    role: "tool" as const,
+    content: ids.map((id) => ({
+      type: "tool-result" as const,
+      toolCallId: id,
+      toolName: "read_sections",
+      output: { type: "text" as const, value: id },
+    })),
+  });
+
+  it("17 Dec: leaves one mark when several sections are opened side by side", () => {
+    const step = withCachePoint([{ role: "user", content: "hi" }, results("a", "b", "c")]);
+    expect(marks(step)).toEqual([false, false, false, true]);
+  });
+  it("moves the mark on at the next step, so they never add up", () => {
+    const first = withCachePoint([{ role: "user", content: "hi" }, results("a", "b", "c")]);
+    const next = withCachePoint([...first, results("d", "e")]);
+    expect(marks(next)).toEqual([false, false, false, false, false, true]);
   });
 });

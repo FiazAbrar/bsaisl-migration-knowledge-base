@@ -2,7 +2,7 @@
 
 How to go to the Maldives on a Bangladeshi passport, visa by visa, step by step. A raised number such as 3 is an official source; N3 is a news, NGO, research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed. "You'll need:" lists what to have before starting a procedure.
 
-Tk is the Bangladeshi taka (1 lakh is Tk 100,000); MVR is the Maldivian rufiyaa, converted throughout at MVR1 = about Tk 8.06, from the Maldives Monetary Authority's (MMA, the central bank) rate of MVR 15.42 per US dollar and Bangladesh Bank's Tk 124.35 per dollar on 8 November 2026 [G0015, G0014]. Dollars bought on the street in Malé cost far more (see Sending money home) [G0029]. BMET (Bureau of Manpower, Employment and Training) is the Bangladesh government agency that registers people who want to work abroad and gives them emigration clearance [B0002, B0044]. In the Maldives, the Ministry of Homeland Security, Labour and Technology issues work quotas, work permits and the Work Permit Entry Pass a new worker must hold on arrival, through its online system Xpat (xpat.egov.mv) [Z0008, V0074, N0106, W0014]. Maldives Immigration issues visas and runs IMUGA (imuga.immigration.gov.mv), its online portal [V0005, V0001]. Every Bangladeshi worker needs the permit and Entry Pass before flying; a Bangladeshi visitor gets a free 30-day tourist visa on arrival, which never allows work [V0075, V0074, V0025, V0114].
+Tk is the Bangladeshi taka (1 lakh is Tk 100,000); MVR is the Maldivian rufiyaa, converted throughout at MVR1 = about Tk 8.06, from the Maldives Monetary Authority's (MMA, the central bank) rate of MVR 15.42 per US dollar and Bangladesh Bank's Tk 124.35 per dollar on 8 November 2026 [G0015, G0014]. Dollars bought on the street in Malé cost far more (see Sending money home) [G0029]. So pay shown in taka here is more than what reaches home: workers say they get only about Tk 5 to 6 for MVR 1 (see "Working in the Maldives" in the Jobs abroad guide). BMET (Bureau of Manpower, Employment and Training) is the Bangladesh government agency that registers people who want to work abroad and gives them emigration clearance [B0002, B0044]. In the Maldives, the Ministry of Homeland Security, Labour and Technology issues work quotas, work permits and the Work Permit Entry Pass a new worker must hold on arrival, through its online system Xpat (xpat.egov.mv) [Z0008, V0074, N0106, W0014]. Maldives Immigration issues visas and runs IMUGA (imuga.immigration.gov.mv), its online portal [V0005, V0001]. Every Bangladeshi worker needs the permit and Entry Pass before flying; a Bangladeshi visitor gets a free 30-day tourist visa on arrival, which never allows work [V0075, V0074, V0025, V0114].
 
 ## Background
 
@@ -124,7 +124,7 @@ A Maldives work permit ties you to the company that applied for it [Z0011]. A "f
 
 ### What you pay, and what you earn and keep
 
-Two 2024 Ministry permission letters set different maximums the agency may take: ZM Tours and Travels' letter set Tk 95,000, for a job where the employer paid the airfare both ways [B0159, B0160]; Siam's letter set Tk 1,15,000, for a job where it paid one way [B0157, B0158]. Workers reported paying Tk 3 to 4 lakh in 2024 [N0097], against average pay of MVR 6,760 (about Tk 54,500) a month [N0085].
+Two 2024 Ministry permission letters set different maximums the agency may take: ZM Tours and Travels' letter set Tk 95,000, for a job where the employer paid the airfare both ways [B0159, B0160]; Siam's letter set Tk 1,15,000, for a job where it paid one way [B0157, B0158]. Workers reported paying Tk 3 to 4 lakh in 2024 [N0097], against average pay of MVR 6,760 a month [N0085]: about Tk 54,500 at the official rate, but about Tk 34,000 to 42,000 at the rates workers say they get.
 
 > **Need to know**
 > - How many months does a Maldives worker on MVR 6,000-7,000 need to repay a Tk 3-4 lakh deal in 2026?
@@ -134,6 +134,8 @@ Two 2024 Ministry permission letters set different maximums the agency may take:
 The Ministry's permission letters set the most the agency may take; how to read it is in "Work visa: company worker (construction, resort, shop)", Step 1, item 4 [B0159, B0160, B0157, B0158]. Maldivian rules ban agencies from charging workers recruitment fees or holding their passports, with fines of MVR 5,000 to 50,000 [N0060, N0061].
 
 #### What people really pay
+
+What workers there say they paid, what they found and how long the money takes to come back: see "Working in the Maldives" in the Jobs abroad guide.
 
 - **2023 survey:** workers paid an average of Tk 205,997, from Tk 32,000 to Tk 3,75,000 [N0123, N0062].
 - **New arrivals, April 2024:** workers flying to Malé told a reporter they had paid Tk 2.5 to 3.5 lakh each, on promises of Tk 40,000 to 60,000 a month with food and housing [R0056, R0057].
