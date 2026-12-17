@@ -2,7 +2,7 @@
 
 Plain guides for people in Bangladesh who want to work or study abroad, for those already there, and for their families. What it really costs, what the job really pays, how to tell a false visa from a real one, and what to do when something goes wrong. Every sentence links to where it comes from.
 
-22 countries have their own guide and 40 more have a shorter part. Together they hold about 42,000 facts from laws, government sites, newspapers, studies and more than 600 YouTube videos by people who went.
+22 countries have their own guide and 40 more have a shorter part. Together they hold about 45,000 facts from laws, government sites, newspapers, studies and more than 800 YouTube videos by people who went.
 
 **These are drafts.** Each guide was checked against its sources, mostly by AI. Few have been read by someone who made the journey. If you have, [tell us what is wrong](#tell-us-what-is-wrong).
 
