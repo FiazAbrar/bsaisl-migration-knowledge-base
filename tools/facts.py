@@ -15,6 +15,7 @@ Every fact in doc.md needs a row in facts.csv, backed by a source saved in sourc
       --status verified|possibly-outdated|conflict|unofficial|lead \
       [--visa PLKS --field validity --value "12 months"]   (structured fields the chatbot can use)
       [--note "free text, e.g. conflicts with W0012"]
+      [--at 2:34]   (a video: the time the words are said; the fact's link opens there)
       [--no-quote-check --note "why"]                     (only for garbled Bangla PDF text: quote by page)
   It prints the new id (e.g. W0013); cite it in doc.md as [W0013]. --prefix is one or two capital letters;
   when several people or agents work at once, give each its own letter so ids never clash.
@@ -112,10 +113,18 @@ def add(a):
         sys.exit("an official source should be verified, possibly-outdated or conflict")
     if any([a.visa, a.field, a.value]) and not all([a.visa, a.field, a.value]):
         sys.exit("give all of --visa --field --value, or none")
+    url = log[a.name]["url"]
+    if a.at:
+        if "youtube.com/watch" not in url or not re.fullmatch(r"\d+(:\d\d){1,2}", a.at):
+            sys.exit("--at is for a YouTube source, as 2:34 or 1:02:34")
+        seconds = 0
+        for part in a.at.split(":"):
+            seconds = seconds * 60 + int(part)
+        url += f"&t={seconds}s"
     n = max([int(r["id"][len(a.prefix):]) for r in rows(FACTS) if re.fullmatch(a.prefix + r"\d{4}", r["id"])] or [0]) + 1
     fid = f"{a.prefix}{n:04d}"
     write_row(FACTS, FCOLS, {"id": fid, "claim": a.claim, "quote": a.quote, "saved_file": ";".join(files),
-                             "url": log[a.name]["url"], "page_date": pd, "access_date": log[a.name]["access_date"],
+                             "url": url, "page_date": pd, "access_date": log[a.name]["access_date"],
                              "source_type": stype, "status": a.status, "visa": a.visa or "", "field": a.field or "",
                              "value": a.value or "", "note": a.note or ""})
     print(fid)
@@ -155,7 +164,7 @@ if __name__ == "__main__":
     for k in ("prefix", "name", "claim", "page-date", "status"):
         x.add_argument("--" + k, required=True)
     x.add_argument("--quote", default="")
-    for k in ("visa", "field", "value", "note"):
+    for k in ("visa", "field", "value", "note", "at"):
         x.add_argument("--" + k)
     x.add_argument("--no-quote-check", action="store_true")
     s = sub.add_parser("source")

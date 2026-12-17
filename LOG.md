@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Jobs guide: last three roads, and a source for every fact · agent for Abrar
+
+- **Why:** the jobs guide was written without fact ids, against this repo's own rule, and three of the six roads were missing.
+- **Done:** new parts on house work in Saudi Arabia (women, and men on the household visa), building work in Singapore and sewing in Jordan, each with a worked sum. Every fact in the guide now has a row in `facts.csv` with the exact words. A video is a source too: `facts.py add --at 2:34` makes the fact's link open the video at that second. `build.py` shows that time beside the citation in the finished guide and the Word file, as a link. `global/jobs/register_videos.py` adds transcripts as sources; `count_clearances.py` makes the counts.
+- **Corrected while sourcing:** six counts (Kuwait and Qatar drivers by month, Jordan's share of women, AC work), the number of UAE visas cancelled, Oman's farm and fishing agreement. Removed sentences nobody could source.
+- **Videos can mislead.** Some people who make them sell visas. `scripts/seller_check.py` looks for signs of it in every video; a factory promoter's pay claim was taken out, and the guide warns the reader. The bot now sees *(YouTube video)* where only videos back a sentence, not *(news report)*, and has a rule: one person's word, never the normal price or the reason to pay.
+- **The bot now opens the jobs guide** for any question about a job in a country. Before this it answered from the country guide alone and missed the new parts. Asked twice about a Tk 14 lakh Singapore offer, it now gives what is left each month and the years to repay, but still left out the warning about the tests.
+- **Singapore guide:** it said every new building worker passes the SEC(K) first. Some are brought in untested, as the guide itself says under The channels.
+- **How the new sums were made:** S$1 = Tk 97, JD 1 = Tk 170, SR 1,000 = Tk 32,000; no interest. Jordan's are the weakest: social security at 7.5% of JD 230, and small spending of JD 0 to 10, are our guesses.
+- **Checked by:** two fact-checkers who had not seen the work read about 200 sentences against the saved words and sent back 27 problems, all fixed. The worst: the Saudi load-unload sum charged a yearly residence card once, so it showed a debt as payable that isn't; the Singapore part missed that tests in Bangladesh may have stopped since September 2026; the Saudi women's part left out what it really took to get two women home. Every sum was worked out again by script. The video wording itself was checked in the transcripts, not by ear.
+- **Personal phone numbers** in video titles and transcripts are removed by `scripts/mask_phones.py`; run it before every commit.
+- **Open:** what women pay in their own words, the 2026 price of the men's household visa, people who failed the Singapore test, and any woman speaking freely from Jordan.
+
 ## 2026-12-17 · Jobs guide: driving in Qatar, and how long until you get your money back · agent for Abrar
 
 - **Why:** 14,400 people were cleared as drivers for Qatar in 2026, and the guide gave prices and pay without the sum that matters to a person deciding.

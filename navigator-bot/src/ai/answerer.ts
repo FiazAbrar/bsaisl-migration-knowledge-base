@@ -56,7 +56,9 @@ export function englishDigits(text: string): string {
 export function banglaNewsMarkers(text: string): string {
   return text
     .replace(/\(news report, (\d{4})\)/gi, "($1 সালের খবর অনুযায়ী)")
-    .replace(/\(news report\)/gi, "(খবর অনুযায়ী)");
+    .replace(/\(news report\)/gi, "(খবর অনুযায়ী)")
+    .replace(/\(YouTube video, (\d{4})\)/gi, "($1 সালের ইউটিউব ভিডিও থেকে)")
+    .replace(/\(YouTube video\)/gi, "(ইউটিউব ভিডিও থেকে)");
 }
 
 /**

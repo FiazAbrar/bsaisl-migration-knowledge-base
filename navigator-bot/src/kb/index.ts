@@ -157,7 +157,14 @@ export class KnowledgeBase {
         warnings.push(`${file.slug}: facts.csv unreadable (${(err as Error).name}); sources not labelled`);
       }
       const kinds: FactKinds = new Map(
-        factRows.map((f) => [f.id, { sourceType: f.sourceType, year: f.pageDate.slice(0, 4) }]),
+        factRows.map((f) => [
+          f.id,
+          {
+            sourceType: f.sourceType,
+            year: f.pageDate.slice(0, 4),
+            video: /^https:\/\/(www\.)?youtube\.com\//.test(f.url),
+          },
+        ]),
       );
       let raw: Buffer;
       try {

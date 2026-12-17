@@ -26,6 +26,17 @@ describe("citationMarker", () => {
     expect(citationMarker(["N0003"], kinds)).toBe(" (news report, 2023)");
     expect(citationMarker(["A0004"], kinds)).toBe(" (2022)");
   });
+  it("marks what only YouTube videos say, so it isn't taken for a news report", () => {
+    const videos = new Map<string, { sourceType: string; year: string; video?: boolean }>([
+      ...kinds,
+      ["V0001", { sourceType: "news", year: "2026", video: true }],
+      ["V0002", { sourceType: "news", year: "2022", video: true }],
+    ]);
+    expect(citationMarker(["V0001"], videos)).toBe(" (YouTube video)");
+    expect(citationMarker(["V0002"], videos)).toBe(" (YouTube video, 2022)");
+    expect(citationMarker(["V0001", "N0002"], videos)).toBe(" (news report)");
+    expect(citationMarker(["V0001", "A0001"], videos)).toBe("");
+  });
   it("drops unknown ids", () => {
     expect(citationMarker(["Z9999"], kinds)).toBe("");
   });

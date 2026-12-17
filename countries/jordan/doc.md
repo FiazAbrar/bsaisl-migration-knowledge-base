@@ -173,6 +173,9 @@ Through BOESL a garment worker should pay almost nothing, but workers have repor
 BOESL takes no fee before final selection and all fees go through a bank [A0075]. Private agencies must take the permitted amount by cheque, bank draft or pay order [A0085]. Women in Jordan's garment factories who borrowed reported interest as high as Tk 100 a day, and loans from the broker himself were the hardest to repay [A0090, A0091].
 
 #### What the job pays
+
+What workers say is left at month end, and how long the money takes to come back: see "Sewing in a factory in Jordan" in the Jobs abroad guide.
+
 - **The floor.** The garment collective agreement sets JD 230 a month: at least JD 130 cash and JD 100 in kind for housing and food [A0023]. The national minimum of JD 290 from January 2025 does not apply to garment workers or foreign domestic workers [A0024]. Under the 2025 agreement migrants earning JD 230 or more got no rise, and the union signed it without consulting its members [A0025, A0026].
 - **BOESL's notices.** JD 130 basic in March 2026; USD 183.35 basic in November 2026 [A0018, A0072]. The basic for a woman machine operator on other notices, as reported:
   - March 2024, Sidney Apparels (150 posts): Tk 19,184 [PD0008, PD0010];

@@ -183,6 +183,8 @@ The government cap for Singapore is Tk 2,62,270; on the Singapore side an employ
 
 #### What people really pay
 
+What workers say they paid, what they lost when they failed the test, and how long the money took to come back: see "Building work in Singapore" in the Jobs abroad guide.
+
 - *2026.* Up to Tk 16 lakh; over Tk 14 lakh for new workers, said a Tangail man who paid Tk 2 lakh in 1996 [C0162].
 - *2025-26.* S$9,000 to 13,000 asked of nearly all first-time Bangladeshis, including basic skills training for construction workers (TWC2) [C0079].
 - *2026 survey of Bangladeshi Work Permit holders.* 58% paid for their current job, S$3,259 on average, an average lowered by long-serving workers who pay little [C0063].
@@ -403,9 +405,11 @@ Get these ready before the employer applies: the Work Permit can't outlast your 
 
 ### Step 3: The skills test
 
+Before you pay a training centre, read "Building work in Singapore" in the Jobs abroad guide: in September and October 2026 two men in Singapore said on video that tests in Bangladesh were stopped or had almost no places. We could not confirm this officially.
+
 #### Construction: the SEC(K)
 
-All new construction Work Permit holders must pass the SEC(K) (Skills Evaluation Certificate (Knowledge)), BCA's trade test with a written and a practical part, before working in Singapore [R0141, R0147]. For Bangladeshis, the SEC(K), the SEC (Skills Evaluation Certificate) or the SEC(K) at higher-skill level gives "Basic-Skilled" (R2) status [R0127]. The test is run by BCA through Overseas Testing Centres (OTCs) that BCA appoints, each listed with a Singapore company behind it [R0142, R0160, R0295].
+BCA's rule is that all new construction Work Permit holders must pass the SEC(K) (Skills Evaluation Certificate (Knowledge)), BCA's trade test with a written and a practical part, before working in Singapore [R0141, R0147]. In practice some are brought in untested and take it there (see The channels). For Bangladeshis, the SEC(K), the SEC (Skills Evaluation Certificate) or the SEC(K) at higher-skill level gives "Basic-Skilled" (R2) status [R0127]. The test is run by BCA through Overseas Testing Centres (OTCs) that BCA appoints, each listed with a Singapore company behind it [R0142, R0160, R0295].
 
 **The five BCA-approved OTCs in Bangladesh** (BCA list of 25 September 2025) [R0154]:
 - **Fonda Global SBS Test Centre:** Beroon, Jamgora, Ashulia, Dhaka; Singapore office Fonda Global Engineering, 6481 7255 [R0159].
