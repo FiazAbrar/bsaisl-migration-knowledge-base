@@ -70,6 +70,8 @@ No keyword search. The model reads the guides the way a person uses a book: cont
 1. The system prompt holds the contents list of every shared guide (FAQ, dalal scams, departure, agencies
    and the others), and, once the country is known, that country's. Each line is a section's `[id]` and
    heading, indented under its parent.
+   It also holds every country guide's own "In one minute" summary (about 5,900 words in all), so the bot can
+   compare countries without opening 21 guides.
 2. The model picks sections by their headings and opens them with `read_sections` (up to 6 a call; a section
    is at most 900 words).
 3. If it needs another country's contents, it calls `list_guide_sections`.

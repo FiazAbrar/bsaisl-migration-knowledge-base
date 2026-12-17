@@ -14,7 +14,7 @@ import {
 import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts";
 import { logger } from "../ops/logger.ts";
 import { unsupportedNumbers } from "./numbers.ts";
-import { systemPromptParts } from "./prompt.ts";
+import { countrySummaries, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
 
@@ -162,7 +162,12 @@ export class AiAnswerer implements Answerer {
     }
     // A number the person wrote (a dalal's price, their age) may be repeated back; so may one from the
     // conversation so far.
-    const checkedAgainst = () => [...session.seen, input.text, ...input.context.turns.map((t) => t.text)];
+    const checkedAgainst = () => [
+      ...session.seen,
+      countrySummaries(input.kb),
+      input.text,
+      ...input.context.turns.map((t) => t.text),
+    ];
     let unsupported = unsupportedNumbers(text, checkedAgainst());
     const retried = unsupported.length > 0;
     if (retried) {

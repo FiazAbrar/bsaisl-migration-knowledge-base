@@ -29,6 +29,24 @@ function sharedContents(kb: KnowledgeBase): string {
     .join("\n\n");
 }
 
+/**
+ * Every country guide's own "In one minute" summary, side by side (about 5,700 words in all), so the bot can
+ * answer "where could I go?" without opening 21 guides. Same for everyone, so it caches.
+ */
+export function countrySummaries(kb: KnowledgeBase): string {
+  return kb
+    .listGuides("country")
+    .map((g) => {
+      const text = kb.sections
+        .filter((s) => s.slug === g.slug && s.heading === "In one minute")
+        .map((s) => s.text)
+        .join("\n\n");
+      return text && `### ${title(g.title)} (${g.slug})\n${text}`;
+    })
+    .filter(Boolean)
+    .join("\n\n");
+}
+
 export interface PromptContext {
   /** "en" when the person asked for answers in English (conversation/language.ts); Bangla otherwise. */
   lang?: "en" | "bn";
@@ -65,6 +83,7 @@ export function systemPromptParts(
     .replaceAll("{{TODAY}}", today.toISOString().slice(0, 10))
     .replaceAll("{{COUNTRIES}}", countries)
     .replaceAll("{{SHARED_GUIDES}}", shared)
+    .replaceAll("{{COUNTRY_SUMMARIES}}", countrySummaries(kb))
     .replaceAll("{{KB_BUILT_AT}}", kb.meta.guidesUpdated)
     .replaceAll("{{SHARED_CONTENTS}}", sharedContents(kb));
 

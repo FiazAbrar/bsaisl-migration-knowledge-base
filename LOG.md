@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Bot: sees every country's "In one minute" summary; shows choices to someone who doesn't know where to start · agent for Abrar
+
+- **Why:** "I don't know where to go" got questions back. The bot only saw one country's contents at a time, so it couldn't compare countries.
+- **Done:** every country guide's "In one minute" section goes into the prompt automatically (`src/ai/prompt.ts`, about 5,900 words, cached). Someone who hasn't chosen a country is shown three to five real choices with pay, real cost and the deciding condition, then asked which looks possible.
+- **Checked by:** asked the model that one message once: five countries, figures from the summaries, 10 seconds, $0.15 uncached. Not run more than once.
+- **Tried and dropped:** a handwritten comparison page with a test against the guides: a second copy to maintain. Giving the AI the existing keyword search back: for "cheapest country to go" it finds the UAE golden visa first, for "mobile phone repair technician job" bKash.
+- **Open:** search by meaning over all guide sections. Korea's summary gives pay only in won, so the bot left it out (about Tk 2 lakh a month at the guide's own rate). It said Jordan is "only" for women; the guide says almost only.
+
 ## 2026-12-17 · Bot: graded questions removed · agent for Abrar
 
 - **Why:** they scored answers on facts, length and staying inside the guide, and said nothing about whether an answer helps the person. Abrar judges the bot by talking to it; a new set will be built from answers he finds good.

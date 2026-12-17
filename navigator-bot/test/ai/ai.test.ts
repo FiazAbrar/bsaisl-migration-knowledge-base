@@ -161,6 +161,7 @@ describe("helpers", () => {
     const malaysia = kb.sections.find((s) => s.slug === "malaysia");
     expect(prompt).toContain(`[${malaysia?.id}] ${malaysia?.heading}`);
     expect(prompt).toContain("## Shared guides: contents");
+    expect(prompt).toContain("## The countries in one minute");
   });
 });
 
