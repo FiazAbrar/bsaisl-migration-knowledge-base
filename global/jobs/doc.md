@@ -99,7 +99,9 @@ About 19,600 Bangladeshis were cleared as drivers in 2026, up from under 600 a m
 1. Fingerprints, then a medical.
 2. Passport, visa and Bangladesh licence go to the Bangladesh Embassy for a paper.
 3. The employer gets the permission form (istimara, এস্তেমারা).
-4. Eye test, a written test of about 20 questions, then the driving test. You get about five or six tries.
+4. Eye test, then an appointment for the driving test, 15 to 30 days later.
+5. On the day, a computer test of 20 questions on traffic rules, about 17 or 18 right to pass. You can practise it online first.
+6. Then the driving: a ramp, signals, stops and parking. You get about five or six tries.
 
 A man who came 8 or 9 months before he was filmed said you sit without work until the licence comes, and that without the employer's help or a Kuwaiti's backing (wasta) it is very hard. Another said it takes about a month and a half to two months, and that changing from cleaner to driver had cost him about KD 1,000.
 
