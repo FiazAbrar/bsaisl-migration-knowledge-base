@@ -72,9 +72,9 @@ for 7 days. Messages sent while one is being answered are answered together.
 Set `OPENROUTER_API_KEY`: the bot refuses to start without it. The models are chosen in `src/ai/models.ts`. Everything about the AI (the OpenRouter
 account and spend, models and prices, how an answer is found, prompt caching, measured cost per answer,
 limits and settings) is in [docs/AI.md](docs/AI.md). In short: the model gets the guides' contents lists in
-its prompt, opens the sections it needs with a read-only tool (`read_sections`; no
-web, no keyword search), answers in Bangla only from what it opened, and a number check holds it to the
-guide's figures. An answer may end with one video, picked by the model from those code offers it and linked by code
+its prompt, opens the sections it needs (`read_sections`), asks the government's count who hires for a job
+(`who_hires`) and searches the web for what the guides don't hold (`web_search`; only the search words leave). Every
+figure and web address has to be in something it read. If the first model fails, a second one answers. An answer may end with one video, picked by the model from those code offers it and linked by code
 (`src/ai/video-line.ts`). About $0.01 to $0.02 an answer with Haiku 5.5 (two questions, 17 Dec 2026).
 
 ## Voice notes
@@ -256,7 +256,7 @@ in `../KB-STRUCTURE.md`. The web page's
 country buttons and their Bangla names are in `src/kb/countries.ts`.
 
 On a server, `KB_REPO` makes the bot fetch the guides from GitHub: a shallow, sparse copy of only the files it
-reads (each `doc.md`, `facts.csv`, `sources.csv`, and `global/videos.csv`; never the `sources/` archives), refreshed every
+reads (each `doc.md`, `facts.csv`, `sources.csv`, `global/videos.csv` and `global/clearances.csv`; never the `sources/` archives), refreshed every
 `KB_SYNC_MINUTES`. A knowledge-base push goes live within 15 minutes, with no redeploy.
 
 **Safe swap.** A new version replaces the old one only if no guide disappeared and none with 20 or more sections

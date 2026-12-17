@@ -2,7 +2,7 @@
  * Answers with the AI model (through OpenRouter, so models can be compared and swapped by setting
  * models.ts). The model picks sections from the guides' contents lists and reads them with read-only tools, then answers following
  * prompts/system.md. Code-side safeguards: a step limit, an output-length cap, a timeout with a fallback
- * model, providers that don't keep data, cost recorded against the daily budget, and the number check.
+ * model, cost recorded against the daily budget, and the number check.
  */
 import {
   generateText,
@@ -12,9 +12,9 @@ import {
   stepCountIs,
 } from "ai";
 import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts";
-import { logger } from "../ops/logger.ts";
-import { hasAmount, unsupportedNumbers } from "./numbers.ts";
-import { countrySummaries, systemPromptParts } from "./prompt.ts";
+import { describeError, logger } from "../ops/logger.ts";
+import { hasAmount, unsupportedLinks, unsupportedNumbers, withoutLinks } from "./numbers.ts";
+import { countrySummaries, promptTemplate, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
 import { withVideo } from "./video-line.ts";
@@ -47,6 +47,10 @@ function askAgain(system: SystemModelMessage[], note: string): SystemModelMessag
 
 export interface AiAnswererOptions {
   model: LanguageModel;
+  /** Writes the answer when the first model fails or takes too long, so a person isn't told to try again. */
+  fallback?: LanguageModel;
+  /** Searches the web (web-search.ts); without it the AI has no web_search. */
+  search?: LanguageModel;
   /** Only for tests: the bot sets no limit (models.ts). */
   maxOutputTokens?: number;
   timeoutMs: number;
@@ -95,6 +99,16 @@ export function withoutGarbledSympathy(text: string): string {
   const line = first?.[1];
   if (!first || !line || !HOW_LONG.test(line) || !FEELING.test(line) || SAYS_MORE.test(line)) return text;
   return text.slice(first[0].length).replace(/^(?:তবুও|তবু|তবে|কিন্তু|তাই),?\s+/, "");
+}
+
+/**
+ * Whether a reply that should be in Bangla isn't: more Latin letters than Bangla ones, web addresses aside. The
+ * rule sits far up in the instructions and the guides are in English, so now and then the model answers a Banglish
+ * message in English (a real tester's second question, 18 Dec 2026).
+ */
+export function notInBangla(text: string): boolean {
+  const words = text.replace(/\S*\w\.\w\S*/g, "");
+  return (words.match(/[a-z]/gi) ?? []).length > (words.match(/[\u0980-\u09FF]/g) ?? []).length;
 }
 
 /**
@@ -166,6 +180,22 @@ export function costOf(providerMetadata: unknown): number {
   return typeof cost === "number" && Number.isFinite(cost) ? cost : 0;
 }
 
+type GenerateArgs = [
+  system: SystemModelMessage[],
+  messages: ModelMessage[],
+  input: AnswerInput,
+  session: ToolSession,
+];
+
+interface Generated {
+  text: string;
+  cost: number;
+  steps: number;
+  inputTokens: number;
+  outputTokens: number;
+  cutOff: boolean;
+}
+
 export class AiAnswerer implements Answerer {
   private readonly opts: AiAnswererOptions;
 
@@ -209,34 +239,28 @@ export class AiAnswerer implements Answerer {
     });
     let { text, cost } = first;
     const usage = { steps: first.steps, inputTokens: first.inputTokens, outputTokens: first.outputTokens };
+    /** Asks for the reply once more, with a note on what was wrong; if that fails, the draft stands. */
+    const again = async (note: string) => {
+      const next = await this.generate(askAgain(system, note), messages, input, session).catch(
+        () => undefined,
+      );
+      if (!next) return;
+      text = next.text;
+      cost += next.cost;
+      usage.steps += next.steps;
+      usage.inputTokens += next.inputTokens;
+      usage.outputTokens += next.outputTokens;
+    };
     // A reply that stopped at the output cap ends mid-sentence: ask once for a shorter one.
     if (first.cutOff) {
       logger.warn("The answer was cut off at the length limit; asking again");
-      const again = await this.generate(askAgain(system, CUT_OFF), messages, input, session).catch(
-        () => undefined,
-      );
-      if (again) {
-        text = again.text;
-        cost += again.cost;
-        usage.steps += again.steps;
-        usage.inputTokens += again.inputTokens;
-        usage.outputTokens += again.outputTokens;
-      }
+      await again(CUT_OFF);
     }
     // A price, a pay or any other figure, in the question or the reply, is something to look up: a reply written
     // without opening a guide came from the short country summaries alone, and said nothing new.
-    if (session.ids.length === 0 && (hasAmount(input.text) || hasAmount(text))) {
-      logger.warn("The answer used figures but opened no guide section; asking again");
-      const again = await this.generate(askAgain(system, NOTHING_OPENED), messages, input, session).catch(
-        () => undefined,
-      );
-      if (again) {
-        text = again.text;
-        cost += again.cost;
-        usage.steps += again.steps;
-        usage.inputTokens += again.inputTokens;
-        usage.outputTokens += again.outputTokens;
-      }
+    if (session.seen.length === 0 && (hasAmount(input.text) || hasAmount(text))) {
+      logger.warn("The answer used figures but looked nothing up; asking again");
+      await again(NOTHING_OPENED);
     }
     // A number the person wrote (a dalal's price, their age) may be repeated back; so may one from the
     // conversation so far.
@@ -246,37 +270,41 @@ export class AiAnswerer implements Answerer {
       input.text,
       ...input.context.turns.map((t) => t.text),
     ];
+    const badLinks = () => unsupportedLinks(text, [...checkedAgainst(), promptTemplate()]);
     let unsupported = unsupportedNumbers(text, checkedAgainst());
-    const retried = unsupported.length > 0;
+    const links = badLinks();
+    const wrongScript = input.lang === "bn" && notInBangla(text);
+    const retried = unsupported.length > 0 || links.length > 0 || wrongScript;
     if (retried) {
-      const missing = unsupported;
-      logger.warn({ count: missing.length }, "Answer had numbers not found in the guides; asking again");
-      const retry = await this.generate(
-        askAgain(
-          system,
-          `A first draft used numbers that are not in the guide text it read: ${missing.join(", ")}. Open the ` +
-            "sections you need. Use one of these numbers only if you find it there, or if it is your own sum and " +
-            "you show the numbers it comes from.",
-        ),
-        messages,
-        input,
-        session,
+      logger.warn(
+        { numbers: unsupported.length, links: links.length, wrongScript },
+        "Answer failed a check; asking again",
       );
-      cost += retry.cost;
-      usage.steps += retry.steps;
-      usage.inputTokens += retry.inputTokens;
-      usage.outputTokens += retry.outputTokens;
-      unsupported = unsupportedNumbers(retry.text, checkedAgainst());
+      await again(
+        [
+          unsupported.length > 0 &&
+            `A first draft used numbers that are in nothing it read: ${unsupported.join(", ")}. Open the ` +
+              "sections you need. Use one of these numbers only if you find it there, or if it is your own sum and " +
+              "you show the numbers it comes from.",
+          links.length > 0 &&
+            `A first draft gave web addresses that are in nothing it read: ${links.join(", ")}. Give only an ` +
+              "address you find in a guide or a search result.",
+          wrongScript && "A first draft wasn't in Bangla. Write it in Bangla, in Bangla script.",
+        ]
+          .filter(Boolean)
+          .join("\n\n"),
+      );
+      unsupported = unsupportedNumbers(text, checkedAgainst());
       if (unsupported.length > 0)
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
-      text = retry.text;
+      text = withoutLinks(text, badLinks());
     }
     const withVideoLink = withVideo(text, input.kb, session.ids, input.lang);
     return {
       text: withoutGarbledSympathy(
         tidyAnswer(withSourceNames(withVideoLink, input.kb, session.ids, input.lang), input.lang),
       ),
-      costUsd: cost,
+      costUsd: cost + (session.searchCost ?? 0),
       trace: {
         seen: session.seen,
         sections: session.sections,
@@ -288,24 +316,29 @@ export class AiAnswerer implements Answerer {
     };
   }
 
-  private async generate(
+  /** One reply from the first model; if that fails (rate-limited, down, too slow), from the second. */
+  private async generate(...args: GenerateArgs): Promise<Generated> {
+    try {
+      return await this.generateWith(this.opts.model, ...args);
+    } catch (err) {
+      if (!this.opts.fallback || (err as Error).message === NO_TEXT) throw err;
+      logger.warn({ err: describeError(err) }, "The answering model failed; using the second one");
+      return this.generateWith(this.opts.fallback, ...args);
+    }
+  }
+
+  private async generateWith(
+    model: LanguageModel,
     system: SystemModelMessage[],
     messages: ModelMessage[],
     input: AnswerInput,
     session: ToolSession,
-  ): Promise<{
-    text: string;
-    cost: number;
-    steps: number;
-    inputTokens: number;
-    outputTokens: number;
-    cutOff: boolean;
-  }> {
+  ): Promise<Generated> {
     const result = await generateText({
-      model: this.opts.model,
+      model,
       instructions: system,
       messages,
-      tools: guideTools(input.kb, session),
+      tools: guideTools(input.kb, session, this.opts.search),
       stopWhen: stepCountIs(MAX_STEPS),
       prepareStep: ({ stepNumber, messages: stepMessages }) => ({
         messages: withCachePoint(stepMessages),

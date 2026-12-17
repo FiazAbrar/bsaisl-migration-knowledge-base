@@ -105,3 +105,24 @@ export function unsupportedNumbers(answer: string, sources: readonly string[]): 
     missing = left;
   }
 }
+
+/** Web addresses, with or without https: "ksavisa.sa/track-application", not the Bangla ending stuck to it. */
+const ADDRESS = /(?:https?:\/\/)?(?:www\.)?((?:[a-z0-9-]+\.)+[a-z]{2,}(?:\/[\w\-./?=&%#~:+]*)?)/gi;
+
+/** The addresses in an answer that nothing the model read holds: a made-up page looks as real as any other. */
+export function unsupportedLinks(answer: string, sources: readonly string[]): string[] {
+  const known = sources.join("\n").toLowerCase();
+  const out = new Set<string>();
+  for (const [, address = ""] of answer.matchAll(ADDRESS)) {
+    const bare = address.toLowerCase().replace(/[-./?=&#:]+$/, "");
+    if (!known.includes(bare)) out.add(bare);
+  }
+  return [...out];
+}
+
+/** The answer without the addresses that failed the check twice. */
+export function withoutLinks(answer: string, links: readonly string[]): string {
+  return answer.replace(ADDRESS, (all, address: string) =>
+    links.includes(address.toLowerCase().replace(/[-./?=&#:]+$/, "")) ? "" : all,
+  );
+}

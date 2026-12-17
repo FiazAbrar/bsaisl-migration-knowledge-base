@@ -55,12 +55,8 @@ export function videoIn(url: string): { id: string; seconds: number | undefined 
 /** People who can tell their own story. Sellers, agencies and course trainers are not here, so never sent. */
 const TELLS_OWN_STORY = new Set(["worker", "returned", "student", "trainee", "presenter", "helper"]);
 
-/**
- * A video worth a person's time: someone telling his own story, or a news report. Not one where it all went well:
- * under an answer that said don't pay, the bot put a man content with the same kind of visa (18 Dec 2026), and one
- * man's luck is never a reason to pay.
- */
+/** A video worth a person's time: someone telling his own story, or a news report. */
 export function maySend(v: Video | undefined): boolean {
-  if (!v || v.worth < 4 || v.wentWell) return false;
+  if (!v || v.worth < 4) return false;
   return v.speaker === "news" || (v.ownStory && TELLS_OWN_STORY.has(v.speaker));
 }

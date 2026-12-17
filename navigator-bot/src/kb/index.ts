@@ -8,6 +8,7 @@ import { createHash } from "node:crypto";
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
+import { CLEARANCES_FILE, type Clearances, loadClearances, NO_CLEARANCES } from "./clearances.ts";
 import { countryButtons } from "./countries.ts";
 import { readRows } from "./csv.ts";
 import { discover, type GuideKind } from "./discover.ts";
@@ -60,6 +61,8 @@ export class KnowledgeBase {
   readonly meta: KbMeta;
   readonly guides: readonly Guide[];
   readonly sections: readonly Section[];
+  /** The government's count of people cleared this year, by job and country (clearances.ts). */
+  readonly clearances: Clearances;
   private readonly facts: Map<string, Fact>;
   private readonly videos: ReadonlyMap<string, Video>;
 
@@ -69,11 +72,13 @@ export class KnowledgeBase {
     sections: Section[],
     facts: Fact[],
     videos: ReadonlyMap<string, Video>,
+    clearances: Clearances,
   ) {
     this.meta = meta;
     this.guides = guides;
     this.sections = sections;
     this.videos = videos;
+    this.clearances = clearances;
     this.facts = new Map(facts.map((f) => [`${f.slug}\u0000${f.id}`, f]));
   }
 
@@ -89,6 +94,12 @@ export class KnowledgeBase {
       videos = await loadVideos(kbDir);
     } catch (err) {
       warnings.push(`${VIDEOS_FILE} unreadable (${(err as Error).name}); no video is offered`);
+    }
+    let clearances = NO_CLEARANCES;
+    try {
+      clearances = await loadClearances(kbDir);
+    } catch (err) {
+      warnings.push(`${CLEARANCES_FILE} unreadable (${(err as Error).name}); no counts of who hires`);
     }
 
     for (const file of files) {
@@ -112,6 +123,7 @@ export class KnowledgeBase {
                     video: {
                       speaker: video?.speaker ?? "",
                       send: link.seconds !== undefined && maySend(video),
+                      wentWell: video?.wentWell ?? false,
                     },
                   }
                 : {}),
@@ -158,7 +170,7 @@ export class KnowledgeBase {
       commit,
       warnings,
     };
-    return new KnowledgeBase(meta, guides, sections, facts, videos);
+    return new KnowledgeBase(meta, guides, sections, facts, videos, clearances);
   }
 
   /** Number of sections per guide, used to refuse a broken update. */
@@ -203,6 +215,12 @@ export class KnowledgeBase {
     const link = videoIn(this.facts.get(`${slug}\u0000${factId}`)?.url ?? "");
     if (link?.seconds === undefined || !maySend(this.videos.get(link.id))) return undefined;
     return `https://youtu.be/${link.id}?t=${link.seconds}`;
+  }
+
+  /** It went well for the man in this fact's video: sent only with advice to take that road (tools.ts). */
+  videoWentWell(slug: string, factId: string): boolean {
+    const link = videoIn(this.facts.get(`${slug}\u0000${factId}`)?.url ?? "");
+    return Boolean(link && this.videos.get(link.id)?.wentWell);
   }
 
   info(): KbMeta & { sections: number; guides: number } {

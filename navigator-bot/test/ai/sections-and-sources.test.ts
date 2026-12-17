@@ -167,7 +167,7 @@ describe("AiAnswerer safeguards", () => {
     const model = new MockLanguageModelV4({
       doGenerate: async (options) => {
         toolChoices.push(options.toolChoice);
-        if (options.toolChoice?.type === "none") return reply("The corridor is open.") as never;
+        if (options.toolChoice?.type === "none") return reply("পথটা খোলা আছে।") as never;
         return {
           content: [
             {
@@ -186,7 +186,7 @@ describe("AiAnswerer safeguards", () => {
     const answer = await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(
       input("open?"),
     );
-    expect(answer.text).toBe("The corridor is open.");
+    expect(answer.text).toBe("পথটা খোলা আছে।");
     expect(toolChoices).toHaveLength(MAX_STEPS);
     expect(toolChoices.at(-1)).toEqual({ type: "none" });
     expect(toolChoices.at(-2)).not.toEqual({ type: "none" });
@@ -240,7 +240,7 @@ describe("AiAnswerer safeguards", () => {
             usage,
             warnings: [],
           } as never;
-        return reply("The corridor is open.") as never;
+        return reply("পথটা খোলা আছে।") as never;
       },
     });
     await new AiAnswerer({ model, maxOutputTokens: 500, timeoutMs: 10_000 }).answer(input("open?"));

@@ -7,12 +7,14 @@
  * - a guide with 20 or more sections must keep at least half of them;
  * - every guide must have text under its headings;
  * - every guide's facts.csv must be readable. If it isn't, the bot can't tell an official fact from a news report
- *   or a video, and it says so only in a warning nobody reads (17 Dec 2026). The same for global/videos.csv.
+ *   or a video, and it says so only in a warning nobody reads (17 Dec 2026). The same for global/videos.csv and
+ *   global/clearances.csv.
  */
 import { execFile } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
+import { CLEARANCES_FILE, loadClearances } from "./clearances.ts";
 import { discover, isSkipped, slugsFor } from "./discover.ts";
 import { compareCounts, loadFacts } from "./index.ts";
 import { parseDoc } from "./parse.ts";
@@ -43,11 +45,11 @@ export async function headCounts(
       problems.push(`${g.folder}/facts.csv: can't be read (${(err as Error).message})`);
     }
   }
-  try {
-    await loadVideos(kbDir);
-  } catch (err) {
-    problems.push(`${VIDEOS_FILE}: can't be read (${(err as Error).message})`);
-  }
+  for (const [file, load] of [
+    [VIDEOS_FILE, loadVideos],
+    [CLEARANCES_FILE, loadClearances],
+  ] as const)
+    await load(kbDir).catch((err: Error) => problems.push(`${file}: can't be read (${err.message})`));
   return { counts, problems };
 }
 

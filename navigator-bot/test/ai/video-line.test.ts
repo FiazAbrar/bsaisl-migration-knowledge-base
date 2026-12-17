@@ -65,7 +65,7 @@ describe("marks in the text the model reads", () => {
   it("give a video's id only when it may be sent, and who speaks", () => {
     const marks = (kb.section(pay)?.text.match(/\(.*?\)/g) ?? []).join(" ");
     expect(marks).toBe(
-      "(video YT0001, worker) (video, seller) (video, worker) (video) (video) (video, worker) (video YT0007, news) (video, presenter) (video, worker)",
+      "(video YT0001, worker) (video, seller) (video, worker) (video) (video) (video, worker) (video YT0007, news) (video, presenter) (video YT0009, worker, went well)",
     );
   });
 });
@@ -84,8 +84,8 @@ describe("video line", () => {
       `উত্তর\n\n🎥 নিজে শুনুন: https://youtu.be/worker00001?t=51\n\n*সূত্র:* [${pay}]`,
     );
   });
-  it("is dropped for a seller, no time, an unlisted or unnamed speaker, hearsay, low worth, or a story that went well", () => {
-    for (const id of ["YT0002", "YT0003", "YT0004", "YT0005", "YT0006", "YT0008", "YT0009", "YT9999"])
+  it("is dropped for a seller, no time, an unlisted or unnamed speaker, hearsay, or low worth", () => {
+    for (const id of ["YT0002", "YT0003", "YT0004", "YT0005", "YT0006", "YT0008", "YT9999"])
       expect(withVideo(ask(id), kb, [pay]), id).toBe("উত্তর");
   });
   it("is dropped when no opened section cites the fact, or the guide is another one", () => {
@@ -113,6 +113,14 @@ describe("the videos the model may choose from", () => {
     const out = await open(pay, ["mason", "wages"]);
     expect(out).toContain("ভিডিও: [oman YT0001]");
     expect(out).not.toContain("ভিডিও: [oman YT0002]");
+  });
+  it("give the line of a story that went well only with its condition", async () => {
+    const out = await open(pay, ["mason", "wages"]);
+    const choices = JSON.parse(out).flatMap(
+      (o: { one_video_to_hear?: { choices: object[] } }) => o.one_video_to_hear?.choices ?? [],
+    );
+    for (const c of choices as { line?: string; line_only_if_you_advise_this_very_road?: string }[])
+      expect(c.line ?? "").not.toContain("YT0009");
   });
   it("are left out when nothing read is close", async () => {
     expect(await open(pay, ["nurse", "diploma"])).not.toContain("one_video_to_hear");

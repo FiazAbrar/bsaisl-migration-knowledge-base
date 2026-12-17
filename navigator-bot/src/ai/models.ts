@@ -5,7 +5,11 @@
  */
 export const MODELS = {
   /** Answers people. 17 Dec 2026: about 20 times cheaper than Sonnet 5.5, close on two real questions. */
-  answer: "anthropic/claude-haiku-5.5",
+  answer: process.env.TEST_MODEL ?? "anthropic/claude-haiku-5.5", // TEST_MODEL: for comparing models on a PC only
+  /** Answers when the one above is rate-limited or down: dearer, so only then. */
+  answerFallback: "anthropic/claude-sonnet-5.5",
+  /** Reads web search results and notes down what they say. */
+  search: "anthropic/claude-haiku-5.5",
   /** The profile card and the running summary. */
   memory: "anthropic/claude-haiku-5.5",
   /** Reads photos, screenshots and PDFs. */

@@ -22,7 +22,7 @@ export const OPEN_QUESTIONS_LABEL = "OPEN QUESTIONS (not confirmed; never state 
 /** For each fact id: its source type ("official", "news", ...), the year of its page and, for a video, who speaks. */
 export type FactKinds = ReadonlyMap<
   string,
-  { sourceType: string; year: string; video?: { speaker: string; send: boolean } }
+  { sourceType: string; year: string; video?: { speaker: string; send: boolean; wentWell?: boolean } }
 >;
 
 export interface ParsedSection {
@@ -65,7 +65,7 @@ export function citationMarker(ids: string[], kinds: FactKinds): string {
   if (!found.every((k) => k.video)) return old ? ` (news report, ${old})` : " (news report)";
   const shown = found.find((k) => k.video?.send) ?? found[0];
   const label = shown?.video?.send ? `video ${shown.id}` : "video";
-  return ` (${[label, shown?.video?.speaker, old].filter(Boolean).join(", ")})`;
+  return ` (${[label, shown?.video?.speaker, shown?.video?.wentWell && "went well", old].filter(Boolean).join(", ")})`;
 }
 
 /** A section's markdown as plain text, the fact ids it cites, and whether it holds open questions. */
