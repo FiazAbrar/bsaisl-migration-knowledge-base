@@ -161,6 +161,7 @@ Agencies and brokers take the money in parts: one 2024 deal took Tk 2.6 lakh fir
 - **Average pay, 2023:** Bangladeshi workers earned an average of Tk 35,147 a month: Tk 37,066 documented, Tk 25,650 undocumented [N0072].
 - **No minimum wage for foreigners:** the Minimum Wage Order excludes expatriate workers (see Your rights at work) [L0068].
 - **Skilled and general workers:** carpenters, electricians and general labourers in hotels, restaurants and companies earned on average USD 400-500 (about Tk 50,000 to 62,000) a month in 2024, and most employers gave food and housing [R0058, G0014].
+- **Delivery men:** 585 were cleared in 2026 [WK0001]. Licence, bike and what is known of the pay: see "Delivery riders: which countries, and what it costs" in the Jobs abroad guide.
 - **Undercutting:** a water-sports guide says undocumented workers who work for food and a bed push pay down, so people who "deserve 12,000-14,000 MVR" work for MVR 5,000 (about Tk 40,300) [N0086, N0087].
 - **Housing:** undocumented workers spend about 35% of their earnings on accommodation [N0078].
 

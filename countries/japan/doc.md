@@ -17,7 +17,7 @@ Yes, but few go: BMET (the Bureau of Manpower, Employment and Training) cleared 
 ### Your first five steps
 
 1. Learn Japanese and pass JFT-Basic (Tk 3,800) or JLPT N4 (Step 2: Learn Japanese and pass JFT-Basic or JLPT N4) [R0191].
-2. Pass your field's skills test, Tk 800 to 2,700 in Dhaka (Step 3: Pass the skills test for your field) [R0192, R0193, R0194].
+2. Pass your field's skills test, Tk 800 to 3,200 in Dhaka (Step 3: Pass the skills test for your field) [R0192, R0193, R0194].
 3. Register on OEP, BMET's online system, and get an e-passport, Tk 4,025 for 5 years (Step 4: Register on OEP and get your passport and police clearance) [R0030, R0009].
 4. Find an employer, and have BMET check any demand letter free before you pay anyone (Step 5: Find the employer) [R0086, R0044].
 5. Get the visa at VFS Global, the embassy's visa centre in Dhaka (free; VFS charges BDT 2,090), then do the 3-day orientation and get BMET clearance (Step 8: The visa at the Japanese Embassy, then BMET clearance) [R0241, R0283, R0031, R0034].
@@ -72,7 +72,7 @@ Japan is open to Bangladeshi workers on 17 December 2026, except for restaurant 
 #### Who qualifies
 
 - *Japanese.* SSW (i) needs JLPT N4 or the JFT-Basic (Japan Foundation Test for Basic Japanese) [C0088]. In Bangladesh the JLPT (Japanese-Language Proficiency Test) is run by the Japanese Universities Alumni Association in Bangladesh (JUAAB) at Farmgate, Dhaka, for Tk 3,060 at the December 2025 sitting; JFT-Basic costs Tk 3,800 [C0164, C0161]. JFT-Basic is scored from 10 to 250: 200 or more is A2.2, the SSW level; 175 to 199 is A2.1; 145 to 174 is A1 [C0170]. ESD needs A1 (JFT-Basic or JLPT N5) or an equivalent course before work starts [C0068].
-- *Skills.* SSW (i) also needs the skills test for the field [C0088]. In Bangladesh, Prometric (the company that runs most SSW tests) offers the care test (Tk 1,600), the agriculture test (Tk 2,700) and the construction test (Tk 800), plus JFT-Basic, at two centres in Dhaka, in Dhanmondi and Banani (see JFT-Basic in Dhaka) [C0161, C0162, R0196, R0197]. Building cleaning and automobile transportation tests also had Bangladesh dates in November and December 2026; for other fields the test must be taken in Japan or another country [R0148, R0149, R0166]. A worker who completed technical intern training (ii) is exempt from the SSW tests in the same field [C0171].
+- *Skills.* SSW (i) also needs the skills test for the field [C0088]. In Bangladesh, Prometric (the company that runs most SSW tests) offers the care tests (two, probably Tk 1,600 each), the agriculture test (Tk 2,700) and the construction test (Tk 800), plus JFT-Basic, at two centres in Dhaka, in Dhanmondi and Banani (see JFT-Basic in Dhaka) [C0161, C0162, R0196, R0197]. Building cleaning and automobile transportation tests also had Bangladesh dates in November and December 2026; for other fields the test must be taken in Japan or another country [R0148, R0149, R0166]. A worker who completed technical intern training (ii) is exempt from the SSW tests in the same field [C0171].
 - *Education and age.* The 2019 ministry guideline for interns sent by private agencies required SSC and age 18 to 35, and BMET keeps a databank of candidates who finished TTC Japanese courses [C0176, C0177].
 
 > **Need to know**
@@ -388,7 +388,7 @@ The order is: pass the Japanese test and the skills test, find an employer and s
 #### What you pay
 
 - **Japanese test:** JFT-Basic BDT 3,800 at Prometric in Dhaka, or the JLPT at Tk 4,356 (December 2026) [R0191, R0203].
-- **Skills test:** at Prometric in Dhaka, BDT 1,600 for the long-term care evaluation test (skills/Japanese), BDT 2,700 for agriculture and BDT 800 for construction; an e-wallet adds about 2% [R0192, R0193, R0194, R0195].
+- **Skills test:** at Prometric in Dhaka, BDT 1,600 for a long-term care test (there are two, so count on BDT 3,200), BDT 2,700 for agriculture and BDT 800 for construction [R0192, R0193, R0194]. An e-wallet added about 2%, but none works since August 2026 [R0195, EV0001].
 - **Visa:** the Japanese visa is free for Bangladeshis, but VFS Global charges a service charge of BDT 2,090 in cash [R0241, R0283, R0284].
 - **Bangladesh side:** the passport (Step 4: Register on OEP and get your passport and police clearance, item 2), police clearance (Step 4: Register on OEP and get your passport and police clearance, item 3), the pre-departure orientation fee (Step 8: The visa at the Japanese Embassy, then BMET clearance, item 2) and BMET clearance fees (Step 8: The visa at the Japanese Embassy, then BMET clearance, item 3) [R0009, R0011, R0031, R0036, R0038].
 
@@ -405,7 +405,7 @@ When the SSW agreement was signed in 2019, workers going to Japan were to pay no
 
 #### How to pay
 
-Pay any agency only through the bank, into the agency's own account, and keep every receipt [R0046]. Test fees are paid to Prometric online when you book, by card or e-wallet (see JFT-Basic in Dhaka) [R0195, R0179].
+Pay any agency only through the bank, into the agency's own account, and keep every receipt [R0046]. Test fees are paid to Prometric online when you book, by card (see JFT-Basic in Dhaka) [R0195, R0179]. E-wallets stopped working in August 2026 [EV0002].
 
 ### Step 1: Check you qualify and choose your field
 
@@ -449,8 +449,10 @@ SSW (i) needs Japanese at level A2.2, shown by passing either the Japan Foundati
 - **Barendra University, Rajshahi:** under an agreement signed in September 2026 with SICIP (Skills for Industry Competitiveness and Innovation Program, an Asian Development Bank-funded government skills programme), the university runs ICT training (cloud computing, data engineering, AI and machine learning, network administration) with Japanese taught for jobs in Japan, from October 2026 to July 2028, for 1,200 trainees: 450 at its Rajshahi centre and 750 at its Dhaka centre [PJ0092, PJ0093, PJ0095, PJ0094]. The programme says it is working with employers and recruiting agencies to place trainees [PJ0096].
 - **Study materials:** the Japan Foundation's "Irodori: Japanese for Life in Japan" coursebook and the free IRODORI online course match JFT-Basic [R0178].
 
+TTCs post each intake on the notice board of their own website, a few weeks before. The Bangladesh-German TTC in Dhaka took applications until 15 December 2026 for six months of N5 and N4 together from January 2027, for Tk 1,000 (Skills and training guide, Government training centres (TTCs)).
+
 > **Need to know**
-> - When and how does a TTC announce its next Japanese intake, and where is the current list of TTCs teaching N4?
+> - Where is the current list of TTCs teaching N4?
 
 #### JFT-Basic in Dhaka
 
@@ -460,14 +462,14 @@ JFT-Basic is a computer-based test of about 50 questions in 60 minutes, held eve
 - **BDJ01, Dhaka Dhanmondi:** New Horizons Computer Learning Center, Momtaz Plaza 3rd Floor, House 7, Road No 4, Dhanmondi, Dhaka 1205.
 - **BDJ02, Dhaka Banani:** American Alumni Association (AAA), Delta Dahlia Tower, 3rd Floor, 36 Kemal Ataturk Avenue, Dhaka 1213.
 
-**Fee:** BDT 3,800, paid when booking by 3D-Secure Visa or Mastercard, or by e-wallet with about 2% extra [R0191, R0195].
+**Fee:** BDT 3,800, paid when booking by 3D-Secure Visa or Mastercard [R0191, R0195]. **bKash, Nagad and other e-wallets don't work now.** They worked from May 2026, with about 2% extra [EV0003]. They stopped in August, and on 17 September Prometric said not to wait for them [EV0002, EV0001]. You need a credit, debit or prepaid card that can pay in dollars: a dual-currency card with dollars endorsed on it, says the candidate who runs Medul From Zero (September 2026) [EV0004]. If someone else pays with his card, log in and book yourself. Don't give him your Prometric password: one person may hold only one ID [R0186].
 
 You'll need:
 - your passport, the only ID Prometric accepts in Bangladesh [R0198];
 - a Prometric ID, with your name, passport number and date of birth entered exactly as in the passport [R0186].
 
-1. Create a Prometric ID on Prometric's registration website; one person may hold only one [R0179, R0186].
-2. Choose the date, venue and start time, and pay [R0179]. Book by three business days before the test, or four if the test is on a Saturday, Sunday or public holiday [R0179]. Bookings for tests from 1 December 2026 to 15 January 2027 open on 25 November 2026 and close on 12 January 2027 [R0182, R0183]. Seats are limited and the site may put you in a virtual waiting room [R0199].
+1. Create a Prometric ID on Prometric's registration website; one person may hold only one [R0179, R0186]. The teacher of Mizu Sensei Nihongo Hub shows it on a phone (August 2026): choose "Others" for nationality, and "No" to taking the exam in Indonesia [EV0011]. Then type the two lines of letters and numbers at the bottom of your passport exactly as printed [EV0008]. An expired, damaged or dirty passport isn't accepted [EV0009]. The ID comes by email [EV0012]. If you have an older ID, the site may ask you to add your passport details first [EV0013].
+2. Choose the date, venue and start time, and pay [R0179]. Book by three business days before the test, or four if the test is on a Saturday, Sunday or public holiday [R0179]. Bookings for tests from 1 December 2026 to 15 January 2027 open on 25 November 2026 and close on 12 January 2027 [R0182, R0183]. Seats are limited and the site may put you in a virtual waiting room [R0199]. Don't refresh or leave that page: you go to the back of the queue [EV0005]. Once inside you have about 20 minutes to finish [EV0006]. The site is closed every Thursday from 3:30 to 7:00 pm Bangladesh time [EV0007]. On the site a light blue time is free, light green has few places left, red is full and grey can't be booked [EV0045, EV0014].
 3. On the day arrive 30 minutes early with your original passport and the Confirmation Letter; late arrivals cannot sit and there is no refund [R0188, R0187].
 4. The score shows on screen at the end; the official result notification is on your Prometric "My Page" within 5 business days, and does not expire [R0190, R0175].
 5. If you fail, you cannot sit again for 45 days; once you score 200 or more you cannot retake [R0180, R0181].
@@ -486,7 +488,11 @@ The JLPT is held in Dhaka twice a year, in July and December by the Japanese Uni
 
 ### Step 3: Pass the skills test for your field
 
-Each field has its own skills test, run by the body the field's ministry appoints [R0083]. Prometric runs the SSW (i) tests for long-term care, agriculture, food and beverage manufacturing, automobile repair, fishery, construction and accommodation [R0201]. The SSW (i) food-service test is not being held in any country for now, and no date is set for it to restart [YT0066, YT0067]. In Bangladesh, the long-term care, construction and agriculture tests are taken at the same Prometric centres and booked the same way as JFT-Basic (see JFT-Basic in Dhaka) [R0147, R0208, R0196]. Building cleaning and automobile transportation tests, which are not on Prometric's list, had dates in Bangladesh in November and December 2026 [R0148, R0149, R0201]. ISA's SSW portal lists every test with its organiser's website [R0150]. SSW (ii) needs a separate SSW (ii) test, which may require work experience [R0151].
+Each field has its own skills test, run by the body the field's ministry appoints [R0083]. Prometric runs the SSW (i) tests for long-term care, agriculture, food and beverage manufacturing, automobile repair, fishery, construction and accommodation [R0201]. The SSW (i) food-service test is not being held in any country for now, and no date is set for it to restart [YT0066, YT0067]. In Bangladesh, the long-term care, construction and agriculture tests are taken at the same Prometric centres and booked the same way as JFT-Basic (see JFT-Basic in Dhaka) [R0147, R0208, R0196]. You choose the test from the list on Prometric's page for your field.
+
+**Care is two tests, so book both** [EV0016]. In the list choose the 60-minute test marked "Bengali" [EV0018], and later the 30-minute Japanese-language test [EV0020]. Their codes are JH0-G11J and JH0-J12J [EV0044, EV0043]. Prometric's price list has one line for both, "Skills/Japanese", Tk 1,600 [R0192]. You book and pay for them one at a time, so count on Tk 3,200 and look at the price on the screen before you pay. The Bengali test was Tk 1,600 in May 2026 [EV0040]. We haven't seen the price of the 30-minute one. Many choose the 60-minute test marked "Japanese" by mistake, say two teachers, Mahim (Learn Nihongo with Mahim Academy, May 2026) and the teacher of Japan SSW Preparation (October 2026) [EV0017, EV0019]. JFT Bangladesh Japan, a channel that books tests for money, does it to its own client in its video (April 2026) [EV0041]. Prometric won't change or cancel a wrong choice, and doesn't return the fee [EV0010]. The skills test in Japanese counts as the same exam as the one in Bengali, so if you fail it you wait 45 days [EV0047].
+
+Building cleaning and automobile transportation tests, which are not on Prometric's list, had dates in Bangladesh in November and December 2026 [R0148, R0149, R0201]. ISA's SSW portal lists every test with its organiser's website [R0150]. SSW (ii) needs a separate SSW (ii) test, which may require work experience [R0151].
 
 > **Need to know**
 > - Who runs the building cleaning and automobile transportation SSW tests in Dhaka, where, at what fee, and how does a worker book?
@@ -554,9 +560,12 @@ The Certificate of Eligibility (COE) is ISA's certificate that you meet the cond
 3. **Cost and time:** free; the standard time is 1 to 3 months [R0286, R0287, R0157].
 4. **What you get back:** the COE goes to the employer, which sends it to you for the visa; since 17 March 2023 it can be issued by email [R0089, R0244].
 5. **If it is refused:** there is no appeal [R0287].
+6. **It is good for three months** from the date printed on it, not from the day you get it [EV0046]. Land in Japan within that time. Book VFS as soon as you have it.
+
+**Check it is real:** we found no public website where you can check a COE by its number. Ask the company itself, with a phone number or email from its own website, if it applied for you and when. **For work or study: no COE, no visa.** Mithun, a Bangladeshi in Japan (Japan & Technology, January 2025), tells of a friend who left school after the primary classes and was sent a picture of a Japan visa. It was false [EV0021, EV0022]. He had no COE and had never been to the embassy [EV0023]. A Japan visa has nothing on it that you can scan to see at once if it is real [EV0024]. BMET checks a visa free (see Through BMET and licensed agencies) [R0044, R0045].
 
 > **Need to know**
-> - How long is a COE valid for an SSW visa application, and what happens if it expires before the visa is issued?
+> - What happens if a COE expires before the visa is issued?
 
 ### Step 8: The visa at the Japanese Embassy, then BMET clearance
 
@@ -663,7 +672,7 @@ Under the Ministry's agreement with IM Japan (the International Manpower Develop
 **Onodera User Run.** On 10 April 2025 the Ministry signed an MoU with Onodera User Run Inc., a private Japanese company, under which Bangladeshi workers get free Japanese and technical training and those trained go to jobs in Japan without migration cost [PJ0013]. The training covers caregiving, industrial packaging, plastic moulding, rod binding, scaffolding, car painting, welding and car mechanics [PJ0014].
 
 > **Need to know**
-> - Is the IM Japan programme still recruiting in 2026, and how does a TTC graduate apply?
+> - How does a TTC graduate apply to IM Japan? Its delegate said in July 2026 that it wants over 200 people a year (Skills and training guide, The tests that count).
 > - Has anyone gone to Japan under the Onodera User Run MoU, where is its training held, and how does a worker apply?
 
 ### Who pays what on TITP
@@ -686,7 +695,7 @@ Under the Ministry's agreement with IM Japan (the International Manpower Develop
    That call was for one woman aged 18 to 35 with SSC, JLPT N4 or JFT-Basic and experience in the work, on a three-year contract at 8 hours a day and JPY 1,76,244 a month in all (about Tk 1,36,000). The company gives a room and both air fares; food, gas and electricity are yours [WN0001]. Applications closed on 10 September 2026 [WN0001]. You apply at brms.boesl.gov.bd, pay BOESL Tk 56,350 by pay order and file your own visa application at VFS [WN0002].
 
 > **Need to know**
-> - What did BOESL's September 2026 caregiver intern call require, what does BOESL charge, and how does a candidate apply?
+> - Is BOESL calling for more women caregivers for Japan after September 2026, and how many?
 
 ### Step 2: Selection, contract and training plan
 
@@ -903,6 +912,8 @@ Your wages go into a bank account, and your employer or support organisation hel
 #### The residence card itself
 
 A new card design started in June 2026, and you can now get a single card combining it with your My Number card (Japan's ID number card) [E0041]. If you lose it, go to the nearest regional immigration bureau quickly [E0295].
+
+**Is a card real?** Forged cards now carry real numbers [EV0029]. ISA has a free app that reads the chip, so you can compare the chip with what is printed [EV0025]. It needs Android 12 or iOS 16 or newer [EV0028]. Since 14 November 2025 the app also checks if the number has lapsed [EV0026]. The same check is at [lapse-immi.moj.go.jp](https://lapse-immi.moj.go.jp/html/top.html) [EV0027], but that page refused to open from Bangladesh on 17 December 2026. A real card is given to you when you land [V0188] or by the immigration office, never by a broker.
 
 ### What can get you jailed or deported
 
@@ -1431,13 +1442,13 @@ You choose a school in Japan; the school applies to the Immigration Services Age
 
 ### Step 1: Choose a school and check it
 
-1. **Check the school is allowed to take students.** Schools on the Ministry of Justice's notified list must also be certified by the Ministry of Education, Culture, Sports, Science and Technology (MEXT) by 31 March 2029 [V0116]. ISA rates schools, and a school that ISA has not rated as "appropriate" (*tekiseiko*, Class I or II) must send more papers with each COE application [V0105, V0112].
+1. **Check the school is allowed to take students.** Look for its name in ISA's list: [Japanese-Language Institutes](https://www.moj.go.jp/isa/content/001472824.pdf), a free PDF with each school's English name and prefecture. The list of 20 October 2026 has 822 schools [EV0034, EV0035]. If the school isn't there, ask it why before you pay. Schools on the Ministry of Justice's notified list must also be certified by the Ministry of Education, Culture, Sports, Science and Technology (MEXT) by 31 March 2029 [V0116]. ISA rates schools, and a school that ISA has not rated as "appropriate" (*tekiseiko*, Class I or II) must send more papers with each COE application [V0105, V0112].
 2. **Know what a bad school looks like.** In 2023 ISA barred a Sendai language school from taking new students for five years after it made students sign pledges to pay about 1 to 3 million yen if they switched to a work visa without its permission, and reportedly told students changing status it could not issue their papers [V0144, V0145, V0146].
 
 To sit a university or school entrance exam in Japan before enrolling, apply for a temporary visitor visa with the exam admission ticket [V0193]. The Embassy of Japan has offered free education counselling at the embassy and at the office of JUAAB (Japan Universities Alumni Association in Bangladesh), 26 Indira Road, Farmgate [V0132].
 
 > **Need to know**
-> - Where can a Bangladeshi check online whether a school is on ISA's notified list, its rating, and MEXT certification?
+> - Where can a Bangladeshi see a school's rating, and look up its MEXT certification in English?
 > - Does the embassy or JUAAB still give free education counselling in 2026? [V0132]
 
 ### Step 2: Learn Japanese and prove it
@@ -1467,11 +1478,16 @@ Documents in Bengali or English need a Japanese translation attached [V0101]. Th
 2. **Wait 1 to 3 months** (ISA's standard) [V0198].
 3. **Receive the COE by email** or on paper from the school; a printed copy or the email is accepted for the visa [V0051].
 
-A COE does not guarantee the visa [V0050]. If ISA has refused you a COE or residence permission before, the new application must explain and remove the reason [V0114].
+A COE does not guarantee the visa [V0050]. Hamid Azad, a Bangladeshi in Sendai (Japan Bangladesh Vlog, February 2025), tells what comes next:
+
+- Most schools give 7 to 10 days to pay the tuition after the COE, so talk to the bank before it comes [EV0036]. The COE is good for three months from the date printed on it, for landing in Japan [EV0046, EV0037]. The visa took some people 7 to 25 days, and many a month to a month and a half [EV0042]. So pay and book VFS at once.
+- The embassy phones the bank to ask if the money is really in the account [EV0038]. A false statement ends there.
+- One student with a good bank statement but no language certificate was refused without a question [EV0039].
+
+If ISA has refused you a COE or residence permission before, the new application must explain and remove the reason [V0114].
 
 > **Need to know**
 > - What share of Bangladeshi COE applications to language schools did ISA refuse in 2025 and 2026, and for what main reasons?
-> - How long is a student COE valid for entering Japan?
 
 ### Step 5: Pay the school through a Bangladeshi bank
 
@@ -1499,11 +1515,12 @@ ISA sets the period of stay for each student, up to 4 years and 3 months [V0199]
 
 You may not work on student status unless you hold "permission to engage in activity other than that permitted" (*shikakugai katsudo kyoka*) [V0194, V0084].
 
-- **Hours:** up to 28 hours a week, and up to 8 hours a day during the school's long holidays [V0089].
+- **Hours:** up to 28 hours a week, and up to 8 hours a day during the school's long holidays [V0089]. All your jobs count together: with 15 hours in one shop, only 13 are left for another [EV0030]. Any seven days in a row must stay within 28, whichever day you start counting (チサータチャンネル, a Japanese channel for employers, November 2020) [EV0031].
 - **How to get it:** the application form only, at the airport on arrival or at the immigration office for your address, weekdays 9:00 to 12:00 and 13:00 to 16:00; no fee; 2 weeks to 2 months; no appeal if refused [V0090, V0192, V0085, V0200, V0087].
 - **Never in the adult entertainment trade:** work in bars, clubs and other businesses under the adult entertainment law (*fuzoku*) cannot be permitted [V0086].
 - **Delivery and freelance work:** if your hours can't be checked objectively, you need an individual permission [V0091].
 - **Work must not get in the way of study** [V0088].
+- **Cash in hand is no way round it.** Sharif, a Bangladeshi student in Tokyo (vanish man sharif, April 2025), thinks 80 to 90% of students take cash jobs, and says himself that it isn't legal [EV0033, EV0032]. Hours above 28 break the rule however they are paid, with the punishment below.
 
 **How you get caught.** Every three months your school checks whether you have permission, where you work, what you do and how many hours; ISA uses employers' reports of foreign staff to find students working in several places and tells the school [V0106, V0108]. The school must report a student who keeps breaking the rules, and any student who says an employer forces them to work more than 28 hours a week; ISA investigates and reflects the findings in its residence screening [V0107]. The school also reports any student whose monthly attendance falls below 50%, together with the name of their part-time employer, and any student who drops out [V0118, V0117].
 

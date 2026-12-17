@@ -1,0 +1,463 @@
+
+	<!DOCTYPE html>
+	<html>
+		<head>
+			<title>eViza | Ministerul Afacerilor Externe</title>
+			<link rel="stylesheet" type="text/css" href="css/styleSiteMAE_2.11.158.0_3.css">
+			<link rel="stylesheet" type="text/css" href="css/flexslider.css" media="screen" />
+			<link rel="stylesheet" type="text/css" href="kendo/kendo.common.min.css">
+			<link rel="stylesheet" type="text/css" href="kendo/kendo.bootstrap.min.css">
+			<link rel="stylesheet" type="text/css" href="css/ng-grid.min.css">
+			
+			<link rel="SHORTCUT ICON" href="media/1513/favicon-evisa.ico"/>
+			
+			<script type="text/javascript" src="scripts/jquery-1.10.2.min.js"></script>
+			<script type="text/javascript" src="scripts/jquery.flexslider-min.js"></script>
+			<script type="text/javascript" src="scripts/jquery.easing.1.3.min.js"></script>
+			
+			<!-- dupa jquery dar inainte de kendo -->
+			<!--[if lt IE 10]>
+			<script type="text/javascript" src="scripts/jquery.iecors.js"> </script>
+			<![endif]-->			
+			
+			<script type="text/javascript" src="scripts/homeLanguageScript_2.11.158.0.js"> </script>
+			<script type="text/javascript" src="scripts/angular.js"> </script>
+			<script type="text/javascript" src="scripts/ng-grid-2.0.7.min.js"> </script>
+			<script type="text/javascript" src="scripts/kendo.core.min.js"> </script>
+			<script type="text/javascript" src="scripts/kendo.data.min.js"> </script>
+			<script type="text/javascript" src="scripts/kendo.popup.min.js"> </script>
+			<script type="text/javascript" src="scripts/kendo.list.min.js"> </script>
+			<script type="text/javascript" src="scripts/kendo.combobox.min.js"> </script>
+			<script type="text/javascript" src="scripts/kendo.aspnetmvc.min.js"> </script>
+			<script type="text/javascript" src="scripts/kendo.panelbar.min.js"> </script>
+			<script type="text/javascript" src="scripts/kendo.window.min.js"> </script>
+			
+			
+			<!-- Modernizr -->
+  			<script type="text/javascript" src="scripts/modernizr.js"></script>
+			
+			<script type="text/javascript" >
+				var cultureParameter = "lang=" + getCurrentCulture();
+			</script>
+			
+			<!-- NOTA -->
+			
+			<script type="text/javascript">
+				$(document).ready(function () {									
+					
+					loadScripts([
+								 "scripts/kendo.panelbar.min.js"
+								], function() { initialize(); });
+					
+					 $(window).load(function(){
+						  $('.flexslider').flexslider({
+							animation: "fade",
+							pauseOnHover: true,
+							pauseOnAction: false,
+							slideshowSpeed: 4000,
+							animationSpeed: 1000
+						  });
+						});
+					findAndUpdateLinks('');
+				});
+				function loadScripts(array, callback) {
+					var loader = function(src, handler) {
+						var script = document.createElement("script");
+						script.src = src;
+						script.onload = script.onreadystatechange = function() {
+							script.onreadystatechange = script.onload = null;
+							handler();
+						}
+						
+						var head = document.getElementsByTagName("head")[0];
+						head.appendChild(script);
+					};
+					
+					(function() {
+						if(array.length != 0) {
+							loader(array.shift(), arguments.callee);
+						}else {
+							callback && callback();
+						}
+					})();						
+				}
+			</script>
+		
+			
+			
+	
+			
+			
+		</head>
+		<body>
+		<div class="wrapper">
+			<!--<div class="contact">
+				<a class="link" href="Contact">Contact </a></div>	-->
+			<div class="flags">
+				<a href="#" onclick="changeLanguage('en', '')"><img src="media/1017/en.png" width="16" alt="Engleza" border="0" align="left"/></a>
+				<a href="#" onclick="changeLanguage('ro', '')"><img src="media/1022/ro.png" width="16" alt="Romana" border="0" align="left"/></a>								
+			</div>
+		</div>
+		<header id="top_area">		
+			<div class="wrapper">
+				<a class="logolink" href='https://eviza.mae.ro/'>
+				<div class="logo_mae">
+					<div class="rmae">Ministry of Foreign Affairs</div>
+				</div>
+				</a>
+				<a class="logolink" href="home"><div class="logo_eviza">E-VISA - Apply for a Visa Online</div></a>
+			</div>
+		</header>
+		<!--<div class="wrapper">
+			<div  style="display: block; position: relative; top: 20px;">
+				<div  style="border-radius: 5px; border: 2px solid #c9d0d6;
+ 						float: left; width: 100%; width: 980px; color:red; align-items: center;
+						padding: 5px 5px 5px 5px;">
+						<strong>Between July 8th and July 22th, the new headquarters of the Embassy of Romania in New Delhi shall be undergoing setup and maintenance works. During this period of time no activities can be conducted at the Embassy's service desk and all consular services shall be temporarily suspended, with this to include the receiving of visa applications.</strong>
+					</div>		
+			</div>
+	    </div>-->
+		<div class="page_content" style="padding-top: 10px;">
+			<div style="border-radius: 5px;background:orange; color:blue; font-size:14px; padding:10px; margin-bottom:20px; width:960px; text-align: center; margin-left:auto; margin-right: auto;">
+				<div>
+					<div>
+						<div>
+							<div>
+								<span style="font-size:large !important">NEW!!!</span>
+								<span>
+									Registration procedures at the borders for non-EU nationals – Entry Exit. Click <a class="link" href="EES">here</a> for more details.
+								</span>
+								<span style="font-size:large !important">   !!!</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			
+			<div class="wrapper">				
+				
+	
+	<div class="spage-bg">
+		<div class="mainLinks minimum_height">
+			<center><h2>Check visa sticker</h2></center>
+			<div class="select-box-visa">
+				<div id="checkVisaSticker_mae">
+					<label>Sticker number<span style="color:#ff0000">*</span></label>
+					<div id="dvNrColant" class="input-box">
+  						<span class="prefix">ROU</span>
+  						<input type="text" class="partial-text" id="nrColant"/>
+					</div>
+					<div id="dvValidareNrColant" style="display: none; color:#ff0000;">
+						The 'Sticker number' field contains exactly 9 digits.
+					</div>
+					
+					<label>Passport number<span style="color:#ff0000">*</span></label>
+					<input type = "text" id="nrPasaport"/>
+					<div id="dvValidareNrPasaport" style="display: none; color:#ff0000;">
+						The field 'Passport number' can contain a maximum of 9 alphanumeric characters, only Latin letters (a-zA-z) and numbers (0-9).
+					</div>
+					<br>
+					<input id="verifica" type="button" value="Check your visa sticker" onclick="verifica()"/>
+					<br /><br />
+					
+					<div id="message" style="display: none; text-align: center; font-size: 16px;"><br />
+						Please enter all fields.
+					</div>
+					<div id="error" style="display: none; text-align: center; font-size: 16px;"><br />
+						The service is currently unavailable!
+					</div>
+							
+					<div id="raspNegativ" style="display: none; text-align: center; font-size: 16px;"><br />
+						There are no results for your query.<br /><br />
+						<a href="http://eviza.mae.ro/ConditionsOfEntry"><b>Please note: you must fulfill the entry conditions to the Romanian teritorry.</b></a>
+					</div>
+					<div id="raspPozitiv" style="display: none; text-align: center; font-size: 16px;"><br />
+						<img src="/media/2064/confirm24.png" style="width:10%; height:10%;"/><br /><br />
+						<a href="http://eviza.mae.ro/ConditionsOfEntry"><b>Please note: you must fulfill the entry conditions to the Romanian teritorry.</b></a>
+					</div>
+				</div>	
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript">	
+		function initialize() {
+		}
+		
+		function verifica()
+		{
+			jQuery.support.cors = true;
+			$.support.cors = true;
+			
+			currentUrl="/";
+			
+			numarColant = document.getElementById("nrColant").value;
+			numarPasaport = document.getElementById("nrPasaport").value;
+			
+			$("#error").hide();
+			$("#raspPozitiv").hide();
+			$("#raspNegativ").hide();
+			$("#dvValidareNrColant").hide();
+			$("#dvValidareNrPasaport").hide();
+			
+			var isValid = true;
+			
+			
+			if(numarColant=='' || numarPasaport==''){
+				$("#message").show();				
+				isValid = false;
+			}				
+			else
+				$("#message").hide();
+			
+			if(!valideazaCampuri(numarColant, numarPasaport))
+				isValid = false;
+			
+			if(!isValid)
+				return;
+
+
+			var Url = currentUrl + "Services/DocumenteNecesareVizaService.svc/VizaExistenta?numarColant=ROU"+ numarColant + "&numarPasaport="+ numarPasaport;
+			
+			$.ajax({
+        		type: "GET", 
+        		url: Url, 
+				async:true,
+				contentType: 'application/json; charset=utf-8',
+				cache:false,
+				success: function(data) {
+					if(data.AreErori == true){
+						$("#raspPozitiv").hide();
+						$("#raspNegativ").hide();
+						$("#error").show();
+					}
+					else{
+						if(data.ExistaViza == true){
+							$("#raspPozitiv").show();
+							$("#raspNegativ").hide();
+						}
+						else{
+							$("#raspNegativ").show();
+							$("#raspPozitiv").hide();
+						}
+					}	
+				}
+			});			
+		}
+		
+		function valideazaCampuri(numarColant, numarPasaport){
+			const regExpNrColant = /^[0-9]{9}$/;
+			const regExpNrPasaport = /^[0-9a-zA-Z]{0,9}$/;
+			var isValid = true;
+			
+			if (!numarColant.match(regExpNrColant) && numarColant != ''){
+				isValid = false;
+				$("#dvValidareNrColant").show();
+				document.getElementById("dvNrColant").style.marginBottom = "0px";
+			}
+			else{
+				document.getElementById("dvNrColant").style.marginBottom = "20px";
+			}
+				
+			if (!numarPasaport.match(regExpNrPasaport)){
+				isValid = false;
+				$("#dvValidareNrPasaport").show();
+				document.getElementById("nrPasaport").style.marginBottom = "0px";
+			}
+			else{
+				document.getElementById("nrPasaport").style.marginBottom = "20px";
+			}
+			
+			return isValid;
+		}
+		
+	</script>
+
+	<div class="fix-sidebar">
+		<a class="link headerlink" href="Info">Useful links</a>
+		<div class="permanentLinks">
+				
+			<div class="infoLink">
+				<a class = "link" href="QASchengen">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					<b>Q&A - Schengen</b></a>
+		</div>
+	
+			<div class="infoLink">
+				<a class = "link" href="Latest">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Latest Information of Interest</a>
+		</div>
+				<div class="infoLink">
+				<a class = "link" href="Decisions">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Commission implementing decisions establishing harmonised lists of supporting documents</a>
+		</div>
+			
+			    <div class="infoLink">
+                <a class = "link" href="Intelegeridereprezentare">
+                    <img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+	                Representation Arrangements<Br></Br></a>
+	    </div>
+			
+				<div class="infoLink">
+						<div class="infoLink">
+				<a class = "link" href="Ucraina">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Information of interest for Ukrainian citizens / Важлива інформація для громадян України</a>
+		</div>
+				<div class="infoLink">
+						<div class="infoLink">
+				<a class = "link" href="British">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Information of interest to British nationals, starting with January 1<sup>st</sup>2021</a>
+		</div>
+				<div class="infoLink">
+					<a class = "link" href="Brexit">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Information of interest to British nationals and their respective family members, who are covered by the Withdrawal Agreement, starting with January 1<sup>st</sup> 2021</a>
+		</div>
+				<a class = "link" href="COVID19">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					COVID-19 – Information to the attention of third-state nationals and stateless persons who are required to hold an entry visa for Romania
+<br>
+- LATEST UPDATE on March 11<sup>th</sup> 2022 -</a>
+		</div>
+			
+			<!--<div class="infoLink">
+				<a class = "link" href="Euro2020">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					General Information on Romania’s Visa Regulations in Preparation for UEFA EURO 2020</a>
+		</div>-->
+
+			
+
+			<div class="infoLink">
+				<a class="link" href="DataProtection">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Personal data protection</a>	
+			</div>
+			<div class="anViza">
+				<a class = "link" href="NeedVisa">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Do you need a visa?</a>
+			</div>				
+			<div class="infoLink">
+				<a class="link" href="VisaDetails">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					<b>Calculation of the right of stay</b></a>
+			</div>
+			<div class="infoLink">
+				<a class="link" href="ConditionsOfEntry">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					<b>Entry conditions</b></a>
+			</div>
+			<div class="infoLink">
+				<a class="link" href="EES">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					<b>Information campaign European Entry/Exit System (EES)</b></a>
+			</div>
+			<div class="infoLink">
+				<a class="link" href="ShortStayVisa">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					<B>Countries the nationals of which are required to be in possession of a visa when crossing the external borders of the Member States</B></a>
+			</div>
+			<div class="infoLink">
+				<a class="link" href="LongStayVisa">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Countries the nationals of which are exempt from the requirement to be in possession of a visa when crossing the external borders of the member states for stays of no more than 90 days in any 180-day period</a>
+			</div>
+					<div class="infoLink">
+				<a class="link" href="PassDiplomatic">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					The regime applicable to the holders of diplomatic, service/official and special passports</a>
+			</div>
+			<div class="infoLink">
+				<a class="link" href="TypeOfVisa">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Types of visas and the purpose of your trip</a>
+			</div>			
+			<div class="infoLink">
+				<a class="link" href="SupportingDocuments">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Supporting documents required in order to lodge a visa application</a>
+			</div>
+			<div class="infoLink">
+				<a class="link" href="VisaFees">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Visa fees</a>
+			</div>
+			<div class="infoLink">
+				<a class="link" href="HowTo">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					How to apply</a>
+			</div>
+			<div class="infoLink">
+				<a class="link" href="Legislation">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Relevant legislation</a>
+			</div>
+			
+			<div class="infoLink">
+				<a href="#" onClick="javascript:redirectToAppPage('');">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Apply for a visa</a>
+			</div>
+			<div class="infoLink">
+				<a class = "link" href="SpecificRules">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Specific Rules Relating to Visa Applicants who are Family Members of EU, EEA or Swiss Citizens</a>
+			</div>
+			<div class="infoLink">					
+				<a href='http://www.mae.ro/en/node/10251' target="_blank">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					Studying in Romania</a>
+			</div>
+					<!--<div class="infoLink">
+				<a class = "link" href="FAQ">
+					<img src="media/1090/links_arrow.png" style="padding-right:4px;" alt="" border="0">
+					F.A.Q.</a>-->
+			</div>
+		</div>
+	</div>
+	
+	
+
+
+				<div class="white-bg">
+    	<div class="white-band"></div>
+		<div class="paddings">
+				<center>
+					<a><img src="media/1060/ue_logo2.png" alt="" width="120" style="margin:0 20px;" border="0"></a>
+					<a><img src="media/1525/gov_logo2.png" alt="" width="120" style="margin:0 20px;" border="0"></a>
+					<a><img src="media/1063/logo_podca.png" width="120" alt="" style="margin:0 20px;" border="0"></a>
+					<a><img src="media/1005/istruct_logo.png" alt="" width="120" style="margin:0 20px;" border="0"></a>
+				</center>
+				<p class="disclaimer">For detailed information about other programs financed by the European Union, please visit <a href="http://www.fonduri-ue.ro/" target="_blank">www.fonduri-ue.ro</a></p>
+				<p class="disclaimer">This material does not represent the official position of the European Union or the Romanian Government
+				</p>
+		</div>
+		</div>	
+			</div>
+		</div>
+		
+		<footer>
+			<div class="wrapper">
+				<nav>
+					<li><a class="link" href="AboutWebsite">About the website</a><span>|</span></li>
+					<li><a class="link" href="Info">Useful links</a><span>|</span></li>					
+					<li><a href='http://www.mae.ro/en/romanian-missions' target="_blank">Diplomatic missions of Romania</a></li>
+					
+				</nav>
+				<p class="copy">&copy; Copyright 2014-<script type="text/javascript">document.write(new Date().getFullYear())</script> MAE. All rights reserved.</p>
+			</div>
+		</footer>
+				
+</body>
+</html>
+	
+	
+
+		
+	
+

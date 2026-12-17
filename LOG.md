@@ -23,10 +23,52 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Why:** answers ended sentences with "(YouTube video)" and never said who was speaking; a person who could hear it himself had no way to.
 - **Done:** the guide text the AI reads now marks a video sentence with who speaks, "(video IQ0088, news)", with the fact's id only if that video may be sent. The AI says who in the sentence; code strips any mark, fact id or YouTube link it writes. Each time it opens sections, code hands it up to three videos close to the person's case; it may pick one, and code writes the link at the fact's second, above the source line.
 - **Never sent:** a seller's or agency's video, another video of a seller's channel, one that went well for the man, one marked "held back" in our lists, one worth under 4, one with no time, one whose speaker nobody noted. "Went well" was added after a test: under "don't pay" the bot put a man happy with the same kind of visa.
-- **Where:** `navigator-bot/` (`src/ai/video-line.ts`, `src/kb/videos.ts`), `tools/build_videos.py`, which builds `global/videos.csv` (890 videos, 75 with no speaker named): run it after adding videos. Answers of main and the branch: `passes/2026-12-17-who-said-it/samples.md`.
+- **Where:** `navigator-bot/` (`src/ai/video-line.ts`, `src/kb/videos.ts`), `tools/build_videos.py`, which builds `global/videos.csv` (1015 videos, 75 with no speaker named): run it after adding videos. Answers of main and the branch: `passes/2026-12-17-who-said-it/samples.md`.
 - **Checked by:** all bot tests and the guide check. 40 answers read by the agent that built it, not by a fresh checker or a person. Who sells was taken from our lists, not listened to again.
 - **Tried and dropped:** only telling the AI it may offer a video: 0 of 26 answers did.
-- **Open:** it offers few, and not the same each time. "(খবর অনুযায়ী)" is still common, as the guides seldom name the paper. Nothing is live: Abrar reads the samples first.
+- **Open:** it offers few, and not the same each time. "(খবর অনুযায়ী)" is still common, as the guides seldom name the paper. Nothing is live: Abrar reads the samples first. They were made before #46 and #47, which add delivery riders by country and scrap.
+
+## 2026-12-18 · The money before, the family during, and coming home after · agent for Abrar
+
+- **Why:** our guides told the rules of loans and the list of help, but not how people pay for the journey, who holds the money at home, or what happens to savings after the return.
+- **Done:** 40 videos transcribed, 34 cited; 11 Prothom Alo stories of returnees that the archive's filter had missed; BIGD's test of BRAC's help (8,370 returnees), a World Bank survey of 5,000 returnees, and news up to December 2026.
+  - New guide `global/coming-home/`: how long to stay, the year before the flight, what people did with their savings and what they lost, running a business from abroad, not going at all, a second time, who got which help, coming home with nothing.
+  - Money: "Paying for the journey" (which money first, the guarantor, land against money, a missed instalment), "Who holds the money at home", "False money apps", "If the family's bKash or Nagad is stopped".
+  - Services: "Living apart", "If he is losing his pay to betting", what a PKB loan should really cost, false guarantor papers, the cheaper loans for returnees.
+  - Out of date before: the pension (30% as one sum at 60 since May 2025; the nominee paid until 80 since September 2026).
+- **Where:** `global/coming-home`, `global/money`, `global/services`; pointers in `global/faq` and `global/departure`; the lists in `README.md`, `KB-STRUCTURE.md`, `CLAUDE.md`; the guide's Bangla name in `navigator-bot/src/ai/source-line.ts`. Facts HM. `passes/2026-12-17-jobs-study/roads/home/`.
+- **Checked by:** build, `kb:check`, every quote against its saved file, minutes against YouTube's captions for 12 videos. A fresh checker found 24 faults, all dealt with the same day: a wrong comparison (60 against 12), missing laws (land against money, land in a relative's name, online betting), a quotation that wasn't hers, conclusions stronger than the stories. No lawyer has read the land parts.
+- **Tried and dropped:** "ten business ideas" presenters; two videos whose title alone says that a man gave up going abroad.
+- **Open:** a lawyer's word on sections 95 and 95A and on land in a relative's name; whether people registered with RAISE are still paid; the changed pension rule in writing; a moneylender's rate in 2026; what PKB does after missed instalments.
+
+## 2026-12-18 · What the work really is and what is left each month; delivery riders by country · agent for Abrar
+
+- **Why:** people ask what the body does all day, where they sleep, and what is really left. The jobs guide told prices and offers, not this. A delivery rider who asked the bot got only Qatar.
+- **Done:** 61 videos read in full, 49 cited, with three studies (Equidem on riders, Nepal's cost survey of 2023, Vital Signs on heat) and three news pages.
+  - Jobs guide, new: "What is left at the end of the month" (seven men's months in one table, what Nepalis and Indians pay, rooms and food, what worked when pay stopped); a working day for building, herding, restaurants, guards, cleaning in Kuwait and Qatar, a welder, a house driver; "Delivery riders: which countries, and what it costs" with counts by month, and "Riding for a food app"; "Scrap, recycling and rubbish".
+  - UAE: no rider cleared in November or the first half of December 2026, after 323 in September. Serbia: 175 in half of December. Scrap: 72 people in all of 2026.
+  - Serbia: since 27 June 2026 a throttle e-bike is a moped (licence, registration, insurance, helmet). Nepal's 4.1 months for Saudi Arabia against Bangladesh's 19.7.
+  - Country guides corrected: Qatar (rooms, guards), Kuwait (new cleaners still on KD 75 in November 2025; Captech paid once through the Embassy, deported after a strike), UAE (guards, labourer, rider costs in 2026), Saudi Arabia (food with a company room, what each nation pays for a visa), Oman (a wage case won, with dates and fee), Singapore, Malaysia; pointers in Maldives and Other destinations.
+- **Where:** `global/jobs` (facts WK; `count_clearances.py` now counts riders and scrap), the guides above, `passes/2026-12-17-jobs-study/roads/work-money/` (`findings.md`, `videos.csv`, `answered.csv`, transcripts).
+- **Checked by:** build, `kb:check`, every WK quote against the saved files, minutes against YouTube's captions for six videos. A fresh checker found 21 points (`check.md`); all fixed, and `findings.md` says where our wording differs. Main's `global/jobs` merged in.
+- **Tried and dropped:** presenters who read a script; a video that says Maldives resorts pay workers up to Tk 5 lakh; income claims of Tk 2 lakh for riders.
+- **Limits:** one man's month is not an average, and men who are doing well film more. The Bangladesh and Nepal cost surveys cover different years.
+- **Open:** a full payslip for 2026; a Bangladeshi rider in the Maldives; how many sent to Serbia for delivery really deliver; why the UAE stopped clearing riders.
+
+---
+
+## 2026-12-18 · Checking papers and booking for Italy, Japan, the UK and seven more, from how-to videos · agent for Abrar
+
+- **Why:** the guides said what to check, but not which button to press. Two payment and login rules had also changed.
+- **Done:** 35 videos (2020 to December 2026) transcribed, 31 cited, checked against the official sites. 164 facts (EV).
+  - Italy: seeing the nulla osta in the employer's own ALI account, word by word; the post-office kit; the permit's status; booking the Questura; a missed or late fingerprint date. SPID needs an Italian identity card, not the permesso.
+  - Japan: bKash and Nagad no longer pay for the tests (Prometric, 17 September 2026); the care test is two tests; a COE lasts three months from its date; the waiting line; ISA's list of 822 schools; the residence card app; a false Japan visa.
+  - UK: checking an offer, a CAS and a CoS; Buckinghamshire New University lost its student licence on 3 December 2026.
+  - Romania: the free check of a visa sticker, and what is known about the permit. Shorter: Greece, Kyrgyzstan, Brunei, Portugal.
+- **Where:** `countries/italy`, `japan`, `united-kingdom`, `greece`, `kyrgyzstan`, `brunei`, `global/other-destinations`; `passes/2026-12-17-jobs-study/roads/portals-europe/` (`findings.md`, `videos.csv`, `answered.csv`: 1 question answered, 8 half, 6 not).
+- **Checked by:** build, quotes against the saved files, minutes against YouTube's captions where there are any. A fresh checker found 20 problems (`check.md`), all dealt with. `kb:check` passes.
+- **Tried and dropped:** nothing new for Germany and Cambodia in the videos that could be opened. YouTube refused five videos.
+- **Open:** the transcription account ran out of credit on 17 December (OpenRouter 402), so the pictures of some videos are unread. No video shows a forged nulla osta's mistakes or the price of a VFS date in Dhaka.
 
 ## 2026-12-18 · Who said it: a guest is no longer mistaken for the channel's owner · agent for Abrar
 

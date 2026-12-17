@@ -193,6 +193,8 @@ The only cash pay guaranteed is the basic wage, at least QR 1,000 (about Tk 34,0
 - Women housemaids: QR 1,000 to 1,200, with food and housing (2025) [W0040].
 - Audited World Cup sites (2022), the best case: average gross pay of QR 2,063 (about Tk 70,000) a month, overtime included [QD0011].
 - Jobs on BMET's posted Qatar letters (2024-25): helpers QR 1,000, cleaners QR 1,000 to 1,400, drivers QR 2,000, welders QR 1,980 to 2,100, housemaids QR 1,100 to 1,500 (Work visa: company worker, Step 1, item 3) [QL0004, QL0006, QL0008, QL0009].
+- Security guards, on video: QR 1,600 basic for a fixed 12 hours with no overtime pay and one day off a month, sitting inside with air conditioning [WK0015]; where overtime is paid, guards pass QR 2,000, he says [WK0016] (Shakil, at a villa compound, March 2025) [WK0006, WK0007, WK0008]. A Nepali guard got QR 1,800 with food inside it, and kept about QR 1,500, but in his second month his 8 hours became 12 and his weekly day off stopped; he was told the extra would be paid, but not how much [WK0014] (Samar007 Vlogs, July 2024) [WK0009, WK0011, WK0010].
+- A Nepali cleaner on the Doha metro: QR 1,200 basic plus two hours' overtime a day, with food, transport and laundry given, 12 hours in all with two hours' break, and four days off a month [WK0017, WK0018] (Gulf2Europe Consultantcy, May 2023) [WK0012, WK0013].
 
 Overtime hours are often "forgotten" in pay, or part of the pay is given in cash outside the bank transfer [QD0014, QD0013]. The employer may not deduct for housing, may take at most 10% of the wage for a loan, and all deductions together may not pass 50% (Work visa: company worker, Pay and deductions) [L0087, L0021].
 
@@ -201,10 +203,10 @@ Overtime hours are often "forgotten" in pay, or part of the pay is given in cash
 > - How many overtime hours a month do most Bangladeshi workers get?
 
 **How workers live**
-The employer either houses and feeds you or pays a QR 500 housing and a QR 300 food allowance on top of the basic wage; a worker in a labour camp with meals gets QR 1,000 unless he earns overtime [L0211, L0074]. The legal minimum for shared rooms (space per bed, bedding, lockers, air conditioning, bathrooms per worker) is in Work visa: company worker (see Housing, food and health care), and the summer midday work ban in the same section (see Hours, rest and leave). How crowded Bangladeshis' rooms really are, what food costs and what a working day looks like from the camp are not yet described here.
+The employer either houses and feeds you or pays a QR 500 housing and a QR 300 food allowance on top of the basic wage; a worker in a labour camp with meals gets QR 1,000 unless he earns overtime [L0211, L0074]. The legal minimum for shared rooms (space per bed, bedding, lockers, air conditioning, bathrooms per worker) is in Work visa: company worker (see Housing, food and health care), and the summer midday work ban in the same section (see Hours, rest and leave). Two camps in the Industrial Area (Sanaiya), seen on video: in May 2025 Russell (Panda Mystery Lab) found one room with two bunk beds for four men and the next with three for six, with the kitchen and toilets down the passage [WK0001, WK0002, WK0003]; in September 2026 every room in Sunil Sharma's camp had four men, its own bathroom, a fridge and air conditioning [WK0004, WK0005]. Working days, job by job: see "What is left at the end of the month" and each job in the Jobs abroad guide.
 
 > **Need to know**
-> - How many men share a room in a typical labour camp in 2026?
+> - How many men share a room in most labour camps in 2026? Two camps on video had four to six.
 > - What does food cost a worker who gets the QR 300 allowance instead of meals?
 > - What time do the buses leave for work?
 

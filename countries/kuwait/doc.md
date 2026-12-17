@@ -156,6 +156,13 @@ The Embassy's minimum monthly salaries for new visas from 1 August 2025, for an 
 
 Workers already in Kuwait are not covered, and employers may pay more [B0187, M0014]. Before this, most Bangladeshis worked for cleaning companies at KD 75 a month [N0068]. On that pay about 90% of Bangladeshis on such visas took illegal part-time work after their shift, which gets some sent home (see What can get you jailed or deported) [N0072, N0074].
 
+What men told video makers there:
+
+- **Cleaner, new, government contract:** he paid Tk 8 lakh and came for KD 75, about Tk 30,000. The KD 90 rule was made but not applied yet, it was said, and he doesn't think three years will bring his money back; four, it was said [WK0026] (Monir Mirza Eid, November 2025) [WK0001, WK0002, WK0003, WK0004].
+- **Office cleaner, there since 2024:** KD 98 for 10 hours a day; about Tk 30,000 is left after food. He has asked for 16 hours ever since and can't get it under his contract; some companies give it, he says [WK0028]. He sat 10 to 15 days without work at first [WK0027] (NK Ismail Vlogs, November 2026) [WK0005, WK0006, WK0007].
+- **Restaurant helper, six months there:** KD 140 and food, for 12 to 13 hours with no day off, and leave only for serious illness [WK0029]. A cook who knows everything gets KD 350 to 400 for 11 hours (Monir Mirza Eid, November 2024) [WK0009, WK0023, WK0008, WK0010, WK0011, WK0012].
+- **Welder, seven months there:** KD 180 and KD 25 for food, for 8 hours, always on time; he paid about Tk 7 lakh, and sat three or four months before the company began training him (BD Jahangir Vlog, September 2026) [WK0014, WK0015, WK0016, WK0013, WK0017].
+
 > **Need to know**
 > - What does a KD 90 government-contract cleaner take home in 2026 after food, and do companies give food or a food allowance?
 
@@ -302,8 +309,8 @@ Carry food money for three months, about KD 90: that is what the food in our sum
 
 > **Need to know**
 > - What on the visa shows a government contract?
-> - What do cooks and shop workers really earn, and for what hours?
-> - Are cleaners who came after August 2025 really paid KD 90?
+> - What do shop workers really earn, and for what hours?
+> - Are cleaners paid KD 90 by now? One who came about August 2025 was still on KD 75 that November (see What the job pays).
 > - Were workers paid while work was stopped in the 2026 war?
 
 ## Visas not open to Bangladeshis
@@ -610,6 +617,8 @@ You have two months from entry to finish the residence procedures below; otherwi
 #### If an agency or broker takes your money
 Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
 
+
+Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
 
 Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
 
@@ -1768,6 +1777,8 @@ The old deportation prison at Talha in Jleeb Al-Shuyoukh closed in 2024; detaine
 ### Before you are deported: wages and belongings
 
 Deportation can come before a wage case is settled: in July 2025, 127 Bangladeshis who gathered at Fintas police station to complain about five months' unpaid wages were deported without being allowed to collect their belongings [U0055, U0056, U0057]. Workers often go home without wages or end-of-service pay owed in a pending case [U0104].
+
+The same company, Captech, had paid up eight months before, when the men went to the Bangladesh Embassy instead: it called the owner in, in November 2024, and the late pay was paid, the Embassy told Channel 24 [WK0018]. In July 2025, unpaid since March and after asking the company again and again [WK0024], they went on strike without telling it [WK0019], and on the 27th went to Fintas police station themselves to complain [WK0025]. The police held them for the strike, which is against the law in Kuwait [WK0020]. Only then did the owner offer one month's pay at once and the rest in three parts. They refused and were sent to the deportation centre [WK0021]. The Embassy counts four unpaid months, the news five. So if you aren't paid: PAM and the Embassy the same day, no strike, and not the police as a group.
 
 **If you might be deported, in this order:**
 1. **File the wage complaint at PAM, not the police** (see If you aren't paid) [U0112, U0059].

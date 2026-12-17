@@ -1,0 +1,1807 @@
+              KILLER HEAT:
+THE IMPACT OF EXTREME TEMPERATURES AND CLIMATE
+     CHANGE ON MIGRANT WORKERS IN THE GULF
+                REPORT 3 / JUNE 2023
+
+
+
+
+                vitalsignsproject.org
+The Vital Signs Partnership is a group of organisations working together to campaign for better protection for low-paid migrant workers in the six
+countries of the Gulf Cooperation Council (GCC). The partnership includes the Center for Migrant Advocacy in the Philippines, the Law and Policy Forum
+for Social Justice in Nepal, Justice Project Pakistan, and the Refugee and Migratory Movements Research Unit in Bangladesh. Supporting organisations
+include Migrant-Rights.org, which documents migrant workers abuses within the GCC, and Migrant Forum Asia in the Philippines. The project is
+overseen by FairSquare Projects, a non-profit human rights organisation based in London.
+
+Design by www.NickPurserDesign.com / Cover artwork by Appupen. Instagram and Facebook: @appupen
+                                                            KILLER HEAT
+
+
+
+
+CONTENTS
+Executive Summary                                      4
+
+
+1.   About this report                                 10
+		   Methodology                                       10
+
+
+2.   How heat affects the human body                   12
+		   Cognitive impairment                              12
+		   Workplace accidents                               13
+		   Organ damage                                      14
+
+
+3.   How hot is the Gulf?                              18
+		   What the climate data shows                       20
+
+
+4.   Inadequate heat protection measures in the Gulf   25
+
+
+5.   (Lack of) data on impact of heat on workers       30
+
+
+6.   Conclusions and recommendations                   33
+                                                                                                                                KILLER HEAT
+
+
+
+
+                                                                                                                                     Artwork by Appupen
+
+
+
+
+EXECUTIVE SUMMARY
+This report is the third from the Vital Signs Partnership, a            impact of heat on migrant workers, and the available data on
+coalition of human rights organisations working to research             migrant worker deaths does not register any fatalities to heat
+the deaths of migrant workers in the Gulf states, and to                stress, nor record heat as a contributory factor in any deaths.
+promote enhanced protection for workers’ health. Our first
+report attempted to quantify and explain the deaths of low-             Anyone who has visited the Gulf states knows how hot the
+paid migrant workers in the six states of the Gulf Cooperative          region is. But for migrant workers exposed to this heat on a
+Council (GCC) and identified serious and systematic problems            daily basis, carrying out strenuous labour, it is punishing and
+in the manner in which deaths are investigated in the GCC. The          potentially deadly. Workers described the physical effects of
+second described the various barriers that prevent workers              heat in the Gulf in graphic terms to Vital Signs researchers.
+from accessing non-emergency healthcare in the region and               A man who worked on construction projects in the UAE said
+identified these as a factor in the exceptionally high-rate of          that the heat was so intense that sweat would leak from
+unexplained deaths of migrant workers.                                  his boots. For an electrician who was responsible for laying
+                                                                        underground cables in Saudi Arabia, the ferocity of the heat
+In this report, we explore how extreme temperatures and the             felt like an imminent threat to his life: “Ten minutes after the
+Gulf states’ abusive labour practices combine with devastating          bus dropped us off at the work site, I felt like life was exiting
+consequences for the health of migrant workers. We find that            my body,” he said. His co-workers would faint regularly as a
+long-term exposure to extreme heat leads to chronic health              consequence of the heat. Although he was considered good
+problems which require lifelong treatment. Despite the acute            at his job and was in line for a promotion, he chose to return
+risks to health, and the potential contributory role of heat in a       to India because the conditions in the Gulf were unbearable.
+variety of diseases and other negative health outcomes, data            Another worker in Saudi Arabia, who had to unload goods
+that is crucial to a better understanding of how to prevent             including bags of cement as part of his job at a hardware store,
+these problems is missing: there is almost no data on the               found the Gulf to be “three times as hot” as India.
+
+
+
+
+                                                                    4
+                                                                                                                                  KILLER HEAT
+
+
+
+
+Impact of extreme heat on the body                                       Chronic Kidney Disease
+According to the World Health Organisation (WHO), exposure               Global concern is growing regarding the development of kidney
+to excessive heat has wide-ranging physiological impacts for             injury and chronic kidney disease (CKD) - a fatal, progressive
+all humans, often exacerbating existing health conditions                loss of kidney function - in people who frequently perform
+and resulting in premature death and disability. Extended                physically demanding work in the heat. A recent review by
+periods of high day and night time temperatures create                   experts including Christopher Chapman and Hayden Hess has
+cumulative stress on the body, and can exacerbate the impact
+                                                                         suggested that CKD and/or acute kidney injury are present in
+of respiratory and cardiovascular diseases, diabetes and
+                                                                         15% of individuals who frequently work in hot environments,
+kidney disease. Rapid rises in heat gain due to exposure to
+                                                                         and the current scientific literature suggests that the frequency
+hotter than average conditions compromise the body’s ability
+                                                                         of occupational heat exposure may be related to the prevalence
+to regulate temperature and can result in what the WHO
+describes as “a cascade of illnesses”, including heat cramps,            of kidney injury and kidney disease. In Central America, an
+heat exhaustion, hyperthermia and heat stroke. Even minor                epidemic of CKDnt is occurring among manual labourers and
+differences in seasonal average temperatures are associated              may have killed more than 30,000 sugar cane harvesters.
+with increased illness and death. Heat simultaneously affects            The illness is also afflicting people in non-agricultural sectors,
+cognition. Epidemiologist Dr Barrak Alahmad comments that,               including construction, brick making, mining, and the fishing
+“there is emerging evidence that judgement is impaired during            industry. Hotspots of CKDnt have also emerged in India and
+exposure to extreme heat,” increasing the risk of occupational           Sri Lanka, and there is increasing concern of CKDnt affecting
+injuries, particularly in high-risk sectors such as construction.        workers in the United States, Chapman and Hess note.
+
+Heat can severely impact internal organs, with the heart and             Professor Vivekanand Jha, Executive Director at The George
+kidneys being particularly susceptible to substantial damage.            Institute for Global Health, India, and Chair of Global Kidney
+There is a very strong association between extreme heat
+                                                                         Health at Imperial College London told the Vital Signs Partnership
+and heart failure, heart attack, arrhythmia and stroke. Five
+                                                                         that there is a clear association between CKDnt (chronic kidney
+consecutive days with a peak temperature over 32°C resulted
+                                                                         disease of non-traditional origin) and abusive work in extreme
+in a 20% excess of such deaths among Nepalis in Qatar; for 11
+                                                                         heat. Dr. Md Dilder Hossain Badal, a nephrologist at Dhaka
+consecutive days, that figure increased beyond 150%.
+                                                                         Medical College Hospital told Vital Signs partner members
+The Global Heat Health Information Network has noted                     RMMRU that they received many patients with kidney problems
+that in the workplace, heat stress can affect the safety and             that developed while working in the Gulf and attributed this to
+health of workers engaged in physical effort at considerably             their exposure to the Gulf’s heat and not consuming enough
+lower temperatures than it would affect inactive people.                 water to compensate for water lost as perspiration.
+Construction workers are particularly at risk of heat stress,
+given the physically demanding nature of the work, the long              Two workers suffering the debilitating impact of chronic kidney
+exposures to thermal radiation, and personal protective                  disease after spells in the Gulf shared their experiences in
+equipment that reduces the efficiency of sweating and heat               detail with the Vital Signs Partnership. Sujan Thami, a 40-year-
+loss through evaporation. Strikingly, an analysis from Kuwait            old migrant worker from Nepal worked as a plumber in Qatar
+found that the risk of workplace injuries was much higher;               in what he described as “searing heat” six days a week, often
+the risk increased by an average of 35% for a 1°C increase in
+                                                                         from the early hours of the morning until midnight, which left
+summer temperatures.
+                                                                         him “extremely exhausted”. His accommodation resembled
+                                                                         an “abandoned house”, without air-conditioning and at his
+A significant 2021 study by renowned climate change
+                                                                         workplace, 100 workers shared a single water point. After
+specialists including Elspeth Opperman, Todd Kjellstrom, and
+Jason Kai Wei Lee found that chronic heat exposure is just as            only nine months in Qatar, Sujan began to experience blurred
+critical for health as sudden temperature spikes during heat             vision, headaches, and vomiting, and medical tests revealed
+waves. Chronic exposure to persistently hot conditions ought             that his kidneys were not fully functioning and that he needed
+therefore to be regarded as a ‘slow onset event’, with exposed           immediate dialysis. Since returning to Nepal almost four years
+workers being the ‘canary in the coal mine’, as they are likely to       ago, he has lived with his sister in Kathmandu, close to the
+experience the damaging effects of this heat sooner.                     National Kidney Center for his tri-weekly dialysis. A kidney
+
+
+
+
+                                                                     5
+                                                                                                                                KILLER HEAT
+
+
+
+
+transplant is unlikely due to the cost. “I don’t know how much            humidity, wind speed and sunlight (or radiative heat) to assess
+longer I will live,” says Sujan. “I may die at any time.”                 the environmental heat risk to human health.
+
+
+Another Nepali worker, Ganesh, went to UAE in 2018 to work                NIOSH finds that the risk of heat-related injury begins for
+as a lifeguard, and spent 12-hour shifts at the outdoor rooftop           acclimatised workers doing moderately strenuous work when
+swimming pools of apartment blocks. “The ground was so hot                the WBGT reaches as low as 28°C. For non-acclimatised
+I couldn’t touch it with bare feet,” he recalled. “It would burn          workers, the threshold is even lower. WBGT temperatures in
+my skin. You can’t imagine how hot it was.” Taking breaks led to          the Gulf routinely exceed these levels. For example, WBGT
+complaints from the apartments’ residents and his employer. He            data from Dubai in the UAE since 2010 shows that workers are
+often felt faint, developed heat rashes and sweated so heavily            at risk from May to October inclusive, with peaks of extreme
+that his clothes would be completely drenched, but he had                 risk in June, July, August and September.
+limited access to drinking water - just one bottle a day - and no
+time to eat. To compound the long hot days, Ganesh struggled              The Vital Signs Partnership commissioned Barrak Alahmad,
+to sleep at night. About a year after returning to Nepal, he              a research fellow in the Exposure, Epidemiology and Risk
+experienced leg pain, abdominal bloating and vomiting and                 (EER) Program at the Department of Environmental Health at
+found himself struggling to breathe. Doctors diagnosed kidney             Harvard T.H. Chan School of Public Health, and Dominic Royé,
+failure, which he suspects resulted from his living and working           head of data science at the Foundation for Climate Research
+conditions in the UAE. He does not have enough money for a                (FIC) in Madrid, to analyse climate data on the Gulf and to
+life-saving transplant. “I don’t have a single rupee now,” he said.       explain what the data shows both in terms of the current and
+“My dad has already died, I should be taking care of my family.           projected risks from heat to workers. Their analysis, which
+But I became like this. What can I do?” Ganesh has an 11 year-            included the latest state-of-the-art climate change projection
+                                                                          models downscaled from NASA (NEX-GDDP-CMIP6), found:
+old daughter.
+
+                                                                          •   The Gulf is extremely hot for extended periods of time.
+Dr. Rishi Kumar Kafle, Executive Director and Chief Nephrologist
+                                                                              In most parts of the Gulf, there are between 100 and 150
+at Nepal’s National Kidney Center, told the Vital Signs
+                                                                              days when maximum daily temperature exceeds 400C.
+Partnership that the numbers of Nepalese workers returning
+                                                                              For the same period, the annual average in New Delhi is
+from the Gulf with chronic kidney disease was increasing and
+                                                                              24 days. Extreme temperatures are not rare “heatwave”
+lamented the lack of coordinated government action on the
+                                                                              events in the Gulf, but present for three to five months
+issue, which leaves impoverished nations like Nepal footing the
+                                                                              of every year.
+bill for costly dialysis and returnee migrants themselves having
+to pay for things like syringes, blood, and iron. “Nepali Workers
+                                                                          •   The Gulf states are set to experience hugely significant
+go to the Gulf to earn money, but return with kidney disease”,
+                                                                              increases in the number of extremely hot days even
+he said Gulf nations are rich, they’re resourceful. They invite
+                                                                              if global warming is kept at 1.50C, and potentially
+people from abroad to work for them. That’s okay, but they
+                                                                              catastrophic increases if global warming reaches 30C.
+should provide safe working conditions. Why are these wealthy
+                                                                              These latest models show that in Abu Dhabi, for example,
+Gulf nations not doing anything for these workers?”
+                                                                              the capital of the UAE which is this year hosting the
+                                                                              COP28 climate summit, the number of hot days will
+                                                                              have increased by 51% by the middle of the century if
+                                                                              global temperatures increase by 1.50C, and by 98% by
+                                                                              the end of the century if global temperatures increase
+Heat risks in the Gulf                                                        by 30C. A 30C increase will see Kuwait, Bahrain and Saudi
+                                                                              Arabia experiencing 180 days out of 365 days where the
+For migrant workers, the reality of life in the Gulf is one of
+exposure to dangerous levels of heat for extended periods of                  temperature exceeds 400C.
+the year. The US Centers for Disease Control and Prevention
+(CDC), and the National Institute for Occupational Safety and             •   The Gulf region experiences dangerously hot night time
+Health (NIOSH) recommend that rather than air temperature,                    temperatures, as well as extremely hot days. For example,
+exposures to environmental heat should be expressed as so-                    in June 2022 the temperature dropped below 300C only
+called Wet Bulb Globe Temperature (WBGT) values. WBGT is                      eleven times during 28 days, and was above 300C for 278
+a composite measure which incorporates air temperature,                       out of 290 night hours (between sunset and sunrise).
+
+
+
+
+                                                                      6
+                                                                                                                                  KILLER HEAT
+
+
+
+
+Barrak Alahmad told us he was “horrified and deeply alarmed”            workers in Qatar found a strong correlation between average
+at the prospect of areas of the Gulf experiencing 180 days out          monthly afternoon heat levels (WBGT) and cardio-vascular
+of 365 days where the temperature exceeds 400C. Alahmad                 disease deaths.
+said that even under more optimistic mitigation scenarios
+like 1.50C these temperatures would markedly increase heat-
+related deaths in the region and that the consequences were
+impossible to predict. “These conditions could seriously
+disrupt human societies in ways we are just beginning to                Lack of protection from heat
+understand.” In relation to night-time heat, Dominic Royé told
+the Vital Signs Partnership that “poor and insufficient sleep,          None of the six Gulf Cooperation Council (GCC) states have
+which is more likely to occur during hot nights, can increase           laws that adequately mitigate the risk posed to outdoor
+chronic diseases and accidents.”                                        workers by its extremely harsh climate. Each country operates
+                                                                        a rudimentary summer working hours ban that imposes a
+There is already evidence to suggest that heat in the Gulf is a         blanket ban on work at certain hours of the day during the
+contributory factor to migrant worker deaths. A 2020 study of           summer months. There is a striking lack of consistency in the
+migrant worker deaths in Kuwait found that non-Kuwaitis had             hours of the day and the times of the year when these various
+a higher relative risk of death from hot temperature exposure,          bans are in force, which underscores the rather arbitrary and
+with working age non-Kuwaiti men having a double to triple              non-scientific character of these protections. For example, the
+risk of mortality in extreme hot temperature days. A 2019               UAE bans work for 232.5 hours each year, approximately half
+study, published in the medical journal Cardiology, on links            as much as Kuwait, and 40% of the hours banned in Qatar.
+between heat stress and cardiac mortality in Nepali migrant
+
+
+
+Summer hours working bans across the Gulf
+
+ Country                  Dates ban in force                    Hours of ban                          Mandatory work stoppages per year
+
+ Bahrain                  1 July to 31 August                   12pm - 4pm                            248 hours
+
+ Kuwait                   1 June to 31 August                   11am - 4pm                            460 hours
+
+ Oman                     1 June to 31 August                   12.30pm - 3.30pm                      368 hours
+
+ Qatar                    1 June to 15 September                10am - 3.30pm                         588.5 hours
+
+ Saudi Arabia             15 June to 15 September               12pm - 3pm                            279 hours
+
+ UAE                      15 June to 15 September               12.30pm - 3pm                         232.5 hours
+
+
+
+
+In May 2021, Qatar passed a Ministerial Decision extending              Professor David Wegman, an expert on health and safety in the
+its ban on summer working hours to 588.5 hours a year                   construction industry, has described the Qatari legislation as
+and introducing additional measures requiring employers                 “an improvement that falls far short of what is necessary for the
+to mitigate the risk to workers from Qatar’s harsh climate,             protection of labourers who are subject to heat stress exposures
+including steps that employers should take to modify work               of all types”. Wegman emphasises the critical importance
+schedules in response to different levels of heat stress. These         of balancing work and rest periods, and the importance
+measures offer workers greater protection from climate risks as         of regulating temperatures in workers’ accommodation:
+compared to Qatar’s previous legal framework and are better             “Inadequate cooling and recovery after heat stress, and
+than the protective measures in the rest of the GCC, largely on         heat stress combined with even minor infections, is likely to
+account of Qatar increasing the length of time that blanket work        compound the risks of working in heat,” he commented.
+bans are in force. However, according to experts who spoke to
+the Vital Signs Partnership, the law not only falls short of what       Professor Natasha Iskander offered similar views on the likely
+is needed, but fundamentally fails to adopt a robust scientific         ineffectiveness of the Qatari law and its potential to encourage
+approach that is based on protecting workers from risk.                 “self-pacing” in Qatar’s construction sector: “For workers to self-
+
+
+
+
+                                                                    7
+                                                                                                                                  KILLER HEAT
+
+
+
+
+pace, they need to be able to consistently and reliably exercise         an autopsy is performed.” This is a problem in the Gulf where
+autonomy at the worksite…. in Qatar, that is almost impossible           traditional autopsies are the subject of some sensitivity and
+to imagine….the notion that workers could self-pace is fanciful.         are carried out very rarely. Professor Dr. Harun-Ur-Rashid,
+The larger issue is that this law… gives [companies] legal cover.        Professor from Sir Salimullah Medical College Mitford Hospital
+If a worker suffers from heat injury, now or in the future, then         in Dhaka told the Bangladeshi rights group RMMRU that
+it henceforth becomes their fault, formally and legally, for not         Bangladeshi health authorities could perform autopsies on
+self-pacing well enough.”                                                bodies that returned without a recognised cause of death on
+                                                                         the death certificate, but currently no origin states do this as
+Barrak Alahmad with other researchers at Harvard and Kuwait              a matter of course.
+Institute of Scientific Research showed that the summertime
+midday ban in Kuwait did not result in reduction of workplace            The first Vital Signs report recommended that the Gulf
+                                                                         states establish specialised teams of inspectors and medical
+injuries. Alahmad argues for a quantifiable, risk-based method
+                                                                         examiners to ensure that all deaths of migrant workers are
+that can be applied indoors and outdoors, for all hours of the day
+                                                                         investigated and certified in accordance with international
+uniformly to protect workers. This is a long-standing approach
+                                                                         best practice, and that they introduce non-invasive and verbal
+in occupational health, such as the regulation of exposure to
+                                                                         autopsy procedures. No such steps have been taken.
+benzene, a carcinogenic gas found in factory settings. Alahmad
+points out that this approach fundamentally differs from Gulf
+                                                                         The absence of any useful data on this issue is all the more
+state regulations, including the 2021 Qatari heat law: “You can’t
+                                                                         alarming in light of the existence of numerous studies that
+say workers are banned from exposure to benzene from June to
+                                                                         have clearly established a causal link between extremely high
+August. You have a measurement to limit exposure. Why don’t              temperatures and increased rates of death in other parts of
+we have the same thing for heat?”                                        the world. Good data is key to identifying the role of heat
+                                                                         in deaths, because in individual cases, as noted by Natasha
+                                                                         Iskander, it can be “difficult to discern under the best of
+                                                                         circumstances” and “a definitive determination through
+                                                                         autopsy is difficult”.1 Barrak Alahmad told FairSquare that it
+No data on deaths or injuries from                                       can be common for overworked doctors to miss such cases
+heat                                                                     when certifying deaths. Both experts concurred on heat’s long
+                                                                         term contribution to a wide variety of potential fatal diseases.
+Despite the dangerous risks presented by the combination of              “Public Health doctors and epidemiologists are able to detect
+exertional work in often abusive conditions and the extreme              [the contribution of heat as an underlying cause of deaths]
+heat of the Gulf region, there is almost no data on the impact           statistically by looking at a time series variations of population
+of heat on migrant workers, and the available data on migrant            deaths and temperature”, said Barrak Alahmad. By way of
+worker deaths does not register any fatalities due to heat               recent example, the European heatwave of 2022, for example,
+stress across the region, nor record heat as a contributory              saw the deaths of more than 15,000 people, according to data
+factor in any deaths. The lack of any data on heat- related              from public health authorities in countries affected. The risks
+deaths reflects broader failures in relation to the investigation        in the Gulf are far more extreme, yet we know nothing about
+and certification of migrant worker deaths in the Gulf. The              the scale of the problem.
+first Vital Signs report found that of the approximately
+10,000 deaths of migrant workers from south and southeast                There are approximately 30 million migrants in the Arab Gulf
+Asia in the Gulf annually, more than one out of every two                states, accounting for 52% of the region’s total population
+are effectively unexplained, with deaths officially certified            of 58 million, and the economies of the Gulf states are
+without any reference to an underlying cause, and terms such             reliant on migrant labour. As Natasha Iskander commented,
+as “natural causes” or “cardiac arrest” appearing on death               “the region’s economic system is existentially dependent
+certificates instead. The high rate of unexplained deaths is also        on migrant workers” and without their labour, “Gulf states’
+partly a factor of the systemic obstacles that migrant workers           geopolitical power could not exist, their wealth could not
+face when trying to access healthcare in the Gulf, as previously         exist, their cultural production, their urban spaces - none of
+documented by the Vital Signs Partnership in its second report.          it.” Protecting them from the Gulf’s extreme and worsening
+                                                                         climate should be a political priority.
+One Nepalese doctor we spoke to in the course of our research
+noted that if a patient’s medical history is not available and           This year the Gulf hosts COP28, the crucial global climate
+doctors don’t see the patient’s symptoms prior to death,                 conference, with the UAE leading negotiations as president. In
+“they have few clues as to what caused their death … unless              May 2023, the UAE announced that for the first time, a day of
+
+1.   Email from Natasha Iskander, 6 June 2023.
+
+
+                                                                     8
+                                                                                                                            KILLER HEAT
+
+
+
+
+the talks would be specifically dedicated to the health impacts       •   Conduct a study into the prevalence of CKDu or early
+of climate change, with the COP president announcing that                 stage kidney disease among low-paid migrant worker
+“the most vulnerable communities, across the global south,                populations.
+who have done the least to cause climate change, are the              •   Establish specialised teams of inspectors and medical
+most affected”. The focus on health impacts for global                    examiners to ensure that all deaths of migrant workers
+south communities is to be welcomed, and it is essential                  are investigated and certified in accordance with
+that discussions at COP28 extend to include such impacted                 international best practice.
+communities within the UAE and the Gulf region, who are               •   Commission independent investigations into the
+exposed to some of the most brutal impacts of extreme and
+                                                                          causes of migrant workers’ deaths and ensure that
+rising temperatures.
+                                                                          any investigation examines the possible role played by
+                                                                          heat and humidity, as well as other risk factors such as
+Protecting workers from exposure to heat requires ambitious
+                                                                          overwork, air pollution, psychosocial stress, and workers’
+action and includes enabling workers to access adequate
+                                                                          ability to access health care.
+accommodation, nutrition and healthcare. Current heat
+                                                                      •   Commit to funding the healthcare costs, including kidney
+protection measures in the Gulf are inadequate. but the Gulf
+countries have an opportunity to step up their approach and               dialysis, of migrant workers who return to their countries
+lead the way in setting a high standard for others to follow.             requiring treatment for chronic kidney disease they
+                                                                          contracted in the Gulf.
+They should:
+                                                                      Origin states that send significant numbers of workers to
+•   Adopt a risk-based, rather than a calendar-based,                 the Gulf to work in the low-paid sectors of its economy have
+    approach to limit workers’ exposure to heat. Pass                 a critical role to play in ensuring protection from heat. They
+    legislation to ensure that employers are required to              should:
+    provide workers with breaks of an appropriate duration,
+    in cooled, shaded areas, when there is an occupational            •   Call on the Gulf states to: enhance investigation
+    risk of heat stress; mandatory break times should take                procedures for migrant worker deaths; commission
+    into account the environmental heat stress risks along                independent investigations into the causes of migrant
+    with the exertional nature of the work being performed.               worker deaths; enhance legal protection from heat stress.
+•   Require all employers to ensure workers have easy access          •   Make available all historical data on deaths of overseas
+    to water and chilled food storage facilities at work sites,           workers, disaggregated by destination, occupation, age,
+    and fully air-conditioned accommodation, and stress to                gender, date of death and cause of death. This data
+    employers that air conditioning is a health and safety                should be available online and presented in a way that
+    priority.                                                             facilitates effective analysis by public health experts. It
+•   Ensure access to primary health care where preventable                should be accompanied by accurate, detailed data on the
+    conditions are identified early and avoided.                          numbers of nationals in each Gulf destination state.
+
+
+
+
+                                                                  9
+                                                                                                                           KILLER HEAT
+
+
+
+
+                                                                                                                                Artwork by Appupen
+
+
+
+
+1. ABOUT THIS REPORT
+In this report, we outline how the human body is affected              is underpinned by workers’ testimony and data from academic
+by physical work in extreme heat. We show that the Gulf is             studies.
+dangerously hot for extended periods of the year, placing
+migrant workers doing physically demanding jobs outdoors at
+extreme and disproportionate risk. Drawing on climate data,
+we describe that risk and examine the inadequacy of current
+heat protections in mitigating that risk. Due to systematic            1.1 Methodology
+failures in the manner in which migrant worker deaths are
+investigated and certified (as documented in the first report          This report is the third in a series of reports published
+in this series) it is not clear how many migrant workers die           by the Vital Signs partnership, a group of organisations
+directly from heat stress in the Gulf or in how many cases             and individuals working together to campaign for better
+heat is a contributory factor in preventable deaths. However,          protection for low-paid migrant workers in the six countries
+it is clear that heat has a profound and damaging impact on            of the Gulf Cooperation Council (GCC). The partnership
+workers’ bodies and that many who return home are left with            includes the Center for Migrant Advocacy in the Philippines,
+lifelong chronic illnesses which prevent them from working,            the Law and Policy Forum for Social Justice in Nepal, Justice
+and which can require costly treatments such as kidney                 Project Pakistan, and the Refugee and Migratory Movements
+dialysis. Protecting workers everywhere from extreme heat              Research Unit in Bangladesh, and researchers and advocates
+is set to become ever more urgent as climate change leads              in India. Supporting organisations include Migrant-Rights.
+to higher temperatures globally, requiring a fundamental               org, which documents migrant worker abuses within the
+rethink of how work is carried out and consideration of the            GCC, and Migrant Forum Asia. The project is overseen by
+social factors - such as good quality nutrition, housing, and          FairSquare Projects, a non-profit human rights organisation
+healthcare - necessary for adequate and equitable standard of          based in London.
+living. Migrant workers in the Gulf are now on the frontline of
+climate changes, and Gulf states have an opportunity to be             This report:
+leaders in occupational heat protection. The report makes a            • summarises the most up to date medical and sociological
+series of recommendations on how this can be achieved, and                  research on the short- and long-term health effects of
+
+
+
+
+                                                                  10
+                                                                                                                            KILLER HEAT
+
+
+
+
+    chronic exposure to extreme heat;                                 James Weldon Johnson Professor of Urban Planning and
+•   presents data on climatic conditions in the Gulf, showing         Public Service at New York University; and research papers
+    how migrant workers are exposed to dangerous levels of            from leading academic experts on occupational health and
+    heat for extended periods of the year;                            epidemiology specialists.
+•   assesses current heat protection measures in the Gulf
+    and shows why these are inadequate; and                           The data on heat in the Gulf and methodologies for measuring
+•   provides case studies of low-paid migrant workers who             heat are from the World Meteorological Organisation, NASA
+    worked outdoors in the Gulf’s extreme temperatures                and the US Centers for Disease Control and Prevention
+    without adequate protection, and subsequently                     National Institute for Occupational Safety and Health. Data was
+    developed chronic kidney disease.                                 extracted, downscaled and curated by Dr. Dominic Royé, head
+                                                                      of data science at the Climate Research Foundation and Dr.
+The section on the effects of heat on the human body draws            Barrak Alahmad, research fellow in the Exposure, Epidemiology
+on sources including the: World Health Organization; the              and Risk (EER) Program at the Department of Environmental
+Global Heat Health Information Network (an independent                Health at Harvard T.H. Chan School of Public Health.
+forum of scientists, practitioners, and policy makers focused
+on improving capacity to protect populations from the                 Interviews with former migrant workers and doctors in Nepal
+avoidable health risks of extreme heat in a changing climate);        and India were conducted by Pramod Acharya and Usman
+research and interviews with migrant workers on construction          Jawed respectively.
+sites in Qatar conducted by Professor Natasha Iskander, the
+
+
+
+
+                                                                 11
+                                                                                                                                                                             KILLER HEAT
+
+
+
+
+A family member waits with offerings for the final
+ritual of their relative whose body has been returned
+from the Gulf to Tribhuwan International airport,
+Kathmandu, June 2020, © Rojan Shrestha/NurPhoto/
+Getty Images
+                                                                                                                                                                                     Artwork by Appupen
+
+
+
+
+            2. HOW HEAT AFFECTS THE HUMAN
+               BODY
+            According to the World Health Organization (WHO), exposure                                including Elspeth Opperman, Todd Kjellstrom, and Jason Kai
+            to excessive heat has wide-ranging physiological impacts for                              Wei Lee, found that consistent chronic heat exposure is just
+            all humans, often exacerbating existing health conditions and                             as critical for health as sudden temperature spikes during
+            resulting in premature death and disability. Extended periods                             heat waves. Climate change projections should focus not
+            of high day and night time temperatures create cumulative                                 only on the number of extreme heat events, but also on the
+            physiological stress on the body, and can exacerbate the                                  cumulative hours or days of extreme hot conditions annually.
+            impact of respiratory and cardiovascular diseases, diabetes                               This provides a more nuanced understanding of the intensity,
+            and kidney disease, which are all among the leading causes                                frequency and duration of heat events, as well as the regions
+            of death globally.2 Heat gain in the body can be caused by                                that face persistent, severe heat stress risk. Many of these
+            a combination of external heat from the environment and                                   regions are typically not viewed as heat wave-prone. On this
+            internal body heat generated from metabolic processes.                                    basis, it is appropriate to term chronic exposure to increasingly
+            Rapid rises in heat gain due to exposure to hotter than                                   hot conditions a ‘slow onset event’. Exposed workers are the
+            average conditions compromise the body’s ability to regulate                              ‘canary in the coal mine’ of extreme heat as a slow onset
+            temperature and can result in what the WHO describes as “a                                event, as they are likely to experience its effects sooner.4
+            cascade of illnesses”, including heat cramps, heat exhaustion,
+            hyperthermia and heat stroke. Even minor differences in
+            seasonal average temperatures are associated with increased                               2.1. Cognitive impairment
+            illness and death.3
+                                                                                                      Professor Iskander noted that heat first attacks the neuro-
+            One of the underappreciated aspects of climate change                                     cognitive system. “The first experience of heat may be
+            impacts is chronic exposure to extreme heat. A significant                                confusion as to what one is experiencing, affecting the ability
+            2021 study, conducted by renowned climate change specialists                              to interpret the body. You may not really understand that
+
+
+            2.     World Health Organisation, “The top 10 causes of death”, (9 December 2020).
+            3.     World Health Organisation, “Heat and Health”, (1 June 2018).
+            4.     Elspeth Oppermann, Tord Kjellstrom, Bruno Lemke et al., “Establishing intensifying chronic exposure to extreme heat as a slow onset event with implications for
+                   health, wellbeing, productivity, society and economy” Current Opinion in Environmental Sustainability, vol. 50 (June 2021).
+
+
+                                                                                                12
+                                                                                                                                          KILLER HEAT
+
+
+
+
+you’re experiencing heat stress,” Iskander explained. “This                     Workers told Iskander that the most painful thing they
+goes beyond the well-documented effects of heat on cognitive                    encountered in Qatar was heat. “They described heat as if it
+performance to something more fundamental, which is the                         were another actor on site, like another character in the story,
+cognitive relationship to your own body. This is dangerous                      it was so consequential, and unimaginable before coming to
+because protection from heat depends on deliberate and                          Qatar,” she said. Even those who came from places where
+quick action, and if you’re confused about what you’re feeling,                 temperatures could reach similar extremes struggled to cope
+that may make it more difficult for you to protect yourself.”                   with the heat in Qatar, she said, because in those places, they
+On construction and other sites where work is dangerous and                     would rest during the hottest part of the day and were able to
+high stakes, and depends on cognitive focus coordinated with                    take breaks from work whenever necessary.
+motor abilities, movement and balance, this can make work
+very dangerous and lead to secondary effects such as injuries
+                                                                                Workers described the physical effects of heat in graphic terms
+as a result of an accident on the work site, she said. In this
+                                                                                to Vital Signs researchers. A man who worked in Saudi Arabia
+respect she recalled a personal incident that occurred while
+                                                                                as a driver said that the heat was so intense, he would start to
+she was carrying out her research:
+                                                                                sweat as soon as he went outside, while another who worked
+                                                                                on construction projects in the UAE said that sweat would leak
+“I was on a scaffold many storeys in the air, wearing a heavy
+[safety] harness, and the water I was carrying was also                         out of his boots. For an electrician who was responsible for
+heavy. And I’d climbed up and down these scaffolds many                         laying underground cables in Saudi Arabia, the intensity of
+times, every day, but on that day, maybe I didn’t sleep well, I                 the heat felt like an imminent threat to his life: “Ten minutes
+just couldn’t cope, I couldn’t manage to orient myself on the                   after the bus dropped us off at the work site, I felt like life was
+ladders climbing up. It took so much effort to be in my body.                   exiting my body,” he said. His co-workers would faint regularly
+I couldn’t figure out where my hand went, where my foot                         as a consequence of the heat at work. Although he was
+went. That task felt enormous. I felt like I couldn’t breathe                   considered good at his job and was in line for a promotion,
+and that my only way to survive in that moment was to                           he chose to return to India because the conditions in the Gulf
+take off all of my safety equipment. I started becoming                         were unbearable. Another worker in Saudi Arabia who had to
+panicked, disoriented. I had no sense that I was hot, that I                    unload goods including bags of cement as part of his job as an
+was experiencing heat injury. All I knew was that I was in a                    assistant in a hardware store found the Gulf to be “three times
+space of crisis, and that crisis caused me to want to override                  as hot” as in India.7
+every safety lesson that I had learned. And the only reason
+the story has a happy ending, is that the team around me
+noticed [what was happening]. If they hadn’t noticed, I’m                       2.2. Workplace accidents
+sure it would have led to an injury.”
+                                                                                People working continuously in an extremely hot environment
+Workers in jobs which demand a high degree of practical skill,                  are vulnerable to fatal heat strokes, which result from lengthy,
+as well the courage needed to work at height were frequently                    extreme exposure to heat, when the body can no longer cool
+ashamed to describe such disorientating experiences to                          itself or sweat sufficiently to prevent internal temperature
+Iskander, she said, and struggled with the sense of having let
+                                                                                reaching dangerous levels that can cause vital organs to
+down their colleagues and placed them at risk.5
+                                                                                stop working, eventually leading to death if not treated
+                                                                                immediately. But heat stroke, albeit a direct consequence
+Dr Barrak Alahmad has extensively studied the effects of
+                                                                                of heat exposure, is not the sole health outcome. Excessive
+environmental exposures on the health of migrant workers in
+                                                                                heat in the workplace can cause injury or exacerbate other
+the Gulf. He notes that the mental health aspects of exposure
+                                                                                conditions, leading to death.
+to extreme heat, and the associated consequences, are
+overlooked. “Suicide rates increase during the hot season and
+we see increased rates of substance use during extremely hot                    The Global Heat Health Information Network has noted
+conditions,” he explained. “There is emerging evidence that                     that, in the workplace, heat stress can affect the safety and
+judgement is impaired during exposure to extreme heat, and                      health of workers engaged in physical effort at considerably
+this is really critical, because if you are working in conditions               lower temperatures than it would affect inactive people.
+that to start with are not safe, and you’re doing construction,                 This suggests that the combination of physically demanding
+and mostly haven’t had safety training for the job that you’re                  work and heat can intensify the perception of heat stress,
+doing, your judgement calls are going to be impaired and this                   creating a potentially toxic environment for workers’ bodies.
+will increase your risk of fatal injuries.”6                                    People whose jobs involve more physical effort and take place
+
+
+5.   Interview with Natasha Iskander, 5 April 2023.
+6.   Interview with Barrak Alahmad, 30 March 2023.
+7.   Interviews with returnee migrant workers in Bihar, India, May 2023.
+
+
+                                                                           13
+                                                                                                                                                                KILLER HEAT
+
+
+
+
+outdoors in hot climates, for example jobs in agriculture,
+                                                                                         2.3. Organ damage
+natural resource management, construction, refuse
+collection, emergency repair work, transport, outdoor and                                Heat can severely impact internal organs, with the heart and
+street vending, are particularly at risk.8 As people get older                           kidneys being particularly susceptible to substantial damage.
+their physiological resistance to high levels of heat decreases.9                        There is a very strong association between extreme heat
+Construction workers are particularly at risk of heat stress,                            and heart failure, heart attack, arrhythmia and stroke. Heat
+given the physically demanding nature of the work, the long                              exposure increases heart rate, while at the same time the
+exposures to thermal radiation, and personal protective                                  metabolic demands of the body increase and the blood diverts
+equipment that reduces the efficiency of sweating and heat                               away from the heart and internal organs towards the skin. The
+loss through evaporation. In the United States, construction                             rise in body temperature places the heart under additional
+workers account for 36% of all heat-related deaths.10                                    strain, increasing the likelihood of complications or adverse
+                                                                                         heart events for those with a pre-existing heart condition. A
+Professor Iskander has conducted extensive field research on                             2023 study published and endorsed by the American Heart
+construction sites in Qatar and provides striking descriptions                           Association evaluated the relationship between extreme
+of migrant workers’ experiences of lengthy exposures to                                  temperatures and deaths caused by cardiovascular diseases
+extreme heat:                                                                            in 27 countries and found that across a range of extreme
+                                                                                         temperatures, hot days (above the 97.5 percentile) accounted
+‘Workers described the heat as a kind of torment. In                                     for 2.2 excess deaths for every 1,000 cardiovascular deaths.
+interviews with me, workers ranked extreme temperatures                                  Heart failure was associated with the highest excess deaths
+as the most difficult and harmful pressure they faced by far.                            proportion from extreme hot days, with 2.6 for every 1,000
+“I had never imagined a climate like this,” said one worker                              heart failure deaths.14 Studies in China found that during
+from Nepal. “Until you feel it, you cannot believe it.” “The                             continued periods of heat during heat waves, working people
+heat is like a wall,” said another from Kenya. “It melts the                             had an almost 150% increase in heart disease deaths. One study
+                                                                                         in Beijing showed that a continuation of high heat exposure
+air, and you feel you are drowning. You cannot breathe,”
+                                                                                         persisting over several days increased the cardiovascular
+added his compatriot. “It is like the sky is pressing down on
+                                                                                         mortality in all age groups, with a particularly high increase
+your body,” described another worker.’
+                                                                                         among people working in outdoor environments. Five
+                                                                                         consecutive days with a peak temperature over 32°C resulted
+A comprehensive literature review and meta analysis of
+                                                                                         in a 20% excess of such deaths; for 11 consecutive days, that
+epidemiological evidence analysed the relationship between
+                                                                                         figure increased beyond 150%.15 In her book, Iskander records
+extreme heat exposure and an increased risk of workplace
+                                                                                         how workers in the Gulf described the physical impact of heat
+injuries in six countries (Australia, Canada, China, Italy, Spain,
+                                                                                         on their bodies:
+and the U.S.). Pooling data from 24 studies between 2005
+to 2020 representing around 22 million injuries, the review                              “They reported that heat wrecked their bodies; they found
+found that a 1°C increase in temperature above reference                                 themselves vomiting, suffering from headaches and muscle
+values led to a 1% rise in injury risk.11 On the other hand, an                          cramps, experiencing sudden shortness of breath, or feeling
+analysis from Kuwait found that the risk of workplace injuries                           exhaustion so intense that it felt like crushing physical pain,
+increased by an average of 35% for a 1°C increase in summer                              rendering them unable to eat, wash, or undress at the end
+temperatures, much higher than previously reported in the                                of the day. Rashes spread across their bodies, and shivers
+six countries.12                                                                         racked them. These were all symptoms of heat stress injury,
+                                                                                         frequently indicators of organ damage.”16
+Iskander found that the workers on Qatar’s construction sites
+were typically unable to rest in and cooled areas down when                              Heat impairs the physiology of kidneys. As highly vascular
+necessary, which is key to ensuring that an individual’s body                            organs, kidneys rely heavily on a substantial blood flow
+temperature does not rise to dangerous levels.13                                         to ensure proper function and uphold the body’s fluid
+
+
+8.    See website of the Global Heat Health Information Network, “Manage and Adapt to Heat at Work”.
+9.    William P. Cheshire Junior, “Thermoregulatory disorders and illness related to heat and cold stress”, Autonomic Neuroscience, vol. 196 (April 2016).
+10.   Christopher L. Chapman, Hayden W. Hess et. al., “Occupational heat exposure and the risk of chronic kidney disease of non-traditional origin in the United States”,
+      American Journal of Physiology - Regulatory, Integrative and Comparative Physiology, vol. 321, no. 2, (July 2021).
+11.   Syeda Hira Fatima, Paul Rothmore et al., “Extreme heat and occupational injuries in different climate zones: A systematic review and meta-analysis of epidemiological
+      evidence”, Environment International, vol. 148 (March 2021).
+12.   Barrak Alahmad, Ali Al-Hemoud et al.,“Extreme heat and work injuries in Kuwait’s hot summers”, Occupational and Environmental Medicine, vol. 80, no. 6, (April 2023).
+13.   Interview with Natasha Iskander, 5 April 2023.
+14.   Barrak Alahmad, Haitham Khraishah, Dominic Royé et al., “Associations Between Extreme Temperatures and Cardiovascular Cause-Specific Mortality: Results From 27
+      Countries”, Circulation, vol. 147, issue 1 (January 2023).
+15.   B. Pradhan, T. Kjellstrom et al., “Heat Stress Impacts on Cardiac Mortality in Nepali Migrant Workers in Qatar”, Cardiology, vol. 143, (2019).
+16.   Natasha Iskander, “Does Skill Make Us Human?: Migrant Workers in 21st-Century Qatar and Beyond”, Princeton University Press, (November 2021).
+
+
+                                                                                   14
+                                                                                                                                                                KILLER HEAT
+
+
+
+
+equilibrium. However, during extreme heat exposure, blood                                America, there is growing evidence from field studies of a link
+diverts towards the skin in a body’s attempt to dispel surplus                           between heat stress-induced kidney injury and CKDnt.18
+heat, leaving the kidneys deprived of their necessary blood
+supply. Concurrently, dehydration and fluid loss is another                              In response to a Freedom of Information (FOI) request from
+insult to the kidneys. Global concern is growing regarding                               Vital Signs partner Center for Migrant Advocacy, the Philippine
+the development of kidney injury and chronic kidney disease                              Health Insurance Corporation (PhilHealth) provided data on all
+(CKD) - a fatal, progressive loss of kidney function - in people                         OFWs and migrants who used their services, specifically those
+                                                                                         who have kidney diseases including CKD. The data includes:
+who frequently perform physically demanding work in the
+                                                                                         illness description; total claims count; payout amount per
+heat. In Central America, an epidemic of CKDnt (chronic kidney
+                                                                                         patient; and total of paid claims. The data is not disaggregated
+disease of non-traditional origin) is occurring among manual
+                                                                                         by country of destination.19 It shows that 1530 Overseas
+labourers, and may have killed more than 30,000 sugar cane
+                                                                                         Filipino workers (OFWs) were admitted to hospital for kidney-
+harvesters.17 Among male Nicaraguan sugarcane workers, the
+                                                                                         related treatment between 2016 and 2022 - an average of
+prevalence of CKDnt has been reported to be as high as 42%,                              219 per year. Of these, 46% were classified as Chronic Kidney
+but CKDnt has also afflicted people in non-agricultural sectors                          Disease, 4% were registered as “unspecified kidney failure”
+in Central America, including construction, brick making,                                and 50% of patients were receiving hemodialysis / dialysis.
+mining, and the fishing industry. Hotspots of CKDnt have also                            57% of cases were men and 43% were women. PhilHealth paid
+emerged in India and Sri Lanka, and there is increasing concern                          out an average of $3,830 per patient during this period. 10%
+of CKDnt affecting workers in the United States. In Central                              of patients were under 30, and 34% were under 40.20
+
+
+Number of returnee migrants recorded to have been admitted to hospital in the Philippines with kidney-related illness,
+2016 - 2022.
+                                                              Number of OFW patients admitted for
+             Age at time of admission                                                                                                 % of the total
+                                                               kidney-related illness, 2016 - 2022
+
+                         20-29                                                     160                                                     10%
+
+                         30-39                                                     374                                                     24%
+
+                         40-49                                                     429                                                     28%
+
+                         50-59                                                     391                                                     26%
+
+                         60-69                                                     151                                                     10%
+
+                          70+                                                      25                                                       2%
+
+
+
+
+Professor Vivekanand Jha, the Executive Director at The                                  by higher core body temperatures, dehydration, lengthy work
+George Institute for Global Health, India, and Chair of Global                           durations, muscle damaging exercise, and consumption of
+Kidney Health at Imperial College London, told the Vital Signs                           sugar-sweetened drinks. This heat stress hypothesis contends
+Partnership that there was a clear association between CKDnt                             that physical work in the heat causes injury to the kidneys,
+and abusive work in extreme heat.21 Dr. Md Dilder Hossain                                which can be low-grade or overt acute kidney injury (AKI), a
+Badal, a nephrologist at Dhaka Medical College Hospital told                             clinical diagnosis that typically occurs in occupational settings.
+Vital Signs partner members RMMRU that they received many                                CKDnt may then develop following repeated kidney injury and/
+patients with kidney problems that developed while working                               or a singular bout of clinically diagnosed AKI brought about
+in the Gulf and attributed this to their exposure to the Gulf’s                          by physical work in the heat. A recent review has suggested
+heat and not consuming enough water to compensate for                                    that CKD and/or AKI are present in 15% of individuals who
+water lost as perspiration.22 Current evidence supports that                             frequently work in hot environments, and the current scientific
+heat stress induces tubular kidney injury, which is worsened                             literature suggests that the frequency of occupational heat
+
+
+17.   Elspeth Oppermann, Tord Kjellstrom, Bruno Lemke et al., “Establishing intensifying chronic exposure to extreme heat as a slow onset event with implications for
+      health, wellbeing, productivity, society and economy”, Current Opinion in Environmental Sustainability, vol. 50, (June 2021).
+18.   Christopher L. Chapman, Hayden W. Hess et. al., “Occupational heat exposure and the risk of chronic kidney disease of non-traditional origin in the United States”,
+      American Journal of Physiology - Regulatory, Integrative and Comparative Physiology, vol. 321, no. 21, (July 2021).
+19.   The dataset is not disaggregated by country of destination, but approximately 50% of overseas Filipino workers are employed in the Gulf states, see Overseas Filipino
+      Workers’ Data published in December 2022 at the website of the Philippines Statistics Authority.
+20.   Original documents on file with Center for Migrant Advocacy and FairSquare.
+21.   Telephone interview with Professor Vivekanand Jha, 12 April 2023.
+22.   Comments at Policy Maker Engagement Event on Labour Migrants’ Access to Healthcare in the Gulf States in Dhaka, Bangladesh, organised by Refugee and Migratory
+      Movements Research Unit (RMMRU), 7 June 2023.
+
+
+                                                                                   15
+                                                                                                                                                                 KILLER HEAT
+
+
+
+
+exposure may be related to the prevalence of kidney injury                                as much as 72% and 94% respectively without impacting the
+and kidney disease.23                                                                     commercial operations of the employers concerned. This
+                                                                                          was achieved via proper provision of mandated shaded rest,
+Christopher Chapman and Hayden Hess note that recent                                      hydration, acclimatisation and organisational management
+intervention efforts in Central America have reduced incidence                            support that included scoring management against health
+of kidney injury over a harvest, and of acute kidney injury by                            outcomes.24
+
+
+
+
+      Dr. Rishi Kumar Kafle, Executive Director and Chief Nephrologist at Nepal’s National Kidney
+      Center: “Workers go to the Gulf to earn money, but return with kidney disease.”
+
+      “Based on my observations at the National Kidney Center (NKC), the number of CKD patients is increasing. I don’t have
+      fine-grained data about CKD patients across Nepal, but out of almost 900 kidney patients receiving dialysis at the NKC,
+      about 90 are returnee workers from the Gulf. In other words, 10% of the CKD patients at the Center have worked in the
+      Gulf. Every week I see a new CKD patient who has returned from the Gulf seeking dialysis here. You’ll hear the same
+      thing from nephrologists at other hospitals.
+
+      “Before going to the Gulf for work, Nepalis have to undergo a medical examination, and they can leave for employment
+      abroad only when certified as ‘fit’ or ‘healthy.’ They then go through another round of medical screening in the country
+      of destination. All the same, I see many young migrant workers return to Nepal with kidney failure. I’ve met Nepali
+      migrant workers who were diagnosed with kidney failure in the Gulf, started dialysis there, survived, and came back to
+      Nepal to continue dialysis. They turn up at the NKC with a catheter already in their neck. Nepali Workers go to the Gulf
+      to earn money, but return with kidney disease.
+
+      “When a young individual – under 40 years old or so – has kidney failure, there are four main causes: not drinking
+      enough water while working in the hot climate; long working hours; stress; and overconsumption of meat, or poor diet
+      in general. When people over 40 have renal failure, it could be due to conditions such as diabetes or high blood pressure.
+
+      “Migrant workers told me they worked long hours, were exposed to searing heat, ate more meat but fewer vegetables
+      than usual, and took painkillers excessively without doctors’ advice. Most of the patients I speak to say they were
+      prevented from drinking water while working because they’d need to go to the restroom more frequently and this
+      would hamper their work. They work 12-14 hours a day in extremely hot temperatures, but are unable to stay hydrated.
+      They’re also stressed as they’re away from family and may have other employment-related problems. Meat is more
+      readily and abundantly available in the Gulf than in Nepal, so they eat more of it. Those who initially suffered from
+      diabetes and hypertension later developed kidney disease as they didn’t take their medication on a regular basis.
+      “Most migrant workers have no idea how kidneys fail, so they can’t adopt preventative measures. Kidney failure
+      doesn’t develop quickly. You don’t work long hours with limited water intake one day and then suffer kidney failure
+      the next day, it’s not like that. But frequent dehydration can gradually compromise kidney function, and because most
+      patients don’t realise their kidneys are failing in the initial stage, they don’t seek medical care. It’s only when 80-90% of
+      the kidney is damaged that symptoms like loss of appetite, nausea, vomiting, weakness, swollen limbs, trouble falling
+      asleep, itching, and blackening skin occur. When young migrant workers go to hospitals with symptoms like these,
+      nephrologists should investigate their working conditions.
+
+      “Most patients who come to us are already in an “established kidney failure state,” which can’t be reversed. Kidney
+      damage is irreparable, so the patients need regular dialysis or a kidney transplant. Nepal provides free dialysis to CKD
+      patients, despite being one of the poorest nations in the world, and without this, poor patients would be unable to
+      have dialysis, so it’s a great support for them. At the National Kidney Center (NKC), you’ll find patients who have been
+      receiving dialysis for 15 to 20 years. “Without it they could have died. Poor Nepalis can’t even think of paying for
+      lifelong dialysis from their personal funds.
+
+
+
+23.   Christopher L. Chapman, Hayden W. Hess et. al., “Occupational heat exposure and the risk of chronic kidney disease of non-traditional origin in the United States”,
+      American Journal of Physiology - Regulatory, Integrative and Comparative Physiology, vol. 321, no. 2, (July 2021).
+24.   Christopher L. Chapman, Hayden W. Hess et. al., “Occupational heat exposure and the risk of chronic kidney disease of non-traditional origin in the United States”,
+      American Journal of Physiology - Regulatory, Integrative and Comparative Physiology, vol. 321, no. 2, (July 2021).
+
+
+                                                                                    16
+                                                                                                                         KILLER HEAT
+
+
+
+
+“The government bears the cost of dialysis, but the patients are responsible for paying for their own medicines. During
+dialysis sessions, when needed, a patient may be asked to pay for medication, syringes, blood, iron, etc. For this, a
+patient spends between 1,000 to 2,000 rupees [US$8-16] per dialysis session. They should access all the medication
+they need during the dialysis, otherwise the quality of the dialysis is compromised, meaning their lifespan is reduced.
+CKD patients should also eat nutritious food; dialysis alone can’t save people’s lives for long. They have to eat healthily.
+Patients also have to pay for travel to the hospital, which is another financial burden. But most of the patients are so
+poor they can’t afford food; how can they pay for medicines?
+
+“It’s particularly difficult for the Gulf-returnee CKD patients because they’re very poor. Some come to the hospital on
+foot, which they shouldn’t do, as they can’t pay for a taxi. They took out loans to travel to the Gulf to earn money, but
+returned sick. On the one hand, they have a physical illness, and at the same time, they’re under mental pressure to
+repay the loans, provide a good education for their children etc. I see CKD patients worried because they’re unable to
+afford food for their family, medications for themselves, and they’re concerned about their children’s future. They’re
+often the breadwinner for the whole family, and since they now can’t earn money, life becomes even harder.
+“About a year ago, the government introduced a scheme to provide 5,000 rupees [US$40] a month to kidney patients,
+but it’s not clear that the scheme is being adequately implemented or that all CKD patients have been receiving the
+payment. The patients have to ask local authorities to reimburse the money, but how can patients based in Kathmandu
+for treatment go to their villages to receive the payments? It’s not a patient-friendly way of providing the money.
+
+“The Nepali government also covers the cost of renal transplants at government-owned hospitals, but it doesn’t
+cover the expenses patients incur during the course of pre-checkups. Patients also need to wait several months to
+undergo renal transplants as hospitals lack staff and infrastructure, and are dealing with an influx of patients. Patients
+have to travel to the hospital repeatedly to get a date for surgery, which increases their expenses. The government
+gives 100,000 rupees [US$758] to patients following the transplant, but patients have to spend 10,000 to 15,000
+rupees [US$76-114] monthly on medication for the rest of their lives. Who’ll pay for that? I’m sure the majority of
+patients can’t.
+
+“To my knowledge, there have been no serious discussions between the governments of Gulf nations and the Nepali
+government regarding the issue of kidney failure among migrant workers. It hasn’t been considered as a serious issue
+yet. When Nepali workers become seriously ill, they return to Nepal with no guarantee of getting medical support from
+their employer in the Gulf. Gulf nations are rich, they’re resourceful. They invite people from abroad to work for them.
+That’s okay, but they should provide safe working conditions. Why are these wealthy Gulf nations not doing anything
+for these workers? If they had the will, they could do something, but they seem uninterested. The workers have
+contributed a lot to them, they toiled hard in the sweltering climate, but they aren’t taken care of. In the 21st century,
+workers shouldn’t be put in a situation where they have to compromise their rights.”
+
+
+
+
+                                                            17
+                                                                                                                                                                  KILLER HEAT
+
+
+
+
+                                                                                                                                                                           Artwork by Appupen
+
+
+
+
+3. HOW HOT IS THE GULF
+On 21 July 2016, an air temperature of 540C was recorded                                  The WBGT measure has been widely used by the U.S. Army since
+in Mitribah, Kuwait. Following analysis of the temperature                                the 1950s. Its purpose was to figure out how much physical
+observations, in 2019 the World Meteorological Organization                               activity soldiers could endure during basic training, based on
+accepted this as the highest temperature ever recorded for                                different heat conditions. They created a guide or matrix to
+Asia, and the joint highest, officially recognized temperature to                         show which activities and protections were safe under various
+have been recorded in the last 76 years.25 This is a temperature                          WBGT levels. For instance, under cooler WBGT levels, intensive
+extreme; but for migrant workers, the reality of life in the Gulf                         activity was deemed safe. But as WBGT levels increase, the
+is one of exposure to dangerous levels of heat for extended                               amount and intensity of safe physical activity decreases. When
+periods of the year.
+                                                                                          the WBGT reached around 30 to 320C, only low-intensity
+                                                                                          activity for just a few minutes per hour was recommended,
+The US Centers for Disease Control and Prevention (CDC),
+                                                                                          with rest periods in between. The same was true of hydration;
+and the National Institute for Occupational Safety and Health
+                                                                                          at different WBGT levels, different amounts of water were
+(NIOSH) recommend that rather than air temperature,
+exposures to environmental heat should be expressed as                                    prescribed, between one cup [equal to 236ml] and four cups
+so-called Wet Bulb Globe Temperature values.26 Wet Bulb                                   per hour. This matrix has not undergone significant revision
+Globe Temperature (WGBT) is a composite measure which                                     since then, and is still considered to be the most credible and
+incorporates air temperature, humidity, wind speed and                                    accurate metric. More recently, however, pressures to revise
+sunlight (or radiative heat) to assess the environmental heat                             the WBGT metric as the sole predictor have started to emerge,
+risk to human health.27 NASA succinctly describes WBGT as: “...                           as in the words of Professor Natasha Iskander, “...the pressures
+the lowest temperature to which an object can cool down when                              of production run up against the imperative of keeping workers
+moisture evaporates from it…It measures how well our bodies                               safe in heat as climate change becomes more of an issue,
+cool down by sweating when it’s hot and humid, and tells us if                            and more places experience higher temperatures. The GCC
+conditions may be harmful to our health, or even deadly.”28                               countries are a harbinger of that interaction”.
+
+
+25.   Andrea Merlone, Hassan Al-Dashti, et al., “Temperature extreme records: World Meteorological Organization metrological and meteorological evaluation of the
+      54.0°C observations in Mitribah, Kuwait and Turbat, Pakistan in 2016/2017”, International Journal for Climatology, (June 2019).
+26.   Amnesty International “In the Prime of Their Lives: Qatar’s failure to investigate, remedy and prevent migrant workers’ deaths” (26 August 2021).
+27.   WBGT is a highly authoritative index that is used by: regulatory bodies, including International Standards Organization and the American College of Government
+      Industrial Hygienists; armed forces, including US, UK and Australia; and sporting bodies including the International Olympic Committee. It also takes into account
+      wind and solar radiation.
+28.   Alan Buis, “Too Hot to Handle: How Climate Change May Make Some Places Too Hot to Live”, ASK NASA CLIMATE (9 March 2022).
+
+
+                                                                                    18
+                                                                                                                                                               KILLER HEAT
+
+
+
+
+Today, regulatory bodies consider a WBGT of as low as 28°C                              A 2019 study, published in the medical journal Cardiology,
+as a point where the risk of heat-related injury begins for                             on links between heat stress and cardiac mortality in Nepali
+acclimatised workers doing moderately strenuous work.29 For                             migrant workers in Qatar found a strong correlation between
+non-acclimatised workers, the threshold is even lower. WBGT                             average monthly afternoon heat levels (WBGT) and cardio-
+temperatures in the Gulf regularly exceed these levels. In                              vascular disease deaths. The heat exposure was assessed by
+2019, FairSquare conducted an assessment of a multinational                             monthly estimates of WBGT, based on data collected between
+company’s policies and procedures to address heat-related                               2009 and 2017 at the Doha weather station and from the
+injuries, with a specific focus on corporate operations in                              records of the Foreign Employment Promotion Board in Nepal
+the Gulf. The report found that since 2010, mean WBGT                                   on daily deaths and their causes. The research also concluded
+temperatures in Dubai in August have typically exceeded                                 that a large proportion of these cardiovascular deaths during
+30.5°C, and temperature data shows that workers are at risk                             hot months were likely due to serious heat stroke. One of the
+from May to October inclusive, with peaks of extreme risk                               report’s authors told Amnesty International, “...since relatively
+in June, July, August and September. In July and August, the                            young male workers selected for their ability to sustain physical
+estimated outdoor WBGT regularly reaches temperatures                                   work usually don’t suffer from deadly cardiovascular disease,
+where there is a risk of heat stress even when no work is                               my conclusion as a cardiologist is that these deaths are caused
+being performed, and for 86% of the daytime when Gulf state                             by heat strokes.”33
+summer working bans permit outdoor/ non-shaded work,
+workers are exposed to outdoor WBGT temperatures in excess                              As the world’s climate continues to change, global
+of 28°C.30 Importantly, this calculation does not factor in the                         temperatures will rise and the intensity of heatwaves is likely
+often high and extreme risk due to high humidity late at night                          to escalate. Since the 19th century, global mean temperature
+and in the early hours of the morning, notably, in the months                           has increased by more than 1°C. This is projected to go up
+of July and August, nor does it take into account the additional                        to at least 3°C this century if current national climate change
+occupational factors of acclimatisation, clothing, metabolic                            mitigation policies are implemented, and without mitigation
+rate (physical effort) and pre-existing health conditions.31                            the increase is forecast to reach 4°C or more by the end of the
+                                                                                        century. Urbanisation further increases heat exposures and
+A 2020 paper co-authored by experts from Harvard, Johns                                 contributes to the slow onset of higher temperatures at local
+Hopkins and Kuwait universities and Kuwait’s Ministry of                                scale. The 2021 study by climate change specialists Elspeth
+Public Health explored associations of temperature extremes                             Opperman, Todd Kjellstrom, and Jason Kai Wei Lee noted, for
+in Kuwait on the risk of mortality across gender, age groups                            example, that in Doha, annual mean temperature increased
+and nationality. Kuwait has a desert and hyper-arid climate,                            by 0.460C every decade between 1980 and 2018.34 At the
+with a long summer season that is usually extremely hot.                                same time, the near-constant demand for workers to build
+Migrants make up almost two-thirds of Kuwait’s 4.5 million                              new buildings and complexes in energy-intensive cities such
+population, and more than 65% of migrants are men, mainly                               as Kuwait continues to grow, giving rise to widening health
+of working age. Many male migrant workers in Kuwait work                                disparities.35 As the authors of the study note:
+in construction, agriculture, fishing and manufacturing. The
+paper concluded that non-Kuwaitis had a higher relative risk                            “Although gradual, increasing average temperatures do not
+of death from hot temperature exposure, with working age                                just affect long-term decision making. They are of urgent
+non-Kuwaiti men having a double to triple risk of mortality in                          and immediate concern where populations are already
+hot temperatures. A previous study on poor air quality effects                          close to thresholds of what is physiologically tolerable,
+and dust storms showed that non-Kuwaiti males, particularly                             particularly if they are exposed either seasonally or all year
+adults, are at heightened risk of death as they tend to spend                           round, or where already-high temperatures are intensified
+more time outdoors, and are exposed to heat and dust storms                             in urban heat islands or by humid conditions which magnify
+more than Kuwaiti nationals.32                                                          the impact on the human body and ability to work.”36
+
+
+29.   Centers for Disease Control and Prevention, National Institute for Occupational Safety and Health, “Criteria for a recommended standard: occupational exposure to
+      heat and hot environments”, (2016).
+30.   FairSquare data analysis, copies on file.
+31.   FairSquare data analysis, copies on file.
+32.   Barrak Alahmad, Ahmed F. Shakarchi, Haitham Khraishah et al., “Extreme temperatures and mortality in Kuwait: Who is vulnerable?” Science of The Total
+      Environment, vol. 732, (25 August 2020).
+33.   Amnesty International “In the Prime of Their Lives: Qatar’s failure to investigate, remedy and prevent migrant workers’ deaths” (26 August 2021)
+34.   Elspeth Oppermann, Tord Kjellstrom, Bruno Lemke et al., “Establishing intensifying chronic exposure to extreme heat as a slow onset event with implications for
+      health, wellbeing, productivity, society and economy” Current Opinion in Environmental Sustainability, vol. 50 (June 2021)
+35.   Barrak Alahmad, Ahmed F. Shakarchi, Haitham Khraishah et al., “Extreme temperatures and mortality in Kuwait: Who is vulnerable?”, Science of The Total
+      Environment, vol. 732, (25 August 2020)
+36.   Barrak Alahmad, Ahmed F. Shakarchi, Haitham Khraishah et al., “Extreme temperatures and mortality in Kuwait: Who is vulnerable?”, Science of The Total
+      Environment, vol. 732, (25 August 2020)
+
+
+                                                                                   19
+                                                                                                                                KILLER HEAT
+
+
+
+
+3.1. What the climate data shows                                         Barrak Alahmad said he was “horrified and deeply alarmed”
+                                                                         at the prospect of areas of the Gulf experiencing 180 days
+FairSquare commissioned Barrak Alahmad, a research fellow                out of 365 days where the temperature exceeds 400C. He
+in the Exposure, Epidemiology and Risk (EER) Program at the              said that even under more optimistic mitigation scenarios
+Department of Environmental Health at Harvard T.H. Chan                  like 1.50C these temperatures would markedly increase heat-
+School of Public Health, and Dominic Royé, head of data                  related deaths in the region and that the consequences were
+science at the Foundation for Climate Research (FIC) in Madrid,          impossible to predict. “These conditions could seriously
+to analyse climate data on the Gulf and to describe what the             disrupt human societies in ways we are just beginning to
+data shows both in terms of the current and projected risks              understand.”
+from heat to workers.
+
+                                                                         3.1.4. Dangerously hot night-time temperatures
+3.1.2. Intensity, frequency and duration of
+heatwaves                                                                The third graph demonstrates not only that the Gulf region
+                                                                         experiences extremely hot days but dangerously hot night
+The Gulf is very hot for extended periods of time. An analysis           time temperatures. The Qatar 2022 World Cup was moved
+of every 121 km2 in the Gulf region from the EU’s Copernicus             from summer to winter time to protect players and supporters
+(ERA5-Land) program based on the period 2012-2021 shows                  from the risk of extreme summer temperatures, which in the
+that in most parts of the Gulf, there are between 100 and                case of the players would have been greatly exacerbated by the
+150 days when maximum daily temperature exceeds 400C.                    highly exertional nature of professional football. This decision
+For the same period, the annual average in New Delhi is 24               is borne out by the comparison of June 2022 temperatures (in
+days. Extreme temperatures are not rare events in the Gulf.              red) with November/December 2022 temperatures (when the
+On the contrary they are present between 3 and 5 months                  tournament took place, in green). The red graph shows that
+of every year.                                                           temperature risks remain high even during night-time when,
+                                                                         as the graph shows, the temperature only dropped below
+“We assess heatwaves by looking into 3 aspects: intensity,
+                                                                         300C eleven times during 28 days in June 2022 and was above
+frequency and duration.” Barrak Alahmad told the Vital Signs
+                                                                         300C for 278 night hours (between sunset and sunrise) of 290
+Partnership. “In the Gulf region, these three aspects are
+                                                                         hours.
+amplified all at once. We see extremely high temperatures,
+occurring with significant regularity, and persisting for several
+                                                                         “The data shows that it made sense for FIFA to move the
+months.” The Gulf is an outlier in this sense; other regions of
+                                                                         World Cup from June to November,” said Barrak Alahmad.
+the world with large working populations do not experience
+                                                                         “Yet, when it comes to the under-paid migrant workers making
+similar heatwave patterns.
+                                                                         less than the minimum wage, who labour in these same
+                                                                         harsh conditions building massive stadiums, the same level of
+3.1.3. “Horrified and deeply alarmed”                                    concern is inexplicably absent.” He drew particular attention
+                                                                         to the consistently high night-time temperatures. “The threat
+The second graph shows how many days of extreme heat the                 of extreme heat doesn’t confine itself to daytime hours. Hot
+region’s major cities experience and how the impact of climate           nights are equally alarming. Without the body’s ability to
+change will increase the number of extremely hot days. Based             find relief from the heat at night, heat stress on organs can
+on historical data and averaging across 31 of the latest climate         accumulate, exacerbating existing conditions, leading to
+change projection models downscaled from NASA (NEX-GDDP-                 illness and, in some cases, death.”
+CMIP6 ) all of the Gulf states are set to experience hugely
+significant increases in the number of extremely hot days even           “Poor and insufficient sleep, which can occur during hot nights,
+if global warming is kept at 1.50C and potentially catastrophic          can increase chronic diseases and accidents,” Dr Dominc Royé
+increases if global warming reaches 30C. These latest state-             commented. “Heat stress at the workplace is an occupational
+of-the-art models show that in Abu Dhabi, for example, the               health hazard that reduces labour productivity. The main
+capital of the UAE which is this year hosting the COP28 climate          question I have is, if workers in the Gulf sleep during the day
+summit, the number of hot days will have increased by 51%                to work at night, do they have good conditions for sleeping in
+by the middle of the century if global temperatures increases            the hottest temperatures of the day?”
+by 1.50C, and by 98% by the end of the century if global
+temperatures increase by 30C.
+
+
+
+
+                                                                    20
+                                                                                                                                                                     KILLER HEAT
+
+
+
+
+Graph 1. Hot days: Annual average number of days with maximum temperature > 400C
+
+
+100    50           100          150
+
+
+
+
+                                                                            Kuwait
+
+
+
+
+                                                                                        Manama
+                                                                                              Doha
+                                                                   Riyadh                                                           Muscat
+                                                                                                              Abu Dhabi
+
+
+
+
+Graph 2. Hot days: Annual average number of days with maximum temperature > 400C
+
+                           Kuwait                                                                Manama                                         Riyadh
+                                       -30C increase
+175                        164                         184
+                                                                                                        162
+                                                                                                                     184                                       183
+                                                                                                                                                  157
+                                                             167                                                     165
+150          139                 158                                                              156                                                          160
+                                    -1.50C increase                                                                                               149
+
+125                                                                              135
+
+                                                                                                                                  117
+100
+
+ 75
+
+ 50
+
+ 25
+
+  0
+
+                            Doha                                                              Abu Dhabi                                        Muscat
+                                                             179
+175
+                                 151                                                                                 170
+150                                                    154                                           139
+                           143                                                                                       143
+125                                                                                                  130
+                                                                                                                                                                      105
+100    107
+                                                                                       86
+
+ 75
+                                                                                                                                                                      53
+ 50                                                                                                                                                44
+
+
+ 25                                                                                                                                                31
+                                                                                                                                        2
+  0
+      1985 - 2014         2036 - 2065            2071 - 2100                    1985 - 2014      2036 - 2065       2071 - 2100   1985 - 2014   2036 - 2065   2071 - 2100
+       historical                                                                historical                                       historical
+
+
+
+
+                                                                                                  21
+                                                                                                                                                   KILLER HEAT
+
+
+
+
+Graph 3: How hot would FIFA’s Men’s Qatar World Cup have been in the summer of 2022?
+
+0C
+
+
+                           +46,00C
+
+
+
+
+40
+
+
+
+
+                                                      +32,00C
+30
+
+
+
+
+20
+
+
+
+
+                   1                                   7                                  14                                 21                             28
+     Days from the start
+
+
+
+
+Graph 4: Hot extremes 2022
+
+                                                                                 Number of days
+                                               DAY                    5     10     20      30     50                    NIGHT
+                                     Number of days with hours                                                 Number of days with hours
+                                         exceeding 400C                                                      exceeding 300C during the night
+
+
+
+
+16
+
+
+
+
+14
+
+
+
+
+12
+
+
+
+
+10
+
+
+
+
+ 8
+
+
+
+
+ 6
+
+
+
+
+ 4
+
+
+
+
+ 2
+
+
+
+
+            Doha            Kuwait City      Manama          Muscat       Riyadh               Doha    Kuwait City      Manama           Muscat   Riyadh
+
+
+
+
+                                                                                    22
+                                                                                                                            KILLER HEAT
+
+
+
+
+                                                                     the temperature stayed above 400C for more than 12 hours
+3.1.5. Long days of extreme temperatures                             out of 24. All five cities experienced long periods of extreme
+                                                                     night-time heat with each city experiencing hundreds of nights
+Graph 4 shows firstly for how many hours every day it stays          every year where the temperature exceeded 300C for 8 hours.
+extremely hot (i.e. above 400C) in five Gulf capitals, and
+secondly for how many hours every night it stays above               Alahmad said that exceptional temperatures such as those
+300C. Doha, Kuwait and Riyadh experienced long days of               presented in the data above require specific and detailed
+extreme temperatures in 2022, with Kuwait a notable and              protection to protect the health and lives of anyone required
+dangerous outlier, experiencing scores of days in 2022 when          to work in them.
+
+
+
+
+     Ganesh Darai: “All my dreams have been shattered.”
+
+     At the end of 2018, Ganesh went to UAE through Good Luck International Manpower. He was connected with a Good
+     Luck agent through a colleague. Ganesh said he paid 350,000 rupees in cash to the manpower company for the travel
+     and visa arrangements, and he spent an additional 150,000 on swimming training, medical examinations and local
+     travel. Determined to give his daughter a bright future, Ganesh dreamt of earning a good salary.
+
+     On arrival in the UAE, he was employed by Federal Security Services, an agency which provides security staff and
+     lifeguards for various companies. As an agency worker, Ganesh worked wherever he was sent by Federal Security.
+     In the beginning, his salary was 1,800 dirhams monthly, which was increased to 2,000 dirhams after six months of
+     employment.
+
+     Ganesh worked 12-hour shifts as a swimming pool lifeguard at several apartment buildings, hotels and a sports complex
+     in the Dubai area for over eighteen months. Much of the work was outside, at rooftop swimming pools under the
+     scorching sun. The heat was unbearable. “The ground was so hot I couldn’t touch it with bare feet,” Ganesh recalled. “It
+     would burn my skin. You can’t imagine how hot it was.” Although he wore sunscreen and a cap, these measures were
+     insufficient to beat the searing heat of summer. “I was given an umbrella. When I felt hot, I used to sit under its shade,
+     but how could it be enough in such hot weather?” he said.
+
+     Though he often felt faint and would sweat heavily, Ganesh couldn’t take even short breaks, let alone rest in an air-
+     conditioned room. “My clothes would be completely drenched in sweat. My body would itch and I developed heat
+     rashes,” he told FairSquare. “But if I took a break, the people in the apartments would complain, and the people from
+     the company I was working for would reprimand me.” He had limited access to drinking water and no time to eat. “I’d
+     get very thirsty but couldn’t drink water because there wasn’t a tap nearby,” he said. “I used to drink one bottle of
+     water a day. Sometimes I didn’t have enough money to buy more.”
+
+     The distance between Ganesh’s accommodation and his workplace was a further problem. He lived in a labour camp
+     in Ajman and commuted by bus to the workplaces in Dubai, spending four to five hours travelling every day, which
+     was unpaid. Combining working hours and travel time, Ganesh spent 16-17 hours at work, six days a week. He would
+     return to his room exhausted, but had to wait for his turn in the kitchen to cook food, as there weren’t enough stoves
+     for workers. He typically went to bed around midnight or 1am. Bitten by bed bugs and mosquitos, and in shared
+     accommodation, he struggled to sleep. “I couldn’t fall asleep easily and quickly. I could sleep only three-four hours. It
+     used to be very difficult the next day because of the sleeplessness in the night,” he explained. Before getting on the
+     bus to work, he’d buy food for breakfast, but often didn’t get a chance to eat it because he’d fall asleep on the journey.
+     About a year after he returned to Nepal from UAE, Ganesh started to experience leg pain and abdominal bloating.
+     Vomiting and struggling to breathe, he visited several hospitals in Pokhara and Tanahun, where doctors suggested he
+     could be suffering from food poisoning or gastritis. Finally, at the Teaching Hospital in Kathmandu, he was diagnosed
+     with kidney failure. Medics asked about his working conditions, and explained that kidney failure can be caused by
+     insufficient water intake and sleep deprivation. Ganesh suspects that his kidney problems resulted from his living and
+
+
+
+
+                                                                23
+                                                                                                                   KILLER HEAT
+
+
+
+
+working conditions in the UAE. He thinks the additional stress following the loss of his father may have exacerbated
+his health problems.
+
+Ganesh’s mother is prepared to donate a kidney to her only son and Ganesh wants a transplant, but lack of money
+means the operation is impossible. “I’ve already spent over 600,000 rupees for pre-medical check-ups. But now we’ve
+stopped because it’s beyond our capacity,” he said. “I’d be very happy if someone could support me financially.”
+Every Monday and Thursday at the National Kidney Center in Tanahun, Ganesh receives dialysis. The treatment is free,
+but he has to find 30,000 to 40,000 rupees every month for medication and transport. With no income, he borrows
+money from relatives and friends. “I don’t have a single rupee now,” he said. “It’s not easy to run the family. My dad
+has already died. I should be taking care of my family. But I became like this. What can I do?” Reflecting on his time
+in the UAE and his hopes before he travelled there, Ganesh said, “All my dreams have been shattered. Everything has
+been torn apart.”
+
+
+
+
+                                                         24
+                                                                                                                                                               KILLER HEAT
+
+
+
+
+                                                                                                                                                                     Artwork by Appupen
+
+
+
+
+4. INADEQUATE HEAT PROTECTION
+   MEASURES IN THE GULF
+None of the Gulf states have laws that adequately mitigate the                          the hours banned in Qatar. Bahrain only starts its ban on 1
+risk posed to outdoor workers by its extremely harsh climate.                           July, where its neighbours begin theirs either at the beginning
+Each country operates a rudimentary summer working hours                                or middle of June. In September 2022 a Bahraini media report
+ban that imposes a blanket ban on work at certain hours of                              said migrant workers were pleading with the Labour Ministry
+the day during the summer months. There is a striking lack                              from respite from the heat, and specifically asking them to
+of consistency in the hours of the day and the times of the                             extend the summer time working ban beyond 31 August. One
+year when these various bans are in force, which underscores                            worker apparently told reporters that an extension to the
+the rather arbitrary and non-scientific character of these                              ban (which was not granted) would be a “wonderful move”
+protections. For example, the UAE bans work for 232.5 hours                             though added that, “our bodies are ready to bear this extreme
+each year, approximately half as much as Kuwait, and 40% of                             temperature.”37
+
+
+Summer hours working bans across the Gulf38
+
+ Country                        Dates ban in force                             Hours of ban                                  Mandatory work stoppages per year
+
+ Bahrain                        1 July to 31 August                            12pm - 4pm                                    248 hours
+
+ Kuwait                         1 June to 31 August                            11am - 4pm                                    460 hours
+
+ Oman                           1 June to 31 August                            12.30pm - 3.30pm                              368 hours
+
+ Qatar                          1 June to 15 September                         10am - 3.30pm                                 588.5 hours
+
+ Saudi Arabia                   15 June to 15 September                        12pm - 3pm                                    279 hours
+
+ UAE                            15 June to 15 September                        12.30pm - 3pm                                 232.5 hours
+
+
+
+
+37.   “Bahrain Workers Plea to Extend Outdoor Work Ban to September”, The Daily Tribune, 1 September 2022
+38.   For a summary of each of the Gulf states’ labour laws see Building Responsibly and ILO Labour Law Factsheets, available online at https://www.building-responsibly.
+      org/internal-resources . Migrant-rights.org have also published a comparison of the Gulf states’ summer working hours bans, available online at https://www.migrant-
+      rights.org/2021/06/summer-midday-work-ban-fails-to-adequately-protect-workers
+
+
+                                                                                   25
+                                                                                                                                   KILLER HEAT
+
+
+
+
+In May 2021, Qatar passed a Ministerial Decision extending                Professor David Wegman, an expert on health and safety in
+the ban on summer working hours and introducing additional                the construction industry has described the Qatari legislation
+measures requiring employers to mitigate the risk to workers              as “an improvement that falls far short of what is necessary
+from Qatar’s harsh climate by taking the following steps:                 for the protection of labourers who are subject to heat stress
+                                                                          exposures of all types”. He told Amnesty International that
+•    completing and regularly updating heat stress risk                   ensuring work is safely performed without risk of heat-related
+     assessments;                                                         illness “is critically dependent on a balance of work and
+•    performing annual health check-ups to diagnose and                   rest periods” and that limits on work “should be determined
+     manage chronic diseases that may contribute to the risk              objectively according to WBGT measurements combined
+     of heat stress; and                                                  with an objective assessment of work effort”. He added that
+•    providing workers with appropriate personal protective               periods of work rest “should not be voluntary” on the basis
+     equipment for the hot weather including thin, loose and              that “individuals are unable to perceive work-rest ratios
+     light-coloured clothing.                                             with sufficient accuracy to rest voluntarily as frequently or
+                                                                          for sufficient duration as is necessary to protect health.”
+Significantly, the regulation includes steps that employers               He said that rather than only banning work in the hottest
+should take to modify work schedules in response to different             hours, efforts needed to be made to understand and manage
+levels of heat stress. Employers must:                                    heat risks throughout the day: “Apart from adapted work/
+                                                                          rest schedules this includes addressing factors such as the
+                                                                          drivers of work tempo and overwork, heat levels in worker
+•    extend the summer working hours ban, prohibiting “work
+                                                                          residencies, and the possibility to abstain from work when
+     in the sun, in outdoor workplaces or in places that are not
+                                                                          feeling unwell. Inadequate cooling and recovery after heat
+     shaded and ventilated” between 10:00 to 15:30 from 1
+                                                                          stress, and heat stress combined with even minor infections,
+     June to 15 September every year;
+                                                                          is likely to compound the risks of working in heat.”
+•    adopt the ‘WBGT heat stress index’ to assess the level of
+     occupational heat stress and stop work if the index rises
+                                                                          Natasha Iskander raised serious concerns about the potential
+     above 32.1°C; and
+                                                                          for the law to encourage “self-pacing” in Qatar’s construction
+•    provide workers with “the right to stop working and
+                                                                          sector:
+     submit a complaint before the Ministry when they have
+     good reason to believe that heat stress is a threat to their
+                                                                          “For workers to self-pace, they need to be able to
+     safety or health”.
+                                                                          consistently and reliably exercise autonomy at the worksite.
+                                                                          Based on the time I spent observing construction sites in
+These measures offer workers greater protection from climate
+                                                                          Qatar, that is almost impossible to imagine. In addition
+risks as compared to Qatar’s previous legal framework and are
+                                                                          to workers’ inherent vulnerability and deportability,
+better than the protective measures in the rest of the GCC,
+                                                                          construction projects work under intense and unpredictable
+largely on account of Qatar increasing the length of time that            time pressures. In this context, the notion that workers could
+blanket work bans are in force. However, according to experts             self-pace is fanciful. The larger issue is that this law shunts
+who spoke to the Vital Signs Partnership, the law not only falls          the primary responsibility to avoid injury onto workers. In
+short of what is needed, but fundamentally fails to adopt a               addition to giving companies a pass, it gives them legal
+robust scientific approach that is based on protecting workers            cover. If a worker suffers from heat injury, now or in the
+from risk. For example, while the use of a WBGT heat stress               future, then it henceforth becomes their fault, formally and
+index is appropriate, the legislation does not complement this            legally, for not self-pacing well enough.”
+with ‘activity modification guidelines’, requiring hourly periods
+of rest depending on the heat-stress index reading and the level          Maggie Morissey, the Director of Occupational Safety at the
+of exertion involved in the work being done. This approach is             Korey Stringer Institute at the University of Connecticut said that
+widely used by military agencies, occupational safety agencies            she “agreed wholeheartedly” with the concerns of Professors
+and governing bodies in athletics in the US. Instead, Qatar’s             Wegman and Iskander. She told the Vital Signs Partnership
+legislation gives workers “the right to stop working” if they feel        that employers should also be required to implement “timely
+heat stress is putting them at risk. This creates a serious risk          communication strategies to inform workers of acceptable
+in the Qatari context as it risks encouraging a culture of “self-         work-to-rest ratios based on environmental conditions” and
+pacing”, which places responsibility on workers to stop work.             noted that some workers in sectors like construction are
+Many workers find this difficult given the deeply unequal                 required to wear heavy personal protective equipment that
+power relations between employees and employers in Qatar.                 further increases the risk of heat stress.
+
+
+
+
+                                                                     26
+                                                                                                                                                                KILLER HEAT
+
+
+
+
+A 2019 “Assessment of Occupational Heat Strain and Mitigating                            measurement to limit exposure. Why don’t we have the same
+Strategies”, commissioned by the ILO and Qatari government,                              thing for heat?” Such approaches do exist. For instance, in
+and carried out by the FAME Laboratory at the University of                              the U.S. state of California, a temperature of 800 Fahrenheit,
+Thessaly in Greece, highlighted that while self-pacing could                             (270C) triggers requirements for employers to provide workers
+be an effective measure for workers who felt empowered to                                with water and shade.43 Singapore, which has a large migrant
+request breaks, the implementation of work-rest ratios was                               worker population and a tropical climate, has a fairly elaborate
+necessary for workers who are not in a position to request rest.                         preventive action plan for heat stress control. It adopts WBGT
+The report stated: “The work-rest ratio strategy offered the                             and Heat Stress Index as indicators of thermal environment
+most effective mitigation for those who were less empowered                              conditions and alerts employees and the public with hourly
+to self-pace and negotiate breaks with their supervisors.”                               readings.44
+Focus group discussions with workers carried out for the FAME
+study confirmed these findings. In cases where workers were                              Negative health impacts of heat are predictable and largely
+empowered, they were able to inform their supervisors about                              preventable if employers adhere to scientifically grounded
+their need to rest, however those who were able to negotiate                             guidance and if workers are fully aware of the risks they face
+breaks with their supervisors “described the peace of mind                               and the steps they need to take to mitigate them. Dunu Roy,
+that came from knowing that they could rest for ten minutes                              the coordinator of the Hazards Centre in India, noted the
+without any pressure to get back to work”.39                                             importance of scientifically sound heat protection and told
+                                                                                         the Vital Signs Partnership that such measures should not
+For Barrak Alahmad, the choice of banning work during                                    be imposed in a top-down way and that they would only be
+particular hours in certain months is an arbitrary approach, “...                        effective if complemented with the right approach to health
+not based on science, based on calendar months. Policymakers                             and safety, which ensures that workers are consulted in the
+pick three to five hours during the day, mainly the hottest                              design and implementation of safety measures and that their
+hours, and they choose three months during the summer                                    lived experience be fully taken into consideration.”“It is also
+and they ban work during those hours. To me, this does not                               necessary that workers understand the basic principles of
+make any sense. Nature does not work this way. Is 11: 59 am                              occupational health and safety”, he said.45
+different from 12: 01 pm? It’s not. Chances are it’s not going to
+make a difference. Heat can also affect night workers- sunlight                          Natasha Iskander told FairSquare that a holistic approach
+is just one factor.”40                                                                   is required. “If we dealt with heat in a way that allowed us
+                                                                                         to really think about protecting lives, it would force us to
+Alahmad with other researchers at Harvard and Kuwait                                     rethink the relationship between work and livelihood, in really
+Institute of Scientific Research showed that the summertime                              meaningful ways, where wages were not the only question,
+midday ban in Kuwait did not result in reduction of workplace                            where safety at work was not the only question, but rather
+injuries.41 Alahmad argues for a quantifiable, risk-based                                the full gamut of supports or components required for decent
+method that can be applied indoors and outdoors, for all                                 livelihood, including things like decent housing, access to
+hours of the day uniformly to protect workers. This is a long-                           nutrition, healthcare” Iskander was highly critical of skewed
+standing approach in occupational health. For example, US                                priorities in the Gulf. “Migrant workers are viewed as a source
+regulation of benzene, a carcinogenic gas found in factory                               of flexibility, their bodies in particular are viewed as a source
+settings, requires employers to monitor workers’ exposure to                             of flexibility. The deadlines are hard, the building designs are
+the toxic substance and ensure safe levels are not exceeded.42                           firm, the cost structure is immovable, but workers’ bodies
+Alahmad points out that this approach fundamentally differs                              are infinitely exploitable. The only real rejection of that
+from the Qatari heat law: “You can’t say workers are banned                              exploitation, the only real proof that further exploitation is not
+from exposure to benzene from June to August. You have a                                 possible is death.”
+
+
+
+
+39.   ILO Project Office for the State of Qatar, “Assessment of Occupational Heat Strain and Mitigating Strategies”, (11 October 2019).
+40.   Interview with Barrak Alahmad, 30 March 2023.
+41.   Barrak Alahmad, Ali Al-Hemoud et al.,“Extreme heat and work injuries in Kuwait’s hot summers”, Occupational and Environmental Medicine, vol. 80, no. 6, (April 2023).
+42.   See Toxic and Hazardous Substance Standards webpage at United States Department of Labor, Occupational Health and Safety Administration website.
+43.   See Heat Exposure - standards webpage at United States Department of Labor, Occupational Health and Safety Administration website.
+44.   Andrea Jia and Yang Miang Goh, “Managing climatic heat stress in Singapore: state of the practice and wearables on site”, presented at 37th Annual ARCOM
+      Conference, (September 2021).
+45.   Email correspondence with Dunu Roy, 12 June 2023.
+
+
+                                                                                   27
+                                                                                                                      KILLER HEAT
+
+
+
+
+Sujan Thami: “I don’t know how much longer I’ll live.”
+
+Five years ago Sujan Thami, 40, travelled from Nepal to work in Qatar through a Kathmandu-based agency called
+Asia Link Services. He paid the agency 10,000 rupees (US$75) and spent a total of around 100,000 rupees (US$750)
+on medical tests, flight tickets, and sundries. The firm had promised him work as a security guard, with a monthly
+salary of 2,200 riyals (US$604). “But they cheated me,” Sujan told FairSquare. “I got neither the salary they
+promised, nor the job.”
+
+Instead, Sujan was employed as a plumber in Qatar, working six days a week. With no fixed hours, he tended to begin
+work at 8am, but had to be ready at any time in case the company received an urgent work request. He frequently
+worked until midnight or the early hours of the morning, compromising his sleep despite being “extremely exhausted”
+from the previous day’s work. He was paid 1,200 riyals (US$330) a month and to earn more, he worked overtime.
+Shortly before he returned home, his salary was increased by 100 riyals (US$27).
+
+The work involved carrying out repairs in hotels and private residences. Sujan described the job as “very difficult”,
+mainly because he often had to work outdoors in searing heat and couldn’t take breaks. “I sweated profusely, I’d be
+completely drenched in sweat. When I squeezed my inner clothes, a lot of sweat would come out of them,” he said.
+“But I wasn’t allowed to rest when supervisors were around. If they saw, they’d complain. My only break was during
+lunch hour.” The indoor work was also gruelling, and involved operating a grinding machine, cutting and fitting large
+pipes, stripping and replastering walls, and drilling.
+
+For two months, Sujan was housed in accommodation which he describes as resembling an “abandoned house”,
+without air-conditioning. He was later moved into a camp in Umm Salal, which was clean and had a kitchen. Sujan
+and his roommates would cook in the evening and save food for the next day’s lunch, but their diet lacked vegetables.
+Sujan also struggled to drink enough water. At an apartment block where he worked - which didn’t have air-conditioning
+at the time - there was only one water cooler between more than 100 workers. The water didn’t stay cool for long due
+to the high temperatures, and workers felt it was unsafe to drink. Sujan took a bottle of water to work with him, but
+this also heated up rapidly in the sweltering climate. He managed to drink about two litres of water a day, but drank a
+lot of chilled drinks too, as these were cheaper and easier to get hold of than water. The need to access cold water led
+Sujan to take extreme measures: “I’d go to the sea during the lunch hour to drink seawater because it was cold,” Sujan
+explained. “I’d splash water on my face. It was very relaxing.”
+
+Towards the end of his nine months in Qatar, Sujan began to experience blurred vision, headaches, vomiting, and the
+need to urinate frequently during the night. His intense workload forced him to delay seeking medical treatment, but
+a week after developing symptoms he went to the Hamad Hospital, where following a series of tests he was told by
+doctors that his kidneys were not fully functioning. “They said I needed to undergo dialysis immediately, but I was so
+scared,” Sujan recalled, “I tried to run away from the hospital, but I was caught by the security guards. Then I was taken
+to a room and given a general anaesthetic. After a couple of hours, when I regained consciousness, I found myself lying
+on a hospital bed. They did surgery on my neck to put in a tube.”
+
+After four dialysis sessions in Qatar, Sujan returned to Nepal. His employer paid for his flight ticket and gave him 1,000
+riyals (US$275). At home, he consulted with doctors and pondered why his kidneys had failed. “I still wonder how it
+happened. Maybe it was due to the difficult work conditions, unsafe water, and low-quality food we were given?”
+said Sujan.
+
+Sujan now regrets going to Qatar. Since returning to Nepal almost four years ago, he’s lived with his sister in Kathmandu
+in order to be near the National Kidney Center for his tri-weekly dialysis. Although the dialysis is provided free of
+charge, he spends around 3,500 rupees on medication, transport, and snacks for each session. Already in debt and with
+no income, he struggles to pay for the medication, and is reliant on money from friends and relatives for the expenses.
+Sujan would like a kidney transplant, but this is unlikely due to the cost. “I’ve seen several dialysis patients dying in
+
+
+
+
+                                                           28
+                                                                                                                    KILLER HEAT
+
+
+
+
+front of my eyes. I was scared to see them. I don’t know how much longer I will live. I may die at any time – today or
+tomorrow. I could live longer with a kidney transplant, but how can I find the money?” asked the father of two. “I feel
+I’m a burden to my family. I don’t know how long they can support me.”
+
+Sujan went to Qatar to improve his poor financial situation. He had no medical conditions at the time. He’d also
+considered moving to another country after making some money in Qatar. “I fell ill before my dreams were met,” he
+reflected. “I feel so bad when I think about my situation and future. How can I explain what I’m going through now? No
+one else can understand what it’s like.”
+
+
+
+
+                                                          29
+                                                                                                                                                               KILLER HEAT
+
+
+
+
+                                                                                                                                                                     Artwork by Appupen
+
+
+
+
+5. LACK OF DATA ON IMPACT OF HEAT
+   ON WORKERS
+Despite the dangerous risks presented by the combination of                              workers face when trying to access healthcare in the Gulf, as
+exertional work in often abusive conditions and the extreme                              described in detail in the second Vital Signs report.46 Professor
+heat of the Gulf region, there is almost no data on the impact                           Vivekanand Jha, Executive Director at The George Institute
+of heat on migrant workers, and the available data on migrant                            for Global Health, India, and Chair of Global Kidney Health at
+worker deaths does not register any fatalities to heat stress,                           Imperial College London told the Vital Signs Partnership that
+nor record heat as an underlying cause in any deaths.                                    the inability of workers to access healthcare was in all likelihood
+                                                                                         “a critical factor” behind the high rate of unexplained deaths
+The lack of any data on heat-related deaths reflects broader                             in the Gulf.
+failures in relation to the investigation and certification of
+migrant worker deaths in the Gulf. Of the approximately                                  Dr. Birat Krishna Timalsina, a cardiologist at the Shahid Gangalal
+10,000 deaths of migrant workers from south and southeast                                National Heart Centre and Metro Hospital in Kathmandu told
+Asia in the Gulf annually, more than one out of every two                                the Vital Signs Partnership that failure to provide easy access
+are effectively unexplained, which is to say that deaths are                             to healthcare would be a contributory factor in the number
+officially certified without any reference to an underlying                              of preventable deaths, particularly in an environment where
+cause, with terms such as “natural causes” or “cardiac arrest”                           workers are exposed to extreme heat, or other environmental
+appearing on death certificates instead.                                                 risk factors, and high levels of stress.47 Another Nepalese
+                                                                                         doctor we spoke to in the course of our research noted that
+This exceptionally high rate of unexplained deaths is largely a                          if a patient’s medical history is not available and doctors don’t
+factor of the systematic failure of the Gulf states to investigate                       see the patient’s symptoms prior to death, “they have few
+deaths (as detailed in the first Vital Signs report), but it is                          clues as to what caused their death … unless an autopsy is
+also partly a product of the systemic obstacles that migrant                             performed.” This is a problem, since invasive autopsies have
+
+
+
+46.   Vital Signs Partnership, “The Deaths of Migrants in the Gulf”, (March 2022) and “The Cost of Living: Migrant Workers’ Access to Health in the Gulf”, (November 2022)
+47.   Vital Signs Partnership, “The Cost of Living: Migrant Workers’ Access to Health in the Gulf”, (November 2022).
+
+
+                                                                                   30
+                                                                                                                                                                 KILLER HEAT
+
+
+
+
+traditionally been the subject of some sensitivity in the Gulf                            region to mandatory private health insurance, described in our
+region and they are carried out rarely.48 Despite this sensitivity,                       second report, is likely to further restrict access to healthcare
+the Gulf states currently overwhelmingly rely on invasive                                 for migrant workers.
+autopsies as the primary method of identifying cause of
+death, and have largely ignored significant advances in the                               The countries that send workers to the Gulf cannot on their
+non-invasive techniques and technologies that are available                               own resolve these issues, but, as recommended in the first
+to pathologists. Professor Dr. Harun-Ur-Rashid, Professor from                            Vital Signs report, they can publicly press for the above steps
+Sir Salimullah Medical College Mitford Hospital in Dhaka told                             to be taken, and they can make available all historical data
+the Bangladeshi rights group and Vital Signs partner member                               on deaths of overseas workers, disaggregated by destination,
+RMMRU that Bangladeshi health authorities could perform                                   occupation, age, gender, date of death and cause of death.
+autopsies on bodies that returned without a recognised cause                              By doing so, and notwithstanding the poor quality of the data
+of death on the death certificate, but currently no origin                                they receive from the Gulf states, they would facilitate effective
+states do this as a matter of course.49                                                   analysis by public health experts and shine a light on the poor
+                                                                                          investigation and certification of migrant worker deaths in
+A 2021 International Labour Organization (ILO) report                                     the Gulf. Unfortunately, origin states generally do not make
+analysing work-related deaths and injuries in Qatar made the                              available useful data on cause and date of death and other
+following significant recommendation on “natural causes”,                                 important characteristics such as sex, age and occupation.
+unexplained deaths of death, and autopsies:
+                                                                                          Nepal and the Philippines provide the most detailed data
+                                                                                          on the deaths of their nationals abroad. Nepal makes its
+“There is a need to review the approach taken to investigating
+                                                                                          data public, but the most recent report from its Ministry of
+deaths of seemingly healthy young workers from “natural
+                                                                                          Labour, Employment and Social Security, which lists deaths
+causes”, to be able to determine whether they are in fact
+                                                                                          into seven broad categories, does not give any indication
+work-related, and ensure more accurate identification of the
+                                                                                          that heat is either a primary cause of death or a contributory
+cause. This is important for OSH [occupational safety and
+                                                                                          factor in the deaths of its nationals abroad.51 Data released
+health] data collection purposes, but more importantly to
+                                                                                          by the Philippine Statistics Authority in response to an RTI
+ensure workers’ families receive due compensation. There is
+                                                                                          request submitted by the Center for Migrant Advocacy, is
+a need to cast a wider net when identifying possible work-
+                                                                                          disaggregated for each country of death by occupation, age
+related injuries at the outset, as they may otherwise not be
+                                                                                          bracket and cause of death, but there is no mention of heat
+identified in secondary reviews. For example, investigations
+                                                                                          as a cause of death. The only data available in Pakistan relates
+by the labour inspectorate should be made more systematic
+                                                                                          to death claims made to the State Life Emigrants’ Insurance
+in cases of deaths of “natural causes” that meet certain
+                                                                                          Fund. In Bangladesh, the Refugee and Migratory Movements
+criteria, e.g. young men who work outdoors. There is
+                                                                                          Research Unit was able to obtain country-specific data from
+already a proposal to formalize linkages at the operational                               the Shahjalal International Airport, Dhaka, where more than
+level among ADLSA [the labour ministry], MOPH [the                                        90% of deceased Bangladeshis, including the vast majority of
+Ministry of Public Health] and MOI [Interior Ministry] to                                 bodies of migrant workers from the Gulf states, are received.
+share information and conduct investigations on specific                                  However, no data is available on the causes of deaths nor
+cases that need further investigation. In addition, more                                  on the characteristics of the returning deceased migrants.
+consultation is required on the situations in which autopsies                             In India, through RTI requests, parliamentary questions, and
+may be viable from a legal, cultural, medical and practical                               analysis of fragmented data sets shared by Indian embassies
+perspective.”50                                                                           in the Gulf, it is possible to make some assessment of the
+                                                                                          circumstances of the deaths of Indian nationals, but there is
+The first Vital Signs report recommended that the Gulf                                    no reference in any of these data sets to the role of heat in
+states establish specialised teams of inspectors and medical                              causing or contributing to deaths.
+examiners to ensure that all deaths of migrant workers are
+investigated and certified in accordance with international                               The absence of any useful data on this issue is all the more
+best practice, and that they introduce non-invasive and verbal                            alarming in light of the existence of numerous studies that
+autopsy procedures. No such steps have been taken, to our                                 have clearly established a causal link between extremely high
+knowledge. To compound this inaction, the gradual shift in the                            temperatures and increased rates of death in other parts of
+
+
+48.   Mohammed Omar Sohaibani, Autopsy and Medicine in Saudi Arabia, 1993, Annals of Saudi Medicine, 213-214
+49.   Comments at Policy Maker Engagement Event on Labour Migrants’ Access to Healthcare in the Gulf States in Dhaka, Bangladesh, organised by Refugee and Migratory
+      Movements Research Unit (RMMRU), 7 June 2023.
+50.   International Labour Organization “One is too many: The collection and analysis of data on deaths and injuries in Qatar”, (November 2021).
+51.   The categories are cardiac arrest, heart attack, natural causes, traffic accident, suicide, workplace accident and ‘other causes’. See Government of Nepal Ministry of
+      Labour, Employment and Social Security “Nepal Labour Migration Report 2022” The report refers to the findings of the first Vital Signs report on heat on page 108.
+
+
+                                                                                    31
+                                                                                                                                                             KILLER HEAT
+
+
+
+
+the world. Good data is key to identifying the role of heat                             By way of example, the European heatwave of 2022 saw the
+in deaths, because in individual cases, as noted by Natasha                             deaths of more than 15,000 people, according to the World
+Iskander, it can be “difficult to discern under the best of                             Meteorological Organization, which gathered data from
+circumstances” and “a definitive determination through                                  public health authorities in the countries affected.53 A Lancet
+autopsy is difficult”.52 Barrak Alahmad told FairSquare that it                         study of baseline mortality data from 43 countries across five
+can be common for overworked doctors to miss such cases                                 continents, published in 2021, found that deaths related to
+when certifying deaths. Both experts concurred on heat’s long                           hot temperatures increased in all global regions from 2000 to
+term contribution to a wide variety of potential fatal diseases.                        2019, indicating that global warming due to climate change
+“Public Health doctors and epidemiologists are able to detect                           will make this mortality figure worse in future.54
+[the contribution of heat as an underlying cause of deaths]
+statistically by looking at a time series variations of population
+deaths and temperature”, said Barrak Alahmad.
+
+
+
+
+52.   Email from Natasha Iskander, 6 June 2023.
+53.   World Meteorological Organization (WMO), State of the Global Climate 2022, (2023).
+54.   Qi Zhao, Yuming Guo et al., “Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage
+      modelling study” The Lancet, (2021).”
+
+
+                                                                                  32
+                                                                                                                               KILLER HEAT
+
+
+
+
+6. CONCLUSIONS AND 				
+   RECOMMENDATIONS
+Exposure to extreme heat affects cognition, causes heat                      administrative proceedings and to refer serious violations
+cramps, heat exhaustion and heat stroke, and leads to                        for criminal prosecutions.
+heightened risks of death from common cardiovascular
+conditions. Long-term exposure to heat is associated with                •   Make all necessary healthcare for low paid migrant
+the development of chronic kidney disease in people working                  workers free of charge at the point of care, irrespective
+outdoors. Heat exposure of this nature is widely experienced                 of workers’ immigration status or their possession of
+by migrant workers in the Gulf countries, and is set to be an                identity documents. Ensure that fully resourced clinics
+urgent issue globally as temperatures rise due to climate                    and emergency rooms are in close proximity to areas with
+change. Protecting workers from exposure to heat requires                    large populations of low-paid migrant workers.
+ambitious action and includes enabling workers to access
+adequate accommodation, nutrition and healthcare. Current                •   Commit to funding the healthcare costs, including kidney
+heat protection measures in the Gulf are inadequate, but the                 dialysis, of migrant workers who return to their countries
+Gulf countries have an opportunity to step-up their approach                 requiring treatment for chronic kidney disease they
+and lead the way in setting a high standard for others to follow.            contracted in the Gulf.
+
+
+
+Recommendations to the                                                   Recommendations to the
+governments of Gulf Cooperation                                          governments of origin states
+Council (GCC) states                                                     •   Make available all historical data on deaths of overseas
+                                                                             workers, disaggregated by destination, occupation, age,
+•    Adopt a risk-based, rather than a calendar-based approach
+                                                                             gender, date of death and cause of death. This data
+     to limit workers’ exposure to heat. Pass legislation to
+                                                                             should be available online and presented in a way that
+     ensure that employers are required to provide workers
+                                                                             facilitates effective analysis by public health experts.
+     with breaks of an appropriate duration, in cooled, shaded
+     areas, when there is an occupational risk of heat stress;
+                                                                         •   Commission and publish studies into the prevalence of
+     mandatory break times should take into account the
+                                                                             CKDu among nationals returning from the Gulf, which
+     environmental heat stress risks along with the exertional
+                                                                             should include full details of the cost of their treatment
+     nature of the work being performed.
+                                                                             and the proportions of those costs that are paid for by the
+                                                                             government, private insurers, or the patients themselves.
+•    Require all employers to ensure workers have easy access
+     to water and chilled food storage facilities at work sites,
+                                                                         •   Call on the Gulf states to: enhance investigation
+     and fully air-conditioned accommodation. Stress to
+                                                                             procedures for migrant worker deaths; commission
+     employers that malfunctions in air conditioning should
+                                                                             independent investigations into the causes of migrant
+     be treated as a maintenance priority.
+                                                                             worker deaths; enhance legal protection from heat stress.
+•    Ensure access to primary health care where preventable
+                                                                         •   Publicly press governments of the GCC states to improve
+     conditions are identified early and avoided.
+                                                                             access to healthcare for migrant workers: highlight
+                                                                             existing barriers and urge their removal.
+•    Conduct a study into the prevalence of CKDu or early
+     stage kidney disease among low-paid migrant worker
+     populations.
+
+•    Ensure that labour laws and occupational safety and
+     health regulations align with international standards, that
+     migrant workers are fully informed of regulations and
+     are adequately trained, and that labour inspectorates
+     are properly resourced and empowered to instigate
+
+
+
+                                                                    33
+     KILLER HEAT
+
+
+
+
+34
+     KILLER HEAT
+
+
+
+
+35
+vitalsignsproject.org
+

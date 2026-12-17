@@ -1,24 +1,19 @@
-# YouTube for every corridor: state (17 Dec 2026, evening)
+# Where the video work stopped (17 Dec 2026, about 21:35, usage limit)
 
-Method: CORRIDOR.md (writer), CHECK.md (fresh checker, writes roads/<road>/check.md), FINISH.md (writer puts it in the guide).
+All of it is UNCOMMITTED in the worktree `kb-videos` (branch video-portals). Rules: end of CORRIDOR.md. Merged already: waves 1 to 3 and the Bangladesh and Saudi portals (#34 to #40). Readers use scripts/transcribe.py and watch_screen.py; limit $18, about $12.5 used.
 
-- **Wave 1: done.** Malaysia is pull request 34 (merge first), the other seven are pull request 35. Both wait for Abrar's yes.
-- **Wave 2: branch `corridors-wave2`, in the kb-chains worktree.** First japan, greece, united-kingdom, saudi-other. Then north-america, lebanon-iraq, southeast-asia.
-- **Wave 3:** balkans, romania-bulgaria, cyprus-malta, islands, russia-central-asia, spain-france.
-- After each wave: rows in roads/roads.csv, `scripts/dashboard_data.py`, the dashboard, the FAQ's country list, LOG.md, one pull request, ask before merging.
-- Then Abrar tests the bot.
+| Batch (facts) | Written | Checked | Next |
+|---|---|---|---|
+| scams (SC) | yes | roads/scams/check.md | writer a0ca41c was applying it: look if done, then send WITH money-back |
+| money-back (MR) | yes | fixed, ready | send with scams; headings that are its own are in its last report: the three "I paid...", "If his cheque bounces", "The village court" |
+| portals-asia (AV) | yes | checker running: roads/portals-asia/check.md | FIRST: HiKorea break-in of 14 December |
+| portals-gulf (GV) | yes | checker running | Qatar: 14 or 90 days to leave |
+| skills (TR in global/skills) | yes | checker running | new guide |
+| trouble (global/services "When it goes badly wrong") | yes | no checker yet | start one; roads/trouble/for-others.md has portal corrections |
+| women | being written | no | new guide global/women |
+| work-money, portals-europe, home | videos being read | no | continue the writers |
 
-## After wave 3: the video map (Abrar, 17 Dec 2026)
+How to send one batch alone: take origin/main in a clean worktree, bring over only lines and rows whose facts are that batch's (see /Users/rarba/.claude/jobs/c9419178/tmp/addsa.py for how Saudi was done), build, kb:check, LOG entry, pull request, merge when checks pass. GitHub refuses saved pages with a site's own map key (pk.eyJ...): blank it.
 
-Abrar wants every useful kind of video, and they should close our Need to knows. `atlas/VIDEO-MAP.md` has sixty kinds in eight groups, each tried on YouTube, with how many open questions each might close (`atlas/questions.csv`, sorted by a cheap model: a guide, not a fact). 1,139 of 2,630 questions could be answered by a person or a screen; 553 of those are serious.
-
-Order: A portals, apps and checking papers (339 questions) with B scams, brokers, agencies, money back (267); then C getting ready and leaving (skills, TTC, tests, medical, airport), D the work and the money, E trouble, F women, G family and coming home, H the bigger picture.
-
-Method differences:
-- **Screen recordings need eyes.** `atlas/see_first_try.py` sends the whole small video (480p) to Gemini Flash-Lite through OpenRouter: every screen and button, under one cent for four minutes. Checked by eye on one video (AK9xsrxCjkg, Qiwa transfer): right. Turn it into a proper script with the same spending ledger. Check every step against the official site, and give the date: apps change.
-- Each reader gets the open questions of its kinds from atlas/questions.csv and reports which are answered, half answered, or not. Remove or reword the Need to know in the guide when it is answered.
-- Adverts for jobs are evidence of what sellers say, never advice.
-- Agencies are named only for what a dated source said; never as proven unless a court or the government said so. The guides never teach forging or a fake "contact medical" or "airport contract".
-- YouTube has almost nothing on: the wait in the middle of a deal, brokers explaining themselves, money that came back, depression, second-timers. These need interviews (agency manager meeting, returnees).
-
-Spending limit raised to $18 in scripts/transcribe.py: Abrar, 17 Dec 2026: "You can use more than $3".
+Other branches: `who-said-it` in kb-chains (agent a003d00 rewrites "one man says" into who, where, which video; uncommitted). `bot-who-said-it` in kb-bot-who (agent a89a3c7: who said it in the sentence, at most one video link; Abrar must see samples before it goes live). `readme`: pull request 41, waits for Abrar's yes.
+After each batch: dashboard (artifact f7aa8388) and the one-file copy.
