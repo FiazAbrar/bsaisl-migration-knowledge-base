@@ -1,0 +1,41 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR LEBANON, BY YEAR, MONTH AND JOB NAME
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026. Added up from the saved monthly counts (passes/2026-12-17-jobs-study/map/clearances.csv). December 2026 is counted to the 16th. Job names that differ only in capital letters are added together.
+
+A clearance is permission to leave. It doesn't show that the person flew, what work they found or what they earned.
+
+2023: 2,586 in all; men 1,992; women 594.
+2024: 4,230 in all; men 3,548; women 682.
+2025: 4,044 in all; men 3,872; women 172.
+2026 (to 16 December): 3,856 in all; men 3,518; women 338.
+
+By month:
+2025-01: 0
+2025-02: 0
+2025-03: 662
+2025-04: 874
+2025-05: 645
+2025-06: 137
+2025-07: 183
+2025-08: 555
+2025-09: 241
+2025-10: 318
+2025-11: 153
+2025-12: 276
+2026-01: 341
+2026-02: 504
+2026-03: 30
+2026-04: 104
+2026-05: 183
+2026-06: 299
+2026-07: 507
+2026-08: 424
+2026-09: 430
+2026-10: 361
+2026-11: 417
+2026-12: 256
+
+2025, male, biggest job names: cleaner 3,455; aircraft cleaner 95; worker 83; a casual worker 57; labour 43; farmer 30; general labour 26; cleaning labour 19; agent 10; cleaner team leader 7; 3g/4g smaw 6; agriculture labour 5.
+2025, female, biggest job names: cleaner 97; house keeper 40; aircraft cleaner 14; house worker 11; house keeper female 7; worker 2; garments worker 1.
+2026, male, biggest job names: cleaner 2,974; porter 162; farmer 81; gas worker 79; architect 54; a casual worker 28; agent 21; business 21; house keeper 20; cleaning labour 13; general labour 11; worker 10.
+2026, female, biggest job names: cleaner 134; architect 113; house keeper female 24; agent 24; house keeper 13; worker 11; house worker 7; architect engineer 5; expert 4; general labour 1; housemaid 1; cleaning supervisor 1.

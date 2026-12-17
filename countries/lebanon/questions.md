@@ -4,13 +4,15 @@ These are the questions the Lebanon doc can't yet answer, grouped by the doc's s
 
 ## Background
 
-- Did the Ministry of Expatriates' Welfare stop or restrict sending workers to Lebanon again after the war resumed on 28 February 2026?
-- Of the workers BMET cleared for Lebanon in 2024 and 2025, how many were women?
+- Has the Embassy or the Ministry of Expatriates' Welfare said since April 2026 which parts of Lebanon are safe to work in?
 - In 2026, does a Lebanon domestic-worker job still come through a Dhaka agency and a village sub-agent, or mostly through relatives already in Lebanon?
 - Do men go to Lebanon on visas sold with no real job behind them, who sells them in Lebanon, and for how much?
 - What does a woman pay to go to Lebanon as a domestic worker in 2026, and what does a man pay for a farm, concierge or company job?
 - What monthly wage does a Bangladeshi domestic worker get in 2026, and is it paid in US dollars or Lebanese pounds?
 - Do Lebanese employers in 2026 still keep Bangladeshi domestic workers' passports, and how does a worker get hers back?
+- What does a new live-in house worker earn in 2026, in dollars, and with what rest?
+- Why were 113 of the 338 women cleared in 2026 named as architects?
+- Does anyone at KAFA or Caritas speak Bangla?
 
 ## Work visa: domestic worker
 
