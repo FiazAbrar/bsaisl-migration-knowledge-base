@@ -7,7 +7,8 @@ Each file holds the video's details, the transcript with times and speakers, You
 numbers that only one of the two has. A video already done is skipped and never paid for twice.
 Stops before a video that could pass LIMIT_USD. Only Abrar raises the limit.
 """
-import base64, csv, datetime, fcntl, glob, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.request
+import base64, csv, datetime, fcntl, glob, json, os, re, subprocess, sys, tempfile, threading, time, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 LIMIT_USD = 0.25
 PER_MINUTE = 0.004          # what we assume before knowing: nearly three times the 0.00144 measured
@@ -19,6 +20,10 @@ ENV = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(PASS))), "kb-
 ASK = ("Write down exactly what is said in this recording, in Bangla script, from the first second to the last. Start each "
        "turn with the time as minutes and seconds in square brackets, like [0:07] or [3:42], and the speaker (A, B, C). Write numbers as digits. Keep English and Arabic words as they are said. "
        "Don't translate, summarise, correct or skip anything. Write [unclear] where you can't make it out.")
+
+
+MONEY = threading.Lock()
+held = 0.0                 # set aside for videos being transcribed now
 
 
 def spent():
@@ -103,6 +108,9 @@ def one(road, video):
         url = f"https://www.youtube.com/watch?v={video}"
         r = run("yt-dlp", "-q", "--no-warnings", "-f", "ba[ext=m4a]/ba", "--write-info-json", "--write-auto-subs", "--write-subs",
                 "--sub-langs", "bn,bn-orig", "--sub-format", "vtt", "-o", os.path.join(tmp, "v.%(ext)s"), url)
+        if not glob.glob(os.path.join(tmp, "v.m4a")):  # captions refused or the sound blocked: try once more without captions
+            time.sleep(5)
+            r = run("yt-dlp", "-q", "--no-warnings", "-f", "ba/b", "--write-info-json", "-o", os.path.join(tmp, "v.%(ext)s"), url)
         info = glob.glob(os.path.join(tmp, "*.info.json"))
         sound = [f for f in glob.glob(os.path.join(tmp, "v.*")) if f.rsplit(".", 1)[-1] in ("m4a", "webm", "mp3", "opus", "mp4")]
         if not info or not sound:
@@ -110,18 +118,27 @@ def one(road, video):
             return
         i = json.load(open(info[0], encoding="utf-8"))
         minutes = (i.get("duration") or 0) / 60
-        if spent() + minutes * PER_MINUTE > LIMIT_USD:
-            sys.exit(f"STOPPED before {video}: ${spent():.2f} spent, limit ${LIMIT_USD:.2f}. Only Abrar raises it.")
+        global held
+        with MONEY:
+            if spent() + held + minutes * PER_MINUTE > LIMIT_USD:
+                print(f"STOPPED before {video}: ${spent():.2f} spent, limit ${LIMIT_USD:.2f}. Only Abrar raises it.")
+                return
+            held += minutes * PER_MINUTE
         run("ffmpeg", "-v", "error", "-y", "-i", sound[0], "-ac", "1", "-ar", "16000", "-b:a", "32k", "-f", "segment",
             "-segment_time", str(CHUNK), os.path.join(tmp, "part%03d.mp3"))
         parts, warn = [], []
         for n, p in enumerate(sorted(glob.glob(os.path.join(tmp, "part*.mp3")))):
             text, usd, why = ask(p)
-            log(video, min(minutes - n * 10, 10), usd, why or "")
+            with MONEY:
+                log(video, min(minutes - n * 10, 10), usd, why or "")
             if why == "length":
                 warn.append(f"part {n + 1} was cut off")
             parts.append(shift(text, n * CHUNK))
+        with MONEY:
+            held -= minutes * PER_MINUTE
         text = "\n".join(parts)
+        if text.count("[") > 12 * max(minutes, 1) * 3:  # a time on every word: keep one a line
+            text = re.sub(r"(?<!^)(?<!\n)\[\d+:\d+\]\s*(?![A-C]\b)", "", text)
         lines = [x for x in re.sub(r"\[\d+:\d+\]\s*\w:", "", text).splitlines() if len(x.strip()) > 12]
         if lines and len(set(lines)) < 0.7 * len(lines):
             warn.append("many repeated lines: the model may have looped")
@@ -147,6 +164,6 @@ if __name__ == "__main__":
         sys.exit(__doc__)
     else:
         with open(os.path.join(PASS, "scripts", ".lock"), "w") as lock:
-            fcntl.flock(lock, fcntl.LOCK_EX)  # one at a time, so two agents can't pass the limit together
-            for v in sys.argv[2:]:
-                one(sys.argv[1], v)
+            fcntl.flock(lock, fcntl.LOCK_EX)  # one run at a time; inside it, eight videos at once
+            with ThreadPoolExecutor(8) as pool:
+                list(pool.map(lambda v: one(sys.argv[1], v), dict.fromkeys(sys.argv[2:])))
