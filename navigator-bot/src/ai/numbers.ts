@@ -67,6 +67,11 @@ function amounts(text: string): Amount[] {
   return out;
 }
 
+/** Does this text name a sum of money or another figure worth looking up ("4 lakh", "১ হাজার বেসিক", "110")? */
+export function hasAmount(text: string): boolean {
+  return amounts(text).some((a) => a.value >= 100);
+}
+
 /** Is `n` the sum, difference, product or quotient of two of these numbers, give or take 1% for rounding? */
 function follows(n: number, from: readonly number[]): boolean {
   const near = (x: number) => Math.abs(x - n) <= n * 0.01;

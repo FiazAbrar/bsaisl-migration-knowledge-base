@@ -86,7 +86,14 @@ export function systemPromptParts(
     .replaceAll("{{SHARED_CONTENTS}}", contentsOf(kb, "shared"))
     .replaceAll("{{COUNTRY_CONTENTS}}", contentsOf(kb, "country"));
 
-  const memory: string[] = [];
+  // Here, next to the messages, because the model kept missing these two rules in the long fixed part, and a reply
+  // written without opening a guide never sees the reminder in tools.ts.
+  const memory: string[] = [
+    'How to sound, every time: never use the word স্বাভাবিক (normal) about a feeling, not even to say it is not normal, and never write "বুঝতে পারছি"; say something about this person\'s own case ' +
+      "instead. Never state as known what they haven't told you (who the sponsor is, that they were cheated). If " +
+      "their message only says thanks, that they feel better, or good night, with no question about going abroad, the " +
+      "whole reply is one or two warm lines: no advice, no reminder about money, papers or what to do tomorrow.",
+  ];
   memory.push(`Channel: ${ctx.channel}.`);
   if (ctx.lang === "en")
     memory.push(
