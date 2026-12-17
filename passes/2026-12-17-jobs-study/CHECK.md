@@ -17,3 +17,11 @@ Also judge what `roads/<road>/findings.md` says is wrong or old in the guide: is
 **Your report goes in `roads/<road>/check.md`:** how many sentences checked, then only real problems, worst first, each with the sentence, what the source says (quote and time) and the exact replacement with ids; then the guide fixes. Don't report style. The writer works from this file, so it must stand on its own.
 
 Final message, under 120 words: the two or three worst problems, and anything urgent for someone deciding today.
+
+## The rule on sources (Abrar, 17 December 2026; it applies to everything)
+
+- **A source we can link is enough.** A video, a news report, a study or an official page: if it says it and we cite it (a video with its minute), it can go in. Don't wait for a court, a government or a second source, and don't drop something because only one person says it.
+- **Say it plainly, and say who says it.** "Jamuna TV showed in March 2026 that X Overseas took Tk 4 lakh each and gave false visas. Don't pay them." No "alleged", no padding. **Never just "one man says" or "a presenter says".** Say who he is, where, and in which video: "A welder in Dammam says ... (Probashi Bangla Vlog, September 2026) [YT0012]". Who: the job and the place, or the name if it is his own channel or he is a public person; a worker filmed by others is told by job and place, not by name. In a part where the same person speaks again, introduce him once, then "the same welder".
+- **Name agencies, companies and employers** for what the source shows they did. Make sure it is the right one (RL number, exact name).
+- **Take no true detail out of a guide.** Update what is old and say since when. Every transcript stays whole.
+- What doesn't change: the quote must really be in the source; a newer or official source wins over an older one where they differ, and we say so; a private victim's name, phone or address isn't needed; a guide never teaches an irregular route or how to forge.

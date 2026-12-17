@@ -1104,7 +1104,7 @@ The names below are the portal's own, read on 17 December 2026 without logging i
 7. The form asks whether to keep your information confidential [PV0008].
 8. If the page gives you a reference number, write it down. The stages the portal can show are: received, inquiry officer assigned, inquiry report submitted, established or not established, arbitration, resolved or not resolved, and sent to the ministry [PV0012]. Go to every hearing you are called to.
 
-Keep a copy of everything you send, even if nobody answers: one adviser tells migrants it can serve as proof in a later case [PV0017].
+Keep a copy of everything you send, even if nobody answers: the adviser of the channel Bibek Unmochan tells migrants it can serve as proof in a later case (July 2025) [PV0017].
 
 **How complaints ended before the online form.** OKUP, a migrant workers' organisation, studied 85 complaints made to BMET between November 2024 and June 2026, before the form opened on 30 July 2026. 52 were still waiting, 28 were settled and 5 had stopped [PV0013]. Compensation covered 15% of what men had spent and 12% of what women had spent [PV0014]. Half of the settled cases brought Tk 30,000 to 50,000, and most women got Tk 15,000 to 30,000 [PV0020]. 44% waited up to 12 weeks for the first hearing, and 29% were never called [PV0015]. Some complaints vanished from the records although the worker had a receipt [PV0016]. To file with the police instead: see File a police case.
 

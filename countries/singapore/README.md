@@ -789,7 +789,7 @@ Get these ready before the employer applies: the Work Permit can't outlast your 
 
 What private training centres promise, and how to check one: Skills and training guide, Private centres.
 
-Before you pay a training centre, read "Building work in Singapore" in the Jobs abroad guide: in September and October 2026 two men in Singapore said on video that tests in Bangladesh were stopped or had almost no places. We could not confirm this officially.
+Before you pay a training centre, read "Building work in Singapore" in the Jobs abroad guide: in September and October 2026 a door installer in Singapore (MX Saidur Rahman) and Nuruzzaman, a Bangladeshi there who makes videos (nuruzzaman bd), said that tests in Bangladesh were stopped or had almost no places. We could not confirm this officially.
 
 <a id="construction-the-seck"></a>
 

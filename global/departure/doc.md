@@ -66,11 +66,11 @@ You need an email address, a phone that receives codes, and your NID. Under 18, 
 
 **Found a mistake after you submitted?** You can't change it online [PV0044]. Take the printed application summary and your correct papers to the passport office; it is corrected at enrolment [PV0010]. **A printing mistake in the new passport** must be reported to your regional office within one month [PV0011].
 
-**Fake messages and helpers.** A real passport SMS comes from the name "E-PASSPORT BD" and never contains a link [PV0057, PV0017]. The passport department says it never sends a message or link about paying to correct an application; those come from cheats [PV0056]. Passport call centre: 16445, or +88 09666716445 from abroad [PV0013]. On 2 November 2026 a drive against brokers around the Agargaon office in Dhaka caught 12 people, and seven were jailed, one channel reported [PV0018].
+**Fake messages and helpers.** A real passport SMS comes from the name "E-PASSPORT BD" and never contains a link [PV0057, PV0017]. The passport department says it never sends a message or link about paying to correct an application; those come from cheats [PV0056]. Passport call centre: 16445, or +88 09666716445 from abroad [PV0013]. On 2 November 2026 a drive against brokers around the Agargaon office in Dhaka caught 12 people, and seven were jailed, the channel Techno Mahin reported (November 2026) [PV0018].
 
 #### Correcting a passport
 
-**The rule.** If your passport and NID differ, the passport is reissued with what the NID says: your name, your parents' names, your date of birth [PV0053]. For someone under 18 the birth certificate counts, and a school certificate may be looked at too [PV0053]. This is the Home Ministry's circular of December 2022, still linked on the passport department's website. So if the NID is wrong, correct the NID first, or you pay the passport fee for nothing. A man who showed his own correction in June 2026 says a wholly different name is not accepted [PV0058].
+**The rule.** If your passport and NID differ, the passport is reissued with what the NID says: your name, your parents' names, your date of birth [PV0053]. For someone under 18 the birth certificate counts, and a school certificate may be looked at too [PV0053]. This is the Home Ministry's circular of December 2022, still linked on the passport department's website. So if the NID is wrong, correct the NID first, or you pay the passport fee for nothing. The man who runs the channel Farabi Bhai, who showed a correction in June 2026, says a wholly different name is not accepted [PV0058].
 
 A correction is a new application (a reissue), with the same fees and the steps above. The difference, from his screen recording:
 1. Under ID Documents choose that you already have an electronic passport (or an MRP, the older machine-readable one). As the reason for reissue choose "DATA CHANGE" [PV0022]. Type the old passport's number and dates.
@@ -102,12 +102,12 @@ It is the government's own website, and you or someone you trust can do it for y
 1. Type **pcc.police.gov.bd** yourself. Press Registration, fill it in from your NID, then Sign in and press Apply.
 2. Choose the country you are going to and copy your details exactly as in the passport. A mistake here comes out on the certificate [PV0002]. Then fill in the addresses: the police check you at the present address.
 3. Upload the scans. Read the last page slowly. After "Final Submit" nothing can be changed [D0011]. Write down the reference number.
-4. Press Payment. You can pay by bKash, Nagad or Rocket [PV0003]. A November 2026 recording shows Tk 1,500 plus a Tk 15 charge [PV0004]. From 21 December 2026 the fee is Tk 1,725, plus the bank's, card's or mobile wallet's charge [PF0001].
+4. Press Payment. You can pay by bKash, Nagad or Rocket [PV0003]. A recording by Bokhtiar Tech of November 2026 shows Tk 1,500 plus a Tk 15 charge [PV0004]. From 21 December 2026 the fee is Tk 1,725, plus the bank's, card's or mobile wallet's charge [PF0001].
 5. Download the challan (the payment paper), write the application reference number on it, type the challan number on the page, press "Check Challan" and upload it [PV0041]. Without the reference number written on it the payment isn't accepted and the application is cancelled, the portal says [PV0038]. The page refused a file over 200 KB, so make the picture smaller [PV0005]. Press Finish and print the application.
-6. Keep your phone on. A police officer calls and asks to meet you [PV0007]. Have ready the printed application, the challan, your NID and passport; one channel also says a character certificate from the union parishad [PV0006].
+6. Keep your phone on. A police officer calls and asks to meet you [PV0007]. Have ready the printed application, the challan, your NID and passport; the channel Bokhtiar Tech (November 2026) also says a character certificate from the union parishad [PV0006].
 7. Follow it by SMS: "PCC S", a space and your reference number, to 26969. Collect the certificate with a copy of the passport or the application [D0012]. Someone else can collect it only with your signed authorisation letter [PV0060].
 
-The certificate comes within a week of handing the police your papers, one channel says [PV0008].
+The certificate comes within a week of handing the police your papers, the channel Bokhtiar Tech says (November 2026) [PV0008].
 
 **Back from abroad with a passport issued there?** Upload the page with your last arrival stamp as well [PV0039].
 
@@ -137,7 +137,7 @@ An agency usually does this, but anyone can. Don't book before the job and the v
 
 **A wrong name or number on the slip** is corrected free. Ask the medical centre to send Wafid a change request, and ask for its number and date [PV0049].
 
-**What makes you unfit, by Wafid's list:** HIV, hepatitis B or C, malaria or microfilaria, leprosy, signs of TB or other trouble on the chest X-ray, kidney, liver or heart failure, uncontrolled blood pressure or diabetes, cancer, mental or nerve illness, a disability that stops the work, and very low haemoglobin [PV0050]. If you think you may have one of these, get an ordinary blood test and chest X-ray at a local diagnostic centre before the official medical and before you pay an agency, as a training-centre teacher tells a class of mostly Malaysia-bound workers [PV0052].
+**What makes you unfit, by Wafid's list:** HIV, hepatitis B or C, malaria or microfilaria, leprosy, signs of TB or other trouble on the chest X-ray, kidney, liver or heart failure, uncontrolled blood pressure or diabetes, cancer, mental or nerve illness, a disability that stops the work, and very low haemoglobin [PV0050]. If you think you may have one of these, get an ordinary blood test and chest X-ray at a local diagnostic centre before the official medical and before you pay an agency, as a teacher at a training centre tells a class of mostly Malaysia-bound workers (TTC Training, November 2026) [PV0052].
 
 ### The "unfit, then pay" scheme and the slip racket
 
@@ -159,7 +159,7 @@ In July 2025 the ministry's monitoring wing said it had heard of extra charges b
 
 The ministry fixed the Malaysia-bound medical at Tk 8,000 on 31 October 2026, and no centre may take more [D0194]. No fee is due for the MiGRAMS slip (the booking from Malaysia's recruitment system), no centre may work under a particular agency, and a worker may test at any approved centre [D0102, D0195]. If a worker changes agency after the slip, the first agency must send the medical report on without delay [D0101]. BAIRA said that over the previous three years a syndicate of about 100 agencies had charged Tk 11,000 against a Tk 6,500 fee, taking Tk 355 crore extra [D0172].
 
-**The order, and what they test.** The BMET registration comes before this medical, a training-centre teacher says [PV0035]. A medical centre's spokesman explained the test in November 2026: first the body, then a chest X-ray, then blood and urine. Hepatitis B or C, HIV or a venereal disease means unfit [PV0033]. The urine is tested for drugs [PV0034]. If the X-ray looks like a lung problem, the centre marks you unfit for now, tells you to get treatment, and takes you again when you are well [PV0032]. The full steps, the approved centres and how to check them are in the Malaysia doc, Step 2: Medical check in Bangladesh (Bio-Medical), once your VDR is approved.
+**The order, and what they test.** The BMET registration comes before this medical, says a teacher at a training centre (TTC Training, November 2026) [PV0035]. A medical centre's spokesman explained the test to Probash24 in November 2026: first the body, then a chest X-ray, then blood and urine. Hepatitis B or C, HIV or a venereal disease means unfit [PV0033]. The urine is tested for drugs [PV0034]. If the X-ray looks like a lung problem, the centre marks you unfit for now, tells you to get treatment, and takes you again when you are well [PV0032]. The full steps, the approved centres and how to check them are in the Malaysia doc, Step 2: Medical check in Bangladesh (Bio-Medical), once your VDR is approved.
 
 **Complain:** email the ministry at secretary@probashi.gov.bd if a centre asks more than Tk 8,000 or harasses you [D0196].
 

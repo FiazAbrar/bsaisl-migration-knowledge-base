@@ -18,6 +18,22 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-18 · Who said it: a guest is no longer mistaken for the channel's owner · agent for Abrar
+
+- **Done:** every point in the fresh reader's check, then the same kinds everywhere. Where the speaker isn't the channel's owner, the guides now say "interviewed by X", "told X" or "filmed by X" (about 140 places). Rakib Khan, who runs both Rakib On Camera and tGal, is one source under one name (Qatar, Germany, Jobs, FAQ). Bp Shojib Khan's own visa is told as his, with the note that his channel advertises Saudi visas. "Trainer" is gone from the Saudi skill test. Sajib is told by what his video shows, with his own denial that he trades in visas. Canada 176, Jobs 88, Departure 140 and the two loan lines of Aslam now say what the source says.
+- **Named now:** Puspita Overseas (RL-2648) in Cambodia, and Starling International (RL-2400) with LB Platinum Line in Mongolia; both licence numbers are on BMET's list of 28 October 2026.
+- **Where:** the guides' `doc.md`, `README.md` and .docx; the check is `passes/2026-12-17-who-said-it/check.md`.
+- **Checked by:** all changed guides rebuilt, no citation missing, cited ids unchanged, no figure lost (the only new ones are the two licence numbers and the figures and dates in the split sentence at Jobs 88), `npm run kb:check`. Host or guest was decided from our video lists, the speaker labels and the opening of each transcript, not from listening. No second independent check.
+- **Open:** our notes disagree on whether the channel Rittik In KSA advertises visas, so the guides don't say it.
+
+## 2026-12-18 · Every video fact now says who said it, where he is and in which video · agent for Abrar
+
+- **Done:** "one man says", "a presenter says", "a worker there", "a video maker" and the like, where the fact comes from a YouTube video, now give the person's job and place, and the channel with its month and year. About 740 places in 25 guides: Other destinations 204, Jobs 129, Germany 67, Saudi Arabia 40, UAE 30, Qatar 24, Malaysia 22, Italy 21, Oman 19, Japan 18, United States 18, Cambodia 17, Canada 16, Greece 16, Kuwait 15, Brunei 14, United Kingdom 13, South Korea 11, FAQ 11, Kyrgyzstan 9, Lebanon 9, Departure 7, Services 6, Singapore 1, Dalal scams 1. No figure, citation, advice or order changed. People are named only where they run the channel under that name or are public; a worker filmed by others is told by job and place.
+- **Where:** `doc.md`, `README.md` and the .docx of those guides. The rule is in `passes/2026-12-17-jobs-study/CORRIDOR.md`, "The rule on sources".
+- **Checked by:** each guide rebuilt; no citation missing; the cited ids are the same, in the same order, as before; a script checked that no number was lost; `npm run kb:check` run. Who each speaker is comes from the videos' lists, the logged facts and the transcript heads, with the transcript opened where those weren't clear. Then a fresh reader checked 120 random places (14 wrong), everything of that kind was fixed, and a second random 120 had 6 wrong, 2 of which could mislead about who speaks; those are fixed too, so expect a few more among the rest. Details: `passes/2026-12-17-who-said-it/check.md`.
+- **Corrected on the way:** Jobs said a "deported worker" was being interviewed in the Bp Shojib Khan video of December 2026. He works at a McDonald's and wasn't deported.
+- **Open:** three facts whose source is unclear. Greece: "more than 20" stranded men complained to the Embassy (our transcript says at least 30, YouTube's captions 23). Oman: "sometimes more" than Tk 4 lakh (the line is garbled). Lebanon: US$400 to 500 a month stands under Women, but the transcript doesn't show the speaker is a woman. Facts from saved files that don't start with `yt-` (comments, older video notes) were left as they are.
+
 ## 2026-12-18 · For women going abroad to work: a new guide from women's own words and the studies that counted · agent for Abrar
 
 - **Why:** in the 581 videos read before, women hardly spoke, and the guides answer a woman's questions mostly with rules.

@@ -12,7 +12,7 @@ Kyrgyzstan took Bangladeshi workers in numbers only from 2023 to 2025: BMET clea
 
 ### Is it open now, and who can go?
 
-Closed in practice for workers going through BMET, as of 17 December 2026: BMET cleared 11 workers for Kyrgyzstan from 1 January to 16 December 2026, and none since April [YT0001, B0080, B0100]. A Bangladeshi in Bishkek said on 19 October that every kind of visa was closed to Bangladeshis, tourist visas too [YT0003]. Kyrgyzstan still issued Bangladeshis 3,872 work permits in 2026 to 1 October, but its Labour Ministry says their permits fell in 2026 while those of Chinese and Pakistani workers rose [N0035, N0038, N0036, N0037]. Bangladesh and Kyrgyzstan have no labour agreement; their governments only explored one in October 2026 [B0139].
+Closed in practice for workers going through BMET, as of 17 December 2026: BMET cleared 11 workers for Kyrgyzstan from 1 January to 16 December 2026, and none since April [YT0001, B0080, B0100]. The Bangladeshi in Bishkek who runs the channel Ami Bangladeshi said on 19 October that every kind of visa was closed to Bangladeshis, tourist visas too [YT0003]. Kyrgyzstan still issued Bangladeshis 3,872 work permits in 2026 to 1 October, but its Labour Ministry says their permits fell in 2026 while those of Chinese and Pakistani workers rose [N0035, N0038, N0036, N0037]. Bangladesh and Kyrgyzstan have no labour agreement; their governments only explored one in October 2026 [B0139].
 
 > **Need to know**
 > - Did Pakistan sign a labour-cooperation MoU with Kyrgyzstan in July 2025, as a Pakistani recruiting agency claims, and does it give Pakistani workers a government channel Bangladeshis lack?
@@ -217,18 +217,18 @@ The commonest outcomes reported are no job or no permit on arrival, pay far belo
 
 This comes from six YouTube videos on three channels, May 2024 to October 2026. Four people speak for themselves: two workers, a man in Bishkek who makes three of the videos, and one of ten men sent in 2024. They can't show how often things happen. Nobody who left Bangladesh in 2026 speaks.
 
-**Don't pay anyone for Kyrgyzstan now.** Bangladesh cleared 11 people from 1 January to 16 December 2026 [YT0001]. On 19 October the man in Bishkek said every kind of visa was closed to Bangladeshis, tourist visas too, with no date for opening [YT0003, YT0004]. Since officials of the two countries met, people in Bangladesh have been taking files and advances by saying it opens next month [YT0005].
+**Don't pay anyone for Kyrgyzstan now.** Bangladesh cleared 11 people from 1 January to 16 December 2026 [YT0001]. On 19 October the Bangladeshi in Bishkek who runs Ami Bangladeshi said every kind of visa was closed to Bangladeshis, tourist visas too, with no date for opening [YT0003, YT0004]. Since officials of the two countries met, people in Bangladesh have been taking files and advances by saying it opens next month [YT0005].
 
-**Why did it stop?** We don't know. We found no public order from either side. It may be the Kyrgyz side: Bangladeshi students say their visas stopped in July 2025, just before work clearances fell [N0094]. It may be Bangladesh: 180 stranded workers had to be flown home that September [U0004]. Or both. Kyrgyzstan still gave permits to 3,872 Bangladeshis in 2026, perhaps mostly people already there (see Status) [N0035]. The man in Bishkek says Kyrgyzstan wants a Bangladesh consulate to check each employer first [YT0007]. No other source we found says so.
+**Why did it stop?** We don't know. We found no public order from either side. It may be the Kyrgyz side: Bangladeshi students say their visas stopped in July 2025, just before work clearances fell [N0094]. It may be Bangladesh: 180 stranded workers had to be flown home that September [U0004]. Or both. Kyrgyzstan still gave permits to 3,872 Bangladeshis in 2026, perhaps mostly people already there (see Status) [N0035]. The man in Bishkek (Ami Bangladeshi, October 2026) says Kyrgyzstan wants a Bangladesh consulate to check each employer first [YT0007]. No other source we found says so.
 
 **What people found**
 
-- **Wages come late, or never.** One worker said in April 2026 that this is the main trouble. Pay due on the 1st comes on the 15th or 20th, sometimes half of it [YT0012, YT0014]. Some work two or three months and get little or nothing [YT0013]. He thinks 80 in 100 have this trouble. That is his guess, not a count. He says it is better not to come [YT0018].
-- **Some factories do pay.** Another worker has had a year in a garment factory. His pay comes by the 10th every month [YT0020]. He also offers to help people come, so weigh his good words with care.
+- **Wages come late, or never.** A Bangladeshi worker there told the channel Kg Safu 07 in April 2026 that this is the main trouble. Pay due on the 1st comes on the 15th or 20th, sometimes half of it [YT0012, YT0014]. Some work two or three months and get little or nothing [YT0013]. He thinks 80 in 100 have this trouble. That is his guess, not a count. He says it is better not to come [YT0018].
+- **Some factories do pay.** Another Bangladeshi worker has had a year in a garment factory (interviewed by Kg Safu 07, October 2026). His pay comes by the 10th every month [YT0020]. He also offers to help people come, so weigh his good words with care.
 - **The target is the trap.** You can sew 500 pieces and are told to do 700. The extra hours are not paid [YT0016].
-- **Another country, another job.** Ten young men were promised Malaysia and sent to Kyrgyzstan after two years, in 2024 [YT0024]. One had a garment visa and was put in a strawberry field. He says they were beaten when they asked for pay [YT0025, YT0026]. The ten slept in one container [YT0027].
+- **Another country, another job.** Ten young men were promised Malaysia and sent to Kyrgyzstan after two years, ATN News reported in May 2024 [YT0024]. One had a garment visa and was put in a strawberry field. He says they were beaten when they asked for pay [YT0025, YT0026]. The ten slept in one container [YT0027].
 
-**Pay.** Both workers, filmed by the same man, say a newcomer gets US$400 a month, about Tk 49,800 [YT0015, YT0021, G0002]. At a good factory that pays by the piece it is US$500 to 600 [YT0017]. The second video speaks of up to Tk 1 lakh a month from piece work at night, and then offers to help people come. We found nobody who says he earns it [YT0028]. Neither gives his hours. Another report had 11 hours a day, six days a week (see What the job pays). In some places you buy your own food [YT0019].
+**Pay.** Both workers, filmed by the same man, say a newcomer gets US$400 a month, about Tk 49,800 [YT0015, YT0021, G0002]. At a good factory that pays by the piece it is US$500 to 600 [YT0017]. The second video (October 2026) speaks of up to Tk 1 lakh a month from piece work at night, and then offers to help people come. We found nobody who says he earns it [YT0028]. Neither gives his hours. Another report had 11 hours a day, six days a week (see What the job pays). In some places you buy your own food [YT0019].
 
 **A worked sum, for people who went before it closed.** You paid Tk 5 lakh [N0113]. Interest at 24% a year is the most a microcredit NGO may charge.
 
@@ -244,9 +244,9 @@ This comes from six YouTube videos on three channels, May 2024 to October 2026. 
 - **Already without papers?** The fine-free month was July 2026. It is over, and we found no new one. In September a deputy foreign minister said 11,000 foreigners of all countries had left that way, and that about 500 to 600 remained and were being deported [YT0002]. Waiting makes it dearer, because the fee grows with time. The steps and the price are under Going home without valid papers.
 - **Heard of a new free month?** Two false dates went round in June before the true one [YT0010]. Ask the Kyrgyz foreign ministry's consular department on WhatsApp, +996 999 312 002, before you pay or travel [U0099].
 - **Held or beaten?** Get among people first. Call the Bangladesh Embassy in Tashkent's 24-hour line, +998 93 000 9780 (given in May 2024) [V0133], and the Ombudsman, 115, free [L0184]. Then see If an employer holds you or you are trafficked.
-- **Sending money?** The man in Bishkek says hundi is the commonest fraud among Bangladeshis there [YT0006]. Hundi is also illegal. Use a licensed company (see How to send).
+- **Sending money?** The man in Bishkek (Ami Bangladeshi, October 2026) says hundi is the commonest fraud among Bangladeshis there [YT0006]. Hundi is also illegal. Use a licensed company (see How to send).
 
-One of the two workers was renewing a one-year visa in October 2026 [YT0023]. So some of the 3,872 permits are renewals.
+The garment worker interviewed by Kg Safu 07 was renewing a one-year visa in October 2026 [YT0023]. So some of the 3,872 permits are renewals.
 
 ## Visas not open to Bangladeshis
 
