@@ -13,3 +13,15 @@ export const MODELS = {
   /** Writes voice messages down. */
   voice: "google/gemini-3.5-flash-lite",
 } as const;
+
+/**
+ * No limit is set on how long the AI may think or write. Haiku 5.5 thinks before it answers, about 2,000 tokens
+ * on a hard question, and any limit counts that too: at 3,000, answers stopped mid-sentence, and at 300 the
+ * bot couldn't save what it had learned about a person. How long an answer should be is said in the prompt.
+ */
+
+/** How long to wait for one answer, thinking and opening guide sections included. */
+export const AI_TIMEOUT_MS = 120_000;
+
+/** How much of a conversation the AI sees word for word (tokens); older messages are summarised. */
+export const HISTORY_TOKENS = 30_000;

@@ -55,7 +55,7 @@ export type VoiceResult =
 /** Notes transcribed from one batch (several sent quickly are answered together); the rest are ignored. */
 export const MAX_NOTES = 3;
 /** Longest transcript taken: about what 2 minutes of speech gives. Over it, a shorter note is asked for. */
-export const MAX_TRANSCRIPT_CHARS = 2000;
+export const MAX_TRANSCRIPT_CHARS = 20_000;
 /**
  * Compressed audio whose length can't be read (an MP3, M4A or AAC forwarded on WhatsApp) is capped by size
  * instead: 24,000 bytes a second (192 kbit/s) times VOICE_MAX_SECONDS, so a long low-quality file can't run

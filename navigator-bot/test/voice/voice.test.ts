@@ -361,9 +361,9 @@ describe("voice notes in the chat", () => {
     expect(reply?.text).toContain(MESSAGES.en.sendText);
   });
 
-  it("review 8 Dec: text typed with a voice note keeps the 500-character limit", async () => {
+  it("review 8 Dec: text typed with a voice note keeps the flood limit", async () => {
     const transcriber = new FakeTranscriber(said("hello"));
-    const reply = await chat(transcriber).conversation.handle(voiceMsg([note()], user, "x ".repeat(400)));
+    const reply = await chat(transcriber).conversation.handle(voiceMsg([note()], user, "x ".repeat(12_000)));
     expect(reply?.text).toBe(MESSAGES.en.tooLong);
     expect(transcriber.calls).toHaveLength(0);
   });

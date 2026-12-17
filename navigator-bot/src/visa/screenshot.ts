@@ -108,7 +108,6 @@ export class AiVisaReader implements VisaReader {
         },
       ],
       temperature: 0,
-      maxOutputTokens: 800,
       maxRetries: 2,
       abortSignal: AbortSignal.timeout(this.timeoutMs),
     });

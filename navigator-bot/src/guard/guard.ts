@@ -30,7 +30,8 @@ export const BD_OFFSET_S = 6 * 3600;
 export const MINUTE = 60;
 export const HOUR = 3600;
 export const DAY = 86_400;
-export const MAX_CHARS = 500;
+/** Far longer than anyone types: people may write as much as they need. This only stops someone flooding the bot. */
+export const MAX_CHARS = 20_000;
 
 export const DEFAULT_LIMITS = {
   GUARD_WEB_PER_MINUTE: 20,
