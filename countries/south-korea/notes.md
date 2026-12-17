@@ -401,3 +401,7 @@ Each part's full change list is in `verify/part1-report.md` to `verify/part6-rep
 - NSU column (9c22e166): 2022 sector shortage figures and the 2022 69,000 E-9 quota are stale against the 2026 quota (C0037); the "16 EPS countries" figure is superseded by 17 (C0004); annual departures 2019-2022 duplicate C0054; 2021-22 remittance duplicates C0102.
 - EPS worker opinion (77c0b798): his prediction that EPS in Bangladesh would close without a circular in one to two months is superseded by BOESL's July 2026 circular (C0001); his Vietnam comparisons are opinion.
 - Silver-economy column (5ac4bc98): only the Korea KDI figures are Korea-specific; the NSDA caregiving training line is held for the global modules.
+
+## National pension (17 December 2026)
+
+The guide said E-9 workers get their national pension back "whatever their nationality". That holds only for people who were enrolled. NPS's country list (as of 1 February 2025, `sources/nps-eligibility-by-country-2025.pdf`) puts Bangladesh under "Excluded from Coverage", so the guide no longer promises a refund. The list can change; whether any Bangladeshi E-9 worker is enrolled in practice is open.

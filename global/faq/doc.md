@@ -6,17 +6,17 @@ The questions people in Bangladesh ask most before, during and after working abr
 
 ### Which countries can I go to for work right now?
 
-As of November 2026:
+As of December 2026:
 - **Saudi Arabia:** open, and the largest destination, though departures from January to 17 October 2026 were 45% below the same period of 2025 [F0016, F0015].
 - **Singapore:** open; BMET (the Bureau of Manpower, Employment and Training, the government body that registers and clears migrant workers) cleared 66,657 workers for it from January to 7 November 2026, the second destination [F0016].
-- **Qatar:** open, the third destination, with 53,611 cleared from January to 6 November 2026 [F0017].
+- **Qatar:** no closure announced, but clearances have fallen sharply: 57,052 from 1 January to 16 December 2026, the third destination, with only 2,643 in October and 2,662 in November, about a quarter of the same months in 2025 [QT0001, QT0002, QT0003, QT0004, QT0005].
 - **The Maldives:** issuing new work visas; 32,408 cleared from January to 7 November 2026 [F0018, F0019].
-- **Kuwait:** open for company jobs; closed to new Bangladeshi domestic workers, since Kuwait's June 2026 list of approved countries leaves out Bangladesh and the Bangladesh Embassy attests no women's domestic-worker visas [F0020, F0021, F0022, F0197].
+- **Kuwait:** open for company jobs; closed to new Bangladeshi domestic workers, since Kuwait's June 2026 list of approved countries leaves out Bangladesh and the Bangladesh Embassy attests no women's domestic-worker visas [F0020, F0021, F0022, F0197]. Bangladesh still cleared 463 people as "Domestic Worker" for Kuwait in November 2026; that is permission to leave Bangladesh, not proof that Kuwait lets them in [WO0009].
 - **Jordan:** open for garment factories and for women in domestic work, closed to new recruits in most other jobs since 1 June 2026 [F0023, F0175].
 - **Italy:** only through an employer in Italy who names you under the yearly quota; about 10,000 Bangladeshis got work visas in 2025 [F0176, F0177].
-- **The UAE:** work and visit visas for Bangladeshis have been restricted since July 2024, with no published ban [F0178, F0179].
+- **The UAE:** don't pay for an ordinary job now. Work and visit visas for Bangladeshis have been restricted since July 2024, with no published ban, and clearances have almost stopped: 4,442 in September 2026, 120 in November and 23 from 1 to 16 December [F0178, F0179, WO0001, WO0002, WO0003].
 - **Malaysia:** reopening. The restart was announced on 15 October 2026, medical tests began in November, and the first 103 workers, sent free by the government agency BOESL, landed on 27 November [F0180, MY0001, MY0002]. The most a private agency may charge is reported as Tk 1,54,000 [MY0003]. The agreement between the two countries expires on 18 December 2026; a one-year extension was agreed but not yet signed on 13 December [MY0004, MY0005].
-- **Oman:** new visas for Bangladeshis suspended since 31 October 2023, apart from a few categories [F0182, F0183, F0184].
+- **Oman:** new visas for Bangladeshis suspended since 31 October 2023, apart from a few categories [F0182, F0183, F0184]. Bangladesh is clearing a few hundred people a month again: 441 in November 2026 and 564 from 1 to 16 December, 197 of them fishermen [WO0007, WO0006, WO0008]. Don't pay anyone who says Oman is open.
 - **Kyrgyzstan:** BMET cleared only 11 workers from January to 9 November 2026 [F0185].
 - **Cambodia:** BMET cleared none in October 2026, and the Ministry told BMET not to clear workers for 12 countries, Cambodia among them, without its own approval [F0186, F0187].
 
@@ -472,7 +472,7 @@ When you can leave him for another employer depends on the country (see Can I ch
 
 - **Qatar:** since 2020 the law lets you move without the employer's consent, under the labour ministry's rules [F0289].
 - **Saudi Arabia:** after 12 months, with 90 days' notice, if your contract is on Qiwa (the labour ministry's platform); sooner if you go 3 months unpaid or your work permit or visa expires [F0290, F0279]. One worker wrote in 2025 that he found out how for himself, moved to another company and had worked there about four years on good pay [AA0166].
-- **The UAE:** transfers between companies have been restricted for Bangladeshis since July 2024 [F0291].
+- **The UAE:** transfers between companies have been restricted for Bangladeshis since July 2024 [F0291]. In October 2026 two video makers there said renewals were being refused too, even with every paper in order [WO0004, WO0005].
 - **Kuwait:** normally after one year and with the employer's consent [F0292].
 - **Malaysia:** the PLKS (Temporary Employment Visit Pass, the work pass) doesn't let you change employer or sector [F0293].
 - **Singapore:** you may work only for the employer and in the job on your Work Permit [F0294].
@@ -484,7 +484,7 @@ In Saudi Arabia you may not be employed in a profession other than the one on yo
 
 ### I arrived and there is no job, or the visa was fake. What now?
 
-In an RMMRU survey of 218 returnees reported in January 2024, 15% got no work abroad and 20% did not get the work in their contract; 15% came home within a month of going and 29% within six months, and fell into debt [GF0110, GF0111]. This is the most common failure of a bought visa: in OKUP's 2025 survey, 21% of free-visa workers paid about Tk 1.5 lakh more after arriving to get a work permit, and 14% never got one and stayed on illegally [F0299, F0300]. BMET says 90% of migrants' complaints in 2025 concerned Saudi Arabia, mostly no iqama, no work or unpaid wages [F0301]. The embassy can advise and help in a labour dispute (in Qatar, for example) [F0302], and your family can complain about the agency in Bangladesh (see The agency took my money and didn't send me. What can I do?) [F0247]. If you can't get home, a relative can ask the Ministry for help to bring you back [F0126].
+In an RMMRU survey of 218 returnees reported in January 2024, 15% got no work abroad and 20% did not get the work in their contract; 15% came home within a month of going and 29% within six months, and fell into debt [GF0110, GF0111]. This is the most common failure of a bought visa: in OKUP's 2025 survey of people who went to five Gulf countries in 2022, on any kind of visa, 21% paid about Tk 1.5 lakh more after arriving to get a work permit, and 14% never got one and stayed on illegally [F0299, F0300]. BMET says 90% of migrants' complaints in 2025 concerned Saudi Arabia, mostly no iqama, no work or unpaid wages [F0301]. The embassy can advise and help in a labour dispute (in Qatar, for example) [F0302], and your family can complain about the agency in Bangladesh (see The agency took my money and didn't send me. What can I do?) [F0247]. If you can't get home, a relative can ask the Ministry for help to bring you back [F0126].
 
 ### Can I join politics or protests abroad?
 
@@ -732,7 +732,7 @@ In early September 2026 the Ministry warned that the process of sending workers 
 
 ### "Oman is opening soon."
 
-In August 2026 the Bangladesh Embassy in Muscat said Oman had made no formal announcement on recruiting Bangladeshis, and in September 2026 the State Minister said visas remain restricted [F0172, F0184].
+In August 2026 the Bangladesh Embassy in Muscat said Oman had made no formal announcement on recruiting Bangladeshis, and in September 2026 the State Minister said visas remain restricted [F0172, F0184]. Some people are being cleared, 564 from 1 to 16 December 2026, and the biggest group were fishermen [WO0006, WO0008]. That makes false visas easier to sell: check yours first (see "Is it open now, and who can go?" in the Oman doc).
 
 ### "Kyrgyzstan is a door to Europe."
 

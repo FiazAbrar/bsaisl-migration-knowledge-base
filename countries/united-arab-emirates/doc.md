@@ -8,17 +8,17 @@ Tk is the Bangladeshi taka (1 lakh is Tk 100,000); AED is the UAE dirham, conver
 
 ### In one minute
 
-The UAE has been mostly closed to new Bangladeshi workers since July 2024, when Bangladeshis were jailed for protesting in UAE streets: visit visas and most work visas have been restricted since then, with no published ban [N0033, V0001, V0009]. Some work visas still go through, mostly bulk recruitment of construction helpers, drivers and cleaners by named UAE companies such as Dubai Taxi: BMET cleared 23,044 workers for the UAE from 1 January to 7 November 2026, almost all before October, when clearances collapsed [N0137, N0090, N0077, N0045, N0144, N0145]. Since July 2026 the UAE has also been cancelling the residence visas of Bangladeshis who went home on leave, about 5,000 by mid-October, with no formal reason given [N0001, N0100, N0057].
+Don't pay for an ordinary UAE job now: visas for Bangladeshis have almost stopped. The UAE has been mostly closed to new Bangladeshi workers since July 2024, when Bangladeshis were jailed for protesting in UAE streets: visit visas and most work visas have been restricted since then, with no published ban [N0033, V0001, V0009]. Until September 2026 some work visas went through, mostly bulk recruitment of construction helpers, drivers and cleaners by named UAE companies such as Dubai Taxi [N0090, N0077]. Then it almost stopped: BMET cleared 4,442 workers for the UAE in September, 951 in October, 120 in November and 23 in the first 16 days of December [YT0058, YT0062, YT0059, YT0060]. From 1 January to 16 December it was 23,124 [YT0065]. Since July 2026 the UAE has also been cancelling the residence visas of Bangladeshis who went home on leave, about 5,000 by mid-October, with no formal reason given [N0001, N0100, N0057].
 
-By law a UAE job should cost the worker nothing: it starts with a MOHRE offer letter and work permit issued to a UAE company for a named worker, and the employer pays every recruitment cost [W0009, N0129, W0060]. On the Bangladesh side, the government caps what a worker may be charged for going to the UAE at Tk 1,07,780; in practice Dubai Taxi drivers pay at least Tk 3.5 lakh, and Middle East jobs in general cost Tk 5 to 7 lakh [MA0009, N0080, N0116]. Most visas come through a relative already in the UAE or are bought and resold through brokers and agencies, and "free visas" and partner visas sell the right to live in the UAE with no real job behind them [N0117, N0115, N0111, N0107]. The visa ties you to one employer, who can cancel it online without telling you [W0057, L0126, N0028].
+By law a UAE job should cost the worker nothing: it starts with a MOHRE offer letter and work permit issued to a UAE company for a named worker, and the employer pays every recruitment cost [W0009, N0129, W0060]. On the Bangladesh side, the government caps what a worker may be charged for going to the UAE at Tk 1,07,780; in practice Dubai Taxi drivers pay at least Tk 3.5 lakh, and Middle East jobs in general cost Tk 5 to 7 lakh [MA0009, N0080, N0116]. Most visas come through a relative already in the UAE or are bought and resold through brokers and agencies, and "free visas" and partner visas sell the right to live in the UAE with no real job behind them [N0117, N0115, N0111, N0107]. The visa ties you to one employer, who can cancel it online without telling you [W0057, L0126, N0028]. In October 2026 many renewals were also pending, the law minister said [N0100].
 
 ### Is it open now, and who can go?
 
-Mostly closed. New work and visit visas for Bangladeshis have been restricted since July 2024, and the few work visas still issued slowed to almost nothing in October and November 2026 [N0037, N0144, N0145]. Who can still go: a worker whom a UAE employer still able to get permits for Bangladeshis names on a MOHRE work permit, in 2026 mostly through bulk recruitment of construction helpers, drivers, cleaners and masons, plus some skilled titles such as managers and accountants [N0129, N0090, N0092]. Visit visas, including family visits, have been almost nil since October 2025 [N0062]. Bangladeshis already working there who go home on leave risk having their residence visa cancelled, as has happened since July 2026 [N0001].
+Almost closed: don't pay for an ordinary job now. BMET, which must clear you before you fly, cleared 4,442 workers for the UAE in September 2026, 951 in October, 120 in November and 23 in the first 16 days of December [YT0058, YT0062, YT0059, YT0060]. New work and visit visas for Bangladeshis have been restricted since July 2024 [N0037]. This can change: it was as low in December 2024 and rose again [YT0064]. Who can still go: a worker whom a UAE employer still able to get permits for Bangladeshis names on a MOHRE work permit, until September 2026 mostly through bulk recruitment of construction helpers, drivers, cleaners and masons, plus some skilled titles such as managers and accountants [N0129, N0090, N0092]. Visit visas, including family visits, have been almost nil since October 2025 [N0062]. Bangladeshis already working there who go home on leave risk having their residence visa cancelled, as has happened since July 2026 [N0001].
 
-**Visa by visa, November 2026** (details in each visa section):
-- **New work visa through a named employer recruiting in bulk:** the main route in 2026, alongside skilled titles such as Marketing Manager (988), Accountant (803) and Sales Manager (758) [N0090, N0092]. The largest 2026 clearance categories are construction helper (5,935), driver (2,591), cleaner (1,960), mason (1,756) and steel fixer (1,503), and 788 workers were cleared as delivery bike riders [N0090, N0091]. Dubai Taxi Company plans to hire 6,000 Bangladeshi drivers in 2026; Bangladeshis are already the largest group among its 15,000 drivers, about 8,000, and it has taken about 3,000 from Bangladesh since 2017 [N0077, N0081]. In June 2024 the expatriates' welfare state minister had said Dubai Taxi would take at least 2,000 taxi and motorcycle drivers a year from Bangladesh, and that the UAE would take 1,000 motorcycle riders and 300 taxi drivers that year; in May 2024 he had met the heads of 16 UAE companies that recruit from Bangladesh, Dubai Taxi among them. The UAE ambassador said workers recruited from Bangladesh would be paid under UAE labour law [PU0024, PU0025, PU0026, PU0027]. On 13 October 2026 the UAE ambassador and the Prime Minister's adviser Mahdi Amin discussed creating taxi-driver and truck-driver jobs for Bangladeshis in the UAE and sending more skilled workers, according to Amin's office [PU0177]. A 2025 BMET permission letter for Transguard Group, Dubai, recruited helpers, cleaners, masons and steel fixers in the same way (see Work visa: company worker, Step 1, item 3) [B0003, B0004]. The government's June 2026 budget speech says it has begun the process of reopening the UAE labour market [G0102].
-- **New low-skilled work visa, individual:** restricted since July 2024 [N0098]. A ministry official said no visit or work visas were issued in 2025, though BMET cleared 13,750 workers that year; the largest titles were cleaner (1,691), driver (1,252), accountant (1,157), helper (1,051) and manager (986) [N0038, N0136, N0089].
+**Visa by visa, December 2026** (details in each visa section):
+- **New work visa through a named employer recruiting in bulk:** the main route until September 2026, almost stopped since [YT0062, YT0059, YT0060], alongside skilled titles such as Marketing Manager (988), Accountant (803) and Sales Manager (758) [N0090, N0092]. The largest clearance categories from 1 January to 7 November 2026 are construction helper (5,935), driver (2,591), cleaner (1,960), mason (1,756) and steel fixer (1,503), and 788 workers were cleared as delivery bike riders [N0090, N0091]. Dubai Taxi Company plans to hire 6,000 Bangladeshi drivers in 2026; Bangladeshis are already the largest group among its 15,000 drivers, about 8,000, and it has taken about 3,000 from Bangladesh since 2017 [N0077, N0081]. In June 2024 the expatriates' welfare state minister had said Dubai Taxi would take at least 2,000 taxi and motorcycle drivers a year from Bangladesh, and that the UAE would take 1,000 motorcycle riders and 300 taxi drivers that year; in May 2024 he had met the heads of 16 UAE companies that recruit from Bangladesh, Dubai Taxi among them. The UAE ambassador said workers recruited from Bangladesh would be paid under UAE labour law [PU0024, PU0025, PU0026, PU0027]. On 13 October 2026 the UAE ambassador and the Prime Minister's adviser Mahdi Amin discussed creating taxi-driver and truck-driver jobs for Bangladeshis in the UAE and sending more skilled workers, according to Amin's office [PU0177]. A 2025 BMET permission letter for Transguard Group, Dubai, recruited helpers, cleaners, masons and steel fixers in the same way (see Work visa: company worker, Step 1, item 3) [B0003, B0004]. The government's June 2026 budget speech says it has begun the process of reopening the UAE labour market [G0102].
+- **New low-skilled work visa, individual:** restricted since July 2024 [N0098]. On 3 December 2026 a man who handles visa applications in the UAE said ordinary jobs couldn't be entered for Bangladeshis at all [YT0001]. A ministry official said no visit or work visas were issued in 2025, though BMET cleared 13,750 workers that year; the largest titles were cleaner (1,691), driver (1,252), accountant (1,157), helper (1,051) and manager (986) [N0038, N0136, N0089].
 
   > **Need to know**
   > - Were the 13,750 workers BMET cleared for the UAE in 2025 on new UAE visas, on visas issued before the July 2024 restriction, or on skilled job titles?
@@ -27,14 +27,15 @@ Mostly closed. New work and visit visas for Bangladeshis have been restricted si
 - **Visit visa:** almost none since October 2025, when travel agents called tourist and transit visas "almost zero"; in May 2025 the UAE Embassy in Dhaka had been issuing 30 to 50 a day [N0062, N0074]. This includes family visits (see Family visit visa).
 - **Residence visa of people now in Bangladesh on leave:** at risk of automatic cancellation; details under "Visas cancelled while home on leave" below [N0005, N0029].
 
-**Status on 8 November 2026:** clearances have collapsed. BMET cleared over 4,000 workers a month for the UAE in July to September 2026, then 951 in October and 63 in the first week of November [N0141, N0142, N0143, N0144, N0145]. The Expatriates' Welfare Minister says family, student, tourist and employment visas, and transfers of a visa from one company to another, have all been restricted or stalled since July 2024 [N0098]. No published UAE ban exists [N0049], and the year's total, 23,044 cleared from 1 January to 7 November 2026, came almost all before October: 22,030 had been cleared by the end of September [N0137, N0045].
+**Status on 17 December 2026:** clearances have almost stopped. BMET cleared over 4,000 workers a month for the UAE in July to September 2026, then 951 in October, 120 in November and 23 from 1 to 16 December [N0141, N0142, N0143, YT0062, YT0059, YT0060]. The Expatriates' Welfare Minister says family, student, tourist and employment visas, and transfers of a visa from one company to another, have all been restricted or stalled since July 2024 [N0098]. No published UAE ban exists [N0049]. The year's total, 23,124 from 1 January to 16 December 2026, came almost all before October [YT0065, N0045]. Renewals for people already there are uncertain too: the law minister said on 13 October that many were pending [N0100], and two video makers there said in October that people were refused with every paper in order [YT0005, YT0010]. This rests on very few people, and we found no count (see "What people who went say").
 
 > **Need to know**
-> - Why did BMET clearances for the UAE fall from 4,442 in September 2026 to 951 in October: a new UAE restriction, flight disruption, or a pause in BMET processing?
+> - Why did BMET clearances for the UAE fall from 4,442 in September 2026 to 120 in November, while clearances for all countries together rose in November [YT0063]: is this a new UAE restriction, and will it lift?
+> - How many Bangladeshis have had a UAE renewal refused in 2026, and what reason were they given?
 
 #### The channels
 
-- **A named employer recruiting through a licensed agency:** the main route in 2026, mostly bulk recruitment of low-skilled workers [N0090, N0092]. Dubai Taxi's 2026 drive went through three agencies, Al Anas Overseas, VIP Global and M Bahar Overseas, with screening at the Bangladesh-Korea Technical Training Centre from 18 May 2026 [N0078, N0077]; Prothom Alo's report of the expatriates' welfare minister's 17 May 2026 meeting with a Dubai Taxi delegation called Al Anas Overseas the only approved agency for sending workers to Dubai Taxi, and its representatives said they also wanted to take cleaners, technicians and mechanics [PU0165, PU0166]. In August 2026 the expatriates' welfare minister said that for these 6,000 drivers the employer's representatives check the workers' training in Bangladesh and hire only when satisfied, a method he said cuts the scope for middlemen [PU0170, PU0169, PU0171]. How to find and check such a job order is under Work visa: company worker, Step 1, item 3.
+- **A named employer recruiting through a licensed agency:** the main route until September 2026, almost stopped since [YT0059, YT0060], mostly bulk recruitment of low-skilled workers [N0090, N0092]. Dubai Taxi's 2026 drive went through three agencies, Al Anas Overseas, VIP Global and M Bahar Overseas, with screening at the Bangladesh-Korea Technical Training Centre from 18 May 2026 [N0078, N0077]; Prothom Alo's report of the expatriates' welfare minister's 17 May 2026 meeting with a Dubai Taxi delegation called Al Anas Overseas the only approved agency for sending workers to Dubai Taxi, and its representatives said they also wanted to take cleaners, technicians and mechanics [PU0165, PU0166]. In August 2026 the expatriates' welfare minister said that for these 6,000 drivers the employer's representatives check the workers' training in Bangladesh and hire only when satisfied, a method he said cuts the scope for middlemen [PU0170, PU0169, PU0171]. How to find and check such a job order is under Work visa: company worker, Step 1, item 3.
 - **A visa found by a relative in the UAE:** the most common route before 2024; workers say it is safer than agents [N0117, N0125]. Employment visas for Bangladeshis have been restricted since July 2024 (see "Is it open now, and who can go?") [N0098].
 - **Partner or investor visa:** a residence visa tied to a trade licence, sold as a way in when labour visas closed; working for anyone else on it is illegal (see "Free visa, partner visa, company visa") [N0107, N0108].
 - **Government-to-government, for domestic workers only:** Bangladesh and the UAE signed an MoU (memorandum of understanding, a government-to-government agreement) in April 2018 on recruiting domestic workers, covering 19 job categories (see Work visa: domestic worker) [MB0030, MA0014].
@@ -45,17 +46,17 @@ Mostly closed. New work and visit visas for Bangladeshis have been restricted si
 
 #### Who qualifies
 
-A UAE employer that can still get permits for Bangladeshis must name you on a MOHRE work permit; in 2026 that has mostly meant bulk recruitment for low-skilled company jobs (see "Is it open now, and who can go?") [N0129, N0090].
+A UAE employer that can still get permits for Bangladeshis must name you on a MOHRE work permit; until September 2026 that mostly meant bulk recruitment for low-skilled company jobs (see "Is it open now, and who can go?") [N0129, N0090].
 
 - **Age:** at least 18 for a work permit [W0004]. A woman going as a domestic worker must be 25 to 45 for BMET clearance and bring proof of age and a no-objection letter from her legal guardian (details under Work visa: domestic worker, Step 1) [D0217].
 - **Skill or certificate:** none for MOHRE skill levels 6 to 9 (farm, craft and construction workers, machine operators and "simple professions") [W0018, W0070]. A job counts as skilled only at levels 1 to 5, with an attested certificate (a bachelor's degree for levels 1 and 2, a diploma for 3 and 4, high school for 5) and at least AED 4,000 a month [W0019, W0070]. Dubai Taxi drivers must communicate in English, according to the CEO of a recruiting agency [N0079].
-- **Sex:** both men and women go; 764 women were cleared for the UAE in 2026 to 7 November [B0113]. Dubai Taxi's representatives said in May 2026 that Bangladeshi women work as drivers at Dubai airport [PU0164]. Women going as domestic workers must first do housekeeping training at a TTC (Technical Training Centre) [B0021]; how many women went as domestic workers, and that route's status, are under Work visa: domestic worker, Status.
+- **Sex:** both men and women go; at least 797 women were cleared for the UAE from 1 January to 16 December 2026 [YT0065]. Dubai Taxi's representatives said in May 2026 that Bangladeshi women work as drivers at Dubai airport [PU0164]. Women going as domestic workers must first do housekeeping training at a TTC (Technical Training Centre) [B0021]; how many women went as domestic workers, and that route's status, are under Work visa: domestic worker, Status.
 - **Barred:** the protesters deported in 2024 (see Bans after you leave).
 
 A genuine job comes with a MOHRE offer letter signed by the employer's authorised manager [N0129]; how to check it is under Work visa: company worker, Step 2; and Work visa: company worker, Step 5.
 
 > **Need to know**
-> - In which jobs did most of the 764 women cleared for the UAE in 2026 go: cleaning, salons, hospitals, garments or others?
+> - In which jobs did most of the 797 women cleared for the UAE in 2026 go: cleaning, salons, hospitals, garments or others?
 
 #### Visas cancelled while home on leave
 
@@ -76,9 +77,9 @@ A genuine job comes with a MOHRE offer letter signed by the employer's authorise
 
 #### Size
 
-The flow has shrunk: BMET clearances for the UAE were 98,201 in 2023 (4th destination), 47,158 in 2024 (5th), 13,750 in 2025 (6th) and 23,044 in 2026 up to 7 November (6th, behind Saudi Arabia, Singapore, Qatar, the Maldives and Kuwait) [N0084, N0093, N0135, N0094, N0136, N0095, N0137, N0096].
+The flow has shrunk: BMET clearances for the UAE were 98,201 in 2023 (4th destination), 47,158 in 2024 (5th), 13,750 in 2025 (6th) and 23,124 from 1 January to 16 December 2026 (6th, behind Saudi Arabia, Singapore, Qatar, the Maldives and Kuwait) [N0084, N0093, N0135, N0094, N0136, N0095, YT0065, YT0066].
 
-- **The 2026 rebound has stalled:** in January to September 2026 UAE clearances more than doubled on the year before while Saudi Arabia's fell 45.5%, Qatar's 37.4% and Kuwait's 33.4%, but then collapsed, cause unknown (see "Is it open now, and who can go?") [N0045, N0046, N0047, N0144, N0145]. Before the curbs about 5,000 to 6,000 a month went [N0061].
+- **The 2026 rebound has stalled:** in January to September 2026 UAE clearances more than doubled on the year before while Saudi Arabia's fell 45.5%, Qatar's 37.4% and Kuwait's 33.4%, but then collapsed to 120 in November, cause unknown (see "Is it open now, and who can go?") [N0045, N0046, N0047, YT0062, YT0059]. Before the curbs about 5,000 to 6,000 a month went [N0061].
 - **Over time:** from 2004 to May 2025 BMET counts 2,207,991 Bangladeshis sent to the UAE, with a peak of 419,355 in 2008 [B0105]; counted from 1976 to June 2024 it is 26,35,491, more than 17% of all Bangladeshi workers sent abroad, the second-largest market after Saudi Arabia [PU0041]. Saudi Arabia took 38.85 lakh from 2004 to April 2024 [N0122].
 - **Bangladeshis living there:** estimates differ. Unofficial estimates reported in Bangladesh put them at more than 12 lakh, the third-largest foreign community after Indians and Pakistanis [N0014, N0065]; in July 2024 the Bangladesh Embassy in Abu Dhabi said more than 10 lakh, and the UAE foreign ministry ranked Bangladeshis third after Pakistanis and Indians [PU0036, PU0037]. A private estimate puts them at 0.84 million, against 4.36 million Indians, 1.9 million Pakistanis, 0.78 million Filipinos and 0.36 million Nepalis [N0146, N0147, N0148].
 - **Remittances from the UAE:** USD 4,583.9 million in FY2025-26, of USD 35,589.39 million in total; in July to September 2026 the UAE was the third source after Saudi Arabia and the UK [G0097, G0098, G0099].
@@ -120,7 +121,7 @@ Only a company visa is a legal job [N0111, N0108]. Workers sort UAE visas into t
 
 #### What the clearance data shows
 
-In 2023 and 2024 the largest UAE clearance titles were office ones such as "Manager" and "Accountant"; in 2026 they are manual ones [N0085, N0088, N0090]. The title matters: a visa whose job title does not match the real work can be cancelled, and the embassy gave this as one of the possible reasons for the 2026 cancellations [N0055]. BMET's UAE clearances in 2023 were led by "Manager" (23,300), then "Worker" (20,050), "Accountant" (8,597) and "Labour" (6,341), and 2024 had 1,006 cleared as "Partner" [N0085, N0086, N0087, N0088]. Whether those people did that work is not known (see the Need to know below). In 2026 construction helpers, drivers, cleaners and masons lead (see "Is it open now, and who can go?") [N0090].
+In 2023 and 2024 the largest UAE clearance titles were office ones such as "Manager" and "Accountant"; in 2026 they were manual ones until October [N0085, N0088, N0090]. In November marketing manager led, with 26 of 120 [YT0059]. The title matters: a visa whose job title does not match the real work can be cancelled, and the embassy gave this as one of the possible reasons for the 2026 cancellations [N0055]. BMET's UAE clearances in 2023 were led by "Manager" (23,300), then "Worker" (20,050), "Accountant" (8,597) and "Labour" (6,341), and 2024 had 1,006 cleared as "Partner" [N0085, N0086, N0087, N0088]. Whether those people did that work is not known (see the Need to know below). One man who came as a marketing manager about 2024 worked as a cleaner, and his renewal was refused in June 2026 [YT0014, YT0013]. From January to October 2026 construction helpers, drivers, cleaners and masons led (see "Is it open now, and who can go?") [N0090].
 
 > **Need to know**
 > - Who were the 23,300 Bangladeshis cleared as "Manager" for the UAE in 2023: real managers, partner-visa holders, or labourers on visas with skilled titles bought to pass the restriction?
@@ -172,7 +173,7 @@ About 17 months of earnings: the BBS survey of 2015-18 migrants to all destinati
 You are tied to the employer at every stage: only the employer can apply for, renew and cancel your visa, and it can cancel it online without telling you [W0057, L0070, N0028].
 
 - **To enter:** only the employer holding your MOHRE work permit can bring you in [W0057].
-- **To renew:** the employer renews, every two years [L0218, L0070].
+- **To renew:** only the employer can renew, every two years [L0218, L0217]. In 2026 it may not go through for Bangladeshis: the law minister said in October that many renewals were pending [N0100], and two video makers there describe refusals even with papers in order [YT0005, YT0010]. How many isn't known (see "What people who went say").
 - **To quit:** 30 to 90 days' written notice; in probation, 14 days to leave the UAE or one month to move to another employer [L0118, L0116, L0114, L0138].
 - **To change employer:** restricted for Bangladeshis since July 2024, when company-to-company transfers stalled [N0098]. In law you may move when the contract ends or is lawfully ended; quitting in probation against the rules, or a proven abandonment report, brings a one-year work ban (see "If you want to change employer") [L0126, L0128].
 - **To leave:** the employer cancels the permit and residence; you then have 30 days to leave or change status [G0067].
@@ -190,7 +191,7 @@ Losing the visa while on leave (2026); arriving on a visa with no job behind it 
 
 #### What people believe, and the facts
 
-- **"If I have a job, my visa is safe."** The employer can cancel it online without the worker knowing; check it before you fly (see "Check your visa before you fly back") [N0028, N0025].
+- **"If I have a job, my visa is safe."** The employer can cancel it online without the worker knowing; check it before you fly (see "Check your visa before you fly back") [N0028, N0025]. A renewal can also be refused (see "What people who went say") [YT0005].
 - **"The job will be what the agent or relative described."** A 2019 study found agents and relatives alike paint the job rosier than it is, and the contract signed in Bangladesh often differs from the one the company holds [N0123, N0124].
 - **"A free visa lets me work anywhere."** No such visa exists; working outside the sponsoring company is illegal [N0111, N0113].
 - **"Go on a visit visa; the work visa gets done there."** A visit visa gives no right to work, and working on one brings fines [N0130].
@@ -205,6 +206,86 @@ Irregular routes usually end in jail, deportation or re-entry bans, unless an am
 - **Protest:** jail, then deportation (see "What closed it before") [N0033, N0035].
 - **Amnesty:** the 2024 amnesty, how many Bangladeshis used it and what followed when it ended are under "Going home without valid papers".
 
+### What people who went say
+
+This comes from 21 videos, 2019 to December 2026. About ten people speak of their own work or papers; the rest are presenters. They show what can happen, not how often.
+
+**Should you pay for a UAE visa now?** For an ordinary job, no. Before you fly, the Bangladesh government must clear you to leave. It cleared 4,442 people for the UAE in September 2026, 951 in October, 120 in November and 23 in the first 16 days of December [YT0058, YT0062, YT0059, YT0060]. The counts don't say why, or how many visas were refused. But clearances for all countries together rose in November, so it isn't a general slowdown [YT0063]. On 3 December a man who handles visa applications there said his system has no option for Bangladeshis in ordinary jobs, inside or outside the UAE [YT0001]. Pay nobody on talk that visas are opening, he said [YT0003].
+
+This can change: it was as low in December 2024 and rose again [YT0064]. What should change your mind is a work permit in your own name that you have checked yourself, not news of an opening.
+
+**"Manager" visas**
+
+The same man said only "high profession" visas, for people with certificates, can still be applied for [YT0002]. In November the biggest job name cleared was marketing manager, 26 of 120 [YT0059]. Some may be real managers; the count can't tell. Don't take one for cleaning or labour:
+
+- One man came as a marketing manager. The company changed his ID card to cleaner, and he worked two years [YT0014]. In June 2026 his renewal was refused. He blames his labour record, which still said marketing manager [YT0011, YT0013]. This is one man's account, and no official letter was shown.
+- Many got these visas with fake degrees, says a man who got his own with real certificates [YT0018, YT0067]. At renewal, officials now ask to see them [YT0019].
+- A real degree may not save you. His friend had a master's, with every paper stamped. In July 2026 he was refused when changing company, with no reason given [YT0020, YT0021].
+
+**What it costs**
+
+By law the employer pays the recruitment costs, and Bangladesh caps what you can be charged at Tk 1,07,780 [N0131, MA0009]. People pay far more: at least Tk 3.5 lakh for Dubai Taxi in May 2026 [N0080], and Tk 5 to 7 lakh for the Middle East in general in early 2025 [N0116]. Nobody in the videos gave a 2026 price.
+
+- **Delivery rider, 2023:** about Tk 5 to 5.5 lakh, with the licence and living costs while you wait [YT0033]. The licence usually took four to six months, for some a year [YT0031, YT0070]. Until then there was no wage, and you bought your own food [YT0069, YT0030].
+- **"Free" or partner visa: don't buy one.** Working for anyone else on it is illegal (see "Free visa, partner visa, company visa"). One man caught got two months' jail and was ordered to leave the country [N0108]. It isn't a cheaper way in. In January 2024 one man in Dubai put the visa alone, bought inside the UAE, at AED 7,000 to 9,000, about Tk 2.4 to 3.1 lakh [YT0053, YT0054]. Getting there is extra: in 2019 brokers asked Tk 6 to 7 lakh for the whole thing [N0107]. After two years you pay about the same again, if the company agrees to renew it [YT0054].
+- **Visit visa: don't go on one to look for work.** It gives no right to work [N0130]. Changing it to a work visa has been closed to Bangladeshis for years [V0012], and almost none have been issued since October 2025 [N0062]. In 2019 one man there said people who became illegal this way were threatened with being reported when they asked for wages [YT0057].
+
+**Pay and hours**
+
+| Work | A month | Hours |
+|---|---|---|
+| Helper or cleaner, one company's 2025 papers | AED 800, with room, transport and a food allowance [B0004, B0005] | 9 a day, 6 days a week [B0005] |
+| Labourer, 2026 | AED 1,000 to 1,200 [YT0043] | 8 a day, sometimes 10 |
+| Street cleaner of eight years, 2024 | AED 1,400 [YT0040] | 8 a day, then 5 more in a second job [YT0041] |
+| Mall cleaner, 2024 | AED 800 to 1,000 at first, AED 1,300 after four years [YT0042] | 8 to 9 a day [YT0061] |
+| Security guard, 2025 | AED 1,800 or more, he says [YT0044] | on the bus at 7:30 am, home about 10 pm [YT0046, YT0047] |
+| Delivery rider, 2025 | AED 1,800 to 2,000 possible after costs, if you work hard [YT0027] | not said |
+
+- A second job without a work permit is illegal [F0029].
+- The cleaners' figures were told to a man with a small business, who repeats them. The labourer's come from a man who promotes free visas. The guard and the rider speak of their own work.
+- Ask if the company gives a room and transport. If not, a bed costs AED 300 to 500 and travel about AED 200 [YT0048, YT0068]. Food is AED 300 to 400 if you cook [YT0049].
+- The rider broke his leg at work [YT0026], but couldn't change jobs because visas were closed [YT0029].
+
+**What is left** (our sums at AED 1 = Tk 34: no loan interest, no month without pay, and nothing sent home for your family to live on)
+
+- **Goes well:** you pay Tk 5 lakh. You clean 10 to 12 hours a day, with a free room, and keep Tk 25,000 a month, the most one man there says is possible [YT0036, YT0037]. The debt takes 20 months. After two years you have Tk 1 lakh.
+- **Goes badly:** you pay Tk 7 lakh [N0116]. You earn AED 1,000 [YT0043], spend AED 350 on food [YT0049] and keep about Tk 22,100. Your renewal is refused after two years. You still owe about Tk 1.7 lakh.
+- **Goes worse:** the same, but your visa is cancelled after one year. You still owe about Tk 4.35 lakh. One year is only an example; some people lost visas with more than a year left [N0032].
+
+**What decides it**
+
+We think it is whether your visa is renewed, because the first two years mostly pay the debt. We found no count of how many are refused. In October 2026 Bangladesh's law minister said many renewals were still pending [N0100]. Two video makers there said people were refused with every paper in order [YT0005, YT0010].
+
+One true job name on every paper may help. In one video from June 2026 a man whose papers didn't match was refused, and a man whose visa matched his job was renewed [YT0013, YT0016]. Two men can't prove it. But an embassy official also listed a job name that doesn't match the work as a possible reason for cancelled visas [N0055].
+
+**If someone offers you a UAE job**
+
+- Pay nothing until a work permit in your name shows as real (see Step 5: Check your visa and permit are real). Even then, the employer should be paying [N0131].
+- Is the job on the MOHRE offer, the work permit and the visa the work you will do?
+
+**If you paid and haven't flown**
+
+- If you have an entry permit, check it today (see Step 5: Check your visa and permit are real). You must enter within 60 days of issue [W0092].
+- If you have none, pay no more, ask for your money back in writing, and see "If an agency or broker takes your money".
+
+**If you are already there and your visa ends soon**
+
+- **Ask early.** Only the employer can apply to renew [W0057, L0217]. Ask for the date it will apply.
+- **Compare the job name** on your MOHRE contract and work permit, your visa and your Emirates ID (see Step 2, item 4; and Step 5: Check your visa and permit are real). If they differ, ask the employer in writing how it will put this right. Don't assume a change is safe: in June 2026 a worker said colleagues who tried to change the job on their visa were being refused [YT0017].
+- **Think hard before going home on leave.** Visas have been cancelled while people were away, some with more than a year left [N0032]. If it happens to you, see "If your visa was cancelled while on leave".
+- **Don't count on changing company.** A man with a small business there said in September that transfers were closed [YT0025]. On 3 December the man who handles applications found no option for a new ordinary visa for people inside the UAE either [YT0001].
+- **Don't buy a "free" or partner visa to stay.** Working for anyone else on it is illegal (see "Free visa, partner visa, company visa").
+
+**If the renewal is refused**
+
+- Ask the employer for the refusal message, which office sent it, and what it will do by what date. We found no confirmed way to overturn a refusal.
+- Count the days from when the visa expires or is cancelled, not from the refusal. Most workers have 30 days, then pay AED 50 a day [G0067, G0066]. Trying again doesn't stop this: one man was refused five times and his fines kept growing [YT0006, YT0007].
+- Claim unpaid wages now (see "If you aren't paid"). Ask for your last pay and ticket (see "Leaving at the end of the job").
+- If it isn't fixed in time, leave before the 30 days end, so there is no overstay fine. If they have passed, see "Going home without valid papers".
+
+> **Need to know**
+> - If a renewal is refused and the papers are right, who can reopen it?
+
 ## Visas not open to Bangladeshis
 
 **Status:** see "Is it open now, and who can go?"; each visa's own section gives its status line [V0001, V0009].
@@ -216,7 +297,7 @@ Irregular routes usually end in jail, deportation or re-entry bans, unless an am
 
 ## Work visa: company worker
 
-**Status:** restricted for Bangladeshis since July 2024, with no published ban; some visas still go through [N0037, N0049]. For the monthly clearance numbers, the main job titles, the named employers hiring and the skilled-visa reopening, see "Is it open now, and who can go?".
+**Status:** restricted for Bangladeshis since July 2024, with no published ban; almost none have gone through since October 2026 [N0037, N0049, YT0062, YT0059, YT0060]. People already there report refused renewals (see "What people who went say"). For the monthly clearance numbers, the main job titles, the named employers hiring and the skilled-visa reopening, see "Is it open now, and who can go?".
 
 > **Need to know**
 > - Which new UAE work permits for Bangladeshis are being refused in November 2026: individual low-skilled visas found by a relative, all low-skilled visas outside bulk recruitment by named employers, or all new permits?
@@ -279,7 +360,7 @@ There are two routes: a visa found by a relative in the UAE (Step 1, item 5), th
    This check rarely works for a UAE job: BMET stopped posting letters in December 2025, the posted UAE letters cover about a fifth of the 159,109 workers BMET cleared for the UAE in 2023 to 2025, and a search by country name finds only two, so search by your agency's RL number [UA0001, UA0002, N0084, N0135, N0136, B0001, B0002]. On 8 November 2026, a search for "আমিরাত" or "Dubai" finds only the August 2023 and August 2025 letters because most letters are titled only by memo and RL number, with no country; the agencies with the most posts are listed in this item [B0001, B0002, UA0003, UA0001]. A visa a relative found (Step 1, item 5) may have no letter at all.
 
    > **Need to know**
-   > - Where does BMET publish permission letters for the 23,044 workers cleared for the UAE in 2026 [B0110]?
+   > - Where does BMET publish permission letters for the 23,124 workers cleared for the UAE in 2026 [YT0065]?
    > - Do individual (single) UAE visas get a permission letter at all?
 
 4. **Have the demand letter and visa checked.** BMET checks job visas and demand letters free within 3 working days and checks UAE visas online; bring the visa and, if stamped, a copy of the passport page [B0019]. Do this at your DEMO or BMET, 89/2 Kakrail, Dhaka [B0085, B0097]. A UAE demand letter is valid only once the Consulate General in Dubai or the Embassy in Abu Dhabi has attested it [B0027, B0032]. To attest it, the employer gives the Consulate a demand letter attested by the UAE Chamber of Commerce, a power of attorney to the Bangladeshi agency, the recruitment contract, a guarantee letter to the Ministry's Secretary, a specimen work agreement, both companies' licences and the UAE company's quota [B0028, B0029, B0030]. The Consulate charges the company AED 221, cash, non-refundable, at Room 14 [W0110].
@@ -629,7 +710,7 @@ Gratuity is due after at least one year of service: 21 days' basic wage per year
 
 #### How long you can stay
 
-A company worker's residence visa lasts two years (fees under Step 7, item 4) [W0096], and the work permit for a worker recruited from abroad also lasts two years [L0218]. Other sponsored residence visas can run 1, 2 or 3 years [L0217]. Only the employer renews them, and renewal needs the health insurance (see "Health insurance") [L0217, L0070].
+A company worker's residence visa lasts two years (fees under Step 7, item 4) [W0096], and the work permit for a worker recruited from abroad also lasts two years [L0218]. Other sponsored residence visas can run 1, 2 or 3 years [L0217]. Only the employer renews them, and renewal needs the health insurance (see "Health insurance") [L0217, L0070]. For Bangladeshis a renewal may be refused in 2026: a few people there say so, and how many isn't known [YT0005, YT0010]. What to do before your visa ends, and if it is refused, is under "What people who went say".
 
 **The 180-day rule.** The visa dies after more than 180 days in a row outside the UAE [L0212]. Exceptions include residents sent abroad for treatment with a UAE-approved medical report, students and investors, plus anyone ICP (the Federal Authority for Identity, Citizenship, Customs and Port Security) exempts for a fee [L0213, L0214]; ICP issues a permit to stay outside more than six months for a valid reason [L0219]. If the visa lapsed while you were abroad for work, study or treatment, you can apply from abroad for an entry permit, with a reason, paying AED 100 per 30 days outside, and must enter within 30 days of approval; this is not available to Dubai residents [L0215, L0216].
 
@@ -819,7 +900,7 @@ What you get back: an SMS with the result within 14 working days; free [L0168]. 
 
 #### If you want to change employer
 
-For Bangladeshis, company-to-company transfers have been restricted or stalled since July 2024, so a transfer may not go through even when the law allows it [N0098]. In law you can move to a new employer without your current employer's consent in the three cases below [L0126]. Outside them, moving needs the employer's consent; the one-year work ban applies only in its own three cases (see "The one-year ban" under "How the move happens") [L0128].
+For Bangladeshis, company-to-company transfers have been restricted or stalled since July 2024, so a transfer may not go through even when the law allows it [N0098]. A man with a small business in Dubai said in September 2026 that transfers were closed [YT0025]. On 3 December a man who handles visa applications said his system had no option for a new ordinary visa for Bangladeshis inside the UAE either [YT0001]. In law you can move to a new employer without your current employer's consent in the three cases below [L0126]. Outside them, moving needs the employer's consent; the one-year work ban applies only in its own three cases (see "The one-year ban" under "How the move happens") [L0128].
 
 **When you can move freely** [L0126]:
 - the contract expired and was not renewed;

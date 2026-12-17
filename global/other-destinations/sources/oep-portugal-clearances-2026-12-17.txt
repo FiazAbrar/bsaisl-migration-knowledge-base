@@ -1,0 +1,10 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR PORTUGAL, BY YEAR AND JOB NAME
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026. Added up from the saved monthly counts (passes/2026-12-17-jobs-study/map/clearances.csv). December 2026 is counted to the 16th. Job names that differ only in capital letters are added together.
+
+A clearance is permission to leave. It doesn't show that the person flew, what work they found or what they earned. Some names don't say the work at all.
+
+Cleared for Portugal: 2023: 930; 2024: 1,517; 2025: 4,940; 1 January to 16 December 2026: 7,968.
+2026, women: 90. 2026, men: 7,878.
+2026, biggest job names: a casual worker 2,845; worker 1,628; agriculture labour 867; general labour 450; construction worker 442; agricultural worker 301; a builder 117; farm worker 114; agent 89; labour 84; construction labour 77; general worker 73.
+By month: 2025-07: 238; 2025-08: 269; 2025-09: 389; 2025-10: 384; 2025-11: 722; 2025-12: 924; 2026-01: 735; 2026-02: 393; 2026-03: 415; 2026-04: 734; 2026-05: 478; 2026-06: 689; 2026-07: 775; 2026-08: 695; 2026-09: 1,249; 2026-10: 636; 2026-11: 962; 2026-12: 207.

@@ -8,7 +8,7 @@ QR is the Qatari riyal; Tk is the Bangladeshi taka (1 lakh is Tk 100,000). A Ban
 
 ### In one minute
 
-Qatar still takes Bangladeshi workers, but fewer this year (see Status) [W0051, W0001]. A Qatar job starts as a recruitment approval the employer gets from Qatar's Ministry of Labour (MOL) and a work visa the Ministry of Interior (MOI) issues for QR 300, about Tk 10,000 [W0023, W0052]. Whoever controls those visas in Qatar sells them on, and each seller down the chain to the village adds a cut, so a job the law says should cost the worker nothing is sold for Tk 4 to 10 lakh, about QR 12,000 to 29,000 [W0019, QC0002, W0098, B0169]. The only pay the employer must give is the basic wage in the contract signed at the Qatar Visa Center, and the legal floor is QR 1,000 (about Tk 34,000) a month, so that price equals 12 to 29 months of the minimum basic wage before food, money sent home or loan interest [L0074, W0090]. Since 2020 the law lets a worker change employer and leave Qatar without the employer's permission, but the employer, the sponsor or "kafeel", still controls his residence permit, often holds his passport, and can report him as having run away [L0122, L0209, QE0001, F0061, L0107]. Unpaid wages are the most common complaint [F0043]. Men sold a "free visa", a visa from a company with no job behind it, find no work on arrival and end up in illegal day labour, at risk of arrest and deportation [J0003, QF0015].
+Qatar still takes Bangladeshi workers, but fewer this year, and far fewer since October (see Status) [YT0001, W0001, YT0007, YT0008]. A Qatar job starts as a recruitment approval the employer gets from Qatar's Ministry of Labour (MOL) and a work visa the Ministry of Interior (MOI) issues for QR 300, about Tk 10,000 [W0023, W0052]. Whoever controls those visas in Qatar sells them on, and each seller down the chain to the village adds a cut, so a job the law says should cost the worker nothing is sold for Tk 4 to 10 lakh, about QR 12,000 to 29,000 [W0019, QC0002, W0098, B0169]. The only pay the employer must give is the basic wage in the contract signed at the Qatar Visa Center, and the legal floor is QR 1,000 (about Tk 34,000) a month, so that price equals 12 to 29 months of the minimum basic wage before food, money sent home or loan interest [L0074, W0090]. Since 2020 the law lets a worker change employer and leave Qatar without the employer's permission, but the employer, the sponsor or "kafeel", still controls his residence permit, often holds his passport, and can report him as having run away [L0122, L0209, QE0001, F0061, L0107]. Unpaid wages are the most common complaint [F0043]. Men sold a "free visa", a visa from a company with no job behind it, find no work on arrival and end up in illegal day labour, at risk of arrest and deportation [J0003, QF0015].
 
 #### Money in this doc
 
@@ -18,7 +18,7 @@ QR 1 is about Tk 34: Bangladesh Bank's rate on 19 October 2026 was USD 1 = Tk 12
 
 #### Status
 
-As of 8 November 2026: open to Bangladeshi workers, at about 60% of 2025's pace. BMET (the Bureau of Manpower, Employment and Training, the Bangladesh government body that registers and clears migrant workers) is on course to clear about 63,000 for Qatar in 2026, against 107,598 in 2025, and Qatar has dropped to third destination, behind Saudi Arabia and Singapore (yearly figures: see The size of the flow) [W0051, W0001, B0131]. About 97% of those cleared are men; the age, sex and skill rules are in Who qualifies [QM0005, W0051].
+As of 17 December 2026: no closure announced, but clearances have fallen sharply. BMET (the Bureau of Manpower, Employment and Training, the Bangladesh government body that registers and clears migrant workers) cleared 57,052 people for Qatar from 1 January to 16 December 2026 [YT0001], against 107,598 in all of 2025 [W0001]. October and November brought 2,643 and 2,662 [YT0007, YT0008], about a quarter of the same months in 2025 [YT0083, YT0084]. Qatar has dropped to third destination, behind Saudi Arabia and Singapore (yearly figures: see The size of the flow) [B0131]. About 97% of those cleared are men; the age, sex and skill rules are in Who qualifies [QM0005, W0051].
 
 Whether the 2026 war has cut new work visas is not known (Need to know below). After Israel and the United States struck Iran on 28 February 2026, Iran hit US bases and strategic installations in Qatar, Kuwait, the UAE and Bahrain [QM0004, QM0003]. Qatar extended expired or expiring entry visas by a month from 28 February; that extension ended on 7 June 2026, when standard procedures were restored [V0125, V0126]. MOI said the extension was applied automatically in its electronic system, with no fee, application or office visit [PQ0011]. Bangladesh's Ministry of Expatriates' Welfare said in March 2026 that Qatar, Kuwait and the UAE had extended by a month the visas of workers that had expired or were about to, because workers on leave in Bangladesh could not go back to renew them [PQ0013, PQ0014].
 
@@ -26,7 +26,7 @@ In early March 2026 Gulf airspace was closed, scheduled flights were cancelled a
 
 > **Need to know**
 > - Since the February 2026 strikes, have Qatar employers cut new visa requests for Bangladeshis or cancelled visas already issued, and in which trades?
-> - Why are 2026 clearances for Qatar running at about 60% of 2025's pace: fewer visas from Qatar, or something on the Bangladesh side?
+> - Why are clearances for Qatar down to about a quarter of last year's since October 2026: fewer visas from Qatar, or something on the Bangladesh side?
 
 #### The channels
 
@@ -39,13 +39,13 @@ BMET clears workers through agencies on a "group" or "single" visa, or clears a 
 
 #### What the visa says decides your rights
 
-Every visa is for a named trade and a named sponsor [W0023]. The sponsor decides which law covers you and who you may work for; the trade decides whether you can get a Qatar driving licence.
+Every visa is for a named trade and a named sponsor [W0023]. The job named may not be the work you are given (see What people who went say). The sponsor decides which law covers you and who you may work for; the trade decides whether you can get a Qatar driving licence.
 
 Sponsor: a visa sponsored by a person, not a company, puts you under the Domestic Workers Law, not the Labour Law, and work for anyone else is illegal (see What ties you to the employer) [L0070, E0001, L0107]. This follows the visa, not the job you end up doing: many Bangladeshi men on Qatar farms came on domestic-worker visas and were moved to farms, where they work seven days a week on about QR 1,000 [QD0017, QD0018].
 
 Trade: a driver's job sold on a visa for a barred trade can't lead to a Qatar driving licence [QM0012, QM0013]. The barred trades include builder, plumber, electric welder, installation electrician, cook, waiter, security guard, watchman, gardener and farm worker; the list is not published, and the trade on the QID (Qatar ID card) is printed in Arabic [QM0013, QM0014, QM0012]. What a licence takes and costs is in If you go as a driver.
 
-How to read the trade and sponsor on your visa is in Work visa: company worker (Step 5).
+The job title is on the visa printout, not in the online result: what to ask for is in Work visa: company worker (Step 1, item 5). Checking the visa and the sponsor online is in Step 5 there.
 
 > **Need to know**
 > - How many Bangladeshi men go to Qatar each year on household visas (house driver, cook, gardener) rather than company visas?
@@ -95,7 +95,7 @@ BMET cleared 107,598 workers for Qatar in 2025, the most since 2016, making Qata
 - 2023: 56,148 [B0115]
 - 2024: 74,422 [B0115]
 - 2025: 107,598 [W0001]
-- 2026, to 6 November: 53,611 [W0051]
+- 2026, to 16 December: 57,052 [YT0001]
 
 > **Need to know**
 > - Is there an official Qatari count of workers by nationality, to compare Bangladeshis with Indians, Nepalis and others?
@@ -147,7 +147,7 @@ The Qatar Visa Center (QVC) works for MOI and is run by Biomet Services Pte. Ltd
 
 #### What changes when the employer pays
 
-When the employer paid the agency, workers' average migration cost fell 92%: their payments to the agency disappeared and payments to sub-agents fell 94% [W0014, W0015, QC0031]. This was the 2018-2021 fair-recruitment pilot run by MOL and the ILO (International Labour Organization) from Bangladesh to Qatar's construction sector, with STS, a service provider of the construction company QDVC, and Bonanza Overseas (RL0579), the Bangladeshi agency recruiting for STS [W0013, D0031, G0005]. What that agency charges now is in Work visa: company worker (Step 1, item 3).
+When the employer paid the agency, workers' average migration cost fell 92%: their payments to the agency disappeared and payments to sub-agents fell 94% [W0014, W0015, QC0031]. This was the 2018-2021 fair-recruitment pilot run by MOL and the ILO (International Labour Organization) from Bangladesh to Qatar's construction sector, with STS, a service provider of the construction company QDVC, and Bonanza Overseas (RL0579), the Bangladeshi agency recruiting for STS [W0013, D0031, G0005]. A viewer wrote in November 2026 that a broker asked Tk 4 lakh for a job at "STS group" [YT0026]. We can't tell if it is the same company. A broker using a known name is not proof of a job. What that agency charges now is in Work visa: company worker (Step 1, item 3).
 
 > **Need to know**
 > - Which Bangladeshi agencies recruit for Qatar on employer-pays terms in 2026?
@@ -292,7 +292,7 @@ If the employer lets your RP lapse, you, not the employer, take the punishment [
 A "free visa", which sellers also call a "freelance" visa, has no job behind it, and the seller stays your sponsor [J0003, QE0019, QE0020]. Why it isn't a legal way to work is in "A free visa lets you work for anyone you like." The sponsor gives no job but stays your legal tie: people already in Qatar pay a sponsor QR 5,000 to 10,000 (Tk 1.7 to 3.4 lakh) for one, and sometimes QR 250 to 500 (Tk 8,500 to 17,000) a month to stay sponsored [QE0019, QE0014]. You still need the sponsor to renew your QID, bring family or cancel the visa, and sellers often shut the company and can't be found when renewal is due (Work visa: company worker, Step 1, item 5, The trap) [QE0020]. Working for anyone else is the same offence as absconding [L0107, L0120, QE0021]. Sellers also demand thousands of riyals to let you change sponsor [QE0022].
 
 > **Need to know**
-> - What does a free-visa sponsor charge for the yearly QID renewal in 2026?
+> - What does a free-visa sponsor charge for the yearly QID renewal in 2026? One man said QR 2,500 to 3,500 in January 2025 [YT0033].
 
 ### What goes wrong most, and what people wrongly believe
 
@@ -316,7 +316,7 @@ In a 2021 study by RMMRU (Refugee and Migratory Movements Research Unit) of 1,16
 
 #### "A free visa lets you work for anyone you like."
 
-False: there is no free-visa category in Qatar; buying, selling and working on one are all illegal, and a free-visa worker who isn't paid has no legal recourse [W0003, V0129, B0165, W0080, QE0014]. Brokers selling it say that once in Qatar you'll easily find work [N0027]. Of free-visa workers in OKUP's five-country Gulf study, 21% got a work permit only after paying about Tk 1.5 lakh more and 14% could neither pay for one nor go home and stayed on illegally [QF0007, QF0009, QF0010]. In Qatar the ones without work look for illegal day labour and risk arrest and deportation; one who paid about Tk 7 lakh in 2016 was deported in 2020 with 25 riyals [QF0015, H0014]. How to check a job before paying is in Work visa: company worker (Step 1, item 4).
+False: there is no free-visa category in Qatar; buying, selling and working on one are all illegal, and a free-visa worker who isn't paid has no legal recourse [W0003, V0129, B0165, W0080, QE0014]. Brokers selling it say that once in Qatar you'll easily find work [N0027]. OKUP asked the families of 1,084 people who went to five Gulf countries, Qatar among them, in 2022, on any kind of visa. 43% found no work when they arrived: 21% got a work permit only after paying about Tk 1.5 lakh more, 4% found work after paying about Tk 44,000, 4% came home at their own cost, and 14% could neither pay nor go home and stayed on illegally [QF0007, QF0009, QF0010]. In Qatar the ones without work look for illegal day labour and risk arrest and deportation; one who paid about Tk 7 lakh in 2016 was deported in 2020 with 25 riyals [QF0015, H0014]. How to check a job before paying is in Work visa: company worker (Step 1, item 4).
 
 #### "Go on a visit or Hayya visa and change it to a work visa there."
 
@@ -347,6 +347,79 @@ Each ends in a QR 12,000 settlement, arrest or deportation [L0120, L0118, QF0015
 > **Need to know**
 > - Are workers deported from Qatar held by police on arrival in Dhaka in 2026?
 > - Can someone who left under the 2025 grace period come back on a new work visa?
+
+### What people who went say
+
+This comes from 20 videos by 12 makers (2020 to 2026), the comments under them, and the government's clearance counts. Only three workers tell their own story, and one of them is Indian. It shows what can happen, not how often. For driving, see the guide to jobs abroad, Driving in Qatar.
+
+**Is it open?** Far fewer people are being cleared: 6,282 in September 2026, 2,643 in October, 2,662 in November [YT0006, YT0007, YT0008]. October and November together are 73% below the same months of 2025 [YT0083, YT0084]. One man in Qatar said on 5 October that new work visas for Bangladeshis are closed, and that those still arriving hold older ones [YT0068, YT0090]. We found no notice. Pay nothing until you hold a visa number and BMET has checked it [B0014]. Don't let anyone hurry you because "visas are closing" [QH0028].
+
+**"Supervisor", "foreman" or "manager" on the visa**
+
+In 2026, 11,389 people were cleared for Qatar as supervisors or foremen and 4,051 as managers, directors or owners [YT0001]. The counts show the name on the form. They don't show what work anyone did. Some do that work. We think many do not, but nobody has counted.
+
+- **The names change too fast.** Managers were 11 of 1,768 people in April 2023 and 2,920 of 8,325 that November [YT0003, YT0004]. Supervisors and foremen were 2,108 in July 2026 and 149 in November [YT0005, YT0008]. Real jobs rarely change that fast. Why the names do, the counts can't say.
+- **Some people report it.** In comments we couldn't check, a man with "civil engineer" on his visa said he is no engineer [YT0017], and a "development manager" said his agency told him he would deliver food [YT0018]. Neither said he had started work. A man who sends workers abroad said in December 2025 that men with titles like accountant do building labour [YT0011].
+- **Why, perhaps:** Qatar approves workers by number, job and nationality [W0023]. The same man says a person sending a visa may use an approval in another job's name because he has none for the real one (2023) [YT0015].
+
+**Don't accept a wrong title for its benefits.** It won't bring your family: that needs a technical or specialised job and QR 10,000 a month, or QR 6,000 with family housing [E0058]. Some titles can take a car licence and others can't, but the list changes and isn't published [QM0014]. Qatar asks for education certificates that match the job [W0028]. The man who sends workers abroad says police can fine, jail or send home someone found in other work [YT0012]; we couldn't confirm this for a man working for his own sponsor.
+
+**What it costs to go**
+
+- People pay Tk 4 to 10 lakh (December 2025) [B0169]. In June 2026 brokers were reported taking Tk 4 to 6 lakh for visas where nobody had checked the employer or the pay. Many of those workers found no company [QD0029].
+- **A free visa is illegal to buy and to work on** [W0080]. Working for anyone but your sponsor can cost QR 12,000 and deportation [L0120, L0118], and if you aren't paid you have no legal claim [W0082]. The price was Tk 4 to 7 lakh in May 2026 [N0027]. A Dhaka agency selling them says finding work is not its job [YT0029].
+- **House work:** the family normally pays for the visa. Whoever brings you takes the money, says a shop worker (2023) [YT0076].
+
+**What people find on a free visa**
+
+- **Little work.** A man living there says jobs go through people you know [YT0042] and thousands of Bangladeshis are without work (July 2026) [YT0043]. He advises against coming this way [YT0089]. You may get 20 days of work in 30, he says [YT0045]. Another says those who do find work through a labour supplier get QR 100 a day or more [YT0036], often paid after two or three months (2025) [YT0037].
+- **Costs that don't stop.** Room, food and pocket money take QR 1,000 a month, work or no work [YT0041]. Some companies take about QR 2,500 to 3,500 a year for the residence card [YT0033]. The official fees are about QR 1,200 [L0138], and renewing it is the sponsor's duty [W0037].
+- **A false salary.** One man says free-visa companies make the worker hand over QR 1,800, so that it looks as if they pay him (2025) [YT0034]. Don't pay. Your wage must come from your employer [L0088]. A firm that asks for this is not paying you for a job, and the record will say you were paid.
+
+**Pay for a month**
+
+| Job | Pay | Hours |
+|---|---|---|
+| Building helper (2025) | QR 1,300 with food money [YT0060] | 8; another man says two more bring QR 250 to 290 [YT0065] |
+| Mason (2025) | QR 1,800 to 1,900 [YT0062] | not said |
+| Electrician who knows the whole job (2025) | QR 2,200 [YT0061] | not said |
+| Supermarket (2026) | QR 1,200 to 1,300, basic pay [YT0067] | long, he says [YT0086] |
+| Car washer (2025) | QR 1,000 [YT0081]; tips QR 500 to 600, by luck [YT0070] | 12 [YT0080] |
+| Coffee shop, an Indian man (2023) | QR 1,800 with food money; QR 100 of it is for giving up his one day off a month [YT0074, YT0087] | 9; at first 12 [YT0073] |
+
+The law allows 10 hours at most, overtime included [L0027], so the car washer works too long for the lowest legal wage. A trade adds about QR 200 to 900 a month, by two men's figures [YT0062, YT0061, YT0085].
+
+**What is left for a company helper,** if you paid Tk 5 lakh (about QR 14,700). The room is free. QR 300 for food and QR 150 for small things are our guesses.
+
+| | In | Out | Left | Paid back in |
+|---|---|---|---|---|
+| Overtime every day (good case) | 1,570 | 450 | QR 1,120 | 13 months |
+| 8 hours | 1,300 | 450 | QR 850 | 17 months |
+| Cheated of the food money | 1,000 | 450 | QR 550 | 27 months |
+
+When work is short you get eight hours [YT0066]. Interest can take much of this (see What is left after the debt).
+
+We give no payback time for a free visa. It is illegal work, and one QR 12,000 settlement [L0120] is more than a year of what is left even with 20 days of work a month (about QR 750). With 10 days of work you lose about QR 250 a month.
+
+**What decides it.** We think it is whether a real employer needs you and pays you himself. The coffee shop owner paid for the man's visa [YT0075]; an uncle knew him [YT0088]. The car washer is paid every month [YT0082]. This rests on two men's cases and on what the others warn about.
+
+**Before you pay**
+
+1. Read the job and the company on the visa printout and in the contract (see Work visa: company worker, Step 1, item 5). If it isn't the job you were promised, don't sign the contract at the visa centre and don't take the medical. One man says cancelling after the medical costs money [YT0016].
+2. Ask: who pays my salary, who pays for my residence card, and where will I work? Talk to a worker there.
+3. "We'll change the title later": who does it, and who pays? (See Changing the job title on the permit.)
+
+**If you are already there**
+
+- **Not paid? Don't wait.** Complain within a month of a missed wage [F0030]. The law also lets you ask to change employer, and it names no waiting time [L0067]. A company owner says one of his workers was given a cheque by the court two years after filing (2022) [YT0059]. See If you aren't paid, are abused or your passport is taken.
+- **Changing company:** the law lets you apply in the first year, even in probation, with one month's written notice [L0122, L0004]. Two video makers say such requests are now rejected [YT0047, YT0051]; one says his information is unofficial [YT0052]. We found no such rule. One man says a first change costs QR 2,250 (2026) [YT0048]; he doesn't say who gets it. Ask for a receipt.
+- **Tell your employer in writing before you apply, and keep working until the change is approved.** The Ministry tells him anyway [L0186]. A man whose company takes transfers said in 2021 that many who applied without telling the sponsor were reported as runaways [YT0055]. He says requests without the sponsor's paper do pass when the firm is blocked, has cases or doesn't pay on time [YT0056]. See If you want to change employer.
+
+> **Need to know**
+> - Are new work visas for Bangladeshis stopped, and why have clearances fallen since October 2026?
+> - Can police punish you for doing a job other than your title, if you work for your own sponsor?
+> - What do women and shop workers earn and keep?
+> - What does a visa with a supervisor title cost?
 
 ## Visas not open to Bangladeshis
 
@@ -518,7 +591,7 @@ There are two ways in: a licensed Bangladeshi agency selects you from BMET's dat
    > - Which words do Dhaka processors and relatives use for a company visa, a bought visa and a household visa, beyond "company visa", "free visa" and "house-driver visa", which appear in print [QK0002, QH0027, QK0001]?
    > - Are "azad visa" and "attested / non-attested visa" also used?
 
-   **Cost.** Workers who went to five Gulf countries, Qatar among them, on a free visa in 2022 spent an average of Tk 4,99,802 (2025 survey), against a government-set average of Tk 1,16,224 [QF0008]; in May 2026 the reported range was Tk 4 to 7 lakh [QF0014]. What people already in Qatar pay a sponsor for one is in Background (see What ties you to the employer). 21% of free-visa workers paid about Tk 1.5 lakh more after arrival to get their work permit (iqama), and 14% never got one and stayed on illegally [QF0009, QF0010]. Who pays each official fee, and the ticket, is under Who pays what [W0052, D0019, QH0007].
+   **Cost.** Workers who went to five Gulf countries, Qatar among them, on a free visa in 2022 spent an average of Tk 4,99,802 (2025 survey), against a government-set average of Tk 1,16,224 [QF0008]; in May 2026 the reported range was Tk 4 to 7 lakh [QF0014]. What people already in Qatar pay a sponsor for one is in Background (see What ties you to the employer). Of all workers surveyed, on any kind of visa, 21% paid about Tk 1.5 lakh more after arrival to get their work permit (iqama), and 14% never got one and stayed on illegally [QF0009, QF0010]. Who pays each official fee, and the ticket, is under Who pays what [W0052, D0019, QH0007].
 
    > **Need to know**
    > - In 2026, what does a relative in Doha charge for a visa from his own company when the company charged nothing?
@@ -575,7 +648,7 @@ There are two ways in: a licensed Bangladeshi agency selects you from BMET's dat
    - *No company, or no job.* In 2023 workers who paid Tk 4 to 5 lakh waited months; one who came through an acquaintance waited 3 months and 10 days in Doha, then was given QR 1,000 and told nothing more would come [QH0021, QH0022, QH0023]. Free-visa workers then look for illegal day labour and face arrest or deportation [QF0015].
    - *A different job or a lower wage.* In 2016 a Noakhali man borrowed Tk 3.25 lakh at 30% a year after a relative in Qatar promised QR 2,000 a month as a driver; he was put on a building site on QR 600 basic plus QR 200 for food [QI0010, QI0011]. In 2017 a worker sent a visa by his maternal uncle learned on arrival he was down as a carpenter and was paid QR 700, not the QR 950 promised [QH0008]. Both wages are below today's legal minimum (sub-step 2) [L0211].
    - *A runaway case.* Employers have filed false absconding reports against workers who complained to MOL (see If your employer reports you absent) [QH0039, L0173].
-   - *Debt.* Most free-visa migrants borrowed, and those who mortgaged land and came back without work couldn't recover it [QF0011].
+   - *Debt.* 72% of those surveyed borrowed, and those who mortgaged land and came back without work couldn't recover it [QF0011].
 
    **If the relative cheats you.**
    1. *Settlement.* In villages, brokers who fail to send a client have been pushed through a shalish (village elders' arbitration) to repay, in one 2017 case half the money [QH0012].
@@ -737,7 +810,7 @@ QVC offers no jobs of any kind and warns against people posing as its agents [W0
    1. Open MOI's portal, Inquiries > Visa Services (portal.moi.gov.qa/wps/portal/MOIInternet/services/inquiries/visaservices), and choose Visa Inquiry; the form is at fees2.moi.gov.qa/moipay/visa/inquiry?language=en [W0062, V0057].
    2. If it opens in Arabic, choose رقم السمة (visa number) or رقم جواز السفر (passport number) [V0059]. A search by application number (رقم الطلب) also needs the sponsor's Qatar ID (QID) number and the application date [V0059].
    3. Type the number, select the nationality, type the image code (ادخل الرمز) and press استعلم (Inquire) [V0059, W0064].
-   4. Read the latest status; for a rejected application the Remarks icon shows the reasons [W0063]. A valid result shows your name, nationality, passport number, date of birth, gender, visa type, stay duration, issue date, validity, visa status, passport validity and sponsor details [N0034]. "Valid To Use" means issued and you can travel; "Ready To Print", approved but the sponsor must pay; "Under Process" or "Under Outside Process", not finished; other statuses include "Rejected", "Visa Expired" and "Cancelled"; "Sorry, Requested Visa Not Found" means not processed yet or wrong details typed [N0035, N0036].
+   4. Read the latest status; for a rejected application the Remarks icon shows the reasons [W0063]. A valid result shows your name, nationality, passport number, date of birth, gender, visa type, stay duration, issue date, validity, visa status, passport validity and sponsor details [N0034]. The online result may not show the job. Read it on the visa printout and in the contract. "Valid To Use" means issued and you can travel; "Ready To Print", approved but the sponsor must pay; "Under Process" or "Under Outside Process", not finished; other statuses include "Rejected", "Visa Expired" and "Cancelled"; "Sorry, Requested Visa Not Found" means not processed yet or wrong details typed [N0035, N0036].
 
       > **Need to know**
       > - What is MOI's own description of the result fields and statuses [W0063]?
@@ -1293,7 +1366,7 @@ During probation, give the current employer one month's written notice; the new 
 
 > **Need to know**
 > - What is MOL's official change-employer guide [R0001]?
-> - Is there any fee for changing employer [R0001]?
+> - Is there any fee for changing employer [R0001]? One man says QR 2,250 for a first change (2026) [YT0048].
 
 **If it is blocked**
 Complain to MOL as in If you aren't paid, are abused or your passport is taken, item 2 [L0052]; unpaid workers have a right to move (If you aren't paid, are abused or your passport is taken, item 6) [L0067]. In practice, workers are still often asked for a signed resignation letter or an NOC from their employer, and some employers retaliated by cancelling the visa or filing an absconding report during the notice period [F0021, L0205, F0060]. Some workers were forced to leave Qatar and re-enter on a new visa [F0037].

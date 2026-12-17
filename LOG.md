@@ -18,6 +18,17 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · What people who went say: Kuwait, Qatar, UAE, Oman, Italy, Portugal, South Korea · agent for Abrar
+
+- **Why:** official pages don't say what people really pay, earn and run into. People who went say it on YouTube. This is the first of three waves meant to cover every destination.
+- **Done:** 164 videos transcribed and read in full, for eight corridors counting Malaysia (its own entry below). Each guide has a new last part of Background, "What people who went say": prices, pay with the hours, two worked sums, what decides how it goes, what to check before paying, what someone already there can do. Portugal, in Other destinations, is rewritten as one part.
+- **Corrected in the guides on the way:** UAE: don't pay for an ordinary job now, clearances fell from 4,442 in September to 120 in November, and renewals are being refused. South Korea: Bangladeshis are normally outside the national pension, so the guide no longer promises a refund; private "farm visas" are fraud. Kuwait: rules for leaving a government contract; four months outside for domestic workers. Italy: a new section on what to do if the employer never signs, with four court rulings read in full; quota shares no longer stand for people who land with no employer. Oman: people are being cleared again, mostly for farms and fishing, under a permission we can't identify. Qatar: the fall since October, and that the job on the visa may not be the work. OKUP's survey of people who went in 2022 was told as if it covered only "free visa" buyers; fixed in Qatar, Oman, the FAQ and Irregular routes. The FAQ's country list.
+- **Where:** `countries/`, `global/other-destinations/`, `global/faq/`, `global/illegal-routes/`. Method (`CORRIDOR.md`, `CHECK.md`, `FINISH.md`), findings, checks and real questions from viewers per corridor in `passes/2026-12-17-jobs-study/roads/`.
+- **Checked by:** one fresh checker per corridor who had not seen the work, against the saved sources and transcripts. All sent back 10 to 15 problems; all fixed, or the reason is in `findings.md`. Nobody who has been through it has read any of it yet.
+- **Limits:** videos show what can happen, not how often. People who lost everything rarely make videos. Women are nearly absent.
+- **Kept out on purpose:** six transcripts are cut to the quoted lines, because the rest describes an irregular route, a suicide, faked salary records or how to make an asylum claim.
+- **Tried and dropped:** the phone cleaner removed two public helplines (BOESL's and Portugal's). Both are back, and it now keeps every number a guide prints.
+
 ## 2026-12-17 · Malaysia: the agreement runs out on 18 December, and what people who went say · agent for Abrar
 
 - **Why:** the guide said the 2021 agreement ends on 31 December. It ends on 18 December. Recruitment has just restarted, so people are deciding now.

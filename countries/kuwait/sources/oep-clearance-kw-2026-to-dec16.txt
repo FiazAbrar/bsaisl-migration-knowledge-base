@@ -1,0 +1,21 @@
+PEOPLE CLEARED FOR KUWAIT, 1 JANUARY TO 16 DECEMBER 2026
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026.
+Added up from the whole report (passes/2026-12-17-jobs-study/map/clearances.csv). December is counted to the 16th.
+A clearance is permission to leave. It doesn't show that the person flew, got in, or found work.
+
+Kuwait, all jobs, 1 January to 16 December 2026: 34,619 people, 235 of them women.
+Job name "Domestic Worker", 1 January to 16 December 2026: 2,249 people, 0 of them women.
+
+2026-01: all 2,610; women 74; "Domestic Worker" 0
+2026-02: all 1,852; women 149; "Domestic Worker" 0
+2026-03: all 1,539; women 0; "Domestic Worker" 0
+2026-04: all 1,376; women 0; "Domestic Worker" 0
+2026-05: all 1,376; women 1; "Domestic Worker" 0
+2026-06: all 2,036; women 1; "Domestic Worker" 103
+2026-07: all 3,749; women 2; "Domestic Worker" 371
+2026-08: all 3,669; women 1; "Domestic Worker" 333
+2026-09: all 4,538; women 0; "Domestic Worker" 393
+2026-10: all 3,914; women 2; "Domestic Worker" 315
+2026-11: all 5,152; women 3; "Domestic Worker" 463
+2026-12: all 2,808; women 2; "Domestic Worker" 271

@@ -8,16 +8,16 @@ Tk is the Bangladeshi taka (1 lakh is Tk 100,000); KD is the Kuwaiti dinar (1,00
 
 ### In one minute
 
-A Kuwait job starts as a visa that costs the employer little, a KD 150 first work permit fee and a KD 10 entry visa, but is sold to Bangladeshis through brokers for KD 2,000 to 2,200 (about Tk 8-9 lakh) [W0033, W0020, N0016]. The government's cap for what an agency may take is Tk 1,06,780 [B0184]. Company (Article 18) visas reopened to Bangladeshis in May 2025 after years of bans, and BMET cleared 27,964 workers for Kuwait from 1 January to 8 November 2026 [N0014, B0004]. The 2026 Iran war shut Kuwait's airspace from 28 February to 23 April and stopped new entry visas, and visas issued before then and not used were not extended [S0001, S0013, S0012]. Women cannot go as domestic workers, and new domestic-worker visas are closed to Bangladeshis [D0012, D0016, D0001, D0002]. Since 1 August 2025 the Bangladesh Embassy in Kuwait attests a visa only if it pays at least KD 90 a month for a government-contract cleaner or labourer and KD 150 for most skilled trades [M0014, M0018, M0022]. The visa ties you to one employer: you need its consent to change jobs and its exit permit to leave, and working for anyone else can mean prison and deportation [L0333, L0305, L0411, U0106, L0099]. What goes wrong most is a visa with no real job behind it and pay that doesn't come: in October 2026 about 10,000 companies had not paid their foreign workers for months [U0098, N0080].
+A Kuwait job starts as a visa that costs the employer little, a KD 150 first work permit fee and a KD 10 entry visa, but is sold to Bangladeshis through brokers for KD 2,000 to 2,200 (about Tk 8-9 lakh) [W0033, W0020, N0016]. The government's cap for what an agency may take is Tk 1,06,780 [B0184]. Company (Article 18) visas reopened to Bangladeshis in May 2025 after years of bans, and BMET cleared 34,619 workers for Kuwait from 1 January to 16 December 2026 [N0014, YT0109]. The 2026 Iran war shut Kuwait's airspace from 28 February to 23 April and stopped new entry visas, and visas issued before then and not used were not extended [S0001, S0013, S0012]. Women cannot go as domestic workers, and new domestic-worker visas are reported closed to Bangladeshis [D0012, D0016, D0001, D0002]. Since 1 August 2025 the Bangladesh Embassy in Kuwait attests a visa only if it pays at least KD 90 a month for a government-contract cleaner or labourer and KD 150 for most skilled trades [M0014, M0018, M0022]. The visa ties you to one employer: you need its consent to change jobs and its exit permit to leave, and working for anyone else can mean prison and deportation [L0333, L0305, L0411, U0106, L0099]. What goes wrong most is a visa with no real job behind it and pay that doesn't come: in October 2026 about 10,000 companies had not paid their foreign workers for months [U0098, N0080].
 
 ### Is it open now, and who can go?
 
-On 9 November 2026 Kuwait is issuing company work visas (Article 18) to Bangladeshis again after the 2026 war, and new domestic-worker visas (Article 20) are closed to Bangladeshis [S0001, S0013, B0016, B0020, D0001, D0002]. A man of any trade can go if a Kuwaiti employer gets him a PAM work permit and an MOI entry visa, and the Bangladesh Embassy in Kuwait attests the visa at or above its minimum salary (see Work visa: private-sector worker (Article 18), Step 3) [W0002, W0020, M0014].
+On 9 November 2026 Kuwait is issuing company work visas (Article 18) to Bangladeshis again after the 2026 war, and new domestic-worker visas (Article 20) are reported closed to Bangladeshis [S0001, S0013, B0016, B0020, D0001, D0002]. A man of any trade can go if a Kuwaiti employer gets him a PAM work permit and an MOI entry visa, and the Bangladesh Embassy in Kuwait attests the visa at or above its minimum salary (see Work visa: private-sector worker (Article 18), Step 3) [W0002, W0020, M0014].
 
 #### Status
 
-- **Private-sector company job (Article 18):** open; BMET clearances recovered from 1,376 a month in April and May 2026 to 3,749 in July, 4,538 in September and 3,914 in October, and were 1,305 in the first eight days of November [B0024, B0019, B0021, B0016, B0020, S0034]. The 2021 rule that Bangladeshis needed special Interior Ministry approval no longer applies: since May 2025 Bangladeshis get visas without it [N0041, N0014, V0096].
-- **Domestic worker, house driver, cook (Article 20, the "khadem visa", খাদেম ভিসা):** closed to new Bangladeshi workers: a June 2026 MOI circular allows new domestic workers from 10 countries only, and Bangladesh is not one of them (see Work visa: domestic worker (Article 20)) [D0001, D0002, N0026]. The Embassy does not attest women's domestic-worker (খাদ্দামা) visas and asks women not to go until the two governments sign an agreement [D0012, D0011, D0016].
+- **Private-sector company job (Article 18):** open; BMET clearances recovered from 1,376 a month in April and May 2026 to 3,749 in July, 4,538 in September, 3,914 in October and 5,152 in November [B0024, B0019, B0021, B0016, B0020, YT0120]. The 2021 rule that Bangladeshis needed special Interior Ministry approval no longer applies: since May 2025 Bangladeshis get visas without it [N0041, N0014, V0096].
+- **Domestic worker, house driver, cook (Article 20, the "khadem visa", খাদেম ভিসা):** reported closed to new Bangladeshi workers: a June 2026 MOI circular allows new domestic workers from 10 countries only, and Bangladesh is not one of them [D0001, D0002, N0026]. Yet Bangladesh still cleared 463 men under the job name "Domestic Worker" in November 2026, which doesn't prove Kuwait let them in (see Work visa: domestic worker (Article 20), Who can go now) [YT0108, YT0121]. The Embassy does not attest women's domestic-worker (খাদ্দামা) visas and asks women not to go until the two governments sign an agreement [D0012, D0011, D0016].
 - **An entry visa issued before the war and never used:** it lapsed; work, domestic and family entry visas held by people outside Kuwait were not extended, and the employer must apply for a new one [S0012, S0013, B0203].
 - **Visit visas:** a Bangladeshi can get a family visit visa online, but not a tourist e-visa without a US, UK, Schengen or GCC (Gulf Cooperation Council) visa or residence permit (see Visit visas (tourist, family, business)) [M0003, M0001, M0002].
 - **Residents stuck abroad:** the extra absence permits Kuwait gave from 28 February 2026 ended on 1 September 2026, except for people who left on or before 31 August 2026; the residence status certificate in Sahel shows the date by which you must be back [S0009, S0026, S0027, S0028].
@@ -41,7 +41,7 @@ On 9 November 2026 Kuwait is issuing company work visas (Article 18) to Banglade
 #### Who qualifies
 
 - **Salary:** the Embassy attests a visa only if the pay in the work permit meets its minimum for the job (see What the job pays) [M0014].
-- **Women:** few go, 230 of the 27,964 workers cleared in 2026 to 8 November, and only on company visas, mostly as cleaners; domestic work is closed to them [B0008, B0004, D0017, D0011]. BMET cleared 1,183 women for Kuwait in 2023, 414 in 2024 and 488 in 2025 [B0005, B0006, B0007].
+- **Women:** few go, 235 of the 34,619 workers cleared from 1 January to 16 December 2026, and only on company visas, mostly as cleaners; domestic work is closed to them [YT0119, D0017, D0011]. BMET cleared 1,183 women for Kuwait in 2023, 414 in 2024 and 488 in 2025 [B0005, B0006, B0007].
 - **Drivers and company representatives who lived in Kuwait before:** cannot get a new work visa in the same job until two years after they left [W0014].
 
 > **Need to know**
@@ -51,7 +51,7 @@ On 9 November 2026 Kuwait is issuing company work visas (Article 18) to Banglade
 
 - **Bangladeshis in Kuwait:** 333,100 at the end of June 2026 by PACI's count, the third-largest foreign community after Indians (1.06 million) and Egyptians (about 670,000) [N0076].
 - **At work:** Bangladeshis are 9.9% of Kuwait's workforce and 11.2% of private-sector employees, and 106,942 of them are domestic workers [N0078, N0079, N0028]. India has the most domestic workers in Kuwait (344,532), then Sri Lanka (157,901) and the Philippines (151,369) [N0030].
-- **Departures:** BMET cleared 36,445 workers for Kuwait in 2023, 33,015 in 2024, 42,746 in 2025 and 27,964 from 1 January to 8 November 2026 [B0001, B0002, B0003, B0004]. Kuwait was Bangladesh's 7th destination in 2023, 6th in 2024, 4th in 2025 and 5th in 2026 [B0009, B0010, B0011, B0012]. Clearances reached 12,192 in August 2025, the month the Embassy's minimum salaries took effect [B0015, B0187].
+- **Departures:** BMET cleared 36,445 workers for Kuwait in 2023, 33,015 in 2024, 42,746 in 2025 and 34,619 from 1 January to 16 December 2026 [B0001, B0002, B0003, YT0109]. Kuwait was Bangladesh's 7th destination in 2023, 6th in 2024, 4th in 2025 and 5th in 2026 [B0009, B0010, B0011, B0012]. Clearances reached 12,192 in August 2025, the month the Embassy's minimum salaries took effect [B0015, B0187].
 
 > **Need to know**
 > - Which jobs in Kuwait (nursing, construction, oil services, cleaning contracts) are expected to take more Bangladeshis in 2027, and is Kuwaitisation or the domestic-worker list cutting jobs Bangladeshis now hold?
@@ -67,7 +67,7 @@ On 9 November 2026 Kuwait is issuing company work visas (Article 18) to Banglade
 - **2020-2021, the Papul case:** see Who controls it: the Papul case. In November 2021 Bangladesh was one of seven nationalities refused business, work and family visas except with special Interior Ministry approval [N0041]. That approval ("lamana", লামানা) was sought from the minister through brokers and could take years [N0071].
 - **May 2025:** all categories reopened to Bangladeshis [N0014].
 - **28 February 2026, the Iran war:** Kuwait closed its airspace to 23 April 2026, and its airlines flew from Al-Qaisumah and Dammam in Saudi Arabia, with passengers bussed four to five hours through the Nuwaiseeb border crossing [S0001, S0004, S0006]. On 22 April 2026 a Foreign Ministry circular said unused entry visas would not be extended and employers must reapply once issuing resumed [S0012, S0013]. BMET clearances fell from 2,610 in January to 1,376 in April and in May [S0031, B0024, B0019]. Drone attacks hit Kuwait International Airport: one on 28 February injured four Bangladeshi workers, who were treated at Farwaniya Hospital, one around 1 April caused a fire, and one reported on 4 June injured at least four Bangladeshis and more than 60 other people and killed an Indian, the Bangladesh Embassy said [PK0034, PK0035, PK0036, PK0044, PK0045].
-- **June 2026:** new domestic-worker visas closed to Bangladeshis (see Status) [D0001, D0002].
+- **June 2026:** new domestic-worker visas reported closed to Bangladeshis (see Status) [D0001, D0002].
 
 ### How a job reaches you, and who takes a cut
 
@@ -183,7 +183,7 @@ An Article 18 visa ties you to one employer: your work permit and residence rest
 - **To enter:** the work entry visa is issued only on the employer's PAM work permit (see Work visa: private-sector worker (Article 18), Step 3) [W0002].
 - **To renew:** your residence is granted under the employer's work permit and recorded on your Civil ID (see Your residence permit) [W0009, W0013].
 - **To quit:** on an open-ended contract either side gives three months' written notice, and many contracts make an early leaver repay recruitment, visa, travel and medical costs (see Changing employer or leaving) [L0017, L0090].
-- **To change employer:** only after one year and with the employer's consent, except where PAM allows an earlier transfer since May 2026 for unpaid wages, abuse, a false report and similar cases (see Changing employer or leaving) [L0333, L0328, L0329].
+- **To change employer:** only after one year and with the employer's consent, except where PAM allows an earlier transfer since May 2026 for unpaid wages, abuse, a false report and similar cases; a government-contract (akud hukuma) visa has stricter conditions (see Changing employer) [L0333, L0328, L0329, YT0086].
 - **To leave:** since 1 July 2025 you need your employer's exit permit, requested on Sahel, even for a holiday (see Going home on leave) [L0305, L0309].
 - **Which law:** the Private Sector Labour Law (Law 6 of 2010) covers Article 18 workers; domestic workers come under their own law, Law 68 of 2015 [L0002, L0001, D0045].
 - **Your passport:** keeping a worker's passport is illegal but widespread [L0320].
@@ -209,11 +209,108 @@ The harms reported most are a visa bought at a high price with no real job behin
 - **Leaving your sponsor to work elsewhere:** workers who change jobs without transferring sponsorship fall out of legal status, and those caught are jailed and deported [U0099, U0107, U0106].
 - **How it ends:** the last amnesty ran from 14 March to 30 June 2024, and a violator who missed it can only leave, with no re-entry (see Going home without valid papers) [U0013, U0023, U0024].
 
+### What people who went say
+
+This comes from videos of 14 people telling their own story (2024 to 2026), ten of them cleaners, and from presenters who live in Kuwait. The ten cleaners were filmed by three channels, which warn people against cleaning visas. It shows what can happen, not how often. For driving, see the guide to jobs abroad, Driving in Kuwait.
+
+"75 taka" in Kuwait means KD 75, and it is for a month.
+
+**What it costs, and who gets the money**
+
+- **Cleaner on a government contract (akud hukuma, আকুদ হুকুমা):** men paid Tk 7 lakh [YT0043, YT0045, YT0087] to Tk 9 lakh [YT0011]. Two who came in 2025 paid Tk 8 and 8.5 lakh [YT0018, YT0023]. Others now speak of up to Tk 12 lakh [YT0101, YT0067].
+- **Women cleaners:** Tk 5 to 5.5 lakh, one says (September 2026) [YT0097].
+- **Who takes it:** a Kuwaiti, then an Egyptian in the company, then a Bangladeshi there, then travel agents, says a businessman there since 1991 [YT0100].
+- **It is a crime for the buyer too:** up to a year in prison, a fine of up to KD 1,000, or both. You are exempt if you report it [L0416, L0415].
+
+**What they found**
+
+Four men who came together in 2025, all in one video:
+
+- **Lower pay:** one was promised KD 120 for eight hours, another KD 90. Both get KD 75 [YT0019, YT0020, YT0107, YT0024].
+- **Late pay:** after three months these two had been paid KD 39 and KD 36 in all [YT0021, YT0024].
+- **No residence card:** the group still had none after three months [YT0026].
+- **Knowing the seller is no guarantee:** one man's visa came from his father's friend [YT0025].
+
+From others:
+
+- **One reason, a presenter says:** the visa seller kept the money, so the company won't take the worker [YT0032].
+- **One got what he was promised:** a hospital cleaner says the job and the pay matched what he was told (2024) [YT0002, YT0115].
+
+**Side work**
+
+Brokers use it to fill the gap. One man was told Tk 1 to 1.5 lakh a month. He says people find side work only after many days of looking, at their own risk [YT0091, YT0092]. It goes to people with a trade, or with their own people there [YT0010, YT0070]. It is a crime, and you can be sent home (see Working for someone else and visa trading).
+
+**Pay for a month**
+
+| Job | 8 hours | 12 hours |
+|---|---|---|
+| Cleaner | KD 75 | about KD 120 [YT0076] |
+| Security guard | KD 100–120 | KD 120–150 [YT0077] |
+| Building helper | about KD 120 | KD 150–180 [YT0078] |
+| Electrician, new | up to KD 150 | KD 150–200 [YT0116] |
+| AC technician | KD 150–160 | KD 200–250 [YT0117] |
+| Welder | KD 180–200 | KD 250–300 [YT0118] |
+| Food delivery | | KD 120, and KD 20 for food [YT0079] |
+
+One presenter's figures (August 2026). For new visas the Embassy asks for more than KD 75 (see What the job pays).
+
+**What is left**
+
+Food is KD 20 to 30 [YT0089, YT0048]. A room, if the company gives none, is about KD 20 [YT0039]. Companies also take KD 120 a year from workers for the residence, two men say [YT0069]. The official fees are KD 20 for the residence and KD 100 for health insurance, and the sponsor must pay the insurance (see Work visa: private-sector worker (Article 18), Step 7) [W0021, W0027, W0030].
+
+Two cleaners on KD 75 say what they send home: one about Tk 20,000 a month (2024) [YT0044]; the other finds even that hard (2025) [YT0090].
+
+For a visa of Tk 8 lakh (our guess for all three), with a room given, food at KD 30 and no loan interest:
+
+| | Left each month | To earn back Tk 8 lakh |
+|---|---|---|
+| Goes badly: KD 75, and you pay the residence | KD 35 (Tk 14,100) | 4 years 9 months |
+| Cleaner on the Embassy's minimum, KD 90 | KD 60 (Tk 24,200) | 2 years 9 months |
+| Goes well: a trade, on the Embassy's minimum, KD 150 | KD 120 (Tk 48,400) | 1 year 5 months |
+
+All three are for eight hours a day. The last two suppose the company pays the residence. If the cleaner on KD 90 pays it, he keeps KD 50 and needs 3 years 4 months. The first lasts longer than a three-year contract; with KD 350 to stay on (2024) [YT0008], it is about 5 years 7 months.
+
+**What decides it**
+
+The price against the basic pay, and that is settled before you fly. On KD 75, with food at KD 20 to 30 and no residence to pay, Tk 7 lakh takes about 2 years 8 months to 3 years 3 months to earn back, even if the company keeps every promise. Tk 8 lakh or more takes longer. A trade changes the sum most. This is our own conclusion, from few people and this sum.
+
+**Other visas**
+
+The ambassador calls the "free visa" a fraud (October 2026) [YT0112].
+
+- **Sold on soun ahli (শোন আহলি):** one man had no work after a month [YT0053]. A presenter says trained welders, electricians and AC technicians needn't worry about finding work [YT0055]. But he also says to drop the "free visa" idea: with your residence at one place and your work at another, you can be fined or jailed [YT0113]. The residence must be with the company you really work for [YT0114].
+- **Sold on khadem (house visa):** a guard earning at most KD 150 [YT0038] pays KD 900 to 1,000 every two years to renew [YT0036]. If caught, nothing protects him [YT0040].
+- **House visas, new ones:** reported closed to Bangladeshis (see Who can go now). Don't pay for one. The Embassy attests a house visa only with the sponsor or his attorney there [D0024].
+- **Farm (majra, মাজরা):** KD 100 with food and room, says a man who may be selling (2024) [YT0060]. In Abdali there is no bank, so your pay goes home through your sponsor [YT0063].
+
+**Before you pay**
+
+1. Is it akud hukuma or ahli? From akud hukuma you can move to a private company only if the contract has ended, the government office says it no longer needs you, you have worked a year, your employer agrees, and KD 350 is paid (2024 rule) [YT0086].
+2. What is the basic pay for eight hours, in writing?
+3. Who pays for the residence each year, the room and the food?
+4. Is the visa real (see Work visa: private-sector worker (Article 18), Step 5)?
+
+Carry food money for three months, about KD 90: that is what the food in our sum comes to.
+
+**If you are already there**
+
+- **No medical, fingerprints or card yet:** go to PAM and the Bangladesh Embassy before two months are up. After that you are in Kuwait illegally [W0003]. If they have already passed, go now (see If you are undocumented now).
+- **No pay:** complain at PAM (see If you aren't paid).
+- **Changing company:** a card your employer failed to get, or unpaid wages, can let you move early (see Changing employer) [L0332, L0335]. We don't know if PAM applies this to akud hukuma.
+- **Don't just walk out.** You can be reported absent (see If your employer reports you absent).
+- **On a house visa:** don't stay outside Kuwait more than four months unless your sponsor has filed for leave [YT0106].
+
+> **Need to know**
+> - What on the visa shows a government contract?
+> - What do cooks and shop workers really earn, and for what hours?
+> - Are cleaners who came after August 2025 really paid KD 90?
+> - Were workers paid while work was stopped in the 2026 war?
+
 ## Visas not open to Bangladeshis
 
 - **Tourist e-visa:** a Bangladeshi is told "not eligible" unless he holds a valid US, UK or Schengen visa or residence permit, or a GCC residence permit; Bangladesh is not on the list of countries whose nationals get a tourist e-visa or visa on arrival [M0001, M0002, V0006].
 - **Visa-free entry:** only for nationals of countries named by decree, on a reciprocal basis; Bangladesh is not one [V0049].
-- **New domestic-worker visa (Article 20):** closed to Bangladeshis since the June 2026 MOI circular, and to women until an agreement is signed (see Work visa: domestic worker (Article 20)) [D0001, D0002, D0011].
+- **New domestic-worker visa (Article 20):** reported closed to Bangladeshis since the June 2026 MOI circular, and to women until an agreement is signed (see Work visa: domestic worker (Article 20)) [D0001, D0002, D0011].
 - **Turning a family or tourist visit visa into a work visa inside Kuwait:** not allowed; only a government visit visa can become a work residence (see Changing visa type) [V0055, V0094].
 
 
@@ -266,7 +363,7 @@ Article 18 is the work visa for company jobs in Kuwait's private sector ("Visa N
    This check rarely works: BMET's newest posted letter is from 10 December 2025, the 48 Kuwait letters cover a fraction of the 42,746 workers cleared for Kuwait in 2025, and a search for "কুয়েত" finds only 3 of them and "Kuwait" none [B0181, B0180, B0003, B0182, B0183]. A single visa (Step 1, item 4) is not covered: permission letters go to licensed agencies, and a single visa is attested in the sponsor's presence [B0169, B0101].
 
    > **Need to know**
-   > - Where does BMET publish Kuwait permission letters issued since December 2025, for the 27,964 workers cleared in 2026 [B0004]?
+   > - Where does BMET publish Kuwait permission letters issued since December 2025, for the 34,619 workers cleared from 1 January to 16 December 2026 [YT0109]?
    > - How does a worker apply to an agency holding a Kuwait job order: at its office, through its brokers, or online?
 
 4. **Through a relative or contact in Kuwait (single visa): the sponsor gets the visa and has it attested at the Bangladesh Embassy in Kuwait.** The Embassy attests a single visa from a small company (Visa 18) only with the sponsor (kafeel) present or, since 18 June 2025, a person holding his power of attorney (towkil khas) or his letter of authorisation, who must show the sponsor's original Civil ID (Kuwait's identity card) [B0101, B0102, B0103].
@@ -327,7 +424,7 @@ This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Inter
 
 1. **The employer gets the work permit from PAM.** The private-sector work entry visa is issued only on a PAM work permit [W0002]. Since 1 June 2024 an employer may recruit from abroad as many workers as its licence is estimated for, instead of the old limit of 25% from abroad, and a first-time work permit costs an extra KD 150 (about Tk 60,500) [W0034, W0033, W0036, G0002]. If the job needs a degree, the employer applies through Ashal or the Sahel Business app, and an engineering application without the required approval is rejected automatically [W0050, W0052].
 2. **The employer gets the entry visa from MOI.** The entry visa for private-sector work costs KD 10 [W0020]. Since 23 December 2025 a worker who arrives on an entry visa to take up residence also pays a KD 5 monthly health insurance fee [W0029, W0019].
-3. **The visa must be used in time.** In April 2026, during the Iran conflict that closed Kuwait's airspace from 28 February 2026, Kuwait's Foreign Ministry said in a circular that work, domestic and family entry visas held by people outside Kuwait who could not enter would not be extended, and that issuing of new entry visas was suspended [S0001, S0029, S0012, S0013]. The employer must apply for a new entry visa once issuing resumes [S0013, B0203]. BMET clearances for Kuwait fell to 1,376 in April and in May 2026 and rose to 3,914 in October 2026 [B0024, B0019, B0020].
+3. **The visa must be used in time.** In April 2026, during the Iran conflict that closed Kuwait's airspace from 28 February 2026, Kuwait's Foreign Ministry said in a circular that work, domestic and family entry visas held by people outside Kuwait who could not enter would not be extended, and that issuing of new entry visas was suspended [S0001, S0029, S0012, S0013]. The employer must apply for a new entry visa once issuing resumes [S0013, B0203]. BMET clearances for Kuwait fell to 1,376 in April and in May 2026 and rose to 3,914 in October and 5,152 in November 2026 [B0024, B0019, B0020, YT0120].
 4. **Drivers and mandoubs (company representatives) who lived in Kuwait before** cannot get a new work visa in either job until two years after they left [W0014].
 
 > **Need to know**
@@ -618,7 +715,7 @@ You can stay as long as your employer keeps your work permit and residence valid
 - **Length of each residence:** up to five years, and never longer than your health insurance [W0006, W0026, W0007].
 - **Renewal fees:** KD 20 a year for the residence (doubled on 23 December 2025) and KD 100 a year for health insurance (up from KD 50) [W0021, W0025, W0027, W0028]. Renewing a work permit for the same job needs no new degree papers (see Work visa: professional and skilled) [W0053].
 - **Over 60 without a degree:** from 2020-21 Kuwait refused renewal to workers over 60 without a university degree, and many had to leave [W0040]. The later extra fees, which could total up to KD 900, were cancelled in November 2024, and these workers now renew and transfer on the same fees as everyone else [W0037, W0038, W0039].
-- **Six months abroad:** your residence lapses if you stay outside Kuwait more than six months in a row, unless MOI gives permission before the six months end, at KD 5 a month [W0042, L0421, W0016, W0023].
+- **Six months abroad:** your residence lapses if you stay outside Kuwait more than six months in a row, unless MOI gives permission before the six months end, at KD 5 a month [W0042, L0421, W0016, W0023]. For domestic workers (Article 20) the limit is four months, unless the sponsor files a leave request (see Work visa: domestic worker (Article 20), Going home) [YT0106].
 - **If you were stuck abroad by the 2026 war:** the automatic extra absence permits given from 28 February 2026 ended on 1 September 2026, except for people who left Kuwait on or before 31 August 2026 [S0014, S0026, S0027]. The residence status certificate in Sahel shows the date by which you must be back [S0028]. In March 2026 Bangladesh's Ministry of Expatriates' Welfare said Kuwait had extended by one month the visas of workers on leave whose visas had expired or were about to, that workers could seek renewal through the employer (kafil) or online, and that it had set up a visa cell to take up expiring visas with the embassies [PK0043, PK0042, PK0037]. The airspace closures came from the Iran conflict of February to July 2026 [S0029].
 - **When the job ends:** if your residence ends or is not renewed, Residency Affairs may give you a departure notice of up to three months, renewable once, up to six months from the end of your service, at KD 10 a month [W0012, W0022]. How to leave properly is in Leaving at the end of the job [W0012].
 
@@ -757,6 +854,8 @@ If you stay away from work without an acceptable reason for 7 days in a row or 2
 
 The basic rule: you can transfer only after one year with your employer and with its consent [L0333]. On a fixed-term contract still running, you can't transfer or get a release without the employer's approval [L0095]. On an open-ended contract after 3 years with the same sponsor, you can move without its approval [L0096].
 
+**On a government-contract visa (akud hukuma, আকুদ হুকুমা)** there is more. Since 3 November 2024 you can move to a private company only if all five are true: the contract has ended, the government body tells PAM in writing that it no longer needs you, you have worked a year, your employer agrees, and KD 350 is paid [YT0086].
+
 Since May 2026 (Administrative Decision 680 of 2026), PAM can allow a transfer before one year without consent if it finds that [L0328, L0334]:
 
 - the employer failed to issue or complete your work permit or residence through its own negligence, or its PAM file is suspended [L0332, L0329];
@@ -770,6 +869,8 @@ Apply through a complaint at PAM's labour relations department (see If you aren'
 > **Need to know**
 > - What does a transfer cost in 2026: KD 300 for a transfer before one year (2016 decision), plus the KD 150 per permit fee of 2025, and who pays it in practice [L0336, L0338]?
 > - Is the 3-year rule for open-ended contracts still applied by PAM [L0096]?
+> - Is the KD 350 for leaving a government contract still charged in 2026 [YT0086]?
+> - Do PAM's 2026 grounds for an early transfer cover government-contract workers [L0328]?
 
 #### Resigning or being dismissed
 
@@ -821,7 +922,7 @@ Article 20 is Kuwait's household visa: Bangladeshis call it the "khadem visa", a
 
 ### Who can go now
 
-New Article 20 visas are closed to Bangladeshis, men and women [N0026, N0027, D0001, D0002].
+By the Interior Ministry circular reported in June 2026, new Article 20 visas are closed to Bangladeshis, men and women [N0026, N0027, D0001, D0002]. Yet Bangladesh still cleared men for Kuwait under the job name "Domestic Worker": 2,249 from June to 16 December 2026, 463 of them in November [YT0121, YT0108]. Clearance is permission to leave Bangladesh; it doesn't prove that Kuwait let them in. We don't know how these visas are issued.
 
 - **Everyone: Bangladesh is not on the approved list.** In June 2026 Kuwait's Ministry of Interior (MOI) limited new domestic-worker recruitment to 10 countries (South Africa, Benin, Eritrea, Ethiopia, the Philippines, Sri Lanka, India, Vietnam, Nepal, and Senegal for men only), and Bangladesh is not one of them [D0001, D0002, N0027].
 - **Women: the Embassy will not attest.** Bangladesh and Kuwait have signed no agreement on women domestic workers, so the Bangladesh Embassy in Kuwait cannot attest any women's domestic-worker ("khaddama") visa, and it asks women not to go as domestic workers until one is signed [D0011, D0012, N0031, N0097]. Bangladeshi women who work legally in Kuwait go on company (Article 18) visas, mostly as cleaners (see Work visa: private-sector worker (Article 18)) [D0017].
@@ -984,6 +1085,7 @@ No move from Article 20 to a company visa is open, and you cannot switch after a
 #### Going home
 
 - **No exit permit:** domestic workers do not need the exit permit that company workers get from their employer on Sahel [D0094, S0020].
+- **On leave, be back within four months:** that is the longest you may stay outside Kuwait, unless your sponsor files a leave request at a Residency Affairs office or on Sahel [YT0106].
 - **If the sponsor holds your passport:** complain at the DLO; with no case against you, cancelling your residence takes one to two months, then you fly home [D0104].
 - **Abuse, unpaid salary, illness or family problems:** the DLO helps send you home [D0103].
 - **Claim your dues before you leave** (Work visa: domestic worker (Article 20), If you aren't paid or are abused): some workers have gone home without owed wages during long disputes [D0098, D0093].
