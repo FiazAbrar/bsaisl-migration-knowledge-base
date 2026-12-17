@@ -8,8 +8,12 @@ These are the questions the Other destinations doc can't yet answer, grouped by 
 
 ## Iraq
 
-- Has any recruitment under the October 2025 MoU taken place, through which agencies, and what does a worker pay?
-- Did Iraq announce the amnesty for irregular Bangladeshis, and how does a worker apply?
+- Was Iraq's ban on Bangladeshi workers (March 2024) ever lifted?
+- Does the 25% offer in Kurdistan let a person stay, and does it cover someone who flew into Baghdad?
+- Did Iraq give the amnesty Bangladesh asked for? We found none for Baghdad or the south.
+- Does leaving Kurdistan with the exit stamp bring a ban?
+- What do the cleaners sent since 2025 really pay, earn and sign, and through which agencies? How does their visa fit Iraq's "rare skills" rule?
+- How does a person with ended papers go home from Baghdad in 2026, and at what cost?
 - Does the Wage Earners' Welfare Board pay death compensation for a worker who went to Iraq without BMET clearance?
 
 ## Spain
@@ -62,3 +66,20 @@ These are the questions the Other destinations doc can't yet answer, grouped by 
 ## Romania
 
 - Where do Bangladeshis now lodge Romanian work visas (only New Delhi, or also Kuala Lumpur, Hanoi or Bangkok), and how long is the wait for an appointment?
+
+## Thailand
+
+- Has the agreement with Thailand been signed, and will BOESL be the only sender?
+- Which Thai hotline helps a trafficked foreigner, and in which languages?
+
+## Laos
+
+- Will Laos open again to Bangladeshis on 1 January 2027, and for which companies?
+- What happened to the men stranded in Vientiane in November 2026?
+- How does a foreign man ask for a place in the government shelter in Vientiane? It has room for about 15 men [SQ0085].
+- What is the fine for each day after the visa runs out?
+
+## Vietnam
+
+- What do the wood workers and welders cleared in 2026 pay, earn and sign?
+- How much is the fine for each day over?

@@ -1,0 +1,141 @@
+[](/)
+
+- [![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCAzMjAgNTEyIiBoZWlnaHQ9IjIwIiB3aWR0aD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgaWQ9ImZhY2Vib29rIj48cGF0aCBkPSJNMjc5LjE0IDI4OGwxNC4yMi05Mi42NmgtODguOTF2LTYwLjEzYzAtMjUuMzUgMTIuNDItNTAuMDYgNTIuMjQtNTAuMDZoNDAuNDJWNi4yNlMyNjAuNDMgMCAyMjUuMzYgMGMtNzMuMjIgMC0xMjEuMDggNDQuMzgtMTIxLjA4IDEyNC43MnY3MC42MkgyMi44OVYyODhoODEuMzl2MjI0aDEwMC4xN1YyODh6IiAvPjwvc3ZnPg==)](https://www.facebook.com/TheNationThailand/ "social-share")[![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCAxNiAxNiIgaGVpZ2h0PSIyMCIgd2lkdGg9IjIwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJ4Ij48cGF0aCBkPSJNMTIuNi43NWgyLjQ1NGwtNS4zNiA2LjE0MkwxNiAxNS4yNWgtNC45MzdsLTMuODY3LTUuMDctNC40MjUgNS4wN0guMzE2bDUuNzMzLTYuNTdMMCAuNzVoNS4wNjNsMy40OTUgNC42MzNMMTIuNjAxLjc1Wm0tLjg2IDEzLjAyOGgxLjM2TDQuMzIzIDIuMTQ1SDIuODY1bDguODc1IDExLjYzM1oiIC8+PC9zdmc+)](https://x.com/Thenationth "social-share")[![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCAyNCAyNCIgaGVpZ2h0PSIyMCIgd2lkdGg9IjIwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJ0aWt0b2siPjxwYXRoIGQ9Ik0xNiA4LjI0NTM3VjE1LjVDMTYgMTkuMDg5OSAxMy4wODk5IDIyIDkuNSAyMkM1LjkxMDE1IDIyIDMgMTkuMDg5OSAzIDE1LjVDMyAxMS45MTAxIDUuOTEwMTUgOSA5LjUgOUMxMC4wMTYzIDkgMTAuNTE4NSA5LjA2MDE5IDExIDkuMTczOTNWMTIuMzM2OEMxMC41NDU0IDEyLjEyMDggMTAuMDM2OCAxMiA5LjUgMTJDNy41NjcgMTIgNiAxMy41NjcgNiAxNS41QzYgMTcuNDMzIDcuNTY3IDE5IDkuNSAxOUMxMS40MzMgMTkgMTMgMTcuNDMzIDEzIDE1LjVWMkgxNkMxNiA0Ljc2MTQyIDE4LjIzODYgNyAyMSA3VjEwQzE5LjEwODEgMTAgMTcuMzY5NiA5LjM0MzI4IDE2IDguMjQ1MzdaIiAvPjwvc3ZnPg==)](https://www.tiktok.com/@thenationthailand?lang=th-TH "social-share")[![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCA1NzYgNTEyIiBoZWlnaHQ9IjIwIiB3aWR0aD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgaWQ9InlvdXR1YmUiPjxwYXRoIGQ9Ik01NDkuNjU1IDEyNC4wODNjLTYuMjgxLTIzLjY1LTI0Ljc4Ny00Mi4yNzYtNDguMjg0LTQ4LjU5N0M0NTguNzgxIDY0IDI4OCA2NCAyODggNjRTMTE3LjIyIDY0IDc0LjYyOSA3NS40ODZjLTIzLjQ5NyA2LjMyMi00Mi4wMDMgMjQuOTQ3LTQ4LjI4NCA0OC41OTctMTEuNDEyIDQyLjg2Ny0xMS40MTIgMTMyLjMwNS0xMS40MTIgMTMyLjMwNXMwIDg5LjQzOCAxMS40MTIgMTMyLjMwNWM2LjI4MSAyMy42NSAyNC43ODcgNDEuNSA0OC4yODQgNDcuODIxQzExNy4yMiA0NDggMjg4IDQ0OCAyODggNDQ4czE3MC43OCAwIDIxMy4zNzEtMTEuNDg2YzIzLjQ5Ny02LjMyMSA0Mi4wMDMtMjQuMTcxIDQ4LjI4NC00Ny44MjEgMTEuNDEyLTQyLjg2NyAxMS40MTItMTMyLjMwNSAxMS40MTItMTMyLjMwNXMwLTg5LjQzOC0xMS40MTItMTMyLjMwNXptLTMxNy41MSAyMTMuNTA4VjE3NS4xODVsMTQyLjczOSA4MS4yMDUtMTQyLjczOSA4MS4yMDF6IiAvPjwvc3ZnPg==)](https://www.youtube.com/@TheNationThailandonline "social-share")
+
+- ![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCA1MTIgNTEyIiBoZWlnaHQ9IjFlbSIgd2lkdGg9IjFlbSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBzdHlsZT0iZmlsdGVyOiI+PHBhdGggZD0iTTQ0My41IDQyMC4yTDMzNi43IDMxMi40YzIwLjktMjYuMiAzMy41LTU5LjQgMzMuNS05NS41IDAtODQuNS02OC41LTE1My0xNTMuMS0xNTNTNjQgMTMyLjUgNjQgMjE3czY4LjUgMTUzIDE1My4xIDE1M2MzNi42IDAgNzAuMS0xMi44IDk2LjUtMzQuMmwxMDYuMSAxMDcuMWMzLjIgMy40IDcuNiA1LjEgMTEuOSA1LjEgNC4xIDAgOC4yLTEuNSAxMS4zLTQuNSA2LjYtNi4zIDYuOC0xNi43LjYtMjMuM3ptLTIyNi40LTgzLjFjLTMyLjEgMC02Mi4zLTEyLjUtODUtMzUuMi0yMi43LTIyLjctMzUuMi01Mi45LTM1LjItODQuOSAwLTMyLjEgMTIuNS02Mi4zIDM1LjItODQuOSAyMi43LTIyLjcgNTIuOS0zNS4yIDg1LTM1LjJzNjIuMyAxMi41IDg1IDM1LjJjMjIuNyAyMi43IDM1LjIgNTIuOSAzNS4yIDg0LjkgMCAzMi4xLTEyLjUgNjIuMy0zNS4yIDg0LjktMjIuNyAyMi43LTUyLjkgMzUuMi04NSAzNS4yeiIgLz48L3N2Zz4=)
+
+- 
+
+- 
+
+- [![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCAzMjAgNTEyIiBoZWlnaHQ9IjIwIiB3aWR0aD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgaWQ9ImZhY2Vib29rIj48cGF0aCBkPSJNMjc5LjE0IDI4OGwxNC4yMi05Mi42NmgtODguOTF2LTYwLjEzYzAtMjUuMzUgMTIuNDItNTAuMDYgNTIuMjQtNTAuMDZoNDAuNDJWNi4yNlMyNjAuNDMgMCAyMjUuMzYgMGMtNzMuMjIgMC0xMjEuMDggNDQuMzgtMTIxLjA4IDEyNC43MnY3MC42MkgyMi44OVYyODhoODEuMzl2MjI0aDEwMC4xN1YyODh6IiAvPjwvc3ZnPg==)](https://www.facebook.com/TheNationThailand/ "social-share")[![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCAxNiAxNiIgaGVpZ2h0PSIyMCIgd2lkdGg9IjIwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJ4Ij48cGF0aCBkPSJNMTIuNi43NWgyLjQ1NGwtNS4zNiA2LjE0MkwxNiAxNS4yNWgtNC45MzdsLTMuODY3LTUuMDctNC40MjUgNS4wN0guMzE2bDUuNzMzLTYuNTdMMCAuNzVoNS4wNjNsMy40OTUgNC42MzNMMTIuNjAxLjc1Wm0tLjg2IDEzLjAyOGgxLjM2TDQuMzIzIDIuMTQ1SDIuODY1bDguODc1IDExLjYzM1oiIC8+PC9zdmc+)](https://x.com/Thenationth "social-share")[![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCAyNCAyNCIgaGVpZ2h0PSIyMCIgd2lkdGg9IjIwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJ0aWt0b2siPjxwYXRoIGQ9Ik0xNiA4LjI0NTM3VjE1LjVDMTYgMTkuMDg5OSAxMy4wODk5IDIyIDkuNSAyMkM1LjkxMDE1IDIyIDMgMTkuMDg5OSAzIDE1LjVDMyAxMS45MTAxIDUuOTEwMTUgOSA5LjUgOUMxMC4wMTYzIDkgMTAuNTE4NSA5LjA2MDE5IDExIDkuMTczOTNWMTIuMzM2OEMxMC41NDU0IDEyLjEyMDggMTAuMDM2OCAxMiA5LjUgMTJDNy41NjcgMTIgNiAxMy41NjcgNiAxNS41QzYgMTcuNDMzIDcuNTY3IDE5IDkuNSAxOUMxMS40MzMgMTkgMTMgMTcuNDMzIDEzIDE1LjVWMkgxNkMxNiA0Ljc2MTQyIDE4LjIzODYgNyAyMSA3VjEwQzE5LjEwODEgMTAgMTcuMzY5NiA5LjM0MzI4IDE2IDguMjQ1MzdaIiAvPjwvc3ZnPg==)](https://www.tiktok.com/@thenationthailand?lang=th-TH "social-share")[![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCA1NzYgNTEyIiBoZWlnaHQ9IjIwIiB3aWR0aD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgaWQ9InlvdXR1YmUiPjxwYXRoIGQ9Ik01NDkuNjU1IDEyNC4wODNjLTYuMjgxLTIzLjY1LTI0Ljc4Ny00Mi4yNzYtNDguMjg0LTQ4LjU5N0M0NTguNzgxIDY0IDI4OCA2NCAyODggNjRTMTE3LjIyIDY0IDc0LjYyOSA3NS40ODZjLTIzLjQ5NyA2LjMyMi00Mi4wMDMgMjQuOTQ3LTQ4LjI4NCA0OC41OTctMTEuNDEyIDQyLjg2Ny0xMS40MTIgMTMyLjMwNS0xMS40MTIgMTMyLjMwNXMwIDg5LjQzOCAxMS40MTIgMTMyLjMwNWM2LjI4MSAyMy42NSAyNC43ODcgNDEuNSA0OC4yODQgNDcuODIxQzExNy4yMiA0NDggMjg4IDQ0OCAyODggNDQ4czE3MC43OCAwIDIxMy4zNzEtMTEuNDg2YzIzLjQ5Ny02LjMyMSA0Mi4wMDMtMjQuMTcxIDQ4LjI4NC00Ny44MjEgMTEuNDEyLTQyLjg2NyAxMS40MTItMTMyLjMwNSAxMS40MTItMTMyLjMwNXMwLTg5LjQzOC0xMS40MTItMTMyLjMwNXptLTMxNy41MSAyMTMuNTA4VjE3NS4xODVsMTQyLjczOSA4MS4yMDUtMTQyLjczOSA4MS4yMDF6IiAvPjwvc3ZnPg==)](https://www.youtube.com/@TheNationThailandonline "social-share")
+
+- ![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCA1MTIgNTEyIiBoZWlnaHQ9IjFlbSIgd2lkdGg9IjFlbSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBzdHlsZT0iZmlsdGVyOiI+PHBhdGggZD0iTTQ0My41IDQyMC4yTDMzNi43IDMxMi40YzIwLjktMjYuMiAzMy41LTU5LjQgMzMuNS05NS41IDAtODQuNS02OC41LTE1My0xNTMuMS0xNTNTNjQgMTMyLjUgNjQgMjE3czY4LjUgMTUzIDE1My4xIDE1M2MzNi42IDAgNzAuMS0xMi44IDk2LjUtMzQuMmwxMDYuMSAxMDcuMWMzLjIgMy40IDcuNiA1LjEgMTEuOSA1LjEgNC4xIDAgOC4yLTEuNSAxMS4zLTQuNSA2LjYtNi4zIDYuOC0xNi43LjYtMjMuM3ptLTIyNi40LTgzLjFjLTMyLjEgMC02Mi4zLTEyLjUtODUtMzUuMi0yMi43LTIyLjctMzUuMi01Mi45LTM1LjItODQuOSAwLTMyLjEgMTIuNS02Mi4zIDM1LjItODQuOSAyMi43LTIyLjcgNTIuOS0zNS4yIDg1LTM1LjJzNjIuMyAxMi41IDg1IDM1LjJjMjIuNyAyMi43IDM1LjIgNTIuOSAzNS4yIDg0LjkgMCAzMi4xLTEyLjUgNjIuMy0zNS4yIDg0LjktMjIuNyAyMi43LTUyLjkgMzUuMi04NSAzNS4yeiIgLz48L3N2Zz4=)
+
+- 
+
+![no-article](https://media.nationthailand.com/images/3.0/ico-news-dark.svg "no-article")
+
+News
+
+# Labour minister orders foreign worker permit checks across Thailand
+
+![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCAyNCAyNCIgaGVpZ2h0PSIxZW0iIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTE4IDJINmMtMS4xMDMgMC0yIC44OTctMiAydjE4bDgtNC41NzJMMjAgMjJWNGMwLTEuMTAzLS44OTctMi0yLTJ6bTAgMTYuNTUzLTYtMy40MjgtNiAzLjQyOFY0aDEydjE0LjU1M3oiIC8+PC9zdmc+)SUNDAY, MAY 03, 2026
+
+![Labour minister orders foreign worker permit checks across Thailand](https://media.nationthailand.com/uploads/images/md/2026/05/8mnVNBr8fJ1fOOGodkRE.webp?x-image-process=style/md-webp "Labour minister orders foreign worker permit checks across Thailand")
+
+![EN](https://media.nationthailand.com/images/translates/EN.png)
+
+![CN](https://media.nationthailand.com/images/translates/CN.png)
+
+สลับเป็นเสียงผู้ชาย
+
+![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCA0NDggNTEyIiBoZWlnaHQ9IjE4IiB3aWR0aD0iMTgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgY29sb3I9IiNmZmYiIGNsYXNzPSJidG4tcGxheS1zb3VuZCI+PHBhdGggZD0iTTQyNC40IDIxNC43TDcyLjQgNi42QzQzLjgtMTAuMyAwIDYuMSAwIDQ3LjlWNDY0YzAgMzcuNSA0MC43IDYwLjEgNzIuNCA0MS4zbDM1Mi0yMDhjMzEuNC0xOC41IDMxLjUtNjQuMSAwLTgyLjZ6IiAvPjwvc3ZnPg==)
+
+Play
+
+Loading...
+
+![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCAxNiAxNiIgaGVpZ2h0PSIxNiIgd2lkdGg9IjE2IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGNvbG9yPSIjMTcyMDVDIj48cGF0aCBkPSJNMTEgMi41YTIuNSAyLjUgMCAxIDEgLjYwMyAxLjYyOGwtNi43MTggMy4xMmEyLjQ5OSAyLjQ5OSAwIDAgMSAwIDEuNTA0bDYuNzE4IDMuMTJhMi41IDIuNSAwIDEgMS0uNDg4Ljg3NmwtNi43MTgtMy4xMmEyLjUgMi41IDAgMSAxIDAtMy4yNTZsNi43MTgtMy4xMkEyLjUgMi41IDAgMCAxIDExIDIuNXoiIC8+PC9zdmc+)
+
+## Julapun Amornvivat says officials will inspect workplaces after nine Thai and foreign suspects were arrested at a Koh Phangan childcare facility.
+
+- Following a raid in Koh Phangan that uncovered illegal employment, Thailand's Labour Minister has ordered nationwide "blanket inspections" of foreign workers.
+- The crackdown, led by the Department of Employment, will target foreign nationals working without permits or in jobs outside the scope of their legal rights.
+- Strict penalties will be enforced against both illegal workers, who face fines and deportation, and their employers, who face heavier fines, potential imprisonment, and a three-year hiring ban.
+- Authorities will also increase scrutiny when considering new work permit applications and intensify cooperation with other agencies for inspections.
+
+**Julapun Amornvivat**, Minister of Labour, spoke about a case reported in the media, saying that on Friday (May 1, 2026), military officers, administrative officials, **Koh Phangan** police and **Koh Phangan Immigration Police** jointly inspected a childcare facility in Koh Phangan district, **Surat Thani** province.
+
+They found offences under laws governing the work of foreign nationals and arrested a total of nine Thai and foreign suspects.
+
+After receiving the report, he did not delay and immediately issued instructions, assigning the director-general of the **Department of Employment** (**DOE**) to send officials from the Surat Thani Provincial Employment Office to the area to check the facts urgently.
+
+If foreign workers are found to be working outside the scope of their permits or working without permits, legal action will be taken strictly.
+
+DOE ordered to tighten checks on foreign nationals working in Thailand
+
+At the same time, he assigned the director-general of the DOE to order central and regional agencies to coordinate with all sectors and carry out proactive blanket inspections nationwide, to strictly oversee the employment of foreign workers and establishments.
+
+This is to ensure serious inspection, control and prosecution of offenders, alongside public communication to build understanding among employers, establishments and foreign workers entering Thailand to work so that they comply with the law.
+
+Somchai Morakotsriwan, Director-General of the Department of Employment, said the department had received the labour minister’s instructions and ordered provincial employment offices nationwide and Bangkok Employment Offices Areas 1–10 to inspect foreign nationals whose work does not match what they have been permitted to do, including those without work permits.
+
+If offences are found, the law will be enforced decisively.
+
+The department will also increase scrutiny when considering the issuance of work permits to foreign workers in nationality groups that require security monitoring, and has assigned officials to integrate cooperation with relevant agencies to inspect, arrest and take legal action against foreign workers without permits, or those working beyond their permitted rights, more intensively in target areas.
+
+Related
+
+[](/news/general/40065751 "Labour Ministry Busts 'Hopes and Dreams' Recruitment Scammers After $600,000 Fraud")
+
+### Labour Ministry Busts 'Hopes and Dreams' Recruitment Scammers After \$600,000 Fraud
+
+May 02, 2026
+
+[](/business/property/40065544 "Thailand’s EEC property market grows on labour and industry demand")
+
+### Thailand’s EEC property market grows on labour and industry demand
+
+April 27, 2026
+
+[](/news/general/40065698 "Thailand marks Labour Day 2026 as workers gain pay rights but officials stay on duty")
+
+### Thailand marks Labour Day 2026 as workers gain pay rights but officials stay on duty
+
+May 01, 2026
+
+“Foreign nationals who work without a work permit or outside their permitted rights face fines of THB5,000 to THB50,000 and will be sent back to their country of origin. They are also prohibited from applying for a work permit for two years from the date they are penalised. Employers or establishments that hire foreign nationals without work permits, or allow them to work beyond their permitted rights, face fines of THB10,000 to THB100,000 per foreign national hired. If the offence is repeated, they are liable to imprisonment for up to one year, or a fine of THB50,000 to THB200,000 per foreign national hired, and are barred from employing foreign nationals for three years,” the Department of Employment director-general said.
+
+Anyone who sees foreign nationals working illegally is asked to report tip-offs to the Central Employment Registration and Job Seekers Protection Division, Department of Employment, on the 4th floor of the Ministry of Labour building, tel. 0 2354 1729; provincial employment offices nationwide; Bangkok Employment Offices Areas 1–10; or the Department of Employment hotline at 1506, press 2.
+
+- TAGS
+- [foreign](/tags/foreign "foreign")
+- [work permits](/tags/work%20permits "work permits")
+- [Thailand](/tags/Thailand "Thailand")
+- [arrested](/tags/arrested "arrested")
+- [Workplace](/tags/Workplace "Workplace")
+- [labour](/tags/labour "labour")
+
+MOST VIEWED
+
+[](/news/general/40074761 "DDPM plans Cell Broadcast alerts as PM2.5 builds up in several regions")
+
+1\.
+
+DDPM plans Cell Broadcast alerts as PM2.5 builds up in several regions
+
+[](/news/general/40074760 "Temperatures to fall by up to 6°C in upper Thailand as Gulf waves build")
+
+2\.
+
+Temperatures to fall by up to 6°C in upper Thailand as Gulf waves build
+
+[](/news/general/40074759 "Thailand investigates job offers in Russia linked to battlefield duty")
+
+3\.
+
+Thailand investigates job offers in Russia linked to battlefield duty
+
+[](/business/economy/40074758 "Data Centre Boom Masks 21% Drop in Core Thai Greenfield Projects: UNCTAD")
+
+4\.
+
+Data Centre Boom Masks 21% Drop in Core Thai Greenfield Projects: UNCTAD
+
+[](/news/general/40074757 "Queen Sirikit commemorative coins fetch up to THB95,000 at auction")
+
+5\.
+
+Queen Sirikit commemorative coins fetch up to THB95,000 at auction
+
+- [![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCAzMjAgNTEyIiBoZWlnaHQ9IjI4IiB3aWR0aD0iMjgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgaWQ9ImZhY2Vib29rIj48cGF0aCBkPSJNMjc5LjE0IDI4OGwxNC4yMi05Mi42NmgtODguOTF2LTYwLjEzYzAtMjUuMzUgMTIuNDItNTAuMDYgNTIuMjQtNTAuMDZoNDAuNDJWNi4yNlMyNjAuNDMgMCAyMjUuMzYgMGMtNzMuMjIgMC0xMjEuMDggNDQuMzgtMTIxLjA4IDEyNC43MnY3MC42MkgyMi44OVYyODhoODEuMzl2MjI0aDEwMC4xN1YyODh6IiAvPjwvc3ZnPg==)](https://www.facebook.com/TheNationThailand/ "social-share")
+- [![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCA1MTIgNTEyIiBoZWlnaHQ9IjMyIiB3aWR0aD0iMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgaWQ9IlgiPjxwYXRoIGQ9Ik0zODkuMiA0OGg3MC42TDMwNS42IDIyNC4yIDQ4NyA0NjRIMzQ1TDIzMy43IDMxOC42IDEwNi41IDQ2NEgzNS44TDIwMC43IDI3NS41IDI2LjggNDhIMTcyLjRMMjcyLjkgMTgwLjkgMzg5LjIgNDh6TTM2NC40IDQyMS44aDM5LjFMMTUxLjEgODhoLTQyTDM2NC40IDQyMS44eiIgLz48L3N2Zz4=)](https://x.com/Thenationth "social-share")
+- [![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCAyNCAyNCIgaGVpZ2h0PSIyOCIgd2lkdGg9IjI4IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJ0aWt0b2siPjxwYXRoIGQ9Ik0xNiA4LjI0NTM3VjE1LjVDMTYgMTkuMDg5OSAxMy4wODk5IDIyIDkuNSAyMkM1LjkxMDE1IDIyIDMgMTkuMDg5OSAzIDE1LjVDMyAxMS45MTAxIDUuOTEwMTUgOSA5LjUgOUMxMC4wMTYzIDkgMTAuNTE4NSA5LjA2MDE5IDExIDkuMTczOTNWMTIuMzM2OEMxMC41NDU0IDEyLjEyMDggMTAuMDM2OCAxMiA5LjUgMTJDNy41NjcgMTIgNiAxMy41NjcgNiAxNS41QzYgMTcuNDMzIDcuNTY3IDE5IDkuNSAxOUMxMS40MzMgMTkgMTMgMTcuNDMzIDEzIDE1LjVWMkgxNkMxNiA0Ljc2MTQyIDE4LjIzODYgNyAyMSA3VjEwQzE5LjEwODEgMTAgMTcuMzY5NiA5LjM0MzI4IDE2IDguMjQ1MzdaIiAvPjwvc3ZnPg==)](https://www.tiktok.com/@thenationthailand?lang=th-TH "social-share")
+- [![](data:image/svg+xml;base64,PHN2ZyBzdHJva2U9ImN1cnJlbnRDb2xvciIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjAiIHZpZXdib3g9IjAgMCA1NzYgNTEyIiBoZWlnaHQ9IjMyIiB3aWR0aD0iMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgaWQ9InlvdXR1YmUiPjxwYXRoIGQ9Ik01NDkuNjU1IDEyNC4wODNjLTYuMjgxLTIzLjY1LTI0Ljc4Ny00Mi4yNzYtNDguMjg0LTQ4LjU5N0M0NTguNzgxIDY0IDI4OCA2NCAyODggNjRTMTE3LjIyIDY0IDc0LjYyOSA3NS40ODZjLTIzLjQ5NyA2LjMyMi00Mi4wMDMgMjQuOTQ3LTQ4LjI4NCA0OC41OTctMTEuNDEyIDQyLjg2Ny0xMS40MTIgMTMyLjMwNS0xMS40MTIgMTMyLjMwNXMwIDg5LjQzOCAxMS40MTIgMTMyLjMwNWM2LjI4MSAyMy42NSAyNC43ODcgNDEuNSA0OC4yODQgNDcuODIxQzExNy4yMiA0NDggMjg4IDQ0OCAyODggNDQ4czE3MC43OCAwIDIxMy4zNzEtMTEuNDg2YzIzLjQ5Ny02LjMyMSA0Mi4wMDMtMjQuMTcxIDQ4LjI4NC00Ny44MjEgMTEuNDEyLTQyLjg2NyAxMS40MTItMTMyLjMwNSAxMS40MTItMTMyLjMwNXMwLTg5LjQzOC0xMS40MTItMTMyLjMwNXptLTMxNy41MSAyMTMuNTA4VjE3NS4xODVsMTQyLjczOSA4MS4yMDUtMTQyLjczOSA4MS4yMDF6IiAvPjwvc3ZnPg==)](https://www.youtube.com/@TheNationThailandonline "social-share")
+
+![nationthailand](https://media.nationthailand.com/images/3.0/logo-header-white.svg "nationthailand")
+
+© 2026 All rights reserved., [The Nation](# "logo-footer")
+
+[Privacy Policy](/privacy-policy)
