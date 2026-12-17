@@ -67,7 +67,9 @@ const ABOUT_COURSES = /\b(?:ttcs?|courses?|training|train|learn|skills?|diploma|
  */
 export function courseResults(kb: KnowledgeBase, words: readonly string[]): Section | undefined {
   if (!words.some((w) => ABOUT_COURSES.test(w))) return undefined;
-  return kb.sections.find((s) => s.slug === GUIDE && s.heading === "How many from each course got work abroad");
+  return kb.sections.find(
+    (s) => s.slug === GUIDE && s.heading === "How many from each course got work abroad",
+  );
 }
 
 /** The offices and centres for a district, or for the district an upazila with a centre is in. */
