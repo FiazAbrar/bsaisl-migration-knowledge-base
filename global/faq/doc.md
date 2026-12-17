@@ -157,7 +157,7 @@ A woman going as a domestic worker may be charged nothing [F0191].
 The main Bangladesh-side fees (the full list for Saudi Arabia is in the Saudi doc, Work visa: company worker, Who pays what):
 - OEP (Overseas Employment Platform, BMET's website) registration: Tk 200 [F0215].
 - A 48-page, 5-year e-passport: Tk 4,025 (regular) [F0217].
-- Police clearance: Tk 1,500 on the portal [F0218].
+- Police clearance: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) on the portal [F0218, PF0001].
 - Welfare fee to the Wage Earners' Welfare Board: Tk 5,500 from 1 October 2026 [F0219].
 - Migrant insurance: Tk 1,000, once [F0220].
 - Smart card (clearance) fee: Tk 250 [F0221].
@@ -277,10 +277,10 @@ In the 2024 index of Henley & Partners (a London firm), a Bangladeshi passport g
 
 ### How do I get a police clearance certificate?
 
-Apply at pcc.police.gov.bd: register, fill in your details and addresses, upload the scans and submit [F0218, F0076]. Pay Tk 1,500 by treasury challan at Bangladesh Bank or Sonali Bank, or online by card [F0218]. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969, and collect it with a copy of your passport [F0077]. The PCC helpdesk is 01320001824 or 01320001825 [F0077]. The full steps are in the Qatar doc, Work visa: company worker, Step 2. Brokers sell forged certificates: police said a ring, whose arrested members were mainly brokers, took Tk 1,23,000 from a man in Banshkhali, Chattogram, in 2026 on a promise of a quick police clearance and gave him a forged one; his brother said he had a criminal case and so had not applied to the police directly (see "Forged documents and impersonation" in the Illegal routes doc) [OB0012, OB0016, OB0025, OB0026].
+Apply at pcc.police.gov.bd: register, fill in your details and addresses, upload the scans and submit [F0218, F0076]. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan at Bangladesh Bank or Sonali Bank, or online by card [F0218, PF0001]. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969, and collect it with a copy of your passport [F0077]. The PCC helpdesk is 01320001824 or 01320001825 [F0077]. The full steps are in the Qatar doc, Work visa: company worker, Step 2. Brokers sell forged certificates: police said a ring, whose arrested members were mainly brokers, took Tk 1,23,000 from a man in Banshkhali, Chattogram, in 2026 on a promise of a quick police clearance and gave him a forged one; his brother said he had a criminal case and so had not applied to the police directly (see "Forged documents and impersonation" in the Illegal routes doc) [OB0012, OB0016, OB0025, OB0026].
 
 > **Need to know**
-> - Is the fee Tk 1,500 (the portal) or Tk 500 (Bangladesh Police's guidance) [F0218, F0078]?
+> - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance) [F0218, F0078, PF0001]?
 
 ### What is attestation, what is an apostille, and which do I need?
 

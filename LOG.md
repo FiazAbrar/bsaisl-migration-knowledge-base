@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Germany: a new country guide; police clearance fee in 14 guides · agent for Abrar
+
+- **Why:** Germany had only a short part in Other destinations, and it is one of the few places where a young Bangladeshi with an SSC or HSC can train in a trade and be paid.
+- **Done:** `countries/germany/`, about 38,000 words: study, vocational training, nursing, skilled work, the EU Blue Card, the recognition partnership, the Opportunity Card, family, moving from Italy with long-term EU papers, settling, rights at work, asylum and contacts. 1,797 facts with their exact words, from German law, the embassy in Dhaka, German ministries and statistics, and 38 videos by people who went. The brief, the parts and the script that joins them are in `passes/2026-12-17-germany/`.
+- **Why Bangladesh's government counted only 18 workers for Germany in 2026:** the law leaves out students, trainees, families and people who study abroad and then work there. In 2025, 3,997 Bangladeshis got a first German permit, 287 of them for work. The number of skilled workers and trainees really is small: 316 trainees in March 2026. See "Why the government's count is so small".
+- **Checked by:** six checkers, one per part, who had not seen the work, and a reader who went through the whole as three migrants. They sent back about 100 points. All were fixed or turned into a Need to know. The newest parts and the opening had a shorter last check, with 11 fixes. Checkers read the saved sources; nobody who has been through it has read the guide yet.
+- **Tables:** this guide uses some, though CLAUDE.md says none, because pay, points and permits are compared on the same points.
+- **Weak points:** whether a German hospital may hire a nurse or trainee from Bangladesh who writes first; whether BMET wants clearance for an Ausbildung or an Opportunity Card; how an SSC or a BTEB diploma is rated; the waiting times in Dhaka. Pages that refused: make-it-in-germany.com, VFS, goethe.de, daad.de, Prothom Alo.
+- **Police clearance** costs Tk 1,725 instead of Tk 1,500 from 21 December 2026. Changed in 12 country guides, Departure bottlenecks and the FAQ, and in Saudi Arabia's sum of costs.
+- **Plans:** `plans.md` now has the work on the bot's answers.
+- **Other destinations** had a short Germany part from 2024; it now points to the new guide.
+- **Open:** the company check has no entry for Germany.
+
 ## 2026-12-17 · Bot: the code no longer guesses which country a message is about · agent for Abrar
 
 - **Why:** a list of country names, matched letter by letter, picked the first one in each message and told the AI "guide chosen". "I live in Dubai, I want to go to Germany" became the UAE, and ordinary spellings such as ইটালি matched nothing. It dates from November, before the AI could see every guide.

@@ -718,7 +718,7 @@ How the job order passes from the employer through the agencies to you is in Bac
 - OEP registration: Tk 200 (Step 1, item 1) [B0139, G0001];
 - the medical: Tk 8,000, no more (Step 2) [Z0164];
 - the passport: Tk 4,025 to Tk 10,350 by validity and speed (Step 4) [D0049];
-- police clearance: Tk 1,500 (Step 4) [I0040];
+- police clearance: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (Step 4) [I0040, PF0001];
 - pre-departure orientation: Tk 200 at Feni Technical Training Centre (Step 6, item 1) [B0036, I0027];
 - at BMET clearance (Step 6, item 3): Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee, and source tax of Tk 800 (unskilled) or Tk 1,200 (skilled) [B0043, B0008, B0028].
 
@@ -1245,7 +1245,7 @@ Get the passport before Step 1: the BOESL application (Step 1, item 3) and the V
    - a scan of the passport data page attested by a first-class gazetted officer.
 
    1. Apply at [pcc.police.gov.bd](https://pcc.police.gov.bd/) [B0105].
-   2. Pay Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge [I0040].
+   2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge [I0040, PF0001].
    3. The police verify you at your present address; track it by texting PCC S and your reference number to 26969 [B0107].
    4. Collect it with a copy of your passport or application, or, if you are abroad, through someone with an attested authorisation letter giving their name and NID number [I0042, B0108].
 

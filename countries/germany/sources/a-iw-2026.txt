@@ -1,0 +1,138 @@
+IW-Kurzbericht 16/2026
+Entgeltprüfung modernisieren: mehr
+Fairness für KMU bei der Fachkräfteein-
+wanderung
+Fabian Semsarha / Valeria Quispe / Dirk Werner, 26.02.2026
+
+
+Die Entgeltprüfung der Bundesagentur für Arbeit (BA)      Die Prüfung des zwischen Unternehmen und ausländi-
+soll faire Arbeitsbedingungen für Drittstaatsangehö-      scher Fachkraft vereinbarten Gehalts erfolgt hierar-
+rige gewährleisten. In ihrer aktuellen Ausgestaltung      chisch: Bei tarifgebundenen Arbeitgebern bilden die ta-
+kann es für kleinere und mittlere Unternehmen (KMU)       riflichen Arbeits- und Lohnbedingungen die Grundlage
+in bestimmten Regionen und Berufen jedoch schwierig       der Prüfung. Besteht kein Tarifvertrag wird geprüft, ob
+sein, die geforderten Mindestgehälter zu erreichen.       ein Branchenmindestlohn gilt. Greift auch dieser nicht,
+Eine bürokratiearme Lösung könnte sein, Prüfungs-         wird ein „ortsübliches Arbeitsentgelt“ für die jeweilige
+obergrenzen analog zur Blauen Karte EU einzuführen.       Tätigkeit ermittelt (BA, 2024). Ortsüblichkeit soll sich
+                                                          dabei grundsätzlich auf den Arbeitsagenturbezirk des
+Voraussetzungen einer Beschäftigung aus-                  zuständigen Arbeitgeberservices beziehen. Eine Vari-
+ländischer Fachkräfte                                     ante zur Ermittlung ortsüblicher Entgelte basiert auf
+                                                          dem sogenannten Entgeltatlas (BA, 2025). Wird dieser
+Ausländische Beschäftigte leisten einen zentralen Bei-
+                                                          zur Ermittlung des ortsüblichen Entgelts herangezogen,
+trag zum deutschen Arbeitsmarkt. Sie fördern das Be-
+                                                          kann ein Lohn als ortsüblich eingestuft werden, wenn er
+schäftigungswachstum (Semsarha et al., 2024), erwirt-
+                                                          mindestens auf Höhe des 25-Prozent-Quantils der Brut-
+schaften rund 706 Milliarden Euro Wertschöpfung ge-
+                                                          toentgeltverteilung eines Berufs in einer Region liegt.
+messen am Bruttoinlandsprodukt (BIP) (Zink, 2025) und
+                                                          Das Gehalt muss dann also höher liegen als die 25 Pro-
+arbeiten häufig in Berufen mit Fachkräfteengpässen
+                                                          zent niedrigsten Entgelte in diesem Beruf in der Region.
+(Pierenkemper et al., 2024).
+                                                          Die Betriebsgröße wird dabei jedoch nicht berücksich-
+Die Beschäftigung von ausländischen Fachkräften ist an
+                                                          tigt, sodass für KMU regelmäßig das Problem auftaucht,
+verschiedene Voraussetzungen geknüpft, zu denen un-
+                                                          dass das von der BA geforderte Mindestgehalt für die
+ter anderem die Art der geplanten Beschäftigung mit ih-
+                                                          Beschäftigung einer ausländischen Fachkraft über dem
+ren wesentlichen Arbeitsbedingungen zählt. Dabei wer-
+                                                          berufsspezifischen betrieblichen Gehaltsniveau liegt.
+den insbesondere Arbeitsentgelt und Arbeitszeit ge-
+                                                          Dies kann vor allem dann auftreten, wenn ortsansässige
+prüft. Laut § 39 AufenthG darf die BA der Beschäftigung
+                                                          Großunternehmen viele Fachkräfte im entsprechenden
+von Drittstaatlern nur dann zustimmen, wenn deren Ar-
+beitsbedingungen nicht ungünstiger sind als die von
+vergleichbaren inländischen Beschäftigten.
+Beruf beschäftigen und so das berufsspezifische ortsüb-    120 Euro. Dabei zeigt sich, dass der Lohnabstand mit
+liche Lohnniveau wesentlich erhöhen. Die Beschäfti-        steigendem Anforderungsniveau der Tätigkeit zu-
+gung der ausländischen Fachkraft ist dann nur möglich,     nimmt. Auf Fachkraftniveau liegt der Median-Abstand
+wenn das jeweilige Unternehmen diese höher entloh-         des Bruttomonatsentgelts zwischen KMU und allen Un-
+nen würde als andere Personen mit vergleichbarer Po-       ternehmen bei knapp 63 Euro, auf Spezialisten-Niveau
+sition und Berufserfahrung im eigenen Unternehmen.         bei knapp 190 Euro und auf Experten-Niveau bei gut
+Dies wiederum kann negative Einflüsse auf den Be-          255 Euro.
+triebsfrieden, die Einstellung zu Arbeitsmigration sowie
+die finanzielle Situation des Unternehmens haben und       Die Abstände der Bruttomonatsentgelte zwischen KMU
+bremst die notwendige Fachkräfteeinwanderung. Hier-        und allen Unternehmen unterscheiden sich sowohl re-
+bei ist zudem zu berücksichtigen, dass bei neu zuwan-      gional als auch berufsbezogen deutlich. Sie sind in den
+dernden Fachkräften häufig geringere deutsche Sprach-      ostdeutschen Flächenländern deutlich geringer ausge-
+kenntnisse mit einer anfangs niedrigeren Produktivität     prägt als in Westdeutschland (vgl. Abbildung). Eine Er-
+einhergehen dürften.                                       klärung dafür ist, dass der Beschäftigtenanteil in den
+                                                           vorliegenden Daten in Großunternehmen in den ost-
+Großunternehmen erhöhen regionale                          deutschen Flächenländern mit durchschnittlich 27 Pro-
+Lohnniveaus                                                zent deutlich geringer ausfällt als in Westdeutschland
+                                                           (39 Prozent). Der Entgeltabstand zwischen KMU und al-
+Vergleicht man die gezahlten Bruttomonatsentgelte          len Unternehmen fällt umso größer aus, je höher der
+von KMU mit den in allen Betriebsgrößen gezahlten Ent-     Beschäftigtenanteil eines Berufs in Großunternehmen
+gelten anhand des 25-Prozent-Quantils, ergibt sich auf     ist: Liegt der Beschäftigtenanteil in Großunternehmen
+Bundesebene über alle Berufe (ohne Helfertätigkeiten)      bei maximal 30 Prozent, beträgt der Entgeltabstand
+hinweg ein durchschnittlicher Lohnabstand von knapp        durchschnittlich 72 Euro. Liegt der Beschäftigtenanteil
+200 Euro. Der Median der Differenz liegt bei knapp
+
+
+
+                                                                                                                2
+hingegen bei mindestens 60 Prozent, beläuft sich der       geringste in Mecklenburg-Vorpommern (24 Euro). In
+Entgeltabstand auf 600 Euro.                               Brandenburg arbeiten 59 Prozent der Kraftfahrzeug-
+                                                           technik-Fachkräfte in Großunternehmen, während es in
+Somit gilt: Je höher der Beschäftigtenanteil in Großun-    Mecklenburg-Vorpommern lediglich 11 Prozent sind.
+ternehmen in einem bestimmten Beruf in einer Region        Gleichzeitig herrscht Fachkräftemangel: In Branden-
+ist, desto schwieriger dürfte es für KMU sein, das aus     burg gab es im Jahresdurchschnitt 2024 für gut 69 Pro-
+dem Entgeltatlas abgeleitete Mindestgehalt für die Be-     zent der offenen Stellen für Kraftfahrzeugtechniker kei-
+schäftigung einer ausländischen Fachkraft darstellen zu    nen passend qualifizierten Arbeitslosen.
+können. Insbesondere die Anstellung von jüngeren
+Fachkräften mit geringer Berufserfahrung dürfte für        Auch auf kleinerer räumlicher Ebene, zum Beispiel in
+KMU schwieriger sein.                                      Stadtstaaten, zeigen sich teilweise große Entgeltunter-
+                                                           schiede zwischen KMU und der Gesamtheit der Unter-
+Berufsspezifische Unterschiede                             nehmen, beispielsweise bei Informatik-Spezialisten in
+                                                           Berlin mit 989 Euro und in Hamburg mit 419 Euro.
+ Datengrundlage
+ Die verwendeten Daten zum Stichtag 31.12.2024             Entgeltprüfung modernisieren
+ stammen aus der Entgeltstatistik der Bundesagen-
+ tur für Arbeit. Für die Analyse wurden die sozialver-     Die Analyse zeigt Modernisierungsbedarf bei der Ent-
+ sicherungspflichtigen Bruttomonatsentgelte von            geltprüfung vor der Beschäftigung von Drittstaatsange-
+ Vollzeitbeschäftigten auf Ebene von Berufsgattun-         hörigen auf, damit KMU je nach regionaler Wirtschafts-
+ gen, den 5-Stellern der Klassifikation der Berufe         struktur nicht benachteiligt werden. Eine für alle Betei-
+ 2010 (KldB, 2010) nach Betriebsgrößenklassen, dif-        ligten transparente und bürokratiearme Option wäre,
+ ferenziert nach KMU (bis zu 249 Mitarbeitenden)
+                                                           Gehaltsgrenzen nach dem Vorbild der Blauen Karte EU
+ und Großunternehmen (über 249 Mitarbeitende)
+                                                           einzuführen: Ab 50 Prozent der Beitragsbemessungs-
+ auf Bundeslandebene ausgewertet. Bei einer zu ge-
+ ringen Anzahl an Beschäftigten ist die Aussagekraft       grenze der allgemeinen Rentenversicherung – im Jahr
+ der Entgeltverteilung eingeschränkt. Daher gilt für       2026 sind dies 4.225 Euro – entfiele die Prüfung, bei
+ jede Merkmalskombination eine Mindestfallzahl             Mangelberufen und Berufseinsteigern sogar ab
+ von 500, wodurch nicht für alle Berufe in allen Bun-      45,3 Prozent (3.827,85 Euro). Unterhalb dieser Schwel-
+ desländern Daten vorliegen.                               len sollte die Betriebsgröße bei der Entgeltprüfung be-
+Hohe Entgeltunterschiede im 25-Prozent-Quantil stel-       rücksichtigt werden.
+len insbesondere in Berufen mit ausgeprägter Fachkräf-
+telücke ein Hemmnis für die Zuwanderung qualifizierter     Literatur
+Fachkräfte dar und können im Extremfall dazu führen,       Bundesagentur für Arbeit, 2024, Fachliche Weisungen
+dass keine Beschäftigungserlaubnis erteilt wird. Wäh-      Aufenthaltsgesetz und Beschäftigungsverordnung
+rend der Entgeltabstand des 25-Prozent-Quantils zwi-
+                                                           Bundesagentur für Arbeit, 2025, Entgeltatlas,
+schen KMU und allen Unternehmen beispielsweise bei
+                                                           https://web.arbeitsagentur.de/entgeltatlas/
+Elektrotechnik-Experten in Baden-Württemberg bei
+                                                           [15.12.2025]
+804 Euro liegt, beträgt er in Sachsen lediglich 186 Euro
+und im Bundesländerdurchschnitt 554 Euro. In Baden-        Pierenkemper, Sarah / Semsarha, Fabian / Malin, Lydia,
+Württemberg arbeiten 62 Prozent der Elektrotechnik-        2024, Unverzichtbar für die deutsche Wirtschaft: Zwei
+Experten in Großunternehmen, während es in Sachsen         Millionen ausländische Fachkräfte in Engpassberufen,
+lediglich 34 Prozent sind. Eine Zuwanderung in diesen      IW-Kurzbericht, Nr. 71, Köln/Berlin
+Beruf wäre wünschenswert, denn bundesweit gab es im        Semsarha, Fabian / Pierenkemper, Sarah / Malin, Lydia,
+Jahresdurchschnitt 2024 für 83 Prozent der offenen         2024, Ostdeutsche Flächenländer sind besonders auf
+Stellen keinen passend qualifizierten Arbeitslosen.        internationale Arbeitskräfte angewiesen, IW-Kurzbe-
+                                                           richt, Nr. 51, Berlin/Köln
+Auch bei Fachkräften der Kraftfahrzeugtechnik gibt es
+                                                           Zink, Benita, 2025, 706 Milliarden Euro BIP durch aus-
+große regionale Unterschiede: Der größte Entgeltab-
+                                                           ländische Beschäftigte, IW-Nachricht, Köln
+stand besteht mit 480 Euro in Brandenburg und der
+
+
+
+                                                                                                                  3
+

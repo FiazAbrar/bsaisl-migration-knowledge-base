@@ -398,7 +398,7 @@ Each field has its own skills test, run by the body the field's ministry appoint
 
 2. **Get a passport.** Fill in the e-passport form exactly as on your NID; applicants over 20 must use the NID [R0005, R0006]. A 48-page, 5-year e-passport costs Tk 4,025 (regular, within 15 working days), Tk 6,325 (express) or Tk 8,625 (super express); the 10-year one costs Tk 5,750, Tk 8,050 or Tk 10,350 [R0009, R0010]. Pay online through A-Challan, DGePay or ShurjoPay (cards, bKash, Nagad, Rocket and others), or at any bank through A-Challan [R0008]. Apply at the divisional or regional passport office for your present address, and bring the original NID [KB0007, R0007]. The passport is the only ID for the Prometric tests, so get it before you book [R0198].
 
-3. **Police clearance, if asked.** Apply at pcc.police.gov.bd with a passport valid at least 3 months and an attested scan of its data page; the police verify you at your present address, and you track it by texting "PCC S <reference number>" to 26969 [R0011, R0012, R0013]. The portal lists a Tk 1,500 fee and Bangladesh Police's guidance Tk 500 [R0011, R0014].
+3. **Police clearance, if asked.** Apply at pcc.police.gov.bd with a passport valid at least 3 months and an attested scan of its data page; the police verify you at your present address, and you track it by texting "PCC S <reference number>" to 26969 [R0011, R0012, R0013]. The portal lists a fee of Tk 1,500 until 20 December 2026 and Tk 1,725 from 21 December 2026; Bangladesh Police's guidance says Tk 500 [R0011, PF0001, R0014].
 
    > **Need to know**
    > - Does ISA or the Japanese Embassy require a police clearance certificate for an SSW COE or visa, or do only some employers ask for it?

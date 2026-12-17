@@ -358,7 +358,7 @@ This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Inter
    - a passport valid at least 3 months;
    - a present address that is the permanent or emergency address in the passport, where you live;
    - a scan of the passport data page attested by a first-class gazetted officer;
-   - Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge.
+   - Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge [PF0001].
 
    1. Register at [pcc.police.gov.bd](https://pcc.police.gov.bd/), log in and click "Apply" [B0078].
    2. Fill in your personal details and your present and permanent addresses; police verify you at the present address [B0079].

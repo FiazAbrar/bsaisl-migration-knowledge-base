@@ -1,0 +1,80 @@
+  Im Kabinett  \
+   Einkommensteuerreform beschlossen   
+---------------------------------------
+
+Die breite Mehrheit entlasten, verfügbare Einkommen stärken und Subventionen mit Augenmaß abbauen: Die Bundesregierung hat den Entwurf eines Einkommensteuerreformgesetzes 2027 beschlossen.
+
+Mittwoch, 2. September 2026
+
+![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjIiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi10aW1lIHJzX3NraXAiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyMiIgdmVyc2lvbj0iMS4xIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0iYXJpYS05NC1jaTE3c21jenV3dGE3b2l6d3FxbmpjcTdiIiBmb2N1c2FibGU9ImZhbHNlIj4KPHRpdGxlIGlkPSJhcmlhLTk0LWNpMTdzbWN6dXd0YTdvaXp3cXFuamNxN2IiPjwvdGl0bGU+Cjx1c2UgaHJlZj0iI2ljb24tdGltZSIgLz4KPC9zdmc+) 1 Min. Lesedauer
+
+![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMTggMTYiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1uby1zcGVhayByc19za2lwIiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBmb2N1c2FibGU9ImZhbHNlIj4KPHVzZSBocmVmPSIjaWNvbi1uby1zcGVhayIgLz4KPC9zdmc+) Text vorlesen ist nicht aktiviert, bitte ändern Sie die [Cookie-Einstellungen](# "Cookie-Einstellungen") .
+
+[Vorlesen ](https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=15635&lang=de_de&voice=Heike&readid=rs_reading_area_header,rs_reading_area_content&url=https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192 "Text auf dieser Seite anhören")
+
+![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjIiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1pbmZvcm1hdGlvbiByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBmb2N1c2FibGU9ImZhbHNlIj4KPHVzZSBocmVmPSIjaWNvbi1pbmZvcm1hdGlvbiIgLz4KPC9zdmc+) Die Audioversion wurde künstlich erzeugt.
+
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMTgiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1lbWFpbCByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMTgiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tZW1haWwiIC8+Cjwvc3ZnPg==) per E-Mail teilen, Einkommensteuerreform beschlossen ](mailto:?subject=Betreff%20der%20E-Mail&body=Neues%20auf%20www.bundesregierung.de%3A%20'Einkommensteuerreform%20beschlossen'%20-%3E%20https%3A%2F%2Fwww.bundesregierung.de%2Fbreg-de%2Faktuelles%2Feinkommensteuerreform-2027-2451192 "per E-Mail teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjIiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1mYWNlYm9vayByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tZmFjZWJvb2siIC8+Cjwvc3ZnPg==) per Facebook teilen, Einkommensteuerreform beschlossen ](https://www.facebook.com/sharer/sharer.php?u=https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192&t=Einkommensteuerreform%20beschlossen "per Facebook teilen, Einkommensteuerreform beschlossen")
+- ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjAgMjAiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1wcmludCByc19za2lwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9ImFyaWEtMTAyLTZ0aWg0cnEydnE4NDl4bmtkOWJocTRrODYiIGZvY3VzYWJsZT0iZmFsc2UiPgo8dGl0bGUgaWQ9ImFyaWEtMTAyLTZ0aWg0cnEydnE4NDl4bmtkOWJocTRrODYiPnp1ciBEcnVja2Fuc2ljaHQ8L3RpdGxlPgo8dXNlIGhyZWY9IiNpY29uLXByaW50IiAvPgo8L3N2Zz4=)
+-  ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMTggNiIgY2xhc3M9ImJwYS1pY29uIGJwYS1pY29uLW1vcmUgcnNfc2tpcCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjYiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tbW9yZSIgLz4KPC9zdmc+) ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMTQgMTQiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1jbG9zZSByc19za2lwIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBmb2N1c2FibGU9ImZhbHNlIj4KPHVzZSBocmVmPSIjaWNvbi1jbG9zZSIgLz4KPC9zdmc+)
+
+### Beitrag teilen
+
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMTgiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1lbWFpbCByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMTgiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tZW1haWwiIC8+Cjwvc3ZnPg==) E-Mail per E-Mail teilen, Einkommensteuerreform beschlossen ](mailto:?subject=Betreff%20der%20E-Mail&body=Neues%20auf%20www.bundesregierung.de%3A%20'Einkommensteuerreform%20beschlossen'%20-%3E%20https%3A%2F%2Fwww.bundesregierung.de%2Fbreg-de%2Faktuelles%2Feinkommensteuerreform-2027-2451192 "per E-Mail teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjIiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1mYWNlYm9vayByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tZmFjZWJvb2siIC8+Cjwvc3ZnPg==) Facebook per Facebook teilen, Einkommensteuerreform beschlossen ](https://www.facebook.com/sharer/sharer.php?u=https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192&t=Einkommensteuerreform%20beschlossen "per Facebook teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjUiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi10aHJlZW1hIHJzX3NraXAiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyNSIgdmVyc2lvbj0iMS4xIiByb2xlPSJpbWciIGZvY3VzYWJsZT0iZmFsc2UiPgo8dXNlIGhyZWY9IiNpY29uLXRocmVlbWEiIC8+Cjwvc3ZnPg==) Threema per Threema teilen, Einkommensteuerreform beschlossen ](threema://compose?text=Hallo%2C%20schau%20dir%20diese%20Seite%20an%20'Einkommensteuerreform%20beschlossen'%20-%3E%20https%3A%2F%2Fwww.bundesregierung.de%2Fbreg-de%2Faktuelles%2Feinkommensteuerreform-2027-2451192 "per Threema teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjIiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi13aGF0c2FwcCByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24td2hhdHNhcHAiIC8+Cjwvc3ZnPg==) WhatsApp per Whatsapp teilen, Einkommensteuerreform beschlossen ](https://wa.me/?text=Hallo%2C%20schau%20dir%20diese%20Seite%20an%20'Einkommensteuerreform%20beschlossen'%20-%3E%20https%3A%2F%2Fwww.bundesregierung.de%2Fbreg-de%2Faktuelles%2Feinkommensteuerreform-2027-2451192 "per Whatsapp teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjAgMjAiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi10d2l0dGVyIHJzX3NraXAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmVyc2lvbj0iMS4xIiByb2xlPSJpbWciIGFyaWEtaGlkZGVuPSJ0cnVlIiBmb2N1c2FibGU9ImZhbHNlIj4KPHVzZSBocmVmPSIjaWNvbi10d2l0dGVyIiAvPgo8L3N2Zz4=) X per X teilen, Einkommensteuerreform beschlossen ](https://x.com/intent/post?text=Einkommensteuerreform%20beschlossen&url=https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192&hashtags=Merz,BuReg "per X teilen, Einkommensteuerreform beschlossen")
+- ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMTggMjAiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1wbGF5ZXItc2hhcmUgcnNfc2tpcCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjIwIiB2ZXJzaW9uPSIxLjEiIHJvbGU9ImltZyIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tcGxheWVyLXNoYXJlIiAvPgo8L3N2Zz4=) Link kopieren
+
+![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMTQgMTQiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1jbG9zZSByc19za2lwIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBmb2N1c2FibGU9ImZhbHNlIj4KPHVzZSBocmVmPSIjaWNvbi1jbG9zZSIgLz4KPC9zdmc+)
+
+![Vierköpfige Familie mit Hund beim Spaziergang](/resource/image/2451244/16x9/1023/575/2e43548a9a4c1f51244bb311743394c5/F0B40A8CE24FE93352E81A86AE841124/2026-09-02-familie-steuerreform.webp)
+
+Die Einkommensteuerreform soll vor allem Familien mit Kindern und Menschen mit geringen und mittleren Einkommen entlasten.
+
+Foto: mauritius images/Johnér
+
+Die Bundesregierung hat mit dem Entwurf eines Einkommensteuerreformgesetzes 2027 eine Reform der Einkommensteuer beschlossen. Damit sollen insbesondere Familien und Menschen mit geringen und mittleren Einkommen entlastet werden. Vorgesehen sind die Erhöhung des Kindergeldes sowie Verbesserungen beim Grund- und Kinderfreibetrag und beim Arbeitnehmer-Pauschbetrag. Der Steuertarif wird im Bereich zwischen 17.800 und 70.600 Euro Einkommen etwas abgeflacht. Die Maßnahmen sollen ab 2027 greifen und ab 2028 ihre volle Wirkung entfalten. 
+
+## Entlastungen ab 2027
+
+Die Entlastung erfolgt in zwei Schritten – der erste 2027, die volle Entlastung dann ab 2028. Das heißt: Die Maßnahmen werden ab 2027 bereits spürbar sein und ab 2028 ihre volle Wirkung entfalten. 
+
+Ab 2028 kann etwa eine berufstätige Familie mit zwei Kindern und einem zu versteuernden Gesamteinkommen von 60.000 Euro gegenüber heute um mehr als 600 Euro jährlich steuerlich entlastet werden. Das Entlastungsvolumen beträgt circa zehn Milliarden Euro pro Jahr. 
+
+## Gegenfinanzierung geplant
+
+Die Gegenfinanzierung wird unter anderem durch Veränderung des Reichensteuersatzes ermöglicht. Auf diese Weise lässt sich das Steuersystem gerechter gestalten.
+
+Gleichzeitig werden Subventionen mit Augenmaß abgebaut und gezielt Arbeitsanreize gesetzt.
+
+## Die wichtigsten Änderungen im Überblick
+
+- Das Kindergeld steigt von 259 Euro auf 267 Euro (2027) und dann 272 Euro (2028) je Kind und Monat.
+- Die Kinderfreibeträge steigen auf 10.056 Euro (2027) und 10.236 Euro (2028).
+- Der Grundfreibetrag steigt auf 12.564 Euro (2027) und 12.900 Euro (2028).
+- Der maximal zulässige Stundenlohn bei (steuerlich begünstigten) Sonn- und Feiertagszuschlägen wird von 50 auf 75 Euro angehoben. 
+- Der Arbeitnehmer-Pauschbetrag steigt auf 1430 Euro.
+- Die steuerliche Absetzbarkeit von Aufwendungen für Handwerkerleistungen wird von 20 auf 15 Prozent reduziert und der Höchstbetrag von 1200 auf 900 Euro gesenkt.
+- Der einheitliche Pauschsteuersatz bei Mini-Jobs wird von 2 auf 5 Prozent erhöht.
+
+Beitrag teilen
+
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMTgiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1lbWFpbCByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMTgiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tZW1haWwiIC8+Cjwvc3ZnPg==) per E-Mail teilen, Einkommensteuerreform beschlossen ](mailto:?subject=Betreff%20der%20E-Mail&body=Neues%20auf%20www.bundesregierung.de%3A%20'Einkommensteuerreform%20beschlossen'%20-%3E%20https%3A%2F%2Fwww.bundesregierung.de%2Fbreg-de%2Faktuelles%2Feinkommensteuerreform-2027-2451192 "per E-Mail teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjIiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1mYWNlYm9vayByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tZmFjZWJvb2siIC8+Cjwvc3ZnPg==) per Facebook teilen, Einkommensteuerreform beschlossen ](https://www.facebook.com/sharer/sharer.php?u=https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192&t=Einkommensteuerreform%20beschlossen "per Facebook teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjUiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi10aHJlZW1hIHJzX3NraXAiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyNSIgdmVyc2lvbj0iMS4xIiByb2xlPSJpbWciIGZvY3VzYWJsZT0iZmFsc2UiPgo8dXNlIGhyZWY9IiNpY29uLXRocmVlbWEiIC8+Cjwvc3ZnPg==) per Threema teilen, Einkommensteuerreform beschlossen ](threema://compose?text=Hallo%2C%20schau%20dir%20diese%20Seite%20an%20'Einkommensteuerreform%20beschlossen'%20-%3E%20https%3A%2F%2Fwww.bundesregierung.de%2Fbreg-de%2Faktuelles%2Feinkommensteuerreform-2027-2451192 "per Threema teilen, Einkommensteuerreform beschlossen")
+- ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjAgMjAiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1wcmludCByc19za2lwIiB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9ImFyaWEtMTI0LTJlM2Ftd25od202NzJwaWgyYTk1NDAzdWkiIGZvY3VzYWJsZT0iZmFsc2UiPgo8dGl0bGUgaWQ9ImFyaWEtMTI0LTJlM2Ftd25od202NzJwaWgyYTk1NDAzdWkiPnp1ciBEcnVja2Fuc2ljaHQ8L3RpdGxlPgo8dXNlIGhyZWY9IiNpY29uLXByaW50IiAvPgo8L3N2Zz4=)
+-  ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMTggNiIgY2xhc3M9ImJwYS1pY29uIGJwYS1pY29uLW1vcmUgcnNfc2tpcCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjYiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tbW9yZSIgLz4KPC9zdmc+) ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMTQgMTQiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1jbG9zZSByc19za2lwIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBmb2N1c2FibGU9ImZhbHNlIj4KPHVzZSBocmVmPSIjaWNvbi1jbG9zZSIgLz4KPC9zdmc+)
+
+### Beitrag teilen
+
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMTgiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1lbWFpbCByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMTgiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tZW1haWwiIC8+Cjwvc3ZnPg==) E-Mail per E-Mail teilen, Einkommensteuerreform beschlossen ](mailto:?subject=Betreff%20der%20E-Mail&body=Neues%20auf%20www.bundesregierung.de%3A%20'Einkommensteuerreform%20beschlossen'%20-%3E%20https%3A%2F%2Fwww.bundesregierung.de%2Fbreg-de%2Faktuelles%2Feinkommensteuerreform-2027-2451192 "per E-Mail teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjIiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1mYWNlYm9vayByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tZmFjZWJvb2siIC8+Cjwvc3ZnPg==) Facebook per Facebook teilen, Einkommensteuerreform beschlossen ](https://www.facebook.com/sharer/sharer.php?u=https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192&t=Einkommensteuerreform%20beschlossen "per Facebook teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjUiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi10aHJlZW1hIHJzX3NraXAiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyNSIgdmVyc2lvbj0iMS4xIiByb2xlPSJpbWciIGZvY3VzYWJsZT0iZmFsc2UiPgo8dXNlIGhyZWY9IiNpY29uLXRocmVlbWEiIC8+Cjwvc3ZnPg==) Threema per Threema teilen, Einkommensteuerreform beschlossen ](threema://compose?text=Hallo%2C%20schau%20dir%20diese%20Seite%20an%20'Einkommensteuerreform%20beschlossen'%20-%3E%20https%3A%2F%2Fwww.bundesregierung.de%2Fbreg-de%2Faktuelles%2Feinkommensteuerreform-2027-2451192 "per Threema teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjIgMjIiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi13aGF0c2FwcCByc19za2lwIiB3aWR0aD0iMjIiIGhlaWdodD0iMjIiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBhcmlhLWhpZGRlbj0idHJ1ZSIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24td2hhdHNhcHAiIC8+Cjwvc3ZnPg==) WhatsApp per Whatsapp teilen, Einkommensteuerreform beschlossen ](https://wa.me/?text=Hallo%2C%20schau%20dir%20diese%20Seite%20an%20'Einkommensteuerreform%20beschlossen'%20-%3E%20https%3A%2F%2Fwww.bundesregierung.de%2Fbreg-de%2Faktuelles%2Feinkommensteuerreform-2027-2451192 "per Whatsapp teilen, Einkommensteuerreform beschlossen")
+- [ ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMjAgMjAiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi10d2l0dGVyIHJzX3NraXAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmVyc2lvbj0iMS4xIiByb2xlPSJpbWciIGFyaWEtaGlkZGVuPSJ0cnVlIiBmb2N1c2FibGU9ImZhbHNlIj4KPHVzZSBocmVmPSIjaWNvbi10d2l0dGVyIiAvPgo8L3N2Zz4=) X per X teilen, Einkommensteuerreform beschlossen ](https://x.com/intent/post?text=Einkommensteuerreform%20beschlossen&url=https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192&hashtags=Merz,BuReg "per X teilen, Einkommensteuerreform beschlossen")
+- ![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMTggMjAiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1wbGF5ZXItc2hhcmUgcnNfc2tpcCIgd2lkdGg9IjE4IiBoZWlnaHQ9IjIwIiB2ZXJzaW9uPSIxLjEiIHJvbGU9ImltZyIgZm9jdXNhYmxlPSJmYWxzZSI+Cjx1c2UgaHJlZj0iI2ljb24tcGxheWVyLXNoYXJlIiAvPgo8L3N2Zz4=) Link kopieren
+
+![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMTQgMTQiIGNsYXNzPSJicGEtaWNvbiBicGEtaWNvbi1jbG9zZSByc19za2lwIiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZlcnNpb249IjEuMSIgcm9sZT0iaW1nIiBmb2N1c2FibGU9ImZhbHNlIj4KPHVzZSBocmVmPSIjaWNvbi1jbG9zZSIgLz4KPC9zdmc+)

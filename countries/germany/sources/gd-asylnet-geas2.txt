@@ -1,0 +1,146 @@
+                         Kurze Übersicht zur GEAS-Reform 2026
+                                          Stand: 12. August 2026
+
+
+
+Am 22. Mai 2024 wurden im Amtsblatt der EU zehn         12. Juni 2026 wirksam. Die für das Asylverfahren wich-
+neue Rechtsakte veröffentlicht, mit denen das Gemein-   tigsten Rechtsakte werden in der nachfolgenden Über-
+same Europäische Asylsystem (GEAS) reformiert wird.     sicht aufgeführt (einschließlich der im Text verwende-
+Die meisten der neuen Bestimmungen wurden am            ten Abkürzungen).
+
+Rechtsakt               Amtl. Nr. AbkürzungRegelungsgehalt
+Asyl- und Migrations-   2024/1351 AMMVO    • Bestimmung, welcher Mitgliedstaat für die Prüfung
+management-Verord-                            eines Asylantrags zuständig ist
+nung                                       • Festlegung von Mitgliedstaaten, die »Migrationsdruck«
+                                              ausgesetzt sind
+                                           • Solidaritätsmechanismus
+Asylverfahrensverord- 2024/1348 AsylVfVO   Verfahren zur Prüfung der Voraussetzungen des interna-
+nung                                       tionalen Schutzes (Flüchtlings- oder subsidiärer Schutz)
+Aufnahmerichtlinie     2024/1346 AufnRL    • Rechte und Pflichten von Asylsuchenden
+                                           • Bestimmungen für Asylsuchende mit besonderen
+                                              Bedürfnissen
+Screening-Verordnung 2024/1356 ScreeningVO Überprüfung von Personen an den Außengrenzen sowie
+                                           im Hoheitsgebiet der Mitgliedstaaten
+Statusverordnung       2024/1347 StatusVO  • Voraussetzungen des internationalen Schutzes
+(auch: Qualifikations-                     • Rechte und Pflichten von Personen, denen internatio-
+verordnung)                                   naler Schutz gewährt wird
+
+
+
+                              Zehn wichtige Neuerungen im Überblick
+
+
+                   1. Screening                              ten und nicht bereits an den Außengrenzen über-
+                                                             prüft wurden
+Personen, die ohne die notwendigen Dokumente in die
+EU einreisen, werden einer Überprüfung unterzogen,      Das Screening umfasst vor allem diese Elemente:
+unabhängig davon, ob sie Asyl beantragen wollen oder
+nicht. Vorgaben für diese Überprüfung werden in der       • vorläufige Gesundheitskontrolle
+ScreeningVO gemacht. Unterschieden wird dabei nach:       • vorläufige Prüfung der Vulnerabilität
+                                                          • Identitätsprüfung
+  1. Screening an den Außengrenzen (in Deutschland        • Erfassung der biometrischen Daten
+     vor allem an den Flughäfen relevant)                 • Sicherheitskontrolle
+  2. Inlandsscreening von Personen, die sich ohne die
+     notwendigen Dokumente in Deutschland aufhal-
+Informationsverbund Asyl und Migration e. V.: Übersicht GEAS-Reform 2026		                                                      2
+
+
+
+               2. Asylantragstellung                        unter auch Bewegungseinschränkungen, s. u.). Damit
+                                                            soll es ermöglicht werden, dass Überstellungen in einen
+Asylanträge werden in drei Schritten erfasst, für die       anderen Mitgliedstaat unmittelbar aus den Zentren er-
+diese Begriffe verwendet werden:                            folgen können.
+
+  1. Stellung des Asylantrags; ersetzt das »Asylge-
+     such«
+  2. Registrierung des Asylantrags                                         5. Sichere Herkunftsländer
+  3. Einreichung des Asylantrags beim Bundesamt
+     für Migration und Flüchtlinge (BAMF); ersetzt          Im EU-Recht und im deutschen Asylgesetz gibt es
+     die (förmliche) Asylantragstellung                     verschiedene Listen »sicherer Herkunftsländer«. Dies
+                                                            umfasst zum einen Listen, auf denen Herkunftsländer
+                                                            aufgeführt werden, bei denen angenommen wird, dass
+                                                            dort generell keine Verfolgung stattfindet. Daneben
+         3. Zuständigkeitsbestimmung                        gelten aber auch alle Staaten, die den Status eines Bei-
+                                                            trittskandidaten zur EU haben, prinzipiell als »sichere
+Das Verfahren, in dem geprüft wird, welcher Mitglied-       Herkunftsstaaten«.1 Außerdem werden alle Herkunfts-
+staat für die Durchführung eines Asylverfahrens zu-         länder, bei denen die Anerkennungsquote unionsweit
+ständig ist, war bisher als »Dublin-Verfahren« bekannt.     im Durchschnitt des Vorjahres bei 20 % oder darunter
+Jetzt wird es als »Zuständigkeitsbestimmungsverfah-         gelegen hat, faktisch als »sicher« betrachtet, da für Asyl-
+ren« durch die AMMVO geregelt.                              suchende aus diesen Ländern dieselben Konsequenzen
+    Das Grundprinzip der Dublin-Regelungen, wonach          im Asylverfahren gelten.
+in der Regel der Staat für das Asylverfahren zuständig         Asylanträge von Personen aus diesen Staaten werden
+ist, in den die Einreise erfolgt ist, bleibt unverändert.   im beschleunigten Verfahren behandelt (s. u.). Wird
+Das Zuständigkeitsbestimmungsverfahren läuft aber           der Antrag abgelehnt, muss diese Ablehnung als »offen-
+getrennt vom Asylverfahren ab. Daraus ergibt sich auch,     sichtlich unbegründet« ausgesprochen werden.
+dass künftig der Asylantrag nicht mehr als »unzulässig«
+abgelehnt wird, wenn die Zuständigkeit eines anderen
+Staats festgestellt wird. Vielmehr ergeht unmittelbar
+eine sogenannte Überstellungsentscheidung. Die Fris-                          6. Sichere Drittstaaten
+ten, in denen die Überstellung anschließend stattfinden
+muss, wurden deutlich verlängert. Daneben sieht die         Auch Staaten außerhalb der EU (Drittstaaten) können
+AMMVO vor, dass nach einer Überstellungsentschei-           sowohl durch die EU als auch durch die Mitgliedstaa-
+dung Sozialleistungen gestrichen werden können.             ten als »sicher« bestimmt werden, sodass Asylsuchende
+                                                            gegebenenfalls in diese Staaten abgeschoben werden
+                                                            können, um dort Schutz zu finden. Bislang war dies vor
+                                                            allem dann möglich, wenn Asylsuchende zu dem Dritt-
+         4. Sekundärmigrationszentren                       staat eine Verbindung hatten, etwa weil sie sich dort
+                                                            schon aufgehalten hatten oder Familienangehörige dort
+Die Bundesländer können Sekundärmigrationszentren           leben. Nun ist es möglich, dass auch Drittstaaten als »si-
+einrichten, in denen vor allem die folgenden Personen-      cher« für eine asylsuchende Person gelten, wenn sie nur
+gruppen untergebracht werden sollen:                        durch diesen Staat durchgereist ist. Daneben kann auch
+                                                            ein Staat als sicherer Drittstaat gelten, der mit der EU
+  1. Personen, die über einen anderen Mitgliedstaat         ein Abkommen geschlossen hat und die Asylverfahren
+     eingereist sind und bei denen das Zuständigkeits-      übernimmt. Dies ermöglicht also prinzipiell die »Aus-
+     bestimmungsverfahren läuft                             lagerung« von Asylverfahren in Drittstaaten – die es
+  2. Personen, für deren Asylantrag ein anderer Mit-        zunächst aber noch nicht geben wird, weil noch keine
+     gliedstaat zuständig ist                               derartigen Abkommen mit Drittstaaten existieren.
+  3. Personen, denen in einem anderen Mitgliedstaat
+     bereits internationaler Schutz zuerkannt wurde
+
+Diese Zentren sind kein Bestandteil der europäischen
+GEAS‑Reform, sondern wurden im Zuge dieser Re-              1
+                                                                Laut einer Bekanntmachung der Europäischen Kommission vom
+form als zusätzliches Element in das deutsche Recht             12. Juni 2026 (C/2026/3247) gilt eine Ausnahme für die Ukraine,
+aufgenommen. In den Sekundärmigrationszentren                   die derzeit aufgrund des Krieges nicht als sicherer Herkunftsstaat
+können verschiedene Auflagen verhängt werden (dar-              angesehen wird.
+Informationsverbund Asyl und Migration e. V.: Übersicht GEAS-Reform 2026		                                      3
+
+
+
+           7. Beschleunigte Verfahren                              9. Bewegungsbeschränkungen
+In einer Vielzahl von Fällen wird ein beschleunigtes       Sowohl in den Sekundärmigrationszentren als auch in
+Asylverfahren angewandt. Das trifft beispielsweise zu,     sonstigen (Landes-)Aufnahmeeinrichtungen können
+wenn eindeutig falsche oder unwahrscheinliche Anga-        Bewegungsbeschränkungen angeordnet werden, wenn
+ben gemacht wurden oder wenn die asylsuchende Per-         Fluchtgefahr angenommen wird oder wenn dies zur
+son aus einem sicheren Herkunftsland stammt (s. o.).       Wahrung der öffentlichen Sicherheit und Ordnung für
+Das BAMF muss innerhalb von drei Monaten über den          notwendig erachtet wird. Das bedeutet, dass die be-
+Antrag entscheiden. Im beschleunigten Verfahren ist        troffene Person das Gelände der Einrichtung für einen
+eine Ablehnung des Asylantrags als »offensichtlich un-     bestimmten Zeitraum nicht verlassen darf. Unterschie-
+begründet« der Regelfall. Die Folge sind erheblich ein-    den wird zwischen Nachtzeitanordnungen, bei denen
+geschränkte Rechtsschutzmöglichkeiten.                     das Verlassen der Einrichtung zwischen 22 und 6 Uhr
+                                                           untersagt ist, und »Anordnungen auch außerhalb der
+                                                           Nachtzeit«, die zur Folge haben, dass die Unterkunft
+                                                           überhaupt nicht verlassen werden darf. Bei Familien
+                8. Grenzverfahren                          mit minderjährigen Kindern sowie bei Personen, die
+                                                           nicht vollziehbar ausreisepflichtig sind, dürfen nur
+Die Neuregelung zu den Verfahren an den Außen-             Nachtzeitanordnungen verhängt werden.
+grenzen stellt ein Kernstück der GEAS-Reform dar.
+In Deutschland wird diese Neuerung vor allem an
+den Flughäfen eine Rolle spielen, wo die bisherigen
+Flughafenverfahren durch die Asylgrenzverfahren ab-                     10. Asylverfahrenshaft
+gelöst werden. Das Prinzip ist bei beiden Verfahrens-
+arten ähnlich: Die asylsuchenden Personen gelten für       Es besteht nunmehr die Möglichkeit, Personen in eine
+die Dauer des Verfahrens als nicht eingereist, wird der    sogenannte Asylverfahrenshaft zu nehmen, beispiels-
+Asylantrag abgelehnt, wird auch die Einreise verwei-       weise dann, wenn eine Person ihr auferlegten Mel-
+gert. Das gesamte Verfahren soll also nach Möglichkeit     depflichten nicht nachgekommen ist oder wenn ihre
+vor der Einreise stattfinden, zu diesem Zweck werden       Identität im Screening‑Verfahren aus von ihr zu vertre-
+die Betroffenen in der Regel in einem speziellen Bereich   tenden Gründen nicht festgestellt werden konnte. Für
+auf dem Flughafengelände oder in dessen Nähe unter-        die Asylverfahrenshaft ist eine richterliche Anordnung
+gebracht.                                                  notwendig.
+   Gegenüber dem Flughafenverfahren gelten im
+Grenzverfahren veränderte Fristen: Das BAMF soll re-
+gelmäßig innerhalb von acht Wochen über den Asyl-
+antrag entscheiden. Die Möglichkeiten, gegen eine
+Ablehnung Rechtsschutz zu erwirken, sind stark einge-
+schränkt.
+

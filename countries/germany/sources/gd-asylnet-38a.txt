@@ -1,0 +1,787 @@
+Mobilität für Drittstaatsangehörige in Europa:
+Die „kleine Freizügigkeit“
+mit § 38a AufenthG
+DEUTSCHER PARITÄTISCHER WOHLFAHRTSVERBAND GESAMTVERBAND e. V. | www.paritaet.org
+Impressum
+Herausgeber:                                Autor:
+Der Paritätische Gesamtverband              Claudius Voigt, GGUA Münster
+Oranienburger Straße 13-14
+D-10178 Berlin                              Redaktion:
+                                            Natalia Bugaj-Wolfram, Der Paritätische Gesamtverband
+Telefon: +49 (0) 30/2 46 36-0
+Telefax: +49 (0) 30/2 46 36-110             Gestaltung:
+                                            Christine Maier, Der Paritätische Gesamtverband
+www.paritaet.org
+info@paritaet.org                           Titelbild:
+                                            © bluedesign – Adobe.Stock
+Verantwortlich im Sinne des Presserechts:
+Gwendolyn Stilling                          1. Auflage, Febuar 2023
+Vorwort
+Die Mobilität von Drittstaatsangehörigen inner-             In der vorliegenden Publikation sollen die Rege-
+halb der EU spielt in der Beratungspraxis der MBE           lungen hierzu systematisch dargestellt werden, um
+eine zunehmend wichtige Rolle, denn nicht nur               der Beratungspraxis eine Hilfestellung bieten zu kön-
+Unionsbürger*innen nutzen ihr Recht auf Freizügig-          nen. Neben den Voraussetzungen für die Erteilung
+keit innerhalb der EU. Auch Angehörige von Dritt-           des § 38a AufenthG in Deutschland werden unter an-
+staaten, die in einem anderen EU-Staat leben, ver-          derem die Erlaubnis zum Daueraufenthalt-EU in den
+lagern ihren Lebensmittelpunkt nach Deutschland.            anderen EU-Staaten, der Arbeitsmarktzugang und
+Gründe dafür sind u. a. schlechte Voraussetzungen           der Anspruch auf Sozialleistungen, aber auch die
+für Arbeit und Existenzgrundlage in dem jeweiligen          Möglichkeit der Aufenthaltsverfestigung für diesen
+EU-Staat oder bessere Perspektiven auf dem deut-            Personenkreis aufgegriffen.
+schen Arbeitsmarkt. Insbesondere auch Menschen,
+die in einem anderen Unionsstaat als Flüchtlinge            Wir danken Claudius Voigt, dem Autor dieser Arbeits-
+anerkannt oder den subsidiären Schutzstatus er-             hilfe, für die übersichtliche und praxisorientierte Dar-
+halten haben, suchen nach Wegen, langfristig nach           stellung der komplexen Rechtslage und hoffen, dass
+Deutschland überzusiedeln. Dies ist rechtlich aber          diese Arbeitshilfe Sie in Ihrer Beratungspraxis unter-
+nur unter eingeschränkten Bedingungen möglich.              stützen wird.
+
+Denn anders als für Unionsbürger*innen besteht für          Natalia Bugaj-Wolfram
+Drittstaatsangehörige mit einem Aufenthaltstitel in         Referentin für Migrationssozialarbeit
+anderen EU-Staaten zwar in den allermeisten Fällen          Der Paritätische Gesamtverband
+eine innereuropäische Reisefreiheit, jedoch keine
+unbeschränkte Freizügigkeit für eine dauerhafte Nie-
+derlassung innerhalb der EU.
+
+Eine relativ weitreichende Möglichkeit der langfri-
+stigen Mobilität in Europa besteht dann, wenn die
+Person über eine Erlaubnis zum Daueraufenthalt-EU
+in dem anderen Unionsstaat verfügt. In diesem Fall
+besteht unter bestimmten Bedingungen nämlich ein
+Rechtsanspruch auf Erteilung einer längerfristigen
+Aufenthaltserlaubnis in Deutschland. Die Rechts-
+grundlage ist der § 38a AufenthG. Die Vorausset-
+zungen für den § 38a AufenthG sind allerdings nicht
+leicht zu erfüllen: Neben der Erlaubnis zum Dauer-
+aufenthalt-EU in dem anderen EU-Staat muss in der
+Regel der Lebensunterhalt in Deutschland gesichert
+sein, und eine Arbeitserlaubnis wird nur mit Vorrang-
+prüfung erteilt.
+
+In der Beratungspraxis führt das häufig zu Schwie-
+rigkeiten bei der Beurteilung der aufenthaltsrecht-
+lichen Perspektive.
+
+
+
+
+                                                        1
+1. Was sind die gesetzlichen Grundlagen?
+Die Europäische Union hat durch die Richtlinie               Beispiel 1:
+2003/109/EG (Daueraufenthaltsrichtlinie), https://
+t1p.de/2792c zwei grundlegende Aspekte europa-               Ariana ist albanische Staatsangehörige und hat
+weit geregelt:                                               seit sieben Jahren in Italien gelebt und gearbeitet.
+                                                             Bisher hat sie eine nationale italienische Aufent-
+•   Es gibt einen Rechtsanspruch für Drittstaats-            haltserlaubnis für die Arbeit. Da sie bereits über
+    angehörige, in einem EU-Staat nach einem                 fünf Jahre in Italien lebt und ihr Lebensunterhalt
+    fünfjährigen rechtmäßigen Aufenthalt einen               gesichert ist, kann sie eine italienische Erlaubnis
+    langfristigen Aufenthaltstitel zu erhalten, wenn         zum Daueraufenthalt-EU beantragen. Diese heißt
+    zusätzlich bestimmte Voraussetzungen erfüllt             dort „soggiornante di lungo periodo – UE“. Sie er-
+    werden. Dieser heißt in Deutschland „Erlaubnis           möglicht es ihr, längerfristig in andere EU-Staaten
+    zum Daueraufenthalt-EU“ (§ 9a bis c AufenthG)            umzuziehen. Wenn sie z. B. in Deutschland eine
+    und ist der Niederlassungserlaubnis vergleichbar.        Arbeitsstelle finden würde, mit der ihr Lebensun-
+    In den anderen EU-Staaten heißt er genauso               terhalt gesichert wäre, hätte sie hier Anspruch auf
+    – in der entsprechenden Landessprache. Die               eine Aufenthaltserlaubnis nach § 38a AufenthG.
+    Erlaubnis zum Daueraufenthalt-EU gibt es nur             Dies gilt unabhängig davon, ob sie eine Qualifika-
+    für Drittstaatsangehörige. Sie ist nicht zu ver-         tion als Fachkraft hat oder nicht.
+    wechseln mit dem Daueraufenthaltsrecht für
+    Unionsbürger*innen, welches Staatsangehörige             Auch wenn sie keine Arbeitsstelle in Deutschland
+    der EU sowie ihre drittstaatsangehörigen Famili-         haben sollte, hat sie einen Anspruch auf die Auf-
+    enangehörigen nach einem fünfjährigen Aufent-            enthaltserlaubnis nach § 38a AufenthG, sofern ihr
+    halt erwerben können.                                    Lebensunterhalt gesichert ist. Das könnte zum Bei-
+                                                             spiel dann der Fall sein, wenn sie zu einer Freundin
+•   Für in einem EU-Staat lebende Drittstaatsan-             in Deutschland ziehen will, deren Einkommen für
+    gehörige, die in diesem Staat eine „Erlaubnis            beide ausreichen würde oder sie von Ersparnissen
+    zum Daueraufenthalt – EU“ besitzen, besteht              leben würde.
+    ein eingeschränktes Recht auf Freizügigkeit in
+    andere Unionsstaaten: Unter bestimmten Be-               Beispiel 2:
+    dingungen, die im Folgenden dargestellt wer-
+    den sollen, besteht die Möglichkeit, sich auch           Anour ist tunesischer Staatsangehöriger und ver-
+    in anderen EU-Staaten längerfristig niederzu-            heiratet mit Andrea, einer deutschen Staatsan-
+    lassen und dort auch zu arbeiten. Die Erlaubnis          gehörigen. Er lebt mit ihr seit über fünf Jahren in
+    zum Daueraufenthalt-EU aus einem anderen EU-             Deutschland zusammen und hat eine Niederlas-
+    Staat kann also gleichsam die „Eintrittskarte“ für       sungserlaubnis nach § 28 Abs. 2 AufenthG. Der
+    Deutschland sein. Soweit die Voraussetzungen             Lebensunterhalt ist durch seine Arbeitsstelle ge-
+    (insbesondere ein gesicherter Lebensunter-               sichert. Er kann zusätzlich zur Niederlassungser-
+    halt) erfüllt sind, hat die betreffende Person in        laubnis eine ebenfalls unbefristete Erlaubnis zum
+    Deutschland einen Rechtsanspruch auf Ertei-              Daueraufenthalt-EU gem. § 9a AufenthG beantra-
+    lung einer Aufenthaltserlaubnis nach § 38a               gen, die es für ihn leichter machen würde, auch in
+    AufenthG. Es ist dabei unerheblich, zu welchem           einen anderen EU-Staat zu umzuziehen. Er hat in
+    Zweck die Person sich in Deutschland aufhalten           den anderen EU-Staaten Anspruch auf Erteilung
+    will; sie kann dies für die Arbeit, das Studium          einer Aufenthaltserlaubnis, mit der er dort unter
+    oder auch aus jedem anderen Grund tun.                   bestimmten Bedingungen auch arbeiten könnte.
+
+
+
+
+                                                         2
+Die Daueraufenthaltsrichtlinie und damit die in die-       •   Personen, die sich zum Studium oder zur Be-
+ser Arbeitshilfe dargestellten Regelungen gelten               rufsausbildung aufhalten,
+in allen EU-Staaten mit Ausnahme von Irland und
+Dänemark. Auch Großbritannien hat die Richtlinie           •   Personen, die den vorübergehenden Schutz
+schon vor dem Brexit nicht angewandt. Das be-                  beantragt oder erhalten haben. Dies betrifft
+deutet, dass in den drei genannten Staaten weder               momentan Geflüchtete aus der Ukraine, für die
+die Rechtstellung eines langfristig Aufenthaltsbe-             der vorübergehende Schutz durch einen EU-
+rechtigten erworben werden kann, noch langfristig              Beschluss eingeführt worden ist.
+aufenthaltsberechtigte Drittstaatsangehörige aus
+anderen EU-Staaten in den drei genannten Ländern           •   Personen, die einen nationalen Schutzstatus
+auf dieser Grundlage ein nationales Aufenthalts-               aus humanitären Gründen erhalten oder bean-
+recht erhalten können.                                         tragt haben.
+
+Den Status als langfristig aufenthaltsberech-              •   Personen, die internationalen Schutz (Flüchtlings-
+tigte   Person   können       Drittstaatsangehörige            schutz oder subsidiärer Schutz) beantragt haben,
+erhalten, die seit fünf Jahren rechtmäßig in                   über deren Asylantrag aber noch nicht entschie-
+einem Unionsstaat leben und weitere Voraus-                    den wurde.
+setzungen erfüllen (z. B. gesicherter Lebensun-                Achtung: Demgegenüber sind Menschen,
+terhalt und Altersvorsorge). Ausgeschlossen                    die als Flüchtlinge anerkannt oder denen
+von diesem Status sind jedoch gem. Art. 3 Abs. 2               der subsidiäre Schutz zuerkannt wurde, aus-
+der Daueraufenthaltsrichtlinie folgende Gruppen:               drücklich nicht ausgeschlossen.. Dies ist in
+                                                               einer Änderung der Daueraufenthaltsrichtli-
+                                                               nie festgelegt worden (Richtlinie 2011/51/EU,
+                                                               https://t1p.de/yfbn1).
+
+                                                           •   Personen, die sich nur vorübergehend, z. B.
+                                                               als Au Pair, Saisonarbeiter*in oder entsandte
+                                                               Arbeitnehmer*in, in dem anderen EU-Staat auf-
+                                                               halten.
+
+
+
+
+                                                       3
+2. Welche Möglichkeiten bestehen mit einer
+    Erlaubnis zum Daueraufenthalt-EU für die
+    Weiterwanderung nach Deutschland?
+In der Beratungspraxis empfiehlt es sich, zunächst zu klären, ob die ratsuchende Person in einem anderen
+EU-Staat über den Status eines langfristig Aufenthaltsberechtigten verfügt (also eine Erlaubnis zum Dauer-
+aufenthalt-EU besitzt oder erwerben kann), da dies größere aufenthaltsrechtliche Spielräume in Deutschland
+entfaltet. Der Status einer langfristig aufenthaltsberechtigten Person ist stets gegeben, wenn auf dem gül-
+tigen Aufenthaltstitel in der jeweiligen Landessprache folgendes vermerkt ist:
+
+ bulgarisch            дългосрочно пребиваващ в ЕО, zusätzlich: Long-term resident – EC;
+                       Neue Titel: Long-term resident – EU
+ englisch              long-term resident – EC
+ estnisch              pikaajaline elanik – EÜ
+ finnisch              pitkään oleskelleen kolmannen maan kansalaisen EY- oleskelulupa oder
+                       P-EU 2003/109-EU
+ französisch           carte de résident longue durée – Communauté Européenne oder
+                       carte de résident longue durée – UE (Frankreich)
+                       résident de longue durée – UE (Luxemburg)
+                résident de longue durée – CE / UE (Belgien Wallonie)
+ griechisch     επί μακρόν διαμένων – ΕΚ; ggf. zusätzlich: LONG-TERM RESIDENT-EC
+ italienisch    soggiornante di lungo periodo – CE od. UE
+ kroatisch      osoba s dugotrajnim boravištem – EZ oder
+                osoba s dugotrajnim boravištem – EU
+ lettisch       pastvgi dzvojosa persona – ES oder pastvgais iedzvotjs – ES
+ litauisch      ilgalaikis gyventojas – EB
+ maltesisch     residenti gat-tul – KE oder resident fit-tul – UE
+ niederländisch EU – langdurig ingezetene (Niederlande, Belgien/Flandern)
+ polnisch       Pobyt rezydenta długoterminowego – UE
+ portugiesisch residênte CE de longa duração
+ rumänisch      rezident pe termen lung – CE
+ schwedisch     varaktigt bosatt inom EU oder
+                P-EG 2003/109/EG
+ slowakisch     dlhodobý pobyt – EU oder
+                OSOBA S DLHODOBÝM POBYTOM – EÚ
+ slowenisch     rezident za daljši as – ES oder
+                rezident za daljši as – EU
+ spanisch       Residente de larga duración – CE oder
+                de larga duración – UE Residencia
+ tschechisch    povolení k pobytu pro dlouhodob pobývajícího rezidenta – ES oder Trvalý pobyt/Perma-
+                nent residence 51 povolení k pobytu pro dlouhodob pobývacícího rezidenta - EU oder
+                Trvaly Pobyt/Permanent Residence 69 Rezident - ES (auch andere Zahlen möglich)
+ ungarisch      huzamos tartózkodási engedéllyel rendelkez – EK
+Quelle: Verfahrenshinweise der Ausländerbehörde Berlin zu § 38a AufenthG (https://t1p.de/i4cw)
+
+                                                                       4
+ Praxistipp: Beispiel einer italienischen
+ Erlaubnis zum Daueraufenthalt-EU:
+
+
+
+
+ (Bild: https://commons.wikimedia.org/wiki/File:Italian_ID1.jpg)
+
+
+
+Falls keine der oben genannten Formulierungen
+im Aufenthaltstitel vermerkt ist, kann in manchen
+Fällen dennoch der Status eines langfristig Aufent-
+haltsberechtigten bestehen oder erworben werden.
+Dies lässt sich gegebenenfalls mit der Botschaft des
+jeweiligen EU-Herkunftsstaats oder den jeweiligen
+Behörden im EU-Herkunftsstaat klären, die darüber
+eine schriftliche Bestätigung ausstellen können.
+
+
+
+
+                                                                   5
+3.          Dreimonatiger visumfreier Aufenthalt
+Zunächst darf jede*r Drittstaatsangehörige*r sich                Drittstaatsangehörige aus den übrigen EU-Staaten
+für drei Monate visumfrei in Deutschland aufhal-                 benötigen für eine Einreise nach Deutschland in der
+ten, wenn sie*er über einen Daueraufenthalt-EU aus               Regel nach wie vor ein Visum (möglich ist ein nati-
+einem anderen Schengen-Staat verfügt.                            onales deutsches Visum oder ein Schengen-Visum).
+                                                                 Dies gilt für Irland und Zypern sowie Bulgarien und
+    Praxistipp: Aus welchen Staaten ist die                     Rumänien, wo das Schengener Abkommen noch
+                Einreise visumfrei möglich?                      nicht vollständig angewandt wird. Dieses Visumer-
+                                                                 fordernis widerspricht jedoch offensichtlich Art. 15
+    Dies sind Belgien, Deutschland, Estland, Finnland,           Abs. 1 der Daueraufenthaltsrichtlinie.
+    Frankreich, Griechenland, Kroatien, Italien, Lettland,
+    Litauen, Luxemburg, Malta, Niederlande, Österrei-
+    ch, Polen, Portugal, Schweden, Slowakei, Slowe-
+    nien, Spanien, Tschechische Republik und Ungarn.
+
+    Es gibt noch weitere Schengen-Staaten, in denen
+    jedoch der Erwerb der Erlaubnis einer Daueraufent-
+    haltserlaubnis-EU nicht möglich ist.
+
+
+
+4.          Aufenthalt für mehr als drei Monate
+Wer als in einem anderen EU-Staat dauer-                         reise dauert, muss die Ausländerbehörde eine so
+aufenthaltsberechtigte*r Drittstaatsangehörige*r län-            genannte „Fiktionsbescheinigung“ gem. § 81 Abs. 3
+gerfristig in Deutschland bleiben will, muss innerhalb           Satz 1 AufenthG (für aus einem Schengen-Staat ein-
+der ersten drei Monate einen Antrag auf eine Aufent-             gereiste Personen) bzw. gem. § 81 Abs. 4 AufenthG
+haltserlaubnis nach § 38a AufenthG stellen. Für die              (für Personen aus Nicht-Schengen-Staaten, die mit
+Prüfung des Antrags verlangt die Ausländerbehörde                Visum eingereist sind) erteilen. Dies bedeutet, dass
+normalerweise folgende Dokumente:                                der Aufenthalt auch nach Ablauf der ersten drei Mo-
+                                                                 nate weiterhin als rechtmäßig gilt, bis die Ausländer-
+•     Nachweis des „Daueraufenthalts-EU“ aus dem
+                                                                 behörde über die Erteilung der Aufenthaltserlaubnis
+      anderen EU-Staat,
+                                                                 nach § 38a AufenthG entschieden hat.
+•     gültiges Reisedokument (Pass oder Passersatz),
+•     Nachweis über die vorhandene Lebensunter-                  In jedem Fall ist es möglich, die Aufenthaltserlaubnis
+      haltssicherung für sich und die Familienangehö-            nach § 38a AufenthG in Deutschland zu beantragen
+      rigen (z. B. aus Erwerbstätigkeit, Vermögen oder           – die manchmal verlangte Nachholung eines Visum-
+      Unterhalt durch andere Personen),                          verfahrens ist nicht erforderlich. Dies ergibt sich aus
+                                                                 § 39 Nr. 3 bzw. 6 der Aufenthaltsverordnung (Auf-
+•     Nachweis über ausreichenden Krankenversiche-               enthV). Hiernach kann eine Aufenthaltserlaubnis di-
+      rungsschutz (z. B. über die künftige Arbeitsstelle),       rekt in Deutschland erteilt werden, wenn die Person
+•     gegebenenfalls Nachweis über die beabsichtigte             sich nach dem Schengener Abkommen visumfrei in
+      Beschäftigung oder selbstständige Erwerbstätig-            Deutschland aufhalten darf, im Besitz eines Schengen-
+      keit,                                                      Visums ist oder einen von einem anderen Schengen-
+                                                                 Staat ausgestellten Aufenthaltstitel besitzt und auf die
+•     gegebenenfalls Nachweis über einen Ausbil-
+                                                                 Erteilung der Aufenthaltserlaubnis ein Rechtsanspruch
+      dungsplatz oder eine Studieneinschreibung.
+                                                                 besteht. Dieser Rechtsanspruch besteht grundsätzlich
+Falls die Prüfung bis zur Erteilung der Aufenthaltser-           bei der Aufenthaltserlaubnis nach § 38a, da diese erteilt
+laubnis länger als die ersten drei Monate nach Ein-              werden muss, wenn die Voraussetzungen erfüllt sind.
+                                                             6
+5.      Sicherung des Lebensunterhalts
+Für die Erteilung der Aufenthaltserlaubnis nach            darfsgemeinschaft zählen oder denen ein Unterhalts-
+§ 38a AufenthG gelten die Allgemeinen Erteilungs-          anspruch zusteht. Der Lebensunterhalt kann in den
+voraussetzungen des § 5 AufenthG. Hiernach ist es          meisten Fällen nur durch eine Beschäftigung gesichert
+insbesondere erforderlich, dass in der Regel der Le-       werden. Aber auch, wenn der Lebensunterhalt durch
+bensunterhalt gesichert ist und ein ausreichender          Verwandte oder Freund*innen gesichert werden kann,
+Krankenversicherungsschutz besteht – und zwar für          muss die Aufenthaltserlaubnis ausgestellt werden –
+die betreffende Person selbst wie auch für deren in        auch wenn die Person nicht arbeiten wird (vgl. Art. 14
+Deutschland lebende Familienangehörige, die zur Be-        Abs. 2 der Daueraufenthaltsrichtlinie).
+
+
+
+ Zum Hintergrund: Wie wird die Lebensunterhaltssicherung geprüft?
+
+ Die Voraussetzung der Lebensunterhaltssicherung ergibt sich neben § 5 Abs. 1 Nr. 1 AufenthG auch aus den
+ Regelungen des Art. 15 Abs. 2 Buchstaben a) und b) der Daueraufenthaltsrichtlinie. Da diese Bedingung
+ auf europäischem Recht basiert, sind auch die europarechtlichen Definitionen der Lebensunterhaltssiche-
+ rung heranzuziehen – und nicht die nationalen. Und das bedeutet: Der Lebensunterhalt kann in manchen
+ Fällen als gesichert gelten, obwohl ein ergänzender Anspruch auf Leistungen nach dem SGB II besteht.
+
+ Dies ergibt sich aus der Rechtsprechung des EuGH (Rechtssache „Chakroun“, C-578/08), https://t1p.de/
+ pcea0, die vom Bundesverwaltungsgericht am für Deutschland übernommen worden ist (BVerwG, Urteil
+ vom 20. November 2010, 1 C 20.09), https://t1p.de/lxsf3. Hiernach dürfen die Erwerbstätigenfreibeträge
+ gem. § 11b Abs. 3 SGB II, die das Jobcenter bei seiner Anspruchsprüfung vom Einkommen absetzt, auslän-
+ derrechtlich von der Ausländerbehörde rechnerisch nicht abgezogen werden. Auch der Grundfreibetrag
+ von 100 Euro gem. § 11b Abs. 2 SGB II darf bei der ausländerrechtlichen Einkommensprüfung rechnerisch
+ ganz oder teilweise nicht abgezogen werden, wenn nachgewiesen wird, dass die Aufwendungen, für die
+ der Grundfreibetrag vorgesehen ist, in dieser Höhe tatsächlich nicht entstehen – etwa, weil nur geringe
+ oder keine Fahrtkosten zur Arbeit anfallen und auch keine Arbeitskleidung angeschafft werden muss.
+
+ Die beiden genannten Entscheidungen beziehen sich zwar auf den Anwendungsbereich der Familiennach-
+ zugsrichtlinie (Art. 7 Abs. 1c) der Richtlinie 2003/86/EG)). Da hier aber dieselbe Formulierung verwendet
+ wird („feste und regelmäßige Einkünfte, die ohne Inanspruchnahme der Sozialhilfeleistungen (…) ausreichen“),
+ wie in Art. 15 Abs. 2a) der Daueraufenthaltsrichtlinie, müssen auch beim § 38a AufenthG entsprechend der
+ Daueraufenthaltsrichtlinie zwingend dieselben Kriterien angelegt werden (so sieht es auch ein Urteil des
+ Verwaltungsgerichts Aachen vom 23. April 2014; 8 K 1515/12; https://t1p.de/pwe9q).
+
+ Im Klartext bedeutet dies: Das Nettoeinkommen (und nicht das „bereinigte Einkommen“) muss minde-
+ stens so hoch sein, wie der Bedarf nach dem SGB II (Regelbedarf plus Warmmiete). Die Mehrbedarfe für
+ werdende Mütter, Menschen mit Behinderung und bei kostenaufwändiger Ernährung darf ebenfalls nicht
+ bei der Lebensunterhaltsberechnung berücksichtigt werden, da diese besondere und außergewöhnliche
+ Situationen abdecken, aber eben nicht den allgemeinen Bedarf.
+
+ Wichtig: Kinderzuschlag, Kindergeld, Elterngeld, Unterhaltsvorschuss, Arbeitslosengeld I, Kurz-
+ arbeiter*innengeld, Rente, BAföG gelten dabei als Einkommen (§ 2 Abs. 3 AufenthG).
+
+
+
+
+                                                       7
+ Beispiel:                                                                 Wenn Tayo beim Jobcenter jedoch einen Antrag
+                                                                           auf Leistungen nach dem SGB II stellen würde,
+ Tayo hat einen italienischen Aufenthaltstitel, in                         würde eine andere Berechnung durchgeführt. Das
+ dem steht: „soggiornante di lungo periodo – CE“.                          Jobcenter würde dem Bedarf von 1.002 Euro ein
+ Er ist alleinstehend und beantragt den § 38a Auf-                         deutlich geringeres anrechenbares („bereinigtes“)
+ enthG in Deutschland. Er ist alleinstehend und                            Einkommen gegenüberstellen:
+ zahlt für ein kleines Zimmer eine Warmmiete von
+ 500 Euro inkl. Heiz- und Nebenkosten. Er würde in                         Nettoeinkommen                     1.100 Euro
+ einem Job als Hilfsarbeiter bei einer outgesource-                        minus Grundfreibetrag              - 100 Euro
+ ten Firma des Hamburger Hafens, für die er auch                           minus 1. Stufe des                 - 180 Euro
+ eine Beschäftigungserlaubnis erhalten würde,                              Erwerbstätigenfreibetrags
+ 1.100 Euro netto (1.500 Euro brutto) verdienen. Er                        (20 Prozent des Bruttoeinkommens
+ hat keine Fahrtkosten, da er mit dem Fahrrad zur                          zwischen 100 und 1.000 Euro)
+ Arbeit fährt, und es fallen auch keine Kosten für                         minus 2. Stufe des                 - 20 Euro
+ Arbeitskleidung usw. an.                                                  Erwerbstätigenfreibetrags
+                                                                           (10 Prozent des Bruttoeinkommens
+ Sein fiktiver Bedarf nach dem SGB II würde betragen:                      zwischen 1.000 und 1.200 Euro)
+ Regelbedarf Stufe 1:			                             502 Euro              Anmerkung: Die Obergrenze für die
+ plus Warmmiete: 			                                 500 Euro              2. Stufe des Erwerbstätigenfreibe-
+ -------------------------------------------------------------------       trags würde sich von 1.200 auf max.
+ Gesamtbedarf:			1.002 Euro                                                1.500 Euro erhöhen, wenn ein min-
+                                                                           derjähriges Kind vorhanden wäre.
+                                                                           Ergibt das nach dem SGB II          = 800 Euro
+Nach den oben skizzierten Grundsätzen muss sein                            anrechenbare („bereinigte“)
+Lebensunterhalt als gesichert gelten, da sein Net-                         Einkommen
+toeinkommen diesen Bedarf decken könnte. Die
+Freibeträge bei Erwerbstätigkeit dürfen von der                            Nach der Berechnung des Jobcenters hätte Tayo
+Ausländerbehörde rechnerisch nicht von seinem                              einen ergänzenden Anspruch auf 202 Euro (Ge-
+Nettoeinkommen abgesetzt werden, und auch der                              samtbedarf minus bereinigtes Einkommen).
+Grundfreibetrag von 100 Euro darf nicht abgezogen
+werden, weil er nachweisen kann, dass ihm keine Ko-
+sten für die Ausübung der Arbeit entstehen. Er hätte
+einen Anspruch auf die Erteilung der Aufenthaltser-
+laubnis.
+
+
+
+
+                                                                       8
+ Praxistipp: Ab 1. Juli 2023 gelten deutlich                  Zum Hintergrund: Übersicht über die
+             höhere Freibeträge                                                  Regelbedarfsstufen
+                                                                                 ab 1.1.2023:
+ Durch die Einführung des Bürgergelds wird sich die
+ Berechnung der Freibeträge ab 1. Juli 2023 erheblich          Regelbe- Höhe           Für wen?
+ verändern. Der maximale Freibetrag bei Erwerbstätig-          darfsstufe
+ keit wird dann um bis zu 48 Euro höher liegen als bis-        1          502,-        Alleinstehende/
+ her. Für Personen, die unter 25 Jahre alt sind und eine                               Alleinerziehende
+ Ausbildung, ein Studium, eine berufsvorbereitende
+                                                               2            451,-      Volljährige Partner*innen
+ Bildungsmaßnahme, eine Einstiegsqualifizierung oder
+                                                                                       innerhalb einer Bedarfs-
+ einen Freiwilligendienst absolvieren, wird der nicht-
+                                                                                       gemeinschaft
+ anrechenbare Freibetrag sogar bei 520 Euro liegen.
+                                                               3            402,-      unter 25-jährige Kinder
+Manche Ausländerbehörden orientieren sich bei der                                      im Haushalt der Eltern
+Einkommensprüfung an den SGB-II-rechtlichen Re-                4            420,-      Jugendliche von
+gelungen und verlangen für einen gesicherten Le-                                       14 bis unter 18 Jahre
+bensunterhalt aufgrund der Freibetragsregelungen               5            348,-      Kinder von
+ein deutlich höheres Einkommen (s.o.). Dies ist nach                                   6 bis unter 14 Jahre
+unserer Auffassung falsch. Daher sollte die Auslän-
+                                                               6            318,-      Kinder 0 bis 5 Jahre
+derbehörde in diesem Fall auf die oben dargestellte
+Rechtsprechung, u. a. des EuGH und des Bundesver-
+waltungsgerichts, hingewiesen werden.
+
+
+
+                         6.        Zugang zur Beschäftigung
+Damit Tayo aus dem obigen Beispiel seinen Lebens-
+unterhalt sichern und somit in Deutschland die Auf-            Praxistipp: Zustimmung durch die
+enthaltserlaubnis nach § 38a erhalten kann, muss er                         Arbeitsagentur
+arbeiten. Hierfür benötigt er jedoch eine Beschäf-
+tigungserlaubnis von der Ausländerbehörde. Bei                 Die Entscheidung über die Zustimmung treffen
+§ 38a AufenthG wird diese für Beschäftigungen un-              spezielle Teams der Arbeitsagentur (ZAV-Teams).
+abhängig von der Qualifikation erteilt: Man muss               Diese haben ihren Sitz an zentralen Standorten und
+also, anders als bei der Fachkräfteeinwanderung,               sind über folgende Telefonnummer erreichbar:
+keinen anerkannten Berufsabschluss besitzen, und                0228 713 2000
+es muss sich nicht um qualifizierte Beschäftigungen
+handeln.                                                       Auf der Seite der Arbeitsagentur finden sich Infor-
+                                                               mationen zum Verfahren und auch die benötigten
+In der Regel unterliegen Personen, die in Deutsch-             Formulare:
+land eine Aufenthaltserlaubnis nach § 38a beantra-              https://t1p.de/d4myf
+gen, aber der Zustimmungspflicht durch die Arbeit-
+sagentur. Das heißt: Eine abhängige Beschäftigung
+darf nur aufgenommen werden, wenn eine Beschäf-
+tigungserlaubnis durch die Ausländerbehörde erteilt
+worden ist, und diese darf nur erteilt werden, wenn
+die Arbeitsagentur zugestimmt hat.
+
+                                                           9
+Im Rahmen des behördeninternen Zustimmungsver-
+fahrens führt die Arbeitsagentur in der Regel eine Ar-         Praxistipp: Zwei-Wochen-Frist für das
+beitsmarktprüfung durch. Das bedeutet: Die BA prüft                         Zustimmungsverfahren
+einerseits, ob für den konkret in Aussicht stehenden
+Job bevorrechtigte Arbeitnehmer*innen mit deut-                Für die Prüfung hat die BA nach Übermittlung der
+scher Staatsangehörigkeit, Unionsangehörige oder               Zustimmungsanfrage durch die Ausländerbehör-
+Drittstaatsangehörige mit einem rechtmäßigen Auf-              de nur 14 Tage Zeit. Sollte die BA innerhalb dieser
+enthalt zur Verfügung stehen. Das Ergebnis dieser              Zeit der Ausländerbehörde nicht mitgeteilt haben,
+Prüfung ist abhängig von der Lage auf dem regio-               dass noch Unterlagen fehlen, gilt die Zustimmung
+nalen Arbeitsmarkt und von der jeweiligen Branche              als erteilt – die Ausländerbehörde kann die Ar-
+und deren objektiv nachvollziehbaren Erfordernis-              beitserlaubnis ausstellen. Diese Regelung nennt
+sen an die Qualifikationen des entsprechenden Be-              sich „Zustimmungsfiktion“ und ist in § 36 Abs. 2
+werbers. Dieser Schritt wird als „Vorrangprüfung“              der Beschäftigungsverordnung normiert.
+bezeichnet.
+
+Andererseits prüft die BA in einem zweiten Schritt            Für Tätigkeiten als Leiharbeitnehmer*in darf keine
+die Arbeitsbedingungen für die in Aussicht stehende           Zustimmung erteilt werden. Dies ist in § 40 Abs. 1
+Tätigkeit: z. B. ob ein allgemeiner oder branchen-            Nr. 2 AufenthG geregelt.
+spezifischer Mindestlohn eingehalten wird, ob bei
+tarifgebundenen Betrieben nach Tarif bezahlt und              Eine einmal erteilte Arbeitserlaubnis für eine kon-
+ansonsten zumindest der orts- und branchenübliche             krete Beschäftigung darf für längstens ein Jahr nur
+Lohn beachtet wird. Dieser Schritt wird als „Beschäf-         auf diese Tätigkeit beschränkt werden. Das heißt:
+tigungsbedingungsprüfung“ bezeichnet.                         Spätestens nach einem Jahr besteht die Berechti-
+                                                              gung zur Ausübung jeder Erwerbstätigkeit; für die
+Nur wenn beide Prüfungen positiv ausgehen, erteilt            Aufnahme eines anderen Jobs benötigt man dann
+die BA gegenüber der Ausländerbehörde ihre Zu-                keine neue Arbeitserlaubnis. Dies muss die Auslän-
+stimmung zur Erteilung einer Arbeitserlaubnis.                derbehörde im Aufenthaltstitel vermerken.
+
+
+
+
+                                                         10
+Praxistipp: Zustimmung der Arbeitsagentur entfällt für bestimmte Tätigkeiten
+
+Es gibt einer Reihe von Ausnahmen, in denen kei-             ¼ Personen, die ein Freiwilliges Soziales Jahr
+ne Arbeitsmarktprüfung durchgeführt wird – die                 oder einen Bundesfreiwilligendienst in
+Zustimmung also entfällt. Eine Beschäftigungser-               Deutschland leisten
+laubnis der Ausländerbehörde ist allerdings den-
+noch erforderlich. Gerade diese Ausnahmen sind                  Für die Absolvierung eines gesetzlich geregel-
+für die Beratungspraxis sehr wichtig, da diese es               ten Freiwilligendienstes (Freiwilliges Soziales
+in manchen Fällen ermöglichen, die Vorausset-                   Jahr bzw. Bundesfreiwilligendienst) ist keine
+zungen für die Erteilung der Aufenthaltserlaubnis               Zustimmung durch die BA erforderlich (§ 14
+zu erfüllen:                                                    Abs. 1 Nr. 1 BeschV). Allerdings ist zu beachten,
+                                                                dass nur dann für einen Freiwilligendienst die
+¼ Personen, die eine betriebliche Berufsausbil-                 Aufenthaltserlaubnis nach § 38a AufenthG er-
+  dung oder eine betriebliche Weiterbildung                     teilt wird, wenn der Lebensunterhalt gesichert
+  aufnehmen                                                     ist. Dies wird nur zu erfüllen sein, wenn wäh-
+                                                                rend des Freiwilligendienstes eine kostenlose
+   Hierunter sind nicht nur qualifizierte, min-                 Unterkunft vorhanden ist.
+   destens zweijährige Berufsausbildungen zu
+   verstehen, sondern etwa auch Ausbildungen                 ¼ Nebentätigkeiten neben einem Studium oder
+   zur Alten- oder Krankenpflegehelfer*in, die                 einer schulischen Berufsausbildung
+   nur ein Jahr dauern. In diesen Fällen ist für die
+   Aufnahme der Berufsaus- oder -weiterbildung,                 Personen, die sich mit § 38a AufenthG zum
+   die als Beschäftigungsverhältnis gilt, keine                 Zwecke eines Studiums in Deutschland auf-
+   Zustimmung durch die BA erforderlich (§ 38a                  halten, haben per Gesetz die Berechtigung zu
+   Abs. 3 Satz 4 AufenthG).                                     jeder Beschäftigung von bis zu 120 vollen oder
+                                                                240 halben Tagen pro Jahr. Zudem besteht au-
+   Für Personen, die eine qualifizierte (minde-                 tomatisch die Erlaubnis zur Ausübung studen-
+   stens zweijährige) Berufsausbildung absol-                   tischer, unibezogener Nebentätigkeiten (z. B.
+   vieren, besteht zudem immer die Möglichkeit,                 als wissenschaftliche Mitarbeiter*innen oder
+   zusätzlich bis zu zehn Stunden in der Woche                  Tutor*innen) oder für studienbezogene Prak-
+   jede beliebige Nebentätigkeit auszuüben. Die-                tika. Diese Tätigkeiten werden auch nicht auf
+   ser Anspruch besteht per Gesetz, das heißt,                  die 120 Tagesgrenze angerechnet (§ 16b Abs.
+   es ist weder eine zusätzliche Arbeitserlaubnis               3 AufenthG).
+   durch die Ausländerbehörde, noch eine Prü-
+   fung durch die Arbeitsagentur erforderlich                   Personen, die sich mit § 38a AufenthG zum Zwe-
+   (§ 38a Abs. 3 S. 3 u. 4 i. V. m. § 16a Abs. 3 Auf-           cke einer schulischen qualifizierten Berufsaus-
+   enthG).                                                      bildung in Deutschland aufhalten, haben per
+                                                                Gesetz die Berechtigung zu jeder (Neben-)Be-
+                                                                schäftigung von maximal zehn Wochenstunden
+                                                                (§ 16a Abs. 3 AufenthG).
+
+
+
+
+                                                        11
+7. Selbstständige Erwerbstätigkeit
+    und Freiberuflichkeit
+Für die Ausübung einer selbstständigen Tätigkeit ist         Für Personen, die einen deutschen Hochschulab-
+keine Zustimmung durch die BA erforderlich. Den-             schluss besitzen und ein Gewerbe in einem Bereich
+noch unterliegt die Berechtigung zur Selbststän-             eröffnen möchten, das mit diesem Hochschulab-
+digkeit bestimmten Bedingungen, die durch die                schluss in Verbindung steht, gelten die oben genann-
+Ausländerbehörde geprüft werden und sich an den              ten Bedingungen (Nr. 1 bis 3) nicht (§ 21 Abs. 2a Auf-
+Regelungen des § 21 AufenthG orientieren.                    enthG).
+
+Es besteht einerseits die Möglichkeit einer selbst-          Für Staatsangehörige bestimmter Staaten gelten die
+ständigen Tätigkeit im Rahmen eines Gewerbes.                Bedingungen (Nr. 1 bis 3) ebenfalls nicht. Dies gilt
+Hierfür ist es nach den Vorgaben des § 21 Abs. 1             für folgende Staaten, mit denen völkerrechtliche Ab-
+AufenthG grundsätzlich erforderlich, dass an der ge-         kommen geschlossen worden sind: Dominikanische
+planten Tätigkeit                                            Republik, Indonesien, Iran, Japan, Philippinen, Sri
+                                                             Lanka, Türkei und USA (§ 21 Abs. 3 AufenthG).
+1. ein wirtschaftliches Interesse oder ein regionales
+   Bedürfnis besteht,                                        Andererseits besteht die Möglichkeit einer frei-
+                                                             beruflichen Tätigkeit. Unter freiberuflicher Tä-
+2. die Tätigkeit positive Auswirkungen auf die Wirt-         tigkeit sind diejenigen Tätigkeiten zu verstehen,
+   schaft erwarten lässt und                                 die in § 18 Abs. 1 Nr. 1 Satz 2 des Einkommen-
+                                                             steuergesetzes aufgeführt sind. Hierzu zählen
+3. die Finanzierung der Umsetzung durch Eigenka-             etwa freie Künstler*innen, Sprachlehrer*innen,
+   pital oder durch eine Kreditzusage gesichert ist.         Architekt*innen, Dolmetscher*innen usw. Auch für
+                                                             die Tätigkeit als Freiberufler*in sollen ein Finanzie-
+Für eine Prüfung dieser Voraussetzungen sollten der          rungsplan und ein Konzept über die Tätigkeit sowie
+Ausländerbehörde Dokumente wie ein Finanzie-                 geeignete Nachweise über berufliche Erfahrungen
+rungsplan, ein Firmenprofil und ein Lebenslauf vor-          vorgelegt werden. Allerdings müssen nicht die oben
+gelegt werden. Bei der Beurteilung muss die Auslän-          genannten Voraussetzungen (wirtschaftliches Inte-
+derbehörde die IHK oder die Handwerkskammer, die             resse, positive Auswirkungen auf die Wirtschaft) er-
+Gewerbebehörden und die für die Berufszulassung              füllt werden (§ 21 Abs. 5 AufenthG).
+zuständigen Behörden beteiligen. Kriterien der Be-
+urteilung können unter anderem sein: die Tragfähig-          Nach spätestens einem Jahr Besitz der Aufenthalts-
+keit der Geschäftsidee, unternehmerische Erfahrung,          erlaubnis nach § 38a berechtigt diese auch zu jeder
+Höhe des Kapitaleinsatzes und Schaffung von Ar-              unselbstständigen Beschäftigung. Dies ergibt sich
+beitsplätzen.                                                zwar nicht aus dem Wortlaut des § 38a AufenthG,
+                                                             aber unmittelbar aus der Daueraufenthaltsrichtlinie
+                                                             (Art. 21 Abs. 2 Satz 2).
+
+
+
+
+                                                        12
+8.       Zugang zu sozialen Leistungen
+Bis zur Erteilung der Aufenthaltserlaubnis                       haft nicht erwerbsfähig sind oder die Altersgrenze
+nach § 38a AufenthG                                              überschritten haben, nach dem SGB XII). Die Aus-
+                                                                 schlüsse des § 7 Abs. 1 Satz 2 SGB II gelten für sie
+In den ersten drei Monaten, bevor die Aufenthaltser-             nicht, da sie zum Zeitpunkt der Erteilung der Aufent-
+laubnis erteilt worden ist, besteht kein Anspruch auf re-        haltserlaubnis bereits seit drei Monaten in Deutsch-
+guläre Sozialhilfeleistungen nach dem SGB II oder SGB            land leben, ein Aufenthaltsrecht nicht allein zum
+XII. Allerdings kann ein Anspruch auf „Überbrückungs-            Zweck der Arbeitsuche besitzen und auch nicht zum
+leistungen“ nach § 23 Abs. 3 Satz 3 SGB XII bestehen.            Personenkreis des AsylbLG gehören.
+
+Nach Ablauf der ersten drei Monate besteht, wenn                 Das Problem ist allerdings: Für die Erteilung und
+die Aufenthaltserlaubnis nach § 38a AufenthG be-                 Verlängerung der Aufenthaltserlaubnis nach § 38a
+reits beantragt, aber noch nicht ausgestellt worden              AufenthG muss – wie oben bereits beschrieben – in
+ist, Anspruch auf Ausstellung einer Fiktionsbescheini-           der Regel der Lebensunterhalt gesichert sein. Somit
+gung. Hiermit können Leistungen zur Sicherung des                kann der Bezug von Leistungen nach dem SGB II zu
+Lebensunterhalts nach dem SGB XII bezogen werden.                Schwierigkeiten mit der Ausländerbehörde führen.
+Ein Anspruch auf Leistungen nach dem SGB II besteht              Das gilt allerdings nicht für den ergänzenden Lei-
+hingegen wohl nicht, weil noch keine Arbeitserlaub-              stungsbezug, wenn das tatsächliche Netto-Einkom-
+nis erteilt worden ist, da in diesem Fall keine auslän-          men zwar ausreichend hoch ist, um den Bedarf (Re-
+derrechtliche Erwerbsfähigkeit gegeben ist.                      gelsatz plus Warmmiete) zu decken, aber dennoch
+                                                                 aufgrund der Freibetragsregelungen noch ein ergän-
+                                                                 zender Anspruch besteht.
+Nach Erteilung der Aufenthaltserlaubnis
+nach § 38a AufenthG                                              Auch besondere Leistungen der Sozialhilfe nach
+                                                                 dem SGB XII (z. B. Eingliederungshilfe, Hilfe zur Pfle-
+Nach Art. 21 Abs. 1 i. V. m. Art. 11 der Daueraufent-            ge, Hilfen zur Überwindung besonderer sozialer
+haltsrichtlinie genießen Personen mit Daueraufent-               Schwierigkeiten, Hilfe in anderen Lebenslagen u. a.)
+halt-EU, die in einem zweiten Mitgliedsstaat einen               können bezogen werden, ohne dass dies von der
+entsprechenden Aufenthaltstitel erhalten, die glei-              Ausländerbehörde negativ berücksichtigt werden
+che Behandlung wie die eigenen Staatsangehö-                     dürfte, da sie nicht zum normalen Lebensunterhalts-
+rigen. Dies gilt unter anderem für die Gebiete des               bedarf zählen.
+Arbeitsmarktzugangs (mit den oben beschriebenen
+Einschränkungen), Bildung und Ausbildungsförde-
+rung, Soziale Sicherheit und Sozialhilfe.                        Kindergeld, Kinderzuschlag, Unterhalts-
+                                                                 vorschuss und Elterngeld
+Für Deutschland heißt das: Personen, denen eine Auf-
+enthaltserlaubnis nach § 38a AufenthG erteilt worden             Auf Kindergeld besteht nach § 62 Abs. 2 Nr. 2 des
+ist, haben Zugang zu (nahezu) sämtlichen sozialen                Einkommensteuergesetzes ein Anspruch, wenn die
+Leistungen. Im Folgenden soll ein Überblick gege-                Aufenthaltserlaubnis zur Ausübung einer Erwerbstä-
+ben werden, welche sozialen Leistungen beansprucht               tigkeit berechtigt oder berechtigt hat. Diese Bedin-
+werden können und welche davon unter Umständen                   gung gilt für Kinderzuschlag, Unterhaltsvorschuss
+das Aufenthaltsrecht gefährden könnten.                          und Elterngeld ebenfalls. Dies ist bei Personen mit ei-
+                                                                 ner Aufenthaltserlaubnis nach § 38a AufenthG in aller
+                                                                 Regel der Fall, da auch die Erlaubnis für eine konkrete
+SGB II bzw. SGB XII                                              Beschäftigung oder für eine selbstständige Tätigkeit
+                                                                 hierfür ausreicht. Auch Studierende und Auszubilden-
+Für Personen mit einer Aufenthaltserlaubnis nach                 de haben danach einen Anspruch auf Kindergeld, da
+§ 38a besteht dem Grunde nach ein Anspruch auf                   die Rechtsgrundlage stets § 38a AufenthG ist, auch
+Leistungen nach dem SGB II (oder, wenn sie dauer-                wenn diese in Verbindung mit § 16a oder b AufenthG
+
+                                                            13
+erteilt worden sein sollte. Auch für Kinder, die nicht in        ge der Lebensunterhaltssicherung im europarecht-
+Deutschland leben, sondern sich noch in einem ande-              lichen Sinne nicht mehr haltbar: Zumindest, wenn
+ren EU-Staat aufhalten, kann gem. § 63 Abs. 1 Satz 3             das reine Nettoeinkommen den Bedarf (Regelbedarf
+EStG Kindergeld bezogen werden.                                  des SGB II plus möglicher Mehrbedarf für Alleiner-
+                                                                 ziehende plus Warmmiete) decken kann, darf der
+Das Kindergeld ist eine unschädliche Leistung, die               zusätzliche und darüber hinaus gehende Bezug von
+ausländerrechtlich als Einkommen angerechnet ist.                Wohngeld nicht als „schädlich“ betrachtet werden
+Das Kindergeld wird zum 1. Januar 2023 auf 250 Euro              (so auch OVG Niedersachsen, 8. Senat, Beschluss
+für die ersten drei Kinder erhöht worden.                        vom 20.03.2012, 8 LC 277/10, https://t1p.de/hioiw).
+
+Auf Kinderzuschlag besteht für Personen mit § 38a
+AufenthG gem. § 6a des Bundeskindergeldgesetzes                  Integrationskurs
+ein Anspruch. Der Kinderzuschlag ist ebenfalls eine
+ausländerrechtlich unschädliche Sozialleistung, die              Es besteht ein Anspruch auf Teilnahme an einem In-
+als Einkommen berücksichtigt wird. Der Kinderzu-                 tegrationskurs gem. § 44 Abs. 1 Nr. 1 d) AufenthG,
+schlag ist zum 1. Januar 2023 auf bis zu 250 Euro pro            unter Umständen besteht auch die Pflicht gem. § 44a
+Kind erhöht worden. Der Kinderzuschlag kann somit                Abs. 1 AufenthG, falls die Ausländerbehörde oder
+zusammen mit dem Kindergeld in vielen Fällen dazu                das Jobcenter eine Verpflichtung aussprechen. In
+beitragen, den Lebensunterhalt einer Familie als ge-             diesem Fall kann die Ausländerbehörde die Verlän-
+sichert geltend zu lassen, auch wenn das Erwerbsein-             gerung der Aufenthaltserlaubnis im Rahmen einer
+kommen nicht besonders hoch ist.                                 Einzelfallentscheidung ablehnen, wenn keine „ord-
+                                                                 nungsgemäße Teilnahme“ stattgefunden hat, es sei
+Auf Unterhaltsvorschuss besteht gem. § 1 Abs. 2a                 denn, die Integration in das gesellschaftliche und so-
+Nr. 2 des Unterhaltsvorschussgesetzes ein Anspruch.              ziale Leben ist anderweitig erfolgt. Eine erfolgreiche
+Der Unterhaltsvorschuss ist ebenfalls eine unschäd-              Teilnahme darf hingegen nicht verlangt werden.
+liche Sozialleistung, die wie Einkommen berücksich-
+tigt wird.                                                       Von der Verpflichtung zur Teilnahme am Orientie-
+                                                                 rungskurs sind Personen mit Aufenthaltserlaubnis
+Auf Elterngeld besteht gem. § 1 Abs. 7 Nr. 2 des                 nach § 38a ausgenommen, wenn sie bereits in dem
+Bundeselterngeldgesetzes ein Anspruch. Das Eltern-               ursprünglichen EU-Mitgliedstaat zur Erlangung ihrer
+geld ist eine unschädliche Sozialleistung.                       Rechtsstellung als langfristig Aufenthaltsberechtigte
+                                                                 an Integrationsmaßnahmen teilgenommen haben.
+
+Wohngeld
+                                                                 Ausbildungsförderung
+Personen mit einer Aufenthaltserlaubnis nach § 38a               (BAföG und Berufsausbildungsbeihilfe)
+AufenthG haben einen Anspruch auf Wohngeld
+gem. § 3 Abs. 5 Nr. 3 des Wohngeldgesetzes. Hier-                Auf Berufsausbildungsbeihilfe nach dem SGB III
+nach besteht grundsätzlich Anspruch auf Wohngeld                 besteht unabhängig vom Aufenthaltsstatus ein An-
+mit jedem Aufenthaltstitel.                                      spruch.
+
+Nach den Allgemeinen Verwaltungsvorschriften                     Der Zugang sowohl zu BAföG ist in § 8 BAföG gere-
+gilt der Bezug von Wohngeld als ausländerrechtlich               gelt. Hiernach besteht für Personen mit einer Auf-
+„schädlich“, das heißt: Der Lebensunterhalt gilt damit           enthaltserlaubnis nach § 38a kein unmittelbarer An-
+als nicht gesichert.                                             spruch auf BAföG.
+
+Diese Auffassung ist nach der Rechtsprechung des                 Ein Anspruch besteht erst dann, wenn
+EuGH und des Bundesverwaltungsgerichts zur Fra-
+                                                            14
+¼ die Person selbst bereits mindestens fünf Jahre in              Krankenversicherung
+  Deutschland gelebt hat und zeitweilig erwerbstä-
+  tig gewesen ist oder                                            Normalerweise wird für Personen mit einer Aufent-
+                                                                  haltserlaubnis nach § 38a AufenthG durch die Er-
+¼ ein Elternteil der Person innerhalb der letzten                 werbstätigkeit eine Krankenversicherungspflicht im
+  sechs Jahre mindestens drei Jahre in Deutschland                regulären System des SGB V entstehen. Für Personen,
+  gelebt hat und davon mindestens sechs Monate                    die nicht erwerbstätig sind, ist in der Regel die freiwil-
+  erwerbstätig war, soweit er unverschuldet an einer              lige Mitgliedschaft in der Gesetzlichen Krankenversi-
+  längeren Erwerbstätigkeit gehindert war. Für den                cherung möglich, da die Vorversicherungszeiten in
+  Bereich der Berufsausbildungsbeihilfe können                    einem anderen EU-Staat angerechnet werden.
+  auch Kindererziehungszeiten als Zeit der Erwerbs-
+  tätigkeit angerechnet werden. (§ 8 Abs. 3 BAföG)                Solange noch keine Erwerbstätigkeit ausgeübt wird
+                                                                  (etwa in den ersten drei Monaten), gilt:
+Darüber hinaus besteht ein Anspruch für folgende
+Gruppen:                                                          Falls eine Absicherung im staatlichen Gesundheitssy-
+                                                                  stem des anderen EU-Staats besteht, sind die betrof-
+¼ Personen, die als Ehegatten oder Kinder einer                   fenen Personen auch in Deutschland im Krankheitsfall
+  Person mit § 38a selbst eine Aufenthaltserlaubnis               abgesichert. Normalerweise erfolgt dies über die EHIC
+  nach § 30 oder 32 bis 34 AufenthG besitzen und                  (European Health Insurance Card), die auf der Rücksei-
+  sich seit mindestens 15 Monaten in Deutsch-                     te der Versicherungskarte abgedruckt ist und auch für
+  land aufhalten (§ 8 Abs. 2 Nr. 2 BAföG)                         Drittstaatsangehörige innerhalb der EU gilt. Es ist im
+                                                                  Notfall auch möglich, die Mitgliedschaft im Gesund-
+¼ Personen, die als Flüchtling nach der Genfer                    heitssystems des anderen EU-Staats über eine Provi-
+  Flüchtlingskonvention (zu erkennen am Rei-                      sorische Ersatzbescheinigung (PEB) nachzuweisen.
+  seausweis für Flüchtlinge) in einem anderen
+  EU-Staat anerkannt sind, haben unabhängig                       Bei Krankheit besteht in Deutschland dann Anspruch
+  von den oben genannten Einschränkung sofort                     auf Behandlung und Kostenübernahme durch eine
+  einen eigenen Anspruch auf BAföG. Unter diese                   frei gewählte gesetzliche Krankenkasse, die sich die
+  Regelung können also sowohl Personen mit §                      Kosten aus dem anderen EU-Staat erstatten lässt.
+  38a als auch deren Ehegatten mit einer famili-                  Der Umfang des Behandlungsanspruchs hängt von
+  ären Aufenthaltserlaubnis fallen. (§ 8 Abs. 1 Nr. 6             der geplanten Dauer des Aufenthalts in Deutschland
+  BAföG bzw. § 59 Abs. 1 Nr. 6 SGB III)                           ab. Er geht über eine reine Notfallversorgung hinaus
+                                                                  und umfasst diejenigen Leistungen, die erforderlich
+Die Regelungen zur Ausbildungsförderung von Per-                  sind, um nicht vorzeitig in den anderen EU-Staat zu-
+sonen mit § 38a dürften in dieser Form mit EU-Recht               rückkehren zu müssen. Auch die Kosten für Entbin-
+nicht vereinbar sein. Denn der Gleichbehandlungs-                 dung können dazu gehören.
+grundsatz der Daueraufenthaltsrichtlinie für Dauer-
+aufenthaltsberechtigte im anderen EU-Staat gilt ge-
+mäß Art. 21 Abs. 1 i. V. m. Art. 11 Abs. 1 b) RL 2003/109/
+EG ausdrücklich für Ausbildungsförderung:
+
+„Langfristig Aufenthaltsberechtigte werden auf fol-
+genden Rechtsgebieten wie eigene Staatsangehörige
+behandelt: (…) allgemeine und berufliche Bildung ein-
+schließlich Stipendien und Ausbildungsbeihilfen ge-
+mäß dem nationalen Recht; (…).“
+
+Dies ist in Deutschland offensichtlich nicht umgesetzt.
+
+                                                             15
+9.       Familienzusammenführung
+Für den Familiennachzug zu Personen mit einer Auf-             Ein Visum ist für die Einreise zum Zweck des Fami-
+enthaltserlaubnis nach § 38a AufenthG gelten er-               liennachzugs in diesem Fall nicht erforderlich (Art.
+leichterte Regelungen:                                         16 Abs. 3 i. V. m. Art. 15 Abs. 1 der Daueraufenthalts-
+                                                               richtlinie). Allerdings ist in der Regel der gesicherte
+Wenn die Ehe bereits im ersten EU-Mitgliedsstaat               Lebensunterhalt Voraussetzung.
+bestanden hat, haben Ehepartner*innen einen An-
+spruch auf Ehegatt*innennachzug gem. § 30 Abs. 1               Falls die Familie noch nicht im anderen EU-Mit-
+Nr. 3f ) AufenthG. In diesem Fall gilt weder das Min-          gliedsstaat bestanden hatte, richtet sich der Fami-
+destalter von 18 Jahren, noch Spracherfordernisse.             liennachzug nach den „normalen“ Regelungen des
+Minderjährige ledige Kinder und – über das Aufent-             § 30 bzw. 32 AufenthG, so dass bei Ehegatt*innen
+haltsgesetz hinaus – auch Stiefkinder (Kinder der*des          Sprachkenntnisse vorausgesetzt werden. Auch ein
+Ehepartner*in) haben einen Anspruch auf Familien-              Visum ist dann erforderlich.
+nachzug gem. § 32 Abs. 1 Nr. 4 AufenthG. Dies ergibt
+sich aus Art. 16 Abs. 1 bzw. 4 der Daueraufenthalts-
+richtlinie i. V. m. Art. 4 Abs. 1 der Familiennachzugs-
+richtlinie, RL 2003/86/EG, https://t1p.de/fkasc).
+
+
+
+10. Langfristiges Aufenthaltsrecht
+     nach fünf Jahren
+Wenn die Person fünf Jahre mit einer Aufenthalts-              ¼ Es müssen normalerweise ausreichende Kennt-
+erlaubnis nach § 38a in Deutschland gelebt hat, er-              nisse der deutschen Sprache (B 1) und Grund-
+füllt sie die Voraussetzungen für das Recht auf Dau-             kenntnisse der Rechts- und Gesellschaftsord-
+eraufenthalt für Deutschland. Sie sollte dann eine               nung vorliegen. Ausnahmen gelten für Personen,
+Niederlassungserlaubnis oder eine „Erlaubnis zum                 die dies wegen einer körperlichen, geistigen
+Daueraufenthalt-EU“ gem. § 9a bis c AufenthG bei                 oder seelischen Krankheit oder Behinderung
+der Ausländerbehörde beantragen. Dabei muss sie                  nicht erfüllen können.
+sich nicht zwischen der „normalen“ Niederlassungs-
+erlaubnis und der Erlaubnis zum Daueraufenthalt-EU             ¼ Es dürfen keine Gründe der Öffentlichen Sicher-
+entscheiden, sondern beide Aufenthaltstitel müssen               heit oder Ordnung entgegenstehen.
+gegebenenfalls auch nebeneinander erteilt werden.
+                                                               ¼ Es muss ausreichender Wohnraum vorhanden
+¼ Bundesverwaltungsgericht, Urteil vom 19. März                  sein. Hierfür genügen für Personen über sechs
+  2013 – 1 C 12.12; https://t1p.de/4ym1z                         Jahre zwölf Quadratmeter und für Kinder unter
+                                                                 sechs Jahre zehn Quadratmeter Wohnfläche.
+Für die Erlaubnis zum Daueraufenthalt-EU sind als
+weitere Voraussetzungen zu erfüllen:                           Es ist wichtig, die Erlaubnis zum Daueraufenthalt-EU
+                                                               und / oder eine Niederlassungserlaubnis rechtzeitig
+¼ Der Lebensunterhalt muss für die Person selbst               nach der fünfjährigen Aufenthaltszeit in Deutschland
+  und ihre Familienangehörigen gesichert sein.                 zu beantragen, da normalerweise nach einer unun-
+  Dazu zählt auch eine angemessene gesetzliche                 terbrochenen sechsjährigen Abwesenheit in dem ur-
+  oder private Altersvorsorge.                                 sprünglichen EU-Staat der Daueraufenthalt dort er-
+                                                               lischt (Art. 9 der Daueraufenthaltsrichtlinie; § 51 Abs.
+¼ Es muss ausreichender Kranken- und Pflegeversi-              9 AufenthG). Achtung: Wenn sich die Person nicht in
+  cherungsschutz bestehen.                                     einem anderen Unionsstaat, sondern außerhalb der
+                                                          16
+                                                             Auswirkungen auf die Praxis
+EU aufhält, erlischt der Daueraufenthalt nicht erst          Die Regelungen zur innereuropäischen Mobilität für
+nach sechs Jahren, sondern in der Regel schon nach           langfristig aufenthaltsberechtigte Drittstaatsange-
+zwölf Monaten ununterbrochener Abwesenheit.                  hörige können nicht selten Aufenthaltsperspektiven
+                                                             für Menschen in Deutschland schaffen, die zuvor in
+Der Verlust des Daueraufenthaltsrechts in einem an-          einem anderen EU-Mitgliedsstaat gelebt haben – sei
+deren Mitgliedsstaats hat zur Folge, dass dann auch          es für die Arbeit oder als anerkannte Schutzsuchen-
+die Aufenthaltserlaubnis nach § 38a in Deutschland           de. Allerdings sind die Voraussetzungen hoch und
+widerrufen werden soll und nicht verlängert werden           werden der sozialen und wirtschaftlichen Realität
+kann (§ 52 Abs. 6 AufenthG). Die Frage, ob diese Re-         oftmals nicht gerecht. Eine zentrale Schwierigkeit
+gelung mit Unionsrecht zu vereinbaren ist, liegt ge-         stellt die Voraussetzung einer durchgehenden Siche-
+genwärtig beim Europäischen Gerichtshof zur Prü-             rung des Lebensunterhalts dar, die nicht nur über
+fung vor (EuGH, C-129/22).                                   Jahre hinweg für den Erwerb des Daueraufenthalts-
+                                                             rechts in dem ursprünglichen EU-Land erfüllt gewe-
+                                                             sen sein muss, sondern auch für den Umzug nach
+ Beispiel:                                                   Deutschland verlangt wird.
+
+ Baya ist georgische Staatsangehörige und hat eine           Insbesondere für Menschen mit niedriger formaler
+ Erlaubnis zum Daueraufenthalt in Schweden. In               Qualifikation oder geringen Deutschkenntnissen
+ ihrem schwedischen Aufenthaltstitel steht „varak-           ist diese Bedingung oftmals – jedenfalls zeitweilig
+ tigt bosatt inom EU“. Sie lebt und arbeitet nun seit        – nicht zu erfüllen. Besonders gravierend ist, dass
+ etwas mehr als fünf Jahren in Deutschland und               es hierfür auch nicht etwa eine „Schutzklausel“ wie
+ besitzt eine Aufenthaltserlaubnis nach § 38a Auf-           für Unionsbürger*innen gibt, die nach Verlust einer
+ enthG. Sie erfüllt die Voraussetzungen sowohl für           Arbeitsstelle zumindest zeitweilig ihre aufenthalts-
+ die Niederlassungserlaubnis nach § 9 als auch für           und sozialrechtlichen Ansprüche behalten würden:
+ die Erlaubnis zum Daueraufenthalt-EU nach § 9a              Personen mit einer Aufenthaltserlaubnis nach § 38a,
+ bis c AufenthG.                                             die arbeitslos werden und keine anderweitigen Ein-
+                                                             künfte erzielen können, droht umgehend der Verlust
+ Sie sollte in Deutschland eine Erlaubnis zum Dau-           des Aufenthaltsrechts, insbesondere nach einem An-
+ eraufenthalt-EU beantragen. Denn nach insgesamt             trag auf Leistungen nach dem SGB II. Diese Tatsache
+ sechs Jahren Abwesenheit aus Schweden wird sie              führt häufig zu prekären Lebensverhältnissen und
+ die dortige Erlaubnis zum Daueraufenthalt-EU ver-           zu erhöhter Ausbeutbarkeit und Schutzlosigkeit auf
+ lieren – mit der Folge, dass dann auch die Grundla-         dem Arbeitsmarkt.
+ ge für ihren Aufenthalt nach § 38a in Deutschland
+ gefährdet wäre. Mit der deutschen Erlaubnis zum             Hinzu kommt, dass in Deutschland Personen mit
+ Daueraufenthalt-EU hat sie hingegen ein sicheres            § 38a AufenthG zumindest 12 Monate lang nur einen
+ Aufenthaltsrecht für Deutschland.                           nachrangigen Arbeitsmarktzugang haben. Es han-
+                                                             delt sich hierbei um einen der ganz wenigen Fälle,
+                                                             in denen in Deutschland überhaupt noch eine Vor-
+                                                             rangprüfung vorgesehen ist. Es stellt sich die Frage,
+                                                             ob dies – auch hinsichtlich des damit verbundenen
+                                                             Verwaltungsaufwands – sinnvoll ist.
+
+                                                             Wünschenswert wäre, dass die Möglichkeiten von
+                                                             Drittstaatsangehörigen zur innereuropäischen Mobi-
+                                                             lität und zur Inanspruchnahme sozialer Rechte stärker
+                                                             an die Freizügigkeitsrechte von Unionsbürger*innen
+                                                             angenähert werden. Die politischen Entwicklungen auf
+                                                             EU-Ebene lassen indes eher das Gegenteil befürchten.
+
+                                                        17
+Oranienburger Str. 13-14
+10178 Berlin
+Tel. 030 24636-0
+Fax 030 24636-110
+
+www.paritaet.org
+info@paritaet.org
+

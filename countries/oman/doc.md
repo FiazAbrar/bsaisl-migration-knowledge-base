@@ -309,10 +309,10 @@ Pay the agency only through the bank, into the agency's own account, and keep ev
    - an attested copy of your NID, birth certificate or ward councillor certificate, if your MRP (machine-readable passport) shows no address.
 
    1. Open pcc.police.gov.bd, register, log in and press Apply; fill in personal details, then addresses, upload the scans, check and submit; nothing can be changed afterwards [KB0013].
-   2. Pay Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge [KB0013].
+   2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge [KB0013, PF0001].
 
       > **Need to know**
-      > - Is the fee Tk 1,500 (the portal) or Tk 500 (Bangladesh Police's guidance) [KB0013, KB0017]?
+      > - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance) [KB0013, KB0017, PF0001]?
 
    3. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969 [KB0015].
    4. Collect it with a copy of your passport or application [KB0015]. If you are abroad, someone else can collect it if you upload, with the application, an attested authorisation letter naming them and their NID number [KB0016]. Certificates are issued in English [KB0017].

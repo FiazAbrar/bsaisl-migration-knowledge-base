@@ -2,6 +2,24 @@
 
 Work we've decided to think through before starting.
 
+## The bot's answers (agreed 17 Dec 2026, not started)
+
+What the bot knows is now ahead of how it answers. Three pieces of work, in this order:
+
+**1. Short instructions.** `navigator-bot/prompts/system.md` has grown to about 6,000 words. Write a version of about 500 from what must stay: facts only from the guides, say when we don't know, danger comes first, no fake papers or illegal routes, never recommend an agency or call an offer safe, never ask for ID numbers, keep rules for one group to that group. The rest is how to talk like someone who cares. What the long version did on 17 December:
+   - always giving the legal maximum, the real cost and the warnings made every answer open with a pile of figures;
+   - checking an offer against every warning sign gave a man who had already paid Tk 2 lakh an audit of the offer before any help with his money;
+   - "send 1 for this, 2 for that" ended the answer like a phone menu;
+   - a source line on every answer added a long list of guide headings.
+
+   A shorter version won't stop it opening the wrong part, so test the old and new side by side before changing anything.
+
+**2. Ten real questions, read by a person.** Pick 10 from YouTube comments, from people thinking about it, already paid, about to fly and already there. Put the old and new answers on one page. The project lead reads them and says which sounds like someone who cares. Write down what a great answer to each looks like. No automatic scores. Thirty questions are in `passes/2026-12-17-jobs-study/roads/saudi-loaders/questions-V.csv`; more can be collected from the other roads.
+
+**3. People who are already halfway in.** Nearly all of those 30 questions come from people who have the visa, have paid or are about to fly, and the seller is often an uncle or a cousin. The guides are mostly about before you pay. Work out the best answer to: can I still back out, how do I get my money back, what do I settle before the flight, how do I say no to my own uncle. Some of it is in the guides already ("If an agency, broker or relative takes your money") and the bot didn't find it.
+
+Also wanted, not started: better memory of each person, with an existing framework, not our own.
+
 ## Write each Bangladesh-side step once
 
 The same Bangladesh-side procedures appear in every country doc, written separately each time: OEP registration, TTC training, the medical check, police clearance, pre-departure orientation (PDO), BMET clearance and the smart card, PKB loans, the Wage Earners' Welfare Board, complaints to BMET and the Ministry, and coming home. They have already drifted apart: the Saudi doc said the smart card is free while Malaysia gave Tk 250 from BMET's newer charter. Every new country multiplies the risk.

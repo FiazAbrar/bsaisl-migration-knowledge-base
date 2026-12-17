@@ -169,29 +169,7 @@ Bangladesh's ambassador to Spain, Masudur Rahman, said in 2026 he had raised the
 
 ## Germany
 
-### Is it open, and how people go
-
-**The Opportunity Card (Chancenkarte),** as an October 2024 guide described it, is a residence permit of up to one year for skilled people from outside the EU, the EEA and Switzerland to come and look for a job [GO0063]. It goes to people with a qualification fully recognised by Germany, or to those with a degree or at least two years' vocational training recognised in the country where it was obtained [GO0076, OD0047]. The second group needs a confirmation from the ZAB (Germany's Central Office for Foreign Education), a Goethe Institute certificate of at least A1 German or at least B2 English from an examiner certified by ALTE (the Association of Language Testers in Europe) or TOEFL, and at least 6 points [OD0047, OD0046, GO0064]:
-
-- partial recognition of the degree or training: 4 [GO0080];
-- experience: 2 points for two years in the last five, 3 for five in the last seven [GO0081];
-- German: 1 for A2, 3 for B2 or above; 1 more for English at C1 or native [GO0082];
-- age: 2 under 35, 1 for 35 to 40 [GO0065].
-
-The card allows work of up to 20 hours a week on average and one trial of up to two weeks with an employer; other work needs the visa changed to a work residence permit first [OD0050, OD0051]. It can be extended up to two years from inside Germany [GO0078]. A spouse and children can apply for family reunion visas but must wait their turn on the embassy's family reunion waiting list [OD0052].
-
-**How to apply at the German embassy in Dhaka:**
-
-1. Get the qualification recognised: vocational qualifications through the ZAB for 150 euros; university degrees must appear in the anabin database with the exact same university and degree as on the diploma, or have a ZAB statement of comparability [GO0066, OD0049]. The embassy does not accept WES (World Education Services) evaluations [OD0048].
-2. Open a blocked account (Sperrkonto) in Germany with at least 1,091 euros for each month of the card, plus money for the return flight, or get a formal declaration of commitment from someone who undertakes to pay your costs [OD0040, OD0041]. Take Schengen-wide health insurance with at least 30,000 euros cover for the whole card period [OD0043]. Both can be handed in later, but before the decision [OD0042].
-3. Apply on the Consular Services Portal, the only way the embassy takes Opportunity Card applications [OD0039]. Have English or German translations of every Bangla document [OD0053]. Flight and hotel bookings are not needed [OD0054].
-4. Pay the 75-euro fee in taka at the embassy, 11 Madani Avenue, Baridhara Diplomatic Enclave, Dhaka 1212; it is not refunded if the card is refused [GO0068, OD0045].
-5. Wait at least about 6 weeks [OD0044]; the embassy emails or phones when the card is ready [GO0069].
-
-**Students.** The German embassy in Dhaka now takes student visa applications through the Consular Services Portal: register, answer the questionnaire and upload every document, then, after a preliminary review, book an appointment with VFS to hand in the documents and biometrics [OD0055]. The old appointment waiting list is closed; anyone on it without an appointment must register on the portal and upload their documents there [OD0056]. Funds are shown with a blocked account of at least 11,904 euros (992 euros a month) or a sponsor's formal declaration of commitment [OD0057].
-
-> **Need to know**
-> - How many Bangladeshis have received the Opportunity Card?
+Germany has its own guide now: see the Germany guide for study, vocational training, skilled work, the Opportunity Card and family.
 
 ## Austria
 

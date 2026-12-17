@@ -1,0 +1,419 @@
+![](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiB2aWV3Ym94PSIwIDAgMjQgMjQiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDx0aXRsZT5jb3B5cmlnaHQ8L3RpdGxlPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik0xMiAyMC4wMTZxMy4yODEgMCA1LjY0OC0yLjM2N3QyLjM2Ny01LjY0OC0yLjM2Ny01LjY0OC01LjY0OC0yLjM2Ny01LjY0OCAyLjM2Ny0yLjM2NyA1LjY0OCAyLjM2NyA1LjY0OCA1LjY0OCAyLjM2N3pNMTIgMi4wMTZxNC4xMjUgMCA3LjA1NSAyLjkzdDIuOTMgNy4wNTUtMi45MyA3LjA1NS03LjA1NSAyLjkzLTcuMDU1LTIuOTMtMi45My03LjA1NSAyLjkzLTcuMDU1IDcuMDU1LTIuOTN6TTExLjg1OSA5LjE0MXEtMS44NzUgMC0xLjg3NSAyLjcxOXYwLjI4MXEwIDIuNzE5IDEuODc1IDIuNzE5IDAuNzAzIDAgMS4xNzItMC4zOTh0MC40NjktMS4wMDhoMS43ODFxMCAxLjE3Mi0xLjAzMSAyLjA2My0wLjk4NCAwLjg0NC0yLjM5MSAwLjg0NC0xLjg3NSAwLTIuODU5LTEuMTI1dC0wLjk4NC0zLjA5NHYtMC4yODFxMC0xLjkyMiAwLjkzOC0zIDEuMTI1LTEuMjY2IDIuOTA2LTEuMjY2IDEuNTQ3IDAgMi40MzggMC44OTEgMC45ODQgMC45ODQgMC45ODQgMi4yOTdoLTEuNzgxcTAtMC4zMjgtMC4xNDEtMC42MDktMC4yMzQtMC40NjktMC4zMjgtMC41NjMtMC40NjktMC40NjktMS4xNzItMC40Njl6IiAvPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld2JveD0iMCAwIDE3IDE3Ij4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cGF0aCBmaWxsPSIjZmZmZmZmIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xNi42ODkyNDI2LDAuMzExMDE0MDU3IEMxNi4yNzQ4OTk0LC0wLjEwMzY3MTM1MiAxNS42MDk5NzUzLC0wLjEwMzY3MTM1MiAxNS4xOTUyNDEsMC4zMTEwMTQwNTcgTDguNDk5OTUxMTIsNy4wMDU1MTQ2NSBMMS44MDUxNTAxLDAuMzExMDE0MDU3IEMxLjM5MDMxODA0LC0wLjEwMzY3MTM1MiAwLjcyNTQ5MTcxOCwtMC4xMDM2NzEzNTIgMC4zMTEwNTA3MjUsMC4zMTEwMTQwNTcgQy0wLjEwMzY4MzU3NSwwLjcyNTQwNjE5NSAtMC4xMDM2ODM1NzUsMS4zOTAxNTQxNCAwLjMxMTA1MDcyNSwxLjgwNDkzNzMxIEw3LjAwNjM0MDU4LDguNDk4OTQ5MTEgTDAuMzExMDUwNzI1LDE1LjE5MzQ0OTcgQy0wLjEwMzY4MzU3NSwxNS42MDgxMzUxIC0wLjEwMzY4MzU3NSwxNi4yNzI5ODA4IDAuMzExMDUwNzI1LDE2LjY4NzI3NTIgQzAuNTE0MjEzODI2LDE2Ljg5MDgwNTQgMC43ODgwNjM2MDcsMTcgMS4wNTQyODc0NCwxNyBDMS4zMjAxMjAyLDE3IDEuNTkzODcyMjEsMTYuODk4NDMwNCAxLjc5NzEzMzA4LDE2LjY4NzI3NTIgTDguNDkyMzI1MTcsOS45OTI4NzIzNiBMMTUuMTg3NjE1LDE2LjY4NzI3NTIgQzE1LjM5MDc3ODEsMTYuODkwODA1NCAxNS42NjQ2Mjc5LDE3IDE1LjkzMDM2MjksMTcgQzE2LjIwNDIxMjcsMTcgMTYuNDcwNDM2NSwxNi44OTg0MzA0IDE2LjY3MzU5OTYsMTYuNjg3Mjc1MiBDMTcuMDg4MzMzOSwxNi4yNzI5ODA4IDE3LjA4ODMzMzksMTUuNjA4MTM1MSAxNi42NzM1OTk2LDE1LjE5MzQ0OTcgTDkuOTk0MDUwNDksOC40OTg5NDkxMSBMMTYuNjg5MjQyNiwxLjgwNDkzNzMxIEMxNy4xMDM1ODU4LDEuMzkwMTU0MTQgMTcuMTAzNTg1OCwwLjcyNTQwNjE5NSAxNi42ODkyNDI2LDAuMzExMDE0MDU3IiAvPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9zdmc+)
+
+© photoworldwide / iStock
+
+# Documents for the application
+
+Do you want to have your foreign professional qualification recognised? Find out here which documents are necessary for the recognition application.
+
+**Here you can find answers to the questions:**
+
+- [Which documents do I need for my recognition application?](#module2368)
+- [When do I have to have documents translated?](#module10756)
+- [Do I need certified copies?](#module8587)
+
+## When do I have to have documents translated?
+
+Frequently you are required to submit a **German translation** of your documents. Publicly appointed and [authorized translators](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1752) must prepare these translations. The [responsible authority](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1595) determines whether a translation is **necessary** for your specific application. If this information is available, you can find it in the [Recognition Finder](https://www.anerkennung-in-deutschland.de/html/en/redirect_220.php) under “Documents for my application – Translations and certifications”.
+
+**Can I have the translation done in my home country?**
+
+Sometimes competent authorities do **not allow** translations from a translator who has been publicly appointed **abroad**. It is therefore **important to ask** the [competent authority](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1595) about this before a translation: Can I have my documents translated in my country of origin? The German embassies in other countries provide information about the contact details of publicly appointed or [authorized translators](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1752) abroad.
+
+![](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiB2aWV3Ym94PSIwIDAgMjQgMjQiPgogICAgICAgICAgICAgICAgPHRpdGxlPmNvcHlyaWdodDwvdGl0bGU+CiAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMTIgMjAuMDE2cTMuMjgxIDAgNS42NDgtMi4zNjd0Mi4zNjctNS42NDgtMi4zNjctNS42NDgtNS42NDgtMi4zNjctNS42NDggMi4zNjctMi4zNjcgNS42NDggMi4zNjcgNS42NDggNS42NDggMi4zNjd6TTEyIDIuMDE2cTQuMTI1IDAgNy4wNTUgMi45M3QyLjkzIDcuMDU1LTIuOTMgNy4wNTUtNy4wNTUgMi45My03LjA1NS0yLjkzLTIuOTMtNy4wNTUgMi45My03LjA1NSA3LjA1NS0yLjkzek0xMS44NTkgOS4xNDFxLTEuODc1IDAtMS44NzUgMi43MTl2MC4yODFxMCAyLjcxOSAxLjg3NSAyLjcxOSAwLjcwMyAwIDEuMTcyLTAuMzk4dDAuNDY5LTEuMDA4aDEuNzgxcTAgMS4xNzItMS4wMzEgMi4wNjMtMC45ODQgMC44NDQtMi4zOTEgMC44NDQtMS44NzUgMC0yLjg1OS0xLjEyNXQtMC45ODQtMy4wOTR2LTAuMjgxcTAtMS45MjIgMC45MzgtMyAxLjEyNS0xLjI2NiAyLjkwNi0xLjI2NiAxLjU0NyAwIDIuNDM4IDAuODkxIDAuOTg0IDAuOTg0IDAuOTg0IDIuMjk3aC0xLjc4MXEwLTAuMzI4LTAuMTQxLTAuNjA5LTAuMjM0LTAuNDY5LTAuMzI4LTAuNTYzLTAuNDY5LTAuNDY5LTEuMTcyLTAuNDY5eiIgLz4KICAgICAgICAgICAgPC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld2JveD0iMCAwIDE3IDE3Ij4KICAgICAgICAgICAgICAgIDxwYXRoIGZpbGw9IiNmZmZmZmYiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE2LjY4OTI0MjYsMC4zMTEwMTQwNTcgQzE2LjI3NDg5OTQsLTAuMTAzNjcxMzUyIDE1LjYwOTk3NTMsLTAuMTAzNjcxMzUyIDE1LjE5NTI0MSwwLjMxMTAxNDA1NyBMOC40OTk5NTExMiw3LjAwNTUxNDY1IEwxLjgwNTE1MDEsMC4zMTEwMTQwNTcgQzEuMzkwMzE4MDQsLTAuMTAzNjcxMzUyIDAuNzI1NDkxNzE4LC0wLjEwMzY3MTM1MiAwLjMxMTA1MDcyNSwwLjMxMTAxNDA1NyBDLTAuMTAzNjgzNTc1LDAuNzI1NDA2MTk1IC0wLjEwMzY4MzU3NSwxLjM5MDE1NDE0IDAuMzExMDUwNzI1LDEuODA0OTM3MzEgTDcuMDA2MzQwNTgsOC40OTg5NDkxMSBMMC4zMTEwNTA3MjUsMTUuMTkzNDQ5NyBDLTAuMTAzNjgzNTc1LDE1LjYwODEzNTEgLTAuMTAzNjgzNTc1LDE2LjI3Mjk4MDggMC4zMTEwNTA3MjUsMTYuNjg3Mjc1MiBDMC41MTQyMTM4MjYsMTYuODkwODA1NCAwLjc4ODA2MzYwNywxNyAxLjA1NDI4NzQ0LDE3IEMxLjMyMDEyMDIsMTcgMS41OTM4NzIyMSwxNi44OTg0MzA0IDEuNzk3MTMzMDgsMTYuNjg3Mjc1MiBMOC40OTIzMjUxNyw5Ljk5Mjg3MjM2IEwxNS4xODc2MTUsMTYuNjg3Mjc1MiBDMTUuMzkwNzc4MSwxNi44OTA4MDU0IDE1LjY2NDYyNzksMTcgMTUuOTMwMzYyOSwxNyBDMTYuMjA0MjEyNywxNyAxNi40NzA0MzY1LDE2Ljg5ODQzMDQgMTYuNjczNTk5NiwxNi42ODcyNzUyIEMxNy4wODgzMzM5LDE2LjI3Mjk4MDggMTcuMDg4MzMzOSwxNS42MDgxMzUxIDE2LjY3MzU5OTYsMTUuMTkzNDQ5NyBMOS45OTQwNTA0OSw4LjQ5ODk0OTExIEwxNi42ODkyNDI2LDEuODA0OTM3MzEgQzE3LjEwMzU4NTgsMS4zOTAxNTQxNCAxNy4xMDM1ODU4LDAuNzI1NDA2MTk1IDE2LjY4OTI0MjYsMC4zMTEwMTQwNTciIC8+CiAgICAgICAgICAgIDwvc3ZnPg==)
+
+© maho / Adobe Stock
+
+![Ein Dokument „im Original“ sollte amtlich beglaubigt werden.](https://www.anerkennung-in-deutschland.de/assets/content/Bilder/beglaubigung-siegel-1200x675.jpg)
+
+![Ein Dokument „im Original“ sollte amtlich beglaubigt werden.](https://www.anerkennung-in-deutschland.de/assets/content/Bilder/beglaubigung-siegel-1200x675.jpg)
+
+## **Do I need certified copies?**
+
+If the competent authority requires “original” documents, then you should submit [officially certified](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1893) copies. Do not send originals! In the case of officially certified copies, the documents remain in the original language. \
+Can you submit your application digitally? It is often sufficient to scan or photograph your documents.
+
+## Which documents do I need for my application?
+
+The documents you need for your recognition application depend on the following questions:
+
+- Which professional qualification do you have?
+- Which country do you come from?
+- Where did you gain your qualification?
+- Where do you want to work in Germany?
+
+Documents which are **always necessary** are shown in the following list. Further documents may be necessary in individual cases. These documents must normally be submitted as copies or sent electronically. In some cases, the competent authority may request [cofficially certified](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1893) copies. 
+
+It is essential that you find out from your competent authority which documents must be submitted. You can find your [competent authority](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1595) via the [Recognition Finder](https://www.anerkennung-in-deutschland.de/html/en/redirect_220.php "To the Recognition Finder"). Alternatively, please seek advice!
+
+**Do you no longer have all the documents relating to your professional qualification?** If so, you may be able to provide evidence of your professional competencies in a skills analysis. The [skills analysis](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1759) is available for dual training occupations, master craftsperson occupations and advanced training occupations. There are also options for [regulated professions](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1757): You can complete an [adaptation period](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1883) or take a test.
+
+#### Direct knowledge test
+
+Do you come from a **third country** and you want to work in Germany as a **doctor**, **dentist** or **pharmacist**? Then your route to recognition will normally be **directly** via a knowledge test. Your final qualification certificate will not be assessed for equivalence. And you will need to submit fewer documents. **Midwives** and **nurses** from third countries can actively decide to pursue this pathway. [Find out more](https://www.anerkennung-in-deutschland.de/html/en/getting-recognition.php#module11586 "Find out more about the direct knowledge test here")
+
+![](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiB2aWV3Ym94PSIwIDAgMjQgMjQiPgogICAgICAgICAgICA8dGl0bGU+Y29weXJpZ2h0PC90aXRsZT4KICAgICAgICAgICAgPHBhdGggZD0iTTEyIDIwLjAxNnEzLjI4MSAwIDUuNjQ4LTIuMzY3dDIuMzY3LTUuNjQ4LTIuMzY3LTUuNjQ4LTUuNjQ4LTIuMzY3LTUuNjQ4IDIuMzY3LTIuMzY3IDUuNjQ4IDIuMzY3IDUuNjQ4IDUuNjQ4IDIuMzY3ek0xMiAyLjAxNnE0LjEyNSAwIDcuMDU1IDIuOTN0Mi45MyA3LjA1NS0yLjkzIDcuMDU1LTcuMDU1IDIuOTMtNy4wNTUtMi45My0yLjkzLTcuMDU1IDIuOTMtNy4wNTUgNy4wNTUtMi45M3pNMTEuODU5IDkuMTQxcS0xLjg3NSAwLTEuODc1IDIuNzE5djAuMjgxcTAgMi43MTkgMS44NzUgMi43MTkgMC43MDMgMCAxLjE3Mi0wLjM5OHQwLjQ2OS0xLjAwOGgxLjc4MXEwIDEuMTcyLTEuMDMxIDIuMDYzLTAuOTg0IDAuODQ0LTIuMzkxIDAuODQ0LTEuODc1IDAtMi44NTktMS4xMjV0LTAuOTg0LTMuMDk0di0wLjI4MXEwLTEuOTIyIDAuOTM4LTMgMS4xMjUtMS4yNjYgMi45MDYtMS4yNjYgMS41NDcgMCAyLjQzOCAwLjg5MSAwLjk4NCAwLjk4NCAwLjk4NCAyLjI5N2gtMS43ODFxMC0wLjMyOC0wLjE0MS0wLjYwOS0wLjIzNC0wLjQ2OS0wLjMyOC0wLjU2My0wLjQ2OS0wLjQ2OS0xLjE3Mi0wLjQ2OXoiIC8+CiAgICAgICAgICAgIDwvc3ZnPg==)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld2JveD0iMCAwIDE3IDE3Ij4KICAgICAgICAgICAgICAgIDxwYXRoIGZpbGw9IiNmZmZmZmYiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE2LjY4OTI0MjYsMC4zMTEwMTQwNTcgQzE2LjI3NDg5OTQsLTAuMTAzNjcxMzUyIDE1LjYwOTk3NTMsLTAuMTAzNjcxMzUyIDE1LjE5NTI0MSwwLjMxMTAxNDA1NyBMOC40OTk5NTExMiw3LjAwNTUxNDY1IEwxLjgwNTE1MDEsMC4zMTEwMTQwNTcgQzEuMzkwMzE4MDQsLTAuMTAzNjcxMzUyIDAuNzI1NDkxNzE4LC0wLjEwMzY3MTM1MiAwLjMxMTA1MDcyNSwwLjMxMTAxNDA1NyBDLTAuMTAzNjgzNTc1LDAuNzI1NDA2MTk1IC0wLjEwMzY4MzU3NSwxLjM5MDE1NDE0IDAuMzExMDUwNzI1LDEuODA0OTM3MzEgTDcuMDA2MzQwNTgsOC40OTg5NDkxMSBMMC4zMTEwNTA3MjUsMTUuMTkzNDQ5NyBDLTAuMTAzNjgzNTc1LDE1LjYwODEzNTEgLTAuMTAzNjgzNTc1LDE2LjI3Mjk4MDggMC4zMTEwNTA3MjUsMTYuNjg3Mjc1MiBDMC41MTQyMTM4MjYsMTYuODkwODA1NCAwLjc4ODA2MzYwNywxNyAxLjA1NDI4NzQ0LDE3IEMxLjMyMDEyMDIsMTcgMS41OTM4NzIyMSwxNi44OTg0MzA0IDEuNzk3MTMzMDgsMTYuNjg3Mjc1MiBMOC40OTIzMjUxNyw5Ljk5Mjg3MjM2IEwxNS4xODc2MTUsMTYuNjg3Mjc1MiBDMTUuMzkwNzc4MSwxNi44OTA4MDU0IDE1LjY2NDYyNzksMTcgMTUuOTMwMzYyOSwxNyBDMTYuMjA0MjEyNywxNyAxNi40NzA0MzY1LDE2Ljg5ODQzMDQgMTYuNjczNTk5NiwxNi42ODcyNzUyIEMxNy4wODgzMzM5LDE2LjI3Mjk4MDggMTcuMDg4MzMzOSwxNS42MDgxMzUxIDE2LjY3MzU5OTYsMTUuMTkzNDQ5NyBMOS45OTQwNTA0OSw4LjQ5ODk0OTExIEwxNi42ODkyNDI2LDEuODA0OTM3MzEgQzE3LjEwMzU4NTgsMS4zOTAxNTQxNCAxNy4xMDM1ODU4LDAuNzI1NDA2MTk1IDE2LjY4OTI0MjYsMC4zMTEwMTQwNTciIC8+CiAgICAgICAgICAgIDwvc3ZnPg==)
+
+© IQ Netzwerk Berlin
+
+[](#yt-7690 "Start video")
+
+![Video](https://www.anerkennung-in-deutschland.de/system/layout/icon_video.svg)
+
+Video, 05:03
+
+IQ Netzwerk Berlin, 2019
+
+#### Recognition with ApaLe
+
+ApaLe is an adaptation period in Berlin for international skilled workers in social professions. Qualifications obtained abroad can be recognised after successfully completing exams.
+
+By viewing the video, you are stating that you consent to your data being sent to YouTube and that you have read the [privacy policy](https://www.anerkennung-in-deutschland.de/html/en/data-protection.php).
+
+Cookie settings
+
+X
+
+### \
+Always necessary
+
+## Document
+
+## Translation into German
+
+## Notes
+
+## Document
+
+Application
+
+## Translation into German
+
+Deutsches Formular/auf Deutsch verfassen
+
+## Notes
+
+In the case of virtually all [competent authorities](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1595), you will be given a specific form for the recognition application. You must complete the form and send it to the [competent authority](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1595).\
+You are also able to apply in writing without a form, in German and including the following content: “I hereby apply for recognition of my [professional qualification](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1853) as …“
+
+## Document
+
+Proof of identity
+
+## Translation into German
+
+No
+
+## Notes
+
+If the proof of identity is in a different alphabet such as Cyrillic script, then you may require a transcription into Latin script. If you are married and have changed your name, you also require evidence of the change of name, e.g. [marriage certificate](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1842).\
+The following documents are accepted as proof of identity:\
+ 
+
+- German personal identification or passport
+- All European personal identification cards
+- International passports
+- Electronic [residence permits](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1878)
+- Where required, residence documents such as proof of arrival, temporary residence permit, suspension of deportation
+
+## Document
+
+Evidence of your [professional qualification](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1853)
+
+## Translation into German
+
+Yes
+
+## Notes
+
+This might be, for example:
+
+- Diploma certificate
+- Degree certificate\
+   
+
+## Document
+
+Evidence of the content and duration of your vocational qualification
+
+## Translation into German
+
+Yes
+
+## Notes
+
+This might be, for example:
+
+- List of subjects and grades achieved during vocational [education and training](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1865)
+- Study record
+- Diploma supplement
+- Transcript of records\
+   
+
+### \
+Mostly necessary (if applicable):
+
+## Document
+
+## Translation into German
+
+## Notes
+
+## Document
+
+Brief curriculum vitae
+
+## Translation into German
+
+prepare in German
+
+## Notes
+
+The CV should summarise in tabular form your:
+
+- Training courses (vocational training, academic training)
+- [Advanced training](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1827)
+- Advanced training
+
+## Document
+
+Evidence of your [professional experience](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1857)
+
+## Translation into German
+
+Yes
+
+## Notes
+
+This might be, for example:
+
+- Employment references
+- Time books\
+   
+
+## Document
+
+Other certificates
+
+## Translation into German
+
+Yes
+
+## Notes
+
+This might be, for example:
+
+- Certificates of [continuing training](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1620)
+- Certificates of retraining
+
+## Document
+
+Statement regarding applications already made
+
+## Translation into German
+
+No
+
+## Notes
+
+Have you already [applied for recognition](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1888) in Germany? If so, you must state in writing the [competent authority](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1595) to which you applied. If you have not yet submitted an application, you must also state this in writing.
+
+## Document
+
+Proof that you want to work in Germany
+
+## Translation into German
+
+In most cases yes
+
+## Notes
+
+Only for persons from [third countries](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1844). The proof of the [intention to work](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module8691) can be provided, for example, by:
+
+- Application for a work visa
+- Contact made with potential employers
+- Business idea in the case of intended self-employment
+- [Advisor Note on Location Counselling](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module8450)
+
+If you already live in Germany a registration certificate is sufficient in most cases.
+
+ 
+
+### **Necessary depending on the occupation:**
+
+## Document
+
+## Translation into English
+
+## Notes
+
+## Document
+
+Evidence of [medical fitness](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1802)
+
+## Translation into English
+
+Certification from Germany or translation
+
+## Notes
+
+Evidence of medical fitness is necessary primarily for regulated professions in the following sectors:
+
+- Public health
+- Public safety
+- Social services and education\
+   
+
+In most cases a current doctor's certificate is required.
+
+## Document
+
+Evidence of personal aptitude / reliability
+
+## Translation into English
+
+Certification from Germany or translation
+
+## Notes
+
+[Evidence of personal aptitude](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1770) is necessary primarily for regulated professions in the following sectors:
+
+- Public health
+- Public safety
+- Social services and education\
+   
+
+## Document
+
+Proof of professional liability insurance cover
+
+## Translation into English
+
+Certification from Germany or translation
+
+## Notes
+
+This evidence is sometimes necessary. This applies to regulated professions in the area of public health or safety and in particular to establishing a business in Germany. The [competent authority](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1595) may require professional liability insurance with a specified sum insured.\
+This proof can be provided, for example, by: 
+
+- Insurance policy
+- Insurance agreement\
+   
+
+## Document
+
+Proof of knowledge of German at a particular level
+
+## Translation into English
+
+Certification from Germany or translation
+
+## Notes
+
+Necessary for many [regulated professions](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1757). The level of language required is based on the Common European Framework of Reference for Languages 
+
+This proof can be provided, for example, by:
+
+- Certificate from a language school (e.g. The German Language Diploma from the Goethe Institut)
+
+You can also provide this evidence after the recognition procedure has begun. Sometimes additional knowledge of technical German is necessary for [authorisation to practice](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1849). This applies, for example, to [approbation (licence to practise medicine in Germany)](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1881) as a medical practitioner. This proof is provided by:
+
+- Specialist language examination (health professions)
+
+## Document
+
+EU Certificate of Conformity
+
+## Translation into English
+
+In most cases no
+
+## Notes
+
+Necessary for medical practitioners, dentists, veterinaries, pharmacists, nurses, midwives, and architects. Did you gain your professional qualification before your country of origin joined the EU or the EEA? If so, you need a [certificate of conformity](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1784) oined the EU or the EEA? If so, you need a certificate of conformity for the [automatic recognition](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1869) of your professional qualification You obtain these from the competent authority in your country of training or in the country where you most recently worked.
+
+## Document
+
+BCertification of entitlement to [ practice the profession](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1864) in the country of training
+
+## Translation into English
+
+Yes
+
+## Notes
+
+Necessary for certain [regulated profession](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1757). he certification confirms that you are permitted to work in your [country of training](https://www.anerkennung-in-deutschland.de/html/en/service/glossary.php#module1875).
+
+This certification has various names, e.g.: 
+
+- EU certification of entitlement to practice the profession
+- Certification of the nature and duration of employment in the country of origin
+- Work record from an employer
+
+ 
+
+### Further information
+
+- [Database of interpreters and translators (German) ![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTNweCIgaGVpZ2h0PSIxMnB4IiB2aWV3Ym94PSIwIDAgMTMgMTIiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICAgICAgICAgIDxnIGlkPSJNb2xla8O8bGUvTGluay9leHRlcm4iIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICAgICAgICAgICAgICA8ZyBpZD0iTW9sZWvDvGxlL0J1dHRvbi9ncm/Dny9JY29uL2R1bmtlbC9leHRlcm5lckxpbmsiIHN0cm9rZT0iI0NEMTQxRSIgc3Ryb2tlLXdpZHRoPSIyIj4KICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNOS42LDcuMzQ1NzM3MyBMOS42LDkuNiBDOS42LDEwLjU5NDExMjUgOC43OTQxMTI1NSwxMS40IDcuOCwxMS40IEwyLjQsMTEuNCBDMS40MDU4ODc0NSwxMS40IDAuNiwxMC41OTQxMTI1IDAuNiw5LjYgTDAuNiw0LjIgQzAuNiwzLjIwNTg4NzQ1IDEuNDA1ODg3NDUsMi40IDIuNCwyLjQgTDIuNCwyLjQgTDQuNjc3OTkzMTYsMi40IiBpZD0iUGF0aCIgLz4KICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNNS4xLDYuOSBMMTAuNzA4MjMzMiwxLjUzNzkyMDY3IiBpZD0iTGluZS0zIiAvPgogICAgICAgICAgICAgICAgICAgIDxwb2x5bGluZSBpZD0iTGluZS00IiBwb2ludHM9IjggMC42Mzc2MDk0ODYgMTEuNiAwLjYzNzYwOTQ4NiAxMS42IDQuMjM3NjA5NDkiPjwvcG9seWxpbmU+CiAgICAgICAgICAgICAgICA8L2c+CiAgICAgICAgICAgIDwvZz4KICAgICAgICA8L3N2Zz4=)](http://www.justiz-dolmetscher.de/ "Information about publicly appointed translators")
+- [Common European Framework of Reference for Languages (CEFR) ![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTNweCIgaGVpZ2h0PSIxMnB4IiB2aWV3Ym94PSIwIDAgMTMgMTIiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICAgICAgICAgIDxnIGlkPSJNb2xla8O8bGUvTGluay9leHRlcm4iIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICAgICAgICAgICAgICA8ZyBpZD0iTW9sZWvDvGxlL0J1dHRvbi9ncm/Dny9JY29uL2R1bmtlbC9leHRlcm5lckxpbmsiIHN0cm9rZT0iI0NEMTQxRSIgc3Ryb2tlLXdpZHRoPSIyIj4KICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNOS42LDcuMzQ1NzM3MyBMOS42LDkuNiBDOS42LDEwLjU5NDExMjUgOC43OTQxMTI1NSwxMS40IDcuOCwxMS40IEwyLjQsMTEuNCBDMS40MDU4ODc0NSwxMS40IDAuNiwxMC41OTQxMTI1IDAuNiw5LjYgTDAuNiw0LjIgQzAuNiwzLjIwNTg4NzQ1IDEuNDA1ODg3NDUsMi40IDIuNCwyLjQgTDIuNCwyLjQgTDQuNjc3OTkzMTYsMi40IiBpZD0iUGF0aCIgLz4KICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNNS4xLDYuOSBMMTAuNzA4MjMzMiwxLjUzNzkyMDY3IiBpZD0iTGluZS0zIiAvPgogICAgICAgICAgICAgICAgICAgIDxwb2x5bGluZSBpZD0iTGluZS00IiBwb2ludHM9IjggMC42Mzc2MDk0ODYgMTEuNiAwLjYzNzYwOTQ4NiAxMS42IDQuMjM3NjA5NDkiPjwvcG9seWxpbmU+CiAgICAgICAgICAgICAgICA8L2c+CiAgICAgICAgICAgIDwvZz4KICAgICAgICA8L3N2Zz4=)](http://www.europaeischer-referenzrahmen.de/ "Information about the language in accordance with the Common European Framework of Reference for Languages")
+
+- [Recognition Finder ![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTNweCIgaGVpZ2h0PSIxMnB4IiB2aWV3Ym94PSIwIDAgMTMgMTIiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICAgICAgICAgIDxnIGlkPSJNb2xla8O8bGUvTGluay9leHRlcm4iIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICAgICAgICAgICAgICA8ZyBpZD0iTW9sZWvDvGxlL0J1dHRvbi9ncm/Dny9JY29uL2R1bmtlbC9leHRlcm5lckxpbmsiIHN0cm9rZT0iI0NEMTQxRSIgc3Ryb2tlLXdpZHRoPSIyIj4KICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNOS42LDcuMzQ1NzM3MyBMOS42LDkuNiBDOS42LDEwLjU5NDExMjUgOC43OTQxMTI1NSwxMS40IDcuOCwxMS40IEwyLjQsMTEuNCBDMS40MDU4ODc0NSwxMS40IDAuNiwxMC41OTQxMTI1IDAuNiw5LjYgTDAuNiw0LjIgQzAuNiwzLjIwNTg4NzQ1IDEuNDA1ODg3NDUsMi40IDIuNCwyLjQgTDIuNCwyLjQgTDQuNjc3OTkzMTYsMi40IiBpZD0iUGF0aCIgLz4KICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNNS4xLDYuOSBMMTAuNzA4MjMzMiwxLjUzNzkyMDY3IiBpZD0iTGluZS0zIiAvPgogICAgICAgICAgICAgICAgICAgIDxwb2x5bGluZSBpZD0iTGluZS00IiBwb2ludHM9IjggMC42Mzc2MDk0ODYgMTEuNiAwLjYzNzYwOTQ4NiAxMS42IDQuMjM3NjA5NDkiPjwvcG9seWxpbmU+CiAgICAgICAgICAgICAgICA8L2c+CiAgICAgICAgICAgIDwvZz4KICAgICAgICA8L3N2Zz4=)]( "Information on the competent authorities in the Recognition Finder")
+
+- Share this page:
+- [*![Icon: Facebook](/webassets/aidworld/images/social-icons/facebook_blue_100.png)*](https://www.facebook.com/dialog/share?app_id=966242223397117&href=https://www.anerkennung-in-deutschland.de/html/en/documents-application.php&t=Recognition+in+Germany)
+- [*![Icon: LinkedIn](/webassets/aidworld/images/social-icons/linkedin.png)*](https://www.linkedin.com/shareArticle?mini=true&url=https://www.anerkennung-in-deutschland.de/html/en/documents-application.php&source=www.anerkennung-in-deutschland.de&title=Recognition+in+Germany&summary=Do+you+want+to+have+your+foreign+professional+qualification+recognised%3F+Find+out+here+which+documents+are+necessary+for+the+recognition+application.)
+- [*![Icon: WhatsApp](/webassets/aidworld/images/social-icons/whatsapp.png)*](https://api.whatsapp.com/send?text=https://www.anerkennung-in-deutschland.de/html/en/documents-application.php)
+
+By sharing this content, you agree that your information will be transferred to the respective service and that you have read the **[Privacy Policy](https://www.anerkennung-in-deutschland.de/html/en/data-protection.php)**
+
+[Cancel](# "Cancel") [Accept](# "Accept")
+
+## You might still be interested in
+
+![](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiB2aWV3Ym94PSIwIDAgMjQgMjQiPgogICAgICAgIDx0aXRsZT5jb3B5cmlnaHQ8L3RpdGxlPgogICAgICAgIDxwYXRoIGQ9Ik0xMiAyMC4wMTZxMy4yODEgMCA1LjY0OC0yLjM2N3QyLjM2Ny01LjY0OC0yLjM2Ny01LjY0OC01LjY0OC0yLjM2Ny01LjY0OCAyLjM2Ny0yLjM2NyA1LjY0OCAyLjM2NyA1LjY0OCA1LjY0OCAyLjM2N3pNMTIgMi4wMTZxNC4xMjUgMCA3LjA1NSAyLjkzdDIuOTMgNy4wNTUtMi45MyA3LjA1NS03LjA1NSAyLjkzLTcuMDU1LTIuOTMtMi45My03LjA1NSAyLjkzLTcuMDU1IDcuMDU1LTIuOTN6TTExLjg1OSA5LjE0MXEtMS44NzUgMC0xLjg3NSAyLjcxOXYwLjI4MXEwIDIuNzE5IDEuODc1IDIuNzE5IDAuNzAzIDAgMS4xNzItMC4zOTh0MC40NjktMS4wMDhoMS43ODFxMCAxLjE3Mi0xLjAzMSAyLjA2My0wLjk4NCAwLjg0NC0yLjM5MSAwLjg0NC0xLjg3NSAwLTIuODU5LTEuMTI1dC0wLjk4NC0zLjA5NHYtMC4yODFxMC0xLjkyMiAwLjkzOC0zIDEuMTI1LTEuMjY2IDIuOTA2LTEuMjY2IDEuNTQ3IDAgMi40MzggMC44OTEgMC45ODQgMC45ODQgMC45ODQgMi4yOTdoLTEuNzgxcTAtMC4zMjgtMC4xNDEtMC42MDktMC4yMzQtMC40NjktMC4zMjgtMC41NjMtMC40NjktMC40NjktMS4xNzItMC40Njl6IiAvPgogICAgICAgIDwvc3ZnPg==)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld2JveD0iMCAwIDE3IDE3Ij4KICAgICAgICAgICAgPHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTYuNjg5MjQyNiwwLjMxMTAxNDA1NyBDMTYuMjc0ODk5NCwtMC4xMDM2NzEzNTIgMTUuNjA5OTc1MywtMC4xMDM2NzEzNTIgMTUuMTk1MjQxLDAuMzExMDE0MDU3IEw4LjQ5OTk1MTEyLDcuMDA1NTE0NjUgTDEuODA1MTUwMSwwLjMxMTAxNDA1NyBDMS4zOTAzMTgwNCwtMC4xMDM2NzEzNTIgMC43MjU0OTE3MTgsLTAuMTAzNjcxMzUyIDAuMzExMDUwNzI1LDAuMzExMDE0MDU3IEMtMC4xMDM2ODM1NzUsMC43MjU0MDYxOTUgLTAuMTAzNjgzNTc1LDEuMzkwMTU0MTQgMC4zMTEwNTA3MjUsMS44MDQ5MzczMSBMNy4wMDYzNDA1OCw4LjQ5ODk0OTExIEwwLjMxMTA1MDcyNSwxNS4xOTM0NDk3IEMtMC4xMDM2ODM1NzUsMTUuNjA4MTM1MSAtMC4xMDM2ODM1NzUsMTYuMjcyOTgwOCAwLjMxMTA1MDcyNSwxNi42ODcyNzUyIEMwLjUxNDIxMzgyNiwxNi44OTA4MDU0IDAuNzg4MDYzNjA3LDE3IDEuMDU0Mjg3NDQsMTcgQzEuMzIwMTIwMiwxNyAxLjU5Mzg3MjIxLDE2Ljg5ODQzMDQgMS43OTcxMzMwOCwxNi42ODcyNzUyIEw4LjQ5MjMyNTE3LDkuOTkyODcyMzYgTDE1LjE4NzYxNSwxNi42ODcyNzUyIEMxNS4zOTA3NzgxLDE2Ljg5MDgwNTQgMTUuNjY0NjI3OSwxNyAxNS45MzAzNjI5LDE3IEMxNi4yMDQyMTI3LDE3IDE2LjQ3MDQzNjUsMTYuODk4NDMwNCAxNi42NzM1OTk2LDE2LjY4NzI3NTIgQzE3LjA4ODMzMzksMTYuMjcyOTgwOCAxNy4wODgzMzM5LDE1LjYwODEzNTEgMTYuNjczNTk5NiwxNS4xOTM0NDk3IEw5Ljk5NDA1MDQ5LDguNDk4OTQ5MTEgTDE2LjY4OTI0MjYsMS44MDQ5MzczMSBDMTcuMTAzNTg1OCwxLjM5MDE1NDE0IDE3LjEwMzU4NTgsMC43MjU0MDYxOTUgMTYuNjg5MjQyNiwwLjMxMTAxNDA1NyIgLz4KICAgICAgICA8L3N2Zz4=)
+
+© BAMF
+
+[](/html/en/hotline.php "Further information and hotline telephone number")
+
+#### Hotline
+
+The hotline “Working and Living in Germany“ will answer your questions about recognition or immigration in writing or on the telephone.
+
+Read more ![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTRweCIgaGVpZ2h0PSIxMHB4IiB2aWV3Ym94PSIwIDAgMTQgMTAiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICAgICAgICAgICAgICAgICAgPGcgaWQ9IlN5bWJvbHMiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogICAgICAgICAgICAgICAgICAgICAgICA8ZyBpZD0iTW9sZWvDvGxlL0xpbmsvVGV4dGxpbmsvcm90IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTEyLjAwMDAwMCwgLTcuMDAwMDAwKSIgc3Ryb2tlPSIjQ0QxNDFFIiBzdHJva2Utd2lkdGg9IjIiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPGcgaWQ9Ikdyb3VwLTUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuMDAwMDAwLCAtMS4wMDAwMDApIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZyBpZD0iTW9sZWvDvGxlL0xpbmsvUGZlaWwvcmVjaHRzL3JvdCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEyLjAwMDAwMCwgNy4wMDAwMDApIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHBvbHlsaW5lIGlkPSJQYXRoLTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgcG9pbnRzPSI5IDIgMTMgNi4xMjE5MDE3MyA5IDEwIj48L3BvbHlsaW5lPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMTIuNSw2IEwxLjYxODY1MjM0LDYiIGlkPSJMaW5lLTMiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIC8+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9nPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9nPgogICAgICAgICAgICAgICAgICAgICAgICA8L2c+CiAgICAgICAgICAgICAgICAgICAgPC9nPgogICAgICAgICAgICAgICAgPC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiB2aWV3Ym94PSIwIDAgMjQgMjQiPgogICAgICAgIDx0aXRsZT5jb3B5cmlnaHQ8L3RpdGxlPgogICAgICAgIDxwYXRoIGQ9Ik0xMiAyMC4wMTZxMy4yODEgMCA1LjY0OC0yLjM2N3QyLjM2Ny01LjY0OC0yLjM2Ny01LjY0OC01LjY0OC0yLjM2Ny01LjY0OCAyLjM2Ny0yLjM2NyA1LjY0OCAyLjM2NyA1LjY0OCA1LjY0OCAyLjM2N3pNMTIgMi4wMTZxNC4xMjUgMCA3LjA1NSAyLjkzdDIuOTMgNy4wNTUtMi45MyA3LjA1NS03LjA1NSAyLjkzLTcuMDU1LTIuOTMtMi45My03LjA1NSAyLjkzLTcuMDU1IDcuMDU1LTIuOTN6TTExLjg1OSA5LjE0MXEtMS44NzUgMC0xLjg3NSAyLjcxOXYwLjI4MXEwIDIuNzE5IDEuODc1IDIuNzE5IDAuNzAzIDAgMS4xNzItMC4zOTh0MC40NjktMS4wMDhoMS43ODFxMCAxLjE3Mi0xLjAzMSAyLjA2My0wLjk4NCAwLjg0NC0yLjM5MSAwLjg0NC0xLjg3NSAwLTIuODU5LTEuMTI1dC0wLjk4NC0zLjA5NHYtMC4yODFxMC0xLjkyMiAwLjkzOC0zIDEuMTI1LTEuMjY2IDIuOTA2LTEuMjY2IDEuNTQ3IDAgMi40MzggMC44OTEgMC45ODQgMC45ODQgMC45ODQgMi4yOTdoLTEuNzgxcTAtMC4zMjgtMC4xNDEtMC42MDktMC4yMzQtMC40NjktMC4zMjgtMC41NjMtMC40NjktMC40NjktMS4xNzItMC40Njl6IiAvPgogICAgICAgIDwvc3ZnPg==)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld2JveD0iMCAwIDE3IDE3Ij4KICAgICAgICAgICAgPHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTYuNjg5MjQyNiwwLjMxMTAxNDA1NyBDMTYuMjc0ODk5NCwtMC4xMDM2NzEzNTIgMTUuNjA5OTc1MywtMC4xMDM2NzEzNTIgMTUuMTk1MjQxLDAuMzExMDE0MDU3IEw4LjQ5OTk1MTEyLDcuMDA1NTE0NjUgTDEuODA1MTUwMSwwLjMxMTAxNDA1NyBDMS4zOTAzMTgwNCwtMC4xMDM2NzEzNTIgMC43MjU0OTE3MTgsLTAuMTAzNjcxMzUyIDAuMzExMDUwNzI1LDAuMzExMDE0MDU3IEMtMC4xMDM2ODM1NzUsMC43MjU0MDYxOTUgLTAuMTAzNjgzNTc1LDEuMzkwMTU0MTQgMC4zMTEwNTA3MjUsMS44MDQ5MzczMSBMNy4wMDYzNDA1OCw4LjQ5ODk0OTExIEwwLjMxMTA1MDcyNSwxNS4xOTM0NDk3IEMtMC4xMDM2ODM1NzUsMTUuNjA4MTM1MSAtMC4xMDM2ODM1NzUsMTYuMjcyOTgwOCAwLjMxMTA1MDcyNSwxNi42ODcyNzUyIEMwLjUxNDIxMzgyNiwxNi44OTA4MDU0IDAuNzg4MDYzNjA3LDE3IDEuMDU0Mjg3NDQsMTcgQzEuMzIwMTIwMiwxNyAxLjU5Mzg3MjIxLDE2Ljg5ODQzMDQgMS43OTcxMzMwOCwxNi42ODcyNzUyIEw4LjQ5MjMyNTE3LDkuOTkyODcyMzYgTDE1LjE4NzYxNSwxNi42ODcyNzUyIEMxNS4zOTA3NzgxLDE2Ljg5MDgwNTQgMTUuNjY0NjI3OSwxNyAxNS45MzAzNjI5LDE3IEMxNi4yMDQyMTI3LDE3IDE2LjQ3MDQzNjUsMTYuODk4NDMwNCAxNi42NzM1OTk2LDE2LjY4NzI3NTIgQzE3LjA4ODMzMzksMTYuMjcyOTgwOCAxNy4wODgzMzM5LDE1LjYwODEzNTEgMTYuNjczNTk5NiwxNS4xOTM0NDk3IEw5Ljk5NDA1MDQ5LDguNDk4OTQ5MTEgTDE2LjY4OTI0MjYsMS44MDQ5MzczMSBDMTcuMTAzNTg1OCwxLjM5MDE1NDE0IDE3LjEwMzU4NTgsMC43MjU0MDYxOTUgMTYuNjg5MjQyNiwwLjMxMTAxNDA1NyIgLz4KICAgICAgICA8L3N2Zz4=)
+
+© Rostislav Sedlacek / Adobe Stock; Anerkennung in Deutschland
+
+[](/html/en/getting-recognition.php "How do I get recognition? Find out more here!")
+
+#### How do I get recognition?
+
+Would you like to work in your occupation or profession in Germany? Find out here how to get recognition!
+
+Read more ![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTRweCIgaGVpZ2h0PSIxMHB4IiB2aWV3Ym94PSIwIDAgMTQgMTAiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICAgICAgICAgICAgICAgICAgPGcgaWQ9IlN5bWJvbHMiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogICAgICAgICAgICAgICAgICAgICAgICA8ZyBpZD0iTW9sZWvDvGxlL0xpbmsvVGV4dGxpbmsvcm90IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTEyLjAwMDAwMCwgLTcuMDAwMDAwKSIgc3Ryb2tlPSIjQ0QxNDFFIiBzdHJva2Utd2lkdGg9IjIiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPGcgaWQ9Ikdyb3VwLTUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuMDAwMDAwLCAtMS4wMDAwMDApIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZyBpZD0iTW9sZWvDvGxlL0xpbmsvUGZlaWwvcmVjaHRzL3JvdCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEyLjAwMDAwMCwgNy4wMDAwMDApIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHBvbHlsaW5lIGlkPSJQYXRoLTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgcG9pbnRzPSI5IDIgMTMgNi4xMjE5MDE3MyA5IDEwIj48L3BvbHlsaW5lPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMTIuNSw2IEwxLjYxODY1MjM0LDYiIGlkPSJMaW5lLTMiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIC8+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9nPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9nPgogICAgICAgICAgICAgICAgICAgICAgICA8L2c+CiAgICAgICAgICAgICAgICAgICAgPC9nPgogICAgICAgICAgICAgICAgPC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiB2aWV3Ym94PSIwIDAgMjQgMjQiPgogICAgICAgIDx0aXRsZT5jb3B5cmlnaHQ8L3RpdGxlPgogICAgICAgIDxwYXRoIGQ9Ik0xMiAyMC4wMTZxMy4yODEgMCA1LjY0OC0yLjM2N3QyLjM2Ny01LjY0OC0yLjM2Ny01LjY0OC01LjY0OC0yLjM2Ny01LjY0OCAyLjM2Ny0yLjM2NyA1LjY0OCAyLjM2NyA1LjY0OCA1LjY0OCAyLjM2N3pNMTIgMi4wMTZxNC4xMjUgMCA3LjA1NSAyLjkzdDIuOTMgNy4wNTUtMi45MyA3LjA1NS03LjA1NSAyLjkzLTcuMDU1LTIuOTMtMi45My03LjA1NSAyLjkzLTcuMDU1IDcuMDU1LTIuOTN6TTExLjg1OSA5LjE0MXEtMS44NzUgMC0xLjg3NSAyLjcxOXYwLjI4MXEwIDIuNzE5IDEuODc1IDIuNzE5IDAuNzAzIDAgMS4xNzItMC4zOTh0MC40NjktMS4wMDhoMS43ODFxMCAxLjE3Mi0xLjAzMSAyLjA2My0wLjk4NCAwLjg0NC0yLjM5MSAwLjg0NC0xLjg3NSAwLTIuODU5LTEuMTI1dC0wLjk4NC0zLjA5NHYtMC4yODFxMC0xLjkyMiAwLjkzOC0zIDEuMTI1LTEuMjY2IDIuOTA2LTEuMjY2IDEuNTQ3IDAgMi40MzggMC44OTEgMC45ODQgMC45ODQgMC45ODQgMi4yOTdoLTEuNzgxcTAtMC4zMjgtMC4xNDEtMC42MDktMC4yMzQtMC40NjktMC4zMjgtMC41NjMtMC40NjktMC40NjktMS4xNzItMC40Njl6IiAvPgogICAgICAgIDwvc3ZnPg==)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgdmlld2JveD0iMCAwIDE3IDE3Ij4KICAgICAgICAgICAgPHBhdGggZmlsbD0iI2ZmZmZmZiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTYuNjg5MjQyNiwwLjMxMTAxNDA1NyBDMTYuMjc0ODk5NCwtMC4xMDM2NzEzNTIgMTUuNjA5OTc1MywtMC4xMDM2NzEzNTIgMTUuMTk1MjQxLDAuMzExMDE0MDU3IEw4LjQ5OTk1MTEyLDcuMDA1NTE0NjUgTDEuODA1MTUwMSwwLjMxMTAxNDA1NyBDMS4zOTAzMTgwNCwtMC4xMDM2NzEzNTIgMC43MjU0OTE3MTgsLTAuMTAzNjcxMzUyIDAuMzExMDUwNzI1LDAuMzExMDE0MDU3IEMtMC4xMDM2ODM1NzUsMC43MjU0MDYxOTUgLTAuMTAzNjgzNTc1LDEuMzkwMTU0MTQgMC4zMTEwNTA3MjUsMS44MDQ5MzczMSBMNy4wMDYzNDA1OCw4LjQ5ODk0OTExIEwwLjMxMTA1MDcyNSwxNS4xOTM0NDk3IEMtMC4xMDM2ODM1NzUsMTUuNjA4MTM1MSAtMC4xMDM2ODM1NzUsMTYuMjcyOTgwOCAwLjMxMTA1MDcyNSwxNi42ODcyNzUyIEMwLjUxNDIxMzgyNiwxNi44OTA4MDU0IDAuNzg4MDYzNjA3LDE3IDEuMDU0Mjg3NDQsMTcgQzEuMzIwMTIwMiwxNyAxLjU5Mzg3MjIxLDE2Ljg5ODQzMDQgMS43OTcxMzMwOCwxNi42ODcyNzUyIEw4LjQ5MjMyNTE3LDkuOTkyODcyMzYgTDE1LjE4NzYxNSwxNi42ODcyNzUyIEMxNS4zOTA3NzgxLDE2Ljg5MDgwNTQgMTUuNjY0NjI3OSwxNyAxNS45MzAzNjI5LDE3IEMxNi4yMDQyMTI3LDE3IDE2LjQ3MDQzNjUsMTYuODk4NDMwNCAxNi42NzM1OTk2LDE2LjY4NzI3NTIgQzE3LjA4ODMzMzksMTYuMjcyOTgwOCAxNy4wODgzMzM5LDE1LjYwODEzNTEgMTYuNjczNTk5NiwxNS4xOTM0NDk3IEw5Ljk5NDA1MDQ5LDguNDk4OTQ5MTEgTDE2LjY4OTI0MjYsMS44MDQ5MzczMSBDMTcuMTAzNTg1OCwxLjM5MDE1NDE0IDE3LjEwMzU4NTgsMC43MjU0MDYxOTUgMTYuNjg5MjQyNiwwLjMxMTAxNDA1NyIgLz4KICAgICAgICA8L3N2Zz4=)
+
+© © deagreez / Adobe Stock
+
+[](/html/en/faq.php "To the FAQs")
+
+#### FAQ
+
+Here you can find the answers to frequently asked questions about the recognition of foreign professional qualifications in Germany and on other subjects.
+
+Read more ![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTRweCIgaGVpZ2h0PSIxMHB4IiB2aWV3Ym94PSIwIDAgMTQgMTAiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayI+CiAgICAgICAgICAgICAgICAgICAgPGcgaWQ9IlN5bWJvbHMiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPgogICAgICAgICAgICAgICAgICAgICAgICA8ZyBpZD0iTW9sZWvDvGxlL0xpbmsvVGV4dGxpbmsvcm90IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTEyLjAwMDAwMCwgLTcuMDAwMDAwKSIgc3Ryb2tlPSIjQ0QxNDFFIiBzdHJva2Utd2lkdGg9IjIiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPGcgaWQ9Ikdyb3VwLTUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAuMDAwMDAwLCAtMS4wMDAwMDApIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8ZyBpZD0iTW9sZWvDvGxlL0xpbmsvUGZlaWwvcmVjaHRzL3JvdCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEyLjAwMDAwMCwgNy4wMDAwMDApIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHBvbHlsaW5lIGlkPSJQYXRoLTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgcG9pbnRzPSI5IDIgMTMgNi4xMjE5MDE3MyA5IDEwIj48L3BvbHlsaW5lPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMTIuNSw2IEwxLjYxODY1MjM0LDYiIGlkPSJMaW5lLTMiIHN0cm9rZS1saW5lY2FwPSJzcXVhcmUiIC8+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9nPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9nPgogICAgICAgICAgICAgICAgICAgICAgICA8L2c+CiAgICAgICAgICAgICAgICAgICAgPC9nPgogICAgICAgICAgICAgICAgPC9zdmc+)

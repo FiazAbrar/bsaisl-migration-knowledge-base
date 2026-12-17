@@ -17,6 +17,7 @@ Countries:
 - [South Korea](countries/south-korea/) (draft, under review)
 - [Japan](countries/japan/) (draft, under review)
 - [Brunei](countries/brunei/) (draft, under review)
+- [Germany](countries/germany/) (first version, 17 Dec 2026: study, skilled work, training, the Opportunity Card, family)
 - [United States](countries/united-states/) (first version: Prothom Alo reporting plus an official-source pass, 24 Nov 2026)
 - [Canada](countries/canada/) (first version: Prothom Alo reporting plus an official-source pass, 24 Nov 2026)
 - [United Kingdom](countries/united-kingdom/) (first version: Prothom Alo reporting plus an official-source pass, 24 Nov 2026)
@@ -33,7 +34,7 @@ For all countries:
 - [Illegal routes](global/illegal-routes/): the irregular routes people are sold, how they end, and the law and help in Bangladesh
 - [Sending money home](global/money/): ways to send and what each costs, the incentive, exchange rates, hundi, the Wage Earners' Development Bond and the Probashi Card
 - [Services for migrants and their families](global/services/): training, loans, the Welfare Board, help in a war or disaster, deaths abroad, reintegration
-- [Other destinations](global/other-destinations/): 24 countries with no doc of their own yet, from Prothom Alo reporting
+- [Other destinations](global/other-destinations/): 23 countries with no doc of their own yet, from Prothom Alo reporting
 
 Each country and global folder has the same files:
 
