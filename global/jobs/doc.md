@@ -17,7 +17,7 @@ About seven in ten people (about 492,000) went with no trade on the visa: loader
 
 ## Loading and unloading in Saudi Arabia (load-unload visa)
 
-The most common job name for Saudi Arabia in 2026: about 105,700 people. In practice it is mostly the old "free visa" under a new name. Saudi Arabia stopped giving visas for plain "worker" (amel adi, আমেল আইদি), and sellers moved to load-unload (লোড আনলোড), several people who film from Saudi Arabia say, two of them sellers. Some real companies use the name too.
+The most common job name for Saudi Arabia in 2026: about 105,700 people. In practice it is mostly the old "free visa" under a new name. Saudi Arabia stopped giving visas for plain "worker" (amel adi, আমেল আইদি), and sellers moved to load-unload (লোড আনলোড), several people who film from Saudi Arabia say, three of them sellers. Some real companies use the name too.
 
 ### What happens to people on a load-unload visa
 
