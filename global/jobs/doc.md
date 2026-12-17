@@ -6,7 +6,9 @@ How many Bangladeshis were cleared to go for each kind of work from 1 January to
 
 The counts show who was cleared to leave. They don't show what work people really found, what they earned, or how many places are left. The job on the visa may not be the job you get, and the counts can't show when that happens. A small number doesn't prove there is no work, and a large one doesn't prove the work is good.
 
-**Stories from YouTube are one person's word.** Many parts below use what people say in videos. Some may be wrong, and some people who make videos sell visas or bring customers to agencies. We checked each video for signs of selling, but we can't be sure about everyone. Where we quote a seller, we say so. Use these stories to know what to ask. Don't pay anyone, or send anyone your passport, because of a video.
+**Stories from YouTube are one person's word.** Many parts below use what people say in videos. Some may be wrong, and some people who make videos sell visas or bring customers to agencies. We checked each video for signs of selling, but we can't be sure about everyone. Where we quote a seller, we say so. Use these stories to know what to ask. Don't pay anyone, or send anyone your passport, because of a video. What a working day is like is under each job. What is left after food, what other nationalities pay, and what to do when pay stops: see What is left at the end of the month.
+
+**Thinking of learning a trade first?** Which one, where, what it costs and whether it pays: Skills and training guide.
 
 In all, 707,397 people were cleared in 2026, 63,090 of them women [JC0001]. From January to November it was 675,052, against 1,012,969 in the same months of 2025 [JC0002]. Saudi Arabia 375,161; Singapore 74,626; Qatar 57,052; Maldives 39,398; Kuwait 34,619; UAE 23,124; Jordan 15,402; Italy 9,696 [JC0003].
 
@@ -208,7 +210,31 @@ A door installer (interviewed by MX Saidur Rahman, September 2026) started at S$
 > **Need to know**
 > - How many people fail the test in Bangladesh? A worker who took it in 2014 says 21 of 30 did (Hello Visa BD, September 2023) [JS0045]; the presenter of Life in Singapore (MR) says 1% do (September 2025) [JS0046].
 > - How long do people wait for an IPA after passing?
-> - What do new workers pay for a bed, and what do they earn on days without work?
+> - What do new workers earn on days without work? (For a bed, Ripon, a shipyard worker there for 14 years, paid nearly S$200 a month in October 2024 [WK0161].)
+
+### A building worker's day in the Gulf
+
+**Hours.** Musa, a labourer on a big site in Jeddah (MK Musa Ahmed, October 2022), worked from 7 am to 5 pm, with an hour's break and Friday off [WK0010, WK0011, WK0012]. He had been two years in the country and 15 days on this site [WK0237, WK0236]. Rana, a carpenter on a villa site in Dubai (Rana vlogs & tips, March 2023), left the site at 6 pm, then had another hour and a half to two hours at the company's yard [WK0001]. That day he worked until about 10 pm [WK0002].
+
+**Heat.** The work isn't the hard part, Musa says, the sun is [WK0014]. On his second day in full sun he had a fever [WK0013]. It can harm you for life:
+
+- About 90 of the nearly 900 people on dialysis at Nepal's kidney centre had worked in the Gulf, its chief doctor told the Vital Signs group (2023) [WK0130].
+- A Nepali plumber whose kidneys failed in Qatar had worked where more than 100 men shared one water cooler [WK0129].
+
+Ask who brings water to the site and how many men share it. Work in the open is banned in the middle of the day in summer (for example Saudi Arabia guide, Hours, rest and leave).
+
+**Height.** Scaffolding is dangerous work, says a Bangladeshi scaffolder at a site in Saudi Arabia (Gaffar Miah Official, October 2022) [WK0150]. Another at the same site, three years there, says never go up without the harness [WK0152]. Pay was SR 1,200 to 1,300 [WK0151].
+
+**The mason's helper** has one of the hardest jobs. Hossain, who films in Saudi Arabia, tried plastering for one day and his nose bled (December 2021) [WK0016].
+
+| Work | Pay |
+|---|---|
+| Labourer, Jeddah, two years in the country (2022) | SR 2,200 for 9 hours of work a day [WK0009, WK0010]. Not a starter's pay: new labourers are sent on about SR 1,100 (Saudi Arabia guide, What the job pays) |
+| Mason's helper by the day, Saudi Arabia (2021) | SR 80 to 100 a day [WK0015] |
+| Mason's helper, new, Dubai (2023) | AED 1,100 to 1,300 a month, less at a supply company; AED 50 to 60 a day for day work [WK0004, WK0003] |
+| Labourer, Dubai (2026) | AED 1,000 for 8 hours, AED 1,300 to 1,600 with overtime [WK0106, WK0219, WK0105] |
+
+Day work for anyone but your own employer is illegal in both countries, whatever it pays. What newer men get: Saudi Arabia guide, What people who went say; Qatar guide, What people who went say.
 
 ## Cleaning
 
@@ -260,6 +286,14 @@ If it goes wrong, complain before you leave the job. Walking out can get you rep
 > - How do women in hospital cleaning get on?
 > - What does each cleaning visa sell for in late 2026?
 
+### Cleaning in Kuwait and Qatar
+
+**Kuwait.** One new man was still on the old pay after the Embassy's KD 90 minimum began in August 2025. From Rajshahi, three months in Kuwait on a government contract, he told the channel Monir Mirza Eid in November 2025 that he had paid Tk 8 lakh [WK0031] and came for Tk 30,000 a month [WK0032], which is KD 75. The KD 90 rule was made but not applied yet, it was said in the same interview [WK0033]. He doesn't think three years will bring his money back [WK0034]; four, it was said [WK0232]. By our sum, KD 75 less KD 25 for food leaves about Tk 20,000 a month, so Tk 8 lakh takes about 40 months.
+
+Longer hours raise the pay. Ismail, who came in 2024, gets KD 98 for 10 hours a day in a government office [WK0028]. He has asked ever since for 16 hours at KD 140 to 150 and can't get it, because his contract is for that office [WK0030]. Some companies give it, he says; his doesn't [WK0233]. So don't count a second shift in your pay unless it is in the contract. He also sat 10 to 15 days without work when he came [WK0234].
+
+**Qatar.** A Nepali cleaner on the Doha metro had QR 1,200 basic and two hours' overtime a day, with food, transport and laundry from the company (Gulf2Europe Consultantcy, May 2023) [WK0099, WK0100]. That is 12 hours in all with two hours' break, and four days off a month [WK0255, WK0256]. At a supply company you don't get all that, he says [WK0101].
+
 ## Warehouse, packing and shops
 
 ### Warehouse, packing and shop-floor work in Saudi Arabia
@@ -290,7 +324,7 @@ The Noon row is motorcycle delivery, at least 18 to 20 orders a day [JW0017]. Th
 
 Recruiters put most low-skilled pay at SR 800 to 1,000 (Saudi Arabia guide, What the job pays). By law, hours over 8 a day are overtime with extra pay (Saudi Arabia guide, Hours, rest and leave).
 
-A Bangladeshi in a small shop, on a visa that was free from his uncle, was content in December 2023 (interviewed by Shahin Hossain Official): SR 2,000 for 12 hours a day [JW0018, JW0019], no day off [JW0020], room, food and iqama paid [JW0021]. But he had come as a house driver [JW0023], and that visa doesn't allow shop work (Saudi Arabia guide, If a relative or friend offers you a visa).
+A Bangladeshi in a small shop, on a visa that was free from his uncle, was content in December 2023 (interviewed by Shahin Hossain Official): SR 2,000 for 12 hours a day [JW0018, JW0019], no day off [JW0020], room, food and iqama paid [JW0021]. But he had come as a house driver [JW0023], and that visa doesn't allow shop work (Saudi Arabia guide, If a relative or friend offers you a visa). In June 2022 a Bangladeshi five years in a supermarket there, who had moved over from another sponsor, told Saudi 360 Lifestyle that he worked 12 hours a day for SR 2,500 [WK0143].
 
 **The work:** finding, scanning, packing and labelling goods [JW0037], on your feet [JW0038]. The advert adds loading lorries at night [JW0045] and asks for basic English [JW0046].
 
@@ -311,11 +345,25 @@ If pay stops, don't just stop going: you can be reported absent and become illeg
 > - What do people pay for these visas in 2026?
 > - How many find the job named on the visa?
 
+### Security guard
+
+Easier on the body, hard on sleep: most posts are 12 hours.
+
+- **Qatar, a villa compound (I'm Shakil, March 2025):** guards do a fixed 12 hours with no overtime pay, for QR 1,600 basic, with one day off a month [WK0047, WK0048, WK0049]. Shakil, a maintenance man there who was covering for one, says you may not sleep, and you answer for any stranger who gets in [WK0050]. But he calls it an easy job, inside with air conditioning [WK0220]. Where overtime is paid, guards pass QR 2,000, he says [WK0221].
+- **Qatar, another compound (Samar007 Vlogs, July 2024):** a Nepali guard was promised QR 1,800 with food inside it, and got it [WK0102]. But in his second month his 8 hours became 12 and his weekly day off stopped [WK0103]. He was told the extra hours would be paid, but not how much [WK0222].
+- **Dubai (Jaasbin Gu Rong, October 2024):** this guard was on the bus at 7:20 am and still on duty at 8:20 pm [WK0135, WK0134]. His full month is AED 2,075, or AED 300 less if he takes his days off [WK0132]. He was paid AED 1,825, after two days absent [WK0131].
+- **UAE, a school (Suman vlog1995, February 2026):** 12 hours, and two more going and coming [WK0096]. At a mall you may stand all 12 [WK0097].
+
+**Transguard, Dubai.** Emon UAE, who gives a phone number for people who want the job, says it pays AED 1,920, of which AED 1,200 is basic (September 2026) [WK0111]. That is without overtime. You sit the English test again after you land, with a second try [WK0238]. Then comes the guards' exam (SIRA), which the AED 720 allowance depends on. Fail either for good and you are offered other work, or sent home [WK0113, WK0239]. So don't pay a guard's price if your English is weak.
+
+In Qatar total work may not pass 10 hours a day (Qatar guide, What the job pays, and how workers live). Few new work visas for the UAE are being given now (United Arab Emirates guide, Is it open now, and who can go?).
+
 ## Driving
 
 About 48,400 people: Kuwait 19,600, Qatar 14,400, Saudi Arabia 10,100, UAE 2,600 [JC0006]. A driver visa is not a driving licence.
 
 - **Kuwait and Qatar:** see the next two parts.
+- **Delivery riders:** see Delivery riders: which countries, and what it costs.
 - **Saudi Arabia:** company drivers need the skill test [JC0032] (Saudi Arabia guide, Step 3: Pass the skill test) as well as a Saudi licence (Saudi Arabia guide, House drivers).
 - **UAE:** visas have almost stopped (4,442 cleared in September for all jobs, 120 in November) [JC0027].
 - **Singapore:** service and factory firms may hire as heavy-vehicle drivers only people who already held a Singapore licence for them on 1 September 2025. Chemical and process plants have their own driver jobs (Singapore guide, Step 1: Check you qualify and which jobs are open).
@@ -390,6 +438,79 @@ The man who runs K Danger2 in Qatar filmed streets full of parked cars during Ei
 > - How many new drivers never get a licence, and what happens to them?
 > - Who usually pays the driving school for a house driver?
 
+### Delivery riders: which countries, and what it costs
+
+About 2,000 people were cleared in 2026 as riders, delivery men or motorcycle drivers: UAE 788, Maldives 585, Serbia 350, Saudi Arabia 109, Romania 68, Moldova 50, Qatar 33 [WK0170]. "Delivery man" may mean food, shop goods or parcels. The counts don't say. They include a few couriers and lunch carriers, and Saudi Arabia's are nearly all motorcycle drivers.
+
+| | May | June | July | Aug | Sept | Oct | Nov | 1 to 16 Dec |
+|---|---|---|---|---|---|---|---|---|
+| UAE [WK0171] | 107 | 120 | 134 | 46 | 323 | 58 | 0 | 0 |
+| Maldives [WK0172] | 28 | 22 | 54 | 60 | 67 | 79 | 102 | 57 |
+| Serbia [WK0173] | 21 | 0 | 3 | 4 | 1 | 0 | 73 | 175 |
+
+**UAE: stopped for now.** Nobody was cleared as a rider in November or the first half of December [WK0171]. Pay nobody for a UAE rider visa today. If it opens again, reckon with about Tk 5.5 lakh before you earn for yourself: Tk 3.5 lakh to go and about AED 6,000 owed to the company (our sum), and your food on top. In 2026:
+
+- **To go:** about Tk 3.5 lakh in Bangladesh, says NextStep International, a channel in Dubai that advises people on these jobs (May 2026) [WK0176].
+- **The licence:** AED 3,200 and up, says Shakib, a rider there (Nurul Absar Vlog, October 2026), or AED 5,000 to 7,000 for a package with unlimited tries [WK0180]. Each failed test costs about AED 800 more [WK0181]. If the company pays first, it takes it back from your pay: after three months a rider owes it about AED 6,000 for licence and bed, says NextStep [WK0178].
+- **Living:** room, food and pocket money are yours, about AED 1,000 a month, it says [WK0216].
+- **The bike:** in 2022 the company gave the bike and phone either way, says Sumon, a worker in Dubai (August 2022). On fixed pay it also paid the fuel and data; paid by the order, you paid them [WK0183, WK0184]. By 2025 a Careem rider paid AED 1,100 a month to his company (next part).
+- **Pay:** AED 7.5 an order, said a man hired by Dubai Taxi who hadn't started riding, in a recruiter's film (ShekOne Overseas, August 2025) [WK0185]. In the first month on commission you may keep Tk 40,000 to 70,000, says Shakib [WK0182]. NextStep says many new men struggle to make AED 500 to 700 [WK0179]. At that, you are short every month at first. Ask if the app guarantees a monthly minimum: Shakib says one pays at least AED 3,300, and Talabat has none [WK0217].
+- **Permit and hours:** you need the transport authority's permit (RTA) before you ride [WK0218]. From 1 January 2027 federal rules also ban riding without a valid professional permit, carrying orders in a backpack and carrying a passenger [WK0186]. Nobody may drive more than nine hours in 24 from that day [WK0214]; the report doesn't say if that covers motorcycles.
+
+**Maldives: open, and growing.** Most are listed only as delivery men, so the job may not be riding at all, and we found no Bangladeshi rider there telling his own pay or price.
+
+- **Licence:** since April 2025 a foreigner must pass a driving test there, whatever licence he holds [WK0187]. Bangladesh's licence is on the list the Maldives recognises [WK0188].
+- **The bike** can't be in your name: in December 2025 the government stopped registering vehicles for foreigners [WK0189], for as long as the road law was being rewritten. A new one was ratified in August 2026 [WK0215]; we couldn't find whether it changes this. So count on the bike being the employer's. Ask who pays fuel, repairs and fines.
+- **Pay:** the only rider we found is an Indian on a small island (Gulf Info Hindi, July 2023). He says people there make 30,000 to 40,000 Indian rupees a month, and to come through a friend, not an agent [WK0190, WK0191]. He brings men over himself [WK0240].
+- What newcomers pay for any job: see Working in the Maldives.
+
+**Serbia: the counts jumped in November and December, and so should your care.** The ministry's approval is needed for each person, and people with real visas have been stopped (Other destinations guide, Serbia, Is it open, and how people go).
+
+- **You may not get the job.** Many from his area came for food delivery or food packing and were given other work, says Shahidul, who films in Serbia (Shahidul Islam Italy, December 2025) [WK0200]. Then the pay is EUR 500 to 600, perhaps only 400, with a room and food from the company [WK0201, WK0230, WK0231].
+- **If you do get it,** you pay the company to work. A rider from Rajshahi, over six months there, pays it 3,000 dinars every day for room, bicycle and tax (Euro TV 24, December 2025) [WK0196]. That is 90,000 a month, whether he rides or not [WK0229]. Another rider, six weeks in, says an order pays at least 172 dinars [WK0192]. At that rate the first 17 or 18 orders of every day go to the company (our sum).
+- **What is left:** the Rajshahi rider works on a motorbike account, which pays extra [WK0227], and does 30 to 35 orders a day [WK0197]. A man who works 10 to 12 hours every day can make Tk 1 lakh after that, he says, but not everybody can [WK0198, WK0199]. His food comes from tips [WK0228].
+- **Licence:** a rider six weeks into the job said in July 2026 that his electric bicycle needs none (AM Official Boys) [WK0193]. **Since 27 June 2026 that is wrong for a bike like his.** A bike that can move without pedalling, has a motor over 250 watts or helps you above 25 km/h counts as a moped [WK0210, WK0211]. It needs at least an AM driving licence [WK0212], registration, insurance and a helmet [WK0213]. Ask the company which kind it gives, and who pays if the police stop you. A crash is quite likely, the same rider says [WK0195].
+- **Price:** Tk 14 to 15 lakh in December 2026 (Other destinations guide, Serbia, What it costs and pays).
+
+**Others.** In Moldova, a Glovo rider from Cumilla says he can send home Tk 1 to 1.1 lakh a month for 10 to 12 hours a day (Deshi Bhai Probashe, July 2026, a channel that also makes videos about agencies) [WK0202]. The company takes his room rent out of his pay first [WK0257], and winter is very hard [WK0203]. Only 50 people were cleared for it there. Saudi Arabia and the UAE in detail: the next part. Qatar: see Driving in Qatar.
+
+> **Need to know**
+> - Why were no riders cleared for the UAE after October 2026, and will it start again?
+> - What does a Bangladeshi delivery man in the Maldives earn, and what did he pay?
+> - Of the 248 cleared for Serbia since November 2026, how many really deliver food?
+> - Does Serbia accept a Bangladeshi licence for a moped, as that rider says? Are couriers being stopped?
+
+### Riding for a food app: targets, fines and crashes in Saudi Arabia and the UAE
+
+Equidem, a labour rights group, interviewed 108 riders in these two countries from 2023 to 2025 [WK0115]. 70% had paid to get the job [WK0116]. 31% had agreed to other terms before they left home [WK0118]. 9% had been badly hurt in a crash [WK0117]. They weren't chosen at random, so this isn't a rate for all riders.
+
+**You are paid by the order.** There is no basic pay, says Tusher, who rides for Keeta in Saudi Arabia (Tusher Express, February 2026) [WK0066]. Some men at his company do 600 to 700 orders and draw SR 5,000 to 7,000 [WK0225]. He only fills his target, because rushing for more risks a crash [WK0226].
+
+| Saudi Arabia, HungerStation | What the month brings |
+|---|---|
+| 450 orders, 15 a day with no day off, May 2026 | SR 2,100 to 2,400 at the company of a rider who films as Lavlo [WK0059]. It was SR 3,000 when he began [WK0060]. His company still pays the fuel, repairs and phone bill [WK0064] |
+| 450 orders, another company, March 2025 | SR 2,000; with 400 to 449 orders SR 4 each [WK0223], with 300 only SR 3 each [WK0123] |
+| 300 orders when the target was 401, March 2025 | SR 687 for one man, after a cut of SR 1,313, his friend told Equidem [WK0122] |
+
+- **The target may be out of your hands.** A Bangladeshi rider told Equidem that his app wasn't sending even 200 orders, and that his company threatened him with pay cuts and the police [WK0124].
+- **The hours:** to log 10 hours on the app you are out 11 or 12, says Lavlo [WK0062].
+- **Fines:** SR 50 for the third order you cancel in a day [WK0061].
+- **Crashes:** Lavlo has had several [WK0063]. A small one that stops you for two months puts you six months behind, says Tusher [WK0068].
+- **The start:** you wait for the iqama, then the licence, then the app account, before your first order [WK0069].
+
+**In the UAE the rider often pays the costs.** A Bangladeshi riding for Careem told Equidem in March 2025 what goes out each month: AED 1,100 to the company for the bike, AED 600 for fuel, about AED 800 for food and bed [WK0119]. That is AED 2,500 before he keeps anything: at AED 7.50 to 8 an order, the first 310 to 330 orders of the month (our sum). His licence had cost him AED 4,500 [WK0120]. An order pays little: Kaif, an Indian rider for Talabat in Dubai (Kaif Travelouge, January 2026), filmed orders worth AED 7.90, and AED 10 for a ride of about 10 km [WK0070, WK0071]. A Pakistani rider for Careem saves AED 1,500 to 1,700 when he works 16 hours a day [WK0121], and AED 1,000 to 1,200 in months when he can do only 10 to 12 [WK0224].
+
+**Before you pay, ask:**
+
+1. How many orders a month, and what do I get if the app sends fewer?
+2. Who pays for the bike, fuel, fines, repairs, insurance and licence?
+3. What do I live on until I have the licence?
+4. Is the company a licensed delivery company? In Saudi Arabia a foreigner may ride only for one (Saudi Arabia guide, What people who went say). Through an agency you may land on a free visa, Lavlo warns [WK0065], and riding on one is illegal.
+
+### A house driver's day in Saudi Arabia
+
+There are no fixed hours. The family can ring at any time, says Mamun, a house driver there (Mamun On The Go, April 2022) [WK0144]. Some days he drives less than four hours [WK0145]. Where there is no maid, the driver may have to clean inside too [WK0146]. Everything depends on the family, so ask to speak to the driver before you. Pay and rules: Saudi Arabia guide, What people who went say.
+
 ## Any work in the Maldives
 
 ### Working in the Maldives
@@ -451,6 +572,85 @@ Employers lose their places for electricians and hairdressers in December 2027. 
 > - What hours do shops and restaurants work?
 > - What do room and food cost?
 
+## What is left at the end of the month
+
+This part, and the parts on a working day under each job, come from about 50 videos (2021 to 2026), mostly men filming their own work, and from three studies. Men who are doing well film more than men in trouble, and few show a payslip. So this shows what can happen, not how often. "Taka" in these videos often means riyal, dinar or dirham.
+
+### What men really keep
+
+"Keeps" is before loan payments and before anything the family needs.
+
+| Who and when | Gets a month | What goes out | Keeps |
+|---|---|---|---|
+| Sabbir, two years in a restaurant in Saudi Arabia, telling his pay as he draws it, 1 September 2025 | SR 1,844 in a month with little overtime [WK0024, WK0243]; about SR 2,000 is usual, he says [WK0242] | food SR 300, small things SR 100 [WK0026] | SR 1,400 [WK0027], about Tk 46,000 |
+| A man on SR 1,000 in Saudi Arabia, by the sum Shuvo makes there, August 2025 | SR 1,000 | SR 500 if you live hard, SR 600 with internet and a cold drink [WK0035, WK0036] | SR 400 to 500, about Tk 13,000 to 16,500 |
+| Ismail, in a government office in Kuwait for a cleaning company, November 2026 | KD 98 for 10 hours a day [WK0028] | food | about Tk 30,000 [WK0029] |
+| An Indian labourer at Noor al Sahara in Dubai, September 2026 | AED 1,300 to 1,400 in a usual month [WK0219]; AED 1,450 to 1,600 only if he works all 30 days [WK0105] | AED 500 [WK0107] | AED 800 to 900 in a usual month, about 1,000 in a full one [WK0107], about Tk 27,000 to 34,000 |
+| A Nepali guard in his second month in Qatar, July 2024 | QR 1,800, for 8 hours a day until then [WK0102, WK0103] | his food | QR 1,500 [WK0104], about Tk 51,000 |
+| Suman, a Nepali school guard in the UAE, February 2026 | AED 2,770 for 26 days of 12 hours [WK0094, WK0096] | food AED 220 to 250 [WK0095], and AED 80 for the phone [WK0209] | about AED 2,440 (our sum) |
+| Ripon, a Bangladeshi shipyard worker 14 years in Singapore, October 2024 | under S$1,000 [WK0159] | dormitory nearly S$200, food S$200 to 250, bus and phone [WK0161, WK0162] | S$400 to 500 [WK0163], about Tk 39,000 to 48,000 |
+
+Three things make the difference:
+
+- **Who pays for food.** On SR 1,000, food and small things take half or more if you buy it all yourself, says Shuvo [WK0035, WK0036]. He doesn't believe anyone eats for SR 300; Sabbir says he does [WK0026]. If the contract gives food, most of this stays with you.
+- **Overtime.** In a month when he missed most of it, because he was filming and overslept [WK0241], Sabbir got SR 350 to 400 less [WK0025]. Nobody can promise it.
+- **What else is cut.** At a cafeteria in Dubai the workers pay part of the city's fines (Anurag Official, August 2023) [WK0008]. At Transguard in Dubai a guard pays for the company's food even if he doesn't eat it, says Emon UAE, who gives a phone number for people who want the job (September 2026) [WK0112].
+
+So do your sum on the basic pay alone, with your food taken off. If that can't pay back the loan inside the contract, the job is too dear.
+
+### What Nepalis and Indians pay for the same work
+
+Men from Nepal, India and Bangladesh share the same sites and camps, and in these videos we saw no sign that one nation is paid more than another for the same job. Nobody in them compares two payslips, though, and in October 2026 Bangladesh's law minister said Bangladeshis are paid much less (United Arab Emirates guide, What the job pays). What is clear is that they don't pay the same to get there.
+
+- **Nepal:** its government asked people who had left in the five years before 2023 and come home what they paid and earned. On average it took 3.3 months of earnings to get the cost back [WK0125]: 4.1 for Saudi Arabia, Qatar and Kuwait, 4.3 for the UAE and 3.8 for Malaysia [WK0126].
+- **Bangladesh:** the same kind of survey, of people who left in 2015 to 2018, found 17.6 months [WK0259], and 19.7 for Saudi Arabia against Nepal's 4.1 [WK0258]. The years differ, and Bangladeshis' pay was also lower, partly because it was earlier. But the main reason is the price: in dollars, a Bangladeshi paid about three times as much to reach Saudi Arabia (our rough sum).
+- **Kuwait:** Bangladeshis pay Tk 7 to 10 lakh, Indians and Nepalis Tk 50,000 to 1.5 lakh (Kuwait guide, What you pay, and what you earn and keep).
+
+What the extra buys is people in between, not a better job. Use it as a measure: divide the whole price you are asked by the first month's pay. About four is what a Nepali pays for the Gulf. Over twelve is three times that.
+
+### The room and the food
+
+- **Qatar, Industrial Area (Sanaiya):** Russell, who films there as Panda Mystery Lab, walked into a camp in May 2025. One room had two bunk beds for four men, the next had three for six [WK0167, WK0168]. The kitchen and toilets were down the passage [WK0169]. In another camp there, in September 2026, every room had four men [WK0091], with its own bathroom, a fridge and air conditioning [WK0092].
+- **Saudi Arabia:** in the camp of NSH, an Indian worker has a single bed and his own cupboard in a room for four (Gulf Knowledge Vlog, May 2026) [WK0017, WK0018]. Nobody may cook in the room, because there is a canteen [WK0019]. His earlier sponsor had 15 or 16 men and gave them a small, broken-down room [WK0020].
+- **Kuwait:** an Indian worker's company puts three beds in a room (The Rashh zone, July 2026) [WK0109]. Others stack bunks in very small rooms, he says [WK0110].
+- **Singapore:** 16 or more men sleep in one dormitory room, with no air conditioning, says Ripon [WK0164, WK0165].
+- **Malaysia:** in Kuala Lumpur, 16 hotel workers share one floor that their agent gives them, four to a room (Probashi Bhai Saab, August 2025) [WK0154, WK0155]. On a palm plantation, a house of three rooms is meant for five men, and three lived there (Ramjan Official Vlog, August 2022) [WK0021, WK0254].
+- **A house driver** who had just reached Saudi Arabia had a room so small that he lifted the bed to cook (Hasan bd official, May 2022) [WK0147].
+
+Company food isn't always a gain: food cooked for a thousand or two thousand men isn't good, says the Nepali guard in the UAE [WK0098]. If you cook, ask where, and how many men share the stove.
+
+Before you pay, ask a man who works there now to send you a short video of the room, the toilet and the kitchen. What the law says you must get is in each country's guide (for example Qatar guide, Housing, food and health care).
+
+### If the pay doesn't come: three cases that ended well and one that didn't
+
+**Ended well**
+
+- **Oman, the labour office.** An Indian worker at Althawat Holding LLC (Voicetak job info, July 2024) filed at a Sanad office in Ruwi, Muscat, for RO 3 [WK0085]. Nobody from the company came to the first three hearings, on 1, 10 and 15 August 2023 [WK0086]. The last hearing was first set six months away; they asked at the court for half an hour and got one within a week [WK0088, WK0251]. The order went his way, and he was paid at the airport as he left [WK0087]. **The case ended the job:** the permit was cancelled and they went home [WK0248]. In a friend's like case the order was RO 131 and the ticket [WK0249]. Before he filed, the company had asked for RO 500 to 1,000 to let the men go [WK0089]; after it, it threatened him with jail, and he went on [WK0250].
+- **Saudi Arabia, the labour court.** The man who films as Bagher Nati filed in August 2023 for four months' pay, food money, end-of-service money and what his transfer had cost [WK0079, WK0246]. **He had already moved to a new sponsor** [WK0245], and so had a friend who, he says, won SR 52,000 and paid the lawyer SR 6,000 or more [WK0244, WK0081, WK0247]. Two restaurant men had filed some days before, and their sponsor rang at once to settle, he says [WK0083]. An office beside the court does the form for SR 100 [WK0080]. We don't know how his own case ended. Before this, the company had put him off three or four times [WK0084]. If you still work for the sponsor you are claiming against, first see when you may move without his consent (Saudi Arabia guide, If you want to change employer).
+- **Kuwait, the Bangladesh Embassy.** Men at Captech complained to it in November 2024. It called the owner in, and the late pay was paid, the Embassy told Channel 24 [WK0139].
+
+**Ended in deportation**
+
+**A strike, then the police, in Kuwait.** The next year Captech's men weren't paid from March:
+
+1. They asked the company again and again [WK0252].
+2. On 21 July 2025 they stopped work. They didn't tell the Embassy [WK0140].
+3. On the 27th they went to Fintas police station themselves to complain [WK0253].
+4. The police held them, for the strike, which is against the law there [WK0141].
+5. Only then did the owner offer one month's pay at once and the rest in three parts. The men refused and were sent to the deportation centre [WK0142].
+6. 127 Bangladeshis were deported without their belongings, though the Embassy appealed (Kuwait guide, Before you are deported: wages and belongings).
+
+Steps 1 to 5 are the Embassy's own account to Channel 24. **If you aren't paid in Kuwait,** take the claim to the labour authority, PAM, and tell the Bangladesh Embassy the same day (Kuwait guide, If you aren't paid). Don't stop work, and don't go to the police as a group: you can lose the job, the wages and the country.
+
+**What an office can do while you wait:** in June 2026 over 100 men went together to the Manpower Ministry's centre in Singapore about unpaid pay at KPA Engineering and SK Industries, CNA reported [WK0136]. The ministry let them look for a new employer while it handled their claims [WK0137].
+
+So go to the labour office early, with your papers. Each country has its own time limit: see "If you aren't paid" in its guide. In Saudi Arabia you file within 12 months (Saudi Arabia guide, If you aren't paid).
+
+> **Need to know**
+> - What does a Bangladeshi building worker's payslip for 2026 show, line by line?
+> - How many months late does pay usually run at labour suppliers in the Gulf?
+> - Has a Bangladeshi delivery rider won back money cut for missed targets?
+
 ## How long until you get your money back
 
 Worked examples from the prices and pay above, sending home everything that is left. They leave out interest, which can make it much longer, and what you would have earned at home. They show how the sum works, not what will happen to you.
@@ -485,6 +685,15 @@ Then compare that with how long the contract and the residence card last.
 ## Farming, gardening and animals
 
 About 26,900 people: Saudi Arabia 16,600, Portugal 1,300, Kuwait 1,300, Maldives 1,200 [JC0007]. Portugal's visa goes through New Delhi (Other destinations guide, Portugal). In Oman only a farm owner with an approval can bring you (Oman guide, Step 1: Check that your route is open). In September 2026 a Bangladeshi minister said Oman wanted 5,000 farm workers and 5,000 fisheries workers and an agreement had been signed, with details still to be settled [JC0040, JC0041].
+
+### A herder's day in Saudi Arabia
+
+You live where the animals are, often alone. Two men show their day:
+
+- **Rubel, with sheep in the desert (Rubel Official 996, September 2025):** out from morning, and never back before 5 or 6 pm [WK0039]. Then another hour to an hour and a half after dark, feeding lambs and treating sick ones [WK0040]. When the owner sells, he loads sheep at 4 in the morning [WK0041]. You must learn to give injections [WK0042].
+- **An Indian goat herder (Chandan k vlog52, June 2025):** up at 5 every day [WK0043]. In the hot months he rests in his room from 11 am to 5 pm [WK0044]. His pay is 25,000 Indian rupees [WK0045], a little over SR 1,000. The owner gives food, room and bedding [WK0045], so phone credit, SR 100 to 115, is his only cost [WK0046].
+
+His owner is a good one. Others work you day and night at first, and some brokers promise a company and give you camels: see Saudi Arabia guide, What people who went say.
 
 > **Need to know**
 > - Do herders and farm hands going to Saudi Arabia need the skill test?
@@ -543,9 +752,38 @@ In April 2025 the Hello Tourist man said he saved JD 300 to 350 a month [JJ0030]
 
 About 7,400 people: Qatar 1,900, Saudi Arabia 1,900, Kuwait 1,600, Maldives 900 [JC0011]. Saudi Arabia asks for a skill test for cooks on company visas [JC0035] (Saudi Arabia guide, Step 3: Pass the skill test).
 
+### Restaurant, coffee shop and hotel work
+
+You stand all day, in kitchen heat, and the hours are long everywhere we looked.
+
+| Where | Hours a day | Pay a month | Day off |
+|---|---|---|---|
+| Al Baik, the Saudi fast-food chain, new man, Madinah (Saudi 360 Lifestyle, August 2022) | 9, plus overtime that you must do: 13 and a half in all [WK0058, WK0052] | SR 1,000 basic [WK0051], overtime on top | not said |
+| Saudi restaurants, new from Bangladesh, says Sohag, who worked in one for a year and a half (May 2024) | 10 with the lunch hour [WK0037], and overtime | SR 1,200 to 1,500, at most 1,600 [WK0038] | not said |
+| Small cafeteria, Dubai, night shift (Anurag Official, August 2023) | 6:30 pm to 6:30 am [WK0005] | low, with no overtime pay [WK0007] | none [WK0006] |
+| Restaurant helper, Kuwait, six months there (Monir Mirza Eid, November 2024) | 12 to 13 [WK0053] | KD 140 [WK0054], with food [WK0208] | none [WK0055] |
+| Cook who knows everything, same restaurant | 11 [WK0207] | KD 350 to 400 [WK0057] | not said |
+| Five-star hotel, Kuala Lumpur, through an agent (Probashi Bhai Saab, August 2025) | 12 [WK0156] | RM2,500 [WK0157], three free meals | four a month [WK0206] |
+
+- **If you are a little ill,** you still go. At the Kuwait restaurant you get leave only when you are seriously ill [WK0235]. With a fever you work; stay away and your pay is cut, or you lose the job [WK0056].
+- **A cook earns more than twice a helper** in the same kitchen [WK0054, WK0057]. Learn to cook first.
+- **At the hotel the agent sets the pay,** not the hotel: others in the same work get RM2,000, 2,200 or 2,800 [WK0158]. Ask who pays you. Malaysia's minimum of RM1,700 with four hours of overtime on 26 days would be about RM2,975 (our sum; Malaysia guide, What the job pays: a correct payslip).
+
 ## Welding
 
 About 4,300 people: Singapore 1,900, Maldives 400, Qatar 400 [JC0012]. Singapore asks for a trade test for building work (Singapore guide, Construction: the SEC(K)).
+
+### A welder in Kuwait
+
+Welding can pay twice what a cleaner gets, but the first months may be only training. A man from Kishoreganj, seven months in Kuwait, told BD Jahangir Vlog in September 2026:
+
+- He learned at a centre in Bangladesh, passed an interview and paid about Tk 7 lakh [WK0073].
+- He gets KD 180 and KD 25 for food, for eight hours a day [WK0074, WK0075, WK0076]. The pay has never been late [WK0075].
+- He sat in the room for three or four months, then the company taught him another kind of welding in its workshop, with one more test to pass [WK0077, WK0078].
+
+He calls the company "Combite Group". We think he means Combined Group, but check the name on the visa. If food takes the KD 25, Tk 7 lakh takes about 10 months to earn back, with nothing for your family and no interest.
+
+**Ask:** which kind of welding is the job, am I paid while I train, and what happens if I fail the test there?
 
 ## Electrical work
 
@@ -570,6 +808,12 @@ About 900 people, just over half of them to Qatar and the UAE (about 240 each) [
 ## Phone, mobile and electronics repair
 
 Almost closed. About 400 people went for phone, electronics or telecom repair: Saudi Arabia 200, Maldives 100 [JC0018]. Saudi Arabia has kept selling and repairing phones for Saudis since 2016 [JC0043, JC0044], so a "mobile technician" visa there needs a hard look. So few people go for this that you should compare the roads above too. South Korean factories take Bangladeshis for electrical and electronics work through BOESL, with a Korean language test first (South Korea guide, Step 1: Check you qualify); experience in repair does not replace the test.
+
+## Scrap, recycling and rubbish
+
+Almost nobody goes for scrap work: 72 people in 2026, 28 of them to Russia, 18 to Saudi Arabia, 11 to Belarus and 8 to Qatar [WK0174]. (Read the warning on Russia under "Sewing and tailoring".) So an offer of a "scrap visa" needs a hard look. The nearest work that does hire is in Saudi Arabia: street cleaning (8,600 people) [JC0048], rubbish lorry driver (368) and rubbish collector (142) [WK0175]. See Cleaning work in Saudi Arabia.
+
+Videos show Bangladeshis buying and selling scrap for themselves there. Shihab, who films them, says it needs SR 20,000 to 30,000 in cash and brings trouble with the police (December 2022) [WK0205, WK0204]. Working for yourself on a worker's visa is illegal (Saudi Arabia guide, What ties you to the employer).
 
 ## Caring for old, sick or young people
 

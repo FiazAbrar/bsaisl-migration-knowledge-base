@@ -196,8 +196,11 @@ The University of East Anglia also said it had started withdrawing offers to stu
 
 ### Step 1: Get an offer and a CAS
 
-1. Check the university is on the Home Office's register of licensed student sponsors on GOV.UK; only a licensed sponsor can issue a CAS [OK0011].
-2. Apply to the university and get an unconditional offer; the university then sends the CAS reference number [OK0011, OK0009].
+1. Check the university is on the Home Office's register of licensed student sponsors on GOV.UK; only a licensed sponsor can issue a CAS [OK0011]. Open the [register of student sponsors](https://www.gov.uk/government/publications/register-of-licensed-sponsors-students) and press "Download CSV" (a small file, 117 KB) [EV0018]. On a phone, open the file in the free Google Sheets app, tap the three dots, then "Find and replace", and type the name. On a computer use Ctrl+F. Don't use "View online": it shows only the first 1,000 rows, so Manchester, Oxford and many others are missing from it [EV0019]. Look once before you pay anything, and again just before you apply [EV0010]. A university can lose its place: on 3 December 2026 the Home Office took away Buckinghamshire New University's licence, because 73% of its sponsored students finished their course and 85% must [EV0005, EV0006]. If you hold an offer there, it can't give you a CAS now: choose another university. If you already study there, you don't have to stop at once, and many can finish [EV0022]. Speak to the university first about a new sponsor [EV0007]. From 2027 a traffic-light rating will show how each university does [EV0008].
+2. Apply to the university and get an unconditional offer; the university then sends the CAS reference number [OK0011, OK0009]. **Is the offer or CAS real?** The Honest Migrant, a Bangla channel on migration fraud, gives these checks (October 2026):
+   - No agent or consultancy can make a CAS [EV0009]. Write to the admissions office, with the address on the university's own website, and ask if a CAS was issued in your name [EV0011]. If the agent says there is no need, or tries to stop you, stop there [EV0012].
+   - The course, the dates, the fee and the sponsor licence number must be exactly as in the offer letter [EV0013].
+   - Pay tuition only to the university's account, never to a person's [EV0014].
 3. Russell Group universities (an association of 24 leading UK universities) check applications before they issue the CAS, with an extra approval step and a mandatory review by a second person [XK0046, XK0048]. They check:
    - **academic certificates** directly with the institution that issued them [XK0049];
    - **English test results** with the test provider [XK0049];
@@ -234,7 +237,7 @@ The University of East Anglia also said it had started withdrawing offers to stu
 
 Since 15 July 2025 Bangladeshi students get an eVisa, a digital record of the visa, instead of a sticker in the passport [XK0025, OK0027]. Before you fly:
 
-1. Create a UKVI account on GOV.UK ("Get access to your eVisa"), using a phone number and email you will keep, your passport and the visa application number (the GWF or UAN on Home Office emails) [OK0076, OK0077]. Confirming identity needs a smartphone app [OK0078]. Each family member needs their own account [OK0079].
+1. Create a UKVI account on GOV.UK ("Get access to your eVisa"), using a phone number and email you will keep, your passport and the visa application number (the GWF or UAN on Home Office emails) [OK0076, OK0077]. Confirming identity needs a smartphone app [OK0078]. If yours can't run it, use a relative's or friend's phone, with their permission: your data isn't kept on it [EV0015]. Each family member needs their own account [OK0079]. You make the account for your child [EV0016].
 2. Link the passport you will travel on to the account and check the eVisa shows the right status; an airline may refuse boarding if the details are wrong [OK0081, OK0080].
 3. If asked for proof at check-in or the border, sign in and get a share code; a travel share code lasts 90 days and can be reused [OK0082].
 4. Carry a printed or digital copy of the eVisa approval letter, and update your passport in the UKVI account if you get a new one [XK0031, XK0032].
@@ -344,13 +347,17 @@ Don't let anyone hurry you into paying "before the rule changes". A real employe
 
 ### Step 1: Check the employer and the certificate
 
-1. Look the employer up in the Home Office's register of licensed sponsors for workers, published on GOV.UK [OK0091].
+1. Look the employer up in the Home Office's register of licensed sponsors for workers, published on GOV.UK [OK0091]. Open the [register](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers), press "Download CSV" (10.4 MB) and search it for the exact name [EV0017]. On a phone, open the file in the free Google Sheets app, tap the three dots, then "Find and replace", and type the name. On a computer use Ctrl+F. Don't use "View online": it shows only the first 1,000 of about 142,000 rows [EV0020]. If the name isn't there, ask the company for its legal name: a hotel's name and its company's name can differ [EV0021]. See if the town and the route fit your offer. **A name on the list isn't proof.** A cheat can copy a real company's name from the same list, and that company may never have offered you a job, says Shahzeb, who makes Urdu videos in the UK (Desi Boy in UK, December 2026) [EV0001].
 2. For a care job in England, check the employer is also registered with the Care Quality Commission (CQC) on cqc.org.uk [OK0092].
-3. The certificate of sponsorship is an electronic record with a reference number, not a paper document; it shows the employer's name and sponsor licence number [OK0093, OK0098]. The employer, not the worker, pays for the sponsor licence (£611 for small businesses, £1,682 for larger ones) [OK0103].
+3. The certificate of sponsorship is an electronic record with a reference number, not a paper document; it shows the employer's name and sponsor licence number [OK0093, OK0098]. So a PDF from a broker proves nothing. We found no website where you can check the number. Ask the company, with the contact on its own website and not the one the broker gives [EV0003]:
+
+   "Hello, I have received a job offer in your company's name. Could you please confirm whether your team issued this offer and whether the recruiter is authorised to act for you? Could you also tell me how to confirm securely whether a certificate of sponsorship has been assigned to me?" [EV0002]
+
+   No answer isn't a yes [EV0004]. Don't pay until the company itself confirms. The employer, not the worker, pays for the sponsor licence (£611 for small businesses, £1,682 for larger ones) [OK0103].
 4. A request for a "registration fee" or a job offer that comes bundled with a "work permit" are scam signs the British High Commission lists (see Visa fraud and the 10-year ban) [OK0186, OK0187].
 
 > **Need to know**
-> - Can a worker ask UKVI or the employer to confirm a CoS reference number is genuine before applying, and how?
+> - Does UKVI answer a worker who asks if a CoS number is genuine before he applies?
 
 ### Step 2: Apply
 

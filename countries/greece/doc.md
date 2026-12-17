@@ -225,7 +225,9 @@ The medical fitness certificate comes later (see Step 5: Interview, medical and 
 1. Book an appointment on the GVCW Bangladesh website (bd-gr.gvcworld.eu) [OG0059].
 2. Email the appointment confirmation to info.bdgr@gvc24assist.eu with your email, phone and the visa fee in Indian rupees, asking for a payment link; the link is valid 48 hours and takes only an international credit or debit card [OG0059].
 3. Print the payment receipt; without it the centre will not accept the application [OG0060].
-4. Go to the GVCW centre at Borak Mehnur, 51/B, 8th Floor, Kemal Ataturk Avenue, Banani, Dhaka [OG0035]. You may instead lodge at any GVCW centre in India [OG0033].
+4. Go to the GVCW centre at Borak Mehnur, 51/B, 8th Floor, Kemal Ataturk Avenue, Banani, Dhaka [OG0035]. You may instead lodge at any GVCW centre in India [OG0033]. Asia Adventure Pvt Ltd, a travel agency in Bangladesh that sends files to New Delhi, says dates there have been hard to get since April 2026, and that there were dates in Bangladesh (May 2026) [EV0001, EV0004]. It says new dates in New Delhi come out between the 25th and the 30th of each month [EV0003].
+
+   **Don't buy a way in.** The same agency offers to hand in files in New Delhi without an appointment for 15,000 to 20,000 rupees "under the table" [EV0002]. That is a bribe. We think you would get no receipt, and have no right if it goes wrong. Book on the website in your own name.
 
 **Fees:**
 - **Visa fee:** EUR 75 for seasonal work, EUR 180 for dependent employment, not refunded if refused [OG0044, OG0054].

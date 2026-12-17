@@ -374,6 +374,13 @@ The Embassy's minimum monthly salaries for new visas from 1 August 2025, for an 
 
 Workers already in Kuwait are not covered, and employers may pay more <sup>[N40](#n40), [9](#o9)</sup>. Before this, most Bangladeshis worked for cleaning companies at KD 75 a month <sup>[N36 (2023)](#n36)</sup>. On that pay about 90% of Bangladeshis on such visas took illegal part-time work after their shift, which gets some sent home (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[N36 (2023)](#n36)</sup>.
 
+What men told video makers there:
+
+- **Cleaner, new, government contract:** he paid Tk 8 lakh and came for KD 75, about Tk 30,000. The KD 90 rule was made but not applied yet, it was said, and he doesn't think three years will bring his money back; four, it was said <sup>[N58](#n58), [5:10](https://www.youtube.com/watch?v=FPuqqwT2Td0&t=310s)</sup> (Monir Mirza Eid, November 2025) <sup>[N58](#n58), [1:20](https://www.youtube.com/watch?v=FPuqqwT2Td0&t=80s), [1:27](https://www.youtube.com/watch?v=FPuqqwT2Td0&t=87s), [1:36](https://www.youtube.com/watch?v=FPuqqwT2Td0&t=96s), [5:07](https://www.youtube.com/watch?v=FPuqqwT2Td0&t=307s)</sup>.
+- **Office cleaner, there since 2024:** KD 98 for 10 hours a day; about Tk 30,000 is left after food. He has asked for 16 hours ever since and can't get it under his contract; some companies give it, he says <sup>[N59](#n59), [2:48](https://www.youtube.com/watch?v=LeesMO3Yy0c&t=168s)</sup>. He sat 10 to 15 days without work at first <sup>[N59](#n59), [0:33](https://www.youtube.com/watch?v=LeesMO3Yy0c&t=33s)</sup> (NK Ismail Vlogs, November 2026) <sup>[N59](#n59), [1:27](https://www.youtube.com/watch?v=LeesMO3Yy0c&t=87s), [1:45](https://www.youtube.com/watch?v=LeesMO3Yy0c&t=105s), [2:21](https://www.youtube.com/watch?v=LeesMO3Yy0c&t=141s)</sup>.
+- **Restaurant helper, six months there:** KD 140 and food, for 12 to 13 hours with no day off, and leave only for serious illness <sup>[N60 (2024)](#n60), [2:58](https://www.youtube.com/watch?v=iFeITDd04PE&t=178s)</sup>. A cook who knows everything gets KD 350 to 400 for 11 hours (Monir Mirza Eid, November 2024) <sup>[N60 (2024)](#n60), [0:57](https://www.youtube.com/watch?v=iFeITDd04PE&t=57s), [0:43](https://www.youtube.com/watch?v=iFeITDd04PE&t=43s), [0:53](https://www.youtube.com/watch?v=iFeITDd04PE&t=53s), [2:42](https://www.youtube.com/watch?v=iFeITDd04PE&t=162s), [1:44](https://www.youtube.com/watch?v=iFeITDd04PE&t=104s), [1:39](https://www.youtube.com/watch?v=iFeITDd04PE&t=99s)</sup>.
+- **Welder, seven months there:** KD 180 and KD 25 for food, for 8 hours, always on time; he paid about Tk 7 lakh, and sat three or four months before the company began training him (BD Jahangir Vlog, September 2026) <sup>[N61](#n61), [4:08](https://www.youtube.com/watch?v=cqnatKcE7ms&t=248s), [0:20](https://www.youtube.com/watch?v=cqnatKcE7ms&t=20s), [0:13](https://www.youtube.com/watch?v=cqnatKcE7ms&t=13s), [0:52](https://www.youtube.com/watch?v=cqnatKcE7ms&t=52s), [3:21](https://www.youtube.com/watch?v=cqnatKcE7ms&t=201s)</sup>.
+
 > **Need to know**
 > - What does a KD 90 government-contract cleaner take home in 2026 after food, and do companies give food or a food allowance?
 
@@ -382,7 +389,7 @@ Workers already in Kuwait are not covered, and employers may pay more <sup>[N40]
 #### 1.4.6 What goes unpaid
 
 - **Paper employers:** about 10,000 small companies had not paid foreign workers for months in October 2026 (see [If you aren't paid](#if-you-arent-paid)) <sup>[N2](#n2)</sup>.
-- **Large contractors too:** in July 2019 about 4,000 mostly Asian workers of a Kuwait Oil Company contractor protested at four months' unpaid pay, and some had become illegal because the company had not renewed their residence <sup>[N58 (2019)](#n58)</sup>.
+- **Large contractors too:** in July 2019 about 4,000 mostly Asian workers of a Kuwait Oil Company contractor protested at four months' unpaid pay, and some had become illegal because the company had not renewed their residence <sup>[N62 (2019)](#n62)</sup>.
 - **No work at all:** a cleaner who went in 2018 sat eight months in the company barracks without work, borrowing for food <sup>[N36 (2023)](#n36)</sup>.
 
 <a id="money-sent-home"></a>
@@ -409,24 +416,24 @@ An Article 18 visa ties you to one employer: your work permit and residence rest
 - **To enter:** the work entry visa is issued only on the employer's PAM work permit (see Work visa: private-sector worker (Article 18), [Step 3: The employer gets your work permit and visa](#step-3-the-employer-gets-your-work-permit-and-visa)) <sup>[N1](#n1)</sup>.
 - **To renew:** your residence is granted under the employer's work permit and recorded on your Civil ID (see [Your residence permit](#your-residence-permit)) <sup>[N1](#n1)</sup>.
 - **To quit:** on an open-ended contract either side gives three months' written notice, and many contracts make an early leaver repay recruitment, visa, travel and medical costs (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[35](#o35), [11](#o11)</sup>.
-- **To change employer:** only after one year and with the employer's consent, except where PAM allows an earlier transfer since May 2026 for unpaid wages, abuse, a false report and similar cases; a government-contract (akud hukuma) visa has stricter conditions (see [Changing employer](#changing-employer)) <sup>[N20](#n20), [N59](#n59), [N60](#n60), [N61 (2024)](#n61)</sup>.
+- **To change employer:** only after one year and with the employer's consent, except where PAM allows an earlier transfer since May 2026 for unpaid wages, abuse, a false report and similar cases; a government-contract (akud hukuma) visa has stricter conditions (see [Changing employer](#changing-employer)) <sup>[N20](#n20), [N63](#n63), [N64](#n64), [N65 (2024)](#n65)</sup>.
 - **To leave:** since 1 July 2025 you need your employer's exit permit, requested on Sahel, even for a holiday (see [Going home on leave](#going-home-on-leave)) <sup>[N21](#n21), [N7](#n7)</sup>.
-- **Which law:** the Private Sector Labour Law (Law 6 of 2010) covers Article 18 workers; domestic workers come under their own law, Law 68 of 2015 <sup>[35](#o35), [N62 (2016)](#n62)</sup>.
+- **Which law:** the Private Sector Labour Law (Law 6 of 2010) covers Article 18 workers; domestic workers come under their own law, Law 68 of 2015 <sup>[35](#o35), [N66 (2016)](#n66)</sup>.
 - **Your passport:** keeping a worker's passport is illegal but widespread <sup>[N8](#n8)</sup>.
-- **If you run away:** after 7 days' absence in a row the employer can file an absence report, people with absence cases are deported, and once deported you can't come back (see [If your employer reports you absent](#if-your-employer-reports-you-absent)) <sup>[N23](#n23), [35](#o35), [N63](#n63), [N64](#n64), [11](#o11)</sup>.
+- **If you run away:** after 7 days' absence in a row the employer can file an absence report, people with absence cases are deported, and once deported you can't come back (see [If your employer reports you absent](#if-your-employer-reports-you-absent)) <sup>[N23](#n23), [35](#o35), [N67](#n67), [N68](#n68), [11](#o11)</sup>.
 - **If your residence lapses:** when your service ends without renewal or a move to another employer, you must leave within the time MOI sets, at most six months from the end of your service <sup>[N22 (2024)](#n22)</sup>.
 
 <a id="what-goes-wrong-most-and-what-people-wrongly-believe"></a>
 
 ### 1.6 What goes wrong most, and what people wrongly believe
 
-The harms reported most are a visa bought at a high price with no real job behind it, and pay that doesn't come: workers arrive to find no work, a visa called fake, or a sponsor with no job <sup>[N36 (2023)](#n36), [N35](#n35), [N65](#n65), [N24](#n24)</sup>. In October 2026 about 10,000 companies had not paid their workers for months <sup>[N2](#n2)</sup>.
+The harms reported most are a visa bought at a high price with no real job behind it, and pay that doesn't come: workers arrive to find no work, a visa called fake, or a sponsor with no job <sup>[N36 (2023)](#n36), [N35](#n35), [N69](#n69), [N24](#n24)</sup>. In October 2026 about 10,000 companies had not paid their workers for months <sup>[N2](#n2)</sup>.
 
 <a id="what-people-believe-and-the-facts"></a>
 
 #### 1.6.1 What people believe, and the facts
 
-- **"A free visa (ফ্রি ভিসা / আজাদ ভিসা) lets me work anywhere."** No such visa exists: every visa is tied to a sponsor, and working outside it is punished by fine, jail or deportation <sup>[N65](#n65)</sup>. Workers sold one find on arrival a sponsor and no guaranteed job <sup>[N65](#n65)</sup>.
+- **"A free visa (ফ্রি ভিসা / আজাদ ভিসা) lets me work anywhere."** No such visa exists: every visa is tied to a sponsor, and working outside it is punished by fine, jail or deportation <sup>[N69](#n69)</sup>. Workers sold one find on arrival a sponsor and no guaranteed job <sup>[N69](#n69)</sup>.
 - **"I paid in full, so my visa is good."** A worker who reached his company in October 2024 was told his visa was fake and that he still owed money for it, or he would be sent home (how to check a visa is in Work visa: private-sector worker (Article 18), [Step 5: Medical check and checking your visa is real](#step-5-medical-check-and-checking-your-visa-is-real)) <sup>[N35](#n35)</sup>.
 - **"Part-time work on the side is normal, so it's safe."** It is common but illegal, and workers caught are sent home <sup>[N36 (2023)](#n36)</sup>.
 - **"I paid for my visa, so I'm only a victim."** A worker who got a residence permit for money faces up to one year in prison, a fine of up to KD 1,000, or both, unless he reports the crime <sup>[N22 (2024)](#n22)</sup>.
@@ -437,9 +444,9 @@ The harms reported most are a visa bought at a high price with no real job behin
 #### 1.6.2 Irregular routes and how they end
 
 - **Women sent as domestic workers outside the attested route:** rings are sending women illegally, and the Embassy brought home seven who went that way in three to four months to October 2026 <sup>[N27](#n27)</sup>.
-- **A visa with no working employer behind it:** it ends in unpaid wages and, when the company does not renew the residence, illegal status (see [Undocumented workers and amnesties](#undocumented-workers-and-amnesties)) <sup>[N58 (2019)](#n58), [N24](#n24)</sup>.
+- **A visa with no working employer behind it:** it ends in unpaid wages and, when the company does not renew the residence, illegal status (see [Undocumented workers and amnesties](#undocumented-workers-and-amnesties)) <sup>[N62 (2019)](#n62), [N24](#n24)</sup>.
 - **Leaving your sponsor to work elsewhere:** workers who change jobs without transferring sponsorship fall out of legal status, and those caught are jailed and deported <sup>[N24](#n24), [N23](#n23)</sup>.
-- **How it ends:** the last amnesty ran from 14 March to 30 June 2024, and a violator who missed it can only leave, with no re-entry (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N66 (2024)](#n66), [N67](#n67)</sup>.
+- **How it ends:** the last amnesty ran from 14 March to 30 June 2024, and a violator who missed it can only leave, with no re-entry (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N70 (2024)](#n70), [N71](#n71)</sup>.
 
 <a id="what-people-who-went-say"></a>
 
@@ -451,48 +458,48 @@ This comes from videos of 14 people telling their own story (2024 to 2026), ten 
 
 **What it costs, and who gets the money**
 
-- **Cleaner on a government contract (akud hukuma, আকুদ হুকুমা):** a hospital cleaner and a doctor's messenger told Probashi Bangla Vlog in June 2024 they paid Tk 7 lakh <sup>[N68 (2024)](#n68), [0:17](https://www.youtube.com/watch?v=iqerLe4-DSg&t=17s), [N69 (2024)](#n69), [0:36](https://www.youtube.com/watch?v=53jrTI-Q9i4&t=36s)</sup>. Another hospital cleaner told BD Jahangir Vlog the same in August 2025 <sup>[N70](#n70), [1:38](https://www.youtube.com/watch?v=12kDui-a7Ms&t=98s)</sup>. A cleaner interviewed on that channel in April 2026 paid Tk 9 lakh <sup>[N71](#n71), [0:28](https://www.youtube.com/watch?v=vyXp_jRGQqQ&t=28s)</sup>. Two who came in 2025 paid Tk 8 and 8.5 lakh (interviewed by Monir Mirza Eid, November 2025) <sup>[N72](#n72), [0:18](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=18s), [1:55](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=115s)</sup>. A businessman there since 1991 (interviewed by The Business Standard, October 2025) and two men there since 2017 (interviewed by BD Jahangir Vlog, August 2026) now speak of up to Tk 12 lakh <sup>[N73](#n73), [7:19](https://www.youtube.com/watch?v=vA41y4jfM0k&t=439s), [N74](#n74), [2:20](https://www.youtube.com/watch?v=IEjY5P4owSA&t=140s)</sup>.
-- **Women cleaners:** Tk 5 to 5.5 lakh, says a woman cleaner a year and a half there (interviewed by Monir Mirza Eid, September 2026) <sup>[N75](#n75), [2:53](https://www.youtube.com/watch?v=PXZ1twE__8I&t=173s)</sup>.
-- **Who takes it:** a Kuwaiti, then an Egyptian in the company, then a Bangladeshi there, then travel agents, says a Bangladeshi businessman there since 1991 (interviewed by The Business Standard, October 2025) <sup>[N73](#n73), [7:05](https://www.youtube.com/watch?v=vA41y4jfM0k&t=425s)</sup>.
+- **Cleaner on a government contract (akud hukuma, আকুদ হুকুমা):** a hospital cleaner and a doctor's messenger told Probashi Bangla Vlog in June 2024 they paid Tk 7 lakh <sup>[N72 (2024)](#n72), [0:17](https://www.youtube.com/watch?v=iqerLe4-DSg&t=17s), [N73 (2024)](#n73), [0:36](https://www.youtube.com/watch?v=53jrTI-Q9i4&t=36s)</sup>. Another hospital cleaner told BD Jahangir Vlog the same in August 2025 <sup>[N74](#n74), [1:38](https://www.youtube.com/watch?v=12kDui-a7Ms&t=98s)</sup>. A cleaner interviewed on that channel in April 2026 paid Tk 9 lakh <sup>[N75](#n75), [0:28](https://www.youtube.com/watch?v=vyXp_jRGQqQ&t=28s)</sup>. Two who came in 2025 paid Tk 8 and 8.5 lakh (interviewed by Monir Mirza Eid, November 2025) <sup>[N76](#n76), [0:18](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=18s), [1:55](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=115s)</sup>. A businessman there since 1991 (interviewed by The Business Standard, October 2025) and two men there since 2017 (interviewed by BD Jahangir Vlog, August 2026) now speak of up to Tk 12 lakh <sup>[N77](#n77), [7:19](https://www.youtube.com/watch?v=vA41y4jfM0k&t=439s), [N78](#n78), [2:20](https://www.youtube.com/watch?v=IEjY5P4owSA&t=140s)</sup>.
+- **Women cleaners:** Tk 5 to 5.5 lakh, says a woman cleaner a year and a half there (interviewed by Monir Mirza Eid, September 2026) <sup>[N79](#n79), [2:53](https://www.youtube.com/watch?v=PXZ1twE__8I&t=173s)</sup>.
+- **Who takes it:** a Kuwaiti, then an Egyptian in the company, then a Bangladeshi there, then travel agents, says a Bangladeshi businessman there since 1991 (interviewed by The Business Standard, October 2025) <sup>[N77](#n77), [7:05](https://www.youtube.com/watch?v=vA41y4jfM0k&t=425s)</sup>.
 - **It is a crime for the buyer too:** up to a year in prison, a fine of up to KD 1,000, or both. You are exempt if you report it <sup>[N22 (2024)](#n22)</sup>.
 
 **What they found**
 
 Four cleaners who came together in 2025, all in one video (interviewed by Monir Mirza Eid, November 2025):
 
-- **Lower pay:** one was promised KD 120 for eight hours, another KD 90. Both get KD 75 <sup>[N72](#n72), [0:21](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=21s), [0:24](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=24s), [0:30](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=30s), [2:06](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=126s)</sup>.
-- **Late pay:** after three months these two had been paid KD 39 and KD 36 in all <sup>[N72](#n72), [1:26](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=86s), [2:06](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=126s)</sup>.
-- **No residence card:** the group still had none after three months <sup>[N72](#n72), [6:18](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=378s)</sup>.
-- **Knowing the seller is no guarantee:** the visa of one of the four came from his father's friend <sup>[N72](#n72), [5:58](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=358s)</sup>.
+- **Lower pay:** one was promised KD 120 for eight hours, another KD 90. Both get KD 75 <sup>[N76](#n76), [0:21](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=21s), [0:24](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=24s), [0:30](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=30s), [2:06](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=126s)</sup>.
+- **Late pay:** after three months these two had been paid KD 39 and KD 36 in all <sup>[N76](#n76), [1:26](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=86s), [2:06](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=126s)</sup>.
+- **No residence card:** the group still had none after three months <sup>[N76](#n76), [6:18](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=378s)</sup>.
+- **Knowing the seller is no guarantee:** the visa of one of the four came from his father's friend <sup>[N76](#n76), [5:58](https://www.youtube.com/watch?v=OjvF0RLPM9s&t=358s)</sup>.
 
 From others:
 
-- **One reason, says the presenter of Voice Of Probashi (October 2025):** the visa seller kept the money, so the company won't take the worker <sup>[N76](#n76), [3:01](https://www.youtube.com/watch?v=JCpbXdFV_5M&t=181s)</sup>.
-- **One got what he was promised:** a hospital cleaner says the job and the pay matched what he was told (interviewed by Probashi Bangla Vlog, June 2024) <sup>[N68 (2024)](#n68), [0:24](https://www.youtube.com/watch?v=iqerLe4-DSg&t=24s), [0:37](https://www.youtube.com/watch?v=iqerLe4-DSg&t=37s)</sup>.
+- **One reason, says the presenter of Voice Of Probashi (October 2025):** the visa seller kept the money, so the company won't take the worker <sup>[N80](#n80), [3:01](https://www.youtube.com/watch?v=JCpbXdFV_5M&t=181s)</sup>.
+- **One got what he was promised:** a hospital cleaner says the job and the pay matched what he was told (interviewed by Probashi Bangla Vlog, June 2024) <sup>[N72 (2024)](#n72), [0:24](https://www.youtube.com/watch?v=iqerLe4-DSg&t=24s), [0:37](https://www.youtube.com/watch?v=iqerLe4-DSg&t=37s)</sup>.
 
 **Side work**
 
-Brokers use it to fill the gap. A hospital cleaner two years in Kuwait (interviewed by BD Jahangir Vlog, August 2025) was told Tk 1 to 1.5 lakh a month. He says people find side work only after many days of looking, at their own risk <sup>[N70](#n70), [5:34](https://www.youtube.com/watch?v=12kDui-a7Ms&t=334s), [2:41](https://www.youtube.com/watch?v=12kDui-a7Ms&t=161s)</sup>. It goes to people with a trade, or with their own people there <sup>[N68 (2024)](#n68), [1:18](https://www.youtube.com/watch?v=iqerLe4-DSg&t=78s), [N74](#n74), [3:11](https://www.youtube.com/watch?v=IEjY5P4owSA&t=191s)</sup>. It is a crime, and you can be sent home (see [Working for someone else and visa trading](#working-for-someone-else-and-visa-trading)).
+Brokers use it to fill the gap. A hospital cleaner two years in Kuwait (interviewed by BD Jahangir Vlog, August 2025) was told Tk 1 to 1.5 lakh a month. He says people find side work only after many days of looking, at their own risk <sup>[N74](#n74), [5:34](https://www.youtube.com/watch?v=12kDui-a7Ms&t=334s), [2:41](https://www.youtube.com/watch?v=12kDui-a7Ms&t=161s)</sup>. It goes to people with a trade, or with their own people there <sup>[N72 (2024)](#n72), [1:18](https://www.youtube.com/watch?v=iqerLe4-DSg&t=78s), [N78](#n78), [3:11](https://www.youtube.com/watch?v=IEjY5P4owSA&t=191s)</sup>. It is a crime, and you can be sent home (see [Working for someone else and visa trading](#working-for-someone-else-and-visa-trading)).
 
 **Pay for a month**
 
 | Job | 8 hours | 12 hours |
 |---|---|---|
-| Cleaner | KD 75 | about KD 120 <sup>[N77](#n77), [0:24](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=24s)</sup> |
-| Security guard | KD 100–120 | KD 120–150 <sup>[N77](#n77), [1:13](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=73s)</sup> |
-| Building helper | about KD 120 | KD 150–180 <sup>[N77](#n77), [1:51](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=111s)</sup> |
-| Electrician, new | up to KD 150 | KD 150–200 <sup>[N77](#n77), [2:42](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=162s)</sup> |
-| AC technician | KD 150–160 | KD 200–250 <sup>[N77](#n77), [3:16](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=196s)</sup> |
-| Welder | KD 180–200 | KD 250–300 <sup>[N77](#n77), [3:48](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=228s)</sup> |
-| Food delivery | | KD 120, and KD 20 for food <sup>[N77](#n77), [5:06](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=306s)</sup> |
+| Cleaner | KD 75 | about KD 120 <sup>[N81](#n81), [0:24](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=24s)</sup> |
+| Security guard | KD 100–120 | KD 120–150 <sup>[N81](#n81), [1:13](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=73s)</sup> |
+| Building helper | about KD 120 | KD 150–180 <sup>[N81](#n81), [1:51](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=111s)</sup> |
+| Electrician, new | up to KD 150 | KD 150–200 <sup>[N81](#n81), [2:42](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=162s)</sup> |
+| AC technician | KD 150–160 | KD 200–250 <sup>[N81](#n81), [3:16](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=196s)</sup> |
+| Welder | KD 180–200 | KD 250–300 <sup>[N81](#n81), [3:48](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=228s)</sup> |
+| Food delivery | | KD 120, and KD 20 for food <sup>[N81](#n81), [5:06](https://www.youtube.com/watch?v=4a7BsFO2j3M&t=306s)</sup> |
 
 These are the figures of the presenter of BD Jahangir Vlog, who lives there (August 2026). For new visas the Embassy asks for more than KD 75 (see [What the job pays](#what-the-job-pays)).
 
 **What is left**
 
-Food is KD 20 to 30 <sup>[N70](#n70), [1:21](https://www.youtube.com/watch?v=12kDui-a7Ms&t=81s), [N69 (2024)](#n69), [1:52](https://www.youtube.com/watch?v=53jrTI-Q9i4&t=112s)</sup>. A room, if the company gives none, is about KD 20 <sup>[N78](#n78), [4:06](https://www.youtube.com/watch?v=zTeMfThCSWw&t=246s)</sup>. Companies also take KD 120 a year from workers for the residence, say two men there since 2017 (interviewed by BD Jahangir Vlog, August 2026) <sup>[N74](#n74), [6:15](https://www.youtube.com/watch?v=IEjY5P4owSA&t=375s)</sup>. The official fees are KD 20 for the residence and KD 100 for health insurance, and the sponsor must pay the insurance (see Work visa: private-sector worker (Article 18), [Step 7: After arrival](#step-7-after-arrival)) <sup>[N3](#n3), [N79](#n79)</sup>.
+Food is KD 20 to 30 <sup>[N74](#n74), [1:21](https://www.youtube.com/watch?v=12kDui-a7Ms&t=81s), [N73 (2024)](#n73), [1:52](https://www.youtube.com/watch?v=53jrTI-Q9i4&t=112s)</sup>. A room, if the company gives none, is about KD 20 <sup>[N82](#n82), [4:06](https://www.youtube.com/watch?v=zTeMfThCSWw&t=246s)</sup>. Companies also take KD 120 a year from workers for the residence, say two men there since 2017 (interviewed by BD Jahangir Vlog, August 2026) <sup>[N78](#n78), [6:15](https://www.youtube.com/watch?v=IEjY5P4owSA&t=375s)</sup>. The official fees are KD 20 for the residence and KD 100 for health insurance, and the sponsor must pay the insurance (see Work visa: private-sector worker (Article 18), [Step 7: After arrival](#step-7-after-arrival)) <sup>[N3](#n3), [N83](#n83)</sup>.
 
-Two cleaners on KD 75 say what they send home: a hospital cleaner about Tk 20,000 a month (interviewed by Probashi Bangla Vlog, June 2024) <sup>[N68 (2024)](#n68), [2:15](https://www.youtube.com/watch?v=iqerLe4-DSg&t=135s)</sup>; another, two years there, finds even that hard (interviewed by BD Jahangir Vlog, August 2025) <sup>[N70](#n70), [1:30](https://www.youtube.com/watch?v=12kDui-a7Ms&t=90s)</sup>.
+Two cleaners on KD 75 say what they send home: a hospital cleaner about Tk 20,000 a month (interviewed by Probashi Bangla Vlog, June 2024) <sup>[N72 (2024)](#n72), [2:15](https://www.youtube.com/watch?v=iqerLe4-DSg&t=135s)</sup>; another, two years there, finds even that hard (interviewed by BD Jahangir Vlog, August 2025) <sup>[N74](#n74), [1:30](https://www.youtube.com/watch?v=12kDui-a7Ms&t=90s)</sup>.
 
 For a visa of Tk 8 lakh (our guess for all three), with a room given, food at KD 30 and no loan interest:
 
@@ -502,7 +509,7 @@ For a visa of Tk 8 lakh (our guess for all three), with a room given, food at KD
 | Cleaner on the Embassy's minimum, KD 90 | KD 60 (Tk 24,200) | 2 years 9 months |
 | Goes well: a trade, on the Embassy's minimum, KD 150 | KD 120 (Tk 48,400) | 1 year 5 months |
 
-All three are for eight hours a day. The last two suppose the company pays the residence. If the cleaner on KD 90 pays it, he keeps KD 50 and needs 3 years 4 months. The first lasts longer than a three-year contract; with KD 350 to stay on (2024) <sup>[N68 (2024)](#n68), [2:37](https://www.youtube.com/watch?v=iqerLe4-DSg&t=157s)</sup>, it is about 5 years 7 months.
+All three are for eight hours a day. The last two suppose the company pays the residence. If the cleaner on KD 90 pays it, he keeps KD 50 and needs 3 years 4 months. The first lasts longer than a three-year contract; with KD 350 to stay on (2024) <sup>[N72 (2024)](#n72), [2:37](https://www.youtube.com/watch?v=iqerLe4-DSg&t=157s)</sup>, it is about 5 years 7 months.
 
 **What decides it**
 
@@ -510,16 +517,16 @@ The price against the basic pay, and that is settled before you fly. On KD 75, w
 
 **Other visas**
 
-Bangladesh's ambassador in Kuwait calls the "free visa" a fraud (Jamuna TV, October 2026) <sup>[N80](#n80), [1:43](https://www.youtube.com/watch?v=0itlHICgNIw&t=103s)</sup>.
+Bangladesh's ambassador in Kuwait calls the "free visa" a fraud (Jamuna TV, October 2026) <sup>[N84](#n84), [1:43](https://www.youtube.com/watch?v=0itlHICgNIw&t=103s)</sup>.
 
-- **Sold on soun ahli (শোন আহলি):** a man there wrote to Asikul, who lives in Kuwait and makes videos, that he had no work after a month (Life in Kuwait with Asikul, October 2025) <sup>[N81](#n81), [0:00](https://www.youtube.com/watch?v=L7PciTgDE3g&t=0s)</sup>. Asikul says trained welders, electricians and AC technicians needn't worry about finding work <sup>[N81](#n81), [2:25](https://www.youtube.com/watch?v=L7PciTgDE3g&t=145s)</sup>. But he also says to drop the "free visa" idea: with your residence at one place and your work at another, you can be fined or jailed <sup>[N81](#n81), [1:32](https://www.youtube.com/watch?v=L7PciTgDE3g&t=92s)</sup>. The residence must be with the company you really work for <sup>[N81](#n81), [1:42](https://www.youtube.com/watch?v=L7PciTgDE3g&t=102s)</sup>.
-- **Sold on khadem (house visa):** a security guard two and a half years there, earning at most KD 150 (interviewed by BD Jahangir Vlog, January 2026) <sup>[N78](#n78), [3:21](https://www.youtube.com/watch?v=zTeMfThCSWw&t=201s)</sup>, pays KD 900 to 1,000 every two years to renew <sup>[N78](#n78), [2:30](https://www.youtube.com/watch?v=zTeMfThCSWw&t=150s)</sup>. If caught, nothing protects him <sup>[N78](#n78), [4:38](https://www.youtube.com/watch?v=zTeMfThCSWw&t=278s)</sup>.
+- **Sold on soun ahli (শোন আহলি):** a man there wrote to Asikul, who lives in Kuwait and makes videos, that he had no work after a month (Life in Kuwait with Asikul, October 2025) <sup>[N85](#n85), [0:00](https://www.youtube.com/watch?v=L7PciTgDE3g&t=0s)</sup>. Asikul says trained welders, electricians and AC technicians needn't worry about finding work <sup>[N85](#n85), [2:25](https://www.youtube.com/watch?v=L7PciTgDE3g&t=145s)</sup>. But he also says to drop the "free visa" idea: with your residence at one place and your work at another, you can be fined or jailed <sup>[N85](#n85), [1:32](https://www.youtube.com/watch?v=L7PciTgDE3g&t=92s)</sup>. The residence must be with the company you really work for <sup>[N85](#n85), [1:42](https://www.youtube.com/watch?v=L7PciTgDE3g&t=102s)</sup>.
+- **Sold on khadem (house visa):** a security guard two and a half years there, earning at most KD 150 (interviewed by BD Jahangir Vlog, January 2026) <sup>[N82](#n82), [3:21](https://www.youtube.com/watch?v=zTeMfThCSWw&t=201s)</sup>, pays KD 900 to 1,000 every two years to renew <sup>[N82](#n82), [2:30](https://www.youtube.com/watch?v=zTeMfThCSWw&t=150s)</sup>. If caught, nothing protects him <sup>[N82](#n82), [4:38](https://www.youtube.com/watch?v=zTeMfThCSWw&t=278s)</sup>.
 - **House visas, new ones:** reported closed to Bangladeshis (see [Who can go now](#who-can-go-now)). Don't pay for one. The Embassy attests a house visa only with the sponsor or his attorney there <sup>[36](#o36)</sup>.
-- **Farm (majra, মাজরা):** KD 100 with food and room, says the man who runs Tushar Mia 16, who may be selling (June 2024) <sup>[N82 (2024)](#n82), [2:52](https://www.youtube.com/watch?v=qvmunt_tOkA&t=172s)</sup>. In Abdali there is no bank, so your pay goes home through your sponsor <sup>[N82 (2024)](#n82), [3:44](https://www.youtube.com/watch?v=qvmunt_tOkA&t=224s)</sup>.
+- **Farm (majra, মাজরা):** KD 100 with food and room, says the man who runs Tushar Mia 16, who may be selling (June 2024) <sup>[N86 (2024)](#n86), [2:52](https://www.youtube.com/watch?v=qvmunt_tOkA&t=172s)</sup>. In Abdali there is no bank, so your pay goes home through your sponsor <sup>[N86 (2024)](#n86), [3:44](https://www.youtube.com/watch?v=qvmunt_tOkA&t=224s)</sup>.
 
 **Before you pay**
 
-1. Is it akud hukuma or ahli? From akud hukuma you can move to a private company only if the contract has ended, the government office says it no longer needs you, you have worked a year, your employer agrees, and KD 350 is paid (2024 rule) <sup>[N61 (2024)](#n61)</sup>.
+1. Is it akud hukuma or ahli? From akud hukuma you can move to a private company only if the contract has ended, the government office says it no longer needs you, you have worked a year, your employer agrees, and KD 350 is paid (2024 rule) <sup>[N65 (2024)](#n65)</sup>.
 2. What is the basic pay for eight hours, in writing?
 3. Who pays for the residence each year, the room and the food?
 4. Is the visa real (see Work visa: private-sector worker (Article 18), [Step 5: Medical check and checking your visa is real](#step-5-medical-check-and-checking-your-visa-is-real))?
@@ -530,14 +537,14 @@ Carry food money for three months, about KD 90: that is what the food in our sum
 
 - **No medical, fingerprints or card yet:** go to PAM and the Bangladesh Embassy before two months are up. After that you are in Kuwait illegally <sup>[N1](#n1)</sup>. If they have already passed, go now (see [If you are undocumented now](#if-you-are-undocumented-now)).
 - **No pay:** complain at PAM (see [If you aren't paid](#if-you-arent-paid)).
-- **Changing company:** a card your employer failed to get, or unpaid wages, can let you move early (see [Changing employer](#changing-employer)) <sup>[N60](#n60), [N20](#n20)</sup>. We don't know if PAM applies this to akud hukuma.
+- **Changing company:** a card your employer failed to get, or unpaid wages, can let you move early (see [Changing employer](#changing-employer)) <sup>[N64](#n64), [N20](#n20)</sup>. We don't know if PAM applies this to akud hukuma.
 - **Don't just walk out.** You can be reported absent (see [If your employer reports you absent](#if-your-employer-reports-you-absent)).
-- **On a house visa:** don't stay outside Kuwait more than four months unless your sponsor has filed for leave <sup>[N83](#n83)</sup>.
+- **On a house visa:** don't stay outside Kuwait more than four months unless your sponsor has filed for leave <sup>[N87](#n87)</sup>.
 
 > **Need to know**
 > - What on the visa shows a government contract?
-> - What do cooks and shop workers really earn, and for what hours?
-> - Are cleaners who came after August 2025 really paid KD 90?
+> - What do shop workers really earn, and for what hours?
+> - Are cleaners paid KD 90 by now? One who came about August 2025 was still on KD 75 that November (see [What the job pays](#what-the-job-pays)).
 > - Were workers paid while work was stopped in the 2026 war?
 
 <a id="visas-not-open-to-bangladeshis"></a>
@@ -545,9 +552,9 @@ Carry food money for three months, about KD 90: that is what the food in our sum
 ## 2 Visas not open to Bangladeshis
 
 - **Tourist e-visa:** a Bangladeshi is told "not eligible" unless he holds a valid US, UK or Schengen visa or residence permit, or a GCC residence permit; Bangladesh is not on the list of countries whose nationals get a tourist e-visa or visa on arrival <sup>[15](#o15), [37](#o37)</sup>.
-- **Visa-free entry:** only for nationals of countries named by decree, on a reciprocal basis; Bangladesh is not one <sup>[N84](#n84)</sup>.
+- **Visa-free entry:** only for nationals of countries named by decree, on a reciprocal basis; Bangladesh is not one <sup>[N88](#n88)</sup>.
 - **New domestic-worker visa (Article 20):** reported closed to Bangladeshis since the June 2026 MOI circular, and to women until an agreement is signed (see Work visa: domestic worker (Article 20)) <sup>[N19](#n19), [N17](#n17)</sup>.
-- **Turning a family or tourist visit visa into a work visa inside Kuwait:** not allowed; only a government visit visa can become a work residence (see [Changing visa type](#changing-visa-type)) <sup>[N85](#n85), [N86](#n86)</sup>.
+- **Turning a family or tourist visit visa into a work visa inside Kuwait:** not allowed; only a government visit visa can become a work residence (see [Changing visa type](#changing-visa-type)) <sup>[N89](#n89), [N90](#n90)</sup>.
 
 
 <a id="work-visa-private-sector-worker-article-18"></a>
@@ -593,7 +600,7 @@ Article 18 is the work visa for company jobs in Kuwait's private sector ("Visa N
    - if you don't get the promised job and pay, the agency has signed (on Tk 300 stamp paper) to pay your food, lodging, fare home and any compensation set by the authorities;
    - after your group arrives the agency must report to the Ministry, BMET and the Bangladesh Embassy in Kuwait.
 
-   **Which agencies hold Kuwait job orders.** BMET's list holds 48 Kuwait letters from 29 agencies, 29 December 2024 to 8 September 2025, for at least 6,910 posts; a post is a worker the letter lets the agency process, not a person who went <sup>[44](#o44)</sup>. Agencies that have held Kuwait letters include Delight Overseas (RL-2287), Masud Jamil Overseas (RL-1400), Talukdar Overseas (RL-1923), Times Enterprise (RL-0385) and Rowshon Habib Overseas (RL-2011); holding a letter shows activity, not fair treatment <sup>[30](#o30), [43](#o43), [45](#o45), [31](#o31), [16 (2024)](#o16)</sup>. Red flag: in January 2025 BMET let Masud Jamil Overseas recruit 205 women cleaners for Wael Al-Nusif & Partners Trading Co. on 2-year contracts, and the Embassy has since blacklisted that company, accused of bringing workers on 3- to 6-month contracts and taking Tk 3 to 4 lakh from each <sup>[43](#o43), [N87](#n87)</sup>.
+   **Which agencies hold Kuwait job orders.** BMET's list holds 48 Kuwait letters from 29 agencies, 29 December 2024 to 8 September 2025, for at least 6,910 posts; a post is a worker the letter lets the agency process, not a person who went <sup>[44](#o44)</sup>. Agencies that have held Kuwait letters include Delight Overseas (RL-2287), Masud Jamil Overseas (RL-1400), Talukdar Overseas (RL-1923), Times Enterprise (RL-0385) and Rowshon Habib Overseas (RL-2011); holding a letter shows activity, not fair treatment <sup>[30](#o30), [43](#o43), [45](#o45), [31](#o31), [16 (2024)](#o16)</sup>. Red flag: in January 2025 BMET let Masud Jamil Overseas recruit 205 women cleaners for Wael Al-Nusif & Partners Trading Co. on 2-year contracts, and the Embassy has since blacklisted that company, accused of bringing workers on 3- to 6-month contracts and taking Tk 3 to 4 lakh from each <sup>[43](#o43), [N91](#n91)</sup>.
 
    **Check the letter.** You'll need: the agency's RL number (the recruiting licence number every licensed agency has) and the employer's name <sup>[44](#o44)</sup>.
    1. Open [bmet.gov.bd/pages/miscellaneous-infos](https://bmet.gov.bd/pages/miscellaneous-infos) and search your agency's RL number, then "কুয়েত" <sup>[44](#o44), [45](#o45)</sup>.
@@ -627,9 +634,9 @@ Article 18 is the work visa for company jobs in Kuwait's private sector ("Visa N
      - government contract (aqud hukumi): agricultural worker, cleaner and general labour KD 90; driver KD 120 <sup>[9](#o9)</sup>;
      - private contract (aqud ahali): cleaner, general labour and guard KD 90; agricultural worker KD 120 <sup>[9](#o9)</sup>;
      - private-contract skilled jobs (AC and auto mechanic, barber, driver, waiter, mason, electrician, plumber, painter, steel fixer, welder, machine operator, tailor and others) KD 150; chef KD 250 <sup>[10](#o10)</sup>.
-   - **A contract of at least 2 years.** Before attestation the company signs a certificate on a contract of at least 2 years, the wage scale and the workers' benefits <sup>[N87](#n87)</sup>.
+   - **A contract of at least 2 years.** Before attestation the company signs a certificate on a contract of at least 2 years, the wage scale and the workers' benefits <sup>[N91](#n91)</sup>.
 
-   **Check it is real:** a job offer below these minimums, or a contract shorter than 2 years, should not have passed the Embassy <sup>[N88](#n88), [N87](#n87), [9](#o9)</sup>. How to check the visa itself is in [Step 5: Medical check and checking your visa is real](#step-5-medical-check-and-checking-your-visa-is-real) <sup>[5](#o5)</sup>.
+   **Check it is real:** a job offer below these minimums, or a contract shorter than 2 years, should not have passed the Embassy <sup>[N92](#n92), [N91](#n91), [9](#o9)</sup>. How to check the visa itself is in [Step 5: Medical check and checking your visa is real](#step-5-medical-check-and-checking-your-visa-is-real) <sup>[5](#o5)</sup>.
 
 6. <a id="step-1-find-a-real-job-item-6"></a>**Know the cap, and pay late, by bank.** The Embassy says the government's maximum for Kuwait is Tk 1,06,780, and taking more is a punishable offence <sup>[N14](#n14)</sup>. Each permission letter sets its own, often lower, maximum: Tk 44,370 to Tk 1,05,000 in the 2024-2025 letters <sup>[16 (2024)](#o16), [30](#o30), [31](#o31)</sup>. The employer bears the Kuwait-side levy and airfare <sup>[16 (2024)](#o16)</sup>. Your own costs come on top: the passport ([Step 4, item 1: Get an e-passport](#step-4-passport-police-clearance-and-certificates-item-1)) and BMET's welfare fee, insurance, clearance fee and source tax ([Step 6, item 3: Get BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)) <sup>[49](#o49), [50](#o50), [47](#o47), [5](#o5)</sup>. The agency may take its money only once your visa and flight are confirmed, by cheque, bank draft or pay order into its bank account; keep the receipts <sup>[16 (2024)](#o16), [47](#o47)</sup>.
 
@@ -651,13 +658,13 @@ Article 18 is the work visa for company jobs in Kuwait's private sector ("Visa N
 ### 3.2 Step 2: The job offer and contract
 
 1. <a id="step-2-the-job-offer-and-contract-item-1"></a>**Check the visa type is "18".** Private-sector jobs need an Article 18 work visa ("Visa No. 18") <sup>[38](#o38)</sup>. A commercial visit visa ("Visa No. 14") is short-term, does not guarantee a transfer to Visa 18 and is not covered by the Labour Law (see [Changing visa type](#changing-visa-type)) <sup>[38](#o38), [11](#o11)</sup>. Nurses, home nurses and caretakers must come on Article 18, never on Article 20 (domestic worker), and an Article 20 visa cannot be changed to Article 18 after arrival <sup>[55](#o55)</sup>.
-2. <a id="step-2-the-job-offer-and-contract-item-2"></a>**Check the job title matches what you will do and what you can prove.** PAM checks a worker's qualification (level, field, and whether Kuwait's Ministry of Higher Education recognises it) when it issues, renews or amends a work permit, and checks that the field of study matches the profession on the application (see [Work visa: professional and skilled](#work-visa-professional-and-skilled)) <sup>[N89](#n89)</sup>. An employer who makes a worker do work other than what the work permit says faces up to 3 years in jail and fines of KD 2,000 to 10,000 per worker <sup>[N12 (2024)](#n12)</sup>.
-3. <a id="step-2-the-job-offer-and-contract-item-3"></a>**Check the pay and contract length** against the permission letter ([Step 1, item 3: Through a recruiting agency: find an agency with a Kuwait job order, then check its permission letter](#step-1-find-a-real-job-item-3)) and the Embassy's minimum salary ([Step 1, item 5: Have the visa and demand letter checked before paying](#step-1-find-a-real-job-item-5)) <sup>[16 (2024)](#o16), [9](#o9), [N87](#n87)</sup>.
+2. <a id="step-2-the-job-offer-and-contract-item-2"></a>**Check the job title matches what you will do and what you can prove.** PAM checks a worker's qualification (level, field, and whether Kuwait's Ministry of Higher Education recognises it) when it issues, renews or amends a work permit, and checks that the field of study matches the profession on the application (see [Work visa: professional and skilled](#work-visa-professional-and-skilled)) <sup>[N93](#n93)</sup>. An employer who makes a worker do work other than what the work permit says faces up to 3 years in jail and fines of KD 2,000 to 10,000 per worker <sup>[N12 (2024)](#n12)</sup>.
+3. <a id="step-2-the-job-offer-and-contract-item-3"></a>**Check the pay and contract length** against the permission letter ([Step 1, item 3: Through a recruiting agency: find an agency with a Kuwait job order, then check its permission letter](#step-1-find-a-real-job-item-3)) and the Embassy's minimum salary ([Step 1, item 5: Have the visa and demand letter checked before paying](#step-1-find-a-real-job-item-5)) <sup>[16 (2024)](#o16), [9](#o9), [N91](#n91)</sup>.
 4. <a id="step-2-the-job-offer-and-contract-item-4"></a>**Get the contract at least 2 days before you go** and check the job, employer, workplace, length, pay, leave and airfare <sup>[56 (2021)](#o56)</sup>. You must sign it before BMET clearance and be given a Bangla translation attested by BMET <sup>[16 (2024)](#o16)</sup>. Keep a copy: the Embassy asks workers to know the pay and type of work before signing <sup>[N14](#n14)</sup>.
 5. <a id="step-2-the-job-offer-and-contract-item-5"></a>**Never sign a second contract or a blank paper in Kuwait** (your rights under the contract are in Your rights at work) <sup>[38](#o38)</sup>.
 
 > **Need to know**
-> - Does PAM require the employer to upload a signed employment contract on Ashal (PAM's employer portal) for a first work permit? The worker can see his work permit with his salary in Sahel (see [Your residence permit, item 5: See what salary PAM has on your work permit (izn amal, إذن عمل)](#your-residence-permit-item-5)), but we found no page that shows him the contract <sup>[N90](#n90), [1:10](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=70s)</sup>.
+> - Does PAM require the employer to upload a signed employment contract on Ashal (PAM's employer portal) for a first work permit? The worker can see his work permit with his salary in Sahel (see [Your residence permit, item 5: See what salary PAM has on your work permit (izn amal, إذن عمل)](#your-residence-permit-item-5)), but we found no page that shows him the contract <sup>[N94](#n94), [1:10](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=70s)</sup>.
 > - Is there a standard PAM contract form for Article 18 workers, and in which languages?
 
 <a id="step-3-the-employer-gets-your-work-permit-and-visa"></a>
@@ -666,9 +673,9 @@ Article 18 is the work visa for company jobs in Kuwait's private sector ("Visa N
 
 This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Interior, which issues visas and residence) <sup>[N1](#n1)</sup>.
 
-1. <a id="step-3-the-employer-gets-your-work-permit-and-visa-item-1"></a>**The employer gets the work permit from PAM.** The private-sector work entry visa is issued only on a PAM work permit <sup>[N1](#n1)</sup>. Since 1 June 2024 an employer may recruit from abroad as many workers as its licence is estimated for, instead of the old limit of 25% from abroad, and a first-time work permit costs an extra KD 150 (about Tk 60,500) <sup>[N12 (2024)](#n12), [N91 (2024)](#n91), [1](#o1)</sup>. If the job needs a degree, the employer applies through Ashal or the Sahel Business app, and an engineering application without the required approval is rejected automatically <sup>[N89](#n89)</sup>.
-2. <a id="step-3-the-employer-gets-your-work-permit-and-visa-item-2"></a>**The employer gets the entry visa from MOI.** The entry visa for private-sector work costs KD 10 <sup>[N3](#n3)</sup>. Since 23 December 2025 a worker who arrives on an entry visa to take up residence also pays a KD 5 monthly health insurance fee <sup>[N79](#n79), [N3](#n3)</sup>.
-3. <a id="step-3-the-employer-gets-your-work-permit-and-visa-item-3"></a>**The visa must be used in time.** In April 2026, during the Iran conflict that closed Kuwait's airspace from 28 February 2026, Kuwait's Foreign Ministry said in a circular that work, domestic and family entry visas held by people outside Kuwait who could not enter would not be extended, and that issuing of new entry visas was suspended <sup>[N15](#n15), [N92](#n92), [N16](#n16)</sup>. The employer must apply for a new entry visa once issuing resumes <sup>[N16](#n16), [N28](#n28)</sup>. BMET clearances for Kuwait fell to 1,376 in April and in May 2026 and rose to 3,914 in October and 5,152 in November 2026 <sup>[12](#o12), [13](#o13)</sup>.
+1. <a id="step-3-the-employer-gets-your-work-permit-and-visa-item-1"></a>**The employer gets the work permit from PAM.** The private-sector work entry visa is issued only on a PAM work permit <sup>[N1](#n1)</sup>. Since 1 June 2024 an employer may recruit from abroad as many workers as its licence is estimated for, instead of the old limit of 25% from abroad, and a first-time work permit costs an extra KD 150 (about Tk 60,500) <sup>[N12 (2024)](#n12), [N95 (2024)](#n95), [1](#o1)</sup>. If the job needs a degree, the employer applies through Ashal or the Sahel Business app, and an engineering application without the required approval is rejected automatically <sup>[N93](#n93)</sup>.
+2. <a id="step-3-the-employer-gets-your-work-permit-and-visa-item-2"></a>**The employer gets the entry visa from MOI.** The entry visa for private-sector work costs KD 10 <sup>[N3](#n3)</sup>. Since 23 December 2025 a worker who arrives on an entry visa to take up residence also pays a KD 5 monthly health insurance fee <sup>[N83](#n83), [N3](#n3)</sup>.
+3. <a id="step-3-the-employer-gets-your-work-permit-and-visa-item-3"></a>**The visa must be used in time.** In April 2026, during the Iran conflict that closed Kuwait's airspace from 28 February 2026, Kuwait's Foreign Ministry said in a circular that work, domestic and family entry visas held by people outside Kuwait who could not enter would not be extended, and that issuing of new entry visas was suspended <sup>[N15](#n15), [N96](#n96), [N16](#n16)</sup>. The employer must apply for a new entry visa once issuing resumes <sup>[N16](#n16), [N28](#n28)</sup>. BMET clearances for Kuwait fell to 1,376 in April and in May 2026 and rose to 3,914 in October and 5,152 in November 2026 <sup>[12](#o12), [13](#o13)</sup>.
 4. <a id="step-3-the-employer-gets-your-work-permit-and-visa-item-4"></a>**Drivers and mandoubs (company representatives) who lived in Kuwait before** cannot get a new work visa in either job until two years after they left <sup>[N1](#n1)</sup>.
 
 > **Need to know**
@@ -717,7 +724,7 @@ This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Inter
    1. **Issuing authority and Ministry of Education.** SSC and HSC certificates are verified by the Education Board, degrees by the university, then by the Ministry of Education <sup>[63](#o63)</sup>. Experience certificates must instead be attested by BMET or the Ministry of Expatriates' Welfare and notarised; MoFA (the Ministry of Foreign Affairs) then attests them free <sup>[62](#o62)</sup>.
    2. **MoFA online.** On mygov.bd, register, choose the attestation service for the document, upload it as JPEG/JPG/PNG and pay Tk 200 a page; it takes 5 working days, and an SMS tells you when the Apostille is issued <sup>[62](#o62)</sup>.
    3. **MoFA consular counter.** Take the Apostille and the documents to MoFA's consular counter for attestation <sup>[62](#o62)</sup>.
-   4. **Kuwait Embassy in Dhaka.** A degree is attested last by the Kuwait Embassy (degree attestation for professionals is in Work visa: professional and skilled) <sup>[N93](#n93)</sup>.
+   4. **Kuwait Embassy in Dhaka.** A degree is attested last by the Kuwait Embassy (degree attestation for professionals is in Work visa: professional and skilled) <sup>[N97](#n97)</sup>.
 
    > **Need to know**
    > - What does the Kuwait Embassy in Dhaka charge to attest a certificate after MoFA, and how long does it take?
@@ -726,17 +733,17 @@ This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Inter
 
 ### 3.5 Step 5: Medical check and checking your visa is real
 
-1. <a id="step-5-medical-check-and-checking-your-visa-is-real-item-1"></a>**Take the Wafid medical in Bangladesh.** Wafid is the Gulf states' pre-departure medical, run under rules set by the GCC Health Ministers' Council; it covers some 50 tests <sup>[N94](#n94), [N95](#n95)</sup>. Since May 2026 Kuwait's MOH (Ministry of Health) applies the updated Wafid rules, which cover the fees applicants pay and attestation of results by GCC missions abroad <sup>[N94](#n94), [N95](#n95)</sup>. Your result is attested by the Kuwait Embassy as part of the visa process, and you are tested again after you arrive ([Step 7, item 2: Take the arrival medical at an MOH centre](#step-7-after-arrival-item-2)) <sup>[N96](#n96), [N94](#n94), [64](#o64)</sup>.
+1. <a id="step-5-medical-check-and-checking-your-visa-is-real-item-1"></a>**Take the Wafid medical in Bangladesh.** Wafid is the Gulf states' pre-departure medical, run under rules set by the GCC Health Ministers' Council; it covers some 50 tests <sup>[N98](#n98), [N99](#n99)</sup>. Since May 2026 Kuwait's MOH (Ministry of Health) applies the updated Wafid rules, which cover the fees applicants pay and attestation of results by GCC missions abroad <sup>[N98](#n98), [N99](#n99)</sup>. Your result is attested by the Kuwait Embassy as part of the visa process, and you are tested again after you arrive ([Step 7, item 2: Take the arrival medical at an MOH centre](#step-7-after-arrival-item-2)) <sup>[N100](#n100), [N98](#n98), [64](#o64)</sup>.
    - The certificate is valid for two months from issue for the visa <sup>[64](#o64)</sup>.
    - Wafid says the result appears within 26 days <sup>[65](#o65)</sup>.
 
-   **Scams:** workers accuse Wafid centres of charging booking fees and arbitrary extra costs for vaccinations and other tests <sup>[N97](#n97)</sup>.
+   **Scams:** workers accuse Wafid centres of charging booking fees and arbitrary extra costs for vaccinations and other tests <sup>[N101](#n101)</sup>.
 
    > **Need to know**
    > - Which Wafid centres in Dhaka, Chattogram and Sylhet take Kuwait-bound workers, and what do they charge in 2026?
    > - Does the employer or the worker pay the Wafid fee for Kuwait in practice?
 
-2. <a id="step-5-medical-check-and-checking-your-visa-is-real-item-2"></a>**Check the visa is real before you pay the rest.** BMET does not check Kuwaiti visas online, so check the visa through the offices that must have handled it, and try its number on MOI's site yourself (item 2, sub-step 5) <sup>[5](#o5), [66](#o66)</sup>. The Bangladeshi who runs the channel KUWAIT INfORMATION tells how people are caught (April 2026): the broker sends a copy of the visa, they pay the rest, and the airport finds that no visa was ever issued <sup>[N98](#n98), [0:43](https://www.youtube.com/watch?v=9bZMQE2ci_E&t=43s)</sup>.
+2. <a id="step-5-medical-check-and-checking-your-visa-is-real-item-2"></a>**Check the visa is real before you pay the rest.** BMET does not check Kuwaiti visas online, so check the visa through the offices that must have handled it, and try its number on MOI's site yourself (item 2, sub-step 5) <sup>[5](#o5), [66](#o66)</sup>. The Bangladeshi who runs the channel KUWAIT INfORMATION tells how people are caught (April 2026): the broker sends a copy of the visa, they pay the rest, and the airport finds that no visa was ever issued <sup>[N102](#n102), [0:43](https://www.youtube.com/watch?v=9bZMQE2ci_E&t=43s)</sup>.
 
    You'll need: a copy of the visa, the demand letter and the BMET permission letter if there is one ([Step 1, item 3: Through a recruiting agency: find an agency with a Kuwait job order, then check its permission letter](#step-1-find-a-real-job-item-3)) <sup>[5](#o5), [44](#o44)</sup>.
 
@@ -744,13 +751,13 @@ This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Inter
    2. Take the visa and demand letter to your DEMO or to BMET for the free check ([Step 1, item 5: Have the visa and demand letter checked before paying](#step-1-find-a-real-job-item-5)) <sup>[5](#o5), [47](#o47)</sup>.
    3. Ask the agency which processing agency in Dhaka is handling your visa: every Kuwait work visa must pass through one of the agencies the Kuwait Embassy in Dhaka authorises, at least 10 of them <sup>[N35](#n35)</sup>.
    4. Ask for the Bangladesh Embassy in Kuwait's attestation of the demand letter (company visa) or of the single visa ([Step 1, item 4: Through a relative or contact in Kuwait (single visa): the sponsor gets the visa and has it attested at the Bangladesh Embassy in Kuwait](#step-1-find-a-real-job-item-4)): a company recruiting Bangladeshis must have it <sup>[6](#o6), [17](#o17)</sup>.
-   5. Try the number online, free. MOI's residency page (moi.gov.kw/main/eservices/residence) links a visa status enquiry, استعلام عن حالة التأشيرة, at rnt.moi.gov.kw/esrv/VisaStat.do <sup>[66](#o66)</sup>. Type the number printed on the paper under "Visa Application Number", copy the code from the picture and press "Submit" (filmed April 2026) <sup>[N98](#n98), [3:17](https://www.youtube.com/watch?v=9bZMQE2ci_E&t=197s)</sup>. The page answers "Invalid Visa Application Number" when the number is missing or isn't one it knows; the man who filmed it (KUWAIT INfORMATION, April 2026) had no visa to try <sup>[N98](#n98), [4:06](https://www.youtube.com/watch?v=9bZMQE2ci_E&t=246s)</sup>. Try each number on the paper. If all give that answer, don't pay the rest yet: ask the employer for the right number and call MOI Residency Affairs (below). The other site on that page, kuwaitvisa.moi.gov.kw, handles only tourist, family, business and government visit visas <sup>[67](#o67), [N6](#n6)</sup>. MOI Residency Affairs answers on 25582960, 25582961, 97288200 and 97288211 <sup>[67](#o67)</sup>.
+   5. Try the number online, free. MOI's residency page (moi.gov.kw/main/eservices/residence) links a visa status enquiry, استعلام عن حالة التأشيرة, at rnt.moi.gov.kw/esrv/VisaStat.do <sup>[66](#o66)</sup>. Type the number printed on the paper under "Visa Application Number", copy the code from the picture and press "Submit" (filmed April 2026) <sup>[N102](#n102), [3:17](https://www.youtube.com/watch?v=9bZMQE2ci_E&t=197s)</sup>. The page answers "Invalid Visa Application Number" when the number is missing or isn't one it knows; the man who filmed it (KUWAIT INfORMATION, April 2026) had no visa to try <sup>[N102](#n102), [4:06](https://www.youtube.com/watch?v=9bZMQE2ci_E&t=246s)</sup>. Try each number on the paper. If all give that answer, don't pay the rest yet: ask the employer for the right number and call MOI Residency Affairs (below). The other site on that page, kuwaitvisa.moi.gov.kw, handles only tourist, family, business and government visit visas <sup>[67](#o67), [N6](#n6)</sup>. MOI Residency Affairs answers on 25582960, 25582961, 97288200 and 97288211 <sup>[67](#o67)</sup>.
 
-   **Scams:** the YouTube channel BijoyLifeKuwait asks people to send their visa copy on Messenger so he can "check" it (September 2026) <sup>[N99](#n99), [0:00](https://www.youtube.com/watch?v=PRR0lR0P8Io&t=0s)</sup>. The copy carries your passport number, and the check above needs nobody's help <sup>[N99](#n99), [0:00](https://www.youtube.com/watch?v=PRR0lR0P8Io&t=0s), [N98](#n98), [3:17](https://www.youtube.com/watch?v=9bZMQE2ci_E&t=197s)</sup>. A worker who came through a Bangladeshi agency to Kuwait Oil Al Naseef Company was told on arrival that his visa was fake, that he still owed money for it, and that he would be sent home unless the broker paid <sup>[N35](#n35)</sup>. The Kuwait Embassy in Dhaka gave journalists only an email address for questions and did not answer them <sup>[N35](#n35)</sup>.
+   **Scams:** the YouTube channel BijoyLifeKuwait asks people to send their visa copy on Messenger so he can "check" it (September 2026) <sup>[N103](#n103), [0:00](https://www.youtube.com/watch?v=PRR0lR0P8Io&t=0s)</sup>. The copy carries your passport number, and the check above needs nobody's help <sup>[N103](#n103), [0:00](https://www.youtube.com/watch?v=PRR0lR0P8Io&t=0s), [N102](#n102), [3:17](https://www.youtube.com/watch?v=9bZMQE2ci_E&t=197s)</sup>. A worker who came through a Bangladeshi agency to Kuwait Oil Al Naseef Company was told on arrival that his visa was fake, that he still owed money for it, and that he would be sent home unless the broker paid <sup>[N35](#n35)</sup>. The Kuwait Embassy in Dhaka gave journalists only an email address for questions and did not answer them <sup>[N35](#n35)</sup>.
 
    > **Need to know**
    > - Does the Kuwait Embassy in Dhaka, or the Bangladesh Embassy in Kuwait, confirm an Article 18 visa by its number when a worker asks?
-   > - What does MOI's visa status page show for a genuine Article 18 entry visa, and which number on the paper does it want? The only recording we found had no real visa to try <sup>[N98](#n98), [4:06](https://www.youtube.com/watch?v=9bZMQE2ci_E&t=246s)</sup>.
+   > - What does MOI's visa status page show for a genuine Article 18 entry visa, and which number on the paper does it want? The only recording we found had no real visa to try <sup>[N102](#n102), [4:06](https://www.youtube.com/watch?v=9bZMQE2ci_E&t=246s)</sup>.
    > - What does a genuine Article 18 entry visa printout look like in 2026 (visa number, QR code, sponsor's name, profession), and what do the fakes sold in Bangladesh get wrong?
    > - Is the list of Kuwait-Embassy-authorised processing agencies published anywhere?
 
@@ -775,7 +782,7 @@ This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Inter
    **If it fails:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd, or the OEP hotline 09614445271 <sup>[5](#o5), [41](#o41)</sup>.
 
    > **Need to know**
-   > - Does BMET refuse clearance for a Kuwait visa that lacks the Embassy's attestation, and is the attestation number checked on OEP at clearance <sup>[N87](#n87)</sup>?
+   > - Does BMET refuse clearance for a Kuwait visa that lacks the Embassy's attestation, and is the attestation number checked on OEP at clearance <sup>[N91](#n91)</sup>?
 
 4. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-4"></a>**The flight.** The employer pays the airfare, and an agency representative must fly with your group or meet you at Kuwait airport; the agency sends the flight schedule and worker list to the Embassy and BMET <sup>[16 (2024)](#o16)</sup>. Kuwait's airspace was closed from 28 February to 23 April 2026; Kuwait Airways and Jazeera Airways restarted from Kuwait International Airport on 26 April, with Kuwait Airways planning Dhaka flights four times a week <sup>[N15](#n15)</sup>. The airspace closed again on 18 July 2026, and the Bangladesh Embassy issued emergency hotlines after new missile and drone attacks in early September 2026 (see [Contacts](#contacts)) <sup>[N32](#n32), [N33](#n33)</sup>. Before the war, in October 2025, Kuwait's Assistant Foreign Minister said Kuwait Airways ran 7 flights a week, Jazeera Airways 14 and Biman Bangladesh Airlines 3 <sup>[N34](#n34)</sup>.
 
@@ -791,46 +798,46 @@ This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Inter
 You have two months from entry to finish the residence procedures below; otherwise you are in Kuwait illegally <sup>[N1](#n1)</sup>.
 
 1. <a id="step-7-after-arrival-item-1"></a>**Keep your passport valid.** For residence your passport must be valid for at least six months; the residence period no longer depends on the passport's expiry <sup>[N1](#n1)</sup>.
-2. <a id="step-7-after-arrival-item-2"></a>**Take the arrival medical at an MOH centre.** A first residence needs an MOH health certificate showing you have no communicable disease <sup>[N1](#n1), [N96](#n96)</sup>. Everyone except domestic workers needs an appointment booked in advance <sup>[N100 (2023)](#n100)</sup>.
-   1. Go on the appointment: MOH's Expatriate Labor Screening Unit runs five main centres, Shuwaikh (the main one), Fahaheel, Rumaithiya, Jahra and Sabhan, open Sunday to Thursday, 7:30 am to 6 pm; Ali Sabah Al-Salem (Umm Al-Hayman) has also been listed <sup>[N101](#n101), [N100 (2023)](#n100)</sup>.
-   2. You are tested for HIV, hepatitis B and C and tuberculosis, and for malaria and filariasis depending on your country, and may be given vaccinations, including meningitis <sup>[N96](#n96), [N101](#n101)</sup>.
-   3. The result goes straight into MOI's system for your residence; ask the company for the reference number and check MOI's online "medical result readiness" enquiry <sup>[N101](#n101), [71](#o71)</sup>.
+2. <a id="step-7-after-arrival-item-2"></a>**Take the arrival medical at an MOH centre.** A first residence needs an MOH health certificate showing you have no communicable disease <sup>[N1](#n1), [N100](#n100)</sup>. Everyone except domestic workers needs an appointment booked in advance <sup>[N104 (2023)](#n104)</sup>.
+   1. Go on the appointment: MOH's Expatriate Labor Screening Unit runs five main centres, Shuwaikh (the main one), Fahaheel, Rumaithiya, Jahra and Sabhan, open Sunday to Thursday, 7:30 am to 6 pm; Ali Sabah Al-Salem (Umm Al-Hayman) has also been listed <sup>[N105](#n105), [N104 (2023)](#n104)</sup>.
+   2. You are tested for HIV, hepatitis B and C and tuberculosis, and for malaria and filariasis depending on your country, and may be given vaccinations, including meningitis <sup>[N100](#n100), [N105](#n105)</sup>.
+   3. The result goes straight into MOI's system for your residence; ask the company for the reference number and check MOI's online "medical result readiness" enquiry <sup>[N105](#n105), [71](#o71)</sup>.
 
-   **If it fails:** a suspected infection is re-tested to confirm it; cases that pose a significant public-health threat are deported, and treatable cases are referred to specialised centres <sup>[N101](#n101)</sup>. MOH has said that a worker found with a listed disease is deported and put on the banned list <sup>[N102 (2018)](#n102)</sup>. Since May 2025 an "indeterminate" HIV or hepatitis C result makes a new arrival medically unfit <sup>[N103](#n103)</sup>.
+   **If it fails:** a suspected infection is re-tested to confirm it; cases that pose a significant public-health threat are deported, and treatable cases are referred to specialised centres <sup>[N105](#n105)</sup>. MOH has said that a worker found with a listed disease is deported and put on the banned list <sup>[N106 (2018)](#n106)</sup>. Since May 2025 an "indeterminate" HIV or hepatitis C result makes a new arrival medically unfit <sup>[N107](#n107)</sup>.
 
    > **Need to know**
    > - What does the arrival medical cost in 2026, who pays it in practice, and is it booked on eservices.moh.gov.kw or on Sahel?
    > - Who pays the ticket of a worker deported as medically unfit, and does the agency refund him?
 
-3. <a id="step-7-after-arrival-item-3"></a>**Give your fingerprints.** A first residence needs fingerprints taken by the General Department of Criminal Evidence <sup>[N1](#n1)</sup>. Expatriates give them at any Criminal Evidence centre in their governorate, 8:00 to 14:30, not at the airport; centres for company workers include Ali Sabah Al-Salem (Umm Al-Hayman) and the old Jahra Traffic building <sup>[N104](#n104)</sup>. Companies book the appointments on MOI's "company fingerprinting" platform <sup>[71](#o71)</sup>. To check you are enrolled, open Sahel (Kuwait's government services app) > Services > Ministry of Interior > Security Services > "Verifying the necessity of performing a biometric enrollment" <sup>[N104](#n104)</sup>.
-4. <a id="step-7-after-arrival-item-4"></a>**The employer gets your residence (iqama).** Article 18 residence is granted on your PAM work permit <sup>[N1](#n1)</sup>. It costs KD 20 a year and needs government health insurance at KD 100 a year (KD 10 for farm, fishing, shepherd and dairy workers), and the sponsor must pay the health insurance <sup>[N3](#n3), [N105](#n105), [N79](#n79)</sup>.
+3. <a id="step-7-after-arrival-item-3"></a>**Give your fingerprints.** A first residence needs fingerprints taken by the General Department of Criminal Evidence <sup>[N1](#n1)</sup>. Expatriates give them at any Criminal Evidence centre in their governorate, 8:00 to 14:30, not at the airport; centres for company workers include Ali Sabah Al-Salem (Umm Al-Hayman) and the old Jahra Traffic building <sup>[N108](#n108)</sup>. Companies book the appointments on MOI's "company fingerprinting" platform <sup>[71](#o71)</sup>. To check you are enrolled, open Sahel (Kuwait's government services app) > Services > Ministry of Interior > Security Services > "Verifying the necessity of performing a biometric enrollment" <sup>[N108](#n108)</sup>.
+4. <a id="step-7-after-arrival-item-4"></a>**The employer gets your residence (iqama).** Article 18 residence is granted on your PAM work permit <sup>[N1](#n1)</sup>. It costs KD 20 a year and needs government health insurance at KD 100 a year (KD 10 for farm, fishing, shepherd and dairy workers), and the sponsor must pay the health insurance <sup>[N3](#n3), [N109](#n109), [N83](#n83)</sup>.
 
    > **Need to know**
    > - Do employers deduct the KD 20 residence fee, the KD 100 health insurance or the KD 150 permit fee from workers' pay in practice?
 
-5. <a id="step-7-after-arrival-item-5"></a>**Get your Civil ID.** The Civil ID, issued by PACI (Public Authority for Civil Information), is your residence permit: since 10 March 2019 no residence sticker goes in the passport, and the card carries your passport number and profession and is needed to leave and re-enter Kuwait <sup>[N1](#n1), [N106 (2019)](#n106)</sup>. After the medical, fingerprints and residence, your employer requests the card through PACI's online system <sup>[N106 (2019)](#n106)</sup>.
+5. <a id="step-7-after-arrival-item-5"></a>**Get your Civil ID.** The Civil ID, issued by PACI (Public Authority for Civil Information), is your residence permit: since 10 March 2019 no residence sticker goes in the passport, and the card carries your passport number and profession and is needed to leave and re-enter Kuwait <sup>[N1](#n1), [N110 (2019)](#n110)</sup>. After the medical, fingerprints and residence, your employer requests the card through PACI's online system <sup>[N110 (2019)](#n110)</sup>.
 
-   You'll need: your Civil ID number, which the company's HR department can give you <sup>[N107 (2023)](#n107)</sup>.
+   You'll need: your Civil ID number, which the company's HR department can give you <sup>[N111 (2023)](#n111)</sup>.
 
-   1. Check the card: open services.paci.gov.kw/card/inquiry, choose "Card Status", type your Civil ID number and submit; when the card is ready the page says so and names where to collect it <sup>[N107 (2023)](#n107)</sup>. Or call PACI on 188988 <sup>[N107 (2023)](#n107)</sup>.
-   2. Pay the KD 5 fee online on PACI's website; delivery to your home costs KD 2 more, and a lost or damaged card costs KD 20 to replace <sup>[N11 (2016)](#n11), [N108 (2020)](#n108)</sup>.
-   3. Collect it from PACI's vending machines, between 9 am and 8 pm, within 3 months <sup>[N108 (2020)](#n108)</sup>. In 2020 more than 200,000 cards lay uncollected, over 90% of them belonging to Article 18 workers <sup>[N108 (2020)](#n108)</sup>.
-   4. Check that your name and passport details on the card match your passport exactly, or you may be stopped when leaving or re-entering <sup>[N106 (2019)](#n106)</sup>.
-   5. Set up the digital Civil ID in the Kuwait Mobile ID app (Hawyti) once you have the number, even before the card arrives <sup>[N107 (2023)](#n107)</sup>:
-      1. Install "Kuwait Mobile ID" from Google Play, the App Store or Huawei AppGallery, then tap "Get started", then "registration" <sup>[N107 (2023)](#n107)</sup>.
-      2. Choose "enter data manually", type your Civil ID and passport numbers, then your email and mobile number, and tap "next" <sup>[N107 (2023)](#n107)</sup>.
-      3. Take a face photo with the front camera; once it is verified you get an OTP (one-time password) by SMS; enter it <sup>[N107 (2023)](#n107)</sup>.
-      4. Set a PIN of 4 to 12 digits, not in sequence or repeated, and confirm it <sup>[N107 (2023)](#n107)</sup>.
+   1. Check the card: open services.paci.gov.kw/card/inquiry, choose "Card Status", type your Civil ID number and submit; when the card is ready the page says so and names where to collect it <sup>[N111 (2023)](#n111)</sup>. Or call PACI on 188988 <sup>[N111 (2023)](#n111)</sup>.
+   2. Pay the KD 5 fee online on PACI's website; delivery to your home costs KD 2 more, and a lost or damaged card costs KD 20 to replace <sup>[N11 (2016)](#n11), [N112 (2020)](#n112)</sup>.
+   3. Collect it from PACI's vending machines, between 9 am and 8 pm, within 3 months <sup>[N112 (2020)](#n112)</sup>. In 2020 more than 200,000 cards lay uncollected, over 90% of them belonging to Article 18 workers <sup>[N112 (2020)](#n112)</sup>.
+   4. Check that your name and passport details on the card match your passport exactly, or you may be stopped when leaving or re-entering <sup>[N110 (2019)](#n110)</sup>.
+   5. Set up the digital Civil ID in the Kuwait Mobile ID app (Hawyti) once you have the number, even before the card arrives <sup>[N111 (2023)](#n111)</sup>:
+      1. Install "Kuwait Mobile ID" from Google Play, the App Store or Huawei AppGallery, then tap "Get started", then "registration" <sup>[N111 (2023)](#n111)</sup>.
+      2. Choose "enter data manually", type your Civil ID and passport numbers, then your email and mobile number, and tap "next" <sup>[N111 (2023)](#n111)</sup>.
+      3. Take a face photo with the front camera; once it is verified you get an OTP (one-time password) by SMS; enter it <sup>[N111 (2023)](#n111)</sup>.
+      4. Set a PIN of 4 to 12 digits, not in sequence or repeated, and confirm it <sup>[N111 (2023)](#n111)</sup>.
 
    > **Need to know**
    > - Is the first Civil ID still KD 5 in 2026, and does the employer pay it or deduct it?
    > - Where do new Article 18 workers collect their cards in 2026, and does the company often collect them for workers?
 
 6. <a id="step-7-after-arrival-item-6"></a>**Open a bank account and get a SIM.**
-   - **Bank account.** Since January 2025 the Central Bank of Kuwait requires banks to open accounts for everyone, including low-paid service and craft workers, and forbids refusing an account because of salary <sup>[N109](#n109)</sup>. Banks must open these "worker accounts" when asked but do not advertise them, so ask for one <sup>[N109](#n109)</sup>. An employer with five or more workers must pay wages into each worker's bank account (see [Sending money home](#sending-money-home)) <sup>[N110](#n110)</sup>.
-     - **ABK's Al Amel account** (Al Ahli Bank of Kuwait) is for company workers earning less than KD 300, expatriates only, with dedicated branches in Sabhan and Salmiya <sup>[N111](#n111)</sup>. You'll need: a letter from your company asking ABK to open the account, the company's commercial licence and signature authorisation, copies of your Civil ID, passport (with the address page) and work permit, and the account form <sup>[N111](#n111)</sup>. It gives a free debit card for 5 years; salaries from other banks can't be paid into it <sup>[N111](#n111)</sup>.
-     - **Ordinary salary accounts** often need a higher salary: Burgan Bank's Al Rateb account needs at least KD 400 for expatriates <sup>[N112](#n112)</sup>.
-   - **SIM card.** Residents register a SIM with their Civil ID; before you have it, a visitor's SIM is registered on the original passport <sup>[N113](#n113)</sup>. Zain, Ooredoo and stc must verify every new customer's identity <sup>[N114](#n114)</sup>.
+   - **Bank account.** Since January 2025 the Central Bank of Kuwait requires banks to open accounts for everyone, including low-paid service and craft workers, and forbids refusing an account because of salary <sup>[N113](#n113)</sup>. Banks must open these "worker accounts" when asked but do not advertise them, so ask for one <sup>[N113](#n113)</sup>. An employer with five or more workers must pay wages into each worker's bank account (see [Sending money home](#sending-money-home)) <sup>[N114](#n114)</sup>.
+     - **ABK's Al Amel account** (Al Ahli Bank of Kuwait) is for company workers earning less than KD 300, expatriates only, with dedicated branches in Sabhan and Salmiya <sup>[N115](#n115)</sup>. You'll need: a letter from your company asking ABK to open the account, the company's commercial licence and signature authorisation, copies of your Civil ID, passport (with the address page) and work permit, and the account form <sup>[N115](#n115)</sup>. It gives a free debit card for 5 years; salaries from other banks can't be paid into it <sup>[N115](#n115)</sup>.
+     - **Ordinary salary accounts** often need a higher salary: Burgan Bank's Al Rateb account needs at least KD 400 for expatriates <sup>[N116](#n116)</sup>.
+   - **SIM card.** Residents register a SIM with their Civil ID; before you have it, a visitor's SIM is registered on the original passport <sup>[N117](#n117)</sup>. Zain, Ooredoo and stc must verify every new customer's identity <sup>[N118](#n118)</sup>.
 
    > **Need to know**
    > - Can a new worker open any bank account before his Civil ID is issued, and which banks other than ABK open accounts for KD 90-150 workers?
@@ -848,20 +855,20 @@ You have two months from entry to finish the residence procedures below; otherwi
 
 #### 3.8.1 Done to workers
 
-- **The "free visa" (ফ্রি ভিসা, আজাদ ভিসা):** no such visa exists in Kuwait law; a ring in Bangladesh uses the word to sell visas for lakhs of taka, and workers find on arrival a visa tied to a sponsor with no guaranteed job <sup>[N65](#n65)</sup>. Bangladesh's ambassador met community groups in May 2025 to warn against it <sup>[N65](#n65)</sup>.
-- **The bought single visa:** an activist told bdnews24 (July 2025) that agents sell a single visa for up to KD 2,000 (about Tk 8 lakh), and workers who went in May and June 2025 paid Tk 6.5 to 7 lakh <sup>[N115](#n115)</sup>. The Embassy says buying or selling a visa is a crime for both giver and taker <sup>[N14](#n14)</sup>.
+- **The "free visa" (ফ্রি ভিসা, আজাদ ভিসা):** no such visa exists in Kuwait law; a ring in Bangladesh uses the word to sell visas for lakhs of taka, and workers find on arrival a visa tied to a sponsor with no guaranteed job <sup>[N69](#n69)</sup>. Bangladesh's ambassador met community groups in May 2025 to warn against it <sup>[N69](#n69)</sup>.
+- **The bought single visa:** an activist told bdnews24 (July 2025) that agents sell a single visa for up to KD 2,000 (about Tk 8 lakh), and workers who went in May and June 2025 paid Tk 6.5 to 7 lakh <sup>[N119](#n119)</sup>. The Embassy says buying or selling a visa is a crime for both giver and taker <sup>[N14](#n14)</sup>.
 - **The fake or unpaid visa:** the company says on arrival that the visa is fake or not fully paid, and demands money from the broker or sends the worker home (how to check is in [Step 5: Medical check and checking your visa is real](#step-5-medical-check-and-checking-your-visa-is-real)) <sup>[N35](#n35)</sup>.
-- **The short contract:** an employer blacklisted by the Embassy was accused of bringing workers on 3- to 6-month contracts after taking Tk 3 to 4 lakh from each ([Step 1, item 3: Through a recruiting agency: find an agency with a Kuwait job order, then check its permission letter](#step-1-find-a-real-job-item-3)) <sup>[N87](#n87)</sup>.
+- **The short contract:** an employer blacklisted by the Embassy was accused of bringing workers on 3- to 6-month contracts after taking Tk 3 to 4 lakh from each ([Step 1, item 3: Through a recruiting agency: find an agency with a Kuwait job order, then check its permission letter](#step-1-find-a-real-job-item-3)) <sup>[N91](#n91)</sup>.
 - **The processing overcharge:** the Kuwait-Embassy-authorised processing agencies in Dhaka were accused in early 2025 of taking USD 150-300 (Tk 17,000-35,000) per visa against an official fee of Tk 6,270 <sup>[N35](#n35)</sup>.
 - **The visit visa sold as a job:** brokers send people on tourist or visit visas with false job promises <sup>[73](#o73)</sup>. A visit visa holder may not work and must leave when the visit ends (see Visit visas (tourist, family, business)) <sup>[74](#o74)</sup>.
-- **Wafid extras:** booking fees and extra charges for vaccinations and tests ([Step 5, item 1: Take the Wafid medical in Bangladesh](#step-5-medical-check-and-checking-your-visa-is-real-item-1)) <sup>[N97](#n97)</sup>.
+- **Wafid extras:** booking fees and extra charges for vaccinations and tests ([Step 5, item 1: Take the Wafid medical in Bangladesh](#step-5-medical-check-and-checking-your-visa-is-real-item-1)) <sup>[N101](#n101)</sup>.
 - **Women's domestic jobs:** rings are sending women domestic workers illegally, though the Embassy is not attesting these visas (see Work visa: domestic worker (Article 20)) <sup>[N27](#n27)</sup>.
 
 <a id="tried-by-workers"></a>
 
 #### 3.8.2 Tried by workers
 
-- **Working outside your sponsor:** working for anyone but your own employer can get you deported even with a valid residence (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[N1](#n1), [38](#o38), [N65](#n65)</sup>.
+- **Working outside your sponsor:** working for anyone but your own employer can get you deported even with a valid residence (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[N1](#n1), [38](#o38), [N69](#n69)</sup>.
 - **Coming on a visit visa to switch to a job:** a commercial visit visa does not guarantee a transfer to Visa 18 and is not covered by the Labour Law <sup>[38](#o38), [11](#o11)</sup>.
 - **Buying a residence or trading permits:** in November 2026 Kuwait's Criminal Court jailed a Bangladeshi sanitation worker for four years with hard labour for trading residence permits through a company, forgery and bribery; the company was fined KD 10,000 per worker and lost its licence <sup>[N51](#n51)</sup>.
 
@@ -873,14 +880,16 @@ Step by step, with what people really get back and the deadlines: see "I paid an
 
 Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
 
+Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
+
 1. <a id="if-an-agency-or-broker-takes-your-money-item-1"></a>**Call the Probashi call centre,** 16135 (toll free, run by the Wage Earners' Welfare Board) <sup>[75](#o75)</sup>.
-2. <a id="if-an-agency-or-broker-takes-your-money-item-2"></a>**Complain in writing, with evidence, to BMET's Director General:** it is free and decided within 30 working days; Director (Employment) 01711111544, diremi@bmet.gov.bd <sup>[5](#o5)</sup>. The Ministry's monitoring wing asks for clear details of who took the money, when and how much <sup>[N115](#n115)</sup>.
+2. <a id="if-an-agency-or-broker-takes-your-money-item-2"></a>**Complain in writing, with evidence, to BMET's Director General:** it is free and decided within 30 working days; Director (Employment) 01711111544, diremi@bmet.gov.bd <sup>[5](#o5)</sup>. The Ministry's monitoring wing asks for clear details of who took the money, when and how much <sup>[N119](#n119)</sup>.
 3. <a id="if-an-agency-or-broker-takes-your-money-item-3"></a>**From Kuwait,** give a written complaint to the Embassy's Labour Wing, which forwards it to the authorities in Bangladesh <sup>[7](#o7)</sup>.
 4. <a id="if-an-agency-or-broker-takes-your-money-item-4"></a>**Get free legal advice** on 16699 <sup>[76](#o76)</sup>.
 
 Taking money on a false job promise or holding a migrant's passport is a crime punishable by up to 5 years' jail and a fine of at least Tk 1 lakh <sup>[77 (2023)](#o77)</sup>.
 
-Sample complaint (in Bangla or English, with copies of receipts): "To the Director General, BMET, 89/2 Kakrail, Dhaka. I, [name], NID [number], OEP registration [number], paid Tk [amount] to [agency name, RL number / broker name, phone] on [date] at [place] for a Kuwait job as [job] with [employer]. [What happened.] I ask BMET to recover my money and act against the agency. Attached: [receipts, visa copy, messages]." <sup>[5](#o5), [N115](#n115)</sup>
+Sample complaint (in Bangla or English, with copies of receipts): "To the Director General, BMET, 89/2 Kakrail, Dhaka. I, [name], NID [number], OEP registration [number], paid Tk [amount] to [agency name, RL number / broker name, phone] on [date] at [place] for a Kuwait job as [job] with [employer]. [What happened.] I ask BMET to recover my money and act against the agency. Attached: [receipts, visa copy, messages]." <sup>[5](#o5), [N119](#n119)</sup>
 
 
 <a id="your-rights-at-work"></a>
@@ -891,7 +900,7 @@ Sample complaint (in Bangla or English, with copies of receipts): "To the Direct
 
 #### 3.9.1 Which law covers you
 
-The Private Sector Labour Law (Law 6 of 2010) covers private-sector workers, who hold an Article 18 work residence <sup>[35](#o35), [N1](#n1)</sup>. Domestic workers on Article 20 are not covered; they have their own law (see Work visa: domestic worker (Article 20)) <sup>[35](#o35)</sup>. The law sets only the minimum: better terms in your contract or the company's rules apply over it <sup>[35](#o35)</sup>. A worker on a visit visa has no rights under the Labour Law, even if a company brought him to work <sup>[11](#o11)</sup>. PAM (the Public Authority for Manpower) issues work permits and takes labour complaints at the labour unit that holds your employer's file <sup>[N89](#n89), [78 (2021)](#o78)</sup>.
+The Private Sector Labour Law (Law 6 of 2010) covers private-sector workers, who hold an Article 18 work residence <sup>[35](#o35), [N1](#n1)</sup>. Domestic workers on Article 20 are not covered; they have their own law (see Work visa: domestic worker (Article 20)) <sup>[35](#o35)</sup>. The law sets only the minimum: better terms in your contract or the company's rules apply over it <sup>[35](#o35)</sup>. A worker on a visit visa has no rights under the Labour Law, even if a company brought him to work <sup>[11](#o11)</sup>. PAM (the Public Authority for Manpower) issues work permits and takes labour complaints at the labour unit that holds your employer's file <sup>[N93](#n93), [78 (2021)](#o78)</sup>.
 
 > **Need to know**
 > - Which articles of Law 6/2010 have changed since 2010 (amendments of 2013, 2017 and 2018), and is there an official consolidated English text on PAM's site?
@@ -901,20 +910,20 @@ The Private Sector Labour Law (Law 6 of 2010) covers private-sector workers, who
 #### 3.9.2 Contract
 
 - **Written, three copies:** the contract states the date signed, the start date, the wage, the length (if fixed) and the kind of work, with one copy each for you, the employer and PAM <sup>[35](#o35)</sup>.
-- **No paper is not the end:** without a written contract the job still counts as a contract, and you can prove your rights with any evidence, such as bank statements and messages <sup>[35](#o35), [N116](#n116)</sup>.
+- **No paper is not the end:** without a written contract the job still counts as a contract, and you can prove your rights with any evidence, such as bank statements and messages <sup>[35](#o35), [N120](#n120)</sup>.
 - **Arabic wins:** the contract is in Arabic; a translation may be attached, but the Arabic text counts if they differ, so ask for it in Arabic and English <sup>[35](#o35), [11](#o11)</sup>.
 - **Length:** a fixed-term contract runs one to five years and can be extended only if both sides agree; the employer may not extend it without your consent <sup>[35](#o35), [11](#o11)</sup>.
 - **Probation:** at most 100 working days, once per employer; either side may end the contract without notice, but if the employer ends it, it still owes end-of-service pay for the time worked <sup>[35](#o35)</sup>.
 - **Same job, same pay:** the wage can't be cut once signed, and any agreement to pay less is void <sup>[35](#o35)</sup>. The employer may not give you work that doesn't match the contract; if it does, complain to PAM with a copy of your work permit <sup>[35](#o35), [11](#o11)</sup>.
-- **Never sign a blank paper or a second contract in Kuwait** <sup>[79](#o79)</sup>. A common trick is a new, lower contract on arrival: one worker promised KD 200 a month was paid KD 90 after the company changed the contracts on arrival <sup>[N117](#n117)</sup>.
+- **Never sign a blank paper or a second contract in Kuwait** <sup>[79](#o79)</sup>. A common trick is a new, lower contract on arrival: one worker promised KD 200 a month was paid KD 90 after the company changed the contracts on arrival <sup>[N121](#n121)</sup>.
 
 <a id="pay-and-deductions"></a>
 
 #### 3.9.3 Pay and deductions
 
-- **Minimum wage:** KD 75 a month in the private sector (PAM Decision 14 of 2017), for contracts and work permits made or renewed since then <sup>[N118 (2017)](#n118)</sup>. Since 1 August 2025 the Bangladesh Embassy in Kuwait also refuses to attest a new visa paying less than its own minimums for an 8-hour day: KD 90 for unskilled cleaners and general labourers, KD 120 for a driver on a government contract, and KD 150 for most skilled trades on a private contract (see [What the job pays](#what-the-job-pays)) <sup>[9](#o9), [10](#o10)</sup>.
+- **Minimum wage:** KD 75 a month in the private sector (PAM Decision 14 of 2017), for contracts and work permits made or renewed since then <sup>[N122 (2017)](#n122)</sup>. Since 1 August 2025 the Bangladesh Embassy in Kuwait also refuses to attest a new visa paying less than its own minimums for an 8-hour day: KD 90 for unskilled cleaners and general labourers, KD 120 for a driver on a government contract, and KD 150 for most skilled trades on a private contract (see [What the job pays](#what-the-job-pays)) <sup>[9](#o9), [10](#o10)</sup>.
 - **When:** at least once a month, and no more than seven days late <sup>[35](#o35)</sup>.
-- **How:** into your own account at a bank in Kuwait; cash is allowed only in a new worker's first two months <sup>[35](#o35), [N119](#n119)</sup>. An employer that doesn't pay through the bank can be fined up to the total it owes and must still pay <sup>[35](#o35)</sup>. Since February 2026 PAM's monitoring system detects a short or missing salary deposit, suspends the company's file and sends you the reason and amount through the Sahel app (the government's app for residence and labour services) <sup>[N120](#n120), [N119](#n119)</sup>.
+- **How:** into your own account at a bank in Kuwait; cash is allowed only in a new worker's first two months <sup>[35](#o35), [N123](#n123)</sup>. An employer that doesn't pay through the bank can be fined up to the total it owes and must still pay <sup>[35](#o35)</sup>. Since February 2026 PAM's monitoring system detects a short or missing salary deposit, suspends the company's file and sends you the reason and amount through the Sahel app (the government's app for residence and labour services) <sup>[N124](#n124), [N123](#n123)</sup>.
 - **Which salary counts:** regular allowances count as wage, and your dues are worked out on your last salary <sup>[35](#o35)</sup>.
 - **Deductions:** at most 10% of the wage to repay a loan from the employer, with no interest, and all debt deductions together at most 25% <sup>[35](#o35)</sup>. Penalty deductions may not exceed five days' wage a month, and you may be punished only after being told in writing and heard <sup>[35](#o35)</sup>.
 - **Never charged:** safety equipment <sup>[35](#o35)</sup>. You can't be forced to buy food or goods from the employer or a particular shop <sup>[35](#o35)</sup>.
@@ -922,7 +931,7 @@ The Private Sector Labour Law (Law 6 of 2010) covers private-sector workers, who
 
 > **Need to know**
 > - Has Kuwait raised the KD 75 private-sector minimum since 2017 (Law 6/2010 requires a review at least every five years) <sup>[35](#o35)</sup>?
-> - Which monthly pay deadline does PAM enforce: the 20th, announced by the Interior Minister in October 2026, or before the 7th of the following month, announced by PAM's Director General the same month <sup>[N2](#n2), [N119](#n119)</sup>?
+> - Which monthly pay deadline does PAM enforce: the 20th, announced by the Interior Minister in October 2026, or before the 7th of the following month, announced by PAM's Director General the same month <sup>[N2](#n2), [N123](#n123)</sup>?
 
 <a id="hours-rest-and-leave"></a>
 
@@ -935,7 +944,7 @@ At most 8 hours a day and 48 a week; in Ramadan at most 36 hours a week <sup>[35
 One fully paid day off (24 hours) after every six working days; work on it earns at least 50% extra plus another day off <sup>[35](#o35)</sup>. Paid public holidays are Hijri New Year, Isra and Miraj, Arafat Day, the Prophet's Birthday, National Day (25 February), Liberation Day (26 February) and Gregorian New Year, one day each, plus three days each for Eid al-Fitr and Eid al-Adha <sup>[35](#o35)</sup>. Work on a holiday is paid double plus a day off in lieu <sup>[35](#o35)</sup>.
 
 **Annual leave**
-At least 30 working days a year on full pay, earned in the first year after six months; weekly days off, public holidays and sick days inside it don't count as leave <sup>[N121 (2017)](#n121)</sup>. Leave pay is paid before you go <sup>[35](#o35)</sup>. The employer sets the dates, and leave can be carried over up to two years' worth <sup>[35](#o35)</sup>. Untaken leave is paid in cash when the contract ends <sup>[35](#o35)</sup>. Working for someone else during leave lets the employer take the leave pay back <sup>[35](#o35)</sup>. Going home on leave needs an exit permit (see [Going home on leave](#going-home-on-leave)) <sup>[N21](#n21)</sup>.
+At least 30 working days a year on full pay, earned in the first year after six months; weekly days off, public holidays and sick days inside it don't count as leave <sup>[N125 (2017)](#n125)</sup>. Leave pay is paid before you go <sup>[35](#o35)</sup>. The employer sets the dates, and leave can be carried over up to two years' worth <sup>[35](#o35)</sup>. Untaken leave is paid in cash when the contract ends <sup>[35](#o35)</sup>. Working for someone else during leave lets the employer take the leave pay back <sup>[35](#o35)</sup>. Going home on leave needs an exit permit (see [Going home on leave](#going-home-on-leave)) <sup>[N21](#n21)</sup>.
 
 **Sick and other leave**
 Sick leave each year is 15 days on full pay, 10 at three-quarters, 10 at half, 10 at a quarter and 30 unpaid, with a certificate from the employer's doctor or a government health centre <sup>[35](#o35)</sup>. After two years with the same employer, a worker who hasn't done Hajj gets 21 days' paid Hajj leave <sup>[35](#o35)</sup>. You get three days' paid leave when a close relative dies <sup>[35](#o35)</sup>. A woman gets 70 days' paid maternity leave and can't be dismissed during it <sup>[35](#o35)</sup>. The employer may not dismiss you while you are on leave <sup>[35](#o35)</sup>.
@@ -944,7 +953,7 @@ Sick leave each year is 15 days on full pay, 10 at three-quarters, 10 at half, 1
 
 #### 3.9.5 Heat
 
-From 1 June to 31 August every year, work in open areas is banned from 11 am to 4 pm under Ministerial Resolution 3 of 2026 <sup>[N122](#n122)</sup>. PAM can extend the ban to dust storms, heavy rain or extreme heat and humidity, and urgent work in those hours needs prior approval from its Labour Inspection Department <sup>[N123](#n123)</sup>. The employer must give cold drinking water, shaded rest areas, first aid and rest breaks <sup>[N123](#n123)</sup>. Report a site working in the banned hours to PAM's inspection team on 24936192; the employer's file can be suspended until it complies <sup>[N124](#n124)</sup>.
+From 1 June to 31 August every year, work in open areas is banned from 11 am to 4 pm under Ministerial Resolution 3 of 2026 <sup>[N126](#n126)</sup>. PAM can extend the ban to dust storms, heavy rain or extreme heat and humidity, and urgent work in those hours needs prior approval from its Labour Inspection Department <sup>[N127](#n127)</sup>. The employer must give cold drinking water, shaded rest areas, first aid and rest breaks <sup>[N127](#n127)</sup>. Report a site working in the banned hours to PAM's inspection team on 24936192; the employer's file can be suspended until it complies <sup>[N128](#n128)</sup>.
 
 <a id="housing-and-health-care"></a>
 
@@ -958,7 +967,7 @@ An employer working on a government contract or in a remote area must give free 
 > - Must a company that is not on a government contract or in a remote area provide housing at all, or only if the contract says so <sup>[35](#o35)</sup>?
 
 **Health care**
-No residence is issued or renewed without health insurance, and the sponsor must pay it (the fees are in How long you can stay) <sup>[N79](#n79)</sup>. Dhaman (the Health Assurance Hospitals Company, a public-private partnership) runs hospitals and clinics meant for insured non-Kuwaitis <sup>[N125](#n125)</sup>. A work injury is treated at the employer's cost (see [If a worker dies](#if-a-worker-dies), is injured or loses the job) <sup>[35](#o35)</sup>.
+No residence is issued or renewed without health insurance, and the sponsor must pay it (the fees are in How long you can stay) <sup>[N83](#n83)</sup>. Dhaman (the Health Assurance Hospitals Company, a public-private partnership) runs hospitals and clinics meant for insured non-Kuwaitis <sup>[N129](#n129)</sup>. A work injury is treated at the employer's cost (see [If a worker dies](#if-a-worker-dies), is injured or loses the job) <sup>[35](#o35)</sup>.
 
 > **Need to know**
 > - Which Dhaman hospital or clinic serves which worker area (Jleeb Al-Shuyoukh, Farwaniya, Mahboula), and do company workers still use Ministry of Health clinics for a fee?
@@ -997,15 +1006,15 @@ The indemnity (end-of-service pay) for a monthly-paid worker is 15 days' wage fo
 
 You can stay as long as your employer keeps your work permit and residence valid; Article 18 residence rests on the PAM work permit and ends when the job ends, even before its expiry date <sup>[N1](#n1)</sup>.
 
-- **Length of each residence:** up to five years, and never longer than your health insurance <sup>[N1](#n1), [N105](#n105)</sup>.
-- **Renewal fees:** KD 20 a year for the residence (doubled on 23 December 2025) and KD 100 a year for health insurance (up from KD 50) <sup>[N3](#n3), [N105](#n105), [N79](#n79)</sup>. Renewing a work permit for the same job needs no new degree papers (see [Work visa: professional and skilled](#work-visa-professional-and-skilled)) <sup>[N89](#n89)</sup>.
-- **Over 60 without a degree:** from 2020-21 Kuwait refused renewal to workers over 60 without a university degree, and many had to leave <sup>[N126 (2024)](#n126)</sup>. The later extra fees, which could total up to KD 900, were cancelled in November 2024, and these workers now renew and transfer on the same fees as everyone else <sup>[N127 (2024)](#n127), [N126 (2024)](#n126)</sup>.
-- **Six months abroad:** your residence lapses if you stay outside Kuwait more than six months in a row, unless MOI gives permission before the six months end, at KD 5 a month <sup>[N83](#n83), [N22 (2024)](#n22), [N1](#n1), [N3](#n3)</sup>. For domestic workers (Article 20) the limit is four months, unless the sponsor files a leave request (see Work visa: domestic worker (Article 20), Going home) <sup>[N83](#n83)</sup>.
-- **If you were stuck abroad by the 2026 war:** the automatic extra absence permits given from 28 February 2026 ended on 1 September 2026, except for people who left Kuwait on or before 31 August 2026 <sup>[N16](#n16), [N30](#n30)</sup>. The residence status certificate in Sahel shows the date by which you must be back <sup>[N30](#n30)</sup>. In March 2026 Bangladesh's Ministry of Expatriates' Welfare said Kuwait had extended by one month the visas of workers on leave whose visas had expired or were about to, that workers could seek renewal through the employer (kafil) or online, and that it had set up a visa cell to take up expiring visas with the embassies <sup>[N128](#n128), [N46](#n46)</sup>. The airspace closures came from the Iran conflict of February to July 2026 <sup>[N92](#n92)</sup>.
+- **Length of each residence:** up to five years, and never longer than your health insurance <sup>[N1](#n1), [N109](#n109)</sup>.
+- **Renewal fees:** KD 20 a year for the residence (doubled on 23 December 2025) and KD 100 a year for health insurance (up from KD 50) <sup>[N3](#n3), [N109](#n109), [N83](#n83)</sup>. Renewing a work permit for the same job needs no new degree papers (see [Work visa: professional and skilled](#work-visa-professional-and-skilled)) <sup>[N93](#n93)</sup>.
+- **Over 60 without a degree:** from 2020-21 Kuwait refused renewal to workers over 60 without a university degree, and many had to leave <sup>[N130 (2024)](#n130)</sup>. The later extra fees, which could total up to KD 900, were cancelled in November 2024, and these workers now renew and transfer on the same fees as everyone else <sup>[N131 (2024)](#n131), [N130 (2024)](#n130)</sup>.
+- **Six months abroad:** your residence lapses if you stay outside Kuwait more than six months in a row, unless MOI gives permission before the six months end, at KD 5 a month <sup>[N87](#n87), [N22 (2024)](#n22), [N1](#n1), [N3](#n3)</sup>. For domestic workers (Article 20) the limit is four months, unless the sponsor files a leave request (see Work visa: domestic worker (Article 20), Going home) <sup>[N87](#n87)</sup>.
+- **If you were stuck abroad by the 2026 war:** the automatic extra absence permits given from 28 February 2026 ended on 1 September 2026, except for people who left Kuwait on or before 31 August 2026 <sup>[N16](#n16), [N30](#n30)</sup>. The residence status certificate in Sahel shows the date by which you must be back <sup>[N30](#n30)</sup>. In March 2026 Bangladesh's Ministry of Expatriates' Welfare said Kuwait had extended by one month the visas of workers on leave whose visas had expired or were about to, that workers could seek renewal through the employer (kafil) or online, and that it had set up a visa cell to take up expiring visas with the embassies <sup>[N132](#n132), [N46](#n46)</sup>. The airspace closures came from the Iran conflict of February to July 2026 <sup>[N96](#n96)</sup>.
 - **When the job ends:** if your residence ends or is not renewed, Residency Affairs may give you a departure notice of up to three months, renewable once, up to six months from the end of your service, at KD 10 a month <sup>[N1](#n1), [N3](#n3)</sup>. How to leave properly is in Leaving at the end of the job <sup>[N1](#n1)</sup>.
 
 > **Need to know**
-> - Is the health insurance fee for an Article 18 worker KD 100 a year, or KD 10 as one report of the December 2025 regulations says <sup>[N79](#n79), [N125](#n125)</sup>? Do employers deduct it, or the KD 20 residence fee, from wages in practice?
+> - Is the health insurance fee for an Article 18 worker KD 100 a year, or KD 10 as one report of the December 2025 regulations says <sup>[N83](#n83), [N129](#n129)</sup>? Do employers deduct it, or the KD 20 residence fee, from wages in practice?
 > - Does PAM issue Article 18 work permits for one or two years at a time in 2026, and is the residence issued for the same period?
 > - How does a worker apply for permission to stay abroad more than six months: on Sahel, at Jawazat, or only through the employer?
 
@@ -1016,13 +1025,13 @@ You can stay as long as your employer keeps your work permit and residence valid
 Your residence (iqama) is recorded on your Civil ID card, issued by PACI (the Public Authority for Civil Information) <sup>[N1](#n1)</sup>. It is granted under your work permit, and you can't move it to another employer without PAM's permission (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[N1](#n1)</sup>.
 
 1. <a id="your-residence-permit-item-1"></a>**Check your Civil ID shows your residence and its expiry date** <sup>[N1](#n1)</sup>.
-2. <a id="your-residence-permit-item-2"></a>**Check your fingerprints are enrolled** in Sahel (see [Step 7, item 3: Give your fingerprints](#step-7-after-arrival-item-3)) <sup>[N104](#n104)</sup>.
+2. <a id="your-residence-permit-item-2"></a>**Check your fingerprints are enrolled** in Sahel (see [Step 7, item 3: Give your fingerprints](#step-7-after-arrival-item-3)) <sup>[N108](#n108)</sup>.
 3. <a id="your-residence-permit-item-3"></a>**If your residence expires or is cancelled,** call Residency Affairs on 25582960, 25582961, 97288200 or 97288211, or go to your governorate's Residency Affairs office, called Jawazat (see [Step 7, item 7: Know the Residency Affairs offices](#step-7-after-arrival-item-7)) <sup>[67](#o67), [72](#o72)</sup>.
-4. <a id="your-residence-permit-item-4"></a>**Check your residence on Sahel.** It shows your residence (iqama) expiry, health insurance status, work permit details and government and court notices, and takes fee and fine payments <sup>[N129](#n129)</sup>.
-5. <a id="your-residence-permit-item-5"></a>**See what salary PAM has on your work permit (izn amal, إذن عمل).** This costs KD 1 in Sahel; the steps are from a video of March 2025 by the channel Giva talks <sup>[N90](#n90), [0:45](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=45s), [1:27](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=87s)</sup>:
-   1. Set the app to Arabic: the permit can't be downloaded in the English version <sup>[N90](#n90), [0:26](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=26s)</sup>.
-   2. Open Services, then the Public Authority of Manpower (القوى العاملة) <sup>[N90](#n90), [0:45](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=45s)</sup>. From here the video only points with arrows, so look for إذن عمل (work permit) in the list. Choose the version with salary details, the first of the two, and submit <sup>[N90](#n90), [1:10](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=70s)</sup>.
-   3. Pay KD 1 by K-Net, go back through the same menus, open the receipt and download the permit <sup>[N90](#n90), [1:27](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=87s), [2:04](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=124s)</sup>.
+4. <a id="your-residence-permit-item-4"></a>**Check your residence on Sahel.** It shows your residence (iqama) expiry, health insurance status, work permit details and government and court notices, and takes fee and fine payments <sup>[N133](#n133)</sup>.
+5. <a id="your-residence-permit-item-5"></a>**See what salary PAM has on your work permit (izn amal, إذن عمل).** This costs KD 1 in Sahel; the steps are from a video of March 2025 by the channel Giva talks <sup>[N94](#n94), [0:45](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=45s), [1:27](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=87s)</sup>:
+   1. Set the app to Arabic: the permit can't be downloaded in the English version <sup>[N94](#n94), [0:26](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=26s)</sup>.
+   2. Open Services, then the Public Authority of Manpower (القوى العاملة) <sup>[N94](#n94), [0:45](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=45s)</sup>. From here the video only points with arrows, so look for إذن عمل (work permit) in the list. Choose the version with salary details, the first of the two, and submit <sup>[N94](#n94), [1:10](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=70s)</sup>.
+   3. Pay KD 1 by K-Net, go back through the same menus, open the receipt and download the permit <sup>[N94](#n94), [1:27](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=87s), [2:04](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=124s)</sup>.
 
    Compare the salary on it with your contract and with what reaches your bank. If they differ, this paper is your proof at PAM (see [If you aren't paid, item 1: Keep your proof](#if-you-arent-paid-item-1)).
 6. <a id="your-residence-permit-item-6"></a>**Look for fines on your residence or an old visa.** On moi.gov.kw/main/eservices/residence/fines-enquiry, in Arabic, choose إقامة (residence) or تأشيرة (visa), type your Civil ID number and press إستعلم (enquire) <sup>[66](#o66)</sup>.
@@ -1041,7 +1050,7 @@ The Interior Minister can deport a foreigner even with a valid residence, for ex
 
 #### 3.12.1 Working for someone else and visa trading
 
-You may not work for anyone except your own employer without permission <sup>[N22 (2024)](#n22), [79](#o79)</sup>. Under the residence law (Decree-Law 114 of 2024, in force since 5 January 2025), this carries up to two years in prison and/or a KD 5,000 to 10,000 fine, which can be settled by paying KD 3,000 <sup>[N130](#n130), [N22 (2024)](#n22)</sup>. The same law bars the employer from using you outside the job you were recruited for, hiring you out to others, or withholding your dues <sup>[N22 (2024)](#n22)</sup>. Selling or buying a visa or residence for money, for a real or fake job, is residency trading: 3 to 5 years and/or KD 5,000 to 10,000 per worker for the seller, and up to one year and/or up to KD 1,000 for the worker who paid <sup>[N4 (2024)](#n4), [N22 (2024)](#n22)</sup>. A worker who paid is exempt if he reports the crime to the authorities, even after getting the permit <sup>[N22 (2024)](#n22)</sup>. Sheltering, employing or housing someone without valid residence is also a crime <sup>[N4 (2024)](#n4)</sup>.
+You may not work for anyone except your own employer without permission <sup>[N22 (2024)](#n22), [79](#o79)</sup>. Under the residence law (Decree-Law 114 of 2024, in force since 5 January 2025), this carries up to two years in prison and/or a KD 5,000 to 10,000 fine, which can be settled by paying KD 3,000 <sup>[N134](#n134), [N22 (2024)](#n22)</sup>. The same law bars the employer from using you outside the job you were recruited for, hiring you out to others, or withholding your dues <sup>[N22 (2024)](#n22)</sup>. Selling or buying a visa or residence for money, for a real or fake job, is residency trading: 3 to 5 years and/or KD 5,000 to 10,000 per worker for the seller, and up to one year and/or up to KD 1,000 for the worker who paid <sup>[N4 (2024)](#n4), [N22 (2024)](#n22)</sup>. A worker who paid is exempt if he reports the crime to the authorities, even after getting the permit <sup>[N22 (2024)](#n22)</sup>. Sheltering, employing or housing someone without valid residence is also a crime <sup>[N4 (2024)](#n4)</sup>.
 
 > **Need to know**
 > - Has any Bangladeshi worker who reported his visa seller been spared punishment under the informant exemption <sup>[N22 (2024)](#n22)</sup>?
@@ -1050,19 +1059,19 @@ You may not work for anyone except your own employer without permission <sup>[N2
 
 #### 3.12.2 Absence and late papers
 
-Being reported absent can lead to cancellation of your residence, deportation and a ban on returning (see [If your employer reports you absent](#if-your-employer-reports-you-absent)) <sup>[N131](#n131), [11](#o11)</sup>. Late residency is fined KD 2 a day for the first month and KD 4 a day after, up to KD 1,200, and an overstayed visa KD 10 a day <sup>[N130](#n130)</sup>. The Interior Minister may waive these fines for a person who is deported and leaves <sup>[N4 (2024)](#n4)</sup>.
+Being reported absent can lead to cancellation of your residence, deportation and a ban on returning (see [If your employer reports you absent](#if-your-employer-reports-you-absent)) <sup>[N135](#n135), [11](#o11)</sup>. Late residency is fined KD 2 a day for the first month and KD 4 a day after, up to KD 1,200, and an overstayed visa KD 10 a day <sup>[N134](#n134)</sup>. The Interior Minister may waive these fines for a person who is deported and leaves <sup>[N4 (2024)](#n4)</sup>.
 
 <a id="strikes-and-protests"></a>
 
 #### 3.12.3 Strikes and protests
 
-Strikes and protests are illegal; workers who strike can be arrested, jailed and deported <sup>[79](#o79)</sup>. In January 2025, 80 Bangladeshi cleaners who stopped work over overtime, residence papers, Civil IDs and late pay were told their tickets home were ready and said they were pressed to sign resignations <sup>[N132](#n132)</sup>.
+Strikes and protests are illegal; workers who strike can be arrested, jailed and deported <sup>[79](#o79)</sup>. In January 2025, 80 Bangladeshi cleaners who stopped work over overtime, residence papers, Civil IDs and late pay were told their tickets home were ready and said they were pressed to sign resignations <sup>[N136](#n136)</sup>.
 
 <a id="drugs-and-alcohol"></a>
 
 #### 3.12.4 Drugs and alcohol
 
-Alcohol is banned and drinking it is a serious crime <sup>[79](#o79)</sup>. Under the anti-drug law (Decree-Law 159 of 2025, in force since 15 December 2025), smuggling, producing or growing drugs for trade carries death or life imprisonment and fines of KD 100,000 to 2 million <sup>[N133](#n133), [N134](#n134)</sup>. Never carry an unchecked parcel for someone else, and carry medicines only with a doctor's prescription <sup>[79](#o79)</sup>. Planting drugs on someone to accuse them falsely is also a crime <sup>[N133](#n133)</sup>. An addict who asks for treatment before being charged is immune from prosecution <sup>[N134](#n134)</sup>.
+Alcohol is banned and drinking it is a serious crime <sup>[79](#o79)</sup>. Under the anti-drug law (Decree-Law 159 of 2025, in force since 15 December 2025), smuggling, producing or growing drugs for trade carries death or life imprisonment and fines of KD 100,000 to 2 million <sup>[N137](#n137), [N138](#n138)</sup>. Never carry an unchecked parcel for someone else, and carry medicines only with a doctor's prescription <sup>[79](#o79)</sup>. Planting drugs on someone to accuse them falsely is also a crime <sup>[N137](#n137)</sup>. An addict who asks for treatment before being charged is immune from prosecution <sup>[N138](#n138)</sup>.
 
 > **Need to know**
 > - What does the 2025 anti-drug law set for simple possession or use by a foreigner, and is deportation automatic after a sentence?
@@ -1072,31 +1081,31 @@ Alcohol is banned and drinking it is a serious crime <sup>[79](#o79)</sup>. Unde
 
 #### 3.12.5 Religion and social media
 
-Don't post or say anything against Islam or Kuwait's customs, including on social media <sup>[11](#o11)</sup>. When the 2026 war began, Bangladesh embassies in six Middle East countries, including Kuwait's, issued alerts, and several warned that posting photos or videos of the situation or baseless news breaks these countries' laws <sup>[N135](#n135)</sup>.
+Don't post or say anything against Islam or Kuwait's customs, including on social media <sup>[11](#o11)</sup>. When the 2026 war began, Bangladesh embassies in six Middle East countries, including Kuwait's, issued alerts, and several warned that posting photos or videos of the situation or baseless news breaks these countries' laws <sup>[N139](#n139)</sup>.
 
 <a id="violent-crime"></a>
 
 #### 3.12.6 Violent crime
 
-In November 2026 a Kuwaiti criminal court sentenced a Bangladeshi to death for the premeditated murder of a friend <sup>[N136](#n136)</sup>. Prosecutors said the friend had shared private photos of the man's wife on Facebook and refused repeated requests to delete them, and according to the charges he waited with a knife outside the friend's workplace and stabbed him repeatedly when he came out <sup>[N136](#n136)</sup>.
+In November 2026 a Kuwaiti criminal court sentenced a Bangladeshi to death for the premeditated murder of a friend <sup>[N140](#n140)</sup>. Prosecutors said the friend had shared private photos of the man's wife on Facebook and refused repeated requests to delete them, and according to the charges he waited with a knife outside the friend's workplace and stabbed him repeatedly when he came out <sup>[N140](#n140)</sup>.
 
 <a id="traffic"></a>
 
 #### 3.12.7 Traffic
 
-Check a fine yourself before the company takes it from your pay. The Bangladeshi of KUWAIT INfORMATION, who drives for a company, said in June 2026 that companies cut the money without saying which fine it was <sup>[N137](#n137), [0:00](https://www.youtube.com/watch?v=Pp923JYf0Sg&t=0s)</sup>. On moi.gov.kw's traffic page choose "Pay Violations", then "Individuals" for fines on you, or "companies" with the company's unified number from the car's papers <sup>[N137](#n137), [3:24](https://www.youtube.com/watch?v=Pp923JYf0Sg&t=204s)</sup>. The company's page lists every fine with the car's plate number, so look for your own plate <sup>[N137](#n137), [4:43](https://www.youtube.com/watch?v=Pp923JYf0Sg&t=283s)</sup>.
+Check a fine yourself before the company takes it from your pay. The Bangladeshi of KUWAIT INfORMATION, who drives for a company, said in June 2026 that companies cut the money without saying which fine it was <sup>[N141](#n141), [0:00](https://www.youtube.com/watch?v=Pp923JYf0Sg&t=0s)</sup>. On moi.gov.kw's traffic page choose "Pay Violations", then "Individuals" for fines on you, or "companies" with the company's unified number from the car's papers <sup>[N141](#n141), [3:24](https://www.youtube.com/watch?v=Pp923JYf0Sg&t=204s)</sup>. The company's page lists every fine with the car's plate number, so look for your own plate <sup>[N141](#n141), [4:43](https://www.youtube.com/watch?v=Pp923JYf0Sg&t=283s)</sup>.
 
-Most low-wage workers can't get a private driving licence: it needs two years' residence, a KD 600 salary and a university degree, with exceptions such as drivers of government bodies who hold a valid licence, and household workers who change to driver after two years with the same sponsor <sup>[81](#o81)</sup>. Drivers of private companies are not named in the exceptions <sup>[81](#o81)</sup>. Under the traffic law in force since April 2025, driving without a valid licence costs KD 75, or up to 3 months in jail and KD 150 to 300 in court <sup>[N138](#n138)</sup>. Running a red light is a felony with up to 3 years and up to KD 1,000, and using a phone while driving costs KD 75 <sup>[N138](#n138)</sup>. Police arrest drivers under drink or drugs, drivers who injure or kill someone, and drivers who flee an accident <sup>[N138](#n138)</sup>. Carrying passengers without a permit is a serious offence <sup>[N138](#n138)</sup>. A foreigner can be deported for a single serious traffic offence after an investigation; 15 were deported this way in May to July 2025 <sup>[N139](#n139)</sup>. In October 2026 the Interior Minister said 300 delivery workers had been deported for violations in a few days <sup>[N119](#n119)</sup>.
+Most low-wage workers can't get a private driving licence: it needs two years' residence, a KD 600 salary and a university degree, with exceptions such as drivers of government bodies who hold a valid licence, and household workers who change to driver after two years with the same sponsor <sup>[81](#o81)</sup>. Drivers of private companies are not named in the exceptions <sup>[81](#o81)</sup>. Under the traffic law in force since April 2025, driving without a valid licence costs KD 75, or up to 3 months in jail and KD 150 to 300 in court <sup>[N142](#n142)</sup>. Running a red light is a felony with up to 3 years and up to KD 1,000, and using a phone while driving costs KD 75 <sup>[N142](#n142)</sup>. Police arrest drivers under drink or drugs, drivers who injure or kill someone, and drivers who flee an accident <sup>[N142](#n142)</sup>. Carrying passengers without a permit is a serious offence <sup>[N142](#n142)</sup>. A foreigner can be deported for a single serious traffic offence after an investigation; 15 were deported this way in May to July 2025 <sup>[N143](#n143)</sup>. In October 2026 the Interior Minister said 300 delivery workers had been deported for violations in a few days <sup>[N123](#n123)</sup>.
 
 <a id="debts-and-travel-bans"></a>
 
 #### 3.12.8 Debts and travel bans
 
-Private debts lead to court travel bans that stop you leaving Kuwait: the Ministry of Justice lists unpaid bank loans, overdue instalments, unpaid mobile phone bills, bounced cheques, rent disputes, electricity bills and unpaid alimony as the commonest causes <sup>[N140](#n140)</sup>. In June 2026 alone it recorded 4,357 travel ban requests against debtors and requests to arrest and hold 2,645 debtors <sup>[N141](#n141)</sup>. Since 2025, debtors who can pay but don't can be jailed again, and enforcement can take 25% to 50% of a debtor's salary <sup>[N142](#n142), [N143](#n143)</sup>. Since June 2024 the Public Prosecution also bans from travel expatriates sentenced to fines in financial cases, including in absentia and while an appeal is pending <sup>[N144 (2024)](#n144)</sup>.
+Private debts lead to court travel bans that stop you leaving Kuwait: the Ministry of Justice lists unpaid bank loans, overdue instalments, unpaid mobile phone bills, bounced cheques, rent disputes, electricity bills and unpaid alimony as the commonest causes <sup>[N144](#n144)</sup>. In June 2026 alone it recorded 4,357 travel ban requests against debtors and requests to arrest and hold 2,645 debtors <sup>[N145](#n145)</sup>. Since 2025, debtors who can pay but don't can be jailed again, and enforcement can take 25% to 50% of a debtor's salary <sup>[N146](#n146), [N147](#n147)</sup>. Since June 2024 the Public Prosecution also bans from travel expatriates sentenced to fines in financial cases, including in absentia and while an appeal is pending <sup>[N148 (2024)](#n148)</sup>.
 
 1. <a id="debts-and-travel-bans-item-1"></a>**Check for a ban** in Sahel (Ministry of Justice service), which shows civil court travel bans and the amounts owed <sup>[N10 (2023)](#n10)</sup>.
-2. <a id="debts-and-travel-bans-item-2"></a>**Pay or settle the debt;** the ban is lifted after payment or settlement <sup>[N145](#n145)</sup>.
-3. <a id="debts-and-travel-bans-item-3"></a>**If you must travel before it is settled,** ask the Ministry of Justice's enforcement department through Sahel for a single-trip permission and follow its status there <sup>[N146](#n146)</sup>.
+2. <a id="debts-and-travel-bans-item-2"></a>**Pay or settle the debt;** the ban is lifted after payment or settlement <sup>[N149](#n149)</sup>.
+3. <a id="debts-and-travel-bans-item-3"></a>**If you must travel before it is settled,** ask the Ministry of Justice's enforcement department through Sahel for a single-trip permission and follow its status there <sup>[N150](#n150)</sup>.
 
 > **Need to know**
 > - Can a creditor (shop, mobile company, money lender) get a travel ban against a worker for a small debt, and is there a minimum amount?
@@ -1106,27 +1115,27 @@ Private debts lead to court travel bans that stop you leaving Kuwait: the Minist
 
 ### 3.13 If you aren't paid
 
-PAM handles claims for unpaid wages, end-of-service pay, leave pay, overtime, unfair dismissal, work injury, and a release or cancellation of residence <sup>[N117](#n117), [78 (2021)](#o78)</sup>. You must go to PAM first; only PAM sends the case to court <sup>[35](#o35)</sup>. A worker's court case is free of court fees <sup>[35](#o35)</sup>. Claims can't be heard more than one year after the contract ends <sup>[35](#o35)</sup>. Your wage may not be paid more than seven days after the due date <sup>[35](#o35)</sup>. If the employer doesn't pay, you may quit without notice and keep your full end-of-service pay <sup>[35](#o35)</sup>. Staying away for 7 days in a row without an acceptable reason lets the employer treat you as resigned and report you absent (see [If your employer reports you absent](#if-your-employer-reports-you-absent)) <sup>[35](#o35), [N131](#n131)</sup>.
+PAM handles claims for unpaid wages, end-of-service pay, leave pay, overtime, unfair dismissal, work injury, and a release or cancellation of residence <sup>[N121](#n121), [78 (2021)](#o78)</sup>. You must go to PAM first; only PAM sends the case to court <sup>[35](#o35)</sup>. A worker's court case is free of court fees <sup>[35](#o35)</sup>. Claims can't be heard more than one year after the contract ends <sup>[35](#o35)</sup>. Your wage may not be paid more than seven days after the due date <sup>[35](#o35)</sup>. If the employer doesn't pay, you may quit without notice and keep your full end-of-service pay <sup>[35](#o35)</sup>. Staying away for 7 days in a row without an acceptable reason lets the employer treat you as resigned and report you absent (see [If your employer reports you absent](#if-your-employer-reports-you-absent)) <sup>[35](#o35), [N135](#n135)</sup>.
 
-1. <a id="if-you-arent-paid-item-1"></a>**Keep your proof.** Keep your contract, bank statements showing what was and wasn't paid, and messages with the company about pay <sup>[N116](#n116)</sup>. Look at Sahel's notifications too: since February 2026 PAM tells a worker there when less than his wage was paid in, how much was cut and why <sup>[N120](#n120)</sup>. If the reason is false, that message is part of your proof.
-2. <a id="if-you-arent-paid-item-2"></a>**File a labour complaint at PAM.** Go in person to the PAM labour relations department that holds your employer's file (usually the governorate office where your residence was stamped) and ask to file a labour complaint (shakwa amaliya, শাকওয়া আমালিয়া) <sup>[78 (2021)](#o78), [11](#o11), [N117](#n117)</sup>. The PAM office in Hawally is in Jabriya, Block 6, Street 104, Building 7 <sup>[N117](#n117)</sup>.
+1. <a id="if-you-arent-paid-item-1"></a>**Keep your proof.** Keep your contract, bank statements showing what was and wasn't paid, and messages with the company about pay <sup>[N120](#n120)</sup>. Look at Sahel's notifications too: since February 2026 PAM tells a worker there when less than his wage was paid in, how much was cut and why <sup>[N124](#n124)</sup>. If the reason is false, that message is part of your proof.
+2. <a id="if-you-arent-paid-item-2"></a>**File a labour complaint at PAM.** Go in person to the PAM labour relations department that holds your employer's file (usually the governorate office where your residence was stamped) and ask to file a labour complaint (shakwa amaliya, শাকওয়া আমালিয়া) <sup>[78 (2021)](#o78), [11](#o11), [N121](#n121)</sup>. The PAM office in Hawally is in Jabriya, Block 6, Street 104, Building 7 <sup>[N121](#n121)</sup>.
 
-   You'll need: a copy of your work permit, the contract and your proof from item 1 <sup>[11](#o11), [N116](#n116)</sup>.
+   You'll need: a copy of your work permit, the contract and your proof from item 1 <sup>[11](#o11), [N120](#n120)</sup>.
 
-   1. Say your agreed salary, what you received and for how many months <sup>[N117](#n117)</sup>.
+   1. Say your agreed salary, what you received and for how many months <sup>[N121](#n121)</sup>.
    2. You get a complaint number by SMS <sup>[78 (2021)](#o78)</sup>.
    3. PAM sets a hearing and tells both sides the date, time and the investigator's name <sup>[78 (2021)](#o78)</sup>.
 
    **By phone, if you can't go:**
-   - PAM's "Report to Us" service in Sahel, reported on 30 July 2026, takes a worker's report that the company breaks the labour law <sup>[N147](#n147)</sup>. It is a report, so for money owed to you also file the complaint itself.
-   - PAM said in August 2024 that a private-sector worker can file a labour dispute online, but we found no page or film that shows where <sup>[N148 (2024)](#n148)</sup>. If you can't find it, go in person (above): looking up a complaint is not filing one, and your one year keeps running <sup>[35](#o35)</sup>.
-   - To *follow* a complaint already filed, on PAM's website: the "Easy" service, then "Inquire about Labor Complaints", then "Start Service" <sup>[N148 (2024)](#n148)</sup>. News about the case comes by SMS to the number registered with PAM, so keep that number <sup>[N148 (2024)](#n148)</sup>. The grievance service that opened in Sahel in April 2026 is something else: it is for Kuwaitis' employment support <sup>[N120](#n120)</sup>.
-   - For abuse or a kept passport, Sahel also takes complaints to the National Diwan for Human Rights since December 2025: open Services, search "human rights", and attach your proof <sup>[N149](#n149), [0:42](https://www.youtube.com/watch?v=mMR3CE_pxwY&t=42s), [1:55](https://www.youtube.com/watch?v=mMR3CE_pxwY&t=115s)</sup>.
+   - PAM's "Report to Us" service in Sahel, reported on 30 July 2026, takes a worker's report that the company breaks the labour law <sup>[N151](#n151)</sup>. It is a report, so for money owed to you also file the complaint itself.
+   - PAM said in August 2024 that a private-sector worker can file a labour dispute online, but we found no page or film that shows where <sup>[N152 (2024)](#n152)</sup>. If you can't find it, go in person (above): looking up a complaint is not filing one, and your one year keeps running <sup>[35](#o35)</sup>.
+   - To *follow* a complaint already filed, on PAM's website: the "Easy" service, then "Inquire about Labor Complaints", then "Start Service" <sup>[N152 (2024)](#n152)</sup>. News about the case comes by SMS to the number registered with PAM, so keep that number <sup>[N152 (2024)](#n152)</sup>. The grievance service that opened in Sahel in April 2026 is something else: it is for Kuwaitis' employment support <sup>[N124](#n124)</sup>.
+   - For abuse or a kept passport, Sahel also takes complaints to the National Diwan for Human Rights since December 2025: open Services, search "human rights", and attach your proof <sup>[N153](#n153), [0:42](https://www.youtube.com/watch?v=mMR3CE_pxwY&t=42s), [1:55](https://www.youtube.com/watch?v=mMR3CE_pxwY&t=115s)</sup>.
 
-   **What to say:** "I want to file a labour complaint (shakwa amaliya) against [company name], file number [number]. My contract salary is KD [amount]. I have not been paid for [months] / I am paid only KD [amount]. I also claim overtime and leave pay." <sup>[N117](#n117), [78 (2021)](#o78)</sup>
+   **What to say:** "I want to file a labour complaint (shakwa amaliya) against [company name], file number [number]. My contract salary is KD [amount]. I have not been paid for [months] / I am paid only KD [amount]. I also claim overtime and leave pay." <sup>[N121](#n121), [78 (2021)](#o78)</sup>
 
    > **Need to know**
-   > - What does Sahel show, screen by screen, when an Article 18 worker files a wage complaint? We found the services named but no recording of one being filed <sup>[N147](#n147), [N148 (2024)](#n148)</sup>.
+   > - What does Sahel show, screen by screen, when an Article 18 worker files a wage complaint? We found the services named but no recording of one being filed <sup>[N151](#n151), [N152 (2024)](#n152)</sup>.
    > - What are the addresses and phone numbers of PAM's labour relations departments in Capital, Farwaniya, Ahmadi, Jahra and Mubarak Al-Kabeer?
 
 3. <a id="if-you-arent-paid-item-3"></a>**Go to the hearing.** The investigator tries to settle the dispute; if there is no settlement, PAM must send the case to court within one month <sup>[78 (2021)](#o78), [35](#o35)</sup>. Some employers don't answer PAM's calls, to drag the case out <sup>[N8](#n8)</sup>.
@@ -1134,42 +1143,42 @@ PAM handles claims for unpaid wages, end-of-service pay, leave pay, overtime, un
    > **Need to know**
    > - How long does PAM take in practice from complaint to hearing, and to referral to court?
 
-4. <a id="if-you-arent-paid-item-4"></a>**Follow the case in the Labour Court.** The court sets a hearing within 3 days of receiving the case, and you follow it yourself or with a lawyer <sup>[35](#o35), [78 (2021)](#o78), [11](#o11)</sup>. Workers' dues rank ahead of the employer's other debts, except its private home <sup>[35](#o35)</sup>. In May 2026 the Labour Court ordered a company that had not paid a worker for six months to pay his wages, full end-of-service pay, leave and overtime, let him transfer without its consent, and threw out its absconding report and its claim for recruitment costs <sup>[N116](#n116)</sup>.
+4. <a id="if-you-arent-paid-item-4"></a>**Follow the case in the Labour Court.** The court sets a hearing within 3 days of receiving the case, and you follow it yourself or with a lawyer <sup>[35](#o35), [78 (2021)](#o78), [11](#o11)</sup>. Workers' dues rank ahead of the employer's other debts, except its private home <sup>[35](#o35)</sup>. In May 2026 the Labour Court ordered a company that had not paid a worker for six months to pay his wages, full end-of-service pay, leave and overtime, let him transfer without its consent, and threw out its absconding report and its claim for recruitment costs <sup>[N120](#n120)</sup>.
 
    > **Need to know**
    > - How long does a Labour Court case take in practice, and how does a worker enforce a judgment against a company that still won't pay?
 
-5. <a id="if-you-arent-paid-item-5"></a>**Ask to transfer.** PAM can let you move to another employer before one year if wages aren't paid through the official procedure or the employer breaks the law (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[N20](#n20), [N60](#n60)</sup>.
-6. <a id="if-you-arent-paid-item-6"></a>**If you must leave Kuwait first,** authorise a lawyer or a friend in Kuwait to file the complaint at PAM for you, within one year of the contract ending <sup>[78 (2021)](#o78), [11](#o11), [N117](#n117)</sup>.
+5. <a id="if-you-arent-paid-item-5"></a>**Ask to transfer.** PAM can let you move to another employer before one year if wages aren't paid through the official procedure or the employer breaks the law (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[N20](#n20), [N64](#n64)</sup>.
+6. <a id="if-you-arent-paid-item-6"></a>**If you must leave Kuwait first,** authorise a lawyer or a friend in Kuwait to file the complaint at PAM for you, within one year of the contract ending <sup>[78 (2021)](#o78), [11](#o11), [N121](#n121)</sup>.
 
    > **Need to know**
    > - Which Bangladesh Embassy lawyer panel or NGO files PAM cases for workers who have gone home, and what does it cost?
 
-7. <a id="if-you-arent-paid-item-7"></a>**Get help.** Report the problem to the Bangladesh Embassy's labour wing too, which gives any Bangladeshi worker advice and help (see [Contacts](#contacts)) <sup>[82](#o82), [7](#o7)</sup>. The Kuwait Society for Human Rights gives legal aid to expatriates <sup>[N150](#n150)</sup>.
+7. <a id="if-you-arent-paid-item-7"></a>**Get help.** Report the problem to the Bangladesh Embassy's labour wing too, which gives any Bangladeshi worker advice and help (see [Contacts](#contacts)) <sup>[82](#o82), [7](#o7)</sup>. The Kuwait Society for Human Rights gives legal aid to expatriates <sup>[N154](#n154)</sup>.
 
    > **Need to know**
    > - Does the Bangladesh Embassy's labour wing go with workers to PAM hearings or pay for a lawyer?
 
 **If you are beaten or abused:** complain to the police and insist on a medical examination that records the injury <sup>[11](#o11)</sup>. Assault by the employer lets you quit without notice and keep full indemnity <sup>[35](#o35)</sup>.
 
-PAM's enforcement has tightened: in October 2026 it said it had suspended the files of 10,000 companies that had not paid workers, some for a year or more <sup>[N119](#n119)</sup>.
+PAM's enforcement has tightened: in October 2026 it said it had suspended the files of 10,000 companies that had not paid workers, some for a year or more <sup>[N123](#n123)</sup>.
 
 <a id="if-your-employer-reports-you-absent"></a>
 
 ### 3.14 If your employer reports you absent
 
-If you stay away from work without an acceptable reason for 7 days in a row or 20 days in a year, the employer may treat you as having resigned <sup>[35](#o35)</sup>. It can then file an absence report (ghiyab, which workers call "absconding" or a "case"), which must reach MOI within 15 days of your first day absent <sup>[N131](#n131)</sup>. Since March 2026 the employer files it online on PAM's Ashal portal (PAM's online system for employers), and you get an alert in the Ashal app <sup>[N63](#n63)</sup>. The employer must take the printed report to MOI's Residency Affairs Directorate within 3 working days <sup>[N63](#n63)</sup>. Some employers file false reports after a worker asks for his pay, and visa traders file them to free the visa for resale <sup>[N116](#n116), [N131](#n131)</sup>. The case often appears in the system 15 to 20 days after filing <sup>[11](#o11)</sup>.
+If you stay away from work without an acceptable reason for 7 days in a row or 20 days in a year, the employer may treat you as having resigned <sup>[35](#o35)</sup>. It can then file an absence report (ghiyab, which workers call "absconding" or a "case"), which must reach MOI within 15 days of your first day absent <sup>[N135](#n135)</sup>. Since March 2026 the employer files it online on PAM's Ashal portal (PAM's online system for employers), and you get an alert in the Ashal app <sup>[N67](#n67)</sup>. The employer must take the printed report to MOI's Residency Affairs Directorate within 3 working days <sup>[N67](#n67)</sup>. Some employers file false reports after a worker asks for his pay, and visa traders file them to free the visa for resale <sup>[N120](#n120), [N135](#n135)</sup>. The case often appears in the system 15 to 20 days after filing <sup>[11](#o11)</sup>.
 
-1. <a id="if-your-employer-reports-you-absent-item-1"></a>**Watch for the alert, and look yourself.** The alert comes in the Ashal app, and PAM also sends an SMS to the number registered with it <sup>[N63](#n63), [N148 (2024)](#n148)</sup>. In February 2026 PAM said it was working with Sahel to send alerts about absences there too <sup>[N120](#n120)</sup>. A guide site updated in December 2026 gives this check: in Sahel open the Public Authority for Manpower, then "Inquiry Services", then "Check Absconding", and enter your Civil ID; PAM's website has the same enquiry <sup>[N151](#n151)</sup>. Look every few weeks, and always after a quarrel about pay: Rajeev Oommen, who makes videos for Malayalis in Kuwait, told in May 2026 of a friend's friend who learned of his report only when police checked his card on the way to work <sup>[N152](#n152), [0:04](https://www.youtube.com/watch?v=o3WUJhzLNjc&t=4s), [2:37](https://www.youtube.com/watch?v=o3WUJhzLNjc&t=157s)</sup>.
-2. <a id="if-your-employer-reports-you-absent-item-2"></a>**Object within 60 days.** Go to the PAM labour relations department that holds your employer's file and object that the absence was justified or wrongly reported <sup>[N63](#n63), [N131](#n131)</sup>. Bring proof: medical certificates, travel documents, a resignation you sent, messages with the employer, and proof you were unpaid (see [If you aren't paid, item 1: Keep your proof](#if-you-arent-paid-item-1)) <sup>[N131](#n131), [N116](#n116)</sup>.
-3. <a id="if-your-employer-reports-you-absent-item-3"></a>**Ask the employer to withdraw it.** The employer can cancel the report on PAM's portal <sup>[N131](#n131)</sup>. A joint PAM and MOI panel may drop a report the employer withdraws or that is malicious, fraudulent or filed in error <sup>[N131](#n131)</sup>.
-4. <a id="if-your-employer-reports-you-absent-item-4"></a>**File your own complaint for unpaid wages at the same time** (see [If you aren't paid, item 2: File a labour complaint at PAM](#if-you-arent-paid-item-2)), because the court can throw out a false absconding report filed after you asked for your pay <sup>[N116](#n116)</sup>.
-5. <a id="if-your-employer-reports-you-absent-item-5"></a>**Ask to transfer.** A false or malicious report is a ground to move to another employer before one year (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[N60](#n60)</sup>.
+1. <a id="if-your-employer-reports-you-absent-item-1"></a>**Watch for the alert, and look yourself.** The alert comes in the Ashal app, and PAM also sends an SMS to the number registered with it <sup>[N67](#n67), [N152 (2024)](#n152)</sup>. In February 2026 PAM said it was working with Sahel to send alerts about absences there too <sup>[N124](#n124)</sup>. A guide site updated in December 2026 gives this check: in Sahel open the Public Authority for Manpower, then "Inquiry Services", then "Check Absconding", and enter your Civil ID; PAM's website has the same enquiry <sup>[N155](#n155)</sup>. Look every few weeks, and always after a quarrel about pay: Rajeev Oommen, who makes videos for Malayalis in Kuwait, told in May 2026 of a friend's friend who learned of his report only when police checked his card on the way to work <sup>[N156](#n156), [0:04](https://www.youtube.com/watch?v=o3WUJhzLNjc&t=4s), [2:37](https://www.youtube.com/watch?v=o3WUJhzLNjc&t=157s)</sup>.
+2. <a id="if-your-employer-reports-you-absent-item-2"></a>**Object within 60 days.** Go to the PAM labour relations department that holds your employer's file and object that the absence was justified or wrongly reported <sup>[N67](#n67), [N135](#n135)</sup>. Bring proof: medical certificates, travel documents, a resignation you sent, messages with the employer, and proof you were unpaid (see [If you aren't paid, item 1: Keep your proof](#if-you-arent-paid-item-1)) <sup>[N135](#n135), [N120](#n120)</sup>.
+3. <a id="if-your-employer-reports-you-absent-item-3"></a>**Ask the employer to withdraw it.** The employer can cancel the report on PAM's portal <sup>[N135](#n135)</sup>. A joint PAM and MOI panel may drop a report the employer withdraws or that is malicious, fraudulent or filed in error <sup>[N135](#n135)</sup>.
+4. <a id="if-your-employer-reports-you-absent-item-4"></a>**File your own complaint for unpaid wages at the same time** (see [If you aren't paid, item 2: File a labour complaint at PAM](#if-you-arent-paid-item-2)), because the court can throw out a false absconding report filed after you asked for your pay <sup>[N120](#n120)</sup>.
+5. <a id="if-your-employer-reports-you-absent-item-5"></a>**Ask to transfer.** A false or malicious report is a ground to move to another employer before one year (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[N64](#n64)</sup>.
 6. <a id="if-your-employer-reports-you-absent-item-6"></a>**If it can't be cleared,** a worker with an absence case who has his passport can surrender to the deportation authorities with a ticket; once deported he can't return (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[11](#o11)</sup>.
 
 > **Need to know**
-> - Is "Check Absconding" still under "Inquiry Services" in Sahel, and what does it and the alert say when there is a report? We have only a guide site's word for it <sup>[N151](#n151)</sup>.
-> - Is the 60-day objection window counted from the alert or the report date, and is the older 30-day and 60-day staging still used <sup>[N63](#n63), [N131](#n131)</sup>?
+> - Is "Check Absconding" still under "Inquiry Services" in Sahel, and what does it and the alert say when there is a report? We have only a guide site's word for it <sup>[N155](#n155)</sup>.
+> - Is the 60-day objection window counted from the alert or the report date, and is the older 30-day and 60-day staging still used <sup>[N67](#n67), [N135](#n135)</sup>?
 > - Can an absent worker be arrested while his objection is pending, and does he lose his indemnity?
 
 <a id="changing-employer-or-leaving"></a>
@@ -1182,23 +1191,23 @@ If you stay away from work without an acceptable reason for 7 days in a row or 2
 
 The basic rule: you can transfer only after one year with your employer and with its consent <sup>[N20](#n20)</sup>. On a fixed-term contract still running, you can't transfer or get a release without the employer's approval <sup>[11](#o11)</sup>. On an open-ended contract after 3 years with the same sponsor, you can move without its approval <sup>[11](#o11)</sup>.
 
-**On a government-contract visa (akud hukuma, আকুদ হুকুমা)** there is more. Since 3 November 2024 you can move to a private company only if all five are true: the contract has ended, the government body tells PAM in writing that it no longer needs you, you have worked a year, your employer agrees, and KD 350 is paid <sup>[N61 (2024)](#n61)</sup>.
+**On a government-contract visa (akud hukuma, আকুদ হুকুমা)** there is more. Since 3 November 2024 you can move to a private company only if all five are true: the contract has ended, the government body tells PAM in writing that it no longer needs you, you have worked a year, your employer agrees, and KD 350 is paid <sup>[N65 (2024)](#n65)</sup>.
 
-Since May 2026 (Administrative Decision 680 of 2026), PAM can allow a transfer before one year without consent if it finds that <sup>[N59](#n59), [N20](#n20)</sup>:
+Since May 2026 (Administrative Decision 680 of 2026), PAM can allow a transfer before one year without consent if it finds that <sup>[N63](#n63), [N20](#n20)</sup>:
 
-- the employer failed to issue or complete your work permit or residence through its own negligence, or its PAM file is suspended <sup>[N60](#n60)</sup>;
-- it filed a false or malicious report against you <sup>[N60](#n60)</sup>;
-- it broke the Labour Law so that you may quit without notice: unpaid wages, abuse, unsafe work, fraud in the contract terms, false criminal charges <sup>[N60](#n60)</sup>;
+- the employer failed to issue or complete your work permit or residence through its own negligence, or its PAM file is suspended <sup>[N64](#n64)</sup>;
+- it filed a false or malicious report against you <sup>[N64](#n64)</sup>;
+- it broke the Labour Law so that you may quit without notice: unpaid wages, abuse, unsafe work, fraud in the contract terms, false criminal charges <sup>[N64](#n64)</sup>;
 - wages weren't paid through the official procedure, or you won a final court ruling against it <sup>[N20](#n20)</sup>;
-- the firm went bankrupt or closed for good <sup>[N60](#n60)</sup>.
+- the firm went bankrupt or closed for good <sup>[N64](#n64)</sup>.
 
-Apply through a complaint at PAM's labour relations department (see [If you aren't paid, item 2: File a labour complaint at PAM](#if-you-arent-paid-item-2)); PAM investigates first, and can then stop the employer's new permits and recruitment <sup>[N20](#n20), [N59](#n59)</sup>. PAM's director general said in October 2026 that transfers without sufficient reason won't be allowed <sup>[N119](#n119)</sup>.
+Apply through a complaint at PAM's labour relations department (see [If you aren't paid, item 2: File a labour complaint at PAM](#if-you-arent-paid-item-2)); PAM investigates first, and can then stop the employer's new permits and recruitment <sup>[N20](#n20), [N63](#n63)</sup>. PAM's director general said in October 2026 that transfers without sufficient reason won't be allowed <sup>[N123](#n123)</sup>.
 
 > **Need to know**
-> - What does a transfer cost in 2026: KD 300 for a transfer before one year (2016 decision), plus the KD 150 per permit fee of 2025, and who pays it in practice <sup>[N153 (2016)](#n153), [N154](#n154)</sup>?
+> - What does a transfer cost in 2026: KD 300 for a transfer before one year (2016 decision), plus the KD 150 per permit fee of 2025, and who pays it in practice <sup>[N157 (2016)](#n157), [N158](#n158)</sup>?
 > - Is the 3-year rule for open-ended contracts still applied by PAM <sup>[11](#o11)</sup>?
-> - Is the KD 350 for leaving a government contract still charged in 2026 <sup>[N61 (2024)](#n61)</sup>?
-> - Do PAM's 2026 grounds for an early transfer cover government-contract workers <sup>[N59](#n59)</sup>?
+> - Is the KD 350 for leaving a government contract still charged in 2026 <sup>[N65 (2024)](#n65)</sup>?
+> - Do PAM's 2026 grounds for an early transfer cover government-contract workers <sup>[N63](#n63)</sup>?
 
 <a id="resigning-or-being-dismissed"></a>
 
@@ -1215,23 +1224,23 @@ On an open-ended contract either side gives at least three months' written notic
    You'll need: a smartphone with Sahel (in English or Arabic only), your Civil ID, and your departure and return dates <sup>[N7](#n7), [N8](#n8)</sup>.
 
    1. Open Sahel, go to Services, choose Public Authority of Manpower, then Expatriate Workers Services, then Exit Permit <sup>[N7](#n7)</sup>.
-   2. Choose a single-trip or a multiple-trip permit (since January 2026) <sup>[N155](#n155)</sup>. Enter your departure and return dates and submit, no earlier than 7 days and no later than 24 hours before you fly <sup>[N7](#n7)</sup>.
-   3. Your employer approves it on Sahel Business or Ashal <sup>[N156](#n156)</sup>.
-   4. Once approved, it arrives under "Notifications" in Sahel <sup>[N157](#n157), [2:42](https://www.youtube.com/watch?v=rlK_0jjKpIA&t=162s)</sup>. A single-trip permit is valid for 7 days; print it or show it in Sahel at the airport <sup>[N158](#n158), [N159](#n159)</sup>.
-   5. Look again before you leave for the airport. The employer can pause or cancel an approval, and the permit doesn't clear a travel ban for unpaid fines or a court case <sup>[N160](#n160), [2:39](https://www.youtube.com/watch?v=1XXayvycewo&t=159s), [3:02](https://www.youtube.com/watch?v=1XXayvycewo&t=182s)</sup>.
+   2. Choose a single-trip or a multiple-trip permit (since January 2026) <sup>[N159](#n159)</sup>. Enter your departure and return dates and submit, no earlier than 7 days and no later than 24 hours before you fly <sup>[N7](#n7)</sup>.
+   3. Your employer approves it on Sahel Business or Ashal <sup>[N160](#n160)</sup>.
+   4. Once approved, it arrives under "Notifications" in Sahel <sup>[N161](#n161), [2:42](https://www.youtube.com/watch?v=rlK_0jjKpIA&t=162s)</sup>. A single-trip permit is valid for 7 days; print it or show it in Sahel at the airport <sup>[N162](#n162), [N163](#n163)</sup>.
+   5. Look again before you leave for the airport. The employer can pause or cancel an approval, and the permit doesn't clear a travel ban for unpaid fines or a court case <sup>[N164](#n164), [2:39](https://www.youtube.com/watch?v=1XXayvycewo&t=159s), [3:02](https://www.youtube.com/watch?v=1XXayvycewo&t=182s)</sup>.
 
-   The permit is free: pay no agent for it, says the channel AimGulf (December 2026) <sup>[N160](#n160), [1:03](https://www.youtube.com/watch?v=1XXayvycewo&t=63s)</sup>.
+   The permit is free: pay no agent for it, says the channel AimGulf (December 2026) <sup>[N164](#n164), [1:03](https://www.youtube.com/watch?v=1XXayvycewo&t=63s)</sup>.
 
-   **If you have no smartphone or it's an emergency:** the employer can apply for you on Sahel Business or Ashal (on PAM's site: "Expatriate worker services", then "Issuing a departure permit") <sup>[N161](#n161), [1:28](https://www.youtube.com/watch?v=382dsCUA9FM&t=88s)</sup>; how fast you get it depends on how fast the employer approves <sup>[N158](#n158), [N159](#n159)</sup>.
+   **If you have no smartphone or it's an emergency:** the employer can apply for you on Sahel Business or Ashal (on PAM's site: "Expatriate worker services", then "Issuing a departure permit") <sup>[N165](#n165), [1:28](https://www.youtube.com/watch?v=382dsCUA9FM&t=88s)</sup>; how fast you get it depends on how fast the employer approves <sup>[N162](#n162), [N163](#n163)</sup>.
 
-   **If it fails:** if the employer refuses or delays, complain to the PAM labour relations unit that holds the company's file <sup>[N156](#n156)</sup>. There is no limit on how many permits you can get in a year <sup>[N156](#n156)</sup>. Sponsors of "free visa" workers have been reported charging about KD 50 for an exit permit <sup>[N8](#n8)</sup>.
+   **If it fails:** if the employer refuses or delays, complain to the PAM labour relations unit that holds the company's file <sup>[N160](#n160)</sup>. There is no limit on how many permits you can get in a year <sup>[N160](#n160)</sup>. Sponsors of "free visa" workers have been reported charging about KD 50 for an exit permit <sup>[N8](#n8)</sup>.
 
    > **Need to know**
    > - How long does PAM take to act on a complaint about a refused exit permit, and can it issue the permit itself?
    > - Who pays the ticket for annual leave? Law 6/2010 is silent; is it in the standard contract?
 
 2. <a id="going-home-on-leave-item-2"></a>**Take your leave pay before you go** (see Hours, rest and leave) <sup>[35](#o35)</sup>.
-3. <a id="going-home-on-leave-item-3"></a>**Come back on time.** Seven days in a row away without acceptable reason lets the employer treat you as resigned and report you absent <sup>[35](#o35), [N131](#n131)</sup>. Your residence lapses after six months abroad (see [How long you can stay](#how-long-you-can-stay)) <sup>[N22 (2024)](#n22)</sup>.
+3. <a id="going-home-on-leave-item-3"></a>**Come back on time.** Seven days in a row away without acceptable reason lets the employer treat you as resigned and report you absent <sup>[35](#o35), [N135](#n135)</sup>. Your residence lapses after six months abroad (see [How long you can stay](#how-long-you-can-stay)) <sup>[N22 (2024)](#n22)</sup>.
 4. <a id="going-home-on-leave-item-4"></a>**Don't work for anyone else while on leave** <sup>[35](#o35)</sup>.
 
 <a id="leaving-at-the-end-of-the-job"></a>
@@ -1240,7 +1249,7 @@ On an open-ended contract either side gives at least three months' written notic
 
 1. <a id="leaving-at-the-end-of-the-job-item-1"></a>**Collect what you're owed.** Your end-of-service pay, untaken leave in cash and your last wages (see [End-of-service pay](#end-of-service-pay)) <sup>[35](#o35)</sup>. Check the contract for who pays the ticket home <sup>[11](#o11)</sup>.
 2. <a id="leaving-at-the-end-of-the-job-item-2"></a>**Get your service certificate and documents back.** The employer must give you a certificate with your period of service, job and last salary, and return your documents <sup>[35](#o35)</sup>.
-3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**Pay every government bill in your name.** Expatriates are stopped at the border until they pay traffic fines, electricity and water bills, Ministry of Communications (phone) bills and Ministry of Justice bills; most can be paid on Sahel, the ministries' websites or at the airport <sup>[N9 (2023)](#n9), [N162 (2023)](#n162)</sup>. Check for a court travel ban too (see [Debts and travel bans](#debts-and-travel-bans)) <sup>[N10 (2023)](#n10)</sup>.
+3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**Pay every government bill in your name.** Expatriates are stopped at the border until they pay traffic fines, electricity and water bills, Ministry of Communications (phone) bills and Ministry of Justice bills; most can be paid on Sahel, the ministries' websites or at the airport <sup>[N9 (2023)](#n9), [N166 (2023)](#n166)</sup>. Check for a court travel ban too (see [Debts and travel bans](#debts-and-travel-bans)) <sup>[N10 (2023)](#n10)</sup>.
 4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Get the exit permit** (see [Going home on leave, item 1: Get an exit permit](#going-home-on-leave-item-1)) <sup>[N21](#n21)</sup>.
 5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**If anything is unpaid, complain before you go,** or within one year through a representative (see [If you aren't paid, item 6: If you must leave Kuwait first](#if-you-arent-paid-item-6)) <sup>[35](#o35), [78 (2021)](#o78)</sup>.
 
@@ -1252,14 +1261,14 @@ On an open-ended contract either side gives at least three months' written notic
 
 ### 3.16 Bringing your family
 
-A private-sector worker can bring a wife and children only if the monthly salary on his work permit is at least KD 800 (see Family visa (dependants)) <sup>[83](#o83), [84](#o84)</sup>. The Bangladesh Embassy's minimum salaries for company visas are KD 90 to 150 (see [What the job pays](#what-the-job-pays)) <sup>[9](#o9), [10](#o10)</sup>. Combining husband's and wife's salaries doesn't count: only the sponsoring parent's salary is looked at <sup>[N163](#n163)</sup>. For a worker below KD 800, the routes left are a family visit visa (see Visit visas (tourist, family, business)) or a baby born in Kuwait, for whom no minimum salary applies (see [Having a child in Kuwait](#having-a-child-in-kuwait)) <sup>[83](#o83), [N164](#n164)</sup>. The family's residence ends when your own job-based residence ends <sup>[83](#o83)</sup>.
+A private-sector worker can bring a wife and children only if the monthly salary on his work permit is at least KD 800 (see Family visa (dependants)) <sup>[83](#o83), [84](#o84)</sup>. The Bangladesh Embassy's minimum salaries for company visas are KD 90 to 150 (see [What the job pays](#what-the-job-pays)) <sup>[9](#o9), [10](#o10)</sup>. Combining husband's and wife's salaries doesn't count: only the sponsoring parent's salary is looked at <sup>[N167](#n167)</sup>. For a worker below KD 800, the routes left are a family visit visa (see Visit visas (tourist, family, business)) or a baby born in Kuwait, for whom no minimum salary applies (see [Having a child in Kuwait](#having-a-child-in-kuwait)) <sup>[83](#o83), [N168](#n168)</sup>. The family's residence ends when your own job-based residence ends <sup>[83](#o83)</sup>.
 
 
 <a id="work-visa-domestic-worker-article-20"></a>
 
 ## 4 Work visa: domestic worker (Article 20)
 
-Article 20 is Kuwait's household visa: Bangladeshis call it the "khadem visa", and the Bangladesh Embassy in Kuwait calls it the "Domestic Aid visa" or Visa-20 <sup>[N27](#n27), [N165](#n165), [36](#o36)</sup>. It covers housemaids, house drivers, cooks and other household staff who work for a private person (the sponsor, or kafeel), not a company <sup>[N166 (2018)](#n166), [36](#o36)</sup>. These workers come under the Domestic Workers Law (Law 68 of 2015), not the private-sector Labour Law <sup>[N62 (2016)](#n62), [N167 (2015)](#n167)</sup>. The Public Authority for Manpower (PAM), Kuwait's labour authority, handles their contracts and complaints through its Domestic Labour Office (DLO), also called the Domestic Workers Employment Department <sup>[N168](#n168), [N24](#n24), [85](#o85)</sup>. About 106,942 Bangladeshis work in Kuwait's homes, 12.1% of all domestic workers there <sup>[N27](#n27)</sup>.
+Article 20 is Kuwait's household visa: Bangladeshis call it the "khadem visa", and the Bangladesh Embassy in Kuwait calls it the "Domestic Aid visa" or Visa-20 <sup>[N27](#n27), [N169](#n169), [36](#o36)</sup>. It covers housemaids, house drivers, cooks and other household staff who work for a private person (the sponsor, or kafeel), not a company <sup>[N170 (2018)](#n170), [36](#o36)</sup>. These workers come under the Domestic Workers Law (Law 68 of 2015), not the private-sector Labour Law <sup>[N66 (2016)](#n66), [N171 (2015)](#n171)</sup>. The Public Authority for Manpower (PAM), Kuwait's labour authority, handles their contracts and complaints through its Domestic Labour Office (DLO), also called the Domestic Workers Employment Department <sup>[N172](#n172), [N24](#n24), [85](#o85)</sup>. About 106,942 Bangladeshis work in Kuwait's homes, 12.1% of all domestic workers there <sup>[N27](#n27)</sup>.
 
 <a id="who-can-go-now"></a>
 
@@ -1269,46 +1278,46 @@ By the Interior Ministry circular reported in June 2026, new Article 20 visas ar
 
 - **Everyone: Bangladesh is not on the approved list.** In June 2026 Kuwait's Ministry of Interior (MOI) limited new domestic-worker recruitment to 10 countries (South Africa, Benin, Eritrea, Ethiopia, the Philippines, Sri Lanka, India, Vietnam, Nepal, and Senegal for men only), and Bangladesh is not one of them <sup>[N19](#n19), [N27](#n27)</sup>.
 - **Women: the Embassy will not attest.** Bangladesh and Kuwait have signed no agreement on women domestic workers, so the Bangladesh Embassy in Kuwait cannot attest any women's domestic-worker ("khaddama") visa, and it asks women not to go as domestic workers until one is signed <sup>[N17](#n17), [N27](#n27)</sup>. Bangladeshi women who work legally in Kuwait go on company (Article 18) visas, mostly as cleaners (see Work visa: private-sector worker (Article 18)) <sup>[N38 (2022)](#n38)</sup>.
-- **Entry visas that could not be used in the 2026 war were not extended.** In April 2026, during the Iran conflict, Kuwait stopped issuing entry visas, and a domestic-work entry visa that could not be used could not be extended; the sponsor must apply for a new one once issuing resumes <sup>[N92](#n92), [N16](#n16)</sup>.
+- **Entry visas that could not be used in the 2026 war were not extended.** In April 2026, during the Iran conflict, Kuwait stopped issuing entry visas, and a domestic-work entry visa that could not be used could not be extended; the sponsor must apply for a new one once issuing resumes <sup>[N96](#n96), [N16](#n16)</sup>.
 - **Workers already in Kuwait are not affected.** A domestic worker in Kuwait legally can still renew the job and residence (akama) <sup>[N27](#n27)</sup>.
 
-Household visas have been shut to Bangladeshis before: Kuwait reopened them in May 2016 for men only, one per citizen, and suspended them in March 2018 because of visa trading <sup>[N42 (2016)](#n42), [N166 (2018)](#n166)</sup>.
+Household visas have been shut to Bangladeshis before: Kuwait reopened them in May 2016 for men only, one per citizen, and suspended them in March 2018 because of visa trading <sup>[N42 (2016)](#n42), [N170 (2018)](#n170)</sup>.
 
 > **Need to know**
 > - Is the Bangladesh Embassy still attesting Visa-20 visas for Bangladeshi men (house drivers, cooks) after June 2026, given that its attestation page still lists them? <sup>[36](#o36), [N19](#n19)</sup>
 > - What is the number and date of MOI's June 2026 circular, and does it name an end date?
-> - Is a Bangladesh-Kuwait agreement on domestic workers being negotiated, and when is it expected? <sup>[N17](#n17), [N169](#n169)</sup>
+> - Is a Bangladesh-Kuwait agreement on domestic workers being negotiated, and when is it expected? <sup>[N17](#n17), [N173](#n173)</sup>
 
 <a id="what-it-costs-and-who-pays"></a>
 
 ### 4.2 What it costs and who pays
 
-- **You pay nothing to the recruiter.** The law forbids licensed recruitment offices and their partners, in Kuwait or abroad, from charging a domestic worker any fee <sup>[N62 (2016)](#n62)</sup>. An agency approved by Bangladesh to send women domestic workers may take no migration cost from them <sup>[86](#o86)</sup>.
+- **You pay nothing to the recruiter.** The law forbids licensed recruitment offices and their partners, in Kuwait or abroad, from charging a domestic worker any fee <sup>[N66 (2016)](#n66)</sup>. An agency approved by Bangladesh to send women domestic workers may take no migration cost from them <sup>[86](#o86)</sup>.
 - **The sponsor pays for the visa and papers.** The Embassy's contract says the sponsor gives the visa free and pays the residence, Civil ID (Kuwait's resident identity card) and driving licence <sup>[87](#o87)</sup>.
-- **The sponsor pays the recruitment office.** In January 2024 Kuwait capped what an office may charge a household, travel included, at KD 750 (about Tk 3 lakh) for a worker from Asia <sup>[N170 (2024)](#n170), [1](#o1)</sup>. In July 2024 Al-Durra, the government's central recruitment company, charged KD 180 (about Tk 72,500), ticket included, for a driver or cook <sup>[N171 (2024)](#n171), [1](#o1)</sup>.
+- **The sponsor pays the recruitment office.** In January 2024 Kuwait capped what an office may charge a household, travel included, at KD 750 (about Tk 3 lakh) for a worker from Asia <sup>[N174 (2024)](#n174), [1](#o1)</sup>. In July 2024 Al-Durra, the government's central recruitment company, charged KD 180 (about Tk 72,500), ticket included, for a driver or cook <sup>[N175 (2024)](#n175), [1](#o1)</sup>.
 
 > **Need to know**
 > - What does a Bangladeshi man pay a broker in Dhaka for a Kuwait house-driver (khadem) visa?
-> - Is the January 2024 KD 750 cap still in force, and does it cover drivers? <sup>[N170 (2024)](#n170), [N171 (2024)](#n171)</sup>
+> - Is the January 2024 KD 750 cap still in force, and does it cover drivers? <sup>[N174 (2024)](#n174), [N175 (2024)](#n175)</sup>
 
 <a id="how-a-household-in-kuwait-recruits"></a>
 
 ### 4.3 How a household in Kuwait recruits
 
-1. <a id="how-a-household-in-kuwait-recruits-item-1"></a>**The sponsor checks how many workers he may sponsor.** Since June 2026 a single man may sponsor one driver only, a single woman one domestic worker, a married, divorced or widowed woman with children one worker and one driver, and a man with a family up to three workers and one driver <sup>[N172](#n172)</sup>.
-2. <a id="how-a-household-in-kuwait-recruits-item-2"></a>**The sponsor applies on Sahel,** the government's app: since May 2026 citizens can issue entry visas for new house drivers there, and since June 2026 citizens and residents can manage domestic-worker and driver services there <sup>[N173](#n173), [N172](#n172)</sup>.
-3. <a id="how-a-household-in-kuwait-recruits-item-3"></a>**Or the sponsor uses a licensed recruitment office.** PAM had 488 registered offices in May 2025 and suspended 25 that month <sup>[N174](#n174)</sup>. An office guarantees the worker for 6 months, and must refund the sponsor and send the worker home in set cases, including the worker refusing to continue <sup>[N175 (2017)](#n175), [N176 (2021)](#n176)</sup>.
+1. <a id="how-a-household-in-kuwait-recruits-item-1"></a>**The sponsor checks how many workers he may sponsor.** Since June 2026 a single man may sponsor one driver only, a single woman one domestic worker, a married, divorced or widowed woman with children one worker and one driver, and a man with a family up to three workers and one driver <sup>[N176](#n176)</sup>.
+2. <a id="how-a-household-in-kuwait-recruits-item-2"></a>**The sponsor applies on Sahel,** the government's app: since May 2026 citizens can issue entry visas for new house drivers there, and since June 2026 citizens and residents can manage domestic-worker and driver services there <sup>[N177](#n177), [N176](#n176)</sup>.
+3. <a id="how-a-household-in-kuwait-recruits-item-3"></a>**Or the sponsor uses a licensed recruitment office.** PAM had 488 registered offices in May 2025 and suspended 25 that month <sup>[N178](#n178)</sup>. An office guarantees the worker for 6 months, and must refund the sponsor and send the worker home in set cases, including the worker refusing to continue <sup>[N179 (2017)](#n179), [N180 (2021)](#n180)</sup>.
 4. <a id="how-a-household-in-kuwait-recruits-item-4"></a>**The sponsor gets the visa attested at the Bangladesh Embassy in Kuwait** (Work visa: domestic worker (Article 20), [Step 3: The sponsor gets the visa attested at the Bangladesh Embassy in Kuwait](#step-3-the-sponsor-gets-the-visa-attested-at-the-bangladesh-embassy-in-kuwait)) <sup>[36](#o36)</sup>.
 
 > **Need to know**
-> - What are the Sahel steps and fees for a Visa-20 house-driver visa, and can a worker in Bangladesh see its status? <sup>[N173](#n173)</sup>
+> - What are the Sahel steps and fees for a Visa-20 house-driver visa, and can a worker in Bangladesh see its status? <sup>[N177](#n177)</sup>
 
 <a id="step-1-check-you-qualify"></a>
 
 ### 4.4 Step 1: Check you qualify
 
 1. <a id="step-1-check-you-qualify-item-1"></a>**Women: you cannot go to Kuwait as a domestic worker now** (Work visa: domestic worker (Article 20), Who can go now) <sup>[N17](#n17), [N27](#n27)</sup>. For other countries, Bangladesh requires women domestic workers to take a one-month (24 working days) housekeeping course at a Technical Training Centre (TTC) run by BMET (the Bureau of Manpower, Employment and Training) and to be 25 to 45 at enrolment (returnees up to 50) <sup>[88](#o88)</sup>. You cannot enrol if pregnant, if your youngest child is under 6, or with a contagious or incurable disease <sup>[88](#o88)</sup>.
-2. <a id="step-1-check-you-qualify-item-2"></a>**Men: check your age.** Recruitment offices may not place domestic workers under 21 or over 60 without a ministerial exception <sup>[N175 (2017)](#n175)</sup>.
+2. <a id="step-1-check-you-qualify-item-2"></a>**Men: check your age.** Recruitment offices may not place domestic workers under 21 or over 60 without a ministerial exception <sup>[N179 (2017)](#n179)</sup>.
 
 > **Need to know**
 > - Does BMET require a driving test or licence check for a man going to Kuwait as a house driver, and where? <sup>[87](#o87)</sup>
@@ -1317,8 +1326,8 @@ Household visas have been shut to Bangladeshis before: Kuwait reopened them in M
 
 ### 4.5 Step 2: Check the visa, the sponsor and the contract
 
-1. <a id="step-2-check-the-visa-the-sponsor-and-the-contract-item-1"></a>**Check it is a single Visa-20 from one named person.** The Embassy attests a Visa-20 only for a personal sponsor, and a single man may sponsor only a driver <sup>[36](#o36), [N172](#n172)</sup>.
-2. <a id="step-2-check-the-visa-the-sponsor-and-the-contract-item-2"></a>**Check the wage is at least the Embassy's minimum.** Since 1 August 2025 the Embassy checks the salary in the work permit before attesting a visa: Visa-20 house boys and general workers at least KD 120 a month (about Tk 48,400), and cooks and drivers KD 150 (about Tk 60,500), all-inclusive <sup>[9](#o9), [1](#o1)</sup>. Kuwait's own legal minimum for domestic workers is lower, KD 60 a month <sup>[N177](#n177), [N178 (2016)](#n178)</sup>.
+1. <a id="step-2-check-the-visa-the-sponsor-and-the-contract-item-1"></a>**Check it is a single Visa-20 from one named person.** The Embassy attests a Visa-20 only for a personal sponsor, and a single man may sponsor only a driver <sup>[36](#o36), [N176](#n176)</sup>.
+2. <a id="step-2-check-the-visa-the-sponsor-and-the-contract-item-2"></a>**Check the wage is at least the Embassy's minimum.** Since 1 August 2025 the Embassy checks the salary in the work permit before attesting a visa: Visa-20 house boys and general workers at least KD 120 a month (about Tk 48,400), and cooks and drivers KD 150 (about Tk 60,500), all-inclusive <sup>[9](#o9), [1](#o1)</sup>. Kuwait's own legal minimum for domestic workers is lower, KD 60 a month <sup>[N181](#n181), [N182 (2016)](#n182)</sup>.
 3. <a id="step-2-check-the-visa-the-sponsor-and-the-contract-item-3"></a>**Read the contract before you pay or travel.** The Embassy's attestation contract (form updated 5 March 2025) says <sup>[87](#o87)</sup>:
    - the visa is free <sup>[87](#o87)</sup>
    - a KD 10 pay rise each year <sup>[87](#o87)</sup>
@@ -1364,8 +1373,8 @@ The worker cannot do this step: the Embassy attests a Visa-20 only with the spon
 ### 4.8 Step 5: After you arrive
 
 1. <a id="step-5-after-you-arrive-item-1"></a>**Register with the Bangladesh Embassy within 15 days;** the sponsor must help (Work visa: domestic worker (Article 20), [Step 2: Check the visa, the sponsor and the contract](#step-2-check-the-visa-the-sponsor-and-the-contract)) <sup>[87](#o87)</sup>.
-2. <a id="step-5-after-you-arrive-item-2"></a>**Get paid every month with proof.** PAM requires each month's salary to be documented by payment voucher or bank transfer <sup>[N168](#n168), [N62 (2016)](#n62)</sup>.
-3. <a id="step-5-after-you-arrive-item-3"></a>**Keep your passport.** The employer may not keep your passport or Civil ID unless you agree <sup>[N62 (2016)](#n62), [87](#o87)</sup>.
+2. <a id="step-5-after-you-arrive-item-2"></a>**Get paid every month with proof.** PAM requires each month's salary to be documented by payment voucher or bank transfer <sup>[N172](#n172), [N66 (2016)](#n66)</sup>.
+3. <a id="step-5-after-you-arrive-item-3"></a>**Keep your passport.** The employer may not keep your passport or Civil ID unless you agree <sup>[N66 (2016)](#n66), [87](#o87)</sup>.
 
 > **Need to know**
 > - How much are the residence, medical and Civil ID fees for a Visa-20 worker in 2026, and do sponsors really pay them? <sup>[87](#o87)</sup>
@@ -1375,24 +1384,24 @@ The worker cannot do this step: the Embassy attests a Visa-20 only with the spon
 ### 4.9 Your rights as a domestic worker
 
 **Pay:**
-- at least KD 60 a month under Kuwaiti law, and the Embassy minimum in your contract (Work visa: domestic worker (Article 20), [Step 2: Check the visa, the sponsor and the contract](#step-2-check-the-visa-the-sponsor-and-the-contract)) <sup>[N177](#n177), [9](#o9)</sup>
-- paid at the end of each month, with no deductions <sup>[N62 (2016)](#n62), [N175 (2017)](#n175)</sup>
-- food, clothes, medical treatment and housing paid by the employer <sup>[N62 (2016)](#n62)</sup>
+- at least KD 60 a month under Kuwaiti law, and the Embassy minimum in your contract (Work visa: domestic worker (Article 20), [Step 2: Check the visa, the sponsor and the contract](#step-2-check-the-visa-the-sponsor-and-the-contract)) <sup>[N181](#n181), [9](#o9)</sup>
+- paid at the end of each month, with no deductions <sup>[N66 (2016)](#n66), [N179 (2017)](#n179)</sup>
+- food, clothes, medical treatment and housing paid by the employer <sup>[N66 (2016)](#n66)</sup>
 
 **Hours, rest and leave:**
-- at most 12 hours a day, with rest <sup>[N62 (2016)](#n62)</sup>
-- a weekly day off <sup>[N62 (2016)](#n62)</sup>
-- 30 days' paid annual leave <sup>[N167 (2015)](#n167), [87](#o87)</sup>
+- at most 12 hours a day, with rest <sup>[N66 (2016)](#n66)</sup>
+- a weekly day off <sup>[N66 (2016)](#n66)</sup>
+- 30 days' paid annual leave <sup>[N171 (2015)](#n171), [87](#o87)</sup>
 
 **Documents, phone and safety:**
-- your passport and Civil ID stay with you unless you agree otherwise <sup>[N62 (2016)](#n62)</sup>
-- you may own and use a mobile phone outside working hours <sup>[N168](#n168)</sup>
-- no dangerous or degrading work <sup>[N175 (2017)](#n175)</sup>
-- no work outside Kuwait without your consent <sup>[N168](#n168)</sup>
+- your passport and Civil ID stay with you unless you agree otherwise <sup>[N66 (2016)](#n66)</sup>
+- you may own and use a mobile phone outside working hours <sup>[N172](#n172)</sup>
+- no dangerous or degrading work <sup>[N179 (2017)](#n179)</sup>
+- no work outside Kuwait without your consent <sup>[N172](#n172)</sup>
 
 **End of contract:**
-- end-of-service pay of one month's salary per year of service <sup>[N168](#n168)</sup>
-- your ticket home, paid by the employer <sup>[N168](#n168), [87](#o87)</sup>
+- end-of-service pay of one month's salary per year of service <sup>[N172](#n172)</sup>
+- your ticket home, paid by the employer <sup>[N172](#n172), [87](#o87)</sup>
 
 In practice many domestic workers work over 12 hours without overtime, have wages withheld, lose rest days and end-of-service pay, and have their contracts switched <sup>[N24](#n24)</sup>. Employers often keep passports <sup>[N24](#n24)</sup>. PAM may not inspect private homes <sup>[N24](#n24)</sup>.
 
@@ -1400,36 +1409,36 @@ In practice many domestic workers work over 12 hours without overtime, have wage
 
 ### 4.10 If you aren't paid or are abused
 
-Complain in this order <sup>[89](#o89), [85](#o85), [N179 (2023)](#n179), [82](#o82)</sup>:
+Complain in this order <sup>[89](#o89), [85](#o85), [N183 (2023)](#n183), [82](#o82)</sup>:
 
 1. <a id="if-you-arent-paid-or-are-abused-item-1"></a>**Go to the police if you are hurt.** File a complaint and insist on a medical examination, so your injuries are recorded <sup>[89](#o89)</sup>.
-2. <a id="if-you-arent-paid-or-are-abused-item-2"></a>**Go to PAM's Domestic Labour Office** in Rumaithiya, Block 7, Street 78, behind the main co-operative society, with your Civil ID, passport number and contact details <sup>[85](#o85)</sup>. PAM takes visitors from 10:30 am to 1:30 pm, and its hotline is 103 <sup>[N180](#n180)</sup>. A release, cancellation or visa-change complaint is filed in person there, and you get a hearing date <sup>[90 (2024)](#o90)</sup>.
-3. <a id="if-you-arent-paid-or-are-abused-item-3"></a>**Or complain on PAM's online form.** It takes complaints against the employer about late salary, dues, documents, leaving the country or transfer, and lets you apply to extend your residence while the complaint is open <sup>[N179 (2023)](#n179)</sup>. It is in Arabic only and asks for the employer's details <sup>[N24](#n24)</sup>.
+2. <a id="if-you-arent-paid-or-are-abused-item-2"></a>**Go to PAM's Domestic Labour Office** in Rumaithiya, Block 7, Street 78, behind the main co-operative society, with your Civil ID, passport number and contact details <sup>[85](#o85)</sup>. PAM takes visitors from 10:30 am to 1:30 pm, and its hotline is 103 <sup>[N184](#n184)</sup>. A release, cancellation or visa-change complaint is filed in person there, and you get a hearing date <sup>[90 (2024)](#o90)</sup>.
+3. <a id="if-you-arent-paid-or-are-abused-item-3"></a>**Or complain on PAM's online form.** It takes complaints against the employer about late salary, dues, documents, leaving the country or transfer, and lets you apply to extend your residence while the complaint is open <sup>[N183 (2023)](#n183)</sup>. It is in Arabic only and asks for the employer's details <sup>[N24](#n24)</sup>.
 4. <a id="if-you-arent-paid-or-are-abused-item-4"></a>**Tell the Bangladesh Embassy's labour wing** in Messila (Block 7, Street 16, Villas 91 and 93; phone +965 23900913), which advises workers and forwards written complaints to Bangladesh <sup>[82](#o82), [9](#o9)</sup>.
 5. <a id="if-you-arent-paid-or-are-abused-item-5"></a>**Appeal a PAM refusal** at the Central Administration Office in Abu Fatira within 15 days <sup>[90 (2024)](#o90)</sup>.
 
 > **Need to know**
 > - What are the labour wing's WhatsApp and hotline numbers for domestic workers? <sup>[82](#o82)</sup>
-> - How long does a DLO wage complaint take, and does PAM recover end-of-service pay for Bangladeshi drivers? <sup>[N181](#n181)</sup>
+> - How long does a DLO wage complaint take, and does PAM recover end-of-service pay for Bangladeshi drivers? <sup>[N185](#n185)</sup>
 
 <a id="shelters"></a>
 
 #### 4.10.1 Shelters
 
-- **Women:** the government shelter in Jleeb Al-Shuyoukh housed 1,252 women in the first half of 2025 <sup>[N182](#n182)</sup>. Women come referred by PAM or an embassy, or on their own; residents keep their phones and can go out <sup>[N24](#n24)</sup>.
-- **Men:** PAM's shelter in Hawally (opened 23 February 2025, 200 to 300 places) takes domestic and company workers, walk-in or referred, even if they have broken the residence or labour law <sup>[N183](#n183)</sup>.
-- **What a shelter does for you:** once you are admitted, the employer cannot file an absconding report, and you can change employer or go home without the old sponsor's approval <sup>[N24](#n24)</sup>. If no final absconding report was filed, you stay until the dispute is settled and then choose to go home or pursue the case <sup>[N183](#n183)</sup>.
-- **No Bangladesh safe house in Kuwait:** the Wage Earners' Welfare Board (WEWB) runs safe houses only in Saudi Arabia, Oman, Jordan, Libya and Lebanon <sup>[91](#o91)</sup>; in September 2026 the state minister named only Riyadh, Jeddah and Muscat <sup>[N184](#n184)</sup>.
+- **Women:** the government shelter in Jleeb Al-Shuyoukh housed 1,252 women in the first half of 2025 <sup>[N186](#n186)</sup>. Women come referred by PAM or an embassy, or on their own; residents keep their phones and can go out <sup>[N24](#n24)</sup>.
+- **Men:** PAM's shelter in Hawally (opened 23 February 2025, 200 to 300 places) takes domestic and company workers, walk-in or referred, even if they have broken the residence or labour law <sup>[N187](#n187)</sup>.
+- **What a shelter does for you:** once you are admitted, the employer cannot file an absconding report, and you can change employer or go home without the old sponsor's approval <sup>[N24](#n24)</sup>. If no final absconding report was filed, you stay until the dispute is settled and then choose to go home or pursue the case <sup>[N187](#n187)</sup>.
+- **No Bangladesh safe house in Kuwait:** the Wage Earners' Welfare Board (WEWB) runs safe houses only in Saudi Arabia, Oman, Jordan, Libya and Lebanon <sup>[91](#o91)</sup>; in September 2026 the state minister named only Riyadh, Jeddah and Muscat <sup>[N188](#n188)</sup>.
 
 > **Need to know**
-> - What is the women's shelter's phone number, and does it take Bangladeshi women who came illegally on khaddama visas? <sup>[N182](#n182), [N17](#n17)</sup>
+> - What is the women's shelter's phone number, and does it take Bangladeshi women who came illegally on khaddama visas? <sup>[N186](#n186), [N17](#n17)</sup>
 > - Where does the Embassy house rescued women while their exit is processed? <sup>[N17](#n17)</sup>
 
 <a id="if-your-sponsor-reports-you-absent"></a>
 
 ### 4.11 If your sponsor reports you absent
 
-A household sponsor must report a domestic worker who leaves to MOI within two weeks, at an MOI service centre and then at PAM, which also frees him from paying your ticket <sup>[N185](#n185), [N176 (2021)](#n176)</sup>. The report often shows on the system 15 to 20 days after it is filed <sup>[89](#o89)</sup>. A worker who leaves without the sponsor's consent can be detained, fined or jailed, and once deported cannot re-enter Kuwait <sup>[N167 (2015)](#n167), [89](#o89)</sup>.
+A household sponsor must report a domestic worker who leaves to MOI within two weeks, at an MOI service centre and then at PAM, which also frees him from paying your ticket <sup>[N189](#n189), [N180 (2021)](#n180)</sup>. The report often shows on the system 15 to 20 days after it is filed <sup>[89](#o89)</sup>. A worker who leaves without the sponsor's consent can be detained, fined or jailed, and once deported cannot re-enter Kuwait <sup>[N171 (2015)](#n171), [89](#o89)</sup>.
 
 1. <a id="if-your-sponsor-reports-you-absent-item-1"></a>**If you are escaping abuse, go to a shelter:** once you are admitted, the employer cannot file an absconding report (Work visa: domestic worker (Article 20), Shelters) <sup>[N24](#n24)</sup>.
 2. <a id="if-your-sponsor-reports-you-absent-item-2"></a>**Register your case at the DLO and with the Embassy's labour wing** (Work visa: domestic worker (Article 20), If you aren't paid or are abused) <sup>[85](#o85), [82](#o82)</sup>.
@@ -1448,20 +1457,20 @@ You cannot move to another household without your sponsor's release, and PAM can
 
 #### 4.12.2 A company job (Article 18)
 
-No move from Article 20 to a company visa is open, and you cannot switch after arrival <sup>[N186 (2024)](#n186), [55](#o55)</sup>. The last window, from 14 July to 12 September 2024, needed the sponsor's approval, at least one year with him, and KD 50 plus KD 10 per year of service; about 55,000 domestic workers moved <sup>[N186 (2024)](#n186), [N187 (2024)](#n187)</sup>.
+No move from Article 20 to a company visa is open, and you cannot switch after arrival <sup>[N190 (2024)](#n190), [55](#o55)</sup>. The last window, from 14 July to 12 September 2024, needed the sponsor's approval, at least one year with him, and KD 50 plus KD 10 per year of service; about 55,000 domestic workers moved <sup>[N190 (2024)](#n190), [N191 (2024)](#n191)</sup>.
 
 > **Need to know**
-> - Is PAM planning another Article 20 to Article 18 window? <sup>[N186 (2024)](#n186)</sup>
+> - Is PAM planning another Article 20 to Article 18 window? <sup>[N190 (2024)](#n190)</sup>
 
 <a id="going-home"></a>
 
 #### 4.12.3 Going home
 
-- **No exit permit:** domestic workers do not need the exit permit that company workers get from their employer on Sahel <sup>[N188](#n188), [N189](#n189)</sup>.
-- **On leave, be back within four months:** that is the longest you may stay outside Kuwait, unless your sponsor files a leave request at a Residency Affairs office or on Sahel <sup>[N83](#n83)</sup>.
+- **No exit permit:** domestic workers do not need the exit permit that company workers get from their employer on Sahel <sup>[N192](#n192), [N193](#n193)</sup>.
+- **On leave, be back within four months:** that is the longest you may stay outside Kuwait, unless your sponsor files a leave request at a Residency Affairs office or on Sahel <sup>[N87](#n87)</sup>.
 - **If the sponsor holds your passport:** complain at the DLO; with no case against you, cancelling your residence takes one to two months, then you fly home <sup>[89](#o89)</sup>.
 - **Abuse, unpaid salary, illness or family problems:** the DLO helps send you home <sup>[89](#o89)</sup>.
-- **Claim your dues before you leave** (Work visa: domestic worker (Article 20), If you aren't paid or are abused): some workers have gone home without owed wages during long disputes <sup>[N179 (2023)](#n179), [N181](#n181)</sup>.
+- **Claim your dues before you leave** (Work visa: domestic worker (Article 20), If you aren't paid or are abused): some workers have gone home without owed wages during long disputes <sup>[N183 (2023)](#n183), [N185](#n185)</sup>.
 
 <a id="scams-1"></a>
 
@@ -1472,29 +1481,29 @@ No move from Article 20 to a company visa is open, and you cannot switch after a
 #### 4.13.1 Done to workers
 
 - **"Khaddama" visas for women:** syndicates send Bangladeshi women to Kuwait as domestic workers illegally, and many end up abused or confined <sup>[N17](#n17), [N27](#n27)</sup>. The Embassy rescued and sent home 7 such women in the three months to July 2026, and asks anyone who knows of a syndicate to tell the Embassy or Bangladesh police <sup>[N17](#n17)</sup>.
-- **"Free visa":** there is no free visa in Kuwait; an Article 20 visa ties you to your sponsor's home, and working for anyone else is illegal <sup>[N165](#n165)</sup>.
+- **"Free visa":** there is no free visa in Kuwait; an Article 20 visa ties you to your sponsor's home, and working for anyone else is illegal <sup>[N169](#n169)</sup>.
 - **Being sold on:** employers have "sold" domestic workers to other employers on social media, while the Embassy contract forbids moving you to another sponsor without your and the Embassy's agreement <sup>[N24](#n24), [87](#o87)</sup>.
 
 <a id="tried-by-workers-1"></a>
 
 #### 4.13.2 Tried by workers
 
-- **Taking outside work on a khadem visa:** it is illegal, and leaving the sponsor's home gets you reported absent (Work visa: domestic worker (Article 20), If your sponsor reports you absent) <sup>[N165](#n165), [N185](#n185)</sup>.
+- **Taking outside work on a khadem visa:** it is illegal, and leaving the sponsor's home gets you reported absent (Work visa: domestic worker (Article 20), If your sponsor reports you absent) <sup>[N169](#n169), [N189](#n189)</sup>.
 
 <a id="work-visa-professional-and-skilled"></a>
 
 ## 5 Work visa: professional and skilled
 
-Professionals come on the same Article 18 work permit and residence as any company worker (see Work visa: private-sector worker (Article 18)) <sup>[N1](#n1)</sup>. The difference is that the job title on the permit must match a recognised degree <sup>[N89](#n89), [N93](#n93)</sup>.
+Professionals come on the same Article 18 work permit and residence as any company worker (see Work visa: private-sector worker (Article 18)) <sup>[N1](#n1)</sup>. The difference is that the job title on the permit must match a recognised degree <sup>[N93](#n93), [N97](#n97)</sup>.
 
 <a id="degree-attestation"></a>
 
 ### 5.1 Degree attestation
 
-1. <a id="degree-attestation-item-1"></a>**Attest the degree in Bangladesh:** by the university, the Ministry of Education, the Ministry of Foreign Affairs, and finally the Kuwait Embassy <sup>[N93](#n93)</sup>.
-2. <a id="degree-attestation-item-2"></a>**Get it stamped in Kuwait** by Kuwait's Ministry of Foreign Affairs <sup>[N93](#n93)</sup>.
-3. <a id="degree-attestation-item-3"></a>**The degree goes for equivalency** to Kuwait's Ministry of Higher Education <sup>[N93](#n93)</sup>. When a work permit is issued, renewed or changed through PAM's online systems for employers (Ashal or Sahel Business), PAM records the degree as unrecognised, preliminary recognition, administrative recognition or accredited <sup>[N89](#n89)</sup>.
-4. <a id="degree-attestation-item-4"></a>**PAM checks that your field of study matches the profession** on the work permit <sup>[N89](#n89)</sup>. Renewing a permit for the same profession needs no new qualification papers <sup>[N89](#n89)</sup>.
+1. <a id="degree-attestation-item-1"></a>**Attest the degree in Bangladesh:** by the university, the Ministry of Education, the Ministry of Foreign Affairs, and finally the Kuwait Embassy <sup>[N97](#n97)</sup>.
+2. <a id="degree-attestation-item-2"></a>**Get it stamped in Kuwait** by Kuwait's Ministry of Foreign Affairs <sup>[N97](#n97)</sup>.
+3. <a id="degree-attestation-item-3"></a>**The degree goes for equivalency** to Kuwait's Ministry of Higher Education <sup>[N97](#n97)</sup>. When a work permit is issued, renewed or changed through PAM's online systems for employers (Ashal or Sahel Business), PAM records the degree as unrecognised, preliminary recognition, administrative recognition or accredited <sup>[N93](#n93)</sup>.
+4. <a id="degree-attestation-item-4"></a>**PAM checks that your field of study matches the profession** on the work permit <sup>[N93](#n93)</sup>. Renewing a permit for the same profession needs no new qualification papers <sup>[N93](#n93)</sup>.
 
 > **Need to know**
 > - What does the Kuwait Embassy in Dhaka charge to attest a degree, and how long does it take?
@@ -1504,7 +1513,7 @@ Professionals come on the same Article 18 work permit and residence as any compa
 
 ### 5.2 Engineers
 
-An engineering job title from PAM is needed both for the work permit and for the profession on the Civil ID <sup>[N93](#n93)</sup>. The Kuwait Society of Engineers (KSE) no longer runs an exam; PAM and the Ministry of Higher Education check the degree from documents <sup>[N93](#n93)</sup>. Some employers still ask for KSE membership, but it does not replace government recognition <sup>[N93](#n93)</sup>. An engineering permit application without the required approval is rejected automatically <sup>[N89](#n89)</sup>.
+An engineering job title from PAM is needed both for the work permit and for the profession on the Civil ID <sup>[N97](#n97)</sup>. The Kuwait Society of Engineers (KSE) no longer runs an exam; PAM and the Ministry of Higher Education check the degree from documents <sup>[N97](#n97)</sup>. Some employers still ask for KSE membership, but it does not replace government recognition <sup>[N97](#n97)</sup>. An engineering permit application without the required approval is rejected automatically <sup>[N93](#n93)</sup>.
 
 > **Need to know**
 > - Which Bangladeshi engineering degrees (Bangladesh University of Engineering and Technology (BUET), other public, private) does Kuwait recognise in 2026?
@@ -1514,21 +1523,21 @@ An engineering job title from PAM is needed both for the work permit and for the
 
 ### 5.3 Nurses and doctors
 
-Kuwait is the main overseas employer of Bangladeshi nurses, and the route runs government to government through BOESL (Bangladesh Overseas Employment and Services Limited, the government's own recruiting agency) <sup>[N190](#n190), [N191 (2023)](#n191)</sup>. In May 2023 the Bangladesh Embassy signed an agreement with Kuwait's Ministry of Health (MOH) on recruiting medical staff, and by the end of 2024, 677 Bangladeshi nurses had been placed in Kuwait's public hospitals since 2022 <sup>[N191 (2023)](#n191), [N190](#n190)</sup>.
+Kuwait is the main overseas employer of Bangladeshi nurses, and the route runs government to government through BOESL (Bangladesh Overseas Employment and Services Limited, the government's own recruiting agency) <sup>[N194](#n194), [N195 (2023)](#n195)</sup>. In May 2023 the Bangladesh Embassy signed an agreement with Kuwait's Ministry of Health (MOH) on recruiting medical staff, and by the end of 2024, 677 Bangladeshi nurses had been placed in Kuwait's public hospitals since 2022 <sup>[N195 (2023)](#n195), [N194](#n194)</sup>.
 
-- **The first round:** in 2022 BOESL nurses went to MOH hospitals without migration cost, on Tk 80,000 to 90,000 a month with overtime and a yearly increment <sup>[N192 (2022)](#n192), [N193 (2022)](#n193)</sup>.
-- **The 2025 round:** in 2025 Kuwait asked BOESL for 100 nurses; a May 2026 news feature said candidates needed English and basic life support certification <sup>[N190](#n190)</sup>; BOESL's own circular asked for experience as a preference, not a set number of years (see the next item) <sup>[N194](#n194)</sup>. Of 100 who sat the exam, 15 were selected, and by May 2026 only five had finished visa processing, because Kuwait had not given clearance during the Middle East tensions <sup>[N190](#n190)</sup>.
-- **How the 2025 round was applied for:** BOESL's circular, open from 20 August 2025, asked for nurses up to 39 years old, preferring English and experience, for 20 male and 30 female BSc posts and 10 male and 40 female diploma posts, each paid Tk 1,27,360 <sup>[N194](#n194)</sup>. The job had a three-month probation and was renewable for three years with increments <sup>[N194](#n194)</sup>. Nurses applied at brms.boesl.gov.bd with a Tk 100 fee, uploading one PDF of an English CV, all education and experience certificates, mark sheets, transcripts, registration and a colour passport copy; those finally selected needed a valid Basic Life Support certificate <sup>[N194](#n194)</sup>. Selected nurses paid BOESL a Tk 56,350 service charge, plus the GAMCA (GCC Approved Medical Centres Association, now Wafid) medical, the visa stamping fee at the Kuwait Embassy in Dhaka and other fees; a nurse who withdrew after handing in the visa papers lost the pay order lodged with BOESL <sup>[N194](#n194)</sup>.
+- **The first round:** in 2022 BOESL nurses went to MOH hospitals without migration cost, on Tk 80,000 to 90,000 a month with overtime and a yearly increment <sup>[N196 (2022)](#n196), [N197 (2022)](#n197)</sup>.
+- **The 2025 round:** in 2025 Kuwait asked BOESL for 100 nurses; a May 2026 news feature said candidates needed English and basic life support certification <sup>[N194](#n194)</sup>; BOESL's own circular asked for experience as a preference, not a set number of years (see the next item) <sup>[N198](#n198)</sup>. Of 100 who sat the exam, 15 were selected, and by May 2026 only five had finished visa processing, because Kuwait had not given clearance during the Middle East tensions <sup>[N194](#n194)</sup>.
+- **How the 2025 round was applied for:** BOESL's circular, open from 20 August 2025, asked for nurses up to 39 years old, preferring English and experience, for 20 male and 30 female BSc posts and 10 male and 40 female diploma posts, each paid Tk 1,27,360 <sup>[N198](#n198)</sup>. The job had a three-month probation and was renewable for three years with increments <sup>[N198](#n198)</sup>. Nurses applied at brms.boesl.gov.bd with a Tk 100 fee, uploading one PDF of an English CV, all education and experience certificates, mark sheets, transcripts, registration and a colour passport copy; those finally selected needed a valid Basic Life Support certificate <sup>[N198](#n198)</sup>. Selected nurses paid BOESL a Tk 56,350 service charge, plus the GAMCA (GCC Approved Medical Centres Association, now Wafid) medical, the visa stamping fee at the Kuwait Embassy in Dhaka and other fees; a nurse who withdrew after handing in the visa papers lost the pay order lodged with BOESL <sup>[N198](#n198)</sup>.
 
 1. <a id="nurses-and-doctors-item-1"></a>**Come only on Article 18.** Nurses, home nurses and caretakers may be recruited only on Article 18, never Article 20 <sup>[55](#o55)</sup>.
-2. <a id="nurses-and-doctors-item-2"></a>**Get the MOH licence before you work.** A Kuwait MOH licence is required for any nursing job, including assistant nurse, and working without one can lead to deportation and jail <sup>[55](#o55)</sup>. Dataflow, a credential-checking company, verifies your certificates; the employer files the licence application with the Dataflow report on MOH's portal and pays online; then you sit a computer-based Prometric exam <sup>[N195](#n195)</sup>. Nurses need 3 years' hospital inpatient experience, a good-standing certificate dated within 6 months, a criminal record check and vaccination records <sup>[N195](#n195)</sup>.
+2. <a id="nurses-and-doctors-item-2"></a>**Get the MOH licence before you work.** A Kuwait MOH licence is required for any nursing job, including assistant nurse, and working without one can lead to deportation and jail <sup>[55](#o55)</sup>. Dataflow, a credential-checking company, verifies your certificates; the employer files the licence application with the Dataflow report on MOH's portal and pays online; then you sit a computer-based Prometric exam <sup>[N199](#n199)</sup>. Nurses need 3 years' hospital inpatient experience, a good-standing certificate dated within 6 months, a criminal record check and vaccination records <sup>[N199](#n199)</sup>.
 3. <a id="nurses-and-doctors-item-3"></a>**Keep your original certificates.** Hospitals and agencies in Kuwait have confiscated nurses' certificates and refused release or transfer <sup>[55](#o55)</sup>.
 4. <a id="nurses-and-doctors-item-4"></a>**If hired inside Kuwait, get an MOH-attested contract** and check that the hospital has a valid MOH licence and an MOH/PAM quota <sup>[55](#o55)</sup>.
 
 > **Need to know**
 > - Is BOESL recruiting nurses or doctors for Kuwait now?
-> - Do BOESL nurses sit the Prometric exam, or does MOH's selection panel replace it? <sup>[N192 (2022)](#n192), [N195](#n195)</sup>
-> - What do the Dataflow check and the MOH licence cost a Bangladeshi nurse, and who pays? <sup>[N195](#n195)</sup>
+> - Do BOESL nurses sit the Prometric exam, or does MOH's selection panel replace it? <sup>[N196 (2022)](#n196), [N199](#n199)</sup>
+> - What do the Dataflow check and the MOH licence cost a Bangladeshi nurse, and who pays? <sup>[N199](#n199)</sup>
 
 <a id="driving-licences"></a>
 
@@ -1552,7 +1561,7 @@ Engineers and doctors with a degree are exempt from the residence and salary con
 
 ## 6 Family visa (dependants)
 
-A resident whose own salary is at least KD 800 a month can sponsor his wife and children on a family residence, called "Article 22" or "visa 22" (التحاق بعائل, "joining a provider") <sup>[83](#o83)</sup>. The sponsor (the "provider") applies at an MOI residency affairs department in Kuwait, and must send the family home at his own cost when their residence ends <sup>[83](#o83), [N163](#n163)</sup>. The Ministry of Interior (MOI) says the family visa is open to every nationality that meets the salary rule, and the residence regulations in force since 23 December 2025 name no nationality <sup>[N196](#n196), [83](#o83), [N197](#n197)</sup>. Since May 2025 Bangladeshis get Kuwaiti visas without the special Interior Ministry approval they needed in 2021 <sup>[N26](#n26), [N13](#n13), [N198 (2021)](#n198)</sup>.
+A resident whose own salary is at least KD 800 a month can sponsor his wife and children on a family residence, called "Article 22" or "visa 22" (التحاق بعائل, "joining a provider") <sup>[83](#o83)</sup>. The sponsor (the "provider") applies at an MOI residency affairs department in Kuwait, and must send the family home at his own cost when their residence ends <sup>[83](#o83), [N167](#n167)</sup>. The Ministry of Interior (MOI) says the family visa is open to every nationality that meets the salary rule, and the residence regulations in force since 23 December 2025 name no nationality <sup>[N200](#n200), [83](#o83), [N201](#n201)</sup>. Since May 2025 Bangladeshis get Kuwaiti visas without the special Interior Ministry approval they needed in 2021 <sup>[N26](#n26), [N13](#n13), [N202 (2021)](#n202)</sup>.
 
 An unused family entry visa held by someone outside Kuwait cannot be extended: in April 2026 Kuwait's Foreign Ministry said unused entry visas, including family ones, held by people outside Kuwait would not be extended, and the sponsor must apply again once entry-visa issuing resumes <sup>[N16](#n16)</sup>.
 
@@ -1569,8 +1578,8 @@ An unused family entry visa held by someone outside Kuwait cannot be extended: i
 #### 6.1.1 Who qualifies
 
 - **Salary:** at least KD 800 a month, counted only from the job the sponsor's residence was granted for (the salary on the work permit) <sup>[83](#o83), [84](#o84)</sup>.
-- **Only one salary counts:** a husband's and wife's salaries cannot be added together; only the sponsoring parent's salary is looked at <sup>[N163](#n163)</sup>.
-- **No degree needed:** an earlier university-degree requirement was dropped in July 2024 <sup>[N199](#n199)</sup>.
+- **Only one salary counts:** a husband's and wife's salaries cannot be added together; only the sponsoring parent's salary is looked at <sup>[N167](#n167)</sup>.
+- **No degree needed:** an earlier university-degree requirement was dropped in July 2024 <sup>[N203](#n203)</sup>.
 - **Exempt from the salary rule, if the job in Kuwait matches the person's qualification** <sup>[83](#o83)</sup>:
   - engineers, in government or private companies <sup>[83](#o83)</sup>;
   - Ministry of Health and military pharmacists, nurses, paramedics and medical technicians <sup>[83](#o83)</sup>;
@@ -1579,9 +1588,9 @@ An unused family entry visa held by someone outside Kuwait cannot be extended: i
   - government legal researchers; university and college teachers; government school supervisors, teachers, social workers and psychologists <sup>[83](#o83)</sup>;
   - journalists of international news stations; coaches and players of government sports federations and clubs <sup>[83](#o83)</sup>.
 - **Children who can be exempted:** the Director General of Residency Affairs may waive the salary rule for a child already in Kuwait or born in Kuwait, or born abroad and aged 5 or under to parents both resident in Kuwait; it is his decision case by case, not a right <sup>[83](#o83)</sup>.
-- **Who cannot sponsor:** domestic workers (Article 20) and students (Article 23) cannot sponsor children on a family visa <sup>[N164](#n164)</sup>.
+- **Who cannot sponsor:** domestic workers (Article 20) and students (Article 23) cannot sponsor children on a family visa <sup>[N168](#n168)</sup>.
 
-The Bangladesh Embassy's minimum salaries for company workers are mostly KD 90 to 150 a month (KD 250 for a chef), far below KD 800 <sup>[9](#o9), [10](#o10), [83](#o83)</sup>. A family visit visa needs no minimum salary (see [Family visit visa](#family-visit-visa)), and neither does sponsoring a baby born in Kuwait (see [Having a child in Kuwait](#having-a-child-in-kuwait)) <sup>[N200](#n200), [N164](#n164)</sup>.
+The Bangladesh Embassy's minimum salaries for company workers are mostly KD 90 to 150 a month (KD 250 for a chef), far below KD 800 <sup>[9](#o9), [10](#o10), [83](#o83)</sup>. A family visit visa needs no minimum salary (see [Family visit visa](#family-visit-visa)), and neither does sponsoring a baby born in Kuwait (see [Having a child in Kuwait](#having-a-child-in-kuwait)) <sup>[N204](#n204), [N168](#n168)</sup>.
 
 > **Need to know**
 > - Which Bangladeshi job titles commonly reach KD 800 on the work permit (engineers aside), and how many Bangladeshis in Kuwait hold family visas?
@@ -1592,8 +1601,8 @@ The Bangladesh Embassy's minimum salaries for company workers are mostly KD 90 t
 #### 6.1.2 Who can come
 
 - The wife and children <sup>[83](#o83)</sup>.
-- **Sons** can stay on a parent's family visa up to 21 unless still studying (proof needed) <sup>[N164](#n164)</sup>; for children over 20 the renewal needs a recent attested school certificate <sup>[92](#o92)</sup>.
-- **Parents and other relatives** come under Article 29, not Article 22: the residence costs KD 300 a year each, plus KD 100 health insurance, and the General Department of Residency Affairs decides each case; in practice it needs humanitarian approval <sup>[83](#o83), [93](#o93), [N201](#n201)</sup>.
+- **Sons** can stay on a parent's family visa up to 21 unless still studying (proof needed) <sup>[N168](#n168)</sup>; for children over 20 the renewal needs a recent attested school certificate <sup>[92](#o92)</sup>.
+- **Parents and other relatives** come under Article 29, not Article 22: the residence costs KD 300 a year each, plus KD 100 health insurance, and the General Department of Residency Affairs decides each case; in practice it needs humanitarian approval <sup>[83](#o83), [93](#o93), [N205](#n205)</sup>.
 
 > **Need to know**
 > - Until what age can a daughter stay on her father's family visa, and what happens when she marries?
@@ -1605,7 +1614,7 @@ The Bangladesh Embassy's minimum salaries for company workers are mostly KD 90 t
 - **Entry visa:** KD 10 for each family member <sup>[83](#o83)</sup>.
 - **Health insurance with the entry visa:** KD 5 a month per person <sup>[93](#o93)</sup>.
 - **Residence:** KD 20 per person per year, for a sponsor on a private-sector (Article 18) job <sup>[83](#o83)</sup>.
-- **Health insurance with residence:** KD 100 per person per year, paid when the residence is issued or renewed, never refunded <sup>[93](#o93), [N202](#n202)</sup>.
+- **Health insurance with residence:** KD 100 per person per year, paid when the residence is issued or renewed, never refunded <sup>[93](#o93), [N206](#n206)</sup>.
 - **Converting a family visit or tourist visa into family residence inside Kuwait:** KD 150 extra, since 2 August 2026 (see [Changing visa type](#changing-visa-type)) <sup>[83](#o83), [94](#o94)</sup>.
 - **Embassy attestation of the family visa:** KD 3 per person ([Step 5: Have the family visa attested at the Bangladesh Embassy in Kuwait](#step-5-have-the-family-visa-attested-at-the-bangladesh-embassy-in-kuwait)) <sup>[95](#o95)</sup>.
 
@@ -1617,8 +1626,8 @@ The Bangladesh Embassy's minimum salaries for company workers are mostly KD 90 t
 
 ### 6.3 Step 1: Check you qualify and gather the papers
 
-1. <a id="step-1-check-you-qualify-and-gather-the-papers-item-1"></a>**Check the salary on your work permit** is KD 800 or more, or that your job is on the exempt list (see [Who qualifies](#who-qualifies-1)); the work permit is on Ashal, the Public Authority for Manpower's (PAM's) online system, or ask your employer for a copy <sup>[83](#o83), [84](#o84), [N203](#n203)</sup>.
-2. <a id="step-1-check-you-qualify-and-gather-the-papers-item-2"></a>**Gather the papers MOI asks for** <sup>[84](#o84), [N163](#n163), [95](#o95), [N203](#n203)</sup>:
+1. <a id="step-1-check-you-qualify-and-gather-the-papers-item-1"></a>**Check the salary on your work permit** is KD 800 or more, or that your job is on the exempt list (see [Who qualifies](#who-qualifies-1)); the work permit is on Ashal, the Public Authority for Manpower's (PAM's) online system, or ask your employer for a copy <sup>[83](#o83), [84](#o84), [N207](#n207)</sup>.
+2. <a id="step-1-check-you-qualify-and-gather-the-papers-item-2"></a>**Gather the papers MOI asks for** <sup>[84](#o84), [N167](#n167), [95](#o95), [N207](#n207)</sup>:
    - the entry visa application form;
    - a copy of each family member's passport, valid at least two years;
    - a copy of your Civil ID (the Kuwaiti identity card issued by PACI, the Public Authority for Civil Information);
@@ -1638,7 +1647,7 @@ You'll need: the original nikahnama (marriage certificate) and each child's birt
 
 1. <a id="step-2-attest-the-marriage-and-birth-certificates-in-bangladesh-item-1"></a>**Notarise the nikahnama and each birth certificate** with a notary public in Bangladesh <sup>[96](#o96)</sup>.
 2. <a id="step-2-attest-the-marriage-and-birth-certificates-in-bangladesh-item-2"></a>**Have them attested by the Law Ministry, then by the Consular Section of the Ministry of Foreign Affairs (MOFA) in Dhaka,** which the Bangladesh Embassy in Kuwait requires on every Bangladeshi document <sup>[96](#o96), [97](#o97)</sup>.
-3. <a id="step-2-attest-the-marriage-and-birth-certificates-in-bangladesh-item-3"></a>**Have them attested by the Embassy of Kuwait in Dhaka, then by Kuwait's Ministry of Foreign Affairs in Kuwait** <sup>[N203](#n203)</sup>.
+3. <a id="step-2-attest-the-marriage-and-birth-certificates-in-bangladesh-item-3"></a>**Have them attested by the Embassy of Kuwait in Dhaka, then by Kuwait's Ministry of Foreign Affairs in Kuwait** <sup>[N207](#n207)</sup>.
 
 > **Need to know**
 > - What does the Embassy of Kuwait in Dhaka charge to attest a nikahnama or birth certificate, where is its counter, and how many days does it take?
@@ -1656,12 +1665,12 @@ You'll need: the original nikahnama (marriage certificate) and each child's birt
 
 ### 6.6 Step 4: Apply in Kuwait
 
-1. <a id="step-4-apply-in-kuwait-item-1"></a>**Book an appointment** on the Meta platform (the Kuwaiti government's appointment system) at the residency affairs department (Jawazat) of the governorate where you live <sup>[N163](#n163), [N203](#n203)</sup>.
-2. <a id="step-4-apply-in-kuwait-item-2"></a>**Submit the papers from Steps 1 to 3 in person** with the typing-centre form at the residency affairs department <sup>[N203](#n203), [N163](#n163)</sup>.
+1. <a id="step-4-apply-in-kuwait-item-1"></a>**Book an appointment** on the Meta platform (the Kuwaiti government's appointment system) at the residency affairs department (Jawazat) of the governorate where you live <sup>[N167](#n167), [N207](#n207)</sup>.
+2. <a id="step-4-apply-in-kuwait-item-2"></a>**Submit the papers from Steps 1 to 3 in person** with the typing-centre form at the residency affairs department <sup>[N207](#n207), [N167](#n167)</sup>.
 3. <a id="step-4-apply-in-kuwait-item-3"></a>**Pay** the KD 10 entry visa and the health insurance (see [Cost and time](#cost-and-time)) <sup>[83](#o83), [93](#o93)</sup>.
 4. <a id="step-4-apply-in-kuwait-item-4"></a>**Send the issued entry visa to your family.** Each person must enter Kuwait and finish the residence within two months of arrival ([Step 6: After arrival: medical, fingerprints, residence and Civil ID](#step-6-after-arrival-medical-fingerprints-residence-and-civil-id)) <sup>[83](#o83)</sup>.
 
-**If you are summoned later:** residency investigators match salary, job and residence records automatically; in May 2025 they summoned residents whose salary had dropped below KD 800 after the family came, made them sign a pledge, and gave them one month to fix their status or send the family home <sup>[N199](#n199), [N196](#n196)</sup>.
+**If you are summoned later:** residency investigators match salary, job and residence records automatically; in May 2025 they summoned residents whose salary had dropped below KD 800 after the family came, made them sign a pledge, and gave them one month to fix their status or send the family home <sup>[N203](#n203), [N200](#n200)</sup>.
 
 <a id="step-5-have-the-family-visa-attested-at-the-bangladesh-embassy-in-kuwait"></a>
 
@@ -1697,7 +1706,7 @@ Each family member must finish these within two months of arrival <sup>[83](#o83
    - for adults, the attested police clearance ([Step 3: Police clearance for each adult](#step-3-police-clearance-for-each-adult));
    - for your wife, a copy of the marriage contract.
 3. <a id="step-6-after-arrival-medical-fingerprints-residence-and-civil-id-item-3"></a>**Pay** KD 20 residence and KD 100 health insurance per person per year (see [Cost and time](#cost-and-time)) <sup>[83](#o83), [93](#o93)</sup>.
-4. <a id="step-6-after-arrival-medical-fingerprints-residence-and-civil-id-item-4"></a>**Get the Civil ID** for each person from PACI and pay its fee on PACI's website <sup>[N203](#n203)</sup>.
+4. <a id="step-6-after-arrival-medical-fingerprints-residence-and-civil-id-item-4"></a>**Get the Civil ID** for each person from PACI and pay its fee on PACI's website <sup>[N207](#n207)</sup>.
 
 <a id="keeping-the-family-visa"></a>
 
@@ -1705,7 +1714,7 @@ Each family member must finish these within two months of arrival <sup>[83](#o83
 
 - The family's residence is tied to its purpose and ends when your own job-based residence ends <sup>[83](#o83)</sup>.
 - Renewal needs the form signed by you, 2 photos, your Civil ID copy, the original passport, the health insurance certificate, a recent attested school certificate for children over 20, and a copy of the wife's valid residence for the children <sup>[92](#o92), [98](#o98)</sup>.
-- If your salary falls below KD 800 the family can be ordered home (see Family visa (dependants), [Step 4: Apply in Kuwait](#step-4-apply-in-kuwait)) <sup>[N199](#n199)</sup>.
+- If your salary falls below KD 800 the family can be ordered home (see Family visa (dependants), [Step 4: Apply in Kuwait](#step-4-apply-in-kuwait)) <sup>[N203](#n203)</sup>.
 - A family member who stays outside Kuwait more than six months loses the residence unless an absence permit is bought, at KD 5 a month (see [How long you can stay](#how-long-you-can-stay)) <sup>[83](#o83)</sup>.
 
 > **Need to know**
@@ -1716,21 +1725,21 @@ Each family member must finish these within two months of arrival <sup>[83](#o83
 
 ### 6.10 Moving your wife from a work visa to a family visa
 
-If your wife already works in Kuwait on her own work visa (Article 18), you can move her residence to your family visa if your salary qualifies <sup>[83](#o83), [N203](#n203)</sup>.
+If your wife already works in Kuwait on her own work visa (Article 18), you can move her residence to your family visa if your salary qualifies <sup>[83](#o83), [N207](#n207)</sup>.
 
-1. <a id="moving-your-wife-from-a-work-visa-to-a-family-visa-item-1"></a>**Prepare the transfer papers at a typing centre** <sup>[N203](#n203)</sup>:
-   - her original passport and a copy, copies of her residence and Civil ID, the attested marriage certificate and photos <sup>[N203](#n203)</sup>;
-   - your Civil ID, a passport copy, a recent salary certificate in Arabic, your work permit copy from Ashal or PAM, and the rent contract if asked <sup>[N203](#n203)</sup>;
-   - from her employer: a no-objection certificate, the cancellation of her work residence, PACI clearance, and the PAM work-permit cancellation and transfer form, signed by both the old and the new sponsor <sup>[N203](#n203), [100](#o100)</sup>.
-2. <a id="moving-your-wife-from-a-work-visa-to-a-family-visa-item-2"></a>**Go to the immigration department (Jawazat) for your address with her company's representative (mandoop),** who must be present throughout <sup>[N203](#n203)</sup>.
-3. <a id="moving-your-wife-from-a-work-visa-to-a-family-visa-item-3"></a>**Pay the health insurance and any fines,** then the KD 20 fee at the final counter <sup>[N203](#n203)</sup>.
-4. <a id="moving-your-wife-from-a-work-visa-to-a-family-visa-item-4"></a>**Pay the Civil ID fee on PACI's website** <sup>[N203](#n203)</sup>.
+1. <a id="moving-your-wife-from-a-work-visa-to-a-family-visa-item-1"></a>**Prepare the transfer papers at a typing centre** <sup>[N207](#n207)</sup>:
+   - her original passport and a copy, copies of her residence and Civil ID, the attested marriage certificate and photos <sup>[N207](#n207)</sup>;
+   - your Civil ID, a passport copy, a recent salary certificate in Arabic, your work permit copy from Ashal or PAM, and the rent contract if asked <sup>[N207](#n207)</sup>;
+   - from her employer: a no-objection certificate, the cancellation of her work residence, PACI clearance, and the PAM work-permit cancellation and transfer form, signed by both the old and the new sponsor <sup>[N207](#n207), [100](#o100)</sup>.
+2. <a id="moving-your-wife-from-a-work-visa-to-a-family-visa-item-2"></a>**Go to the immigration department (Jawazat) for your address with her company's representative (mandoop),** who must be present throughout <sup>[N207](#n207)</sup>.
+3. <a id="moving-your-wife-from-a-work-visa-to-a-family-visa-item-3"></a>**Pay the health insurance and any fines,** then the KD 20 fee at the final counter <sup>[N207](#n207)</sup>.
+4. <a id="moving-your-wife-from-a-work-visa-to-a-family-visa-item-4"></a>**Pay the Civil ID fee on PACI's website** <sup>[N207](#n207)</sup>.
 
 <a id="can-a-family-member-work"></a>
 
 ### 6.11 Can a family member work?
 
-A child on Article 22 may not work; to work, they must move to a work visa <sup>[N164](#n164)</sup>. The Director General of Residency Affairs can allow a dependant to move to another residence without the sponsor's consent (see [Changing visa type](#changing-visa-type)) <sup>[83](#o83)</sup>.
+A child on Article 22 may not work; to work, they must move to a work visa <sup>[N168](#n168)</sup>. The Director General of Residency Affairs can allow a dependant to move to another residence without the sponsor's consent (see [Changing visa type](#changing-visa-type)) <sup>[83](#o83)</sup>.
 
 <a id="if-the-visa-is-refused"></a>
 
@@ -1764,19 +1773,19 @@ A child on Article 22 may not work; to work, they must move to a work visa <sup>
 
 On 9 November 2026 the Kuwait Visa portal lets a relative in Kuwait apply online for a Bangladeshi's family visit visa, but tells a Bangladeshi with no valid US, UK or Schengen visa or residence permit and no Gulf residence permit that they are not eligible for a tourist visa <sup>[14](#o14), [15](#o15)</sup>. A business visit needs a Kuwaiti company to apply <sup>[74](#o74)</sup>.
 
-Tourist, family, government and business visit visas are issued online on Kuwait Visa, MOI's platform at kuwaitvisa.moi.gov.kw, which is also a mobile app <sup>[N5](#n5), [37](#o37)</sup>. The steps on the portal are: create an account, complete the profile, submit the application, and track updates <sup>[74](#o74)</sup>. Since 23 December 2025 the rules come from Ministerial Decision No. 2249/2025, the executive regulations of the foreigners' residence law, which recognise twelve types of visit visa <sup>[N204](#n204), [N205](#n205)</sup>. A visit visa holder may not work and must leave when the visit ends <sup>[74](#o74)</sup>. A visitor caught working is deported together with the sponsor in Kuwait, and both go on the ban list <sup>[N206](#n206)</sup>.
+Tourist, family, government and business visit visas are issued online on Kuwait Visa, MOI's platform at kuwaitvisa.moi.gov.kw, which is also a mobile app <sup>[N5](#n5), [37](#o37)</sup>. The steps on the portal are: create an account, complete the profile, submit the application, and track updates <sup>[74](#o74)</sup>. Since 23 December 2025 the rules come from Ministerial Decision No. 2249/2025, the executive regulations of the foreigners' residence law, which recognise twelve types of visit visa <sup>[N208](#n208), [N209](#n209)</sup>. A visit visa holder may not work and must leave when the visit ends <sup>[74](#o74)</sup>. A visitor caught working is deported together with the sponsor in Kuwait, and both go on the ban list <sup>[N210](#n210)</sup>.
 
-Visits were disrupted in 2026: MOI extended visit visas by one month from 28 February 2026, these automatic extensions ended on 1 September 2026, and commercial visit visas were suspended for all nationalities from 10 to 19 June 2026 <sup>[N29](#n29), [N30](#n30), [N207](#n207)</sup>.
+Visits were disrupted in 2026: MOI extended visit visas by one month from 28 February 2026, these automatic extensions ended on 1 September 2026, and commercial visit visas were suspended for all nationalities from 10 to 19 June 2026 <sup>[N29](#n29), [N30](#n30), [N211](#n211)</sup>.
 
 <a id="cost-and-time-1"></a>
 
 ### 7.1 Cost and time
 
-- **Visa fee:** KD 10 for each month of the visa, for family, tourist, business, government, private, medical and multiple-entry visits <sup>[N85](#n85), [N204](#n204), [N205](#n205)</sup>.
-- **Extension:** KD 10 a month <sup>[N85](#n85)</sup>.
-- **Health insurance:** compulsory since 23 December 2025, bought from an approved private insurer; no visit visa is issued or renewed without it <sup>[N208](#n208)</sup>. The sponsor in Kuwait or the visitor pays <sup>[N208](#n208)</sup>.
+- **Visa fee:** KD 10 for each month of the visa, for family, tourist, business, government, private, medical and multiple-entry visits <sup>[N89](#n89), [N208](#n208), [N209](#n209)</sup>.
+- **Extension:** KD 10 a month <sup>[N89](#n89)</sup>.
+- **Health insurance:** compulsory since 23 December 2025, bought from an approved private insurer; no visit visa is issued or renewed without it <sup>[N212](#n212)</sup>. The sponsor in Kuwait or the visitor pays <sup>[N212](#n212)</sup>.
 - **Refunds:** none; fees are collected only once the application is accepted <sup>[37](#o37)</sup>.
-- **Time:** a complete application can be issued in about five minutes; the portal says tourist visas usually take 1 to 2 working days <sup>[N200](#n200), [37](#o37)</sup>.
+- **Time:** a complete application can be issued in about five minutes; the portal says tourist visas usually take 1 to 2 working days <sup>[N204](#n204), [37](#o37)</sup>.
 - **Payment:** online, by credit card or another online payment option <sup>[37](#o37)</sup>.
 
 > **Need to know**
@@ -1787,16 +1796,16 @@ Visits were disrupted in 2026: MOI extended visit visas by one month from 28 Feb
 
 ### 7.2 Family visit visa
 
-A relative who lives in Kuwait with a valid residence applies; the visitor does not <sup>[14](#o14), [N200](#n200)</sup>. Since August 2025 there is no minimum salary for the sponsor, and relatives up to the fourth degree by blood or the third degree by marriage can be invited: wife, children, parents, parents-in-law, brothers and sisters, uncles and aunts, nephews and nieces, grandparents <sup>[N200](#n200), [N209](#n209), [N210](#n210)</sup>. There is no age limit for parents <sup>[N211](#n211)</sup>. The visit is single entry, the visa must be used within 30 days of issue, and the stay is up to 90 days from entry <sup>[74](#o74)</sup>.
+A relative who lives in Kuwait with a valid residence applies; the visitor does not <sup>[14](#o14), [N204](#n204)</sup>. Since August 2025 there is no minimum salary for the sponsor, and relatives up to the fourth degree by blood or the third degree by marriage can be invited: wife, children, parents, parents-in-law, brothers and sisters, uncles and aunts, nephews and nieces, grandparents <sup>[N204](#n204), [N213](#n213), [N214](#n214)</sup>. There is no age limit for parents <sup>[N215](#n215)</sup>. The visit is single entry, the visa must be used within 30 days of issue, and the stay is up to 90 days from entry <sup>[74](#o74)</sup>.
 
 <a id="step-1-the-relative-in-kuwait-checks-they-can-sponsor"></a>
 
 #### 7.2.1 Step 1: The relative in Kuwait checks they can sponsor
 
-1. <a id="step-1-the-relative-in-kuwait-checks-they-can-sponsor-item-1"></a>**Check the relationship is within the fourth degree** by blood or third by marriage <sup>[N210](#n210)</sup>.
+1. <a id="step-1-the-relative-in-kuwait-checks-they-can-sponsor-item-1"></a>**Check the relationship is within the fourth degree** by blood or third by marriage <sup>[N214](#n214)</sup>.
 2. <a id="step-1-the-relative-in-kuwait-checks-they-can-sponsor-item-2"></a>**Check your own residence is valid,** because the portal checks the sponsor's eligibility for each relationship and can refuse with "Your sponsor is not eligible to sponsor your relationship" <sup>[37](#o37)</sup>.
 
-In practice officials look hard at sponsors on very low salaries, around KD 250 a month, and at visits by elderly relatives, judged on the sponsor's job and salary <sup>[N206](#n206)</sup>.
+In practice officials look hard at sponsors on very low salaries, around KD 250 a month, and at visits by elderly relatives, judged on the sponsor's job and salary <sup>[N210](#n210)</sup>.
 
 > **Need to know**
 > - In 2026, are Bangladeshi workers on KD 100 to 250 salaries (cleaners, labourers) actually getting family visit visas for wives and parents, or are they refused at the portal?
@@ -1808,8 +1817,8 @@ In practice officials look hard at sponsors on very low salaries, around KD 250 
 You'll need:
 
 - the visitor's passport, valid at least 6 months <sup>[74](#o74)</sup>;
-- the document proving the relationship: usually the birth certificate, sometimes the marriage certificate <sup>[N209](#n209)</sup>;
-- that document in Arabic, or translated into Arabic by an authorised translation office <sup>[N209](#n209), [N210](#n210)</sup>;
+- the document proving the relationship: usually the birth certificate, sometimes the marriage certificate <sup>[N213](#n213)</sup>;
+- that document in Arabic, or translated into Arabic by an authorised translation office <sup>[N213](#n213), [N214](#n214)</sup>;
 - a colour face photo, under 12 months old, 40 mm high by 30 mm wide, on a plain white or light grey background, as a JPEG file under 2 MB <sup>[37](#o37)</sup>.
 
 For attesting Bangladeshi birth and marriage certificates, see [Step 2: Attest the marriage and birth certificates in Bangladesh](#step-2-attest-the-marriage-and-birth-certificates-in-bangladesh) <sup>[96](#o96)</sup>.
@@ -1824,25 +1833,25 @@ For attesting Bangladeshi birth and marriage certificates, see [Step 2: Attest t
 
 1. <a id="step-3-the-relative-applies-on-kuwait-visa-item-1"></a>**Register on kuwaitvisa.moi.gov.kw** (or the Kuwait Visa app) and activate the account from the email link <sup>[37](#o37), [N5](#n5)</sup>.
 2. <a id="step-3-the-relative-applies-on-kuwait-visa-item-2"></a>**Add your Civil ID to the profile and confirm it with Kuwait Mobile ID,** the government identity app; the portal asks for this before a family application <sup>[37](#o37)</sup>.
-3. <a id="step-3-the-relative-applies-on-kuwait-visa-item-3"></a>**Choose "Family", enter the visitor's details and upload the papers from [Step 2: The family in Bangladesh sends the papers](#step-2-the-family-in-bangladesh-sends-the-papers)** <sup>[37](#o37), [N209](#n209)</sup>.
-4. <a id="step-3-the-relative-applies-on-kuwait-visa-item-4"></a>**Give your address in Kuwait,** where the visitor will stay <sup>[N209](#n209)</sup>.
-5. <a id="step-3-the-relative-applies-on-kuwait-visa-item-5"></a>**Choose the visa:** single entry for 1, 2 or 3 months, or multiple entry for three months to one year with each stay up to one month <sup>[N209](#n209), [N84](#n84)</sup>.
-6. <a id="step-3-the-relative-applies-on-kuwait-visa-item-6"></a>**Buy the health insurance and pay the fee by card** (see [Cost and time](#cost-and-time-1)) <sup>[N208](#n208), [N85](#n85), [37](#o37)</sup>.
+3. <a id="step-3-the-relative-applies-on-kuwait-visa-item-3"></a>**Choose "Family", enter the visitor's details and upload the papers from [Step 2: The family in Bangladesh sends the papers](#step-2-the-family-in-bangladesh-sends-the-papers)** <sup>[37](#o37), [N213](#n213)</sup>.
+4. <a id="step-3-the-relative-applies-on-kuwait-visa-item-4"></a>**Give your address in Kuwait,** where the visitor will stay <sup>[N213](#n213)</sup>.
+5. <a id="step-3-the-relative-applies-on-kuwait-visa-item-5"></a>**Choose the visa:** single entry for 1, 2 or 3 months, or multiple entry for three months to one year with each stay up to one month <sup>[N213](#n213), [N88](#n88)</sup>.
+6. <a id="step-3-the-relative-applies-on-kuwait-visa-item-6"></a>**Buy the health insurance and pay the fee by card** (see [Cost and time](#cost-and-time-1)) <sup>[N212](#n212), [N89](#n89), [37](#o37)</sup>.
 7. <a id="step-3-the-relative-applies-on-kuwait-visa-item-7"></a>**Track the application** by logging in; the portal also emails status updates <sup>[37](#o37)</sup>.
 
 **You get back** the visa online, without visiting a residence affairs office <sup>[N5](#n5)</sup>.
 
-**If it fails:** the portal gives the reason where it can, and you can submit a new application once the problem is fixed <sup>[37](#o37)</sup>. The authorities can refuse or cancel a visa at any time, even after issue, without giving reasons <sup>[37](#o37)</sup>. For parents a medical report is sometimes requested, and approval can stall without one <sup>[N211](#n211)</sup>. The help desk is the Electronic Services Department, General Administration of Residence Affairs, Dajeej, Sunday to Thursday 8 am to 2 pm, or the portal's online inquiry form at any time <sup>[37](#o37)</sup>.
+**If it fails:** the portal gives the reason where it can, and you can submit a new application once the problem is fixed <sup>[37](#o37)</sup>. The authorities can refuse or cancel a visa at any time, even after issue, without giving reasons <sup>[37](#o37)</sup>. For parents a medical report is sometimes requested, and approval can stall without one <sup>[N215](#n215)</sup>. The help desk is the Electronic Services Department, General Administration of Residence Affairs, Dajeej, Sunday to Thursday 8 am to 2 pm, or the portal's online inquiry form at any time <sup>[37](#o37)</sup>.
 
 <a id="step-4-travel-and-stay"></a>
 
 #### 7.2.4 Step 4: Travel and stay
 
-1. <a id="step-4-travel-and-stay-item-1"></a>**Fly within 30 days of the visa's issue date** <sup>[74](#o74)</sup>. Any airline, or land or sea, is allowed <sup>[N200](#n200)</sup>.
+1. <a id="step-4-travel-and-stay-item-1"></a>**Fly within 30 days of the visa's issue date** <sup>[74](#o74)</sup>. Any airline, or land or sea, is allowed <sup>[N204](#n204)</sup>.
 2. <a id="step-4-travel-and-stay-item-2"></a>**Check the name, date of birth and passport number on the visa match the passport;** a mismatch voids the visa and the visitor is refused entry <sup>[37](#o37)</sup>.
 3. <a id="step-4-travel-and-stay-item-3"></a>**At Kuwait airport, pass the security check;** visitors who fail it are sent back <sup>[N5](#n5)</sup>.
 4. <a id="step-4-travel-and-stay-item-4"></a>**Stay no longer than the visa allows:** a single-entry family visit lasts up to 90 days from entry <sup>[74](#o74)</sup>.
-5. <a id="step-4-travel-and-stay-item-5"></a>**To extend, apply before the visa expires:** up to three months at a time, to one year in total, at KD 10 a month <sup>[N85](#n85)</sup>.
+5. <a id="step-4-travel-and-stay-item-5"></a>**To extend, apply before the visa expires:** up to three months at a time, to one year in total, at KD 10 a month <sup>[N89](#n89)</sup>.
 6. <a id="step-4-travel-and-stay-item-6"></a>**Leave on time.** Overstaying costs KD 10 a day, and the visitor may be banned from returning <sup>[37](#o37)</sup>.
 
 > **Need to know**
@@ -1854,26 +1863,26 @@ For attesting Bangladeshi birth and marriage certificates, see [Step 2: Attest t
 
 A Bangladeshi can apply only with a valid US, UK or Schengen tourist visa, a valid US, UK or Schengen residence permit, or a valid residence permit from a Gulf Cooperation Council (GCC) country <sup>[15](#o15)</sup>. A tourist visa is single entry, must be used within 30 days of issue, and allows a stay of up to 90 days <sup>[74](#o74)</sup>.
 
-- **Profession:** GCC residents have been eligible only in listed professions: doctors, pharmacists, nurses, engineers, lawyers, consultants, university and school teachers, journalists, pilots, systems analysts and programmers, accountants, managers and businessmen <sup>[37](#o37), [N209](#n209)</sup>. The portal shows the allowed professions while you apply <sup>[N209](#n209)</sup>.
-- **The residence permit:** it must show the profession and be valid more than six months from entry <sup>[N210](#n210)</sup>.
+- **Profession:** GCC residents have been eligible only in listed professions: doctors, pharmacists, nurses, engineers, lawyers, consultants, university and school teachers, journalists, pilots, systems analysts and programmers, accountants, managers and businessmen <sup>[37](#o37), [N213](#n213)</sup>. The portal shows the allowed professions while you apply <sup>[N213](#n213)</sup>.
+- **The residence permit:** it must show the profession and be valid more than six months from entry <sup>[N214](#n214)</sup>.
 
 > **Need to know**
-> - A ministerial decision reported in August 2025 dropped the profession condition <sup>[N200](#n200)</sup>, but officials still described it in October 2025 <sup>[N206](#n206)</sup>: can a Bangladeshi labourer or driver with a Saudi, UAE or Qatar iqama get a Kuwait tourist visa in 2026?
+> - A ministerial decision reported in August 2025 dropped the profession condition <sup>[N204](#n204)</sup>, but officials still described it in October 2025 <sup>[N210](#n210)</sup>: can a Bangladeshi labourer or driver with a Saudi, UAE or Qatar iqama get a Kuwait tourist visa in 2026?
 
 You'll need <sup>[37](#o37)</sup>:
 
 - a passport copy, valid at least 6 months <sup>[74](#o74)</sup>;
-- for GCC residents, a copy of the GCC residence permit, showing the profession <sup>[37](#o37), [N210](#n210)</sup>;
+- for GCC residents, a copy of the GCC residence permit, showing the profession <sup>[37](#o37), [N214](#n214)</sup>;
 - a confirmed travel ticket <sup>[37](#o37)</sup>;
 - a hotel reservation <sup>[37](#o37)</sup>;
 - a recent face photo (rules in Family visit visa, [Step 2: The family in Bangladesh sends the papers](#step-2-the-family-in-bangladesh-sends-the-papers)) <sup>[37](#o37)</sup>.
 
 1. <a id="tourist-visa-item-1"></a>**Register on kuwaitvisa.moi.gov.kw** and activate the account by email <sup>[37](#o37)</sup>.
 2. <a id="tourist-visa-item-2"></a>**Choose "Tourist", select your nationality and say which visa or residence permit you hold;** if the portal says you are not eligible, you cannot apply online <sup>[37](#o37), [15](#o15)</sup>.
-3. <a id="tourist-visa-item-3"></a>**Upload the documents, pay the fee and buy the health insurance** (see [Cost and time](#cost-and-time-1)) <sup>[37](#o37), [N85](#n85), [N208](#n208)</sup>.
+3. <a id="tourist-visa-item-3"></a>**Upload the documents, pay the fee and buy the health insurance** (see [Cost and time](#cost-and-time-1)) <sup>[37](#o37), [N89](#n89), [N212](#n212)</sup>.
 4. <a id="tourist-visa-item-4"></a>**Wait** 1 to 2 working days <sup>[37](#o37)</sup>.
 
-Hotels must register foreign guests with MOI within 24 hours <sup>[N85](#n85)</sup>.
+Hotels must register foreign guests with MOI within 24 hours <sup>[N89](#n89)</sup>.
 
 <a id="business-visit-visa"></a>
 
@@ -1888,16 +1897,16 @@ A Kuwaiti company applies on Kuwait Visa for a foreign business visitor, with pr
 
 ### 7.5 Government and private visits
 
-- **Government visit:** a Kuwaiti ministry or public body requests it; the stay is up to 90 days, single entry <sup>[74](#o74), [N84](#n84)</sup>. There are no fixed requirements; the inviting body decides <sup>[N212](#n212)</sup>. It is the only visit visa that can become a work residence (see [Changing visa type](#changing-visa-type)) <sup>[N85](#n85)</sup>.
-- **Private visit:** requested by a citizen or resident, for up to three months <sup>[N84](#n84)</sup>.
+- **Government visit:** a Kuwaiti ministry or public body requests it; the stay is up to 90 days, single entry <sup>[74](#o74), [N88](#n88)</sup>. There are no fixed requirements; the inviting body decides <sup>[N216](#n216)</sup>. It is the only visit visa that can become a work residence (see [Changing visa type](#changing-visa-type)) <sup>[N89](#n89)</sup>.
+- **Private visit:** requested by a citizen or resident, for up to three months <sup>[N88](#n88)</sup>.
 
 <a id="scams-3"></a>
 
 ### 7.6 Scams
 
-**A visit visa sold as a job visa.** No visit visa allows work, and a family or tourist visit visa can never be converted into a private-sector work visa inside Kuwait <sup>[74](#o74), [N86](#n86), [N213](#n213)</sup>. A visitor caught working is deported with the sponsor, and both go on the ban list <sup>[N206](#n206)</sup>.
+**A visit visa sold as a job visa.** No visit visa allows work, and a family or tourist visit visa can never be converted into a private-sector work visa inside Kuwait <sup>[74](#o74), [N90](#n90), [N217](#n217)</sup>. A visitor caught working is deported with the sponsor, and both go on the ban list <sup>[N210](#n210)</sup>.
 
-**Paying a broker to "process" an online visa.** Visit visas are applied for only on the official Kuwait Visa website or app, by the relative or company in Kuwait <sup>[37](#o37), [14](#o14), [74](#o74)</sup>. The fee is KD 10 a month plus insurance (see [Cost and time](#cost-and-time-1)) <sup>[N85](#n85), [N208](#n208)</sup>. The Bangladesh ambassador has warned against forged Kuwaiti visas <sup>[N26](#n26)</sup>.
+**Paying a broker to "process" an online visa.** Visit visas are applied for only on the official Kuwait Visa website or app, by the relative or company in Kuwait <sup>[37](#o37), [14](#o14), [74](#o74)</sup>. The fee is KD 10 a month plus insurance (see [Cost and time](#cost-and-time-1)) <sup>[N89](#n89), [N212](#n212)</sup>. The Bangladesh ambassador has warned against forged Kuwaiti visas <sup>[N26](#n26)</sup>.
 
 > **Need to know**
 > - Can someone in Bangladesh check that a Kuwait visit visa issued to them is genuine without the sponsor's login, for example by visa number on an MOI page or by phone?
@@ -1911,9 +1920,9 @@ A Kuwaiti company applies on Kuwait Visa for a foreign business visitor, with pr
 
 ### 8.1 Transit
 
-- **Transit visa:** for travellers passing through Kuwait who hold a visa for their destination; the stay is up to seven days, and it costs KD 10 <sup>[N84](#n84), [37](#o37), [N85](#n85)</sup>.
-- **Emergency entry visa:** issued at a port of entry in an emergency; the holder must leave within seven days <sup>[N84](#n84)</sup>.
-- **Overland transit from Iraq or Iran (Abdali border):** a seven-day transit visa approved in June 2025 for Gulf citizens, GCC residents, Europeans and diplomats <sup>[N214](#n214)</sup>.
+- **Transit visa:** for travellers passing through Kuwait who hold a visa for their destination; the stay is up to seven days, and it costs KD 10 <sup>[N88](#n88), [37](#o37), [N89](#n89)</sup>.
+- **Emergency entry visa:** issued at a port of entry in an emergency; the holder must leave within seven days <sup>[N88](#n88)</sup>.
+- **Overland transit from Iraq or Iran (Abdali border):** a seven-day transit visa approved in June 2025 for Gulf citizens, GCC residents, Europeans and diplomats <sup>[N218](#n218)</sup>.
 
 > **Need to know**
 > - Can a Bangladeshi passenger connecting at Kuwait International Airport (for example Kuwait Airways Dhaka-Kuwait-Europe) stay airside without a visa, and for how many hours?
@@ -1923,7 +1932,7 @@ A Kuwaiti company applies on Kuwait Visa for a foreign business visitor, with pr
 
 ### 8.2 Medical treatment
 
-A medical treatment visa is issued on a certificate from Kuwait's Ministry of Health, or from a private hospital with the Ministry of Health's certification, proving the patient has been accepted for treatment; the stay is up to three months <sup>[N84](#n84)</sup>. The fee is KD 10 a month, as for other visit visas <sup>[N85](#n85)</sup>.
+A medical treatment visa is issued on a certificate from Kuwait's Ministry of Health, or from a private hospital with the Ministry of Health's certification, proving the patient has been accepted for treatment; the stay is up to three months <sup>[N88](#n88)</sup>. The fee is KD 10 a month, as for other visit visas <sup>[N89](#n89)</sup>.
 
 > **Need to know**
 > - Who applies for a medical treatment visa (hospital, relative in Kuwait or the patient), on which platform, and do any Kuwaiti hospitals accept Bangladeshi patients from abroad?
@@ -1932,16 +1941,16 @@ A medical treatment visa is issued on a certificate from Kuwait's Ministry of He
 
 ## 9 Student visa
 
-A study entry visa is requested by a Kuwaiti government educational body or a private university, stating that the student has been admitted <sup>[N84](#n84), [37](#o37)</sup>. After arrival the student has two months to get residence, which is granted on the institution's certified admission certificate and renewed with a certificate that the student is still studying <sup>[N84](#n84)</sup>.
+A study entry visa is requested by a Kuwaiti government educational body or a private university, stating that the student has been admitted <sup>[N88](#n88), [37](#o37)</sup>. After arrival the student has two months to get residence, which is granted on the institution's certified admission certificate and renewed with a certificate that the student is still studying <sup>[N88](#n88)</sup>.
 
-- **Residence fee:** KD 20 <sup>[N84](#n84)</sup>.
-- **Government health insurance:** KD 100 a year <sup>[N208](#n208)</sup>.
+- **Residence fee:** KD 20 <sup>[N88](#n88)</sup>.
+- **Government health insurance:** KD 100 a year <sup>[N212](#n212)</sup>.
 - **Police certificate:** a home-country criminal record certificate under 90 days old, given to the Kuwaiti embassy <sup>[37](#o37)</sup>.
-- **Kuwait University:** in January 2024 it charged international students KD 100 per credit unit and a KD 10 application fee, and planned to admit at least 300 of them, in seats Kuwaiti students did not take <sup>[N215 (2024)](#n215)</sup>.
+- **Kuwait University:** in January 2024 it charged international students KD 100 per credit unit and a KD 10 application fee, and planned to admit at least 300 of them, in seats Kuwaiti students did not take <sup>[N219 (2024)](#n219)</sup>.
 - **Scholarship:** Kuwait University's Graduate Study Excellence Scholarship for Master's and PhD students has been open to international applicants, with air tickets, housing, government health insurance and help with the entry visa <sup>[101 (2015)](#o101)</sup>.
-- **Family:** a student cannot sponsor children on a family visa <sup>[N164](#n164)</sup>.
+- **Family:** a student cannot sponsor children on a family visa <sup>[N168](#n168)</sup>.
 
-Changing a study residence to another purpose follows rules set by the Director General of Residence Affairs <sup>[N84](#n84)</sup>.
+Changing a study residence to another purpose follows rules set by the Director General of Residence Affairs <sup>[N88](#n88)</sup>.
 
 > **Need to know**
 > - Can a student on Article 23 residence work part-time, and can he bring a wife on a dependant visa?
@@ -1988,17 +1997,17 @@ A foreigner who proves he owns property in Kuwait can get residence for up to 10
 
 ## 11 Changing visa type
 
-A residence can be changed from one type or purpose to another under the General Administration of Residence Affairs' rules <sup>[N84](#n84)</sup>. Since 2 August 2026, converting a visit visa into a residence costs KD 150 (Interior Ministry Decision No. 1091 of 2026); domestic workers are exempt <sup>[N216](#n216), [94](#o94)</sup>.
+A residence can be changed from one type or purpose to another under the General Administration of Residence Affairs' rules <sup>[N88](#n88)</sup>. Since 2 August 2026, converting a visit visa into a residence costs KD 150 (Interior Ministry Decision No. 1091 of 2026); domestic workers are exempt <sup>[N220](#n220), [94](#o94)</sup>.
 
-A visit visa can become a residence in five cases only <sup>[N85](#n85)</sup>:
+A visit visa can become a residence in five cases only <sup>[N89](#n89)</sup>:
 
-1. <a id="changing-visa-type-item-1"></a>**Government visit visa to work residence:** for university graduates and technical specialists invited by a ministry or public body, with the Director General's approval <sup>[N85](#n85)</sup>.
-2. <a id="changing-visa-type-item-2"></a>**Domestic workers** <sup>[N85](#n85)</sup>.
-3. <a id="changing-visa-type-item-3"></a>**Family or tourist visit visa to dependant residence (joining a family sponsor):** for a wife, sons under 18 and daughters under 21, the sponsor must earn at least KD 800 a month and pay the conversion, health insurance and residence fees <sup>[N85](#n85), [N86](#n86)</sup>. A family visit visa can never become an Article 18 work permit <sup>[N86](#n86)</sup>.
-4. <a id="changing-visa-type-item-4"></a>**A worker who entered on a work entry visa, started the residence process, had to leave and came back within one month** <sup>[N85](#n85)</sup>.
-5. <a id="changing-visa-type-item-5"></a>**Other cases** the Director General of Residence Affairs accepts <sup>[N85](#n85)</sup>.
+1. <a id="changing-visa-type-item-1"></a>**Government visit visa to work residence:** for university graduates and technical specialists invited by a ministry or public body, with the Director General's approval <sup>[N89](#n89)</sup>.
+2. <a id="changing-visa-type-item-2"></a>**Domestic workers** <sup>[N89](#n89)</sup>.
+3. <a id="changing-visa-type-item-3"></a>**Family or tourist visit visa to dependant residence (joining a family sponsor):** for a wife, sons under 18 and daughters under 21, the sponsor must earn at least KD 800 a month and pay the conversion, health insurance and residence fees <sup>[N89](#n89), [N90](#n90)</sup>. A family visit visa can never become an Article 18 work permit <sup>[N90](#n90)</sup>.
+4. <a id="changing-visa-type-item-4"></a>**A worker who entered on a work entry visa, started the residence process, had to leave and came back within one month** <sup>[N89](#n89)</sup>.
+5. <a id="changing-visa-type-item-5"></a>**Other cases** the Director General of Residence Affairs accepts <sup>[N89](#n89)</sup>.
 
-Each case is judged individually and needs the Director General's approval <sup>[N86](#n86)</sup>. In August 2026 hundreds of applications were rejected because applicants did not meet the conditions <sup>[N86](#n86)</sup>. A dependant on a family visa can be allowed to move to another residence without the sponsor's consent <sup>[83](#o83)</sup>. For a wife moving from her own work visa to her husband's family visa, see [Moving your wife from a work visa to a family visa](#moving-your-wife-from-a-work-visa-to-a-family-visa). For moving from a domestic worker visa (Article 20) to a private-sector work visa (Article 18), see [Changing employer or leaving](#changing-employer-or-leaving).
+Each case is judged individually and needs the Director General's approval <sup>[N90](#n90)</sup>. In August 2026 hundreds of applications were rejected because applicants did not meet the conditions <sup>[N90](#n90)</sup>. A dependant on a family visa can be allowed to move to another residence without the sponsor's consent <sup>[83](#o83)</sup>. For a wife moving from her own work visa to her husband's family visa, see [Moving your wife from a work visa to a family visa](#moving-your-wife-from-a-work-visa-to-a-family-visa). For moving from a domestic worker visa (Article 20) to a private-sector work visa (Article 18), see [Changing employer or leaving](#changing-employer-or-leaving).
 
 > **Need to know**
 > - Where is a visit-to-residence conversion filed (Sahel, a residence affairs office, a typing centre), with which papers, and how long does it take?
@@ -2008,7 +2017,7 @@ Each case is judged individually and needs the Director General's approval <sup>
 
 ## 12 Asylum
 
-Kuwait gives no asylum: it is not a party to the 1951 Refugee Convention or its 1967 Protocol, and its law has no asylum or refugee status <sup>[N217](#n217), [N218](#n218)</sup>. A person asking for protection is treated under the ordinary residence law, with no special status <sup>[N217](#n217)</sup>. Only UNHCR (the UN refugee agency) decides refugee claims, under its own mandate; the government generally cooperates with it <sup>[N217](#n217), [N218](#n218)</sup>. UNHCR counts 386 refugees and 611 asylum seekers in Kuwait, mainly from Iraq, Syria and Yemen <sup>[N217](#n217)</sup>. A foreigner under a deportation order can be held for 30 days at a time, renewable, and in 2025 all deportees were fingerprinted at the airport and blacklisted, banning them from Kuwait for life <sup>[80 (2024)](#o80), [N64](#n64)</sup>.
+Kuwait gives no asylum: it is not a party to the 1951 Refugee Convention or its 1967 Protocol, and its law has no asylum or refugee status <sup>[N221](#n221), [N222](#n222)</sup>. A person asking for protection is treated under the ordinary residence law, with no special status <sup>[N221](#n221)</sup>. Only UNHCR (the UN refugee agency) decides refugee claims, under its own mandate; the government generally cooperates with it <sup>[N221](#n221), [N222](#n222)</sup>. UNHCR counts 386 refugees and 611 asylum seekers in Kuwait, mainly from Iraq, Syria and Yemen <sup>[N221](#n221)</sup>. A foreigner under a deportation order can be held for 30 days at a time, renewable, and in 2025 all deportees were fingerprinted at the airport and blacklisted, banning them from Kuwait for life <sup>[80 (2024)](#o80), [N68](#n68)</sup>.
 
 > **Need to know**
 > - Where is UNHCR's office in Kuwait, and does it register new claims from non-Arab nationals?
@@ -2017,16 +2026,16 @@ Kuwait gives no asylum: it is not a party to the 1951 Refugee Convention or its 
 
 ## 13 Having a child in Kuwait
 
-A baby born in Kuwait needs four things, in this order: a Kuwaiti birth certificate, a Bangladeshi birth registration, a Bangladeshi e-passport from the Embassy in Kuwait, and Kuwaiti residence within four months of birth <sup>[N164](#n164), [102](#o102), [103](#o103), [83](#o83)</sup>. The Director General of Residency Affairs may waive the minimum salary rule for a baby born in Kuwait <sup>[83](#o83), [N164](#n164)</sup>. The baby pays no health insurance fee for its first four months, until it gets a passport or leaves Kuwait <sup>[N202](#n202)</sup>.
+A baby born in Kuwait needs four things, in this order: a Kuwaiti birth certificate, a Bangladeshi birth registration, a Bangladeshi e-passport from the Embassy in Kuwait, and Kuwaiti residence within four months of birth <sup>[N168](#n168), [102](#o102), [103](#o103), [83](#o83)</sup>. The Director General of Residency Affairs may waive the minimum salary rule for a baby born in Kuwait <sup>[83](#o83), [N168](#n168)</sup>. The baby pays no health insurance fee for its first four months, until it gets a passport or leaves Kuwait <sup>[N206](#n206)</sup>.
 
 <a id="step-1-get-the-kuwaiti-birth-certificate"></a>
 
 ### 13.1 Step 1: Get the Kuwaiti birth certificate
 
-You'll need: the marriage certificate, attested and translated into Arabic (see [Step 2: Attest the marriage and birth certificates in Bangladesh](#step-2-attest-the-marriage-and-birth-certificates-in-bangladesh)) <sup>[N164](#n164)</sup>.
+You'll need: the marriage certificate, attested and translated into Arabic (see [Step 2: Attest the marriage and birth certificates in Bangladesh](#step-2-attest-the-marriage-and-birth-certificates-in-bangladesh)) <sup>[N168](#n168)</sup>.
 
-1. <a id="step-1-get-the-kuwaiti-birth-certificate-item-1"></a>**Register the birth at the Ministry of Health** and get the birth certificate <sup>[N164](#n164)</sup>.
-2. <a id="step-1-get-the-kuwaiti-birth-certificate-item-2"></a>**Have it attested by Kuwait's Ministry of Foreign Affairs** <sup>[N164](#n164), [97](#o97)</sup>.
+1. <a id="step-1-get-the-kuwaiti-birth-certificate-item-1"></a>**Register the birth at the Ministry of Health** and get the birth certificate <sup>[N168](#n168)</sup>.
+2. <a id="step-1-get-the-kuwaiti-birth-certificate-item-2"></a>**Have it attested by Kuwait's Ministry of Foreign Affairs** <sup>[N168](#n168), [97](#o97)</sup>.
 
 > **Need to know**
 > - Which Ministry of Health office registers births of non-Kuwaitis (the hospital's births office or the governorate's births and deaths department), what does the certificate cost, and what is the deadline?
@@ -2062,8 +2071,8 @@ Fees for a 48-page passport <sup>[103](#o103)</sup>:
 ### 13.4 Step 4: Get the baby's Kuwaiti residence and Civil ID
 
 1. <a id="step-4-get-the-babys-kuwaiti-residence-and-civil-id-item-1"></a>**Within four months of birth, go to the General Department of Residency Affairs** with the baby's passport for residence; otherwise the baby is given a notice to leave Kuwait <sup>[83](#o83)</sup>.
-2. <a id="step-4-get-the-babys-kuwaiti-residence-and-civil-id-item-2"></a>**Bring** both parents' passports and Civil IDs, the attested marriage certificate, health insurance for the baby and the residence forms <sup>[N164](#n164)</sup>.
-3. <a id="step-4-get-the-babys-kuwaiti-residence-and-civil-id-item-3"></a>**Register the baby with PACI** for its Civil ID; the deadline is 120 days from birth <sup>[N164](#n164), [N219](#n219)</sup>.
+2. <a id="step-4-get-the-babys-kuwaiti-residence-and-civil-id-item-2"></a>**Bring** both parents' passports and Civil IDs, the attested marriage certificate, health insurance for the baby and the residence forms <sup>[N168](#n168)</sup>.
+3. <a id="step-4-get-the-babys-kuwaiti-residence-and-civil-id-item-3"></a>**Register the baby with PACI** for its Civil ID; the deadline is 120 days from birth <sup>[N168](#n168), [N223](#n223)</sup>.
 
 > **Need to know**
 > - What fine applies if the baby's residence is not applied for within four months?
@@ -2074,39 +2083,39 @@ Fees for a 48-page passport <sup>[103](#o103)</sup>:
 
 ## 14 Sending money home
 
-**Send through a bank or an exchange company licensed by the Central Bank of Kuwait (CBK), never hundi** <sup>[105](#o105)</sup>. Hundi (hawala: money passed outside the banking system through private agents) is a crime in Kuwait under anti-money-laundering Law 106 of 2013, and is illegal in Bangladesh too <sup>[N220](#n220), [N221 (2024)](#n221)</sup>. Hundi brokers in Bangladesh pay out through bKash and Nagad (mobile-money wallets) <sup>[N221 (2024)](#n221)</sup>. Bangladesh's Financial Intelligence Unit (BFIU) had frozen or suspended about 55,000 mobile-money accounts linked to digital hundi and online gambling by June 2026, and decided in August 2026 to freeze about 14,000 more <sup>[N222](#n222)</sup>. Money sent legally earns the family Bangladesh's 2.5% cash incentive, kept in the FY2026-27 budget, and sometimes a further 2.5% from the bank; hundi gets neither <sup>[106](#o106), [N223](#n223)</sup>.
+**Send through a bank or an exchange company licensed by the Central Bank of Kuwait (CBK), never hundi** <sup>[105](#o105)</sup>. Hundi (hawala: money passed outside the banking system through private agents) is a crime in Kuwait under anti-money-laundering Law 106 of 2013, and is illegal in Bangladesh too <sup>[N224](#n224), [N225 (2024)](#n225)</sup>. Hundi brokers in Bangladesh pay out through bKash and Nagad (mobile-money wallets) <sup>[N225 (2024)](#n225)</sup>. Bangladesh's Financial Intelligence Unit (BFIU) had frozen or suspended about 55,000 mobile-money accounts linked to digital hundi and online gambling by June 2026, and decided in August 2026 to freeze about 14,000 more <sup>[N226](#n226)</sup>. Money sent legally earns the family Bangladesh's 2.5% cash incentive, kept in the FY2026-27 budget, and sometimes a further 2.5% from the bank; hundi gets neither <sup>[106](#o106), [N227](#n227)</sup>.
 
 <a id="your-salary-and-bank-account"></a>
 
 ### 14.1 Your salary and bank account
 
-Under Article 57 of the Private Sector Labour Law (Law 6/2010), an employer with five or more workers must pay wages into each worker's bank account and send proof to PAM (the Public Authority for Manpower, Kuwait's labour authority) <sup>[N110](#n110)</sup>. PAM checks salary transfers every month; a company that pays late can have its PAM file suspended, which stops it hiring until it pays or enters the legal reason for any unpaid salary in PAM's Ashal system (its online portal for employers), and the suspension lifts automatically once it pays <sup>[N110](#n110), [N224](#n224)</sup>. A suspended file does not stop existing workers renewing their permits or transferring to another employer <sup>[N224](#n224)</sup>. Since 28 September 2026 the CBK's Kuwait Wage Payment System (KWPS) carries private-sector wage transfers through local banks, and PAM uses it to watch employers in real time and catch unpaid wages early <sup>[107](#o107)</sup>.
+Under Article 57 of the Private Sector Labour Law (Law 6/2010), an employer with five or more workers must pay wages into each worker's bank account and send proof to PAM (the Public Authority for Manpower, Kuwait's labour authority) <sup>[N114](#n114)</sup>. PAM checks salary transfers every month; a company that pays late can have its PAM file suspended, which stops it hiring until it pays or enters the legal reason for any unpaid salary in PAM's Ashal system (its online portal for employers), and the suspension lifts automatically once it pays <sup>[N114](#n114), [N228](#n228)</sup>. A suspended file does not stop existing workers renewing their permits or transferring to another employer <sup>[N228](#n228)</sup>. Since 28 September 2026 the CBK's Kuwait Wage Payment System (KWPS) carries private-sector wage transfers through local banks, and PAM uses it to watch employers in real time and catch unpaid wages early <sup>[107](#o107)</sup>.
 
-Since January 2025 the CBK has told banks to open accounts for every customer, including low-paid, craft and domestic workers, and not to refuse anyone for a low salary; banks must open these "worker accounts" on request but do not advertise them (Work visa: private-sector worker (Article 18), [Step 7: After arrival](#step-7-after-arrival)) <sup>[N225](#n225)</sup>.
+Since January 2025 the CBK has told banks to open accounts for every customer, including low-paid, craft and domestic workers, and not to refuse anyone for a low salary; banks must open these "worker accounts" on request but do not advertise them (Work visa: private-sector worker (Article 18), [Step 7: After arrival](#step-7-after-arrival)) <sup>[N229](#n229)</sup>.
 
 > **Need to know**
 > - Which Kuwaiti banks open salary accounts for Article 18 workers earning KD 75-120 in 2026, with what minimum balance and monthly fee?
 > - What does a worker do when the employer pays the salary into the bank and asks for part of it back in cash, and how common is it?
-> - Besides the notice about a cut, can a worker see each month's transfer in Sahel? <sup>[N120](#n120)</sup> His work permit shows only the agreed salary (see [Your residence permit, item 5: See what salary PAM has on your work permit (izn amal, إذن عمل)](#your-residence-permit-item-5)) <sup>[N90](#n90), [1:10](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=70s)</sup>.
+> - Besides the notice about a cut, can a worker see each month's transfer in Sahel? <sup>[N124](#n124)</sup> His work permit shows only the agreed salary (see [Your residence permit, item 5: See what salary PAM has on your work permit (izn amal, إذن عمل)](#your-residence-permit-item-5)) <sup>[N94](#n94), [1:10](https://www.youtube.com/watch?v=jAsb3E5rFMU&t=70s)</sup>.
 
 <a id="step-by-step-sending-through-an-exchange-company"></a>
 
 ### 14.2 Step by step: sending through an exchange company
 
 You'll need:
-- to send online, the Kuwait Mobile ID app <sup>[N226](#n226)</sup>;
-- for a bKash wallet, the receiver's bKash number and full name exactly as registered <sup>[N223](#n223)</sup>.
+- to send online, the Kuwait Mobile ID app <sup>[N230](#n230)</sup>;
+- for a bKash wallet, the receiver's bKash number and full name exactly as registered <sup>[N227](#n227)</sup>.
 
-1. <a id="step-by-step-sending-through-an-exchange-company-item-1"></a>**Check the company is licensed.** Open cbk.gov.kw, go to Supervision, Regulated Entities, Exchange Companies, and press "Show All": the CBK lists 31 licensed exchange companies with their addresses and phone numbers, and a shop or person not on the list is not licensed <sup>[105](#o105), [N227](#n227)</sup>. In 2025 the CBK cleared unlicensed "exchange brokers" out of the market, and on 25 October 2026 it announced penalties on several licensed exchange companies <sup>[N227](#n227), [108](#o108)</sup>.
-2. <a id="step-by-step-sending-through-an-exchange-company-item-2"></a>**Choose the company.** bKash's partners in Kuwait are Al Mulla, Al Muzaini Exchange, Aman Exchange, ARY Exchange, Joyalukkas, Kuwait Bahrain International Exchange, Trans-Fast, Western Union and MoneyGram <sup>[N223](#n223)</sup>. In the World Bank's July-August 2025 survey, sending about KD 65 (about Tk 26,200) cost a fee of KD 0.90 at Lulu Money and KD 1.25 (about Tk 500) at Al Mulla, Aman, Al Muzaini, Bahrain Exchange Company, Western Union and MoneyGram, plus the gap between the market rate and the company's rate; most transfers arrived in 2 days, Western Union's in under an hour <sup>[N228](#n228), [1](#o1)</sup>. The cheapest was Al Mulla online to a bank account, 5.96% in all <sup>[N228](#n228)</sup>.
+1. <a id="step-by-step-sending-through-an-exchange-company-item-1"></a>**Check the company is licensed.** Open cbk.gov.kw, go to Supervision, Regulated Entities, Exchange Companies, and press "Show All": the CBK lists 31 licensed exchange companies with their addresses and phone numbers, and a shop or person not on the list is not licensed <sup>[105](#o105), [N231](#n231)</sup>. In 2025 the CBK cleared unlicensed "exchange brokers" out of the market, and on 25 October 2026 it announced penalties on several licensed exchange companies <sup>[N231](#n231), [108](#o108)</sup>.
+2. <a id="step-by-step-sending-through-an-exchange-company-item-2"></a>**Choose the company.** bKash's partners in Kuwait are Al Mulla, Al Muzaini Exchange, Aman Exchange, ARY Exchange, Joyalukkas, Kuwait Bahrain International Exchange, Trans-Fast, Western Union and MoneyGram <sup>[N227](#n227)</sup>. In the World Bank's July-August 2025 survey, sending about KD 65 (about Tk 26,200) cost a fee of KD 0.90 at Lulu Money and KD 1.25 (about Tk 500) at Al Mulla, Aman, Al Muzaini, Bahrain Exchange Company, Western Union and MoneyGram, plus the gap between the market rate and the company's rate; most transfers arrived in 2 days, Western Union's in under an hour <sup>[N232](#n232), [1](#o1)</sup>. The cheapest was Al Mulla online to a bank account, 5.96% in all <sup>[N232](#n232)</sup>.
 3. <a id="step-by-step-sending-through-an-exchange-company-item-3"></a>**Send larger amounts less often.** Sending up to USD 200 from Kuwait cost 3.91% on average in April-June 2026, against 1.51% across all amounts <sup>[34](#o34)</sup>.
-4. <a id="step-by-step-sending-through-an-exchange-company-item-4"></a>**Send.** At the branch, give the bKash number and registered name (or the bank details) and hand over the cash; bKash accepts up to Tk 2.5 lakh (about KD 620) per transfer, any number of times <sup>[N223](#n223), [1](#o1)</sup>. Most customers now send through the licensed companies' own apps, which since April 2026 check identity through Kuwait Mobile ID <sup>[N227](#n227), [N226](#n226)</sup>. Branches are most crowded at the start of each month, when salaries are paid <sup>[N227](#n227)</sup>.
-5. <a id="step-by-step-sending-through-an-exchange-company-item-5"></a>**The family collects.** bKash remittance can be cashed out for Tk 7 per thousand at BRAC Bank, City Bank and Q-Cash ATMs, and the 2.5% government incentive is added on receipt <sup>[N223](#n223)</sup>.
+4. <a id="step-by-step-sending-through-an-exchange-company-item-4"></a>**Send.** At the branch, give the bKash number and registered name (or the bank details) and hand over the cash; bKash accepts up to Tk 2.5 lakh (about KD 620) per transfer, any number of times <sup>[N227](#n227), [1](#o1)</sup>. Most customers now send through the licensed companies' own apps, which since April 2026 check identity through Kuwait Mobile ID <sup>[N231](#n231), [N230](#n230)</sup>. Branches are most crowded at the start of each month, when salaries are paid <sup>[N231](#n231)</sup>.
+5. <a id="step-by-step-sending-through-an-exchange-company-item-5"></a>**The family collects.** bKash remittance can be cashed out for Tk 7 per thousand at BRAC Bank, City Bank and Q-Cash ATMs, and the 2.5% government incentive is added on receipt <sup>[N227](#n227)</sup>.
 
 **If it fails, complain in this order:**
 1. The exchange company or bank: ask for its complaint form at the branch; a bank must answer in writing within 5 working days, other CBK-regulated companies within 15 <sup>[109](#o109)</sup>.
 2. The CBK: appeal with the company's reply and your papers on the Consumers Protection Portal, services.cbk.gov.kw/apps/r/ebsprod/cbkcpp/home; enquiries 1864444 <sup>[109](#o109)</sup>.
-3. bKash, for a wallet transfer: 16247 in Bangladesh, +88-02-55663001 from abroad, support@bkash.com <sup>[N223](#n223)</sup>.
+3. bKash, for a wallet transfer: 16247 in Bangladesh, +88-02-55663001 from abroad, support@bkash.com <sup>[N227](#n227)</sup>.
 
 > **Need to know**
 > - What ID does a Kuwait exchange company ask for at the counter (Civil ID only, or passport too)?
@@ -2123,7 +2132,7 @@ The Wage Earner Development Bond is a 5-year government bond for workers abroad,
 
 ## 15 Undocumented workers and amnesties
 
-A worker becomes undocumented ("illegal", অবৈধ) when he falls out of legal residence (iqama, আকামা) status, for example when his iqama is cancelled after an absconding case or he leaves his sponsor to work elsewhere without a transfer <sup>[N23](#n23), [N24](#n24)</sup>. No amnesty is open: the last ran from mid-March to 30 June 2024, and since 5 January 2025 a violator who missed it can only go home, with no re-entry <sup>[N66 (2024)](#n66), [N67](#n67)</sup>. Workers caught in raids go to the Deportation Department, are fingerprinted and blacklisted for life (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N64](#n64), [N229](#n229)</sup>.
+A worker becomes undocumented ("illegal", অবৈধ) when he falls out of legal residence (iqama, আকামা) status, for example when his iqama is cancelled after an absconding case or he leaves his sponsor to work elsewhere without a transfer <sup>[N23](#n23), [N24](#n24)</sup>. No amnesty is open: the last ran from mid-March to 30 June 2024, and since 5 January 2025 a violator who missed it can only go home, with no re-entry <sup>[N70 (2024)](#n70), [N71](#n71)</sup>. Workers caught in raids go to the Deportation Department, are fingerprinted and blacklisted for life (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N68](#n68), [N233](#n233)</sup>.
 
 > **Need to know**
 > - Has MOI announced or hinted at any new grace period (مهلة) for residence violators in 2026?
@@ -2136,26 +2145,26 @@ A worker becomes undocumented ("illegal", অবৈধ) when he falls out of leg
 - **You leave your sponsor and work elsewhere.** Workers who change jobs without transferring sponsorship fall out of legal status, and anyone caught working anywhere other than the workplace on his iqama is jailed and deported <sup>[N24](#n24), [N23](#n23)</sup>.
 - **The company was fake or has closed.** In "visa trading" (ভিসা বাণিজ্য, the sale of work visas by companies with no real jobs), workers pay for a visa, find no job and are left without status <sup>[N24](#n24)</sup>. In July 2025 a Kuwaiti who signed for 29 companies confessed to selling residence permits to 56 workers for KD 350 to 1,200 each without giving them work <sup>[N49](#n49)</sup>. In 2025 prosecutors charged a company owner and PAM officials over 382 workers recruited under 28 non-existent companies at KD 800 to 1,000 each, with PAM staff allegedly taking KD 200 to 250 a worker in bribes <sup>[N50](#n50)</sup>.
 - **The employer won't renew or transfer you without money.** Former employers illegally charge workers to transfer their residence, and paying anyone for iqama renewal, leave or transfer is illegal <sup>[N24](#n24), [N23](#n23)</sup>.
-- **You protest instead of complaining.** Strikes, staying off work over unpaid wages and mass protests by foreigners are banned; the Bangladesh Embassy tells workers to complain to PAM or its Domestic Labour Department instead (see [If you aren't paid](#if-you-arent-paid)) <sup>[N23](#n23), [N230](#n230)</sup>.
-- **You missed biometric fingerprinting** (see [The biometric fingerprint deadline](#the-biometric-fingerprint-deadline)) <sup>[N231](#n231)</sup>.
+- **You protest instead of complaining.** Strikes, staying off work over unpaid wages and mass protests by foreigners are banned; the Bangladesh Embassy tells workers to complain to PAM or its Domestic Labour Department instead (see [If you aren't paid](#if-you-arent-paid)) <sup>[N23](#n23), [N234](#n234)</sup>.
+- **You missed biometric fingerprinting** (see [The biometric fingerprint deadline](#the-biometric-fingerprint-deadline)) <sup>[N235](#n235)</sup>.
 
 <a id="is-there-an-amnesty-now"></a>
 
 ### 15.2 Is there an amnesty now?
 
-No: the last amnesty (সাধারণ ক্ষমা, "grace period") ran from 14 March to 30 June 2024 <sup>[N66 (2024)](#n66)</sup>. Kuwait's residence law, Decree-Law 114/2024, has applied to violators since 5 January 2025, and its settlements do not cover people who stayed illegal through the 2024 amnesty: they can only leave, with no re-entry <sup>[N67](#n67), [N22 (2024)](#n22)</sup>. Fines under the new law are under What can get you jailed or deported <sup>[N67](#n67)</sup>.
+No: the last amnesty (সাধারণ ক্ষমা, "grace period") ran from 14 March to 30 June 2024 <sup>[N70 (2024)](#n70)</sup>. Kuwait's residence law, Decree-Law 114/2024, has applied to violators since 5 January 2025, and its settlements do not cover people who stayed illegal through the 2024 amnesty: they can only leave, with no re-entry <sup>[N71](#n71), [N22 (2024)](#n22)</sup>. Fines under the new law are under What can get you jailed or deported <sup>[N71](#n71)</sup>.
 
 <a id="the-2024-amnesty"></a>
 
 #### 15.2.1 The 2024 amnesty
 
-It was announced on 14 March 2024 for 17 March to 17 June, then extended to 30 June, with two choices <sup>[N232 (2024)](#n232), [N66 (2024)](#n66)</sup>:
-- **Leave free.** Anyone could leave from any exit without paying fines and come back later on a new visa; with a valid passport you went straight to the airport, with no fine and no need to lift an absconding report <sup>[N232 (2024)](#n232), [N233 (2024)](#n233)</sup>.
-- **Become legal.** Pay the fine, KD 2 a day up to KD 600, and get a new residence, renewed with the sponsor present at residency affairs; an Article 18 (private-sector company) worker went first to PAM's labour department, then to residency affairs <sup>[N232 (2024)](#n232), [N233 (2024)](#n233)</sup>.
+It was announced on 14 March 2024 for 17 March to 17 June, then extended to 30 June, with two choices <sup>[N236 (2024)](#n236), [N70 (2024)](#n70)</sup>:
+- **Leave free.** Anyone could leave from any exit without paying fines and come back later on a new visa; with a valid passport you went straight to the airport, with no fine and no need to lift an absconding report <sup>[N236 (2024)](#n236), [N237 (2024)](#n237)</sup>.
+- **Become legal.** Pay the fine, KD 2 a day up to KD 600, and get a new residence, renewed with the sponsor present at residency affairs; an Article 18 (private-sector company) worker went first to PAM's labour department, then to residency affairs <sup>[N236 (2024)](#n236), [N237 (2024)](#n237)</sup>.
 
-**Without a passport:** you got an emergency travel document from your embassy, registered it at the Farwaniya or Mubarak Al-Kabeer residency affairs department between 3 pm and 8 pm, then left through any exit <sup>[N233 (2024)](#n233)</sup>.
+**Without a passport:** you got an emergency travel document from your embassy, registered it at the Farwaniya or Mubarak Al-Kabeer residency affairs department between 3 pm and 8 pm, then left through any exit <sup>[N237 (2024)](#n237)</sup>.
 
-**What happened:** more than 65,000 violators left or legalised <sup>[N66 (2024)](#n66)</sup>. About 4,650 caught after 30 June were deported at once and barred from returning, most of them arrested in Mahboula and Jleeb Al-Shuyoukh <sup>[N66 (2024)](#n66)</sup>. When a violator is arrested, MOI blocks his sponsor and tells the sponsor through Sahel (the government services app), and sponsors of violators cannot recruit from abroad <sup>[N66 (2024)](#n66), [N234 (2024)](#n234)</sup>.
+**What happened:** more than 65,000 violators left or legalised <sup>[N70 (2024)](#n70)</sup>. About 4,650 caught after 30 June were deported at once and barred from returning, most of them arrested in Mahboula and Jleeb Al-Shuyoukh <sup>[N70 (2024)](#n70)</sup>. When a violator is arrested, MOI blocks his sponsor and tells the sponsor through Sahel (the government services app), and sponsors of violators cannot recruit from abroad <sup>[N70 (2024)](#n70), [N238 (2024)](#n238)</sup>.
 
 > **Need to know**
 > - How many Bangladeshis used the 2024 amnesty (left or legalised), and did those who left free actually get new Kuwaiti visas afterwards?
@@ -2164,16 +2173,16 @@ It was announced on 14 March 2024 for 17 March to 17 June, then extended to 30 J
 
 #### 15.2.2 Earlier amnesties
 
-Kuwait held amnesties in 2018 (about 8,000 Bangladeshis used it), April 2020 and early 2021 <sup>[N235 (2020)](#n235), [N236 (2024)](#n236), [N232 (2024)](#n232)</sup>. In April 2020, of an estimated 25,000 undocumented Bangladeshis nearly 4,500 registered to go home; they waited more than two weeks in deportation camps, over 2,000 of them in Abdali, and said no one from the Embassy contacted them <sup>[N237](#n237), [N235 (2020)](#n235)</sup>.
+Kuwait held amnesties in 2018 (about 8,000 Bangladeshis used it), April 2020 and early 2021 <sup>[N239 (2020)](#n239), [N240 (2024)](#n240), [N236 (2024)](#n236)</sup>. In April 2020, of an estimated 25,000 undocumented Bangladeshis nearly 4,500 registered to go home; they waited more than two weeks in deportation camps, over 2,000 of them in Abdali, and said no one from the Embassy contacted them <sup>[N241](#n241), [N239 (2020)](#n239)</sup>.
 
 <a id="if-you-are-undocumented-now"></a>
 
 ### 15.3 If you are undocumented now
 
-1. <a id="if-you-are-undocumented-now-item-1"></a>**If you were reported absent,** contest the report with PAM's Labour Relations Department within 60 days of the Ashal app alert (see [If your employer reports you absent](#if-your-employer-reports-you-absent)) <sup>[N63](#n63)</sup>.
-2. <a id="if-you-are-undocumented-now-item-2"></a>**If your company was fake or closed,** complain to PAM: PAM has said a worker brought in by a closed or non-existent company may transfer his residence once a complaint and legal action are filed against the company (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[N238 (2022)](#n238)</sup>. In 2019 Kuwait let 10,000 workers of fake companies owned by six Kuwaitis pay fines and transfer <sup>[N239 (2019)](#n239)</sup>.
-3. <a id="if-you-are-undocumented-now-item-3"></a>**If you are a victim of abuse or trafficking,** go to the state shelter for men, opened in March 2025 for up to 300 workers: it takes workers whatever their status, including those with absconding charges; once you are admitted the employer cannot file an absconding report, and you can change employer or go home without the sponsor's approval <sup>[N24](#n24)</sup>. In August 2026, though, PAM sent 110 people from the expatriate workers' shelter to the Deportation Department <sup>[N240](#n240)</sup>.
-4. <a id="if-you-are-undocumented-now-item-4"></a>**Otherwise, leave** (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N67](#n67)</sup>.
+1. <a id="if-you-are-undocumented-now-item-1"></a>**If you were reported absent,** contest the report with PAM's Labour Relations Department within 60 days of the Ashal app alert (see [If your employer reports you absent](#if-your-employer-reports-you-absent)) <sup>[N67](#n67)</sup>.
+2. <a id="if-you-are-undocumented-now-item-2"></a>**If your company was fake or closed,** complain to PAM: PAM has said a worker brought in by a closed or non-existent company may transfer his residence once a complaint and legal action are filed against the company (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[N242 (2022)](#n242)</sup>. In 2019 Kuwait let 10,000 workers of fake companies owned by six Kuwaitis pay fines and transfer <sup>[N243 (2019)](#n243)</sup>.
+3. <a id="if-you-are-undocumented-now-item-3"></a>**If you are a victim of abuse or trafficking,** go to the state shelter for men, opened in March 2025 for up to 300 workers: it takes workers whatever their status, including those with absconding charges; once you are admitted the employer cannot file an absconding report, and you can change employer or go home without the sponsor's approval <sup>[N24](#n24)</sup>. In August 2026, though, PAM sent 110 people from the expatriate workers' shelter to the Deportation Department <sup>[N244](#n244)</sup>.
+4. <a id="if-you-are-undocumented-now-item-4"></a>**Otherwise, leave** (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N71](#n71)</sup>.
 
 > **Need to know**
 > - In 2026, does PAM still let a worker of a closed or fake company transfer without the old sponsor's consent, and what is the fee and form?
@@ -2184,17 +2193,17 @@ Kuwait held amnesties in 2018 (about 8,000 Bangladeshis used it), April 2020 and
 
 ### 15.4 Raids and crackdowns
 
-MOI runs raids, often with PAM, where workers live and work <sup>[N241](#n241), [N240](#n240)</sup>:
-- **Jleeb Al-Shuyoukh, July-August 2026:** authorities emptied dangerous buildings in Hasawiya and Abbasiya and moved residents to a government school used as a temporary shelter; people with valid papers were released after checks, and those without went to the deportation centre <sup>[N242](#n242)</sup>. By 1 August the campaign had arrested 1,253 people for security, residency and labour violations, and MOI says it will move to other areas <sup>[N240](#n240), [N243](#n243), [N242](#n242)</sup>.
-- **Shuwaikh Industrial Area, August 2026:** 48 arrested, 36 of them Article 18 workers <sup>[N241](#n241)</sup>. In all, Kuwait deported more than 26,000 foreign workers in 2024, most for residence violations such as absconding, and 39,487 foreigners in 2025 <sup>[N24](#n24), [N244](#n244)</sup>.
+MOI runs raids, often with PAM, where workers live and work <sup>[N245](#n245), [N244](#n244)</sup>:
+- **Jleeb Al-Shuyoukh, July-August 2026:** authorities emptied dangerous buildings in Hasawiya and Abbasiya and moved residents to a government school used as a temporary shelter; people with valid papers were released after checks, and those without went to the deportation centre <sup>[N246](#n246)</sup>. By 1 August the campaign had arrested 1,253 people for security, residency and labour violations, and MOI says it will move to other areas <sup>[N244](#n244), [N247](#n247), [N246](#n246)</sup>.
+- **Shuwaikh Industrial Area, August 2026:** 48 arrested, 36 of them Article 18 workers <sup>[N245](#n245)</sup>. In all, Kuwait deported more than 26,000 foreign workers in 2024, most for residence violations such as absconding, and 39,487 foreigners in 2025 <sup>[N24](#n24), [N248](#n248)</sup>.
 
-**What to carry:** the Embassy asks every Bangladeshi to keep residence papers up to date and carry the Civil ID (the residence ID card issued by PACI, the Public Authority for Civil Information) whenever outside <sup>[N242](#n242), [N1](#n1)</sup>.
+**What to carry:** the Embassy asks every Bangladeshi to keep residence papers up to date and carry the Civil ID (the residence ID card issued by PACI, the Public Authority for Civil Information) whenever outside <sup>[N246](#n246), [N1](#n1)</sup>.
 
 <a id="the-biometric-fingerprint-deadline"></a>
 
 ### 15.5 The biometric fingerprint deadline
 
-Every resident aged 18 or over had to give biometric fingerprints, foreigners by 31 December 2024 <sup>[N231](#n231), [N245 (2024)](#n245)</sup>. Fingerprints are taken at the airport, border posts and the General Department of Criminal Evidence's eight centres, open all week, by appointment booked in advance on the app <sup>[N245 (2024)](#n245), [N231](#n231)</sup>. Expatriates who missed it had their government and bank transactions suspended and cannot leave Kuwait until they do it; there is no fine <sup>[N231](#n231), [N246](#n246)</sup>.
+Every resident aged 18 or over had to give biometric fingerprints, foreigners by 31 December 2024 <sup>[N235](#n235), [N249 (2024)](#n249)</sup>. Fingerprints are taken at the airport, border posts and the General Department of Criminal Evidence's eight centres, open all week, by appointment booked in advance on the app <sup>[N249 (2024)](#n249), [N235](#n235)</sup>. Expatriates who missed it had their government and bank transactions suspended and cannot leave Kuwait until they do it; there is no fine <sup>[N235](#n235), [N250](#n250)</sup>.
 
 > **Need to know**
 > - Which app books the fingerprint appointment in 2026, and can a worker without a valid residence get one?
@@ -2213,14 +2222,14 @@ Under Decree-Law 114/2024 a worker who gets a residence permit for money faces u
 
 ## 16 Going home without valid papers
 
-Outside an amnesty, the route is arrest and deportation through MOI's Deportation Department, and you need a passport or a travel permit from the Bangladesh Embassy <sup>[N66 (2024)](#n66), [N67](#n67), [N233 (2024)](#n233)</sup>. Deportees are fingerprinted and banned for life (see [Can you come back](#can-you-come-back)) <sup>[N64](#n64)</sup>.
+Outside an amnesty, the route is arrest and deportation through MOI's Deportation Department, and you need a passport or a travel permit from the Bangladesh Embassy <sup>[N70 (2024)](#n70), [N71](#n71), [N237 (2024)](#n237)</sup>. Deportees are fingerprinted and banned for life (see [Can you come back](#can-you-come-back)) <sup>[N68](#n68)</sup>.
 
 <a id="step-1-get-a-passport-or-travel-permit"></a>
 
 ### 16.1 Step 1: Get a passport or travel permit
 
-1. <a id="step-1-get-a-passport-or-travel-permit-item-1"></a>**If your passport is valid,** go to [Step 2: Leave or surrender](#step-2-leave-or-surrender) <sup>[N233 (2024)](#n233)</sup>.
-2. <a id="step-1-get-a-passport-or-travel-permit-item-2"></a>**If it is expired, lost or held by the employer,** ask the Embassy for a travel permit (an "outpass", a one-way document home) (see [Help from the Bangladesh Embassy in Kuwait](#help-from-the-bangladesh-embassy-in-kuwait)) <sup>[N233 (2024)](#n233), [112](#o112)</sup>. If you are already detained, the prisons administration asks the Embassy through Kuwait's Foreign Ministry, and slow embassies are a main cause of delay <sup>[N229](#n229)</sup>.
+1. <a id="step-1-get-a-passport-or-travel-permit-item-1"></a>**If your passport is valid,** go to [Step 2: Leave or surrender](#step-2-leave-or-surrender) <sup>[N237 (2024)](#n237)</sup>.
+2. <a id="step-1-get-a-passport-or-travel-permit-item-2"></a>**If it is expired, lost or held by the employer,** ask the Embassy for a travel permit (an "outpass", a one-way document home) (see [Help from the Bangladesh Embassy in Kuwait](#help-from-the-bangladesh-embassy-in-kuwait)) <sup>[N237 (2024)](#n237), [112](#o112)</sup>. If you are already detained, the prisons administration asks the Embassy through Kuwait's Foreign Ministry, and slow embassies are a main cause of delay <sup>[N233](#n233)</sup>.
 
 > **Need to know**
 > - What does the Embassy charge for a travel permit, how long does it take, and does it issue one to a worker with an absconding case without a letter from MOI?
@@ -2229,8 +2238,8 @@ Outside an amnesty, the route is arrest and deportation through MOI's Deportatio
 
 ### 16.2 Step 2: Leave or surrender
 
-1. <a id="step-2-leave-or-surrender-item-1"></a>**Check for cases first.** A court or Public Prosecution travel ban keeps you in Kuwait until the case is over; debt travel bans and how to check them are under What can get you jailed or deported <sup>[N229](#n229)</sup>.
-2. <a id="step-2-leave-or-surrender-item-2"></a>**Know what happens when you are caught.** MOI lifts the security restrictions, requests a travel document if you have none, and sends you to the Deportation Department <sup>[N66 (2024)](#n66)</sup>.
+1. <a id="step-2-leave-or-surrender-item-1"></a>**Check for cases first.** A court or Public Prosecution travel ban keeps you in Kuwait until the case is over; debt travel bans and how to check them are under What can get you jailed or deported <sup>[N233](#n233)</sup>.
+2. <a id="step-2-leave-or-surrender-item-2"></a>**Know what happens when you are caught.** MOI lifts the security restrictions, requests a travel document if you have none, and sends you to the Deportation Department <sup>[N70 (2024)](#n70)</sup>.
 
 > **Need to know**
 > - Outside an amnesty, can an undocumented worker with no court case walk into the Deportation Department or a residency affairs office to surrender, and does he pay the overstay fine first?
@@ -2239,13 +2248,13 @@ Outside an amnesty, the route is arrest and deportation through MOI's Deportatio
 
 ### 16.3 Inside the Deportation Department
 
-The old deportation prison at Talha in Jleeb Al-Shuyoukh closed in 2024; detainees now go to the former juvenile prison in the Sulaibiya prison area, opened on 19 August 2024 for about 1,000 men and 400 women <sup>[N247 (2024)](#n247), [N248](#n248), [N249 (2024)](#n249), [N229](#n229)</sup>.
-- **On arrival:** your identity and personal data are recorded and your fingerprints taken <sup>[N229](#n229)</sup>.
-- **How long:** about three days with a passport or travel document, most people within a week, longer if the Embassy is slow or a court case is pending <sup>[N229](#n229), [N64](#n64)</sup>.
-- **Calls and visits:** detainees can phone their families from landlines and meet embassy staff in designated offices <sup>[N250 (2024)](#n250)</sup>.
-- **The ticket:** the sponsor or the deportee buys it; if neither does, MOI buys it through travel agencies with offices in the building and charges it to the sponsor, with a travel ban on him until he pays <sup>[N229](#n229)</sup>. You board through a separate airport gate <sup>[N250 (2024)](#n250)</sup>.
-- **Someone to act for you:** a detainee can sign an authorisation letting a relative deal with any ministry for him <sup>[N247 (2024)](#n247)</sup>.
-- **Family:** dependants whose residence you sponsor must leave with you <sup>[N244](#n244)</sup>.
+The old deportation prison at Talha in Jleeb Al-Shuyoukh closed in 2024; detainees now go to the former juvenile prison in the Sulaibiya prison area, opened on 19 August 2024 for about 1,000 men and 400 women <sup>[N251 (2024)](#n251), [N252](#n252), [N253 (2024)](#n253), [N233](#n233)</sup>.
+- **On arrival:** your identity and personal data are recorded and your fingerprints taken <sup>[N233](#n233)</sup>.
+- **How long:** about three days with a passport or travel document, most people within a week, longer if the Embassy is slow or a court case is pending <sup>[N233](#n233), [N68](#n68)</sup>.
+- **Calls and visits:** detainees can phone their families from landlines and meet embassy staff in designated offices <sup>[N254 (2024)](#n254)</sup>.
+- **The ticket:** the sponsor or the deportee buys it; if neither does, MOI buys it through travel agencies with offices in the building and charges it to the sponsor, with a travel ban on him until he pays <sup>[N233](#n233)</sup>. You board through a separate airport gate <sup>[N254 (2024)](#n254)</sup>.
+- **Someone to act for you:** a detainee can sign an authorisation letting a relative deal with any ministry for him <sup>[N251 (2024)](#n251)</sup>.
+- **Family:** dependants whose residence you sponsor must leave with you <sup>[N248](#n248)</sup>.
 
 > **Need to know**
 > - How does a family in Bangladesh find out a worker is held at Sulaibiya, and how often does the Embassy's Labour Wing visit?
@@ -2255,12 +2264,14 @@ The old deportation prison at Talha in Jleeb Al-Shuyoukh closed in 2024; detaine
 
 ### 16.4 Before you are deported: wages and belongings
 
-Deportation can come before a wage case is settled: in July 2025, 127 Bangladeshis who gathered at Fintas police station to complain about five months' unpaid wages were deported without being allowed to collect their belongings <sup>[N230](#n230)</sup>. Workers often go home without wages or end-of-service pay owed in a pending case <sup>[N24](#n24)</sup>.
+Deportation can come before a wage case is settled: in July 2025, 127 Bangladeshis who gathered at Fintas police station to complain about five months' unpaid wages were deported without being allowed to collect their belongings <sup>[N234](#n234)</sup>. Workers often go home without wages or end-of-service pay owed in a pending case <sup>[N24](#n24)</sup>.
+
+The same company, Captech, had paid up eight months before, when the men went to the Bangladesh Embassy instead: it called the owner in, in November 2024, and the late pay was paid, the Embassy told Channel 24 <sup>[N255](#n255), [0:17](https://www.youtube.com/watch?v=qXX_O0F1LJo&t=17s)</sup>. In July 2025, unpaid since March and after asking the company again and again <sup>[N255](#n255), [0:56](https://www.youtube.com/watch?v=qXX_O0F1LJo&t=56s)</sup>, they went on strike without telling it <sup>[N255](#n255), [1:15](https://www.youtube.com/watch?v=qXX_O0F1LJo&t=75s)</sup>, and on the 27th went to Fintas police station themselves to complain <sup>[N255](#n255), [1:19](https://www.youtube.com/watch?v=qXX_O0F1LJo&t=79s)</sup>. The police held them for the strike, which is against the law in Kuwait <sup>[N255](#n255), [1:49](https://www.youtube.com/watch?v=qXX_O0F1LJo&t=109s)</sup>. Only then did the owner offer one month's pay at once and the rest in three parts. They refused and were sent to the deportation centre <sup>[N255](#n255), [2:16](https://www.youtube.com/watch?v=qXX_O0F1LJo&t=136s)</sup>. The Embassy counts four unpaid months, the news five. So if you aren't paid: PAM and the Embassy the same day, no strike, and not the police as a group.
 
 **If you might be deported, in this order:**
-1. <a id="before-you-are-deported-wages-and-belongings-item-1"></a>**File the wage complaint at PAM, not the police** (see [If you aren't paid](#if-you-arent-paid)) <sup>[N230](#n230)</sup>.
-2. <a id="before-you-are-deported-wages-and-belongings-item-2"></a>**Tell the Embassy's Labour Wing at once** (see [Contacts in Kuwait](#contacts-in-kuwait)); in the Fintas case it appealed to MOI, PAM and the Ministry of Social Affairs to halt the deportations, and the workers were deported anyway <sup>[N230](#n230)</sup>.
-3. <a id="before-you-are-deported-wages-and-belongings-item-3"></a>**Sign a power of attorney** for the Embassy or a trusted person in Kuwait to claim your wages and belongings; the Labour Wing told the Fintas deportees to do this as soon as they reached Bangladesh <sup>[N230](#n230)</sup>.
+1. <a id="before-you-are-deported-wages-and-belongings-item-1"></a>**File the wage complaint at PAM, not the police** (see [If you aren't paid](#if-you-arent-paid)) <sup>[N234](#n234)</sup>.
+2. <a id="before-you-are-deported-wages-and-belongings-item-2"></a>**Tell the Embassy's Labour Wing at once** (see [Contacts in Kuwait](#contacts-in-kuwait)); in the Fintas case it appealed to MOI, PAM and the Ministry of Social Affairs to halt the deportations, and the workers were deported anyway <sup>[N234](#n234)</sup>.
+3. <a id="before-you-are-deported-wages-and-belongings-item-3"></a>**Sign a power of attorney** for the Embassy or a trusted person in Kuwait to claim your wages and belongings; the Labour Wing told the Fintas deportees to do this as soon as they reached Bangladesh <sup>[N234](#n234)</sup>.
 
 > **Need to know**
 > - Where in Bangladesh is a power of attorney for a Kuwait wage claim made and attested, and did any of the 127 Fintas deportees get paid?
@@ -2269,9 +2280,9 @@ Deportation can come before a wage case is settled: in July 2025, 127 Bangladesh
 
 ### 16.5 Can you come back
 
-- **Deported:** you are fingerprinted at the airport and blacklisted for life; a deported foreigner may return only with the Interior Minister's explicit approval, and the Embassy tells workers that once deported there is no chance to come back <sup>[N64](#n64), [N4 (2024)](#n4), [N23](#n23)</sup>. Deported violators are also banned from the other Gulf (GCC) countries for five years <sup>[N234 (2024)](#n234)</sup>.
-- **Left during an amnesty:** you can return on a new visa under the normal rules <sup>[N233 (2024)](#n233)</sup>.
-- **A new passport doesn't work.** Biometric fingerprinting has caught hundreds of deportees who returned years later with forged passports and new names, some after burning or surgically altering their fingertips; each is deported again, even with a residence renewed for years <sup>[N251](#n251), [N252](#n252)</sup>.
+- **Deported:** you are fingerprinted at the airport and blacklisted for life; a deported foreigner may return only with the Interior Minister's explicit approval, and the Embassy tells workers that once deported there is no chance to come back <sup>[N68](#n68), [N4 (2024)](#n4), [N23](#n23)</sup>. Deported violators are also banned from the other Gulf (GCC) countries for five years <sup>[N238 (2024)](#n238)</sup>.
+- **Left during an amnesty:** you can return on a new visa under the normal rules <sup>[N237 (2024)](#n237)</sup>.
+- **A new passport doesn't work.** Biometric fingerprinting has caught hundreds of deportees who returned years later with forged passports and new names, some after burning or surgically altering their fingertips; each is deported again, even with a residence renewed for years <sup>[N256](#n256), [N257](#n257)</sup>.
 
 > **Need to know**
 > - Can a Bangladeshi at home check whether he is on Kuwait's blacklist, and is the GCC five-year ban real for Kuwait deportees in 2026?
@@ -2310,7 +2321,7 @@ The contract ends on the worker's death, and his heirs are owed full end-of-serv
 #### 17.2.1 Steps in Kuwait after a death
 
 1. <a id="steps-in-kuwait-after-a-death-item-1"></a>**The NOC for the body.** The Embassy issues a free NOC (no-objection certificate) for sending the body home, the same day once the death certificate is available <sup>[115](#o115)</sup>.
-2. <a id="steps-in-kuwait-after-a-death-item-2"></a>**Who pays for the body.** The employer pays; if there is no employer, or the sponsor (kafeel) cannot be found, or the worker had no iqama, the Embassy pays the full cost <sup>[115](#o115), [N253 (2024)](#n253)</sup>. The visa attestation contract the sponsor signs at the Embassy makes him send the body home at his own cost <sup>[87](#o87)</sup>.
+2. <a id="steps-in-kuwait-after-a-death-item-2"></a>**Who pays for the body.** The employer pays; if there is no employer, or the sponsor (kafeel) cannot be found, or the worker had no iqama, the Embassy pays the full cost <sup>[115](#o115), [N258 (2024)](#n258)</sup>. The visa attestation contract the sponsor signs at the Embassy makes him send the body home at his own cost <sup>[87](#o87)</sup>.
 3. <a id="steps-in-kuwait-after-a-death-item-3"></a>**Compensation for an accidental death.** The heirs give the Embassy a power of attorney; the Embassy's lawyer pursues the case and the money goes through the Embassy to the Welfare Board, which pays the heirs <sup>[116](#o116)</sup>.
 
 <a id="steps-in-bangladesh-after-a-death"></a>
@@ -2330,8 +2341,8 @@ The contract ends on the worker's death, and his heirs are owed full end-of-serv
 
 #### 17.2.3 Cases
 
-- **Abdul Ali, driver, 2010:** a driver in Kuwait since 1985, he died on 27 November 2010 in Jleeb Al-Shuyoukh, two months after he began working for an owner other than the employer who brought him; a Kuwaiti paper reported he had not been paid for those two months <sup>[N254 (2024)](#n254)</sup>. His family said the body had head injuries and broken teeth; his brother said he was hurried and told to bury him in Kuwait, was threatened by phone when he thought of filing a case, and alleges the Embassy staff gave him no help <sup>[N254 (2024)](#n254)</sup>. The Kuwaiti death certificate gave the cause as "condition under consideration" <sup>[N254 (2024)](#n254)</sup>. In 2011 the Embassy told BMET that the sponsor (kafil) would not help with compensation; the son says the number the Embassy gave as the kafil's was his uncle's <sup>[N254 (2024)](#n254)</sup>. By February 2024 the son had made more than 11 applications; the Welfare Board said it kept forwarding them without result, and a Foreign Ministry director said murder was hard to prove after so many years <sup>[N254 (2024)](#n254)</sup>. The son regrets taking no photograph of the body <sup>[N254 (2024)](#n254)</sup>.
-- **Md. Zahed, camel herder, 2026:** Zahed, 35, of Sandwip, Chattogram, died in March 2026 in Kuwait's Saloni desert while grazing camels; his family, citing his co-workers, said the area has many unexploded landmines and a mine blast killed him <sup>[N255](#n255)</sup>. His father asked the government to bring the body home quickly, and the Sandwip Upazila Nirbahi Officer (the upazila's chief administrator) offered the administration's help <sup>[N255](#n255)</sup>.
+- **Abdul Ali, driver, 2010:** a driver in Kuwait since 1985, he died on 27 November 2010 in Jleeb Al-Shuyoukh, two months after he began working for an owner other than the employer who brought him; a Kuwaiti paper reported he had not been paid for those two months <sup>[N259 (2024)](#n259)</sup>. His family said the body had head injuries and broken teeth; his brother said he was hurried and told to bury him in Kuwait, was threatened by phone when he thought of filing a case, and alleges the Embassy staff gave him no help <sup>[N259 (2024)](#n259)</sup>. The Kuwaiti death certificate gave the cause as "condition under consideration" <sup>[N259 (2024)](#n259)</sup>. In 2011 the Embassy told BMET that the sponsor (kafil) would not help with compensation; the son says the number the Embassy gave as the kafil's was his uncle's <sup>[N259 (2024)](#n259)</sup>. By February 2024 the son had made more than 11 applications; the Welfare Board said it kept forwarding them without result, and a Foreign Ministry director said murder was hard to prove after so many years <sup>[N259 (2024)](#n259)</sup>. The son regrets taking no photograph of the body <sup>[N259 (2024)](#n259)</sup>.
+- **Md. Zahed, camel herder, 2026:** Zahed, 35, of Sandwip, Chattogram, died in March 2026 in Kuwait's Saloni desert while grazing camels; his family, citing his co-workers, said the area has many unexploded landmines and a mine blast killed him <sup>[N260](#n260)</sup>. His father asked the government to bring the body home quickly, and the Sandwip Upazila Nirbahi Officer (the upazila's chief administrator) offered the administration's help <sup>[N260](#n260)</sup>.
 
 <a id="if-you-lose-the-job"></a>
 
@@ -2339,7 +2350,7 @@ The contract ends on the worker's death, and his heirs are owed full end-of-serv
 
 - **Closure or bankruptcy:** the contract ends and full end-of-service pay is due; if the firm is sold or merged, your contract carries on with the new owner <sup>[35](#o35)</sup>. If the firm is shut for reasons that aren't your fault while the employer wants you to keep working, you are paid for the closure <sup>[35](#o35)</sup>.
 - **Notice:** if the employer ends an open-ended contract, it owes three months' notice or pay in lieu, and during notice you may take one paid day (or eight hours) a week to look for work <sup>[35](#o35)</sup>. You can't be dismissed for your sex, origin or religion <sup>[35](#o35)</sup>.
-- **Transfer:** closure or bankruptcy lets PAM move you to another employer before one year (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[N60](#n60)</sup>.
+- **Transfer:** closure or bankruptcy lets PAM move you to another employer before one year (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[N64](#n64)</sup>.
 - **The fare home:** an employer that recruited you without having real work must pay your way home <sup>[35](#o35)</sup>.
 - **The deadline to leave:** if your residence ends without a transfer, you must leave within the period MOI sets, at most six months from the end of service <sup>[N22 (2024)](#n22)</sup>.
 
@@ -2347,10 +2358,10 @@ The contract ends on the worker's death, and his heirs are owed full end-of-serv
 
 ## 18 Coming home
 
-- **Before you fly, pay every government bill in your name.** Expatriates are stopped at the border until they pay traffic fines, electricity and water, phone and Ministry of Justice bills; most can be paid on Sahel, the ministries' websites or at the airport, and court travel bans for private debts are under What can get you jailed or deported <sup>[N9 (2023)](#n9), [N162 (2023)](#n162)</sup>.
-- **Get the exit permit:** an Article 18 worker needs one for every trip (see [Going home on leave](#going-home-on-leave)) <sup>[N256](#n256)</sup>.
+- **Before you fly, pay every government bill in your name.** Expatriates are stopped at the border until they pay traffic fines, electricity and water, phone and Ministry of Justice bills; most can be paid on Sahel, the ministries' websites or at the airport, and court travel bans for private debts are under What can get you jailed or deported <sup>[N9 (2023)](#n9), [N166 (2023)](#n166)</sup>.
+- **Get the exit permit:** an Article 18 worker needs one for every trip (see [Going home on leave](#going-home-on-leave)) <sup>[N261](#n261)</sup>.
 - **Flights can stop at short notice.** Kuwait's airspace was closed from 28 February to 23 April 2026 and again from 18 July 2026 after Iranian attacks; save the Embassy's emergency hotlines (see [Contacts in Kuwait](#contacts-in-kuwait)) <sup>[N15](#n15), [N32](#n32), [N33](#n33)</sup>.
-- **Leaving Kuwait with cash and gold.** Declare cash of KD 3,000 (about Tk 12.1 lakh) or more, in any currency, and all gold in any form to customs before leaving <sup>[N257](#n257), [1](#o1)</sup>. Since February 2026 cash over KD 3,000 can be declared in advance on Sahel, which issues a notice that customs checks at the airport <sup>[N258](#n258)</sup>. Not declaring gold can lead to arrest or confiscation <sup>[N259](#n259)</sup>. Carry watches, jewellery and costly electronics in hand luggage with their receipts <sup>[N257](#n257)</sup>.
+- **Leaving Kuwait with cash and gold.** Declare cash of KD 3,000 (about Tk 12.1 lakh) or more, in any currency, and all gold in any form to customs before leaving <sup>[N262](#n262), [1](#o1)</sup>. Since February 2026 cash over KD 3,000 can be declared in advance on Sahel, which issues a notice that customs checks at the airport <sup>[N263](#n263)</sup>. Not declaring gold can lead to arrest or confiscation <sup>[N264](#n264)</sup>. Carry watches, jewellery and costly electronics in hand luggage with their receipts <sup>[N262](#n262)</sup>.
 - **Household goods: get a TR certificate.** A Bangladeshi leaving Kuwait for good applies to the Embassy's Labour Wing for a TR (transfer of residence) certificate under NBR's SRO 165 of 2000 to bring household goods home; the form is free at the Embassy reception and on its website <sup>[120](#o120)</sup>.
 - **Customs in Bangladesh** (passenger baggage rules, SRO 261 of 2 June 2025) <sup>[121](#o121)</sup>:
   - Duty-free: one item from the duty-free list, such as a laptop, a television up to 29 inches, a microwave, a sewing machine or 100 g of gold and 200 g of silver jewellery (no more than 12 pieces of one type) <sup>[121](#o121)</sup>.
@@ -2379,13 +2390,13 @@ The contract ends on the worker's death, and his heirs are owed full end-of-serv
 ### 19.1 Help from the Bangladesh Embassy in Kuwait
 
 1. <a id="help-from-the-bangladesh-embassy-in-kuwait-item-1"></a>**Labour Wing advice and complaints.** Any Bangladeshi worker can get advice and help from the Labour Wing and give it written complaints to forward to Bangladesh; for a labour dispute it points workers to PAM, in person or online (see [If you aren't paid](#if-you-arent-paid)) <sup>[7](#o7)</sup>.
-2. <a id="help-from-the-bangladesh-embassy-in-kuwait-item-2"></a>**Monthly public hearing (gono shunani)** on the second Sunday of each month at the Embassy <sup>[N253 (2024)](#n253)</sup>.
+2. <a id="help-from-the-bangladesh-embassy-in-kuwait-item-2"></a>**Monthly public hearing (gono shunani)** on the second Sunday of each month at the Embassy <sup>[N258 (2024)](#n258)</sup>.
 3. <a id="help-from-the-bangladesh-embassy-in-kuwait-item-3"></a>**Get a Welfare Board card if you came without a BMET card.** It covers help freeing detained workers and bringing them home, Tk 1 lakh to bring home and treat an injured, sick or disabled worker, Tk 3 lakh to the family of a worker who dies, and legal help through the Labour Wing <sup>[114](#o114)</sup>. People under 18 or over 65 can't register <sup>[114](#o114)</sup>.
    1. Apply online at portal.wewb.gov.bd/login and print the form <sup>[114](#o114)</sup>.
    2. Attach copies of your passport and Civil ID and a colour photo, and hand it in at Room 13 <sup>[114](#o114)</sup>.
    3. Pay KD 17 (about Tk 6,850) at counter 4; the card is ready in 7 working days <sup>[114](#o114), [1](#o1)</sup>.
    A lost card can be downloaded from wewb.gov.bd with your passport number, or a duplicate requested from the Labour Wing <sup>[114](#o114)</sup>.
-4. <a id="help-from-the-bangladesh-embassy-in-kuwait-item-4"></a>**Renew your passport.** E-passport fees for workers (labourer, driver, cook, painter, cleaner), 48 pages: KD 9.500 regular or 14.000 urgent for 5 years; KD 15.500 or 23.500 for 10 years <sup>[103](#o103)</sup>. Professionals pay KD 31.000 or 46.500 for 5 years and KD 38.500 or 54.000 for 10 years <sup>[103](#o103)</sup>. Come in person with a copy of the old passport and your Civil ID, pay cash at the counter, give biometrics and keep the delivery slip; passports are handed out 2 to 4 pm against the old passport and the slip, and lists of new passports are posted on the Embassy's Facebook page <sup>[128 (2022)](#o128), [N253 (2024)](#n253)</sup>. A Kuwait-based social worker wrote in October 2025 that online e-passport appointments were mostly unavailable, and those found were four to five months away; that the Embassy was crowded, with hours-long lines; and that its mobile consular camps in other areas of Kuwait had stopped long before <sup>[N260](#n260)</sup>.
+4. <a id="help-from-the-bangladesh-embassy-in-kuwait-item-4"></a>**Renew your passport.** E-passport fees for workers (labourer, driver, cook, painter, cleaner), 48 pages: KD 9.500 regular or 14.000 urgent for 5 years; KD 15.500 or 23.500 for 10 years <sup>[103](#o103)</sup>. Professionals pay KD 31.000 or 46.500 for 5 years and KD 38.500 or 54.000 for 10 years <sup>[103](#o103)</sup>. Come in person with a copy of the old passport and your Civil ID, pay cash at the counter, give biometrics and keep the delivery slip; passports are handed out 2 to 4 pm against the old passport and the slip, and lists of new passports are posted on the Embassy's Facebook page <sup>[128 (2022)](#o128), [N258 (2024)](#n258)</sup>. A Kuwait-based social worker wrote in October 2025 that online e-passport appointments were mostly unavailable, and those found were four to five months away; that the Embassy was crowded, with hours-long lines; and that its mobile consular camps in other areas of Kuwait had stopped long before <sup>[N265](#n265)</sup>.
 5. <a id="help-from-the-bangladesh-embassy-in-kuwait-item-5"></a>**If you are detained.** Embassy staff visit the deportation centres and the Central Jail, issue travel permits and help send detained Bangladeshis home (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[112](#o112)</sup>.
 6. <a id="help-from-the-bangladesh-embassy-in-kuwait-item-6"></a>**If you are sick in hospital.** On request of the hospital or relatives, the Embassy gives money to send sick Bangladeshis home <sup>[112](#o112)</sup>.
 7. <a id="help-from-the-bangladesh-embassy-in-kuwait-item-7"></a>**Power of attorney for land or money at home.** Sign it in person before the consular officer (the Embassy doesn't draft it); bring the original and a copy, 2 photos each of the giver and receiver, proof of Bangladeshi nationality and a Civil ID copy; KD 3.250 (6.250 urgent) <sup>[129](#o129), [130](#o130)</sup>.
@@ -2399,13 +2410,13 @@ The contract ends on the worker's death, and his heirs are owed full end-of-serv
 ### 19.2 Contacts in Kuwait
 
 - **Emergency:** 112 for police, ambulance and fire <sup>[131](#o131)</sup>.
-- **Bangladesh Embassy:** Messila, Block 7, Street 16, Villa 91 and 93; P.O. Box 26607, Safat 13084; +965 23900913; mission.kuwait@mofa.gov.bd <sup>[99](#o99), [132](#o132)</sup>. Sunday to Thursday 8 am to 4 pm; attestation counters 8 am to 2 pm <sup>[133 (2022)](#o133), [17](#o17)</sup>. Closed on Fridays and Saturdays, on all Bangladesh public holidays and on all Kuwait public holidays, a Kuwait-based social worker wrote in October 2025 <sup>[N260](#n260)</sup>.
+- **Bangladesh Embassy:** Messila, Block 7, Street 16, Villa 91 and 93; P.O. Box 26607, Safat 13084; +965 23900913; mission.kuwait@mofa.gov.bd <sup>[99](#o99), [132](#o132)</sup>. Sunday to Thursday 8 am to 4 pm; attestation counters 8 am to 2 pm <sup>[133 (2022)](#o133), [17](#o17)</sup>. Closed on Fridays and Saturdays, on all Bangladesh public holidays and on all Kuwait public holidays, a Kuwait-based social worker wrote in October 2025 <sup>[N265](#n265)</sup>.
   - Ambassador: Major General Syed Tareq Hossain (March 2026) <sup>[N45](#n45)</sup>.
   - Labour Wing: Counsellor Md. Shoaib-ul-Islam Tarafder; +965 23910920; labourwing.kuwaitemb.bd@gmail.com <sup>[134](#o134), [135](#o135)</sup>.
   - Passport and Visa Wing: First Secretary Mohammad Atiqul Mamun; +965 23901007 <sup>[134](#o134), [135](#o135)</sup>.
-  - Emergency hotlines (February and September 2026): +965 69920013, +965 66516404, +965 50895161 <sup>[N135](#n135), [N33](#n33)</sup>. On 28 February 2026 the Embassy told Bangladeshis to stay away from military sites, stay somewhere safe, and keep cash, passport, Civil ID, health insurance card, medicines, a phone charger and power bank, dry food and water with them <sup>[N135](#n135)</sup>.
+  - Emergency hotlines (February and September 2026): +965 69920013, +965 66516404, +965 50895161 <sup>[N139](#n139), [N33](#n33)</sup>. On 28 February 2026 the Embassy told Bangladeshis to stay away from military sites, stay somewhere safe, and keep cash, passport, Civil ID, health insurance card, medicines, a phone charger and power bank, dry food and water with them <sup>[N139](#n139)</sup>.
 - **Sonali Bank representative office** (bank accounts, Wage Earner Development Bonds, remittance complaints): +965 65762097, sbro.kuwait@sonalibank.com.bd <sup>[111](#o111)</sup>.
-- **PAM:** hotline 103, answered 10:30 am to 1:30 pm, the same hours its offices take visitors <sup>[N180](#n180)</sup>. Domestic workers: Domestic Labour Office, Rumaithiya, Block 7, Street 78, behind the main co-operative society <sup>[85](#o85)</sup>.
+- **PAM:** hotline 103, answered 10:30 am to 1:30 pm, the same hours its offices take visitors <sup>[N184](#n184)</sup>. Domestic workers: Domestic Labour Office, Rumaithiya, Block 7, Street 78, behind the main co-operative society <sup>[85](#o85)</sup>.
 - **MOI Residency Affairs:** 25582960, 25582961, 97288200, 97288211 <sup>[67](#o67)</sup>.
 - **CBK consumer complaints (banks and exchange companies):** 1864444 <sup>[109](#o109)</sup>.
 
@@ -2422,7 +2433,7 @@ The contract ends on the worker's death, and his heirs are owed full end-of-serv
 - **PKB:** 16238, +880 9677-787878 <sup>[52](#o52)</sup>.
 - **Legal aid:** 16699 <sup>[76](#o76)</sup>.
 - **Passport helpline:** 16445 <sup>[59 (2023)](#o59)</sup>.
-- **bKash remittance help:** 16247; +88-02-55663001 from abroad <sup>[N223](#n223)</sup>.
+- **bKash remittance help:** 16247; +88-02-55663001 from abroad <sup>[N227](#n227)</sup>.
 
 
 
@@ -2637,206 +2648,211 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n55"></a>N55. The Financial Express, 17 Jun 2020. [Bangladeshi MP's visa trading scam rocks Kuwait](https://thefinancialexpress.com.bd/home/bangladeshi-mps-visa-trading-scam-rocks-kuwait-1592370284). Accessed 9 Nov 2026. Possibly outdated.
 - <a id="n56"></a>N56. Arab Times, 28 Nov 2021. [7 yrs imprisonment for Bangladeshi MP and a fine of 2,71,000 KD for bribery and human trafficking](https://www.arabtimesonline.com/news/7-yrs-imprisonment-for-bangladeshi-mp-and-a-fine-of-271000-kd-for-bribery-and-human-trafficking/). Accessed 9 Nov 2026. Possibly outdated.
 - <a id="n57"></a>N57. The Daily Star, 28 Aug 2020. [Trafficking to Kuwait: Investigators looking for MP Shahid's brother](https://www.thedailystar.net/frontpage/news/trafficking-kuwait-investigators-looking-mp-shahids-brother-1952693). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n58"></a>N58. Arab Times, 24 Jul 2019. [4,000 expat workers not paid salaries for 4 months stage protest - Some staying illegally in Kuwait](https://www.arabtimesonline.com/news/4000-expat-workers-not-paid-salaries-for-4-months-stage-protest-some-staying-illegally-in-kuwait/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n59"></a>N59. Arab Times, 24 May 2026. [Kuwait Introduces New Labor Transfer Rules to Protect Workers from Employer Abuse](https://www.arabtimesonline.com/news/kuwait-introduces-new-labor-transfer-rules-to-protect-workers-from-employer-abuse/). Accessed 9 Nov 2026.
-- <a id="n60"></a>N60. Times Kuwait, 24 May 2026. [Kuwait eases job transfer rules, allows workers to switch employers before completing one year](https://timeskuwait.com/kuwait-eases-job-transfer-rules-allows-workers-to-switch-employers-before-completing-one-year/). Accessed 9 Nov 2026.
-- <a id="n61"></a>N61. Arab Times, 1 Oct 2024. [New rules for transferring from Government projects to Private sector](https://www.arabtimesonline.com/news/new-guidelines-set-for-transferring-workers-from-government-projects-to-private-sector). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n62"></a>N62. Gulf Labour Markets, Migration and Population (GLMM), Gulf Research Center, 26 Jun 2016. [Kuwait: Law No. 68 of 2015 Regarding Domestic Workers (abstract)](https://gulfmigration.grc.net/kuwait-ministerial-decree-no-68-of-2015regarding-domestic-workers/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n63"></a>N63. Arab Times, 8 Mar 2026. [Absent from Work? Report Directly to Manpower via As'hal Platform Now](https://www.arabtimesonline.com/news/absent-from-work-report-directly-to-manpower-via-ashal-platform-now). Accessed 9 Nov 2026.
-- <a id="n64"></a>N64. Arab Times, 27 Jul 2025. [19,000 Expats Deported, Blacklisted, and Fingerprinted from Kuwait](https://www.arabtimesonline.com/news/19000-expats-deported-blacklisted-and-fingerprinted-from-kuwait). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n65"></a>N65. Bridge Bangla 24, 24 May 2025. [কুয়েতে 'ফ্রি ভিসার' নামে ভয়াবহ প্রতারণা, প্রবাসীদের জন্য সতর্কবার্তা রাষ্ট্রদূতের](https://www.bridgebangla24.com/migration/news/876). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n66"></a>N66. Al-Rai, 25 Aug 2024. [الداخلية: أكثر من 65 ألف مخالف لقانون الإقامة استفادوا من مهلة تعديل أوضاعهم](https://www.alraimedia.com/article/1698942/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-65-%D8%A3%D9%84%D9%81-%D9%85%D8%AE%D8%A7%D9%84%D9%81-%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%88%D8%A7-%D9%85%D9%86-%D9%85%D9%87%D9%84%D8%A9-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9%D9%87%D9%85). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n67"></a>N67. Gulf News, 9 Jan 2025. [Kuwait's new residency law excludes long-time illegals](https://gulfnews.com/world/gulf/kuwait/kuwaits-new-residency-law-excludes-long-time-illegals-1.500012709). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n68"></a>N68. Probashi Bangla Vlog (YouTube), 30 Jun 2024. [৭ লাখ টাকা দিয়ে কুয়েত এসে বেতন কত পায় জানেন | Kuwait না আসায় ভালো ছিল | Kuwait Visa News Today](https://www.youtube.com/watch?v=iqerLe4-DSg). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n69"></a>N69. Probashi Bangla Vlog (YouTube), 18 Jun 2024. [কুয়েতে ক্লিনার কাজে এসে ফাইসা গেছে অনেক প্রবাসী বাংলাদেশি | Kuwait Cleaner Job](https://www.youtube.com/watch?v=53jrTI-Q9i4). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n70"></a>N70. BD Jahangir Vlog (YouTube), 18 Aug 2025. [কুয়েতে ক্লিনার কাজে মাসে বেতন কত এবং খরচ কত হয় | Kuwait Cleaning Company | Cleaner Job Kuwait](https://www.youtube.com/watch?v=12kDui-a7Ms). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n71"></a>N71. BD Jahangir Vlog (YouTube), 25 Apr 2026. [৯ লাখ টাকা দিয়ে কুয়েত | ক্লিনার কাজে বেতন পায় কত😱 Kuwait Cleaner Salary](https://www.youtube.com/watch?v=vyXp_jRGQqQ). Accessed 17 Dec 2026.
-- <a id="n72"></a>N72. Monir Mirza Eid (YouTube), 19 Nov 2025. [জীবনে বড় ভূল করছি কুয়েতে ক্লিনার ভিসায় | Kuwait cleaner job salary | ভিসার খবর ২০২৬ |](https://www.youtube.com/watch?v=OjvF0RLPM9s). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n73"></a>N73. The Business Standard (YouTube), 6 Oct 2025. [কুয়েতে ব্যবসা? সুযোগ, ঝুঁকি ও সফলতার কৌশল | Business opportunities in Kuwait | The Business Standard](https://www.youtube.com/watch?v=vA41y4jfM0k). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n74"></a>N74. BD Jahangir Vlog (YouTube), 8 Aug 2026. [কুয়েতের বর্তমান পরিস্থিতি কেমন | প্রবাসীদের জন্য গুরুত্বপূর্ণ আপডেট | Kuwait](https://www.youtube.com/watch?v=IEjY5P4owSA). Accessed 17 Dec 2026.
-- <a id="n75"></a>N75. Monir Mirza Eid (YouTube), 19 Sep 2026. [কুয়েত মেয়েদের সুযোগ সুবিধা কেমন | প্রবাস মেয়েদের জন্য না 😱 Kuwait visa news | ​⁠@monirmirzaeid](https://www.youtube.com/watch?v=PXZ1twE__8I). Accessed 17 Dec 2026.
-- <a id="n76"></a>N76. Voice Of Probashi (YouTube), 29 Oct 2025. [কুয়েত শত শত প্রবাসী আকামা নবায়ন হচ্ছে। লাখ লাখ টাকা খরচ করে এসে বিপাকে এখন।](https://www.youtube.com/watch?v=JCpbXdFV_5M). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n77"></a>N77. BD Jahangir Vlog (YouTube), 22 Aug 2026. [কুয়েতে কোন কাজে কত টাকা বেতন | ৮ ঘণ্টা বনাম ১২ ঘণ্টার আয় | Kuwait Salary 2026](https://www.youtube.com/watch?v=4a7BsFO2j3M). Accessed 17 Dec 2026.
-- <a id="n78"></a>N78. BD Jahangir Vlog (YouTube), 21 Jan 2026. [কুয়েত ফ্রি ভিসা আকামা খরচ 2026 | বছরে কত টাকা লাগে | Kuwait Visa](https://www.youtube.com/watch?v=zTeMfThCSWw). Accessed 17 Dec 2026.
-- <a id="n79"></a>N79. Kuwait Times, 21 Dec 2025. [Health insurance hiked to KD 100](https://kuwaittimes.com/article/37466/kuwait/other-news/health-insurance-hiked-to-kd-100/). Accessed 9 Nov 2026.
-- <a id="n80"></a>N80. Jamuna TV (YouTube), 6 Oct 2026. [ফ্রি ভিসার নামে কুয়েতে দালালদের প্রতারণা; সতর্কতার পরামর্শ রাষ্ট্রদূতের | Kuwait Visa | Jamuna TV](https://www.youtube.com/watch?v=0itlHICgNIw). Accessed 17 Dec 2026.
-- <a id="n81"></a>N81. Life in Kuwait with Asikul (YouTube), 14 Oct 2025. [কুয়েতে সুন আহালি ফ্রি ভিসায় এসে কিভাবে কাজ খুঁজবেন?](https://www.youtube.com/watch?v=L7PciTgDE3g). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n82"></a>N82. Tushar Mia 16 (YouTube), 21 Jun 2024. [কুয়েত কৃষি কাজের ভিসা বেতন ৪০ হাজার টাকা, এবং কত টাকা লাগতে পারে এই কাজে আসতে!#kuwait](https://www.youtube.com/watch?v=qvmunt_tOkA). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n83"></a>N83. Arab Times, 29 Dec 2025. [Kuwait expats cannot stay abroad for more than six months under new rules](https://www.arabtimesonline.com/news/kuwait-expats-cannot-stay-abroad-for-more-than-six-months-under-new-rules). Accessed 9 Nov 2026.
-- <a id="n84"></a>N84. Al-Jarida (Kuwait), 24 Nov 2025. [Executive regulations of the new residency law (reproduces the text of Ministerial Decision 2249/2025)](https://www.aljarida.com/article/115537). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n85"></a>N85. Al-Rai (Kuwait), 23 Nov 2025. [The new residency law: a complete restructuring of fees and conditions](https://www.alraimedia.com/article/1747701/محليات/أخبار-محلية/قانون-الإقامة-الجديد-هيكلة-كاملة-للرسوم-والشروط). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n86"></a>N86. Gulf News, 7 Aug 2026. [Kuwait residency rules: Hundreds of expat visit visa conversion requests rejected under new decree](https://gulfnews.com/world/gulf/kuwait/hundreds-denied-kuwait-residency-conversion-under-new-rules-1.500633505). Accessed 9 Nov 2026.
-- <a id="n87"></a>N87. ITV BD, 2 Aug 2025. [কুয়েতে ভিসা দালালদের দৌরাত্ম্য কমেছে](https://www.itvbd.com/probash/230723/%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BF%E0%A6%B8%E0%A6%BE-%E0%A6%A6%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8C%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%AE%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%AE%E0%A7%87%E0%A6%9B%E0%A7%87). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n88"></a>N88. Bangladesh Monitor, Jul 2025. [কুয়েতে বাংলাদেশি শ্রমিকদের সর্বনিম্ন বেতন নির্ধারণ](https://www.bangladeshmonitor.com.bd/bn/minimum-salary-at-kuwait-set). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n89"></a>N89. Arab Times, 5 Apr 2025. [Kuwait requires degree checks for work permits](https://www.arabtimesonline.com/news/kuwait-requires-degree-checks-for-work-permits). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n90"></a>N90. Giva talks (YouTube), 31 Mar 2025. [How to download work permit / Iznamel through the Sahel app l Instructions in English l Givatalks](https://www.youtube.com/watch?v=jAsb3E5rFMU). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n91"></a>N91. Gulf News, 28 May 2024. [Kuwait to impose 150-dinar fee for new work permits starting June 1](https://gulfnews.com/world/gulf/kuwait/kuwait-to-impose-150-dinar-fee-for-new-work-permits-starting-june-1-1.102846293). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n92"></a>N92. Safe Airspace (OPSGROUP). [Kuwait – Safe Airspace](https://safeairspace.net/kuwait/). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n93"></a>N93. Arab Times, 10 Feb 2026. [How expat engineers can verify their degrees in Kuwait](https://www.arabtimesonline.com/news/how-expat-engineers-can-verify-their-degrees-in-kuwait). Accessed 9 Nov 2026.
-- <a id="n94"></a>N94. KPMG, 26 May 2026. [Kuwait: MOH implements updated expat medical screening rules under Wafid program](https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-131.html). Accessed 9 Nov 2026.
-- <a id="n95"></a>N95. Kuwait Times, 17 May 2026. [Wafid program updated, prices of meds slashed](https://kuwaittimes.com/article/43808/kuwait/other-news/wafid-program-updated-prices-of-meds-slashed/amp). Accessed 9 Nov 2026.
-- <a id="n96"></a>N96. Arab Times, 11 Jun 2025. [Kuwait Tightens Disease Screening for New Arrivals](https://www.arabtimesonline.com/news/kuwait-enforces-rigorous-health-checks-for-incoming-workers-official). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n97"></a>N97. MRRORS (Migrant-Rights.org), 24 May 2026. [Gulf Health Council updates GCC migrant medical screening regulations](https://www.mrrors.org/article/ghc-updates-gcc-migrant-medical-screening-regulations/). Accessed 9 Nov 2026.
-- <a id="n98"></a>N98. KUWAIT INfORMATION (YouTube), 25 Apr 2026. [🇰🇼 কুয়েত ভিসা স্ট্যাটাস চেক করার সহজ উপায় | Kuwait Visa Status Check Online 2026 #kuwaitvisa #kuwait](https://www.youtube.com/watch?v=9bZMQE2ci_E). Accessed 17 Dec 2026.
-- <a id="n99"></a>N99. BijoyLifeKuwait (YouTube), 18 Sep 2026. [কুয়েতের ভিসা আসল নাকি জাল? মোবাইলে অনলাইনে চেক করার নিয়ম 🇰🇼 প্রতারনা হতে সাবধান Kuwait #visa](https://www.youtube.com/watch?v=PRR0lR0P8Io). Accessed 17 Dec 2026.
-- <a id="n100"></a>N100. Arab Times, 12 Dec 2023. [New Operating Hours for Expat Health Checks in Kuwait](https://www.arabtimesonline.com/news/new-operating-hours-for-expat-health-checks-in-kuwait). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n101"></a>N101. Arab Times, 3 Apr 2025. [Kuwait screens over 500,000 expats annually to protect public health](https://www.arabtimesonline.com/news/over-500000-expats-screened-annually-in-kuwait-for-infectious-diseases). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n102"></a>N102. Al-Jarida, 27 Apr 2018. [Health: the medical examination regulation for workers is applied and GCC-approved](https://www.aljarida.com/articles/1524764043594428000). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n103"></a>N103. Arab Times, 15 May 2025. [Kuwait Bans Visas For Expats With Unclear HIV Tests](https://www.arabtimesonline.com/news/kuwait-bans-visas-for-expats-with-unclear-hiv-tests). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n104"></a>N104. Arab Times, 3 Nov 2025. [Leaving Kuwait? Make sure your biometrics are updated and verified](https://www.arabtimesonline.com/news/leaving-kuwait-make-sure-your-biometrics-are-updated-and-verified/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n105"></a>N105. Kuwait Times, 22 Dec 2025. [Higher insurance, iqama, visa fees become effective](https://kuwaittimes.com/article/37512/kuwait/other-news/higher-insurance-iqama-visa-fees-become-effective/). Accessed 9 Nov 2026.
-- <a id="n106"></a>N106. Fragomen, 1 Apr 2019. [Residence Permit Stickers Replaced with Civil Identification Cards for Entry and Exit](https://www.fragomen.com/insights/residence-permit-stickers-replaced-with-civil-identification-cards-for-entry-and-exit.html). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n107"></a>N107. Gulf News, 2 Aug 2023. [Kuwait Civil ID status check: Two ways to check online](https://gulfnews.com/living-in-uae/ask-us/kuwait-civil-id-status-check-two-ways-to-check-online-1.1690984055074). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n108"></a>N108. Arab Times, 30 Oct 2020. [Home delivery of Civil ID cards an optional service](https://www.arabtimesonline.com/news/home-delivery-of-civil-id-cards-an-optional-service). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n109"></a>N109. Arab Times, 30 Jan 2025. [Kuwait banks lift minimum salary limit for opening an account](https://www.arabtimesonline.com/news/kuwait-banks-lift-minimum-salary-limit-for-opening-an-account). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n110"></a>N110. Arab Times (Kuwait), 2 Apr 2026. [Kuwait Warns Private Firms Over Salary Delays, Tightens Wage Monitoring](https://www.arabtimesonline.com/news/kuwait-warns-private-firms-over-salary-delays-tightens-wage-monitoring). Accessed 9 Nov 2026.
-- <a id="n111"></a>N111. Al Ahli Bank of Kuwait (ABK). [Al Amel (labour salary account)](https://abk.eahli.com/en/accounts/salary/alamel/). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n112"></a>N112. Burgan Bank, 1 Apr 2026. [Al Rateb Account brochure](https://burgan.com/en/documents/194/T-13805-BB-Al_Rateb-e-Brochure-E-270426.pdf). Accessed 9 Nov 2026.
-- <a id="n113"></a>N113. Gigago, 11 Feb 2025. [Prepaid Kuwait SIM Cards for Tourists: A-Z Guide](https://gigago.com/kuwait-sim-card/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n114"></a>N114. Accura Scan. [Ooredoo Kuwait Automates SIM Registration Process with Accura Scan](https://accurascan.com/?p=44296). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n115"></a>N115. bdnews24.com, 6 Jul 2025. [Visa brokers inflate Kuwait labour migration costs as Bangladeshis pay 30 times official rate](https://bdnews24.com/bangladesh/4d03a4e111f4). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n116"></a>N116. Arab Times, 17 May 2026. [Worker wins case over six-month salary delay](https://www.arabtimesonline.com/news/worker-wins-case-over-six-month-salary-delay/). Accessed 9 Nov 2026.
-- <a id="n117"></a>N117. Arab Times, 6 Oct 2025. [How to Recover Unpaid Salaries as an Expat in Kuwait](https://www.arabtimesonline.com/news/how-to-recover-unpaid-salaries-as-an-expat-in-kuwait). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n118"></a>N118. Mesfer Law (Kuwait law firm site, full Arabic text), 4 Jun 2017. [PAM Decision 14 of 2017 on the minimum wage in the private and oil sectors](https://mesferlaw.com/%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%82%D9%88%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D8%A9-%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D9%82%D9%85-14/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n119"></a>N119. Kuwait Times, 22 Oct 2026. [Sheikh Fahad: 'Law will apply to all' as firms face crackdown over unpaid wages](https://kuwaittimes.com/article/52117/kuwait/sheikh-fahad-law-will-apply-to-all-as-firms-face-crackdown-over-unpaid-wages/). Accessed 9 Nov 2026.
-- <a id="n120"></a>N120. Arab Times, 14 Feb 2026. [New Sahel service notifies workers of salary deductions](https://www.arabtimesonline.com/news/new-sahel-service-notifies-workers-of-salary-deductions). Accessed 9 Nov 2026.
-- <a id="n121"></a>N121. LAWSKW (Kuwait law portal, text as published in Kuwait Al-Youm 1348), 8 Jul 2017. [Law 85 of 2017 amending Law 6 of 2010 on labour in the private sector](https://lawskw.com/section/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-85-%D9%84%D8%B3%D9%86%D8%A9-2017-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A8%D8%B9%D8%B6-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-6-%D9%84%D8%B3%D9%86%D8%A9-2010-%D9%81%D9%8A-%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n122"></a>N122. ARY News, 21 May 2026. [Kuwait bans outdoor labour work from June to August 2026](https://arynews.tv/kuwait-enforces-summer-work-restrictions-due-to-hot-weather). Accessed 9 Nov 2026.
-- <a id="n123"></a>N123. Arab Times, 20 May 2026. [Kuwait bans outdoor work during peak summer hours from June to August](https://www.arabtimesonline.com/news/kuwait-bans-outdoor-work-during-peak-summer-hours-from-june-to-august/). Accessed 9 Nov 2026.
-- <a id="n124"></a>N124. Arab Times, 8 Jun 2026. [Company files to be suspended if midday outdoor work ban is violated](https://www.arabtimesonline.com/news/company-files-to-be-suspended-if-midday-outdoor-work-ban-is-violated/). Accessed 9 Nov 2026.
-- <a id="n125"></a>N125. Arab Times, 21 Dec 2025. [KD 100 fee set for expat families' health insurance](https://www.arabtimesonline.com/news/kd-100-fee-set-for-expat-families-health-insurance). Accessed 9 Nov 2026.
-- <a id="n126"></a>N126. Kuwait Times, 4 Dec 2024. [Curbs on 60+ expats scrapped](https://kuwaittimes.com/article/21936/kuwait/other-news/curbs-on-60-expats-scrapped). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n127"></a>N127. Arab Times, 30 Nov 2024. [Kuwait revokes controversial 'over-60' work permit rule](https://www.arabtimesonline.com/news/kuwait-revokes-controversial-over-60-work-permit-rule). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n128"></a>N128. Prothom Alo, 14 Mar 2026. [ভিসা নবায়নের সুযোগ পাচ্ছেন মধ্যপ্রাচ্যের প্রবাসীরা](https://www.prothomalo.com/bangladesh/8gv5tgnc8e). Accessed 23 Nov 2026.
-- <a id="n129"></a>N129. Prothom Alo, 11 Jun 2026. [কুয়েত: এক অ্যাপের শত সেবায় বদলেছে নাগরিক সেবার চিত্র, বাংলাদেশ কোথায়](https://nagorik.prothomalo.com/durporobash/ge3w1yo43f). Accessed 23 Nov 2026.
-- <a id="n130"></a>N130. Arab Times, 4 Jan 2025. [Expats face hefty fines under Kuwait's new residency law](https://www.arabtimesonline.com/news/expats-face-hefty-fines-under-kuwaits-new-residency-law). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n131"></a>N131. Arab Times, 21 May 2025. [Absconding Accusations in Kuwait? Know Your Legal Rights Now](https://www.arabtimesonline.com/news/absconding-accusations-in-kuwait-know-your-legal-rights-now). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n132"></a>N132. bdnews24.com, 11 Jan 2025. [কুয়েতে সংকটে ৮০ বাংলাদেশি শ্রমিক, দূতাবাসের উদ্যোগে সমাধানের চেষ্টা](https://bangla.bdnews24.com/probash/52b49b1550c4). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n133"></a>N133. HFW (law firm), 15 Dec 2025. [Kuwait rolls out new anti-narcotics law](https://www.hfw.com/insights/kuwait-rolls-out-new-anti-narcotics-law-unifying-the-comprehensive-legal-framework-on-drug-control/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n134"></a>N134. Kuwait Times, 26 Nov 2025. [Kuwait issues new anti-drug law](https://kuwaittimes.com/article/36271/kuwait/kuwait-issues-new-anti-drug-law/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n135"></a>N135. Prothom Alo, 28 Feb 2026. [কাতার, আমিরাত, কুয়েতসহ মধ্যপ্রাচ্যের ৬ দেশের প্রবাসী বাংলাদেশিদের জন্য জরুরি বার্তা](https://www.prothomalo.com/bangladesh/qujb76fbeq). Accessed 23 Nov 2026.
-- <a id="n136"></a>N136. Prothom Alo, 7 Nov 2026. [ফেসবুকে স্ত্রীর ছবি পোস্ট করায় বন্ধুকে খুন, প্রবাসী বাংলাদেশির বিরুদ্ধে মৃত্যুদণ্ডের রায় কুয়েতি আদালতের](https://www.prothomalo.com/world/middle-east/omfc4n5olf). Accessed 23 Nov 2026.
-- <a id="n137"></a>N137. KUWAIT INfORMATION (YouTube), 8 Jun 2026. ["কোম্পানি আপনার নামে মামলা দিয়েছে? ১ মিনিটে চেক করুন! (২০২৬ আপডেট)" @KuwaitCareerGuide](https://www.youtube.com/watch?v=Pp923JYf0Sg). Accessed 17 Dec 2026.
-- <a id="n138"></a>N138. Gulf News, 21 Apr 2025. [Kuwait's new traffic law explained](https://gulfnews.com/world/gulf/kuwait/kuwaits-new-traffic-law-explained-tougher-penalties-expats-limited-to-one-car-and-jail-for-red-light-violations-1.500099926). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n139"></a>N139. Arab Times, 8 Oct 2025. [One serious traffic offense in Kuwait can end expat's residency](https://www.arabtimesonline.com/news/one-serious-traffic-offense-in-kuwait-can-end-expats-residency). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n140"></a>N140. Arab Times (Kuwait), 28 Sep 2025. [Thousands Of Kuwaitis And Expats Barred From Leaving Kuwait](https://www.arabtimesonline.com/news/thousands-of-kuwaitis-and-expats-barred-from-leaving-kuwait). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n141"></a>N141. Daily Times (Pakistan), 7 Aug 2026. [Kuwait imposes over 4,300 travel bans on debtors](https://dailytimes.com.pk/1534962/kuwait-imposes-over-4300-travel-bans-on-debtors/). Accessed 9 Nov 2026.
-- <a id="n142"></a>N142. Arab Times (Kuwait), citing KUNA, 18 Feb 2025. [Kuwait restores imprisonment for evasive debtors in new law](https://www.arabtimesonline.com/news/kuwait-restores-imprisonment-for-evasive-debtors-in-new-law). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n143"></a>N143. Arab Times (Kuwait) / Al-Seyassah, 1 May 2025. [Assets unlocked, exit still blocked](https://www.arabtimesonline.com/news/assets-unlocked-exit-still-blocked). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n144"></a>N144. Gulf News, 2 Jun 2024. [Expatriates convicted of financial crimes face a travel ban in Kuwait](https://gulfnews.com/world/gulf/kuwait/expatriates-convicted-of-financial-crimes-face-a-travel-ban-in-kuwait-1.1717325191033). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n145"></a>N145. Arab Times (Kuwait) / Al-Seyassah, 16 Feb 2026. [Debt Recovery and Travel Ban Orders Drive Enforcement Figures in Kuwait](https://www.arabtimesonline.com/news/debt-recovery-and-travel-ban-orders-drive-enforcement-figures-in-kuwait). Accessed 9 Nov 2026.
-- <a id="n146"></a>N146. Arab Times (Kuwait), 10 Mar 2025. [Justice Ministry launches new single-trip request service on Sahel for travel ban defendants](https://www.arabtimesonline.com/news/justice-ministry-launches-new-single-trip-request-service-on-sahel-for-travel-ban-defendants). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n147"></a>N147. Gulf News, 30 Jul 2026. [Kuwait launches digital labour violations reporting service on Sahel app](https://gulfnews.com/world/gulf/kuwait/kuwait-launches-digital-labour-violations-reporting-service-on-sahel-app-1.500625479). Accessed 17 Dec 2026.
-- <a id="n148"></a>N148. Arab Times, 26 Aug 2024. [New Digital Tools Empower Kuwait's Private Sector Workers to File Complaints and Track Absences](https://www.arabtimesonline.com/news/new-digital-tools-empower-kuwaits-private-sector-workers-to-file-complaints-and-track-absences). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n149"></a>N149. Palaboy OFW (YouTube), 5 Jan 2026. [How to Report Human Rights Complaints via Sahel App Kuwait?](https://www.youtube.com/watch?v=mMR3CE_pxwY). Accessed 17 Dec 2026.
-- <a id="n150"></a>N150. Arab Times, 15 May 2025. [Delayed Salaries in Kuwait? Here's How to Fight Back Legally](https://www.arabtimesonline.com/news/delayed-salaries-in-kuwait-heres-how-to-fight-back-legally). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n151"></a>N151. KuwaitExpat (guide site), 9 Dec 2026. [How to Check Absconding Case in Kuwait (Online & Mobile Guide)](https://kuwaitexpat.com/?p=4293). Accessed 17 Dec 2026.
-- <a id="n152"></a>N152. Rajeev Oommen (YouTube), 7 May 2026. [🚨 പ്രവാസികൾ സൂക്ഷിക്കുക! കുവൈറ്റിലെ അബ്സ്കോണ്ടിങ് ചതിക്കുഴികൾ | Kuwait Absconding Rules 2026](https://www.youtube.com/watch?v=o3WUJhzLNjc). Accessed 17 Dec 2026.
-- <a id="n153"></a>N153. Arab Times, 20 May 2016. [Decision issued on transfer fees](https://www.arabtimesonline.com/news/decision-issued-transfer-fees). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n154"></a>N154. Gulf News, 6 Jun 2025. [Kuwait ends fee exemptions for work visa transfers](https://gulfnews.com/world/gulf/kuwait/kuwait-ends-fee-exemptions-for-work-visa-transfers-1.500154795). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n155"></a>N155. Gulf News, 15 Jan 2026. [Kuwait introduces multiple-trip exit permits for expatriate workers in digital overhaul](https://gulfnews.com/world/gulf/kuwait/kuwait-introduces-multiple-trip-exit-permits-for-expatriate-workers-in-digital-overhaul-1.500409187). Accessed 17 Dec 2026.
-- <a id="n156"></a>N156. Arab Times, 1 Jul 2025. [35,000 exit permits issued as Kuwait's new travel rule enforced](https://www.arabtimesonline.com/news/35000-exit-permits-issued-as-kuwaits-new-travel-rule-enforced). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n157"></a>N157. Planetgoa (YouTube), 5 Jul 2025. [KUWAIT EXIT PERMIT - STEPS IN APPLYING IN SAHEL APP](https://www.youtube.com/watch?v=rlK_0jjKpIA). Accessed 17 Dec 2026. Possibly outdated.
-- <a id="n158"></a>N158. Arab Times, 2 Sep 2025. [How to get exit permits even without the Sahel app](https://www.arabtimesonline.com/news/how-to-get-exit-permits-even-without-the-sahel-app). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n159"></a>N159. Arab Times, 20 Jul 2025. [Employer delaying your exit permit? File a complaint now](https://www.arabtimesonline.com/news/employer-delaying-your-exit-permit-file-a-complaint-now). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n160"></a>N160. AimGulf (YouTube), 17 Dec 2026. [Kuwait Exit Permit Rules: Don't Get Stopped at the Airport](https://www.youtube.com/watch?v=1XXayvycewo). Accessed 17 Dec 2026.
-- <a id="n161"></a>N161. Singhspeakskw (YouTube), 3 Mar 2026. [How To Apply Exit Permit Without Sahel App](https://www.youtube.com/watch?v=382dsCUA9FM). Accessed 17 Dec 2026.
-- <a id="n162"></a>N162. Kuwait Times, 6 Sep 2023. [Justice ministry bills added to expat travel conditions](https://kuwaittimes.com/justice-ministry-bills-added-to-expat-travel-conditions). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n163"></a>N163. Arab Times, 20 Oct 2025. [Salary too low? Here's the truth about bringing children over 5 to Kuwait on dependent visas](https://www.arabtimesonline.com/news/salary-too-low-heres-the-truth-about-bringing-children-over-5-to-kuwait-on-dependent-visas). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n164"></a>N164. Arab Times, 11 May 2025. [How to obtain a child's passport and visa in Kuwait](https://www.arabtimesonline.com/news/how-to-obtain-a-childs-passport-and-visa-in-kuwait). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n165"></a>N165. risingbd.com, 24 May 2025. [There is no free visa in Kuwait: Ambassador Tareq Hossain (Bangla)](https://www.risingbd.com/amp/news/607768). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n166"></a>N166. Kuwait Times, 6 Mar 2018. [Only article 20 visa ban for Bangladeshis](https://kuwaittimes.com/only-article-20-visa-ban-for-bangladeshis). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n167"></a>N167. Human Rights Watch, 30 Jun 2015. [Kuwait: New Law a Breakthrough for Domestic Workers](https://www.hrw.org/news/2015/06/30/kuwait-new-law-breakthrough-domestic-workers). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n168"></a>N168. ARY News, 1 Feb 2026. [Kuwait: Domestic Workers Entitled to One-Month Indemnity for Each Year of Service](https://arynews.tv/kuwait-domestic-workers-entitled-to-one-month-indemnity-for-each-year-of-service). Accessed 9 Nov 2026.
-- <a id="n169"></a>N169. BSS (Bangladesh Sangbad Sangstha), 4 Feb 2025. [Dhaka, Kuwait discuss safeguards for Bangladeshi expatriates](https://www.bssnews.net/news/243746). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n170"></a>N170. Gulf News, 9 Jan 2024. [Kuwait sets fee limits for hiring domestic workers](https://gulfnews.com/world/gulf/kuwait/kuwait-sets-fee-limits-for-hiring-domestic-workers-1.100313688). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n171"></a>N171. Gulf News, 6 Jul 2024. [Kuwait sets new standards for domestic worker recruitment; fees include travel costs](https://gulfnews.com/world/gulf/kuwait/kuwait-sets-new-standards-for-domestic-worker-recruitment-fees-include-travel-costs-1.1720263886618). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n172"></a>N172. Gulf News, 7 Jun 2026. [Kuwait launches new visa service for workers and drivers, tightens eligibility rules](https://gulfnews.com/world/gulf/kuwait/kuwait-launches-new-visa-service-for-workers-and-drivers-tightens-eligibility-rules-1.500565879). Accessed 9 Nov 2026.
-- <a id="n173"></a>N173. Gulf News, 14 May 2026. [Kuwait launches online domestic driver visa service through Sahel app](https://gulfnews.com/world/gulf/kuwait/kuwait-launches-online-domestic-driver-visa-service-through-sahel-app-1.500540036). Accessed 9 Nov 2026.
-- <a id="n174"></a>N174. Gulf News, 15 Jul 2025. [Kuwait shuts down 25 domestic worker agencies amid crackdown](https://gulfnews.com/world/gulf/kuwait/kuwait-shuts-down-25-domestic-worker-agencies-amid-crackdown-1.500197939). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n175"></a>N175. mohamah.net (Arab lawyers' site), 29 Aug 2017. [A reading of the Kuwaiti Domestic Workers Law (Arabic)](https://www.mohamah.net/law/?p=78533). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n176"></a>N176. Times Kuwait, 1 Feb 2021. [PAM underlines 4 procedures to deal with absconding domestic workers](https://timeskuwait.com/news/pam-underlines-4-procedures-to-deal-with-absconding-domestic-workers). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n177"></a>N177. Gulf Labour Markets, Migration and Population (GLMM), Gulf Research Center. [Kuwait: Ministerial Decision No. 2302 of 2016 issuing the implementing regulations of Law 68/2015 (abstract)](https://gulfmigration.grc.net/kuwait-ministerial-decision-no-2302-of-2016-issuing-the-implementing-regulations-of-law-no-68-of-2015-on-domestic-workers/). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n178"></a>N178. Kuwait Times, 13 Jul 2016. [MoI sets KD 60 as monthly minimum wage for maids](https://kuwaittimes.com/moi-sets-kd-60-as-monthly-minimum-wage-for-maids). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n179"></a>N179. Arab Times, 8 Jul 2023. [Domestic worker can file two types of complaints](https://www.arabtimesonline.com/news/domestic-worker-can-file-two-types-of-complaints). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n180"></a>N180. Arab Times, 4 Mar 2025. [Domestic Worker Recruitment Department registers 418 complaints](https://www.arabtimesonline.com/news/domestic-worker-recruitment-department-registers-418-complaints). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n181"></a>N181. US Department of State, 30 Sep 2026. [2026 Trafficking in Persons Report: Kuwait](https://www.state.gov/reports/2026-trafficking-in-persons-report/kuwait/). Accessed 9 Nov 2026.
-- <a id="n182"></a>N182. Arab Times, 3 Aug 2025. [Work visa disputes and shelter intakes surge in Kuwait](https://www.arabtimesonline.com/news/work-visa-disputes-and-shelter-intakes-surge-in-kuwait). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n183"></a>N183. Arab Times, 23 Feb 2025. [Kuwait opens shelter center for male expatriate workers in Hawalli](https://www.arabtimesonline.com/news/kuwait-opens-shelter-center-for-male-expatriate-workers-in-hawalli). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n184"></a>N184. PortuBangla (citing BSS), 8 Sep 2026. [30 labour welfare wings in 27 countries, parliament told (Bangla)](https://portubangla.com/bangladesh-labour-welfare-wings-27-countries/). Accessed 17 Dec 2026.
-- <a id="n185"></a>N185. Arab Times, 21 May 2025. [Absconding accusations in Kuwait: know your legal rights now](https://www.arabtimesonline.com/news/absconding-accusations-in-kuwait-know-your-legal-rights-now). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n186"></a>N186. Arab Times, 12 Sep 2024. [No more transfers of domestic workers to the private sector](https://arabtimesonline.com/news/no-more-transfers-of-domestic-workers-to-the-private-sector). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n187"></a>N187. Gulf News, 7 Jul 2024. [Kuwait sets terms for domestic worker transfer to private sector](https://gulfnews.com/world/gulf/kuwait/kuwait-sets-terms-for-domestic-worker-transfer-to-private-sector-1.103438355). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n188"></a>N188. Gulf News, 10 Jul 2025. [Domestic workers in Kuwait not subject to exit permit rule, manpower authority confirms](https://gulfnews.com/world/gulf/kuwait/domestic-workers-in-kuwait-not-subject-to-exit-permit-rule-manpower-authority-confirms-1.500192806). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n189"></a>N189. U.S. Embassy Kuwait, 28 Apr 2026. [Security Alert – U.S. Embassy Kuwait – April 28, 2026](https://kw.usembassy.gov/security-alert-u-s-embassy-kuwait-april-28-2026/). Accessed 9 Nov 2026.
-- <a id="n190"></a>N190. The Business Standard, 21 May 2026. [Can Bangladesh's nurses capitalise on surging global demand?](https://www.tbsnews.net/features/panorama/can-bangladeshs-nurses-capitalise-surging-global-demand-1445416). Accessed 9 Nov 2026.
-- <a id="n191"></a>N191. The Financial Express, 23 Jun 2023. [Kuwait wants to hire Bangladeshi medical staff on G2G basis](https://thefinancialexpress.com.bd/national/kuwait-wants-to-hire-bangladeshi-medical-staff-on-g2g-basis). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n192"></a>N192. Kuwait Times, 1 Jun 2022. [First batch of nurses from Bangladesh arrive in Kuwait](https://kuwaittimes.com/first-batch-of-nurses-from-bangladesh-arrive-in-kuwait). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n193"></a>N193. The Financial Express, 24 Sep 2022. [267 nurses fly to Kuwait in last 3 months](https://today.thefinancialexpress.com.bd/print/267-nurses-fly-to-kuwait-in-last-3-months-1663950982). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n194"></a>N194. Prothom Alo, 23 Aug 2025. [সরকারিভাবে বোয়েসেলের মাধ্যমে ১০০ জন নার্স নেবে কুয়েত](https://www.prothomalo.com/bangladesh/qgsnh9gh1a). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n195"></a>N195. Neelim Healthcare Consulting, 24 Sep 2026. [Kuwait MOH Licensing 2026: New Rules and What's Changed](https://neelim.com/blog/kuwait-moh-licensing-new-rules-2026-guide). Accessed 9 Nov 2026.
-- <a id="n196"></a>N196. Arab Times, 28 May 2025. [Kuwait cracks down on family visa abuse, MoI summons sponsors](https://www.arabtimesonline.com/news/kuwait-cracks-down-on-family-visa-abuse-moi-summons-sponsors). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n197"></a>N197. Al-Rai, 23 Nov 2025. [New residency law: a full restructuring of fees and conditions](https://www.alraimedia.com/article/1747701/محليات/أخبار-محلية/قانون-الإقامة-الجديد-هيكلة-كاملة-للرسوم-والشروط). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n198"></a>N198. Bangladesh Monitor, 8 Nov 2021. [Special permission needed for a Kuwait visa (Kuwaiter visa pete lagbe bishesh onumoti)](https://www.bangladeshmonitor.com.bd/bn/special-permission-is-required-to-get-a-visa-to-kuwait). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n199"></a>N199. Gulf News, 28 May 2025. [Expats in Kuwait given 30 days to comply with salary rule or send families home](https://gulfnews.com/world/gulf/kuwait/expats-in-kuwait-given-30-days-to-comply-with-salary-rule-or-send-families-home-1.500142009). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n200"></a>N200. Kuwait Times, 12 Aug 2025. [Family visit visas open to all, 'no salary cap needed'](https://kuwaittimes.com/article/31793/kuwait/family-visit-visas-open-to-all-no-salary-cap-needed/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n201"></a>N201. Arab Times, 15 Feb 2026. [Converting parents' visit visa to dependent visa in Kuwait](https://www.arabtimesonline.com/news/converting-parents-visit-visa-to-dependent-visa-in-kuwait-here-is-what-you-need-to-know). Accessed 9 Nov 2026.
-- <a id="n202"></a>N202. Al-Anba, 21 Dec 2025. [Health insurance fees officially raised for residence and dependents](https://www.alanba.com.kw/1338171). Accessed 9 Nov 2026.
-- <a id="n203"></a>N203. Arab Times, 12 Jan 2026. [How to transfer from a work visa to a family visa in Kuwait](https://www.arabtimesonline.com/news/how-to-transfer-from-a-work-visa-to-a-family-visa-in-kuwait). Accessed 9 Nov 2026.
-- <a id="n204"></a>N204. Gulf News, 24 Dec 2025. [Kuwait sets entry and visit visa fees at KD10 a month under new regulations](https://gulfnews.com/world/gulf/kuwait/kuwait-sets-entry-and-visit-visa-fees-at-kd10-a-month-under-new-regulations-1.500389708). Accessed 9 Nov 2026.
-- <a id="n205"></a>N205. Arab Times, 29 Dec 2025. [Kuwait simplifies travel with 5-minute visit visa](https://www.arabtimesonline.com/news/kuwait-simplifies-travel-with-5-minute-visit-visa). Accessed 9 Nov 2026.
-- <a id="n206"></a>N206. Arab Times, 16 Oct 2025. [Kuwait's e-Visa Platform Sees Surge in Applications, 235,000 Visas Approved](https://www.arabtimesonline.com/news/kuwaits-e-visa-platform-sees-surge-in-applications-235000-visas-approved). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n207"></a>N207. Fragomen, 19 Jun 2026. [Kuwait: Commercial Visit Visa Issuance Temporarily Suspended](https://www.fragomen.com/insights/kuwait-commercial-visit-visa-issuance-temporarily-suspended.html). Accessed 9 Nov 2026.
-- <a id="n208"></a>N208. Kuwait Times, 21 Dec 2025. [Health insurance hiked to KD 100](https://kuwaittimes.com/article/37466/kuwait/other-news/health-insurance-hiked-to-kd-100/). Accessed 9 Nov 2026.
-- <a id="n209"></a>N209. Kuwait Times, 13 Aug 2025. [Family visit visas to Kuwait valid for up to one year: official](https://kuwaittimes.com/article/31838/kuwait/other-news/family-visit-visas-to-kuwait-valid-for-up-to-one-year-official/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n210"></a>N210. Arab Times, 14 Aug 2025. [Kuwait Welcomes the World, Keeps Ban on Israelis](https://www.arabtimesonline.com/news/kuwait-welcomes-the-world-keeps-ban-on-israelis). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n211"></a>N211. Arab Times, 13 Oct 2025. [Parents 60+ and Kuwait Visit Visas: What You Need to Know](https://www.arabtimesonline.com/news/parents-60-and-kuwait-visit-visas-what-you-need-to-know). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n212"></a>N212. Khaleej Times, 17 Aug 2025. [Kuwait: 4 visas under new online system explained; fees, duration, how to apply](https://www.khaleejtimes.com/world/gulf/kuwait-4-visas-under-new-online-system-explained-fees-duration-how-to-apply). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n213"></a>N213. Khobor Sangjog, 27 Aug 2025. [Kuwait eases family and tourist visas (Family o tourist visa shohoj korlo Kuwait)](https://www.khoborsangjog.com/87533). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n214"></a>N214. Gulf News, 22 Jun 2025. [Kuwait approves 7-day transit visas for GCC residents and Europeans](https://gulfnews.com/world/gulf/kuwait/kuwait-approves-7-day-transit-visas-for-gcc-residents-and-europeans-1.500172565). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n215"></a>N215. Kuwait Times, 13 Jan 2024. [Kuwait University to maintain fees for foreign students](https://kuwaittimes.com/article/10075/kuwait/other-news/kuwait-university-to-maintain-fees-for-foreign-students/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n216"></a>N216. Gulf News, 2 Aug 2026. [Kuwait introduces KD150 fee to convert visit visas into residency permits](https://gulfnews.com/world/gulf/kuwait/kuwait-introduces-kd150-fee-to-convert-visit-visas-into-residency-permits-1.500628331). Accessed 9 Nov 2026.
-- <a id="n217"></a>N217. UNHCR. [Kuwait: Rights Mapping and Analysis Platform](https://rimap.unhcr.org/countries/kuwait). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n218"></a>N218. US Department of State, 12 Aug 2025. [2024 Country Reports on Human Rights Practices: Kuwait](https://www.state.gov/reports/2024-country-reports-on-human-rights-practices/kuwait). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n219"></a>N219. ARY News, 13 Jan 2026. [Kuwait eases civil registration rules for newborns](https://arynews.tv/kuwait-eases-civil-registration-rules-for-newborns). Accessed 9 Nov 2026.
-- <a id="n220"></a>N220. Arab Times (Kuwait), 28 Aug 2025. [Kuwait nabs 6 Egyptians and 2 Kuwaitis in Money laundering operation](https://www.arabtimesonline.com/news/kuwait-ministry-of-interior-busts-illegal-money-transfer-network). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n221"></a>N221. The Business Standard, 5 Dec 2024. [As remittance grows, can hundi be reined in?](https://www.tbsnews.net/node/1011376). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n222"></a>N222. The Business Standard, 3 Aug 2026. [BFIU to freeze 14,000 more MFS accounts over online gambling, hundi links](https://www.tbsnews.net/bangladesh/bfiu-freeze-14000-more-mfs-accounts-over-online-gambling-hundi-links-1505811). Accessed 9 Nov 2026.
-- <a id="n223"></a>N223. bKash Limited. [Money Transfer Service (international remittance partners)](https://www.bkash.com/en/products-services/remittance/money-transfer-service). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n224"></a>N224. Arab Times (Kuwait), 16 Jul 2025. [No Salary Transfers? No New Hires: Kuwait Suspends Private Sector Files](https://www.arabtimesonline.com/news/no-salary-transfers-no-new-hireskuwait-suspends-private-sector-files). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n225"></a>N225. Arab Times (Kuwait), 30 Jan 2025. [Kuwait banks lift minimum salary limit for opening an account](https://www.arabtimesonline.com/news/kuwait-banks-lift-minimum-salary-limit-for-opening-an-account). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n226"></a>N226. ARY News, citing Arab Times, 23 Apr 2026. [Kuwait sets new rule for all online overseas money transfers](https://arynews.tv/kuwait-mobile-id-application-for-online-overseas-money-transfers). Accessed 9 Nov 2026.
-- <a id="n227"></a>N227. Arab Times (Kuwait) / Al-Seyassah, 23 Mar 2026. [Kuwait Exchange Market Benefits from Online Transfers and Expat Remittances](https://www.arabtimesonline.com/news/kuwait-exchange-market-benefits-from-online-transfers-and-expat-remittances). Accessed 9 Nov 2026.
-- <a id="n228"></a>N228. World Bank, Remittance Prices Worldwide, 26 Aug 2025. [Sending money from Kuwait to Bangladesh (data collected 10 July - 26 August 2025)](https://remittanceprices.worldbank.org/corridor/KW/BD). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n229"></a>N229. Arab Times, 18 Mar 2025. [Did You Know? Kuwait Deports 3,000 Expats Every Month & Banned from Reentry!](https://www.arabtimesonline.com/news/did-you-know-kuwait-deports-3000-expats-every-monthbanned-from-reentry). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n230"></a>N230. Arab Times, 7 Aug 2025. [Kuwait expels 127 Bangladeshi workers following wage protest](https://www.arabtimesonline.com/news/kuwait-expels-127-bangladeshi-workers-following-wage-protest/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n231"></a>N231. Gulf News, 9 Jan 2025. [No biometric fingerprinting, no travel, expats in Kuwait are told](https://gulfnews.com/world/gulf/kuwait/no-biometric-fingerprinting-no-travel-expats-in-kuwait-are-told-1.500013259). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n232"></a>N232. Kuwait Times, 14 Mar 2024. [3-month amnesty for visa violators](https://kuwaittimes.com/article/12101/kuwait/other-news/3-month-amnesty-for-visa-violators). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n233"></a>N233. Arab Times, 6 Jun 2024. [Kuwait amnesty benefits 35,000 expat offenders](https://arabtimesonline.com/news/kuwait-amnesty-benefits-35000-expat-offenders). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n234"></a>N234. Gulf News, 27 Aug 2024. [Kuwait: 65,000 illegals benefit from amnesty deadline](https://gulfnews.com/world/gulf/kuwait/kuwait-65000-illegals-benefit-from-amnesty-deadline-1.1724757366241). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n235"></a>N235. The Business Standard, 3 May 2020. [Bangladeshi migrants suffering in Kuwaiti deportation camps](https://www.tbsnews.net/bangladesh/bangladeshi-migrants-suffering-kuwaiti-deportation-camps-76780). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n236"></a>N236. The Daily Star Bangla, 15 Mar 2024. [কুয়েতে অবৈধ প্রবাসীদের সাধারণ ক্ষমা](https://bangla.thedailystar.net/abroad/news-567486). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n237"></a>N237. The Daily Star. [Crackdown in Kuwait: Undocumented Bangladeshis in trouble](https://www.thedailystar.net/backpage/news/crackdown-kuwait-undocumented-bangladeshis-trouble-1953093). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n238"></a>N238. Arab Times, 23 Aug 2022. [Visa transfer window opened for 'deceived' expats](https://www.arabtimesonline.com/news/visa-transfer-window-opened-for-deceived-expats). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n239"></a>N239. Kuwait Times, 28 Mar 2019. [10,000 expats who were cheated will not be deported](https://kuwaittimes.com/10000-expats-who-were-cheated-will-not-be-deported/). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n240"></a>N240. Khaleej Times, 1 Aug 2026. [1,253 arrested in Kuwait for violating residency and labour laws](https://www.khaleejtimes.com/world/gulf/kuwait-arrests-violating-residency-labour-laws). Accessed 9 Nov 2026.
-- <a id="n241"></a>N241. Kuwait Times (KUNA), 6 Aug 2026. [Security campaign leads to arrest of 48 residency violators](https://kuwaittimes.com/article/47743/kuwait/crime/security-campaign-leads-to-arrest-of-48-residency-violators/). Accessed 9 Nov 2026.
-- <a id="n242"></a>N242. Daily Inqilab, 19 Jul 2026. [কুয়েত থেকে অবৈধ প্রবাসীদের ফেরত পাঠানো হচ্ছে](https://dailyinqilab.com/national/article/918132). Accessed 9 Nov 2026.
-- <a id="n243"></a>N243. Gulf News, 2 Aug 2026. [Kuwait arrests 1,253 in security sweep, finds 36 children born out of wedlock](https://gulfnews.com/world/gulf/kuwait/kuwait-arrests-1253-in-security-sweep-finds-36-children-born-out-of-wedlock-1.500628456). Accessed 9 Nov 2026.
-- <a id="n244"></a>N244. Arab Times, 3 Jan 2026. [39,487 Expats Deported From Kuwait Last Year](https://www.arabtimesonline.com/news/39487-expats-deported-from-kuwait-last-year). Accessed 9 Nov 2026.
-- <a id="n245"></a>N245. Gulf News, 15 Aug 2024. [Biometric fingerprinting nets hundreds of outlaws in Kuwait](https://gulfnews.com/world/gulf/kuwait/biometric-fingerprinting-nets-hundreds-of-outlaws-in-kuwait-1.103847881). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n246"></a>N246. Biometric Update, 6 Jan 2025. [7% of Kuwait residents miss biometric registration deadline, face service freeze](https://www.biometricupdate.com/202501/7-of-kuwait-residents-miss-biometric-registration-deadline-face-service-freeze). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n247"></a>N247. Times Kuwait, 29 Jul 2024. [Talha deportation prison moving to former juvenile facility in Sulaibiya](https://timeskuwait.com/?p=20195). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n248"></a>N248. Global Detention Project. [Talha Detention Centre (Deportation Centre, Detention Department)](https://www.globaldetentionproject.org/countries/middle-east/kuwait/detention-centres/1900/talha-detention-centre-deporation-centre-detention-department). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n249"></a>N249. Kuwait Times (KUNA), 19 Aug 2024. [New deportation center opens](https://kuwaittimes.com/article/18026/kuwait/other-news/new-deportation-center-opens). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n250"></a>N250. Gulf News, 8 Oct 2024. [Kuwait deports 130,000 expats in four years, revamps detention facilities for smoother operations](https://gulfnews.com/world/gulf/kuwait/kuwait-deports-130000-expats-in-four-years-revamps-detention-facilities-for-smoother-operations-1.1728382617919). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n251"></a>N251. Arab Times, 17 Feb 2025. [Biometric Traps Forged Identities of Deported Expats From Kuwait](https://www.arabtimesonline.com/news/biometric-unveils-forged-identities-of-deported-expats-from-kuwait). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n252"></a>N252. Gulf News, 21 Feb 2025. [Kuwait: Biometric fingerprinting exposes false returnees](https://gulfnews.com/world/gulf/kuwait/kuwait-biometric-fingerprinting-exposes-false-returnees-1.500043132). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n253"></a>N253. bdnews24.com (Bangla), 4 Sep 2024. [কুয়েতে প্রবাসীদের কথা শুনতে গণশুনানি করবে দূতাবাস](https://bangla.bdnews24.com/probash/784df87248d6). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n254"></a>N254. Prothom Alo, 13 Feb 2024. [কুয়েতে বাবার মৃত্যু কীভাবে, ১৪ বছর ধরে সেই প্রশ্নের উত্তর খুঁজছেন সেলিম](https://www.prothomalo.com/bangladesh/ve9moyrg7t). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n255"></a>N255. Prothom Alo, 6 Mar 2026. [কুয়েতের মরুভূমিতে বাংলাদেশির মৃত্যু, পরিবারের দাবি ‘মাইন বিস্ফোরণ’](https://www.prothomalo.com/bangladesh/district/bqexvbe8pm). Accessed 23 Nov 2026.
-- <a id="n256"></a>N256. Arab Times (Kuwait), 11 Jun 2025. [No Travelling Out Of Kuwait Without an Exit Permit: New Rule for Expats](https://www.arabtimesonline.com/news/expat-workers-must-now-get-employer-approval-before-traveling). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n257"></a>N257. Arab Times (Kuwait), 18 Jul 2025. [New Kuwait Customs Rules for Gold, Currency, and Valuable Items](https://www.arabtimesonline.com/news/new-kuwait-customs-rules-for-gold-currency-and-valuable-items). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n258"></a>N258. Arab Times (Kuwait), 24 Feb 2026. [Now, Declare Cash Over KD 3,000 via Sahel App to Kuwait Customs](https://www.arabtimesonline.com/news/now-declare-cash-over-kd-3000-via-sahel-app-to-kuwait-customs). Accessed 9 Nov 2026.
-- <a id="n259"></a>N259. Arab Times (Kuwait) / Al-Seyassah, citing the Center for Government Communication, 19 Jul 2025. [Not Declaring Gold, Cash at Kuwait Airport Could Cost You Everything](https://www.arabtimesonline.com/news/not-declaring-gold-cash-at-kuwait-airport-could-cost-you-everything). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n260"></a>N260. Prothom Alo, 3 Oct 2025. [কুয়েত দূতাবাসের ‘দ্বৈত ছুটি’ নীতিতে প্রবাসীদের জীবন দুর্বিষহ](https://www.prothomalo.com/opinion/letter/q0w05lw3w2). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n58"></a>N58. Monir Mirza Eid (YouTube), 5 Nov 2025. [কুয়েতে ক্লিনার ভিসায় বেতন ৭৫ নাকী ৯০ দিনার | Kuwait ￼cleaner job salary | ভিসার খবর ২০২৬](https://www.youtube.com/watch?v=FPuqqwT2Td0). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n59"></a>N59. NK Ismail Vlogs (YouTube), 12 Nov 2026. [কুয়েতে এক মাসে কত ইনকাম করি? 💸🇰🇼 | কত ঘণ্টা ডিউটি, কত বেতন? | Kuwait Cleaner Salary 2026..](https://www.youtube.com/watch?v=LeesMO3Yy0c). Accessed 17 Dec 2026.
+- <a id="n60"></a>N60. Monir Mirza Eid (YouTube), 16 Nov 2024. [কুয়েত রেস্টুরেন্টের কাজ কেমন | সুযোগ সুবিধা কি | Kuwait restaurant jobs | Monir Mirza Eid |](https://www.youtube.com/watch?v=iFeITDd04PE). Accessed 18 Dec 2026. Possibly outdated.
+- <a id="n61"></a>N61. BD Jahangir Vlog (YouTube), 19 Sep 2026. [কুয়েতে ওয়েল্ডিং কাজে এসে খুব খুশি! 😍 বেতন কত | কোম্পানির সুযোগ-সুবিধা জানুন](https://www.youtube.com/watch?v=cqnatKcE7ms). Accessed 17 Dec 2026.
+- <a id="n62"></a>N62. Arab Times, 24 Jul 2019. [4,000 expat workers not paid salaries for 4 months stage protest - Some staying illegally in Kuwait](https://www.arabtimesonline.com/news/4000-expat-workers-not-paid-salaries-for-4-months-stage-protest-some-staying-illegally-in-kuwait/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n63"></a>N63. Arab Times, 24 May 2026. [Kuwait Introduces New Labor Transfer Rules to Protect Workers from Employer Abuse](https://www.arabtimesonline.com/news/kuwait-introduces-new-labor-transfer-rules-to-protect-workers-from-employer-abuse/). Accessed 9 Nov 2026.
+- <a id="n64"></a>N64. Times Kuwait, 24 May 2026. [Kuwait eases job transfer rules, allows workers to switch employers before completing one year](https://timeskuwait.com/kuwait-eases-job-transfer-rules-allows-workers-to-switch-employers-before-completing-one-year/). Accessed 9 Nov 2026.
+- <a id="n65"></a>N65. Arab Times, 1 Oct 2024. [New rules for transferring from Government projects to Private sector](https://www.arabtimesonline.com/news/new-guidelines-set-for-transferring-workers-from-government-projects-to-private-sector). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n66"></a>N66. Gulf Labour Markets, Migration and Population (GLMM), Gulf Research Center, 26 Jun 2016. [Kuwait: Law No. 68 of 2015 Regarding Domestic Workers (abstract)](https://gulfmigration.grc.net/kuwait-ministerial-decree-no-68-of-2015regarding-domestic-workers/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n67"></a>N67. Arab Times, 8 Mar 2026. [Absent from Work? Report Directly to Manpower via As'hal Platform Now](https://www.arabtimesonline.com/news/absent-from-work-report-directly-to-manpower-via-ashal-platform-now). Accessed 9 Nov 2026.
+- <a id="n68"></a>N68. Arab Times, 27 Jul 2025. [19,000 Expats Deported, Blacklisted, and Fingerprinted from Kuwait](https://www.arabtimesonline.com/news/19000-expats-deported-blacklisted-and-fingerprinted-from-kuwait). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n69"></a>N69. Bridge Bangla 24, 24 May 2025. [কুয়েতে 'ফ্রি ভিসার' নামে ভয়াবহ প্রতারণা, প্রবাসীদের জন্য সতর্কবার্তা রাষ্ট্রদূতের](https://www.bridgebangla24.com/migration/news/876). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n70"></a>N70. Al-Rai, 25 Aug 2024. [الداخلية: أكثر من 65 ألف مخالف لقانون الإقامة استفادوا من مهلة تعديل أوضاعهم](https://www.alraimedia.com/article/1698942/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-65-%D8%A3%D9%84%D9%81-%D9%85%D8%AE%D8%A7%D9%84%D9%81-%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%88%D8%A7-%D9%85%D9%86-%D9%85%D9%87%D9%84%D8%A9-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A3%D9%88%D8%B6%D8%A7%D8%B9%D9%87%D9%85). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n71"></a>N71. Gulf News, 9 Jan 2025. [Kuwait's new residency law excludes long-time illegals](https://gulfnews.com/world/gulf/kuwait/kuwaits-new-residency-law-excludes-long-time-illegals-1.500012709). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n72"></a>N72. Probashi Bangla Vlog (YouTube), 30 Jun 2024. [৭ লাখ টাকা দিয়ে কুয়েত এসে বেতন কত পায় জানেন | Kuwait না আসায় ভালো ছিল | Kuwait Visa News Today](https://www.youtube.com/watch?v=iqerLe4-DSg). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n73"></a>N73. Probashi Bangla Vlog (YouTube), 18 Jun 2024. [কুয়েতে ক্লিনার কাজে এসে ফাইসা গেছে অনেক প্রবাসী বাংলাদেশি | Kuwait Cleaner Job](https://www.youtube.com/watch?v=53jrTI-Q9i4). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n74"></a>N74. BD Jahangir Vlog (YouTube), 18 Aug 2025. [কুয়েতে ক্লিনার কাজে মাসে বেতন কত এবং খরচ কত হয় | Kuwait Cleaning Company | Cleaner Job Kuwait](https://www.youtube.com/watch?v=12kDui-a7Ms). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n75"></a>N75. BD Jahangir Vlog (YouTube), 25 Apr 2026. [৯ লাখ টাকা দিয়ে কুয়েত | ক্লিনার কাজে বেতন পায় কত😱 Kuwait Cleaner Salary](https://www.youtube.com/watch?v=vyXp_jRGQqQ). Accessed 17 Dec 2026.
+- <a id="n76"></a>N76. Monir Mirza Eid (YouTube), 19 Nov 2025. [জীবনে বড় ভূল করছি কুয়েতে ক্লিনার ভিসায় | Kuwait cleaner job salary | ভিসার খবর ২০২৬ |](https://www.youtube.com/watch?v=OjvF0RLPM9s). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n77"></a>N77. The Business Standard (YouTube), 6 Oct 2025. [কুয়েতে ব্যবসা? সুযোগ, ঝুঁকি ও সফলতার কৌশল | Business opportunities in Kuwait | The Business Standard](https://www.youtube.com/watch?v=vA41y4jfM0k). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n78"></a>N78. BD Jahangir Vlog (YouTube), 8 Aug 2026. [কুয়েতের বর্তমান পরিস্থিতি কেমন | প্রবাসীদের জন্য গুরুত্বপূর্ণ আপডেট | Kuwait](https://www.youtube.com/watch?v=IEjY5P4owSA). Accessed 17 Dec 2026.
+- <a id="n79"></a>N79. Monir Mirza Eid (YouTube), 19 Sep 2026. [কুয়েত মেয়েদের সুযোগ সুবিধা কেমন | প্রবাস মেয়েদের জন্য না 😱 Kuwait visa news | ​⁠@monirmirzaeid](https://www.youtube.com/watch?v=PXZ1twE__8I). Accessed 17 Dec 2026.
+- <a id="n80"></a>N80. Voice Of Probashi (YouTube), 29 Oct 2025. [কুয়েত শত শত প্রবাসী আকামা নবায়ন হচ্ছে। লাখ লাখ টাকা খরচ করে এসে বিপাকে এখন।](https://www.youtube.com/watch?v=JCpbXdFV_5M). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n81"></a>N81. BD Jahangir Vlog (YouTube), 22 Aug 2026. [কুয়েতে কোন কাজে কত টাকা বেতন | ৮ ঘণ্টা বনাম ১২ ঘণ্টার আয় | Kuwait Salary 2026](https://www.youtube.com/watch?v=4a7BsFO2j3M). Accessed 17 Dec 2026.
+- <a id="n82"></a>N82. BD Jahangir Vlog (YouTube), 21 Jan 2026. [কুয়েত ফ্রি ভিসা আকামা খরচ 2026 | বছরে কত টাকা লাগে | Kuwait Visa](https://www.youtube.com/watch?v=zTeMfThCSWw). Accessed 17 Dec 2026.
+- <a id="n83"></a>N83. Kuwait Times, 21 Dec 2025. [Health insurance hiked to KD 100](https://kuwaittimes.com/article/37466/kuwait/other-news/health-insurance-hiked-to-kd-100/). Accessed 9 Nov 2026.
+- <a id="n84"></a>N84. Jamuna TV (YouTube), 6 Oct 2026. [ফ্রি ভিসার নামে কুয়েতে দালালদের প্রতারণা; সতর্কতার পরামর্শ রাষ্ট্রদূতের | Kuwait Visa | Jamuna TV](https://www.youtube.com/watch?v=0itlHICgNIw). Accessed 17 Dec 2026.
+- <a id="n85"></a>N85. Life in Kuwait with Asikul (YouTube), 14 Oct 2025. [কুয়েতে সুন আহালি ফ্রি ভিসায় এসে কিভাবে কাজ খুঁজবেন?](https://www.youtube.com/watch?v=L7PciTgDE3g). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n86"></a>N86. Tushar Mia 16 (YouTube), 21 Jun 2024. [কুয়েত কৃষি কাজের ভিসা বেতন ৪০ হাজার টাকা, এবং কত টাকা লাগতে পারে এই কাজে আসতে!#kuwait](https://www.youtube.com/watch?v=qvmunt_tOkA). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n87"></a>N87. Arab Times, 29 Dec 2025. [Kuwait expats cannot stay abroad for more than six months under new rules](https://www.arabtimesonline.com/news/kuwait-expats-cannot-stay-abroad-for-more-than-six-months-under-new-rules). Accessed 9 Nov 2026.
+- <a id="n88"></a>N88. Al-Jarida (Kuwait), 24 Nov 2025. [Executive regulations of the new residency law (reproduces the text of Ministerial Decision 2249/2025)](https://www.aljarida.com/article/115537). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n89"></a>N89. Al-Rai (Kuwait), 23 Nov 2025. [The new residency law: a complete restructuring of fees and conditions](https://www.alraimedia.com/article/1747701/محليات/أخبار-محلية/قانون-الإقامة-الجديد-هيكلة-كاملة-للرسوم-والشروط). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n90"></a>N90. Gulf News, 7 Aug 2026. [Kuwait residency rules: Hundreds of expat visit visa conversion requests rejected under new decree](https://gulfnews.com/world/gulf/kuwait/hundreds-denied-kuwait-residency-conversion-under-new-rules-1.500633505). Accessed 9 Nov 2026.
+- <a id="n91"></a>N91. ITV BD, 2 Aug 2025. [কুয়েতে ভিসা দালালদের দৌরাত্ম্য কমেছে](https://www.itvbd.com/probash/230723/%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BF%E0%A6%B8%E0%A6%BE-%E0%A6%A6%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%8C%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%AE%E0%A7%8D%E0%A6%AF-%E0%A6%95%E0%A6%AE%E0%A7%87%E0%A6%9B%E0%A7%87). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n92"></a>N92. Bangladesh Monitor, Jul 2025. [কুয়েতে বাংলাদেশি শ্রমিকদের সর্বনিম্ন বেতন নির্ধারণ](https://www.bangladeshmonitor.com.bd/bn/minimum-salary-at-kuwait-set). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n93"></a>N93. Arab Times, 5 Apr 2025. [Kuwait requires degree checks for work permits](https://www.arabtimesonline.com/news/kuwait-requires-degree-checks-for-work-permits). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n94"></a>N94. Giva talks (YouTube), 31 Mar 2025. [How to download work permit / Iznamel through the Sahel app l Instructions in English l Givatalks](https://www.youtube.com/watch?v=jAsb3E5rFMU). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n95"></a>N95. Gulf News, 28 May 2024. [Kuwait to impose 150-dinar fee for new work permits starting June 1](https://gulfnews.com/world/gulf/kuwait/kuwait-to-impose-150-dinar-fee-for-new-work-permits-starting-june-1-1.102846293). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n96"></a>N96. Safe Airspace (OPSGROUP). [Kuwait – Safe Airspace](https://safeairspace.net/kuwait/). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n97"></a>N97. Arab Times, 10 Feb 2026. [How expat engineers can verify their degrees in Kuwait](https://www.arabtimesonline.com/news/how-expat-engineers-can-verify-their-degrees-in-kuwait). Accessed 9 Nov 2026.
+- <a id="n98"></a>N98. KPMG, 26 May 2026. [Kuwait: MOH implements updated expat medical screening rules under Wafid program](https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-131.html). Accessed 9 Nov 2026.
+- <a id="n99"></a>N99. Kuwait Times, 17 May 2026. [Wafid program updated, prices of meds slashed](https://kuwaittimes.com/article/43808/kuwait/other-news/wafid-program-updated-prices-of-meds-slashed/amp). Accessed 9 Nov 2026.
+- <a id="n100"></a>N100. Arab Times, 11 Jun 2025. [Kuwait Tightens Disease Screening for New Arrivals](https://www.arabtimesonline.com/news/kuwait-enforces-rigorous-health-checks-for-incoming-workers-official). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n101"></a>N101. MRRORS (Migrant-Rights.org), 24 May 2026. [Gulf Health Council updates GCC migrant medical screening regulations](https://www.mrrors.org/article/ghc-updates-gcc-migrant-medical-screening-regulations/). Accessed 9 Nov 2026.
+- <a id="n102"></a>N102. KUWAIT INfORMATION (YouTube), 25 Apr 2026. [🇰🇼 কুয়েত ভিসা স্ট্যাটাস চেক করার সহজ উপায় | Kuwait Visa Status Check Online 2026 #kuwaitvisa #kuwait](https://www.youtube.com/watch?v=9bZMQE2ci_E). Accessed 17 Dec 2026.
+- <a id="n103"></a>N103. BijoyLifeKuwait (YouTube), 18 Sep 2026. [কুয়েতের ভিসা আসল নাকি জাল? মোবাইলে অনলাইনে চেক করার নিয়ম 🇰🇼 প্রতারনা হতে সাবধান Kuwait #visa](https://www.youtube.com/watch?v=PRR0lR0P8Io). Accessed 17 Dec 2026.
+- <a id="n104"></a>N104. Arab Times, 12 Dec 2023. [New Operating Hours for Expat Health Checks in Kuwait](https://www.arabtimesonline.com/news/new-operating-hours-for-expat-health-checks-in-kuwait). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n105"></a>N105. Arab Times, 3 Apr 2025. [Kuwait screens over 500,000 expats annually to protect public health](https://www.arabtimesonline.com/news/over-500000-expats-screened-annually-in-kuwait-for-infectious-diseases). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n106"></a>N106. Al-Jarida, 27 Apr 2018. [Health: the medical examination regulation for workers is applied and GCC-approved](https://www.aljarida.com/articles/1524764043594428000). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n107"></a>N107. Arab Times, 15 May 2025. [Kuwait Bans Visas For Expats With Unclear HIV Tests](https://www.arabtimesonline.com/news/kuwait-bans-visas-for-expats-with-unclear-hiv-tests). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n108"></a>N108. Arab Times, 3 Nov 2025. [Leaving Kuwait? Make sure your biometrics are updated and verified](https://www.arabtimesonline.com/news/leaving-kuwait-make-sure-your-biometrics-are-updated-and-verified/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n109"></a>N109. Kuwait Times, 22 Dec 2025. [Higher insurance, iqama, visa fees become effective](https://kuwaittimes.com/article/37512/kuwait/other-news/higher-insurance-iqama-visa-fees-become-effective/). Accessed 9 Nov 2026.
+- <a id="n110"></a>N110. Fragomen, 1 Apr 2019. [Residence Permit Stickers Replaced with Civil Identification Cards for Entry and Exit](https://www.fragomen.com/insights/residence-permit-stickers-replaced-with-civil-identification-cards-for-entry-and-exit.html). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n111"></a>N111. Gulf News, 2 Aug 2023. [Kuwait Civil ID status check: Two ways to check online](https://gulfnews.com/living-in-uae/ask-us/kuwait-civil-id-status-check-two-ways-to-check-online-1.1690984055074). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n112"></a>N112. Arab Times, 30 Oct 2020. [Home delivery of Civil ID cards an optional service](https://www.arabtimesonline.com/news/home-delivery-of-civil-id-cards-an-optional-service). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n113"></a>N113. Arab Times, 30 Jan 2025. [Kuwait banks lift minimum salary limit for opening an account](https://www.arabtimesonline.com/news/kuwait-banks-lift-minimum-salary-limit-for-opening-an-account). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n114"></a>N114. Arab Times (Kuwait), 2 Apr 2026. [Kuwait Warns Private Firms Over Salary Delays, Tightens Wage Monitoring](https://www.arabtimesonline.com/news/kuwait-warns-private-firms-over-salary-delays-tightens-wage-monitoring). Accessed 9 Nov 2026.
+- <a id="n115"></a>N115. Al Ahli Bank of Kuwait (ABK). [Al Amel (labour salary account)](https://abk.eahli.com/en/accounts/salary/alamel/). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n116"></a>N116. Burgan Bank, 1 Apr 2026. [Al Rateb Account brochure](https://burgan.com/en/documents/194/T-13805-BB-Al_Rateb-e-Brochure-E-270426.pdf). Accessed 9 Nov 2026.
+- <a id="n117"></a>N117. Gigago, 11 Feb 2025. [Prepaid Kuwait SIM Cards for Tourists: A-Z Guide](https://gigago.com/kuwait-sim-card/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n118"></a>N118. Accura Scan. [Ooredoo Kuwait Automates SIM Registration Process with Accura Scan](https://accurascan.com/?p=44296). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n119"></a>N119. bdnews24.com, 6 Jul 2025. [Visa brokers inflate Kuwait labour migration costs as Bangladeshis pay 30 times official rate](https://bdnews24.com/bangladesh/4d03a4e111f4). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n120"></a>N120. Arab Times, 17 May 2026. [Worker wins case over six-month salary delay](https://www.arabtimesonline.com/news/worker-wins-case-over-six-month-salary-delay/). Accessed 9 Nov 2026.
+- <a id="n121"></a>N121. Arab Times, 6 Oct 2025. [How to Recover Unpaid Salaries as an Expat in Kuwait](https://www.arabtimesonline.com/news/how-to-recover-unpaid-salaries-as-an-expat-in-kuwait). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n122"></a>N122. Mesfer Law (Kuwait law firm site, full Arabic text), 4 Jun 2017. [PAM Decision 14 of 2017 on the minimum wage in the private and oil sectors](https://mesferlaw.com/%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D9%82%D9%88%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D8%A9-%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D9%82%D9%85-14/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n123"></a>N123. Kuwait Times, 22 Oct 2026. [Sheikh Fahad: 'Law will apply to all' as firms face crackdown over unpaid wages](https://kuwaittimes.com/article/52117/kuwait/sheikh-fahad-law-will-apply-to-all-as-firms-face-crackdown-over-unpaid-wages/). Accessed 9 Nov 2026.
+- <a id="n124"></a>N124. Arab Times, 14 Feb 2026. [New Sahel service notifies workers of salary deductions](https://www.arabtimesonline.com/news/new-sahel-service-notifies-workers-of-salary-deductions). Accessed 9 Nov 2026.
+- <a id="n125"></a>N125. LAWSKW (Kuwait law portal, text as published in Kuwait Al-Youm 1348), 8 Jul 2017. [Law 85 of 2017 amending Law 6 of 2010 on labour in the private sector](https://lawskw.com/section/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-85-%D9%84%D8%B3%D9%86%D8%A9-2017-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A8%D8%B9%D8%B6-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-6-%D9%84%D8%B3%D9%86%D8%A9-2010-%D9%81%D9%8A-%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n126"></a>N126. ARY News, 21 May 2026. [Kuwait bans outdoor labour work from June to August 2026](https://arynews.tv/kuwait-enforces-summer-work-restrictions-due-to-hot-weather). Accessed 9 Nov 2026.
+- <a id="n127"></a>N127. Arab Times, 20 May 2026. [Kuwait bans outdoor work during peak summer hours from June to August](https://www.arabtimesonline.com/news/kuwait-bans-outdoor-work-during-peak-summer-hours-from-june-to-august/). Accessed 9 Nov 2026.
+- <a id="n128"></a>N128. Arab Times, 8 Jun 2026. [Company files to be suspended if midday outdoor work ban is violated](https://www.arabtimesonline.com/news/company-files-to-be-suspended-if-midday-outdoor-work-ban-is-violated/). Accessed 9 Nov 2026.
+- <a id="n129"></a>N129. Arab Times, 21 Dec 2025. [KD 100 fee set for expat families' health insurance](https://www.arabtimesonline.com/news/kd-100-fee-set-for-expat-families-health-insurance). Accessed 9 Nov 2026.
+- <a id="n130"></a>N130. Kuwait Times, 4 Dec 2024. [Curbs on 60+ expats scrapped](https://kuwaittimes.com/article/21936/kuwait/other-news/curbs-on-60-expats-scrapped). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n131"></a>N131. Arab Times, 30 Nov 2024. [Kuwait revokes controversial 'over-60' work permit rule](https://www.arabtimesonline.com/news/kuwait-revokes-controversial-over-60-work-permit-rule). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n132"></a>N132. Prothom Alo, 14 Mar 2026. [ভিসা নবায়নের সুযোগ পাচ্ছেন মধ্যপ্রাচ্যের প্রবাসীরা](https://www.prothomalo.com/bangladesh/8gv5tgnc8e). Accessed 23 Nov 2026.
+- <a id="n133"></a>N133. Prothom Alo, 11 Jun 2026. [কুয়েত: এক অ্যাপের শত সেবায় বদলেছে নাগরিক সেবার চিত্র, বাংলাদেশ কোথায়](https://nagorik.prothomalo.com/durporobash/ge3w1yo43f). Accessed 23 Nov 2026.
+- <a id="n134"></a>N134. Arab Times, 4 Jan 2025. [Expats face hefty fines under Kuwait's new residency law](https://www.arabtimesonline.com/news/expats-face-hefty-fines-under-kuwaits-new-residency-law). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n135"></a>N135. Arab Times, 21 May 2025. [Absconding Accusations in Kuwait? Know Your Legal Rights Now](https://www.arabtimesonline.com/news/absconding-accusations-in-kuwait-know-your-legal-rights-now). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n136"></a>N136. bdnews24.com, 11 Jan 2025. [কুয়েতে সংকটে ৮০ বাংলাদেশি শ্রমিক, দূতাবাসের উদ্যোগে সমাধানের চেষ্টা](https://bangla.bdnews24.com/probash/52b49b1550c4). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n137"></a>N137. HFW (law firm), 15 Dec 2025. [Kuwait rolls out new anti-narcotics law](https://www.hfw.com/insights/kuwait-rolls-out-new-anti-narcotics-law-unifying-the-comprehensive-legal-framework-on-drug-control/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n138"></a>N138. Kuwait Times, 26 Nov 2025. [Kuwait issues new anti-drug law](https://kuwaittimes.com/article/36271/kuwait/kuwait-issues-new-anti-drug-law/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n139"></a>N139. Prothom Alo, 28 Feb 2026. [কাতার, আমিরাত, কুয়েতসহ মধ্যপ্রাচ্যের ৬ দেশের প্রবাসী বাংলাদেশিদের জন্য জরুরি বার্তা](https://www.prothomalo.com/bangladesh/qujb76fbeq). Accessed 23 Nov 2026.
+- <a id="n140"></a>N140. Prothom Alo, 7 Nov 2026. [ফেসবুকে স্ত্রীর ছবি পোস্ট করায় বন্ধুকে খুন, প্রবাসী বাংলাদেশির বিরুদ্ধে মৃত্যুদণ্ডের রায় কুয়েতি আদালতের](https://www.prothomalo.com/world/middle-east/omfc4n5olf). Accessed 23 Nov 2026.
+- <a id="n141"></a>N141. KUWAIT INfORMATION (YouTube), 8 Jun 2026. ["কোম্পানি আপনার নামে মামলা দিয়েছে? ১ মিনিটে চেক করুন! (২০২৬ আপডেট)" @KuwaitCareerGuide](https://www.youtube.com/watch?v=Pp923JYf0Sg). Accessed 17 Dec 2026.
+- <a id="n142"></a>N142. Gulf News, 21 Apr 2025. [Kuwait's new traffic law explained](https://gulfnews.com/world/gulf/kuwait/kuwaits-new-traffic-law-explained-tougher-penalties-expats-limited-to-one-car-and-jail-for-red-light-violations-1.500099926). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n143"></a>N143. Arab Times, 8 Oct 2025. [One serious traffic offense in Kuwait can end expat's residency](https://www.arabtimesonline.com/news/one-serious-traffic-offense-in-kuwait-can-end-expats-residency). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n144"></a>N144. Arab Times (Kuwait), 28 Sep 2025. [Thousands Of Kuwaitis And Expats Barred From Leaving Kuwait](https://www.arabtimesonline.com/news/thousands-of-kuwaitis-and-expats-barred-from-leaving-kuwait). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n145"></a>N145. Daily Times (Pakistan), 7 Aug 2026. [Kuwait imposes over 4,300 travel bans on debtors](https://dailytimes.com.pk/1534962/kuwait-imposes-over-4300-travel-bans-on-debtors/). Accessed 9 Nov 2026.
+- <a id="n146"></a>N146. Arab Times (Kuwait), citing KUNA, 18 Feb 2025. [Kuwait restores imprisonment for evasive debtors in new law](https://www.arabtimesonline.com/news/kuwait-restores-imprisonment-for-evasive-debtors-in-new-law). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n147"></a>N147. Arab Times (Kuwait) / Al-Seyassah, 1 May 2025. [Assets unlocked, exit still blocked](https://www.arabtimesonline.com/news/assets-unlocked-exit-still-blocked). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n148"></a>N148. Gulf News, 2 Jun 2024. [Expatriates convicted of financial crimes face a travel ban in Kuwait](https://gulfnews.com/world/gulf/kuwait/expatriates-convicted-of-financial-crimes-face-a-travel-ban-in-kuwait-1.1717325191033). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n149"></a>N149. Arab Times (Kuwait) / Al-Seyassah, 16 Feb 2026. [Debt Recovery and Travel Ban Orders Drive Enforcement Figures in Kuwait](https://www.arabtimesonline.com/news/debt-recovery-and-travel-ban-orders-drive-enforcement-figures-in-kuwait). Accessed 9 Nov 2026.
+- <a id="n150"></a>N150. Arab Times (Kuwait), 10 Mar 2025. [Justice Ministry launches new single-trip request service on Sahel for travel ban defendants](https://www.arabtimesonline.com/news/justice-ministry-launches-new-single-trip-request-service-on-sahel-for-travel-ban-defendants). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n151"></a>N151. Gulf News, 30 Jul 2026. [Kuwait launches digital labour violations reporting service on Sahel app](https://gulfnews.com/world/gulf/kuwait/kuwait-launches-digital-labour-violations-reporting-service-on-sahel-app-1.500625479). Accessed 17 Dec 2026.
+- <a id="n152"></a>N152. Arab Times, 26 Aug 2024. [New Digital Tools Empower Kuwait's Private Sector Workers to File Complaints and Track Absences](https://www.arabtimesonline.com/news/new-digital-tools-empower-kuwaits-private-sector-workers-to-file-complaints-and-track-absences). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n153"></a>N153. Palaboy OFW (YouTube), 5 Jan 2026. [How to Report Human Rights Complaints via Sahel App Kuwait?](https://www.youtube.com/watch?v=mMR3CE_pxwY). Accessed 17 Dec 2026.
+- <a id="n154"></a>N154. Arab Times, 15 May 2025. [Delayed Salaries in Kuwait? Here's How to Fight Back Legally](https://www.arabtimesonline.com/news/delayed-salaries-in-kuwait-heres-how-to-fight-back-legally). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n155"></a>N155. KuwaitExpat (guide site), 9 Dec 2026. [How to Check Absconding Case in Kuwait (Online & Mobile Guide)](https://kuwaitexpat.com/?p=4293). Accessed 17 Dec 2026.
+- <a id="n156"></a>N156. Rajeev Oommen (YouTube), 7 May 2026. [🚨 പ്രവാസികൾ സൂക്ഷിക്കുക! കുവൈറ്റിലെ അബ്സ്കോണ്ടിങ് ചതിക്കുഴികൾ | Kuwait Absconding Rules 2026](https://www.youtube.com/watch?v=o3WUJhzLNjc). Accessed 17 Dec 2026.
+- <a id="n157"></a>N157. Arab Times, 20 May 2016. [Decision issued on transfer fees](https://www.arabtimesonline.com/news/decision-issued-transfer-fees). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n158"></a>N158. Gulf News, 6 Jun 2025. [Kuwait ends fee exemptions for work visa transfers](https://gulfnews.com/world/gulf/kuwait/kuwait-ends-fee-exemptions-for-work-visa-transfers-1.500154795). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n159"></a>N159. Gulf News, 15 Jan 2026. [Kuwait introduces multiple-trip exit permits for expatriate workers in digital overhaul](https://gulfnews.com/world/gulf/kuwait/kuwait-introduces-multiple-trip-exit-permits-for-expatriate-workers-in-digital-overhaul-1.500409187). Accessed 17 Dec 2026.
+- <a id="n160"></a>N160. Arab Times, 1 Jul 2025. [35,000 exit permits issued as Kuwait's new travel rule enforced](https://www.arabtimesonline.com/news/35000-exit-permits-issued-as-kuwaits-new-travel-rule-enforced). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n161"></a>N161. Planetgoa (YouTube), 5 Jul 2025. [KUWAIT EXIT PERMIT - STEPS IN APPLYING IN SAHEL APP](https://www.youtube.com/watch?v=rlK_0jjKpIA). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n162"></a>N162. Arab Times, 2 Sep 2025. [How to get exit permits even without the Sahel app](https://www.arabtimesonline.com/news/how-to-get-exit-permits-even-without-the-sahel-app). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n163"></a>N163. Arab Times, 20 Jul 2025. [Employer delaying your exit permit? File a complaint now](https://www.arabtimesonline.com/news/employer-delaying-your-exit-permit-file-a-complaint-now). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n164"></a>N164. AimGulf (YouTube), 17 Dec 2026. [Kuwait Exit Permit Rules: Don't Get Stopped at the Airport](https://www.youtube.com/watch?v=1XXayvycewo). Accessed 17 Dec 2026.
+- <a id="n165"></a>N165. Singhspeakskw (YouTube), 3 Mar 2026. [How To Apply Exit Permit Without Sahel App](https://www.youtube.com/watch?v=382dsCUA9FM). Accessed 17 Dec 2026.
+- <a id="n166"></a>N166. Kuwait Times, 6 Sep 2023. [Justice ministry bills added to expat travel conditions](https://kuwaittimes.com/justice-ministry-bills-added-to-expat-travel-conditions). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n167"></a>N167. Arab Times, 20 Oct 2025. [Salary too low? Here's the truth about bringing children over 5 to Kuwait on dependent visas](https://www.arabtimesonline.com/news/salary-too-low-heres-the-truth-about-bringing-children-over-5-to-kuwait-on-dependent-visas). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n168"></a>N168. Arab Times, 11 May 2025. [How to obtain a child's passport and visa in Kuwait](https://www.arabtimesonline.com/news/how-to-obtain-a-childs-passport-and-visa-in-kuwait). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n169"></a>N169. risingbd.com, 24 May 2025. [There is no free visa in Kuwait: Ambassador Tareq Hossain (Bangla)](https://www.risingbd.com/amp/news/607768). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n170"></a>N170. Kuwait Times, 6 Mar 2018. [Only article 20 visa ban for Bangladeshis](https://kuwaittimes.com/only-article-20-visa-ban-for-bangladeshis). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n171"></a>N171. Human Rights Watch, 30 Jun 2015. [Kuwait: New Law a Breakthrough for Domestic Workers](https://www.hrw.org/news/2015/06/30/kuwait-new-law-breakthrough-domestic-workers). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n172"></a>N172. ARY News, 1 Feb 2026. [Kuwait: Domestic Workers Entitled to One-Month Indemnity for Each Year of Service](https://arynews.tv/kuwait-domestic-workers-entitled-to-one-month-indemnity-for-each-year-of-service). Accessed 9 Nov 2026.
+- <a id="n173"></a>N173. BSS (Bangladesh Sangbad Sangstha), 4 Feb 2025. [Dhaka, Kuwait discuss safeguards for Bangladeshi expatriates](https://www.bssnews.net/news/243746). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n174"></a>N174. Gulf News, 9 Jan 2024. [Kuwait sets fee limits for hiring domestic workers](https://gulfnews.com/world/gulf/kuwait/kuwait-sets-fee-limits-for-hiring-domestic-workers-1.100313688). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n175"></a>N175. Gulf News, 6 Jul 2024. [Kuwait sets new standards for domestic worker recruitment; fees include travel costs](https://gulfnews.com/world/gulf/kuwait/kuwait-sets-new-standards-for-domestic-worker-recruitment-fees-include-travel-costs-1.1720263886618). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n176"></a>N176. Gulf News, 7 Jun 2026. [Kuwait launches new visa service for workers and drivers, tightens eligibility rules](https://gulfnews.com/world/gulf/kuwait/kuwait-launches-new-visa-service-for-workers-and-drivers-tightens-eligibility-rules-1.500565879). Accessed 9 Nov 2026.
+- <a id="n177"></a>N177. Gulf News, 14 May 2026. [Kuwait launches online domestic driver visa service through Sahel app](https://gulfnews.com/world/gulf/kuwait/kuwait-launches-online-domestic-driver-visa-service-through-sahel-app-1.500540036). Accessed 9 Nov 2026.
+- <a id="n178"></a>N178. Gulf News, 15 Jul 2025. [Kuwait shuts down 25 domestic worker agencies amid crackdown](https://gulfnews.com/world/gulf/kuwait/kuwait-shuts-down-25-domestic-worker-agencies-amid-crackdown-1.500197939). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n179"></a>N179. mohamah.net (Arab lawyers' site), 29 Aug 2017. [A reading of the Kuwaiti Domestic Workers Law (Arabic)](https://www.mohamah.net/law/?p=78533). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n180"></a>N180. Times Kuwait, 1 Feb 2021. [PAM underlines 4 procedures to deal with absconding domestic workers](https://timeskuwait.com/news/pam-underlines-4-procedures-to-deal-with-absconding-domestic-workers). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n181"></a>N181. Gulf Labour Markets, Migration and Population (GLMM), Gulf Research Center. [Kuwait: Ministerial Decision No. 2302 of 2016 issuing the implementing regulations of Law 68/2015 (abstract)](https://gulfmigration.grc.net/kuwait-ministerial-decision-no-2302-of-2016-issuing-the-implementing-regulations-of-law-no-68-of-2015-on-domestic-workers/). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n182"></a>N182. Kuwait Times, 13 Jul 2016. [MoI sets KD 60 as monthly minimum wage for maids](https://kuwaittimes.com/moi-sets-kd-60-as-monthly-minimum-wage-for-maids). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n183"></a>N183. Arab Times, 8 Jul 2023. [Domestic worker can file two types of complaints](https://www.arabtimesonline.com/news/domestic-worker-can-file-two-types-of-complaints). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n184"></a>N184. Arab Times, 4 Mar 2025. [Domestic Worker Recruitment Department registers 418 complaints](https://www.arabtimesonline.com/news/domestic-worker-recruitment-department-registers-418-complaints). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n185"></a>N185. US Department of State, 30 Sep 2026. [2026 Trafficking in Persons Report: Kuwait](https://www.state.gov/reports/2026-trafficking-in-persons-report/kuwait/). Accessed 9 Nov 2026.
+- <a id="n186"></a>N186. Arab Times, 3 Aug 2025. [Work visa disputes and shelter intakes surge in Kuwait](https://www.arabtimesonline.com/news/work-visa-disputes-and-shelter-intakes-surge-in-kuwait). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n187"></a>N187. Arab Times, 23 Feb 2025. [Kuwait opens shelter center for male expatriate workers in Hawalli](https://www.arabtimesonline.com/news/kuwait-opens-shelter-center-for-male-expatriate-workers-in-hawalli). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n188"></a>N188. PortuBangla (citing BSS), 8 Sep 2026. [30 labour welfare wings in 27 countries, parliament told (Bangla)](https://portubangla.com/bangladesh-labour-welfare-wings-27-countries/). Accessed 17 Dec 2026.
+- <a id="n189"></a>N189. Arab Times, 21 May 2025. [Absconding accusations in Kuwait: know your legal rights now](https://www.arabtimesonline.com/news/absconding-accusations-in-kuwait-know-your-legal-rights-now). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n190"></a>N190. Arab Times, 12 Sep 2024. [No more transfers of domestic workers to the private sector](https://arabtimesonline.com/news/no-more-transfers-of-domestic-workers-to-the-private-sector). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n191"></a>N191. Gulf News, 7 Jul 2024. [Kuwait sets terms for domestic worker transfer to private sector](https://gulfnews.com/world/gulf/kuwait/kuwait-sets-terms-for-domestic-worker-transfer-to-private-sector-1.103438355). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n192"></a>N192. Gulf News, 10 Jul 2025. [Domestic workers in Kuwait not subject to exit permit rule, manpower authority confirms](https://gulfnews.com/world/gulf/kuwait/domestic-workers-in-kuwait-not-subject-to-exit-permit-rule-manpower-authority-confirms-1.500192806). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n193"></a>N193. U.S. Embassy Kuwait, 28 Apr 2026. [Security Alert – U.S. Embassy Kuwait – April 28, 2026](https://kw.usembassy.gov/security-alert-u-s-embassy-kuwait-april-28-2026/). Accessed 9 Nov 2026.
+- <a id="n194"></a>N194. The Business Standard, 21 May 2026. [Can Bangladesh's nurses capitalise on surging global demand?](https://www.tbsnews.net/features/panorama/can-bangladeshs-nurses-capitalise-surging-global-demand-1445416). Accessed 9 Nov 2026.
+- <a id="n195"></a>N195. The Financial Express, 23 Jun 2023. [Kuwait wants to hire Bangladeshi medical staff on G2G basis](https://thefinancialexpress.com.bd/national/kuwait-wants-to-hire-bangladeshi-medical-staff-on-g2g-basis). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n196"></a>N196. Kuwait Times, 1 Jun 2022. [First batch of nurses from Bangladesh arrive in Kuwait](https://kuwaittimes.com/first-batch-of-nurses-from-bangladesh-arrive-in-kuwait). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n197"></a>N197. The Financial Express, 24 Sep 2022. [267 nurses fly to Kuwait in last 3 months](https://today.thefinancialexpress.com.bd/print/267-nurses-fly-to-kuwait-in-last-3-months-1663950982). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n198"></a>N198. Prothom Alo, 23 Aug 2025. [সরকারিভাবে বোয়েসেলের মাধ্যমে ১০০ জন নার্স নেবে কুয়েত](https://www.prothomalo.com/bangladesh/qgsnh9gh1a). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n199"></a>N199. Neelim Healthcare Consulting, 24 Sep 2026. [Kuwait MOH Licensing 2026: New Rules and What's Changed](https://neelim.com/blog/kuwait-moh-licensing-new-rules-2026-guide). Accessed 9 Nov 2026.
+- <a id="n200"></a>N200. Arab Times, 28 May 2025. [Kuwait cracks down on family visa abuse, MoI summons sponsors](https://www.arabtimesonline.com/news/kuwait-cracks-down-on-family-visa-abuse-moi-summons-sponsors). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n201"></a>N201. Al-Rai, 23 Nov 2025. [New residency law: a full restructuring of fees and conditions](https://www.alraimedia.com/article/1747701/محليات/أخبار-محلية/قانون-الإقامة-الجديد-هيكلة-كاملة-للرسوم-والشروط). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n202"></a>N202. Bangladesh Monitor, 8 Nov 2021. [Special permission needed for a Kuwait visa (Kuwaiter visa pete lagbe bishesh onumoti)](https://www.bangladeshmonitor.com.bd/bn/special-permission-is-required-to-get-a-visa-to-kuwait). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n203"></a>N203. Gulf News, 28 May 2025. [Expats in Kuwait given 30 days to comply with salary rule or send families home](https://gulfnews.com/world/gulf/kuwait/expats-in-kuwait-given-30-days-to-comply-with-salary-rule-or-send-families-home-1.500142009). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n204"></a>N204. Kuwait Times, 12 Aug 2025. [Family visit visas open to all, 'no salary cap needed'](https://kuwaittimes.com/article/31793/kuwait/family-visit-visas-open-to-all-no-salary-cap-needed/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n205"></a>N205. Arab Times, 15 Feb 2026. [Converting parents' visit visa to dependent visa in Kuwait](https://www.arabtimesonline.com/news/converting-parents-visit-visa-to-dependent-visa-in-kuwait-here-is-what-you-need-to-know). Accessed 9 Nov 2026.
+- <a id="n206"></a>N206. Al-Anba, 21 Dec 2025. [Health insurance fees officially raised for residence and dependents](https://www.alanba.com.kw/1338171). Accessed 9 Nov 2026.
+- <a id="n207"></a>N207. Arab Times, 12 Jan 2026. [How to transfer from a work visa to a family visa in Kuwait](https://www.arabtimesonline.com/news/how-to-transfer-from-a-work-visa-to-a-family-visa-in-kuwait). Accessed 9 Nov 2026.
+- <a id="n208"></a>N208. Gulf News, 24 Dec 2025. [Kuwait sets entry and visit visa fees at KD10 a month under new regulations](https://gulfnews.com/world/gulf/kuwait/kuwait-sets-entry-and-visit-visa-fees-at-kd10-a-month-under-new-regulations-1.500389708). Accessed 9 Nov 2026.
+- <a id="n209"></a>N209. Arab Times, 29 Dec 2025. [Kuwait simplifies travel with 5-minute visit visa](https://www.arabtimesonline.com/news/kuwait-simplifies-travel-with-5-minute-visit-visa). Accessed 9 Nov 2026.
+- <a id="n210"></a>N210. Arab Times, 16 Oct 2025. [Kuwait's e-Visa Platform Sees Surge in Applications, 235,000 Visas Approved](https://www.arabtimesonline.com/news/kuwaits-e-visa-platform-sees-surge-in-applications-235000-visas-approved). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n211"></a>N211. Fragomen, 19 Jun 2026. [Kuwait: Commercial Visit Visa Issuance Temporarily Suspended](https://www.fragomen.com/insights/kuwait-commercial-visit-visa-issuance-temporarily-suspended.html). Accessed 9 Nov 2026.
+- <a id="n212"></a>N212. Kuwait Times, 21 Dec 2025. [Health insurance hiked to KD 100](https://kuwaittimes.com/article/37466/kuwait/other-news/health-insurance-hiked-to-kd-100/). Accessed 9 Nov 2026.
+- <a id="n213"></a>N213. Kuwait Times, 13 Aug 2025. [Family visit visas to Kuwait valid for up to one year: official](https://kuwaittimes.com/article/31838/kuwait/other-news/family-visit-visas-to-kuwait-valid-for-up-to-one-year-official/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n214"></a>N214. Arab Times, 14 Aug 2025. [Kuwait Welcomes the World, Keeps Ban on Israelis](https://www.arabtimesonline.com/news/kuwait-welcomes-the-world-keeps-ban-on-israelis). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n215"></a>N215. Arab Times, 13 Oct 2025. [Parents 60+ and Kuwait Visit Visas: What You Need to Know](https://www.arabtimesonline.com/news/parents-60-and-kuwait-visit-visas-what-you-need-to-know). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n216"></a>N216. Khaleej Times, 17 Aug 2025. [Kuwait: 4 visas under new online system explained; fees, duration, how to apply](https://www.khaleejtimes.com/world/gulf/kuwait-4-visas-under-new-online-system-explained-fees-duration-how-to-apply). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n217"></a>N217. Khobor Sangjog, 27 Aug 2025. [Kuwait eases family and tourist visas (Family o tourist visa shohoj korlo Kuwait)](https://www.khoborsangjog.com/87533). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n218"></a>N218. Gulf News, 22 Jun 2025. [Kuwait approves 7-day transit visas for GCC residents and Europeans](https://gulfnews.com/world/gulf/kuwait/kuwait-approves-7-day-transit-visas-for-gcc-residents-and-europeans-1.500172565). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n219"></a>N219. Kuwait Times, 13 Jan 2024. [Kuwait University to maintain fees for foreign students](https://kuwaittimes.com/article/10075/kuwait/other-news/kuwait-university-to-maintain-fees-for-foreign-students/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n220"></a>N220. Gulf News, 2 Aug 2026. [Kuwait introduces KD150 fee to convert visit visas into residency permits](https://gulfnews.com/world/gulf/kuwait/kuwait-introduces-kd150-fee-to-convert-visit-visas-into-residency-permits-1.500628331). Accessed 9 Nov 2026.
+- <a id="n221"></a>N221. UNHCR. [Kuwait: Rights Mapping and Analysis Platform](https://rimap.unhcr.org/countries/kuwait). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n222"></a>N222. US Department of State, 12 Aug 2025. [2024 Country Reports on Human Rights Practices: Kuwait](https://www.state.gov/reports/2024-country-reports-on-human-rights-practices/kuwait). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n223"></a>N223. ARY News, 13 Jan 2026. [Kuwait eases civil registration rules for newborns](https://arynews.tv/kuwait-eases-civil-registration-rules-for-newborns). Accessed 9 Nov 2026.
+- <a id="n224"></a>N224. Arab Times (Kuwait), 28 Aug 2025. [Kuwait nabs 6 Egyptians and 2 Kuwaitis in Money laundering operation](https://www.arabtimesonline.com/news/kuwait-ministry-of-interior-busts-illegal-money-transfer-network). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n225"></a>N225. The Business Standard, 5 Dec 2024. [As remittance grows, can hundi be reined in?](https://www.tbsnews.net/node/1011376). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n226"></a>N226. The Business Standard, 3 Aug 2026. [BFIU to freeze 14,000 more MFS accounts over online gambling, hundi links](https://www.tbsnews.net/bangladesh/bfiu-freeze-14000-more-mfs-accounts-over-online-gambling-hundi-links-1505811). Accessed 9 Nov 2026.
+- <a id="n227"></a>N227. bKash Limited. [Money Transfer Service (international remittance partners)](https://www.bkash.com/en/products-services/remittance/money-transfer-service). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n228"></a>N228. Arab Times (Kuwait), 16 Jul 2025. [No Salary Transfers? No New Hires: Kuwait Suspends Private Sector Files](https://www.arabtimesonline.com/news/no-salary-transfers-no-new-hireskuwait-suspends-private-sector-files). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n229"></a>N229. Arab Times (Kuwait), 30 Jan 2025. [Kuwait banks lift minimum salary limit for opening an account](https://www.arabtimesonline.com/news/kuwait-banks-lift-minimum-salary-limit-for-opening-an-account). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n230"></a>N230. ARY News, citing Arab Times, 23 Apr 2026. [Kuwait sets new rule for all online overseas money transfers](https://arynews.tv/kuwait-mobile-id-application-for-online-overseas-money-transfers). Accessed 9 Nov 2026.
+- <a id="n231"></a>N231. Arab Times (Kuwait) / Al-Seyassah, 23 Mar 2026. [Kuwait Exchange Market Benefits from Online Transfers and Expat Remittances](https://www.arabtimesonline.com/news/kuwait-exchange-market-benefits-from-online-transfers-and-expat-remittances). Accessed 9 Nov 2026.
+- <a id="n232"></a>N232. World Bank, Remittance Prices Worldwide, 26 Aug 2025. [Sending money from Kuwait to Bangladesh (data collected 10 July - 26 August 2025)](https://remittanceprices.worldbank.org/corridor/KW/BD). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n233"></a>N233. Arab Times, 18 Mar 2025. [Did You Know? Kuwait Deports 3,000 Expats Every Month & Banned from Reentry!](https://www.arabtimesonline.com/news/did-you-know-kuwait-deports-3000-expats-every-monthbanned-from-reentry). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n234"></a>N234. Arab Times, 7 Aug 2025. [Kuwait expels 127 Bangladeshi workers following wage protest](https://www.arabtimesonline.com/news/kuwait-expels-127-bangladeshi-workers-following-wage-protest/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n235"></a>N235. Gulf News, 9 Jan 2025. [No biometric fingerprinting, no travel, expats in Kuwait are told](https://gulfnews.com/world/gulf/kuwait/no-biometric-fingerprinting-no-travel-expats-in-kuwait-are-told-1.500013259). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n236"></a>N236. Kuwait Times, 14 Mar 2024. [3-month amnesty for visa violators](https://kuwaittimes.com/article/12101/kuwait/other-news/3-month-amnesty-for-visa-violators). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n237"></a>N237. Arab Times, 6 Jun 2024. [Kuwait amnesty benefits 35,000 expat offenders](https://arabtimesonline.com/news/kuwait-amnesty-benefits-35000-expat-offenders). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n238"></a>N238. Gulf News, 27 Aug 2024. [Kuwait: 65,000 illegals benefit from amnesty deadline](https://gulfnews.com/world/gulf/kuwait/kuwait-65000-illegals-benefit-from-amnesty-deadline-1.1724757366241). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n239"></a>N239. The Business Standard, 3 May 2020. [Bangladeshi migrants suffering in Kuwaiti deportation camps](https://www.tbsnews.net/bangladesh/bangladeshi-migrants-suffering-kuwaiti-deportation-camps-76780). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n240"></a>N240. The Daily Star Bangla, 15 Mar 2024. [কুয়েতে অবৈধ প্রবাসীদের সাধারণ ক্ষমা](https://bangla.thedailystar.net/abroad/news-567486). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n241"></a>N241. The Daily Star. [Crackdown in Kuwait: Undocumented Bangladeshis in trouble](https://www.thedailystar.net/backpage/news/crackdown-kuwait-undocumented-bangladeshis-trouble-1953093). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n242"></a>N242. Arab Times, 23 Aug 2022. [Visa transfer window opened for 'deceived' expats](https://www.arabtimesonline.com/news/visa-transfer-window-opened-for-deceived-expats). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n243"></a>N243. Kuwait Times, 28 Mar 2019. [10,000 expats who were cheated will not be deported](https://kuwaittimes.com/10000-expats-who-were-cheated-will-not-be-deported/). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n244"></a>N244. Khaleej Times, 1 Aug 2026. [1,253 arrested in Kuwait for violating residency and labour laws](https://www.khaleejtimes.com/world/gulf/kuwait-arrests-violating-residency-labour-laws). Accessed 9 Nov 2026.
+- <a id="n245"></a>N245. Kuwait Times (KUNA), 6 Aug 2026. [Security campaign leads to arrest of 48 residency violators](https://kuwaittimes.com/article/47743/kuwait/crime/security-campaign-leads-to-arrest-of-48-residency-violators/). Accessed 9 Nov 2026.
+- <a id="n246"></a>N246. Daily Inqilab, 19 Jul 2026. [কুয়েত থেকে অবৈধ প্রবাসীদের ফেরত পাঠানো হচ্ছে](https://dailyinqilab.com/national/article/918132). Accessed 9 Nov 2026.
+- <a id="n247"></a>N247. Gulf News, 2 Aug 2026. [Kuwait arrests 1,253 in security sweep, finds 36 children born out of wedlock](https://gulfnews.com/world/gulf/kuwait/kuwait-arrests-1253-in-security-sweep-finds-36-children-born-out-of-wedlock-1.500628456). Accessed 9 Nov 2026.
+- <a id="n248"></a>N248. Arab Times, 3 Jan 2026. [39,487 Expats Deported From Kuwait Last Year](https://www.arabtimesonline.com/news/39487-expats-deported-from-kuwait-last-year). Accessed 9 Nov 2026.
+- <a id="n249"></a>N249. Gulf News, 15 Aug 2024. [Biometric fingerprinting nets hundreds of outlaws in Kuwait](https://gulfnews.com/world/gulf/kuwait/biometric-fingerprinting-nets-hundreds-of-outlaws-in-kuwait-1.103847881). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n250"></a>N250. Biometric Update, 6 Jan 2025. [7% of Kuwait residents miss biometric registration deadline, face service freeze](https://www.biometricupdate.com/202501/7-of-kuwait-residents-miss-biometric-registration-deadline-face-service-freeze). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n251"></a>N251. Times Kuwait, 29 Jul 2024. [Talha deportation prison moving to former juvenile facility in Sulaibiya](https://timeskuwait.com/?p=20195). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n252"></a>N252. Global Detention Project. [Talha Detention Centre (Deportation Centre, Detention Department)](https://www.globaldetentionproject.org/countries/middle-east/kuwait/detention-centres/1900/talha-detention-centre-deporation-centre-detention-department). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n253"></a>N253. Kuwait Times (KUNA), 19 Aug 2024. [New deportation center opens](https://kuwaittimes.com/article/18026/kuwait/other-news/new-deportation-center-opens). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n254"></a>N254. Gulf News, 8 Oct 2024. [Kuwait deports 130,000 expats in four years, revamps detention facilities for smoother operations](https://gulfnews.com/world/gulf/kuwait/kuwait-deports-130000-expats-in-four-years-revamps-detention-facilities-for-smoother-operations-1.1728382617919). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n255"></a>N255. Channel 24 (YouTube), 31 Jul 2025. [কুয়েতে বেতনের দাবিতে ধর্মঘট, বিপাকে ১৩০ বাংলাদেশি শ্রমিক | Kuwait News | Channel 24](https://www.youtube.com/watch?v=qXX_O0F1LJo). Accessed 18 Dec 2026. Possibly outdated.
+- <a id="n256"></a>N256. Arab Times, 17 Feb 2025. [Biometric Traps Forged Identities of Deported Expats From Kuwait](https://www.arabtimesonline.com/news/biometric-unveils-forged-identities-of-deported-expats-from-kuwait). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n257"></a>N257. Gulf News, 21 Feb 2025. [Kuwait: Biometric fingerprinting exposes false returnees](https://gulfnews.com/world/gulf/kuwait/kuwait-biometric-fingerprinting-exposes-false-returnees-1.500043132). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n258"></a>N258. bdnews24.com (Bangla), 4 Sep 2024. [কুয়েতে প্রবাসীদের কথা শুনতে গণশুনানি করবে দূতাবাস](https://bangla.bdnews24.com/probash/784df87248d6). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n259"></a>N259. Prothom Alo, 13 Feb 2024. [কুয়েতে বাবার মৃত্যু কীভাবে, ১৪ বছর ধরে সেই প্রশ্নের উত্তর খুঁজছেন সেলিম](https://www.prothomalo.com/bangladesh/ve9moyrg7t). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n260"></a>N260. Prothom Alo, 6 Mar 2026. [কুয়েতের মরুভূমিতে বাংলাদেশির মৃত্যু, পরিবারের দাবি ‘মাইন বিস্ফোরণ’](https://www.prothomalo.com/bangladesh/district/bqexvbe8pm). Accessed 23 Nov 2026.
+- <a id="n261"></a>N261. Arab Times (Kuwait), 11 Jun 2025. [No Travelling Out Of Kuwait Without an Exit Permit: New Rule for Expats](https://www.arabtimesonline.com/news/expat-workers-must-now-get-employer-approval-before-traveling). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n262"></a>N262. Arab Times (Kuwait), 18 Jul 2025. [New Kuwait Customs Rules for Gold, Currency, and Valuable Items](https://www.arabtimesonline.com/news/new-kuwait-customs-rules-for-gold-currency-and-valuable-items). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n263"></a>N263. Arab Times (Kuwait), 24 Feb 2026. [Now, Declare Cash Over KD 3,000 via Sahel App to Kuwait Customs](https://www.arabtimesonline.com/news/now-declare-cash-over-kd-3000-via-sahel-app-to-kuwait-customs). Accessed 9 Nov 2026.
+- <a id="n264"></a>N264. Arab Times (Kuwait) / Al-Seyassah, citing the Center for Government Communication, 19 Jul 2025. [Not Declaring Gold, Cash at Kuwait Airport Could Cost You Everything](https://www.arabtimesonline.com/news/not-declaring-gold-cash-at-kuwait-airport-could-cost-you-everything). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n265"></a>N265. Prothom Alo, 3 Oct 2025. [কুয়েত দূতাবাসের ‘দ্বৈত ছুটি’ নীতিতে প্রবাসীদের জীবন দুর্বিষহ](https://www.prothomalo.com/opinion/letter/q0w05lw3w2). Accessed 23 Nov 2026. Possibly outdated.

@@ -210,6 +210,8 @@ Most of the 114 workers described under Down the chain had paid in taka to an ag
 - *Process.* S$771 a month on average [C0065].
 - *All sectors, by experience.* Bangladeshi newcomers (under 2 years) averaged S$526 a month in 2026, and those with more than 10 years S$1,044 [R0223].
 
+**What is left.** Ripon, a Bangladeshi shipyard worker and activist there for 14 years, earned under S$1,000 in October 2024. The dormitory took nearly S$200 and food S$200 to 250 when he cooked, and S$400 to 500 was left (Max Chernov) [WK0001, WK0002, WK0003, WK0004].
+
 Overtime comes on top; in 2015-18 Singapore was the best-paid destination, at Tk 46,895 a month on average [C0072, C0118]. The salary the employer must pay is the one on the IPA (basic plus fixed allowances minus monthly deductions), and the courts enforce it unless it is shown that something else was genuinely agreed [C0072, C0192]. About one in ten Work Permit holders told MOM's 2024 survey they had not received an IPA for their current job, many have no written contract, and some employers agree a salary with the worker but declare a lower one to MOM [C0190, C0071, C0191]. About two in three workers TWC2 surveyed in 2026 could not correctly state the salary components on their own IPA [C0070].
 
 #### How long the debt takes
@@ -998,6 +1000,8 @@ You'll need:
 - Go to TWC2 before the TADM meeting. It works out with you exactly how much you are owed [AV0024].
 - If the employer shows a paper you have never seen, such as a contract with your signature, ask for a copy [AV0025].
 - TADM and the ECT have Bangla interpreters. Use them [AV0026].
+
+In June 2026 over 100 men of KPA Engineering and SK Industries went together to MOM's centre in Bendemeer about unpaid pay. MOM investigated both firms and let the men change employer while it handled their claims, CNA reported; a box with more than 30 Bangladeshi passports stood open outside the firms' registered unit [WK0007, WK0008, WK0009].
 
 In practice, in 2025, 88% of salary claims were settled at TADM mediation, 12% went to the ECT, and over 90% of claimants were fully paid; MOM restricts foreign hiring by employers who don't pay [E0278, E0279, E0280]. The whole process, from e-Negotiation to filing at the ECT, usually takes six months or less [E0283]. Workers whose employers became insolvent or vanished often recovered nothing even after winning, and many felt pressured to accept less at mediation just to get some money and start working again [E0311, E0284]. Workers with COE letters often end up paying unlicensed Bangladeshi job fixers to find a transfer job, some get the letter extended several times while others get only a short window, and employers can tell from the letter that the worker has filed a claim [E0291, E0292, E0293]. In a 2025 case, a migrant worker got a Special Pass and a COE letter from TADM, and after three mediation sessions failed, the ECT ruled for him and he was paid in full [E0285]. In October 2026, about 230 workers, many of them Bangladeshi, of two process-sector companies, Process Maintenance Solutions and Jurong Technical & Construction, were owed up to two months' pay; MOM opened an investigation, and MWC fed about 90 of them, briefed them in Bengali and, with MOM, sped up their change of employer, while warning that the companies might not be able to pay [E0396, E0405, E0397, E0402, E0398, E0399]. One of them, earning S$600 a month and repaying a S$9,000 bank loan taken to pay his agent, had his Work Permit, valid to July 2027, cancelled without a reason [E0404, E0403].
 

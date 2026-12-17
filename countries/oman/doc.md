@@ -756,10 +756,12 @@ Your wage is late if it is not in your bank account within 3 days of the end of 
 7. **Dismissed?** Complain to MOL within 30 days of being told [KC0063]. Dismissal for complaining is unfair dismissal, unless the complaint was vexatious, and the court then orders reinstatement or 3 to 12 months' gross wage, plus gratuity, notice pay and insurance contributions [KC0064, KC0065].
 8. **The Embassy.** See Help from the Bangladesh Embassy below.
 
+**One case that was won.** An Indian worker at Althawat Holding LLC, where a man on a basic RO 60 got less than RO 100 for 12 hours every day, filed through a Sanad office in Ruwi for RO 3 in July 2023 [WK0006, WK0001]. The company stayed away from the first three hearings, on 1, 10 and 15 August [WK0002]. The last one was first set about six months away; the men asked at the court for half an hour and got it within a week [WK0010, WK0004]. The order went his way, and he was paid at the airport on leaving [WK0003]. The case ended the job: the permit was cancelled and they went home [WK0007]. In a friend's like case the order was RO 131 and the ticket [WK0008]. Before he filed, the company had asked for RO 500 to 1,000 to let them go; after it, it threatened him with jail [WK0009] (Voicetak job info, July 2024) [WK0005].
+
 In practice, observers report that MOL remedies are unpredictable and often slow, and that officials commonly side with employers [E0230].
 
 > **Need to know**
-> - How long do MOL settlement and the labour court take in practice for a Bangladeshi worker?
+> - How long do MOL settlement and the labour court usually take for a Bangladeshi worker? One Indian's case took about a month or more in 2023.
 > - Is there a fund that pays workers when an employer cannot, as Qatar's WSIF (Workers' Support and Insurance Fund) does?
 
 #### If you are injured or fall ill

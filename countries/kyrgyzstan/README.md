@@ -673,7 +673,7 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
 **Check it is real:**
 
 1. <a id="work-visa-company-worker-item-1"></a>**On the portal.** On [evisa.e-gov.kg](https://www.evisa.e-gov.kg/) open Services, then Check status, and enter the reference number: it shows the status of the application <sup>[59](#o59), [74](#o74)</sup>.
-2. <a id="step-5-the-work-visa-and-checking-it-is-real-item-2"></a>**The QR code.** The permit carries a QR code that can be read <sup>[8](#o8)</sup>.
+2. <a id="step-5-the-work-visa-and-checking-it-is-real-item-2"></a>**The QR code.** The permit carries a QR code that can be read <sup>[8](#o8)</sup>. We don't know what the permit's own code opens. The code on a Kyrgyz e-visa opens a page on www.evisa.e-gov.kg with your photo, passport number and the company's name (Visa Point, August 2025) <sup>[N88](#n88), [0:38](https://www.youtube.com/watch?v=MX1boY5fAXk&t=38s), [0:45](https://www.youtube.com/watch?v=MX1boY5fAXk&t=45s)</sup>. If yours opens any other site, ask the MFA (item 4) before you pay.
 3. <a id="step-5-the-work-visa-and-checking-it-is-real-item-3"></a>**The details.** Your name and passport number, the employer, the type of work, the position and the period must match what you were promised; a permit from a different company is not the same job, and it cannot be moved to another employer <sup>[N65](#n65), [26](#o26)</sup>.
 4. <a id="step-5-the-work-visa-and-checking-it-is-real-item-4"></a>**Ask the MFA directly.** Visa Center hotline (WhatsApp): +996703428865; Consular Department 24-hour hotline: +996999312002; e-visa@mfa.gov.kg; 10 Togolok-Moldo Street, Bishkek; Monday to Friday, 9 am to 6 pm <sup>[75](#o75)</sup>. You can send this message <sup>[59](#o59), [25](#o25)</sup>:
 
@@ -685,7 +685,7 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
 
 **If any check fails:** don't travel; complain as in [Step 1, item 9: If an agency or broker takes your money](#step-1-find-a-real-job-item-9) <sup>[8](#o8), [4](#o4)</sup>.
 
-**Scams:** the GKNB (State Committee for National Security, Kyrgyzstan's security service) tells foreigners and employers to apply for permits only through the MFA's portal <sup>[N46](#n46)</sup>. The old ework.e-gov.kg portal closed for quota and permit applications on 25 December 2024, so a quota letter from it is out of date <sup>[N88 (2024)](#n88)</sup>. In 2024 Jannat Trade International handed out visas of which Dhaka airport immigration found no online record (see [Done to workers](#done-to-workers)) <sup>[N10 (2024)](#n10)</sup>.
+**Scams:** the GKNB (State Committee for National Security, Kyrgyzstan's security service) tells foreigners and employers to apply for permits only through the MFA's portal <sup>[N46](#n46)</sup>. The old ework.e-gov.kg portal closed for quota and permit applications on 25 December 2024, so a quota letter from it is out of date <sup>[N89 (2024)](#n89)</sup>. In 2024 Jannat Trade International handed out visas of which Dhaka airport immigration found no online record (see [Done to workers](#done-to-workers)) <sup>[N10 (2024)](#n10)</sup>.
 
 <a id="step-6-orientation-bmet-clearance-and-the-flight"></a>
 
@@ -720,7 +720,7 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
    > **Need to know**
    > - Which airlines and transit points do Kyrgyzstan-bound workers use in 2026, does the transit airport ask for anything, and what does a one-way ticket cost?
 
-4. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-4"></a>**Before you fly,** keep one set of copies at home and at least 3 with you, open at least 2 bank accounts (one yours, one a family member's), and never carry a packet whose contents you don't know <sup>[41](#o41)</sup>. Bangladesh has no embassy in Kyrgyzstan; save the numbers of the Embassy in Tashkent, Uzbekistan, which covers it: +99871 2556520, +99871 2551971, +99878 1209101 (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N89 (2024)](#n89), [79](#o79)</sup>.
+4. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-4"></a>**Before you fly,** keep one set of copies at home and at least 3 with you, open at least 2 bank accounts (one yours, one a family member's), and never carry a packet whose contents you don't know <sup>[41](#o41)</sup>. Bangladesh has no embassy in Kyrgyzstan; save the numbers of the Embassy in Tashkent, Uzbekistan, which covers it: +99871 2556520, +99871 2551971, +99878 1209101 (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N90 (2024)](#n90), [79](#o79)</sup>.
 
 <a id="step-7-after-arrival"></a>
 
@@ -742,7 +742,7 @@ The first Unified Permit lasts up to 60 days; get registered at your address as 
    - if the host does not own the flat or hostel, the owner's notarised consent;
    - a receipt for the state duty and registration fee.
 
-   1. The host applies through the ESUVM (Unified External Migration Accounting System) at any office of the population registration service, on the Online Registration of Foreign Citizens website, or in its mobile app <sup>[81](#o81)</sup>. Kyzmat ran Service Centres for Foreign Citizens in Bishkek at 121 Jumabek Street (Wedding Palace building) and in Osh at 211 Kurmanjan Datka Street, Monday to Friday, 9:00 to 18:00 <sup>[N90](#n90)</sup>.
+   1. The host applies through the ESUVM (Unified External Migration Accounting System) at any office of the population registration service, on the Online Registration of Foreign Citizens website, or in its mobile app <sup>[81](#o81)</sup>. Kyzmat ran Service Centres for Foreign Citizens in Bishkek at 121 Jumabek Street (Wedding Palace building) and in Osh at 211 Kurmanjan Datka Street, Monday to Friday, 9:00 to 18:00 <sup>[N91](#n91)</sup>.
    2. The host pays the state duty and fee within 3 working days of getting the payment code, or the application is deleted; a fee is not refunded if registration is refused <sup>[81](#o81)</sup>.
    3. An office registers you in 1 working day; an online application takes 3 working days, or 1 if urgent <sup>[81](#o81)</sup>. You get a registration slip, on paper or electronic, with a QR code that shows the registration <sup>[81](#o81)</sup>.
 
@@ -767,12 +767,12 @@ The first Unified Permit lasts up to 60 days; get registered at your address as 
 
 5. <a id="step-7-after-arrival-item-5"></a>**Note your taxpayer number.** A resident card holder is given an INN (ИНН, the taxpayer identification number); tax on your pay is in Your rights at work <sup>[N2](#n2)</sup>.
 
-6. <a id="step-7-after-arrival-item-6"></a>**Buy a SIM card with your passport.** Register the number to your passport in the operator's app, or, if you can't or have a button phone, at the operator's sales office with your passport <sup>[N91 (2024)](#n91)</sup>. Until it is registered the SIM only calls the operator and gives enough internet to download its app <sup>[N91 (2024)](#n91)</sup>.
+6. <a id="step-7-after-arrival-item-6"></a>**Buy a SIM card with your passport.** Register the number to your passport in the operator's app, or, if you can't or have a button phone, at the operator's sales office with your passport <sup>[N92 (2024)](#n92)</sup>. Until it is registered the SIM only calls the operator and gives enough internet to download its app <sup>[N92 (2024)](#n92)</sup>.
 
 > **Need to know**
 > - Which mobile operator do Bangladeshi workers in Kyrgyzstan use, and what do a SIM and a monthly package cost?
 
-7. <a id="step-7-after-arrival-item-7"></a>**Keep your papers valid and on you.** Working without the required permit leads to expulsion (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[N47](#n47)</sup>. Raids on 1-10 June 2026 at building sites and sewing workshops produced 922 offence reports against foreigners <sup>[N92](#n92)</sup>.
+7. <a id="step-7-after-arrival-item-7"></a>**Keep your papers valid and on you.** Working without the required permit leads to expulsion (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[N47](#n47)</sup>. Raids on 1-10 June 2026 at building sites and sewing workshops produced 922 offence reports against foreigners <sup>[N93](#n93)</sup>.
 
 <a id="scams"></a>
 
@@ -786,8 +786,8 @@ The first Unified Permit lasts up to 60 days; get registered at your address as 
 - **The unlicensed office with tourist visas.** In 2024 Jannat Trade International, an office in Naya Paltan, Dhaka, with only a tours and travel licence, advertised car-wash jobs in Kyrgyzstan on YouTube at Tk 60,000-65,000 a month and took Tk 5 lakh for a visa, ticket and BMET card <sup>[N10 (2024)](#n10), [N52](#n52)</sup>. It filmed people receiving visas at its office for its YouTube channel <sup>[N10 (2024)](#n10)</sup>. At Dhaka airport the papers proved fake, and the six people it did send went on 59-day tourist visas and got no jobs <sup>[N52](#n52), [N36 (2024)](#n36)</sup>. The CID's counter-trafficking unit arrested the owner and two associates <sup>[N10 (2024)](#n10), [N52](#n52)</sup>.
 - **The visa that ends on arrival.** A Lalmonirhat welder who reached Bishkek on 3 June 2024 found his visa expired the next day; he worked seven months unpaid and served three months in jail <sup>[N17](#n17)</sup>.
 - **Sold to an employer.** In 2022 a worker with a valid visa, work permit and BMET card said the recruiting agency had sold his group to a garment factory owner, who would let them leave only if they paid him back ([Step 1, item 3: Through a Bangladeshi recruiting agency: check the licence and the approval](#step-1-find-a-real-job-item-3)) <sup>[N9 (2022)](#n9)</sup>. One was paid Tk 10,000 in his first month, of which the employer kept Tk 7,000, saying he had paid the broker <sup>[N54 (2022)](#n54)</sup>.
-- **A different job, and the passport taken.** A 2022 group sent to sew was made to work on a building site and tend livestock, and the shop owner took their passports "for registration" and kept them <sup>[N58 (2022)](#n58)</sup>. In June 2024 a sewing-shop owner near Bishkek and a district police officer took workers' passports, withheld wages and threatened them with prison for illegal stay; both were detained <sup>[N93 (2024)](#n93)</sup>.
-- **"Legalisation" in Bishkek.** In 2025 the GKNB arrested a Bangladeshi who took USD 66,500 (about Tk 82.7 lakh) from fellow Bangladeshis for papers to stay legally and gave them forged permits; more than 120 passports with expired documents were seized <sup>[N94](#n94), [2](#o2)</sup>.
+- **A different job, and the passport taken.** A 2022 group sent to sew was made to work on a building site and tend livestock, and the shop owner took their passports "for registration" and kept them <sup>[N58 (2022)](#n58)</sup>. In June 2024 a sewing-shop owner near Bishkek and a district police officer took workers' passports, withheld wages and threatened them with prison for illegal stay; both were detained <sup>[N94 (2024)](#n94)</sup>.
+- **"Legalisation" in Bishkek.** In 2025 the GKNB arrested a Bangladeshi who took USD 66,500 (about Tk 82.7 lakh) from fellow Bangladeshis for papers to stay legally and gave them forged permits; more than 120 passports with expired documents were seized <sup>[N95](#n95), [2](#o2)</sup>.
 - **"Europe through Kyrgyzstan."** See What people believe, and the facts <sup>[N70](#n70), [N18 (2023)](#n18)</sup>.
 
 Complain in Bangladesh as in [Step 1, item 9: If an agency or broker takes your money](#step-1-find-a-real-job-item-9) <sup>[4](#o4)</sup>.
@@ -799,7 +799,7 @@ Complain in Bangladesh as in [Step 1, item 9: If an agency or broker takes your 
 
 #### 3.8.2 Tried by workers
 
-- **Working on a tourist or business visa.** Staying for a purpose other than the one declared on entry is fined 100 RP (10,000 som, about Tk 14,200); in May 2025, 46 foreigners found working on tourist visas on a Bishkek building site were each fined 10,000 som <sup>[27](#o27), [N84](#n84), [N72](#n72), [1](#o1), [N95](#n95)</sup>.
+- **Working on a tourist or business visa.** Staying for a purpose other than the one declared on entry is fined 100 RP (10,000 som, about Tk 14,200); in May 2025, 46 foreigners found working on tourist visas on a Bishkek building site were each fined 10,000 som <sup>[27](#o27), [N84](#n84), [N72](#n72), [1](#o1), [N96](#n96)</sup>.
 - **Forged or bought papers.** Using a document you know is forged is punished with a fine of 500 to 1,000 RP or 2 to 5 years in prison; RP is the unit fines are set in, and a 100 RP fine is 10,000 som <sup>[51](#o51), [27](#o27), [N84](#n84)</sup>. False information in an application gets a visa refused and a Unified Permit annulled <sup>[28](#o28), [N3](#n3)</sup>.
 - **Walking out for taxi or delivery work.** No work visa has been issued for taxi or delivery work, so every foreigner doing it works illegally <sup>[N35](#n35)</sup>. Once an employer reports to the police that you left without notice, no other employer may hire you <sup>[26](#o26)</sup>. What follows is in What can get you jailed or deported <sup>[28](#o28)</sup>.
 - **Crossing into Kazakhstan without papers.** Illegal border crossing is punished with 1 to 3 years' corrective labour, a fine of 500 to 1,000 RP or up to 2 years in prison (see [Irregular routes and undocumented workers](#irregular-routes-and-undocumented-workers)) <sup>[51](#o51)</sup>.
@@ -829,7 +829,7 @@ The Labour Code of the Kyrgyz Republic covers foreigners working for organisatio
 
 **Pay**
 
-- At least the legal minimum wage <sup>[46](#o46)</sup>: 3,280 som (KGS, the Kyrgyz currency; about Tk 4,700) a month in 2026, the pay for unskilled work over a full month of normal hours <sup>[45](#o45), [1](#o1)</sup>. The budget law sets 3,608 som (about Tk 5,100) for 2027 <sup>[45](#o45), [1](#o1)</sup>; in October 2026 the government proposed raising it to 9,800 som (about Tk 13,900), which parliament has to pass <sup>[N96](#n96), [1](#o1)</sup>. Kyrgyzstan also sets minimum pay for foreign workers by region and sector <sup>[N3](#n3)</sup>.
+- At least the legal minimum wage <sup>[46](#o46)</sup>: 3,280 som (KGS, the Kyrgyz currency; about Tk 4,700) a month in 2026, the pay for unskilled work over a full month of normal hours <sup>[45](#o45), [1](#o1)</sup>. The budget law sets 3,608 som (about Tk 5,100) for 2027 <sup>[45](#o45), [1](#o1)</sup>; in October 2026 the government proposed raising it to 9,800 som (about Tk 13,900), which parliament has to pass <sup>[N97](#n97), [1](#o1)</sup>. Kyrgyzstan also sets minimum pay for foreign workers by region and sector <sup>[N3](#n3)</sup>.
 - In money, in som: pay in IOUs, receipts or food or goods coupons is banned <sup>[46](#o46)</sup>.
 - At least once a month, by bank transfer, not cash; this applies to companies and to individual entrepreneurs who employ foreigners, and the wage goes onto your bank card <sup>[46](#o46), [26](#o26)</sup>.
 - With each payment, a written statement of every part of your wage and the size and reason of every deduction (a payslip) <sup>[46](#o46)</sup>.
@@ -837,7 +837,7 @@ The Labour Code of the Kyrgyz Republic covers foreigners working for organisatio
 
 **Deductions**
 
-Only in the cases the Labour Code or another law allows, and all together at most 20% of each payment (50% where a law allows) <sup>[46](#o46)</sup>. In 2022 one Bangladeshi got Tk 10,000 for his first month, of which the employer kept Tk 7,000, saying he had paid the broker to bring the workers <sup>[N97 (2022)](#n97)</sup>. Garment workers told by the broker they would earn Tk 52,000 a month were paid by the number of pieces sewn <sup>[N62 (2022)](#n62)</sup>.
+Only in the cases the Labour Code or another law allows, and all together at most 20% of each payment (50% where a law allows) <sup>[46](#o46)</sup>. In 2022 one Bangladeshi got Tk 10,000 for his first month, of which the employer kept Tk 7,000, saying he had paid the broker to bring the workers <sup>[N98 (2022)](#n98)</sup>. Garment workers told by the broker they would earn Tk 52,000 a month were paid by the number of pieces sewn <sup>[N62 (2022)](#n62)</sup>.
 
 > **Need to know**
 > - Do employers deduct food, housing or "visa cost" from Bangladeshi workers' pay, and how much?
@@ -846,7 +846,7 @@ Only in the cases the Labour Code or another law allows, and all together at mos
 
 #### 3.9.3 Tax and deductions from your pay
 
-Income tax is 10% <sup>[47](#o47)</sup>. When a company or an individual entrepreneur employs a foreigner, the employer, as tax agent, must take the income tax out of your pay and pay it, with every other compulsory payment, to the State Tax Service <sup>[N98](#n98)</sup>. Contributions to the Social Fund (the state social insurance fund) are also charged on foreign employees' pay, at main rates of 27.25% or 12.25%, of which 10% comes out of your pay and the rest is paid by the employer <sup>[47](#o47)</sup>. For garment workers, the State Tax Service said in March 2026 that it had cut the compulsory payments per worker (income tax and social insurance together) from 5,500 to 9,500 som (about Tk 7,800 to 13,500) to a single 2,500 som (about Tk 3,560) <sup>[N99](#n99), [1](#o1)</sup>.
+Income tax is 10% <sup>[47](#o47)</sup>. When a company or an individual entrepreneur employs a foreigner, the employer, as tax agent, must take the income tax out of your pay and pay it, with every other compulsory payment, to the State Tax Service <sup>[N99](#n99)</sup>. Contributions to the Social Fund (the state social insurance fund) are also charged on foreign employees' pay, at main rates of 27.25% or 12.25%, of which 10% comes out of your pay and the rest is paid by the employer <sup>[47](#o47)</sup>. For garment workers, the State Tax Service said in March 2026 that it had cut the compulsory payments per worker (income tax and social insurance together) from 5,500 to 9,500 som (about Tk 7,800 to 13,500) to a single 2,500 som (about Tk 3,560) <sup>[N100](#n100), [1](#o1)</sup>.
 
 Unpaid tax can cost you the permit: the Unified Permit (Единое разрешение, the electronic document that is both work visa and work permit) can be refused or cancelled when no tax has been paid for 3 months or more, and the resident card (резидент-карта, the card that replaces it after the first 60 days) when tax and social contributions go unpaid for 3 months or more <sup>[26](#o26), [N66](#n66)</sup>. Check your payslip shows both ([Pay and deductions](#pay-and-deductions)) <sup>[46](#o46)</sup>.
 
@@ -882,7 +882,7 @@ Unless you agree otherwise in writing, the side that invites you bears your keep
 
 #### 3.9.6 Your passport
 
-Taking someone's passport as security, or otherwise unlawfully, is fined 30 RP (about Tk 4,300) for a person or 130 RP (about Tk 18,500) for a company <sup>[27](#o27), [1](#o1)</sup>. RP (расчетный показатель, the calculation unit) is the unit Kyrgyz fines are set in; a 100 RP fine is 10,000 som, so 1 RP is about Tk 142 <sup>[27](#o27), [N84](#n84), [1](#o1)</sup>. Many South Asians brought on ordinary visas have had their passports taken <sup>[N13 (2024)](#n13)</sup>. In June 2024 a sewing-shop owner near Bishkek and a district police officer who took South Asian workers' passports, held back their wages and threatened them with prison were detained <sup>[N93 (2024)](#n93)</sup>. If yours is taken, use the routes under If you aren't paid <sup>[46](#o46), [N95](#n95)</sup>.
+Taking someone's passport as security, or otherwise unlawfully, is fined 30 RP (about Tk 4,300) for a person or 130 RP (about Tk 18,500) for a company <sup>[27](#o27), [1](#o1)</sup>. RP (расчетный показатель, the calculation unit) is the unit Kyrgyz fines are set in; a 100 RP fine is 10,000 som, so 1 RP is about Tk 142 <sup>[27](#o27), [N84](#n84), [1](#o1)</sup>. Many South Asians brought on ordinary visas have had their passports taken <sup>[N13 (2024)](#n13)</sup>. In June 2024 a sewing-shop owner near Bishkek and a district police officer who took South Asian workers' passports, held back their wages and threatened them with prison were detained <sup>[N94 (2024)](#n94)</sup>. If yours is taken, use the routes under If you aren't paid <sup>[46](#o46), [N96](#n96)</sup>.
 
 > **Need to know**
 > - Does the passport fine (Code of Offences, Article 137) cover a foreigner's passport, or only a Kyrgyz citizen's?
@@ -910,7 +910,7 @@ What you get back: after 10 years of unbroken payments, a monthly pension into y
 #### 3.10.1 How long you can stay
 
 - **Unified Permit:** the first one lasts up to 60 days <sup>[N66](#n66), [9](#o9)</sup>.
-- **Resident card:** up to 1 year, renewable; it lets you live and work for up to 360 days at a time <sup>[N2](#n2), [N100](#n100), [9](#o9)</sup>.
+- **Resident card:** up to 1 year, renewable; it lets you live and work for up to 360 days at a time <sup>[N2](#n2), [N101](#n101), [9](#o9)</sup>.
 - **Your address registration** lasts as long as the permit or card ([Work visa: company worker](#work-visa-company-worker), [Step 7: After arrival](#step-7-after-arrival)) <sup>[81](#o81)</sup>.
 
 The law requires labour migrants to keep a permanent home outside Kyrgyzstan <sup>[N47](#n47)</sup>.
@@ -956,8 +956,8 @@ The law requires labour migrants to keep a permanent home outside Kyrgyzstan <su
 
 #### 3.10.4 Permanent residence and citizenship
 
-- **Temporary residence permit (вид на жительство):** for a foreigner staying over six months with a legal income, including work under a contract with a work permit; up to one year, renewable yearly for up to five years <sup>[N47](#n47)</sup>. Kyzmat, the state agency that registers foreigners, has issued it at its Service Centres for Foreign Citizens: 121 Jumabek Street, Bishkek (Wedding Palace building), and 211 Kurmanjan Datka Street, Osh; Monday to Friday, 9:00 to 18:00 <sup>[N90](#n90), [11](#o11)</sup>. Decree No. 337 moves residence permits, registration and citizenship matters from Kyzmat to a new Department for Migration Affairs in the Ministry of Labour, Social Security and Migration <sup>[11](#o11)</sup>.
-- **Immigrant (permanent) status:** decided within a yearly immigration quota, 400 people for 2026, within nine months, and needs a permanent source of income <sup>[N47](#n47), [N101](#n101)</sup>. Draft amendments of April 2026 proposed dropping this stage <sup>[N102](#n102)</sup>.
+- **Temporary residence permit (вид на жительство):** for a foreigner staying over six months with a legal income, including work under a contract with a work permit; up to one year, renewable yearly for up to five years <sup>[N47](#n47)</sup>. Kyzmat, the state agency that registers foreigners, has issued it at its Service Centres for Foreign Citizens: 121 Jumabek Street, Bishkek (Wedding Palace building), and 211 Kurmanjan Datka Street, Osh; Monday to Friday, 9:00 to 18:00 <sup>[N91](#n91), [11](#o11)</sup>. Decree No. 337 moves residence permits, registration and citizenship matters from Kyzmat to a new Department for Migration Affairs in the Ministry of Labour, Social Security and Migration <sup>[11](#o11)</sup>.
+- **Immigrant (permanent) status:** decided within a yearly immigration quota, 400 people for 2026, within nine months, and needs a permanent source of income <sup>[N47](#n47), [N102](#n102)</sup>. Draft amendments of April 2026 proposed dropping this stage <sup>[N103](#n103)</sup>.
 - **Citizenship:** marrying a Kyrgyz citizen doesn't change your citizenship <sup>[86](#o86)</sup>. A recognised refugee can apply by a simplified procedure after 3 years ([Asylum](#asylum)) <sup>[12](#o12)</sup>.
 
 > **Need to know**
@@ -974,13 +974,13 @@ The law requires labour migrants to keep a permanent home outside Kyrgyzstan <su
 
 **The fine.** Being in Kyrgyzstan without a valid visa, registration, residence permit or work permit, with expired ones, or staying after your legal stay ends <sup>[27](#o27), [N68](#n68), [1](#o1)</sup>:
 
-- up to 1 month: 55 RP, 5,500 som (about Tk 7,800) <sup>[27](#o27), [N68](#n68), [N95](#n95)</sup>;
-- 1 to 3 months: 100 RP, 10,000 som (about Tk 14,200) <sup>[27](#o27), [N68](#n68), [N95](#n95)</sup>;
-- 3 to 6 months: 150 RP, 15,000 som (about Tk 21,300) <sup>[27](#o27), [N68](#n68), [N95](#n95)</sup>;
-- 6 months to a year: 175 RP, 17,500 som (about Tk 24,900) <sup>[27](#o27), [N68](#n68), [N95](#n95)</sup>;
-- over a year: 200 RP, 20,000 som (about Tk 28,500) <sup>[27](#o27), [N68](#n68), [N95](#n95)</sup>.
+- up to 1 month: 55 RP, 5,500 som (about Tk 7,800) <sup>[27](#o27), [N68](#n68), [N96](#n96)</sup>;
+- 1 to 3 months: 100 RP, 10,000 som (about Tk 14,200) <sup>[27](#o27), [N68](#n68), [N96](#n96)</sup>;
+- 3 to 6 months: 150 RP, 15,000 som (about Tk 21,300) <sup>[27](#o27), [N68](#n68), [N96](#n96)</sup>;
+- 6 months to a year: 175 RP, 17,500 som (about Tk 24,900) <sup>[27](#o27), [N68](#n68), [N96](#n96)</sup>;
+- over a year: 200 RP, 20,000 som (about Tk 28,500) <sup>[27](#o27), [N68](#n68), [N96](#n96)</sup>.
 
-Staying for a purpose other than the one you declared on entry, such as working on a tourist visa, is fined 100 RP (10,000 som, about Tk 14,200) <sup>[27](#o27), [N84](#n84), [N72](#n72), [1](#o1)</sup>. Working without the required permit makes you liable to expulsion <sup>[28](#o28), [N47](#n47), [N95](#n95)</sup>.
+Staying for a purpose other than the one you declared on entry, such as working on a tourist visa, is fined 100 RP (10,000 som, about Tk 14,200) <sup>[27](#o27), [N84](#n84), [N72](#n72), [1](#o1)</sup>. Working without the required permit makes you liable to expulsion <sup>[28](#o28), [N47](#n47), [N96](#n96)</sup>.
 
 **The 30 days.** With the fine comes a written order to put things right; if you don't within 30 days, a court orders expulsion <sup>[27](#o27), [28](#o28)</sup>.
 
@@ -993,7 +993,7 @@ Staying for a purpose other than the one you declared on entry, such as working 
 
 It is free when a court has ordered expulsion <sup>[26](#o26)</sup>. Someone too ill to leave alone gets a free emergency exit visa (type E); with no passport, see Going home without valid papers <sup>[26](#o26), [8](#o8)</sup>.
 
-**In practice:** a Bangladeshi welder whose visa expired the day after he reached Bishkek worked seven months unpaid, was caught and served three months in jail <sup>[N103](#n103)</sup>. How people fall out of status, and the raids: Irregular routes and undocumented workers <sup>[N13 (2024)](#n13)</sup>.
+**In practice:** a Bangladeshi welder whose visa expired the day after he reached Bishkek worked seven months unpaid, was caught and served three months in jail <sup>[N104](#n104)</sup>. How people fall out of status, and the raids: Irregular routes and undocumented workers <sup>[N13 (2024)](#n13)</sup>.
 
 > **Need to know**
 > - Is the exit visa fee charged on top of the overstay fine?
@@ -1005,10 +1005,10 @@ It is free when a court has ordered expulsion <sup>[26](#o26)</sup>. Someone too
 
 - A court orders expulsion; you are handed to Bangladesh's authorities or leave on your own under control <sup>[27](#o27)</sup>.
 - If you don't leave by the court's deadline, you are held in a special centre for up to 30 days until you are removed <sup>[27](#o27)</sup>.
-- Unpaid fines don't stop it <sup>[27](#o27)</sup>. You pay its cost; if you can't, the employer or host who invited you pays, and only exceptionally the state <sup>[28](#o28)</sup>. Employers pay a guarantee fee of 50 RP (5,000 som, about Tk 7,100) per worker that funds this when the worker has no money <sup>[26](#o26), [27](#o27), [N68](#n68), [1](#o1), [N95](#n95)</sup>.
+- Unpaid fines don't stop it <sup>[27](#o27)</sup>. You pay its cost; if you can't, the employer or host who invited you pays, and only exceptionally the state <sup>[28](#o28)</sup>. Employers pay a guarantee fee of 50 RP (5,000 som, about Tk 7,100) per worker that funds this when the worker has no money <sup>[26](#o26), [27](#o27), [N68](#n68), [1](#o1), [N96](#n96)</sup>.
 - Expulsion for an offence brings a 2-year entry ban; after a prison sentence it is 5 years for less serious crimes, 10 for serious ones and life for especially serious ones <sup>[28](#o28)</sup>. No visa is issued until the ban ends <sup>[28](#o28)</sup>.
 
-In detention, the Ombudsman's (Akyikatchy's) free hotline, 115, is meant for people in closed institutions facing torture, violence or cruel treatment <sup>[52](#o52)</sup>. A returnee held over three months said detainees were made to stand for hours in the sun <sup>[N104](#n104), [N103](#n103)</sup>.
+In detention, the Ombudsman's (Akyikatchy's) free hotline, 115, is meant for people in closed institutions facing torture, violence or cruel treatment <sup>[52](#o52)</sup>. A returnee held over three months said detainees were made to stand for hours in the sun <sup>[N105](#n105), [N104](#n104)</sup>.
 
 > **Need to know**
 > - Where are the special centres for people awaiting expulsion, and does the Bangladesh Embassy in Tashkent visit them?
@@ -1017,7 +1017,7 @@ In detention, the Ombudsman's (Akyikatchy's) free hotline, 115, is meant for peo
 
 #### 3.11.3 False papers
 
-Using a document you know is forged: a fine of 500 to 1,000 RP (about Tk 71,100 to 1.42 lakh) or 2 to 5 years in prison <sup>[51](#o51), [27](#o27), [N68](#n68), [1](#o1)</sup>. False information in a visa, registration or work permit application gets the visa refused, and forged documents given at hiring are grounds for dismissal <sup>[28](#o28), [46](#o46), [N95](#n95)</sup>.
+Using a document you know is forged: a fine of 500 to 1,000 RP (about Tk 71,100 to 1.42 lakh) or 2 to 5 years in prison <sup>[51](#o51), [27](#o27), [N68](#n68), [1](#o1)</sup>. False information in a visa, registration or work permit application gets the visa refused, and forged documents given at hiring are grounds for dismissal <sup>[28](#o28), [46](#o46), [N96](#n96)</sup>.
 
 > **Need to know**
 > - Have Bangladeshis who used forged permits bought from "legalisation" agents been prosecuted in Kyrgyzstan, or only fined and expelled?
@@ -1026,7 +1026,7 @@ Using a document you know is forged: a fine of 500 to 1,000 RP (about Tk 71,100 
 
 #### 3.11.4 Crossing the border illegally
 
-Crossing the state border illegally, for example into Kazakhstan without papers, is punished by 1 to 3 years' corrective labour, a fine of 500 to 1,000 RP (about Tk 71,100 to 1.42 lakh) or up to 2 years in prison (see [Irregular routes and undocumented workers](#irregular-routes-and-undocumented-workers)) <sup>[51](#o51), [N20 (2024)](#n20), [27](#o27), [N68](#n68), [1](#o1), [N95](#n95)</sup>.
+Crossing the state border illegally, for example into Kazakhstan without papers, is punished by 1 to 3 years' corrective labour, a fine of 500 to 1,000 RP (about Tk 71,100 to 1.42 lakh) or up to 2 years in prison (see [Irregular routes and undocumented workers](#irregular-routes-and-undocumented-workers)) <sup>[51](#o51), [N20 (2024)](#n20), [27](#o27), [N68](#n68), [1](#o1), [N96](#n96)</sup>.
 
 <a id="drugs"></a>
 
@@ -1034,7 +1034,7 @@ Crossing the state border illegally, for example into Kazakhstan without papers,
 
 - Making, buying, keeping or carrying drugs to sell, or selling them: 5 to 8 years in prison, with property confiscated <sup>[51](#o51)</sup>.
 - Especially large amounts, or sale to a child: 12 to 15 years <sup>[51](#o51)</sup>.
-- Keeping or carrying a large amount without intent to sell: a fine of 1,000 to 2,000 RP (about Tk 1.42 to 2.85 lakh) or up to 5 years <sup>[51](#o51), [27](#o27), [N68](#n68), [1](#o1), [N95](#n95)</sup>.
+- Keeping or carrying a large amount without intent to sell: a fine of 1,000 to 2,000 RP (about Tk 1.42 to 2.85 lakh) or up to 5 years <sup>[51](#o51), [27](#o27), [N68](#n68), [1](#o1), [N96](#n96)</sup>.
 
 > **Need to know**
 > - What happens to a foreigner caught with a small amount of drugs (below "large"), and is he expelled?
@@ -1045,16 +1045,16 @@ Crossing the state border illegally, for example into Kazakhstan without papers,
 
 **Deadlines:** complain within 3 months of learning of the breach (2 months from a dismissal order); unpaid wages can be claimed for 3 years; the same limits apply to complaints to the prosecutor and the labour inspection <sup>[46](#o46)</sup>.
 
-**Keep evidence, even without a contract:** WhatsApp or Telegram messages, photos of documents, payment records and colleagues' statements <sup>[N105](#n105)</sup>. Ask the employer in writing for certified copies of your job papers ([Contract](#contract)) <sup>[46](#o46)</sup>. An employer that puts people to work without a written contract is fined 75 RP (about Tk 10,700) as a person or 230 RP (about Tk 32,700) as a company <sup>[27](#o27), [N68](#n68), [1](#o1)</sup>. Late pay earns you 0.25% a day ([Pay and deductions](#pay-and-deductions)) <sup>[46](#o46), [N95](#n95)</sup>.
+**Keep evidence, even without a contract:** WhatsApp or Telegram messages, photos of documents, payment records and colleagues' statements <sup>[N106](#n106)</sup>. Ask the employer in writing for certified copies of your job papers ([Contract](#contract)) <sup>[46](#o46)</sup>. An employer that puts people to work without a written contract is fined 75 RP (about Tk 10,700) as a person or 230 RP (about Tk 32,700) as a company <sup>[27](#o27), [N68](#n68), [1](#o1)</sup>. Late pay earns you 0.25% a day ([Pay and deductions](#pay-and-deductions)) <sup>[46](#o46), [N96](#n96)</sup>.
 
 **Act in this order:**
 
 1. <a id="if-you-arent-paid-item-1"></a>**Complain to the labour inspection,** the Service for Control and Supervision of Labour Legislation (Служба по контролю и надзору за соблюдением трудового законодательства) under the Ministry of Labour, Social Security and Migration <sup>[13](#o13)</sup>.
-   1. Write a complaint to its local office where the employer is, or hand it in at a TsON (ЦОН, public service centre) in the regions <sup>[N105](#n105)</sup>.
-   2. State the breach. Sample wording: "Я, [ФИО], паспорт [номер], работаю в [работодатель, адрес] [должность] с [дата]. Не выплачена зарплата за [месяцы]. Прошу провести проверку." ("I, [name], passport [number], have worked at [employer, address] as [job] since [date]. My wages for [months] have not been paid. I ask for an inspection.") <sup>[N105](#n105)</sup>
-   3. You may complain anonymously, but the check may then go less deep <sup>[N105](#n105)</sup>.
+   1. Write a complaint to its local office where the employer is, or hand it in at a TsON (ЦОН, public service centre) in the regions <sup>[N106](#n106)</sup>.
+   2. State the breach. Sample wording: "Я, [ФИО], паспорт [номер], работаю в [работодатель, адрес] [должность] с [дата]. Не выплачена зарплата за [месяцы]. Прошу провести проверку." ("I, [name], passport [number], have worked at [employer, address] as [job] since [date]. My wages for [months] have not been paid. I ask for an inspection.") <sup>[N106](#n106)</sup>
+   3. You may complain anonymously, but the check may then go less deep <sup>[N106](#n106)</sup>.
 
-   What you get back: an order to the employer to put the breach right <sup>[N105](#n105)</sup>. In the first half of 2026 inspectors recovered 4.4 million som (about Tk 62.6 lakh) of unpaid wages for all workers <sup>[N106](#n106), [1](#o1)</sup>. Presidential decree No. 362 of 26 October 2026 orders the Cabinet to give the same Service migration-control powers over foreign workers, within three months <sup>[13](#o13)</sup>.
+   What you get back: an order to the employer to put the breach right <sup>[N106](#n106)</sup>. In the first half of 2026 inspectors recovered 4.4 million som (about Tk 62.6 lakh) of unpaid wages for all workers <sup>[N107](#n107), [1](#o1)</sup>. Presidential decree No. 362 of 26 October 2026 orders the Cabinet to give the same Service migration-control powers over foreign workers, within three months <sup>[13](#o13)</sup>.
 
    > **Need to know**
    > - What are the address and phone of the labour inspection in Bishkek, and does it take complaints in English?
@@ -1067,11 +1067,11 @@ Crossing the state border illegally, for example into Kazakhstan without papers,
 4. <a id="if-you-arent-paid-item-4"></a>**The prosecutor's office,** which supervises the labour laws <sup>[46](#o46)</sup>.
 5. <a id="if-you-arent-paid-item-5"></a>**A court,** which you may also go to directly, after a compulsory mediation step <sup>[46](#o46)</sup>. A claim for harm to health from work, or over a refused or disputed accident report, goes straight to court <sup>[46](#o46)</sup>. Money claims found justified are paid in full <sup>[46](#o46)</sup>.
 6. <a id="if-you-arent-paid-item-6"></a>**The Ombudsman (Akyikatchy),** free: call 115, WhatsApp (0999) 000-115, write to the office, or use ombudsman.kg <sup>[52](#o52)</sup>.
-7. <a id="if-you-arent-paid-item-7"></a>**From the Bangladesh side:** email the Bangladesh Embassy in Tashkent, mission.tashkent@mofa.gov.bd ([The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)), and call the Probashi call centre, 16135 (free in Bangladesh) or +8809610102030 from abroad <sup>[79](#o79), [55](#o55)</sup>. BRAC says stranded migrants can contact its Migration Welfare Centre ([Contacts in Bangladesh](#contacts-in-bangladesh)) <sup>[N103](#n103)</sup>.
+7. <a id="if-you-arent-paid-item-7"></a>**From the Bangladesh side:** email the Bangladesh Embassy in Tashkent, mission.tashkent@mofa.gov.bd ([The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)), and call the Probashi call centre, 16135 (free in Bangladesh) or +8809610102030 from abroad <sup>[79](#o79), [55](#o55)</sup>. BRAC says stranded migrants can contact its Migration Welfare Centre ([Contacts in Bangladesh](#contacts-in-bangladesh)) <sup>[N104](#n104)</sup>.
 
 **Employers on the bad list:** the MFA keeps a Register of Bad-Faith Employers for unpaid wages, worse working conditions or not paying a worker's way home; a listed employer stays on it for a year <sup>[26](#o26)</sup>.
 
-**In practice:** unpaid Bangladeshis in Kyrgyzstan have ended up undocumented and jailed rather than paid <sup>[N103](#n103)</sup>. A welder injured at work, without a contract, went four months unpaid, surrendered to the police and spent over three months in jail <sup>[N104](#n104), [N103](#n103)</sup>. A Kyrgyz human rights organisation helped rescue a group of Bangladeshi workers, while their rights group, Rights Jessore, said BMET (Bureau of Manpower, Employment and Training) stalled on bringing them home although they had gone with BMET clearance <sup>[N62 (2022)](#n62)</sup>. BRAC said many of the 180 Bangladeshis flown home from Bishkek on 10 September 2025 had no work, no wages and no papers, and some families paid ransom <sup>[N103](#n103)</sup>.
+**In practice:** unpaid Bangladeshis in Kyrgyzstan have ended up undocumented and jailed rather than paid <sup>[N104](#n104)</sup>. A welder injured at work, without a contract, went four months unpaid, surrendered to the police and spent over three months in jail <sup>[N105](#n105), [N104](#n104)</sup>. A Kyrgyz human rights organisation helped rescue a group of Bangladeshi workers, while their rights group, Rights Jessore, said BMET (Bureau of Manpower, Employment and Training) stalled on bringing them home although they had gone with BMET clearance <sup>[N62 (2022)](#n62)</sup>. BRAC said many of the 180 Bangladeshis flown home from Bishkek on 10 September 2025 had no work, no wages and no papers, and some families paid ransom <sup>[N104](#n104)</sup>.
 
 > **Need to know**
 > - Has any Bangladeshi in Kyrgyzstan recovered unpaid wages through the inspection, a court, a notary or the Embassy in Tashkent?
@@ -1090,7 +1090,7 @@ Crossing the state border illegally, for example into Kazakhstan without papers,
 
 **Resigning.** Give one month's written notice <sup>[46](#o46)</sup>. If you leave a fixed-term contract early without a valid reason, the employer may claim the compensation set in the contract, up to one month's average pay <sup>[46](#o46)</sup>. You can also end it by agreement: the other side must answer a written proposal within 3 working days <sup>[46](#o46)</sup>. If the employer has broken the law or the contract, and the labour inspection, a trade union or a court confirms it, the employer must release you on the date you ask <sup>[46](#o46)</sup>.
 
-**Leaving without notice.** If you walk out and the employer reports you to the police, no other employer may hire you, nor may the same one again <sup>[26](#o26)</sup>. An employer that breaks the rules on hiring and using foreign workers is fined 200 RP (20,000 som, about Tk 28,400) as a person or 650 RP (65,000 som, about Tk 92,300) as a company <sup>[27](#o27), [N95](#n95), [1](#o1)</sup>. Your permit then ends with the job ([If you lose your job](#if-you-lose-your-job)) <sup>[26](#o26)</sup>.
+**Leaving without notice.** If you walk out and the employer reports you to the police, no other employer may hire you, nor may the same one again <sup>[26](#o26)</sup>. An employer that breaks the rules on hiring and using foreign workers is fined 200 RP (20,000 som, about Tk 28,400) as a person or 650 RP (65,000 som, about Tk 92,300) as a company <sup>[27](#o27), [N96](#n96), [1](#o1)</sup>. Your permit then ends with the job ([If you lose your job](#if-you-lose-your-job)) <sup>[26](#o26)</sup>.
 
 > **Need to know**
 > - Can a worker whose permit lapsed get a new Unified Permit from a new employer without leaving Kyrgyzstan?
@@ -1099,7 +1099,7 @@ Crossing the state border illegally, for example into Kazakhstan without papers,
 
 #### 3.13.2 Going home on leave
 
-Annual leave is 28 paid days (Hours, rest and leave) <sup>[46](#o46)</sup>. If you are out of Kyrgyzstan for 30 days or more, your address registration ends automatically and must be done again when you return <sup>[81](#o81), [N107](#n107)</sup>.
+Annual leave is 28 paid days (Hours, rest and leave) <sup>[46](#o46)</sup>. If you are out of Kyrgyzstan for 30 days or more, your address registration ends automatically and must be done again when you return <sup>[81](#o81), [N108](#n108)</sup>.
 
 > **Need to know**
 > - Does the resident card let a worker leave and re-enter Kyrgyzstan for home leave without a new visa?
@@ -1159,15 +1159,15 @@ A Bangladeshi with a valid resident card of Saudi Arabia, the UAE, Qatar, Kuwait
 
 ### 4.4 The patent: not open to Bangladeshis
 
-The State Tax Service's patent, a fixed monthly tax of 800 som (KGS, the Kyrgyz currency; about Tk 1,140) that serves as a work permit, lets a foreigner work only for private individuals, and only during a visa-free stay <sup>[N67](#n67), [1](#o1)</sup>. The Tax Service describes it as for migrant workers from neighbouring countries hired by Kyrgyz citizens for construction, crop farming, livestock or personal services <sup>[N98](#n98)</sup>. Bangladeshis have no visa-free stay, so they can't use it <sup>[6](#o6), [7](#o7)</sup>.
+The State Tax Service's patent, a fixed monthly tax of 800 som (KGS, the Kyrgyz currency; about Tk 1,140) that serves as a work permit, lets a foreigner work only for private individuals, and only during a visa-free stay <sup>[N67](#n67), [1](#o1)</sup>. The Tax Service describes it as for migrant workers from neighbouring countries hired by Kyrgyz citizens for construction, crop farming, livestock or personal services <sup>[N99](#n99)</sup>. Bangladeshis have no visa-free stay, so they can't use it <sup>[6](#o6), [7](#o7)</sup>.
 
 <a id="student-visa"></a>
 
 ## 5 Student visa
 
-A foreign student enters on a study visa (type S), valid up to 90 days, and then gets a resident card (резидент-карта, the plastic card that lets a foreigner stay up to a year), renewed through the university <sup>[9](#o9)</sup>. In 2022, 28,239 foreigners made up 77% of students at Kyrgyzstan's 22 medical universities <sup>[N108 (2022)](#n108)</sup>. In May 2024 at least 800 Bangladeshi medical students lived in Bishkek <sup>[N109 (2024)](#n109)</sup>.
+A foreign student enters on a study visa (type S), valid up to 90 days, and then gets a resident card (резидент-карта, the plastic card that lets a foreigner stay up to a year), renewed through the university <sup>[9](#o9)</sup>. In 2022, 28,239 foreigners made up 77% of students at Kyrgyzstan's 22 medical universities <sup>[N109 (2022)](#n109)</sup>. In May 2024 at least 800 Bangladeshi medical students lived in Bishkek <sup>[N110 (2024)](#n110)</sup>.
 
-Bangladeshis have had trouble getting this visa. Over 150 Bangladeshi medical students have been stuck in Bangladesh since July 2025, saying the Kyrgyz government stopped issuing them visas without notice; in April 2026 the e-visa portal showed the student category as open, but Bangladeshi applications were not approved, and no reason was given <sup>[N28](#n28)</sup>. They had come home for short visits, and their visa applications to return were held up without explanation; one, Sadril Huda, said he applied to extend his visa before it expired, was refused, was told to apply afresh, and then could not get that application accepted <sup>[N110](#n110)</sup>. At a press conference in Dhaka on 6 April 2026 they said they had lost a full semester and faced expulsion from their universities, that the Bangladesh Ambassador's visit to Kyrgyzstan had brought no solution, and asked for a special visa route for continuing students and an embassy or consular section in Kyrgyzstan <sup>[N110](#n110)</sup>.
+Bangladeshis have had trouble getting this visa. Over 150 Bangladeshi medical students have been stuck in Bangladesh since July 2025, saying the Kyrgyz government stopped issuing them visas without notice; in April 2026 the e-visa portal showed the student category as open, but Bangladeshi applications were not approved, and no reason was given <sup>[N28](#n28)</sup>. They had come home for short visits, and their visa applications to return were held up without explanation; one, Sadril Huda, said he applied to extend his visa before it expired, was refused, was told to apply afresh, and then could not get that application accepted <sup>[N111](#n111)</sup>. At a press conference in Dhaka on 6 April 2026 they said they had lost a full semester and faced expulsion from their universities, that the Bangladesh Ambassador's visit to Kyrgyzstan had brought no solution, and asked for a special visa route for continuing students and an embassy or consular section in Kyrgyzstan <sup>[N111](#n111)</sup>.
 
 > **Need to know**
 > - Is Kyrgyzstan approving study visas for Bangladeshis for the 2026-27 intake, and were the students stuck since July 2025 let back in?
@@ -1176,32 +1176,32 @@ Bangladeshis have had trouble getting this visa. Over 150 Bangladeshi medical st
 
 ### 5.1 Step 1: Choose an accredited university
 
-1. <a id="step-1-choose-an-accredited-university-item-1"></a>**Check the university passed state accreditation.** An August 2025 presidential decree brought in a state monopoly on medical education; private medical universities had to pass state accreditation by 1 June 2026, and only accreditation gives the right to issue diplomas <sup>[N111](#n111)</sup>. The study visa itself needs proof of the university's state accreditation and, for a medical school, its medical accreditation <sup>[9](#o9)</sup>. The results in May 2026:
-   - **Accredited for six years:** Osh State University; International University of Kyrgyzstan; International Higher School of Medicine; Asian International University (named after Tentishev) <sup>[N112](#n112)</sup>.
-   - **Accredited for one year only:** Kyrgyz National University; Jalal-Abad State University; Kyrgyz-Uzbek International University; Issyk-Kul State University; Jalal-Abad International University; University of South Asia; International European University <sup>[N112](#n112)</sup>.
-   - **Not subject to accreditation:** Kyrgyz State Medical Academy (KSMA, named after Akhunbaev); Kyrgyz-Russian Slavic University; Kyrgyz-Turkish Manas University <sup>[N112](#n112)</sup>.
-   - **Failed:** Avicenna; ADAM; Royal Metropolitan; Altamimi; Ala-Too; International Medical University; Kyrgyz Medical-Dental Institute; Salymbekov; Eurasian International; Bishkek International Medical Institute; International University of Medicine and Science; Central Asian International Medical University; Osh International Medical University <sup>[N112](#n112)</sup>.
+1. <a id="step-1-choose-an-accredited-university-item-1"></a>**Check the university passed state accreditation.** An August 2025 presidential decree brought in a state monopoly on medical education; private medical universities had to pass state accreditation by 1 June 2026, and only accreditation gives the right to issue diplomas <sup>[N112](#n112)</sup>. The study visa itself needs proof of the university's state accreditation and, for a medical school, its medical accreditation <sup>[9](#o9)</sup>. The results in May 2026:
+   - **Accredited for six years:** Osh State University; International University of Kyrgyzstan; International Higher School of Medicine; Asian International University (named after Tentishev) <sup>[N113](#n113)</sup>.
+   - **Accredited for one year only:** Kyrgyz National University; Jalal-Abad State University; Kyrgyz-Uzbek International University; Issyk-Kul State University; Jalal-Abad International University; University of South Asia; International European University <sup>[N113](#n113)</sup>.
+   - **Not subject to accreditation:** Kyrgyz State Medical Academy (KSMA, named after Akhunbaev); Kyrgyz-Russian Slavic University; Kyrgyz-Turkish Manas University <sup>[N113](#n113)</sup>.
+   - **Failed:** Avicenna; ADAM; Royal Metropolitan; Altamimi; Ala-Too; International Medical University; Kyrgyz Medical-Dental Institute; Salymbekov; Eurasian International; Bishkek International Medical Institute; International University of Medicine and Science; Central Asian International Medical University; Osh International Medical University <sup>[N113](#n113)</sup>.
 
-   A school that failed may run only pre-university preparatory courses or act as a clinical teaching base <sup>[N111](#n111)</sup>.
+   A school that failed may run only pre-university preparatory courses or act as a clinical teaching base <sup>[N112](#n112)</sup>.
 
    > **Need to know**
    > - Where does Kyrgyzstan's Ministry of Health publish its official list of accredited medical universities, and will the seven one-year accreditations be renewed in 2027?
 
-2. <a id="step-1-choose-an-accredited-university-item-2"></a>**If you were enrolled at a school that failed,** Ministry of Health order No. 912 of 3 August 2026 moved students free of charge to accredited schools <sup>[N113](#n113)</sup>:
-   - Royal Metropolitan to the University of South Asia <sup>[N113](#n113)</sup>;
-   - Salymbekov and ADAM to the International Higher School of Medicine <sup>[N113](#n113)</sup>;
-   - Avicenna and Altamimi to the International European University <sup>[N113](#n113)</sup>;
-   - Eurasian International and International Medical University to the International University of Kyrgyzstan <sup>[N113](#n113)</sup>;
-   - Bishkek International Medical Institute and the International University of Medicine and Science to Asian International University <sup>[N113](#n113)</sup>;
-   - Osh International Medical University to Osh State University <sup>[N113](#n113)</sup>.
+2. <a id="step-1-choose-an-accredited-university-item-2"></a>**If you were enrolled at a school that failed,** Ministry of Health order No. 912 of 3 August 2026 moved students free of charge to accredited schools <sup>[N114](#n114)</sup>:
+   - Royal Metropolitan to the University of South Asia <sup>[N114](#n114)</sup>;
+   - Salymbekov and ADAM to the International Higher School of Medicine <sup>[N114](#n114)</sup>;
+   - Avicenna and Altamimi to the International European University <sup>[N114](#n114)</sup>;
+   - Eurasian International and International Medical University to the International University of Kyrgyzstan <sup>[N114](#n114)</sup>;
+   - Bishkek International Medical Institute and the International University of Medicine and Science to Asian International University <sup>[N114](#n114)</sup>;
+   - Osh International Medical University to Osh State University <sup>[N114](#n114)</sup>.
 
-   Transfer applications closed on 10 August 2026 <sup>[N113](#n113)</sup>.
+   Transfer applications closed on 10 August 2026 <sup>[N114](#n114)</sup>.
 
    > **Need to know**
    > - What happened to Bangladeshi students who missed the 10 August 2026 transfer deadline, and does BMDC accept a degree finished at the receiving university?
 
-3. <a id="step-1-choose-an-accredited-university-item-3"></a>**Plan to start in the first year.** A December 2025 draft rule would let foreigners study medicine only from the first year, with no transfer into senior years and no recognition of partly completed foreign courses <sup>[N114](#n114)</sup>.
-4. <a id="step-1-choose-an-accredited-university-item-4"></a>**Apply through the state channel.** Kyrgyzstan created a state enterprise, the Centre for admission of foreign students (Центр по приему иностранных студентов), so that foreign applicants submit documents, are checked and enter universities through one channel <sup>[N111](#n111)</sup>. Its single online platform, built by Tunduk (the state's e-government data system), handles registration, documents and enrolment, lists universities, fees and teaching language, and sells insurance, in English and Russian <sup>[N115](#n115)</sup>.
+3. <a id="step-1-choose-an-accredited-university-item-3"></a>**Plan to start in the first year.** A December 2025 draft rule would let foreigners study medicine only from the first year, with no transfer into senior years and no recognition of partly completed foreign courses <sup>[N115](#n115)</sup>.
+4. <a id="step-1-choose-an-accredited-university-item-4"></a>**Apply through the state channel.** Kyrgyzstan created a state enterprise, the Centre for admission of foreign students (Центр по приему иностранных студентов), so that foreign applicants submit documents, are checked and enter universities through one channel <sup>[N112](#n112)</sup>. Its single online platform, built by Tunduk (the state's e-government data system), handles registration, documents and enrolment, lists universities, fees and teaching language, and sells insurance, in English and Russian <sup>[N116](#n116)</sup>.
 
    > **Need to know**
    > - What is the web address of the single admission platform, and is it the only channel for medical admission in 2026-27?
@@ -1220,7 +1220,7 @@ What the RQE asks for shapes what you keep during your studies:
 - the education ministry's listing showing the university's name <sup>[91 (2018)](#o91)</sup>;
 - a processing fee of Tk 8,000 in cash or by pay order to BMDC <sup>[91 (2018)](#o91)</sup>.
 
-The application is made online at payment.bmdc.org.bd <sup>[90](#o90)</sup>. No college is obliged to give a foreign graduate an internship, and some colleges outside Dhaka have demanded Tk 80,000 to 1 lakh for one <sup>[N116 (2017)](#n116)</sup>.
+The application is made online at payment.bmdc.org.bd <sup>[90](#o90)</sup>. No college is obliged to give a foreign graduate an internship, and some colleges outside Dhaka have demanded Tk 80,000 to 1 lakh for one <sup>[N117 (2017)](#n117)</sup>.
 
 > **Need to know**
 > - How do you apply for BMDC's Eligibility Certificate (form, fee, office), and must it be obtained before leaving for a 2026-27 admission?
@@ -1280,7 +1280,7 @@ If you finish, stop studying or are expelled, you get an exit visa (type L), val
 
 ### 5.7 Safety
 
-On the night of 17-18 May 2024 mobs in Bishkek attacked foreign students and migrants, entering medical college hostels and using social media apps to find students; at least 28 people were hurt <sup>[N82 (2024)](#n82), [N109 (2024)](#n109)</sup>. Bangladeshi students at Royal Metropolitan and the International School of Medicine were caught up, and students from Bangladesh, India and Pakistan in some cases share hostels <sup>[N109 (2024)](#n109), [N82 (2024)](#n82)</sup>. According to Bangladeshi students, it began after locals clashed with some Egyptian medical students on 13 May; from the night of 16 May attackers went house to house beating foreigners, and police deployed across the city failed to stop it <sup>[N39 (2024)](#n39)</sup>. Students said foreign workers were attacked as well as students, and Bangladeshi workers and students were hurt, but no one could give a number <sup>[N39 (2024)](#n39)</sup>. Bangladesh's Embassy in Uzbekistan, which covers Kyrgyzstan, told students not to leave their homes and gave them a 24-hour emergency number, +998 93 000 9780 (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N39 (2024)](#n39), [N82 (2024)](#n82)</sup>. On 19 May the Foreign Minister said there was no report of a Bangladeshi student badly hurt; some students asked to be flown home by charter, and the Ambassador said he would pass this on <sup>[N117 (2024)](#n117), [N118 (2024)](#n118)</sup>. On 22 May, in Bishkek, the Ambassador asked Kyrgyzstan's deputy education minister, Rasul Avazbek uulu, to let Bangladeshi students study online for the next few months, and the deputy minister said he would consider it positively <sup>[N119 (2024)](#n119)</sup>.
+On the night of 17-18 May 2024 mobs in Bishkek attacked foreign students and migrants, entering medical college hostels and using social media apps to find students; at least 28 people were hurt <sup>[N82 (2024)](#n82), [N110 (2024)](#n110)</sup>. Bangladeshi students at Royal Metropolitan and the International School of Medicine were caught up, and students from Bangladesh, India and Pakistan in some cases share hostels <sup>[N110 (2024)](#n110), [N82 (2024)](#n82)</sup>. According to Bangladeshi students, it began after locals clashed with some Egyptian medical students on 13 May; from the night of 16 May attackers went house to house beating foreigners, and police deployed across the city failed to stop it <sup>[N39 (2024)](#n39)</sup>. Students said foreign workers were attacked as well as students, and Bangladeshi workers and students were hurt, but no one could give a number <sup>[N39 (2024)](#n39)</sup>. Bangladesh's Embassy in Uzbekistan, which covers Kyrgyzstan, told students not to leave their homes and gave them a 24-hour emergency number, +998 93 000 9780 (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N39 (2024)](#n39), [N82 (2024)](#n82)</sup>. On 19 May the Foreign Minister said there was no report of a Bangladeshi student badly hurt; some students asked to be flown home by charter, and the Ambassador said he would pass this on <sup>[N118 (2024)](#n118), [N119 (2024)](#n119)</sup>. On 22 May, in Bishkek, the Ambassador asked Kyrgyzstan's deputy education minister, Rasul Avazbek uulu, to let Bangladeshi students study online for the next few months, and the deputy minister said he would consider it positively <sup>[N120 (2024)](#n120)</sup>.
 
 > **Need to know**
 > - Is the Embassy's 2024 emergency number, +998 93 000 9780, still answered?
@@ -1289,9 +1289,9 @@ On the night of 17-18 May 2024 mobs in Bishkek attacked foreign students and mig
 
 ### 5.8 Scams
 
-- **Agents' mark-up:** in 2022 a foreign medical student's tuition was USD 2,000 to 3,000 (about Tk 2.5 to 3.7 lakh), schools declared a lower price for tax, and agents who bring students took the lion's share of the difference <sup>[N108 (2022)](#n108), [2](#o2)</sup>.
-- **Dead schools:** places sold at universities that failed accreditation can't lead to a diploma ([Step 1, item 1: Check the university passed state accreditation](#step-1-choose-an-accredited-university-item-1)) <sup>[N112](#n112), [N111](#n111)</sup>.
-- **Senior-year transfers:** offers to move you into a later year run against the draft first-year-only rule ([Step 1, item 3: Plan to start in the first year](#step-1-choose-an-accredited-university-item-3)) <sup>[N114](#n114)</sup>.
+- **Agents' mark-up:** in 2022 a foreign medical student's tuition was USD 2,000 to 3,000 (about Tk 2.5 to 3.7 lakh), schools declared a lower price for tax, and agents who bring students took the lion's share of the difference <sup>[N109 (2022)](#n109), [2](#o2)</sup>.
+- **Dead schools:** places sold at universities that failed accreditation can't lead to a diploma ([Step 1, item 1: Check the university passed state accreditation](#step-1-choose-an-accredited-university-item-1)) <sup>[N113](#n113), [N112](#n112)</sup>.
+- **Senior-year transfers:** offers to move you into a later year run against the draft first-year-only rule ([Step 1, item 3: Plan to start in the first year](#step-1-choose-an-accredited-university-item-3)) <sup>[N115](#n115)</sup>.
 - **Student visa as a work route:** working on a study visa is working without a permit, and can end in expulsion <sup>[N47](#n47), [N34](#n34)</sup>.
 
 <a id="visit-visa"></a>
@@ -1304,12 +1304,12 @@ Kyrgyzstan has two short visit visas: the tourist visa (type TS, up to 30 days) 
 
 ### 6.1 Step 1: Check which route you are on
 
-1. <a id="step-1-check-which-route-you-are-on-item-1"></a>**If you hold a resident card of the UAE, Saudi Arabia, Kuwait, Qatar, Brunei, Oman or Bahrain,** you can get a tourist visa of up to 1 month in the simplified way: on your own application, with no invitation and no security vetting <sup>[7](#o7), [9](#o9)</sup>. In 2021 the MFA said this worked on arrival in Kyrgyzstan too <sup>[N120 (2021)](#n120)</sup>.
+1. <a id="step-1-check-which-route-you-are-on-item-1"></a>**If you hold a resident card of the UAE, Saudi Arabia, Kuwait, Qatar, Brunei, Oman or Bahrain,** you can get a tourist visa of up to 1 month in the simplified way: on your own application, with no invitation and no security vetting <sup>[7](#o7), [9](#o9)</sup>. In 2021 the MFA said this worked on arrival in Kyrgyzstan too <sup>[N121 (2021)](#n121)</sup>.
 
    > **Need to know**
    > - In 2026, does Manas airport in Bishkek issue tourist visas on arrival to Bangladeshis with a Gulf resident card, and at what fee?
 
-2. <a id="step-1-check-which-route-you-are-on-item-2"></a>**If you live in Bangladesh,** expect to need a host. In September 2021 the MFA suspended self-applied tourist visas for Bangladesh, India, Pakistan and Nepal, removed the "Tourism" option for them, and required an invitation from a host organisation, as for business visas <sup>[N83 (2021)](#n83), [N121 (2021)](#n121)</sup>. A Bishkek tour firm's director said people from these countries were coming as tourists in transit to work visas for the UAE or Saudi Arabia <sup>[N121 (2021)](#n121)</sup>. The 2026 rules allow a tourist visa on either a host tour company's written request or the applicant's own request <sup>[9](#o9)</sup>.
+2. <a id="step-1-check-which-route-you-are-on-item-2"></a>**If you live in Bangladesh,** expect to need a host. In September 2021 the MFA suspended self-applied tourist visas for Bangladesh, India, Pakistan and Nepal, removed the "Tourism" option for them, and required an invitation from a host organisation, as for business visas <sup>[N83 (2021)](#n83), [N122 (2021)](#n122)</sup>. A Bishkek tour firm's director said people from these countries were coming as tourists in transit to work visas for the UAE or Saudi Arabia <sup>[N122 (2021)](#n122)</sup>. The 2026 rules allow a tourist visa on either a host tour company's written request or the applicant's own request <sup>[9](#o9)</sup>.
 
    > **Need to know**
    > - On evisa.e-gov.kg in November 2026, what does "Do I need visa?" show for Bangladesh: is the tourist e-visa open to self-application, or only with a tour company's letter?
@@ -1341,12 +1341,12 @@ You'll need:
 5. <a id="step-2-apply-on-the-e-visa-portal-item-5"></a>**Wait:** an e-visa takes up to 5 working days, or up to 2 at the urgent rate <sup>[9](#o9)</sup>. The application also goes to the national security body for up to 4 working days (1 at the urgent rate) <sup>[9](#o9)</sup>. If the documents don't match or look doubtful, it may call the applicant or employer in, or phone to check the details <sup>[9](#o9)</sup>.
 6. <a id="step-2-apply-on-the-e-visa-portal-item-6"></a>**Print the e-visa** when it arrives by email <sup>[9](#o9)</sup>. Don't buy your air ticket before it is approved <sup>[74](#o74)</sup>.
 
-To apply at a Kyrgyz embassy instead (the ambassador in New Delhi is also accredited to Bangladesh; see [Contacts in Bangladesh](#contacts-in-bangladesh)), bring the visa form, a 35 x 45 mm colour photo, proof of payment and the documents for your visa type; the embassy may also ask for a guarantee letter from your host to pay all costs of your stay and departure <sup>[9](#o9), [N122 (2022)](#n122)</sup>.
+To apply at a Kyrgyz embassy instead (the ambassador in New Delhi is also accredited to Bangladesh; see [Contacts in Bangladesh](#contacts-in-bangladesh)), bring the visa form, a 35 x 45 mm colour photo, proof of payment and the documents for your visa type; the embassy may also ask for a guarantee letter from your host to pay all costs of your stay and departure <sup>[9](#o9), [N123 (2022)](#n123)</sup>.
 
 > **Need to know**
 > - Does the e-Visa portal or its bank add a card or service charge on top of the 3,589 som consular fee for a 30-day single-entry e-visa?
 
-**Check it is real:** On evisa.e-gov.kg, Services, "Check status", enter your reference number <sup>[74](#o74)</sup>. At the border, show the same passport the visa was issued on: another passport does not let you cross <sup>[9](#o9)</sup>.
+**Check it is real:** On evisa.e-gov.kg, Services, "Check status", enter your reference number <sup>[74](#o74)</sup>. Or scan the QR code on the e-visa, as Saiful Islam of Visa Point, a Bangladeshi visa channel, shows (August 2025). A real one opens www.evisa.e-gov.kg or evisa.e-gov.kg, and the next sign after ".kg" is a slash (/). If anything else stands between ".kg" and the slash, it is another site. You should see your photo, passport number and visa number <sup>[N88](#n88), [0:38](https://www.youtube.com/watch?v=MX1boY5fAXk&t=38s), [0:45](https://www.youtube.com/watch?v=MX1boY5fAXk&t=45s)</sup>. If another site opens, or "not found", he says the visa is false <sup>[N88](#n88), [1:04](https://www.youtube.com/watch?v=MX1boY5fAXk&t=64s)</sup>. Then type the address yourself, www.evisa.e-gov.kg, and check the reference number under "Check status". Ask the Visa Center (see [Contacts](#contacts)) before you pay or fly. At the border, show the same passport the visa was issued on: another passport does not let you cross <sup>[9](#o9)</sup>.
 
 **If it fails:** The reasons for a refusal are not explained, and the fee is not refunded <sup>[9](#o9), [74](#o74)</sup>. If the portal returns your application for corrections, open Services, "Check the status", enter the reference number, correct the lines marked in red and submit <sup>[74](#o74)</sup>; do it within 30 calendar days or the application is annulled <sup>[9](#o9)</sup>. If you chose the wrong visa category, ask for a refund within 15 working days of the last return of the application <sup>[9](#o9)</sup>. After a refusal you may apply again once your documents are in order <sup>[7](#o7)</sup>. The e-visa helpline is +996 703 428 865 or +996 999 312 002 <sup>[74](#o74)</sup>.
 
@@ -1366,7 +1366,7 @@ To apply at a Kyrgyz embassy instead (the ambassador in New Delhi is also accred
 
 ### 6.4 Can you work?
 
-No. A business visa gives no right to work, run a business or earn income <sup>[9](#o9)</sup>. Staying for a purpose other than the one declared on entry, such as working on a visit visa, is fined 100 calculation units (расчетный показатель, RP, the unit Kyrgyz fines are set in), 10,000 som (about Tk 14,200), and working without a permit makes you liable to expulsion <sup>[27](#o27), [N84](#n84), [1](#o1), [28](#o28)</sup>. In May 2025, 46 foreigners who had come on tourist visas were found working on a Bishkek building site; each was fined 10,000 som, and a criminal case was opened against the organisers <sup>[N72](#n72), [N95](#n95)</sup>.
+No. A business visa gives no right to work, run a business or earn income <sup>[9](#o9)</sup>. Staying for a purpose other than the one declared on entry, such as working on a visit visa, is fined 100 calculation units (расчетный показатель, RP, the unit Kyrgyz fines are set in), 10,000 som (about Tk 14,200), and working without a permit makes you liable to expulsion <sup>[27](#o27), [N84](#n84), [1](#o1), [28](#o28)</sup>. In May 2025, 46 foreigners who had come on tourist visas were found working on a Bishkek building site; each was fined 10,000 som, and a criminal case was opened against the organisers <sup>[N72](#n72), [N96](#n96)</sup>.
 
 <a id="scams-2"></a>
 
@@ -1434,7 +1434,7 @@ A child born in Kyrgyzstan to two Bangladeshi parents is not Kyrgyz: Kyrgyz citi
 
 ## 10 Asylum
 
-Asylum is protection for someone who cannot return to their own country, and the claim must explain why <sup>[12](#o12)</sup>. Kyrgyzstan has signed the 1951 Refugee Convention and has its own refugee law, run by the Ministry of Labour, Social Security and Migration (Минсоцтруда, Kyrgyzstan's labour and migration ministry) <sup>[12](#o12)</sup>. On 30 June 2025 there were 2,186 refugees and asylum seekers in the country, 524 of them Afghans, and the state had recognised 168 refugees in all <sup>[94](#o94)</sup>. If the last appeal fails and you have no other legal status, you may have to leave <sup>[12](#o12)</sup>. In September 2026 the Ministry proposed refusing to register repeat claims that bring no new facts, saying they let people with no other legal grounds stay longer; about 160 were filed from 2022 to mid-2026 <sup>[N123](#n123)</sup>.
+Asylum is protection for someone who cannot return to their own country, and the claim must explain why <sup>[12](#o12)</sup>. Kyrgyzstan has signed the 1951 Refugee Convention and has its own refugee law, run by the Ministry of Labour, Social Security and Migration (Минсоцтруда, Kyrgyzstan's labour and migration ministry) <sup>[12](#o12)</sup>. On 30 June 2025 there were 2,186 refugees and asylum seekers in the country, 524 of them Afghans, and the state had recognised 168 refugees in all <sup>[94](#o94)</sup>. If the last appeal fails and you have no other legal status, you may have to leave <sup>[12](#o12)</sup>. In September 2026 the Ministry proposed refusing to register repeat claims that bring no new facts, saying they let people with no other legal grounds stay longer; about 160 were filed from 2022 to mid-2026 <sup>[N124](#n124)</sup>.
 
 > **Need to know**
 > - Has any Bangladeshi applied for refugee status in Kyrgyzstan since 2023, and with what result?
@@ -1479,7 +1479,7 @@ Many Bangladeshis without papers in Kyrgyzstan came in legally on a visa and los
 - **A visa that ends on arrival.** A Lalmonirhat man who reached Bishkek on 3 June 2024 for a welding job found his visa expired the next day; he worked seven months unpaid and was jailed for three months <sup>[N17](#n17)</sup>.
 - **"Your work visa comes later."** Many South Asians were brought on ordinary visas with promises of work visas that never came; they move from workshop to workshop without wages, and many have had their passports taken <sup>[N13 (2024)](#n13)</sup>. Bangladeshis flown to Osh, in the south, were given no visas, locked in and had their promised pay cut from USD 500 to USD 300 a month <sup>[N8 (2024)](#n8)</sup>.
 - **The sponsor does not renew.** The GKNB chairman said in 2025 that employers and universities often fail to extend visas, leaving foreigners with expired documents <sup>[N34](#n34)</sup>.
-- **Brought legally, then sold.** In 2022 men sent as garment workers with visas, work permits and BMET smart cards (the emigration clearance card of BMET, the Bureau of Manpower, Employment and Training) by M/S Makkah Madina Trade Int (RL-810, its recruiting licence number) and M/S Al-Jabeen Establishment Ltd (RL-884) said the agency had sold them to a factory owner for USD 8,300 (about Tk 10.3 lakh) <sup>[N124 (2022)](#n124), [2](#o2)</sup>. They were promised Tk 55,000 a month for seven to eight hours' work a day and made to work 17 to 18 hours for Tk 10,000; the owner said they could leave only if they paid him back <sup>[N124 (2022)](#n124)</sup>.
+- **Brought legally, then sold.** In 2022 men sent as garment workers with visas, work permits and BMET smart cards (the emigration clearance card of BMET, the Bureau of Manpower, Employment and Training) by M/S Makkah Madina Trade Int (RL-810, its recruiting licence number) and M/S Al-Jabeen Establishment Ltd (RL-884) said the agency had sold them to a factory owner for USD 8,300 (about Tk 10.3 lakh) <sup>[N125 (2022)](#n125), [2](#o2)</sup>. They were promised Tk 55,000 a month for seven to eight hours' work a day and made to work 17 to 18 hours for Tk 10,000; the owner said they could leave only if they paid him back <sup>[N125 (2022)](#n125)</sup>.
 - **Moving to taxi or delivery work.** No work visa has been issued for taxi or delivery work; the MFA (Ministry of Foreign Affairs) says irregular workers usually register with a firm and then move to taxis for higher pay <sup>[N35](#n35)</sup>.
 
 > **Need to know**
@@ -1492,8 +1492,8 @@ Many Bangladeshis without papers in Kyrgyzstan came in legally on a visa and los
 
 - **Towards Europe.** In 2024 CID said Kyrgyzstan had become a popular trafficking route because it is seen as close to Europe, with people sent through Dubai on visit visas and on to Kyrgyzstan <sup>[N36 (2024)](#n36)</sup>. In 2025 a 21-year-old from Shariatpur paid a broker Tk 4.8 lakh for Italy, was flown Dubai to Bishkek, and spent 44 days in prison instead <sup>[N17](#n17)</sup>. In 2023 a Sylhet broker took Tk 6 lakh for Poland, left his client in Kyrgyzstan saying he would fetch a Ukraine visa from Dubai, and disappeared; the man's family borrowed for his ticket home <sup>[N19 (2023)](#n19)</sup>.
 - **In from Uzbekistan.** In June 2024 border guards in Jalal-Abad caught 11 Bangladeshis who had gone to Uzbekistan for work on 8 June, found none, and tried to cross into Kyrgyzstan away from the official crossings; the Kyrgyz organiser was arrested with them <sup>[N74 (2024)](#n74)</sup>. A Bishkek facilitator said in 2024 that stranded Bangladeshis had to go to Uzbekistan and come back to get new visas <sup>[N13 (2024)](#n13)</sup>.
-- **Out to Kazakhstan.** In November 2023 Kazakh prosecutors arrested three organisers who had smuggled 20 South Asians from Kyrgyzstan around the border checkpoints <sup>[N125 (2023)](#n125)</sup>. Bangladeshis who crossed from Kyrgyzstan without a visa in June 2024 were caught at a checkpoint in Kostanay region, on the Russian border, and each got six months in prison and expulsion from Kazakhstan with a five-year ban <sup>[N20 (2024)](#n20)</sup>. Crossing the Kyrgyz border illegally is itself a crime (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[51](#o51)</sup>.
-- **Russia and its war.** In October 2026 Bangladesh's Special Response Battalion said 30 Bangladeshis who paid about Tk 10 lakh each to Jabal-e-Noor, RS International and TS Group for construction jobs in Russia had their passports and phones taken on arrival and were handed to the army; 20 are provisionally confirmed dead <sup>[N126](#n126)</sup>. The network included a Kyrgyz woman <sup>[N126](#n126)</sup>.
+- **Out to Kazakhstan.** In November 2023 Kazakh prosecutors arrested three organisers who had smuggled 20 South Asians from Kyrgyzstan around the border checkpoints <sup>[N126 (2023)](#n126)</sup>. Bangladeshis who crossed from Kyrgyzstan without a visa in June 2024 were caught at a checkpoint in Kostanay region, on the Russian border, and each got six months in prison and expulsion from Kazakhstan with a five-year ban <sup>[N20 (2024)](#n20)</sup>. Crossing the Kyrgyz border illegally is itself a crime (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[51](#o51)</sup>.
+- **Russia and its war.** In October 2026 Bangladesh's Special Response Battalion said 30 Bangladeshis who paid about Tk 10 lakh each to Jabal-e-Noor, RS International and TS Group for construction jobs in Russia had their passports and phones taken on arrival and were handed to the army; 20 are provisionally confirmed dead <sup>[N127](#n127)</sup>. The network included a Kyrgyz woman <sup>[N127](#n127)</sup>.
 
 > **Need to know**
 > - What do brokers charge in 2026 for Bishkek-Almaty, Bishkek-Russia or Bishkek-Europe "packages", and which border crossings do smugglers use?
@@ -1503,11 +1503,11 @@ Many Bangladeshis without papers in Kyrgyzstan came in legally on a visa and los
 
 ### 11.3 Raids
 
-Raids under Operation Nelegal ("Illegal") are run by the GKNB with the MVD (Ministry of Internal Affairs, the police) several times a year, on building sites and sewing workshops <sup>[N75](#n75), [N14](#n14), [N127](#n127), [N15](#n15)</sup>.
+Raids under Operation Nelegal ("Illegal") are run by the GKNB with the MVD (Ministry of Internal Affairs, the police) several times a year, on building sites and sewing workshops <sup>[N75](#n75), [N14](#n14), [N128](#n128), [N15](#n15)</sup>.
 
-- **2024:** in April the GKNB found over 130 Pakistanis and Bangladeshis in Bishkek lodgings, 64 with expired visas and no registration <sup>[N38 (2024)](#n38)</sup>. In May 46 Bangladeshis were detained for illegal work in Bazar-Korgon, Jalal-Abad region, and in August 28 were detained and fined in Bishkek <sup>[N74 (2024)](#n74), [N128 (2024)](#n128)</sup>. The GKNB chairman, Kamchybek Tashiev, said 1,000 Bangladeshis and 1,500 Pakistanis had been deported, with officers catching 20 to 50 irregular migrants a day <sup>[N13 (2024)](#n13), [N45 (2024)](#n45)</sup>.
-- **2025:** Decree No. 164 of 22 May 2025 gave foreigners until 10 June 2025 to legalise their stay or leave without fines; in that campaign about 9,600 foreigners legalised their stay without leaving and over 1,700 left <sup>[N75](#n75), [N129](#n129), [N26](#n26)</sup>. Operation Nelegal-2025 began on 11 June <sup>[N75](#n75)</sup>. In May 2025 Bishkek police found about 800 breaches of the rules on hiring foreigners, and detected cases of illegal hiring rose from 59 in 2023 to 265 in 2025 <sup>[N46](#n46), [N130](#n130)</sup>.
-- **2026:** raids on 1-10 June produced 922 reports against foreigners, and 4 Bangladeshis and 16 Pakistanis were expelled after June raids in Issyk-Kul region <sup>[N14](#n14), [N131](#n131)</sup>. On 1-10 October the GKNB and MVD wrote 1,487 reports with fines totalling 13,407,000 som <sup>[N15](#n15)</sup>.
+- **2024:** in April the GKNB found over 130 Pakistanis and Bangladeshis in Bishkek lodgings, 64 with expired visas and no registration <sup>[N38 (2024)](#n38)</sup>. In May 46 Bangladeshis were detained for illegal work in Bazar-Korgon, Jalal-Abad region, and in August 28 were detained and fined in Bishkek <sup>[N74 (2024)](#n74), [N129 (2024)](#n129)</sup>. The GKNB chairman, Kamchybek Tashiev, said 1,000 Bangladeshis and 1,500 Pakistanis had been deported, with officers catching 20 to 50 irregular migrants a day <sup>[N13 (2024)](#n13), [N45 (2024)](#n45)</sup>.
+- **2025:** Decree No. 164 of 22 May 2025 gave foreigners until 10 June 2025 to legalise their stay or leave without fines; in that campaign about 9,600 foreigners legalised their stay without leaving and over 1,700 left <sup>[N75](#n75), [N130](#n130), [N26](#n26)</sup>. Operation Nelegal-2025 began on 11 June <sup>[N75](#n75)</sup>. In May 2025 Bishkek police found about 800 breaches of the rules on hiring foreigners, and detected cases of illegal hiring rose from 59 in 2023 to 265 in 2025 <sup>[N46](#n46), [N131](#n131)</sup>.
+- **2026:** raids on 1-10 June produced 922 reports against foreigners, and 4 Bangladeshis and 16 Pakistanis were expelled after June raids in Issyk-Kul region <sup>[N14](#n14), [N132](#n132)</sup>. On 1-10 October the GKNB and MVD wrote 1,487 reports with fines totalling 13,407,000 som <sup>[N15](#n15)</sup>.
 
 <a id="what-happens-when-you-are-caught"></a>
 
@@ -1526,13 +1526,13 @@ Raids under Operation Nelegal ("Illegal") are run by the GKNB with the MVD (Mini
 
 ### 11.4 If an employer holds you or you are trafficked
 
-In June 2024 a sewing-shop owner near Bishkek and a district police officer took South Asian workers' passports, withheld wages and threatened them with prison for illegal stay; both were arrested <sup>[N93 (2024)](#n93)</sup>. All 27 male forced-labour victims Kyrgyzstan identified in 2025 were from Pakistan and Bangladesh, and the government did not report referring victims to protection services <sup>[N12](#n12)</sup>. Foreign trafficking victims get the same benefits as citizens but no legal alternative to removal, and there are no shelters for men <sup>[N69](#n69)</sup>.
+In June 2024 a sewing-shop owner near Bishkek and a district police officer took South Asian workers' passports, withheld wages and threatened them with prison for illegal stay; both were arrested <sup>[N94 (2024)](#n94)</sup>. All 27 male forced-labour victims Kyrgyzstan identified in 2025 were from Pakistan and Bangladesh, and the government did not report referring victims to protection services <sup>[N12](#n12)</sup>. Foreign trafficking victims get the same benefits as citizens but no legal alternative to removal, and there are no shelters for men <sup>[N69](#n69)</sup>.
 
 What has worked, in reported cases:
 
-1. <a id="if-an-employer-holds-you-or-you-are-trafficked-item-1"></a>**An NGO in Bangladesh.** In the 2022 garment-factory case, seven workers got home with help from Rights Jashore and RMMRU (Refugee and Migratory Movements Research Unit), and a Kyrgyz human rights group helped rescue them <sup>[N124 (2022)](#n124), [N62 (2022)](#n62)</sup>. Rights Jashore said BMET stalled although the men had gone with BMET clearance <sup>[N62 (2022)](#n62)</sup>.
-2. <a id="if-an-employer-holds-you-or-you-are-trafficked-item-2"></a>**A criminal case at home.** One of those returnees filed a case in a Kishoreganj court, which the district Detective Branch investigated <sup>[N124 (2022)](#n124)</sup>. A Jannat Trade victim filed a case under the human trafficking law at Paltan police station, Dhaka, on 23 April 2024, and CID arrested the owner with two others <sup>[N10 (2024)](#n10), [N52](#n52)</sup>.
-3. <a id="if-an-employer-holds-you-or-you-are-trafficked-item-3"></a>**BRAC.** BRAC said in 2025 that stranded migrants can get help by contacting its Migration Welfare Centre <sup>[N103](#n103)</sup>.
+1. <a id="if-an-employer-holds-you-or-you-are-trafficked-item-1"></a>**An NGO in Bangladesh.** In the 2022 garment-factory case, seven workers got home with help from Rights Jashore and RMMRU (Refugee and Migratory Movements Research Unit), and a Kyrgyz human rights group helped rescue them <sup>[N125 (2022)](#n125), [N62 (2022)](#n62)</sup>. Rights Jashore said BMET stalled although the men had gone with BMET clearance <sup>[N62 (2022)](#n62)</sup>.
+2. <a id="if-an-employer-holds-you-or-you-are-trafficked-item-2"></a>**A criminal case at home.** One of those returnees filed a case in a Kishoreganj court, which the district Detective Branch investigated <sup>[N125 (2022)](#n125)</sup>. A Jannat Trade victim filed a case under the human trafficking law at Paltan police station, Dhaka, on 23 April 2024, and CID arrested the owner with two others <sup>[N10 (2024)](#n10), [N52](#n52)</sup>.
+3. <a id="if-an-employer-holds-you-or-you-are-trafficked-item-3"></a>**BRAC.** BRAC said in 2025 that stranded migrants can get help by contacting its Migration Welfare Centre <sup>[N104](#n104)</sup>.
 
 > **Need to know**
 > - Which Bishkek NGO or hotline takes trafficking reports from foreign men?
@@ -1542,7 +1542,7 @@ What has worked, in reported cases:
 
 ### 11.5 Stranded workers: what has happened
 
-- **10 September 2025: 180 sent home.** The Kyrgyz government flew home 180 Bangladeshis who had become irregular, with the Bangladesh Embassy in Tashkent handling the case; they reached Dhaka on a special flight from Bishkek at 3:30 am <sup>[N16](#n16), [N132](#n132), [N17](#n17)</sup>. They had been lured by promises of garment and construction jobs; BRAC said many got no job or pay, became undocumented, and some families paid ransom <sup>[N71](#n71), [N17](#n17)</sup>. A Kushtia welder injured at work got no help from his employer, went unpaid for four months and surrendered to the police <sup>[N17](#n17)</sup>.
+- **10 September 2025: 180 sent home.** The Kyrgyz government flew home 180 Bangladeshis who had become irregular, with the Bangladesh Embassy in Tashkent handling the case; they reached Dhaka on a special flight from Bishkek at 3:30 am <sup>[N16](#n16), [N133](#n133), [N17](#n17)</sup>. They had been lured by promises of garment and construction jobs; BRAC said many got no job or pay, became undocumented, and some families paid ransom <sup>[N71](#n71), [N17](#n17)</sup>. A Kushtia welder injured at work got no help from his employer, went unpaid for four months and surrendered to the police <sup>[N17](#n17)</sup>.
 - **2024: stuck on tourist visas.** The six people Jannat Trade International sent on tourist visas were left without work, and CID said the syndicate takes no responsibility once people arrive <sup>[N36 (2024)](#n36)</sup>.
 - **2022: held in a garment factory.** The workers said the broker took Tk 3.25 lakh per visa; he said he took no more than Tk 2.80 lakh <sup>[N57 (2022)](#n57)</sup>. The employer kept Tk 7,000 of a first month's Tk 10,000, saying he had paid the broker <sup>[N57 (2022)](#n57)</sup>.
 
@@ -1554,17 +1554,17 @@ What has worked, in reported cases:
 
 ### 11.6 Scams
 
-- **Forged "legalisation".** In May 2025 the GKNB arrested a Bangladeshi who had taken USD 66,500 (about Tk 82.7 lakh) from fellow Bangladeshis for papers to stay legally and given them forgeries; more than 120 passports with expired documents were seized <sup>[N94](#n94), [2](#o2)</sup>. Using a document you know is forged is a crime (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[51](#o51)</sup>.
+- **Forged "legalisation".** In May 2025 the GKNB arrested a Bangladeshi who had taken USD 66,500 (about Tk 82.7 lakh) from fellow Bangladeshis for papers to stay legally and given them forgeries; more than 120 passports with expired documents were seized <sup>[N95](#n95), [2](#o2)</sup>. Using a document you know is forged is a crime (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[51](#o51)</sup>.
 - **Medical certificates without a medical.** In March 2026 the GKNB broke up a Bishkek scheme selling form 086 medical certificates without any examination, used to extend the stay of mainly Pakistanis and Bangladeshis <sup>[N51](#n51)</sup>.
 - **"Europe after some work."** See Onward routes: Uzbekistan, Kazakhstan, Russia <sup>[N17](#n17), [N19 (2023)](#n19)</sup>.
 
-The GKNB tells foreigners to apply for permits only through the MFA's official e-Visa portal (evisa.e-gov.kg, the website for Kyrgyz visas and permits) <sup>[N94](#n94), [N4 (2024)](#n4)</sup>.
+The GKNB tells foreigners to apply for permits only through the MFA's official e-Visa portal (evisa.e-gov.kg, the website for Kyrgyz visas and permits) <sup>[N95](#n95), [N4 (2024)](#n4)</sup>.
 
 <a id="going-home-without-valid-papers"></a>
 
 ## 12 Going home without valid papers
 
-Fine-free exit windows were opened by Decree No. 164 (to 10 June 2025) and Decree No. 233 (1 to 31 July 2026) <sup>[N75](#n75), [N129](#n129), [N133](#n133), [N134](#n134)</sup>. Outside a window, an overstayer leaves on an exit visa (выездная виза, type L) applied for on the e-Visa portal, and pays the overstay fine as well <sup>[8](#o8), [N135](#n135), [N79](#n79)</sup>. The alternative is detention and expulsion (see [What happens when you are caught](#what-happens-when-you-are-caught)) <sup>[N75](#n75), [28](#o28), [N84](#n84)</sup>.
+Fine-free exit windows were opened by Decree No. 164 (to 10 June 2025) and Decree No. 233 (1 to 31 July 2026) <sup>[N75](#n75), [N130](#n130), [N134](#n134), [N135](#n135)</sup>. Outside a window, an overstayer leaves on an exit visa (выездная виза, type L) applied for on the e-Visa portal, and pays the overstay fine as well <sup>[8](#o8), [N136](#n136), [N79](#n79)</sup>. The alternative is detention and expulsion (see [What happens when you are caught](#what-happens-when-you-are-caught)) <sup>[N75](#n75), [28](#o28), [N84](#n84)</sup>.
 
 <a id="help-from-bangladesh"></a>
 
@@ -1572,8 +1572,8 @@ Fine-free exit windows were opened by Decree No. 164 (to 10 June 2025) and Decre
 
 - **Probashi call centre** (run by the Wage Earners' Welfare Board, WEWB): 16135, free in Bangladesh, or +8809610102030 from abroad <sup>[55](#o55)</sup>.
 - **Ministry of Expatriates' Welfare and Overseas Employment:** a family can write to its grievance officer, the Joint Secretary (Admin and Finance), 02-41030224, 01712992086, adsadmin@probashi.gov.bd, who has 30 working days to reply <sup>[66](#o66)</sup>.
-- **The Bangladesh Embassy in Tashkent,** Uzbekistan, covers Kyrgyzstan (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N89 (2024)](#n89), [N16](#n16)</sup>.
-- **NGOs and BRAC:** see If an employer holds you or you are trafficked <sup>[N124 (2022)](#n124), [N103](#n103)</sup>.
+- **The Bangladesh Embassy in Tashkent,** Uzbekistan, covers Kyrgyzstan (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N90 (2024)](#n90), [N16](#n16)</sup>.
+- **NGOs and BRAC:** see If an employer holds you or you are trafficked <sup>[N125 (2022)](#n125), [N104](#n104)</sup>.
 
 > **Need to know**
 > - Does the Ministry or the Welfare Board pay the ticket, the overstay fine or the exit visa for a stranded worker in Kyrgyzstan?
@@ -1583,7 +1583,7 @@ Fine-free exit windows were opened by Decree No. 164 (to 10 June 2025) and Decre
 
 ### 12.2 Step 1: Get a valid passport
 
-The exit visa is applied for on the e-Visa portal, which needs scanned copies of your documents, so with a valid passport in your hands, go to [Step 2: Get a certificate of no criminal record](#step-2-get-a-certificate-of-no-criminal-record) <sup>[N135](#n135), [10](#o10)</sup>. If it has expired or been lost, the Bangladesh Embassy in Tashkent has offered e-passport services to Bangladeshis living in Kyrgyzstan since its Ambassador's visit to Bishkek on 13-14 December 2025 <sup>[71](#o71)</sup>. A 48-page, 5-year e-passport costs workers USD 33 (about Tk 4,100) <sup>[85](#o85), [2](#o2)</sup>.
+The exit visa is applied for on the e-Visa portal, which needs scanned copies of your documents, so with a valid passport in your hands, go to [Step 2: Get a certificate of no criminal record](#step-2-get-a-certificate-of-no-criminal-record) <sup>[N136](#n136), [10](#o10)</sup>. If it has expired or been lost, the Bangladesh Embassy in Tashkent has offered e-passport services to Bangladeshis living in Kyrgyzstan since its Ambassador's visit to Bishkek on 13-14 December 2025 <sup>[71](#o71)</sup>. A 48-page, 5-year e-passport costs workers USD 33 (about Tk 4,100) <sup>[85](#o85), [2](#o2)</sup>.
 
 > **Need to know**
 > - Does the Embassy in Tashkent issue Travel Permits (one-way travel documents home) to Bangladeshis in Kyrgyzstan without a trip to Tashkent, at what fee, and how fast?
@@ -1593,8 +1593,8 @@ The exit visa is applied for on the e-Visa portal, which needs scanned copies of
 
 ### 12.3 Step 2: Get a certificate of no criminal record
 
-1. <a id="step-2-get-a-certificate-of-no-criminal-record-item-1"></a>**Get the certificate of no criminal record** (справка об отсутствии судимости); the exit visa application needs it <sup>[N136](#n136)</sup>.
-2. <a id="step-2-get-a-certificate-of-no-criminal-record-item-2"></a>**Go early.** On 2 July 2026 foreigners queued from the morning outside the Main Directorate of Internal Affairs (GUVD, Bishkek's police headquarters), and none had been issued a certificate by midday <sup>[N136](#n136)</sup>.
+1. <a id="step-2-get-a-certificate-of-no-criminal-record-item-1"></a>**Get the certificate of no criminal record** (справка об отсутствии судимости); the exit visa application needs it <sup>[N137](#n137)</sup>.
+2. <a id="step-2-get-a-certificate-of-no-criminal-record-item-2"></a>**Go early.** On 2 July 2026 foreigners queued from the morning outside the Main Directorate of Internal Affairs (GUVD, Bishkek's police headquarters), and none had been issued a certificate by midday <sup>[N137](#n137)</sup>.
 
 > **Need to know**
 > - Which office issues the certificate outside Bishkek, what does it cost, and how many days does it take?
@@ -1603,8 +1603,8 @@ The exit visa is applied for on the e-Visa portal, which needs scanned copies of
 
 ### 12.4 Step 3: Report to the MVD and pay the fine
 
-1. <a id="step-3-report-to-the-mvd-and-pay-the-fine-item-1"></a>**Go to the MVD office where you are staying.** It writes a report (protocol) of the migration violation <sup>[N79](#n79)</sup>. In the July 2026 window this office gave the letter needed for the exit visa <sup>[N137](#n137), [N133](#n133)</sup>.
-2. <a id="step-3-report-to-the-mvd-and-pay-the-fine-item-2"></a>**Pay the fine** for the length of your overstay (amounts under [What happens when you are caught, item 2: You get a report (protocol) and a fine](#what-happens-when-you-are-caught-item-2)) <sup>[27](#o27)</sup>. In a window the fine is waived, except for people with criminal cases, court judgments, unpaid fines or tax debts <sup>[N133](#n133)</sup>.
+1. <a id="step-3-report-to-the-mvd-and-pay-the-fine-item-1"></a>**Go to the MVD office where you are staying.** It writes a report (protocol) of the migration violation <sup>[N79](#n79)</sup>. In the July 2026 window this office gave the letter needed for the exit visa <sup>[N138](#n138), [N134](#n134)</sup>.
+2. <a id="step-3-report-to-the-mvd-and-pay-the-fine-item-2"></a>**Pay the fine** for the length of your overstay (amounts under [What happens when you are caught, item 2: You get a report (protocol) and a fine](#what-happens-when-you-are-caught-item-2)) <sup>[27](#o27)</sup>. In a window the fine is waived, except for people with criminal cases, court judgments, unpaid fines or tax debts <sup>[N134](#n134)</sup>.
 
 > **Need to know**
 > - Outside a window, does an overstayer need an MVD letter before applying for the exit visa, and is the fine paid at a bank or at the MVD?
@@ -1621,8 +1621,8 @@ The exit visa (type L) is valid up to 10 days <sup>[26](#o26)</sup>. Its fee ris
 
 In July 2026 the MFA's consular director said an exit visa costs almost 100,000 som and, with the MVD's violation report, the total comes to about 120,000 to 130,000 som (about Tk 1.7 to 1.85 lakh) <sup>[N79](#n79), [1](#o1)</sup>. It is free when a court has ordered your expulsion, and a free emergency exit visa (type E) is given to someone too ill to leave alone <sup>[26](#o26)</sup>.
 
-1. <a id="step-4-apply-for-the-exit-visa-on-the-e-visa-portal-item-1"></a>**Apply yourself** on evisa.e-gov.kg; the MFA says to apply without third parties or intermediaries <sup>[N135](#n135), [N137](#n137), [N4 (2024)](#n4)</sup>.
-2. <a id="step-4-apply-for-the-exit-visa-on-the-e-visa-portal-item-2"></a>**Apply before you go to the airport.** Getting the exit visa at Manas airport (Bishkek) before the flight is only for citizens of 67 listed states, not Bangladesh, and costs three times the fee <sup>[N135](#n135)</sup>.
+1. <a id="step-4-apply-for-the-exit-visa-on-the-e-visa-portal-item-1"></a>**Apply yourself** on evisa.e-gov.kg; the MFA says to apply without third parties or intermediaries <sup>[N136](#n136), [N138](#n138), [N4 (2024)](#n4)</sup>.
+2. <a id="step-4-apply-for-the-exit-visa-on-the-e-visa-portal-item-2"></a>**Apply before you go to the airport.** Getting the exit visa at Manas airport (Bishkek) before the flight is only for citizens of 67 listed states, not Bangladesh, and costs three times the fee <sup>[N136](#n136)</sup>.
 3. <a id="step-4-apply-for-the-exit-visa-on-the-e-visa-portal-item-3"></a>**If stuck,** message the MFA Consular Department on WhatsApp, +996 999 312 002, or call the MVD on 0312 266170 or 0312 266165 <sup>[N81](#n81)</sup>.
 
 > **Need to know**
@@ -1649,7 +1649,7 @@ What happens from arrest to expulsion is under What happens when you are caught 
 ### 12.8 Bans after you leave
 
 - **After expulsion for an offence:** a 2-year entry ban; after a prison sentence, 5 years for less serious crimes, 10 for serious ones and life for especially serious ones <sup>[28](#o28)</sup>. No visa is issued until the ban ends <sup>[28](#o28)</sup>.
-- **After leaving on an exit visa:** you are entered in a database of violators <sup>[26](#o26)</sup>. Under Cabinet resolution No. 602 of 7 September 2026, the automated system EISUM counts each foreigner's days of stay <sup>[N138](#n138)</sup>.
+- **After leaving on an exit visa:** you are entered in a database of violators <sup>[26](#o26)</sup>. Under Cabinet resolution No. 602 of 7 September 2026, the automated system EISUM counts each foreigner's days of stay <sup>[N139](#n139)</sup>.
 
 > **Need to know**
 > - Does leaving on a paid exit visa bring an entry ban, and for how long?
@@ -1659,20 +1659,20 @@ What happens from arrest to expulsion is under What happens when you are caught 
 
 ## 13 Sending money home
 
-**Send through a bank or a money-transfer company on the register of the NBKR (National Bank of the Kyrgyz Republic, the central bank), never hundi** <sup>[49](#o49), [N64 (2024)](#n64)</sup>. Hundi (sending money through unlicensed private agents outside the banking system) is illegal in Bangladesh, and hundi brokers settle their deals through bKash and Nagad, Bangladesh's mobile-money wallets <sup>[N64 (2024)](#n64)</sup>. By June 2026 Bangladesh's Financial Intelligence Unit (BFIU) had frozen or suspended about 55,000 mobile-money accounts linked to digital hundi and online gambling, and in August 2026 it decided to freeze about 14,000 more <sup>[N139](#n139)</sup>. Kyrgyzstan prosecutes informal channels too: in May 2025 the GKNB (State Committee for National Security, Kyrgyzstan's security service) detained two men who had moved more than USD 20 million (about Tk 249 crore) through Bishkek exchange points outside official records and kept some clients' money, including USD 2 million (about Tk 24.9 crore) handed over by one man <sup>[N140](#n140), [2](#o2)</sup>. Money sent legally earns the family Bangladesh's 2.5% cash incentive, kept in the FY2026-27 budget, and in some cases a further 2.5% from the bank <sup>[95](#o95), [N63](#n63)</sup>. Bangladesh Bank publishes no separate figure for money sent from Kyrgyzstan; it counts it under "Others" <sup>[48 (2024)](#o48)</sup>.
+**Send through a bank or a money-transfer company on the register of the NBKR (National Bank of the Kyrgyz Republic, the central bank), never hundi** <sup>[49](#o49), [N64 (2024)](#n64)</sup>. Hundi (sending money through unlicensed private agents outside the banking system) is illegal in Bangladesh, and hundi brokers settle their deals through bKash and Nagad, Bangladesh's mobile-money wallets <sup>[N64 (2024)](#n64)</sup>. By June 2026 Bangladesh's Financial Intelligence Unit (BFIU) had frozen or suspended about 55,000 mobile-money accounts linked to digital hundi and online gambling, and in August 2026 it decided to freeze about 14,000 more <sup>[N140](#n140)</sup>. Kyrgyzstan prosecutes informal channels too: in May 2025 the GKNB (State Committee for National Security, Kyrgyzstan's security service) detained two men who had moved more than USD 20 million (about Tk 249 crore) through Bishkek exchange points outside official records and kept some clients' money, including USD 2 million (about Tk 24.9 crore) handed over by one man <sup>[N141](#n141), [2](#o2)</sup>. Money sent legally earns the family Bangladesh's 2.5% cash incentive, kept in the FY2026-27 budget, and in some cases a further 2.5% from the bank <sup>[95](#o95), [N63](#n63)</sup>. Bangladesh Bank publishes no separate figure for money sent from Kyrgyzstan; it counts it under "Others" <sup>[48 (2024)](#o48)</sup>.
 
 <a id="your-salary-and-a-bank-account"></a>
 
 ### 13.1 Your salary and a bank account
 
-Companies, and since 1 January 2026 individual entrepreneurs, must pay a foreign worker's wages by bank transfer to a card; cash is allowed only in exceptional cases <sup>[46](#o46), [N50](#n50), [26](#o26)</sup>. The resident card (the plastic permit that follows the first Unified Permit) works as a bank card, a special bank account is opened for it, and your wages are paid onto it ([Work visa: company worker](#work-visa-company-worker), [Step 7: After arrival](#step-7-after-arrival)) <sup>[N85](#n85), [9](#o9), [N2](#n2)</sup>. A bank can also open a current account of your own for a foreigner who doesn't live permanently in Kyrgyzstan (a "non-resident"); Bakai Bank, for example, does <sup>[N141](#n141)</sup>.
+Companies, and since 1 January 2026 individual entrepreneurs, must pay a foreign worker's wages by bank transfer to a card; cash is allowed only in exceptional cases <sup>[46](#o46), [N50](#n50), [26](#o26)</sup>. The resident card (the plastic permit that follows the first Unified Permit) works as a bank card, a special bank account is opened for it, and your wages are paid onto it ([Work visa: company worker](#work-visa-company-worker), [Step 7: After arrival](#step-7-after-arrival)) <sup>[N85](#n85), [9](#o9), [N2](#n2)</sup>. A bank can also open a current account of your own for a foreigner who doesn't live permanently in Kyrgyzstan (a "non-resident"); Bakai Bank, for example, does <sup>[N142](#n142)</sup>.
 
-You'll need <sup>[N141](#n141)</sup>:
+You'll need <sup>[N142](#n142)</sup>:
 - your passport and a copy;
 - where the bank asks for it, the document that gives you the right to stay in Kyrgyzstan (the Unified Permit or resident card) and a copy.
 
-1. <a id="your-salary-and-a-bank-account-item-1"></a>**Fill in the bank's papers:** a client form, an application, a signature card and the account agreement <sup>[N141](#n141)</sup>.
-2. <a id="your-salary-and-a-bank-account-item-2"></a>**Show the originals** of the documents you copied, for comparison <sup>[N141](#n141)</sup>.
+1. <a id="your-salary-and-a-bank-account-item-1"></a>**Fill in the bank's papers:** a client form, an application, a signature card and the account agreement <sup>[N142](#n142)</sup>.
+2. <a id="your-salary-and-a-bank-account-item-2"></a>**Show the originals** of the documents you copied, for comparison <sup>[N142](#n142)</sup>.
 
 > **Need to know**
 > - Do Kyrgyz employers in practice pay Bangladeshi garment and construction workers onto a card, or in cash?
@@ -1684,20 +1684,20 @@ You'll need <sup>[N141](#n141)</sup>:
 ### 13.2 How to send
 
 **The channels:**
-- **Transfer systems licensed in Kyrgyzstan.** The NBKR's register lists the operators allowed to send money; Western Union (registered 2018), MoneyGram (2014) and Ria Money Transfer (2017) are on it, among 20 international systems in July 2026, with Zolotaya Korona, Unistream and Hello <sup>[49](#o49), [N142](#n142)</sup>.
-- **Banks.** Optima Bank, for example, sends money without a bank account through Western Union, Zolotaya Korona, MoneyGram, Astrasend and Ria, and to bank accounts abroad through SWIFT (the international bank-transfer network), at all its branches <sup>[N143](#n143)</sup>. Western Union has agents in Bishkek, Osh and Jalal-Abad <sup>[N144](#n144)</sup>.
-- **Bank apps.** MBANK's app sends money to 160 countries, to phone numbers, mobile wallets and bank accounts; the fee depends on the bank's partner <sup>[N145 (2024)](#n145)</sup>.
-- **Straight to bKash: no Kyrgyz partner.** bKash's list of countries with partners that pay into a bKash wallet does not include Kyrgyzstan (checked 10 November 2026) <sup>[N63](#n63)</sup>. Profee, a transfer app, advertises card payments from Kyrgyzstan to bKash, Nagad and Rocket wallets, but it is not among the 20 international operators on the NBKR register <sup>[N146](#n146), [49](#o49), [N142](#n142)</sup>.
+- **Transfer systems licensed in Kyrgyzstan.** The NBKR's register lists the operators allowed to send money; Western Union (registered 2018), MoneyGram (2014) and Ria Money Transfer (2017) are on it, among 20 international systems in July 2026, with Zolotaya Korona, Unistream and Hello <sup>[49](#o49), [N143](#n143)</sup>.
+- **Banks.** Optima Bank, for example, sends money without a bank account through Western Union, Zolotaya Korona, MoneyGram, Astrasend and Ria, and to bank accounts abroad through SWIFT (the international bank-transfer network), at all its branches <sup>[N144](#n144)</sup>. Western Union has agents in Bishkek, Osh and Jalal-Abad <sup>[N145](#n145)</sup>.
+- **Bank apps.** MBANK's app sends money to 160 countries, to phone numbers, mobile wallets and bank accounts; the fee depends on the bank's partner <sup>[N146 (2024)](#n146)</sup>.
+- **Straight to bKash: no Kyrgyz partner.** bKash's list of countries with partners that pay into a bKash wallet does not include Kyrgyzstan (checked 10 November 2026) <sup>[N63](#n63)</sup>. Profee, a transfer app, advertises card payments from Kyrgyzstan to bKash, Nagad and Rocket wallets, but it is not among the 20 international operators on the NBKR register <sup>[N147](#n147), [49](#o49), [N143](#n143)</sup>.
 
 You'll need:
-- the receiver's surname, first name and patronymic, and his bank account number, or if he has no account, his identity document details <sup>[N143](#n143)</sup>;
+- the receiver's surname, first name and patronymic, and his bank account number, or if he has no account, his identity document details <sup>[N144](#n144)</sup>;
 - for a bKash wallet, if your channel pays into bKash, the receiver's bKash number and full name exactly as registered when the account was opened <sup>[N63](#n63)</sup>.
 
 1. <a id="how-to-send-item-1"></a>**Check the company is licensed.** On [nbkr.kg](https://www.nbkr.kg/index1.jsp?item=2665&lang=RUS), open "Реестр международных и локальных систем денежных переводов" (register of international and local money transfer systems) and look under "Операторы международных систем денежных переводов" (operators of international money transfer systems) <sup>[49](#o49)</sup>.
-2. <a id="how-to-send-item-2"></a>**Change som into dollars only at a bank or licensed exchange bureau.** In February 2026 the NBKR fined 14 people in Bishkek 17,500 som (about Tk 24,900) each for changing cash currency without a licence <sup>[N147](#n147), [1](#o1)</sup>.
+2. <a id="how-to-send-item-2"></a>**Change som into dollars only at a bank or licensed exchange bureau.** In February 2026 the NBKR fined 14 people in Bishkek 17,500 som (about Tk 24,900) each for changing cash currency without a licence <sup>[N148](#n148), [1](#o1)</sup>.
 3. <a id="how-to-send-item-3"></a>**Send.**
-   1. At a bank branch, write the receiver's exact details on the bank's application form, hand over the money and pay the commission at the bank's tariff <sup>[N143](#n143)</sup>.
-   2. In the MBANK app, tap Payments, then Transfers, then "В другую страну" (to another country), then choose the transfer type and payment service <sup>[N145 (2024)](#n145)</sup>.
+   1. At a bank branch, write the receiver's exact details on the bank's application form, hand over the money and pay the commission at the bank's tariff <sup>[N144](#n144)</sup>.
+   2. In the MBANK app, tap Payments, then Transfers, then "В другую страну" (to another country), then choose the transfer type and payment service <sup>[N146 (2024)](#n146)</sup>.
 4. <a id="how-to-send-item-4"></a>**The family collects.** A bKash wallet takes up to Tk 2.5 lakh (about USD 2,000) per transfer, any number of times, and cashes out at Tk 7 per thousand at BRAC Bank, City Bank and Q-Cash ATMs; the 2.5% government incentive is added <sup>[N63](#n63), [2](#o2)</sup>.
 
 > **Need to know**
@@ -1734,7 +1734,7 @@ Complain in this order:
 
 ## 14 If a worker dies, is injured or loses the job
 
-In Kyrgyzstan the employer is liable for work injuries, and a claim for them goes straight to court <sup>[46](#o46)</sup>. In Bangladesh the Wage Earners' Welfare Board (the Welfare Board, the government board for migrants' welfare) pays grants to injured workers and to dead workers' families, and runs the Probashi call centre, 16135 <sup>[98](#o98), [99](#o99), [55](#o55)</sup>. Its grants go only to workers who left with BMET (Bureau of Manpower, Employment and Training) clearance or are Board members, and the Tk 10 lakh migrant-worker insurance only to those who left with BMET clearance <sup>[98](#o98), [99](#o99), [41](#o41)</sup>. Bangladesh has no embassy in Kyrgyzstan; the Embassy in Tashkent, Uzbekistan, covers it (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N89 (2024)](#n89)</sup>.
+In Kyrgyzstan the employer is liable for work injuries, and a claim for them goes straight to court <sup>[46](#o46)</sup>. In Bangladesh the Wage Earners' Welfare Board (the Welfare Board, the government board for migrants' welfare) pays grants to injured workers and to dead workers' families, and runs the Probashi call centre, 16135 <sup>[98](#o98), [99](#o99), [55](#o55)</sup>. Its grants go only to workers who left with BMET (Bureau of Manpower, Employment and Training) clearance or are Board members, and the Tk 10 lakh migrant-worker insurance only to those who left with BMET clearance <sup>[98](#o98), [99](#o99), [41](#o41)</sup>. Bangladesh has no embassy in Kyrgyzstan; the Embassy in Tashkent, Uzbekistan, covers it (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N90 (2024)](#n90)</sup>.
 
 > **Need to know**
 > - How can a Bangladeshi in Kyrgyzstan who left without BMET clearance become a Welfare Board member, and does the Embassy in Tashkent enrol members?
@@ -1745,7 +1745,7 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 
 1. <a id="if-you-are-injured-or-fall-ill-item-1"></a>**Get treated.** The employer is responsible for work injuries, including on transport it provides to and from work <sup>[46](#o46)</sup>. Unless agreed otherwise in writing, the side that invited you bears your upkeep and medical care <sup>[28](#o28)</sup>. Sick pay is under Your rights at work <sup>[46](#o46)</sup>.
 2. <a id="if-you-are-injured-or-fall-ill-item-2"></a>**Ask the employer for a work-accident report.** If it refuses, or you disagree with what it says, take it to court <sup>[46](#o46)</sup>.
-3. <a id="if-you-are-injured-or-fall-ill-item-3"></a>**Claim compensation in court.** It covers lost earnings, extra costs, a one-off sum set by the Cabinet of Ministers for disability, and moral damage, and can't be refused entirely even if you were careless <sup>[46](#o46)</sup>. A Kushtia welder injured at work, without a contract, got no help from his employer, went four months unpaid, surrendered to the police and spent over three months in jail <sup>[N17](#n17), [N104](#n104), [N103](#n103)</sup>.
+3. <a id="if-you-are-injured-or-fall-ill-item-3"></a>**Claim compensation in court.** It covers lost earnings, extra costs, a one-off sum set by the Cabinet of Ministers for disability, and moral damage, and can't be refused entirely even if you were careless <sup>[46](#o46)</sup>. A Kushtia welder injured at work, without a contract, got no help from his employer, went four months unpaid, surrendered to the police and spent over three months in jail <sup>[N17](#n17), [N105](#n105), [N104](#n104)</sup>.
 4. <a id="if-you-are-injured-or-fall-ill-item-4"></a>**Too ill to travel alone?** A free emergency exit visa (type E) is issued on a medical opinion and a petition from the health authority <sup>[26](#o26), [8](#o8)</sup>.
 5. <a id="if-you-are-injured-or-fall-ill-item-5"></a>**Going home.** The Welfare Board's airport desks take sick returnees to hospital, with the Board's ambulance from Dhaka or Chattogram airport <sup>[4](#o4), [100](#o100)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[101](#o101)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 6. <a id="if-you-are-injured-or-fall-ill-item-6"></a>**Claim the treatment grant in Bangladesh.** The Welfare Board pays up to Tk 2 lakh for treatment to workers who come home disabled or critically ill, if they had BMET clearance or Board membership <sup>[99](#o99)</sup>.
@@ -1799,7 +1799,7 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 2. <a id="if-you-lose-the-job-item-2"></a>**Get everything owed by the last working day:** all wages and pay for unused leave, and, if the employer closes or cuts staff, severance of at least 2 months' average pay (see [Changing employer or leaving](#changing-employer-or-leaving)) <sup>[46](#o46)</sup>.
 3. <a id="if-you-lose-the-job-item-3"></a>**The employer pays your ticket home;** one that doesn't goes on the Register of Bad-Faith Employers, where it stays for a year (see [Changing employer or leaving](#changing-employer-or-leaving), Leaving at the end of the job) <sup>[26](#o26)</sup>.
 4. <a id="if-you-lose-the-job-item-4"></a>**If you were dismissed unfairly or not paid,** bring a dismissal dispute within 2 months of the dismissal order, and any other claim, such as unpaid pay, within 3 months of learning of it (see [If you aren't paid](#if-you-arent-paid)) <sup>[46](#o46)</sup>.
-5. <a id="if-you-lose-the-job-item-5"></a>**Staying on without a permit** brings a fine and can lead to expulsion (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[27](#o27), [28](#o28), [N127](#n127)</sup>.
+5. <a id="if-you-lose-the-job-item-5"></a>**Staying on without a permit** brings a fine and can lead to expulsion (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[27](#o27), [28](#o28), [N128](#n128)</sup>.
 
 > **Need to know**
 > - Does Kyrgyzstan pay any unemployment benefit to a foreign worker who loses his job?
@@ -1810,11 +1810,11 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 ## 15 Coming home
 
 - **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports help with customs clearance and lost luggage, and take complaints from workers returning after abuse or fraud <sup>[106](#o106)</sup>. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: +880 2333300957, 01912 542185 <sup>[101](#o101)</sup> (01913631797 on older lists); Sylhet: 01558277904 <sup>[100](#o100), [4](#o4)</sup>. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers are taken to hospital, with the Board's ambulance from Dhaka or Chattogram airport <sup>[4](#o4), [100](#o100)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[101](#o101)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
-- **BRAC's help.** At Dhaka airport BRAC's Migration Programme gave the 180 Bangladeshis flown home from Bishkek on 10 September 2025 emergency money and help, with the Foreign Ministry, the Ministry of Expatriates' Welfare and the Civil Aviation Authority <sup>[N71](#n71), [N17](#n17)</sup>. BRAC says stranded migrants can get help through its Migration Welfare Centre <sup>[N103](#n103)</sup>.
+- **BRAC's help.** At Dhaka airport BRAC's Migration Programme gave the 180 Bangladeshis flown home from Bishkek on 10 September 2025 emergency money and help, with the Foreign Ministry, the Ministry of Expatriates' Welfare and the Civil Aviation Authority <sup>[N71](#n71), [N17](#n17)</sup>. BRAC says stranded migrants can get help through its Migration Welfare Centre <sup>[N104](#n104)</sup>.
 - **A place to stay.** The Wage Earners' Centre near Shahjalal airport costs Tk 100 to enter and Tk 200 a night; book at wec.wewb.gov.bd <sup>[107](#o107)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi and telephone and cheaper food to workers who show BMET clearance or Welfare Board membership <sup>[108](#o108)</sup>.
 - **Legal help for your family in Bangladesh:** apply to the Welfare Board directly, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or your DEMO <sup>[109](#o109)</sup>. A complaint against the agency that sent you goes in writing, with evidence, to BMET's Director General; it is free and should be settled in 30 working days <sup>[4](#o4)</sup>.
 - **A business loan.** PKB (Probashi Kallyan Bank, the government bank for migrants) lends returnees up to Tk 50 lakh, up to Tk 3 lakh without collateral; you need an up-to-date trade licence <sup>[110](#o110)</sup>. Helpline 16238, or +880 9677-787878 from abroad <sup>[43](#o43)</sup>.
-- **If Kyrgyzstan sent you home,** as it did the 180 in September 2025, see Going home without valid papers <sup>[N148](#n148)</sup>.
+- **If Kyrgyzstan sent you home,** as it did the 180 in September 2025, see Going home without valid papers <sup>[N149](#n149)</sup>.
 
 > **Need to know**
 > - What is the phone number of BRAC's Migration Welfare Centre, and what help does it give returnees from Kyrgyzstan?
@@ -1824,7 +1824,7 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 
 ### 15.1 What you can carry home
 
-- **Leaving Kyrgyzstan with cash.** A foreigner may not take more than USD 5,000 (about Tk 6.2 lakh) in cash US dollars out of Kyrgyzstan, under a temporary restriction in force since 13 January 2023 that stays until the Cabinet decides otherwise; the GKNB's Border Service and the State Customs Service enforce it <sup>[111](#o111), [87 (2024)](#o87), [2](#o2)</sup>. Cash of more than USD 10,000 (about Tk 12.4 lakh) in total, counting foreign currency and som together at the day's rate, must be declared on the passenger customs declaration (ПТД); below that, declaring is voluntary <sup>[111](#o111), [2](#o2)</sup>. The Border Service reminded travellers of the ban in September 2024, after stopping an Uzbek citizen with USD 30,000 (about Tk 37.3 lakh) <sup>[N149 (2024)](#n149), [2](#o2)</sup>. In July 2026 customs at Manas airport (Bishkek) stopped an Uzbek citizen taking out USD 28,100 (about Tk 35 lakh) undeclared, and opened a criminal case <sup>[N150](#n150), [2](#o2)</sup>. Banks such as Optima Bank also send money abroad by SWIFT bank transfer (see [How to send](#how-to-send)) <sup>[N143](#n143)</sup>.
+- **Leaving Kyrgyzstan with cash.** A foreigner may not take more than USD 5,000 (about Tk 6.2 lakh) in cash US dollars out of Kyrgyzstan, under a temporary restriction in force since 13 January 2023 that stays until the Cabinet decides otherwise; the GKNB's Border Service and the State Customs Service enforce it <sup>[111](#o111), [87 (2024)](#o87), [2](#o2)</sup>. Cash of more than USD 10,000 (about Tk 12.4 lakh) in total, counting foreign currency and som together at the day's rate, must be declared on the passenger customs declaration (ПТД); below that, declaring is voluntary <sup>[111](#o111), [2](#o2)</sup>. The Border Service reminded travellers of the ban in September 2024, after stopping an Uzbek citizen with USD 30,000 (about Tk 37.3 lakh) <sup>[N150 (2024)](#n150), [2](#o2)</sup>. In July 2026 customs at Manas airport (Bishkek) stopped an Uzbek citizen taking out USD 28,100 (about Tk 35 lakh) undeclared, and opened a criminal case <sup>[N151](#n151), [2](#o2)</sup>. Banks such as Optima Bank also send money abroad by SWIFT bank transfer (see [How to send](#how-to-send)) <sup>[N144](#n144)</sup>.
 - **Arriving in Bangladesh:**
   - **Cash:** any amount of foreign currency, but more than USD 10,000 (about Tk 12.4 lakh) must be declared on the FMJ form (the customs currency declaration) <sup>[112](#o112), [2](#o2)</sup>.
   - **Phones:** 2 used phones, plus 1 new phone once a year, without duty or tax <sup>[112](#o112)</sup>.
@@ -1843,7 +1843,7 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 
 ### 16.1 The Bangladesh Embassy in Tashkent
 
-Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, covers Kyrgyzstan, and Ambassador Mohammad Monirul Islam is accredited to the Kyrgyz Republic from there <sup>[N89 (2024)](#n89), [N151](#n151)</sup>. In May 2024, after mob attacks on foreigners in Bishkek, the Ambassador was sent to Bishkek to look after Bangladeshis, and the Embassy gave a 24-hour emergency number <sup>[N89 (2024)](#n89), [N82 (2024)](#n82)</sup>. When Kyrgyzstan flew home 180 Bangladeshis who had become irregular, in September 2025, the Embassy reported the return flight's schedule <sup>[N16](#n16)</sup>.
+Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, covers Kyrgyzstan, and Ambassador Mohammad Monirul Islam is accredited to the Kyrgyz Republic from there <sup>[N90 (2024)](#n90), [N152](#n152)</sup>. In May 2024, after mob attacks on foreigners in Bishkek, the Ambassador was sent to Bishkek to look after Bangladeshis, and the Embassy gave a 24-hour emergency number <sup>[N90 (2024)](#n90), [N82 (2024)](#n82)</sup>. When Kyrgyzstan flew home 180 Bangladeshis who had become irregular, in September 2025, the Embassy reported the return flight's schedule <sup>[N16](#n16)</sup>.
 
 - **Address:** Hamid Sulaymanov 56-58, Yakkasaray district, Tashkent 100070, Uzbekistan <sup>[79](#o79)</sup>.
 - **Phone:** +99871 2556520, +99871 2551971, +99878 1209101 <sup>[79](#o79)</sup>.
@@ -1860,7 +1860,7 @@ Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, co
 
 **If a Bangladeshi dies in Kyrgyzstan,** see [If a worker dies](#if-a-worker-dies); the Embassy's "Repatriation of Dead Body" page is empty <sup>[103](#o103)</sup>.
 
-**Honorary consul in Bishkek.** Temirbek Erkinov has served as Bangladesh's Honorary Consul in Bishkek <sup>[N152](#n152)</sup>.
+**Honorary consul in Bishkek.** Temirbek Erkinov has served as Bangladesh's Honorary Consul in Bishkek <sup>[N153](#n153)</sup>.
 
 > **Need to know**
 > - Is Temirbek Erkinov still Bangladesh's Honorary Consul in Bishkek, and what are his office address and phone?
@@ -1873,10 +1873,10 @@ Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, co
 
 ### 16.2 Contacts in Kyrgyzstan
 
-- **e-Visa portal** ([evisa.e-gov.kg](https://www.evisa.e-gov.kg), the official portal of the MFA, the Ministry of Foreign Affairs, for permits and exit visas) <sup>[N94](#n94), [N4 (2024)](#n4), [N135](#n135)</sup>. Visa Center hotline, WhatsApp +996 703 428865; Consular Department 24-hour hotline and WhatsApp, +996 999 312002 <sup>[75](#o75), [N81](#n81)</sup>. Work-permit enquiries: +996 312 603070 <sup>[N4 (2024)](#n4)</sup>.
+- **e-Visa portal** ([evisa.e-gov.kg](https://www.evisa.e-gov.kg), the official portal of the MFA, the Ministry of Foreign Affairs, for permits and exit visas) <sup>[N95](#n95), [N4 (2024)](#n4), [N136](#n136)</sup>. Visa Center hotline, WhatsApp +996 703 428865; Consular Department 24-hour hotline and WhatsApp, +996 999 312002 <sup>[75](#o75), [N81](#n81)</sup>. Work-permit enquiries: +996 312 603070 <sup>[N4 (2024)](#n4)</sup>.
 - **MVD (Ministry of Internal Affairs), lines for exit questions:** 0312 266170, 0312 266165 <sup>[N81](#n81)</sup>.
-- **Service Centres for Foreign Citizens** (registration and residence permits): Bishkek, 121 Jumabek Street (Wedding Palace building); Osh, 211 Kurmanjan Datka Street; Monday to Friday, 9:00 to 18:00 <sup>[N90](#n90)</sup>.
-- **Labour inspection** (the Service for Control and Supervision of Labour Legislation, under the Ministry of Labour, Social Security and Migration), for unpaid wages: a written complaint to its local office where the employer is, or through a TsON (public service centre) in the regions (see [If you aren't paid](#if-you-arent-paid)) <sup>[N153](#n153), [N105](#n105)</sup>.
+- **Service Centres for Foreign Citizens** (registration and residence permits): Bishkek, 121 Jumabek Street (Wedding Palace building); Osh, 211 Kurmanjan Datka Street; Monday to Friday, 9:00 to 18:00 <sup>[N91](#n91)</sup>.
+- **Labour inspection** (the Service for Control and Supervision of Labour Legislation, under the Ministry of Labour, Social Security and Migration), for unpaid wages: a written complaint to its local office where the employer is, or through a TsON (public service centre) in the regions (see [If you aren't paid](#if-you-arent-paid)) <sup>[N154](#n154), [N106](#n106)</sup>.
 - **Ombudsman (Akyikatchy):** 115, free; WhatsApp (0999) 000-115; in writing at the office or through [ombudsman.kg](https://ombudsman.kg) <sup>[52](#o52)</sup>. The 115 line is meant for people in closed institutions, such as detention, facing torture, violence or cruel treatment <sup>[52](#o52)</sup>.
 - **Asylum:** the Ministry of Labour, Social Security and Migration's Department for work with kairylmans (ethnic Kyrgyz returnees) and refugees, 215 Tynystanov Street, Bishkek, +996 312 62-13-93 (see [Asylum](#asylum)) <sup>[12](#o12)</sup>. The NGO Legal Clinic Adilet helps free with writing and translating the application <sup>[12](#o12)</sup>.
 - **NBKR (central bank), complaints about banks and transfers:** (0312) 61 04 86, 0555 85 57 48, 0770 73 73 49, mail@nbkr.kg; Osh office (03222) 48434 <sup>[96 (2022)](#o96)</sup>.
@@ -1897,7 +1897,7 @@ Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, co
 - **PKB:** 16238, or +880 9677-787878 from abroad <sup>[43](#o43)</sup>.
 - **Passport helpline, 24 hours:** 16445, or 09666716445 from abroad <sup>[70 (2023)](#o70)</sup>.
 - **Police clearance helpdesk,** Sunday to Thursday, 9 am to 5 pm: 01320001824, 01320001825, help.pcc@police.gov.bd <sup>[62](#o62)</sup>.
-- **Embassy of the Kyrgyz Republic in New Delhi,** whose ambassador has been accredited to Bangladesh as well: D 2/2 Vasant Vihar, New Delhi 110057; +91 11 2614 8019; hotline +91 98103 04863; kgembassy.in@mfa.gov.kg <sup>[N122 (2022)](#n122), [N154](#n154)</sup>.
+- **Embassy of the Kyrgyz Republic in New Delhi,** whose ambassador has been accredited to Bangladesh as well: D 2/2 Vasant Vihar, New Delhi 110057; +91 11 2614 8019; hotline +91 98103 04863; kgembassy.in@mfa.gov.kg <sup>[N123 (2022)](#n123), [N155](#n155)</sup>.
 - **bKash:** 16247, or +88-02-55663001 from abroad, support@bkash.com <sup>[N63](#n63)</sup>.
 
 > **Need to know**
@@ -2124,70 +2124,71 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n85"></a>N85. Caravan-Info KG, 4 Jul 2025. [В Кыргызстане введена пластиковая резидент-карта с QR-кодом для контроля иностранных граждан](https://caravan-info.kg/ru/obschestvo/597473-v-kyrgyzstane-vvedena-plastikovaya-rezident-karta-s-qr-kodom-dlya-kontrolya-inostrannyh-grazhdan.html). Accessed 10 Nov 2026. Possibly outdated.
 - <a id="n86"></a>N86. Akchabar, 11 May 2026. [The Kyrgyz Ministry of Foreign Affairs has been temporarily tasked with issuing work permits to foreigners](https://www.akchabar.kg/en/news/midu-kirgizstana-vremenno-peredali-vidachu-razreshenij-na-rabotu-inostrantsam-qexjjoyznfalyyun). Accessed 10 Nov 2026.
 - <a id="n87"></a>N87. SoyuzPravoInform (base.spinform.ru). [Постановление Кабинета Министров КР от 2 декабря 2024 года №721 (утратил силу)](https://base.spinform.ru/show_doc.fwx?rgn=163636). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n88"></a>N88. 24.kg, 18 Dec 2024. [Labor Ministry introduces new rules for foreigners wishing to work in Kyrgyzstan](https://24.kg/english/314633_Labor_Ministry_introduces_new_rules_for_foreigners_wishing_to_work_in_Kyrgyzstan/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n89"></a>N89. Prothom Alo, 19 May 2024. [বাংলাদেশিদের দেখভালে উজবেকিস্তান থেকে রাষ্ট্রদূত যাচ্ছেন বিশকেকে](https://www.prothomalo.com/bangladesh/1irto725j8). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n90"></a>N90. Economist.kg, 17 Apr 2025. [Где иностранцам получить госуслуги в Кыргызстане: адреса ВИП-центров](https://economist.kg/novosti/2025/04/17/gdie-inostrantsam-poluchit-ghosuslughi-v-kyrghyzstanie-adriesa-vip-tsientrov/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n91"></a>N91. Kaktus.media, 18 Mar 2024. [Новые правила регистрации SIM-карт в Кыргызстане. Ответы на популярные вопросы абонентов](https://kaktus.media/doc/497733_novye_pravila_registracii_sim_kart_v_kyrgyzstane._otvety_na_popyliarnye_voprosy_abonentov.html). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n92"></a>N92. 24.kg, 23 Jun 2026. [ГКНБ оштрафовал мигрантов и их работодателей на миллионы сомов](https://24.kg/proisshestvija/379080_gknb_oshtrafoval_migrantov_iihrabotodateley_namillionyi_somov/). Accessed 10 Nov 2026.
-- <a id="n93"></a>N93. The Times of Central Asia, 22 Jun 2024. [In Kyrgyzstan, a Woman Kept Foreigners in Slave Labor](https://timesca.com/?p=19321). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n94"></a>N94. Akchabar, 20 May 2025. [The State Committee for National Security of the Kyrgyz Republic has shut down a channel for producing fake visas for migrants from Bangladesh](https://www.akchabar.kg/en/news/gknb-kr-presek-kanal-izgotovleniya-poddelnikh-viz-dlya-migrantov-iz-bangladesh-zepukuqrnacbolud). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n95"></a>N95. Kaktus.media, 25 Apr 2025. [Sadyr Japarov signed a law allowing foreigners to be expelled: for what](https://kaktus.media/doc/522648_sadyr_japarov_podpisal_zakon_pozvoliaushiy_vydvoriat_inostrancev_iz_strany._za_chto.html). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n96"></a>N96. Economist.kg, 22 Oct 2026. [Minimum wage proposed to rise from 3,280 to 9,800 som from 2027 (Russian)](https://economist.kg/ekonomika/2026/10/22/minimalnaya-zarplata-kyrgyzstan-2027/). Accessed 10 Nov 2026.
-- <a id="n97"></a>N97. The Business Standard, 16 Aug 2022. [Labour migration: Allegations of falling victims of fraud in Kyrgyzstan](https://www.tbsnews.net/node/478598). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n98"></a>N98. Akchabar, 26 Jun 2026. [Migrant workers from neighboring countries were reminded of their tax obligations in Kyrgyzstan](https://www.akchabar.kg/en/news/trudovym-migrantam-iz-sosednikh-stran-napomnili-o-nalogovykh-obyazatelstvakh-v-kyrgyzstane). Accessed 10 Nov 2026.
-- <a id="n99"></a>N99. 24.kg, 11 Mar 2026. [Payments for garment industry workers reduced in Kyrgyzstan](https://24.kg/english/365413_Payments_for_garment_industry_workers_reduced_in_Kyrgyzstan/). Accessed 10 Nov 2026.
-- <a id="n100"></a>N100. Economist.kg, 18 Dec 2025. [МИД выдал более 1 тысячи резидент-карт иностранцам в Кыргызстане](https://economist.kg/society/2025/12/18/mid-vydal-bolieie-1-tysiachi-riezidient-kart-inostrantsam-v-kyrghyzstanie/). Accessed 10 Nov 2026.
-- <a id="n101"></a>N101. Economist.kg, 13 Jan 2026. [Кабмин установил квоту на иммиграцию в 2026 году - подробности](https://economist.kg/society/2026/01/13/kabmin-ustanovil-kvotu-na-immighratsiiu-v-2026-ghodu-podrobnosti/). Accessed 10 Nov 2026.
-- <a id="n102"></a>N102. Economist.kg, 27 Apr 2026. [В Кыргызстане планируют упростить получение ВНЖ](https://economist.kg/society/2026/04/27/v-kyrgyzstane-planiruiut-uprostit-poluchenie-vnzh/). Accessed 10 Nov 2026.
-- <a id="n103"></a>N103. The Business Standard (Bangla), 10 Sep 2025. [180 Bangladeshis defrauded in Kyrgyzstan return home (Bangla)](https://www.tbsnews.net/bangla/bangladesh/news-details-388016). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n104"></a>N104. Views Bangladesh, 10 Sep 2025. [180 Bangladeshi migrant workers return from Kyrgyzstan](https://viewsbangladesh.com/180-bangladeshi-migrant-workers-return-from-kyrgyzstan). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n105"></a>N105. Economist.kg (guide by headhunter.kg), 15 Feb 2026. [Labour rights in Kyrgyzstan: what to do if wages are delayed or you are threatened with dismissal (Russian)](https://economist.kg/pravo-znat/2026/02/15/trudovyie-prava-v-kr-chto-dielat-pri-zadierzhkie-zarplaty-i-ughrozakh-uvolnieniia/). Accessed 10 Nov 2026.
-- <a id="n106"></a>N106. Economist.kg, 5 Aug 2026. [Labour inspectors recovered 4.4 million som of wage debts (Russian)](https://economist.kg/society/2026/08/05/dolgi-zarplata-trudovye-inspektory/). Accessed 10 Nov 2026.
-- <a id="n107"></a>N107. Economist.kg, 21 Sep 2026. [В Кыргызстане изменили порядок регистрации иностранных граждан - что нужно знать](https://economist.kg/pravo-znat/2026/09/21/v-kyrgyzstane-izmenili-poriadok-registratsii-inostrannykh-grazhdan-chto-nuzhno-znat/). Accessed 10 Nov 2026.
-- <a id="n108"></a>N108. 24.kg, 11 Feb 2022. [Most medical students in Kyrgyzstan are foreigners](https://24.kg/obschestvo/223664_bolshinstvo_studentov-medikov_vkyirgyizstane_inostrantsyi/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n109"></a>N109. Prothom Alo English, 19 May 2024. [Foreigners under attack in Kyrgyzstan, Bangladeshi students in fear](https://en.prothomalo.com/bangladesh/azvbv1y1zo). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n110"></a>N110. Prothom Alo, 6 Apr 2026. [কিরগিজ ভিসা জটিলতায় দেশে আটকে পড়েছেন দেড় শতাধিক বাংলাদেশি শিক্ষার্থী](https://www.prothomalo.com/education/higher-education/fjwe8zyo6m). Accessed 23 Nov 2026.
-- <a id="n111"></a>N111. Kaktus.media, 1 May 2026. [State monopoly on medical education and accreditation of universities: what is known](https://kaktus.media/doc/545060_gosmonopoliia_na_medobrazovanie_i_akkreditaciia_vyzov._chto_ob_etom_izvestno_na_segodnia.html). Accessed 10 Nov 2026.
-- <a id="n112"></a>N112. 24.kg, 4 Jun 2026. [Thirteen medical universities failed state accreditation](https://24.kg/obschestvo/376569_trinadtsat_meditsinskih_vuzov_vkr_nesmogli_proyti_gosudarstvennuyu_akkreditatsiyu/). Accessed 10 Nov 2026.
-- <a id="n113"></a>N113. Kaktus.media, 4 Aug 2026. [What will happen to students of unaccredited medical universities and colleges? Ministry of Health answer](https://kaktus.media/doc/550875_chto_bydet_so_stydentami_medvyzov_i_kolledjey_ne_proshedshih_akkreditaciu_otvet_minzdrava.html). Accessed 10 Nov 2026.
-- <a id="n114"></a>N114. Kaktus.media, 30 Dec 2025. [Medical universities of Kyrgyzstan want to change rules for admitting foreigners](https://kaktus.media/doc/538012_v_medvyzah_kyrgyzstana_hotiat_izmenit_pravila_priema_inostrancev.html). Accessed 10 Nov 2026.
-- <a id="n115"></a>N115. 24.kg, 24 Apr 2026. [A single platform for admitting foreign applicants is being launched](https://24.kg/obschestvo/371761_edinuyu_platformu_priema_inostrannyih_abiturientov_zapuskayut_vkyirgyizstane/). Accessed 10 Nov 2026.
-- <a id="n116"></a>N116. Jago News 24, 10 Jan 2017. [Is graduating from a foreign medical college a crime?](https://www.jagonews24.com/health/news/190717). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n117"></a>N117. Prothom Alo, 19 May 2024. [কিরগিজস্তানে বাংলাদেশি ছাত্র খুব জখম হয়েছে এমন খবর নেই: পররাষ্ট্রমন্ত্রী](https://www.prothomalo.com/bangladesh/w6xua1js60). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n118"></a>N118. Prothom Alo, 19 May 2024. [বাংলাদেশিদের দেখভালে উজবেকিস্তান থেকে রাষ্ট্রদূত যাচ্ছেন বিশকেকে](https://www.prothomalo.com/bangladesh/1irto725j8). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n119"></a>N119. Prothom Alo, 23 May 2024. [কিরগিজস্তানের বাংলাদেশি শিক্ষার্থীদের জন্য অনলাইন ক্লাস চালুর প্রস্তাব](https://www.prothomalo.com/education/higher-education/857tkgozyk). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n120"></a>N120. Kaktus.media, 17 Aug 2021. [MFA explained the increase in Pakistani citizens](https://kaktus.media/doc/444486_vy_toje_zametili_yvelichenie_kolichestva_grajdan_pakistana_v_mid_obiasnili_prichiny.html). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n121"></a>N121. 24.kg, 2 Sep 2021. [Kyrgyzstan blocked visas for citizens of Pakistan and three other countries](https://24.kg/obschestvo/205828_kyirgyizstan_zablokiroval_vyidachu_viz_grajdanam_pakistana_iesche_treh_stran/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n122"></a>N122. 24.kg, 31 Oct 2022. [Asein Isaev relieved of post of Ambassador of Kyrgyzstan to India](https://24.kg/english/249622_Asein_Isaev_relieved_of_post_of_Ambassador_of_Kyrgyzstan_to_India). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n123"></a>N123. Economist.kg, 17 Sep 2026. [V Kyrgyzstane planiruyut izmenit poryadok predostavleniya statusa bezhentsa (Plan to change refugee status procedure)](https://economist.kg/society/2026/09/17/status-bezhentsa-poryadok/). Accessed 10 Nov 2026.
-- <a id="n124"></a>N124. The Daily Star, 17 Aug 2022. [Illegal trafficking, legal means](https://www.thedailystar.net/node/3097501). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n125"></a>N125. 24.kg, 24 Nov 2023. [V Kazakhstane zaderzhany organizatory kanala nezakonnoy migratsii iz Kyrgyzstana (Organisers of an illegal migration channel from Kyrgyzstan detained in Kazakhstan)](https://24.kg/proisshestvija/280596_vkazahstane_zaderjanyi_organizatoryi_kanala_nezakonnoy_migratsii_izkyirgyizstana/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n126"></a>N126. Prothom Alo, 14 Oct 2026. [Bangladeshis sent to Russia for jobs, used as 'prey' in war, 20 killed: SRB](https://en.prothomalo.com/bangladesh/uvrhp22g3j). Accessed 10 Nov 2026.
-- <a id="n127"></a>N127. Economist.kg, 25 Aug 2026. [Nelegal-2026: na Issyk-Kule vyyavili 303 narushitelya (Illegal-2026: 303 violators found on Issyk-Kul)](https://economist.kg/society/2026/08/25/nelegal-2026-na-issyk-kule-vyiavili-303-narushitelia-i-oshtrafovali-na-2-7-mln-somov/). Accessed 10 Nov 2026.
-- <a id="n128"></a>N128. The Times of Central Asia, 12 Aug 2024. [Despite Labor Shortages, Kyrgyzstan Continues to Round-Up Undocumented Migrants](https://timesca.com/despite-labor-shortages-kyrgyzstan-continues-to-round-up-illegal-migrants/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n129"></a>N129. 24.kg, 3 Jun 2025. [Legalizatsiya inostrantsev v Kyrgyzstane. Algoritm deystviy (Legalisation of foreigners in Kyrgyzstan: what to do)](https://24.kg/obschestvo/331453_legalizatsiya_inostrantsev_vkyirgyizstane_algoritm_deystviy/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n130"></a>N130. 24.kg, 19 Jun 2026. [В Кыргызстане ужесточают наказание за незаконный наем иностранцев](https://24.kg/obschestvo/378678_vnbspkyirgyizstane_ujestochayut_nakazanie_zanbspnezakonnyiy_naem_inostrantsev/). Accessed 10 Nov 2026.
-- <a id="n131"></a>N131. 24.kg, 5 Jun 2026. [Iz Kyrgyzstana vydvorili 20 inostrantsev posle reydov na Issyk-Kule (20 foreigners expelled after Issyk-Kul raids)](https://24.kg/proisshestvija/376766_izkyirgyizstana_vyidvorili_20inostrantsev_posle_reydov_naissyik-kule/). Accessed 10 Nov 2026.
-- <a id="n132"></a>N132. Bangla Tribune, 8 Sep 2025. [Kirgizstan theke pherot asbe 180 Bangladeshi (180 Bangladeshis to be returned from Kyrgyzstan)](https://www.banglatribune.com/national/914520/%E0%A6%95%E0%A6%BF%E0%A6%B0%E0%A6%97%E0%A6%BF%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%A4-%E0%A6%86%E0%A6%B8%E0%A6%AC%E0%A7%87-%E0%A7%A7%E0%A7%AE%E0%A7%A6-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n133"></a>N133. Economist.kg, 1 Jul 2026. [Kyrgyzstan obyavil mesyats dobrovolnogo vyezda dlya migrantov-narushiteley bez shtrafov (A month of voluntary exit without fines)](https://economist.kg/society/2026/07/01/migranty-dobrovolny-vyezd-bez-shtrafov/). Accessed 10 Nov 2026.
-- <a id="n134"></a>N134. Kaktus.media (statement of the Ministry of Labour, Social Security and Migration), 1 Jul 2026. [S 1 iyulya migranty-narushiteli mogut pokinut Kyrgyzstan bez shtrafov (From 1 July migrants in breach can leave Kyrgyzstan without fines)](https://kaktus.media/doc/549035_s_1_iulia_migranty_naryshiteli_mogyt_pokinyt_kyrgyzstan_bez_shtrafov.html). Accessed 10 Nov 2026.
-- <a id="n135"></a>N135. Economist.kg, 25 Oct 2026. [Inostrantsy smogut oformit vyezdnuyu vizu v aeroportu Manas, no vtroe dorozhe (Exit visa at Manas airport at triple the fee)](https://economist.kg/pravo-znat/2026/10/25/manas-vyezdnaya-viza-troynoy-tarif/). Accessed 10 Nov 2026.
-- <a id="n136"></a>N136. Kaktus.media, 2 Jul 2026. [U GUVD ochered iz inostrantsev, zhelayushchikh vyekhat iz Kyrgyzstana bez shtrafa (Queue of foreigners at Bishkek police HQ wanting to leave without a fine)](https://kaktus.media/doc/549114_y_gyvd_ochered_iz_inostrancev_jelaushih_vyehat_iz_kyrgyzstana_bez_shtrafa_video.html). Accessed 10 Nov 2026.
-- <a id="n137"></a>N137. Kaktus.media, 26 Jun 2026. [Zhaparov vvel zelenyy koridor dlya inostrantsev. Chto eto takoe? (Japarov introduces a green corridor for foreigners)](https://kaktus.media/doc/548790_japarov_vvel_zelenyy_koridor_dlia_inostrancev._chto_eto_takoe.html). Accessed 10 Nov 2026.
-- <a id="n138"></a>N138. Economist.kg, 8 Sep 2026. [Prosrochivshim srok prebyvaniya inostrantsam ogranichat vezd v Kyrgyzstan (Overstayers to be refused re-entry)](https://economist.kg/society/2026/09/08/inostrantsy-prosrochka-ogranichenie-vezda/). Accessed 10 Nov 2026.
-- <a id="n139"></a>N139. The Business Standard, 3 Aug 2026. [BFIU to freeze 14,000 more MFS accounts over online gambling, hundi links](https://www.tbsnews.net/bangladesh/bfiu-freeze-14000-more-mfs-accounts-over-online-gambling-hundi-links-1505811). Accessed 10 Nov 2026.
-- <a id="n140"></a>N140. Economist.kg, 22 May 2025. [More than $20 million from Russia legalised through 'gypsy mail'; GKNB detained suspects](https://economist.kg/dengi/2025/05/22/v-kr-lieghalizovali-chieriez-tsyghanskuiu-pochtu-bolieie-20-mln-iz-rf-gknb-zadierzhal-podozrievaiemykh/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n141"></a>N141. Bakai Bank OJSC. [List of documents for opening an account in Bakai Bank OJSC for non-resident clients](https://www.bakai.kg/media/no_rez_gzmID0z_ENG.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n142"></a>N142. Economist.kg, 30 Jul 2026. [NBKR registered the 20th money transfer system, Olmapay](https://economist.kg/dengi/2026/07/30/nbkr-20-sistema-perevodov-olmapay/). Accessed 10 Nov 2026.
-- <a id="n143"></a>N143. Optima Bank OJSC. [Money transfers (individuals)](https://optimabank.kg/ru/for-individuals/money-transfers). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n144"></a>N144. Western Union. [Western Union Kyrgyzstan home page](https://www.westernunion.com/kg/en/home.html). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n145"></a>N145. Economist.kg (MBANK company news), 13 Aug 2024. [Instant money transfers from Kyrgyzstan to 160 countries from the MBANK app](https://economist.kg/novosti-kompanii/2024/08/13/mghnoviennyie-dieniezhnyie-pierievody-iz-kyrghyzstana-v-160-stran-napriamuiu-iz-prilozhieniia-mbank/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n146"></a>N146. Profee. [Send money from Kyrgyzstan to Bangladesh](https://www.profee.com/send-money/from-kyrgyzstan-to-bangladesh). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n147"></a>N147. Economist.kg, 26 Feb 2026. [National Bank fined 14 people for illegal currency exchange in Bishkek](https://economist.kg/dengi/2026/02/26/natsbank-kr-oshtrafoval-14-chieloviek-za-niezakonnyi-obmien-valiuty-v-bishkiekie/). Accessed 10 Nov 2026.
-- <a id="n148"></a>N148. Dhaka Tribune, 8 Sep 2025. [180 Bangladeshis to be sent back from Kyrgyzstan](https://www.dhakatribune.com/bangladesh/foreign-affairs/391008/180-bangladeshis-to-be-repatriated-from-kyrgyzstan). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n149"></a>N149. Economist.kg, 23 Sep 2024. [Uzbek citizen tried to take $30,000 out of Kyrgyzstan illegally and was detained](https://economist.kg/dengi/2024/09/23/uzbiekistaniets-niezakonno-pytalsia-vyviezti-iz-kr-30-tysiach-iegho-zadierzhali/). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n150"></a>N150. Economist.kg, 10 Jul 2026. [At Manas airport an attempt to take out $28.1 thousand without declaration was stopped](https://economist.kg/dengi/2026/07/10/v-aeroportu-manas-presekli-popytku-vyvoza-28-1-tysiachi-bez-deklaratsii/). Accessed 10 Nov 2026.
-- <a id="n151"></a>N151. Trend News Agency, 18 Apr 2026. [Kyrgyzstan, Bangladesh discuss consular cooperation and future engagement](https://www.trend.az/casia/kyrgyzstan/4176143.html). Accessed 10 Nov 2026.
-- <a id="n152"></a>N152. OSCE Academy in Bishkek. [Ambassador of the Republic of Bangladesh visits the Academy](https://osce-academy.net/ambassador-of-the-republic-of-bangladesh-visits-the-academy/). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n153"></a>N153. Economist.kg, 27 Oct 2026. [Labour supervision service to get control over foreign labour (Russian)](https://economist.kg/vlast/2026/10/27/mvd-kontrol-trudovoe-zakonodatelstvo-2026/). Accessed 10 Nov 2026.
-- <a id="n154"></a>N154. 24.kg, 21 Aug 2025. [Если едете за рубеж. Адреса и телефоны посольств и консульств Кыргызстана](https://24.kg/obschestvo/319690_esli_edete_zarubej_adresa_itelefonyi_posolstv_ikonsulstv_kyirgyizstana/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n88"></a>N88. Visa Point (YouTube), 5 Aug 2025. [কিরগিজস্তান ভিসা চেক অনলাইন। মাত্র ১ মিনিটে ভিসা চেক করার সঠিক উপায় | Kyrgyzstan Visa Check 2025](https://www.youtube.com/watch?v=MX1boY5fAXk). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n89"></a>N89. 24.kg, 18 Dec 2024. [Labor Ministry introduces new rules for foreigners wishing to work in Kyrgyzstan](https://24.kg/english/314633_Labor_Ministry_introduces_new_rules_for_foreigners_wishing_to_work_in_Kyrgyzstan/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n90"></a>N90. Prothom Alo, 19 May 2024. [বাংলাদেশিদের দেখভালে উজবেকিস্তান থেকে রাষ্ট্রদূত যাচ্ছেন বিশকেকে](https://www.prothomalo.com/bangladesh/1irto725j8). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n91"></a>N91. Economist.kg, 17 Apr 2025. [Где иностранцам получить госуслуги в Кыргызстане: адреса ВИП-центров](https://economist.kg/novosti/2025/04/17/gdie-inostrantsam-poluchit-ghosuslughi-v-kyrghyzstanie-adriesa-vip-tsientrov/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n92"></a>N92. Kaktus.media, 18 Mar 2024. [Новые правила регистрации SIM-карт в Кыргызстане. Ответы на популярные вопросы абонентов](https://kaktus.media/doc/497733_novye_pravila_registracii_sim_kart_v_kyrgyzstane._otvety_na_popyliarnye_voprosy_abonentov.html). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n93"></a>N93. 24.kg, 23 Jun 2026. [ГКНБ оштрафовал мигрантов и их работодателей на миллионы сомов](https://24.kg/proisshestvija/379080_gknb_oshtrafoval_migrantov_iihrabotodateley_namillionyi_somov/). Accessed 10 Nov 2026.
+- <a id="n94"></a>N94. The Times of Central Asia, 22 Jun 2024. [In Kyrgyzstan, a Woman Kept Foreigners in Slave Labor](https://timesca.com/?p=19321). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n95"></a>N95. Akchabar, 20 May 2025. [The State Committee for National Security of the Kyrgyz Republic has shut down a channel for producing fake visas for migrants from Bangladesh](https://www.akchabar.kg/en/news/gknb-kr-presek-kanal-izgotovleniya-poddelnikh-viz-dlya-migrantov-iz-bangladesh-zepukuqrnacbolud). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n96"></a>N96. Kaktus.media, 25 Apr 2025. [Sadyr Japarov signed a law allowing foreigners to be expelled: for what](https://kaktus.media/doc/522648_sadyr_japarov_podpisal_zakon_pozvoliaushiy_vydvoriat_inostrancev_iz_strany._za_chto.html). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n97"></a>N97. Economist.kg, 22 Oct 2026. [Minimum wage proposed to rise from 3,280 to 9,800 som from 2027 (Russian)](https://economist.kg/ekonomika/2026/10/22/minimalnaya-zarplata-kyrgyzstan-2027/). Accessed 10 Nov 2026.
+- <a id="n98"></a>N98. The Business Standard, 16 Aug 2022. [Labour migration: Allegations of falling victims of fraud in Kyrgyzstan](https://www.tbsnews.net/node/478598). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n99"></a>N99. Akchabar, 26 Jun 2026. [Migrant workers from neighboring countries were reminded of their tax obligations in Kyrgyzstan](https://www.akchabar.kg/en/news/trudovym-migrantam-iz-sosednikh-stran-napomnili-o-nalogovykh-obyazatelstvakh-v-kyrgyzstane). Accessed 10 Nov 2026.
+- <a id="n100"></a>N100. 24.kg, 11 Mar 2026. [Payments for garment industry workers reduced in Kyrgyzstan](https://24.kg/english/365413_Payments_for_garment_industry_workers_reduced_in_Kyrgyzstan/). Accessed 10 Nov 2026.
+- <a id="n101"></a>N101. Economist.kg, 18 Dec 2025. [МИД выдал более 1 тысячи резидент-карт иностранцам в Кыргызстане](https://economist.kg/society/2025/12/18/mid-vydal-bolieie-1-tysiachi-riezidient-kart-inostrantsam-v-kyrghyzstanie/). Accessed 10 Nov 2026.
+- <a id="n102"></a>N102. Economist.kg, 13 Jan 2026. [Кабмин установил квоту на иммиграцию в 2026 году - подробности](https://economist.kg/society/2026/01/13/kabmin-ustanovil-kvotu-na-immighratsiiu-v-2026-ghodu-podrobnosti/). Accessed 10 Nov 2026.
+- <a id="n103"></a>N103. Economist.kg, 27 Apr 2026. [В Кыргызстане планируют упростить получение ВНЖ](https://economist.kg/society/2026/04/27/v-kyrgyzstane-planiruiut-uprostit-poluchenie-vnzh/). Accessed 10 Nov 2026.
+- <a id="n104"></a>N104. The Business Standard (Bangla), 10 Sep 2025. [180 Bangladeshis defrauded in Kyrgyzstan return home (Bangla)](https://www.tbsnews.net/bangla/bangladesh/news-details-388016). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n105"></a>N105. Views Bangladesh, 10 Sep 2025. [180 Bangladeshi migrant workers return from Kyrgyzstan](https://viewsbangladesh.com/180-bangladeshi-migrant-workers-return-from-kyrgyzstan). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n106"></a>N106. Economist.kg (guide by headhunter.kg), 15 Feb 2026. [Labour rights in Kyrgyzstan: what to do if wages are delayed or you are threatened with dismissal (Russian)](https://economist.kg/pravo-znat/2026/02/15/trudovyie-prava-v-kr-chto-dielat-pri-zadierzhkie-zarplaty-i-ughrozakh-uvolnieniia/). Accessed 10 Nov 2026.
+- <a id="n107"></a>N107. Economist.kg, 5 Aug 2026. [Labour inspectors recovered 4.4 million som of wage debts (Russian)](https://economist.kg/society/2026/08/05/dolgi-zarplata-trudovye-inspektory/). Accessed 10 Nov 2026.
+- <a id="n108"></a>N108. Economist.kg, 21 Sep 2026. [В Кыргызстане изменили порядок регистрации иностранных граждан - что нужно знать](https://economist.kg/pravo-znat/2026/09/21/v-kyrgyzstane-izmenili-poriadok-registratsii-inostrannykh-grazhdan-chto-nuzhno-znat/). Accessed 10 Nov 2026.
+- <a id="n109"></a>N109. 24.kg, 11 Feb 2022. [Most medical students in Kyrgyzstan are foreigners](https://24.kg/obschestvo/223664_bolshinstvo_studentov-medikov_vkyirgyizstane_inostrantsyi/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n110"></a>N110. Prothom Alo English, 19 May 2024. [Foreigners under attack in Kyrgyzstan, Bangladeshi students in fear](https://en.prothomalo.com/bangladesh/azvbv1y1zo). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n111"></a>N111. Prothom Alo, 6 Apr 2026. [কিরগিজ ভিসা জটিলতায় দেশে আটকে পড়েছেন দেড় শতাধিক বাংলাদেশি শিক্ষার্থী](https://www.prothomalo.com/education/higher-education/fjwe8zyo6m). Accessed 23 Nov 2026.
+- <a id="n112"></a>N112. Kaktus.media, 1 May 2026. [State monopoly on medical education and accreditation of universities: what is known](https://kaktus.media/doc/545060_gosmonopoliia_na_medobrazovanie_i_akkreditaciia_vyzov._chto_ob_etom_izvestno_na_segodnia.html). Accessed 10 Nov 2026.
+- <a id="n113"></a>N113. 24.kg, 4 Jun 2026. [Thirteen medical universities failed state accreditation](https://24.kg/obschestvo/376569_trinadtsat_meditsinskih_vuzov_vkr_nesmogli_proyti_gosudarstvennuyu_akkreditatsiyu/). Accessed 10 Nov 2026.
+- <a id="n114"></a>N114. Kaktus.media, 4 Aug 2026. [What will happen to students of unaccredited medical universities and colleges? Ministry of Health answer](https://kaktus.media/doc/550875_chto_bydet_so_stydentami_medvyzov_i_kolledjey_ne_proshedshih_akkreditaciu_otvet_minzdrava.html). Accessed 10 Nov 2026.
+- <a id="n115"></a>N115. Kaktus.media, 30 Dec 2025. [Medical universities of Kyrgyzstan want to change rules for admitting foreigners](https://kaktus.media/doc/538012_v_medvyzah_kyrgyzstana_hotiat_izmenit_pravila_priema_inostrancev.html). Accessed 10 Nov 2026.
+- <a id="n116"></a>N116. 24.kg, 24 Apr 2026. [A single platform for admitting foreign applicants is being launched](https://24.kg/obschestvo/371761_edinuyu_platformu_priema_inostrannyih_abiturientov_zapuskayut_vkyirgyizstane/). Accessed 10 Nov 2026.
+- <a id="n117"></a>N117. Jago News 24, 10 Jan 2017. [Is graduating from a foreign medical college a crime?](https://www.jagonews24.com/health/news/190717). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n118"></a>N118. Prothom Alo, 19 May 2024. [কিরগিজস্তানে বাংলাদেশি ছাত্র খুব জখম হয়েছে এমন খবর নেই: পররাষ্ট্রমন্ত্রী](https://www.prothomalo.com/bangladesh/w6xua1js60). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n119"></a>N119. Prothom Alo, 19 May 2024. [বাংলাদেশিদের দেখভালে উজবেকিস্তান থেকে রাষ্ট্রদূত যাচ্ছেন বিশকেকে](https://www.prothomalo.com/bangladesh/1irto725j8). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n120"></a>N120. Prothom Alo, 23 May 2024. [কিরগিজস্তানের বাংলাদেশি শিক্ষার্থীদের জন্য অনলাইন ক্লাস চালুর প্রস্তাব](https://www.prothomalo.com/education/higher-education/857tkgozyk). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n121"></a>N121. Kaktus.media, 17 Aug 2021. [MFA explained the increase in Pakistani citizens](https://kaktus.media/doc/444486_vy_toje_zametili_yvelichenie_kolichestva_grajdan_pakistana_v_mid_obiasnili_prichiny.html). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n122"></a>N122. 24.kg, 2 Sep 2021. [Kyrgyzstan blocked visas for citizens of Pakistan and three other countries](https://24.kg/obschestvo/205828_kyirgyizstan_zablokiroval_vyidachu_viz_grajdanam_pakistana_iesche_treh_stran/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n123"></a>N123. 24.kg, 31 Oct 2022. [Asein Isaev relieved of post of Ambassador of Kyrgyzstan to India](https://24.kg/english/249622_Asein_Isaev_relieved_of_post_of_Ambassador_of_Kyrgyzstan_to_India). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n124"></a>N124. Economist.kg, 17 Sep 2026. [V Kyrgyzstane planiruyut izmenit poryadok predostavleniya statusa bezhentsa (Plan to change refugee status procedure)](https://economist.kg/society/2026/09/17/status-bezhentsa-poryadok/). Accessed 10 Nov 2026.
+- <a id="n125"></a>N125. The Daily Star, 17 Aug 2022. [Illegal trafficking, legal means](https://www.thedailystar.net/node/3097501). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n126"></a>N126. 24.kg, 24 Nov 2023. [V Kazakhstane zaderzhany organizatory kanala nezakonnoy migratsii iz Kyrgyzstana (Organisers of an illegal migration channel from Kyrgyzstan detained in Kazakhstan)](https://24.kg/proisshestvija/280596_vkazahstane_zaderjanyi_organizatoryi_kanala_nezakonnoy_migratsii_izkyirgyizstana/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n127"></a>N127. Prothom Alo, 14 Oct 2026. [Bangladeshis sent to Russia for jobs, used as 'prey' in war, 20 killed: SRB](https://en.prothomalo.com/bangladesh/uvrhp22g3j). Accessed 10 Nov 2026.
+- <a id="n128"></a>N128. Economist.kg, 25 Aug 2026. [Nelegal-2026: na Issyk-Kule vyyavili 303 narushitelya (Illegal-2026: 303 violators found on Issyk-Kul)](https://economist.kg/society/2026/08/25/nelegal-2026-na-issyk-kule-vyiavili-303-narushitelia-i-oshtrafovali-na-2-7-mln-somov/). Accessed 10 Nov 2026.
+- <a id="n129"></a>N129. The Times of Central Asia, 12 Aug 2024. [Despite Labor Shortages, Kyrgyzstan Continues to Round-Up Undocumented Migrants](https://timesca.com/despite-labor-shortages-kyrgyzstan-continues-to-round-up-illegal-migrants/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n130"></a>N130. 24.kg, 3 Jun 2025. [Legalizatsiya inostrantsev v Kyrgyzstane. Algoritm deystviy (Legalisation of foreigners in Kyrgyzstan: what to do)](https://24.kg/obschestvo/331453_legalizatsiya_inostrantsev_vkyirgyizstane_algoritm_deystviy/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n131"></a>N131. 24.kg, 19 Jun 2026. [В Кыргызстане ужесточают наказание за незаконный наем иностранцев](https://24.kg/obschestvo/378678_vnbspkyirgyizstane_ujestochayut_nakazanie_zanbspnezakonnyiy_naem_inostrantsev/). Accessed 10 Nov 2026.
+- <a id="n132"></a>N132. 24.kg, 5 Jun 2026. [Iz Kyrgyzstana vydvorili 20 inostrantsev posle reydov na Issyk-Kule (20 foreigners expelled after Issyk-Kul raids)](https://24.kg/proisshestvija/376766_izkyirgyizstana_vyidvorili_20inostrantsev_posle_reydov_naissyik-kule/). Accessed 10 Nov 2026.
+- <a id="n133"></a>N133. Bangla Tribune, 8 Sep 2025. [Kirgizstan theke pherot asbe 180 Bangladeshi (180 Bangladeshis to be returned from Kyrgyzstan)](https://www.banglatribune.com/national/914520/%E0%A6%95%E0%A6%BF%E0%A6%B0%E0%A6%97%E0%A6%BF%E0%A6%9C%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%A4-%E0%A6%86%E0%A6%B8%E0%A6%AC%E0%A7%87-%E0%A7%A7%E0%A7%AE%E0%A7%A6-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n134"></a>N134. Economist.kg, 1 Jul 2026. [Kyrgyzstan obyavil mesyats dobrovolnogo vyezda dlya migrantov-narushiteley bez shtrafov (A month of voluntary exit without fines)](https://economist.kg/society/2026/07/01/migranty-dobrovolny-vyezd-bez-shtrafov/). Accessed 10 Nov 2026.
+- <a id="n135"></a>N135. Kaktus.media (statement of the Ministry of Labour, Social Security and Migration), 1 Jul 2026. [S 1 iyulya migranty-narushiteli mogut pokinut Kyrgyzstan bez shtrafov (From 1 July migrants in breach can leave Kyrgyzstan without fines)](https://kaktus.media/doc/549035_s_1_iulia_migranty_naryshiteli_mogyt_pokinyt_kyrgyzstan_bez_shtrafov.html). Accessed 10 Nov 2026.
+- <a id="n136"></a>N136. Economist.kg, 25 Oct 2026. [Inostrantsy smogut oformit vyezdnuyu vizu v aeroportu Manas, no vtroe dorozhe (Exit visa at Manas airport at triple the fee)](https://economist.kg/pravo-znat/2026/10/25/manas-vyezdnaya-viza-troynoy-tarif/). Accessed 10 Nov 2026.
+- <a id="n137"></a>N137. Kaktus.media, 2 Jul 2026. [U GUVD ochered iz inostrantsev, zhelayushchikh vyekhat iz Kyrgyzstana bez shtrafa (Queue of foreigners at Bishkek police HQ wanting to leave without a fine)](https://kaktus.media/doc/549114_y_gyvd_ochered_iz_inostrancev_jelaushih_vyehat_iz_kyrgyzstana_bez_shtrafa_video.html). Accessed 10 Nov 2026.
+- <a id="n138"></a>N138. Kaktus.media, 26 Jun 2026. [Zhaparov vvel zelenyy koridor dlya inostrantsev. Chto eto takoe? (Japarov introduces a green corridor for foreigners)](https://kaktus.media/doc/548790_japarov_vvel_zelenyy_koridor_dlia_inostrancev._chto_eto_takoe.html). Accessed 10 Nov 2026.
+- <a id="n139"></a>N139. Economist.kg, 8 Sep 2026. [Prosrochivshim srok prebyvaniya inostrantsam ogranichat vezd v Kyrgyzstan (Overstayers to be refused re-entry)](https://economist.kg/society/2026/09/08/inostrantsy-prosrochka-ogranichenie-vezda/). Accessed 10 Nov 2026.
+- <a id="n140"></a>N140. The Business Standard, 3 Aug 2026. [BFIU to freeze 14,000 more MFS accounts over online gambling, hundi links](https://www.tbsnews.net/bangladesh/bfiu-freeze-14000-more-mfs-accounts-over-online-gambling-hundi-links-1505811). Accessed 10 Nov 2026.
+- <a id="n141"></a>N141. Economist.kg, 22 May 2025. [More than $20 million from Russia legalised through 'gypsy mail'; GKNB detained suspects](https://economist.kg/dengi/2025/05/22/v-kr-lieghalizovali-chieriez-tsyghanskuiu-pochtu-bolieie-20-mln-iz-rf-gknb-zadierzhal-podozrievaiemykh/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n142"></a>N142. Bakai Bank OJSC. [List of documents for opening an account in Bakai Bank OJSC for non-resident clients](https://www.bakai.kg/media/no_rez_gzmID0z_ENG.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+- <a id="n143"></a>N143. Economist.kg, 30 Jul 2026. [NBKR registered the 20th money transfer system, Olmapay](https://economist.kg/dengi/2026/07/30/nbkr-20-sistema-perevodov-olmapay/). Accessed 10 Nov 2026.
+- <a id="n144"></a>N144. Optima Bank OJSC. [Money transfers (individuals)](https://optimabank.kg/ru/for-individuals/money-transfers). Accessed 10 Nov 2026. Undated: possibly outdated.
+- <a id="n145"></a>N145. Western Union. [Western Union Kyrgyzstan home page](https://www.westernunion.com/kg/en/home.html). Accessed 10 Nov 2026. Undated: possibly outdated.
+- <a id="n146"></a>N146. Economist.kg (MBANK company news), 13 Aug 2024. [Instant money transfers from Kyrgyzstan to 160 countries from the MBANK app](https://economist.kg/novosti-kompanii/2024/08/13/mghnoviennyie-dieniezhnyie-pierievody-iz-kyrghyzstana-v-160-stran-napriamuiu-iz-prilozhieniia-mbank/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n147"></a>N147. Profee. [Send money from Kyrgyzstan to Bangladesh](https://www.profee.com/send-money/from-kyrgyzstan-to-bangladesh). Accessed 10 Nov 2026. Undated: possibly outdated.
+- <a id="n148"></a>N148. Economist.kg, 26 Feb 2026. [National Bank fined 14 people for illegal currency exchange in Bishkek](https://economist.kg/dengi/2026/02/26/natsbank-kr-oshtrafoval-14-chieloviek-za-niezakonnyi-obmien-valiuty-v-bishkiekie/). Accessed 10 Nov 2026.
+- <a id="n149"></a>N149. Dhaka Tribune, 8 Sep 2025. [180 Bangladeshis to be sent back from Kyrgyzstan](https://www.dhakatribune.com/bangladesh/foreign-affairs/391008/180-bangladeshis-to-be-repatriated-from-kyrgyzstan). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n150"></a>N150. Economist.kg, 23 Sep 2024. [Uzbek citizen tried to take $30,000 out of Kyrgyzstan illegally and was detained](https://economist.kg/dengi/2024/09/23/uzbiekistaniets-niezakonno-pytalsia-vyviezti-iz-kr-30-tysiach-iegho-zadierzhali/). Accessed 10 Nov 2026. Possibly outdated.
+- <a id="n151"></a>N151. Economist.kg, 10 Jul 2026. [At Manas airport an attempt to take out $28.1 thousand without declaration was stopped](https://economist.kg/dengi/2026/07/10/v-aeroportu-manas-presekli-popytku-vyvoza-28-1-tysiachi-bez-deklaratsii/). Accessed 10 Nov 2026.
+- <a id="n152"></a>N152. Trend News Agency, 18 Apr 2026. [Kyrgyzstan, Bangladesh discuss consular cooperation and future engagement](https://www.trend.az/casia/kyrgyzstan/4176143.html). Accessed 10 Nov 2026.
+- <a id="n153"></a>N153. OSCE Academy in Bishkek. [Ambassador of the Republic of Bangladesh visits the Academy](https://osce-academy.net/ambassador-of-the-republic-of-bangladesh-visits-the-academy/). Accessed 10 Nov 2026. Undated: possibly outdated.
+- <a id="n154"></a>N154. Economist.kg, 27 Oct 2026. [Labour supervision service to get control over foreign labour (Russian)](https://economist.kg/vlast/2026/10/27/mvd-kontrol-trudovoe-zakonodatelstvo-2026/). Accessed 10 Nov 2026.
+- <a id="n155"></a>N155. 24.kg, 21 Aug 2025. [Если едете за рубеж. Адреса и телефоны посольств и консульств Кыргызстана](https://24.kg/obschestvo/319690_esli_edete_zarubej_adresa_itelefonyi_posolstv_ikonsulstv_kyirgyizstana/). Accessed 10 Nov 2026. Possibly outdated.
