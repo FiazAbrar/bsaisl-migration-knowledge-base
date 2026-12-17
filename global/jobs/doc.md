@@ -21,13 +21,16 @@ The most common job name for Saudi Arabia in 2026: about 105,700 people. In prac
 
 ### What happens to people on a load-unload visa
 
-From what 25 people said in videos and comments on YouTube, read in December 2026. They are not a fair sample: people with problems speak up more, so this shows what can happen, not how often.
+From what about 25 people said in videos and comments on YouTube, read in December 2026, and nine videos transcribed in full. They are not a fair sample: people with problems speak up more, so this shows what can happen, not how often.
 
 - Those who found work named a petrol pump (12 hours a day, SR 1,100 a month), a shop, cleaning and cargo. We found nobody doing steady loading for the sponsor named on their visa.
 - Some got no work, for up to 6 months. Some worked and were not paid.
 - Many had no iqama (আকামা, the residence card), or only a 3-month one. Without a valid iqama you can be caught and sent home.
 - Seven said they had been promised something else: food delivery, hotel, coffee shop, restaurant, driving, electrical work, or a job in the owner's own company.
 - One man who does load paid Tk 4 lakh about three years before 2025, sends home about Tk 30,000 a month, had not got his money back, and said he would not come again.
+- A man three months in paid Tk 4.5 lakh through his grandfather's friend, who promised food delivery. After he arrived he was told to pay SR 3,000 for a driving licence and buy a vehicle himself. He now cleans at a McDonald's through a labour supplier, and pays for his own room, food and iqama. His visa was called a free visa.
+- A man deported after 22 months said at Dhaka airport that he had paid Tk 5 lakh and been promised a hotel or coffee shop. He was put in a factory for up to 14 hours a day, was never paid, and spent 10 days in jail. When he called, the people who sent him said they didn't know him because he had come through a dalal.
+- A hotel can be a real job on this visa if the supplier has a contract with the hotel, says a man who works in one. His own job title was changed after he arrived. If yours isn't changed, a police check is a problem.
 - Having a trade did not help by itself: two electricians got no work from their sponsor.
 
 What seems to decide it is whether a real job is waiting for you, and how long your iqama runs: employers prefer someone whose iqama has many months left, one seller says.
@@ -35,9 +38,20 @@ What seems to decide it is whether a real job is waiting for you, and how long y
 ### What a load-unload visa costs, and who takes the money
 
 - People who went said they paid Tk 4 to 6 lakh.
-- One seller said on video that he bought three free visas in December 2024 for SR 8,000 each (about Tk 2.56 lakh by his own count), with a year's iqama. With only a 3-month iqama he put it at SR 4,000 to 5,000. So a cheaper visa can mean a shorter iqama.
+- One seller's own sum, on video: SR 8,000 for the visa with a year's iqama and no yearly fee to the sponsor (about Tk 2.56 lakh), and Tk 1.3 lakh for papers and ticket. He calls it about Tk 4 lakh a man. With a 3-month iqama, he says, he could do it for about Tk 2.8 lakh. He also says that if he can't find you work, he is not responsible.
+- So a cheaper visa often means a shorter iqama. Ask how many months, before you compare prices.
 - An agency in Bangladesh takes about Tk 15,000 to 20,000 to process the papers *(news report)*.
+- After the first iqama, someone must pay for the next. One man who films there says it costs SR 7,500 to 12,000, so some suppliers don't renew it and send people home after two years.
 - Labour suppliers hire men out to other firms for more than they pay them: one man who films there put it at SR 2,000 to 2,500 charged and SR 800 to 1,200 paid.
+
+### Is it a company, a supplier or a private person?
+
+The job name on the visa doesn't tell you. A travel agency owner in Riyadh explains it this way:
+
+- Real companies that hire from Bangladesh send someone to interview you. If nobody from the company interviewed you, it is a supplier or a private person.
+- A company pays a labourer about SR 800 to 1,200. An offer of SR 2,500 or 3,000 for ordinary work is a warning.
+- "I have a coffee shop visa" or "a hotel visa" means something is wrong: visas are in a firm's name, not a shop's.
+- A licensed labour supplier is legal and may have steady work. Many who call themselves suppliers have no licence.
 
 ### What to ask before paying for a load-unload visa
 
