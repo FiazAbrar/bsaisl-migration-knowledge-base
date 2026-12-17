@@ -22,11 +22,11 @@ Yes, but few are picked. Korea takes Bangladeshi workers through the EPS, a gove
 
 ### What it really costs
 
-The test costs Tk 4,000; once selected you pay BOESL's charges, itemised at Tk 38,584 in a cost table still awaiting Board approval, and your air tickets [R0068, R0188, R0189]. The real cost is the wait: about two-thirds of rostered candidates are likely to be dropped after 2 years [R0106]. Brokers arrested in Dhaka in October 2026 had taken Tk 40,000 to Tk 10 lakh a person, the Special Response Battalion said [R0222, R0223].
+The test costs Tk 4,000; once selected you pay BOESL's charges, itemised at Tk 38,584 in a cost table still awaiting Board approval, a refundable deposit (Tk 1 lakh in 2024) and your air tickets [R0068, R0188, C0025, C0031, R0189]. The real cost is the wait: about two-thirds of rostered candidates are likely to be dropped after 2 years [R0106]. Brokers arrested in Dhaka in October 2026 had taken Tk 40,000 to Tk 10 lakh a person, the Special Response Battalion said [R0222, R0223].
 
 ### Three scams to watch for
 
-- *A "Korea visa" sold by an agency or a person:* only BOESL sends EPS workers, and it has no agent and takes no cash [R0094, R0110].
+- *A "Korea visa" sold by an agency or a person:* only BOESL sends EPS workers, and it has no agent and takes no cash [R0094, R0110]. A private "farm visa" is the same trick: Korea gave Bangladeshis none under EPS in 2025 [YT0056].
 - *A coaching centre or broker that "guarantees" a pass or a job:* the employer alone picks 1 of 3 profiles, and no one can intervene [R0063, R0100].
 - *A visit visa sold as a job:* working on it is a crime, with up to 3 years in prison [V0028, V0151, V0149].
 
@@ -59,7 +59,7 @@ Korea is open to Bangladeshi EPS workers, but few are being picked: BMET (the Bu
 
 #### The channels
 
-- *EPS, E-9, through BOESL.* The main route: Korean test, skills test, roster, employer's choice, then a visa (see "Work visa: EPS (E-9 non-professional employment)") [C0020, C0012]. Bangladeshis go almost entirely to manufacturing: of the 1,807 E-9 visa certificates Korea issued to Bangladeshis in 2025, 1,796 were for manufacturing, 9 for fishing and 2 for construction [C0107]. The factories make food, paper, plastics, electrical and electronic goods, wood, metal, machinery and textiles [C0084].
+- *EPS, E-9, through BOESL.* The main route: Korean test, skills test, roster, employer's choice, then a visa (see "Work visa: EPS (E-9 non-professional employment)") [C0020, C0012]. Bangladeshis go almost entirely to manufacturing: of the 1,807 E-9 visa certificates Korea issued to Bangladeshis in 2025, 1,796 were for manufacturing, 9 for fishing and 2 for construction [C0107]. None were for farm work [YT0056]. The factories make food, paper, plastics, electrical and electronic goods, wood, metal, machinery and textiles [C0084].
 - *E-8 seasonal farm work.* Korean cities hire seasonal farm workers for 5 to 8 months under agreements with the Ministry of Expatriates' Welfare: in July 2026 BOESL called for 28 workers (10 men, 18 women) for Dangjin City under the ministry's MoU (memorandum of understanding) with the city, open only to permanent residents of Cumilla and Kishoreganj aged 25 to 45 with an official certificate of more than a year's farm work from the Department of Agricultural Extension (see E-8 seasonal agricultural work) [C0125, KA0012, KA0011]. Only 59 Bangladeshis held E-8 visas in September 2026 [C0044].
 - *E-7 skilled jobs, through private agencies.* Shipyards such as Hanwha Ocean have hired experienced Bangladeshi welders on the E-7 skilled visa through private recruiting agencies such as RRC Human Resources; 76 had gone this way by January 2024 [C0117]. These jobs want 2 to 5 years' experience, preferably 10 to 12 [C0119]. Shipyard E-7 pay is not fixed: in 2026 HD Hyundai Heavy Industries offered its roughly 1,600 directly hired foreign workers contracts with KRW 170,000 to 200,000 less base pay a month, and about 200 joined the metal workers' union [C0120].
 - *E-7-4 after EPS.* An E-9 or E-10 worker who has worked long in Korea can switch to the E-7-4 skilled-worker visa after checks on Korean, income and work history; 52,648 people of all nationalities held it in September 2026 [C0122].
@@ -139,11 +139,12 @@ Employers choose from the pool by nationality, age and physique as well as score
 
 A candidate waiting since 2024 told Bonik Barta in September 2025 that about 1,700 people rostered after passing in 2022 had reached the end of their two years without going, and that more than 7,400 passed in 2024 [C0019]. On 14 May 2026 people who had passed but were never sent protested at Probashi Kallyan Bhaban, saying about 12,000 from the 2022 and 2023 batches had been deleted, alleging irregularities and bribery by some BOESL officials, and demanding an "auto-roster" and a halt to new circulars [C0112, C0113]. They said they would pay any official cost to be sent [C0114]. In August 2025 BOESL called 3,101 people who had passed the 2024 (lottery) EPS-TOPIK and the medical to hand in their job applications, from 17 to 30 August [PR0003, PR0004]. In April 2026 BOESL's managing director said BOESL had asked Korea to take candidates whose certificates had expired [C0140].
 
-#### Where dalals still get in
+#### Where brokers still get in
 
 - *Exam centres.* Brokers wait where candidates gather: on 9 October 2026 the Special Response Battalion (SRB-4), acting on complaints from BOESL and the Bangladesh-Korea Technical Training Centre (BKTTC), arrested 12 people at Technical Mor, Dhaka, who it said took Tk 40,000 to Tk 10 lakh from candidates gathering for the Friday and Saturday tests at BKTTC, promising work visas and test passes; a mobile court jailed seven for seven days to three months and fined five [C0115, C0116, KA0008]. SRB-4 said BOESL takes no fee from candidates in its recruitment process, and that BKTTC only trains and neither sends workers nor arranges jobs [KA0006, KA0007].
 - *Coaching centres.* BMET's own four-month Korean course costs Tk 1,000 to join, and Korean is taught at 40 government technical training centres [C0133, C0083]. Private language centres also teach for the test; the director of one in Meherpur said many candidates' certificates expire before they get a visa [C0144]. BOESL says it will take legal action against any recruiting agent, language school or middleman that sends workers outside BOESL [C0012].
 - *"Korea visa" sellers.* Only BOESL may send EPS workers, so any agency or person offering an EPS job for money is outside the scheme (to check an offer, see Done to workers) [C0012].
+- *"Farm visa" sellers.* Korea gave Bangladeshis no EPS visa for farm work in 2025 [YT0056]. The Korean Embassy in Dhaka said in December 2023 that it had never issued a seasonal farm visa in Bangladesh and that the certificates agencies sold for it were fake [V0072]. The only farm route is official and small (see E-8 seasonal agricultural work).
 - *E-7 and other skilled visas.* These go through private recruiting agencies, and the migration cost is about two months' salary, around Tk 5 lakh [C0117, C0118].
 
 > **Need to know**
@@ -173,7 +174,7 @@ The real cost is time and the risk of never being picked. A diploma engineer who
 
 - *Minimum wage.* KRW 10,320 an hour in 2026, KRW 2,156,880 a month on 209 hours; KRW 10,700 an hour (KRW 2,236,300 a month) from January 2027 [C0080, C0124].
 - *Typical pay.* A 2024 survey of 1,225 small manufacturers found foreign workers averaged KRW 3.02 million a month including KRW 386,000 of accommodation: base pay KRW 2.09 million and overtime KRW 425,000 [C0130]. In 2025, 68.9% of E-9 workers earned under KRW 3 million a month [C0128].
-- *What workers say.* Bangladeshis in Korea say the minimum is about Tk 2 lakh a month and over Tk 3 lakh with overtime, and most firms provide food and housing [C0143].
+- *What workers say.* Bangladeshis in Korea say the minimum is about Tk 2 lakh a month and over Tk 3 lakh with overtime, and some say most firms provide food and housing [C0143]. The employer doesn't have to, and may charge you for both [KB0004].
 - *Hours.* 8 a day and 40 a week, with up to 12 hours' overtime a week [C0068]. Farm work is excluded from the limits on hours, weekly rest and breaks [C0098].
 
 #### What comes off
@@ -182,7 +183,7 @@ The employer may deduct housing and food only within caps: at most 20% of the mo
 
 #### Severance and pension
 
-The employer must pay 8.3% of the worker's monthly ordinary wage each month into departure guarantee insurance with Samsung Fire & Marine, starting within 15 days of the contract [C0075, C0076]. After at least a year's continuous work the worker claims it on going home; if it is less than the legal severance pay, the employer must pay the difference [C0067]. The worker can check the expected payout on the EPS website or app [C0077]. E-9 workers can also claim back their National Pension contributions as a lump sum when they leave [C0136].
+The employer must pay 8.3% of the worker's monthly ordinary wage each month into departure guarantee insurance with Samsung Fire & Marine, starting within 15 days of the contract [C0075, C0076]. After at least a year's continuous work the worker claims it on going home; if it is less than the legal severance pay, the employer must pay the difference [C0067]. The worker can check the expected payout on the EPS website or app [C0077]. Don't count on a Korean pension refund: Korea's National Pension Service lists Bangladeshis as excluded from its scheme, so normally nothing is paid in and nothing comes back (see Before you leave Korea) [YT0052].
 
 #### Remittances from Korea
 
@@ -217,7 +218,7 @@ The top problems are being stuck with an employer you cannot leave, injury, unpa
 
 #### Beliefs against the facts
 
-*"Pass the test and you will go to Korea."* Passing puts you on a roster for two years; employers choose 1 in 3 profiles, and BOESL makes every candidate sign that rostering does not guarantee a job [C0014, C0018, C0007]. About 12,000 from the 2022 and 2023 batches were deleted without going [C0112].
+*"Pass the test and you will go to Korea."* Passing puts you on a roster for two years; employers choose 1 in 3 profiles, and BOESL makes every candidate sign that rostering does not guarantee a job [C0014, C0018, C0007]. People who were dropped said in May 2026 that about 12,000 from the 2022 and 2023 batches had been deleted without going [C0112].
 
 *"A broker or agency can get you an EPS visa."* Only BOESL may send EPS workers, and the employer, not anyone in Bangladesh, picks the worker [C0012, C0020]. People promised visas and passes have paid up to Tk 10 lakh [C0115].
 
@@ -235,6 +236,61 @@ The top problems are being stuck with an employer you cannot leave, injury, unpa
 - *Refugee claims.* Bangladeshis lodged 3,526 refugee claims in Korea from 1994 to 2022, 394 in 2024 and 468 in January to September 2026; Korea has recognised 2.7% of all claims it has decided (see Asylum) [C0050, C0051].
 - *Proxy tests.* Deportation for those caught in Korea, and a test ban [C0042].
 - *Seasonal workers who stay on.* In January to September 2026, 1,616 E-8 seasonal workers of all nationalities newly became undocumented, 21.1% of new cases among work-visa holders [C0100].
+
+### What people who went say
+
+This comes from 19 videos, 2020 to 2026: about a dozen people in Korea, one who came home, and some who passed every test and were never called. It can't show how often things happen.
+
+**Passing is not going**
+
+Up to three people are kept on the roster for each place, so about two in three are likely to be dropped after two years [R0106]. In May 2026 protesters said 23,000 people were chosen in three years, about 6,000 went and 13,000 were dropped [YT0055, YT0041]. If you are dropped, you must pass the tests again [R0099].
+
+**What it really costs**
+
+- *The wait.* The test cost one student over Tk 1 lakh and two years of university, he said in 2025 [YT0035, YT0036]. Others left jobs or businesses [YT0037].
+- *If you are called.* Without the air ticket you need about Tk 1.87 lakh: BOESL's charges of about Tk 41,000 [R0188, R0038, R0035], a deposit last reported at Tk 1 lakh [C0025], and KRW 500,000 (about Tk 46,000) of return insurance in your first three months [R0174]. The deposit and the insurance are refundable [C0031, R0175]. Ask BOESL in writing when you would lose the deposit, and whether a legal change of firm counts.
+
+A factory worker's advice in 2026: learn Korean beside your job or studies, and leave them only when you are really going [YT0005].
+
+**What people find there**
+
+- **You don't know which firm you will get** [YT0032]. In 2022 one worker said 90% of firms are busy, and also that many have no overtime [YT0054, YT0031].
+- **The room may not be free.** One man's firm gives a free room [YT0004]. Your contract says what you will be charged (see Step 9: The Standard Labour Contract: read it before you agree).
+- **The work is heavy.** A welder of 14 years split his eyeball [YT0018]. He said in 2023 that very few who come had worked in a factory [YT0021]. He also hears of meal bills, crowded rooms and bosses who shout [YT0023, YT0019], and calls most of it excuses. The law doesn't (see Your rights at work).
+- **Fishing is cold.** Most Bangladeshis who went for it left, said a man in 2024 who does not fish himself [YT0014].
+
+**"Farm visa"**
+
+Korea gave Bangladeshis no farm visas under EPS in 2025 [YT0056]. The Korean Embassy said in 2023 that farm visa papers sold by agencies were fake [V0072]. The only farm route is small and official (see E-8 seasonal agricultural work). Don't pay anyone for a "farm visa". Ask BOESL first: 01765411653, 9 am to 4 pm [R0113].
+
+**Pay, hours and what is left**
+
+The legal minimum is about Tk 2 lakh a month in 2026 [C0080]. Overtime makes the difference: a plastics worker who does 1.5 to 2 hours of it a day, five days a week, says people get Tk 2.5 to 3 lakh [YT0001, YT0003]. Each sum below counts KRW 489,000 (Tk 45,000) for food and living [YT0007], and 6% for tax and insurance, which is our guess.
+
+- *Better than average:* two hours of overtime a day and a free room. Pay is KRW 2,830,000 [C0080], and about Tk 2 lakh is left. That counts KRW 673,000 of overtime; a 2024 survey's average was 425,000 [C0130].
+- *Goes badly:* no overtime, and 15% taken for the room, the most allowed for housing alone [C0078]. Pay is KRW 2,157,000 [C0080], and about Tk 1.12 lakh is left. The Tk 1.87 lakh then takes nearly two months to save.
+
+**What decides whether it goes well**
+
+Two things matter most, and you control neither: whether an employer picks you, and whether that firm has overtime and a free room. The first rests on official numbers, the second on a few workers and the pay rules. What you can do is keep earning while you wait, and get used to heavy work before you go.
+
+**Before you pay anyone**
+
+- *"I can get you picked."* Nobody can (see Step 8: Wait for an employer, and how employers choose).
+- *"Your job has come. Pay or lose it."* A protester said people were phoned and told to pay Tk 10 lakh, without proof [YT0042]. Check your own status on eps.go.kr [R0101]. BOESL takes only bank pay orders, never cash [R0110].
+- *"Go on a visit visa, and we will make papers there."* You can't change to a work visa that way (see Visit to work: not allowed).
+- *"Study, work and send money home."* Students who keep the rules earn Tk 1 to 1.5 lakh a month before costs, one said in 2026 [YT0053]. Finding a job can take a year [YT0027] (see Part-time work).
+
+**If you are already there**
+
+- **Don't take a Sunday job elsewhere,** even if your boss suggests it, as one did to two factory workers [YT0044]. It can end your visa (see Working for another employer).
+- **Don't just stop going to work.** After 5 days away without permission your employer must report you [E0160, E0130]. You can lose your papers and face removal, up to 3 years in prison or a KRW 30 million fine [C0066]. If you are in danger, get to a safe place first. Then call 1577-0071 [E0100]. Unpaid wages or unfair treatment can be legal reasons to move [E0068] (see How many changes, and for what reasons).
+- **Not paid, or hurt?** See If you aren't paid and If you are injured at work.
+- **Save for going home.** Some overstay because they saved too little [YT0024].
+
+> **Need to know**
+> - What does a Korean course for the test cost in 2026?
+> - What do people bring home after four years and ten months?
 
 ## Visas not open to Bangladeshis
 
@@ -260,6 +316,7 @@ The route has five filters, and each one drops people: a Korean language test (t
 - **EPS-TOPIK registration:** Tk 4,000 (HRD Korea's US$28 test fee, about Tk 3,500, which covers the Korean test and the skills test, plus BOESL's Tk 500 online registration fee) and a Tk 46 bKash charge, paid through the bKash app; it is not refunded [R0068]. HRD Korea in turn pays the sending agency US$8 per candidate for test logistics [KB0002].
 - **BOESL's charges after you are selected:** BOESL's cost table for South Korea EPS lists a service charge of Tk 22,560, VAT Tk 3,384, welfare fee Tk 3,500, pre-exit processing and training (PEPT) fee Tk 2,000, insurance Tk 490, smart card Tk 250, immigration clearance Tk 800, endorsement or visa processing fee Tk 5,400 and data entry Tk 200: Tk 38,584 in all, though the table's total column says US$240 [R0188]. In 2022 a BOESL deputy general manager put the total at Tk 33,524 [R0189].
 - **BMET's fees within that, from 1 October 2026:** the Wage Earners' Welfare Board welfare fee is Tk 5,500, up from Tk 3,500 [R0038]; the migrant worker insurance premium has been Tk 1,000 since 12 March 2023 [R0035]; BMET's charter sets the immigration clearance fee at Tk 250 per worker, and source income tax on group visas at Tk 800 for unskilled and Tk 1,200 for skilled workers [R0039].
+- **Refundable deposit to BOESL:** Tk 1 lakh in 2024, held so that you keep your contract and come home on time [C0025, C0031].
 - **Air tickets both ways:** paid by the worker [R0189].
 - **In Korea, return cost insurance:** KRW 500,000 for Bangladeshis, paid within 3 months of arrival, and paid back to you when you leave (Step 12, item 4) [R0174, E0090, R0175].
 - **In Korea, casualty insurance:** a one-off KRW 15,600 for the contract period (Step 12, item 4) [E0095].
@@ -274,7 +331,7 @@ The route has five filters, and each one drops people: a Korean language test (t
 - **Employment training in Korea:** KRW 234,000 for manufacturing and services, 260,000 for farming and livestock, 258,000 for fishing and 280,000 for construction [R0165].
 - **Departure guarantee insurance:** 8.3% of your monthly ordinary wage every month, which becomes your severance pay (Step 12, item 4) [R0225, R0172].
 - **Wage guarantee insurance:** KRW 16,000 a year per worker, which pays you if wages go unpaid [R0226, R0173].
-- **Korean social insurance:** employment insurance, industrial accident insurance, health insurance and the national pension [R0187].
+- **Korean social insurance:** employment insurance, industrial accident insurance and health insurance [R0187]. The national pension normally leaves Bangladeshis out [YT0052].
 
 #### How to pay BOESL
 
@@ -558,6 +615,8 @@ Foreign fishers enter Korea by boat size: boats under 20 tonnes, fish farms and 
 
 **Fake EPS jobs and "Korea visa" sales.** In June 2026 BOESL warned that people were using its name in social-media adverts to cheat people with jobs in South Korea, Russia, Jordan, Malaysia and other countries [R0111]. BOESL posts jobs only on www.boesl.gov.bd and facebook.com/boesl.gov.bd and takes applications only on brms.boesl.gov.bd (and eps.boesl.gov.bd for the test) [R0112, R0075]. Selling or buying a visa inside Bangladesh, or getting one by illegal means, is a crime under Bangladesh's 2013 Act: 2 to 7 years' rigorous imprisonment and a fine of at least Tk 3 lakh [R0023, R0024]. **Spot it:** BOESL has no agent or sub-agent, takes no cash, and charges nothing beyond the test fee until you are selected and medically fit [R0110].
 
+**Private "farm visas".** Agencies, brokers and training centres offer farm work in Korea for money. **Spot it:** Korea gave Bangladeshis no EPS visa for farm work in 2025, and in December 2023 the Korean Embassy said that the farm visa certificates agencies sold were fake [YT0056, V0072]. Seasonal farm jobs come only through the government, for named districts (see E-8 seasonal agricultural work) [C0125]. Before you pay, ask BOESL on 01765411653, 9 am to 4 pm [R0113].
+
 **Paying to be "picked" by an employer.** **Spot it:** the employer alone chooses, from 3 candidates the system shows it, and no one can intervene (Step 8) [R0100, R0063]. A BOESL official said in 2025 that the whole process is controlled by Korea [R0230].
 
 **EPS-TOPIK proxy test-takers.** In 2025 a proxy-exam company on Telegram offered to sit the EPS-TOPIK for a foreigner and forge ID for KRW 2.2 million, with a KRW 500,000 deposit in mobile gift vouchers or Tether, saying it works in all EPS countries including Bangladesh [R0196, R0195]. Such firms advertised in 2025 that they bribe local exam supervisors; HRD Korea says it appoints local examiners fairly [R0197]. **Spot it:** proxy test-taking is listed cheating, and the person who orders it is caught too: in 2020, 51 of 52 Nepalese who ordered proxy tests were deported from Korea [R0140, R0198].
@@ -659,7 +718,7 @@ The minimum wage for 2026 is KRW 10,320 an hour, KRW 290 (2.9%) more than in 202
 - **National Health Insurance (NHI):** as an E-9 worker with alien registration, you are automatically a workplace subscriber [E0058, E0035]. The employer must report you to the National Health Insurance Service within 14 days of employment [E0034]. You and the employer each pay half of the premium, deducted from your wage [E0036].
 - **Industrial accident insurance:** mandatory; you get the same compensation as a Korean for a work injury, illness, disability or death [E0007].
 - **Employment insurance:** mandatory for the job-stability and training parts; the unemployment-benefit part is voluntary for E-9 workers [E0042].
-- **National Pension:** applies only if your home country covers Korean nationals the same way [E0041]. Nationals of countries whose pension schemes do not cover Koreans are excluded [E0041]. If you are enrolled, as an E-9 worker you can claim your contributions back as a lump sum when you leave, whatever your nationality [C0136].
+- **National Pension:** normally not for you. Nationals of countries whose pension schemes do not cover Koreans are excluded, and Korea's National Pension Service listed Bangladesh as excluded on 1 February 2025 [E0041, YT0052]. If your payslip shows 국민연금 (national pension), ask NPS why, and about a refund (see Before you leave Korea).
 
 **The four EPS insurances.** On top of these, the EPS law requires departure guarantee, wage guarantee, return cost and casualty insurance just for foreign workers; what each costs, who pays and what it covers are under Step 12: Arrival, employment training and the four insurances [KC0018].
 
@@ -833,6 +892,10 @@ You can change at most 3 times in the first 3 years and 2 times in the 1 year 10
 
 You may choose to move from the capital region to a non-capital region, and if you get no referral within a month of applying you can be referred to another non-capital region [E0073].
 
+**A change being discussed.** In July 2026 the labour ministry was reported to favour cutting the limit from three years to 18 months, keeping the region and sector limits, but ministries had not agreed [YT0046, YT0047]. Until a change is announced, the rules above apply.
+
+**How often people move.** A Korea Labor Institute researcher said in April 2026 that 41.6% of foreign workers of all nationalities had changed workplace at least once between 2015 and 2025, and that 84.2% of the reasons were a contract ending or being ended [YT0048].
+
 #### The deadlines
 
 - **1 month to apply:** apply to the job centre within 1 month of the day your contract ends [E0076].
@@ -852,7 +915,7 @@ You may choose to move from the capital region to a non-capital region, and if y
 
 #### Leaving at the end of the job
 
-The departure notice, the severance and insurance claims, the pension refund and your final wages are set out in order (see Before you leave Korea) [E0094, E0111].
+The departure notice, the severance and insurance claims and your final wages are set out in order (see Before you leave Korea) [E0094, E0111].
 
 #### End-of-job tricks
 
@@ -1910,7 +1973,7 @@ In Korea, every EPS worker also holds return cost and casualty insurance of his 
 2. **Check your severance.** Log in to eps.go.kr or the EPS app and use "EPS severance simulation", choosing your workplace size ("4 or fewer" or "5 or more"), to see your expected departure guarantee payout and any severance difference [E0201]. Samsung Fire & Marine (02-2261-8400) must tell you each year how much has been paid in, and will confirm the amount by phone or in writing if you ask [E0165, E0166, B0218, B0225].
 3. **Claim the Departure Guarantee Insurance (출국만기보험), your severance.** If you worked 1 year or more at the same workplace, send Samsung Fire the claim form with the departure confirmation, a copy of a bankbook in your own name and a copy of your passport or ARC; under 1 year, it goes to the employer [B0220, E0085, B0222]. It must pay within 14 days of departure, or within 14 days of your claim if you claim after leaving [E0138, KC0005]. If it is less than the retirement pay owed under the Retirement Benefit Act, the employer must pay you the difference, and in a dispute the labour office calculates the amount [E0016, E0106]. The right to it cannot be sold or pledged [B0226].
 4. **Claim the Return Cost Insurance.** Send the claim form with the confirmation, a copy of your own bankbook, a copy of your passport or ARC and the designated-foreign-exchange-bank certificate (거래외국환지정 확인서) from your bank to Samsung Fire & Marine; EPS says it is paid into your own account before your departure date [B0228, E0093, KF0004]. You get your premium back (under 1 year), 101.5% after 1 year, 102% after 2, 103.5% after 3 and 106% after 4 years [B0230]. You cannot claim through an agent while you are in Korea [B0228]. A worker who had left the workplace, and then leaves voluntarily or is deported, can still claim it [E0167].
-5. **Claim your national pension lump-sum refund.** Whatever their nationality, E-9 workers get the refund of their contributions for every insured period on an E-9 visa, with interest at the 3-year deposit rate [B0170, B0171]. Within 1 month before departure, take your passport, ARC, flight ticket and bankbook copy to any National Pension Service (NPS) office; you get a Certificate of Application Acceptance [B0177].
+5. **Don't expect a national pension refund.** Korea's National Pension Service (NPS) lists Bangladeshis as excluded from its scheme, so normally you pay nothing in and get nothing back [YT0052]. Look at your payslips. Only if they show 국민연금 (national pension) ask NPS about a refund: an E-9 worker who was enrolled gets back what was paid in, with interest [B0170, B0171]. To claim, within 1 month before departure, take your passport, ARC, flight ticket and bankbook copy to any NPS office; you get a Certificate of Application Acceptance [B0177].
    - **Cash at Incheon airport:** choose "Airport Payment"; your employer must report your loss of coverage to NPS by the day before you fly [B0175]. On a weekday flight (10:30-24:00 from Terminal 1, 11:00-24:00 from Terminal 2), go to the NPS Incheon Airport Center, Terminal 1, 1st floor between Exits 1 and 2 (9 am-6 pm), even if you fly from Terminal 2; then to the Woori Bank exchange before immigration; then collect the cash in foreign currency (not won) at the Woori Bank booth after immigration, near Gate 11 (T1) or Gate 250 (T2) [B0176, B0178, B0181, B0179, B0180]. Give a bank account as a backup [B0182].
    - **From Bangladesh:** send an agent to an NPS office or post the application, passport and bank proof; documents made in Bangladesh must be attested by a consulate (private ones also notarised) and translated into Korean [B0172, B0173, B0174]. The refund must be claimed within 5 years [B0183].
 6. **Collect your final wages.** All wages and money owed must be paid within 14 days of leaving, unless you both agree in writing to a later date; if the employer holds them back, file a petition before your flight (see If you aren't paid) [E0111, E0141, E0018].
@@ -1920,7 +1983,8 @@ Workers who forget to collect this money lose a lot: in 2022 the EPS Center in D
 
 > **Need to know**
 > - How does a returnee in Bangladesh claim Departure Guarantee or Return Cost money he left behind in Korea, and does the EPS Center in Dhaka still help?
-> - How much is BOESL's refundable security deposit for EPS workers, and how does a returnee get it back [B0243]?
+> - How much is BOESL's refundable security deposit in 2026, when does a worker lose it, and how does a returnee get it back [B0243]?
+> - Are any Bangladeshi E-9 workers enrolled in the national pension, although NPS lists them as excluded?
 > - Is the Return Cost Insurance paid before departure, as EPS says, or only after the insurer confirms with immigration that the worker has left, as the Enforcement Decree says [KF0004, E0168]?
 
 ### At the airport in Bangladesh

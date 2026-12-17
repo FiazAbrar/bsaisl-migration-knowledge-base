@@ -4,9 +4,10 @@ These are the questions the Oman migration guide can't yet answer, grouped by th
 
 ## Background
 
+- Under what permission were 376 builders cleared in November 2025, and masons, helpers and plumbers in December 2026, while the stop stands?
 - Has ROP or the Ministry of Labour (MoL) published the suspension, or the June 2024 exemptions, as a formal notice anyone can check?
 - Which Bangladeshi agencies hold BMET permission for the 2026 farm-worker visas, and what are workers being charged for them?
-- Will the 5,000 fishermen be recruited through BOESL, private agencies or Omani associations, and when?
+- Who is recruiting the fishermen: BOESL, private agencies or Omani associations?
 - Can a Bangladeshi already in Oman still change employer or renew his residence card under the suspension?
 - Was the regularisation the adviser praised in January 2026 a separate scheme for Bangladeshis, or the 2025 grace period, and how many Bangladeshis used it?
 - Has the Bangladesh-Oman labour MoU been signed?
@@ -16,6 +17,8 @@ These are the questions the Oman migration guide can't yet answer, grouped by th
 - Has any Omani sponsor or Bangladeshi broker been prosecuted for selling Oman visas since 2023?
 - What do the 2026 farm-worker contracts pay, and do they include food and housing?
 - How many Bangladeshi workers' bodies came home from Oman in 2024-2026?
+- Do the new fishermen get a fixed wage or a share of the catch?
+- How much do sponsors take each month on a "free visa"?
 
 ## Visas not open to Bangladeshis
 
@@ -24,9 +27,8 @@ These are the questions the Oman migration guide can't yet answer, grouped by th
 
 ## Work visa: company worker
 
-- Is any ordinary work visa for Bangladeshis (outside the exempt professions and the farm-worker quota) being issued in November 2026?
-- What were the 451 workers BMET cleared for Oman in November 2025, and the 219 in October 2026: farm workers, exempt professions, or something else?
-- Was the 5,000-fisheries-worker quota announced in September 2026 approved, and through which agencies?
+- Under what permission, and through which agencies, did BMET clear the 376 builders and 30 masons of November 2025 and the 156 farm labourers of October 2026?
+- Has Oman formally approved the 5,000 fisheries workers announced in September 2026, and which agencies recruit them?
 - Does the Labour Law's ban on taking "any amounts" from workers stop the employer itself, not only a recruiter, from recovering the MoL, ROP and medical fees from the worker?
 - Is the 2017 cap of Tk 1,00,780 for Oman still in force, or has a later order replaced it?
 - In 2026, what does an Oman farm-worker visa under the 5,000 quota sell for in Bangladesh, and what does the Omani farm owner charge for it?

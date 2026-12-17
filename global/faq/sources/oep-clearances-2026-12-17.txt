@@ -1,0 +1,56 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR WORK, BY JOB AND COUNTRY, 1 JANUARY TO 16 DECEMBER 2026
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026.
+
+How these were worked out: the report gives the number cleared for each month, country and job name, for men and women.
+We saved it whole and put its job names into plain groups by hand (about 1,650 names), then added up each group. A second
+reader grouped 150 of the names again and agreed on 127, which cover 98% of the people in that sample. The script is
+global/jobs/count_clearances.py. December is counted to the 16th.
+
+What they can't show: a clearance is permission to leave. It doesn't show that the person flew, what work they found, what
+they earned, or how many places are left. The job names are the labels on the government's form, so the real work may
+differ, and some names don't say the work at all. People who left without clearance are missing; someone who went twice is
+counted twice. Because the groups are ours, the totals by job are approximate. The totals by country are not affected.
+
+TOTALS
+All countries and jobs, 1 January to 16 December 2026: 707,397 people, 63,090 of them recorded as women.
+All countries and jobs, January to November: 675,052 in 2026; 1,012,969 in 2025.
+By country, 1 January to 16 December 2026: Saudi Arabia 375,161; Singapore 74,626; Qatar 57,052; Maldives 39,398; Kuwait 34,619; United Arab Emirates (UAE) 23,124; Jordan 15,402; Italy 9,696.
+
+BY KIND OF WORK, 1 JANUARY TO 16 DECEMBER 2026 (the countries with the most people)
+No trade, or any job: 491,532 in all. Saudi Arabia 316,849; Singapore 54,968; Maldives 19,121; Jordan 11,925; Kuwait 10,294; United Arab Emirates (UAE) 10,157; Italy 8,906; Qatar 8,739.
+House work: 72,946 in all. Saudi Arabia 64,106; Kuwait 4,295; Qatar 2,213; Jordan 1,316; Hong Kong 309; Maldives 182; Cyprus 119; United Arab Emirates (UAE) 105.
+Driving: 48,371 in all. Kuwait 19,600; Qatar 14,378; Saudi Arabia 10,080; United Arab Emirates (UAE) 2,591; Singapore 868; Maldives 520; Fiji 238; Seychelles 24.
+Farming, gardening and animals: 26,900 in all. Saudi Arabia 16,637; Portugal 1,325; Kuwait 1,272; Maldives 1,242; Qatar 915; Cambodia 830; Oman 583; Singapore 482.
+Fishing and ships' crew: 1,604 in all. Oman 398; Qatar 353; Singapore 330; Saudi Arabia 282; Maldives 164; South Korea 37; Kuwait 26; Fiji 3.
+Masonry, tiling and plaster: 9,979 in all. Maldives 2,004; United Arab Emirates (UAE) 1,764; Singapore 1,078; Qatar 1,027; Fiji 979; Saudi Arabia 820; Mauritius 526; Seychelles 382.
+Sewing and tailoring: 7,581 in all. Jordan 3,137; Saudi Arabia 1,301; Russian Federation 960; Maldives 528; Vietnam 273; Mauritius 192; Kuwait 178; Qatar 155.
+Cooking and baking: 7,446 in all. Qatar 1,901; Saudi Arabia 1,867; Kuwait 1,632; Maldives 943; Mauritius 272; Singapore 159; Japan 83; Fiji 62.
+Welding: 4,349 in all. Singapore 1,896; Maldives 419; Qatar 408; Vietnam 271; Fiji 214; South Korea 176; Saudi Arabia 148; Slovenia 100.
+Electrical work: 3,347 in all. Singapore 921; Qatar 734; United Arab Emirates (UAE) 609; Maldives 291; Saudi Arabia 283; Fiji 95; South Korea 84; Kuwait 81.
+Plumbing and pipes: 2,823 in all. Singapore 938; Maldives 514; Cambodia 335; Qatar 256; Saudi Arabia 209; United Arab Emirates (UAE) 157; Russian Federation 93; Malaysia 88.
+Barbering and hairdressing: 1,896 in all. Saudi Arabia 1,166; Maldives 293; Qatar 264; Cyprus 75; Kuwait 50; Brunei 16; Mauritius 8; Jordan 5.
+Vehicle repair: 1,684 in all. Saudi Arabia 357; Qatar 264; Maldives 244; Singapore 241; Fiji 232; North Macedonia (formerly Macedonia) 46; Japan 44; Seychelles 40.
+AC and cooling: 909 in all. Qatar 244; United Arab Emirates (UAE) 237; Singapore 170; Saudi Arabia 67; Maldives 52; Fiji 43; Mauritius 42; Brunei 18.
+Phone, electronics and telecom repair: 374 in all. Saudi Arabia 169; Maldives 108; Qatar 29; Jordan 14; Kuwait 7; Seychelles 7; Singapore 7; Mauritius 6.
+Caring for old, sick or young people: 530 in all. Saudi Arabia 195; Maldives 109; Japan 98; Qatar 93; Kuwait 9; Italy 7; United Arab Emirates (UAE) 6; Mauritius 4.
+"No trade, or any job" adds these of our groups: Label does not say the work; Loading and unloading; Cleaning; Warehouse, packing and shelves; Building labour; Factory work; Kitchen help (not cook); House work (cleaning, cooking, children). So house work is counted there and on its own line.
+
+SINGLE COUNTS
+Women cleared for house work in Saudi Arabia, 1 January to 16 December 2026: 38,812.
+No trade in Jordan, 1 January to 16 December 2026: 11,925 people, 11,111 of them recorded as women.
+Job name "Loading Unloading Labour" in Saudi Arabia, 1 January to 16 December 2026: 105,652.
+Job names "Packaging Worker", "Warehouse Worker" and "Product sorter" in Saudi Arabia, 1 January to 16 December 2026: 26,746; 26,435; 1,676.
+Cleaning in Saudi Arabia, 1 January to 16 December 2026: 46,700 in all, 3,550 of them recorded as women. Offices and buildings 19,488; streets 8,625; water tanks 4,937; gardens 3,715; hospitals 2,191, 911 of them recorded as women.
+Job names "Factory Worker" and "Machine Operator" in Jordan, 1 January to 16 December 2026: 10,270.
+Maldives, 1 January to 16 December 2026, job name that does not say the work (such as "Labour" or "General Labour"): 13,929. Hotel and waiting work 3,135; carpentry 2,644; masonry and tiling 2,004; cleaning 1,909; shops 1,730; building labour 1,692.
+Job name "Domestic Worker" in Kuwait, November 2026: 463.
+
+BY MONTH (2026-12 is 1 to 16 December)
+Job names "Packaging Worker", "Warehouse Worker" and "Product sorter" together in Saudi Arabia: 2025-12 29,284; 2026-01 24,549; 2026-02 16,160; 2026-03 3,085; 2026-04 2,717; 2026-05 2,458; 2026-06 1,743; 2026-07 1,581; 2026-08 793; 2026-09 709; 2026-10 345; 2026-11 530; 2026-12 187.
+Cleaning in Saudi Arabia: 2026-01 6,745; 2026-02 3,783; 2026-03 3,321; 2026-04 3,510; 2026-05 3,877; 2026-06 3,543; 2026-07 4,661; 2026-08 3,729; 2026-09 4,667; 2026-10 2,563; 2026-11 4,254; 2026-12 2,047.
+Driving in Kuwait: 2026-01 967; 2026-02 599; 2026-03 520; 2026-04 545; 2026-05 631; 2026-06 1,229; 2026-07 2,125; 2026-08 2,126; 2026-09 3,024; 2026-10 2,717; 2026-11 3,320; 2026-12 1,797.
+Driving in Qatar: 2026-01 1,181; 2026-02 714; 2026-03 765; 2026-04 307; 2026-05 1,962; 2026-06 1,340; 2026-07 2,054; 2026-08 1,897; 2026-09 1,849; 2026-10 923; 2026-11 951; 2026-12 435.
+United Arab Emirates, all jobs: 2026-01 1,446; 2026-02 1,267; 2026-03 904; 2026-04 1,401; 2026-05 2,103; 2026-06 2,219; 2026-07 4,021; 2026-08 4,227; 2026-09 4,442; 2026-10 951; 2026-11 120; 2026-12 23.
+Oman, all jobs: 2026-01 12; 2026-02 4; 2026-03 1; 2026-04 0; 2026-05 16; 2026-06 3; 2026-07 49; 2026-08 96; 2026-09 27; 2026-10 219; 2026-11 441; 2026-12 564.
+Malaysia, all jobs: 2026-01 135; 2026-02 67; 2026-03 172; 2026-04 158; 2026-05 191; 2026-06 66; 2026-07 212; 2026-08 164; 2026-09 305; 2026-10 65; 2026-11 528; 2026-12 1,648.

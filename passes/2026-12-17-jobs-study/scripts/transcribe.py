@@ -10,7 +10,7 @@ Stops before a video that could pass LIMIT_USD. Only Abrar raises the limit.
 import base64, csv, datetime, fcntl, glob, json, os, re, subprocess, sys, tempfile, threading, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-LIMIT_USD = 5.00  # raised by Abrar, 17 Dec 2026
+LIMIT_USD = 10.00  # raised by Abrar, 17 Dec 2026
 PER_MINUTE = 0.004          # what we assume before knowing: nearly three times the 0.00144 measured
 MODEL = "google/gemini-3.5-flash-lite"
 CHUNK = 600                 # seconds: longer pieces made the model loop
@@ -42,8 +42,28 @@ def log(video, minutes, usd, note=""):
         w.writerow([datetime.datetime.now().isoformat(timespec="seconds"), video, round(minutes, 2), round(usd, 6), note])
 
 
+SLOTS = 5                  # videos fetched from YouTube at once on this computer, over every copy of this script
+
+
 def run(*cmd):
-    return subprocess.run(cmd, capture_output=True, text=True)
+    if cmd[0] != "yt-dlp":
+        return subprocess.run(cmd, capture_output=True, text=True)
+    folder = os.path.join(tempfile.gettempdir(), "youtube-slots")
+    os.makedirs(folder, exist_ok=True)
+    while True:
+        for n in range(SLOTS):
+            f = open(os.path.join(folder, str(n)), "w")
+            try:
+                fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except OSError:
+                f.close()
+                continue
+            try:
+                return subprocess.run(cmd, capture_output=True, text=True)
+            finally:
+                time.sleep(1)
+                f.close()
+        time.sleep(1)
 
 
 def ask(path):
@@ -100,6 +120,7 @@ def numbers(text):
 
 def one(road, video):
     folder = os.path.join(PASS, "roads", road, "transcripts")
+    os.makedirs(folder, exist_ok=True)
     target = os.path.join(folder, f"{video}.md")
     if os.path.exists(target):
         print(f"{video}: already done")

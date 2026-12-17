@@ -174,3 +174,49 @@ fj-immigration-fees-wb,https://www.immigration.gov.fj/wp-content/uploads/2025/08
 bd-mission-paris-travel-permit,https://paris.mofa.gov.bd/pages/static-pages/6a7ae4c7ee403ad10610bdfe,2026-11-24,200,text/html; charset=utf-8,curl,bd-mission-paris-travel-permit.html;bd-mission-paris-travel-permit.md
 pt-vfs-d6-checklist,https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/CHECKLIST_FOR_D6.pdf,2026-11-24,200,application/pdf,curl,pt-vfs-d6-checklist.pdf;pt-vfs-d6-checklist.txt
 pt-andersen-lei-61-2025,https://pt.andersen.com/wp-content/uploads/2025/10/Andersen-Legal-Alert_Alteracao-a-Lei-de-Estrangeiros-2.pdf,2026-11-24,200,application/pdf,curl,pt-andersen-lei-61-2025.pdf;pt-andersen-lei-61-2025.txt
+pt-vfs-india-home-FAILED,https://visa.vfsglobal.com/one-pager/portugal/india/english/index.html,2026-12-17,403,application/json,curl,
+pt-vfs-d1-checklist,https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/checklist-for-d1.pdf,2026-12-17,200,application/pdf,curl,pt-vfs-d1-checklist.pdf;pt-vfs-d1-checklist.txt
+pt-vfs-d1-residence,https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/d-one-residence-visa.pdf,2026-12-17,200,application/pdf,curl,pt-vfs-d1-residence.pdf;pt-vfs-d1-residence.txt
+pt-gov-minimum-wage-2026,https://portugal.gov.pt/gc25/comunicacao/noticias/governo-aumenta-salario-minimo-para-920-euros-em-2026,2026-12-17,200,text/html; charset=utf-8,curl,pt-gov-minimum-wage-2026.html;pt-gov-minimum-wage-2026.md
+pt-eco-minimum-wage-2027,https://eco.sapo.pt/2026/10/08/governo-vai-aumentar-salario-minimo-nacional-para-970-euros-em-2027/,2026-12-17,200,text/html; charset=UTF-8,curl,pt-eco-minimum-wage-2027.html;pt-eco-minimum-wage-2027.md
+pt-ml-nationality-2026,https://www.mlgts.pt/xms/files/site_2018/Newsletters/2026/New_Nationality_Law_-_Legal_Alert_ML_-EN-.pdf,2026-12-17,200,application/pdf,curl,pt-ml-nationality-2026.pdf;pt-ml-nationality-2026.txt
+pt-embassy-delhi-work-appointments-FAILED,https://novadeli.embaixadaportugal.mne.gov.pt/pt/a-embaixada/noticias/pedidos-de-agendamento-de-vistos-de-trabalho-para-empresas-portuguesas,2026-12-17,000,,curl,
+pt-aima-art88-FAILED,https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-subordinada-com-visto-de-residencia-art-88-o-n-o-1,2026-12-17,404,text/html; charset=UTF-8,curl,
+pt-mne-visa-types-FAILED,https://vistos.mne.gov.pt/en/national-visas/general-information/type-of-visa,2026-12-17,000,,curl,
+pt-bdnews24-2026-12-14,https://bdnews24.com/diaspora/af38yvjzqt,2026-12-17,200,text/html; charset=utf-8,curl,pt-bdnews24-2026-12-14.html;pt-bdnews24-2026-12-14.md
+pt-postal-bangladesh-extortion,https://postal.pt/nacional/imigrantes-do-bangladesh-denunciam-extorsao-para-obter-vistos-para-portugal/,2026-12-17,200,text/html; charset=UTF-8,curl,pt-postal-bangladesh-extortion.html;pt-postal-bangladesh-extortion.md
+pt-aima-fees,https://aima.gov.pt/documents/tabela-de-taxas-e-demais-encargos-a-cobrar-pelos-procedimentos-administrativos.pdf,2026-12-17,200,application/pdf,curl,pt-aima-fees.pdf;pt-aima-fees.txt
+pt-diplomat-2024-10-FAILED,https://thediplomat.com/2024/10/portugals-immigration-overhaul-hits-south-asian-workers-hard/,2026-12-17,403,text/html; charset=UTF-8,curl,
+yt-6xF8xTL1QDc,https://www.youtube.com/watch?v=6xF8xTL1QDc,2026-12-17,200,,manual,yt-6xF8xTL1QDc.md
+yt-DWeR7h4RvBM,https://www.youtube.com/watch?v=DWeR7h4RvBM,2026-12-17,200,,manual,yt-DWeR7h4RvBM.md
+yt-KzqL1V6rqE4,https://www.youtube.com/watch?v=KzqL1V6rqE4,2026-12-17,200,,manual,yt-KzqL1V6rqE4.md
+yt-Nc-f1pRNtZ0,https://www.youtube.com/watch?v=Nc-f1pRNtZ0,2026-12-17,200,,manual,yt-Nc-f1pRNtZ0.md
+yt-ZC6in1cAADY,https://www.youtube.com/watch?v=ZC6in1cAADY,2026-12-17,200,,manual,yt-ZC6in1cAADY.md
+yt-d0dRvktaWmM,https://www.youtube.com/watch?v=d0dRvktaWmM,2026-12-17,200,,manual,yt-d0dRvktaWmM.md
+yt-l4xKV2KfraQ,https://www.youtube.com/watch?v=l4xKV2KfraQ,2026-12-17,200,,manual,yt-l4xKV2KfraQ.md
+yt-n1l6sc6pLEE,https://www.youtube.com/watch?v=n1l6sc6pLEE,2026-12-17,200,,manual,yt-n1l6sc6pLEE.md
+yt-o36MzMdG4w8,https://www.youtube.com/watch?v=o36MzMdG4w8,2026-12-17,200,,manual,yt-o36MzMdG4w8.md
+yt-uLurVJPUqcw,https://www.youtube.com/watch?v=uLurVJPUqcw,2026-12-17,200,,manual,yt-uLurVJPUqcw.md
+yt-vKLX8aqwK3Q,https://www.youtube.com/watch?v=vKLX8aqwK3Q,2026-12-17,200,,manual,yt-vKLX8aqwK3Q.md
+yt-LVnnODFTWFU,https://www.youtube.com/watch?v=LVnnODFTWFU,2026-12-17,200,,manual,yt-LVnnODFTWFU.md
+yt-SeL4XoUVI_c,https://www.youtube.com/watch?v=SeL4XoUVI_c,2026-12-17,200,,manual,yt-SeL4XoUVI_c.md
+yt-V8X6GV6uqLo,https://www.youtube.com/watch?v=V8X6GV6uqLo,2026-12-17,200,,manual,yt-V8X6GV6uqLo.md
+yt-VkG0DfsgyK4,https://www.youtube.com/watch?v=VkG0DfsgyK4,2026-12-17,200,,manual,yt-VkG0DfsgyK4.md
+yt-WIZspGH7D04,https://www.youtube.com/watch?v=WIZspGH7D04,2026-12-17,200,,manual,yt-WIZspGH7D04.md
+yt-b7Z8nXO6ZUg,https://www.youtube.com/watch?v=b7Z8nXO6ZUg,2026-12-17,200,,manual,yt-b7Z8nXO6ZUg.md
+yt-j4VKDCej4HU,https://www.youtube.com/watch?v=j4VKDCej4HU,2026-12-17,200,,manual,yt-j4VKDCej4HU.md
+yt-onIsg0qE4d8,https://www.youtube.com/watch?v=onIsg0qE4d8,2026-12-17,200,,manual,yt-onIsg0qE4d8.md
+oep-portugal-clearances-2026-12-17,https://www.oep.gov.bd/reports/country-clearance,2026-12-17,200,,manual,oep-portugal-clearances-2026-12-17.txt
+pt-aima-art-88-1,https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-exercicio-de-atividade-profissional-subordinada-com-visto-de-residencia-art-88-o-n-o-1,2026-12-17,200,text/html; charset=UTF-8,curl,pt-aima-art-88-1.html;pt-aima-art-88-1.md
+pt-dl-37a-2024,https://portugal2030.pt/wp-content/uploads/sites/3/2024/06/dl37a_2024.pdf,2026-12-17,200,application/pdf,curl,pt-dl-37a-2024.pdf;pt-dl-37a-2024.txt
+pt-lei-organica-1-2026,https://www.madeira.gov.pt//Portals/25/Documentos/Legislacao/Lei_Organica_1_2026.pdf,2026-12-17,200,application/pdf,curl,pt-lei-organica-1-2026.pdf;pt-lei-organica-1-2026.txt
+pt-vfs-india-home,https://www.vfsglobal.com/one-pager/portugal/india/english/index.html,2026-12-17,200,text/html,curl,pt-vfs-india-home.html;pt-vfs-india-home.md
+pt-act-foreign-worker-guide,https://www.cm-coimbra.pt/wp-content/uploads/2026/01/guia_trabalhadorestrangeiro_PT.pdf,2026-12-17,200,application/pdf,curl,pt-act-foreign-worker-guide.pdf;pt-act-foreign-worker-guide.txt
+pt-vfs-d1-checklist-new,https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/checklist-for-d1-new.pdf,2026-12-17,200,application/pdf,curl,pt-vfs-d1-checklist-new.pdf;pt-vfs-d1-checklist-new.txt
+pt-acm-phone-translation-2024,https://arquivo.pt/wayback/20240123230740mp_/https://www.acm.gov.pt/-/servico-de-traducao-telefonica,2026-12-17,200,text/html;charset=UTF-8,curl,pt-acm-phone-translation-2024.html;pt-acm-phone-translation-2024.md
+pt-gov-act-info-FAILED,https://www2.gov.pt/pt/servicos/pedir-informacoes-a-autoridade-para-as-condicoes-do-trabalho-act-,2026-12-17,502,text/html,curl,
+pt-gov-translation-FAILED,https://www2.gov.pt/pt/servicos/utilizar-o-servico-de-traducao-telefonica-para-migrantes,2026-12-17,502,text/html,curl,
+pt-gov-act-queixa-FAILED,https://www2.gov.pt/pt/servicos/fazer-uma-queixa-a-autoridade-para-as-condicoes-do-trabalho-act-,2026-12-17,502,text/html,curl,
+pt-vfs-e8-checklist,https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/checklist_for_e8_new.pdf,2026-12-17,200,application/pdf,curl,pt-vfs-e8-checklist.pdf;pt-vfs-e8-checklist.txt
+pt-gov-act-info-wb,https://www2.gov.pt/pt/servicos/pedir-informacoes-a-autoridade-para-as-condicoes-do-trabalho-act-,2026-12-17,200,text/html;charset=UTF-8,wayback:20250413092510,pt-gov-act-info-wb.html;pt-gov-act-info-wb.md
+pt-gov-act-queixa-wb,https://www2.gov.pt/pt/servicos/fazer-uma-queixa-a-autoridade-para-as-condicoes-do-trabalho-act-,2026-12-17,200,text/html;charset=UTF-8,wayback:20260424045452,pt-gov-act-queixa-wb.html;pt-gov-act-queixa-wb.md

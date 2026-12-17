@@ -2,7 +2,7 @@
 
 How to go to Oman from Bangladesh, visa by visa, step by step, for Bangladesh passport holders, as of November 2026. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed. "You'll need:" lists what to have before starting a procedure.
 
-RO is the Omani rial (1 rial is 1,000 baisa) [KA0003]; Tk is the Bangladeshi taka (1 lakh is Tk 100,000). The rial is pegged at RO 0.3845 to the US dollar, and Bangladesh Bank's rate on 19 October 2026 was Tk 123.65 to the dollar, so RO 1 is about Tk 322 [KA0002, KA0001]. Since 31 October 2023 Oman has issued no new visas to Bangladesh passport holders except in the exempt categories set out under Is it open now [R0024, R0021].
+RO is the Omani rial (1 rial is 1,000 baisa) [KA0003]; Tk is the Bangladeshi taka (1 lakh is Tk 100,000). The rial is pegged at RO 0.3845 to the US dollar, and Bangladesh Bank's rate on 19 October 2026 was Tk 123.65 to the dollar, so RO 1 is about Tk 322 [KA0002, KA0001]. Oman's stop on new visas, from 31 October 2023, has not been lifted [R0024]. The exempt categories, and the few farm, fishing and building workers cleared since, are under Is it open now [R0021, YT0001].
 
 ## Start here
 
@@ -10,7 +10,7 @@ If you have never been abroad, read this first. Every point is set out in full f
 
 ### Can you go now?
 
-For most people, no. Since 31 October 2023 Oman has issued no new ordinary work visas to Bangladeshis [C0030]. Only family, professional (doctors, engineers, nurses, teachers, accountants), investor, official and some visitor visas are open, and in 2026 a quota of 5,000 farm workers was approved for Omani farmers to hire [C0032, C0045]. In August 2026 the Bangladesh Embassy in Muscat said Oman had made no announcement on recruiting Bangladeshi workers and that "free visa" claims were rumours [C0069]. Don't pay anyone who says Oman is open.
+For most people, no. Oman's stop on new visas, from 31 October 2023, has not been lifted [C0030]. BMET, the government body that clears workers to leave, has still cleared some: 564 people from 1 to 16 December 2026, mostly in fishing, farm, sea and building jobs [YT0001, YT0003, YT0005]. Exempt from the stop are family, professional (doctors, engineers, nurses, teachers, accountants), investor, official and some visitor visas, and in 2026 a quota of 5,000 farm workers was reported approved for Omani farmers to hire [C0032, C0045]. In August 2026 the Bangladesh Embassy in Muscat said Oman had made no announcement on recruiting Bangladeshi workers and that "free visa" claims were rumours [C0069]. Don't pay anyone who says Oman is open.
 
 ### If your category is open: first steps
 
@@ -40,27 +40,28 @@ The government's maximum for a man going to Oman is Tk 1,00,780; workers have pa
 
 ### In one minute
 
-Oman has been Bangladesh's third-largest destination since 2004, but since 31 October 2023 it has issued no new ordinary work visas to Bangladeshis: Royal Oman Police (ROP), which issues Oman's visas, suspended all new visas for them "till further notice" [C0002, C0030]. BMET (the Bureau of Manpower, Employment and Training, the Bangladesh government body that registers and clears migrant workers) cleared 127,822 workers for Oman in 2023, then 357 in 2024, 671 in 2025 and 506 from 1 January to 8 November 2026 [C0019, C0021, C0020, C0022]. Since June 2024 only family, professional (doctors, engineers, nurses, teachers, accountants), investor, official and some visitor visas are open, and in August 2026 a quota of 5,000 Bangladeshi farm workers was reported approved for members of Oman's farmers' associations [C0032, C0045]. Oman's labour minister promised in January 2026 that work visas would reopen within two months; in August 2026 the Bangladesh Embassy in Muscat called posts about Oman's labour market opening or "free visas" rumours, and in September 2026 Bangladesh's state minister for foreign affairs said visas for Bangladeshis remained restricted [C0039, C0069, C0075]. When Oman was open, a job started as an Omani sponsor's Ministry of Labour authorisation to bring a foreign worker, and such authorisations were sold on as "free visas": workers paid Tk 2 to 3.5 lakh against a legal maximum of Tk 1,00,780 for a man, and some arrived to find no work [KA0004, C0101, C0094, C0050, C0105]. About 599,000 Bangladeshis still work in Oman, the largest foreign group, many on wages near RO 90 a month [C0081, C0090].
+Oman has been Bangladesh's third-largest destination since 2004, but on 31 October 2023 Royal Oman Police (ROP), which issues Oman's visas, suspended all new visas for Bangladeshis "till further notice", and the stop has not been lifted [C0002, C0030]. BMET (the Bureau of Manpower, Employment and Training, the Bangladesh government body that registers and clears migrant workers) cleared 127,822 workers for Oman in 2023, then 357 in 2024, 671 in 2025 and 1,432 from 1 January to 16 December 2026 [C0019, C0021, C0020, YT0060]. Some were ordinary workers: 376 cleared as builders in November 2025, and fishermen, farm labourers, sailors and building workers in late 2026 [YT0006, YT0001, YT0003, YT0005]. Since June 2024 the exempt categories have been family, professional (doctors, engineers, nurses, teachers, accountants), investor, official and some visitor visas, and in August 2026 a quota of 5,000 Bangladeshi farm workers was reported approved for members of Oman's farmers' associations [C0032, C0045]. Oman's labour minister promised in January 2026 that work visas would reopen within two months; in August 2026 the Bangladesh Embassy in Muscat called posts about Oman's labour market opening or "free visas" rumours, and in September 2026 Bangladesh's state minister for foreign affairs said visas for Bangladeshis remained restricted [C0039, C0069, C0075]. When Oman was open, a job started as an Omani sponsor's Ministry of Labour authorisation to bring a foreign worker, and such authorisations were sold on as "free visas": workers paid Tk 2 to 3.5 lakh against a legal maximum of Tk 1,00,780 for a man, and some arrived to find no work [KA0004, C0101, C0094, C0050, C0105]. About 599,000 Bangladeshis still work in Oman, the largest foreign group, many on wages near RO 90 a month [C0081, C0090].
 
 ### Is it open now, and who can go?
 
 #### Status
 
-*Status, 9 November 2026: closed to new ordinary work visas; a few categories and one farm-worker quota are open.* ROP suspended "the issuance of all types of new visas for Bangladeshi Citizens" from Tuesday 31 October 2023, and on the same day stopped all nationalities converting a tourist or visit visa into a work visa inside Oman [C0030, C0031]. In September 2026 Bangladesh's state minister for foreign affairs said visas for Bangladeshis to Oman remain restricted [C0075, C0047]. BMET cleared 506 workers for Oman from 1 January to 8 November 2026, Oman's 33rd place among destinations [C0022].
+*Status, 17 December 2026: the stop on new visas has not been lifted; a few categories are exempt, and some farm, fishing and building workers are being cleared.* ROP suspended "the issuance of all types of new visas for Bangladeshi Citizens" from Tuesday 31 October 2023, and on the same day stopped all nationalities converting a tourist or visit visa into a work visa inside Oman [C0030, C0031]. In September 2026 Bangladesh's state minister for foreign affairs said visas for Bangladeshis to Oman remain restricted [C0075, C0047]. BMET cleared 1,432 workers for Oman from 1 January to 16 December 2026, 441 of them in November and 564 from 1 to 16 December [YT0060, YT0002, YT0001]. Some were ordinary workers: the December group was mostly in fishing, farm, sea and building jobs [YT0003, YT0005], and 376 people had been cleared as builders in November 2025 [YT0006]. A clearance shows BMET's approval. It does not show what Oman issued or who flew.
 
 > **Need to know**
+> - Under what permission were 376 builders cleared in November 2025, and masons, helpers and plumbers in December 2026, while the stop stands?
 > - Has ROP or the Ministry of Labour (MoL) published the suspension, or the June 2024 exemptions, as a formal notice anyone can check?
 
 #### What is open, and for whom
 
 - **Exempt categories (since June 2024).** Oman's embassy in Dhaka exempted family visas, visit visas for Bangladeshis living in another GCC (Gulf Cooperation Council) country, physicians, engineers, nurses, teachers, accountants, investors, all official visas and high-income tourists [C0032, C0035]. The embassy takes these applications in Dhaka with attested papers and coordinates with ROP; it said processing takes one to four weeks [C0033]. Bangladesh's foreign ministry counted 10 visa types freed, tourist visas among them [PO0013]; Bangladesh's state minister for expatriates' welfare, Shafiqur Rahman Chowdhury, described it in July 2024 as Oman's labour market opening in 12 sectors for skilled workers only [PO0002]. In June 2024 his ministry said unskilled workers could follow once skilled workers were going, and in July he said a proposal to take unskilled workers would go to the working committee and that setting aside one Technical Training Centre (TTC, BMET's government training school) to train workers for Oman's demand had been discussed [PO0012, PO0016]. Bangladesh's ambassador to Oman said in June 2026 that visas were open in 13 categories [C0073, C0072]. The steps are under the visas that own them.
-- **Still closed.** New visas for general workers in construction, agriculture and services stayed closed through July 2026 [C0072], and in September 2026 airport immigration officers described Oman as suspending general worker visas and the recruitment of women domestic workers [C0121]. Bangladeshi business owners in Oman said in July 2026 that the hiring ban had left restaurants, supermarkets, salons, farms and transport short of staff [C0074].
-- **Farm workers, 2026 quota.** On 6 August 2026 the Omani Agricultural Association's Al Dhahirah branch opened applications (9 to 20 August, at its office in Al Murtafa'a, Ibri) for registered farmers to recruit Bangladeshi farm workers, under MoL and ROP approvals [C0043]. A Sanad (government-services) office owner said 5,000 workers were approved for members of farmers' associations across Oman, up to 330 per governorate or association [C0045]. Farmers had to be paid-up association members (RO 25 a year) with a farm-holding certificate and a valid MoL work permit [C0044]. The Bangladesh Embassy in Muscat said the notice covered only limited visas for farm work in the Al Dhahirah region and did not open the labour market [C0070]. Farm labourers (208) and farm workers (33) are the largest groups in BMET's 2026 clearances for Oman [C0023].
-- **Farm and fishing workers, 2026 agreement.** On 9 September 2026 the state minister said Oman wants 5,000 farm workers and 5,000 fishermen and an agreement had been signed [C0076, C0046]. A six-member MoL delegation then met Expatriates' Welfare Ministry officials in Dhaka; formalities must be completed before hiring starts, and an official of BOESL (the state-owned Bangladesh Overseas Employment and Services Ltd) said a top member of the Omani government will decide on reopening [C0077, C0078, C0079]. On 16 September 2026 the Prime Minister's Office spokesperson, Mahdi Amin, said new openings had been created for Bangladeshi workers in agriculture and modern fishing, getting past the ban [PO0033].
+- **General workers: still closed, with exceptions.** New visas for general workers in construction, agriculture and services stayed closed through July 2026 [C0072], and in September 2026 airport immigration officers described Oman as suspending general worker visas and the recruitment of women domestic workers [C0121]. BMET still cleared 376 people as builders in November 2025, and 36 masons, 33 helpers and 18 plumbers from 1 to 16 December 2026; we don't know under what permission [YT0006, YT0005]. Bangladeshi business owners in Oman said in July 2026 that the hiring ban had left restaurants, supermarkets, salons, farms and transport short of staff [C0074].
+- **Farm workers, 2026 quota.** On 6 August 2026 the Omani Agricultural Association's Al Dhahirah branch opened applications (9 to 20 August, at its office in Al Murtafa'a, Ibri) for registered farmers to recruit Bangladeshi farm workers, under MoL and ROP approvals [C0043]. A Sanad (government-services) office owner said 5,000 workers were approved for members of farmers' associations across Oman, up to 330 per governorate or association [C0045]. Farmers had to be paid-up association members (RO 25 a year) with a farm-holding certificate and a valid MoL work permit [C0044]. The Bangladesh Embassy in Muscat said the notice covered only limited visas for farm work in the Al Dhahirah region and did not open the labour market [C0070]. Farm labourers (400) and fishermen (311) are the largest groups BMET cleared for Oman from 1 January to 16 December 2026 [YT0061, YT0062].
+- **Farm and fishing workers, 2026 agreement.** On 9 September 2026 the state minister said Oman wants 5,000 farm workers and 5,000 fishermen and an agreement had been signed [C0076, C0046]. A six-member MoL delegation then met Expatriates' Welfare Ministry officials in Dhaka; in late October formalities still had to be completed before hiring could start, and an official of BOESL (the state-owned Bangladesh Overseas Employment and Services Ltd) said a top member of the Omani government will decide on reopening [C0077, C0078, C0079]. On 16 September 2026 the Prime Minister's Office spokesperson, Mahdi Amin, said new openings had been created for Bangladeshi workers in agriculture and modern fishing, getting past the ban [PO0033]. BMET cleared 114 fishermen in November and 197 from 1 to 16 December 2026 [YT0004, YT0003]. We found no notice approving the 5,000, and no list of agencies.
 
 > **Need to know**
 > - Which Bangladeshi agencies hold BMET permission for the 2026 farm-worker visas, and what are workers being charged for them?
-> - Will the 5,000 fishermen be recruited through BOESL, private agencies or Omani associations, and when?
+> - Who is recruiting the fishermen: BOESL, private agencies or Omani associations?
 > - Can a Bangladeshi already in Oman still change employer or renew his residence card under the suspension?
 
 #### The 2023 suspension: why, and what has happened since
@@ -102,7 +103,7 @@ From 2004 to May 2025, 1,653,744 workers went to Oman, 11.85% of all Bangladeshi
 - 2023: 127,822 [C0019]
 - 2024: 357 [C0021]
 - 2025: 671 [C0020]
-- 2026, to 8 November: 506 [C0022]
+- 2026, to 16 December: 1,432 [YT0060]
 
 Prothom Alo reported in May 2024 that Bangladeshis going to Oman fell by more than half after the suspension [PO0010]. BMET clearances around the suspension, by month: July 2023 10,362; August 10,541; September 9,570; October 9,669; November 9,435; December 1,920; January 2024 301; February 0; March 0 [C0013, C0014, C0015, C0016, C0017, C0018, C0004, C0005, C0006]. Of the 671 cleared in 2025, 435 were cleared as "A Builder" [C0024].
 
@@ -112,7 +113,7 @@ Prothom Alo reported in May 2024 that Bangladeshis going to Oman fell by more th
 
 #### Who qualifies
 
-The suspension, not age or skill, decides who can go now: only the exempt categories and the farm quota above [C0032, C0045]. Women were 6,636 of those cleared for Oman in 2023, then 56 in 2024, 5 in 2025 and 3 in 2026 to 8 November [C0026, C0027, C0028, C0029]. Oman's Labour Law lets an employer recruit a foreigner only when no Omani has the qualifications for the job [KA0004].
+The suspension, not age or skill, decides who can go now: the exempt categories, the farm quota, and the fishing and building workers BMET has cleared above [C0032, C0045, YT0003, YT0005]. Women were 6,636 of those cleared for Oman in 2023, then 56 in 2024, 5 in 2025 and 3 in 2026 to 8 November [C0026, C0027, C0028, C0029]. Oman's Labour Law lets an employer recruit a foreigner only when no Omani has the qualifications for the job [KA0004].
 
 > **Need to know**
 > - At what age does BMET clear a man for an Oman farm-worker visa in 2026, and is a skill test required?
@@ -161,7 +162,7 @@ By Omani law no money may be taken from a recruited worker for employing him, an
 
 A former BAIRA secretary-general said workers cannot be sent at the government rate [C0104].
 
-*What the job pays.* Oman's minimum wage is set by ministerial decision [KA0007]. A Bangladesh-Oman agreement set 90 rials a month for Bangladeshi workers, but it is not rigorously enforced, and licensed recruiting agencies suggest 80 rials for maids without experience [C0090]. Maids' minimum pay is fixed by nationality: 160 rials for Filipinas, 120 for Indians and Sri Lankans, 90 for Bangladeshis [C0099]. Men in cleaning companies earn the minimum and depend on overtime; the lowest-paid man an ILO researcher met earned 70 rials and bought his own food [C0091, C0097]. In November 2023 insiders said a worker who could earn over Tk 40,000 a month before the crisis now earned about Tk 25,000 to 35,000 [C0055].
+*What the job pays.* Oman's minimum wage covers citizens, not foreign workers [E0238]. A Bangladesh-Oman agreement set 90 rials a month for Bangladeshi workers, but it is not rigorously enforced, and licensed recruiting agencies suggest 80 rials for maids without experience [C0090]. Maids' minimum pay is fixed by nationality: 160 rials for Filipinas, 120 for Indians and Sri Lankans, 90 for Bangladeshis [C0099]. Men in cleaning companies told a 2021 ILO study they got the minimum salary and worked overtime; the lowest-paid man an ILO researcher met earned 70 rials and bought his own food [C0091, C0097]. In November 2023 insiders said a worker who could earn over Tk 40,000 a month before the crisis now earned about Tk 25,000 to 35,000 [C0055].
 
 > **Need to know**
 > - What do the 2026 farm-worker contracts pay, and do they include food and housing?
@@ -195,6 +196,66 @@ Before the suspension, many men arrived without a confirmed job and stayed joble
 > **Need to know**
 > - How many Bangladeshi workers' bodies came home from Oman in 2024-2026?
 
+### What people who went say
+
+This comes from 21 YouTube videos on 15 channels, October 2022 to November 2026. About seven people tell their own or their son's story. The rest are presenters, news channels, farm owners and one agency. One man made three of these videos and another made four. It can't show how often things happen, and people who lost everything rarely make videos.
+
+**Is it open?** A little. Bangladesh cleared 441 people for Oman in November 2026 and 564 from 1 to 16 December [YT0002, YT0001]. Before the stop it was about 10,000 a month [C0016]. The biggest group in December was fishermen, 197 [YT0003]. 87 were masons, helpers and plumbers [YT0005]. For farm work, only an Omani farm owner with an approval can bring you [R0007]. For fishing, we found no public rule on who can bring you. So real visas exist, and that makes false ones easier to sell.
+
+"It opens soon" has been said all year. In January Oman's minister said two months [C0039]. On 5 October a news title said "this month". The video said general visas were closed, then advertised flats [YT0007, YT0008]. In November a presenter hoped for January and gave no source [YT0009]. This talk brings viewers and visa customers. Don't pay or borrow because of it.
+
+Don't go on a visit visa to work. Since 31 October 2023 nobody can change one into a work visa inside Oman [C0030, C0031].
+
+**What it costs, and who gets it.** Nobody here says what the new farm and fishing visas cost. In November 2025 a man who has arranged visas put the whole cost at Tk 1.9 lakh, including fees the employer should pay [YT0015]. Bangladesh's maximum for a man is Tk 1,00,780 [C0105]. Through somebody else, people pay Tk 2.5 to 4 lakh, sometimes more, his relative said [YT0016, YT0067]. Visas were closed when he said it, so this year may differ. The people in between keep the difference. By law nobody may charge you for hiring you [KA0006].
+
+**What people find**
+
+- On a "free visa" you pay a sponsor and find work elsewhere [C0101]. Working for anyone else without the ministry's approval is illegal [KA0005].
+- In 2022 and 2023 a presenter heard from newcomers on "free visas" with no work after four to six months [YT0025, YT0022].
+- OKUP, a Bangladeshi migrant workers' organisation, asked the families of 1,084 people from eight districts who went to five Gulf countries, Oman among them, in 2022 [YT0071]. 43% found no work when they arrived: 25% paid again and got papers, 4% came home at their own cost, and 14% stayed on without papers [YT0070, YT0072, YT0073, YT0074]. This covers everyone surveyed, not only "free visa" buyers.
+- The sponsor wants money every month, work or no work [YT0017]. If you don't pay, he may block you [YT0023].
+- In February 2026 some sponsors asked company workers for RO 421 or more to renew, about Tk 1.36 lakh [YT0047]. Oman's leaflet says the employer pays [E0151].
+- A mother spent Tk 3.65 lakh to send her son through a neighbour in 2020 [YT0052]. She says he was passed between brokers six times and had no passport [YT0054]. Then the broker handed him to the police, she says [YT0068]. A village meeting ordered Tk 1.4 lakh paid back. Three years later she had nothing [YT0055].
+
+**Pay, with the hours**
+
+| Work | Hours | Pay a month | Food |
+|---|---|---|---|
+| Farm, new (2025, 2026) | 6 am to noon, then 4 or 5 pm to sunset [YT0037]. No fixed hours: 3 or 4 more when there is work [YT0066] | RO 100 to 120 [YT0065, YT0039] | One sponsor gives it [YT0036]. Another video says you buy it [YT0039] |
+| Supermarket, new (2026) | 12 to 13, some 15 to 16 [YT0030, YT0031] | RO 80 to 120 [YT0029] | Given, with room [YT0032] |
+| Labourer, no trade (2026), a presenter's own sum | 10 | RO 120 to 130 [YT0027] | Already taken off, with room |
+| Mall (2025) | 12, no days off [YT0034] | RO 150, or 169 with overtime [YT0033] | He cooks |
+| Housework, one woman (2025) | Shut in until Eid [YT0046] | RO 80, then RO 120 in a second house [YT0044, YT0045] | She keeps RO 20 |
+
+One presenter says fishing pays little but gives no figure [YT0041]. In September 2026 an immigration officer said Oman had stopped taking women for housework [C0121].
+
+**A worked sum for farm work.** RO 1 is Tk 322 [KA0002]. We use the older prices and leave out interest. Both sums assume full pay every month.
+
+- *Goes well:* you paid Tk 2.5 lakh [YT0016] and earn RO 100 with food and room [YT0065, YT0036]. You spend RO 10 on phone and small things, our guess. About Tk 29,000 is left each month. The debt takes about 9 months.
+- *Goes badly:* you paid Tk 4 lakh [YT0016], earn RO 100 and spend about RO 35 on all living costs, which a man on a farm calls tight [YT0040]. About Tk 21,000 is left. The debt takes about 19 months.
+
+Ask who pays renewal too. An individual farm owner's ministry fee is RO 141 or RO 241 a worker [KB0053, KB0054]. Oman's leaflet says the employer pays [E0151].
+
+**What decides it.** We think it is three things: an employer who really needs you, a price you can clear in the first year, and who pays for food and renewal. The mall worker and the gardener had a steady employer. The "free visa" men had none. This rests on few people, mostly ones who stayed.
+
+**Before you pay, ask**
+
+1. Is the shop or farm already running? One opened to sell visas may close before your renewal [YT0024].
+2. What are the pay, hours and day off? Who gives food and room?
+3. Who pays for renewal and the ticket after two years [YT0019]?
+
+Then check the papers and pay through the bank (Work visa: company worker, Step 3 and How to pay).
+
+**If you are there or have paid**
+
+- On a "free visa"? The person you really work for can become your legal employer, a presenter said in November 2026 [YT0010]. During the contract your sponsor must agree [E0223]. The steps are under Changing employer or leaving.
+- Card expired? A Sanad office, a government-services counter, can check the fine. Going with the new employer gives the clearest answer, a presenter said [YT0049]. To leave, see Going home without valid papers.
+- Cheated? Don't rely on a village meeting alone. Complaint offices are under Where to get help, by stage.
+
+> **Need to know**
+> - Do the new fishermen get a fixed wage or a share of the catch?
+> - How much do sponsors take each month on a "free visa"?
+
 ## Visas not open to Bangladeshis
 
 Everything outside the June 2024 exemptions is closed by the October 2023 suspension (see Is it open now) [V0070, V0072]. On 9 November 2026 ROP's online eligibility check offered a Bangladesh passport holder living outside the GCC only one visa he can get without a sponsor: the 33A Property Owner Visa, for someone who has bought a home in an approved tourist complex [V0046].
@@ -218,14 +279,13 @@ These schemes exist but are closed to a Bangladesh passport holder, or open only
 
 ## Work visa: company worker
 
-Since 31 October 2023 the ROP has issued no new visas to Bangladeshis outside the categories exempted in June 2024, and none of those is a low-skilled job (see Is it open now) [R0024, R0021, R0017]. The one opening for ordinary workers is the 5,000 farm-worker quota for members of Omani agricultural associations (Step 1), which the Bangladesh Embassy in Muscat said was not a general reopening [R0009, R0106]. BMET cleared 79 workers for Oman from 1 to 8 November 2026, 219 in October and none in April 2026, against about 10,000 Bangladeshis a month before the suspension [R0004, R0002, R0003, R0016].
+Oman's stop on new visas, from 31 October 2023, has not been lifted, and none of the categories exempted in June 2024 is a low-skilled job (see Is it open now) [R0024, R0021, R0017]. The openings for ordinary workers are narrow: the 5,000 farm-worker quota for members of Omani agricultural associations (Step 1), which the Bangladesh Embassy in Muscat said was not a general reopening, and fishing, where BMET cleared 197 people from 1 to 16 December 2026 [R0009, R0106, YT0003]. BMET also cleared 376 people as builders in November 2025; we don't know under what permission [YT0006]. In all BMET cleared 219 workers for Oman in October 2026, 441 in November and 564 from 1 to 16 December, against about 10,000 Bangladeshis a month before the suspension [R0002, YT0002, YT0001, R0016].
 
-So the steps below are written for the route as it works when a visa is issued: today that means an exempt profession or the farm-worker quota; for anyone else they describe the route as it worked before 31 October 2023 and will work if the suspension is lifted. The employer gets a labour authorisation from the MoL (Ministry of Labour) and the employment visa from the ROP; in Bangladesh the worker takes the Wafid medical (the Gulf states' pre-departure health check), the employer's papers are attested at the Bangladesh Embassy in Muscat, and BMET gives emigration clearance; in Oman the worker takes a second medical and gets a resident card [R0059, R0063, R0102, R0114, R0132, R0071, R0068].
+So the steps below are written for the route as it works when a visa is issued: today that means an exempt profession, the farm-worker quota, or the few fishing and building jobs being cleared; for anyone else they describe the route as it worked before 31 October 2023 and will work if the suspension is lifted. The employer gets a labour authorisation from the MoL (Ministry of Labour) and the employment visa from the ROP; in Bangladesh the worker takes the Wafid medical (the Gulf states' pre-departure health check), the employer's papers are attested at the Bangladesh Embassy in Muscat, and BMET gives emigration clearance; in Oman the worker takes a second medical and gets a resident card [R0059, R0063, R0102, R0114, R0132, R0071, R0068].
 
 > **Need to know**
-> - Is any ordinary work visa for Bangladeshis (outside the exempt professions and the farm-worker quota) being issued in November 2026?
-> - What were the 451 workers BMET cleared for Oman in November 2025, and the 219 in October 2026: farm workers, exempt professions, or something else [R0001, R0002]?
-> - Was the 5,000-fisheries-worker quota announced in September 2026 approved, and through which agencies [R0018]?
+> - Under what permission, and through which agencies, did BMET clear the 376 builders and 30 masons of November 2025 and the 156 farm labourers of October 2026 [YT0006, YT0064, YT0063]?
+> - Has Oman formally approved the 5,000 fisheries workers announced in September 2026, and which agencies recruit them [R0018]?
 
 ### Who pays what
 
@@ -245,7 +305,7 @@ The government-set migration cost for Oman is Tk 1,00,780, fixed by the Ministry
 
 #### What people really pay
 
-Workers on "free visas" to the Gulf, Oman included, paid about Tk 5 lakh on average against a government-set cost of Tk 1.16 lakh, and 43% found no work on arrival, in a survey by OKUP (Ovibashi Karmi Unnayan Program, a Bangladeshi migrant workers' organisation) [R0158]. 72% borrowed, some mortgaging or selling land [R0159].
+Workers have paid Tk 1.8 to 3.5 lakh (see What you pay, and what you earn and keep) [C0092, C0050]. In November 2025 a video maker in Oman put the price through a middleman at Tk 2.5 to 4 lakh, sometimes more [YT0016, YT0067]. In a survey by OKUP (Ovibashi Karmi Unnayan Program, a Bangladeshi migrant workers' organisation) of people who went to five Gulf countries, Oman among them, in 2022, 72% borrowed, 11% mortgaged land and 6% sold land [YT0071, YT0075].
 
 > **Need to know**
 > - In 2026, what does an Oman farm-worker visa under the 5,000 quota sell for in Bangladesh, and what does the Omani farm owner charge for it?
@@ -253,7 +313,7 @@ Workers on "free visas" to the Gulf, Oman included, paid about Tk 5 lakh on aver
 
 #### How to pay
 
-Pay the agency only through the bank, into the agency's own account, and keep every receipt [R0139]. 54% of free-visa migrants paid illegal broker networks and only 7% went through licensed agencies [R0160].
+Pay the agency only through the bank, into the agency's own account, and keep every receipt [R0139]. In OKUP's survey of people who went in 2022, 54% of those who knew they were going on a "free visa" went through illegal brokers, and 7% went directly through an agency [YT0076].
 
 ### Step 1: Check that your route is open
 
@@ -262,7 +322,7 @@ Pay the agency only through the bank, into the agency's own account, and keep ev
    > **Need to know**
    > - Where and how does a Bangladeshi engineer or nurse lodge an exempt-category work visa at the Oman Embassy in Dhaka, and what attestation does it want?
 
-2. **Farm workers (the 5,000 quota).** Only Omani farm owners can apply, not you [R0007]. In August 2026 the Omani Agricultural Association's Al Dhahirah branch took applications from members who had paid its RO 25 annual fee, with their farm-holding (hiyaza) certificate, ID card, a valid MoL work permit and their 2026/27 cultivation form, from 9 to 20 August at its office in Al Murtafa'a, Ibri [R0007, R0008]. A Sanad office owner (Sanad offices are Oman's licensed government-services counters) told the Oman Observer that each governorate or association can recruit up to 330 workers within the 5,000 [R0009]. An individual farm owner's MoL fee is RO 141 a worker for up to 3 workers and RO 241 for 4 or more [KB0053, KB0054]. The association's number is 99413998 [R0010].
+2. **Farm workers (the 5,000 quota).** Only Omani farm owners can apply, not you [R0007]. In August 2026 the Omani Agricultural Association's Al Dhahirah branch took applications from members who had paid its RO 25 annual fee, with their farm-holding (hiyaza) certificate, ID card, a valid MoL work permit and their 2026/27 cultivation form, from 9 to 20 August at its office in Al Murtafa'a, Ibri [R0007, R0008]. A Sanad office owner (Sanad offices are Oman's licensed government-services counters) told the Oman Observer that each governorate or association can recruit up to 330 workers within the 5,000 [R0009]. An individual farm owner's MoL fee is RO 141 a worker for up to 3 workers and RO 241 for 4 or more [KB0053, KB0054]. The association's number is 99413998 [R0010]. For fishing, we found no public rule on who can bring you.
 3. **Everyone else.** The Bangladesh Embassy in Muscat warned on 12 August 2026 against social-media claims that "Oman's labour market has opened", "mass visas have started" or "free visas are being given", and asked people not to pay anyone on that basis [R0108]. Check any offer with the Embassy, the Ministry of Expatriates' Welfare, BMET or the Omani authorities [R0109].
 4. **Age.** You must be at least 21 for an Oman employment visa [R0061, R0067].
 5. **Omanisation.** An employer may recruit a non-Omani only if no Omani has the skills, it meets its Omanisation plan and quota, and the worker's skills are needed; some occupations are closed to non-Omanis, and MoL can suspend labour authorisations for others [KB0036, KB0037, KB0038]. MoL also lists occupations that need a certificate to practise [KB0039].
@@ -738,7 +798,7 @@ MOL's 2025 amnesty let workers and employers cancel work-abandonment reports wit
 - **Workers' problems landline:** +968 24603514 [E0124].
 - **Expatriate Service Cell** (labour welfare: dead bodies, legal help, out passes, accidents, illness): WhatsApp +968 91980621 (text or voice message only, 24 hours), consularmuscat@gmail.com, or amardutabashmuscat.org [E0121, E0122].
 - **Emergency hotline:** +968 91997852, voice calls only for real emergencies such as an accident that has just happened [E0123].
-- **Address:** Villa 4207, Way 3052, Shatti Al Qurum, Muscat; PO Box 3959, PC 112, Ruwi; +968 2469 8336; mission.muscat@mofa.gov.bd; book appointments at amardutabashmuscat.org [E0125, E0126, E0127].
+- **Address:** call +968 2469 8336 before you travel. Villa 4207, Way 3052, Shatti Al Qurum, Muscat; PO Box 3959, PC 112, Ruwi; +968 2469 8336; mission.muscat@mofa.gov.bd; book appointments at amardutabashmuscat.org [E0125, E0126, E0127].
 
 > **Need to know**
 > - Does the labour wing go with workers to MOL hearings or pay for a lawyer, and how often?

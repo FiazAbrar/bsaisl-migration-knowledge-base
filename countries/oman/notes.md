@@ -69,7 +69,7 @@ Research notes behind `doc.md`: what was searched, conflicts between sources, wh
 
 ### Practice
 - Medical rackets: TBS Bangla Sep 2025 (R0079-R0085), Daily Star Jul 2025 (R0086-R0091). Named syndicate figures in Daily Star not used (allegations about private individuals; could go to Background with attribution).
-- Free visas: OKUP survey via Inside Business Mar 2026 (R0158-R0160); Bangla Telegraph 2018 (20,000 Bangladeshis detained) (R0156-R0157).
+- Free visas: OKUP survey of 2022 migrants, Prothom Alo 19 Oct 2025 (YT0070-YT0076; replaces R0158-R0160, Inside Business Mar 2026); Bangla Telegraph 2018 (20,000 Bangladeshis detained) (R0156-R0157).
 
 ### Logged but not cited
 R0005 (Aug/Sep 2026 counts: kept for Background), R0006/R0107 (duplicative), R0012/R0013/R0014 (Background), R0040/R0041 (category upgrade, regularisation fines: belong to changing employer/absconding sections), R0046/R0048 (Art 28, covered by others), R0075/R0077 (dupes), R0079/R0080/R0082/R0091 (medical racket detail, usable in Background), R0101 (dupe), R0103 (dupe), R0111 (CDA contact: for Contacts).
