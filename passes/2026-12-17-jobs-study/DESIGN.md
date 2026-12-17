@@ -37,7 +37,7 @@ Result: the bot can say "about 4,300 people were cleared as welders this year, m
 
 For the roads in Part 3: what people pay, what they are paid, what they spend, what is left, months to clear the debt, and what they would have earned at home. Always a range, with the good case and the bad case, and a line saying which number matters most. Never an average of unlike sources.
 
-### Part 3. What the label turns into (people)
+### Part 3. What the label turns into (from what people say in public)
 
 Six roads, chosen because they are large, differ from each other, and have a label we doubt:
 
@@ -50,11 +50,34 @@ Six roads, chosen because they are large, differ from each other, and have a lab
 | Singapore, construction | about 53,000 | What is left after the price |
 | Jordan, garment factory | about 13,400 | Our one cheap road: is it as good as it looks? |
 
-For each, talk to people who left 6 to 24 months ago, and to people who paid and did not leave. Record the job and the pay three times: on the visa, as promised, as it turned out. Record who sold it, every payment from the first one on, and what they would tell their brother.
+We can't interview people, so we read what they have already said in public. Tested on 17 Dec 2026 with four Bangla videos about Saudi loaders and Kuwait drivers: workers describe the job, the hours and the price in detail, and one man in Kuwait says how he prices a visa he resells. Below the videos, people about to leave ask what they are afraid of.
 
-Find them in at least three separate ways (families in villages, workers abroad by phone, returnees, training centres), never only through complaint cases or one recruiter, and compare what each way gives. Ask the worker, not the family. Keep going on each road until new people stop adding new stories. Then talk to sellers and recruiters, and set their account against the workers'.
+**Where we look.** At least three kinds for every road, chosen because they lean in different directions:
 
-This shows what happens and how. It can't show how often: for one road, about 320 people would be needed for pay within 10%. If that matters later, it is a survey.
+| Source | Leans towards |
+|---|---|
+| Videos by and with workers abroad | Those doing well enough to film. Some sell visas, or live from views |
+| Comments under them | People with a question or a grievance. Short, unverifiable |
+| News cases, NGO interviews, court judgments | What went wrong |
+| Interviews quoted in theses and field studies | Careful, but few and older |
+| Job adverts and agency videos | What is promised |
+
+**One person, one record:** who is speaking and what they gain by it, when, country, visa name, what they were promised, what they do, hours, pay, what they paid and to whom, how it turned out, and their words with the time in the video. Visa, promise and reality stay apart. A blank stays blank. General talk ("people get 120 dinar") is recorded as a claim, not as a case.
+
+**How we keep it honest**
+
+1. Test the speakers first. Ask what each channel says about things we know officially (fees, legal minimums, rules). A channel that gets those wrong counts for less on the rest.
+2. Mark everyone who sells. A seller is good evidence of how selling works and poor evidence of how good the job is.
+3. Search for the bad and the good outcome in equal measure, with the search words written down. Otherwise the search decides the answer.
+4. Captions are machine-made. Every number we use is checked by listening to that moment.
+5. The same story on several channels is one story.
+6. Stop on a road when ten new people add nothing new, and say how many were read.
+
+**What it can show:** the different things that happen to people on a road, and what decides which. **What it can't:** how often each happens, or anything about people who never speak online: women in private homes, the worst trapped, those who died, and most who paid and never left. For those, news, courts and NGOs are all we have, and the answer must say so.
+
+Start with one road, Saudi loaders. If the records don't give a clearer answer than our guide does now, change the method before doing the other five.
+
+The comments are useful in their own right: they are the real questions people ask, in their own words, and the bot can be tried on them.
 
 ### Part 4. Does it help
 
@@ -66,14 +89,14 @@ Give the answers to people who are deciding, in the bot. Ask what they understoo
 2. Visa, promise and reality are three facts. Never fill one from another.
 3. Every figure says who was counted, when, and who is missing.
 4. Two reports of one number are one source.
-5. Before interviewing, write down what we expect and what would prove us wrong.
+5. Before reading accounts on a road, write down what we expect and what would prove us wrong.
 6. Someone who hasn't done the research checks every claim at its source.
 7. What we publish has a date it must be rechecked by.
 
 ## What we refuse to say
 
 - "The most in-demand jobs", or what will be wanted in three years.
-- A percentage from interviews.
+- A percentage from people's accounts.
 - What someone will earn. Only what people on that road have reported, good case and bad.
 - That a trade or a certificate raises pay abroad. Nobody has shown it for Bangladeshis; construction abroad was mostly done by people who had never done it at home.
 
@@ -82,8 +105,8 @@ Give the answers to people who are deciding, in the bot. Ask what they understoo
 - People who answer may differ from those who don't: the worst off are hard to reach, and so are those doing well.
 - The six roads are today's. A war or a visa stop can empty one in a month.
 - The clearance data miss everyone who left without clearance and count some people twice.
-- We may be wrong that the label is the main hole. If the first ten interviews on a road show label and work match, move on to another.
+- We may be wrong that the label is the main hole. If the first ten accounts on a road show label and work match, move on to another.
 
 ## Who is needed
 
-Parts 1 and 2 are desk work for agents, with an independent check. Part 3 needs people who can talk to workers. Agents can prepare the questions and compare the answers, but can't do the talking. Two requests would save months: the World Bank's 2018/19 returnee survey, and the statistics bureau's 2020 cost survey.
+All four parts are desk work for agents, with an independent checker. Two requests would still help: the World Bank's 2018/19 returnee survey, and the statistics bureau's 2020 cost survey. If someone can ever talk to workers, they should start with the people this method can't reach.
