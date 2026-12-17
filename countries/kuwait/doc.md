@@ -607,6 +607,8 @@ You have two months from entry to finish the residence procedures below; otherwi
 - **Buying a residence or trading permits:** in November 2026 Kuwait's Criminal Court jailed a Bangladeshi sanitation worker for four years with hard labour for trading residence permits through a company, forgery and bribery; the company was fined KD 10,000 per worker and lost its licence [N0056, N0057].
 
 #### If an agency or broker takes your money
+Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
+
 
 1. **Call the Probashi call centre,** 16135 (toll free, run by the Wage Earners' Welfare Board) [B0047].
 2. **Complain in writing, with evidence, to BMET's Director General:** it is free and decided within 30 working days; Director (Employment) 01711111544, diremi@bmet.gov.bd [B0096]. The Ministry's monitoring wing asks for clear details of who took the money, when and how much [B0201].

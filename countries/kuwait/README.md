@@ -867,6 +867,8 @@ You have two months from entry to finish the residence procedures below; otherwi
 <a id="if-an-agency-or-broker-takes-your-money"></a>
 
 #### 3.8.3 If an agency or broker takes your money
+Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
+
 
 1. <a id="if-an-agency-or-broker-takes-your-money-item-1"></a>**Call the Probashi call centre,** 16135 (toll free, run by the Wage Earners' Welfare Board) <sup>[74](#o74)</sup>.
 2. <a id="if-an-agency-or-broker-takes-your-money-item-2"></a>**Complain in writing, with evidence, to BMET's Director General:** it is free and decided within 30 working days; Director (Employment) 01711111544, diremi@bmet.gov.bd <sup>[5](#o5)</sup>. The Ministry's monitoring wing asks for clear details of who took the money, when and how much <sup>[N112](#n112)</sup>.

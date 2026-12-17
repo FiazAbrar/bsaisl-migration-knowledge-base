@@ -18,6 +18,30 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · How brokers and false agencies work, step by step, from videos · agent for Abrar
+
+- **Why:** our guides told each trick by itself. A person in the middle of a deal needs to know which moment he is in, and where to stop.
+- **Done:** 50 videos from 2018 to December 2026 transcribed, 42 cited (TV investigations, raids, people who lost money, adverts), with news of the ministry's raids of November and December 2026.
+  - Dalal scams: new part "How a deal goes, step by step, and where to stop" (eight moments, the staged interview, what they say and what it means). Added to: the skill test, the medical, BMET cards (someone else's fingerprint), online adverts (bought foreign numbers, a false BOESL link, security money), passports, rented bank accounts, a second broker in Saudi Arabia, study firms, clearances on false or misdescribed visas.
+  - Departure: what an "airport contract" has cost since 2020, and what can go wrong.
+  - Agencies: names from the raids, and the agencies that two Taalash programmes name, The Ifthi Overseas first; 44 rows in `flags-press.csv`, 35 new rows in `agencies.csv`, each with the programme, the date and how sure the match is.
+- **Where:** `global/dalal-scams`, `global/departure`, `agencies`; facts SC; `passes/2026-12-17-jobs-study/roads/scams/` (findings, videos, answered questions, transcripts).
+- **Checked by:** build, `kb:check`, every quote against its transcript, and its minute against YouTube's captions where there are any. Then a fresh checker (`check.md`): when to pay, when the money really went in these stories, the airport contract and the agencies' names were corrected after that. Nobody who has been through it has read it yet.
+- **Tried and dropped:** a Somoy TV story about Creative International, because RAB later said that the case was staged. BRAC's "47,000" as Taalash gives it: not traced.
+- **Open:** what each broker keeps; what share of a deposit agencies give back; the price of an airport contract in 2026. No video has a broker who explains himself. These need the agency manager.
+
+## 2026-12-17 · Getting money back after being cheated: what each road really brings · agent for Abrar
+
+- **Why:** people who paid and did not go ask this most, and the answer was spread over six places with no deadlines.
+- **Done:** 24 videos, eight laws, the Legal Aid Directorate's charter, policy and gazette notice, a High Court judgment and six reports. In Dalal scams, one new path, "I paid and did not go, or found no job: what to do today, this week, this month", with the results in numbers; new parts "If his cheque bounces" and "The village court"; more in "Complain to BMET", "File a police case", "Sue for compensation", "Local committees and mediation", "Free legal help", "The passport kept by the dalal" and "People who offer to get your money back".
+  - New to us: 60 days for the village court (30 for cheating); three years for a suit, even while a police case runs; mediation first for cheques up to Tk 3 lakh in 30 districts since 31 July 2026; legal aid advice and mediation free for anyone, whatever his income.
+  - Results: BMET recovered about Tk 48,000 for each complaint it settled in 2025; the men in OKUP's study had spent Tk 4.58 lakh.
+- **Where:** `global/dalal-scams/` (facts MR), short parts in `global/faq/`, `global/services/`, pointers in Saudi Arabia, Kuwait, Malaysia, Qatar and the UAE; court deadlines in Saudi Arabia and Malaysia; corrected in Saudi Arabia: the income limit for legal aid. `passes/2026-12-17-jobs-study/roads/money-back/` (`findings.md`, `videos.csv`, `answered.csv`).
+- **Checked by:** build, quotes against the saved files, every lawyer's section and deadline against the law itself. Then a fresh checker against the laws as they stand today: every problem fixed, and his doubt about enforceable settlements settled by the gazette notice of 24 September 2025 (`findings.md`). No lawyer has read it yet. `kb:check` passes.
+- **Tried and dropped:** BMET's old online form (a 2020 video); claims against named BMET officials, unproved; YouTube searches for people who won: almost none exist.
+- **Limits:** nobody publishes results for section 31 cases, village courts or payments from agencies' deposits. The Legal Aid Directorate's PDFs have broken Bangla text, so those quotes were typed from the pictures of the pages.
+- **Open:** lawyers' prices and court fees; whether a small sum taken at BMET ends the claim; whether a civil court takes a small claim once the village court's days have passed.
+
 ## 2026-12-17 · Bot: warmer, more useful answers and the office near you; offices by district in the Services guide · agent for Angkon-Dutta-Joy
 
 - **Why:** in made-up test chats the bot answered a frightened person with ten bullets, repeated itself, and got some facts wrong.

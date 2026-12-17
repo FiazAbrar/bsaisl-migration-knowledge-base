@@ -22,6 +22,14 @@ At a roundtable on 5 May 2026 the state minister for expatriates' welfare, Nurul
 How far the state's own offices reach: Mohiuddin Ahmed, a Canada-based analyst, wrote in July 2026 that a World Bank assessment found BMET's databases are not linked to each other and that the DEMO (district employment and manpower) offices cannot reach the large population in remote areas [GV0214]. He cited a 2024 CPD (Centre for Policy Dialogue) study that of more than 11 lakh workers who went abroad in 2023, only 15,294 (1.3%) went through BOESL, the government's recruiting agency [GV0215]. The government said in its 2026-27 budget that the migration process had already been made fully digital through OEP (the Overseas Employment Platform, BMET's online system for registration and clearance) [GV0211]. What BOESL offers and how to apply: see "Can I go through the government agency, BOESL?" in the Frequently asked questions about going abroad doc.
 
 **Migrants' records.** TechGlobal Institute (TGI), a technology research institute, claims in a report covering January 2023 to May 2026 that in one incident the Ministry of Expatriates' Welfare's database put migrants' passports, NIDs (national identity cards), e-TINs (tax numbers) and financial and banking documents at risk of exposure together, and that there were three attempts to break into the migrant workers' database, which holds the data of more than 10 lakh workers, within about six weeks in April and May 2026 [GV0228, GV0229].
+### Free legal help from the government
+
+Every district has a legal aid office, in the district judge's court building. Its helpline is 16699, free in Bangladesh, and +8809612316699 from abroad, at the price of the call [MR0003].
+
+- **Advice and mediation are free for anyone,** rich or poor [MR0001]. The office accepts a request in 1 to 7 days [MR0002].
+- **A free lawyer** is decided in 7 to 15 days [MR0002].
+
+Who gets the lawyer, what to bring and what can go wrong: see "Free legal help" in the Dalal scams doc. If you paid someone to go abroad and did not go: see "I paid and did not go, or found no job: what to do today, this week, this month" in the same doc.
 
 ### Government offices and training centres near you
 

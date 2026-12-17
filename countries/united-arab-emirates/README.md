@@ -654,6 +654,8 @@ There are two routes: a visa found by a relative in the UAE ([Step 1, item 5: Th
 
 #### 3.1.1 If an agency or broker takes your money
 
+Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
+
 Call the Probashi call centre, 16135 (toll free, run by the Wage Earners' Welfare Board) <sup>[75](#o75)</sup>. Then complain in writing, with evidence, to BMET's Director General: free, decided within 30 working days; Director (Employment) 01711111544, diremi@bmet.gov.bd <sup>[22](#o22)</sup>. You or your family can also file it online on OEP: see "Filing the complaint on OEP" in the Dalal scams doc. From the UAE, the Consulate in Dubai forwards complaints to the District Commissioner in Bangladesh on its complaint form <sup>[76](#o76)</sup>. Free legal advice: 16699 <sup>[77](#o77)</sup>.
 
 Taking money on a false job promise or holding a migrant's passport is a crime punishable by up to 5 years' jail and a fine of at least Tk 1 lakh <sup>[78 (2023)](#o78)</sup>.
