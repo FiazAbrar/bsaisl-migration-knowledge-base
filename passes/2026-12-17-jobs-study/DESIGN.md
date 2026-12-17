@@ -13,7 +13,7 @@ For each road (a kind of visa, to a country, through a kind of seller): does it 
 ## What we know now
 
 1. **Which visas Bangladeshis get is counted, officially, by country, job and date.*** The government's OEP site has it since June 2022. Three slices we requested ourselves matched our saved copy exactly. 707,397 clearances in 2026 to 16 December.
-2. **The job on the visa is not the job.*** In June 2025, 34,644 people were cleared for Saudi Arabia as "Worker" and 14,325 as "Loading Unloading Labour". In July, when the skill test was enforced, loaders were 21,196 and "Worker" had left the top of the list.
+2. **The job on the visa may not be the job, and nobody checks.** About 62,000 people in 2026 still had a name that says nothing about the work. *Corrected 17 Dec 2026:* we first took the fall of "Worker" and the rise of "Loading Unloading Labour" in Saudi Arabia in July 2025 as sellers renaming jobs to get round the skill test. That was wrong. On 1 July 2025 "Worker" almost vanished in every country at once*, so the government most likely changed how it records jobs. Never compare a label before and after that day.
 3. **What people really do and earn, by job and country, has not been measured for anyone leaving now.** We found no source. The big official survey asks about pay and never asks the job.
 4. **The price decides much of whether it pays.*** In the government's Malaysia lottery, at about a sixth of the private cost, migrants' earnings tripled. At private prices the same authors calculate that two years abroad leaves people about where staying would (that calculation not rechecked).
 5. **Expectations are too high.*** More than three quarters of returnees in a 2018/19 survey had expected to earn more than they did.

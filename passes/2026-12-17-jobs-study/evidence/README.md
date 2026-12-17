@@ -9,3 +9,5 @@ Four agents and the lead, working separately from one brief (`_brief.md`), to de
 - `letters.md`: what BMET's job letters can't tell us
 
 Rechecked at the source by the lead: three slices of the clearance data (Saudi Arabia June and July 2025, Kuwait 2025: identical), the Malaysia lottery's main results and the private price, and returnees' wage expectations. Everything else rests on the agent who found it.
+
+Use `map/clearances.csv`, not `demand-clearances.csv`: it is by month and sex, and adds up to the site's own totals; 120 cells in the older file are off by 9 or 10 people.

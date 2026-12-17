@@ -65,7 +65,7 @@ Source: the [country clearance report](https://www.oep.gov.bd/reports/country-cl
 
 **Why the labels can't be taken at face value**
 
-- Saudi Arabia, June 2025: 34,644 "Worker", 14,325 "Loading Unloading Labour". July: 21,196 loaders, and "Worker" out of the top six. August: 62,935 loaders. From 19 June the embassy had [stopped issuing visas without a test certificate](https://en.bonikbarta.com/bangladesh/rb4xzCR99mC1OjYz/). The label moved with the test rule; I found nothing showing that the work changed.
+- Saudi Arabia, June 2025: 34,644 "Worker", 14,325 "Loading Unloading Labour". July: 21,196 loaders, and "Worker" out of the top six. August: 62,935 loaders. From 19 June the embassy had [stopped issuing visas without a test certificate](https://en.bonikbarta.com/bangladesh/rb4xzCR99mC1OjYz/). **Corrected 17 Dec 2026: this reading is wrong.** "Worker" nearly vanished on 1 July 2025 in every country, not only Saudi Arabia, so a change in how the government records jobs is the likely cause (see `map/MAP.md`).
 - Qatar, 2024: 54% were cleared as accountants, managers, directors, engineers or consultants. In 2026: 7%.
 - Saudi Arabia, 2026: 161 cleared as "Mobile Tech", although selling and repairing phones has been [reserved for Saudis since 2016](https://www.hrsd.gov.sa/sites/default/files/2023-02/1592.pdf).
 
