@@ -40,7 +40,6 @@ These are the questions the Saudi Arabia migration guide can't yet answer, group
 ### What ties you to the employer
 
 - Does a Saudi employer who ends a worker's contract in the trial period owe the worker anything beyond the ticket home?
-- Does the 90-day notice rule for changing employer from the 2021 reforms still stand under the 2025 Labour Law?
 - Which regulation covers Bangladeshi farm workers and shepherds in Saudi Arabia?
 - Can a farm worker or shepherd in Saudi Arabia change employer without the employer's consent?
 - What does a worker pay in 2026 to have a huroob (absent-from-work) report lifted?
@@ -112,7 +111,6 @@ These are the questions the Saudi Arabia migration guide can't yet answer, group
 
 - How does a worker pay the USD 85 SVP skill test fee without a dollar-endorsed card?
 - Does a card in someone else's name work for paying the SVP skill test fee?
-- What is the exact SVP page for checking that a certificate is genuine?
 - How does a worker dispute an SVP skill test fail?
 - Where is the official, current list of occupations that need the SVP skill test?
   - If a worker's occupation isn't on BMET's list of occupations by test centre, does that mean no test is needed, or that the test can't be taken in Bangladesh?
@@ -150,12 +148,11 @@ These are the questions the Saudi Arabia migration guide can't yet answer, group
 ### Step 9: After arrival
 
 - How much in riyals does the labour wing now charge for Wage Earners' Welfare Board membership for a worker who came without BMET clearance?
-- How can a worker see the wage payments recorded under the Wage Protection Program?
+- Where can a worker see every wage payment recorded for him under the Wage Protection Program?
 
 ### Your rights at work
 
-- Which number does the Council of Health Insurance's insurance check on chi.gov.sa ask for (iqama or passport)?
-- What does the chi.gov.sa insurance check result show?
+- When the chi.gov.sa insurance check shows "deductible rate 20%" and "max limit 75", how much of each bill does the worker pay?
 - Did the February 2025 amendments to the Saudi Labour Law change the limits on wage deductions and fines (Articles 70, 91, 92 and 93)?
 
 ### How long you can stay
@@ -189,19 +186,20 @@ These are the questions the Saudi Arabia migration guide can't yet answer, group
 ### If you want to change employer
 
 - Does any official service match foreign workers already in Saudi Arabia with employers?
-- What does a worker do if a transfer to a new employer on Qiwa is rejected or never completed?
+- Does Qiwa tell the worker why a transfer was rejected, and how does he challenge it?
 
 ### If your employer reports you absent (huroob)
 
-- What is the Absher menu path for a worker's own final exit visa?
-- What is the fee for a worker's own final exit visa?
-- How long is a worker's own final exit visa valid?
 - Can friendly settlement or the labour court cancel a false huroob report?
 - How does a worker answer a false theft charge?
 
 ### Going home on leave
 
-- What measures are taken against a worker who doesn't return before approved leave ends (the measures a worker accepts on Absher), now that the old three-year entry ban is lifted?
+- Where does a household worker ask for his own final exit visa after an absence report: Musaned, Absher or the labour office?
+- What exactly does the ministry's employee inquiry page show during the 60 days after an absence report?
+- What happens if an employer objects to a wage enforcement request on Najiz, and does enforcement cost anything?
+- Is the permanent work ban on Absher's own exit forms really applied, now that the old three-year entry ban is lifted?
+- Which occupations may issue their own exit visa on Absher in 2026?
 
 ### Bringing your family
 
@@ -339,14 +337,17 @@ These are the questions the Saudi Arabia migration guide can't yet answer, group
 
 ## Sending money home
 
-- What documents do STC Pay, TeleMoney and the other remittance apps need to open an account?
+- What documents do TeleMoney and the other remittance apps (not STC Bank) need to open an account?
+- How does a worker without a fixed address register a National Address?
 
 ## Going home without valid papers
 
 - Does applying through the Bangladesh Embassy's Special Exit Programme (SEP) cost anything?
 - Must Saudi fines be paid before SEP issues an exit visa?
 - What can a worker do if an SEP application is refused?
-- What is the exit procedure for a worker without valid papers whose sponsor is under the Makkah, Madinah, Tabuk, Asir, Jazan, Najran or Al Baha labour office?
+- Has a worker whose sponsor is under the Makkah, Madinah, Tabuk, Asir, Jazan, Najran or Al Baha labour office got his final exit through the labour ministry's app?
+- Does the ministry accept a final exit permit request without the embassy's papers?
+- Can a household worker use the final exit permit in the ministry's app?
 - How long does the Bangladesh Embassy take to reply to its online service request form?
 - Which documents does the embassy's passport wing need for a travel permit (outpass)?
 - What is the travel permit's fee?

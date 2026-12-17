@@ -651,7 +651,7 @@ The government may fix by order the most a worker pays to go abroad <sup>[41](#o
 
 ### 4.2 Step 1: Find a real job
 
-1. <a id="step-1-find-a-real-job-item-1"></a>**Register on OEP.** Agencies must pick workers from BMET's database, and BMET gives no clearance to anyone outside it <sup>[46](#o46)</sup>.
+1. <a id="step-1-find-a-real-job-item-1"></a>**Register on OEP.** Agencies must pick workers from BMET's database, and BMET gives no clearance to anyone outside it <sup>[46](#o46)</sup>. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need <sup>[8](#o8)</sup>:
    - your NID (national ID card);
@@ -663,9 +663,6 @@ The government may fix by order the most a worker pays to go abroad <sup>[41](#o
    3. Type the OTP (one-time code) sent to your mobile and press Submit, then "সংরক্ষণ করুন ও এগিয়ে যান" (Save and continue), and fill in the full form <sup>[8](#o8)</sup>.
    4. Press "পেমেন্ট করতে এগিয়ে যান" (Proceed to payment), then "পেমেন্ট করুন" (Pay); choose Mobile Banking, then bKash, Nagad or another service, and enter the account number, OTP and PIN <sup>[8](#o8)</sup>.
    5. Download your Registration Card <sup>[8](#o8)</sup>.
-
-   > **Need to know**
-   > - What is the OEP registration fee in 2026 <sup>[8](#o8)</sup>?
 
    **If it fails:** call the OEP hotline, 09614445271 <sup>[47](#o47)</sup>, or Probash Bondhu, the 24-hour call centre of the Wage Earners' Welfare Board (WEWB, the government's welfare body for migrant workers): 16135 free in Bangladesh, +8809610102030 from abroad <sup>[15](#o15)</sup>.
 
@@ -763,9 +760,6 @@ The government may fix by order the most a worker pays to go abroad <sup>[41](#o
    1. Open pcc.police.gov.bd, register, log in and press Apply; fill in personal details, then addresses, upload the scans, check and submit; nothing can be changed afterwards <sup>[55](#o55)</sup>.
    2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge <sup>[55](#o55), [56](#o56)</sup>.
 
-      > **Need to know**
-      > - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance) <sup>[55](#o55), [57](#o57), [56](#o56)</sup>?
-
    3. The police verify you at your present address; track it by texting "PCC S \<reference number\>" to 26969 <sup>[55](#o55)</sup>.
    4. Collect it with a copy of your passport or application <sup>[55](#o55)</sup>. If you apply from abroad, someone else can collect it if you upload an attested authorisation letter with their name and NID number <sup>[55](#o55)</sup>. Certificates are issued in English <sup>[57](#o57)</sup>.
 
@@ -817,10 +811,7 @@ Once selected you pay, through the bank, only the items on your notice ([Who pay
    > **Need to know**
    > - What are the fingerprints for: BMET's smart card, Jordan's visa, or both?
 
-3. <a id="step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-3"></a>**Do the compulsory 3-day PDO** at a BMET training institute: apply on OEP and pay against a money receipt; BOESL's notices put the fee at Tk 305 (Tk 200 on one) <sup>[12](#o12), [45](#o45), [11](#o11), [10](#o10)</sup>.
-
-   > **Need to know**
-   > - What is the click path for booking the PDO on OEP?
+3. <a id="step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-3"></a>**Do the compulsory 3-day PDO** at a BMET training institute: apply on OEP and pay against a money receipt; BOESL's notices put the fee at Tk 305 (Tk 200 on one) <sup>[12](#o12), [45](#o45), [11](#o11), [10](#o10)</sup>. How to book it step by step and download the certificate: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc.
 
 4. <a id="step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-4"></a>**Read the contract before you sign.** Jordan's garment factories use one unified contract for migrants <sup>[N9](#n9)</sup>. Under the sector's 2025 agreement the minimum pay is JD 230 a month, of which a migrant gets at least JD 130 in cash and JD 100 as housing and food <sup>[N9](#n9)</sup>. With a private agency, the contract must be signed before clearance and you must be given a Bangla translation attested by BMET; check the pay, hours and leave against Your rights at work <sup>[19 (2023)](#o19)</sup>.
 
@@ -833,7 +824,7 @@ Once selected you pay, through the bank, only the items on your notice ([Who pay
 
 6. <a id="step-4-medical-fingerprints-pdo-contract-and-bmet-clearance-item-6"></a>**BMET clearance (the smart card).** The smart card is your emigration clearance, and it makes you a member of the Welfare Board with its insurance <sup>[13](#o13), [45](#o45)</sup>.
    1. **The agency applies** (BOESL or a private agency) with the visa copy, the attested contract, an attested copy of your registration card, its undertaking on job certainty on Tk 300 stamp paper, the bank pay order for the welfare and smart card fees and the source-tax challan; BMET's emigration branch clears within 3 working days <sup>[12](#o12)</sup>.
-   2. **Fees:** welfare fee Tk 5,500 from 1 October 2026; insurance premium Tk 1,000 once; clearance fee Tk 250; source income tax Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa <sup>[59](#o59), [45](#o45), [12](#o12)</sup>. On BOESL's notices the factory pays the welfare fee, life insurance and emigration tax <sup>[11](#o11)</sup>.
+   2. **Fees:** welfare fee Tk 5,500 from 1 October 2026; insurance premium Tk 1,000 once; clearance fee Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc); source income tax Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa <sup>[59](#o59), [45](#o45), [12](#o12)</sup>. On BOESL's notices the factory pays the welfare fee, life insurance and emigration tax <sup>[11](#o11)</sup>.
    3. **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check <sup>[13](#o13)</sup>; welfare desks at Dhaka, Chattogram and Sylhet airports check smart cards before departure <sup>[12](#o12)</sup>.
 
    **If it goes wrong:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd; then the Additional Director General (Employment), adgemp@bmet.gov.bd <sup>[12](#o12)</sup>.
@@ -2870,8 +2861,8 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 
    > **Need to know**
    > - What phone number or office does a returnee from Jordan use to reach BRAC's Migration Programme <sup>[145](#o145)</sup>?
-4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level), reserves 0.5% of HSC admission seats for them, and pays disabled children Tk 1,000 a month for 5 years (at most 2 children per worker) <sup>[66 (2024)](#o66)</sup>.
-5. <a id="support-after-return-item-5"></a>**If your family is threatened** or its property seized, apply to WEWB directly or through the expatriate welfare branch of the DC's office or the DEMO; WEWB writes to the local administration, such as the Deputy Commissioner or Superintendent of Police <sup>[146](#o146), [66 (2024)](#o66)</sup>.
+4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them <sup>[66 (2024)](#o66)</sup>. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child <sup>[146](#o146)</sup>, at most 2 children per worker <sup>[N130](#n130), [1:32](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=92s)</sup> (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
+5. <a id="support-after-return-item-5"></a>**If your family is threatened** or its property seized, apply to WEWB directly or through the expatriate welfare branch of the DC's office or the DEMO; WEWB writes to the local administration, such as the Deputy Commissioner or Superintendent of Police <sup>[147](#o147), [66 (2024)](#o66)</sup>.
 6. <a id="support-after-return-item-6"></a>**Savings.** An NRCTA can be kept after coming home for good, and Probash pension contributions can continue in taka ([Sending money home](#sending-money-home)) <sup>[113](#o113), [115](#o115)</sup>.
 
 <a id="contacts"></a>
@@ -2882,13 +2873,13 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 
 ### 25.1 In Jordan
 
-- **Bangladesh Embassy, Amman:** Ibrahim Al-Ghozlani Street, Villa 7, Um Uthaina, Amman; P.O. Box 5685, Amman 11183; +962 6 5529192-93; fax +962 6 5529194; mission.amman@mofa.gov.bd <sup>[120](#o120)</sup>. Consular services Sunday-Thursday 08:00-16:00, with a prayer and lunch break 13:00-14:00; closed Friday and Saturday <sup>[147 (2023)](#o147)</sup>. First Secretary Ummay Salma: +962 6 5529192 <sup>[148](#o148)</sup>. The Embassy holds consular tours to Irbid, Aqaba and Al Dulayl <sup>[106](#o106)</sup>.
+- **Bangladesh Embassy, Amman:** Ibrahim Al-Ghozlani Street, Villa 7, Um Uthaina, Amman; P.O. Box 5685, Amman 11183; +962 6 5529192-93; fax +962 6 5529194; mission.amman@mofa.gov.bd <sup>[120](#o120)</sup>. Consular services Sunday-Thursday 08:00-16:00, with a prayer and lunch break 13:00-14:00; closed Friday and Saturday <sup>[148 (2023)](#o148)</sup>. First Secretary Ummay Salma: +962 6 5529192 <sup>[149](#o149)</sup>. The Embassy holds consular tours to Irbid, Aqaba and Al Dulayl <sup>[106](#o106)</sup>.
 - **Embassy labour wing:** First Secretary (Labour), +962-655-29192, mobile +962-7896-06415, fsamman@probashi.gov.bd <sup>[127](#o127)</sup>.
 - **Emergency:** 911; for domestic violence or sexual assault, ask for the Family Protection Directorate (part of the police) <sup>[119](#o119)</sup>.
 - **MOL:** free line for work-permit and Labour Law questions 080022208; complaints and questions by WhatsApp 06-2221020 or 06-2221239; National Contact Centre 06-5008080, 24 hours; online complaints on the Hemayah platform, complaint.hemayeh.jo (keep the complaint number to follow it up); offices at 11 Issa Al-Naouri Street, Amman, Sunday-Thursday 8:30 am-3:30 pm <sup>[65](#o65), [17](#o17)</sup>. Interpreters for some Asian languages are not always available <sup>[N39](#n39)</sup>.
 - **SSC:** check contributions and claim online at eservices.ssc.gov.jo <sup>[N58 (2021)](#n58), [N57](#n57)</sup>.
 - **Tamkeen Fields for Aid** (legal aid for migrant workers): Madinah Street, Building 197, 3rd floor, offices 306-307, Amman; +962 6 5539501; info@tamkeen-jo.org <sup>[N70](#n70)</sup>.
-- **ARDD Legal Aid** (legal advice and mediation): 064617477, Sunday-Thursday 9 am-6 pm <sup>[N130](#n130)</sup>.
+- **ARDD Legal Aid** (legal advice and mediation): 064617477, Sunday-Thursday 9 am-6 pm <sup>[N131](#n131)</sup>.
 - **Dar Karama shelter** (Ministry of Social Development, for trafficking victims): medical, psychological and legal help; it accepts people who come on their own and people not officially recognised as victims <sup>[N39](#n39)</sup>.
 
 > **Need to know**
@@ -2900,10 +2891,10 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 
 ### 25.2 Jordan's offices for Bangladesh
 
-Jordan has no embassy in Dhaka; in 2020 Bangladesh asked it to open one <sup>[N131 (2020)](#n131)</sup>. A Bangladeshi does not apply for a Jordan visa at an embassy: Bangladesh is on MOI's "restricted" list, so the employer, host, tourism office or university applies to MOI inside Jordan, and visas are issued through MOI's e-services at eservices.moi.gov.jo <sup>[33](#o33), [40 (2023)](#o40), [91](#o91), [98](#o98)</sup>. Each route is under its own visa heading above.
+Jordan has no embassy in Dhaka; in 2020 Bangladesh asked it to open one <sup>[N132 (2020)](#n132)</sup>. A Bangladeshi does not apply for a Jordan visa at an embassy: Bangladesh is on MOI's "restricted" list, so the employer, host, tourism office or university applies to MOI inside Jordan, and visas are issued through MOI's e-services at eservices.moi.gov.jo <sup>[33](#o33), [40 (2023)](#o40), [91](#o91), [98](#o98)</sup>. Each route is under its own visa heading above.
 
 > **Need to know**
-> - Which Jordanian embassy covers Bangladesh: is it the one in New Delhi (N 14, Panchsheel Park; +91 11 2649 7030) <sup>[149](#o149)</sup>?
+> - Which Jordanian embassy covers Bangladesh: is it the one in New Delhi (N 14, Panchsheel Park; +91 11 2649 7030) <sup>[150](#o150)</sup>?
 > - Is there a Jordanian honorary consul in Dhaka?
 
 <a id="in-bangladesh"></a>
@@ -2918,10 +2909,10 @@ Jordan has no embassy in Dhaka; in 2020 Bangladesh asked it to open one <sup>[N1
   - Agency complaints (enforcement branch): by application with proof, the agency's RL number and address <sup>[67](#o67)</sup>.
   - Grievance officer: 02-41030224, 01712992086, adsadmin@probashi.gov.bd <sup>[67](#o67)</sup>.
 - **BMET:** Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[12](#o12)</sup>; complaints against agencies by application with proof to the Director General <sup>[12](#o12)</sup>. OEP hotline 09614445271 <sup>[47](#o47)</sup>.
-- **BOESL** (garment jobs in Jordan): Probashi Kallyan Bhaban (5th floor), 71-72 Eskaton Garden, Ramna, Dhaka-1000; +88-02-48319125, mobile +88-01765411653; info@boesl.gov.bd; Sunday to Thursday 9 am to 4 pm, except government holidays; Jordan notices at www.boesl.gov.bd <sup>[11](#o11), [150](#o150)</sup>.
+- **BOESL** (garment jobs in Jordan): Probashi Kallyan Bhaban (5th floor), 71-72 Eskaton Garden, Ramna, Dhaka-1000; +88-02-48319125, mobile +88-01765411653; info@boesl.gov.bd; Sunday to Thursday 9 am to 4 pm, except government holidays; Jordan notices at www.boesl.gov.bd <sup>[11](#o11), [151](#o151)</sup>.
 - **PKB:** loans department 01716-175560, migration@pkb.gov.bd <sup>[64](#o64)</sup>.
 - **JBC (migrant insurance):** Group Insurance Division, 24 Motijheel C/A, Dhaka-1000; 02-223381423, 41052772; gid@jbc.gov.bd <sup>[60 (2024)](#o60)</sup>.
-- **OKUP** (Ovibashi Karmi Unnayan Program, a migrant workers' organisation): helpline 01842773300; +88 02 223338137; okup.ent@gmail.com; 4th floor, 466 Sawdagar Garden, Dania Post Office Road, Dhaka-1236 <sup>[N132](#n132), [N133](#n133)</sup>.
+- **OKUP** (Ovibashi Karmi Unnayan Program, a migrant workers' organisation): helpline 01842773300; +88 02 223338137; okup.ent@gmail.com; 4th floor, 466 Sawdagar Garden, Dania Post Office Road, Dhaka-1236 <sup>[N133](#n133), [N134](#n134)</sup>.
 - **Airport welfare desks:**
   - Dhaka: +88 02 8901040, +880 1971 430203, welfaredesk@gmail.com <sup>[130](#o130)</sup>.
   - Chattogram: +880 2333300957, +880 1912542185, pkd.chattogram@wewb.gov.bd <sup>[130](#o130)</sup>.
@@ -3088,17 +3079,20 @@ Jordan has no embassy in Dhaka; in 2020 Bangladesh asked it to open one <sup>[N1
 143. <a id="o143"></a>Wage Earners' Welfare Board, 11 Mar 2026. [Ongoing projects (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5c933eb65569e217af). Accessed 7 Nov 2026.
 144. <a id="o144"></a>BRAC. [About us](https://www.brac.net/about-us). Accessed 7 Nov 2026. Undated: possibly outdated.
 145. <a id="o145"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 7 Nov 2026. Undated: possibly outdated.
-146. <a id="o146"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 7 Nov 2026.
-147. <a id="o147"></a>Embassy of Bangladesh, Amman, 24 Apr 2023. [Notice: working hours for consular services (24 April 2023)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-amman-mofa/2024/12/ea5dc40466be47469a09d00f50d3cdf2.pdf). Accessed 9 Nov 2026. Possibly outdated.
-148. <a id="o148"></a>Embassy of Bangladesh, Amman. [List of Officers](https://amman.mofa.gov.bd/pages/officers-profile). Accessed 9 Nov 2026. Undated: possibly outdated.
-149. <a id="o149"></a>Ministry of Foreign Affairs and Expatriates, Jordan. [The Embassy of Jordan in New-Delhi](https://mfa.gov.jo/en/embassy/new-delhi). Accessed 9 Nov 2026. Undated: possibly outdated.
-150. <a id="o150"></a>Bangladesh Overseas Employment and Services Limited (BOESL), 9 Nov 2026. [Home page](http://www.boesl.gov.bd/). Accessed 9 Nov 2026.
+146. <a id="o146"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Allowance for migrants' disabled children](https://wewb.gov.bd/pages/static-pages/6922dfaa933eb65569e23567). Accessed 17 Dec 2026.
+147. <a id="o147"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 7 Nov 2026.
+148. <a id="o148"></a>Embassy of Bangladesh, Amman, 24 Apr 2023. [Notice: working hours for consular services (24 April 2023)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-amman-mofa/2024/12/ea5dc40466be47469a09d00f50d3cdf2.pdf). Accessed 9 Nov 2026. Possibly outdated.
+149. <a id="o149"></a>Embassy of Bangladesh, Amman. [List of Officers](https://amman.mofa.gov.bd/pages/officers-profile). Accessed 9 Nov 2026. Undated: possibly outdated.
+150. <a id="o150"></a>Ministry of Foreign Affairs and Expatriates, Jordan. [The Embassy of Jordan in New-Delhi](https://mfa.gov.jo/en/embassy/new-delhi). Accessed 9 Nov 2026. Undated: possibly outdated.
+151. <a id="o151"></a>Bangladesh Overseas Employment and Services Limited (BOESL), 9 Nov 2026. [Home page](http://www.boesl.gov.bd/). Accessed 9 Nov 2026.
 
 <a id="needs-an-official-source"></a>
 
 ### Needs an official source
 
 These facts come only from news or third-party sources. Each needs an official source, or a reviewer's confirmation, before the Navigator uses it.
+
+For a video, the time after the number, such as 4:08, opens the video at the moment the words are said.
 
 - <a id="n1"></a>N1. Jordan News, 8 Feb 2023. [CBJ governor says dinar-to-dollar peg best policy for national economy](https://www.jordannews.jo/Section-113/All/CBJ-governor-says-dinar-to-dollar-peg-best-policy-for-nat-l-economy-26893). Accessed 9 Nov 2026. Possibly outdated.
 - <a id="n2"></a>N2. Jordan News, 23 Aug 2023. [Jordanian dinar exchange rate rises against some currencies in 2022](https://jordannews.jo/Section-109/News/Jordanian-dinar-exchange-rate-rises-against-some-currencies-in-2022-30479). Accessed 9 Nov 2026. Possibly outdated.
@@ -3229,7 +3223,8 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n127"></a>N127. Fibre2Fashion, Feb 2024. [Embassy helps 454 Bangladeshi RMG workers in Jordan get their dues](https://fibre2fashion.com/news/apparel-news/embassy-helps-454-bangladeshi-rmg-workers-in-jordan-get-their-dues-292835-newsdetails.htm). Accessed 9 Nov 2026. Possibly outdated.
 - <a id="n128"></a>N128. Jordan News, 26 Sep 2021. [Cash over JD10,000 must be declared, says Customs Department](https://jordannews.jo/Section-109/News/Cash-over-JD10-000-must-be-declared-says-Customs-Department-7656). Accessed 9 Nov 2026. Possibly outdated.
 - <a id="n129"></a>N129. The Business Standard, 2 Jun 2021. [Only 2% returnee migrants received reintegration loan](https://www.tbsnews.net/bangladesh/migration/only-2-returnee-migrants-received-reintegration-loan-254932). Accessed 7 Nov 2026. Possibly outdated.
-- <a id="n130"></a>N130. UNHCR Jordan (Help site), 19 May 2026. [Working in Jordan](https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 15 Jun 2026: [https://web.archive.org/web/20260615084345/https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/](https://web.archive.org/web/20260615084345/https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/).
-- <a id="n131"></a>N131. Prothom Alo English (BSS), 20 Nov 2020. [Bangladesh urges Jordan to open embassy in Dhaka](https://en.prothomalo.com/bangladesh/bangladesh-urges-jordan-to-open-embassy-in-dhaka). Accessed 9 Nov 2026. Possibly outdated.
-- <a id="n132"></a>N132. OKUP. [Home page](https://okup.org.bd/). Accessed 9 Nov 2026. Undated: possibly outdated.
-- <a id="n133"></a>N133. OKUP, 2026. [Terms of reference (letterhead with contacts), 2026](https://hotjobs1.bdjobs.com/ovibashi-karmi-unnayan-program--okup-/ToR-52aa.pdf). Accessed 9 Nov 2026.
+- <a id="n130"></a>N130. Neel Official (YouTube), 13 Mar 2026. [প্রবাসীদের সন্তানের ভাতা দ্বিগুণ বাড়লো ⚡ ঈদের আগেই Probashi Disabled Child Allowance 2026 Vata](https://www.youtube.com/watch?v=8DcrGuhG2cw). Accessed 17 Dec 2026.
+- <a id="n131"></a>N131. UNHCR Jordan (Help site), 19 May 2026. [Working in Jordan](https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/). Accessed 9 Nov 2026. Archived copy, Wayback Machine, 15 Jun 2026: [https://web.archive.org/web/20260615084345/https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/](https://web.archive.org/web/20260615084345/https://help.unhcr.org/jordan/en/helpful-services-unhcr/working-in-jordan/).
+- <a id="n132"></a>N132. Prothom Alo English (BSS), 20 Nov 2020. [Bangladesh urges Jordan to open embassy in Dhaka](https://en.prothomalo.com/bangladesh/bangladesh-urges-jordan-to-open-embassy-in-dhaka). Accessed 9 Nov 2026. Possibly outdated.
+- <a id="n133"></a>N133. OKUP. [Home page](https://okup.org.bd/). Accessed 9 Nov 2026. Undated: possibly outdated.
+- <a id="n134"></a>N134. OKUP, 2026. [Terms of reference (letterhead with contacts), 2026](https://hotjobs1.bdjobs.com/ovibashi-karmi-unnayan-program--okup-/ToR-52aa.pdf). Accessed 9 Nov 2026.

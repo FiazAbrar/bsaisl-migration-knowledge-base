@@ -370,7 +370,7 @@ Pay BOESL's charge by pay order in the name "BOESL, Dhaka", made at Sonali Bank'
    2. Pay online through A-Challan (the government's online payment-slip system) or the gateways DGePay or ShurjoPay (card, bKash or Nagad), or at a bank [R0011]. A 48-page e-passport for 5 years costs Tk 4,025 (regular), Tk 6,325 (express) or Tk 8,625 (super express); for 10 years Tk 5,750, Tk 8,050 or Tk 10,350, VAT included [R0012].
    3. Take the original NID to the divisional or regional passport office for your present address [R0010, R0016]. Delivery after biometrics is within 15 working days (regular), 7 (express) or 2 (super express) [R0013].
 
-3. **Register on OEP.** OEP (the Overseas Employment Platform, the online system of BMET, the Bureau of Manpower, Employment and Training) is where you apply for the pre-departure orientation and emigration clearance [R0024, R0006].
+3. **Register on OEP.** OEP (the Overseas Employment Platform, the online system of BMET, the Bureau of Manpower, Employment and Training) is where you apply for the pre-departure orientation and emigration clearance [R0024, R0006]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [R0001, R0002, R0003]:
    - your NID;
@@ -447,11 +447,11 @@ How a job reaches BOESL: a Brunei employer goes to a licensed Brunei employment 
    > **Need to know**
    > - In practice, does BOESL take the passports to Brunei's High Commission in Dhaka, or must each worker go in person, and how long does endorsement take?
 
-2. **The pre-departure orientation (PDO).** BOESL's process includes registration and fingerprints, the BMET smart card and the PEPT (pre-exit process and training) or PDO [R0088]. The compulsory 3-day PDO is given at 70 training institutes; book it on OEP and pay the institute's fee against a money receipt [R0023, R0024].
+2. **The pre-departure orientation (PDO).** BOESL's process includes registration and fingerprints, the BMET smart card and the PEPT (pre-exit process and training) or PDO [R0088]. The compulsory 3-day PDO is given at 70 training institutes; book it on OEP and pay the institute's fee against a money receipt [R0023, R0024]. How to book it step by step and download the certificate: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc.
 3. **BMET clearance (the smart card).** The smart card is your emigration clearance; with it you need no separate Welfare Board membership, your family gets a Tk 3 lakh grant from the Board if you die in Brunei, and you are insured (Step 5, item 4) [R0032, R0057, R0025]. The recruiting body applies after the visa; BMET's emigration branch clears within 3 working days [R0026, R0027]. Fees:
    - welfare fee: Tk 5,500 from 1 October 2026 [R0028];
    - insurance premium: Tk 1,000, once [R0025];
-   - clearance (smart card) fee: Tk 250 [R0029, R0030];
+   - clearance (smart card) fee: Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) [R0029, R0030];
    - source income tax: Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa [R0029].
 
    **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check [R0032]. Welfare desks at Dhaka, Chattogram and Sylhet airports check smart cards before departure [R0033]. **If it goes wrong:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd [R0034].

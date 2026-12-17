@@ -41,10 +41,11 @@ The airport benefits promised to card holders are under At the airport (see The 
 
 Ami Probashi, a private digital platform for would-be migrants, said in September 2024 that about 60 lakh of them had used its services and more than 2,200 licensed recruiting agencies were linked to it [GV0358]. What happened to its role in BMET registration and clearance, and the government's own platform, OEP, that replaced it: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc. Two services it announced:
 - **CV builder (May 2025):** free on the Ami Probashi website and app; tell its chatbot, in Bangla, your skills, experience and education, and it makes a CV in 5 to 7 minutes that you download as a PDF, by the company's account [GV0328, GV0331, GV0332].
+- **Still offered:** on 17 December 2026 the app's Google Play page listed both the CV builder and doctors by video call [PV0020].
 - **Doctors online (September 2024):** under an agreement with Grameen Digital Healthcare Solutions, a telemedicine service of Grameen Telecom Trust, Ami Probashi users abroad can consult specialist doctors online; that service's Sukhi app books a specialist and connects by video call [GV0321, GV0322].
 
 > **Need to know**
-> - Do the CV builder and the online-doctor service still run in 2026, and does a doctor's consultation through Ami Probashi cost anything [GV0321, GV0331]?
+> - What does a doctor's consultation through Ami Probashi cost [GV0321]?
 
 ### Training centres
 
@@ -183,6 +184,17 @@ You can have only one application open until it is approved or rejected [OV0018]
 
 > **Need to know**
 > - After a MyGov approval, does the worker still have to go to the branch with the guarantors to sign and to collect the money, and how many visits does that take?
+
+#### What borrowers say
+
+Three men who applied in 2026 tell it in two videos. They can't show how often each thing happens.
+
+- **It can go well.** One man brought two guarantors, three cheques from one of them, land papers, his contract, visa and ticket, and got the loan with no trouble [PV0009].
+- **The guarantor is the hard part.** A man from Chandpur went to the branch on four days and saw that most people were stopped there, because nobody would sign cheques for them [PV0010].
+- **Who can be one.** A man who got Tk 2 lakh in April 2026 says a government job is not needed. A person with a private job will do, with a certificate from the employer, six months of bank statements and three cheque leaves [PV0001]. So will a shopkeeper with a trade licence and a bank account [PV0002]. He says first-time borrowers get Tk 2 lakh and no more [PV0003]; the bank's own limit is Tk 3 lakh [OV0011].
+- **The visit.** Within seven working days people from the bank come to your village to ask about you [PV0004].
+- **The time.** He waited 12 to 13 working days from applying to the money [PV0006]. The Chandpur man was told he would be paid on the 15th, and his visa ran out on the 10th [PV0007]. Apply the day the smart card is ready, show the bank the last day of your visa, and don't promise the agency money that depends on this loan.
+- **A bribe.** The Chandpur man says he met a borrower who had paid Tk 35,000 to get the loan [PV0008]. This is one man's word. The real costs are under What it costs. If anyone asks for more, call 16238 [OV0017].
 
 #### How the loan is decided and repaid
 
@@ -474,6 +486,16 @@ A Bangladeshi migrant in Doha wrote in June 2024 that sending a body home costs 
 
 ## Help for the family at home
 
+### Applying to the Welfare Board online
+
+Most of the Board's help is now asked for on one website, **portal.wewb.gov.bd**, or in its phone app, **প্রবাস বন্ধু** (Probash Bondhu, by the Wage Earners' Welfare Board) [PV0017]. It is free.
+
+1. Register with a mobile number and log in.
+2. Open "অনলাইন আবেদন" (Online application). It lists the children's scholarship, reintegration after return, the disability allowance, membership, bringing a worker home, treatment money, grants and the Surokkha insurance scheme [PV0015].
+3. Later, check it under "যাচাইকরণ" (Check), then "আবেদনের স্ট্যাটাস" (Application status). The site also has "অভিযোগ দাখিল" to file a complaint to the Board [PV0016].
+
+The papers for each kind of help are in its own part of this doc. Questions: 16135, free in Bangladesh, or +880 9610102030 from abroad, day and night.
+
 ### Scholarships for migrants' children
 
 The Welfare Board pays scholarships to high-achieving children of migrants; the amounts are in "Is there help for my children?" in the Frequently asked questions about going abroad doc [GV0028]. The 2026 round, announced in the Board's notice of 8 October 2026, takes online applications from 25 October to 24 November 2026 [OV0098]. Its rules:
@@ -504,21 +526,24 @@ Past rounds: the 2025 round closed on 25 November 2025, and its final lists of w
 
 ### Allowance for a migrant's disabled child
 
-The Welfare Board pays Tk 1,000 a month (Tk 12,000 a year) for five years to a selected disabled child of a worker who took BMET emigration clearance or Board membership, or of a worker who died and whose family got the Board's grant; the 2024 round paid from 1 January 2024 [GV0037, GV0038]. A parent or guardian applies, separately for each child [GV0037, GV0039]. Bring [GV0051, GV0052]:
+The Welfare Board pays Tk 2,000 a month for seven years, as one payment of Tk 24,000 a year [PV0021]. In the 2024 round it was Tk 1,000 a month for five years [GV0038]. The child's parent must have taken BMET emigration clearance or Board membership, or be a worker who died and whose family got the Board's grant [GV0037]. At most two children of one worker can get it [PV0013]. A parent or guardian applies, separately for each child [GV0037, GV0039]. Bring [GV0051, GV0052]:
 - photocopies of the parents' passports, including the page with the BMET emigration clearance;
 - if the worker died abroad, an NOC (no-objection certificate) from the Bangladesh embassy;
 - the child's photos: two attested passport-size photos on paper, one for an online application;
 - an attested photocopy of the child's Subarna Nagorik card (the disability identity card from the upazila social services office);
 - a bank statement, with routing number, of the parent or guardian who will receive the cheque.
 
+**When.** The Board advertises in the national newspapers early each year [PV0022]. The 2026 round took online applications from 15 February to 31 March 2026, for an allowance counted from 1 January 2026 [PV0011, PV0012]. Those already getting it from the 2021 to 2025 rounds didn't have to apply again [PV0014].
+
 To apply, either [GV0040, GV0053, GV0054]:
-1. apply online; or
+1. apply online [PV0023]: open portal.wewb.gov.bd, register, log in, and under "অনলাইন আবেদন" (Online application) choose "প্রতিবন্ধী ভাতা" (Disability allowance) [PV0015]; or
 2. collect the form free from the Board's head office, its website, a Welfare Centre or the district employment and manpower office (DEMO), and send it with the papers to the Wage Earners' Welfare Board, 9th floor (despatch section), Probashi Kallyan Bhaban, Eskaton Garden, Ramna, Dhaka.
 
-In 2024 applications ran from 16 May to 27 June, and those who had already applied did not need to again [GV0040, GV0054]. The list of children selected for the 2025 allowance, 228 names, was published on the Board's website on 26 January 2026 [OV0103, OV0104].
+The list of children selected for the 2025 allowance, 228 names, was published on the Board's website on 26 January 2026 [OV0103, OV0104].
 
 > **Need to know**
-> - Is the disabled-child allowance open to new applicants in 2026, and when [GV0040]?
+> - On what date does the 2027 round open [PV0022]?
+> - Do children chosen before 2026 now get Tk 2,000 a month too?
 
 ### If a husband is violent at home
 
@@ -550,7 +575,7 @@ Bring three recent photos, the passport, an NID photocopy and a municipality or 
 
 **For women returnees.** PKB's women's rehabilitation loan, for a woman who came home after harassment abroad and starts a business, carries 7% simple interest and no service charge, up to Tk 50 lakh, collateral-free up to Tk 3 lakh; it still needs a guarantor (a parent, spouse, sibling, close relative or a solvent, respected person) [OV0050, OV0051, OV0052, OV0053]. PKB's managing director said in July 2024 that it lends to returnee women for self-employment at 4 to 7% interest [GV0016].
 
-**Treatment for a returned sick or injured worker.** The Welfare Board gives up to Tk 2 lakh to treat a worker who came home injured, sick, disabled or dying, if he or she left with BMET clearance or Board membership [OV0091, OV0090]. Apply to the Board's director general within one year of return, with the medical reports and prescriptions, a bank statement, a copy of the passport's arrival stamp and the passport copy; a committee sees the worker on a WhatsApp video call before the director general approves [OV0090].
+**Treatment for a returned sick or injured worker.** The worker or the family applies online at portal.wewb.gov.bd, under "চিকিৎসা সহায়তা" (Treatment aid), within one year of coming home [PV0018, PV0015]. A committee with a doctor in it talks to the sick worker by video call [PV0019]. The Welfare Board gives up to Tk 2 lakh to treat a worker who came home injured, sick, disabled or dying, if he or she left with BMET clearance or Board membership [OV0091, OV0090]. Apply to the Board's director general within one year of return, with the medical reports and prescriptions, a bank statement, a copy of the passport's arrival stamp and the passport copy; a committee sees the worker on a WhatsApp video call before the director general approves [OV0090].
 
 **Legal help at home.** A migrant or the family who needs legal help in Bangladesh applies to the Probashi Kallyan branch of the deputy commissioner's office, to the DEMO (district employment and manpower office) or directly to the Welfare Board; the Board writes to the local administration or the embassy to act and tells the applicant [OV0092]. In November 2024 Boishommobirodhi Probashi Andolon asked for jobs for returnees, enough interest-free PKB loans for those who want to start a business, compensation for workers cheated by brokers, and a pension for Middle East workers who retire and come home [GV0101, GV0100].
 

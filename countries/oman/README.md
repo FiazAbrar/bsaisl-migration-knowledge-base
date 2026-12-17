@@ -621,7 +621,7 @@ Pay the agency only through the bank, into the agency's own account, and keep ev
 
 ### 4.3 Step 2: OEP registration, passport, police clearance and certificates
 
-1. <a id="step-2-oep-registration-passport-police-clearance-and-certificates-item-1"></a>**Register on OEP.** OEP (the Overseas Employment Platform, BMET's online system) is where you apply online for training at a TTC (Technical Training Centre), the compulsory pre-departure orientation and emigration clearance <sup>[10](#o10)</sup>.
+1. <a id="step-2-oep-registration-passport-police-clearance-and-certificates-item-1"></a>**Register on OEP.** OEP (the Overseas Employment Platform, BMET's online system) is where you apply online for training at a TTC (Technical Training Centre), the compulsory pre-departure orientation and emigration clearance <sup>[10](#o10)</sup>. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need <sup>[4](#o4), [63](#o63)</sup>:
    - your NID (national ID card);
@@ -658,9 +658,6 @@ Pay the agency only through the bank, into the agency's own account, and keep ev
 
    1. Open pcc.police.gov.bd, register, log in and press Apply; fill in personal details, then addresses, upload the scans, check and submit; nothing can be changed afterwards <sup>[67](#o67)</sup>.
    2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge <sup>[67](#o67), [68](#o68)</sup>.
-
-      > **Need to know**
-      > - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance) <sup>[67](#o67), [69](#o69), [68](#o68)</sup>?
 
    3. The police verify you at your present address; track it by texting "PCC S \<reference number\>" to 26969 <sup>[67](#o67)</sup>.
    4. Collect it with a copy of your passport or application <sup>[67](#o67)</sup>. If you are abroad, someone else can collect it if you upload, with the application, an attested authorisation letter naming them and their NID number <sup>[67](#o67)</sup>. Certificates are issued in English <sup>[69](#o69)</sup>.
@@ -700,7 +697,7 @@ Pay the agency only through the bank, into the agency's own account, and keep ev
    > - Can a worker in Bangladesh ask the labour wing to confirm a "BEM/04/010/..." block visa number <sup>[58 (2023)](#o58)</sup>?
 
 4. <a id="step-3-find-a-real-job-and-check-the-papers-item-4"></a>**Have BMET check the visa.** BMET checks job visas and demand letters free in 3 working days, but its online check covers Saudi Arabia, Qatar, Bahrain, Singapore and the UAE, not Oman <sup>[7](#o7)</sup>. Bring the visa and the passport page with the visa stamp to BMET in Dhaka or your DEMO <sup>[7](#o7), [10](#o10)</sup>.
-5. <a id="step-3-find-a-real-job-and-check-the-papers-item-5"></a>**If a relative or friend in Oman sends you a visa.** Only an employer resident in Oman can sponsor, and the visa is for one employer and one occupation, which must match the labour permit <sup>[87](#o87), [56](#o56)</sup>. Working for anyone other than the employer on your permit gets your permit cancelled, deportation and a ban on entering Oman <sup>[20](#o20)</sup>. A worker who got his own visa applies for BMET clearance himself ([Step 7: Orientation, BMET clearance, insurance, a loan and the flight](#step-7-orientation-bmet-clearance-insurance-a-loan-and-the-flight)) <sup>[7](#o7)</sup>.
+5. <a id="step-3-find-a-real-job-and-check-the-papers-item-5"></a>**If a relative or friend in Oman sends you a visa.** Only an employer resident in Oman can sponsor, and the visa is for one employer and one occupation, which must match the labour permit <sup>[87](#o87), [56](#o56)</sup>. Working for anyone other than the employer on your permit gets your permit cancelled, deportation and a ban on entering Oman <sup>[20](#o20)</sup>. A worker who got his own visa applies for BMET clearance himself ([Step 7: Orientation, BMET clearance, insurance, a loan and the flight](#step-7-orientation-bmet-clearance-insurance-a-loan-and-the-flight)) <sup>[7](#o7)</sup>. Sources disagree on whether BMET still takes such an application, so ask BMET first (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    > **Need to know**
    > - Before the suspension, what did a relative in Oman charge for a single company visa, and is a single visa attested by the Muscat Embassy before BMET clears it?
@@ -745,18 +742,18 @@ What happens in practice: a former official of BAIRA (the Bangladesh Association
 
 ### 4.8 Step 7: Orientation, BMET clearance, insurance, a loan and the flight
 
-1. <a id="step-7-orientation-bmet-clearance-insurance-a-loan-and-the-flight-item-1"></a>**Do the compulsory 3-day PDO** (pre-departure orientation) at one of 70 training institutes: apply on OEP and pay the institute's fee against a money receipt <sup>[7](#o7), [10](#o10)</sup>.
+1. <a id="step-7-orientation-bmet-clearance-insurance-a-loan-and-the-flight-item-1"></a>**Do the compulsory 3-day PDO** (pre-departure orientation) at one of 70 training institutes: apply on OEP and pay the institute's fee against a money receipt <sup>[7](#o7), [10](#o10)</sup>. How to book it step by step and download the certificate: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc.
 
    > **Need to know**
-   > - What is the click path for booking the PDO on OEP, and do workers going back to Oman have to repeat it?
+   > - Do workers going back to Oman have to repeat the PDO?
 
 2. <a id="step-7-orientation-bmet-clearance-insurance-a-loan-and-the-flight-item-2"></a>**Get BMET clearance (the smart card).** The smart card is your emigration clearance; with it you need no separate Welfare Board membership <sup>[8](#o8)</sup>.
    1. **If an agency recruited you,** it applies after the visa with its application, the visa copy, the attested contract (where applicable), an attested copy of your registration card, its undertaking on job certainty on Tk 300 non-judicial stamp paper, the original bank pay order for the welfare and smart card fees, and the original source income-tax challan; BMET's emigration branch clears within 3 working days <sup>[7](#o7)</sup>.
-   2. **If you got the visa yourself,** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO with your application, the visa copy, the contract if any, an attested copy of your registration card, a declaration on Tk 300 stamp paper and pay orders for the welfare and insurance fees; 3 working days <sup>[7](#o7)</sup>.
+   2. **If you got the visa yourself,** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO with your application, the visa copy, the contract if any, an attested copy of your registration card, a declaration on Tk 300 stamp paper and pay orders for the welfare and insurance fees; 3 working days <sup>[7](#o7)</sup>. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
    3. **Fees:**
       - welfare fee: Tk 5,500 from 1 October 2026 <sup>[94](#o94)</sup>;
       - insurance premium: Tk 1,000, once <sup>[10](#o10)</sup>;
-      - clearance (smart card) fee: Tk 250 per worker, on either route <sup>[7](#o7)</sup>;
+      - clearance (smart card) fee: Tk 250 per worker, on either route (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) <sup>[7](#o7)</sup>;
       - source income tax: Tk 400 (single visa, not attested) or Tk 250 (attested), and Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa <sup>[7](#o7)</sup>.
 
    **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check <sup>[8](#o8)</sup>. Welfare desks at Dhaka, Chattogram and Sylhet airports check smart cards before departure <sup>[7](#o7)</sup>; in 2023-24 they stopped 1,098 travellers with no or fake clearance <sup>[95 (2024)](#o95)</sup>. **If it goes wrong:** BMET Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd; then the Additional Director General (Employment), 02-48321949, adgemp@bmet.gov.bd <sup>[7](#o7)</sup>.

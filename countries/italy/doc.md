@@ -120,7 +120,7 @@ Bangladesh sets no legal maximum for Italy: the Ministry's 2017 migration-cost c
 - bank draft charge: Tk 270 [M0020];
 - revenue stamp: EUR 16 (about Tk 2,200) [N0138, G0001];
 - the flight to Italy, paid by the worker [N0138];
-- BMET's fees: a Tk 5,500 welfare fee, Tk 1,000 insurance and a Tk 250 clearance fee ("Work visa: Decreto Flussi worker (non-seasonal)", Step 6) [B0140, B0131, B0133].
+- BMET's fees: a Tk 5,500 welfare fee, Tk 1,000 insurance and a Tk 250 clearance fee (abolished in December 2024, still in BMET's charter) ("Work visa: Decreto Flussi worker (non-seasonal)", Step 6) [B0140, B0131, B0133].
 
 The contract of stay commits the employer to pay your journey home [W0067]. Workers have complained that the whole cost should be no more than Tk 2 to 2.5 lakh [N0137].
 
@@ -305,7 +305,7 @@ The Decreto Flussi ("flows decree") is Italy's yearly quota of foreign workers: 
 
 A worker in Bangladesh can't apply for a nulla osta; only an Italian employer can, for a worker it names at its own choice, so every legal job starts with an employer who knows your name [N0145, N0113]. There is no public list of workers and no list of certified agencies an employer must use [N0113, N0120]. How names reach employers, and who sells them, is in Background (see How a job reaches you, and who takes a cut).
 
-1. **Register on the Overseas Employment Platform (OEP),** the website of BMET (the Bureau of Manpower, Employment and Training) for job-seekers [B0124]. BMET clears no one for work abroad without it, and the Ministry of Expatriates' Welfare warns never to go without BMET clearance (Step 6, item 2) [B0127, B0132].
+1. **Register on the Overseas Employment Platform (OEP),** the website of BMET (the Bureau of Manpower, Employment and Training) for job-seekers [B0124]. BMET clears no one for work abroad without it, and the Ministry of Expatriates' Welfare warns never to go without BMET clearance (Step 6, item 2) [B0127, B0132]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [B0123, B0124]:
 
@@ -361,7 +361,7 @@ A worker in Bangladesh can't apply for a nulla osta; only an Italian employer ca
    - apostille of certificates: Tk 200 a page (Step 4, item 3) [B0156];
    - police clearance, if asked: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December 2026 (Step 4, item 2) [B0153, PF0001];
    - the visa at VFS Global, the Embassy's visa application centre: Tk 21,830 (Step 5, item 2) [M0018, M0019, M0020, W0099];
-   - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee and Tk 250 or Tk 400 source tax (Step 6, item 2) [B0140, B0131, B0133];
+   - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee (abolished in December 2024, still in BMET's charter) and Tk 250 or Tk 400 source tax (Step 6, item 2) [B0140, B0131, B0133];
    - in Italy, the residence permit application: EUR 116.46 or EUR 126.46 (about Tk 16,260 or Tk 17,650) (Step 7, item 3) [K0021, K0022, W0135, W0136, G0001].
 
    What people really pay, and to whom, is in Background (see What you pay, and what you earn and keep).
@@ -568,12 +568,12 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
 
 ### Step 6: Orientation, BMET clearance and the flight
 
-1. **Do the compulsory 3-day pre-departure orientation (PDO)** at one of BMET's 70 training institutes; the institute sets the fee, paid against a money receipt [B0136]. Institute list: [bmet.gov.bd](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6) [B0126]. Download your certificate at [training.oep.gov.bd/pdo-certificate](https://training.oep.gov.bd/pdo-certificate) with your passport or NID number and the captcha [B0141].
+1. **Do the compulsory 3-day pre-departure orientation (PDO)** at one of BMET's 70 training institutes; the institute sets the fee, paid against a money receipt [B0136]. Institute list: [bmet.gov.bd](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6) [B0126]. Download your certificate at [training.oep.gov.bd/pdo-certificate](https://training.oep.gov.bd/pdo-certificate) with your passport or NID number and the captcha [B0141]. How to book it step by step and download the certificate: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc.
 
    > **Need to know**
-   > - How does an Italy-bound worker book a PDO place, and does any institute run an Italy session?
+   > - Does any institute run a PDO session for Italy?
 
-2. **Get BMET clearance (the smart card) yourself.** A worker who got the visa on their own applies at BMET's emigration branch in Dhaka or the Chattogram DEMO; it takes 3 working days [B0132].
+2. **Get BMET clearance (the smart card) yourself.** A worker who got the visa on their own applies at BMET's emigration branch in Dhaka or the Chattogram DEMO; it takes 3 working days [B0132]. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    You'll need [B0132]:
 
@@ -588,7 +588,7 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
 
    - welfare fee to the Wage Earners' Welfare Board (the government's welfare board for migrant workers): Tk 5,500 [B0140];
    - insurance: a one-time Tk 1,000 premium, 5 years' cover, Tk 10 lakh [B0131];
-   - clearance fee: Tk 250 [B0133];
+   - clearance fee: Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) [B0133];
    - source tax on a single visa: Tk 400 (unattested visa) or Tk 250 (attested visa) [B0133].
 
    A woman going on a single visa also needs a no-objection letter from her legal guardian on Tk 150 non-judicial stamp paper [B0142].

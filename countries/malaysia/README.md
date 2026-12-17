@@ -796,7 +796,7 @@ Official fees are about Tk 15,000; the rest pays for the visa trade (the demand 
   - medical Tk 8,000
   - welfare fee Tk 5,500
   - insurance Tk 1,000
-  - clearance Tk 250
+  - clearance Tk 250 (abolished in December 2024, still in BMET's charter)
   - source tax Tk 800 to 1,200
 
 Together these come to about Tk 4.2 to 5.1 lakh <sup>[N16](#n16), [N13](#n13), [N163](#n163), [34](#o34), [10 (2022)](#o10)</sup>. The deal usually also covers the airfare (Tk 45,000 in BOESL's own 2025 costing), the visa and the medical, though the MoU puts all three on the employer <sup>[N130](#n130), [N211](#n211), [18 (2021)](#o18)</sup>. Even official items get padded, such as the medical ([Step 2: Medical check in Bangladesh (Bio-Medical), once your VDR is approved](#step-2-medical-check-in-bangladesh-bio-medical-once-your-vdr-is-approved)) <sup>[N212](#n212)</sup>; Prothom Alo reported in March 2024 that a business in medical tests ran under the same ring of 100 agencies that took Tk 1.5 lakh a worker, and that many who paid Tk 4 to 5 lakh on average found no job on arrival <sup>[N43 (2024)](#n43)</sup>. When each part is paid: see [How it is paid](#how-it-is-paid).
@@ -1098,7 +1098,7 @@ How the job order passes from the employer through the agencies to you is in Bac
 - the passport: Tk 4,025 to Tk 10,350 by validity and speed ([Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[69](#o69)</sup>;
 - police clearance: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) ([Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[70](#o70), [71](#o71)</sup>;
 - pre-departure orientation: Tk 200 at Feni Technical Training Centre ([Step 6, item 1: Do the compulsory 3-day pre-departure orientation (PDO)](#step-6-orientation-bmet-clearance-and-the-flight-item-1)) <sup>[1](#o1), [72](#o72)</sup>;
-- at BMET clearance ([Step 6, item 3: BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)): Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee, and source tax of Tk 800 (unskilled) or Tk 1,200 (skilled) <sup>[73](#o73), [23](#o23), [1](#o1)</sup>.
+- at BMET clearance ([Step 6, item 3: BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)): Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee (abolished in December 2024, still in BMET's charter), and source tax of Tk 800 (unskilled) or Tk 1,200 (skilled) <sup>[73](#o73), [23](#o23), [1](#o1)</sup>.
 
 **The cap and what workers really pay.** The 2022 cap on everything the worker pays in Bangladesh, agency charge included, was Tk 78,990; 2022-24 workers reportedly paid an average Tk 5.44 lakh <sup>[10 (2022)](#o10), [N16](#n16)</sup>. Details are in Background ([What you pay, and what you earn and keep](#what-you-pay-and-what-you-earn-and-keep)) <sup>[N16](#n16)</sup>.
 
@@ -1116,7 +1116,7 @@ There are three routes to a job, and all start with OEP registration ([Step 1, i
 
 Whatever the route, the checks that tell a real job from a fake are [Step 1: Find a real job](#step-1-find-a-real-job), items 4, 6 and 7, [Step 1: Find a real job](#step-1-find-a-real-job), "The trap" and [Step 1: Find a real job](#step-1-find-a-real-job), "Before paying".
 
-1. <a id="step-1-find-a-real-job-item-1"></a>**Register on the Overseas Employment Platform (OEP),** BMET's website for job-seekers. Agencies must pick workers from BMET's database of registered job-seekers, and BMET clears no one outside it <sup>[18 (2021)](#o18), [32](#o32)</sup>.
+1. <a id="step-1-find-a-real-job-item-1"></a>**Register on the Overseas Employment Platform (OEP),** BMET's website for job-seekers. Agencies must pick workers from BMET's database of registered job-seekers, and BMET clears no one outside it <sup>[18 (2021)](#o18), [32](#o32)</sup>. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need <sup>[74](#o74), [68](#o68), [2](#o2), [N296](#n296)</sup>:
 
@@ -1671,7 +1671,7 @@ Before you fly, make three checks; after you land, one more.
 
 1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the compulsory 3-day pre-departure orientation (PDO)** at a BMET training institute (list with contacts on [BMET's website](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6)) <sup>[1](#o1), [79](#o79), [80](#o80)</sup>. You'll need your OEP registration and passport or NID number <sup>[23](#o23), [124](#o124)</sup>.
 
-   1. Apply on OEP, then download the enrollment card at [training.oep.gov.bd/pdo-enrollment-card](https://training.oep.gov.bd/pdo-enrollment-card) with your passport or NID number and the captcha <sup>[23](#o23), [124](#o124)</sup>.
+   1. Apply on OEP (the steps: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc), then download the enrollment card at [training.oep.gov.bd/pdo-enrollment-card](https://training.oep.gov.bd/pdo-enrollment-card) with your passport or NID number and the captcha <sup>[23](#o23), [124](#o124)</sup>.
    2. Attend all 3 days and pay against a money receipt (Tk 200 at Feni Technical Training Centre, which says to pay no more) <sup>[1](#o1), [72](#o72)</sup>.
    3. Download your certificate at [training.oep.gov.bd/pdo-certificate](https://training.oep.gov.bd/pdo-certificate) with your passport or NID number; it is the only real one <sup>[125](#o125)</sup>.
 
@@ -1695,11 +1695,11 @@ Before you fly, make three checks; after you land, one more.
 
    - Tk 5,500 to the Wage Earners' Welfare Board (the government's welfare board for migrant workers) <sup>[73](#o73)</sup>;
    - a one-time Tk 1,000 insurance premium (5 years' cover, Tk 10 lakh) <sup>[23](#o23)</sup>; the Welfare Board's director general said in May 2024 that it is paid in the name of zero-cost BOESL workers too, giving them the five years' cover and the Board's other help <sup>[N79 (2024)](#n79)</sup>;
-   - a Tk 250 clearance fee <sup>[1](#o1)</sup>;
+   - a Tk 250 clearance fee (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) <sup>[1](#o1)</sup>;
    - source tax of Tk 800 (unskilled) or Tk 1,200 (skilled) on a group visa <sup>[1](#o1)</sup>.
 
    > **Need to know**
-   > - Does the Tk 250 clearance fee still apply, given the Ministry reportedly abolished the smart card fee in December 2024 <sup>[N322 (2024)](#n322)</sup>?
+   > - Does the Tk 250 clearance fee still apply, given that the Ministry abolished the smart card fee in December 2024 <sup>[N322 (2024)](#n322)</sup>, or has any worker paid it since?
 
    **If you got your visa yourself,** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO with <sup>[1](#o1)</sup>:
 
@@ -1709,6 +1709,8 @@ Before you fly, make three checks; after you land, one more.
    - an attested copy of your OEP card;
    - a declaration on Tk 300 stamp paper;
    - the original pay order for the welfare fee and insurance.
+
+   This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check; airport welfare desks at Dhaka, Chattogram and Sylhet stop workers with no or a fake smart card <sup>[122](#o122), [1](#o1), [127 (2024)](#o127)</sup>.
 
@@ -3203,7 +3205,7 @@ You'll need <sup>[1](#o1)</sup>:
 - a declaration on Tk 300 non-judicial stamp paper;
 - a pay-order for the fees.
 
-Apply yourself at BMET's emigration branch in Dhaka (BMET head office: 89/2 Kakrail, Dhaka-1000) or the District Employment and Manpower Office in Chattogram; it takes 3 working days <sup>[1](#o1), [102 (2021)](#o102)</sup>. Fees and the smart card checked at the airport are as in [Work visa: company worker (PLKS), Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight) <sup>[1](#o1)</sup>. Problems: Director (Emigration), +8802222222415, diremi@bmet.gov.bd <sup>[1](#o1)</sup>.
+Apply yourself at BMET's emigration branch in Dhaka (BMET head office: 89/2 Kakrail, Dhaka-1000) or the District Employment and Manpower Office in Chattogram; it takes 3 working days <sup>[1](#o1), [102 (2021)](#o102)</sup>. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc). Fees and the smart card checked at the airport are as in [Work visa: company worker (PLKS), Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight) <sup>[1](#o1)</sup>. Problems: Director (Emigration), +8802222222415, diremi@bmet.gov.bd <sup>[1](#o1)</sup>.
 
 > **Need to know**
 > - What are the emigration branch's opening hours?

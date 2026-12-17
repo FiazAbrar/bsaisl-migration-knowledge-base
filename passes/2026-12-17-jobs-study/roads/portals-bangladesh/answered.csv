@@ -1,0 +1,32 @@
+guide,question,answered,fact ids
+faq,"Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December or Tk 500?",yes,"PF0001, departure PV0004 (Tk 500 is the rate before December 2024, D0103)"
+faq,"Can the PDO still be booked through the Ami Probashi app, or only on OEP?",yes,"PV0015, PV0016, PV0029-PV0042"
+faq,"Does the Ami Probashi app still give clearance in 2026, or is OEP the only route?",yes,"PV0016, CQ0222"
+faq,(new) Can a worker with his own visa still get clearance without an agency?,half,"F0106, PV0045-PV0051, PV0066: charter and ILO say yes; two people say no; OEP shows the button only to some accounts"
+departure,"How long does a PCC take in 2026, and what is the usual delay at the address check?",half,PV0008 (one channel: within a week of meeting the police)
+departure,"What does a DEMO charge, officially and in practice, for registration and fingerprints in 2026?",half,registration Tk 200 (faq F0215); the fingerprint itself not found
+departure,"How does a worker appeal an ""unfit"" result?",no,Malaysia only: a suspected lung problem is retested after treatment (PV0032)
+departure,"What is the street price for a ""fast"" PCC through a broker in 2026?",no,
+services,"Do the CV builder and the online-doctor service still run in 2026, and what does a consultation cost?",half,PV0020 still offered on 17 Dec 2026; price not shown
+services,"Is the disabled-child allowance open to new applicants in 2026, and when?",yes,"PV0021-PV0023, PV0011-PV0014 (and the amount was out of date: Tk 2,000 for 7 years)"
+services,"After a MyGov approval, does the worker still have to go to the branch, and how many visits?",no,no borrower who used MyGov was found; branch borrowers: a home visit and 12 to 13 working days
+dalal-scams,"How many agencies hold a valid licence now, and on which BMET page is the current list?",yes,"faq PV0059: 2,203 Active on 17 December 2026"
+saudi-arabia,What is the menu path to OEP's complaint form?,yes,dalal-scams PV0001-PV0012
+saudi-arabia,"Does the Ami Probashi app still enrol workers in the PDO, and is the Tk 100 platform charge also taken on OEP?",yes,"faq PV0016, PV0034 (Tk 200 plus Tk 2 on OEP)"
+saudi-arabia,"Since September 2025, has BMET's emigration branch cleared a Saudi single visa for a worker who applied without an agency?",no,no case found
+"faq; dalal-scams; qatar; singapore; saudi-arabia",What is the name of BMET's visa-check app?,no,none found on Google Play on 17 December 2026; apps called BMET and BMET Check there belong to foreign firms
+united-arab-emirates,"Can a complaint against a recruiting agency be filed with BMET online, and which form does it use?",yes,dalal-scams PV0001-PV0012
+qatar,What is the OEP registration fee in 2026?,yes,"faq F0215, PV0011"
+qatar,What is the click path for booking the PDO on OEP?,yes,faq PV0029-PV0042
+qatar,"Is the police clearance fee Tk 1,500 or Tk 500?",yes,PF0001
+jordan,What is the OEP registration fee in 2026?,yes,"faq F0215, PV0011"
+jordan,What is the click path for booking the PDO on OEP?,yes,faq PV0029-PV0042
+jordan,"Is the police clearance fee Tk 1,500 or Tk 500?",yes,PF0001
+oman,"What is the click path for booking the PDO on OEP, and do workers going back to Oman have to repeat it?",half,faq PV0029-PV0042; repeat not found
+oman,"Is the police clearance fee Tk 1,500 or Tk 500?",yes,PF0001
+singapore,What is the click path for booking the PDO on OEP?,yes,faq PV0029-PV0042
+singapore,"Is the police clearance fee Tk 1,500 or Tk 500?",yes,PF0001
+south-korea,"Is the police clearance fee Tk 1,500 or Tk 500?",yes,PF0001
+italy,"How does an Italy-bound worker book a PDO place, and does any institute run an Italy session?",half,faq PV0029-PV0042; Italy session not found
+malaysia; maldives; united-arab-emirates,Is the Tk 250 clearance fee still charged?,half,"faq PV0057, PV0058 (abolished December 2024, reported free September 2026) against F0221 (charter, September 2026)"
+faq,"How does a worker abroad whose MRP and NID differ get the NID corrected or the e-passport issued?",half,"PV0069: the passport is reissued with the NID's details, at home and abroad; correcting the NID from abroad not found"

@@ -18,6 +18,15 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Saudi apps and sites, step by step; household workers do have 60 days · agent for Abrar
+
+- **Corrected, and urgent:** earlier today the guide said a household worker reported absent doesn't have 60 days. The Saudi labour ministry's pages say he or she does: 60 days from the day the work stopped or the report was made; in the first two years only to leave for good, after two years to leave or move. "Absent from work" may show only after they are over, so the guide says to act the same day. Changed in every sentence, in the Saudi and Jobs guides.
+- **Done:** from 34 how-to videos, read by sound and by what is on the screen, and the ministry's own pages: Absher, Qiwa and Tawakkalna, reading your contract, checking iqama and permit, changing employer, leave and final exit, the HRSD app's exit permit, wage enforcement on Najiz, the skill test, GOSI, sending money. 146 facts (SV). Older facts from four channels now open at the minute.
+- **Warnings added:** the embassy's final exit paper says you claim no wages; a permanent work ban box on an exit form; a valid exit permit blocks a Qiwa transfer.
+- **Where:** `countries/saudi-arabia/`, `global/jobs/`, `global/faq/`, `passes/2026-12-17-jobs-study/roads/portals-saudi/`. The tool is `scripts/watch_screen.py`, the method `atlas/PORTALS.md`.
+- **Checked by:** a fresh checker, against the ministry's Arabic pages and the saved files. Every point is fixed. absher.sa, qiwa.sa, najiz.sa and chi.gov.sa couldn't be opened from here.
+- **Open:** where a household worker files his own exit request; nobody was filmed filing on Najiz.
+
 ## 2026-12-17 · What people who went say: Cyprus, Malta, Mauritius, Fiji, Seychelles, Russia, Belarus, Kyrgyzstan, Mongolia, Spain, France, Australia · agent for Abrar
 
 - **Why:** the last of the three waves of the YouTube study. Every destination we know of is now covered.
@@ -32,6 +41,18 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Where:** `global/other-destinations/`, `countries/kyrgyzstan/`, `global/illegal-routes/`, `global/dalal-scams/`, `global/faq/`, `global/jobs/`, `global/services/`, `passes/2026-12-17-jobs-study/`.
 - **Checked by:** one fresh checker per group, against the saved sources, transcripts, laws and official pages. Every problem is fixed, or the reason is in `findings.md`. Nobody who has been through it has read any of it yet. No phone number was rung.
 - **Open:** France's new instructions (expected by the end of the year); the seven men in Russia (about 20 December); the men coming home from Mongolia (about 26 December); whether Malta's fees became law.
+## 2026-12-17 · The steps everyone does in Bangladesh, from how-to videos and the portals themselves · agent for Abrar
+
+- **Why:** the bot had to send people to several country guides for these steps, and several had changed in 2025 and 2026.
+- **Done:** 29 videos transcribed and 26 cited (11 of them from October to December 2026), each step checked against the public pages of OEP, the police, Wafid, the Welfare Board and the passport department. Each task now has its steps in one guide, and the others point there.
+  - FAQ: registering on OEP (with the live photo asked for since November 2026, and corrections at the district office since 16 October), BMET fingerprints and how to check them, the PDO, clearance with and without an agency, and seeing on your own phone whether the agency has applied.
+  - Departure: passport, passport correction, police clearance, the Gulf medical and reading its result yourself.
+  - Services: what loan borrowers say, the Welfare Board's online applications, the disabled child's allowance. Dalal scams: the OEP complaint form box by box, and what complaints bring.
+  - Wrong before: "apply for clearance yourself" was told as certain in 13 country guides, and BMET's visa-check app can't be found on Google Play; the disabled child's allowance (Tk 2,000 for 7 years, not Tk 1,000 for 5); the Tk 250 smart card fee (abolished in December 2024, still in BMET's charter); in the Saudi guide, OEP's "Employee Card" page is the registration card, not the clearance card, and the PDO certificate is now reported valid for a year.
+- **Where:** `global/faq`, `global/departure`, `global/services`, `global/dalal-scams`; short pointers and corrected lines in 16 country guides; facts PV; `passes/2026-12-17-jobs-study/roads/portals-bangladesh/` (transcripts, `answered.csv`: 18 questions answered, 8 half, 5 not).
+- **Checked by:** a fresh checker (`check.md` in that folder); all 18 points fixed. One went further than the check: the passport department's own page for the correction form works, and its circular of December 2022 says a passport follows the NID. Build, `kb:check`, quotes.
+- **Tried and dropped:** the model that reads the picture invents web addresses, so addresses come only from the sites. OEP's inner pages need a login: their words were read from the text the login page sends to every visitor, so a page named there may be switched off. The page's own code shows the New Application button for one's own clearance only to some accounts.
+- **Open:** does BMET still clear a worker who applies alone; does the fingerprint cost anything; nobody found who took the PKB loan through MyGov; a BMET notice for the one-year PDO certificate.
 
 ## 2026-12-17 · What people who went say: Romania, Bulgaria and the Balkans · agent for Abrar
 

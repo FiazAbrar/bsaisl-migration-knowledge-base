@@ -505,7 +505,7 @@ Official fees are about Tk 15,000; the rest pays for the visa trade (the demand 
   - medical Tk 8,000
   - welfare fee Tk 5,500
   - insurance Tk 1,000
-  - clearance Tk 250
+  - clearance Tk 250 (abolished in December 2024, still in BMET's charter)
   - source tax Tk 800 to 1,200
 
 Together these come to about Tk 4.2 to 5.1 lakh [A0002, A0028, YE0020, Z0164, R0008]. The deal usually also covers the airfare (Tk 45,000 in BOESL's own 2025 costing), the visa and the medical, though the MoU puts all three on the employer [YI0025, YI0022, YI0023, W0027]. Even official items get padded, such as the medical (Step 2) [D0021]; Prothom Alo reported in March 2024 that a business in medical tests ran under the same ring of 100 agencies that took Tk 1.5 lakh a worker, and that many who paid Tk 4 to 5 lakh on average found no job on arrival [MA0004]. When each part is paid: see How it is paid.
@@ -773,7 +773,7 @@ How the job order passes from the employer through the agencies to you is in Bac
 - the passport: Tk 4,025 to Tk 10,350 by validity and speed (Step 4) [D0049];
 - police clearance: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (Step 4) [I0040, PF0001];
 - pre-departure orientation: Tk 200 at Feni Technical Training Centre (Step 6, item 1) [B0036, I0027];
-- at BMET clearance (Step 6, item 3): Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee, and source tax of Tk 800 (unskilled) or Tk 1,200 (skilled) [B0043, B0008, B0028].
+- at BMET clearance (Step 6, item 3): Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee (abolished in December 2024, still in BMET's charter), and source tax of Tk 800 (unskilled) or Tk 1,200 (skilled) [B0043, B0008, B0028].
 
 **The cap and what workers really pay.** The 2022 cap on everything the worker pays in Bangladesh, agency charge included, was Tk 78,990; 2022-24 workers reportedly paid an average Tk 5.44 lakh [R0008, A0001]. Details are in Background ([What you pay, and what you earn and keep](#what-you-pay-and-what-you-earn-and-keep)) [A0001].
 
@@ -789,7 +789,7 @@ There are three routes to a job, and all start with OEP registration (Step 1, it
 
 Whatever the route, the checks that tell a real job from a fake are Step 1, items 4, 6 and 7, Step 1, "The trap" and Step 1, "Before paying".
 
-1. **Register on the Overseas Employment Platform (OEP),** BMET's website for job-seekers. Agencies must pick workers from BMET's database of registered job-seekers, and BMET clears no one outside it [W0027, W0030].
+1. **Register on the Overseas Employment Platform (OEP),** BMET's website for job-seekers. Agencies must pick workers from BMET's database of registered job-seekers, and BMET clears no one outside it [W0027, W0030]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [G0035, B0139, G0001, G0037]:
 
@@ -1332,7 +1332,7 @@ Before you fly, make three checks; after you land, one more.
 
 1. **Do the compulsory 3-day pre-departure orientation (PDO)** at a BMET training institute (list with contacts on [BMET's website](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6)) [B0036, G0048, G0049]. You'll need your OEP registration and passport or NID number [B0012, I0007].
 
-   1. Apply on OEP, then download the enrollment card at [training.oep.gov.bd/pdo-enrollment-card](https://training.oep.gov.bd/pdo-enrollment-card) with your passport or NID number and the captcha [B0012, I0007].
+   1. Apply on OEP (the steps: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc), then download the enrollment card at [training.oep.gov.bd/pdo-enrollment-card](https://training.oep.gov.bd/pdo-enrollment-card) with your passport or NID number and the captcha [B0012, I0007].
    2. Attend all 3 days and pay against a money receipt (Tk 200 at Feni Technical Training Centre, which says to pay no more) [B0036, I0027].
    3. Download your certificate at [training.oep.gov.bd/pdo-certificate](https://training.oep.gov.bd/pdo-certificate) with your passport or NID number; it is the only real one [I0008].
 
@@ -1356,11 +1356,11 @@ Before you fly, make three checks; after you land, one more.
 
    - Tk 5,500 to the Wage Earners' Welfare Board (the government's welfare board for migrant workers) [B0043];
    - a one-time Tk 1,000 insurance premium (5 years' cover, Tk 10 lakh) [B0008]; the Welfare Board's director general said in May 2024 that it is paid in the name of zero-cost BOESL workers too, giving them the five years' cover and the Board's other help [MP0044];
-   - a Tk 250 clearance fee [B0028];
+   - a Tk 250 clearance fee (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) [B0028];
    - source tax of Tk 800 (unskilled) or Tk 1,200 (skilled) on a group visa [B0028].
 
    > **Need to know**
-   > - Does the Tk 250 clearance fee still apply, given the Ministry reportedly abolished the smart card fee in December 2024 [D0059]?
+   > - Does the Tk 250 clearance fee still apply, given that the Ministry abolished the smart card fee in December 2024 [D0059], or has any worker paid it since?
 
    **If you got your visa yourself,** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO with [B0029]:
 
@@ -1370,6 +1370,8 @@ Before you fly, make three checks; after you land, one more.
    - an attested copy of your OEP card;
    - a declaration on Tk 300 stamp paper;
    - the original pay order for the welfare fee and insurance.
+
+   This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check; airport welfare desks at Dhaka, Chattogram and Sylhet stop workers with no or a fake smart card [B0058, B0038, B0128].
 
@@ -2672,7 +2674,7 @@ You'll need [B0029]:
 - a declaration on Tk 300 non-judicial stamp paper;
 - a pay-order for the fees.
 
-Apply yourself at BMET's emigration branch in Dhaka (BMET head office: 89/2 Kakrail, Dhaka-1000) or the District Employment and Manpower Office in Chattogram; it takes 3 working days [B0029, G0026]. Fees and the smart card checked at the airport are as in [Work visa: company worker (PLKS), Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight) [B0030, B0038]. Problems: Director (Emigration), +8802222222415, diremi@bmet.gov.bd [B0031].
+Apply yourself at BMET's emigration branch in Dhaka (BMET head office: 89/2 Kakrail, Dhaka-1000) or the District Employment and Manpower Office in Chattogram; it takes 3 working days [B0029, G0026]. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc). Fees and the smart card checked at the airport are as in [Work visa: company worker (PLKS), Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight) [B0030, B0038]. Problems: Director (Emigration), +8802222222415, diremi@bmet.gov.bd [B0031].
 
 > **Need to know**
 > - What are the emigration branch's opening hours?

@@ -338,7 +338,7 @@ Pay the Bangladeshi agency only through the bank, into the agency's own bank acc
 
    For a construction worker approved without the required certificate, the employer pays S$900, classed as "Unskilled" [R0008]. From 2028 the R2 levy rises to S$800 in process and S$600 in marine shipyard [R0020, R0029, R0049]. At least 10% of a firm's construction workers must be R1 before it can hire or renew R2 workers [R0009].
 
-5. **Register on OEP.** OEP (the Overseas Employment Platform, BMET's online system; BMET is the Bureau of Manpower, Employment and Training) is where you apply online for training at a TTC (Technical Training Centre), the compulsory pre-departure orientation and emigration clearance [B0030, B0004].
+5. **Register on OEP.** OEP (the Overseas Employment Platform, BMET's online system; BMET is the Bureau of Manpower, Employment and Training) is where you apply online for training at a TTC (Technical Training Centre), the compulsory pre-departure orientation and emigration clearance [B0030, B0004]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [B0001, B0002, KB0001]:
    - your NID (national ID card);
@@ -381,9 +381,6 @@ Get these ready before the employer applies: the Work Permit can't outlast your 
 
    1. Open pcc.police.gov.bd, register, log in and press Apply; fill in personal details, then addresses, upload the scans, check and submit; nothing can be changed afterwards [B0014, B0015].
    2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank (the central bank) or Sonali Bank branch, or online by card with a service charge [B0014, PF0001].
-
-      > **Need to know**
-      > - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance) [B0014, B0018, PF0001]?
 
    3. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969 [B0016].
    4. Collect it with a copy of your passport or application [B0016]. If you apply from abroad, someone else can collect it if you upload, with the application, an attested authorisation letter naming them and their NID number [B0017]. Certificates are issued in English [B0018].
@@ -508,7 +505,7 @@ Employers often hire on the recommendation of migrant workers [R0231], and worke
    1. Enter your date of birth and passport number, or the FIN (Foreign Identification Number) printed on the IPA [R0238, R0244].
    2. Read the status of applications made in the last 6 months; to see the salary MOM holds for you, enter the Date of Application from the IPA [R0243, R0239].
    3. Save the result as a PDF; it is stamped with the date and time of your check [R0243].
-   4. For a second check, go to BMET in Dhaka or your DEMO: BMET checks job visas free within 3 working days and checks Singapore's online, and has a visa-check app on Google Play [B0045, B0047]. Bring the visa (for Singapore, the IPA) and, where it applies, a copy of the passport page with the visa stamp [B0046].
+   4. For a second check, go to BMET in Dhaka or your DEMO: BMET checks job visas free within 3 working days and checks Singapore's online [B0045, B0047]. BMET's charter of September 2026 says it has a visa-check app on Google Play [B0045], but on 17 December 2026 we found none by BMET there [PV0001]. The apps called "BMET" and "BMET Check" belong to private firms in India and the UAE: don't type your passport number into them. Bring the visa (for Singapore, the IPA) and, where it applies, a copy of the passport page with the visa stamp [B0046].
 5. **If the job or salary differs from what you were promised,** contact the employer or EA before you travel; you may refuse the offer [R0240, R0241]. Your name and passport details on the IPA must match your passport exactly, or you will be refused entry; the employer must correct any error [R0073].
 6. **Mind the deadline.** The IPA states how long it is valid: the window to enter Singapore [R0089]. The employer can extend it once, by up to 1 month, at least 1 week before it expires [R0090].
 7. **If MOM rejects the application,** only the employer or the EA that applied can appeal, in myMOM Portal, within 30 days of the rejection; MOM won't take an appeal from you, and 90% of appeals are decided within 3 weeks [KG0038, KG0040, KG0039, KG0041].
@@ -531,21 +528,18 @@ Ask for a copy of the security bond acknowledgement letter, which MOM tells empl
 > **Need to know**
 > - Do Singapore employers or agencies require a medical test in Bangladesh before the IPA, at which centres, and at what cost?
 
-1. **Do the compulsory 3-day pre-departure orientation (PDO)** at one of 70 training institutes: apply on OEP and pay the institute's fee against a money receipt [B0029, B0030]. A Dhaka agency's Singapore checklist says only first-time workers take it, and booking it needs your BMET registration and passport number [B0291].
-
-   > **Need to know**
-   > - What is the click path for booking the PDO on OEP?
+1. **Do the compulsory 3-day pre-departure orientation (PDO)** at one of 70 training institutes: apply on OEP and pay the institute's fee against a money receipt [B0029, B0030]. How to book it step by step and download the certificate: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc. A Dhaka agency's Singapore checklist says only first-time workers take it, and booking it needs your BMET registration and passport number [B0291].
 
 2. **No IPA attestation is needed any more.** Since 18 April 2025 the Bangladesh High Commission in Singapore no longer attests IPAs, by a Ministry of Expatriates' Welfare decision of 17 April 2025 (memo 49.00.0000.048.11.017.21.119) [B0287, B0288].
 
 3. **Get BMET clearance (the smart card).** The smart card is your emigration clearance. With it you need no separate Welfare Board membership, your family gets a Tk 3 lakh grant from the Board if you die in the country the clearance is for, and you are insured (item 4) [B0039, B0106, B0031].
    In practice, for Singapore an agency in Dhaka lists: the IPA, the passport, an updated BMET registration, fingerprints given in your own district, and the PDO certificate if it is your first time, or, if you have gone before, the passport's photo page and the page with your last clearance and agency (RL) stamp [B0289]. Without that old stamp page, a returning worker has to do the training again [B0290].
    1. **If an agency recruited you,** it applies after the visa with its application, the visa copy, the attested contract (where applicable), an attested copy of your registration card, its undertaking on job certainty on Tk 300 non-judicial stamp paper, the original bank pay order for the welfare and smart card fees, and the original source income-tax challan; BMET's emigration branch clears within 3 working days [B0032, B0033].
-   2. **If you got the visa yourself,** apply at BMET's emigration branch in Dhaka or the Chattogram district employment and manpower office with your application, the visa copy, the contract (if any), an attested copy of your registration card, a declaration on Tk 300 stamp paper and pay orders for the welfare and insurance fees; 3 working days [B0037]. A construction IPA that came through a test centre is cleared only through the SO enlisted for that centre (Step 4) [R0191].
+   2. **If you got the visa yourself,** apply at BMET's emigration branch in Dhaka or the Chattogram district employment and manpower office with your application, the visa copy, the contract (if any), an attested copy of your registration card, a declaration on Tk 300 stamp paper and pay orders for the welfare and insurance fees; 3 working days [B0037]. A construction IPA that came through a test centre is cleared only through the SO enlisted for that centre (Step 4) [R0191]. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
    3. **Fees:**
       - welfare fee: Tk 5,500 from 1 October 2026 [B0034];
       - insurance premium: Tk 1,000, once [B0031];
-      - clearance (smart card) fee: Tk 250 per worker, on either route [B0035, B0036, B0033];
+      - clearance (smart card) fee: Tk 250 per worker, on either route (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) [B0035, B0036, B0033];
       - source income tax: Tk 400 (single visa, not attested) or Tk 250 (attested), and Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa [B0035].
 
       > **Need to know**
@@ -2664,7 +2658,7 @@ Up to USD 10,000 in foreign currency comes in without declaring, and the same pe
    > **Need to know**
    > - Which RAISE services continue after June 2026 [B0161, B0162]?
 3. **BRAC Migration Programme.** BRAC, a development organisation founded in Bangladesh in 1972, runs a Migration Programme that gives returnees airport help, counselling, help to start earning, and legal assistance [B0163, B0164].
-4. **Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level), reserves 0.5% of HSC admission seats for them, and pays disabled children Tk 1,000 a month for 5 years (at most 2 children per worker) [B0165, B0166].
+4. **Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them [B0165, B0166]. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child [PV0002], at most 2 children per worker [PV0003] (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
 5. **If your family is threatened** or its property seized, apply to WEWB directly or through the expatriate welfare branch of the district Deputy Commissioner's (DC's) office or the DEMO (district employment and manpower office); WEWB writes to the local administration, such as the Deputy Commissioner or Superintendent of Police [B0167, B0168].
 6. **Savings.** An NRCTA can be kept after coming home for good, and Probash pension contributions can continue in taka (Sending money home) [B0081, B0089].
 

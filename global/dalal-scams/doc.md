@@ -100,7 +100,7 @@ MOHRE says that anyone who meets these signs after a job offer should stop the p
 
 **Check before paying:**
 
-1. **At BMET or your DEMO:** take a copy of the visa or demand letter (and, where relevant, the passport page with the visa) to BMET, 89/2 Kakrail, Dhaka-1000, or your DEMO; the check is free and takes 3 working days [S0158, S0063]. BMET checks Saudi, Qatar, Bahrain, Singapore and UAE visas online, and its visa-check app is on Google Play [S0067].
+1. **At BMET or your DEMO:** take a copy of the visa or demand letter (and, where relevant, the passport page with the visa) to BMET, 89/2 Kakrail, Dhaka-1000, or your DEMO; the check is free and takes 3 working days [S0158, S0063]. BMET checks Saudi, Qatar, Bahrain, Singapore and UAE visas online [S0067]. BMET's charter of September 2026 says it has a visa-check app on Google Play [S0067], but on 17 December 2026 we found none by BMET there [PV0018]. The apps called "BMET" and "BMET Check" belong to private firms in India and the UAE: don't type your passport number into them.
 2. **On the destination's own system:**
    - Saudi Arabia: KSA Visa Track, with the visa or application number and your passport number (Saudi Arabia doc: Work visa: company worker, Step 7: Check the visa yourself) [S0066].
    - Malaysia: MyIMMs application status, with the employer's registration number and application number (Malaysia doc: Work visa: company worker (PLKS), Step 5: Check the visa yourself) [S0206].
@@ -340,7 +340,7 @@ BMET clearance (the "smart card" or emigration clearance) is the government's pe
 - a BMET card or clearance supplied by the dalal or office itself [S0024];
 - a "clearance" for a country where the ministry has stopped clearances without its approval: since 4 Nov 2026 these include Serbia, Moldova, Belarus, Congo, Russia, Japan, Iraq, Laos, Vietnam, Cambodia, Ukraine and Libya [S0127].
 
-**Check before paying:** whether a BMET emigration clearance or card exists can be checked on the page of the WEWB (Wage Earners' Welfare Board), portal.wewb.gov.bd/bmet-wewbm-check [VS0035]. Police clearance certificates are forged too, with QR codes that lead to a fake website: apply only on pcc.police.gov.bd (Saudi Arabia doc: Work visa: company worker, Step 6: Give the agency your papers for the visa (start before Step 5)) [S0084].
+**Check before paying:** whether a BMET emigration clearance or card exists can be checked on the page of the WEWB (Wage Earners' Welfare Board), portal.wewb.gov.bd/bmet-wewbm-check [VS0035]. You can also see in your own OEP account which agency applied for you and whether the card is ready (see "How do I see whether my agency has applied for my clearance?" in the Frequently asked questions about going abroad doc). Police clearance certificates are forged too, with QR codes that lead to a fake website: apply only on pcc.police.gov.bd (Saudi Arabia doc: Work visa: company worker, Step 6: Give the agency your papers for the visa (start before Step 5)) [S0084].
 
 **Cases:**
 
@@ -853,7 +853,7 @@ Rashed Mahmud, chief executive of Relief Validation Limited, a Bangladeshi docum
 
 ### Complain to BMET
 
-1. **Online:** since 30 July 2026, the worker or a family member can file on OEP's Online Complaint Management Module (OEP is the Overseas Employment Platform, BMET's online system), upload evidence, follow progress and get a notification at each stage [S0045, MB0068, MB0069]. The module, built by BMET and RMMRU (the Refugee and Migratory Movements Research Unit), is to bring every District Employment and Manpower Office (DEMO) and BMET's central complaint handling into one system [MB0068, MB0070].
+1. **Online:** since 30 July 2026 the worker or a family member can file a complaint on OEP, the Overseas Employment Platform, upload evidence, follow it and get a notice at each stage [S0045, MB0068, MB0069]. Steps: see Filing the complaint on OEP, below. The module, built by BMET and RMMRU (the Refugee and Migratory Movements Research Unit), is to bring the complaints made at every district office (DEMO) and at BMET into one system [MB0068, MB0070].
 2. **On paper:** BMET's complaint form (Form Ka) asks for your name, NID (national ID card), passport and BMET smart card numbers, addresses and the agency's or broker's details; hand it in at BMET, 89/2 Kakrail, Dhaka-1000, or your DEMO [S0044, S0063].
 3. **What happens:** free; an inquiry committee holds a hearing, BMET recommends and the ministry decides, within 30 working days [S0043].
 4. **If nothing happens:** BMET's complaint officer, the Director (Employment), diremi@bmet.gov.bd, 01711111544 (3 months); then the ministry Secretary, secretary@probashi.gov.bd (1 month); then grs.gov.bd (3 months) [S0046].
@@ -861,6 +861,28 @@ Rashed Mahmud, chief executive of Relief Validation Limited, a Bangladeshi docum
 Under section 41 of the OEM Act the inquiry must finish within 30 working days, and a proven complaint may be settled by order or arbitration within 3 months of the inquiry's end [S0167, S0168, VS0041]. If an agency refuses to pay an arbitration award, BMET may deduct it from the agency's security deposit, according to a 2026 study by RMMRU [VS0040].
 
 **In practice:** many complaints stay unresolved for years [S0056]. BMET's Director General said in July 2026 that in 2025 BMET settled 500 complaints by the manual process and obtained Tk 10 crore in compensation for migrants [MB0067]. In Cox's Bazar, the DEMO's assistant director said in June 2026 that about 30 complaints lodged with BMET and his office had been settled and reports sent on them; he gave no period [MB0032].
+
+#### Filing the complaint on OEP
+
+The names below are the portal's own, read on 17 December 2026 without logging in. We found nobody who has shown a complaint being filed, so the order of the boxes may differ.
+
+**Have ready:** the agency's RL number or the broker's name and phone number; who took each payment, how much and on what date; photos of receipts, bank slips, the visa and the contract; voice messages or videos; and a photo of your signature, because the form has a box for it [PV0019]. A video or sound file can be up to 10 MB, a receipt or a power of attorney up to 5 MB [PV0009, PV0007, PV0011].
+
+1. Log in at **employee.oep.gov.bd**. A family member can log in with his or her own account. The complaint page shows only in an account that has paid the Tk 200 registration fee [PV0002].
+2. Open the menu and press "বিএমইটি অভিযোগ" (BMET Complaints), then "অভিযোগ দাখিল" (Complaint Submission) [PV0001, PV0003].
+3. Say who the complaint is for, yourself or someone else, and how you are related [PV0004]. Type the worker's name, passport number and the country.
+4. Say whom it is against: the agency, the employer, or a named person such as a broker [PV0005]. For an agency, type its RL number [PV0006]. If you don't know it, look up the name at www.oep.gov.bd/agencies.
+5. Add every person who took money, with the phone number, the amount and the receipt [PV0007].
+6. Write what happened in order, with dates. Upload your proof. For a bigger file, put it on Google Drive and paste the link [PV0010]. There is also a place for a power of attorney, for someone acting for a worker abroad [PV0011].
+7. The form asks whether to keep your information confidential [PV0008].
+8. If the page gives you a reference number, write it down. The stages the portal can show are: received, inquiry officer assigned, inquiry report submitted, established or not established, arbitration, resolved or not resolved, and sent to the ministry [PV0012]. Go to every hearing you are called to.
+
+Keep a copy of everything you send, even if nobody answers: one adviser tells migrants it can serve as proof in a later case [PV0017].
+
+**How complaints ended before the online form.** OKUP, a migrant workers' organisation, studied 85 complaints made to BMET between November 2024 and June 2026, before the form opened on 30 July 2026. 52 were still waiting, 28 were settled and 5 had stopped [PV0013]. Compensation covered 15% of what men had spent and 12% of what women had spent [PV0014]. Half of the settled cases brought Tk 30,000 to 50,000, and most women got Tk 15,000 to 30,000 [PV0020]. 44% waited up to 12 weeks for the first hearing, and 29% were never called [PV0015]. Some complaints vanished from the records although the worker had a receipt [PV0016]. To file with the police instead: see File a police case.
+
+> **Need to know**
+> - Does the OEP complaint form give a reference number at once, and does a hearing notice come by SMS?
 
 ### Complain to the Ministry
 

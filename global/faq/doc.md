@@ -160,7 +160,7 @@ The main Bangladesh-side fees (the full list for Saudi Arabia is in the Saudi do
 - Police clearance: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) on the portal [F0218, PF0001].
 - Welfare fee to the Wage Earners' Welfare Board: Tk 5,500 from 1 October 2026 [F0219].
 - Migrant insurance: Tk 1,000, once [F0220].
-- Smart card (clearance) fee: Tk 250 [F0221].
+- Smart card (clearance) fee: abolished in December 2024 [PV0057], but BMET's charter still lists Tk 250 [F0221].
 - Source income tax at clearance: Tk 250 to 1,200, depending on the visa [F0222].
 
 ### How much will I earn?
@@ -201,7 +201,8 @@ BOESL jobs are not always free to the worker. Its March 2024 call for 200 worker
 
 ### How do I check whether an agency is real?
 
-1. Ask for the agency's RL (recruiting licence) number and find it on OEP's agency list at www.oep.gov.bd/agencies, which shows its name, address, office phone, licence status and validity date [F0046].
+1. Ask for the agency's RL (recruiting licence) number. Open www.oep.gov.bd/agencies in your browser, use the browser's "Find in page" and type the number as the list writes it, RL and four figures with no space, for example RL0579. The row shows the agency's name, address, office phone, licence status and validity date [F0046].
+   On 17 December 2026 BMET's list had 2,862 agencies: 2,203 Active, 258 Expired, 235 Cancelled, 147 Suspended and 19 "Server Locked" [PV0059].
 2. Read the status, not the date: a licence can show "Cancelled" while its validity date is years ahead [F0047]. Recruiting after cancellation is a crime carrying 1 to 2 years' prison [F0048]. Status can change back and forth in court: the withdrawal of 49 agencies' licences on 19 July 2026 was suspended by a High Court order on 15 September 2026, and restored when the Appellate Division's chamber court stayed that order on 30 September, according to the Attorney General [MB0096, MB0097].
 3. Check the job too, because licensed agencies also cheat: workers paid agencies Tk 3 to 4.2 lakh for Qatar jobs and three of them got fake contract letters [F0049, F0050, F0051].
 
@@ -262,10 +263,10 @@ Yes. Taking money on a false promise of a job abroad, keeping a migrant's passpo
 
 ### How do I get a passport, and what does it cost?
 
-Apply for an e-passport exactly as your NID (national ID card) reads; anyone over 20 must use the NID [F0071]. A 48-page, 5-year e-passport costs Tk 4,025 (regular), Tk 6,325 (express) or Tk 8,625 (super express) [F0217]. Pay online through A-Challan, DGePay or ShurjoPay, or at a bank [F0072], and bring the original NID to the passport office [F0073]. Delivery after biometrics is within 15 working days (regular), 7 (express) or 2 (super express) [F0074]. At the Gazipur regional passport office in May 2025, people who paid a dalal Tk 1,000 to 1,500 more went straight to the fingerprint and photo room while others waited hours (see "The passport office" in the Departure bottlenecks doc) [OA0089, OA0090]. Renewing abroad has its own brokers: the opposition leader, Shafiqur Rahman, said on 1 May 2026 that expatriates fall into the hands of brokers and are harassed when they go to renew their passports, despite the missions abroad [GF0086]. A mismatch with the NID traps workers already abroad: the opposition leader, Shafiqur Rahman, told parliament on 10 June 2026 that many expatriates could not get e-passports because their MRP (machine-readable passport) and NID data did not match, through small spelling differences in vowel signs or names or a mismatch in age, and that many abroad were becoming or risked becoming undocumented as a result [CQ0173].
+You can do it yourself: the steps from the website to the counter, what to bring, and how to correct a mistake are in "Applying for the passport yourself" and "Correcting a passport" in the Departure bottlenecks doc. In short: apply for an e-passport exactly as your NID (national ID card) reads; anyone over 20 must use the NID [F0071]. A 48-page, 5-year e-passport costs Tk 4,025 (regular), Tk 6,325 (express) or Tk 8,625 (super express) [F0217]. Pay online through A-Challan, DGePay or ShurjoPay, or at a bank [F0072], and bring the original NID to the passport office [F0073]. Delivery after biometrics is within 15 working days (regular), 7 (express) or 2 (super express) [F0074]. At the Gazipur regional passport office in May 2025, people who paid a dalal Tk 1,000 to 1,500 more went straight to the fingerprint and photo room while others waited hours (see "The passport office" in the Departure bottlenecks doc) [OA0089, OA0090]. Renewing abroad has its own brokers: the opposition leader, Shafiqur Rahman, said on 1 May 2026 that expatriates fall into the hands of brokers and are harassed when they go to renew their passports, despite the missions abroad [GF0086]. A mismatch with the NID traps workers already abroad: the opposition leader, Shafiqur Rahman, told parliament on 10 June 2026 that many expatriates could not get e-passports because their MRP (machine-readable passport) and NID data did not match, through small spelling differences in vowel signs or names or a mismatch in age, and that many abroad were becoming or risked becoming undocumented as a result [CQ0173]. The Home Ministry's rule of December 2022, still on the passport department's website, is that such a passport is reissued with the details on the NID, at home and abroad, on a written application and a signed undertaking [PV0069] (see "Correcting a passport" in the Departure bottlenecks doc).
 
 > **Need to know**
-> - How does a worker abroad whose MRP and NID differ get the NID corrected or the e-passport issued: at the mission, or only in Bangladesh, and with which papers [CQ0173]?
+> - How does a worker abroad whose NID itself is wrong get it corrected: at the mission, or only in Bangladesh [CQ0173]?
 
 ### How much validity must my passport have?
 
@@ -277,10 +278,7 @@ In the 2024 index of Henley & Partners (a London firm), a Bangladeshi passport g
 
 ### How do I get a police clearance certificate?
 
-Apply at pcc.police.gov.bd: register, fill in your details and addresses, upload the scans and submit [F0218, F0076]. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan at Bangladesh Bank or Sonali Bank, or online by card [F0218, PF0001]. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969, and collect it with a copy of your passport [F0077]. The PCC helpdesk is 01320001824 or 01320001825 [F0077]. The full steps are in the Qatar doc, Work visa: company worker, Step 2. Brokers sell forged certificates: police said a ring, whose arrested members were mainly brokers, took Tk 1,23,000 from a man in Banshkhali, Chattogram, in 2026 on a promise of a quick police clearance and gave him a forged one; his brother said he had a criminal case and so had not applied to the police directly (see "Forged documents and impersonation" in the Illegal routes doc) [OB0012, OB0016, OB0025, OB0026].
-
-> **Need to know**
-> - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance) [F0218, F0078, PF0001]?
+Apply at pcc.police.gov.bd: register, fill in your details and addresses, upload the scans and submit [F0218, F0076]. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan at Bangladesh Bank or Sonali Bank, or online by card [F0218, PF0001]. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969, and collect it with a copy of your passport [F0077]. The PCC helpdesk is 01320001824 or 01320001825 [F0077]. The full steps, screen by screen: see "Applying for the police clearance yourself" in the Departure bottlenecks doc. Brokers sell forged certificates: police said a ring, whose arrested members were mainly brokers, took Tk 1,23,000 from a man in Banshkhali, Chattogram, in 2026 on a promise of a quick police clearance and gave him a forged one; his brother said he had a criminal case and so had not applied to the police directly (see "Forged documents and impersonation" in the Illegal routes doc) [OB0012, OB0016, OB0025, OB0026].
 
 ### What is attestation, what is an apostille, and which do I need?
 
@@ -288,13 +286,49 @@ An apostille is a single certificate from the Ministry of Foreign Affairs (MoFA)
 
 ### How do I register on OEP?
 
-Registration on OEP is the first step: agencies must pick workers from BMET's database, and BMET clears no one outside it [F0248, F0249]. Open employee.oep.gov.bd/employee/login-with-otp in Google Chrome, type your details exactly as on the NID, enter the code sent to your mobile, fill in the form, and pay by bKash, Nagad or another mobile wallet [F0250, F0251]. The fee is Tk 200 [F0215]. Download your Registration Card at the end [F0250]. If it fails, call the OEP hotline, 09614445271 [F0252]. The DEMO (District Employment and Manpower Office, BMET's district office) also does registration and fingerprinting, and gives a three-day pre-decision training on legal migration, avoiding brokers and safety; Sylhet's DEMO said in April 2026 it had registered and fingerprinted 35,290 people in 2025 and 6,290 up to March 2026, and that many people fall in with brokers before the training [LB0232, LB0233].
+OEP (the Overseas Employment Platform) is BMET's website for workers. Registering there is what people call "BMET registration", and it comes first: agencies must pick workers from BMET's database, and BMET clears no one outside it [F0248, F0249]. You can do it yourself on a phone for Tk 202 [PV0011].
+
+**Have ready:** your NID (national ID card), a phone that can receive codes, Tk 202 in bKash, Nagad or another mobile wallet, and, if you have a passport, a clear scan of its photo page [F0251] [PV0004].
+
+1. In Chrome, type **employee.oep.gov.bd** yourself. Beside "অ্যাকাউন্ট নেই?" (No account?) press "অনুগ্রহ করে এখানে ক্লিক করুন" (Please click here) [F0250].
+2. Type your name in English exactly as on the NID, with no dots, then your mobile number, NID number, date of birth, division and district [F0251]. Copy the numbers from the picture, tick "আমি শর্তাবলী পড়েছি এবং স্বীকার করছি" (I have read and accept the terms) and press "যাচাই করুন" (Verify) [PV0001].
+3. Type the code sent to your phone within 5 minutes and press Submit [PV0002]. Give this code to no one.
+4. Fill in your profile. Height is asked in metres: 5 feet 6 inches is about 1.68 [PV0003]. If you have a passport, add its number, dates and scan [PV0004].
+5. **Take the live photo.** Since November 2026 you can't book the three-day training without it, according to a computer trainer [PV0005]. Your profile shows a QR code. Install the app **OEP-Photo** (by Systech Digital Ltd.) on a phone, scan the QR code, or copy the session ID from the page into the app, and check your details [PV0006, PV0007]. The app then tells you to turn your head right and left and to smile [PV0009]. Do it in good light: this photo goes on all your cards and certificates and is used to check attendance [PV0008]. You may not be able to change it for up to a year, until you enrol in a training course [PV0067].
+6. Press "সংরক্ষণ করুন ও এগিয়ে যান" (Save and continue) and check every line. Press "পেমেন্ট করতে এগিয়ে যান" (Proceed to payment), "পেমেন্ট করুন" (Pay), then Mobile Banking [F0250, F0251]. The fee is Tk 200, plus Tk 2 for the payment [F0215] [PV0011].
+7. Press "রেজিস্ট্রেশন কার্ড ডাউনলোড" and keep the card. Then give your fingerprints (see Where do I give BMET fingerprints and check they were taken?).
+
+**If money is taken but the payment shows "pending",** check the status again later and don't pay twice [PV0010]. Problems: OEP hotline 09614445271 [F0252].
+
+**This card is not the smart card.** It only puts you in the database. The clearance smart card comes after the visa [PV0019] (see What is the smart card, and do I need it?).
+
+**If someone asks thousands of taka** to register you, it is a cheat: the fee is Tk 200 [F0215] [PV0018].
+
+**A mistake in your registration.** Since 16 October 2026 you can have it corrected at your district employment and manpower office (DEMO) instead of going to Dhaka; bring the original papers [PV0012]. If your passport was made on a birth certificate, the office itself corrects a small spelling mistake in your name or your father's [PV0013]. For a full change of name, or any correction when the passport was made on an NID, the office opens a "support ticket" on OEP and BMET's head office approves it [PV0014].
+
+**The Ami Probashi app no longer does this.** Its contract with BMET ended in April 2025, and registration, training bookings and clearance through it stopped [PV0015, PV0016]. On 17 December 2026 its Google Play page still offered BMET registration [PV0017]. Use employee.oep.gov.bd.
+
+The DEMO also gives a three-day pre-decision training on legal migration, avoiding brokers and safety. Sylhet's DEMO said in April 2026 it had registered and fingerprinted 35,290 people in 2025 and 6,290 up to March 2026, and that many people fall in with brokers before the training [LB0232, LB0233].
 
 **What OEP is.** OEP, built under the Ministry with the ILO (International Labour Organization) and the Swiss government, has run since 19 April 2025, after the interim government scrapped the "Ami Probashi" app, through which workers had paid the private operating company a fee on top of BMET's; it was formally launched on 19 November 2025, and its data stay with BMET [CQ0224, CQ0225]. On it a worker registers with a mobile number, fills in a profile, pays the Tk 200 BMET registration fee online, applies for BMET clearance and downloads the clearance smart card, can contact recruiting agencies directly about jobs and can enrol at a TTC; foreign employers can register and, once the Bangladesh mission attests them, post demand letters that go to agencies [CQ0226, CQ0227, CQ0228]. By 19 November 2025, 2,647 recruiting agencies had joined OEP, 10,91,161 workers had applied to BMET for clearance through it and 10,24,468 had got it, and 8,37,042 had registered for TTC training, by the figures shown on the OEP site [CQ0229, CQ0230].
 
+### Where do I give BMET fingerprints and check they were taken?
+
+At the employment and manpower office (DEMO) of your own district [PV0020]. BMET approved fingerprint machines for the training centres (TTCs) too in 2023 [PV0065], so ask at yours. This is BMET's own fingerprint, also called "bio finger". It is separate from the fingerprints some countries take for the visa. Without it there is no clearance [PV0024].
+
+1. Register on OEP first and print two copies of the registration card. Take both [F0215].
+2. Go before or after the visa. A training-centre teacher told his class in November 2026 that any time will do [PV0021]. But some centres won't take a Malaysia worker's fingerprints until the calling visa has come [PV0022], so phone yours before you travel.
+3. **Check it was recorded.** Open www.oep.gov.bd, then Download, then Employee Card [PV0025, PV0027]. Type the BMET number printed on your registration card, do the sum on the page and press Search. The card must say the bio finger is "completed". If it says "not complete", it hasn't been recorded [PV0023, PV0026].
+
+One channel says the fingerprint stays valid for about a year [PV0028].
+
+> **Need to know**
+> - Does BMET take a fee for the fingerprint itself, apart from the Tk 200 registration [F0215]?
+> - How long does BMET's fingerprint stay valid, and must a worker going abroad again give it again?
+
 ### What is the medical, and how do I book it?
 
-For the Gulf countries it is the Wafid check, booked online and done at a medical centre assigned by your city; people still call it "GAMCA", after the system Wafid replaced [F0253, F0254]. Book the slip yourself at wafid.com: USD 10 for a centre assigned to you, or USD 25 to choose the centre and date [F0255]. The whole medical should cost no more than Tk 8,500 to 9,000 [F0256], yet most workers pay at least Tk 17,000 to 20,000 [F0257]. Check the result on wafid.com's status search; it can take up to 26 days [F0258, F0259]. Qatar-bound workers take their medical at the QVC instead (see the Qatar doc, Work visa: company worker, Step 4); the Wafid steps are in the Saudi doc, Work visa: company worker, Step 4.
+For the Gulf countries it is the Wafid check, booked online and done at a medical centre assigned by your city; people still call it "GAMCA", after the system Wafid replaced [F0253, F0254]. Book the slip yourself at wafid.com: USD 10 for a centre assigned to you, or USD 25 to choose the centre and date [F0255]. The whole medical should cost no more than Tk 8,500 to 9,000 [F0256], yet most workers pay at least Tk 17,000 to 20,000 [F0257]. Check the result on wafid.com's status search; it can take up to 26 days [F0258, F0259]. The steps, screen by screen, and how to check the result yourself: see "Booking the Gulf medical yourself" in the Departure bottlenecks doc. Qatar-bound workers take their medical at the QVC instead (see the Qatar doc, Work visa: company worker, Step 4); the Wafid steps are in the Saudi doc, Work visa: company worker, Step 4.
 
 ### Can I pay to be passed "fit" in the medical?
 
@@ -319,14 +353,28 @@ Log in on OEP, open Training portal, then Training, then Trade/Skills, choose yo
 
 ### What is the pre-departure orientation (PDO)?
 
-It is a compulsory 3-day course at one of 70 training institutes, booked on OEP; the institute sets the fee and gives a money receipt [F0094, F0099]. Booked through the Ami Probashi phone app, the enrolment fee is Tk 100 plus a Tk 100 platform charge [F0216]. The general secretary of the Ovibashi Nari Sramik Federation (a federation of women migrant workers) said in May 2026 that the three-day training at the district employment office before departure mainly covers first notions of the language, culture and rules, with no in-depth training on the reality of the work, its risks or the long term; a UNDP gender expert said language, culture and practical work skills can't be learnt in three days [OA0218, OA0219]. Expatriates' Welfare Ministry officials said in October 2026 that BMET's pre-departure training is only a three-day workshop in which nothing is taught well, and that workers need training on the destination's type of work, conditions, working hours and staying healthy [CQ0241, CQ0242]. An HIV-negative certificate is compulsory before going abroad, but pre-departure briefings say very little about HIV, safe behaviour or the right to health care abroad, Prothom Alo reported in February 2026 [CQ0206, CQ0207].
+It is a compulsory 3-day course at one of 70 training institutes, booked on OEP [F0094, F0099]. You need its certificate for BMET clearance [PV0043]. People also call it "the TTC training" or "the three-day training". The fee is Tk 200, plus Tk 2 for the payment [PV0034, PV0035].
+
+**Book it** (register on OEP and take the live photo first: see How do I register on OEP?):
+1. Log in at employee.oep.gov.bd. Open "প্রশিক্ষণ" (Training), then "পিডিও" (PDO) [PV0029].
+2. Choose your division, district and training centre and press Search. Open a batch. If it says there are not enough seats, go back and open another [PV0030].
+3. Press Enroll. Check that the photo is you today: after you pay you can't change it [PV0031]. Press Continue, then Pay Now.
+4. Type your passport number, choose the country you are going to, press "Add for PDO", then Confirm [PV0032]. The place is cancelled if you don't finish paying [PV0033].
+5. Pay by bKash, Nagad or another wallet. Then download the enrolment card yourself, because the payment page doesn't give it: www.oep.gov.bd, Download, PDO Enrollment Card [PV0036]. Take it on the first day.
+
+**Get the certificate.** It appears online one or two days after the course ends [PV0037]. Open www.oep.gov.bd, Download, PDO Certificate, type your passport number and the captcha and press Search, then View [PV0042]. It is free, and you don't need a shop [PV0039]. If it comes out without your passport number or roll number, the server is busy: try again later [PV0038].
+
+**How long it lasts.** One year. It used to be three months, two people said in August and November 2026, one of them a training-centre teacher [PV0040, PV0041].
+
+**What people say about it.** The general secretary of the Ovibashi Nari Sramik Federation (a federation of women migrant workers) said in May 2026 that the three-day training at the district employment office before departure mainly covers first notions of the language, culture and rules, with no in-depth training on the reality of the work, its risks or the long term; a UNDP gender expert said language, culture and practical work skills can't be learnt in three days [OA0218, OA0219]. Expatriates' Welfare Ministry officials said in October 2026 that BMET's pre-departure training is only a three-day workshop in which nothing is taught well, and that workers need training on the destination's type of work, conditions, working hours and staying healthy [CQ0241, CQ0242]. An HIV-negative certificate is compulsory before going abroad, but pre-departure briefings say very little about HIV, safe behaviour or the right to health care abroad, Prothom Alo reported in February 2026 [CQ0206, CQ0207].
 
 > **Need to know**
-> - Can the PDO still be booked through the Ami Probashi app, which the interim government is reported to have scrapped in April 2025, or only on OEP [F0216, CQ0224]?
+> - Is there a BMET notice that makes the PDO certificate valid for one year instead of three months [PV0040]?
+> - Does a worker going abroad for the second time have to do the PDO again?
 
 ### How do I check my visa is real?
 
-Take copies of the visa and the passport's visa page to BMET in Dhaka or your district employment and manpower office (DEMO) [F0362]; BMET checks it free within 3 working days [F0101]. BMET checks Saudi, Qatar, Bahrain, Singapore and UAE work visas online, and has a visa-check app on Google Play [F0101]. The State Minister said in 2026 that BMET can verify visas online for only four or five countries [F0011]. Each country doc gives its own online check (for example, see the Saudi doc, Work visa: company worker, Step 7).
+Take copies of the visa and the passport's visa page to BMET in Dhaka or your district employment and manpower office (DEMO) [F0362]; BMET checks it free within 3 working days [F0101]. BMET checks Saudi, Qatar, Bahrain, Singapore and UAE work visas online [F0101]. BMET's charter of September 2026 says it has a visa-check app on Google Play [F0101], but on 17 December 2026 we found none by BMET there [PV0068]. The apps called "BMET" and "BMET Check" belong to private firms in India and the UAE: don't type your passport number into them. The State Minister said in 2026 that BMET can verify visas online for only four or five countries [F0011]. Each country doc gives its own online check (for example, see the Saudi doc, Work visa: company worker, Step 7).
 
 ## BMET clearance and the smart card
 
@@ -336,22 +384,44 @@ The smart card is BMET's emigration clearance, and welfare desks at Dhaka, Chatt
 
 ### How do I get BMET clearance?
 
-- **Through an agency:** the agency applies after the visa, with the visa copy, the attested contract, your registration card and the fees; BMET clears within 3 working days [F0105, F0194].
-- **On a visa you got yourself:** apply at BMET's emigration branch in Dhaka or the Chattogram district employment and manpower office with the visa copy, the contract if any, your registration card, a declaration on Tk 300 stamp paper and the fees; 3 working days [F0106].
+**Have ready:** your original passport, a copy of the visa, the PDO certificate, your registration card after the fingerprint, and a bank account in your own name or your nominee's [PV0043, PV0044]. Some countries need more, such as the work contract or, for Saudi Arabia, the skill certificate.
 
-Since July 2023 the application can also be made online through the Ami Probashi phone app, and the card downloaded, without going to BMET [F0365]. Prothom Alo reported in August 2025, and the expatriates' welfare adviser said on 20 August 2025, that the interim government had shut "Ami Probashi", the private app the previous government had allowed for worker registration, and that BMET now issues emigration clearance 100% online on the government's own integrated platform for overseas employment (see How do I register on OEP?) [CQ0219, CQ0220, CQ0222, CQ0223]. The full list of papers is in the Qatar doc, Work visa: company worker, Step 6, item 3.
+**Through an agency** (how most people go). The agency applies after the visa, with the visa copy, the attested contract, your registration card and the fees; BMET clears within 3 working days [F0105, F0194]. You can follow it on your own phone (see How do I see whether my agency has applied for my clearance?).
+
+**On a visa you got yourself.** BMET's charter of September 2026 says you apply yourself, at BMET's emigration branch in Dhaka or the Chattogram district employment and manpower office, with the visa copy, the contract if any, your registration card, a declaration on Tk 300 stamp paper and the fees; 3 working days [F0106]. OEP has a page for it too, but not every account can use it. We read the page's words on 17 December 2026 without logging in, so look in your own account:
+1. Log in at employee.oep.gov.bd and open "বহির্গমন ছাড়পত্রের আবেদন" (Apply for Emigration Clearance) [PV0046]. The list there is headed "বন্ধু ও আত্মীয়ের বহির্গমন ছাড়পত্র আবেদনের তালিকা" (clearance applications through friends and relatives) [PV0046].
+2. Look for the button "নতুন আবেদন" (New Application) [PV0047]. The site shows it only to some accounts. Others see "You are currently unavailable for Job" [PV0066]. **If you don't have the button,** go to "Ask BMET first" below.
+3. The form asks whether you used a recruiting agent. Tick that you used none only if that is true; if you used one, give its licence number [PV0048].
+4. It then asks for the job and your papers, and for an appointment. Bring the passport and printed copies of everything you uploaded [PV0049].
+
+**The sources disagree on whether this works.** BMET's charter (September 2026) and the International Labour Organization, which helped build OEP (December 2025), say a worker can apply directly [F0106, PV0045]. A worker said in July 2026 that it used to be possible and no longer is, because an agency's licence (RL) number is needed [PV0050]. A firm that sells Italy visa services said in October 2026 that clearance must be done under a recruiting licence [PV0051]. We found nobody who got clearance alone in 2026.
+
+**Ask BMET first,** before you buy a ticket and before you pay an agency to "lend" you its licence: will it take your own application, for your country and your visa? Director (Emigration), +8802222222415 or 01711-135901, diremi@bmet.gov.bd [F0110]. If BMET says you need an agency, use one whose licence is Active on www.oep.gov.bd/agencies [F0046], pay into its bank account and get a receipt that says what the money is for. For a Saudi visa don't plan on applying alone: an agency approved by the Saudi embassy has to carry the visa (see "Get BMET clearance" in the Saudi Arabia doc).
+
+Clearance is now given online on the government's own platform, OEP. The interim government shut the private "Ami Probashi" app, through which people had also applied since July 2023 [CQ0219, CQ0220, CQ0222, CQ0223, F0365]. The full list of papers is in the Qatar doc, Work visa: company worker, Step 6, item 3.
 
 At a press conference of the expatriates' welfare adviser on 24 September 2024, the Ministry stated that sending a worker abroad needed approvals from three bodies and that its own recruitment permission would no longer be required, that brokers would be registered, and that recruiting agencies would be given category certificates based on experience [CQ0025, CQ0026, CQ0027].
 
 > **Need to know**
 > - Which three bodies must approve before a worker can be sent, and is the Ministry's recruitment permission, dropped in September 2024, now needed again only for the 12 countries in the 4 November 2026 order (see Why won't BMET clear workers for some countries?) [CQ0025, F0187]?
-> - Does the Ami Probashi app still give clearance in 2026, or is OEP the only route [F0365, CQ0222]?
+> - In practice, does BMET still clear a worker who applies alone on a visa he got himself, or does it send him to an agency [PV0050, PV0051]? If he needs an agency, what may it charge?
+
+### How do I see whether my agency has applied for my clearance?
+
+Look in your own OEP account. You don't have to ask the agency. The steps are as two people showed them in July and August 2026 [PV0056, PV0053].
+
+1. Log in at employee.oep.gov.bd. If the agency or a shop registered you, they used your mobile number: choose to log in with a code (OTP) and type that number [PV0056].
+2. Open the menu (the three lines at the top) and press "বহির্গমন ছাড়পত্রের অবস্থা" (Emigration Clearance Status) [PV0052].
+3. If the agency has applied, you see a reference number, the agency's name, the status and the date [PV0053]. If the list is empty, ask the agency for the reference number of its application and look again. Don't pay the rest on its word alone.
+4. When it is approved and the agency has paid the fees, a download button appears. Download the card there [PV0054]. "Approved" with the payment still "Pending" is not a finished card.
+
+Two warnings. The page goes on saying "approved" if the clearance is cancelled later [PV0055], so check the card itself before you fly (see How do I check that my smart card is real?). And if the agency's name is not the one you dealt with, ask why before you pay the rest.
 
 ### How much does clearance cost?
 
 - Welfare fee: Tk 5,500 from 1 October 2026, up from Tk 3,500 [F0219].
 - Insurance premium: Tk 1,000, once [F0220].
-- Smart card fee: Tk 250 [F0221].
+- Smart card: the ministry abolished the Tk 250 card fee and the Tk 250 correction fee on 1 December 2024, and the card was reported free in September 2026 [PV0057, PV0058]. BMET's charter of September 2026 still lists Tk 250 [F0221]. If you are asked for it, ask for the receipt.
 - Source income tax: Tk 400 on a single visa not attested by the embassy, Tk 250 if attested, and Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa [F0222]; Tk 500 on a Saudi single visa [F0107].
 
 ### How long does clearance take?
@@ -360,7 +430,7 @@ BMET's charter promises clearance within 3 working days of a complete applicatio
 
 ### How do I check that my smart card is real?
 
-Check it at portal.wewb.gov.bd/bmet-wewbm-check [F0108]. Airport welfare desks checked 1,391,988 cards in 2023-24 and stopped 1,098 travellers with no or a fake clearance [F0109]. If something is wrong, contact BMET's Director (Emigration), 01711-135901, diremi@bmet.gov.bd [F0110].
+Open portal.wewb.gov.bd/bmet-wewbm-check, type the passport number (or the Welfare Board membership number) and the code in the picture, and press "যাচাই করুন" (Verify) [F0108, PV0060]. A real clearance also shows in your own OEP account (see How do I see whether my agency has applied for my clearance?). Scanning the card's QR code proves nothing by itself, because forgers build their own websites that show a fake paper as genuine; a training-centre teacher says they do it with visas [PV0061]: look at the address, which must end in **.gov.bd**. Airport welfare desks checked 1,391,988 cards in 2023-24 and stopped 1,098 travellers with no or a fake clearance [F0109]. If something is wrong, contact BMET's Director (Emigration), 01711-135901, diremi@bmet.gov.bd [F0110].
 
 ### Do I have to pay a bribe to get clearance?
 
@@ -386,7 +456,7 @@ Many borrowers have to take Tk 3 to 4 lakh, with a monthly instalment of about T
 
 ### When can I apply for the PKB loan?
 
-Only once you hold the visa and the BMET smart card, near the end of the process [F0118]. The bank doesn't arrange visas, and finding guarantors stops many people from borrowing [F0119, F0120]. Branches are few: Cumilla's 17 upazilas (sub-districts) have 4 PKB branches, and the Tomson Bridge branch serves 9 upazilas with three officers, a senior PKB officer said in April 2026; she said staff shortages make giving and recovering loans hard, people often complain that the bank won't lend or asks for extra papers, and some borrowers' late repayment makes new lending harder [AA0238, AA0239, AA0240, OA0183, OA0184]. You can apply at the branch or online on mygov.bd, paying nothing when you submit; processing and documentation fees of 0.5% each come after the decision [F0121, F0122].
+Only once you hold the visa and the BMET smart card, near the end of the process [F0118]. The bank doesn't arrange visas, and finding guarantors stops many people from borrowing [F0119, F0120]. Branches are few: Cumilla's 17 upazilas (sub-districts) have 4 PKB branches, and the Tomson Bridge branch serves 9 upazilas with three officers, a senior PKB officer said in April 2026; she said staff shortages make giving and recovering loans hard, people often complain that the bank won't lend or asks for extra papers, and some borrowers' late repayment makes new lending harder [AA0238, AA0239, AA0240, OA0183, OA0184]. Apply the day you have the card: borrowers describe 12 to 13 working days from the application to the money, and one man's visa was to run out before the bank's payment date [PV0063, PV0064] (see "What borrowers say" in the Services for migrants and their families doc). You can apply at the branch or online on mygov.bd, paying nothing when you submit; processing and documentation fees of 0.5% each come after the decision [F0121, F0122].
 
 ### Should I borrow from a moneylender?
 
@@ -442,7 +512,7 @@ WEWB's welfare desks at Dhaka, Chattogram and Sylhet airports check smart cards,
 
 The routes:
 - **Qatar:** complain to the labour ministry, which must first try to settle the dispute; a Qatari official advised complaining within a month, because 3 to 4 months' unpaid wages become hard to recover [F0275, F0276]. An unpaid worker may ask to change employer or end the contract, with the journey home at the employer's cost [F0277].
-- **Saudi Arabia:** file a friendly-settlement claim with the labour ministry within 12 months; unsettled claims go to the labour court [F0363, F0364]. After 3 months unpaid you may move to another employer without consent [F0279].
+- **Saudi Arabia:** if you work for a company, your Qiwa contract was recorded, updated or renewed since October 2025 (a renewed fixed-term contract: since March 2026) and your full wage is 30 days late, or 90 days with only part paid, ask for enforcement on Najiz, the Justice Ministry's online court system; no friendly settlement or lawsuit is needed first, and the employer has five days to pay or object [SV0001, SV0002, SV0003]. For everything else file a friendly-settlement claim with the labour ministry within 12 months; unsettled claims go to the labour court [F0363, F0364]. After 3 months unpaid you may move to another employer without consent [F0279].
 - **Every country:** your family can apply to the Ministry's Welfare-1 branch in Dhaka with proof of your status, the employer's name and address and the amounts owed; it is free and the Ministry writes to the labour wing within 7 working days [F0280].
 
 The steps for each country are under "If you aren't paid" in its doc (for example, see the Qatar doc, Work visa: company worker, If something goes wrong, If you aren't paid, are abused or your passport is taken).
@@ -471,7 +541,7 @@ When you can leave him for another employer depends on the country (see Can I ch
 ### Can I change my employer?
 
 - **Qatar:** since 2020 the law lets you move without the employer's consent, under the labour ministry's rules [F0289].
-- **Saudi Arabia:** after 12 months, with 90 days' notice, if your contract is on Qiwa (the labour ministry's platform); sooner if you go 3 months unpaid or your work permit or visa expires [F0290, F0279]. One worker wrote in 2025 that he found out how for himself, moved to another company and had worked there about four years on good pay [AA0166].
+- **Saudi Arabia:** a company worker can move after 12 months, with the notice written in his contract on Qiwa, the labour ministry's platform (90 days if no contract is recorded) [SV0004]; sooner if you go 3 months unpaid or your work permit or visa expires [F0290, F0279]. One worker wrote in 2025 that he found out how for himself, moved to another company and had worked there about four years on good pay [AA0166].
 - **The UAE:** transfers between companies have been restricted for Bangladeshis since July 2024 [F0291]. In October 2026 two video makers there said renewals were being refused too, even with every paper in order [WO0004, WO0005].
 - **Kuwait:** normally after one year and with the employer's consent [F0292].
 - **Malaysia:** the PLKS (Temporary Employment Visit Pass, the work pass) doesn't let you change employer or sector [F0293].
@@ -685,7 +755,7 @@ Up to 100 g of gold or 200 g of silver jewellery in all, declared, once a year, 
 
 ### Is there help for my children?
 
-The Welfare Board pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them [F0156]. The expatriates' welfare minister said in August 2026 that there was a plan to raise PKB's loan for migrants' children's education from Tk 3 lakh to up to Tk 10 lakh [GF0141].
+The Welfare Board pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them [F0156]. It also pays Tk 2,000 a month for seven years for a migrant's disabled child [PV0062] (see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc). The expatriates' welfare minister said in August 2026 that there was a plan to raise PKB's loan for migrants' children's education from Tk 3 lakh to up to Tk 10 lakh [GF0141].
 
 ## Myths
 

@@ -18,6 +18,8 @@ The passport application must match the NID (national identity card) or the onli
 
 ### The passport office
 
+How to apply yourself, and how to correct a mistake, step by step: see Applying for the passport yourself, and Correcting a passport, at the end of this part.
+
 **The rule.** An e-passport (48 pages, 5 years) costs Tk 4,025 regular, Tk 6,325 express or Tk 8,625 super express, VAT included [D0024]. Regular delivery is within 15 working days of biometric enrolment, express within 7 and super express within 2 [D0025]. The application must match the NID (national identity card) or online birth certificate exactly, and anyone over 20 must use the NID [D0026]. The deputy director of the Sylhet divisional passport and visa office said in April 2026 that the regular fee is Tk 4,025 for five years and Tk 5,750 for ten years, that super express costs Tk 10,350, and that with super express someone who gives biometrics in the morning can get the passport in Dhaka by the afternoon [LB0234]. He said anyone 18 or over applies with the NID and anyone younger with a birth registration, pays the fee at a bank and gives fingerprints [LB0235]. The Department of Immigration and Passports' additional director general said in August 2026 that super express passports are being delivered within 24 hours or two days [AB0122]. The 10-year passport's express fee is Tk 8,050 [GD0138]. The home affairs adviser said on 20 October 2025 that a decision had been taken to cut passport fees for migrants to a reasonable level [GD0143].
 
 > **Need to know**
@@ -50,15 +52,64 @@ The passport application must match the NID (national identity card) or the onli
 > - Is police verification still done for any new passport in 2026, and if so, for whom?
 > - Which office takes a complaint about a passport-office broker or bribe: the Department of Immigration and Passports, its GRS (grievance redress) officer, or only the ACC (Anti-Corruption Commission)?
 
+#### Applying for the passport yourself
+
+You need an email address, a phone that receives codes, and your NID. Under 18, use the online birth certificate in English and a parent's NID number; from 18 to 20 either paper will do [D0026] [PV0015].
+
+1. Type **epassport.gov.bd** yourself and press "Directly to online application" [PV0042]. Choose the district and the police station of your present address. The portal then names the passport office you must go to [PV0016].
+2. Make an account with your email and open the link it sends you. Sign in and press "Apply for a new e-Passport" [PV0043].
+3. Fill in each page exactly as on the NID. Choose 48 or 64 pages and 5 or 10 years (under 18, only 5 years and 48 pages [PV0047]), then regular, express or super express.
+4. Choose a day and time if the page offers them. In June 2026 people in Dhaka could choose; people whose office showed no dates could go on any day [PV0020, PV0021]. You can move or cancel the appointment later under My Applications [PV0012].
+5. Check everything, press "Confirm and proceed to payment" and pay online or at a bank. If the money was taken but the payment shows "failed", ask your bank for a refund, delete the application and apply again [PV0014].
+6. Go to the office with the printed application form and summary slip, the payment slip, your NID or birth certificate, and any earlier passport [PV0009]. Papers need no attestation [PV0046]. The office takes your photo, fingerprints and an eye scan [PV0045]. Check the spelling on the screen and on the delivery slip before you leave.
+7. Follow it under "Check status" with the number on the slip and your date of birth. Collect the passport with the delivery slip, and the old passport if it is a renewal [PV0019].
+
+**Found a mistake after you submitted?** You can't change it online [PV0044]. Take the printed application summary and your correct papers to the passport office; it is corrected at enrolment [PV0010]. **A printing mistake in the new passport** must be reported to your regional office within one month [PV0011].
+
+**Fake messages and helpers.** A real passport SMS comes from the name "E-PASSPORT BD" and never contains a link [PV0057, PV0017]. The passport department says it never sends a message or link about paying to correct an application; those come from cheats [PV0056]. Passport call centre: 16445, or +88 09666716445 from abroad [PV0013]. On 2 November 2026 a drive against brokers around the Agargaon office in Dhaka caught 12 people, and seven were jailed, one channel reported [PV0018].
+
+#### Correcting a passport
+
+**The rule.** If your passport and NID differ, the passport is reissued with what the NID says: your name, your parents' names, your date of birth [PV0053]. For someone under 18 the birth certificate counts, and a school certificate may be looked at too [PV0053]. This is the Home Ministry's circular of December 2022, still linked on the passport department's website. So if the NID is wrong, correct the NID first, or you pay the passport fee for nothing. A man who showed his own correction in June 2026 says a wholly different name is not accepted [PV0058].
+
+A correction is a new application (a reissue), with the same fees and the steps above. The difference, from his screen recording:
+1. Under ID Documents choose that you already have an electronic passport (or an MRP, the older machine-readable one). As the reason for reissue choose "DATA CHANGE" [PV0022]. Type the old passport's number and dates.
+2. Enter the correct details. They must match your NID [D0026].
+3. You also need a signed undertaking, "পাসপোর্টের তথ্য সংশোধনী অঙ্গীকারনামা" [PV0054, PV0023]. Get the form from the passport department's own page, https://dip.gov.bd/pages/forms/6922da11933eb65569e0240a, or open dip.gov.bd, then ফরম (Forms), and choose that name [PV0055]. On paper: the sample is shown at your passport office, so ask at its information desk [PV0054]. It is one page. Write the wrong details on the left, the right ones on the right, and sign [PV0024]. Don't look for it through a search engine, and don't pay for it.
+4. Take it with the papers listed above and the old passport. Offices often also ask for the birth certificate and a citizenship certificate [PV0025]. Some corrections go to the police for a check and some don't [PV0026].
+
+Changing your age to get a job abroad is fraud. An e-passport takes all ten fingerprints, so the office can see that you already had a passport with another date of birth [AB0119, AB0120].
+
+> **Need to know**
+> - In practice, how big a change of name or age does the passport office accept in 2026 when the NID supports it, and which changes go to the head office?
+
 ### Police clearance
+
+The steps, screen by screen: see Applying for the police clearance yourself, at the end of this part.
 
 **The rule.** The police clearance certificate (PCC) is applied for online at pcc.police.gov.bd and verified by police at your present address [D0011, D0012]. The fee was raised from Tk 500 to Tk 1,500 by a Security Services Division circular of 4 December 2024 [D0103]. It is Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) [PF0001]. You track it by texting "PCC S <reference number>" to 26969; the PCC helpdesk is 01320001824 or 01320001825, help.pcc@police.gov.bd, Sunday to Thursday 9 am to 5 pm [D0012].
 
 **What happens.** TIB's 2017 study found police took Tk 500 to 1,000 per visa for a clearance [D0106]. In TIB's 2025 survey, 66.1% of households dealing with the Special Branch paid unauthorised money, though police clearance had the lowest average bribe of any police service, Tk 1,279 [D0142, D0143]. Cumilla's additional superintendent of police said in April 2026 that despite some complaints, people with no case against them get clearance within the set time, and that a delay is resolved quickly by contacting the office concerned [AA0224]. The home minister, Salahuddin Ahmed, said at Police Week on 11 May 2026 that work was under way to deliver clearances faster, and directed that past complaints of harassment over police clearance must not recur [GD0159]. Brokers also sell forged certificates: police said a ring, whose arrested members were mainly brokers, took Tk 1,23,000 from a man in Banshkhali, Chattogram, in 2026 on a promise of a quick clearance and gave him a forged one; his brother said the man had a criminal case and so had not applied to the police directly, and that the family paid Tk 80,000 in advance and the rest on delivery (see "Forged documents and impersonation" in the Illegal routes doc) [OB0012, OB0014, OB0015, OB0016, OB0025, OB0026]. Chattogram's Superintendent of Police asked people not to get a clearance through any broker or middleman but to follow the government process, and called forging officers' signatures and using a fake website and QR code a very serious crime [OB0027, OB0028].
 
 > **Need to know**
-> - How long does a PCC take in 2026, and what is the usual delay at the address check?
+> - How many days did your police clearance take in 2026, from payment to collection, and in which district [PV0008]?
 > - What is the street price for a "fast" PCC through a broker in 2026?
+
+#### Applying for the police clearance yourself
+
+It is the government's own website, and you or someone you trust can do it for you [PV0001]. You need a passport with at least 3 months left. You must live at the permanent or the emergency address written in it. Have ready a scan of the passport's photo page signed by a first-class gazetted officer (from abroad, by the Bangladesh embassy), your NID and a photo [D0011, PV0040]. If you have an old machine-readable passport with no address in it, also scan an attested copy of your NID, birth certificate or a ward councillor's certificate [PV0059].
+
+1. Type **pcc.police.gov.bd** yourself. Press Registration, fill it in from your NID, then Sign in and press Apply.
+2. Choose the country you are going to and copy your details exactly as in the passport. A mistake here comes out on the certificate [PV0002]. Then fill in the addresses: the police check you at the present address.
+3. Upload the scans. Read the last page slowly. After "Final Submit" nothing can be changed [D0011]. Write down the reference number.
+4. Press Payment. You can pay by bKash, Nagad or Rocket [PV0003]. A November 2026 recording shows Tk 1,500 plus a Tk 15 charge [PV0004]. From 21 December 2026 the fee is Tk 1,725, plus the bank's, card's or mobile wallet's charge [PF0001].
+5. Download the challan (the payment paper), write the application reference number on it, type the challan number on the page, press "Check Challan" and upload it [PV0041]. Without the reference number written on it the payment isn't accepted and the application is cancelled, the portal says [PV0038]. The page refused a file over 200 KB, so make the picture smaller [PV0005]. Press Finish and print the application.
+6. Keep your phone on. A police officer calls and asks to meet you [PV0007]. Have ready the printed application, the challan, your NID and passport; one channel also says a character certificate from the union parishad [PV0006].
+7. Follow it by SMS: "PCC S", a space and your reference number, to 26969. Collect the certificate with a copy of the passport or the application [D0012]. Someone else can collect it only with your signed authorisation letter [PV0060].
+
+The certificate comes within a week of handing the police your papers, one channel says [PV0008].
+
+**Back from abroad with a passport issued there?** Upload the page with your last arrival stamp as well [PV0039].
 
 ### Driving licence for driver jobs
 
@@ -72,6 +123,21 @@ A worker going abroad on a driving licence cannot go without the smart card from
 ### The rule and the fee
 
 Workers going to the Gulf states must pass a medical at a centre approved by the Gulf Health Council (GHC), booked through its Wafid system; the approved centres were previously known as GAMCA (GCC-approved medical centres, the GCC being the Gulf Cooperation Council) [D0160]. The agency buys a USD 10 referral token from Wafid, and the whole medical should cost no more than Tk 8,500 to 9,000 [D0160]. Wafid says the result appears within 26 days, and a certificate is valid two months for issuing the visa [D0097, D0096]. Centres are licensed first by Bangladesh's health ministry, then approved by the GHC [D0169]. Qatar uses its own centres: only two are approved, in Dhaka and Sylhet, and the fee is at least USD 137 [D0171].
+
+### Booking the Gulf medical yourself
+
+An agency usually does this, but anyone can. Don't book before the job and the visa are settled with your agency: the certificate is good for two months for issuing the visa [D0096]. Use only **wafid.com**. Qatar has its own centre (see The rule and the fee).
+
+1. Press the menu (three lines), Medical Examinations, then "Book an Appointment". Choose Bangladesh, the city, and the country you are going to.
+2. Choose Standard (USD 10: Wafid picks the centre) or Premium (USD 25: you pick the centre and the day) [PV0027].
+3. Copy your names, passport number and dates exactly as in the passport, and choose Work Visa. Write your mobile number with +88 in front [PV0029]. Give your own email address, not the agent's: Wafid sends a code to it [PV0048].
+4. Pay with a credit card or a debit card that can pay in dollars [PV0028].
+5. Print the slip. If you lose it, open "Appointment Slips" and type your passport number and nationality [PV0051]. Go to the centre named on the slip, soon. Take the slip, a passport copy, one or two photos and the medical fee, which was Tk 8,500 in March 2026 [PV0030]. Ask for a receipt.
+6. **Read the result yourself.** On wafid.com open Medical Examinations, then "Medical Examination Result", and type your passport number and nationality, or the slip number. It is usually there after three to five days [PV0031]. Wafid says up to 26 days [D0097]. A paper, a photo or a message that says "fit" counts for nothing if this page doesn't say so.
+
+**A wrong name or number on the slip** is corrected free. Ask the medical centre to send Wafid a change request, and ask for its number and date [PV0049].
+
+**What makes you unfit, by Wafid's list:** HIV, hepatitis B or C, malaria or microfilaria, leprosy, signs of TB or other trouble on the chest X-ray, kidney, liver or heart failure, uncontrolled blood pressure or diabetes, cancer, mental or nerve illness, a disability that stops the work, and very low haemoglobin [PV0050]. If you think you may have one of these, get an ordinary blood test and chest X-ray at a local diagnostic centre before the official medical and before you pay an agency, as a training-centre teacher tells a class of mostly Malaysia-bound workers [PV0052].
 
 ### The "unfit, then pay" scheme and the slip racket
 
@@ -92,6 +158,8 @@ In July 2025 the ministry's monitoring wing said it had heard of extra charges b
 ### Malaysia's medical
 
 The ministry fixed the Malaysia-bound medical at Tk 8,000 on 31 October 2026, and no centre may take more [D0194]. No fee is due for the MiGRAMS slip (the booking from Malaysia's recruitment system), no centre may work under a particular agency, and a worker may test at any approved centre [D0102, D0195]. If a worker changes agency after the slip, the first agency must send the medical report on without delay [D0101]. BAIRA said that over the previous three years a syndicate of about 100 agencies had charged Tk 11,000 against a Tk 6,500 fee, taking Tk 355 crore extra [D0172].
+
+**The order, and what they test.** The BMET registration comes before this medical, a training-centre teacher says [PV0035]. A medical centre's spokesman explained the test in November 2026: first the body, then a chest X-ray, then blood and urine. Hepatitis B or C, HIV or a venereal disease means unfit [PV0033]. The urine is tested for drugs [PV0034]. If the X-ray looks like a lung problem, the centre marks you unfit for now, tells you to get treatment, and takes you again when you are well [PV0032]. The full steps, the approved centres and how to check them are in the Malaysia doc, Step 2: Medical check in Bangladesh (Bio-Medical), once your VDR is approved.
 
 **Complain:** email the ministry at secretary@probashi.gov.bd if a centre asks more than Tk 8,000 or harasses you [D0196].
 
@@ -128,10 +196,10 @@ For Saudi Arabia, the employer sends visa numbers online, the agency submits the
 
 ### The rule and the fee
 
-The emigration clearance, printed as a smart card, is BMET's permission to leave for work [D0001]. If an agency recruited you, it applies; if you found the visa yourself, you apply at BMET's emigration branch in Dhaka or the Chattogram district employment and manpower office (DEMO) [D0001, D0004]. Either way it takes 3 working days [D0001, D0004]. Fees (the welfare, insurance and smart card fees by bank pay order, the tax by treasury challan) [D0002]:
+The emigration clearance, printed as a smart card, is BMET's permission to leave for work [D0001]. If an agency recruited you, it applies. BMET's charter says that if you found the visa yourself, you apply at BMET's emigration branch in Dhaka or the Chattogram district employment and manpower office (DEMO) [D0001, D0004]. Sources disagree on whether that still works, and OEP shows the button for it only to some accounts: ask BMET first (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc). Either way it takes 3 working days [D0001, D0004]. How to apply, how to see on your own phone whether the agency has applied, and how to give the fingerprints first: see "How do I get BMET clearance?", "How do I see whether my agency has applied for my clearance?" and "Where do I give BMET fingerprints and check they were taken?" in the Frequently asked questions about going abroad doc. Fees (the welfare, insurance and smart card fees by bank pay order, the tax by treasury challan) [D0002]:
 - welfare fee to the Wage Earners' Welfare Board: Tk 5,500 from 1 October 2026 [D0007];
 - insurance premium: Tk 1,000, once [D0015];
-- clearance (smart card) fee: Tk 250 [D0005];
+- clearance (smart card) fee: the ministry abolished it on 1 December 2024 and it was reported free in September 2026, though BMET's charter still lists Tk 250 [PV0036, PV0037] [D0005];
 - source income tax: Tk 400 for an unattested single visa, Tk 250 attested, Tk 500 for a Saudi visa; Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa [D0003].
 
 For women going as domestic workers, BMET needs proof of age 25 to 45 and a guardian's no-objection letter [D0002].
@@ -157,7 +225,7 @@ For women going as domestic workers, BMET needs proof of age 25 to 45 and a guar
 4. For a bribe: the ACC (see Where to complain) [D0094].
 
 > **Need to know**
-> - What does a DEMO charge, officially and in practice, for registration and fingerprints in 2026?
+> - Registration on OEP costs Tk 200. What else does a DEMO take, officially or in practice, for the fingerprints in 2026?
 > - How many fake smart cards have the airport desks caught since 2024?
 
 ## Departure day at the airport

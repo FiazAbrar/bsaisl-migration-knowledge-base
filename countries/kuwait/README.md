@@ -560,7 +560,7 @@ Article 18 is the work visa for company jobs in Kuwait's private sector ("Visa N
 
 ### 3.1 Step 1: Find a real job
 
-1. <a id="step-1-find-a-real-job-item-1"></a>**Register on OEP (the Overseas Employment Platform),** the job-seekers' website of BMET (Bureau of Manpower, Employment and Training, Bangladesh's government office for overseas jobs) <sup>[4](#o4)</sup>. An agency must choose workers from BMET's database, and BMET gives no clearance to a worker outside it <sup>[16 (2024)](#o16)</sup>.
+1. <a id="step-1-find-a-real-job-item-1"></a>**Register on OEP (the Overseas Employment Platform),** the job-seekers' website of BMET (Bureau of Manpower, Employment and Training, Bangladesh's government office for overseas jobs) <sup>[4](#o4)</sup>. An agency must choose workers from BMET's database, and BMET gives no clearance to a worker outside it <sup>[16 (2024)](#o16)</sup>. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need <sup>[39](#o39), [4](#o4)</sup>:
    - your NID (national ID card);
@@ -614,7 +614,7 @@ Article 18 is the work visa for company jobs in Kuwait's private sector ("Visa N
    - the sponsor's original Civil ID and a copy;
    - the Employer Signature Approval Certificate (Itemat Toukiya) from PAM and the work permit (Tasriah Amel).
 
-   The fee is KD 3 per person, non-refundable, in cash or by KNET (Kuwait's debit card network) at Room 3; the visa is attested the same day and collected from Room 3 at 4 pm <sup>[17](#o17)</sup>. The attestation counters are open 8 am to 2 pm, Sunday to Thursday <sup>[17](#o17)</sup>. A worker on a single visa applies for BMET clearance himself ([Step 6, item 3: Get BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)) <sup>[5](#o5)</sup>.
+   The fee is KD 3 per person, non-refundable, in cash or by KNET (Kuwait's debit card network) at Room 3; the visa is attested the same day and collected from Room 3 at 4 pm <sup>[17](#o17)</sup>. The attestation counters are open 8 am to 2 pm, Sunday to Thursday <sup>[17](#o17)</sup>. A worker on a single visa applies for BMET clearance himself ([Step 6, item 3: Get BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)) <sup>[5](#o5)</sup>. Sources disagree on whether BMET still takes such an application, so ask BMET first (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    > **Need to know**
    > - Can a worker in Bangladesh confirm that his visa was attested by the Embassy (by phone, email or the attestation number), and how?
@@ -764,10 +764,10 @@ This happens in Kuwait, between the employer, PAM and MOI (the Ministry of Inter
    Your costs:
    - welfare fee Tk 5,500 to the Wage Earners' Welfare Board, from 1 October 2026 <sup>[50](#o50)</sup>;
    - insurance Tk 1,000 once (5 years, Tk 10 lakh cover) <sup>[47](#o47)</sup>;
-   - clearance fee Tk 250 <sup>[5](#o5)</sup>;
+   - clearance fee Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) <sup>[5](#o5)</sup>;
    - source tax Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa; Tk 250 on an attested single visa, Tk 400 on an unattested one <sup>[5](#o5)</sup>.
 
-   **Single visa:** apply yourself at BMET's emigration branch in Dhaka or the Chattogram DEMO with your application, the visa copy, any contract, an attested OEP registration copy, a Tk 300 stamp undertaking and the pay order for the welfare fee and insurance; it takes 3 working days <sup>[5](#o5)</sup>. Women on a single visa need a guardian's no-objection letter on stamp paper <sup>[56 (2021)](#o56)</sup>.
+   **Single visa:** apply yourself at BMET's emigration branch in Dhaka or the Chattogram DEMO with your application, the visa copy, any contract, an attested OEP registration copy, a Tk 300 stamp undertaking and the pay order for the welfare fee and insurance; it takes 3 working days <sup>[5](#o5)</sup>. Women on a single visa need a guardian's no-objection letter on stamp paper <sup>[56 (2021)](#o56)</sup>. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    **Check it is real:** at portal.wewb.gov.bd/bmet-wewbm-check type your passport number (or membership ID) and the captcha; the airport welfare desks also check smart cards <sup>[69](#o69), [5](#o5)</sup>.
 
@@ -1330,7 +1330,7 @@ The worker cannot do this step: the Embassy attests a Visa-20 only with the spon
 
 ### 4.7 Step 4: BMET clearance, medical and the flight
 
-1. <a id="step-4-bmet-clearance-medical-and-the-flight-item-1"></a>**Get BMET clearance yourself.** A worker on a single visa applies at BMET's emigration branch in Dhaka or the Chattogram district office with the visa copy and contract (see Work visa: private-sector worker (Article 18), [Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight)) <sup>[5](#o5)</sup>. Source tax is Tk 250 on an attested single visa and Tk 400 on an unattested one <sup>[5](#o5)</sup>.
+1. <a id="step-4-bmet-clearance-medical-and-the-flight-item-1"></a>**Get BMET clearance yourself.** A worker on a single visa applies at BMET's emigration branch in Dhaka or the Chattogram district office with the visa copy and contract (see Work visa: private-sector worker (Article 18), [Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight)) <sup>[5](#o5)</sup>. Sources disagree on whether BMET still takes such an application, so ask BMET first (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc). Source tax is Tk 250 on an attested single visa and Tk 400 on an unattested one <sup>[5](#o5)</sup>.
 2. <a id="step-4-bmet-clearance-medical-and-the-flight-item-2"></a>**Do the Wafid medical check and the 3-day pre-departure orientation** as a company worker does (see Work visa: private-sector worker (Article 18), [Step 5: After you arrive](#step-5-after-you-arrive) and [Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight)) <sup>[64](#o64), [5](#o5)</sup>.
 
 > **Need to know**
