@@ -591,7 +591,7 @@ About 10,000 people: Maldives 2,000, UAE 1,800, Singapore 1,100, Qatar 1,000, Fi
 
 ## 13 Sewing and tailoring
 
-About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000 <sup>[1](#o1)</sup>. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory <sup>[1](#o1)</sup>. In Jordan the government agency BOESL takes women, mostly aged 20 to 35 (21 to 39 on some notices), who pass a sewing test (Jordan guide, Who qualifies; Step 1: Find a real job). Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army <sup>[N101](#n101)</sup>.
+About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000 <sup>[1](#o1)</sup>. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory <sup>[1](#o1)</sup>. In Jordan the government agency BOESL takes women, mostly aged 20 to 35 (21 to 39 on some notices), who pass a sewing test (Jordan guide, Who qualifies; Step 1: Find a real job). Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army <sup>[N101](#n101)</sup>. About 800 people at least were cleared for Russia as sewing workers from 1 January to 16 December 2026 <sup>[5](#o5)</sup>. We would not go to Russia while the war lasts, even for real sewing work: see "Russia" in the Other destinations doc.
 
 <a id="sewing-in-a-factory-in-jordan"></a>
 
@@ -681,7 +681,7 @@ About 900 people, just over half of them to Qatar and the UAE (about 240 each) <
 
 ## 21 Phone, mobile and electronics repair
 
-Almost closed. About 400 people went for phone, electronics or telecom repair: Saudi Arabia 200, Maldives 100 <sup>[1](#o1)</sup>. Saudi Arabia has kept selling and repairing phones for Saudis since 2016 <sup>[5 (2016)](#o5)</sup>, so a "mobile technician" visa there needs a hard look. So few people go for this that you should compare the roads above too. South Korean factories take Bangladeshis for electrical and electronics work through BOESL, with a Korean language test first (South Korea guide, Step 1: Check you qualify); experience in repair does not replace the test.
+Almost closed. About 400 people went for phone, electronics or telecom repair: Saudi Arabia 200, Maldives 100 <sup>[1](#o1)</sup>. Saudi Arabia has kept selling and repairing phones for Saudis since 2016 <sup>[6 (2016)](#o6)</sup>, so a "mobile technician" visa there needs a hard look. So few people go for this that you should compare the roads above too. South Korean factories take Bangladeshis for electrical and electronics work through BOESL, with a Korean language test first (South Korea guide, Step 1: Check you qualify); experience in repair does not replace the test.
 
 <a id="caring-for-old-sick-or-young-people"></a>
 
@@ -718,7 +718,8 @@ About 500 people: Saudi Arabia 200, and about 100 each in the Maldives, Japan an
 2. <a id="o2"></a>BMET, Mar 2026. [TTC-wise occupations tested under SVP (Bangla, Word file)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/2/dc7e2b1f-5458-4a46-9197-958e2cd8941e.docx). Accessed 17 Dec 2026.
 3. <a id="o3"></a>Ministry of Human Resources and Social Development, Saudi Arabia, 20 Feb 2024. [Cabinet extends the levy exemption for small establishments (Arabic)](https://www.hrsd.gov.sa/media-center/news/200220241). Accessed 17 Dec 2026. Possibly outdated.
 4. <a id="o4"></a>Umm al-Qura, the Saudi official gazette, 1 Mar 2024. [Cabinet Decision 665: extension of items two and three of Decision 515 (Arabic)](https://www.uqn.gov.sa/details?p=24615). Accessed 17 Dec 2026. Possibly outdated.
-5. <a id="o5"></a>Ministry of Labor, Saudi Arabia, Mar 2016. [Ministerial Decision No. 1592: selling and maintaining mobile phones limited to Saudis](https://www.hrsd.gov.sa/sites/default/files/2023-02/1592.pdf). Accessed 17 Dec 2026. Possibly outdated.
+5. <a id="o5"></a>BMET (Overseas Employment Platform), 17 Dec 2026. [Country clearance report by month and job name: Russia, Belarus, Mongolia and Central Asia, 2023 to 16 December 2026](https://www.oep.gov.bd/reports/country-clearance). Accessed 17 Dec 2026.
+6. <a id="o6"></a>Ministry of Labor, Saudi Arabia, Mar 2016. [Ministerial Decision No. 1592: selling and maintaining mobile phones limited to Saudis](https://www.hrsd.gov.sa/sites/default/files/2023-02/1592.pdf). Accessed 17 Dec 2026. Possibly outdated.
 
 <a id="needs-an-official-source"></a>
 

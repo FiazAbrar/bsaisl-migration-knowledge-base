@@ -163,3 +163,5 @@ fe-guardian-probashi-prohori-2024-11,https://thefinancialexpress.com.bd/trade/gu
 bou-iapw-about,https://www.bou.ac.bd/public/index.php/IAPW/About,2026-11-24,200,text/html; charset=UTF-8,curl,bou-iapw-about.html;bou-iapw-about.md
 bou-admission-notices-p1,https://www.bou.ac.bd/NoticeBoard/Admission?page=1,2026-11-24,200,text/html; charset=UTF-8,curl,bou-admission-notices-p1.html;bou-admission-notices-p1.md
 bdnews24-expat-nid-2026-09,https://bdnews24.com/bangladesh/adc816004917,2026-11-24,200,text/html; charset=utf-8,curl,bdnews24-expat-nid-2026-09.html;bdnews24-expat-nid-2026-09.md
+ru-bdnews24-fires-2026-09,https://bdnews24.com/bangladesh/xqzjkw6aqu,2026-12-17,200,text/html; charset=utf-8,curl,ru-bdnews24-fires-2026-09.html;ru-bdnews24-fires-2026-09.md
+wewb-labour-wings,https://wewb.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0,2026-12-17,200,text/html; charset=utf-8,curl,wewb-labour-wings.html;wewb-labour-wings.md

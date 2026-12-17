@@ -21,7 +21,6 @@ Questions this doc can't yet answer. Each is a "Need to know" in `doc.md`.
 - In BRAC's survey of people who came home from Cambodia, is the 86-87% figure for people whose passports and papers were taken, or for people carrying forged papers?
 - Of the group of 30 Bangladeshi men sent to Russia in May 2026 and made to fight in the war, is the "Sohel" the families list among the dead the same man as Ali Hasan Sohel of Goalanda, Rajbari, whom Prothom Alo lists as wounded and in a Russian hospital?
 - Was that group held in a hotel in Russia for three days, as the families' complaint says, or four, as Rajon Hossain, one of the men who came home, says?
-- BMET's yearly figures for clearances to Russia (4,725 in 2025 and 3,105 in 2026 to 15 October) add up to more than the 7,449 clearances BMET gives for 1 January 2025 to 27 October 2026: which count is right?
 - For 2024, RMMRU gives 993 Bangladeshis going to Russia and BMET gives 1,395 clearances: does one count departures and the other clearances?
 - Is the Wage Earners' Welfare Board membership fee Tk 400 or Tk 300 in 2026?
   - How does a worker already abroad without BMET clearance pay it?
@@ -44,7 +43,7 @@ Questions this doc can't yet answer. Each is a "Need to know" in `doc.md`.
 
 - Is the "Sohel" the families list among the dead a different man from Ali Hasan Sohel of Goalanda, who spoke to Prothom Alo from a hospital in Penza in October 2026?
 - How long were the 30 trained and how were they split: 21 days and groups of 16, 8 and 6 (Prothom Alo, from the two returnees), three to four days and groups of 14 and 16 (Arman Ali, June 2026), or five days (Ali Hasan Sohel, October 2026)?
-- Do the two numbers the Embassy in Moscow gave after the Amur explosion also take calls from families of men sent to the front, and what email does the embassy give them?
+- Do the two numbers the Embassy in Moscow gave after the Amur explosion also take calls from families of men sent to the front, and are they still answered?
 
 ## Where victims and families get help
 

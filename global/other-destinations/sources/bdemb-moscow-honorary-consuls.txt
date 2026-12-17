@@ -1,0 +1,336 @@
+html{
+--color-primary-bg:#00A63E;
+--color-primary-light:#2DAB5B;
+--color-primary-dark:#008532;
+--color-primary-text:#ffffff;
+--color-secondary-bg:#DC2626;
+--color-secondary-light:#FEF2F2;
+--color-secondary-dark:#ED3131;
+--color-secondary-text:#ffffff;
+--color-normal-bg:#ffffff;
+--color-normal-light:#f0f0f0;
+--color-normal-dark:#e0e0e0;
+--color-normal-text:#000000;
+--color-dark-bg:#000000;
+--color-dark-light:#202020;
+--color-dark-dark:#404040;
+--color-dark-text:#ffffff;
+--color-success-bg:#28a745;
+--color-success-text:#ffffff;
+--color-danger-bg:#dc3545;
+--color-danger-text:#dc3545;
+--color-warning-bg:#FF6600;
+--color-warning-text:#FF6600;
+--color-info-bg:#17a2b8;
+--color-info-text:#ffffff;
+--color-link-normal:#1568b2;
+--color-link-dark:#1b81dd;
+--color-border-normal:#d0d0d0;
+--color-border-dark:#909090;
+--color-widget-title:#202B5D;
+--color-widget-subtitle:#62718D;
+--color-content-dark:#1E202C;
+--color-content-normal:#313545;
+--background-primary-image:url(/site-assets/images/bg.png);
+--background-primary-repeat:repeat;
+--background-primary-position:center center;
+--background-primary-color:#ffffff;
+--background-secondary-image:url(/site-assets/images/bg.png);
+--background-secondary-repeat:repeat;
+--background-secondary-position:center center;
+--background-secondary-color:#ffffff;
+--container-small:600px;
+--container-medium:900px;
+--container-large:1200px;
+--spacing-small:8px;
+--spacing-medium:16px;
+--spacing-large:24px;
+--radius-small:4px;
+--radius-medium:8px;
+--radius-large:16px;
+--shadow-small:0px 2px 4px rgba(0, 0, 0, 0.1);
+--shadow-medium:0px 4px 8px rgba(0, 0, 0, 0.1);
+--shadow-large:0px 8px 16px rgba(0, 0, 0, 0.1);
+--text-small:0.75rem;
+--text-medium:0.9rem;
+--text-large:1.25rem;
+--font-heading-en:Roboto-Regular, sans-serif;
+--font-heading-bn:NotoSansBengali-Regular, sans-serif;
+--font-primary-en:Roboto-Regular, sans-serif;
+--font-primary-bn:NotoSansBengali-Regular, sans-serif;
+--font-secondary-en:Roboto-Regular, sans-serif;
+--font-secondary-bn:NotoSansBengali-Regular, sans-serif;
+--typography-h1-font-family:var(--font-heading);
+--typography-h1-font-weight:700;
+--typography-h1-font-size:32px;
+--typography-h1-line-height:1.2;
+--typography-h2-font-family:var(--font-heading);
+--typography-h2-font-weight:700;
+--typography-h2-font-size:28px;
+--typography-h2-line-height:1.2;
+--typography-h3-font-family:var(--font-heading);
+--typography-h3-font-weight:600;
+--typography-h3-font-size:24px;
+--typography-h3-line-height:1.5;
+--typography-h4-font-family:var(--font-heading);
+--typography-h4-font-weight:500;
+--typography-h4-font-size:20px;
+--typography-h4-line-height:1.5;
+--typography-h5-font-family:var(--font-heading);
+--typography-h5-font-weight:500;
+--typography-h5-font-size:18px;
+--typography-h5-line-height:1.5;
+--typography-h6-font-family:var(--font-heading);
+--typography-h6-font-weight:400;
+--typography-h6-font-size:16px;
+--typography-h6-line-height:1.5;
+--typography-body-font-family:var(--font-primary);
+--typography-body-font-weight:400;
+--typography-body-font-size:14px;
+--typography-body-line-height:1.2;
+--typography-p-font-family:var(--font-primary);
+--typography-p-font-weight:400;
+--typography-p-font-size:14px;
+--typography-p-line-height:1.2;
+--typography-a-font-family:var(--font-secondary);
+--typography-a-font-weight:400;
+--typography-a-font-size:14px;
+--typography-a-line-height:1.2;
+}
+html,html[lang="en"]{
+--font-heading:Roboto-Regular, sans-serif;
+--font-primary:Roboto-Regular, sans-serif;
+--font-secondary:Roboto-Regular, sans-serif;
+}
+html[lang="bn"]{
+--font-heading:NotoSansBengali-Regular, sans-serif;
+--font-primary:NotoSansBengali-Regular, sans-serif;
+--font-secondary:NotoSansBengali-Regular, sans-serif;
+}
+/* ===== CONTAINER ===== */
+body{overflow-x:hidden;}
+.col{flex:0 0 auto;}
+.container-row,.widget-container-row{
+--col-gutter-x: var(--spacing-medium);
+--col-gutter-y:0;
+/*
+--col-gutter-y: var(--spacing-medium);
+*/
+display:flex;
+flex-wrap:wrap;
+margin-top:calc(-1 * var(--col-gutter-y));
+margin-right:calc(-.5 * var(--col-gutter-x));
+margin-left:calc(-.5 * var(--col-gutter-x))
+/*
+width:calc(100% + var(--col-gutter-x));
+margin-top:calc(-1 * var(--col-gutter-y));
+margin-left:calc(-1 * var(--col-gutter-x));
+*/
+}
+.container-row>*,.widget-container-row>*{
+box-sizing:border-box;
+flex-shrink:0;
+width:100%;
+max-width:100%;
+padding-right:calc(var(--col-gutter-x) * .5);
+padding-left:calc(var(--col-gutter-x) * .5);
+margin-top:var(--col-gutter-y)
+/*
+width:calc(100% - var(--col-gutter-x));
+max-width:calc(100% - var(--col-gutter-x));
+margin-top:var(--col-gutter-y);
+margin-left:var(--col-gutter-x);
+*/
+}
+@media (min-width:600px) {
+.container-col-1{width:8.3333%;}
+.container-col-2{width:16.666%;}
+.container-col-3{width:25%;}
+.container-col-4{width:33.333%;}
+.container-col-5{width:41.666%;}
+.container-col-6{width:50%;}
+.container-col-7{width:58.333%;}
+.container-col-8{width:66.666%;}
+.container-col-9{width:75%;}
+.container-col-10{width:83.333%;}
+.container-col-11{width:91.666%;}
+.container-col-12{width:100%;}
+}
+window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }
+/* END */
+Honorary Consuls Of Bangladesh | Pages | Embassy of the People's Republic of Bangladesh, Moscow
+SimpleHeaderWidget Data Error!
+Invalid time zone specified: null
+console.log(`SimpleHeaderWidget Error!`);
+console.log(`Invalid time zone specified: null`);
+-->
+Select Menu
+About us About us
+Profile of Ambassador
+Roll of Honour
+List of Officers
+List of Holidays
+Office Hour
+Consular Service Hour
+Honorary Consulates
+Bilateral Relation Bilateral Relation
+History of Bangladesh Relation
+Political Relation
+Overview of Bangladesh Economy
+EPZ
+Institutions Facilitating Trade and Investments in Bangladesh
+Bilateral Trade between Bangladesh and Russia
+Investment Opportunities in Bangladesh
+Trade and Business Enquiries
+Consular Consular
+Other Consular Services & Fees
+Attestation of Documents
+Bank Details to Pay Consular Fees
+Power of Attorney
+Visa
+Government Delegate Visa
+Diplomatic and Official Visa
+UN and IO visa
+Business Visa
+Investor Visa
+Work Permint and Employment Visa
+NGO Visa
+Research Visa
+Tourist Visa
+Student Visa
+Intern Visa
+Journalist Visa
+Tableague Jamat Visa
+Visa on Arrival
+e-Consular
+Book an Appointment
+Passport
+Visa
+Other Services
+Check Status
+Passport
+Visa
+Other Services
+Passport
+New MRP Application
+MRP Reissue
+Data Correction in MRP
+MRP for Newborn
+MRP for Bangladesh Origin persons
+MRP Against Lost Passport
+Others
+Welfare Services
+NVR
+Travel Permit
+Repatriation of Dead Body
+Important Notices
+Travel Advisories
+Download Forms
+Passport Application
+Visa Application
+Other Forms
+News & Events News & Events
+News
+Tender
+Press Release
+Events
+Photo Gallery
+Video Gallery
+Contact Us Contact Us
+Address and Phone Number
+Write to (Ambassador/High-Commissioner/Consular General)
+Important Links
+Suggestion/Grievance Redress
+FAQ
+Embassy of the People's Republic of Bangladesh, Moscow Government of the People's Republic of Bangladesh
+-->
+--> -->
+Click to share this content
+-->
+Give your opinion
+Give your opinion
+Your Name
+Name is required
+Your Email
+Enter a valid email address
+Your Contact Number
+Enter a valid phone number (e.g. 017XXXXXXXX)
+Write your opinion
+Opinion must be at least 20 characters
+Attachment (jpg, jpeg, png, pdf • max 2 MB)
+Invalid file. Allowed: JPG, JPEG, PNG, PDF up to 2MB
+Submit
+-->
+This content was last updated on: Tuesday, September 5, 2023 at 07:31 PM
+Honorary Consuls of Bangladesh Content: Pages
+Honorary Consuls of Bangladesh in the Russian Federation
+Name, Designation and Address
+Honorary Consulate of Bangladesh
+Tel/Fax/E-mail
+Mr. Sergey Alexandrovich Fursenko
+Honorary Consul of Bangladesh
+191186, Saint Petersburg,
+Malaya Konushennaya street 1-3A,
+Business center “Sweden House”,
+2nd floor, office B24
+Г-н Фурсенко Сергей Александрович
+Почетный Консул в Бангладеш
+191186, Санкт – Петербург,
+ул. Малая Конюшенная 1-3 лит.А,
+Бизнес-Центр “Дом Швеции”,
+2 этаж, пом. B24
+Saint Petersburg
+Санкт-Петербурге
+Tel. +7 (999) 004-67-06
+Email: hc.bangladesh.spb@mail.ru
+Mr. Alexander Ivanovich Zubko
+Honorary Consul of Bangladesh
+16, Pochtovaya St., Vladivostok,
+Russian Federation, 690001
+Vladivostok
+Tel: +7 4232 22-97-01
+Fax: +7 4232 22-99-38
+Email: bangladesh.consulate@gmail.com
+Honorary Consuls of Bangladesh in Belarus and Kazakhstan:
+Honorary Consul of Bangladesh in the Republic of Belarus
+Name, Designation and Address
+Honorary Consulate of Bangladesh
+Tel/Fax/E-mail
+Mr. Alexander Vasilyevich Shakutin
+Honorary Consul of Bangladesh
+P.Brovki St. 8, office 201, Minsk, Republic of Belarus, 220013
+Minsk, Belarus
+Tel/Fax: +375 17 280-39-99
+Email: sovdir@amcodor.by
+Click to share this content
+-->
+Give your opinion
+Give your opinion
+Your Name
+Name is required
+Your Email
+Enter a valid email address
+Your Contact Number
+Enter a valid phone number (e.g. 017XXXXXXXX)
+Write your opinion
+Opinion must be at least 20 characters
+Attachment (jpg, jpeg, png, pdf • max 2 MB)
+Invalid file. Allowed: JPG, JPEG, PNG, PDF up to 2MB
+Submit
+-->
+Accessibility
+Font Increase Font Decrease
+Monochrome
+Invert
+Big Cursor
+Highlight Links
+Highlight Headings
+Reading Guide
+Reset
+Download Screen Reader
+Skip to content Go to accessibility menu
+All information published on this website is regularly updated by the respective government office. The office makes every effort to ensure that the information is accurate, correct, and reliable.
+© 2026 All Rights Reserved to bangladesh.gov.bd(National Portal)
+Site last updated: Wednesday, August 19, 2026 at 10:55:01
+Planning and implementation
+const _window=window; const _document=document;

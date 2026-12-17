@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+html{
+--color-primary-bg:#00A63E;
+--color-primary-light:#2DAB5B;
+--color-primary-dark:#008532;
+--color-primary-text:#ffffff;
+--color-secondary-bg:#DC2626;
+--color-secondary-light:#FEF2F2;
+--color-secondary-dark:#ED3131;
+--color-secondary-text:#ffffff;
+--color-normal-bg:#ffffff;
+--color-normal-light:#f0f0f0;
+--color-normal-dark:#e0e0e0;
+--color-normal-text:#000000;
+--color-dark-bg:#000000;
+--color-dark-light:#202020;
+--color-dark-dark:#404040;
+--color-dark-text:#ffffff;
+--color-success-bg:#28a745;
+--color-success-text:#ffffff;
+--color-danger-bg:#dc3545;
+--color-danger-text:#dc3545;
+--color-warning-bg:#FF6600;
+--color-warning-text:#FF6600;
+--color-info-bg:#17a2b8;
+--color-info-text:#ffffff;
+--color-link-normal:#1568b2;
+--color-link-dark:#1b81dd;
+--color-border-normal:#d0d0d0;
+--color-border-dark:#909090;
+--color-widget-title:#202B5D;
+--color-widget-subtitle:#62718D;
+--color-content-dark:#1E202C;
+--color-content-normal:#313545;
+--background-primary-image:url(/site-assets/images/bg.png);
+--background-primary-repeat:repeat;
+--background-primary-position:center center;
+--background-primary-color:#ffffff;
+--background-secondary-image:url(/site-assets/images/bg.png);
+--background-secondary-repeat:repeat;
+--background-secondary-position:center center;
+--background-secondary-color:#ffffff;
+--container-small:600px;
+--container-medium:900px;
+--container-large:1200px;
+--spacing-small:8px;
+--spacing-medium:16px;
+--spacing-large:24px;
+--radius-small:4px;
+--radius-medium:8px;
+--radius-large:16px;
+--shadow-small:0px 2px 4px rgba(0, 0, 0, 0.1);
+--shadow-medium:0px 4px 8px rgba(0, 0, 0, 0.1);
+--shadow-large:0px 8px 16px rgba(0, 0, 0, 0.1);
+--text-small:0.75rem;
+--text-medium:0.9rem;
+--text-large:1.25rem;
+--font-heading-en:Roboto-Regular, sans-serif;
+--font-heading-bn:NotoSansBengali-Regular, sans-serif;
+--font-primary-en:Roboto-Regular, sans-serif;
+--font-primary-bn:NotoSansBengali-Regular, sans-serif;
+--font-secondary-en:Roboto-Regular, sans-serif;
+--font-secondary-bn:NotoSansBengali-Regular, sans-serif;
+--typography-h1-font-family:var(--font-heading);
+--typography-h1-font-weight:700;
+--typography-h1-font-size:32px;
+--typography-h1-line-height:1.2;
+--typography-h2-font-family:var(--font-heading);
+--typography-h2-font-weight:700;
+--typography-h2-font-size:28px;
+--typography-h2-line-height:1.2;
+--typography-h3-font-family:var(--font-heading);
+--typography-h3-font-weight:600;
+--typography-h3-font-size:24px;
+--typography-h3-line-height:1.5;
+--typography-h4-font-family:var(--font-heading);
+--typography-h4-font-weight:500;
+--typography-h4-font-size:20px;
+--typography-h4-line-height:1.5;
+--typography-h5-font-family:var(--font-heading);
+--typography-h5-font-weight:500;
+--typography-h5-font-size:18px;
+--typography-h5-line-height:1.5;
+--typography-h6-font-family:var(--font-heading);
+--typography-h6-font-weight:400;
+--typography-h6-font-size:16px;
+--typography-h6-line-height:1.5;
+--typography-body-font-family:var(--font-primary);
+--typography-body-font-weight:400;
+--typography-body-font-size:14px;
+--typography-body-line-height:1.2;
+--typography-p-font-family:var(--font-primary);
+--typography-p-font-weight:400;
+--typography-p-font-size:14px;
+--typography-p-line-height:1.2;
+--typography-a-font-family:var(--font-secondary);
+--typography-a-font-weight:400;
+--typography-a-font-size:14px;
+--typography-a-line-height:1.2;
+}
+html,html[lang="en"]{
+--font-heading:Roboto-Regular, sans-serif;
+--font-primary:Roboto-Regular, sans-serif;
+--font-secondary:Roboto-Regular, sans-serif;
+}
+html[lang="bn"]{
+--font-heading:NotoSansBengali-Regular, sans-serif;
+--font-primary:NotoSansBengali-Regular, sans-serif;
+--font-secondary:NotoSansBengali-Regular, sans-serif;
+}
+
+/* ===== CONTAINER ===== */
+body{overflow-x:hidden;}
+.col{flex:0 0 auto;}
+.container-row,.widget-container-row{
+  --col-gutter-x: var(--spacing-medium);
+  --col-gutter-y:0;
+  /*
+  --col-gutter-y: var(--spacing-medium);
+  */
+  display:flex;
+  flex-wrap:wrap;
+  margin-top:calc(-1 * var(--col-gutter-y));
+  margin-right:calc(-.5 * var(--col-gutter-x));
+  margin-left:calc(-.5 * var(--col-gutter-x))
+  /*
+  width:calc(100% + var(--col-gutter-x));
+  margin-top:calc(-1 * var(--col-gutter-y));
+  margin-left:calc(-1 * var(--col-gutter-x));
+  */
+}
+.container-row>*,.widget-container-row>*{
+  box-sizing:border-box;
+  flex-shrink:0;
+  width:100%;
+  max-width:100%;
+  padding-right:calc(var(--col-gutter-x) * .5);
+  padding-left:calc(var(--col-gutter-x) * .5);
+  margin-top:var(--col-gutter-y)
+  /*
+  width:calc(100% - var(--col-gutter-x));
+  max-width:calc(100% - var(--col-gutter-x));
+  margin-top:var(--col-gutter-y);
+  margin-left:var(--col-gutter-x);
+  */
+}
+
+@media (min-width:600px) {
+  .container-col-1{width:8.3333%;}
+  .container-col-2{width:16.666%;}
+  .container-col-3{width:25%;}
+  .container-col-4{width:33.333%;}
+  .container-col-5{width:41.666%;}
+  .container-col-6{width:50%;}
+  .container-col-7{width:58.333%;}
+  .container-col-8{width:66.666%;}
+  .container-col-9{width:75%;}
+  .container-col-10{width:83.333%;}
+  .container-col-11{width:91.666%;}
+  .container-col-12{width:100%;}
+}
+
+  </style>
+  <!-- analytics script -->
+  <!-- Matomo Id n/a -->
+  <script defer data-domain="canberra.mofa.gov.bd" src="https://analytics-plausible.portal.gov.bd/js/script.file-downloads.hash.outbound-links.pageview-props.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+  <link rel="stylesheet" href="/site-assets/css/phosphor.css">
+  <link rel="stylesheet" href="/site-assets/css/phosphor-fill.css">
+  <link rel="stylesheet" href="/site-assets/css/index.css">
+  <link rel="stylesheet" href="/widget-assets/css/SimpleHeaderWidget">
+  <link rel="stylesheet" href="/widget-assets/css/LanguageSwitcherWidget">
+  <link rel="stylesheet" href="/widget-assets/css/MenusSliderWidget">
+  <link rel="stylesheet" href="/widget-assets/css/MenusWidget">
+  <link rel="stylesheet" href="/widget-assets/css/EmbassyBannerSliderImageWidget">
+  <link rel="stylesheet" href="/widget-assets/css/BannerSliderImageWidget">
+  <link rel="stylesheet" href="/widget-assets/css/SocialContentShareWidget">
+  <link rel="stylesheet" href="/widget-assets/css/EParticipationOpinionPopupWidget">
+  <link rel="stylesheet" href="/widget-assets/css/EParticipationOpinionFormWidget">
+  <link rel="stylesheet" href="/widget-assets/css/ContentViewerWidget">
+  <link rel="stylesheet" href="/widget-assets/css/PrintWidget">
+  <link rel="stylesheet" href="/widget-assets/css/AccessibilityWidget">
+  <link rel="stylesheet" href="/widget-assets/css/GoToTopWidget">
+  <link rel="stylesheet" href="/widget-assets/css/TitleWithImageContentWidget">
+  <link rel="stylesheet" href="/widget-assets/css/ContentDetailsWidget">
+  <link rel="stylesheet" href="/widget-assets/css/NewLandingFooterWidget">
+  <style>/* END */</style>
+  <link rel="stylesheet" href="/assets/css/index.css">
+
+  <!-- RENDERING 6922f81a003631e6b5c0eade : 1797514958962 -->
+  <title>ফিজি সম্পর্কে অভিবাসী বাংলাদেশি কর্মীদের জন্য সাধারণ প্রশ্নোত্তর | Pages | High Commission for the People’s Republic of Bangladesh, Canberra</title>
+  <meta name="description" content=""/>
+  <meta name="keywords" content="ফিজি সম্পর্কে অভিবাসী বাংলাদেশি কর্মীদের জন্য সাধারণ প্রশ্নোত্তর, Pages, High Commission for the People’s Republic of Bangladesh, Canberra, http://canberra.mofa.gov.bd, Bangladesh, Bangladesh National Portal, Government of the People's Republic of Bangladesh, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার"/>
+  <link rel="canonical" href="http://canberra.mofa.gov.bd/pages/static-pages/695266a535ce18e1c05aa8a9"/>
+  <link rel="icon" type="image/x-icon" href="/site-assets/images/favicon.ico"/>
+  <link rel="shortcut icon" type="image/x-icon" href="/site-assets/images/favicon.ico"/>
+  <link rel="shortcut icon" type="image/png" href="/site-assets/images/favicon.png"/>
+  <link rel="shortcut icon" type="image/png" href="http://canberra.mofa.gov.bd/site-assets/images/favicon.png"/>
+  <meta name="author" content="High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="fb:app_id" content="..............."/>
+  <meta property="og:url" content="http://canberra.mofa.gov.bd/pages/static-pages/695266a535ce18e1c05aa8a9"/>
+  <meta property="og:site_name" content="High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:article:section" content="ফিজি সম্পর্কে অভিবাসী বাংলাদেশি কর্মীদের জন্য সাধারণ প্রশ্নোত্তর | Pages | High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="og:article:author" content="High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="og:article:tag" content="High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="og:article:tag" content="Bangladesh"/>
+  <meta property="og:article:tag" content="Bangladesh National Portal"/>
+  <meta property="og:article:tag" content="Government of the People's Republic of Bangladesh"/>
+  <meta property="og:article:tag" content="গণপ্রজাতন্ত্রী বাংলাদেশ সরকার"/>
+  <meta property="og:title" content="ফিজি সম্পর্কে অভিবাসী বাংলাদেশি কর্মীদের জন্য সাধারণ প্রশ্নোত্তর | Pages | High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="og:description" content=""/>
+  <meta property="og:image:type" content="image/jpeg"/>
+  <meta property="og:image:width" content="687"/>
+  <meta property="og:image:height" content="570"/>
+  <meta property="og:image:secure_url" content="http://canberra.mofa.gov.bd/site-assets/images/portal_banner.jpg"/>
+  <meta property="og:image" content="http://canberra.mofa.gov.bd/site-assets/images/portal_banner.jpg"/>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+</head>
+<body>
+<div class="container">
+  <div class="header"><div data-section_type="header" class="droppable">
+        
+         <div data-widget_type="widget" data-widget_name="SimpleHeaderWidget" class="widget simple-header-widget"> <div class="simple-header-container"> <div class="simple-header-left"> <a href="/" class="logo-link"> <img class="office-logo" src="/site-assets/images/logo.png" alt="Office Logo"> </a> <div class="office-title-wrapper"> <a class="header-title" href="/" title="High Commission for the People’s Republic of Bangladesh, Canberra"> <span class="title-text"> High Commission for the People’s Republic of Bangladesh, Canberra </span> </a> </div> </div> <div class="simple-header-right"> <div class="date-section"> <i class="ph ph-calendar-dots"></i> <span class="date-text">18 / 12 / 2026, 12:42 am</span> </div> <div class='widget language-switcher-widget'> <input type="hidden" name="lang" id="6831235669" value="en" /> <button type="button" id="6549823145" data-type="en" class="btn-lang-change" onclick="window.toggleLanguage('6549823145', '6831235669')"> বাংলা </button> </div> </div> </div> </div> 
+        <div class="container-row">
+            <div class="container-col container-col-12" data-widget_type="layout">
+                <section data-widget_type="widget" data-widget_name="MenusSliderWidget" class="widget menus-slider-widget max-view"> <div class="expand-btn home-btn" style="display: none"> <a href="/" title="Home"><i class="ph ph-house"></i></a> </div> <div class="expand-btn prev-btn" style="display: none"> <span title="Previous"><i class="ph ph-arrow-fat-left"></i></span> </div> <div class="menus-widget-container" style="--home-label:'Home';"> <section class="widget menu-widget"> <span id="menu-toggle" class="hamburger-menu-block"> <icon class="hamburger-menu ph ph-list"></icon> <span>Select Menu</span> </span> <ul class="menu-list menu-parent-unordered-list custom-items-center"> <li class="megamenu-link "> <a class="menu-parent-list-link home-link" href="/"> </a> </li> <li class="megamenu-link menu-parent-list"> <a title=" Documentary" href="/pages/static-pages/6952667635ce18e1c05a94f9" class="menu-parent-list-link"> Documentary </a> </li> <li class="megamenu-link menu-parent-list"> <a title=" About High commission" href="" class="menu-parent-list-link"> About High commission <icon class="menu-parent-list-link-icon ph ph-caret-double-down"></icon> </a> <div class="mega-menu-dropdown megaMenu"> <div class="menu-child-box "> <h6 title=" About High commission" class="menu-child-title"> <a title="About High commission" href="#"> <div>About High commission</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" The High Commission" class="menu-sub-child-link" href="/pages/static-pages/6952668a35ce18e1c05a9e61" > <div>The High Commission</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" The High Commissioner" class="menu-child-title"> <a title="The High Commissioner" href="/pages/static-pages/6952667635ce18e1c05a9487"> <div>The High Commissioner</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" The High Commissioner" class="menu-sub-child-link" href="/pages/static-pages/6952668635ce18e1c05a9cc5" > <div>The High Commissioner</div> </a> </li> </ul> </div> </div> </li> <li class="megamenu-link menu-parent-list"> <a title=" Consular Services" href="" class="menu-parent-list-link"> Consular Services <icon class="menu-parent-list-link-icon ph ph-caret-double-down"></icon> </a> <div class="mega-menu-dropdown megaMenu"> <div class="menu-child-box "> <h6 title=" Consular Services" class="menu-child-title"> <a title="Consular Services" href="#"> <div>Consular Services</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" National Identity Registration (NID)" class="menu-sub-child-link" href="/pages/static-pages/6952668835ce18e1c05a9d92" > <div>National Identity Registration (NID)</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Modes of Payment" class="menu-sub-child-link" href="/pages/static-pages/6952668035ce18e1c05a9986" > <div>Modes of Payment</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Modes of Delivery" class="menu-sub-child-link" href="/pages/static-pages/695266ae35ce18e1c05aabfa" > <div>Modes of Delivery</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Forms" class="menu-sub-child-link" href="/pages/static-pages/6952669b35ce18e1c05aa4e8" > <div>Forms</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Passport" class="menu-child-title"> <a title="Passport" href="#"> <div>Passport</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" Machine Readable Passport (MRP)" class="menu-sub-child-link" href="" > <div>Machine Readable Passport (MRP)</div> </a> <ul class="menu-sub-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-sub-child-list"> <a title=" Machine Readable Passport (MRP) - FAQ" class="menu-sub-sub-child-link" href="/pages/static-pages/695266a035ce18e1c05aa706" > <div>Machine Readable Passport (MRP) - FAQ</div> </a> </li> <li class="menu-sub-sub-child-list"> <a title=" New MRP" class="menu-sub-sub-child-link" href="/pages/static-pages/6952667235ce18e1c05a9283" > <div>New MRP</div> </a> </li> <li class="menu-sub-sub-child-list"> <a title=" Renewal of MRP" class="menu-sub-sub-child-link" href="/pages/static-pages/6952667335ce18e1c05a9346" > <div>Renewal of MRP</div> </a> </li> <li class="menu-sub-sub-child-list"> <a title=" New MRP against lost passport" class="menu-sub-sub-child-link" href="/pages/static-pages/6952668235ce18e1c05a9abf" > <div>New MRP against lost passport</div> </a> </li> </ul> </li> <li class="menu-sub-child-list"> <a title=" e-Passport" class="menu-sub-child-link" href="/pages/static-pages/6952669c35ce18e1c05aa569" > <div>e-Passport</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Bangladesh Visa" class="menu-child-title"> <a title="Bangladesh Visa" href="#"> <div>Bangladesh Visa</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" VISA - FAQ" class="menu-sub-child-link" href="/pages/static-pages/6952669535ce18e1c05aa2dc" > <div>VISA - FAQ</div> </a> </li> <li class="menu-sub-child-list"> <a title=" NVR - FAQ" class="menu-sub-child-link" href="/pages/static-pages/6952668035ce18e1c05a99b8" > <div>NVR - FAQ</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Apply" class="menu-sub-child-link" href="/pages/static-pages/6952668035ce18e1c05a9987" > <div>Apply</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Endorsement for No Visa Required (NVR)" class="menu-sub-child-link" href="/pages/static-pages/695266b535ce18e1c05aae57" > <div>Endorsement for No Visa Required (NVR)</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Visa on Arrival (VOA)" class="menu-sub-child-link" href="/pages/static-pages/6952667e35ce18e1c05a98a8" > <div>Visa on Arrival (VOA)</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Birth Registration" class="menu-child-title"> <a title="Birth Registration" href="#"> <div>Birth Registration</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" FAQ" class="menu-sub-child-link" href="/pages/static-pages/6952668d35ce18e1c05a9fa7" > <div>FAQ</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Apply" class="menu-sub-child-link" href="/pages/static-pages/6952668a35ce18e1c05a9e7b" > <div>Apply</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Other consular matters" class="menu-child-title"> <a title="Other consular matters" href="#"> <div>Other consular matters</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" Attestation, Driving Licence verification etc." class="menu-sub-child-link" href="/pages/static-pages/6952667335ce18e1c05a92ee" > <div>Attestation, Driving Licence verification etc.</div> </a> </li> <li class="menu-sub-child-list"> <a title=" FAQ" class="menu-sub-child-link" href="/pages/static-pages/6952669a35ce18e1c05aa4b7" > <div>FAQ</div> </a> </li> </ul> </div> </div> </li> <li class="megamenu-link menu-parent-list"> <a title=" Education &amp; Employment" href="" class="menu-parent-list-link"> Education &amp; Employment <icon class="menu-parent-list-link-icon ph ph-caret-double-down"></icon> </a> <div class="mega-menu-dropdown megaMenu"> <div class="menu-child-box "> <h6 title=" Education &amp; Employment" class="menu-child-title"> <a title="Education &amp; Employment" href="#"> <div>Education &amp; Employment</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" ফিজি সম্পর্কে অভিবাসী বাংলাদেশি কর্মীদের জন্য সাধারণ প্রশ্নোত্তর" class="menu-sub-child-link" href="/pages/static-pages/695266a535ce18e1c05aa8a9" > <div>ফিজি সম্পর্কে অভিবাসী বাংলাদেশি কর্মীদের জন্য সাধারণ প্রশ্নোত্তর</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Bangladesh Expatriate Awards" class="menu-sub-child-link" href="/pages/static-pages/6952669e35ce18e1c05aa628" > <div>Bangladesh Expatriate Awards</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Education and Migration" class="menu-child-title"> <a title="Education and Migration" href="#"> <div>Education and Migration</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" Education in Australia" class="menu-sub-child-link" href="/pages/static-pages/6952667e35ce18e1c05a98a7" > <div>Education in Australia</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Pathway to migration from education" class="menu-sub-child-link" href="/pages/static-pages/6952667f35ce18e1c05a990b" > <div>Pathway to migration from education</div> </a> </li> <li class="menu-sub-child-list"> <a title=" General Migration in Australia" class="menu-sub-child-link" href="/pages/static-pages/695266a535ce18e1c05aa8ef" > <div>General Migration in Australia</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Manpower and Welfare" class="menu-child-title"> <a title="Manpower and Welfare" href="#"> <div>Manpower and Welfare</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" Manpower from Bangladesh" class="menu-sub-child-link" href="/pages/static-pages/6952667935ce18e1c05a9655" > <div>Manpower from Bangladesh</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Work Permit Verification" class="menu-sub-child-link" href="/pages/static-pages/6952668b35ce18e1c05a9ed5" > <div>Work Permit Verification</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Wage Earners Welfare Board Membership" class="menu-sub-child-link" href="/pages/static-pages/6952669f35ce18e1c05aa6b5" > <div>Wage Earners Welfare Board Membership</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Dead Body Repatriation" class="menu-sub-child-link" href="/pages/static-pages/695266b435ce18e1c05aae33" > <div>Dead Body Repatriation</div> </a> </li> </ul> </div> </div> </li> <li class="megamenu-link menu-parent-list"> <a title=" Announcements" href="" class="menu-parent-list-link"> Announcements </a> </li> <li class="megamenu-link menu-parent-list"> <a title=" Contact us" href="/pages/static-pages/695266ad35ce18e1c05aaba4" class="menu-parent-list-link"> Contact us </a> </li> </ul> </section> </div> <div class="expand-btn next-btn" style="display: none"> <span title="Next"><i class="ph ph-arrow-fat-right"></i></span> </div> </section> 
+            </div>
+        </div>
+        <div data-widget_type="widget" data-widget_name="EmbassyBannerSliderImageWidget" class="widget embassy-banner-slider-image-widget"> <div class="widget banner-slider-image-widget"> <div class="home-carousel"> <a class="slider images" target="_blank"> <img class="slider-image" src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-central-mofa/2024/12/09fc0d8006f34741810847cca5097d98.jpg " alt="MoFA"> </a> <div class="slider-overlay widget-container-row"> <div class="slider-left container-col-4"> <a href="/"> <img class="office-logo" src="/site-assets/images/logo.png" alt="Office Logo"> </a> <div class="office-left-section"> <h1><a style="text-decoration: none" href="/" class="office-title"> High Commission for the People’s Republic of Bangladesh, Canberra </a></h1> <!--<p class="office-subtitle">Government of the People's Republic of Bangladesh</p>--> <p class="office-subtitle"></p> </div> </div> <!-- <div class="container-col-4">--> <!-- <p class="office-caption">--> <!-- </p>--> <!-- </div>--> <div class="slider-controls container-col-4"> <button class="nav-btn slider-previous"> <svg width="8" height="13" viewBox="0 0 8 13" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M6.70508 11.7868L1.79976 6.88151L6.70508 1.9762" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> </svg> </button> <button class="nav-btn slider-play"> <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg"> <path fill-rule="evenodd" clip-rule="evenodd" d="M10.6445 20.8813C13.2967 20.8813 15.8402 19.8278 17.7156 17.9524C19.591 16.0771 20.6445 13.5335 20.6445 10.8813C20.6445 8.22918 19.591 5.68564 17.7156 3.81028C15.8402 1.93492 13.2967 0.881348 10.6445 0.881348C7.99237 0.881348 5.44883 1.93492 3.57346 3.81028C1.6981 5.68564 0.644531 8.22918 0.644531 10.8813C0.644531 13.5335 1.6981 16.0771 3.57346 17.9524C5.44883 19.8278 7.99237 20.8813 10.6445 20.8813ZM10.0883 7.34135C9.90003 7.21575 9.68121 7.14361 9.45518 7.13263C9.22914 7.12165 9.00436 7.17224 8.80482 7.27901C8.60529 7.38577 8.43848 7.5447 8.32219 7.73884C8.2059 7.93298 8.1445 8.15504 8.14453 8.38135V13.3813C8.1445 13.6077 8.2059 13.8297 8.32219 14.0239C8.43848 14.218 8.60529 14.3769 8.80482 14.4837C9.00436 14.5905 9.22914 14.641 9.45518 14.6301C9.68121 14.6191 9.90003 14.5469 10.0883 14.4213L13.8383 11.9213C14.0095 11.8072 14.1498 11.6525 14.2469 11.4711C14.344 11.2897 14.3948 11.0871 14.3948 10.8813C14.3948 10.6756 14.344 10.473 14.2469 10.2916C14.1498 10.1102 14.0095 9.9555 13.8383 9.84135L10.0883 7.34135Z" fill="currentColor" /> </svg> </button> <button class="nav-btn slider-next"> <svg width="8" height="13" viewBox="0 0 8 13" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M1.58447 11.7868L6.48979 6.88151L1.58447 1.9762" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> </svg> </button> </div> </div> </div> </div> </div>
+        
+    </div></div>
+  <div class="wrapper">
+    <div class="body"><div data-section_type="body" class="droppable">
+        <div class="container-row">
+            <div class="container-col container-col-12" data-widget_type="layout">
+                <section data-widget_type="widget" data-widget_name="SocialContentShareWidget" class="widget social-content-share-widget">
+    <div>
+        <p class="social-content-share-widget-title ">Click to share this content</p>
+        <div class="social-content-share-widget-social-icons">
+            <a title="Facebook" class="social-content-share-widget-social-icons-link facebook-share" target="_blank" rel="noopener">
+                <i class="ph-fill ph-facebook-logo social-content-share-widget-fb-icon"></i>
+            </a>
+            <a title="X (Formerly Twitter)" class="social-content-share-widget-social-icons-link twitter-share" target="_blank" rel="noopener">
+                <i class="ph ph-x-logo social-content-share-widget-twitter-icon"></i>
+            </a>
+            <a title="WhatsApp" class="social-content-share-widget-social-icons-link whatsapp-share" target="_blank" rel="noopener">
+                <i class="ph-fill ph-whatsapp-logo social-content-share-widget-whatsapp-icon"></i>
+            </a>
+            <a title="LinkedIn" class="social-content-share-widget-social-icons-link linkedin-share" target="_blank" rel="noopener">
+                <i class="ph-fill ph-linkedin-logo social-content-share-widget-linkedin-icon"></i>
+            </a>
+            <a title="Viber" class="social-content-share-widget-social-icons-link viber-share" target="_blank" rel="noopener">
+                <!--<i class="ph-fill ph-chat-circle-text social-content-share-widget-viber-icon"></i>-->
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="256" height="256" viewBox="0 0 256 256" xml:space="preserve">
+                 <g style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: none; fill-rule: nonzero; opacity: 1;"
+                    transform="translate(1.4065934065934016 1.4065934065934016) scale(2.81 2.81)">
+                     <path d="M 63.357 24.877 c -1.243 -1.147 -6.264 -4.792 -17.448 -4.841 c 0 0 -13.189 -0.796 -19.618 5.102 c -3.579 3.58 -4.838 8.818 -4.97 15.312 c -0.133 6.494 -0.305 18.664 11.426 21.964 h 0.011 l -0.007 5.035 c 0 0 -0.075 2.038 1.267 2.454 c 1.624 0.504 2.577 -1.045 4.127 -2.716 c 0.851 -0.917 2.026 -2.264 2.911 -3.293 c 8.023 0.675 14.194 -0.868 14.894 -1.096 c 1.62 -0.525 10.787 -1.7 12.277 -13.869 C 69.766 36.387 67.483 28.453 63.357 24.877 z M 56.614 52.131 c 0 0.005 -0.004 0.014 -0.004 0.019 c -0.517 0.896 -1.172 1.703 -1.943 2.392 c -0.009 0.004 -0.009 0.009 -0.017 0.013 c -0.669 0.559 -1.327 0.877 -1.973 0.954 c -0.095 0.017 -0.192 0.023 -0.288 0.018 c -0.285 0.003 -0.568 -0.041 -0.839 -0.129 l -0.021 -0.031 c -0.995 -0.281 -2.656 -0.983 -5.423 -2.509 c -1.601 -0.873 -3.125 -1.879 -4.556 -3.009 c -0.717 -0.566 -1.401 -1.173 -2.049 -1.817 l -0.069 -0.069 l -0.069 -0.069 l -0.069 -0.069 c -0.023 -0.022 -0.046 -0.046 -0.069 -0.069 c -0.644 -0.648 -1.251 -1.332 -1.817 -2.049 c -1.13 -1.431 -2.137 -2.954 -3.009 -4.555 c -1.526 -2.767 -2.228 -4.427 -2.509 -5.423 l -0.031 -0.021 c -0.088 -0.271 -0.131 -0.554 -0.128 -0.839 c -0.005 -0.096 0.001 -0.193 0.017 -0.288 c 0.081 -0.645 0.399 -1.303 0.955 -1.974 c 0.004 -0.008 0.009 -0.008 0.013 -0.017 c 0.689 -0.771 1.497 -1.426 2.392 -1.942 c 0.004 0 0.013 -0.004 0.019 -0.004 c 0.901 -0.469 1.754 -0.31 2.335 0.375 c 0.004 0.004 1.209 1.451 1.726 2.157 c 0.532 0.749 1.027 1.523 1.481 2.322 c 0.593 1.063 0.221 2.152 -0.361 2.601 l -1.174 0.933 c -0.593 0.479 -0.514 1.368 -0.514 1.368 s 1.739 6.583 8.238 8.242 c 0 0 0.889 0.075 1.368 -0.515 l 0.933 -1.174 c 0.45 -0.582 1.537 -0.954 2.601 -0.361 c 0.797 0.454 1.571 0.949 2.319 1.481 c 0.706 0.519 2.152 1.726 2.156 1.726 C 56.924 50.376 57.083 51.23 56.614 52.131 z M 51.238 35.889 c -1.316 -1.436 -3.119 -2.219 -5.511 -2.394 c -0.348 -0.026 -0.61 -0.329 -0.584 -0.677 c 0.026 -0.348 0.33 -0.611 0.677 -0.584 c 2.692 0.197 4.829 1.14 6.352 2.802 c 1.526 1.668 2.273 3.765 2.219 6.233 c -0.007 0.344 -0.289 0.619 -0.632 0.619 c -0.004 0 -0.009 0 -0.014 0 c -0.349 -0.008 -0.626 -0.297 -0.619 -0.646 C 53.173 39.078 52.556 37.328 51.238 35.889 z M 51.145 40.135 c 0.017 0.349 -0.252 0.646 -0.601 0.663 c -0.011 0.001 -0.021 0.001 -0.032 0.001 c -0.335 0 -0.614 -0.263 -0.631 -0.601 c -0.107 -2.149 -1.117 -3.201 -3.181 -3.308 c -0.349 -0.018 -0.617 -0.316 -0.599 -0.664 c 0.018 -0.349 0.314 -0.618 0.664 -0.599 C 49.491 35.769 51.006 37.327 51.145 40.135 z M 57.086 43.186 c -0.002 0 -0.003 0 -0.005 0 c -0.347 0 -0.63 -0.28 -0.632 -0.628 c -0.029 -3.816 -1.174 -6.853 -3.404 -9.027 c -2.234 -2.178 -5.057 -3.294 -8.39 -3.317 c -0.349 -0.002 -0.631 -0.288 -0.628 -0.637 c 0.002 -0.348 0.285 -0.628 0.632 -0.628 c 0.002 0 0.003 0 0.004 0 c 3.672 0.026 6.789 1.262 9.264 3.676 c 2.481 2.418 3.754 5.757 3.786 9.923 C 57.715 42.898 57.434 43.183 57.086 43.186 z"
+                           style="stroke: none;stroke-width: 1;stroke-dasharray: none;stroke-linecap: butt;stroke-linejoin: miter;stroke-miterlimit: 10;fill:#665cac;fill-rule: nonzero;opacity:1;"
+                           transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round" />
+                 </g>
+             </svg>
+            </a>
+            <a title="Copy Link" class="social-content-share-widget-social-icons-link link-share" target="_blank" rel="noopener" onclick="window.copyToClipboard(location.href);">
+                <i class="ph ph-link social-content-share-widget-link-icon"></i>
+            </a>
+            <a title="Messenger" class="social-content-share-widget-social-icons-link messenger-share" target="_blank" rel="noopener">
+                <i class="ph-fill ph-messenger-logo social-content-share-widget-messenger-icon"></i>
+            </a>
+        </div>
+    </div>
+    <div>
+        <div
+  class="widget eps-opinion-popup-widget"
+  data-widget="EParticipationOpinionPopupWidget"
+>
+  <!-- Trigger Button -->
+  <div class="eps-opinion-trigger-wrapper">
+    <p class="social-content-share-widget-title ">&nbsp;</p>
+    <!-- Removed ID to support multiple instances -->
+    <button type="button" class="eps-opinion-btn">
+      <span></span>
+      <span>Give your opinion</span>
+      <i class="ph ph-chat-circle-text"></i>
+    </button>
+  </div>
+
+  <!-- Modal -->
+  <!-- Removed ID to support multiple instances -->
+  <div class="eps-opinion-modal" aria-hidden="true">
+    <div class="eps-opinion-modal-overlay"></div>
+    <div class="eps-opinion-modal-container">
+      <div class="eps-opinion-modal-header">
+        <h3>Give your opinion</h3>
+        <button type="button" class="eps-opinion-close" aria-label="Close">
+          <i class="ph ph-x"></i>
+        </button>
+      </div>
+
+      <div class="eps-opinion-modal-body">
+        <div
+  class="widget eps-opinion-form-widget"
+  data-widget="EParticipationOpinionFormWidget"
+>
+  <div class="unique-category-container">
+    <form id="opinionForm" class="opinion-form" enctype="multipart/form-data">
+      <!-- We allow an external hidden input or radio group to set this, but default here -->
+      <input type="hidden" name="opinionType" value="suggestion" />
+
+      <div>
+        <label class="form-label">Your Name</label>
+        <input
+          name="name"
+          type="text"
+          placeholder="Enter Your Name"
+        />
+        <small class="error-message" hidden>
+          Name is required
+        </small>
+      </div>
+
+      <div>
+        <label class="form-label">Your Email</label>
+        <input
+          name="email"
+          type="email"
+          placeholder="Enter Your Email"
+        />
+        <small class="error-message" hidden>
+          Enter a valid email address
+        </small>
+      </div>
+
+      <div>
+        <label class="form-label">Your Contact Number</label>
+        <input
+          name="phone"
+          type="tel"
+          placeholder="Enter Your Contact Number"
+        />
+        <small class="error-message" hidden>
+          Enter a valid phone number (e.g. 017XXXXXXXX)
+        </small>
+      </div>
+
+      <div>
+        <label class="form-label">Write your opinion</label>
+        <textarea name="body" id="popupEditor"></textarea>
+        <small class="error-message" hidden>
+          Opinion must be at least 20 characters
+        </small>
+      </div>
+
+      <div>
+        <label class="form-label"
+          >Attachment (jpg, jpeg, png, pdf • max 2 MB)</label
+        >
+        <input name="attachment" type="file" accept=".jpg,.jpeg,.png,.pdf" />
+        <small class="error-message" hidden>
+          Invalid file. Allowed: JPG, JPEG, PNG, PDF up to 2MB
+        </small>
+      </div>
+
+      <div>
+        <button type="submit" id="popupSubmitBtn">Submit</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Ensure CKEditor is available if not loaded globally -->
+  <!--<script src="https://cdn.ckeditor.com/ckeditor5/41.4.2/classic/ckeditor.js"></script>-->
+  <script src="/site-assets/js/ckeditor5-41.4.2-classic-ckeditor.min.js"></script>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+</section>
+
+                <div data-widget_type="widget" data-widget_name="ContentViewerWidget" class="widget content-viewer-widget" data-sub-widget="TitleWithImageContentWidget"> <div class="content-update-block"> <p> This content was last updated on: Friday, May 8, 2026 at 11:35 AM </p> </div> <div class="widget print-widget"> <div></div> <div onclick="window._print_content(this);" title="Print" class="print-btn"><i class="ph ph-printer"></i></div> </div> <div class="widget title-with-image-content-widget"> <h2> ফিজি সম্পর্কে অভিবাসী বাংলাদেশি কর্মীদের জন্য সাধারণ প্রশ্নোত্তর </h2> <p class="chips"> <span class="basic-chip">Content: Pages</span> </p> <div class="image-list"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/779834c978a142f8927c4615f1075917.jpg" /> </div> <rt-renderer encoded-content="PGgzPjxzdHJvbmc+4Ka44Ka+4Kan4Ka+4Kaw4KaoIOCmkyDgpq3gp4zgppfgprLgpr/gppUg4Kak4Kal4KeN4Kav4Ka+4Kam4Ka/PC9zdHJvbmc+PC9oMz48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48YnIgLz48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCnp+ClpCDgpqvgpr/gppzgpr8g4Kam4KeH4Ka24Kaf4Ka/IOCmleCni+CmpeCmvuCnnyDgpoXgpqzgprjgp43gpqXgpr/gpqQ8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4/PC9zdHJvbmc+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCmieCmpOCnjeCmpOCmsOCmgyDgpqvgpr/gppzgpr8g4Kaq4KeN4Kaw4Ka24Ka+4Kao4KeN4KakIOCmruCmueCmvuCmuOCmvuCml+CmsOCngOCnnyDgpoXgpp7gp43gpprgprLgp4fgprAg4KaP4KaV4Kaf4Ka/IOCmpuCnjeCmrOCngOCmqiDgprDgpr7gprfgp43gpp/gp43gprDgpaQg4Kab4KeL4KafIOCmrOCnnCDgp6ngp6bgp6Yg4Kaf4Ka/IOCmpuCnjeCmrOCngOCmquCnh+CmsCDgprjgpq7gpqjgp43gpqzgp5/gp4cg4Kam4KeH4Ka24Kaf4Ka/IOCml+CmoOCmv+CmpOClpCDgpqrgp43gprDgpqfgpr7gpqjCoOCmquCnjeCmsOCmp+CmvuCmqCDgpqbgp43gpqzgp4Dgpqog4Kas4Ka+IOCmtuCmueCmsOCml+CngeCmsuCniyDgprngpprgp43gppvgp4c8L3N0cm9uZz48L3NwYW4+PC9zcGFuPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTomcXVvdDtUaW1lcyBOZXcgUm9tYW4mcXVvdDssc2VyaWYiPjxzcGFuPjxzdHJvbmc+4oCUPC9zdHJvbmc+PC9zcGFuPjwvc3Bhbj48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCmuOCngeCmreCmviAo4Kaw4Ka+4Kac4Kan4Ka+4Kao4KeAKTwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Kao4Ka+4Kam4Ka/PC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+LMKgPC9zdHJvbmc+PHNwYW4+PHN0cm9uZz7gprLgp4vgpp/gp4vgppXgpr48L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4swqA8L3N0cm9uZz48c3Bhbj48c3Ryb25nPuCmuOCmv+Cml+CmvuCmn+Cni+CmleCmvjwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Kay4Ka+4Kau4Ka+4Ka44Ka+PC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+LMKgPC9zdHJvbmc+PHNwYW4+PHN0cm9uZz7gprjgpr7gpqzgp4Eg4Ka44Ka+4Kas4KeB4KWkPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+wqA8L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4Keo4KWkIOCmpuCnh+CmtuCmn+Cmv+CmsCDgprLgp4vgppXgprjgpoLgppbgp43gpq/gpr4g4KaV4KakPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+P8KgPC9zdHJvbmc+PHNwYW4+PHN0cm9uZz7gppXgp4vgpqgg4KaV4KeL4KaoIOCmnOCmvuCmpOCmv+Cml+Cni+Cmt+CnjeCmn+Cmv+CmsCDgpqzgprjgpqzgpr7gprgg4Kaw4Kef4KeH4Kab4KeHIOCmq+Cmv+CmnOCmv+CmpOCnhzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPj88L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmhuCmqOCngeCmruCmvuCmqOCmv+CmlSDgprLgp4vgppUg4Ka44KaC4KaW4KeN4Kav4Ka+IOCnryDgprLgppXgp43gprfgp4fgprAg4Kau4Kak4KeL4KWkIOCmnOCmqOCml+Cni+Cmt+CnjeCmn+Cmv+CmsCDgpqrgp43gprDgpr7gp58g4Ker4KerJSDgpqvgpr/gppzgpr/gp5/gpr7gpqgg4Kav4Ka+4Kam4KeH4Kaw4KaV4KeHIOCmuOCnjeCmpeCmvuCmqOCngOCnnyDgpq3gpr7gprfgpr7gp58g4Kas4Kay4Ka+IOCmueCnnyDgpo/gpqTgp4vgppXgpr/gpaQg4KaP4Kab4Ka+4Kec4Ka+4KaTIOCnquCnpiUg4Kat4Ka+4Kaw4Kak4KeA4KefIOCmrOCmguCmtuCni+CmpuCnjeCmreCnguCmpCDgpqvgpr/gppzgpr/gp5/gpr7gpqgg4KaP4Kas4KaCIOCmrOCmvuCmleCmvyDgp6slIOCmheCmqOCnjeCmr+CmvuCmqOCnjeCmryDgppzgpr7gpqTgpr/gppfgp4vgprfgp43gpqDgpr/gprDgpaQ8L3N0cm9uZz48L3NwYW4+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCnqeClpCDgpqvgpr/gppzgpr/gprAg4KaG4Kas4Ka54Ka+4KaT4Kef4Ka+IOCmleCnh+CmruCmqDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPj88L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmrOCmvuCmguCmsuCmvuCmpuCnh+CmtuCnh+CmsCDgpq7gpqTgp4sg4Kaf4KeN4Kaw4Kaq4Ka/4KaV4KeN4Kav4Ka+4KayIOCmhuCmrOCmueCmvuCmk+Cnn+CmviDgppfgprDgpq7gp4fgprAg4Ka44Kau4Kef4KeHIOCmuOCmrOCni+CmsOCnjeCmmuCnjeCmmiDgp6ngp6s8L3N0cm9uZz48L3NwYW4+PC9zcGFuPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTomcXVvdDtUaW1lcyBOZXcgUm9tYW4mcXVvdDssc2VyaWYiPjxzcGFuPjxzdHJvbmc+4oCUPC9zdHJvbmc+PC9zcGFuPjwvc3Bhbj48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCnqeCnrCDgpqHgpr/gppfgp43gprDgpr8g4KaP4Kas4KaCIOCmtuCngOCmpOCnhyDgp6fgp6s8L3N0cm9uZz48L3NwYW4+PC9zcGFuPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTomcXVvdDtUaW1lcyBOZXcgUm9tYW4mcXVvdDssc2VyaWYiPjxzcGFuPjxzdHJvbmc+4oCUPC9zdHJvbmc+PC9zcGFuPjwvc3Bhbj48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCnqOCnpiDgpqHgpr/gppfgp43gprDgpr8g4Ka44KeH4Kay4Ka44Ka/4Kef4Ka+4Ka44KWkPC9zdHJvbmc+PC9zcGFuPjwvc3Bhbj48L3A+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gp6rgpaQg4Kar4Ka/4Kac4Ka/4KawIOCmreCmvuCmt+CmviDgppXgpr88L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4/PC9zdHJvbmc+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCmieCmpOCnjeCmpOCmsOCmgyDgpqrgp43gprDgpr7gp58g4Ka44Kas4Ka+4KaHIOCmh+CmguCmsOCnh+CmnOCmvyDgpo/gpqzgpoIg4KaF4Kao4KeH4KaV4KeHIOCmueCmv+CmqOCnjeCmpuCmv+CmpOCnhyDgppXgpqXgpr4g4Kas4Kay4KeH4KWkPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+wqA8L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4Ker4KWkIOCmq+Cmv+CmnOCmv+CmpOCnhyDgpqzgpr/gpqbgp4fgprbgpr8g4Ka24KeN4Kaw4Kau4Ka/4KaV4KeH4KawIOCmuOCmguCmluCnjeCmr+CmviDgppXgpqQ8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4/PC9zdHJvbmc+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCmieCmpOCnjeCmpOCmsOCmgyDgpqzgp4fgprjgprDgppXgpr7gprDgpr8g4Ka54Ka/4Ka44KeH4Kas4KeHIOCmquCnjeCmsOCmvuCnnyDgp6s8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4sPC9zdHJvbmc+PHNwYW4+PHN0cm9uZz7gp6bgp6bgp6Yg4Kas4Ka/4Kam4KeH4Ka24Ka/IOCmtuCnjeCmsOCmruCmv+CmlSDgpqzgp4jgpqfgpq3gpr7gpqzgp4cg4Kar4Ka/4Kac4Ka/4Kak4KeHIOCmleCmvuCmnCDgppXgprDgp4fgpaQg4KaP4KawIOCmruCmp+CnjeCmr+CnhyDgpoXgprDgp43gpqfgp4fgppXgp4fgprAg4Kas4KeH4Ka24Ka/IOCmrOCmvuCmguCmsuCmvuCmpuCnh+CmtuCmvyDgprbgp43gprDgpq7gpr/gppXgpaQg4KaP4Kab4Ka+4Kec4Ka+4KaTIOCmreCmvuCmsOCmpDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Kar4Ka/4Kay4Ka/4Kaq4Ka+4KaH4KaoPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+LMKgPC9zdHJvbmc+PHNwYW4+PHN0cm9uZz7gpofgpqjgp43gpqbgp4vgpqjgp4fgprbgpr/gp5/gpr4g4KaP4Kas4KaCIOCmmuCngOCmqCDgpqXgp4fgppXgp4cg4Kas4Ka/4Kam4KeH4Ka24Ka/IOCmtuCnjeCmsOCmruCmv+CmlSDgpobgprjgp4fgpaQ8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz7CoDwvc3Ryb25nPjwvc3Bhbj48L3A+PHA+PHN0cm9uZz7CoDwvc3Ryb25nPjwvcD48aDM+PHN0cm9uZz7gpqvgpr/gppzgpr/gprAg4KaF4Kaw4KeN4Kal4Kao4KeA4Kak4Ka/PC9zdHJvbmc+PC9oMz48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCnrOClpCDgpqvgpr/gppzgpr8g4KaV4Ka/IOCmieCmqOCnjeCmqOCmpCDgpqbgp4fgprY8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4/wqA8L3N0cm9uZz48c3Bhbj48c3Ryb25nPuCmj+CmsCDgpoXgprDgp43gpqXgpqjgp4DgpqTgpr8g4Ka44Kau4KeN4Kaq4Kaw4KeN4KaV4KeHIOCmuOCmvuCmp+CmvuCmsOCmqCDgpqfgpr7gprDgpqjgpr7gpaQ8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz7CoDwvc3Ryb25nPjwvc3Bhbj48L3A+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gpongpqTgp43gpqTgprDgpoMg4Kao4Ka+4KWkIOCmj+Cmn+CmvyDgpo/gppXgpp/gpr8g4Kau4Kan4KeN4Kav4KauIOCmhuCnn+Cnh+CmsCDgpqbgp4fgprbgpaQg4Kar4Ka/4Kac4Ka/4KawIOCmruCmvuCmpeCmvuCmquCmv+Cmm+CngSDgpobgp58g4KesLOCnruCnpuCnqCDgpq7gpr7gprDgp43gppXgpr/gpqgg4Kah4Kay4Ka+4KawLiDgppzgpr/gpqHgpr/gpqrgpr8g4Kaq4KeN4Kaw4Kas4KeD4Kam4KeN4Kan4Ka/PC9zdHJvbmc+PC9zcGFuPjwvc3Bhbj48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6JnF1b3Q7VGltZXMgTmV3IFJvbWFuJnF1b3Q7LHNlcmlmIj48c3Bhbj48c3Ryb25nPuKAlDwvc3Ryb25nPjwvc3Bhbj48L3NwYW4+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz4g4KeoLuCnqS3gp6gu4KevJSgg4Ka44KeB4Kak4KeN4Kaw4KaDIOCmj+CmoeCmv+CmrOCmvzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Keo4Kem4Keo4KeoKeClpCDgpq7gp4vgpp8g4Kac4Ka/4Kah4Ka/4Kaq4Ka/PC9zdHJvbmc+PC9zcGFuPjwvc3Bhbj48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6JnF1b3Q7VGltZXMgTmV3IFJvbWFuJnF1b3Q7LHNlcmlmIj48c3Bhbj48c3Ryb25nPuKAlDwvc3Ryb25nPjwvc3Bhbj48L3NwYW4+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz4g4Ken4KesLuCnpyDgpqzgpr/gprLgpr/gp5/gpqgg4KaH4KaJ4KaP4Ka44Kah4Ka/Ljwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPsKgwqA8L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4Ket4KWkIOCmq+Cmv+CmnOCmv+KAmeCmpOCnhyDgprjgprDgp43gpqzgpqjgpr/gpq7gp43gpqgg4Kas4KeH4Kak4KaoIOCmleCmpDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPj88L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmq+Cmv+CmnOCmvyDgpqHgprLgpr7gprAg4KesLuCnq+CnpiAo4KaY4Kao4KeN4Kaf4Ka+IOCmquCnjeCmsOCmpOCmvyngpaTCoDwvc3Ryb25nPjwvc3Bhbj48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4Keu4KWkIOCnpyDgpqvgpr/gppzgpr8g4Kah4Kay4Ka+4KawIOCmuOCmruCmvuCmqCDgppXgpqQg4Kas4Ka+4KaC4Kay4Ka+4Kam4KeH4Ka24Ka/IOCmn+CmvuCmleCmvjwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPj88L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmhuCmqOCngeCmruCmvuCmqOCmv+CmlSDgp6vgp6gg4Kaf4Ka+4KaV4Ka+4KWkICjgpqzgpr/gpq3gpr/gpqjgp43gpqgg4Ka44Kau4Kav4Ka84KeHIOCmj+CmhyDgprDgp4fgpp8g4Kaq4Kaw4Ka/4Kas4Kaw4KeN4Kak4KaoIOCmueCnn+ClpCnCoDwvc3Ryb25nPjwvc3Bhbj48L3NwYW4+PC9wPjxwPjxzdHJvbmc+wqA8L3N0cm9uZz48L3A+PGgzPjxzdHJvbmc+4Kar4Ka/4Kac4Ka/4oCZ4KawIOCmh+CmruCmv+Cml+CnjeCmsOCnh+CmtuCmqCDgppMg4Kas4Ka/4Kam4KeH4Ka24KeAIOCmtuCnjeCmsOCmruCmv+CmleCnh+CmsCDgppXgpr7gppwg4KaV4Kaw4Ka+4KawIOCmuOCngeCmr+Cni+Cmlzwvc3Ryb25nPjwvaDM+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gp6/gpaQg4Kar4Ka/4Kac4Ka/4Kak4KeHIOCmr+Cnh+CmpOCnhyDgppXgpr8g4Kat4Ka/4Ka44Ka+IOCmqOCmv+CmpOCnhyDgprngp588L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4/PC9zdHJvbmc+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCmieCmpOCnjeCmpOCmsOCmgyDgpqzgpr7gpoLgprLgpr7gpqbgp4fgprbgpr8g4Kaq4Ka+4Ka44Kaq4KeL4Kaw4KeN4Kaf4KeHIOCmq+Cmv+CmnOCmvyDgpq3gp43gprDgpq7gpqjgp4cg4KaV4KeL4KaoIOCmreCmv+CmuOCmviDgpqrgp43gprDgpq/gprzgp4vgppzgpqgg4Ka54KefIOCmqOCmvuClpCDgpqzgpr/gpq7gpr7gpqjgpqzgpqjgp43gpqbgprDgp4cg4KaF4KaoIOCmj+CmsOCmvuCmh+CmreCmvuCmsiDgpq3gpr/gprjgpr4g4Kao4Ka/4Kak4KeHIOCmueCnn+ClpCDgpq/gpr7gprAg4Kau4KeH4Kef4Ka+4KamIOCmuOCmsOCnjeCmrOCni+CmmuCnjeCmmiDgpqTgpr/gpqggKOCnqSkg4Kau4Ka+4Ka44KWkIOCmpOCmv+CmqCDgpq7gpr7gprgg4Kaq4Kaw4KeHIOCmheCmrOCmtuCnjeCmr+CmhyDgpqvgpr/gppzgpr8g4Kak4KeN4Kav4Ka+4KaXIOCmleCmsOCmpOCnhyDgprngpqzgp4fgpaQg4Kao4Kak4KeB4Kas4Ka+IOCmpuCnh+CmtuCmn+Cmv+CmsCDgpobgpofgpqgg4Ka24KeD4KaZ4KeN4KaW4Kay4Ka+IOCmrOCmvuCmueCmv+CmqOCngCDgpoXgpqzgp4jgpqfgpq3gpr7gpqzgp4cg4Kar4Ka/4Kac4Ka/4Kak4KeHIOCmheCmrOCmuOCnjeCmpeCmvuCmqOCnh+CmsCDgppXgpr7gprDgpqjgp4cg4KaG4Kaq4Kao4Ka+4KaV4KeHIOCml+CnjeCmsOCnh+Cmq+CmpOCmvuCmsCDgppXgprDgp4cg4Kah4Ka/4Kaf4KeH4Kao4Ka24KaoIOCmuOCnh+CmqOCnjeCmn+CmvuCmsOCnhyDgpqjgpr/gp5/gp4cg4Kav4Ka+4Kas4KeH4KWkwqA8L3N0cm9uZz48L3NwYW4+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCnp+CnpuClpCDgpqvgpr/gppzgpr/gpqTgp4cg4KaV4Ka/IOCmrOCmv+CmpuCnh+CmtuCmvyDgprbgp43gprDgpq7gpr/gppXgpqbgp4fgprAg4KaV4Ka+4KacIOCmleCmsOCmvuCmsCDgprjgp4Hgpq/gp4vgppcg4KaG4Kab4KeHPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+Pzwvc3Ryb25nPjwvc3Bhbj48L3A+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gpongpqTgp43gpqTgprDgpoMg4Kao4Ka/4Kac4Ka44KeN4KasIOCmpuCmleCnjeCmtyDgppXgpq7gp4DgprDgp40g4Ka44KeN4Kas4Kay4KeN4Kaq4Kak4Ka+4KawIOCmleCmvuCmsOCmqOCnhyDgpqvgpr/gppzgpr8g4Kas4Ka/4Kam4KeH4Ka24Ka/IOCmtuCnjeCmsOCmruCmv+CmleCmpuCnh+CmsCDgppXgpr7gppwg4KaV4Kaw4Ka+4KawIOCmuOCngeCmr+Cni+CmlyDgpqbgpr/gp5/gp4cg4Kal4Ka+4KaV4KeH4KWkIOCmpuCnh+CmtuCmn+CmvyDgprbgp4Hgpqfgp4Hgpq7gpr7gpqTgp43gprAg4Kam4KaV4KeN4Ka3IOCmleCmruCngOCmsOCnjSDgppfgp43gprDgprngpqMg4KaV4Kaw4KeHIOCmpeCmvuCmleCnh+ClpCDgpoXgpqbgppXgp43gprcg4KaV4Kau4KeA4Kaw4KeNIOCmleCni+CmqCDgpq3gpr7gpqzgp4fgpocg4KaX4KeN4Kaw4Ka54KajIOCmleCmsOCnhyDgpqjgpr7gpaQg4Kav4Kal4Ka+4Kav4KeL4KaX4KeN4KavIOCmleCmvuCmnOCnh+CmsCDgppzgpqjgp43gpq8g4KaTIOCmueCnn+CmsOCmvuCmqOCngCDgpo/gp5zgpr7gpqTgp4cg4Ka44KaV4KayIOCmhuCml+CnjeCmsOCmueCngCDgprbgp43gprDgpq7gpr/gppXgppXgp4cg4Kaa4Ka+4KaV4KeB4Kaw4KeA4KawIOCmmuCngeCmleCnjeCmpOCmvyDgprjgpq7gp43gpqrgpr7gpqbgpqgg4KaV4Kaw4KeHIOCmq+Cmv+CmnOCmv+CmpOCnhyDgpobgprjgpr7gprAg4Kaq4Kaw4Ka+4Kau4Kaw4KeN4Ka2IOCmpuCnh+Cnn+CmviDgprngpprgp43gppvgp4fgpaQ8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz7CoDwvc3Ryb25nPjwvc3Bhbj48L3A+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gp6fgp6fgpaQg4Kas4Ka/4Kam4KeH4Ka24Ka/IOCmtuCnjeCmsOCmruCmv+CmleCmpuCnh+CmsDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPsKgIDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Kar4Ka/4Kac4Ka/4Kak4KeHIOCmleCmvuCmnCDgppXgprDgpr7gprAg4Kac4Kao4KeN4KavIOCmqOCnjeCmr+CnguCmqOCmpOCmriDgpq/gp4vgppfgp43gpq/gpqTgpr4g4KaV4Ka/IOCmleCmvzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPj/CoDwvc3Ryb25nPjwvc3Bhbj48L3A+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gpongpqTgp43gpqTgprDgpoMg4Kas4Ka/4Kat4Ka/4Kao4KeN4KaoIOCmleCni+CmruCnjeCmquCmvuCmqOCngCDgpqTgpr7gpqbgp4fgprAg4Kaa4Ka+4KaV4Kaw4KeA4KawIOCmnOCmqOCnjeCmryDgpqzgpr/gpq3gpr/gpqjgp43gpqgg4Kav4KeL4KaX4KeN4Kav4Kak4Ka+IOCmqOCmv+CmsOCnjeCmp+CmvuCmsOCmoyDgppXgprDgp4cg4Kal4Ka+4KaV4KeH4KWkIOCmpOCmrOCnhyDgprjgprDgp43gpqzgpqjgpr/gpqjgp43gpq4g4Kav4KeL4KaX4KeN4Kav4Kak4Ka+IOCmueCmmuCnjeCmm+Cnhzwvc3Ryb25nPjwvc3Bhbj48L3NwYW4+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5OiZxdW90O1RpbWVzIE5ldyBSb21hbiZxdW90OyxzZXJpZiI+PHNwYW4+PHN0cm9uZz7igJQ8L3N0cm9uZz48L3NwYW4+PC9zcGFuPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+IOCmqOCnguCmo+CnjeCmr+CmpOCmriDgp67gpq4g4Ka24KeN4Kaw4KeH4Kao4Ka/IOCmquCmvuCmuDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Kas4Ka+4KaC4Kay4Ka+IOCmreCmvuCmsiDgpq3gpr7gpqzgp4cg4Kay4Ka/4KaW4Kak4KeHIOCmkyDgpqrgp5zgpqTgp4cg4Kac4Ka+4Kao4Kak4KeHIOCmueCmrOCnhzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Ka44KaC4Ka24KeN4Kay4Ka/4Ka34KeN4KafIOCmleCmvuCmnOCnhyDgp6gv4KepIOCmrOCmm+CmsOCnh+CmsCDgpoXgpq3gpr/gppzgp43gpp7gpqTgpr48L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4swqA8L3N0cm9uZz48c3Bhbj48c3Ryb25nPuCmh+CmguCmsOCnh+CmnOCmvyDgpqrgp5zgpqTgp4cg4Kac4Ka+4Kao4Kak4KeHIOCmueCmrOCnhzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Ka54Ka/4Kao4KeN4Kam4Ka/IOCmreCmvuCmt+CmvuCnnyDgppXgpqXgpr4g4Kas4Kay4Ka+IOCmj+CmrOCmgiDgpqzgp4Hgpp3gpqTgp4cg4Kaq4Ka+4Kaw4Kay4KeHIOCmuOCnh+CmhyDgpqrgp43gprDgpr7gprDgp43gpqXgp4Ag4Kas4KeH4Ka24Ka/IOCmr+Cni+Cml+CnjeCmryDgpqzgprLgp4cg4Kas4Ka/4Kas4KeH4Kaa4Ka/4KakIOCmueCmrOCnh+ClpDwvc3Ryb25nPjwvc3Bhbj48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4Ken4Keo4KWkIOCmk+Cnn+CmvuCmsOCnjeCmlSDgpqrgpr7gprDgpq7gpr/gpp8g4KaP4KawIOCmruCnh+Cnn+CmvuCmpiDgppXgpqQg4Kam4Ka/4KaoPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+P8KgPC9zdHJvbmc+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCmieCmpOCnjeCmpOCmsOCmgyDgprjgp43gpqzgprLgp43gpqog4Ka44Kau4Kef4KeH4KawIOCmk+Cnn+CmvuCmsOCnjeCmlSDgpqrgpr7gprDgpq7gpr/gpp8g4Kas4Kay4Kak4KeHIOCnpuCnpyDgpqzgppvgprDgp4fgprAg4Ka44Kau4Kef4KaV4KeHIOCmrOCngeCmneCmvuCnn+ClpCDgpo/gprAg4Kau4KeH4Kef4Ka+4KamIOCnpy3gp6kg4Kas4Kab4Kaw4KeH4KawIOCmueCnn+ClpCDgpq7gp4fgp5/gpr7gpqYg4Ka24KeH4Ka34KeHIOCmleCni+CmruCnjeCmquCmvuCmqOCngCDgpo/gpqzgpoIg4KaV4Kaw4KeN4Kau4KeA4Kaw4KeNIOCmieCmreCnn+Cnh+CmsCDgprjgpq7gp43gpq7gpqTgpr/gpqTgp4cg4KaT4Kef4Ka+4Kaw4KeN4KaVIOCmquCmvuCmsOCmruCmv+Cmn+Cnh+CmsCDgpq7gp4fgp5/gpr7gpqYg4Kas4Ka+4Kec4Ka+4Kao4KeLIOCmueCnn+ClpDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPsKgPC9zdHJvbmc+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCnp+CnqeClpCDgppPgp5/gpr7gprDgp43gppUg4Kaq4Ka+4Kaw4Kau4Ka/4KafIOCmqOCmrOCmvuCnn+CmqCDgppXgprDgpr4g4KaV4Ka+4KawIOCmpuCmvuCnn+Cmv+CmpOCnjeCmrDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPj88L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmleCni+CmruCnjeCmquCmvuCmqOCngCDgpqjgpr/gppwg4Kam4Ka+4Kef4Ka/4Kak4KeN4Kas4KeHIOCmk+Cnn+CmvuCmsOCnjeCmlSDgpqrgpr7gprDgpq7gpr/gpp8g4Kao4Kas4Ka+4Kef4KaoIOCmleCmsOCmrOCnh+ClpCDgpo/gprAg4Kac4Kao4KeN4KavIOCmleCmruCngOCmsOCnjeCmleCnhyDgppXgp4vgpqgg4Kaf4Ka+4KaV4Ka+IOCmpuCmv+CmpOCnhyDgprngpqzgp4cg4Kao4Ka+4KWkIOCmpOCmrOCnhzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Kau4KeH4Kef4Ka+4KamIOCmtuCnh+Cmt+Cnh+CmsCDgp6kt4KeqIOCmruCmvuCmuCDgpobgppfgp4cg4KaV4KeL4Kau4KeN4Kaq4Ka+4Kao4KeA4KaV4KeHIOCmrOCmv+Cmt+Cnn+Cmn+CmviDgpq7gpqjgp4cg4KaV4Kaw4Ka/4Kef4KeHIOCmpuCnh+Cnn+CmviDgppXgpq7gp4DgprDgp43gprAg4Kam4Ka+4Kef4Ka/4Kak4KeN4Kas4KWkPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+wqA8L3N0cm9uZz48L3NwYW4+PC9wPjxoMz48c3Ryb25nPuCmleCmvyDgppXgpr8g4Kaq4KeH4Ka24Ka+4KefIOCmleCmvuCmnOCnh+CmsCDgprjgp4Hgpq/gp4vgppcg4KaG4Kab4KeHIOCmkyDgppXgpr8g4Kac4Ka+4Kao4Ka+IOCmquCnjeCmsOCnn+Cni+CmnOCmqDwvc3Ryb25nPjwvaDM+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gp6fgp6rgpaQg4Kar4Ka/4Kac4Ka/4Kak4KeHIOCmleCni+CmqCDgppXgp4vgpqgg4Kaq4KeH4Ka24Ka+4KefIOCmleCmvuCmnOCnh+CmsCDgprjgp4Hgpq/gp4vgppcg4KaG4Kab4KeHPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+Pzwvc3Ryb25nPjwvc3Bhbj48L3A+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gpongpqTgp43gpqTgprDgpoMg4Kas4Ka/4Kat4Ka/4Kao4KeN4KaoIOCmquCnh+CmtuCmvuCmsCDgpprgpr7gprngpr/gpqbgpr4g4Kaw4Kef4KeH4Kab4KeH4KWkIOCmpOCmrOCnhzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Kao4Ka/4Kaw4KeN4Kau4Ka+4KajIOCmtuCmv+CmsuCnjeCmquCnhyAo4KaV4Ka+4Kaw4Kaq4KeH4Kao4KeN4Kaf4Ka+4KawPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+LMKgPC9zdHJvbmc+PHNwYW4+PHN0cm9uZz7gpq7gp4fgprjgpqg8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4swqA8L3N0cm9uZz48c3Bhbj48c3Ryb25nPuCmn+CmvuCmh+CmsuCmuCDgpq7gpr/gprjgp43gpqTgp43gprDgpr88L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4swqA8L3N0cm9uZz48c3Bhbj48c3Ryb25nPuCmrOCnjeCmsOCmv+CmlSDgprLgp4fgp5/gpr7gprA8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4swqA8L3N0cm9uZz48c3Bhbj48c3Ryb25nPuCmquCnh+Cmh+CmqOCnjeCmn+CmvuCmsCDgppMg4KaG4Kaw4KeLIOCmheCmqOCnh+CmlSk8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4swqA8L3N0cm9uZz48c3Bhbj48c3Ryb25nPuCmk+Cnn+Cnh+CmsuCnjeCmoeCmvuCmsDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4KaX4Ka+4Kaw4KeN4Kau4KeH4Kao4KeN4Kaf4Ka4PC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+LMKgPC9zdHJvbmc+PHNwYW4+PHN0cm9uZz7gpqHgp43gprDgpr7gpofgpq3gpr/gpoIg4KaP4Kas4KaCIOCmleCng+Cmt+CmvyDgppbgpr7gpqTgp4cg4Kas4KeH4Ka24Ka/IOCmquCmsOCmv+CmruCmvuCmoyDgppXgpr7gppzgp4fgprAg4Ka44KeB4Kav4KeL4KaXIOCmhuCmm+Cnh+ClpDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPsKgPC9zdHJvbmc+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCnp+Cnq+ClpCDgpo/gppUg4KaV4KeL4Kau4KeN4Kaq4Ka+4Kao4KeA4Kak4KeHIOCmleCmvuCmnCDgppXgprDgpqTgp4cg4KaX4Ka/4Kef4KeHIOCmleCmvyDgpqjgpr/gprDgp43gpqfgpr7gprDgpr/gpqQg4Ka44Kau4Kef4KeH4KawIOCmhuCml+CnhyDgpqbgp4fgprbgp4cg4Kar4Ka/4Kaw4KeHIOCmhuCmuOCmviDgpq/gpr7gp588L3N0cm9uZz48L3NwYW4+PHN0cm9uZz4/PC9zdHJvbmc+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCmieCmpOCnjeCmpOCmsOCmgyDgpprgp4HgppXgp43gpqTgpr8g4KaF4Kao4KeB4Kav4Ka+4Kef4KeAIOCmruCnh+Cnn+CmvuCmpiDgpqrgp4LgprDgp43gpqTgpr/gprAg4KaG4KaX4KeHIOCmleCni+CmqCDgppXgprDgp43gpq7gp4DgprDgp40g4Kam4KeH4Ka24KeHIOCmq+Cmv+CmsOCnhyDgpobgprjgpqTgp4cg4Kaa4Ka+4KaH4Kay4KeHIOCmpOCmvuCmleCnhyDgpqjgpr/gppog4KaW4Kaw4Kaa4KeHIOCmpuCnh+CmtuCnhyDgpqvgpr/gprDgpqTgp4cg4Ka54Kas4KeH4KWkIOCmpOCmrOCnhyDgpq7gp4fgp5/gpr7gpqYg4Ka24KeH4Ka3IOCmueCmsuCnhyDgpo/gpqzgpoIg4KaV4KeL4KaoIOCmleCmvuCmsOCmo+CnhyDgpq/gpqbgpr8g4KaV4KeL4Kau4KeN4Kaq4Ka+4Kao4KeAIOCmleCmsOCnjeCmruCngCDgppvgpr7gpp/gpr7gpocg4KaV4Kaw4KeHIOCmpOCmvuCmueCmsuCnhyDgppXgp4vgpq7gp43gpqrgpr7gpqjgp4Ag4Kam4KeH4Ka24KeHIOCmq+Cmv+CmsOCnhyDgpq/gp4fgpqTgp4cg4Kas4Ka/4Kau4Ka+4KaoIOCmreCmvuCmoeCmvOCmviDgpqzgprngpqgg4KaV4Kaw4KeH4KWkPC9zdHJvbmc+PC9zcGFuPjwvc3Bhbj48L3A+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gp6fgp6zgpaQg4KaV4KeL4Kau4KeN4Kaq4Ka+4Kao4KeAIOCmquCmsOCmv+CmrOCmsOCnjeCmpOCmqCDgppXgprDgpr4g4Kav4Ka+4Kas4KeHIOCmleCmv+CmqOCmvjwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPj88L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmmuCngeCmleCnjeCmpOCmv+CmsCDgprjgpq7gp5/gppXgpr7gprLgp4cg4KaV4KeL4KaoIOCmheCmrOCmuOCnjeCmpeCmvuCmpOCnh+CmhyDgppXgp4vgpq7gp43gpqrgpr7gpqjgp4Ag4Kaq4Kaw4Ka/4Kas4Kaw4KeN4Kak4KaoIOCmleCmsOCmviDgpq/gpr7gpqzgp4cg4Kao4Ka+4KWkIOCmpOCmrOCnhzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4KaV4KeL4KaoIOCmleCmvuCmsOCmo+CnhyDgpq/gpqbgpr8g4KaV4KeL4Kau4KeN4Kaq4Ka+4Kao4KeA4KawIOCmueCmvuCmpOCnhyDgppXgpr7gppwg4Kao4Ka+IOCmpeCmvuCmleCnhyDgpo/gpqzgpoIg4KaV4KeL4Kau4KeN4Kaq4Ka+4Kao4KeAIOCmr+CmpuCmvyDgppvgpr7gpqHgprzgpqrgpqTgp43gprAg4Kam4KeH4KefIOCmpOCmvuCmueCmsuCnhyDgpoXgpqjgp43gpq8g4KaV4KeL4Kau4KeN4Kaq4Ka+4Kao4KeA4Kak4KeHIOCmleCmvuCmnCDgppXgprDgpr7gprAg4Ka44KeB4Kav4KeL4KaXIOCmhuCmm+Cnh+ClpCDgpoXgpqjgp43gpq8g4KaV4KeL4Kau4KeN4Kaq4Ka+4Kao4KeA4Kak4KeHIOCmleCmvuCmnCDgppXgprDgpr7gprAg4KaG4KaX4KeHIOCmheCmrOCmtuCnjeCmr+CmhyDgpofgpq7gpr/gppfgp43gprDgp4fgprbgpqgg4Kal4KeH4KaV4KeHIOCmm+CmvuCmoeCmvOCmquCmpOCnjeCmsCDgpqzgpr4g4KaF4Kao4KeB4Kau4Kak4Ka/IOCmqOCmv+CmpOCnhyDgprngpqzgp4fgpaQg4KaH4Kau4Ka/4KaX4KeN4Kaw4KeH4Ka24KaoIOCmrOCmv+CmreCmvuCmlyDgpqXgp4fgppXgp4cg4KaF4Kao4KeB4Kau4Kak4Ka/wqDgpqzgp43gpq/gpqTgpr/gpqQg4KaV4KeL4Kau4KeN4Kaq4Ka+4Kao4KeAIOCmquCmsOCmv+CmrOCmsOCnjeCmpOCmqCDgppXgprDgprLgp4cg4Kak4Ka+IOCmheCmrOCniOCmpyDgprngpr/gprjgp4fgpqzgp4cg4KaX4Kaj4KeN4KavIOCmueCmrOCnh+ClpDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPsKgwqA8L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4Ken4Ket4KWkIOCmleCni+CmruCnjeCmquCmvuCmqOCngCDgppXgpr8g4KaV4Ka/IOCmuOCngeCmrOCmv+Cmp+CmviDgpqrgp43gprDgpqbgpr7gpqgg4KaV4Kaw4KeHPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+Pzwvc3Ryb25nPjwvc3Bhbj48L3A+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gpongpqTgp43gpqTgprDgpoMg4Ka24KeH4Kef4Ka+4KawIOCmleCmsOCnhyDgpqXgpr7gppXgpr7gprAg4Kac4Ka+4Kef4KaX4Ka+PC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+LMKgPC9zdHJvbmc+PHNwYW4+PHN0cm9uZz7gppbgpr7gpqzgpr7gprAg4Kak4KeI4Kaw4KeA4KawIOCmnOCmv+CmqOCmv+CmuOCmquCmpOCnjeCmsDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHI=;b25nPuCmj+CmrOCmgiDgpqzgpr7gprjgpr4g4Kal4KeH4KaV4KeHIOCmleCmvuCmnOCnh+CmsCDgppzgpr7gp5/gppfgpr4g4KaP4Kas4KaCIOCmrOCmvuCmuOCmvuCnnyDgpqvgp4fgprDgpqQg4KaG4Kao4Ka+4KawIOCmnOCmqOCnjeCmryDgppXgp4vgpq7gp43gpqrgpr7gpqjgp4Ag4Kaq4Kaw4Ka/4Kas4Ka54Kao4KeH4KawIOCmrOCnjeCmr+CmrOCmuOCnjeCmpeCmviDgppXgprDgp4cg4Kal4Ka+4KaV4KeH4KWkIOCmquCmvuCmqOCmvzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Kas4Ka/4Kam4KeN4Kav4KeB4KeOIOCmkyDgppfgpr7gprjgp4fgprAg4Kas4Ka/4KayIOCmleCni+CmruCnjeCmquCmvuCmqOCngCDgpqzgprngpqgg4KaV4Kaw4KeH4KWkIOCmpOCmrOCnhyDgpo/gprjgpqwg4Ka44KeB4Kas4Ka/4Kan4Ka+IOCmmuCngeCmleCnjeCmpOCmv+CmpOCnhyDgpqXgpr7gppXgpr4g4Kas4Ka+4Kae4KeN4Kaa4Kao4KeA4Kef4KWkPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+wqA8L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4Ken4Keu4KWkIOCmleCni+CmruCnjeCmquCmvuCmqOCngCDgppXgpr8g4KaW4Ka+4KaT4Kef4Ka+4KawIOCmnOCmqOCnjeCmryDgpobgprLgpr7gpqbgpr4g4Kaf4Ka+4KaV4Ka+IOCmpuCnh+Cnnzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPj88L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmleCmv+Cmm+CngSDgppXgp4vgpq7gp43gpqrgpr7gpqjgp4Ag4Ka24KeB4Kan4KeB4Kau4Ka+4Kak4KeN4KawIOCmpuCngeCmquCngeCmsOCnh+CmsCDgppbgpr7gppPgp5/gpr7gprAg4Kac4Kao4KeN4KavIOCmruCmv+CmsiDgpo/gprLgpr7gpongpqjgp43gprgg4Kam4KeH4Kef4KWkIOCmheCmqOCnjeCmryDgprjgpq7gp5/gp4fgprAg4KaW4Ka+4Kas4Ka+4KawIOCmqOCmv+CmnOCnh+CmpuCnh+CmsCDgprDgpr7gpqjgp43gpqjgpr4g4KaV4Kaw4KeHIOCmluCnh+CmpOCnhyDgprngp5/gpaQg4KaPIOCmrOCmv+Cmt+Cnn+CnhyDgpprgp4HgppXgp43gpqTgpr/gprAg4Kau4Kan4KeN4Kav4KeHIOCmieCmsuCnjeCmsuCnh+CmliDgpqXgpr7gppXgp4fgpaQ8L3N0cm9uZz48L3NwYW4+PHN0cm9uZz7CoDwvc3Ryb25nPjwvc3Bhbj48L3A+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gp6fgp6/gpaQg4KaV4KakIOCmn+CmvuCmleCmviDgpqzgp4fgpqTgpqgg4Kaq4Ka+4KaT4Kef4Ka+IOCmr+CmvuCnnzwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPj88L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmj+Cmn+CmviDgpqjgpr/gprDgp43gpq3gprAg4KaV4Kaw4Kas4KeHIOCmleCni+CmruCnjeCmquCmvuCmqOCngCDgpo/gpqzgpoIg4KaV4Kau4KeA4Kaw4KeN4KawIOCmruCmp+CnjeCmryDgpprgp4HgppXgp43gpqTgpr/gprAg4Kam4KeN4Kas4Ka+4Kaw4Ka+4KWkIOCmruCmvuCmuOCnhyDgprjgpr7gpqfgpr7gprDgpqjgpqQg4Ken4Keo4Kem4KemLeCnp+CnqeCnpuCnpuCmq+Cmv+CmnOCmvyDgpqHgprLgpr7gprAg4KaP4KawIOCmruCmp+CnjeCmr+CnhyDgpqzgp4fgpqTgpqgg4Kaq4Ka+4KaT4Kef4Ka+IOCmr+CmvuCnn+ClpCDgpqzgp4fgprbgpr8g4Kam4KaV4KeN4Ka34Kaw4Ka+IOCmhuCmsOCniyDgpqzgp4fgprbgpr8g4Kas4KeH4Kak4KaoIOCmquCmvuCnn+ClpDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPsKgPC9zdHJvbmc+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCnqOCnpuClpCDgpqzgpr/gpqbgp4fgprbgpr8g4Ka24KeN4Kaw4Kau4Ka/4KaV4Kaw4Ka+IOCmmuCmv+CmleCmv+CnjuCmuOCmvuCmsCDgppzgpqjgp43gpq8g4KaV4Ka/IOCmp+CmsOCmqOCnh+CmsCDgprjgp4Hgpqzgpr/gpqfgpr4g4Kaq4Ka+4KefPC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+Pzwvc3Ryb25nPjwvc3Bhbj48L3A+PHAgc3R5bGU9InRleHQtYWxpZ246anVzdGlmeSI+PHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5Ok5pa29zaCI+PHNwYW4+PHN0cm9uZz7gpongpqTgp43gpqTgprDgpoMg4Ka44Ka+4Kan4Ka+4Kaw4KajIOCmnOCnjeCmrOCmsDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPizCoDwvc3Ryb25nPjxzcGFuPjxzdHJvbmc+4Kag4Ka+4Kao4KeN4Kah4Ka+PC9zdHJvbmc+PC9zcGFuPjxzdHJvbmc+LMKgPC9zdHJvbmc+PHNwYW4+PHN0cm9uZz7gppXgpr7gprbgpr/gprAg4Kac4Kao4KeN4KavIOCmleCni+CmruCnjeCmquCmvuCmqOCngCDgpprgpr/gppXgpr/gp47gprjgpr7gprAg4KaW4Kaw4KaaIOCmquCnjeCmsOCmpuCmvuCmqCDgppXgprDgp4cg4Kal4Ka+4KaV4KeH4KWkIOCmuOCmsOCmleCmvuCmsOCmvyDgprngpr7gprjgpqrgpr7gpqTgpr7gprLgp4cg4Kar4Ka/IOCmpuCmv+Cnn+CnhyDgpprgpr/gppXgpr/gp47gprjgpr4g4KaX4KeN4Kaw4Ka54KajIOCmleCmsOCmviDgpq/gpr7gp5/gpaQ8L3N0cm9uZz48L3NwYW4+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Bhbj48c3Ryb25nPuCnqOCnp+ClpCDgpqvgpr/gppzgpr/gpqTgp4cg4Kal4Ka+4KaV4Ka+IOCmkyDgppbgpr7gppPgp5/gpr7gprAg4KaW4Kaw4KaaIOCmleCmpDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPj88L3N0cm9uZz48L3NwYW4+PC9wPjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmp1c3RpZnkiPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmmuCngeCmleCnjeCmpOCmvyDgpq7gp4vgpqTgpr7gpqzgp4fgppUg4KaV4Kaw4KeN4Kau4KeA4Kam4KeH4KawIOCmpeCmvuCmleCmvuCmsCDgppXgp4vgpqgg4KaW4Kaw4KaaIOCmqOCnh+Cmh+ClpCDgppbgpr7gpqzgpr7gprAg4Kav4Kam4Ka/IOCmj+CmlSDgprjgppngp43gppfgp4cg4Kaw4Ka+4Kao4KeN4Kao4Ka+IOCmleCmsOCmviDgpq/gpr7gp58g4Kak4Ka+4Ka54Kay4KeHIOCnquCnpuCnpi3gp6vgp6bgp6Yg4Kar4Ka/4Kac4Ka/IOCmoeCmsuCmvuCmsOCnh+CmsCDgpq7gpqfgp43gpq/gp4cg4Kau4KeL4Kaf4Ka+4Kau4KeB4Kaf4Ka/IOCmluCmvuCmrOCmvuCmsOCnh+CmsCDgppzgpqjgp43gpq8g4KaW4Kaw4KaaIOCmquCmoeCmvOCmrOCnh+ClpDwvc3Ryb25nPjwvc3Bhbj48c3Ryb25nPsKgPC9zdHJvbmc+PC9zcGFuPjwvcD48cCBzdHlsZT0idGV4dC1hbGlnbjpqdXN0aWZ5Ij48c3BhbiBzdHlsZT0iZm9udC1mYW1pbHk6Tmlrb3NoIj48c3Ryb25nPsKgPC9zdHJvbmc+PC9zcGFuPjwvcD48aDM+PGJyIC8+PHN0cm9uZz7gpq/gpr4g4KaG4Kaq4Kao4Ka+4KaV4KeHIOCmnOCmvuCmqOCmpOCnhyDgprngpqzgp4c8L3N0cm9uZz48L2gzPjxwPjxzdHJvbmc+4Keo4Keo4KWkIOCmq+Cmv+CmnOCmv+CmpOCnhyDgpq/gp4fgpqTgp4cg4KaV4Ka/IOCmleCmvyDgppbgprDgppog4KaV4Kaw4KeN4Kau4KeA4KawIOCmrOCmueCmqCDgppXgprDgpqTgp4cg4Ka54KefIOCmj+CmrOCmgiDgppXgpqQg4Kaf4Ka+4KaV4Ka+IOCmluCmsOCmmiDgprngp58/PC9zdHJvbmc+PC9wPjxwPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmr+CmvuCmk+Cnn+CmvuCmsCDgpqzgpr/gpq7gpr7gpqgg4Kat4Ka+4Kah4Ka84Ka+LCDgpq7gp4fgpqHgpr/gppXgp4fgprIsIOCmrOCmv+Cmj+CmruCmh+Cmn+CmvyDgprngpqTgp4cg4KaH4Kau4Ka/4KaX4KeN4Kaw4KeH4Ka24KaoIOCmleCnjeCmsuCmv+Cnn+CmvuCmsOCnh+CmqOCnjeCmuCDgpo/gprAg4Kar4Ka/LCDgpo/gppzgp4fgpqjgp43gpp8g4KaP4KawIOCmsuCmvuCmrSDgprjgprkg4KaG4Kao4KeB4Kau4Ka+4Kao4Ka/4KaVIOCnqCzgp6Ys4Kem4Kem4KemLeCnqOCnqyzgp6bgp6bgp6bgp6Yg4Kaf4Ka+4KaV4Ka+IOCmluCmsOCmmiDgprngp5/gpaQg4Kas4Ka/4Kau4Ka+4Kao4KeH4KawIOCmreCmvuCmoeCmvOCmviDgppXgpq4g4Kas4KeH4Ka24Ka/IOCmueCmsuCnhyDgpo/gpocg4KaW4Kaw4Kaa4KeH4KawIOCmquCmsOCmv+CmruCmvuCmo+CmkyDgppXgpq4g4Kas4KeH4Ka24Ka/IOCmueCmpOCnhyDgpqrgpr7gprDgp4fgpaQg4Kak4Kas4KeHIOCmleCni+CmqCDgpq7gpqTgp4fgpocg4KeoLOCnreCnqyzgp6bgp6bgp6Yg4Kaf4Ka+4KaV4Ka+4KawIOCmrOCnh+CmtuCmvyDgprngppPgp5/gpr7gprAg4KaV4Kal4Ka+IOCmqOCnn+ClpMKgPC9zdHJvbmc+PC9wPjxwPjxzdHJvbmc+4Keo4Kep4KWkIOCmrOCmvuCmguCmsuCmvuCmpuCnh+CmtuCnhyDgppXgpr8g4Kaf4Ka+4KaV4Ka+IOCmquCmvuCmoOCmvuCmqOCniyDgpq/gpr7gp58/PC9zdHJvbmc+PC9wPjxwPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmrOCniOCmp+CmreCmvuCmrOCnhyDgppPgp5/gp4fgprjgp43gpp/gpr7gprDgp43gpqgg4KaH4KaJ4Kao4Ka/4Kef4KaoLCDgpq7gpr7gpqjgpr/gppfgp43gprDgpr7gpq4g4Kam4Ka/4Kef4KeHIOCmn+CmvuCmleCmviDgpqrgpr7gpqDgpr7gpqjgp4sg4Kav4Ka+4Kef4KWkIOCmheCmrOCniOCmp+CmreCmvuCmrOCnhyDgpp/gpr7gppXgpr4g4Kaq4Ka+4Kag4Ka+4Kay4KeHIOCmj+CmrOCmgiDgpq/gpqbgpr8g4KaQ4Kam4KeH4Ka24KeH4KawIOCmuOCmsOCmleCmvuCmsCDgpqTgpr4g4Kac4Ka+4Kao4Kak4KeHIOCmquCmvuCmsOCnhyDgpqTgpr7gprngprLgp4cg4Kak4Ka+4KawIOCmrOCmv+CmsOCngeCmpuCnjeCmp+CnhyDgpobgpofgpqjgppfgpqQg4Kas4KeN4Kav4Kas4Ka44KeN4Kal4Ka+IOCml+CnjeCmsOCmueCmoyDgppXgprDgpr4g4Ka54Kef4KWkwqDCoDwvc3Ryb25nPjwvcD48cD48c3Ryb25nPuCnqOCnquClpCDgpqzgpr/gpqbgp4fgprbgpr8g4KaV4Kau4KeA4Kaw4KeN4Kam4KeH4KawIOCmnOCmqOCnjeCmryDgppXgpr8g4Kaq4KeN4Kaw4Kat4Ka/4Kah4KeH4Kao4KeN4KafIOCmq+CmvuCmqOCnjeCmoSDgpqzgpr7gpqfgp43gpq/gpqTgpr7gpq7gp4LgprLgppU/PC9zdHJvbmc+PC9wPjxwPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmrOCmvuCmp+CnjeCmr+CmpOCmvuCmruCnguCmsuCmlSDgpqjgpr7gpaQg4KaV4KeL4Kau4KeN4Kaq4Ka+4Kao4KeAIOCmmuCmvuCmh+CmsuCnhyDgpo/gpocg4Kan4Kaw4Kaj4KeH4KawIOCmq+CmvuCmqOCnjeCmoeCnh+CmsCDgpqzgp43gpq/gpqzgprjgp43gpqXgpr4g4KaV4Kaw4Kak4KeHIOCmquCmvuCmsOCnh+ClpMKgPC9zdHJvbmc+PC9wPjxwPjxzdHJvbmc+wqA8L3N0cm9uZz48L3A+PGgzPjxiciAvPjxzdHJvbmc+4KaV4Kao4Ka44KeN4Kav4KeB4Kay4Ka+4KawIOCmkyDgpoXgpqjgp43gpq/gpr7gpqjgp43gpq8g4KaG4KaH4Kao4KaX4KakIOCmuOCmruCmuOCnjeCmr+CmvuCmsCDgppzgpqjgp43gpq8g4KaV4Ka/IOCmleCmsOCmrOCnh+CmqDwvc3Ryb25nPjwvaDM+PHA+PHN0cm9uZz7gp6jgp6rgpaQg4Kar4Ka/4Kac4Ka/IOCmpeCnh+CmleCnhyDgpqrgpr7gprjgpqrgp4vgprDgp43gpp8g4Kas4Ka+IOCmheCmqOCnjeCmryDgppXgp4vgpqgg4KaV4Kao4Ka44KeB4Kay4KeN4Kav4Ka+4KawIOCmuOCnh+CmrOCmviDgppXgpr/gpq3gpr7gpqzgp4cg4Kaq4Ka+4KaT4Kef4Ka+IOCmr+CmvuCnnz88L3N0cm9uZz48L3A+PHA+PHN0cm9uZz7gpongpqTgp43gpqTgprDgpoMg4Kar4Ka/4Kac4Ka/4Kak4KeHIOCmrOCmvuCmguCmsuCmvuCmpuCnh+CmtuCnh+CmsCDgppXgp4vgpqgg4Kam4KeB4Kak4Ka+4Kas4Ka+4Ka4IOCmrOCmviDgpoXgpqvgpr/gprgg4Kao4KeH4KaH4KWkIOCmrOCmvuCmguCmsuCmvuCmpuCnh+CmtiDgprngpr7gpofgppXgpq7gpr/gprbgpqgsIOCmleCnjeCmr+CmvuCmqOCmrOCnh+CmsOCmviDgpqXgp4fgppXgp4cg4Kar4Ka/4Kac4Ka/4Kak4KeHIOCmheCmrOCmuOCnjeCmpeCmvuCmqOCmsOCmpCDgprjgppXgprIg4Kas4Ka+4KaC4Kay4Ka+4Kam4KeH4Ka24Ka/4Kam4KeH4KawIOCmleCmqOCmuOCnguCmsuCnjeCmr+CmvuCmsCDgprjgp4fgpqzgpr4g4Kaq4KeN4Kaw4Kam4Ka+4KaoIOCmleCmsOCmviDgprngp5/gpaQg4Ka44KaV4KayIOCmquCnjeCmsOCmleCmvuCmsCDgprjgp4fgpqzgpr7gprAg4Kac4Kao4KeN4KavIOCmrOCmvuCmguCmsuCmvuCmpuCnh+CmtiDgprngpr7gpofgppXgpq7gpr/gprbgpqgsIOCmleCnjeCmr+CmvuCmqOCmrOCnh+CmsOCmvuCmsCDgppPgp5/gp4fgpqzgprjgpr7gpofgpp/gp4cg4KaX4Ka/4Kav4Ka84KeHIOCmqOCmv+CmsOCnjeCmp+CmvuCmsOCmv+CmpCDgpofgpq7gp4fgpofgprIg4Kas4Ka+IOCmq+Cni+CmqCDgpqjgpq7gp43gpqzgprDgp4cg4Kav4KeL4KaX4Ka+4Kav4KeL4KaXIOCmleCmsOCmviDgpq/gp4fgpqTgp4cg4Kaq4Ka+4Kaw4KeH4KWkPC9zdHJvbmc+PC9wPjxwPjxzdHJvbmc+4Keo4Ker4KWkIOCmruCmvuCmsuCmv+CmlSDgpqrgppXgp43gprfgp4fgprAg4Ka44Ka+4Kal4KeHIOCmleCni+CmqCDgpqzgpr/gprfgp5/gp4cg4Ka44Kau4Ka44KeN4KavIOCmueCmsuCnhyDgpqrgp43gprDgpqTgpr/gppXgpr7gprAg4Kaq4Ka+4KaT4Kef4Ka+4KawIOCmieCmquCmvuCnnyDgppXgpr8/PC9zdHJvbmc+PC9wPjxwPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmruCmvuCmsuCmv+CmlSDgpqrgppXgp43gprfgp4fgprAg4Ka44Ka+4Kal4KeHIOCmleCni+CmqCDgprjgpq7gprjgp43gpq/gpr4g4Ka54Kay4KeHIOCmuOCmsOCmvuCmuOCmsOCmvyDgppXgp4vgpq7gp43gpqrgpr7gpqjgp4DgprAg4Kam4Ka+4Kef4Ka/4Kak4KeN4Kas4Ka24KeA4KayIOCmleCmsOCnjeCmruCmleCmsOCnjeCmpOCmvuCmsCDgprjgpr7gpqXgp4cg4KaV4Kal4Ka+IOCmrOCmsuCngeCmqOClpCDgprjgpq7gprjgp43gpq/gpr4g4Ka44Kau4Ka+4Kan4Ka+4KaoIOCmleCmsOCmvuCmsCDgpprgp4fgprfgp43gpp/gpr4g4KaV4Kaw4KeB4Kao4KWkIOCmpOCmvuCmpOCnhyDgpq/gpqbgpr8g4Kas4KeN4Kav4Kaw4KeN4KalIOCmueCni+CmqCDgpqTgpr7gprngprLgp4csIOCmrOCmvuCmguCmsuCmvuCmpuCnh+CmtiDgprngpr7gpofgppXgpq7gpr/gprbgpqjgp4fgprAg4Kay4KeH4Kas4Ka+4KawIOCmieCmh+CmgiDgpo/gprAg4Ka44Ka+4Kal4KeHIOCmr+Cni+Cml+CmvuCmr+Cni+CmlyDgppXgprDgp4HgpqjgpaQg4KaV4KeL4KaoIOCmheCmrOCmuOCnjeCmpeCmvuCmpOCnhyDgpqvgpr/gppzgpr/gprAg4Ka44Kaw4KaV4Ka+4Kaw4Ka/IOCmrOCmviDgpqzgp4fgprjgprDgppXgpr7gprDgpr8g4KaF4Kao4KeN4KavIOCmleCni+CmqCDgpqrgp43gprDgpqTgpr/gprfgp43gpqDgpr7gpqjgp4fgprAg4Ka44Ka+4Kal4KeHIOCmjyDgpqzgpr/gprfgp5/gp4cg4KaG4Kay4KeL4Kaa4Kao4Ka+IOCmleCmsOCmrOCnh+CmqCDgpqjgpr7gpaTCoDwvc3Ryb25nPjwvcD48cD48c3Ryb25nPuCnqOCnreClpCDgpqvgpr/gppzgpr/gpqTgp4cg4KaF4Kas4Ka44KeN4Kal4Ka+4Kao4Kaw4KakIOCmheCmreCmv+CmrOCmvuCmuOCngCDgppMg4Kaq4KeN4Kaw4Kas4Ka+4Ka44KeA4Kam4KeH4KawIOCmleCni+CmqCDgprjgpoLgppfgpqDgpqgg4KaG4Kab4KeHIOCmleCmvz8g4Kak4Ka+4KaB4Kaw4Ka+IOCmtuCnjeCmsOCmruCmv+CmleCmpuCnh+CmsCDgpqzgpr/gpqrgpqbgp4cg4KaV4KeL4KaoIOCmquCmsOCmvuCmruCmsOCnjeCmti8g4Ka44Ka54Ka+4Kef4Kak4Ka+IOCmpuCmv+CmpOCnhyDgpqrgpr7gprDgp4fgpqgg4KaV4Ka/Pzwvc3Ryb25nPjwvcD48cD48c3Ryb25nPuCmieCmpOCnjeCmpOCmsOCmgyDgpqzgpr7gpoLgprLgpr7gpqbgp4fgprYg4Kar4Ka/4Kac4Ka/IOCmj+CmuOCni+CmuOCmv+Cnn+Cnh+CmtuCmqCDgpqjgpr7gpq7gppUg4KaP4KaV4Kaf4Ka/IOCmruCmvuCmpOCnjeCmsCDgpqrgp43gprDgpqzgpr7gprjgp4Ag4KaTIOCmheCmreCmv+CmrOCmvuCmuOCngOCmpuCnh+CmsCDgprjgpoLgppfgpqDgpqgg4Kaw4Kav4Ka84KeH4Kab4KeH4KWkIOCmj+CmhyDgprjgpoLgppfgpqDgpqjgp4fgprAg4KaF4Kao4KeN4Kav4Kak4KauIOCmleCmvuCmnCDgpoXgpq3gpr/gpqzgpr7gprjgp4Ag4Ka24KeN4Kaw4Kau4Ka/4KaV4Kam4KeH4KawIOCmrOCmv+CmreCmv+CmqOCnjeCmqOCmreCmvuCmrOCnhyDgprjgprngpr7gp5/gpqTgpr4g4KaV4Kaw4Ka+4KWkwqA8L3N0cm9uZz48L3A+PHA+PHN0cm9uZz7gp6jgp67gpaQg4KaV4Ka/4Kat4Ka+4Kas4KeHLyDgppXgp4vgpqgg4Kaq4Kam4KeN4Kan4Kak4Ka/4Kak4KeHIOCmueCmvuCmh+CmleCmruCmv+CmtuCmqOCnh+CmsCDgprjgpr7gpqXgp4cg4Kav4KeL4KaX4Ka+4Kav4KeL4KaXIOCmleCmsOCmviDgpq/gpr7gpqzgp4c/PC9zdHJvbmc+PC9wPjxwPjxzdHJvbmc+4KaJ4Kak4KeN4Kak4Kaw4KaDIOCmrOCmv+CmpuCnh+CmtuCnhyDgpoXgpqzgprjgp43gpqXgpr7gpqjgppXgpr7gprLgp4Dgpqgg4Ka44Kau4Kef4KeHIOCmquCnjeCmsOCmrOCmvuCmuOCngOCmpuCnh+CmsCDgprjgpqzgprjgpq7gp58g4Ka44KaC4Ka24KeN4Kay4Ka/4Ka34KeN4KafIOCmpuCngeCmpOCmvuCmrOCmvuCmuOCnh+CmsCDgprjgpr7gpqXgp4cg4Kav4KeL4KaX4Ka+4Kav4KeL4KaXIOCmsOCmvuCmluCmviDgpongpprgpr/gpqTgpaTCoCDgpqrgpr7gprbgp4cg4KaJ4Kay4KeN4Kay4KeH4KaW4Ka/4KakIOCmrOCmvuCmguCmsuCmvuCmpuCnh+CmtiDgprngpr7gpofgppXgpq7gpr/gprbgpqgsIOCmleCnjeCmr+CmvuCmqOCmrOCnh+CmsOCmvuCmsCDgpq/gp4vgppfgpr7gpq/gp4vgppcg4Kau4Ka+4Kan4KeN4Kav4KauIOCmrOCnjeCmr+CmrOCmueCmvuCmsCDgppXgprDgp4cg4Kaq4KeN4Kaw4Kas4Ka+4Ka44KeA4Kaw4Ka+IOCmheCmq+Cmv+CmuCDgpp/gpr7gpofgpq7gp4fgprAg4Kau4Kan4KeN4Kav4KeHIOCmpOCmvuCmpuCnh+CmsCDgppXgpr7gppngp43gppbgpr/gpoHgpqQg4Ka44KeH4Kas4Ka+IOCml+CnjeCmsOCmueCmoyDgppXgprDgpqTgp4cg4Kaq4Ka+4Kaw4KeH4KWkwqA8L3N0cm9uZz48L3A+PHA+PHN0cm9uZz7CoDwvc3Ryb25nPjwvcD48aDM+PHN0cm9uZz7gpq3gp4Lgp5/gpr4g4KaP4Kac4KeH4Kao4KeN4KafIOCmrOCmviDgpqbgpr7gprLgpr7gprIg4Kal4KeH4KaV4KeHIOCmuOCmvuCmrOCmp+CmvuCmqDwvc3Ryb25nPjwvaDM+PHA+PHN0cm9uZz7gp6jgp6zgpaQg4Kam4Ka+4Kay4Ka+4KayIOCmrOCmviDgpo/gppzgp4fgpqjgp43gpp/gpqbgp4fgprAg4Kau4Ka/4Kal4KeN4Kav4Ka+IOCmhuCmtuCnjeCmrOCmvuCmuOCnhyDgpqzgpr/gprbgp43gpqzgpr7gprgg4KaV4Kaw4Kas4KeH4KaoIOCmqOCmvuClpCDgpobgpqrgpqjgpr7gprAg4Kav4KeH4KaV4KeL4KaoIOCmquCnjeCmsOCmtuCnjeCmqOCnh+CmsCDgpongpqTgp43gpqTgprDgp4fgprAg4Kac4Kao4KeN4KavIOCmhuCmruCmvuCmpuCnh+CmsCDgppXgpr7gppvgp4cg4Kaq4KeN4Kaw4Ka24KeN4KaoIOCmleCmsOCmpOCnhyDgpqrgpr7gprDgpqzgp4fgpqjgpaQg4KaG4Kau4Kaw4Ka+IOCmhuCmquCmqOCmvuCmsCDgprjgppXgprIg4Kaq4KeN4Kaw4Ka24KeN4Kao4KeH4KawIOCmieCmpOCnjeCmpOCmsCDgpqbgp4fgp5/gpr7gprAg4Kaa4KeH4Ka34KeN4Kaf4Ka+IOCmleCmsOCmrOClpCDgpq7gp4vgpqzgpr7gpofgprIg4Kao4Kau4KeN4Kas4KawOiAr4Kes4Ken4Keq4Ken4Kes4Keo4Keu4Ker4Kem4Kes4KevIDwvc3Ryb25nPjxzcGFuIHN0eWxlPSJmb250LWZhbWlseTpOaWtvc2giPjxzcGFuPjxzdHJvbmc+4KaF4Kal4Kas4Ka+IOCmh+CmruCnh+Cmh+CmsiDgppXgprDgp4HgpqggKGxhYm91ci5jYW5iZXJyYUBtb2ZhLmdvdi5iZCngpaTCoDwvc3Ryb25nPjwvc3Bhbj48L3NwYW4+PC9wPjxwPjxzdHJvbmc+4Keo4Ket4KWkIOCmq+Cmv+CmnOCmvyDgpqXgp4fgppXgp4cg4KaV4KeL4KaoIOCmreCmvuCmrOCnh+CmhyDgpoXgprjgp43gpp/gp43gprDgp4fgprLgpr/gp5/gpr4g4Kas4Ka+IOCmqOCmv+CmieCmnOCmv+CmsuCnjeCmr+CmvuCmqOCnjeCmoeCnhyDgpq/gpr7gppPgp5/gpr4g4Ka44Kau4KeN4Kat4KasIOCmqOCnn+ClpCDgppXgp4fgpokg4Kav4Kam4Ka/IOCmhuCmquCmqOCmvuCmleCnhyDgpobgprbgp43gpqzgpr7gprgg4Kam4KeH4KefLCDgpqvgpr/gppzgpr8g4Kal4KeH4KaV4KeHIOCmheCmqOCnjeCmryDgppXgp4vgpqgg4Kam4KeH4Ka24KeHIOCmqOCmv+Cnn+CnhyDgpq/gpr7gpqzgp4csIOCmrOCngeCmneCmrOCnh+CmqCDgprjgp4cg4Kau4Ka/4Kal4KeN4Kav4Ka+IOCmrOCmsuCmm+CnhyDgpo/gpqzgpoIg4KaG4Kaq4Kao4Ka/IOCmquCnjeCmsOCmpOCmvuCmsOCmv+CmpCDgprngpqTgp4cg4Kaq4Ka+4Kaw4KeH4Kao4KWkIOCmj+CmhyDgprjgppXgprIg4Kam4Ka+4Kay4Ka+4KayIOCmrOCmviDgpo/gppzgp4fgpqjgp43gpp8g4KaP4KawIOCmrOCmv+CmsOCngeCmpuCnjeCmp+CnhyDgpqjgpr/gppXgpp/gprjgp43gpqUg4KaG4KaH4KaoIOCmquCnjeCmsOCnn+Cni+Cml+CmleCmvuCmsOCngCDgprjgpoLgprjgp43gpqXgpr7gpqTgp4cg4Kaw4Ka/4Kaq4KeL4Kaw4KeN4KafIOCmleCmsOCngeCmqOClpDwvc3Ryb25nPjwvcD48cD48c3Ryb25nPuCnqOCnruClpCDgppXgp4vgpqgg4KaF4Kas4Ka44KeN4Kal4Ka+4Kak4KeH4KaHIOCmrOCmv+Cmj+CmruCmh+Cmn+Cmv+CmsCDgprjgp43gpq7gpr7gprDgp43gpp8g4KaV4Ka+4Kaw4KeN4KahLyDgpofgpq7gpr/gppfgp43gprDgp4fgprbgpqgg4KaV4Ka+4Kaw4KeN4KahIOCmrOCnjeCmr+CmpOCmv+CmpCDgpqvgpr/gppzgpr/gpqTgp4cg4KaG4Ka44Kas4KeH4KaoIOCmqOCmvuClpCDgpofgpq7gpr/gppfgp43gprDgp4fgprbgpqgg4KaV4Ka+4Kaw4KeN4KahIOCmrOCnjeCmr+CmpOCmv+CmpCDgpoXgpqjgp43gpq8g4KaV4KeL4KaoIOCmieCmquCmvuCnn+CnhyDgpobgprjgpr7gprAg4Kaa4KeH4Ka34KeN4Kaf4Ka+IOCmleCmsOCmrOCnh+CmqCDgpqjgpr7gpaQg4KaF4Kao4KeN4Kav4Kal4Ka+4KefIOCmquCnjeCmsOCmrOCmvuCmuOCnhyDgpobgpqrgpqjgpr7gprAg4KaV4KeL4KaoIOCmuOCmruCmuOCnjeCmr+CmviDgprngprLgp4csIOCmuOCmueCmvuCnn+CmpOCmviDgpqrgp43gprDgpqbgpr7gpqgg4Kas4Ka/4KaY4KeN4Kao4Ka/4KakIOCmueCmrOCnh+ClpMKgwqA8L3N0cm9uZz48L3A+PHA+PHN0cm9uZz7gp6jgp6/gpaQg4Kaq4Ka+4Ka44Kaq4KeL4Kaw4KeN4KafIOCmj+CmrOCmgiDgppPgp5/gpr7gprDgp43gppUg4Kaq4Ka+4Kaw4Kau4Ka/4Kaf4KeH4KawIOCmruCnh+Cnn+CmvuCmpiDgprbgp4fgprcg4Ka54KaT4Kav4Ka+4KawIOCmhuCml+Cnh+CmhyDgpqTgpr4g4Kao4Kas4Ka+4Kef4KaoIOCmleCmsOCngeCmqOClpCDgpqzgp4jgpqcg4Kal4Ka+4KaV4KeB4Kao4KWkIOCmqOCmv+CmnOCnh+CmsCDgppMg4Kam4KeH4Ka24KeH4KawIOCmuOCmruCnjeCmruCmvuCmqCDgpqzgppzgpr7gp58g4Kaw4Ka+4KaW4KeB4Kao4KWkwqA8L3N0cm9uZz48L3A+PHA+PHN0cm9uZz7CoDwvc3Ryb25nPjwvcD48cD48YnIgLz7CoDwvcD4="><h3><strong>সাধারন ও ভৌগলিক তথ্যাদি</strong></h3><p style="text-align:justify"><br /><span style="font-family:Nikosh"><span><strong>১। ফিজি দেশটি কোথায় অবস্থিত</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ ফিজি প্রশান্ত মহাসাগরীয় অঞ্চলের একটি দ্বীপ রাষ্ট্র। ছোট বড় ৩০০ টি দ্বীপের সমন্বয়ে দেশটি গঠিত। প্রধান প্রধান দ্বীপ বা শহরগুলো হচ্ছে</strong></span></span><span style="font-family:&quot;Times New Roman&quot;,serif"><span><strong>—</strong></span></span><span style="font-family:Nikosh"><span><strong>সুভা (রাজধানী)</strong></span><strong>, </strong><span><strong>নাদি</strong></span><strong>, </strong><span><strong>লোটোকা</strong></span><strong>, </strong><span><strong>সিগাটোকা</strong></span><strong>, </strong><span><strong>লামাসা</strong></span><strong>, </strong><span><strong>সাবু সাবু।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>২। দেশটির লোকসংখ্যা কত</strong></span><strong>? </strong><span><strong>কোন কোন জাতিগোষ্টির বসবাস রয়েছে ফিজিতে</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ আনুমানিক লোক সংখ্যা ৯ লক্ষের মতো। জনগোষ্টির প্রায় ৫৫% ফিজিয়ান যাদেরকে স্থানীয় ভাষায় বলা হয় এতোকি। এছাড়াও ৪০% ভারতীয় বংশোদ্ভূত ফিজিয়ান এবং বাকি ৫% অন্যান্য জাতিগোষ্ঠির।</strong></span></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>৩। ফিজির আবহাওয়া কেমন</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ বাংলাদেশের মতো ট্রপিক্যাল আবহাওয়া গরমের সময়ে সবোর্চ্চ ৩৫</strong></span></span><span style="font-family:&quot;Times New Roman&quot;,serif"><span><strong>—</strong></span></span><span style="font-family:Nikosh"><span><strong>৩৬ ডিগ্রি এবং শীতে ১৫</strong></span></span><span style="font-family:&quot;Times New Roman&quot;,serif"><span><strong>—</strong></span></span><span style="font-family:Nikosh"><span><strong>২০ ডিগ্রি সেলসিয়াস।</strong></span></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>৪। ফিজির ভাষা কি</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ প্রায় সবাই ইংরেজি এবং অনেকে হিন্দিতে কথা বলে।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>৫। ফিজিতে বিদেশি শ্রমিকের সংখ্যা কত</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ বেসরকারি হিসেবে প্রায় ৫</strong></span><strong>,</strong><span><strong>০০০ বিদেশি শ্রমিক বৈধভাবে ফিজিতে কাজ করে। এর মধ্যে অর্ধেকের বেশি বাংলাদেশি শ্রমিক। এছাড়াও ভারত</strong></span><strong>, </strong><span><strong>ফিলিপাইন</strong></span><strong>, </strong><span><strong>ইন্দোনেশিয়া এবং চীন থেকে বিদেশি শ্রমিক আসে।</strong></span><strong> </strong></span></p><p><strong> </strong></p><h3><strong>ফিজির অর্থনীতি</strong></h3><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>৬। ফিজি কি উন্নত দেশ</strong></span><strong>? </strong><span><strong>এর অর্থনীতি সম্পর্কে সাধারন ধারনা।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ না। এটি একটি মধ্যম আয়ের দেশ। ফিজির মাথাপিছু আয় ৬,৮০২ মার্কিন ডলার. জিডিপি প্রবৃদ্ধি</strong></span></span><span style="font-family:&quot;Times New Roman&quot;,serif"><span><strong>—</strong></span></span><span style="font-family:Nikosh"><span><strong> ২.৩-২.৯%( সুত্রঃ এডিবি</strong></span><strong>, </strong><span><strong>২০২২)। মোট জিডিপি</strong></span></span><span style="font-family:&quot;Times New Roman&quot;,serif"><span><strong>—</strong></span></span><span style="font-family:Nikosh"><span><strong> ১৬.১ বিলিয়ন ইউএসডি.</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>৭। ফিজি’তে সর্বনিম্ন বেতন কত</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ ফিজি ডলার ৬.৫০ (ঘন্টা প্রতি)। </strong></span></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>৮। ১ ফিজি ডলার সমান কত বাংলাদেশি টাকা</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ আনুমানিক ৫২ টাকা। (বিভিন্ন সময়ে এই রেট পরিবর্তন হয়।) </strong></span></span></p><p><strong> </strong></p><h3><strong>ফিজি’র ইমিগ্রেশন ও বিদেশী শ্রমিকের কাজ করার সুযোগ</strong></h3><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>৯। ফিজিতে যেতে কি ভিসা নিতে হয়</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ বাংলাদেশি পাসপোর্টে ফিজি ভ্রমনে কোন ভিসা প্রয়োজন হয় না। বিমানবন্দরে অন এরাইভাল ভিসা নিতে হয়। যার মেয়াদ সর্বোচ্চ তিন (৩) মাস। তিন মাস পরে অবশ্যই ফিজি ত্যাগ করতে হবে। নতুবা দেশটির আইন শৃঙ্খলা বাহিনী অবৈধভাবে ফিজিতে অবস্থানের কারনে আপনাকে গ্রেফতার করে ডিটেনশন সেন্টারে নিয়ে যাবে। </strong></span></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>১০। ফিজিতে কি বিদেশি শ্রমিকদের কাজ করার সুযোগ আছে</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ নিজস্ব দক্ষ কমীর্ স্বল্পতার কারনে ফিজি বিদেশি শ্রমিকদের কাজ করার সুযোগ দিয়ে থাকে। দেশটি শুধুমাত্র দক্ষ কমীর্ গ্রহণ করে থাকে। অদক্ষ কমীর্ কোন ভাবেই গ্রহণ করে না। যথাযোগ্য কাজের জন্য ও হয়রানী এড়াতে সকল আগ্রহী শ্রমিককে চাকুরীর চুক্তি সম্পাদন করে ফিজিতে আসার পরামর্শ দেয়া হচ্ছে।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>১১। বিদেশি শ্রমিকদের</strong></span><strong> </strong><span><strong>ফিজিতে কাজ করার জন্য ন্যূনতম যোগ্যতা কি কি</strong></span><strong>? </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ বিভিন্ন কোম্পানী তাদের চাকরীর জন্য বিভিন্ন যোগ্যতা নির্ধারণ করে থাকে। তবে সর্বনিন্ম যোগ্যতা হচ্ছে</strong></span></span><span style="font-family:&quot;Times New Roman&quot;,serif"><span><strong>—</strong></span></span><span style="font-family:Nikosh"><span><strong> নূণ্যতম ৮ম শ্রেনি পাস</strong></span><strong>, </strong><span><strong>বাংলা ভাল ভাবে লিখতে ও পড়তে জানতে হবে</strong></span><strong>, </strong><span><strong>সংশ্লিষ্ট কাজে ২/৩ বছরের অভিজ্ঞতা</strong></span><strong>, </strong><span><strong>ইংরেজি পড়তে জানতে হবে</strong></span><strong>, </strong><span><strong>হিন্দি ভাষায় কথা বলা এবং বুঝতে পারলে সেই প্রার্থী বেশি যোগ্য বলে বিবেচিত হবে।</strong></span></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>১২। ওয়ার্ক পারমিট এর মেয়াদ কত দিন</strong></span><strong>? </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ স্বল্প সময়ের ওয়ার্ক পারমিট বলতে ০১ বছরের সময়কে বুঝায়। এর মেয়াদ ১-৩ বছরের হয়। মেয়াদ শেষে কোম্পানী এবং কর্মীর্ উভয়ের সম্মতিতে ওয়ার্ক পারমিটের মেয়াদ বাড়ানো হয়।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>১৩। ওয়ার্ক পারমিট নবায়ন করা কার দায়িত্ব</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ কোম্পানী নিজ দায়িত্বে ওয়ার্ক পারমিট নবায়ন করবে। এর জন্য কমীর্কে কোন টাকা দিতে হবে না। তবে</strong></span><strong>, </strong><span><strong>মেয়াদ শেষের ৩-৪ মাস আগে কোম্পানীকে বিষয়টা মনে করিয়ে দেয়া কমীর্র দায়িত্ব।</strong></span><strong> </strong></span></p><h3><strong>কি কি পেশায় কাজের সুযোগ আছে ও কি জানা প্রয়োজন</strong></h3><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>১৪। ফিজিতে কোন কোন পেশায় কাজের সুযোগ আছে</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ বিভিন্ন পেশার চাহিদা রয়েছে। তবে</strong></span><strong>, </strong><span><strong>নির্মাণ শিল্পে (কারপেন্টার</strong></span><strong>, </strong><span><strong>মেসন</strong></span><strong>, </strong><span><strong>টাইলস মিস্ত্রি</strong></span><strong>, </strong><span><strong>ব্রিক লেয়ার</strong></span><strong>, </strong><span><strong>পেইন্টার ও আরো অনেক)</strong></span><strong>, </strong><span><strong>ওয়েল্ডার</strong></span><strong>, </strong><span><strong>গার্মেন্টস</strong></span><strong>, </strong><span><strong>ড্রাইভিং এবং কৃষি খাতে বেশি পরিমাণ কাজের সুযোগ আছে।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>১৫। এক কোম্পানীতে কাজ করতে গিয়ে কি নির্ধারিত সময়ের আগে দেশে ফিরে আসা যায়</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ চুক্তি অনুযায়ী মেয়াদ পূর্তির আগে কোন কর্মীর্ দেশে ফিরে আসতে চাইলে তাকে নিচ খরচে দেশে ফিরতে হবে। তবে মেয়াদ শেষ হলে এবং কোন কারণে যদি কোম্পানী কর্মী ছাটাই করে তাহলে কোম্পানী দেশে ফিরে যেতে বিমান ভাড়া বহন করে।</strong></span></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>১৬। কোম্পানী পরিবর্তন করা যাবে কিনা</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ চুক্তির সময়কালে কোন অবস্থাতেই কোম্পানী পরিবর্তন করা যাবে না। তবে</strong></span><strong>, </strong><span><strong>কোন কারণে যদি কোম্পানীর হাতে কাজ না থাকে এবং কোম্পানী যদি ছাড়পত্র দেয় তাহলে অন্য কোম্পানীতে কাজ করার সুযোগ আছে। অন্য কোম্পানীতে কাজ করার আগে অবশ্যই ইমিগ্রেশন থেকে ছাড়পত্র বা অনুমতি নিতে হবে। ইমিগ্রেশন বিভাগ থেকে অনুমতি ব্যতিত কোম্পানী পরিবর্তন করলে তা অবৈধ হিসেবে গণ্য হবে।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>১৭। কোম্পানী কি কি সুবিধা প্রদান করে</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ শেয়ার করে থাকার জায়গা</strong></span><strong>, </strong><span><strong>খাবার তৈরীর জিনিসপত্র</strong></span><strong>, </strong><span><strong>এবং বাসা থেকে কাজের জায়গা এবং বাসায় ফেরত আনার জন্য কোম্পানী পরিবহনের ব্যবস্থা করে থাকে। পানি</strong></span><strong>, </strong><span><strong>বিদ্যুৎ ও গাসের বিল কোম্পানী বহন করে। তবে এসব সুবিধা চুক্তিতে থাকা বাঞ্চনীয়।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>১৮। কোম্পানী কি খাওয়ার জন্য আলাদা টাকা দেয়</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ কিছু কোম্পানী শুধুমাত্র দুপুরের খাওয়ার জন্য মিল এলাউন্স দেয়। অন্য সময়ের খাবার নিজেদের রান্না করে খেতে হয়। এ বিষয়ে চুক্তির মধ্যে উল্লেখ থাকে।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>১৯। কত টাকা বেতন পাওয়া যায়</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ এটা নির্ভর করবে কোম্পানী এবং কমীর্র মধ্য চুক্তির দ্বারা। মাসে সাধারনত ১২০০-১৩০০ফিজি ডলার এর মধ্যে বেতন পাওয়া যায়। বেশি দক্ষরা আরো বেশি বেতন পায়।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>২০। বিদেশি শ্রমিকরা চিকিৎসার জন্য কি ধরনের সুবিধা পায়</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ সাধারণ জ্বর</strong></span><strong>, </strong><span><strong>ঠান্ডা</strong></span><strong>, </strong><span><strong>কাশির জন্য কোম্পানী চিকিৎসার খরচ প্রদান করে থাকে। সরকারি হাসপাতালে ফি দিয়ে চিকিৎসা গ্রহণ করা যায়।</strong></span></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>২১। ফিজিতে থাকা ও খাওয়ার খরচ কত</strong></span><strong>?</strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><span><strong>উত্তরঃ চুক্তি মোতাবেক কর্মীদের থাকার কোন খরচ নেই। খাবার যদি এক সঙ্গে রান্না করা যায় তাহলে ৪০০-৫০০ ফিজি ডলারের মধ্যে মোটামুটি খাবারের জন্য খরচ পড়বে।</strong></span><strong> </strong></span></p><p style="text-align:justify"><span style="font-family:Nikosh"><strong> </strong></span></p><h3><br /><strong>যা আপনাকে জানতে হবে</strong></h3><p><strong>২২। ফিজিতে যেতে কি কি খরচ কর্মীর বহন করতে হয় এবং কত টাকা খরচ হয়?</strong></p><p><strong>উত্তরঃ যাওয়ার বিমান ভাড়া, মেডিকেল, বিএমইটি হতে ইমিগ্রেশন ক্লিয়ারেন্স এর ফি, এজেন্ট এর লাভ সহ আনুমানিক ২,০,০০০-২৫,০০০০ টাকা খরচ হয়। বিমানের ভাড়া কম বেশি হলে এই খরচের পরিমাণও কম বেশি হতে পারে। তবে কোন মতেই ২,৭৫,০০০ টাকার বেশি হওয়ার কথা নয়। </strong></p><p><strong>২৩। বাংলাদেশে কি টাকা পাঠানো যায়?</strong></p><p><strong>উত্তরঃ বৈধভাবে ওয়েস্টার্ন ইউনিয়ন, মানিগ্রাম দিয়ে টাকা পাঠানো যায়। অবৈধভাবে টাকা পাঠালে এবং যদি ঐদেশের সরকার তা জানতে পারে তাহলে তার বিরুদ্ধে আইনগত ব্যবস্থা গ্রহণ করা হয়। </strong></p><p><strong>২৪। বিদেশি কমীর্দের জন্য কি প্রভিডেন্ট ফান্ড বাধ্যতামূলক?</strong></p><p><strong>উত্তরঃ বাধ্যতামূলক না। কোম্পানী চাইলে এই ধরণের ফান্ডের ব্যবস্থা করতে পারে। </strong></p><p><strong> </strong></p><h3><br /><strong>কনস্যুলার ও অন্যান্য আইনগত সমস্যার জন্য কি করবেন</strong></h3><p><strong>২৪। ফিজি থেকে পাসপোর্ট বা অন্য কোন কনসুল্যার সেবা কিভাবে পাওয়া যায়?</strong></p><p><strong>উত্তরঃ ফিজিতে বাংলাদেশের কোন দুতাবাস বা অফিস নেই। বাংলাদেশ হাইকমিশন, ক্যানবেরা থেকে ফিজিতে অবস্থানরত সকল বাংলাদেশিদের কনসূল্যার সেবা প্রদান করা হয়। সকল প্রকার সেবার জন্য বাংলাদেশ হাইকমিশন, ক্যানবেরার ওয়েবসাইটে গিয়ে নির্ধারিত ইমেইল বা ফোন নম্বরে যোগাযোগ করা যেতে পারে।</strong></p><p><strong>২৫। মালিক পক্ষের সাথে কোন বিষয়ে সমস্য হলে প্রতিকার পাওয়ার উপায় কি?</strong></p><p><strong>উত্তরঃ মালিক পক্ষের সাথে কোন সমস্যা হলে সরাসরি কোম্পানীর দায়িত্বশীল কর্মকর্তার সাথে কথা বলুন। সমস্যা সমাধান করার চেষ্টা করুন। তাতে যদি ব্যর্থ হোন তাহলে, বাংলাদেশ হাইকমিশনের লেবার উইং এর সাথে যোগাযোগ করুন। কোন অবস্থাতে ফিজির সরকারি বা বেসরকারি অন্য কোন প্রতিষ্ঠানের সাথে এ বিষয়ে আলোচনা করবেন না। </strong></p><p><strong>২৭। ফিজিতে অবস্থানরত অভিবাসী ও প্রবাসীদের কোন সংগঠন আছে কি? তাঁরা শ্রমিকদের বিপদে কোন পরামর্শ/ সহায়তা দিতে পারেন কি?</strong></p><p><strong>উত্তরঃ বাংলাদেশ ফিজি এসোসিয়েশন নামক একটি মাত্র প্রবাসী ও অভিবাসীদের সংগঠন রয়েছে। এই সংগঠনের অন্যতম কাজ অভিবাসী শ্রমিকদের বিভিন্নভাবে সহায়তা করা। </strong></p><p><strong>২৮। কিভাবে/ কোন পদ্ধতিতে হাইকমিশনের সাথে যোগাযোগ করা যাবে?</strong></p><p><strong>উত্তরঃ বিদেশে অবস্থানকালীন সময়ে প্রবাসীদের সবসময় সংশ্লিষ্ট দুতাবাসের সাথে যোগাযোগ রাখা উচিত। পাশে উল্লেখিত বাংলাদেশ হাইকমিশন, ক্যানবেরার যোগাযোগ মাধ্যম ব্যবহার করে প্রবাসীরা অফিস টাইমের মধ্যে তাদের কাঙ্খিঁত সেবা গ্রহণ করতে পারে। </strong></p><p><strong> </strong></p><h3><strong>ভূয়া এজেন্ট বা দালাল থেকে সাবধান</strong></h3><p><strong>২৬। দালাল বা এজেন্টদের মিথ্যা আশ্বাসে বিশ্বাস করবেন না। আপনার যেকোন প্রশ্নের উত্তরের জন্য আমাদের কাছে প্রশ্ন করতে পারবেন। আমরা আপনার সকল প্রশ্নের উত্তর দেয়ার চেষ্টা করব। মোবাইল নম্বর: +৬১৪১৬২৮৫০৬৯ </strong><span style="font-family:Nikosh"><span><strong>অথবা ইমেইল করুন (labour.canberra@mofa.gov.bd)। </strong></span></span></p><p><strong>২৭। ফিজি থেকে কোন ভাবেই অস্ট্রেলিয়া বা নিউজিল্যান্ডে যাওয়া সম্ভব নয়। কেউ যদি আপনাকে আশ্বাস দেয়, ফিজি থেকে অন্য কোন দেশে নিয়ে যাবে, বুঝবেন সে মিথ্যা বলছে এবং আপনি প্রতারিত হতে পারেন। এই সকল দালাল বা এজেন্ট এর বিরুদ্ধে নিকটস্থ আইন প্রয়োগকারী সংস্থাতে রিপোর্ট করুন।</strong></p><p><strong>২৮। কোন অবস্থাতেই বিএমইটির স্মার্ট কার্ড/ ইমিগ্রেশন কার্ড ব্যতিত ফিজিতে আসবেন না। ইমিগ্রেশন কার্ড ব্যতিত অন্য কোন উপায়ে আসার চেষ্টা করবেন না। অন্যথায় প্রবাসে আপনার কোন সমস্যা হলে, সহায়তা প্রদান বিঘ্নিত হবে। </strong></p><p><strong>২৯। পাসপোর্ট এবং ওয়ার্ক পারমিটের মেয়াদ শেষ হওযার আগেই তা নবায়ন করুন। বৈধ থাকুন। নিজের ও দেশের সম্মান বজায় রাখুন। </strong></p><p><strong> </strong></p><p><br /> </p></rt-renderer> <div class="title-with-image-content-widget-content-files active"> <div class="chip-list"> <div class="chip" data-index="files-0" title='File 1'> File 1 <a title="Click here to download" style="text-decoration: none;color: inherit;background-color: #0002;padding: 8px" href="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/779834c978a142f8927c4615f1075917.jpg"> <i class="ph ph-download-simple download-icon"></i> </a> </div> </div> <div style="height:700px" class="title-with-image-content-widget-content-pdf"> <img id="pdf-viewer-0" width="100%" height="600" src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/779834c978a142f8927c4615f1075917.jpg" class="active"> </div> </div> </div> </div> 
+                <section data-widget_type="widget" data-widget_name="SocialContentShareWidget" class="widget social-content-share-widget">
+    <div>
+        <p class="social-content-share-widget-title ">Click to share this content</p>
+        <div class="social-content-share-widget-social-icons">
+            <a title="Facebook" class="social-content-share-widget-social-icons-link facebook-share" target="_blank" rel="noopener">
+                <i class="ph-fill ph-facebook-logo social-content-share-widget-fb-icon"></i>
+            </a>
+            <a title="X (Formerly Twitter)" class="social-content-share-widget-social-icons-link twitter-share" target="_blank" rel="noopener">
+                <i class="ph ph-x-logo social-content-share-widget-twitter-icon"></i>
+            </a>
+            <a title="WhatsApp" class="social-content-share-widget-social-icons-link whatsapp-share" target="_blank" rel="noopener">
+                <i class="ph-fill ph-whatsapp-logo social-content-share-widget-whatsapp-icon"></i>
+            </a>
+            <a title="LinkedIn" class="social-content-share-widget-social-icons-link linkedin-share" target="_blank" rel="noopener">
+                <i class="ph-fill ph-linkedin-logo social-content-share-widget-linkedin-icon"></i>
+            </a>
+            <a title="Viber" class="social-content-share-widget-social-icons-link viber-share" target="_blank" rel="noopener">
+                <!--<i class="ph-fill ph-chat-circle-text social-content-share-widget-viber-icon"></i>-->
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="256" height="256" viewBox="0 0 256 256" xml:space="preserve">
+                 <g style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: none; fill-rule: nonzero; opacity: 1;"
+                    transform="translate(1.4065934065934016 1.4065934065934016) scale(2.81 2.81)">
+                     <path d="M 63.357 24.877 c -1.243 -1.147 -6.264 -4.792 -17.448 -4.841 c 0 0 -13.189 -0.796 -19.618 5.102 c -3.579 3.58 -4.838 8.818 -4.97 15.312 c -0.133 6.494 -0.305 18.664 11.426 21.964 h 0.011 l -0.007 5.035 c 0 0 -0.075 2.038 1.267 2.454 c 1.624 0.504 2.577 -1.045 4.127 -2.716 c 0.851 -0.917 2.026 -2.264 2.911 -3.293 c 8.023 0.675 14.194 -0.868 14.894 -1.096 c 1.62 -0.525 10.787 -1.7 12.277 -13.869 C 69.766 36.387 67.483 28.453 63.357 24.877 z M 56.614 52.131 c 0 0.005 -0.004 0.014 -0.004 0.019 c -0.517 0.896 -1.172 1.703 -1.943 2.392 c -0.009 0.004 -0.009 0.009 -0.017 0.013 c -0.669 0.559 -1.327 0.877 -1.973 0.954 c -0.095 0.017 -0.192 0.023 -0.288 0.018 c -0.285 0.003 -0.568 -0.041 -0.839 -0.129 l -0.021 -0.031 c -0.995 -0.281 -2.656 -0.983 -5.423 -2.509 c -1.601 -0.873 -3.125 -1.879 -4.556 -3.009 c -0.717 -0.566 -1.401 -1.173 -2.049 -1.817 l -0.069 -0.069 l -0.069 -0.069 l -0.069 -0.069 c -0.023 -0.022 -0.046 -0.046 -0.069 -0.069 c -0.644 -0.648 -1.251 -1.332 -1.817 -2.049 c -1.13 -1.431 -2.137 -2.954 -3.009 -4.555 c -1.526 -2.767 -2.228 -4.427 -2.509 -5.423 l -0.031 -0.021 c -0.088 -0.271 -0.131 -0.554 -0.128 -0.839 c -0.005 -0.096 0.001 -0.193 0.017 -0.288 c 0.081 -0.645 0.399 -1.303 0.955 -1.974 c 0.004 -0.008 0.009 -0.008 0.013 -0.017 c 0.689 -0.771 1.497 -1.426 2.392 -1.942 c 0.004 0 0.013 -0.004 0.019 -0.004 c 0.901 -0.469 1.754 -0.31 2.335 0.375 c 0.004 0.004 1.209 1.451 1.726 2.157 c 0.532 0.749 1.027 1.523 1.481 2.322 c 0.593 1.063 0.221 2.152 -0.361 2.601 l -1.174 0.933 c -0.593 0.479 -0.514 1.368 -0.514 1.368 s 1.739 6.583 8.238 8.242 c 0 0 0.889 0.075 1.368 -0.515 l 0.933 -1.174 c 0.45 -0.582 1.537 -0.954 2.601 -0.361 c 0.797 0.454 1.571 0.949 2.319 1.481 c 0.706 0.519 2.152 1.726 2.156 1.726 C 56.924 50.376 57.083 51.23 56.614 52.131 z M 51.238 35.889 c -1.316 -1.436 -3.119 -2.219 -5.511 -2.394 c -0.348 -0.026 -0.61 -0.329 -0.584 -0.677 c 0.026 -0.348 0.33 -0.611 0.677 -0.584 c 2.692 0.197 4.829 1.14 6.352 2.802 c 1.526 1.668 2.273 3.765 2.219 6.233 c -0.007 0.344 -0.289 0.619 -0.632 0.619 c -0.004 0 -0.009 0 -0.014 0 c -0.349 -0.008 -0.626 -0.297 -0.619 -0.646 C 53.173 39.078 52.556 37.328 51.238 35.889 z M 51.145 40.135 c 0.017 0.349 -0.252 0.646 -0.601 0.663 c -0.011 0.001 -0.021 0.001 -0.032 0.001 c -0.335 0 -0.614 -0.263 -0.631 -0.601 c -0.107 -2.149 -1.117 -3.201 -3.181 -3.308 c -0.349 -0.018 -0.617 -0.316 -0.599 -0.664 c 0.018 -0.349 0.314 -0.618 0.664 -0.599 C 49.491 35.769 51.006 37.327 51.145 40.135 z M 57.086 43.186 c -0.002 0 -0.003 0 -0.005 0 c -0.347 0 -0.63 -0.28 -0.632 -0.628 c -0.029 -3.816 -1.174 -6.853 -3.404 -9.027 c -2.234 -2.178 -5.057 -3.294 -8.39 -3.317 c -0.349 -0.002 -0.631 -0.288 -0.628 -0.637 c 0.002 -0.348 0.285 -0.628 0.632 -0.628 c 0.002 0 0.003 0 0.004 0 c 3.672 0.026 6.789 1.262 9.264 3.676 c 2.481 2.418 3.754 5.757 3.786 9.923 C 57.715 42.898 57.434 43.183 57.086 43.186 z"
+                           style="stroke: none;stroke-width: 1;stroke-dasharray: none;stroke-linecap: butt;stroke-linejoin: miter;stroke-miterlimit: 10;fill:#665cac;fill-rule: nonzero;opacity:1;"
+                           transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round" />
+                 </g>
+             </svg>
+            </a>
+            <a title="Copy Link" class="social-content-share-widget-social-icons-link link-share" target="_blank" rel="noopener" onclick="window.copyToClipboard(location.href);">
+                <i class="ph ph-link social-content-share-widget-link-icon"></i>
+            </a>
+            <a title="Messenger" class="social-content-share-widget-social-icons-link messenger-share" target="_blank" rel="noopener">
+                <i class="ph-fill ph-messenger-logo social-content-share-widget-messenger-icon"></i>
+            </a>
+        </div>
+    </div>
+    <div>
+        <div
+  class="widget eps-opinion-popup-widget"
+  data-widget="EParticipationOpinionPopupWidget"
+>
+  <!-- Trigger Button -->
+  <div class="eps-opinion-trigger-wrapper">
+    <p class="social-content-share-widget-title ">&nbsp;</p>
+    <!-- Removed ID to support multiple instances -->
+    <button type="button" class="eps-opinion-btn">
+      <span></span>
+      <span>Give your opinion</span>
+      <i class="ph ph-chat-circle-text"></i>
+    </button>
+  </div>
+
+  <!-- Modal -->
+  <!-- Removed ID to support multiple instances -->
+  <div class="eps-opinion-modal" aria-hidden="true">
+    <div class="eps-opinion-modal-overlay"></div>
+    <div class="eps-opinion-modal-container">
+      <div class="eps-opinion-modal-header">
+        <h3>Give your opinion</h3>
+        <button type="button" class="eps-opinion-close" aria-label="Close">
+          <i class="ph ph-x"></i>
+        </button>
+      </div>
+
+      <div class="eps-opinion-modal-body">
+        <div
+  class="widget eps-opinion-form-widget"
+  data-widget="EParticipationOpinionFormWidget"
+>
+  <div class="unique-category-container">
+    <form id="opinionForm" class="opinion-form" enctype="multipart/form-data">
+      <!-- We allow an external hidden input or radio group to set this, but default here -->
+      <input type="hidden" name="opinionType" value="suggestion" />
+
+      <div>
+        <label class="form-label">Your Name</label>
+        <input
+          name="name"
+          type="text"
+          placeholder="Enter Your Name"
+        />
+        <small class="error-message" hidden>
+          Name is required
+        </small>
+      </div>
+
+      <div>
+        <label class="form-label">Your Email</label>
+        <input
+          name="email"
+          type="email"
+          placeholder="Enter Your Email"
+        />
+        <small class="error-message" hidden>
+          Enter a valid email address
+        </small>
+      </div>
+
+      <div>
+        <label class="form-label">Your Contact Number</label>
+        <input
+          name="phone"
+          type="tel"
+          placeholder="Enter Your Contact Number"
+        />
+        <small class="error-message" hidden>
+          Enter a valid phone number (e.g. 017XXXXXXXX)
+        </small>
+      </div>
+
+      <div>
+        <label class="form-label">Write your opinion</label>
+        <textarea name="body" id="popupEditor"></textarea>
+        <small class="error-message" hidden>
+          Opinion must be at least 20 characters
+        </small>
+      </div>
+
+      <div>
+        <label class="form-label"
+          >Attachment (jpg, jpeg, png, pdf • max 2 MB)</label
+        >
+        <input name="attachment" type="file" accept=".jpg,.jpeg,.png,.pdf" />
+        <small class="error-message" hidden>
+          Invalid file. Allowed: JPG, JPEG, PNG, PDF up to 2MB
+        </small>
+      </div>
+
+      <div>
+        <button type="submit" id="popupSubmitBtn">Submit</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Ensure CKEditor is available if not loaded globally -->
+  <!--<script src="https://cdn.ckeditor.com/ckeditor5/41.4.2/classic/ckeditor.js"></script>-->
+  <script src="/site-assets/js/ckeditor5-41.4.2-classic-ckeditor.min.js"></script>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+    </div>
+</section>
+
+            </div>
+        </div>
+    <div data-widget_type="widget" data-widget_name="AccessibilityWidget" class="widget accessibility-widget"> <div class="accessibility-float fab-icon" id="accessibility-btn" title="Accessibility"> <i class="ph ph-wheelchair-motion"></i> </div> <div class="accessibility-card" id="accessibility-card"> <h3 id="accessibility-card-title" tabindex="0">Accessibility</h3> <div id="accessibility-close" tabindex="0" title="Close"> <icon class="ph ph-x-circle"></icon> </div> <div class="item"> <button id="font-increase">Font Increase</button> <button id="font-decrease">Font Decrease</button> </div> <div class="item"> <input type="checkbox" id="monochrome" title="Monochrome" /> <label for="monochrome">Monochrome</label> </div> <div class="item"> <input type="checkbox" id="inverted" title="Invert" /> <label for="inverted">Invert</label> </div> <div class="item"> <input type="checkbox" id="bigCursor" title="Big Cursor" /> <label for="bigCursor">Big Cursor</label> </div> <div class="item"> <input type="checkbox" id="highlightLinks" title="Highlight Links" /> <label for="highlightLinks">Highlight Links</label> </div> <div class="item"> <input type="checkbox" id="highlightHeadings" title="Highlight Headings" /> <label for="highlightHeadings">Highlight Headings</label> </div> <div class="item"> <input type="checkbox" id="readingGuideCheckbox" title="Reading Guide" /> <label for="readingGuideCheckbox">Reading Guide</label> </div> <div class="item"> <button class="accessibility-reset">Reset</button> </div> <a class='screen-reader' target="_blank" rel="noreferrer" href="https://www.nvaccess.org/files/nvda/releases/2020.4/nvda_2020.4.exe">Download Screen Reader</a> </div> <!-- TODO: [naeemur] add some more tab navigate options --> <div class="tab-menu"> <a href="#main-content" class="skip-link">Skip to content</a> <a href="#accessibility-card-title" class="skip-link menu-href">Go to accessibility menu</a> </div> </div> 
+<div data-widget_type="widget" data-widget_name="GoToTopWidget" class="widget go-to-top-widget"> <div class="go-to-top-float x-fab-icon" id="go-to-top-btn" title="Go to top"> <i class="ph ph-caret-up"></i> </div> </div> 
+</div></div>
+  </div>
+  <div class="footer"><div data-section_type="footer" class="droppable">
+         <footer data-widget_type="widget" data-widget_name="NewLandingFooterWidget" class="widget new-landing-footer-widget"> <div class="footer-decoration"> <div class="decorative-left"> <img src="/site-assets/images/left-footer.png" alt="Decorative Left"> </div> <div class="decorative-right"> <img src="/site-assets/images/right-footer.png" alt="Decorative Right"> </div> </div> <div class="footer-disclaimer"> All information published on this website is regularly updated by the respective government office. The office makes every effort to ensure that the information is accurate, correct, and reliable. </div> <div class="footer-content container"> <div class="footer-left"> <ul class="footer-links"> </ul> <div class="copyright"> <p> &copy; 2026 All Rights Reserved to bangladesh.gov.bd(National Portal) </p> <p class="last-updated"> Site last updated: Monday, December 14, 2026 at 12:57:03 </p> </div> </div> <div class="footer-right"> <div class="planning-section"> <p class="planning-title">Planning and implementation</p> <div class="planning-logos"> <img src="/site-assets/images/a2iset.png" alt="a2i"> </div> </div> </div> </div> </footer> 
+    </div></div>
+</div>
+<script>const _window=window; const _document=document;</script>
+<script src="/site-assets/js/index.js"></script>
+<script src="/widget-assets/js/SimpleHeaderWidget"></script>
+<script src="/widget-assets/js/LanguageSwitcherWidget"></script>
+<script src="/widget-assets/js/MenusSliderWidget"></script>
+<script src="/widget-assets/js/MenusWidget"></script>
+<script src="/widget-assets/js/EmbassyBannerSliderImageWidget"></script>
+<script src="/widget-assets/js/BannerSliderImageWidget"></script>
+<script src="/widget-assets/js/SocialContentShareWidget"></script>
+<script src="/widget-assets/js/EParticipationOpinionPopupWidget"></script>
+<script src="/widget-assets/js/EParticipationOpinionFormWidget"></script>
+<script src="/widget-assets/js/ContentViewerWidget"></script>
+<script src="/widget-assets/js/PrintWidget"></script>
+<script src="/widget-assets/js/AccessibilityWidget"></script>
+<script src="/widget-assets/js/GoToTopWidget"></script>
+<script src="/widget-assets/js/TitleWithImageContentWidget"></script>
+<script src="/widget-assets/js/ContentDetailsWidget"></script>
+<script src="/widget-assets/js/NewLandingFooterWidget"></script>
+
+<script src="/assets/js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR WORK IN SPAIN, FRANCE AND AUSTRALIA, BY YEAR
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026. Added up from the saved monthly counts (passes/2026-12-17-jobs-study/map/clearances.csv). December 2026 is counted to the 16th.
+
+A clearance is permission to leave. It doesn't show that the person flew, what work they found or what they earned. Students are not in it.
+
+Cleared for Spain: 2023: 1; 2024: 1; 2025: 4; 1 January to 16 December 2026: 1.
+Spain 2026, job name: system analyst 1.
+
+Cleared for France: 2023: 2; 2024: 2; 2025: 6; 1 January to 16 December 2026: 13.
+France 2026, job names: welding 6; sheet metal worker 3; welder and flame cutter 1; fitter 1; house worker 1; a casual worker 1.
+
+Cleared for Australia: 2023: 22; 2024: 22; 2025: 19; 1 January to 16 December 2026: 16.

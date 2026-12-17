@@ -18,7 +18,7 @@ Method differences:
 - **Screen recordings need eyes.** `atlas/see_first_try.py` sends the whole small video (480p) to Gemini Flash-Lite through OpenRouter: every screen and button, under one cent for four minutes. Checked by eye on one video (AK9xsrxCjkg, Qiwa transfer): right. Turn it into a proper script with the same spending ledger. Check every step against the official site, and give the date: apps change.
 - Each reader gets the open questions of its kinds from atlas/questions.csv and reports which are answered, half answered, or not. Remove or reword the Need to know in the guide when it is answered.
 - Adverts for jobs are evidence of what sellers say, never advice.
-- Agencies are named only for what a dated source said; never as proven unless a court or the government said so. Forging and fake 'contact medical' or 'airport contract' methods stay out.
+- Agencies are named only for what a dated source said; never as proven unless a court or the government said so. The guides never teach forging or a fake "contact medical" or "airport contract".
 - YouTube has almost nothing on: the wait in the middle of a deal, brokers explaining themselves, money that came back, depression, second-timers. These need interviews (agency manager meeting, returnees).
 
 Spending limit raised to $18 in scripts/transcribe.py: Abrar, 17 Dec 2026: "You can use more than $3".

@@ -18,6 +18,21 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · What people who went say: Cyprus, Malta, Mauritius, Fiji, Seychelles, Russia, Belarus, Kyrgyzstan, Mongolia, Spain, France, Australia · agent for Abrar
+
+- **Why:** the last of the three waves of the YouTube study. Every destination we know of is now covered.
+- **Done:** in Other destinations, new parts on Malta, Seychelles, Russia, Belarus and Mongolia; Cyprus, Mauritius, Fiji, Spain, France and Australia joined with their old text. Kyrgyzstan's guide has "What people who went say".
+- **Dates and warnings now near the top:**
+  - Russia: our view is not to go while the war lasts, and what it rests on. Four ways men end up in the army, what never to sign, what a man who has signed and his family can do.
+  - France: the road to papers through shortage jobs ends on 31 December 2026, but papers through work go on in 2027; a weak file is a risk. Appeals after a refused asylum claim are ten and seven days for claims since 12 June 2026.
+  - Malta: higher permit fees planned from 1 January 2027, not confirmed as law. Fiji: the easier hiring rules end on 31 December 2026, the employers' federation says.
+  - Cyprus: no work in a student's first semester since 6 March 2026. Seychelles: the 2019 agreement goes through BOESL and BMET; not confirmed after 2023.
+- **Transcripts:** all whole again, and in the repository, as Abrar asked. Phone numbers of private people are still masked, and viewers' comments are kept only where a fact or a question uses them.
+- **References:** all 2,247 facts from videos have the exact words and a link; nearly all open at the second. About 55 don't, because they are comments or older files without times.
+- **Where:** `global/other-destinations/`, `countries/kyrgyzstan/`, `global/illegal-routes/`, `global/dalal-scams/`, `global/faq/`, `global/jobs/`, `global/services/`, `passes/2026-12-17-jobs-study/`.
+- **Checked by:** one fresh checker per group, against the saved sources, transcripts, laws and official pages. Every problem is fixed, or the reason is in `findings.md`. Nobody who has been through it has read any of it yet. No phone number was rung.
+- **Open:** France's new instructions (expected by the end of the year); the seven men in Russia (about 20 December); the men coming home from Mongolia (about 26 December); whether Malta's fees became law.
+
 ## 2026-12-17 · What people who went say: Romania, Bulgaria and the Balkans · agent for Abrar
 
 - **Why:** third wave of the YouTube study. Romania goes first: 31 December 2026 is the last day for people whose work papers ended.

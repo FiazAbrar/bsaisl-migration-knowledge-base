@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+	<!-- ==============================================
+        Basic Page Needs
+        =============================================== -->
+	<meta charset="utf-8">
+	<meta http-equiv="x-ua-compatible" content="ie=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+		integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+	<!--[if IE]><meta http-equiv="x-ua-compatible" content="IE=9" /><![endif]-->
+
+	<title>Skills Pass</title>
+
+	<meta name="description" content="The Skills Pass ensures third-country nationals meet Malta’s employment standards through pre-departure courses, skills assessments and recognised certification.">
+	<meta name="subject" content="The Skills Pass ensures third-country nationals meet Malta’s employment standards through pre-departure courses, skills assessments and recognised certification.">
+
+	<!-- ==============================================
+        Favicons
+        =============================================== -->
+	<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+	<!-- <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="assets/images/apple-touch-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="assets/images/apple-touch-icon-114x114.png"> -->
+
+	<!-- ==============================================
+        Vendor Stylesheet
+        =============================================== -->
+	<link rel="stylesheet" href="assets/css/default.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+	<link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/css/vendor/slider.min.css">
+	<link rel="stylesheet" href="assets/css/main.css">
+	<link rel="stylesheet" href="assets/css/vendor/icons.min.css">
+	<link rel="stylesheet" href="assets/css/vendor/icons-fa.min.css">
+	<link rel="stylesheet" href="assets/css/vendor/animation.min.css">
+	<link rel="stylesheet" href="assets/css/vendor/gallery.min.css">
+	<link rel="stylesheet" href="assets/css/vendor/cookie-notice.min.css">
+
+	<!-- ==============================================
+        Custom Stylesheet
+        =============================================== -->
+
+	<!-- ==============================================
+        Theme Color
+        =============================================== -->
+	<meta name="theme-color" content="#21333e">
+
+	<!-- ==============================================
+        Theme Settings
+        =============================================== -->
+	<style>
+		:root {
+			--section-1-bg-color: #ffffff;
+			--section-2-bg-color: #111117;
+			--section-3-bg-color: #111117;
+			--section-4-bg-color: #ffffff;
+			--section-5-bg-color: #E1EFFA;
+
+			--footer-bg-color: #111117;
+
+			--primary-color: #88B2D2;
+			--primary-color-rgb: 136, 178, 210;
+		}
+
+		.navbar.sub {
+			background-color: #111117cf;
+		}
+
+		.banner-coloured-title {
+			background-color: #111117cf;
+			padding: 25px;
+			display: inline-block;
+			max-width: 100%;
+			text-align: left;
+			margin-top: 20px;
+		}
+
+		@media (max-width: 1400px) and (min-width: 1200px) {
+			.banner-coloured-title.title {
+				font-size: 2rem;
+			}
+
+			.banner-coloured-title.description {
+				font-size: 1rem;
+			}
+
+			.banner-sub-text {
+				font-size: 0.9rem;
+			}
+		}
+
+		@media (max-width: 1400px) {
+			.banner-coloured-title {
+				padding: 20px;
+			}
+
+			.banner-coloured-title.title {
+				font-size: 2.2rem;
+				line-height: 1.3;
+			}
+
+			.banner-coloured-title.description.bigger {
+				font-size: 1.1rem;
+			}
+		}
+
+		@media (max-width: 768px) {
+			.banner-coloured-title {
+				padding: 15px 20px;
+			}
+
+			.banner-coloured-title.title {
+				font-size: 1.8rem;
+			}
+
+			.banner-coloured-title.description {
+				font-size: 0.95rem;
+			}
+		}
+
+		@media (max-width: 576px) {
+			.banner-coloured-title {
+				padding: 12px 15px;
+				font-size: 0.9em;
+			}
+
+			.banner-coloured-title.title {
+				font-size: 1.5rem;
+			}
+
+			.banner-coloured-title.description {
+				font-size: 0.85rem;
+			}
+		}
+
+		.banner-sub-text {
+			display: block;
+			margin-top: 10px;
+		}
+
+		@media (max-width: 768px) {
+			.banner-sub-text {
+				font-size: 0.85em;
+			}
+		}
+
+		@media (max-width: 576px) {
+			.banner-sub-text {
+				font-size: 0.8em;
+			}
+		}
+
+		/* Popup Styling */
+		.popup-overlay {
+			position: fixed;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			background: rgba(0, 0, 0, 0.7);
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			z-index: 10000;
+		}
+
+		.popup-box {
+			background: white;
+			padding: 30px;
+			border-radius: 8px;
+			max-width: 500px;
+			width: 90%;
+			text-align: center;
+			position: relative;
+			box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+			font-family: sans-serif;
+		}
+
+		.close-btn {
+			position: absolute;
+			top: 10px;
+			right: 15px;
+			background: none;
+			border: none;
+			font-size: 24px;
+			cursor: pointer;
+			color: #333;
+		}
+
+		.ok-btn {
+			background-color: #0056b3;
+			color: white;
+			border: none;
+			padding: 10px 25px;
+			border-radius: 5px;
+			cursor: pointer;
+			font-weight: bold;
+			margin-top: 15px;
+		}
+
+		.ok-btn:hover {
+			background-color: #004494;
+		}
+
+		.red-btn-colour-chng{
+			background-color: #F16A6C;
+			color: black;
+		}
+
+		.red-btn-colour-chng:hover{
+			background-color: var(--primary-color);
+		}
+
+		.span-colour-change{
+			color: #111117 !important;
+		}
+
+	</style>
+
+</head>
+
+<body class="home">
+	<!-- Header -->
+	<header id="header">
+		<!-- Top Navbar -->
+		<nav class="navbar navbar-expand top">
+			<div class="container header">
+
+				<!-- Navbar Items [left] -->
+				<ul class="navbar-nav">
+					<li class="nav-item d-flex align-items-center" style="color: var(--secondary-p-color);">
+						<i class="fas fa-clock mr-2 flex-shrink-0"></i>
+						<span>Open Hours: Mon - Fri - 7:00 - 16:30 (CET)</span>
+					</li>
+				</ul>
+
+				<!-- Nav holder -->
+				<div class="ml-auto"></div>
+
+				<!-- Navbar Items [right] -->
+				<ul class="navbar-nav">
+          <li class="nav-item">
+            <a href="https://wa.me/35679793434" class="nav-link">
+              <i class="fa-brands fa-whatsapp"></i>&nbsp; +356 7979 3434
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="tel:+356 2379 3300" class="nav-link">
+              <i class="fas fa-phone-alt mr-2"></i>+356 2379 3300
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="/cdn-cgi/l/email-protection#7959090b1c1d1c09180b0d0c0b1c390a121015150a09180a0a57160b1e57140d" class="nav-link">
+              <i class="fas fa-envelope mr-2"></i><span class="__cf_email__" data-cfemail="136361767776637261676661765360787a7f7f60637260603d7c61743d7e67">[email&#160;protected]</span>
+            </a>
+          </li>
+        </ul>
+
+				<!-- Navbar Icons -->
+				<!-- <ul class="navbar-nav icons">
+					<li class="nav-item social">
+						<a href="#" class="nav-link"><i class="fab fa-facebook-f"></i></a>
+					</li>
+				</ul> -->
+
+				<!-- Navbar Toggle -->
+				<ul class="navbar-nav toggle">
+					<li class="nav-item">
+						<a href="#" class="nav-link" data-toggle="modal" data-target="#menu">
+							<i class="icon-menu m-0"></i>
+						</a>
+					</li>
+				</ul>
+
+			</div>
+		</nav>
+
+		<!-- Navbar -->
+		<nav class="navbar navbar-expand navbar-fixed sub">
+			<div class="container header">
+
+				<!-- Navbar Brand-->
+				<a class="navbar-brand" href="/">
+					<img src="assets/images/Logo_White_RGB.png" alt="SkilssPass">
+				</a>
+
+				<!-- Nav holder -->
+				<div class="ml-auto"></div>
+
+				<!-- Navbar Items -->
+				<ul class="navbar-nav items">
+					<li class="nav-item dropdown">
+						<a href="index.html" class="nav-link">Home</a>
+					</li>
+					<li class="nav-item dropdown">
+						<a href="#" class="nav-link">Skills Pass <i class="icon-arrow-down"></i></a>
+						<ul class="dropdown-menu">
+							<li class="nav-item">
+								<a class="nav-link" href="how-to-register.html">How to Register</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="how-to-register-an-establishment.html">How to Register an Establishment</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="obtaining-the-skills-pass.html">Obtaining the Skills Pass</a>
+							</li>
+							<li class="nav-item"><a href="blockcert-certificates.html" class="nav-link">Blockcert Certificates</a>
+							</li>
+						</ul>
+					</li>
+					<li class="nav-item"><a href="https://skillspass.zendesk.com/hc/en-us" class="nav-link" target="_blank">Help Centre</a></li>
+					<li class="nav-item ml-3">
+						<a href="https://app.skillspass.org.mt/"
+							class="smooth-anchor btn ml-lg-auto red-btn-colour-chng">Login/Register</a>
+					</li>
+				</ul>
+
+
+				<!-- Navbar Toggle -->
+				<ul class="navbar-nav toggle">
+					<li class="nav-item">
+						<a href="#" class="nav-link" data-toggle="modal" data-target="#menu" aria-label="Open Menu" aria-expanded="false">
+							<i class="icon-menu m-0"></i>
+						</a>
+					</li>
+				</ul>
+			</div>
+		</nav>
+
+	</header>
+
+	<!-- Hero -->
+	<section id="slider" class="hero p-0 odd">
+		<div class="swiper-container no-slider animation slider-h-100 slider-h-auto">
+			<div class="swiper-wrapper">
+
+				<!-- Item 1 -->
+				<div class="swiper-slide slide-center">
+
+					<!-- Media -->
+					<img src="assets/images/home-page-banner.png" alt="Image of Valletta Balconies" class="full-image" data-mask="0">
+
+					<div class="slide-content row">
+						<div class="col-12 d-flex justify-content-start inner">
+							<div class="left text-left">
+
+								<!-- Content -->
+								<h1 data-aos="zoom-in" class="title effect-static-text banner-coloured-title">
+									Welcome To <span class="featured"><span>Skills Pass</span></span>
+								</h1>
+								<p data-aos="zoom-in" class="description bigger banner-coloured-title" style="color: #ffffff;"><b>Your
+										path to employment in Malta starts now.</b><br>
+									<span class="banner-sub-text" style="color: #ffffff;">This platform provides the essential
+										Pre-Departure Course and Skills
+										Pass information required to confidently obtain your work permit.</span>
+								</p>
+
+								<!-- Action -->
+								<!-- <div data-aos="fade-up" class="buttons">
+									<div class="d-sm-inline-flex">
+										<a href="#contact"
+											class="smooth-anchor mt-4 btn index-button">GET IN TOUCH</a>
+										<a href="#about" class="smooth-anchor ml-sm-4 mt-4 btn outline-button">READ MORE</a>
+									</div>
+								</div> -->
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+	<!-- About -->
+	<section id="about" class="section-1 highlights team image-right">
+		<div class="container">
+			<div class="row">
+				<div class="col-12 col-lg-8 align-self-top text">
+					<div class="row intro m-0">
+						<div class="col-12 p-0">
+							<h2><span class="featured span-colour-change"><span>Pre-Departure Course</span></span> & Skills Pass</h2>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-12 p-0 pr-md-5">
+							<p>Welcome to the Pre-Departure Course and Skills Pass Hospitality and Tourism information website. This
+								website provides the necessary information to all non-EU/EEA/EFTA nationals intending to apply to work
+								in Malta.</p>
+							<p>As per the new labour migration policy <b>any non-EU/EEA/EFTA national must first complete the
+									mandatory Pre-Departure Course prior to applying for the single work permit with Identita</b>.</p>
+							<p>More information on this can be found on the <a href="https://identita.gov.mt">Identità</a>
+								website.</p>
+							<p>The Pre-Departure Course is the first step for everyone.</p>
+							<p>For claimed sectors, the Skills Pass is also a requirement.</p>
+						</div>
+					</div>
+				</div>
+				<div data-aos="zoom-in" class="col-12 col-lg-4 align-self-end">
+					<div class="quote mt-5 mt-lg-0">
+						<div class="quote-content">
+							<h3>What are the claimed sectors?</h3>
+							<p>Claimed sectors are those sectors covered by legislation or policy which they must carry out mandatory
+								training and/or assessment to obtaining the single work permit stating that a candidate is employed
+								within the particular sector. </p>
+							<p><b>Currently, the only claimed sector in Malta is the Tourism and Hospitality Sector.</b></p>
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Skillspass Buttons -->
+	<section id="features" class="section-2 odd features offers equal-height-cards">
+		<div class="container">
+			<div class="row intro">
+				<div class="col-12 col-md-9 align-self-center text-center text-md-left">
+					<span class="pre-title m-auto ml-md-0" style="color: var(--secondary-color-2);">Essential Links</span>
+					<h2>Main <span class="featured-on-dark-bg"><span>Services</span></span></h2>
+					<p>To ensure seamless access to essential next steps, two resources are made available
+						immediately below. One is dedicated to providing you with comprehensive Pre-Departure
+						Course information, while the other connects you directly to the functionality of the
+						Skills Pass website.</p>
+				</div>
+			</div>
+			<div class="row justify-content-center items">
+				<div class="col-12 col-md-6 col-lg-4 item">
+					<a href="obtaining-the-skills-pass.html" class="a-href-link-on-dark-bg">
+						<div class="card">
+							<svg class="icon featured" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+								width="65" zoomAndPan="magnify" viewBox="0 0 48.75 48.75" height="65"
+								preserveAspectRatio="xMidYMid meet" version="1.0">
+								<defs>
+									<clipPath id="a650c41745">
+										<path d="M 19 18 L 35.628906 18 L 35.628906 29 L 19 29 Z M 19 18 " clip-rule="nonzero" />
+									</clipPath>
+									<clipPath id="1d0dca9a64">
+										<path d="M 12 20 L 23 20 L 23 30.921875 L 12 30.921875 Z M 12 20 " clip-rule="nonzero" />
+									</clipPath>
+									<clipPath id="fc00b756e3">
+										<path d="M 18 20 L 28 20 L 28 30.921875 L 18 30.921875 Z M 18 20 " clip-rule="nonzero" />
+									</clipPath>
+								</defs>
+								<g clip-path="url(#a650c41745)">
+									<path class="svg-icon-path-pre-dep-secondary" fill="#ef464a"
+										d="M 22.757812 18.332031 L 35.355469 18.332031 L 31.761719 28.175781 L 19.160156 28.175781 Z M 22.757812 18.332031 "
+										fill-opacity="1" fill-rule="evenodd" />
+								</g>
+								<g clip-path="url(#1d0dca9a64)">
+									<path class="svg-icon-path-pre-dep-primary" fill="#88b2d2"
+										d="M 16.328125 20.621094 L 22.210938 20.621094 L 18.609375 30.464844 L 12.734375 30.464844 Z M 16.328125 20.621094 "
+										fill-opacity="1" fill-rule="evenodd" />
+								</g>
+								<g clip-path="url(#fc00b756e3)">
+									<path class="svg-icon-path-pre-dep-middle" fill="#ffffff"
+										d="M 21.917969 20.621094 L 27.796875 20.621094 L 24.203125 30.464844 L 18.320312 30.464844 Z M 21.917969 20.621094 "
+										fill-opacity="1" fill-rule="evenodd" />
+								</g>
+							</svg>
+							<h3 class="h4-in-card">Pre-Departure Course</h3>
+							<p>Click here to view more information.</p>
+							<i class="btn-icon fas fas fa-arrow-right"></i>
+						</div>
+					</a>
+				</div>
+				<!-- <div class="col-12 col-md-6 col-lg-4 item">
+					<a href="obtaining-the-skills-pass.html" class="a-href-link-on-dark-bg">
+						<div class="card">
+							<i class="icon featured fa-solid fa-plane-departure"></i>
+							<h4 class="h4-in-card">Pre-Departure Course</h4>
+							<p>Click here to view more information.</p>
+							<i class="btn-icon fas fas fa-arrow-right"></i>
+						</div>
+					</a>
+				</div> -->
+				<div class="col-12 col-md-6 col-lg-4 item">
+					<a href="https://tourism.skillspass.org.mt/" class="a-href-link-on-dark-bg">
+						<div class="card">
+							<svg class="icon featured" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+								width="65" zoomAndPan="magnify" viewBox="0 0 48.75 48.75" height="65"
+								preserveAspectRatio="xMidYMid meet" version="1.0">
+								<defs>
+									<clipPath id="dcdeca4c1b">
+										<path
+											d="M 11.753906 13.09375 L 35.628906 13.09375 L 35.628906 36.972656 L 11.753906 36.972656 Z M 11.753906 13.09375 "
+											clip-rule="nonzero" />
+									</clipPath>
+								</defs>
+								<g clip-path="url(#dcdeca4c1b)">
+									<path class="svg-icon-path" fill="#88b2d2"
+										d="M 24.5625 13.1875 C 24.960938 13.253906 26.191406 14.382812 34.324219 22.511719 L 34.382812 23.511719 C 34.429688 24.332031 34.367188 24.621094 34.03125 25.121094 C 33.804688 25.457031 33.308594 25.882812 32.925781 26.0625 C 32.25 26.386719 32.136719 26.390625 28.703125 26.109375 C 26.761719 25.949219 25.050781 25.878906 24.902344 25.949219 C 24.757812 26.019531 24.59375 26.195312 24.546875 26.339844 C 24.496094 26.484375 24.589844 28.171875 24.753906 30.089844 C 25.039062 33.476562 25.039062 33.59375 24.71875 34.269531 C 24.535156 34.652344 24.113281 35.144531 23.777344 35.363281 C 23.347656 35.644531 22.910156 35.761719 22.296875 35.761719 C 21.609375 35.761719 21.277344 35.65625 20.726562 35.253906 C 20.34375 34.972656 18.25 32.949219 16.074219 30.757812 C 13.835938 28.507812 12.035156 26.550781 11.925781 26.253906 C 11.820312 25.964844 11.785156 25.496094 11.847656 25.207031 C 11.929688 24.832031 13.472656 23.132812 17.398438 19.109375 C 21.210938 15.199219 23.015625 13.464844 23.4375 13.3125 C 23.769531 13.191406 24.273438 13.136719 24.5625 13.1875 Z M 13.800781 25.644531 C 13.824219 25.789062 15.667969 27.730469 17.894531 29.957031 C 20.777344 32.839844 22.0625 34.011719 22.339844 34.011719 C 22.554688 34.011719 22.851562 33.832031 22.996094 33.617188 C 23.140625 33.402344 23.253906 33.148438 23.25 33.050781 C 23.25 32.957031 21.839844 31.464844 20.117188 29.738281 L 16.992188 26.601562 L 16.984375 24.859375 L 23.527344 18.324219 L 25.257812 18.335938 L 31.636719 24.683594 C 32.382812 24.265625 32.601562 23.96875 32.636719 23.722656 C 32.679688 23.363281 32.007812 22.613281 28.625 19.238281 C 26.390625 17.011719 24.445312 15.1875 24.300781 15.1875 C 24.15625 15.1875 21.726562 17.480469 18.898438 20.285156 C 16.066406 23.09375 13.777344 25.5 13.800781 25.644531 Z M 18.925781 25.722656 C 18.910156 25.824219 19.804688 26.808594 20.917969 27.910156 L 22.941406 29.914062 C 22.710938 25.996094 22.722656 25.878906 23.113281 25.296875 C 23.335938 24.960938 23.832031 24.539062 24.214844 24.359375 C 24.832031 24.066406 25.113281 24.046875 26.699219 24.183594 C 27.679688 24.265625 28.484375 24.296875 28.488281 24.25 C 28.488281 24.203125 27.605469 23.28125 26.527344 22.207031 C 25.445312 21.132812 24.488281 20.25 24.398438 20.246094 C 24.3125 20.242188 23.050781 21.433594 21.597656 22.890625 C 20.148438 24.347656 18.945312 25.625 18.925781 25.722656 Z M 34.386719 26.859375 C 34.445312 26.859375 34.769531 27.136719 35.71875 28.101562 L 35.019531 28.695312 C 34.636719 29.023438 34.050781 29.382812 33.710938 29.496094 C 33.289062 29.640625 32.4375 29.667969 30.925781 29.582031 C 29.726562 29.515625 28.554688 29.40625 28.320312 29.339844 C 27.917969 29.222656 27.902344 29.246094 28.011719 29.828125 C 28.074219 30.164062 28.179688 31.339844 28.242188 32.441406 C 28.324219 33.816406 28.296875 34.636719 28.15625 35.054688 C 28.042969 35.390625 27.679688 35.980469 26.75 37.058594 L 25.433594 35.78125 L 25.914062 35.242188 C 26.175781 34.949219 26.441406 34.414062 26.503906 34.054688 C 26.5625 33.695312 26.519531 32.441406 26.414062 31.265625 C 26.296875 29.988281 26.28125 28.972656 26.375 28.738281 C 26.457031 28.523438 26.703125 28.1875 26.917969 27.996094 C 27.132812 27.804688 27.554688 27.648438 27.851562 27.648438 C 28.152344 27.648438 29.375 27.714844 30.574219 27.800781 C 32.390625 27.929688 32.839844 27.910156 33.277344 27.691406 C 33.566406 27.546875 33.90625 27.300781 34.035156 27.148438 C 34.167969 26.992188 34.324219 26.863281 34.386719 26.859375 Z M 34.386719 26.859375 "
+										fill-opacity="1" fill-rule="evenodd" />
+								</g>
+							</svg>
+							<h4 class="h4-in-card">Skills Pass</h4>
+							<span class="pre-title-no-hover m-auto ml-md-0">Tourism & Hospitality</span>
+							<p>Click here to view the Skills Pass website.</p>
+							<i class="btn-icon fas fas fa-arrow-right"></i>
+						</div>
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="contact" class="section-5 odd highlights image-right featured contact">
+	<!-- <section id="contact" class="section-1 highlights team image-right"> -->
+		<div class="container">
+			<div class="row">
+				<div class="col-12 col-md-6 pr-md-5 align-self-center text-center text-md-left text">
+					<div data-aos="fade-up" class="row intro">
+						<div class="col-12 p-0">
+							<span class="pre-title m-auto m-md-0">Contact</span>
+							<h2 style="color: #21333e !important"><span class="featured-on-dark-bg"
+									style="color: #88B2D2;"><span>Contact</span></span> Us</h2>
+							<p style="color: #21333e !important">Should you require any clarification or further assistance, please
+								utilise the contact channels provided below.</p>
+						</div>
+					</div>
+					<div class="col-12 col-md-12">
+						<div class="contacts contact-info-alignment">
+							<ul class="navbar-nav">
+								<li class="nav-item">
+									<a href="tel:+356 2379 3300" class="nav-link">
+										<i class="fas fa-phone-alt mr-2"></i>
+										<span class="contact-info">+356 2379 3300</span>
+									</a>
+								</li>
+								<li class="nav-item">
+									<a href="/cdn-cgi/l/email-protection#a1d1d3c4c5c4d1c0d3d5d4d3c4e1d2cac8cdcdd2d1c0d2d28fced3c68fccd5" class="nav-link" style="word-break: break-all;">
+										<i class="fas fa-envelope mr-2"></i>
+										<span class="contact-info"><span class="__cf_email__" data-cfemail="a3d3d1c6c7c6d3c2d1d7d6d1c6e3d0c8cacfcfd0d3c2d0d08dccd1c48dced7">[email&#160;protected]</span></span>
+									</a>
+								</li>
+								<li class="nav-item">
+									<a href="https://maps.app.goo.gl/T942o6RMG54rp34B9" class="nav-link">
+										<i class="fas fa-map-marker-alt mr-2"></i>
+										<span class="contact-info">Aviation Park, Aviation Avenue, Luqa, LQA 9023, Malta</span>
+									</a>
+								</li>
+								<li class="nav-item">
+									<a href="https://maps.app.goo.gl/QT1P8Qjij5BvPWkNA" class="mt-2 btn red-btn-colour-chng:hover"
+										data-toggle="modal" data-target="#map">VIEW ON MAP</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="col-12 col-md-6 p-0 image">
+					<img src="assets/images/contact-us.jpg" class="fit-image" alt="Fit Image">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Footer -->
+	<footer>
+		<!-- Footer [content] -->
+		<section id="footer" class="odd footer offers" style="padding: 130px 0px 50px 0px;">
+			<div class="container">
+				<div class="row">
+					<div class="col-12 col-lg-3 footer-left">
+
+						<!-- Navbar Brand-->
+						<a class="navbar-brand" href="/">
+							<img src="assets/images/Logo_White_RGB.png" alt="SkillsPass">
+						</a>
+						<br>
+            <br>
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a href="https://wa.me/35679793434">
+                  <i class="fa-brands fa-whatsapp fa-lg"></i>&nbsp; +356 7979 3434
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="tel:+356 2379 3300" class="nav-link">
+                  <i class="fas fa-phone-alt mr-2"></i>
+                  +356 2379 3300
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="/cdn-cgi/l/email-protection#b494c4c6d1d0d1c4d5c6c0c1c6d1f4c7dfddd8d8c7c4d5c7c79adbc6d39ad9c0" class="nav-link d-flex align-items-center">
+                  <i class="fas fa-envelope mr-2 flex-shrink-0"></i>
+                  <span><span class="__cf_email__" data-cfemail="80f0f2e5e4e5f0e1f2f4f5f2e5c0f3ebe9ececf3f0e1f3f3aeeff2e7aeedf4">[email&#160;protected]</span></span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <div class="nav-link d-flex align-items-start">
+                  <i class="fas fa-location-arrow mr-2 flex-shrink-0"></i>
+                  <span>
+                    ITS, Aviation Park,<br>
+                    Aviation Avenue,<br>
+                    Luqa, LQA 9023,<br>
+                    Malta
+                  </span>
+                </div>
+              </li>
+            </ul>
+					</div>
+					<div class="col-12 col-lg-9 p-0 footer-right">
+						<div class="row items">
+							<div class="col-12 col-lg-6 item">
+								<h3 style="font-size: 24px;">Useful Links</h3>
+								<ul style="list-style-type: none; padding-left: 0;">
+									<li><i class="icon-arrow-right"></i><a href="index.html"> Home</a></li>
+									<li><i class="icon-arrow-right"></i><a href="https://skillspass.zendesk.com/hc/en-us" target="_blank"> Help Centre</a></li>
+									<li><i class="icon-arrow-right"></i><a href="accessibility-statement.html"> Accessibility Statement</a></li>
+									<li><i class="icon-arrow-right"></i><a href="privacy-policy.html"> Privacy Policy</a></li>
+								</ul>
+							</div>
+
+							<div class="col-12 col-lg-6 item">
+								<h4>Skills Pass</h4>
+								<ul style="list-style-type: none; padding-left: 0;">
+									<li><i class="icon-arrow-right"></i><a href="how-to-register.html"></i> How to Register</a></li>
+									<li><i class="icon-arrow-right"></i><a href="how-to-register-an-establishment.html"></i> How to Register an Establishment</a></li>
+									<li><i class="icon-arrow-right"></i><a href="obtaining-the-skills-pass.html"></i> Obtaining the
+											SkillsPass</a></li>
+									<li><i class="icon-arrow-right"></i><a href="blockcert-certificates.html"></i> Blockcert
+											Certificates</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Copyright -->
+		<section id="copyright" class="p-3 odd copyright">
+			<div class="container">
+				<div class="row">
+					<div class="col-12 col-md-6 p-3 text-center text-lg-left">
+						<p>© Copyright <b>Institute of Tourism Studies, Malta</b>. All Rights Reserved.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	</footer>
+
+	<!-- Modal [search] -->
+	<div id="search" class="p-0 modal fade" role="dialog" aria-labelledby="search" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-slideout" role="document">
+			<div class="modal-content full">
+				<div class="modal-header" data-dismiss="modal">
+					<i class="icon-close fas fa-arrow-right"></i>
+				</div>
+				<div class="modal-body">
+					<form class="row">
+						<div class="col-12 p-0 align-self-center">
+							<div class="row">
+								<div class="col-12 p-0">
+									<h2>What are you looking for?</h2>
+									<div class="badges">
+										<span class="badge"><a href="#">Consulting</a></span>
+										<span class="badge"><a href="#">Audit</a></span>
+										<span class="badge"><a href="#">Assurance</a></span>
+										<span class="badge"><a href="#">Advisory</a></span>
+										<span class="badge"><a href="#">Financial</a></span>
+										<span class="badge"><a href="#">Capital Markets</a></span>
+									</div>
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-12 p-0 input-group">
+									<input type="text" class="form-control" placeholder="Enter Keywords">
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-12 p-0 input-group align-self-center">
+									<button class="btn primary-button">SEARCH</button>
+								</div>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Modal [map] -->
+	<div id="map" class="p-0 modal fade" role="dialog" aria-labelledby="map" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-slideout" role="document">
+			<div class="modal-content full">
+				<div class="modal-header absolute" data-dismiss="modal">
+					<i class="icon-close fas fa-arrow-right"></i>
+				</div>
+				<div class="modal-body p-0">
+					<iframe
+						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2620.588715021092!2d14.4914212!3d35.8522636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x130e5b8259943901%3A0x7520d258c3a389d!2sSkills%20Pass%20Tourism%20%26%20Hospitality!5e1!3m2!1sen!2smt!4v1765442446181!5m2!1sen!2smt"
+						width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+						referrerpolicy="no-referrer-when-downgrade"></iframe>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Modal [responsive menu] -->
+	<div id="menu" class="p-0 modal fade" role="dialog" aria-labelledby="menu" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-slideout" role="document">
+			<div class="modal-content full">
+				<div class="modal-header" data-dismiss="modal">
+					<i class="icon-close fas fa-arrow-right"></i>
+				</div>
+				<div class="menu modal-body">
+					<div class="row w-100">
+						<div class="items p-0 col-12 text-center">
+							<!-- Append [navbar] -->
+						</div>
+						<div class="contacts p-0 col-12 text-center">
+							<!-- Append [navbar] -->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Scroll [to top] -->
+	<div id="scroll-to-top" class="scroll-to-top">
+		<a href="#header" class="smooth-anchor" aria-label="Scroll to the top">
+			<i class="fas fa-arrow-up"></i>
+		</a>
+	</div>
+
+	<!-- ==============================================
+        Google reCAPTCHA // Put your site key here
+        =============================================== -->
+	<!-- <script src="https://www.google.com/recaptcha/api.js?render=6Lf-NwEVAAAAAPo_wwOYxFW18D9_EKvwxJxeyUx7"></script> -->
+
+	<!-- ==============================================
+        Vendor Scripts
+        =============================================== -->
+	<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/vendor/jquery.min.js"></script>
+	<script src="assets/js/vendor/jquery.easing.min.js"></script>
+	<script src="assets/js/vendor/jquery.inview.min.js"></script>
+	<script src="assets/js/vendor/popper.min.js"></script>
+	<script src="assets/js/vendor/bootstrap.min.js"></script>
+	<script src="assets/js/vendor/ponyfill.min.js"></script>
+	<script src="assets/js/vendor/slider.min.js"></script>
+	<script src="assets/js/vendor/animation.min.js"></script>
+	<script src="assets/js/vendor/progress-radial.min.js"></script>
+	<script src="assets/js/vendor/bricklayer.min.js"></script>
+	<script src="assets/js/vendor/gallery.min.js"></script>
+	<script src="assets/js/vendor/shuffle.min.js"></script>
+	<script src="assets/js/vendor/cookie-notice.min.js"></script>
+	<script src="assets/js/vendor/particles.min.js"></script>
+	<script src="assets/js/main.js"></script>
+
+	<!-- Popup HTML - Place before closing body tag -->
+	<!-- <div id="popup-overlay" class="popup-overlay">
+		<div class="popup-box">
+			<button class="close-btn" onclick="closePopup()">&times;</button>
+			<p>
+				The Skills Pass offices are closed on <strong>20th January 2026</strong>.
+			</p>
+			<p>
+				Candidates may still contact us on
+				<a href="tel:+35623793300">+356 2379 3300</a> or by email at
+				<a href="mailto:info@skillspass.org.mt">info@skillspass.org.mt</a>.
+			</p>
+			<button onclick="closePopup()" class="ok-btn">OK</button>
+		</div>
+	</div> -->
+
+	<!-- Popup JavaScript -->
+	<!-- <script>
+		window.addEventListener('load', function () {
+			document.getElementById('popup-overlay').style.display = 'flex';
+		});
+
+		function closePopup() {
+			document.getElementById('popup-overlay').style.display = 'none';
+		}
+	</script> -->
+<!-- Start of skillspass Zendesk Widget script --> 
+ <script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=54ad5c92-0781-4a7c-a2d4-5c66b48a1152"> </script> 
+<!-- End of skillspass Zendesk Widget script -->
+</body>
+
+</html>

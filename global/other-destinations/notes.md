@@ -61,7 +61,7 @@ Prefix OD (OD0001 to OD0125). 26 official sources saved and registered, plus two
 
 **Covered by the official pass (both halves):** Australia, Ireland, Spain, Germany, Austria, Taiwan, New Zealand, Denmark, Bahrain (news only), Iraq (news only), South Africa, Iran, Hungary, France, Portugal, Cyprus, Egypt, Thailand, Fiji, China, Sri Lanka, Nepal, Mauritius, Bulgaria, Romania, Algeria. Not covered: Indonesia (only a navy-detention news item; no Bangladesh-side official page found).
 
-**Still open after the pass:** Cyprus (no official page names the Bangladesh mission accredited to Cyprus; the Bangladesh embassy home pages in Athens and Rome do not mention Cyprus; the Cyprus press office page on its New Delhi High Commissioner's accreditation to Bangladesh loads by JavaScript and saved empty), Portugal (official text of Law 61/2025), Mauritius (MoU), Bulgaria (VFS Dhaka), Romania (work-visa lodging points), South Africa (where Bangladeshis lodge work visas; BMET clearance), Fiji (who pays the permit fees). Within the first-half countries: New Zealand post-study work visa rules (Immigration NZ blocks automated reading), Austria's 2026 subsistence amount (no official page with the figure saved; third-party sites give 722.58 euros a month for under-24s), Germany's Opportunity Card fee (75 euros is from the 2024 guide), Irish employment permit pages, Australian High Commission Dhaka.
+**Still open after the pass:** Cyprus (settled 17 Dec 2026: Bangladesh's mission for Cyprus is in Beirut, and Athens covers Malta; before that, no official page we had found named it, and the Bangladesh embassy home pages in Athens and Rome do not mention Cyprus; the Cyprus press office page on its New Delhi High Commissioner's accreditation to Bangladesh loads by JavaScript and saved empty), Portugal (official text of Law 61/2025), Mauritius (MoU), Bulgaria (VFS Dhaka), Romania (work-visa lodging points), South Africa (where Bangladeshis lodge work visas; BMET clearance), Fiji (who pays the permit fees). Within the first-half countries: New Zealand post-study work visa rules (Immigration NZ blocks automated reading), Austria's 2026 subsistence amount (no official page with the figure saved; third-party sites give 722.58 euros a month for under-24s), Germany's Opportunity Card fee (75 euros is from the 2024 guide), Irish employment permit pages, Australian High Commission Dhaka.
 
 **Resolved conflicts**
 
@@ -97,3 +97,19 @@ Prefix OD (OD0001 to OD0125). 26 official sources saved and registered, plus two
 - https://www.boesl.gov.bd/ (no response). Should give BOESL's Fiji circular of May 2026. Suggested name: boesl-fiji-2026.
 - https://jakarta.mofa.gov.bd "Address and Phone Number" (the link points to pages/static-pages/not_found). Should give the Bangladesh Embassy Jakarta's address. Suggested name: bd-mission-jakarta.
 - Firecrawl is not authenticated in this session, so none of these were retried with it.
+
+## Cyprus and Malta, 17 December 2026
+
+- Student work in Cyprus: the decree of 6 March 2026 (126/2026) replaces the older list behind OD0166. The decree gives no hours; 20 and 38 come from the Labour Department's page.
+- Background for the sums and what was doubted: passes/2026-12-17-jobs-study/roads/cyprus-malta/findings.md and check.md.
+- Pages we could not download: moi.gov.cy pages of the migration department (404), dier.gov.mt (403; the wage page was taken from the Wayback Machine), ucy.ac.cy, kisa.org.cy, rm.coe.int, parlament.mt (403: whether Bill 15 has passed), help.unhcr.org/cyprus. The RSM budget PDF (38 MB) was saved as text only.
+- Phone numbers for the Refugee Rights Association and the Human Rights Platform in the north, and for the Honorary Consulate in Cyprus, were found only on old or unofficial pages, so they are not in the guide.
+
+## Mauritius, Fiji and Seychelles, 17 December 2026
+
+- What was doubted, and the check: passes/2026-12-17-jobs-study/roads/islands/findings.md and check.md.
+- Fiji: the Bangladesh High Commission in Canberra has its own questions and answers on Fiji (bd-mission-canberra-fiji-faq, updated 8 May 2026; some figures on it are from 2022). It tells workers not to take trouble with an employer to any office in Fiji. The guide gives its labour wing first and says Fiji's labour ministry takes complaints too. The page gives FJD 6.50 as the lowest pay; the legal minimum is FJD 5.00.
+- Fiji dropped five of the employer's papers from 1 September 2026. The end date, 31 December, comes only from the employers' federation.
+- Mauritius: the English and French texts of the official guide differ on Rs 3,000 for food and housing. English: included "except for Export Oriented Enterprises". French: included for them. The regulation wasn't found.
+- Seychelles: the 2019 agreement ran to October 2023. One more search found no word of a renewal or an end.
+- Pages we could not download: www.immigration.gov.fj (403; archived copies used), its notice of the easier rules (403; FBC News used), www.employment.gov.fj (no answer; a copy of December 2022 used), www.ics.gov.sc permit and contact pages (404), src.gov.sc tax brochure (404), digitallibrary.un.org on migrant workers in Seychelles (202, empty).

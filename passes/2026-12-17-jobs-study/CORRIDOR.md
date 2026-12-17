@@ -39,6 +39,7 @@ Final message, under 300 words: what surprised you, the conclusion you reached a
 - **A chance with no total.** "13,000 were dropped" means nothing without "of 23,000".
 - **Missing helplines and no word on danger.** If someone isn't safe: get to safety first, then who to call. Tell a death or a suicide without town, method or a single cause, and give a helpline you have checked.
 - **A story cut before its end.** Listen to what happened to them afterwards.
-- **A transcript that teaches harm** (an irregular route, faking papers, how to make an asylum claim): keep only the quoted lines in `sources/`. Put the full copy in `roads/<road>/held-back/` (with a `.gitignore` there) and not in `transcripts/`.
+- **Keep every transcript whole** and in the repository (Abrar, 17 Dec 2026: "Everything should go to the public repository"). There is no held-back folder any more. What a guide tells people is a separate matter: it warns, and it never teaches an irregular route or how to fake a paper.
+- **Take no detail out of a guide.** Update a fact when you found a better or newer one, and say since when. What is still true stays.
 - The transcript's clock can run slow in long videos. Check a time against YouTube's captions before you log it.
 - If the country has no guide of its own, facts go in `global/other-destinations/`, and your draft must fit its headings there. Several people may log facts in that folder at once: use the prefix you are given.

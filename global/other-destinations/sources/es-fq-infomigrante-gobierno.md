@@ -1,0 +1,103 @@
+[Otras noticias](https://infomigrante.es/category/otras-noticias/)
+
+# Feijóo promete «ordenar la inmigración» y cita costas y aeropuertos
+
+Feijóo sitúa «ordenar la inmigración» como quinto compromiso de su Gobierno y menciona las costas y los aeropuertos.
+
+![](https://secure.gravatar.com/avatar/6e547638e6243409d5e2b3a043edaf1770126c967aa1f8c0887834bb75a0fb50?s=36&d=mm&r=g)
+
+**Redacción Infomigrante** 1 de diciembre de 2026 — 16:26
+
+[TABLE]
+
+![Alberto Núñez Feijóo hablando ante dos micrófonos en un acto del Partido Popular](https://infomigrante.es/wp-content/uploads/2026/12/feijoo-ordenar-inmigracion-acto-pp-1024x780.jpg "Feijóo en un acto del PP | Infomigrante")
+
+Alberto Núñez Feijóo durante el 13 Congreso del PP de Cantabria, en octubre de 2022. Imagen de archivo. Fotografía: Partido Popular de Cantabria / Wikimedia Commons. Licencia CC BY 2.0
+
+**Alberto Núñez Feijóo ha situado «ordenar la inmigración» como el quinto de los once compromisos de su futuro Gobierno,** en su intervención de este martes, 1 de diciembre de 2026, ante la Junta Directiva Nacional del PP, dos días después de ganar las elecciones generales. Al detallar esa prioridad mencionó Formentera, Murcia, Andalucía, la Comunitat Valenciana y El Hierro, además de «el resto de la costa de nuestro país» y «los aeropuertos».
+
+Feijóo dijo: «Yo me acuerdo muy bien de lo que ha pasado en Formentera», antes de citar Murcia, Andalucía y El Hierro. No concretó qué medidas aplicaría en las costas ni en los aeropuertos, según los medios consultados. Infobae recuerda que El Hierro está marcando récords de llegadas en patera y vive una crisis humanitaria en sus sistemas de acogida.
+
+Los once compromisos forman lo que llamó su «contrato con España», que, según dijo, «va a entrar en vigor en las próximas semanas».
+
+## Los once compromisos de Feijóo
+
+Estos son los compromisos que enumeró el líder del PP, en este orden:
+
+- Defender la soberanía nacional y la integridad territorial.
+- Recuperar la calidad de la democracia y la separación de poderes.
+- Un Estado «más limpio y más ligero».
+- Responder al «principal problema de los españoles, la vivienda».
+- **Ordenar la inmigración.**
+- Garantizar las pensiones actuales y futuras.
+- Fortalecer los servicios públicos, incluidos la sanidad, la educación y el tren.
+- Reforzar la seguridad de las calles.
+- Aliviar la carga fiscal.
+- Subir el salario medio.
+- Recuperar la imagen internacional de España.
+
+«Es mi guía de trabajo», afirmó Feijóo, y añadió: «A eso se dedicará mi Gobierno». También prometió «gobernar para todos», y no solo para quienes le han votado.
+
+***[Le puede interesar: Alberto Nuñez Feijóo ganador de la jornada electoral: tendrá que hacer Gobierno con Vox](https://infomigrante.es/2026/11/29/feijoo-gana-elecciones-espana-2026-inmigracion-vox/)***
+
+## Qué dice el texto escrito del «contrato con España» sobre inmigración
+
+El texto del contrato, es más concreto que el discurso. En el apartado de inmigración recoge, entre otros, estos compromisos:
+
+- Reducir la inmigración irregular, que califica de «irrenunciable», junto con la integración y la contribución de quien quiera quedarse.
+- «Quien venga a prosperar y contribuir, será bienvenido y contará con vías legales. Quien venga a delinquir, deberá marcharse».
+- Endurecer los criterios de acceso a la nacionalidad: «el pasaporte español es un privilegio».
+- Establecer por ley la prohibición de las regularizaciones colectivas: «nunca más la entrada o la permanencia ilegal en España servirá para conseguir la residencia».
+
+En el primer compromiso, el contrato también habla de reforzar las fronteras «con medios humanos, materiales y tecnológicos» y con los instrumentos europeos disponibles. Sobre el punto de inmigración, el texto afirma que España «tiene derecho a elegir quién entra, cómo y para qué» y que «será un país abierto y solidario», aunque esa solidaridad «debe ser correspondida».
+
+## Qué dijo sobre Vox y la negociación
+
+La víspera, Santiago Abascal había marcado sus «líneas rojas»: «prioridad nacional, desregulación de la economía, remigración y rebajas fiscales», sin concretar qué significa cada una, Feijóo respondió que el PP aportará «el 72 % de los diputados del cambio porque nueve millones de españoles nos han dado su confianza», en referencia a la «proporcionalidad» que reclama en la negociación.
+
+PP y Vox suman 186 diputados, con los dos de UPN-PP, frente a los 176 de la mayoría absoluta.\
+La sesión de investidura se prevé para enero, aunque no hay fecha oficial. Feijóo también pidió «lealtad» al Gobierno en funciones en el traspaso de poderes. En la nota sobre las [declaraciones de Borja Sémper sobre la «remigración masiva»](https://infomigrante.es/2026/12/01/pp-borja-semper-remigracion-masiva-vox/) recogimos la postura del PP ante esa exigencia de Vox.
+
+## Qué no aclaró Feijóo
+
+En el discurso no se pronunció sobre qué pasará con los expedientes pendientes de la regularización extraordinaria ni con los arraigos, y tampoco aclaró qué medidas concretas aplicará en las costas ni en los aeropuertos. Un cambio de Gobierno no modifica por sí solo la normativa vigente: cualquier reforma requiere los cauces legales, y el PP necesita aún los apoyos para formar Gobierno.
+
+Sobre los aeropuertos, Infomigrante publicó datos de la Policía: [8.081 denegaciones de entrada en aeropuertos hasta septiembre de 2026](https://infomigrante.es/2026/12/01/denegaciones-entrada-aeropuertos-espana-2026/). Ya explicamos [si un nuevo Gobierno puede eliminar los arraigos sin pasar por el Congreso](https://infomigrante.es/2026/11/30/nuevo-gobierno-eliminar-arraigos-sin-congreso/) y qué recoge el [programa del PP en extranjería](https://infomigrante.es/2026/11/10/programa-pp-extranjeria-arraigo-nacionalidad-retorno/). Infomigrante seguirá informando de las medidas migratorias que se incorporen al acuerdo entre PP y Vox.
+
+### *Otras noticias*
+
+![author avatar](https://secure.gravatar.com/avatar/6e547638e6243409d5e2b3a043edaf1770126c967aa1f8c0887834bb75a0fb50?s=300&d=mm&r=g)
+
+Redacción Infomigrante
+
+La Redacción de Infomigrante.es elabora y publica información de actualidad sobre migración y extranjería en España y Europa, con especial atención a la regularización, el asilo, la nacionalidad, el empleo y los derechos de las personas migrantes. Nuestro trabajo periodístico se basa en el seguimiento de fuentes oficiales, el análisis de normativa y resoluciones judiciales, la consulta de documentos públicos y el contraste de la información. Publicamos noticias, reportajes y contenidos explicativos para contribuir a una información rigurosa, accesible y de interés público.
+
+[See Full Bio](https://infomigrante.es/author/admin/) [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNyIgdmlld2JveD0iMCAwIDE2IDE3IiBmaWxsPSJub25lIj4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik01LjUyOTc4IDUuNDRMOC41ODMxMiA4LjVMNS41Mjk3OSAxMS41Nkw2LjQ2OTc5IDEyLjVMMTAuNDY5OCA4LjVMNi40Njk3OCA0LjVMNS41Mjk3OCA1LjQ0WiIgLz4KICAgICAgICAgICAgICAgICAgICAgICAgPC9zdmc+)](https://infomigrante.es/author/admin/)
+
+[![social network icon](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzM0M18xMDE2KSI+CjxwYXRoIGQ9Ik03Ljk5OTk5IDBDMTIuNDE4MyAwIDE2IDMuNTgxNzMgMTYgNy45OTk5OUMxNiAxMi4wOTAyIDEyLjkzMDMgMTUuNDYzIDguOTY5MjEgMTUuOTQxNFYxMC40NDQ3TDExLjEzMzQgMTAuNDQ0N0wxMS41ODIzIDhIOC45NjkyMVY3LjEzNTM5QzguOTY5MjEgNi40ODk0NSA5LjA5NTkxIDYuMDQyMjYgOS4zODY1NyA1Ljc1NjU2QzkuNjc3MjYgNS40NzA4NCAxMC4xMzE5IDUuMzQ2NjIgMTAuNzg3OCA1LjM0NjYyQzEwLjk1MzggNS4zNDY2MiAxMS4xMDY2IDUuMzQ4MjcgMTEuMjQyMiA1LjM1MTU3QzExLjQzOTQgNS4zNTYzOCAxMS42MDAxIDUuMzY0NjcgMTEuNzEyIDUuMzc2NDRWMy4xNjAzMkMxMS42NjczIDMuMTQ3ODkgMTEuNjE0NSAzLjEzNTQ3IDExLjU1NTQgMy4xMjMyNEMxMS40MjE0IDMuMDk1NTQgMTEuMjU0OCAzLjA2ODgzIDExLjA3NTcgMy4wNDUzN0MxMC43MDE2IDIuOTk2MzYgMTAuMjcyOSAyLjk2MTU0IDkuOTcyOTIgMi45NjE1NEM4Ljc2MTYgMi45NjE1NCA3Ljg0NjE0IDMuMjIwNjggNy4yMDcxMyAzLjc1NzQ2QzYuNDM1OTIgNC40MDUyNyA2LjA2NzM5IDUuNDU3NDggNi4wNjczOSA2Ljk0NjU5VjcuOTk5OTlINC40MTc3MlYxMC40NDQ3SDYuMDY3MzlWMTUuNzY0NEMyLjU4Mjg4IDE0Ljg5OTkgMCAxMS43NTE4IDAgNy45OTk5OUMwIDMuNTgxNzMgMy41ODE3MyAwIDcuOTk5OTkgMFoiIGZpbGw9IiM0MzQ5NjAiLz4KPC9nPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMF8zNDNfMTAxNiI+CjxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0id2hpdGUiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K)](https://www.facebook.com/infomigrante.es/) [![social network icon](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyLjI2MzUgNC42ODE0MUMxMS43MzM3IDQuNjgyNDUgMTEuMzAyOSA0LjI1MzQ3IDExLjMwMTggMy43MjM2NUMxMS4zMDA4IDMuMTkzODQgMTEuNzI5OCAyLjc2MzA1IDEyLjI1OTggMi43NjIwMUMxMi43ODk5IDIuNzYwOTcgMTMuMjIwNyAzLjE5MDIxIDEzLjIyMTcgMy43MjAwMkMxMy4yMjI1IDQuMjQ5ODQgMTIuNzkzNSA0LjY4MDM4IDEyLjI2MzUgNC42ODE0MVoiIGZpbGw9IiM0MzQ5NjAiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik04LjAwNzY1IDEyLjEwNzNDNS43MzkzOSAxMi4xMTE3IDMuODk2NzMgMTAuMjc2NiAzLjg5MjM0IDguMDA3NzdDMy44ODc5MiA1LjczOTQ4IDUuNzIzNTcgMy44OTY1NCA3Ljk5MTg0IDMuODkyMTNDMTAuMjYwNiAzLjg4NzczIDEyLjEwMzUgNS43MjM5MyAxMi4xMDc5IDcuOTkxOTdDMTIuMTEyMyAxMC4yNjA4IDEwLjI3NjIgMTIuMTAyOSA4LjAwNzY1IDEyLjEwNzNaTTcuOTk0NjkgNS4zMzM1N0M2LjUyMjQ0IDUuMzM2MTYgNS4zMzA2MyA2LjUzMjM5IDUuMzMzMjIgOC4wMDQ5MkM1LjMzNjA3IDkuNDc3NzIgNi41MzI1NSAxMC42NjkzIDguMDA0OCAxMC42NjY0QzkuNDc3NTggMTAuNjYzNiAxMC42Njk0IDkuNDY3NjEgMTAuNjY2NSA3Ljk5NDgxQzEwLjY2MzcgNi41MjIwMiA5LjQ2NzIyIDUuMzMwNzIgNy45OTQ2OSA1LjMzMzU3WiIgZmlsbD0iIzQzNDk2MCIvPgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTIuNzQ2MTQgMC40MzA5ODZDMy4yNTQxNyAwLjIzMTkxNyAzLjgzNTU2IDAuMDk1NTc0OCA0LjY4Njc3IDAuMDU1Mzk4OEM1LjU0MDA3IDAuMDE0NDQ4NCA1LjgxMjQ4IDAuMDA1MTE0MDEgNy45ODQ1OCAwLjAwMDk2ODQxNEMxMC4xNTcyIC0wLjAwMzE3NzE5IDEwLjQyOTYgMC4wMDUxMTI0MSAxMS4yODI5IDAuMDQyOTU1NkMxMi4xMzQ0IDAuMDc5NzYyIDEyLjcxNiAwLjIxNDAzMiAxMy4yMjUxIDAuNDExMDI5QzEzLjc1MTggMC42MTM5ODMgMTQuMTk4NyAwLjg4NzE4OCAxNC42NDQgMS4zMzA2OUMxNS4wODkzIDEuNzc0NyAxNS4zNjM1IDIuMjIwMDEgMTUuNTY5IDIuNzQ1OTRDMTUuNzY3OSAzLjI1NDUgMTUuOTA0MiAzLjgzNTM3IDE1Ljk0NDYgNC42ODcxMkMxNS45ODUxIDUuNTQwMTUgMTUuOTk0OSA1LjgxMjMxIDE1Ljk5OTEgNy45ODQ3QzE2LjAwMzIgMTAuMTU2OCAxNS45OTQ0IDEwLjQyOTUgMTUuOTU3MSAxMS4yODMzQzE1LjkyIDEyLjEzNDMgMTUuNzg2IDEyLjcxNjIgMTUuNTg5IDEzLjIyNUMxNS4zODU1IDEzLjc1MTcgMTUuMTEyOCAxNC4xOTg2IDE0LjY2OTQgMTQuNjQzOUMxNC4yMjU5IDE1LjA4OTUgMTMuNzggMTUuMzYzNSAxMy4yNTQxIDE1LjU2OTNDMTIuNzQ1NiAxNS43Njc4IDEyLjE2NDcgMTUuOTA0MiAxMS4zMTM1IDE1Ljk0NDlDMTAuNDYwMiAxNS45ODUzIDEwLjE4NzggMTUuOTk0OSA4LjAxNDkxIDE1Ljk5OUM1Ljg0MzA2IDE2LjAwMzIgNS41NzA2NSAxNS45OTQ5IDQuNzE3MzcgMTUuOTU3M0MzLjg2NTg4IDE1LjkyIDMuMjgzOTggMTUuNzg2IDIuNzc1MTcgMTUuNTg5MkMyLjI0ODQ4IDE1LjM4NTUgMS44MDE2MSAxNS4xMTMxIDEuMzU2MyAxNC42NjkzQzAuOTEwNzQgMTQuMjI1NiAwLjYzNjI1NyAxMy43OCAwLjQzMDk3MiAxMy4yNTQxQzAuMjMxOTA1IDEyLjc0NTggMC4wOTYwNzE0IDEyLjE2NDYgMC4wNTUzODE4IDExLjMxMzdDMC4wMTQ2OTA2IDEwLjQ2MDEgMC4wMDUxMDMzOCAxMC4xODc0IDAuMDAwOTU5Mzc2IDguMDE1MjlDLTAuMDAzMjAwNjIgNS44NDI5IDAuMDA1MzU3NzggNS41NzA3NCAwLjA0MjY3NzggNC43MTc0NEMwLjA4MDI2NjYgMy44NjU3IDAuMjEzNzU4IDMuMjg0MDQgMC40MTA3NTMgMi43NzQ3MUMwLjYxNDIxOSAyLjI0ODI2IDAuODg2ODk3IDEuODAxNjUgMS4zMzA5MSAxLjM1NjA5QzEuNzc0NCAwLjkxMDc3NiAyLjIyMDIyIDAuNjM2MDEyIDIuNzQ2MTQgMC40MzA5ODZaTTMuMjk0MzYgMTQuMjQ1M0MzLjU3NjYzIDE0LjM1MzkgNC4wMDAxNSAxNC40ODM1IDQuNzgwMDkgMTQuNTE3NEM1LjYyNDA1IDE0LjU1NCA1Ljg3Njc2IDE0LjU2MiA4LjAxMjMyIDE0LjU1NzlDMTAuMTQ4NiAxNC41NTQgMTAuNDAxNCAxNC41NDQ5IDExLjI0NTEgMTQuNTA1MkMxMi4wMjQyIDE0LjQ2ODIgMTIuNDQ3OCAxNC4zMzcgMTIuNzI5MiAxNC4yMjcxQzEzLjEwMjggMTQuMDgxMiAxMy4zNjg3IDEzLjkwNjcgMTMuNjQ4MSAxMy42MjcxQzEzLjkyNzUgMTMuMzQ2MyAxNC4xMDA0IDEzLjA3OTYgMTQuMjQ1MSAxMi43MDYxQzE0LjM1MzkgMTIuNDIzNiAxNC40ODMzIDExLjk5OTggMTQuNTE3MiAxMS4yMTk4QzE0LjU1NDMgMTAuMzc2NCAxNC41NjIgMTAuMTIzNCAxNC41NTc5IDcuOTg3M0MxNC41NTQgNS44NTE3MSAxNC41NDQ5IDUuNTk4NzMgMTQuNTA0OCA0Ljc1NTAzQzE0LjQ2OCAzLjk3NTYgMTQuMzM3MSAzLjU1MjA1IDE0LjIyNjkgMy4yNzA4MkMxNC4wODEgMi44OTY3OSAxMy45MDcxIDIuNjMxMzcgMTMuNjI2NiAyLjM1MTY5QzEzLjM0NjEgMi4wNzIgMTMuMDc5NCAxLjg5OTYzIDEyLjcwNTQgMS43NTVDMTIuNDIzNiAxLjY0NTg4IDExLjk5OTYgMS41MTY3OSAxMS4yMjAyIDEuNDgyODRDMTAuMzc2MiAxLjQ0NTc3IDEwLjEyMzIgMS40MzgyNSA3Ljk4NzE3IDEuNDQyNEM1Ljg1MTYyIDEuNDQ2NTUgNS41OTg5MSAxLjQ1NTEgNC43NTUyMSAxLjQ5NTAyQzMuOTc1NTMgMS41MzIwOCAzLjU1MjUxIDEuNjYyOTggMy4yNzA1IDEuNzczMTRDMi44OTcyNSAxLjkxOTA3IDIuNjMxMzEgMi4wOTI0OCAyLjM1MTY0IDIuMzczMkMyLjA3MjQ3IDIuNjUzOTEgMS44OTk1OSAyLjkyMDEyIDEuNzU0OTYgMy4yOTQ0MUMxLjY0NjYyIDMuNTc2NDMgMS41MTYyMyA0LjAwMDQ4IDEuNDgyOCA0Ljc3OTkxQzEuNDQ1OTkgNS42MjM4NyAxLjQzODIyIDUuODc2ODYgMS40NDIzNiA4LjAxMjQ0QzEuNDQ2MjYgMTAuMTQ4NSAxLjQ1NTMyIDEwLjQwMTUgMS40OTQ5OCAxMS4yNDQ3QzEuNTMxNTMgMTIuMDI0NyAxLjY2MzQ1IDEyLjQ0NzcgMS43NzMxMSAxMi43Mjk5QzEuOTE5MDMgMTMuMTAyOSAyLjA5Mjk2IDEzLjM2ODkgMi4zNzMxNSAxMy42NDg2QzIuNjUzODcgMTMuOTI3MiAyLjkyMDU5IDE0LjEwMDYgMy4yOTQzNiAxNC4yNDUzWiIgZmlsbD0iIzQzNDk2MCIvPgo8L3N2Zz4K)](https://www.instagram.com/periodistamigrante/) [![social network icon](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwLjgyMjkgMUg4LjQ1NTNWMTAuNTM2MkM4LjQ1NTMgMTEuNjcyNSA3LjU0NDcgMTIuNjA1OCA2LjQxMTQ3IDEyLjYwNThDNS4yNzgyNSAxMi42MDU4IDQuMzY3NjIgMTEuNjcyNSA0LjM2NzYyIDEwLjUzNjJDNC4zNjc2MiA5LjQyMDMgNS4yNTgwMSA4LjUwNzIzIDYuMzUwNzcgOC40NjY2N1Y2LjA3MjQ3QzMuOTQyNjYgNi4xMTMwMyAyIDguMDgxMTYgMiAxMC41MzYyQzIgMTMuMDExNiAzLjk4MzE0IDE1IDYuNDMxNzIgMTVDOC44ODAyNiAxNSAxMC44NjM0IDEyLjk5MTMgMTAuODYzNCAxMC41MzYyVjUuNjQ2MzdDMTEuNzUzOCA2LjI5NTY2IDEyLjg0NjUgNi42ODExNiAxNCA2LjcwMTQ2VjQuMzA3MjVDMTIuMjE5MiA0LjI0NjM4IDEwLjgyMjkgMi43ODU1MSAxMC44MjI5IDFaIiBmaWxsPSIjNDM0OTYwIi8+Cjwvc3ZnPgo=)](https://www.tiktok.com/@periodistamigrante) [![social network icon](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzM0M18xMDA0KSI+CjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNMTUuMTY0MyAzLjIyMjc1QzE1LjQxMjYgMy40NzI1OSAxNS41OTA5IDMuNzgzMjYgMTUuNjgxMyA0LjEyMzY1QzE2LjAxNTkgNS4zODAwMSAxNi4wMTU5IDguMDAwMDEgMTYuMDE1OSA4LjAwMDAxQzE2LjAxNTkgOC4wMDAwMSAxNi4wMTU5IDEwLjYyIDE1LjY4MTMgMTEuODc2NEMxNS41OTA5IDEyLjIxNjggMTUuNDEyNiAxMi41Mjc0IDE1LjE2NDMgMTIuNzc3M0MxNC45MTYxIDEzLjAyNzEgMTQuNjA2NiAxMy4yMDc0IDE0LjI2NjggMTMuM0MxMy4wMTU5IDEzLjYzNjQgOC4wMTU4NyAxMy42MzY0IDguMDE1ODcgMTMuNjM2NEM4LjAxNTg3IDEzLjYzNjQgMy4wMTU4NyAxMy42MzY0IDEuNzY0OTYgMTMuM0MxLjQyNTE2IDEzLjIwNzQgMS4xMTU2NCAxMy4wMjcxIDAuODY3Mzk0IDEyLjc3NzNDMC42MTkxNDcgMTIuNTI3NCAwLjQ0MDg3MyAxMi4yMTY4IDAuMzUwNDE1IDExLjg3NjRDMC4wMTU4NjkyIDEwLjYyIDAuMDE1ODY5MSA4LjAwMDAxIDAuMDE1ODY5MSA4LjAwMDAxQzAuMDE1ODY5MSA4LjAwMDAxIDAuMDE1ODY5MiA1LjM4MDAxIDAuMzUwNDE1IDQuMTIzNjVDMC40NDA4NzMgMy43ODMyNiAwLjYxOTE0NyAzLjQ3MjU5IDAuODY3Mzk0IDMuMjIyNzVDMS4xMTU2NCAyLjk3MjkxIDEuNDI1MTYgMi43OTI2NSAxLjc2NDk2IDIuNzAwMDFDMy4wMTU4NyAyLjM2MzY1IDguMDE1ODcgMi4zNjM2NSA4LjAxNTg3IDIuMzYzNjVDOC4wMTU4NyAyLjM2MzY1IDEzLjAxNTkgMi4zNjM2NSAxNC4yNjY4IDIuNzAwMDFDMTQuNjA2NiAyLjc5MjY1IDE0LjkxNjEgMi45NzI5MSAxNS4xNjQzIDMuMjIyNzVaTTEwLjU2MTMgOC4wMDAwM0w2LjM3OTUyIDUuNjIwOTRWMTAuMzc5MUwxMC41NjEzIDguMDAwMDNaIiBmaWxsPSIjNDM0OTYwIi8+CjwvZz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMzQzXzEwMDQiPgo8cmVjdCB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIGZpbGw9IndoaXRlIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+Cg==)](https://www.youtube.com/@periodistamigrante) [![social network icon](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzM0M185OTUpIj4KPHBhdGggZD0iTTE0LjgxNTYgMEgxLjE4MTI1QzAuNTI4MTI1IDAgMCAwLjUxNTYyNSAwIDEuMTUzMTNWMTQuODQzOEMwIDE1LjQ4MTMgMC41MjgxMjUgMTYgMS4xODEyNSAxNkgxNC44MTU2QzE1LjQ2ODggMTYgMTYgMTUuNDgxMyAxNiAxNC44NDY5VjEuMTUzMTNDMTYgMC41MTU2MjUgMTUuNDY4OCAwIDE0LjgxNTYgMFpNNC43NDY4NyAxMy42MzQ0SDIuMzcxODhWNS45OTY4N0g0Ljc0Njg3VjEzLjYzNDRaTTMuNTU5MzggNC45NTYyNUMyLjc5Njg4IDQuOTU2MjUgMi4xODEyNSA0LjM0MDYyIDIuMTgxMjUgMy41ODEyNUMyLjE4MTI1IDIuODIxODggMi43OTY4OCAyLjIwNjI1IDMuNTU5MzggMi4yMDYyNUM0LjMxODc1IDIuMjA2MjUgNC45MzQzNyAyLjgyMTg4IDQuOTM0MzcgMy41ODEyNUM0LjkzNDM3IDQuMzM3NSA0LjMxODc1IDQuOTU2MjUgMy41NTkzOCA0Ljk1NjI1Wk0xMy42MzQ0IDEzLjYzNDRIMTEuMjYyNVY5LjkyMTg4QzExLjI2MjUgOS4wMzc1IDExLjI0NjkgNy44OTY4NyAxMC4wMjgxIDcuODk2ODdDOC43OTM3NSA3Ljg5Njg3IDguNjA2MjUgOC44NjI1IDguNjA2MjUgOS44NTkzOFYxMy42MzQ0SDYuMjM3NVY1Ljk5Njg3SDguNTEyNVY3LjA0MDYzSDguNTQzNzVDOC44NTkzNyA2LjQ0MDYzIDkuNjM0MzggNS44MDYyNSAxMC43ODc1IDUuODA2MjVDMTMuMTkwNiA1LjgwNjI1IDEzLjYzNDQgNy4zODc1IDEzLjYzNDQgOS40NDM3NVYxMy42MzQ0VjEzLjYzNDRaIiBmaWxsPSIjNDM0OTYwIi8+CjwvZz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMzQzXzk5NSI+CjxyZWN0IHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0id2hpdGUiLz4KPC9jbGlwUGF0aD4KPC9kZWZzPgo8L3N2Zz4K)](https://es.linkedin.com/in/fransuamartinez)
+
+Etiquetas: [Elecciones 2026](https://infomigrante.es/tag/elecciones-2026/), [Feijóo](https://infomigrante.es/tag/feijoo/), [nacionalidad española](https://infomigrante.es/tag/nacionalidad-espanola/), [partido popular](https://infomigrante.es/tag/partido-popular/), [regularización extraordinaria](https://infomigrante.es/tag/regularizacion-extraordinaria/)
+
+## Navegación de entradas
+
+[Sémper (PP) dice no saber qué es la «remigración masiva» que pide Vox](https://infomigrante.es/2026/12/01/pp-borja-semper-remigracion-masiva-vox/)
+
+[Empresarios defienden la inmigración ante el futuro Gobierno: «Nos guste o no, nos falta gente»](https://infomigrante.es/2026/12/02/garamendi-ceoe-inmigracion-nos-falta-gente/)
+
+### Deja una respuesta [Cancelar la respuesta](/2026/12/01/feijoo-inmigracion-aeropuertos-gobierno-diciembre-2026/#respond)
+
+Tu dirección de correo electrónico no será publicada. Los campos obligatorios están marcados con \*
+
+Comentario \*
+
+Nombre \*
+
+Correo electrónico \*
+
+Web
+
+Guarda mi nombre, correo electrónico y web en este navegador para la próxima vez que comente.
+
+Recibir un correo electrónico con los siguientes comentarios a esta entrada.
+
+Recibir un correo electrónico con cada nueva entrada.
