@@ -127,3 +127,61 @@ The rule says to name agencies for what a source shows. Two places stay vague wh
 
 - `countries/cambodia/doc.md` 264: "An agency owner promised it". The man on Jamuna TV (`yt-Lan74N8mqxM`) says it was the owner of Puspita Overseas. The guide already lists Puspita Overseas (RL-2648) at 91 and 322.
 - `global/other-destinations/doc.md` 1940: "its Dhaka agency". Ekhon TV (`yt-db3SqfrYZ8E`) names M/s Sterling International Limited, and the employer, LB Platinum Line.
+
+## Second sample
+
+18 December 2026, on commit 237eadbb, after the fixes above. No guide was edited.
+
+**Error rate: 6 of 120 places, 5.0% (95% range 2 to 10%).** The first sample had 11.7%.
+
+| What is wrong | Places | Share | First sample |
+|---|---|---|---|
+| The reader can take the wrong person as the speaker, or isn't told who he is | 2 | 1.7% | 6.7%, together with the row below |
+| A job isn't shown by the video | 1 | 0.8% | |
+| The fact is not what the source says | 3 | 2.5% | 2 places |
+
+No wrong name and no wrong sex was found. Of the 58 drawn places of the kind "interviewed by X" or "told X" (41 of them among the roughly 133 reworded in this commit), one has a problem (2a), and in all of them the guest and the host are the right way round.
+
+**How it was drawn.** 826 places now differ from main. I took out every place of the first sample, also where its wording had changed since, which left 700. New seed, 77120261. First two from each of 23 guides (Singapore and Dalal scams have one changed place each, and both were in the first sample). The other 74: two thirds from places worded "interviewed by", "told", "filmed by" and the like, one third from the rest. That kind is therefore over-sampled; weighted back to all 700 places the rate is about 6.6%. Each place was compared with its claim and quote, the opening of the transcript and the text around the quote. No transcript was read in full, except Ekhon TV's on Mongolia, most of which I read.
+
+### The two newly named agencies
+
+**2b. Starling International (RL-2400), `global/other-destinations/doc.md` 1940. It is the right agency, but the sentence says more than the video.**
+
+- Now: "In November 2025 an Ekhon TV reporter could find no real office for a Mongolian employer, LB Platinum Line, or for its Dhaka agency, Starling International (RL-2400), though BMET had allowed 290 men."
+- Right agency: the video gives the name, the address (Pritam Zaman Tower, Purana Paltan) and the managing director, Samin Khan. BMET's and BAIRA's entries for RL-2400 have the same address and the same man.
+- What the video shows (`yt-db3SqfrYZ8E`, 1:43 to 2:09): the reporter found no trace of the agency at that address. He then reached the managing director by phone, who said he would give the new address and hung up, and later wrote that he was outside Dhaka. So the agency answered and said it had moved. The guide leaves that out. On the Mongolian employer the report does say it has no real office.
+- Correct: "In November 2025 Ekhon TV reported that a Mongolian employer, LB Platinum Line, has no real office, though BMET had allowed 290 men to go to it [XQ0203]. Its reporter didn't find the Dhaka agency, Starling International (RL-2400), at its address in Purana Paltan. The managing director said by phone he would give the new address, and hung up [XQ0204]."
+
+**2a. Puspita Overseas (RL-2648), `countries/cambodia/doc.md` 264. The video shows it, but the sentence can be read wrongly.**
+
+- Now: "The owner of Puspita Overseas (RL-2648) promised it when a worker sent through that agency refused to go on, he told Jamuna TV (July 2026)." "He" can be the owner, and "go on" doesn't say with what.
+- Source (`yt-Lan74N8mqxM`, 3:30 to 3:57): the worker says he signed for Tk 7 lakh at Puspita Overseas, told its owner he would not work in a scam centre, and was told to keep working and would be sent to a European country later. The licence number isn't in the video. It comes from BMET's list, where the only agency I found with this name is RL-2648.
+- Correct: "A worker sent by Puspita Overseas (RL-2648) told Jamuna TV (July 2026) that he refused to work in the scam centre. He says the agency's owner told him to keep working, and promised to send him to Europe later [YT0028]."
+
+### The other four
+
+**2c. `global/other-destinations/doc.md` 1637. The host is "another man".**
+- Now: "Another man in the same video says his group got out on its papers alone, in under an hour [BQ0147]."
+- Source (`yt-XHrIpcpzA5I`): it is Sultan, who runs the channel and asks the questions.
+- Correct: "Sultan, who runs the channel, says his own group got out on its papers alone, in 40 to 50 minutes [BQ0147]."
+
+**2d. `countries/united-states/doc.md` 146. General prices told as a named man's own life. The old text had it too, without his name.**
+- Now: "Sayem Emon, a Bangladeshi student in Alabama (his own channel, April 2025), lives on USD 350 to 500 a month in a shared home, and pays USD 10,000 to 12,000 a year for classes."
+- Source (`yt-yWG6fN3RoSw`, 1:05 to 1:29): he says a student there can manage on 300 to 350 without a car and 350 to 500 with one, and that fees near him are 10,000 to 12,000. He doesn't say what he himself spends or pays.
+- Correct: "Sayem Emon, a Bangladeshi student in Alabama (his own channel, April 2025), says a student there can live on USD 300 to 350 a month in a shared home, or 350 to 500 with a car, and that classes cost USD 10,000 to 12,000 a year [YT0043, YT0011]."
+
+**2e. `global/other-destinations/doc.md` 359. "Sells visa files" isn't in the video.**
+- Now: "Even the man who sells visa files on the channel Moon Raj Chowdhury says nothing moves without a real job offer (October 2026)."
+- Source (`yt-4P4Su6lawWs`): he explains how to apply and sells nothing in it. Our notes (`roads/spain-france/seller-signs.csv`) say the description gives a WhatsApp number and a team, "MRC Fly". I missed this in the first check.
+- Correct: "Even the man who runs the channel Moon Raj Chowdhury, and gives a WhatsApp number for his visa team under the video, says nothing moves without a real job offer (October 2026) [FQ0033]."
+
+**2f. `global/other-destinations/doc.md` 92. A limit was dropped. The old text had it too.**
+- Now: "A student ten months in Australia ... and Zihad ... say the same: a job can pay for a room and food, not for a university's whole fee."
+- Source (`yt-kRroqUdL5Qc`, 1:37): the first student speaks only of the top ("level one") universities, and says living and fees together can't be paid there.
+- Correct: "A student ten months in Australia says a job can't pay both living and fees at the top universities (interviewed by the channel Bangladeshi Migrant in Australia, March 2026) [FQ0100]. Zihad, a student two years there, says a job can pay your living or part of the fee, not the whole fee (Travel With Zihad, August 2026) [FQ0101]."
+
+### Seen on the way, not in the sample
+
+- `countries/canada/doc.md` 139: "tells it on his channel Sayem's World (May and August 2025)". The fact that he had to find the job after he came (YT0060) is from another channel, CANADA info by BD Bhai, which interviewed him in May 2025. Correct: "tells it on his channel Sayem's World (May and August 2025) and to the channel CANADA info by BD Bhai (May 2025)."
+- In the first check I wrote "Sterling" for the Mongolia agency, after the sound. BMET's spelling is Starling.

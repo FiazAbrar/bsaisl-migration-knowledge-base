@@ -1181,6 +1181,10 @@ On 1 November 2025 immigration police at Dhaka airport stopped 22 of 30 workers 
 
 Nepal still gives Bangladeshis a visa on arrival, tourism sector people said in May 2026; a ticket under Tk 40,000 is hard to find [GO0363]. As SAARC citizens, Bangladeshis get a free visa of up to 30 days on their first visit in a visa year; after that a multiple-entry tourist visa costs US$30 for 15 days, US$50 for 30 days or US$125 for 90 days [OD0207, OD0208]. An extension costs US$45 for at least 15 days plus US$3 for each extra day, with a late fine of US$5 a day [OD0209]. The Bangladesh Embassy in Kathmandu is at Basundhara, Ward No. 3, Chakrapath, phone +977 1 4970130 [OD0210]. Brokers have flown young men promised Australia to Kathmandu instead and held them there for ransom (see Australia) [GO0187, GO0201].
 
+## Hong Kong
+
+BOESL, the government's own recruiting agency, sends women for house work. Its May 2026 notice asked for 150 women aged 22 to 45 with Cantonese or English and two years' experience, at HKD 5,100 a month, for Tk 1,85,510 paid to BOESL [WN0001]. The rest is in the For women going abroad to work guide, Hong Kong.
+
 ## Mauritius
 
 ### Is it open, and how people go

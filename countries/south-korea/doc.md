@@ -360,7 +360,7 @@ Bangladeshis go mainly into manufacturing: food, paper, plastics, electrical and
 
    **Use the same passport throughout.** You must bring the passport you registered with to the test; if the name or date of birth you registered differs from the passport, you cannot enter Korea even after passing [R0087, R0091].
 
-2. **OEP registration.** OEP (the Overseas Employment Platform, BMET's online system; BMET is the Bureau of Manpower, Employment and Training) is where your emigration clearance is processed [R0034]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
+2. **OEP registration.** OEP (the Overseas Employment Platform, BMET's online system; BMET is the Bureau of Manpower, Employment and Training) is where your emigration clearance is processed [R0034]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
    1. In Google Chrome open employee.oep.gov.bd/employee/login-with-otp, type every detail exactly as on your NID and verify with the OTP (one-time code) sent to your phone [R0031, R0032].
    2. Pay the Tk 200 government fee by bKash, Nagad or another mobile-banking service and download your registration card [R0001, R0032].
    3. Take 2 copies of the registration slip to your DEMO (district employment and manpower office) to give your fingerprints [R0002].
@@ -374,11 +374,11 @@ Bangladeshis go mainly into manufacturing: food, paper, plastics, electrical and
 
 1. **Get the textbook.** Every EPS-TOPIK question comes from an unpublished question bank based on HRD Korea's "EPS-TOPIK Standard Textbook" [R0087]. Download it free from epstopik.hrdkorea.or.kr/epstopik/book/std/standardBookList.do?lang=ko [R0092].
 2. **Know what is tested.** The test checks basic everyday Korean, the Korean needed in industry and understanding of Korean workplace culture [R0134]. It has 40 multiple-choice questions in 50 minutes: 20 reading (100 marks, 25 minutes) then 20 listening (100 marks, 25 minutes), with no break between [R0085, R0087]. In the Special EPS-TOPIK for returning workers, 8 of the 20 reading questions for manufacturing are job-related [R0138].
-3. **Where to learn.** In 2022 BOESL said Korean was taught at 40 government technical training centres across the country [R0190]. Korean is also taught at Dhaka University's Institute of Modern Languages and the Bangladesh Korea Technical Training Centre [PR0014].
+3. **Where to learn.** In 2022 BOESL said Korean was taught at 40 government technical training centres across the country [R0190]. Korean is also taught at Dhaka University's Institute of Modern Languages and the Bangladesh Korea Technical Training Centre [PR0014]. Its next course is four months from January 2027, for Tk 1,000. You need SSC and must know the 40 letters before the admission test. Apply by 20 December 2026 (Skills and training guide, Government training centres (TTCs)).
 4. **Know the gap.** Many who pass the test still lack practical Korean and cannot follow the regional dialects and accents of Korean cities, North South University researchers wrote in 2024 [PR0018].
 
 > **Need to know**
-> - Which TTCs (Technical Training Centres) and the Bangladesh-Korea Technical Training Centre teach EPS Korean in 2026, for how long and at what fee?
+> - Which other TTCs (Technical Training Centres) teach EPS Korean, for how long and at what fee?
 
 ### Step 4: Register for the EPS-TOPIK
 
@@ -455,6 +455,11 @@ The final list for the roster is published from the Korean test and skills test 
 3. **E-mail BOESL within 12 hours.** Send five separate files (the job application in Word, at most 100 KB; the passport scan, at most 80 KB; the photo, at most 50 KB; the medical-fit certificate and the SSC certificate, at most 100 KB each) to boesleps@gmail.com, with your 16-digit EPS-TOPIK ID in the subject; if you don't, your data is not sent for the roster [R0122].
 4. **The roster.** BOESL sends your data to HRD Korea, which translates it into Korean, checks you meet the basic requirements, certifies you and puts you on the job-seeker roster on the job portal of Korea's Ministry of Employment and Labor [R0152, R0098]. The roster lasts 1 year, renewable once: 2 years at most [R0106, R0099].
 5. **Check it was done.** Log in to the EPS online system (www.eps.go.kr) with your own ID to see your roster status, any labour contract issued, selection by an employer and job progress; BOESL sees the same data [R0101].
+
+   - **In Bangla:** open [eps.go.kr/eo/langMain.eo?langCD=bd](https://eps.go.kr/eo/langMain.eo?langCD=bd), and sign up with your EPS-TOPIK ID, or your date of birth, together with the passport or NID number you used for the test [AV0009]. Your progress is under "অভিবাসন প্রক্রিয়া অবলোকন" [AV0006].
+   - **"Mediation" is not a job.** It means your application has gone to an employer to look at [AV0010]. If he chooses someone else, the word disappears [AV0011].
+   - **"Hired"** means an employer has chosen you [AV0012]. The YouTube channel LearnOne Tech explained both words in June 2024, "as far as I know".
+   - **A broker asked for money?** The same site has a page for reporting it: "দূর্নীতি / দালাল সম্পর্কে রিপোর্ট" [AV0007].
 
 **Police clearance comes later.** It is not needed with the job application, but one issued within 3 months must go with the visa form, so get it as soon as a labour contract is issued on the EPS site [R0124]. Apply at pcc.police.gov.bd: register, fill in your details, upload a passport scan attested by a first-class gazetted officer, and pay by treasury challan or online [R0247, R0244]. The fee is Tk 1,500 until 20 December 2026 and Tk 1,725 from 21 December [R0247, PF0001]. Track it by texting "PCC S <reference number>" to 26969, and collect it with a copy of your passport or application; an applicant who is abroad can have someone else collect it by uploading, with the application, an attested authorisation letter naming that person and their NID number [R0245, R0246].
 
@@ -745,6 +750,18 @@ Workplace harassment, meaning using a superior position to cause physical or men
 - **First period:** you may work for up to 3 years from the day you enter [E0009].
 - **Extension (re-employment):** if your employer applies to MOEL before the 3 years end, you can extend once by up to 1 year 10 months [E0010]. The employer files the application at the local job centre at least 7 days before your work period ends [E0153]. That makes 4 years 10 months in total [E0193].
 - **Extension of stay:** after the work period is extended you must still get an extension of stay from immigration before your current stay expires [E0011]. Apply by the expiry date, by booking a visit on HiKorea (hikorea.go.kr) or online; the fee is KRW 60,000 [E0065, E0064].
+- **See the day your stay ends:** on hikorea.go.kr choose English, then "Information Lookup" and "Expiry Date check", and type your passport number, nationality and date of birth. It shows your status (E9) and the last day, as the YouTube channel PKKR showed in October 2026 [AV0005]. Since 15 December 2026 you must first make a HiKorea account for this, for the card check and for booking a visit [AV0004]. Or call 1345 [E0180].
+
+**Your details may have leaked from HiKorea.** Someone got into HiKorea without permission at about 11.35 am on 14 December 2026, the Seoul Immigration Office of the Ministry of Justice said the next day [AV0001]. Passport number, nationality, date of birth, status and the last day of your stay may have been taken [AV0002]. It is still checking whether they were, and will say so when it knows [AV0015]. Someone who knows these can sound like an officer.
+
+What to do now:
+
+- Don't press a link or open a file in a message or email you didn't expect [AV0013].
+- Give no password, bank detail or money to anyone who says he is from Immigration [AV0003].
+- Hang up and call 1345 yourself, Monday to Friday, 9 am to 10 pm, except public holidays. If it is closed, wait; don't call the number in the message [E0180].
+- If someone has used your name or details, report it: call 118, the privacy line, or 1345 [AV0014].
+
+The Visa Portal (visa.go.kr) was attacked in the same way. On 14 December the Ministry of Justice didn't yet know whether anything was taken there [AV0016]. So take the same care if you are waiting for a visa.
 
 #### Coming back for a second term
 
@@ -902,7 +919,7 @@ You may choose to move from the capital region to a non-capital region, and if y
 
 #### The process at the Job Center
 
-1. **Apply.** Go to the job centre (고용센터) of the employment and labour office for your workplace [E0080]. Bring the workplace change application, the confirmation of the reason for change, your passport, your ARC and any proof of the reason (for example the labour office's confirmation of unpaid wages) [E0079].
+1. **Apply.** Go to the job centre (고용센터) of the employment and labour office for your workplace [E0080]. The EPS site also has an online application, "Change of Workplace", on its Bangla page; you need your EPS login [AV0008]. Bring the workplace change application, the confirmation of the reason for change, your passport, your ARC and any proof of the reason (for example the labour office's confirmation of unpaid wages) [E0079].
 2. **Get your job-seeker certificate.** The job centre registers you and issues a job-seeker registration certificate (구직등록필증) [E0074]. It must decide within 15 days, extendable once by 15 days [E0152].
 3. **Wait for referrals.** MOEL refers you to suitable workplaces; you cannot be referred to a workplace you choose yourself ("designated referral" is banned) [E0075]. The new employer must go through the normal hiring steps, including first trying to recruit Koreans [E0082].
 4. **Sign and register.** The new employer gets a new employment permit and you sign a new contract [E0074]. You then need immigration's permission for the change of workplace [E0059].
@@ -1923,7 +1940,7 @@ In Korea, every EPS worker also holds return cost and casualty insurance of his 
 
 1. **Industrial accident compensation in Korea.** Once KCOMWEL (the Korea Workers' Compensation and Welfare Service) accepts the injury as work-related, it pays medical care, 70% of your average daily wage while you cannot work, and disability benefit by grade [B0242]. It covers all workers, undocumented ones included [B0241]. How to claim is under If you are injured at work [B0242].
 2. **An injury or illness not caused by work.** Claim the Casualty Insurance: claim form, your own bankbook copy, passport or ARC copy, and the scheduled-departure confirmation or the employer's employment-change notice, sent to Samsung Fire & Marine [B0234].
-3. **Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home [B0053]. A free ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [B0054].
+3. **Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the Embassy to bring the worker home [B0053]. The Board's ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [B0054]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 4. **Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment; apply within 1 year of return with medical reports, a bank statement, a copy of the arrival stamp and the passport [B0055, B0056].
 5. **BOESL's help.** BOESL (Bangladesh Overseas Employment and Services Limited, the state agency that sends EPS workers) has given 17 sick or injured returnees from Korea Tk 20,10,500 in all from its CSR (corporate social responsibility) fund, for example Tk 1 lakh to a worker who lost a limb in an industrial accident, and refunded the security deposits of two of them [B0244, B0245].
 6. **The JBC insurance** pays 100% of Tk 10 lakh for total permanent disability and 10-90% for partial disability; claims go through WEWB to JBC [B0010, B0013].

@@ -324,6 +324,22 @@ Special Branch figures, as reported by Bonik Barta [D0028, D0029, D0030]:
 
 In 2021 Dhaka Post found travel agencies charging Tk 30,000 for an "airport contract" for visit-visa trips to Dubai, saying the money went to immigration police [D0083]. Travellers given an "offload" stamp were told to pay more, such as Tk 45,000 to immigration police through the agency, and one who paid a broker Tk 1.65 lakh was waved through when an officer said "cut his offload" [D0084, D0085]. In 2026 a Home Ministry additional secretary said some complaints of people paying police to get through, or being unjustly stopped, are true [D0036]. In a case the US Embassy in Dhaka filed in February 2024, an accused broker, Ashraful Alam Bhuiyan, admitted that an immigration officer at Shahjalal airport helps him with trafficking for money (see "Forged documents and impersonation" in the Illegal routes doc) [AA0056, LB0003].
 
+**What it costs, and what can go wrong.** "Airport contract" (এয়ারপোর্ট কন্ট্রাক্ট) means a bribe, whatever the seller calls it. These are what people said they paid or were asked:
+
+- October 2020: travel agencies in Bangladesh asked Tk 1.7 to 2 lakh for a Dubai visit visa with the contract, says Akter Hossain, a Bangladeshi in the UAE, on his channel [SC0004].
+- February 2021: a traveller from Chattogram going to Dubai paid Tk 80,000 and was stopped at Chattogram airport. He paid again, Tk 1.25 lakh this time, and travelled (Dhaka Post) [SC0001, SC0002, SC0014]. So he paid twice for one journey, over Tk 2 lakh.
+- February 2021: another man going to Dubai had all his papers in order. He was stopped, paid Tk 30,000, and travelled (Dhaka Post) [SC0013].
+- July 2022: an arrested member of a fake-visa ring spoke of Tk 5 lakh for Dhaka airport (Jamuna TV) [SC0009]. Police said they would look into whether airport staff were involved [SC0010].
+- October 2023: an agency took Tk 52,000 from a man to lift an offload, and it wasn't lifted, says a Bangladeshi in the Philippines who runs the channel Pinoy Bangla Vlog and knows him [SC0007].
+- July 2026: the owner of "Trust and Network", a firm with no licence, told Channel 24 that it sends workers to Europe this way [SC0011, SC0015]. A man from Madaripur had paid it Tk 15 lakh for Belarus. He reached the airport at dawn for his flight. The channel says that he was kept there all day; then nobody was at the office either [SC0016, SC0012, SC0017].
+
+The agency has an excuse ready: "The officer isn't on duty today" [SC0005]. Two people wrote to the Pinoy Bangla vlogger that this happened to them. They were offloaded, and the money was gone [SC0006]. He believes that the agency keeps half of it anyway [SC0008]. In 2021 police headquarters said that there was very little room for such things, and that a specific complaint would be investigated [SC0003].
+
+So some people who paid did travel, some paid twice, and some lost it all. You get no receipt, and the country you fly to can still turn you back (see Refused entry at the destination). **If an agency says you need a contract, ask why.** Often it means that your visa doesn't fit what you are going to do. But the man in 2021 had his papers in order and was told to pay too. If that happens to you, see If you are offloaded: that is where to complain.
+
+> **Need to know**
+> - What is an "airport contract" for a visit visa sold for in Dhaka in 2026?
+
 ### Your rights
 
 - The Constitution guarantees equality, non-discrimination by sex, protection of law, personal liberty and freedom of movement (Articles 27, 28, 31, 32 and 36); the three women's writ rests on these [D0048].
@@ -441,6 +457,7 @@ Dubai returnee Jamal Hossain said he and his friend Sohel landed at Hazrat Shahj
 - **Italy:** a re-entry ban of 3 to 5 years, longer in some cases, entered in the Schengen Information System, so it also bars entry to EU and other Schengen states [D0128, VD0003, VD0002].
 
 ### Help after you get home
+
 
 **Where to apply.** The Minister said in August 2026 that a returnee who is jobless can apply to the Ministry or the Wage Earners' Welfare Board, and that the government plans to give financial and logistic support suited to the person's occupation and to monitor it [AB0103, AB0104]. The government's RAISE project says it has brought 2,53,000 returnees under its reintegration programme and gives referral, training and counselling through 35 district offices, working with seven NGOs including BRAC and IOM (the International Organization for Migration) [AB0110]. A Welfare Board official said in December 2025 that the project registers, counsels and gives incentives to its returnees, about 7% of whom are women, and that it could not rehabilitate everyone who came back [GD0023, GD0024]. In May 2025 its project director said the government had identified and served about 31,000 returnee women, and a ministry additional secretary said the government was working to improve services for returnee women from the airport onward [GD0018, GD0019]. The government's Reintegration Policy for Returnee Migrant Workers 2024 includes gender, according to RMMRU (the Refugee and Migratory Movements Research Unit, a research group) [GD0027]. The chairperson of the SME (small and medium enterprise) Foundation said in May 2025 that most returnees have no skills and that the foundation would work on entrepreneurship, training and finance for returnee women; BRAC said its Network for Bangladeshi Women Migrants would bring organisations together to serve them [GD0020, GD0021]. The SME Foundation trains returnees in business planning, financial literacy, trade licences, TIN (tax identification number), BSTI (Bangladesh Standards and Testing Institution) certificates and markets, work its managing director called still at a very early stage [AB0139].
 

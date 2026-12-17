@@ -97,64 +97,65 @@ Countries with no doc of their own yet where Bangladeshis go, or are sold a way 
   - [25.2 What goes wrong](#what-goes-wrong-13)
 - [26 Nepal](#nepal)
   - [26.1 Is it open, and how people go](#is-it-open-and-how-people-go-21)
-- [27 Mauritius](#mauritius)
-  - [27.1 Is it open, and how people go](#is-it-open-and-how-people-go-22)
-  - [27.2 What it costs and pays](#what-it-costs-and-pays-10)
-  - [27.3 What goes wrong](#what-goes-wrong-14)
-  - [27.4 Help and contacts](#help-and-contacts-13)
-- [28 Seychelles](#seychelles)
-  - [28.1 Is it open, and how people go](#is-it-open-and-how-people-go-23)
-  - [28.2 What it costs and pays](#what-it-costs-and-pays-11)
-  - [28.3 What goes wrong](#what-goes-wrong-15)
-  - [28.4 Help and contacts](#help-and-contacts-14)
-- [29 Indonesia](#indonesia)
-  - [29.1 What goes wrong](#what-goes-wrong-16)
-- [30 Bulgaria](#bulgaria)
-  - [30.1 Is it open, and how people go](#is-it-open-and-how-people-go-24)
-  - [30.2 What it costs and pays](#what-it-costs-and-pays-12)
-  - [30.3 What goes wrong](#what-goes-wrong-17)
-  - [30.4 Help and contacts](#help-and-contacts-15)
-- [31 Romania](#romania)
-  - [31.1 If your papers have ended](#if-your-papers-have-ended)
-  - [31.2 Is it open, and how people go](#is-it-open-and-how-people-go-25)
-  - [31.3 What it costs and pays](#what-it-costs-and-pays-13)
-  - [31.4 What goes wrong](#what-goes-wrong-18)
-  - [31.5 Help and contacts](#help-and-contacts-16)
-- [32 Serbia](#serbia)
-  - [32.1 Is it open, and how people go](#is-it-open-and-how-people-go-26)
-  - [32.2 What it costs and pays](#what-it-costs-and-pays-14)
-  - [32.3 What goes wrong](#what-goes-wrong-19)
-  - [32.4 Help and contacts](#help-and-contacts-17)
-- [33 North Macedonia](#north-macedonia)
-  - [33.1 Is it open, and how people go](#is-it-open-and-how-people-go-27)
-  - [33.2 What it costs and pays](#what-it-costs-and-pays-15)
-  - [33.3 What goes wrong](#what-goes-wrong-20)
-  - [33.4 Help and contacts](#help-and-contacts-18)
-- [34 Croatia](#croatia)
-  - [34.1 Is it open, and how people go](#is-it-open-and-how-people-go-28)
-  - [34.2 Help and contacts](#help-and-contacts-19)
-- [35 Bosnia and Herzegovina](#bosnia-and-herzegovina)
-  - [35.1 Is it open, and how people go](#is-it-open-and-how-people-go-29)
-- [36 Slovenia](#slovenia)
-  - [36.1 Is it open, and how people go](#is-it-open-and-how-people-go-30)
-- [37 Kosovo, Albania and Montenegro](#kosovo-albania-and-montenegro)
-  - [37.1 Is it open, and how people go](#is-it-open-and-how-people-go-31)
-- [38 Russia](#russia)
-  - [38.1 Is it open, and how people go](#is-it-open-and-how-people-go-32)
-  - [38.2 What goes wrong](#what-goes-wrong-21)
-  - [38.3 What it costs and pays](#what-it-costs-and-pays-16)
-  - [38.4 Help and contacts](#help-and-contacts-20)
-- [39 Belarus](#belarus)
-  - [39.1 Is it open, and how people go](#is-it-open-and-how-people-go-33)
-  - [39.2 What it costs and pays](#what-it-costs-and-pays-17)
-  - [39.3 Help and contacts](#help-and-contacts-21)
-- [40 Mongolia](#mongolia)
-  - [40.1 Is it open, and how people go](#is-it-open-and-how-people-go-34)
-  - [40.2 What it costs and pays](#what-it-costs-and-pays-18)
-  - [40.3 What goes wrong](#what-goes-wrong-22)
-  - [40.4 Help and contacts](#help-and-contacts-22)
-- [41 Algeria](#algeria)
-  - [41.1 Is it open, and how people go](#is-it-open-and-how-people-go-35)
+- [27 Hong Kong](#hong-kong)
+- [28 Mauritius](#mauritius)
+  - [28.1 Is it open, and how people go](#is-it-open-and-how-people-go-22)
+  - [28.2 What it costs and pays](#what-it-costs-and-pays-10)
+  - [28.3 What goes wrong](#what-goes-wrong-14)
+  - [28.4 Help and contacts](#help-and-contacts-13)
+- [29 Seychelles](#seychelles)
+  - [29.1 Is it open, and how people go](#is-it-open-and-how-people-go-23)
+  - [29.2 What it costs and pays](#what-it-costs-and-pays-11)
+  - [29.3 What goes wrong](#what-goes-wrong-15)
+  - [29.4 Help and contacts](#help-and-contacts-14)
+- [30 Indonesia](#indonesia)
+  - [30.1 What goes wrong](#what-goes-wrong-16)
+- [31 Bulgaria](#bulgaria)
+  - [31.1 Is it open, and how people go](#is-it-open-and-how-people-go-24)
+  - [31.2 What it costs and pays](#what-it-costs-and-pays-12)
+  - [31.3 What goes wrong](#what-goes-wrong-17)
+  - [31.4 Help and contacts](#help-and-contacts-15)
+- [32 Romania](#romania)
+  - [32.1 If your papers have ended](#if-your-papers-have-ended)
+  - [32.2 Is it open, and how people go](#is-it-open-and-how-people-go-25)
+  - [32.3 What it costs and pays](#what-it-costs-and-pays-13)
+  - [32.4 What goes wrong](#what-goes-wrong-18)
+  - [32.5 Help and contacts](#help-and-contacts-16)
+- [33 Serbia](#serbia)
+  - [33.1 Is it open, and how people go](#is-it-open-and-how-people-go-26)
+  - [33.2 What it costs and pays](#what-it-costs-and-pays-14)
+  - [33.3 What goes wrong](#what-goes-wrong-19)
+  - [33.4 Help and contacts](#help-and-contacts-17)
+- [34 North Macedonia](#north-macedonia)
+  - [34.1 Is it open, and how people go](#is-it-open-and-how-people-go-27)
+  - [34.2 What it costs and pays](#what-it-costs-and-pays-15)
+  - [34.3 What goes wrong](#what-goes-wrong-20)
+  - [34.4 Help and contacts](#help-and-contacts-18)
+- [35 Croatia](#croatia)
+  - [35.1 Is it open, and how people go](#is-it-open-and-how-people-go-28)
+  - [35.2 Help and contacts](#help-and-contacts-19)
+- [36 Bosnia and Herzegovina](#bosnia-and-herzegovina)
+  - [36.1 Is it open, and how people go](#is-it-open-and-how-people-go-29)
+- [37 Slovenia](#slovenia)
+  - [37.1 Is it open, and how people go](#is-it-open-and-how-people-go-30)
+- [38 Kosovo, Albania and Montenegro](#kosovo-albania-and-montenegro)
+  - [38.1 Is it open, and how people go](#is-it-open-and-how-people-go-31)
+- [39 Russia](#russia)
+  - [39.1 Is it open, and how people go](#is-it-open-and-how-people-go-32)
+  - [39.2 What goes wrong](#what-goes-wrong-21)
+  - [39.3 What it costs and pays](#what-it-costs-and-pays-16)
+  - [39.4 Help and contacts](#help-and-contacts-20)
+- [40 Belarus](#belarus)
+  - [40.1 Is it open, and how people go](#is-it-open-and-how-people-go-33)
+  - [40.2 What it costs and pays](#what-it-costs-and-pays-17)
+  - [40.3 Help and contacts](#help-and-contacts-21)
+- [41 Mongolia](#mongolia)
+  - [41.1 Is it open, and how people go](#is-it-open-and-how-people-go-34)
+  - [41.2 What it costs and pays](#what-it-costs-and-pays-18)
+  - [41.3 What goes wrong](#what-goes-wrong-22)
+  - [41.4 Help and contacts](#help-and-contacts-22)
+- [42 Algeria](#algeria)
+  - [42.1 Is it open, and how people go](#is-it-open-and-how-people-go-35)
 - [References](#references)
 
 <a id="in-one-minute"></a>
@@ -1510,22 +1511,28 @@ On 1 November 2025 immigration police at Dhaka airport stopped 22 of 30 workers 
 
 Nepal still gives Bangladeshis a visa on arrival, tourism sector people said in May 2026; a ticket under Tk 40,000 is hard to find <sup>[N186](#n186)</sup>. As SAARC citizens, Bangladeshis get a free visa of up to 30 days on their first visit in a visa year; after that a multiple-entry tourist visa costs US$30 for 15 days, US$50 for 30 days or US$125 for 90 days <sup>[145](#o145)</sup>. An extension costs US$45 for at least 15 days plus US$3 for each extra day, with a late fine of US$5 a day <sup>[145](#o145)</sup>. The Bangladesh Embassy in Kathmandu is at Basundhara, Ward No. 3, Chakrapath, phone +977 1 4970130 <sup>[146](#o146)</sup>. Brokers have flown young men promised Australia to Kathmandu instead and held them there for ransom (see [Australia](#australia)) <sup>[N47](#n47)</sup>.
 
+<a id="hong-kong"></a>
+
+## 27 Hong Kong
+
+BOESL, the government's own recruiting agency, sends women for house work. Its May 2026 notice asked for 150 women aged 22 to 45 with Cantonese or English and two years' experience, at HKD 5,100 a month, for Tk 1,85,510 paid to BOESL <sup>[147](#o147)</sup>. The rest is in the For women going abroad to work guide, Hong Kong.
+
 <a id="mauritius"></a>
 
-## 27 Mauritius
+## 28 Mauritius
 
 <a id="is-it-open-and-how-people-go-22"></a>
 
-### 27.1 Is it open, and how people go
+### 28.1 Is it open, and how people go
 
 **Yes, for some work.** Mauritius stopped new work permits for Bangladeshis in 2023, because many had left their employer to work illegally <sup>[N51](#n51)</sup>. It began again in September 2025 in trades short of workers, "notably" bakery, textiles and printing <sup>[N51](#n51)</sup>. Its labour minister told parliament this, a newspaper reported on 3 July 2026. 3,841 people were cleared from 1 January to 16 December 2026, against 31 in all of 2025 <sup>[23](#o23)</sup>. The biggest job name was "machine operator", 799, which doesn't say what machine <sup>[23](#o23)</sup>. About 510 were masons, 330 were for bakeries and 130 had a shop or store job <sup>[23](#o23)</sup>. 99 were women <sup>[23](#o23)</sup>. A clearance is permission to leave. It doesn't show who flew, who found the job or who was paid. Almost everyone there on these papers is new, so nobody knows yet how it ends.
 
 **The terms, in Mauritius's own guide for migrant workers (December 2025):**
 
-- The employer applies for the permit and pays every recruitment cost. You have nothing to pay <sup>[24](#o24)</sup>. This is so even if he hires you directly, without an agency in Mauritius <sup>[147](#o147)</sup>. Taking a fee from a worker can bring up to five years in prison, the US State Department says <sup>[N216](#n216)</sup>.
+- The employer applies for the permit and pays every recruitment cost. You have nothing to pay <sup>[24](#o24)</sup>. This is so even if he hires you directly, without an agency in Mauritius <sup>[148](#o148)</sup>. Taking a fee from a worker can bring up to five years in prison, the US State Department says <sup>[N216](#n216)</sup>.
 - Don't leave before you hold the work permit and the entry or residence permit <sup>[24](#o24)</sup>. Some workers were brought on tourist visas, and were easier to exploit <sup>[N216](#n216)</sup>.
 - You must be 20 to 60 years old <sup>[24](#o24)</sup>.
-- You get the contract before you leave, in a language you understand <sup>[147](#o147)</sup>.
+- You get the contract before you leave, in a language you understand <sup>[148](#o148)</sup>.
 
 The Prime Minister's office also checks each new application for a Bangladeshi <sup>[N51](#n51)</sup>.
 
@@ -1533,7 +1540,7 @@ The Prime Minister's office also checks each new application for a Bangladeshi <
 
 <a id="what-it-costs-and-pays-10"></a>
 
-### 27.2 What it costs and pays
+### 28.2 What it costs and pays
 
 This comes from nine YouTube videos on five channels, February 2025 to September 2026. A Bangladeshi who works there gives garment pay (Shimul Vlog 65), and two supermarket workers give their own (interviewed by Mauritius Bangla Explorer). The video maker who runs Mauritius Bd and lives there made five of the nine. No woman speaks, nor anyone who wasn't paid. It can't show how often things happen.
 
@@ -1564,7 +1571,7 @@ We found no one who tells his own pay from a building site or a hotel.
 
 <a id="what-goes-wrong-14"></a>
 
-### 27.3 What goes wrong
+### 28.3 What goes wrong
 
 - **You leave your employer.** Your permit is only for him. If you are away from the dormitory more than three days in a row, he may report you missing, and the permit is cancelled <sup>[24](#o24)</sup>. Working without one can bring a fine of Rs 1 lakh to 5 lakh and up to five years in prison <sup>[24](#o24)</sup>.
 - **A legal job change is possible but hard.** The new employer applies, and your present one must write that he doesn't object <sup>[24](#o24)</sup>. The labour ministry decides.
@@ -1575,20 +1582,20 @@ We found no one who tells his own pay from a building site or a hotel.
 **Before you pay**
 
 1. Get in writing: basic pay, hours, days off, what is cut for room and food, who pays the ticket.
-2. If an agency in Mauritius is named, look for it in the ministry's list of agencies that may recruit non-citizens, at empment-labour.govmu.org <sup>[148](#o148)</sup>. To have your permit checked, write to emp@govmu.org <sup>[24](#o24)</sup>.
-3. Ask the High Commission (below) if it has attested this company's demand letter. It checks the company's quota and housing papers <sup>[149 (2024)](#o149)</sup>.
+2. If an agency in Mauritius is named, look for it in the ministry's list of agencies that may recruit non-citizens, at empment-labour.govmu.org <sup>[149](#o149)</sup>. To have your permit checked, write to emp@govmu.org <sup>[24](#o24)</sup>.
+3. Ask the High Commission (below) if it has attested this company's demand letter. It checks the company's quota and housing papers <sup>[150 (2024)](#o150)</sup>.
 4. If an agency asks for lakhs, ask what each part is for. See "What is the most an agency may charge me?" in the FAQ.
 5. Pay nothing large until your permit has been checked. Keep your job until then <sup>[N220](#n220), [2:33](https://www.youtube.com/watch?v=oEW0TCOlDEE&t=153s)</sup>.
 
 <a id="help-and-contacts-13"></a>
 
-### 27.4 Help and contacts
+### 28.4 Help and contacts
 
 - **In danger?** Get among people first. Police: 999 or 148, day and night <sup>[24](#o24)</sup>. Trafficking victims can get a protected shelter and help to go home <sup>[24](#o24)</sup>. Tell the Unit below the same day, before three days pass.
 - **Not paid, bad housing, passport taken?** If it is safe, stay in the job and the dormitory while you complain. Special Migrant Workers Unit: +230 207 2600, extension 2212 <sup>[24](#o24)</sup>. Labour ministry: 86 003, 8:45 to 16:00 on office days <sup>[24](#o24)</sup>. Ask for an interpreter <sup>[24](#o24)</sup>. Keep your contract, pay slips and a list of days worked.
 - **He says he will send you home now?** He can't do it overnight. He must tell the labour ministry at least 20 working days before <sup>[24](#o24)</sup>. If he tries, call the Unit.
 - **The contract ends?** The employer must pay all he owes, unused leave too, and give you the ticket home <sup>[24](#o24)</sup>. He can renew the permit if you agree, but before it runs out <sup>[24](#o24)</sup>. Staying on after it can bring a fine of up to Rs 10 lakh and five years in prison <sup>[24](#o24)</sup>.
-- **Bangladesh High Commission, Port Louis:** 8th floor, Hennessey Court, Pope Hennessey Street, +230 212 9527. For workers: fsportlouis@probashi.gov.bd. Passports and other consular matters: consular.portlouis@mofa.gov.bd <sup>[150](#o150)</sup>. Your family can call 16135 in Bangladesh, free <sup>[45](#o45)</sup>.
+- **Bangladesh High Commission, Port Louis:** 8th floor, Hennessey Court, Pope Hennessey Street, +230 212 9527. For workers: fsportlouis@probashi.gov.bd. Passports and other consular matters: consular.portlouis@mofa.gov.bd <sup>[151](#o151)</sup>. Your family can call 16135 in Bangladesh, free <sup>[45](#o45)</sup>.
 
 > **Need to know**
 > - Has the agreement been signed since June 2026, and which agencies may recruit under it?
@@ -1598,34 +1605,34 @@ We found no one who tells his own pay from a building site or a hotel.
 
 <a id="seychelles"></a>
 
-## 28 Seychelles
+## 29 Seychelles
 
 <a id="is-it-open-and-how-people-go-23"></a>
 
-### 28.1 Is it open, and how people go
+### 29.1 Is it open, and how people go
 
-**Ask BOESL and BMET first.** In October 2019 Seychelles and Bangladesh agreed that employers there hire Bangladeshis only through BOESL, the government recruiting company, and BMET, the office that clears workers to leave <sup>[26 (2019)](#o26)</sup>. The employer pays all your travel, there and back <sup>[151 (2019)](#o151)</sup>. The agreement was for four years, until October 2023, and could be renewed <sup>[26 (2019)](#o26)</sup>. We found no word that it was renewed or ended.
+**Ask BOESL and BMET first.** In October 2019 Seychelles and Bangladesh agreed that employers there hire Bangladeshis only through BOESL, the government recruiting company, and BMET, the office that clears workers to leave <sup>[26 (2019)](#o26)</sup>. The employer pays all your travel, there and back <sup>[152 (2019)](#o152)</sup>. The agreement was for four years, until October 2023, and could be renewed <sup>[26 (2019)](#o26)</sup>. We found no word that it was renewed or ended.
 
 **People do go.** 1,352 were cleared from 1 January to 16 December 2026, against 1,143 in 2025 <sup>[23](#o23)</sup>. The biggest job names were mason, 274, carpenter, 153, and farm worker, 119 <sup>[23](#o23)</sup>. 6 were women <sup>[23](#o23)</sup>. A clearance is permission to leave. It doesn't show who flew, who was paid, or whether a private agency sent them.
 
 **If an agency offers you a job in Seychelles,** ask before you pay anything:
 
 1. Ask BOESL and BMET: "May this agency send people to Seychelles now? Who pays the ticket?" Get the answer in writing. You can call 16135, free <sup>[45](#o45)</sup>.
-2. Ask the agency: "The 2019 agreement says the employer pays my travel both ways. Why do you ask me for it?" In September 2021 BMET's head said workers need pay no migration cost at all <sup>[N226 (2021)](#n226)</sup>. In 2019 BOESL and BMET said they take a service charge, mainly from the worker <sup>[152 (2019)](#o152)</sup>.
-3. Ask for the Gainful Occupation Permit (GOP), the work permit. It is for one job with one employer <sup>[153](#o153)</sup>. In 2019 the Consulate of Seychelles in Dhaka had to endorse it <sup>[151 (2019)](#o151)</sup>. Ask if it has. Seychelles' Employment Department (below) can tell you if the GOP is real.
-4. Ask for the contract: the job, pay, hours, days off, room, food money, tax, ticket home. By the 2019 rules you need it attested by Seychelles' Employment Department before you may enter, with the smart card, a police clearance and the GOP <sup>[151 (2019)](#o151)</sup>.
+2. Ask the agency: "The 2019 agreement says the employer pays my travel both ways. Why do you ask me for it?" In September 2021 BMET's head said workers need pay no migration cost at all <sup>[N226 (2021)](#n226)</sup>. In 2019 BOESL and BMET said they take a service charge, mainly from the worker <sup>[153 (2019)](#o153)</sup>.
+3. Ask for the Gainful Occupation Permit (GOP), the work permit. It is for one job with one employer <sup>[154](#o154)</sup>. In 2019 the Consulate of Seychelles in Dhaka had to endorse it <sup>[152 (2019)](#o152)</sup>. Ask if it has. Seychelles' Employment Department (below) can tell you if the GOP is real.
+4. Ask for the contract: the job, pay, hours, days off, room, food money, tax, ticket home. By the 2019 rules you need it attested by Seychelles' Employment Department before you may enter, with the smart card, a police clearance and the GOP <sup>[152 (2019)](#o152)</sup>.
 
-**How the permit works.** Only an employer can apply <sup>[153](#o153)</sup>. He must advertise the job and show that no local person is available <sup>[153](#o153)</sup>. Immigration takes three months, sometimes four, says Sharif Hossain, a Bangladeshi who works there (his own channel, November 2026) <sup>[N227](#n227), [3:06](https://www.youtube.com/watch?v=Py3lNWlhzlE&t=186s)</sup>. The 2019 agreement also asks you to speak basic English <sup>[151 (2019)](#o151)</sup>.
+**How the permit works.** Only an employer can apply <sup>[154](#o154)</sup>. He must advertise the job and show that no local person is available <sup>[154](#o154)</sup>. Immigration takes three months, sometimes four, says Sharif Hossain, a Bangladeshi who works there (his own channel, November 2026) <sup>[N227](#n227), [3:06](https://www.youtube.com/watch?v=Py3lNWlhzlE&t=186s)</sup>. The 2019 agreement also asks you to speak basic English <sup>[152 (2019)](#o152)</sup>.
 
 **What is false**
 
-- "Come as a tourist, we change it to a work permit." Agencies do promise this <sup>[N227](#n227), [2:16](https://www.youtube.com/watch?v=Py3lNWlhzlE&t=136s)</sup>. It can't be changed there, Sharif Hossain says (October 2025) <sup>[N228](#n228), [5:28](https://www.youtube.com/watch?v=GIfAbozT_eE&t=328s)</sup>. Working without a GOP is an offence <sup>[153](#o153)</sup>.
+- "Come as a tourist, we change it to a work permit." Agencies do promise this <sup>[N227](#n227), [2:16](https://www.youtube.com/watch?v=Py3lNWlhzlE&t=136s)</sup>. It can't be changed there, Sharif Hossain says (October 2025) <sup>[N228](#n228), [5:28](https://www.youtube.com/watch?v=GIfAbozT_eE&t=328s)</sup>. Working without a GOP is an offence <sup>[154](#o154)</sup>.
 - Adverts for 100 building workers, or for many cleaners or shop staff <sup>[N227](#n227), [4:31](https://www.youtube.com/watch?v=Py3lNWlhzlE&t=271s)</sup>. Be very careful with these. In 2026 only 6 people were cleared with a cleaning job on the paper and 17 with a shop or store job <sup>[23](#o23)</sup>.
 - Forged GOPs. Sharif Hossain found the same number on two people's papers (February 2026) <sup>[N229](#n229), [2:04](https://www.youtube.com/watch?v=mzH85YsVlHI&t=124s)</sup>.
 
 <a id="what-it-costs-and-pays-11"></a>
 
-### 28.2 What it costs and pays
+### 29.2 What it costs and pays
 
 This comes from eight YouTube videos on three channels, May 2025 to November 2026. Two Bangladeshis who work there speak: Sharif Hossain, who made five of the videos, and Ashik (AR ASHIK VLOGS). The third is the presenter of K Danger2, who doesn't say he lives there. No mason, no woman and no one who came home speaks. Sharif Hossain calls the agencies fake <sup>[N228](#n228), [2:56](https://www.youtube.com/watch?v=GIfAbozT_eE&t=176s)</sup> and says he sells no visas <sup>[N228](#n228), [5:40](https://www.youtube.com/watch?v=GIfAbozT_eE&t=340s)</sup>. He also says that people like him find jobs there for others <sup>[N227](#n227), [2:51](https://www.youtube.com/watch?v=Py3lNWlhzlE&t=171s)</sup>. So weigh what he says about agencies. It can't show how often things happen.
 
@@ -1633,7 +1640,7 @@ This comes from eight YouTube videos on three channels, May 2025 to November 202
 
 **Pay, with the hours.** SCR 1 is Tk 8.80 <sup>[N198](#n198)</sup>.
 
-- **The law:** at least SCR 40.95 an hour (August 2026) <sup>[154](#o154)</sup>. For 8 hours a day, six days a week, that is about SCR 8,500 a month, or Tk 75,000.
+- **The law:** at least SCR 40.95 an hour (August 2026) <sup>[155](#o155)</sup>. For 8 hours a day, six days a week, that is about SCR 8,500 a month, or Tk 75,000.
 - **Farm, building, garden, cleaning (2025):** SCR 8,000 to 9,000 a month for 8 hours a day, says Sharif Hossain <sup>[N228](#n228), [4:15](https://www.youtube.com/watch?v=GIfAbozT_eE&t=255s)</sup>. On farms that is six days a week <sup>[N231](#n231), [3:09](https://www.youtube.com/watch?v=K2gjOhe3QS8&t=189s)</sup>. So this is about the minimum. For a 48-hour week, SCR 8,000 is below it.
 - **Restaurant (2025):** 9 to 10 hours a day, SCR 9,000 to 12,000 or more <sup>[N228](#n228), [3:36](https://www.youtube.com/watch?v=GIfAbozT_eE&t=216s)</sup>.
 - **Ashik's own month (AR ASHIK VLOGS, May 2025):** SCR 14,802 with overtime, SCR 12,931 after tax <sup>[N232](#n232), [3:59](https://www.youtube.com/watch?v=UnjgZyWcpB4&t=239s), [5:21](https://www.youtube.com/watch?v=UnjgZyWcpB4&t=321s)</sup>. Other months it is SCR 10,000 to 14,000 <sup>[N233](#n233), [4:00](https://www.youtube.com/watch?v=S4Kh6LshyzQ&t=240s)</sup>. He doesn't name his job or hours.
@@ -1641,7 +1648,7 @@ This comes from eight YouTube videos on three channels, May 2025 to November 202
 **What comes off, and what you spend:**
 
 - Tax: 15% of basic pay under SCR 10,000, says Ashik <sup>[N232](#n232), [4:32](https://www.youtube.com/watch?v=UnjgZyWcpB4&t=272s)</sup>. From SCR 8,500 that leaves 7,225, or about Tk 64,000.
-- Room: the company gives it <sup>[N233](#n233), [2:11](https://www.youtube.com/watch?v=S4Kh6LshyzQ&t=131s)</sup>. By the 2019 agreement it also pays for medical care <sup>[151 (2019)](#o151)</sup>.
+- Room: the company gives it <sup>[N233](#n233), [2:11](https://www.youtube.com/watch?v=S4Kh6LshyzQ&t=131s)</sup>. By the 2019 agreement it also pays for medical care <sup>[152 (2019)](#o152)</sup>.
 - Food: where the company doesn't cook, it gives SCR 1,000 to 2,000 a month <sup>[N231](#n231), [3:29](https://www.youtube.com/watch?v=K2gjOhe3QS8&t=209s), [N233](#n233), [2:11](https://www.youtube.com/watch?v=S4Kh6LshyzQ&t=131s)</sup>. Nobody says if that is enough.
 - Phone: about SCR 500 <sup>[N234](#n234), [0:31](https://www.youtube.com/watch?v=PCvnH1H1DvM&t=31s)</sup>.
 
@@ -1649,21 +1656,21 @@ Nobody says what is left to send home. Ask someone who works for that company no
 
 <a id="what-goes-wrong-15"></a>
 
-### 28.3 What goes wrong
+### 29.3 What goes wrong
 
 - **Unpaid wages and mistreatment have happened before.** Seychelles took no new Bangladeshi workers for a year from October 2018, after several cases of mistreatment by employers <sup>[26 (2019)](#o26)</sup>. In 2018 a Bangladeshi there got three years in prison for trafficking four people. He had cheated them of money and forced them to work <sup>[N235 (2018)](#n235)</sup>.
 - **Late pay.** In February 2026 Sharif Hossain, who works there, said on his channel that one building company owned by a Bangladeshi pays only every three months, and sends home those who complain <sup>[N229](#n229), [0:54](https://www.youtube.com/watch?v=mzH85YsVlHI&t=54s), [0:57](https://www.youtube.com/watch?v=mzH85YsVlHI&t=57s)</sup>. He says it pays them off when they go <sup>[N229](#n229), [5:28](https://www.youtube.com/watch?v=mzH85YsVlHI&t=328s)</sup>. This is his accusation. We haven't heard the company.
-- **You can't just change jobs.** Since 2021 only workers made redundant, or whose contract has ended, can be considered for a new employer <sup>[155 (2021)](#o155)</sup>. If your GOP is cancelled or runs out, you can be sent home as a "prohibited immigrant" <sup>[153](#o153)</sup>.
+- **You can't just change jobs.** Since 2021 only workers made redundant, or whose contract has ended, can be considered for a new employer <sup>[156 (2021)](#o156)</sup>. If your GOP is cancelled or runs out, you can be sent home as a "prohibited immigrant" <sup>[154](#o154)</sup>.
 - **Little time for your own papers.** Sharif Hossain gets half a working day a month to go to the bank and immigration <sup>[N234](#n234), [0:52](https://www.youtube.com/watch?v=PCvnH1H1DvM&t=52s)</sup>. Some companies give public holidays and some don't <sup>[N233](#n233), [3:30](https://www.youtube.com/watch?v=S4Kh6LshyzQ&t=210s)</sup>.
 
 <a id="help-and-contacts-14"></a>
 
-### 28.4 Help and contacts
+### 29.4 Help and contacts
 
-- **In danger?** Get among people first. Call 999, for police, ambulance and fire <sup>[156](#o156)</sup>.
-- **Not paid?** If you are safe, complain while you still work there and the GOP still runs. Employment Department: +248 429 7200, contact@employment.gov.sc <sup>[153](#o153)</sup>. Its helplines are +248 280 4041 and +248 282 3400 <sup>[153](#o153)</sup>. Keep a list of days worked. Ask also if your employer has handed in your contract to be attested: he must do it after your first month <sup>[153](#o153)</sup>.
-- **The contract is ending?** Ask the employer in writing, two months before, if he will renew the GOP. If he won't, ask the Employment Department about a new employer before it runs out. After that you are there illegally. Ask him for the ticket home: the 2019 agreement puts it on him <sup>[151 (2019)](#o151)</sup>.
-- **Bangladesh has no embassy there.** The High Commission in Port Louis, Mauritius, covers Seychelles <sup>[157](#o157)</sup>: +230 212 9527. For workers: fsportlouis@probashi.gov.bd <sup>[150](#o150)</sup>.
+- **In danger?** Get among people first. Call 999, for police, ambulance and fire <sup>[157](#o157)</sup>.
+- **Not paid?** If you are safe, complain while you still work there and the GOP still runs. Employment Department: +248 429 7200, contact@employment.gov.sc <sup>[154](#o154)</sup>. Its helplines are +248 280 4041 and +248 282 3400 <sup>[154](#o154)</sup>. Keep a list of days worked. Ask also if your employer has handed in your contract to be attested: he must do it after your first month <sup>[154](#o154)</sup>.
+- **The contract is ending?** Ask the employer in writing, two months before, if he will renew the GOP. If he won't, ask the Employment Department about a new employer before it runs out. After that you are there illegally. Ask him for the ticket home: the 2019 agreement puts it on him <sup>[152 (2019)](#o152)</sup>.
+- **Bangladesh has no embassy there.** The High Commission in Port Louis, Mauritius, covers Seychelles <sup>[158](#o158)</sup>: +230 212 9527. For workers: fsportlouis@probashi.gov.bd <sup>[151](#o151)</sup>.
 
 > **Need to know**
 > - Is the 2019 agreement still in force, and may private agencies send people now?
@@ -1672,29 +1679,29 @@ Nobody says what is left to send home. Ask someone who works for that company no
 
 <a id="indonesia"></a>
 
-## 29 Indonesia
+## 30 Indonesia
 
 <a id="what-goes-wrong-16"></a>
 
-### 29.1 What goes wrong
+### 30.1 What goes wrong
 
 On Monday 31 August 2026 Indonesia's navy detained 16 migrants, 8 of them Bangladeshi, crossing illegally from Malaysia to Riau province by speedboat, at Pantai Purnama, West Dumai, acting on intelligence about an illegal landing point <sup>[N236](#n236)</sup>.
 
 <a id="bulgaria"></a>
 
-## 30 Bulgaria
+## 31 Bulgaria
 
 <a id="is-it-open-and-how-people-go-24"></a>
 
-### 30.1 Is it open, and how people go
+### 31.1 Is it open, and how people go
 
-**Open, for small numbers.** Bangladesh cleared 463 people for Bulgaria in 2024, 284 in 2025, and 352 from 1 January to 16 December 2026 <sup>[158](#o158)</sup>. Over half had "a casual worker" on the paper, which doesn't say the work <sup>[158](#o158)</sup>. A clearance is permission to leave. It doesn't show who flew or who found the job.
+**Open, for small numbers.** Bangladesh cleared 463 people for Bulgaria in 2024, 284 in 2025, and 352 from 1 January to 16 December 2026 <sup>[159](#o159)</sup>. Over half had "a casual worker" on the paper, which doesn't say the work <sup>[159](#o159)</sup>. A clearance is permission to leave. It doesn't show who flew or who found the job.
 
 **The visa for work is the long-stay D visa:**
 
 1. <a id="is-it-open-and-how-people-go-24-item-1"></a>**The employer gets your work permit approved in Bulgaria first.** Only then do you ask for the visa <sup>[N237](#n237)</sup>.
-2. <a id="is-it-open-and-how-people-go-24-item-2"></a>**You take the visa papers to India.** Bulgaria has no embassy in Bangladesh, and its embassy in New Delhi covers Bangladesh <sup>[159](#o159)</sup>. A centre planned for Dhaka in 2024 <sup>[N238 (2024)](#n238)</sup> hasn't opened for work visas, as far as we can find. The Bangladeshi in Bulgaria who runs the channel RAJU 3.0, and helps a company bring workers, said in July 2026 that you can't get the visa from Bangladesh <sup>[N239](#n239), [3:29](https://www.youtube.com/watch?v=5B2_F5NVa4g&t=209s)</sup>. A study adviser was told the same about student visas in September 2026 <sup>[N240](#n240)</sup>.
-3. <a id="is-it-open-and-how-people-go-24-item-3"></a>**Hand them in at a VFS centre there.** VFS is the company that takes visa papers for the embassy. Since November 2025 it takes Bulgaria's long-stay visa papers in New Delhi, Kolkata, Mumbai, Chennai, Bengaluru and Ahmedabad <sup>[160](#o160), [N241](#n241)</sup>. The interview is by video at the centre <sup>[160](#o160)</sup>, a few days later, says the man who runs RAJU 3.0 <sup>[N239](#n239), [5:38](https://www.youtube.com/watch?v=5B2_F5NVa4g&t=338s)</sup>. Book on visa.vfsglobal.com/ind/en/bgr <sup>[N241](#n241)</sup>. The embassy's news doesn't name Bangladesh <sup>[160](#o160)</sup>, and an undated VFS page sends Bangladeshis to the embassy <sup>[N242](#n242)</sup>. So email consular.delhi@mfa.bg first <sup>[159](#o159)</sup>. Ask which centre takes a Bangladeshi passport and which Indian visa you need, and keep the answer.
+2. <a id="is-it-open-and-how-people-go-24-item-2"></a>**You take the visa papers to India.** Bulgaria has no embassy in Bangladesh, and its embassy in New Delhi covers Bangladesh <sup>[160](#o160)</sup>. A centre planned for Dhaka in 2024 <sup>[N238 (2024)](#n238)</sup> hasn't opened for work visas, as far as we can find. The Bangladeshi in Bulgaria who runs the channel RAJU 3.0, and helps a company bring workers, said in July 2026 that you can't get the visa from Bangladesh <sup>[N239](#n239), [3:29](https://www.youtube.com/watch?v=5B2_F5NVa4g&t=209s)</sup>. A study adviser was told the same about student visas in September 2026 <sup>[N240](#n240)</sup>.
+3. <a id="is-it-open-and-how-people-go-24-item-3"></a>**Hand them in at a VFS centre there.** VFS is the company that takes visa papers for the embassy. Since November 2025 it takes Bulgaria's long-stay visa papers in New Delhi, Kolkata, Mumbai, Chennai, Bengaluru and Ahmedabad <sup>[161](#o161), [N241](#n241)</sup>. The interview is by video at the centre <sup>[161](#o161)</sup>, a few days later, says the man who runs RAJU 3.0 <sup>[N239](#n239), [5:38](https://www.youtube.com/watch?v=5B2_F5NVa4g&t=338s)</sup>. Book on visa.vfsglobal.com/ind/en/bgr <sup>[N241](#n241)</sup>. The embassy's news doesn't name Bangladesh <sup>[161](#o161)</sup>, and an undated VFS page sends Bangladeshis to the embassy <sup>[N242](#n242)</sup>. So email consular.delhi@mfa.bg first <sup>[160](#o160)</sup>. Ask which centre takes a Bangladeshi passport and which Indian visa you need, and keep the answer.
 4. <a id="is-it-open-and-how-people-go-24-item-4"></a>**You pay the visa fee, EUR 100** <sup>[N237](#n237)</sup>.
 5. <a id="is-it-open-and-how-people-go-24-item-5"></a>**After you land, ask for the residence permit** at the migration office, at least 2 weeks before your visa ends. The visa lasts 6 months <sup>[N237](#n237)</sup>.
 
@@ -1702,7 +1709,7 @@ The man who runs RAJU 3.0 says it takes five to seven months in all (August 2026
 
 **The seasonal visa is different.** The presenter of Nazmul The Great says (June 2026) it is the common one, for six or nine months. He says you get no long-stay card, and when it ends you are there illegally if you stay <sup>[N244](#n244), [3:09](https://www.youtube.com/watch?v=xjC98pXHVgU&t=189s), [2:57](https://www.youtube.com/watch?v=xjC98pXHVgU&t=177s)</sup>. Ask which visa you are paying for.
 
-**What Schengen changed.** Bulgaria joined fully on 1 January 2025 <sup>[161](#o161)</sup>. With a residence permit you can visit the other Schengen countries for up to 90 days in any 180 <sup>[162](#o162)</sup>. It isn't a permit to work there.
+**What Schengen changed.** Bulgaria joined fully on 1 January 2025 <sup>[162](#o162)</sup>. With a residence permit you can visit the other Schengen countries for up to 90 days in any 180 <sup>[163](#o163)</sup>. It isn't a permit to work there.
 
 **Students:** in December 2024 Bulgaria let Bangladeshi students apply at its embassies in Hanoi and Jakarta, and agreed to take work visa applications at convenient embassies <sup>[N238 (2024)](#n238)</sup>. We found nobody who used that for work.
 
@@ -1711,7 +1718,7 @@ The man who runs RAJU 3.0 says it takes five to seven months in all (August 2026
 
 <a id="what-it-costs-and-pays-12"></a>
 
-### 30.2 What it costs and pays
+### 31.2 What it costs and pays
 
 This part and the next use six videos, May 2025 to October 2026, from three channels. A Bangladeshi in Bulgaria made four of them on his channel RAJU 3.0, and he helps a company bring workers <sup>[N245](#n245), [9:03](https://www.youtube.com/watch?v=hDRa3t2cCck&t=543s)</sup>. The only people who tell of their own work visa are newcomers, two days after landing <sup>[N246](#n246), [0:20](https://www.youtube.com/watch?v=DIs-SDwO5eU&t=20s)</sup>. It can't show how often things happen. Nobody who wasn't paid speaks, no woman, and nobody who came home.
 
@@ -1726,7 +1733,7 @@ This part and the next use six videos, May 2025 to October 2026, from three chan
 
 <a id="what-goes-wrong-17"></a>
 
-### 30.3 What goes wrong
+### 31.3 What goes wrong
 
 **You bought the wrong visa.** People don't know which visa is seasonal, the presenter of Nazmul The Great says (June 2026), and agencies don't tell them <sup>[N244](#n244), [3:09](https://www.youtube.com/watch?v=xjC98pXHVgU&t=189s)</sup>.
 
@@ -1751,7 +1758,7 @@ These four are our own advice.
 
 <a id="help-and-contacts-15"></a>
 
-### 30.4 Help and contacts
+### 31.4 Help and contacts
 
 **The company drops you.** A new law of 1 December 2026 gives you time, if you are quick. It took effect on 5 December, a law firm says <sup>[N9](#n9)</sup>. It is so new that we don't know how offices apply it.
 
@@ -1764,11 +1771,11 @@ These four are our own advice.
 - **Your job ended before 5 December:** the old rule may apply, and your right to stay may have ended that day <sup>[N9](#n9)</sup>. See a lawyer now.
 - **Seasonal workers** aren't covered by these rules <sup>[N9](#n9)</sup>. See a lawyer before your visa ends.
 
-**Not paid, or too many hours:** the General Labour Inspectorate, 0700 17 670, or a complaint form on gli.government.bg <sup>[163](#o163)</sup>.
+**Not paid, or too many hours:** the General Labour Inspectorate, 0700 17 670, or a complaint form on gli.government.bg <sup>[164](#o164)</sup>.
 
-**In danger, locked in, or your passport is taken:** get to a safe place, then call 112, free <sup>[54](#o54)</sup>. Then the Bangladesh Embassy in Bucharest, Romania, which also covers Bulgaria <sup>[159](#o159)</sup>: consular service +40 753 385 877, office +40 374 469 050, mission.bucharest@mofa.gov.bd <sup>[164](#o164)</sup>.
+**In danger, locked in, or your passport is taken:** get to a safe place, then call 112, free <sup>[54](#o54)</sup>. Then the Bangladesh Embassy in Bucharest, Romania, which also covers Bulgaria <sup>[160](#o160)</sup>: consular service +40 753 385 877, office +40 374 469 050, mission.bucharest@mofa.gov.bd <sup>[165](#o165)</sup>.
 
-**Bulgaria's embassy in New Delhi:** 16/17 Chandragupta Marg, Chanakyapuri, New Delhi 110021 <sup>[159](#o159)</sup>. Phone +91 966 776 5100, consular.delhi@mfa.bg. Its own page still gives visa hours, Monday to Thursday, 10:00 to 15:00, by email appointment <sup>[159](#o159)</sup>. The page is undated and VFS now takes the papers, so ask first.
+**Bulgaria's embassy in New Delhi:** 16/17 Chandragupta Marg, Chanakyapuri, New Delhi 110021 <sup>[160](#o160)</sup>. Phone +91 966 776 5100, consular.delhi@mfa.bg. Its own page still gives visa hours, Monday to Thursday, 10:00 to 15:00, by email appointment <sup>[160](#o160)</sup>. The page is undated and VFS now takes the papers, so ask first.
 
 **From Bangladesh:** 16135, free <sup>[45](#o45)</sup>.
 
@@ -1780,13 +1787,13 @@ These four are our own advice.
 
 <a id="romania"></a>
 
-## 31 Romania
+## 32 Romania
 
 <a id="if-your-papers-have-ended"></a>
 
-### 31.1 If your papers have ended
+### 32.1 If your papers have ended
 
-There is one way back, and it closes on **31 December 2026** <sup>[1](#o1), [165](#o165)</sup>. It is only for people who:
+There is one way back, and it closes on **31 December 2026** <sup>[1](#o1), [166](#o166)</sup>. It is only for people who:
 
 - came on a work visa or had a residence permit for work, and it ended <sup>[1](#o1)</sup>;
 - have no return decision (an order to leave) against them <sup>[1](#o1)</sup>, and no alert in the Schengen system <sup>[1](#o1)</sup>;
@@ -1797,17 +1804,17 @@ It isn't for people who came on a student or visit visa <sup>[1](#o1)</sup>, or 
 **You gave your address in time:**
 
 - **A new employer, or his agency, must send the request** on workinromania.gov.ro. You can't send it yourself <sup>[1](#o1)</sup>. Ask him today for the date and proof that it was sent. He must be on the list "R.A.S.": look him up on the same site, under "Registre". The job must be on the shortage list: look under "Ocupații deficitare" <sup>[1](#o1)</sup>. The site was closed for these requests from mid-September, but is open again since 11 November <sup>[N8](#n8)</sup>. So "the site is closed" is no reason to wait.
-- **Have ready:** your passport (if it has ended, proof that you asked the Embassy for a new one) <sup>[1](#o1)</sup>, the paper you got when you gave your address <sup>[N7](#n7)</sup>, your new contract, your police certificate <sup>[1](#o1)</sup>, and proof that the fees are paid <sup>[1](#o1)</sup>. The immigration office's page gives 265 lei for the card, and EUR 120 as a consular fee for a first work permit <sup>[166](#o166)</sup>. Ask if you must pay both.
+- **Have ready:** your passport (if it has ended, proof that you asked the Embassy for a new one) <sup>[1](#o1)</sup>, the paper you got when you gave your address <sup>[N7](#n7)</sup>, your new contract, your police certificate <sup>[1](#o1)</sup>, and proof that the fees are paid <sup>[1](#o1)</sup>. The immigration office's page gives 265 lei for the card, and EUR 120 as a consular fee for a first work permit <sup>[167](#o167)</sup>. Ask if you must pay both.
 - **Don't start work yet.** Your start date is set only after the new permit is given <sup>[1](#o1)</sup>.
-- **In Bucharest,** the immigration office takes papers at Grand Arena Mall, Bulevardul Metalurgiei 12-18, Sector 4, on working days from 08:30 to 14:30. For work questions: +40 21 303 7080, extension 36106, or dimb.igi@mai.gov.ro <sup>[167](#o167)</sup>.
+- **In Bucharest,** the immigration office takes papers at Grand Arena Mall, Bulevardul Metalurgiei 12-18, Sector 4, on working days from 08:30 to 14:30. For work questions: +40 21 303 7080, extension 36106, or dimb.igi@mai.gov.ro <sup>[168](#o168)</sup>.
 
 **You missed June, or you aren't sure:**
 
-- **We found no second chance.** The immigration office closed that step <sup>[168](#o168)</sup>. 231 Bangladeshis had come in time <sup>[168](#o168)</sup>. Don't pay anyone who says he can still put you on the list.
-- **Don't walk into an immigration office unchecked.** First ask a lawyer or the Bangladesh Embassy to find out if there is a return decision against you. The Embassy's consular service: +40 753 385 877 <sup>[164](#o164)</sup>. A Romanian legal aid group said in May 2026 that some people learned of theirs only at the desk. They were held, their phones were taken, and they left on the first plane <sup>[N7](#n7)</sup>. The office says it rules out that people don't know <sup>[N7](#n7)</sup>. A lawyer can check with your written authority, but it costs a lot <sup>[N7](#n7)</sup>.
-- In June the office said people with no return decision who came to declare their address wouldn't be sent back <sup>[169](#o169)</sup>. We found no such promise for people who come now.
-- **If you go home,** a return decision can come with a ban on coming back <sup>[170 (2023)](#o170)</sup>. After up to a year without papers it is usually 6 months to 1 year, and longer stays bring longer bans <sup>[170 (2023)](#o170)</sup>. If you don't leave by the date in the decision, one year is added <sup>[170 (2023)](#o170)</sup>.
-- Staying and working without papers can end in being taken out under escort: 554 foreigners were, from January to November 2026 <sup>[171](#o171)</sup>.
+- **We found no second chance.** The immigration office closed that step <sup>[169](#o169)</sup>. 231 Bangladeshis had come in time <sup>[169](#o169)</sup>. Don't pay anyone who says he can still put you on the list.
+- **Don't walk into an immigration office unchecked.** First ask a lawyer or the Bangladesh Embassy to find out if there is a return decision against you. The Embassy's consular service: +40 753 385 877 <sup>[165](#o165)</sup>. A Romanian legal aid group said in May 2026 that some people learned of theirs only at the desk. They were held, their phones were taken, and they left on the first plane <sup>[N7](#n7)</sup>. The office says it rules out that people don't know <sup>[N7](#n7)</sup>. A lawyer can check with your written authority, but it costs a lot <sup>[N7](#n7)</sup>.
+- In June the office said people with no return decision who came to declare their address wouldn't be sent back <sup>[170](#o170)</sup>. We found no such promise for people who come now.
+- **If you go home,** a return decision can come with a ban on coming back <sup>[171 (2023)](#o171)</sup>. After up to a year without papers it is usually 6 months to 1 year, and longer stays bring longer bans <sup>[171 (2023)](#o171)</sup>. If you don't leave by the date in the decision, one year is added <sup>[171 (2023)](#o171)</sup>.
+- Staying and working without papers can end in being taken out under escort: 554 foreigners were, from January to November 2026 <sup>[172](#o172)</sup>.
 
 > **Need to know**
 > - Will Romania give more time after 31 December, or take people who missed June? We found nothing on 17 December 2026.
@@ -1815,11 +1822,11 @@ It isn't for people who came on a student or visit visa <sup>[1](#o1)</sup>, or 
 
 <a id="is-it-open-and-how-people-go-25"></a>
 
-### 31.2 Is it open, and how people go
+### 32.2 Is it open, and how people go
 
 **Open again, but only just.** A new law started on 27 April 2026 <sup>[N249](#n249)</sup>. In mid-September the government's website stopped taking requests for ordinary jobs, after a court suspended the list of allowed jobs <sup>[N8](#n8)</sup>. On 11 November the labour minister said it works again <sup>[N8](#n8)</sup>. Three days later the Bangladeshi in Bucharest who runs the channel Parvez The European said no permit had started yet, though agencies were already taking files and money <sup>[N250](#n250), [0:16](https://www.youtube.com/watch?v=DXqlAQoOyyo&t=16s)</sup>.
 
-Bangladesh cleared 9,863 people for Romania in 2023, 1,155 in 2025, and 1,376 from 1 January to 16 December 2026 <sup>[158](#o158)</sup>. A clearance is permission to leave. It doesn't show who flew or who found the job.
+Bangladesh cleared 9,863 people for Romania in 2023, 1,155 in 2025, and 1,376 from 1 January to 16 December 2026 <sup>[159](#o159)</sup>. A clearance is permission to leave. It doesn't show who flew or who found the job.
 
 **The visa for ordinary work is the D/AM2:**
 
@@ -1827,13 +1834,13 @@ Bangladesh cleared 9,863 people for Romania in 2023, 1,155 in 2025, and 1,376 fr
 2. <a id="is-it-open-and-how-people-go-25-item-2"></a>**A licensed agency in Romania, or a licensed employer, sends the request** on workinromania.gov.ro. You can't send it yourself <sup>[3](#o3)</sup>.
 3. <a id="is-it-open-and-how-people-go-25-item-3"></a>**You go in person to the embassy** and give fingerprints <sup>[3](#o3)</sup>. Bring a police certificate, translated and legalised, and travel health insurance of at least EUR 30,000 <sup>[3](#o3)</sup>. You may also have to show money equal to the minimum pay for 90 days, about 12,975 lei or Tk 3.7 lakh <sup>[3](#o3), [N251](#n251)</sup>.
 4. <a id="is-it-open-and-how-people-go-25-item-4"></a>**You pay the visa fee, EUR 300** <sup>[1](#o1)</sup>.
-5. <a id="is-it-open-and-how-people-go-25-item-5"></a>**After you land, ask the immigration office for the residence permit.** The visa lasts 90 days <sup>[172](#o172)</sup>. Hand in the papers at least 30 days before it ends <sup>[166](#o166)</sup>. The permit follows your contract, for at most 2 years at a time <sup>[1](#o1)</sup>.
+5. <a id="is-it-open-and-how-people-go-25-item-5"></a>**After you land, ask the immigration office for the residence permit.** The visa lasts 90 days <sup>[173](#o173)</sup>. Hand in the papers at least 30 days before it ends <sup>[167](#o167)</sup>. The permit follows your contract, for at most 2 years at a time <sup>[1](#o1)</sup>.
 
 **Where the embassy is.** Romania has no visa office in Dhaka <sup>[N252](#n252)</sup>. The presenter of Chanchal Insight said in December 2026 that work visas and the interview are in New Delhi <sup>[N253](#n253), [2:32](https://www.youtube.com/watch?v=g_-adiUpnZI&t=152s)</sup>. A Bangladeshi whose company refused him at the airport in Romania also had his interview in India (Vlogs by Rafik, September 2025) <sup>[N254](#n254), [0:38](https://www.youtube.com/watch?v=Km2wgzGewR4&t=38s)</sup>. So you need an Indian visa. For student and family visas, the papers can also go to Kuala Lumpur, Hanoi or Bangkok <sup>[N255](#n255)</sup>.
 
 **Was your permit asked for before 27 April 2026?** The old rules still apply <sup>[1](#o1)</sup>. You must ask for the visa within 180 days of the day the employer got the permit <sup>[1](#o1)</sup>. Find out that date now.
 
-**What Schengen changed.** Romania joined fully on 1 January 2025 <sup>[161](#o161)</sup>. With a residence permit you can visit the other member countries for up to 90 days in any 180 <sup>[162](#o162)</sup>. With only the 90-day work visa, ask the immigration office before you travel. Neither lets you work there: your papers are for an employer in Romania <sup>[1](#o1)</sup>.
+**What Schengen changed.** Romania joined fully on 1 January 2025 <sup>[162](#o162)</sup>. With a residence permit you can visit the other member countries for up to 90 days in any 180 <sup>[163](#o163)</sup>. With only the 90-day work visa, ask the immigration office before you travel. Neither lets you work there: your papers are for an employer in Romania <sup>[1](#o1)</sup>.
 
 **Free summer course** in Romanian language and culture: in 2026 people applied by 15 May, by email to ro.summercourses@edu.gov.ro and international@edu.gov.ro <sup>[N256](#n256)</sup>. The notice came through Romania's embassy in New Delhi <sup>[N256](#n256)</sup>.
 
@@ -1843,7 +1850,7 @@ Bangladesh cleared 9,863 people for Romania in 2023, 1,155 in 2025, and 1,376 fr
 
 <a id="what-it-costs-and-pays-13"></a>
 
-### 31.3 What it costs and pays
+### 32.3 What it costs and pays
 
 This part and the next use eight videos, April 2025 to December 2026, and one news investigation. Five people tell of their own lives. It can't show how often things happen. No woman speaks, and nobody who came under the new law.
 
@@ -1857,29 +1864,29 @@ This part and the next use eight videos, April 2025 to December 2026, and one ne
 
 **Food delivery.** A Bangladeshi in Romania says (Dulal Vlogs, April 2025): with an agency, 10 to 12 hours a day, 22 days a month, for 2,500 to 3,500 lei with room and food <sup>[N263](#n263), [1:11](https://www.youtube.com/watch?v=d9xyn9R43-g&t=71s)</sup>. Some men ride on their own account. A permit for a job with one employer doesn't cover that. The only second job the law allows is a part-time contract with another employer, up to 4 hours a day <sup>[3](#o3)</sup>. Other work is illegal and can cost you your papers.
 
-**What is left.** These sums are ours. They start from Tk 15 lakh: Tk 13 lakh to the broker, and about Tk 2 lakh for India, the visa and the ticket (the ticket is a guess). The permit card adds about Tk 24,000 each time <sup>[166](#o166)</sup>.
+**What is left.** These sums are ours. They start from Tk 15 lakh: Tk 13 lakh to the broker, and about Tk 2 lakh for India, the visa and the ticket (the ticket is a guess). The permit card adds about Tk 24,000 each time <sup>[167](#o167)</sup>.
 
 - **Goes well:** the job is real and pays the minimum. After room, food and 250 lei of small costs (our guess), about 1,050 lei is left, Tk 30,000. With the permit card and one month without pay, it takes about 4 and a half years to earn the money back. A permit lasts at most 2 years, so it must be renewed twice. With a free room it takes about 2 years and 8 months. If you borrowed it all at 24% a year, the most a microcredit NGO may charge <sup>[N71 (2024)](#n71)</sup>, the interest alone is Tk 30,000 a month. Without a free room you never finish paying. With one it takes over 4 years.
 - **Goes badly:** there is no job. Three months of room and food cost about Tk 1.4 lakh, and interest is Tk 90,000. Then your right to stay ends, and you owe about Tk 17 lakh, and the ticket home if nobody pays it.
 
 <a id="what-goes-wrong-18"></a>
 
-### 31.4 What goes wrong
+### 32.4 What goes wrong
 
 **The company doesn't want you.** Rafik, who tells his own story on his channel Vlogs by Rafik, had the visa and the clearance, and had paid in full <sup>[N254](#n254), [2:07](https://www.youtube.com/watch?v=Km2wgzGewR4&t=127s), [0:51](https://www.youtube.com/watch?v=Km2wgzGewR4&t=51s)</sup>. At the airport in Romania, officers asked his company. It said it had no job for him. Nine Bangladeshis had landed together. They were held for a day and flown home <sup>[N254](#n254), [2:57](https://www.youtube.com/watch?v=Km2wgzGewR4&t=177s), [3:31](https://www.youtube.com/watch?v=Km2wgzGewR4&t=211s)</sup>. His agency said that about 22 Bangladeshis had run from that company to Italy before <sup>[N254](#n254), [2:49](https://www.youtube.com/watch?v=Km2wgzGewR4&t=169s)</sup>. He told this in September 2025.
 
 **The company isn't there.** The man who paid over EUR 10,000 found no sign of it when he landed <sup>[N257](#n257)</sup>. It had one employee <sup>[N257](#n257)</sup>. He was sent to a cement factory, told to work over 12 hours a day, and asked for his passport <sup>[N257](#n257)</sup>. He refused to give it up and asked the immigration office for help, but says he got little <sup>[N257](#n257)</sup>. The agency in Bangladesh said its job ended when he landed <sup>[N257](#n257)</sup>.
 
-**Leaving the job for Italy or another country.** Don't. It ends your papers. Your right to stay in Romania rests on your job there. When the job ends, it lasts at most 90 days more <sup>[3](#o3)</sup>. Your papers give you no right to work anywhere else <sup>[1](#o1)</sup>, so you would have no legal status in either country. Your employer must report you after more than 3 working days away <sup>[1](#o1)</sup>, and you can be sent back and banned <sup>[170 (2023)](#o170)</sup>. The man above left within two weeks. In February 2026 he was in Rome, working without a contract <sup>[N257](#n257)</sup>. Those who come after you can pay for it too, as the nine men did.
+**Leaving the job for Italy or another country.** Don't. It ends your papers. Your right to stay in Romania rests on your job there. When the job ends, it lasts at most 90 days more <sup>[3](#o3)</sup>. Your papers give you no right to work anywhere else <sup>[1](#o1)</sup>, so you would have no legal status in either country. Your employer must report you after more than 3 working days away <sup>[1](#o1)</sup>, and you can be sent back and banned <sup>[171 (2023)](#o171)</sup>. The man above left within two weeks. In February 2026 he was in Rome, working without a contract <sup>[N257](#n257)</sup>. Those who come after you can pay for it too, as the nine men did.
 
 **What decides it.** We think it is a company that knows your name and is waiting for you. Next is the loan: at the minimum pay, a full loan may never be paid back. This rests on the stories of two men who went, the living costs of a man in Bucharest, and our sum.
 
 **Before you pay:**
 
 1. <a id="what-goes-wrong-18-item-1"></a>**Look up two names yourself, free.** Ask for the exact name of the company you will work for and of the licensed agency in Romania, and each one's number (CUI). Open workinromania.gov.ro and choose "Registre". Open the right list, type the name or number in the box "Caută după denumire sau CUI", and press "Caută".
-   - The **company** must be in "R.A.S.", the list of registered employers: 706 firms on 17 December 2026 <sup>[3](#o3), [173](#o173)</sup>.
+   - The **company** must be in "R.A.S.", the list of registered employers: 706 firms on 17 December 2026 <sup>[3](#o3), [174](#o174)</sup>.
    - The **agency** must be in "R.A.P.S.", the list of licensed agencies: 88 firms. It also gives most agencies' email <sup>[4](#o4)</sup>.
-   - If they say there is no agency, the company must also be in "R.A.A." <sup>[1](#o1)</sup>. Only 9 firms were there <sup>[174](#o174)</sup>.
+   - If they say there is no agency, the company must also be in "R.A.A." <sup>[1](#o1)</sup>. Only 9 firms were there <sup>[175](#o175)</sup>.
    - If a name is missing, don't pay. If it is there, that still doesn't prove they have a job for you. A cheat can use a real name <sup>[N250](#n250), [4:45](https://www.youtube.com/watch?v=DXqlAQoOyyo&t=285s)</sup>.
 2. <a id="what-goes-wrong-18-item-2"></a>**Write to the agency's email in that list.** Ask if they know your broker and have a job for you.
 3. <a id="what-goes-wrong-18-item-3"></a>**Ask for the contract in a language you read.** It should show pay before and after tax, hours, room, and who pays for the visa and ticket.
@@ -1891,7 +1898,7 @@ Points 2 to 4 are our own advice.
 
 <a id="help-and-contacts-16"></a>
 
-### 31.5 Help and contacts
+### 32.5 Help and contacts
 
 **Your papers have already ended?** The last day is 31 December 2026 (see [If your papers have ended](#if-your-papers-have-ended)).
 
@@ -1904,11 +1911,11 @@ Points 2 to 4 are our own advice.
 - **You want to leave a bad employer:** you must wait 6 months, unless he seriously breaks the contract <sup>[3](#o3)</sup>. Get advice and proof first. Don't just stop going: he must report you <sup>[1](#o1)</sup>.
 - **Complain about wages early.** After the 90 days you may have to leave before the case is settled <sup>[N252](#n252)</sup>.
 
-**Not paid, or too many hours:** write to the Labour Inspectorate office of your county. Phones and emails are on inspectiamuncii.ro, under "Contact" <sup>[175](#o175)</sup>. Pay must go to your own bank account <sup>[3](#o3)</sup>. Keep the statements, the contract and a list of your hours. Rent to the employer can't be over a quarter of your net pay <sup>[3](#o3)</sup>.
+**Not paid, or too many hours:** write to the Labour Inspectorate office of your county. Phones and emails are on inspectiamuncii.ro, under "Contact" <sup>[176](#o176)</sup>. Pay must go to your own bank account <sup>[3](#o3)</sup>. Keep the statements, the contract and a list of your hours. Rent to the employer can't be over a quarter of your net pay <sup>[3](#o3)</sup>.
 
-**In danger, locked in, or your passport is taken:** get to a safe place, then call 112, free <sup>[54](#o54)</sup>. The anti-trafficking agency is on 0800 800 678, free in Romania, or +40 21 313 3100 from abroad <sup>[176](#o176)</sup>.
+**In danger, locked in, or your passport is taken:** get to a safe place, then call 112, free <sup>[54](#o54)</sup>. The anti-trafficking agency is on 0800 800 678, free in Romania, or +40 21 313 3100 from abroad <sup>[177](#o177)</sup>.
 
-**Bangladesh Embassy in Bucharest:** Strada Dr. Burghelea nr. 5, Sector 2, Bucharest 030167. Office +40 374 469 050, consular service +40 753 385 877, mission.bucharest@mofa.gov.bd <sup>[164](#o164)</sup>.
+**Bangladesh Embassy in Bucharest:** Strada Dr. Burghelea nr. 5, Sector 2, Bucharest 030167. Office +40 374 469 050, consular service +40 753 385 877, mission.bucharest@mofa.gov.bd <sup>[165](#o165)</sup>.
 
 **From Bangladesh:** 16135, free <sup>[45](#o45)</sup>.
 
@@ -1919,11 +1926,11 @@ Points 2 to 4 are our own advice.
 
 <a id="serbia"></a>
 
-## 32 Serbia
+## 33 Serbia
 
 <a id="is-it-open-and-how-people-go-26"></a>
 
-### 32.1 Is it open, and how people go
+### 33.1 Is it open, and how people go
 
 **Partly, and it can stop at any time.** Serbia isn't in the European Union.
 
@@ -1932,22 +1939,22 @@ Points 2 to 4 are our own advice.
 - **Serbia's side.** The man who runs the channel Shakib Everything, who lives in Cyprus, said on 10 December 2026 that Serbia is sending people back from the airport, both newcomers and people returning from leave <sup>[N266](#n266), [1:06](https://www.youtube.com/watch?v=gcfQ2q4V7ms&t=66s)</sup>. He says most had a fake company, or one that doesn't answer when the officers call <sup>[N266](#n266), [1:27](https://www.youtube.com/watch?v=gcfQ2q4V7ms&t=87s), [1:55](https://www.youtube.com/watch?v=gcfQ2q4V7ms&t=115s)</sup>. He says some residence cards are being cancelled too <sup>[N266](#n266), [2:24](https://www.youtube.com/watch?v=gcfQ2q4V7ms&t=144s)</sup>. He is the only one we found who says this. There is no official word and no news report.
 - **A visa doesn't promise entry.** By law, border police can refuse you, for example if you have no health insurance or they doubt the purpose of your stay <sup>[N267](#n267)</sup>. They must give the reasons in writing, and you can appeal <sup>[N267](#n267)</sup>.
 - **If you live in Serbia and plan to come home on leave,** first ask your company in writing if your permit is valid, and if it will answer the border police. This is our own advice.
-- **Forged visas.** In November 2026 police in Chattogram found 5,000 forged Serbian visas with one man <sup>[N268](#n268)</sup>. His ring offered Serbia for Tk 6 lakh and took the money first. The forgery came out at the airport <sup>[N268](#n268)</sup>. BMET's online visa check doesn't cover Serbia <sup>[177](#o177)</sup>.
+- **Forged visas.** In November 2026 police in Chattogram found 5,000 forged Serbian visas with one man <sup>[N268](#n268)</sup>. His ring offered Serbia for Tk 6 lakh and took the money first. The forgery came out at the airport <sup>[N268](#n268)</sup>. BMET's online visa check doesn't cover Serbia <sup>[178](#o178)</sup>.
 
 **The steps in Serbian law.** You enter on a work visa, visa D, which lasts 90 to 180 days <sup>[N267](#n267)</sup>. After you arrive, and before that visa ends, you or your company must apply online for the "single permit" to live and work <sup>[N267](#n267)</sup>. If you apply in time, you may stay and work until the decision <sup>[N267](#n267)</sup>. The permit lasts up to three years and can be renewed <sup>[N267](#n267)</sup>.
 
 > **Need to know**
 > - Is Serbia turning people back at Belgrade airport now, how many, and why?
-> - Must you hand in the passport yourself? The Serbian embassy in New Delhi takes passports on working days except Friday, 11 am to 1 pm, with printed copies of the online application <sup>[178](#o178)</sup>. It doesn't say who may bring them.
+> - Must you hand in the passport yourself? The Serbian embassy in New Delhi takes passports on working days except Friday, 11 am to 1 pm, with printed copies of the online application <sup>[179](#o179)</sup>. It doesn't say who may bring them.
 > - What is the most an agency may lawfully charge for Serbia?
 
 <a id="what-it-costs-and-pays-14"></a>
 
-### 32.2 What it costs and pays
+### 33.2 What it costs and pays
 
 This part comes from nine videos, 2025 to December 2026. Six men living in Serbia speak, on three channels: Saju in Europe, Guru Europe Diary and Europe Sohel. No woman who works there speaks, nor anyone who came home. Only 10 of the 5,247 people cleared in 2026 were women <sup>[13](#o13)</sup>. It can't show how often things happen.
 
-**What people pay:** Tk 12 to 13 lakh, said a worker in Serbia in April 2026 (Saju in Europe) <sup>[N269](#n269), [1:42](https://www.youtube.com/watch?v=L5z_HnmqAqI&t=102s)</sup>, and Tk 14 to 15 lakh in December (Shakib Everything) <sup>[N266](#n266), [5:12](https://www.youtube.com/watch?v=gcfQ2q4V7ms&t=312s)</sup>. The worker says an agent took EUR 300 more from a man from his area after he landed, for giving him work <sup>[N269](#n269), [2:43](https://www.youtube.com/watch?v=L5z_HnmqAqI&t=163s)</sup>. The visa itself costs EUR 52 <sup>[178](#o178)</sup>.
+**What people pay:** Tk 12 to 13 lakh, said a worker in Serbia in April 2026 (Saju in Europe) <sup>[N269](#n269), [1:42](https://www.youtube.com/watch?v=L5z_HnmqAqI&t=102s)</sup>, and Tk 14 to 15 lakh in December (Shakib Everything) <sup>[N266](#n266), [5:12](https://www.youtube.com/watch?v=gcfQ2q4V7ms&t=312s)</sup>. The worker says an agent took EUR 300 more from a man from his area after he landed, for giving him work <sup>[N269](#n269), [2:43](https://www.youtube.com/watch?v=L5z_HnmqAqI&t=163s)</sup>. The visa itself costs EUR 52 <sup>[179](#o179)</sup>.
 
 **Who you really work for.** Two men living there say 97% or 99% of these jobs are with a supply company: one runs a page for Bangladeshis in Serbia (interviewed by Saju in Europe, May 2026), the other is a worker (Guru Europe Diary, November 2025) <sup>[N23](#n23), [0:46](https://www.youtube.com/watch?v=uZ6-B9O3amw&t=46s), [N270](#n270), [0:01](https://www.youtube.com/watch?v=jXPITaV6UiE&t=1s)</sup>. It hires you, sends you to a factory, kitchen or building site, and takes the pay first.
 
@@ -1966,7 +1973,7 @@ This part comes from nine videos, 2025 to December 2026. Six men living in Serbi
 
 <a id="what-goes-wrong-19"></a>
 
-### 32.3 What goes wrong
+### 33.3 What goes wrong
 
 - **No work, or no pay.** Many have work one month and none the next, or lose a month's pay, says a man in Serbia who runs a page for Bangladeshis there (interviewed by Saju in Europe, May 2026) <sup>[N23](#n23), [0:50](https://www.youtube.com/watch?v=uZ6-B9O3amw&t=50s)</sup>.
 - **A name on paper.** More than 40 Bangladeshis came to a Chinese tyre factory in June 2025 <sup>[N274](#n274)</sup>. Their contracts named a middleman company <sup>[N274](#n274)</sup>. Rights groups say they got less than the legal minimum, about USD 660 a month, and that the employer held their passports for months <sup>[N274](#n274)</sup>. With legal help some got their unpaid wages, and all got their passports back <sup>[N274](#n274)</sup>.
@@ -1986,7 +1993,7 @@ Points 2 to 5 are our own advice.
 
 <a id="help-and-contacts-17"></a>
 
-### 32.4 Help and contacts
+### 33.4 Help and contacts
 
 **If you are already there:**
 
@@ -1995,11 +2002,11 @@ Points 2 to 5 are our own advice.
 - **The company drops you, and you have only the visa.** This is the weakest place to be. You can't change employer while on the work visa, a labour ministry official said in May 2026, as a Serbian news site reports it. If you don't get the permit, the employer must arrange and pay for your way home, it says <sup>[N277](#n277)</sup>. Ask the company for this in writing. See a lawyer, and don't work for someone else meanwhile.
 - **"You must stay six months first."** The restaurant helper in Belgrade (interviewed by Guru Europe Diary, June 2025) says a supply company must let you go after six or seven months <sup>[N271](#n271), [8:22](https://www.youtube.com/watch?v=J7OiWtd9JYA&t=502s)</sup>. His own contract with it was for six months <sup>[N271](#n271), [5:37](https://www.youtube.com/watch?v=J7OiWtd9JYA&t=337s)</sup>. The two laws we read set no such wait. Read your own contract.
 - **After 30 days with no contract,** you can lose the right to stay. You can be given at most 30 days to leave, and be banned from coming back <sup>[N267](#n267)</sup>. An appeal must go in within 15 days, in Serbian, with a fee <sup>[N267](#n267)</sup>. It doesn't stop an order to leave <sup>[N267](#n267)</sup>.
-- **You aren't paid.** Keep your contract, every payment and a list of your days and hours. Even an employer who used you without papers must pay you all he owes <sup>[N276](#n276)</sup>. The law then presumes at least three months of work, unless the opposite is shown <sup>[N276](#n276)</sup>. Complain to the labour inspection: +381 11 303 8677, working days 7.30 am to 3.30 pm <sup>[179](#o179)</sup>, or 0800 300 307 in Serbia for work without papers <sup>[179](#o179)</sup>. Give the company's exact name and address. If your own papers aren't in order, ask a lawyer or ASTRA first.
+- **You aren't paid.** Keep your contract, every payment and a list of your days and hours. Even an employer who used you without papers must pay you all he owes <sup>[N276](#n276)</sup>. The law then presumes at least three months of work, unless the opposite is shown <sup>[N276](#n276)</sup>. Complain to the labour inspection: +381 11 303 8677, working days 7.30 am to 3.30 pm <sup>[180](#o180)</sup>, or 0800 300 307 in Serbia for work without papers <sup>[180](#o180)</sup>. Give the company's exact name and address. If your own papers aren't in order, ask a lawyer or ASTRA first.
 - **Your passport is held, you are threatened or forced to work.** Get to a safe place first. Then call ASTRA, which helps exploited people: +381 11 785 0000, or 0800 101 201 free in Serbia, Monday to Friday, 9 am to 5 pm, or write to sos@astra.rs <sup>[N278](#n278)</sup>. At other times, go to the police. A person thought to be trafficked can be allowed to stay 90 days <sup>[N267](#n267)</sup>.
 - **If you were in Barič on 12 December 2026.** Explosions at an explosives factory there, near Belgrade, killed a Bangladeshi and hurt others <sup>[N279](#n279)</sup>. Serbia's ombudsman says some of the foreign workers now have no travel papers <sup>[N280](#n280)</sup>. If your passport is lost, tell the embassy in Rome now. Ask for an interpreter, and don't sign a paper you can't read.
 
-**Bangladesh Embassy in Rome** also covers Serbia <sup>[180](#o180)</sup>: +39 06 808 3595, emergencies +39 3511 766 537 <sup>[181](#o181)</sup>.
+**Bangladesh Embassy in Rome** also covers Serbia <sup>[181](#o181)</sup>: +39 06 808 3595, emergencies +39 3511 766 537 <sup>[182](#o182)</sup>.
 
 > **Need to know**
 > - Does the labour inspection answer in English, and can a complaint put your stay at risk?
@@ -2009,11 +2016,11 @@ We read the law in Serbian on a law publisher's page. Newer changes may be missi
 
 <a id="north-macedonia"></a>
 
-## 33 North Macedonia
+## 34 North Macedonia
 
 <a id="is-it-open-and-how-people-go-27"></a>
 
-### 33.1 Is it open, and how people go
+### 34.1 Is it open, and how people go
 
 **Yes, but the year's places can run out.** North Macedonia isn't in the European Union. Bangladesh cleared 1,711 people for it from 1 January to 16 December 2026, against 967 in 2025 <sup>[13](#o13)</sup>. A clearance doesn't show who flew or who found the job. More than half had a job name that doesn't say the work: "casual worker", "worker" or "general labour" <sup>[13](#o13)</sup>. It isn't on the lists we saw of 12 countries that need the ministry's approval <sup>[N4](#n4), [N281](#n281), [N282](#n282), [N283](#n283)</sup>.
 
@@ -2033,7 +2040,7 @@ We read the law in Serbian on a law publisher's page. Newer changes may be missi
 
 <a id="what-it-costs-and-pays-15"></a>
 
-### 33.2 What it costs and pays
+### 34.2 What it costs and pays
 
 This comes from five videos, 2026. Two men tell of their own work or journey: one who worked at a company in Bitola (VLOG LOVER BD) and a man from Tangail who had just arrived (interviewed by SULTAN EUROPASS). The others, who run MrShifat and Dream Europe lifestyle, make videos about visas and life there. Nobody who found no work speaks, and no woman.
 
@@ -2049,7 +2056,7 @@ This comes from five videos, 2026. Two men tell of their own work or journey: on
 
 <a id="what-goes-wrong-20"></a>
 
-### 33.3 What goes wrong
+### 34.3 What goes wrong
 
 Not everyone gets work, says the man who runs MrShifat, who still tells people to come (August 2026) <sup>[N288](#n288), [7:07](https://www.youtube.com/watch?v=Kv94D53Wsd0&t=427s)</sup>. The man who earned EUR 390 had left for Italy by May 2026 <sup>[N25](#n25), [0:56](https://www.youtube.com/watch?v=EECggN9FwYc&t=56s), [N286](#n286), [7:21](https://www.youtube.com/watch?v=60UNPlreDfY&t=441s)</sup>. Going on like that without a visa is illegal, and people die on the way (see "Irregular routes, and where an irregular stay ends" in the Italy guide).
 
@@ -2066,9 +2073,9 @@ This is our own advice. For questions, call 16135 <sup>[45](#o45)</sup>.
 
 <a id="help-and-contacts-18"></a>
 
-### 33.4 Help and contacts
+### 34.4 Help and contacts
 
-**If you are already there and have no work,** look at the end date on your visa or card today, and see a lawyer before it. Don't start a new job until you know the permit allows it. We haven't read North Macedonia's law on this. From abroad, the Bangladesh ministry's hotline is +880 9610102030 <sup>[182](#o182)</sup>.
+**If you are already there and have no work,** look at the end date on your visa or card today, and see a lawyer before it. Don't start a new job until you know the permit allows it. We haven't read North Macedonia's law on this. From abroad, the Bangladesh ministry's hotline is +880 9610102030 <sup>[183](#o183)</sup>.
 
 > **Need to know**
 > - What happens to your permit if the company drops you, and how many days do you have?
@@ -2077,11 +2084,11 @@ This is our own advice. For questions, call 16135 <sup>[45](#o45)</sup>.
 
 <a id="croatia"></a>
 
-## 34 Croatia
+## 35 Croatia
 
 <a id="is-it-open-and-how-people-go-28"></a>
 
-### 34.1 Is it open, and how people go
+### 35.1 Is it open, and how people go
 
 **In practice, no. Don't pay anyone for Croatia now.** Bangladesh cleared 3,937 people for Croatia in 2024. In 2025 it was 482, nearly all of them by March. From 1 January to 16 December 2026 it was one person <sup>[13](#o13)</sup>.
 
@@ -2093,14 +2100,14 @@ This is our own advice. For questions, call 16135 <sup>[45](#o45)</sup>.
 
 <a id="help-and-contacts-19"></a>
 
-### 34.2 Help and contacts
+### 35.2 Help and contacts
 
 **If you are already there and lose your job,** you don't lose your permit at once. The law has given you time since 4 June 2026:
 
-- **Within five days of your last day,** tell the Croatian Employment Service (HZZ) <sup>[183](#o183)</sup>. If you don't, or you refuse the work it offers, it tells the police <sup>[183](#o183)</sup>, and you can lose the permit.
-- **How long you may be without work.** Up to three months if your permit is for less than two years, and up to six if it is for longer <sup>[183](#o183)</sup>. The law doesn't say which holds for exactly two years, so count on three. All your gaps on one permit are added together. After that time the permit ends <sup>[183](#o183)</sup>.
-- **You weren't paid, or were badly used?** You can get three months more, but you must prove it <sup>[183](#o183)</sup>. Keep your contract, payments and a list of your hours.
-- **Changing employer.** On your first permit from abroad, you can change after six months of work, or sooner if you weren't paid <sup>[183](#o183)</sup>. The new employer must tell the police within three days of signing <sup>[183](#o183)</sup>. Start only when the employment service has agreed <sup>[183](#o183)</sup>.
+- **Within five days of your last day,** tell the Croatian Employment Service (HZZ) <sup>[184](#o184)</sup>. If you don't, or you refuse the work it offers, it tells the police <sup>[184](#o184)</sup>, and you can lose the permit.
+- **How long you may be without work.** Up to three months if your permit is for less than two years, and up to six if it is for longer <sup>[184](#o184)</sup>. The law doesn't say which holds for exactly two years, so count on three. All your gaps on one permit are added together. After that time the permit ends <sup>[184](#o184)</sup>.
+- **You weren't paid, or were badly used?** You can get three months more, but you must prove it <sup>[184](#o184)</sup>. Keep your contract, payments and a list of your hours.
+- **Changing employer.** On your first permit from abroad, you can change after six months of work, or sooner if you weren't paid <sup>[184](#o184)</sup>. The new employer must tell the police within three days of signing <sup>[184](#o184)</sup>. Start only when the employment service has agreed <sup>[184](#o184)</sup>.
 
 See a lawyer early. We read the law in Croatian, and a seasonal permit may have other rules.
 
@@ -2112,11 +2119,11 @@ See a lawyer early. We read the law in Croatian, and a seasonal permit may have 
 
 <a id="bosnia-and-herzegovina"></a>
 
-## 35 Bosnia and Herzegovina
+## 36 Bosnia and Herzegovina
 
 <a id="is-it-open-and-how-people-go-29"></a>
 
-### 35.1 Is it open, and how people go
+### 36.1 Is it open, and how people go
 
 **No, not now. Don't pay anyone for Bosnia.** In November 2026 its embassy in New Delhi, which also covers Bangladesh, stopped signing work visas for Bangladeshis <sup>[N21](#n21)</sup>. The stop lasts until at least 6 January 2027 <sup>[N21](#n21), [N295](#n295)</sup>. It doesn't end by itself on that day: the embassy says it goes on through 2027 unless Bosnian offices begin to report how many places are taken <sup>[N21](#n21)</sup>. No new interview dates will open in the coming months <sup>[N21](#n21)</sup>. All this is from news that quotes the embassy. We found no page of Bosnia's government about it.
 
@@ -2136,15 +2143,15 @@ Bangladesh cleared 281 people for Bosnia from 1 January to 16 December 2026 <sup
 
 <a id="slovenia"></a>
 
-## 36 Slovenia
+## 37 Slovenia
 
 <a id="is-it-open-and-how-people-go-30"></a>
 
-### 36.1 Is it open, and how people go
+### 37.1 Is it open, and how people go
 
 **Yes, for a few.** Bangladesh cleared 402 people for Slovenia from 1 January to 16 December 2026, against 247 in 2025 <sup>[13](#o13)</sup>. Building workers (63) and welders (60) were among the biggest named trades <sup>[13](#o13)</sup>. A clearance doesn't show who flew or who found the job. Employers there are becoming unwilling to hire Bangladeshis, because many leave <sup>[N291](#n291)</sup>.
 
-**How it works.** The Slovenian embassy is in New Delhi. It asks the employer to file the permit request in Slovenia <sup>[184](#o184)</sup>. You must have the first residence permit before you enter <sup>[184](#o184)</sup>. If you need a long-stay visa (D), you must hand in the request yourself, and it costs EUR 77 <sup>[184](#o184)</sup>. Asking for a first permit at the embassy costs EUR 102 <sup>[184](#o184)</sup>.
+**How it works.** The Slovenian embassy is in New Delhi. It asks the employer to file the permit request in Slovenia <sup>[185](#o185)</sup>. You must have the first residence permit before you enter <sup>[185](#o185)</sup>. If you need a long-stay visa (D), you must hand in the request yourself, and it costs EUR 77 <sup>[185](#o185)</sup>. Asking for a first permit at the embassy costs EUR 102 <sup>[185](#o185)</sup>.
 
 **What people ask for it.** The man who runs the channel Probashi Shahin says (May 2026) it costs Tk 13 to 14 lakh, and that the visa itself is a small part of that <sup>[N297](#n297), [6:13](https://www.youtube.com/watch?v=ROBAqShiJJs&t=373s), [6:33](https://www.youtube.com/watch?v=ROBAqShiJJs&t=393s)</sup>. We found nobody who works in Slovenia and tells about it.
 
@@ -2158,23 +2165,23 @@ The Bangladesh Embassy in Vienna also covers Slovenia <sup>[59](#o59)</sup>.
 
 <a id="kosovo-albania-and-montenegro"></a>
 
-## 37 Kosovo, Albania and Montenegro
+## 38 Kosovo, Albania and Montenegro
 
 <a id="is-it-open-and-how-people-go-31"></a>
 
-### 37.1 Is it open, and how people go
+### 38.1 Is it open, and how people go
 
 **Almost nobody goes now.** From 1 January to 16 December 2026 Bangladesh cleared nobody for Kosovo, 5 people for Albania and 10 for Montenegro <sup>[13](#o13)</sup>. In 2024 it was 549 for Kosovo and 231 for Albania <sup>[13](#o13)</sup>. The man who runs the channel MrShifat said in August 2026 that visas for these three aren't given <sup>[N288](#n288), [7:50](https://www.youtube.com/watch?v=Kv94D53Wsd0&t=470s)</sup>. Two newspapers' lists of the 12 countries that need the ministry's approval have Kosovo on them <sup>[N282](#n282), [N283](#n283)</sup>.
 
-If someone offers you a job in one of them, treat it as false until you have proof. Ask for the name of one person cleared for it this year, and call 16135 <sup>[45](#o45)</sup>. The Bangladesh Embassy in Rome covers Montenegro <sup>[180](#o180)</sup>.
+If someone offers you a job in one of them, treat it as false until you have proof. Ask for the name of one person cleared for it this year, and call 16135 <sup>[45](#o45)</sup>. The Bangladesh Embassy in Rome covers Montenegro <sup>[181](#o181)</sup>.
 
 <a id="russia"></a>
 
-## 38 Russia
+## 39 Russia
 
 <a id="is-it-open-and-how-people-go-32"></a>
 
-### 38.1 Is it open, and how people go
+### 39.1 Is it open, and how people go
 
 **We would not go to Russia for work while the war goes on.** This is our view, and this is what it rests on:
 
@@ -2183,7 +2190,7 @@ If someone offers you a job in one of them, treat it as false until you have pro
 - Once a man has signed, almost nobody gets him out. Bangladesh's Foreign Ministry said in March 2026 that there is very little chance before the contract ends <sup>[N298](#n298), [17:50](https://www.youtube.com/watch?v=leCzyEregVU&t=1070s)</sup>.
 - Nobody knows how many there are. Prothom Alo had news of at least 54 deaths in the three years to October 2026 <sup>[N12](#n12)</sup>. BRAC has data on about 1,000 people who are missing or at the war <sup>[N10](#n10), [17:20](https://www.youtube.com/watch?v=1z78ANswB5g&t=1040s)</sup>. Bangladesh cleared about 9,700 people for Russia from 2024 to 16 December 2026 <sup>[N12](#n12), [6](#o6)</sup>. You can't turn these into a chance. Some went another way, and many cases are never reported.
 
-Others work there and are paid. A state minister said in August 2026 that closing the whole market over some cases is not the answer <sup>[N299](#n299)</sup>. We still think the risk is too big for the pay. The UK government tells its own people not to go at all <sup>[185](#o185)</sup>.
+Others work there and are paid. A state minister said in August 2026 that closing the whole market over some cases is not the answer <sup>[N299](#n299)</sup>. We still think the risk is too big for the pay. The UK government tells its own people not to go at all <sup>[186](#o186)</sup>.
 
 **In trouble in Russia now?** Go to "Help and contacts" below: held by the police, left with no job, already signed, or looking for a relative.
 
@@ -2195,14 +2202,14 @@ Russia is also sold as a road to Europe. Don't buy that. It is illegal, and men 
 
 <a id="what-goes-wrong-21"></a>
 
-### 38.2 What goes wrong
+### 39.2 What goes wrong
 
 This part and the next come from 12 YouTube videos on ten channels, 2025 and 2026, and from news reports. About six men tell their own story of the war or of lost work. One of them speaks in two videos. They can't show how often it happens.
 
 **How a worker ends up in the army.** We found four ways.
 
 1. <a id="what-goes-wrong-21-item-1"></a>**Straight after landing.** The group of 30 in May 2026 were told to sign for a SIM card, a bank card and a residence card. The papers were in Russian <sup>[N10](#n10), [2:51](https://www.youtube.com/watch?v=1z78ANswB5g&t=171s)</sup>. One of them, who later got home and told Kalbela News (September 2026), had no SIM or internet to translate them <sup>[N299](#n299)</sup>. They understood only in the army camp <sup>[N10](#n10), [3:00](https://www.youtube.com/watch?v=1z78ANswB5g&t=180s)</sup>. The agency told them on the phone not to worry <sup>[N10](#n10), [5:04](https://www.youtube.com/watch?v=1z78ANswB5g&t=304s)</sup>. The next night their phones and passports were taken <sup>[N10](#n10), [5:23](https://www.youtube.com/watch?v=1z78ANswB5g&t=323s)</sup>.
-2. <a id="what-goes-wrong-21-item-2"></a>**When the job goes bad.** A Bangladeshi worker who came home told Jamuna TV (December 2025) he was promised US$600 for 8 hours and got US$400 for 12 <sup>[N11](#n11), [1:01](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=61s)</sup>. Months later he was told his visa was ending, and to choose: the war or Bangladesh <sup>[N11](#n11), [2:04](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=124s), [2:27](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=147s)</sup>. He had debts, so he said yes <sup>[N11](#n11), [2:32](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=152s)</sup>. An army car came after one phone call <sup>[N11](#n11), [2:43](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=163s)</sup>. Then he begged to be let go. The others begged the officer too, and he was left behind <sup>[N11](#n11), [3:46](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=226s)</sup>. They kept his passport for a week and tried to take him again, and then he was flown home <sup>[N11](#n11), [4:28](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=268s)</sup>. Two men from his company were confirmed dead and a third was missing <sup>[N11](#n11), [4:02](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=242s)</sup>. He says the agency's man gets RUB 10 lakh, about Tk 15 lakh, for each man he hands over <sup>[N11](#n11), [2:58](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=178s), [186](#o186)</sup>.
+2. <a id="what-goes-wrong-21-item-2"></a>**When the job goes bad.** A Bangladeshi worker who came home told Jamuna TV (December 2025) he was promised US$600 for 8 hours and got US$400 for 12 <sup>[N11](#n11), [1:01](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=61s)</sup>. Months later he was told his visa was ending, and to choose: the war or Bangladesh <sup>[N11](#n11), [2:04](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=124s), [2:27](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=147s)</sup>. He had debts, so he said yes <sup>[N11](#n11), [2:32](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=152s)</sup>. An army car came after one phone call <sup>[N11](#n11), [2:43](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=163s)</sup>. Then he begged to be let go. The others begged the officer too, and he was left behind <sup>[N11](#n11), [3:46](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=226s)</sup>. They kept his passport for a week and tried to take him again, and then he was flown home <sup>[N11](#n11), [4:28](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=268s)</sup>. Two men from his company were confirmed dead and a third was missing <sup>[N11](#n11), [4:02](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=242s)</sup>. He says the agency's man gets RUB 10 lakh, about Tk 15 lakh, for each man he hands over <sup>[N11](#n11), [2:58](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=178s), [187](#o187)</sup>.
 3. <a id="what-goes-wrong-21-item-3"></a>**By choosing it, for money.** A Bangladeshi electrician left a cold oil-company job and joined, he told Prothom Alo (November 2025) <sup>[N301](#n301), [1:05](https://www.youtube.com/watch?v=xAtB6sncbho&t=65s)</sup>. He was told he could do electronic work in the army, away from the front <sup>[N301](#n301), [2:01](https://www.youtube.com/watch?v=xAtB6sncbho&t=121s)</sup>. His commander said the contract was for an infantry battalion and that he had been cheated <sup>[N301](#n301), [2:37](https://www.youtube.com/watch?v=xAtB6sncbho&t=157s)</sup>. He was paid, but his friend was killed <sup>[N301](#n301), [7:59](https://www.youtube.com/watch?v=xAtB6sncbho&t=479s), [6:50](https://www.youtube.com/watch?v=xAtB6sncbho&t=410s)</sup>. Bangladesh restricts its citizens from joining Russia's army <sup>[N302](#n302)</sup>.
 4. <a id="what-goes-wrong-21-item-4"></a>**In police custody.** Men held by the police, or in a detention centre for foreigners, were told that signing for the army would spare them prosecution. Some were threatened with torture if they didn't sign <sup>[N303](#n303)</sup>.
 
@@ -2226,13 +2233,13 @@ If someone threatens to kill you, stay alive first. A wife told BBC News Bangla 
 - a letter that says you know about the war, or agree to go to it;
 - a factory that makes drones. The group of 30 was said to be going to one <sup>[N308](#n308)</sup>;
 - the name Alabuga, a zone where Russia makes attack drones <sup>[N309](#n309)</sup>. The 120 men sent in July 2025 were put to building work for a firm of that name, not the firm on their clearance <sup>[N310](#n310), [N311](#n311)</sup>. We don't know that they worked at the drone plant;
-- a place near Ukraine. The UK warns of drone attacks there, near large cities and at infrastructure sites <sup>[185](#o185)</sup>.
+- a place near Ukraine. The UK warns of drone attacks there, near large cities and at infrastructure sites <sup>[186](#o186)</sup>.
 
 **Left with no job.** The 120 men were being sent home after six months <sup>[N310](#n310)</sup>. One told Desh TV News on landing in Dhaka (January 2026) that he got three months' work and two months' pay <sup>[N312](#n312), [0:05](https://www.youtube.com/watch?v=IqJPua8DoLs&t=5s)</sup>. Nine others, who came in December 2025, got no work, and their visas and permits were not renewed. Two are held by the police and seven live in a garage <sup>[N13](#n13)</sup>. On 13 December 2026 the ambassador gave the agency's owner one week to bring the seven home, so until about 20 December. After that, he said, the embassy would go to the Russian police <sup>[N13](#n13)</sup>. The labour officer said he would report the agency to the ministry <sup>[N13](#n13)</sup>. We don't know yet what happened.
 
 <a id="what-it-costs-and-pays-16"></a>
 
-### 38.3 What it costs and pays
+### 39.3 What it costs and pays
 
 **Cost.** The people here paid Tk 7.5 to 10 lakh, mostly borrowed <sup>[N13](#n13), [N10](#n10), [27:18](https://www.youtube.com/watch?v=1z78ANswB5g&t=1638s), [N312](#n312), [0:24](https://www.youtube.com/watch?v=IqJPua8DoLs&t=24s)</sup>. Ankit, who makes videos in Russia, says Tk 7 to 8 lakh for sewing work (Ankit in Russia, October 2025) <sup>[N313](#n313), [2:55](https://www.youtube.com/watch?v=ySsy9vo97kE&t=175s)</sup>.
 
@@ -2252,14 +2259,14 @@ If someone threatens to kill you, stay alive first. A wife told BBC News Bangla 
 
 The men in the fifth row lose RUB 10,000 for a sick day, and get nothing for days when drone attacks stop the work <sup>[N318](#n318), [3:15](https://www.youtube.com/watch?v=6xXGq3ms67k&t=195s)</sup>. Ankit doesn't say if the sewing pay is before or after tax.
 
-**A worked sum.** RUB 1 is Tk 1.51 <sup>[186](#o186)</sup>. Interest is 24% a year, the most a microcredit NGO may charge <sup>[N71 (2024)](#n71)</sup>.
+**A worked sum.** RUB 1 is Tk 1.51 <sup>[187](#o187)</sup>. Interest is 24% a year, the most a microcredit NGO may charge <sup>[N71 (2024)](#n71)</sup>.
 
 - *Goes well,* in sewing: you paid Tk 8 lakh and earn RUB 42,500. The factory takes back RUB 3,000 a month <sup>[N313](#n313), [3:51](https://www.youtube.com/watch?v=ySsy9vo97kE&t=231s)</sup>. You spend Tk 5,000, our guess. About Tk 54,500 is left. The debt takes 15 months without interest, 18 with it. But the first visa is for one year, and you pay for the next one <sup>[N313](#n313), [4:05](https://www.youtube.com/watch?v=ySsy9vo97kE&t=245s)</sup>. The worker who spoke to Jamuna TV expected a year and got five months <sup>[N11](#n11), [5:05](https://www.youtube.com/watch?v=1kf-g1AjwLs&t=305s)</sup>.
 - *Goes badly,* as for the man sent home: you paid Tk 7.5 lakh and get two months' pay in six months, about Tk 1.2 lakh. You come home owing about Tk 7.2 lakh. We counted his two months at the sewing wage and nothing for food, so the truth is worse.
 
 Neither sum counts the chance of the war. No wage pays for that.
 
-**Sending money home is hard.** The law isn't the main problem. Russia's central bank lets even people from "unfriendly" countries send their wages abroad until 7 June 2027 <sup>[187](#o187)</sup>. The problem is finding a service that does it. In August 2026 the well-known KoronaPay sent money from Russia only to China, Kyrgyzstan, Turkey and Uzbekistan <sup>[N319](#n319)</sup>. We found no bank or service that says it sends to Bangladesh. The man who runs Ashraful's Vlog said in January 2025 that people used hundi, money passed outside the banks <sup>[N320](#n320), [0:40](https://www.youtube.com/watch?v=CI_9XNERK14&t=40s)</sup>. Hundi is illegal, and the dealer can keep your money <sup>[N320](#n320), [4:02](https://www.youtube.com/watch?v=CI_9XNERK14&t=242s)</sup>. Before you go, ask the employer in writing how its Bangladeshi workers send money. If there is no legal way, you can't pay your debt from there. Keep your own card and PIN. Brokers have held men's PINs <sup>[N307](#n307), [2:33](https://www.youtube.com/watch?v=3QDYkFXPdao&t=153s)</sup>.
+**Sending money home is hard.** The law isn't the main problem. Russia's central bank lets even people from "unfriendly" countries send their wages abroad until 7 June 2027 <sup>[188](#o188)</sup>. The problem is finding a service that does it. In August 2026 the well-known KoronaPay sent money from Russia only to China, Kyrgyzstan, Turkey and Uzbekistan <sup>[N319](#n319)</sup>. We found no bank or service that says it sends to Bangladesh. The man who runs Ashraful's Vlog said in January 2025 that people used hundi, money passed outside the banks <sup>[N320](#n320), [0:40](https://www.youtube.com/watch?v=CI_9XNERK14&t=40s)</sup>. Hundi is illegal, and the dealer can keep your money <sup>[N320](#n320), [4:02](https://www.youtube.com/watch?v=CI_9XNERK14&t=242s)</sup>. Before you go, ask the employer in writing how its Bangladeshi workers send money. If there is no legal way, you can't pay your debt from there. Keep your own card and PIN. Brokers have held men's PINs <sup>[N307](#n307), [2:33](https://www.youtube.com/watch?v=3QDYkFXPdao&t=153s)</sup>.
 
 **What decides it.** We think nobody can tell from the papers. **The embassy's attestation, its stamp on the employer's request, did not protect anyone here.** The nine men left with no work had attested papers and clearance <sup>[N13](#n13)</sup>. The group of 30 had no attestation, and were cleared all the same, in another agency's name <sup>[N308](#n308), [N12](#n12)</sup>. A BRAC officer told Kalbela News (September 2026) they had the government's permission too <sup>[N10](#n10), [19:54](https://www.youtube.com/watch?v=1z78ANswB5g&t=1194s)</sup>. Bad papers tell you to stop. Good papers don't tell you it is safe.
 
@@ -2282,13 +2289,13 @@ None of this makes you safe.
 
 <a id="help-and-contacts-20"></a>
 
-### 38.4 Help and contacts
+### 39.4 Help and contacts
 
-**Bangladesh Embassy, Moscow:** Zemledelchesky Pereulok 6 <sup>[188 (2023)](#o188)</sup>.
+**Bangladesh Embassy, Moscow:** Zemledelchesky Pereulok 6 <sup>[189 (2023)](#o189)</sup>.
 
-- Labour officer: +7 499 246 1850, mobile +7 968 443 4951, fsmoscow@probashi.gov.bd (list of October 2025) <sup>[189](#o189)</sup>.
-- Main line: +7 499 246 7804 or 246 6560, mission.moscow@mofa.gov.bd (page of 2023) <sup>[188 (2023)](#o188)</sup>.
-- Russian police, ambulance and fire: 112 <sup>[185](#o185)</sup>.
+- Labour officer: +7 499 246 1850, mobile +7 968 443 4951, fsmoscow@probashi.gov.bd (list of October 2025) <sup>[190](#o190)</sup>.
+- Main line: +7 499 246 7804 or 246 6560, mission.moscow@mofa.gov.bd (page of 2023) <sup>[189 (2023)](#o189)</sup>.
+- Russian police, ambulance and fire: 112 <sup>[186](#o186)</sup>.
 
 **The police hold you.** Ask for the Bangladesh Embassy, again and again. Someone may say that an army contract will get you out. It sends you to the war instead. UN investigators heard this from men who had been in custody <sup>[N303](#n303)</sup>. Having no papers is not worth your life.
 
@@ -2296,9 +2303,9 @@ None of this makes you safe.
 
 **You have paid but not flown.** You can still stop, even with the visa in your hand. A debt can be paid back in time. Ask the agency in writing for your money and passport, keep the receipts, and complain to BMET. Don't let anyone move you to another country or another company at the last minute.
 
-**No passport?** The embassy gives a travel permit. It asks for a copy of the old passport, a digital birth certificate and three photos, and you must go there yourself <sup>[190](#o190)</sup>. If you can't, tell them why.
+**No passport?** The embassy gives a travel permit. It asks for a copy of the old passport, a digital birth certificate and three photos, and you must go there yourself <sup>[191](#o191)</sup>. If you can't, tell them why.
 
-**You have signed, or you are in a camp.** If you still have a phone, and only when nobody can see you, send your family one short message: your full name, the town, the date, and "I was made to sign". Don't send photos, your unit or your live location. A man was beaten when he was seen calling home <sup>[N321](#n321)</sup>. Russia gives heavy sentences for sharing information about its army <sup>[185](#o185)</sup>. Ask your family not to post it online. They should send it only to the embassy, the ministries and BRAC.
+**You have signed, or you are in a camp.** If you still have a phone, and only when nobody can see you, send your family one short message: your full name, the town, the date, and "I was made to sign". Don't send photos, your unit or your live location. A man was beaten when he was seen calling home <sup>[N321](#n321)</sup>. Russia gives heavy sentences for sharing information about its army <sup>[186](#o186)</sup>. Ask your family not to post it online. They should send it only to the embassy, the ministries and BRAC.
 
 Most of the men we know of who came home reached the embassy while they were in Russia, in hospital or on leave <sup>[N10](#n10), [15:43](https://www.youtube.com/watch?v=1z78ANswB5g&t=943s), [16:33](https://www.youtube.com/watch?v=1z78ANswB5g&t=993s), [N301](#n301), [9:36](https://www.youtube.com/watch?v=xAtB6sncbho&t=576s)</sup>. It often doesn't work. One man was sent back to the front after treatment and lost a hand, and now soldiers guard his hospital <sup>[N12](#n12)</sup>. The electrician who came home on leave told Prothom Alo (November 2025) that way was closed later <sup>[N301](#n301), [10:15](https://www.youtube.com/watch?v=xAtB6sncbho&t=615s)</sup>. One man did flee the front and reach the embassy, before February 2025 <sup>[N322](#n322)</sup>. Two others were caught the next day. In October they were still digging bunkers near the front <sup>[N308](#n308), [N323](#n323)</sup>. We can't tell you that running is safer. If you are in hospital, ask for the embassy as soon as you can speak.
 
@@ -2316,11 +2323,11 @@ For a death, see "Bodies and compensation" in the same doc.
 
 <a id="belarus"></a>
 
-## 39 Belarus
+## 40 Belarus
 
 <a id="is-it-open-and-how-people-go-33"></a>
 
-### 39.1 Is it open, and how people go
+### 40.1 Is it open, and how people go
 
 **Don't pay for Belarus now.** Nobody was cleared from 1 October to 16 December 2026 <sup>[6](#o6)</sup>. Since 4 November the ministry must approve each demand letter, the employer's written request for workers <sup>[N4](#n4)</sup>. If someone says it has opened, ask for the ministry's approval letter for this company, with its number, and check it with the call centre, 16135 <sup>[45](#o45)</sup>. If there is none, stop.
 
@@ -2328,7 +2335,7 @@ Before that it grew fast: 809 people in 2025 and 2,675 in 2026, 1,041 of them in
 
 **Belarus is not in the European Union, and it is not a first step to it.** Crossing from Belarus into Poland or Lithuania without a visa is illegal, and it can kill. One Bangladeshi sent this way in 2024 was turned back by both sides, was left in the forest, and was later found dead <sup>[N328 (2024)](#n328)</sup>. Two Bangladeshis in Belarus, filmed by the channel Mr. Darshonik in December 2024, tell of another who spent Tk 50 lakh trying, has no papers now and can't go home <sup>[N329 (2024)](#n329), [3:44](https://www.youtube.com/watch?v=a2T6iIG5L5w&t=224s)</sup>. If an agency says Belarus is the first step to Europe, walk away.
 
-The UK government tells its people not to go to Belarus at all. It sees a low risk that the war spreads there <sup>[191](#o191)</sup>.
+The UK government tells its people not to go to Belarus at all. It sees a low risk that the war spreads there <sup>[192](#o192)</sup>.
 
 **A tourist visa is not a work visa.** The presenter of Deshi Bhai On Fire said in June 2025 that agencies promise a work permit and send people on a tourist visa <sup>[N330](#n330), [1:30](https://www.youtube.com/watch?v=SvTG9XYk63k&t=90s)</sup>. Working on a tourist visa is illegal. You can be sent home with the debt.
 
@@ -2338,7 +2345,7 @@ The UK government tells its people not to go to Belarus at all. It sees a low ri
 
 <a id="what-it-costs-and-pays-17"></a>
 
-### 39.2 What it costs and pays
+### 40.2 What it costs and pays
 
 This comes from four videos on four channels. Only one worker tells of his pay, a packer in a carton factory. The man filming him (Mr. Darshonik) wants more Bangladeshis to come <sup>[N329 (2024)](#n329), [3:11](https://www.youtube.com/watch?v=a2T6iIG5L5w&t=191s)</sup>, so he has reason to speak well of it.
 
@@ -2346,7 +2353,7 @@ This comes from four videos on four channels. Only one worker tells of his pay, 
 - **A packer's pay (filmed by Mr. Darshonik, December 2024):** a Bangladeshi packer in a carton factory gets BYN 1,300, or about BYN 2,200 with overtime <sup>[N329 (2024)](#n329), [1:23](https://www.youtube.com/watch?v=a2T6iIG5L5w&t=83s), [1:09](https://www.youtube.com/watch?v=a2T6iIG5L5w&t=69s)</sup>. He doesn't give his hours. The company stopped giving him a room, so he pays BYN 270 <sup>[N329 (2024)](#n329), [1:33](https://www.youtube.com/watch?v=a2T6iIG5L5w&t=93s), [1:56](https://www.youtube.com/watch?v=a2T6iIG5L5w&t=116s)</sup>. Food and other things cost him US$100 at most <sup>[N329 (2024)](#n329), [2:16](https://www.youtube.com/watch?v=a2T6iIG5L5w&t=136s)</sup>.
 - **Don't trust round figures.** Deshi Bhai On Fire says EUR 100 to 150 at most (June 2025), Probashi Shahin EUR 500 to 700 (June 2026) <sup>[N330](#n330), [5:43](https://www.youtube.com/watch?v=SvTG9XYk63k&t=343s), [N331](#n331), [5:18](https://www.youtube.com/watch?v=iOATkFRKw7A&t=318s)</sup>. The country's average was BYN 3,120 before tax in October 2026 <sup>[N333](#n333)</sup>.
 
-**A worked sum.** BYN 1 is Tk 41.6 and US$1 is Tk 124 <sup>[186](#o186), [44](#o44)</sup>. You paid Tk 8.5 lakh. Interest is 24% a year, the most a microcredit NGO may charge <sup>[N71 (2024)](#n71)</sup>.
+**A worked sum.** BYN 1 is Tk 41.6 and US$1 is Tk 124 <sup>[187](#o187), [44](#o44)</sup>. You paid Tk 8.5 lakh. Interest is 24% a year, the most a microcredit NGO may charge <sup>[N71 (2024)](#n71)</sup>.
 
 - *Goes well:* the packer and the man filming him say Tk 50,000 a month can be saved, with overtime <sup>[N329 (2024)](#n329), [2:31](https://www.youtube.com/watch?v=a2T6iIG5L5w&t=151s)</sup>. The debt takes 17 months, or 21 with interest.
 - *Basic pay only:* about Tk 30,000 is left. The debt takes 28 months, or about 41 with interest.
@@ -2357,18 +2364,18 @@ This comes from four videos on four channels. Only one worker tells of his pay, 
 
 <a id="help-and-contacts-21"></a>
 
-### 39.3 Help and contacts
+### 40.3 Help and contacts
 
-- **In danger:** police 102, ambulance 103 <sup>[191](#o191)</sup>.
-- **Bangladesh has no embassy in Minsk.** The embassy in Moscow lists an honorary consul there, +375 17 280 39 99, on a page of 2023 <sup>[192 (2023)](#o192)</sup>. Moscow's numbers are under "Russia" above.
+- **In danger:** police 102, ambulance 103 <sup>[192](#o192)</sup>.
+- **Bangladesh has no embassy in Minsk.** The embassy in Moscow lists an honorary consul there, +375 17 280 39 99, on a page of 2023 <sup>[193 (2023)](#o193)</sup>. Moscow's numbers are under "Russia" above.
 
 <a id="mongolia"></a>
 
-## 40 Mongolia
+## 41 Mongolia
 
 <a id="is-it-open-and-how-people-go-34"></a>
 
-### 40.1 Is it open, and how people go
+### 41.1 Is it open, and how people go
 
 **We would wait. 59 men sent there are being brought home this month.** They say they were held, not paid in full, and some were beaten. See "What goes wrong" below.
 
@@ -2381,7 +2388,7 @@ Bangladesh cleared 440 people in 2025 and 2,493 from 1 January to 16 December 20
 
 <a id="what-it-costs-and-pays-18"></a>
 
-### 40.2 What it costs and pays
+### 41.2 What it costs and pays
 
 - **What the 59 paid:** two of them say over Tk 5 lakh each <sup>[N15](#n15)</sup>.
 - **The official maximum:** we don't know it. An Ekhon TV report (November 2025) gives a total that works out at about Tk 8.3 lakh each <sup>[N334](#n334), [0:22](https://www.youtube.com/watch?v=db3SqfrYZ8E&t=22s), [0:33](https://www.youtube.com/watch?v=db3SqfrYZ8E&t=33s)</sup>. We could not confirm it.
@@ -2396,7 +2403,7 @@ Bangladesh cleared 440 people in 2025 and 2,493 from 1 January to 16 December 20
 
 <a id="what-goes-wrong-22"></a>
 
-### 40.3 What goes wrong
+### 41.3 What goes wrong
 
 **The 59 men at a meat factory.** They landed on 17 July 2026. 45 went through Munia Overseas (RL-2452) and 14 through Haji Overseas (RL-2302) <sup>[N15](#n15)</sup>. They were promised US$550 a month. One says it was never paid in full, and food and money were held back for a month <sup>[N15](#n15)</sup>. They say they were held there, and phones were taken from several of them <sup>[N15](#n15)</sup>. They cleared snow without warm gear in a winter of minus 35 to 40 degrees, some were beaten, and about seven have frostbite, they say <sup>[N15](#n15)</sup>. The owner of Munia Overseas says the men were paid and denies that anyone was beaten <sup>[N15](#n15)</sup>.
 
@@ -2408,22 +2415,22 @@ Bangladesh cleared 440 people in 2025 and 2,493 from 1 January to 16 December 20
 
 <a id="help-and-contacts-22"></a>
 
-### 40.4 Help and contacts
+### 41.4 Help and contacts
 
-**Held, hurt by cold or beaten?** Get to safety first, if you can: to people outside the site, or to a hospital. Ambulance 103, police 102 <sup>[193](#o193)</sup>.
+**Held, hurt by cold or beaten?** Get to safety first, if you can: to people outside the site, or to a hospital. Ambulance 103, police 102 <sup>[194](#o194)</sup>.
 
 - **Bangladesh Embassy, Beijing,** which also covers Mongolia <sup>[N334](#n334), [3:13](https://www.youtube.com/watch?v=db3SqfrYZ8E&t=193s)</sup>: hotline +86 178 0111 6005 <sup>[141](#o141)</sup>. It arranged the return of the 59 <sup>[N14](#n14)</sup>. For a passport you must go to Beijing yourself to give fingerprints <sup>[N334](#n334), [3:57](https://www.youtube.com/watch?v=db3SqfrYZ8E&t=237s)</sup>. Ask about a Chinese visa first.
 - **Back home and unpaid?** Anirban Survivor Voice Foundation, a group of trafficking survivors, said it would help the 59 with wages and costs <sup>[N337](#n337)</sup>. Complain to BMET about the agency too.
 
 <a id="algeria"></a>
 
-## 41 Algeria
+## 42 Algeria
 
 <a id="is-it-open-and-how-people-go-35"></a>
 
-### 41.1 Is it open, and how people go
+### 42.1 Is it open, and how people go
 
-In June 2025 Algeria's ambassador said in Chapainawabganj that Bangladeshis who go to set up mango orchards would get land free, with electricity and gas, and that direct flights were being sought <sup>[N338](#n338)</sup>. The Bangladesh Embassy in Algiers is at 24 Chemin Cheikh Bachir El Ibrahimi, Poirson, El Biar, Algiers; reception +213 23 05 03 01, emergency +213 552 18 18 18, email mission.algiers@mofa.gov.bd <sup>[194](#o194)</sup>.
+In June 2025 Algeria's ambassador said in Chapainawabganj that Bangladeshis who go to set up mango orchards would get land free, with electricity and gas, and that direct flights were being sought <sup>[N338](#n338)</sup>. The Bangladesh Embassy in Algiers is at 24 Chemin Cheikh Bachir El Ibrahimi, Poirson, El Biar, Algiers; reception +213 23 05 03 01, emergency +213 552 18 18 18, email mission.algiers@mofa.gov.bd <sup>[195](#o195)</sup>.
 
 <a id="references"></a>
 
@@ -2579,54 +2586,55 @@ In June 2025 Algeria's ambassador said in Chapainawabganj that Bangladeshis who 
 144. <a id="o144"></a>Bangladesh High Commission, Colombo. [Contact Detail](https://colombo.mofa.gov.bd/pages/static-pages/695266a635ce18e1c05aa927). Accessed 24 Nov 2026. Undated: possibly outdated.
 145. <a id="o145"></a>Nepal Tourism Board. [Tourist Visa](https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa). Accessed 24 Nov 2026. Undated: possibly outdated.
 146. <a id="o146"></a>Embassy of Bangladesh, Kathmandu. [Address and Phone Number](https://kathmandu.mofa.gov.bd/pages/static-pages/6952667c35ce18e1c05a97c7). Accessed 24 Nov 2026. Undated: possibly outdated.
-147. <a id="o147"></a>Ministry of Labour and Industrial Relations, Mauritius, 18 Mar 2026. [Guidelines for employers recruiting a non-citizen worker](https://empment-labour.govmu.org/Documents/Useful%20doc/Guidelines%20for%20Employers.pdf). Accessed 17 Dec 2026.
-148. <a id="o148"></a>Ministry of Labour and Industrial Relations, Mauritius, 10 Dec 2026. [List of private recruitment agencies, as at 10 December 2026](https://empment-labour.govmu.org/Documents/Recruitment/List%20of%20Recruitment%20Agencies.pdf). Accessed 17 Dec 2026.
-149. <a id="o149"></a>Bangladesh High Commission, Port Louis, 11 Jan 2024. [Demand Letter/Work Permit Attestation](https://portlouis.mofa.gov.bd/pages/static-pages/695266ad35ce18e1c05aab94). Accessed 17 Dec 2026. Possibly outdated.
-150. <a id="o150"></a>Bangladesh High Commission, Port Louis. [Address, Email, Phone](https://portlouis.mofa.gov.bd/pages/static-pages/695266af35ce18e1c05aac47). Accessed 24 Nov 2026. Undated: possibly outdated.
-151. <a id="o151"></a>Employment Department, Seychelles, 24 Oct 2019. [Officials give further details on labour agreement with Bangladesh](https://www.employment.gov.sc/media-centre/press-releases/item/254-officials-give-further-details-on-labour-agreement-with-bangladesh). Accessed 17 Dec 2026. Possibly outdated.
-152. <a id="o152"></a>Employment Department, Seychelles, 4 Dec 2019. [Local employers voice out concerns over Bangladeshi labour agreement](https://www.employment.gov.sc/media-centre/press-releases/item/269-local-employers-voice-out-concerns-over-bangladeshi-labour-agreement). Accessed 17 Dec 2026. Possibly outdated.
-153. <a id="o153"></a>Employment Department, Seychelles. [Frequently asked questions: Labour Migration](https://www.employment.gov.sc/frequently-asked-questions/labour-migration). Accessed 17 Dec 2026. Undated: possibly outdated.
-154. <a id="o154"></a>International Labour Organization, 17 Aug 2026. [Seychelles launches a national consultation on living wage estimation](https://www.ilo.org/resource/news/ilo-technical-assistance-seychelles-launches-national-consultation-living). Accessed 17 Dec 2026.
-155. <a id="o155"></a>Employment Department, Seychelles, 11 Feb 2021. [Revised GOP framework to absorb more Seychellois into local labour market](https://www.employment.gov.sc/media-centre/publications/360-revised-gop-framework-to-absorb-more-seychellois-into-local-labour-market). Accessed 17 Dec 2026. Possibly outdated.
-156. <a id="o156"></a>UK government (FCDO). [Seychelles travel advice: getting help](https://www.gov.uk/foreign-travel-advice/seychelles/getting-help). Accessed 17 Dec 2026. Undated: possibly outdated.
-157. <a id="o157"></a>State House, Seychelles, 22 Jul 2025. [New Bangladeshi High-Commissioner Presents Credentials](https://statehouse.gov.sc/news/6527/new-bangladeshi-high-commissioner-presents-credentials-to-president-ramkalawan). Accessed 17 Dec 2026. Possibly outdated.
-158. <a id="o158"></a>Overseas Employment Platform (OEP), Government of Bangladesh, 17 Dec 2026. [Country clearance report: people cleared for Romania and Bulgaria, added up for this guide](https://www.oep.gov.bd/reports/country-clearance). Accessed 17 Dec 2026.
-159. <a id="o159"></a>Ministry of Foreign Affairs of Bulgaria. [Bangladesh: embassy information](https://mfa.bg/en/embassyinfo/bangladesh). Accessed 24 Nov 2026. Undated: possibly outdated.
-160. <a id="o160"></a>Embassy of Bulgaria, New Delhi, 24 Oct 2025. [VFS centres in India take D visa applications from 1 November 2025 (in Bulgarian)](https://www.mfa.bg/embassies/india/news/46037). Accessed 17 Dec 2026. Archived copy, Wayback Machine, 20 May 2026: [https://web.archive.org/web/20260520080207/https://www.mfa.bg/embassies/india/news/46037](https://web.archive.org/web/20260520080207/https://www.mfa.bg/embassies/india/news/46037). Possibly outdated.
-161. <a id="o161"></a>European Commission. [Schengen area](https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en). Accessed 17 Dec 2026. Undated: possibly outdated.
-162. <a id="o162"></a>Dutch Immigration Service (IND). [Travelling within the Schengen Area with a residence permit or visa](https://ind.nl/en/travelling-within-the-schengen-area-with-a-residence-permit-or-visa). Accessed 17 Dec 2026. Undated: possibly outdated.
-163. <a id="o163"></a>European Labour Authority. [Bulgaria: rights and reporting channels](https://www.ela.europa.eu/en/country/bulgaria). Accessed 17 Dec 2026. Undated: possibly outdated.
-164. <a id="o164"></a>Embassy of Bangladesh, Bucharest. [Address and Phone Number](https://bucharest.mofa.gov.bd/pages/static-pages/695266b835ce18e1c05aaf58). Accessed 24 Nov 2026. Undated: possibly outdated.
-165. <a id="o165"></a>Romanian Immigration Inspectorate (IGI), 2 Jun 2026. [The two steps for workers whose right to stay has ended (in Romanian)](https://igi.mai.gov.ro/masuri-pentru-intrarea-in-legalitate-a-cetatenilor-straini-aflati-in-romania-in-scop-de-munca/). Accessed 17 Dec 2026.
-166. <a id="o166"></a>Romanian Immigration Inspectorate (IGI), 9 Jun 2026. [Getting a residence permit (in Romanian)](https://igi.mai.gov.ro/obtinere-permis-de-sedere/). Accessed 17 Dec 2026.
-167. <a id="o167"></a>Romanian Immigration Inspectorate (IGI). [Immigration office in Bucharest: address, phone and hours (in Romanian)](https://igi.mai.gov.ro/directia-pentru-imigrari-a-municipiului-bucuresti/). Accessed 17 Dec 2026. Undated: possibly outdated.
-168. <a id="o168"></a>Romanian Immigration Inspectorate (IGI), 2 Jul 2026. [Over 3,600 foreigners asked for their stay to be put right (in Romanian)](https://igi.mai.gov.ro/rezultatele-campaniei-de-informare-privind-oug-nr-32-2026-peste-3-600-de-straini-au-solicitat-reglementarea-dreptului-de-sedere/). Accessed 17 Dec 2026.
-169. <a id="o169"></a>Romanian Immigration Inspectorate (IGI), 25 Jun 2026. [Last days to use ordinance 32/2026 (in Romanian)](https://igi.mai.gov.ro/numaratoarea-inversa-pentru-aplicarea-facilitatilor-oug-nr-32-2026/). Accessed 17 Dec 2026.
-170. <a id="o170"></a>Romanian Immigration Inspectorate (IGI), 4 Jul 2023. [Bans on entering Romania and how long they last (in Romanian)](https://igi.mai.gov.ro/informare-privind-dispunerea-masurii-interdictiei-de-intrare-a-strainilor-pe-teritoriul-romaniei/). Accessed 17 Dec 2026. Possibly outdated.
-171. <a id="o171"></a>Romanian Immigration Inspectorate (IGI), 11 Dec 2026. [Results for the first 11 months of 2026 (in Romanian)](https://igi.mai.gov.ro/bilantul-activitatilor-privind-regimul-strainilor-in-primele-11-luni-ale-anului-2026/). Accessed 17 Dec 2026.
-172. <a id="o172"></a>WorkinRomania, Government of Romania. [Visas and stay: D/AM1, D/AM2 and the residence permit (in Romanian)](https://workinromania.gov.ro/workinro/default/vize-si-sedere). Accessed 17 Dec 2026. Undated: possibly outdated.
-173. <a id="o173"></a>WorkinRomania, Government of Romania, 17 Dec 2026. [Register of employers of foreigners, R.A.S. (in Romanian)](https://workinromania.gov.ro/workinro/default/registre?registru=ras). Accessed 17 Dec 2026.
-174. <a id="o174"></a>WorkinRomania, Government of Romania, 17 Dec 2026. [Register of authorised employers, R.A.A. (in Romanian)](https://workinromania.gov.ro/workinro/default/registre?registru=raa). Accessed 17 Dec 2026.
-175. <a id="o175"></a>Romanian Labour Inspectorate. [Contact: the inspectorate in each county](https://www.inspectiamuncii.ro/en/contact). Accessed 17 Dec 2026. Undated: possibly outdated.
-176. <a id="o176"></a>Romanian National Agency against Trafficking in Persons (ANITP). [Contact (in Romanian)](https://anitp.mai.gov.ro/contact/). Accessed 17 Dec 2026. Undated: possibly outdated.
-177. <a id="o177"></a>BMET, 30 Sep 2026. [Citizen Charter (Bangla), page updated 30 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/65cae7ff-a58f-426d-b90c-d524620b8cbc.pdf). Accessed 7 Nov 2026.
-178. <a id="o178"></a>Embassy of Serbia, New Delhi. [Frequently Asked Questions](https://newdelhi.mfa.gov.rs/en/citizens/frequently-asked-questions). Accessed 17 Dec 2026. Undated: possibly outdated.
-179. <a id="o179"></a>Ministry of Labour, Employment, Veteran and Social Affairs of Serbia. [Contact page (Serbian)](https://minrzs.gov.rs/sr/kontakt). Accessed 17 Dec 2026. Undated: possibly outdated.
-180. <a id="o180"></a>Embassy of Bangladesh, Rome, 10 Nov 2026. [Home page](https://rome.mofa.gov.bd/). Accessed 10 Nov 2026.
-181. <a id="o181"></a>Embassy of Bangladesh, Rome, 4 Dec 2025. [Address and contact](https://rome.mofa.gov.bd/pages/static-pages/695266a235ce18e1c05aa7e0). Accessed 10 Nov 2026. Possibly outdated.
-182. <a id="o182"></a>BMET and Ministry of Expatriates' Welfare, Dec 2025. [Safe migration leaflet (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/98db1e08e0654b68843c08c81a892444.pdf). Accessed 7 Nov 2026. Possibly outdated.
-183. <a id="o183"></a>Narodne novine (Official Gazette of Croatia), 27 May 2026. [Law changing the Law on Foreigners, no. 55/2026 (Croatian)](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2026_05_55_692.html). Accessed 17 Dec 2026.
-184. <a id="o184"></a>Embassy of Slovenia, New Delhi. [Visa information](https://www.gov.si/en/representations/embassy-new-delhi/visa-information/). Accessed 17 Dec 2026. Undated: possibly outdated.
-185. <a id="o185"></a>UK Foreign, Commonwealth & Development Office, 1 Dec 2026. [Travel advice: Russia](https://www.gov.uk/foreign-travel-advice/russia). Accessed 17 Dec 2026.
-186. <a id="o186"></a>Bank of Russia, 10 Nov 2026. [Official exchange rates on 10 November 2026](https://www.cbr.ru/scripts/XML_daily.asp?date_req=10/11/2026). Accessed 17 Dec 2026.
-187. <a id="o187"></a>Bank of Russia, 7 Dec 2026. [Limits on sending money abroad for non-residents from unfriendly countries, 8 December 2026 to 7 June 2027 (in Russian)](https://cbr.ru/press/event/?id=33054). Accessed 17 Dec 2026.
-188. <a id="o188"></a>Embassy of Bangladesh, Moscow, 1 Sep 2023. [Address and Phone Number](https://moscow.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a927d). Accessed 17 Dec 2026. Possibly outdated.
-189. <a id="o189"></a>Wage Earners' Welfare Board, 6 Oct 2025. [List of labour welfare wings and officers in Bangladesh missions abroad](https://wewb.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0). Accessed 17 Dec 2026. Possibly outdated.
-190. <a id="o190"></a>Embassy of Bangladesh, Moscow, 19 Aug 2026. [Travel Permit](https://moscow.mofa.gov.bd/pages/static-pages/6952667335ce18e1c05a9336). Accessed 17 Dec 2026.
-191. <a id="o191"></a>UK Foreign, Commonwealth & Development Office, 1 Dec 2026. [Travel advice: Belarus](https://www.gov.uk/foreign-travel-advice/belarus). Accessed 17 Dec 2026.
-192. <a id="o192"></a>Embassy of Bangladesh, Moscow, 5 Sep 2023. [Honorary Consuls of Bangladesh](https://moscow.mofa.gov.bd/pages/static-pages/6952667f35ce18e1c05a990a). Accessed 17 Dec 2026. Possibly outdated.
-193. <a id="o193"></a>UK Foreign, Commonwealth & Development Office, 7 Aug 2026. [Travel advice: Mongolia](https://www.gov.uk/foreign-travel-advice/mongolia). Accessed 17 Dec 2026.
-194. <a id="o194"></a>Embassy of Bangladesh, Algiers. [Address and Phone Number](https://algiers.mofa.gov.bd/pages/static-pages/6952668f35ce18e1c05aa0a2). Accessed 24 Nov 2026. Undated: possibly outdated.
+147. <a id="o147"></a>BOESL, 10 May 2026. [Women domestic helpers for Hong Kong (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/4/f4a94228-1d32-4bc1-a81f-2d36927e9e42.pdf). Accessed 17 Dec 2026.
+148. <a id="o148"></a>Ministry of Labour and Industrial Relations, Mauritius, 18 Mar 2026. [Guidelines for employers recruiting a non-citizen worker](https://empment-labour.govmu.org/Documents/Useful%20doc/Guidelines%20for%20Employers.pdf). Accessed 17 Dec 2026.
+149. <a id="o149"></a>Ministry of Labour and Industrial Relations, Mauritius, 10 Dec 2026. [List of private recruitment agencies, as at 10 December 2026](https://empment-labour.govmu.org/Documents/Recruitment/List%20of%20Recruitment%20Agencies.pdf). Accessed 17 Dec 2026.
+150. <a id="o150"></a>Bangladesh High Commission, Port Louis, 11 Jan 2024. [Demand Letter/Work Permit Attestation](https://portlouis.mofa.gov.bd/pages/static-pages/695266ad35ce18e1c05aab94). Accessed 17 Dec 2026. Possibly outdated.
+151. <a id="o151"></a>Bangladesh High Commission, Port Louis. [Address, Email, Phone](https://portlouis.mofa.gov.bd/pages/static-pages/695266af35ce18e1c05aac47). Accessed 24 Nov 2026. Undated: possibly outdated.
+152. <a id="o152"></a>Employment Department, Seychelles, 24 Oct 2019. [Officials give further details on labour agreement with Bangladesh](https://www.employment.gov.sc/media-centre/press-releases/item/254-officials-give-further-details-on-labour-agreement-with-bangladesh). Accessed 17 Dec 2026. Possibly outdated.
+153. <a id="o153"></a>Employment Department, Seychelles, 4 Dec 2019. [Local employers voice out concerns over Bangladeshi labour agreement](https://www.employment.gov.sc/media-centre/press-releases/item/269-local-employers-voice-out-concerns-over-bangladeshi-labour-agreement). Accessed 17 Dec 2026. Possibly outdated.
+154. <a id="o154"></a>Employment Department, Seychelles. [Frequently asked questions: Labour Migration](https://www.employment.gov.sc/frequently-asked-questions/labour-migration). Accessed 17 Dec 2026. Undated: possibly outdated.
+155. <a id="o155"></a>International Labour Organization, 17 Aug 2026. [Seychelles launches a national consultation on living wage estimation](https://www.ilo.org/resource/news/ilo-technical-assistance-seychelles-launches-national-consultation-living). Accessed 17 Dec 2026.
+156. <a id="o156"></a>Employment Department, Seychelles, 11 Feb 2021. [Revised GOP framework to absorb more Seychellois into local labour market](https://www.employment.gov.sc/media-centre/publications/360-revised-gop-framework-to-absorb-more-seychellois-into-local-labour-market). Accessed 17 Dec 2026. Possibly outdated.
+157. <a id="o157"></a>UK government (FCDO). [Seychelles travel advice: getting help](https://www.gov.uk/foreign-travel-advice/seychelles/getting-help). Accessed 17 Dec 2026. Undated: possibly outdated.
+158. <a id="o158"></a>State House, Seychelles, 22 Jul 2025. [New Bangladeshi High-Commissioner Presents Credentials](https://statehouse.gov.sc/news/6527/new-bangladeshi-high-commissioner-presents-credentials-to-president-ramkalawan). Accessed 17 Dec 2026. Possibly outdated.
+159. <a id="o159"></a>Overseas Employment Platform (OEP), Government of Bangladesh, 17 Dec 2026. [Country clearance report: people cleared for Romania and Bulgaria, added up for this guide](https://www.oep.gov.bd/reports/country-clearance). Accessed 17 Dec 2026.
+160. <a id="o160"></a>Ministry of Foreign Affairs of Bulgaria. [Bangladesh: embassy information](https://mfa.bg/en/embassyinfo/bangladesh). Accessed 24 Nov 2026. Undated: possibly outdated.
+161. <a id="o161"></a>Embassy of Bulgaria, New Delhi, 24 Oct 2025. [VFS centres in India take D visa applications from 1 November 2025 (in Bulgarian)](https://www.mfa.bg/embassies/india/news/46037). Accessed 17 Dec 2026. Archived copy, Wayback Machine, 20 May 2026: [https://web.archive.org/web/20260520080207/https://www.mfa.bg/embassies/india/news/46037](https://web.archive.org/web/20260520080207/https://www.mfa.bg/embassies/india/news/46037). Possibly outdated.
+162. <a id="o162"></a>European Commission. [Schengen area](https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en). Accessed 17 Dec 2026. Undated: possibly outdated.
+163. <a id="o163"></a>Dutch Immigration Service (IND). [Travelling within the Schengen Area with a residence permit or visa](https://ind.nl/en/travelling-within-the-schengen-area-with-a-residence-permit-or-visa). Accessed 17 Dec 2026. Undated: possibly outdated.
+164. <a id="o164"></a>European Labour Authority. [Bulgaria: rights and reporting channels](https://www.ela.europa.eu/en/country/bulgaria). Accessed 17 Dec 2026. Undated: possibly outdated.
+165. <a id="o165"></a>Embassy of Bangladesh, Bucharest. [Address and Phone Number](https://bucharest.mofa.gov.bd/pages/static-pages/695266b835ce18e1c05aaf58). Accessed 24 Nov 2026. Undated: possibly outdated.
+166. <a id="o166"></a>Romanian Immigration Inspectorate (IGI), 2 Jun 2026. [The two steps for workers whose right to stay has ended (in Romanian)](https://igi.mai.gov.ro/masuri-pentru-intrarea-in-legalitate-a-cetatenilor-straini-aflati-in-romania-in-scop-de-munca/). Accessed 17 Dec 2026.
+167. <a id="o167"></a>Romanian Immigration Inspectorate (IGI), 9 Jun 2026. [Getting a residence permit (in Romanian)](https://igi.mai.gov.ro/obtinere-permis-de-sedere/). Accessed 17 Dec 2026.
+168. <a id="o168"></a>Romanian Immigration Inspectorate (IGI). [Immigration office in Bucharest: address, phone and hours (in Romanian)](https://igi.mai.gov.ro/directia-pentru-imigrari-a-municipiului-bucuresti/). Accessed 17 Dec 2026. Undated: possibly outdated.
+169. <a id="o169"></a>Romanian Immigration Inspectorate (IGI), 2 Jul 2026. [Over 3,600 foreigners asked for their stay to be put right (in Romanian)](https://igi.mai.gov.ro/rezultatele-campaniei-de-informare-privind-oug-nr-32-2026-peste-3-600-de-straini-au-solicitat-reglementarea-dreptului-de-sedere/). Accessed 17 Dec 2026.
+170. <a id="o170"></a>Romanian Immigration Inspectorate (IGI), 25 Jun 2026. [Last days to use ordinance 32/2026 (in Romanian)](https://igi.mai.gov.ro/numaratoarea-inversa-pentru-aplicarea-facilitatilor-oug-nr-32-2026/). Accessed 17 Dec 2026.
+171. <a id="o171"></a>Romanian Immigration Inspectorate (IGI), 4 Jul 2023. [Bans on entering Romania and how long they last (in Romanian)](https://igi.mai.gov.ro/informare-privind-dispunerea-masurii-interdictiei-de-intrare-a-strainilor-pe-teritoriul-romaniei/). Accessed 17 Dec 2026. Possibly outdated.
+172. <a id="o172"></a>Romanian Immigration Inspectorate (IGI), 11 Dec 2026. [Results for the first 11 months of 2026 (in Romanian)](https://igi.mai.gov.ro/bilantul-activitatilor-privind-regimul-strainilor-in-primele-11-luni-ale-anului-2026/). Accessed 17 Dec 2026.
+173. <a id="o173"></a>WorkinRomania, Government of Romania. [Visas and stay: D/AM1, D/AM2 and the residence permit (in Romanian)](https://workinromania.gov.ro/workinro/default/vize-si-sedere). Accessed 17 Dec 2026. Undated: possibly outdated.
+174. <a id="o174"></a>WorkinRomania, Government of Romania, 17 Dec 2026. [Register of employers of foreigners, R.A.S. (in Romanian)](https://workinromania.gov.ro/workinro/default/registre?registru=ras). Accessed 17 Dec 2026.
+175. <a id="o175"></a>WorkinRomania, Government of Romania, 17 Dec 2026. [Register of authorised employers, R.A.A. (in Romanian)](https://workinromania.gov.ro/workinro/default/registre?registru=raa). Accessed 17 Dec 2026.
+176. <a id="o176"></a>Romanian Labour Inspectorate. [Contact: the inspectorate in each county](https://www.inspectiamuncii.ro/en/contact). Accessed 17 Dec 2026. Undated: possibly outdated.
+177. <a id="o177"></a>Romanian National Agency against Trafficking in Persons (ANITP). [Contact (in Romanian)](https://anitp.mai.gov.ro/contact/). Accessed 17 Dec 2026. Undated: possibly outdated.
+178. <a id="o178"></a>BMET, 30 Sep 2026. [Citizen Charter (Bangla), page updated 30 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/65cae7ff-a58f-426d-b90c-d524620b8cbc.pdf). Accessed 7 Nov 2026.
+179. <a id="o179"></a>Embassy of Serbia, New Delhi. [Frequently Asked Questions](https://newdelhi.mfa.gov.rs/en/citizens/frequently-asked-questions). Accessed 17 Dec 2026. Undated: possibly outdated.
+180. <a id="o180"></a>Ministry of Labour, Employment, Veteran and Social Affairs of Serbia. [Contact page (Serbian)](https://minrzs.gov.rs/sr/kontakt). Accessed 17 Dec 2026. Undated: possibly outdated.
+181. <a id="o181"></a>Embassy of Bangladesh, Rome, 10 Nov 2026. [Home page](https://rome.mofa.gov.bd/). Accessed 10 Nov 2026.
+182. <a id="o182"></a>Embassy of Bangladesh, Rome, 4 Dec 2025. [Address and contact](https://rome.mofa.gov.bd/pages/static-pages/695266a235ce18e1c05aa7e0). Accessed 10 Nov 2026. Possibly outdated.
+183. <a id="o183"></a>BMET and Ministry of Expatriates' Welfare, Dec 2025. [Safe migration leaflet (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/98db1e08e0654b68843c08c81a892444.pdf). Accessed 7 Nov 2026. Possibly outdated.
+184. <a id="o184"></a>Narodne novine (Official Gazette of Croatia), 27 May 2026. [Law changing the Law on Foreigners, no. 55/2026 (Croatian)](https://narodne-novine.nn.hr/clanci/sluzbeni/full/2026_05_55_692.html). Accessed 17 Dec 2026.
+185. <a id="o185"></a>Embassy of Slovenia, New Delhi. [Visa information](https://www.gov.si/en/representations/embassy-new-delhi/visa-information/). Accessed 17 Dec 2026. Undated: possibly outdated.
+186. <a id="o186"></a>UK Foreign, Commonwealth & Development Office, 1 Dec 2026. [Travel advice: Russia](https://www.gov.uk/foreign-travel-advice/russia). Accessed 17 Dec 2026.
+187. <a id="o187"></a>Bank of Russia, 10 Nov 2026. [Official exchange rates on 10 November 2026](https://www.cbr.ru/scripts/XML_daily.asp?date_req=10/11/2026). Accessed 17 Dec 2026.
+188. <a id="o188"></a>Bank of Russia, 7 Dec 2026. [Limits on sending money abroad for non-residents from unfriendly countries, 8 December 2026 to 7 June 2027 (in Russian)](https://cbr.ru/press/event/?id=33054). Accessed 17 Dec 2026.
+189. <a id="o189"></a>Embassy of Bangladesh, Moscow, 1 Sep 2023. [Address and Phone Number](https://moscow.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a927d). Accessed 17 Dec 2026. Possibly outdated.
+190. <a id="o190"></a>Wage Earners' Welfare Board, 6 Oct 2025. [List of labour welfare wings and officers in Bangladesh missions abroad](https://wewb.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0). Accessed 17 Dec 2026. Possibly outdated.
+191. <a id="o191"></a>Embassy of Bangladesh, Moscow, 19 Aug 2026. [Travel Permit](https://moscow.mofa.gov.bd/pages/static-pages/6952667335ce18e1c05a9336). Accessed 17 Dec 2026.
+192. <a id="o192"></a>UK Foreign, Commonwealth & Development Office, 1 Dec 2026. [Travel advice: Belarus](https://www.gov.uk/foreign-travel-advice/belarus). Accessed 17 Dec 2026.
+193. <a id="o193"></a>Embassy of Bangladesh, Moscow, 5 Sep 2023. [Honorary Consuls of Bangladesh](https://moscow.mofa.gov.bd/pages/static-pages/6952667f35ce18e1c05a990a). Accessed 17 Dec 2026. Possibly outdated.
+194. <a id="o194"></a>UK Foreign, Commonwealth & Development Office, 7 Aug 2026. [Travel advice: Mongolia](https://www.gov.uk/foreign-travel-advice/mongolia). Accessed 17 Dec 2026.
+195. <a id="o195"></a>Embassy of Bangladesh, Algiers. [Address and Phone Number](https://algiers.mofa.gov.bd/pages/static-pages/6952668f35ce18e1c05aa0a2). Accessed 24 Nov 2026. Undated: possibly outdated.
 
 <a id="needs-an-official-source"></a>
 

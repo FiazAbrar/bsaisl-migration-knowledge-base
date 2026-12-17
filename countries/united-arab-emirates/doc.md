@@ -323,7 +323,7 @@ There are two routes: a visa found by a relative in the UAE (Step 1, item 5), th
 
    **If it fails:** call the OEP hotline, 09614445271 [B0062].
 
-2. **Learn a trade if you need one.** BMET lists every TTC (Technical Training Centre) and IMT (Institute of Marine Technology) with contacts on its website [B0055].
+2. **Learn a trade if you need one.** Which one, where, and whether it pays: Skills and training guide. BMET lists every TTC (Technical Training Centre) and IMT (Institute of Marine Technology) with contacts on its website [B0055].
 
    **Women going as domestic workers** must do housekeeping training at one of 41 TTCs before going [B0021]. The course, its admission rules and the clearance age (25 to 45) are under Work visa: domestic worker, Steps 1 and 2 [D0217, D0198].
 
@@ -394,6 +394,8 @@ There are two routes: a visa found by a relative in the UAE (Step 1, item 5), th
 
 #### If an agency or broker takes your money
 
+Step by step, with what people really get back and the deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
+
 Call the Probashi call centre, 16135 (toll free, run by the Wage Earners' Welfare Board) [B0063]. Then complain in writing, with evidence, to BMET's Director General: free, decided within 30 working days; Director (Employment) 01711111544, diremi@bmet.gov.bd [D0222]. You or your family can also file it online on OEP: see "Filing the complaint on OEP" in the Dalal scams doc. From the UAE, the Consulate in Dubai forwards complaints to the District Commissioner in Bangladesh on its complaint form [B0041]. Free legal advice: 16699 [B0095].
 
 Taking money on a false job promise or holding a migrant's passport is a crime punishable by up to 5 years' jail and a fine of at least Tk 1 lakh [B0098].
@@ -418,6 +420,10 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
    3. Type the number in "Transaction number" and the company's number in "Establishment number" [W0050, MC0002]. The form also has a date range ("A field of history" is the from-date, "Field to date" the to-date, day/month/year) and a permit-type list set to "All work permits" [MC0003, MC0004]. Type the code shown in the picture and press "research" (search) [MC0005].
 
    MOHRE offer forms carry a barcode serial number, which you can also check by phone on 600590000 or in the MOHRE app [L0054].
+
+   **Or scan the QR code.** Arshad Khan (Full time help), an Indian who applies for visas for others, showed in October 2026 that the paper people call the "MOL paper" has a QR code; scanned with Google's scanner it opens the offer, so you can compare it with the paper in your hand [GV0007]. Look at your name, passport number, the company, the salary, the hours, the weekly day off and the length [GV0008]. The page must be on a mohre.gov.ae address [W0050].
+
+   **A real MOL paper is not yet a visa.** The same man says a trick is going round: the company gives the MOL paper and takes the money, and the visa doesn't come. He had applied for about 20 workers, and more than a month later there was no visa [GV0009, GV0010]. The company asked him for money after the MOL papers; he refused to pay until the visas came [GV0049]. Recruitment, visa and travel are the employer's cost, so nothing is due from you at this point [L0051]. Ask for the application's number, which begins with MB: people who mean to cheat don't give the number for the labour fee, says the channel Daily News Dubai (March 2026) [GV0013, GV0015]. Open "Application Status" on the same site and type it under "Transaction No". When the labour fee is paid, the status tells the employer to finish the procedures at GDRFA, the immigration office [GV0012, GV0014].
 
    Also check the company exists: search its English and Arabic name on the National Economic Register, [ner.economy.ae](https://ner.economy.ae/) [W0053]. For questions about a contract or recruitment, MOHRE answers on +971 6 802 7666 or ask@mohre.gov.ae [W0054].
 
@@ -524,14 +530,14 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
 1. **The job offer and work permit:** on [inquiry.mohre.gov.ae](https://inquiry.mohre.gov.ae/), "Inquire about job offers" (filled in as in Step 2, item 3) and "Electronic work permit information" (معلومات تصريح العمل الإلكتروني) [W0050, W0080, MC0001, W0082]. MOHRE's call centre is 600590000, 24 hours [W0072].
 2. **The entry permit:** first see which emirate issued it [W0055].
    - *Dubai:* GDRFA's Visa Status page, [smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx](https://smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx) [W0083]. The form is in Arabic. Choose "ملف" (file) and enter the file number, nationality (207 - بنجلاديش, Bangladesh) and date of birth; or choose "طلب" (application) and enter the application number, transaction number, payment date and first name in English [W0084, W0085]. Help: +971 4 313 9999 from abroad, 800 5111 in the UAE [W0058].
-   - *Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah:* ICP's "File Validity" page at [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/fileValidity) [W0055, MC0006]. Leave "GCC Citizen" unticked [MC0010]. Under "Search By" choose "File No." or "Passport Information", and under "Select the Type" choose "Residency", "Visa" or "Emirates ID" [MC0006, MC0007]. With "File No." and "Residency", give the "Emirate Unified Number", the file number or the Emirates ID number, then pick the nationality and type the date of birth (dd/MM/yyyy) [MC0008, MC0011, MC0009]. Help: 600522222 [W0059].
+   - *Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah:* ICP's "File Validity" page at [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/fileValidity) [W0055, MC0006]. Leave "GCC Citizen" unticked [MC0010]. Under "Search By" choose "File No." or "Passport Information", and under "Select the Type" choose "Residency", "Visa" or "Emirates ID" [MC0006, MC0007]. With "File No." and "Residency", give the "Emirate Unified Number", the file number or the Emirates ID number, then pick the nationality and type the date of birth (dd/MM/yyyy) [MC0008, MC0011, MC0009]. The easier way is "Passport Information", as filmed in July 2026: choose "Visa" for an entry permit or "Residency" for a residence visa, type the passport number and the passport's expiry date, choose Bangladesh and press "Search" [GV0001, GV0004]. A real one shows your details, the file number, the unified number (UID), the issue and expiry dates and the file status; "Active" means it stands [GV0002, GV0006]. "No record found" means a typing mistake, the wrong choice between "Visa" and "Residency", a Dubai visa, or no visa at all [GV0005]. Check those three, then treat the paper as false. Help: 600522222 [W0059].
 3. **The company:** National Economic Register, [ner.economy.ae](https://ner.economy.ae/) (see Step 2, item 3) [W0053].
 4. **After arrival, your Emirates ID application:** at smartservices.icp.gov.ae with the application number starting 010 [W0086].
 
 > **Need to know**
 > - With "Visa" or "Passport Information" selected, which fields does ICP's File Validity form ask for, where is the "Emirate Unified Number" printed, and what does the result show for an employment entry permit?
 > - Does the GDRFA form accept a search by passport number for an entry permit?
-> - What does a genuine result show on MOHRE's job-offer and work-permit enquiries and on GDRFA's Visa Status page (name, passport number, employer, job, validity)?
+> - What does a genuine result show on MOHRE's job-offer enquiry and on GDRFA's Visa Status page (name, passport number, employer, job, validity)?
 
 **If a check fails:** stop paying. Report it to MOHRE (+971 6 802 7666, ask@mohre.gov.ae) and, for a Dubai scam, to Dubai Police on 901 or its eCrime platform [W0054, W0123]. The Bangladesh-side complaint routes are in Step 1 (see "If an agency or broker takes your money").
 
@@ -623,10 +629,10 @@ Contracts are fixed-term and renewable by agreement; there are no open-ended con
 
 #### No fees, no passport-keeping
 
-Recruitment, travel and residence-permit costs are the employer's [L0051]; charging workers recruitment fees is illegal [L0048]. The employer may not keep your passport or other official documents, and you need no employer permission to leave the country [L0049, L0050]. Forced work, threats, sexual harassment, bullying and violence are banned [L0059, L0060]. If the employer keeps your passport, the Bangladesh labour wing takes complaints (see "4. The labour wing") [L0207].
+Recruitment, travel and residence-permit costs are the employer's [L0051]; charging workers recruitment fees is illegal [L0048]. The employer may not keep your passport or other official documents, and you need no employer permission to leave the country [L0049, L0050]. Forced work, threats, sexual harassment, bullying and violence are banned [L0059, L0060]. If the employer keeps your passport, the Bangladesh labour wing takes complaints (see "4. The labour wing") [L0207]. Say it in a MOHRE complaint too: the man who runs DXB info in Dubai said in June 2026 that MOHRE gets a held passport back along with the pay, and an Indian worker was asking it for both in November 2026 [GV0023, GV0042, GV0043].
 
 > **Need to know**
-> - Does MOHRE take a complaint about a kept passport through "Register Labour Complaints", and what does it do to the employer?
+> - What does MOHRE do to an employer that keeps passports, beyond making it give one back [GV0023]?
 
 #### Hours and overtime
 
@@ -726,7 +732,7 @@ The normal leave rules still apply. Agree the dates in writing; the employer set
 
 #### Check your visa before you fly back
 
-1. Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah or Fujairah visa: ICP's "File Validity" page (smartservices.icp.gov.ae); choose "Residency", then give the Emirate Unified Number, file number or Emirates ID number with your nationality and date of birth, or search by "Passport Information"; ICP 600522222 [L0220, L0222, MC0007, MC0008, MC0011, MC0009, MC0006].
+1. Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah or Fujairah visa: ICP's "File Validity" page (smartservices.icp.gov.ae); choose "Residency", then give the Emirate Unified Number, file number or Emirates ID number with your nationality and date of birth, or search by "Passport Information" with the passport number, its expiry date and your nationality; "Active" under "File Information" means it stands (Step 5, item 2) [L0220, L0222, MC0007, MC0008, MC0011, MC0009, MC0006, GV0001, GV0002]. ICP: 600522222 [L0222]. The Bangladeshi of the channel Absar By Edit, who filmed this in July 2026, said several people from his village had been stopped at the airport over a visa cancelled while they were at home [GV0003].
 2. Dubai visa: GDRFA's status inquiry (smart.gdrfad.gov.ae); from abroad call +9714-313-9999 [L0221].
 
 #### If your visa was cancelled while on leave
@@ -743,7 +749,7 @@ Only the UAE government can reinstate a cancelled visa [N0053]. The Embassy coll
    If you already sent these, you need not send them again [MD0005]. For urgent help call the Embassy, +971566117215, or the Dubai Consulate, +971508168253; from Bangladesh, the Probashi call centre, 16135 (+8809610102030 from abroad) [MD0004, MD0006].
 2. Ask the employer whether it cancelled or can re-apply; the Embassy was checking with employers [N0010].
 3. Don't buy a ticket until the visa shows valid (see "Check your visa before you fly back"): some who bought tickets were refused boarding because the airline system showed the visa invalid, and fares rose to Tk 70,000-1 lakh (see Scams done to you, item 5) [N0027, N0031].
-4. For unpaid wages or gratuity, email the labour wing (labourwingauh@gmail.com) [L0202]; an ILOE payout needs you to be in the UAE [L0089].
+4. For unpaid wages or gratuity, email the labour wing (labourwingauh@gmail.com) [L0202]. The man who runs DXB info in Dubai said in June 2026 that you can also complain to MOHRE from abroad, about the pay and about a visa cancelled without your agreement [GV0024]. He shows a number we couldn't read; MOHRE's number for questions from abroad is +971 6 802 7666, email ask@mohre.gov.ae [W0054]; an ILOE payout needs you to be in the UAE [L0089].
 
 > **Need to know**
 > - Has any cancelled Bangladeshi visa been reinstated, and by what process?
@@ -842,14 +848,19 @@ You'll need [L0162, L0165]:
 - a mobile number for the OTP;
 - any supporting papers.
 
-1. Open "Register Labour Complaints - Private Sector Employees" on mohre.gov.ae or the MOHRE UAE app; filing by phone is only for UAE citizens [L0162, XD0001]. For help, call 600590000 (24 hours; also WhatsApp) or the Labour Claims and Advisory Centre on 80084 (toll free) [W0072, L0055, L0149].
+1. Open "Register Labour Complaints - Private Sector Employees" on mohre.gov.ae or the MOHRE UAE app, or call the Labour Claims and Advisory Centre on 80084, toll free [L0162, GV0046, L0149]. For questions, MOHRE is on 600590000 (24 hours; also WhatsApp) [W0072, L0055]. The government portal keeps 600590000 for complaints by UAE citizens, so file on 80084 [XD0001].
 2. Enter your details and the employer's; confirm with the OTP sent by SMS or email [L0162].
+   **By phone.** Two Indians in the UAE showed it: a worker in Dubai who filed for his passport and final pay (Crazy Vlogs India, November 2026), and a man in Abu Dhabi who films the upload of his proof (Arrange Job, December 2026) [GV0043, GV0018]. Have ready your name, your father's name, passport number, the company and the exact amount owed [GV0018]. MOHRE then sends a link to your phone for the proof: put the offer, messages and screenshots into one PDF first, because it closed after two uploads [GV0019]. If nobody calls within a day or two, ring again [GV0020]. The company is told at once that you complained [GV0022].
 3. MOHRE calls both sides to settle; if that fails it sets a meeting and texts you the date, then tries a second time [L0162, L0163].
+
+**See where it stands.** Keep the complaint number; it begins with MB and ends with AE [GV0013]. On inquiry.mohre.gov.ae press "English", open the list "Please select service", choose the first, "Application Status", type the number under "Transaction No" without spaces, then the four digits shown, and press "Search" (December 2026) [GV0011, GV0012].
+
+**MOHRE goes by the registered contract, not by what you were promised.** If the paper says AED 800 and you were promised AED 3,000, expect the 800, warns the man who runs the channel DXB info in Dubai (June 2026) [GV0021]. Claim everything the contract lists, allowances too; only the gratuity is counted on the basic wage [L0110]. Read the offer before you sign it (Step 2, item 1).
 
 What you get back: a settlement, or for claims under AED 50,000 a MOHRE decision that is enforceable like a court order [L0141]; either side can go to court within 15 working days, which suspends it [L0142]. Over AED 50,000 without settlement, the case goes to court [L0144]. During the dispute MOHRE may make the employer keep paying wages for up to two months [L0146]. If you are fired for a serious complaint or valid case, the court can award up to 3 months' wage on top of notice pay and gratuity [L0125].
 
 > **Need to know**
-> - How long do MOHRE complaints by Bangladeshi workers actually take, and how many end in payment?
+> - How many MOHRE complaints by Bangladeshi workers end in payment, and after how long? MOHRE says 14 days; one Indian worker's case was still open more than a week after his notice ended [L0140, GV0042, GV0043].
 
 If MOHRE cannot reach the employer within 5 working days (10 if it asks for time), it cancels your permit on your request so you can move, and late-permit fines go on the employer's file [L0154, L0155]. You can also quit without notice, keeping your rights, if you notify MOHRE 14 working days ahead and the employer does not fix the breach [L0123].
 
@@ -883,11 +894,11 @@ A proven report means no new work permit for a year [L0128], no temporary permit
 - the employer agreed you could stop or look for another job;
 - the employer agrees to take you back.
 
-1. Call MOHRE on 600590000 (24 hours; also WhatsApp) and ask whether a work abandonment report is on your file [W0072, L0055].
+1. Call MOHRE on 600590000 (24 hours; also WhatsApp) and ask whether a work abandonment report is on your file [W0072, L0055]. The list on inquiry.mohre.gov.ae also has an entry for an absence from work complaint, شكوى الانقطاع عن العمل [GV0040]. We couldn't open it, so we don't know whether a worker can look himself up there: call first.
 2. On the MOHRE website or app, use "Cancellation of an Absence from Work Complaint (Absconding Report)": enter your work permit or passport number, name, date of birth, nationality, the absence date and the company details; confirm by OTP [L0167].
 3. Attach proof of the ground you rely on, such as proof you were at work or on approved leave, or that the employer let you stop or look for another job [L0167, L0158, L0159].
 
-What you get back: an SMS with the result within 14 working days; free [L0168]. If you left over unpaid wages or abuse, file the labour complaint first (see "2. Formal labour complaint") [L0123].
+What you get back: an SMS with the result within 14 working days; free [L0168]. **Scam:** the YouTube channel Dubai Sky sells the removal of labour and immigration absconding cases "with guarantee", without the employer, and only for money in advance (June 2026) [GV0035, GV0036]. Only MOHRE can cancel the labour report, and it takes nothing for it [L0167, L0168]. If you left over unpaid wages or abuse, file the labour complaint first (see "2. Formal labour complaint") [L0123].
 
 > **Need to know**
 > - Does a worker get an SMS or other notice when an employer files a work abandonment report?
@@ -942,7 +953,9 @@ These are the legal steps; for Bangladeshis, transfers have been restricted or s
 1. **Notice and last pay.** Serve the notice in your contract [L0118]. Within 14 days of the end the employer must pay all wages, unused leave and gratuity [L0111, L0015]. Ask for a free experience certificate [L0134].
 2. **Ticket home.** The employer pays unless you joined another employer or the termination was your fault [L0133].
 3. **Housing.** Leave employer housing within 30 days unless agreed otherwise [L0069].
-4. **Cancellation.** The employer cancels the work permit and residence; you then have 30 days' grace to leave or change status, or 90 days if you are a skilled worker at MOHRE level 1-3 [G0067, XD0003]. If the employer will not cancel, MOHRE can cancel on your complaint (see "2. Formal labour complaint") [L0154]. To cancel, the employer needs your signature on the labour contract cancellation and on a letter confirming you received all wages and end-of-service benefits [W0034].
+4. **Cancellation.** The employer cancels the work permit and residence; you then have 30 days' grace to leave or change status, or 90 days if you are a skilled worker at MOHRE level 1-3 [G0067, XD0003]. If the employer will not cancel, MOHRE can cancel on your complaint (see "2. Formal labour complaint") [L0154]. To cancel, the employer needs your signature on the labour contract cancellation and on a letter confirming you received all wages and end-of-service benefits [W0034]. Don't sign that letter before the money is in your hand: it says you have been paid [W0034]. Resign by email or WhatsApp, so the date is proved [GV0044].
+
+   **If the employer won't cancel,** there are two parts, says Abdul Hakim, who works at a typing agency in Dubai (November 2026) [GV0025]. First the labour card, through the MOHRE complaint: 8 to 10 days [GV0026]. Then the immigration cancellation: yourself with UAE Pass, or at a service centre or the immigration office, one or two working days, AED 230 [GV0027, GV0028]. Agencies like his do both for about AED 300, but the MOHRE complaint is free if you file it yourself [GV0048, L0164]. Before you go to the immigration office, ask MOHRE on 600590000 whether an absence report is on your file, and clear it first (see "How to cancel a work abandonment report") [W0072]. Your 30 days' grace starts when the residence is cancelled; after it the fine is AED 50 a day [G0067, G0066]. This is for company visas with a labour card, not free-zone ones [GV0045].
 5. **ILOE, if you were let go** (see "If you lose the job").
 
 Claims under the labour law cannot be heard more than two years after the job ends, and an ILOE payout needs you to be in the UAE [L0147, L0089].
@@ -1004,7 +1017,7 @@ You'll need [D0200, D0201, D0203]:
 The certificate is valid 2 years for a first departure; between 2 and 3 years you need a 3-day refresher, after 3 years the full course again; a returnee with at least a year abroad does the 3-day refresher [D0210]. Ministry training branch: 02-41030254, dstraining@probashi.gov.bd [D0211]. TTC addresses: see Work visa: company worker, Step 1, item 2.
 
 > **Need to know**
-> - What is the housekeeping course fee in 2026?
+> - Is the housekeeping course fee the same at every centre? Keraniganj TTC charged Tk 8,770 in July 2026, with a bed and food (Skills and training guide, For women).
 > - Does the course include Arabic for the Gulf, and for how many hours?
 > - Do men going as house drivers, cooks or gardeners need any specific BMET course?
 > - Is the housekeeping course one month for women aged 25 to 45 whose youngest child is at least 6 (2023 policy [D0198, D0200, D0202]), or two months for women aged 25 to 40 whose youngest child is at least 5 (2024 Gulf curriculum [B0103])?
@@ -1184,11 +1197,11 @@ The official fees are:
 
 1. **Find which emirate issued it:** Dubai visas are checked with GDRFA, and visas for the other six emirates with ICP [V0188].
 2. **Dubai visa:** open the GDRFA Status Inquiry page (smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx) and enter the visa details [V0189].
-3. **Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah or Fujairah visa:** open ICP's File Validity page (smartservices.icp.gov.ae, "fileValidity"), leave "GCC Citizen" unticked, choose "File No." or "Passport Information" under "Search By" and "Visa" under "Select the Type" [V0188, MC0010, MC0006, MC0007]; to track an application, enter the application number, which starts with 010, under application tracking [V0050].
+3. **Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah or Fujairah visa:** open ICP's File Validity page (smartservices.icp.gov.ae, "fileValidity"), leave "GCC Citizen" unticked, choose "File No." or "Passport Information" under "Search By" and "Visa" under "Select the Type"; with "Passport Information" it asks for the passport number, the passport's expiry date and the nationality [V0188, MC0010, MC0006, MC0007, GV0004]; to track an application, enter the application number, which starts with 010, under application tracking [V0050].
 4. **Or phone:** ICP 600522222; GDRFA 800 5111 inside the UAE, +971 4 313 9999 from abroad [V0190].
 
 > **Need to know**
-> - With "Visa" selected, which fields does ICP's File Validity form ask for, and what do ICP's and GDRFA's pages show for a fake visa?
+> - What does GDRFA's page show for a fake Dubai visa? On ICP's page a number it doesn't know gives "No record found" (Work visa: company worker, Step 5, item 2) [GV0005].
 
 ### Step 5: Board the flight
 
@@ -1883,10 +1896,11 @@ You'll need:
 
 1. **Check the licence.** Exchange houses must be licensed by the Central Bank of the UAE (CBUAE). Open centralbank.ae/en/licensing, "Search Financial Institutions", choose licence type "Exchange Business" and look for the name on the shop's sign [G0120]. Licensed examples include Lulu International Exchange, Al Fardan Exchange, Al Rostamani International Exchange, Sharaf Exchange, Index Exchange, GCC Exchange, Al Ahalia Money Exchange Bureau, Al Dahab Exchange and Unimoni Exchange [G0120]. A shop or person not on the register is not licensed [G0120].
 2. **Send.** For bKash, bKash lists these UAE partners: Al Ahalia Exchange, Al Ansari, Al Dahab Exchange, Al Fardan Exchange, Al Rostamani, GCC Remit, Index Exchange, Ria, e&money, Wise, Worldwide CE, Western Union, Taptap Send, MoneyGram and Remitly [G0121]. At the counter give the bKash number and registered name and hand over the cash; up to Tk 2.5 lakh per transfer, any number of times [G0122]. In April 2024 Gulf News reported that all members of the UAE's Foreign Exchange and Remittance Group (FERG) would raise the fee for sending at an exchange-house branch by AED 2.5 per transaction, about 15%, probably from May 2024, while app and online fees would not rise; the branch fee to India and the Philippines was then AED 22 plus VAT [PU0018, PU0019, PU0020, PU0022, PU0021].
+   **By app.** Al Ansari's app asks you to prove who you are with your Emirates ID through UAE Pass [GV0037]. In a video of August 2026, Taptap Send showed no fee and Tk 33.65 for AED 1, and Wise a fee of AED 5.47 [GV0038, GV0039]. Compare what the family receives, not the fee alone, on the day you send.
 3. **The family** gets the government's 2.5% cash incentive on money sent through legal channels, kept in the FY2026-27 budget [G0101], and can cash out bKash remittance at Tk 7 per thousand at BRAC Bank, City Bank and Q-Cash ATMs [G0122].
 
 > **Need to know**
-> - What ID does a UAE exchange house ask for to send money (Emirates ID only, or is a passport enough)?
+> - Does a UAE exchange house's counter accept a passport in place of the Emirates ID, which Al Ansari's app asks for [GV0037]?
 > - What reference number does a UAE exchange-house receipt carry, and how does the family trace a transfer that hasn't arrived?
 > - Where does a worker in the UAE complain when a licensed exchange house loses or delays a transfer (CBUAE's consumer complaint channel)?
 > - Can a worker whose residence visa has expired or been cancelled still send money legally from a UAE exchange house without a valid Emirates ID?
@@ -1944,8 +1958,8 @@ The Embassy in Abu Dhabi also issues travel permits (address and hours in "Conta
 
 ### Step 2: Settle fines and status
 
-1. **Check your fines.** In Dubai use the Fines Inquiry Service of GDRFA (Dubai's immigration office), gdrfad.gov.ae/en/fines-inquiry-service, with your passport number [G0136]. For any emirate, call ICP on 600522222 (+971600522222 from abroad) [G0137].
-2. **Check for a travel ban.** An unpaid debt, such as a bounced cheque, can bring a travel ban that stops you leaving even after the fines are paid [L0247]. Dubai Police's free "Circulars and travel bans" service on the Dubai Police app or website (log in with UAE Pass, the national digital ID), at smart police stations or at police stations shows at once whether a financial-case circular or travel ban exists [G0104]. In Abu Dhabi, the Abu Dhabi Judicial Department (ADJD, the emirate's courts and prosecution) has an Estafser inquiry page, adjd.gov.ae/sites/eServices/EN/Pages/Estafser.aspx, that asks only for your UID number and a captcha code, with no login [MA0007]; ADJD answers on 600 599 799, +971 2 651 2222 from abroad, WhatsApp +971 2 600 599 799 or info@adjd.gov.ae [MA0008].
+1. **Check your fines.** In Dubai use the Fines Inquiry Service of GDRFA (Dubai's immigration office), gdrfad.gov.ae/en/fines-inquiry-service, with your passport number [G0136]. For any emirate, call ICP on 600522222 (+971600522222 from abroad) [G0137]. A fine on an expired labour card is another thing, and it is the employer's: AED 200 a month, up to AED 2,000, charged to the company [GV0047]. Don't pay it for him. If the company cancels nothing and the fine grows, file a MOHRE complaint: when MOHRE cancels the permit, the late fines go on the employer's file [L0155]. You can see the fine under "Fine Calculator" (حساب غرامات البطاقات) in the list on inquiry.mohre.gov.ae [GV0041]: type the number on the labour card, then today's date, and press "Calculate Fine"; it also shows the company's name and the card's dates [GV0016, GV0017]. Mr.Robiul Hasan, a Bangladeshi in the UAE, saw AED 1,400 in September 2025 for a card that ended in December 2024 [GV0017]. He used a private site that copies the list; use only inquiry.mohre.gov.ae [GV0016, GV0041].
+2. **Check for a travel ban.** An unpaid debt, such as a bounced cheque, can bring a travel ban that stops you leaving even after the fines are paid [L0247]. Dubai Police's free "Circulars and travel bans" service on the Dubai Police app or website (log in with UAE Pass, the national digital ID), at smart police stations or at police stations shows at once whether a financial-case circular or travel ban exists [G0104]. On dubaipolice.gov.ae/app/services search "Circulars and Travel Bans" and log in; the answer comes without typing anything more, it is free, and it works from Bangladesh too if you still have UAE Pass [GV0029, GV0030]. It is not a full check of every ban in the UAE: it shows mostly card debts, loans and cheques [GV0031, GV0034]. A creditor can ask for a ban for a debt of about AED 10,000 or more [GV0032]. Mohammad Zaheer Akhtar of Daily News Dubai advises applying for a police clearance certificate to be surer, which has a fee: if it is refused, there is a case [GV0033]. In Abu Dhabi, the Abu Dhabi Judicial Department (ADJD, the emirate's courts and prosecution) has an Estafser inquiry page, adjd.gov.ae/sites/eServices/EN/Pages/Estafser.aspx, that asks only for your UID number and a captcha code, with no login [MA0007]; ADJD answers on 600 599 799, +971 2 651 2222 from abroad, WhatsApp +971 2 600 599 799 or info@adjd.gov.ae [MA0008].
 3. **Check for a labour ban or absconding report.** Call MOHRE (the Ministry of Human Resources and Emiratisation) on 600590000, 8 am to 8 pm [G0128]. A proven "work abandonment" report (the official name for an absconding report) bars a new work permit for a year, counted from the day you leave; workers on a family visa, workers rejoining the same company, skilled workers and Golden visa holders are exempt [G0127, G0128]. An employer who reports that a worker has left work is exempt from the AED 50,000 fine for employing or harbouring violators [G0108].
 4. **Pay the fines.** Online on ICP's smart services site or app (UAE Pass login, plus an AED 100 smart-services fee), or at an ICP Customer Happiness Centre [G0069]. After paying you must either regularise (get a new visa) or leave [G0069].
 
@@ -2031,7 +2045,7 @@ You'll need [G0039]:
 
 > **Need to know**
 > - Does a worker who pays overstay fines and leaves on an ordinary exit permit (outside an amnesty) get an entry ban, and for how long?
-> - How can a worker in Bangladesh check whether they have a UAE entry ban before paying for a new visa?
+> - How can a worker in Bangladesh check whether they have a UAE entry ban before paying for a new visa? Dubai Police's check opens from abroad, but needs UAE Pass and shows debts and cases, not immigration bans [GV0030, GV0031].
 > - How does a deportee apply for the ICP chairman's permission to return, and has any Bangladeshi worker succeeded?
 
 ## If war or attacks reach the UAE
@@ -2097,7 +2111,7 @@ You'll need [G0130]:
 
 #### In Bangladesh
 
-1. **Going home injured.** On your or your family's application, with proof of clearance or membership and a passport copy, the Welfare Board asks the mission to bring you home [G0017]. The Board's ambulance at Dhaka and Chattogram airports is free on request (Dhaka desk +8802 8901040, 01404 413388) [G0013].
+1. **Going home injured.** On your or your family's application, with proof of clearance or membership and a passport copy, the Welfare Board asks the mission to bring you home [G0017]. The Board's ambulance at Dhaka and Chattogram airports comes on request (Dhaka desk +8802 8901040, 01404 413388) [G0013]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 2. **Treatment money in Bangladesh.** A returnee with clearance or membership who is injured, sick or disabled can get up to Tk 2 lakh; the family applies within 1 year of return through the Board's web portal, the district probashi kallyan (migrant welfare) centre or the Board [G0014, G0016].
 
    You'll need [G0014, G0016]:
@@ -2143,7 +2157,7 @@ These steps are for the family in Bangladesh. The Dubai Consulate handled 213 bo
    - to the Ministry of Expatriates' Welfare, aswelfare@probashi.gov.bd, which also handles irregular and undocumented workers, describing what happened and the cause of death, with proof the person was a migrant worker (passport, work permit, BMET smart card, Emirates ID) and the death certificate; free; 7 working days [G0038].
 2. **Home or burial in the UAE.** The Board passes the family's choice to the mission [G0019, G0020]. For burial in the UAE, apply on myGov, "Application for permission to bury a migrant worker's body in the destination country", with the worker's passport or visa copy, any clearance or membership, the district office's investigation report and a certificate signed by all heirs on the union parishad (rural council) chairman's letterhead; free; 3 working days [G0021]. The Abu Dhabi Embassy needs the family's no-objection certificate sent through the Welfare Board or the foreign ministry [G0091].
 3. **The UAE side.** The NOC for the body and its papers are in "If a worker dies", "In the UAE", item 2. The Board forwards the family's request within 3-5 working days and the labour wing takes about 30 [G0025].
-4. **At the airport.** The Board's desk gives a Tk 35,000 cheque for transport and burial, collectable within 3 months, and a free ambulance [G0011, G0013]. You'll need [G0012]:
+4. **At the airport.** The Board's desk gives a Tk 35,000 cheque for transport and burial, collectable within 3 months, and has an ambulance [G0011, G0013]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. You'll need [G0012]:
    - the worker's passport copy;
    - a heirship (warish) certificate from the union parishad chairman, mayor or city councillor;
    - the NID of the wife, father or mother;
@@ -2236,7 +2250,7 @@ What you get back: the monthly payout, worked out on your average basic salary o
   - Declare foreign currency over USD 10,000 on the FMJ form [G0049].
   - Customs emergency line: +88 01319-056591 [G0050].
 - **A free ticket for carrying something.** In April 2025 two Sylhet men returning from Dubai, Shajahan and Alim, were arrested at Dhaka and Sylhet airports and jailed in a Special Powers Act case after customs burned their clothes to recover more than 4 kg of gold [PU0085, PU0086]. According to investigators, Shajahan (38, in Dubai four years) wanted to go home for gallbladder surgery that would cost over Tk 2 lakh in Dubai; one Ziaur Rahman offered to pay his travel if he carried "valuables" [PU0087, PU0088, PU0089]. The two men sent photos of themselves and their passports to Ziaur's WhatsApp; he bought their tickets, and in a fifth-floor room in Deira gave them three underpants and three vests to wear, saying his people at the airport would find them [PU0090, PU0091, PU0092, PU0093]. The clothes were coated with gold [PU0094]. Police call Ziaur one of the smuggling ringleaders [PU0095].
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports give food and water to people returning from jail or on an outpass, money to workers coming back from war, disaster or lay-off, help with customs and lost luggage, and take complaints of abuse or cheating [G0052, G0053]. Women returning within a year after abuse or fraud get Tk 5,000 cash [G0054]. Dhaka desk +8802 8901040, 01404 413388; Chattogram 01913631797; Sylhet 01558277904 [G0013, G0056].
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports give food and water to people returning from jail or on an outpass, money to workers coming back from war, disaster or lay-off, help with customs and lost luggage, and take complaints of abuse or cheating [G0052, G0053]. Women returning within a year after abuse or fraud get Tk 5,000 cash [G0054]. Dhaka desk +8802 8901040, 01404 413388; Chattogram +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists); Sylhet 01558277904 [G0013, G0056].
 - **A place to stay.** The Wage Earners' Centre (Lonjonipara, Borua, Khilkhet, Dhaka-1229, near Shahjalal airport): Tk 100 admission, Tk 200 a night; book at wec.wewb.gov.bd or in person with proof of clearance or membership, a passport copy and the ticket; 01310 350555, 01754 715720 (24 hours) [G0055]. The Probashi Lounge at Shahjalal airport gives free wifi and phone calls and food at up to 30% off with proof of clearance or membership [G0058].
 - **If your family needs legal help in Bangladesh, such as protecting its property,** apply to the Welfare Board (directly, through the Deputy Commissioner's expatriate welfare branch or the DEMO); it writes to the local administration [G0059, G0131].
 
@@ -2271,6 +2285,6 @@ What you get back: the monthly payout, worked out on your average basic salary o
 - **Probashi call centre (Welfare Board), 24 hours:** 16135 in Bangladesh, +8809610102030 from abroad [G0036].
 - **Ministry of Expatriates' Welfare:** deaths and compensation aswelfare@probashi.gov.bd [G0037]; grievance officer adsadmin@probashi.gov.bd, 02-41030224 [G0040].
 - **PKB:** 16238, +880 9677-787878 [B0046].
-- **Airport desks:** Chattogram 01913631797, Sylhet 01558277904 [B0023].
+- **Airport desks:** Chattogram +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists), Sylhet 01558277904 [B0023].
 - **UAE Embassy, Dhaka:** House 191, Road 69, Gulshan North Avenue, Gulshan-2; +8802222284295; dhakaemb@mofa.gov.ae; 9 am to 4 pm, closed Friday and Saturday [V0196].
 

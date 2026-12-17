@@ -4,7 +4,7 @@ The government, BRAC and other services that help people before they go, while t
 
 ## In one minute
 
-Most of the state's help for migrants comes from two bodies funded by migrants themselves. The Wage Earners' Welfare Board runs on a fund formed from migrants' own money, and it provided 95% of the capital of Probashi Kallyan Bank (PKB), the government bank for migrants [GV0020, GV0003]. PKB lends up to Tk 3 lakh to go abroad, at 9% simple interest for up to 3 years, without collateral but with two guarantors, and the borrower pays fees of 1% plus VAT and Tk 900 per lakh for a risk cover that writes off the rest of the loan if the borrower dies [OV0011, OV0012, OV0010, OV0003, OV0009, OV0014, GV0041]. Since 3 December 2025 a worker can apply for it online on MyGov, the government's service portal; more than 10,000 had applied by November 2026, and approval was taking 3 to 4 days, according to a press release from the government's a2i programme [GV0258, GV0259]. Under a policy of November 2025 PKB also lends Tk 1 lakh to Tk 10 lakh at 11% for a short language or skills course abroad, and by October 2026 Bangladesh Bank had launched a Tk 1,000 crore scheme through PKB that lends workers up to Tk 10 lakh, without collateral and at no more than 9%, for language or skills training in the destination country [OV0025, OV0029, OV0030, GV0236, GV0238, GV0240]. BMET (the Bureau of Manpower, Employment and Training) runs online evening courses in Japanese, German, Korean, English and Arabic for Tk 1,000 to Tk 3,000 at its Foreign Language and Skills Centre, and hires trainers for languages from Japanese to Portuguese at its TTCs (technical training centres), though a Cornell University language-centre coordinator estimated that only about 2,500 of some 13 lakh workers who went abroad in a year had learned Japanese, Korean, English or Chinese at a government centre [OV0109, GV0172, GV0199, GV0183]. The Welfare Board's desks at the three international airports check clearances on the way out, send the sick to hospital and receive the dead on the way back, and hand the family a Tk 35,000 cheque for transport and burial [OV0056, OV0059, OV0062, GV0019]. At home, the Board pays scholarships to migrants' children and a monthly allowance for a disabled child, for workers who left with BMET clearance or joined the Board, and for workers who died and whose family got its grant [GV0028, GV0037]. On one day in April 2025 the Board handed 103 people Tk 1 crore 93 lakh in grants, scholarships, insurance and other help, and said it had given Tk 273 crore 81 lakh to 12,158 people during the interim government's term [GV0123, GV0127]. Abroad, a worker in some Gulf countries, South Korea or Italy can finish SSC (Secondary School Certificate), HSC (Higher Secondary Certificate) or a degree through Bangladesh Open University via the embassy [GV0055, GV0061, GV0064]. In March 2024 the state minister promised welfare cells to take services to the grassroots, and an NGO project, Helvetas's SIMS, worked in 23 upazilas of three districts [GV0089, GV0090]. The 2026-27 budget announced a Probashi card to make government services and welfare benefits easier to get, and "Bangladesh Support Centres" at embassies to rescue workers in jail or cheated and give them legal help; on 12 November 2026 the ministry said the card had not been launched and no applications were being taken, and warned that brokers were taking money in its name [GV0213, GV0208, GV0209, OV0105, OV0106]. In the 2026 Middle East war the ministry ran a round-the-clock hotline for migrant workers, and the Welfare Board paid to bring 186 people home from Iran [GV0284, GV0288]. For returnees, the Welfare Board's World Bank-funded RAISE project, set to run until June 2026, registered returnees at district welfare centres and paid cash incentives, about Tk 13,500 each on average; the state minister called the Tk 13,500 given for rehabilitation far too little; BRAC's Prottasha project also works on rehabilitation [OV0097, OV0120, OV0121, GV0303, GV0305]. The Centre for Women and Children Studies (CWCS), a women's advocacy group, said in May 2024 that some returnee women are not taken back by their husbands or families, and asked for guarantor-free loans for returnee women and free legal help for those who suffered sexual exploitation, abuse, forced labour or trafficking [GV0075, GV0093, GV0092].
+Most of the state's help for migrants comes from two bodies funded by migrants themselves. The Wage Earners' Welfare Board runs on a fund formed from migrants' own money, and it provided 95% of the capital of Probashi Kallyan Bank (PKB), the government bank for migrants [GV0020, GV0003]. PKB lends up to Tk 3 lakh to go abroad, at 9% simple interest for up to 3 years, without collateral but with two guarantors, and the borrower pays fees of 1% plus VAT and Tk 900 per lakh for a risk cover that writes off the rest of the loan if the borrower dies [OV0011, OV0012, OV0010, OV0003, OV0009, OV0014, GV0041]. Since 3 December 2025 a worker can apply for it online on MyGov, the government's service portal; more than 10,000 had applied by November 2026, and approval was taking 3 to 4 days, according to a press release from the government's a2i programme [GV0258, GV0259]. Under a policy of November 2025 PKB also lends Tk 1 lakh to Tk 10 lakh at 11% for a short language or skills course abroad, and by October 2026 Bangladesh Bank had launched a Tk 1,000 crore scheme through PKB that lends workers up to Tk 10 lakh, without collateral and at no more than 9%, for language or skills training in the destination country [OV0025, OV0029, OV0030, GV0236, GV0238, GV0240]. BMET (the Bureau of Manpower, Employment and Training) runs online evening courses in Japanese, German, Korean, English and Arabic for Tk 1,000 to Tk 3,000 at its Foreign Language and Skills Centre, and hires trainers for languages from Japanese to Portuguese at its TTCs (technical training centres), though a Cornell University language-centre coordinator estimated that only about 2,500 of some 13 lakh workers who went abroad in a year had learned Japanese, Korean, English or Chinese at a government centre [OV0109, GV0172, GV0199, GV0183]. The Welfare Board's desks at the three international airports check clearances on the way out, send the sick to hospital and receive the dead on the way back, and hand the family a Tk 35,000 cheque for transport and burial [OV0056, OV0059, OV0062, GV0019]. At home, the Board pays scholarships to migrants' children and a monthly allowance for a disabled child, for workers who left with BMET clearance or joined the Board, and for workers who died and whose family got its grant [GV0028, GV0037]. What to do when someone is hurt, arrested, missing, held for ransom or dead, hour by hour, is under When it goes badly wrong: the first hour, the first day, the first week. On one day in April 2025 the Board handed 103 people Tk 1 crore 93 lakh in grants, scholarships, insurance and other help, and said it had given Tk 273 crore 81 lakh to 12,158 people during the interim government's term [GV0123, GV0127]. Abroad, a worker in some Gulf countries, South Korea or Italy can finish SSC (Secondary School Certificate), HSC (Higher Secondary Certificate) or a degree through Bangladesh Open University via the embassy [GV0055, GV0061, GV0064]. In March 2024 the state minister promised welfare cells to take services to the grassroots, and an NGO project, Helvetas's SIMS, worked in 23 upazilas of three districts [GV0089, GV0090]. The 2026-27 budget announced a Probashi card to make government services and welfare benefits easier to get, and "Bangladesh Support Centres" at embassies to rescue workers in jail or cheated and give them legal help; on 12 November 2026 the ministry said the card had not been launched and no applications were being taken, and warned that brokers were taking money in its name [GV0213, GV0208, GV0209, OV0105, OV0106]. In the 2026 Middle East war the ministry ran a round-the-clock hotline for migrant workers, and the Welfare Board paid to bring 186 people home from Iran [GV0284, GV0288]. For returnees, the Welfare Board's World Bank-funded RAISE project, set to run until June 2026, registered returnees at district welfare centres and paid cash incentives, about Tk 13,500 each on average; the state minister called the Tk 13,500 given for rehabilitation far too little; BRAC's Prottasha project also works on rehabilitation [OV0097, OV0120, OV0121, GV0303, GV0305]. The Centre for Women and Children Studies (CWCS), a women's advocacy group, said in May 2024 that some returnee women are not taken back by their husbands or families, and asked for guarantor-free loans for returnee women and free legal help for those who suffered sexual exploitation, abuse, forced labour or trafficking [GV0075, GV0093, GV0092].
 
 ## Before you go
 
@@ -22,6 +22,14 @@ At a roundtable on 5 May 2026 the state minister for expatriates' welfare, Nurul
 How far the state's own offices reach: Mohiuddin Ahmed, a Canada-based analyst, wrote in July 2026 that a World Bank assessment found BMET's databases are not linked to each other and that the DEMO (district employment and manpower) offices cannot reach the large population in remote areas [GV0214]. He cited a 2024 CPD (Centre for Policy Dialogue) study that of more than 11 lakh workers who went abroad in 2023, only 15,294 (1.3%) went through BOESL, the government's recruiting agency [GV0215]. The government said in its 2026-27 budget that the migration process had already been made fully digital through OEP (the Overseas Employment Platform, BMET's online system for registration and clearance) [GV0211]. What BOESL offers and how to apply: see "Can I go through the government agency, BOESL?" in the Frequently asked questions about going abroad doc.
 
 **Migrants' records.** TechGlobal Institute (TGI), a technology research institute, claims in a report covering January 2023 to May 2026 that in one incident the Ministry of Expatriates' Welfare's database put migrants' passports, NIDs (national identity cards), e-TINs (tax numbers) and financial and banking documents at risk of exposure together, and that there were three attempts to break into the migrant workers' database, which holds the data of more than 10 lakh workers, within about six weeks in April and May 2026 [GV0228, GV0229].
+### Free legal help from the government
+
+Every district has a legal aid office, in the district judge's court building. Its helpline is 16699, free in Bangladesh, and +8809612316699 from abroad, at the price of the call [MR0003].
+
+- **Advice and mediation are free for anyone,** rich or poor [MR0001]. The office accepts a request in 1 to 7 days [MR0002].
+- **A free lawyer** is decided in 7 to 15 days [MR0002].
+
+Who gets the lawyer, what to bring and what can go wrong: see "Free legal help" in the Dalal scams doc. If you paid someone to go abroad and did not go: see "I paid and did not go, or found no job: what to do today, this week, this month" in the same doc.
 
 ### Government offices and training centres near you
 
@@ -317,6 +325,15 @@ Treat these as rough. Centres differ widely, and the table doesn't say whether p
   - District office (DEMO): at the TTC, Sunamganj; 01677-555393 [LO0064].
   - TTC Sunamganj: Haluargaon; 01772-003545 [LO0197]. Courses: electrical work, welding, electronics and phone repair, car repair [LO0198].
 
+### Free legal help from the government
+
+Every district has a legal aid office, in the district judge's court building. Its helpline is 16699, free in Bangladesh, and +8809612316699 from abroad, at the price of the call [MR0003].
+
+- **Advice and mediation are free for anyone,** rich or poor [MR0001]. The office accepts a request in 1 to 7 days [MR0002].
+- **A free lawyer** is decided in 7 to 15 days [MR0002].
+
+Who gets the lawyer, what to bring and what can go wrong: see "Free legal help" in the Dalal scams doc. If you paid someone to go abroad and did not go: see "I paid and did not go, or found no job: what to do today, this week, this month" in the same doc.
+
 ### The Probashi card
 
 The Probashi card, its announced benefits and the July 2026 pilot plan (Janata Bank first, then Probashi Kallyan Bank) are in "The Probashi Card" in the Sending money home doc [GV0213]. In short:
@@ -343,6 +360,8 @@ Ami Probashi, a private digital platform for would-be migrants, said in Septembe
 
 ### Training centres
 
+Which trade to learn, where, what it costs and whether it pays: Skills and training guide.
+
 Prime Minister Sheikh Hasina said in May 2024 that her government had built 112 technical training centres (TTCs) across the country to train a skilled workforce [GV0068]. In March 2024 the state minister said the TTCs would be overhauled and new training equipment bought, and an MP, Tanvir Shakil Joy, said many problems remain with pre-departure training [GV0088, GV0071]. In July 2024 South Korea's development agency KOICA offered USD 1 crore (Tk 117 crore) to help produce skilled migrant workers, through modernising the Bangladesh-Korea Technical Training Centre in Chattogram [GV0070, GV0069]. How to join a TTC course and what the pre-departure orientation covers: see "How do I join a TTC course?" and "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc.
 
 > **Need to know**
@@ -368,7 +387,7 @@ A trainer for Japanese, Korean, German or Italian needs at least HSC and a set l
 How far this reaches: Bdjobs' chief executive, Fahim Masroor, said in December 2025 that 12 lakh people go abroad every year and 90 to 95% of them have only secondary education [GV0155]. Ahmed Shameem, a coordinator at Cornell University's Language Resource Center, wrote in April 2026 that of about 13 lakh workers who went abroad in a recent year an estimated 2,500 learned Japanese, Korean, English or Chinese at government centres, that organised Arabic courses are lacking although the Middle East is the largest destination, and, citing Dhaka Tribune and The Business Standard, that Arabic-speaking workers can demand 20 to 30% higher wages in the Gulf [GV0183, GV0184, GV0185].
 
 > **Need to know**
-> - Apart from the Foreign Language and Skills Centre (see Online courses at BMET's Foreign Language and Skills Centre), which TTCs run language courses in 2026, for how long, and at what fee [GV0171, GV0186]?
+> - Apart from the Foreign Language and Skills Centre (see Online courses at BMET's Foreign Language and Skills Centre), which TTCs run language courses in 2026, for how long, and at what fee [GV0171, GV0186]? (For two Dhaka centres, see the Skills and training guide, Government training centres (TTCs).)
 > - Were the language training centres the Prime Minister ordered in March 2026 opened, and where [GV0175]?
 
 #### Online courses at BMET's Foreign Language and Skills Centre
@@ -401,8 +420,10 @@ On 13 January 2026 the government purchase committee approved Tk 231 crore to tr
 
 The finance adviser, Salehuddin Ahmed, said the drivers would be trained to drive heavy machinery such as cranes and excavators for jobs abroad, and that current drivers have no demand abroad [GV0168].
 
+The training started in May 2026. It is free, and you apply at the BRTC training centre nearest you (Skills and training guide, Driving).
+
 > **Need to know**
-> - Has the BRTC driver training started, where does someone apply, and does it cost anything [GV0165]?
+> - How many of the new drivers find work, here or abroad [GV0165]?
 
 #### A language course: Korean at the Dhaka Mohila TTC
 
@@ -417,7 +438,7 @@ How the 2025 batch was filled:
 3. Results came out on 28 August; admission was on 31 August and 1 September at the training section, and classes began on 3 September in room 306 [GV0144].
 
 > **Need to know**
-> - When does the next Korean batch at the Dhaka Mohila TTC open, and do other TTCs run the same course?
+> - When does the next Korean batch at the Dhaka Mohila TTC open? (The Bangladesh-Korea TTC in Dhaka has a four-month course from January 2027: Skills and training guide, Government training centres (TTCs).)
 > - Does the course prepare for the EPS-TOPIK test that South Korea's work route uses, and how many of its trainees have gone to Korea [GV0137]?
 
 #### Training for jobs in Europe: the EU Talent Partnership
@@ -613,7 +634,7 @@ The desk's hours and phone numbers are under "At the airport: the welfare desk" 
 **Sylhet.** The minister for expatriates' welfare and for labour, Ariful Haque Chowdhury, said on his first visit to Sylhet as minister, on 19 February 2026, that the service centres he had seen at Dhaka airport do not exist at Sylhet airport [GV0170].
 
 > **Need to know**
-> - Does the third terminal have a Probashi Kallyan desk in 2026, and where in the terminal is it [GV0024, GV0025]?
+> - When does the welfare desk open in the third terminal, and where? The Board said in November 2026 that one is planned [TR0100].
 > - BMET lists a desk at Osmani airport, Sylhet, but the minister said in February 2026 that Sylhet had no such service centre: is the Sylhet desk staffed in 2026, and where in the terminal is it [OV0066, GV0170]?
 > - Where does a worker on leave now print the leave permission if the third terminal has no desk [GV0022]?
 
@@ -753,14 +774,245 @@ In 2024 admission closed on 30 March and classes began in April [GV0064]. Contac
 > **Need to know**
 > - Which countries, fees and deadlines apply to BOU's overseas programmes for the 2026 batch [GV0055, GV0061, GV0064]?
 
+## When it goes badly wrong: the first hour, the first day, the first week
+
+This is for the worker, and for the family at home. It comes from official pages, studies, news reports and 38 videos; in about 20 of the videos the people themselves, or their families, say what happened. They show what can happen and what helped. They can't show how often. Where a step has no source number, it is our own advice.
+
+### Numbers for the first hour, by country
+
+The short numbers (997, 999, 112) work only inside that country. **From Bangladesh, ring the number that begins with +.** In Bangladesh itself, 999 is our own police [TR0149].
+
+Police and ambulance first, then Bangladesh's mission:
+
+- **Saudi Arabia:** ambulance 997 [TR0109]; police 911 in Makkah, Madinah, Riyadh and the Eastern region, 999 elsewhere [TR0108]. Embassy's labour wing in Riyadh: 8001000125, free inside Saudi Arabia; from Bangladesh +966 11 419 5300, extension 401 to 403 [TR0016]. For a death: +966 57 021 2180 [TR0136]. For Jeddah, Makkah and Madinah, the consulate in Jeddah: 8002440051, free inside Saudi Arabia, 8 am to 9 pm except holidays [TR0137]; from Bangladesh, its labour counsellor, +966 50 136 5198 [TR0138].
+- **UAE:** ambulance 998, police 999 [TR0110]. Abu Dhabi embassy's labour wing: +971 2 445 8182 [TR0018]. Dubai consulate: +971 4 238 8199 or +971 4 265 1116 to speak to someone; the labour helpline, +971 50 816 8253, takes WhatsApp text only [TR0019].
+- **Qatar:** police 999 [TR0111]. Embassy hotline: +974 3366 2000 [TR0020].
+- **Kuwait:** 112 [TR0105]. Embassy's emergency hotlines in 2026: +965 6992 0013, +965 6651 6404, +965 5089 5161 [TR0144, TR0145]. Labour wing: +965 2391 0920 [TR0047].
+- **Oman:** 9999 [TR0107]. Embassy, to speak to someone, only for something that has just happened, such as an accident: +968 9199 7852. For anything else, WhatsApp +968 9198 0621 [TR0021].
+- **Malaysia:** 999 [TR0106]. High Commission: +60 3 2604 0949, or the switchboard, +60 3 2604 0946 [TR0017]. Labour wing: +60 12 290 3252, counselorkl@probashi.gov.bd [TR0135].
+- **Libya:** embassy's labour wing in Tripoli: +218 91 699 4207 or +218 94 774 5846, counselortripoli@probashi.gov.bd [TR0023, TR0022].
+- **Any country, from home:** the Welfare Board's call centre, day and night: 16135 free in Bangladesh, +880 9610102030 from abroad [OV0074].
+
+Other countries: see Contacts in each country's doc.
+
+### What to leave at home before anything happens
+
+When a man disappears, is arrested or dies, every office asks the family for the same things. Send these home today:
+
+- a photo of your passport, with the page stamped when you last left, your visa and your residence card (iqama, RP, Civil ID, PLKS), and of your BMET card [TR0078, TR0005];
+- the name, address and phone number of your employer [OV0089];
+- the phone numbers of your manager and of two or three men in your room [TR0078].
+
+In RMMRU's study of 100 families of women who died abroad, the news came most often from neighbours and co-workers. Only 12 families heard it from the embassy, the police or the Welfare Board [TR0027].
+
+### If he is hurt at work
+
+**The first hour**
+
+1. Call the ambulance (see Numbers for the first hour, by country). A widow told Human Rights Watch that nobody at the site helped her husband after his fall, because they feared trouble with the law [TR0041].
+2. At the hospital say that it happened at work. In Saudi Arabia the hospital's notice to GOSI (the state insurance) counts as reporting the accident to GOSI; tell the company too [TR0156].
+3. If your papers have ended, get treated first. Ask someone to call the embassy the same hour; its officers can speak with the hospital and the police.
+
+**The first day**
+
+1. Tell the company in writing the same day, for example by WhatsApp, and keep the message [TR0130]. In Saudi Arabia a company worker must do it within seven days of the injury, of its getting worse, or of an illness from the work being found. Late? Tell them anyway: the page speaks only of losing the daily allowance [TR0155]. In the UAE the employer must report it to the labour ministry within 48 hours [TR0147].
+2. Photograph every hospital paper [TR0129].
+3. Don't sign a paper you can't read [TR0129]. (These first three come from a December 2026 video by the channel Hashi ar Probash, which tells its advice as a story.)
+4. Ask whether the company has reported it. If it hasn't, report it yourself [TR0091]; in Saudi Arabia, to GOSI on 199044, free there [TR0139]. GOSI covers household workers only if its board decides so [TR0143]. Where, and what you are owed: "Injured or ill" in the Saudi Arabia doc; "If you are injured or fall ill" in the Malaysia, Qatar and Oman docs; "If you are injured or fall ill at work" in the United Arab Emirates doc; "If you are injured at work" in the Kuwait and Singapore docs.
+5. Tell the embassy's labour wing.
+
+**The first week**
+
+1. Try not to go home while the claim is open. In Singapore, a Bangladeshi who makes videos for workers says: if the company takes you to the airport, tell the immigration police there that you have a claim (Omar Faruque Shipon, June 2022) [TR0092]. Don't do this elsewhere if your papers have ended: you could be held.
+2. If he must come home sick, he or the family applies to the Welfare Board with the BMET card or membership and a passport copy, and the embassy arranges it (see "What help is there if I'm injured or fall ill abroad?" in the Frequently asked questions about going abroad doc).
+3. At home he can get up to Tk 2 lakh for treatment, if he left with clearance or membership and applies within one year [OV0090].
+
+**What happened to others**
+
+- A man paralysed on the road in Oman lay five months in hospital there. The embassy and Biman didn't answer; he came home in January 2019 after a Jamuna TV report and with a community leader's help [TR0094].
+- A man hurt in his second job in Singapore told TWC2, a migrant workers' group there, that he had no pay and was paying the doctor himself (June 2016) [TR0093].
+- A cleaner in Oman felt ill but couldn't pay for the tests there. At home both kidneys were found about 90% damaged, and half a year's treatment cost Tk 6 to 7 lakh (DBC News, February 2026) [TR0095].
+
+> **Need to know**
+> - Who was paid for a work injury in the Gulf, how much, and how long did it take? We found no Bangladeshi worker who tells it.
+
+### If the police hold him
+
+**The first hour (the worker)**
+
+1. If they let you use the phone, send one message home or to a friend; don't hide it or resist. Say where you are held, which police, your passport number, and where the passport is. A Bangladeshi student held in a raid in Kuala Lumpur in August 2016 did this from the truck, with his room number (Probas TV, May 2020) [TR0071]. A worker stopped on his bicycle in Jeddah, whose employer had reported him absent, had his phone at the police station for some hours; at the centre it was kept for him, for SR 50, and money over SR 500 was held and given back (Kawsar Official, December 2025) [TR0176, TR0113, TR0175].
+2. Say that you are Bangladeshi and ask them to tell your embassy. Under the Vienna Convention the police must then tell it without delay, and its officers may visit you and arrange a lawyer [TR0024, TR0025]. Whether a country keeps to this is another matter (see "If you or a relative is arrested" in the Saudi Arabia doc).
+3. Don't sign what you can't read; ask for someone who speaks Bangla.
+
+**The first day (the family or a friend)**
+
+1. If he is legal and only his papers were missing, someone whose own papers are valid takes the passport to the place where he is held. The student above had a valid pass and was still held 12 days; he was let go when a friend and his teacher brought the passport and the college papers [TR0102, TR0072].
+2. Call the embassy's labour wing and 16135. Give his name, passport number, residence card number, employer, and where he was last seen.
+3. If nobody knows where he is: see If there is no word from him.
+
+**The first week (the family)**
+
+1. Apply on myGov (mygov.bd) with [the application to bring home a worker held in jail abroad](https://www.mygov.bd/services/info?id=BDGS-1638246543) [TR0004]. It is free and the time given is 20 working days [TR0045]. It asks for a copy of his passport, visa or residence card, with the arrival or departure stamp, and his BMET clearance or Welfare Board membership [TR0005].
+2. Write to the Ministry of Expatriates' Welfare on the same day (aswelfare@probashi.gov.bd). It also brings workers home, free, acts within 7 working days, and doesn't ask for clearance: send proof that he is a migrant worker, his workplace and home address there, the agency's name and address, the employer's mobile number [OV0089].
+3. If there is a court case, also apply for [legal help abroad](https://www.mygov.bd/services/info?id=BDGS-1638179893): free, 20 working days; it asks for BMET clearance or Board membership [TR0007].
+4. Get the ticket money ready. In Malaysia it is often the last thing missing: a worker filmed at Dhaka airport in October 2025 had finished 26 days in prison and was held 50 days more by Immigration, until his own people paid RM1,200 for the ticket (Channel Satkahon) [TR0067, TR0068].
+5. Don't pay anyone who says he can get him on a flight. In a Saudi centre guards asked the men for money to fly; the older prisoners said there was nothing to fear, everyone would fly, and he flew (Sazzad Daily Life, August 2023) [TR0077].
+
+**How long it took others**
+
+- *Saudi Arabia, no valid papers, no case:* with the passport in hand, the worker in Jeddah was called on the fourth day. A worker who gave himself up in Dammam says 10 to 15 days. Without a passport it took longer [TR0112, TR0074]. In Jeddah a photocopy wasn't accepted; a man without a passport gives fingerprints [TR0174].
+- *Saudi Arabia, with a case or a debt to the employer:* men were still there after six or seven months [TR0075].
+- *Malaysia:* 76 days for the man above. He said the mission came once in six or seven months, while those of India, Pakistan and Nepal came every 15 days [TR0069]. The High Commission says it visits the prisons and camps regularly (see "After arrest" in the Malaysia doc).
+
+**If something was found in his bag.** In 2021 a worker from Barishal was held at Jeddah airport with yaba (Banglavision's film, on BD Probasi, October 2021). His wife first heard from him on the 21st day [TR0062]. She went to the Airport Armed Police in Dhaka a month after the flight. The camera pictures were still there, and they arrested the cleaners' supervisor who had pushed the packet into his bag; he admitted it [TR0133, TR0064]. A Saudi court still gave the worker 20 years, and the consulate said it was appealing [TR0065]. We couldn't find how it ended. So if this happens, go to the Airport Armed Police at the airport at once. And never carry a packet: their officer says that if anyone forces one on you, come to their office and you won't miss your flight [TR0066].
+
+**At Dhaka airport.** The welfare desk gives food and water to people back from jail [OV0060]. BRAC gives food and the fare home: the 34 men who came from Malaysia that day in October 2025 each got it [TR0070]. Its centre is opposite the airport: 402 Ashkona, 01700797182 [TR0125].
+
+> **Need to know**
+> - How long does the airport keep its camera pictures?
+
+### If a woman is beaten or locked in where she works
+
+1. If she is in danger now, she calls the police (see Numbers for the first hour, by country) and gets to a safe place. **In Oman, call the embassy before the police:** "If you are in danger now" in the For women going abroad to work doc says why, and has the numbers for seven countries. Where she can go: "What if I'm abused? Where can I go?" in the Frequently asked questions about going abroad doc.
+2. The family applies on myGov to have [a woman worker in danger rescued and taken to a safe home](https://www.mygov.bd/services/info?id=BDGS-1638244990) [TR0006]. It is free, the time given is 15 working days, and BMET clearance is asked for only if she has it [TR0046]. That is too slow for danger. The same day, call the embassy's labour wing, and in Saudi Arabia 1919, the labour ministry's abuse line, day and night, in confidence [TR0148]. Also write to the ministry, aswelfare@probashi.gov.bd, free; it acts within 7 working days [TR0160, TR0161].
+3. Keep photos and messages. If she leaves, the employer may report her as a runaway, so tell the embassy why she left.
+
+### If his papers have ended
+
+1. Claim unpaid wages before you leave or give yourself up, and find out whether the employer has a case against you. With a case you can be held for months [TR0075].
+2. Read "Going home without valid papers" in your country's doc. It says which office, which paper (the outpass or travel permit), what it costs and what ban follows.
+3. Take the real passport if you have it: it makes the wait shorter in Saudi Arabia, say the two men above [TR0112, TR0074]. Expect to lose your bags. One man says they were thrown away in Dammam; another was let keep only his passport, phone and money [TR0076, TR0114].
+4. Look for an open amnesty on the embassy's own page. A man from Sirajganj who had escaped a scam centre in Cambodia found one on Facebook, applied through the embassy in Bangkok, was approved after 24 days and paid his own ticket (June 2026; Probash24) [TR0084]. Buy a ticket that can be refunded: that is what the embassy told people there [TR0043].
+5. Don't pay a broker for a place on the list. Another man in Cambodia paid USD 435 for his return and was still there in December 2026 [TR0044].
+
+### If there is no word from him
+
+A man can go silent because he is held, because he is in hospital, or because he has stopped calling [TR0079]. It can last: the wife from Barishal above waited 21 days for the first call, and a family in Noakhali 12 (Protidiner Bangladesh, February 2025) [TR0062, TR0119].
+
+**The first day**
+
+1. Call his roommates and his manager, then the embassy's labour wing and 16135.
+2. If he had left his employer, or his papers had ended, call the embassy before anyone goes to the police there. A check of his number at a police station can lead the police to him.
+3. Otherwise, ask a friend whose own papers are valid to go to the police station for the area where he lived, with a photo of his residence card, and open a missing-person file [TR0177]. In Saudi Arabia the police can look up the iqama number, and it shows whether he is held, in hospital or dead [TR0079].
+
+**The first week**
+
+1. File a general diary (GD) at your own police station and keep a copy. Don't let the broker talk you out of it: a father from Pabna says that is what happened to him (Pabna Barta, October 2023) [TR0081].
+2. Apply to the Welfare Board or at the district manpower office (DEMO), in writing, with the date of the last call.
+3. Ask the Red Crescent to trace him. It takes a Tracing Request at any of its 68 units, works with the Red Cross in other countries, and also works for people in detention [TR0011, TR0012]. Headquarters: 684-686 Red Crescent Sarak, Bara Maghbazar, Dhaka; 02 48310188, or 16226 toll-free from 9 am to 5 pm [TR0013].
+
+**What didn't work alone.** The wife from Barishal filed a GD and applied to the Welfare Board; neither found her husband [TR0063]. The father from Pabna, whose son went missing in Malaysia, applied to BMET three times, to two ministries and to a court. After four years nobody had found him [TR0080]. So try every road in the first week, and don't wait for one office's answer.
+
+**The other way round.** In January 2023 an old man landed from Saudi Arabia not knowing his own address. BRAC, the police and the newspapers found his children in Chattogram within days; they hadn't heard from him for 25 years (Sheikh Jahiduzzaman's channel) [TR0082].
+
+### If he is in a scam compound
+
+1. Keep it secret from the people holding him that you are asking for help.
+2. Call the embassy that covers the country, and BRAC's migration centre, 01700797182 [TR0125]. The numbers, and how others got out of Cambodia and Myanmar, are under "Cambodia, Myanmar and Laos: scam compounds" in the Illegal routes doc.
+3. Report it to CID's human trafficking unit: 01320-017060, day and night, also on WhatsApp, where you can send a location; from abroad +880 1320-017060. Or online at [thb.cid.gov.bd](https://thb.cid.gov.bd/), where your name is kept secret and you get a code to follow the case [TR0014, TR0015].
+4. Keep the job offer, the chats, the receipts and the account numbers. A man back from Cambodia in September 2026 had kept the screenshots of the promise as proof. Some of the 38 men who landed that day were preparing a case (Jamuna TV) [TR0123].
+5. If you are told to sign a stamp paper before he gets a ticket, photograph it, and tell CID and BRAC the same day. His life comes before the paper. A family in Shailkupa, Jhenaidah, says that Royel Sheikh, a broker from Khudro Royna who lives in Cambodia, asked for a signed stamp paper and said the ticket would follow. They signed. Their son, already very ill, died in Cambodia on 1 January 2026 (Eagle TV, January 2026) [TR0085, TR0126].
+
+**Once he is out.** He is usually without papers and can be arrested. Seven Bangladeshis arrested in Cambodia in August 2026 were given two years, says a man who came home (Jamuna TV, September 2026) [TR0122]. In the immigration centre there phones aren't allowed, so silence doesn't mean the worst [TR0042]. Ask the embassy in Bangkok whether his name is on its list.
+
+### If someone is held for ransom
+
+**The first hour**
+
+1. Write down everything: the number that called, the time, the voice, the account numbers. Save the voice messages and videos. The people who held a Noakhali man in Libya spoke Bangla and gave six or seven Bangladeshi bank accounts [TR0120]. That is what the police can follow.
+2. Call CID's human trafficking unit: 01320-017060, day and night, also on WhatsApp, where you can send a location [TR0014]. Don't tell the callers.
+3. If anyone threatens you at home, call 999, free, day and night [TR0149].
+4. Don't delete anything, and don't put his video or name on Facebook while he is held.
+
+**The first day**
+
+1. File a case at your police station against the broker who sent him, with the account numbers. Ask CID first how to do it without the men who hold him hearing of it. The police must keep your name secret, and the case can't be settled for money in law [TR0157] (see "File a trafficking case" in the Dalal scams doc). Say only what you know: a false accusation is an offence (see "What not to do" in the same doc).
+2. Call or write to the embassy (see Numbers for the first hour, by country), and go to BRAC's centre opposite Dhaka airport [TR0125].
+3. Apply at the district manpower office (see Government offices and training centres near you); it sends the complaint through the ministry to the embassy [TR0121].
+
+**Nobody can promise you that paying frees him, or that not paying is safe.** What happened to families who were asked:
+
+- A family from Shibchar, Madaripur, paid Tk 42 lakh, part by part. Then Tk 26 lakh more was asked. A relative says they were still collecting it when a neighbour phoned to say that he had been beaten to death (Bangladesh Pratidin, August 2026). The family names the brokers as Sagar and Kamrul of Banshkandi [TR0090, TR0167, TR0168, TR0127].
+- A family from Moheshpur, Jhenaidah, sold its house and land and paid Tk 32 lakh. The son came home after nine and a half months, starved and beaten. His father filed a case against the broker, Mojam of Bauli (Samakal, July 2025) [TR0103, TR0128].
+- A man who landed from Libya in March 2025 says his brother and sister borrowed, and about Tk 38 lakh was paid in three parts. After he was freed he went to the embassy, filled in the free form and flew home four months later (ATN Bangla News) [TR0170, TR0169, TR0089]. Two more men on that flight say they were freed after money was paid, about Tk 8 lakh and Tk 16 lakh [TR0172, TR0171].
+- Two other men were handed to the Libyan police after their families had paid Tk 21.8 lakh and Tk 16 lakh, and were held 45 days more (2025) [TR0150, TR0151].
+- A wife says her husband was killed because the family could not pay Tk 10 lakh (Prothom Alo, October 2026) [TR0152].
+
+We can't tell you what to do about the money. Call CID, the embassy and BRAC on the first day, whether you pay or not. If you are asked for money, ask to hear his voice first. Don't send money to anyone who only says he can get him out.
+
+**What helped**
+
+- A man from Madaripur whose brother was in Libya's Tajoura jail went himself to BRAC's centre at Dhaka airport, although the broker told him to ask less if he didn't want his brother hurt. He thanks BRAC and the embassy in Libya. The family had already paid the broker Tk 18 lakh. The brother came home on the flight of March 2025 (ATN Bangla News) [TR0086, TR0087, TR0173].
+- Another family was asked for Tk 10 lakh to put their man on a plane. He came on the free government flight [TR0088].
+
+How police traced money and freed people from Bangladesh: "Where to get help" under "Libya to Italy by boat" in the Illegal routes doc, and "Legal help at home" in the Saudi Arabia doc.
+
+### If someone says he can't go on
+
+**The first hour**
+
+1. Stay on the phone and listen. You can ask him plainly whether he is thinking of ending his life: the World Health Organization says that asking doesn't push anyone to do it, and often brings relief [TR0131].
+2. If he is in danger now, he must not be alone. Ask a man in his room to go to him, and call the ambulance (see Numbers for the first hour, by country) [TR0132]. Ask the friend to keep away anything he could hurt himself with [TR0166].
+3. He, or you, can call **Kaan Pete Roi**, a helpline in Bangla: **+880 9612-119911**, every day from 3 pm to 3 am Bangladesh time [TR0009, TR0010]. That is noon to midnight in Saudi Arabia, Qatar and Kuwait, 1 pm to 1 am in the UAE and Oman, and 5 pm to 5 am in Malaysia. The talk is confidential [TR0009]. Between 3 am and 3 pm it is closed: stay with him, or keep him on the phone, until then.
+4. In Saudi Arabia the Health Ministry's line, 920033360, answers from 8 am to 8 pm, on Saturday from 1 pm; we don't know whether in Bangla [TR0142]. In Singapore, HealthServe's crisis line answers day and night: +65 3129 5000 [TR0153]. Its counsellors talk in workers' own languages Monday to Friday, 10 am to 7 pm [TR0154]; a 2020 film of theirs offers it by video in Bangla [TR0124].
+
+**The first week**
+
+- Find out what weighs most: the debt, no work, no pay, a visa that ended. Some of these have a way out: start with "If you aren't paid" and "Going home without valid papers" in his country's doc.
+- Two counsellors on the channel Healing Heart, who sell this service, talk with people in Malaysia and the Middle East by WhatsApp and imo (August 2026) [TR0097]. They say that telling one close person already helps, and that many stay silent because they fear shame or a mark on their papers [TR0099, TR0098]. BRAC's Prottasha project gives counselling to people who have come home [OV0118].
+
+> **Need to know**
+> - What helped a worker who had reached this point? We found no man or woman who tells it.
+> - Can Kaan Pete Roi's number be reached from a phone in the Gulf or Malaysia?
+
+### The debt that stays
+
+- **A PKB migration loan** is written off if the borrower dies (see The loan risk cover).
+- **Other loans stay.** The wife of a man killed on the road in Iraq in May 2026 said that all of his Tk 8 lakh loan was still owed. He had worked without papers (DBC News, June 2026) [TR0096]. One family told Human Rights Watch that the body cost over Tk 5 lakh and Tk 3.35 lakh came from the government: "We had more debt than compensation" [TR0040].
+- **So claim everything, in this order:** the Tk 35,000 at the airport, the Tk 3 lakh, the Tk 10 lakh insurance if he left with clearance since 2023, then his wages and compensation abroad (see If a worker dies abroad). Don't promise a lender a date: the last one can take years [TR0037, TR0038].
+
+> **Need to know**
+> - Which NGOs write off a loan when the borrower's husband or son dies abroad, and which papers do they ask for?
+
 ## If a worker dies abroad
 
-What the family gets, and how the body comes home, are also in "If a worker dies abroad, what does the family get?" and "How is the body brought home?" in the Frequently asked questions about going abroad doc. The Welfare Board's steps:
+What the family gets, and how the body comes home, are also in "If a worker dies abroad, what does the family get?" and "How is the body brought home?" in the Frequently asked questions about going abroad doc.
+
+Where a step in this part has no source number, it is our own advice.
+
+### The first hour, the first day, the first week after a death
+
+**The first hour**
+
+1. Find out who is with him: the hospital, the police or men from his room. Get the name of the hospital or morgue and the number of one person there. The Board's form asks for both [TR0134].
+2. Ask for photos of every paper, and of the body if there are wounds. Keep his messages from the last days.
+
+**The first day**
+
+1. Call the embassy's labour wing (see Numbers for the first hour, by country) and 16135.
+2. Decide in the family: home, or burial there. Take the time you need. Nine Bangladeshi families told Human Rights Watch that the employer in Saudi Arabia offered money to bury the body there. Eight refused, and six paid for the journey themselves. One employer offered compensation only if the body was buried there [TR0039, TR0164, TR0165].
+3. Apply to the Welfare Board to bring him home: on [myGov](https://www.mygov.bd/services/info?id=BDGS-1638167134), at the Board, or at the district manpower office [TR0049]. It is free. The Jeddah consulate took the family's paper by WhatsApp in 2023, once a chairman, a councillor or a head teacher had signed and stamped it [TR0115]. The Board sends it to the embassy in 3 to 5 working days, and the embassy's wing takes about 30 [TR0008]. For burial there, the family applies to the Board too, and it tells the embassy [TR0003].
+4. Ask the employer to pay. Saudi law puts the cost on him, unless the family agrees to burial there [TR0140]. In Kuwait the embassy pays if there is no employer [TR0146]. Other countries: see "If a worker dies" in the country's doc. The officer of the Board's airport desk said in April 2024 (Channel Satkahon) that the company or kafil must send the body at its own cost; if it doesn't, the Board arranges it free for a worker who left with clearance [TR0049].
+
+**The first week**
+
+1. Get the two papers from the union parishad chairman, mayor or councillor: the heirs' certificate, and, if the wife isn't coming herself, the authorisation for the person who will [TR0051].
+2. Ask the embassy in writing what is owed: wages, service money, insurance, compensation. Ask for the cause of death and the police report.
+3. If you doubt the cause, say so to the embassy in writing now, before the body is sent (see When the family doubts the cause of death).
+4. Open a bank account in the name of the person who will receive the money. A minor child needs his own [OV0084].
+
+**Three dates.** The Tk 35,000: within three months of the body's arrival [OV0077]. The Tk 3 lakh, if he was buried abroad: within one year of the death [OV0082]. For a worker who came home sick or hurt, up to Tk 2 lakh: within one year of his return [OV0090].
+
+**What it costs if nobody pays.** A Bangladeshi who sends bodies home from Jeddah for pay gave his price in June 2023 (Channel Satkahon): from SR 4,500 with the ticket, about SR 1,000 more if the iqama had ended, besides SR 5,000 paid into the health ministry's account [TR0116, TR0117]. He said nobody has to fly with the body [TR0118]. One family told Human Rights Watch that it paid over Tk 5 lakh, with loans [TR0040]. Before you borrow, ask the Board and the ministry: they bring home bodies of workers without papers too (The Welfare Board's steps, item 1).
+
+### The Welfare Board's steps
+
 1. **To bring the body home:** a family member applies to the Welfare Board (form sample on www.wewb.gov.bd, or call 16135); the Board sends the family's wishes to the embassy and follows up until the body arrives; the service is free [OV0079]. For a worker who was irregular, undocumented, destitute or helpless, the ministry acts under its 2022 policy on the cost of transporting such workers' bodies and tells the family by letter: a close relative applies to the ministry (aswelfare@probashi.gov.bd) with what happened, the cause of death, proof that the dead person was a migrant worker (passport, work permit, smart card or foreign ID) and the death certificate; the ministry answers within 7 working days [OV0088].
 2. **At the airport:** the Probashi Kallyan desk hands the body to the family with a Tk 35,000 cheque for transport and burial, for every dead worker [OV0078, OV0062]. Bring an heirship (warish) certificate from the union parishad chairman, mayor or city councillor, and the nominated family member's photo and NID or passport photocopy; anyone else collecting the cheque brings their own photo and NID or passport copy [OV0076]. If the family does not collect the cheque within three months of the body's arrival, it is not paid [OV0077].
 3. **The Tk 3 lakh grant:** paid if the worker went abroad with BMET emigration clearance or Board membership and died in the country the clearance was for (any Schengen country, for a worker cleared for one; Saudi Arabia, for one who died on Hajj or Umrah) [OV0080, OV0087, OV0086]. A family that took the airport cheque need not apply: the Board writes asking for the papers [OV0081]. If the worker was buried abroad, apply within one year of the death to the Board's director general or through the district Probashi Kallyan centre [OV0082].
 4. **Papers for the grant:** a family-member certificate from the union parishad chairman, mayor or councillor, countersigned by the UNO (upazila nirbahi officer), or in a city corporation area by the regional executive officer; a "release, undertaking and authorisation" on Tk 400 non-judicial stamp paper, countersigned the same way (samples on www.wewb.gov.bd); the embassy's NOC or the death certificate; the receiving bank's certificate or original statement with routing number (a minor child's own account, where there is one); each family member's colour photo, attested by the chairman and by the district Probashi Kallyan centre; and the dead worker's passport photocopy [OV0084, OV0085]. The money goes by electronic transfer to the bank account, with an SMS [OV0083].
-5. **Compensation and dues from the employer:** where the embassy reports that compensation can be claimed, the Board asks the family for a power of attorney and papers and sends them to the embassy, which runs the case abroad; the Board's legal cell helps prepare the power of attorney [OV0095].
+5. **The Tk 10 lakh insurance:** for a worker who left with BMET clearance from 1 January 2023 and died within five years of the date on his card. If the body comes home, no application is needed. If he was buried abroad, or died after coming home, apply at portal.wewb.gov.bd or at the Board, with the BMET card and a passport copy; it is free, and the time given is 30 working days [TR0158, TR0141].
+6. **Compensation and dues from the employer:** where the embassy reports that compensation can be claimed, the Board asks the family for a power of attorney and papers and sends them to the embassy, which runs the case abroad; the Board's legal cell helps prepare the power of attorney [OV0095].
 
 Speakers at a May 2025 dialogue said handing bodies over at Dhaka airport had been made easier and faster than before [GV0312]. If the worker had a PKB migration loan, the loan risk cover writes off everything still owed (see The loan risk cover) [GV0041].
 
@@ -770,10 +1022,47 @@ A Bangladeshi migrant in Doha wrote in June 2024 that sending a body home costs 
 
 **One woman worker's body.** Dipali Begum, from Charbhadrasan, Faridpur, in Lebanon since 2011, died after an Israeli air strike in Beirut on 8 April 2026; her body came home about a month later, after the embassy had obtained a certified police report and the permit to send the body [GV0355]. The Faridpur Probashi Kallyan Centre's assistant director, Md. Ashik Siddiqui, said the body would go to her village by free government ambulance, and the family would get Tk 35,000 for burial at the airport and later Tk 3 lakh in financial help [GV0354].
 
-**When the family doubts the cause of death.** Another migrant in Doha, Minhaj bin Mahbub, wrote in September 2025 that many families of migrants who took their own lives abroad believe their relative was murdered, pointing to wounds on the body, that most such bodies are of women domestic workers, and that the body should be examined again by post-mortem when it reaches Bangladesh [GV0141, GV0142]. A paper presented at a dialogue held by RMMRU and the National Human Rights Commission in May 2025 said the government does no post-mortem to check the death certificates sent with bodies, though many bodies sent home as natural deaths had injury marks, and that 48% of dead workers' families do not believe the cause on the certificate; it recommended cold storage at the airport to keep bodies for post-mortem [GV0309, GV0311]. The ministry's senior secretary, Neyamat Ullah Bhuiyan, said there that a post-mortem after the body arrives is possible, but that the reaction of the country the body came from must be considered [GV0310]. A former National Human Rights Commission member, Selim Reza, said there are allegations in Middle Eastern countries of kidneys being taken from dying patients and kept to sell, and that embassies must make sure no worker's organs are sold [GV0313].
+### At Dhaka airport, step by step
+
+The airline, not the welfare desk, tells the family which flight the body is on. The desk's officer said in April 2024 that it doesn't hear of every body, so call it yourself: +8802 8901040, 01404 413388 or 01321-158352 [TR0050, TR0002, TR0159]. At Chattogram: +880 2333300957, 01912 542185 [TR0002].
+
+1. **Bring four papers:** the heirs' certificate; the authorisation, if it isn't the wife who comes; and a copy of each one's NID, hers and the receiver's. The officer said nothing else is needed for the cheque, and that a family that doesn't get it is missing one of these [TR0051]. Bring your original NID and the photos the Board's page asks for as well (The Welfare Board's steps, item 2).
+2. **Go to the cargo building, not the terminal.** By day bodies came out at gate 7, by night at gate 8 beside it, where an ambulance can wait (filmed in 2022 and 2023) [TR0057, TR0104]. In October 2026 the ministry used gate 8 for one body (see "If a worker dies in Saudi Arabia" in the Saudi Arabia doc). At gate 8 you leave your original NID and get a visitor's card [TR0101].
+3. **Do the papers in Biman's cargo room,** whatever the airline. Staff give you the form and walk with you for the signatures [TR0058]. You get his passport, the embassy's letter (NOC) and the other papers; keep them all.
+4. **Take the cheque.** The welfare desk is just inside gate 7's main door [TR0060].
+5. **Don't pay a bribe.** Kazi Shafiqul Islam Bijoy of SA Media, who filmed it in 2023, says nobody asks for one there [TR0059].
+
+**How long.** In RMMRU's study of 100 families of women, half of those whose body came in the morning needed the whole day [TR0028]. In its later study 80% of families had trouble with the papers [TR0036].
+
+**What the ambulance costs.** The Board's page said free in April 2026; on 30 November 2026 it said the cost is "according to the policy" [TR0001]. The desk's officer said in April 2024: free inside Dhaka city; outside it, Tk 40 a kilometre, Tk 1,000 and the tolls [TR0052]. By that rate, 250 km costs about Tk 11,000 plus tolls. It can be paid out of the Tk 35,000 [TR0178]. Ask the price before it leaves.
+
+**His things.** Only 12 of the 100 families got any of the dead woman's belongings [TR0029]. Ask the embassy and the employer for a list in the first week: phone, gold, cash, bank card.
 
 > **Need to know**
-> - How does a family get a second post-mortem in Bangladesh: whom do they apply to (police, the magistrate, the Welfare Board desk at the airport), and does it cost anything [GV0142, GV0310]?
+> - Where are bodies handed over now that the third terminal is opening?
+> - What does the Board's ambulance cost per kilometre in 2026?
+
+### Wages and compensation owed abroad
+
+1. **Ask for it; it doesn't come by itself.** The family writes to the Board's director general, through the district manpower office (see Government offices and training centres near you), with the country, the company or kafil and the sum [TR0054]. If the papers with the body name a sum, that too must be applied for: one such paper said SR 44,145 [TR0056].
+2. **Give the power of attorney to the embassy.** The desk's officer warned that when a family gives it to a relative or friend abroad, the money is often not seen again [TR0055]. Private law firms abroad work faster but keep a large part, and some have cheated families, RMMRU found [TR0048].
+3. **No mistakes in it.** For the Gulf it is written in Arabic by a translator registered with BMET [TR0034]. The Board's legal cell helps [OV0095].
+4. **Be ready to wait, and keep asking.** The Tk 3 lakh: the Board's letter comes within about two months, then your papers go in and wait for its next meeting [TR0053]. Money from abroad takes far longer. A Magura family got Tk 65.7 lakh in 2018, seven years after the accident (Durbin, August 2018) [TR0061]. Human Rights Watch tells of a widow who waited 10 years for what Saudi Arabia owed, and of a Nepali family that waited almost 15 [TR0037, TR0038].
+
+**How many get it.** Of the 100 women's families, 70 got the Tk 3 lakh and 16 got anything from the employer [TR0031, TR0030].
+
+### When the family doubts the cause of death
+
+1. Tell the embassy in writing, before the body is sent, and ask for the police report and a post-mortem there.
+2. Photograph any wounds before the burial. A son whose father died in Kuwait in 2010 regrets that he has no photo (see "Cases" under "If a worker dies" in the Kuwait doc).
+3. Write to the National Human Rights Commission. In the case of Abiron, a woman worker killed in Saudi Arabia in 2019, it asked the government to take legal action, and the embassy stood for her family in court. In February 2021 the court in Riyadh sentenced the woman employer to death. Her death certificate already said murder [TR0162, TR0163].
+
+It is hard. Of 100 families of women who died abroad, 11 asked for a second post-mortem in Bangladesh, and all were told it wasn't possible [TR0032]. A forensic professor said in May 2025 that it can be done if there is doubt [TR0035].
+
+Another migrant in Doha, Minhaj bin Mahbub, wrote in September 2025 that many families of migrants who took their own lives abroad believe their relative was murdered, pointing to wounds on the body, that most such bodies are of women domestic workers, and that the body should be examined again by post-mortem when it reaches Bangladesh [GV0141, GV0142]. A paper presented at a dialogue held by RMMRU and the National Human Rights Commission in May 2025 said the government does no post-mortem to check the death certificates sent with bodies, though many bodies sent home as natural deaths had injury marks, and that 48% of dead workers' families do not believe the cause on the certificate; it recommended cold storage at the airport to keep bodies for post-mortem [GV0309, GV0311]. The ministry's senior secretary, Neyamat Ullah Bhuiyan, said there that a post-mortem after the body arrives is possible, but that the reaction of the country the body came from must be considered [GV0310]. A former National Human Rights Commission member, Selim Reza, said there are allegations in Middle Eastern countries of kidneys being taken from dying patients and kept to sell, and that embassies must make sure no worker's organs are sold [GV0313].
+
+> **Need to know**
+> - Who orders a second post-mortem in Bangladesh (the police, a magistrate, the Human Rights Commission), does it cost anything, and has any family got one [GV0142, GV0310]?
 
 > **Need to know**
 > - For a worker who was legal and had clearance, who pays the cost of sending the body home from abroad (the employer, the Welfare Board or the family), and is a collection among workers still needed in 2026 [GV0076, OV0079]?
@@ -860,6 +1149,7 @@ What the court can order, as she listed it:
 
 In July 2024 PKB's six loans were the migration loan, the rehabilitation loan, the special rehabilitation loan, the Bangabandhu migrant large-family loan, the self-employment loan, and the women's migration and rehabilitation loan [GV0012]. What returnees say about the help that reaches them: see "What help is there when I come back?" in the Frequently asked questions about going abroad doc and "Help after you get home" in the Departure bottlenecks doc.
 
+
 **The rehabilitation loan**, for a returnee starting any lawful business [OV0041, OV0042, OV0043, OV0044, OV0046, OV0049]:
 - **Amount and security:** up to Tk 50 lakh; no collateral up to Tk 3 lakh, collateral above Tk 3 to 5 lakh, and a registered mortgage on immovable property above Tk 5 lakh.
 - **Terms:** 9% simple interest, up to 10 years; fees of 0.50% for processing and 0.50% for documentation, each at most Tk 15,000, and no service charge.
@@ -882,6 +1172,7 @@ RAISE (Recovery and Advancement of Informal Sector Employment), the government's
 > **Need to know**
 > - Has RAISE been extended or followed by a new project after June 2026, and where does a returnee register now [OV0097, OV0122]?
 
+
 **Prottasha.** Prottasha II is a four-year project funded by the European Union and co-financed by BRAC; IOM worked with BRAC in its first phase and gives policy support in the second [OV0118, GV0306]. BRAC describes help at the airport for vulnerable returnees, psychosocial counselling, skills training, material help to start a livelihood and referrals; by 30 September 2025 it had given airport help to 4,242 returnees, counselling to 1,159, skills training to 3,707 and material help to 3,091 [OV0118, OV0116]. Separately from Prottasha, a Bangladeshi returned from the United Kingdom under the UK Home Office's Returns Reintegration Programme gets help through BRAC, the programme's partner in Bangladesh, if he or she contacts BRAC within 3 months of return: BRAC Centre, 75 Mohakhali, Dhaka-1212, Sunday to Thursday 9 am to 5 pm, +8801964964292 or +8801329742981; the help lasts up to 12 months [OV0119]. Two returnees told a Prottasha event in May 2026 what it gave them:
 - **Selina Begum, Tangail, back empty-handed from Cyprus:** a scooter bought with BRAC's help, which she uses to supply tea across her thana [GV0307].
 - **Sohel Rana, Tangail, back from Italy unable even to walk:** a grocery shop set up with Prottasha's help [GV0308].
@@ -893,13 +1184,13 @@ A concept paper presented in August 2026 by BRAC's associate director (migration
 
 ### Farming after return: two cases
 
+
 Shah Alam (45), of Niamatpur village in Sadar upazila, Sirajganj, came home after about 12 years in Saudi Arabia and in 2022 began farming chui jhal, a spice vine, with the help of NDP (National Development Programme), a local NGO running a high-value spice demonstration for PKSF (Palli Karma-Sahayak Foundation) [GV0132, GV0133]. He leased 33 decimals next to his house for three years for Tk 60,000 on 30 August 2022 [GV0134]. By his own account, he had spent Tk 1 lakh 17 thousand since starting, and in 2025 sold Tk 7 lakh 37 thousand of chui jhal in two batches [GV0135].
 
 Lokman Hossain, of Charwadel village in Bauphal upazila, Patuakhali, went abroad in 2018 after graduating, came home in early 2022 and began farming with his father [GV0278]. In the 2025 monsoon he grew watermelon out of season for the third time, on 5 decimals beside his house, and he says that the time before he sold about Tk 1 lakh of watermelon after spending Tk 20,000 [GV0279, GV0280]. Bauphal's upazila agriculture officer, Md. Milon, said off-season watermelon is very profitable and that the agriculture department would give Lokman every kind of help [GV0281].
 
 > **Need to know**
 > - Do PKSF's partner NGOs give returnees priority for farm demonstrations or loans, and how does a returnee find the partner NGO in his upazila [GV0133]?
-> - What help (seed, training, advice) does an upazila agriculture office give a returnee starting a farm, and does it cost anything [GV0281]?
 
 ### A promised migrants' hospital
 
@@ -926,7 +1217,6 @@ A deputy managing director of Dhaka Bank PLC wrote in August 2026 of these refin
 He wrote that many would-be entrepreneurs miss these schemes for lack of information, complex applications and poor coordination [GV0227].
 
 > **Need to know**
-> - Can a returnee migrant apply to these schemes, at which banks, with which papers, and is there a migrant quota [GV0224]?
 
 ### Investing at home: BIDA's desk for non-resident Bangladeshis
 
@@ -956,6 +1246,7 @@ In June 2025 Nahid Islam, convener of the National Citizen Party (NCP), condemne
 ## Women workers
 
 ### Returnee women
+
 
 The Centre for Women and Children Studies (CWCS), a Dhaka research and advocacy group, said in May 2024 that returnee women face many risks, that most people look down on them, and that in some cases husbands or families refuse to take them back [GV0075]. CWCS ran a project on empowering returnee women in Keraniganj and Nawabganj, two upazilas of Dhaka district, from 2020 to 2023, arranging work for them through training [GV0073]. In 2022 it formed Nari Obhibashi Kontho (Women Migrants' Voice), an alliance of organisations working with women migrants, with 25 members by May 2024 [GV0074].
 

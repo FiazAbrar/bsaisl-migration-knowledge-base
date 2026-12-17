@@ -1,0 +1,38 @@
+guide,question,answered,fact_ids
+qatar,How does a worker check whether a report has been filed (for example in Metrash)?,half,GV0010 GV0020 GV0033 GV0034 GV0035
+qatar,What is the official way to check for a travel ban?,yes,GV0010 GV0012 GV0013 GV0015
+qatar,What is the official way to lift a travel ban?,yes,GV0016 GV0017 GV0018
+qatar,Do travel bans show in Metrash?,yes,GV0010 GV0011
+qatar,What is the web address of MOL's online complaint platform?,yes,F0019 GV0031 GV0034
+qatar,What are MOI's official Metrash registration steps?,half,GV0024 GV0025
+qatar,Does MOI now allow only 14 days after cancellation?,yes,GV0042
+qatar,Is there any fee for changing employer?,no,
+qatar,Does MOL's change-of-employer e-service accept domestic workers?,no,GV0041
+qatar,What are Moawen's steps and fees?,no,
+qatar,"Where do you apply for the return visa, given that a guide says it can be started in Metrash?",no,
+kuwait,Is there any official way for a worker in Bangladesh to confirm an Article 18 entry visa by its number?,half,GV0001 GV0002 GV0003
+kuwait,"Does PAM require a signed contract on Ashal, and can the worker see it anywhere?",half,GV0007 GV0008
+kuwait,How does a worker check that the salary PAM sees matches the salary in his contract?,half,GV0008 GV0009
+kuwait,Is there now an online or Sahel route for an Article 18 worker's labour complaint?,half,GV0012 GV0013 GV0014
+kuwait,"Where in Sahel or Ashal does a worker see an absence report against him, and what does the alert say?",half,GV0015 GV0018 GV0019
+kuwait,What does each residence and work-permit status shown in Sahel mean?,no,
+kuwait,How does a worker apply for permission to stay abroad more than six months?,no,
+oman,"Can a worker download his registered contract from MOL's portal, as in Qatar, and how?",half,GV0001 GV0002 GV0004 GV0005
+oman,"Where on the MoL portal does a worker approve his contract, and with which login?",yes,GV0001 GV0002 GV0003
+oman,What does the employment-record service actually show: does it show a desertion report?,yes,GV0007 GV0008 GV0012 GV0015
+oman,"How long does an appeal take, and what happens to the worker while it runs?",half,GV0009
+oman,Is there any ROP page where a worker can check an Oman employment visa with his own passport number?,half,GV0024 GV0025
+oman,How can a worker check an Omani visa is real and is a domestic-worker visa?,half,GV0024
+oman,Can a worker abroad check an MoL labour authorisation online?,yes,GV0019
+oman,Can a worker see his own WPS salary record in an MOL or bank app?,no,
+oman,"If the old employer refuses the transfer at the end of the contract, does MOL approve it anyway?",no,GV0020 GV0022
+oman,Can a Bangladeshi already in Oman still change employer under the suspension?,no,
+united-arab-emirates,"Which fields does ICP's File Validity form ask for, and what does the result show?",yes,GV0001 GV0002 GV0004 GV0006
+united-arab-emirates,What do ICP's and GDRFA's pages show for a fake visa?,half,GV0005
+united-arab-emirates,What does a genuine result show on MOHRE's job-offer and work-permit enquiries?,half,GV0007 GV0014
+united-arab-emirates,Does MOHRE take a complaint about a kept passport?,yes,GV0023 GV0042 GV0043
+united-arab-emirates,How long do MOHRE complaints by Bangladeshi workers actually take?,half,GV0026 GV0042 GV0043
+united-arab-emirates,What ID does a UAE exchange house ask for to send money?,half,GV0037
+united-arab-emirates,How can a worker in Bangladesh check whether they have a UAE entry ban?,half,GV0030 GV0031
+united-arab-emirates,Does a worker get an SMS when an employer files a work abandonment report?,no,
+united-arab-emirates,Does ADJD's Estafser show Abu Dhabi travel bans or only court cases?,no,

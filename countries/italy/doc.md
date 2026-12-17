@@ -2150,7 +2150,7 @@ In Italy, INAIL (Istituto nazionale per l'assicurazione contro gli infortuni sul
 2. **Tell the employer at once,** even for a small injury; if you don't and the employer doesn't know, the days before the employer learns of it are not paid [L0059, L0060].
 3. **Know what INAIL pays while you can't work:** see Injury at work [L0061, L0062].
 4. **If the employer won't report the injury or you worked off the books,** a patronato serves workers working legally in Italy, and the national anti-trafficking helpline, 800 290 290, takes calls from victims of exploitation, anonymously, 24 hours a day [L0012, D0114].
-5. **Going home injured.** Welfare Board membership covers bringing home workers in distress, and the Board's ambulance takes injured or sick workers free from Dhaka or Chattogram airport [B0107, B0169].
+5. **Going home injured.** Welfare Board membership covers bringing home workers in distress, and the Board's ambulance takes injured or sick workers from Dhaka or Chattogram airport [B0107, B0169]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 
 > **Need to know**
 > - Who issues the INAIL injury certificate (the hospital emergency department or the family doctor), and must the worker keep or send a copy?
@@ -2180,7 +2180,7 @@ These steps are for a relative or friend in Italy and the family in Bangladesh.
    > - How many days does the mission take to issue the nulla osta?
    > - How does a family arrange burial in Italy instead?
 
-3. **At Dhaka airport,** the Welfare Board's desk gives a Tk 35,000 cheque for transport and burial, and its ambulance carries the body free from Dhaka or Chattogram airport [B0108, B0137, B0169].
+3. **At Dhaka airport,** the Welfare Board's desk gives a Tk 35,000 cheque for transport and burial, and its ambulance carries the body from Dhaka or Chattogram airport [B0108, B0137, B0169]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 4. **The Tk 3 lakh grant.** The Welfare Board pays the family of a member who dies abroad a Tk 3 lakh grant [B0107]. Bangladeshis in Italy aged 18 to 65 can become members at the Embassy or Consulate (see Help from the Bangladesh Embassy in Rome and Consulate in Milan) [B0122, B0105, B0082].
 5. **The insurance.** Workers who left with BMET (Bureau of Manpower, Employment and Training) clearance since 1 January 2023 are insured for Tk 10 lakh for 5 years [ZZ0001], bought with a one-time Tk 1,000 premium paid at clearance ("Work visa: Decreto Flussi worker (non-seasonal)", Step 6) [B0131, B0132]. Call 16135 (+8809610102030 from abroad) to start a claim [B0144].
 6. **Italian pension.** If the worker died after pensionable age, the family can get a survivors' pension under the general rules [L0010].
@@ -2223,7 +2223,7 @@ In September 2025 a 21-year-old from Rajoir, Madaripur, who had reached Italy fr
   - Up to 2 used mobile phones and 1 new phone once a year, without duty or tax [G0074].
   - At most 117 g (10 tola) of gold, one bar, once a year, declared at customs [G0075].
   - Declare foreign currency over USD 10,000 on the FMJ form [G0076].
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet help with customs clearance and lost luggage, and take complaints from workers coming home after abuse or fraud [B0167, B0168, B0137]. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: 01913631797; Sylhet: 01558277904 [B0170, B0138]. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers get a free ambulance from Dhaka or Chattogram airport [B0137, B0169].
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet help with customs clearance and lost luggage, and take complaints from workers coming home after abuse or fraud [B0167, B0168, B0137]. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists); Sylhet: 01558277904 [B0170, B0138]. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers get the Board's ambulance from Dhaka or Chattogram airport [B0137, B0169]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 - **A place to stay.** The Wage Earners' Centre near Shahjalal airport costs Tk 100 to enter and Tk 200 a night; book at wec.wewb.gov.bd [B0171]. The Probashi Lounge at Shahjalal airport gives free wifi and telephone and cheaper food to workers who show BMET clearance or Welfare Board membership [B0172].
 - **If your family needs legal help in Bangladesh,** apply to the Welfare Board directly, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or the DEMO (District Employment and Manpower Office, BMET's district office) [B0173].
 - **A business loan.** Probashi Kallyan Bank (PKB, the government bank for migrants) lends returnees up to Tk 50 lakh, up to Tk 3 lakh without collateral; you need an up-to-date trade licence [B0165, B0166]. Helpline 16238, or +880 9677-787878 from abroad [B0164].
@@ -2319,7 +2319,7 @@ You can renew when 6 months or less are left [B0087]. If your passport is lost i
 - **BMET:** 89/2 Kakrail, Dhaka-1000; complaints against a recruiting agency, in writing with evidence, to the Director General, free, 30 working days [B0174, B0139]. Director (Emigration): +8802222222415, 01711-135901, diremi@bmet.gov.bd; Additional Director General (Employment): 02-48321949, 01720105492, adgemp@bmet.gov.bd [B0135].
 - **Ministry of Expatriates' Welfare:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000; grievance officer 02-41030224, 01712992086, adsadmin@probashi.gov.bd, 30 working days [B0175, B0177].
 - **Wage Earners' Welfare Board:** Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka [B0176].
-- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com [B0170, B0138].
+- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists), pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com [B0170, B0138].
 - **PKB:** 16238, or +880 9677-787878 from abroad [B0164].
 - **Passport helpline, 24 hours:** 16445, or 09666716445 from abroad [B0151].
 - **Italian Embassy, Dhaka,** visa queries: visti.dhaka@esteri.it [W0106, B0069].

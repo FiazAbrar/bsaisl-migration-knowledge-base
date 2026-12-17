@@ -247,13 +247,16 @@ One agency has outside evidence of fair recruitment: Bonanza Overseas (RL-0579) 
 
 ### The agency took my money and didn't send me. What can I do?
 
+Act this week, and don't pay anyone again. Most people get back only a part: in 2025 people made 4,900 complaints, and BMET settled 2,054 and recovered about Tk 48,000 for each one settled, while the men in one study had spent Tk 4.58 lakh each [MR0001, MR0002]. What to do today, this week and this month, what each road brings, and what to avoid: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc. In short:
+
 1. Write down who took the money, from whom, when and how much; a Ministry joint secretary said in 2025 that action follows when these are given [F0246].
 2. Apply to BMET's Director General with your proof at the workers' complaint cell; it is free and meant to be settled within 30 working days [F0247].
 3. Or send an application with proof, your address and the agency's RL number to the Ministry's enforcement branch, sasenforcement@probashi.gov.bd; action starts within 3 to 5 working days [F0062, F0063].
 4. Mobile courts give immediate remedies to people about to go and returned migrants, free, within 7 working days [F0064].
 5. If nothing happens, go up BMET's grievance ladder to the Ministry's Secretary and then the Cabinet Division's system at www.grs.gov.bd [F0065].
+6. Call the government's free legal aid line, 16699, before you go to the police or pay a lawyer. Advice and mediation are free for anyone [MR0003, MR0004].
 
-The full route is in the Qatar doc, Work visa: company worker, Scams, If the agency cheats you.
+The same route with more office names is in the Qatar doc, Work visa: company worker, Scams, If the agency cheats you.
 
 ### Is cheating a migrant a crime?
 
@@ -340,6 +343,8 @@ You can't retake the Wafid test for three months [F0086]. If you think the resul
 
 ### Do I need a skill test?
 
+All the tests in one place, and what happens on the day: Skills and training guide, The tests that count; The interview and trade-test day.
+
 - **Saudi Arabia:** the SVP is compulsory for listed trades; it costs USD 85 per attempt, runs at 27 TTCs and BRTC Gazipur (the Bangladesh Road Transport Corporation's training institute), and a score of 50% passes [F0090, F0091, F0092, F0093]. A test centre had opened in Cox's Bazar by June 2026, and the principal of the Ramu TTC said passing makes a Saudi job easier to get, with a chance of higher pay; his centre runs pre-departure training and three-month technical courses [MB0040, MB0041]. Steps: the Saudi doc, Work visa: company worker, Step 3.
 - **Singapore construction:** a skills test at a Bangladesh test centre until January 2028, when workers will be tested in Singapore after arrival [F0025].
 - **Qatar:** only for professions on the labour ministry's list [F0205].
@@ -348,6 +353,8 @@ You can't retake the Wafid test for three months [F0086]. If you think the resul
 There is no way to pass the Saudi test by paying extra, and a worker caught paying has the account locked and can't go to Saudi Arabia [F0095, F0096].
 
 ### How do I join a TTC course?
+
+Should you, which trade, what is open now, and how to judge a centre: Skills and training guide.
 
 Log in on OEP, open Training portal, then Training, then Trade/Skills, choose your division, district and centre, pick the trade and press Apply [F0097]. Pay the BMET fee for short courses against a money receipt; project-run courses are free and pay a stipend, and courses last from 3 days to 4 years [F0026]. If anyone offers to get you into or through a TTC for money, tell the nearest law-enforcement office [F0098]. There are 104 TTCs, alongside six Institutes of Marine Technology; they run 55 courses and certify more than 12 lakh people a year, Prothom Alo reported in October 2026 [GF0147, GF0172]. Courses vary by centre: the Sylhet TTC said in April 2026 it runs regular Japanese, Italian, Korean and Arabic language courses, and, with ILO (International Labour Organization) support, level-three courses in electrical installation and maintenance and in food preparation that combine language with the trade, with a possibility of work in Italy afterwards [LB0236, LB0237]. A Sylhet TTC senior instructor said many who most need training don't come, college and university students with no immediate need to go abroad come instead, and in the centre's experience about 99% of people go abroad without acquiring a skill [LB0238, LB0239]. The Sandwip TTC trained 750 people in 2025, and BMET data show 2,080 people from Sandwip went abroad that year [FV0109, FV0110, FV0111]. Nationally, according to Ami Probashi's 2024 annual report, enrolment in TTC courses fell to 1,12,166 in 2024 from 2,36,270 in 2023, while BMET registrations rose to 7,98,276 from 6,60,088, with women's share of registrations rising from 2.78% to 4.79% [CQ0110, CQ0111, CQ0112]. RMMRU's acting executive director, Tasneem Siddiqui, said in December 2025 that the skills of TTC-trained workers are not internationally recognised [CQ0126, CQ0127]. The same holds for the wider system: more than 7 lakh workers have been certified at more than 2,300 institutions under the NSDA (National Skills Development Authority), but international recognition of these certificates remains a big challenge, Prothom Alo reported in October 2026 [GF0173]. Arabic instructors have been appointed at 32 TTCs, but with no clear policy on their duties they are sometimes told to teach Arabic and sometimes other trades, a Prothom Alo column of October 2026 said [GF0116].
 
@@ -601,12 +608,13 @@ Yes, in Bangladesh sending money outside banking channels is a punishable offenc
 
 - Probash-Bondhu, WEWB's 24-hour call centre: 16135 free in Bangladesh, +8809610102030 from abroad [F0143].
 - The Ministry's Complaint Resolution Cell: minister.expat@gmail.com [F0144].
+- The government's legal aid line: 16699 free in Bangladesh, +8809612316699 from abroad, at the price of the call [MR0003].
 - The Bangladesh embassy's labour wing in your country (for example, in Saudi Arabia, 8001000125 free) [F0145].
 
-The labour wing's numbers are under Contacts in each country doc. On legal aid through the missions: 395 migrant workers, 11 of them women, received legal aid through Bangladesh missions abroad in the 2024-25 financial year, according to Wage Earners' Welfare Board data cited in a Prothom Alo column of 17 October 2026, and in September 2026 parliament was told legal-aid agreements had been made with 22 law firms in 13 countries [CQ0199, CQ0200]. The law minister, Md Asaduzzaman, said on 13 October 2026 that migrants facing harassment can call a hotline for initial legal help from the government, and that special courts for migrants' cases were being set up, with their launch at divisional level in process [GF0142, GF0143]. A complaint about an embassy official's hostile behaviour must be made in writing to be investigated, through the Foreign Ministry, the expatriates' welfare adviser said in December 2024 [GF0139].
+The labour wing's numbers are under Contacts in each country doc. On legal aid through the missions: 395 migrant workers, 11 of them women, received legal aid through Bangladesh missions abroad in the 2024-25 financial year, according to Wage Earners' Welfare Board data cited in a Prothom Alo column of 17 October 2026, and in September 2026 parliament was told legal-aid agreements had been made with 22 law firms in 13 countries [CQ0199, CQ0200]. The law minister, Md Asaduzzaman, said on 13 October 2026 that migrants facing harassment can call a hotline for initial legal help from the government, and that special courts for migrants' cases were being set up, with their launch at divisional level in process [GF0142, GF0143]. He said the help is given round the clock by the Legal Aid Directorate, whose line is above [MR0005]. A complaint about an embassy official's hostile behaviour must be made in writing to be investigated, through the Foreign Ministry, the expatriates' welfare adviser said in December 2024 [GF0139].
 
 > **Need to know**
-> - What is the number of the law ministry's legal-help hotline for migrants, and have the migrants' courts opened [GF0142, GF0143]?
+> - Have the migrants' courts opened? They were still a draft on 13 October 2026 [GF0143, MR0006].
 > - Are the Welfare Board's 22 law firms in 13 countries or 12 (see "Where victims and families get help" in the Illegal routes doc), and how does a worker ask for one [CQ0200, OA0200]?
 
 ## Women
@@ -618,6 +626,8 @@ More than 10 lakh Bangladeshi women were working abroad in May 2026, by BMET dat
 > **Need to know**
 > - How many women went abroad for work in 2025: 62,317 (BMET data reported in September 2026) or 62,352 (the minister in parliament) [CQ0231, CQ0215]?
 
+Deciding, keeping your own pay, the first days in the house, getting help and coming home, as women tell it: see the For women going abroad to work guide.
+
 ### Can a woman go abroad for work without her guardian's permission?
 
 For domestic work, no: BMET clears a woman domestic worker only with proof that she is 25 to 45 and a no-objection letter from her legal guardian [F0190]. A woman going on a single visa also needs her guardian's no-objection letter on stamp paper [F0146]. The housekeeping course asks for the same letter [F0303].
@@ -627,6 +637,8 @@ For domestic work, no: BMET clears a woman domestic worker only with proof that 
 A woman aged 25 to 45 when she enrols in the housekeeping course (returnees up to 50), who has passed class 5 (which can be relaxed) and is fit [F0304, F0305]. She can't enrol if she is pregnant, if her youngest child is under 6, or if she has a contagious or incurable disease [F0306].
 
 ### What is the housekeeping course?
+
+One centre, Keraniganj TTC, charged Tk 8,770 in July 2026 with a bed and food (Skills and training guide, For women).
 
 It is compulsory for women going to the Middle East for domestic work: one month (24 working days), residential, at one of 41 TTCs [F0094, F0307, F0308]. Apply on OEP's training portal and pay the set fee [F0309]. You must attend 90% of sessions and score 70% in the final test, and the course teaches how to contact the police and the Bangladesh embassy abroad [F0308, F0310]. The certificate is valid two years for a first departure [F0311]. Brokers have sold course certificates for money [F0312].
 
@@ -659,7 +671,7 @@ The rules for other countries are in each country doc's domestic-worker section 
 
 ### What if I'm abused? Where can I go?
 
-In Saudi Arabia, the embassy labour wing's free line is 8001000125, and the labour wings run safe homes for women in Riyadh, Jeddah and Madinah [F0145, F0150]. The labour ministry's abuse line, 1919, takes reports round the clock in confidence [F0151]. A relative in Bangladesh can apply to the Ministry's Welfare-2 branch (aswelfare@probashi.gov.bd) for help or to bring you home; it is free and the Ministry acts within 7 working days [F0152, F0153]. Women back within a year after abuse or fraud get Tk 5,000 in cash at the airport welfare desk [F0102]. A study by OKUP (Ovibashi Karmi Unnayan Program, a migrant workers' organisation) found that 94% of women workers forced to return had suffered regular physical and mental abuse abroad and 47% sexual harassment, according to a Prothom Alo editorial of 19 October 2026 [CQ0201].
+In Saudi Arabia, the embassy labour wing's free line is 8001000125, and the labour wings run safe homes for women in Riyadh and Jeddah; there is one in Muscat, Oman, too [F0145, WN0002]. The Welfare Board's list also names Madinah [F0150]. The labour ministry's abuse line, 1919, takes reports round the clock in confidence [F0151]. A relative in Bangladesh can apply to the Ministry's Welfare-2 branch (aswelfare@probashi.gov.bd) for help or to bring you home; it is free and the Ministry acts within 7 working days [F0152, F0153]. Women back within a year after abuse or fraud get Tk 5,000 in cash at the airport welfare desk [F0102]. A study by OKUP (Ovibashi Karmi Unnayan Program, a migrant workers' organisation) found that 94% of women workers forced to return had suffered regular physical and mental abuse abroad and 47% sexual harassment, according to a Prothom Alo editorial of 19 October 2026 [CQ0201]. These are 34 women who had asked OKUP for legal help [WN0001]. What to do step by step, what a family can do and what the safe home is like: see "If someone harasses you or hurts you" in the For women going abroad to work guide.
 
 **How the way home works in Saudi Arabia:** officials said in January 2024 that most women who leave a household before the two-year contract ends run away to the embassy's safe home, are moved from there to the Saudi government's safe home, and are flown home at the Saudi government's cost; a woman who wants to go back within three months of arriving is sent home through the Saudi company that recruited her [AA0035, AA0036].
 
@@ -694,6 +706,8 @@ Workers who left with BMET clearance from 1 January 2023 are insured for Tk 10 l
 
 ### If a worker dies abroad, what does the family get?
 
+What to do in the first hour, day and week, and how to collect the body at Dhaka airport: see "If a worker dies abroad" in the Services for migrants and their families doc.
+
 1. **At the airport:** a Tk 35,000 cheque for transport and burial for every body that arrives, free, collected within 3 months of the body's arrival [F0328].
 2. **From the Welfare Board:** a Tk 3 lakh grant, if the worker had BMET clearance or membership and died in the country the clearance was for [F0104, F0329]. If the family took the airport cheque, no separate application is needed; if the body was buried abroad, apply within 1 year [F0330].
 3. **From the insurance:** Tk 10 lakh [F0324].
@@ -703,7 +717,7 @@ The grant goes to the spouse, children and parents [F0332]. The Cumilla Probashi
 
 ### How is the body brought home?
 
-The family applies to the Welfare Board, which takes their wish (body home or burial abroad) to the embassy and follows the case, free [F0333, F0334]. The Ministry also brings home bodies of irregular, undocumented and destitute workers: the next of kin applies with the cause of death, proof of status and the death certificate; free, 7 working days [F0335]. A free ambulance from Dhaka and Chattogram airports is available on request [F0336]. The Minister said in August 2026 that the government brings home the body of any Bangladeshi who dies abroad, whether the person went legally or not, and gives the family financial help and help with the children's education [AB0102]. Bodies can take months: eight Bangladeshis who died on a boat off Tunisia in February 2024 reached Dhaka on 2 May 2024, and went to the Dhaka Medical College morgue for post-mortem before being handed to their families [LB0025, LB0026]. Welfare Board officials said in October 2026 that bodies from Middle Eastern countries need approval from several offices before they can be sent, which takes some time though less than before, and that outside pandemic years under 1% of migrants who die are buried in the destination country [CQ0236, CQ0237].
+The family applies to the Welfare Board, which takes their wish (body home or burial abroad) to the embassy and follows the case, free [F0333, F0334]. The Ministry also brings home bodies of irregular, undocumented and destitute workers: the next of kin applies with the cause of death, proof of status and the death certificate; free, 7 working days [F0335]. The Board's ambulance from Dhaka and Chattogram airports is available on request [F0336]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. The Minister said in August 2026 that the government brings home the body of any Bangladeshi who dies abroad, whether the person went legally or not, and gives the family financial help and help with the children's education [AB0102]. Bodies can take months: eight Bangladeshis who died on a boat off Tunisia in February 2024 reached Dhaka on 2 May 2024, and went to the Dhaka Medical College morgue for post-mortem before being handed to their families [LB0025, LB0026]. Welfare Board officials said in October 2026 that bodies from Middle Eastern countries need approval from several offices before they can be sent, which takes some time though less than before, and that outside pandemic years under 1% of migrants who die are buried in the destination country [CQ0236, CQ0237].
 
 **The numbers.** From January to 30 September 2026, 4,060 bodies of migrant workers reached Bangladesh, more than 14 a day, Prothom Alo reported, while Welfare Board data show 3,651 bodies came home in 2019 and 3,140 in 2020 [CQ0234, CQ0235]. The bodies of 4,813 workers came home in 2024, and 40,713 workers died abroad in the 12 years to then, according to an RMMRU paper of May 2025 [GF0136]. By Welfare Board data cited in July 2026, 2024's count was the highest so far, and about 38,000 bodies came home from 2015 to 2024, most of them of workers under 40 [GF0181]. In a Welfare Board analysis of 2018 to 2022, 18,166 bodies came home, of which 3,698 died in road accidents, workplace accidents, fires, falls from buildings or electric shock, 2,649 of them in road accidents [CQ0240].
 
@@ -713,11 +727,15 @@ Many deaths are recorded as "natural causes": 71% of deaths of Bangladeshis in Q
 
 ### What help is there if I'm injured or fall ill abroad?
 
+What to do in the first hour, day and week: see "If he is hurt at work" in the Services for migrants and their families doc.
+
 The Welfare Board asks the embassy to bring a sick or injured worker home on the worker's or family's application [F0339]. Back home, workers with clearance or membership can get up to Tk 2 lakh for treatment, applying within 1 year of return [F0340, F0341]. The insurance pays for permanent disability (see What does the migrant insurance cover?) [F0342].
 
 **Heat.** An ILO report of April 2024 estimated that about 18,970 working people die each year worldwide from excessive heat, and said migrant workers are at particular risk because they do more physical labour and, because of language barriers, often do not understand how to protect themselves [GF0152, GF0153]. More than 8 lakh Bangladeshi workers went to the Middle East in 2023, where high heat lasts much of the year, especially from June to August, by BMET data [GF0154].
 
 ### What happens if I'm arrested abroad?
+
+**What to do first.** Before your phone is taken, tell one person where you are held and where your passport is, and ask the police to tell your embassy. Your family calls the embassy's labour wing and 16135 [F0143], and applies on myGov to [bring home a worker held in jail abroad](https://www.mygov.bd/services/info?id=BDGS-1638246543): free, 20 working days, with a copy of your passport, visa or residence card with the arrival or departure stamp, and your BMET clearance or Welfare Board membership [TR0002]. Without clearance, the family writes to the Ministry, aswelfare@probashi.gov.bd (see "If the police hold him"). Hour by hour, with how long it took others: see "If the police hold him" in the Services for migrants and their families doc.
 
 The cases below are from Saudi Arabia, where Bangladeshis are the largest group of foreign workers, at least 25 lakh [OB0064, OB0065, OB0066].
 
@@ -730,10 +748,11 @@ The cases below are from Saudi Arabia, where Bangladeshis are the largest group 
 ESOHR could learn or record nothing before the execution about 91 of the 108 people executed in early 2026, so there is no answer on how many Bangladeshis are held, on what charges, or whether they had lawyers, interpreters or consular help [OB0064, OB0065, OB0066].
 
 > **Need to know**
-> - When a Bangladeshi is arrested in Saudi Arabia, does the embassy's labour wing learn of it, and does it arrange a lawyer or interpreter? Whom should the family contact first?
+> - When a Bangladeshi is arrested in Saudi Arabia, does the embassy's labour wing learn of it, and does it arrange a lawyer or interpreter?
 > - How many Bangladeshis are on death row in Saudi Arabia, and for which charges?
 
 ### What help is there when I come back?
+
 
 Airport welfare desks give food and water to returnees from jail, help with customs and lost luggage, and take complaints [F0272, F0273]. Women back within a year after abuse or fraud get Tk 5,000 in cash [F0102]. PKB's rehabilitation loan lends returnees up to Tk 50 lakh for a project at 9% simple interest, up to Tk 3 lakh without collateral [F0343]. It needs a trade licence and a guarantor, and in 2021 only about 2% of pandemic returnees got PKB's special reintegration loan [F0344, F0345]. PKB's managing director, Md. Mujibur Rahman, said in March 2024 that loan conditions for returnee women had been eased: a woman whose husband or family won't take her back can borrow without a fixed address, her loan carries no service charge, and loans up to Tk 1 lakh need no equity, though few women apply [CQ0105, CQ0106]. Prothom Alo reported in March 2025 that few workers benefit from the projects begun for returnees after the pandemic [AA0142]. Hasan Imam of the Center for Development Communication said in December 2025 that the government's reintegration policy, begun in 2022, received final approval in 2025, with six objectives: employment and financial self-reliance, entrepreneurship, social reintegration and health care, psychosocial support, support for exploited and abused women, and sustainability [CQ0133, CQ0134]. Other lenders, the RAISE reintegration project and what returnee leaders say: see "Help after you get home" in the Departure bottlenecks doc [AB0110, AB0136, OA0221]. On a pension, a May 2025 opinion piece by Rahman Mridha, an expatriate writer, said most come home after 20 to 30 years' work to no pension, no social insurance and no mental-health support (on joining the government's universal pension scheme from abroad, see "Pension" in the Sending money home doc) [GF0044].
 
