@@ -17,16 +17,49 @@ About seven in ten people (about 492,000) went with no trade on the visa: loader
 
 ## Loading and unloading in Saudi Arabia (load-unload visa)
 
-The most common job name for Saudi Arabia in 2026: about 105,700 people. The name is one of 67 that replaced plain "worker" on the Saudi side in 2022 *(news report)*, so it says little about the work. We found no rule that ties it to a warehouse or a port.
+The most common job name for Saudi Arabia in 2026: about 105,700 people. In practice it is mostly the old "free visa" under a new name. Saudi Arabia stopped giving visas for plain "worker" (amel adi, আমেল আইদি), and sellers moved to load-unload (লোড আনলোড), several people who film from Saudi Arabia say, two of them sellers. Some real companies use the name too.
 
-- **The test:** a loader needs the Saudi skill test. Until about July 2025 it did not, and old videos and some sellers still say so. BMET lists about 25 centres that test it.
-- **What to ask before paying:** who is the sponsor, and is it the company where you will work, a labour supplier, or a small firm with a few foreign workers? Is there work there now? Who pays for the iqama, and who pays the levy after 21 January 2027?
+### What happens to people on a load-unload visa
+
+From what 25 people said in videos and comments on YouTube, read in December 2026. They are not a fair sample: people with problems speak up more, so this shows what can happen, not how often.
+
+- Those who found work named a petrol pump (12 hours a day, SR 1,100 a month), a shop, cleaning and cargo. We found nobody doing steady loading for the sponsor named on their visa.
+- Some got no work, for up to 6 months. Some worked and were not paid.
+- Many had no iqama (আকামা, the residence card), or only a 3-month one. Without a valid iqama you can be caught and sent home.
+- Seven said they had been promised something else: food delivery, hotel, coffee shop, restaurant, driving, electrical work, or a job in the owner's own company.
+- One man who does load paid Tk 4 lakh about three years before 2025, sends home about Tk 30,000 a month, had not got his money back, and said he would not come again.
+- Having a trade did not help by itself: two electricians got no work from their sponsor.
+
+What seems to decide it is whether a real job is waiting for you, and how long your iqama runs: employers prefer someone whose iqama has many months left, one seller says.
+
+### What a load-unload visa costs, and who takes the money
+
+- People who went said they paid Tk 4 to 6 lakh.
+- One seller said on video that he bought three free visas in December 2024 for SR 8,000 each (about Tk 2.56 lakh by his own count), with a year's iqama. With only a 3-month iqama he put it at SR 4,000 to 5,000. So a cheaper visa can mean a shorter iqama.
+- An agency in Bangladesh takes about Tk 15,000 to 20,000 to process the papers *(news report)*.
+- Labour suppliers hire men out to other firms for more than they pay them: one man who films there put it at SR 2,000 to 2,500 charged and SR 800 to 1,200 paid.
+
+### What to ask before paying for a load-unload visa
+
+Ask the person selling it, and ask for the answer in writing or a voice message:
+
+1. Who is the sponsor, and will I work for them? If not, for whom, doing what, where?
+2. Can I speak to someone who works there now?
+3. How many months of iqama do you pay for, and who pays after that?
+4. Who pays the Saudi levy after 21 January 2027?
+5. Who gives my money back if there is no work, and where do they live?
+
+"You can do any job on this visa" is a warning, not a benefit. Working for anyone but your sponsor without a permit or transfer is illegal even with a valid iqama.
+
+### Rules for a load-unload visa
+
+- **The skill test:** a loader needs the Saudi skill test. Until about July 2025 it did not, and old videos and some sellers still say so. BMET lists about 25 centres that test it.
 - **The levy:** firms of nine people or fewer have paid no monthly levy on up to two foreign workers, or four if they also employ another Saudi. By our count from the official decisions this ends on 21 January 2027, and we found no extension as of 17 December 2026. The levy is about SR 700 to 800 a month for each worker *(news report)*.
-- **If the company is a supplier:** it may lend you to another firm only with an Ajeer permit and in the same job. Working for anyone but your sponsor without a permit or transfer is illegal even with a valid iqama.
+- **If the sponsor is a labour supplier:** it may lend you to another firm only with an Ajeer permit and in the same job.
 
 > **Need to know**
-> - What work do people on this visa really do, and how many find none?
-> - Do most of these visas come from small firms using the levy exemption?
+> - How many people on this visa find no work?
+> - How do people with a good real company behind this visa get on? We found almost none of them.
 
 ## House work
 
