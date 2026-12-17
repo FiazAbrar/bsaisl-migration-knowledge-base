@@ -402,7 +402,7 @@ The final list for the roster is published from the Korean test and skills test 
 **Police clearance comes later.** It is not needed with the job application, but one issued within 3 months must go with the visa form, so get it as soon as a labour contract is issued on the EPS site [R0124]. Apply at pcc.police.gov.bd: register, fill in your details, upload a passport scan attested by a first-class gazetted officer, and pay by treasury challan or online [R0247, R0244]. Track it by texting "PCC S <reference number>" to 26969, and collect it with a copy of your passport or application; an applicant who is abroad can have someone else collect it by uploading, with the application, an attested authorisation letter naming that person and their NID number [R0245, R0246].
 
 > **Need to know**
-> - Is the police clearance fee Tk 1,500 (the portal) or Tk 500 (Bangladesh Police guidance) [R0247, R0248]?
+> - Is the police clearance fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police guidance) [R0247, R0248, PF0001]?
 
 ### Step 8: Wait for an employer, and how employers choose
 

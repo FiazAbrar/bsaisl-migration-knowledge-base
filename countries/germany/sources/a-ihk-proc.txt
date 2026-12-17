@@ -1,0 +1,229 @@
+PAGE META: date: 2025-04-17
+
+Procedure
+
+    Keyboard shortcuts
+
+    You can use the following keyboard shortcuts to navigate more quickly:
+
+Alt
+ +
+
+Arrow Left
+:
+
+    Go back to the previous page
+
+Alt
+ +
+
+Arrow Right
+:
+
+    Go back to the next page
+
+Home
+:
+
+    Scroll to the top of the page
+
+End
+:
+
+    Scroll to the bottom of the page
+
+Space
+:
+
+    Scroll down
+
+Shift
+ +
+
+Space
+:
+
+    Scroll up
+
+de
+
+en
+
+fr
+
+es
+
+ru
+
+pl
+
+tr
+
+ar
+
+uk
+
+Landkarte über die eine Lupe zur Vergrößerung gehalten wird
+
+Home
+
+Procedure
+
+On this page
+
+Jurisdiction IHK FOSA
+
+IHK FOSA is the competent body carrying out the recognition procedure only in case professional qualifications from abroad are assigned to IHK profession. All professions in the competence of IHK FOSA can be found in the: 
+
+IHK List of professions 
+
+The portal for career information 
+BERUFENET
+ contains detailed descriptions of all German professional qualifications and their specialisations as well as further training qualifications. The descriptions, in particular of the typical ob tasks carried out, provide a detailed insight into the respective professional profile. This allows a pretty good assessment whether a profession acquired abroad actually falls within the scope of the Chamber of Industry and Commerce. In case the displayed profession title is included in the IHK list of professions, IHK FOSA is the competent body carrying out the recognition procedure.
+
+People having obtained a professional qualification from Switzerland can find out in advance whether it will come to a recognitionn: 
+Information about bilateral agreement with Switzerland and professional comparisons
+. Procedural faciliations apply for some professions.   
+
+Looking for professions not included in the IHK list of professions, another organisation may be responsible. To find out, use the 
+recognition finder
+
+on the portal "Recognition in Germany" or get in touch with a recognition counselling centre. 
+
+Recognition under bilateral agreements with Austria and France as well as the Federal Expellee Act: Here you will find 
+further information
+.
+
+Holzwürfel mit rotem Ausrufezeichen
+
+IHK FOSA is not the competent body issuing visa, residence permits or labour market admissions. You can find basic information on this topics at 
+Make it in Germany
+.
+
+Application requirements
+
+Professional recognition is based on the Professional Qualifications Assessment Act (
+BQFG
+). The prerequisite to apply for a recognition procedure is a completed, state-recognised professional qualification acquired abroad. 
+
+Applicants residing outside Germany, the EU/EEA or Switzerland or who are not nationals of these countries must also prove their intention to work in Germany when submitting their application, e.g. by submitting applications at employers, an employment contract, a business concept or an entry visa.
+
+Course of proceedings
+
+The recognition procedure starts with the submission of an application to IHK FOSA. Once the application has been received, the completeness of the documents submitted and the application requirements are verified. In case required information is missing, you will be informed in writing. You will also receive a fee notification. Thereafter the equivalence assessment procedure will be carried out.
+
+Do you already have received a notification of partial equivalence?  You can find information about the following steps 
+here
+.
+
+Required documents
+
+IHK FOSA can carry out the recognition procedure only in case all required documents have been submitted. For a swift procedure, it is therefore in your interest to submit all required documents when applying. Documents in English don't need to be translated.
+
+List of documents required for the application 
+
+Result of the recognition procedure
+
+Once the recognition procedure has been completed, you will receive an official notification about the result of the equivalence assessment. The procedure usually ends with full or partial equivalence.   
+
+Full 
+equivalence is given in case no material differences are given. 
+
+In case of a notification about 
+partial 
+equivalence, there are still differences existing that need to be made up. After completing an adaptation qualification, full equivalence can be achieved. You can find information on the procedure following a decision on partial equivalence 
+here
+. 
+
+Is the foreign professioanl qualification not comparable with the German reference occupation, the application will be rejected. 
+
+Duration of procedure:
+
+One month after receipt of the application for a preliminary review and, once the application is complete, three months for the equivalence assessment. 
+
+Fees and support for procedure fees   
+
+The procedure is subject to a fee:
+ Information on fees and support for procedure fees
+
+IHK FOSA 
+
+(Foreign Skills Approval) 
+
+Contact
+
+| 
+Career
+ | 
+Privacy&Policy 
+| 
+Imprint 
+|
+ Accessibility Statement
+
+Welcome to askFOSA! I'm an AI assistant. How can I assist you?
+
+Privacy Notice for the Use of the Chatbot 
+
+We offer a chatbot on our website to assist users with navigation and information search, as well as automated translation services. The information provided by the chatbot is based exclusively on the contents of our website. No external data sources are accessed.
+
+Legal Basis for Processing
+
+The use of the chatbot is voluntary and based solely on your explicit consent pursuant to Art. 6 (1) lit. a GDPR. Without your consent, no data will be processed by the chatbot.
+
+Purpose of Processing and storage duration
+
+Assisting users in navigating and searching for information on the website
+
+Providing automated translation functionality
+
+Interactive guidance using AI-based technology (Copilot)
+
+Data Processed
+
+When using the chatbot, the following data may be processed:
+
+Your text input in the chat
+
+Technical metadata (e.g. IP address, time of access, browser details)
+
+Cookies and local storage items
+
+Please do not enter sensitive personal data (e.g. health data, banking details, third-party information) into the chat interface.
+
+The chatbot does not store any personal data upon input. Only the IP address, metadata, and communication data are retained for 90 days. Cookies up to one Year.
+
+Third-Party Services and Data Transfers
+
+The chatbot is powered by Microsoft Copilot Studio and hosted on Microsoft Azure. The following services/platforms may be involved:
+
+Microsoft Azure (Germany, France, Ireland, Netherlands, USA)
+
+Microsoft Copilot Studio
+
+Microsoft Bot Framework
+
+content.powerapps.com
+
+shellprod.msocdn.com
+
+csp.microsoft.com
+
+events.data.microsoft.com
+
+Some of these services operate outside the EU, particularly in the United States. Where data is transferred to third countries, Microsoft relies on the EU Standard Contractual Clauses in accordance with Art. 46 (2) lit. c GDPR.
+
+Data Processing Agreement
+
+Microsoft Ireland Operations Limited acts as a data processor pursuant to Art. 28 GDPR in the operation of the chatbot.
+
+No Automated Decision-Making
+
+There is no automated decision-making or profiling within the meaning of Art. 22 GDPR.
+
+Withdrawal of Consent
+
+You may withdraw your consent at any time with effect for the future, e.g. via the cookie banner or chatbot settings. The lawfulness of the processing carried out until the withdrawal remains unaffected.
+
+I consent to the processing of my personal data in accordance with this privacy policy.
+

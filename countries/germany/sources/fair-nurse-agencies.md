@@ -1,0 +1,522 @@
+your **\#comprehensible \#feeless \#fair \#transparent \#empowering \#responsible **recruitment into healthcare in Germany
+
+[Contact](/contact)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKsAAAFVAQMAAACqyY2HAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAB5JREFUGBntwTEBAAAAwiD7p14LL2AAAAAAAAAA8BEeowAB0qwGagAAAABJRU5ErkJggg==)
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/RAL_GZ_FaireAnwerbungFair-Recruitment_SF-1.png)
+
+JavaScript is disabled in your browser. Please enable JavaScript for a better experience.
+
+- [Fair Recruitment Healthcare](https://fair-recruitment-nurse.com/recruitment-healthcare-germany/)
+  - [Recruitment Agencies](https://fair-recruitment-nurse.com/recruitment-agencies/)
+  - [Insights](https://fair-recruitment-nurse.com/insights/)
+    - [For Filipinos](https://fair-recruitment-nurse.com/insights/for-filipinos/)
+    - [For India](https://fair-recruitment-nurse.com/insights/for-india/)
+- [Career Orientation Decision Compass](https://fair-recruitment-nurse.com/career-orientation-decision-compass/)
+- [EN](https://fair-recruitment-nurse.com/)
+  - [ES](https://fair-recruitment-nurse.com/es/)
+  - [FR](https://fair-recruitment-nurse.com/fr/)
+  - [TN](https://fair-recruitment-nurse.com/tn/)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iaWNvbiIgdmlld2JveD0iMCAwIDI1IDI4Ij4KICAgICAgICAgICAgICAgICAgICAgICAgPHVzZSB4bGluazpocmVmPSIjRm9udEF3ZXNvbWVpY29uLWJhcnMiIC8+CiAgICAgICAgICAgICAgICAgICAgPC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iaWNvbiIgdmlld2JveD0iMCAwIDI1IDI4Ij4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIDx1c2UgeGxpbms6aHJlZj0iI0ZvbnRBd2Vzb21laWNvbi1jbG9zZSIgLz4KICAgICAgICAgICAgICAgICAgICAgICAgPC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iaWNvbiIgdmlld2JveD0iMCAwIDI1IDI4Ij4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA8dXNlIHhsaW5rOmhyZWY9IiNGb250QXdlc29tZWljb24tYW5nbGUtZG93biIgLz4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIDwvc3ZnPg==)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iaWNvbiIgdmlld2JveD0iMCAwIDI1IDI4Ij4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHVzZSB4bGluazpocmVmPSIjRm9udEF3ZXNvbWVpY29uLWFuZ2xlLWRvd24iIC8+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9zdmc+)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKsAAAFVAQMAAACqyY2HAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAB5JREFUGBntwTEBAAAAwiD7p14LL2AAAAAAAAAA8BEeowAB0qwGagAAAABJRU5ErkJggg==)
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/RAL_GZ_FaireAnwerbungFair-Recruitment_SF-1.png)
+
+[Contact](/contact)
+
+your **comprehensible - **\
+**feeless - fair - transparent - empowering - responsible** recruitment into healthcare in Germany
+
+your...
+
+**comprehensible\
+feeless\
+fair\
+transparent\
+empowering**\
+**responsible**
+
+...recruitment into healthcare in Germany
+
+# Certified Recruiting Agencies for Nurse Hiring Abroad
+
+This website lists agencies and companies that recruit nurses from countries around the world to work in Germany. All the agencies shown here are awarded with the "Fair Recruitment Healthcare Germany" quality mark. This seal means they follow high standards and fair practices. These agencies also often work with trusted companies in your home country, which must also follow the strict rules of the quality mark.\
+\
+If you are interested in working in Germany or have any questions feel free to contact the agencies and companies.\
+
+# Certified Recruiting Agencies
+
+Are you a nurse and interested to work in Germany? Here you can find agencies and companies that recruit from your home country to Germany. Not all agencies and companies recruit from all countries. The description on the right shows the countries from which an agency or company is recruiting.\
+
+#### Filter by recruitment countries
+
+Filter by recruitment countries
+
+- All
+
+- India (42)
+
+- Tunisia (23)
+
+- Colombia (18)
+
+- Philippines (18)
+
+- Türkiye (15)
+
+- Morocco (14)
+
+- Mexico (12)
+
+- Brazil (10)
+
+- Kosovo (10)
+
+- Vietnam (10)
+
+- Iran (9)
+
+- Albania (8)
+
+- Kenya (8)
+
+- Egypt (7)
+
+- Bosnia and Herzegovina (6)
+
+- Chile (6)
+
+- Serbia (6)
+
+- Uzbekistan (6)
+
+- Algeria (5)
+
+- Argentina (5)
+
+- Ecuador (5)
+
+- North Macedonia (5)
+
+- Peru (5)
+
+- Saudi Arabia (4)
+
+- United Arab Emirates (4)
+
+- Indonesia (3)
+
+- Lebanon (3)
+
+- Ukraine (3)
+
+- Armenia (2)
+
+- Bolivia (2)
+
+- Croatia (2)
+
+- Jordan (2)
+
+- Kazakhstan (2)
+
+- Kyrgyzstan (2)
+
+- Montenegro (2)
+
+- Namibia (2)
+
+- Romania (2)
+
+- Tajikistan (2)
+
+- Venezuela (2)
+
+- Belarus (1)
+
+- Bulgaria (1)
+
+- China (1)
+
+- Costa Rica (1)
+
+- Hungary (1)
+
+- Iraq (1)
+
+- Italy (1)
+
+- Kuwait (1)
+
+- Lithuania (1)
+
+- Malaysia (1)
+
+- Moldova (1)
+
+- Myanmar (1)
+
+- Paraguay (1)
+
+- Portugal (1)
+
+- Qatar (1)
+
+- Russia (1)
+
+- Slovakia (1)
+
+- Slovenia (1)
+
+- South Africa (1)
+
+- Sri Lanka (1)
+
+- Syria (1)
+
+- Thailand (1)
+
+\+ Show 48 more countries
+
+![](data:image/svg+xml;base64,PHN2ZyB2aWV3Ym94PSIwIDAgMTIwIDI0IiB3aWR0aD0iMCIgaGVpZ2h0PSIwIj4KICAgIDxkZWZzPgogICAgICAgIDxwb2x5Z29uIGlkPSJ3cGdiLXN0YXItc3ZnIiBwb2ludHM9IjEyIDIuNSAxNS4xIDguOCAyMiA5LjggMTcgMTQuNiAxOC4yIDIxLjUgMTIgMTguMyA1LjggMjEuNSA3IDE0LjYgMiA5LjggOC45IDguOCI+PC9wb2x5Z29uPgogICAgPC9kZWZzPgogICAgPHN5bWJvbCBpZD0id3BnYi1yYXRpbmctc3RhcnMtc3ZnIj4KICAgICAgICA8dXNlIHhsaW5rOmhyZWY9IiN3cGdiLXN0YXItc3ZnIiAvPgogICAgICAgIDx1c2UgeGxpbms6aHJlZj0iI3dwZ2Itc3Rhci1zdmciIHg9IjI0IiAvPgogICAgICAgIDx1c2UgeGxpbms6aHJlZj0iI3dwZ2Itc3Rhci1zdmciIHg9IjQ4IiAvPgogICAgICAgIDx1c2UgeGxpbms6aHJlZj0iI3dwZ2Itc3Rhci1zdmciIHg9IjcyIiAvPgogICAgICAgIDx1c2UgeGxpbms6aHJlZj0iI3dwZ2Itc3Rhci1zdmciIHg9Ijk2IiAvPgogICAgPC9zeW1ib2w+Cjwvc3ZnPg==)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDoxMDAlIiB2aWV3Ym94PSIwIDAgMzAwIDMwMCIgYXJpYS1oaWRkZW49InRydWUiPjwvc3ZnPg==)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/Kopie-von-Agenturlogos43.png "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/Kopie-von-Agenturlogos43.png)
+
+[](http://www.ht-recruitment-germany.de)
+
+### H+T Healthcare Recruitment GmbH
+
+Contact: Sylvia Harder
+
+[ed.yn1797495524amreg1797495524-tnem1797495524tiurc1797495524er-th1797495524@redr1797495524ah.s1797495524](mailto:s.harder@ht-recruitment-germany.de)
+
+Recruiting countries:
+
+India
+
+[Go to website](http://www.ht-recruitment-germany.de)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDoyMS4wOSUiIHZpZXdib3g9IjAgMCA3NjggMTYyIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PC9zdmc+)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/educaro_Logo_Long-green-01.png "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/educaro_Logo_Long-green-01-768x162.png)
+
+[](http://www.educaro.de/)
+
+### educaro Deutschland GmbH
+
+Contact: Christian Sassin
+
+[ed.or1797495524acude1797495524@niss1797495524aS.na1797495524itsir1797495524hc1797495524](mailto:christian.Sassin@educaro.de)
+
+Recruiting countries:
+
+Argentina, Colombia, India, Indonesia, Mexico, Morocco, Tunisia, Türkiye
+
+[Go to website](http://www.educaro.de/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDozMS42MSUiIHZpZXdib3g9IjAgMCAxNzQgNTUiIGFyaWEtaGlkZGVuPSJ0cnVlIj48L3N2Zz4=)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/logo_defa_zuschnitt-1920w-1.png "Enlarge photo")
+
+![Logo von DeFa](https://fair-recruitment-nurse.com/wp-content/uploads/logo_defa_zuschnitt-1920w-1.png)
+
+[](https://www.defa-agentur.de/)
+
+### Deutsche Fachkräfteagentur für Gesundheits- und Pflegeberufe GmbH
+
+Contact: Thorsten Kiefer
+
+[ed.ru1797495524tnega1797495524-afed1797495524@ofni1797495524](mailto:info@defa-agentur.de)
+
+Recruiting countries:
+
+India
+
+[Go to website](https://www.defa-agentur.de/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDo3MSUiIHZpZXdib3g9IjAgMCAzMDAgMjEzIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PC9zdmc+)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/monarchco_komp.jpg "Enlarge photo")
+
+![Monarchco GmbH Logo with a big winged M](https://fair-recruitment-nurse.com/wp-content/uploads/monarchco_komp.jpg)
+
+[](https://monarchco.de/en)
+
+### Monarchco GmbH
+
+Contact: Dr. Eskandar Abadi
+
+[ed.oc1797495524hcran1797495524om@id1797495524aba.r1797495524adnak1797495524se1797495524](mailto:eskandar.abadi@monarchco.de)
+
+Recruiting countries:
+
+Iran
+
+[Go to website](https://monarchco.de/en)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDo4MC4wOCUiIHZpZXdib3g9IjAgMCA3NjggNjE1IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PC9zdmc+)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/Vitanas.jpg "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/Vitanas-768x615.jpg)
+
+[](http://www.vitanas.de/)
+
+### Vitanas GmbH & Co. KGaA
+
+Contact: David Oertel
+
+[ed.sa1797495524nativ1797495524@letr1797495524eo.d1797495524](mailto:d.oertel@vitanas.de)
+
+Recruiting countries:
+
+India, Philippines
+
+[Go to website](http://www.vitanas.de/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDoyOS45NSUiIHZpZXdib3g9IjAgMCA3NjggMjMwIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PC9zdmc+)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/Aramix-1.jpg "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/Aramix-1-768x230.jpg)
+
+[](http://www.aramix-group.com/)
+
+### Aramix International GmbH
+
+Contact: Salem Abomostafa
+
+[moc.p1797495524uorg-1797495524ximar1797495524a@ofn1797495524I1797495524](mailto:Info@aramix-group.com)
+
+Recruiting countries:
+
+Morocco, Tunisia
+
+[Go to website](http://www.aramix-group.com/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDo2Ni44JSIgdmlld2JveD0iMCAwIDc2OCA1MTMiIGFyaWEtaGlkZGVuPSJ0cnVlIj48L3N2Zz4=)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/GAC.jpg "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/GAC-768x513.jpg)
+
+[](http://www.germanapplicationcenter.com/)
+
+### German Application Center
+
+Contact: Theyßen Sarina
+
+[moc.r1797495524etnec1797495524noita1797495524cilpp1797495524anamr1797495524eg@an1797495524iras1797495524](mailto:sarina@germanapplicationcenter.com)
+
+Recruiting countries:
+
+Egypt, India, Kuwait, Qatar, Saudi Arabia, United Arab Emirates
+
+[Go to website](http://www.germanapplicationcenter.com/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDo3MC43JSIgdmlld2JveD0iMCAwIDc2OCA1NDMiIGFyaWEtaGlkZGVuPSJ0cnVlIj48L3N2Zz4=)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/medical-work-solution.jpg "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/medical-work-solution-768x543.jpg)
+
+[](http://www.medical-work-solution.com/)
+
+### Medical Work Solution
+
+Contact: Harald Fischer
+
+[moc.n1797495524oitul1797495524os-kr1797495524ow-la1797495524cidem1797495524@ofni1797495524](mailto:info@medical-work-solution.com)
+
+Recruiting countries:
+
+Algeria, India, Indonesia, Iran, Jordan, Lebanon, Morocco, Tunisia
+
+[Go to website](http://www.medical-work-solution.com/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDo1Mi42MyUiIHZpZXdib3g9IjAgMCAxNTIgODAiIGFyaWEtaGlkZGVuPSJ0cnVlIj48L3N2Zz4=)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/Alfa__logo_farbe_claim-1920w-6.png "Enlarge photo")
+
+![Logo von Alfa Personal Care](https://fair-recruitment-nurse.com/wp-content/uploads/Alfa__logo_farbe_claim-1920w-6.png)
+
+[](https://www.alfa-care.de/)
+
+### Alfa Personnel Care GmbH
+
+Contact: Tim Quester
+
+[ed.er1797495524ac-af1797495524la@re1797495524tseuq1797495524.t1797495524](mailto:t.quester@alfa-care.de)
+
+Recruiting countries:
+
+Brazil, India, Iran, Mexico, Philippines, Türkiye
+
+[Go to website](https://www.alfa-care.de/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDozNC4wOCUiIHZpZXdib3g9IjAgMCAxNzkgNjEiIGFyaWEtaGlkZGVuPSJ0cnVlIj48L3N2Zz4=)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/gervie-1920w-1.png "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/gervie-1920w-1.png)
+
+[](https://www.gervie.de/)
+
+### GERVIE PM GmbH
+
+Contact: Gerd Möller
+
+[ed.ei1797495524vreg@1797495524relle1797495524om.dr1797495524eg1797495524](mailto:gerd.moeller@gervie.de)
+
+Recruiting countries:
+
+Philippines, Vietnam
+
+[Go to website](https://www.gervie.de/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDoyMi4yNyUiIHZpZXdib3g9IjAgMCA3NjggMTcxIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PC9zdmc+)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/indocare-logo-797x177-1.jpg "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/indocare-logo-797x177-1-768x171.jpg)
+
+[](https://indocare.de/)
+
+### Indocare GmbH
+
+Contact: Johannes Demir
+
+[ed.er1797495524acodn1797495524i@ofn1797495524i1797495524](mailto:info@indocare.de)
+
+Recruiting countries:
+
+India
+
+[Go to website](https://indocare.de/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDozMC40OCUiIHZpZXdib3g9IjAgMCA0NTYgMTM5IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PC9zdmc+)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/Talentscountry_Logo_zentriert.png "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/Talentscountry_Logo_zentriert.png)
+
+[](https://talentscoutry.de/)
+
+### Talentscoutry TM GmbH
+
+Contact: Daniel Beggiato
+
+[ed.yr1797495524tuocs1797495524tnela1797495524t@ota1797495524iggeb1797495524.lein1797495524ad1797495524](mailto:daniel.beggiato@talentscoutry.de)
+
+Recruiting countries:
+
+Colombia, India, Philippines, South Africa, Tunisia
+
+[Go to website](https://talentscoutry.de/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDoyMC43NCUiIHZpZXdib3g9IjAgMCAxODggMzkiIGFyaWEtaGlkZGVuPSJ0cnVlIj48L3N2Zz4=)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/care-gates.jpg "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/care-gates.jpg)
+
+[](http://www.caregates.de/)
+
+### Care Gates GmbH
+
+Contact: Firus Mettler
+
+[ed.se1797495524tager1797495524ac@re1797495524lttem1797495524.suri1797495524f1797495524](mailto:firus.mettler@caregates.de)
+
+Recruiting countries:
+
+India
+
+[Go to website](http://www.caregates.de/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDoxMDAlIiB2aWV3Ym94PSIwIDAgMzAwIDMwMCIgYXJpYS1oaWRkZW49InRydWUiPjwvc3ZnPg==)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/Kopie-von-Agenturlogos40.png "Enlarge photo")
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/Kopie-von-Agenturlogos40.png)
+
+[](https://www.charite.de/)
+
+### Charité – Universitätsmedizin Berlin
+
+Contact: Thomas Große
+
+[ed.et1797495524irahc1797495524@esso1797495524rg.sa1797495524moht1797495524](mailto:thomas.grosse@charite.de)
+
+Recruiting countries:
+
+[Go to website](https://www.charite.de/)
+
+![](data:image/svg+xml;base64,PHN2ZyBkYXRhLXJhdGlvIHN0eWxlPSJwYWRkaW5nLXRvcDozMi42MiUiIHZpZXdib3g9IjAgMCA2MDQgMTk3IiBhcmlhLWhpZGRlbj0idHJ1ZSI+PC9zdmc+)
+
+[](https://fair-recruitment-nurse.com/wp-content/uploads/Mittelbayerisches-Rehabilitationszentrum-1.png "Enlarge photo")
+
+![Logo von Mittelbayerisches-Rehabilitationszentrum](https://fair-recruitment-nurse.com/wp-content/uploads/Mittelbayerisches-Rehabilitationszentrum-1.png)
+
+[](https://www.reha-badkoetzting.de/)
+
+### Visio Klinik GmbH
+
+Contact: Raphael Nguyen
+
+[ed.gn1797495524itzte1797495524okdab1797495524-aher1797495524@neyu1797495524gn.r1797495524](mailto:r.nguyen@reha-badkoetzting.de)
+
+Recruiting countries:
+
+Philippines, Vietnam
+
+[Go to website](https://www.reha-badkoetzting.de/)
+
+Load more (56)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKQAAAFNAQMAAAC0R1b8AAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAAB5JREFUGBntwTEBAAAAwiD7p14LL2AAAAAAAAAAFwEcngABP7cEmgAAAABJRU5ErkJggg==)
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/RAL_GZ_FaireAnwerbungFair-Recruitment_SF-1-1.png)
+
+your **\#comprehensible \#feeless \#fair \#transparent \#empowering \#responsible** recrutiment into healthcare in Germany
+
+- [Privacy policy](https://fair-recruitment-nurse.com/privacy_policy/)
+- [Imprint](https://fair-recruitment-nurse.com/imprint/)
+
+![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWAAAAEsAQMAAADHNfsYAAAAA1BMVEUAAACnej3aAAAAAXRSTlMAQObYZgAAACRJREFUGBntwTEBAAAAwiD7p14KP2AAAAAAAAAAAAAAAAAABwE0vAABzzL5NQAAAABJRU5ErkJggg==)
+
+![](https://fair-recruitment-nurse.com/wp-content/uploads/Forderlogo.jpg)
+
+[![](data:image/svg+xml;base64,PHN2Zz48dGl0bGU+VmlzaXQgb3VyIEZhY2Vib29rPC90aXRsZT48dXNlIHhsaW5rOmhyZWY9IiNveHktc29jaWFsLWljb25zLWljb24tZmFjZWJvb2stYmxhbmsiIC8+PC9zdmc+)](https://www.facebook.com/FaireAnwerbungPflegeDeutschland/)[![](data:image/svg+xml;base64,PHN2Zz48dGl0bGU+VmlzaXQgb3VyIEluc3RhZ3JhbTwvdGl0bGU+PHVzZSB4bGluazpocmVmPSIjb3h5LXNvY2lhbC1pY29ucy1pY29uLWluc3RhZ3JhbS1ibGFuayIgLz48L3N2Zz4=)](https://www.instagram.com/fairrecruitmenthealthcare/)
+
+Follow us
+
+[www.faire-anwerbung-pflege-deutschland.de](http://www.faire-anwerbung-pflege-deutschland.de)
+
+[www.faire-anwerbung-pflege-deutschland.de](http://www.faire-anwerbung-pflege-deutschland.de)
+
+© Gütegemeinschaft 2026  - Design/Wordpress: 
+
+[www.creationell.de](https://www.creationell.de/digitale-medien/wordpress-augsburg)
+
+- [Privacy policy](https://fair-recruitment-nurse.com/privacy_policy/)
+- [Imprint](https://fair-recruitment-nurse.com/imprint/)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBhcmlhLWhpZGRlbj0idHJ1ZSIgc3R5bGU9InBvc2l0aW9uOiBhYnNvbHV0ZTsgd2lkdGg6IDA7IGhlaWdodDogMDsgb3ZlcmZsb3c6IGhpZGRlbjsiIHZlcnNpb249IjEuMSI+PGRlZnM+PHN5bWJvbCBpZD0iRm9udEF3ZXNvbWVpY29uLWNsb3NlIiB2aWV3Ym94PSIwIDAgMjIgMjgiPjx0aXRsZT5jbG9zZTwvdGl0bGU+PHBhdGggZD0iTTIwLjI4MSAyMC42NTZjMCAwLjM5MS0wLjE1NiAwLjc4MS0wLjQzOCAxLjA2MmwtMi4xMjUgMi4xMjVjLTAuMjgxIDAuMjgxLTAuNjcyIDAuNDM4LTEuMDYyIDAuNDM4cy0wLjc4MS0wLjE1Ni0xLjA2Mi0wLjQzOGwtNC41OTQtNC41OTQtNC41OTQgNC41OTRjLTAuMjgxIDAuMjgxLTAuNjcyIDAuNDM4LTEuMDYyIDAuNDM4cy0wLjc4MS0wLjE1Ni0xLjA2Mi0wLjQzOGwtMi4xMjUtMi4xMjVjLTAuMjgxLTAuMjgxLTAuNDM4LTAuNjcyLTAuNDM4LTEuMDYyczAuMTU2LTAuNzgxIDAuNDM4LTEuMDYybDQuNTk0LTQuNTk0LTQuNTk0LTQuNTk0Yy0wLjI4MS0wLjI4MS0wLjQzOC0wLjY3Mi0wLjQzOC0xLjA2MnMwLjE1Ni0wLjc4MSAwLjQzOC0xLjA2MmwyLjEyNS0yLjEyNWMwLjI4MS0wLjI4MSAwLjY3Mi0wLjQzOCAxLjA2Mi0wLjQzOHMwLjc4MSAwLjE1NiAxLjA2MiAwLjQzOGw0LjU5NCA0LjU5NCA0LjU5NC00LjU5NGMwLjI4MS0wLjI4MSAwLjY3Mi0wLjQzOCAxLjA2Mi0wLjQzOHMwLjc4MSAwLjE1NiAxLjA2MiAwLjQzOGwyLjEyNSAyLjEyNWMwLjI4MSAwLjI4MSAwLjQzOCAwLjY3MiAwLjQzOCAxLjA2MnMtMC4xNTYgMC43ODEtMC40MzggMS4wNjJsLTQuNTk0IDQuNTk0IDQuNTk0IDQuNTk0YzAuMjgxIDAuMjgxIDAuNDM4IDAuNjcyIDAuNDM4IDEuMDYyeiIgLz48L3N5bWJvbD48c3ltYm9sIGlkPSJGb250QXdlc29tZWljb24tYmFycyIgdmlld2JveD0iMCAwIDI0IDI4Ij48dGl0bGU+YmFyczwvdGl0bGU+PHBhdGggZD0iTTI0IDIxdjJjMCAwLjU0Ny0wLjQ1MyAxLTEgMWgtMjJjLTAuNTQ3IDAtMS0wLjQ1My0xLTF2LTJjMC0wLjU0NyAwLjQ1My0xIDEtMWgyMmMwLjU0NyAwIDEgMC40NTMgMSAxek0yNCAxM3YyYzAgMC41NDctMC40NTMgMS0xIDFoLTIyYy0wLjU0NyAwLTEtMC40NTMtMS0xdi0yYzAtMC41NDcgMC40NTMtMSAxLTFoMjJjMC41NDcgMCAxIDAuNDUzIDEgMXpNMjQgNXYyYzAgMC41NDctMC40NTMgMS0xIDFoLTIyYy0wLjU0NyAwLTEtMC40NTMtMS0xdi0yYzAtMC41NDcgMC40NTMtMSAxLTFoMjJjMC41NDcgMCAxIDAuNDUzIDEgMXoiIC8+PC9zeW1ib2w+PHN5bWJvbCBpZD0iRm9udEF3ZXNvbWVpY29uLWFuZ2xlLWRvd24iIHZpZXdib3g9IjAgMCAxOCAyOCI+PHRpdGxlPmFuZ2xlLWRvd248L3RpdGxlPjxwYXRoIGQ9Ik0xNi43OTcgMTEuNWMwIDAuMTI1LTAuMDYzIDAuMjY2LTAuMTU2IDAuMzU5bC03LjI4MSA3LjI4MWMtMC4wOTQgMC4wOTQtMC4yMzQgMC4xNTYtMC4zNTkgMC4xNTZzLTAuMjY2LTAuMDYzLTAuMzU5LTAuMTU2bC03LjI4MS03LjI4MWMtMC4wOTQtMC4wOTQtMC4xNTYtMC4yMzQtMC4xNTYtMC4zNTlzMC4wNjMtMC4yNjYgMC4xNTYtMC4zNTlsMC43ODEtMC43ODFjMC4wOTQtMC4wOTQgMC4yMTktMC4xNTYgMC4zNTktMC4xNTYgMC4xMjUgMCAwLjI2NiAwLjA2MyAwLjM1OSAwLjE1Nmw2LjE0MSA2LjE0MSA2LjE0MS02LjE0MWMwLjA5NC0wLjA5NCAwLjIzNC0wLjE1NiAwLjM1OS0wLjE1NnMwLjI2NiAwLjA2MyAwLjM1OSAwLjE1NmwwLjc4MSAwLjc4MWMwLjA5NCAwLjA5NCAwLjE1NiAwLjIzNCAwLjE1NiAwLjM1OXoiIC8+PC9zeW1ib2w+PC9kZWZzPjwvc3ZnPg==)
+
+![](data:image/svg+xml;base64,PHN2ZyBzdHlsZT0icG9zaXRpb246IGFic29sdXRlOyB3aWR0aDogMDsgaGVpZ2h0OiAwOyBvdmVyZmxvdzogaGlkZGVuOyIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIj4KICAgICAgICAgICA8ZGVmcz4KICAgICAgICAgICAgICA8c3ltYm9sIGlkPSJveHktc29jaWFsLWljb25zLWljb24tbGlua2VkaW4iIHZpZXdib3g9IjAgMCAzMiAzMiI+CiAgICAgICAgICAgICAgICAgPHRpdGxlPmxpbmtlZGluPC90aXRsZT4KICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMTIgMTJoNS41MzV2Mi44MzdoMC4wNzljMC43Ny0xLjM4MSAyLjY1NS0yLjgzNyA1LjQ2NC0yLjgzNyA1Ljg0MiAwIDYuOTIyIDMuNjM3IDYuOTIyIDguMzY3djkuNjMzaC01Ljc2OXYtOC41NGMwLTIuMDM3LTAuMDQyLTQuNjU3LTMuMDAxLTQuNjU3LTMuMDA1IDAtMy40NjMgMi4yMTgtMy40NjMgNC41MDl2OC42ODhoLTUuNzY3di0xOHoiIC8+CiAgICAgICAgICAgICAgICAgPHBhdGggZD0iTTIgMTJoNnYxOGgtNnYtMTh6IiAvPgogICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik04IDdjMCAxLjY1Ny0xLjM0MyAzLTMgM3MtMy0xLjM0My0zLTNjMC0xLjY1NyAxLjM0My0zIDMtM3MzIDEuMzQzIDMgM3oiIC8+CiAgICAgICAgICAgICAgPC9zeW1ib2w+CiAgICAgICAgICAgICAgPHN5bWJvbCBpZD0ib3h5LXNvY2lhbC1pY29ucy1pY29uLWZhY2Vib29rIiB2aWV3Ym94PSIwIDAgMzIgMzIiPgogICAgICAgICAgICAgICAgIDx0aXRsZT5mYWNlYm9vazwvdGl0bGU+CiAgICAgICAgICAgICAgICAgPHBhdGggZD0iTTE5IDZoNXYtNmgtNWMtMy44NiAwLTcgMy4xNC03IDd2M2gtNHY2aDR2MTZoNnYtMTZoNWwxLTZoLTZ2LTNjMC0wLjU0MiAwLjQ1OC0xIDEtMXoiIC8+CiAgICAgICAgICAgICAgPC9zeW1ib2w+CiAgICAgICAgICAgICAgPHN5bWJvbCBpZD0ib3h5LXNvY2lhbC1pY29ucy1pY29uLXBpbnRlcmVzdCIgdmlld2JveD0iMCAwIDMyIDMyIj4KICAgICAgICAgICAgICAgICA8dGl0bGU+cGludGVyZXN0PC90aXRsZT4KICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMTYgMi4xMzhjLTcuNjU2IDAtMTMuODYzIDYuMjA2LTEzLjg2MyAxMy44NjMgMCA1Ljg3NSAzLjY1NiAxMC44ODcgOC44MTMgMTIuOTA2LTAuMTE5LTEuMDk0LTAuMjMxLTIuNzgxIDAuMDUwLTMuOTc1IDAuMjUtMS4wODEgMS42MjUtNi44ODcgMS42MjUtNi44ODdzLTAuNDEyLTAuODMxLTAuNDEyLTIuMDU2YzAtMS45MjUgMS4xMTktMy4zNjkgMi41MDYtMy4zNjkgMS4xODEgMCAxLjc1NiAwLjg4NyAxLjc1NiAxLjk1IDAgMS4xODgtMC43NTYgMi45NjktMS4xNSA0LjYxMy0wLjMzMSAxLjM4MSAwLjY4OCAyLjUwNiAyLjA1MCAyLjUwNiAyLjQ2MiAwIDQuMzU2LTIuNiA0LjM1Ni02LjM1IDAtMy4zMTktMi4zODctNS42MzgtNS43ODctNS42MzgtMy45NDQgMC02LjI1NiAyLjk1Ni02LjI1NiA2LjAxOSAwIDEuMTk0IDAuNDU2IDIuNDY5IDEuMDMxIDMuMTYzIDAuMTEzIDAuMTM3IDAuMTMxIDAuMjU2IDAuMDk0IDAuNC0wLjEwNiAwLjQzOC0wLjMzOCAxLjM4MS0wLjM4NyAxLjU3NS0wLjA2MyAwLjI1Ni0wLjIgMC4zMDYtMC40NjMgMC4xODgtMS43MzEtMC44MDYtMi44MTMtMy4zMzctMi44MTMtNS4zNjkgMC00LjM3NSAzLjE3NS04LjM4NyA5LjE1Ni04LjM4NyA0LjgwNiAwIDguNTQ0IDMuNDI1IDguNTQ0IDguMDA2IDAgNC43NzUtMy4wMTIgOC42MjUtNy4xOTQgOC42MjUtMS40MDYgMC0yLjcyNS0wLjczMS0zLjE3NS0xLjU5NCAwIDAtMC42OTQgMi42NDQtMC44NjMgMy4yOTQtMC4zMTMgMS4yMDYtMS4xNTYgMi43MTItMS43MjUgMy42MzEgMS4zIDAuNCAyLjY3NSAwLjYxOSA0LjEwNiAwLjYxOSA3LjY1NiAwIDEzLjg2My02LjIwNiAxMy44NjMtMTMuODYzIDAtNy42NjItNi4yMDYtMTMuODY5LTEzLjg2My0xMy44Njl6IiAvPgogICAgICAgICAgICAgIDwvc3ltYm9sPgogICAgICAgICAgICAgIDxzeW1ib2wgaWQ9Im94eS1zb2NpYWwtaWNvbnMtaWNvbi15b3V0dWJlIiB2aWV3Ym94PSIwIDAgMzIgMzIiPgogICAgICAgICAgICAgICAgIDx0aXRsZT55b3V0dWJlPC90aXRsZT4KICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMzEuNjgxIDkuNmMwIDAtMC4zMTMtMi4yMDYtMS4yNzUtMy4xNzUtMS4yMTktMS4yNzUtMi41ODEtMS4yODEtMy4yMDYtMS4zNTYtNC40NzUtMC4zMjUtMTEuMTk0LTAuMzI1LTExLjE5NC0wLjMyNWgtMC4wMTJjMCAwLTYuNzE5IDAtMTEuMTk0IDAuMzI1LTAuNjI1IDAuMDc1LTEuOTg3IDAuMDgxLTMuMjA2IDEuMzU2LTAuOTYzIDAuOTY5LTEuMjY5IDMuMTc1LTEuMjY5IDMuMTc1cy0wLjMxOSAyLjU4OC0wLjMxOSA1LjE4MXYyLjQyNWMwIDIuNTg3IDAuMzE5IDUuMTgxIDAuMzE5IDUuMTgxczAuMzEzIDIuMjA2IDEuMjY5IDMuMTc1YzEuMjE5IDEuMjc1IDIuODE5IDEuMjMxIDMuNTMxIDEuMzY5IDIuNTYzIDAuMjQ0IDEwLjg4MSAwLjMxOSAxMC44ODEgMC4zMTlzNi43MjUtMC4wMTIgMTEuMi0wLjMzMWMwLjYyNS0wLjA3NSAxLjk4OC0wLjA4MSAzLjIwNi0xLjM1NiAwLjk2Mi0wLjk2OSAxLjI3NS0zLjE3NSAxLjI3NS0zLjE3NXMwLjMxOS0yLjU4NyAwLjMxOS01LjE4MXYtMi40MjVjLTAuMDA2LTIuNTg4LTAuMzI1LTUuMTgxLTAuMzI1LTUuMTgxek0xMi42OTQgMjAuMTV2LTguOTk0bDguNjQ0IDQuNTEzLTguNjQ0IDQuNDgxeiIgLz4KICAgICAgICAgICAgICA8L3N5bWJvbD4KICAgICAgICAgICAgICA8c3ltYm9sIGlkPSJveHktc29jaWFsLWljb25zLWljb24tcnNzIiB2aWV3Ym94PSIwIDAgMzIgMzIiPgogICAgICAgICAgICAgICAgIDx0aXRsZT5yc3M8L3RpdGxlPgogICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik00LjI1OSAyMy40NjdjLTIuMzUgMC00LjI1OSAxLjkxNy00LjI1OSA0LjI1MiAwIDIuMzQ5IDEuOTA5IDQuMjQ0IDQuMjU5IDQuMjQ0IDIuMzU4IDAgNC4yNjUtMS44OTUgNC4yNjUtNC4yNDQtMC0yLjMzNi0xLjkwNy00LjI1Mi00LjI2NS00LjI1MnpNMC4wMDUgMTAuODczdjYuMTMzYzMuOTkzIDAgNy43NDkgMS41NjIgMTAuNTc3IDQuMzkxIDIuODI1IDIuODIyIDQuMzg0IDYuNTk1IDQuMzg0IDEwLjYwM2g2LjE2Yy0wLTExLjY1MS05LjQ3OC0yMS4xMjctMjEuMTIxLTIxLjEyN3pNMC4wMTIgMHY2LjEzNmMxNC4yNDMgMCAyNS44MzYgMTEuNjA0IDI1LjgzNiAyNS44NjRoNi4xNTJjMC0xNy42NC0xNC4zNTItMzItMzEuOTg4LTMyeiIgLz4KICAgICAgICAgICAgICA8L3N5bWJvbD4KICAgICAgICAgICAgICA8c3ltYm9sIGlkPSJveHktc29jaWFsLWljb25zLWljb24tdHdpdHRlciIgdmlld2JveD0iMCAwIDUxMiA1MTIiPgogICAgICAgICAgICAgICAgIDx0aXRsZT50d2l0dGVyPC90aXRsZT4KICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMzg5LjIgNDhoNzAuNkwzMDUuNiAyMjQuMiA0ODcgNDY0SDM0NUwyMzMuNyAzMTguNiAxMDYuNSA0NjRIMzUuOEwyMDAuNyAyNzUuNSAyNi44IDQ4SDE3Mi40TDI3Mi45IDE4MC45IDM4OS4yIDQ4ek0zNjQuNCA0MjEuOGgzOS4xTDE1MS4xIDg4aC00MkwzNjQuNCA0MjEuOHoiIC8+CiAgICAgICAgICAgICAgPC9zeW1ib2w+CiAgICAgICAgICAgICAgPHN5bWJvbCBpZD0ib3h5LXNvY2lhbC1pY29ucy1pY29uLWluc3RhZ3JhbSIgdmlld2JveD0iMCAwIDMyIDMyIj4KICAgICAgICAgICAgICAgICA8dGl0bGU+aW5zdGFncmFtPC90aXRsZT4KICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMTYgMi44ODFjNC4yNzUgMCA0Ljc4MSAwLjAxOSA2LjQ2MiAwLjA5NCAxLjU2MyAwLjA2OSAyLjQwNiAwLjMzMSAyLjk2OSAwLjU1IDAuNzQ0IDAuMjg4IDEuMjgxIDAuNjM4IDEuODM3IDEuMTk0IDAuNTYzIDAuNTYzIDAuOTA2IDEuMDk0IDEuMiAxLjgzOCAwLjIxOSAwLjU2MyAwLjQ4MSAxLjQxMiAwLjU1IDIuOTY5IDAuMDc1IDEuNjg4IDAuMDk0IDIuMTk0IDAuMDk0IDYuNDYzcy0wLjAxOSA0Ljc4MS0wLjA5NCA2LjQ2M2MtMC4wNjkgMS41NjMtMC4zMzEgMi40MDYtMC41NSAyLjk2OS0wLjI4OCAwLjc0NC0wLjYzNyAxLjI4MS0xLjE5NCAxLjgzNy0wLjU2MyAwLjU2My0xLjA5NCAwLjkwNi0xLjgzNyAxLjItMC41NjMgMC4yMTktMS40MTMgMC40ODEtMi45NjkgMC41NS0xLjY4OCAwLjA3NS0yLjE5NCAwLjA5NC02LjQ2MyAwLjA5NHMtNC43ODEtMC4wMTktNi40NjMtMC4wOTRjLTEuNTYzLTAuMDY5LTIuNDA2LTAuMzMxLTIuOTY5LTAuNTUtMC43NDQtMC4yODgtMS4yODEtMC42MzctMS44MzgtMS4xOTQtMC41NjMtMC41NjMtMC45MDYtMS4wOTQtMS4yLTEuODM3LTAuMjE5LTAuNTYzLTAuNDgxLTEuNDEzLTAuNTUtMi45NjktMC4wNzUtMS42ODgtMC4wOTQtMi4xOTQtMC4wOTQtNi40NjNzMC4wMTktNC43ODEgMC4wOTQtNi40NjNjMC4wNjktMS41NjMgMC4zMzEtMi40MDYgMC41NS0yLjk2OSAwLjI4OC0wLjc0NCAwLjYzOC0xLjI4MSAxLjE5NC0xLjgzOCAwLjU2My0wLjU2MyAxLjA5NC0wLjkwNiAxLjgzOC0xLjIgMC41NjMtMC4yMTkgMS40MTItMC40ODEgMi45NjktMC41NSAxLjY4MS0wLjA3NSAyLjE4OC0wLjA5NCA2LjQ2My0wLjA5NHpNMTYgMGMtNC4zNDQgMC00Ljg4NyAwLjAxOS02LjU5NCAwLjA5NC0xLjcgMC4wNzUtMi44NjkgMC4zNS0zLjg4MSAwLjc0NC0xLjA1NiAwLjQxMi0xLjk1IDAuOTU2LTIuODM3IDEuODUtMC44OTQgMC44ODgtMS40MzggMS43ODEtMS44NSAyLjgzMS0wLjM5NCAxLjAxOS0wLjY2OSAyLjE4MS0wLjc0NCAzLjg4MS0wLjA3NSAxLjcxMy0wLjA5NCAyLjI1Ni0wLjA5NCA2LjZzMC4wMTkgNC44ODcgMC4wOTQgNi41OTRjMC4wNzUgMS43IDAuMzUgMi44NjkgMC43NDQgMy44ODEgMC40MTMgMS4wNTYgMC45NTYgMS45NSAxLjg1IDIuODM3IDAuODg3IDAuODg3IDEuNzgxIDEuNDM4IDIuODMxIDEuODQ0IDEuMDE5IDAuMzk0IDIuMTgxIDAuNjY5IDMuODgxIDAuNzQ0IDEuNzA2IDAuMDc1IDIuMjUgMC4wOTQgNi41OTQgMC4wOTRzNC44ODgtMC4wMTkgNi41OTQtMC4wOTRjMS43LTAuMDc1IDIuODY5LTAuMzUgMy44ODEtMC43NDQgMS4wNTAtMC40MDYgMS45NDQtMC45NTYgMi44MzEtMS44NDRzMS40MzgtMS43ODEgMS44NDQtMi44MzFjMC4zOTQtMS4wMTkgMC42NjktMi4xODEgMC43NDQtMy44ODEgMC4wNzUtMS43MDYgMC4wOTQtMi4yNSAwLjA5NC02LjU5NHMtMC4wMTktNC44ODctMC4wOTQtNi41OTRjLTAuMDc1LTEuNy0wLjM1LTIuODY5LTAuNzQ0LTMuODgxLTAuMzk0LTEuMDYzLTAuOTM4LTEuOTU2LTEuODMxLTIuODQ0LTAuODg3LTAuODg3LTEuNzgxLTEuNDM4LTIuODMxLTEuODQ0LTEuMDE5LTAuMzk0LTIuMTgxLTAuNjY5LTMuODgxLTAuNzQ0LTEuNzEyLTAuMDgxLTIuMjU2LTAuMS02LjYtMC4xdjB6IiAvPgogICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik0xNiA3Ljc4MWMtNC41MzcgMC04LjIxOSAzLjY4MS04LjIxOSA4LjIxOXMzLjY4MSA4LjIxOSA4LjIxOSA4LjIxOSA4LjIxOS0zLjY4MSA4LjIxOS04LjIxOWMwLTQuNTM3LTMuNjgxLTguMjE5LTguMjE5LTguMjE5ek0xNiAyMS4zMzFjLTIuOTQ0IDAtNS4zMzEtMi4zODctNS4zMzEtNS4zMzFzMi4zODctNS4zMzEgNS4zMzEtNS4zMzFjMi45NDQgMCA1LjMzMSAyLjM4NyA1LjMzMSA1LjMzMXMtMi4zODcgNS4zMzEtNS4zMzEgNS4zMzF6IiAvPgogICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik0yNi40NjIgNy40NTZjMCAxLjA2MC0wLjg1OSAxLjkxOS0xLjkxOSAxLjkxOXMtMS45MTktMC44NTktMS45MTktMS45MTljMC0xLjA2MCAwLjg1OS0xLjkxOSAxLjkxOS0xLjkxOXMxLjkxOSAwLjg1OSAxLjkxOSAxLjkxOXoiIC8+CiAgICAgICAgICAgICAgPC9zeW1ib2w+CiAgICAgICAgICAgICAgPHN5bWJvbCBpZD0ib3h5LXNvY2lhbC1pY29ucy1pY29uLWZhY2Vib29rLWJsYW5rIiB2aWV3Ym94PSIwIDAgMzIgMzIiPgogICAgICAgICAgICAgICAgIDx0aXRsZT5mYWNlYm9vay1ibGFuazwvdGl0bGU+CiAgICAgICAgICAgICAgICAgPHBhdGggZD0iTTI5IDBoLTI2Yy0xLjY1IDAtMyAxLjM1LTMgM3YyNmMwIDEuNjUgMS4zNSAzIDMgM2gxM3YtMTRoLTR2LTRoNHYtMmMwLTMuMzA2IDIuNjk0LTYgNi02aDR2NGgtNGMtMS4xIDAtMiAwLjktMiAydjJoNmwtMSA0aC01djE0aDljMS42NSAwIDMtMS4zNSAzLTN2LTI2YzAtMS42NS0xLjM1LTMtMy0zeiIgLz4KICAgICAgICAgICAgICA8L3N5bWJvbD4KICAgICAgICAgICAgICA8c3ltYm9sIGlkPSJveHktc29jaWFsLWljb25zLWljb24tcnNzLWJsYW5rIiB2aWV3Ym94PSIwIDAgMzIgMzIiPgogICAgICAgICAgICAgICAgIDx0aXRsZT5yc3MtYmxhbms8L3RpdGxlPgogICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik0yOSAwaC0yNmMtMS42NSAwLTMgMS4zNS0zIDN2MjZjMCAxLjY1IDEuMzUgMyAzIDNoMjZjMS42NSAwIDMtMS4zNSAzLTN2LTI2YzAtMS42NS0xLjM1LTMtMy0zek04LjcxOSAyNS45NzVjLTEuNSAwLTIuNzE5LTEuMjA2LTIuNzE5LTIuNzA2IDAtMS40ODggMS4yMTktMi43MTIgMi43MTktMi43MTIgMS41MDYgMCAyLjcxOSAxLjIyNSAyLjcxOSAyLjcxMiAwIDEuNS0xLjIxOSAyLjcwNi0yLjcxOSAyLjcwNnpNMTUuNTQ0IDI2YzAtMi41NTYtMC45OTQtNC45NjItMi43OTQtNi43NjItMS44MDYtMS44MDYtNC4yLTIuOC02Ljc1LTIuOHYtMy45MTJjNy40MjUgMCAxMy40NzUgNi4wNDQgMTMuNDc1IDEzLjQ3NWgtMy45MzF6TTIyLjQ4OCAyNmMwLTkuMDk0LTcuMzk0LTE2LjUtMTYuNDgxLTE2LjV2LTMuOTEyYzExLjI1IDAgMjAuNDA2IDkuMTYyIDIwLjQwNiAyMC40MTNoLTMuOTI1eiIgLz4KICAgICAgICAgICAgICA8L3N5bWJvbD4KICAgICAgICAgICAgICA8c3ltYm9sIGlkPSJveHktc29jaWFsLWljb25zLWljb24tbGlua2VkaW4tYmxhbmsiIHZpZXdib3g9IjAgMCAzMiAzMiI+CiAgICAgICAgICAgICAgICAgPHRpdGxlPmxpbmtlZGluLWJsYW5rPC90aXRsZT4KICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMjkgMGgtMjZjLTEuNjUgMC0zIDEuMzUtMyAzdjI2YzAgMS42NSAxLjM1IDMgMyAzaDI2YzEuNjUgMCAzLTEuMzUgMy0zdi0yNmMwLTEuNjUtMS4zNS0zLTMtM3pNMTIgMjZoLTR2LTE0aDR2MTR6TTEwIDEwYy0xLjEwNiAwLTItMC44OTQtMi0yczAuODk0LTIgMi0yYzEuMTA2IDAgMiAwLjg5NCAyIDJzLTAuODk0IDItMiAyek0yNiAyNmgtNHYtOGMwLTEuMTA2LTAuODk0LTItMi0ycy0yIDAuODk0LTIgMnY4aC00di0xNGg0djIuNDgxYzAuODI1LTEuMTMxIDIuMDg3LTIuNDgxIDMuNS0yLjQ4MSAyLjQ4OCAwIDQuNSAyLjIzOCA0LjUgNXY5eiIgLz4KICAgICAgICAgICAgICA8L3N5bWJvbD4KICAgICAgICAgICAgICA8c3ltYm9sIGlkPSJveHktc29jaWFsLWljb25zLWljb24tcGludGVyZXN0LWJsYW5rIiB2aWV3Ym94PSIwIDAgMzIgMzIiPgogICAgICAgICAgICAgICAgIDx0aXRsZT5waW50ZXJlc3Q8L3RpdGxlPgogICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik0xNiAyLjEzOGMtNy42NTYgMC0xMy44NjMgNi4yMDYtMTMuODYzIDEzLjg2MyAwIDUuODc1IDMuNjU2IDEwLjg4NyA4LjgxMyAxMi45MDYtMC4xMTktMS4wOTQtMC4yMzEtMi43ODEgMC4wNTAtMy45NzUgMC4yNS0xLjA4MSAxLjYyNS02Ljg4NyAxLjYyNS02Ljg4N3MtMC40MTItMC44MzEtMC40MTItMi4wNTZjMC0xLjkyNSAxLjExOS0zLjM2OSAyLjUwNi0zLjM2OSAxLjE4MSAwIDEuNzU2IDAuODg3IDEuNzU2IDEuOTUgMCAxLjE4OC0wLjc1NiAyLjk2OS0xLjE1IDQuNjEzLTAuMzMxIDEuMzgxIDAuNjg4IDIuNTA2IDIuMDUwIDIuNTA2IDIuNDYyIDAgNC4zNTYtMi42IDQuMzU2LTYuMzUgMC0zLjMxOS0yLjM4Ny01LjYzOC01Ljc4Ny01LjYzOC0zLjk0NCAwLTYuMjU2IDIuOTU2LTYuMjU2IDYuMDE5IDAgMS4xOTQgMC40NTYgMi40NjkgMS4wMzEgMy4xNjMgMC4xMTMgMC4xMzcgMC4xMzEgMC4yNTYgMC4wOTQgMC40LTAuMTA2IDAuNDM4LTAuMzM4IDEuMzgxLTAuMzg3IDEuNTc1LTAuMDYzIDAuMjU2LTAuMiAwLjMwNi0wLjQ2MyAwLjE4OC0xLjczMS0wLjgwNi0yLjgxMy0zLjMzNy0yLjgxMy01LjM2OSAwLTQuMzc1IDMuMTc1LTguMzg3IDkuMTU2LTguMzg3IDQuODA2IDAgOC41NDQgMy40MjUgOC41NDQgOC4wMDYgMCA0Ljc3NS0zLjAxMiA4LjYyNS03LjE5NCA4LjYyNS0xLjQwNiAwLTIuNzI1LTAuNzMxLTMuMTc1LTEuNTk0IDAgMC0wLjY5NCAyLjY0NC0wLjg2MyAzLjI5NC0wLjMxMyAxLjIwNi0xLjE1NiAyLjcxMi0xLjcyNSAzLjYzMSAxLjMgMC40IDIuNjc1IDAuNjE5IDQuMTA2IDAuNjE5IDcuNjU2IDAgMTMuODYzLTYuMjA2IDEzLjg2My0xMy44NjMgMC03LjY2Mi02LjIwNi0xMy44NjktMTMuODYzLTEzLjg2OXoiIC8+CiAgICAgICAgICAgICAgPC9zeW1ib2w+CiAgICAgICAgICAgICAgPHN5bWJvbCBpZD0ib3h5LXNvY2lhbC1pY29ucy1pY29uLXlvdXR1YmUtYmxhbmsiIHZpZXdib3g9IjAgMCAzMiAzMiI+CiAgICAgICAgICAgICAgICAgPHRpdGxlPnlvdXR1YmU8L3RpdGxlPgogICAgICAgICAgICAgICAgIDxwYXRoIGQ9Ik0zMS42ODEgOS42YzAgMC0wLjMxMy0yLjIwNi0xLjI3NS0zLjE3NS0xLjIxOS0xLjI3NS0yLjU4MS0xLjI4MS0zLjIwNi0xLjM1Ni00LjQ3NS0wLjMyNS0xMS4xOTQtMC4zMjUtMTEuMTk0LTAuMzI1aC0wLjAxMmMwIDAtNi43MTkgMC0xMS4xOTQgMC4zMjUtMC42MjUgMC4wNzUtMS45ODcgMC4wODEtMy4yMDYgMS4zNTYtMC45NjMgMC45NjktMS4yNjkgMy4xNzUtMS4yNjkgMy4xNzVzLTAuMzE5IDIuNTg4LTAuMzE5IDUuMTgxdjIuNDI1YzAgMi41ODcgMC4zMTkgNS4xODEgMC4zMTkgNS4xODFzMC4zMTMgMi4yMDYgMS4yNjkgMy4xNzVjMS4yMTkgMS4yNzUgMi44MTkgMS4yMzEgMy41MzEgMS4zNjkgMi41NjMgMC4yNDQgMTAuODgxIDAuMzE5IDEwLjg4MSAwLjMxOXM2LjcyNS0wLjAxMiAxMS4yLTAuMzMxYzAuNjI1LTAuMDc1IDEuOTg4LTAuMDgxIDMuMjA2LTEuMzU2IDAuOTYyLTAuOTY5IDEuMjc1LTMuMTc1IDEuMjc1LTMuMTc1czAuMzE5LTIuNTg3IDAuMzE5LTUuMTgxdi0yLjQyNWMtMC4wMDYtMi41ODgtMC4zMjUtNS4xODEtMC4zMjUtNS4xODF6TTEyLjY5NCAyMC4xNXYtOC45OTRsOC42NDQgNC41MTMtOC42NDQgNC40ODF6IiAvPgogICAgICAgICAgICAgIDwvc3ltYm9sPgogICAgICAgICAgICAgIDxzeW1ib2wgaWQ9Im94eS1zb2NpYWwtaWNvbnMtaWNvbi10d2l0dGVyLWJsYW5rIiB2aWV3Ym94PSIwIDAgNDQ4IDUxMiI+CiAgICAgICAgICAgICAgICA8dGl0bGU+dHdpdHRlcjwvdGl0bGU+CiAgICAgICAgICAgICAgICA8cGF0aCBkPSJNNjQgMzJDMjguNyAzMiAwIDYwLjcgMCA5NlY0MTZjMCAzNS4zIDI4LjcgNjQgNjQgNjRIMzg0YzM1LjMgMCA2NC0yOC43IDY0LTY0Vjk2YzAtMzUuMy0yOC43LTY0LTY0LTY0SDY0em0yOTcuMSA4NEwyNTcuMyAyMzQuNiAzNzkuNCAzOTZIMjgzLjhMMjA5IDI5OC4xIDEyMy4zIDM5Nkg3NS44bDExMS0xMjYuOUw2OS43IDExNmg5OGw2Ny43IDg5LjVMMzEzLjYgMTE2aDQ3LjV6TTMyMy4zIDM2Ny42TDE1My40IDE0Mi45SDEyNS4xTDI5Ni45IDM2Ny42aDI2LjN6IiAvPgogICAgICAgICAgICAgIDwvc3ltYm9sPgogICAgICAgICAgICAgIDxzeW1ib2wgaWQ9Im94eS1zb2NpYWwtaWNvbnMtaWNvbi1pbnN0YWdyYW0tYmxhbmsiIHZpZXdib3g9IjAgMCAzMiAzMiI+CiAgICAgICAgICAgICAgICAgPHRpdGxlPmluc3RhZ3JhbTwvdGl0bGU+CiAgICAgICAgICAgICAgICAgPHBhdGggZD0iTTE2IDIuODgxYzQuMjc1IDAgNC43ODEgMC4wMTkgNi40NjIgMC4wOTQgMS41NjMgMC4wNjkgMi40MDYgMC4zMzEgMi45NjkgMC41NSAwLjc0NCAwLjI4OCAxLjI4MSAwLjYzOCAxLjgzNyAxLjE5NCAwLjU2MyAwLjU2MyAwLjkwNiAxLjA5NCAxLjIgMS44MzggMC4yMTkgMC41NjMgMC40ODEgMS40MTIgMC41NSAyLjk2OSAwLjA3NSAxLjY4OCAwLjA5NCAyLjE5NCAwLjA5NCA2LjQ2M3MtMC4wMTkgNC43ODEtMC4wOTQgNi40NjNjLTAuMDY5IDEuNTYzLTAuMzMxIDIuNDA2LTAuNTUgMi45NjktMC4yODggMC43NDQtMC42MzcgMS4yODEtMS4xOTQgMS44MzctMC41NjMgMC41NjMtMS4wOTQgMC45MDYtMS44MzcgMS4yLTAuNTYzIDAuMjE5LTEuNDEzIDAuNDgxLTIuOTY5IDAuNTUtMS42ODggMC4wNzUtMi4xOTQgMC4wOTQtNi40NjMgMC4wOTRzLTQuNzgxLTAuMDE5LTYuNDYzLTAuMDk0Yy0xLjU2My0wLjA2OS0yLjQwNi0wLjMzMS0yLjk2OS0wLjU1LTAuNzQ0LTAuMjg4LTEuMjgxLTAuNjM3LTEuODM4LTEuMTk0LTAuNTYzLTAuNTYzLTAuOTA2LTEuMDk0LTEuMi0xLjgzNy0wLjIxOS0wLjU2My0wLjQ4MS0xLjQxMy0wLjU1LTIuOTY5LTAuMDc1LTEuNjg4LTAuMDk0LTIuMTk0LTAuMDk0LTYuNDYzczAuMDE5LTQuNzgxIDAuMDk0LTYuNDYzYzAuMDY5LTEuNTYzIDAuMzMxLTIuNDA2IDAuNTUtMi45NjkgMC4yODgtMC43NDQgMC42MzgtMS4yODEgMS4xOTQtMS44MzggMC41NjMtMC41NjMgMS4wOTQtMC45MDYgMS44MzgtMS4yIDAuNTYzLTAuMjE5IDEuNDEyLTAuNDgxIDIuOTY5LTAuNTUgMS42ODEtMC4wNzUgMi4xODgtMC4wOTQgNi40NjMtMC4wOTR6TTE2IDBjLTQuMzQ0IDAtNC44ODcgMC4wMTktNi41OTQgMC4wOTQtMS43IDAuMDc1LTIuODY5IDAuMzUtMy44ODEgMC43NDQtMS4wNTYgMC40MTItMS45NSAwLjk1Ni0yLjgzNyAxLjg1LTAuODk0IDAuODg4LTEuNDM4IDEuNzgxLTEuODUgMi44MzEtMC4zOTQgMS4wMTktMC42NjkgMi4xODEtMC43NDQgMy44ODEtMC4wNzUgMS43MTMtMC4wOTQgMi4yNTYtMC4wOTQgNi42czAuMDE5IDQuODg3IDAuMDk0IDYuNTk0YzAuMDc1IDEuNyAwLjM1IDIuODY5IDAuNzQ0IDMuODgxIDAuNDEzIDEuMDU2IDAuOTU2IDEuOTUgMS44NSAyLjgzNyAwLjg4NyAwLjg4NyAxLjc4MSAxLjQzOCAyLjgzMSAxLjg0NCAxLjAxOSAwLjM5NCAyLjE4MSAwLjY2OSAzLjg4MSAwLjc0NCAxLjcwNiAwLjA3NSAyLjI1IDAuMDk0IDYuNTk0IDAuMDk0czQuODg4LTAuMDE5IDYuNTk0LTAuMDk0YzEuNy0wLjA3NSAyLjg2OS0wLjM1IDMuODgxLTAuNzQ0IDEuMDUwLTAuNDA2IDEuOTQ0LTAuOTU2IDIuODMxLTEuODQ0czEuNDM4LTEuNzgxIDEuODQ0LTIuODMxYzAuMzk0LTEuMDE5IDAuNjY5LTIuMTgxIDAuNzQ0LTMuODgxIDAuMDc1LTEuNzA2IDAuMDk0LTIuMjUgMC4wOTQtNi41OTRzLTAuMDE5LTQuODg3LTAuMDk0LTYuNTk0Yy0wLjA3NS0xLjctMC4zNS0yLjg2OS0wLjc0NC0zLjg4MS0wLjM5NC0xLjA2My0wLjkzOC0xLjk1Ni0xLjgzMS0yLjg0NC0wLjg4Ny0wLjg4Ny0xLjc4MS0xLjQzOC0yLjgzMS0xLjg0NC0xLjAxOS0wLjM5NC0yLjE4MS0wLjY2OS0zLjg4MS0wLjc0NC0xLjcxMi0wLjA4MS0yLjI1Ni0wLjEtNi42LTAuMXYweiIgLz4KICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMTYgNy43ODFjLTQuNTM3IDAtOC4yMTkgMy42ODEtOC4yMTkgOC4yMTlzMy42ODEgOC4yMTkgOC4yMTkgOC4yMTkgOC4yMTktMy42ODEgOC4yMTktOC4yMTljMC00LjUzNy0zLjY4MS04LjIxOS04LjIxOS04LjIxOXpNMTYgMjEuMzMxYy0yLjk0NCAwLTUuMzMxLTIuMzg3LTUuMzMxLTUuMzMxczIuMzg3LTUuMzMxIDUuMzMxLTUuMzMxYzIuOTQ0IDAgNS4zMzEgMi4zODcgNS4zMzEgNS4zMzFzLTIuMzg3IDUuMzMxLTUuMzMxIDUuMzMxeiIgLz4KICAgICAgICAgICAgICAgICA8cGF0aCBkPSJNMjYuNDYyIDcuNDU2YzAgMS4wNjAtMC44NTkgMS45MTktMS45MTkgMS45MTlzLTEuOTE5LTAuODU5LTEuOTE5LTEuOTE5YzAtMS4wNjAgMC44NTktMS45MTkgMS45MTktMS45MTlzMS45MTkgMC44NTkgMS45MTkgMS45MTl6IiAvPgogICAgICAgICAgICAgIDwvc3ltYm9sPgogICAgICAgICAgIDwvZGVmcz4KICAgICAgICA8L3N2Zz4=)

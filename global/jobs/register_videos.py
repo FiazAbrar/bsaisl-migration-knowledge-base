@@ -10,6 +10,7 @@ LOG, SRC = os.path.join(HERE, "sources/_fetchlog.csv"), os.path.join(HERE, "sour
 COLS = next(csv.reader(open(os.path.join(HERE, "../money/sources/_fetchlog.csv"), encoding="utf-8")))
 log, src, seen, new = rows(LOG), rows(SRC), {r["name"] for r in rows(SRC)}, 0
 for f in sorted(glob.glob(os.path.join(HERE, "../../passes/*-jobs-study/roads/*/transcripts/*.md"))):
+    if "/roads/germany/" in f: continue  # these belong to the Germany guide: countries/germany/register_videos.py
     text = open(f, encoding="utf-8").read()
     g = lambda k: (re.search(rf"^- {k}: (.*)$", text, re.M) or [None, ""])[1].strip()
     name, d = "yt-" + os.path.basename(f)[:-3], g("published")

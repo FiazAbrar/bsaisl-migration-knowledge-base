@@ -63,6 +63,7 @@ export const DISPLAY: readonly (readonly [string, string, string])[] = [
   ["maldives", "Maldives", "মালদ্বীপ"],
   ["jordan", "Jordan", "জর্ডান"],
   ["italy", "Italy", "ইতালি"],
+  ["germany", "Germany", "জার্মানি"],
   ["south-korea", "South Korea", "দক্ষিণ কোরিয়া"],
   ["japan", "Japan", "জাপান"],
   ["brunei", "Brunei", "ব্রুনাই"],

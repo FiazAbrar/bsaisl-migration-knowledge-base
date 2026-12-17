@@ -1,0 +1,20 @@
+![](../img/lay/BMJV_de_v1__BfJ_de_v1__Web_farbig.svg)
+
+[![vorherige Einzelnorm](../img/button/p_left.gif "vorherige Einzelnorm")zurück](__3.html "zur vorherigen Einzelnorm")
+
+[weiter![nachfolgende Einzelnorm](../img/button/p_right.gif "nachfolgende Einzelnorm")](__5.html "zur nachfolgenden Einzelnorm")
+
+[Nichtamtliches Inhaltsverzeichnis](index.html#BJNR004990951BJNE000801308)
+
+Kündigungsschutzgesetz (KSchG)\
+§ 4 Anrufung des Arbeitsgerichts
+================================
+
+Will ein Arbeitnehmer geltend machen, dass eine Kündigung sozial ungerechtfertigt oder aus anderen Gründen rechtsunwirksam ist, so muss er innerhalb von drei Wochen nach Zugang der schriftlichen Kündigung Klage beim Arbeitsgericht auf Feststellung erheben, dass das Arbeitsverhältnis durch die Kündigung nicht aufgelöst ist. Im Falle des § 2 ist die Klage auf Feststellung zu erheben, daß die Änderung der Arbeitsbedingungen sozial ungerechtfertigt oder aus anderen Gründen rechtsunwirksam ist. Hat der Arbeitnehmer Einspruch beim Betriebsrat eingelegt (§ 3), so soll er der Klage die Stellungnahme des Betriebsrats beifügen. Soweit die Kündigung der Zustimmung einer Behörde bedarf, läuft die Frist zur Anrufung des Arbeitsgerichts erst von der Bekanntgabe der Entscheidung der Behörde an den Arbeitnehmer ab.
+
+- [zum Seitenanfang](#Seitenanfang)
+- [Impressum](../impressum.html)
+- [Datenschutz](../datenschutz.html "Datenschutz")
+- [Barrierefreiheitserklärung](../barrierefreiheit.html "Erklärung zur Barrierefreiheit")
+- [Feedback-Formular](../feedbackformular.html "Barriere melden")
+- 

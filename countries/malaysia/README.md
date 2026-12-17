@@ -2,7 +2,7 @@
 
 # Malaysia: migration guide
 
-Sources checked up to 23 Nov 2026.
+Sources checked up to 17 Dec 2026.
 
 How to go to Malaysia on a Bangladeshi passport, visa by visa, step by step. A raised number such as 3 is an official source; N3 is a news, NGO, research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed. "You'll need:" lists what to have before starting a procedure.
 
@@ -1040,9 +1040,9 @@ How the job order passes from the employer through the agencies to you is in Bac
 - OEP registration: Tk 200 ([Step 1, item 1: Register on the Overseas Employment Platform (OEP)](#step-1-find-a-real-job-item-1)) <sup>[66](#o66), [2](#o2)</sup>;
 - the medical: Tk 8,000, no more ([Step 2: Medical check in Bangladesh (Bio-Medical), once your VDR is approved](#step-2-medical-check-in-bangladesh-bio-medical-once-your-vdr-is-approved)) <sup>[32](#o32)</sup>;
 - the passport: Tk 4,025 to Tk 10,350 by validity and speed ([Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[67](#o67)</sup>;
-- police clearance: Tk 1,500 ([Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[68](#o68)</sup>;
-- pre-departure orientation: Tk 200 at Feni Technical Training Centre ([Step 6, item 1: Do the compulsory 3-day pre-departure orientation (PDO)](#step-6-orientation-bmet-clearance-and-the-flight-item-1)) <sup>[1](#o1), [69](#o69)</sup>;
-- at BMET clearance ([Step 6, item 3: BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)): Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee, and source tax of Tk 800 (unskilled) or Tk 1,200 (skilled) <sup>[70](#o70), [21](#o21), [1](#o1)</sup>.
+- police clearance: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) ([Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[68](#o68), [69](#o69)</sup>;
+- pre-departure orientation: Tk 200 at Feni Technical Training Centre ([Step 6, item 1: Do the compulsory 3-day pre-departure orientation (PDO)](#step-6-orientation-bmet-clearance-and-the-flight-item-1)) <sup>[1](#o1), [70](#o70)</sup>;
+- at BMET clearance ([Step 6, item 3: BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)): Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee, and source tax of Tk 800 (unskilled) or Tk 1,200 (skilled) <sup>[71](#o71), [21](#o21), [1](#o1)</sup>.
 
 **The cap and what workers really pay.** The 2022 cap on everything the worker pays in Bangladesh, agency charge included, was Tk 78,990; 2022-24 workers reportedly paid an average Tk 5.44 lakh <sup>[10 (2022)](#o10), [N11](#n11)</sup>. Details are in Background ([What you pay, and what you earn and keep](#what-you-pay-and-what-you-earn-and-keep)) <sup>[N11](#n11)</sup>.
 
@@ -1062,49 +1062,49 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
 
 1. <a id="step-1-find-a-real-job-item-1"></a>**Register on the Overseas Employment Platform (OEP),** BMET's website for job-seekers. Agencies must pick workers from BMET's database of registered job-seekers, and BMET clears no one outside it <sup>[16 (2021)](#o16), [30](#o30)</sup>.
 
-   You'll need <sup>[71](#o71), [66](#o66), [2](#o2), [N281](#n281)</sup>:
+   You'll need <sup>[72](#o72), [66](#o66), [2](#o2), [N281](#n281)</sup>:
 
    - your NID (national ID card);
    - a phone that can receive codes;
    - a bKash, Nagad or other mobile-money account with Tk 200;
    - your passport details, education and work skills.
 
-   1. In Google Chrome, open [employee.oep.gov.bd/employee/registration](https://employee.oep.gov.bd/employee/registration) <sup>[66](#o66), [71](#o71)</sup>.
-   2. Type your name in English exactly as on your NID (no dots; spaces where the NID has them), your mobile and NID numbers, and your date of birth, division and district as on the NID <sup>[71](#o71), [66](#o66)</sup>. Type the captcha numbers, accept the terms and press "যাচাই করুন" (Verify) <sup>[71](#o71)</sup>.
+   1. In Google Chrome, open [employee.oep.gov.bd/employee/registration](https://employee.oep.gov.bd/employee/registration) <sup>[66](#o66), [72](#o72)</sup>.
+   2. Type your name in English exactly as on your NID (no dots; spaces where the NID has them), your mobile and NID numbers, and your date of birth, division and district as on the NID <sup>[72](#o72), [66](#o66)</sup>. Type the captcha numbers, accept the terms and press "যাচাই করুন" (Verify) <sup>[72](#o72)</sup>.
    3. Type the code (OTP) sent to your phone, press Submit, then "সংরক্ষণ করুন ও এগিয়ে যান" (Save and continue) <sup>[66](#o66)</sup>.
    4. Fill in the form, then press "পেমেন্ট করতে এগিয়ে যান" (Proceed to payment), "পেমেন্ট করুন" (Pay), Mobile Banking and your service; enter your account number, the code and your PIN to pay the Tk 200 government fee <sup>[66](#o66), [2](#o2)</sup>.
-   5. Download and print your registration card, which carries your BMET number; you can download it again at [oep.gov.bd/employee-card](https://www.oep.gov.bd/employee-card) with that number, without logging in <sup>[66](#o66), [72](#o72), [N281](#n281)</sup>.
-   6. Take 2 printed copies of the registration slip to give your fingerprints <sup>[2](#o2)</sup> at any DEMO (District Employment and Manpower Office, BMET's district office), TTC (Technical Training Centre) or IMT (Institute of Marine Technology) <sup>[73 (2023)](#o73)</sup>. DEMO addresses, phones and emails: [bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c](https://bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c) <sup>[74](#o74)</sup>.
+   5. Download and print your registration card, which carries your BMET number; you can download it again at [oep.gov.bd/employee-card](https://www.oep.gov.bd/employee-card) with that number, without logging in <sup>[66](#o66), [73](#o73), [N281](#n281)</sup>.
+   6. Take 2 printed copies of the registration slip to give your fingerprints <sup>[2](#o2)</sup> at any DEMO (District Employment and Manpower Office, BMET's district office), TTC (Technical Training Centre) or IMT (Institute of Marine Technology) <sup>[74 (2023)](#o74)</sup>. DEMO addresses, phones and emails: [bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c](https://bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c) <sup>[75](#o75)</sup>.
 
       > **Need to know**
       > - Does giving fingerprints at a DEMO, TTC or IMT cost anything?
       > - What hours do DEMOs, TTCs and IMTs take fingerprints?
       > - What does the worker get back after giving fingerprints?
 
-   **Check it is real:** register at employee.oep.gov.bd, the address BMET's district office gives <sup>[2](#o2)</sup>; use no middlemen and pay fees only through the proper channel, against a receipt <sup>[1](#o1)</sup>. **If it fails:** if "Verify" shows an error, check your name, NID number and date of birth match the NID exactly <sup>[66](#o66)</sup>; otherwise call the OEP hotline, 09614445271 <sup>[72](#o72), [75](#o75)</sup>.
+   **Check it is real:** register at employee.oep.gov.bd, the address BMET's district office gives <sup>[2](#o2)</sup>; use no middlemen and pay fees only through the proper channel, against a receipt <sup>[1](#o1)</sup>. **If it fails:** if "Verify" shows an error, check your name, NID number and date of birth match the NID exactly <sup>[66](#o66)</sup>; otherwise call the OEP hotline, 09614445271 <sup>[73](#o73), [76](#o76)</sup>.
 
-2. <a id="step-1-find-a-real-job-item-2"></a>**Learn a trade if you need one.** BMET's TTCs teach 55 trades <sup>[1](#o1)</sup>; every TTC, with its principal's name, address, phone and email, is listed at [bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6) <sup>[76](#o76), [77](#o77)</sup>. Each TTC posts admission notices with courses, minimum education, dates and fees; the Bangladesh-Korea TTC (BKTTC) in Dhaka, for example, posts them at bkttc.dhaka.gov.bd <sup>[78](#o78)</sup>. BKTTC's 3- or 6-month courses (360 or 720 hours), in trades such as welding and plumbing, end with an NSDA (National Skills Development Authority) skills certificate <sup>[79](#o79), [78](#o78)</sup>.
+2. <a id="step-1-find-a-real-job-item-2"></a>**Learn a trade if you need one.** BMET's TTCs teach 55 trades <sup>[1](#o1)</sup>; every TTC, with its principal's name, address, phone and email, is listed at [bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6) <sup>[77](#o77), [78](#o78)</sup>. Each TTC posts admission notices with courses, minimum education, dates and fees; the Bangladesh-Korea TTC (BKTTC) in Dhaka, for example, posts them at bkttc.dhaka.gov.bd <sup>[79](#o79)</sup>. BKTTC's 3- or 6-month courses (360 or 720 hours), in trades such as welding and plumbing, end with an NSDA (National Skills Development Authority) skills certificate <sup>[80](#o80), [79](#o79)</sup>.
 
-   You'll need <sup>[78](#o78), [66](#o66)</sup>:
+   You'll need <sup>[79](#o79), [66](#o66)</sup>:
 
    - your OEP registration;
    - the course's minimum education (at BKTTC, JSC, the Junior School Certificate, for welding);
    - a current, clear photo in your OEP profile.
 
    1. Log in at [employee.oep.gov.bd/employee/login-with-otp](https://employee.oep.gov.bd/employee/login-with-otp) with your mobile number and the code sent to it <sup>[66](#o66)</sup>.
-   2. Open the training portal (ট্রেনিং পোর্টাল), then Training, then Trade/Skills; choose your division, district and centre and press Search <sup>[66](#o66), [78](#o78)</sup>.
+   2. Open the training portal (ট্রেনিং পোর্টাল), then Training, then Trade/Skills; choose your division, district and centre and press Search <sup>[66](#o66), [79](#o79)</sup>.
    3. Pick the trade, press Apply, check your photo matches your face now, then press Continue, "Process to Enroll" and Confirm; "My Course" shows your applications <sup>[66](#o66)</sup>.
-   4. Sit the admission test on the date in the notice; BKTTC posts results on its notice board and website and sends them by SMS <sup>[78](#o78)</sup>.
-   5. Pay the fee against a money receipt (BKTTC: Tk 748 for 3 months, Tk 1,484 for 6 months); courses run by funded projects are free <sup>[78](#o78), [1](#o1)</sup>. At BKTTC, regular trainees with at least 80% attendance get Tk 150 a day for transport and food when funds are allocated <sup>[78](#o78)</sup>.
+   4. Sit the admission test on the date in the notice; BKTTC posts results on its notice board and website and sends them by SMS <sup>[79](#o79)</sup>.
+   5. Pay the fee against a money receipt (BKTTC: Tk 748 for 3 months, Tk 1,484 for 6 months); courses run by funded projects are free <sup>[79](#o79), [1](#o1)</sup>. At BKTTC, regular trainees with at least 80% attendance get Tk 150 a day for transport and food when funds are allocated <sup>[79](#o79)</sup>.
 
    **Scams:** if anyone offers a TTC place or exam pass for money, tell the nearest law-enforcement officer <sup>[21](#o21)</sup>. To complain about a TTC:
 
-   1. Complain to its principal (phone and email on BMET's TTC list, [Step 1, item 2: Learn a trade if you need one](#step-1-find-a-real-job-item-2)) <sup>[77](#o77)</sup>.
+   1. Complain to its principal (phone and email on BMET's TTC list, [Step 1, item 2: Learn a trade if you need one](#step-1-find-a-real-job-item-2)) <sup>[78](#o78)</sup>.
    2. Then complain to BMET's Director (Employment), diremi@bmet.gov.bd, 01711111544 <sup>[1](#o1)</sup>.
 
-   The government's migrant call centre, 16135, takes calls on any migration problem <sup>[80](#o80)</sup>.
+   The government's migrant call centre, 16135, takes calls on any migration problem <sup>[81](#o81)</sup>.
 
-   **Construction jobs:** Malaysia requires foreign construction workers to hold a construction skills certificate (SKKP) from their own country, checked by CIDB (Malaysia's Construction Industry Development Board), and to finish an online safety and health course (eSICW) <sup>[20 (2024)](#o20)</sup>. The CIDB skill test runs at Khulna TTC (Teligati, Khulna; 041-2870047 or 01716966627; ttckhu@gmail.com) and is to start in Dhaka, Chattogram and Rajshahi <sup>[21](#o21), [77](#o77)</sup>.
+   **Construction jobs:** Malaysia requires foreign construction workers to hold a construction skills certificate (SKKP) from their own country, checked by CIDB (Malaysia's Construction Industry Development Board), and to finish an online safety and health course (eSICW) <sup>[20 (2024)](#o20)</sup>. The CIDB skill test runs at Khulna TTC (Teligati, Khulna; 041-2870047 or 01716966627; ttckhu@gmail.com) and is to start in Dhaka, Chattogram and Rajshahi <sup>[21](#o21), [78](#o78)</sup>.
 
    > **Need to know**
    > - Does the CIDB skill test still run at Khulna TTC?
@@ -1112,7 +1112,7 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
    > - What is the CIDB skill test fee?
    > - What certificate does a worker get after passing the CIDB skill test?
 
-3. <a id="step-1-find-a-real-job-item-3"></a>**Apply for government (BOESL) jobs.** BOESL posts Malaysia job circulars on [boesl.gov.bd](https://www.boesl.gov.bd/) <sup>[81](#o81)</sup>. Its portal, brms.boesl.gov.bd, has been closed since 11 October 2026 for a technical fault; follow its notice board and [facebook.com/boesl.gov.bd](https://www.facebook.com/boesl.gov.bd/) <sup>[82](#o82), [83](#o83)</sup>. Each circular sets its own rules; the example below is its 5 November 2026 zero-cost circular for DHL Supply Chain (Malaysia), for men, at RM1,700 basic pay a month <sup>[8](#o8)</sup>. It had two posts <sup>[N282](#n282)</sup>:
+3. <a id="step-1-find-a-real-job-item-3"></a>**Apply for government (BOESL) jobs.** BOESL posts Malaysia job circulars on [boesl.gov.bd](https://www.boesl.gov.bd/) <sup>[82](#o82)</sup>. Its portal, brms.boesl.gov.bd, has been closed since 11 October 2026 for a technical fault; follow its notice board and [facebook.com/boesl.gov.bd](https://www.facebook.com/boesl.gov.bd/) <sup>[83](#o83), [84](#o84)</sup>. Each circular sets its own rules; the example below is its 5 November 2026 zero-cost circular for DHL Supply Chain (Malaysia), for men, at RM1,700 basic pay a month <sup>[8](#o8)</sup>. It had two posts <sup>[N282](#n282)</sup>:
 
    - **Operations Assistant:** at least SSC (Secondary School Certificate); English reading, writing and communication; physical fitness for warehouse work; one to two years' experience; forklift, power pallet truck or reach truck skills a plus.
    - **Technical Skill Workers:** at least HSC (Higher Secondary Certificate) and good knowledge of warehouse network cabling, racking and IT equipment; electrical vocational, polytechnic or degree holders preferred.
@@ -1136,7 +1136,7 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
    3. A software lottery picks a shortlist, which BOESL posts on its website; check your name there <sup>[8](#o8)</sup>. In the example BOESL ran the lottery electronically on 8 November 2026 at the Probashi Kallyan Bhaban auditorium, with Ministry representatives, BOESL officials and journalists present; it picked 300 of 4,029 applicants (200 for Operations Assistant, 100 for Technical Skill Workers) for the final 112 places <sup>[N5](#n5), [N282](#n282)</sup>.
    4. If shortlisted, bring the documents above to the interview, where the employer's representative tests you and chooses <sup>[8](#o8)</sup>; a driving licence and work experience count in your favour <sup>[8](#o8)</sup>. In the example the Ministry said on 12 November 2026 that a nine-member delegation from Malaysia would hold practical tests and interviews of the 300 from that day to 15 November, that BOESL would not interfere in the selection and that the candidates the employer picks are final <sup>[N98](#n98)</sup>; the employer's representatives are to choose the final 112 <sup>[N282](#n282)</sup>.
 
-   In the example, workers pay nothing at any stage <sup>[8](#o8)</sup>. Even selection does not guarantee a job <sup>[8](#o8)</sup>. UN experts said thousands recruited through BOESL paid over five times the official fees <sup>[N283](#n283), [N210](#n210)</sup>. BOESL has no agents or sub-agents, never takes cash and takes money only after final selection, by bank pay order; gangs use its name to sell Malaysia jobs <sup>[84](#o84)</sup>. BOESL's managing director said on 12 November 2026 that if any broker, middleman or unauthorised person tries to take money at any stage of the recruitment, or any candidate takes part in an unethical transaction, strict legal action will be taken against both on proof <sup>[N98](#n98)</sup>. Office: Probashi Kallyan Bhaban (5th floor), 71-72 Eskaton Garden, Ramna, Dhaka; 02-58311838, 02-48319125, 02-48317515 or 01765411653; info@boesl.gov.bd <sup>[8](#o8), [84](#o84)</sup>.
+   In the example, workers pay nothing at any stage <sup>[8](#o8)</sup>. Even selection does not guarantee a job <sup>[8](#o8)</sup>. UN experts said thousands recruited through BOESL paid over five times the official fees <sup>[N283](#n283), [N210](#n210)</sup>. BOESL has no agents or sub-agents, never takes cash and takes money only after final selection, by bank pay order; gangs use its name to sell Malaysia jobs <sup>[85](#o85)</sup>. BOESL's managing director said on 12 November 2026 that if any broker, middleman or unauthorised person tries to take money at any stage of the recruitment, or any candidate takes part in an unethical transaction, strict legal action will be taken against both on proof <sup>[N98](#n98)</sup>. Office: Probashi Kallyan Bhaban (5th floor), 71-72 Eskaton Garden, Ramna, Dhaka; 02-58311838, 02-48319125, 02-48317515 or 01765411653; info@boesl.gov.bd <sup>[8](#o8), [85](#o85)</sup>.
 
    > **Need to know**
    > - Which BOESL Malaysia jobs charge the worker <sup>[N280](#n280)</sup>?
@@ -1145,16 +1145,16 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
 
 4. <a id="step-1-find-a-real-job-item-4"></a>**Or go through a private agency.** Only agencies on Malaysia's list can recruit: open [fwcms.com.my/affiliates](https://fwcms.com.my/affiliates/#recruitment-agencies), choose Recruitment Agencies, then Bangladesh <sup>[26](#o26), [7](#o7)</sup>.
 
-   You'll need: the agency's name and RL number (the recruiting licence number every licensed Bangladeshi agency has) <sup>[85](#o85)</sup>.
+   You'll need: the agency's name and RL number (the recruiting licence number every licensed Bangladeshi agency has) <sup>[86](#o86)</sup>.
 
    1. Find the agency on the FWCMS list <sup>[26](#o26)</sup>.
-   2. On BMET's list, [oep.gov.bd/agencies](https://www.oep.gov.bd/agencies), check the same RL number shows status Active (not Expired, Cancelled or Suspended) and an unexpired validity date; note its registered address and office phone <sup>[85](#o85)</sup>.
-   3. Go to the agency at that address, not to a middleman's office <sup>[85](#o85), [1](#o1)</sup>.
+   2. On BMET's list, [oep.gov.bd/agencies](https://www.oep.gov.bd/agencies), check the same RL number shows status Active (not Expired, Cancelled or Suspended) and an unexpired validity date; note its registered address and office phone <sup>[86](#o86)</sup>.
+   3. Go to the agency at that address, not to a middleman's office <sup>[86](#o86), [1](#o1)</sup>.
    4. Check the demand letter, contract, job details, salary and migration cost <sup>[21](#o21)</sup> against the permission letter ([Step 1, item 6: Find and check the permission letter for your job](#step-1-find-a-real-job-item-6)).
 
    **What happens in practice:** for overcharging and ghost jobs, see [What you pay, and what you earn and keep](#what-you-pay-and-what-you-earn-and-keep), Which employer, and [Step 1: Find a real job](#step-1-find-a-real-job), "The trap" <sup>[N284 (2024)](#n284), [N11](#n11)</sup>. Some workers arrive with valid work permits to find no job ([After you arrive, item 1: Wait for your employer at the airport](#after-you-arrive-item-1)) <sup>[N285](#n285), [N243](#n243)</sup>.
 
-   **Which agencies.** Only BOESL and the 25 processing agencies can process the calling visa and e-visa; the 312 associates cannot send workers directly (see [The processing agency: the toll gate](#the-processing-agency-the-toll-gate)) <sup>[7](#o7), [26](#o26), [N8](#n8)</sup>. In BMET's records from January 2004 to 23 August 2026, only eight of the 25 had sent workers to Malaysia, 1,612 between them; the other 17 sent none <sup>[N8](#n8)</sup>. Five of the eight sent 11, 74, 100, 150 and 202 workers, and the other three 436, 333 and 306 <sup>[N76](#n76)</sup>. FWCMS and OEP give different addresses for several of the 25, including these; check the RL number on OEP <sup>[26](#o26), [85](#o85)</sup>:
+   **Which agencies.** Only BOESL and the 25 processing agencies can process the calling visa and e-visa; the 312 associates cannot send workers directly (see [The processing agency: the toll gate](#the-processing-agency-the-toll-gate)) <sup>[7](#o7), [26](#o26), [N8](#n8)</sup>. In BMET's records from January 2004 to 23 August 2026, only eight of the 25 had sent workers to Malaysia, 1,612 between them; the other 17 sent none <sup>[N8](#n8)</sup>. Five of the eight sent 11, 74, 100, 150 and 202 workers, and the other three 436, 333 and 306 <sup>[N76](#n76)</sup>. FWCMS and OEP give different addresses for several of the 25, including these; check the RL number on OEP <sup>[26](#o26), [86](#o86)</sup>:
 
    - Rifa International: Banani on FWCMS, Purana Paltan on OEP;
    - The Anchor Care: Savar DOHS on FWCMS, Dhamrai on OEP;
@@ -1163,18 +1163,18 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
 
    The eight, and anything reported about them:
 
-   - **General Trading Company (RL0320)** and **Rifa International (RL0693):** among 57 agencies the ACC asked BMET about on 23 July 2026, in a case alleging illegal wealth from trafficking women abroad with forged documents <sup>[N8](#n8), [85](#o85)</sup>.
-   - **United Gulf Services (RL1036):** Prothom Alo (September 2026) reports its owner, Laila Arzuman Banu, is the wife of Abdul Hai, whose Greenland Overseas was in the earlier syndicate and is now run by their daughter, Rehana Arzuman Hai; neither answered Prothom Alo's calls <sup>[N8](#n8), [85](#o85), [N76](#n76)</sup>; Greenland's owners are among those the ACC charged in September 2025 over Malaysia fees <sup>[N286](#n286)</sup>.
-   - **The Anchor Care Global Migration and Consultant (RL1765):** 11 of the 371 workers it had cleared went to Malaysia <sup>[N8](#n8), [85](#o85)</sup>.
-   - **Al-Shupto Overseas (RL0580)**, **Brothers Trading & Contracting (RL0671)**, **Country Employment Agency (RL1197)** and **Neighbour Associates (RL0746)**: nothing reported against them <sup>[N8](#n8), [85](#o85)</sup>.
+   - **General Trading Company (RL0320)** and **Rifa International (RL0693):** among 57 agencies the ACC asked BMET about on 23 July 2026, in a case alleging illegal wealth from trafficking women abroad with forged documents <sup>[N8](#n8), [86](#o86)</sup>.
+   - **United Gulf Services (RL1036):** Prothom Alo (September 2026) reports its owner, Laila Arzuman Banu, is the wife of Abdul Hai, whose Greenland Overseas was in the earlier syndicate and is now run by their daughter, Rehana Arzuman Hai; neither answered Prothom Alo's calls <sup>[N8](#n8), [86](#o86), [N76](#n76)</sup>; Greenland's owners are among those the ACC charged in September 2025 over Malaysia fees <sup>[N286](#n286)</sup>.
+   - **The Anchor Care Global Migration and Consultant (RL1765):** 11 of the 371 workers it had cleared went to Malaysia <sup>[N8](#n8), [86](#o86)</sup>.
+   - **Al-Shupto Overseas (RL0580)**, **Brothers Trading & Contracting (RL0671)**, **Country Employment Agency (RL1197)** and **Neighbour Associates (RL0746)**: nothing reported against them <sup>[N8](#n8), [86](#o86)</sup>.
 
    The 17 without a Malaysia record, as Prothom Alo printed them: Tania Trade, Satkhira International, A-Plus, Al Hayat Overseas, Valley Trade, Khan Jahan Ali Overseas, Bengal Human Resource, Earth Smart, At Taqwa, Motherland, Mangrove, Jewel Rinku Enterprise, Bangladesh One Overseas, Annesha Air, Chandpur International, Godness Services and Bhaluka Overseas <sup>[N76](#n76)</sup>. Bangladesh One Overseas Limited had taken clearance for 795 workers in all, none for Malaysia <sup>[N76](#n76)</sup>. Bhaluka Overseas, licensed in 2022, had taken clearance for 235 workers up to 23 August 2026, none for Malaysia; its proprietor, Md Abu Sohag Khan, told Prothom Alo he had earlier sent more than a thousand workers to Malaysia in the names of various other agencies, was selected automatically from Malaysia and paid no one for it <sup>[N76](#n76)</sup>.
 
-   Of the 17 without a Malaysia record, **Goodness Service (RL2068)** is also among the 57 in the ACC's inquiry, and by early October 2026 the High Commission had attested a demand under it for 28 workers for the NSK Trade City supermarket chain <sup>[N8](#n8), [N72](#n72), [85](#o85)</sup>. The FWCMS list still names associates whose licences are cancelled or suspended on OEP:
+   Of the 17 without a Malaysia record, **Goodness Service (RL2068)** is also among the 57 in the ACC's inquiry, and by early October 2026 the High Commission had attested a demand under it for 28 workers for the NSK Trade City supermarket chain <sup>[N8](#n8), [N72](#n72), [86](#o86)</sup>. The FWCMS list still names associates whose licences are cancelled or suspended on OEP:
 
-   - RS International (RL1428, under The Anchor Care): cancelled on 1 June 2026 over allegedly sending 30 young men to Russia's war front or risky work <sup>[26](#o26), [85](#o85), [N287](#n287)</sup>;
-   - T S Overseas (RL1755, under Country Employment Agency): cancelled on 1 June 2026 over the same allegation <sup>[26](#o26), [85](#o85), [N287](#n287)</sup>;
-   - Triple A Overseas (RL2630, under BOESL): suspended; see [Step 1: Find a real job](#step-1-find-a-real-job), "Before paying" <sup>[26](#o26), [85](#o85)</sup>.
+   - RS International (RL1428, under The Anchor Care): cancelled on 1 June 2026 over allegedly sending 30 young men to Russia's war front or risky work <sup>[26](#o26), [86](#o86), [N287](#n287)</sup>;
+   - T S Overseas (RL1755, under Country Employment Agency): cancelled on 1 June 2026 over the same allegation <sup>[26](#o26), [86](#o86), [N287](#n287)</sup>;
+   - Triple A Overseas (RL2630, under BOESL): suspended; see [Step 1: Find a real job](#step-1-find-a-real-job), "Before paying" <sup>[26](#o26), [86](#o86)</sup>.
 
    **Licences withdrawn on 19 July 2026.** The Ministry withdrew the licences of 49 agencies that Prothom Alo linked to the 2022-24 syndicate; court challenges have not reversed it (see [The cases against the syndicate](#the-cases-against-the-syndicate)) <sup>[N165](#n165), [N197](#n197)</sup>. Seven are named in The cases against the syndicate <sup>[N165](#n165)</sup>. The others, as Prothom Alo printed them: Shaheen Travels, Irving Enterprise, Hridoy Trade International, Rabbi International, Jahrat International, 4 Site International, Binimoy International, Akash Bhraman Limited, QK Quick Express Limited, United Export Limited, GMG Trading Private Limited, Sadia International, The Super Eastern Limited, Elegants Overseas Limited, Midway Overseas Limited, Madina Overseas, Al Khamis International, New Age International, Damashi Corporation Limited, Galaxy Corporation, Sultan Overseas, Provati International, Manispower Corporation, Amin Tours and Travels, ISMT Human Resource Development, Darbar Global Overseas, Natasha Overseas, Aparajita Overseas, Stanford Employment Private Limited, Jannat Overseas, BM Travels, BNS Overseas Limited, Rubel Bangladesh Limited <sup>[N165](#n165)</sup>, Trans Asia Integrate Services Limited, Al Farah Human Resources and Consultancy, Brothers International, Thanex International Limited, JG Alfalah Management, Imperial Resources Limited, PR Overseas Limited, MEF Global Bangladesh Limited and Ananya Apurba Recruiting Agency <sup>[N165](#n165)</sup>.
 
@@ -1197,24 +1197,24 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
    - the employer's full name, Malaysian registration number and work address;
    - the job and the basic monthly pay, which must be at least RM1,700 (about Tk 52,000), not counting overtime <sup>[11 (2024)](#o11), [40 (2022)](#o40), [N291](#n291), [N1](#n1)</sup>;
    - the names and RL numbers of both agencies;
-   - a photocopy of the attested demand letter <sup>[85](#o85), [N24](#n24)</sup>.
+   - a photocopy of the attested demand letter <sup>[86](#o86), [N24](#n24)</sup>.
 
-   1. **Check the relative's own employer.** The i-Kad (foreign worker identity card) must be carried at all times, so he has it <sup>[86](#o86)</sup>. The employer on it should be the company he says he works for and the employer on your offer. Some legal workers are on an outsourcing company's books and moved between client companies, or made to work informally for other firms, and only find out after arriving <sup>[9](#o9), [N152 (2023)](#n152)</sup>. Have the relative buy the employer's SSM Company Profile (RM15.40, [Step 1, item 7: Check the employer exists](#step-1-find-a-real-job-item-7)) and photograph the business at the address it gives <sup>[49](#o49), [87](#o87)</sup>.
+   1. **Check the relative's own employer.** The i-Kad (foreign worker identity card) must be carried at all times, so he has it <sup>[87](#o87)</sup>. The employer on it should be the company he says he works for and the employer on your offer. Some legal workers are on an outsourcing company's books and moved between client companies, or made to work informally for other firms, and only find out after arriving <sup>[9](#o9), [N152 (2023)](#n152)</sup>. Have the relative buy the employer's SSM Company Profile (RM15.40, [Step 1, item 7: Check the employer exists](#step-1-find-a-real-job-item-7)) and photograph the business at the address it gives <sup>[49](#o49), [88](#o88)</sup>.
 
       > **Need to know**
       > - Do the i-Kad and PLKS sticker print the employer's name?
 
-   2. **Register in BMET's database** on OEP and give your fingerprints at a DEMO, as in [Step 1, item 1: Register on the Overseas Employment Platform (OEP)](#step-1-find-a-real-job-item-1); the fee is Tk 200 <sup>[66](#o66), [2](#o2), [88 (2022)](#o88)</sup>.
-   3. **Check both agencies.** Find each on the FWCMS list and check its RL number shows Active on OEP ([Step 1, item 4: Or go through a private agency](#step-1-find-a-real-job-item-4)) <sup>[26](#o26), [85](#o85)</sup>. Ask whose name is on your power of attorney; the agency must hand it and the demand letter to BMET before clearance <sup>[N289 (2024)](#n289), [30](#o30)</sup>.
+   2. **Register in BMET's database** on OEP and give your fingerprints at a DEMO, as in [Step 1, item 1: Register on the Overseas Employment Platform (OEP)](#step-1-find-a-real-job-item-1); the fee is Tk 200 <sup>[66](#o66), [2](#o2), [89 (2022)](#o89)</sup>.
+   3. **Check both agencies.** Find each on the FWCMS list and check its RL number shows Active on OEP ([Step 1, item 4: Or go through a private agency](#step-1-find-a-real-job-item-4)) <sup>[26](#o26), [86](#o86)</sup>. Ask whose name is on your power of attorney; the agency must hand it and the demand letter to BMET before clearance <sup>[N289 (2024)](#n289), [30](#o30)</sup>.
    4. **Have the demand letter checked.** The agency keeps the original, which covers a batch of workers <sup>[30](#o30), [N72](#n72)</sup>. Ask for a photocopy showing the High Commission's attestation stamp, the employer, the number of workers and the agency it is addressed to; no unattested demand letter is accepted <sup>[N24](#n24)</sup>. Take it with the RL number to your DEMO or BMET, 89/2 Kakrail, Dhaka: the check is free, by hand (Malaysia is not on BMET's online visa check) and takes 3 working days <sup>[21](#o21), [1](#o1)</sup>.
 
-   5. **Wait for LULUS on MyIMMs.** Have the relative get the employer's company registration number and the application number, and check the status ([Step 3, item 2: Track the approval](#step-3-the-employer-gets-your-visa-approval-vdr-item-2)) <sup>[89](#o89)</sup>. If he can't or won't get them, stop. Only the employer or its own appointed representative may deal with Immigration, and using an agent is an offence, so a relative who says he or "his agent" is handling Immigration is not describing the real process <sup>[90 (2021)](#o90)</sup>.
+   5. **Wait for LULUS on MyIMMs.** Have the relative get the employer's company registration number and the application number, and check the status ([Step 3, item 2: Track the approval](#step-3-the-employer-gets-your-visa-approval-vdr-item-2)) <sup>[90](#o90)</sup>. If he can't or won't get them, stop. Only the employer or its own appointed representative may deal with Immigration, and using an agent is an offence, so a relative who says he or "his agent" is handling Immigration is not describing the real process <sup>[91 (2021)](#o91)</sup>.
    6. **Don't hand over your passport ("submitting the book", বই জমা) or pay for a medical before the visa papers exist.** Brokers and agencies have taken passports and money with a promise of the medical; the Ministry says hand neither over without confirming approval <sup>[N292](#n292), [12](#o12), [N293](#n293)</sup>. The agency takes the VDR (calling visa) papers to the medical centre <sup>[N292](#n292)</sup>. The medical is Tk 8,000 and no more, at any FWCMS-listed centre you choose; no centre belongs to an agency, and the MiGRAMS slip is free <sup>[N294](#n294), [26](#o26)</sup>.
    7. **Pay in stages, against proof.**
       - *The agency's share:* only by cheque, bank draft or pay order into its own account, against a receipt <sup>[21](#o21), [1](#o1)</sup>. A permission letter lets the agency take its money only once the visa and flight are confirmed <sup>[30](#o30)</sup>. Get the contract and its BMET-attested Bangla translation before clearance ("Before paying") <sup>[30](#o30)</sup>.
       - *Money to the relative:* the Ministry warns against paying before approval is confirmed <sup>[12](#o12)</sup>, so pay in stages:
 
-        1. Nothing large before LULUS shows on MyIMMs <sup>[89](#o89)</sup>.
+        1. Nothing large before LULUS shows on MyIMMs <sup>[90](#o90)</sup>.
         2. The next part after the visa is issued <sup>[51](#o51)</sup>.
         3. The rest after BMET clearance <sup>[7](#o7)</sup>.
 
@@ -1228,11 +1228,11 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
 
    **After you land.** If you fail the FOMEMA medical (Malaysia's foreign worker health check) within 30 days, the employer sends you home on a Check Out Memo ([After you arrive, item 2: FOMEMA medical within 30 days](#after-you-arrive-item-2)) <sup>[24](#o24)</sup>, so put in the relative's signed note what he repays if that happens.
 
-   **If it fails.** Taking money on a false promise of a job abroad is a crime in Bangladesh for anyone, relatives included: up to 5 years' jail and a fine of at least Tk 1 lakh, tried by a magistrate <sup>[91 (2023)](#o91)</sup>. The Tk 3 lakh security that compensates workers covers only a sub-agent registered with BMET, not a relative <sup>[28](#o28)</sup>. Where to go:
+   **If it fails.** Taking money on a false promise of a job abroad is a crime in Bangladesh for anyone, relatives included: up to 5 years' jail and a fine of at least Tk 1 lakh, tried by a magistrate <sup>[92 (2023)](#o92)</sup>. The Tk 3 lakh security that compensates workers covers only a sub-agent registered with BMET, not a relative <sup>[28](#o28)</sup>. Where to go:
 
-   - BMET's online form, against a named person: it accepts "a person" and takes receipts and recordings as evidence <sup>[92](#o92)</sup>.
-   - The Ministry (see [If an agency or broker takes your money, item 3: Or complain straight to the Ministry](#if-an-agency-or-broker-takes-your-money-item-3)); the 2013 Act requires an investigation within 30 working days <sup>[91 (2023)](#o91)</sup>.
-   - A civil suit for compensation, which the 2013 Act allows above the village court's Tk 3 lakh limit <sup>[N295](#n295), [91 (2023)](#o91)</sup>.
+   - BMET's online form, against a named person: it accepts "a person" and takes receipts and recordings as evidence <sup>[93](#o93)</sup>.
+   - The Ministry (see [If an agency or broker takes your money, item 3: Or complain straight to the Ministry](#if-an-agency-or-broker-takes-your-money-item-3)); the 2013 Act requires an investigation within 30 working days <sup>[92 (2023)](#o92)</sup>.
+   - A civil suit for compensation, which the 2013 Act allows above the village court's Tk 3 lakh limit <sup>[N295](#n295), [92 (2023)](#o92)</sup>.
    - Free legal advice and the village court (see [If an agency or broker takes your money, item 4: Courts and NGOs](#if-an-agency-or-broker-takes-your-money-item-4)).
 
    If you land and there is no job, see [After you arrive, item 1: Wait for your employer at the airport](#after-you-arrive-item-1).
@@ -1240,25 +1240,25 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
    > **Need to know**
    > - How has a Bangladeshi court or BMET enforced an order against a relative who lives in Malaysia?
 
-   **The zero-cost alternative** is BOESL's circulars ([Step 1, item 3: Apply for government (BOESL) jobs](#step-1-find-a-real-job-item-3)) <sup>[8](#o8), [93](#o93)</sup>. Malaysia's own direct-hiring platform, TURAP, was approved by its Cabinet in April 2026 but has not launched <sup>[N296](#n296)</sup>. Malaysia's Human Resources Minister, Ramanan Ramakrishnan, proposed it to stop the exploitation of Bangladeshi workers at village level; it is built by Bestinet, the company that built FWCMS, and some stakeholders in Bangladesh and Malaysia suspect it is another way to keep recruitment concentrated in a few firms, Prothom Alo reported from The Edge on 16 June 2026 <sup>[N54](#n54), [23](#o23)</sup>.
+   **The zero-cost alternative** is BOESL's circulars ([Step 1, item 3: Apply for government (BOESL) jobs](#step-1-find-a-real-job-item-3)) <sup>[8](#o8), [94](#o94)</sup>. Malaysia's own direct-hiring platform, TURAP, was approved by its Cabinet in April 2026 but has not launched <sup>[N296](#n296)</sup>. Malaysia's Human Resources Minister, Ramanan Ramakrishnan, proposed it to stop the exploitation of Bangladeshi workers at village level; it is built by Bestinet, the company that built FWCMS, and some stakeholders in Bangladesh and Malaysia suspect it is another way to keep recruitment concentrated in a few firms, Prothom Alo reported from The Edge on 16 June 2026 <sup>[N54](#n54), [23](#o23)</sup>.
 
-6. <a id="step-1-find-a-real-job-item-6"></a>**Find and check the permission letter for your job.** For each Malaysia job order the Ministry or BMET issues a permission letter naming the agency and its RL number, the employer, the jobs, salary, age range, hours, food, housing, airfare, contract length and the most the agency may take from each worker <sup>[94](#o94), [30](#o30), [95 (2024)](#o95), [96](#o96)</sup>. As of 7 November 2026, BMET's list had no Malaysia permission letter from the 2026 reopening; the newest was dated 27 February 2025 <sup>[97](#o97)</sup>. So for a 2026 job this check can't be done online yet <sup>[97](#o97)</sup>.
+6. <a id="step-1-find-a-real-job-item-6"></a>**Find and check the permission letter for your job.** For each Malaysia job order the Ministry or BMET issues a permission letter naming the agency and its RL number, the employer, the jobs, salary, age range, hours, food, housing, airfare, contract length and the most the agency may take from each worker <sup>[95](#o95), [30](#o30), [96 (2024)](#o96), [97](#o97)</sup>. As of 7 November 2026, BMET's list had no Malaysia permission letter from the 2026 reopening; the newest was dated 27 February 2025 <sup>[98](#o98)</sup>. So for a 2026 job this check can't be done online yet <sup>[98](#o98)</sup>.
 
-   You'll need <sup>[94](#o94)</sup>:
+   You'll need <sup>[95](#o95)</sup>:
 
    - the agency's RL number;
    - the employer's name and salary the agency gave you.
 
-   1. Open [bmet.gov.bd/pages/miscellaneous-infos](https://bmet.gov.bd/pages/miscellaneous-infos) and search "Malaysia" (or মালয়েশিয়া) <sup>[94](#o94)</sup>.
-   2. Open the entry with your agency's RL number; titles give the letter number and RL number, like "DN25-225 RL1274" <sup>[94](#o94)</sup>.
-   3. Compare its employer, salary and maximum fee with what the agency told you <sup>[30](#o30), [95 (2024)](#o95), [96](#o96)</sup>. Its English "Recruitment Permission Letter" page shows a permission ID, the block visa number (Malaysia's approval reference for the group of visas), the visa issue date and the employer's name and city; check they match your visa and demand letter <sup>[30](#o30), [98 (2023)](#o98)</sup>.
-   4. Take the demand letter or visa (if stamped, with a copy of the passport page) to your DEMO or BMET's head office, 89/2 Kakrail, Dhaka-1000; BMET checks it free within 3 working days <sup>[21](#o21), [1](#o1), [99 (2021)](#o99)</sup>. If it is fake, complain as under [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money".
+   1. Open [bmet.gov.bd/pages/miscellaneous-infos](https://bmet.gov.bd/pages/miscellaneous-infos) and search "Malaysia" (or মালয়েশিয়া) <sup>[95](#o95)</sup>.
+   2. Open the entry with your agency's RL number; titles give the letter number and RL number, like "DN25-225 RL1274" <sup>[95](#o95)</sup>.
+   3. Compare its employer, salary and maximum fee with what the agency told you <sup>[30](#o30), [96 (2024)](#o96), [97](#o97)</sup>. Its English "Recruitment Permission Letter" page shows a permission ID, the block visa number (Malaysia's approval reference for the group of visas), the visa issue date and the employer's name and city; check they match your visa and demand letter <sup>[30](#o30), [99 (2023)](#o99)</sup>.
+   4. Take the demand letter or visa (if stamped, with a copy of the passport page) to your DEMO or BMET's head office, 89/2 Kakrail, Dhaka-1000; BMET checks it free within 3 working days <sup>[21](#o21), [1](#o1), [100 (2021)](#o100)</sup>. If it is fake, complain as under [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money".
 
    > **Need to know**
    > - Will BMET post Malaysia permission letters from the 2026 reopening?
    > - Does BMET check a permission-letter number by hand, at the same counter as the demand letter?
 
-7. <a id="step-1-find-a-real-job-item-7"></a>**Check the employer exists** through SSM e-Info, the online shop of Malaysia's Companies Commission (SSM, Suruhanjaya Syarikat Malaysia) <sup>[49](#o49), [87](#o87)</sup>.
+7. <a id="step-1-find-a-real-job-item-7"></a>**Check the employer exists** through SSM e-Info, the online shop of Malaysia's Companies Commission (SSM, Suruhanjaya Syarikat Malaysia) <sup>[49](#o49), [88](#o88)</sup>.
 
    You'll need <sup>[50](#o50)</sup>:
 
@@ -1270,7 +1270,7 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
    2. Top up your account; card and FPX payments clear instantly <sup>[50](#o50)</sup>.
    3. Search the name or number and buy the Company Profile, RM15.40 <sup>[50](#o50), [49](#o49)</sup>.
    4. Save the PDF at once; it stays in Transaction History for only 7 days <sup>[50](#o50)</sup>.
-   5. Check the status, registered and business addresses and nature of business <sup>[87](#o87)</sup>; "Existing" means not being wound up, struck off or dissolved <sup>[87](#o87)</sup>. Compare name and address with the demand letter.
+   5. Check the status, registered and business addresses and nature of business <sup>[88](#o88)</sup>; "Existing" means not being wound up, struck off or dissolved <sup>[88](#o88)</sup>. Compare name and address with the demand letter.
 
    **If it fails:** if you can't get the document, call the e-Info call centre, 1300 30 4636 <sup>[50](#o50)</sup>.
 
@@ -1283,7 +1283,7 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
 1. The employer gets its quota approved by the Human Resources Ministry's One Stop Centre and pays the levy <sup>[5](#o5), [9](#o9)</sup>.
 2. The High Commission in Kuala Lumpur attests the demand letter <sup>[N24](#n24)</sup>.
 3. The agency selects you from BMET's database <sup>[30](#o30)</sup>.
-4. The employer applies for your VDR through FWCMS, which IMI aims to approve in 5 working days <sup>[5](#o5), [100](#o100)</sup>.
+4. The employer applies for your VDR through FWCMS, which IMI aims to approve in 5 working days <sup>[5](#o5), [101](#o101)</sup>.
 5. The medical <sup>[N292](#n292), [26](#o26)</sup>.
 6. The High Commission of Malaysia in Dhaka issues the visa <sup>[51](#o51)</sup>.
 7. BMET clears you in 3 working days <sup>[1](#o1)</sup>.
@@ -1291,7 +1291,7 @@ Whatever the route, the checks that tell a real job from a fake are [Step 1: Fin
 
 These times are the fastest possible, not promises; delays raise the price (see [How it is paid](#how-it-is-paid)) <sup>[N205](#n205)</sup>.
 
-**What you get back** ([Step 3: The employer gets your visa approval (VDR)](#step-3-the-employer-gets-your-visa-approval-vdr); [Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight)) <sup>[89](#o89), [51](#o51), [7](#o7)</sup>:
+**What you get back** ([Step 3: The employer gets your visa approval (VDR)](#step-3-the-employer-gets-your-visa-approval-vdr); [Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight)) <sup>[90](#o90), [51](#o51), [7](#o7)</sup>:
 
 - a calling visa (VDR) in your name for the named employer, shown as LULUS (approved) on MyIMMs;
 - the visa issued in Dhaka;
@@ -1301,18 +1301,18 @@ These times are the fastest possible, not promises; delays raise the price (see 
 - *Resold on arrival.* Thirty-six men who went with a contract naming their employer were each "sold" to another company for about Tk 2 lakh, at under half the promised pay <sup>[N297 (2024)](#n297)</sup>.
 - *A-to-B (এটুবি) without telling you.* An A-to-B, "free" or "agent" visa means the company that brings you gives you no work <sup>[N293](#n293)</sup>. Agents put new workers on one without saying so, and a worker can't tell it from a direct-company visa <sup>[N293](#n293)</sup>. Working for anyone but the employer that applied is illegal <sup>[5](#o5)</sup>.
 - *The free visa (ফ্রি ভিসা).* What it is and what it costs are in Background (see [Company visa, agent visa, free visa](#company-visa-agent-visa-free-visa)). A "renewal" through an agent can be a fake PLKS sticker: one ring sold them for RM5,000 to 6,000 <sup>[N238 (2023)](#n238)</sup>. Getting a pass by a false statement or holding a forged one is an offence <sup>[39 (2006)](#o39)</sup>. When renewals stop, you are undocumented: detained, deported at your own or your family's cost, and blacklisted from Malaysia, usually for 1 to 5 years, with your biometrics on file <sup>[N298 (2017)](#n298), [N234 (2022)](#n234), [N276](#n276)</sup>.
-- *Passports held for ransom.* On arrival, agency people have taken passports "for the visa" and asked Tk 70,000 to 1 lakh to return them <sup>[N297 (2024)](#n297)</sup>. What the employer may do with your passport, and the penalty, are in [After you arrive, item 4: Keep your own passport](#after-you-arrive-item-4). In Bangladesh, anyone keeping a migrant's passport without lawful reason commits an offence under the 2013 Act <sup>[91 (2023)](#o91)</sup>.
+- *Passports held for ransom.* On arrival, agency people have taken passports "for the visa" and asked Tk 70,000 to 1 lakh to return them <sup>[N297 (2024)](#n297)</sup>. What the employer may do with your passport, and the penalty, are in [After you arrive, item 4: Keep your own passport](#after-you-arrive-item-4). In Bangladesh, anyone keeping a migrant's passport without lawful reason commits an offence under the 2013 Act <sup>[92 (2023)](#o92)</sup>.
 
 **Before paying:**
 
-- **Know what you should pay.** On 15 November 2026 the minister told parliament the cost of sending a worker had been fixed at Tk 1,54,000; which notice sets it, and whether it binds private agencies, is not yet published (see [The cap](#the-cap); What people really pay) <sup>[N4](#n4)</sup>. The old cap was not followed <sup>[N7](#n7)</sup>. The 2022 cap covered everything the worker pays in Bangladesh (passport, medical, registration, welfare fee, insurance, smart card, pre-departure training, clothing, agency service charge and other costs); the employer paid the security deposit, pass, insurance and air tickets <sup>[10 (2022)](#o10)</sup>. Your job's permission letter states its maximum, in some letters nothing <sup>[94](#o94), [31 (2024)](#o31)</sup>. The agency must display in writing at its office the migration cost fixed for your destination and the monthly wage <sup>[28](#o28)</sup>; compare both with your permission letter ([Step 1, item 6: Find and check the permission letter for your job](#step-1-find-a-real-job-item-6)).
+- **Know what you should pay.** On 15 November 2026 the minister told parliament the cost of sending a worker had been fixed at Tk 1,54,000; which notice sets it, and whether it binds private agencies, is not yet published (see [The cap](#the-cap); What people really pay) <sup>[N4](#n4)</sup>. The old cap was not followed <sup>[N7](#n7)</sup>. The 2022 cap covered everything the worker pays in Bangladesh (passport, medical, registration, welfare fee, insurance, smart card, pre-departure training, clothing, agency service charge and other costs); the employer paid the security deposit, pass, insurance and air tickets <sup>[10 (2022)](#o10)</sup>. Your job's permission letter states its maximum, in some letters nothing <sup>[95](#o95), [31 (2024)](#o31)</sup>. The agency must display in writing at its office the migration cost fixed for your destination and the monthly wage <sup>[28](#o28)</sup>; compare both with your permission letter ([Step 1, item 6: Find and check the permission letter for your job](#step-1-find-a-real-job-item-6)).
 - **Pay only by cheque, bank draft or pay order into the agency's own bank account, and keep every receipt** <sup>[30](#o30), [21](#o21)</sup>. Agencies and middlemen have started collecting passports from people who want to go <sup>[N7](#n7)</sup>; on 10 September 2026 a BMET mobile court sealed Triple A Overseas (RL-2630), fined it Tk 50,000 and seized passports it had collected with promises of Malaysian visas <sup>[N299](#n299)</sup>; the expatriates' welfare secretary said on 16 September that three boxes of passports were seized <sup>[N69](#n69)</sup>. The Ministry has warned against paying anything before the Malaysia process is finalised, or handing over a passport or money without confirming approval <sup>[N8](#n8), [12](#o12)</sup>.
 - **If a local broker brings you the job.** An agency may use only a sub-agent registered with BMET, and must list its registered sub-agents on its own website <sup>[27 (2023)](#o27), [28](#o28)</sup>. A registered sub-agent has an office with a signboard showing his name, registration number and date and the agency's name and licence number, and his BMET registration certificate on display inside <sup>[28](#o28)</sup>. The agency and the sub-agent are both liable for what he does, and a worker cheated by a sub-agent is compensated from the Tk 3 lakh security he lodges with the agency <sup>[28](#o28)</sup>.
 
   > **Need to know**
   > - Has BMET, any DEMO or any agency yet published a list of registered sub-agents <sup>[28](#o28)</sup>?
 
-- **Get the contract and a Bangla translation before you go.** The agency must sign a contract with you before BMET clearance and give you a Bangla translation attested by BMET <sup>[30](#o30)</sup>; check the contract is attested by the destination country's embassy <sup>[21](#o21)</sup>. Keep your copy: a wage claim in Malaysia asks for it <sup>[101 (2017)](#o101)</sup>, and some employers swap it on arrival for one the worker can't read <sup>[45](#o45)</sup>.
+- **Get the contract and a Bangla translation before you go.** The agency must sign a contract with you before BMET clearance and give you a Bangla translation attested by BMET <sup>[30](#o30)</sup>; check the contract is attested by the destination country's embassy <sup>[21](#o21)</sup>. Keep your copy: a wage claim in Malaysia asks for it <sup>[102 (2017)](#o102)</sup>, and some employers swap it on arrival for one the worker can't read <sup>[45](#o45)</sup>.
 
   > **Need to know**
   > - How does a worker check the BMET attestation on the contract?
@@ -1334,12 +1334,12 @@ These times are the fastest possible, not promises; delays raise the price (see 
 
   Many applicants can't get the loan for lack of guarantors <sup>[N212 (2023)](#n212)</sup>. You and they must live permanently in the branch's area; you must be 18 to 60 with no loan in default <sup>[33](#o33)</sup>.
 
-  1. Apply at your area's PKB branch (list linked from PKB's loan page on mygov.bd), or online on the [mygov.bd](https://www.mygov.bd/services/info?id=BDGS-1726556874) migration loan page with "আবেদন করুন" (Apply) <sup>[102 (2019)](#o102)</sup>. You can apply only once until the loan is approved or refused <sup>[102 (2019)](#o102)</sup>.
-  2. Online, you get application and tracking numbers by SMS and can check status with your mobile and tracking numbers <sup>[102 (2019)](#o102)</sup>.
+  1. Apply at your area's PKB branch (list linked from PKB's loan page on mygov.bd), or online on the [mygov.bd](https://www.mygov.bd/services/info?id=BDGS-1726556874) migration loan page with "আবেদন করুন" (Apply) <sup>[103 (2019)](#o103)</sup>. You can apply only once until the loan is approved or refused <sup>[103 (2019)](#o103)</sup>.
+  2. Online, you get application and tracking numbers by SMS and can check status with your mobile and tracking numbers <sup>[103 (2019)](#o103)</sup>.
   3. Pay 0.5% processing and 0.5% documentation fees plus VAT and Tk 900 per lakh for risk cover; bring 16 revenue stamps of Tk 10, and 3 adhesive stamps of Tk 100 per guarantor <sup>[33](#o33)</sup>.
   4. PKB sends an SMS when the loan is approved <sup>[N212 (2023)](#n212)</sup>.
 
-  PKB helpline: 16238, or +880 9677-787878 from abroad <sup>[33](#o33)</sup>; loans department: DGM, Loans and Advances, 01716-175560, migration@pkb.gov.bd <sup>[103](#o103)</sup>. To complain <sup>[103](#o103)</sup>:
+  PKB helpline: 16238, or +880 9677-787878 from abroad <sup>[33](#o33)</sup>; loans department: DGM, Loans and Advances, 01716-175560, migration@pkb.gov.bd <sup>[104](#o104)</sup>. To complain <sup>[104](#o104)</sup>:
 
   1. Write to PKB's grievance officer, GM (Admin and Accounts), +88-02-48321195, gm2@pkb.gov.bd (30 working days).
   2. Then the DMD, dmd@pkb.gov.bd (20).
@@ -1361,17 +1361,17 @@ These times are the fastest possible, not promises; delays raise the price (see 
 
    You'll need:
 
-   - a copy of your NID or passport <sup>[N295](#n295), [92](#o92)</sup>;
-   - every receipt, bank slip or mobile-money record of what you paid <sup>[N295](#n295), [92](#o92)</sup>;
-   - the contract, visa or work permit if you have them <sup>[N295](#n295), [92](#o92)</sup>;
-   - any letters, messages, audio or video from the agency or broker <sup>[N295](#n295), [92](#o92)</sup>;
-   - written down: the agency's name and RL number, the name and phone of whoever took the money, dates and amounts, and the employer's name and address <sup>[48 (2024)](#o48), [92](#o92)</sup>.
+   - a copy of your NID or passport <sup>[N295](#n295), [93](#o93)</sup>;
+   - every receipt, bank slip or mobile-money record of what you paid <sup>[N295](#n295), [93](#o93)</sup>;
+   - the contract, visa or work permit if you have them <sup>[N295](#n295), [93](#o93)</sup>;
+   - any letters, messages, audio or video from the agency or broker <sup>[N295](#n295), [93](#o93)</sup>;
+   - written down: the agency's name and RL number, the name and phone of whoever took the money, dates and amounts, and the employer's name and address <sup>[48 (2024)](#o48), [93](#o93)</sup>.
 
-   1. Fill in BMET's complaint form against a recruiting agent, or write an application to BMET's Director General, with your proof <sup>[48 (2024)](#o48), [1](#o1), [99 (2021)](#o99)</sup>. Give your name, father's or husband's name, address, phone and email, the type of complaint (for example money misappropriation, or not sending workers abroad), everyone affected, the agency's address, and the details above <sup>[48 (2024)](#o48), [92](#o92)</sup>.
-   2. Hand it in at BMET's complaint cell, 89/2 Kakrail, Dhaka-1000, and get the acknowledgement receipt with your complaint ID <sup>[1](#o1), [99 (2021)](#o99), [48 (2024)](#o48)</sup>. The responsible officer is BMET's Director (Employment), 01711111544, diremi@bmet.gov.bd <sup>[1](#o1)</sup>; BMET's main number is 02-49357972 <sup>[99 (2021)](#o99)</sup>.
+   1. Fill in BMET's complaint form against a recruiting agent, or write an application to BMET's Director General, with your proof <sup>[48 (2024)](#o48), [1](#o1), [100 (2021)](#o100)</sup>. Give your name, father's or husband's name, address, phone and email, the type of complaint (for example money misappropriation, or not sending workers abroad), everyone affected, the agency's address, and the details above <sup>[48 (2024)](#o48), [93](#o93)</sup>.
+   2. Hand it in at BMET's complaint cell, 89/2 Kakrail, Dhaka-1000, and get the acknowledgement receipt with your complaint ID <sup>[1](#o1), [100 (2021)](#o100), [48 (2024)](#o48)</sup>. The responsible officer is BMET's Director (Employment), 01711111544, diremi@bmet.gov.bd <sup>[1](#o1)</sup>; BMET's main number is 02-49357972 <sup>[100 (2021)](#o100)</sup>.
 
       > **Need to know**
-      > - Is the online form at ovijog.bmet.gov.bd, which takes evidence files and shows status, in service <sup>[92](#o92)</sup>?
+      > - Is the online form at ovijog.bmet.gov.bd, which takes evidence files and shows status, in service <sup>[93](#o93)</sup>?
 
    3. BMET investigates, hears both sides, usually in Dhaka, and recommends a decision to the Ministry, which decides <sup>[1](#o1), [N295](#n295)</sup>. If a guilty agency won't pay, BMET can take the money from its security deposit <sup>[N295](#n295)</sup>.
 
@@ -1393,24 +1393,24 @@ These times are the fastest possible, not promises; delays raise the price (see 
    2. Then write to the Ministry's Secretary, secretary@probashi.gov.bd, who has 1 month <sup>[1](#o1)</sup>.
    3. Then file on the Cabinet Division's Grievance Redress System at [grs.gov.bd](https://www.grs.gov.bd/), which has 3 months <sup>[1](#o1)</sup>.
 
-3. <a id="if-an-agency-or-broker-takes-your-money-item-3"></a>**Or complain straight to the Ministry.** It is free; action starts within 3 to 5 working days, both sides are heard, and it is meant to be settled within 30 working days <sup>[104](#o104)</sup>.
+3. <a id="if-an-agency-or-broker-takes-your-money-item-3"></a>**Or complain straight to the Ministry.** It is free; action starts within 3 to 5 working days, both sides are heard, and it is meant to be settled within 30 working days <sup>[105](#o105)</sup>.
 
-   You'll need <sup>[104](#o104)</sup>:
+   You'll need <sup>[105](#o105)</sup>:
 
    - an application;
    - documents proving the complaint;
    - your full address;
    - the agency's RL number and address.
 
-   Send them to the Ministry's Enforcement-2 branch, sasenforcement@probashi.gov.bd, 02-41030255, or to the Ministry at Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000 <sup>[104](#o104), [105](#o105)</sup>.
+   Send them to the Ministry's Enforcement-2 branch, sasenforcement@probashi.gov.bd, 02-41030255, or to the Ministry at Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000 <sup>[105](#o105), [106](#o106)</sup>.
 
-   The branch also holds mobile courts (on-the-spot courts under the Overseas Employment and Migrants Act 2013) on its own initiative, free, within 7 working days, giving immediate remedies to people cheated before or after going <sup>[104](#o104)</sup>. For advice, call the 24-hour migrant call centre, 16135 (+880 9610102030 from abroad) <sup>[80](#o80)</sup>.
+   The branch also holds mobile courts (on-the-spot courts under the Overseas Employment and Migrants Act 2013) on its own initiative, free, within 7 working days, giving immediate remedies to people cheated before or after going <sup>[105](#o105)</sup>. For advice, call the 24-hour migrant call centre, 16135 (+880 9610102030 from abroad) <sup>[81](#o81)</sup>.
 
 4. <a id="if-an-agency-or-broker-takes-your-money-item-4"></a>**Courts and NGOs.** You can go to court alongside a BMET complaint, but many workers can't keep a case going without money or legal aid <sup>[N295](#n295)</sup>; with NGO legal help, some have sued agents or brokers under the 2013 Act <sup>[N244 (2024)](#n244)</sup>, which since a 2024 amendment also covers sub-agents and other intermediaries <sup>[N301](#n301)</sup>.
 
    You'll need: the same papers as for the BMET complaint <sup>[N295](#n295)</sup>.
 
-   - Free legal advice: the government legal aid helpline, 16699 (+8809612316699 from abroad), run by NLASO (National Legal Aid Services Organization), which has a legal aid office in each district <sup>[106](#o106), [107](#o107)</sup>.
+   - Free legal advice: the government legal aid helpline, 16699 (+8809612316699 from abroad), run by NLASO (National Legal Aid Services Organization), which has a legal aid office in each district <sup>[107](#o107), [108](#o108)</sup>.
    - A village court can order money owed under a contract, receipt or other document repaid, up to Tk 3 lakh <sup>[N295](#n295)</sup>.
    - Migrant NGOs such as WARBE (Welfare Association for the Rights of Bangladeshi Emigrants) and the Ovibashi Odhikar Forum settle some disputes by village mediation and pass agency cases to BMET <sup>[N244 (2024)](#n244)</sup>; WARBE does not take fraud by local sub-agents <sup>[N295](#n295)</sup>.
 
@@ -1480,10 +1480,10 @@ FWCMS lists accredited medical centres in Bangladesh that do the "Bio-Medical" e
    **If a centre overcharges, harasses you or tests without approval, or a broker took your passport or money for a medical:**
 
    1. Email the Ministry at secretary@probashi.gov.bd with the date, place, names of the people or centre, and evidence (receipt, photos, messages) <sup>[12](#o12), [32](#o32)</sup>. For example: "To the Secretary, Ministry of Expatriates' Welfare and Overseas Employment. On [date], [centre, address] charged me Tk [amount] for my Malaysia medical, against the fixed Tk 8,000. My agency is [name, RL number]. Receipt attached. Please take action and return the extra money. [Name, phone, NID]." <sup>[32](#o32)</sup>
-   2. Send the same to the Ministry's enforcement branch, sasenforcement@probashi.gov.bd, 02-41030255, with your full address and the agency's RL number and address; free, action within 3 to 5 working days, settled within 30, and it also runs mobile courts ([Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money", route 3) <sup>[104](#o104)</sup>.
+   2. Send the same to the Ministry's enforcement branch, sasenforcement@probashi.gov.bd, 02-41030255, with your full address and the agency's RL number and address; free, action within 3 to 5 working days, settled within 30, and it also runs mobile courts ([Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money", route 3) <sup>[105](#o105)</sup>.
    3. If an agency is involved, also complain to BMET as in [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money" <sup>[1](#o1)</sup>.
-   4. If a broker kept your passport, file an online GD (general diary) at [gd.police.gov.bd](https://gd.police.gov.bd/) ([Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[108](#o108)</sup>.
-   5. Call the 24-hour migrant call centre, 16135 (+880 9610102030 from abroad) <sup>[80](#o80)</sup>.
+   4. If a broker kept your passport, file an online GD (general diary) at [gd.police.gov.bd](https://gd.police.gov.bd/) ([Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[109](#o109)</sup>.
+   5. Call the 24-hour migrant call centre, 16135 (+880 9610102030 from abroad) <sup>[81](#o81)</sup>.
 
 <a id="step-3-the-employer-gets-your-visa-approval-vdr"></a>
 
@@ -1493,11 +1493,11 @@ FWCMS lists accredited medical centres in Bangladesh that do the "Bio-Medical" e
 
    **If the levy is taken from your wages,** use the routes under If you aren't paid:
 
-   - the Labour Department's Working for Workers (WFW) app, 03-8000 8000 or jtksm@mohr.gov.my <sup>[109](#o109), [110](#o110), [101 (2017)](#o101)</sup>;
-   - the High Commission's labour wing <sup>[111](#o111)</sup>;
-   - the migrant call centre, 16135 <sup>[80](#o80)</sup>.
+   - the Labour Department's Working for Workers (WFW) app, 03-8000 8000 or jtksm@mohr.gov.my <sup>[110](#o110), [111](#o111), [102 (2017)](#o102)</sup>;
+   - the High Commission's labour wing <sup>[112](#o112)</sup>;
+   - the migrant call centre, 16135 <sup>[81](#o81)</sup>.
 
-2. <a id="step-3-the-employer-gets-your-visa-approval-vdr-item-2"></a>**Track the approval.** You'll need the employer's company registration number (or an individual employer's Malaysian identity card number) and the application number of the employer's VDR application <sup>[89](#o89)</sup>. On IMI's [MyIMMs eServices](https://imigresen-online.imi.gov.my/eservices/main?pra) choose "Status Permohonan Pembantu Rumah Asing / Pekerja Asing" and enter both <sup>[89](#o89)</sup>:
+2. <a id="step-3-the-employer-gets-your-visa-approval-vdr-item-2"></a>**Track the approval.** You'll need the employer's company registration number (or an individual employer's Malaysian identity card number) and the application number of the employer's VDR application <sup>[90](#o90)</sup>. On IMI's [MyIMMs eServices](https://imigresen-online.imi.gov.my/eservices/main?pra) choose "Status Permohonan Pembantu Rumah Asing / Pekerja Asing" and enter both <sup>[90](#o90)</sup>:
 
    - BARU: processing;
    - LULUS: approved;
@@ -1510,9 +1510,9 @@ FWCMS lists accredited medical centres in Bangladesh that do the "Bio-Medical" e
    > **Need to know**
    > - Who gives the worker the VDR application number?
 
-   A complete eVDR (online VDR) should be approved within 5 working days for Peninsular Malaysia, 14 for Sabah, 30 for Sarawak <sup>[100](#o100)</sup>.
+   A complete eVDR (online VDR) should be approved within 5 working days for Peninsular Malaysia, 14 for Sabah, 30 for Sarawak <sup>[101](#o101)</sup>.
 
-   **If the VDR is refused:** an agency that fails to send workers gets no further Ministry permissions until it repays them <sup>[29 (2024)](#o29)</sup>; claim your money back through BMET and the Ministry as in [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money" <sup>[1](#o1), [104](#o104)</sup>.
+   **If the VDR is refused:** an agency that fails to send workers gets no further Ministry permissions until it repays them <sup>[29 (2024)](#o29)</sup>; claim your money back through BMET and the Ministry as in [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money" <sup>[1](#o1), [105](#o105)</sup>.
 
 3. <a id="step-3-the-employer-gets-your-visa-approval-vdr-item-3"></a>**After IMI approves, the visa itself is issued in Dhaka.** IMI makes the decision; the High Commission of Malaysia in Dhaka then issues the VDR entry visa on that approval <sup>[51](#o51)</sup>. Worker visa applications go to the High Commission's authorised visa application agencies, not to the High Commission itself <sup>[61](#o61), [51](#o51)</sup>. The Tk 600 visa fee and the RM105 (about Tk 2,500) processing fee are the employer's costs under IMI's rules and the Bangladesh-Malaysia MoU <sup>[51](#o51), [61](#o61), [9](#o9), [10 (2022)](#o10)</sup>. The visa agency adds its own charge, set at its discretion <sup>[51](#o51)</sup>.
 
@@ -1520,7 +1520,7 @@ FWCMS lists accredited medical centres in Bangladesh that do the "Bio-Medical" e
    > - Who pays the visa agency's charge?
    > - Which agencies handle worker visas?
 
-   To ask, contact the visa section: dhaka@imi.gov.my, +88 02 4108 1918, House 19, Road 6, Baridhara Diplomatic Enclave, Dhaka, Sunday to Thursday, 8.30 to 4.30 <sup>[61](#o61), [112](#o112)</sup>.
+   To ask, contact the visa section: dhaka@imi.gov.my, +88 02 4108 1918, House 19, Road 6, Baridhara Diplomatic Enclave, Dhaka, Sunday to Thursday, 8.30 to 4.30 <sup>[61](#o61), [113](#o113)</sup>.
 
 <a id="step-4-passport-police-clearance-and-certificates"></a>
 
@@ -1530,12 +1530,12 @@ Get the passport before [Step 1: Find a real job](#step-1-find-a-real-job): the 
 
 1. <a id="step-4-passport-police-clearance-and-certificates-item-1"></a>**Get an e-passport valid long enough:** at least 18 to 24 months left <sup>[8](#o8)</sup>; the work pass can be renewed only while your passport has more than 12 months left <sup>[5](#o5)</sup>.
 
-   You'll need <sup>[113](#o113)</sup>:
+   You'll need <sup>[114](#o114)</sup>:
 
    - your original NID (compulsory over age 20);
    - for some jobs, technical certificates such as a driving licence.
 
-   1. On [epassport.gov.bd](https://www.epassport.gov.bd/) choose your present-address district and police station to get your Regional Passport Office, and fill in the form exactly as on your NID; nothing needs attesting <sup>[114](#o114), [113](#o113)</sup>. A Bangladeshi abroad can correct the age on a reissued passport by at most 8 years, on the basis of the birth registration <sup>[N305](#n305)</sup>.
+   1. On [epassport.gov.bd](https://www.epassport.gov.bd/) choose your present-address district and police station to get your Regional Passport Office, and fill in the form exactly as on your NID; nothing needs attesting <sup>[115](#o115), [114](#o114)</sup>. A Bangladeshi abroad can correct the age on a reissued passport by at most 8 years, on the basis of the birth registration <sup>[N305](#n305)</sup>.
 
       > **Need to know**
       > - Do brokers alter ages or names on passports for Malaysia jobs?
@@ -1551,19 +1551,19 @@ Get the passport before [Step 1: Find a real job](#step-1-find-a-real-job): the 
       - 10 years, express: Tk 8,050;
       - 10 years, super express: Tk 10,350.
 
-   3. Enrol (photo and fingerprints) at that office with the printed appointment summary and form, your original NID, and the bank slip if you paid at a bank <sup>[115](#o115)</sup>.
-   4. With an online-verified NID there is no police verification; delivery takes up to 15, 7 or 2 working days from enrolment (regular, express, super express) <sup>[116](#o116), [67](#o67)</sup>.
+   3. Enrol (photo and fingerprints) at that office with the printed appointment summary and form, your original NID, and the bank slip if you paid at a bank <sup>[116](#o116)</sup>.
+   4. With an online-verified NID there is no police verification; delivery takes up to 15, 7 or 2 working days from enrolment (regular, express, super express) <sup>[117](#o117), [67](#o67)</sup>.
 
    **To complain:**
 
-   1. Passport helpline 16445 (09666716445 from abroad, 24 hours) <sup>[117 (2023)](#o117)</sup>.
-   2. Then the office's grievance redress officer, listed on its website (for example the Dhaka Secretariat office: 01538855234, rpo_secretariat@passport.gov.bd) <sup>[118](#o118)</sup>.
-   3. Then [grs.gov.bd](https://www.grs.gov.bd/) <sup>[118](#o118)</sup>.
+   1. Passport helpline 16445 (09666716445 from abroad, 24 hours) <sup>[118 (2023)](#o118)</sup>.
+   2. Then the office's grievance redress officer, listed on its website (for example the Dhaka Secretariat office: 01538855234, rpo_secretariat@passport.gov.bd) <sup>[119](#o119)</sup>.
+   3. Then [grs.gov.bd](https://www.grs.gov.bd/) <sup>[119](#o119)</sup>.
 
    **If it is lost or stolen:**
 
-   1. File a GD quickly at the nearest police station <sup>[113](#o113)</sup>, or at [gd.police.gov.bd](https://gd.police.gov.bd/) or the Online GD app with your NID number, a mobile number (for an SMS code) and a live photo, entering what was lost, the district, the police station, and the time and place <sup>[108](#o108)</sup>. You get a digital GD copy with its number and the investigating officer's details (help: gd@police.gov.bd, 01320001428 on WhatsApp) <sup>[108](#o108)</sup>.
-   2. Re-apply with copies of the old passport and the GD <sup>[113](#o113)</sup>.
+   1. File a GD quickly at the nearest police station <sup>[114](#o114)</sup>, or at [gd.police.gov.bd](https://gd.police.gov.bd/) or the Online GD app with your NID number, a mobile number (for an SMS code) and a live photo, entering what was lost, the district, the police station, and the time and place <sup>[109](#o109)</sup>. You get a digital GD copy with its number and the investigating officer's details (help: gd@police.gov.bd, 01320001428 on WhatsApp) <sup>[109](#o109)</sup>.
+   2. Re-apply with copies of the old passport and the GD <sup>[114](#o114)</sup>.
 
 2. <a id="step-4-passport-police-clearance-and-certificates-item-2"></a>**Police clearance only if asked;** it is not on IMI's VDR list or BMET's clearance lists <sup>[9](#o9), [30](#o30), [1](#o1)</sup>.
 
@@ -1577,13 +1577,13 @@ Get the passport before [Step 1: Find a real job](#step-1-find-a-real-job): the 
    - a scan of the passport data page attested by a first-class gazetted officer.
 
    1. Apply at [pcc.police.gov.bd](https://pcc.police.gov.bd/) <sup>[68](#o68)</sup>.
-   2. Pay Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge <sup>[68](#o68)</sup>.
+   2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge <sup>[68](#o68), [69](#o69)</sup>.
    3. The police verify you at your present address; track it by texting PCC S and your reference number to 26969 <sup>[68](#o68)</sup>.
    4. Collect it with a copy of your passport or application, or, if you are abroad, through someone with an attested authorisation letter giving their name and NID number <sup>[68](#o68)</sup>.
 
    Helpdesk: Sunday to Thursday, 9 am to 5 pm, 01320001824, 01320001825, help.pcc@police.gov.bd <sup>[68](#o68)</sup>.
 
-3. <a id="step-4-passport-police-clearance-and-certificates-item-3"></a>**Certificates,** each where it is asked for: the NSDA skills certificate from a TTC course ([Step 1, item 2: Learn a trade if you need one](#step-1-find-a-real-job-item-2)), original education and experience certificates for a BOESL interview ([Step 1, item 3: Apply for government (BOESL) jobs](#step-1-find-a-real-job-item-3)), and skill certificates for BMET clearance ([Step 6, item 3: BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)) <sup>[78](#o78), [8](#o8), [1](#o1)</sup>.
+3. <a id="step-4-passport-police-clearance-and-certificates-item-3"></a>**Certificates,** each where it is asked for: the NSDA skills certificate from a TTC course ([Step 1, item 2: Learn a trade if you need one](#step-1-find-a-real-job-item-2)), original education and experience certificates for a BOESL interview ([Step 1, item 3: Apply for government (BOESL) jobs](#step-1-find-a-real-job-item-3)), and skill certificates for BMET clearance ([Step 6, item 3: BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)) <sup>[79](#o79), [8](#o8), [1](#o1)</sup>.
 
 <a id="step-5-check-the-visa-yourself"></a>
 
@@ -1591,35 +1591,35 @@ Get the passport before [Step 1: Find a real job](#step-1-find-a-real-job): the 
 
 Before you fly, make three checks; after you land, one more.
 
-1. <a id="step-5-check-the-visa-yourself-item-1"></a>**Visa approval on MyIMMs shows LULUS.** You need the employer's company registration number and the application number; how to check is in [Step 3, item 2: Track the approval](#step-3-the-employer-gets-your-visa-approval-vdr-item-2) <sup>[89](#o89)</sup>.
-2. <a id="step-5-check-the-visa-yourself-item-2"></a>**BMET checks the visa by hand.** Take the visa (with a copy of the passport page) or the demand letter to BMET, 89/2 Kakrail, Dhaka-1000 (02-49357972), or your DEMO; it is free and takes 3 working days ([Step 1, item 6: Find and check the permission letter for your job](#step-1-find-a-real-job-item-6)). BMET's online visa check doesn't cover Malaysia <sup>[21](#o21), [1](#o1), [99 (2021)](#o99)</sup>.
-3. <a id="step-5-check-the-visa-yourself-item-3"></a>**Your BMET clearance ([Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight))** shows at [portal.wewb.gov.bd/bmet-wewbm-check](https://portal.wewb.gov.bd/bmet-wewbm-check) <sup>[119](#o119)</sup>.
+1. <a id="step-5-check-the-visa-yourself-item-1"></a>**Visa approval on MyIMMs shows LULUS.** You need the employer's company registration number and the application number; how to check is in [Step 3, item 2: Track the approval](#step-3-the-employer-gets-your-visa-approval-vdr-item-2) <sup>[90](#o90)</sup>.
+2. <a id="step-5-check-the-visa-yourself-item-2"></a>**BMET checks the visa by hand.** Take the visa (with a copy of the passport page) or the demand letter to BMET, 89/2 Kakrail, Dhaka-1000 (02-49357972), or your DEMO; it is free and takes 3 working days ([Step 1, item 6: Find and check the permission letter for your job](#step-1-find-a-real-job-item-6)). BMET's online visa check doesn't cover Malaysia <sup>[21](#o21), [1](#o1), [100 (2021)](#o100)</sup>.
+3. <a id="step-5-check-the-visa-yourself-item-3"></a>**Your BMET clearance ([Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight))** shows at [portal.wewb.gov.bd/bmet-wewbm-check](https://portal.wewb.gov.bd/bmet-wewbm-check) <sup>[120](#o120)</sup>.
 
-   The agency checks (FWCMS list and OEP status) are in [Step 1, item 4: Or go through a private agency](#step-1-find-a-real-job-item-4) <sup>[26](#o26), [85](#o85)</sup>, and the permission letter in [Step 1, item 6: Find and check the permission letter for your job](#step-1-find-a-real-job-item-6) <sup>[94](#o94)</sup>. If you can't get a check done, ask the High Commission of Malaysia's visa section in Dhaka whether the visa is real ([Step 3, item 3: After IMI approves, the visa itself is issued in Dhaka](#step-3-the-employer-gets-your-visa-approval-vdr-item-3)) <sup>[61](#o61)</sup>.
+   The agency checks (FWCMS list and OEP status) are in [Step 1, item 4: Or go through a private agency](#step-1-find-a-real-job-item-4) <sup>[26](#o26), [86](#o86)</sup>, and the permission letter in [Step 1, item 6: Find and check the permission letter for your job](#step-1-find-a-real-job-item-6) <sup>[95](#o95)</sup>. If you can't get a check done, ask the High Commission of Malaysia's visa section in Dhaka whether the visa is real ([Step 3, item 3: After IMI approves, the visa itself is issued in Dhaka](#step-3-the-employer-gets-your-visa-approval-vdr-item-3)) <sup>[61](#o61)</sup>.
 
-4. <a id="step-5-check-the-visa-yourself-item-4"></a>**After arrival:** IMI's [ePass check](https://imigresen-online.imi.gov.my/eservices/checkEpassValid?semakan) shows name, nationality, pass type and expiry when you enter the ePass number (like EP141011C23105313148), passport number and nationality; "Pas Tidak Sah" means not valid <sup>[120](#o120)</sup>.
+4. <a id="step-5-check-the-visa-yourself-item-4"></a>**After arrival:** IMI's [ePass check](https://imigresen-online.imi.gov.my/eservices/checkEpassValid?semakan) shows name, nationality, pass type and expiry when you enter the ePass number (like EP141011C23105313148), passport number and nationality; "Pas Tidak Sah" means not valid <sup>[121](#o121)</sup>.
 
    > **Need to know**
    > - Where does a worker find their ePass number?
 
 **If any check shows a fake visa, pass, job or clearance:** stop paying and keep your passport <sup>[12](#o12)</sup>. Then:
 
-- complain to BMET and the Ministry's enforcement branch as in [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money", with your passport copy, contract, visa, messages with the agency and proof of payment <sup>[1](#o1), [N295](#n295), [104](#o104)</sup>;
+- complain to BMET and the Ministry's enforcement branch as in [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money", with your passport copy, contract, visa, messages with the agency and proof of payment <sup>[1](#o1), [N295](#n295), [105](#o105)</sup>;
 - ask the High Commission of Malaysia's visa section whether the visa is real ([Step 3, item 3: After IMI approves, the visa itself is issued in Dhaka](#step-3-the-employer-gets-your-visa-approval-vdr-item-3)) <sup>[61](#o61)</sup>;
-- report whoever took your money or passport through the online GD ([Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[108](#o108)</sup>;
-- call 16135 <sup>[80](#o80)</sup>.
+- report whoever took your money or passport through the online GD ([Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[109](#o109)</sup>;
+- call 16135 <sup>[81](#o81)</sup>.
 
 <a id="step-6-orientation-bmet-clearance-and-the-flight"></a>
 
 ### 3.7 Step 6: Orientation, BMET clearance and the flight
 
-1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the compulsory 3-day pre-departure orientation (PDO)** at a BMET training institute (list with contacts on [BMET's website](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6)) <sup>[1](#o1), [76](#o76), [77](#o77)</sup>. You'll need your OEP registration and passport or NID number <sup>[21](#o21), [121](#o121)</sup>.
+1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the compulsory 3-day pre-departure orientation (PDO)** at a BMET training institute (list with contacts on [BMET's website](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6)) <sup>[1](#o1), [77](#o77), [78](#o78)</sup>. You'll need your OEP registration and passport or NID number <sup>[21](#o21), [122](#o122)</sup>.
 
-   1. Apply on OEP, then download the enrollment card at [training.oep.gov.bd/pdo-enrollment-card](https://training.oep.gov.bd/pdo-enrollment-card) with your passport or NID number and the captcha <sup>[21](#o21), [121](#o121)</sup>.
-   2. Attend all 3 days and pay against a money receipt (Tk 200 at Feni Technical Training Centre, which says to pay no more) <sup>[1](#o1), [69](#o69)</sup>.
-   3. Download your certificate at [training.oep.gov.bd/pdo-certificate](https://training.oep.gov.bd/pdo-certificate) with your passport or NID number; it is the only real one <sup>[122](#o122)</sup>.
+   1. Apply on OEP, then download the enrollment card at [training.oep.gov.bd/pdo-enrollment-card](https://training.oep.gov.bd/pdo-enrollment-card) with your passport or NID number and the captcha <sup>[21](#o21), [122](#o122)</sup>.
+   2. Attend all 3 days and pay against a money receipt (Tk 200 at Feni Technical Training Centre, which says to pay no more) <sup>[1](#o1), [70](#o70)</sup>.
+   3. Download your certificate at [training.oep.gov.bd/pdo-certificate](https://training.oep.gov.bd/pdo-certificate) with your passport or NID number; it is the only real one <sup>[123](#o123)</sup>.
 
-2. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-2"></a>**Check the contract before clearance** (the agency must give you it and a BMET-attested Bangla translation: [Step 1: Find a real job](#step-1-find-a-real-job), "Before paying") <sup>[30](#o30)</sup>. Get it at least 2 days before you go and check <sup>[123](#o123)</sup>:
+2. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-2"></a>**Check the contract before clearance** (the agency must give you it and a BMET-attested Bangla translation: [Step 1: Find a real job](#step-1-find-a-real-job), "Before paying") <sup>[30](#o30)</sup>. Get it at least 2 days before you go and check <sup>[124](#o124)</sup>:
 
    - the job, employer and address, and workplace;
    - length;
@@ -1632,12 +1632,12 @@ Before you fly, make three checks; after you land, one more.
 
    **If there is no contract or translation, or it differs from your permission letter:** don't go to clearance. Then:
 
-   - complain to BMET and the Ministry as in [Step 5: Check the visa yourself](#step-5-check-the-visa-yourself) <sup>[1](#o1), [104](#o104)</sup>;
-   - call 16135 <sup>[80](#o80)</sup>.
+   - complain to BMET and the Ministry as in [Step 5: Check the visa yourself](#step-5-check-the-visa-yourself) <sup>[1](#o1), [105](#o105)</sup>;
+   - call 16135 <sup>[81](#o81)</sup>.
 
 3. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-3"></a>**BMET clearance (the smart card).** After the visa, the agency applies with, for Malaysia, the demand letter, power of attorney and skill certificates, for workers from BMET's database only; BMET's emigration branch clears within 3 working days <sup>[1](#o1), [30](#o30)</sup>. Your costs <sup>[10 (2022)](#o10)</sup>, paid only through the proper channel against a receipt <sup>[1](#o1)</sup>:
 
-   - Tk 5,500 to the Wage Earners' Welfare Board (the government's welfare board for migrant workers) <sup>[70](#o70)</sup>;
+   - Tk 5,500 to the Wage Earners' Welfare Board (the government's welfare board for migrant workers) <sup>[71](#o71)</sup>;
    - a one-time Tk 1,000 insurance premium (5 years' cover, Tk 10 lakh) <sup>[21](#o21)</sup>; the Welfare Board's director general said in May 2024 that it is paid in the name of zero-cost BOESL workers too, giving them the five years' cover and the Board's other help <sup>[N74 (2024)](#n74)</sup>;
    - a Tk 250 clearance fee <sup>[1](#o1)</sup>;
    - source tax of Tk 800 (unskilled) or Tk 1,200 (skilled) on a group visa <sup>[1](#o1)</sup>.
@@ -1654,7 +1654,7 @@ Before you fly, make three checks; after you land, one more.
    - a declaration on Tk 300 stamp paper;
    - the original pay order for the welfare fee and insurance.
 
-   **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check; airport welfare desks at Dhaka, Chattogram and Sylhet stop workers with no or a fake smart card <sup>[119](#o119), [1](#o1), [124 (2024)](#o124)</sup>.
+   **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check; airport welfare desks at Dhaka, Chattogram and Sylhet stop workers with no or a fake smart card <sup>[120](#o120), [1](#o1), [125 (2024)](#o125)</sup>.
 
 4. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-4"></a>**The ticket.** Under the current MoU and permission letters the employer pays your air fare both ways, and BMET clears you only once that is ensured; an agency representative must fly with you or meet you in Malaysia <sup>[29 (2024)](#o29), [40 (2022)](#o40), [30](#o30)</sup>. Whether zero-cost BOESL workers pay airfare is disputed (see [Status](#status)) <sup>[14](#o14), [8](#o8)</sup>. Prothom Alo reported in May 2024 that in normal times the cheapest Dhaka-Kuala Lumpur ticket cost Tk 24,000 to 25,000, against Tk 14,000 to 15,000 from Kolkata, and that the flight from Dhaka takes 3 hours 55 minutes <sup>[N106 (2024)](#n106)</sup>; for Biman's later migrant fare, see Going home on leave and coming back <sup>[N307](#n307)</sup>.
 
@@ -1667,17 +1667,17 @@ Before you fly, make three checks; after you land, one more.
 
    **Scam:** last-minute demands, such as Tk 50,000, for the ticket, which is the employer's cost <sup>[N308 (2024)](#n308), [29 (2024)](#o29)</sup>. **If asked for ticket money or the ticket is fake:** don't pay. Then:
 
-   - complain to BMET and the Ministry as in [Step 5: Check the visa yourself](#step-5-check-the-visa-yourself) with the ticket and agency details <sup>[1](#o1), [104](#o104)</sup>;
-   - call 16135 <sup>[80](#o80)</sup>.
+   - complain to BMET and the Ministry as in [Step 5: Check the visa yourself](#step-5-check-the-visa-yourself) with the ticket and agency details <sup>[1](#o1), [105](#o105)</sup>;
+   - call 16135 <sup>[81](#o81)</sup>.
 
 5. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-5"></a>**Before you fly,** carry:
 
-   - your passport, contract, visa, BMET clearance, medical report, ticket and receipts <sup>[123](#o123)</sup>;
-   - the Bangladesh High Commission's contacts: No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur; 03-2604 0946, 48 or 49; labour wing +60 3 2604 0934 <sup>[125](#o125), [111](#o111)</sup>.
+   - your passport, contract, visa, BMET clearance, medical report, ticket and receipts <sup>[124](#o124)</sup>;
+   - the Bangladesh High Commission's contacts: No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur; 03-2604 0946, 48 or 49; labour wing +60 3 2604 0934 <sup>[126](#o126), [112](#o112)</sup>.
 
-   Leave one set of copies at home and carry 3, and have a bank account in your name and one in a family member's <sup>[21](#o21)</sup>. Keep money and papers in your cabin bag and the checked bag within 20 kg <sup>[123](#o123)</sup>. Never carry a packet whose contents you don't know <sup>[21](#o21)</sup>.
+   Leave one set of copies at home and carry 3, and have a bank account in your name and one in a family member's <sup>[21](#o21)</sup>. Keep money and papers in your cabin bag and the checked bag within 20 kg <sup>[124](#o124)</sup>. Never carry a packet whose contents you don't know <sup>[21](#o21)</sup>.
 
-6. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-6"></a>**Register the free MDAC (Malaysia Digital Arrival Card)** within 3 days before arrival (the day you submit counts) at [imigresen-online.imi.gov.my/mdac/main](https://imigresen-online.imi.gov.my/mdac/main); workers on a VDR are not exempt, and fake MDAC sites charge for it <sup>[4](#o4), [126](#o126), [N313](#n313), [127 (2024)](#o127), [128](#o128), [129](#o129)</sup>. Fill it in, check it and show it as in [Tourist visa, Step 4: Fill in the Malaysia Digital Arrival Card (MDAC)](#step-4-fill-in-the-malaysia-digital-arrival-card-mdac).
+6. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-6"></a>**Register the free MDAC (Malaysia Digital Arrival Card)** within 3 days before arrival (the day you submit counts) at [imigresen-online.imi.gov.my/mdac/main](https://imigresen-online.imi.gov.my/mdac/main); workers on a VDR are not exempt, and fake MDAC sites charge for it <sup>[4](#o4), [127](#o127), [N313](#n313), [128 (2024)](#o128), [129](#o129), [130](#o130)</sup>. Fill it in, check it and show it as in [Tourist visa, Step 4: Fill in the Malaysia Digital Arrival Card (MDAC)](#step-4-fill-in-the-malaysia-digital-arrival-card-mdac).
 
 <a id="scams"></a>
 
@@ -1692,18 +1692,18 @@ The main scams, each covered where it happens:
 - overcharging and ghost jobs ([Step 1, item 4: Or go through a private agency](#step-1-find-a-real-job-item-4); [Step 1: Find a real job](#step-1-find-a-real-job), "Before paying") <sup>[N284 (2024)](#n284), [N11](#n11)</sup>;
 - A-to-B and free visas, resale on arrival, and passports held for ransom ([Step 1: Find a real job](#step-1-find-a-real-job), "The trap") <sup>[N293](#n293), [N297 (2024)](#n297)</sup>;
 - unauthorised medicals that take passports and money ([Step 2: Medical check in Bangladesh (Bio-Medical), once your VDR is approved](#step-2-medical-check-in-bangladesh-bio-medical-once-your-vdr-is-approved)) <sup>[12](#o12), [N207](#n207)</sup>;
-- fake "zero-cost" or BOESL places: BOESL has no agents and takes no cash ([Step 1, item 3: Apply for government (BOESL) jobs](#step-1-find-a-real-job-item-3)) <sup>[84](#o84)</sup>;
+- fake "zero-cost" or BOESL places: BOESL has no agents and takes no cash ([Step 1, item 3: Apply for government (BOESL) jobs](#step-1-find-a-real-job-item-3)) <sup>[85](#o85)</sup>;
 - fake tickets and last-minute ticket money ([Step 6, item 4: The ticket](#step-6-orientation-bmet-clearance-and-the-flight-item-4)) <sup>[N308 (2024)](#n308)</sup>.
 
-Complain in Bangladesh as under [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money", and in Malaysia to the labour wing by email <sup>[130](#o130)</sup>. Other scams:
+Complain in Bangladesh as under [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money", and in Malaysia to the labour wing by email <sup>[131](#o131)</sup>. Other scams:
 
 - **Social media posts on Malaysia-approved agencies** have been false <sup>[54](#o54)</sup>; check the FWCMS list instead ([Step 1, item 4: Or go through a private agency](#step-1-find-a-real-job-item-4)) <sup>[26](#o26)</sup>.
 - **The fee video.** Agencies make workers record a video at their Dhaka office saying they paid only the official fee when they paid far more <sup>[N206](#n206)</sup>; keep your own proof of every payment <sup>[N295](#n295)</sup>.
-- **Fake passes and permit "agents".** Rings sell fake e-PLKS (electronic work pass) copies for about RM150 and fake police reports for about RM70 <sup>[N277](#n277)</sup>; a Bangladeshi-run ring in Kulim, Kedah, sold fake work permits and fake UNHCR cards for RM80 to 250 <sup>[N314](#n314)</sup>. Only your employer deals with your pass; anyone else offering is breaking the law <sup>[90 (2021)](#o90), [9](#o9)</sup>. Check it yourself ([Step 5: Check the visa yourself](#step-5-check-the-visa-yourself)) <sup>[120](#o120)</sup>.
+- **Fake passes and permit "agents".** Rings sell fake e-PLKS (electronic work pass) copies for about RM150 and fake police reports for about RM70 <sup>[N277](#n277)</sup>; a Bangladeshi-run ring in Kulim, Kedah, sold fake work permits and fake UNHCR cards for RM80 to 250 <sup>[N314](#n314)</sup>. Only your employer deals with your pass; anyone else offering is breaking the law <sup>[91 (2021)](#o91), [9](#o9)</sup>. Check it yourself ([Step 5: Check the visa yourself](#step-5-check-the-visa-yourself)) <sup>[121](#o121)</sup>.
 - **Sabah jobs.** There is no agreement for recruiting Bangladeshis to Sabah; rings have taken passports and cash for Sabah jobs <sup>[N77](#n77)</sup>.
 - **Trafficking rings inside Malaysia.** Malaysia's Immigration Department said that in a coordinated operation at three places in Cheras, Kuala Lumpur, on the night of 11 December 2024 it rescued 11 Bangladeshis aged 30 to 38 from a trafficking ring believed to be led by three Bangladeshis, and arrested three main suspects aged 35 to 38 and a 32-year-old Bangladeshi woman with one of them <sup>[N315 (2024)](#n315)</sup>. It said it seized 17 Bangladeshi passports, 20 mobile phones, RM800 and USD 800 in cash and two cars, that the victims had been trafficked and exploited by the syndicate for financial gain, and that the rescued were in its care while the investigation continued; its Director General, Datuk Zakaria Shaban, confirmed the rescue of the 11 <sup>[N315 (2024)](#n315)</sup>.
 - **"Free" Malaysia offers that end at the sea.** In November 2026 a young man from Feni was added to a WhatsApp group offering to take him to Malaysia free of cost, paying only after arrival, and ended up held by traffickers in the Teknaf hills awaiting a boat, he told Prothom Alo <sup>[N316](#n316)</sup>.
-- **No job on arrival.** Employers sign a High Commission commitment to put workers to work at once; if broken, email the labour wing ([After you arrive, item 1: Wait for your employer at the airport](#after-you-arrive-item-1)) <sup>[25 (2023)](#o25), [130](#o130)</sup>.
+- **No job on arrival.** Employers sign a High Commission commitment to put workers to work at once; if broken, email the labour wing ([After you arrive, item 1: Wait for your employer at the airport](#after-you-arrive-item-1)) <sup>[25 (2023)](#o25), [131](#o131)</sup>.
 
 <a id="tried-by-workers"></a>
 
@@ -1715,35 +1715,35 @@ Forged visas, passes and passports carry jail and caning (see [What can get you 
 
 ### 3.9 After you arrive
 
-1. <a id="after-you-arrive-item-1"></a>**Wait for your employer at the airport.** Enter only through official entry points with your VDR and visa; the employer must collect you within 6 hours, take you to the hostel and pay your transport to the workplace <sup>[5](#o5), [131 (2024)](#o131), [37 (2022)](#o37)</sup>. **If no one comes or there is no job:**
+1. <a id="after-you-arrive-item-1"></a>**Wait for your employer at the airport.** Enter only through official entry points with your VDR and visa; the employer must collect you within 6 hours, take you to the hostel and pay your transport to the workplace <sup>[5](#o5), [132 (2024)](#o132), [37 (2022)](#o37)</sup>. **If no one comes or there is no job:**
 
    1. Call the agency representative who must meet the flight <sup>[30](#o30)</sup>.
-   2. Then the High Commission's labour wing (+603 2604 0934, ministermalaysia@probashi.gov.bd, or +601 2290 3252, counselorkl@probashi.gov.bd) <sup>[111](#o111)</sup>.
+   2. Then the High Commission's labour wing (+603 2604 0934, ministermalaysia@probashi.gov.bd, or +601 2290 3252, counselorkl@probashi.gov.bd) <sup>[112](#o112)</sup>.
 
-   Also call 16135 (+880 9610102030 from abroad) <sup>[80](#o80)</sup>.
+   Also call 16135 (+880 9610102030 from abroad) <sup>[81](#o81)</sup>.
 
    **If there is no job.** Don't take other work, which ends the pass (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[39 (2006)](#o39)</sup>; file at the Labour Office ([If you aren't paid](#if-you-arent-paid), route 3) and get free help (see Free help in Malaysia). In one case of 161 Bangladeshis left without work or pay for seven months, the Labour Department told the employer to pay wages owed since arrival and either send the workers home or help them find new employers <sup>[N143 (2024)](#n143)</sup>. In December 2023, 171 Bangladeshis were arrested in Kota Tinggi, Johor, when they went to the police to report their agent <sup>[N140 (2023)](#n140)</sup>.
 
    > **Need to know**
    > - Can a worker whose pass was never issued report to the police without being arrested?
 
-2. <a id="after-you-arrive-item-2"></a>**FOMEMA medical within 30 days.** FOMEMA appoints the clinics for foreign workers' medical checks <sup>[9](#o9)</sup>. The employer must take you to a FOMEMA clinic within 30 days of arrival and pay the fee (RM207 for men, RM217 for women (which includes a pregnancy test), plus 8% sales and service tax) <sup>[5](#o5), [37 (2022)](#o37), [132](#o132)</sup>. It includes a chest X-ray, blood tests and a urine drug test for opiates, methamphetamine and cannabis; results usually come within 7 working days <sup>[133](#o133), [134](#o134)</sup>. Check yours on IMI's [FOMEMA Application Status](https://eservices.imi.gov.my/myimms/FomemaStatus?lang=en) with your passport number and BANGLADESH <sup>[135](#o135)</sup>; the employer checks it on the FOMEMA portal, and neither of you sees the report itself <sup>[136](#o136), [N227](#n227)</sup>.
+2. <a id="after-you-arrive-item-2"></a>**FOMEMA medical within 30 days.** FOMEMA appoints the clinics for foreign workers' medical checks <sup>[9](#o9)</sup>. The employer must take you to a FOMEMA clinic within 30 days of arrival and pay the fee (RM207 for men, RM217 for women (which includes a pregnancy test), plus 8% sales and service tax) <sup>[5](#o5), [37 (2022)](#o37), [133](#o133)</sup>. It includes a chest X-ray, blood tests and a urine drug test for opiates, methamphetamine and cannabis; results usually come within 7 working days <sup>[134](#o134), [135](#o135)</sup>. Check yours on IMI's [FOMEMA Application Status](https://eservices.imi.gov.my/myimms/FomemaStatus?lang=en) with your passport number and BANGLADESH <sup>[136](#o136)</sup>; the employer checks it on the FOMEMA portal, and neither of you sees the report itself <sup>[137](#o137), [N227](#n227)</sup>.
 
    **If the employer hasn't taken you within 30 days:** without a FOMEMA fit result there is no work pass (PLKS) <sup>[5](#o5)</sup>. Then:
 
-   - complain to the Labour Department (WFW app or 03-8000 8000) <sup>[109](#o109), [110](#o110), [101 (2017)](#o101)</sup>;
-   - tell the labour wing ([After you arrive, item 1: Wait for your employer at the airport](#after-you-arrive-item-1)) <sup>[111](#o111)</sup>;
-   - call 16135 <sup>[80](#o80)</sup>.
+   - complain to the Labour Department (WFW app or 03-8000 8000) <sup>[110](#o110), [111](#o111), [102 (2017)](#o102)</sup>;
+   - tell the labour wing ([After you arrive, item 1: Wait for your employer at the airport](#after-you-arrive-item-1)) <sup>[112](#o112)</sup>;
+   - call 16135 <sup>[81](#o81)</sup>.
 
-   **If you are found unfit:** no PLKS. You are sent home with a Check-Out Memo (the employer's application for a foreign worker to leave), and the employer pays the fare <sup>[5](#o5), [9](#o9), [29 (2024)](#o29)</sup>. Only the employer or agency can appeal, for a fee, on portal.fomema.my within 2 weeks; the case closes if extra test results don't arrive within 4 weeks <sup>[137](#o137)</sup>. Confirmed tuberculosis, malaria, pregnancy, syphilis, HIV and hepatitis B can't be appealed <sup>[137](#o137)</sup>. Ask the employer in writing to appeal, and tell the labour wing <sup>[111](#o111)</sup>. Using a false passport to sit FOMEMA again carries 2 to 10 years' jail (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[55](#o55)</sup>.
+   **If you are found unfit:** no PLKS. You are sent home with a Check-Out Memo (the employer's application for a foreign worker to leave), and the employer pays the fare <sup>[5](#o5), [9](#o9), [29 (2024)](#o29)</sup>. Only the employer or agency can appeal, for a fee, on portal.fomema.my within 2 weeks; the case closes if extra test results don't arrive within 4 weeks <sup>[138](#o138)</sup>. Confirmed tuberculosis, malaria, pregnancy, syphilis, HIV and hepatitis B can't be appealed <sup>[138](#o138)</sup>. Ask the employer in writing to appeal, and tell the labour wing <sup>[112](#o112)</sup>. Using a false passport to sit FOMEMA again carries 2 to 10 years' jail (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[55](#o55)</sup>.
 
-3. <a id="after-you-arrive-item-3"></a>**PLKS sticker and i-Kad.** The sticker is printed once IMI approves your PLKS and the employer pays (CETAK on MyIMMs) <sup>[89](#o89)</sup>. Every PLKS holder gets an i-Kad (foreign worker identity card), free and without applying; the employer collects it from Immigration 7 days after IMI's email <sup>[86](#o86)</sup>. Carry it always and show it when asked <sup>[86](#o86)</sup>. If you don't get it, complain to the Labour Department (WFW app or 03-8000 8000), then the labour wing <sup>[109](#o109), [110](#o110), [101 (2017)](#o101), [111](#o111)</sup>.
+3. <a id="after-you-arrive-item-3"></a>**PLKS sticker and i-Kad.** The sticker is printed once IMI approves your PLKS and the employer pays (CETAK on MyIMMs) <sup>[90](#o90)</sup>. Every PLKS holder gets an i-Kad (foreign worker identity card), free and without applying; the employer collects it from Immigration 7 days after IMI's email <sup>[87](#o87)</sup>. Carry it always and show it when asked <sup>[87](#o87)</sup>. If you don't get it, complain to the Labour Department (WFW app or 03-8000 8000), then the labour wing <sup>[110](#o110), [111](#o111), [102 (2017)](#o102), [112](#o112)</sup>.
 
-4. <a id="after-you-arrive-item-4"></a>**Keep your own passport.** Your employer may not keep your passport; hand it over only for the medical, PLKS, i-Kad and renewal, and get it back <sup>[40 (2022)](#o40), [37 (2022)](#o37)</sup>. Holding someone else's passport without lawful authority carries a fine up to RM10,000, up to 5 years' jail or both <sup>[44 (1997)](#o44), [138](#o138)</sup>. **If your employer keeps it:**
+4. <a id="after-you-arrive-item-4"></a>**Keep your own passport.** Your employer may not keep your passport; hand it over only for the medical, PLKS, i-Kad and renewal, and get it back <sup>[40 (2022)](#o40), [37 (2022)](#o37)</sup>. Holding someone else's passport without lawful authority carries a fine up to RM10,000, up to 5 years' jail or both <sup>[44 (1997)](#o44), [139](#o139)</sup>. **If your employer keeps it:**
 
    1. Ask for it back in writing and keep a copy <sup>[40 (2022)](#o40)</sup>.
-   2. Complain to the Labour Department (WFW app, 03-8000 8000 or jtksm@mohr.gov.my) <sup>[109](#o109), [110](#o110), [101 (2017)](#o101)</sup>.
-   3. Tell the labour wing <sup>[111](#o111)</sup>.
+   2. Complain to the Labour Department (WFW app, 03-8000 8000 or jtksm@mohr.gov.my) <sup>[110](#o110), [111](#o111), [102 (2017)](#o102)</sup>.
+   3. Tell the labour wing <sup>[112](#o112)</sup>.
 
    For unpaid wages, see [If you aren't paid](#if-you-arent-paid).
 
@@ -1751,17 +1751,17 @@ Forged visas, passes and passports carry jail and caning (see [What can get you 
    > - Does a report to the Malaysian police or IMI get a passport back?
    > - Where does a worker make that report?
 
-5. <a id="after-you-arrive-item-5"></a>**Wages into your own bank account** (the rules: Your rights at work, Pay) <sup>[40 (2022)](#o40)</sup>. The employer is expected to open it <sup>[131 (2024)](#o131)</sup>. At Maybank, for example, open it at a branch (the app needs a Malaysian identity card) with your passport and at least RM250, and perhaps your work permit, visa and an employer's letter <sup>[139](#o139)</sup>.
+5. <a id="after-you-arrive-item-5"></a>**Wages into your own bank account** (the rules: Your rights at work, Pay) <sup>[40 (2022)](#o40)</sup>. The employer is expected to open it <sup>[132 (2024)](#o132)</sup>. At Maybank, for example, open it at a branch (the app needs a Malaysian identity card) with your passport and at least RM250, and perhaps your work permit, visa and an employer's letter <sup>[140](#o140)</sup>.
 
-6. <a id="after-you-arrive-item-6"></a>**SIM card.** Register every prepaid SIM yourself, in person, at an operator's service centre or authorised dealer with your original passport and work-permit document <sup>[140](#o140)</sup>. The limit is 2 prepaid SIMs per operator; activation is confirmed within 12 hours <sup>[140](#o140)</sup>. Don't use a SIM that was active before you registered it <sup>[140](#o140)</sup>. Don't give documents or codes to anyone offering to "help"; each operator checks free which numbers are in your name <sup>[140](#o140)</sup>.
+6. <a id="after-you-arrive-item-6"></a>**SIM card.** Register every prepaid SIM yourself, in person, at an operator's service centre or authorised dealer with your original passport and work-permit document <sup>[141](#o141)</sup>. The limit is 2 prepaid SIMs per operator; activation is confirmed within 12 hours <sup>[141](#o141)</sup>. Don't use a SIM that was active before you registered it <sup>[141](#o141)</sup>. Don't give documents or codes to anyone offering to "help"; each operator checks free which numbers are in your name <sup>[141](#o141)</sup>.
 
-7. <a id="after-you-arrive-item-7"></a>**Social security, insurance and the retirement fund.** The employer must register you with PERKESO (SOCSO, Malaysia's social security organisation) for the Employment Injury Scheme (accidents, work diseases, death at work; employer pays 1.25% of wages) and the Invalidity Scheme (critical illness or death in Malaysia before 60 from any cause; employer 0.5%, you 0.5%) <sup>[36](#o36)</sup>. You get a 12-digit social security number; SOCSO: 1-300-22-8000 <sup>[141 (2019)](#o141), [142 (2022)](#o142)</sup>. Not registering or paying is an offence for the employer <sup>[36](#o36)</sup>.
+7. <a id="after-you-arrive-item-7"></a>**Social security, insurance and the retirement fund.** The employer must register you with PERKESO (SOCSO, Malaysia's social security organisation) for the Employment Injury Scheme (accidents, work diseases, death at work; employer pays 1.25% of wages) and the Invalidity Scheme (critical illness or death in Malaysia before 60 from any cause; employer 0.5%, you 0.5%) <sup>[36](#o36)</sup>. You get a 12-digit social security number; SOCSO: 1-300-22-8000 <sup>[142 (2019)](#o142), [143 (2022)](#o143)</sup>. Not registering or paying is an offence for the employer <sup>[36](#o36)</sup>.
 
-   SPIKPA, the compulsory hospital and surgery insurance, covers admission and surgery at non-corporatised government hospitals and costs RM120 a year; the employer buys it with the PLKS application and may deduct it from wages with Labour Department permission, and cover starts once you are registered and it is paid <sup>[143](#o143), [N319](#n319), [144](#o144)</sup>. At a government hospital show your valid passport; you pay no deposit and only the part of a bill above the cover limit <sup>[144](#o144)</sup>. An unpaid government hospital bill blocks your PLKS renewal <sup>[144](#o144)</sup>.
+   SPIKPA, the compulsory hospital and surgery insurance, covers admission and surgery at non-corporatised government hospitals and costs RM120 a year; the employer buys it with the PLKS application and may deduct it from wages with Labour Department permission, and cover starts once you are registered and it is paid <sup>[144](#o144), [N319](#n319), [145](#o145)</sup>. At a government hospital show your valid passport; you pay no deposit and only the part of a bill above the cover limit <sup>[145](#o145)</sup>. An unpaid government hospital bill blocks your PLKS renewal <sup>[145](#o145)</sup>.
 
-   EPF (Employees Provident Fund, the retirement fund; 2% from you and 2% from the employer, Your rights at work) registers you automatically; visit any EPF office, no appointment, to update your details and give your thumbprint <sup>[35](#o35)</sup>. When you leave for good, withdraw your savings before you fly ([Leaving at the end of the job, item 4: Withdraw your EPF before you fly](#leaving-at-the-end-of-the-job-item-4)) <sup>[145](#o145)</sup>.
+   EPF (Employees Provident Fund, the retirement fund; 2% from you and 2% from the employer, Your rights at work) registers you automatically; visit any EPF office, no appointment, to update your details and give your thumbprint <sup>[35](#o35)</sup>. When you leave for good, withdraw your savings before you fly ([Leaving at the end of the job, item 4: Withdraw your EPF before you fly](#leaving-at-the-end-of-the-job-item-4)) <sup>[146](#o146)</sup>.
 
-8. <a id="after-you-arrive-item-8"></a>**If you came without BMET clearance,** join the Wage Earners' Welfare Board for its insurance and help: apply at [portal.wewb.gov.bd](https://portal.wewb.gov.bd/) with your passport and work permit; the labour wing processes it, for the ringgit equivalent of Tk 6,500, life insurance included <sup>[119](#o119)</sup>. Workers with BMET clearance are already covered (check at portal.wewb.gov.bd/bmet-wewbm-check) <sup>[119](#o119)</sup>.
+8. <a id="after-you-arrive-item-8"></a>**If you came without BMET clearance,** join the Wage Earners' Welfare Board for its insurance and help: apply at [portal.wewb.gov.bd](https://portal.wewb.gov.bd/) with your passport and work permit; the labour wing processes it, for the ringgit equivalent of Tk 6,500, life insurance included <sup>[120](#o120)</sup>. Workers with BMET clearance are already covered (check at portal.wewb.gov.bd/bmet-wewbm-check) <sup>[120](#o120)</sup>.
 
 <a id="your-rights-at-work"></a>
 
@@ -1781,14 +1781,14 @@ You are entitled to your own copy of the contract from the employer named on you
 
 **Pay**
 
-At least RM1,700 a month or RM8.72 an hour (by the day: RM65.38 on a 6-day week, RM78.46 on 5 days, RM98.08 on 4), the same as a local worker for the same job <sup>[11 (2024)](#o11), [40 (2022)](#o40), [37 (2022)](#o37)</sup>. The minimum applies to every employer, including for piece, task, trip or commission pay <sup>[11 (2024)](#o11)</sup>. Wages are paid monthly by the 7th of the next month into your own bank account ([After you arrive, item 5: Wages into your own bank account](#after-you-arrive-item-5)); overtime, rest-day and holiday pay by the end of the next wage period <sup>[40 (2022)](#o40), [34 (2023)](#o34)</sup>. The employer may not dictate where, how or with whom you spend it <sup>[34 (2023)](#o34)</sup>. It is to rise to RM2,000 a month from June 2027, with micro, small and medium businesses selling under RM50 million a year exempt <sup>[146](#o146)</sup>.
+At least RM1,700 a month or RM8.72 an hour (by the day: RM65.38 on a 6-day week, RM78.46 on 5 days, RM98.08 on 4), the same as a local worker for the same job <sup>[11 (2024)](#o11), [40 (2022)](#o40), [37 (2022)](#o37)</sup>. The minimum applies to every employer, including for piece, task, trip or commission pay <sup>[11 (2024)](#o11)</sup>. Wages are paid monthly by the 7th of the next month into your own bank account ([After you arrive, item 5: Wages into your own bank account](#after-you-arrive-item-5)); overtime, rest-day and holiday pay by the end of the next wage period <sup>[40 (2022)](#o40), [34 (2023)](#o34)</sup>. The employer may not dictate where, how or with whom you spend it <sup>[34 (2023)](#o34)</sup>. It is to rise to RM2,000 a month from June 2027, with micro, small and medium businesses selling under RM50 million a year exempt <sup>[147](#o147)</sup>.
 
 > **Need to know**
 > - Has the Minimum Wages Order setting RM2,000 been made?
 
 **Deductions**
 
-Only what the Employment Act allows <sup>[147](#o147), [34 (2023)](#o34)</sup>. Rent, food or payments to anyone else need your written request and Labour Department approval, given for rent and food only if they benefit you <sup>[34 (2023)](#o34)</sup>. All deductions together may not exceed half a month's wages <sup>[34 (2023)](#o34), [40 (2022)](#o40)</sup>. In Sarawak nothing may be deducted for recruitment or repatriation, and foreign workers get local workers' rate <sup>[43](#o43)</sup>.
+Only what the Employment Act allows <sup>[148](#o148), [34 (2023)](#o34)</sup>. Rent, food or payments to anyone else need your written request and Labour Department approval, given for rent and food only if they benefit you <sup>[34 (2023)](#o34)</sup>. All deductions together may not exceed half a month's wages <sup>[34 (2023)](#o34), [40 (2022)](#o40)</sup>. In Sarawak nothing may be deducted for recruitment or repatriation, and foreign workers get local workers' rate <sup>[43](#o43)</sup>.
 
 <a id="hours-rest-and-leave"></a>
 
@@ -1796,7 +1796,7 @@ Only what the Employment Act allows <sup>[147](#o147), [34 (2023)](#o34)</sup>. 
 
 **Hours and overtime**
 
-At most 8 hours a day and 45 a week, no more than 5 hours in a row without a 30-minute break, and never over 12 hours a day except in emergencies <sup>[34 (2023)](#o34), [148 (2022)](#o148)</sup>. Overtime is only at the employer's request with your agreement, paid at least 1.5 times the hourly rate (for monthly pay: the monthly wage divided by 26, then by your normal daily hours) <sup>[40 (2022)](#o40), [34 (2023)](#o34)</sup>.
+At most 8 hours a day and 45 a week, no more than 5 hours in a row without a 30-minute break, and never over 12 hours a day except in emergencies <sup>[34 (2023)](#o34), [149 (2022)](#o149)</sup>. Overtime is only at the employer's request with your agreement, paid at least 1.5 times the hourly rate (for monthly pay: the monthly wage divided by 26, then by your normal daily hours) <sup>[40 (2022)](#o40), [34 (2023)](#o34)</sup>.
 
 **Rest days and holidays**
 
@@ -1808,7 +1808,7 @@ Migrants told Prothom Alo in June 2024 that a large share of workers in Malaysia
 
 **Leave**
 
-Paid annual leave is 8, 12 or 16 days a year (under 2, 2 to 5, over 5 years' service) <sup>[147](#o147)</sup>; paid sick leave 14, 18 or 22 days on the same bands, plus up to 60 days if a doctor certifies hospital care <sup>[34 (2023)](#o34), [149 (2024)](#o149)</sup>; it needs a doctor's certificate and notice to the employer within 48 hours, or it counts as absence <sup>[34 (2023)](#o34)</sup>. Maternity leave is 98 days <sup>[147](#o147)</sup>. A married man gets 7 days' paid paternity leave per birth, up to 5 births, after 12 months' service, if he tells the employer at least 30 days before the expected birth <sup>[148 (2022)](#o148)</sup>.
+Paid annual leave is 8, 12 or 16 days a year (under 2, 2 to 5, over 5 years' service) <sup>[148](#o148)</sup>; paid sick leave 14, 18 or 22 days on the same bands, plus up to 60 days if a doctor certifies hospital care <sup>[34 (2023)](#o34), [150 (2024)](#o150)</sup>; it needs a doctor's certificate and notice to the employer within 48 hours, or it counts as absence <sup>[34 (2023)](#o34)</sup>. Maternity leave is 98 days <sup>[148](#o148)</sup>. A married man gets 7 days' paid paternity leave per birth, up to 5 births, after 12 months' service, if he tells the employer at least 30 days before the expected birth <sup>[149 (2022)](#o149)</sup>.
 
 <a id="housing-food-and-health-care"></a>
 
@@ -1816,27 +1816,27 @@ Paid annual leave is 8, 12 or 16 days a year (under 2, 2 to 5, over 5 years' ser
 
 **Housing**
 
-The employer must give you reasonable housing with basic amenities, at the standard of Act 446 (the Employees' Minimum Standards of Housing, Accommodations and Amenities Act 1990) <sup>[40 (2022)](#o40), [37 (2022)](#o37)</sup>. It needs a Labour Department Certificate for Accommodation, and men and women live separately <sup>[150 (2021)](#o150)</sup>. Each worker gets his own bed with a 4-inch mattress, pillow, blanket and lockable cupboard <sup>[N214 (2020)](#n214)</sup>, at least 3.6 square metres in a bedroom (3 in a dormitory), and no more than 6 share a bathroom and toilet (15 in a dormitory) <sup>[N214 (2020)](#n214)</sup>. On estates and other workplaces outside city, municipal and Federal Territory areas, employer housing must have free piped water and electricity, and no rent may be charged <sup>[150 (2021)](#o150)</sup>. Elsewhere rent can be taken from wages only within limits set by regulations, at most RM100 a month per worker <sup>[150 (2021)](#o150), [N214 (2020)](#n214)</sup>. Many employers still use hostels that break Act 446, and some leave workers to buy their own beds and kitchen equipment <sup>[N320](#n320)</sup>; the Labour Department can inspect at any time without notice <sup>[150 (2021)](#o150)</sup>. If the job ends with under 4 weeks' notice, you may stay up to 4 weeks <sup>[150 (2021)](#o150)</sup>.
+The employer must give you reasonable housing with basic amenities, at the standard of Act 446 (the Employees' Minimum Standards of Housing, Accommodations and Amenities Act 1990) <sup>[40 (2022)](#o40), [37 (2022)](#o37)</sup>. It needs a Labour Department Certificate for Accommodation, and men and women live separately <sup>[151 (2021)](#o151)</sup>. Each worker gets his own bed with a 4-inch mattress, pillow, blanket and lockable cupboard <sup>[N214 (2020)](#n214)</sup>, at least 3.6 square metres in a bedroom (3 in a dormitory), and no more than 6 share a bathroom and toilet (15 in a dormitory) <sup>[N214 (2020)](#n214)</sup>. On estates and other workplaces outside city, municipal and Federal Territory areas, employer housing must have free piped water and electricity, and no rent may be charged <sup>[151 (2021)](#o151)</sup>. Elsewhere rent can be taken from wages only within limits set by regulations, at most RM100 a month per worker <sup>[151 (2021)](#o151), [N214 (2020)](#n214)</sup>. Many employers still use hostels that break Act 446, and some leave workers to buy their own beds and kitchen equipment <sup>[N320](#n320)</sup>; the Labour Department can inspect at any time without notice <sup>[151 (2021)](#o151)</sup>. If the job ends with under 4 weeks' notice, you may stay up to 4 weeks <sup>[151 (2021)](#o151)</sup>.
 
 > **Need to know**
 > - Has the RM100 monthly rent limit changed since 2020?
 
 **Food**
 
-Food is usually at your own cost. Bangladesh Ministry permission letters for Malaysia jobs list food as paid by the worker, while housing and medical care are free <sup>[95 (2024)](#o95), [31 (2024)](#o31), [29 (2024)](#o29), [98 (2023)](#o98)</sup>. If the employer does provide food or meals, their cost can be taken from wages only at your written request and with Labour Department approval ([Pay and deductions](#pay-and-deductions)) <sup>[34 (2023)](#o34)</sup>.
+Food is usually at your own cost. Bangladesh Ministry permission letters for Malaysia jobs list food as paid by the worker, while housing and medical care are free <sup>[96 (2024)](#o96), [31 (2024)](#o31), [29 (2024)](#o29), [99 (2023)](#o99)</sup>. If the employer does provide food or meals, their cost can be taken from wages only at your written request and with Labour Department approval ([Pay and deductions](#pay-and-deductions)) <sup>[34 (2023)](#o34)</sup>.
 
 > **Need to know**
 > - Does any Malaysian law or the Bangladesh-Malaysia agreement require the employer to provide food or a food allowance?
 
 **Health care**
 
-The employer must make sure workers get medical help, and the person in charge of employer housing must take a worker who reports illness to a clinic or hospital <sup>[150 (2021)](#o150)</sup>. A medical examination for sick leave is at the employer's expense <sup>[34 (2023)](#o34)</sup>. Ministry permission letters list medical care as free <sup>[95 (2024)](#o95), [98 (2023)](#o98)</sup>. Hospital insurance and what you pay at a government hospital are in [After you arrive, item 7: Social security, insurance and the retirement fund](#after-you-arrive-item-7) <sup>[143](#o143), [144](#o144)</sup>.
+The employer must make sure workers get medical help, and the person in charge of employer housing must take a worker who reports illness to a clinic or hospital <sup>[151 (2021)](#o151)</sup>. A medical examination for sick leave is at the employer's expense <sup>[34 (2023)](#o34)</sup>. Ministry permission letters list medical care as free <sup>[96 (2024)](#o96), [99 (2023)](#o99)</sup>. Hospital insurance and what you pay at a government hospital are in [After you arrive, item 7: Social security, insurance and the retirement fund](#after-you-arrive-item-7) <sup>[144](#o144), [145](#o145)</sup>.
 
 <a id="your-passport"></a>
 
 #### 3.10.5 Your passport
 
-The employer may not keep it ([After you arrive, item 4: Keep your own passport](#after-you-arrive-item-4)) <sup>[40 (2022)](#o40), [44 (1997)](#o44)</sup>; if it is kept, you can also complain to SUHAKAM (the Human Rights Commission of Malaysia; see Free help in Malaysia) <sup>[151](#o151)</sup>.
+The employer may not keep it ([After you arrive, item 4: Keep your own passport](#after-you-arrive-item-4)) <sup>[40 (2022)](#o40), [44 (1997)](#o44)</sup>; if it is kept, you can also complain to SUHAKAM (the Human Rights Commission of Malaysia; see Free help in Malaysia) <sup>[152](#o152)</sup>.
 
 <a id="end-of-service-pay"></a>
 
@@ -1844,7 +1844,7 @@ The employer may not keep it ([After you arrive, item 4: Keep your own passport]
 
 **Termination benefits.** After 12 months, if the employer ends the job (except for misconduct), you get at least 10 days' wages per year of service under 2 years, 15 days for 2 to 5 years, 20 days for 5 or more, pro rata; notice and dismissal rules are in If you resign or are dismissed <sup>[N321](#n321), [34 (2023)](#o34)</sup>.
 
-**EPF savings.** EPF is the retirement fund ([After you arrive, item 7: Social security, insurance and the retirement fund](#after-you-arrive-item-7)). You withdraw all of it when you leave for good ([Leaving at the end of the job](#leaving-at-the-end-of-the-job)); it builds up because the employer pays 2% of your wage and deducts 2% from you, by the 15th of the next month <sup>[35](#o35), [145](#o145)</sup>.
+**EPF savings.** EPF is the retirement fund ([After you arrive, item 7: Social security, insurance and the retirement fund](#after-you-arrive-item-7)). You withdraw all of it when you leave for good ([Leaving at the end of the job](#leaving-at-the-end-of-the-job)); it builds up because the employer pays 2% of your wage and deducts 2% from you, by the 15th of the next month <sup>[35](#o35), [146](#o146)</sup>.
 
 **PERKESO pensions.** PERKESO (social security, [After you arrive, item 7: Social security, insurance and the retirement fund](#after-you-arrive-item-7)) also pays invalidity and survivors' pensions (see [If a worker dies, is injured or loses the job](#if-a-worker-dies-is-injured-or-loses-the-job)) <sup>[36](#o36)</sup>.
 
@@ -1852,21 +1852,21 @@ The employer may not keep it ([After you arrive, item 4: Keep your own passport]
 
 #### 3.10.7 Probash pension (Bangladesh)
 
-Bangladesh's Probash pension, part of the Universal Pension Scheme, is open to Bangladeshis aged 18 to 50 working abroad <sup>[152](#o152)</sup>.
+Bangladesh's Probash pension, part of the Universal Pension Scheme, is open to Bangladeshis aged 18 to 50 working abroad <sup>[153](#o153)</sup>.
 
-You'll need <sup>[152](#o152)</sup>:
+You'll need <sup>[153](#o153)</sup>:
 
 - a bank account;
 - a mobile number;
 - an email address;
 - a foreign-currency card.
 
-You can name a nominee, who gets the money if you die <sup>[152](#o152)</sup>.
+You can name a nominee, who gets the money if you die <sup>[153](#o153)</sup>.
 
-1. Register yourself, in your own name, at [upension.gov.bd](https://www.upension.gov.bd/) under Probash, with no third person; your ID, rate and payment dates come by SMS and email, and any Sonali Bank branch is the front office <sup>[152](#o152)</sup>.
-2. Pay Tk 1,000, 2,000, 5,000, 7,500 or 10,000 a month, 3, 9 or 12 months at a time, by card to Sonali Bank; 2.5% is added from abroad <sup>[153](#o153), [152](#o152)</sup>.
+1. Register yourself, in your own name, at [upension.gov.bd](https://www.upension.gov.bd/) under Probash, with no third person; your ID, rate and payment dates come by SMS and email, and any Sonali Bank branch is the front office <sup>[153](#o153)</sup>.
+2. Pay Tk 1,000, 2,000, 5,000, 7,500 or 10,000 a month, 3, 9 or 12 months at a time, by card to Sonali Bank; 2.5% is added from abroad <sup>[154](#o154), [153](#o153)</sup>.
 
-What you get back: after 10 years of unbroken payments, a monthly pension into your bank from age 60 without applying (Tk 1,000 a month for 20 years gives about Tk 4,927 a month); if you die, all you paid plus profit goes to your nominee <sup>[152](#o152), [153](#o153)</sup>. On returning home you can switch to the Progoti or Surokkha scheme <sup>[152](#o152)</sup>.
+What you get back: after 10 years of unbroken payments, a monthly pension into your bank from age 60 without applying (Tk 1,000 a month for 20 years gives about Tk 4,927 a month); if you die, all you paid plus profit goes to your nominee <sup>[153](#o153), [154](#o154)</sup>. On returning home you can switch to the Progoti or Surokkha scheme <sup>[153](#o153)</sup>.
 
 > **Need to know**
 > - What details does the Probash pension registration form ask for?
@@ -1884,7 +1884,7 @@ What you get back: after 10 years of unbroken payments, a monthly pension into y
 
 **12 months at a time, up to 10 years**
 
-The PLKS lasts 12 months <sup>[5](#o5)</sup>. Only the employer renews it, from 3 months before expiry, and pays any late penalty <sup>[9](#o9), [40 (2022)](#o40)</sup>. Renewal needs a passport valid over 12 months, a FOMEMA medical every year, and SPIKPA hospital insurance (except in plantations) <sup>[5](#o5), [134](#o134), [24](#o24)</sup>. A new 48-page, 5-year e-passport from the High Commission in Kuala Lumpur costs a worker RM172 (RM140 fee plus a RM32 ESKL charge for the appointment, enrolment and delivery) <sup>[154](#o154)</sup>; Bangladesh missions charge workers USD 50 for 10 years (express USD 45 for 5 years, USD 75 for 10) <sup>[67](#o67)</sup>. A renewal filed after expiry counts as overstay <sup>[5](#o5)</sup>. The limit is 10 years in total, or 3 for workers registered under the 6P legalisation programme <sup>[5](#o5), [24](#o24), [37 (2022)](#o37)</sup>.
+The PLKS lasts 12 months <sup>[5](#o5)</sup>. Only the employer renews it, from 3 months before expiry, and pays any late penalty <sup>[9](#o9), [40 (2022)](#o40)</sup>. Renewal needs a passport valid over 12 months, a FOMEMA medical every year, and SPIKPA hospital insurance (except in plantations) <sup>[5](#o5), [135](#o135), [24](#o24)</sup>. A new 48-page, 5-year e-passport from the High Commission in Kuala Lumpur costs a worker RM172 (RM140 fee plus a RM32 ESKL charge for the appointment, enrolment and delivery) <sup>[155](#o155)</sup>; Bangladesh missions charge workers USD 50 for 10 years (express USD 45 for 5 years, USD 75 for 10) <sup>[67](#o67)</sup>. A renewal filed after expiry counts as overstay <sup>[5](#o5)</sup>. The limit is 10 years in total, or 3 for workers registered under the 6P legalisation programme <sup>[5](#o5), [24](#o24), [37 (2022)](#o37)</sup>.
 
 **Renewing your passport in Malaysia**
 
@@ -1895,11 +1895,11 @@ The PLKS lasts 12 months <sup>[5](#o5)</sup>. Only the employer renews it, from 
   > **Need to know**
   > - What is ESKL: the private company that runs passport services for the High Commission in Kuala Lumpur, and where is its office <sup>[N323](#n323)</sup>?
 
-**If the employer doesn't renew,** you risk arrest <sup>[39 (2006)](#o39)</sup>. Check your pass on Immigration's ePass check ([Step 5: Check the visa yourself](#step-5-check-the-visa-yourself)) <sup>[120](#o120)</sup>; if it is near expiry and unrenewed, email the labour wing and contact Tenaganita ([If you aren't paid](#if-you-arent-paid)) <sup>[130](#o130), [N324](#n324)</sup>. In June 2026 about 35 Aerofoam Manufacturing workers who had entered Malaysia legally had no valid PLKS because the company did not renew it on time, leaving them in fear of arrest or fines; their written complaint to the Labour Department (Jabatan Tenaga Kerja, JTK) asked that the 35 workers' visas and permits be regularised quickly <sup>[N325](#n325)</sup>.
+**If the employer doesn't renew,** you risk arrest <sup>[39 (2006)](#o39)</sup>. Check your pass on Immigration's ePass check ([Step 5: Check the visa yourself](#step-5-check-the-visa-yourself)) <sup>[121](#o121)</sup>; if it is near expiry and unrenewed, email the labour wing and contact Tenaganita ([If you aren't paid](#if-you-arent-paid)) <sup>[131](#o131), [N324](#n324)</sup>. In June 2026 about 35 Aerofoam Manufacturing workers who had entered Malaysia legally had no valid PLKS because the company did not renew it on time, leaving them in fear of arrest or fines; their written complaint to the Labour Department (Jabatan Tenaga Kerja, JTK) asked that the 35 workers' visas and permits be regularised quickly <sup>[N325](#n325)</sup>.
 
 > **Need to know**
 > - Does the Labour Department act on a complaint about a pass that isn't renewed, and what came of the Aerofoam workers' June 2026 complaint <sup>[N325](#n325)</sup>?
-> - Are Bangladeshi workers' renewals still done only at Immigration Putrajaya <sup>[90 (2021)](#o90)</sup> now that work-pass applications go through FWCMS <sup>[155](#o155)</sup>?
+> - Are Bangladeshi workers' renewals still done only at Immigration Putrajaya <sup>[91 (2021)](#o91)</sup> now that work-pass applications go through FWCMS <sup>[156](#o156)</sup>?
 
 <a id="going-home-on-leave-and-coming-back"></a>
 
@@ -1926,11 +1926,11 @@ He said that of the 15 countries Malaysia takes workers from, only Bangladeshi w
 
 #### 3.11.3 Bringing your family
 
-**No.** PLKS holders can't bring family, may not marry a Malaysian or another foreigner while on the pass ([Spouse of a Malaysian citizen](#spouse-of-a-malaysian-citizen)), can't apply for permanent residence (PLKS years don't count toward it), and must go home when the pass ends <sup>[5](#o5), [9](#o9), [N328 (2021)](#n328), [N329 (2021)](#n329), [156](#o156)</sup>. For professionals' routes, see [Family passes](#family-passes); for registering a birth <sup>[157](#o157)</sup>, see [Having a child in Malaysia](#having-a-child-in-malaysia).
+**No.** PLKS holders can't bring family, may not marry a Malaysian or another foreigner while on the pass ([Spouse of a Malaysian citizen](#spouse-of-a-malaysian-citizen)), can't apply for permanent residence (PLKS years don't count toward it), and must go home when the pass ends <sup>[5](#o5), [9](#o9), [N328 (2021)](#n328), [N329 (2021)](#n329), [157](#o157)</sup>. For professionals' routes, see [Family passes](#family-passes); for registering a birth <sup>[158](#o158)</sup>, see [Having a child in Malaysia](#having-a-child-in-malaysia).
 
 **Pregnancy and the work pass**
 
-The yearly FOMEMA medical includes a pregnancy test for women <sup>[132](#o132), [134](#o134)</sup>. Confirmed pregnancy means unfit, with no appeal, and the worker is sent home with a Check-Out Memo <sup>[137](#o137), [5](#o5)</sup>. This holds even though a pregnant worker can't be dismissed except for wilful breach of contract, misconduct or closure of the business <sup>[149 (2024)](#o149), [148 (2022)](#o148)</sup>.
+The yearly FOMEMA medical includes a pregnancy test for women <sup>[133](#o133), [135](#o135)</sup>. Confirmed pregnancy means unfit, with no appeal, and the worker is sent home with a Check-Out Memo <sup>[138](#o138), [5](#o5)</sup>. This holds even though a pregnant worker can't be dismissed except for wilful breach of contract, misconduct or closure of the business <sup>[150 (2024)](#o150), [149 (2022)](#o149)</sup>.
 
 > **Need to know**
 > - What happens to a worker who becomes pregnant between yearly medicals?
@@ -1943,7 +1943,7 @@ The yearly FOMEMA medical includes a pregnancy test for women <sup>[132](#o132),
 
 #### 3.12.1 No valid pass or passport
 
-Overstaying an expired or cancelled pass: fine of at least RM10,000, up to 5 years' jail or both, or a compound (out-of-court fine) up to RM3,000 <sup>[39 (2006)](#o39), [46](#o46), [55](#o55)</sup>. Entering illegally, or failing to show a valid passport and pass when asked: fine up to RM10,000, up to 5 years' jail or both, and up to 6 strokes of the cane, or a compound up to RM3,000 <sup>[55](#o55)</sup>. Carry your i-Kad at all times <sup>[86](#o86)</sup>.
+Overstaying an expired or cancelled pass: fine of at least RM10,000, up to 5 years' jail or both, or a compound (out-of-court fine) up to RM3,000 <sup>[39 (2006)](#o39), [46](#o46), [55](#o55)</sup>. Entering illegally, or failing to show a valid passport and pass when asked: fine up to RM10,000, up to 5 years' jail or both, and up to 6 strokes of the cane, or a compound up to RM3,000 <sup>[55](#o55)</sup>. Carry your i-Kad at all times <sup>[87](#o87)</sup>.
 
 A pass ends when the employer doesn't renew it ([Your residence permit](#your-residence-permit)), when Immigration cancels it after the employer reports you absent (If your employer reports you absent (lari)), or at once when you break a pass condition, such as working for anyone but the employer named on the pass <sup>[39 (2006)](#o39), [N229 (2021)](#n229), [5](#o5)</sup>. PLKS holders may not work as frontliners (customer-facing staff) <sup>[5](#o5)</sup>.
 
@@ -1957,7 +1957,7 @@ A pass ends when the employer doesn't renew it ([Your residence permit](#your-re
 
 #### 3.12.2 After arrest
 
-Someone whose pass has expired or been cancelled is removed whether or not prosecuted, held as long as removal takes, with no appeal <sup>[39 (2006)](#o39)</sup>. On entering an Immigration depot your biometrics are taken and you are blacklisted <sup>[N234 (2022)](#n234)</sup>. Depots have held more people than their capacity, and former detainees describe medical care denied or delayed <sup>[N274](#n274)</sup>. Those aged 20 to 54 among the people arrested in the November 2025 Cameron Highlands raid were to be sent to depots in Kelantan, Perak and Selangor; Immigration figures showed 83,994 foreigners detained across Malaysia from the start of 2025 to 18 November <sup>[N330](#n330)</sup>. Family can call the High Commission's consular line, +603 2604 0949, or email the labour wing; its officials visit camps <sup>[125](#o125), [130](#o130), [N331](#n331)</sup>. For visiting a detainee and the flight home, see [If you are detained](#if-you-are-detained).
+Someone whose pass has expired or been cancelled is removed whether or not prosecuted, held as long as removal takes, with no appeal <sup>[39 (2006)](#o39)</sup>. On entering an Immigration depot your biometrics are taken and you are blacklisted <sup>[N234 (2022)](#n234)</sup>. Depots have held more people than their capacity, and former detainees describe medical care denied or delayed <sup>[N274](#n274)</sup>. Those aged 20 to 54 among the people arrested in the November 2025 Cameron Highlands raid were to be sent to depots in Kelantan, Perak and Selangor; Immigration figures showed 83,994 foreigners detained across Malaysia from the start of 2025 to 18 November <sup>[N330](#n330)</sup>. Family can call the High Commission's consular line, +603 2604 0949, or email the labour wing; its officials visit camps <sup>[126](#o126), [131](#o131), [N331](#n331)</sup>. For visiting a detainee and the flight home, see [If you are detained](#if-you-are-detained).
 
 > **Need to know**
 > - Does Immigration's permission letter to visit a detainee cost anything?
@@ -1973,9 +1973,9 @@ Making, forging or using a forged visa or pass: fine of at least RM30,000, 5 to 
 
 #### 3.12.4 Drugs
 
-**Carrying drugs in or out.** Morphine, heroin, opium, ganja and other dangerous drugs may not be brought in or taken out <sup>[158](#o158)</sup>. Trafficking means death or life imprisonment, plus at least 12 strokes if not sentenced to death <sup>[N332](#n332), [159 (2023)](#o159), [158](#o158)</sup>. Never carry a packet for someone else if you don't know what is inside <sup>[21](#o21)</sup>.
+**Carrying drugs in or out.** Morphine, heroin, opium, ganja and other dangerous drugs may not be brought in or taken out <sup>[159](#o159)</sup>. Trafficking means death or life imprisonment, plus at least 12 strokes if not sentenced to death <sup>[N332](#n332), [160 (2023)](#o160), [159](#o159)</sup>. Never carry a packet for someone else if you don't know what is inside <sup>[21](#o21)</sup>.
 
-**Testing positive at the FOMEMA medical.** The FOMEMA urine test checks for opiates, methamphetamine and cannabis (see [After you arrive, item 2: FOMEMA medical within 30 days](#after-you-arrive-item-2)) <sup>[133](#o133)</sup>. A worker FOMEMA finds unfit gets no work pass and is sent home with a Check-Out Memo <sup>[5](#o5)</sup>.
+**Testing positive at the FOMEMA medical.** The FOMEMA urine test checks for opiates, methamphetamine and cannabis (see [After you arrive, item 2: FOMEMA medical within 30 days](#after-you-arrive-item-2)) <sup>[134](#o134)</sup>. A worker FOMEMA finds unfit gets no work pass and is sent home with a Check-Out Memo <sup>[5](#o5)</sup>.
 
 > **Need to know**
 > - Does a positive FOMEMA drug test by itself make a worker unfit, and can the employer appeal it?
@@ -2001,7 +2001,7 @@ Making, forging or using a forged visa or pass: fine of at least RM30,000, 5 to 
 
 #### 3.12.6 Banned goods
 
-Obscene pictures or films on any media, daggers, flick knives and cloth printed with Quran verses may not be brought in; declare anything dutiable and expect your bags to be opened <sup>[158](#o158)</sup>.
+Obscene pictures or films on any media, daggers, flick knives and cloth printed with Quran verses may not be brought in; declare anything dutiable and expect your bags to be opened <sup>[159](#o159)</sup>.
 
 <a id="if-something-goes-wrong"></a>
 
@@ -2011,9 +2011,9 @@ Obscene pictures or films on any media, daggers, flick knives and cloth printed 
 
 #### 3.13.1 If you aren't paid
 
-**Complain through any of these four routes, alone or several at once:** the WFW app, the High Commission's labour wing, the Labour Court and, from Bangladesh, the Ministry. In Sabah and Sarawak, go to the state's own Labour Department instead (In Sabah and Sarawak, at the end of this section) <sup>[109](#o109), [130](#o130), [101 (2017)](#o101), [104](#o104), [160](#o160)</sup>. For free help, see Free help in Malaysia <sup>[N324](#n324)</sup>.
+**Complain through any of these four routes, alone or several at once:** the WFW app, the High Commission's labour wing, the Labour Court and, from Bangladesh, the Ministry. In Sabah and Sarawak, go to the state's own Labour Department instead (In Sabah and Sarawak, at the end of this section) <sup>[110](#o110), [131](#o131), [102 (2017)](#o102), [105](#o105), [161](#o161)</sup>. For free help, see Free help in Malaysia <sup>[N324](#n324)</sup>.
 
-Photograph your contract, payslips, attendance records, passport and pass, and note the employer's registered name and address, from SSM e-Info if you don't have them ([Step 1, item 7: Check the employer exists](#step-1-find-a-real-job-item-7)) <sup>[101 (2017)](#o101), [N229 (2021)](#n229), [49](#o49)</sup>. Without a written contract you are still presumed an employee if the other person controls your work or hours, provides tools, or pays you regularly as most of your income <sup>[34 (2023)](#o34)</sup>. If you work for a subcontractor, the main contractor is also liable for up to 3 months' unpaid wages if you complain within 90 days of the due date <sup>[34 (2023)](#o34)</sup>. If the employer seems about to run off to avoid paying, complain to a Magistrate, who can require a bond or order arrest <sup>[34 (2023)](#o34)</sup>.
+Photograph your contract, payslips, attendance records, passport and pass, and note the employer's registered name and address, from SSM e-Info if you don't have them ([Step 1, item 7: Check the employer exists](#step-1-find-a-real-job-item-7)) <sup>[102 (2017)](#o102), [N229 (2021)](#n229), [49](#o49)</sup>. Without a written contract you are still presumed an employee if the other person controls your work or hours, provides tools, or pays you regularly as most of your income <sup>[34 (2023)](#o34)</sup>. If you work for a subcontractor, the main contractor is also liable for up to 3 months' unpaid wages if you complain within 90 days of the due date <sup>[34 (2023)](#o34)</sup>. If the employer seems about to run off to avoid paying, complain to a Magistrate, who can require a bond or order arrest <sup>[34 (2023)](#o34)</sup>.
 
 > **Need to know**
 > - How does a worker reach a Magistrate to complain about an employer about to run off?
@@ -2023,7 +2023,7 @@ Photograph your contract, payslips, attendance records, passport and pass, and n
 - **January 2024:** Malaysia's human resources minister said 751 Bangladeshi migrant workers had filed cases with the Labour Department claiming unpaid wages of about Tk 5.11 crore (at RM1 = Tk 23.26) <sup>[N85 (2024)](#n85)</sup>.
 - **June 2026:** all workers at Aerofoam Manufacturing (1969) Sdn Bhd, a Malaysian maker of bedding products employing Bangladeshis, had gone three months without wages, according to documents of the Migrant Welfare Network (MWN), a rights platform for Bangladeshi migrants; they could not meet daily costs or send money home, and many who had borrowed at high interest to migrate could not pay their instalments <sup>[N325](#n325)</sup>. Their complaint to the Labour Department is under If you are abused, denied food or medical care, or your passport is taken <sup>[N325](#n325)</sup>.
 
-**1. Working for Workers (WFW) app**, the Ministry of Human Resources' complaint channel <sup>[109](#o109), [110](#o110)</sup>.
+**1. Working for Workers (WFW) app**, the Ministry of Human Resources' complaint channel <sup>[110](#o110), [111](#o111)</sup>.
 
 You'll need <sup>[N338 (2021)](#n338)</sup>:
 
@@ -2031,10 +2031,10 @@ You'll need <sup>[N338 (2021)](#n338)</sup>:
 - your name, mobile, passport number, gender and nationality;
 - the company's name, phone and workplace address (state, district and postcode).
 
-1. Install "WFW" from Google Play or the App Store (official page: [workforworkers.com.my](https://www.workforworkers.com.my/sapn-portal/index)) and register <sup>[110](#o110), [161](#o161), [N338 (2021)](#n338)</sup>.
-2. Choose the complaint type (unpaid, late or below-minimum wages, no overtime pay, unlawful deductions, housing) and describe what happened <sup>[N338 (2021)](#n338), [109](#o109)</sup>.
+1. Install "WFW" from Google Play or the App Store (official page: [workforworkers.com.my](https://www.workforworkers.com.my/sapn-portal/index)) and register <sup>[111](#o111), [162](#o162), [N338 (2021)](#n338)</sup>.
+2. Choose the complaint type (unpaid, late or below-minimum wages, no overtime pay, unlawful deductions, housing) and describe what happened <sup>[N338 (2021)](#n338), [110](#o110)</sup>.
 
-What you get back: the complaint goes to the labour authorities, your identity is kept confidential, and you track it in the app; no Labour Office visit is needed <sup>[110](#o110), [161](#o161)</sup>. At launch the ministry said complaints would be dealt with within 3 to 7 days <sup>[N338 (2021)](#n338)</sup>.
+What you get back: the complaint goes to the labour authorities, your identity is kept confidential, and you track it in the app; no Labour Office visit is needed <sup>[111](#o111), [162](#o162)</sup>. At launch the ministry said complaints would be dealt with within 3 to 7 days <sup>[N338 (2021)](#n338)</sup>.
 
 **In practice:** claims without payslips are hard to prove; complainers have been warned off, falsely reported absent or had visas cancelled (If your employer reports you absent (lari)) <sup>[45](#o45), [N246 (2024)](#n246), [N206](#n206)</sup>.
 
@@ -2043,15 +2043,15 @@ What you get back: the complaint goes to the labour authorities, your identity i
 > - Does the WFW app work in Bangla?
 > - What can a worker do if a WFW complaint gets no response?
 
-**2. The High Commission's labour wing**, No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur <sup>[125](#o125)</sup>. You'll need <sup>[104](#o104)</sup>:
+**2. The High Commission's labour wing**, No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur <sup>[126](#o126)</sup>. You'll need <sup>[105](#o105)</sup>:
 
 - what happened;
 - proof you are a migrant worker (passport, work permit, BMET smart card, Malaysian ID number);
 - the employer's name and address;
 - what you are owed.
 
-1. Email counselorkl@probashi.gov.bd, ss.lab.kl@gmail.com or fsl.bhc.kl@gmail.com, or call +601 2290 3252; a group can send one email <sup>[130](#o130), [111](#o111), [N339](#n339)</sup>.
-2. If it doesn't act, apply to the Ministry ([If you aren't paid](#if-you-arent-paid), route 4), which tells it to <sup>[104](#o104)</sup>.
+1. Email counselorkl@probashi.gov.bd, ss.lab.kl@gmail.com or fsl.bhc.kl@gmail.com, or call +601 2290 3252; a group can send one email <sup>[131](#o131), [112](#o112), [N339](#n339)</sup>.
+2. If it doesn't act, apply to the Ministry ([If you aren't paid](#if-you-arent-paid), route 4), which tells it to <sup>[105](#o105)</sup>.
 
 What happens: it calls the employer in, visits the workplace and attends Labour Department hearings, and takes ignored cases to the Ministry of Human Resources <sup>[N339](#n339), [N340 (2023)](#n340)</sup>.
 
@@ -2061,9 +2061,9 @@ What happens: it calls the employer in, visits the workplace and attends Labour 
 > - How long does the labour wing take to reply?
 > - Does the labour wing charge anything?
 
-**3. Labour Court claim**, the Labour Department's (JTK's) free wage tribunal, with no upper limit <sup>[101 (2017)](#o101), [34 (2023)](#o34)</sup>. The employer may not stop you going to it <sup>[34 (2023)](#o34)</sup>.
+**3. Labour Court claim**, the Labour Department's (JTK's) free wage tribunal, with no upper limit <sup>[102 (2017)](#o102), [34 (2023)](#o34)</sup>. The employer may not stop you going to it <sup>[34 (2023)](#o34)</sup>.
 
-You'll need <sup>[101 (2017)](#o101), [N229 (2021)](#n229), [34 (2023)](#o34)</sup>:
+You'll need <sup>[102 (2017)](#o102), [N229 (2021)](#n229), [34 (2023)](#o34)</sup>:
 
 - your passport (or a copy);
 - the employer's name and address;
@@ -2073,15 +2073,15 @@ You'll need <sup>[101 (2017)](#o101), [N229 (2021)](#n229), [34 (2023)](#o34)</s
 - arrival date;
 - witnesses' names.
 
-1. For free advice call 03-8000 8000. Then give a sworn statement to an officer at the nearest Labour Office (Pejabat Tenaga Kerja), or complain by letter or to jtksm@mohr.gov.my <sup>[101 (2017)](#o101), [34 (2023)](#o34), [N229 (2021)](#n229)</sup>. JTK's complaint pages and hotline are not in Bangla <sup>[N229 (2021)](#n229)</sup>.
-2. The officer sets a mention date (a first short hearing), summons the employer and tells you when and where; bring your witnesses <sup>[101 (2017)](#o101), [34 (2023)](#o34)</sup>.
+1. For free advice call 03-8000 8000. Then give a sworn statement to an officer at the nearest Labour Office (Pejabat Tenaga Kerja), or complain by letter or to jtksm@mohr.gov.my <sup>[102 (2017)](#o102), [34 (2023)](#o34), [N229 (2021)](#n229)</sup>. JTK's complaint pages and hotline are not in Bangla <sup>[N229 (2021)](#n229)</sup>.
+2. The officer sets a mention date (a first short hearing), summons the employer and tells you when and where; bring your witnesses <sup>[102 (2017)](#o102), [34 (2023)](#o34)</sup>.
 3. Attend every date; an absent employer can lose by default <sup>[34 (2023)](#o34)</sup>. Workers with the same claim can file together through representatives <sup>[34 (2023)](#o34)</sup>. No lawyers, but a trade union can help <sup>[N229 (2021)](#n229)</sup>.
 
-What you get back: a written order to pay, with up to 8% yearly interest, enforced through the courts (for example by seizing property) if unpaid <sup>[34 (2023)](#o34), [101 (2017)](#o101)</sup>. Either side can appeal to the High Court within 14 days <sup>[101 (2017)](#o101)</sup>.
+What you get back: a written order to pay, with up to 8% yearly interest, enforced through the courts (for example by seizing property) if unpaid <sup>[34 (2023)](#o34), [102 (2017)](#o102)</sup>. Either side can appeal to the High Court within 14 days <sup>[102 (2017)](#o102)</sup>.
 
 Time: about a month if settled, about 3 months if heard <sup>[N229 (2021)](#n229)</sup>. Challenge a misconduct dismissal within 60 days of being told of it <sup>[34 (2023)](#o34)</sup>.
 
-If your pass ends mid-case: take a Labour Office letter showing the pending case to Immigration's Foreign Workers Division for a Special Pass (one month, extendable; usually granted with at least two extensions; decided within 3 working days; RM100). It doesn't let you work <sup>[N229 (2021)](#n229), [100](#o100), [138](#o138), [162](#o162)</sup>.
+If your pass ends mid-case: take a Labour Office letter showing the pending case to Immigration's Foreign Workers Division for a Special Pass (one month, extendable; usually granted with at least two extensions; decided within 3 working days; RM100). It doesn't let you work <sup>[N229 (2021)](#n229), [101](#o101), [139](#o139), [163](#o163)</sup>.
 
 **In practice:** about half of claims settle at the mention and about 85% of those heard are decided for the worker, but 38% are withdrawn or dismissed for non-attendance, usually because the pass expired <sup>[N229 (2021)](#n229)</sup>; employers often stall until the pass runs out, hence the Special Pass above <sup>[N229 (2021)](#n229)</sup>. An order is not money: Kawaguchi's workers were awarded over RM3 million in wages but got only RM251,000 after the company held back pay for months and closed <sup>[N216](#n216)</sup>.
 
@@ -2090,23 +2090,23 @@ If your pass ends mid-case: take a Labour Office letter showing the pending case
 > - Can a worker apply for the Special Pass himself?
 > - Does each Special Pass extension cost RM100?
 
-**4. Ministry of Expatriates' Welfare, Bangladesh** (you or your family). You'll need the same details as for the labour wing ([If you aren't paid](#if-you-arent-paid), route 2) <sup>[104](#o104)</sup>.
+**4. Ministry of Expatriates' Welfare, Bangladesh** (you or your family). You'll need the same details as for the labour wing ([If you aren't paid](#if-you-arent-paid), route 2) <sup>[105](#o105)</sup>.
 
-Send it free to the Welfare-1 branch: saswelfare@probashi.gov.bd, 02-41030251 <sup>[104](#o104)</sup>.
+Send it free to the Welfare-1 branch: saswelfare@probashi.gov.bd, 02-41030251 <sup>[105](#o105)</sup>.
 
-What you get back: within 7 working days the Ministry asks the labour wing or the Wage Earners' Welfare Board to act, and tells you by letter <sup>[104](#o104)</sup>. Advice any time: 16135 in Bangladesh (free) or +880 9610102030 from abroad <sup>[80](#o80)</sup>.
+What you get back: within 7 working days the Ministry asks the labour wing or the Wage Earners' Welfare Board to act, and tells you by letter <sup>[105](#o105)</sup>. Advice any time: 16135 in Bangladesh (free) or +880 9610102030 from abroad <sup>[81](#o81)</sup>.
 
-**In Sabah and Sarawak** complain to the state's own Labour Department, under its Labour Ordinance <sup>[160](#o160), [163](#o163)</sup>.
+**In Sabah and Sarawak** complain to the state's own Labour Department, under its Labour Ordinance <sup>[161](#o161), [164](#o164)</sup>.
 
-- **Sarawak.** Complain to the labour office nearest the workplace, any of these ways <sup>[164](#o164)</sup>:
+- **Sarawak.** Complain to the labour office nearest the workplace, any of these ways <sup>[165](#o165)</sup>:
   - in writing or on its Borang Aduan Pekerja form, by post, fax or email;
   - in person;
   - by phone;
   - on SISPAA (the Malaysian government's online complaints system);
   - on the WFW app.
 
-  Give your and the employer's name, address and phone, the issues, and your contract and payslips <sup>[164](#o164)</sup>. A Labour Court claim is made in person by sworn statement, with your passport, the employer's name and address, contract, pay details and the amount claimed <sup>[163](#o163)</sup>. Headquarters: Tingkat 13, Bangunan Sultan Iskandar, Jalan Simpang Tiga, 93532 Kuching; 082-242261; jtknsarawak@mohr.gov.my <sup>[164](#o164)</sup>.
-- **Sabah.** Complain to JTK Sabah, jtksabah.gov.my <sup>[160](#o160)</sup>.
+  Give your and the employer's name, address and phone, the issues, and your contract and payslips <sup>[165](#o165)</sup>. A Labour Court claim is made in person by sworn statement, with your passport, the employer's name and address, contract, pay details and the amount claimed <sup>[164](#o164)</sup>. Headquarters: Tingkat 13, Bangunan Sultan Iskandar, Jalan Simpang Tiga, 93532 Kuching; 082-242261; jtknsarawak@mohr.gov.my <sup>[165](#o165)</sup>.
+- **Sabah.** Complain to JTK Sabah, jtksabah.gov.my <sup>[161](#o161)</sup>.
 
   > **Need to know**
   > - What are JTK Sabah's office addresses and phone numbers?
@@ -2116,25 +2116,25 @@ What you get back: within 7 working days the Ministry asks the labour wing or th
 
 #### 3.13.2 If you are abused, denied food or medical care, or your passport is taken
 
-**In danger now:** call Tenaganita's 24-hour emergency lines ([Where to complain](#where-to-complain-in-malaysia-and-from-bangladesh), in Malaysia and from Bangladesh) and email the labour wing ([If you aren't paid](#if-you-arent-paid), route 2) <sup>[N343](#n343), [130](#o130)</sup>. SUHAKAM also takes complaints ([Where to complain](#where-to-complain-in-malaysia-and-from-bangladesh), in Malaysia and from Bangladesh) <sup>[151](#o151)</sup>.
+**In danger now:** call Tenaganita's 24-hour emergency lines ([Where to complain](#where-to-complain-in-malaysia-and-from-bangladesh), in Malaysia and from Bangladesh) and email the labour wing ([If you aren't paid](#if-you-arent-paid), route 2) <sup>[N343](#n343), [131](#o131)</sup>. SUHAKAM also takes complaints ([Where to complain](#where-to-complain-in-malaysia-and-from-bangladesh), in Malaysia and from Bangladesh) <sup>[152](#o152)</sup>.
 
-- **Beaten or threatened:** you may leave the job at once, without notice, if you or your dependants face immediate violence ([If you resign or are dismissed](#if-you-resign-or-are-dismissed)) <sup>[34 (2023)](#o34)</sup>. Report it at any police station, even outside the area where it happened, either orally (the officer writes it down and reads it back) or on form Pol. 55, free at the counter, in Malay or English only; buy a certified copy for RM2 at once or within 3 days <sup>[165](#o165)</sup>. In December 2023, 171 Bangladeshis were arrested in Kota Tinggi, Johor, when they went to the police to report their agent <sup>[N140 (2023)](#n140)</sup>.
-- **Food denied:** food is usually at your own cost; ministry permission letters list it as paid by the worker (Housing, food and health care) <sup>[95 (2024)](#o95), [29 (2024)](#o29)</sup>. If the employer provides food or meals, their cost can be taken from wages only at your written request and with Labour Department approval <sup>[34 (2023)](#o34)</sup>; complain about a breach through the routes under If you aren't paid <sup>[109](#o109)</sup>.
+- **Beaten or threatened:** you may leave the job at once, without notice, if you or your dependants face immediate violence ([If you resign or are dismissed](#if-you-resign-or-are-dismissed)) <sup>[34 (2023)](#o34)</sup>. Report it at any police station, even outside the area where it happened, either orally (the officer writes it down and reads it back) or on form Pol. 55, free at the counter, in Malay or English only; buy a certified copy for RM2 at once or within 3 days <sup>[166](#o166)</sup>. In December 2023, 171 Bangladeshis were arrested in Kota Tinggi, Johor, when they went to the police to report their agent <sup>[N140 (2023)](#n140)</sup>.
+- **Food denied:** food is usually at your own cost; ministry permission letters list it as paid by the worker (Housing, food and health care) <sup>[96 (2024)](#o96), [29 (2024)](#o29)</sup>. If the employer provides food or meals, their cost can be taken from wages only at your written request and with Labour Department approval <sup>[34 (2023)](#o34)</sup>; complain about a breach through the routes under If you aren't paid <sup>[110](#o110)</sup>.
 
   > **Need to know**
   > - Where does a worker complain if an employer stops food the contract says it will provide?
-- **Ill and refused care:** the person in charge of employer housing must take a worker who complains of illness to a clinic or hospital (Housing, food and health care) <sup>[150 (2021)](#o150)</sup>; complain through the routes under If you aren't paid.
-- **Passport taken:** ask for it back, then complain to the Labour Department ([After you arrive, item 4: Keep your own passport](#after-you-arrive-item-4)) <sup>[40 (2022)](#o40), [109](#o109)</sup>.
+- **Ill and refused care:** the person in charge of employer housing must take a worker who complains of illness to a clinic or hospital (Housing, food and health care) <sup>[151 (2021)](#o151)</sup>; complain through the routes under If you aren't paid.
+- **Passport taken:** ask for it back, then complain to the Labour Department ([After you arrive, item 4: Keep your own passport](#after-you-arrive-item-4)) <sup>[40 (2022)](#o40), [110](#o110)</sup>.
 
 **Forced labour**
 
-An employer who threatens, deceives or forces you to work and stops you leaving can be fined up to RM100,000, jailed up to 2 years, or both <sup>[148 (2022)](#o148)</sup>.
+An employer who threatens, deceives or forces you to work and stops you leaving can be fined up to RM100,000, jailed up to 2 years, or both <sup>[149 (2022)](#o149)</sup>.
 
 **Case:** in June 2026 the Aerofoam workers ([If you aren't paid](#if-you-arent-paid)) alleged that the company held most of their passports, forced them to work overtime against their will without enough rest, gave no transport to the workplace and had no working grievance mechanism; their complaint to the Labour Department (JTK) demanded payment of arrears, return of their passports, an end to forced overtime, a safe workplace, an investigation of high recruitment fees and no retaliation against them <sup>[N325](#n325)</sup>.
 
 **Sexual harassment**
 
-Report it to the Labour Department's Director General, who can direct the employer to inquire <sup>[34 (2023)](#o34)</sup>. A woman worker or a close relative in Bangladesh can also apply free to the Ministry, aswelfare@probashi.gov.bd, with passport, smart card and residence-permit copies, the agency's details and the accused person's contacts; it acts within 7 working days <sup>[104](#o104)</sup>.
+Report it to the Labour Department's Director General, who can direct the employer to inquire <sup>[34 (2023)](#o34)</sup>. A woman worker or a close relative in Bangladesh can also apply free to the Ministry, aswelfare@probashi.gov.bd, with passport, smart card and residence-permit copies, the agency's details and the accused person's contacts; it acts within 7 working days <sup>[105](#o105)</sup>.
 
 > **Need to know**
 > - How does a worker file a sexual harassment complaint with the Labour Department's Director General?
@@ -2143,10 +2143,10 @@ Report it to the Labour Department's Director General, who can direct the employ
 
 #### 3.13.3 If you are injured or fall ill
 
-1. <a id="if-you-are-injured-or-fall-ill-item-1"></a>**Get treatment.** Treatment is free at a government clinic or hospital, or at a PERKESO panel clinic <sup>[166](#o166)</sup>. At a government hospital show your valid passport; SPIKPA hospital insurance means you pay no deposit ([After you arrive, item 7: Social security, insurance and the retirement fund](#after-you-arrive-item-7)) <sup>[143](#o143), [144](#o144)</sup>. If you live in employer housing, the person in charge must take you to a clinic or hospital when you report illness <sup>[150 (2021)](#o150)</sup>.
+1. <a id="if-you-are-injured-or-fall-ill-item-1"></a>**Get treatment.** Treatment is free at a government clinic or hospital, or at a PERKESO panel clinic <sup>[167](#o167)</sup>. At a government hospital show your valid passport; SPIKPA hospital insurance means you pay no deposit ([After you arrive, item 7: Social security, insurance and the retirement fund](#after-you-arrive-item-7)) <sup>[144](#o144), [145](#o145)</sup>. If you live in employer housing, the person in charge must take you to a clinic or hospital when you report illness <sup>[151 (2021)](#o151)</sup>.
 2. <a id="if-you-are-injured-or-fall-ill-item-2"></a>**Tell the employer within 48 hours, with a doctor's certificate,** or the days count as absence; sick-leave days are in Hours, rest and leave <sup>[34 (2023)](#o34)</sup>.
-3. <a id="if-you-are-injured-or-fall-ill-item-3"></a>**Claim from PERKESO (SOCSO).** Its Employment Injury Scheme covers accidents and diseases from work, and its Invalidity Scheme critical illness or death in Malaysia before 60 from any cause; SOCSO: 1-300-22-8000 <sup>[36](#o36), [142 (2022)](#o142)</sup>. The form, documents, where to file and what you can get: [If a worker dies, is injured or loses the job](#if-a-worker-dies-is-injured-or-loses-the-job).
-4. <a id="if-you-are-injured-or-fall-ill-item-4"></a>**If the employer won't report it or pay you,** file a case at the Labour Office with payslips, contract and attendance record, and give a copy to the High Commission <sup>[131 (2024)](#o131)</sup>.
+3. <a id="if-you-are-injured-or-fall-ill-item-3"></a>**Claim from PERKESO (SOCSO).** Its Employment Injury Scheme covers accidents and diseases from work, and its Invalidity Scheme critical illness or death in Malaysia before 60 from any cause; SOCSO: 1-300-22-8000 <sup>[36](#o36), [143 (2022)](#o143)</sup>. The form, documents, where to file and what you can get: [If a worker dies, is injured or loses the job](#if-a-worker-dies-is-injured-or-loses-the-job).
+4. <a id="if-you-are-injured-or-fall-ill-item-4"></a>**If the employer won't report it or pay you,** file a case at the Labour Office with payslips, contract and attendance record, and give a copy to the High Commission <sup>[132 (2024)](#o132)</sup>.
 
 <a id="if-your-employer-reports-you-absent-lari"></a>
 
@@ -2158,34 +2158,34 @@ Leaving the workplace without telling the employer, intending to escape, or not 
 
 **What follows**
 
-The employer reports you to Immigration with its ID, your passport copy, the runaway form and a police report, and tells the Labour Department within 14 days <sup>[5](#o5), [24](#o24), [148 (2022)](#o148), [34 (2023)](#o34)</sup>. You are blacklisted and its security bond is forfeited <sup>[5](#o5), [24](#o24)</sup>. Immigration normally cancels a quitting worker's pass at once, leaving you without a valid pass <sup>[N229 (2021)](#n229)</sup>. False reports are filed near the contract's end to avoid the fare home, or after a complaint <sup>[45](#o45)</sup>.
+The employer reports you to Immigration with its ID, your passport copy, the runaway form and a police report, and tells the Labour Department within 14 days <sup>[5](#o5), [24](#o24), [149 (2022)](#o149), [34 (2023)](#o34)</sup>. You are blacklisted and its security bond is forfeited <sup>[5](#o5), [24](#o24)</sup>. Immigration normally cancels a quitting worker's pass at once, leaving you without a valid pass <sup>[N229 (2021)](#n229)</sup>. False reports are filed near the contract's end to avoid the fare home, or after a complaint <sup>[45](#o45)</sup>.
 
 **What you can do**
 
-1. Keep photos of your pass, payslips and attendance records, and details of any WFW or Labour Office complaint <sup>[101 (2017)](#o101), [110](#o110)</sup>.
-2. If you leave over abuse or unpaid wages, file at the Labour Office and email the labour wing <sup>[131 (2024)](#o131), [130](#o130)</sup>; the pending-case letter usually gets you a Special Pass ([If you aren't paid](#if-you-arent-paid), route 3) <sup>[N229 (2021)](#n229)</sup>.
-3. If you are arrested, family can call Tenaganita's 24-hour line and email the labour wing <sup>[N343](#n343), [130](#o130)</sup>.
+1. Keep photos of your pass, payslips and attendance records, and details of any WFW or Labour Office complaint <sup>[102 (2017)](#o102), [111](#o111)</sup>.
+2. If you leave over abuse or unpaid wages, file at the Labour Office and email the labour wing <sup>[132 (2024)](#o132), [131](#o131)</sup>; the pending-case letter usually gets you a Special Pass ([If you aren't paid](#if-you-arent-paid), route 3) <sup>[N229 (2021)](#n229)</sup>.
+3. If you are arrested, family can call Tenaganita's 24-hour line and email the labour wing <sup>[N343](#n343), [131](#o131)</sup>.
 
 A reported worker is blacklisted, and blacklisted workers can't use PRM 2.0, Malaysia's repatriation programme for people without valid papers ([Going home without valid papers](#going-home-without-valid-papers), [Step 3: Go to Immigration](#step-3-go-to-immigration), Who can't use PRM 2.0) <sup>[5](#o5), [N239](#n239)</sup>.
 
 > **Need to know**
-> - How does a worker find out about an absence report or blacklisting, given Immigration's online check is for citizens only <sup>[167](#o167)</sup>?
+> - How does a worker find out about an absence report or blacklisting, given Immigration's online check is for citizens only <sup>[168](#o168)</sup>?
 > - How does a worker clear a false absence report?
 
 <a id="where-to-complain-in-malaysia-and-from-bangladesh"></a>
 
 #### 3.13.5 Where to complain, in Malaysia and from Bangladesh
 
-Official complaint routes, in Malaysia and from Bangladesh: If you aren't paid, routes 1 to 4; agency cases: [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money" <sup>[109](#o109), [104](#o104), [1](#o1)</sup>. The labour wing's Minister (Labour), Md Siddiqur Rahman, said at a community event in Putrajaya on 1 June 2026 that any Bangladeshi in trouble anywhere in Malaysia should tell the High Commission by writing on its Facebook page, by email or by phone, and it would try to solve the problem <sup>[N344](#n344)</sup>.
+Official complaint routes, in Malaysia and from Bangladesh: If you aren't paid, routes 1 to 4; agency cases: [Step 1: Find a real job](#step-1-find-a-real-job), "If an agency or broker takes your money" <sup>[110](#o110), [105](#o105), [1](#o1)</sup>. The labour wing's Minister (Labour), Md Siddiqur Rahman, said at a community event in Putrajaya on 1 June 2026 that any Bangladeshi in trouble anywhere in Malaysia should tell the High Commission by writing on its Facebook page, by email or by phone, and it would try to solve the problem <sup>[N344](#n344)</sup>.
 
 > **Need to know**
 > - What is the address of the High Commission's Facebook page that the labour wing reads <sup>[N344](#n344)</sup>?
 
-**Free help in Malaysia:** Tenaganita (cases and a 24-hour emergency line), Bar Council legal aid, SUHAKAM and MTUC, listed after this paragraph <sup>[N324](#n324)</sup>. Unrepresented workers in the 2024 Pengerang mediation settled for about half their RM2.1 million claim, while 74 workers helped by Tenaganita won a Labour Office order for RM1.54 million <sup>[N345 (2024)](#n345), [N346](#n346)</sup>. The Welfare Board has no safe house in Malaysia <sup>[168](#o168)</sup>.
+**Free help in Malaysia:** Tenaganita (cases and a 24-hour emergency line), Bar Council legal aid, SUHAKAM and MTUC, listed after this paragraph <sup>[N324](#n324)</sup>. Unrepresented workers in the 2024 Pengerang mediation settled for about half their RM2.1 million claim, while 74 workers helped by Tenaganita won a Labour Office order for RM1.54 million <sup>[N345 (2024)](#n345), [N346](#n346)</sup>. The Welfare Board has no safe house in Malaysia <sup>[169](#o169)</sup>.
 
 - Tenaganita (an NGO that takes migrant workers' cases, and helps gather the documents a Labour Department claim needs): 12 Jalan 6/11, 46000 Petaling Jaya, Selangor, +603 7770 3671 or 3691, Monday to Friday 9:30 to 6:00, general@tenaganita.net; 24-hour emergency lines for abuse, rescue, arrest or detention +6012 335 0512 and +6012 339 5350 <sup>[N324](#n324), [N343](#n343), [N229 (2021)](#n229)</sup>.
 - Bar Council Legal Aid Centres give non-citizens free legal advice in every Peninsular state, walk-in or by appointment; bring your documents <sup>[N347](#n347)</sup>. Kuala Lumpur: Unit 3.03, Level 3, Wisma Badan Peguam Malaysia, 2 Leboh Pasar Besar, 50050 Kuala Lumpur, +603 2691 1121 or 2692 1122, lac.kl@malaysianbar.org.my <sup>[N347](#n347)</sup>. They advise and help negotiate; representation is rare, criminal only, and may cost money <sup>[N229 (2021)](#n229), [N347](#n347)</sup>.
-- SUHAKAM investigates complaints from anyone, including non-citizens, about exploitation or unpaid wages, and recommends action to the authorities <sup>[151](#o151)</sup>. Email aduan@suhakam.org.my, call +603-2612 5635 or 5636, write to 17th Floor, Menara Aras Raya, Jalan Raja Laut, Kuala Lumpur, or use "New Complaint" on suhakam.org.my and keep the Ticket ID <sup>[151](#o151)</sup>.
+- SUHAKAM investigates complaints from anyone, including non-citizens, about exploitation or unpaid wages, and recommends action to the authorities <sup>[152](#o152)</sup>. Email aduan@suhakam.org.my, call +603-2612 5635 or 5636, write to 17th Floor, Menara Aras Raya, Jalan Raja Laut, Kuala Lumpur, or use "New Complaint" on suhakam.org.my and keep the Ticket ID <sup>[152](#o152)</sup>.
 - MTUC (the Malaysian Trades Union Congress) has run a migrant worker centre at 10-5 Jalan USJ 9/5T, Subang Business Centre, 47620 Subang Jaya, Selangor, +603 8024 2953 or +6017 680 9384 <sup>[N348 (2018)](#n348)</sup>.
 
   > **Need to know**
@@ -2201,7 +2201,7 @@ Official complaint routes, in Malaysia and from Bangladesh: If you aren't paid, 
 
 **You can't apply yourself**
 
-PLKS holders may not change employer or sector on their own, and the agreement contract bars it <sup>[5](#o5), [40 (2022)](#o40)</sup>. Only the employer or its appointed company representative deals with Immigration; using an agent is an offence <sup>[90 (2021)](#o90)</sup>.
+PLKS holders may not change employer or sector on their own, and the agreement contract bars it <sup>[5](#o5), [40 (2022)](#o40)</sup>. Only the employer or its appointed company representative deals with Immigration; using an agent is an offence <sup>[91 (2021)](#o91)</sup>.
 
 **When it is allowed**
 
@@ -2214,12 +2214,12 @@ Only if all of these hold:
 Not open in your 10th year or later, to workers legalised through 6P, RTK (Labour Recalibration) or other programmes, or to domestic helpers <sup>[41 (2024)](#o41)</sup>. Malaysia's home minister said in January 2024 that the government would also allow workers to be transferred between sectors in line with quotas <sup>[N85 (2024)](#n85)</sup>.
 
 > **Need to know**
-> - Are cross-sector moves now possible, given Immigration says they need Home Ministry (KDN) permission <sup>[90 (2021)](#o90)</sup> but they have been reported as allowed <sup>[N349](#n349), [N85 (2024)](#n85)</sup>?
+> - Are cross-sector moves now possible, given Immigration says they need Home Ministry (KDN) permission <sup>[91 (2021)](#o91)</sup> but they have been reported as allowed <sup>[N349](#n349), [N85 (2024)](#n85)</sup>?
 
 **How the employers do it**
 
-1. Both employers register on ePPAx (eppax.gov.my, the Labour Department's employer system); the old employer applies naming the new one, which uploads its documents within 7 days <sup>[169 (2023)](#o169), [170 (2023)](#o170)</sup>.
-2. The Labour Department investigates and issues a support letter <sup>[169 (2023)](#o169), [41 (2024)](#o41)</sup>.
+1. Both employers register on ePPAx (eppax.gov.my, the Labour Department's employer system); the old employer applies naming the new one, which uploads its documents within 7 days <sup>[170 (2023)](#o170), [171 (2023)](#o171)</sup>.
+2. The Labour Department investigates and issues a support letter <sup>[170 (2023)](#o170), [41 (2024)](#o41)</sup>.
 3. The old employer (or heir) submits the free Ministry of Human Resources form and documents at the foreign workers division, Level 5, Setia Perkasa 3, Kompleks Setia Perkasa, 62546 Putrajaya, 03-8886 6501, Monday to Thursday 8.30 am to 4.30 pm, queue numbers 8.30 am to noon only <sup>[41 (2024)](#o41)</sup>.
 
 > **Need to know**
@@ -2248,26 +2248,26 @@ Dismissal for misconduct needs an inquiry first; suspension during it lasts at m
 3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**What you are owed:**
    - wages by the last day of the job, or within 3 days if you end it without notice <sup>[34 (2023)](#o34)</sup>;
    - all outstanding wages if sent home early, untaken annual leave (unless dismissed for misconduct), and termination benefits if the employer ended the job after 12 months ([Your rights at work](#your-rights-at-work)) <sup>[40 (2022)](#o40), [34 (2023)](#o34), [N321](#n321)</sup>.
-4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Withdraw your EPF before you fly.** You'll need <sup>[145](#o145), [171](#o171)</sup>:
+4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Withdraw your EPF before you fly.** You'll need <sup>[146](#o146), [172](#o172)</sup>:
    - Form KWSP 9K (AHL) and checklist;
    - a copy of your valid passport (or a High Commission travel permit);
    - the Check-Out Memo;
    - a bank document for an active account at an EPF panel bank in the passport details EPF holds.
 
-   1. Apply as soon as you have the memo <sup>[171](#o171)</sup>.
-   2. Apply in person at the self-service terminal in an EPF office, with copies certified by an EPF officer, the High Commission or your employer; helpline +603-8922 6000 <sup>[145](#o145)</sup>.
+   1. Apply as soon as you have the memo <sup>[172](#o172)</sup>.
+   2. Apply in person at the self-service terminal in an EPF office, with copies certified by an EPF officer, the High Commission or your employer; helpline +603-8922 6000 <sup>[146](#o146)</sup>.
 
       > **Need to know**
       > - Where is EPF's official list of offices?
       > - Does EPF withdrawal cost anything?
       > - How long does EPF take to pay out?
 
-   What you get back: all your savings in ringgit into that account, so keep it open, or a banker's cheque if payment fails <sup>[145](#o145), [171](#o171)</sup>.
+   What you get back: all your savings in ringgit into that account, so keep it open, or a banker's cheque if payment fails <sup>[146](#o146), [172](#o172)</sup>.
 
-   Already left? Use EPF's overseas application: post the forms, certified by a Malaysian high commission or notary, to EPF, Jabatan Pengurusan Transaksi, Menara KWSP, No.1 Persiaran Kwasa Utama, Kwasa Damansara, Seksyen U4, 40150 Shah Alam, Selangor; the money is sent by bank transfer <sup>[145](#o145)</sup>.
+   Already left? Use EPF's overseas application: post the forms, certified by a Malaysian high commission or notary, to EPF, Jabatan Pengurusan Transaksi, Menara KWSP, No.1 Persiaran Kwasa Utama, Kwasa Damansara, Seksyen U4, 40150 Shah Alam, Selangor; the money is sent by bank transfer <sup>[146](#o146)</sup>.
 
    The EPF account then closes; returning workers register again <sup>[35](#o35)</sup>.
-5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**To leave** you need a passport valid 6 months and a valid pass <sup>[172](#o172)</sup>.
+5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**To leave** you need a passport valid 6 months and a valid pass <sup>[173](#o173)</sup>.
 
 <a id="work-visa-domestic-worker"></a>
 
@@ -2279,7 +2279,7 @@ This visa is not open to Bangladeshis. Immigration's approved source countries f
 
 ## 5 Student visa (Student Pass)
 
-A Student Pass lets you stay in Malaysia to study full time at an approved institution; it is not a work visa <sup>[53](#o53), [52](#o52)</sup>. You apply through EMGS (Education Malaysia Global Services, a company under Malaysia's Ministry of Higher Education, KPT), for public and private institutions alike <sup>[173](#o173), [52](#o52), [174](#o174)</sup>; the Immigration Department of Malaysia (IMI) gives final approval <sup>[52](#o52)</sup>. More than 10,000 Bangladeshi students were studying at Malaysian universities in June 2026, Prothom Alo reported; Bangladeshi diplomats put it at at least 11,000, the second-largest group of foreign students after the Chinese (about 62,000) <sup>[N54](#n54), [N80](#n80)</sup>.
+A Student Pass lets you stay in Malaysia to study full time at an approved institution; it is not a work visa <sup>[53](#o53), [52](#o52)</sup>. You apply through EMGS (Education Malaysia Global Services, a company under Malaysia's Ministry of Higher Education, KPT), for public and private institutions alike <sup>[174](#o174), [52](#o52), [175](#o175)</sup>; the Immigration Department of Malaysia (IMI) gives final approval <sup>[52](#o52)</sup>. More than 10,000 Bangladeshi students were studying at Malaysian universities in June 2026, Prothom Alo reported; Bangladeshi diplomats put it at at least 11,000, the second-largest group of foreign students after the Chinese (about 62,000) <sup>[N54](#n54), [N80](#n80)</sup>.
 
 <a id="step-1-check-the-institution-and-the-course"></a>
 
@@ -2287,28 +2287,28 @@ A Student Pass lets you stay in Malaysia to study full time at an approved insti
 
 Check before you pay anyone: agents earn commission from institutions and push the colleges paying most <sup>[N251](#n251)</sup>.
 
-1. <a id="step-1-check-the-institution-and-the-course-item-1"></a>**Check the institution may take foreign students.** A private institution needs KPT approval, an accredited programme and the Home Ministry's (KDN's) permission to take international students; a public university needs no separate check <sup>[52](#o52)</sup>. KPT's Department of Higher Education (JPT) lists private institutions with that permission, updated monthly <sup>[175](#o175), [176](#o176)</sup>.
-   1. On [jpt.mohe.gov.my, Senarai Daftar dan Statistik IPT Swasta](https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta), click the download icon beside "Senarai Daftar IPTS Kelulusan KDN" <sup>[175](#o175)</sup>.
-   2. Open "Tahun 2026", then the "AKTIF" (active) file with the highest number (in November 2026, file 7, the list up to 31 July 2026, updated 20 August 2026) <sup>[177](#o177), [178](#o178), [179](#o179)</sup>.
-   3. Search it for the institution's name; the campus address must match the offer letter <sup>[179](#o179)</sup>.
+1. <a id="step-1-check-the-institution-and-the-course-item-1"></a>**Check the institution may take foreign students.** A private institution needs KPT approval, an accredited programme and the Home Ministry's (KDN's) permission to take international students; a public university needs no separate check <sup>[52](#o52)</sup>. KPT's Department of Higher Education (JPT) lists private institutions with that permission, updated monthly <sup>[176](#o176), [177](#o177)</sup>.
+   1. On [jpt.mohe.gov.my, Senarai Daftar dan Statistik IPT Swasta](https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta), click the download icon beside "Senarai Daftar IPTS Kelulusan KDN" <sup>[176](#o176)</sup>.
+   2. Open "Tahun 2026", then the "AKTIF" (active) file with the highest number (in November 2026, file 7, the list up to 31 July 2026, updated 20 August 2026) <sup>[178](#o178), [179](#o179), [180](#o180)</sup>.
+   3. Search it for the institution's name; the campus address must match the offer letter <sup>[180](#o180)</sup>.
 
-   If the institution is missing, is in the "TIDAK AKTIF" (inactive) file of the same number, or is on the page's list of cancelled approvals ("Senarai IPTS Yang Telah Diluluskan Tindakan Pembatalan Kelulusan Penubuhan"), it can't get you a Student Pass, since IMI needs its KDN approval letter, in force, with every new application <sup>[178](#o178), [180](#o180), [175](#o175), [52](#o52)</sup>.
-2. <a id="step-1-check-the-institution-and-the-course-item-2"></a>**Check the course is accredited** on the [Malaysian Qualifications Register (MQR)](https://www2.mqa.gov.my/mqr/) of MQA (the Malaysian Qualifications Agency): type the course in "Name of Qualification", choose the level and press Search <sup>[181](#o181)</sup>. Only accredited programmes appear, and only for the campus named; a course run anywhere else is not accredited <sup>[181](#o181)</sup>. "No record" can mean provisional accreditation only, never accredited, or failed <sup>[181](#o181)</sup>.
-3. <a id="step-1-check-the-institution-and-the-course-item-3"></a>**A language or training centre** needs approval from the Ministry of Education (KPM) and the Ministry of Human Resources (KESUMA), plus KDN's permission to take international students <sup>[52](#o52)</sup>, and its students can't work part time or bring family <sup>[52](#o52)</sup>. To check one, contact KPM's Private Education Division: 03-8884 9536, bps@moe.gov.my, Aras 3, Blok E2, Kompleks E, 62604 Putrajaya; it acknowledges enquiries within 3 working days <sup>[182](#o182)</sup>.
+   If the institution is missing, is in the "TIDAK AKTIF" (inactive) file of the same number, or is on the page's list of cancelled approvals ("Senarai IPTS Yang Telah Diluluskan Tindakan Pembatalan Kelulusan Penubuhan"), it can't get you a Student Pass, since IMI needs its KDN approval letter, in force, with every new application <sup>[179](#o179), [181](#o181), [176](#o176), [52](#o52)</sup>.
+2. <a id="step-1-check-the-institution-and-the-course-item-2"></a>**Check the course is accredited** on the [Malaysian Qualifications Register (MQR)](https://www2.mqa.gov.my/mqr/) of MQA (the Malaysian Qualifications Agency): type the course in "Name of Qualification", choose the level and press Search <sup>[182](#o182)</sup>. Only accredited programmes appear, and only for the campus named; a course run anywhere else is not accredited <sup>[182](#o182)</sup>. "No record" can mean provisional accreditation only, never accredited, or failed <sup>[182](#o182)</sup>.
+3. <a id="step-1-check-the-institution-and-the-course-item-3"></a>**A language or training centre** needs approval from the Ministry of Education (KPM) and the Ministry of Human Resources (KESUMA), plus KDN's permission to take international students <sup>[52](#o52)</sup>, and its students can't work part time or bring family <sup>[52](#o52)</sup>. To check one, contact KPM's Private Education Division: 03-8884 9536, bps@moe.gov.my, Aras 3, Blok E2, Kompleks E, 62604 Putrajaya; it acknowledges enquiries within 3 working days <sup>[183](#o183)</sup>.
 
    > **Need to know**
    > - Is there a public list of KPM- or KESUMA-approved centres allowed to take international students?
    > - Where can you check a KESUMA-approved centre?
 
-4. <a id="step-1-check-the-institution-and-the-course-item-4"></a>**Check you qualify:** 12 years of schooling and a recognised exam <sup>[53](#o53)</sup>, and an English certificate, without which the application may be delayed and the pass won't cover the whole course <sup>[183](#o183)</sup>. The certificates accepted are:
-   - MUET (the Malaysian University English Test) <sup>[183](#o183)</sup>;
-   - IELTS <sup>[183](#o183)</sup>;
-   - TOEFL iBT or Essentials <sup>[183](#o183)</sup>;
-   - PTE Academic <sup>[183](#o183)</sup>;
-   - Cambridge English <sup>[183](#o183)</sup>;
-   - Linguaskill <sup>[183](#o183)</sup>;
-   - OET <sup>[183](#o183)</sup>;
-   - ELS CIEP <sup>[183](#o183)</sup>.
+4. <a id="step-1-check-the-institution-and-the-course-item-4"></a>**Check you qualify:** 12 years of schooling and a recognised exam <sup>[53](#o53)</sup>, and an English certificate, without which the application may be delayed and the pass won't cover the whole course <sup>[184](#o184)</sup>. The certificates accepted are:
+   - MUET (the Malaysian University English Test) <sup>[184](#o184)</sup>;
+   - IELTS <sup>[184](#o184)</sup>;
+   - TOEFL iBT or Essentials <sup>[184](#o184)</sup>;
+   - PTE Academic <sup>[184](#o184)</sup>;
+   - Cambridge English <sup>[184](#o184)</sup>;
+   - Linguaskill <sup>[184](#o184)</sup>;
+   - OET <sup>[184](#o184)</sup>;
+   - ELS CIEP <sup>[184](#o184)</sup>.
 5. <a id="step-1-check-the-institution-and-the-course-item-5"></a>**Check the offer letter is real.** Agents have given Bangladeshi students fake ones <sup>[N350](#n350)</sup>. The institution's international office can confirm by email or phone that it is genuine and the course is running <sup>[N251](#n251)</sup>.
 
    > **Need to know**
@@ -2319,63 +2319,63 @@ Check before you pay anyone: agents earn commission from institutions and push t
 
 ### 5.2 Step 2: Apply from Bangladesh
 
-Apply from outside Malaysia <sup>[52](#o52)</sup>. You or the institution can create the application <sup>[52](#o52)</sup>, but only one you create and pay for yourself on the Education Malaysia website can be refunded to you <sup>[184](#o184)</sup>. You can track it without an agent ([Step 4: Check your visa is real](#step-4-check-your-visa-is-real)) <sup>[185](#o185), [N251](#n251)</sup>.
+Apply from outside Malaysia <sup>[52](#o52)</sup>. You or the institution can create the application <sup>[52](#o52)</sup>, but only one you create and pay for yourself on the Education Malaysia website can be refunded to you <sup>[185](#o185)</sup>. You can track it without an agent ([Step 4: Check your visa is real](#step-4-check-your-visa-is-real)) <sup>[186](#o186), [N251](#n251)</sup>.
 
-1. <a id="step-2-apply-from-bangladesh-item-1"></a>**Get and accept an offer letter;** the form can't be submitted without it <sup>[53](#o53), [183](#o183)</sup>.
+1. <a id="step-2-apply-from-bangladesh-item-1"></a>**Get and accept an offer letter;** the form can't be submitted without it <sup>[53](#o53), [184](#o184)</sup>.
 2. <a id="step-2-apply-from-bangladesh-item-2"></a>**You'll need:**
-   - a 35 x 45 mm photo on white <sup>[183](#o183)</sup>;
-   - your passport's data, visa and observation pages <sup>[183](#o183)</sup>, the passport valid at least 18 months (for a pass covering the whole course, EMGS recommends 12 months beyond the course) <sup>[183](#o183)</sup>;
-   - the offer letter, all pages, as one PDF <sup>[183](#o183), [186 (2019)](#o186)</sup>;
-   - EMGS's Health Declaration Form <sup>[183](#o183)</sup>;
-   - your certificates and transcripts <sup>[183](#o183)</sup>;
-   - your English certificate <sup>[183](#o183)</sup>.
+   - a 35 x 45 mm photo on white <sup>[184](#o184)</sup>;
+   - your passport's data, visa and observation pages <sup>[184](#o184)</sup>, the passport valid at least 18 months (for a pass covering the whole course, EMGS recommends 12 months beyond the course) <sup>[184](#o184)</sup>;
+   - the offer letter, all pages, as one PDF <sup>[184](#o184), [187 (2019)](#o187)</sup>;
+   - EMGS's Health Declaration Form <sup>[184](#o184)</sup>;
+   - your certificates and transcripts <sup>[184](#o184)</sup>;
+   - your English certificate <sup>[184](#o184)</sup>.
 
    Keep your passport: agents have held students' passports to demand more money <sup>[N251](#n251), [N350](#n350)</sup>.
-3. <a id="step-2-apply-from-bangladesh-item-3"></a>**Open an account and apply** on [visa.educationmalaysia.gov.my](https://visa.educationmalaysia.gov.my/) or the EMGS HUB app <sup>[53](#o53)</sup>. Enter the institution and course exactly as in the offer letter, your name exactly as in the two coded lines at the bottom of your passport's data page, and the passport number on the offer letter <sup>[186 (2019)](#o186)</sup>. EMGS then asks the institution to confirm <sup>[186 (2019)](#o186)</sup>.
-4. <a id="step-2-apply-from-bangladesh-item-4"></a>**Pay** in one of three ways <sup>[186 (2019)](#o186)</sup>:
-   - through the institution <sup>[186 (2019)](#o186)</sup>;
-   - by telegraphic transfer (bank-to-bank international transfer): converted to US dollars, plus USD 50 <sup>[186 (2019)](#o186)</sup>;
-   - by Visa or MasterCard on the EMGS site, plus 3% <sup>[186 (2019)](#o186)</sup>.
+3. <a id="step-2-apply-from-bangladesh-item-3"></a>**Open an account and apply** on [visa.educationmalaysia.gov.my](https://visa.educationmalaysia.gov.my/) or the EMGS HUB app <sup>[53](#o53)</sup>. Enter the institution and course exactly as in the offer letter, your name exactly as in the two coded lines at the bottom of your passport's data page, and the passport number on the offer letter <sup>[187 (2019)](#o187)</sup>. EMGS then asks the institution to confirm <sup>[187 (2019)](#o187)</sup>.
+4. <a id="step-2-apply-from-bangladesh-item-4"></a>**Pay** in one of three ways <sup>[187 (2019)](#o187)</sup>:
+   - through the institution <sup>[187 (2019)](#o187)</sup>;
+   - by telegraphic transfer (bank-to-bank international transfer): converted to US dollars, plus USD 50 <sup>[187 (2019)](#o187)</sup>;
+   - by Visa or MasterCard on the EMGS site, plus 3% <sup>[187 (2019)](#o187)</sup>.
 
    Tuition handed to agents has failed to reach institutions <sup>[N350](#n350)</sup>. EMGS's [fee calculator](https://visa.educationmalaysia.gov.my/student-visa/calculate-application-fees) gives, for a new application at a university or private higher education institution:
-   - processing: RM1,728 <sup>[174](#o174)</sup>;
-   - eVAL (electronic Visa Approval Letter, IMI's approval to enter as a student): RM159 <sup>[174](#o174)</sup>;
-   - medical screening in Malaysia: RM340 (RM350 in Sarawak) <sup>[174](#o174)</sup>;
-   - Student Pass: RM60 <sup>[174](#o174)</sup>;
-   - i-Kad (student identity card): RM50, or RM60.60 couriered <sup>[174](#o174)</sup>;
-   - EMGS health insurance: RM498 to RM644, or a policy through your institution <sup>[174](#o174)</sup>;
-   - visa: RM20 <sup>[187](#o187)</sup>.
+   - processing: RM1,728 <sup>[175](#o175)</sup>;
+   - eVAL (electronic Visa Approval Letter, IMI's approval to enter as a student): RM159 <sup>[175](#o175)</sup>;
+   - medical screening in Malaysia: RM340 (RM350 in Sarawak) <sup>[175](#o175)</sup>;
+   - Student Pass: RM60 <sup>[175](#o175)</sup>;
+   - i-Kad (student identity card): RM50, or RM60.60 couriered <sup>[175](#o175)</sup>;
+   - EMGS health insurance: RM498 to RM644, or a policy through your institution <sup>[175](#o175)</sup>;
+   - visa: RM20 <sup>[188](#o188)</sup>.
 
-   8% service tax is added to processing fees <sup>[174](#o174)</sup>. Public-university students may do the medical at their university <sup>[174](#o174)</sup>. If a card payment fails but your bank took the money, email enquiry@emgs.com.my with the bank's confirmation, transaction ID and application number <sup>[186 (2019)](#o186)</sup>.
-5. <a id="step-2-apply-from-bangladesh-item-5"></a>**Refunds.** The first year's processing and eVAL fees aren't refunded once invoiced; convenience fees and service tax never are <sup>[184](#o184)</sup>. Before the institution decides, you get a full refund if you ask within 90 days of paying <sup>[184](#o184)</sup>, through the online refund form in your account, logged in with the email you applied with; card payments come back by telegraphic transfer <sup>[184](#o184)</sup>.
-6. <a id="step-2-apply-from-bangladesh-item-6"></a>**Lodge the RM750 personal bond** (the Bangladeshi rate) with the institution, which signs a bond with Immigration for you; it is returned when you finish or withdraw without breaking immigration rules <sup>[188 (2023)](#o188), [183](#o183)</sup>. The form can be handed in after arrival, for the Student Pass sticker <sup>[183](#o183)</sup>.
+   8% service tax is added to processing fees <sup>[175](#o175)</sup>. Public-university students may do the medical at their university <sup>[175](#o175)</sup>. If a card payment fails but your bank took the money, email enquiry@emgs.com.my with the bank's confirmation, transaction ID and application number <sup>[187 (2019)](#o187)</sup>.
+5. <a id="step-2-apply-from-bangladesh-item-5"></a>**Refunds.** The first year's processing and eVAL fees aren't refunded once invoiced; convenience fees and service tax never are <sup>[185](#o185)</sup>. Before the institution decides, you get a full refund if you ask within 90 days of paying <sup>[185](#o185)</sup>, through the online refund form in your account, logged in with the email you applied with; card payments come back by telegraphic transfer <sup>[185](#o185)</sup>.
+6. <a id="step-2-apply-from-bangladesh-item-6"></a>**Lodge the RM750 personal bond** (the Bangladeshi rate) with the institution, which signs a bond with Immigration for you; it is returned when you finish or withdraw without breaking immigration rules <sup>[189 (2023)](#o189), [184](#o184)</sup>. The form can be handed in after arrival, for the Student Pass sticker <sup>[184](#o184)</sup>.
 
    > **Need to know**
    > - How and when does the institution take the money?
    > - What receipt do you get?
    > - How do you claim it back?
 
-7. <a id="step-2-apply-from-bangladesh-item-7"></a>**If EMGS asks for more documents,** send them within 14 working days of the return date <sup>[52](#o52)</sup>, or the application closes, and a refund must be asked for within 6 months of closing <sup>[184](#o184)</sup>.
+7. <a id="step-2-apply-from-bangladesh-item-7"></a>**If EMGS asks for more documents,** send them within 14 working days of the return date <sup>[52](#o52)</sup>, or the application closes, and a refund must be asked for within 6 months of closing <sup>[185](#o185)</sup>.
 8. <a id="step-2-apply-from-bangladesh-item-8"></a>**Wait.** EMGS checks your academic papers, then IMI checks your passport and security and issues the eVAL <sup>[52](#o52)</sup>; EMGS's charter is 14 working days for a complete application <sup>[53](#o53)</sup>. If you're refused, see If the visa is refused below.
 
 <a id="step-3-eval-visa-and-arrival-card"></a>
 
 ### 5.3 Step 3: eVAL, visa and arrival card
 
-The eVAL is valid 6 months; you may not enter before it is issued <sup>[53](#o53)</sup>. Then apply on [MyVISA](https://malaysiavisa.imi.gov.my/), from outside Malaysia, for a Single Entry Visa under Visa With Reference (VDR), the category needing an approval letter (the eVAL) <sup>[52](#o52), [53](#o53), [189](#o189), [3](#o3), [4](#o4)</sup>. Account and payment work as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa) <sup>[3](#o3)</sup>; the fee is RM20 <sup>[187](#o187)</sup>.
+The eVAL is valid 6 months; you may not enter before it is issued <sup>[53](#o53)</sup>. Then apply on [MyVISA](https://malaysiavisa.imi.gov.my/), from outside Malaysia, for a Single Entry Visa under Visa With Reference (VDR), the category needing an approval letter (the eVAL) <sup>[52](#o52), [53](#o53), [190](#o190), [3](#o3), [4](#o4)</sup>. Account and payment work as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa) <sup>[3](#o3)</sup>; the fee is RM20 <sup>[188](#o188)</sup>.
 
 > **Need to know**
 > - Does MyVISA's RM105 processing charge apply to students?
 
-Before you fly, register the MDAC (Malaysia Digital Arrival Card) within 3 days before arriving (see [Tourist visa, Step 4: Fill in the Malaysia Digital Arrival Card (MDAC)](#step-4-fill-in-the-malaysia-digital-arrival-card-mdac)) <sup>[4](#o4)</sup>; long-term pass holders are exempt <sup>[126](#o126)</sup>.
+Before you fly, register the MDAC (Malaysia Digital Arrival Card) within 3 days before arriving (see [Tourist visa, Step 4: Fill in the Malaysia Digital Arrival Card (MDAC)](#step-4-fill-in-the-malaysia-digital-arrival-card-mdac)) <sup>[4](#o4)</sup>; long-term pass holders are exempt <sup>[127](#o127)</sup>.
 
 <a id="step-4-check-your-visa-is-real"></a>
 
 ### 5.4 Step 4: Check your visa is real
 
-1. <a id="step-4-check-your-visa-is-real-item-1"></a>**Check the eVAL on EMGS's own tracker.** On [visa.educationmalaysia.gov.my](https://visa.educationmalaysia.gov.my/): Student Visa, Track My Application, enter passport number and nationality, tick the terms box, press Track My Application <sup>[185](#o185)</sup>. The Immigration Department's (IMI) own status page sends Student Pass checks to EMGS, so this tracker is the official check <sup>[190](#o190)</sup>.
-2. <a id="step-4-check-your-visa-is-real-item-2"></a>**At 70%** Immigration has approved your eVAL; download it as a PDF from your own EMGS account, so the copy you carry comes straight from EMGS <sup>[N351](#n351)</sup>. If the tracker does not show approval or progress stops, ask the institution's international office, which must confirm your application, or EMGS via [educationmalaysia.gov.my/get-in-touch/contact-us](https://educationmalaysia.gov.my/get-in-touch/contact-us) <sup>[186 (2019)](#o186), [191](#o191)</sup>.
-3. <a id="step-4-check-your-visa-is-real-item-3"></a>**Check the MyVISA visa** from [Step 3: eVAL, visa and arrival card](#step-3-eval-visa-and-arrival-card) with passport number and sticker number, as in [Tourist visa, Step 3: Check your visa is real](#step-3-check-your-visa-is-real) <sup>[192](#o192)</sup>.
+1. <a id="step-4-check-your-visa-is-real-item-1"></a>**Check the eVAL on EMGS's own tracker.** On [visa.educationmalaysia.gov.my](https://visa.educationmalaysia.gov.my/): Student Visa, Track My Application, enter passport number and nationality, tick the terms box, press Track My Application <sup>[186](#o186)</sup>. The Immigration Department's (IMI) own status page sends Student Pass checks to EMGS, so this tracker is the official check <sup>[191](#o191)</sup>.
+2. <a id="step-4-check-your-visa-is-real-item-2"></a>**At 70%** Immigration has approved your eVAL; download it as a PDF from your own EMGS account, so the copy you carry comes straight from EMGS <sup>[N351](#n351)</sup>. If the tracker does not show approval or progress stops, ask the institution's international office, which must confirm your application, or EMGS via [educationmalaysia.gov.my/get-in-touch/contact-us](https://educationmalaysia.gov.my/get-in-touch/contact-us) <sup>[187 (2019)](#o187), [192](#o192)</sup>.
+3. <a id="step-4-check-your-visa-is-real-item-3"></a>**Check the MyVISA visa** from [Step 3: eVAL, visa and arrival card](#step-3-eval-visa-and-arrival-card) with passport number and sticker number, as in [Tourist visa, Step 3: Check your visa is real](#step-3-check-your-visa-is-real) <sup>[193](#o193)</sup>.
 
 > **Need to know**
 > - Is there an official way to check an eVAL PDF itself (for example a reference number or QR code), beyond the EMGS tracker status?
@@ -2384,13 +2384,13 @@ Before you fly, register the MDAC (Malaysia Digital Arrival Card) within 3 days 
 
 ### 5.5 After you arrive
 
-1. <a id="after-you-arrive-1-item-1"></a>**At Kuala Lumpur International Airport (KLIA),** go to EMGS's 24-hour International Student Arrival Centre (ISAC) before immigration (Terminal 1: Level 3 arrival hall; Terminal 2: Level 3A after the Skybridge); its staff help you through immigration, with priority lanes for students <sup>[193](#o193)</sup>.
+1. <a id="after-you-arrive-1-item-1"></a>**At Kuala Lumpur International Airport (KLIA),** go to EMGS's 24-hour International Student Arrival Centre (ISAC) before immigration (Terminal 1: Level 3 arrival hall; Terminal 2: Level 3A after the Skybridge); its staff help you through immigration, with priority lanes for students <sup>[194](#o194)</sup>.
 
    > **Need to know**
    > - Which documents does ISAC ask to see?
    > - Does ISAC charge anything?
 
-2. <a id="after-you-arrive-1-item-2"></a>**Within 7 working days do the medical** at an EMGS panel clinic, listed on EMGS's site and app; without it EMGS can't start your pass <sup>[194](#o194), [195](#o195)</sup>. If you fail, appeal at the same clinic within 3 days of being told <sup>[53](#o53)</sup>; if that fails, ask for any refund within 90 days of EMGS's notice <sup>[184](#o184)</sup>.
+2. <a id="after-you-arrive-1-item-2"></a>**Within 7 working days do the medical** at an EMGS panel clinic, listed on EMGS's site and app; without it EMGS can't start your pass <sup>[195](#o195), [196](#o196)</sup>. If you fail, appeal at the same clinic within 3 days of being told <sup>[53](#o53)</sup>; if that fails, ask for any refund within 90 days of EMGS's notice <sup>[185](#o185)</sup>.
 
    > **Need to know**
    > - How do you book the medical?
@@ -2398,19 +2398,19 @@ Before you fly, register the MDAC (Malaysia Digital Arrival Card) within 3 days 
    > - Which documents does the medical appeal need?
    > - What are the medical appeal's possible outcomes?
 
-3. <a id="after-you-arrive-1-item-3"></a>**The institution gets your pass sticker** with your original passport, its letter, EMGS's support letter, your stamped personal bond and at least 12 months' Malaysian health insurance <sup>[52](#o52)</sup>; IMI's client charter gives 5 working days <sup>[100](#o100)</sup>.
+3. <a id="after-you-arrive-1-item-3"></a>**The institution gets your pass sticker** with your original passport, its letter, EMGS's support letter, your stamped personal bond and at least 12 months' Malaysian health insurance <sup>[52](#o52)</sup>; IMI's client charter gives 5 working days <sup>[101](#o101)</sup>.
 
 <a id="how-long-you-can-stay"></a>
 
 ### 5.6 How long you can stay
 
-The pass usually lasts up to a year, and renewing it needs a CGPA (grade point average) of at least 2.0 and 80% attendance, or an explanation letter from the institution <sup>[53](#o53), [183](#o183)</sup>. Renew as early as 3 months before expiry <sup>[53](#o53)</sup>, yourself or through the institution, on STARS (EMGS's Student Application Registration System) or the EMGS website <sup>[52](#o52), [53](#o53)</sup>. You'll need:
+The pass usually lasts up to a year, and renewing it needs a CGPA (grade point average) of at least 2.0 and 80% attendance, or an explanation letter from the institution <sup>[53](#o53), [184](#o184)</sup>. Renew as early as 3 months before expiry <sup>[53](#o53)</sup>, yourself or through the institution, on STARS (EMGS's Student Application Registration System) or the EMGS website <sup>[52](#o52), [53](#o53)</sup>. You'll need:
 
-- a 35 x 45 mm photo on white <sup>[183](#o183)</sup>;
-- copies of your passport's data, visa and observation pages <sup>[183](#o183)</sup>;
-- your certificates and transcripts <sup>[183](#o183)</sup>.
+- a 35 x 45 mm photo on white <sup>[184](#o184)</sup>;
+- copies of your passport's data, visa and observation pages <sup>[184](#o184)</sup>;
+- your certificates and transcripts <sup>[184](#o184)</sup>.
 
-Renewal costs RM270 to EMGS (private institution) and RM60 to IMI <sup>[174](#o174), [52](#o52)</sup>. Breaking any condition can get the pass cancelled <sup>[52](#o52)</sup>.
+Renewal costs RM270 to EMGS (private institution) and RM60 to IMI <sup>[175](#o175), [52](#o52)</sup>. Breaking any condition can get the pass cancelled <sup>[52](#o52)</sup>.
 
 > **Need to know**
 > - How long does a renewal take?
@@ -2452,7 +2452,7 @@ Go in person with an institution representative to IMI's Student Pass Unit at he
 
 ### 5.8 Bringing your family
 
-A Bangladeshi bachelor's student can't bring family: the Student Pass rules give dependants only to master's and PhD students <sup>[52](#o52), [53](#o53)</sup>. Immigration's Long-Term Social Visit Pass page separately lists a category for close family of a foreign student without naming a study level <sup>[196](#o196)</sup>.
+A Bangladeshi bachelor's student can't bring family: the Student Pass rules give dependants only to master's and PhD students <sup>[52](#o52), [53](#o53)</sup>. Immigration's Long-Term Social Visit Pass page separately lists a category for close family of a foreign student without naming a study level <sup>[197](#o197)</sup>.
 
 > **Need to know**
 > - Can the spouse or child of a bachelor's student get the Long-Term Social Visit Pass for a foreign student's close family?
@@ -2470,11 +2470,11 @@ A master's or PhD student may bring a spouse, children under 18, disabled childr
 
 Bring the originals; incomplete applications aren't processed <sup>[52](#o52)</sup>. Bangla documents need a certified translation; a dependant already in Malaysia needs relationship documents certified by the Bangladesh High Commission <sup>[52](#o52)</sup>. The costs:
 
-- EMGS: RM250 per dependant (RM140 to renew) <sup>[197](#o197)</sup>;
-- insurance, bought by each dependant <sup>[197](#o197)</sup>;
+- EMGS: RM250 per dependant (RM140 to renew) <sup>[198](#o198)</sup>;
+- insurance, bought by each dependant <sup>[198](#o198)</sup>;
 - IMI: RM90 for the Long-Term Social Visit Pass <sup>[52](#o52)</sup>.
 
-For a child born in Malaysia <sup>[157](#o157)</sup>, see [Having a child in Malaysia](#having-a-child-in-malaysia).
+For a child born in Malaysia <sup>[158](#o158)</sup>, see [Having a child in Malaysia](#having-a-child-in-malaysia).
 
 > **Need to know**
 > - How long does a dependant's application take?
@@ -2485,7 +2485,7 @@ For a child born in Malaysia <sup>[157](#o157)</sup>, see [Having a child in Mal
 
 ### 5.9 If the visa is refused
 
-You can appeal, through the institution's international office, which handles the appeal or a new application with corrected documents <sup>[184](#o184), [N351](#n351)</sup>. Ask EMGS for any refund within 90 days of its refusal notice <sup>[184](#o184)</sup>; the first year's processing and eVAL fees aren't refunded once invoiced ([Step 2, item 5: Refunds](#step-2-apply-from-bangladesh-item-5)) <sup>[184](#o184)</sup>.
+You can appeal, through the institution's international office, which handles the appeal or a new application with corrected documents <sup>[185](#o185), [N351](#n351)</sup>. Ask EMGS for any refund within 90 days of its refusal notice <sup>[185](#o185)</sup>; the first year's processing and eVAL fees aren't refunded once invoiced ([Step 2, item 5: Refunds](#step-2-apply-from-bangladesh-item-5)) <sup>[185](#o185)</sup>.
 
 > **Need to know**
 > - What is the appeal form?
@@ -2504,18 +2504,18 @@ Agents have charged families Tk 6 to 8 lakh or more for admission and a visa, st
 
 **If an agent cheated you or holds your passport,** in this order:
 
-1. <a id="done-to-students-item-1"></a>**Bangladesh police.** Register on [gd.police.gov.bd](https://gd.police.gov.bd/) or the Online GD app with your NID, a mobile number (for a one-time code) and a live photo; pick the district and station, describe what happened, when and where, and attach receipts and messages <sup>[108](#o108)</sup>. A GD (General Diary) comes back as a digital copy with its number and the investigating officer's details; for a case, take the printout or complaint code to that station <sup>[108](#o108)</sup>. Or call the CID (Criminal Investigation Department) hotline, 01320-019999, or control room, 01320-019998, which wants to hear of anyone holding passports or demanding unusual visa sums <sup>[198](#o198), [N247](#n247)</sup>.
-2. <a id="done-to-students-item-2"></a>**The Ministry of Expatriates' Welfare's Complaint Resolution Cell,** minister.expat@gmail.com <sup>[199](#o199)</sup>. Sample: "My son [name, passport no.] paid [agency, address] Tk [amount] on [dates] for admission to [institution] in Malaysia. The fees were not paid and the agency holds his passport. Receipts attached. Please help recover the passport and money."
+1. <a id="done-to-students-item-1"></a>**Bangladesh police.** Register on [gd.police.gov.bd](https://gd.police.gov.bd/) or the Online GD app with your NID, a mobile number (for a one-time code) and a live photo; pick the district and station, describe what happened, when and where, and attach receipts and messages <sup>[109](#o109)</sup>. A GD (General Diary) comes back as a digital copy with its number and the investigating officer's details; for a case, take the printout or complaint code to that station <sup>[109](#o109)</sup>. Or call the CID (Criminal Investigation Department) hotline, 01320-019999, or control room, 01320-019998, which wants to hear of anyone holding passports or demanding unusual visa sums <sup>[199](#o199), [N247](#n247)</sup>.
+2. <a id="done-to-students-item-2"></a>**The Ministry of Expatriates' Welfare's Complaint Resolution Cell,** minister.expat@gmail.com <sup>[200](#o200)</sup>. Sample: "My son [name, passport no.] paid [agency, address] Tk [amount] on [dates] for admission to [institution] in Malaysia. The fees were not paid and the agency holds his passport. Receipts attached. Please help recover the passport and money."
 
    > **Need to know**
    > - Does the Ministry act on complaints about education agents, which hold no recruiting licence?
 
-3. <a id="done-to-students-item-3"></a>**In Malaysia,** the Bangladesh High Commission's consular wing: consular.kualalumpur@gmail.com, +603 2604 0946, mission.kualalumpur@mofa.gov.bd, No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur <sup>[111](#o111), [125](#o125)</sup>. In an emergency call 999 (free) for the Royal Malaysia Police <sup>[200](#o200)</sup>.
+3. <a id="done-to-students-item-3"></a>**In Malaysia,** the Bangladesh High Commission's consular wing: consular.kualalumpur@gmail.com, +603 2604 0946, mission.kualalumpur@mofa.gov.bd, No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur <sup>[112](#o112), [126](#o126)</sup>. In an emergency call 999 (free) for the Royal Malaysia Police <sup>[201](#o201)</sup>.
 
    > **Need to know**
    > - Does the High Commission help students recover passports held by agents?
 
-4. <a id="done-to-students-item-4"></a>**Against the institution,** KPT's SiSPAA complaints system, [mohe.spab.gov.my](https://mohe.spab.gov.my/eApps/system/index.do) <sup>[201](#o201), [202](#o202)</sup>: register ("Daftar Baharu"), log in, choose "Aduan/Maklum Balas Baharu"; "Semak Aduan/Maklum Balas" shows progress <sup>[202](#o202), [203](#o203)</sup>. Give full name, passport number, phone and email, and attach the offer letter and receipts, or KPT may reject it; it doesn't take private money disputes with agents <sup>[202](#o202)</sup>.
+4. <a id="done-to-students-item-4"></a>**Against the institution,** KPT's SiSPAA complaints system, [mohe.spab.gov.my](https://mohe.spab.gov.my/eApps/system/index.do) <sup>[202](#o202), [203](#o203)</sup>: register ("Daftar Baharu"), log in, choose "Aduan/Maklum Balas Baharu"; "Semak Aduan/Maklum Balas" shows progress <sup>[203](#o203), [204](#o204)</sup>. Give full name, passport number, phone and email, and attach the offer letter and receipts, or KPT may reject it; it doesn't take private money disputes with agents <sup>[203](#o203)</sup>.
 
    > **Need to know**
    > - How long does KPT take to reply?
@@ -2550,7 +2550,7 @@ The school's representative, a parent or a legal guardian applies, new or renewa
 - for a government or aided school, the state or district education office's approval letter <sup>[52](#o52)</sup>;
 - the originals <sup>[52](#o52)</sup>.
 
-It costs RM60 plus the visa fee <sup>[52](#o52)</sup>; IMI's client charter gives 5 working days <sup>[100](#o100)</sup>. The child's parents, legal guardian or adoptive parents, and siblings under 7 may get a Long-Term Social Visit Pass as companions, at RM90, with no work or business <sup>[52](#o52)</sup>.
+It costs RM60 plus the visa fee <sup>[52](#o52)</sup>; IMI's client charter gives 5 working days <sup>[101](#o101)</sup>. The child's parents, legal guardian or adoptive parents, and siblings under 7 may get a Long-Term Social Visit Pass as companions, at RM90, with no work or business <sup>[52](#o52)</sup>.
 
 > **Need to know**
 > - Which extra documents do international and private schools need?
@@ -2560,7 +2560,7 @@ It costs RM60 plus the visa fee <sup>[52](#o52)</sup>; IMI's client charter give
 
 ## 6 Tourist visa (social visit)
 
-Bangladeshis need an eVISA to visit for tourism, family or short business, and may stay up to 30 days <sup>[3](#o3), [61](#o61)</sup>. Ordinary visits get a single-entry visa; multiple-entry is only for business, medical treatment, Fly & Cruise and wedding tourism <sup>[3](#o3)</sup>. It never allows work or study (see [Can you work?](#can-you-work-1)) <sup>[204](#o204)</sup>. People in the tourism sector told Prothom Alo in May 2026 that Malaysia was not giving eVISAs to Bangladeshis on new passports, only to those with earlier travel experience <sup>[N356](#n356)</sup>.
+Bangladeshis need an eVISA to visit for tourism, family or short business, and may stay up to 30 days <sup>[3](#o3), [61](#o61)</sup>. Ordinary visits get a single-entry visa; multiple-entry is only for business, medical treatment, Fly & Cruise and wedding tourism <sup>[3](#o3)</sup>. It never allows work or study (see [Can you work?](#can-you-work-1)) <sup>[205](#o205)</sup>. People in the tourism sector told Prothom Alo in May 2026 that Malaysia was not giving eVISAs to Bangladeshis on new passports, only to those with earlier travel experience <sup>[N356](#n356)</sup>.
 
 <a id="step-1-prepare"></a>
 
@@ -2583,24 +2583,24 @@ Merge several files for one upload field into one <sup>[3](#o3)</sup>.
 
 ### 6.2 Step 2: Apply on MyVISA
 
-1. <a id="step-2-apply-on-myvisa-item-1"></a>**Use only [malaysiavisa.imi.gov.my](https://malaysiavisa.imi.gov.my/),** IMI's only official eVISA site; you can't apply from inside Malaysia, and third-party applications can't be verified <sup>[3](#o3)</sup>. If an agent applies, only the agent sees the status, and IMI takes no responsibility <sup>[3](#o3)</sup>; agents in Bangladesh charge Tk 5,000 to 8,000 for an eVISA you can apply for yourself <sup>[N357](#n357)</sup>. MyVISA has shut for weeks at a time (from 10 February 2026 and again in July 2026), suspending all applications and approvals until a notice says it is back <sup>[N358](#n358), [205](#o205), [206](#o206)</sup>.
+1. <a id="step-2-apply-on-myvisa-item-1"></a>**Use only [malaysiavisa.imi.gov.my](https://malaysiavisa.imi.gov.my/),** IMI's only official eVISA site; you can't apply from inside Malaysia, and third-party applications can't be verified <sup>[3](#o3)</sup>. If an agent applies, only the agent sees the status, and IMI takes no responsibility <sup>[3](#o3)</sup>; agents in Bangladesh charge Tk 5,000 to 8,000 for an eVISA you can apply for yourself <sup>[N357](#n357)</sup>. MyVISA has shut for weeks at a time (from 10 February 2026 and again in July 2026), suspending all applications and approvals until a notice says it is back <sup>[N358](#n358), [206](#o206), [207](#o207)</sup>.
 2. <a id="step-2-apply-on-myvisa-item-2"></a>**Open an account:** under Individual, Sign Up, fill in the form and CAPTCHA (picture code); change the emailed temporary password at first login <sup>[3](#o3)</sup>. Log in with email, the emailed 6-digit code and password <sup>[3](#o3)</sup>. One account holds 5 applications, for up to 5 people <sup>[3](#o3)</sup>.
-3. <a id="step-2-apply-on-myvisa-item-3"></a>**Apply on a weekday, 9 am to 5 pm Bangladesh time** (the only hours open to Bangladesh) <sup>[207](#o207)</sup>, at least 14 days before travel <sup>[3](#o3)</sup>. Write your name exactly as in your passport; with no surname, leave Surname blank or put the full name in Given Name <sup>[3](#o3)</sup>. Unpaid drafts expire after 7 working days <sup>[4](#o4)</sup>.
-4. <a id="step-2-apply-on-myvisa-item-4"></a>**Pay** RM20 visa fee, RM105 processing and 0.8% (card) or 1.7% (e-wallet) convenience charge; nothing is refunded, even on refusal <sup>[3](#o3), [187](#o187)</sup>. Visa agencies add their own fee <sup>[61](#o61)</sup>.
-5. <a id="step-2-apply-on-myvisa-item-5"></a>**Watch the status** <sup>[204](#o204)</sup>:
-   - "Document Submission or Information Update Required": upload what is asked <sup>[204](#o204)</sup>.
-   - "Interview Requested": confirm and attend, online or in person as the High Commission sets <sup>[204](#o204)</sup>.
-   - No response in 5 days means automatic rejection <sup>[204](#o204)</sup>.
+3. <a id="step-2-apply-on-myvisa-item-3"></a>**Apply on a weekday, 9 am to 5 pm Bangladesh time** (the only hours open to Bangladesh) <sup>[208](#o208)</sup>, at least 14 days before travel <sup>[3](#o3)</sup>. Write your name exactly as in your passport; with no surname, leave Surname blank or put the full name in Given Name <sup>[3](#o3)</sup>. Unpaid drafts expire after 7 working days <sup>[4](#o4)</sup>.
+4. <a id="step-2-apply-on-myvisa-item-4"></a>**Pay** RM20 visa fee, RM105 processing and 0.8% (card) or 1.7% (e-wallet) convenience charge; nothing is refunded, even on refusal <sup>[3](#o3), [188](#o188)</sup>. Visa agencies add their own fee <sup>[61](#o61)</sup>.
+5. <a id="step-2-apply-on-myvisa-item-5"></a>**Watch the status** <sup>[205](#o205)</sup>:
+   - "Document Submission or Information Update Required": upload what is asked <sup>[205](#o205)</sup>.
+   - "Interview Requested": confirm and attend, online or in person as the High Commission sets <sup>[205](#o205)</sup>.
+   - No response in 5 days means automatic rejection <sup>[205](#o205)</sup>.
 
-   A decision takes 2 to 7 working days, restarting after any re-upload <sup>[3](#o3), [204](#o204)</sup>.
-6. <a id="step-2-apply-on-myvisa-item-6"></a>**Download and print the eVISA** (Actions, Download eVISA) <sup>[3](#o3)</sup>. It allows one journey within 6 months of issue, whatever the travel date in that window <sup>[204](#o204), [3](#o3)</sup>; it cancels any earlier visa still active <sup>[3](#o3)</sup>. A wrong detail from your own mistake means applying and paying again <sup>[204](#o204)</sup>.
-7. <a id="step-2-apply-on-myvisa-item-7"></a>**If refused,** there is no appeal, and no reason need be given; you can reapply and pay again <sup>[3](#o3), [51](#o51)</sup>. Questions and complaints: High Commission of Malaysia, Dhaka, dhaka@imi.gov.my (visa section), +88 02 4108 1918 (visa), House 19, Road 6, Baridhara Diplomatic Enclave, Sunday to Thursday 8.30 am to 4.30 pm <sup>[51](#o51), [112](#o112)</sup>.
+   A decision takes 2 to 7 working days, restarting after any re-upload <sup>[3](#o3), [205](#o205)</sup>.
+6. <a id="step-2-apply-on-myvisa-item-6"></a>**Download and print the eVISA** (Actions, Download eVISA) <sup>[3](#o3)</sup>. It allows one journey within 6 months of issue, whatever the travel date in that window <sup>[205](#o205), [3](#o3)</sup>; it cancels any earlier visa still active <sup>[3](#o3)</sup>. A wrong detail from your own mistake means applying and paying again <sup>[205](#o205)</sup>.
+7. <a id="step-2-apply-on-myvisa-item-7"></a>**If refused,** there is no appeal, and no reason need be given; you can reapply and pay again <sup>[3](#o3), [51](#o51)</sup>. Questions and complaints: High Commission of Malaysia, Dhaka, dhaka@imi.gov.my (visa section), +88 02 4108 1918 (visa), House 19, Road 6, Baridhara Diplomatic Enclave, Sunday to Thursday 8.30 am to 4.30 pm <sup>[51](#o51), [113](#o113)</sup>.
 
 <a id="step-3-check-your-visa-is-real"></a>
 
 ### 6.3 Step 3: Check your visa is real
 
-At [malaysiavisa.imi.gov.my/evisa/check-evisa](https://malaysiavisa.imi.gov.my/evisa/check-evisa) enter your passport number, the visa sticker number and the CAPTCHA <sup>[192](#o192)</sup>; only official-site applications can be checked <sup>[3](#o3)</sup>.
+At [malaysiavisa.imi.gov.my/evisa/check-evisa](https://malaysiavisa.imi.gov.my/evisa/check-evisa) enter your passport number, the visa sticker number and the CAPTCHA <sup>[193](#o193)</sup>; only official-site applications can be checked <sup>[3](#o3)</sup>.
 
 > **Need to know**
 > - What does a genuine eVISA look like?
@@ -2610,10 +2610,10 @@ At [malaysiavisa.imi.gov.my/evisa/check-evisa](https://malaysiavisa.imi.gov.my/e
 
 ### 6.4 Step 4: Fill in the Malaysia Digital Arrival Card (MDAC)
 
-1. <a id="step-4-fill-in-the-malaysia-digital-arrival-card-mdac-item-1"></a>**Submit it within 3 days before arrival,** the submission day included <sup>[4](#o4), [129](#o129)</sup>, only at [imigresen-online.imi.gov.my/mdac/main](https://imigresen-online.imi.gov.my/mdac/main), which lists no fee <sup>[128](#o128)</sup>. Fake sites charge, such as malaysiacard.com (USD 29.99), and appear as sponsored search results <sup>[127 (2024)](#o127), [N313](#n313)</sup>.
-2. <a id="step-4-fill-in-the-malaysia-digital-arrival-card-mdac-item-2"></a>**Fill in** your name, passport number, date and place of birth, nationality, sex, passport expiry, email, mobile, arrival and departure dates, flight number, mode of travel and last airport of departure <sup>[129](#o129)</sup>.
-3. <a id="step-4-fill-in-the-malaysia-digital-arrival-card-mdac-item-3"></a>**Check it** under "Check Registration" with passport number, nationality and PIN <sup>[208](#o208)</sup>.
-4. <a id="step-4-fill-in-the-malaysia-digital-arrival-card-mdac-item-4"></a>**Show it** with your passport at immigration <sup>[128](#o128)</sup>.
+1. <a id="step-4-fill-in-the-malaysia-digital-arrival-card-mdac-item-1"></a>**Submit it within 3 days before arrival,** the submission day included <sup>[4](#o4), [130](#o130)</sup>, only at [imigresen-online.imi.gov.my/mdac/main](https://imigresen-online.imi.gov.my/mdac/main), which lists no fee <sup>[129](#o129)</sup>. Fake sites charge, such as malaysiacard.com (USD 29.99), and appear as sponsored search results <sup>[128 (2024)](#o128), [N313](#n313)</sup>.
+2. <a id="step-4-fill-in-the-malaysia-digital-arrival-card-mdac-item-2"></a>**Fill in** your name, passport number, date and place of birth, nationality, sex, passport expiry, email, mobile, arrival and departure dates, flight number, mode of travel and last airport of departure <sup>[130](#o130)</sup>.
+3. <a id="step-4-fill-in-the-malaysia-digital-arrival-card-mdac-item-3"></a>**Check it** under "Check Registration" with passport number, nationality and PIN <sup>[209](#o209)</sup>.
+4. <a id="step-4-fill-in-the-malaysia-digital-arrival-card-mdac-item-4"></a>**Show it** with your passport at immigration <sup>[129](#o129)</sup>.
 
 <a id="step-5-at-the-border"></a>
 
@@ -2621,7 +2621,7 @@ At [malaysiavisa.imi.gov.my/evisa/check-evisa](https://malaysiavisa.imi.gov.my/e
 
 A visa doesn't guarantee entry. Bangladeshis holding valid tourist visas are regularly turned back at KLIA for fake hotel bookings, no return ticket, too little money or no satisfactory reason <sup>[N359](#n359), [N360](#n360), [N248](#n248)</sup>; travellers are told to carry RM500 to RM1,000, and officers may check phone photos <sup>[N361](#n361)</sup>. Those refused go on a "Not to Land" list and the airline returns them within about 24 hours <sup>[N271](#n271), [N362 (2023)](#n362)</sup>.
 
-**At the Malaysian airport,** the officer checks passport, eVISA, MDAC, return ticket and paid accommodation <sup>[3](#o3), [128](#o128)</sup>. You can be refused if you can't explain your plans, or can't prove you aren't a "prohibited immigrant", which includes lacking means of support <sup>[3](#o3), [51](#o51), [209](#o209), [39 (2006)](#o39)</sup>. Autogates aren't open to Bangladeshis <sup>[59](#o59)</sup>.
+**At the Malaysian airport,** the officer checks passport, eVISA, MDAC, return ticket and paid accommodation <sup>[3](#o3), [129](#o129)</sup>. You can be refused if you can't explain your plans, or can't prove you aren't a "prohibited immigrant", which includes lacking means of support <sup>[3](#o3), [51](#o51), [210](#o210), [39 (2006)](#o39)</sup>. Autogates aren't open to Bangladeshis <sup>[59](#o59)</sup>.
 
 **If refused entry:** the Immigration Act's appeal to the Minister covers only Permit holders, not visitors <sup>[39 (2006)](#o39)</sup>.
 
@@ -2641,7 +2641,7 @@ A visa doesn't guarantee entry. Bangladeshis holding valid tourist visas are reg
 
 ### 6.6 Can you work?
 
-A visit pass allows no work, work training or study <sup>[204](#o204), [51](#o51)</sup> and lapses once its conditions are broken <sup>[39 (2006)](#o39)</sup>. Overstaying brings fines and can bar re-entry for a set period <sup>[3](#o3)</sup>. A visit pass is extended only for illness, an accident or war at home, with evidence and a return ticket, by applying in person on Form IMM.55 <sup>[210](#o210)</sup>. A directive of 8 June 2026 ordered a nationwide multi-agency crackdown on people working on tourist, student and other short passes <sup>[N364](#n364)</sup>.
+A visit pass allows no work, work training or study <sup>[205](#o205), [51](#o51)</sup> and lapses once its conditions are broken <sup>[39 (2006)](#o39)</sup>. Overstaying brings fines and can bar re-entry for a set period <sup>[3](#o3)</sup>. A visit pass is extended only for illness, an accident or war at home, with evidence and a return ticket, by applying in person on Form IMM.55 <sup>[211](#o211)</sup>. A directive of 8 June 2026 ordered a nationwide multi-agency crackdown on people working on tourist, student and other short passes <sup>[N364](#n364)</sup>.
 
 <a id="if-the-visa-is-refused-1"></a>
 
@@ -2661,14 +2661,14 @@ Anyone selling you a job on a tourist visa is cheating you (see [Can you work?](
 
 **If someone sold you a "job on a tourist visa", holds your passport, or holds you in Malaysia,** in this order:
 
-1. <a id="done-to-travellers-item-1"></a>**Held or in danger in Malaysia:** call 999 for the Royal Malaysia Police (PDRM) <sup>[200](#o200)</sup>, then the Bangladesh High Commission's consular wing, +603 2604 0946, consular.kualalumpur@gmail.com <sup>[111](#o111)</sup>.
-2. <a id="done-to-travellers-item-2"></a>**Family calls the Probashi call centre** of WEWB (the Wage Earners' Welfare Board, the government body for migrant workers' welfare), for problems of migrants and families: 16135 toll free in Bangladesh, +880 9610102030 from abroad, 24 hours <sup>[80](#o80)</sup>.
-3. <a id="done-to-travellers-item-3"></a>**Bangladesh police:** online at [gd.police.gov.bd](https://gd.police.gov.bd/) or at the station (see Student visa (Student Pass), [Done to students, item 1: Bangladesh police](#done-to-students-item-1)), or the CID hotline, 01320-019999, for anyone holding passports or demanding unusual visa sums <sup>[108](#o108), [198](#o198), [N247](#n247)</sup>.
-4. <a id="done-to-travellers-item-4"></a>**Ministry of Expatriates' Welfare and Overseas Employment** (Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000) <sup>[105](#o105)</sup>:
+1. <a id="done-to-travellers-item-1"></a>**Held or in danger in Malaysia:** call 999 for the Royal Malaysia Police (PDRM) <sup>[201](#o201)</sup>, then the Bangladesh High Commission's consular wing, +603 2604 0946, consular.kualalumpur@gmail.com <sup>[112](#o112)</sup>.
+2. <a id="done-to-travellers-item-2"></a>**Family calls the Probashi call centre** of WEWB (the Wage Earners' Welfare Board, the government body for migrant workers' welfare), for problems of migrants and families: 16135 toll free in Bangladesh, +880 9610102030 from abroad, 24 hours <sup>[81](#o81)</sup>.
+3. <a id="done-to-travellers-item-3"></a>**Bangladesh police:** online at [gd.police.gov.bd](https://gd.police.gov.bd/) or at the station (see Student visa (Student Pass), [Done to students, item 1: Bangladesh police](#done-to-students-item-1)), or the CID hotline, 01320-019999, for anyone holding passports or demanding unusual visa sums <sup>[109](#o109), [199](#o199), [N247](#n247)</sup>.
+4. <a id="done-to-travellers-item-4"></a>**Ministry of Expatriates' Welfare and Overseas Employment** (Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000) <sup>[106](#o106)</sup>:
 
-   - **Against a recruiting agency:** email the enforcement branch, sasenforcement@probashi.gov.bd (02-41030255), with your proof, full address and the agency's RL (licence) number and address; free, action within 3 to 5 working days, settled within 30 <sup>[104](#o104)</sup>.
-   - **Against a licensed agency that sent you abroad without permission:** apply to the Secretary with your BMET smart card, ticket, contract and passport copies; free, settled within 60 working days of BMET's recommendation <sup>[104](#o104)</sup>.
-   - **Anything else:** the Complaint Resolution Cell, minister.expat@gmail.com <sup>[199](#o199)</sup>.
+   - **Against a recruiting agency:** email the enforcement branch, sasenforcement@probashi.gov.bd (02-41030255), with your proof, full address and the agency's RL (licence) number and address; free, action within 3 to 5 working days, settled within 30 <sup>[105](#o105)</sup>.
+   - **Against a licensed agency that sent you abroad without permission:** apply to the Secretary with your BMET smart card, ticket, contract and passport copies; free, settled within 60 working days of BMET's recommendation <sup>[105](#o105)</sup>.
+   - **Anything else:** the Complaint Resolution Cell, minister.expat@gmail.com <sup>[200](#o200)</sup>.
 
    Sample: "I, [name, passport no.], paid [agent, address, phone] Tk [amount] on [date] for a job in Malaysia. I was sent on a tourist visa on [date] and [what happened]. Receipts and messages attached."
 5. <a id="done-to-travellers-item-5"></a>**Free legal help:** OKUP (see Student visa (Student Pass), [Done to students, item 5: Free legal help](#done-to-students-item-5)) helps trafficking survivors and migrants' families, helpline 01842773300 <sup>[N355](#n355)</sup>.
@@ -2683,12 +2683,12 @@ Getting a pass by a false statement carries a fine up to RM10,000 or up to 5 yea
 
 ## 7 Family visit sponsored by a Malaysian citizen (VDR)
 
-A Malaysian citizen (the sponsor) can invite a Bangladeshi relative through a VDR (Visa Dengan Rujukan, visa with reference): the sponsor applies in Malaysia, Immigration headquarters approves, and a Malaysian mission issues the visa <sup>[211](#o211), [212 (2023)](#o212), [6](#o6)</sup>. Proof of relationship:
+A Malaysian citizen (the sponsor) can invite a Bangladeshi relative through a VDR (Visa Dengan Rujukan, visa with reference): the sponsor applies in Malaysia, Immigration headquarters approves, and a Malaysian mission issues the visa <sup>[212](#o212), [213 (2023)](#o213), [6](#o6)</sup>. Proof of relationship:
 
-- **Parents or parents-in-law:** the sponsor's spouse's marriage certificate, birth certificate and passport, plus a notarial certificate endorsed by the Malaysian mission and Wisma Putra (Malaysia's foreign ministry) <sup>[211](#o211)</sup>.
-- **A child under 7:** the birth certificate and the sponsor's marriage certificate <sup>[211](#o211)</sup>.
-- **A spouse:** the marriage certificate <sup>[211](#o211)</sup>.
-- **Other relatives:** documentary proof <sup>[211](#o211)</sup>.
+- **Parents or parents-in-law:** the sponsor's spouse's marriage certificate, birth certificate and passport, plus a notarial certificate endorsed by the Malaysian mission and Wisma Putra (Malaysia's foreign ministry) <sup>[212](#o212)</sup>.
+- **A child under 7:** the birth certificate and the sponsor's marriage certificate <sup>[212](#o212)</sup>.
+- **A spouse:** the marriage certificate <sup>[212](#o212)</sup>.
+- **Other relatives:** documentary proof <sup>[212](#o212)</sup>.
 
 No work, work training or study <sup>[51](#o51)</sup>.
 
@@ -2698,21 +2698,21 @@ No work, work training or study <sup>[51](#o51)</sup>.
 
 You'll need:
 
-- a passport valid more than 6 months from travel, every printed page scanned <sup>[212 (2023)](#o212), [3](#o3)</sup>;
-- 2 photos, 3.5 x 5.0 cm <sup>[213](#o213), [212 (2023)](#o212)</sup>;
-- the relationship documents above <sup>[211](#o211)</sup>;
-- for the sponsor's form, your marital history, job in Bangladesh with proof, earlier visits to and work in Malaysia, spouse and children, address and planned length of stay <sup>[212 (2023)](#o212)</sup>.
+- a passport valid more than 6 months from travel, every printed page scanned <sup>[213 (2023)](#o213), [3](#o3)</sup>;
+- 2 photos, 3.5 x 5.0 cm <sup>[214](#o214), [213 (2023)](#o213)</sup>;
+- the relationship documents above <sup>[212](#o212)</sup>;
+- for the sponsor's form, your marital history, job in Bangladesh with proof, earlier visits to and work in Malaysia, spouse and children, address and planned length of stay <sup>[213 (2023)](#o213)</sup>.
 
-1. <a id="step-1-send-your-papers-to-the-sponsor-item-1"></a>**Send the sponsor copies of everything,** with your name in capitals, sex, place and country of birth, date of birth, nationality and passport details exactly as in your passport, for Form Imm.12 <sup>[213](#o213)</sup>. Ask the sponsor to name the High Commission in Dhaka as the issuing mission <sup>[212 (2023)](#o212), [112](#o112)</sup>.
+1. <a id="step-1-send-your-papers-to-the-sponsor-item-1"></a>**Send the sponsor copies of everything,** with your name in capitals, sex, place and country of birth, date of birth, nationality and passport details exactly as in your passport, for Form Imm.12 <sup>[214](#o214)</sup>. Ask the sponsor to name the High Commission in Dhaka as the issuing mission <sup>[213 (2023)](#o213), [113](#o113)</sup>.
 
-2. <a id="step-1-send-your-papers-to-the-sponsor-item-2"></a>**Parents or parents-in-law: also get the notarial certificate endorsed** <sup>[211](#o211)</sup> at the High Commission of Malaysia in Dhaka (contacts in [Tourist visa, Step 2, item 7](#step-2-apply-on-myvisa-item-7)) and at Wisma Putra. Wisma Putra's Consular Division takes documents walk-in from the person or a representative with ID, usually ready the same or next working day: Wisma Putra No 1, Jalan Wisma Putra, Precinct 2, 62602 Putrajaya; 03-8000 8000; sah_admin@kln.gov.my; Monday to Thursday 8.30 am to 4 pm, Friday 8.30 to 12 and 2.45 to 4 pm <sup>[214 (2023)](#o214)</sup>. Non-English documents need an English translation <sup>[214 (2023)](#o214)</sup>.
+2. <a id="step-1-send-your-papers-to-the-sponsor-item-2"></a>**Parents or parents-in-law: also get the notarial certificate endorsed** <sup>[212](#o212)</sup> at the High Commission of Malaysia in Dhaka (contacts in [Tourist visa, Step 2, item 7](#step-2-apply-on-myvisa-item-7)) and at Wisma Putra. Wisma Putra's Consular Division takes documents walk-in from the person or a representative with ID, usually ready the same or next working day: Wisma Putra No 1, Jalan Wisma Putra, Precinct 2, 62602 Putrajaya; 03-8000 8000; sah_admin@kln.gov.my; Monday to Thursday 8.30 am to 4 pm, Friday 8.30 to 12 and 2.45 to 4 pm <sup>[215 (2023)](#o215)</sup>. Non-English documents need an English translation <sup>[215 (2023)](#o215)</sup>.
 
    > **Need to know**
    > - What must the certificate state?
    > - Which notary may make it?
    > - What are the endorsement fees in Dhaka and Putrajaya?
    > - How long does endorsement take in Dhaka and Putrajaya?
-   > - Must the Bangladesh High Commission in Kuala Lumpur authenticate it first (Wisma Putra's general rule for documents from abroad) <sup>[214 (2023)](#o214)</sup>?
+   > - Must the Bangladesh High Commission in Kuala Lumpur authenticate it first (Wisma Putra's general rule for documents from abroad) <sup>[215 (2023)](#o215)</sup>?
    > - Can the sponsor take it to Wisma Putra?
 
 <a id="step-2-the-sponsor-applies-in-malaysia"></a>
@@ -2721,21 +2721,21 @@ You'll need:
 
 You'll need (the sponsor):
 
-- MyKad (Malaysian identity card) <sup>[212 (2023)](#o212)</sup>;
-- the 3 latest payslips showing RM2,000 a month or more, or, if self-employed, the SSM (Companies Commission of Malaysia) business registration and 3 months' bank statements <sup>[212 (2023)](#o212), [211](#o211)</sup>;
-- an employer's confirmation letter <sup>[212 (2023)](#o212), [211](#o211)</sup>;
-- the papers from [Step 1: Send your papers to the sponsor](#step-1-send-your-papers-to-the-sponsor) <sup>[212 (2023)](#o212)</sup>.
+- MyKad (Malaysian identity card) <sup>[213 (2023)](#o213)</sup>;
+- the 3 latest payslips showing RM2,000 a month or more, or, if self-employed, the SSM (Companies Commission of Malaysia) business registration and 3 months' bank statements <sup>[213 (2023)](#o213), [212](#o212)</sup>;
+- an employer's confirmation letter <sup>[213 (2023)](#o213), [212](#o212)</sup>;
+- the papers from [Step 1: Send your papers to the sponsor](#step-1-send-your-papers-to-the-sponsor) <sup>[213 (2023)](#o213)</sup>.
 
-1. <a id="step-2-the-sponsor-applies-in-malaysia-item-1"></a>**Download the forms** from [IMI's VDR checklist](https://www.imi.gov.my/wp-content/uploads/2023/08/SENARAI-SEMAK-Borang-VDR.pdf): Form Imm.12, the sponsor's declaration (Surat Akuan Penaja), the bond and the sponsor information form (Borang Maklumat Tambahan Penaja) <sup>[212 (2023)](#o212)</sup>.
-2. <a id="step-2-the-sponsor-applies-in-malaysia-item-2"></a>**Type Form Imm.12** in 2 copies, with the relative's photo on each <sup>[213](#o213), [211](#o211)</sup>.
-3. <a id="step-2-the-sponsor-applies-in-malaysia-item-3"></a>**Swear the declaration** (job, employer, monthly income and full responsibility for the relative) before a Commissioner for Oaths at a government court, a Sessions Court judge, magistrate or notary public <sup>[212 (2023)](#o212)</sup>.
-4. <a id="step-2-the-sponsor-applies-in-malaysia-item-4"></a>**Sign a personal bond, stamped RM10 at LHDN** (the Inland Revenue Board); the sponsor forfeits its sum if the relative breaks the visit's conditions <sup>[211](#o211), [215](#o215)</sup>. A cash security bond applies only to citizens of China and Nigeria <sup>[211](#o211)</sup>.
-5. <a id="step-2-the-sponsor-applies-in-malaysia-item-5"></a>**Add a cover letter** (Surat Iringan) and the employer's letter <sup>[212 (2023)](#o212)</sup>.
-6. <a id="step-2-the-sponsor-applies-in-malaysia-item-6"></a>**Submit in person;** the sponsor signs the sponsor form before an Immigration officer <sup>[211](#o211), [212 (2023)](#o212)</sup>. VDRs are decided by the Visa, Pass and Permit Division, Immigration headquarters, No. 15, Tingkat 1-7, Blok 2G4, Persiaran Perdana, Presint 2, 62550 Putrajaya; 03-8000 8000 <sup>[211](#o211), [216](#o216)</sup>. Incomplete applications or ones without documentary proof are not accepted <sup>[211](#o211)</sup>.
-7. <a id="step-2-the-sponsor-applies-in-malaysia-item-7"></a>**Wait about 7 working days;** the result is a visa approval letter (eVAL) <sup>[211](#o211), [212 (2023)](#o212), [204](#o204), [3](#o3)</sup>.
+1. <a id="step-2-the-sponsor-applies-in-malaysia-item-1"></a>**Download the forms** from [IMI's VDR checklist](https://www.imi.gov.my/wp-content/uploads/2023/08/SENARAI-SEMAK-Borang-VDR.pdf): Form Imm.12, the sponsor's declaration (Surat Akuan Penaja), the bond and the sponsor information form (Borang Maklumat Tambahan Penaja) <sup>[213 (2023)](#o213)</sup>.
+2. <a id="step-2-the-sponsor-applies-in-malaysia-item-2"></a>**Type Form Imm.12** in 2 copies, with the relative's photo on each <sup>[214](#o214), [212](#o212)</sup>.
+3. <a id="step-2-the-sponsor-applies-in-malaysia-item-3"></a>**Swear the declaration** (job, employer, monthly income and full responsibility for the relative) before a Commissioner for Oaths at a government court, a Sessions Court judge, magistrate or notary public <sup>[213 (2023)](#o213)</sup>.
+4. <a id="step-2-the-sponsor-applies-in-malaysia-item-4"></a>**Sign a personal bond, stamped RM10 at LHDN** (the Inland Revenue Board); the sponsor forfeits its sum if the relative breaks the visit's conditions <sup>[212](#o212), [216](#o216)</sup>. A cash security bond applies only to citizens of China and Nigeria <sup>[212](#o212)</sup>.
+5. <a id="step-2-the-sponsor-applies-in-malaysia-item-5"></a>**Add a cover letter** (Surat Iringan) and the employer's letter <sup>[213 (2023)](#o213)</sup>.
+6. <a id="step-2-the-sponsor-applies-in-malaysia-item-6"></a>**Submit in person;** the sponsor signs the sponsor form before an Immigration officer <sup>[212](#o212), [213 (2023)](#o213)</sup>. VDRs are decided by the Visa, Pass and Permit Division, Immigration headquarters, No. 15, Tingkat 1-7, Blok 2G4, Persiaran Perdana, Presint 2, 62550 Putrajaya; 03-8000 8000 <sup>[212](#o212), [217](#o217)</sup>. Incomplete applications or ones without documentary proof are not accepted <sup>[212](#o212)</sup>.
+7. <a id="step-2-the-sponsor-applies-in-malaysia-item-7"></a>**Wait about 7 working days;** the result is a visa approval letter (eVAL) <sup>[212](#o212), [213 (2023)](#o213), [205](#o205), [3](#o3)</sup>.
 
 > **Need to know**
-> - Does a Bangladeshi relative's sponsor pay a cash deposit (the form asks about one, wang cagaran, and IMI's bond rate for Bangladeshis is RM750) <sup>[212 (2023)](#o212), [217](#o217)</sup>?
+> - Does a Bangladeshi relative's sponsor pay a cash deposit (the form asks about one, wang cagaran, and IMI's bond rate for Bangladeshis is RM750) <sup>[213 (2023)](#o213), [218](#o218)</sup>?
 > - What must the cover letter contain?
 > - Does a state Immigration office also take the application?
 > - What are the counter hours?
@@ -2746,16 +2746,16 @@ You'll need (the sponsor):
 
 ### 7.3 Step 3: Apply for the eVISA
 
-Bangladeshis still need an eVISA with the VDR approval <sup>[218](#o218)</sup>. You'll need <sup>[3](#o3), [187](#o187)</sup>:
+Bangladeshis still need an eVISA with the VDR approval <sup>[219](#o219)</sup>. You'll need <sup>[3](#o3), [188](#o188)</sup>:
 
 - a scan of your passport's data page;
 - the approval letter;
 - an email address;
 - a card or e-wallet.
 
-1. Apply on [malaysiavisa.imi.gov.my](https://malaysiavisa.imi.gov.my/) as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa), choosing Visa With Reference, with details exactly as on the approval letter; any difference must be corrected by the issuing office before you pay <sup>[3](#o3), [4](#o4), [204](#o204)</sup>.
-2. Pay the same fees as a tourist eVISA; nothing is refunded <sup>[187](#o187), [3](#o3)</sup>. If charged twice, or the status stays "New Application", don't pay again; use MyVISA's 24-hour Live Chat <sup>[3](#o3)</sup>.
-3. Download, print and check the eVISA as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa) and [Tourist visa, Step 3: Check your visa is real](#step-3-check-your-visa-is-real) <sup>[3](#o3), [192](#o192)</sup>.
+1. Apply on [malaysiavisa.imi.gov.my](https://malaysiavisa.imi.gov.my/) as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa), choosing Visa With Reference, with details exactly as on the approval letter; any difference must be corrected by the issuing office before you pay <sup>[3](#o3), [4](#o4), [205](#o205)</sup>.
+2. Pay the same fees as a tourist eVISA; nothing is refunded <sup>[188](#o188), [3](#o3)</sup>. If charged twice, or the status stays "New Application", don't pay again; use MyVISA's 24-hour Live Chat <sup>[3](#o3)</sup>.
+3. Download, print and check the eVISA as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa) and [Tourist visa, Step 3: Check your visa is real](#step-3-check-your-visa-is-real) <sup>[3](#o3), [193](#o193)</sup>.
 
 <a id="step-4-travel"></a>
 
@@ -2767,7 +2767,7 @@ Register the MDAC (Malaysia Digital Arrival Card) within 3 days before arrival a
 
 ### 7.5 Can you work?
 
-No. Working ends a visit pass (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)); Immigration arrests Bangladeshis working on visit passes, and the sponsor loses the bond <sup>[51](#o51), [39 (2006)](#o39), [N367](#n367), [N368](#n368), [215](#o215)</sup>.
+No. Working ends a visit pass (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)); Immigration arrests Bangladeshis working on visit passes, and the sponsor loses the bond <sup>[51](#o51), [39 (2006)](#o39), [N367](#n367), [N368](#n368), [216](#o216)</sup>.
 
 <a id="if-the-visa-is-refused-2"></a>
 
@@ -2782,7 +2782,7 @@ For an eVISA refusal, see [Tourist visa (social visit), Step 2: Apply on MyVISA]
 
 ### 7.7 Scams
 
-**Selling the visa or pass outside Immigration.** Immigration matters go only through Immigration counters or its official portal; no officer or third party may handle them outside those channels <sup>[N369](#n369)</sup>. A pass Immigration found being sold for RM5,000 was a fake with a tampered QR code and no record in its system <sup>[N369](#n369)</sup>. Anyone offering to get you a family visit visa for a fee, instead of your relative applying in person ([Step 2: The sponsor applies in Malaysia](#step-2-the-sponsor-applies-in-malaysia)) and you on MyVISA ([Step 3: Apply for the eVISA](#step-3-apply-for-the-evisa)), fits this pattern <sup>[N369](#n369), [212 (2023)](#o212), [3](#o3)</sup>. Before paying anyone, check their phone number, bank account or company name on the Royal Malaysia Police's Semak Mule portal <sup>[219](#o219)</sup>.
+**Selling the visa or pass outside Immigration.** Immigration matters go only through Immigration counters or its official portal; no officer or third party may handle them outside those channels <sup>[N369](#n369)</sup>. A pass Immigration found being sold for RM5,000 was a fake with a tampered QR code and no record in its system <sup>[N369](#n369)</sup>. Anyone offering to get you a family visit visa for a fee, instead of your relative applying in person ([Step 2: The sponsor applies in Malaysia](#step-2-the-sponsor-applies-in-malaysia)) and you on MyVISA ([Step 3: Apply for the eVISA](#step-3-apply-for-the-evisa)), fits this pattern <sup>[N369](#n369), [213 (2023)](#o213), [3](#o3)</sup>. Before paying anyone, check their phone number, bank account or company name on the Royal Malaysia Police's Semak Mule portal <sup>[220](#o220)</sup>.
 
 **Lying on the application.** False statements are an offence (see [Tourist visa (social visit), Tried by travellers](#tried-by-travellers)) <sup>[39 (2006)](#o39)</sup>.
 
@@ -2791,15 +2791,15 @@ For an eVISA refusal, see [Tourist visa (social visit), Step 2: Apply on MyVISA]
 
 If a sponsor or broker cheats you:
 
-1. <a id="scams-3-item-1"></a>**In Malaysia,** report at the nearest police station; in an emergency call 999, free <sup>[219](#o219), [200](#o200)</sup>. If you paid online, first call the National Scam Response Centre (NSRC), 997, 24 hours, within 24 hours so the money can be blocked, and tell your bank <sup>[219](#o219)</sup>.
-2. <a id="scams-3-item-2"></a>**If an official asked for a bribe,** report to the MACC: 1-800-88-6000 (free), [portaladuan.sprm.gov.my](https://portaladuan.sprm.gov.my/), info@sprm.gov.my, SMS +6019-6000 696; No. 2, Lebuh Wawasan, Presint 7, 62250 Putrajaya <sup>[220](#o220)</sup>.
-3. <a id="scams-3-item-3"></a>**For help as a Bangladeshi,** contact the Bangladesh High Commission in Kuala Lumpur (see [Contacts](#contacts)) <sup>[125](#o125), [111](#o111)</sup>.
+1. <a id="scams-3-item-1"></a>**In Malaysia,** report at the nearest police station; in an emergency call 999, free <sup>[220](#o220), [201](#o201)</sup>. If you paid online, first call the National Scam Response Centre (NSRC), 997, 24 hours, within 24 hours so the money can be blocked, and tell your bank <sup>[220](#o220)</sup>.
+2. <a id="scams-3-item-2"></a>**If an official asked for a bribe,** report to the MACC: 1-800-88-6000 (free), [portaladuan.sprm.gov.my](https://portaladuan.sprm.gov.my/), info@sprm.gov.my, SMS +6019-6000 696; No. 2, Lebuh Wawasan, Presint 7, 62250 Putrajaya <sup>[221](#o221)</sup>.
+3. <a id="scams-3-item-3"></a>**For help as a Bangladeshi,** contact the Bangladesh High Commission in Kuala Lumpur (see [Contacts](#contacts)) <sup>[126](#o126), [112](#o112)</sup>.
 
 <a id="business-visit"></a>
 
 ## 8 Business visit
 
-A social visit pass covers meetings, conferences, inspections, audits, signing agreements, investment surveys and seminars, not professional or technical work or a job <sup>[210](#o210), [221](#o221), [39 (2006)](#o39)</sup>. For up to 30 days of urgent professional work the Malaysian company gets PLS@Xpats permission (see [PLS@XPATS](#plsxpats)); longer work needs a Professional Visit Pass or Employment Pass <sup>[222 (2022)](#o222), [223](#o223)</sup>.
+A social visit pass covers meetings, conferences, inspections, audits, signing agreements, investment surveys and seminars, not professional or technical work or a job <sup>[211](#o211), [222](#o222), [39 (2006)](#o39)</sup>. For up to 30 days of urgent professional work the Malaysian company gets PLS@Xpats permission (see [PLS@XPATS](#plsxpats)); longer work needs a Professional Visit Pass or Employment Pass <sup>[223 (2022)](#o223), [224](#o224)</sup>.
 
 <a id="step-1-get-the-papers"></a>
 
@@ -2811,9 +2811,9 @@ You'll need: the papers in [Tourist visa, Step 1: Prepare](#step-1-prepare), plu
 
 ### 8.2 Step 2: Apply for the business eVISA on MyVISA
 
-Apply, pay and check the eVISA as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa) and [Tourist visa, Step 3: Check your visa is real](#step-3-check-your-visa-is-real), choosing the business purpose and uploading the letter and ticket; the fees, the 2 to 7 working days and the refusal rules are the same <sup>[3](#o3), [192](#o192), [187](#o187)</sup>.
+Apply, pay and check the eVISA as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa) and [Tourist visa, Step 3: Check your visa is real](#step-3-check-your-visa-is-real), choosing the business purpose and uploading the letter and ticket; the fees, the 2 to 7 working days and the refusal rules are the same <sup>[3](#o3), [193](#o193), [188](#o188)</sup>.
 
-A business multiple-entry visa (6 months, up to 30 days per entry) is limited to 31 eligible nationalities <sup>[204](#o204), [3](#o3)</sup>.
+A business multiple-entry visa (6 months, up to 30 days per entry) is limited to 31 eligible nationalities <sup>[205](#o205), [3](#o3)</sup>.
 
 > **Need to know**
 > - Is Bangladesh among the 31 nationalities eligible for the business multiple-entry visa (it is on IMI's separate list of 31 nationalities that need an eVISA) <sup>[3](#o3)</sup>?
@@ -2822,7 +2822,7 @@ A business multiple-entry visa (6 months, up to 30 days per entry) is limited to
 
 ### 8.3 Can you work?
 
-No job and no professional or technical work; up to 30 days of urgent professional work needs the company's PLS@Xpats permission, and longer work a Professional Visit Pass or Employment Pass <sup>[39 (2006)](#o39), [222 (2022)](#o222), [223](#o223)</sup>.
+No job and no professional or technical work; up to 30 days of urgent professional work needs the company's PLS@Xpats permission, and longer work a Professional Visit Pass or Employment Pass <sup>[39 (2006)](#o39), [223 (2022)](#o223), [224](#o224)</sup>.
 
 <a id="if-the-visa-is-refused-3"></a>
 
@@ -2838,28 +2838,28 @@ Fake invitations: a syndicate sold Bangladeshis fake invitation letters (such as
 
 If cheated:
 
-- **In Malaysia:** use the route under [Family visit sponsored by a Malaysian citizen (VDR), Scams](#scams-3) <sup>[219](#o219), [220](#o220)</sup>.
-- **In Bangladesh,** if an agency or broker took money for a "business visa" job: complain to BMET (see [Work visa: company worker (PLKS), If an agency or broker takes your money](#if-an-agency-or-broker-takes-your-money)) <sup>[1](#o1), [104](#o104)</sup>.
+- **In Malaysia:** use the route under [Family visit sponsored by a Malaysian citizen (VDR), Scams](#scams-3) <sup>[220](#o220), [221](#o221)</sup>.
+- **In Bangladesh,** if an agency or broker took money for a "business visa" job: complain to BMET (see [Work visa: company worker (PLKS), If an agency or broker takes your money](#if-an-agency-or-broker-takes-your-money)) <sup>[1](#o1), [105](#o105)</sup>.
 
 <a id="medical-visit"></a>
 
 ## 9 Medical visit
 
-The medical eVISA is only for treatment at a member hospital of MHTC (Malaysia Healthcare Travel Council, the Health Ministry's agency for foreign patients) <sup>[3](#o3), [224](#o224)</sup>.
+The medical eVISA is only for treatment at a member hospital of MHTC (Malaysia Healthcare Travel Council, the Health Ministry's agency for foreign patients) <sup>[3](#o3), [225](#o225)</sup>.
 
 <a id="step-1-get-a-hospital-appointment"></a>
 
 ### 9.1 Step 1: Get a hospital appointment
 
-You'll need <sup>[225](#o225)</sup>:
+You'll need <sup>[226](#o226)</sup>:
 
 - medical records and test results;
 - recent scans (X-ray, CT, MRI), digitally or on CD;
 - a written medical history;
 - your medicines, with generic names and doses.
 
-1. Choose a hospital under "Find A Hospital" on [malaysiahealthcare.org](https://malaysiahealthcare.org/find-hospital-filter); MHTC's concierge, WhatsApp +60 18 870 0100, helps choose one and can arrange the appointment, hotel and transport <sup>[226](#o226), [3](#o3), [227](#o227)</sup>.
-2. Send your records and ask for an appointment letter in English with treatment and personal details, a written cost estimate for treatment, stay and follow-up, and an MHTC support letter for the visa <sup>[226](#o226), [225](#o225)</sup>.
+1. Choose a hospital under "Find A Hospital" on [malaysiahealthcare.org](https://malaysiahealthcare.org/find-hospital-filter); MHTC's concierge, WhatsApp +60 18 870 0100, helps choose one and can arrange the appointment, hotel and transport <sup>[227](#o227), [3](#o3), [228](#o228)</sup>.
+2. Send your records and ask for an appointment letter in English with treatment and personal details, a written cost estimate for treatment, stay and follow-up, and an MHTC support letter for the visa <sup>[227](#o227), [226](#o226)</sup>.
 
    > **Need to know**
    > - Does a hospital or MHTC charge for reviewing records or issuing the appointment letter?
@@ -2870,7 +2870,7 @@ You'll need <sup>[225](#o225)</sup>:
 
 ### 9.2 Step 2: Apply for the medical eVISA
 
-You'll need <sup>[226](#o226)</sup>:
+You'll need <sup>[227](#o227)</sup>:
 
 - a passport valid at least 6 months;
 - the appointment letter;
@@ -2879,17 +2879,17 @@ You'll need <sup>[226](#o226)</sup>:
 - proof of accommodation;
 - a photo.
 
-Fees and refusal rules are as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa); a decision takes 3 to 5 working days <sup>[3](#o3), [187](#o187), [226](#o226)</sup>.
+Fees and refusal rules are as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa); a decision takes 3 to 5 working days <sup>[3](#o3), [188](#o188), [227](#o227)</sup>.
 
 1. Apply at least 14 working days before the travel date and the hospital appointment. The MyVISA FAQ sets this deadline for the medical eVISA on MyVISA, [malaysiavisa.imi.gov.my](https://malaysiavisa.imi.gov.my/) (see [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa)) <sup>[3](#o3)</sup>.
 
-   An undated page of the High Commission of Malaysia in Dhaka, which may be outdated, gives a different route: Bangladeshis going for treatment may apply for a Visa Without Reference (social visit) and submit it to MHTC's authorised official partners, with the appointment letter from an MHTC-registered provider in addition to the regular visa documents <sup>[61](#o61)</sup>. MHTC's August 2026 press release calls Irving Aviation Ltd "MHTC's local partner in Bangladesh"; it doesn't say whether Irving Aviation takes visa applications <sup>[224](#o224)</sup>.
+   An undated page of the High Commission of Malaysia in Dhaka, which may be outdated, gives a different route: Bangladeshis going for treatment may apply for a Visa Without Reference (social visit) and submit it to MHTC's authorised official partners, with the appointment letter from an MHTC-registered provider in addition to the regular visa documents <sup>[61](#o61)</sup>. MHTC's August 2026 press release calls Irving Aviation Ltd "MHTC's local partner in Bangladesh"; it doesn't say whether Irving Aviation takes visa applications <sup>[225](#o225)</sup>.
 
    > **Need to know**
    > - Can Bangladeshis apply themselves for the medical eVISA on MyVISA, or must they still apply for a social-visit visa through MHTC's authorised partners, as the High Commission's undated page says <sup>[61](#o61)</sup>?
    > - Who are MHTC's authorised partners in Bangladesh for visa applications, and what do they charge?
 
-2. The approval comes by email; print it and keep a copy on your phone <sup>[226](#o226)</sup>.
+2. The approval comes by email; print it and keep a copy on your phone <sup>[227](#o227)</sup>.
 
 <a id="step-3-companions-and-arrival"></a>
 
@@ -2903,18 +2903,18 @@ Up to 2 companions may come (spouse, parent, child, grandparent, sibling, nurse 
 - appointment letter;
 - companions' details.
 
-The special airport lane is only for MHTC member-hospital patients with an MHTC authorisation letter or a Meet and Greet package <sup>[226](#o226)</sup>; Meet and Greet costs RM189 per companion, and the hospital must request it at least 3 working days ahead <sup>[226](#o226)</sup>.
+The special airport lane is only for MHTC member-hospital patients with an MHTC authorisation letter or a Meet and Greet package <sup>[227](#o227)</sup>; Meet and Greet costs RM189 per companion, and the hospital must request it at least 3 working days ahead <sup>[227](#o227)</sup>.
 
 <a id="how-long-you-can-stay-1"></a>
 
 ### 9.4 How long you can stay
 
-A Bangladeshi visa generally allows up to 30 days <sup>[61](#o61)</sup>; whether the single-entry medical eVISA follows this is unconfirmed. A medical multiple-entry visa, where given, lasts 6 months, up to 30 days per entry <sup>[204](#o204)</sup>. For longer treatment at a government or specialist hospital, IMI gives a Long-Term Social Visit Pass, with one companion (below) <sup>[196](#o196)</sup>.
+A Bangladeshi visa generally allows up to 30 days <sup>[61](#o61)</sup>; whether the single-entry medical eVISA follows this is unconfirmed. A medical multiple-entry visa, where given, lasts 6 months, up to 30 days per entry <sup>[205](#o205)</sup>. For longer treatment at a government or specialist hospital, IMI gives a Long-Term Social Visit Pass, with one companion (below) <sup>[197](#o197)</sup>.
 
 > **Need to know**
 > - How many days does a single-entry medical eVISA allow?
 
-The patient, hospital or companion applies for the Long-Term Social Visit Pass with <sup>[228 (2023)](#o228), [229](#o229)</sup>:
+The patient, hospital or companion applies for the Long-Term Social Visit Pass with <sup>[229 (2023)](#o229), [230](#o230)</sup>:
 
 - Forms Imm.38 (IMI's visa application form) and Imm.12;
 - every printed passport page;
@@ -2924,7 +2924,7 @@ The patient, hospital or companion applies for the Long-Term Social Visit Pass w
 - the MHTC letter;
 - proof of payment.
 
-It takes 25 working days <sup>[100](#o100)</sup>.
+It takes 25 working days <sup>[101](#o101)</sup>.
 
 > **Need to know**
 > - Which IMI office takes a Long-Term Social Visit Pass application for treatment?
@@ -2936,7 +2936,7 @@ It takes 25 working days <sup>[100](#o100)</sup>.
 
 ### 9.5 Can you work?
 
-No. A visit pass allows no work <sup>[204](#o204), [51](#o51)</sup>.
+No. A visit pass allows no work <sup>[205](#o205), [51](#o51)</sup>.
 
 <a id="if-the-visa-is-refused-4"></a>
 
@@ -2959,14 +2959,14 @@ See [Tourist visa (social visit), Step 2: Apply on MyVISA](#step-2-apply-on-myvi
 
 If cheated or badly treated:
 
-- **About the hospital** (care, staff or bill): complain to the Health Ministry's Private Medical Practice Control Section (CKAPS) at [myckaps.spab.gov.my](https://myckaps.spab.gov.my/eApps/system/index.do), 03-8883 1362, ckaps.aduan@moh.gov.my, or Deputy Director CKAPS, Level 3, Block E1, Complex E, 62590 Putrajaya <sup>[230](#o230), [231](#o231)</sup>. Family may complain with the patient's written permission. The hospital must reply within 14 days of CKAPS's letter, simple cases take 30 days, and a refund or bill reduction is up to the hospital, a lawyer or a civil court <sup>[230](#o230), [231](#o231)</sup>.
-- **About an agent who took money:** use the police, NSRC and MACC route ([Family visit sponsored by a Malaysian citizen (VDR), Scams](#scams-3)) <sup>[219](#o219), [220](#o220)</sup>.
+- **About the hospital** (care, staff or bill): complain to the Health Ministry's Private Medical Practice Control Section (CKAPS) at [myckaps.spab.gov.my](https://myckaps.spab.gov.my/eApps/system/index.do), 03-8883 1362, ckaps.aduan@moh.gov.my, or Deputy Director CKAPS, Level 3, Block E1, Complex E, 62590 Putrajaya <sup>[231](#o231), [232](#o232)</sup>. Family may complain with the patient's written permission. The hospital must reply within 14 days of CKAPS's letter, simple cases take 30 days, and a refund or bill reduction is up to the hospital, a lawyer or a civil court <sup>[231](#o231), [232](#o232)</sup>.
+- **About an agent who took money:** use the police, NSRC and MACC route ([Family visit sponsored by a Malaysian citizen (VDR), Scams](#scams-3)) <sup>[220](#o220), [221](#o221)</sup>.
 
 <a id="tried-by-patients"></a>
 
 #### 9.7.2 Tried by patients
 
-**Working on the visit pass.** The pass allows no work (see [Medical visit](#medical-visit), Can you work?); in April 2026 Immigration arrested 79 Bangladeshis at two glove factories in Perak for misusing visit passes <sup>[204](#o204), [N367](#n367)</sup>.
+**Working on the visit pass.** The pass allows no work (see [Medical visit](#medical-visit), Can you work?); in April 2026 Immigration arrested 79 Bangladeshis at two glove factories in Perak for misusing visit passes <sup>[205](#o205), [N367](#n367)</sup>.
 
 False statements and using another's pass are offences (see [Tourist visa (social visit), Tried by travellers](#tried-by-travellers)) <sup>[39 (2006)](#o39)</sup>.
 
@@ -2974,15 +2974,15 @@ False statements and using another's pass are offences (see [Tourist visa (socia
 
 ## 10 Professional Visit Pass
 
-The Professional Visit Pass (PVP) lets a professional sent by an overseas company work on a project or train with a Malaysian company for up to 12 months; it isn't for general workers or operators. You work only for the named company, with no Dependant Pass for family <sup>[223](#o223), [221](#o221)</sup>. You can't apply yourself: a registered Malaysian company, organisation or institution applies while you are in Bangladesh <sup>[221](#o221)</sup>.
+The Professional Visit Pass (PVP) lets a professional sent by an overseas company work on a project or train with a Malaysian company for up to 12 months; it isn't for general workers or operators. You work only for the named company, with no Dependant Pass for family <sup>[224](#o224), [222](#o222)</sup>. You can't apply yourself: a registered Malaysian company, organisation or institution applies while you are in Bangladesh <sup>[222](#o222)</sup>.
 
 <a id="step-1-the-malaysian-company-prepares"></a>
 
 ### 10.1 Step 1: The Malaysian company prepares
 
-1. The company registers with ESD (Immigration's Expatriate Services Division) <sup>[223](#o223)</sup>.
-2. On Xpats Gateway (the employer-government platform for Employment Pass and PVP applications) it gets JTKSM (Labour Department of Peninsular Malaysia) approval to employ a foreigner under section 60K of the Employment Act, and acknowledgement that it advertised on MYFutureJobs, the job portal of PERKESO (the Social Security Organisation) <sup>[232](#o232), [233](#o233)</sup>. A training organiser applies before you travel <sup>[51](#o51)</sup>.
-3. **Check the company** on SSM e-Info as in [Work visa: company worker (PLKS), Step 1, item 7](#step-1-find-a-real-job-item-7) <sup>[50](#o50), [87](#o87)</sup>.
+1. The company registers with ESD (Immigration's Expatriate Services Division) <sup>[224](#o224)</sup>.
+2. On Xpats Gateway (the employer-government platform for Employment Pass and PVP applications) it gets JTKSM (Labour Department of Peninsular Malaysia) approval to employ a foreigner under section 60K of the Employment Act, and acknowledgement that it advertised on MYFutureJobs, the job portal of PERKESO (the Social Security Organisation) <sup>[233](#o233), [234](#o234)</sup>. A training organiser applies before you travel <sup>[51](#o51)</sup>.
+3. **Check the company** on SSM e-Info as in [Work visa: company worker (PLKS), Step 1, item 7](#step-1-find-a-real-job-item-7) <sup>[50](#o50), [88](#o88)</sup>.
 
    > **Need to know**
    > - How can you check a company's ESD registration?
@@ -2992,7 +2992,7 @@ The Professional Visit Pass (PVP) lets a professional sent by an overseas compan
 
 ### 10.2 Step 2: Send your documents; the company applies
 
-You'll need <sup>[221](#o221), [234](#o234)</sup>:
+You'll need <sup>[222](#o222), [235](#o235)</sup>:
 
 - passport copy;
 - appointment or assignment letter;
@@ -3002,9 +3002,9 @@ You'll need <sup>[221](#o221), [234](#o234)</sup>:
 - academic or professional certificates, prepared as in [Employment Pass, Step 1: The employer applies](#step-1-the-employer-applies);
 - proof of experience.
 
-The company applies through ESD and pays RM1,200 plus tax, then RM90 per quarter of the pass <sup>[223](#o223), [235](#o235)</sup>. The bond for Bangladeshis is RM750, by bank guarantee to the Director General of Immigration <sup>[217](#o217), [236 (2024)](#o236)</sup>.
+The company applies through ESD and pays RM1,200 plus tax, then RM90 per quarter of the pass <sup>[224](#o224), [236](#o236)</sup>. The bond for Bangladeshis is RM750, by bank guarantee to the Director General of Immigration <sup>[218](#o218), [237 (2024)](#o237)</sup>.
 
-The period approved depends on the task; 12 months is not automatic <sup>[221](#o221)</sup>.
+The period approved depends on the task; 12 months is not automatic <sup>[222](#o222)</sup>.
 
 > **Need to know**
 > - How long does a standard PVP decision take?
@@ -3013,7 +3013,7 @@ The period approved depends on the task; 12 months is not automatic <sup>[221](#
 
 ### 10.3 Step 3: Bangladesh clearance
 
-Whether a PVP holder must have BMET emigration clearance is not known. If you get it, you apply yourself, as a worker with a self-obtained visa, as in [Employment Pass, Step 2: Emigration clearance in Bangladesh](#step-2-emigration-clearance-in-bangladesh) <sup>[1](#o1)</sup>. Without it, airport immigration police may stop you over a mismatch between your visa and BMET clearance <sup>[N363](#n363)</sup>, and your family can't get the Welfare Board's Tk 3 lakh death grant unless you have clearance or Board membership <sup>[237](#o237)</sup>.
+Whether a PVP holder must have BMET emigration clearance is not known. If you get it, you apply yourself, as a worker with a self-obtained visa, as in [Employment Pass, Step 2: Emigration clearance in Bangladesh](#step-2-emigration-clearance-in-bangladesh) <sup>[1](#o1)</sup>. Without it, airport immigration police may stop you over a mismatch between your visa and BMET clearance <sup>[N363](#n363)</sup>, and your family can't get the Welfare Board's Tk 3 lakh death grant unless you have clearance or Board membership <sup>[238](#o238)</sup>.
 
 > **Need to know**
 > - Does BMET require emigration clearance for a PVP holder sent by an overseas company for a project or training of up to 12 months, or do they leave as a visitor?
@@ -3022,31 +3022,31 @@ Whether a PVP holder must have BMET emigration clearance is not known. If you ge
 
 ### 10.4 Step 4: Enter and get the ePASS
 
-1. After approval you get a VDR to enter <sup>[238](#o238), [239](#o239)</sup>.
-2. The company pays for the endorsement in ESD Online; then either <sup>[239](#o239), [240](#o240)</sup>:
+1. After approval you get a VDR to enter <sup>[239](#o239), [240](#o240)</sup>.
+2. The company pays for the endorsement in ESD Online; then either <sup>[240](#o240), [241](#o241)</sup>:
    - you go, no appointment needed, to the Expatriate Satellite Centre at KLIA Terminal 1 or 2; or
    - the company gets it endorsed at the MYXpats Centre (TalentCorp and Immigration): Level 4, Surian Tower, No 1, Jalan PJU 7/3, Mutiara Damansara, 47810 Petaling Jaya, Selangor; 9 am to 5 pm, Monday to Friday.
-3. Always carry the ePASS with your passport <sup>[239](#o239)</sup>. Check it by its QR code or at [imigresen-online.imi.gov.my/eservices/epass?semakan](https://imigresen-online.imi.gov.my/eservices/epass?semakan) <sup>[239](#o239)</sup>. Mistakes are corrected by the company through the MYXpats helpdesk (+603-7839 7171, helpdesk@myxpats.com.my) in 3 to 5 working days <sup>[239](#o239), [240](#o240)</sup>.
+3. Always carry the ePASS with your passport <sup>[240](#o240)</sup>. Check it by its QR code or at [imigresen-online.imi.gov.my/eservices/epass?semakan](https://imigresen-online.imi.gov.my/eservices/epass?semakan) <sup>[240](#o240)</sup>. Mistakes are corrected by the company through the MYXpats helpdesk (+603-7839 7171, helpdesk@myxpats.com.my) in 3 to 5 working days <sup>[240](#o240), [241](#o241)</sup>.
 
-Jockeys, volunteers and exchange or training students (up to 6 months) get PVPs from IMI outside ESD; artistes and film crews apply through PUSPAL, the Communications Ministry's filming centre <sup>[241](#o241)</sup>.
+Jockeys, volunteers and exchange or training students (up to 6 months) get PVPs from IMI outside ESD; artistes and film crews apply through PUSPAL, the Communications Ministry's filming centre <sup>[242](#o242)</sup>.
 
 <a id="can-you-work-5"></a>
 
 ### 10.5 Can you work?
 
-Only for the named company, on the named project or training; it isn't a general work visa <sup>[223](#o223), [221](#o221)</sup>.
+Only for the named company, on the named project or training; it isn't a general work visa <sup>[224](#o224), [222](#o222)</sup>.
 
 <a id="if-the-visa-is-refused-5"></a>
 
 ### 10.6 If the visa is refused
 
-Only the company can appeal, within 14 days in ESD Online; appeals are decided within 30 working days <sup>[239](#o239)</sup>.
+Only the company can appeal, within 14 days in ESD Online; appeals are decided within 30 working days <sup>[240](#o240)</sup>.
 
 <a id="scams-6"></a>
 
 ### 10.7 Scams
 
-Fake work passes are sold: one sold through a middleman for RM5,000 had a tampered QR code and no record in Immigration's system <sup>[N369](#n369)</sup>; check every pass ([Step 4, item 3](#step-4-enter-and-get-the-epass)). False information can mean rejection, cancellation, withdrawal of the pass, immigration action and blacklisting <sup>[221](#o221)</sup>.
+Fake work passes are sold: one sold through a middleman for RM5,000 had a tampered QR code and no record in Immigration's system <sup>[N369](#n369)</sup>; check every pass ([Step 4, item 3](#step-4-enter-and-get-the-epass)). False information can mean rejection, cancellation, withdrawal of the pass, immigration action and blacklisting <sup>[222](#o222)</sup>.
 
 > **Need to know**
 > - Has a "PVP" ever been sold to general workers as a work visa?
@@ -3055,15 +3055,15 @@ Fake work passes are sold: one sold through a middleman for RM5,000 had a tamper
 
 ## 11 Transit
 
-- **Same flight, staying in the airport:** no visa <sup>[242](#o242)</sup>.
-- **Changing planes** on one booking (PNR) inside the transit hall: confirmed visa-free for Indians, unconfirmed for Bangladeshis. You need a visa to pass immigration (separate bookings, collecting bags, changing between KLIA and KLIA2 (Kuala Lumpur International Airport 2)) or to leave the airport <sup>[243](#o243), [57](#o57)</sup>.
+- **Same flight, staying in the airport:** no visa <sup>[243](#o243)</sup>.
+- **Changing planes** on one booking (PNR) inside the transit hall: confirmed visa-free for Indians, unconfirmed for Bangladeshis. You need a visa to pass immigration (separate bookings, collecting bags, changing between KLIA and KLIA2 (Kuala Lumpur International Airport 2)) or to leave the airport <sup>[244](#o244), [57](#o57)</sup>.
 
   > **Need to know**
   > - Does changing planes without a visa inside the transit hall apply to Bangladeshis as it does to Indians?
 
-- **Leaving the airport on a layover:** apply on MyVISA for a transit or visit eVISA as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa) (same fees, time and refusal rules), with the airport as address and a cover letter explaining the layover <sup>[3](#o3), [187](#o187)</sup>. The 120-hour visa-free transit is suspended ([Visas not open to Bangladeshis](#visas-not-open-to-bangladeshis)) <sup>[58](#o58)</sup>.
+- **Leaving the airport on a layover:** apply on MyVISA for a transit or visit eVISA as in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa) (same fees, time and refusal rules), with the airport as address and a cover letter explaining the layover <sup>[3](#o3), [188](#o188)</sup>. The 120-hour visa-free transit is suspended ([Visas not open to Bangladeshis](#visas-not-open-to-bangladeshis)) <sup>[58](#o58)</sup>.
 
-**Ship crew:** a seaman signing on at a Malaysian port needs <sup>[244](#o244), [6](#o6)</sup>:
+**Ship crew:** a seaman signing on at a Malaysian port needs <sup>[245](#o245), [6](#o6)</sup>:
 
 - a passport valid 6 months from entry;
 - a Seaman Book;
@@ -3080,7 +3080,7 @@ Fake work passes are sold: one sold through a middleman for RM5,000 had a tamper
 
 ## 12 Employment Pass
 
-For professionals hired by a Malaysian company at a basic salary of at least RM5,000 a month who meet ESD's qualification rule ([Who can apply](#who-can-apply)); valid for one employer, and only the employer applies <sup>[18](#o18), [234](#o234), [239](#o239), [245](#o245)</sup>. A pass issued through ESD is valid only in Peninsular Malaysia, and changing company means a new application <sup>[245](#o245)</sup>. Some passes are approved by other bodies <sup>[246](#o246), [247](#o247), [248](#o248)</sup>:
+For professionals hired by a Malaysian company at a basic salary of at least RM5,000 a month who meet ESD's qualification rule ([Who can apply](#who-can-apply)); valid for one employer, and only the employer applies <sup>[18](#o18), [235](#o235), [240](#o240), [246](#o246)</sup>. A pass issued through ESD is valid only in Peninsular Malaysia, and changing company means a new application <sup>[246](#o246)</sup>. Some passes are approved by other bodies <sup>[247](#o247), [248](#o248), [249](#o249)</sup>:
 
 - manufacturing: MIDA (Malaysian Investment Development Authority);
 - ICT companies with MSC Malaysia status: the Multimedia Development Corporation;
@@ -3098,41 +3098,41 @@ For professionals hired by a Malaysian company at a basic salary of at least RM5
 
 ### 12.1 Who can apply
 
-You need one of <sup>[234](#o234)</sup>:
+You need one of <sup>[235](#o235)</sup>:
 
 - a degree and 3 years' relevant experience;
 - a diploma and 5;
 - a technical certificate and 7.
 
-Only basic salary taxable in Malaysia counts, not allowances, bonuses or pay outside Malaysia <sup>[18](#o18), [249](#o249)</sup>. The category depends on that salary <sup>[18](#o18), [249](#o249)</sup>:
+Only basic salary taxable in Malaysia counts, not allowances, bonuses or pay outside Malaysia <sup>[18](#o18), [250](#o250)</sup>. The category depends on that salary <sup>[18](#o18), [250](#o250)</sup>:
 
 - Category I: RM20,000 a month or more, up to 10 years;
 - Category II: RM10,000 to RM19,999, up to 10 years;
 - Category III: RM5,000 to RM9,999 (RM7,000 to RM9,999 in manufacturing), up to 5 years, counting time with the same employer, position and category.
 
-All categories may bring family, except Category III passes issued before 1 June 2026 (see [Family of an Employment Pass holder](#family-of-an-employment-pass-holder)) <sup>[18](#o18), [249](#o249)</sup>.
+All categories may bring family, except Category III passes issued before 1 June 2026 (see [Family of an Employment Pass holder](#family-of-an-employment-pass-holder)) <sup>[18](#o18), [250](#o250)</sup>.
 
 <a id="step-1-the-employer-applies"></a>
 
 ### 12.2 Step 1: The employer applies
 
-You'll need <sup>[234](#o234)</sup>:
+You'll need <sup>[235](#o235)</sup>:
 
 - a passport valid more than 12 months with 6 empty pages, the whole booklet and both covers scanned in colour;
 - an unedited photo, 3.5 x 5.0 cm, light blue background, 99 x 142 pixels;
 - your highest educational (and any professional) certificate and a detailed resume with your total work experience, in colour;
 - the contract, stamped by the Inland Revenue Board and signed and dated by both sides.
 
-From Bangladesh, English certificates must be certified true copies from an embassy or high commission (in Bangladesh or Malaysia) or the employer's HR manager; others must be translated into English and certified by the Malaysian High Commission in Dhaka <sup>[234](#o234)</sup>.
+From Bangladesh, English certificates must be certified true copies from an embassy or high commission (in Bangladesh or Malaysia) or the employer's HR manager; others must be translated into English and certified by the Malaysian High Commission in Dhaka <sup>[235](#o235)</sup>.
 
 > **Need to know**
 > - What does the Malaysian High Commission in Dhaka charge to certify certificates?
 > - How long does it take?
 
-1. <a id="step-1-the-employer-applies-item-1"></a>**The employer registers with ESD** (5 working days), then gets JTKSM approval and the MYFutureJobs acknowledgement (see [Professional Visit Pass, Step 1: The Malaysian company prepares](#step-1-the-malaysian-company-prepares)), in 10 working days; hiring without approval risks a fine up to RM100,000, 5 years' jail or both <sup>[18](#o18), [232](#o232), [233](#o233)</sup>.
-2. <a id="step-1-the-employer-applies-item-2"></a>**Send the employer** the documents above <sup>[234](#o234)</sup>.
-3. <a id="step-1-the-employer-applies-item-3"></a>**The employer applies on ESD Online and pays RM2,160;** the decision takes 2 to 5 working days <sup>[235](#o235), [18](#o18), [239](#o239)</sup>. If refused, see If the visa is refused below.
-4. <a id="step-1-the-employer-applies-item-4"></a>**The employer applies for your VDR** with the pass; after approval it pays the endorsement: RM200 a year, RM125 processing and RM20 a year visa fee <sup>[239](#o239), [235](#o235), [250](#o250)</sup>.
+1. <a id="step-1-the-employer-applies-item-1"></a>**The employer registers with ESD** (5 working days), then gets JTKSM approval and the MYFutureJobs acknowledgement (see [Professional Visit Pass, Step 1: The Malaysian company prepares](#step-1-the-malaysian-company-prepares)), in 10 working days; hiring without approval risks a fine up to RM100,000, 5 years' jail or both <sup>[18](#o18), [233](#o233), [234](#o234)</sup>.
+2. <a id="step-1-the-employer-applies-item-2"></a>**Send the employer** the documents above <sup>[235](#o235)</sup>.
+3. <a id="step-1-the-employer-applies-item-3"></a>**The employer applies on ESD Online and pays RM2,160;** the decision takes 2 to 5 working days <sup>[236](#o236), [18](#o18), [240](#o240)</sup>. If refused, see If the visa is refused below.
+4. <a id="step-1-the-employer-applies-item-4"></a>**The employer applies for your VDR** with the pass; after approval it pays the endorsement: RM200 a year, RM125 processing and RM20 a year visa fee <sup>[240](#o240), [236](#o236), [251](#o251)</sup>.
 
 <a id="step-2-emigration-clearance-in-bangladesh"></a>
 
@@ -3147,7 +3147,7 @@ You'll need <sup>[1](#o1)</sup>:
 - a declaration on Tk 300 non-judicial stamp paper;
 - a pay-order for the fees.
 
-Apply yourself at BMET's emigration branch in Dhaka (BMET head office: 89/2 Kakrail, Dhaka-1000) or the District Employment and Manpower Office in Chattogram; it takes 3 working days <sup>[1](#o1), [99 (2021)](#o99)</sup>. Fees and the smart card checked at the airport are as in [Work visa: company worker (PLKS), Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight) <sup>[1](#o1)</sup>. Problems: Director (Emigration), +8802222222415, diremi@bmet.gov.bd <sup>[1](#o1)</sup>.
+Apply yourself at BMET's emigration branch in Dhaka (BMET head office: 89/2 Kakrail, Dhaka-1000) or the District Employment and Manpower Office in Chattogram; it takes 3 working days <sup>[1](#o1), [100 (2021)](#o100)</sup>. Fees and the smart card checked at the airport are as in [Work visa: company worker (PLKS), Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight) <sup>[1](#o1)</sup>. Problems: Director (Emigration), +8802222222415, diremi@bmet.gov.bd <sup>[1](#o1)</sup>.
 
 > **Need to know**
 > - What are the emigration branch's opening hours?
@@ -3160,50 +3160,50 @@ Apply yourself at BMET's emigration branch in Dhaka (BMET head office: 89/2 Kakr
 ### 12.4 Step 3: Fly and get the ePASS
 
 1. Register the MDAC within 3 days before arrival <sup>[4](#o4)</sup>.
-2. On arrival go, no appointment needed, to the Expatriate Satellite Centre at KLIA Terminal 1 or 2 for your ePASS and i-KAD (the Employment Pass holder's card) <sup>[239](#o239)</sup>.
+2. On arrival go, no appointment needed, to the Expatriate Satellite Centre at KLIA Terminal 1 or 2 for your ePASS and i-KAD (the Employment Pass holder's card) <sup>[240](#o240)</sup>.
 
-Pass problems go to the MYXpats helpdesk (see [Professional Visit Pass, Step 4: Enter and get the ePASS](#step-4-enter-and-get-the-epass)) <sup>[240](#o240)</sup>.
+Pass problems go to the MYXpats helpdesk (see [Professional Visit Pass, Step 4: Enter and get the ePASS](#step-4-enter-and-get-the-epass)) <sup>[241](#o241)</sup>.
 
 <a id="step-4-check-your-visa-is-real-1"></a>
 
 ### 12.5 Step 4: Check your visa is real
 
-- Check the ePASS by QR code or at [imigresen-online.imi.gov.my/eservices/epass?semakan](https://imigresen-online.imi.gov.my/eservices/epass?semakan), since fakes are sold (see [Professional Visit Pass, Scams](#scams-6)) <sup>[239](#o239), [N369](#n369)</sup>.
+- Check the ePASS by QR code or at [imigresen-online.imi.gov.my/eservices/epass?semakan](https://imigresen-online.imi.gov.my/eservices/epass?semakan), since fakes are sold (see [Professional Visit Pass, Scams](#scams-6)) <sup>[240](#o240), [N369](#n369)</sup>.
 - Check the employer on SSM e-Info before accepting <sup>[50](#o50)</sup>.
 
-If you get a new passport, the company must transfer the pass endorsement to it, or Immigration may stop you leaving <sup>[239](#o239)</sup>.
+If you get a new passport, the company must transfer the pass endorsement to it, or Immigration may stop you leaving <sup>[240](#o240)</sup>.
 
 <a id="can-you-work-6"></a>
 
 ### 12.6 Can you work?
 
-Only for the employer named on the pass, and only in Peninsular Malaysia for a pass issued through ESD; changing company means a new application <sup>[245](#o245)</sup>.
+Only for the employer named on the pass, and only in Peninsular Malaysia for a pass issued through ESD; changing company means a new application <sup>[246](#o246)</sup>.
 
 <a id="if-something-goes-wrong-1"></a>
 
 ### 12.7 If something goes wrong
 
-- **Unpaid wages and other Employment Act breaches:** the Working for Workers app, the Bangladesh High Commission's labour wing and the Labour Court (see [If you aren't paid](#if-you-arent-paid)) <sup>[109](#o109), [130](#o130), [101 (2017)](#o101)</sup>.
+- **Unpaid wages and other Employment Act breaches:** the Working for Workers app, the Bangladesh High Commission's labour wing and the Labour Court (see [If you aren't paid](#if-you-arent-paid)) <sup>[110](#o110), [131](#o131), [102 (2017)](#o102)</sup>.
 - **Dismissal without just cause:** see [If a worker dies](#if-a-worker-dies), is injured or loses the job, [If you lose the job, item 3: If you were dismissed without just cause](#if-you-lose-the-job-item-3).
-- **The employer cancels or doesn't renew the pass:** the pass is valid only for that employer, and working for another company means that company makes a new application <sup>[245](#o245)</sup>.
+- **The employer cancels or doesn't renew the pass:** the pass is valid only for that employer, and working for another company means that company makes a new application <sup>[246](#o246)</sup>.
 
 > **Need to know**
 > - If the employer cancels or doesn't renew the Employment Pass, how long can the holder stay in Malaysia, and is a Special Pass needed to leave?
 > - Can the holder stay while a new employer applies for a new pass?
 
-For free advice on any of these, call JTKSM on 03-8000 8000 or email jtksm@mohr.gov.my <sup>[101 (2017)](#o101)</sup>.
+For free advice on any of these, call JTKSM on 03-8000 8000 or email jtksm@mohr.gov.my <sup>[102 (2017)](#o102)</sup>.
 
 <a id="if-the-visa-is-refused-6"></a>
 
 ### 12.8 If the visa is refused
 
-Only the employer can appeal, within 14 days; otherwise it can claim 75% of the processing fee back within 14 days of the refusal <sup>[239](#o239), [251 (2024)](#o251)</sup>.
+Only the employer can appeal, within 14 days; otherwise it can claim 75% of the processing fee back within 14 days of the refusal <sup>[240](#o240), [252 (2024)](#o252)</sup>.
 
 <a id="scams-7"></a>
 
 ### 12.9 Scams
 
-Fake passes are sold; check yours as in [Step 4: Check your visa is real](#step-4-check-your-visa-is-real-1) <sup>[N369](#n369)</sup>. If cheated, use the route under [Family visit sponsored by a Malaysian citizen (VDR), Scams](#scams-3) <sup>[219](#o219), [220](#o220)</sup>. False statements and using another's pass are offences (see [Tourist visa (social visit), Tried by travellers](#tried-by-travellers)) <sup>[39 (2006)](#o39)</sup>.
+Fake passes are sold; check yours as in [Step 4: Check your visa is real](#step-4-check-your-visa-is-real-1) <sup>[N369](#n369)</sup>. If cheated, use the route under [Family visit sponsored by a Malaysian citizen (VDR), Scams](#scams-3) <sup>[220](#o220), [221](#o221)</sup>. False statements and using another's pass are offences (see [Tourist visa (social visit), Tried by travellers](#tried-by-travellers)) <sup>[39 (2006)](#o39)</sup>.
 
 <a id="family-passes"></a>
 
@@ -3217,29 +3217,29 @@ For a student's family, see [Student visa (Student Pass), Bringing your family](
 
 ### 13.1 Family of an Employment Pass holder
 
-**Who gets which pass** <sup>[18](#o18), [196](#o196)</sup>:
+**Who gets which pass** <sup>[18](#o18), [197](#o197)</sup>:
 
 - **Dependant Pass:** a spouse and children under 18.
 - **Long-Term Social Visit Pass** (LTSVP, a pass for a stay of 6 months or more): parents, parents-in-law, children aged 18 to 25 and a common-law spouse.
 
-A Dependant Pass lasts as long as the Employment Pass, or until the dependant's passport expires if sooner <sup>[252](#o252)</sup>. Holders of a Category III Employment Pass issued before 1 June 2026 (when Category III covered a basic salary of RM3,000 to RM4,999) still can't bring dependants <sup>[249](#o249), [18](#o18)</sup>.
+A Dependant Pass lasts as long as the Employment Pass, or until the dependant's passport expires if sooner <sup>[253](#o253)</sup>. Holders of a Category III Employment Pass issued before 1 June 2026 (when Category III covered a basic salary of RM3,000 to RM4,999) still can't bring dependants <sup>[250](#o250), [18](#o18)</sup>.
 
 > **Need to know**
 > - How long is an LTSVP for these relatives approved for at a time?
 
 1. <a id="family-of-an-employment-pass-holder-item-1"></a>**Get the family documents translated and attested.**
 
-   You'll need <sup>[234](#o234)</sup>:
+   You'll need <sup>[235](#o235)</sup>:
 
    - for a spouse, the marriage certificate (in Bangladesh, the Muslim marriage registration certificate);
    - each child's birth certificate;
    - each person's passport;
    - for a common-law spouse, an affidavit or acknowledgement letter from the Employment Pass holder's embassy.
 
-   1. Translate each certificate into English if needed <sup>[234](#o234)</sup>. Take the original and translation, both with the translation agency's and translator's seal and signature, to an approved notary public and then the Ministry of Law <sup>[253 (2022)](#o253)</sup>.
-   2. Each certificate must then be certified as a true copy, dated in the current year, by the Malaysian High Commission in Dhaka or the Bangladesh High Commission in Kuala Lumpur <sup>[234](#o234)</sup>.
-   3. The Bangladesh High Commission attests a marriage certificate only after the Ministry of Law (sub-step 1) and then the Ministry of Foreign Affairs have attested it in Dhaka <sup>[254 (2024)](#o254), [253 (2022)](#o253)</sup>. For the Ministry of Foreign Affairs, hand in two sets at the Ministry of Foreign Affairs' Consular wing in Dhaka (rooms 201/205; 02-47123389; asconsular2@mofa.gov.bd) between 8 am and noon with a copy of your NID or passport, and collect them free the same day, 2 to 3 pm <sup>[253 (2022)](#o253)</sup>. A birth certificate must be issued through BDRIS (Bangladesh's online birth and death registration system), verifiable online, and attested by a notary and the Ministry of Law <sup>[253 (2022)](#o253)</sup>; for a birth certificate the High Commission also accepts proof of online verification instead of the Dhaka attestation <sup>[254 (2024)](#o254)</sup>.
-   4. At the Bangladesh High Commission (No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur), bring the attested originals, copies of every paper and of your passport and visa, and one extra set of copies <sup>[254 (2024)](#o254), [125](#o125)</sup>. Attesting a certificate or affidavit costs RM42 (RM63 urgent) plus RM8.40 per extra page, paid by card at the counter (Maybank Merchant Card Service) or into the High Commission's Maybank account 564427102268 with the original deposit slip <sup>[255](#o255)</sup>.
+   1. Translate each certificate into English if needed <sup>[235](#o235)</sup>. Take the original and translation, both with the translation agency's and translator's seal and signature, to an approved notary public and then the Ministry of Law <sup>[254 (2022)](#o254)</sup>.
+   2. Each certificate must then be certified as a true copy, dated in the current year, by the Malaysian High Commission in Dhaka or the Bangladesh High Commission in Kuala Lumpur <sup>[235](#o235)</sup>.
+   3. The Bangladesh High Commission attests a marriage certificate only after the Ministry of Law (sub-step 1) and then the Ministry of Foreign Affairs have attested it in Dhaka <sup>[255 (2024)](#o255), [254 (2022)](#o254)</sup>. For the Ministry of Foreign Affairs, hand in two sets at the Ministry of Foreign Affairs' Consular wing in Dhaka (rooms 201/205; 02-47123389; asconsular2@mofa.gov.bd) between 8 am and noon with a copy of your NID or passport, and collect them free the same day, 2 to 3 pm <sup>[254 (2022)](#o254)</sup>. A birth certificate must be issued through BDRIS (Bangladesh's online birth and death registration system), verifiable online, and attested by a notary and the Ministry of Law <sup>[254 (2022)](#o254)</sup>; for a birth certificate the High Commission also accepts proof of online verification instead of the Dhaka attestation <sup>[255 (2024)](#o255)</sup>.
+   4. At the Bangladesh High Commission (No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur), bring the attested originals, copies of every paper and of your passport and visa, and one extra set of copies <sup>[255 (2024)](#o255), [126](#o126)</sup>. Attesting a certificate or affidavit costs RM42 (RM63 urgent) plus RM8.40 per extra page, paid by card at the counter (Maybank Merchant Card Service) or into the High Commission's Maybank account 564427102268 with the original deposit slip <sup>[256](#o256)</sup>.
 
    > **Need to know**
    > - What are the Bangladesh High Commission's counter hours for attestation?
@@ -3247,31 +3247,31 @@ A Dependant Pass lasts as long as the Employment Pass, or until the dependant's 
    > - What is the Malaysian High Commission in Dhaka's procedure for certifying family documents?
    > - What is its fee?
 
-2. <a id="family-of-an-employment-pass-holder-item-2"></a>**The employer applies.** Only the Employment Pass holder's company can apply, on ESD Online, with the Employment Pass or after it is approved <sup>[252](#o252), [239](#o239)</sup>.
+2. <a id="family-of-an-employment-pass-holder-item-2"></a>**The employer applies.** Only the Employment Pass holder's company can apply, on ESD Online, with the Employment Pass or after it is approved <sup>[253](#o253), [240](#o240)</sup>.
 
-   You'll need, to give the employer <sup>[234](#o234)</sup>:
+   You'll need, to give the employer <sup>[235](#o235)</sup>:
 
    - the attested documents;
    - a colour scan of each family member's passport;
    - for an LTSVP, a personal bond form stamped by LHDN.
 
-   The employer pays <sup>[235](#o235), [250](#o250)</sup>:
+   The employer pays <sup>[236](#o236), [251](#o251)</sup>:
 
    - RM540 per person on applying;
    - then RM90 a year for the pass;
    - RM50 processing;
    - the visa fee (RM20 a year for a Bangladeshi).
 
-   The LTSVP bond is a promise that the relative will obey immigration law, backed by a Malaysian company representative's pledge of RM750 for a Bangladeshi <sup>[234](#o234), [217](#o217)</sup>. A decision takes about 14 working days; the family member gets an ePASS (electronic pass) <sup>[234](#o234), [239](#o239)</sup>.
+   The LTSVP bond is a promise that the relative will obey immigration law, backed by a Malaysian company representative's pledge of RM750 for a Bangladeshi <sup>[235](#o235), [218](#o218)</sup>. A decision takes about 14 working days; the family member gets an ePASS (electronic pass) <sup>[235](#o235), [240](#o240)</sup>.
 
-   **Check it is real:** scan the ePASS QR code or check it at [imigresen-online.imi.gov.my/eservices/epass?semakan](https://imigresen-online.imi.gov.my/eservices/epass?semakan) <sup>[239](#o239)</sup>. A false statement to get a pass is an offence <sup>[39 (2006)](#o39)</sup>. **If refused:** ESD's online appeal covers only Employment Pass and Professional Visit Pass refusals <sup>[239](#o239)</sup>. Questions: MYXpats Centre, which processes Employment Pass applications <sup>[256](#o256)</sup>, +603-7839 7171, helpdesk@myxpats.com.my <sup>[257](#o257)</sup>.
+   **Check it is real:** scan the ePASS QR code or check it at [imigresen-online.imi.gov.my/eservices/epass?semakan](https://imigresen-online.imi.gov.my/eservices/epass?semakan) <sup>[240](#o240)</sup>. A false statement to get a pass is an offence <sup>[39 (2006)](#o39)</sup>. **If refused:** ESD's online appeal covers only Employment Pass and Professional Visit Pass refusals <sup>[240](#o240)</sup>. Questions: MYXpats Centre, which processes Employment Pass applications <sup>[257](#o257)</sup>, +603-7839 7171, helpdesk@myxpats.com.my <sup>[258](#o258)</sup>.
 
    > **Need to know**
    > - Is the RM750 a deposit?
    > - Is the RM750 returned?
    > - Can a refused Dependant Pass or LTSVP be appealed?
 
-3. <a id="family-of-an-employment-pass-holder-item-3"></a>**Work and study.** To work, a Dependant Pass holder needs their own Employment Pass <sup>[252](#o252), [234](#o234)</sup>. From 1 January 2027 the spouse of a Category I Employment Pass holder (RM20,000 a month or more) may work on the Dependant Pass, under conditions still to be set <sup>[258](#o258), [18](#o18)</sup>. A spouse on a Dependant Pass applies for Permission to Study online through the Sub-Product menu in ESD Online; paper applications are no longer accepted at Immigration or MYXpats Centre counters <sup>[257](#o257)</sup>. LTSVP relatives may not work or study without switching to an Employment Pass or Student Pass <sup>[234](#o234)</sup>.
+3. <a id="family-of-an-employment-pass-holder-item-3"></a>**Work and study.** To work, a Dependant Pass holder needs their own Employment Pass <sup>[253](#o253), [235](#o235)</sup>. From 1 January 2027 the spouse of a Category I Employment Pass holder (RM20,000 a month or more) may work on the Dependant Pass, under conditions still to be set <sup>[259](#o259), [18](#o18)</sup>. A spouse on a Dependant Pass applies for Permission to Study online through the Sub-Product menu in ESD Online; paper applications are no longer accepted at Immigration or MYXpats Centre counters <sup>[258](#o258)</sup>. LTSVP relatives may not work or study without switching to an Employment Pass or Student Pass <sup>[235](#o235)</sup>.
 
    > **Need to know**
    > - What conditions apply to Category I spouses working on the Dependant Pass, once published?
@@ -3290,33 +3290,33 @@ A Dependant Pass lasts as long as the Employment Pass, or until the dependant's 
 
 #### 13.2.1 Before you marry
 
-A PLKS worker may not marry a Malaysian or another foreign worker in Malaysia; one who does loses the work permit and is sent home <sup>[9](#o9), [N371 (2023)](#n371)</sup>. For other foreigners, the Malaysian partner first has Immigration confirm the foreigner's pass on IMI's pass-confirmation form for marriage, [Permohonan Pengesahan Pas bagi Tujuan Perkahwinan Warganegara Asing](https://www.imi.gov.my/wp-content/uploads/2022/02/Borang-Pengesahan-Pas-Bagi-Tujuan-Perkahwinan-Dengan-Warganegara-Asing.pdf) <sup>[259 (2022)](#o259)</sup>. Hand in two copies at any state Immigration headquarters with <sup>[259 (2022)](#o259)</sup>:
+A PLKS worker may not marry a Malaysian or another foreign worker in Malaysia; one who does loses the work permit and is sent home <sup>[9](#o9), [N371 (2023)](#n371)</sup>. For other foreigners, the Malaysian partner first has Immigration confirm the foreigner's pass on IMI's pass-confirmation form for marriage, [Permohonan Pengesahan Pas bagi Tujuan Perkahwinan Warganegara Asing](https://www.imi.gov.my/wp-content/uploads/2022/02/Borang-Pengesahan-Pas-Bagi-Tujuan-Perkahwinan-Dengan-Warganegara-Asing.pdf) <sup>[260 (2022)](#o260)</sup>. Hand in two copies at any state Immigration headquarters with <sup>[260 (2022)](#o260)</sup>:
 
 - a copy of the partner's identity card;
 - two passport photos of each of you;
 - a copy of the foreigner's passport with the pass pages.
 
-An officer certifies the pass and its expiry on the form <sup>[259 (2022)](#o259)</sup>.
+An officer certifies the pass and its expiry on the form <sup>[260 (2022)](#o260)</sup>.
 
 > **Need to know**
 > - Does the pass-confirmation form have a fee?
 > - How long does it take?
 
-The Bangladesh High Commission in Kuala Lumpur asks a Bangladeshi for <sup>[254 (2024)](#o254)</sup>:
+The Bangladesh High Commission in Kuala Lumpur asks a Bangladeshi for <sup>[255 (2024)](#o255)</sup>:
 
 - an unmarried certificate from the Deputy Commissioner's office, attested by the Ministry of Foreign Affairs in Dhaka;
 - the parents' affidavit or consent, attested by the Ministry of Law and the Ministry of Foreign Affairs;
 - the consular fee receipt.
 
-The marriage must be registered under Malaysian law before the spouse can get permission to work or apply for permanent residence <sup>[260](#o260), [156](#o156)</sup>.
+The marriage must be registered under Malaysian law before the spouse can get permission to work or apply for permanent residence <sup>[261](#o261), [157](#o157)</sup>.
 
 <a id="the-spouses-pass"></a>
 
 #### 13.2.2 The spouse's pass
 
-The foreign spouse of a Malaysian gets the LTSVP, issued for 6 months to 5 years at a time <sup>[196](#o196)</sup>. You apply together with the Malaysian spouse at the Immigration office nearest your home <sup>[261](#o261), [262](#o262)</sup>, and a decision takes 25 working days under IMI's client charter <sup>[100](#o100)</sup>.
+The foreign spouse of a Malaysian gets the LTSVP, issued for 6 months to 5 years at a time <sup>[197](#o197)</sup>. You apply together with the Malaysian spouse at the Immigration office nearest your home <sup>[262](#o262), [263](#o263)</sup>, and a decision takes 25 working days under IMI's client charter <sup>[101](#o101)</sup>.
 
-You'll need, as originals with copies <sup>[196](#o196), [262](#o262)</sup>:
+You'll need, as originals with copies <sup>[197](#o197), [263](#o263)</sup>:
 
 - IMI's forms, listed on IMI's [new spouse application page](https://www.imi.gov.my/index.php/permohonan-baru-isteri-atau-suami-kepada-warganegara/):
   - [Form Imm.12](http://www.imi.gov.my/wp-content/uploads/2022/02/IM.12.pdf);
@@ -3334,20 +3334,20 @@ You'll need, as originals with copies <sup>[196](#o196), [262](#o262)</sup>:
 - proof of income (3 months' payslips, bank book or tax Form J);
 - a utility bill.
 
-1. Stamp the security bond with a RM10 revenue stamp <sup>[196](#o196)</sup>; have the sworn declaration, with your photo, stamped by a Commissioner for Oaths <sup>[196](#o196)</sup>.
-2. Hand in the application together at that office; Immigration checks every original and accepts only complete applications <sup>[196](#o196)</sup>.
+1. Stamp the security bond with a RM10 revenue stamp <sup>[197](#o197)</sup>; have the sworn declaration, with your photo, stamped by a Commissioner for Oaths <sup>[197](#o197)</sup>.
+2. Hand in the application together at that office; Immigration checks every original and accepts only complete applications <sup>[197](#o197)</sup>.
 
 > **Need to know**
 > - What is the fee for the spouse LTSVP?
 > - Can a refusal be appealed?
 
-**Checks and scams.** Immigration refuses a marriage made only for immigration status and looks closely at large age gaps <sup>[N372](#n372)</sup>; it may visit your address, interview people and check documents before granting or extending the pass <sup>[196](#o196)</sup>. Anyone selling a spouse pass or marriage registration is a syndicate <sup>[N372](#n372)</sup>; report them (see [If Immigration mishandles any family-pass application](#if-immigration-mishandles-any-family-pass-application)) <sup>[263](#o263), [264](#o264)</sup>. A false statement in the application can bring a fine of up to RM10,000, up to 5 years' jail, or both <sup>[196](#o196)</sup>.
+**Checks and scams.** Immigration refuses a marriage made only for immigration status and looks closely at large age gaps <sup>[N372](#n372)</sup>; it may visit your address, interview people and check documents before granting or extending the pass <sup>[197](#o197)</sup>. Anyone selling a spouse pass or marriage registration is a syndicate <sup>[N372](#n372)</sup>; report them (see [If Immigration mishandles any family-pass application](#if-immigration-mishandles-any-family-pass-application)) <sup>[264](#o264), [265](#o265)</sup>. A false statement in the application can bring a fine of up to RM10,000, up to 5 years' jail, or both <sup>[197](#o197)</sup>.
 
 <a id="permission-to-work"></a>
 
 #### 13.2.3 Permission to work
 
-Permission to work, once endorsed in the passport, lets the spouse work, run a business or practise a profession on the LTSVP <sup>[196](#o196)</sup>.
+Permission to work, once endorsed in the passport, lets the spouse work, run a business or practise a profession on the LTSVP <sup>[197](#o197)</sup>.
 
 You'll need:
 
@@ -3356,11 +3356,11 @@ You'll need:
 - a sworn statement;
 - the marriage certificate;
 - the job offer;
-- an employment contract with a RM10 revenue stamp stating the job, period and monthly pay <sup>[196](#o196)</sup>;
+- an employment contract with a RM10 revenue stamp stating the job, period and monthly pay <sup>[197](#o197)</sup>;
 - IMI's [Applicant, Citizen Spouse and Employer Information Form](http://www.imi.gov.my/wp-content/uploads/2022/03/Borang_Maklumat.pdf);
-- the employer's latest company registration form from MyData SSM (the online records of the Companies Commission of Malaysia) <sup>[196](#o196)</sup>.
+- the employer's latest company registration form from MyData SSM (the online records of the Companies Commission of Malaysia) <sup>[197](#o197)</sup>.
 
-Apply at the Visa, Pass and Permit Division of Immigration in the state where you'll work, with the LTSVP application or any time after a job offer <sup>[196](#o196)</sup>.
+Apply at the Visa, Pass and Permit Division of Immigration in the state where you'll work, with the LTSVP application or any time after a job offer <sup>[197](#o197)</sup>.
 
 > **Need to know**
 > - Can the work permission also be applied for at Immigration headquarters in Putrajaya or the nearest state office?
@@ -3371,28 +3371,28 @@ Apply at the Visa, Pass and Permit Division of Immigration in the state where yo
 
 #### 13.2.4 Permanent residence
 
-A wife can apply for an Entry Permit after 3 years of marriage and over 12 months on the spouse LTSVP; a husband after 5 years of marriage and 5 continuous years on it <sup>[156](#o156)</sup>. See [Permanent residence (Entry Permit)](#permanent-residence-entry-permit).
+A wife can apply for an Entry Permit after 3 years of marriage and over 12 months on the spouse LTSVP; a husband after 5 years of marriage and 5 continuous years on it <sup>[157](#o157)</sup>. See [Permanent residence (Entry Permit)](#permanent-residence-entry-permit).
 
 <a id="other-relatives-of-malaysians-and-of-permanent-residents"></a>
 
 ### 13.3 Other relatives of Malaysians and of permanent residents
 
-IMI gives an LTSVP in other family categories <sup>[196](#o196)</sup>:
+IMI gives an LTSVP in other family categories <sup>[197](#o197)</sup>:
 
-- A foreigner aged 60 or over with no family at home, sponsored by a child, child-in-law or sibling in Malaysia earning RM2,000 or more <sup>[196](#o196)</sup>, with a personal bond stamped RM10 at LHDN <sup>[196](#o196)</sup>.
-- An abused, divorced or widowed wife of a citizen, with a local sponsor earning RM2,000 or more <sup>[196](#o196)</sup>; a widow's sponsor is a close relative of her late husband who comes with her <sup>[196](#o196)</sup>; an abused wife adds a police or hospital report, a security bond stamped RM10, and the sponsor's declaration and identity card <sup>[196](#o196)</sup>.
-- The wife of a permanent resident, married over 6 months <sup>[196](#o196)</sup>.
-- A citizen's child or stepchild aged 7 or under, on the citizen parent's application <sup>[196](#o196)</sup>.
-- Close family of a foreign student, with the student's letter from the institution and an embassy letter proving the relationship <sup>[196](#o196)</sup>; see [Student visa (Student Pass), Bringing your family](#bringing-your-family-1).
-- A patient at a government or specialist hospital, with one companion (see [Medical visit, How long you can stay](#how-long-you-can-stay-1)) <sup>[196](#o196)</sup>.
+- A foreigner aged 60 or over with no family at home, sponsored by a child, child-in-law or sibling in Malaysia earning RM2,000 or more <sup>[197](#o197)</sup>, with a personal bond stamped RM10 at LHDN <sup>[197](#o197)</sup>.
+- An abused, divorced or widowed wife of a citizen, with a local sponsor earning RM2,000 or more <sup>[197](#o197)</sup>; a widow's sponsor is a close relative of her late husband who comes with her <sup>[197](#o197)</sup>; an abused wife adds a police or hospital report, a security bond stamped RM10, and the sponsor's declaration and identity card <sup>[197](#o197)</sup>.
+- The wife of a permanent resident, married over 6 months <sup>[197](#o197)</sup>.
+- A citizen's child or stepchild aged 7 or under, on the citizen parent's application <sup>[197](#o197)</sup>.
+- Close family of a foreign student, with the student's letter from the institution and an embassy letter proving the relationship <sup>[197](#o197)</sup>; see [Student visa (Student Pass), Bringing your family](#bringing-your-family-1).
+- A patient at a government or specialist hospital, with one companion (see [Medical visit, How long you can stay](#how-long-you-can-stay-1)) <sup>[197](#o197)</sup>.
 
-You'll need <sup>[196](#o196)</sup>:
+You'll need <sup>[197](#o197)</sup>:
 
 - all originals;
 - Forms Imm.12 (or Imm.55) and Imm.38;
 - the marriage, divorce or birth certificates that apply.
 
-Apply at the Immigration office nearest your home; only complete applications are accepted, and the charter gives 25 working days <sup>[261](#o261), [196](#o196), [100](#o100)</sup>. A dependant's or guardian's LTSVP costs RM90 <sup>[52](#o52)</sup>. A false statement is an offence <sup>[39 (2006)](#o39)</sup>.
+Apply at the Immigration office nearest your home; only complete applications are accepted, and the charter gives 25 working days <sup>[262](#o262), [197](#o197), [101](#o101)</sup>. A dependant's or guardian's LTSVP costs RM90 <sup>[52](#o52)</sup>. A false statement is an offence <sup>[39 (2006)](#o39)</sup>.
 
 > **Need to know**
 > - May these pass holders work?
@@ -3403,21 +3403,21 @@ Apply at the Immigration office nearest your home; only complete applications ar
 
 #### 13.3.1 Residence Pass
 
-The Residence Pass (Pas Residen: RM500 for 5 years) allows work, study and business <sup>[265](#o265)</sup>. Who can get it <sup>[265](#o265)</sup>:
+The Residence Pass (Pas Residen: RM500 for 5 years) allows work, study and business <sup>[266](#o266)</sup>. Who can get it <sup>[266](#o266)</sup>:
 
 - relatives of citizens (biological, step or adopted children; a widowed or divorced spouse with a citizen child; parents and parents-in-law), after 3 years on a valid long-term pass;
 - children and spouses of permanent residents, after 5.
 
 You'll need:
 
-- Form IMM 16A <sup>[265](#o265)</sup>;
-- 2 passport photos and a copy of the sponsor's identity card <sup>[265](#o265)</sup>;
-- old and new passports and original supporting documents, with copies <sup>[265](#o265)</sup>;
-- copies of Bangladeshi documents attested by the Bangladesh High Commission <sup>[265](#o265)</sup>.
+- Form IMM 16A <sup>[266](#o266)</sup>;
+- 2 passport photos and a copy of the sponsor's identity card <sup>[266](#o266)</sup>;
+- old and new passports and original supporting documents, with copies <sup>[266](#o266)</sup>;
+- copies of Bangladeshi documents attested by the Bangladesh High Commission <sup>[266](#o266)</sup>.
 
-1. A Malaysian citizen aged 21 or over sponsors you and comes with you to Immigration headquarters in Putrajaya or a nearby Immigration office <sup>[265](#o265)</sup>.
-2. Pay RM500 plus a multiple-entry visa fee set by nationality <sup>[265](#o265)</sup>.
-3. Track it on myOnlinePasResiden at [imigresen-online.imi.gov.my/eservices/main](https://imigresen-online.imi.gov.my/eservices/main) <sup>[190](#o190)</sup>.
+1. A Malaysian citizen aged 21 or over sponsors you and comes with you to Immigration headquarters in Putrajaya or a nearby Immigration office <sup>[266](#o266)</sup>.
+2. Pay RM500 plus a multiple-entry visa fee set by nationality <sup>[266](#o266)</sup>.
+3. Track it on myOnlinePasResiden at [imigresen-online.imi.gov.my/eservices/main](https://imigresen-online.imi.gov.my/eservices/main) <sup>[191](#o191)</sup>.
 
 > **Need to know**
 > - How long does a Residence Pass decision take?
@@ -3427,12 +3427,12 @@ You'll need:
 
 #### 13.3.2 If Immigration mishandles any family-pass application
 
-- **Complain online** on IMI's SISPAA at [imi.spab.gov.my/eApps/system/index.do](https://imi.spab.gov.my/eApps/system/index.do) <sup>[263](#o263)</sup>:
+- **Complain online** on IMI's SISPAA at [imi.spab.gov.my/eApps/system/index.do](https://imi.spab.gov.my/eApps/system/index.do) <sup>[264](#o264)</sup>:
   1. Choose "Aduan/Maklum Balas Baharu" (new complaint).
-  2. Fill in every field. For example: "I applied for a [pass] at [office] on [date], reference [number]. After [N] working days I have no decision, beyond IMI's client charter time (14 working days for a Dependant Pass, 25 for an LTSVP). Please tell me the status." <sup>[234](#o234), [100](#o100)</sup>
-  3. Track it under "Semak Aduan/Maklum Balas" <sup>[263](#o263)</sup>.
-- **An officer asks for money or misbehaves:** report to IMI's Integrity Division: Tingkat 4 (Menara), Persiaran Perdana, Presint 2, 62550 Putrajaya; aduanintegriti@imi.gov.my; 03-8880 1246. Giving your name and contact protects you under the Whistleblower Protection Act 2010 <sup>[264](#o264)</sup>.
-- **Immigration headquarters:** No. 15, Persiaran Perdana, Presint 2, 62550 Putrajaya; 03-8000 8000 <sup>[266 (2022)](#o266)</sup>.
+  2. Fill in every field. For example: "I applied for a [pass] at [office] on [date], reference [number]. After [N] working days I have no decision, beyond IMI's client charter time (14 working days for a Dependant Pass, 25 for an LTSVP). Please tell me the status." <sup>[235](#o235), [101](#o101)</sup>
+  3. Track it under "Semak Aduan/Maklum Balas" <sup>[264](#o264)</sup>.
+- **An officer asks for money or misbehaves:** report to IMI's Integrity Division: Tingkat 4 (Menara), Persiaran Perdana, Presint 2, 62550 Putrajaya; aduanintegriti@imi.gov.my; 03-8880 1246. Giving your name and contact protects you under the Whistleblower Protection Act 2010 <sup>[265](#o265)</sup>.
+- **Immigration headquarters:** No. 15, Persiaran Perdana, Presint 2, 62550 Putrajaya; 03-8000 8000 <sup>[267 (2022)](#o267)</sup>.
 
 > **Need to know**
 > - How long do SISPAA complaints take to answer?
@@ -3442,23 +3442,23 @@ You'll need:
 
 ## 14 MM2H (Malaysia My Second Home)
 
-A long-stay pass for people with substantial savings, run by MOTAC (the Ministry of Tourism, Arts and Culture), for citizens of any country with diplomatic relations with Malaysia <sup>[267](#o267)</sup>, aged 25 or over (21 for the SEZ/SFZ, Special Economic Zone / Special Financial Zone, tier) <sup>[267](#o267), [268](#o268)</sup>. Whether the deposit can legally leave Bangladesh: see [How to apply](#how-to-apply), item 1.
+A long-stay pass for people with substantial savings, run by MOTAC (the Ministry of Tourism, Arts and Culture), for citizens of any country with diplomatic relations with Malaysia <sup>[268](#o268)</sup>, aged 25 or over (21 for the SEZ/SFZ, Special Economic Zone / Special Financial Zone, tier) <sup>[268](#o268), [269](#o269)</sup>. Whether the deposit can legally leave Bangladesh: see [How to apply](#how-to-apply), item 1.
 
 Malaysia's tourism minister told its parliament that 3,604 Bangladeshis held MM2H passes on 31 January 2024, the fifth-largest group after China, Australia, South Korea and Japan, out of 56,066 active pass holders including dependants; Bangladeshis had once been third <sup>[N373 (2024)](#n373)</sup>. Prothom Alo gave the same 3,604 in September 2024 and in December 2025, when it ranked Bangladeshis fourth <sup>[N374 (2024)](#n374), [N45](#n45)</sup>.
 
-**Tiers** <sup>[269](#o269), [270](#o270)</sup>:
+**Tiers** <sup>[270](#o270), [271](#o271)</sup>:
 
 - **Silver:** USD 150,000 fixed deposit and a home of at least RM600,000.
 - **Gold:** USD 500,000 and RM1,000,000.
 - **Platinum:** USD 1,000,000 and RM2,000,000.
-- **SEZ/SFZ:** USD 65,000 (age 21 to 49) or USD 32,000 (50 and over) and a home in Forest City, Johor <sup>[269](#o269), [268](#o268)</sup>.
+- **SEZ/SFZ:** USD 65,000 (age 21 to 49) or USD 32,000 (50 and over) and a home in Forest City, Johor <sup>[270](#o270), [269](#o269)</sup>.
 
 Prothom Alo reported in March 2024 that under the December 2023 restructuring applicants had to be 30 or older, hold a fixed deposit of RM5 million (Platinum), RM2 million (Gold) or RM500,000 (Silver), and spend 60 days a year in Malaysia <sup>[N373 (2024)](#n373)</sup>. In December 2025 it reported that a 5-year visa comes with an investment of Tk 3 crore 60 lakh and a 20-year visa with more, on condition of investing in property <sup>[N45](#n45)</sup>.
 
 > **Need to know**
-> - Which terms apply now: age 25 <sup>[267](#o267)</sup>, USD deposits <sup>[269](#o269)</sup> and 90 days a year for under-50s <sup>[267](#o267)</sup>, or the age 30, ringgit deposits and 60 days a year reported in March 2024 <sup>[N373 (2024)](#n373)</sup>?
+> - Which terms apply now: age 25 <sup>[268](#o268)</sup>, USD deposits <sup>[270](#o270)</sup> and 90 days a year for under-50s <sup>[268](#o268)</sup>, or the age 30, ringgit deposits and 60 days a year reported in March 2024 <sup>[N373 (2024)](#n373)</sup>?
 
-**Family** <sup>[267](#o267), [269](#o269)</sup>:
+**Family** <sup>[268](#o268), [270](#o270)</sup>:
 
 - a spouse;
 - children under 21 (biological, step or adopted);
@@ -3470,18 +3470,18 @@ Prothom Alo reported in March 2024 that under the December 2023 restructuring ap
 
 ### 14.1 How to apply
 
-1. <a id="how-to-apply-item-1"></a>**Check the money can legally leave Bangladesh.** Bangladesh Bank controls money leaving Bangladesh under the Foreign Exchange Regulation Act 1947 <sup>[271](#o271)</sup>; in 2024 it was reported not to have approved sending money abroad for MM2H <sup>[N375 (2024)](#n375)</sup>; a Malaysian MM2H licence doesn't by itself mean an agent meets Bangladesh's rules <sup>[N376](#n376)</sup>. Prothom Alo reported in March 2024 that Bangladesh Bank had permitted only a small number of institutions to invest abroad, and that there were allegations that money laundered out of Bangladesh was being invested in Malaysian "second homes" <sup>[N373 (2024)](#n373)</sup>.
+1. <a id="how-to-apply-item-1"></a>**Check the money can legally leave Bangladesh.** Bangladesh Bank controls money leaving Bangladesh under the Foreign Exchange Regulation Act 1947 <sup>[272](#o272)</sup>; in 2024 it was reported not to have approved sending money abroad for MM2H <sup>[N375 (2024)](#n375)</sup>; a Malaysian MM2H licence doesn't by itself mean an agent meets Bangladesh's rules <sup>[N376](#n376)</sup>. Prothom Alo reported in March 2024 that Bangladesh Bank had permitted only a small number of institutions to invest abroad, and that there were allegations that money laundered out of Bangladesh was being invested in Malaysian "second homes" <sup>[N373 (2024)](#n373)</sup>.
 
    > **Need to know**
    > - What is Bangladesh Bank's written rule on sending money abroad for MM2H?
    > - How do you ask Bangladesh Bank for permission?
 
-2. <a id="how-to-apply-item-2"></a>**Choose a licensed agent.** Every application goes through an MM2H operator licensed by MOTAC <sup>[267](#o267)</sup>. Check at [mm2h.gov.my/agencies](https://www.mm2h.gov.my/agencies) that the company name, licence number (MM2H plus digits) and licence dates match what the agent shows <sup>[272](#o272)</sup>. No agent can guarantee approval <sup>[N377 (2024)](#n377)</sup>; for agents who vanished with clients' money, see [Scams](#scams-8).
+2. <a id="how-to-apply-item-2"></a>**Choose a licensed agent.** Every application goes through an MM2H operator licensed by MOTAC <sup>[268](#o268)</sup>. Check at [mm2h.gov.my/agencies](https://www.mm2h.gov.my/agencies) that the company name, licence number (MM2H plus digits) and licence dates match what the agent shows <sup>[273](#o273)</sup>. No agent can guarantee approval <sup>[N377 (2024)](#n377)</sup>; for agents who vanished with clients' money, see [Scams](#scams-8).
 
-3. <a id="how-to-apply-item-3"></a>**The agent applies** through the One Stop Centre MM2H on MOTAC's online system; the Ministry of Home Affairs approves through Immigration <sup>[267](#o267), [273](#o273)</sup>. Fees:
-   - processing: RM5,000 for the main applicant and RM2,500 per dependant <sup>[269](#o269)</sup>;
-   - participation: RM1,000 (Silver, SEZ/SFZ), RM3,000 (Gold) or RM200,000 (Platinum) <sup>[269](#o269)</sup>;
-   - MOTAC's system also lists RM500 plus SST (sales and service tax) per application <sup>[273](#o273)</sup>.
+3. <a id="how-to-apply-item-3"></a>**The agent applies** through the One Stop Centre MM2H on MOTAC's online system; the Ministry of Home Affairs approves through Immigration <sup>[268](#o268), [274](#o274)</sup>. Fees:
+   - processing: RM5,000 for the main applicant and RM2,500 per dependant <sup>[270](#o270)</sup>;
+   - participation: RM1,000 (Silver, SEZ/SFZ), RM3,000 (Gold) or RM200,000 (Platinum) <sup>[270](#o270)</sup>;
+   - MOTAC's system also lists RM500 plus SST (sales and service tax) per application <sup>[274](#o274)</sup>.
 
    You need a Certificate of Good Conduct (in Bangladesh, a police clearance certificate; see Work visa: company worker (PLKS), [Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) and Malaysian police screening <sup>[N378 (2024)](#n378)</sup>.
 
@@ -3491,33 +3491,33 @@ Prothom Alo reported in March 2024 that under the December 2023 restructuring ap
    > - What is the processing time?
 
 4. <a id="how-to-apply-item-4"></a>**After approval.**
-   1. Everyone has a medical check at a MOTAC panel clinic or hospital <sup>[267](#o267)</sup>.
-   2. Open the fixed deposit in a licensed Malaysian bank; up to half can later be withdrawn for a home, education, medical care or tourism in Malaysia <sup>[267](#o267)</sup>.
-   3. Buy a home within a year of endorsement and keep it 10 years unless selling to buy a dearer one <sup>[274](#o274), [267](#o267)</sup>.
+   1. Everyone has a medical check at a MOTAC panel clinic or hospital <sup>[268](#o268)</sup>.
+   2. Open the fixed deposit in a licensed Malaysian bank; up to half can later be withdrawn for a home, education, medical care or tourism in Malaysia <sup>[268](#o268)</sup>.
+   3. Buy a home within a year of endorsement and keep it 10 years unless selling to buy a dearer one <sup>[275](#o275), [268](#o268)</sup>.
 
-   Immigration's client charter gives 1 working day to endorse the pass <sup>[100](#o100)</sup>.
+   Immigration's client charter gives 1 working day to endorse the pass <sup>[101](#o101)</sup>.
 
 <a id="how-long-you-can-stay-2"></a>
 
 ### 14.2 How long you can stay
 
-The pass lasts 5 years (Silver), 15 (Gold), 20 (Platinum) or 10 (SEZ/SFZ) <sup>[269](#o269), [270](#o270), [268](#o268)</sup>.
+The pass lasts 5 years (Silver), 15 (Gold), 20 (Platinum) or 10 (SEZ/SFZ) <sup>[270](#o270), [271](#o271), [269](#o269)</sup>.
 
-- Under 50, spend at least 90 days a year in Malaysia <sup>[267](#o267)</sup>.
-- Renewal is RM500 a year plus a visa fee of RM0 to RM50 by nationality <sup>[267](#o267)</sup>.
-- MM2H years don't count toward permanent residence <sup>[156](#o156)</sup>.
+- Under 50, spend at least 90 days a year in Malaysia <sup>[268](#o268)</sup>.
+- Renewal is RM500 a year plus a visa fee of RM0 to RM50 by nationality <sup>[268](#o268)</sup>.
+- MM2H years don't count toward permanent residence <sup>[157](#o157)</sup>.
 
 <a id="can-you-work-7"></a>
 
 ### 14.3 Can you work?
 
-Only Platinum holders may work or run a business <sup>[275](#o275), [270](#o270), [276](#o276), [268](#o268)</sup>.
+Only Platinum holders may work or run a business <sup>[276](#o276), [271](#o271), [277](#o277), [269](#o269)</sup>.
 
 <a id="if-the-visa-is-refused-7"></a>
 
 ### 14.4 If the visa is refused
 
-The Ministry of Home Affairs makes the final decision through the Immigration Department, and any appeal, if one is allowed at all, goes to the Ministry <sup>[267](#o267)</sup>.
+The Ministry of Home Affairs makes the final decision through the Immigration Department, and any appeal, if one is allowed at all, goes to the Ministry <sup>[268](#o268)</sup>.
 
 > **Need to know**
 > - Can a refused MM2H applicant appeal to the Ministry of Home Affairs, or only apply again?
@@ -3529,12 +3529,12 @@ The Ministry of Home Affairs makes the final decision through the Immigration De
 
 Agents have taken tens of thousands of ringgit, then stopped answering, and applicants couldn't recover it <sup>[N377 (2024)](#n377)</sup>. Before paying, check the agent's MOTAC licence ([How to apply, item 2: Choose a licensed agent](#how-to-apply-item-2)). If cheated:
 
-- Complain on MOTAC's SISPAA at [motac.spab.gov.my/eApps/system/index.do](https://motac.spab.gov.my/eApps/system/index.do) <sup>[277](#o277)</sup>:
+- Complain on MOTAC's SISPAA at [motac.spab.gov.my/eApps/system/index.do](https://motac.spab.gov.my/eApps/system/index.do) <sup>[278](#o278)</sup>:
   1. Choose "Aduan/Maklum Balas Baharu".
   2. Give the agent's name and licence number, and what you paid and when. For example: "I paid RM[amount] on [date] to [agent], licence MM2H[number], for an MM2H application. The agent has not applied or answered since [date]. Receipts attached. Please investigate and help me recover the money."
   3. Attach receipts.
-  4. Track it under "Semak Aduan/Maklum Balas" <sup>[277](#o277)</sup>.
-- Or call the MM2H office: +603 8891 7568 or +603 8891 7434; MOTAC, No. 2, Tower 1, Jalan P5/6, Presint 5, 62200 Putrajaya <sup>[267](#o267)</sup>.
+  4. Track it under "Semak Aduan/Maklum Balas" <sup>[278](#o278)</sup>.
+- Or call the MM2H office: +603 8891 7568 or +603 8891 7434; MOTAC, No. 2, Tower 1, Jalan P5/6, Presint 5, 62200 Putrajaya <sup>[268](#o268)</sup>.
 
 > **Need to know**
 > - Has MOTAC ever recovered money for an applicant cheated by an agent?
@@ -3551,7 +3551,7 @@ Sarawak runs its own scheme, on these terms since 1 January 2025 <sup>[N379](#n3
 - a 5-year pass;
 - applied for through the state's one-stop centre or licensed agents.
 
-Bangladesh Bank controls money leaving Bangladesh <sup>[271](#o271)</sup>.
+Bangladesh Bank controls money leaving Bangladesh <sup>[272](#o272)</sup>.
 
 > **Need to know**
 > - Can a Bangladeshi legally move RM500,000 from Bangladesh for the S-MM2H deposit (the same open question as for MM2H, [How to apply, item 1: Check the money can legally leave Bangladesh](#how-to-apply-item-1))?
@@ -3560,33 +3560,33 @@ Bangladesh Bank controls money leaving Bangladesh <sup>[271](#o271)</sup>.
 
 ## 15 DE Rantau Nomad Pass
 
-New applications were paused from 1 to 30 November 2026, to resume on 1 December 2026 <sup>[278](#o278)</sup>. The pass is for remote workers and freelancers paid from outside Malaysia, run by MDEC (the Malaysia Digital Economy Corporation), for all nationalities except Israel, main applicant over 18 <sup>[279](#o279)</sup>. Minimum income: USD 36,000 a year in tech, USD 60,000 otherwise <sup>[279](#o279), [280](#o280)</sup>.
+New applications were paused from 1 to 30 November 2026, to resume on 1 December 2026 <sup>[279](#o279)</sup>. The pass is for remote workers and freelancers paid from outside Malaysia, run by MDEC (the Malaysia Digital Economy Corporation), for all nationalities except Israel, main applicant over 18 <sup>[280](#o280)</sup>. Minimum income: USD 36,000 a year in tech, USD 60,000 otherwise <sup>[280](#o280), [281](#o281)</sup>.
 
 > **Need to know**
 > - Did DE Rantau applications reopen on 1 December 2026, and what changed?
 
-**Family** <sup>[279](#o279)</sup>:
+**Family** <sup>[280](#o280)</sup>:
 
 - a spouse or common-law partner;
 - children under 18 (including adopted and stepchildren);
 - a special-needs child of any age;
 - parents.
 
-1. <a id="de-rantau-nomad-pass-item-1"></a>**Prepare the documents** in English or with a certified translation, as clear PDFs, with the same name and income figures throughout <sup>[279](#o279), [281](#o281)</sup>.
+1. <a id="de-rantau-nomad-pass-item-1"></a>**Prepare the documents** in English or with a certified translation, as clear PDFs, with the same name and income figures throughout <sup>[280](#o280), [282](#o282)</sup>.
 
    You'll need, as a remote employee:
 
-   - a passport with 6 empty pages, valid over 14 months <sup>[281](#o281), [279](#o279)</sup>;
+   - a passport with 6 empty pages, valid over 14 months <sup>[282](#o282), [280](#o280)</sup>;
    - a CV;
-   - a signed contract showing remote work, title, duration and salary, with an employer not registered in Malaysia, starting at least 3 months before you apply <sup>[281](#o281), [279](#o279)</sup>;
-   - 3 months' payslips and bank statements showing the same deposits <sup>[281](#o281)</sup>;
+   - a signed contract showing remote work, title, duration and salary, with an employer not registered in Malaysia, starting at least 3 months before you apply <sup>[282](#o282), [280](#o280)</sup>;
+   - 3 months' payslips and bank statements showing the same deposits <sup>[282](#o282)</sup>;
    - an income statement or tax return;
    - a Letter of Good Conduct (police clearance; see Work visa: company worker (PLKS), [Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates));
    - the personal bond form;
-   - your highest education certificate <sup>[281](#o281)</sup>;
-   - a medical insurance enrolment certificate valid in Malaysia for at least 3 months, covering dependants; it can be handed in after approval, before the pass is issued <sup>[281](#o281)</sup>.
+   - your highest education certificate <sup>[282](#o282)</sup>;
+   - a medical insurance enrolment certificate valid in Malaysia for at least 3 months, covering dependants; it can be handed in after approval, before the pass is issued <sup>[282](#o282)</sup>.
 
-   You'll need, as a freelancer <sup>[282](#o282), [279](#o279)</sup>:
+   You'll need, as a freelancer <sup>[283](#o283), [280](#o280)</sup>:
 
    - the passport, CV, Letter of Good Conduct, bond form, certificate and insurance;
    - up to 3 signed client contracts showing scope, duration and payment terms;
@@ -3599,44 +3599,44 @@ New applications were paused from 1 to 30 November 2026, to resume on 1 December
    > - Which insurers are accepted?
    > - Do Malaysian clients count?
 
-2. <a id="de-rantau-nomad-pass-item-2"></a>**Apply** at [mdec.my/derantau](https://mdec.my/derantau) and pay RM1,080 plus RM540 per dependant online, not refunded <sup>[279](#o279)</sup>. A decision takes 6 to 8 weeks after a complete application; track it at [malaysiadigital.mdec.my](https://malaysiadigital.mdec.my) <sup>[279](#o279)</sup>. If refused, see If the visa is refused below.
-3. <a id="de-rantau-nomad-pass-item-3"></a>**After approval: enter and get the pass endorsed.** The approval letter is valid 6 months, not extendable; finish every step within it <sup>[279](#o279)</sup>.
+2. <a id="de-rantau-nomad-pass-item-2"></a>**Apply** at [mdec.my/derantau](https://mdec.my/derantau) and pay RM1,080 plus RM540 per dependant online, not refunded <sup>[280](#o280)</sup>. A decision takes 6 to 8 weeks after a complete application; track it at [malaysiadigital.mdec.my](https://malaysiadigital.mdec.my) <sup>[280](#o280)</sup>. If refused, see If the visa is refused below.
+3. <a id="de-rantau-nomad-pass-item-3"></a>**After approval: enter and get the pass endorsed.** The approval letter is valid 6 months, not extendable; finish every step within it <sup>[280](#o280)</sup>.
 
-   1. Get an eVISA (a visa applied for online) or, if the letter says so, a VDR (visa with reference) <sup>[279](#o279)</sup>. Apply for the eVISA yourself on MyVISA, with the fees and times in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa) <sup>[3](#o3)</sup>. A tourist or social visit pass can't be converted: leave and re-enter <sup>[279](#o279)</sup>.
+   1. Get an eVISA (a visa applied for online) or, if the letter says so, a VDR (visa with reference) <sup>[280](#o280)</sup>. Apply for the eVISA yourself on MyVISA, with the fees and times in [Tourist visa, Step 2: Apply on MyVISA](#step-2-apply-on-myvisa) <sup>[3](#o3)</sup>. A tourist or social visit pass can't be converted: leave and re-enter <sup>[280](#o280)</sup>.
 
       > **Need to know**
       > - What does a VDR for DE Rantau cost?
       > - What documents does it need?
       > - How long does it take?
 
-   2. Use a normal Immigration counter, not the automatic gate, to get an entry stamp <sup>[279](#o279)</sup>.
-   3. Within 1 month, upload on the DE Rantau portal, under your approved application <sup>[279](#o279)</sup>:
+   2. Use a normal Immigration counter, not the automatic gate, to get an entry stamp <sup>[280](#o280)</sup>.
+   3. Within 1 month, upload on the DE Rantau portal, under your approved application <sup>[280](#o280)</sup>:
       - the personal bond with a RM10 revenue stamp, endorsed by LHDN;
       - all passport pages;
       - the entry stamp;
       - the eVISA or VDR;
       - Malaysian health insurance;
       - an LHDN tax registration slip from mytax.hasil.gov.my.
-   4. Pay Immigration RM90 per 3 months or RM360 a year, any multiple-entry visa charge, and a RM750 bond for a Bangladeshi, refunded when the pass expires <sup>[279](#o279)</sup>.
-   5. Stay in Malaysia until the e-Pass is issued, about 1 week; leaving can cancel the application <sup>[279](#o279)</sup>.
+   4. Pay Immigration RM90 per 3 months or RM360 a year, any multiple-entry visa charge, and a RM750 bond for a Bangladeshi, refunded when the pass expires <sup>[280](#o280)</sup>.
+   5. Stay in Malaysia until the e-Pass is issued, about 1 week; leaving can cancel the application <sup>[280](#o280)</sup>.
 
 <a id="how-long-you-can-stay-3"></a>
 
 ### 15.1 How long you can stay
 
-Up to 12 months at a time and 48 months in all <sup>[279](#o279)</sup>; holders at the two-year limit will get two more years under conditions to be set <sup>[258](#o258)</sup>. It gives no route to permanent residence <sup>[280](#o280)</sup>. The pass covers Peninsular Malaysia and Labuan; Sabah or Sarawak need a tourist pass <sup>[279](#o279)</sup>.
+Up to 12 months at a time and 48 months in all <sup>[280](#o280)</sup>; holders at the two-year limit will get two more years under conditions to be set <sup>[259](#o259)</sup>. It gives no route to permanent residence <sup>[281](#o281)</sup>. The pass covers Peninsular Malaysia and Labuan; Sabah or Sarawak need a tourist pass <sup>[280](#o280)</sup>.
 
 <a id="can-you-work-8"></a>
 
 ### 15.2 Can you work?
 
-Only remote work for your employer or clients outside Malaysia; a spouse can't work <sup>[279](#o279), [281](#o281)</sup>.
+Only remote work for your employer or clients outside Malaysia; a spouse can't work <sup>[280](#o280), [282](#o282)</sup>.
 
 <a id="if-the-visa-is-refused-8"></a>
 
 ### 15.3 If the visa is refused
 
-No appeal; you can reapply <sup>[279](#o279)</sup>. For questions, contact MDEC's Expats Service Centre (expatctr@mdec.com.my, 03-8315 3106 / 3157) <sup>[278](#o278)</sup> or the form at [mdec.my/contact-us](https://mdec.my/contact-us), enquiry type "Foreign Knowledge Workers" <sup>[283](#o283)</sup>. For a visa or endorsement problem, complain on IMI's SISPAA at [imi.spab.gov.my/eApps/system/index.do](https://imi.spab.gov.my/eApps/system/index.do) <sup>[263](#o263)</sup>.
+No appeal; you can reapply <sup>[280](#o280)</sup>. For questions, contact MDEC's Expats Service Centre (expatctr@mdec.com.my, 03-8315 3106 / 3157) <sup>[279](#o279)</sup> or the form at [mdec.my/contact-us](https://mdec.my/contact-us), enquiry type "Foreign Knowledge Workers" <sup>[284](#o284)</sup>. For a visa or endorsement problem, complain on IMI's SISPAA at [imi.spab.gov.my/eApps/system/index.do](https://imi.spab.gov.my/eApps/system/index.do) <sup>[264](#o264)</sup>.
 
 <a id="scams-9"></a>
 
@@ -3646,7 +3646,7 @@ No appeal; you can reapply <sup>[279](#o279)</sup>. For questions, contact MDEC'
 
 #### 15.4.1 Done to applicants
 
-An agent or consultant who says your approval is guaranteed is wrong: no agent, and not MDEC itself, can guarantee it <sup>[279](#o279)</sup>. The RM1,080 fee is not refunded if you are refused <sup>[279](#o279)</sup>, so apply yourself at [mdec.my/derantau](https://mdec.my/derantau) and track it at [malaysiadigital.mdec.my](https://malaysiadigital.mdec.my) <sup>[279](#o279)</sup>. Anyone telling you to enter on a tourist pass and switch later is wrong too: a tourist pass can't be converted <sup>[279](#o279)</sup>. Get the eVISA only on malaysiavisa.imi.gov.my; one bought through another site can't be checked <sup>[3](#o3)</sup> (see [Tourist visa, Step 3: Check your visa is real](#step-3-check-your-visa-is-real)).
+An agent or consultant who says your approval is guaranteed is wrong: no agent, and not MDEC itself, can guarantee it <sup>[280](#o280)</sup>. The RM1,080 fee is not refunded if you are refused <sup>[280](#o280)</sup>, so apply yourself at [mdec.my/derantau](https://mdec.my/derantau) and track it at [malaysiadigital.mdec.my](https://malaysiadigital.mdec.my) <sup>[280](#o280)</sup>. Anyone telling you to enter on a tourist pass and switch later is wrong too: a tourist pass can't be converted <sup>[280](#o280)</sup>. Get the eVISA only on malaysiavisa.imi.gov.my; one bought through another site can't be checked <sup>[3](#o3)</sup> (see [Tourist visa, Step 3: Check your visa is real](#step-3-check-your-visa-is-real)).
 
 > **Need to know**
 > - Is there any official warning about DE Rantau scams?
@@ -3665,33 +3665,33 @@ Getting a pass by a false statement, such as an invented contract or payslip, ca
 
 ### 16.1 Residence Pass-Talent (RP-T)
 
-A 10-year pass for experienced professionals from TalentCorp (Talent Corporation Malaysia, a government agency for skilled workers) <sup>[284](#o284)</sup>. You need <sup>[284](#o284)</sup>:
+A 10-year pass for experienced professionals from TalentCorp (Talent Corporation Malaysia, a government agency for skilled workers) <sup>[285](#o285)</sup>. You need <sup>[285](#o285)</sup>:
 
 - 3 consecutive years' work in Malaysia and an Employment Pass with over 3 months left;
 - at least RM15,000 basic a month;
 - Malaysian income tax paid for 2 years;
 - a degree, diploma or professional certificate with 5 years' experience.
 
-The holder can change employer, and the spouse can work without an Employment Pass <sup>[284](#o284)</sup>.
+The holder can change employer, and the spouse can work without an Employment Pass <sup>[285](#o285)</sup>.
 
-1. Register an account on the RP-T Portal at [rpt.talentcorp.com.my](https://rpt.talentcorp.com.my/), complete the application and upload the documents yourself; no agent may apply for you <sup>[285](#o285)</sup>. Name a local contact: a Malaysian citizen aged 21 or over working and living in Malaysia, with a copy of both sides of their MyKad <sup>[285](#o285)</sup>.
-2. Pay TalentCorp online RM540 per person on applying, not refunded; if approved, RM5,400 for you or your spouse and RM4,860 per other dependant; then Immigration RM500 per pass (RM90 for an LTSVP) plus the visa fee <sup>[286](#o286)</sup>.
+1. Register an account on the RP-T Portal at [rpt.talentcorp.com.my](https://rpt.talentcorp.com.my/), complete the application and upload the documents yourself; no agent may apply for you <sup>[286](#o286)</sup>. Name a local contact: a Malaysian citizen aged 21 or over working and living in Malaysia, with a copy of both sides of their MyKad <sup>[286](#o286)</sup>.
+2. Pay TalentCorp online RM540 per person on applying, not refunded; if approved, RM5,400 for you or your spouse and RM4,860 per other dependant; then Immigration RM500 per pass (RM90 for an LTSVP) plus the visa fee <sup>[287](#o287)</sup>.
 
-3. Wait for the pass <sup>[285](#o285)</sup>:
+3. Wait for the pass <sup>[286](#o286)</sup>:
    - approval: 21 working days from a complete application;
    - result: within 10 more;
    - endorsement: 7;
    - delivery by Pos Malaysia: within 7 more.
 
-No appeal; reapply after 1 year <sup>[285](#o285)</sup>.
+No appeal; reapply after 1 year <sup>[286](#o286)</sup>.
 
-Questions: RPTCare@myxpats.com.my, 03-7839 7171 <sup>[285](#o285)</sup>; TalentCorp +603 7839 7000, info@talentcorp.com.my <sup>[284](#o284)</sup>.
+Questions: RPTCare@myxpats.com.my, 03-7839 7171 <sup>[286](#o286)</sup>; TalentCorp +603 7839 7000, info@talentcorp.com.my <sup>[285](#o285)</sup>.
 
 <a id="malaysia-tech-entrepreneur-programme-mtep"></a>
 
 ### 16.2 Malaysia Tech Entrepreneur Programme (MTEP)
 
-For tech founders, through MDEC, at [mdec.my/mtep](https://mdec.my/mtep). You need RM50,000 in personal bank statements, a certificate of good conduct and a sponsor <sup>[287](#o287)</sup>. The two passes <sup>[287](#o287)</sup>:
+For tech founders, through MDEC, at [mdec.my/mtep](https://mdec.my/mtep). You need RM50,000 in personal bank statements, a certificate of good conduct and a sponsor <sup>[288](#o288)</sup>. The two passes <sup>[288](#o288)</sup>:
 
 - **1 year, for new founders** (from RM2,700): the sponsor is a Malaysia Digital Hub or MTEP recognised partner, which signs a personal bond and gives a letter of offer or tenancy agreement.
 - **5 years, for experienced founders** (from RM5,400, dependants allowed): the sponsor is a Malaysian sponsor or individual who signs a declaration.
@@ -3705,20 +3705,20 @@ For tech founders, through MDEC, at [mdec.my/mtep](https://mdec.my/mtep). You ne
 
 ### 16.3 Investor Pass
 
-For foreign investors committed through Malaysia's investment agencies; 6 months, extendable by 6, no dependants <sup>[288](#o288)</sup>.
+For foreign investors committed through Malaysia's investment agencies; 6 months, extendable by 6, no dependants <sup>[289](#o289)</sup>.
 
 > **Need to know**
 > - Which investment agencies qualify an investor?
 > - What investment must the investor have made or committed?
 
-Apply from outside Malaysia on Xpats Gateway ([xpatsgateway.com.my](https://xpatsgateway.com.my/), the platform for professional passes), after the company is fully registered in ESD Online <sup>[288](#o288), [289](#o289)</sup>. Fees <sup>[288](#o288)</sup>:
+Apply from outside Malaysia on Xpats Gateway ([xpatsgateway.com.my](https://xpatsgateway.com.my/), the platform for professional passes), after the company is fully registered in ESD Online <sup>[289](#o289), [290](#o290)</sup>. Fees <sup>[289](#o289)</sup>:
 
 - RM1,200 (RM1,296 with tax);
 - a RM90 pass fee for 6 months;
 - RM500 processing;
 - the visa fee.
 
-A complete application is processed within 5 working days, and the ePASS appears in Xpats Gateway 1 working day after payment <sup>[288](#o288)</sup>.
+A complete application is processed within 5 working days, and the ePASS appears in Xpats Gateway 1 working day after payment <sup>[289](#o289)</sup>.
 
 > **Need to know**
 > - Can an Investor Pass refusal be appealed?
@@ -3728,12 +3728,12 @@ A complete application is processed within 5 working days, and the ePASS appears
 
 ### 16.4 Premium Visa Programme (PVIP)
 
-IMI's visa of up to 20 years for investors, entrepreneurs and talent, no age limit, allowing work and study <sup>[290](#o290)</sup>. You need offshore income of RM40,000 a month or RM480,000 a year and a RM1 million fixed deposit in a licensed Malaysian bank <sup>[290](#o290)</sup>. Fees:
+IMI's visa of up to 20 years for investors, entrepreneurs and talent, no age limit, allowing work and study <sup>[291](#o291)</sup>. You need offshore income of RM40,000 a month or RM480,000 a year and a RM1 million fixed deposit in a licensed Malaysian bank <sup>[291](#o291)</sup>. Fees:
 
-- participation: RM200,000, plus RM100,000 per dependant <sup>[290](#o290)</sup>, RM2,000 of it paid at online registration <sup>[290](#o290)</sup>;
-- the pass: RM2,000 a year <sup>[290](#o290)</sup>.
+- participation: RM200,000, plus RM100,000 per dependant <sup>[291](#o291)</sup>, RM2,000 of it paid at online registration <sup>[291](#o291)</sup>;
+- the pass: RM2,000 a year <sup>[291](#o291)</sup>.
 
-Dependants <sup>[290](#o290)</sup>:
+Dependants <sup>[291](#o291)</sup>:
 
 - a spouse;
 - children under 25 (biological, step or adopted);
@@ -3741,7 +3741,7 @@ Dependants <sup>[290](#o290)</sup>:
 - parents and parents-in-law;
 - a domestic helper, under the domestic helper rules.
 
-Only IMI-appointed PVIP agencies apply, on [imigresen-online.imi.gov.my/eservices/main](https://imigresen-online.imi.gov.my/eservices/main) <sup>[290](#o290)</sup>, with your written power of attorney <sup>[290](#o290)</sup>; check the agency is registered with IMI before paying <sup>[290](#o290)</sup>. PVIP years don't count toward permanent residence <sup>[156](#o156)</sup>.
+Only IMI-appointed PVIP agencies apply, on [imigresen-online.imi.gov.my/eservices/main](https://imigresen-online.imi.gov.my/eservices/main) <sup>[291](#o291)</sup>, with your written power of attorney <sup>[291](#o291)</sup>; check the agency is registered with IMI before paying <sup>[291](#o291)</sup>. PVIP years don't count toward permanent residence <sup>[157](#o157)</sup>.
 
 > **Need to know**
 > - Where does IMI publish the list of appointed PVIP agencies?
@@ -3752,12 +3752,12 @@ Only IMI-appointed PVIP agencies apply, on [imigresen-online.imi.gov.my/eservice
 
 ### 16.5 PLS@XPATS
 
-IMI's online permission for professionals to work up to 30 days on a social visit pass <sup>[291](#o291), [222 (2022)](#o222)</sup>, approved in 3 working days <sup>[100](#o100)</sup>; the company applies as below <sup>[292](#o292)</sup>. Emergency work may be considered by incident, need and policy <sup>[221](#o221)</sup>.
+IMI's online permission for professionals to work up to 30 days on a social visit pass <sup>[292](#o292), [223 (2022)](#o223)</sup>, approved in 3 working days <sup>[101](#o101)</sup>; the company applies as below <sup>[293](#o293)</sup>. Emergency work may be considered by incident, need and policy <sup>[222](#o222)</sup>.
 
 > **Need to know**
 > - Can a PLS@XPATS refusal be appealed?
 
-You'll need (the company) <sup>[222 (2022)](#o222)</sup>:
+You'll need (the company) <sup>[223 (2022)](#o223)</sup>:
 
 - its request letter;
 - a copy of every page of your passport, valid 6 months or more;
@@ -3765,28 +3765,28 @@ You'll need (the company) <sup>[222 (2022)](#o222)</sup>:
 - the work or project schedule;
 - your return ticket.
 
-1. The company applies free at [mtp.imi.gov.my/plsXpats/main](https://mtp.imi.gov.my/plsXpats/main), without ESD (IMI's Expatriate Services Division) registration; it takes 3 working days, for anyone 18 or over, not blacklisted and not Israeli <sup>[222 (2022)](#o222)</sup>.
-2. You still need the eVISA, and must carry the approval letter or be refused entry for this work <sup>[222 (2022)](#o222)</sup>.
+1. The company applies free at [mtp.imi.gov.my/plsXpats/main](https://mtp.imi.gov.my/plsXpats/main), without ESD (IMI's Expatriate Services Division) registration; it takes 3 working days, for anyone 18 or over, not blacklisted and not Israeli <sup>[223 (2022)](#o223)</sup>.
+2. You still need the eVISA, and must carry the approval letter or be refused entry for this work <sup>[223 (2022)](#o223)</sup>.
 
-The approval is valid 30 days from approval for one entry and at most 30 days' work, not extendable, in Peninsular Malaysia and Labuan only, with no family pass <sup>[222 (2022)](#o222)</sup>. Questions: eapp.imi.gov.my enquiry form <sup>[292](#o292)</sup>.
+The approval is valid 30 days from approval for one entry and at most 30 days' work, not extendable, in Peninsular Malaysia and Labuan only, with no family pass <sup>[223 (2022)](#o223)</sup>. Questions: eapp.imi.gov.my enquiry form <sup>[293](#o293)</sup>.
 
 <a id="permanent-residence-entry-permit"></a>
 
 ### 16.6 Permanent residence (Entry Permit)
 
-Lets a foreigner live in Malaysia without time limit and work, study and run a business without another pass <sup>[293](#o293), [156](#o156)</sup>; it can be cancelled for harm to public order, security, health or morality <sup>[156](#o156)</sup>.
+Lets a foreigner live in Malaysia without time limit and work, study and run a business without another pass <sup>[294](#o294), [157](#o157)</sup>; it can be cancelled for harm to public order, security, health or morality <sup>[157](#o157)</sup>.
 
 <a id="who-can-apply-1"></a>
 
 #### 16.6.1 Who can apply
 
-Those who can apply: a Malaysian citizen's wife, husband or biological child under 18, and "fully foreign" nationals <sup>[293](#o293), [156](#o156)</sup>: investors, experts and professionals in fields recognised by a Malaysian regulating agency, with 5 continuous years on an Employment, Student, Professional Visit or Residence Pass and no break over 6 months <sup>[156](#o156)</sup>. PLKS, MM2H and PVIP holders can't apply, and time on those passes doesn't count <sup>[156](#o156)</sup>. Check your points first at [app.imi.gov.my/epc](https://app.imi.gov.my/epc) <sup>[190](#o190)</sup>.
+Those who can apply: a Malaysian citizen's wife, husband or biological child under 18, and "fully foreign" nationals <sup>[294](#o294), [157](#o157)</sup>: investors, experts and professionals in fields recognised by a Malaysian regulating agency, with 5 continuous years on an Employment, Student, Professional Visit or Residence Pass and no break over 6 months <sup>[157](#o157)</sup>. PLKS, MM2H and PVIP holders can't apply, and time on those passes doesn't count <sup>[157](#o157)</sup>. Check your points first at [app.imi.gov.my/epc](https://app.imi.gov.my/epc) <sup>[191](#o191)</sup>.
 
 <a id="documents"></a>
 
 #### 16.6.2 Documents
 
-You'll need, as originals with copies <sup>[156](#o156)</sup>:
+You'll need, as originals with copies <sup>[157](#o157)</sup>:
 
 - a passport valid 12 months;
 - Form IM.4 (any Immigration office);
@@ -3794,7 +3794,7 @@ You'll need, as originals with copies <sup>[156](#o156)</sup>:
 - the sponsor's MyKad and declaration;
 - 2 white-background passport photos each of you and the sponsor.
 
-Each kind of applicant adds <sup>[156](#o156)</sup>:
+Each kind of applicant adds <sup>[157](#o157)</sup>:
 
 - **a spouse:**
   - the information form;
@@ -3815,31 +3815,31 @@ Each kind of applicant adds <sup>[156](#o156)</sup>:
   - the information form;
   - 2 referees' MyKad copies.
 
-Copies of Bangladeshi documents (passport, marriage and birth certificates) need attestation by the Ministry of Foreign Affairs or the Bangladesh High Commission, translation into English or Malay, then attestation by a Malaysian mission or Malaysia's Foreign Ministry <sup>[156](#o156)</sup>.
+Copies of Bangladeshi documents (passport, marriage and birth certificates) need attestation by the Ministry of Foreign Affairs or the Bangladesh High Commission, translation into English or Malay, then attestation by a Malaysian mission or Malaysia's Foreign Ministry <sup>[157](#o157)</sup>.
 
 <a id="how-to-apply-1"></a>
 
 #### 16.6.3 How to apply
 
-1. Download IMI's Entry Permit guideline e-book from [imi.gov.my/index.php/perkhidmatan-utama/permit-masuk](https://www.imi.gov.my/index.php/perkhidmatan-utama/permit-masuk/) <sup>[293](#o293)</sup>.
-2. Go with your sponsor and all originals to the nearest Immigration office <sup>[156](#o156)</sup>. A fully foreign Bangladeshi pays a RM750 deposit, refundable after 2 years on the permit <sup>[156](#o156)</sup>.
-3. You and the sponsor are interviewed (not a child), and police run a security check <sup>[156](#o156)</sup>.
-4. Six months after the acknowledgement, check at [imigresen-online.imi.gov.my/eservices/myPermit?semakStatusPermit](https://imigresen-online.imi.gov.my/eservices/myPermit?semakStatusPermit); the letter goes to the sponsor <sup>[156](#o156)</sup>.
-5. If approved, go with your sponsor to the nearest Immigration office with their identity card, your passport (valid over 12 months) and the letter to amend your current pass <sup>[156](#o156)</sup>.
-6. Within 30 days, go together to the Visa, Pass and Permit Division at Immigration headquarters, Putrajaya, with the checklist documents, pay RM120 by card, and collect the permit, which never expires <sup>[156](#o156)</sup>. Uncollected within 6 months of the letter without good reason, the approval lapses <sup>[156](#o156)</sup>.
-7. With each new passport, get a new Entry Permit notice stamp at the nearest Immigration office; after more than 6 months abroad it is held while Immigration investigates <sup>[156](#o156)</sup>.
+1. Download IMI's Entry Permit guideline e-book from [imi.gov.my/index.php/perkhidmatan-utama/permit-masuk](https://www.imi.gov.my/index.php/perkhidmatan-utama/permit-masuk/) <sup>[294](#o294)</sup>.
+2. Go with your sponsor and all originals to the nearest Immigration office <sup>[157](#o157)</sup>. A fully foreign Bangladeshi pays a RM750 deposit, refundable after 2 years on the permit <sup>[157](#o157)</sup>.
+3. You and the sponsor are interviewed (not a child), and police run a security check <sup>[157](#o157)</sup>.
+4. Six months after the acknowledgement, check at [imigresen-online.imi.gov.my/eservices/myPermit?semakStatusPermit](https://imigresen-online.imi.gov.my/eservices/myPermit?semakStatusPermit); the letter goes to the sponsor <sup>[157](#o157)</sup>.
+5. If approved, go with your sponsor to the nearest Immigration office with their identity card, your passport (valid over 12 months) and the letter to amend your current pass <sup>[157](#o157)</sup>.
+6. Within 30 days, go together to the Visa, Pass and Permit Division at Immigration headquarters, Putrajaya, with the checklist documents, pay RM120 by card, and collect the permit, which never expires <sup>[157](#o157)</sup>. Uncollected within 6 months of the letter without good reason, the approval lapses <sup>[157](#o157)</sup>.
+7. With each new passport, get a new Entry Permit notice stamp at the nearest Immigration office; after more than 6 months abroad it is held while Immigration investigates <sup>[157](#o157)</sup>.
 
 <a id="if-refused"></a>
 
 #### 16.6.4 If refused
 
-Within 30 days of the refusal letter, write to the Home Minister through the Chief Secretary, Ministry of Home Affairs, Bahagian Hal Ehwal Imigresen, Aras 4, Setia Perkasa 2, Kompleks Setia Perkasa, 62546 Putrajaya; questions to 03-8886 3316, 3319 or 3170 or rayuanpermitmasuk@moha.gov.my. You can reapply after 1 year <sup>[156](#o156), [294](#o294)</sup>.
+Within 30 days of the refusal letter, write to the Home Minister through the Chief Secretary, Ministry of Home Affairs, Bahagian Hal Ehwal Imigresen, Aras 4, Setia Perkasa 2, Kompleks Setia Perkasa, 62546 Putrajaya; questions to 03-8886 3316, 3319 or 3170 or rayuanpermitmasuk@moha.gov.my. You can reapply after 1 year <sup>[157](#o157), [295](#o295)</sup>.
 
 <a id="macs"></a>
 
 ### 16.7 MACS
 
-A fast lane at two Johor checkpoints (Bangunan Sultan Iskandar, Johor Bahru; Kompleks Sultan Abu Bakar, Tanjung Kupang) for frequent Malaysia–Singapore travellers; it doesn't replace any visa or pass <sup>[295](#o295)</sup>. A foreigner on a long-term pass (Employment, Professional Visit, Student or PLKS) involved in developing Iskandar Malaysia (the Iskandar Regional Development Authority's region) can get a Category B sticker <sup>[295](#o295), [246](#o246)</sup>. To apply <sup>[295](#o295)</sup>:
+A fast lane at two Johor checkpoints (Bangunan Sultan Iskandar, Johor Bahru; Kompleks Sultan Abu Bakar, Tanjung Kupang) for frequent Malaysia–Singapore travellers; it doesn't replace any visa or pass <sup>[296](#o296)</sup>. A foreigner on a long-term pass (Employment, Professional Visit, Student or PLKS) involved in developing Iskandar Malaysia (the Iskandar Regional Development Authority's region) can get a Category B sticker <sup>[296](#o296), [247](#o247)</sup>. To apply <sup>[296](#o296)</sup>:
 
 1. Book on IMI's appointment system at [sto.imi.gov.my/STO/home.php](https://sto.imi.gov.my/STO/home.php).
 2. Fill in the [MACS form](https://www.imi.gov.my/wp-content/uploads/2025/01/pdf-NEW-MACS-FORM-1.pdf).
@@ -3854,17 +3854,17 @@ A fast lane at two Johor checkpoints (Bangunan Sultan Iskandar, Johor Bahru; Kom
 ## 17 Changing visa type
 
 - **Visit pass (tourist or family visit) to PLKS (company worker's pass):** You can't switch inside Malaysia. The employer gets the VDR and PLKS while you are outside Malaysia; you enter only after approval <sup>[9](#o9), [5](#o5)</sup> (see [Work visa: company worker (PLKS)](#work-visa-company-worker-plks)).
-- **Visit pass to Longer visit pass:** You can get a longer pass only for illness, an accident or war at home, with proof and a ticket home or onward <sup>[296](#o296)</sup>.
-- **Visit pass to DE Rantau Nomad Pass:** You can't switch. A tourist pass can't be converted <sup>[279](#o279)</sup> (see [DE Rantau Nomad Pass](#de-rantau-nomad-pass)).
+- **Visit pass to Longer visit pass:** You can get a longer pass only for illness, an accident or war at home, with proof and a ticket home or onward <sup>[297](#o297)</sup>.
+- **Visit pass to DE Rantau Nomad Pass:** You can't switch. A tourist pass can't be converted <sup>[280](#o280)</sup> (see [DE Rantau Nomad Pass](#de-rantau-nomad-pass)).
 - **Visit pass to Student Pass:** You can't switch. You must be outside Malaysia when the application is submitted <sup>[52](#o52)</sup> (see [Student visa (Student Pass)](#student-visa-student-pass)).
-- **Visit pass to Professional job up to 30 days:** This can only be arranged before you travel. The company gets PLS@Xpats approval (see [PLS@XPATS](#plsxpats)) <sup>[222 (2022)](#o222)</sup>; without the approval letter you won't be let in for this work <sup>[222 (2022)](#o222)</sup>. For longer work, see [Professional Visit Pass](#professional-visit-pass).
+- **Visit pass to Professional job up to 30 days:** This can only be arranged before you travel. The company gets PLS@Xpats approval (see [PLS@XPATS](#plsxpats)) <sup>[223 (2022)](#o223)</sup>; without the approval letter you won't be let in for this work <sup>[223 (2022)](#o223)</sup>. For longer work, see [Professional Visit Pass](#professional-visit-pass).
 - **Student Pass to Student Pass for a higher level:** You can switch. Apply for Progression (for example bachelor's to master's) within 3 months of finishing; you may stay while it is processed <sup>[53](#o53)</sup>.
-- **Student Pass to Work pass:** You can switch only through an employer. The employer applies, for example for an Employment Pass <sup>[297](#o297)</sup>. Bangladeshis can't get the Graduate Pass <sup>[53](#o53)</sup>.
+- **Student Pass to Work pass:** You can switch only through an employer. The employer applies, for example for an Employment Pass <sup>[298](#o298)</sup>. Bangladeshis can't get the Graduate Pass <sup>[53](#o53)</sup>.
 - **PLKS to Another employer or sector:** You can move only with the Home Ministry's permission <sup>[9](#o9)</sup> (see [If you want to change employer](#if-you-want-to-change-employer)).
-- **Dependant Pass to Work:** You can work only on an Employment Pass. The employer applies for an Employment Pass for the dependant <sup>[234](#o234), [252](#o252)</sup> (see [Family of an Employment Pass holder](#family-of-an-employment-pass-holder)).
-- **Long-Term Social Visit Pass, family of an Employment Pass holder to Work or study:** You can work or study only by converting to another pass. An employer applies for an Employment Pass, or you get a Student Pass <sup>[234](#o234)</sup> (see [Employment Pass](#employment-pass); see [Student visa (Student Pass)](#student-visa-student-pass)).
-- **Long-Term Social Visit Pass, spouse of a Malaysian to Work:** You can work. Get the work endorsement in your passport <sup>[196](#o196)</sup> (see [Spouse of a Malaysian citizen](#spouse-of-a-malaysian-citizen)).
-- **Any pass, applicant outside Malaysia to Employment Pass:** You can get one. The employer applies for the VDR with the Employment Pass <sup>[239](#o239)</sup>.
+- **Dependant Pass to Work:** You can work only on an Employment Pass. The employer applies for an Employment Pass for the dependant <sup>[235](#o235), [253](#o253)</sup> (see [Family of an Employment Pass holder](#family-of-an-employment-pass-holder)).
+- **Long-Term Social Visit Pass, family of an Employment Pass holder to Work or study:** You can work or study only by converting to another pass. An employer applies for an Employment Pass, or you get a Student Pass <sup>[235](#o235)</sup> (see [Employment Pass](#employment-pass); see [Student visa (Student Pass)](#student-visa-student-pass)).
+- **Long-Term Social Visit Pass, spouse of a Malaysian to Work:** You can work. Get the work endorsement in your passport <sup>[197](#o197)</sup> (see [Spouse of a Malaysian citizen](#spouse-of-a-malaysian-citizen)).
+- **Any pass, applicant outside Malaysia to Employment Pass:** You can get one. The employer applies for the VDR with the Employment Pass <sup>[240](#o240)</sup>.
 
 > **Need to know**
 > - Can a Student Pass holder switch to an Employment Pass without leaving Malaysia?
@@ -3874,59 +3874,59 @@ A fast lane at two Johor checkpoints (Bangunan Sultan Iskandar, Johor Bahru; Kom
 
 ## 18 Asylum
 
-Asylum gives no right to stay or work in Malaysia <sup>[298](#o298), [299](#o299)</sup>. There is no national asylum system and the Immigration Act has no provision on refugees; UNHCR (the UN refugee agency) decides claims under its own mandate, and its recognition gives no legal immigration status <sup>[298](#o298), [39 (2006)](#o39)</sup>. Refugees and asylum seekers are treated as undocumented migrants: they can be arrested, detained, fined and deported, and may not work <sup>[299](#o299)</sup>. UNHCR can't grant work permits or stop an arrest; its document is not a visa and at most may reduce the risk of arrest <sup>[299](#o299), [300](#o300)</sup>.
+Asylum gives no right to stay or work in Malaysia <sup>[299](#o299), [300](#o300)</sup>. There is no national asylum system and the Immigration Act has no provision on refugees; UNHCR (the UN refugee agency) decides claims under its own mandate, and its recognition gives no legal immigration status <sup>[299](#o299), [39 (2006)](#o39)</sup>. Refugees and asylum seekers are treated as undocumented migrants: they can be arrested, detained, fined and deported, and may not work <sup>[300](#o300)</sup>. UNHCR can't grant work permits or stop an arrest; its document is not a visa and at most may reduce the risk of arrest <sup>[300](#o300), [301](#o301)</sup>.
 
 <a id="who-can-get-it"></a>
 
 ### 18.1 Who can get it
 
-Refugee status is only for someone who fled persecution or serious harm because of race, religion, nationality, social group or political opinion, or who can't return because of war or serious disorder; someone who left for work or study is a migrant <sup>[298](#o298)</sup>.
+Refugee status is only for someone who fled persecution or serious harm because of race, religion, nationality, social group or political opinion, or who can't return because of war or serious disorder; someone who left for work or study is a migrant <sup>[299](#o299)</sup>.
 
 <a id="how-to-apply-2"></a>
 
 ### 18.2 How to apply
 
-1. Apply only on UNHCR's My Services portal, reached from help.unhcr.org/malaysia ("Registering with UNHCR"): create a personal account and submit the request; you get a reference number to quote in every contact, and letters are not accepted <sup>[300](#o300)</sup>.
-2. Wait to be called for an interview; don't go to the Reception Centre without an appointment <sup>[300](#o300)</sup>. UNHCR deals first with requests from 2022 or earlier and the most vulnerable, and can't say when anyone will be interviewed <sup>[300](#o300), [301](#o301), [298](#o298)</sup>.
-3. At the interview you must tell the truth; being coached or misleading UNHCR harms the case <sup>[298](#o298)</sup>.
+1. Apply only on UNHCR's My Services portal, reached from help.unhcr.org/malaysia ("Registering with UNHCR"): create a personal account and submit the request; you get a reference number to quote in every contact, and letters are not accepted <sup>[301](#o301)</sup>.
+2. Wait to be called for an interview; don't go to the Reception Centre without an appointment <sup>[301](#o301)</sup>. UNHCR deals first with requests from 2022 or earlier and the most vulnerable, and can't say when anyone will be interviewed <sup>[301](#o301), [302](#o302), [299](#o299)</sup>.
+3. At the interview you must tell the truth; being coached or misleading UNHCR harms the case <sup>[299](#o299)</sup>.
 
-An unregistered pregnant asylum seeker pays full foreigners' fees for antenatal care and childbirth at government facilities <sup>[301](#o301)</sup>.
+An unregistered pregnant asylum seeker pays full foreigners' fees for antenatal care and childbirth at government facilities <sup>[302](#o302)</sup>.
 
-UNHCR Malaysia, 570 Jalan Bukit Petaling, 50460 Kuala Lumpur, 03 2118 4800; detention hotline +6012 630 5060 <sup>[302 (2024)](#o302)</sup>.
+UNHCR Malaysia, 570 Jalan Bukit Petaling, 50460 Kuala Lumpur, 03 2118 4800; detention hotline +6012 630 5060 <sup>[303 (2024)](#o303)</sup>.
 
 <a id="if-it-is-refused"></a>
 
 ### 18.3 If it is refused
 
-You can appeal once, within 30 days; if you don't, or the appeal fails, the case closes and UNHCR's help and documents end <sup>[298](#o298)</sup>.
+You can appeal once, within 30 days; if you don't, or the appeal fails, the case closes and UNHCR's help and documents end <sup>[299](#o299)</sup>.
 
 <a id="scams-10"></a>
 
 ### 18.4 Scams
 
-All UNHCR services are free; anyone asking money for an interview or letters is lying <sup>[300](#o300), [298](#o298)</sup>. Fake UNHCR cards and work permits are sold <sup>[N314](#n314)</sup>. Scan a card's large QR code with the free UNHCR Verify Plus app (Google Play or App Store); "Incompatible QR Code" means it is not genuine <sup>[302 (2024)](#o302)</sup>.
+All UNHCR services are free; anyone asking money for an interview or letters is lying <sup>[301](#o301), [299](#o299)</sup>. Fake UNHCR cards and work permits are sold <sup>[N314](#n314)</sup>. Scan a card's large QR code with the free UNHCR Verify Plus app (Google Play or App Store); "Incompatible QR Code" means it is not genuine <sup>[303 (2024)](#o303)</sup>.
 
 <a id="having-a-child-in-malaysia"></a>
 
 ## 19 Having a child in Malaysia
 
-**PLKS workers** may not marry in Malaysia or bring family, and a worker who marries may lose the pass; a pregnancy confirmed at the FOMEMA medical means being sent home (Work visa: company worker (PLKS), Bringing your family) <sup>[9](#o9), [37 (2022)](#o37), [40 (2022)](#o40), [24](#o24), [137](#o137)</sup>.
+**PLKS workers** may not marry in Malaysia or bring family, and a worker who marries may lose the pass; a pregnancy confirmed at the FOMEMA medical means being sent home (Work visa: company worker (PLKS), Bringing your family) <sup>[9](#o9), [37 (2022)](#o37), [40 (2022)](#o40), [24](#o24), [138](#o138)</sup>.
 
-The steps below are for parents lawfully in Malaysia with family, such as an Employment Pass holder with dependants or the spouse of a Malaysian <sup>[252](#o252), [196](#o196)</sup>.
+The steps below are for parents lawfully in Malaysia with family, such as an Employment Pass holder with dependants or the spouse of a Malaysian <sup>[253](#o253), [197](#o197)</sup>.
 
-1. <a id="having-a-child-in-malaysia-item-1"></a>**Register the birth with JPN** (Jabatan Pendaftaran Negara, the National Registration Department) within 60 days: free, then RM50 as a late registration <sup>[157](#o157), [303](#o303)</sup>.
+1. <a id="having-a-child-in-malaysia-item-1"></a>**Register the birth with JPN** (Jabatan Pendaftaran Negara, the National Registration Department) within 60 days: free, then RM50 as a late registration <sup>[158](#o158), [304](#o304)</sup>.
 
-   You'll need <sup>[157](#o157)</sup>:
+   You'll need <sup>[158](#o158)</sup>:
    - form JPN.LM01 (original; take it at the JPN office, as the website copy is only a guide);
    - the hospital's birth confirmation form, or a doctor's letter for a home birth;
    - the mother's antenatal card, both passports and the marriage certificate (originals and copies);
    - an AM80 statutory declaration if there was no antenatal care;
    - a utility bill if you live away from the address on your documents.
 
-   1. Find your office at [jpn.gov.my/hubungi-kami/direktori-cawangan](https://www.jpn.gov.my/hubungi-kami/direktori-cawangan/) (choose your state) <sup>[304](#o304)</sup>. Counters open Monday to Friday 8 am to 4.45 pm in Johor, Melaka, Negeri Sembilan, Pahang, Penang, Perak, Perlis, Selangor, Kuala Lumpur and Putrajaya; in Kedah, Kelantan and Terengganu, Sunday to Wednesday 8 am to 4.45 pm and Thursday 8 am to 3.15 pm <sup>[305](#o305)</sup>.
-   2. A parent, the guardian, or someone who knew of or saw the birth hands in the documents and gets the birth certificate <sup>[157](#o157)</sup>.
+   1. Find your office at [jpn.gov.my/hubungi-kami/direktori-cawangan](https://www.jpn.gov.my/hubungi-kami/direktori-cawangan/) (choose your state) <sup>[305](#o305)</sup>. Counters open Monday to Friday 8 am to 4.45 pm in Johor, Melaka, Negeri Sembilan, Pahang, Penang, Perak, Perlis, Selangor, Kuala Lumpur and Putrajaya; in Kedah, Kelantan and Terengganu, Sunday to Wednesday 8 am to 4.45 pm and Thursday 8 am to 3.15 pm <sup>[306](#o306)</sup>.
+   2. A parent, the guardian, or someone who knew of or saw the birth hands in the documents and gets the birth certificate <sup>[158](#o158)</sup>.
 
-   A child born before the parents' marriage was registered takes the mother's status <sup>[306](#o306)</sup>. The child is not Malaysian unless a parent is a citizen or permanent resident at the birth, or the child would otherwise be stateless <sup>[307](#o307)</sup>; JPN decides from the parents' status <sup>[306](#o306)</sup>. Act A1752, not yet in force, will limit this to a citizen parent <sup>[307](#o307)</sup>.
+   A child born before the parents' marriage was registered takes the mother's status <sup>[307](#o307)</sup>. The child is not Malaysian unless a parent is a citizen or permanent resident at the birth, or the child would otherwise be stateless <sup>[308](#o308)</sup>; JPN decides from the parents' status <sup>[307](#o307)</sup>. Act A1752, not yet in force, will limit this to a citizen parent <sup>[308](#o308)</sup>.
 
    > **Need to know**
    > - Does a birth in a hospital need a police report before JPN registers it?
@@ -3934,20 +3934,20 @@ The steps below are for parents lawfully in Malaysia with family, such as an Emp
    > - How can parents check that a JPN birth certificate is genuine?
    > - Is Act A1752 in force yet?
 
-2. <a id="having-a-child-in-malaysia-item-2"></a>**Register the birth with Bangladesh,** which Bangladeshi law requires for a child born abroad <sup>[308](#o308)</sup>.
+2. <a id="having-a-child-in-malaysia-item-2"></a>**Register the birth with Bangladesh,** which Bangladeshi law requires for a child born abroad <sup>[309](#o309)</sup>.
 
-   You'll need <sup>[308](#o308)</sup>:
+   You'll need <sup>[309](#o309)</sup>:
    - the JPN certificate attested by Wisma Putra (Malaysia's foreign ministry);
    - copies of both parents' passports;
    - the marriage certificate (kabinnama), e-apostilled (authenticated online by Bangladesh's foreign ministry), or if older, attested by the Law and then Foreign Ministry in Dhaka;
    - the signed printed application;
    - 2 recent passport-size colour photos on white.
 
-   1. **Attest the JPN certificate** at Wisma Putra's Consular Division (address and hours under [Family visit sponsored by a Malaysian citizen (VDR), Step 1, item 1](#step-1-send-your-papers-to-the-sponsor-item-1)): you or someone with your authorisation letter brings an identity card or passport, and usually collects it the same or next working day <sup>[214 (2023)](#o214)</sup>.
-   2. **E-apostille the marriage certificate** through the Ministry of Foreign Affairs' e-Apostille service on MyGov, [mygov.bd](https://www.mygov.bd/services?category=sector&data=service-sector-67): up to five days, with a QR code for checking <sup>[309](#o309)</sup>.
-   3. **Apply** at [bdris.gov.bd](https://bdris.gov.bd/) (Bangladesh's birth and death registration system) with your permanent Bangladesh address, uploading the child's foreign birth certificate and a parent's passport or NID; without uploads it is rejected <sup>[310](#o310), [308](#o308)</sup>.
-   4. The child and both parents take the printed, signed application and documents to the Bangladesh High Commission, No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur <sup>[308](#o308), [125](#o125)</sup>, and pay RM5 by card at the consular counter or by deposit to its Maybank account 564427102268 <sup>[308](#o308)</sup>.
-   5. **Check it is real** at [everify.bdris.gov.bd](https://everify.bdris.gov.bd/), which shows whether a certificate is digital (17 digits) <sup>[310](#o310)</sup>.
+   1. **Attest the JPN certificate** at Wisma Putra's Consular Division (address and hours under [Family visit sponsored by a Malaysian citizen (VDR), Step 1, item 1](#step-1-send-your-papers-to-the-sponsor-item-1)): you or someone with your authorisation letter brings an identity card or passport, and usually collects it the same or next working day <sup>[215 (2023)](#o215)</sup>.
+   2. **E-apostille the marriage certificate** through the Ministry of Foreign Affairs' e-Apostille service on MyGov, [mygov.bd](https://www.mygov.bd/services?category=sector&data=service-sector-67): up to five days, with a QR code for checking <sup>[310](#o310)</sup>.
+   3. **Apply** at [bdris.gov.bd](https://bdris.gov.bd/) (Bangladesh's birth and death registration system) with your permanent Bangladesh address, uploading the child's foreign birth certificate and a parent's passport or NID; without uploads it is rejected <sup>[311](#o311), [309](#o309)</sup>.
+   4. The child and both parents take the printed, signed application and documents to the Bangladesh High Commission, No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur <sup>[309](#o309), [126](#o126)</sup>, and pay RM5 by card at the consular counter or by deposit to its Maybank account 564427102268 <sup>[309](#o309)</sup>.
+   5. **Check it is real** at [everify.bdris.gov.bd](https://everify.bdris.gov.bd/), which shows whether a certificate is digital (17 digits) <sup>[311](#o311)</sup>.
 
    > **Need to know**
    > - What does Wisma Putra charge to attest the JPN certificate?
@@ -3955,9 +3955,9 @@ The steps below are for parents lawfully in Malaysia with family, such as an Emp
    > - How long does the High Commission take to register the birth?
    > - How is the Bangladeshi birth certificate collected?
 
-3. <a id="having-a-child-in-malaysia-item-3"></a>**Get the child a Bangladeshi passport:** a 48-page e-passport valid 5 years for anyone under 18 <sup>[154](#o154)</sup>.
+3. <a id="having-a-child-in-malaysia-item-3"></a>**Get the child a Bangladeshi passport:** a 48-page e-passport valid 5 years for anyone under 18 <sup>[155](#o155)</sup>.
 
-   You'll need <sup>[311 (2024)](#o311), [154](#o154)</sup>:
+   You'll need <sup>[312 (2024)](#o312), [155](#o155)</sup>:
    - the child in person;
    - the JPN certificate (original, plus a copy attested by JPN);
    - the Bangladeshi birth registration in English showing Malaysia as birthplace, with its online verification copy;
@@ -3967,9 +3967,9 @@ The steps below are for parents lawfully in Malaysia with family, such as an Emp
    - a photo of each parent;
    - under age 6, a 3R or 4R lab-printed photo on grey.
 
-   1. Book the compulsory appointment with ESKL (Expat Services (Kuala Lumpur) Sdn. Bhd., the High Commission's passport company) at [expatservicesmy.com/#/book-appointment](https://www.expatservicesmy.com/#/book-appointment) or 03-92120267 <sup>[311 (2024)](#o311), [154](#o154)</sup>, then go to Southgate Commercial Centre, Level 2, Block E, No 2, Jalan Dua, off Jalan Chan Sow Lin, 55200 Kuala Lumpur <sup>[154](#o154)</sup>.
-   2. Pay RM545 (RM485 government fee plus RM60 ESKL charge) <sup>[311 (2024)](#o311), [154](#o154)</sup>; a Maybank cash deposit goes to 564427102268 with the child's name on the receipt <sup>[311 (2024)](#o311)</sup>.
-   3. Track it at [epassport.gov.bd/authorization/application-status](https://www.epassport.gov.bd/authorization/application-status) with the Application or Online Registration ID and the child's date of birth <sup>[312](#o312)</sup>; questions to the passport WhatsApp, +60104303020 <sup>[154](#o154)</sup>.
+   1. Book the compulsory appointment with ESKL (Expat Services (Kuala Lumpur) Sdn. Bhd., the High Commission's passport company) at [expatservicesmy.com/#/book-appointment](https://www.expatservicesmy.com/#/book-appointment) or 03-92120267 <sup>[312 (2024)](#o312), [155](#o155)</sup>, then go to Southgate Commercial Centre, Level 2, Block E, No 2, Jalan Dua, off Jalan Chan Sow Lin, 55200 Kuala Lumpur <sup>[155](#o155)</sup>.
+   2. Pay RM545 (RM485 government fee plus RM60 ESKL charge) <sup>[312 (2024)](#o312), [155](#o155)</sup>; a Maybank cash deposit goes to 564427102268 with the child's name on the receipt <sup>[312 (2024)](#o312)</sup>.
+   3. Track it at [epassport.gov.bd/authorization/application-status](https://www.epassport.gov.bd/authorization/application-status) with the Application or Online Registration ID and the child's date of birth <sup>[313](#o313)</sup>; questions to the passport WhatsApp, +60104303020 <sup>[155](#o155)</sup>.
 
    > **Need to know**
    > - How long does the child's passport take to issue?
@@ -3980,13 +3980,13 @@ The steps below are for parents lawfully in Malaysia with family, such as an Emp
 
 ## 20 Sending money home
 
-**Use a licensed remitter, never hundi** (sending through an unlicensed agent) <sup>[21](#o21)</sup>. In 2022 Bangladesh Bank was reported to warn that hundi is a punishable offence, and money received in about 480 bKash and Nagad agent accounts suspended over hundi could not be cashed <sup>[N221 (2022)](#n221)</sup>. A money-sending shop must display its Bank Negara Malaysia (BNM, the central bank) licence or its certificate as a licensed company's agent; without one it is not authorised <sup>[313](#o313)</sup>. Licensed remitters such as MoneyGram, Western Union, NBL Money Transfer, Agrani Remittance House, Merchantrade and CBL Money Transfer cost about 5% to 5.5% to send RM610; banks about 9% to 16% <sup>[314](#o314)</sup>.
+**Use a licensed remitter, never hundi** (sending through an unlicensed agent) <sup>[21](#o21)</sup>. In 2022 Bangladesh Bank was reported to warn that hundi is a punishable offence, and money received in about 480 bKash and Nagad agent accounts suspended over hundi could not be cashed <sup>[N221 (2022)](#n221)</sup>. A money-sending shop must display its Bank Negara Malaysia (BNM, the central bank) licence or its certificate as a licensed company's agent; without one it is not authorised <sup>[314](#o314)</sup>. Licensed remitters such as MoneyGram, Western Union, NBL Money Transfer, Agrani Remittance House, Merchantrade and CBL Money Transfer cost about 5% to 5.5% to send RM610; banks about 9% to 16% <sup>[315](#o315)</sup>.
 
 You'll need:
 - the receiver's bKash number (a Bangladeshi mobile-money account) and full name as registered with bKash <sup>[38](#o38)</sup>;
 - for Touch 'n Go eWallet (a Malaysian wallet app), a passport valid 12 more months and a valid work visa <sup>[N380](#n380)</sup>.
 
-1. <a id="sending-money-home-item-1"></a>**Check the licence** in BNM's List of MSB (money services business) Licensees, [bnm.gov.my/regulations/fsp-directory/msb-licensees](https://www.bnm.gov.my/regulations/fsp-directory/msb-licensees), which also lists head offices and branches, or for an agent shop the List of Approved MSB Agents, [bnm.gov.my/regulations/fsp-directory/approved-msb-agents](https://www.bnm.gov.my/regulations/fsp-directory/approved-msb-agents) <sup>[315](#o315), [316](#o316), [317](#o317)</sup>.
+1. <a id="sending-money-home-item-1"></a>**Check the licence** in BNM's List of MSB (money services business) Licensees, [bnm.gov.my/regulations/fsp-directory/msb-licensees](https://www.bnm.gov.my/regulations/fsp-directory/msb-licensees), which also lists head offices and branches, or for an agent shop the List of Approved MSB Agents, [bnm.gov.my/regulations/fsp-directory/approved-msb-agents](https://www.bnm.gov.my/regulations/fsp-directory/approved-msb-agents) <sup>[316](#o316), [317](#o317), [318](#o318)</sup>.
 2. <a id="sending-money-home-item-2"></a>**Send.** Ria, CBL Money Transfer, Merchantrade, NBL Money Transfer, WorldRemit, Wise, Touch 'n Go eWallet (no Malaysian bank account needed), Western Union, MoneyGram and others send to bKash <sup>[38](#o38), [N380](#n380)</sup>. At a partner bank, exchange house or agent, give the bKash number and registered name and hand over the cash <sup>[38](#o38)</sup>. Up to Tk 250,000 per transfer, any number of times <sup>[38](#o38)</sup>.
 3. <a id="sending-money-home-item-3"></a>**The family** gets the government's 2.5% incentive on legal remittances <sup>[38](#o38), [N220](#n220)</sup> and can cash out at BRAC Bank, City Bank and Q-Cash ATMs for Tk 7 per thousand <sup>[38](#o38)</sup>. Money can also be paid out through Bangladesh Krishi Bank, which has 1,038 branches and 5 sub-branches across Bangladesh, more than any other bank in remote areas <sup>[N381](#n381)</sup>. Krishi Bank, the second-largest collector of remittances in January to November 2025 (USD 277 crore), receives the most from Malaysia's Merchantrade, and also from CBL Money and NBL Money in Malaysia; its general manager said in December 2025 that families can now receive the money directly into their own account, 24 hours a day through Bangladesh Bank, instead of collecting it with a secret PIN <sup>[N381](#n381)</sup>.
 
@@ -3998,10 +3998,10 @@ You'll need:
 
 ### 20.1 If the money doesn't arrive
 
-1. Complain to the remitter's or bank's Complaints Unit by phone (note the officer's name, date and time), then in writing with your name, account number and receipt copies; keep a copy. BNM won't take a complaint that skipped this step <sup>[316](#o316), [318](#o318)</sup>.
-2. No reply in 14 days: go to BNMLINK, BNM's customer centre, at [bnmlink.bnm.gov.my](https://bnmlink.bnm.gov.my/) or Ground Floor, D Block, Bank Negara Malaysia, Jalan Dato' Onn, 50480 Kuala Lumpur (9 am to 5 pm, Monday to Friday), or call BNMTELELINK, 1-300-88-5465 <sup>[318](#o318), [316](#o316)</sup>. For a bank, also ABMConnect (Association of Banks in Malaysia), 1-300-88-9980 <sup>[316](#o316)</sup>.
+1. Complain to the remitter's or bank's Complaints Unit by phone (note the officer's name, date and time), then in writing with your name, account number and receipt copies; keep a copy. BNM won't take a complaint that skipped this step <sup>[317](#o317), [319](#o319)</sup>.
+2. No reply in 14 days: go to BNMLINK, BNM's customer centre, at [bnmlink.bnm.gov.my](https://bnmlink.bnm.gov.my/) or Ground Floor, D Block, Bank Negara Malaysia, Jalan Dato' Onn, 50480 Kuala Lumpur (9 am to 5 pm, Monday to Friday), or call BNMTELELINK, 1-300-88-5465 <sup>[319](#o319), [317](#o317)</sup>. For a bank, also ABMConnect (Association of Banks in Malaysia), 1-300-88-9980 <sup>[317](#o317)</sup>.
 
-Report hundi businesses to BNMTELELINK, 1-300-88-5465 <sup>[316](#o316)</sup>.
+Report hundi businesses to BNMTELELINK, 1-300-88-5465 <sup>[317](#o317)</sup>.
 
 > **Need to know**
 > - Does BNMLINK take complaints against a licensed remitter?
@@ -4012,7 +4012,7 @@ Report hundi businesses to BNMTELELINK, 1-300-88-5465 <sup>[316](#o316)</sup>.
 
 ### 20.2 Saving and pension in Bangladesh
 
-Bangladesh's Probash pension takes monthly payments from a worker abroad and pays a monthly pension from age 60; the rates and how to join are under [Your rights at work, Probash pension (Bangladesh)](#probash-pension-bangladesh) <sup>[152](#o152)</sup>. Your EPF retirement savings in Malaysia come back in full when you leave for good ([Leaving at the end of the job, item 4: Withdraw your EPF before you fly](#leaving-at-the-end-of-the-job-item-4)) <sup>[145](#o145)</sup>.
+Bangladesh's Probash pension takes monthly payments from a worker abroad and pays a monthly pension from age 60; the rates and how to join are under [Your rights at work, Probash pension (Bangladesh)](#probash-pension-bangladesh) <sup>[153](#o153)</sup>. Your EPF retirement savings in Malaysia come back in full when you leave for good ([Leaving at the end of the job, item 4: Withdraw your EPF before you fly](#leaving-at-the-end-of-the-job-item-4)) <sup>[146](#o146)</sup>.
 
 Bangladesh Krishi Bank has run several savings schemes for migrants, which held about Tk 220 crore by December 2025 <sup>[N381](#n381)</sup>.
 
@@ -4024,9 +4024,9 @@ Bangladesh Krishi Bank has run several savings schemes for migrants, which held 
 
 ## 21 Going home without valid papers
 
-Without a valid pass you can go home under Malaysia's repatriation programme, PRM 2.0 (Program Repatriasi Migran 2.0), 1 May 2026 to 31 May 2027, at Immigration offices in Peninsular Malaysia and Labuan <sup>[319](#o319), [47](#o47)</sup>, paying a compound (a fixed fine instead of prosecution) <sup>[47](#o47), [N382](#n382)</sup>. Who is excluded is under [Step 3: Go to Immigration](#step-3-go-to-immigration), Who can't use PRM 2.0. Otherwise it is arrest, detention in an immigration depot until removal, and deportation (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[39 (2006)](#o39), [N383](#n383)</sup>.
+Without a valid pass you can go home under Malaysia's repatriation programme, PRM 2.0 (Program Repatriasi Migran 2.0), 1 May 2026 to 31 May 2027, at Immigration offices in Peninsular Malaysia and Labuan <sup>[320](#o320), [47](#o47)</sup>, paying a compound (a fixed fine instead of prosecution) <sup>[47](#o47), [N382](#n382)</sup>. Who is excluded is under [Step 3: Go to Immigration](#step-3-go-to-immigration), Who can't use PRM 2.0. Otherwise it is arrest, detention in an immigration depot until removal, and deportation (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[39 (2006)](#o39), [N383](#n383)</sup>.
 
-PRM 2.0 only lets you leave; no legalisation programme is open (see [What running away or an expired pass does to you](#what-running-away-or-an-expired-pass-does-to-you)) <sup>[319](#o319), [N235](#n235)</sup>. Anyone but an employer offering to get you a pass is breaking the law (see [Going home without valid papers, Scams](#scams-11)) <sup>[90 (2021)](#o90)</sup>.
+PRM 2.0 only lets you leave; no legalisation programme is open (see [What running away or an expired pass does to you](#what-running-away-or-an-expired-pass-does-to-you)) <sup>[320](#o320), [N235](#n235)</sup>. Anyone but an employer offering to get you a pass is breaking the law (see [Going home without valid papers, Scams](#scams-11)) <sup>[91 (2021)](#o91)</sup>.
 
 > **Need to know**
 > - Will Malaysia open a new legalisation round, now that Bangladesh asked it in August 2026 to register undocumented Bangladeshis <sup>[N384](#n384)</sup>?
@@ -4035,16 +4035,16 @@ PRM 2.0 only lets you leave; no legalisation programme is open (see [What runnin
 
 ### 21.1 Help from Bangladesh
 
-A close relative can ask the Ministry of Expatriates' Welfare and Overseas Employment to help bring a worker home; the Ministry arranges the return through the High Commission, the Welfare Board or BMET, free, within 7 working days of receiving the letter <sup>[104](#o104)</sup>.
+A close relative can ask the Ministry of Expatriates' Welfare and Overseas Employment to help bring a worker home; the Ministry arranges the return through the High Commission, the Welfare Board or BMET, free, within 7 working days of receiving the letter <sup>[105](#o105)</sup>.
 
-You'll need <sup>[104](#o104)</sup>:
+You'll need <sup>[105](#o105)</sup>:
 - proof the person is a migrant worker;
 - their workplace and home address in Malaysia;
 - the recruiting agency's name and address;
 - the employer's mobile number.
 
-1. Write to the Ministry, Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000, or secretary@probashi.gov.bd; phone +88-02-41030444 <sup>[105](#o105)</sup>.
-2. No reply: the grievance officer, Joint Secretary (Admin and Finance), 02-41030224, 01712992086, adsadmin@probashi.gov.bd, has 30 working days <sup>[104](#o104)</sup>.
+1. Write to the Ministry, Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000, or secretary@probashi.gov.bd; phone +88-02-41030444 <sup>[106](#o106)</sup>.
+2. No reply: the grievance officer, Joint Secretary (Admin and Finance), 02-41030224, 01712992086, adsadmin@probashi.gov.bd, has 30 working days <sup>[105](#o105)</sup>.
 
 > **Need to know**
 > - Does the Ministry acknowledge a family's application?
@@ -4057,43 +4057,43 @@ You'll need <sup>[104](#o104)</sup>:
 
 ### 21.2 Step 1: Get a passport or Travel Permit
 
-With a valid passport, go to [Step 2: Buy a ticket home](#step-2-buy-a-ticket-home). If it has expired or been lost or damaged, get a Travel Permit (a one-way "out pass" home) from the Bangladesh High Commission <sup>[308](#o308)</sup>.
+With a valid passport, go to [Step 2: Buy a ticket home](#step-2-buy-a-ticket-home). If it has expired or been lost or damaged, get a Travel Permit (a one-way "out pass" home) from the Bangladesh High Commission <sup>[309](#o309)</sup>.
 
-You'll need <sup>[308](#o308)</sup>:
+You'll need <sup>[309](#o309)</sup>:
 - a copy of your old passport;
 - a copy of your NID or online birth registration;
 - two colour photos;
 - your phone number.
 
-Without an NID, a citizenship certificate from your UNO (Upazila Nirbahi Officer, the sub-district's chief officer), or the Deputy Commissioner for Cox's Bazar, emailed to the High Commission's labour wing at counselorkl@probashi.gov.bd, ss.lab.kl@gmail.com and fsl.bhc.kl@gmail.com <sup>[130](#o130)</sup>.
+Without an NID, a citizenship certificate from your UNO (Upazila Nirbahi Officer, the sub-district's chief officer), or the Deputy Commissioner for Cox's Bazar, emailed to the High Commission's labour wing at counselorkl@probashi.gov.bd, ss.lab.kl@gmail.com and fsl.bhc.kl@gmail.com <sup>[131](#o131)</sup>.
 
-1. Go yourself (no one can go for you) to the High Commission, No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur, on an office day, 9:30 am to 1 pm <sup>[308](#o308), [125](#o125), [130](#o130)</sup>.
-2. Pay RM38, the only fee, to the High Commission itself, by card at the consular counter or by deposit to Maybank account 564427102268 <sup>[320](#o320), [308](#o308)</sup>.
-3. Collect it, usually the same day after 4 pm; it is valid 3 months <sup>[130](#o130), [308](#o308)</sup>.
+1. Go yourself (no one can go for you) to the High Commission, No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur, on an office day, 9:30 am to 1 pm <sup>[309](#o309), [126](#o126), [131](#o131)</sup>.
+2. Pay RM38, the only fee, to the High Commission itself, by card at the consular counter or by deposit to Maybank account 564427102268 <sup>[321](#o321), [309](#o309)</sup>.
+3. Collect it, usually the same day after 4 pm; it is valid 3 months <sup>[131](#o131), [309](#o309)</sup>.
 
 > **Need to know**
 > - How does a worker in Malaysia get the UNO citizenship certificate?
 > - What does the UNO certificate cost?
 > - How long does the UNO certificate take?
-> - Does the Travel Permit take 1 to 2 working days rather than the same day, which matters before you date your ticket <sup>[321 (2023)](#o321)</sup>?
+> - Does the Travel Permit take 1 to 2 working days rather than the same day, which matters before you date your ticket <sup>[322 (2023)](#o322)</sup>?
 
 **Case: proving who you are without a passport or NID.** Amir Hossain of Naria, Shariatpur, was found mentally unwell in a forest in Penang after 27 years out of contact. The Bangladesh mission in Malaysia sent his photo and the information he gave to the Naria UNO, who verified it with the family; Chamta Union Parishad, with the upazila administration's help, issued him a birth registration; that and family members' documents were sent to the mission, which issued a travel pass; he reached Dhaka in the night after 21 April 2026, about six months after he was found <sup>[N385](#n385)</sup>.
 
-**If it fails:** the consular section, +60326040949 <sup>[125](#o125)</sup>, or the High Commission's labour wing, which has two Ministers (Labour): Syed Shariful Islam, counselorkl@probashi.gov.bd, +601 2290 3252, and Md. Siddiqur Rahman, ministermalaysia@probashi.gov.bd, +603 2604 0934 <sup>[111](#o111)</sup>.
+**If it fails:** the consular section, +60326040949 <sup>[126](#o126)</sup>, or the High Commission's labour wing, which has two Ministers (Labour): Syed Shariful Islam, counselorkl@probashi.gov.bd, +601 2290 3252, and Md. Siddiqur Rahman, ministermalaysia@probashi.gov.bd, +603 2604 0934 <sup>[112](#o112)</sup>.
 
 <a id="if-you-lose-your-passport-in-malaysia"></a>
 
 #### 21.2.1 If you lose your passport in Malaysia
 
-You'll need <sup>[162](#o162)</sup>:
+You'll need <sup>[163](#o163)</sup>:
 - the passport number or a copy;
 - your new passport or Travel Permit ([Step 1: Get a passport or Travel Permit](#step-1-get-a-passport-or-travel-permit));
 - a police report;
 - a plane, bus or ferry ticket out dated within 7 days.
 
-1. Report the loss at any police station, orally to the officer (who writes it and reads it back) or on form Pol. 55, free at the counter; any report must be in Malay or English; buy a certified copy for RM2, at once or within 3 days <sup>[165](#o165)</sup>.
-2. Report at once, yourself, without agents, to the Enforcement Division at your state Immigration office ([Step 3: Go to Immigration](#step-3-go-to-immigration)) <sup>[162](#o162)</sup>.
-3. Pay RM100 for a Special Pass to leave within 7 days <sup>[162](#o162)</sup>.
+1. Report the loss at any police station, orally to the officer (who writes it and reads it back) or on form Pol. 55, free at the counter; any report must be in Malay or English; buy a certified copy for RM2, at once or within 3 days <sup>[166](#o166)</sup>.
+2. Report at once, yourself, without agents, to the Enforcement Division at your state Immigration office ([Step 3: Go to Immigration](#step-3-go-to-immigration)) <sup>[163](#o163)</sup>.
+3. Pay RM100 for a Special Pass to leave within 7 days <sup>[163](#o163)</sup>.
 
 > **Need to know**
 > - How long does Immigration take to issue the Special Pass after a lost passport?
@@ -4126,14 +4126,14 @@ You'll need <sup>[N386](#n386), [47](#o47)</sup>:
 - the confirmed ticket;
 - a debit or credit card or Touch 'n Go eWallet with enough for the compound.
 
-1. Go yourself, without appointment, to one of the 14 Immigration Enforcement offices (headquarters and state offices, listed under Offices below); no one can apply for you <sup>[319](#o319), [47](#o47), [N386](#n386), [N387](#n387)</sup>. Contacts: [imi.gov.my/index.php/hubungi-kami-2/hubungi-kami](https://www.imi.gov.my/index.php/hubungi-kami-2/hubungi-kami/).
+1. Go yourself, without appointment, to one of the 14 Immigration Enforcement offices (headquarters and state offices, listed under Offices below); no one can apply for you <sup>[320](#o320), [47](#o47), [N386](#n386), [N387](#n387)</sup>. Contacts: [imi.gov.my/index.php/hubungi-kami-2/hubungi-kami](https://www.imi.gov.my/index.php/hubungi-kami-2/hubungi-kami/).
 2. Arrive early: at Seremban, queues start before the 8 am opening <sup>[N388](#n388)</sup>.
 3. Pay the compound by debit card, credit card or Touch 'n Go eWallet only <sup>[47](#o47)</sup>:
    - RM500 for entering or staying without a valid pass or for overstaying;
    - RM300 for breaking pass conditions.
 
    Plus RM20 for the Special Pass (Pas Khas, a pass to leave within a set time); under-18s pay only the RM20 <sup>[47](#o47)</sup>.
-4. Leave on your ticket within the Special Pass's time <sup>[47](#o47), [130](#o130)</sup>.
+4. Leave on your ticket within the Special Pass's time <sup>[47](#o47), [131](#o131)</sup>.
 
 > **Need to know**
 > - What are the opening hours of the other Immigration offices?
@@ -4151,20 +4151,20 @@ A worker reported absent (lari) by the employer is blacklisted (see If your empl
 
 **Offices:**
 
-- Putrajaya (headquarters): No. 15, Tingkat 1-7, Blok 2G4 (Menara & Podium), Persiaran Perdana, Presint 2, 62550 Putrajaya, 03-8000 8000 <sup>[216](#o216)</sup>.
-- Kuala Lumpur: Kompleks KDN, No 69, Jalan Sri Hartamas 1, off Jalan Duta, 50550 Kuala Lumpur, 03-62057400 <sup>[216](#o216)</sup>.
-- Selangor: Tingkat 2, Kompleks PKNS, 40550 Shah Alam, 03-5650 0000 <sup>[216](#o216)</sup>.
-- Negeri Sembilan: Wisma Persekutuan, Jalan Dato' Abdul Kadir, 70000 Seremban, 06-7620000 <sup>[216](#o216)</sup>.
-- Johor: Blok 1, Kompleks KDN, Taman Setia Tropika, 81200 Johor Bahru, 07-2338400 <sup>[216](#o216)</sup>.
-- Penang: Jalan Kelasah, 13700 Seberang Jaya, 04-3973011 <sup>[216](#o216)</sup>.
-- Perak: Kompleks KDN, Persiaran Meru Utama, Bandar Meru Raya, 30020 Ipoh, 05-5017100 <sup>[216](#o216)</sup>.
-- Pahang: Kompleks KDN, Bandar Indera Mahkota, 25200 Kuantan, 09-5717999 <sup>[216](#o216)</sup>.
-- Melaka: Kompleks KDN, Jalan Seri Negeri, Hang Tuah Jaya, 75450 Ayer Keroh, 06-2322662 <sup>[216](#o216)</sup>.
-- Kedah: Bangunan KDN, Bandar Mu'adzam Shah, 06550 Alor Setar, 04-7333302 <sup>[216](#o216)</sup>.
-- Perlis: Kompleks KDN, Persiaran Wawasan, 01000 Kangar, 04-9762636 <sup>[216](#o216)</sup>.
-- Terengganu: Wisma Persekutuan, Jalan Sultan Ismail, 20200 Kuala Terengganu, 09-6221424 <sup>[216](#o216)</sup>.
-- Kelantan: Kompleks Imigresen Negeri Kelantan, Jalan Hospital, 15000 Kota Bharu, 09-7482120 <sup>[216](#o216)</sup>.
-- Labuan: Unit E002, Tingkat 1, Aras Podium, Kompleks Ujana Kewangan, Jalan Merdeka, 87008 Labuan, 087-425 307 <sup>[216](#o216)</sup>.
+- Putrajaya (headquarters): No. 15, Tingkat 1-7, Blok 2G4 (Menara & Podium), Persiaran Perdana, Presint 2, 62550 Putrajaya, 03-8000 8000 <sup>[217](#o217)</sup>.
+- Kuala Lumpur: Kompleks KDN, No 69, Jalan Sri Hartamas 1, off Jalan Duta, 50550 Kuala Lumpur, 03-62057400 <sup>[217](#o217)</sup>.
+- Selangor: Tingkat 2, Kompleks PKNS, 40550 Shah Alam, 03-5650 0000 <sup>[217](#o217)</sup>.
+- Negeri Sembilan: Wisma Persekutuan, Jalan Dato' Abdul Kadir, 70000 Seremban, 06-7620000 <sup>[217](#o217)</sup>.
+- Johor: Blok 1, Kompleks KDN, Taman Setia Tropika, 81200 Johor Bahru, 07-2338400 <sup>[217](#o217)</sup>.
+- Penang: Jalan Kelasah, 13700 Seberang Jaya, 04-3973011 <sup>[217](#o217)</sup>.
+- Perak: Kompleks KDN, Persiaran Meru Utama, Bandar Meru Raya, 30020 Ipoh, 05-5017100 <sup>[217](#o217)</sup>.
+- Pahang: Kompleks KDN, Bandar Indera Mahkota, 25200 Kuantan, 09-5717999 <sup>[217](#o217)</sup>.
+- Melaka: Kompleks KDN, Jalan Seri Negeri, Hang Tuah Jaya, 75450 Ayer Keroh, 06-2322662 <sup>[217](#o217)</sup>.
+- Kedah: Bangunan KDN, Bandar Mu'adzam Shah, 06550 Alor Setar, 04-7333302 <sup>[217](#o217)</sup>.
+- Perlis: Kompleks KDN, Persiaran Wawasan, 01000 Kangar, 04-9762636 <sup>[217](#o217)</sup>.
+- Terengganu: Wisma Persekutuan, Jalan Sultan Ismail, 20200 Kuala Terengganu, 09-6221424 <sup>[217](#o217)</sup>.
+- Kelantan: Kompleks Imigresen Negeri Kelantan, Jalan Hospital, 15000 Kota Bharu, 09-7482120 <sup>[217](#o217)</sup>.
+- Labuan: Unit E002, Tingkat 1, Aras Podium, Kompleks Ujana Kewangan, Jalan Merdeka, 87008 Labuan, 087-425 307 <sup>[217](#o217)</sup>.
 
 <a id="scams-11"></a>
 
@@ -4174,16 +4174,16 @@ PRM is run by Immigration alone, with no agents; don't pay any broker or anyone 
 
 **If something goes wrong:**
 
-- PRM line, 03-8880 1269 <sup>[319](#o319)</sup>.
-- The High Commission's labour wing: either Minister (Labour) ([Step 1: Get a passport or Travel Permit](#step-1-get-a-passport-or-travel-permit), "If it fails") <sup>[111](#o111)</sup>.
-- Family in Bangladesh: Probashi call centre (Wage Earners' Welfare Board), 16135 free, +8809610102030 from abroad, 24 hours <sup>[80](#o80)</sup>.
+- PRM line, 03-8880 1269 <sup>[320](#o320)</sup>.
+- The High Commission's labour wing: either Minister (Labour) ([Step 1: Get a passport or Travel Permit](#step-1-get-a-passport-or-travel-permit), "If it fails") <sup>[112](#o112)</sup>.
+- Family in Bangladesh: Probashi call centre (Wage Earners' Welfare Board), 16135 free, +8809610102030 from abroad, 24 hours <sup>[81](#o81)</sup>.
 - Tenaganita (see [Where to complain](#where-to-complain-in-malaysia-and-from-bangladesh), in Malaysia and from Bangladesh, Free help in Malaysia): +603 7770 3671; emergency +6012 335 0512 and +6012 339 5350 <sup>[N343](#n343)</sup>.
 
 <a id="if-you-are-detained"></a>
 
 ### 21.5 If you are detained
 
-With a valid passport a detainee needs only a ticket, and the depot takes them to the airport and clears them <sup>[130](#o130)</sup>. Without a passport, the camp sends the Travel Permit application and the High Commission issues the Travel Permit to the camp <sup>[130](#o130)</sup>. High Commission officers visit prisons as well as detention camps <sup>[N331](#n331)</sup>. For family contact with a detainee, see [What can get you jailed or deported, After arrest](#after-arrest).
+With a valid passport a detainee needs only a ticket, and the depot takes them to the airport and clears them <sup>[131](#o131)</sup>. Without a passport, the camp sends the Travel Permit application and the High Commission issues the Travel Permit to the camp <sup>[131](#o131)</sup>. High Commission officers visit prisons as well as detention camps <sup>[N331](#n331)</sup>. For family contact with a detainee, see [What can get you jailed or deported, After arrest](#after-arrest).
 
 > **Need to know**
 > - How does family visit a detainee in an Immigration depot?
@@ -4192,7 +4192,7 @@ With a valid passport a detainee needs only a ticket, and the depot takes them t
 
 ### 21.6 Bans after you leave
 
-How long a ban follows leaving under PRM 2.0 isn't published (see the Need to know below). Deported people are blacklisted for 1 to 5 years by offence, or for life in serious cases, and the blacklist records fingerprints (BioSL) <sup>[N389](#n389), [N390](#n390), [N276](#n276), [N298 (2017)](#n298), [N391 (2024)](#n391)</sup>. Immigration's Director General can bar a person for a set period or for life, and a person whose pass is cancelled is removed and barred <sup>[39 (2006)](#o39)</sup>. A ban or pass cancellation can be appealed within 7 days by a written petition, with the grounds in detail, to the Minister of Home Affairs <sup>[39 (2006)](#o39)</sup>: Blok D1 & D2, Kompleks D, Pusat Pentadbiran Kerajaan Persekutuan, 62546 Putrajaya, 03-8886 8000 <sup>[322](#o322)</sup>. Removal for an expired or cancelled pass can't be appealed <sup>[39 (2006)](#o39)</sup>. Returning unlawfully after removal can bring a fine up to RM10,000, up to 5 years' jail and whipping <sup>[39 (2006)](#o39)</sup>.
+How long a ban follows leaving under PRM 2.0 isn't published (see the Need to know below). Deported people are blacklisted for 1 to 5 years by offence, or for life in serious cases, and the blacklist records fingerprints (BioSL) <sup>[N389](#n389), [N390](#n390), [N276](#n276), [N298 (2017)](#n298), [N391 (2024)](#n391)</sup>. Immigration's Director General can bar a person for a set period or for life, and a person whose pass is cancelled is removed and barred <sup>[39 (2006)](#o39)</sup>. A ban or pass cancellation can be appealed within 7 days by a written petition, with the grounds in detail, to the Minister of Home Affairs <sup>[39 (2006)](#o39)</sup>: Blok D1 & D2, Kompleks D, Pusat Pentadbiran Kerajaan Persekutuan, 62546 Putrajaya, 03-8886 8000 <sup>[323](#o323)</sup>. Removal for an expired or cancelled pass can't be appealed <sup>[39 (2006)](#o39)</sup>. Returning unlawfully after removal can bring a fine up to RM10,000, up to 5 years' jail and whipping <sup>[39 (2006)](#o39)</sup>.
 
 > **Need to know**
 > - How long is the ban after leaving under PRM 2.0?
@@ -4203,7 +4203,7 @@ How long a ban follows leaving under PRM 2.0 isn't published (see the Need to kn
 
 ## 22 If a worker dies, is injured or loses the job
 
-PERKESO (SOCSO, see [After you arrive, item 7](#after-you-arrive-item-7)) pays for injuries, disability and death in Malaysia, and the labour wing chases employers for compensation <sup>[166](#o166), [124 (2024)](#o124)</sup>. In Bangladesh the Wage Earners' Welfare Board (the Welfare Board; Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka) pays grants and handles the insurance bought at BMET clearance, which Jiban Bima Corporation, the state life insurer, pays out <sup>[323](#o323), [237](#o237), [324](#o324), [N392](#n392)</sup>.
+PERKESO (SOCSO, see [After you arrive, item 7](#after-you-arrive-item-7)) pays for injuries, disability and death in Malaysia, and the labour wing chases employers for compensation <sup>[167](#o167), [125 (2024)](#o125)</sup>. In Bangladesh the Wage Earners' Welfare Board (the Welfare Board; Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka) pays grants and handles the insurance bought at BMET clearance, which Jiban Bima Corporation, the state life insurer, pays out <sup>[324](#o324), [238](#o238), [325](#o325), [N392](#n392)</sup>.
 
 On 5 October 2024 the Welfare Board and PERKESO signed a cooperation memorandum on the health, occupational safety and welfare of Bangladeshi workers in Malaysia, under which every Bangladeshi worker there is to be registered with PERKESO <sup>[N34 (2024)](#n34)</sup>. As stated at the signing, 1,215,536 Bangladeshi workers had registered with PERKESO, 711,655 of them active; by August 2024, 11,439 had received temporary disablement benefit totalling about RM15 million (Tk 37 crore), 364 permanent disablement benefit totalling RM1.27 million, and 175 funeral benefit totalling RM870,000 <sup>[N34 (2024)](#n34)</sup>.
 
@@ -4211,24 +4211,24 @@ On 5 October 2024 the Welfare Board and PERKESO signed a cooperation memorandum 
 
 ### 22.1 If you are injured or fall ill
 
-1. <a id="if-you-are-injured-or-fall-ill-1-item-1"></a>**Get treatment.** Free at a government clinic or hospital, or at a PERKESO panel clinic (a private clinic PERKESO appoints), which after a workplace accident checks your cover itself on PERKESO's SEHATi system <sup>[166](#o166), [325](#o325)</sup>. Panel clinics are listed by state (Selangor: perkeso.gov.my/images/Klinik_Panel/Senarai_Klinik/SENARAI_KLINIK_PANEL_SELANGOR.pdf); PERKESO's line is 1-300-22-8000 <sup>[326](#o326), [325](#o325)</sup>. Non-panel clinic costs can be claimed back from PERKESO <sup>[166](#o166)</sup>. At government hospitals SPIKPA covers you without a deposit (see [After you arrive, item 7](#after-you-arrive-item-7)), and sick leave must be reported within 48 hours (see [Your rights at work](#your-rights-at-work)) <sup>[144](#o144), [34 (2023)](#o34)</sup>.
+1. <a id="if-you-are-injured-or-fall-ill-1-item-1"></a>**Get treatment.** Free at a government clinic or hospital, or at a PERKESO panel clinic (a private clinic PERKESO appoints), which after a workplace accident checks your cover itself on PERKESO's SEHATi system <sup>[167](#o167), [326](#o326)</sup>. Panel clinics are listed by state (Selangor: perkeso.gov.my/images/Klinik_Panel/Senarai_Klinik/SENARAI_KLINIK_PANEL_SELANGOR.pdf); PERKESO's line is 1-300-22-8000 <sup>[327](#o327), [326](#o326)</sup>. Non-panel clinic costs can be claimed back from PERKESO <sup>[167](#o167)</sup>. At government hospitals SPIKPA covers you without a deposit (see [After you arrive, item 7](#after-you-arrive-item-7)), and sick leave must be reported within 48 hours (see [Your rights at work](#your-rights-at-work)) <sup>[145](#o145), [34 (2023)](#o34)</sup>.
 
    > **Need to know**
    > - Where is a current list of PERKESO panel clinics for each state?
 
-2. <a id="if-you-are-injured-or-fall-ill-1-item-2"></a>**Make sure the accident is reported and the claim filed.** The employer must report it to PERKESO at once, within 30 days at the latest, or face a fine or prosecution <sup>[327](#o327)</sup>. Covered: accidents at work, between home and work and during an emergency, work diseases, and since 1 June 2026 accidents outside work <sup>[166](#o166)</sup>. The claim is on Form 34-PA (perkeso.gov.my/images/borang/Borang34/290626-BORANG_34-PA.pdf); the worker or dependant signs as claimant, and the employer fills in its sections if you still work there <sup>[328](#o328), [329](#o329)</sup>.
+2. <a id="if-you-are-injured-or-fall-ill-1-item-2"></a>**Make sure the accident is reported and the claim filed.** The employer must report it to PERKESO at once, within 30 days at the latest, or face a fine or prosecution <sup>[328](#o328)</sup>. Covered: accidents at work, between home and work and during an emergency, work diseases, and since 1 June 2026 accidents outside work <sup>[167](#o167)</sup>. The claim is on Form 34-PA (perkeso.gov.my/images/borang/Borang34/290626-BORANG_34-PA.pdf); the worker or dependant signs as claimant, and the employer fills in its sections if you still work there <sup>[329](#o329), [330](#o330)</sup>.
 
-   You'll need <sup>[327](#o327)</sup>:
+   You'll need <sup>[328](#o328)</sup>:
    - Form 34-PA;
    - passport and PLKS copies;
    - your medical or sick-leave certificate;
    - for a road accident, the original police report or a copy certified by the issuing police station.
 
-   Quote your 12-digit FWSS (Foreign Workers Social Security) number in every dealing with PERKESO <sup>[141 (2019)](#o141)</sup>.
+   Quote your 12-digit FWSS (Foreign Workers Social Security) number in every dealing with PERKESO <sup>[142 (2019)](#o142)</sup>.
 
-   - Where and when: hand it in at a PERKESO counter and keep the stamped slip, or post it to the nearest PERKESO office (the form asks which office you want to deal with); head office: Menara PERKESO, 281 Jalan Ampang, 50538 Kuala Lumpur <sup>[327](#o327), [329](#o329), [330](#o330)</sup>. File within 12 months of the benefit falling due (the appeal board can extend this for good reason); incomplete, unclear or late claims can be rejected <sup>[331 (2019)](#o331), [327](#o327)</sup>.
-   - Cost: free; don't use agents or middlemen who charge <sup>[327](#o327)</sup>. A false claim can bring up to 2 years' jail, a fine of up to RM10,000 or both <sup>[327](#o327)</sup>. Progress: 1 300 22 8000 or perkeso@perkeso.gov.my <sup>[327](#o327)</sup>.
-   - If PERKESO refuses or underpays, appeal to the Social Security Appellate Board within 3 years; a Medical Board's disability assessment goes to the Appellate Medical Board <sup>[331 (2019)](#o331)</sup>.
+   - Where and when: hand it in at a PERKESO counter and keep the stamped slip, or post it to the nearest PERKESO office (the form asks which office you want to deal with); head office: Menara PERKESO, 281 Jalan Ampang, 50538 Kuala Lumpur <sup>[328](#o328), [330](#o330), [331](#o331)</sup>. File within 12 months of the benefit falling due (the appeal board can extend this for good reason); incomplete, unclear or late claims can be rejected <sup>[332 (2019)](#o332), [328](#o328)</sup>.
+   - Cost: free; don't use agents or middlemen who charge <sup>[328](#o328)</sup>. A false claim can bring up to 2 years' jail, a fine of up to RM10,000 or both <sup>[328](#o328)</sup>. Progress: 1 300 22 8000 or perkeso@perkeso.gov.my <sup>[328](#o328)</sup>.
+   - If PERKESO refuses or underpays, appeal to the Social Security Appellate Board within 3 years; a Medical Board's disability assessment goes to the Appellate Medical Board <sup>[332 (2019)](#o332)</sup>.
 
    > **Need to know**
    > - Does PERKESO accept Form 34-PA without the employer's sections when the employer refuses to sign?
@@ -4237,28 +4237,28 @@ On 5 October 2024 the Welfare Board and PERKESO signed a cooperation memorandum 
    > - How is an appeal filed to the Social Security Appellate Board?
 
 3. <a id="if-you-are-injured-or-fall-ill-1-item-3"></a>**What you can get.**
-   - Temporary Disablement Benefit for medical leave of at least 4 days, counting the accident day <sup>[166](#o166)</sup>.
-   - For permanent disability, assessed by a Medical Board in Malaysia: up to 20% is paid as a lump sum; above 20%, one fifth can be taken as a lump sum and the rest monthly for life <sup>[166](#o166)</sup>.
-   - A 100% disabled worker needing constant care gets RM500 a month more, and PERKESO pays for physiotherapy, artificial limbs, wheelchairs and similar aids <sup>[166](#o166), [36](#o36)</sup>.
-   - A worker certified invalid who hasn't paid Invalidity Scheme contributions long enough gets a one-time Invalidity Grant of both sides' contributions with interest <sup>[166](#o166)</sup>.
+   - Temporary Disablement Benefit for medical leave of at least 4 days, counting the accident day <sup>[167](#o167)</sup>.
+   - For permanent disability, assessed by a Medical Board in Malaysia: up to 20% is paid as a lump sum; above 20%, one fifth can be taken as a lump sum and the rest monthly for life <sup>[167](#o167)</sup>.
+   - A 100% disabled worker needing constant care gets RM500 a month more, and PERKESO pays for physiotherapy, artificial limbs, wheelchairs and similar aids <sup>[167](#o167), [36](#o36)</sup>.
+   - A worker certified invalid who hasn't paid Invalidity Scheme contributions long enough gets a one-time Invalidity Grant of both sides' contributions with interest <sup>[167](#o167)</sup>.
 
-   Payments can go to a bank outside Malaysia: give the account holder, bank, address, branch, account number and SWIFT code on the form, with a bank verification letter <sup>[329](#o329), [327](#o327)</sup>.
-4. <a id="if-you-are-injured-or-fall-ill-1-item-4"></a>**If the employer won't report it or pay you while you are off work,** file a case at the nearest Labour Department office (offices by state at jtksm.mohr.gov.my/ms/hubungi-kami/alamat-ibu-pejabat-dan-cawangan) with your payslips, contract and attendance record, and give a copy to the labour wing (Minister (Labour) Syed Shariful Islam, counselorkl@probashi.gov.bd, +60 12-290 3252), which pursues compensation claims <sup>[332](#o332), [131 (2024)](#o131), [111](#o111), [N341](#n341)</sup>. The Labour Court works as in route 3 (see [If you aren't paid](#if-you-arent-paid)); if the employer ignores its Order, the Labour Department can seize and sell its property, take the money from its bank or prosecute it <sup>[101 (2017)](#o101)</sup>. Sample message to the labour wing: "I am [name], passport [number], PLKS with [employer, address]. I was injured at work on [date] at [place]. My employer has not reported it to PERKESO. Please help me claim." Tenaganita and the Bar Council's Legal Aid Centres help with cases (see [Where to complain](#where-to-complain-in-malaysia-and-from-bangladesh), in Malaysia and from Bangladesh, Free help in Malaysia) <sup>[N324](#n324), [N347](#n347)</sup>; the ILO (International Labour Organization) does not take complaints from individual workers <sup>[333](#o333)</sup>.
+   Payments can go to a bank outside Malaysia: give the account holder, bank, address, branch, account number and SWIFT code on the form, with a bank verification letter <sup>[330](#o330), [328](#o328)</sup>.
+4. <a id="if-you-are-injured-or-fall-ill-1-item-4"></a>**If the employer won't report it or pay you while you are off work,** file a case at the nearest Labour Department office (offices by state at jtksm.mohr.gov.my/ms/hubungi-kami/alamat-ibu-pejabat-dan-cawangan) with your payslips, contract and attendance record, and give a copy to the labour wing (Minister (Labour) Syed Shariful Islam, counselorkl@probashi.gov.bd, +60 12-290 3252), which pursues compensation claims <sup>[333](#o333), [132 (2024)](#o132), [112](#o112), [N341](#n341)</sup>. The Labour Court works as in route 3 (see [If you aren't paid](#if-you-arent-paid)); if the employer ignores its Order, the Labour Department can seize and sell its property, take the money from its bank or prosecute it <sup>[102 (2017)](#o102)</sup>. Sample message to the labour wing: "I am [name], passport [number], PLKS with [employer, address]. I was injured at work on [date] at [place]. My employer has not reported it to PERKESO. Please help me claim." Tenaganita and the Bar Council's Legal Aid Centres help with cases (see [Where to complain](#where-to-complain-in-malaysia-and-from-bangladesh), in Malaysia and from Bangladesh, Free help in Malaysia) <sup>[N324](#n324), [N347](#n347)</sup>; the ILO (International Labour Organization) does not take complaints from individual workers <sup>[334](#o334)</sup>.
 
    > **Need to know**
    > - Does Tenaganita charge workers for its help?
 
-5. <a id="if-you-are-injured-or-fall-ill-1-item-5"></a>**Going home injured.** On your or your family's application, with proof of BMET clearance or Board membership and a passport copy, the Welfare Board asks the High Commission to bring you home <sup>[334](#o334)</sup>. The Board's ambulance at Dhaka and Chattogram airports is free on request <sup>[335](#o335)</sup>.
-6. <a id="if-you-are-injured-or-fall-ill-1-item-6"></a>**Treatment money in Bangladesh.** A returnee with BMET clearance or Board membership who is injured, sick or disabled can get up to Tk 2 lakh <sup>[336](#o336)</sup>. Within 1 year of return, the family applies to the Board's Director General via its web portal, the district probashi kallyan (migrant welfare) centre or the Board <sup>[336](#o336), [323](#o323)</sup>.
+5. <a id="if-you-are-injured-or-fall-ill-1-item-5"></a>**Going home injured.** On your or your family's application, with proof of BMET clearance or Board membership and a passport copy, the Welfare Board asks the High Commission to bring you home <sup>[335](#o335)</sup>. The Board's ambulance at Dhaka and Chattogram airports is free on request <sup>[336](#o336)</sup>.
+6. <a id="if-you-are-injured-or-fall-ill-1-item-6"></a>**Treatment money in Bangladesh.** A returnee with BMET clearance or Board membership who is injured, sick or disabled can get up to Tk 2 lakh <sup>[337](#o337)</sup>. Within 1 year of return, the family applies to the Board's Director General via its web portal, the district probashi kallyan (migrant welfare) centre or the Board <sup>[337](#o337), [324](#o324)</sup>.
 
-   You'll need <sup>[336](#o336), [323](#o323)</sup>:
+   You'll need <sup>[337](#o337), [324](#o324)</sup>:
    - medical reports and prescriptions;
    - a bank statement;
    - a passport copy and a copy of its arrival stamp;
    - proof of clearance or membership;
    - one 6R (6 by 8 inch) colour photo of the worker.
 
-   A Board committee checks the case by WhatsApp video call and recommends an amount; free, up to 60 working days after all papers are in <sup>[336](#o336), [323](#o323)</sup>.
+   A Board committee checks the case by WhatsApp video call and recommends an amount; free, up to 60 working days after all papers are in <sup>[337](#o337), [324](#o324)</sup>.
 7. <a id="if-you-are-injured-or-fall-ill-1-item-7"></a>**Insurance.** It pays Tk 10 lakh for total permanent disability and 10% to 90% of that for partial permanent disability <sup>[21](#o21)</sup>; see [Claiming the insurance](#claiming-the-insurance).
 
 **Case:**
@@ -4271,40 +4271,40 @@ On 5 October 2024 the Welfare Board and PERKESO signed a cooperation memorandum 
 
 These steps are for the family in Bangladesh.
 
-1. <a id="if-a-worker-dies-item-1"></a>**Ask the Welfare Board to bring the body home.** Call 16135 (from abroad +8809610102030) <sup>[80](#o80)</sup>. Then apply in one of these ways, even if the worker had no BMET clearance or Board membership <sup>[N394](#n394)</sup>:
-   - on myGov (the government's online services portal), service "Application to bring home a migrant worker's body", https://www.mygov.bd/services/info?id=BDGS-1638167134, with a myGov account (register with your mobile number at idp-v2.live.mygov.bd/registration), the worker's passport and any clearance or membership; a tracking number comes by SMS and you can follow the case on myGov; free; up to 35 working days <sup>[337](#o337)</sup>; or
-   - to the Ministry of Expatriates' Welfare, aswelfare@probashi.gov.bd, which also handles undocumented workers, describing what happened and the cause of death, with proof the person was a migrant worker (passport, work permit, BMET smart card, Malaysian ID, death certificate); free <sup>[104](#o104)</sup>.
+1. <a id="if-a-worker-dies-item-1"></a>**Ask the Welfare Board to bring the body home.** Call 16135 (from abroad +8809610102030) <sup>[81](#o81)</sup>. Then apply in one of these ways, even if the worker had no BMET clearance or Board membership <sup>[N394](#n394)</sup>:
+   - on myGov (the government's online services portal), service "Application to bring home a migrant worker's body", https://www.mygov.bd/services/info?id=BDGS-1638167134, with a myGov account (register with your mobile number at idp-v2.live.mygov.bd/registration), the worker's passport and any clearance or membership; a tracking number comes by SMS and you can follow the case on myGov; free; up to 35 working days <sup>[338](#o338)</sup>; or
+   - to the Ministry of Expatriates' Welfare, aswelfare@probashi.gov.bd, which also handles undocumented workers, describing what happened and the cause of death, with proof the person was a migrant worker (passport, work permit, BMET smart card, Malaysian ID, death certificate); free <sup>[105](#o105)</sup>.
 
    Sample: "My [relation], [name], passport [number], worked for [employer, phone] in [town], Malaysia, and died on [date]. We want the body brought home to [district]. The receiver is [name, phone]."
-2. <a id="if-a-worker-dies-item-2"></a>**Home or burial in Malaysia.** The Board passes the family's choice to the High Commission, and the family sends the High Commission a claim or consent letter naming the receiver and their phone number <sup>[338](#o338), [339](#o339), [131 (2024)](#o131)</sup>. For burial in Malaysia, apply on myGov with the service "Application for permission to bury a migrant worker's body in the destination country", https://www.mygov.bd/services/info?id=BDGS-1638246958, free, 3 working days <sup>[340](#o340)</sup>.
+2. <a id="if-a-worker-dies-item-2"></a>**Home or burial in Malaysia.** The Board passes the family's choice to the High Commission, and the family sends the High Commission a claim or consent letter naming the receiver and their phone number <sup>[339](#o339), [340](#o340), [132 (2024)](#o132)</sup>. For burial in Malaysia, apply on myGov with the service "Application for permission to bury a migrant worker's body in the destination country", https://www.mygov.bd/services/info?id=BDGS-1638246958, free, 3 working days <sup>[341](#o341)</sup>.
 
-   You'll need <sup>[340](#o340)</sup>:
+   You'll need <sup>[341](#o341)</sup>:
    - the worker's passport or visa copy;
    - any clearance or membership;
    - the district office's investigation report;
    - a certificate signed by all heirs on the union parishad (rural local council) chairman's letterhead.
-3. <a id="if-a-worker-dies-item-3"></a>**The Malaysian side.** The employer writes to the High Commission, appoints a funeral company and sends its letters, the insurance claim and compensation letters, the hospital letter, the death certificate, the Malaysian police report and the passport <sup>[131 (2024)](#o131)</sup>. It pays the funeral and repatriation <sup>[37 (2022)](#o37)</sup>. For its no-objection certificate (NOC) the High Commission also needs <sup>[341 (2023)](#o341)</sup>:
+3. <a id="if-a-worker-dies-item-3"></a>**The Malaysian side.** The employer writes to the High Commission, appoints a funeral company and sends its letters, the insurance claim and compensation letters, the hospital letter, the death certificate, the Malaysian police report and the passport <sup>[132 (2024)](#o132)</sup>. It pays the funeral and repatriation <sup>[37 (2022)](#o37)</sup>. For its no-objection certificate (NOC) the High Commission also needs <sup>[342 (2023)](#o342)</sup>:
    - the employer's PERKESO death report;
    - for an abnormal death (hanging, fall, accident, murder), a police report with NOC;
    - for an undocumented worker, the original passport (or a police report of its loss), the receiver's details, a police report with NOC, the original death certificate, the funeral company's letter and the employer's name and phone.
 
-   The Board forwards the request within 3 to 5 working days, and the labour wing takes about 30 <sup>[337](#o337)</sup>. An undocumented worker's body can take much longer to come home <sup>[N394](#n394)</sup>.
+   The Board forwards the request within 3 to 5 working days, and the labour wing takes about 30 <sup>[338](#o338)</sup>. An undocumented worker's body can take much longer to come home <sup>[N394](#n394)</sup>.
 
-   If there is no employer or it refuses, the Welfare Board pays <sup>[124 (2024)](#o124), [131 (2024)](#o131)</sup>. PERKESO repays whoever paid (a person, company or the High Commission) up to RM4,500 of repatriation, even if the death isn't otherwise covered, on its PPJ (Funeral Repatriation Cost Claim) form, on which the employer states whether it paid; hand it in at a PERKESO counter or post it, with <sup>[166](#o166), [342 (2022)](#o342), [343 (2020)](#o343)</sup>:
+   If there is no employer or it refuses, the Welfare Board pays <sup>[125 (2024)](#o125), [132 (2024)](#o132)</sup>. PERKESO repays whoever paid (a person, company or the High Commission) up to RM4,500 of repatriation, even if the death isn't otherwise covered, on its PPJ (Funeral Repatriation Cost Claim) form, on which the employer states whether it paid; hand it in at a PERKESO counter or post it, with <sup>[167](#o167), [343 (2022)](#o343), [344 (2020)](#o344)</sup>:
    - a certified copy of the death certificate and of the claimant's ID or company registration;
    - the original receipt;
    - bank proof;
    - proof the body was sent home (the Ministry of Health's export permit or the airline's air waybill).
 
-   Malaysian authorities trace the family through the permanent address and emergency contact in the worker's passport, so write a full name and a working phone number in the passport's emergency contact field; one body waited 15 days in a Kuala Lumpur morgue, at RM75 a day, because that field held only "0088" <sup>[316](#o316), [N395](#n395)</sup>. If no family is found, the worker may be buried in Malaysia as an unclaimed person <sup>[N395](#n395)</sup>.
+   Malaysian authorities trace the family through the permanent address and emergency contact in the worker's passport, so write a full name and a working phone number in the passport's emergency contact field; one body waited 15 days in a Kuala Lumpur morgue, at RM75 a day, because that field held only "0088" <sup>[317](#o317), [N395](#n395)</sup>. If no family is found, the worker may be buried in Malaysia as an unclaimed person <sup>[N395](#n395)</sup>.
 
-   Death papers usually give the cause as illness or natural death <sup>[N394](#n394)</sup>; migrants say deaths are recorded as stroke or heart attack to avoid workplace-accident compensation, and Bangladesh doesn't check the cause <sup>[N394](#n394), [N396](#n396)</sup>. If the family doubts it, apply to the Welfare Board for legal help abroad: myGov https://www.mygov.bd/services/info?id=BDGS-1638179893, at the Board, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or the DEMO, with proof of clearance or membership and a passport or travel permit copy with arrival and departure stamps; free; sent to the labour wing within 1 to 2 days; up to 20 working days <sup>[344](#o344), [345](#o345)</sup>.
+   Death papers usually give the cause as illness or natural death <sup>[N394](#n394)</sup>; migrants say deaths are recorded as stroke or heart attack to avoid workplace-accident compensation, and Bangladesh doesn't check the cause <sup>[N394](#n394), [N396](#n396)</sup>. If the family doubts it, apply to the Welfare Board for legal help abroad: myGov https://www.mygov.bd/services/info?id=BDGS-1638179893, at the Board, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or the DEMO, with proof of clearance or membership and a passport or travel permit copy with arrival and departure stamps; free; sent to the labour wing within 1 to 2 days; up to 20 working days <sup>[345](#o345), [346](#o346)</sup>.
 
    > **Need to know**
    > - Can a family ask the Malaysian police for a post-mortem or inquest?
    > - How does the family make that request?
 
-4. <a id="if-a-worker-dies-item-4"></a>**At the airport.** The Board's desk gives a Tk 35,000 cheque for transport and burial, collectable within 3 months, and a free ambulance <sup>[346](#o346), [335](#o335)</sup>. You'll need <sup>[347](#o347), [346](#o346)</sup>:
+4. <a id="if-a-worker-dies-item-4"></a>**At the airport.** The Board's desk gives a Tk 35,000 cheque for transport and burial, collectable within 3 months, and a free ambulance <sup>[347](#o347), [336](#o336)</sup>. You'll need <sup>[348](#o348), [347](#o347)</sup>:
    - the worker's passport copy;
    - a heirship (warish) certificate from the union parishad chairman, mayor or city councillor;
    - the NID of the wife, father or mother;
@@ -4313,9 +4313,9 @@ These steps are for the family in Bangladesh.
    - the original air waybill;
    - proof of clearance or membership;
    - a photo and NID or passport copy of the named receiver, and of the collector if different.
-5. <a id="if-a-worker-dies-item-5"></a>**The Tk 3 lakh Welfare Board grant,** for the family of a worker with clearance or membership who died in Malaysia, the country of the clearance <sup>[237](#o237)</sup>. If the family took the airport cheque, no application is needed: the Board writes asking for the papers; after burial in Malaysia, apply within 1 year of the death to the Board's Director General or through the district office <sup>[237](#o237)</sup>. The grant goes to the spouse, children and parents; for an unmarried worker with no living parents, to full siblings <sup>[237](#o237)</sup>.
+5. <a id="if-a-worker-dies-item-5"></a>**The Tk 3 lakh Welfare Board grant,** for the family of a worker with clearance or membership who died in Malaysia, the country of the clearance <sup>[238](#o238)</sup>. If the family took the airport cheque, no application is needed: the Board writes asking for the papers; after burial in Malaysia, apply within 1 year of the death to the Board's Director General or through the district office <sup>[238](#o238)</sup>. The grant goes to the spouse, children and parents; for an unmarried worker with no living parents, to full siblings <sup>[238](#o238)</sup>.
 
-   You'll need <sup>[237](#o237), [323](#o323)</sup>:
+   You'll need <sup>[238](#o238), [324](#o324)</sup>:
    - a family-members certificate on the letterhead of the union parishad chairman, mayor or city councillor, countersigned by the UNO or, in a city corporation, the regional executive officer;
    - an indemnity, undertaking and authorisation on Tk 400 non-judicial stamp paper, countersigned the same way (samples on wewb.gov.bd);
    - the NOC or death certificate copy;
@@ -4323,24 +4323,24 @@ These steps are for the family in Bangladesh.
    - each family member's colour photo, attested by the chairman and the district welfare centre;
    - the worker's passport copy.
 
-   Paid by bank transfer (BEFTN), with an SMS, within 60 working days of all papers reaching the Board <sup>[237](#o237), [323](#o323)</sup>.
-6. <a id="if-a-worker-dies-item-6"></a>**The insurance:** Tk 10 lakh for a death within 5 years of the smart card date <sup>[348](#o348), [21](#o21)</sup>; who is covered: see [Claiming the insurance](#claiming-the-insurance).
+   Paid by bank transfer (BEFTN), with an SMS, within 60 working days of all papers reaching the Board <sup>[238](#o238), [324](#o324)</sup>.
+6. <a id="if-a-worker-dies-item-6"></a>**The insurance:** Tk 10 lakh for a death within 5 years of the smart card date <sup>[349](#o349), [21](#o21)</sup>; who is covered: see [Claiming the insurance](#claiming-the-insurance).
 7. <a id="if-a-worker-dies-item-7"></a>**Malaysian compensation.** PERKESO pays:
-   - a Dependants' Benefit for a work-related death <sup>[166](#o166)</sup>;
-   - a funeral benefit against receipts of up to RM7,500 for burial in Bangladesh (up to RM4,500 to whoever paid repatriation, RM3,000 to the dependants) or up to RM3,000 for burial in Malaysia <sup>[166](#o166)</sup>;
-   - if the worker died in Malaysia before 60 from any cause, a Survivors' Pension of at least RM550 a month, if Invalidity Scheme contributions were paid for at least 24 of the 40 consecutive months before the claim or two-thirds of the months since they became due <sup>[166](#o166)</sup>.
+   - a Dependants' Benefit for a work-related death <sup>[167](#o167)</sup>;
+   - a funeral benefit against receipts of up to RM7,500 for burial in Bangladesh (up to RM4,500 to whoever paid repatriation, RM3,000 to the dependants) or up to RM3,000 for burial in Malaysia <sup>[167](#o167)</sup>;
+   - if the worker died in Malaysia before 60 from any cause, a Survivors' Pension of at least RM550 a month, if Invalidity Scheme contributions were paid for at least 24 of the 40 consecutive months before the claim or two-thirds of the months since they became due <sup>[167](#o167)</sup>.
 
-   Claim within 12 months <sup>[331 (2019)](#o331)</sup>. You'll need <sup>[327](#o327)</sup>:
+   Claim within 12 months <sup>[332 (2019)](#o332)</sup>. You'll need <sup>[328](#o328)</sup>:
    - Form 34-PA;
    - the worker's passport and work pass copies;
    - the death certificate or burial permit;
    - proof of relationship (marriage certificate, widow's ID and children's birth certificates; or, with no wife or child, the worker's birth certificate and parents' IDs);
    - bank proof;
-   - Bangladeshi papers translated into English by an accredited translator and certified by the High Commission or a Bangladesh authority <sup>[327](#o327)</sup>.
+   - Bangladeshi papers translated into English by an accredited translator and certified by the High Commission or a Bangladesh authority <sup>[328](#o328)</sup>.
 
-   For an accident, the Labour Department sends its Form H to the heirs, who fill it in and return it through the High Commission <sup>[131 (2024)](#o131)</sup>.
+   For an accident, the Labour Department sends its Form H to the heirs, who fill it in and return it through the High Commission <sup>[132 (2024)](#o132)</sup>.
 
-   How it works: when the High Commission reports that compensation may be due, the Welfare Board asks the family for a power of attorney and the papers, with free help from its legal cell, sends them to the High Commission and follows the case; the labour wing recovers compensation and unpaid wages, and the Board pays them to the heirs within 60 working days of having the papers and the money <sup>[349](#o349), [323](#o323), [124 (2024)](#o124)</sup>. The family can also ask the Ministry (aswelfare@probashi.gov.bd), which writes to the High Commission and the Board within 7 working days <sup>[104](#o104)</sup>.
+   How it works: when the High Commission reports that compensation may be due, the Welfare Board asks the family for a power of attorney and the papers, with free help from its legal cell, sends them to the High Commission and follows the case; the labour wing recovers compensation and unpaid wages, and the Board pays them to the heirs within 60 working days of having the papers and the money <sup>[350](#o350), [324](#o324), [125 (2024)](#o125)</sup>. The family can also ask the Ministry (aswelfare@probashi.gov.bd), which writes to the High Commission and the Board within 7 working days <sup>[105](#o105)</sup>.
 
    > **Need to know**
    > - How long does PERKESO take to pay a death claim filed through the High Commission?
@@ -4355,75 +4355,75 @@ These steps are for the family in Bangladesh.
 
 ### 22.3 If you lose the job
 
-1. <a id="if-you-lose-the-job-item-1"></a>**The employer must** tell the Labour Department within 30 days <sup>[34 (2023)](#o34)</sup>. Under the MoU's standard contract it gives 2 months' notice or 2 months' wages, pays all money owed and pays your fare home unless you broke the contract <sup>[40 (2022)](#o40)</sup>. It sends you home on a Check-Out Memo <sup>[24](#o24)</sup>; with under 4 weeks' notice you may stay in its housing up to 4 weeks <sup>[150 (2021)](#o150)</sup>. You can't simply move to another employer ([If you want to change employer](#if-you-want-to-change-employer)) <sup>[41 (2024)](#o41)</sup>.
-2. <a id="if-you-lose-the-job-item-2"></a>**To claim money owed,** go to the Labour Court (see [If you aren't paid](#if-you-arent-paid), route 3) <sup>[101 (2017)](#o101)</sup> with:
+1. <a id="if-you-lose-the-job-item-1"></a>**The employer must** tell the Labour Department within 30 days <sup>[34 (2023)](#o34)</sup>. Under the MoU's standard contract it gives 2 months' notice or 2 months' wages, pays all money owed and pays your fare home unless you broke the contract <sup>[40 (2022)](#o40)</sup>. It sends you home on a Check-Out Memo <sup>[24](#o24)</sup>; with under 4 weeks' notice you may stay in its housing up to 4 weeks <sup>[151 (2021)](#o151)</sup>. You can't simply move to another employer ([If you want to change employer](#if-you-want-to-change-employer)) <sup>[41 (2024)](#o41)</sup>.
+2. <a id="if-you-lose-the-job-item-2"></a>**To claim money owed,** go to the Labour Court (see [If you aren't paid](#if-you-arent-paid), route 3) <sup>[102 (2017)](#o102)</sup> with:
    - your passport;
    - the workplace's name and address;
    - payslips and income details;
    - appointment letter and terms of service;
    - any termination letter.
-3. <a id="if-you-lose-the-job-item-3"></a>**If you were dismissed without just cause,** file a written representation to the Director General of Industrial Relations, by hand at the Industrial Relations Department (JPP) office nearest the workplace, within 60 days of the dismissal or the end of the notice period, and keep the acknowledgement; union membership isn't needed and you can represent yourself <sup>[350 (2021)](#o350), [N398](#n398)</sup>. JPP tries to settle, then sends the case to the Industrial Court, which can award compensation only if you asked for reinstatement <sup>[350 (2021)](#o350), [N398](#n398)</sup>. A letter showing the case is pending usually gets you a Special Pass (see [If you aren't paid](#if-you-arent-paid), route 3) <sup>[N229 (2021)](#n229)</sup>.
+3. <a id="if-you-lose-the-job-item-3"></a>**If you were dismissed without just cause,** file a written representation to the Director General of Industrial Relations, by hand at the Industrial Relations Department (JPP) office nearest the workplace, within 60 days of the dismissal or the end of the notice period, and keep the acknowledgement; union membership isn't needed and you can represent yourself <sup>[351 (2021)](#o351), [N398](#n398)</sup>. JPP tries to settle, then sends the case to the Industrial Court, which can award compensation only if you asked for reinstatement <sup>[351 (2021)](#o351), [N398](#n398)</sup>. A letter showing the case is pending usually gets you a Special Pass (see [If you aren't paid](#if-you-arent-paid), route 3) <sup>[N229 (2021)](#n229)</sup>.
 
    > **Need to know**
    > - How does a worker find the address of the JPP office nearest the workplace?
    > - Can the representation be filed online?
    > - Is there a fee to file it?
 
-4. <a id="if-you-lose-the-job-item-4"></a>**Insurance:** coming home within 6 months of going after losing the job pays Tk 50,000 <sup>[21](#o21), [348](#o348)</sup>; see [Claiming the insurance](#claiming-the-insurance).
+4. <a id="if-you-lose-the-job-item-4"></a>**Insurance:** coming home within 6 months of going after losing the job pays Tk 50,000 <sup>[21](#o21), [349](#o349)</sup>; see [Claiming the insurance](#claiming-the-insurance).
 
 <a id="claiming-the-insurance"></a>
 
 ### 22.4 Claiming the insurance
 
-The insurance bought at BMET clearance covers workers who left with clearance on or after 1 January 2023 <sup>[348](#o348), [21](#o21)</sup>. Cover for those who left between 19 December 2019 and 31 December 2022 lasted 2 years and has ended <sup>[N395](#n395)</sup>. What it pays: see [If a worker dies](#if-a-worker-dies), item 6; [If you are injured or fall ill, item 7: Insurance](#if-you-are-injured-or-fall-ill-1-item-7); [If you lose the job, item 4: Insurance](#if-you-lose-the-job-item-4).
+The insurance bought at BMET clearance covers workers who left with clearance on or after 1 January 2023 <sup>[349](#o349), [21](#o21)</sup>. Cover for those who left between 19 December 2019 and 31 December 2022 lasted 2 years and has ended <sup>[N395](#n395)</sup>. What it pays: see [If a worker dies](#if-a-worker-dies), item 6; [If you are injured or fall ill, item 7: Insurance](#if-you-are-injured-or-fall-ill-1-item-7); [If you lose the job, item 4: Insurance](#if-you-lose-the-job-item-4).
 
 > **Need to know**
 > - Are workers who left between 1 January and 11 March 2023 covered, since BMET's leaflet gives the start as 12 March 2023 <sup>[21](#o21)</sup>?
 
-1. <a id="claiming-the-insurance-item-1"></a>**Call 16135** (+8809610102030 from abroad); the Welfare Board helps claim from Jiban Bima Corporation <sup>[80](#o80), [324](#o324)</sup>.
-2. <a id="claiming-the-insurance-item-2"></a>**Apply.** For a death, nothing is needed if the body came through the airport desk; after burial in Malaysia or death after return, apply at portal.wewb.gov.bd or at the Board <sup>[323](#o323)</sup>. For disability or a lost job, apply to the Board's welfare section <sup>[323](#o323)</sup>:
+1. <a id="claiming-the-insurance-item-1"></a>**Call 16135** (+8809610102030 from abroad); the Welfare Board helps claim from Jiban Bima Corporation <sup>[81](#o81), [325](#o325)</sup>.
+2. <a id="claiming-the-insurance-item-2"></a>**Apply.** For a death, nothing is needed if the body came through the airport desk; after burial in Malaysia or death after return, apply at portal.wewb.gov.bd or at the Board <sup>[324](#o324)</sup>. For disability or a lost job, apply to the Board's welfare section <sup>[324](#o324)</sup>:
    - disability: Deputy Director, +88 02 48317085, 01321-158354, dd.welfare2@wewb.gov.bd;
    - lost job: Assistant Director, 01712-107301, jahanwewb@gmail.com.
 3. <a id="claiming-the-insurance-item-3"></a>**You'll need:**
-   - proof of clearance or membership and a passport copy <sup>[324](#o324)</sup>, with departure and arrival stamps for a lost job <sup>[323](#o323)</sup>;
-   - for disability, medical papers and a 6R colour photo of the disabled part of the body <sup>[323](#o323)</sup>;
+   - proof of clearance or membership and a passport copy <sup>[325](#o325)</sup>, with departure and arrival stamps for a lost job <sup>[324](#o324)</sup>;
+   - for disability, medical papers and a 6R colour photo of the disabled part of the body <sup>[324](#o324)</sup>;
    - for a death, the papers in [If a worker dies, item 5: The Tk 3 lakh Welfare Board grant](#if-a-worker-dies-item-5).
 
-   Free; 30 working days <sup>[323](#o323)</sup>.
+   Free; 30 working days <sup>[324](#o324)</sup>.
 
    > **Need to know**
    > - Does Jiban Bima Corporation pay the insurance by bank transfer or cheque?
 
-4. <a id="claiming-the-insurance-item-4"></a>**If it stalls** (families have waited months <sup>[N392](#n392)</sup>), complain in this order <sup>[323](#o323)</sup>:
+4. <a id="claiming-the-insurance-item-4"></a>**If it stalls** (families have waited months <sup>[N392](#n392)</sup>), complain in this order <sup>[324](#o324)</sup>:
    1. the Board's grievance officer, +88 02 55138267, 01684-501891, azizwelfare@gmail.com (30 working days);
    2. the Ministry's Joint Secretary (Administration), +88 02 41030261, jsadmin@probashi.gov.bd (20 working days);
    3. grs.gov.bd, the Cabinet Division's grievance system.
 
-   The Ministry's complaint cell also takes email at minister.expat@gmail.com <sup>[199](#o199)</sup>.
+   The Ministry's complaint cell also takes email at minister.expat@gmail.com <sup>[200](#o200)</sup>.
 
 <a id="coming-home"></a>
 
 ## 23 Coming home
 
-- **Leaving Malaysia with cash.** You may carry any amount of foreign currency, and ringgit up to the equivalent of USD 10,000; above USD 10,000 in total, declare it on Customs form No. 22, available before the customs checkpoint, or face a fine of up to RM1 million, up to a year in jail or both <sup>[351](#o351), [352 (2009)](#o352)</sup>.
+- **Leaving Malaysia with cash.** You may carry any amount of foreign currency, and ringgit up to the equivalent of USD 10,000; above USD 10,000 in total, declare it on Customs form No. 22, available before the customs checkpoint, or face a fine of up to RM1 million, up to a year in jail or both <sup>[352](#o352), [353 (2009)](#o353)</sup>.
 - **Customs in Bangladesh.**
-  - Duty-free: 65 kg of baggage, 2 used phones and 1 new phone a year, and once a year, if declared, 100 g of gold or 200 g of silver jewellery (no more than 12 pieces of one type) <sup>[353](#o353)</sup>.
-  - Once a year you may bring a declared gold bar up to 117 g (10 tola; duty Tk 5,000 per tola) or silver bar up to 234 g; a bigger or hidden bar is confiscated <sup>[353](#o353), [354](#o354)</sup>.
-  - No alcohol on a Bangladeshi passport <sup>[353](#o353)</sup>.
-  - Declare foreign currency over USD 10,000 on the FMJ form <sup>[354](#o354)</sup>.
-  - Customs emergency line: +88 01319-056591 <sup>[354](#o354)</sup>.
+  - Duty-free: 65 kg of baggage, 2 used phones and 1 new phone a year, and once a year, if declared, 100 g of gold or 200 g of silver jewellery (no more than 12 pieces of one type) <sup>[354](#o354)</sup>.
+  - Once a year you may bring a declared gold bar up to 117 g (10 tola; duty Tk 5,000 per tola) or silver bar up to 234 g; a bigger or hidden bar is confiscated <sup>[354](#o354), [355](#o355)</sup>.
+  - No alcohol on a Bangladeshi passport <sup>[354](#o354)</sup>.
+  - Declare foreign currency over USD 10,000 on the FMJ form <sup>[355](#o355)</sup>.
+  - Customs emergency line: +88 01319-056591 <sup>[355](#o355)</sup>.
 
   > **Need to know**
   > - May BMET card holders who have been abroad at least 6 months bring 2 new phones a year duty-free?
 
-- **Airport help.** The Welfare Board's desks help with boarding cards, customs and lost luggage, take complaints of abuse or cheating, and send sick returnees to hospital by ambulance; Dhaka desk +8802 8901040, 01404 413388 <sup>[347](#o347), [335](#o335)</sup>. Women returning within a year after abuse or fraud get Tk 5,000 cash <sup>[1](#o1)</sup>.
+- **Airport help.** The Welfare Board's desks help with boarding cards, customs and lost luggage, take complaints of abuse or cheating, and send sick returnees to hospital by ambulance; Dhaka desk +8802 8901040, 01404 413388 <sup>[348](#o348), [336](#o336)</sup>. Women returning within a year after abuse or fraud get Tk 5,000 cash <sup>[1](#o1)</sup>.
 - **A place to stay.**
-  - The Wage Earners' Centre (Lonjonipara, Borua, Khilkhet, Dhaka-1229, near Shahjalal airport): Tk 100 admission, Tk 200 a night; book at wec.wewb.gov.bd or in person with proof of clearance or membership, a passport copy and the ticket; 01310 350555, 01754 715720 (24 hours) <sup>[355](#o355)</sup>.
-  - The Probashi Lounge at Shahjalal airport gives free wifi and phone calls and food at up to 30% off when you show proof of clearance or membership <sup>[356](#o356)</sup>.
-- **If your family is threatened or its property seized,** apply to the Welfare Board for legal help (myGov https://www.mygov.bd/services/info?id=BDGS-1638181581, the Board, the expatriate welfare branch of the Deputy Commissioner's office or the DEMO) with the worker's passport copy and any clearance or membership; free, up to 3 working days; the Board writes to the local administration, such as the Deputy Commissioner or Superintendent of Police <sup>[357](#o357), [358](#o358), [124 (2024)](#o124)</sup>.
-- **A business loan.** Probashi Kallyan Bank (PKB, the government bank for migrants) lends returnees who start a project up to Tk 50 lakh, up to Tk 3 lakh without collateral, at 9% simple interest over up to 10 years; apply at the PKB branch for the business's area on its free form <sup>[359](#o359)</sup>.
+  - The Wage Earners' Centre (Lonjonipara, Borua, Khilkhet, Dhaka-1229, near Shahjalal airport): Tk 100 admission, Tk 200 a night; book at wec.wewb.gov.bd or in person with proof of clearance or membership, a passport copy and the ticket; 01310 350555, 01754 715720 (24 hours) <sup>[356](#o356)</sup>.
+  - The Probashi Lounge at Shahjalal airport gives free wifi and phone calls and food at up to 30% off when you show proof of clearance or membership <sup>[357](#o357)</sup>.
+- **If your family is threatened or its property seized,** apply to the Welfare Board for legal help (myGov https://www.mygov.bd/services/info?id=BDGS-1638181581, the Board, the expatriate welfare branch of the Deputy Commissioner's office or the DEMO) with the worker's passport copy and any clearance or membership; free, up to 3 working days; the Board writes to the local administration, such as the Deputy Commissioner or Superintendent of Police <sup>[358](#o358), [359](#o359), [125 (2024)](#o125)</sup>.
+- **A business loan.** Probashi Kallyan Bank (PKB, the government bank for migrants) lends returnees who start a project up to Tk 50 lakh, up to Tk 3 lakh without collateral, at 9% simple interest over up to 10 years; apply at the PKB branch for the business's area on its free form <sup>[360](#o360)</sup>.
 
-  You'll need <sup>[359](#o359)</sup>:
+  You'll need <sup>[360](#o360)</sup>:
   - 3 passport photos;
   - passport and NID copies;
   - a certificate of your present and permanent address from the pourashava (municipality) or union parishad;
@@ -4435,13 +4435,13 @@ The insurance bought at BMET clearance covers workers who left with clearance on
   - 3 signed cheque leaves from the business account;
   - a guarantor (a relative or anyone able to repay) with 2 photos, ID copy, address certificate, a clean CIB report (Bangladesh Bank's credit report showing no unpaid loans) and 3 signed cheque leaves.
 
-  Fees: 0.50% processing and 0.50% documentation, each capped at Tk 15,000, each plus VAT, paid when you take the loan; no service charge <sup>[359](#o359)</sup>. Decision within 15 working days of a complete application <sup>[359](#o359)</sup>. Helpline 16238, or +880 9677-787878 from abroad <sup>[33](#o33)</sup>.
-- **BRAC's help.** BRAC's Migration Programme gives returnees and trafficking survivors airport help at Dhaka through its Migration Welfare Centre, counselling, money or materials to start earning, and legal help <sup>[360](#o360), [N399](#n399)</sup>. In one case, Amir Hossain, a worker found in a Penang forest ([Going home without valid papers](#going-home-without-valid-papers)), was received at Dhaka airport on the night of 21-22 April 2026 by BRAC's Migration Programme and his family, with the help of Civil Aviation Security (AVSEC) and the Probashi Kallyan desk <sup>[N385](#n385)</sup>.
+  Fees: 0.50% processing and 0.50% documentation, each capped at Tk 15,000, each plus VAT, paid when you take the loan; no service charge <sup>[360](#o360)</sup>. Decision within 15 working days of a complete application <sup>[360](#o360)</sup>. Helpline 16238, or +880 9677-787878 from abroad <sup>[33](#o33)</sup>.
+- **BRAC's help.** BRAC's Migration Programme gives returnees and trafficking survivors airport help at Dhaka through its Migration Welfare Centre, counselling, money or materials to start earning, and legal help <sup>[361](#o361), [N399](#n399)</sup>. In one case, Amir Hossain, a worker found in a Penang forest ([Going home without valid papers](#going-home-without-valid-papers)), was received at Dhaka airport on the night of 21-22 April 2026 by BRAC's Migration Programme and his family, with the help of Civil Aviation Security (AVSEC) and the Probashi Kallyan desk <sup>[N385](#n385)</sup>.
 
   > **Need to know**
   > - How does a returnee contact BRAC's Migration Programme?
 
-- **Children's scholarships.** The Welfare Board pays migrants' children scholarships (Tk 27,500 a year at SSC level, Tk 34,000 at HSC) and reserves 0.5% of HSC admission seats for them <sup>[124 (2024)](#o124)</sup>.
+- **Children's scholarships.** The Welfare Board pays migrants' children scholarships (Tk 27,500 a year at SSC level, Tk 34,000 at HSC) and reserves 0.5% of HSC admission seats for them <sup>[125 (2024)](#o125)</sup>.
 
   > **Need to know**
   > - How does a family apply for the Welfare Board's children's scholarships?
@@ -4450,22 +4450,22 @@ The insurance bought at BMET clearance covers workers who left with clearance on
 
 ## 24 Contacts
 
-- **Bangladesh High Commission, Kuala Lumpur:** No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur; consular +603 2604 0949; passport service centre, 30 Jalan Ampang, +6010 430 3020 <sup>[125](#o125)</sup>. Labour wing: +60 12-290 3252 (counselorkl@probashi.gov.bd), +603 2604 0929, ministermalaysia@probashi.gov.bd <sup>[111](#o111)</sup>. Selim Reza of North South University's Centre for Migration Studies wrote in a Prothom Alo column in June 2026 that most consular services require Bangladeshis to travel to Kuala Lumpur, and that coming from Sabah, Sarawak, Penang or Johor to renew a passport or get other services is time-consuming and costly <sup>[N101](#n101)</sup>.
+- **Bangladesh High Commission, Kuala Lumpur:** No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur; consular +603 2604 0949; passport service centre, 30 Jalan Ampang, +6010 430 3020 <sup>[126](#o126)</sup>. Labour wing: +60 12-290 3252 (counselorkl@probashi.gov.bd), +603 2604 0929, ministermalaysia@probashi.gov.bd <sup>[112](#o112)</sup>. Selim Reza of North South University's Centre for Migration Studies wrote in a Prothom Alo column in June 2026 that most consular services require Bangladeshis to travel to Kuala Lumpur, and that coming from Sabah, Sarawak, Penang or Johor to renew a passport or get other services is time-consuming and costly <sup>[N101](#n101)</sup>.
 
   > **Need to know**
   > - Does the High Commission offer passport or other consular services outside Kuala Lumpur, such as camps in Sabah, Sarawak, Penang or Johor <sup>[N101](#n101)</sup>?
-- **High Commission of Malaysia, Dhaka:** House 19, Road 6, Baridhara Diplomatic Enclave; +88 02 4108 1892; visa section dhaka@imi.gov.my <sup>[112](#o112)</sup>.
-- **Probashi call centre (Welfare Board), 24 hours:** 16135, or +8809610102030 from abroad <sup>[80](#o80)</sup>.
-- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388 <sup>[335](#o335)</sup>; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com <sup>[1](#o1)</sup>.
-- **Welfare Board grievance officer:** +88 02 55138267, 01684-501891, azizwelfare@gmail.com <sup>[323](#o323)</sup>.
-- **Ministry of Expatriates' Welfare:** complaint cell minister.expat@gmail.com <sup>[199](#o199)</sup>; deaths and compensation aswelfare@probashi.gov.bd <sup>[104](#o104)</sup>; Malaysia focal point Md. Hedayetul Islam Mondal, +880 241-030-241, +880 171-604-8115, dsemployment1@probashi.gov.bd <sup>[N400](#n400)</sup>.
-- **BMET emigration:** Director (Emigration), +8802222222415, diremi@bmet.gov.bd <sup>[1](#o1)</sup>. OEP hotline 09614445271 <sup>[75](#o75)</sup>.
+- **High Commission of Malaysia, Dhaka:** House 19, Road 6, Baridhara Diplomatic Enclave; +88 02 4108 1892; visa section dhaka@imi.gov.my <sup>[113](#o113)</sup>.
+- **Probashi call centre (Welfare Board), 24 hours:** 16135, or +8809610102030 from abroad <sup>[81](#o81)</sup>.
+- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388 <sup>[336](#o336)</sup>; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com <sup>[1](#o1)</sup>.
+- **Welfare Board grievance officer:** +88 02 55138267, 01684-501891, azizwelfare@gmail.com <sup>[324](#o324)</sup>.
+- **Ministry of Expatriates' Welfare:** complaint cell minister.expat@gmail.com <sup>[200](#o200)</sup>; deaths and compensation aswelfare@probashi.gov.bd <sup>[105](#o105)</sup>; Malaysia focal point Md. Hedayetul Islam Mondal, +880 241-030-241, +880 171-604-8115, dsemployment1@probashi.gov.bd <sup>[N400](#n400)</sup>.
+- **BMET emigration:** Director (Emigration), +8802222222415, diremi@bmet.gov.bd <sup>[1](#o1)</sup>. OEP hotline 09614445271 <sup>[76](#o76)</sup>.
 - **PKB:** 16238, or +880 9677-787878 from abroad <sup>[33](#o33)</sup>.
-- **PERKESO:** 1 300 22 8000, perkeso@perkeso.gov.my; Menara PERKESO, 281 Jalan Ampang, 50538 Kuala Lumpur <sup>[327](#o327), [330](#o330)</sup>.
-- **Labour Department of Peninsular Malaysia (JTKSM):** 03-8000 8000, jtksm@mohr.gov.my; offices by state at jtksm.mohr.gov.my/ms/hubungi-kami/alamat-ibu-pejabat-dan-cawangan <sup>[101 (2017)](#o101), [332](#o332)</sup>.
+- **PERKESO:** 1 300 22 8000, perkeso@perkeso.gov.my; Menara PERKESO, 281 Jalan Ampang, 50538 Kuala Lumpur <sup>[328](#o328), [331](#o331)</sup>.
+- **Labour Department of Peninsular Malaysia (JTKSM):** 03-8000 8000, jtksm@mohr.gov.my; offices by state at jtksm.mohr.gov.my/ms/hubungi-kami/alamat-ibu-pejabat-dan-cawangan <sup>[102 (2017)](#o102), [333](#o333)</sup>.
 - **Tenaganita:** +603 7770 3671; 24-hour emergency lines for abuse, rescue, arrest and detention +6012 335 0512 and +6012 339 5350 <sup>[N343](#n343)</sup>.
-- **Malaysia's repatriation programme (PRM 2.0, to 31 May 2027):** 03-8880 1269 <sup>[319](#o319)</sup>.
-- **Bank Negara Malaysia (the central bank), BNMTELELINK:** 1-300-88-5465, for complaints when a bank refuses you an account without a reason or doesn't resolve a complaint, and to report or get advice about illegal money schemes and scams <sup>[348](#o348), [316](#o316)</sup>.
+- **Malaysia's repatriation programme (PRM 2.0, to 31 May 2027):** 03-8880 1269 <sup>[320](#o320)</sup>.
+- **Bank Negara Malaysia (the central bank), BNMTELELINK:** 1-300-88-5465, for complaints when a bank refuses you an account without a reason or doesn't resolve a complaint, and to report or get advice about illegal money schemes and scams <sup>[349](#o349), [317](#o317)</sup>.
 - **Migrants' own Facebook groups:** the group "Malaysia Kajer Khobor" (Malaysia work news) and the page "Malaysiaprobashi Bangladeshi", one of whose admins is Rakib Rana, are used by Bangladeshi migrants in Malaysia, Prothom Alo reported in June 2024 <sup>[N148 (2024)](#n148)</sup>.
 
 <a id="references"></a>
@@ -4477,7 +4477,7 @@ The insurance bought at BMET clearance covers workers who left with clearance on
 ### Official sources
 
 1. <a id="o1"></a>BMET, 30 Sep 2026. [Citizen Charter (Bangla), page updated 30 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/65cae7ff-a58f-426d-b90c-d524620b8cbc.pdf). Accessed 6 Nov 2026.
-2. <a id="o2"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [BMET registration process for people seeking to go abroad](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 7 Nov 2026.
+2. <a id="o2"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [BMET registration process for people seeking to go abroad](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 7 Nov 2026. Possibly outdated.
 3. <a id="o3"></a>Immigration Department of Malaysia (MyVISA), 6 Oct 2026. [MyVISA FAQ](https://malaysiavisa.imi.gov.my/faq). Accessed 6 Nov 2026.
 4. <a id="o4"></a>Immigration Department of Malaysia (MyVISA), 28 Sep 2026. [MyVISA home page and announcements](https://malaysiavisa.imi.gov.my/). Accessed 6 Nov 2026.
 5. <a id="o5"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Pekerja Asing (Foreign Workers)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pekerja-asing-2/). Accessed 6 Nov 2026. Undated: possibly outdated.
@@ -4492,7 +4492,7 @@ The insurance bought at BMET clearance covers workers who left with clearance on
 14. <a id="o14"></a>Ministry of Expatriates' Welfare and Overseas Employment (verified Facebook page), 28 Aug 2026. [Press release on the Malaysia labour market (Facebook post; screenshots -1, -2)](https://www.facebook.com/ (verified page of the Ministry of Expatriates' Welfare and Overseas Employment, post of 2026-08-28; screenshot saved by the user)). Accessed 7 Nov 2026.
 15. <a id="o15"></a>BOESL, 23 Sep 2025. [Warning notice for workers wishing to go to Malaysia (regular market not yet open)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2024/12/6923b5c205264df9908107c7711f8c1f.pdf). Accessed 6 Nov 2026. Possibly outdated.
 16. <a id="o16"></a>BMET, 23 Dec 2021. [Office order: warning for Malaysia-bound workers](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/39c45af884fb485c94acc08ab4aa3343.pdf). Accessed 6 Nov 2026. Possibly outdated.
-17. <a id="o17"></a>Ministry of Expatriates' Welfare and Overseas Employment, 25 Nov 2025. [Sending of workers who completed the process but could not go to Malaysia begins](https://probashi.gov.bd/pages/news/69403137c4774958d7b41afc). Accessed 6 Nov 2026.
+17. <a id="o17"></a>Ministry of Expatriates' Welfare and Overseas Employment, 25 Nov 2025. [Sending of workers who completed the process but could not go to Malaysia begins](https://probashi.gov.bd/pages/news/69403137c4774958d7b41afc). Accessed 6 Nov 2026. Possibly outdated.
 18. <a id="o18"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 7 Aug 2026. [Revised Expatriate Salary Booklet (effective 1 June 2026)](https://esd.imi.gov.my/portal/pdf/Revised_Expatriate_Salary_Policy.pdf). Accessed 6 Nov 2026.
 19. <a id="o19"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Pembantu Rumah Asing (Foreign domestic helpers)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pembantu-rumah-asing/). Accessed 6 Nov 2026. Undated: possibly outdated.
 20. <a id="o20"></a>Construction Industry Development Board Malaysia (CIDB), 18 Oct 2024. [Launch of CIDBH iENTRY system: strengthening the management of skilled foreign workers](https://www.cidb.gov.my/eng/launch-of-cidbh-ientry-system-strengthening-the-management-of-skilled-foreign-workers/). Accessed 7 Nov 2026. Possibly outdated.
@@ -4529,7 +4529,7 @@ The insurance bought at BMET clearance covers workers who left with clearance on
 51. <a id="o51"></a>High Commission of Malaysia, Dhaka. [FAQs](https://www.kln.gov.my/web/bgd_dhaka/faqs). Accessed 6 Nov 2026. Undated: possibly outdated.
 52. <a id="o52"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Pengurusan Pas Pelajar (Student Pass management)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-pelajar/). Accessed 6 Nov 2026. Undated: possibly outdated.
 53. <a id="o53"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Application Guide (FAQ)](https://educationmalaysia.gov.my/get-in-touch/faq). Accessed 6 Nov 2026. Undated: possibly outdated.
-54. <a id="o54"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 Dec 2025. [Warning notice (25 agencies approval rumour)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/9569599fb3a943e8b73f10e2024707f1.jpg). Accessed 6 Nov 2026.
+54. <a id="o54"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 Dec 2025. [Warning notice (25 agencies approval rumour)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/9569599fb3a943e8b73f10e2024707f1.jpg). Accessed 6 Nov 2026. Possibly outdated.
 55. <a id="o55"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Kesalahan sering dilakukan (Common offences)](https://www.imi.gov.my/index.php/perkhidmatan-utama/syarat-kemasukan-ke-malaysia/kesalahan-sering-dilakukan/). Accessed 6 Nov 2026. Undated: possibly outdated.
 56. <a id="o56"></a>Immigration Department of Malaysia. [eNTRI for Indian Nationals](https://www.imi.gov.my/index.php/en/main-services/visa/entri-for-indian-nationals/). Accessed 6 Nov 2026. Undated: possibly outdated.
 57. <a id="o57"></a>Consulate General of Malaysia, Chennai. [Visa requirement for foreigners](https://www.kln.gov.my/web/ind_chennai/requirement_foreigner). Accessed 6 Nov 2026. Undated: possibly outdated.
@@ -4544,298 +4544,299 @@ The insurance bought at BMET clearance covers workers who left with clearance on
 66. <a id="o66"></a>Technical Training Centre, Joypurhat (BMET), 1 Jan 2026. [How to register on OEP and enrol in a TTC course (Bangla), Jan 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-ttc-joypurhat/2026/1/a0fe79c1-78a6-46e3-91e0-08c6879b583b.pdf). Accessed 6 Nov 2026.
 67. <a id="o67"></a>Department of Immigration and Passports, Bangladesh, 12 Jul 2026. [e-Passport Fees and Payment Options](https://www.epassport.gov.bd/instructions/passport-fees). Accessed 6 Nov 2026.
 68. <a id="o68"></a>Bangladesh Police. [Online Police Clearance Certificate portal](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 6 Nov 2026. Undated: possibly outdated.
-69. <a id="o69"></a>Feni Technical Training Centre (BMET), 3 Feb 2026. [Pre-departure orientation fee only Tk 200](https://ttcf.feni.gov.bd/pages/news/6990c038c4774958d7c7f30e). Accessed 7 Nov 2026.
-70. <a id="o70"></a>Ministry of Expatriates' Welfare and Overseas Employment, 20 Sep 2026. [Circular on re-fixing the Wage Earners' Welfare Board welfare fee, 20 Sep 2026 (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/5786d973-9426-4c21-acd0-d62583342517.pdf). Accessed 6 Nov 2026.
-71. <a id="o71"></a>BMET Overseas Employment Platform (OEP). [Employee registration form (employee.oep.gov.bd)](https://employee.oep.gov.bd/employee/registration). Accessed 7 Nov 2026. Undated: possibly outdated.
-72. <a id="o72"></a>BMET Overseas Employment Platform (OEP). [Download Employee Card](https://www.oep.gov.bd/employee-card). Accessed 7 Nov 2026. Undated: possibly outdated.
-73. <a id="o73"></a>Bureau of Manpower, Employment and Training (BMET), 12 Apr 2023. [Biometric fingerprint devices at TTCs, IMTs and DEMOs for digital emigration clearance](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/4d529b3ea6204b16b5bdff4bc6326a9a.pdf). Accessed 6 Nov 2026. Possibly outdated.
-74. <a id="o74"></a>BMET, 10 Sep 2026. [List of District Employment and Manpower Offices (page)](https://bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c). Accessed 7 Nov 2026.
-75. <a id="o75"></a>BMET (Overseas Employment Platform). [Country clearance report page](https://www.oep.gov.bd/reports/country-clearance). Accessed 6 Nov 2026. Undated: possibly outdated.
-76. <a id="o76"></a>BMET, 11 Oct 2026. [List of BIMT, IMTs and Technical Training Centres (page)](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6). Accessed 7 Nov 2026.
-77. <a id="o77"></a>BMET, Sep 2026. [Names, addresses, phones and emails of BMET training institutes (PDF)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/9/a70f44bf-0e3a-4ecb-bdf2-f0ddee3d5026.pdf). Accessed 7 Nov 2026.
-78. <a id="o78"></a>Bangladesh-Korea Technical Training Centre, Dhaka (BMET), 19 May 2026. [Admission notice for regular short courses, July-December 2026 session](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkttc-dhaka/2026/4/180697e1-5acf-4e54-a0c2-45d56e396baf.pdf). Accessed 7 Nov 2026.
-79. <a id="o79"></a>Bangladesh-Korea Technical Training Centre, Dhaka (BMET), 19 May 2026. [Admission notice for regular courses (July-December 2026 session), web page](https://bkttc.dhaka.gov.bd/pages/notices/6a0c72d2f570c41f02ec76c8). Accessed 7 Nov 2026.
-80. <a id="o80"></a>Wage Earners' Welfare Board, 24 Feb 2026. [Probashi call centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db7d933eb65569e0a5ea). Accessed 6 Nov 2026.
-81. <a id="o81"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 5 Nov 2026. [Job notice: government zero-cost recruitment of skilled workers to Malaysia](https://boesl.gov.bd/pages/reports/6aecae21862c6f28f3c9ac77). Accessed 6 Nov 2026.
-82. <a id="o82"></a>BOESL, 11 Oct 2026. [brms.boesl.gov.bd online applications closed due to technical fault](https://boesl.gov.bd/pages/reports/6acb6d6c582bde01e1abfe45). Accessed 6 Nov 2026.
-83. <a id="o83"></a>BOESL. [BOESL home page](https://boesl.gov.bd/). Accessed 6 Nov 2026. Undated: possibly outdated.
-84. <a id="o84"></a>BOESL, 6 Aug 2025. [Warning notice: fraud using BOESL's name for Malaysia](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2024/12/0447fd209a074badb89f5d4d66418e11.pdf). Accessed 6 Nov 2026. Possibly outdated.
-85. <a id="o85"></a>BMET, Overseas Employment Platform (OEP). [Recruiting agencies: licence number, name, address, office phone, licence status and validity](https://www.oep.gov.bd/agencies). Accessed 6 Nov 2026. Undated: possibly outdated.
-86. <a id="o86"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia), Feb 2026. [Kutipan i-Kad Pekerja Asing](https://www.imi.gov.my/wp-content/uploads/2026/02/KUTIPAN-KAD-PEKERJA-ASING.jpeg). Accessed 6 Nov 2026.
-87. <a id="o87"></a>Companies Commission of Malaysia (SSM). [SSM's Corporate Information Supply Portal](https://ssm.com.my/Pages/Product/Corporate-Info.aspx). Accessed 7 Nov 2026. Undated: possibly outdated.
-88. <a id="o88"></a>BMET, 12 Jun 2022. [Registration in BMET database for workers wishing to go to Malaysia](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/b4bbe04016ff4f75a511341959abc800.pdf). Accessed 6 Nov 2026. Possibly outdated.
-89. <a id="o89"></a>Immigration Department of Malaysia. [MyIMMs eServices: Status Permohonan Pembantu Rumah Asing / Pekerja Asing](https://imigresen-online.imi.gov.my/eservices/main?pra). Accessed 6 Nov 2026. Undated: possibly outdated.
-90. <a id="o90"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia), 3 Nov 2021. [Soalan Lazim: Bahagian Pekerja Asing](https://www.imi.gov.my/index.php/faq_bpajim/bahagian-pekerja-asing/). Accessed 6 Nov 2026. Possibly outdated.
-91. <a id="o91"></a>Legislative and Parliamentary Affairs Division, Bangladesh, 1 Nov 2023. [Overseas Employment and Migrants Act 2013 (as amended to 2023), full text](http://bdlaws.minlaw.gov.bd/act-details-1131.html). Accessed 8 Nov 2026. Possibly outdated.
-92. <a id="o92"></a>BMET, 23 Jan 2025. [BMET online complaint form (ovijog.bmet.gov.bd), Wayback Machine copy of 23 Jan 2025](http://ovijog.bmet.gov.bd/ComplaineForm). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 23 Jan 2025: [https://web.archive.org/web/20250123030101/http://ovijog.bmet.gov.bd/ComplaineForm](https://web.archive.org/web/20250123030101/http://ovijog.bmet.gov.bd/ComplaineForm). Possibly outdated.
-93. <a id="o93"></a>BOESL (Bangladesh Overseas Employment and Services Ltd), posted by WEWB, 5 Nov 2026. [Notice: government zero-cost recruitment of skilled workers to Malaysia (DHL Supply Chain), 5 Nov 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/10/587050d3-3ecd-44e7-b2a2-95992f3268f9.pdf). Accessed 6 Nov 2026.
-94. <a id="o94"></a>BMET, 5 Nov 2026. [Miscellaneous information (বিবিধ তথ্য): search results for Malaysia](https://bmet.gov.bd/pages/miscellaneous-infos?search=Malaysia&page_size=100). Accessed 6 Nov 2026.
-95. <a id="o95"></a>Ministry of Expatriates' Welfare and Overseas Employment, 24 Dec 2024. [Recruitment permission, Roseland International (RL-2676), 50 plantation workers to Koperasi Serbausaha Makmur Berhad (memo 49.00.0000.048.11.060.24.722)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/d0d2a2f68682426582aa60d1f937adc4.pdf). Accessed 6 Nov 2026. Possibly outdated.
-96. <a id="o96"></a>BMET, 21 Sep 2025. [Approval to process emigration of 160 Malaysia-bound male workers, Al Islam Overseas (RL-0106)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/7a454bdff1204a4dbf9ea89edf3aada5.pdf). Accessed 6 Nov 2026. Possibly outdated.
-97. <a id="o97"></a>BMET, 7 Nov 2026. [Miscellaneous information: search 'Malaysia' (7 Nov 2026)](https://bmet.gov.bd/pages/miscellaneous-infos?search=Malaysia&page_size=50). Accessed 7 Nov 2026.
-98. <a id="o98"></a>Ministry of Expatriates' Welfare and Overseas Employment, 15 Oct 2023. [Recruitment permission, Greenland Overseas (RL-040), 80 workers to 4 Malaysian companies](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/1ef7f3823cf3468ca359f9c684ccca5f.pdf). Accessed 6 Nov 2026. Possibly outdated.
-99. <a id="o99"></a>BMET, 31 Jan 2021. [Contact (BMET/DEMO/TTC officials)](https://bmet.gov.bd/pages/static-pages/6922dee8933eb65569e1e4cf). Accessed 6 Nov 2026. Possibly outdated.
-100. <a id="o100"></a>Immigration Department of Malaysia. [Piagam Pelanggan (client charter)](https://www.imi.gov.my/index.php/profil-jabatan/piagam-pelanggan/). Accessed 6 Nov 2026. Undated: possibly outdated.
-101. <a id="o101"></a>Department of Labour Peninsular Malaysia (JTKSM), Oct 2017. [Problems at work: handling labour cases (Masalah di tempat kerja)](https://jtksm.mohr.gov.my/sites/default/files/2022-12/masalah_di_tempat_kerja.pdf). Accessed 6 Nov 2026. Possibly outdated.
-102. <a id="o102"></a>MyGov (Government of Bangladesh) / Probashi Kallyan Bank, 29 Nov 2019. [Migration loan online application](https://www.mygov.bd/services/info?id=BDGS-1726556874). Accessed 6 Nov 2026. Possibly outdated.
-103. <a id="o103"></a>Probashi Kallyan Bank, 29 Sep 2026. [Citizen Charter (head office), published 29 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pkb/2026/8/1bb6bf6a-6525-4239-8bef-8c54e36d06bf.pdf). Accessed 6 Nov 2026.
-104. <a id="o104"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 6 Nov 2026.
-105. <a id="o105"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 May 2025. [Office address](https://probashi.gov.bd/pages/static-pages/694032ef35ce18e1c05646cf). Accessed 7 Nov 2026. Possibly outdated.
-106. <a id="o106"></a>National Legal Aid Services Organization. [NLASO home page](https://nlaso.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
-107. <a id="o107"></a>National Legal Aid Services Organization, 30 Mar 2026. [National helpline 16699](https://nlaso.gov.bd/pages/static-pages/69ca4e8234fc363bf320ca55). Accessed 7 Nov 2026.
-108. <a id="o108"></a>Bangladesh Police. [Online GD (gd.police.gov.bd)](https://gd.police.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
-109. <a id="o109"></a>Government of Malaysia, MyGOV portal (malaysia.gov.my). [Aplikasi Working for Workers (WFW)](https://www.malaysia.gov.my/my/topics/aplikasi-working-for-workers-wfw). Accessed 6 Nov 2026. Undated: possibly outdated.
-110. <a id="o110"></a>Ministry of Human Resources (KESUMA). [Working For Workers (WFW) portal](https://www.workforworkers.com.my/sapn-portal/index). Accessed 6 Nov 2026. Undated: possibly outdated.
-111. <a id="o111"></a>Bangladesh High Commission, Kuala Lumpur, 13 Oct 2026. [List of the Officers](https://kualalumpur.mofa.gov.bd/pages/static-pages/695266af35ce18e1c05aac77). Accessed 6 Nov 2026.
-112. <a id="o112"></a>High Commission of Malaysia, Dhaka, 11 Oct 2026. [Home / contact](https://www.kln.gov.my/web/bgd_dhaka/home). Accessed 6 Nov 2026.
-113. <a id="o113"></a>Department of Immigration and Passports, Bangladesh, 3 Aug 2026. [ই-পাসপোর্ট ফরম পূরণের নির্দেশাবলী (Instructions for filling in the e-passport form)](https://www.epassport.gov.bd/instructions/instructions). Accessed 6 Nov 2026.
-114. <a id="o114"></a>Department of Immigration and Passports, Bangladesh (e-Passport portal). [Step 1: Check availability of e-Passport in your region](https://www.epassport.gov.bd/onboarding). Accessed 7 Nov 2026. Undated: possibly outdated.
-115. <a id="o115"></a>Department of Immigration and Passports, Bangladesh (e-Passport portal), 7 May 2025. [Documents need to be carried while enrolment at Passport offices](https://www.epassport.gov.bd/landing/notices/34). Accessed 7 Nov 2026. Possibly outdated.
-116. <a id="o116"></a>Ministry of Home Affairs, Security Services Division, 18 Feb 2025. [পাসপোর্ট প্রদানের ক্ষেত্রে পুলিশ ভেরিফিকেশনের প্রয়োজনীয়তা শিথিলকরণ (circular)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dip/2024/12/dde7e9c842ec4e4e9815fcf377688b71.pdf). Accessed 7 Nov 2026. Possibly outdated.
-117. <a id="o117"></a>Regional Passport Office, Natore (Department of Immigration and Passports), 1 Apr 2023. [পাসপোর্ট হেল্প লাইন](https://passport.natore.gov.bd/pages/news/697f6729c4774958d7c488ab). Accessed 7 Nov 2026. Possibly outdated.
-118. <a id="o118"></a>Regional Passport Office, Secretariat, Dhaka (Department of Immigration and Passports). [অভিযোগ নিস্পত্তিকারী কর্মকর্তা (grievance redress officer)](https://dipsecretariat.dhaka.gov.bd/pages/grievance-redressal-officers/69955e8ad627ac7e593512a1). Accessed 7 Nov 2026. Undated: possibly outdated.
-119. <a id="o119"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Membership registration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 6 Nov 2026.
-120. <a id="o120"></a>Immigration Department of Malaysia. [MyIMMs eServices: Semakan Maklumat ePass](https://imigresen-online.imi.gov.my/eservices/checkEpassValid?semakan). Accessed 6 Nov 2026. Undated: possibly outdated.
-121. <a id="o121"></a>BMET (OEP training portal). [Download Enrollment Card - BMET LMS](https://training.oep.gov.bd/pdo-enrollment-card). Accessed 7 Nov 2026. Undated: possibly outdated.
-122. <a id="o122"></a>BMET (OEP training portal). [Download Certificate - BMET LMS](https://training.oep.gov.bd/pdo-certificate). Accessed 7 Nov 2026. Undated: possibly outdated.
-123. <a id="o123"></a>Bureau of Manpower, Employment and Training (BMET). [প্রাক বহির্গমণ প্রশিক্ষণ (Pre-departure training)](https://bmet.gov.bd/pages/static-pages/6922e04f933eb65569e26705). Accessed 7 Nov 2026. Undated: possibly outdated.
-124. <a id="o124"></a>Wage Earners' Welfare Board, 10 Sep 2024. [Annual Report 2023-2024 (Bangla), published 10 Sep 2024](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 6 Nov 2026. Possibly outdated.
-125. <a id="o125"></a>Bangladesh High Commission, Kuala Lumpur. [Contact Us](https://www.bdhckl.gov.bd/contact/). Accessed 6 Nov 2026. Undated: possibly outdated.
-126. <a id="o126"></a>Immigration Department of Malaysia (MDAC). [MDAC for Foreign Visitors: Who is eligible (infographic)](https://imigresen-online.imi.gov.my/mdac/img/infographic_2.png). Accessed 6 Nov 2026. Undated: possibly outdated.
-127. <a id="o127"></a>Immigration Department of Malaysia, Sep 2024. [Makluman Portal Palsu MDAC (image 2)](https://www.imi.gov.my/wp-content/uploads/2024/09/Tab-Payment-fake-1024x537.jpg). Accessed 6 Nov 2026. Possibly outdated.
-128. <a id="o128"></a>Immigration Department of Malaysia (MDAC). [MDAC for Foreign Visitors: How to register (infographic)](https://imigresen-online.imi.gov.my/mdac/img/infographic_1.png). Accessed 6 Nov 2026. Undated: possibly outdated.
-129. <a id="o129"></a>Immigration Department of Malaysia (MDAC). [MDAC Registration form](https://imigresen-online.imi.gov.my/mdac/main?registerMain). Accessed 6 Nov 2026. Undated: possibly outdated.
-130. <a id="o130"></a>Bangladesh High Commission, Kuala Lumpur, Labour Wing, 21 Jan 2025. [শ্রম কল্যাণ উইং এর সেবা সংক্রান্ত বিভিন্ন প্রশ্নের উত্তর (FAQ on Labour Welfare Wing services)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kualalumpur-mofa/2024/12/ec56de3c1bb847a191296074fb1b9418.pdf). Accessed 6 Nov 2026. Possibly outdated.
-131. <a id="o131"></a>Bangladesh High Commission, Kuala Lumpur, 7 Aug 2024. [Labor and Welfare](https://www.bdhckl.gov.bd/labor-and-welfare/). Accessed 6 Nov 2026. Possibly outdated.
-132. <a id="o132"></a>FOMEMA Sdn. Bhd. (Malaysia's appointed foreign-worker medical examination company), 5 Aug 2026. [FAQ: Payments and Refunds](https://www.fomema2u.com.my/employer-agency/frequent-asked-questions-and-forms/payments-and-refunds/). Accessed 7 Nov 2026.
-133. <a id="o133"></a>FOMEMA Sdn. Bhd. (Malaysia's appointed foreign-worker medical examination company), May 2026. [Medical examination registration fees and list of tests (image)](https://www.fomema2u.com.my/wp-content/uploads/2026/05/fomema-examination-registration-fee-scaled.jpeg). Accessed 7 Nov 2026.
-134. <a id="o134"></a>FOMEMA Sdn. Bhd. (Malaysia's appointed foreign-worker medical examination company), 19 Aug 2026. [Registration Procedure (employers)](https://www.fomema2u.com.my/employer-agency/online-platform/registration-procedure/). Accessed 7 Nov 2026.
-135. <a id="o135"></a>Immigration Department of Malaysia (MyIMMs eServices). [FOMEMA Application Status](https://eservices.imi.gov.my/myimms/FomemaStatus?lang=en#firecrawl). Accessed 7 Nov 2026. Undated: possibly outdated.
-136. <a id="o136"></a>FOMEMA Sdn. Bhd.. [Guidelines for Employers in Malaysia](https://www.fomema2u.com.my/employer-agency/guidelines/). Accessed 7 Nov 2026. Undated: possibly outdated.
-137. <a id="o137"></a>FOMEMA Sdn. Bhd. (Malaysia's appointed foreign-worker medical examination company), 15 Sep 2026. [Appeal Procedure](https://www.fomema2u.com.my/employer-agency/appeal-procedure/). Accessed 7 Nov 2026.
-138. <a id="o138"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Enforcement (offences and penalties)](https://www.imi.gov.my/index.php/en/enforcement/). Accessed 7 Nov 2026. Undated: possibly outdated.
-139. <a id="o139"></a>Maybank (Malayan Banking Berhad). [Savings Account-i: how to apply and required documents](https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/accounts/savings/savings_account_i.page). Accessed 6 Nov 2026. Undated: possibly outdated.
-140. <a id="o140"></a>Malaysian Communications and Multimedia Commission (MCMC), 26 Feb 2026. [FAQs: Commission Determination on the Mandatory Standards for the Registration of End-Users of Prepaid Public Cellular Services, Determination No. 1 of 2026](https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/FAQ_English_3.pdf). Accessed 6 Nov 2026.
-141. <a id="o141"></a>Social Security Organisation (PERKESO / SOCSO), 9 Jan 2019. [FAQ on the transfer of the Foreign Workers Compensation Scheme to PERKESO](https://www.perkeso.gov.my/images/imej/imej2_sip/FAQ_Foreign_Worker_Protection.pdf). Accessed 6 Nov 2026. Possibly outdated.
-142. <a id="o142"></a>Social Security Organisation (PERKESO / SOCSO), 12 Jan 2022. [Social security protection for foreign workers (brochure)](https://www.perkeso.gov.my/images/pekerja_asing/en/20122_-_brosur_Pekerja_Asing_EN.pdf). Accessed 6 Nov 2026. Possibly outdated.
-143. <a id="o143"></a>Ministry of Health Malaysia (SPIKPA portal). [SPIKPA Soalan Lazim (FAQ)](https://spikpa.moh.gov.my/Home/FAQs.aspx). Accessed 7 Nov 2026. Undated: possibly outdated.
-144. <a id="o144"></a>Ministry of Health Malaysia, Hospital Kuala Kubu Bharu. [Protection Scheme (foreign workers health insurance)](https://jknselangor.moh.gov.my/hkkb/en/foreigner/protection-scheme). Accessed 7 Nov 2026. Undated: possibly outdated.
-145. <a id="o145"></a>Employees Provident Fund (KWSP/EPF). [Leaving Country Withdrawal](https://www.kwsp.gov.my/en/member/account-centre/leaving-country). Accessed 7 Nov 2026. Undated: possibly outdated.
-146. <a id="o146"></a>Ministry of Finance Malaysia, 9 Oct 2026. [Speech: The Fifth MADANI Budget 2027 (English translation)](https://www.mof.gov.my/portal/images/2026/10/09/Budget-2027-Speech.pdf). Accessed 6 Nov 2026.
-147. <a id="o147"></a>Government of Malaysia, MyGOV portal (malaysia.gov.my). [Undang-undang Buruh: Akta Kerja 1955 (Pindaan) 2022](https://www.malaysia.gov.my/my/categories/kerjaya/hak-dan-manfaat-pekerja/undang-undang-buruh). Accessed 6 Nov 2026. Undated: possibly outdated.
-148. <a id="o148"></a>Attorney General's Chambers of Malaysia (Laws of Malaysia Online), 2022. [Employment (Amendment) Act 2022 (Act A1651)](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1731234_BI/A1651%20BI.pdf). Accessed 6 Nov 2026. Possibly outdated.
-149. <a id="o149"></a>Department of Labour Peninsular Malaysia (JTKSM), 7 Nov 2024. [FAQ on the Employment Act 1955 (Amendment) 2022, for public use (PDF; copy obtained from Studocu)](https://jtksm.mohr.gov.my/ms/soalan-lazim/akta-kerja-1955-pindaan-2022). Accessed 6 Nov 2026. Possibly outdated.
-150. <a id="o150"></a>Attorney General's Chambers, Laws of Malaysia, 1 Feb 2021. [Employees' Minimum Standards of Housing, Accommodations and Amenities Act 1990 (Act 446)](https://lom.agc.gov.my/). Accessed 6 Nov 2026. Possibly outdated.
-151. <a id="o151"></a>SUHAKAM (Human Rights Commission of Malaysia), 5 Feb 2026. [SUHAKAM Complaint System (ISPAAA) infographic](https://suhakam.org.my/wp-content/uploads/simple-file-list/6-Infografik-Sistem-Aduan-BM-1_compressed.pdf). Accessed 7 Nov 2026.
-152. <a id="o152"></a>National Pension Authority, Bangladesh. [Universal Pension Scheme benefits (Probash scheme)](https://www.upension.gov.bd/Public/Benefits). Accessed 7 Nov 2026. Undated: possibly outdated.
-153. <a id="o153"></a>National Pension Authority, Bangladesh. [Universal Pension Scheme packages](https://www.upension.gov.bd/Public/Packages). Accessed 7 Nov 2026. Undated: possibly outdated.
-154. <a id="o154"></a>Bangladesh High Commission, Kuala Lumpur, 20 Feb 2026. [Information about applying for e-passport](https://kualalumpur.mofa.gov.bd/pages/static-pages/6952667a35ce18e1c05a96a3). Accessed 6 Nov 2026.
-155. <a id="o155"></a>FWCMS (Bestinet Sdn Bhd), 7 Feb 2025. [ePLKS and insurance purchase through FWCMS from 1 February 2025](https://fwcms.com.my/2025/02/07/pengumuman-penting-permohonan-eplks-pembelian-insurans-melalui-fwcms-berkuat-kuasa-1-februari-2025/). Accessed 6 Nov 2026. Possibly outdated.
-156. <a id="o156"></a>Immigration Department of Malaysia, 1 Sep 2025. [E-Book Garis Panduan Permohonan Permit Masuk (Entry Permit application guideline)](https://drive.usercontent.google.com/download?id=1gAWRFlcz4HoZzOMDFaQHPftgx7rVjoSQ&export=download). Accessed 7 Nov 2026. Possibly outdated.
-157. <a id="o157"></a>National Registration Department of Malaysia (Jabatan Pendaftaran Negara, JPN). [Pendaftaran Kelahiran Biasa (Semenanjung) (normal birth registration, Peninsula)](https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-biasa-semenanjung/). Accessed 6 Nov 2026. Undated: possibly outdated.
-158. <a id="o158"></a>Civil Aviation Authority of Malaysia (CAAM), Aeronautical Information Publication, 19 May 2026. [GEN 1.3 Entry, transit and departure of passengers and crew (customs, currency)](https://aip.caam.gov.my/aip/eAIP/2026-05-19/html/eAIP/WM-GEN-1.3-en-MS.html). Accessed 6 Nov 2026.
-159. <a id="o159"></a>Attorney General's Chambers, Laws of Malaysia, 16 Jun 2023. [Abolition of Mandatory Death Penalty Act 2023 (Act 846)](https://lom.agc.gov.my/). Accessed 6 Nov 2026. Possibly outdated.
-160. <a id="o160"></a>Jabatan Tenaga Kerja Sabah (Sabah Labour Department), 1 Mar 2026. [JTK Sabah home page (archived 1 Mar 2026)](https://www.jtksabah.gov.my/index.php/ms/). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 1 Mar 2026: [https://web.archive.org/web/20260301072550/https://www.jtksabah.gov.my/index.php/ms/](https://web.archive.org/web/20260301072550/https://www.jtksabah.gov.my/index.php/ms/).
-161. <a id="o161"></a>MyGOV (Government of Malaysia portal). [Working for Workers (WFW) Application](https://www.malaysia.gov.my/en/topics/working-for-workers-wfw-application). Accessed 7 Nov 2026. Undated: possibly outdated.
-162. <a id="o162"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Hilang Pasport/Dokumen Perjalanan](https://www.imi.gov.my/index.php/penguatkuasaan/hilang-pasport-dokumen-perjalanan/). Accessed 6 Nov 2026. Undated: possibly outdated.
-163. <a id="o163"></a>Jabatan Tenaga Kerja Sarawak (Sarawak Labour Department). [Tuntutan Kes Buruh (Labour Court claims)](https://www.jtkswk.gov.my/v2/?page_id=960). Accessed 7 Nov 2026. Undated: possibly outdated.
-164. <a id="o164"></a>Jabatan Tenaga Kerja Sarawak (Sarawak Labour Department). [Aduan Perburuhan (labour complaints)](https://www.jtkswk.gov.my/v2/?page_id=958). Accessed 7 Nov 2026. Undated: possibly outdated.
-165. <a id="o165"></a>Royal Malaysia Police (PDRM). [Cara Membuat Repot Polis (how to make a police report)](https://www.rmp.gov.my/cara-membuat-repot-polis). Accessed 7 Nov 2026. Undated: possibly outdated.
-166. <a id="o166"></a>PERKESO (Social Security Organisation, Malaysia), 6 Jun 2026. [Foreign Workers (LINDUNG PEKERJA)](https://www.perkeso.gov.my/en/our-services/protection/foreign-worker.html). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 6 Jun 2026: [https://web.archive.org/web/20260606074239/https://perkeso.gov.my/en/our-services/protection/foreign-worker.html](https://web.archive.org/web/20260606074239/https://perkeso.gov.my/en/our-services/protection/foreign-worker.html).
-167. <a id="o167"></a>Immigration Department of Malaysia. [Semakan Status Perjalanan Imigresen](https://sspi.imi.gov.my/SSPI/). Accessed 7 Nov 2026. Undated: possibly outdated.
-168. <a id="o168"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Safe house management (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e15a933eb65569e2ba69). Accessed 6 Nov 2026.
-169. <a id="o169"></a>Department of Labour Peninsular Malaysia (JTKSM), 28 Feb 2023. [Work process for approval to employ foreign workers under section 60K (PTM and PDG)](https://jtksm.mohr.gov.my/sites/default/files/2023-03/PROSES%20KERJA%20PTM%20DAN%20PDG.pdf). Accessed 6 Nov 2026. Archived copy, Wayback Machine, 3 Aug 2024: [https://web.archive.org/web/20240803162441/https://jtksm.mohr.gov.my/sites/default/files/2023-03/PROSES%20KERJA%20PTM%20DAN%20PDG.pdf](https://web.archive.org/web/20240803162441/https://jtksm.mohr.gov.my/sites/default/files/2023-03/PROSES%20KERJA%20PTM%20DAN%20PDG.pdf). Possibly outdated.
-170. <a id="o170"></a>Department of Labour Peninsular Malaysia (JTKSM), 8 Jun 2023. [FAQ ePPAx System (expatriate)](https://www.eppax.gov.my/eppax/portal/images/manual/FAQ_EXPATRIATE.pdf). Accessed 6 Nov 2026. Possibly outdated.
-171. <a id="o171"></a>Employees Provident Fund (KWSP/EPF), 6 Jul 2026. [Employer Guide: Leaving The Country Withdrawal](https://www.kwsp.gov.my/en/w/announcement/employers-role-in-facilitating-epf-withdrawal-for-non-malaysian-employees). Accessed 7 Nov 2026.
-172. <a id="o172"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Perjalanan Antarabangsa (departure requirements)](https://www.imi.gov.my/index.php/perkhidmatan-utama/perjalanan-antarabangsa/). Accessed 6 Nov 2026. Undated: possibly outdated.
-173. <a id="o173"></a>Education Malaysia Global Services (EMGS). [Step 1 of Student Visa Application](https://visa.educationmalaysia.gov.my/step-1-of-student-visa-application.html/). Accessed 6 Nov 2026. Undated: possibly outdated.
-174. <a id="o174"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Calculate Your Application Fee](https://visa.educationmalaysia.gov.my/student-visa/calculate-application-fees). Accessed 6 Nov 2026. Undated: possibly outdated.
-175. <a id="o175"></a>Ministry of Higher Education Malaysia, Department of Higher Education (JPT). [Senarai Daftar dan Statistik IPT Swasta](https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta). Accessed 7 Nov 2026. Undated: possibly outdated.
-176. <a id="o176"></a>Ministry of Higher Education Malaysia (KPT). [SiSPAA FAQ](https://mohe.spab.gov.my/eApps/system/index.do?showPage=faq). Accessed 7 Nov 2026. Undated: possibly outdated.
-177. <a id="o177"></a>Department of Higher Education (JPT), Ministry of Higher Education Malaysia. [Senarai Daftar IPTS Kelulusan KDN (Google Drive folder)](https://drive.google.com/drive/folders/1N-DgxcBzcTEIESu_A_CFuUG-B2HG1Wbz?usp=sharing). Accessed 7 Nov 2026. Undated: possibly outdated.
-178. <a id="o178"></a>Department of Higher Education (JPT), Ministry of Higher Education Malaysia. [Senarai Daftar IPTS Kelulusan KDN, Tahun 2026 (Google Drive folder)](https://drive.google.com/drive/folders/1T4zcDlJDA0QqoSh2pSGCif6_H88fH3bR). Accessed 7 Nov 2026. Undated: possibly outdated.
-179. <a id="o179"></a>Ministry of Higher Education Malaysia, Department of Higher Education (JPT), 20 Aug 2026. [Senarai Daftar IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif)](https://drive.google.com/uc?export=download&id=1TWLV4OOusvKBxpkaONVtm8QRziH1cpem). Accessed 7 Nov 2026.
-180. <a id="o180"></a>Ministry of Higher Education Malaysia, Department of Higher Education (JPT), 20 Aug 2026. [Senarai Daftar IPTS kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (tidak aktif)](https://drive.google.com/uc?export=download&id=1AqhXA38ZsZOJDE8UlsjUQFam0qMK-ox5). Accessed 7 Nov 2026.
-181. <a id="o181"></a>Malaysian Qualifications Agency (MQA). [Malaysian Qualifications Register (MQR): Search for Qualifications](https://www2.mqa.gov.my/mqr/english/ecarianakr.cfm). Accessed 6 Nov 2026. Undated: possibly outdated.
-182. <a id="o182"></a>Ministry of Education Malaysia (KPM), Private Education Division. [Bahagian Pendidikan Swasta](https://www.moe.gov.my/bp-swasta). Accessed 7 Nov 2026. Undated: possibly outdated.
-183. <a id="o183"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Required Documents (student visa)](https://visa.educationmalaysia.gov.my/guidelines/required-documents). Accessed 6 Nov 2026. Undated: possibly outdated.
-184. <a id="o184"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Refund Policy](https://visa.educationmalaysia.gov.my/legal/refund-policy). Accessed 6 Nov 2026. Undated: possibly outdated.
-185. <a id="o185"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Check Application Status (Track My Application)](https://visa.educationmalaysia.gov.my/student-visa/track-my-application). Accessed 6 Nov 2026. Undated: possibly outdated.
-186. <a id="o186"></a>Education Malaysia Global Services (EMGS), 19 Dec 2019. [How to apply for Student Visa through EMGS website](https://visa.educationmalaysia.gov.my/media/docs/Student_Visa_Application_User_Guide.pdf?v=1.0/). Accessed 7 Nov 2026. Possibly outdated.
-187. <a id="o187"></a>Immigration Department of Malaysia. [Kadar Bayaran Visa](https://www.imi.gov.my/index.php/perkhidmatan-utama/visa/kadar-bayaran-visa/). Accessed 6 Nov 2026. Undated: possibly outdated.
-188. <a id="o188"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education, 17 May 2023. [Personal Bond Requirements v1.2](https://visa.educationmalaysia.gov.my/media/cms_upload/Personal-Bond-Requirementsv1.2.pdf). Accessed 6 Nov 2026. Possibly outdated.
-189. <a id="o189"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [SEV Required Countries](https://visa.educationmalaysia.gov.my/guidelines/sev-required-countries). Accessed 6 Nov 2026. Undated: possibly outdated.
-190. <a id="o190"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Semakan Online (online status checks)](https://www.imi.gov.my/index.php/semakan-online/). Accessed 6 Nov 2026. Undated: possibly outdated.
-191. <a id="o191"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Contact Us](https://educationmalaysia.gov.my/get-in-touch/contact-us). Accessed 6 Nov 2026. Undated: possibly outdated.
-192. <a id="o192"></a>Immigration Department of Malaysia (MyVISA). [Verify Your eVISA](https://malaysiavisa.imi.gov.my/evisa/check-evisa). Accessed 6 Nov 2026. Undated: possibly outdated.
-193. <a id="o193"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [International Student Arrival Centre (ISAC)](https://educationmalaysia.gov.my/plan-your-studies/start-to-prepare/international-student-arrival-centre-(isac)). Accessed 6 Nov 2026. Undated: possibly outdated.
-194. <a id="o194"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Medical Screening](https://visa.educationmalaysia.gov.my/guidelines/medical-screening). Accessed 6 Nov 2026. Undated: possibly outdated.
-195. <a id="o195"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Registered Malaysian Clinic](https://visa.educationmalaysia.gov.my/guidelines/registered-malaysian-clinic). Accessed 6 Nov 2026. Undated: possibly outdated.
-196. <a id="o196"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Pas Lawatan Sosial Jangka Panjang (Long-Term Social Visit Pass)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-lawatan/pas-lawatan-sosial/pas-lawatan-sosial-jangka-panjang/). Accessed 6 Nov 2026. Undated: possibly outdated.
-197. <a id="o197"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education, 23 Jun 2026. [Schedule of Fees for Student, Dependant and Graduate Pass Application (Lampiran B)](https://visa.educationmalaysia.gov.my/media/cms_upload/Schedule_fees_-_v1.8_2_.pdf). Accessed 6 Nov 2026.
-198. <a id="o198"></a>Bangladesh Police Headquarters. [Criminal Investigation Department (CID): contacts](https://police.portal.gov.bd/pages/static-pages/criminal-investigation-department-cid-pwa1iq-6a11308e53b3a668fb74e4a1). Accessed 7 Nov 2026. Undated: possibly outdated.
-199. <a id="o199"></a>Ministry of Expatriates' Welfare and Overseas Employment, 22 Sep 2026. [প্রবাসী বাংলাদেশিদের জন্য বিশেষ বিজ্ঞপ্তি (special notice for expatriate Bangladeshis: complaint cell), 22 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/994572d2-66cf-45d2-abb8-4f85179e0e18.pdf). Accessed 6 Nov 2026.
-200. <a id="o200"></a>Malaysia Civil Defence Force (APM). [999 Emergency Services](https://www.civildefence.gov.my/999-emergency-services/?lang=en). Accessed 7 Nov 2026. Undated: possibly outdated.
-201. <a id="o201"></a>Ministry of Higher Education Malaysia (KPT), 14 Jul 2025. [Sistem Pengurusan Aduan Awam (SiSPAA)](https://www.mohe.gov.my/hubungi/sispaa). Accessed 7 Nov 2026. Possibly outdated.
-202. <a id="o202"></a>Ministry of Higher Education Malaysia (KPT). [SiSPAA public complaints system, home page](https://mohe.spab.gov.my/eApps/system/index.do). Accessed 7 Nov 2026. Undated: possibly outdated.
-203. <a id="o203"></a>Ministry of Higher Education Malaysia (KPT). [SiSPAA new complaint page (without login)](https://mohe.spab.gov.my/eApps/sdmscasepool/SdmsCasePool/add.do). Accessed 7 Nov 2026. Undated: possibly outdated.
-204. <a id="o204"></a>Immigration Department of Malaysia (MyVISA), 6 Oct 2026. [MyVISA Terms & Conditions](https://malaysiavisa.imi.gov.my/terms-and-conditions). Accessed 6 Nov 2026.
-205. <a id="o205"></a>High Commission of Malaysia, New Delhi, 23 Jul 2026. [NOTICE: Temporary Unavailability of MyVISA Website](https://www.kln.gov.my/web/ind_new-delhi/post/notice-temporary-unavailability-of-myvisa-website). Accessed 6 Nov 2026.
-206. <a id="o206"></a>High Commission of Malaysia, New Delhi, 23 Jul 2026. [NOTICE: Resumption of MyVISA Website Services](https://www.kln.gov.my/web/ind_new-delhi/post/notice-resumption-of-myvisa-website-services). Accessed 6 Nov 2026.
-207. <a id="o207"></a>Immigration Department of Malaysia (MyVISA). [MyVISA eVISA portal notice for applications from Bangladesh (portal code text)](https://malaysiavisa.imi.gov.my/evisa/chunk-B4MCEPY6.js). Accessed 6 Nov 2026. Undated: possibly outdated.
-208. <a id="o208"></a>Immigration Department of Malaysia (MDAC). [MDAC Check Registration Info](https://imigresen-online.imi.gov.my/mdac/register?viewRegistration). Accessed 6 Nov 2026. Undated: possibly outdated.
-209. <a id="o209"></a>Immigration Department of Malaysia. [Imigran-Imigran Larangan](https://www.imi.gov.my/index.php/perkhidmatan-utama/syarat-kemasukan-ke-malaysia/imigran-imigran-larangan/). Accessed 6 Nov 2026. Undated: possibly outdated.
-210. <a id="o210"></a>Immigration Department of Malaysia. [Short Term Social Visit Pass](https://www.imi.gov.my/index.php/en/main-services/pass/visitor-pass/social-visit-pass/short-term-social-visit-pass/). Accessed 6 Nov 2026. Undated: possibly outdated.
-211. <a id="o211"></a>Immigration Department of Malaysia. [Visa Dengan Rujukan (VDR)](https://www.imi.gov.my/index.php/visa-dengan-rujukan-vdr/). Accessed 6 Nov 2026. Undated: possibly outdated.
-212. <a id="o212"></a>Immigration Department of Malaysia, 1 Aug 2023. [Senarai semakan permohonan Pas Lawatan Sosial - Visa Dengan Rujukan (VDR), with Form Imm.12, sponsor's declaration, security bond and sponsor information form](https://www.imi.gov.my/wp-content/uploads/2023/08/SENARAI-SEMAK-Borang-VDR.pdf). Accessed 7 Nov 2026. Possibly outdated.
-213. <a id="o213"></a>Immigration Department of Malaysia. [Borang Imm.12: Visit Pass Application Form](http://www.imi.gov.my/wp-content/uploads/2022/01/IMM12.pdf). Accessed 7 Nov 2026. Undated: possibly outdated.
-214. <a id="o214"></a>Ministry of Foreign Affairs Malaysia (Wisma Putra), 7 Jun 2023. [Attestation of Documents](https://www.kln.gov.my/web/guest/attestation-of-documents). Accessed 7 Nov 2026. Possibly outdated.
-215. <a id="o215"></a>Immigration Department of Malaysia. [Personal Bond (Regulation 18)](https://www.imi.gov.my/wp-content/uploads/2023/02/PERSONAL-BOND.pdf). Accessed 7 Nov 2026. Undated: possibly outdated.
-216. <a id="o216"></a>Immigration Department of Malaysia. [Alamat dan lokasi (addresses of headquarters and state offices)](https://www.imi.gov.my/index.php/hubungi-kami-2/hubungi-kami/). Accessed 7 Nov 2026. Undated: possibly outdated.
-217. <a id="o217"></a>Immigration Department of Malaysia. [Kadar Bayaran Security Bond](https://www.imi.gov.my/index.php/perkhidmatan-utama/visa/kadar-bayaran-security-bond/). Accessed 6 Nov 2026. Undated: possibly outdated.
-218. <a id="o218"></a>Immigration Department of Malaysia (MyVISA), 6 Oct 2026. [MyVISA FAQ: Visa With Reference, countries exempted from eVISA](https://malaysiavisa.imi.gov.my/faq#vdr-exempt-list). Accessed 7 Nov 2026.
-219. <a id="o219"></a>Government of Malaysia, MyGOV portal (malaysia.gov.my). [Keselamatan Siber](https://www.malaysia.gov.my/my/categories/keselamatan--komuniti/keselamatan-siber). Accessed 7 Nov 2026. Undated: possibly outdated.
-220. <a id="o220"></a>Malaysian Anti-Corruption Commission (MACC/SPRM). [Report Corruption](https://www.sprm.gov.my/index.php?page_id=100&language=en). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 24 Jun 2024: [https://web.archive.org/web/20240624004114/https://www.sprm.gov.my/index.php?page_id=100&language=en](https://web.archive.org/web/20240624004114/https://www.sprm.gov.my/index.php?page_id=100&language=en). Undated: possibly outdated.
-221. <a id="o221"></a>Immigration Department of Malaysia, 15 Sep 2026. [Soalan Lazim Pas Lawatan Ikhtisas-Pakar](https://esd.imi.gov.my/portal/faq/LAMPIRAN-A-F.A.Q-PLIK-PAKAR.pdf). Accessed 6 Nov 2026.
-222. <a id="o222"></a>Immigration Department of Malaysia, 28 Oct 2022. [Soalan lazim PLS@XPATS (Lampiran B)](https://www.imi.gov.my/wp-content/uploads/2022/10/LAMPIRAN-B-F.A.Q-PLSXPATS.pdf). Accessed 7 Nov 2026. Possibly outdated.
-223. <a id="o223"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [Professional Visit Pass](https://esd.imi.gov.my/portal/expatriates/myxpats/key-services/professional-visit-pass/). Accessed 6 Nov 2026. Undated: possibly outdated.
-224. <a id="o224"></a>Malaysia Healthcare Travel Council (press release, carried by Utusan Malaysia), 19 Aug 2026. [Malaysia and Bangladesh translate leaders' commitment into healthcare cooperation](https://www.utusan.com.my/?p=1413933). Accessed 7 Nov 2026.
-225. <a id="o225"></a>Malaysia Healthcare Travel Council. [Get ready for treatment (pre-treatment guide)](https://malaysiahealthcare.org/pre-treatment). Accessed 6 Nov 2026. Undated: possibly outdated.
-226. <a id="o226"></a>Malaysia Healthcare Travel Council (MHTC). [Special Lane Information / Medical Visa](https://malaysiahealthcare.org/special-lane). Accessed 6 Nov 2026. Undated: possibly outdated.
-227. <a id="o227"></a>Malaysia Healthcare Travel Council. [Concierge Services](https://malaysiahealthcare.org/concierge-service). Accessed 7 Nov 2026. Undated: possibly outdated.
-228. <a id="o228"></a>Immigration Department of Malaysia, 1 Nov 2023. [Senarai semak permohonan Pas Lawatan (Sosial) kes rawatan](https://www.imi.gov.my/wp-content/uploads/2023/11/SENARAI-SEMAK-KES-RAWATAN-10-1.pdf). Accessed 7 Nov 2026. Possibly outdated.
-229. <a id="o229"></a>Immigration Department of Malaysia. [Borang Im.38: Permohonan untuk Visa](http://www.imi.gov.my/wp-content/uploads/2022/01/IM38.pdf). Accessed 7 Nov 2026. Undated: possibly outdated.
-230. <a id="o230"></a>Ministry of Health Malaysia, Medical Practice Division. [FAQ CKAPS (Private Medical Practice Control Section)](https://hq.moh.gov.my/medicalprac/faq-ckaps/). Accessed 7 Nov 2026. Undated: possibly outdated.
-231. <a id="o231"></a>Ministry of Health Malaysia, Medical Practice Division. [Hubungi Kami](https://hq.moh.gov.my/medicalprac/elementor-1583/). Accessed 7 Nov 2026. Undated: possibly outdated.
-232. <a id="o232"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 1 Jul 2025. [JTKSM approval letter application and MYFutureJobs advertisement acknowledgement via Xpats Gateway](https://esd.imi.gov.my/portal/latest-news/announcement/announcement-252-eppax-mfj/). Accessed 6 Nov 2026. Possibly outdated.
-233. <a id="o233"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 2 Jul 2025. [FAQs on Xpats Gateway V3](https://esd.imi.gov.my/portal/pdf/FAQs_XPATS_GATEWAY_V3.pdf). Accessed 6 Nov 2026. Possibly outdated.
-234. <a id="o234"></a>Expatriate Services Division (ESD), Immigration Department of Malaysia, 14 Apr 2025. [ESD Online Guidebook V6 2025](https://esd.imi.gov.my/portal/pdf/ESD_Online_Guidebook_V6_2025_(14042025).pdf). Accessed 6 Nov 2026. Possibly outdated.
-235. <a id="o235"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 10 Jul 2025. [Endorsement payment table v13](https://esd.imi.gov.my/portal/pdf/payment-table-v13.pdf). Accessed 6 Nov 2026. Possibly outdated.
-236. <a id="o236"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD), 30 Aug 2024. [Personal Bond and Security Bond Rates (v5)](https://esd.imi.gov.my/portal/pdf/personal-security-bond-rates-v5-(300824).pdf). Accessed 6 Nov 2026. Possibly outdated.
-237. <a id="o237"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Tk 3 lakh financial grant (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 6 Nov 2026.
-238. <a id="o238"></a>Immigration Department of Malaysia. [Pas Lawatan Ikhtisas - Pakar (PLIK-Pakar)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-lawatan-ikhtisas-pakar/). Accessed 6 Nov 2026. Undated: possibly outdated.
-239. <a id="o239"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [FAQs - MYXpats Centre](https://esd.imi.gov.my/portal/faq/myxpats/). Accessed 6 Nov 2026. Undated: possibly outdated.
-240. <a id="o240"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [Contact us](https://esd.imi.gov.my/portal/about-us/contact-us). Accessed 6 Nov 2026. Undated: possibly outdated.
-241. <a id="o241"></a>Immigration Department of Malaysia. [Pas Lawatan Ikhtisas](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-lawatan-ikhtisas/). Accessed 6 Nov 2026. Undated: possibly outdated.
-242. <a id="o242"></a>Immigration Department of Malaysia. [Types of Visas](https://www.imi.gov.my/index.php/en/main-services/visa/types-of-visas/). Accessed 6 Nov 2026. Undated: possibly outdated.
-243. <a id="o243"></a>High Commission of Malaysia, New Delhi, 7 Jul 2026. [Transit Visa](https://www.kln.gov.my/web/ind_new-delhi/post/transit-visa). Accessed 6 Nov 2026.
-244. <a id="o244"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Syarat-syarat Kemasukan Bagi Penumpang Anak Kapal (Pelaut) (Entry requirements for ship crew)](https://www.imi.gov.my/index.php/perkhidmatan-utama/syarat-kemasukan-ke-malaysia/syarat-syarat-kemasukan-bagi-penumpang-anak-kapal-pelaut/). Accessed 6 Nov 2026. Undated: possibly outdated.
-245. <a id="o245"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [Employment Pass (EP)](https://esd.imi.gov.my/portal/expatriates/myxpats/key-services/employment-pass/). Accessed 6 Nov 2026. Undated: possibly outdated.
-246. <a id="o246"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [MYXpats key services](https://esd.imi.gov.my/portal/expatriates/myxpats/key-services/). Accessed 6 Nov 2026. Undated: possibly outdated.
-247. <a id="o247"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Pas Penggajian (Employment Pass)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-penggajian-2/). Accessed 6 Nov 2026. Undated: possibly outdated.
-248. <a id="o248"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD). [FAQ: Xpats Gateway](https://esd.imi.gov.my/portal/faq/xpats-gateway/). Accessed 6 Nov 2026. Undated: possibly outdated.
-249. <a id="o249"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 12 Feb 2026. [FAQ Revised Expatriate Salary Policy effective 1 June 2026](https://esd.imi.gov.my/portal/pdf/Revised_Expatriate_Salary_Policy_FAQ.pdf). Accessed 6 Nov 2026.
-250. <a id="o250"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 8 Jul 2025. [Visa charges (Appendix C)](https://esd.imi.gov.my/portal/pdf/visacharges-rates-v2.pdf). Accessed 6 Nov 2026. Possibly outdated.
-251. <a id="o251"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 10 Sep 2024. [FAQ Revision Fee](https://esd.imi.gov.my/portal/faq/FAQ_REVISION_FEE.pdf). Accessed 6 Nov 2026. Possibly outdated.
-252. <a id="o252"></a>Expatriate Services Division (ESD), Immigration Department of Malaysia. [Dependant Pass](https://esd.imi.gov.my/portal/expatriates/myxpats/key-services/employment-pass/dependant-pass/). Accessed 6 Nov 2026. Undated: possibly outdated.
-253. <a id="o253"></a>Ministry of Foreign Affairs, Bangladesh, 24 Aug 2022. [Citizen's Charter (consular attestation services), linked from the Bangladesh High Commission Kuala Lumpur site](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kualalumpur-mofa/2024/12/bb985e372a7a4990894679c5643b2f20.pdf). Accessed 7 Nov 2026. Possibly outdated.
-254. <a id="o254"></a>Bangladesh High Commission, Kuala Lumpur, 1 Dec 2024. [Revised Consular Fees Chart (attestation)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kualalumpur-mofa/2024/12/523c275a2f034af68c7af2c8e335c193.pdf). Accessed 7 Nov 2026. Possibly outdated.
-255. <a id="o255"></a>Bangladesh High Commission, Kuala Lumpur, 20 Jan 2026. [Consular Fee Chart](https://kualalumpur.mofa.gov.bd/pages/static-pages/695266a235ce18e1c05aa7d5). Accessed 6 Nov 2026.
-256. <a id="o256"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [MYXpats Centre overview](https://esd.imi.gov.my/portal/expatriates/myxpats/). Accessed 6 Nov 2026. Undated: possibly outdated.
-257. <a id="o257"></a>Expatriate Services Division, Immigration Department of Malaysia, 22 Oct 2026. [ESD Online enhancement: Permission to Study and Permission to Work at a Second Location](https://esd.imi.gov.my/portal/latest-news/announcement/pts-enhancement-2026/). Accessed 7 Nov 2026.
-258. <a id="o258"></a>Ministry of Finance Malaysia, 9 Oct 2026. [Ucapan Belanjawan 2027 (Budget 2027 speech, Malay)](https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/ub27.pdf). Accessed 7 Nov 2026.
-259. <a id="o259"></a>Immigration Department of Malaysia, Feb 2022. [Permohonan Pengesahan Pas bagi Tujuan Perkahwinan Warganegara Asing (form to confirm a foreigner's pass before marriage)](https://www.imi.gov.my/wp-content/uploads/2022/02/Borang-Pengesahan-Pas-Bagi-Tujuan-Perkahwinan-Dengan-Warganegara-Asing.pdf). Accessed 7 Nov 2026. Possibly outdated.
-260. <a id="o260"></a>Immigration Department of Malaysia. [Terms and conditions of permission to work for spouses of citizens (Syarat dan Peraturan Kebenaran Bekerja Pasangan Warganegara)](https://www.imi.gov.my/index.php/syarat-dan-peraturan-kebenaran-bekerja-pasangan-warganegara/). Accessed 6 Nov 2026. Undated: possibly outdated.
-261. <a id="o261"></a>Immigration Department of Malaysia. [Permohonan Lanjutan Bagi Suami/Isteri Kepada Warganegara](https://www.imi.gov.my/index.php/permohonan-lanjutan-bagi-suami-isteri-kepada-warganegara/). Accessed 6 Nov 2026. Undated: possibly outdated.
-262. <a id="o262"></a>Immigration Department of Malaysia. [Permohonan Baru Isteri atau Suami kepada Warganegara](https://www.imi.gov.my/index.php/permohonan-baru-isteri-atau-suami-kepada-warganegara/). Accessed 6 Nov 2026. Undated: possibly outdated.
-263. <a id="o263"></a>Immigration Department of Malaysia. [SISPAA public complaints system, Immigration Department](https://imi.spab.gov.my/eApps/system/index.do). Accessed 7 Nov 2026. Undated: possibly outdated.
-264. <a id="o264"></a>Immigration Department of Malaysia. [Aduan salah laku warga Imigresen (complaints about Immigration officers' misconduct)](https://www.imi.gov.my/index.php/hebahan_warga/hebahan-saluran-aduan-integriti-pegawai-jim/). Accessed 7 Nov 2026. Undated: possibly outdated.
-265. <a id="o265"></a>Immigration Department of Malaysia. [Pas Residen](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-residen/). Accessed 6 Nov 2026. Undated: possibly outdated.
-266. <a id="o266"></a>Immigration Department of Malaysia, 28 Oct 2022. [SOALAN LAZIM PLS@XPATS (FAQ page; quick links and HQ contact)](https://www.imi.gov.my/index.php/faq_brjim/soalan-lazim-plsxpats/#fc). Accessed 7 Nov 2026. Possibly outdated.
-267. <a id="o267"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H Requirements and Regulations](https://www.mm2h.gov.my/apply/guidelines). Accessed 6 Nov 2026.
-268. <a id="o268"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H SEZ/SFZ](https://www.mm2h.gov.my/category/sez). Accessed 6 Nov 2026.
-269. <a id="o269"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H Category Overview](https://www.mm2h.gov.my/category/overview). Accessed 6 Nov 2026.
-270. <a id="o270"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H Silver](https://www.mm2h.gov.my/category/silver). Accessed 6 Nov 2026.
-271. <a id="o271"></a>Bangladesh Bank, 29 Oct 2026. [FEPD-2 Circular No. 09: consolidated circular on foreign exchange regulations](https://www.bb.org.bd/mediaroom/circulars/fepd-2/oct292026fepd-209e.pdf). Accessed 6 Nov 2026.
-272. <a id="o272"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [Licensed MM2H agents](https://www.mm2h.gov.my/agencies). Accessed 6 Nov 2026.
-273. <a id="o273"></a>Ministry of Tourism, Arts and Culture (MOTAC), 6 Aug 2025. [Hebahan Penggunaan Sistem Pengurusan Maklumat MM2H](https://www.motac.gov.my/wp-content/uploads/2025/12/Pengumuman-Terkini-Sistem-MM2H.pdf). Accessed 6 Nov 2026. Possibly outdated.
-274. <a id="o274"></a>Ministry of Tourism, Arts and Culture (MOTAC), 28 May 2025. [Pengumuman Terkini Program MM2H](https://www.motac.gov.my/wp-content/uploads/2025/12/Pengumuman-Terkini-Program-MM2H.pdf). Accessed 6 Nov 2026. Possibly outdated.
-275. <a id="o275"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H Platinum](https://www.mm2h.gov.my/category/platinum). Accessed 6 Nov 2026.
-276. <a id="o276"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H Gold](https://www.mm2h.gov.my/category/gold). Accessed 6 Nov 2026.
-277. <a id="o277"></a>Ministry of Tourism, Arts and Culture Malaysia. [SISPAA public complaints system, MOTAC](https://motac.spab.gov.my/eApps/system/index.do). Accessed 7 Nov 2026. Undated: possibly outdated.
-278. <a id="o278"></a>Malaysia Digital Economy Corporation (MDEC). [DE Rantau Nomad Pass](https://mdec.my/derantau). Accessed 6 Nov 2026. Undated: possibly outdated.
-279. <a id="o279"></a>Malaysia Digital Economy Corporation (MDEC), 1 Nov 2026. [DE Rantau Pass FAQ Version 11.0](https://mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf). Accessed 6 Nov 2026.
-280. <a id="o280"></a>Malaysia Digital Economy Corporation (MDEC), 21 Oct 2026. [Enhanced DE Rantau Nomad Pass Framework FAQ](https://mdec.my/api/media/file/Enhanced-DERantau-Pass%20Framework-FAQ-v1_%20NM.pdf). Accessed 6 Nov 2026.
-281. <a id="o281"></a>Malaysia Digital Economy Corporation (MDEC), 5 Nov 2025. [Mandatory requirements for remote worker](https://mdec.my/api/media/file/251105%20Mandatory%20Documents%20for%20Remote%20Worker%20Final%20v1.pdf). Accessed 6 Nov 2026. Possibly outdated.
-282. <a id="o282"></a>MDEC, 5 Nov 2025. [Mandatory Requirements for Freelancer (DE Rantau)](https://mdec.my/api/media/file/251105%20Mandatory%20Documents%20for%20Freelancer%20Final%20V1.pdf). Accessed 6 Nov 2026. Possibly outdated.
-283. <a id="o283"></a>Malaysia Digital Economy Corporation (MDEC). [Contact Us](https://mdec.my/contact-us). Accessed 7 Nov 2026. Undated: possibly outdated.
-284. <a id="o284"></a>Talent Corporation Malaysia Berhad (TalentCorp). [Residence Pass-Talent (RP-T)](https://www.talentcorp.com.my/our-initiatives/for-professionals/rpt/). Accessed 6 Nov 2026. Undated: possibly outdated.
-285. <a id="o285"></a>Talent Corporation Malaysia Berhad (TalentCorp), 30 Mar 2026. [Residence Pass-Talent (RP-T): Frequently Asked Questions](https://rpt.talentcorp.com.my/frequently-asked-questions/). Accessed 7 Nov 2026.
-286. <a id="o286"></a>Talent Corporation Malaysia Berhad (TalentCorp), 17 Mar 2026. [Residence Pass-Talent (RP-T): Fees](https://rpt.talentcorp.com.my/fees/). Accessed 7 Nov 2026.
-287. <a id="o287"></a>Malaysia Digital Economy Corporation (MDEC). [Malaysia Tech Entrepreneur Programme (MTEP)](https://mdec.my/mtep). Accessed 6 Nov 2026. Undated: possibly outdated.
-288. <a id="o288"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [FAQs - Investor Pass](https://esd.imi.gov.my/portal/faq/investor-pass/). Accessed 6 Nov 2026. Undated: possibly outdated.
-289. <a id="o289"></a>Immigration Department of Malaysia, Expatriate Services Division. [Xpats Gateway](https://xpatsgateway.com.my/). Accessed 6 Nov 2026. Undated: possibly outdated.
-290. <a id="o290"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia), 4 Sep 2025. [Frequently Asked Questions: Malaysia Premium Visa Programme (PVIP)](https://imigresen-online.imi.gov.my/eservices/doc/FAQ_PVIP.pdf). Accessed 6 Nov 2026. Possibly outdated.
-291. <a id="o291"></a>Immigration Department of Malaysia. [Official portal landing page](https://www.imi.gov.my/). Accessed 6 Nov 2026. Undated: possibly outdated.
-292. <a id="o292"></a>Immigration Department of Malaysia. [PLS@Xpats portal](https://mtp.imi.gov.my/plsXpats). Accessed 6 Nov 2026. Undated: possibly outdated.
-293. <a id="o293"></a>Immigration Department of Malaysia. [Permit Masuk](https://www.imi.gov.my/index.php/perkhidmatan-utama/permit-masuk/). Accessed 6 Nov 2026. Undated: possibly outdated.
-294. <a id="o294"></a>Immigration Department of Malaysia, Ministry of Human Resources and TalentCorp, 1 Oct 2026. [Garis Panduan Permohonan Permit Masuk di bawah Kategori Returning Expert Programme (REP)](https://www.imi.gov.my/wp-content/uploads/2026/11/GARIS-PANDUAN-REP.pdf). Accessed 6 Nov 2026.
-295. <a id="o295"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [MACS](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/masc-my/). Accessed 6 Nov 2026. Undated: possibly outdated.
-296. <a id="o296"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Pas Lawatan Sosial Jangka Pendek (short-term Social Visit Pass)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-lawatan/pas-lawatan-sosial/pas-lawatan-sosial-jangka-pendek/). Accessed 6 Nov 2026. Undated: possibly outdated.
-297. <a id="o297"></a>Education Malaysia Global Services (EMGS). [Paths after university](https://educationmalaysia.gov.my/living-in-malaysia/careers/paths-after-university). Accessed 6 Nov 2026. Undated: possibly outdated.
-298. <a id="o298"></a>UNHCR Malaysia, 2 Jul 2026. [Refugee Status Determination](https://help.unhcr.org/malaysia/refugee-status-determination/). Accessed 6 Nov 2026.
-299. <a id="o299"></a>UNHCR Malaysia, 22 May 2026. [Cultural orientation (Laws and rights in Malaysia)](https://help.unhcr.org/malaysia/assistance-and-support/cultural-orientation/). Accessed 6 Nov 2026.
-300. <a id="o300"></a>UNHCR Malaysia, 17 Jul 2026. [Registering with UNHCR](https://help.unhcr.org/malaysia/registration-and-documentation/registering-with-unhcr/). Accessed 6 Nov 2026.
-301. <a id="o301"></a>UNHCR Malaysia, 21 Oct 2026. [Registration application guide](https://help.unhcr.org/malaysia/registration-and-documentation/registration-application-guide/). Accessed 6 Nov 2026.
-302. <a id="o302"></a>UNHCR Malaysia, Dec 2024. [UNHCR Verify Plus mobile application booklet](https://help.unhcr.org/malaysia/wp-content/uploads/sites/136/2026/06/2024-12_Verify-Plus_Digital-Version-A4_English.pdf). Accessed 6 Nov 2026. Possibly outdated.
-303. <a id="o303"></a>National Registration Department of Malaysia (Jabatan Pendaftaran Negara, JPN). [Pendaftaran Lewat Kelahiran (Semenanjung) (late birth registration, Peninsula)](https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-lewat-kelahiran-semenanjung/). Accessed 6 Nov 2026. Undated: possibly outdated.
-304. <a id="o304"></a>Jabatan Pendaftaran Negara. [Direktori Cawangan (JPN branch directory)](https://www.jpn.gov.my/hubungi-kami/direktori-cawangan/). Accessed 7 Nov 2026. Undated: possibly outdated.
-305. <a id="o305"></a>Jabatan Pendaftaran Negara. [Waktu Operasi Kaunter (JPN counter hours)](https://www.jpn.gov.my/hubungi-kami/waktu-operasi-kaunter/). Accessed 7 Nov 2026. Undated: possibly outdated.
-306. <a id="o306"></a>National Registration Department of Malaysia (Jabatan Pendaftaran Negara, JPN). [Permohonan Taraf Kewarganegaraan Perkara 14 (Kelahiran Dalam Negara) (citizenship status confirmation, born in Malaysia)](https://www.jpn.gov.my/perkhidmatan/warganegara/permohonan-taraf-kewarganegaraan-di-bawah-perkara-14-perlembagaan-persekutuan-kewarganegaraan-kelahiran-dalam-negara/). Accessed 6 Nov 2026. Undated: possibly outdated.
-307. <a id="o307"></a>Attorney General's Chambers, Laws of Malaysia, 30 Nov 2025. [Federal Constitution, reprint as at 30 November 2025](https://lom.agc.gov.my/). Accessed 6 Nov 2026.
-308. <a id="o308"></a>Bangladesh High Commission, Kuala Lumpur, 11 Aug 2026. [Consular Services](https://www.bdhckl.gov.bd/consular-services/). Accessed 6 Nov 2026.
-309. <a id="o309"></a>Ministry of Foreign Affairs, Bangladesh. [e-Apostille: A Digital Initiative for Document Authentication](https://mofa-servicedirectory.apostille.mygov.bd/eapostille). Accessed 7 Nov 2026. Undated: possibly outdated.
-310. <a id="o310"></a>Bangladesh High Commission, London. [Birth Registration](https://bhclondon.org.uk/birth-registration). Accessed 7 Nov 2026. Undated: possibly outdated.
-311. <a id="o311"></a>Bangladesh High Commission, Kuala Lumpur, 28 May 2024. [Newborn Baby - E-Passport (ePP) application information](https://kualalumpur.mofa.gov.bd/pages/static-pages/6952667535ce18e1c05a9403). Accessed 6 Nov 2026. Possibly outdated.
-312. <a id="o312"></a>Department of Immigration and Passports, Bangladesh, 3 Jun 2026. [e-Passport portal: Check status](https://www.epassport.gov.bd/authorization/application-status). Accessed 7 Nov 2026.
-313. <a id="o313"></a>Bank Negara Malaysia. [About Money Services Business](https://www.bnm.gov.my/about-money-services-business). Accessed 7 Nov 2026. Undated: possibly outdated.
-314. <a id="o314"></a>World Bank, 1 Sep 2025. [Remittance Prices Worldwide: Malaysia to Bangladesh (Q3 2025)](https://remittanceprices.worldbank.org/corridor/MY/BD). Accessed 6 Nov 2026. Possibly outdated.
-315. <a id="o315"></a>Bank Negara Malaysia. [MSB Operators (lists of licensees and approved agents)](https://www.bnm.gov.my/msb-operators). Accessed 6 Nov 2026. Undated: possibly outdated.
-316. <a id="o316"></a>Bank Negara Malaysia. [FAQs (money services business)](https://www.bnm.gov.my/faqs-). Accessed 6 Nov 2026. Undated: possibly outdated.
-317. <a id="o317"></a>Bank Negara Malaysia, 21 Oct 2026. [MSB licensees list (as at 21 Oct 2026)](https://www.bnm.gov.my/regulations/fsp-directory/msb-licensees). Accessed 6 Nov 2026.
-318. <a id="o318"></a>Bank Negara Malaysia. [Lodge Complaint (complaint steps)](https://www.bnm.gov.my/contact-us/lodge-complaint). Accessed 7 Nov 2026. Undated: possibly outdated.
-319. <a id="o319"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia), Sep 2026. [Program Repatriasi Migran 2.0 poster (1 May 2026 - 31 May 2027)](https://www.imi.gov.my/wp-content/uploads/2026/09/PRM-2.0_1-1.jpg). Accessed 6 Nov 2026.
-320. <a id="o320"></a>Bangladesh High Commission, Kuala Lumpur, 14 Jan 2026. [Consular fee notice (কনস্যুলার ফি সংক্রান্ত বিজ্ঞপ্তি), 14 January 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kualalumpur-mofa/2026/0/a8266ef6-c377-44b0-929c-f640ba700101.pdf). Accessed 6 Nov 2026.
-321. <a id="o321"></a>Bangladesh High Commission, Kuala Lumpur, 6 Apr 2023. [Travel Permit (TP)](https://kualalumpur.mofa.gov.bd/pages/static-pages/695266b235ce18e1c05aad3c). Accessed 6 Nov 2026. Possibly outdated.
-322. <a id="o322"></a>Ministry of Home Affairs Malaysia (KDN). [KDN eApps info page (HQ address)](https://moha.spab.gov.my/eApps/web/info/moha/login_en.html). Accessed 7 Nov 2026. Undated: possibly outdated.
-323. <a id="o323"></a>Wage Earners' Welfare Board, 16 Sep 2026. [Citizen's Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 6 Nov 2026.
-324. <a id="o324"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Migrant worker insurance (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dbcb933eb65569e0c955). Accessed 6 Nov 2026.
-325. <a id="o325"></a>PERKESO (Social Security Organisation, Malaysia). [Panel Clinic: Employment Injury Treatment Programme](https://www.perkeso.gov.my/en/our-services/medical-recovery/panel-clinics.html). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 12 Jul 2026: [https://web.archive.org/web/20260712183743/https://perkeso.gov.my/en/our-services/medical-recovery/panel-clinics.html](https://web.archive.org/web/20260712183743/https://perkeso.gov.my/en/our-services/medical-recovery/panel-clinics.html). Undated: possibly outdated.
-326. <a id="o326"></a>PERKESO (Social Security Organisation, Malaysia). [List of eligible PERKESO panel clinics (Selangor)](https://www.perkeso.gov.my/images/Klinik_Panel/Senarai_Klinik/SENARAI_KLINIK_PANEL_SELANGOR.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 9 Sep 2024: [https://web.archive.org/web/20240909082523/https://www.perkeso.gov.my/images/Klinik_Panel/Senarai_Klinik/SENARAI_KLINIK_PANEL_SELANGOR.pdf](https://web.archive.org/web/20240909082523/https://www.perkeso.gov.my/images/Klinik_Panel/Senarai_Klinik/SENARAI_KLINIK_PANEL_SELANGOR.pdf). Undated: possibly outdated.
-327. <a id="o327"></a>PERKESO (Social Security Organisation, Malaysia), 10 Jul 2025. [Application document checklist: Foreign Worker Notice and Benefit Claim Details Form [34-PA]](https://www.perkeso.gov.my/images/pekerja_asing/bm/borang/100725-SENARAI_SEMAK-BORANG_34-PEKERJA_ASINGBORANG_BUTIRAN_NOTIS_DAN_TUNTUTAN_FAEDAH_PEKERJA_ASING_34-PA.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 17 Oct 2026: [https://web.archive.org/web/20261017061537/https://www.perkeso.gov.my/images/pekerja_asing/bm/borang/100725-SENARAI_SEMAK-BORANG_34-PEKERJA_ASINGBORANG_BUTIRAN_NOTIS_DAN_TUNTUTAN_FAEDAH_PEKERJA_ASING_34-PA.pdf](https://web.archive.org/web/20261017061537/https://www.perkeso.gov.my/images/pekerja_asing/bm/borang/100725-SENARAI_SEMAK-BORANG_34-PEKERJA_ASINGBORANG_BUTIRAN_NOTIS_DAN_TUNTUTAN_FAEDAH_PEKERJA_ASING_34-PA.pdf). Possibly outdated.
-328. <a id="o328"></a>PERKESO (Social Security Organisation, Malaysia). [Forms](https://www.perkeso.gov.my/en/about-us/source/forms.html). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 12 Jul 2026: [https://web.archive.org/web/20260712180023/https://perkeso.gov.my/en/about-us/source/forms.html](https://web.archive.org/web/20260712180023/https://perkeso.gov.my/en/about-us/source/forms.html). Undated: possibly outdated.
-329. <a id="o329"></a>PERKESO (Social Security Organisation, Malaysia), 29 Jun 2026. [Form 34-PA: Foreign Worker Notice and Benefit Claim Details Form (amendment 2/2026)](https://www.perkeso.gov.my/images/borang/Borang34/290626-BORANG_34-PA.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 12 Aug 2026: [https://web.archive.org/web/20260812154050/https://www.perkeso.gov.my/images/borang/Borang34/290626-BORANG_34-PA.pdf](https://web.archive.org/web/20260812154050/https://www.perkeso.gov.my/images/borang/Borang34/290626-BORANG_34-PA.pdf).
-330. <a id="o330"></a>PERKESO (Social Security Organisation, Malaysia). [Contact information](https://www.perkeso.gov.my/en/contact-us/pejabat-perkeso-new/contact-info.html). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 10 Jul 2026: [https://web.archive.org/web/20260710032720/https://www.perkeso.gov.my/en/contact-us/pejabat-perkeso-new/contact-info.html](https://web.archive.org/web/20260710032720/https://www.perkeso.gov.my/en/contact-us/pejabat-perkeso-new/contact-info.html). Undated: possibly outdated.
-331. <a id="o331"></a>PERKESO (Social Security Organisation, Malaysia), 1 Feb 2019. [Employees' Social Security Act 1969 (Act 4), as at 1 February 2019](https://www.perkeso.gov.my/images/imej/akta_dan_peraturan/Act%204-As%20at%201_Feb_2019.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 28 Jul 2026: [https://web.archive.org/web/20260728052915/https://www.perkeso.gov.my/images/imej/akta_dan_peraturan/Act%204-As%20at%201_Feb_2019.pdf](https://web.archive.org/web/20260728052915/https://www.perkeso.gov.my/images/imej/akta_dan_peraturan/Act%204-As%20at%201_Feb_2019.pdf). Possibly outdated.
-332. <a id="o332"></a>Labour Department of Peninsular Malaysia (JTKSM). [Head office and branch addresses](https://jtksm.mohr.gov.my/ms/hubungi-kami/alamat-ibu-pejabat-dan-cawangan). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 2 Apr 2026: [https://web.archive.org/web/20260402043057/https://jtksm.mohr.gov.my/ms/hubungi-kami/alamat-ibu-pejabat-dan-cawangan](https://web.archive.org/web/20260402043057/https://jtksm.mohr.gov.my/ms/hubungi-kami/alamat-ibu-pejabat-dan-cawangan). Undated: possibly outdated.
-333. <a id="o333"></a>International Labour Organization. [Representation procedure (article 24 of the ILO Constitution)](https://www.ilo.org/international-labour-standards/ilo-supervisory-system-regular-supervision/applying-and-promoting-international-labour-standards/representation-procedure-art24). Accessed 7 Nov 2026. Undated: possibly outdated.
-334. <a id="o334"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Bringing home injured and sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e05e933eb65569e26b8b). Accessed 6 Nov 2026.
-335. <a id="o335"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 6 Nov 2026.
-336. <a id="o336"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Financial help for injured/sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 6 Nov 2026.
-337. <a id="o337"></a>myGov (Government of Bangladesh), for the Wage Earners' Welfare Board. [Application to bring home a migrant worker's body (Wage Earners' Welfare Board)](https://www.mygov.bd/services/?id=BDGS-1638167134). Accessed 7 Nov 2026. Undated: possibly outdated.
-338. <a id="o338"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 6 Nov 2026.
-339. <a id="o339"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help with local burial abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db9e933eb65569e0b57c). Accessed 6 Nov 2026.
-340. <a id="o340"></a>myGov (Government of Bangladesh), Wage Earners' Welfare Board service. [Application for permission to bury a migrant worker's body in the destination country](https://www.mygov.bd/services/info?id=BDGS-1638246958). Accessed 7 Nov 2026. Undated: possibly outdated.
-341. <a id="o341"></a>Bangladesh High Commission, Kuala Lumpur, 6 Apr 2023. [NOC for the repatriation of mortal remains](https://kualalumpur.mofa.gov.bd/pages/static-pages/6952669235ce18e1c05aa1de). Accessed 6 Nov 2026. Possibly outdated.
-342. <a id="o342"></a>PERKESO (Social Security Organisation, Malaysia), 3 Jan 2022. [Foreign Worker's Funeral Repatriation Cost Claim Form (PPJ), amendment 1/2022](https://www.perkeso.gov.my/images/pekerja_asing/en/form/030122_-_Borang_Tuntutan_Kos_Penghantaran_Pulang_Jenazah_Pindaan_1-2022.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 11 Jun 2024: [https://web.archive.org/web/20240611002518/https://perkeso.gov.my/images/pekerja_asing/en/form/030122_-_Borang_Tuntutan_Kos_Penghantaran_Pulang_Jenazah_Pindaan_1-2022.pdf](https://web.archive.org/web/20240611002518/https://perkeso.gov.my/images/pekerja_asing/en/form/030122_-_Borang_Tuntutan_Kos_Penghantaran_Pulang_Jenazah_Pindaan_1-2022.pdf). Possibly outdated.
-343. <a id="o343"></a>PERKESO (Social Security Organisation, Malaysia), 20 Feb 2020. [Document checklist for the Funeral Repatriation Cost Claim Form (PPJ)](https://www.perkeso.gov.my/images/pekerja_asing/en/checklist/3.20022020_Senarai_semak_dokumen_permohonan_borang_tuntutan_kos_penghantaran_pulang_jenazah_PPJ.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 12 Jun 2024: [https://web.archive.org/web/20240612161744/https://perkeso.gov.my/images/pekerja_asing/en/checklist/3.20022020_Senarai_semak_dokumen_permohonan_borang_tuntutan_kos_penghantaran_pulang_jenazah_PPJ.pdf](https://web.archive.org/web/20240612161744/https://perkeso.gov.my/images/pekerja_asing/en/checklist/3.20022020_Senarai_semak_dokumen_permohonan_borang_tuntutan_kos_penghantaran_pulang_jenazah_PPJ.pdf). Possibly outdated.
-344. <a id="o344"></a>myGov (Government of Bangladesh), Wage Earners' Welfare Board service. [Application for legal help abroad](https://www.mygov.bd/services/info?id=BDGS-1638179893). Accessed 7 Nov 2026. Undated: possibly outdated.
-345. <a id="o345"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help through labour welfare wings (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dd0e933eb65569e1356c). Accessed 6 Nov 2026.
-346. <a id="o346"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 6 Nov 2026.
-347. <a id="o347"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 6 Nov 2026.
-348. <a id="o348"></a>Wage Earners' Welfare Board, 1 Jan 2026. [Notice to migrant workers on insurance (image) (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/1/765079f5-04a8-4db9-ad33-031a1ba2d2eb.jpg). Accessed 6 Nov 2026.
-349. <a id="o349"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help recovering death compensation and dues (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5a933eb65569e2165e). Accessed 6 Nov 2026.
-350. <a id="o350"></a>Government of Malaysia (via MIDA, Invest Malaysia), 1 Nov 2021. [Industrial Relations Act 1967 (Act 177), reprint as at 1 November 2021](https://www.investmalaysia.gov.my/media/d32lepas/industrial-relations-act-1967.pdf). Accessed 7 Nov 2026. Possibly outdated.
-351. <a id="o351"></a>Bank Negara Malaysia. [Carrying physical notes (Foreign Exchange Policy announcement)](https://www.bnm.gov.my/-/fep/banknotes). Accessed 7 Nov 2026. Undated: possibly outdated.
-352. <a id="o352"></a>Bank Negara Malaysia and Royal Malaysian Customs Department, 23 Dec 2009. [New Currency Declaration Requirement at All Entry and Exit Points of Malaysia](https://www.bnm.gov.my/-/new-currency-declaration-requirement-at-all-entry-and-exit-points-of-malaysia). Accessed 7 Nov 2026. Possibly outdated.
-353. <a id="o353"></a>National Board of Revenue, Bangladesh (Bangladesh Gazette), 3 Jun 2025. [Non-Tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71-Customs)](https://nbr.gov.bd/uploads/sros/%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%9F%E0%A6%95_%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80_%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%87%E0%A6%9C_%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB.pdf). Accessed 7 Nov 2026. Possibly outdated.
-354. <a id="o354"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 6 Nov 2026. Undated: possibly outdated.
-355. <a id="o355"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 6 Nov 2026.
-356. <a id="o356"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 6 Nov 2026.
-357. <a id="o357"></a>myGov (Government of Bangladesh), Wage Earners' Welfare Board service. [Application for legal help at home through local administration for a migrant worker and family](https://www.mygov.bd/services/info?id=BDGS-1638181581). Accessed 7 Nov 2026. Undated: possibly outdated.
-358. <a id="o358"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 6 Nov 2026.
-359. <a id="o359"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan (পুনর্বাসন ঋণ)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 6 Nov 2026.
-360. <a id="o360"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 6 Nov 2026. Undated: possibly outdated.
+69. <a id="o69"></a>Bangladesh Police. [Online Police Clearance Certificate: notice on the fee and VAT from 21 December 2026](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 17 Dec 2026. Undated: possibly outdated.
+70. <a id="o70"></a>Feni Technical Training Centre (BMET), 3 Feb 2026. [Pre-departure orientation fee only Tk 200](https://ttcf.feni.gov.bd/pages/news/6990c038c4774958d7c7f30e). Accessed 7 Nov 2026.
+71. <a id="o71"></a>Ministry of Expatriates' Welfare and Overseas Employment, 20 Sep 2026. [Circular on re-fixing the Wage Earners' Welfare Board welfare fee, 20 Sep 2026 (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/5786d973-9426-4c21-acd0-d62583342517.pdf). Accessed 6 Nov 2026.
+72. <a id="o72"></a>BMET Overseas Employment Platform (OEP). [Employee registration form (employee.oep.gov.bd)](https://employee.oep.gov.bd/employee/registration). Accessed 7 Nov 2026. Undated: possibly outdated.
+73. <a id="o73"></a>BMET Overseas Employment Platform (OEP). [Download Employee Card](https://www.oep.gov.bd/employee-card). Accessed 7 Nov 2026. Undated: possibly outdated.
+74. <a id="o74"></a>Bureau of Manpower, Employment and Training (BMET), 12 Apr 2023. [Biometric fingerprint devices at TTCs, IMTs and DEMOs for digital emigration clearance](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/4d529b3ea6204b16b5bdff4bc6326a9a.pdf). Accessed 6 Nov 2026. Possibly outdated.
+75. <a id="o75"></a>BMET, 10 Sep 2026. [List of District Employment and Manpower Offices (page)](https://bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c). Accessed 7 Nov 2026.
+76. <a id="o76"></a>BMET (Overseas Employment Platform). [Country clearance report page](https://www.oep.gov.bd/reports/country-clearance). Accessed 6 Nov 2026. Undated: possibly outdated.
+77. <a id="o77"></a>BMET, 11 Oct 2026. [List of BIMT, IMTs and Technical Training Centres (page)](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6). Accessed 7 Nov 2026.
+78. <a id="o78"></a>BMET, Sep 2026. [Names, addresses, phones and emails of BMET training institutes (PDF)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/9/a70f44bf-0e3a-4ecb-bdf2-f0ddee3d5026.pdf). Accessed 7 Nov 2026.
+79. <a id="o79"></a>Bangladesh-Korea Technical Training Centre, Dhaka (BMET), 19 May 2026. [Admission notice for regular short courses, July-December 2026 session](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bkttc-dhaka/2026/4/180697e1-5acf-4e54-a0c2-45d56e396baf.pdf). Accessed 7 Nov 2026.
+80. <a id="o80"></a>Bangladesh-Korea Technical Training Centre, Dhaka (BMET), 19 May 2026. [Admission notice for regular courses (July-December 2026 session), web page](https://bkttc.dhaka.gov.bd/pages/notices/6a0c72d2f570c41f02ec76c8). Accessed 7 Nov 2026.
+81. <a id="o81"></a>Wage Earners' Welfare Board, 24 Feb 2026. [Probashi call centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db7d933eb65569e0a5ea). Accessed 6 Nov 2026.
+82. <a id="o82"></a>Bangladesh Overseas Employment and Services Ltd (BOESL), 5 Nov 2026. [Job notice: government zero-cost recruitment of skilled workers to Malaysia](https://boesl.gov.bd/pages/reports/6aecae21862c6f28f3c9ac77). Accessed 6 Nov 2026.
+83. <a id="o83"></a>BOESL, 11 Oct 2026. [brms.boesl.gov.bd online applications closed due to technical fault](https://boesl.gov.bd/pages/reports/6acb6d6c582bde01e1abfe45). Accessed 6 Nov 2026.
+84. <a id="o84"></a>BOESL. [BOESL home page](https://boesl.gov.bd/). Accessed 6 Nov 2026. Undated: possibly outdated.
+85. <a id="o85"></a>BOESL, 6 Aug 2025. [Warning notice: fraud using BOESL's name for Malaysia](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2024/12/0447fd209a074badb89f5d4d66418e11.pdf). Accessed 6 Nov 2026. Possibly outdated.
+86. <a id="o86"></a>BMET, Overseas Employment Platform (OEP). [Recruiting agencies: licence number, name, address, office phone, licence status and validity](https://www.oep.gov.bd/agencies). Accessed 6 Nov 2026. Undated: possibly outdated.
+87. <a id="o87"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia), Feb 2026. [Kutipan i-Kad Pekerja Asing](https://www.imi.gov.my/wp-content/uploads/2026/02/KUTIPAN-KAD-PEKERJA-ASING.jpeg). Accessed 6 Nov 2026.
+88. <a id="o88"></a>Companies Commission of Malaysia (SSM). [SSM's Corporate Information Supply Portal](https://ssm.com.my/Pages/Product/Corporate-Info.aspx). Accessed 7 Nov 2026. Undated: possibly outdated.
+89. <a id="o89"></a>BMET, 12 Jun 2022. [Registration in BMET database for workers wishing to go to Malaysia](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/b4bbe04016ff4f75a511341959abc800.pdf). Accessed 6 Nov 2026. Possibly outdated.
+90. <a id="o90"></a>Immigration Department of Malaysia. [MyIMMs eServices: Status Permohonan Pembantu Rumah Asing / Pekerja Asing](https://imigresen-online.imi.gov.my/eservices/main?pra). Accessed 6 Nov 2026. Undated: possibly outdated.
+91. <a id="o91"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia), 3 Nov 2021. [Soalan Lazim: Bahagian Pekerja Asing](https://www.imi.gov.my/index.php/faq_bpajim/bahagian-pekerja-asing/). Accessed 6 Nov 2026. Possibly outdated.
+92. <a id="o92"></a>Legislative and Parliamentary Affairs Division, Bangladesh, 1 Nov 2023. [Overseas Employment and Migrants Act 2013 (as amended to 2023), full text](http://bdlaws.minlaw.gov.bd/act-details-1131.html). Accessed 8 Nov 2026. Possibly outdated.
+93. <a id="o93"></a>BMET, 23 Jan 2025. [BMET online complaint form (ovijog.bmet.gov.bd), Wayback Machine copy of 23 Jan 2025](http://ovijog.bmet.gov.bd/ComplaineForm). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 23 Jan 2025: [https://web.archive.org/web/20250123030101/http://ovijog.bmet.gov.bd/ComplaineForm](https://web.archive.org/web/20250123030101/http://ovijog.bmet.gov.bd/ComplaineForm). Possibly outdated.
+94. <a id="o94"></a>BOESL (Bangladesh Overseas Employment and Services Ltd), posted by WEWB, 5 Nov 2026. [Notice: government zero-cost recruitment of skilled workers to Malaysia (DHL Supply Chain), 5 Nov 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/10/587050d3-3ecd-44e7-b2a2-95992f3268f9.pdf). Accessed 6 Nov 2026.
+95. <a id="o95"></a>BMET, 5 Nov 2026. [Miscellaneous information (বিবিধ তথ্য): search results for Malaysia](https://bmet.gov.bd/pages/miscellaneous-infos?search=Malaysia&page_size=100). Accessed 6 Nov 2026.
+96. <a id="o96"></a>Ministry of Expatriates' Welfare and Overseas Employment, 24 Dec 2024. [Recruitment permission, Roseland International (RL-2676), 50 plantation workers to Koperasi Serbausaha Makmur Berhad (memo 49.00.0000.048.11.060.24.722)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/d0d2a2f68682426582aa60d1f937adc4.pdf). Accessed 6 Nov 2026. Possibly outdated.
+97. <a id="o97"></a>BMET, 21 Sep 2025. [Approval to process emigration of 160 Malaysia-bound male workers, Al Islam Overseas (RL-0106)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/7a454bdff1204a4dbf9ea89edf3aada5.pdf). Accessed 6 Nov 2026. Possibly outdated.
+98. <a id="o98"></a>BMET, 7 Nov 2026. [Miscellaneous information: search 'Malaysia' (7 Nov 2026)](https://bmet.gov.bd/pages/miscellaneous-infos?search=Malaysia&page_size=50). Accessed 7 Nov 2026.
+99. <a id="o99"></a>Ministry of Expatriates' Welfare and Overseas Employment, 15 Oct 2023. [Recruitment permission, Greenland Overseas (RL-040), 80 workers to 4 Malaysian companies](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/1ef7f3823cf3468ca359f9c684ccca5f.pdf). Accessed 6 Nov 2026. Possibly outdated.
+100. <a id="o100"></a>BMET, 31 Jan 2021. [Contact (BMET/DEMO/TTC officials)](https://bmet.gov.bd/pages/static-pages/6922dee8933eb65569e1e4cf). Accessed 6 Nov 2026. Possibly outdated.
+101. <a id="o101"></a>Immigration Department of Malaysia. [Piagam Pelanggan (client charter)](https://www.imi.gov.my/index.php/profil-jabatan/piagam-pelanggan/). Accessed 6 Nov 2026. Undated: possibly outdated.
+102. <a id="o102"></a>Department of Labour Peninsular Malaysia (JTKSM), Oct 2017. [Problems at work: handling labour cases (Masalah di tempat kerja)](https://jtksm.mohr.gov.my/sites/default/files/2022-12/masalah_di_tempat_kerja.pdf). Accessed 6 Nov 2026. Possibly outdated.
+103. <a id="o103"></a>MyGov (Government of Bangladesh) / Probashi Kallyan Bank, 29 Nov 2019. [Migration loan online application](https://www.mygov.bd/services/info?id=BDGS-1726556874). Accessed 6 Nov 2026. Possibly outdated.
+104. <a id="o104"></a>Probashi Kallyan Bank, 29 Sep 2026. [Citizen Charter (head office), published 29 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pkb/2026/8/1bb6bf6a-6525-4239-8bef-8c54e36d06bf.pdf). Accessed 6 Nov 2026.
+105. <a id="o105"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 6 Nov 2026.
+106. <a id="o106"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 May 2025. [Office address](https://probashi.gov.bd/pages/static-pages/694032ef35ce18e1c05646cf). Accessed 7 Nov 2026. Possibly outdated.
+107. <a id="o107"></a>National Legal Aid Services Organization. [NLASO home page](https://nlaso.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
+108. <a id="o108"></a>National Legal Aid Services Organization, 30 Mar 2026. [National helpline 16699](https://nlaso.gov.bd/pages/static-pages/69ca4e8234fc363bf320ca55). Accessed 7 Nov 2026.
+109. <a id="o109"></a>Bangladesh Police. [Online GD (gd.police.gov.bd)](https://gd.police.gov.bd/). Accessed 7 Nov 2026. Undated: possibly outdated.
+110. <a id="o110"></a>Government of Malaysia, MyGOV portal (malaysia.gov.my). [Aplikasi Working for Workers (WFW)](https://www.malaysia.gov.my/my/topics/aplikasi-working-for-workers-wfw). Accessed 6 Nov 2026. Undated: possibly outdated.
+111. <a id="o111"></a>Ministry of Human Resources (KESUMA). [Working For Workers (WFW) portal](https://www.workforworkers.com.my/sapn-portal/index). Accessed 6 Nov 2026. Undated: possibly outdated.
+112. <a id="o112"></a>Bangladesh High Commission, Kuala Lumpur, 13 Oct 2026. [List of the Officers](https://kualalumpur.mofa.gov.bd/pages/static-pages/695266af35ce18e1c05aac77). Accessed 6 Nov 2026.
+113. <a id="o113"></a>High Commission of Malaysia, Dhaka, 11 Oct 2026. [Home / contact](https://www.kln.gov.my/web/bgd_dhaka/home). Accessed 6 Nov 2026.
+114. <a id="o114"></a>Department of Immigration and Passports, Bangladesh, 3 Aug 2026. [ই-পাসপোর্ট ফরম পূরণের নির্দেশাবলী (Instructions for filling in the e-passport form)](https://www.epassport.gov.bd/instructions/instructions). Accessed 6 Nov 2026.
+115. <a id="o115"></a>Department of Immigration and Passports, Bangladesh (e-Passport portal). [Step 1: Check availability of e-Passport in your region](https://www.epassport.gov.bd/onboarding). Accessed 7 Nov 2026. Undated: possibly outdated.
+116. <a id="o116"></a>Department of Immigration and Passports, Bangladesh (e-Passport portal), 7 May 2025. [Documents need to be carried while enrolment at Passport offices](https://www.epassport.gov.bd/landing/notices/34). Accessed 7 Nov 2026. Possibly outdated.
+117. <a id="o117"></a>Ministry of Home Affairs, Security Services Division, 18 Feb 2025. [পাসপোর্ট প্রদানের ক্ষেত্রে পুলিশ ভেরিফিকেশনের প্রয়োজনীয়তা শিথিলকরণ (circular)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dip/2024/12/dde7e9c842ec4e4e9815fcf377688b71.pdf). Accessed 7 Nov 2026. Possibly outdated.
+118. <a id="o118"></a>Regional Passport Office, Natore (Department of Immigration and Passports), 1 Apr 2023. [পাসপোর্ট হেল্প লাইন](https://passport.natore.gov.bd/pages/news/697f6729c4774958d7c488ab). Accessed 7 Nov 2026. Possibly outdated.
+119. <a id="o119"></a>Regional Passport Office, Secretariat, Dhaka (Department of Immigration and Passports). [অভিযোগ নিস্পত্তিকারী কর্মকর্তা (grievance redress officer)](https://dipsecretariat.dhaka.gov.bd/pages/grievance-redressal-officers/69955e8ad627ac7e593512a1). Accessed 7 Nov 2026. Undated: possibly outdated.
+120. <a id="o120"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Membership registration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 6 Nov 2026.
+121. <a id="o121"></a>Immigration Department of Malaysia. [MyIMMs eServices: Semakan Maklumat ePass](https://imigresen-online.imi.gov.my/eservices/checkEpassValid?semakan). Accessed 6 Nov 2026. Undated: possibly outdated.
+122. <a id="o122"></a>BMET (OEP training portal). [Download Enrollment Card - BMET LMS](https://training.oep.gov.bd/pdo-enrollment-card). Accessed 7 Nov 2026. Undated: possibly outdated.
+123. <a id="o123"></a>BMET (OEP training portal). [Download Certificate - BMET LMS](https://training.oep.gov.bd/pdo-certificate). Accessed 7 Nov 2026. Undated: possibly outdated.
+124. <a id="o124"></a>Bureau of Manpower, Employment and Training (BMET). [প্রাক বহির্গমণ প্রশিক্ষণ (Pre-departure training)](https://bmet.gov.bd/pages/static-pages/6922e04f933eb65569e26705). Accessed 7 Nov 2026. Undated: possibly outdated.
+125. <a id="o125"></a>Wage Earners' Welfare Board, 10 Sep 2024. [Annual Report 2023-2024 (Bangla), published 10 Sep 2024](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 6 Nov 2026. Possibly outdated.
+126. <a id="o126"></a>Bangladesh High Commission, Kuala Lumpur. [Contact Us](https://www.bdhckl.gov.bd/contact/). Accessed 6 Nov 2026. Undated: possibly outdated.
+127. <a id="o127"></a>Immigration Department of Malaysia (MDAC). [MDAC for Foreign Visitors: Who is eligible (infographic)](https://imigresen-online.imi.gov.my/mdac/img/infographic_2.png). Accessed 6 Nov 2026. Undated: possibly outdated.
+128. <a id="o128"></a>Immigration Department of Malaysia, Sep 2024. [Makluman Portal Palsu MDAC (image 2)](https://www.imi.gov.my/wp-content/uploads/2024/09/Tab-Payment-fake-1024x537.jpg). Accessed 6 Nov 2026. Possibly outdated.
+129. <a id="o129"></a>Immigration Department of Malaysia (MDAC). [MDAC for Foreign Visitors: How to register (infographic)](https://imigresen-online.imi.gov.my/mdac/img/infographic_1.png). Accessed 6 Nov 2026. Undated: possibly outdated.
+130. <a id="o130"></a>Immigration Department of Malaysia (MDAC). [MDAC Registration form](https://imigresen-online.imi.gov.my/mdac/main?registerMain). Accessed 6 Nov 2026. Undated: possibly outdated.
+131. <a id="o131"></a>Bangladesh High Commission, Kuala Lumpur, Labour Wing, 21 Jan 2025. [শ্রম কল্যাণ উইং এর সেবা সংক্রান্ত বিভিন্ন প্রশ্নের উত্তর (FAQ on Labour Welfare Wing services)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kualalumpur-mofa/2024/12/ec56de3c1bb847a191296074fb1b9418.pdf). Accessed 6 Nov 2026. Possibly outdated.
+132. <a id="o132"></a>Bangladesh High Commission, Kuala Lumpur, 7 Aug 2024. [Labor and Welfare](https://www.bdhckl.gov.bd/labor-and-welfare/). Accessed 6 Nov 2026. Possibly outdated.
+133. <a id="o133"></a>FOMEMA Sdn. Bhd. (Malaysia's appointed foreign-worker medical examination company), 5 Aug 2026. [FAQ: Payments and Refunds](https://www.fomema2u.com.my/employer-agency/frequent-asked-questions-and-forms/payments-and-refunds/). Accessed 7 Nov 2026.
+134. <a id="o134"></a>FOMEMA Sdn. Bhd. (Malaysia's appointed foreign-worker medical examination company), May 2026. [Medical examination registration fees and list of tests (image)](https://www.fomema2u.com.my/wp-content/uploads/2026/05/fomema-examination-registration-fee-scaled.jpeg). Accessed 7 Nov 2026.
+135. <a id="o135"></a>FOMEMA Sdn. Bhd. (Malaysia's appointed foreign-worker medical examination company), 19 Aug 2026. [Registration Procedure (employers)](https://www.fomema2u.com.my/employer-agency/online-platform/registration-procedure/). Accessed 7 Nov 2026.
+136. <a id="o136"></a>Immigration Department of Malaysia (MyIMMs eServices). [FOMEMA Application Status](https://eservices.imi.gov.my/myimms/FomemaStatus?lang=en#firecrawl). Accessed 7 Nov 2026. Undated: possibly outdated.
+137. <a id="o137"></a>FOMEMA Sdn. Bhd.. [Guidelines for Employers in Malaysia](https://www.fomema2u.com.my/employer-agency/guidelines/). Accessed 7 Nov 2026. Undated: possibly outdated.
+138. <a id="o138"></a>FOMEMA Sdn. Bhd. (Malaysia's appointed foreign-worker medical examination company), 15 Sep 2026. [Appeal Procedure](https://www.fomema2u.com.my/employer-agency/appeal-procedure/). Accessed 7 Nov 2026.
+139. <a id="o139"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Enforcement (offences and penalties)](https://www.imi.gov.my/index.php/en/enforcement/). Accessed 7 Nov 2026. Undated: possibly outdated.
+140. <a id="o140"></a>Maybank (Malayan Banking Berhad). [Savings Account-i: how to apply and required documents](https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/accounts/savings/savings_account_i.page). Accessed 6 Nov 2026. Undated: possibly outdated.
+141. <a id="o141"></a>Malaysian Communications and Multimedia Commission (MCMC), 26 Feb 2026. [FAQs: Commission Determination on the Mandatory Standards for the Registration of End-Users of Prepaid Public Cellular Services, Determination No. 1 of 2026](https://www.mcmc.gov.my/skmmgovmy/media/General/pdf2/FAQ_English_3.pdf). Accessed 6 Nov 2026.
+142. <a id="o142"></a>Social Security Organisation (PERKESO / SOCSO), 9 Jan 2019. [FAQ on the transfer of the Foreign Workers Compensation Scheme to PERKESO](https://www.perkeso.gov.my/images/imej/imej2_sip/FAQ_Foreign_Worker_Protection.pdf). Accessed 6 Nov 2026. Possibly outdated.
+143. <a id="o143"></a>Social Security Organisation (PERKESO / SOCSO), 12 Jan 2022. [Social security protection for foreign workers (brochure)](https://www.perkeso.gov.my/images/pekerja_asing/en/20122_-_brosur_Pekerja_Asing_EN.pdf). Accessed 6 Nov 2026. Possibly outdated.
+144. <a id="o144"></a>Ministry of Health Malaysia (SPIKPA portal). [SPIKPA Soalan Lazim (FAQ)](https://spikpa.moh.gov.my/Home/FAQs.aspx). Accessed 7 Nov 2026. Undated: possibly outdated.
+145. <a id="o145"></a>Ministry of Health Malaysia, Hospital Kuala Kubu Bharu. [Protection Scheme (foreign workers health insurance)](https://jknselangor.moh.gov.my/hkkb/en/foreigner/protection-scheme). Accessed 7 Nov 2026. Undated: possibly outdated.
+146. <a id="o146"></a>Employees Provident Fund (KWSP/EPF). [Leaving Country Withdrawal](https://www.kwsp.gov.my/en/member/account-centre/leaving-country). Accessed 7 Nov 2026. Undated: possibly outdated.
+147. <a id="o147"></a>Ministry of Finance Malaysia, 9 Oct 2026. [Speech: The Fifth MADANI Budget 2027 (English translation)](https://www.mof.gov.my/portal/images/2026/10/09/Budget-2027-Speech.pdf). Accessed 6 Nov 2026.
+148. <a id="o148"></a>Government of Malaysia, MyGOV portal (malaysia.gov.my). [Undang-undang Buruh: Akta Kerja 1955 (Pindaan) 2022](https://www.malaysia.gov.my/my/categories/kerjaya/hak-dan-manfaat-pekerja/undang-undang-buruh). Accessed 6 Nov 2026. Undated: possibly outdated.
+149. <a id="o149"></a>Attorney General's Chambers of Malaysia (Laws of Malaysia Online), 2022. [Employment (Amendment) Act 2022 (Act A1651)](https://lom.agc.gov.my/ilims/upload/portal/akta/outputaktap/1731234_BI/A1651%20BI.pdf). Accessed 6 Nov 2026. Possibly outdated.
+150. <a id="o150"></a>Department of Labour Peninsular Malaysia (JTKSM), 7 Nov 2024. [FAQ on the Employment Act 1955 (Amendment) 2022, for public use (PDF; copy obtained from Studocu)](https://jtksm.mohr.gov.my/ms/soalan-lazim/akta-kerja-1955-pindaan-2022). Accessed 6 Nov 2026. Possibly outdated.
+151. <a id="o151"></a>Attorney General's Chambers, Laws of Malaysia, 1 Feb 2021. [Employees' Minimum Standards of Housing, Accommodations and Amenities Act 1990 (Act 446)](https://lom.agc.gov.my/). Accessed 6 Nov 2026. Possibly outdated.
+152. <a id="o152"></a>SUHAKAM (Human Rights Commission of Malaysia), 5 Feb 2026. [SUHAKAM Complaint System (ISPAAA) infographic](https://suhakam.org.my/wp-content/uploads/simple-file-list/6-Infografik-Sistem-Aduan-BM-1_compressed.pdf). Accessed 7 Nov 2026.
+153. <a id="o153"></a>National Pension Authority, Bangladesh. [Universal Pension Scheme benefits (Probash scheme)](https://www.upension.gov.bd/Public/Benefits). Accessed 7 Nov 2026. Undated: possibly outdated.
+154. <a id="o154"></a>National Pension Authority, Bangladesh. [Universal Pension Scheme packages](https://www.upension.gov.bd/Public/Packages). Accessed 7 Nov 2026. Undated: possibly outdated.
+155. <a id="o155"></a>Bangladesh High Commission, Kuala Lumpur, 20 Feb 2026. [Information about applying for e-passport](https://kualalumpur.mofa.gov.bd/pages/static-pages/6952667a35ce18e1c05a96a3). Accessed 6 Nov 2026.
+156. <a id="o156"></a>FWCMS (Bestinet Sdn Bhd), 7 Feb 2025. [ePLKS and insurance purchase through FWCMS from 1 February 2025](https://fwcms.com.my/2025/02/07/pengumuman-penting-permohonan-eplks-pembelian-insurans-melalui-fwcms-berkuat-kuasa-1-februari-2025/). Accessed 6 Nov 2026. Possibly outdated.
+157. <a id="o157"></a>Immigration Department of Malaysia, 1 Sep 2025. [E-Book Garis Panduan Permohonan Permit Masuk (Entry Permit application guideline)](https://drive.usercontent.google.com/download?id=1gAWRFlcz4HoZzOMDFaQHPftgx7rVjoSQ&export=download). Accessed 7 Nov 2026. Possibly outdated.
+158. <a id="o158"></a>National Registration Department of Malaysia (Jabatan Pendaftaran Negara, JPN). [Pendaftaran Kelahiran Biasa (Semenanjung) (normal birth registration, Peninsula)](https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-biasa-semenanjung/). Accessed 6 Nov 2026. Undated: possibly outdated.
+159. <a id="o159"></a>Civil Aviation Authority of Malaysia (CAAM), Aeronautical Information Publication, 19 May 2026. [GEN 1.3 Entry, transit and departure of passengers and crew (customs, currency)](https://aip.caam.gov.my/aip/eAIP/2026-05-19/html/eAIP/WM-GEN-1.3-en-MS.html). Accessed 6 Nov 2026.
+160. <a id="o160"></a>Attorney General's Chambers, Laws of Malaysia, 16 Jun 2023. [Abolition of Mandatory Death Penalty Act 2023 (Act 846)](https://lom.agc.gov.my/). Accessed 6 Nov 2026. Possibly outdated.
+161. <a id="o161"></a>Jabatan Tenaga Kerja Sabah (Sabah Labour Department), 1 Mar 2026. [JTK Sabah home page (archived 1 Mar 2026)](https://www.jtksabah.gov.my/index.php/ms/). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 1 Mar 2026: [https://web.archive.org/web/20260301072550/https://www.jtksabah.gov.my/index.php/ms/](https://web.archive.org/web/20260301072550/https://www.jtksabah.gov.my/index.php/ms/).
+162. <a id="o162"></a>MyGOV (Government of Malaysia portal). [Working for Workers (WFW) Application](https://www.malaysia.gov.my/en/topics/working-for-workers-wfw-application). Accessed 7 Nov 2026. Undated: possibly outdated.
+163. <a id="o163"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Hilang Pasport/Dokumen Perjalanan](https://www.imi.gov.my/index.php/penguatkuasaan/hilang-pasport-dokumen-perjalanan/). Accessed 6 Nov 2026. Undated: possibly outdated.
+164. <a id="o164"></a>Jabatan Tenaga Kerja Sarawak (Sarawak Labour Department). [Tuntutan Kes Buruh (Labour Court claims)](https://www.jtkswk.gov.my/v2/?page_id=960). Accessed 7 Nov 2026. Undated: possibly outdated.
+165. <a id="o165"></a>Jabatan Tenaga Kerja Sarawak (Sarawak Labour Department). [Aduan Perburuhan (labour complaints)](https://www.jtkswk.gov.my/v2/?page_id=958). Accessed 7 Nov 2026. Undated: possibly outdated.
+166. <a id="o166"></a>Royal Malaysia Police (PDRM). [Cara Membuat Repot Polis (how to make a police report)](https://www.rmp.gov.my/cara-membuat-repot-polis). Accessed 7 Nov 2026. Undated: possibly outdated.
+167. <a id="o167"></a>PERKESO (Social Security Organisation, Malaysia), 6 Jun 2026. [Foreign Workers (LINDUNG PEKERJA)](https://www.perkeso.gov.my/en/our-services/protection/foreign-worker.html). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 6 Jun 2026: [https://web.archive.org/web/20260606074239/https://perkeso.gov.my/en/our-services/protection/foreign-worker.html](https://web.archive.org/web/20260606074239/https://perkeso.gov.my/en/our-services/protection/foreign-worker.html).
+168. <a id="o168"></a>Immigration Department of Malaysia. [Semakan Status Perjalanan Imigresen](https://sspi.imi.gov.my/SSPI/). Accessed 7 Nov 2026. Undated: possibly outdated.
+169. <a id="o169"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Safe house management (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e15a933eb65569e2ba69). Accessed 6 Nov 2026.
+170. <a id="o170"></a>Department of Labour Peninsular Malaysia (JTKSM), 28 Feb 2023. [Work process for approval to employ foreign workers under section 60K (PTM and PDG)](https://jtksm.mohr.gov.my/sites/default/files/2023-03/PROSES%20KERJA%20PTM%20DAN%20PDG.pdf). Accessed 6 Nov 2026. Archived copy, Wayback Machine, 3 Aug 2024: [https://web.archive.org/web/20240803162441/https://jtksm.mohr.gov.my/sites/default/files/2023-03/PROSES%20KERJA%20PTM%20DAN%20PDG.pdf](https://web.archive.org/web/20240803162441/https://jtksm.mohr.gov.my/sites/default/files/2023-03/PROSES%20KERJA%20PTM%20DAN%20PDG.pdf). Possibly outdated.
+171. <a id="o171"></a>Department of Labour Peninsular Malaysia (JTKSM), 8 Jun 2023. [FAQ ePPAx System (expatriate)](https://www.eppax.gov.my/eppax/portal/images/manual/FAQ_EXPATRIATE.pdf). Accessed 6 Nov 2026. Possibly outdated.
+172. <a id="o172"></a>Employees Provident Fund (KWSP/EPF), 6 Jul 2026. [Employer Guide: Leaving The Country Withdrawal](https://www.kwsp.gov.my/en/w/announcement/employers-role-in-facilitating-epf-withdrawal-for-non-malaysian-employees). Accessed 7 Nov 2026.
+173. <a id="o173"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Perjalanan Antarabangsa (departure requirements)](https://www.imi.gov.my/index.php/perkhidmatan-utama/perjalanan-antarabangsa/). Accessed 6 Nov 2026. Undated: possibly outdated.
+174. <a id="o174"></a>Education Malaysia Global Services (EMGS). [Step 1 of Student Visa Application](https://visa.educationmalaysia.gov.my/step-1-of-student-visa-application.html/). Accessed 6 Nov 2026. Undated: possibly outdated.
+175. <a id="o175"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Calculate Your Application Fee](https://visa.educationmalaysia.gov.my/student-visa/calculate-application-fees). Accessed 6 Nov 2026. Undated: possibly outdated.
+176. <a id="o176"></a>Ministry of Higher Education Malaysia, Department of Higher Education (JPT). [Senarai Daftar dan Statistik IPT Swasta](https://jpt.mohe.gov.my/portal/index.php/ms/ipt/ipt-swasta/25-senarai-daftar-dan-statistik-ipt-swasta). Accessed 7 Nov 2026. Undated: possibly outdated.
+177. <a id="o177"></a>Ministry of Higher Education Malaysia (KPT). [SiSPAA FAQ](https://mohe.spab.gov.my/eApps/system/index.do?showPage=faq). Accessed 7 Nov 2026. Undated: possibly outdated.
+178. <a id="o178"></a>Department of Higher Education (JPT), Ministry of Higher Education Malaysia. [Senarai Daftar IPTS Kelulusan KDN (Google Drive folder)](https://drive.google.com/drive/folders/1N-DgxcBzcTEIESu_A_CFuUG-B2HG1Wbz?usp=sharing). Accessed 7 Nov 2026. Undated: possibly outdated.
+179. <a id="o179"></a>Department of Higher Education (JPT), Ministry of Higher Education Malaysia. [Senarai Daftar IPTS Kelulusan KDN, Tahun 2026 (Google Drive folder)](https://drive.google.com/drive/folders/1T4zcDlJDA0QqoSh2pSGCif6_H88fH3bR). Accessed 7 Nov 2026. Undated: possibly outdated.
+180. <a id="o180"></a>Ministry of Higher Education Malaysia, Department of Higher Education (JPT), 20 Aug 2026. [Senarai Daftar IPTS yang mempunyai kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (aktif)](https://drive.google.com/uc?export=download&id=1TWLV4OOusvKBxpkaONVtm8QRziH1cpem). Accessed 7 Nov 2026.
+181. <a id="o181"></a>Ministry of Higher Education Malaysia, Department of Higher Education (JPT), 20 Aug 2026. [Senarai Daftar IPTS kelulusan pengambilan pelajar antarabangsa sehingga 31 Julai 2026 (tidak aktif)](https://drive.google.com/uc?export=download&id=1AqhXA38ZsZOJDE8UlsjUQFam0qMK-ox5). Accessed 7 Nov 2026.
+182. <a id="o182"></a>Malaysian Qualifications Agency (MQA). [Malaysian Qualifications Register (MQR): Search for Qualifications](https://www2.mqa.gov.my/mqr/english/ecarianakr.cfm). Accessed 6 Nov 2026. Undated: possibly outdated.
+183. <a id="o183"></a>Ministry of Education Malaysia (KPM), Private Education Division. [Bahagian Pendidikan Swasta](https://www.moe.gov.my/bp-swasta). Accessed 7 Nov 2026. Undated: possibly outdated.
+184. <a id="o184"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Required Documents (student visa)](https://visa.educationmalaysia.gov.my/guidelines/required-documents). Accessed 6 Nov 2026. Undated: possibly outdated.
+185. <a id="o185"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Refund Policy](https://visa.educationmalaysia.gov.my/legal/refund-policy). Accessed 6 Nov 2026. Undated: possibly outdated.
+186. <a id="o186"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Check Application Status (Track My Application)](https://visa.educationmalaysia.gov.my/student-visa/track-my-application). Accessed 6 Nov 2026. Undated: possibly outdated.
+187. <a id="o187"></a>Education Malaysia Global Services (EMGS), 19 Dec 2019. [How to apply for Student Visa through EMGS website](https://visa.educationmalaysia.gov.my/media/docs/Student_Visa_Application_User_Guide.pdf?v=1.0/). Accessed 7 Nov 2026. Possibly outdated.
+188. <a id="o188"></a>Immigration Department of Malaysia. [Kadar Bayaran Visa](https://www.imi.gov.my/index.php/perkhidmatan-utama/visa/kadar-bayaran-visa/). Accessed 6 Nov 2026. Undated: possibly outdated.
+189. <a id="o189"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education, 17 May 2023. [Personal Bond Requirements v1.2](https://visa.educationmalaysia.gov.my/media/cms_upload/Personal-Bond-Requirementsv1.2.pdf). Accessed 6 Nov 2026. Possibly outdated.
+190. <a id="o190"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [SEV Required Countries](https://visa.educationmalaysia.gov.my/guidelines/sev-required-countries). Accessed 6 Nov 2026. Undated: possibly outdated.
+191. <a id="o191"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Semakan Online (online status checks)](https://www.imi.gov.my/index.php/semakan-online/). Accessed 6 Nov 2026. Undated: possibly outdated.
+192. <a id="o192"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Contact Us](https://educationmalaysia.gov.my/get-in-touch/contact-us). Accessed 6 Nov 2026. Undated: possibly outdated.
+193. <a id="o193"></a>Immigration Department of Malaysia (MyVISA). [Verify Your eVISA](https://malaysiavisa.imi.gov.my/evisa/check-evisa). Accessed 6 Nov 2026. Undated: possibly outdated.
+194. <a id="o194"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [International Student Arrival Centre (ISAC)](https://educationmalaysia.gov.my/plan-your-studies/start-to-prepare/international-student-arrival-centre-(isac)). Accessed 6 Nov 2026. Undated: possibly outdated.
+195. <a id="o195"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Medical Screening](https://visa.educationmalaysia.gov.my/guidelines/medical-screening). Accessed 6 Nov 2026. Undated: possibly outdated.
+196. <a id="o196"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education. [Registered Malaysian Clinic](https://visa.educationmalaysia.gov.my/guidelines/registered-malaysian-clinic). Accessed 6 Nov 2026. Undated: possibly outdated.
+197. <a id="o197"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Pas Lawatan Sosial Jangka Panjang (Long-Term Social Visit Pass)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-lawatan/pas-lawatan-sosial/pas-lawatan-sosial-jangka-panjang/). Accessed 6 Nov 2026. Undated: possibly outdated.
+198. <a id="o198"></a>Education Malaysia Global Services (EMGS), under the Ministry of Higher Education, 23 Jun 2026. [Schedule of Fees for Student, Dependant and Graduate Pass Application (Lampiran B)](https://visa.educationmalaysia.gov.my/media/cms_upload/Schedule_fees_-_v1.8_2_.pdf). Accessed 6 Nov 2026.
+199. <a id="o199"></a>Bangladesh Police Headquarters. [Criminal Investigation Department (CID): contacts](https://police.portal.gov.bd/pages/static-pages/criminal-investigation-department-cid-pwa1iq-6a11308e53b3a668fb74e4a1). Accessed 7 Nov 2026. Undated: possibly outdated.
+200. <a id="o200"></a>Ministry of Expatriates' Welfare and Overseas Employment, 22 Sep 2026. [প্রবাসী বাংলাদেশিদের জন্য বিশেষ বিজ্ঞপ্তি (special notice for expatriate Bangladeshis: complaint cell), 22 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/994572d2-66cf-45d2-abb8-4f85179e0e18.pdf). Accessed 6 Nov 2026.
+201. <a id="o201"></a>Malaysia Civil Defence Force (APM). [999 Emergency Services](https://www.civildefence.gov.my/999-emergency-services/?lang=en). Accessed 7 Nov 2026. Undated: possibly outdated.
+202. <a id="o202"></a>Ministry of Higher Education Malaysia (KPT), 14 Jul 2025. [Sistem Pengurusan Aduan Awam (SiSPAA)](https://www.mohe.gov.my/hubungi/sispaa). Accessed 7 Nov 2026. Possibly outdated.
+203. <a id="o203"></a>Ministry of Higher Education Malaysia (KPT). [SiSPAA public complaints system, home page](https://mohe.spab.gov.my/eApps/system/index.do). Accessed 7 Nov 2026. Undated: possibly outdated.
+204. <a id="o204"></a>Ministry of Higher Education Malaysia (KPT). [SiSPAA new complaint page (without login)](https://mohe.spab.gov.my/eApps/sdmscasepool/SdmsCasePool/add.do). Accessed 7 Nov 2026. Undated: possibly outdated.
+205. <a id="o205"></a>Immigration Department of Malaysia (MyVISA), 6 Oct 2026. [MyVISA Terms & Conditions](https://malaysiavisa.imi.gov.my/terms-and-conditions). Accessed 6 Nov 2026.
+206. <a id="o206"></a>High Commission of Malaysia, New Delhi, 23 Jul 2026. [NOTICE: Temporary Unavailability of MyVISA Website](https://www.kln.gov.my/web/ind_new-delhi/post/notice-temporary-unavailability-of-myvisa-website). Accessed 6 Nov 2026.
+207. <a id="o207"></a>High Commission of Malaysia, New Delhi, 23 Jul 2026. [NOTICE: Resumption of MyVISA Website Services](https://www.kln.gov.my/web/ind_new-delhi/post/notice-resumption-of-myvisa-website-services). Accessed 6 Nov 2026.
+208. <a id="o208"></a>Immigration Department of Malaysia (MyVISA). [MyVISA eVISA portal notice for applications from Bangladesh (portal code text)](https://malaysiavisa.imi.gov.my/evisa/chunk-B4MCEPY6.js). Accessed 6 Nov 2026. Undated: possibly outdated.
+209. <a id="o209"></a>Immigration Department of Malaysia (MDAC). [MDAC Check Registration Info](https://imigresen-online.imi.gov.my/mdac/register?viewRegistration). Accessed 6 Nov 2026. Undated: possibly outdated.
+210. <a id="o210"></a>Immigration Department of Malaysia. [Imigran-Imigran Larangan](https://www.imi.gov.my/index.php/perkhidmatan-utama/syarat-kemasukan-ke-malaysia/imigran-imigran-larangan/). Accessed 6 Nov 2026. Undated: possibly outdated.
+211. <a id="o211"></a>Immigration Department of Malaysia. [Short Term Social Visit Pass](https://www.imi.gov.my/index.php/en/main-services/pass/visitor-pass/social-visit-pass/short-term-social-visit-pass/). Accessed 6 Nov 2026. Undated: possibly outdated.
+212. <a id="o212"></a>Immigration Department of Malaysia. [Visa Dengan Rujukan (VDR)](https://www.imi.gov.my/index.php/visa-dengan-rujukan-vdr/). Accessed 6 Nov 2026. Undated: possibly outdated.
+213. <a id="o213"></a>Immigration Department of Malaysia, 1 Aug 2023. [Senarai semakan permohonan Pas Lawatan Sosial - Visa Dengan Rujukan (VDR), with Form Imm.12, sponsor's declaration, security bond and sponsor information form](https://www.imi.gov.my/wp-content/uploads/2023/08/SENARAI-SEMAK-Borang-VDR.pdf). Accessed 7 Nov 2026. Possibly outdated.
+214. <a id="o214"></a>Immigration Department of Malaysia. [Borang Imm.12: Visit Pass Application Form](http://www.imi.gov.my/wp-content/uploads/2022/01/IMM12.pdf). Accessed 7 Nov 2026. Undated: possibly outdated.
+215. <a id="o215"></a>Ministry of Foreign Affairs Malaysia (Wisma Putra), 7 Jun 2023. [Attestation of Documents](https://www.kln.gov.my/web/guest/attestation-of-documents). Accessed 7 Nov 2026. Possibly outdated.
+216. <a id="o216"></a>Immigration Department of Malaysia. [Personal Bond (Regulation 18)](https://www.imi.gov.my/wp-content/uploads/2023/02/PERSONAL-BOND.pdf). Accessed 7 Nov 2026. Undated: possibly outdated.
+217. <a id="o217"></a>Immigration Department of Malaysia. [Alamat dan lokasi (addresses of headquarters and state offices)](https://www.imi.gov.my/index.php/hubungi-kami-2/hubungi-kami/). Accessed 7 Nov 2026. Undated: possibly outdated.
+218. <a id="o218"></a>Immigration Department of Malaysia. [Kadar Bayaran Security Bond](https://www.imi.gov.my/index.php/perkhidmatan-utama/visa/kadar-bayaran-security-bond/). Accessed 6 Nov 2026. Undated: possibly outdated.
+219. <a id="o219"></a>Immigration Department of Malaysia (MyVISA), 6 Oct 2026. [MyVISA FAQ: Visa With Reference, countries exempted from eVISA](https://malaysiavisa.imi.gov.my/faq#vdr-exempt-list). Accessed 7 Nov 2026.
+220. <a id="o220"></a>Government of Malaysia, MyGOV portal (malaysia.gov.my). [Keselamatan Siber](https://www.malaysia.gov.my/my/categories/keselamatan--komuniti/keselamatan-siber). Accessed 7 Nov 2026. Undated: possibly outdated.
+221. <a id="o221"></a>Malaysian Anti-Corruption Commission (MACC/SPRM). [Report Corruption](https://www.sprm.gov.my/index.php?page_id=100&language=en). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 24 Jun 2024: [https://web.archive.org/web/20240624004114/https://www.sprm.gov.my/index.php?page_id=100&language=en](https://web.archive.org/web/20240624004114/https://www.sprm.gov.my/index.php?page_id=100&language=en). Undated: possibly outdated.
+222. <a id="o222"></a>Immigration Department of Malaysia, 15 Sep 2026. [Soalan Lazim Pas Lawatan Ikhtisas-Pakar](https://esd.imi.gov.my/portal/faq/LAMPIRAN-A-F.A.Q-PLIK-PAKAR.pdf). Accessed 6 Nov 2026.
+223. <a id="o223"></a>Immigration Department of Malaysia, 28 Oct 2022. [Soalan lazim PLS@XPATS (Lampiran B)](https://www.imi.gov.my/wp-content/uploads/2022/10/LAMPIRAN-B-F.A.Q-PLSXPATS.pdf). Accessed 7 Nov 2026. Possibly outdated.
+224. <a id="o224"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [Professional Visit Pass](https://esd.imi.gov.my/portal/expatriates/myxpats/key-services/professional-visit-pass/). Accessed 6 Nov 2026. Undated: possibly outdated.
+225. <a id="o225"></a>Malaysia Healthcare Travel Council (press release, carried by Utusan Malaysia), 19 Aug 2026. [Malaysia and Bangladesh translate leaders' commitment into healthcare cooperation](https://www.utusan.com.my/?p=1413933). Accessed 7 Nov 2026.
+226. <a id="o226"></a>Malaysia Healthcare Travel Council. [Get ready for treatment (pre-treatment guide)](https://malaysiahealthcare.org/pre-treatment). Accessed 6 Nov 2026. Undated: possibly outdated.
+227. <a id="o227"></a>Malaysia Healthcare Travel Council (MHTC). [Special Lane Information / Medical Visa](https://malaysiahealthcare.org/special-lane). Accessed 6 Nov 2026. Undated: possibly outdated.
+228. <a id="o228"></a>Malaysia Healthcare Travel Council. [Concierge Services](https://malaysiahealthcare.org/concierge-service). Accessed 7 Nov 2026. Undated: possibly outdated.
+229. <a id="o229"></a>Immigration Department of Malaysia, 1 Nov 2023. [Senarai semak permohonan Pas Lawatan (Sosial) kes rawatan](https://www.imi.gov.my/wp-content/uploads/2023/11/SENARAI-SEMAK-KES-RAWATAN-10-1.pdf). Accessed 7 Nov 2026. Possibly outdated.
+230. <a id="o230"></a>Immigration Department of Malaysia. [Borang Im.38: Permohonan untuk Visa](http://www.imi.gov.my/wp-content/uploads/2022/01/IM38.pdf). Accessed 7 Nov 2026. Undated: possibly outdated.
+231. <a id="o231"></a>Ministry of Health Malaysia, Medical Practice Division. [FAQ CKAPS (Private Medical Practice Control Section)](https://hq.moh.gov.my/medicalprac/faq-ckaps/). Accessed 7 Nov 2026. Undated: possibly outdated.
+232. <a id="o232"></a>Ministry of Health Malaysia, Medical Practice Division. [Hubungi Kami](https://hq.moh.gov.my/medicalprac/elementor-1583/). Accessed 7 Nov 2026. Undated: possibly outdated.
+233. <a id="o233"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 1 Jul 2025. [JTKSM approval letter application and MYFutureJobs advertisement acknowledgement via Xpats Gateway](https://esd.imi.gov.my/portal/latest-news/announcement/announcement-252-eppax-mfj/). Accessed 6 Nov 2026. Possibly outdated.
+234. <a id="o234"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 2 Jul 2025. [FAQs on Xpats Gateway V3](https://esd.imi.gov.my/portal/pdf/FAQs_XPATS_GATEWAY_V3.pdf). Accessed 6 Nov 2026. Possibly outdated.
+235. <a id="o235"></a>Expatriate Services Division (ESD), Immigration Department of Malaysia, 14 Apr 2025. [ESD Online Guidebook V6 2025](https://esd.imi.gov.my/portal/pdf/ESD_Online_Guidebook_V6_2025_(14042025).pdf). Accessed 6 Nov 2026. Possibly outdated.
+236. <a id="o236"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 10 Jul 2025. [Endorsement payment table v13](https://esd.imi.gov.my/portal/pdf/payment-table-v13.pdf). Accessed 6 Nov 2026. Possibly outdated.
+237. <a id="o237"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD), 30 Aug 2024. [Personal Bond and Security Bond Rates (v5)](https://esd.imi.gov.my/portal/pdf/personal-security-bond-rates-v5-(300824).pdf). Accessed 6 Nov 2026. Possibly outdated.
+238. <a id="o238"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Tk 3 lakh financial grant (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 6 Nov 2026.
+239. <a id="o239"></a>Immigration Department of Malaysia. [Pas Lawatan Ikhtisas - Pakar (PLIK-Pakar)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-lawatan-ikhtisas-pakar/). Accessed 6 Nov 2026. Undated: possibly outdated.
+240. <a id="o240"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [FAQs - MYXpats Centre](https://esd.imi.gov.my/portal/faq/myxpats/). Accessed 6 Nov 2026. Undated: possibly outdated.
+241. <a id="o241"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [Contact us](https://esd.imi.gov.my/portal/about-us/contact-us). Accessed 6 Nov 2026. Undated: possibly outdated.
+242. <a id="o242"></a>Immigration Department of Malaysia. [Pas Lawatan Ikhtisas](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-lawatan-ikhtisas/). Accessed 6 Nov 2026. Undated: possibly outdated.
+243. <a id="o243"></a>Immigration Department of Malaysia. [Types of Visas](https://www.imi.gov.my/index.php/en/main-services/visa/types-of-visas/). Accessed 6 Nov 2026. Undated: possibly outdated.
+244. <a id="o244"></a>High Commission of Malaysia, New Delhi, 7 Jul 2026. [Transit Visa](https://www.kln.gov.my/web/ind_new-delhi/post/transit-visa). Accessed 6 Nov 2026.
+245. <a id="o245"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Syarat-syarat Kemasukan Bagi Penumpang Anak Kapal (Pelaut) (Entry requirements for ship crew)](https://www.imi.gov.my/index.php/perkhidmatan-utama/syarat-kemasukan-ke-malaysia/syarat-syarat-kemasukan-bagi-penumpang-anak-kapal-pelaut/). Accessed 6 Nov 2026. Undated: possibly outdated.
+246. <a id="o246"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [Employment Pass (EP)](https://esd.imi.gov.my/portal/expatriates/myxpats/key-services/employment-pass/). Accessed 6 Nov 2026. Undated: possibly outdated.
+247. <a id="o247"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [MYXpats key services](https://esd.imi.gov.my/portal/expatriates/myxpats/key-services/). Accessed 6 Nov 2026. Undated: possibly outdated.
+248. <a id="o248"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Pas Penggajian (Employment Pass)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-penggajian-2/). Accessed 6 Nov 2026. Undated: possibly outdated.
+249. <a id="o249"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD). [FAQ: Xpats Gateway](https://esd.imi.gov.my/portal/faq/xpats-gateway/). Accessed 6 Nov 2026. Undated: possibly outdated.
+250. <a id="o250"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 12 Feb 2026. [FAQ Revised Expatriate Salary Policy effective 1 June 2026](https://esd.imi.gov.my/portal/pdf/Revised_Expatriate_Salary_Policy_FAQ.pdf). Accessed 6 Nov 2026.
+251. <a id="o251"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 8 Jul 2025. [Visa charges (Appendix C)](https://esd.imi.gov.my/portal/pdf/visacharges-rates-v2.pdf). Accessed 6 Nov 2026. Possibly outdated.
+252. <a id="o252"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats, 10 Sep 2024. [FAQ Revision Fee](https://esd.imi.gov.my/portal/faq/FAQ_REVISION_FEE.pdf). Accessed 6 Nov 2026. Possibly outdated.
+253. <a id="o253"></a>Expatriate Services Division (ESD), Immigration Department of Malaysia. [Dependant Pass](https://esd.imi.gov.my/portal/expatriates/myxpats/key-services/employment-pass/dependant-pass/). Accessed 6 Nov 2026. Undated: possibly outdated.
+254. <a id="o254"></a>Ministry of Foreign Affairs, Bangladesh, 24 Aug 2022. [Citizen's Charter (consular attestation services), linked from the Bangladesh High Commission Kuala Lumpur site](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kualalumpur-mofa/2024/12/bb985e372a7a4990894679c5643b2f20.pdf). Accessed 7 Nov 2026. Possibly outdated.
+255. <a id="o255"></a>Bangladesh High Commission, Kuala Lumpur, 1 Dec 2024. [Revised Consular Fees Chart (attestation)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kualalumpur-mofa/2024/12/523c275a2f034af68c7af2c8e335c193.pdf). Accessed 7 Nov 2026. Possibly outdated.
+256. <a id="o256"></a>Bangladesh High Commission, Kuala Lumpur, 20 Jan 2026. [Consular Fee Chart](https://kualalumpur.mofa.gov.bd/pages/static-pages/695266a235ce18e1c05aa7d5). Accessed 6 Nov 2026.
+257. <a id="o257"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [MYXpats Centre overview](https://esd.imi.gov.my/portal/expatriates/myxpats/). Accessed 6 Nov 2026. Undated: possibly outdated.
+258. <a id="o258"></a>Expatriate Services Division, Immigration Department of Malaysia, 22 Oct 2026. [ESD Online enhancement: Permission to Study and Permission to Work at a Second Location](https://esd.imi.gov.my/portal/latest-news/announcement/pts-enhancement-2026/). Accessed 7 Nov 2026.
+259. <a id="o259"></a>Ministry of Finance Malaysia, 9 Oct 2026. [Ucapan Belanjawan 2027 (Budget 2027 speech, Malay)](https://belanjawan.mof.gov.my/pdf/belanjawan2027/ucapan/ub27.pdf). Accessed 7 Nov 2026.
+260. <a id="o260"></a>Immigration Department of Malaysia, Feb 2022. [Permohonan Pengesahan Pas bagi Tujuan Perkahwinan Warganegara Asing (form to confirm a foreigner's pass before marriage)](https://www.imi.gov.my/wp-content/uploads/2022/02/Borang-Pengesahan-Pas-Bagi-Tujuan-Perkahwinan-Dengan-Warganegara-Asing.pdf). Accessed 7 Nov 2026. Possibly outdated.
+261. <a id="o261"></a>Immigration Department of Malaysia. [Terms and conditions of permission to work for spouses of citizens (Syarat dan Peraturan Kebenaran Bekerja Pasangan Warganegara)](https://www.imi.gov.my/index.php/syarat-dan-peraturan-kebenaran-bekerja-pasangan-warganegara/). Accessed 6 Nov 2026. Undated: possibly outdated.
+262. <a id="o262"></a>Immigration Department of Malaysia. [Permohonan Lanjutan Bagi Suami/Isteri Kepada Warganegara](https://www.imi.gov.my/index.php/permohonan-lanjutan-bagi-suami-isteri-kepada-warganegara/). Accessed 6 Nov 2026. Undated: possibly outdated.
+263. <a id="o263"></a>Immigration Department of Malaysia. [Permohonan Baru Isteri atau Suami kepada Warganegara](https://www.imi.gov.my/index.php/permohonan-baru-isteri-atau-suami-kepada-warganegara/). Accessed 6 Nov 2026. Undated: possibly outdated.
+264. <a id="o264"></a>Immigration Department of Malaysia. [SISPAA public complaints system, Immigration Department](https://imi.spab.gov.my/eApps/system/index.do). Accessed 7 Nov 2026. Undated: possibly outdated.
+265. <a id="o265"></a>Immigration Department of Malaysia. [Aduan salah laku warga Imigresen (complaints about Immigration officers' misconduct)](https://www.imi.gov.my/index.php/hebahan_warga/hebahan-saluran-aduan-integriti-pegawai-jim/). Accessed 7 Nov 2026. Undated: possibly outdated.
+266. <a id="o266"></a>Immigration Department of Malaysia. [Pas Residen](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-residen/). Accessed 6 Nov 2026. Undated: possibly outdated.
+267. <a id="o267"></a>Immigration Department of Malaysia, 28 Oct 2022. [SOALAN LAZIM PLS@XPATS (FAQ page; quick links and HQ contact)](https://www.imi.gov.my/index.php/faq_brjim/soalan-lazim-plsxpats/#fc). Accessed 7 Nov 2026. Possibly outdated.
+268. <a id="o268"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H Requirements and Regulations](https://www.mm2h.gov.my/apply/guidelines). Accessed 6 Nov 2026.
+269. <a id="o269"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H SEZ/SFZ](https://www.mm2h.gov.my/category/sez). Accessed 6 Nov 2026.
+270. <a id="o270"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H Category Overview](https://www.mm2h.gov.my/category/overview). Accessed 6 Nov 2026.
+271. <a id="o271"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H Silver](https://www.mm2h.gov.my/category/silver). Accessed 6 Nov 2026.
+272. <a id="o272"></a>Bangladesh Bank, 29 Oct 2026. [FEPD-2 Circular No. 09: consolidated circular on foreign exchange regulations](https://www.bb.org.bd/mediaroom/circulars/fepd-2/oct292026fepd-209e.pdf). Accessed 6 Nov 2026.
+273. <a id="o273"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [Licensed MM2H agents](https://www.mm2h.gov.my/agencies). Accessed 6 Nov 2026.
+274. <a id="o274"></a>Ministry of Tourism, Arts and Culture (MOTAC), 6 Aug 2025. [Hebahan Penggunaan Sistem Pengurusan Maklumat MM2H](https://www.motac.gov.my/wp-content/uploads/2025/12/Pengumuman-Terkini-Sistem-MM2H.pdf). Accessed 6 Nov 2026. Possibly outdated.
+275. <a id="o275"></a>Ministry of Tourism, Arts and Culture (MOTAC), 28 May 2025. [Pengumuman Terkini Program MM2H](https://www.motac.gov.my/wp-content/uploads/2025/12/Pengumuman-Terkini-Program-MM2H.pdf). Accessed 6 Nov 2026. Possibly outdated.
+276. <a id="o276"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H Platinum](https://www.mm2h.gov.my/category/platinum). Accessed 6 Nov 2026.
+277. <a id="o277"></a>Ministry of Tourism, Arts and Culture (MOTAC), 10 Feb 2026. [MM2H Gold](https://www.mm2h.gov.my/category/gold). Accessed 6 Nov 2026.
+278. <a id="o278"></a>Ministry of Tourism, Arts and Culture Malaysia. [SISPAA public complaints system, MOTAC](https://motac.spab.gov.my/eApps/system/index.do). Accessed 7 Nov 2026. Undated: possibly outdated.
+279. <a id="o279"></a>Malaysia Digital Economy Corporation (MDEC). [DE Rantau Nomad Pass](https://mdec.my/derantau). Accessed 6 Nov 2026. Undated: possibly outdated.
+280. <a id="o280"></a>Malaysia Digital Economy Corporation (MDEC), 1 Nov 2026. [DE Rantau Pass FAQ Version 11.0](https://mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf). Accessed 6 Nov 2026.
+281. <a id="o281"></a>Malaysia Digital Economy Corporation (MDEC), 21 Oct 2026. [Enhanced DE Rantau Nomad Pass Framework FAQ](https://mdec.my/api/media/file/Enhanced-DERantau-Pass%20Framework-FAQ-v1_%20NM.pdf). Accessed 6 Nov 2026.
+282. <a id="o282"></a>Malaysia Digital Economy Corporation (MDEC), 5 Nov 2025. [Mandatory requirements for remote worker](https://mdec.my/api/media/file/251105%20Mandatory%20Documents%20for%20Remote%20Worker%20Final%20v1.pdf). Accessed 6 Nov 2026. Possibly outdated.
+283. <a id="o283"></a>MDEC, 5 Nov 2025. [Mandatory Requirements for Freelancer (DE Rantau)](https://mdec.my/api/media/file/251105%20Mandatory%20Documents%20for%20Freelancer%20Final%20V1.pdf). Accessed 6 Nov 2026. Possibly outdated.
+284. <a id="o284"></a>Malaysia Digital Economy Corporation (MDEC). [Contact Us](https://mdec.my/contact-us). Accessed 7 Nov 2026. Undated: possibly outdated.
+285. <a id="o285"></a>Talent Corporation Malaysia Berhad (TalentCorp). [Residence Pass-Talent (RP-T)](https://www.talentcorp.com.my/our-initiatives/for-professionals/rpt/). Accessed 6 Nov 2026. Undated: possibly outdated.
+286. <a id="o286"></a>Talent Corporation Malaysia Berhad (TalentCorp), 30 Mar 2026. [Residence Pass-Talent (RP-T): Frequently Asked Questions](https://rpt.talentcorp.com.my/frequently-asked-questions/). Accessed 7 Nov 2026.
+287. <a id="o287"></a>Talent Corporation Malaysia Berhad (TalentCorp), 17 Mar 2026. [Residence Pass-Talent (RP-T): Fees](https://rpt.talentcorp.com.my/fees/). Accessed 7 Nov 2026.
+288. <a id="o288"></a>Malaysia Digital Economy Corporation (MDEC). [Malaysia Tech Entrepreneur Programme (MTEP)](https://mdec.my/mtep). Accessed 6 Nov 2026. Undated: possibly outdated.
+289. <a id="o289"></a>Immigration Department of Malaysia, Expatriate Services Division (ESD) / MYXpats. [FAQs - Investor Pass](https://esd.imi.gov.my/portal/faq/investor-pass/). Accessed 6 Nov 2026. Undated: possibly outdated.
+290. <a id="o290"></a>Immigration Department of Malaysia, Expatriate Services Division. [Xpats Gateway](https://xpatsgateway.com.my/). Accessed 6 Nov 2026. Undated: possibly outdated.
+291. <a id="o291"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia), 4 Sep 2025. [Frequently Asked Questions: Malaysia Premium Visa Programme (PVIP)](https://imigresen-online.imi.gov.my/eservices/doc/FAQ_PVIP.pdf). Accessed 6 Nov 2026. Possibly outdated.
+292. <a id="o292"></a>Immigration Department of Malaysia. [Official portal landing page](https://www.imi.gov.my/). Accessed 6 Nov 2026. Undated: possibly outdated.
+293. <a id="o293"></a>Immigration Department of Malaysia. [PLS@Xpats portal](https://mtp.imi.gov.my/plsXpats). Accessed 6 Nov 2026. Undated: possibly outdated.
+294. <a id="o294"></a>Immigration Department of Malaysia. [Permit Masuk](https://www.imi.gov.my/index.php/perkhidmatan-utama/permit-masuk/). Accessed 6 Nov 2026. Undated: possibly outdated.
+295. <a id="o295"></a>Immigration Department of Malaysia, Ministry of Human Resources and TalentCorp, 1 Oct 2026. [Garis Panduan Permohonan Permit Masuk di bawah Kategori Returning Expert Programme (REP)](https://www.imi.gov.my/wp-content/uploads/2026/11/GARIS-PANDUAN-REP.pdf). Accessed 6 Nov 2026.
+296. <a id="o296"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [MACS](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/masc-my/). Accessed 6 Nov 2026. Undated: possibly outdated.
+297. <a id="o297"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia). [Pas Lawatan Sosial Jangka Pendek (short-term Social Visit Pass)](https://www.imi.gov.my/index.php/perkhidmatan-utama/pas/pas-lawatan/pas-lawatan-sosial/pas-lawatan-sosial-jangka-pendek/). Accessed 6 Nov 2026. Undated: possibly outdated.
+298. <a id="o298"></a>Education Malaysia Global Services (EMGS). [Paths after university](https://educationmalaysia.gov.my/living-in-malaysia/careers/paths-after-university). Accessed 6 Nov 2026. Undated: possibly outdated.
+299. <a id="o299"></a>UNHCR Malaysia, 2 Jul 2026. [Refugee Status Determination](https://help.unhcr.org/malaysia/refugee-status-determination/). Accessed 6 Nov 2026.
+300. <a id="o300"></a>UNHCR Malaysia, 22 May 2026. [Cultural orientation (Laws and rights in Malaysia)](https://help.unhcr.org/malaysia/assistance-and-support/cultural-orientation/). Accessed 6 Nov 2026.
+301. <a id="o301"></a>UNHCR Malaysia, 17 Jul 2026. [Registering with UNHCR](https://help.unhcr.org/malaysia/registration-and-documentation/registering-with-unhcr/). Accessed 6 Nov 2026.
+302. <a id="o302"></a>UNHCR Malaysia, 21 Oct 2026. [Registration application guide](https://help.unhcr.org/malaysia/registration-and-documentation/registration-application-guide/). Accessed 6 Nov 2026.
+303. <a id="o303"></a>UNHCR Malaysia, Dec 2024. [UNHCR Verify Plus mobile application booklet](https://help.unhcr.org/malaysia/wp-content/uploads/sites/136/2026/06/2024-12_Verify-Plus_Digital-Version-A4_English.pdf). Accessed 6 Nov 2026. Possibly outdated.
+304. <a id="o304"></a>National Registration Department of Malaysia (Jabatan Pendaftaran Negara, JPN). [Pendaftaran Lewat Kelahiran (Semenanjung) (late birth registration, Peninsula)](https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-lewat-kelahiran-semenanjung/). Accessed 6 Nov 2026. Undated: possibly outdated.
+305. <a id="o305"></a>Jabatan Pendaftaran Negara. [Direktori Cawangan (JPN branch directory)](https://www.jpn.gov.my/hubungi-kami/direktori-cawangan/). Accessed 7 Nov 2026. Undated: possibly outdated.
+306. <a id="o306"></a>Jabatan Pendaftaran Negara. [Waktu Operasi Kaunter (JPN counter hours)](https://www.jpn.gov.my/hubungi-kami/waktu-operasi-kaunter/). Accessed 7 Nov 2026. Undated: possibly outdated.
+307. <a id="o307"></a>National Registration Department of Malaysia (Jabatan Pendaftaran Negara, JPN). [Permohonan Taraf Kewarganegaraan Perkara 14 (Kelahiran Dalam Negara) (citizenship status confirmation, born in Malaysia)](https://www.jpn.gov.my/perkhidmatan/warganegara/permohonan-taraf-kewarganegaraan-di-bawah-perkara-14-perlembagaan-persekutuan-kewarganegaraan-kelahiran-dalam-negara/). Accessed 6 Nov 2026. Undated: possibly outdated.
+308. <a id="o308"></a>Attorney General's Chambers, Laws of Malaysia, 30 Nov 2025. [Federal Constitution, reprint as at 30 November 2025](https://lom.agc.gov.my/). Accessed 6 Nov 2026. Possibly outdated.
+309. <a id="o309"></a>Bangladesh High Commission, Kuala Lumpur, 11 Aug 2026. [Consular Services](https://www.bdhckl.gov.bd/consular-services/). Accessed 6 Nov 2026.
+310. <a id="o310"></a>Ministry of Foreign Affairs, Bangladesh. [e-Apostille: A Digital Initiative for Document Authentication](https://mofa-servicedirectory.apostille.mygov.bd/eapostille). Accessed 7 Nov 2026. Undated: possibly outdated.
+311. <a id="o311"></a>Bangladesh High Commission, London. [Birth Registration](https://bhclondon.org.uk/birth-registration). Accessed 7 Nov 2026. Undated: possibly outdated.
+312. <a id="o312"></a>Bangladesh High Commission, Kuala Lumpur, 28 May 2024. [Newborn Baby - E-Passport (ePP) application information](https://kualalumpur.mofa.gov.bd/pages/static-pages/6952667535ce18e1c05a9403). Accessed 6 Nov 2026. Possibly outdated.
+313. <a id="o313"></a>Department of Immigration and Passports, Bangladesh, 3 Jun 2026. [e-Passport portal: Check status](https://www.epassport.gov.bd/authorization/application-status). Accessed 7 Nov 2026.
+314. <a id="o314"></a>Bank Negara Malaysia. [About Money Services Business](https://www.bnm.gov.my/about-money-services-business). Accessed 7 Nov 2026. Undated: possibly outdated.
+315. <a id="o315"></a>World Bank, 1 Sep 2025. [Remittance Prices Worldwide: Malaysia to Bangladesh (Q3 2025)](https://remittanceprices.worldbank.org/corridor/MY/BD). Accessed 6 Nov 2026. Possibly outdated.
+316. <a id="o316"></a>Bank Negara Malaysia. [MSB Operators (lists of licensees and approved agents)](https://www.bnm.gov.my/msb-operators). Accessed 6 Nov 2026. Undated: possibly outdated.
+317. <a id="o317"></a>Bank Negara Malaysia. [FAQs (money services business)](https://www.bnm.gov.my/faqs-). Accessed 6 Nov 2026. Undated: possibly outdated.
+318. <a id="o318"></a>Bank Negara Malaysia, 21 Oct 2026. [MSB licensees list (as at 21 Oct 2026)](https://www.bnm.gov.my/regulations/fsp-directory/msb-licensees). Accessed 6 Nov 2026.
+319. <a id="o319"></a>Bank Negara Malaysia. [Lodge Complaint (complaint steps)](https://www.bnm.gov.my/contact-us/lodge-complaint). Accessed 7 Nov 2026. Undated: possibly outdated.
+320. <a id="o320"></a>Immigration Department of Malaysia (Jabatan Imigresen Malaysia), Sep 2026. [Program Repatriasi Migran 2.0 poster (1 May 2026 - 31 May 2027)](https://www.imi.gov.my/wp-content/uploads/2026/09/PRM-2.0_1-1.jpg). Accessed 6 Nov 2026.
+321. <a id="o321"></a>Bangladesh High Commission, Kuala Lumpur, 14 Jan 2026. [Consular fee notice (কনস্যুলার ফি সংক্রান্ত বিজ্ঞপ্তি), 14 January 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-kualalumpur-mofa/2026/0/a8266ef6-c377-44b0-929c-f640ba700101.pdf). Accessed 6 Nov 2026.
+322. <a id="o322"></a>Bangladesh High Commission, Kuala Lumpur, 6 Apr 2023. [Travel Permit (TP)](https://kualalumpur.mofa.gov.bd/pages/static-pages/695266b235ce18e1c05aad3c). Accessed 6 Nov 2026. Possibly outdated.
+323. <a id="o323"></a>Ministry of Home Affairs Malaysia (KDN). [KDN eApps info page (HQ address)](https://moha.spab.gov.my/eApps/web/info/moha/login_en.html). Accessed 7 Nov 2026. Undated: possibly outdated.
+324. <a id="o324"></a>Wage Earners' Welfare Board, 16 Sep 2026. [Citizen's Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 6 Nov 2026.
+325. <a id="o325"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Migrant worker insurance (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dbcb933eb65569e0c955). Accessed 6 Nov 2026.
+326. <a id="o326"></a>PERKESO (Social Security Organisation, Malaysia). [Panel Clinic: Employment Injury Treatment Programme](https://www.perkeso.gov.my/en/our-services/medical-recovery/panel-clinics.html). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 12 Jul 2026: [https://web.archive.org/web/20260712183743/https://perkeso.gov.my/en/our-services/medical-recovery/panel-clinics.html](https://web.archive.org/web/20260712183743/https://perkeso.gov.my/en/our-services/medical-recovery/panel-clinics.html). Undated: possibly outdated.
+327. <a id="o327"></a>PERKESO (Social Security Organisation, Malaysia). [List of eligible PERKESO panel clinics (Selangor)](https://www.perkeso.gov.my/images/Klinik_Panel/Senarai_Klinik/SENARAI_KLINIK_PANEL_SELANGOR.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 9 Sep 2024: [https://web.archive.org/web/20240909082523/https://www.perkeso.gov.my/images/Klinik_Panel/Senarai_Klinik/SENARAI_KLINIK_PANEL_SELANGOR.pdf](https://web.archive.org/web/20240909082523/https://www.perkeso.gov.my/images/Klinik_Panel/Senarai_Klinik/SENARAI_KLINIK_PANEL_SELANGOR.pdf). Undated: possibly outdated.
+328. <a id="o328"></a>PERKESO (Social Security Organisation, Malaysia), 10 Jul 2025. [Application document checklist: Foreign Worker Notice and Benefit Claim Details Form [34-PA]](https://www.perkeso.gov.my/images/pekerja_asing/bm/borang/100725-SENARAI_SEMAK-BORANG_34-PEKERJA_ASINGBORANG_BUTIRAN_NOTIS_DAN_TUNTUTAN_FAEDAH_PEKERJA_ASING_34-PA.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 17 Oct 2026: [https://web.archive.org/web/20261017061537/https://www.perkeso.gov.my/images/pekerja_asing/bm/borang/100725-SENARAI_SEMAK-BORANG_34-PEKERJA_ASINGBORANG_BUTIRAN_NOTIS_DAN_TUNTUTAN_FAEDAH_PEKERJA_ASING_34-PA.pdf](https://web.archive.org/web/20261017061537/https://www.perkeso.gov.my/images/pekerja_asing/bm/borang/100725-SENARAI_SEMAK-BORANG_34-PEKERJA_ASINGBORANG_BUTIRAN_NOTIS_DAN_TUNTUTAN_FAEDAH_PEKERJA_ASING_34-PA.pdf). Possibly outdated.
+329. <a id="o329"></a>PERKESO (Social Security Organisation, Malaysia). [Forms](https://www.perkeso.gov.my/en/about-us/source/forms.html). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 12 Jul 2026: [https://web.archive.org/web/20260712180023/https://perkeso.gov.my/en/about-us/source/forms.html](https://web.archive.org/web/20260712180023/https://perkeso.gov.my/en/about-us/source/forms.html). Undated: possibly outdated.
+330. <a id="o330"></a>PERKESO (Social Security Organisation, Malaysia), 29 Jun 2026. [Form 34-PA: Foreign Worker Notice and Benefit Claim Details Form (amendment 2/2026)](https://www.perkeso.gov.my/images/borang/Borang34/290626-BORANG_34-PA.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 12 Aug 2026: [https://web.archive.org/web/20260812154050/https://www.perkeso.gov.my/images/borang/Borang34/290626-BORANG_34-PA.pdf](https://web.archive.org/web/20260812154050/https://www.perkeso.gov.my/images/borang/Borang34/290626-BORANG_34-PA.pdf).
+331. <a id="o331"></a>PERKESO (Social Security Organisation, Malaysia). [Contact information](https://www.perkeso.gov.my/en/contact-us/pejabat-perkeso-new/contact-info.html). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 10 Jul 2026: [https://web.archive.org/web/20260710032720/https://www.perkeso.gov.my/en/contact-us/pejabat-perkeso-new/contact-info.html](https://web.archive.org/web/20260710032720/https://www.perkeso.gov.my/en/contact-us/pejabat-perkeso-new/contact-info.html). Undated: possibly outdated.
+332. <a id="o332"></a>PERKESO (Social Security Organisation, Malaysia), 1 Feb 2019. [Employees' Social Security Act 1969 (Act 4), as at 1 February 2019](https://www.perkeso.gov.my/images/imej/akta_dan_peraturan/Act%204-As%20at%201_Feb_2019.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 28 Jul 2026: [https://web.archive.org/web/20260728052915/https://www.perkeso.gov.my/images/imej/akta_dan_peraturan/Act%204-As%20at%201_Feb_2019.pdf](https://web.archive.org/web/20260728052915/https://www.perkeso.gov.my/images/imej/akta_dan_peraturan/Act%204-As%20at%201_Feb_2019.pdf). Possibly outdated.
+333. <a id="o333"></a>Labour Department of Peninsular Malaysia (JTKSM). [Head office and branch addresses](https://jtksm.mohr.gov.my/ms/hubungi-kami/alamat-ibu-pejabat-dan-cawangan). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 2 Apr 2026: [https://web.archive.org/web/20260402043057/https://jtksm.mohr.gov.my/ms/hubungi-kami/alamat-ibu-pejabat-dan-cawangan](https://web.archive.org/web/20260402043057/https://jtksm.mohr.gov.my/ms/hubungi-kami/alamat-ibu-pejabat-dan-cawangan). Undated: possibly outdated.
+334. <a id="o334"></a>International Labour Organization. [Representation procedure (article 24 of the ILO Constitution)](https://www.ilo.org/international-labour-standards/ilo-supervisory-system-regular-supervision/applying-and-promoting-international-labour-standards/representation-procedure-art24). Accessed 7 Nov 2026. Undated: possibly outdated.
+335. <a id="o335"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Bringing home injured and sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e05e933eb65569e26b8b). Accessed 6 Nov 2026.
+336. <a id="o336"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 6 Nov 2026.
+337. <a id="o337"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Financial help for injured/sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 6 Nov 2026.
+338. <a id="o338"></a>myGov (Government of Bangladesh), for the Wage Earners' Welfare Board. [Application to bring home a migrant worker's body (Wage Earners' Welfare Board)](https://www.mygov.bd/services/?id=BDGS-1638167134). Accessed 7 Nov 2026. Undated: possibly outdated.
+339. <a id="o339"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 6 Nov 2026.
+340. <a id="o340"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help with local burial abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db9e933eb65569e0b57c). Accessed 6 Nov 2026.
+341. <a id="o341"></a>myGov (Government of Bangladesh), Wage Earners' Welfare Board service. [Application for permission to bury a migrant worker's body in the destination country](https://www.mygov.bd/services/info?id=BDGS-1638246958). Accessed 7 Nov 2026. Undated: possibly outdated.
+342. <a id="o342"></a>Bangladesh High Commission, Kuala Lumpur, 6 Apr 2023. [NOC for the repatriation of mortal remains](https://kualalumpur.mofa.gov.bd/pages/static-pages/6952669235ce18e1c05aa1de). Accessed 6 Nov 2026. Possibly outdated.
+343. <a id="o343"></a>PERKESO (Social Security Organisation, Malaysia), 3 Jan 2022. [Foreign Worker's Funeral Repatriation Cost Claim Form (PPJ), amendment 1/2022](https://www.perkeso.gov.my/images/pekerja_asing/en/form/030122_-_Borang_Tuntutan_Kos_Penghantaran_Pulang_Jenazah_Pindaan_1-2022.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 11 Jun 2024: [https://web.archive.org/web/20240611002518/https://perkeso.gov.my/images/pekerja_asing/en/form/030122_-_Borang_Tuntutan_Kos_Penghantaran_Pulang_Jenazah_Pindaan_1-2022.pdf](https://web.archive.org/web/20240611002518/https://perkeso.gov.my/images/pekerja_asing/en/form/030122_-_Borang_Tuntutan_Kos_Penghantaran_Pulang_Jenazah_Pindaan_1-2022.pdf). Possibly outdated.
+344. <a id="o344"></a>PERKESO (Social Security Organisation, Malaysia), 20 Feb 2020. [Document checklist for the Funeral Repatriation Cost Claim Form (PPJ)](https://www.perkeso.gov.my/images/pekerja_asing/en/checklist/3.20022020_Senarai_semak_dokumen_permohonan_borang_tuntutan_kos_penghantaran_pulang_jenazah_PPJ.pdf). Accessed 7 Nov 2026. Archived copy, Wayback Machine, 12 Jun 2024: [https://web.archive.org/web/20240612161744/https://perkeso.gov.my/images/pekerja_asing/en/checklist/3.20022020_Senarai_semak_dokumen_permohonan_borang_tuntutan_kos_penghantaran_pulang_jenazah_PPJ.pdf](https://web.archive.org/web/20240612161744/https://perkeso.gov.my/images/pekerja_asing/en/checklist/3.20022020_Senarai_semak_dokumen_permohonan_borang_tuntutan_kos_penghantaran_pulang_jenazah_PPJ.pdf). Possibly outdated.
+345. <a id="o345"></a>myGov (Government of Bangladesh), Wage Earners' Welfare Board service. [Application for legal help abroad](https://www.mygov.bd/services/info?id=BDGS-1638179893). Accessed 7 Nov 2026. Undated: possibly outdated.
+346. <a id="o346"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help through labour welfare wings (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dd0e933eb65569e1356c). Accessed 6 Nov 2026.
+347. <a id="o347"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 6 Nov 2026.
+348. <a id="o348"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 6 Nov 2026.
+349. <a id="o349"></a>Wage Earners' Welfare Board, 1 Jan 2026. [Notice to migrant workers on insurance (image) (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/1/765079f5-04a8-4db9-ad33-031a1ba2d2eb.jpg). Accessed 6 Nov 2026.
+350. <a id="o350"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help recovering death compensation and dues (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5a933eb65569e2165e). Accessed 6 Nov 2026.
+351. <a id="o351"></a>Government of Malaysia (via MIDA, Invest Malaysia), 1 Nov 2021. [Industrial Relations Act 1967 (Act 177), reprint as at 1 November 2021](https://www.investmalaysia.gov.my/media/d32lepas/industrial-relations-act-1967.pdf). Accessed 7 Nov 2026. Possibly outdated.
+352. <a id="o352"></a>Bank Negara Malaysia. [Carrying physical notes (Foreign Exchange Policy announcement)](https://www.bnm.gov.my/-/fep/banknotes). Accessed 7 Nov 2026. Undated: possibly outdated.
+353. <a id="o353"></a>Bank Negara Malaysia and Royal Malaysian Customs Department, 23 Dec 2009. [New Currency Declaration Requirement at All Entry and Exit Points of Malaysia](https://www.bnm.gov.my/-/new-currency-declaration-requirement-at-all-entry-and-exit-points-of-malaysia). Accessed 7 Nov 2026. Possibly outdated.
+354. <a id="o354"></a>National Board of Revenue, Bangladesh (Bangladesh Gazette), 3 Jun 2025. [Non-Tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71-Customs)](https://nbr.gov.bd/uploads/sros/%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%9F%E0%A6%95_%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80_%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%87%E0%A6%9C_%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB.pdf). Accessed 7 Nov 2026. Possibly outdated.
+355. <a id="o355"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 6 Nov 2026. Undated: possibly outdated.
+356. <a id="o356"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 6 Nov 2026.
+357. <a id="o357"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 6 Nov 2026.
+358. <a id="o358"></a>myGov (Government of Bangladesh), Wage Earners' Welfare Board service. [Application for legal help at home through local administration for a migrant worker and family](https://www.mygov.bd/services/info?id=BDGS-1638181581). Accessed 7 Nov 2026. Undated: possibly outdated.
+359. <a id="o359"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 6 Nov 2026.
+360. <a id="o360"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan (পুনর্বাসন ঋণ)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 6 Nov 2026.
+361. <a id="o361"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 6 Nov 2026. Undated: possibly outdated.
 
 <a id="needs-an-official-source"></a>
 
@@ -4888,7 +4889,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n43"></a>N43. Prothom Alo, 9 Aug 2025. [দুই দেশের মধ্যে পাঁচ সমঝোতা 
 স্মারক সই হতে পারে (Five memorandums of understanding may be signed between the two countries)](https://www.prothomalo.com/bangladesh/scd9bqdjsx). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n44"></a>N44. Prothom Alo, 20 Aug 2025. [ইউরোপ–জাপানের মতো দক্ষ শ্রমবাজারে জোর (Emphasis on skilled labour markets such as Europe and Japan)](https://www.prothomalo.com/bangladesh/axdxyxr0vm). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n45"></a>N45. Prothom Alo, 14 Dec 2025. [মালয়েশিয়ার শ্রমবাজারে বাংলাদেশ শীর্ষে, আতঙ্ক-অস্বস্তিও রয়েছে (Bangladesh tops Malaysia's labour market; there is fear and unease too)](https://www.prothomalo.com/business/bank/zgmwourmge). Accessed 23 Nov 2026.
+- <a id="n45"></a>N45. Prothom Alo, 14 Dec 2025. [মালয়েশিয়ার শ্রমবাজারে বাংলাদেশ শীর্ষে, আতঙ্ক-অস্বস্তিও রয়েছে (Bangladesh tops Malaysia's labour market; there is fear and unease too)](https://www.prothomalo.com/business/bank/zgmwourmge). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n46"></a>N46. Prothom Alo, 14 Mar 2026. [মধ্যপ্রাচ্যনির্ভর শ্রমবাজার, যুদ্ধের কারণে অনিশ্চয়তা (Labour market dependent on the Middle East; uncertainty because of the war)](https://www.prothomalo.com/bangladesh/iawlrb6gjs). Accessed 23 Nov 2026.
 - <a id="n47"></a>N47. Prothom Alo, 24 Mar 2026. [বিদেশগামী শিক্ষার্থীদের উচ্চশিক্ষায় ১০ লাখ টাকা ঋণ দেবে সরকার (Government to give BDT 10 lakh loans to students going abroad for higher education)](https://www.prothomalo.com/education/higher-education/ia7lrte9kq). Accessed 23 Nov 2026.
 - <a id="n48"></a>N48. Prothom Alo, 5 Apr 2026. [যুদ্ধের কারণে মধ্যপ্রাচ্যের কয়েকটি শ্রমবাজারে কর্মী পাঠানো বাধাগ্রস্ত হচ্ছে: সংসদে মন্ত্রী (War is obstructing sending workers to several Middle East labour markets: minister in parliament)](https://www.prothomalo.com/bangladesh/5uyg4g1ann). Accessed 23 Nov 2026.
@@ -4975,8 +4976,8 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n128"></a>N128. Prothom Alo, 13 Jan 2025. [বাংলাদেশি কর্মীদের মাল্টিপল
 এন্ট্রি ভিসা প্রদানের আহ্বান (Call for multiple-entry visas for Bangladeshi workers)](https://www.prothomalo.com/bangladesh/q4tr9mki70). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n129"></a>N129. Prothom Alo, 20 Aug 2025. [মালয়েশিয়া যেতে কর্মীরা যাতে চক্রের মধ্যে না পড়েন, সতর্ক আছি: প্রবাসীকল্যাণ উপদেষ্টা (We are alert so that workers going to Malaysia do not fall into a ring: expatriates' welfare adviser)](https://www.prothomalo.com/bangladesh/5gfougfkj6). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n130"></a>N130. The New Nation, 10 Dec 2025. [Interim govt fails reopening Malaysian labour market](https://dailynewnation.com/?p=787943). Accessed 6 Nov 2026.
-- <a id="n131"></a>N131. Dhaka Tribune, 25 Nov 2025. [First flight of 60 left-behind workers to depart for Malaysia Tuesday](https://www.dhakatribune.com/bangladesh/397276/first-flight-of-60-left-behind-workers-to-depart). Accessed 8 Nov 2026.
+- <a id="n130"></a>N130. The New Nation, 10 Dec 2025. [Interim govt fails reopening Malaysian labour market](https://dailynewnation.com/?p=787943). Accessed 6 Nov 2026. Possibly outdated.
+- <a id="n131"></a>N131. Dhaka Tribune, 25 Nov 2025. [First flight of 60 left-behind workers to depart for Malaysia Tuesday](https://www.dhakatribune.com/bangladesh/397276/first-flight-of-60-left-behind-workers-to-depart). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n132"></a>N132. Prothom Alo, 4 Nov 2024. [মালয়েশিয়ায় প্ল্যান্টেশন সেক্টরে অভিবাসন (Migration to Malaysia's plantation sector)](https://www.prothomalo.com/bangladesh/f6kr044b5w). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n133"></a>N133. The Daily Star, 11 Aug 2025. [Human trafficking charges: CID clears ex-minister, secy after KL's request](https://www.thedailystar.net/news/bangladesh/news/human-trafficking-charges-cid-clears-ex-minister-secy-after-kls-request). Accessed 7 Nov 2026. Possibly outdated.
 - <a id="n134"></a>N134. The Daily Ittefaq, 30 Aug 2026. [পুরোনো পদ্ধতি, নতুন সিন্ডিকেট](https://www.ittefaq.com.bd/806988). Accessed 6 Nov 2026.
@@ -5024,7 +5025,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n176"></a>N176. Prothom Alo, 17 Sep 2026. [সরকারকেই পরিষ্কার করতে হবে তারা মালয়েশিয়া সিন্ডিকেটে জড়িত নয়: জামায়াত আমির (The government itself must make clear it is not involved in the Malaysia syndicate: Jamaat Ameer)](https://www.prothomalo.com/politics/b8skls6pw7). Accessed 23 Nov 2026.
 - <a id="n177"></a>N177. Prothom Alo, 24 Mar 2026. [মাসুদ উদ্দিন: এক-এগারো, ক্ষমতা, পুরস্কার ও বিতর্ক (Masud Uddin: 1/11, power, rewards and controversy)](https://www.prothomalo.com/bangladesh/1yg87w98ab). Accessed 23 Nov 2026.
 - <a id="n178"></a>N178. BSS, 14 Sep 2025. [ACC to file case against 13 recruiting agencies for amassing Tk 1159 cr](https://www.bssnews.net/others/311775). Accessed 7 Nov 2026. Possibly outdated.
-- <a id="n179"></a>N179. New Age, 11 Dec 2025. [ACC to sue 60 agencies for embezzling Tk 4,545cr](https://www.newagebd.net/post/country/284833/acc-to-sue-60-agencies-for-embezzling-tk-4545cr). Accessed 7 Nov 2026.
+- <a id="n179"></a>N179. New Age, 11 Dec 2025. [ACC to sue 60 agencies for embezzling Tk 4,545cr](https://www.newagebd.net/post/country/284833/acc-to-sue-60-agencies-for-embezzling-tk-4545cr). Accessed 7 Nov 2026. Possibly outdated.
 - <a id="n180"></a>N180. Prothom Alo English, 20 Jul 2026. [Licences of 49 recruiting agencies, including 5 owned by ex-AL MPs, cancelled](https://en.prothomalo.com/bangladesh/7x5516wlwz). Accessed 7 Nov 2026.
 - <a id="n181"></a>N181. Prothom Alo, 30 Jun 2024. [অব্যবস্থাপনার অভিযোগ বিষয়ে কী ব্যবস্থা নেওয়া হয়েছে, জানাতে বললেন হাইকোর্ট (High Court asks to be told what action has been taken on mismanagement allegations)](https://www.prothomalo.com/bangladesh/l1l6s54rsi). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n182"></a>N182. Prothom Alo, 15 Jul 2024. [অব্যবস্থাপনার অভিযোগ নিয়ে স্বাধীন তদন্ত কমিটি গঠন চেয়ে রিটের আদেশ মঙ্গলবার (High Court order due Tuesday on writ seeking independent inquiry committee into mismanagement allegations (sending workers to Malaysia))](https://www.prothomalo.com/bangladesh/skxtooh52k). Accessed 23 Nov 2026. Possibly outdated.
@@ -5113,7 +5114,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n263"></a>N263. Prothom Alo, 2 Oct 2025. [টেকনাফের পাহাড়ে পাচারের উদ্দেশ্যে জিম্মি রাখা আরও ২১ নারী ও শিশু উদ্ধার (21 more women and children held hostage for trafficking rescued from Teknaf hills)](https://www.prothomalo.com/bangladesh/district/xm89c4aioe). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n264"></a>N264. Prothom Alo, 19 Sep 2025. [মালয়েশিয়ায় পাচারের সময় নারী-শিশুসহ ৬৬ জন উদ্ধার (66 people including women and children rescued while being trafficked to Malaysia)](https://www.prothomalo.com/bangladesh/district/pggkdr32si). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n265"></a>N265. Prothom Alo, 26 Sep 2025. [গহিন পাহাড়ে পাচারকারীদের কাছে বন্দী থাকা তিনজন উদ্ধার, আটক ১ (Three held captive by traffickers in deep hills rescued, one detained)](https://www.prothomalo.com/bangladesh/district/85nuwxloum). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n266"></a>N266. Prothom Alo, 8 Dec 2025. [টেকনাফে পাচারকারীর আস্তানা থেকে ৭ নারী-পুরুষ উদ্ধার, আটক ৩ (Seven men and women rescued from traffickers' den in Teknaf, three detained)](https://www.prothomalo.com/bangladesh/district/001nhk38wp). Accessed 23 Nov 2026.
+- <a id="n266"></a>N266. Prothom Alo, 8 Dec 2025. [টেকনাফে পাচারকারীর আস্তানা থেকে ৭ নারী-পুরুষ উদ্ধার, আটক ৩ (Seven men and women rescued from traffickers' den in Teknaf, three detained)](https://www.prothomalo.com/bangladesh/district/001nhk38wp). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n267"></a>N267. Prothom Alo, 4 Jan 2026. [কাঠের নৌকায় মালয়েশিয়া পাচারের সময় ২৬৩ জন উদ্ধার, আটক ১০ (263 people rescued while being trafficked to Malaysia in a wooden boat; 10 detained)](https://www.prothomalo.com/bangladesh/district/90nu0lkrmu). Accessed 23 Nov 2026.
 - <a id="n268"></a>N268. Prothom Alo, 16 Jan 2026. [মানব পাচারকারীদের আস্তানায় দুই পক্ষের গোলাগুলি, তরুণী নিহত (Gunfight between two sides at a human traffickers' den, young woman killed)](https://www.prothomalo.com/bangladesh/district/pd42bazicm). Accessed 23 Nov 2026.
 - <a id="n269"></a>N269. Prothom Alo, 19 Apr 2026. [আন্দামান সাগরের ঢেউয়ে বিলীন মালয়েশিয়ার স্বপ্ন (Malaysia dream lost in the waves of the Andaman Sea)](https://www.prothomalo.com/bangladesh/district/qnxepse6q1). Accessed 23 Nov 2026.
@@ -5140,7 +5141,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n290"></a>N290. The Edge Malaysia, 20 May 2024. [Govt extends freeze on foreign worker applications, no new quota](https://theedgemalaysia.com/node/712299). Accessed 7 Nov 2026. Possibly outdated.
 - <a id="n291"></a>N291. Altomate (private company-services firm, blog), 4 Nov 2026. [Minimum Wage Malaysia: RM1,700 Now, RM2,000 Announced](https://altomate.io/my/blog/employee-and-payroll/minimum-wage-malaysia/). Accessed 7 Nov 2026.
 - <a id="n292"></a>N292. bdnews24.com, 28 Oct 2026. [Medical exams for workers headed to Malaysia to begin on Oct 31](https://bdnews24.com/bangladesh/mq7ndmkwos). Accessed 6 Nov 2026.
-- <a id="n293"></a>N293. Nazifa Nehal Overseas Ltd (agency YouTube channel), Dec 2025. [মালয়েশিয়া কলিং ভিসা কোন কোন কোম্পানি কত জন কর্মী নিবে (video transcript)](https://www.youtube.com/watch?v=SwYOFAvRHic). Accessed 8 Nov 2026.
+- <a id="n293"></a>N293. Nazifa Nehal Overseas Ltd (agency YouTube channel), Dec 2025. [মালয়েশিয়া কলিং ভিসা কোন কোন কোম্পানি কত জন কর্মী নিবে (video transcript)](https://www.youtube.com/watch?v=SwYOFAvRHic). Accessed 8 Nov 2026. Possibly outdated.
 - <a id="n294"></a>N294. bdnews24.com, 31 Oct 2026. [Medical test fee for Malaysia-bound Bangladeshi workers set at Tk 8,000](https://bdnews24.com/bangladesh/me1xrjvcrw). Accessed 6 Nov 2026.
 - <a id="n295"></a>N295. RMMRU (Refugee and Migratory Movements Research Unit), Mar 2026. [In-depth study to assess the grievance management system and explore opportunities to institutionalise the community response](https://www.rmmru.org/newsite/wp-content/uploads/2026/03/In-depth-Study-to-Assess-the-Grievance-Management-System-and-Explore-Opportunities-to-Institutionalise-the-Community-Response.pdf). Accessed 7 Nov 2026.
 - <a id="n296"></a>N296. Migrant Times, 1 Aug 2026. [Malaysia to Use AI Platform to Reform Foreign Worker Recruitment](https://migrantimes.com/platforms-infrastructure/31-07-2026/malaysia-to-use-ai-platform-to-reform-foreign-worker-recruitment). Accessed 8 Nov 2026.
@@ -5228,9 +5229,9 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n378"></a>N378. The Star, 17 Oct 2024. [Motac probing misinformation about MM2H programme](https://www.thestar.com.my/news/nation/2024/10/17/motac-probing-misinformation-about-mm2h-programme). Accessed 7 Nov 2026. Possibly outdated.
 - <a id="n379"></a>N379. Invest Sarawak, 23 Apr 2026. [New requirements for Sarawak MM2H in 2025](https://investsarawak.gov.my/new-requirements-for-sarawak-malaysia-my-second-home-s-mm2h-in-2025/). Accessed 6 Nov 2026.
 - <a id="n380"></a>N380. Touch 'n Go eWallet Help Centre. [Who is eligible to participate? (Remittance Beta)](https://support.tngdigital.com.my/hc/en-my/articles/51107499866521-Who-is-eligible-to-participate). Accessed 7 Nov 2026. Undated: possibly outdated.
-- <a id="n381"></a>N381. Prothom Alo, 6 Dec 2025. [প্রবাসী আয়ে বড় চমক কৃষি ব্যাংকের (Krishi Bank's big surprise in remittances)](https://www.prothomalo.com/business/bank/lb39r63vmx). Accessed 23 Nov 2026.
+- <a id="n381"></a>N381. Prothom Alo, 6 Dec 2025. [প্রবাসী আয়ে বড় চমক কৃষি ব্যাংকের (Krishi Bank's big surprise in remittances)](https://www.prothomalo.com/business/bank/lb39r63vmx). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n382"></a>N382. New Straits Times, 30 Apr 2026. [Immigration extends migrant repatriation programme to May 2027](https://www.nst.com.my/amp/news/regional/2026/04/1429737/immigration-extends-migrant-repatriation-programme-may-2027). Accessed 6 Nov 2026.
-- <a id="n383"></a>N383. Prothom Alo English, 28 Nov 2025. [Rampant labour abuses against Bangladeshi migrant workers in Malaysia: HRW](https://en.prothomalo.com/bangladesh/6nsprvu4aj). Accessed 6 Nov 2026.
+- <a id="n383"></a>N383. Prothom Alo English, 28 Nov 2025. [Rampant labour abuses against Bangladeshi migrant workers in Malaysia: HRW](https://en.prothomalo.com/bangladesh/6nsprvu4aj). Accessed 6 Nov 2026. Possibly outdated.
 - <a id="n384"></a>N384. BSS (Bangladesh Sangbad Sangstha), 30 Aug 2026. [Malaysia to hire about 200,000 workers from Bangladesh in six months](https://www.bssnews.net/news/419282). Accessed 6 Nov 2026.
 - <a id="n385"></a>N385. Prothom Alo, 22 Apr 2026. [৩০ বছর পর নিখোঁজ প্রবাসী আমির হোসেনকে পেয়ে আপ্লুত পরিবার (Family overwhelmed to get back missing migrant Amir Hossain after 30 years)](https://www.prothomalo.com/bangladesh/district/u6qt27cu0g). Accessed 23 Nov 2026.
 - <a id="n386"></a>N386. bdnews24.com, 7 Sep 2026. [Bangladesh High Commission urges undocumented citizens in Malaysia to return](https://bdnews24.com/diaspora/29f37744f668). Accessed 6 Nov 2026.

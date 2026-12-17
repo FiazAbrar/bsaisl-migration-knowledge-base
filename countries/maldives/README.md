@@ -2,7 +2,7 @@
 
 # Maldives: migration guide
 
-Sources checked up to 23 Nov 2026.
+Sources checked up to 17 Dec 2026.
 
 How to go to the Maldives on a Bangladeshi passport, visa by visa, step by step. A raised number such as 3 is an official source; N3 is a news, NGO, research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed. "You'll need:" lists what to have before starting a procedure.
 
@@ -673,7 +673,7 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
    - a passport valid at least 3 months;
    - a present address that is the permanent or emergency address in the passport, where you live;
    - a scan of the passport data page attested by a first-class gazetted officer;
-   - Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge.
+   - Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge <sup>[75](#o75)</sup>.
 
    1. Register at [pcc.police.gov.bd](https://pcc.police.gov.bd/), log in and click "Apply" <sup>[74](#o74)</sup>.
    2. Fill in your personal details, then your present and permanent addresses; police verify you at the present address <sup>[74](#o74)</sup>.
@@ -685,7 +685,7 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
    > **Need to know**
    > - Must the police clearance for a Maldives work permit be attested, and by whom?
 
-3. <a id="step-4-passport-police-clearance-and-certificates-item-3"></a>**Certificates for a skilled or professional job.** On mygov.bd, register, choose the attestation service for the document, upload it and pay Tk 200 a page; MoFA (Ministry of Foreign Affairs) attests within 5 working days and sends an SMS <sup>[75](#o75)</sup>. SSC and HSC (Secondary and Higher Secondary School Certificate) certificates go first to the education board and the Ministry of Education <sup>[76](#o76)</sup>. Experience certificates must first be attested by BMET or the Ministry of Expatriates' Welfare and notarised; MoFA then attests them free <sup>[75](#o75)</sup>. The Maldives side (MQA recognition) is in Work visa: professional (teachers, doctors, nurses, engineers) <sup>[7](#o7)</sup>.
+3. <a id="step-4-passport-police-clearance-and-certificates-item-3"></a>**Certificates for a skilled or professional job.** On mygov.bd, register, choose the attestation service for the document, upload it and pay Tk 200 a page; MoFA (Ministry of Foreign Affairs) attests within 5 working days and sends an SMS <sup>[76](#o76)</sup>. SSC and HSC (Secondary and Higher Secondary School Certificate) certificates go first to the education board and the Ministry of Education <sup>[77](#o77)</sup>. Experience certificates must first be attested by BMET or the Ministry of Expatriates' Welfare and notarised; MoFA then attests them free <sup>[76](#o76)</sup>. The Maldives side (MQA recognition) is in Work visa: professional (teachers, doctors, nurses, engineers) <sup>[7](#o7)</sup>.
 
    > **Need to know**
    > - Does the Maldives accept Bangladesh's e-Apostille, or must certificates also be attested by a Maldivian mission?
@@ -698,21 +698,21 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
 
    You'll need: your work permit number (WP followed by 8 digits) and your first name as on the permit, or your passport number <sup>[69](#o69)</sup>.
 
-   1. Open [xpat.egov.mv/Home/WorkPermitVerify](https://xpat.egov.mv/Home/WorkPermitVerify), or click "Work Permit Verification" on the xpat.egov.mv home page <sup>[77](#o77)</sup>.
+   1. Open [xpat.egov.mv/Home/WorkPermitVerify](https://xpat.egov.mv/Home/WorkPermitVerify), or click "Work Permit Verification" on the xpat.egov.mv home page <sup>[78](#o78)</sup>.
    2. Type the number in the "Work Permit Number" box <sup>[69](#o69)</sup>.
    3. Type your first name or your passport number in the "Name or Passport Number" box <sup>[69](#o69)</sup>.
    4. Press "Verify" <sup>[69](#o69)</sup>.
 
    **Check it is real:** the result shows your permit details with your photo <sup>[50 (2022)](#o50)</sup>.
 
-   **If it fails:** "Employee not found. Please Enter correct details" means no match; check the number for typing errors and try your passport number instead of your name <sup>[N54](#n54)</sup>. If it still fails, call the Department of Foreign Labour on 1485, email xpat@home.gov.mv or use Xpat's live chat (weekdays 8.30 am to 2 pm) <sup>[5](#o5), [78](#o78)</sup>.
+   **If it fails:** "Employee not found. Please Enter correct details" means no match; check the number for typing errors and try your passport number instead of your name <sup>[N54](#n54)</sup>. If it still fails, call the Department of Foreign Labour on 1485, email xpat@home.gov.mv or use Xpat's live chat (weekdays 8.30 am to 2 pm) <sup>[5](#o5), [79](#o79)</sup>.
 
    **The entry pass:** it is issued from this same work permit application once the employer pays the deposit, and the employer's Xpat record then shows "Issued (Pending Arrival)" <sup>[7](#o7)</sup>. For an individual visa through a relative, the High Commission in Malé also attests the entry pass ([Step 1, item 3: Through a relative or friend in the Maldives (individual visa)](#step-1-find-a-real-job-item-3)) <sup>[51](#o51)</sup>.
 
    > **Need to know**
    > - Can a worker check an entry pass itself, by passport number, on Xpat or a Maldives Immigration page, or only the work permit behind it?
 
-2. <a id="step-5-check-your-permit-and-visa-are-real-item-2"></a>**Check the employer is not on the negligence list.** Xpat publishes the names of employers with confirmed negligence cases since 15 September 2025, with their registration number and number of cases <sup>[77](#o77), [45](#o45)</sup>. Open [xpat.egov.mv/EmploymentApproval/EmploymentApprovalMissingPerson/MissingNegligenceEmployerList](https://xpat.egov.mv/EmploymentApproval/EmploymentApprovalMissingPerson/MissingNegligenceEmployerList) and type the company name or registration number in "Search" <sup>[45](#o45)</sup>. Since 15 September 2025 an employer that abandons or neglects foreign workers it brought in is fined MVR 50,000 per worker <sup>[5](#o5)</sup>.
+2. <a id="step-5-check-your-permit-and-visa-are-real-item-2"></a>**Check the employer is not on the negligence list.** Xpat publishes the names of employers with confirmed negligence cases since 15 September 2025, with their registration number and number of cases <sup>[78](#o78), [45](#o45)</sup>. Open [xpat.egov.mv/EmploymentApproval/EmploymentApprovalMissingPerson/MissingNegligenceEmployerList](https://xpat.egov.mv/EmploymentApproval/EmploymentApprovalMissingPerson/MissingNegligenceEmployerList) and type the company name or registration number in "Search" <sup>[45](#o45)</sup>. Since 15 September 2025 an employer that abandons or neglects foreign workers it brought in is fined MVR 50,000 per worker <sup>[5](#o5)</sup>.
 
 3. <a id="step-5-check-your-permit-and-visa-are-real-item-3"></a>**After arrival, check the e-Visa.** The employer must get it within 15 days of your arrival <sup>[6](#o6)</sup>. Once approved, an e-Visa logo appears in the Visa section of Xpat and the e-Visa can be viewed or downloaded at any time <sup>[6](#o6)</sup>. The employer holds the Xpat account, so the e-Visa is seen through the employer: ask it for a copy <sup>[N54](#n54)</sup>. The e-Visa is valid as long as the work permit, and the system shows it as invalid if the work permit fee has not been paid <sup>[6](#o6)</sup>.
 
@@ -721,7 +721,7 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
 
 4. <a id="step-5-check-your-permit-and-visa-are-real-item-4"></a>**Use the Xpat MV app as a second check.** The regulation provides no physical work permit card; the official Xpat MV app holds a digital card, added with your work permit number and passport number, and its QR code checks the permit against Xpat <sup>[N54](#n54)</sup>. The app was last updated in 2023 <sup>[N54](#n54)</sup>.
 
-5. <a id="step-5-check-your-permit-and-visa-are-real-item-5"></a>**Check whether you must give fingerprints.** The Fingerprint Requirement page on xpat.egov.mv needs only your passport number and country, and tells you only whether you must enrol fingerprints <sup>[79](#o79), [77](#o77)</sup>.
+5. <a id="step-5-check-your-permit-and-visa-are-real-item-5"></a>**Check whether you must give fingerprints.** The Fingerprint Requirement page on xpat.egov.mv needs only your passport number and country, and tells you only whether you must enrol fingerprints <sup>[80](#o80), [78](#o78)</sup>.
 
 > **Need to know**
 > - What does the Work Permit Verification result show (employer, occupation, expiry date, status)?
@@ -736,7 +736,7 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
 
 ### 2.6 Step 6: Orientation, BMET clearance and the flight
 
-1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the pre-departure orientation (PDO), 3 days.** It is compulsory, at one of 70 BMET institutes; pay against a money receipt (Tk 200 at Feni TTC; pay no more) <sup>[4](#o4), [80](#o80)</sup>. Download the certificate at training.oep.gov.bd/pdo-certificate: type your passport or NID number and the captcha <sup>[81](#o81)</sup>.
+1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the pre-departure orientation (PDO), 3 days.** It is compulsory, at one of 70 BMET institutes; pay against a money receipt (Tk 200 at Feni TTC; pay no more) <sup>[4](#o4), [81](#o81)</sup>. Download the certificate at training.oep.gov.bd/pdo-certificate: type your passport or NID number and the captcha <sup>[82](#o82)</sup>.
 2. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-2"></a>**Check the contract** at least 2 days before you go: job, employer, workplace, length, pay, leave and airfare <sup>[19 (2021)](#o19)</sup>, against the permission letter ([Step 1, item 1: Through a recruiting agency: find and check the permission letter](#step-1-find-a-real-job-item-1)). The High Commission's model contract says <sup>[29](#o29)</sup>:
    - pay monthly, by the 7th of the next month, into a bank account in your name;
    - deductions for advances no more than 50% of a month's pay;
@@ -746,7 +746,7 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
    - the employer may not keep your passport;
    - you may not change employer during the contract without the employer's permission.
 3. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-3"></a>**BMET clearance (the smart card).** The High Commission says workers on a new Maldives work visa must take the BMET smart card before coming <sup>[58](#o58)</sup>. For a group visa the agency applies, with the visa copy, attested contract, your attested OEP registration, a Tk 300 stamp undertaking and the pay order for the fees; BMET clears within 3 working days of the visa <sup>[4](#o4)</sup>. Your costs:
-   - welfare fee Tk 5,500 to the Wage Earners' Welfare Board from 1 October 2026 <sup>[82](#o82)</sup>;
+   - welfare fee Tk 5,500 to the Wage Earners' Welfare Board from 1 October 2026 <sup>[83](#o83)</sup>;
    - insurance Tk 1,000 once (5 years, Tk 10 lakh cover) <sup>[48](#o48)</sup>;
    - source tax Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa, Tk 250 (attested) or Tk 400 (unattested) on a single visa <sup>[4](#o4)</sup>;
    - clearance fee Tk 250 <sup>[4](#o4)</sup>.
@@ -756,9 +756,9 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
 
    **Individual visa:** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO with your application, visa copy, contract if any, attested OEP registration, a Tk 300 stamp undertaking and the pay order for the welfare fee and insurance; 3 working days <sup>[4](#o4)</sup>. Women on a single visa need a guardian's no-objection letter <sup>[19 (2021)](#o19)</sup>.
 
-   **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check: type your passport number (or membership ID) and the captcha <sup>[83](#o83)</sup>; the airport welfare desks check smart cards <sup>[4](#o4)</sup>. **If it fails:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd, or the OEP hotline 09614445271 <sup>[4](#o4), [55](#o55)</sup>.
+   **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check: type your passport number (or membership ID) and the captcha <sup>[84](#o84)</sup>; the airport welfare desks check smart cards <sup>[4](#o4)</sup>. **If it fails:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd, or the OEP hotline 09614445271 <sup>[4](#o4), [55](#o55)</sup>.
 
-   **If you are already in the Maldives without a smart card,** get a Welfare Board membership card ([High Commission services, item 2: Get a Welfare Board membership card if you came without BMET clearance](#high-commission-services-item-2)) <sup>[58](#o58), [84](#o84)</sup>.
+   **If you are already in the Maldives without a smart card,** get a Welfare Board membership card ([High Commission services, item 2: Get a Welfare Board membership card if you came without BMET clearance](#high-commission-services-item-2)) <sup>[58](#o58), [85](#o85)</sup>.
 4. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-4"></a>**The flight.** Under the 2024 permission letters the employer paid the airfare (one way or both ways, as the letter says), and an agency representative must fly with each group or meet it at the Maldives airport <sup>[12 (2024)](#o12), [11 (2024)](#o11)</sup>. After each group arrives, the agency must report to the Ministry, BMET and the High Commission in Malé <sup>[11 (2024)](#o11)</sup>.
 
    US-Bangla Airlines (flight BS 337, about 4 hours) and Maldivian (Q2 503) fly Dhaka-Malé nonstop <sup>[N62](#n62)</sup>. A one-way US-Bangla economy ticket for 10 December 2026 cost Tk 36,699 when checked on 9 November 2026, without a checked bag; via Colombo, FitsAir was Tk 42,351 and SriLankan Tk 54,519 <sup>[N62](#n62)</sup>.
@@ -767,7 +767,7 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
    > - Is there any flight from Chattogram to Malé in 2026, or do Chattogram workers connect through Dhaka?
    > - Do agencies actually send a representative with Maldives groups, and do they report arrivals to the High Commission?
 
-5. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-5"></a>**Before you fly:** keep one set of copies at home and 3 with you, open 2 bank accounts, and never carry a packet you don't know <sup>[48](#o48)</sup>. Don't pack idols for worship, pork, alcohol, vapes or e-cigarettes, pornography or anything "contrary to Islam": Maldives Customs bans them <sup>[85 (2024)](#o85)</sup>. Save the Labour Wing hotline, +960 7648006 (WhatsApp) <sup>[58](#o58)</sup>.
+5. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-5"></a>**Before you fly:** keep one set of copies at home and 3 with you, open 2 bank accounts, and never carry a packet you don't know <sup>[48](#o48)</sup>. Don't pack idols for worship, pork, alcohol, vapes or e-cigarettes, pornography or anything "contrary to Islam": Maldives Customs bans them <sup>[86 (2024)](#o86)</sup>. Save the Labour Wing hotline, +960 7648006 (WhatsApp) <sup>[58](#o58)</sup>.
 
 <a id="step-7-after-arrival"></a>
 
@@ -775,14 +775,14 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
 
 1. <a id="step-7-after-arrival-item-1"></a>**Let the employer meet you at the airport.** Employers must receive their workers on arrival in person or send someone <sup>[7](#o7)</sup>. Immigration lets you in on the entry pass, which must be for the passport you travel on <sup>[6](#o6), [7](#o7)</sup>. From landing you hold a 30-day conditional work permit (see [Step 3: The employer gets your work permit and entry pass](#step-3-the-employer-gets-your-work-permit-and-entry-pass)) <sup>[N54](#n54)</sup>.
 
-2. <a id="step-7-after-arrival-item-2"></a>**Do the work permit medical within 15 days.** New arrivals must submit a work permit medical within 15 days of arrival <sup>[5](#o5)</sup>. It must come from a provider registered with the ministry <sup>[N57](#n57)</sup>. Registered providers include government hospitals such as Indira Gandhi Memorial Hospital and Hulhumalé Hospital and the atoll and regional hospitals, and private ones such as ADK Hospital, Medica Hospital, Tree Top Hospital and Jibon Clinic; the list was last updated on 18 August 2026 <sup>[78](#o78)</sup>. The employer uploads the report in Xpat, choosing the provider from a list and giving the issue and expiry dates <sup>[86 (2022)](#o86)</sup>. After approval your work permit card shows "fit", "unfit" or "needs isolation" <sup>[86 (2022)](#o86)</sup>. If you are unfit or need isolation the employer contacts the Health Protection Agency (HPA) <sup>[86 (2022)](#o86)</sup>. If you are found unfit no permit is issued and the employer must arrange your return; a treatable condition that is not contagious may get a conditional permit <sup>[N54](#n54)</sup>. The medical is valid for 1 year from the doctor's final approval and must be renewed <sup>[5](#o5), [87 (2024)](#o87)</sup>. If a permit is cancelled while the medical has lapsed, a fine of MVR 2,000 per year applies, which is the employer's to pay <sup>[87 (2024)](#o87), [N54](#n54)</sup>.
+2. <a id="step-7-after-arrival-item-2"></a>**Do the work permit medical within 15 days.** New arrivals must submit a work permit medical within 15 days of arrival <sup>[5](#o5)</sup>. It must come from a provider registered with the ministry <sup>[N57](#n57)</sup>. Registered providers include government hospitals such as Indira Gandhi Memorial Hospital and Hulhumalé Hospital and the atoll and regional hospitals, and private ones such as ADK Hospital, Medica Hospital, Tree Top Hospital and Jibon Clinic; the list was last updated on 18 August 2026 <sup>[79](#o79)</sup>. The employer uploads the report in Xpat, choosing the provider from a list and giving the issue and expiry dates <sup>[87 (2022)](#o87)</sup>. After approval your work permit card shows "fit", "unfit" or "needs isolation" <sup>[87 (2022)](#o87)</sup>. If you are unfit or need isolation the employer contacts the Health Protection Agency (HPA) <sup>[87 (2022)](#o87)</sup>. If you are found unfit no permit is issued and the employer must arrange your return; a treatable condition that is not contagious may get a conditional permit <sup>[N54](#n54)</sup>. The medical is valid for 1 year from the doctor's final approval and must be renewed <sup>[5](#o5), [88 (2024)](#o88)</sup>. If a permit is cancelled while the medical has lapsed, a fine of MVR 2,000 per year applies, which is the employer's to pay <sup>[88 (2024)](#o88), [N54](#n54)</sup>.
 
    > **Need to know**
    > - Is the Maldives medical due within 15 days of arrival (Xpat) or 30 days (Ministry of Health guideline) <sup>[5](#o5), [68](#o68)</sup>?
    > - Which results make a worker unfit in the Maldives medical (HIV, hepatitis B, TB), and who pays the flight home?
    > - What do registered clinics charge for the work permit medical in 2026, and do employers deduct it from wages?
 
-3. <a id="step-7-after-arrival-item-3"></a>**Get the health insurance from day one.** You must be insured from the date of arrival <sup>[68](#o68)</sup>. The insurance must come from a registered provider, and your permit lapses if the insurance or medical expires <sup>[N57](#n57), [N54](#n54)</sup>. The ministry's minimum policy <sup>[88 (2021)](#o88)</sup>:
+3. <a id="step-7-after-arrival-item-3"></a>**Get the health insurance from day one.** You must be insured from the date of arrival <sup>[68](#o68)</sup>. The insurance must come from a registered provider, and your permit lapses if the insurance or medical expires <sup>[N57](#n57), [N54](#n54)</sup>. The ministry's minimum policy <sup>[89 (2021)](#o89)</sup>:
 
    - at least MVR 100,000 cover for 12 months, inside the Maldives, for people aged 65 and below;
    - outpatient care MVR 2,000 a year;
@@ -791,7 +791,7 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
    - cashless claims at all government hospitals and health facilities, ADK Hospital and Medica Hospital; no co-payment for inpatient care at government centres;
    - premium at most MVR 800 a person.
 
-   The registered insurers in 2021 were Amana Takaful, Dhivehi Insurance Company, Solarelle Insurance and Allied Insurance Company of the Maldives <sup>[89 (2021)](#o89)</sup>.
+   The registered insurers in 2021 were Amana Takaful, Dhivehi Insurance Company, Solarelle Insurance and Allied Insurance Company of the Maldives <sup>[90 (2021)](#o90)</sup>.
 
    > **Need to know**
    > - Are the MVR 100,000 minimum and MVR 800 premium cap still in force under Regulation 2025/R-120, and which insurers are registered in 2026?
@@ -835,7 +835,7 @@ The regulation counts these days without government holidays <sup>[N54](#n54)</s
 - **"Free visa" and "open visa".** Sold as a right to work anywhere; it can mean arrest and deportation <sup>[24 (2024)](#o24), [N17 (2023)](#n17)</sup>.
 - **Paying to "regularise" or for a fast permit.** The High Commission warns against paying anyone who promises this; the last legalisation window closed on 2 May 2026 (see [Undocumented workers: regularisation](#undocumented-workers-regularisation)) <sup>[N14](#n14), [N9](#n9)</sup>.
 - **A "business visa" or "special visa" sold as a work visa.** Since 15 September 2026 nobody who entered on one can get a work permit without leaving the Maldives <sup>[5](#o5)</sup>.
-- **Employers who bring workers and abandon them.** Check the employer against Xpat's negligence list before paying ([Step 5, item 2: Check the employer is not on the negligence list](#step-5-check-your-permit-and-visa-are-real-item-2)) <sup>[77](#o77), [5](#o5)</sup>.
+- **Employers who bring workers and abandon them.** Check the employer against Xpat's negligence list before paying ([Step 5, item 2: Check the employer is not on the negligence list](#step-5-check-your-permit-and-visa-are-real-item-2)) <sup>[78](#o78), [5](#o5)</sup>.
 - **Passports taken by the agent.** 40% of workers surveyed said agencies or agents took their passports; agencies are banned from doing this <sup>[N6 (2024)](#n6), [N22](#n22)</sup>.
 - **Pay promised in dollars, paid in fewer rufiyaa.** Workers promised USD 350 a month were paid MVR 4,000 (about USD 260) after arrival, with their passports held; the letter of appointment must show pay in both currencies ([Step 2: The job offer and contract](#step-2-the-job-offer-and-contract)) <sup>[N72 (2023)](#n72), [65 (2021)](#o65), [1](#o1)</sup>.
 
@@ -845,7 +845,7 @@ Report any of these to the High Commission's labour wing in Malé (hotline +960 
 
 #### 2.8.2 Tried by workers
 
-- **Entering on a falsified passport.** Traffickers target Bangladeshis who enter the Maldives on work visas and falsified passports for labour trafficking <sup>[N22](#n22)</sup>. Forged papers on the employer's side are the employer's: forged company documents led to the 2024 halt, and an employer that submits forged certificates for a professional job takes full responsibility for them (Work visa: professional (teachers, doctors, nurses, engineers)) <sup>[N13 (2024)](#n13), [90](#o90)</sup>.
+- **Entering on a falsified passport.** Traffickers target Bangladeshis who enter the Maldives on work visas and falsified passports for labour trafficking <sup>[N22](#n22)</sup>. Forged papers on the employer's side are the employer's: forged company documents led to the 2024 halt, and an employer that submits forged certificates for a professional job takes full responsibility for them (Work visa: professional (teachers, doctors, nurses, engineers)) <sup>[N13 (2024)](#n13), [91](#o91)</sup>.
 
   > **Need to know**
   > - What does Maldivian law do to a worker found entering or working on a falsified passport or forged papers: fine, jail, deportation, a ban on returning?
@@ -861,9 +861,9 @@ Report any of these to the High Commission's labour wing in Malé (hotline +960 
 
 ### 2.9 Your rights at work
 
-The Employment Act (Law 2/2008) covers every worker in the state and private sector except the military and police <sup>[31 (2022)](#o31)</sup>. The Labour Relations Authority (LRA) enforces it <sup>[N50 (2024)](#n50)</sup>. Foreign workers can take any breach of their contract to the Employment Tribunal <sup>[31 (2022)](#o31)</sup>. Any clause in a contract or regulation that takes away a right in the Act is void <sup>[31 (2022)](#o31)</sup>. Forced work is banned <sup>[31 (2022)](#o31)</sup>. Since the 8th amendment (1 September 2024), a foreigner may work only with authorisation under the Act and its regulations <sup>[91 (2024)](#o91)</sup>. The 9th amendment, in force since 14 March 2026, strengthened the procedures for ending a job and reviewed the quota fees employers pay to recruit foreign workers <sup>[92](#o92)</sup>.
+The Employment Act (Law 2/2008) covers every worker in the state and private sector except the military and police <sup>[31 (2022)](#o31)</sup>. The Labour Relations Authority (LRA) enforces it <sup>[N50 (2024)](#n50)</sup>. Foreign workers can take any breach of their contract to the Employment Tribunal <sup>[31 (2022)](#o31)</sup>. Any clause in a contract or regulation that takes away a right in the Act is void <sup>[31 (2022)](#o31)</sup>. Forced work is banned <sup>[31 (2022)](#o31)</sup>. Since the 8th amendment (1 September 2024), a foreigner may work only with authorisation under the Act and its regulations <sup>[92 (2024)](#o92)</sup>. The 9th amendment, in force since 14 March 2026, strengthened the procedures for ending a job and reviewed the quota fees employers pay to recruit foreign workers <sup>[93](#o93)</sup>.
 
-Since mid-December 2025 the Ministry of Homeland Security, Labour and Technology's Regulation 2025/R-120 (the Regulation on Expatriate Employment, also reported as the Regulation for Immigrant Workers) has set out the rights and duties of foreign workers and their employers; it replaced the 2023 expatriate regulation <sup>[93](#o93), [5](#o5), [N48](#n48)</sup>. Its appendices cover accommodation standards and what happens when a worker is reported missing ("absconding") <sup>[N48](#n48)</sup>.
+Since mid-December 2025 the Ministry of Homeland Security, Labour and Technology's Regulation 2025/R-120 (the Regulation on Expatriate Employment, also reported as the Regulation for Immigrant Workers) has set out the rights and duties of foreign workers and their employers; it replaced the 2023 expatriate regulation <sup>[94](#o94), [5](#o5), [N48](#n48)</sup>. Its appendices cover accommodation standards and what happens when a worker is reported missing ("absconding") <sup>[N48](#n48)</sup>.
 
 > **Need to know**
 > - Is there an English text of Regulation 2025/R-120, and which of its articles cover wages, passports, housing and the ticket home?
@@ -922,8 +922,8 @@ Since mid-December 2025 the Ministry of Homeland Security, Labour and Technology
 
 - **Annual leave:** 30 paid days after one year <sup>[31 (2022)](#o31)</sup>. The employer sets the start date after talking to you <sup>[31 (2022)](#o31)</sup>. If you ask, leave pay must be paid by your last working day before the leave <sup>[31 (2022)](#o31)</sup>. Any agreement to give up your leave is void, and unused leave must be paid before the job ends <sup>[31 (2022)](#o31)</sup>.
 - **Sick leave:** at least 30 paid days a year <sup>[31 (2022)](#o31)</sup>. You need a certificate from a licensed doctor, handed in on your first day back <sup>[31 (2022)](#o31)</sup>. 15 of the 30 days can be taken without a certificate, at most 2 days in a row <sup>[31 (2022)](#o31)</sup>. You cannot be dismissed for being temporarily off work through illness or injury <sup>[31 (2022)](#o31)</sup>.
-- **Other paid leave:** 10 days a year for family responsibilities, such as caring for a sick relative <sup>[31 (2022)](#o31)</sup>; 3 days for fathers when a child is born <sup>[31 (2022)](#o31)</sup>; 60 days' maternity leave <sup>[31 (2022)](#o31)</sup>. Since March 2026, a mother returning from maternity leave gets time off for childcare until the child turns two <sup>[92](#o92)</sup>.
-- **Public holidays:** every Friday, the Prophet's birthday, the day the Maldives embraced Islam, Independence Day, National Day, the first day of Ramadan, Eid ul-Fitr, Victory Day, Republic Day, Hajj Day and Eid ul-Adha <sup>[31 (2022)](#o31)</sup>. Since 2026, 1 May (Labour Day) too <sup>[92](#o92)</sup>. Working normal hours on a public holiday earns at least an extra half-day's wage on top of overtime <sup>[31 (2022)](#o31)</sup>.
+- **Other paid leave:** 10 days a year for family responsibilities, such as caring for a sick relative <sup>[31 (2022)](#o31)</sup>; 3 days for fathers when a child is born <sup>[31 (2022)](#o31)</sup>; 60 days' maternity leave <sup>[31 (2022)](#o31)</sup>. Since March 2026, a mother returning from maternity leave gets time off for childcare until the child turns two <sup>[93](#o93)</sup>.
+- **Public holidays:** every Friday, the Prophet's birthday, the day the Maldives embraced Islam, Independence Day, National Day, the first day of Ramadan, Eid ul-Fitr, Victory Day, Republic Day, Hajj Day and Eid ul-Adha <sup>[31 (2022)](#o31)</sup>. Since 2026, 1 May (Labour Day) too <sup>[93](#o93)</sup>. Working normal hours on a public holiday earns at least an extra half-day's wage on top of overtime <sup>[31 (2022)](#o31)</sup>.
 
 <a id="your-passport"></a>
 
@@ -934,7 +934,7 @@ Employers may not take your passport or identity documents <sup>[N50 (2024)](#n5
 **If your passport is taken,** in this order:
 
 1. Ask for it back in writing (WhatsApp or a letter) and keep a copy: "I ask you to return my passport no. [number], which you have kept since [date]. The law does not allow an employer to keep a worker's passport. [Name, work permit no., date]" <sup>[N50 (2024)](#n50)</sup>.
-2. Complain to LRA on its online form under "Noncompliance of fundamental rights" (see [If you aren't paid, item 2: Complain to LRA](#complain-in-this-order-item-2)) <sup>[94 (2019)](#o94)</sup>.
+2. Complain to LRA on its online form under "Noncompliance of fundamental rights" (see [If you aren't paid, item 2: Complain to LRA](#complain-in-this-order-item-2)) <sup>[95 (2019)](#o95)</sup>.
 3. Tell the Bangladesh High Commission's labour wing in Malé (hotline +960 7648006, WhatsApp) <sup>[58](#o58)</sup>.
 
 > **Need to know**
@@ -1004,7 +1004,7 @@ Regulation 2025/R-120 cancels quotas for some jobs a set time after 14 December 
 
 #### 2.10.4 Time abroad
 
-A work permit is voided if you stay outside the Maldives for more than four months while it is valid <sup>[N83](#n83)</sup>. If your permit expired while you were abroad, the employer can get a temporary 15-day approval with a medical done abroad, and you then need a Maldives medical within 15 days of return <sup>[87 (2024)](#o87)</sup>. See also Going home on leave <sup>[N49](#n49)</sup>.
+A work permit is voided if you stay outside the Maldives for more than four months while it is valid <sup>[N83](#n83)</sup>. If your permit expired while you were abroad, the employer can get a temporary 15-day approval with a medical done abroad, and you then need a Maldives medical within 15 days of return <sup>[88 (2024)](#o88)</sup>. See also Going home on leave <sup>[N49](#n49)</sup>.
 
 <a id="other-ways-a-permit-ends"></a>
 
@@ -1023,7 +1023,7 @@ A permit can be cancelled for a change of employer, breaking the regulation, a c
 
 #### 2.11.1 What it is and who keeps it valid
 
-A company worker's permit to live in the Maldives is the work e-Visa; the 2024 Ministry permission letters list a "resident permit" among what the company provides, and a sample demand letter says it is provided free of cost <sup>[12 (2024)](#o12), [11 (2024)](#o11), [95](#o95)</sup>. The employer applies for it on Xpat within 15 days of your arrival (see [Step 7, item 4: Make sure the employer applies for your work e-Visa within 15 days](#step-7-after-arrival-item-4)) <sup>[6](#o6)</sup>. There is no sticker: since 23 November 2025 only an approved e-Visa counts, and it is viewed or downloaded from the Visa section of the employer's Xpat account, so ask the employer for a copy <sup>[6](#o6), [N54](#n54)</sup>. You need it valid to leave and re-enter, and it must show your current passport number before you travel <sup>[6](#o6)</sup>.
+A company worker's permit to live in the Maldives is the work e-Visa; the 2024 Ministry permission letters list a "resident permit" among what the company provides, and a sample demand letter says it is provided free of cost <sup>[12 (2024)](#o12), [11 (2024)](#o11), [96](#o96)</sup>. The employer applies for it on Xpat within 15 days of your arrival (see [Step 7, item 4: Make sure the employer applies for your work e-Visa within 15 days](#step-7-after-arrival-item-4)) <sup>[6](#o6)</sup>. There is no sticker: since 23 November 2025 only an approved e-Visa counts, and it is viewed or downloaded from the Visa section of the employer's Xpat account, so ask the employer for a copy <sup>[6](#o6), [N54](#n54)</sup>. You need it valid to leave and re-enter, and it must show your current passport number before you travel <sup>[6](#o6)</sup>.
 
 The e-Visa is valid as long as your work permit, is renewed for at most one year at a time, and shows as invalid once the permit fee runs out (how long the permit lasts is under How long you can stay) <sup>[6](#o6)</sup>. Keeping it valid is the employer's job: Regulation 2025/R-120 puts every permit fee, service fee and fine on the employer, the High Commission attests a demand letter only if the employer agrees to renew the work visa card in time, and a sample contract has the employer renew the employment approval at least two months before expiry and bear any penalty for failing to <sup>[N54](#n54), [25](#o25), [29](#o29)</sup>.
 
@@ -1037,7 +1037,7 @@ The e-Visa is valid as long as your work permit, is renewed for at most one year
 1. <a id="going-home-on-leave-item-1"></a>**Agree the dates.** After a year you are owed 30 days' paid leave, and the employer sets the dates after talking to you <sup>[31 (2022)](#o31)</sup>.
 2. <a id="going-home-on-leave-item-2"></a>**Ask for your leave pay before you fly.** If you ask, it must be paid by your last working day <sup>[31 (2022)](#o31)</sup>. No one can make you give up your leave <sup>[31 (2022)](#o31)</sup>.
 3. <a id="going-home-on-leave-item-3"></a>**Come back within four months.** A work permit is cancelled if you stay outside the Maldives more than four months while it is valid <sup>[N49](#n49)</sup>.
-4. <a id="going-home-on-leave-item-4"></a>**Check your permit's expiry date before you book.** If it expires while you are abroad, the employer can get a temporary 15-day approval with a medical done abroad, and you need a Maldives medical within 15 days of return <sup>[87 (2024)](#o87)</sup>.
+4. <a id="going-home-on-leave-item-4"></a>**Check your permit's expiry date before you book.** If it expires while you are abroad, the employer can get a temporary 15-day approval with a medical done abroad, and you need a Maldives medical within 15 days of return <sup>[88 (2024)](#o88)</sup>.
 
 A Bangladeshi worker in the Maldives wrote in September 2024 that some workers had their visas cancelled while home on leave <sup>[N38 (2024)](#n38)</sup>.
 
@@ -1049,12 +1049,12 @@ A Bangladeshi worker in the Maldives wrote in September 2024 that some workers h
 
 #### 2.11.3 Bringing your family
 
-A company worker cannot bring a spouse, children or parents to live with him: only a Maldivian citizen or a foreigner on a professional-category work visa may sponsor a family member, and the Dependent Visa is only for the family of professional-category work visa holders <sup>[96](#o96), [97](#o97)</sup>. The same rule covers a sponsored family visit, because a sponsor of a visit must also be a Maldivian or a professional-category work visa holder <sup>[97](#o97)</sup>. Which jobs count as professional is under Work visa: professional (teachers, doctors, nurses, engineers); the steps are under Dependent visa <sup>[96](#o96)</sup>. Without a sponsor, a relative can come only as a visitor for up to 30 days, and may not work (see [Tourist visa](#tourist-visa)) <sup>[98](#o98)</sup>.
+A company worker cannot bring a spouse, children or parents to live with him: only a Maldivian citizen or a foreigner on a professional-category work visa may sponsor a family member, and the Dependent Visa is only for the family of professional-category work visa holders <sup>[97](#o97), [98](#o98)</sup>. The same rule covers a sponsored family visit, because a sponsor of a visit must also be a Maldivian or a professional-category work visa holder <sup>[98](#o98)</sup>. Which jobs count as professional is under Work visa: professional (teachers, doctors, nurses, engineers); the steps are under Dependent visa <sup>[97](#o97)</sup>. Without a sponsor, a relative can come only as a visitor for up to 30 days, and may not work (see [Tourist visa](#tourist-visa)) <sup>[99](#o99)</sup>.
 
 > **Need to know**
 > - Does a Bangladeshi on a skilled-category work permit (electrician, chef, resort supervisor) count as "professional category" for a Sponsorship Declaration, or only MQA Level 7 posts?
 > - Do Bangladeshi wives of company workers get entry on a tourist visa to visit their husbands, or are they refused at Velana airport as suspected job-seekers?
-> - The Immigration Act (s.14) gives a dependant visa to the husband, wife or child of any permit holder <sup>[98](#o98)</sup>: does Immigration ever apply it to a company worker?
+> - The Immigration Act (s.14) gives a dependant visa to the husband, wife or child of any permit holder <sup>[99](#o99)</sup>: does Immigration ever apply it to a company worker?
 
 <a id="what-can-get-you-jailed"></a>
 
@@ -1064,7 +1064,7 @@ A company worker cannot bring a spouse, children or parents to live with him: on
 
 #### 2.12.1 Drugs
 
-Since March 2026 the amended Drugs Act punishes even small amounts more harshly <sup>[N84](#n84)</sup>. Trafficking a Schedule 1 drug (which includes cannabis and heroin) brings 20 years and a fine of MVR 75,000 to 7.5 million <sup>[99](#o99)</sup>. Bringing in more than 350 g of cannabis, 250 g of heroin or 100 g of another Schedule 1 drug into the country on arrival can bring the death penalty <sup>[99](#o99)</sup>. Even very small amounts can bring arrest, long prison terms and in some cases whipping <sup>[N85](#n85)</sup>. Owners, tenants and occupants of a room used for drug-taking can be liable if they knew or had reason to know <sup>[99](#o99)</sup>. Never carry a package or bag for anyone else <sup>[N84](#n84)</sup>.
+Since March 2026 the amended Drugs Act punishes even small amounts more harshly <sup>[N84](#n84)</sup>. Trafficking a Schedule 1 drug (which includes cannabis and heroin) brings 20 years and a fine of MVR 75,000 to 7.5 million <sup>[100](#o100)</sup>. Bringing in more than 350 g of cannabis, 250 g of heroin or 100 g of another Schedule 1 drug into the country on arrival can bring the death penalty <sup>[100](#o100)</sup>. Even very small amounts can bring arrest, long prison terms and in some cases whipping <sup>[N85](#n85)</sup>. Owners, tenants and occupants of a room used for drug-taking can be liable if they knew or had reason to know <sup>[100](#o100)</sup>. Never carry a package or bag for anyone else <sup>[N84](#n84)</sup>.
 
 <a id="alcohol"></a>
 
@@ -1094,7 +1094,7 @@ A visa condition bans migrants from "political activities" <sup>[N77 (2024)](#n7
 
 #### 2.12.6 Papers
 
-**The rules:** you may work only with authorisation under the Employment Act <sup>[91 (2024)](#o91)</sup>. You may not work for anyone other than the employer named on your permit <sup>[N47 (2024)](#n47)</sup>, or at a worksite that is unregistered or cancelled <sup>[N48](#n48)</sup>, and you may not be moved to another business without the ministry being told <sup>[N48](#n48)</sup>. Every foreigner must stay within the conditions of the visa <sup>[10](#o10)</sup>.
+**The rules:** you may work only with authorisation under the Employment Act <sup>[92 (2024)](#o92)</sup>. You may not work for anyone other than the employer named on your permit <sup>[N47 (2024)](#n47)</sup>, or at a worksite that is unregistered or cancelled <sup>[N48](#n48)</sup>, and you may not be moved to another business without the ministry being told <sup>[N48](#n48)</sup>. Every foreigner must stay within the conditions of the visa <sup>[10](#o10)</sup>.
 
 **What happens:** breaking the Immigration Act brings a fine of MVR 15,000 to 50,000, and Immigration may deport the person and bar re-entry for a set period <sup>[10](#o10)</sup>. The High Commission warns that anyone who enters on one visa and works elsewhere is arrested and sent back to Bangladesh <sup>[N35](#n35)</sup>. From 2 May 2026 any expatriate found with unpaid fees is deported immediately <sup>[N7](#n7)</sup>. Once detained, a worker is no longer offered legalisation and is deported <sup>[N88 (2024)](#n88)</sup>. Switching employer without approval leads the employer to file a missing report (see [If your employer reports you absconded](#if-your-employer-reports-you-absconded)) <sup>[N89](#n89)</sup>. For detention and the way home, see [Going home without valid papers](#going-home-without-valid-papers).
 
@@ -1125,7 +1125,7 @@ Immigration can revoke the visa of anyone who breaks any Maldivian law or regula
 
 #### 2.13.1 Collect proof first
 
-Keep your payslips (the employer must give one with every payment) and ask for a copy of the hours and overtime records the employer must keep <sup>[31 (2022)](#o31)</sup>. The LRA form asks whether you have a written contract and job description <sup>[94 (2019)](#o94)</sup>.
+Keep your payslips (the employer must give one with every payment) and ask for a copy of the hours and overtime records the employer must keep <sup>[31 (2022)](#o31)</sup>. The LRA form asks whether you have a written contract and job description <sup>[95 (2019)](#o95)</sup>.
 
 <a id="complain-in-this-order"></a>
 
@@ -1134,22 +1134,22 @@ Keep your payslips (the employer must give one with every payment) and ask for a
 1. <a id="complain-in-this-order-item-1"></a>**Write to the employer.** If the employer doesn't fix a breach of the Act or your contract within the time your notice gives, you can resign after giving the notice your contract requires, and the law treats that as dismissal without reasonable cause <sup>[31 (2022)](#o31)</sup>. Send it by WhatsApp or letter and keep a copy: "To [employer]: I have not been paid my wages for [months], [amount]. The Employment Act requires wages to be paid at least monthly. Please pay by [date]. [Name, passport no., work permit no., date]" <sup>[31 (2022)](#o31)</sup>.
 2. <a id="complain-in-this-order-item-2"></a>**Complain to LRA,** online or on 332 8282; LRA may not tell the employer who complained <sup>[N54](#n54), [31 (2022)](#o31)</sup>.
 
-   You'll need <sup>[94 (2019)](#o94)</sup>:
+   You'll need <sup>[95 (2019)](#o95)</sup>:
    - your name, email, phone and address in the Maldives;
    - your passport number;
    - your job title and start date;
    - the employer's name, address and phone, and your supervisor's name and phone.
 
-   1. Open lra.gov.mv/submit-a-complaint-form <sup>[94 (2019)](#o94)</sup>.
-   2. Fill in "Personal Information" (choose "Bangladeshi" under Nationality) <sup>[94 (2019)](#o94)</sup>.
-   3. Under "Employment Information" give your designation and start date, and tick whether you have a written contract and job description <sup>[94 (2019)](#o94)</sup>.
-   4. Under "Employers Information" give the employer's details and say whether it is still in business <sup>[94 (2019)](#o94)</sup>.
-   5. Under "Employment Disputes" choose "Non Payment of Wages", "Non Payment of Overtime/ allowances", "Breach of Contract", "Failure to grant leaves", "Working Environment Issue", "Noncompliance of fundamental rights" or "Others", and write the details: months unpaid, amounts, names <sup>[94 (2019)](#o94)</sup>.
+   1. Open lra.gov.mv/submit-a-complaint-form <sup>[95 (2019)](#o95)</sup>.
+   2. Fill in "Personal Information" (choose "Bangladeshi" under Nationality) <sup>[95 (2019)](#o95)</sup>.
+   3. Under "Employment Information" give your designation and start date, and tick whether you have a written contract and job description <sup>[95 (2019)](#o95)</sup>.
+   4. Under "Employers Information" give the employer's details and say whether it is still in business <sup>[95 (2019)](#o95)</sup>.
+   5. Under "Employment Disputes" choose "Non Payment of Wages", "Non Payment of Overtime/ allowances", "Breach of Contract", "Failure to grant leaves", "Working Environment Issue", "Noncompliance of fundamental rights" or "Others", and write the details: months unpaid, amounts, names <sup>[95 (2019)](#o95)</sup>.
 
    **In practice:** in a 2022-23 case of 49 workers unpaid for months in Hulhumalé, LRA wrote that it could not make progress because the company would not cooperate, and told them to go to the Tribunal <sup>[N72 (2023)](#n72)</sup>.
 3. <a id="complain-in-this-order-item-3"></a>**File a case at the Employment Tribunal.** You can file yourself, or someone can file for you, about any breach of your employment agreement <sup>[31 (2022)](#o31)</sup>. On an island outside Malé, file through the island's court <sup>[31 (2022)](#o31)</sup>. The Tribunal can hold hearings by audio or video if travel costs or distance would delay the case <sup>[31 (2022)](#o31)</sup>. A dismissal complaint must be filed within three months of the dismissal <sup>[31 (2022)](#o31)</sup>. Tribunal decisions are final, though either side can appeal to the High Court within 60 days <sup>[31 (2022)](#o31)</sup>. If the employer ignores a decision, the Tribunal sends it to court for enforcement <sup>[31 (2022)](#o31)</sup>, through the Civil Court <sup>[N50 (2024)](#n50)</sup>.
 4. <a id="complain-in-this-order-item-4"></a>**Get legal help.** The Public Interest Law Centre (PILC) filed the Tribunal case for the 49 Hulhumalé workers <sup>[N72 (2023)](#n72)</sup>.
-5. <a id="complain-in-this-order-item-5"></a>**Tell the Bangladesh High Commission's labour wing in Malé:** hotline +960 7648006 (WhatsApp), labour.male@mofa.gov.bd <sup>[58](#o58), [100](#o100)</sup>.
+5. <a id="complain-in-this-order-item-5"></a>**Tell the Bangladesh High Commission's labour wing in Malé:** hotline +960 7648006 (WhatsApp), labour.male@mofa.gov.bd <sup>[58](#o58), [101](#o101)</sup>.
 
 > **Need to know**
 > - What are LRA's walk-in address and hours in Malé, and does its 332 8282 line take complaints in Bangla or English?
@@ -1194,16 +1194,16 @@ An employer reports a worker missing in Xpat and pays a non-refundable MVR 1,000
 #### 2.14.2 What follows
 
 - After a 3-day hold in which the employer can withdraw, the Labour Relations Authority (LRA) investigates whether you absconded or the employer was negligent, looking at the employer's violation history and earlier missing reports <sup>[32](#o32)</sup>.
-- If the LRA finds you absconded, the report is approved and your permit becomes "Missing Abscond" <sup>[32](#o32), [101](#o101)</sup>.
-- If it finds employer negligence, the employer is fined (MVR 2,000 in Xpat's missing-report process; MVR 50,000 per worker under Regulation 2025/R-120) and you can get a new permit with another employer through the employer-change process ("Missing Negligence") <sup>[32](#o32), [5](#o5), [101](#o101), [N93](#n93)</sup>.
+- If the LRA finds you absconded, the report is approved and your permit becomes "Missing Abscond" <sup>[32](#o32), [102](#o102)</sup>.
+- If it finds employer negligence, the employer is fined (MVR 2,000 in Xpat's missing-report process; MVR 50,000 per worker under Regulation 2025/R-120) and you can get a new permit with another employer through the employer-change process ("Missing Negligence") <sup>[32](#o32), [5](#o5), [102](#o102), [N93](#n93)</sup>.
 - After 30 days the employer may cancel your permit and free its quota slot while the investigation goes on <sup>[32](#o32)</sup>.
 - If you do not cooperate with the investigation for 10 days, your permit is revoked <sup>[N93](#n93)</sup>.
-- Your passport, if the employer hands it in, is kept by Immigration, which publishes the list of passports of absconding or missing workers it holds (8,576 entries in November 2026, 8,543 of them Bangladeshi) <sup>[102](#o102), [103 (2020)](#o103)</sup>.
+- Your passport, if the employer hands it in, is kept by Immigration, which publishes the list of passports of absconding or missing workers it holds (8,576 entries in November 2026, 8,543 of them Bangladeshi) <sup>[103](#o103), [104 (2020)](#o104)</sup>.
 - Without a valid permit you can be detained and deported at any check (see [Going home without valid papers](#going-home-without-valid-papers)) <sup>[N7](#n7), [N88 (2024)](#n88)</sup>.
 
 **What you can do, in this order:**
-1. <a id="what-follows-item-1"></a>**Check your status** on Xpat (see [Undocumented workers: regularisation](#undocumented-workers-regularisation), [Step 1: Check your status](#step-1-check-your-status)) <sup>[104](#o104)</sup>.
-2. <a id="what-follows-item-2"></a>**Ask the employer to withdraw the report** if you are willing to go back <sup>[105](#o105)</sup>. The employer does it in Xpat: Work Permit, View Work Permit, Details, "Missing" tab, "New Request" in the Missing Withdrawal table, then (if the report was already approved) a "Re-Issue Work Permit" application and deposit payment, after which the permit shows "Issued (Arrived)" <sup>[105](#o105)</sup>. Within the grace period it is free; outside it the employer pays MVR 10,000 <sup>[105](#o105)</sup>. There is no time limit for now, but a blacklisted worker's report cannot be withdrawn <sup>[105](#o105)</sup>. A "Missing Negligence" report can be withdrawn only if you agree to return and have a valid contract under the Employment Act (2/2008) <sup>[105](#o105)</sup>. The Bangladesh High Commission's labour wing says companies that filed reports must withdraw them and take the worker back <sup>[N89](#n89)</sup>.
+1. <a id="what-follows-item-1"></a>**Check your status** on Xpat (see [Undocumented workers: regularisation](#undocumented-workers-regularisation), [Step 1: Check your status](#step-1-check-your-status)) <sup>[105](#o105)</sup>.
+2. <a id="what-follows-item-2"></a>**Ask the employer to withdraw the report** if you are willing to go back <sup>[106](#o106)</sup>. The employer does it in Xpat: Work Permit, View Work Permit, Details, "Missing" tab, "New Request" in the Missing Withdrawal table, then (if the report was already approved) a "Re-Issue Work Permit" application and deposit payment, after which the permit shows "Issued (Arrived)" <sup>[106](#o106)</sup>. Within the grace period it is free; outside it the employer pays MVR 10,000 <sup>[106](#o106)</sup>. There is no time limit for now, but a blacklisted worker's report cannot be withdrawn <sup>[106](#o106)</sup>. A "Missing Negligence" report can be withdrawn only if you agree to return and have a valid contract under the Employment Act (2/2008) <sup>[106](#o106)</sup>. The Bangladesh High Commission's labour wing says companies that filed reports must withdraw them and take the worker back <sup>[N89](#n89)</sup>.
 3. <a id="what-follows-item-3"></a>**If the employer refuses, go to the LRA** and explain why you left; if the LRA accepts your reasons it gives a letter on which another company can get you a work permit <sup>[N89](#n89)</sup>. Say, in writing:
    > "I am [full name], passport [number], work permit [number]. My employer [company name] reported me missing on [date]. I left because [my salary was not paid from (month) / my passport was taken / I was not given food or housing]. I ask the LRA to find that my absence was caused by the employer's negligence so that I can change employer." <sup>[32](#o32), [N93](#n93)</sup>
 4. <a id="what-follows-item-4"></a>**Appeal** a missing-report decision to the LRA if it goes against you <sup>[32](#o32)</sup>.
@@ -1267,7 +1267,7 @@ You have the right to change employer, but only through the ministry's procedure
    The employer can skip notice by paying the wages and benefits for the notice period, or without pay only where your conduct is unacceptable <sup>[31 (2022)](#o31)</sup>. If you resign, give the notice your contract requires <sup>[31 (2022)](#o31)</sup>. For redundancy the notice is one month under one year of service, two months for 1 to 4 years and three months over 4 years <sup>[31 (2022)](#o31)</sup>.
 2. <a id="leaving-at-the-end-of-the-job-item-2"></a>**Collect everything owed within 7 days** <sup>[31 (2022)](#o31)</sup>. That includes unused annual leave <sup>[31 (2022)](#o31)</sup> and your share of service charge <sup>[31 (2022)](#o31)</sup>. If it isn't paid, see [If you aren't paid](#if-you-arent-paid).
 3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**Ask for a service record** within 6 months of leaving <sup>[31 (2022)](#o31)</sup>. It must give the employer, your dates of service, workplace, job title, salary and benefits, and no reason for leaving unless you ask <sup>[31 (2022)](#o31)</sup>. Wording: "Please give me a written performance record under section 24 of the Employment Act. [Name, passport no., dates of employment]" <sup>[31 (2022)](#o31)</sup>.
-4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Ticket home.** The High Commission's model contract makes the employer pay your flight home when the contract ends; if you quit early, you buy your own ticket <sup>[29](#o29)</sup> ([Step 6, item 2: Check the contract](#step-6-orientation-bmet-clearance-and-the-flight-item-2)). The 2024 permission letters differed: some gave a free flight both ways, others only one way <sup>[11 (2024)](#o11), [12 (2024)](#o12)</sup> ([Step 6, item 4: The flight](#step-6-orientation-bmet-clearance-and-the-flight-item-4)). The 2021 regulation made the employer arrange the return trip when the job or permit ended, and if the government ordered a worker sent home and the employer did not act, the government sent him home using the employer's deposit <sup>[106 (2021)](#o106)</sup>. Deportations are still paid from employers' deposits held by the state <sup>[N96 (2024)](#n96)</sup>.
+4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Ticket home.** The High Commission's model contract makes the employer pay your flight home when the contract ends; if you quit early, you buy your own ticket <sup>[29](#o29)</sup> ([Step 6, item 2: Check the contract](#step-6-orientation-bmet-clearance-and-the-flight-item-2)). The 2024 permission letters differed: some gave a free flight both ways, others only one way <sup>[11 (2024)](#o11), [12 (2024)](#o12)</sup> ([Step 6, item 4: The flight](#step-6-orientation-bmet-clearance-and-the-flight-item-4)). The 2021 regulation made the employer arrange the return trip when the job or permit ended, and if the government ordered a worker sent home and the employer did not act, the government sent him home using the employer's deposit <sup>[107 (2021)](#o107)</sup>. Deportations are still paid from employers' deposits held by the state <sup>[N96 (2024)](#n96)</sup>.
 5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**Pension savings,** if you joined: apply to withdraw them before you go <sup>[N82 (2023)](#n82)</sup>.
 6. <a id="leaving-at-the-end-of-the-job-item-6"></a>**Permit cancellation.** When the employer records on Xpat that you have left the country, your work permit is cancelled <sup>[N49](#n49)</sup>. No exit permit is needed <sup>[N50 (2024)](#n50)</sup>.
 
@@ -1279,35 +1279,35 @@ You have the right to change employer, but only through the ministry's procedure
 
 ## 3 Work visa: professional (teachers, doctors, nurses, engineers)
 
-A professional uses the same route as a company worker: the employer gets a quota, the work permit and the entry pass on Xpat, and then the work e-Visa (see ["Work visa: company worker (construction, resort, shop)"](#work-visa-company-worker-construction-resort-shop), [Step 3: The employer gets your work permit and entry pass](#step-3-the-employer-gets-your-work-permit-and-entry-pass)) <sup>[7](#o7), [6](#o6)</sup>. Unlike a company worker, a professional can bring a spouse, children under 18 or parents (see [Dependent visa](#dependent-visa)) <sup>[96](#o96)</sup>. The rights and problem procedures under Work visa: company worker (construction, resort, shop) apply too <sup>[31 (2022)](#o31)</sup>. In June 2024 BOESL, the state recruiting agency, got BMET permission to send 76 doctors (medical officers and specialists) to the Maldives Ministry of Health on 2-year contracts <sup>[42 (2024)](#o42)</sup>. Xpat classes each occupation as Professional or Non-Professional: registered nurses, medical officers, primary school teachers and civil and electrical engineers are Professional, while carpenters, masons and waiters are Non-Professional <sup>[107](#o107)</sup>. A professional or managerial permit needs an MQA level 7 qualification in the field, or MQA level 5 with 5 years' relevant experience and an MQA recognition report <sup>[7](#o7)</sup>. On the MQA scale, level 7 is a bachelor's degree and level 5 a diploma <sup>[90](#o90)</sup>. The employer also uploads your certificates, with certified English translations, and any registration the occupation needs <sup>[7](#o7)</sup>. Under Regulation 2025/R-120, quotas for nurses must be cancelled after three years, for electrical engineers after four and for primary and secondary teachers after five (see [How long you can stay](#how-long-you-can-stay)) <sup>[N12](#n12), [5](#o5)</sup>.
+A professional uses the same route as a company worker: the employer gets a quota, the work permit and the entry pass on Xpat, and then the work e-Visa (see ["Work visa: company worker (construction, resort, shop)"](#work-visa-company-worker-construction-resort-shop), [Step 3: The employer gets your work permit and entry pass](#step-3-the-employer-gets-your-work-permit-and-entry-pass)) <sup>[7](#o7), [6](#o6)</sup>. Unlike a company worker, a professional can bring a spouse, children under 18 or parents (see [Dependent visa](#dependent-visa)) <sup>[97](#o97)</sup>. The rights and problem procedures under Work visa: company worker (construction, resort, shop) apply too <sup>[31 (2022)](#o31)</sup>. In June 2024 BOESL, the state recruiting agency, got BMET permission to send 76 doctors (medical officers and specialists) to the Maldives Ministry of Health on 2-year contracts <sup>[42 (2024)](#o42)</sup>. Xpat classes each occupation as Professional or Non-Professional: registered nurses, medical officers, primary school teachers and civil and electrical engineers are Professional, while carpenters, masons and waiters are Non-Professional <sup>[108](#o108)</sup>. A professional or managerial permit needs an MQA level 7 qualification in the field, or MQA level 5 with 5 years' relevant experience and an MQA recognition report <sup>[7](#o7)</sup>. On the MQA scale, level 7 is a bachelor's degree and level 5 a diploma <sup>[91](#o91)</sup>. The employer also uploads your certificates, with certified English translations, and any registration the occupation needs <sup>[7](#o7)</sup>. Under Regulation 2025/R-120, quotas for nurses must be cancelled after three years, for electrical engineers after four and for primary and secondary teachers after five (see [How long you can stay](#how-long-you-can-stay)) <sup>[N12](#n12), [5](#o5)</sup>.
 
 <a id="step-1-get-your-certificates-attested-in-bangladesh"></a>
 
 ### 3.1 Step 1: Get your certificates attested in Bangladesh
 
-1. <a id="step-1-get-your-certificates-attested-in-bangladesh-item-1"></a>**Attest every certificate at the Ministry of Foreign Affairs.** MQA (Maldives Qualifications Authority) recognition needs your degree, transcript or mark sheet, earlier qualifications, and SSC, HSC (Secondary and Higher Secondary School Certificate) or school-leaving certificates, all attested by the foreign ministry of your country <sup>[90](#o90)</sup>. A provisional certificate is not accepted <sup>[90](#o90)</sup>.
+1. <a id="step-1-get-your-certificates-attested-in-bangladesh-item-1"></a>**Attest every certificate at the Ministry of Foreign Affairs.** MQA (Maldives Qualifications Authority) recognition needs your degree, transcript or mark sheet, earlier qualifications, and SSC, HSC (Secondary and Higher Secondary School Certificate) or school-leaving certificates, all attested by the foreign ministry of your country <sup>[91](#o91)</sup>. A provisional certificate is not accepted <sup>[91](#o91)</sup>.
 
-   1. Before MoFA (Ministry of Foreign Affairs), SSC and HSC certificates go to the education board and the Ministry of Education; degrees go to the university and the Ministry of Education <sup>[76](#o76)</sup>. Experience certificates must first be attested by BMET or the Ministry of Expatriates' Welfare and notarised <sup>[75](#o75)</sup>.
-   2. On mygov.bd, register and create an account, choose the attestation service for the document type, fill the form and upload the document as JPEG, JPG or PNG <sup>[75](#o75)</sup>.
-   3. Pay Tk 200 a page online when you apply; experience certificates are attested free <sup>[75](#o75)</sup>.
-   4. MoFA attests within 5 working days and sends an SMS; download the attested document from your mygov account, where the dashboard also shows the status <sup>[75](#o75)</sup>.
+   1. Before MoFA (Ministry of Foreign Affairs), SSC and HSC certificates go to the education board and the Ministry of Education; degrees go to the university and the Ministry of Education <sup>[77](#o77)</sup>. Experience certificates must first be attested by BMET or the Ministry of Expatriates' Welfare and notarised <sup>[76](#o76)</sup>.
+   2. On mygov.bd, register and create an account, choose the attestation service for the document type, fill the form and upload the document as JPEG, JPG or PNG <sup>[76](#o76)</sup>.
+   3. Pay Tk 200 a page online when you apply; experience certificates are attested free <sup>[76](#o76)</sup>.
+   4. MoFA attests within 5 working days and sends an SMS; download the attested document from your mygov account, where the dashboard also shows the status <sup>[76](#o76)</sup>.
 
    > **Need to know**
    > - Does the Maldives accept Bangladesh's e-Apostille, or must certificates also be attested by a Maldivian mission?
 
-   **Scams:** the employer signs a declaration that the certificates are genuine and takes full responsibility if forged ones are submitted <sup>[90](#o90)</sup>.
+   **Scams:** the employer signs a declaration that the certificates are genuine and takes full responsibility if forged ones are submitted <sup>[91](#o91)</sup>.
 
 <a id="step-2-the-employer-gets-your-qualification-recognised-by-mqa"></a>
 
 ### 3.2 Step 2: The employer gets your qualification recognised by MQA
 
-1. <a id="step-2-the-employer-gets-your-qualification-recognised-by-mqa-item-1"></a>**The employer applies to MQA, one form per certificate.** The form is the "Application Form for Qualification Recognition/Validation (for Foreigners)" <sup>[90](#o90)</sup>.
+1. <a id="step-2-the-employer-gets-your-qualification-recognised-by-mqa-item-1"></a>**The employer applies to MQA, one form per certificate.** The form is the "Application Form for Qualification Recognition/Validation (for Foreigners)" <sup>[91](#o91)</sup>.
 
-   You'll need (the employer submits): the attested copies from [Step 1: Get your certificates attested in Bangladesh](#step-1-get-your-certificates-attested-in-bangladesh), an English translation of any certificate not in English, your passport bio page, and the employer's company registration <sup>[90](#o90)</sup>.
+   You'll need (the employer submits): the attested copies from [Step 1: Get your certificates attested in Bangladesh](#step-1-get-your-certificates-attested-in-bangladesh), an English translation of any certificate not in English, your passport bio page, and the employer's company registration <sup>[91](#o91)</sup>.
 
-   1. The employer hands in the paper form (there is no online route) at MQA, Umar Zahir Office Building, 5th Floor, Orchid Maa Hingun, Hulhumalé, between 9am and 12 noon on working days <sup>[108](#o108), [109](#o109), [90](#o90)</sup>.
-   2. It pays MVR 500 per validation and MVR 250 for each extra copy <sup>[90](#o90)</sup>.
-   3. MQA's phones are 3041831 and 3041829 <sup>[109](#o109)</sup>.
+   1. The employer hands in the paper form (there is no online route) at MQA, Umar Zahir Office Building, 5th Floor, Orchid Maa Hingun, Hulhumalé, between 9am and 12 noon on working days <sup>[109](#o109), [110](#o110), [91](#o91)</sup>.
+   2. It pays MVR 500 per validation and MVR 250 for each extra copy <sup>[91](#o91)</sup>.
+   3. MQA's phones are 3041831 and 3041829 <sup>[110](#o110)</sup>.
 
    > **Need to know**
    > - Is the MQA foreigner form now submitted online, what does it cost in 2026, and how long does recognition take?
@@ -1316,29 +1316,29 @@ A professional uses the same route as a company worker: the employer gets a quot
 
 ### 3.3 Step 3: Register with your professional council
 
-1. <a id="step-3-register-with-your-professional-council-item-1"></a>**Doctors: register with the Maldives Medical and Dental Council (MMDC).** You apply for registration and the licence on the Ministry of Health's Virtual Counter, counter.health.gov.mv, uploading the documents <sup>[110](#o110)</sup>.
+1. <a id="step-3-register-with-your-professional-council-item-1"></a>**Doctors: register with the Maldives Medical and Dental Council (MMDC).** You apply for registration and the licence on the Ministry of Health's Virtual Counter, counter.health.gov.mv, uploading the documents <sup>[111](#o111)</sup>.
 
-   You'll need (as BOESL, the Bangladesh government's recruiting company, listed for Ministry of Health jobs): passport, your Bangladesh medical council registration, undergraduate and postgraduate degrees, internship certificate, certificate of good standing, experience certificates and the pre-registration form <sup>[111](#o111)</sup>.
+   You'll need (as BOESL, the Bangladesh government's recruiting company, listed for Ministry of Health jobs): passport, your Bangladesh medical council registration, undergraduate and postgraduate degrees, internship certificate, certificate of good standing, experience certificates and the pre-registration form <sup>[112](#o112)</sup>.
 
-   The pre-registration form BOESL attached is the 2012 form (document MMC/02/2012) of the Maldives Medical Council (MMC), the council's name on that form; today's body is the MMDC <sup>[111](#o111)</sup>. Its rules:
-   - The certificate of good standing comes from the licensing authority of the country where you practised for the last year, and must be no more than 3 months old when the council receives it <sup>[111](#o111)</sup>.
-   - The employment part of the form (employer name, address, phone) is filled in by the Maldives side, not by you <sup>[111](#o111)</sup>.
-   - If your medical school did not teach in English, you also need an English test result taken within the last 2 years: IELTS at least 7 overall, or TOEFL 100 internet-based, 250 computer-based or 600 paper-based <sup>[111](#o111)</sup>.
+   The pre-registration form BOESL attached is the 2012 form (document MMC/02/2012) of the Maldives Medical Council (MMC), the council's name on that form; today's body is the MMDC <sup>[112](#o112)</sup>. Its rules:
+   - The certificate of good standing comes from the licensing authority of the country where you practised for the last year, and must be no more than 3 months old when the council receives it <sup>[112](#o112)</sup>.
+   - The employment part of the form (employer name, address, phone) is filled in by the Maldives side, not by you <sup>[112](#o112)</sup>.
+   - If your medical school did not teach in English, you also need an English test result taken within the last 2 years: IELTS at least 7 overall, or TOEFL 100 internet-based, 250 computer-based or 600 paper-based <sup>[112](#o112)</sup>.
 
-   The MMDC's published fees are MVR 500 for two years' temporary basic registration for a foreign doctor, MVR 500 for a licence valid two years, and MVR 3,000 for each attempt at its licensing exam <sup>[112 (2015)](#o112)</sup>.
+   The MMDC's published fees are MVR 500 for two years' temporary basic registration for a foreign doctor, MVR 500 for a licence valid two years, and MVR 3,000 for each attempt at its licensing exam <sup>[113 (2015)](#o113)</sup>.
 
    > **Need to know**
    > - Does the MMDC still use the 2012 MMC pre-registration form and its good-standing and English-test rules in 2026?
    > - Must a Bangladeshi MBBS pass the MMDC licensing exam, and are all medical colleges recognised by the Bangladesh Medical and Dental Council (BMDC) on the MMDC list?
    > - What are the MMDC fees in 2026 (the published table dates from 2015)?
 
-2. <a id="step-3-register-with-your-professional-council-item-2"></a>**Nurses: register with the Maldives Nursing and Midwifery Council (MNMC).** You apply for registration and the licence on the same Ministry of Health Virtual Counter, uploading the documents <sup>[113](#o113)</sup>. Foreign nurses get a temporary registration and licence for two years, in line with their contract, and renew every two years <sup>[114](#o114)</sup>.
+2. <a id="step-3-register-with-your-professional-council-item-2"></a>**Nurses: register with the Maldives Nursing and Midwifery Council (MNMC).** You apply for registration and the licence on the same Ministry of Health Virtual Counter, uploading the documents <sup>[114](#o114)</sup>. Foreign nurses get a temporary registration and licence for two years, in line with their contract, and renew every two years <sup>[115](#o115)</sup>.
 
-   You'll need <sup>[114](#o114)</sup>:
+   You'll need <sup>[115](#o115)</sup>:
    - two years' clinical experience within the last five years, with references that describe your clinical area and a hospital of at least 150 beds;
    - IELTS 5.5 or an equivalent English certificate;
    - police clearance;
-   - copies notarised by the institution that issued the certificate, an embassy or consulate of the issuing country, or a government office of that country <sup>[114](#o114)</sup>.
+   - copies notarised by the institution that issued the certificate, an embassy or consulate of the issuing country, or a government office of that country <sup>[115](#o115)</sup>.
 
    > **Need to know**
    > - What does MNMC registration cost in 2026?
@@ -1352,7 +1352,7 @@ A professional uses the same route as a company worker: the employer gets a quot
    > **Need to know**
    > - Can a foreign teacher get the licence before arrival, and what are the 2026 fees (the published figures date from 2023)?
 
-4. <a id="step-3-register-with-your-professional-council-item-4"></a>**Engineers: no registration open to you.** The Maldives registers licensed engineers through the Ministry of Infrastructure, Housing and Urban Development on oneGov, for a fee of MVR 500, under the Construction Industry Practitioners Regulation 2019/R-1010 <sup>[115](#o115)</sup>. A foreigner may register only if married to a Maldivian <sup>[115](#o115)</sup>.
+4. <a id="step-3-register-with-your-professional-council-item-4"></a>**Engineers: no registration open to you.** The Maldives registers licensed engineers through the Ministry of Infrastructure, Housing and Urban Development on oneGov, for a fee of MVR 500, under the Construction Industry Practitioners Regulation 2019/R-1010 <sup>[116](#o116)</sup>. A foreigner may register only if married to a Maldivian <sup>[116](#o116)</sup>.
 
    > **Need to know**
    > - What work can a foreign civil or electrical engineer on a work permit do without this registration?
@@ -1378,7 +1378,7 @@ Few Bangladeshis do domestic work in the Maldives: a 2023 survey by RMMRU (Refug
 ### 4.1 Step 1: Check you qualify (Bangladesh side)
 
 1. <a id="step-1-check-you-qualify-bangladesh-side-item-1"></a>**Age and guardian.** For BMET clearance a woman going abroad as a domestic worker must show proof she is 25 to 45 and a no-objection letter from her legal guardian <sup>[4](#o4)</sup>.
-2. <a id="step-1-check-you-qualify-bangladesh-side-item-2"></a>**Training: not known whether it is required for the Maldives.** BMET's citizen charter makes housekeeping training at one of 41 TTCs (Technical Training Centres) compulsory for women going to Hong Kong or the Middle East for domestic work; it does not name the Maldives <sup>[4](#o4)</sup>. The course is one month (24 working days), for women aged 25 to 45 (returnees up to 50); a woman whose youngest child is under 6, who is pregnant, or who has a contagious or incurable disease is not admitted <sup>[116](#o116)</sup>.
+2. <a id="step-1-check-you-qualify-bangladesh-side-item-2"></a>**Training: not known whether it is required for the Maldives.** BMET's citizen charter makes housekeeping training at one of 41 TTCs (Technical Training Centres) compulsory for women going to Hong Kong or the Middle East for domestic work; it does not name the Maldives <sup>[4](#o4)</sup>. The course is one month (24 working days), for women aged 25 to 45 (returnees up to 50); a woman whose youngest child is under 6, who is pregnant, or who has a contagious or incurable disease is not admitted <sup>[117](#o117)</sup>.
 
 > **Need to know**
 > - Does BMET require the 30-day housekeeping certificate for a woman going to the Maldives, which is neither Hong Kong nor the Middle East?
@@ -1387,15 +1387,15 @@ Few Bangladeshis do domestic work in the Maldives: a 2023 survey by RMMRU (Refug
 
 ### 4.2 Step 2: Go only through an approved agency
 
-1. <a id="step-2-go-only-through-an-approved-agency-item-1"></a>**Use an agency the Ministry of Expatriates' Welfare has approved to send women domestic workers.** One ministry order approved the applications of 21 licensed agencies, on conditions; it approves that batch and does not say no other agency is approved <sup>[117](#o117)</sup>. The order is dated 1 September 2025 <sup>[117](#o117)</sup>. It names the 21 with their RL (recruiting licence) numbers <sup>[117](#o117)</sup>:
+1. <a id="step-2-go-only-through-an-approved-agency-item-1"></a>**Use an agency the Ministry of Expatriates' Welfare has approved to send women domestic workers.** One ministry order approved the applications of 21 licensed agencies, on conditions; it approves that batch and does not say no other agency is approved <sup>[118](#o118)</sup>. The order is dated 1 September 2025 <sup>[118](#o118)</sup>. It names the 21 with their RL (recruiting licence) numbers <sup>[118](#o118)</sup>:
 
-   Methaq Al Madina Overseas (RL2480), Just Recruiting Ltd (RL2702), Tehzeeb Overseas Ltd (RL1664), Raz International (RL1523), Nabawi Trading International (RL2482), Rubel Enterprise (RL2159), Darul Falah Overseas (RL2047), Al Iradat Ltd (RL2098), Z Zahan International (RL1863), Shwapno Shiri International (RL2035), Al Grand Sultan Overseas (RL1582), Safin Overseas Ltd (RL2542), Al-Toyab International Ltd (RL1603), BKN Overseas (RL1980), Zaara Dynamic Trade Overseas Ltd (RL0497), MRJ Global Ltd (RL2160), Mujib Travels and Tourism Ltd (RL992), Nabadwip Overseas Ltd (RL1546), Al Hashem Air International (RL1639), Green Hope International (RL1930), Duronto Air International Ltd (RL1876) <sup>[117](#o117)</sup>.
+   Methaq Al Madina Overseas (RL2480), Just Recruiting Ltd (RL2702), Tehzeeb Overseas Ltd (RL1664), Raz International (RL1523), Nabawi Trading International (RL2482), Rubel Enterprise (RL2159), Darul Falah Overseas (RL2047), Al Iradat Ltd (RL2098), Z Zahan International (RL1863), Shwapno Shiri International (RL2035), Al Grand Sultan Overseas (RL1582), Safin Overseas Ltd (RL2542), Al-Toyab International Ltd (RL1603), BKN Overseas (RL1980), Zaara Dynamic Trade Overseas Ltd (RL0497), MRJ Global Ltd (RL2160), Mujib Travels and Tourism Ltd (RL992), Nabadwip Overseas Ltd (RL1546), Al Hashem Air International (RL1639), Green Hope International (RL1930), Duronto Air International Ltd (RL1876) <sup>[118](#o118)</sup>.
 
-   The order is a PDF in Bangla: [the ministry's order](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/8a41985149db47f88907870f3a49f02c.pdf) <sup>[117](#o117)</sup>.
+   The order is a PDF in Bangla: [the ministry's order](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/8a41985149db47f88907870f3a49f02c.pdf) <sup>[118](#o118)</sup>.
 
-2. <a id="step-2-go-only-through-an-approved-agency-item-2"></a>**Check the agency.** Ask the agency for its name and RL number and check whether it is in the list in item 1; another order may have approved other agencies <sup>[117](#o117)</sup>. Then look up the RL number on the OEP (Overseas Employment Platform) agency list, [oep.gov.bd/agencies](https://www.oep.gov.bd/agencies), which shows each licence as Active or Expired with its end date <sup>[44](#o44)</sup>. On that list 20 of the 21 show Active; Raz International (RL1523) shows Expired since 22 August 2026 <sup>[44](#o44)</sup>. The ministry also tells workers to check an agency on bmet.gov.bd or through the 16135 call centre <sup>[57](#o57)</sup>.
+2. <a id="step-2-go-only-through-an-approved-agency-item-2"></a>**Check the agency.** Ask the agency for its name and RL number and check whether it is in the list in item 1; another order may have approved other agencies <sup>[118](#o118)</sup>. Then look up the RL number on the OEP (Overseas Employment Platform) agency list, [oep.gov.bd/agencies](https://www.oep.gov.bd/agencies), which shows each licence as Active or Expired with its end date <sup>[44](#o44)</sup>. On that list 20 of the 21 show Active; Raz International (RL1523) shows Expired since 22 August 2026 <sup>[44](#o44)</sup>. The ministry also tells workers to check an agency on bmet.gov.bd or through the 16135 call centre <sup>[57](#o57)</sup>.
 
-3. <a id="step-2-go-only-through-an-approved-agency-item-3"></a>**What an approved agency must do.** Each has lodged a Tk 15 lakh security deposit with BMET, must have at least one woman on its office staff, and may take no migration cost from you; it signs an undertaking that its licence may be cancelled if you are abused at work <sup>[117](#o117), [4](#o4)</sup>.
+3. <a id="step-2-go-only-through-an-approved-agency-item-3"></a>**What an approved agency must do.** Each has lodged a Tk 15 lakh security deposit with BMET, must have at least one woman on its office staff, and may take no migration cost from you; it signs an undertaking that its licence may be cancelled if you are abused at work <sup>[118](#o118), [4](#o4)</sup>.
 
 > **Need to know**
 > - Do any of the 21 approved women-domestic-worker agencies send women to the Maldives, and through which Maldivian agents?
@@ -1411,7 +1411,7 @@ Few Bangladeshis do domestic work in the Maldives: a 2023 survey by RMMRU (Refug
 
 ### 4.4 Scams
 
-- **Spa, massage and "salon" jobs.** Traffickers advertise spa and similar jobs on social media and bring South Asian women on tourist visas or as massage therapists, then force them into commercial sex <sup>[N22](#n22)</sup>. Police have reported a rise in Bangladeshi women brought in on tourist visas for this <sup>[N103 (2022)](#n103)</sup>. A tourist visa does not allow any paid work (see [Tourist visa](#tourist-visa)) <sup>[98](#o98), [N22](#n22)</sup>.
+- **Spa, massage and "salon" jobs.** Traffickers advertise spa and similar jobs on social media and bring South Asian women on tourist visas or as massage therapists, then force them into commercial sex <sup>[N22](#n22)</sup>. Police have reported a rise in Bangladeshi women brought in on tourist visas for this <sup>[N103 (2022)](#n103)</sup>. A tourist visa does not allow any paid work (see [Tourist visa](#tourist-visa)) <sup>[99](#o99), [N22](#n22)</sup>.
 - **If you are found at such a venue,** the police arrest and immediately deport foreigners rather than treat them as victims <sup>[N22](#n22)</sup>.
 - **Housemaid on paper, thrown out in practice.** Immigration has said many undocumented people came as housemaids and were thrown out by their employers, and in 2014 it froze housemaid permits for three months for that reason <sup>[N104 (2014)](#n104)</sup>.
 
@@ -1419,7 +1419,7 @@ Few Bangladeshis do domestic work in the Maldives: a 2023 survey by RMMRU (Refug
 
 ## 5 Tourist visa
 
-Bangladeshis, like all other nationalities except Israeli passport holders, get a tourist visa on arrival at the airport with no application in advance <sup>[8](#o8)</sup>. It is free and allows up to 30 days from entry <sup>[10](#o10)</sup>. It is only for visitors with no intention to work or earn money in the Maldives (see [Can you work on a tourist visa?](#can-you-work-on-a-tourist-visa)) <sup>[10](#o10)</sup>. The Bangladesh High Commission in Malé asks Bangladeshis travelling as tourists to follow the visa-on-arrival conditions strictly <sup>[118](#o118)</sup>.
+Bangladeshis, like all other nationalities except Israeli passport holders, get a tourist visa on arrival at the airport with no application in advance <sup>[8](#o8)</sup>. It is free and allows up to 30 days from entry <sup>[10](#o10)</sup>. It is only for visitors with no intention to work or earn money in the Maldives (see [Can you work on a tourist visa?](#can-you-work-on-a-tourist-visa)) <sup>[10](#o10)</sup>. The Bangladesh High Commission in Malé asks Bangladeshis travelling as tourists to follow the visa-on-arrival conditions strictly <sup>[119](#o119)</sup>.
 
 **Status for Bangladeshis (8 November 2026):** the visa on arrival is open to them; no suspension or quota for Bangladeshi tourists is published <sup>[8](#o8)</sup>. Bangladeshis are nonetheless turned back at Velana International Airport for fake hotel bookings and for not knowing where they will stay (see [Step 3: At the airports](#step-3-at-the-airports)) <sup>[N105](#n105)</sup>.
 
@@ -1450,19 +1450,19 @@ You'll need:
 
 ### 5.2 Step 2: Fill in the Traveller Declaration on IMUGA
 
-1. <a id="step-2-fill-in-the-traveller-declaration-on-imuga-item-1"></a>**Submit the Traveller Declaration within 96 hours (4 days) before your flight lands,** only at [imuga.immigration.gov.mv](https://imuga.immigration.gov.mv/); it is free and needs no agent <sup>[8](#o8), [119](#o119)</sup>. A declaration is also required within 96 hours of departure <sup>[120](#o120)</sup>.
+1. <a id="step-2-fill-in-the-traveller-declaration-on-imuga-item-1"></a>**Submit the Traveller Declaration within 96 hours (4 days) before your flight lands,** only at [imuga.immigration.gov.mv](https://imuga.immigration.gov.mv/); it is free and needs no agent <sup>[8](#o8), [120](#o120)</sup>. A declaration is also required within 96 hours of departure <sup>[121](#o121)</sup>.
 
-   You'll need: your passport, an email address you can open on your phone, your flight details and the address where you will stay <sup>[121](#o121)</sup>.
+   You'll need: your passport, an email address you can open on your phone, your flight details and the address where you will stay <sup>[122](#o122)</sup>.
 
    1. Open the portal and choose Traveller Declaration <sup>[8](#o8)</sup>.
-   2. Type your email and press "Send verification code"; enter the 6-digit code sent to you <sup>[121](#o121)</sup>.
-   3. Fill in the six steps: Verify email, Purpose, Personal, Travel, Health, Customs <sup>[121](#o121)</sup>.
-   4. Add family or group members at the end; every traveller, child or adult, needs a separate declaration <sup>[121](#o121), [8](#o8)</sup>.
-   5. Submit; the confirmation, with a QR code, comes by email; keep a screenshot and a print-out <sup>[121](#o121), [N108](#n108)</sup>.
+   2. Type your email and press "Send verification code"; enter the 6-digit code sent to you <sup>[122](#o122)</sup>.
+   3. Fill in the six steps: Verify email, Purpose, Personal, Travel, Health, Customs <sup>[122](#o122)</sup>.
+   4. Add family or group members at the end; every traveller, child or adult, needs a separate declaration <sup>[122](#o122), [8](#o8)</sup>.
+   5. Submit; the confirmation, with a QR code, comes by email; keep a screenshot and a print-out <sup>[122](#o122), [N108](#n108)</sup>.
 
 2. <a id="step-2-fill-in-the-traveller-declaration-on-imuga-item-2"></a>**Show the declaration with your passport at immigration on arrival** <sup>[8](#o8)</sup>.
 
-**Scams:** websites and people charge fees to submit the declaration; the real one is free and only on imuga.immigration.gov.mv (see [Done to travellers](#done-to-travellers)) <sup>[119](#o119), [8](#o8)</sup>.
+**Scams:** websites and people charge fees to submit the declaration; the real one is free and only on imuga.immigration.gov.mv (see [Done to travellers](#done-to-travellers)) <sup>[120](#o120), [8](#o8)</sup>.
 
 <a id="step-3-at-the-airports"></a>
 
@@ -1489,16 +1489,16 @@ You'll need:
 
 The Controller of Immigration may let a tourist stay up to 90 days from entry, after paying the fee; it is a decision, not a right <sup>[10](#o10)</sup>. The fee in the Immigration Act is MVR 750 (about Tk 6,000) for each three months or part of three months <sup>[10](#o10), [1](#o1), [2](#o2)</sup>.
 
-1. <a id="extending-your-stay-item-1"></a>**Apply on IMUGA before your 30 days end** <sup>[122](#o122), [10](#o10)</sup>.
+1. <a id="extending-your-stay-item-1"></a>**Apply on IMUGA before your 30 days end** <sup>[123](#o123), [10](#o10)</sup>.
 
-   You'll need: your passport number (or a scan of the photo page if the passport was renewed or details don't match), a passport-size photo taken within the last 12 months, your current hotel details, and money for the fee <sup>[122](#o122), [10](#o10)</sup>. Extensions are usually approved when the traveller shows enough money and a resort or hotel stay, or a letter from a local sponsor <sup>[N109](#n109)</sup>.
+   You'll need: your passport number (or a scan of the photo page if the passport was renewed or details don't match), a passport-size photo taken within the last 12 months, your current hotel details, and money for the fee <sup>[123](#o123), [10](#o10)</sup>. Extensions are usually approved when the traveller shows enough money and a resort or hotel stay, or a letter from a local sponsor <sup>[N109](#n109)</sup>.
 
-   1. Log in to IMUGA <sup>[122](#o122)</sup>.
-   2. Enter your passport number, or upload the photo page; the system fills in your details and hotel record <sup>[122](#o122)</sup>.
-   3. Update the hotel if you moved <sup>[122](#o122)</sup>.
-   4. Upload the photo and submit <sup>[122](#o122)</sup>.
+   1. Log in to IMUGA <sup>[123](#o123)</sup>.
+   2. Enter your passport number, or upload the photo page; the system fills in your details and hotel record <sup>[123](#o123)</sup>.
+   3. Update the hotel if you moved <sup>[123](#o123)</sup>.
+   4. Upload the photo and submit <sup>[123](#o123)</sup>.
 
-2. <a id="extending-your-stay-item-2"></a>**Wait about 48 hours** for the decision <sup>[122](#o122)</sup>.
+2. <a id="extending-your-stay-item-2"></a>**Wait about 48 hours** for the decision <sup>[123](#o123)</sup>.
 
 > **Need to know**
 > - Is the extension fee still MVR 750 after the Immigration Act's 2020 amendment, and is it paid online in IMUGA?
@@ -1509,19 +1509,19 @@ The Controller of Immigration may let a tourist stay up to 90 days from entry, a
 
 ### 5.5 Visiting a relative (sponsored visit)
 
-A relative or friend in the Maldives can sponsor your visit through a Sponsorship Declaration, which replaces the hotel booking <sup>[8](#o8), [97](#o97)</sup>. Only a Maldivian citizen or a foreigner on a valid professional-category work visa can sponsor; a Bangladeshi construction, resort or shop worker cannot (see [Visas not open to Bangladeshis](#visas-not-open-to-bangladeshis)) <sup>[97](#o97)</sup>.
+A relative or friend in the Maldives can sponsor your visit through a Sponsorship Declaration, which replaces the hotel booking <sup>[8](#o8), [98](#o98)</sup>. Only a Maldivian citizen or a foreigner on a valid professional-category work visa can sponsor; a Bangladeshi construction, resort or shop worker cannot (see [Visas not open to Bangladeshis](#visas-not-open-to-bangladeshis)) <sup>[98](#o98)</sup>.
 
-1. <a id="visiting-a-relative-sponsored-visit-item-1"></a>**Send the sponsor a copy of your passport, and proof of relationship if any** (marriage or birth certificate) <sup>[97](#o97)</sup>.
-2. <a id="visiting-a-relative-sponsored-visit-item-2"></a>**The sponsor applies on IMUGA while you are still outside the Maldives** <sup>[97](#o97)</sup>.
+1. <a id="visiting-a-relative-sponsored-visit-item-1"></a>**Send the sponsor a copy of your passport, and proof of relationship if any** (marriage or birth certificate) <sup>[98](#o98)</sup>.
+2. <a id="visiting-a-relative-sponsored-visit-item-2"></a>**The sponsor applies on IMUGA while you are still outside the Maldives** <sup>[98](#o98)</sup>.
 
-   You'll need (the sponsor): form IM20, your passport copy, the sponsor's National Identity Card (Maldivian) or Work Permit Card or Employment Approval (foreigner), proof of relationship, and the company seal if a company sponsors <sup>[97](#o97)</sup>.
+   You'll need (the sponsor): form IM20, your passport copy, the sponsor's National Identity Card (Maldivian) or Work Permit Card or Employment Approval (foreigner), proof of relationship, and the company seal if a company sponsors <sup>[98](#o98)</sup>.
 
-   1. Log in to IMUGA, go to Visa, then Apply for a Visa <sup>[97](#o97)</sup>.
-   2. Confirm the visitor is outside the Maldives, choose Sponsorship and the category (Visiting) <sup>[97](#o97)</sup>.
-   3. Fill in the form, upload the documents and submit <sup>[97](#o97)</sup>.
+   1. Log in to IMUGA, go to Visa, then Apply for a Visa <sup>[98](#o98)</sup>.
+   2. Confirm the visitor is outside the Maldives, choose Sponsorship and the category (Visiting) <sup>[98](#o98)</sup>.
+   3. Fill in the form, upload the documents and submit <sup>[98](#o98)</sup>.
 
-3. <a id="visiting-a-relative-sponsored-visit-item-3"></a>**Wait about 5 working days;** the sponsor downloads the Sponsorship Approval Slip from IMUGA <sup>[97](#o97)</sup>.
-4. <a id="visiting-a-relative-sponsored-visit-item-4"></a>**Buy your ticket only after approval, and enter within 30 days of it** <sup>[97](#o97)</sup>. Fill in the Traveller Declaration as in [Step 2: Fill in the Traveller Declaration on IMUGA](#step-2-fill-in-the-traveller-declaration-on-imuga) <sup>[8](#o8)</sup>.
+3. <a id="visiting-a-relative-sponsored-visit-item-3"></a>**Wait about 5 working days;** the sponsor downloads the Sponsorship Approval Slip from IMUGA <sup>[98](#o98)</sup>.
+4. <a id="visiting-a-relative-sponsored-visit-item-4"></a>**Buy your ticket only after approval, and enter within 30 days of it** <sup>[98](#o98)</sup>. Fill in the Traveller Declaration as in [Step 2: Fill in the Traveller Declaration on IMUGA](#step-2-fill-in-the-traveller-declaration-on-imuga) <sup>[8](#o8)</sup>.
 
 > **Need to know**
 > - Is there a fee for a visiting Sponsorship Declaration?
@@ -1531,7 +1531,7 @@ A relative or friend in the Maldives can sponsor your visit through a Sponsorshi
 
 ### 5.6 Can you work on a tourist visa?
 
-You cannot work on a tourist visa. It is for people with no intention to work or earn <sup>[10](#o10)</sup>. Every foreigner must stay within the conditions of the visa, and an employer may not hire anyone without a work visa <sup>[10](#o10)</sup>. Breaking the Immigration Act costs a foreigner a fine of MVR 15,000 to 50,000 (about Tk 1.2 to 4 lakh), and Immigration may deport the person and bar re-entry for a set period <sup>[10](#o10), [1](#o1), [2](#o2)</sup>. In 2021 Immigration took legal action against sixty foreigners after complaints that resorts and other businesses used foreigners as musicians and photographers without proper visas <sup>[123 (2021)](#o123)</sup>. The High Commission warns that people who try to work on a tourist visa face jail and a fine, and that anyone who enters on one visa and works elsewhere is arrested and sent back to Bangladesh <sup>[27](#o27), [N35](#n35)</sup>.
+You cannot work on a tourist visa. It is for people with no intention to work or earn <sup>[10](#o10)</sup>. Every foreigner must stay within the conditions of the visa, and an employer may not hire anyone without a work visa <sup>[10](#o10)</sup>. Breaking the Immigration Act costs a foreigner a fine of MVR 15,000 to 50,000 (about Tk 1.2 to 4 lakh), and Immigration may deport the person and bar re-entry for a set period <sup>[10](#o10), [1](#o1), [2](#o2)</sup>. In 2021 Immigration took legal action against sixty foreigners after complaints that resorts and other businesses used foreigners as musicians and photographers without proper visas <sup>[124 (2021)](#o124)</sup>. The High Commission warns that people who try to work on a tourist visa face jail and a fine, and that anyone who enters on one visa and works elsewhere is arrested and sent back to Bangladesh <sup>[27](#o27), [N35](#n35)</sup>.
 
 **Overstaying:** a foreigner must leave when the visa ends <sup>[10](#o10)</sup>. Staying without a valid visa is prohibited and carries the same MVR 15,000 to 50,000 fine, deportation and re-entry ban <sup>[10](#o10)</sup>; staying over 60 days without permission has brought fines of MVR 15,000 or deportation <sup>[N109](#n109)</sup>. For what happens after arrest, see [Going home without valid papers](#going-home-without-valid-papers).
 
@@ -1543,17 +1543,17 @@ You cannot work on a tourist visa. It is for people with no intention to work or
 
 #### 5.7.1 Done to travellers
 
-- **Paid "IMUGA" or "Maldives visa" sites:** the visa on arrival and the declaration are free; sites and people charging for them are scams <sup>[8](#o8), [119](#o119), [N109](#n109)</sup>.
+- **Paid "IMUGA" or "Maldives visa" sites:** the visa on arrival and the declaration are free; sites and people charging for them are scams <sup>[8](#o8), [120](#o120), [N109](#n109)</sup>.
 - **Fake hotel bookings sold with "packages":** travellers carrying fake bookings are sent back from Velana <sup>[N105](#n105)</sup>.
 - **A "job" or "free visa" on a tourist visa:** no free visa exists, a tourist can never switch to a work visa, and working on the wrong visa ends in arrest and removal <sup>[N35](#n35), [27](#o27)</sup>.
 
 **If someone sold you a "job on a tourist visa", or you are stranded in the Maldives,** in this order:
 
-1. <a id="done-to-travellers-item-1"></a>**Bangladesh High Commission, Malé, labour welfare wing:** emergency hotline +960 7648006 (WhatsApp) <sup>[118](#o118)</sup>. (For the address and consular contacts, see [Contacts](#contacts).)
-2. <a id="done-to-travellers-item-2"></a>**Report the broker to Maldives Immigration:** call centre 1434 (8.30 am to 2 pm, Sunday to Thursday), or anonymously through Immigration Watch on IMUGA <sup>[120](#o120)</sup>.
+1. <a id="done-to-travellers-item-1"></a>**Bangladesh High Commission, Malé, labour welfare wing:** emergency hotline +960 7648006 (WhatsApp) <sup>[119](#o119)</sup>. (For the address and consular contacts, see [Contacts](#contacts).)
+2. <a id="done-to-travellers-item-2"></a>**Report the broker to Maldives Immigration:** call centre 1434 (8.30 am to 2 pm, Sunday to Thursday), or anonymously through Immigration Watch on IMUGA <sup>[121](#o121)</sup>.
 3. <a id="done-to-travellers-item-3"></a>**In Bangladesh,** complain about the broker or agency to the Probashi call centre, 16135, or BMET (see ["Work visa: company worker (construction, resort, shop)"](#work-visa-company-worker-construction-resort-shop), [Step 1: Find a real job](#step-1-find-a-real-job)) <sup>[62](#o62), [4](#o4)</sup>.
 
-Sample to the High Commission: "I, [name, passport no.], paid [broker, address, phone] Tk [amount] on [date] for a job in the Maldives. I was sent on a tourist visa on [date] and [what happened]. I am now at [place], phone [number]." <sup>[118](#o118)</sup>
+Sample to the High Commission: "I, [name, passport no.], paid [broker, address, phone] Tk [amount] on [date] for a job in the Maldives. I was sent on a tourist visa on [date] and [what happened]. I am now at [place], phone [number]." <sup>[119](#o119)</sup>
 
 <a id="tried-by-travellers"></a>
 
@@ -1565,20 +1565,20 @@ Giving false information or false documents can get the visa revoked, with or wi
 
 ## 6 Business visa
 
-A business visa is for a visitor doing approved business, not for working as an employee <sup>[10](#o10)</sup>. It allows multiple entries and a total stay of up to 90 days in any 12 months <sup>[124](#o124)</sup>. A locally registered Maldivian business or organisation must invite you and apply for you <sup>[124](#o124)</sup>.
+A business visa is for a visitor doing approved business, not for working as an employee <sup>[10](#o10)</sup>. It allows multiple entries and a total stay of up to 90 days in any 12 months <sup>[125](#o125)</sup>. A locally registered Maldivian business or organisation must invite you and apply for you <sup>[125](#o125)</sup>.
 
 <a id="step-1-the-maldivian-company-applies"></a>
 
 ### 6.1 Step 1: The Maldivian company applies
 
-You'll need (to send the company): a clear colour scan of your passport photo page, the passport valid at least 6 months, and a photo taken within the last 3 months that meets Immigration's photo standard <sup>[124](#o124)</sup>.
+You'll need (to send the company): a clear colour scan of your passport photo page, the passport valid at least 6 months, and a photo taken within the last 3 months that meets Immigration's photo standard <sup>[125](#o125)</sup>.
 
-1. <a id="step-1-the-maldivian-company-applies-item-1"></a>**The company submits the application on the Business Portal of the Ministry of Economic Development and Trade,** [business.egov.mv](http://business.egov.mv) <sup>[124](#o124)</sup>.
-2. <a id="step-1-the-maldivian-company-applies-item-2"></a>**A General Service Request (GSR) number is generated** and the status shows "Submitted" <sup>[124](#o124)</sup>.
-3. <a id="step-1-the-maldivian-company-applies-item-3"></a>**The Ministry approves, then Immigration verifies the application** <sup>[124](#o124)</sup>.
-4. <a id="step-1-the-maldivian-company-applies-item-4"></a>**The approved eVisa is downloaded from the Business Portal** <sup>[124](#o124)</sup>.
+1. <a id="step-1-the-maldivian-company-applies-item-1"></a>**The company submits the application on the Business Portal of the Ministry of Economic Development and Trade,** [business.egov.mv](http://business.egov.mv) <sup>[125](#o125)</sup>.
+2. <a id="step-1-the-maldivian-company-applies-item-2"></a>**A General Service Request (GSR) number is generated** and the status shows "Submitted" <sup>[125](#o125)</sup>.
+3. <a id="step-1-the-maldivian-company-applies-item-3"></a>**The Ministry approves, then Immigration verifies the application** <sup>[125](#o125)</sup>.
+4. <a id="step-1-the-maldivian-company-applies-item-4"></a>**The approved eVisa is downloaded from the Business Portal** <sup>[125](#o125)</sup>.
 
-Do not travel before approval <sup>[124](#o124)</sup>. Approval does not guarantee entry <sup>[124](#o124)</sup>. The Immigration Act sets the business visa fee at MVR 750 (about Tk 6,000) for each three months or part <sup>[98](#o98), [1](#o1), [2](#o2)</sup>.
+Do not travel before approval <sup>[125](#o125)</sup>. Approval does not guarantee entry <sup>[125](#o125)</sup>. The Immigration Act sets the business visa fee at MVR 750 (about Tk 6,000) for each three months or part <sup>[99](#o99), [1](#o1), [2](#o2)</sup>.
 
 > **Need to know**
 > - What does the Business Portal actually charge for a business visa in 2026, who pays it, and how many working days does approval take?
@@ -1614,20 +1614,20 @@ You cannot take a job on a business visa: it covers business or work approved by
 
 ## 7 Meeting visa
 
-The Meeting Visa is a 14-day visa on arrival for attending a meeting, conference or convention <sup>[125](#o125)</sup>. The event must be for a business registered with the Registrar of Businesses, for government use, or approved by the relevant government authority <sup>[125](#o125)</sup>. You'll need what a tourist needs: a confirmed return ticket, a prepaid hotel booking, proof of money, a machine-readable passport valid 1 month, and the Traveller Declaration within 96 hours before the flight (see [Tourist visa](#tourist-visa), [Step 2: Fill in the Traveller Declaration on IMUGA](#step-2-fill-in-the-traveller-declaration-on-imuga)) <sup>[125](#o125)</sup>. It cannot be extended, and you cannot switch to a business visa inside the Maldives <sup>[125](#o125)</sup>.
+The Meeting Visa is a 14-day visa on arrival for attending a meeting, conference or convention <sup>[126](#o126)</sup>. The event must be for a business registered with the Registrar of Businesses, for government use, or approved by the relevant government authority <sup>[126](#o126)</sup>. You'll need what a tourist needs: a confirmed return ticket, a prepaid hotel booking, proof of money, a machine-readable passport valid 1 month, and the Traveller Declaration within 96 hours before the flight (see [Tourist visa](#tourist-visa), [Step 2: Fill in the Traveller Declaration on IMUGA](#step-2-fill-in-the-traveller-declaration-on-imuga)) <sup>[126](#o126)</sup>. It cannot be extended, and you cannot switch to a business visa inside the Maldives <sup>[126](#o126)</sup>.
 
 <a id="dependent-visa"></a>
 
 ## 8 Dependent visa
 
-The Dependent Visa lets the spouse, children under 18 or parents of a foreigner working on a professional-category work visa live in the Maldives with him or her <sup>[96](#o96)</sup>. It is not open to the family of company workers on ordinary work permits (see [Bringing your family](#bringing-your-family)) <sup>[96](#o96), [97](#o97)</sup>. The visa costs MVR 750 (about Tk 6,000) <sup>[96](#o96), [1](#o1), [2](#o2)</sup>. The worker in the Maldives does every step on IMUGA; the family's part is to send the papers and travel <sup>[96](#o96)</sup>.
+The Dependent Visa lets the spouse, children under 18 or parents of a foreigner working on a professional-category work visa live in the Maldives with him or her <sup>[97](#o97)</sup>. It is not open to the family of company workers on ordinary work permits (see [Bringing your family](#bringing-your-family)) <sup>[97](#o97), [98](#o98)</sup>. The visa costs MVR 750 (about Tk 6,000) <sup>[97](#o97), [1](#o1), [2](#o2)</sup>. The worker in the Maldives does every step on IMUGA; the family's part is to send the papers and travel <sup>[97](#o97)</sup>.
 
 <a id="step-1-check-you-qualify"></a>
 
 ### 8.1 Step 1: Check you qualify
 
-1. <a id="step-1-check-you-qualify-item-1"></a>**Check your own visa category.** You can sponsor only if you hold a valid professional-category work visa; your Work Permit Card or Employment Approval is attached to the sponsorship <sup>[97](#o97)</sup>.
-2. <a id="step-1-check-you-qualify-item-2"></a>**Check who you can bring.** A spouse, children below 18, or parents <sup>[96](#o96)</sup>.
+1. <a id="step-1-check-you-qualify-item-1"></a>**Check your own visa category.** You can sponsor only if you hold a valid professional-category work visa; your Work Permit Card or Employment Approval is attached to the sponsorship <sup>[98](#o98)</sup>.
+2. <a id="step-1-check-you-qualify-item-2"></a>**Check who you can bring.** A spouse, children below 18, or parents <sup>[97](#o97)</sup>.
 
 > **Need to know**
 > - Is there a minimum salary, housing standard or employer letter for a professional-category worker to sponsor a family, and does the employer have to sign as sponsor?
@@ -1638,7 +1638,7 @@ The Dependent Visa lets the spouse, children under 18 or parents of a foreigner 
 
 ### 8.2 Step 2: Get the family's papers ready in Bangladesh
 
-1. <a id="step-2-get-the-familys-papers-ready-in-bangladesh-item-1"></a>**Collect the documents for each family member** <sup>[96](#o96)</sup>:
+1. <a id="step-2-get-the-familys-papers-ready-in-bangladesh-item-1"></a>**Collect the documents for each family member** <sup>[97](#o97)</sup>:
    - passport copy (biodata page) and a passport-size photo to the Immigration photo standard;
    - proof of relationship in English: the marriage certificate (nikahnama) for a spouse, the birth certificate for a child;
    - a medical report and expatriate health insurance (needed for the visa after arrival).
@@ -1651,41 +1651,41 @@ The Dependent Visa lets the spouse, children under 18 or parents of a foreigner 
 
 ### 8.3 Step 3: Submit the Sponsorship Declaration on IMUGA
 
-1. <a id="step-3-submit-the-sponsorship-declaration-on-imuga-item-1"></a>**Apply at least 7 working days before the family's arrival,** while they are still outside the Maldives; the option disappears once they are in the country <sup>[96](#o96), [97](#o97)</sup>. Processing normally takes 5 working days <sup>[97](#o97)</sup>.
-   You'll need: form IM20 signed by you, the family member's passport copy, your Work Permit Card or Employment Approval, and the marriage or birth certificate <sup>[97](#o97)</sup>.
-   1. Log in to IMUGA, go to **Visa** and select **Apply for a Visa** <sup>[97](#o97)</sup>.
-   2. Confirm the person is outside the Maldives, select **Sponsorship** and choose the category <sup>[97](#o97)</sup>.
-   3. State the purpose as bringing in a dependent: a sponsorship filed for another purpose (such as a visit) does not qualify the person for a Dependent Visa later <sup>[96](#o96)</sup>.
-   4. Fill in the form, upload the documents, review and submit <sup>[97](#o97)</sup>.
-   **What you sign:** on form IM20 the sponsor takes full responsibility for the person's whole stay, including accommodation, food and medical costs <sup>[126](#o126)</sup>.
-2. <a id="step-3-submit-the-sponsorship-declaration-on-imuga-item-2"></a>**Download the Sponsorship Approval Slip** from IMUGA once approved <sup>[97](#o97)</sup>.
-3. <a id="step-3-submit-the-sponsorship-declaration-on-imuga-item-3"></a>**Book the flight only after approval,** and make sure the family enters the Maldives within 30 days of the approval date <sup>[97](#o97)</sup>.
+1. <a id="step-3-submit-the-sponsorship-declaration-on-imuga-item-1"></a>**Apply at least 7 working days before the family's arrival,** while they are still outside the Maldives; the option disappears once they are in the country <sup>[97](#o97), [98](#o98)</sup>. Processing normally takes 5 working days <sup>[98](#o98)</sup>.
+   You'll need: form IM20 signed by you, the family member's passport copy, your Work Permit Card or Employment Approval, and the marriage or birth certificate <sup>[98](#o98)</sup>.
+   1. Log in to IMUGA, go to **Visa** and select **Apply for a Visa** <sup>[98](#o98)</sup>.
+   2. Confirm the person is outside the Maldives, select **Sponsorship** and choose the category <sup>[98](#o98)</sup>.
+   3. State the purpose as bringing in a dependent: a sponsorship filed for another purpose (such as a visit) does not qualify the person for a Dependent Visa later <sup>[97](#o97)</sup>.
+   4. Fill in the form, upload the documents, review and submit <sup>[98](#o98)</sup>.
+   **What you sign:** on form IM20 the sponsor takes full responsibility for the person's whole stay, including accommodation, food and medical costs <sup>[127](#o127)</sup>.
+2. <a id="step-3-submit-the-sponsorship-declaration-on-imuga-item-2"></a>**Download the Sponsorship Approval Slip** from IMUGA once approved <sup>[98](#o98)</sup>.
+3. <a id="step-3-submit-the-sponsorship-declaration-on-imuga-item-3"></a>**Book the flight only after approval,** and make sure the family enters the Maldives within 30 days of the approval date <sup>[98](#o98)</sup>.
 
 <a id="step-4-apply-for-the-dependent-visa-after-arrival"></a>
 
 ### 8.4 Step 4: Apply for the Dependent Visa after arrival
 
-1. <a id="step-4-apply-for-the-dependent-visa-after-arrival-item-1"></a>**Apply on IMUGA once the family has arrived on the approved sponsorship** <sup>[96](#o96)</sup>.
-   You'll need: application form IM20, photo, passport biodata page, a copy of your work permit or work visa, the family member's last arrival stamp (new applicants) or last visa page (renewals), proof of relationship in English, medical report and expatriate health insurance; fee MVR 750 <sup>[96](#o96)</sup>.
-   1. Go to imuga.immigration.gov.mv, select **Visa**, sign in and click **Apply for a Visa** <sup>[96](#o96)</sup>.
-   2. In the prerequisite field confirm that the person is in the Maldives <sup>[96](#o96)</sup>.
-   3. Choose visa type **Dependent Visa** and the right reason/subtype, fill in the details, attach the documents and submit <sup>[96](#o96)</sup>.
-2. <a id="step-4-apply-for-the-dependent-visa-after-arrival-item-2"></a>**Download the eVisa** from IMUGA when it is approved <sup>[96](#o96)</sup>.
+1. <a id="step-4-apply-for-the-dependent-visa-after-arrival-item-1"></a>**Apply on IMUGA once the family has arrived on the approved sponsorship** <sup>[97](#o97)</sup>.
+   You'll need: application form IM20, photo, passport biodata page, a copy of your work permit or work visa, the family member's last arrival stamp (new applicants) or last visa page (renewals), proof of relationship in English, medical report and expatriate health insurance; fee MVR 750 <sup>[97](#o97)</sup>.
+   1. Go to imuga.immigration.gov.mv, select **Visa**, sign in and click **Apply for a Visa** <sup>[97](#o97)</sup>.
+   2. In the prerequisite field confirm that the person is in the Maldives <sup>[97](#o97)</sup>.
+   3. Choose visa type **Dependent Visa** and the right reason/subtype, fill in the details, attach the documents and submit <sup>[97](#o97)</sup>.
+2. <a id="step-4-apply-for-the-dependent-visa-after-arrival-item-2"></a>**Download the eVisa** from IMUGA when it is approved <sup>[97](#o97)</sup>.
 
-**If it fails:** call the Immigration hotline 9199157 or 3330487, or email permits@immigration.gov.mv <sup>[96](#o96), [127](#o127)</sup>.
+**If it fails:** call the Immigration hotline 9199157 or 3330487, or email permits@immigration.gov.mv <sup>[97](#o97), [128](#o128)</sup>.
 
 <a id="marriage-visa-spouse-of-a-maldivian"></a>
 
 ## 9 Marriage visa (spouse of a Maldivian)
 
-The Marriage Visa is a resident visa for a foreigner legally married to a Maldivian citizen <sup>[128](#o128)</sup>. The marriage must first be lawful under the Family Act (Act No. 4/2000) and registered with the Family Court <sup>[128](#o128), [129 (2004)](#o129)</sup>. The first visa is for one year, then renewals of up to five years at a time <sup>[128](#o128)</sup>. Marriage gives residence, not citizenship: under the Constitution a foreigner becomes a citizen only in accordance with the law, and a non-Muslim never can <sup>[128](#o128), [130](#o130)</sup>.
+The Marriage Visa is a resident visa for a foreigner legally married to a Maldivian citizen <sup>[129](#o129)</sup>. The marriage must first be lawful under the Family Act (Act No. 4/2000) and registered with the Family Court <sup>[129](#o129), [130 (2004)](#o130)</sup>. The first visa is for one year, then renewals of up to five years at a time <sup>[129](#o129)</sup>. Marriage gives residence, not citizenship: under the Constitution a foreigner becomes a citizen only in accordance with the law, and a non-Muslim never can <sup>[129](#o129), [131](#o131)</sup>.
 
 <a id="step-1-check-the-marriage-is-allowed"></a>
 
 ### 9.1 Step 1: Check the marriage is allowed
 
-1. <a id="step-1-check-the-marriage-is-allowed-item-1"></a>**Religion.** A Maldivian woman may not marry a non-Muslim man <sup>[129 (2004)](#o129)</sup>.
-2. <a id="step-1-check-the-marriage-is-allowed-item-2"></a>**Money (foreign men only).** A foreign man marrying a Maldivian woman must be able, as the court judges, to maintain a family, and signs a declaration accepting the Family Act's obligations before the marriage <sup>[129 (2004)](#o129)</sup>. The Family Court's 2012 regulation set this at MVR 15,000 a month, shown by a salary letter (government job) or six months of bank statements (private job); the rule does not apply to foreign women marrying Maldivian men <sup>[N110 (2012)](#n110)</sup>.
+1. <a id="step-1-check-the-marriage-is-allowed-item-1"></a>**Religion.** A Maldivian woman may not marry a non-Muslim man <sup>[130 (2004)](#o130)</sup>.
+2. <a id="step-1-check-the-marriage-is-allowed-item-2"></a>**Money (foreign men only).** A foreign man marrying a Maldivian woman must be able, as the court judges, to maintain a family, and signs a declaration accepting the Family Act's obligations before the marriage <sup>[130 (2004)](#o130)</sup>. The Family Court's 2012 regulation set this at MVR 15,000 a month, shown by a salary letter (government job) or six months of bank statements (private job); the rule does not apply to foreign women marrying Maldivian men <sup>[N110 (2012)](#n110)</sup>.
 3. <a id="step-1-check-the-marriage-is-allowed-item-3"></a>**Legal status.** Since September 2024 the Family Court wants a copy of the foreigner's valid visa and valid passport with the marriage application, so an undocumented worker cannot marry until his status is regular <sup>[N74 (2024)](#n74)</sup>.
 
 **Scams:** Marriage is not a way out of deportation for an undocumented worker <sup>[N74 (2024)](#n74)</sup>. Marriage applications between Maldivians and foreigners rose in 2024 as Immigration started tracing and deporting undocumented workers, and the Family Court responded by checking that the foreigner is legally resident <sup>[N74 (2024)](#n74)</sup>. When the income rule was announced in 2012, the Family Court's registrar cited a Bangladeshi husband who fled the country with his Maldivian wife's jewellery <sup>[N110 (2012)](#n110)</sup>.
@@ -1698,7 +1698,7 @@ The Marriage Visa is a resident visa for a foreigner legally married to a Maldiv
 
 ### 9.2 Step 2: Apply to the Family Court to marry
 
-1. <a id="step-2-apply-to-the-family-court-to-marry-item-1"></a>**File the marriage application with the Registrar of Marriages at the Family Court, together with your Maldivian partner, at least 7 days before the wedding date** <sup>[129 (2004)](#o129)</sup>.
+1. <a id="step-2-apply-to-the-family-court-to-marry-item-1"></a>**File the marriage application with the Registrar of Marriages at the Family Court, together with your Maldivian partner, at least 7 days before the wedding date** <sup>[130 (2004)](#o130)</sup>.
    You'll need: a copy of your valid passport and valid visa, and proof of income if you are a man <sup>[N74 (2024)](#n74), [N110 (2012)](#n110)</sup>.
 
 > **Need to know**
@@ -1708,7 +1708,7 @@ The Marriage Visa is a resident visa for a foreigner legally married to a Maldiv
 
 #### 9.2.1 Marrying abroad (for example in Bangladesh)
 
-Marrying abroad is allowed, but the couple must follow the Family Court's procedure and get prior approval <sup>[N111](#n111)</sup>. The Maldives has a High Commission in Dhaka <sup>[9 (2011)](#o9)</sup>. Where the country has a Maldivian embassy, as Bangladesh does, the embassy must stamp a document confirming the marriage was performed by someone authorised to conduct Muslim marriages <sup>[N110 (2012)](#n110)</sup>. Under the Family Act, the Maldivian spouse must apply to that mission to register the marriage within two months of the wedding <sup>[129 (2004)](#o129)</sup>.
+Marrying abroad is allowed, but the couple must follow the Family Court's procedure and get prior approval <sup>[N111](#n111)</sup>. The Maldives has a High Commission in Dhaka <sup>[9 (2011)](#o9)</sup>. Where the country has a Maldivian embassy, as Bangladesh does, the embassy must stamp a document confirming the marriage was performed by someone authorised to conduct Muslim marriages <sup>[N110 (2012)](#n110)</sup>. Under the Family Act, the Maldivian spouse must apply to that mission to register the marriage within two months of the wedding <sup>[130 (2004)](#o130)</sup>.
 
 > **Need to know**
 > - How does the couple get the Family Court's prior approval before marrying in Bangladesh: from the Maldives, or through the High Commission in Dhaka, and with what papers?
@@ -1718,20 +1718,20 @@ Marrying abroad is allowed, but the couple must follow the Family Court's proced
 
 ### 9.3 Step 3: Get the Sponsorship Declaration, or change visa inside the Maldives
 
-1. <a id="step-3-get-the-sponsorship-declaration-or-change-visa-inside-the-maldives-item-1"></a>**If you are outside the Maldives,** your Maldivian spouse files a Sponsorship Declaration on IMUGA and Immigration approves it before you travel <sup>[128](#o128)</sup>. Your spouse follows the IMUGA steps in Dependent visa, [Step 3: Submit the Sponsorship Declaration on IMUGA](#step-3-submit-the-sponsorship-declaration-on-imuga), choosing Marriage Visa as the purpose; approval normally takes 5 working days, and you must enter within 30 days of approval <sup>[97](#o97)</sup>.
-2. <a id="step-3-get-the-sponsorship-declaration-or-change-visa-inside-the-maldives-item-2"></a>**If you are already in the Maldives on another valid visa** (for example your work visa), apply to change visa category after the marriage is registered <sup>[128](#o128)</sup>.
+1. <a id="step-3-get-the-sponsorship-declaration-or-change-visa-inside-the-maldives-item-1"></a>**If you are outside the Maldives,** your Maldivian spouse files a Sponsorship Declaration on IMUGA and Immigration approves it before you travel <sup>[129](#o129)</sup>. Your spouse follows the IMUGA steps in Dependent visa, [Step 3: Submit the Sponsorship Declaration on IMUGA](#step-3-submit-the-sponsorship-declaration-on-imuga), choosing Marriage Visa as the purpose; approval normally takes 5 working days, and you must enter within 30 days of approval <sup>[98](#o98)</sup>.
+2. <a id="step-3-get-the-sponsorship-declaration-or-change-visa-inside-the-maldives-item-2"></a>**If you are already in the Maldives on another valid visa** (for example your work visa), apply to change visa category after the marriage is registered <sup>[129](#o129)</sup>.
 
 <a id="step-4-apply-for-the-marriage-visa-on-imuga"></a>
 
 ### 9.4 Step 4: Apply for the Marriage Visa on IMUGA
 
-1. <a id="step-4-apply-for-the-marriage-visa-on-imuga-item-1"></a>**Apply on IMUGA** <sup>[128](#o128)</sup>.
-   You'll need: form IM20, your passport copy, latest arrival stamp (first-time) or latest visa page (if living in the Maldives), the marriage certificate, a copy of your spouse's National Identity Card, a passport photo, and, the first time only, a valid medical report and health insurance <sup>[128](#o128)</sup>.
-   1. Log in, go to **Visa** and select **Apply for a Visa** <sup>[128](#o128)</sup>.
-   2. Say whether you are in the Maldives, then select **Resident Visa** and choose **Marriage Visa** <sup>[128](#o128)</sup>.
-   3. Fill in the form, upload the documents, review and submit <sup>[128](#o128)</sup>.
-2. <a id="step-4-apply-for-the-marriage-visa-on-imuga-item-2"></a>**Download the eVisa** after approval <sup>[128](#o128)</sup>.
-3. <a id="step-4-apply-for-the-marriage-visa-on-imuga-item-3"></a>**Renew in time.** Apply within the two months before expiry; keeping the visa valid is your responsibility <sup>[128](#o128)</sup>.
+1. <a id="step-4-apply-for-the-marriage-visa-on-imuga-item-1"></a>**Apply on IMUGA** <sup>[129](#o129)</sup>.
+   You'll need: form IM20, your passport copy, latest arrival stamp (first-time) or latest visa page (if living in the Maldives), the marriage certificate, a copy of your spouse's National Identity Card, a passport photo, and, the first time only, a valid medical report and health insurance <sup>[129](#o129)</sup>.
+   1. Log in, go to **Visa** and select **Apply for a Visa** <sup>[129](#o129)</sup>.
+   2. Say whether you are in the Maldives, then select **Resident Visa** and choose **Marriage Visa** <sup>[129](#o129)</sup>.
+   3. Fill in the form, upload the documents, review and submit <sup>[129](#o129)</sup>.
+2. <a id="step-4-apply-for-the-marriage-visa-on-imuga-item-2"></a>**Download the eVisa** after approval <sup>[129](#o129)</sup>.
+3. <a id="step-4-apply-for-the-marriage-visa-on-imuga-item-3"></a>**Renew in time.** Apply within the two months before expiry; keeping the visa valid is your responsibility <sup>[129](#o129)</sup>.
 
 > **Need to know**
 > - What is the Marriage Visa fee, and can a Marriage Visa holder work without a separate work permit?
@@ -1740,7 +1740,7 @@ Marrying abroad is allowed, but the couple must follow the Family Court's proced
 
 #### 9.4.1 If the marriage ends
 
-After divorce you may keep residence only if you have a Maldivian child; after your spouse's death, only if you still meet the rules <sup>[131](#o131)</sup>. Your children from an earlier marriage, under 18 and not Maldivian, can get a special visa to stay <sup>[98](#o98)</sup>. The divorce itself happens under the Family Act, whichever spouse ends the marriage, and a Maldivian husband who divorces a foreign wife must pay her travel home <sup>[129 (2004)](#o129)</sup>.
+After divorce you may keep residence only if you have a Maldivian child; after your spouse's death, only if you still meet the rules <sup>[132](#o132)</sup>. Your children from an earlier marriage, under 18 and not Maldivian, can get a special visa to stay <sup>[99](#o99)</sup>. The divorce itself happens under the Family Act, whichever spouse ends the marriage, and a Maldivian husband who divorces a foreign wife must pay her travel home <sup>[130 (2004)](#o130)</sup>.
 
 Marrying to avoid deportation is covered under Scams in [Step 1: Check the marriage is allowed](#step-1-check-the-marriage-is-allowed).
 
@@ -1748,19 +1748,19 @@ Marrying to avoid deportation is covered under Scams in [Step 1: Check the marri
 
 ## 10 Resident visa
 
-A Resident Visa is long-term residence; the groups Immigration lists are a foreigner married to a Maldivian, a foreigner divorced from a Maldivian who has a Maldivian child, a widow or widower of a Maldivian who still meets the rules, and a large investor <sup>[131](#o131)</sup>. Spouses use the Marriage visa route (see ["Marriage visa (spouse of a Maldivian)"](#marriage-visa-spouse-of-a-maldivian)) <sup>[128](#o128)</sup>. The investor route, the Corporate Resident Visa, needs one of the following and is applied for on ONEGov, the government's online services portal <sup>[131](#o131)</sup>:
+A Resident Visa is long-term residence; the groups Immigration lists are a foreigner married to a Maldivian, a foreigner divorced from a Maldivian who has a Maldivian child, a widow or widower of a Maldivian who still meets the rules, and a large investor <sup>[132](#o132)</sup>. Spouses use the Marriage visa route (see ["Marriage visa (spouse of a Maldivian)"](#marriage-visa-spouse-of-a-maldivian)) <sup>[129](#o129)</sup>. The investor route, the Corporate Resident Visa, needs one of the following and is applied for on ONEGov, the government's online services portal <sup>[132](#o132)</sup>:
 
 - at least USD 1,000,000 invested in the Maldives in the past three financial years;
 - a USD 250,000 fixed deposit in a Maldives-licensed bank for five years;
 - at least USD 250,000 invested in a government-approved project.
 
-Years of work in the Maldives are not among the grounds for a Resident Visa <sup>[131](#o131)</sup>.
+Years of work in the Maldives are not among the grounds for a Resident Visa <sup>[132](#o132)</sup>.
 
 <a id="student-visa"></a>
 
 ## 11 Student visa
 
-International students apply directly to the Maldives National University (MNU), where teaching is in English <sup>[132](#o132)</sup>.
+International students apply directly to the Maldives National University (MNU), where teaching is in English <sup>[133](#o133)</sup>.
 
 > **Need to know**
 > - Which other institutions (Villa College, Islamic University of Maldives, private colleges) take Bangladeshi students, and at what fees?
@@ -1770,36 +1770,36 @@ International students apply directly to the Maldives National University (MNU),
 
 ### 11.1 Step 1: Get admission
 
-1. <a id="step-1-get-admission-item-1"></a>**Apply online to MNU** <sup>[132](#o132)</sup>.
+1. <a id="step-1-get-admission-item-1"></a>**Apply online to MNU** <sup>[133](#o133)</sup>.
 
-   You'll need: an English transcript, the passport front page signed and stamped by an authorising body, proof of English, attested copies of certificates, and a passport-size photo with a blue background <sup>[132](#o132)</sup>.
+   You'll need: an English transcript, the passport front page signed and stamped by an authorising body, proof of English, attested copies of certificates, and a passport-size photo with a blue background <sup>[133](#o133)</sup>.
 
-2. <a id="step-1-get-admission-item-2"></a>**Check your status online about three weeks later** <sup>[132](#o132)</sup>. If admitted, MNU's Registrar issues an offer letter <sup>[132](#o132)</sup>.
+2. <a id="step-1-get-admission-item-2"></a>**Check your status online about three weeks later** <sup>[133](#o133)</sup>. If admitted, MNU's Registrar issues an offer letter <sup>[133](#o133)</sup>.
 
 <a id="step-2-sponsor-declaration-before-travel"></a>
 
 ### 11.2 Step 2: Sponsor Declaration before travel
 
-1. <a id="step-2-sponsor-declaration-before-travel-item-1"></a>**Register on IMUGA** ([imuga.immigration.gov.mv/register](https://imuga.immigration.gov.mv/register)), then under Visa choose New Application, "Sponsor Declaration (IM21)" <sup>[132](#o132)</sup>.
-2. <a id="step-2-sponsor-declaration-before-travel-item-2"></a>**Fill in the form;** if over 18, fill the sponsor part yourself: your name as signee, "Student" as designation, date and signature, and upload it as a non-editable file <sup>[132](#o132)</sup>.
+1. <a id="step-2-sponsor-declaration-before-travel-item-1"></a>**Register on IMUGA** ([imuga.immigration.gov.mv/register](https://imuga.immigration.gov.mv/register)), then under Visa choose New Application, "Sponsor Declaration (IM21)" <sup>[133](#o133)</sup>.
+2. <a id="step-2-sponsor-declaration-before-travel-item-2"></a>**Fill in the form;** if over 18, fill the sponsor part yourself: your name as signee, "Student" as designation, date and signature, and upload it as a non-editable file <sup>[133](#o133)</sup>.
 
-   Attach: a white-background photo (45 x 35 mm, at least 200 dpi), form IM21, passport photo page, birth certificate, marriage certificate if married, and MNU's offer letter <sup>[132](#o132)</sup>.
+   Attach: a white-background photo (45 x 35 mm, at least 200 dpi), form IM21, passport photo page, birth certificate, marriage certificate if married, and MNU's offer letter <sup>[133](#o133)</sup>.
 
-3. <a id="step-2-sponsor-declaration-before-travel-item-3"></a>**Wait for approval on the portal; do not travel before it** <sup>[132](#o132)</sup>.
+3. <a id="step-2-sponsor-declaration-before-travel-item-3"></a>**Wait for approval on the portal; do not travel before it** <sup>[133](#o133)</sup>.
 
 <a id="step-3-student-visa-after-arrival"></a>
 
 ### 11.3 Step 3: Student visa after arrival
 
-1. <a id="step-3-student-visa-after-arrival-item-1"></a>**Within 30 days of arrival, apply on IMUGA** under New Application, Student Visa (form IM23) <sup>[132](#o132)</sup>.
+1. <a id="step-3-student-visa-after-arrival-item-1"></a>**Within 30 days of arrival, apply on IMUGA** under New Application, Student Visa (form IM23) <sup>[133](#o133)</sup>.
 
-   You'll need: the white-background photo, form IM23, health insurance from Allied Insurance (MVR 800 a year, form from studentsupport@mnu.edu.mv), a medical report from any hospital in Malé, the passport photo page, MNU's letter and the page with your last arrival stamp <sup>[132](#o132)</sup>.
+   You'll need: the white-background photo, form IM23, health insurance from Allied Insurance (MVR 800 a year, form from studentsupport@mnu.edu.mv), a medical report from any hospital in Malé, the passport photo page, MNU's letter and the page with your last arrival stamp <sup>[133](#o133)</sup>.
 
 2. The Immigration Act sets the student visa fee at MVR 300 for each three months or part <sup>[10](#o10)</sup>.
 
-Insurance must cover the whole visa period <sup>[132](#o132)</sup>. Campus housing applications open in January/February and June/July, and need your visa papers <sup>[132](#o132)</sup>. MNU estimates food at about USD 120 a week and a phone at about USD 25 a month <sup>[132](#o132)</sup>.
+Insurance must cover the whole visa period <sup>[133](#o133)</sup>. Campus housing applications open in January/February and June/July, and need your visa papers <sup>[133](#o133)</sup>. MNU estimates food at about USD 120 a week and a phone at about USD 25 a month <sup>[133](#o133)</sup>.
 
-**Contacts:** MNU Student Administrative Services, Rahdhebai Higun, Malé, +960 3345155, studentservices@mnu.edu.mv; MNU call centre 1445 <sup>[132](#o132)</sup>.
+**Contacts:** MNU Student Administrative Services, Rahdhebai Higun, Malé, +960 3345155, studentservices@mnu.edu.mv; MNU call centre 1445 <sup>[133](#o133)</sup>.
 
 > **Need to know**
 > - May a student visa holder work part-time?
@@ -1812,7 +1812,7 @@ Insurance must cover the whole visa period <sup>[132](#o132)</sup>. Campus housi
 
 **Transit:** a transit traveller is one flying on to another country through Malé without passing immigration <sup>[8](#o8)</sup>. Anyone who passes immigration, even for one night, enters on a tourist visa and needs everything in Tourist visa, [Step 1: Prepare](#step-1-prepare) <sup>[8](#o8)</sup>.
 
-**Medical treatment:** there is no separate medical visa; a patient comes on a tourist visa <sup>[10](#o10), [8](#o8)</sup>. Advanced care is only in Malé (ADK Hospital, Tree Top Hospital and the government's IGMH), public hospitals ask for payment or proof of insurance up front, and unpaid bills can bar future travel <sup>[N109](#n109)</sup>. If treatment is still going on when the visa ends, a special visa can be granted to continue it, on form IM22 signed by a sponsor who takes full responsibility; it costs MVR 750 for each three months or part <sup>[10](#o10), [133](#o133)</sup>. Immigration's permits section: permits@immigration.gov.mv, hotline 9199157, phone 3330487 <sup>[133](#o133)</sup>.
+**Medical treatment:** there is no separate medical visa; a patient comes on a tourist visa <sup>[10](#o10), [8](#o8)</sup>. Advanced care is only in Malé (ADK Hospital, Tree Top Hospital and the government's IGMH), public hospitals ask for payment or proof of insurance up front, and unpaid bills can bar future travel <sup>[N109](#n109)</sup>. If treatment is still going on when the visa ends, a special visa can be granted to continue it, on form IM22 signed by a sponsor who takes full responsibility; it costs MVR 750 for each three months or part <sup>[10](#o10), [134](#o134)</sup>. Immigration's permits section: permits@immigration.gov.mv, hotline 9199157, phone 3330487 <sup>[134](#o134)</sup>.
 
 > **Need to know**
 > - Does Immigration accept a hospital as sponsor on form IM22 for a patient on a tourist visa?
@@ -1822,7 +1822,7 @@ Insurance must cover the whole visa period <sup>[132](#o132)</sup>. Campus housi
 
 ## 13 Special visa
 
-A special visa lets a foreigner stay for humanitarian work, to continue medical treatment that was under way when the visa expired, to finish a court case to claim a right (such as unpaid wages), or where a government authority finds it imperative <sup>[98](#o98), [10](#o10)</sup>. It is applied for on form IM22, signed by a sponsor that takes full responsibility for the person; to continue medical treatment or finish a court case it costs MVR 750 (about Tk 6,000) for each three months or part <sup>[133](#o133), [10](#o10), [1](#o1), [2](#o2)</sup>. Trafficking victims could get one to stay and work while their case is investigated and prosecuted <sup>[N22](#n22)</sup>. Since 15 September 2026 nobody who entered on a special visa can get a work permit without leaving the Maldives <sup>[5](#o5)</sup>. Immigration's permits section: permits@immigration.gov.mv, hotline 9199157, phone 3330487 <sup>[133](#o133)</sup>.
+A special visa lets a foreigner stay for humanitarian work, to continue medical treatment that was under way when the visa expired, to finish a court case to claim a right (such as unpaid wages), or where a government authority finds it imperative <sup>[99](#o99), [10](#o10)</sup>. It is applied for on form IM22, signed by a sponsor that takes full responsibility for the person; to continue medical treatment or finish a court case it costs MVR 750 (about Tk 6,000) for each three months or part <sup>[134](#o134), [10](#o10), [1](#o1), [2](#o2)</sup>. Trafficking victims could get one to stay and work while their case is investigated and prosecuted <sup>[N22](#n22)</sup>. Since 15 September 2026 nobody who entered on a special visa can get a work permit without leaving the Maldives <sup>[5](#o5)</sup>. Immigration's permits section: permits@immigration.gov.mv, hotline 9199157, phone 3330487 <sup>[134](#o134)</sup>.
 
 > **Need to know**
 > - Who signs form IM22 as sponsor for a worker with a wage case at the Employment Tribunal, and has any Bangladeshi worker been given this visa?
@@ -1833,7 +1833,7 @@ A special visa lets a foreigner stay for humanitarian work, to continue medical 
 
 - **A work visa on arrival, or a switch from a tourist visa to a work visa:** since a 2011 Cabinet decision a Bangladeshi worker must hold the work visa before arriving, and a new worker is let in only on an Entry Pass (work permit) issued by the Ministry of Homeland Security, Labour and Technology <sup>[9 (2011)](#o9), [6](#o6)</sup>; the Bangladesh High Commission in Malé says a person who comes as a tourist can never get a work visa (see [Changing visa type](#changing-visa-type)) <sup>[27](#o27)</sup>.
 - **"Free visa":** no such visa category exists in the Maldives <sup>[N35](#n35)</sup>.
-- **A visit sponsored by a relative who is a company worker:** only a Maldivian citizen or a foreigner on a professional-category work visa can sponsor a visitor (see ["Visiting a relative (sponsored visit)"](#visiting-a-relative-sponsored-visit)) <sup>[97](#o97)</sup>.
+- **A visit sponsored by a relative who is a company worker:** only a Maldivian citizen or a foreigner on a professional-category work visa can sponsor a visitor (see ["Visiting a relative (sponsored visit)"](#visiting-a-relative-sponsored-visit)) <sup>[98](#o98)</sup>.
 - **A multiple-entry tourist visa:** the Immigration Act allows multiple-entry permits for every visa type except the tourist and special visas <sup>[10](#o10)</sup>.
 - **Diplomatic visa:** it is only for people the Maldives government considers entitled to diplomatic immunity <sup>[10](#o10)</sup>.
 
@@ -1842,11 +1842,11 @@ A special visa lets a foreigner stay for humanitarian work, to continue medical 
 ## 15 Changing visa type
 
 - **Tourist to work:** you cannot change a tourist visa to a work visa; a Bangladeshi worker must have the work visa before arrival and enter on a work-permit Entry Pass (see ["Work visa: company worker (construction, resort, shop)"](#work-visa-company-worker-construction-resort-shop), [Step 3: The employer gets your work permit and entry pass](#step-3-the-employer-gets-your-work-permit-and-entry-pass)) <sup>[9 (2011)](#o9), [6](#o6), [27](#o27)</sup>.
-- **Meeting to business:** a meeting visa cannot be changed to a business visa inside the Maldives <sup>[125](#o125)</sup>.
-- **To a sponsored visit or dependent visa:** the Sponsorship Declaration can be filed only while the person is outside the Maldives <sup>[97](#o97)</sup>.
+- **Meeting to business:** a meeting visa cannot be changed to a business visa inside the Maldives <sup>[126](#o126)</sup>.
+- **To a sponsored visit or dependent visa:** the Sponsorship Declaration can be filed only while the person is outside the Maldives <sup>[98](#o98)</sup>.
 - **Business or special visa to work:** neither can be changed to a work visa without leaving the Maldives; a worker needs a Work Permit Entry Pass issued before travel <sup>[5](#o5)</sup>.
-- **Another valid visa to marriage visa:** you can change to a marriage visa inside the Maldives once the marriage is legally registered (see ["Marriage visa (spouse of a Maldivian)"](#marriage-visa-spouse-of-a-maldivian), [Step 3: Get the Sponsorship Declaration, or change visa inside the Maldives](#step-3-get-the-sponsorship-declaration-or-change-visa-inside-the-maldives)) <sup>[128](#o128)</sup>.
-- **Sponsor Declaration to student visa:** a student enters on the approved Sponsor Declaration and applies for the student visa within 30 days (see [Student visa](#student-visa), [Step 3: Student visa after arrival](#step-3-student-visa-after-arrival)) <sup>[132](#o132)</sup>.
+- **Another valid visa to marriage visa:** you can change to a marriage visa inside the Maldives once the marriage is legally registered (see ["Marriage visa (spouse of a Maldivian)"](#marriage-visa-spouse-of-a-maldivian), [Step 3: Get the Sponsorship Declaration, or change visa inside the Maldives](#step-3-get-the-sponsorship-declaration-or-change-visa-inside-the-maldives)) <sup>[129](#o129)</sup>.
+- **Sponsor Declaration to student visa:** a student enters on the approved Sponsor Declaration and applies for the student visa within 30 days (see [Student visa](#student-visa), [Step 3: Student visa after arrival](#step-3-student-visa-after-arrival)) <sup>[133](#o133)</sup>.
 - **Extending the same visa:** Immigration may extend a visa at its discretion (see [Extending your stay](#extending-your-stay)) <sup>[10](#o10)</sup>.
 
 > **Need to know**
@@ -1856,11 +1856,11 @@ A special visa lets a foreigner stay for humanitarian work, to continue medical 
 
 ### 15.1 If a visa is refused or revoked
 
-The Immigration Act gives no right to appeal or to ask for a review, whether a visa is refused or revoked <sup>[98](#o98)</sup>.
+The Immigration Act gives no right to appeal or to ask for a review, whether a visa is refused or revoked <sup>[99](#o99)</sup>.
 
-**Refused:** the Controller of Immigration and Emigration (the head of Maldives Immigration) has discretion to refuse entry to the categories the Act lists and to similar foreigners <sup>[98](#o98)</sup>. Refusal at the airport is covered under the tourist visa (see ["Tourist visa"](#tourist-visa), [Step 3: At the airports](#step-3-at-the-airports)).
+**Refused:** the Controller of Immigration and Emigration (the head of Maldives Immigration) has discretion to refuse entry to the categories the Act lists and to similar foreigners <sup>[99](#o99)</sup>. Refusal at the airport is covered under the tourist visa (see ["Tourist visa"](#tourist-visa), [Step 3: At the airports](#step-3-at-the-airports)).
 
-**Revoked:** revoked without notice, you must leave within one day; revoked with notice, you may not stay from the date of revocation <sup>[98](#o98)</sup>. Immigration can revoke any visa, with or without notice, for false information or documents, if the reason for the visa no longer exists, or for breaking any Maldivian law <sup>[98](#o98)</sup>.
+**Revoked:** revoked without notice, you must leave within one day; revoked with notice, you may not stay from the date of revocation <sup>[99](#o99)</sup>. Immigration can revoke any visa, with or without notice, for false information or documents, if the reason for the visa no longer exists, or for breaking any Maldivian law <sup>[99](#o99)</sup>.
 
 > **Need to know**
 > - Does Immigration accept a written request to reconsider a refused or revoked visa in practice, and at which counter or email?
@@ -1869,12 +1869,12 @@ The Immigration Act gives no right to appeal or to ask for a review, whether a v
 
 ## 16 Asylum
 
-The Maldives offers no asylum: it has not signed the 1951 Refugee Convention or its 1967 Protocol, and it has no asylum system or refugee protection body <sup>[N112 (2021)](#n112)</sup>. A foreigner whose visa has expired must leave the country <sup>[98](#o98)</sup>. The Immigration Controller can hold people in immigration detention, potentially indefinitely, without a judge reviewing it, without a lawyer and without an interpreter <sup>[N112 (2021)](#n112)</sup>. Claiming asylum is not a way to stay or to avoid deportation <sup>[N112 (2021)](#n112), [98](#o98)</sup>.
+The Maldives offers no asylum: it has not signed the 1951 Refugee Convention or its 1967 Protocol, and it has no asylum system or refugee protection body <sup>[N112 (2021)](#n112)</sup>. A foreigner whose visa has expired must leave the country <sup>[99](#o99)</sup>. The Immigration Controller can hold people in immigration detention, potentially indefinitely, without a judge reviewing it, without a lawyer and without an interpreter <sup>[N112 (2021)](#n112)</sup>. Claiming asylum is not a way to stay or to avoid deportation <sup>[N112 (2021)](#n112), [99](#o99)</sup>.
 
 What does exist is narrower:
 
 - **Trafficking victims** could get a special visa to stay and work while their case is investigated and prosecuted, or where there was evidence of forced labour by a previous employer <sup>[N22](#n22)</sup>. To report forced labour or unpaid wages, follow the complaint steps (see [If you aren't paid](#if-you-arent-paid)) <sup>[N22](#n22)</sup>.
-- **A worker with a case in court** to claim a right (for example unpaid wages) can be given a special visa to stay until the case ends <sup>[98](#o98)</sup>.
+- **A worker with a case in court** to claim a right (for example unpaid wages) can be given a special visa to stay until the case ends <sup>[99](#o99)</sup>.
 
 > **Need to know**
 > - How does a worker apply for the trafficking-victim special visa (form IM22? through the police or the Labour Relations Authority?), and have any Bangladeshis received one?
@@ -1883,11 +1883,11 @@ What does exist is narrower:
 
 ## 17 Having a child in the Maldives
 
-A child born in the Maldives to two Bangladeshi parents does not become Maldivian: citizenship comes only from a Maldivian parent <sup>[130](#o130)</sup>. The child must be registered both in the Maldives and with Bangladesh <sup>[N113 (2022)](#n113), [134](#o134)</sup>.
+A child born in the Maldives to two Bangladeshi parents does not become Maldivian: citizenship comes only from a Maldivian parent <sup>[131](#o131)</sup>. The child must be registered both in the Maldives and with Bangladesh <sup>[N113 (2022)](#n113), [135](#o135)</sup>.
 
-1. <a id="having-a-child-in-the-maldives-item-1"></a>**Register the birth with the island or city council within 7 days** <sup>[N113 (2022)](#n113)</sup>. The health worker or attendant who delivered the baby fills in the birth form, and the council must register the birth within a week of the application <sup>[N114 (2022)](#n114)</sup>. The duty is on the parents, and missing the 7 days brings a MVR 10,000 fine <sup>[N114 (2022)](#n114), [N113 (2022)](#n113)</sup>. The law is the Birth and Death Registration Act (Law No. 23/2022) <sup>[135 (2022)](#o135)</sup>.
-2. <a id="having-a-child-in-the-maldives-item-2"></a>**Register the child as a Bangladeshi at the High Commission in Malé.** Bangladesh's Births and Deaths Registration Act 2004 requires a Bangladeshi born abroad to be registered with a Bangladesh mission <sup>[134](#o134)</sup>. For comparison, the Bangladesh High Commission in Kuala Lumpur, Malaysia, asks the child and both parents to come in person with the local birth certificate attested by the foreign ministry of the country of birth, both parents' passport copies, the attested marriage certificate, the online application form and two photos <sup>[134](#o134)</sup>. Then apply for the child's passport at the High Commission ([High Commission services, item 1: Renew or replace your passport](#high-commission-services-item-1)) <sup>[134](#o134), [136 (2024)](#o136)</sup>.
-3. <a id="having-a-child-in-the-maldives-item-3"></a>**Get the child a visa.** A child under 18 can get a Dependent Visa only if a parent holds a professional-category work visa (see [Dependent visa](#dependent-visa)) <sup>[96](#o96)</sup>.
+1. <a id="having-a-child-in-the-maldives-item-1"></a>**Register the birth with the island or city council within 7 days** <sup>[N113 (2022)](#n113)</sup>. The health worker or attendant who delivered the baby fills in the birth form, and the council must register the birth within a week of the application <sup>[N114 (2022)](#n114)</sup>. The duty is on the parents, and missing the 7 days brings a MVR 10,000 fine <sup>[N114 (2022)](#n114), [N113 (2022)](#n113)</sup>. The law is the Birth and Death Registration Act (Law No. 23/2022) <sup>[136 (2022)](#o136)</sup>.
+2. <a id="having-a-child-in-the-maldives-item-2"></a>**Register the child as a Bangladeshi at the High Commission in Malé.** Bangladesh's Births and Deaths Registration Act 2004 requires a Bangladeshi born abroad to be registered with a Bangladesh mission <sup>[135](#o135)</sup>. For comparison, the Bangladesh High Commission in Kuala Lumpur, Malaysia, asks the child and both parents to come in person with the local birth certificate attested by the foreign ministry of the country of birth, both parents' passport copies, the attested marriage certificate, the online application form and two photos <sup>[135](#o135)</sup>. Then apply for the child's passport at the High Commission ([High Commission services, item 1: Renew or replace your passport](#high-commission-services-item-1)) <sup>[135](#o135), [137 (2024)](#o137)</sup>.
+3. <a id="having-a-child-in-the-maldives-item-3"></a>**Get the child a visa.** A child under 18 can get a Dependent Visa only if a parent holds a professional-category work visa (see [Dependent visa](#dependent-visa)) <sup>[97](#o97)</sup>.
 
 > **Need to know**
 > - What does the Bangladesh High Commission in Malé ask for to register a baby born in the Maldives, and must the Maldivian birth certificate first be attested by the Maldives Ministry of Foreign Affairs?
@@ -1925,10 +1925,10 @@ You'll need:
    - **Commercial Bank of Maldives** sends to bKash instantly through its "Bangla eRemit" link with Commercial Bank of Ceylon in Bangladesh <sup>[N121 (2022)](#n121)</sup>.
    - Workers on outer islands have to travel to an exchange house in a town to send money formally <sup>[N120 (2023)](#n120)</sup>.
 2. <a id="how-to-send-money-to-bkash-item-2"></a>**Send.** At the counter, give the bKash number and the registered name and hand over the money; the limit is Tk 2.5 lakh per transfer, as many times as you like <sup>[N67](#n67)</sup>.
-3. <a id="how-to-send-money-to-bkash-item-3"></a>**The family collects.** Money sent legally gets the government's 2.5% cash incentive, kept in the FY2026-27 budget, and sometimes a 2.5% bank incentive too; it can be cashed out at Tk 7 per thousand at BRAC Bank, City Bank and Q-Cash ATMs <sup>[137](#o137), [N67](#n67)</sup>. Money sent by hundi gets no incentive <sup>[N117](#n117)</sup>.
+3. <a id="how-to-send-money-to-bkash-item-3"></a>**The family collects.** Money sent legally gets the government's 2.5% cash incentive, kept in the FY2026-27 budget, and sometimes a 2.5% bank incentive too; it can be cashed out at Tk 7 per thousand at BRAC Bank, City Bank and Q-Cash ATMs <sup>[138](#o138), [N67](#n67)</sup>. Money sent by hundi gets no incentive <sup>[N117](#n117)</sup>.
 
 > **Need to know**
-> - Is any tax taken in 2026 when a foreign worker sends money abroad? (A 3% remittance tax was repealed from 1 January 2020, but an August 2026 report says a 3% tax applies to transfers, and MIRA's website still shows the 2016 Remittance Tax Regulation without a repealed mark <sup>[N122 (2019)](#n122), [N123](#n123), [138 (2017)](#o138)</sup>.)
+> - Is any tax taken in 2026 when a foreign worker sends money abroad? (A 3% remittance tax was repealed from 1 January 2020, but an August 2026 report says a 3% tax applies to transfers, and MIRA's website still shows the 2016 Remittance Tax Regulation without a repealed mark <sup>[N122 (2019)](#n122), [N123](#n123), [139 (2017)](#o139)</sup>.)
 > - What is the monthly cap for a foreign worker paid in rufiyaa at Bank of Maldives, Maldives Islamic Bank and Commercial Bank of Maldives in November 2026?
 > - Does NBL Money Transfer Maldives accept rufiyaa in November 2026, at what rate, and what fee does it charge to send USD 100 to bKash?
 > - What ID does a Maldives remitter ask for (passport, work visa card, work permit), and can a worker whose visa has expired still send money legally?
@@ -1958,7 +1958,7 @@ None of the fixes had been agreed by late October 2026 <sup>[N41](#n41), [N46](#
 
 ### 18.5 Saving at home
 
-**The Wage Earner Development Bond** is a 5-year government bond for workers abroad, bought in taka or foreign currency in your own name or a named beneficiary's in Bangladesh, at authorised-dealer bank branches in Bangladesh or Bangladeshi banks' branches and exchange houses abroad, in certificates of Tk 25,000 to Tk 50 lakh, with no limit on how much you buy <sup>[139](#o139)</sup>. It pays 12% simple profit on holdings up to Tk 15 lakh (11% for Tk 15-30 lakh, 10% for Tk 30-50 lakh, 9% above), paid every six months, tax-free, and the principal can be taken back in US dollars <sup>[139](#o139)</sup>.
+**The Wage Earner Development Bond** is a 5-year government bond for workers abroad, bought in taka or foreign currency in your own name or a named beneficiary's in Bangladesh, at authorised-dealer bank branches in Bangladesh or Bangladeshi banks' branches and exchange houses abroad, in certificates of Tk 25,000 to Tk 50 lakh, with no limit on how much you buy <sup>[140](#o140)</sup>. It pays 12% simple profit on holdings up to Tk 15 lakh (11% for Tk 15-30 lakh, 10% for Tk 30-50 lakh, 9% above), paid every six months, tax-free, and the principal can be taken back in US dollars <sup>[140](#o140)</sup>.
 
 > **Need to know**
 > - Does NBL Money Transfer Maldives sell the Wage Earner Development Bond?
@@ -1971,7 +1971,7 @@ None of the fixes had been agreed by late October 2026 <sup>[N41](#n41), [N46](#
 
 ### 19.1 Status on 8 November 2026: no legalisation window is open
 
-Since 2 May 2026 any worker found with unpaid fees is to be deported immediately, and the government says that from 2027 anyone found in breach will be deported with no further chance to regularise <sup>[N7](#n7), [N53](#n53)</sup>. The final phase of Operation Kurangi (the government's registration and enforcement drive) runs from 2 April 2026 to 1 May 2027 and is for deportation <sup>[N125](#n125)</sup>. The last window, the Mass Legalisation Programme, ran from 1 January 2026, was extended once from 2 April to 2 May 2026, and the Ministry called that extension the final opportunity <sup>[N126](#n126), [N9](#n9), [N10](#n10)</sup>. The standing legalisation chapter was removed from the expatriate employment rules in December 2025; the rules now in force are Regulation 2025/R-120 (Regulation on Expatriate Employment) <sup>[N93](#n93), [93](#o93)</sup>.
+Since 2 May 2026 any worker found with unpaid fees is to be deported immediately, and the government says that from 2027 anyone found in breach will be deported with no further chance to regularise <sup>[N7](#n7), [N53](#n53)</sup>. The final phase of Operation Kurangi (the government's registration and enforcement drive) runs from 2 April 2026 to 1 May 2027 and is for deportation <sup>[N125](#n125)</sup>. The last window, the Mass Legalisation Programme, ran from 1 January 2026, was extended once from 2 April to 2 May 2026, and the Ministry called that extension the final opportunity <sup>[N126](#n126), [N9](#n9), [N10](#n10)</sup>. The standing legalisation chapter was removed from the expatriate employment rules in December 2025; the rules now in force are Regulation 2025/R-120 (Regulation on Expatriate Employment) <sup>[N93](#n93), [94](#o94)</sup>.
 
 <a id="how-workers-become-undocumented"></a>
 
@@ -1983,9 +1983,9 @@ Most undocumented Bangladeshis entered legally and lost their status after arriv
 
 ### 19.3 Step 1: Check your status
 
-1. <a id="step-1-check-your-status-item-1"></a>**Check your work permit** on Xpat's Work Permit Verification page, as in "Work visa: company worker (construction, resort, shop)", [Step 5, item 1: Check the work permit on Xpat before you pay the rest or fly](#step-5-check-your-permit-and-visa-are-real-item-1) <sup>[104](#o104)</sup>.
-2. <a id="step-1-check-your-status-item-2"></a>**Check your fingerprints are on record** at xpat.egov.mv/Home/RequiresFingerprint: type your passport number, choose "Bangladesh", then "Check" <sup>[140](#o140), [79](#o79)</sup>. Workers without fingerprints taken under Operation Kurangi were the target of the 2026 raids <sup>[N127](#n127)</sup>.
-3. <a id="step-1-check-your-status-item-3"></a>**If you were regularised before,** check at xpat.egov.mv/Home/RegularizationVerify with your regularisation number (it looks like RGZ/2026/...) and first name <sup>[141](#o141), [101](#o101)</sup>.
+1. <a id="step-1-check-your-status-item-1"></a>**Check your work permit** on Xpat's Work Permit Verification page, as in "Work visa: company worker (construction, resort, shop)", [Step 5, item 1: Check the work permit on Xpat before you pay the rest or fly](#step-5-check-your-permit-and-visa-are-real-item-1) <sup>[105](#o105)</sup>.
+2. <a id="step-1-check-your-status-item-2"></a>**Check your fingerprints are on record** at xpat.egov.mv/Home/RequiresFingerprint: type your passport number, choose "Bangladesh", then "Check" <sup>[141](#o141), [80](#o80)</sup>. Workers without fingerprints taken under Operation Kurangi were the target of the 2026 raids <sup>[N127](#n127)</sup>.
+3. <a id="step-1-check-your-status-item-3"></a>**If you were regularised before,** check at xpat.egov.mv/Home/RegularizationVerify with your regularisation number (it looks like RGZ/2026/...) and first name <sup>[142](#o142), [102](#o102)</sup>.
 4. <a id="step-1-check-your-status-item-4"></a>**Ask your employer** to show your permit in Xpat, which lists your status and the due dates of every fee <sup>[N128](#n128)</sup>.
 
 > **Need to know**
@@ -1995,14 +1995,14 @@ Most undocumented Bangladeshis entered legally and lost their status after arriv
 
 ### 19.4 Step 2: Give your fingerprints (Operation Kurangi)
 
-Operation Kurangi records the biometrics of every foreign worker, without checking legal status at that stage <sup>[142](#o142)</sup>.
+Operation Kurangi records the biometrics of every foreign worker, without checking legal status at that stage <sup>[143](#o143)</sup>.
 
-You'll need: yourself (no one can go for you); your passport or work permit number and accommodation address if you have them, though you can register without them <sup>[142](#o142)</sup>.
+You'll need: yourself (no one can go for you); your passport or work permit number and accommodation address if you have them, though you can register without them <sup>[143](#o143)</sup>.
 
-1. <a id="step-2-give-your-fingerprints-operation-kurangi-item-1"></a>**Go without an appointment** to the Operation Kurangi Joint Operation Center, NCIT Building, Malé, Saturday to Thursday, 8 am to 10 pm except public holidays, or outside Greater Malé to your island council office in government hours <sup>[142](#o142)</sup>.
-2. <a id="step-2-give-your-fingerprints-operation-kurangi-item-2"></a>**If it fails,** call 7690228 or email operation.kurangi@mohst.gov.mv <sup>[142](#o142)</sup>.
+1. <a id="step-2-give-your-fingerprints-operation-kurangi-item-1"></a>**Go without an appointment** to the Operation Kurangi Joint Operation Center, NCIT Building, Malé, Saturday to Thursday, 8 am to 10 pm except public holidays, or outside Greater Malé to your island council office in government hours <sup>[143](#o143)</sup>.
+2. <a id="step-2-give-your-fingerprints-operation-kurangi-item-2"></a>**If it fails,** call 7690228 or email operation.kurangi@mohst.gov.mv <sup>[143](#o143)</sup>.
 
-**What it means for you.** Workers who fail to give their biometrics and keep breaking visa rules are deported <sup>[142](#o142)</sup>. Phase three, launched by Immigration on 9 May 2026, hunts down those without fingerprints, about 2,895 people, for deportation <sup>[143](#o143), [N127](#n127), [N129](#n129)</sup>; by April 2026, 2,933 of about 206,000 foreigners had not given them <sup>[N7](#n7)</sup>.
+**What it means for you.** Workers who fail to give their biometrics and keep breaking visa rules are deported <sup>[143](#o143)</sup>. Phase three, launched by Immigration on 9 May 2026, hunts down those without fingerprints, about 2,895 people, for deportation <sup>[144](#o144), [N127](#n127), [N129](#n129)</sup>; by April 2026, 2,933 of about 206,000 foreigners had not given them <sup>[N7](#n7)</sup>.
 
 > **Need to know**
 > - Does the NCIT centre still take fingerprints in November 2026, or does a worker without fingerprints now go straight to deportation?
@@ -2012,7 +2012,7 @@ You'll need: yourself (no one can go for you); your passport or work permit numb
 
 ### 19.5 The 2026 Mass Legalisation Programme (closed)
 
-The programme was open to workers registered under Operation Kurangi who were living illegally, including those in a dispute with their employer and those with no employer <sup>[N125](#n125)</sup>. Who qualified <sup>[101](#o101)</sup>:
+The programme was open to workers registered under Operation Kurangi who were living illegally, including those in a dispute with their employer and those with no employer <sup>[N125](#n125)</sup>. Who qualified <sup>[102](#o102)</sup>:
 - entered legally on a work permit or Work Permit Entry Pass;
 - physically in the Maldives;
 - work permit expired, or marked "Missing (Abscond)" before 31 December 2025;
@@ -2020,14 +2020,14 @@ The programme was open to workers registered under Operation Kurangi who were li
 - fingerprints given under Operation Kurangi;
 - not legalised in this programme before (one chance only).
 
-Only a new employer, never the last one, could apply, through Xpat <sup>[101](#o101), [N10](#n10)</sup>. The employer clicked "+ New Regularized Work Permit", fetched the worker by first name, passport country and number, chose the quota slot, entered occupation and salary in USD, uploaded documents and paid the deposit; an unpaid deposit cancelled the application <sup>[101](#o101)</sup>. Workers without all ten fingerprints first went through a regularisation request and got an RGZ number <sup>[101](#o101)</sup>. Workers marked "Missing Negligence" were not legalised but could change employer instead <sup>[101](#o101)</sup>. The Bangladesh High Commission told workers only those who had given Kurangi fingerprints could apply <sup>[N130](#n130)</sup>. Under Operation Kurangi the fully documented share of foreign workers rose from 28 to 62 percent <sup>[N128](#n128)</sup>.
+Only a new employer, never the last one, could apply, through Xpat <sup>[102](#o102), [N10](#n10)</sup>. The employer clicked "+ New Regularized Work Permit", fetched the worker by first name, passport country and number, chose the quota slot, entered occupation and salary in USD, uploaded documents and paid the deposit; an unpaid deposit cancelled the application <sup>[102](#o102)</sup>. Workers without all ten fingerprints first went through a regularisation request and got an RGZ number <sup>[102](#o102)</sup>. Workers marked "Missing Negligence" were not legalised but could change employer instead <sup>[102](#o102)</sup>. The Bangladesh High Commission told workers only those who had given Kurangi fingerprints could apply <sup>[N130](#n130)</sup>. Under Operation Kurangi the fully documented share of foreign workers rose from 28 to 62 percent <sup>[N128](#n128)</sup>.
 
 <a id="routes-still-open"></a>
 
 ### 19.6 Routes still open
 
-1. <a id="routes-still-open-item-1"></a>**Employer withdraws a missing report** and re-issues your permit (see [If your employer reports you absconded](#if-your-employer-reports-you-absconded)) <sup>[105](#o105), [N93](#n93)</sup>.
-2. <a id="routes-still-open-item-2"></a>**Employer negligence found by the LRA.** When an employer reports you missing, the Labour Relations Authority (LRA) investigates whether you absconded or the employer's negligence caused your absence <sup>[32](#o32)</sup>. If it finds negligence, your permit shows "Missing Negligence" and you can move to a new employer through the employer-change process <sup>[101](#o101), [N93](#n93)</sup>. To get that finding, go to the LRA and explain in writing why you left; if it accepts your reasons it gives a letter on which another company can get you a work permit (see [If your employer reports you absconded, item 3: If the employer refuses, go to the LRA](#what-follows-item-3)) <sup>[N89](#n89)</sup>.
+1. <a id="routes-still-open-item-1"></a>**Employer withdraws a missing report** and re-issues your permit (see [If your employer reports you absconded](#if-your-employer-reports-you-absconded)) <sup>[106](#o106), [N93](#n93)</sup>.
+2. <a id="routes-still-open-item-2"></a>**Employer negligence found by the LRA.** When an employer reports you missing, the Labour Relations Authority (LRA) investigates whether you absconded or the employer's negligence caused your absence <sup>[32](#o32)</sup>. If it finds negligence, your permit shows "Missing Negligence" and you can move to a new employer through the employer-change process <sup>[102](#o102), [N93](#n93)</sup>. To get that finding, go to the LRA and explain in writing why you left; if it accepts your reasons it gives a letter on which another company can get you a work permit (see [If your employer reports you absconded, item 3: If the employer refuses, go to the LRA](#what-follows-item-3)) <sup>[N89](#n89)</sup>.
 3. <a id="routes-still-open-item-3"></a>**Permit fees unpaid for over a month:** you can change employer with a no-objection letter from the current one <sup>[N93](#n93)</sup>. The letter must be issued within the last 3 months, and the change is applied for through the Change Employer service on oneGov (one.gov.mv), which redirects to the Xpat Portal; the new employer needs a quota slot valid for at least 45 days (see [If you want to change employer](#if-you-want-to-change-employer)) <sup>[30](#o30)</sup>.
 
 > **Need to know**
@@ -2041,7 +2041,7 @@ Only a new employer, never the last one, could apply, through Xpat <sup>[101](#o
 
 #### 19.7.1 Done to undocumented workers
 
-- **Charging money to "regularise" your visa.** Someone asks a worker for money to regularise his visa; the High Commission warns against paying anyone who asks for this beyond the government-set cost <sup>[N14](#n14)</sup>. Legalisation was done only by the new employer through Xpat, and a detained worker loses the chance to legalise <sup>[101](#o101), [N88 (2024)](#n88)</sup>; no window has been open since 2 May 2026 (see [Status on 8 November 2026](#status-on-8-november-2026-no-legalisation-window-is-open)) <sup>[N9](#n9)</sup>.
+- **Charging money to "regularise" your visa.** Someone asks a worker for money to regularise his visa; the High Commission warns against paying anyone who asks for this beyond the government-set cost <sup>[N14](#n14)</sup>. Legalisation was done only by the new employer through Xpat, and a detained worker loses the chance to legalise <sup>[102](#o102), [N88 (2024)](#n88)</sup>; no window has been open since 2 May 2026 (see [Status on 8 November 2026](#status-on-8-november-2026-no-legalisation-window-is-open)) <sup>[N9](#n9)</sup>.
 - **Telling a worker his work visa is now an "open" visa.** The "open" visa is in fact a tourist visa, and workers who believe they hold one do not seek a remedy <sup>[N96 (2024)](#n96)</sup>.
 
 Report either to the High Commission or the Maldives Police as under "Work visa: company worker (construction, resort, shop)", Scams <sup>[16](#o16)</sup>.
@@ -2081,8 +2081,8 @@ Staying in the Maldives without a valid permit is prohibited, and a foreigner mu
 
 ### 20.1 Step 1: Get your passport or a travel permit
 
-1. <a id="step-1-get-your-passport-or-a-travel-permit-item-1"></a>**If your employer handed your passport to Immigration,** look for your name and passport number in Immigration's list "Passports of absconding or missing expatriates" (immigration.gov.mv, Downloads) <sup>[102](#o102)</sup>. Immigration logs such passports on form IM06, which has boxes for detained, absconding and "voluntary repatriating" workers <sup>[103 (2020)](#o103)</sup>.
-2. <a id="step-1-get-your-passport-or-a-travel-permit-item-2"></a>**If you have no valid passport,** get a travel permit from the Bangladesh High Commission ([High Commission services, item 3: Go home without a valid passport: the travel permit](#high-commission-services-item-3)) <sup>[136 (2024)](#o136), [N47 (2024)](#n47)</sup>.
+1. <a id="step-1-get-your-passport-or-a-travel-permit-item-1"></a>**If your employer handed your passport to Immigration,** look for your name and passport number in Immigration's list "Passports of absconding or missing expatriates" (immigration.gov.mv, Downloads) <sup>[103](#o103)</sup>. Immigration logs such passports on form IM06, which has boxes for detained, absconding and "voluntary repatriating" workers <sup>[104 (2020)](#o104)</sup>.
+2. <a id="step-1-get-your-passport-or-a-travel-permit-item-2"></a>**If you have no valid passport,** get a travel permit from the Bangladesh High Commission ([High Commission services, item 3: Go home without a valid passport: the travel permit](#high-commission-services-item-3)) <sup>[137 (2024)](#o137), [N47 (2024)](#n47)</sup>.
 
 > **Need to know**
 > - How does a worker collect his passport from Immigration's list: which counter, which papers, and is he detained when he comes?
@@ -2091,8 +2091,8 @@ Staying in the Maldives without a valid permit is prohibited, and a foreigner mu
 
 ### 20.2 Step 2: Leave through Immigration's voluntary return
 
-1. <a id="step-2-leave-through-immigrations-voluntary-return-item-1"></a>**Get Immigration's voluntary return paper.** Ask Maldives Immigration for its voluntary return request form ("token") or an immigration clearance copy; the Bangladesh High Commission asks for one of these before it issues a travel permit to go home ([High Commission services, item 3: Go home without a valid passport: the travel permit](#high-commission-services-item-3)) <sup>[136 (2024)](#o136), [144](#o144)</sup>. Immigration keeps the passport of a worker going home this way and logs it as "voluntary repatriating" on form IM06 <sup>[103 (2020)](#o103)</sup>.
-2. <a id="step-2-leave-through-immigrations-voluntary-return-item-2"></a>**If you have no valid passport, get the travel permit.** Take the token or clearance copy to the High Commission with the application, a passport copy (or NID or birth certificate copy), 1 passport-size and 1 stamp-size photo, and USD 13 in cash; the permit is ready in 5-7 days, is valid 3 months and only for going back to Bangladesh <sup>[136 (2024)](#o136), [144](#o144)</sup>.
+1. <a id="step-2-leave-through-immigrations-voluntary-return-item-1"></a>**Get Immigration's voluntary return paper.** Ask Maldives Immigration for its voluntary return request form ("token") or an immigration clearance copy; the Bangladesh High Commission asks for one of these before it issues a travel permit to go home ([High Commission services, item 3: Go home without a valid passport: the travel permit](#high-commission-services-item-3)) <sup>[137 (2024)](#o137), [145](#o145)</sup>. Immigration keeps the passport of a worker going home this way and logs it as "voluntary repatriating" on form IM06 <sup>[104 (2020)](#o104)</sup>.
+2. <a id="step-2-leave-through-immigrations-voluntary-return-item-2"></a>**If you have no valid passport, get the travel permit.** Take the token or clearance copy to the High Commission with the application, a passport copy (or NID or birth certificate copy), 1 passport-size and 1 stamp-size photo, and USD 13 in cash; the permit is ready in 5-7 days, is valid 3 months and only for going back to Bangladesh <sup>[137 (2024)](#o137), [145](#o145)</sup>.
 3. <a id="step-2-leave-through-immigrations-voluntary-return-item-3"></a>**Fly out.** A 2020 report says Immigration then let any foreigner with a valid passport and no travel ban leave through the airport <sup>[N136 (2020)](#n136)</sup>. Immigration's work visa page (2026) sets a rule for work-visa holders: since visa stickers stopped being valid on 23 November 2025, entry and departure are allowed only with a valid e-Visa <sup>[6](#o6)</sup>. It does not say how that applies to an undocumented worker leaving on a voluntary return token. Irregular status is often discovered when the worker tries to leave <sup>[N96 (2024)](#n96)</sup>.
 
 > **Need to know**
@@ -2103,7 +2103,7 @@ Staying in the Maldives without a valid permit is prohibited, and a foreigner mu
 
 #### 20.2.1 After you leave
 
-If you resigned and left but your employer never cancelled your permit, you can cancel it yourself on the "Employee Self Requested Work Permit Cancellation Form", ticking a reason such as "Employer did not pay work permit related fees" and attaching your passport's photo page <sup>[145 (2021)](#o145)</sup>. You then can't get a permit with another employer for 6 months unless the old employer gives a no-objection document <sup>[145 (2021)](#o145)</sup>.
+If you resigned and left but your employer never cancelled your permit, you can cancel it yourself on the "Employee Self Requested Work Permit Cancellation Form", ticking a reason such as "Employer did not pay work permit related fees" and attaching your passport's photo page <sup>[146 (2021)](#o146)</sup>. You then can't get a permit with another employer for 6 months unless the old employer gives a no-objection document <sup>[146 (2021)](#o146)</sup>.
 
 > **Need to know**
 > - Where is the self-cancellation form sent from Bangladesh, and is it still used under Regulation 2025/R-120?
@@ -2115,9 +2115,9 @@ If you resigned and left but your employer never cancelled your permit, you can 
 People awaiting deportation are held in the immigration detention centre in Hulhumalé, which takes about 200 <sup>[N137 (2019)](#n137), [N138](#n138)</sup>. They are sent home as their documents and tickets are ready, paid from the deposit the employer lodged with the state <sup>[N138](#n138), [N96 (2024)](#n96)</sup>. A worker with no record in the system must get identity papers from his embassy before he is deported <sup>[N47 (2024)](#n47)</sup>. Once detained, a worker can no longer legalise <sup>[N88 (2024)](#n88)</sup>. The UN anti-racism committee reported in 2025 that detainees are often not brought before a judge, lack lawyers and interpreters, and that release sometimes depends on deals between employers and Immigration <sup>[N139](#n139)</sup>.
 
 **What family or a lawyer can do:**
-1. <a id="if-you-are-detained-item-1"></a>**Ask to visit:** fill in form IM11 (Detainee Visitation Request Form, immigration.gov.mv Downloads) with the detainee's name, nationality, date of birth and passport number, attach your ID (a spouse adds a marriage certificate copy), choose in-person or video call, and email it to ecdadmin@immigration.gov.mv <sup>[146](#o146)</sup>.
-2. <a id="if-you-are-detained-item-2"></a>**Send a lawyer:** the lawyer fills in form IM10 (Legal Representation Request Form) with a copy of his licence <sup>[147](#o147), [146](#o146)</sup>.
-3. <a id="if-you-are-detained-item-3"></a>**Call** Immigration's call centre, +960 1434 <sup>[143](#o143)</sup>.
+1. <a id="if-you-are-detained-item-1"></a>**Ask to visit:** fill in form IM11 (Detainee Visitation Request Form, immigration.gov.mv Downloads) with the detainee's name, nationality, date of birth and passport number, attach your ID (a spouse adds a marriage certificate copy), choose in-person or video call, and email it to ecdadmin@immigration.gov.mv <sup>[147](#o147)</sup>.
+2. <a id="if-you-are-detained-item-2"></a>**Send a lawyer:** the lawyer fills in form IM10 (Legal Representation Request Form) with a copy of his licence <sup>[148](#o148), [147](#o147)</sup>.
+3. <a id="if-you-are-detained-item-3"></a>**Call** Immigration's call centre, +960 1434 <sup>[144](#o144)</sup>.
 4. <a id="if-you-are-detained-item-4"></a>**Tell the Bangladesh High Commission's labour wing:** hotline +960 7648006 (WhatsApp) <sup>[58](#o58)</sup>.
 
 > **Need to know**
@@ -2130,7 +2130,7 @@ People awaiting deportation are held in the immigration detention centre in Hulh
 
 The Immigration Act sets no fixed ban: the Controller of Immigration decides whether to deport a foreigner who breaks the Act and for how long to bar him from entering, and the length varies with the offence <sup>[10](#o10), [N96 (2024)](#n96)</sup>. In 2024 Immigration said deportees were sent "with the condition that they will not be allowed to return", without naming a period <sup>[N140 (2024)](#n140)</sup>. In 2013 deported undocumented workers were barred for 10 years, while those who went home at their own expense could come back after six months <sup>[N141 (2013)](#n141)</sup>.
 
-A blacklisted worker can't be legalised or have a missing report withdrawn <sup>[101](#o101), [105](#o105)</sup>.
+A blacklisted worker can't be legalised or have a missing report withdrawn <sup>[102](#o102), [106](#o106)</sup>.
 
 > **Need to know**
 > - How long is the entry ban for a worker deported in 2026, and how can he check it before applying for a new Maldives job?
@@ -2140,7 +2140,7 @@ A blacklisted worker can't be legalised or have a missing report withdrawn <sup>
 
 ## 21 If a worker dies, is injured or loses the job
 
-Under the Occupational Safety and Health Act (in force since July 2024), a worker injured at work, or the heirs of a worker killed at work, are owed by the employer: medical costs, wages lost during treatment, compensation for disability, and compensation for death <sup>[N142](#n142), [N50 (2024)](#n50)</sup>. The Bangladesh side of a death (Wage Earners' Welfare Board grants, the body at the airport) is under If a worker dies, In Bangladesh <sup>[4](#o4), [148](#o148)</sup>.
+Under the Occupational Safety and Health Act (in force since July 2024), a worker injured at work, or the heirs of a worker killed at work, are owed by the employer: medical costs, wages lost during treatment, compensation for disability, and compensation for death <sup>[N142](#n142), [N50 (2024)](#n50)</sup>. The Bangladesh side of a death (Wage Earners' Welfare Board grants, the body at the airport) is under If a worker dies, In Bangladesh <sup>[4](#o4), [149](#o149)</sup>.
 
 <a id="if-you-are-injured-or-fall-ill-at-work"></a>
 
@@ -2165,8 +2165,8 @@ Under the Occupational Safety and Health Act (in force since July 2024), a worke
 #### 21.2.1 In the Maldives
 
 1. <a id="in-the-maldives-item-1"></a>**Reporting the death.** The Minister must be notified within 48 hours of a worker's death <sup>[31 (2022)](#o31)</sup>.
-2. <a id="in-the-maldives-item-2"></a>**Telling the family and the High Commission.** The 2021 regulation made the employer tell the family and the Bangladesh High Commission <sup>[106 (2021)](#o106)</sup>. Regulation 2025/R-120 has since replaced it, and whether R-120 keeps this duty is not known <sup>[93](#o93)</sup>.
-3. <a id="in-the-maldives-item-3"></a>**Burial or sending the body home, and who pays.** The work permit insurance must cover sending the body home or burial in the Maldives <sup>[88 (2021)](#o88)</sup>. The High Commission attests a demand letter only if the employer agrees to send a dead worker's body home at its own cost <sup>[25](#o25)</sup>. The 2021 regulation made the employer pay for burial, or send the body home if the family wished, and the 2023 regulation also made it pay for burial <sup>[106 (2021)](#o106), [N50 (2024)](#n50)</sup>; Regulation 2025/R-120 replaced both, and whether it keeps these duties is not known <sup>[93](#o93)</sup>.
+2. <a id="in-the-maldives-item-2"></a>**Telling the family and the High Commission.** The 2021 regulation made the employer tell the family and the Bangladesh High Commission <sup>[107 (2021)](#o107)</sup>. Regulation 2025/R-120 has since replaced it, and whether R-120 keeps this duty is not known <sup>[94](#o94)</sup>.
+3. <a id="in-the-maldives-item-3"></a>**Burial or sending the body home, and who pays.** The work permit insurance must cover sending the body home or burial in the Maldives <sup>[89 (2021)](#o89)</sup>. The High Commission attests a demand letter only if the employer agrees to send a dead worker's body home at its own cost <sup>[25](#o25)</sup>. The 2021 regulation made the employer pay for burial, or send the body home if the family wished, and the 2023 regulation also made it pay for burial <sup>[107 (2021)](#o107), [N50 (2024)](#n50)</sup>; Regulation 2025/R-120 replaced both, and whether it keeps these duties is not known <sup>[94](#o94)</sup>.
 4. <a id="in-the-maldives-item-4"></a>**The High Commission.** It works with Maldivian authorities to send bodies home <sup>[N144](#n144)</sup>. Its Labour Welfare Wing numbers are under Contacts, In the Maldives.
 5. <a id="in-the-maldives-item-5"></a>**Compensation for a death at work:** at least MVR 50,000 (about Tk 4 lakh) even when the employer was not negligent. Where the employer was negligent, from MVR 1.46 million to MVR 15.4 million depending on age, wage and degree of negligence <sup>[N143 (2024)](#n143), [1](#o1), [2](#o2)</sup>.
 6. <a id="in-the-maldives-item-6"></a>**Wages and dues:** all money owed must be paid within 7 days of the job ending <sup>[31 (2022)](#o31)</sup>.
@@ -2184,9 +2184,9 @@ Under the Occupational Safety and Health Act (in force since July 2024), a worke
 
 #### 21.2.2 In Bangladesh
 
-1. <a id="in-bangladesh-item-1"></a>**Claim compensation from the employer** through the Ministry of Expatriates' Welfare (aswelfare@probashi.gov.bd): the next of kin applies with proof of being next of kin, the employer's details and the amounts owed; the Ministry writes to the High Commission and the Welfare Board within 7 working days; it is free <sup>[149](#o149)</sup>.
-2. <a id="in-bangladesh-item-2"></a>**Receive the body at the airport.** The Welfare Board's airport desk hands over the body from the cargo section and gives a Tk 35,000 cheque for transport and burial <sup>[4](#o4)</sup>. The free ambulance from Dhaka and Chattogram airports is under Coming home, Airport help <sup>[150](#o150)</sup>.
-3. <a id="in-bangladesh-item-3"></a>**Welfare Board death grant.** The Welfare Board gives a dead worker's family Tk 3 lakh, besides the Tk 35,000 burial money and sending the body home <sup>[148](#o148)</sup>. A worker who went with a BMET smart card is covered; one who came without BMET clearance is covered only with a Welfare Board membership card (see [High Commission services, item 2: Get a Welfare Board membership card if you came without BMET clearance](#high-commission-services-item-2)) <sup>[84](#o84), [148](#o148)</sup>.
+1. <a id="in-bangladesh-item-1"></a>**Claim compensation from the employer** through the Ministry of Expatriates' Welfare (aswelfare@probashi.gov.bd): the next of kin applies with proof of being next of kin, the employer's details and the amounts owed; the Ministry writes to the High Commission and the Welfare Board within 7 working days; it is free <sup>[150](#o150)</sup>.
+2. <a id="in-bangladesh-item-2"></a>**Receive the body at the airport.** The Welfare Board's airport desk hands over the body from the cargo section and gives a Tk 35,000 cheque for transport and burial <sup>[4](#o4)</sup>. The free ambulance from Dhaka and Chattogram airports is under Coming home, Airport help <sup>[151](#o151)</sup>.
+3. <a id="in-bangladesh-item-3"></a>**Welfare Board death grant.** The Welfare Board gives a dead worker's family Tk 3 lakh, besides the Tk 35,000 burial money and sending the body home <sup>[149](#o149)</sup>. A worker who went with a BMET smart card is covered; one who came without BMET clearance is covered only with a Welfare Board membership card (see [High Commission services, item 2: Get a Welfare Board membership card if you came without BMET clearance](#high-commission-services-item-2)) <sup>[85](#o85), [149](#o149)</sup>.
 
 > **Need to know**
 > - What does WEWB's Tk 3 lakh death grant require for a Maldives worker who had only a membership card, not a smart card?
@@ -2206,91 +2206,91 @@ Under the Occupational Safety and Health Act (in force since July 2024), a worke
 
 ## 22 Coming home
 
-- **Leaving the Maldives with cash.** Declare cash or cheques worth USD 10,000 or more in any currency to Maldives Customs, online at [customs.gov.mv/CashDeclaration/Index](https://www.customs.gov.mv/CashDeclaration/Index) <sup>[85 (2024)](#o85)</sup>. The form asks for your passport details, flight, address in the Maldives, purpose, each currency and amount, and a passport copy, and you declare it is true <sup>[151](#o151)</sup>. Above USD 10,000 you must also show where the money came from, or it can be confiscated <sup>[N147 (2024)](#n147)</sup>. Bags are searched: in one case Velana airport security found USD 81,030 hidden in a cornflakes box in a Bangladeshi passenger's bag for Dhaka, which he said someone at a guest house had given him <sup>[N148](#n148)</sup>.
-- **Souvenirs you may not take out** without a permit: black coral and other coral, triton shells, pearl oysters, lobsters, turtles and turtle shells, conch shells, giant clams and shark fins <sup>[85 (2024)](#o85)</sup>.
+- **Leaving the Maldives with cash.** Declare cash or cheques worth USD 10,000 or more in any currency to Maldives Customs, online at [customs.gov.mv/CashDeclaration/Index](https://www.customs.gov.mv/CashDeclaration/Index) <sup>[86 (2024)](#o86)</sup>. The form asks for your passport details, flight, address in the Maldives, purpose, each currency and amount, and a passport copy, and you declare it is true <sup>[152](#o152)</sup>. Above USD 10,000 you must also show where the money came from, or it can be confiscated <sup>[N147 (2024)](#n147)</sup>. Bags are searched: in one case Velana airport security found USD 81,030 hidden in a cornflakes box in a Bangladeshi passenger's bag for Dhaka, which he said someone at a guest house had given him <sup>[N148](#n148)</sup>.
+- **Souvenirs you may not take out** without a permit: black coral and other coral, triton shells, pearl oysters, lobsters, turtles and turtle shells, conch shells, giant clams and shark fins <sup>[86 (2024)](#o86)</sup>.
 - **Customs in Bangladesh.**
-  - Duty-free: 65 kg of baggage, 2 used phones and 1 new phone a year, and once a year, if declared, 100 g of gold or 200 g of silver jewellery (no more than 12 pieces of one type) <sup>[152](#o152)</sup>.
-  - Once a year you may bring a declared gold bar up to 117 g (10 tola), paying Tk 5,000 duty per tola; more is confiscated, and an undeclared bar means arrest <sup>[152](#o152), [153](#o153)</sup>.
-  - No alcohol on a Bangladeshi passport <sup>[152](#o152)</sup>.
-  - Declare foreign currency over USD 10,000 on the FMJ form <sup>[153](#o153)</sup>.
-  - Customs emergency line at Dhaka airport: +88 01319-056591 <sup>[153](#o153)</sup>.
+  - Duty-free: 65 kg of baggage, 2 used phones and 1 new phone a year, and once a year, if declared, 100 g of gold or 200 g of silver jewellery (no more than 12 pieces of one type) <sup>[153](#o153)</sup>.
+  - Once a year you may bring a declared gold bar up to 117 g (10 tola), paying Tk 5,000 duty per tola; more is confiscated, and an undeclared bar means arrest <sup>[153](#o153), [154](#o154)</sup>.
+  - No alcohol on a Bangladeshi passport <sup>[153](#o153)</sup>.
+  - Declare foreign currency over USD 10,000 on the FMJ form <sup>[154](#o154)</sup>.
+  - Customs emergency line at Dhaka airport: +88 01319-056591 <sup>[154](#o154)</sup>.
 
   > **Need to know**
   > - May BMET card holders who have worked abroad at least 6 months bring 2 new phones a year duty-free?
 
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports give food and water to people returning from jail or on an outpass (travel permit), money to workers coming back from war, disaster or lay-off, help with customs and lost luggage, and take complaints of abuse or cheating <sup>[154](#o154)</sup>. Women returning within a year after abuse or fraud get Tk 5,000 cash <sup>[4](#o4)</sup>. A free ambulance takes injured, sick or dead workers from Dhaka and Chattogram airports; Dhaka desk +8802 8901040, 01404 413388; Chattogram 01913631797 <sup>[150](#o150)</sup>. Sylhet desk 01558277904 <sup>[4](#o4)</sup>.
-- **A place to stay.** The Wage Earners' Centre (Lonjonipara, Borua, Khilkhet, Dhaka-1229, near Shahjalal airport): Tk 100 admission, Tk 200 a night; book at wec.wewb.gov.bd or in person with proof of clearance or membership, a passport copy and the ticket; 01310 350555, 01754 715720 (24 hours) <sup>[155](#o155)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi and phone calls and food at up to 30% off with proof of clearance or membership <sup>[156](#o156)</sup>.
-- **If your family needs legal help in Bangladesh, such as protecting its property,** apply to the Welfare Board (directly, through the Deputy Commissioner's expatriate welfare branch or the DEMO) <sup>[157](#o157)</sup>.
-- **Business loan:** PKB's rehabilitation loan, up to Tk 50 lakh (Tk 3 lakh without collateral), 9% over up to 10 years, at the branch for the project's area with a trade licence and return papers <sup>[158](#o158)</sup>; fees 0.5% processing (max Tk 15,000) and 0.5% documentation <sup>[158](#o158)</sup>.
-- **BRAC** gives returnees airport help, counselling, money or materials to restart earning, and legal help <sup>[159](#o159)</sup>.
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports give food and water to people returning from jail or on an outpass (travel permit), money to workers coming back from war, disaster or lay-off, help with customs and lost luggage, and take complaints of abuse or cheating <sup>[155](#o155)</sup>. Women returning within a year after abuse or fraud get Tk 5,000 cash <sup>[4](#o4)</sup>. A free ambulance takes injured, sick or dead workers from Dhaka and Chattogram airports; Dhaka desk +8802 8901040, 01404 413388; Chattogram 01913631797 <sup>[151](#o151)</sup>. Sylhet desk 01558277904 <sup>[4](#o4)</sup>.
+- **A place to stay.** The Wage Earners' Centre (Lonjonipara, Borua, Khilkhet, Dhaka-1229, near Shahjalal airport): Tk 100 admission, Tk 200 a night; book at wec.wewb.gov.bd or in person with proof of clearance or membership, a passport copy and the ticket; 01310 350555, 01754 715720 (24 hours) <sup>[156](#o156)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi and phone calls and food at up to 30% off with proof of clearance or membership <sup>[157](#o157)</sup>.
+- **If your family needs legal help in Bangladesh, such as protecting its property,** apply to the Welfare Board (directly, through the Deputy Commissioner's expatriate welfare branch or the DEMO) <sup>[158](#o158)</sup>.
+- **Business loan:** PKB's rehabilitation loan, up to Tk 50 lakh (Tk 3 lakh without collateral), 9% over up to 10 years, at the branch for the project's area with a trade licence and return papers <sup>[159](#o159)</sup>; fees 0.5% processing (max Tk 15,000) and 0.5% documentation <sup>[159](#o159)</sup>.
+- **BRAC** gives returnees airport help, counselling, money or materials to restart earning, and legal help <sup>[160](#o160)</sup>.
 - **If a worker dies,** what the family gets and does in Bangladesh is under If a worker dies, is injured or loses the job, In Bangladesh.
 
 <a id="high-commission-services"></a>
 
 ## 23 High Commission services
 
-The Bangladesh High Commission is at Plot 10982, Street 16, Nirolhu Magu, Hulhumalé <sup>[160 (2021)](#o160)</sup>. It opens Sunday to Thursday, 9 am to 5 pm, and 10 am to 4 pm in Ramadan <sup>[161 (2023)](#o161)</sup>.
+The Bangladesh High Commission is at Plot 10982, Street 16, Nirolhu Magu, Hulhumalé <sup>[161 (2021)](#o161)</sup>. It opens Sunday to Thursday, 9 am to 5 pm, and 10 am to 4 pm in Ramadan <sup>[162 (2023)](#o162)</sup>.
 
-1. <a id="high-commission-services-item-1"></a>**Renew or replace your passport.** Passports are not printed in Malé; they come from Bangladesh, and the High Commission posts the list of arrived passports on its Facebook page <sup>[136 (2024)](#o136), [162 (2024)](#o162)</sup>.
+1. <a id="high-commission-services-item-1"></a>**Renew or replace your passport.** Passports are not printed in Malé; they come from Bangladesh, and the High Commission posts the list of arrived passports on its Facebook page <sup>[137 (2024)](#o137), [163 (2024)](#o163)</sup>.
 
-   You'll need <sup>[136 (2024)](#o136)</sup>:
+   You'll need <sup>[137 (2024)](#o137)</sup>:
    - the filled online form;
    - your current passport and a copy;
    - your NID or birth registration copy;
    - 1 photo;
    - USD 110.
 
-   1. Fill in the form at [epassport.gov.bd/onboarding](https://www.epassport.gov.bd/onboarding) <sup>[162 (2024)](#o162)</sup>.
-   2. Bring the printout and papers to the High Commission; dress well, as your photo is taken there <sup>[162 (2024)](#o162)</sup>.
-   3. Watch the High Commission's Facebook page for your name, then collect it <sup>[136 (2024)](#o136)</sup>. Someone else can collect it with your signed authorisation, the delivery slip, your old passport if any and their own ID <sup>[136 (2024)](#o136)</sup>.
+   1. Fill in the form at [epassport.gov.bd/onboarding](https://www.epassport.gov.bd/onboarding) <sup>[163 (2024)](#o163)</sup>.
+   2. Bring the printout and papers to the High Commission; dress well, as your photo is taken there <sup>[163 (2024)](#o163)</sup>.
+   3. Watch the High Commission's Facebook page for your name, then collect it <sup>[137 (2024)](#o137)</sup>. Someone else can collect it with your signed authorisation, the delivery slip, your old passport if any and their own ID <sup>[137 (2024)](#o137)</sup>.
 
-   Apply 6 months before the passport expires; an expired passport can still be renewed <sup>[136 (2024)](#o136)</sup>. A correction of data needs your NID and often a police check, which adds time <sup>[136 (2024)](#o136)</sup>.
+   Apply 6 months before the passport expires; an expired passport can still be renewed <sup>[137 (2024)](#o137)</sup>. A correction of data needs your NID and often a police check, which adds time <sup>[137 (2024)](#o137)</sup>.
 
-   **If the passport is lost:** get a report from a Maldives police station (yourself or through the company); the police officer emails it to the High Commission, which checks it before issuing a new passport <sup>[136 (2024)](#o136)</sup>. The High Commission also has a sample application for collecting a passport deposited with Maldives Immigration <sup>[58](#o58)</sup>.
+   **If the passport is lost:** get a report from a Maldives police station (yourself or through the company); the police officer emails it to the High Commission, which checks it before issuing a new passport <sup>[137 (2024)](#o137)</sup>. The High Commission also has a sample application for collecting a passport deposited with Maldives Immigration <sup>[58](#o58)</sup>.
 
    > **Need to know**
    > - How long does a passport applied for in Malé take to arrive in 2026?
    > - What is the e-passport fee in Malé now (USD 110 was the 2024 figure for the old passport)?
 
-2. <a id="high-commission-services-item-2"></a>**Get a Welfare Board membership card if you came without BMET clearance.** It gives the Welfare Board's help (body repatriation, Tk 3 lakh to a dead worker's family, Tk 35,000 for burial, scholarships, PKB loans) to workers who have no BMET smart card <sup>[148](#o148), [84](#o84)</sup>. You don't need it if you had a BMET smart card for your Maldives job <sup>[84](#o84)</sup>.
+2. <a id="high-commission-services-item-2"></a>**Get a Welfare Board membership card if you came without BMET clearance.** It gives the Welfare Board's help (body repatriation, Tk 3 lakh to a dead worker's family, Tk 35,000 for burial, scholarships, PKB loans) to workers who have no BMET smart card <sup>[149](#o149), [85](#o85)</sup>. You don't need it if you had a BMET smart card for your Maldives job <sup>[85](#o85)</sup>.
 
-   You'll need <sup>[84](#o84), [148](#o148), [136 (2024)](#o136)</sup>:
+   You'll need <sup>[85](#o85), [149](#o149), [137 (2024)](#o137)</sup>:
    - a valid Maldives work permit, ID card or visa copy;
    - passport copy;
    - 2 passport photos;
    - your nominee's ID copy;
    - USD 40.
 
-   1. Fill in the form at [portal.wewb.gov.bd](https://portal.wewb.gov.bd/) <sup>[84](#o84)</sup>.
-   2. Bring the printout, copies and fee to the Labour Welfare Wing, yourself or through someone <sup>[84](#o84), [136 (2024)](#o136)</sup>.
-   3. You usually get the card's soft copy within a week and the card later <sup>[136 (2024)](#o136)</sup>.
+   1. Fill in the form at [portal.wewb.gov.bd](https://portal.wewb.gov.bd/) <sup>[85](#o85)</sup>.
+   2. Bring the printout, copies and fee to the Labour Welfare Wing, yourself or through someone <sup>[85](#o85), [137 (2024)](#o137)</sup>.
+   3. You usually get the card's soft copy within a week and the card later <sup>[137 (2024)](#o137)</sup>.
 
    > **Need to know**
-   > - Is the membership fee USD 40 (High Commission page, December 2025) or USD 35 (FAQ and poster) <sup>[84](#o84), [136 (2024)](#o136)</sup>?
+   > - Is the membership fee USD 40 (High Commission page, December 2025) or USD 35 (FAQ and poster) <sup>[85](#o85), [137 (2024)](#o137)</sup>?
 
-3. <a id="high-commission-services-item-3"></a>**Go home without a valid passport: the travel permit.** The travel document (a 3-page passport) is for going home in an emergency when your passport has expired or is lost; it is valid once, only to Bangladesh, for 3 months <sup>[136 (2024)](#o136)</sup>.
+3. <a id="high-commission-services-item-3"></a>**Go home without a valid passport: the travel permit.** The travel document (a 3-page passport) is for going home in an emergency when your passport has expired or is lost; it is valid once, only to Bangladesh, for 3 months <sup>[137 (2024)](#o137)</sup>.
 
-   You'll need <sup>[136 (2024)](#o136), [144](#o144)</sup>:
-   - the application (sample on the High Commission's forms page) <sup>[163](#o163)</sup>;
+   You'll need <sup>[137 (2024)](#o137), [145](#o145)</sup>:
+   - the application (sample on the High Commission's forms page) <sup>[164](#o164)</sup>;
    - a passport, NID or birth certificate copy;
    - 1 passport-size and 1 stamp-size photo;
    - Maldives Immigration's voluntary return request form ("token") or immigration clearance copy;
-   - USD 13 cash <sup>[136 (2024)](#o136)</sup>.
+   - USD 13 cash <sup>[137 (2024)](#o137)</sup>.
 
-   It is ready in 5 to 7 days <sup>[136 (2024)](#o136)</sup>. Sample wording: "I came to the Maldives in [year] for work. I have no valid passport. I need to return to Bangladesh urgently because of [family/health] problems. I attach the required papers and fee and request a travel permit." <sup>[144](#o144)</sup>.
+   It is ready in 5 to 7 days <sup>[137 (2024)](#o137)</sup>. Sample wording: "I came to the Maldives in [year] for work. I have no valid passport. I need to return to Bangladesh urgently because of [family/health] problems. I attach the required papers and fee and request a travel permit." <sup>[145](#o145)</sup>.
 
    > **Need to know**
    > - How does a worker get Immigration's voluntary-return "token", at which counter, and is he detained when he asks for it?
 
-4. <a id="high-commission-services-item-4"></a>**Driving licence verification** (for a Maldives licence): apply with your Bangladesh licence, passport and visa copies and USD 11 cash; the letter usually comes within a week <sup>[136 (2024)](#o136)</sup>.
+4. <a id="high-commission-services-item-4"></a>**Driving licence verification** (for a Maldives licence): apply with your Bangladesh licence, passport and visa copies and USD 11 cash; the letter usually comes within a week <sup>[137 (2024)](#o137)</sup>.
 
-5. <a id="high-commission-services-item-5"></a>**Join Bangladesh's universal pension (Probash scheme).** The High Commission asks Bangladeshis abroad to register <sup>[58](#o58)</sup>. The National Pension Authority's Probash scheme is for Bangladeshis working abroad, paid in foreign currency, with the pension paid in taka from age 60 into the bank account or mobile wallet you give <sup>[164](#o164), [165](#o165)</sup>. Monthly contributions are Tk 1,000, 2,000, 5,000, 7,500 or 10,000; people who join between 18 and 50 pay until 60 <sup>[164](#o164), [166](#o166)</sup>. The amount depends on investment returns: after 10 years of paying, the projection is Tk 1,530 a month on Tk 1,000 up to Tk 15,302 on Tk 10,000 <sup>[166](#o166), [164](#o164)</sup>.
+5. <a id="high-commission-services-item-5"></a>**Join Bangladesh's universal pension (Probash scheme).** The High Commission asks Bangladeshis abroad to register <sup>[58](#o58)</sup>. The National Pension Authority's Probash scheme is for Bangladeshis working abroad, paid in foreign currency, with the pension paid in taka from age 60 into the bank account or mobile wallet you give <sup>[165](#o165), [166](#o166)</sup>. Monthly contributions are Tk 1,000, 2,000, 5,000, 7,500 or 10,000; people who join between 18 and 50 pay until 60 <sup>[165](#o165), [167](#o167)</sup>. The amount depends on investment returns: after 10 years of paying, the projection is Tk 1,530 a month on Tk 1,000 up to Tk 15,302 on Tk 10,000 <sup>[167](#o167), [165](#o165)</sup>.
 
-   1. Register at [upension.gov.bd](https://www.upension.gov.bd), choose Probash, and keep the pension ID and password it gives you <sup>[166](#o166)</sup>.
-   2. Pay from abroad in foreign currency by card or another legal banking channel; the government's remittance incentive is added to your account <sup>[165](#o165)</sup>.
-   3. Know the limits: you can't take money out before 60, only borrow up to 50% with the Authority's approval; if you die before 60, your nominee gets the whole amount back <sup>[165](#o165)</sup>.
+   1. Register at [upension.gov.bd](https://www.upension.gov.bd), choose Probash, and keep the pension ID and password it gives you <sup>[167](#o167)</sup>.
+   2. Pay from abroad in foreign currency by card or another legal banking channel; the government's remittance incentive is added to your account <sup>[166](#o166)</sup>.
+   3. Know the limits: you can't take money out before 60, only borrow up to 50% with the Authority's approval; if you die before 60, your nominee gets the whole amount back <sup>[166](#o166)</sup>.
 
-   Help: support@upension.gov.bd <sup>[166](#o166)</sup>.
+   Help: support@upension.gov.bd <sup>[167](#o167)</sup>.
 
    > **Need to know**
    > - Can a worker in Malé register for Probash with a passport only, without an NID, and which Maldivian banks or exchange houses can send the contribution?
@@ -2303,16 +2303,16 @@ The Bangladesh High Commission is at Plot 10982, Street 16, Nirolhu Magu, Hulhum
 
 ### 24.1 In the Maldives
 
-- **Bangladesh High Commission, Malé:** Plot 10982, Street 16, Nirolhu Magu, Hulhumalé; +960 3320859; mission.male@mofa.gov.bd <sup>[160 (2021)](#o160)</sup>. Sunday to Thursday 9 am to 5 pm <sup>[161 (2023)](#o161)</sup>. High Commissioner: Dr Md Nazmul Islam <sup>[58](#o58)</sup>. Hotline 3027953 <sup>[16](#o16)</sup>.
+- **Bangladesh High Commission, Malé:** Plot 10982, Street 16, Nirolhu Magu, Hulhumalé; +960 3320859; mission.male@mofa.gov.bd <sup>[161 (2021)](#o161)</sup>. Sunday to Thursday 9 am to 5 pm <sup>[162 (2023)](#o162)</sup>. High Commissioner: Dr Md Nazmul Islam <sup>[58](#o58)</sup>. Hotline 3027953 <sup>[16](#o16)</sup>.
   - Labour Welfare Wing hotline: +960 7648006 (WhatsApp) <sup>[58](#o58)</sup>.
-  - Labour Welfare Wing: Welfare Assistants Al Mamun Pathan, +960 3027961, and Mohammed Jashim Uddin, +960 3027962; labour.male@mofa.gov.bd <sup>[100](#o100)</sup>.
-  - Consular Wing (passports, travel permits): Md Ebad Ullah, +960 3027980, and Moynal Hossan, +960 3027991; consular.male@mofa.gov.bd <sup>[100](#o100)</sup>.
+  - Labour Welfare Wing: Welfare Assistants Al Mamun Pathan, +960 3027961, and Mohammed Jashim Uddin, +960 3027962; labour.male@mofa.gov.bd <sup>[101](#o101)</sup>.
+  - Consular Wing (passports, travel permits): Md Ebad Ullah, +960 3027980, and Moynal Hossan, +960 3027991; consular.male@mofa.gov.bd <sup>[101](#o101)</sup>.
 - **Department of Foreign Labour, Ministry of Homeland Security, Labour and Technology (work permits, Xpat):** 1485, xpat@home.gov.mv; H. Pamelia, Waterfront Building, Boduthakurufaanu Magu, Malé <sup>[5](#o5)</sup>.
-- **Labour Relations Authority (wage and rights complaints):** 332 8282, info@lra.gov.mv; online form at lra.gov.mv/submit-a-complaint-form <sup>[N54](#n54), [16](#o16), [94 (2019)](#o94)</sup>.
+- **Labour Relations Authority (wage and rights complaints):** 332 8282, info@lra.gov.mv; online form at lra.gov.mv/submit-a-complaint-form <sup>[N54](#n54), [16](#o16), [95 (2019)](#o95)</sup>.
 - **Maldives Police (crimes, trafficking, broker fraud):** 119 or 332-2111, investigations@police.gov.mv <sup>[16](#o16)</sup>.
-- **Maldives Immigration:** call centre 1434, 8.30 am to 2 pm, Sunday to Thursday, or 333-0444, info@immigration.gov.mv <sup>[120](#o120), [16](#o16)</sup>; 1st floor, Veelanaage, Ameer Ahmed Magu, Malé <sup>[120](#o120)</sup>. Permits section (special visas, extensions): permits@immigration.gov.mv, 9199157, 3330487 <sup>[133](#o133)</sup>. Detainee visits: ecdadmin@immigration.gov.mv <sup>[146](#o146)</sup>.
-- **Operation Kurangi (fingerprints):** 7690228, operation.kurangi@mohst.gov.mv <sup>[142](#o142)</sup>.
-- **Maldives Qualifications Authority:** Umar Zahir Office Building, 5th Floor, Orchid Maa Hingun, Hulhumalé; 3041831, 3041829 <sup>[109](#o109)</sup>.
+- **Maldives Immigration:** call centre 1434, 8.30 am to 2 pm, Sunday to Thursday, or 333-0444, info@immigration.gov.mv <sup>[121](#o121), [16](#o16)</sup>; 1st floor, Veelanaage, Ameer Ahmed Magu, Malé <sup>[121](#o121)</sup>. Permits section (special visas, extensions): permits@immigration.gov.mv, 9199157, 3330487 <sup>[134](#o134)</sup>. Detainee visits: ecdadmin@immigration.gov.mv <sup>[147](#o147)</sup>.
+- **Operation Kurangi (fingerprints):** 7690228, operation.kurangi@mohst.gov.mv <sup>[143](#o143)</sup>.
+- **Maldives Qualifications Authority:** Umar Zahir Office Building, 5th Floor, Orchid Maa Hingun, Hulhumalé; 3041831, 3041829 <sup>[110](#o110)</sup>.
 
 <a id="in-bangladesh-1"></a>
 
@@ -2320,7 +2320,7 @@ The Bangladesh High Commission is at Plot 10982, Street 16, Nirolhu Magu, Hulhum
 
 - **Probashi call centre (Welfare Board), 24 hours:** 16135, +8809610102030 from abroad <sup>[62](#o62)</sup>.
 - **BMET:** 89/2 Kakrail, Dhaka-1000 <sup>[49 (2021)](#o49)</sup>; Director (Emigration) +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[4](#o4)</sup>; OEP hotline 09614445271 <sup>[55](#o55)</sup>.
-- **Ministry of Expatriates' Welfare and Welfare Board:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Eskaton Garden, Dhaka <sup>[167](#o167), [168](#o168)</sup>; grievance officer adsadmin@probashi.gov.bd, 02-41030224 <sup>[149](#o149)</sup>.
+- **Ministry of Expatriates' Welfare and Welfare Board:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Eskaton Garden, Dhaka <sup>[168](#o168), [169](#o169)</sup>; grievance officer adsadmin@probashi.gov.bd, 02-41030224 <sup>[150](#o150)</sup>.
 - **PKB:** 16238, +880 9677-787878 <sup>[59](#o59)</sup>.
 - **Legal aid:** 16699 <sup>[63](#o63)</sup>.
 - **Passport helpline:** 16445 <sup>[73 (2023)](#o73)</sup>.
@@ -2409,100 +2409,101 @@ The Bangladesh High Commission is at Plot 10982, Street 16, Nirolhu Magu, Hulhum
 72. <a id="o72"></a>Security Services Division, Ministry of Home Affairs, 18 Feb 2025. [Circular: police verification relaxed for passports](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dip/2024/12/dde7e9c842ec4e4e9815fcf377688b71.pdf). Accessed 8 Nov 2026. Possibly outdated.
 73. <a id="o73"></a>Regional Passport Office, Natore, 26 Dec 2023. [Passport helpline](https://passport.natore.gov.bd/pages/news/697f6729c4774958d7c488ab). Accessed 8 Nov 2026. Possibly outdated.
 74. <a id="o74"></a>Bangladesh Police. [Online Police Clearance Certificate system](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 8 Nov 2026. Undated: possibly outdated.
-75. <a id="o75"></a>Ministry of Foreign Affairs, Bangladesh, 1 Oct 2026. [Citizen's Charter](https://mofa.gov.bd/pages/static-pages/694032e335ce18e1c0563e71). Accessed 8 Nov 2026.
-76. <a id="o76"></a>Ministry of Foreign Affairs, Bangladesh (e-Apostille). [Document Certification Authorities (chain of legalization)](https://mofa-servicedirectory.apostille.mygov.bd/chain-of-legalization). Accessed 8 Nov 2026. Undated: possibly outdated.
-77. <a id="o77"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 11 Oct 2026. [Xpat system home page](https://xpat.egov.mv/). Accessed 8 Nov 2026.
-78. <a id="o78"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 18 Aug 2026. [Work Permit Medical Examination Service Providers Registered at the Ministry](https://xpat.egov.mv/Home/ViewAnnouncement/88). Accessed 8 Nov 2026.
-79. <a id="o79"></a>Ministry of Homeland Security, Labour and Technology (Xpat). [Fingerprint Requirement](https://xpat.egov.mv/Home/RequiresFingerprint). Accessed 9 Nov 2026. Undated: possibly outdated.
-80. <a id="o80"></a>Feni Technical Training Centre (BMET), 3 Feb 2026. [Pre-departure orientation fee](https://ttcf.feni.gov.bd/pages/news/6990c038c4774958d7c7f30e). Accessed 8 Nov 2026.
-81. <a id="o81"></a>Bureau of Manpower, Employment and Training (BMET). [PDO certificate download](https://training.oep.gov.bd/pdo-certificate). Accessed 8 Nov 2026. Undated: possibly outdated.
-82. <a id="o82"></a>Ministry of Expatriates' Welfare and Overseas Employment, 20 Sep 2026. [Circular: Wage Earners' Welfare Board welfare fee re-fixed](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/5786d973-9426-4c21-acd0-d62583342517.pdf). Accessed 8 Nov 2026.
-83. <a id="o83"></a>Wage Earners' Welfare Board. [Membership / BMET clearance check (portal)](https://portal.wewb.gov.bd/bmet-wewbm-check). Accessed 8 Nov 2026. Undated: possibly outdated.
-84. <a id="o84"></a>High Commission of Bangladesh, Malé, 10 Dec 2025. [WEWB Membership](https://male.mofa.gov.bd/pages/static-pages/6952667335ce18e1c05a9362). Accessed 8 Nov 2026. Possibly outdated.
-85. <a id="o85"></a>Maldives Civil Aviation Authority, 15 Dec 2024. [Air Transport Circular AT 01/2024: Customs requirements for passenger and crew at entry, transit and departure](https://www.caa.gov.mv/attachments/mMHtTZLT0BWlXO8wUVGIlDnt7GQLOMAHSqIl4l5i.pdf). Accessed 8 Nov 2026. Possibly outdated.
-86. <a id="o86"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 23 Aug 2022. [Xpat System: Work Permit Medical user guide](https://xpat.egov.mv/Home/ViewAnnouncement/89). Accessed 8 Nov 2026. Possibly outdated.
-87. <a id="o87"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 4 Jan 2024. [Revised Work Permit Medical Requirements and Related Procedures](https://xpat.egov.mv/downloads/medical_requirement_details_v2.pdf). Accessed 8 Nov 2026. Possibly outdated.
-88. <a id="o88"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 18 Feb 2021. [Expatriate Health Insurance Requirements](https://xpat.egov.mv/Home/ViewAnnouncement/65). Accessed 8 Nov 2026. Possibly outdated.
-89. <a id="o89"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 22 Mar 2021. [Registered Work Permit Medical Insurance Service Providers](https://xpat.egov.mv/Home/ViewAnnouncement/68). Accessed 8 Nov 2026. Possibly outdated.
-90. <a id="o90"></a>Maldives Qualifications Authority (Government Gazette). [Application Form for Qualification Recognition/Validation (for Foreigners) F1b-Rev2019](https://storage.googleapis.com/gazette.gov.mv/docs/iulaan/29374.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-91. <a id="o91"></a>The President's Office (Maldives), 1 Sep 2024. [The President ratifies the 8th amendment to the Employment Act](https://presidency.gov.mv/Press/Article/31469). Accessed 8 Nov 2026. Possibly outdated.
-92. <a id="o92"></a>The President's Office (Maldives), 14 Mar 2026. [President ratifies 9th Amendment to the Employment Act](https://presidency.gov.mv/Press/Article/36329). Accessed 8 Nov 2026.
-93. <a id="o93"></a>Ministry of Homeland Security, Labour and Technology (Maldives), 24 May 2026. [User declaration: system notification (Xpat system, Regulation 2025/R-120)](https://xpat.egov.mv/Home/ViewAnnouncement/164). Accessed 8 Nov 2026.
-94. <a id="o94"></a>Labour Relations Authority (Maldives), 12 Sep 2019. [Submit a Complaint Form](https://lra.gov.mv/submit-a-complaint-form/). Accessed 8 Nov 2026. Possibly outdated.
-95. <a id="o95"></a>High Commission of Bangladesh, Malé, Labour Welfare Wing. [Sample Demand Letter and Sample Power of Attorney](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-male-mofa/2024/12/56f0004af17b4dd0a7dce195ae35f5a2.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-96. <a id="o96"></a>Maldives Immigration, 6 Sep 2026. [Dependent Visa](https://immigration.gov.mv/visa/dependent). Accessed 8 Nov 2026.
-97. <a id="o97"></a>Maldives Immigration, 10 Sep 2026. [Sponsorship Declaration](https://immigration.gov.mv/visa/sponsorship-declaration). Accessed 8 Nov 2026.
-98. <a id="o98"></a>Maldives Immigration. [Maldives Immigration Act 2007 (Law No. 1/2007), English translation](https://www.immigration.gov.mv/api/download-files/file/The-Maldives_Immigration-Act-2007-English.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-99. <a id="o99"></a>The President's Office (Maldives), 6 Dec 2025. [President ratifies the Third Amendment to the Drugs Act](https://presidency.gov.mv/Press/Article/35837). Accessed 8 Nov 2026. Possibly outdated.
-100. <a id="o100"></a>High Commission of Bangladesh, Malé, 4 Sep 2025. [Wing Wise Contacts](https://male.mofa.gov.bd/pages/static-pages/695266b035ce18e1c05aacc6). Accessed 8 Nov 2026. Possibly outdated.
-101. <a id="o101"></a>Ministry of Homeland Security, Labour and Technology (Maldives), 12 Jan 2026. [Xpat System User Guide: Mass Legalization Program](https://xpat.egov.mv/Home/ViewAnnouncement/159). Accessed 8 Nov 2026.
-102. <a id="o102"></a>Maldives Immigration. [Passports of absconding or missing expatriates (held at Immigration)](https://www.immigration.gov.mv/api/download-files/file/List-of-Passports-held-at-Immigration.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-103. <a id="o103"></a>Maldives Immigration, 1 Jul 2020. [IM06 Retained Passport Receipt](https://www.immigration.gov.mv/api/download-files/file/IM06-Retained-Passport-Receipt.pdf). Accessed 8 Nov 2026. Possibly outdated.
-104. <a id="o104"></a>Ministry of Homeland Security, Labour and Technology (Maldives). [Xpat: Work Permit Verification](https://xpat.egov.mv/Home/WorkPermitVerify). Accessed 8 Nov 2026. Undated: possibly outdated.
-105. <a id="o105"></a>Ministry of Homeland Security, Labour and Technology (Maldives), 10 Sep 2026. [Work Permit Missing Withdrawal User Guide (Xpat system)](https://xpat.egov.mv/Home/ViewAnnouncement/167). Accessed 8 Nov 2026.
-106. <a id="o106"></a>Ministry of Economic Development (Maldives), 31 Jan 2021. [Regulation on Employment of Foreigners in the Maldives (2021/R-16), English translation](https://trade.gov.mv/wp-content/uploads/Regulation-on-Foreign-Employment.pdf). Accessed 8 Nov 2026. Possibly outdated.
-107. <a id="o107"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 11 Oct 2026. [Xpat System Occupation Categorization](https://xpat.egov.mv/Home/ViewAnnouncement/170). Accessed 8 Nov 2026.
-108. <a id="o108"></a>Maldives Qualifications Authority. [Qualifications Recognition: Application Forms](https://mqa.gov.mv/en/qualification-recognition-forms). Accessed 8 Nov 2026. Undated: possibly outdated.
-109. <a id="o109"></a>Maldives Qualifications Authority. [Qualifications Recognition: Overview](https://mqa.gov.mv/en/qualifications-recognition-overview). Accessed 8 Nov 2026. Undated: possibly outdated.
-110. <a id="o110"></a>Ministry of Health, Maldives. [Maldives Medical and Dental Council](https://health.gov.mv/en/departments/maldives-medcal-and-dental-council). Accessed 9 Nov 2026. Undated: possibly outdated.
-111. <a id="o111"></a>BOESL (Bangladesh Overseas Employment and Services Limited). [Job in Maldives: doctors and other health practitioners](https://boesl.portal.gov.bd/sites/default/files/files/boesl.portal.gov.bd/notices/f8d4d808_3f4c_418e_9750_4465db8b26e5/Job%20in%20Maldives%204.pdf). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 18 Sep 2017: [https://web.archive.org/web/20170918211323/http://boesl.portal.gov.bd:80/sites/default/files/files/boesl.portal.gov.bd/notices/f8d4d808_3f4c_418e_9750_4465db8b26e5/Job%20in%20Maldives%204.pdf](https://web.archive.org/web/20170918211323/http://boesl.portal.gov.bd:80/sites/default/files/files/boesl.portal.gov.bd/notices/f8d4d808_3f4c_418e_9750_4465db8b26e5/Job%20in%20Maldives%204.pdf). Undated: possibly outdated.
-112. <a id="o112"></a>Maldives Medical and Dental Council, 1 Nov 2015. [Fees and Charges](https://mmdc.gov.mv/wp-content/uploads/Fees-And-Sturucture1.pdf). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 27 Feb 2026: [https://web.archive.org/web/20260227055514/https://mmdc.gov.mv/wp-content/uploads/Fees-And-Sturucture1.pdf](https://web.archive.org/web/20260227055514/https://mmdc.gov.mv/wp-content/uploads/Fees-And-Sturucture1.pdf). Possibly outdated.
-113. <a id="o113"></a>Ministry of Health, Maldives. [Maldives Nursing and Midwifery Council](https://health.gov.mv/en/departments/maldives-nursing-and-midwifery-council). Accessed 9 Nov 2026. Undated: possibly outdated.
-114. <a id="o114"></a>Maldives Nursing and Midwifery Council (Ministry of Health). [Registration and Licensing Criteria MNMC-DOC-2016-001-V2](https://health.gov.mv/storage/uploads/edYGyBol/g2o4sv5d.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-115. <a id="o115"></a>oneGov (Government of Maldives) / Ministry of Infrastructure, Housing and Urban Development, 5 Nov 2025. [Construction Industry Licensed Architect / Engineer Registration](https://one.gov.mv/support/guidelines/construction-industry-licensed-architect-engineer-registration-50). Accessed 9 Nov 2026. Possibly outdated.
-116. <a id="o116"></a>Ministry of Expatriates' Welfare and Overseas Employment, 26 Aug 2025. [Housekeeping training policy for women migrant workers 2023](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/e0eeac5e241d42ae9c371c106778d65a.pdf). Accessed 8 Nov 2026. Possibly outdated.
-117. <a id="o117"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 Sep 2025. [Approval for sending women domestic workers (21 agencies)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/8a41985149db47f88907870f3a49f02c.pdf). Accessed 8 Nov 2026. Possibly outdated.
-118. <a id="o118"></a>High Commission of Bangladesh, Malé. [Home page (notice ticker)](https://male.mofa.gov.bd/). Accessed 8 Nov 2026. Undated: possibly outdated.
-119. <a id="o119"></a>Maldives Immigration, 17 Aug 2026. [Traveller Declaration: FREE Self-Declaration Form](https://immigration.gov.mv/traveller-declaration). Accessed 8 Nov 2026.
-120. <a id="o120"></a>Maldives Immigration. [IMUGA portal home](https://imuga.immigration.gov.mv). Accessed 8 Nov 2026. Undated: possibly outdated.
-121. <a id="o121"></a>Maldives Immigration. [IMUGA: New Traveller Declaration](https://imuga.immigration.gov.mv/traveller/declaration). Accessed 8 Nov 2026. Undated: possibly outdated.
-122. <a id="o122"></a>Maldives Immigration, 24 Apr 2026. [Tourist Visa Extension Process Simplified Under Maldives 2.0 Initiative](https://immigration.gov.mv/news/8510). Accessed 8 Nov 2026.
-123. <a id="o123"></a>Maldives Immigration, 5 Mar 2021. [Illegal involvement of foreign nationals in activities that affect the future of local artists](https://www.immigration.gov.mv/news/3926). Accessed 8 Nov 2026. Possibly outdated.
-124. <a id="o124"></a>Maldives Immigration, 6 Sep 2026. [Business Visa](https://immigration.gov.mv/visa/business). Accessed 8 Nov 2026.
-125. <a id="o125"></a>Maldives Immigration, 7 Sep 2026. [Meeting Visa](https://immigration.gov.mv/visa/meeting). Accessed 8 Nov 2026.
-126. <a id="o126"></a>Maldives Immigration. [IM20 Permit Declaration Form](https://www.immigration.gov.mv/api/download-files/file/im20-permit-declaration.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-127. <a id="o127"></a>Maldives Immigration. [IM21 Sponsorship Declaration Form](https://www.immigration.gov.mv/api/download-files/file/im21-sponsorship-declaration-1.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-128. <a id="o128"></a>Maldives Immigration, 19 Oct 2026. [Marriage Visa](https://immigration.gov.mv/visa/marriage). Accessed 8 Nov 2026.
-129. <a id="o129"></a>Attorney General's Office, Maldives (mvlaw.gov.mv), 27 Dec 2004. [Family Act (Act No. 4/2000), English translation](https://old.mvlaw.gov.mv/pdf/translation/Family.pdf). Accessed 8 Nov 2026. Possibly outdated.
-130. <a id="o130"></a>The President's Office, Maldives. [Constitution of the Republic of Maldives 2008](https://storage.googleapis.com/presidency.gov.mv/Documents/ConstitutionOfMaldives.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-131. <a id="o131"></a>Maldives Immigration, 10 Sep 2026. [Resident Visa](https://immigration.gov.mv/visa/resident). Accessed 8 Nov 2026.
-132. <a id="o132"></a>The Maldives National University, 1 Oct 2026. [International Students](https://mnu.edu.mv/international-students/). Accessed 8 Nov 2026.
-133. <a id="o133"></a>Maldives Immigration. [IM22 Application for Special Visa](https://www.immigration.gov.mv/api/download-files/file/im22-application-for-special-visa.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-134. <a id="o134"></a>Bangladesh High Commission, Kuala Lumpur, 11 Aug 2026. [Consular Services](https://www.bdhckl.gov.bd/consular-services/). Accessed 8 Nov 2026.
-135. <a id="o135"></a>The President's Office, Maldives, 18 Dec 2022. [The President ratifies the Birth and Death Registration Act](https://presidency.gov.mv/Press/Article/27794). Accessed 8 Nov 2026. Possibly outdated.
-136. <a id="o136"></a>High Commission of Bangladesh, Malé, 29 May 2024. [FAQ](https://male.mofa.gov.bd/pages/static-pages/695266a235ce18e1c05aa78b). Accessed 8 Nov 2026. Possibly outdated.
-137. <a id="o137"></a>Finance Division, Ministry of Finance, Bangladesh, 1 Jun 2026. [National Budget Speech FY2026-27](https://customs.gov.bd/files/BudgetSpeech_2026_2027_E.pdf). Accessed 8 Nov 2026.
-138. <a id="o138"></a>Maldives Inland Revenue Authority (MIRA), 16 Jan 2017. [Remittance Tax Regulation 2016/R-86 (unofficial translation, consolidated 16 Jan 2017)](https://mira.gov.mv/Legislations/View/remittance-tax-regulation-consolidated). Accessed 9 Nov 2026. Possibly outdated.
-139. <a id="o139"></a>Department of National Savings, Bangladesh, 14 Apr 2026. [Wage Earner Development Bond](https://nationalsavings.gov.bd/pages/static-pages/6922dfd3933eb65569e242e9). Accessed 8 Nov 2026.
-140. <a id="o140"></a>Ministry of Homeland Security, Labour and Technology (Maldives). [Xpat: Check whether an employee needs to enrol fingerprints](https://xpat.egov.mv/Home/RequiresFingerprint). Accessed 8 Nov 2026. Undated: possibly outdated.
-141. <a id="o141"></a>Ministry of Homeland Security, Labour and Technology (Maldives). [Xpat: Regularization Verification](https://xpat.egov.mv/Home/RegularizationVerify). Accessed 8 Nov 2026. Undated: possibly outdated.
-142. <a id="o142"></a>Ministry of Homeland Security, Labour and Technology (Maldives). [Operation KURAN'GI: additional information and FAQ (Xpat system)](https://xpat.egov.mv/downloads/Kurangi_operation_additional_information.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-143. <a id="o143"></a>Maldives Immigration, 9 May 2026. [Phase Three of Operation Kurangi, targeting expatriates without biometric data, was held today](https://www.immigration.gov.mv/news/8556). Accessed 8 Nov 2026.
-144. <a id="o144"></a>High Commission of Bangladesh, Malé. [Sample Travel Permit application (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-male-mofa/2024/12/891b110e9bb24d34bdd0f1f96dffb4d3.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-145. <a id="o145"></a>Ministry of Homeland Security, Labour and Technology (Maldives), 24 Aug 2021. [Employee Self Requested Work Permit Cancellation Form](https://xpat.egov.mv/Home/ViewAnnouncement/81). Accessed 8 Nov 2026. Possibly outdated.
-146. <a id="o146"></a>Maldives Immigration. [IM11 Detainee Visitation Request Form](https://www.immigration.gov.mv/api/download-files/file/im11-detainee-visitation-request-form.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-147. <a id="o147"></a>Maldives Immigration. [IM10 Legal Representation Request Form](https://www.immigration.gov.mv/api/download-files/file/im10-legal-representation-request-form.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-148. <a id="o148"></a>High Commission of Bangladesh, Malé. [Poster: Wage Earners' Welfare Board membership](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-male-mofa/2024/12/b404bab4a9094b509652d91ec6cd739f.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-149. <a id="o149"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 8 Nov 2026.
-150. <a id="o150"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 8 Nov 2026.
-151. <a id="o151"></a>Maldives Customs Service. [Cash Declaration (online form)](https://www.customs.gov.mv/CashDeclaration/Index). Accessed 9 Nov 2026. Undated: possibly outdated.
-152. <a id="o152"></a>National Board of Revenue, Bangladesh (Bangladesh Gazette), 3 Jun 2025. [Non-Tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71-Customs)](https://nbr.gov.bd/uploads/sros/%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%9F%E0%A6%95_%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80_%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%87%E0%A6%9C_%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB.pdf). Accessed 8 Nov 2026. Possibly outdated.
-153. <a id="o153"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 8 Nov 2026. Undated: possibly outdated.
-154. <a id="o154"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 8 Nov 2026.
-155. <a id="o155"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 8 Nov 2026.
-156. <a id="o156"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 8 Nov 2026.
-157. <a id="o157"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 8 Nov 2026.
-158. <a id="o158"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 8 Nov 2026.
-159. <a id="o159"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 8 Nov 2026. Undated: possibly outdated.
-160. <a id="o160"></a>High Commission of Bangladesh, Malé, 12 Sep 2021. [Address and Phone Number](https://male.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a9268). Accessed 8 Nov 2026. Possibly outdated.
-161. <a id="o161"></a>High Commission of Bangladesh, Malé, 9 Apr 2023. [Office Time](https://male.mofa.gov.bd/pages/static-pages/695266b935ce18e1c05aafb8). Accessed 8 Nov 2026. Possibly outdated.
-162. <a id="o162"></a>High Commission of Bangladesh, Malé, 25 Nov 2024. [e passport](https://male.mofa.gov.bd/pages/static-pages/6952668235ce18e1c05a9abd). Accessed 8 Nov 2026. Possibly outdated.
-163. <a id="o163"></a>High Commission of Bangladesh, Malé, 14 Aug 2025. [Download forms](https://male.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a92c4). Accessed 8 Nov 2026. Possibly outdated.
-164. <a id="o164"></a>National Pension Authority, Bangladesh. [Universal pension schemes and projected monthly pension (Bangla)](https://www.upension.gov.bd/Public/Packages). Accessed 8 Nov 2026. Undated: possibly outdated.
-165. <a id="o165"></a>National Pension Authority, Bangladesh. [Help desk: frequently asked questions (Bangla)](https://www.upension.gov.bd/Public/HelpDesk). Accessed 8 Nov 2026. Undated: possibly outdated.
-166. <a id="o166"></a>National Pension Authority, Bangladesh. [Universal Pension Scheme (brief, English)](https://www.upension.gov.bd/Public/PensionBriefEn). Accessed 8 Nov 2026. Undated: possibly outdated.
-167. <a id="o167"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 May 2025. [Office address](https://probashi.gov.bd/pages/static-pages/694032ef35ce18e1c05646cf). Accessed 8 Nov 2026. Possibly outdated.
-168. <a id="o168"></a>Wage Earners' Welfare Board, 16 Sep 2026. [Citizen's Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 8 Nov 2026.
+75. <a id="o75"></a>Bangladesh Police. [Online Police Clearance Certificate: notice on the fee and VAT from 21 December 2026](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 17 Dec 2026. Undated: possibly outdated.
+76. <a id="o76"></a>Ministry of Foreign Affairs, Bangladesh, 1 Oct 2026. [Citizen's Charter](https://mofa.gov.bd/pages/static-pages/694032e335ce18e1c0563e71). Accessed 8 Nov 2026.
+77. <a id="o77"></a>Ministry of Foreign Affairs, Bangladesh (e-Apostille). [Document Certification Authorities (chain of legalization)](https://mofa-servicedirectory.apostille.mygov.bd/chain-of-legalization). Accessed 8 Nov 2026. Undated: possibly outdated.
+78. <a id="o78"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 11 Oct 2026. [Xpat system home page](https://xpat.egov.mv/). Accessed 8 Nov 2026.
+79. <a id="o79"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 18 Aug 2026. [Work Permit Medical Examination Service Providers Registered at the Ministry](https://xpat.egov.mv/Home/ViewAnnouncement/88). Accessed 8 Nov 2026.
+80. <a id="o80"></a>Ministry of Homeland Security, Labour and Technology (Xpat). [Fingerprint Requirement](https://xpat.egov.mv/Home/RequiresFingerprint). Accessed 9 Nov 2026. Undated: possibly outdated.
+81. <a id="o81"></a>Feni Technical Training Centre (BMET), 3 Feb 2026. [Pre-departure orientation fee](https://ttcf.feni.gov.bd/pages/news/6990c038c4774958d7c7f30e). Accessed 8 Nov 2026.
+82. <a id="o82"></a>Bureau of Manpower, Employment and Training (BMET). [PDO certificate download](https://training.oep.gov.bd/pdo-certificate). Accessed 8 Nov 2026. Undated: possibly outdated.
+83. <a id="o83"></a>Ministry of Expatriates' Welfare and Overseas Employment, 20 Sep 2026. [Circular: Wage Earners' Welfare Board welfare fee re-fixed](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/5786d973-9426-4c21-acd0-d62583342517.pdf). Accessed 8 Nov 2026.
+84. <a id="o84"></a>Wage Earners' Welfare Board. [Membership / BMET clearance check (portal)](https://portal.wewb.gov.bd/bmet-wewbm-check). Accessed 8 Nov 2026. Undated: possibly outdated.
+85. <a id="o85"></a>High Commission of Bangladesh, Malé, 10 Dec 2025. [WEWB Membership](https://male.mofa.gov.bd/pages/static-pages/6952667335ce18e1c05a9362). Accessed 8 Nov 2026. Possibly outdated.
+86. <a id="o86"></a>Maldives Civil Aviation Authority, 15 Dec 2024. [Air Transport Circular AT 01/2024: Customs requirements for passenger and crew at entry, transit and departure](https://www.caa.gov.mv/attachments/mMHtTZLT0BWlXO8wUVGIlDnt7GQLOMAHSqIl4l5i.pdf). Accessed 8 Nov 2026. Possibly outdated.
+87. <a id="o87"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 23 Aug 2022. [Xpat System: Work Permit Medical user guide](https://xpat.egov.mv/Home/ViewAnnouncement/89). Accessed 8 Nov 2026. Possibly outdated.
+88. <a id="o88"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 4 Jan 2024. [Revised Work Permit Medical Requirements and Related Procedures](https://xpat.egov.mv/downloads/medical_requirement_details_v2.pdf). Accessed 8 Nov 2026. Possibly outdated.
+89. <a id="o89"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 18 Feb 2021. [Expatriate Health Insurance Requirements](https://xpat.egov.mv/Home/ViewAnnouncement/65). Accessed 8 Nov 2026. Possibly outdated.
+90. <a id="o90"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 22 Mar 2021. [Registered Work Permit Medical Insurance Service Providers](https://xpat.egov.mv/Home/ViewAnnouncement/68). Accessed 8 Nov 2026. Possibly outdated.
+91. <a id="o91"></a>Maldives Qualifications Authority (Government Gazette). [Application Form for Qualification Recognition/Validation (for Foreigners) F1b-Rev2019](https://storage.googleapis.com/gazette.gov.mv/docs/iulaan/29374.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+92. <a id="o92"></a>The President's Office (Maldives), 1 Sep 2024. [The President ratifies the 8th amendment to the Employment Act](https://presidency.gov.mv/Press/Article/31469). Accessed 8 Nov 2026. Possibly outdated.
+93. <a id="o93"></a>The President's Office (Maldives), 14 Mar 2026. [President ratifies 9th Amendment to the Employment Act](https://presidency.gov.mv/Press/Article/36329). Accessed 8 Nov 2026.
+94. <a id="o94"></a>Ministry of Homeland Security, Labour and Technology (Maldives), 24 May 2026. [User declaration: system notification (Xpat system, Regulation 2025/R-120)](https://xpat.egov.mv/Home/ViewAnnouncement/164). Accessed 8 Nov 2026.
+95. <a id="o95"></a>Labour Relations Authority (Maldives), 12 Sep 2019. [Submit a Complaint Form](https://lra.gov.mv/submit-a-complaint-form/). Accessed 8 Nov 2026. Possibly outdated.
+96. <a id="o96"></a>High Commission of Bangladesh, Malé, Labour Welfare Wing. [Sample Demand Letter and Sample Power of Attorney](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-male-mofa/2024/12/56f0004af17b4dd0a7dce195ae35f5a2.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+97. <a id="o97"></a>Maldives Immigration, 6 Sep 2026. [Dependent Visa](https://immigration.gov.mv/visa/dependent). Accessed 8 Nov 2026.
+98. <a id="o98"></a>Maldives Immigration, 10 Sep 2026. [Sponsorship Declaration](https://immigration.gov.mv/visa/sponsorship-declaration). Accessed 8 Nov 2026.
+99. <a id="o99"></a>Maldives Immigration. [Maldives Immigration Act 2007 (Law No. 1/2007), English translation](https://www.immigration.gov.mv/api/download-files/file/The-Maldives_Immigration-Act-2007-English.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+100. <a id="o100"></a>The President's Office (Maldives), 6 Dec 2025. [President ratifies the Third Amendment to the Drugs Act](https://presidency.gov.mv/Press/Article/35837). Accessed 8 Nov 2026. Possibly outdated.
+101. <a id="o101"></a>High Commission of Bangladesh, Malé, 4 Sep 2025. [Wing Wise Contacts](https://male.mofa.gov.bd/pages/static-pages/695266b035ce18e1c05aacc6). Accessed 8 Nov 2026. Possibly outdated.
+102. <a id="o102"></a>Ministry of Homeland Security, Labour and Technology (Maldives), 12 Jan 2026. [Xpat System User Guide: Mass Legalization Program](https://xpat.egov.mv/Home/ViewAnnouncement/159). Accessed 8 Nov 2026.
+103. <a id="o103"></a>Maldives Immigration. [Passports of absconding or missing expatriates (held at Immigration)](https://www.immigration.gov.mv/api/download-files/file/List-of-Passports-held-at-Immigration.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+104. <a id="o104"></a>Maldives Immigration, 1 Jul 2020. [IM06 Retained Passport Receipt](https://www.immigration.gov.mv/api/download-files/file/IM06-Retained-Passport-Receipt.pdf). Accessed 8 Nov 2026. Possibly outdated.
+105. <a id="o105"></a>Ministry of Homeland Security, Labour and Technology (Maldives). [Xpat: Work Permit Verification](https://xpat.egov.mv/Home/WorkPermitVerify). Accessed 8 Nov 2026. Undated: possibly outdated.
+106. <a id="o106"></a>Ministry of Homeland Security, Labour and Technology (Maldives), 10 Sep 2026. [Work Permit Missing Withdrawal User Guide (Xpat system)](https://xpat.egov.mv/Home/ViewAnnouncement/167). Accessed 8 Nov 2026.
+107. <a id="o107"></a>Ministry of Economic Development (Maldives), 31 Jan 2021. [Regulation on Employment of Foreigners in the Maldives (2021/R-16), English translation](https://trade.gov.mv/wp-content/uploads/Regulation-on-Foreign-Employment.pdf). Accessed 8 Nov 2026. Possibly outdated.
+108. <a id="o108"></a>Ministry of Homeland Security, Labour and Technology (Xpat), 11 Oct 2026. [Xpat System Occupation Categorization](https://xpat.egov.mv/Home/ViewAnnouncement/170). Accessed 8 Nov 2026.
+109. <a id="o109"></a>Maldives Qualifications Authority. [Qualifications Recognition: Application Forms](https://mqa.gov.mv/en/qualification-recognition-forms). Accessed 8 Nov 2026. Undated: possibly outdated.
+110. <a id="o110"></a>Maldives Qualifications Authority. [Qualifications Recognition: Overview](https://mqa.gov.mv/en/qualifications-recognition-overview). Accessed 8 Nov 2026. Undated: possibly outdated.
+111. <a id="o111"></a>Ministry of Health, Maldives. [Maldives Medical and Dental Council](https://health.gov.mv/en/departments/maldives-medcal-and-dental-council). Accessed 9 Nov 2026. Undated: possibly outdated.
+112. <a id="o112"></a>BOESL (Bangladesh Overseas Employment and Services Limited). [Job in Maldives: doctors and other health practitioners](https://boesl.portal.gov.bd/sites/default/files/files/boesl.portal.gov.bd/notices/f8d4d808_3f4c_418e_9750_4465db8b26e5/Job%20in%20Maldives%204.pdf). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 18 Sep 2017: [https://web.archive.org/web/20170918211323/http://boesl.portal.gov.bd:80/sites/default/files/files/boesl.portal.gov.bd/notices/f8d4d808_3f4c_418e_9750_4465db8b26e5/Job%20in%20Maldives%204.pdf](https://web.archive.org/web/20170918211323/http://boesl.portal.gov.bd:80/sites/default/files/files/boesl.portal.gov.bd/notices/f8d4d808_3f4c_418e_9750_4465db8b26e5/Job%20in%20Maldives%204.pdf). Undated: possibly outdated.
+113. <a id="o113"></a>Maldives Medical and Dental Council, 1 Nov 2015. [Fees and Charges](https://mmdc.gov.mv/wp-content/uploads/Fees-And-Sturucture1.pdf). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 27 Feb 2026: [https://web.archive.org/web/20260227055514/https://mmdc.gov.mv/wp-content/uploads/Fees-And-Sturucture1.pdf](https://web.archive.org/web/20260227055514/https://mmdc.gov.mv/wp-content/uploads/Fees-And-Sturucture1.pdf). Possibly outdated.
+114. <a id="o114"></a>Ministry of Health, Maldives. [Maldives Nursing and Midwifery Council](https://health.gov.mv/en/departments/maldives-nursing-and-midwifery-council). Accessed 9 Nov 2026. Undated: possibly outdated.
+115. <a id="o115"></a>Maldives Nursing and Midwifery Council (Ministry of Health). [Registration and Licensing Criteria MNMC-DOC-2016-001-V2](https://health.gov.mv/storage/uploads/edYGyBol/g2o4sv5d.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+116. <a id="o116"></a>oneGov (Government of Maldives) / Ministry of Infrastructure, Housing and Urban Development, 5 Nov 2025. [Construction Industry Licensed Architect / Engineer Registration](https://one.gov.mv/support/guidelines/construction-industry-licensed-architect-engineer-registration-50). Accessed 9 Nov 2026. Possibly outdated.
+117. <a id="o117"></a>Ministry of Expatriates' Welfare and Overseas Employment, 26 Aug 2025. [Housekeeping training policy for women migrant workers 2023](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/e0eeac5e241d42ae9c371c106778d65a.pdf). Accessed 8 Nov 2026. Possibly outdated.
+118. <a id="o118"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 Sep 2025. [Approval for sending women domestic workers (21 agencies)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/8a41985149db47f88907870f3a49f02c.pdf). Accessed 8 Nov 2026. Possibly outdated.
+119. <a id="o119"></a>High Commission of Bangladesh, Malé. [Home page (notice ticker)](https://male.mofa.gov.bd/). Accessed 8 Nov 2026. Undated: possibly outdated.
+120. <a id="o120"></a>Maldives Immigration, 17 Aug 2026. [Traveller Declaration: FREE Self-Declaration Form](https://immigration.gov.mv/traveller-declaration). Accessed 8 Nov 2026.
+121. <a id="o121"></a>Maldives Immigration. [IMUGA portal home](https://imuga.immigration.gov.mv). Accessed 8 Nov 2026. Undated: possibly outdated.
+122. <a id="o122"></a>Maldives Immigration. [IMUGA: New Traveller Declaration](https://imuga.immigration.gov.mv/traveller/declaration). Accessed 8 Nov 2026. Undated: possibly outdated.
+123. <a id="o123"></a>Maldives Immigration, 24 Apr 2026. [Tourist Visa Extension Process Simplified Under Maldives 2.0 Initiative](https://immigration.gov.mv/news/8510). Accessed 8 Nov 2026.
+124. <a id="o124"></a>Maldives Immigration, 5 Mar 2021. [Illegal involvement of foreign nationals in activities that affect the future of local artists](https://www.immigration.gov.mv/news/3926). Accessed 8 Nov 2026. Possibly outdated.
+125. <a id="o125"></a>Maldives Immigration, 6 Sep 2026. [Business Visa](https://immigration.gov.mv/visa/business). Accessed 8 Nov 2026.
+126. <a id="o126"></a>Maldives Immigration, 7 Sep 2026. [Meeting Visa](https://immigration.gov.mv/visa/meeting). Accessed 8 Nov 2026.
+127. <a id="o127"></a>Maldives Immigration. [IM20 Permit Declaration Form](https://www.immigration.gov.mv/api/download-files/file/im20-permit-declaration.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+128. <a id="o128"></a>Maldives Immigration. [IM21 Sponsorship Declaration Form](https://www.immigration.gov.mv/api/download-files/file/im21-sponsorship-declaration-1.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+129. <a id="o129"></a>Maldives Immigration, 19 Oct 2026. [Marriage Visa](https://immigration.gov.mv/visa/marriage). Accessed 8 Nov 2026.
+130. <a id="o130"></a>Attorney General's Office, Maldives (mvlaw.gov.mv), 27 Dec 2004. [Family Act (Act No. 4/2000), English translation](https://old.mvlaw.gov.mv/pdf/translation/Family.pdf). Accessed 8 Nov 2026. Possibly outdated.
+131. <a id="o131"></a>The President's Office, Maldives. [Constitution of the Republic of Maldives 2008](https://storage.googleapis.com/presidency.gov.mv/Documents/ConstitutionOfMaldives.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+132. <a id="o132"></a>Maldives Immigration, 10 Sep 2026. [Resident Visa](https://immigration.gov.mv/visa/resident). Accessed 8 Nov 2026.
+133. <a id="o133"></a>The Maldives National University, 1 Oct 2026. [International Students](https://mnu.edu.mv/international-students/). Accessed 8 Nov 2026.
+134. <a id="o134"></a>Maldives Immigration. [IM22 Application for Special Visa](https://www.immigration.gov.mv/api/download-files/file/im22-application-for-special-visa.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+135. <a id="o135"></a>Bangladesh High Commission, Kuala Lumpur, 11 Aug 2026. [Consular Services](https://www.bdhckl.gov.bd/consular-services/). Accessed 8 Nov 2026.
+136. <a id="o136"></a>The President's Office, Maldives, 18 Dec 2022. [The President ratifies the Birth and Death Registration Act](https://presidency.gov.mv/Press/Article/27794). Accessed 8 Nov 2026. Possibly outdated.
+137. <a id="o137"></a>High Commission of Bangladesh, Malé, 29 May 2024. [FAQ](https://male.mofa.gov.bd/pages/static-pages/695266a235ce18e1c05aa78b). Accessed 8 Nov 2026. Possibly outdated.
+138. <a id="o138"></a>Finance Division, Ministry of Finance, Bangladesh, 1 Jun 2026. [National Budget Speech FY2026-27](https://customs.gov.bd/files/BudgetSpeech_2026_2027_E.pdf). Accessed 8 Nov 2026.
+139. <a id="o139"></a>Maldives Inland Revenue Authority (MIRA), 16 Jan 2017. [Remittance Tax Regulation 2016/R-86 (unofficial translation, consolidated 16 Jan 2017)](https://mira.gov.mv/Legislations/View/remittance-tax-regulation-consolidated). Accessed 9 Nov 2026. Possibly outdated.
+140. <a id="o140"></a>Department of National Savings, Bangladesh, 14 Apr 2026. [Wage Earner Development Bond](https://nationalsavings.gov.bd/pages/static-pages/6922dfd3933eb65569e242e9). Accessed 8 Nov 2026.
+141. <a id="o141"></a>Ministry of Homeland Security, Labour and Technology (Maldives). [Xpat: Check whether an employee needs to enrol fingerprints](https://xpat.egov.mv/Home/RequiresFingerprint). Accessed 8 Nov 2026. Undated: possibly outdated.
+142. <a id="o142"></a>Ministry of Homeland Security, Labour and Technology (Maldives). [Xpat: Regularization Verification](https://xpat.egov.mv/Home/RegularizationVerify). Accessed 8 Nov 2026. Undated: possibly outdated.
+143. <a id="o143"></a>Ministry of Homeland Security, Labour and Technology (Maldives). [Operation KURAN'GI: additional information and FAQ (Xpat system)](https://xpat.egov.mv/downloads/Kurangi_operation_additional_information.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+144. <a id="o144"></a>Maldives Immigration, 9 May 2026. [Phase Three of Operation Kurangi, targeting expatriates without biometric data, was held today](https://www.immigration.gov.mv/news/8556). Accessed 8 Nov 2026.
+145. <a id="o145"></a>High Commission of Bangladesh, Malé. [Sample Travel Permit application (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-male-mofa/2024/12/891b110e9bb24d34bdd0f1f96dffb4d3.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+146. <a id="o146"></a>Ministry of Homeland Security, Labour and Technology (Maldives), 24 Aug 2021. [Employee Self Requested Work Permit Cancellation Form](https://xpat.egov.mv/Home/ViewAnnouncement/81). Accessed 8 Nov 2026. Possibly outdated.
+147. <a id="o147"></a>Maldives Immigration. [IM11 Detainee Visitation Request Form](https://www.immigration.gov.mv/api/download-files/file/im11-detainee-visitation-request-form.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+148. <a id="o148"></a>Maldives Immigration. [IM10 Legal Representation Request Form](https://www.immigration.gov.mv/api/download-files/file/im10-legal-representation-request-form.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+149. <a id="o149"></a>High Commission of Bangladesh, Malé. [Poster: Wage Earners' Welfare Board membership](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-male-mofa/2024/12/b404bab4a9094b509652d91ec6cd739f.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+150. <a id="o150"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 8 Nov 2026.
+151. <a id="o151"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 8 Nov 2026.
+152. <a id="o152"></a>Maldives Customs Service. [Cash Declaration (online form)](https://www.customs.gov.mv/CashDeclaration/Index). Accessed 9 Nov 2026. Undated: possibly outdated.
+153. <a id="o153"></a>National Board of Revenue, Bangladesh (Bangladesh Gazette), 3 Jun 2025. [Non-Tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71-Customs)](https://nbr.gov.bd/uploads/sros/%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%9F%E0%A6%95_%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80_%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%87%E0%A6%9C_%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB.pdf). Accessed 8 Nov 2026. Possibly outdated.
+154. <a id="o154"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 8 Nov 2026. Undated: possibly outdated.
+155. <a id="o155"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 8 Nov 2026.
+156. <a id="o156"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 8 Nov 2026.
+157. <a id="o157"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 8 Nov 2026.
+158. <a id="o158"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 8 Nov 2026.
+159. <a id="o159"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 8 Nov 2026.
+160. <a id="o160"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 8 Nov 2026. Undated: possibly outdated.
+161. <a id="o161"></a>High Commission of Bangladesh, Malé, 12 Sep 2021. [Address and Phone Number](https://male.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a9268). Accessed 8 Nov 2026. Possibly outdated.
+162. <a id="o162"></a>High Commission of Bangladesh, Malé, 9 Apr 2023. [Office Time](https://male.mofa.gov.bd/pages/static-pages/695266b935ce18e1c05aafb8). Accessed 8 Nov 2026. Possibly outdated.
+163. <a id="o163"></a>High Commission of Bangladesh, Malé, 25 Nov 2024. [e passport](https://male.mofa.gov.bd/pages/static-pages/6952668235ce18e1c05a9abd). Accessed 8 Nov 2026. Possibly outdated.
+164. <a id="o164"></a>High Commission of Bangladesh, Malé, 14 Aug 2025. [Download forms](https://male.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a92c4). Accessed 8 Nov 2026. Possibly outdated.
+165. <a id="o165"></a>National Pension Authority, Bangladesh. [Universal pension schemes and projected monthly pension (Bangla)](https://www.upension.gov.bd/Public/Packages). Accessed 8 Nov 2026. Undated: possibly outdated.
+166. <a id="o166"></a>National Pension Authority, Bangladesh. [Help desk: frequently asked questions (Bangla)](https://www.upension.gov.bd/Public/HelpDesk). Accessed 8 Nov 2026. Undated: possibly outdated.
+167. <a id="o167"></a>National Pension Authority, Bangladesh. [Universal Pension Scheme (brief, English)](https://www.upension.gov.bd/Public/PensionBriefEn). Accessed 8 Nov 2026. Undated: possibly outdated.
+168. <a id="o168"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 May 2025. [Office address](https://probashi.gov.bd/pages/static-pages/694032ef35ce18e1c05646cf). Accessed 8 Nov 2026. Possibly outdated.
+169. <a id="o169"></a>Wage Earners' Welfare Board, 16 Sep 2026. [Citizen's Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 8 Nov 2026.
 
 <a id="needs-an-official-source"></a>
 

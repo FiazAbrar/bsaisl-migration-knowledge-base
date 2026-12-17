@@ -1,0 +1,10 @@
+European Commission, Visa statistics for consulates 2025 (rows for Bangladesh, columns as in the file)
+Schengen State | Country where consulate is located | Consulate | Airport transit visas (ATVs) applied for  |  ATVs issued (including multiple) | Multiple ATVs issued | ATVs not issued  | Not issued rate for ATVs | Uniform visas applied for | Total uniform visas issued (including MEV)   | Multiple entry uniform visas (MEVs) issued | Share of MEVs on total number of uniform visas issued | Total LTVs issued | Uniform visas not issued | Not issued rate for uniform visas | Total ATVs and uniform visas applied for | Total ATVs and uniform visas issued  (including multiple ATVs, MEVs and LTVs)  | Total ATVs and uniform visas not issued | Not issued rate for ATVs and uniform visas 
+Denmark | BANGLADESH | DHAKA | 1 | 0 | 0 | 1 | 1 | 2451 | 1548 | 334 | 0.2157622739018088 | 0 | 866 | 0.35874067937033971 | 2452 | 1548 | 867 | 0.35900621118012421 | 
+France | BANGLADESH | DHAKA | 0 | 0 | 0 | 0 |  | 4908 | 2526 | 426 | 0.16864608076009502 | 21 | 2283 | 0.47267080745341616 | 4908 | 2547 | 2283 | 0.47267080745341616 | 
+Germany | BANGLADESH | DHAKA | 0 | 0 | 0 | 0 |  | 5889 | 4058 | 4055 | 0.99926071956628881 | 5 | 1745 | 0.30044765840220383 | 5889 | 4063 | 1745 | 0.30044765840220383 | 
+Italy | BANGLADESH | DHAKA | 0 | 0 | 0 | 0 |  | 6521 | 2573 | 1410 | 0.54799844539448117 | 29 | 3948 | 0.60274809160305343 | 6521 | 2602 | 3948 | 0.60274809160305343 | 
+Netherlands | BANGLADESH | DHAKA | 2 | 1 | 1 | 1 | 0.5 | 515 | 267 | 113 | 0.42322097378277151 | 0 | 242 | 0.47544204322200395 | 517 | 268 | 243 | 0.47553816046966729 | 
+Spain | BANGLADESH | DHAKA | 1 | 1 | 0 | 0 | 0 | 3608 | 1977 | 254 | 0.12847749114820434 | 15 | 1303 | 0.39544764795144161 | 3609 | 1993 | 1303 | 0.39532766990291263 | 
+Sweden | BANGLADESH | DHAKA | 3 | 0 | 0 | 3 | 1 | 13462 | 3482 | 638 | 0.18322802986789202 | 4 | 10173 | 0.74478365912585109 | 13465 | 3486 | 10176 | 0.74483970136144051 | 
+Switzerland | BANGLADESH | DHAKA | 0 | 0 | 0 | 0 |  | 1288 | 911 | 146 | 0.16026344676180021 | 19 | 358 | 0.27795031055900621 | 1288 | 930 | 358 | 0.27795031055900621 | 

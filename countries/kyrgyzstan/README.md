@@ -2,7 +2,7 @@
 
 # Kyrgyzstan: migration guide
 
-Sources checked up to 23 Nov 2026.
+Sources checked up to 17 Dec 2026.
 
 How to go to Kyrgyzstan on a Bangladeshi passport, visa by visa, step by step. A raised number such as 3 is an official source; N3 is a news, NGO, research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed. "You'll need:" lists what to have before starting a procedure.
 
@@ -478,7 +478,7 @@ A company worker's Unified Permit is applied for by the employer, for a worker i
    - OEP registration: Tk 200 ([Step 1, item 1: Register on the OEP (Overseas Employment Platform)](#step-1-find-a-real-job-item-1)) <sup>[3](#o3)</sup>;
    - passport: Tk 4,025 to Tk 10,350 ([Step 4, item 1: Get an e-passport](#step-4-passport-police-clearance-and-certificates-item-1)) <sup>[58](#o58)</sup>;
    - apostille of certificates: Tk 200 a page ([Step 4, item 3: Apostille and translate any certificate the Kyrgyz side asks for](#step-4-passport-police-clearance-and-certificates-item-3)) <sup>[59](#o59)</sup>;
-   - police clearance, if asked: Tk 1,500 ([Step 4, item 2: Get a police clearance if the employer or agency asks for one](#step-4-passport-police-clearance-and-certificates-item-2)) <sup>[60](#o60)</sup>;
+   - police clearance, if asked: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) ([Step 4, item 2: Get a police clearance if the employer or agency asks for one](#step-4-passport-police-clearance-and-certificates-item-2)) <sup>[60](#o60), [61](#o61)</sup>;
    - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee and source tax of Tk 250 to Tk 1,200 ([Step 6, item 2: Get BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-2)) <sup>[39](#o39), [40](#o40), [4](#o4)</sup>.
 
    What people really pay, and to whom, is in Background (see ["What you pay, and what you earn and keep"](#what-you-pay-and-what-you-earn-and-keep)).
@@ -497,7 +497,7 @@ A company worker's Unified Permit is applied for by the employer, for a worker i
    - copies of your passport, visa and BMET card, and the contract if you have one;
    - two guarantors: one financially solvent, one a family member or close relative.
 
-   Women can take PKB's women's migration loan with one guarantor <sup>[61](#o61)</sup>. Apply at a branch or on mygov.bd, which sends application and tracking numbers by SMS; helpline 16238, or +880 9677-787878 from abroad <sup>[62 (2019)](#o62), [42](#o42)</sup>.
+   Women can take PKB's women's migration loan with one guarantor <sup>[62](#o62)</sup>. Apply at a branch or on mygov.bd, which sends application and tracking numbers by SMS; helpline 16238, or +880 9677-787878 from abroad <sup>[63 (2019)](#o63), [42](#o42)</sup>.
 
    > **Need to know**
    > - Does PKB lend against a Kyrgyz Unified Permit, which has no visa sticker?
@@ -505,7 +505,7 @@ A company worker's Unified Permit is applied for by the employer, for a worker i
 9. <a id="step-1-find-a-real-job-item-9"></a>**If an agency or broker takes your money,** complain in writing to BMET's Director General with your evidence (receipts, passport copy, messages); it is free and meant to be settled within 30 working days <sup>[4](#o4)</sup>. Hand it in at BMET, 89/2 Kakrail, Dhaka-1000 <sup>[56 (2021)](#o56)</sup>. Then, in this order:
 
    1. BMET's Additional Director General (Employment): 02-48321949, 01720105492, adgemp@bmet.gov.bd <sup>[4](#o4)</sup>.
-   2. The Ministry of Expatriates' Welfare's grievance officer: 02-41030224, 01712992086, adsadmin@probashi.gov.bd (30 working days) <sup>[63](#o63)</sup>.
+   2. The Ministry of Expatriates' Welfare's grievance officer: 02-41030224, 01712992086, adsadmin@probashi.gov.bd (30 working days) <sup>[64](#o64)</sup>.
    3. The Probashi call centre, 16135 <sup>[53](#o53)</sup>.
    4. For an unlicensed office, the police: Jannat Trade International had no legal papers to send workers abroad, a victim filed a case under the human trafficking law at Paltan police station, and the CID (Criminal Investigation Department) arrested the owner (see [Done to workers](#done-to-workers)) <sup>[N10 (2024)](#n10), [N50](#n50)</sup>.
 
@@ -526,7 +526,7 @@ A company worker's Unified Permit is applied for by the employer, for a worker i
    > - What minimum monthly wage must a Unified Permit application show for garment or construction work in 2026, and where is it published?
    > - Do Kyrgyz employers give Bangladeshi workers a copy of the statement letter before departure?
 
-2. <a id="step-2-the-job-offer-and-contract-item-2"></a>**Get the employment contract before the permit is filed, and read it.** The employer uploads the employment contract with its application, so the contract exists before the permit is issued <sup>[N3](#n3)</sup>. Documents on the portal must be in Kyrgyz or Russian or translated into one of them <sup>[8](#o8)</sup>. Get the contract from the agency at least 2 days before you go and check the job, employer, workplace, length, pay, leave and airfare against what you were promised <sup>[64 (2021)](#o64)</sup>. Check in particular:
+2. <a id="step-2-the-job-offer-and-contract-item-2"></a>**Get the employment contract before the permit is filed, and read it.** The employer uploads the employment contract with its application, so the contract exists before the permit is issued <sup>[N3](#n3)</sup>. Documents on the portal must be in Kyrgyz or Russian or translated into one of them <sup>[8](#o8)</sup>. Get the contract from the agency at least 2 days before you go and check the job, employer, workplace, length, pay, leave and airfare against what you were promised <sup>[65 (2021)](#o65)</sup>. Check in particular:
 
    - **Housing, food and medical care:** the inviting side pays for your keep and medical care unless you agree otherwise in writing <sup>[N45](#n45)</sup>. The garment association Legprom's director said in January 2026 that some employers break their contracts by not providing housing <sup>[N28](#n28)</sup>.
    - **How you are paid:** the employer must pay wages to a bank card, not in cash ([Step 7, item 4: Use the resident card as your bank card](#step-7-after-arrival-item-4)) <sup>[N54](#n54), [25](#o25)</sup>.
@@ -586,13 +586,13 @@ You do nothing at this step except send documents; the employer files everything
 
 ### 3.4 Step 4: Passport, police clearance and certificates
 
-1. <a id="step-4-passport-police-clearance-and-certificates-item-1"></a>**Get an e-passport** before the employer files, so the permit carries your exact details ([Step 2, item 3: Give the employer exactly what is in your passport](#step-2-the-job-offer-and-contract-item-3)) <sup>[24](#o24)</sup>. Over age 20 you need your NID, and you fill in the form exactly as on it <sup>[65](#o65)</sup>.
+1. <a id="step-4-passport-police-clearance-and-certificates-item-1"></a>**Get an e-passport** before the employer files, so the permit carries your exact details ([Step 2, item 3: Give the employer exactly what is in your passport](#step-2-the-job-offer-and-contract-item-3)) <sup>[24](#o24)</sup>. Over age 20 you need your NID, and you fill in the form exactly as on it <sup>[66](#o66)</sup>.
 
-   1. Fill in the form at [epassport.gov.bd](https://www.epassport.gov.bd/) and choose the passport office for your present address <sup>[65](#o65)</sup>.
+   1. Fill in the form at [epassport.gov.bd](https://www.epassport.gov.bd/) and choose the passport office for your present address <sup>[66](#o66)</sup>.
    2. Pay online through A-Challan, DGePay or ShurjoPay, or at any bank through A-Challan <sup>[58](#o58)</sup>. A 48-page passport costs Tk 4,025, Tk 6,325 or Tk 8,625 for 5 years and Tk 5,750, Tk 8,050 or Tk 10,350 for 10 years (regular, express, super express) <sup>[58](#o58)</sup>.
-   3. Go to the office with your original NID and any technical certificate <sup>[65](#o65)</sup>. With an online-verified NID there is no police verification, and delivery is within 15, 7 or 2 working days of enrolment <sup>[66](#o66), [58](#o58)</sup>.
+   3. Go to the office with your original NID and any technical certificate <sup>[66](#o66)</sup>. With an online-verified NID there is no police verification, and delivery is within 15, 7 or 2 working days of enrolment <sup>[67](#o67), [58](#o58)</sup>.
 
-   **If it is lost or stolen:** file a GD (general diary, a police report) at the nearest police station quickly, then re-apply with a copy of the old passport and the GD <sup>[65](#o65)</sup>. Passport helpline: 16445 (09666716445 from abroad), 24 hours <sup>[67 (2023)](#o67)</sup>. For a passport lost or expiring in Kyrgyzstan, see The Bangladesh Embassy in Tashkent <sup>[68](#o68)</sup>.
+   **If it is lost or stolen:** file a GD (general diary, a police report) at the nearest police station quickly, then re-apply with a copy of the old passport and the GD <sup>[66](#o66)</sup>. Passport helpline: 16445 (09666716445 from abroad), 24 hours <sup>[68 (2023)](#o68)</sup>. For a passport lost or expiring in Kyrgyzstan, see The Bangladesh Embassy in Tashkent <sup>[69](#o69)</sup>.
 
 2. <a id="step-4-passport-police-clearance-and-certificates-item-2"></a>**Get a police clearance if the employer or agency asks for one.**
 
@@ -600,7 +600,7 @@ You do nothing at this step except send documents; the employer files everything
 
    - a passport valid at least 3 months;
    - a present address that is one of the addresses in your passport;
-   - Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge.
+   - Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge <sup>[61](#o61)</sup>.
 
    1. Register at [pcc.police.gov.bd](https://pcc.police.gov.bd/), log in and click "Apply" <sup>[60](#o60)</sup>.
    2. Fill in your personal details and your present and permanent addresses; the police verify you at the present address <sup>[60](#o60)</sup>.
@@ -612,9 +612,9 @@ You do nothing at this step except send documents; the employer files everything
    > **Need to know**
    > - Does the Unified Permit application require a Bangladeshi police clearance?
 
-3. <a id="step-4-passport-police-clearance-and-certificates-item-3"></a>**Apostille and translate any certificate the Kyrgyz side asks for.** Documents issued abroad must carry an apostille (the international certificate under the Hague Apostille Convention) or consular legalisation, with a notarised translation into Kyrgyz or Russian <sup>[9](#o9)</sup>. Kyrgyzstan accepts the apostille that Bangladesh's MoFA (Ministry of Foreign Affairs) issues online, and for Kyrgyzstan no stamp at MoFA's consular counter is needed <sup>[69](#o69), [59](#o59)</sup>.
+3. <a id="step-4-passport-police-clearance-and-certificates-item-3"></a>**Apostille and translate any certificate the Kyrgyz side asks for.** Documents issued abroad must carry an apostille (the international certificate under the Hague Apostille Convention) or consular legalisation, with a notarised translation into Kyrgyz or Russian <sup>[9](#o9)</sup>. Kyrgyzstan accepts the apostille that Bangladesh's MoFA (Ministry of Foreign Affairs) issues online, and for Kyrgyzstan no stamp at MoFA's consular counter is needed <sup>[70](#o70), [59](#o59)</sup>.
 
-   1. Have the document verified by its issuer first: SSC and HSC (secondary and higher secondary school) certificates by the Education Board, then the Ministry of Education <sup>[70](#o70)</sup>. Experience certificates must first be attested by BMET or the Ministry of Expatriates' Welfare and notarised <sup>[59](#o59)</sup>.
+   1. Have the document verified by its issuer first: SSC and HSC (secondary and higher secondary school) certificates by the Education Board, then the Ministry of Education <sup>[71](#o71)</sup>. Experience certificates must first be attested by BMET or the Ministry of Expatriates' Welfare and notarised <sup>[59](#o59)</sup>.
    2. On [mygov.bd](https://www.mygov.bd/), register, choose the attestation service for your type of document, fill in the form and upload the document; it costs Tk 200 a page, paid online, and takes 5 working days <sup>[59](#o59)</sup>.
    3. An SMS tells you when the apostille is issued; download it from your mygov.bd account <sup>[59](#o59)</sup>.
 
@@ -634,10 +634,10 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
 
 **Check it is real:**
 
-1. <a id="work-visa-company-worker-item-1"></a>**On the portal.** On [evisa.e-gov.kg](https://www.evisa.e-gov.kg/) open Services, then Check status, and enter the reference number: it shows the status of the application <sup>[57](#o57), [71](#o71)</sup>.
+1. <a id="work-visa-company-worker-item-1"></a>**On the portal.** On [evisa.e-gov.kg](https://www.evisa.e-gov.kg/) open Services, then Check status, and enter the reference number: it shows the status of the application <sup>[57](#o57), [72](#o72)</sup>.
 2. <a id="step-5-the-work-visa-and-checking-it-is-real-item-2"></a>**The QR code.** The permit carries a QR code that can be read <sup>[8](#o8)</sup>.
 3. <a id="step-5-the-work-visa-and-checking-it-is-real-item-3"></a>**The details.** Your name and passport number, the employer, the type of work, the position and the period must match what you were promised; a permit from a different company is not the same job, and it cannot be moved to another employer <sup>[N63](#n63), [25](#o25)</sup>.
-4. <a id="step-5-the-work-visa-and-checking-it-is-real-item-4"></a>**Ask the MFA directly.** Visa Center hotline (WhatsApp): +996703428865; Consular Department 24-hour hotline: +996999312002; e-visa@mfa.gov.kg; 10 Togolok-Moldo Street, Bishkek; Monday to Friday, 9 am to 6 pm <sup>[72](#o72)</sup>. You can send this message <sup>[57](#o57), [24](#o24)</sup>:
+4. <a id="step-5-the-work-visa-and-checking-it-is-real-item-4"></a>**Ask the MFA directly.** Visa Center hotline (WhatsApp): +996703428865; Consular Department 24-hour hotline: +996999312002; e-visa@mfa.gov.kg; 10 Togolok-Moldo Street, Bishkek; Monday to Friday, 9 am to 6 pm <sup>[73](#o73)</sup>. You can send this message <sup>[57](#o57), [24](#o24)</sup>:
 
    "I am [name], Bangladeshi passport [number]. My employer [company name] applied for a Unified Permit for me, reference [code]. Please confirm it is approved, for which employer and position, and until what date."
 
@@ -653,7 +653,7 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
 
 ### 3.6 Step 6: Orientation, BMET clearance and the flight
 
-1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the compulsory 3-day pre-departure orientation (PDO)** at one of BMET's 70 training institutes; the institute sets the fee, paid against a money receipt, and Feni TTC says its fee is Tk 200 and to pay no more <sup>[4](#o4), [73](#o73)</sup>. Download your certificate at [training.oep.gov.bd/pdo-certificate](https://training.oep.gov.bd/pdo-certificate) with your passport or NID number and the captcha <sup>[74](#o74)</sup>.
+1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the compulsory 3-day pre-departure orientation (PDO)** at one of BMET's 70 training institutes; the institute sets the fee, paid against a money receipt, and Feni TTC says its fee is Tk 200 and to pay no more <sup>[4](#o4), [74](#o74)</sup>. Download your certificate at [training.oep.gov.bd/pdo-certificate](https://training.oep.gov.bd/pdo-certificate) with your passport or NID number and the captcha <sup>[75](#o75)</sup>.
 
 > **Need to know**
 > - Do Kyrgyz employers expect Bangladeshi workers to speak some Russian, and does any BMET centre teach it before departure?
@@ -661,7 +661,7 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
 2. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-2"></a>**Get BMET clearance (the smart card).**
 
    - **Through an agency (group visa):** the agency applies to BMET's emigration branch with the visa copy, the attested contract, your attested registration, a Tk 300 stamp-paper undertaking that the job is certain, and the pay orders; BMET clears within 3 working days once the visa is issued <sup>[4](#o4)</sup>.
-   - **On your own (single visa):** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO <sup>[4](#o4)</sup>. You'll need an application, the visa copy, the contract if you have one, an attested copy of your OEP registration, an undertaking on Tk 300 non-judicial stamp paper and the original pay order for the welfare fee and insurance; it takes 3 working days <sup>[4](#o4)</sup>. A woman on a single visa also needs a no-objection letter from her legal guardian on Tk 150 non-judicial stamp paper <sup>[64 (2021)](#o64)</sup>.
+   - **On your own (single visa):** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO <sup>[4](#o4)</sup>. You'll need an application, the visa copy, the contract if you have one, an attested copy of your OEP registration, an undertaking on Tk 300 non-judicial stamp paper and the original pay order for the welfare fee and insurance; it takes 3 working days <sup>[4](#o4)</sup>. A woman on a single visa also needs a no-objection letter from her legal guardian on Tk 150 non-judicial stamp paper <sup>[65 (2021)](#o65)</sup>.
 
    Your costs:
 
@@ -670,7 +670,7 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
    - clearance (smart card) fee: Tk 250 <sup>[4](#o4)</sup>;
    - source tax: Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa; Tk 400 on an unattested single visa, Tk 250 on an attested one <sup>[4](#o4)</sup>.
 
-   **Check it is real** at [portal.wewb.gov.bd/bmet-wewbm-check](https://portal.wewb.gov.bd/bmet-wewbm-check) with your passport number or membership ID and the captcha <sup>[75](#o75)</sup>. The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports check departing workers' smart cards <sup>[4](#o4)</sup>. In the Jannat Trade case, immigration at Dhaka airport found the visa, ticket and BMET card fake <sup>[N50](#n50)</sup>.
+   **Check it is real** at [portal.wewb.gov.bd/bmet-wewbm-check](https://portal.wewb.gov.bd/bmet-wewbm-check) with your passport number or membership ID and the captcha <sup>[76](#o76)</sup>. The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports check departing workers' smart cards <sup>[4](#o4)</sup>. In the Jannat Trade case, immigration at Dhaka airport found the visa, ticket and BMET card fake <sup>[N50](#n50)</sup>.
 
    **If it fails:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[4](#o4)</sup>.
 
@@ -682,20 +682,20 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
    > **Need to know**
    > - Which airlines and transit points do Kyrgyzstan-bound workers use in 2026, does the transit airport ask for anything, and what does a one-way ticket cost?
 
-4. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-4"></a>**Before you fly,** keep one set of copies at home and at least 3 with you, open at least 2 bank accounts (one yours, one a family member's), and never carry a packet whose contents you don't know <sup>[40](#o40)</sup>. Bangladesh has no embassy in Kyrgyzstan; save the numbers of the Embassy in Tashkent, Uzbekistan, which covers it: +99871 2556520, +99871 2551971, +99878 1209101 (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N80 (2024)](#n80), [76](#o76)</sup>.
+4. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-4"></a>**Before you fly,** keep one set of copies at home and at least 3 with you, open at least 2 bank accounts (one yours, one a family member's), and never carry a packet whose contents you don't know <sup>[40](#o40)</sup>. Bangladesh has no embassy in Kyrgyzstan; save the numbers of the Embassy in Tashkent, Uzbekistan, which covers it: +99871 2556520, +99871 2551971, +99878 1209101 (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N80 (2024)](#n80), [77](#o77)</sup>.
 
 <a id="step-7-after-arrival"></a>
 
 ### 3.7 Step 7: After arrival
 
-The first Unified Permit lasts up to 60 days; get registered at your address as soon as you arrive, and before the permit ends you or the employer that invited you applies for a resident card to extend your stay <sup>[N64](#n64), [77](#o77), [9](#o9)</sup>.
+The first Unified Permit lasts up to 60 days; get registered at your address as soon as you arrive, and before the permit ends you or the employer that invited you applies for a resident card to extend your stay <sup>[N64](#n64), [78](#o78), [9](#o9)</sup>.
 
 > **Need to know**
 > - Is there a Bangladeshi community association in Bishkek that helps new arrivals and stranded workers, and who runs it?
 
-1. <a id="step-7-after-arrival-item-1"></a>**Get registered at your address at once.** Bangladesh is not on the list of 92 countries whose citizens get a registration-free period, and you must register within 5 working days of entry <sup>[77](#o77), [8](#o8)</sup>. Whoever invites you must arrange your registration, and an employer that gives you company housing must register you <sup>[N45](#n45), [78](#o78)</sup>. You need not go to the office yourself unless the system has no record of your border crossing; registration is made on the passport you entered with <sup>[78](#o78)</sup>. The rules are in Cabinet Resolution No. 600 of 4 September 2026, and decree No. 337 moved registration from Kyzmat, the state service agency, to the Ministry of Labour <sup>[77](#o77), [11](#o11)</sup>.
+1. <a id="step-7-after-arrival-item-1"></a>**Get registered at your address at once.** Bangladesh is not on the list of 92 countries whose citizens get a registration-free period, and you must register within 5 working days of entry <sup>[78](#o78), [8](#o8)</sup>. Whoever invites you must arrange your registration, and an employer that gives you company housing must register you <sup>[N45](#n45), [79](#o79)</sup>. You need not go to the office yourself unless the system has no record of your border crossing; registration is made on the passport you entered with <sup>[79](#o79)</sup>. The rules are in Cabinet Resolution No. 600 of 4 September 2026, and decree No. 337 moved registration from Kyzmat, the state service agency, to the Ministry of Labour <sup>[78](#o78), [11](#o11)</sup>.
 
-   You'll need <sup>[78](#o78)</sup>:
+   You'll need <sup>[79](#o79)</sup>:
 
    - the host's petition (ходатайство, khodataystvo) naming the actual address where you live;
    - your valid passport with its visa;
@@ -704,18 +704,18 @@ The first Unified Permit lasts up to 60 days; get registered at your address as 
    - if the host does not own the flat or hostel, the owner's notarised consent;
    - a receipt for the state duty and registration fee.
 
-   1. The host applies through the ESUVM (Unified External Migration Accounting System) at any office of the population registration service, on the Online Registration of Foreign Citizens website, or in its mobile app <sup>[78](#o78)</sup>. Kyzmat ran Service Centres for Foreign Citizens in Bishkek at 121 Jumabek Street (Wedding Palace building) and in Osh at 211 Kurmanjan Datka Street, Monday to Friday, 9:00 to 18:00 <sup>[N81](#n81)</sup>.
-   2. The host pays the state duty and fee within 3 working days of getting the payment code, or the application is deleted; a fee is not refunded if registration is refused <sup>[78](#o78)</sup>.
-   3. An office registers you in 1 working day; an online application takes 3 working days, or 1 if urgent <sup>[78](#o78)</sup>. You get a registration slip, on paper or electronic, with a QR code that shows the registration <sup>[78](#o78)</sup>.
+   1. The host applies through the ESUVM (Unified External Migration Accounting System) at any office of the population registration service, on the Online Registration of Foreign Citizens website, or in its mobile app <sup>[79](#o79)</sup>. Kyzmat ran Service Centres for Foreign Citizens in Bishkek at 121 Jumabek Street (Wedding Palace building) and in Osh at 211 Kurmanjan Datka Street, Monday to Friday, 9:00 to 18:00 <sup>[N81](#n81)</sup>.
+   2. The host pays the state duty and fee within 3 working days of getting the payment code, or the application is deleted; a fee is not refunded if registration is refused <sup>[79](#o79)</sup>.
+   3. An office registers you in 1 working day; an online application takes 3 working days, or 1 if urgent <sup>[79](#o79)</sup>. You get a registration slip, on paper or electronic, with a QR code that shows the registration <sup>[79](#o79)</sup>.
 
-   Registration lasts as long as your Unified Permit or resident card <sup>[78](#o78)</sup>. At most one foreigner per 12 square metres of living space can be registered at a house or flat, close relatives excepted <sup>[78](#o78)</sup>. Workers who move from site to site or work in the mountains can be registered at the company's legal address <sup>[78](#o78)</sup>. After a change of address, passport, purpose or term of stay, re-register within 10 working days; if you are out of Kyrgyzstan for 30 days or more, the registration ends and must be done again <sup>[78](#o78)</sup>. If you register late, the office registers you only once the police have recorded the penalty for it <sup>[78](#o78)</sup>. Without a valid visa, or after more than 6 months with neither registration nor visa, you can't be registered at all <sup>[78](#o78)</sup>.
+   Registration lasts as long as your Unified Permit or resident card <sup>[79](#o79)</sup>. At most one foreigner per 12 square metres of living space can be registered at a house or flat, close relatives excepted <sup>[79](#o79)</sup>. Workers who move from site to site or work in the mountains can be registered at the company's legal address <sup>[79](#o79)</sup>. After a change of address, passport, purpose or term of stay, re-register within 10 working days; if you are out of Kyrgyzstan for 30 days or more, the registration ends and must be done again <sup>[79](#o79)</sup>. If you register late, the office registers you only once the police have recorded the penalty for it <sup>[79](#o79)</sup>. Without a valid visa, or after more than 6 months with neither registration nor visa, you can't be registered at all <sup>[79](#o79)</sup>.
 
    > **Need to know**
    > - How many days after entry must a Bangladeshi be registered: the e-Visa portal's 5 working days, or another period under Resolution No. 600?
    > - How much are the registration state duty and fee for a worker in 2026?
    > - Do employers in practice register Bangladeshi workers, or leave it to them?
 
-2. <a id="step-7-after-arrival-item-2"></a>**Get the medical papers for the resident card.** A resident card, and a long-term special work visa (type SW1 or SW2), needs a certificate of no HIV antibodies from the Republican Centre for control of blood-borne hepatitis and HIV, a medical certificate on form 086/U (форма 086/У) and a compulsory medical insurance policy <sup>[41](#o41), [9](#o9)</sup>. Under the pre-2025 rules the HIV certificate came from the Republican AIDS Center, 8 Logvinenko Street, Bishkek <sup>[79](#o79)</sup>. In March 2026 the GKNB broke up a Bishkek scheme selling form 086 certificates without any examination, used to extend the stay of mainly Pakistanis and Bangladeshis <sup>[N49](#n49)</sup>.
+2. <a id="step-7-after-arrival-item-2"></a>**Get the medical papers for the resident card.** A resident card, and a long-term special work visa (type SW1 or SW2), needs a certificate of no HIV antibodies from the Republican Centre for control of blood-borne hepatitis and HIV, a medical certificate on form 086/U (форма 086/У) and a compulsory medical insurance policy <sup>[41](#o41), [9](#o9)</sup>. Under the pre-2025 rules the HIV certificate came from the Republican AIDS Center, 8 Logvinenko Street, Bishkek <sup>[80](#o80)</sup>. In March 2026 the GKNB broke up a Bishkek scheme selling form 086 certificates without any examination, used to extend the stay of mainly Pakistanis and Bangladeshis <sup>[N49](#n49)</sup>.
 
    > **Need to know**
    > - Where in Bishkek and Jalal-Abad do Bangladeshi workers get the HIV test, form 086/U and the insurance policy, what does each cost, and who pays?
@@ -853,12 +853,12 @@ Taking someone's passport as security, or otherwise unlawfully, is fined 30 RP (
 
 #### 3.9.7 Probash pension (Bangladesh)
 
-Bangladesh's Probash pension, part of its Universal Pension Scheme, is open to Bangladeshis aged 18 to 50 <sup>[80](#o80)</sup>.
+Bangladesh's Probash pension, part of its Universal Pension Scheme, is open to Bangladeshis aged 18 to 50 <sup>[81](#o81)</sup>.
 
-1. <a id="probash-pension-bangladesh-item-1"></a>**Register online in your own name** at [upension.gov.bd](https://www.upension.gov.bd/), under Probash; no third person is involved <sup>[80](#o80)</sup>.
-2. <a id="probash-pension-bangladesh-item-2"></a>**Pay Tk 1,000, 2,000, 5,000, 7,500 or 10,000 a month,** by debit or credit card into a Sonali Bank account, 3, 9 or 12 months at a time; 2.5% is added when you pay from abroad in foreign currency <sup>[81](#o81), [80](#o80)</sup>.
+1. <a id="probash-pension-bangladesh-item-1"></a>**Register online in your own name** at [upension.gov.bd](https://www.upension.gov.bd/), under Probash; no third person is involved <sup>[81](#o81)</sup>.
+2. <a id="probash-pension-bangladesh-item-2"></a>**Pay Tk 1,000, 2,000, 5,000, 7,500 or 10,000 a month,** by debit or credit card into a Sonali Bank account, 3, 9 or 12 months at a time; 2.5% is added when you pay from abroad in foreign currency <sup>[82](#o82), [81](#o81)</sup>.
 
-What you get back: after 10 years of unbroken payments, a monthly pension into your bank from age 60 (Tk 1,000 a month for 20 years gives about Tk 4,927 a month); if you die, all you paid plus profit goes to your nominee <sup>[80](#o80), [81](#o81)</sup>.
+What you get back: after 10 years of unbroken payments, a monthly pension into your bank from age 60 (Tk 1,000 a month for 20 years gives about Tk 4,927 a month); if you die, all you paid plus profit goes to your nominee <sup>[81](#o81), [82](#o82)</sup>.
 
 > **Need to know**
 > - How can a worker in Kyrgyzstan pay the Probash pension with only a som bank card?
@@ -873,7 +873,7 @@ What you get back: after 10 years of unbroken payments, a monthly pension into y
 
 - **Unified Permit:** the first one lasts up to 60 days <sup>[N64](#n64), [9](#o9)</sup>.
 - **Resident card:** up to 1 year, renewable; it lets you live and work for up to 360 days at a time <sup>[N2](#n2), [N91](#n91), [9](#o9)</sup>.
-- **Your address registration** lasts as long as the permit or card ([Work visa: company worker](#work-visa-company-worker), [Step 7: After arrival](#step-7-after-arrival)) <sup>[78](#o78)</sup>.
+- **Your address registration** lasts as long as the permit or card ([Work visa: company worker](#work-visa-company-worker), [Step 7: After arrival](#step-7-after-arrival)) <sup>[79](#o79)</sup>.
 
 The law requires labour migrants to keep a permanent home outside Kyrgyzstan <sup>[N45](#n45)</sup>.
 
@@ -885,7 +885,7 @@ The law requires labour migrants to keep a permanent home outside Kyrgyzstan <su
 #### 3.10.2 Renewing
 
 1. <a id="renewing-item-1"></a>**The employer applies, online, before the current document runs out.** Renewal is filed by the inviting party that applied before, and you need not appear in person <sup>[9](#o9), [N2](#n2)</sup>. Under the 2025 rules (Resolution No. 367) it had to be filed at least 10 working days before expiry <sup>[N3](#n3), [N54](#n54)</sup>. Arranging your stay documents is the employer's duty ([Work visa: company worker](#work-visa-company-worker), [Step 3: The employer gets your work permit](#step-3-the-employer-gets-your-work-permit)) <sup>[N45](#n45)</sup>.
-2. <a id="renewing-item-2"></a>**Keep your passport valid:** a Kyrgyz visa needs a passport valid at least 6 months beyond the visa, with 2 free pages <sup>[8](#o8)</sup>. For a new passport, the Bangladesh Embassy in Tashkent charges workers USD 33 (about Tk 4,100) for a 48-page, 5-year e-passport and USD 55 (about Tk 6,800) for 10 years, and has taken applications from Bangladeshis living in Kyrgyzstan (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[82](#o82), [68](#o68), [2](#o2)</sup>.
+2. <a id="renewing-item-2"></a>**Keep your passport valid:** a Kyrgyz visa needs a passport valid at least 6 months beyond the visa, with 2 free pages <sup>[8](#o8)</sup>. For a new passport, the Bangladesh Embassy in Tashkent charges workers USD 33 (about Tk 4,100) for a 48-page, 5-year e-passport and USD 55 (about Tk 6,800) for 10 years, and has taken applications from Bangladeshis living in Kyrgyzstan (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[83](#o83), [69](#o69), [2](#o2)</sup>.
 3. <a id="renewing-item-3"></a>**Wait up to 10 working days** for the decision <sup>[9](#o9), [N76](#n76)</sup>.
 4. <a id="renewing-item-4"></a>**Check the new card:** scan its QR code and read the end date <sup>[N2](#n2)</sup>.
 
@@ -920,7 +920,7 @@ The law requires labour migrants to keep a permanent home outside Kyrgyzstan <su
 
 - **Temporary residence permit (вид на жительство):** for a foreigner staying over six months with a legal income, including work under a contract with a work permit; up to one year, renewable yearly for up to five years <sup>[N45](#n45)</sup>. Kyzmat, the state agency that registers foreigners, has issued it at its Service Centres for Foreign Citizens: 121 Jumabek Street, Bishkek (Wedding Palace building), and 211 Kurmanjan Datka Street, Osh; Monday to Friday, 9:00 to 18:00 <sup>[N81](#n81), [11](#o11)</sup>. Decree No. 337 moves residence permits, registration and citizenship matters from Kyzmat to a new Department for Migration Affairs in the Ministry of Labour, Social Security and Migration <sup>[11](#o11)</sup>.
 - **Immigrant (permanent) status:** decided within a yearly immigration quota, 400 people for 2026, within nine months, and needs a permanent source of income <sup>[N45](#n45), [N92](#n92)</sup>. Draft amendments of April 2026 proposed dropping this stage <sup>[N93](#n93)</sup>.
-- **Citizenship:** marrying a Kyrgyz citizen doesn't change your citizenship <sup>[83](#o83)</sup>. A recognised refugee can apply by a simplified procedure after 3 years ([Asylum](#asylum)) <sup>[12](#o12)</sup>.
+- **Citizenship:** marrying a Kyrgyz citizen doesn't change your citizenship <sup>[84](#o84)</sup>. A recognised refugee can apply by a simplified procedure after 3 years ([Asylum](#asylum)) <sup>[12](#o12)</sup>.
 
 > **Need to know**
 > - Has any Bangladeshi worker got a temporary residence permit or immigrant status in Kyrgyzstan?
@@ -970,7 +970,7 @@ It is free when a court has ordered expulsion <sup>[25](#o25)</sup>. Someone too
 - Unpaid fines don't stop it <sup>[26](#o26)</sup>. You pay its cost; if you can't, the employer or host who invited you pays, and only exceptionally the state <sup>[27](#o27)</sup>. Employers pay a guarantee fee of 50 RP (5,000 som, about Tk 7,100) per worker that funds this when the worker has no money <sup>[25](#o25), [26](#o26), [N66](#n66), [1](#o1), [N86](#n86)</sup>.
 - Expulsion for an offence brings a 2-year entry ban; after a prison sentence it is 5 years for less serious crimes, 10 for serious ones and life for especially serious ones <sup>[27](#o27)</sup>. No visa is issued until the ban ends <sup>[27](#o27)</sup>.
 
-In detention, the Ombudsman's (Akyikatchy's) free hotline, 115, is meant for people in closed institutions facing torture, violence or cruel treatment <sup>[84](#o84)</sup>. A returnee held over three months said detainees were made to stand for hours in the sun <sup>[N95](#n95), [N94](#n94)</sup>.
+In detention, the Ombudsman's (Akyikatchy's) free hotline, 115, is meant for people in closed institutions facing torture, violence or cruel treatment <sup>[85](#o85)</sup>. A returnee held over three months said detainees were made to stand for hours in the sun <sup>[N95](#n95), [N94](#n94)</sup>.
 
 > **Need to know**
 > - Where are the special centres for people awaiting expulsion, and does the Bangladesh Embassy in Tashkent visit them?
@@ -1028,8 +1028,8 @@ Crossing the state border illegally, for example into Kazakhstan without papers,
    > - How does a worker get a notary's order for unpaid wages, and what does it cost?
 4. <a id="if-you-arent-paid-item-4"></a>**The prosecutor's office,** which supervises the labour laws <sup>[45](#o45)</sup>.
 5. <a id="if-you-arent-paid-item-5"></a>**A court,** which you may also go to directly, after a compulsory mediation step <sup>[45](#o45)</sup>. A claim for harm to health from work, or over a refused or disputed accident report, goes straight to court <sup>[45](#o45)</sup>. Money claims found justified are paid in full <sup>[45](#o45)</sup>.
-6. <a id="if-you-arent-paid-item-6"></a>**The Ombudsman (Akyikatchy),** free: call 115, WhatsApp (0999) 000-115, write to the office, or use ombudsman.kg <sup>[84](#o84)</sup>.
-7. <a id="if-you-arent-paid-item-7"></a>**From the Bangladesh side:** email the Bangladesh Embassy in Tashkent, mission.tashkent@mofa.gov.bd ([The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)), and call the Probashi call centre, 16135 (free in Bangladesh) or +8809610102030 from abroad <sup>[76](#o76), [53](#o53)</sup>. BRAC says stranded migrants can contact its Migration Welfare Centre ([Contacts in Bangladesh](#contacts-in-bangladesh)) <sup>[N94](#n94)</sup>.
+6. <a id="if-you-arent-paid-item-6"></a>**The Ombudsman (Akyikatchy),** free: call 115, WhatsApp (0999) 000-115, write to the office, or use ombudsman.kg <sup>[85](#o85)</sup>.
+7. <a id="if-you-arent-paid-item-7"></a>**From the Bangladesh side:** email the Bangladesh Embassy in Tashkent, mission.tashkent@mofa.gov.bd ([The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)), and call the Probashi call centre, 16135 (free in Bangladesh) or +8809610102030 from abroad <sup>[77](#o77), [53](#o53)</sup>. BRAC says stranded migrants can contact its Migration Welfare Centre ([Contacts in Bangladesh](#contacts-in-bangladesh)) <sup>[N94](#n94)</sup>.
 
 **Employers on the bad list:** the MFA keeps a Register of Bad-Faith Employers for unpaid wages, worse working conditions or not paying a worker's way home; a listed employer stays on it for a year <sup>[25](#o25)</sup>.
 
@@ -1061,7 +1061,7 @@ Crossing the state border illegally, for example into Kazakhstan without papers,
 
 #### 3.13.2 Going home on leave
 
-Annual leave is 28 paid days (Hours, rest and leave) <sup>[45](#o45)</sup>. If you are out of Kyrgyzstan for 30 days or more, your address registration ends automatically and must be done again when you return <sup>[78](#o78), [N98](#n98)</sup>.
+Annual leave is 28 paid days (Hours, rest and leave) <sup>[45](#o45)</sup>. If you are out of Kyrgyzstan for 30 days or more, your address registration ends automatically and must be done again when you return <sup>[79](#o79), [N98](#n98)</sup>.
 
 > **Need to know**
 > - Does the resident card let a worker leave and re-enter Kyrgyzstan for home leave without a new visa?
@@ -1075,7 +1075,7 @@ Annual leave is 28 paid days (Hours, rest and leave) <sup>[45](#o45)</sup>. If y
 3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**Leave within 30 days** of the job ending, on your Unified Permit ([If you lose your job](#if-you-lose-your-job)) <sup>[25](#o25)</sup>.
 4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Overstayed?** You need the paid exit visa ([What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[25](#o25), [49](#o49)</sup>.
 5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**Too ill to travel alone?** Ask for the free emergency exit visa (type E) <sup>[25](#o25), [8](#o8)</sup>.
-6. <a id="leaving-at-the-end-of-the-job-item-6"></a>**Cash.** What you may take out of Kyrgyzstan and bring into Bangladesh: Coming home <sup>[85 (2024)](#o85)</sup>.
+6. <a id="leaving-at-the-end-of-the-job-item-6"></a>**Cash.** What you may take out of Kyrgyzstan and bring into Bangladesh: Coming home <sup>[86 (2024)](#o86)</sup>.
 
 > **Need to know**
 > - Do Kyrgyz employers actually pay Bangladeshi workers' tickets home?
@@ -1090,7 +1090,7 @@ Your spouse, children under 18 and dependent parents can come on a family visa (
 
 ## 4 Other work routes
 
-Besides a job with one employer (see [Work visa: company worker](#work-visa-company-worker)), the rules open three narrow routes, and close one that people ask about <sup>[N3](#n3), [86](#o86), [9](#o9), [N65](#n65)</sup>.
+Besides a job with one employer (see [Work visa: company worker](#work-visa-company-worker)), the rules open three narrow routes, and close one that people ask about <sup>[N3](#n3), [87](#o87), [9](#o9), [N65](#n65)</sup>.
 
 <a id="working-for-more-than-one-employer"></a>
 
@@ -1105,7 +1105,7 @@ Under the 2025 rules (Resolution No. 367) a foreign worker could work for up to 
 
 ### 4.2 Self-employed (individual entrepreneur)
 
-A foreigner registered in Kyrgyzstan as an individual entrepreneur (индивидуальный предприниматель, a sole trader) applies for the Unified Permit himself, by a statement letter giving the activity, the place and the position <sup>[86](#o86)</sup>. Registering as an individual entrepreneur does not by itself give someone from outside the EAEU (Eurasian Economic Union) the right to work <sup>[N5](#n5)</sup>.
+A foreigner registered in Kyrgyzstan as an individual entrepreneur (индивидуальный предприниматель, a sole trader) applies for the Unified Permit himself, by a statement letter giving the activity, the place and the position <sup>[87](#o87)</sup>. Registering as an individual entrepreneur does not by itself give someone from outside the EAEU (Eurasian Economic Union) the right to work <sup>[N5](#n5)</sup>.
 
 > **Need to know**
 > - Can a Bangladeshi register as an individual entrepreneur from abroad or on a visit visa, and what does the self-employed Unified Permit cost?
@@ -1173,16 +1173,16 @@ Bangladeshis have had trouble getting this visa. Over 150 Bangladeshi medical st
 
 ### 5.2 Step 2: Plan for BMDC registration before you go
 
-To practise in Bangladesh, a doctor with a foreign degree must pass the Registration Qualifying Examination (RQE) of the BMDC (Bangladesh Medical and Dental Council), open only to graduates whose degree is considered equivalent to a Bangladeshi MBBS or BDS <sup>[87 (2016)](#o87)</sup>. The exam follows the Bangladesh MBBS curriculum: true/false questions with 4 stems each, 100 marks in 1 hour 40 minutes, 0.25 marks for each right answer and 0.06 taken off for each wrong or double answer <sup>[88](#o88)</sup>. Passing leads, where the case requires it, to provisional registration for internship, and to full registration after the internship <sup>[87 (2016)](#o87)</sup>.
+To practise in Bangladesh, a doctor with a foreign degree must pass the Registration Qualifying Examination (RQE) of the BMDC (Bangladesh Medical and Dental Council), open only to graduates whose degree is considered equivalent to a Bangladeshi MBBS or BDS <sup>[88 (2016)](#o88)</sup>. The exam follows the Bangladesh MBBS curriculum: true/false questions with 4 stems each, 100 marks in 1 hour 40 minutes, 0.25 marks for each right answer and 0.06 taken off for each wrong or double answer <sup>[89](#o89)</sup>. Passing leads, where the case requires it, to provisional registration for internship, and to full registration after the internship <sup>[88 (2016)](#o88)</sup>.
 
 What the RQE asks for shapes what you keep during your studies:
-- BMDC's Eligibility Certificate, original and copy <sup>[89 (2018)](#o89)</sup>;
-- the graduation certificate, transcripts and university testimonial, attested by the embassy of the country where you studied and again by Bangladesh's Ministry of Foreign Affairs <sup>[89 (2018)](#o89)</sup>;
-- a passport copy with the visas that prove you stayed abroad during the course, so keep every old passport <sup>[89 (2018)](#o89)</sup>;
-- the education ministry's listing showing the university's name <sup>[89 (2018)](#o89)</sup>;
-- a processing fee of Tk 8,000 in cash or by pay order to BMDC <sup>[89 (2018)](#o89)</sup>.
+- BMDC's Eligibility Certificate, original and copy <sup>[90 (2018)](#o90)</sup>;
+- the graduation certificate, transcripts and university testimonial, attested by the embassy of the country where you studied and again by Bangladesh's Ministry of Foreign Affairs <sup>[90 (2018)](#o90)</sup>;
+- a passport copy with the visas that prove you stayed abroad during the course, so keep every old passport <sup>[90 (2018)](#o90)</sup>;
+- the education ministry's listing showing the university's name <sup>[90 (2018)](#o90)</sup>;
+- a processing fee of Tk 8,000 in cash or by pay order to BMDC <sup>[90 (2018)](#o90)</sup>.
 
-The application is made online at payment.bmdc.org.bd <sup>[88](#o88)</sup>. No college is obliged to give a foreign graduate an internship, and some colleges outside Dhaka have demanded Tk 80,000 to 1 lakh for one <sup>[N107 (2017)](#n107)</sup>.
+The application is made online at payment.bmdc.org.bd <sup>[89](#o89)</sup>. No college is obliged to give a foreign graduate an internship, and some colleges outside Dhaka have demanded Tk 80,000 to 1 lakh for one <sup>[N107 (2017)](#n107)</sup>.
 
 > **Need to know**
 > - How do you apply for BMDC's Eligibility Certificate (form, fee, office), and must it be obtained before leaving for a 2026-27 admission?
@@ -1193,12 +1193,12 @@ The application is made online at payment.bmdc.org.bd <sup>[88](#o88)</sup>. No 
 ### 5.3 Step 3: The study visa
 
 You'll need:
-- a scan of your passport, valid at least 6 months after the visa ends, with 2 free pages <sup>[9](#o9), [71](#o71)</sup>;
+- a scan of your passport, valid at least 6 months after the visa ends, with 2 free pages <sup>[9](#o9), [72](#o72)</sup>;
 - the university head's written request, with the university's founding and registration documents <sup>[9](#o9)</sup>;
 - proof of the university's state and medical accreditation <sup>[9](#o9)</sup>;
 - any Bangladeshi document you submit, apostilled or consular-legalised, with a notarised translation into Kyrgyz or Russian <sup>[9](#o9)</sup>.
 
-1. <a id="step-3-the-study-visa-item-1"></a>**Apostille your certificates online.** Kyrgyzstan accepts Bangladesh's Apostille, and for it the Apostille from mygov.bd is enough, with no visit to the Foreign Ministry counter (see [Work visa: company worker](#work-visa-company-worker), [Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[69](#o69), [59](#o59)</sup>.
+1. <a id="step-3-the-study-visa-item-1"></a>**Apostille your certificates online.** Kyrgyzstan accepts Bangladesh's Apostille, and for it the Apostille from mygov.bd is enough, with no visit to the Foreign Ministry counter (see [Work visa: company worker](#work-visa-company-worker), [Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[70](#o70), [59](#o59)</sup>.
 2. <a id="step-3-the-study-visa-item-2"></a>**The university sends its request, and the visa is applied for on the e-visa portal** as in Visit visa, [Step 2: Apply on the e-visa portal](#step-2-apply-on-the-e-visa-portal) <sup>[9](#o9), [10](#o10), [N27](#n27)</sup>. An e-visa takes up to 5 working days <sup>[9](#o9)</sup>.
 
 > **Need to know**
@@ -1218,7 +1218,7 @@ You'll need:
 - medical certificate form 086/U and a compulsory medical insurance policy <sup>[9](#o9)</sup>;
 - electronic consent to open a special bank account <sup>[9](#o9)</sup>.
 
-The card itself is a plastic bank debit card with a QR code, and its issue and service fees follow the bank's tariffs <sup>[9](#o9)</sup>. A decision takes 10 working days; a refusal can be appealed in court, and reasons are not given <sup>[9](#o9)</sup>. If you move, change the address in your personal account <sup>[9](#o9)</sup>. Extending a single-entry study visa costs 352 som or USD 5 (about Tk 500 to 620) per 30 days, and a multiple-entry one 704 som or USD 10 (about Tk 1,000 to 1,240) <sup>[90](#o90), [1](#o1), [2](#o2)</sup>.
+The card itself is a plastic bank debit card with a QR code, and its issue and service fees follow the bank's tariffs <sup>[9](#o9)</sup>. A decision takes 10 working days; a refusal can be appealed in court, and reasons are not given <sup>[9](#o9)</sup>. If you move, change the address in your personal account <sup>[9](#o9)</sup>. Extending a single-entry study visa costs 352 som or USD 5 (about Tk 500 to 620) per 30 days, and a multiple-entry one 704 som or USD 10 (about Tk 1,000 to 1,240) <sup>[91](#o91), [1](#o1), [2](#o2)</sup>.
 
 > **Need to know**
 > - What does a student pay for the resident card in 2026, bank charges included?
@@ -1260,7 +1260,7 @@ On the night of 17-18 May 2024 mobs in Bishkek attacked foreign students and mig
 
 ## 6 Visit visa
 
-Kyrgyzstan has two short visit visas: the tourist visa (type TS, up to 30 days) and the business visa (type B, up to 90 days), which also covers medical treatment <sup>[9](#o9)</sup>. A transit visa (type TR), for passing through Kyrgyzstan to a third country, needs a ticket to your final destination or that country's visa or permit, is valid up to 3 calendar days, and costs 1,783 som or USD 25 (about Tk 2,500 to 3,100) <sup>[9](#o9), [90](#o90), [1](#o1), [2](#o2)</sup>. A business visa gives no right to work or earn money, people on tourist visas have no right to work, and inside Kyrgyzstan you can be issued a visa that matches your purpose, but not a tourist, transit or religious visa (see [Changing visa type](#changing-visa-type)) <sup>[9](#o9), [N70](#n70)</sup>. Every Bangladeshi needs a visa <sup>[7](#o7), [6](#o6)</sup>. Visas are issued by the MFA (Ministry of Foreign Affairs), Kyrgyz embassies and consulates, and online on the e-Visa portal, evisa.e-gov.kg <sup>[9](#o9), [10](#o10)</sup>. Bangladesh's Ministry of Expatriates' Welfare warns people not to go to work on a tourist or visit visa on a broker's promise <sup>[5](#o5)</sup>.
+Kyrgyzstan has two short visit visas: the tourist visa (type TS, up to 30 days) and the business visa (type B, up to 90 days), which also covers medical treatment <sup>[9](#o9)</sup>. A transit visa (type TR), for passing through Kyrgyzstan to a third country, needs a ticket to your final destination or that country's visa or permit, is valid up to 3 calendar days, and costs 1,783 som or USD 25 (about Tk 2,500 to 3,100) <sup>[9](#o9), [91](#o91), [1](#o1), [2](#o2)</sup>. A business visa gives no right to work or earn money, people on tourist visas have no right to work, and inside Kyrgyzstan you can be issued a visa that matches your purpose, but not a tourist, transit or religious visa (see [Changing visa type](#changing-visa-type)) <sup>[9](#o9), [N70](#n70)</sup>. Every Bangladeshi needs a visa <sup>[7](#o7), [6](#o6)</sup>. Visas are issued by the MFA (Ministry of Foreign Affairs), Kyrgyz embassies and consulates, and online on the e-Visa portal, evisa.e-gov.kg <sup>[9](#o9), [10](#o10)</sup>. Bangladesh's Ministry of Expatriates' Welfare warns people not to go to work on a tourist or visit visa on a broker's promise <sup>[5](#o5)</sup>.
 
 <a id="step-1-check-which-route-you-are-on"></a>
 
@@ -1277,7 +1277,7 @@ Kyrgyzstan has two short visit visas: the tourist visa (type TS, up to 30 days) 
    > - On evisa.e-gov.kg in November 2026, what does "Do I need visa?" show for Bangladesh: is the tourist e-visa open to self-application, or only with a tour company's letter?
    > - What does a Bishkek tour company charge a Bangladeshi for a tourist-visa letter, and must a tour be booked?
 
-3. <a id="step-1-check-which-route-you-are-on-item-3"></a>**For a business or medical visit,** a company registered in Kyrgyzstan (business) or a Kyrgyz medical institution (treatment) sends a written request, with its founding and registration documents or the treatment papers <sup>[9](#o9)</sup>. The MFA's invitation issued on that request (visa support, визовая поддержка) costs 352 som or USD 5 (about Tk 500 to 620) per person, is valid 30 calendar days, can be used once and can't be extended <sup>[90](#o90), [9](#o9), [1](#o1), [2](#o2)</sup>.
+3. <a id="step-1-check-which-route-you-are-on-item-3"></a>**For a business or medical visit,** a company registered in Kyrgyzstan (business) or a Kyrgyz medical institution (treatment) sends a written request, with its founding and registration documents or the treatment papers <sup>[9](#o9)</sup>. The MFA's invitation issued on that request (visa support, визовая поддержка) costs 352 som or USD 5 (about Tk 500 to 620) per person, is valid 30 calendar days, can be used once and can't be extended <sup>[91](#o91), [9](#o9), [1](#o1), [2](#o2)</sup>.
 4. <a id="step-1-check-which-route-you-are-on-item-4"></a>**If you mean to look for work, a visit visa won't do.** Work needs a Unified Permit (Единое разрешение, the electronic permit that combines the work visa and work permit), which the employer applies for on the e-Visa portal (see [Work visa: company worker](#work-visa-company-worker), [Step 3: The employer gets your work permit](#step-3-the-employer-gets-your-work-permit)) <sup>[9](#o9), [8](#o8), [N54](#n54)</sup>.
 
 <a id="step-2-apply-on-the-e-visa-portal"></a>
@@ -1285,32 +1285,32 @@ Kyrgyzstan has two short visit visas: the tourist visa (type TS, up to 30 days) 
 ### 6.2 Step 2: Apply on the e-visa portal
 
 You'll need:
-- a passport valid at least 6 months after the visa ends, with at least 2 free pages <sup>[71](#o71)</sup>;
+- a passport valid at least 6 months after the visa ends, with at least 2 free pages <sup>[72](#o72)</sup>;
 - a colour photo on a white background (35 x 45 mm) <sup>[9](#o9)</sup>;
-- scans of your documents, in Kyrgyz or Russian or translated into one of them <sup>[10](#o10), [71](#o71)</sup>;
+- scans of your documents, in Kyrgyz or Russian or translated into one of them <sup>[10](#o10), [72](#o72)</sup>;
 - for the simplified route, your Gulf or Brunei resident card <sup>[7](#o7)</sup>;
 - the inviting company's, clinic's or tour company's letter, if your route needs one <sup>[9](#o9)</sup>;
-- a debit or credit card; it need not be in your name <sup>[10](#o10), [71](#o71)</sup>.
+- a debit or credit card; it need not be in your name <sup>[10](#o10), [72](#o72)</sup>.
 
-1. <a id="step-2-apply-on-the-e-visa-portal-item-1"></a>**Check the rule for Bangladesh:** on evisa.e-gov.kg, the "Do I need visa?" tool shows, for your passport country, whether a visa is needed and how to get it <sup>[71](#o71)</sup>.
-2. <a id="step-2-apply-on-the-e-visa-portal-item-2"></a>**Fill in the form in English** <sup>[71](#o71)</sup>. Each traveller, children and infants included, needs a separate e-visa <sup>[10](#o10)</sup>.
-3. <a id="step-2-apply-on-the-e-visa-portal-item-3"></a>**Open the verification email within 72 hours,** or it expires <sup>[71](#o71)</sup>.
-4. <a id="step-2-apply-on-the-e-visa-portal-item-4"></a>**Pay by card** <sup>[10](#o10), [71](#o71)</sup>. The fees:
-   - single-entry visa of up to 1 month: 3,589 som or USD 50 (about Tk 5,100 to 6,200) <sup>[90](#o90), [1](#o1), [2](#o2)</sup>;
-   - multiple-entry visa of up to 1 month: 4,315 som or USD 60 (about Tk 6,100 to 7,500) <sup>[90](#o90), [1](#o1), [2](#o2)</sup>;
-   - extending a single-entry visa: 704 som or USD 10 (about Tk 1,000 to 1,240) per 30 days <sup>[90](#o90), [1](#o1), [2](#o2)</sup>;
-   - an e-visa issued within two working days: 200% more <sup>[90](#o90)</sup>.
+1. <a id="step-2-apply-on-the-e-visa-portal-item-1"></a>**Check the rule for Bangladesh:** on evisa.e-gov.kg, the "Do I need visa?" tool shows, for your passport country, whether a visa is needed and how to get it <sup>[72](#o72)</sup>.
+2. <a id="step-2-apply-on-the-e-visa-portal-item-2"></a>**Fill in the form in English** <sup>[72](#o72)</sup>. Each traveller, children and infants included, needs a separate e-visa <sup>[10](#o10)</sup>.
+3. <a id="step-2-apply-on-the-e-visa-portal-item-3"></a>**Open the verification email within 72 hours,** or it expires <sup>[72](#o72)</sup>.
+4. <a id="step-2-apply-on-the-e-visa-portal-item-4"></a>**Pay by card** <sup>[10](#o10), [72](#o72)</sup>. The fees:
+   - single-entry visa of up to 1 month: 3,589 som or USD 50 (about Tk 5,100 to 6,200) <sup>[91](#o91), [1](#o1), [2](#o2)</sup>;
+   - multiple-entry visa of up to 1 month: 4,315 som or USD 60 (about Tk 6,100 to 7,500) <sup>[91](#o91), [1](#o1), [2](#o2)</sup>;
+   - extending a single-entry visa: 704 som or USD 10 (about Tk 1,000 to 1,240) per 30 days <sup>[91](#o91), [1](#o1), [2](#o2)</sup>;
+   - an e-visa issued within two working days: 200% more <sup>[91](#o91)</sup>.
 5. <a id="step-2-apply-on-the-e-visa-portal-item-5"></a>**Wait:** an e-visa takes up to 5 working days, or up to 2 at the urgent rate <sup>[9](#o9)</sup>. The application also goes to the national security body for up to 4 working days (1 at the urgent rate) <sup>[9](#o9)</sup>. If the documents don't match or look doubtful, it may call the applicant or employer in, or phone to check the details <sup>[9](#o9)</sup>.
-6. <a id="step-2-apply-on-the-e-visa-portal-item-6"></a>**Print the e-visa** when it arrives by email <sup>[9](#o9)</sup>. Don't buy your air ticket before it is approved <sup>[71](#o71)</sup>.
+6. <a id="step-2-apply-on-the-e-visa-portal-item-6"></a>**Print the e-visa** when it arrives by email <sup>[9](#o9)</sup>. Don't buy your air ticket before it is approved <sup>[72](#o72)</sup>.
 
 To apply at a Kyrgyz embassy instead (the ambassador in New Delhi is also accredited to Bangladesh; see [Contacts in Bangladesh](#contacts-in-bangladesh)), bring the visa form, a 35 x 45 mm colour photo, proof of payment and the documents for your visa type; the embassy may also ask for a guarantee letter from your host to pay all costs of your stay and departure <sup>[9](#o9), [N114 (2022)](#n114)</sup>.
 
 > **Need to know**
 > - Does the e-Visa portal or its bank add a card or service charge on top of the 3,589 som consular fee for a 30-day single-entry e-visa?
 
-**Check it is real:** On evisa.e-gov.kg, Services, "Check status", enter your reference number <sup>[71](#o71)</sup>. At the border, show the same passport the visa was issued on: another passport does not let you cross <sup>[9](#o9)</sup>.
+**Check it is real:** On evisa.e-gov.kg, Services, "Check status", enter your reference number <sup>[72](#o72)</sup>. At the border, show the same passport the visa was issued on: another passport does not let you cross <sup>[9](#o9)</sup>.
 
-**If it fails:** The reasons for a refusal are not explained, and the fee is not refunded <sup>[9](#o9), [71](#o71)</sup>. If the portal returns your application for corrections, open Services, "Check the status", enter the reference number, correct the lines marked in red and submit <sup>[71](#o71)</sup>; do it within 30 calendar days or the application is annulled <sup>[9](#o9)</sup>. If you chose the wrong visa category, ask for a refund within 15 working days of the last return of the application <sup>[9](#o9)</sup>. After a refusal you may apply again once your documents are in order <sup>[7](#o7)</sup>. The e-visa helpline is +996 703 428 865 or +996 999 312 002 <sup>[71](#o71)</sup>.
+**If it fails:** The reasons for a refusal are not explained, and the fee is not refunded <sup>[9](#o9), [72](#o72)</sup>. If the portal returns your application for corrections, open Services, "Check the status", enter the reference number, correct the lines marked in red and submit <sup>[72](#o72)</sup>; do it within 30 calendar days or the application is annulled <sup>[9](#o9)</sup>. If you chose the wrong visa category, ask for a refund within 15 working days of the last return of the application <sup>[9](#o9)</sup>. After a refusal you may apply again once your documents are in order <sup>[7](#o7)</sup>. The e-visa helpline is +996 703 428 865 or +996 999 312 002 <sup>[72](#o72)</sup>.
 
 > **Need to know**
 > - Can a refused tourist, business, study or family visa be challenged in court, as a refused Unified Permit can?
@@ -1321,8 +1321,8 @@ To apply at a Kyrgyz embassy instead (the ambassador in New Delhi is also accred
 
 1. <a id="step-3-at-the-border-and-after-arrival-item-1"></a>**State your true purpose to the border officer:** it is recorded in the migration database <sup>[7](#o7)</sup>.
 2. <a id="step-3-at-the-border-and-after-arrival-item-2"></a>**Carry enough money for the stay and the trip home:** the visa's length can be cut if you lack it <sup>[9](#o9)</sup>.
-3. <a id="step-3-at-the-border-and-after-arrival-item-3"></a>**Get registered at your address within 5 working days of arrival** (see [Work visa: company worker](#work-visa-company-worker), [Step 7: After arrival](#step-7-after-arrival)) <sup>[71](#o71)</sup>. Registration runs for the period your host asks for, or until your visa ends <sup>[78](#o78)</sup>.
-4. <a id="step-3-at-the-border-and-after-arrival-item-4"></a>**Leave before the visa ends,** or extend it ([Step 2, item 4: Pay by card](#step-2-apply-on-the-e-visa-portal-item-4)) <sup>[90](#o90)</sup>. An overstayer leaves on an exit visa, valid up to 10 days (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[9](#o9)</sup>.
+3. <a id="step-3-at-the-border-and-after-arrival-item-3"></a>**Get registered at your address within 5 working days of arrival** (see [Work visa: company worker](#work-visa-company-worker), [Step 7: After arrival](#step-7-after-arrival)) <sup>[72](#o72)</sup>. Registration runs for the period your host asks for, or until your visa ends <sup>[79](#o79)</sup>.
+4. <a id="step-3-at-the-border-and-after-arrival-item-4"></a>**Leave before the visa ends,** or extend it ([Step 2, item 4: Pay by card](#step-2-apply-on-the-e-visa-portal-item-4)) <sup>[91](#o91)</sup>. An overstayer leaves on an exit visa, valid up to 10 days (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[9](#o9)</sup>.
 
 <a id="can-you-work-1"></a>
 
@@ -1335,7 +1335,7 @@ No. A business visa gives no right to work, run a business or earn income <sup>[
 ### 6.5 Scams
 
 - **Tourist visa sold as a job:** in 2024 CID (the Bangladesh Police's Criminal Investigation Department) arrested the owner of Jannat Trade International, which had only a tours and travel licence; it admitted sending six people to Kyrgyzstan on 59-day tourist visas, routed through Dubai on visit visas (see [Work visa: company worker](#work-visa-company-worker), Scams) <sup>[N50](#n50), [N35 (2024)](#n35)</sup>.
-- **Agent keeps the application:** if someone applies for you, get your own reference number and check the status yourself ([Step 2: Apply on the e-visa portal](#step-2-apply-on-the-e-visa-portal), Check it is real) <sup>[71](#o71)</sup>.
+- **Agent keeps the application:** if someone applies for you, get your own reference number and check the status yourself ([Step 2: Apply on the e-visa portal](#step-2-apply-on-the-e-visa-portal), Check it is real) <sup>[72](#o72)</sup>.
 
 <a id="family"></a>
 
@@ -1360,7 +1360,7 @@ A worker or student can bring a spouse, children under 18 and dependent parents 
 > - Is there a minimum salary or housing requirement for a worker sponsoring family, and what does a family resident card cost?
 > - Have any Bangladeshi workers in Kyrgyzstan brought family on an FF visa?
 
-**Spouse of a Kyrgyz citizen:** the relatives visa (type RL), valid up to 90 days, needs the Kyrgyz citizen's request with a scan of their passport and proof of their permanent residence, the marriage certificate, and a salary certificate or other proof of means; a resident card follows <sup>[9](#o9)</sup>. Marriage to a Kyrgyz citizen does not change either spouse's citizenship <sup>[83](#o83)</sup>. A foreign spouse or minor child of a Kyrgyz citizen who overstayed gets a one-time chance to regularise within 30 working days, with proof of kinship <sup>[7](#o7)</sup>.
+**Spouse of a Kyrgyz citizen:** the relatives visa (type RL), valid up to 90 days, needs the Kyrgyz citizen's request with a scan of their passport and proof of their permanent residence, the marriage certificate, and a salary certificate or other proof of means; a resident card follows <sup>[9](#o9)</sup>. Marriage to a Kyrgyz citizen does not change either spouse's citizenship <sup>[84](#o84)</sup>. A foreign spouse or minor child of a Kyrgyz citizen who overstayed gets a one-time chance to regularise within 30 working days, with proof of kinship <sup>[7](#o7)</sup>.
 
 <a id="changing-visa-type"></a>
 
@@ -1381,13 +1381,13 @@ A worker or student can bring a spouse, children under 18 and dependent parents 
 
 ## 9 Having a child in Kyrgyzstan
 
-A child born in Kyrgyzstan to two Bangladeshi parents is not Kyrgyz: Kyrgyz citizenship by birth there goes to children of a Kyrgyz parent, of stateless parents, or of ethnic Kyrgyz parents <sup>[83](#o83)</sup>. The child is Bangladeshi by descent if the father or mother is Bangladeshi at the birth <sup>[91](#o91)</sup>. For a working mother's maternity leave, see Your rights at work <sup>[45](#o45)</sup>.
+A child born in Kyrgyzstan to two Bangladeshi parents is not Kyrgyz: Kyrgyz citizenship by birth there goes to children of a Kyrgyz parent, of stateless parents, or of ethnic Kyrgyz parents <sup>[84](#o84)</sup>. The child is Bangladeshi by descent if the father or mother is Bangladeshi at the birth <sup>[92](#o92)</sup>. For a working mother's maternity leave, see Your rights at work <sup>[45](#o45)</sup>.
 
 > **Need to know**
 > - Where, within what deadline and with which documents and fee do foreign parents register a birth in Kyrgyzstan (civil registry office or public service centre)?
 
 1. <a id="having-a-child-in-kyrgyzstan-item-1"></a>**Get the child a visa within 180 days of birth.** The parents apply, without leaving the country, for a visa matching the child's purpose of stay, and sign the form for the child <sup>[9](#o9)</sup>. The child then needs its own resident card like any family member ([Family, item 4: After arrival, apply for each family member's resident card](#family-item-4)) <sup>[9](#o9)</sup>.
-2. <a id="having-a-child-in-kyrgyzstan-item-2"></a>**Get the child a Bangladeshi passport** through the Bangladesh Embassy in Tashkent, which has offered e-passport services to Bangladeshis living in Kyrgyzstan since December 2025 (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[68](#o68)</sup>. If the Bangladeshi parent is a citizen by descent only, the birth must be registered at the Bangladesh mission covering Kyrgyzstan for the child to be Bangladeshi <sup>[91](#o91)</sup>.
+2. <a id="having-a-child-in-kyrgyzstan-item-2"></a>**Get the child a Bangladeshi passport** through the Bangladesh Embassy in Tashkent, which has offered e-passport services to Bangladeshis living in Kyrgyzstan since December 2025 (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[69](#o69)</sup>. If the Bangladeshi parent is a citizen by descent only, the birth must be registered at the Bangladesh mission covering Kyrgyzstan for the child to be Bangladeshi <sup>[92](#o92)</sup>.
 
    > **Need to know**
    > - Does the Embassy in Tashkent register births of Bangladeshi children born in Kyrgyzstan, and does it need the Kyrgyz birth certificate apostilled?
@@ -1396,7 +1396,7 @@ A child born in Kyrgyzstan to two Bangladeshi parents is not Kyrgyz: Kyrgyz citi
 
 ## 10 Asylum
 
-Asylum is protection for someone who cannot return to their own country, and the claim must explain why <sup>[12](#o12)</sup>. Kyrgyzstan has signed the 1951 Refugee Convention and has its own refugee law, run by the Ministry of Labour, Social Security and Migration (Минсоцтруда, Kyrgyzstan's labour and migration ministry) <sup>[12](#o12)</sup>. On 30 June 2025 there were 2,186 refugees and asylum seekers in the country, 524 of them Afghans, and the state had recognised 168 refugees in all <sup>[92](#o92)</sup>. If the last appeal fails and you have no other legal status, you may have to leave <sup>[12](#o12)</sup>. In September 2026 the Ministry proposed refusing to register repeat claims that bring no new facts, saying they let people with no other legal grounds stay longer; about 160 were filed from 2022 to mid-2026 <sup>[N115](#n115)</sup>.
+Asylum is protection for someone who cannot return to their own country, and the claim must explain why <sup>[12](#o12)</sup>. Kyrgyzstan has signed the 1951 Refugee Convention and has its own refugee law, run by the Ministry of Labour, Social Security and Migration (Минсоцтруда, Kyrgyzstan's labour and migration ministry) <sup>[12](#o12)</sup>. On 30 June 2025 there were 2,186 refugees and asylum seekers in the country, 524 of them Afghans, and the state had recognised 168 refugees in all <sup>[93](#o93)</sup>. If the last appeal fails and you have no other legal status, you may have to leave <sup>[12](#o12)</sup>. In September 2026 the Ministry proposed refusing to register repeat claims that bring no new facts, saying they let people with no other legal grounds stay longer; about 160 were filed from 2022 to mid-2026 <sup>[N115](#n115)</sup>.
 
 > **Need to know**
 > - Has any Bangladeshi applied for refugee status in Kyrgyzstan since 2023, and with what result?
@@ -1533,7 +1533,7 @@ Fine-free exit windows were opened by Decree No. 164 (to 10 June 2025) and Decre
 ### 12.1 Help from Bangladesh
 
 - **Probashi call centre** (run by the Wage Earners' Welfare Board, WEWB): 16135, free in Bangladesh, or +8809610102030 from abroad <sup>[53](#o53)</sup>.
-- **Ministry of Expatriates' Welfare and Overseas Employment:** a family can write to its grievance officer, the Joint Secretary (Admin and Finance), 02-41030224, 01712992086, adsadmin@probashi.gov.bd, who has 30 working days to reply <sup>[63](#o63)</sup>.
+- **Ministry of Expatriates' Welfare and Overseas Employment:** a family can write to its grievance officer, the Joint Secretary (Admin and Finance), 02-41030224, 01712992086, adsadmin@probashi.gov.bd, who has 30 working days to reply <sup>[64](#o64)</sup>.
 - **The Bangladesh Embassy in Tashkent,** Uzbekistan, covers Kyrgyzstan (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N80 (2024)](#n80), [N16](#n16)</sup>.
 - **NGOs and BRAC:** see If an employer holds you or you are trafficked <sup>[N116 (2022)](#n116), [N94](#n94)</sup>.
 
@@ -1545,7 +1545,7 @@ Fine-free exit windows were opened by Decree No. 164 (to 10 June 2025) and Decre
 
 ### 12.2 Step 1: Get a valid passport
 
-The exit visa is applied for on the e-Visa portal, which needs scanned copies of your documents, so with a valid passport in your hands, go to [Step 2: Get a certificate of no criminal record](#step-2-get-a-certificate-of-no-criminal-record) <sup>[N127](#n127), [10](#o10)</sup>. If it has expired or been lost, the Bangladesh Embassy in Tashkent has offered e-passport services to Bangladeshis living in Kyrgyzstan since its Ambassador's visit to Bishkek on 13-14 December 2025 <sup>[68](#o68)</sup>. A 48-page, 5-year e-passport costs workers USD 33 (about Tk 4,100) <sup>[82](#o82), [2](#o2)</sup>.
+The exit visa is applied for on the e-Visa portal, which needs scanned copies of your documents, so with a valid passport in your hands, go to [Step 2: Get a certificate of no criminal record](#step-2-get-a-certificate-of-no-criminal-record) <sup>[N127](#n127), [10](#o10)</sup>. If it has expired or been lost, the Bangladesh Embassy in Tashkent has offered e-passport services to Bangladeshis living in Kyrgyzstan since its Ambassador's visit to Bishkek on 13-14 December 2025 <sup>[69](#o69)</sup>. A 48-page, 5-year e-passport costs workers USD 33 (about Tk 4,100) <sup>[83](#o83), [2](#o2)</sup>.
 
 > **Need to know**
 > - Does the Embassy in Tashkent issue Travel Permits (one-way travel documents home) to Bangladeshis in Kyrgyzstan without a trip to Tashkent, at what fee, and how fast?
@@ -1601,7 +1601,7 @@ In July 2026 the MFA's consular director said an exit visa costs almost 100,000 
 
 ### 12.7 If you are detained
 
-What happens from arrest to expulsion is under What happens when you are caught <sup>[N73](#n73), [26](#o26)</sup>. A foreigner who does not leave by the court's deadline is held in a special centre for up to 30 days, and the expelled person pays the cost of expulsion before the employer or host does (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[26](#o26), [27](#o27)</sup>. The Ombudsman's (Akyikatchy's) free hotline 115 is for people in detention facing torture, violence or cruel treatment <sup>[84](#o84)</sup>.
+What happens from arrest to expulsion is under What happens when you are caught <sup>[N73](#n73), [26](#o26)</sup>. A foreigner who does not leave by the court's deadline is held in a special centre for up to 30 days, and the expelled person pays the cost of expulsion before the employer or host does (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[26](#o26), [27](#o27)</sup>. The Ombudsman's (Akyikatchy's) free hotline 115 is for people in detention facing torture, violence or cruel treatment <sup>[85](#o85)</sup>.
 
 > **Need to know**
 > - Can the Bangladesh Embassy in Tashkent visit Bangladeshis held for expulsion, and how does a family in Bangladesh find out where a relative is held?
@@ -1621,7 +1621,7 @@ What happens from arrest to expulsion is under What happens when you are caught 
 
 ## 13 Sending money home
 
-**Send through a bank or a money-transfer company on the register of the NBKR (National Bank of the Kyrgyz Republic, the central bank), never hundi** <sup>[48](#o48), [N62 (2024)](#n62)</sup>. Hundi (sending money through unlicensed private agents outside the banking system) is illegal in Bangladesh, and hundi brokers settle their deals through bKash and Nagad, Bangladesh's mobile-money wallets <sup>[N62 (2024)](#n62)</sup>. By June 2026 Bangladesh's Financial Intelligence Unit (BFIU) had frozen or suspended about 55,000 mobile-money accounts linked to digital hundi and online gambling, and in August 2026 it decided to freeze about 14,000 more <sup>[N133](#n133)</sup>. Kyrgyzstan prosecutes informal channels too: in May 2025 the GKNB (State Committee for National Security, Kyrgyzstan's security service) detained two men who had moved more than USD 20 million (about Tk 249 crore) through Bishkek exchange points outside official records and kept some clients' money, including USD 2 million (about Tk 24.9 crore) handed over by one man <sup>[N134](#n134), [2](#o2)</sup>. Money sent legally earns the family Bangladesh's 2.5% cash incentive, kept in the FY2026-27 budget, and in some cases a further 2.5% from the bank <sup>[93](#o93), [N61](#n61)</sup>. Bangladesh Bank publishes no separate figure for money sent from Kyrgyzstan; it counts it under "Others" <sup>[47 (2024)](#o47)</sup>.
+**Send through a bank or a money-transfer company on the register of the NBKR (National Bank of the Kyrgyz Republic, the central bank), never hundi** <sup>[48](#o48), [N62 (2024)](#n62)</sup>. Hundi (sending money through unlicensed private agents outside the banking system) is illegal in Bangladesh, and hundi brokers settle their deals through bKash and Nagad, Bangladesh's mobile-money wallets <sup>[N62 (2024)](#n62)</sup>. By June 2026 Bangladesh's Financial Intelligence Unit (BFIU) had frozen or suspended about 55,000 mobile-money accounts linked to digital hundi and online gambling, and in August 2026 it decided to freeze about 14,000 more <sup>[N133](#n133)</sup>. Kyrgyzstan prosecutes informal channels too: in May 2025 the GKNB (State Committee for National Security, Kyrgyzstan's security service) detained two men who had moved more than USD 20 million (about Tk 249 crore) through Bishkek exchange points outside official records and kept some clients' money, including USD 2 million (about Tk 24.9 crore) handed over by one man <sup>[N134](#n134), [2](#o2)</sup>. Money sent legally earns the family Bangladesh's 2.5% cash incentive, kept in the FY2026-27 budget, and in some cases a further 2.5% from the bank <sup>[94](#o94), [N61](#n61)</sup>. Bangladesh Bank publishes no separate figure for money sent from Kyrgyzstan; it counts it under "Others" <sup>[47 (2024)](#o47)</sup>.
 
 <a id="your-salary-and-a-bank-account"></a>
 
@@ -1675,8 +1675,8 @@ You'll need:
 
 Complain in this order:
 
-1. <a id="if-the-money-doesnt-arrive-item-1"></a>**The bank or transfer company,** in writing, by letter or electronically, with your full name, address, phone numbers, what happened and copies of your documents; the answer must be signed by the head of the bank or branch and give its reasons <sup>[94 (2022)](#o94)</sup>.
-2. <a id="if-the-money-doesnt-arrive-item-2"></a>**The NBKR,** if you disagree with the answer or get none: by letter or e-mail to mail@nbkr.kg, with the same details and copies of documents <sup>[94 (2022)](#o94)</sup>. Public reception (0312) 61 04 86 (+996 312 61 04 86), also 0555 85 57 48 and 0770 73 73 49; Osh office (03222) 48434 <sup>[94 (2022)](#o94)</sup>.
+1. <a id="if-the-money-doesnt-arrive-item-1"></a>**The bank or transfer company,** in writing, by letter or electronically, with your full name, address, phone numbers, what happened and copies of your documents; the answer must be signed by the head of the bank or branch and give its reasons <sup>[95 (2022)](#o95)</sup>.
+2. <a id="if-the-money-doesnt-arrive-item-2"></a>**The NBKR,** if you disagree with the answer or get none: by letter or e-mail to mail@nbkr.kg, with the same details and copies of documents <sup>[95 (2022)](#o95)</sup>. Public reception (0312) 61 04 86 (+996 312 61 04 86), also 0555 85 57 48 and 0770 73 73 49; Osh office (03222) 48434 <sup>[95 (2022)](#o95)</sup>.
 3. <a id="if-the-money-doesnt-arrive-item-3"></a>**bKash,** for a wallet transfer: 16247 in Bangladesh, +88-02-55663001 from abroad, support@bkash.com <sup>[N61](#n61)</sup>.
 
 > **Need to know**
@@ -1686,8 +1686,8 @@ Complain in this order:
 
 ### 13.4 Saving at home
 
-- **Wage Earner Development Bond.** A 5-year Bangladesh government bond for workers abroad, sold at authorised-dealer bank branches in Bangladesh and at Bangladeshi banks' branches and exchange houses abroad, from Tk 25,000 to Tk 50 lakh, with no limit on how much you buy <sup>[95](#o95)</sup>. It pays 12% simple profit on holdings up to Tk 15 lakh (11% for Tk 15-30 lakh, 10% for Tk 30-50 lakh, 9% above), every six months; the profit is income-tax free and the principal can be taken in US dollars <sup>[95](#o95)</sup>.
-- **Probash pension.** Bangladesh's pension scheme for migrants takes monthly payments from abroad and pays a monthly pension from age 60 (see [Your rights at work](#your-rights-at-work), Probash pension (Bangladesh)) <sup>[80](#o80), [81](#o81)</sup>.
+- **Wage Earner Development Bond.** A 5-year Bangladesh government bond for workers abroad, sold at authorised-dealer bank branches in Bangladesh and at Bangladeshi banks' branches and exchange houses abroad, from Tk 25,000 to Tk 50 lakh, with no limit on how much you buy <sup>[96](#o96)</sup>. It pays 12% simple profit on holdings up to Tk 15 lakh (11% for Tk 15-30 lakh, 10% for Tk 30-50 lakh, 9% above), every six months; the profit is income-tax free and the principal can be taken in US dollars <sup>[96](#o96)</sup>.
+- **Probash pension.** Bangladesh's pension scheme for migrants takes monthly payments from abroad and pays a monthly pension from age 60 (see [Your rights at work](#your-rights-at-work), Probash pension (Bangladesh)) <sup>[81](#o81), [82](#o82)</sup>.
 
 > **Need to know**
 > - Can a worker in Kyrgyzstan, where no Bangladeshi bank has a branch or exchange house, buy the Wage Earner Development Bond through his family in Bangladesh?
@@ -1696,7 +1696,7 @@ Complain in this order:
 
 ## 14 If a worker dies, is injured or loses the job
 
-In Kyrgyzstan the employer is liable for work injuries, and a claim for them goes straight to court <sup>[45](#o45)</sup>. In Bangladesh the Wage Earners' Welfare Board (the Welfare Board, the government board for migrants' welfare) pays grants to injured workers and to dead workers' families, and runs the Probashi call centre, 16135 <sup>[96](#o96), [97](#o97), [53](#o53)</sup>. Its grants go only to workers who left with BMET (Bureau of Manpower, Employment and Training) clearance or are Board members, and the Tk 10 lakh migrant-worker insurance only to those who left with BMET clearance <sup>[96](#o96), [97](#o97), [40](#o40)</sup>. Bangladesh has no embassy in Kyrgyzstan; the Embassy in Tashkent, Uzbekistan, covers it (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N80 (2024)](#n80)</sup>.
+In Kyrgyzstan the employer is liable for work injuries, and a claim for them goes straight to court <sup>[45](#o45)</sup>. In Bangladesh the Wage Earners' Welfare Board (the Welfare Board, the government board for migrants' welfare) pays grants to injured workers and to dead workers' families, and runs the Probashi call centre, 16135 <sup>[97](#o97), [98](#o98), [53](#o53)</sup>. Its grants go only to workers who left with BMET (Bureau of Manpower, Employment and Training) clearance or are Board members, and the Tk 10 lakh migrant-worker insurance only to those who left with BMET clearance <sup>[97](#o97), [98](#o98), [40](#o40)</sup>. Bangladesh has no embassy in Kyrgyzstan; the Embassy in Tashkent, Uzbekistan, covers it (see [The Bangladesh Embassy in Tashkent](#the-bangladesh-embassy-in-tashkent)) <sup>[N80 (2024)](#n80)</sup>.
 
 > **Need to know**
 > - How can a Bangladeshi in Kyrgyzstan who left without BMET clearance become a Welfare Board member, and does the Embassy in Tashkent enrol members?
@@ -1709,15 +1709,15 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 2. <a id="if-you-are-injured-or-fall-ill-item-2"></a>**Ask the employer for a work-accident report.** If it refuses, or you disagree with what it says, take it to court <sup>[45](#o45)</sup>.
 3. <a id="if-you-are-injured-or-fall-ill-item-3"></a>**Claim compensation in court.** It covers lost earnings, extra costs, a one-off sum set by the Cabinet of Ministers for disability, and moral damage, and can't be refused entirely even if you were careless <sup>[45](#o45)</sup>. A Kushtia welder injured at work, without a contract, got no help from his employer, went four months unpaid, surrendered to the police and spent over three months in jail <sup>[N17](#n17), [N95](#n95), [N94](#n94)</sup>.
 4. <a id="if-you-are-injured-or-fall-ill-item-4"></a>**Too ill to travel alone?** A free emergency exit visa (type E) is issued on a medical opinion and a petition from the health authority <sup>[25](#o25), [8](#o8)</sup>.
-5. <a id="if-you-are-injured-or-fall-ill-item-5"></a>**Going home.** The Welfare Board's airport desks take sick returnees to hospital, with a free ambulance from Dhaka or Chattogram airport <sup>[4](#o4), [98](#o98)</sup>.
-6. <a id="if-you-are-injured-or-fall-ill-item-6"></a>**Claim the treatment grant in Bangladesh.** The Welfare Board pays up to Tk 2 lakh for treatment to workers who come home disabled or critically ill, if they had BMET clearance or Board membership <sup>[97](#o97)</sup>.
+5. <a id="if-you-are-injured-or-fall-ill-item-5"></a>**Going home.** The Welfare Board's airport desks take sick returnees to hospital, with a free ambulance from Dhaka or Chattogram airport <sup>[4](#o4), [99](#o99)</sup>.
+6. <a id="if-you-are-injured-or-fall-ill-item-6"></a>**Claim the treatment grant in Bangladesh.** The Welfare Board pays up to Tk 2 lakh for treatment to workers who come home disabled or critically ill, if they had BMET clearance or Board membership <sup>[98](#o98)</sup>.
 
-   You'll need <sup>[97](#o97)</sup>:
+   You'll need <sup>[98](#o98)</sup>:
    - medical reports and prescriptions;
    - a bank statement;
    - a copy of the arrival stamp in your passport, and a passport copy.
 
-   Apply within 1 year of coming home; a committee sees you on a WhatsApp video call <sup>[97](#o97)</sup>.
+   Apply within 1 year of coming home; a committee sees you on a WhatsApp video call <sup>[98](#o98)</sup>.
 
 > **Need to know**
 > - What is the Cabinet of Ministers' one-off compensation for a work injury in 2026?
@@ -1731,7 +1731,7 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 
 
 
-1. <a id="if-a-worker-dies-item-1"></a>**Ask the Welfare Board to bring the body home.** The family applies to the Welfare Board, which takes the family's wishes and sends them to the Bangladesh mission; call 16135 (free in Bangladesh) or +880 9610102030 from abroad <sup>[99](#o99)</sup>. The Embassy in Tashkent's website lists "Repatriation of Dead Body" as a service, but the page is empty <sup>[100](#o100)</sup>.
+1. <a id="if-a-worker-dies-item-1"></a>**Ask the Welfare Board to bring the body home.** The family applies to the Welfare Board, which takes the family's wishes and sends them to the Bangladesh mission; call 16135 (free in Bangladesh) or +880 9610102030 from abroad <sup>[100](#o100)</sup>. The Embassy in Tashkent's website lists "Repatriation of Dead Body" as a service, but the page is empty <sup>[101](#o101)</sup>.
 
    > **Need to know**
    > - Who pays to fly a body from Bishkek to Dhaka, and what does it cost in 2026?
@@ -1739,18 +1739,18 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
    > - Which Kyrgyz office issues the death certificate for a foreigner, and how does a family arrange burial in Kyrgyzstan instead?
 
 2. <a id="if-a-worker-dies-item-2"></a>**Claim from the employer.** The employer pays the family a funeral benefit, and the wages the worker had not received, within a week of the family giving it the documents <sup>[45](#o45)</sup>. For a death at work, his dependants get his average monthly earnings minus his own share, plus the Cabinet's one-off compensation; children under 18 count as dependants without proof <sup>[45](#o45)</sup>.
-3. <a id="if-a-worker-dies-item-3"></a>**At Dhaka airport,** the Welfare Board gives a Tk 35,000 cheque for transport and burial, against an heirs' certificate (warish sanad) from the Union Parishad chairman, mayor or councillor, and its ambulance carries the body free from Dhaka or Chattogram airport <sup>[101](#o101), [98](#o98)</sup>.
-4. <a id="if-a-worker-dies-item-4"></a>**The Tk 3 lakh grant.** The Welfare Board pays the family Tk 3 lakh if the worker had BMET clearance or Board membership, and only if he died in the country he was cleared for, so a worker cleared for Kyrgyzstan who dies in Russia does not qualify <sup>[96](#o96)</sup>.
+3. <a id="if-a-worker-dies-item-3"></a>**At Dhaka airport,** the Welfare Board gives a Tk 35,000 cheque for transport and burial, against an heirs' certificate (warish sanad) from the Union Parishad chairman, mayor or councillor, and its ambulance carries the body free from Dhaka or Chattogram airport <sup>[102](#o102), [99](#o99)</sup>.
+4. <a id="if-a-worker-dies-item-4"></a>**The Tk 3 lakh grant.** The Welfare Board pays the family Tk 3 lakh if the worker had BMET clearance or Board membership, and only if he died in the country he was cleared for, so a worker cleared for Kyrgyzstan who dies in Russia does not qualify <sup>[97](#o97)</sup>.
 
-   You'll need <sup>[96](#o96)</sup>:
+   You'll need <sup>[97](#o97)</sup>:
    - a family-members certificate on official pad from the Union Parishad chairman, mayor or councillor, countersigned by the UNO (Upazila Nirbahi Officer, the subdistrict's chief officer);
    - an indemnity, undertaking and power of attorney on Tk 400 non-judicial stamp paper;
    - a copy of the Bangladesh embassy's NOC or the death certificate.
 
-5. <a id="if-a-worker-dies-item-5"></a>**The insurance.** Workers who left with BMET clearance since 1 January 2023 are insured for Tk 10 lakh for 5 years <sup>[102](#o102)</sup>, bought with a one-time Tk 1,000 premium at clearance ([Work visa: company worker](#work-visa-company-worker), [Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight)) <sup>[40](#o40)</sup>.
+5. <a id="if-a-worker-dies-item-5"></a>**The insurance.** Workers who left with BMET clearance since 1 January 2023 are insured for Tk 10 lakh for 5 years <sup>[103](#o103)</sup>, bought with a one-time Tk 1,000 premium at clearance ([Work visa: company worker](#work-visa-company-worker), [Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight)) <sup>[40](#o40)</sup>.
 
 > **Need to know**
-> - Does the Tk 10 lakh cover start for departures from 1 January 2023, as the Welfare Board's notice says, or from 12 March 2023, as BMET's leaflet says <sup>[102](#o102), [40](#o40)</sup>?
+> - Does the Tk 10 lakh cover start for departures from 1 January 2023, as the Welfare Board's notice says, or from 12 March 2023, as BMET's leaflet says <sup>[103](#o103), [40](#o40)</sup>?
 > - Where and with which papers does a family claim the Tk 10 lakh insurance?
 
 <a id="if-you-lose-the-job"></a>
@@ -1771,11 +1771,11 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 
 ## 15 Coming home
 
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports help with customs clearance and lost luggage, and take complaints from workers returning after abuse or fraud <sup>[103](#o103)</sup>. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: 01913631797; Sylhet: 01558277904 <sup>[98](#o98), [4](#o4)</sup>. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers are taken to hospital, with a free ambulance from Dhaka or Chattogram airport <sup>[4](#o4), [98](#o98)</sup>.
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports help with customs clearance and lost luggage, and take complaints from workers returning after abuse or fraud <sup>[104](#o104)</sup>. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: 01913631797; Sylhet: 01558277904 <sup>[99](#o99), [4](#o4)</sup>. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers are taken to hospital, with a free ambulance from Dhaka or Chattogram airport <sup>[4](#o4), [99](#o99)</sup>.
 - **BRAC's help.** At Dhaka airport BRAC's Migration Programme gave the 180 Bangladeshis flown home from Bishkek on 10 September 2025 emergency money and help, with the Foreign Ministry, the Ministry of Expatriates' Welfare and the Civil Aviation Authority <sup>[N69](#n69), [N17](#n17)</sup>. BRAC says stranded migrants can get help through its Migration Welfare Centre <sup>[N94](#n94)</sup>.
-- **A place to stay.** The Wage Earners' Centre near Shahjalal airport costs Tk 100 to enter and Tk 200 a night; book at wec.wewb.gov.bd <sup>[104](#o104)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi and telephone and cheaper food to workers who show BMET clearance or Welfare Board membership <sup>[105](#o105)</sup>.
-- **Legal help for your family in Bangladesh:** apply to the Welfare Board directly, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or your DEMO <sup>[106](#o106)</sup>. A complaint against the agency that sent you goes in writing, with evidence, to BMET's Director General; it is free and should be settled in 30 working days <sup>[4](#o4)</sup>.
-- **A business loan.** PKB (Probashi Kallyan Bank, the government bank for migrants) lends returnees up to Tk 50 lakh, up to Tk 3 lakh without collateral; you need an up-to-date trade licence <sup>[107](#o107)</sup>. Helpline 16238, or +880 9677-787878 from abroad <sup>[42](#o42)</sup>.
+- **A place to stay.** The Wage Earners' Centre near Shahjalal airport costs Tk 100 to enter and Tk 200 a night; book at wec.wewb.gov.bd <sup>[105](#o105)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi and telephone and cheaper food to workers who show BMET clearance or Welfare Board membership <sup>[106](#o106)</sup>.
+- **Legal help for your family in Bangladesh:** apply to the Welfare Board directly, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or your DEMO <sup>[107](#o107)</sup>. A complaint against the agency that sent you goes in writing, with evidence, to BMET's Director General; it is free and should be settled in 30 working days <sup>[4](#o4)</sup>.
+- **A business loan.** PKB (Probashi Kallyan Bank, the government bank for migrants) lends returnees up to Tk 50 lakh, up to Tk 3 lakh without collateral; you need an up-to-date trade licence <sup>[108](#o108)</sup>. Helpline 16238, or +880 9677-787878 from abroad <sup>[42](#o42)</sup>.
 - **If Kyrgyzstan sent you home,** as it did the 180 in September 2025, see Going home without valid papers <sup>[N142](#n142)</sup>.
 
 > **Need to know**
@@ -1786,13 +1786,13 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 
 ### 15.1 What you can carry home
 
-- **Leaving Kyrgyzstan with cash.** A foreigner may not take more than USD 5,000 (about Tk 6.2 lakh) in cash US dollars out of Kyrgyzstan, under a temporary restriction in force since 13 January 2023 that stays until the Cabinet decides otherwise; the GKNB's Border Service and the State Customs Service enforce it <sup>[108](#o108), [85 (2024)](#o85), [2](#o2)</sup>. Cash of more than USD 10,000 (about Tk 12.4 lakh) in total, counting foreign currency and som together at the day's rate, must be declared on the passenger customs declaration (ПТД); below that, declaring is voluntary <sup>[108](#o108), [2](#o2)</sup>. The Border Service reminded travellers of the ban in September 2024, after stopping an Uzbek citizen with USD 30,000 (about Tk 37.3 lakh) <sup>[N143 (2024)](#n143), [2](#o2)</sup>. In July 2026 customs at Manas airport (Bishkek) stopped an Uzbek citizen taking out USD 28,100 (about Tk 35 lakh) undeclared, and opened a criminal case <sup>[N144](#n144), [2](#o2)</sup>. Banks such as Optima Bank also send money abroad by SWIFT bank transfer (see [How to send](#how-to-send)) <sup>[N137](#n137)</sup>.
+- **Leaving Kyrgyzstan with cash.** A foreigner may not take more than USD 5,000 (about Tk 6.2 lakh) in cash US dollars out of Kyrgyzstan, under a temporary restriction in force since 13 January 2023 that stays until the Cabinet decides otherwise; the GKNB's Border Service and the State Customs Service enforce it <sup>[109](#o109), [86 (2024)](#o86), [2](#o2)</sup>. Cash of more than USD 10,000 (about Tk 12.4 lakh) in total, counting foreign currency and som together at the day's rate, must be declared on the passenger customs declaration (ПТД); below that, declaring is voluntary <sup>[109](#o109), [2](#o2)</sup>. The Border Service reminded travellers of the ban in September 2024, after stopping an Uzbek citizen with USD 30,000 (about Tk 37.3 lakh) <sup>[N143 (2024)](#n143), [2](#o2)</sup>. In July 2026 customs at Manas airport (Bishkek) stopped an Uzbek citizen taking out USD 28,100 (about Tk 35 lakh) undeclared, and opened a criminal case <sup>[N144](#n144), [2](#o2)</sup>. Banks such as Optima Bank also send money abroad by SWIFT bank transfer (see [How to send](#how-to-send)) <sup>[N137](#n137)</sup>.
 - **Arriving in Bangladesh:**
-  - **Cash:** any amount of foreign currency, but more than USD 10,000 (about Tk 12.4 lakh) must be declared on the FMJ form (the customs currency declaration) <sup>[109](#o109), [2](#o2)</sup>.
-  - **Phones:** 2 used phones, plus 1 new phone once a year, without duty or tax <sup>[109](#o109)</sup>.
-  - **Duty-free:** one item from the duty-free list, such as a laptop, a television up to 29 inches, a microwave, a sewing machine, or 100 g of gold and 200 g of silver jewellery (no more than 12 pieces of one type) <sup>[109](#o109)</sup>.
-  - **Gold bar:** once a year, one declared bar of up to 117 g (10 tola), at Tk 5,000 duty per 11.664 g; undeclared gold means arrest and a criminal case <sup>[109](#o109)</sup>.
-  - **Alcohol:** none for Bangladeshi passport holders <sup>[109](#o109)</sup>.
+  - **Cash:** any amount of foreign currency, but more than USD 10,000 (about Tk 12.4 lakh) must be declared on the FMJ form (the customs currency declaration) <sup>[110](#o110), [2](#o2)</sup>.
+  - **Phones:** 2 used phones, plus 1 new phone once a year, without duty or tax <sup>[110](#o110)</sup>.
+  - **Duty-free:** one item from the duty-free list, such as a laptop, a television up to 29 inches, a microwave, a sewing machine, or 100 g of gold and 200 g of silver jewellery (no more than 12 pieces of one type) <sup>[110](#o110)</sup>.
+  - **Gold bar:** once a year, one declared bar of up to 117 g (10 tola), at Tk 5,000 duty per 11.664 g; undeclared gold means arrest and a criminal case <sup>[110](#o110)</sup>.
+  - **Alcohol:** none for Bangladeshi passport holders <sup>[110](#o110)</sup>.
 
 > **Need to know**
 > - Can a foreign worker take a gold bar bought from the NBKR in Bishkek out of Kyrgyzstan, and with what papers?
@@ -1807,20 +1807,20 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 
 Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, covers Kyrgyzstan, and Ambassador Mohammad Monirul Islam is accredited to the Kyrgyz Republic from there <sup>[N80 (2024)](#n80), [N145](#n145)</sup>. In May 2024, after mob attacks on foreigners in Bishkek, the Ambassador was sent to Bishkek to look after Bangladeshis, and the Embassy gave a 24-hour emergency number <sup>[N80 (2024)](#n80), [N108 (2024)](#n108)</sup>. When Kyrgyzstan flew home 180 Bangladeshis who had become irregular, in September 2025, the Embassy reported the return flight's schedule <sup>[N16](#n16)</sup>.
 
-- **Address:** Hamid Sulaymanov 56-58, Yakkasaray district, Tashkent 100070, Uzbekistan <sup>[76](#o76)</sup>.
-- **Phone:** +99871 2556520, +99871 2551971, +99878 1209101 <sup>[76](#o76)</sup>.
+- **Address:** Hamid Sulaymanov 56-58, Yakkasaray district, Tashkent 100070, Uzbekistan <sup>[77](#o77)</sup>.
+- **Phone:** +99871 2556520, +99871 2551971, +99878 1209101 <sup>[77](#o77)</sup>.
 - **24-hour emergency number (given in May 2024):** +998 93 000 9780 <sup>[N108 (2024)](#n108)</sup>.
-- **Email:** mission.tashkent@mofa.gov.bd <sup>[76](#o76)</sup>.
-- **Consular hours:** Monday to Friday, 11:00 to 16:00 Tashkent time (lunch 13:00 to 14:00); closed Saturday and Sunday <sup>[110](#o110)</sup>.
+- **Email:** mission.tashkent@mofa.gov.bd <sup>[77](#o77)</sup>.
+- **Consular hours:** Monday to Friday, 11:00 to 16:00 Tashkent time (lunch 13:00 to 14:00); closed Saturday and Sunday <sup>[111](#o111)</sup>.
 
-**E-passport.** The Embassy has issued e-passports since 30 September 2025, and extended the service to Bangladeshis living in Kyrgyzstan during the Ambassador's visit to Bishkek on 13-14 December 2025 <sup>[111](#o111), [68](#o68)</sup>. Fees since 14 October 2025, at USD 1 = about Tk 124.42 <sup>[82](#o82), [2](#o2)</sup>:
+**E-passport.** The Embassy has issued e-passports since 30 September 2025, and extended the service to Bangladeshis living in Kyrgyzstan during the Ambassador's visit to Bishkek on 13-14 December 2025 <sup>[112](#o112), [69](#o69)</sup>. Fees since 14 October 2025, at USD 1 = about Tk 124.42 <sup>[83](#o83), [2](#o2)</sup>:
 - 48 pages, 5 years: USD 33 (about Tk 4,100) for workers and students, USD 110 (about Tk 13,700) for others;
 - 48 pages, 10 years: USD 55 (about Tk 6,800) for workers and students, USD 138 (about Tk 17,200) for others;
 - 64 pages, 5 years: USD 165 (about Tk 20,500) for everyone.
 
-**A child born in Kyrgyzstan.** If the Bangladeshi parent is a citizen by descent only, the birth must be registered at the Bangladesh mission accredited to the country for the child to be Bangladeshi (see [Having a child in Kyrgyzstan](#having-a-child-in-kyrgyzstan)) <sup>[91](#o91)</sup>.
+**A child born in Kyrgyzstan.** If the Bangladeshi parent is a citizen by descent only, the birth must be registered at the Bangladesh mission accredited to the country for the child to be Bangladeshi (see [Having a child in Kyrgyzstan](#having-a-child-in-kyrgyzstan)) <sup>[92](#o92)</sup>.
 
-**If a Bangladeshi dies in Kyrgyzstan,** see [If a worker dies](#if-a-worker-dies); the Embassy's "Repatriation of Dead Body" page is empty <sup>[100](#o100)</sup>.
+**If a Bangladeshi dies in Kyrgyzstan,** see [If a worker dies](#if-a-worker-dies); the Embassy's "Repatriation of Dead Body" page is empty <sup>[101](#o101)</sup>.
 
 **Honorary consul in Bishkek.** Temirbek Erkinov has served as Bangladesh's Honorary Consul in Bishkek <sup>[N146](#n146)</sup>.
 
@@ -1835,13 +1835,13 @@ Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, co
 
 ### 16.2 Contacts in Kyrgyzstan
 
-- **e-Visa portal** ([evisa.e-gov.kg](https://www.evisa.e-gov.kg), the official portal of the MFA, the Ministry of Foreign Affairs, for permits and exit visas) <sup>[N85](#n85), [N4 (2024)](#n4), [N127](#n127)</sup>. Visa Center hotline, WhatsApp +996 703 428865; Consular Department 24-hour hotline and WhatsApp, +996 999 312002 <sup>[72](#o72), [N131](#n131)</sup>. Work-permit enquiries: +996 312 603070 <sup>[N4 (2024)](#n4)</sup>.
+- **e-Visa portal** ([evisa.e-gov.kg](https://www.evisa.e-gov.kg), the official portal of the MFA, the Ministry of Foreign Affairs, for permits and exit visas) <sup>[N85](#n85), [N4 (2024)](#n4), [N127](#n127)</sup>. Visa Center hotline, WhatsApp +996 703 428865; Consular Department 24-hour hotline and WhatsApp, +996 999 312002 <sup>[73](#o73), [N131](#n131)</sup>. Work-permit enquiries: +996 312 603070 <sup>[N4 (2024)](#n4)</sup>.
 - **MVD (Ministry of Internal Affairs), lines for exit questions:** 0312 266170, 0312 266165 <sup>[N131](#n131)</sup>.
 - **Service Centres for Foreign Citizens** (registration and residence permits): Bishkek, 121 Jumabek Street (Wedding Palace building); Osh, 211 Kurmanjan Datka Street; Monday to Friday, 9:00 to 18:00 <sup>[N81](#n81)</sup>.
 - **Labour inspection** (the Service for Control and Supervision of Labour Legislation, under the Ministry of Labour, Social Security and Migration), for unpaid wages: a written complaint to its local office where the employer is, or through a TsON (public service centre) in the regions (see [If you aren't paid](#if-you-arent-paid)) <sup>[N147](#n147), [N96](#n96)</sup>.
-- **Ombudsman (Akyikatchy):** 115, free; WhatsApp (0999) 000-115; in writing at the office or through [ombudsman.kg](https://ombudsman.kg) <sup>[84](#o84)</sup>. The 115 line is meant for people in closed institutions, such as detention, facing torture, violence or cruel treatment <sup>[84](#o84)</sup>.
+- **Ombudsman (Akyikatchy):** 115, free; WhatsApp (0999) 000-115; in writing at the office or through [ombudsman.kg](https://ombudsman.kg) <sup>[85](#o85)</sup>. The 115 line is meant for people in closed institutions, such as detention, facing torture, violence or cruel treatment <sup>[85](#o85)</sup>.
 - **Asylum:** the Ministry of Labour, Social Security and Migration's Department for work with kairylmans (ethnic Kyrgyz returnees) and refugees, 215 Tynystanov Street, Bishkek, +996 312 62-13-93 (see [Asylum](#asylum)) <sup>[12](#o12)</sup>. The NGO Legal Clinic Adilet helps free with writing and translating the application <sup>[12](#o12)</sup>.
-- **NBKR (central bank), complaints about banks and transfers:** (0312) 61 04 86, 0555 85 57 48, 0770 73 73 49, mail@nbkr.kg; Osh office (03222) 48434 <sup>[94 (2022)](#o94)</sup>.
+- **NBKR (central bank), complaints about banks and transfers:** (0312) 61 04 86, 0555 85 57 48, 0770 73 73 49, mail@nbkr.kg; Osh office (03222) 48434 <sup>[95 (2022)](#o95)</sup>.
 
 > **Need to know**
 > - What are Kyrgyzstan's emergency numbers for police and ambulance, and do operators speak English?
@@ -1853,11 +1853,11 @@ Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, co
 
 - **Probashi call centre (Welfare Board), toll free:** 16135, or +8809610102030 from abroad <sup>[53](#o53)</sup>.
 - **BMET:** 89/2 Kakrail, Dhaka-1000; complaints against a recruiting agency in writing, with evidence, to the Director General, free, 30 working days <sup>[56 (2021)](#o56), [4](#o4)</sup>. Director (Emigration): +8802222222415, 01711-135901, diremi@bmet.gov.bd; Additional Director General (Employment): 02-48321949, 01720105492, adgemp@bmet.gov.bd <sup>[4](#o4)</sup>.
-- **Ministry of Expatriates' Welfare and Overseas Employment:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000; grievance officer 02-41030224, 01712992086, adsadmin@probashi.gov.bd, 30 working days <sup>[112](#o112), [63](#o63)</sup>.
-- **Wage Earners' Welfare Board:** Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka <sup>[113](#o113)</sup>.
-- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com <sup>[98](#o98), [4](#o4)</sup>.
+- **Ministry of Expatriates' Welfare and Overseas Employment:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000; grievance officer 02-41030224, 01712992086, adsadmin@probashi.gov.bd, 30 working days <sup>[113](#o113), [64](#o64)</sup>.
+- **Wage Earners' Welfare Board:** Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka <sup>[114](#o114)</sup>.
+- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com <sup>[99](#o99), [4](#o4)</sup>.
 - **PKB:** 16238, or +880 9677-787878 from abroad <sup>[42](#o42)</sup>.
-- **Passport helpline, 24 hours:** 16445, or 09666716445 from abroad <sup>[67 (2023)](#o67)</sup>.
+- **Passport helpline, 24 hours:** 16445, or 09666716445 from abroad <sup>[68 (2023)](#o68)</sup>.
 - **Police clearance helpdesk,** Sunday to Thursday, 9 am to 5 pm: 01320001824, 01320001825, help.pcc@police.gov.bd <sup>[60](#o60)</sup>.
 - **Embassy of the Kyrgyz Republic in New Delhi,** whose ambassador has been accredited to Bangladesh as well: D 2/2 Vasant Vihar, New Delhi 110057; +91 11 2614 8019; hotline +91 98103 04863; kgembassy.in@mfa.gov.kg <sup>[N114 (2022)](#n114), [N148](#n148)</sup>.
 - **bKash:** 16247, or +88-02-55663001 from abroad, support@bkash.com <sup>[N61](#n61)</sup>.
@@ -1876,7 +1876,7 @@ Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, co
 
 1. <a id="o1"></a>National Bank of the Kyrgyz Republic, 10 Nov 2026. [NBKR home page: official exchange rates for 10.11.2026 and 11.11.2026](https://www.nbkr.kg/index.jsp?lang=ENG). Accessed 10 Nov 2026.
 2. <a id="o2"></a>Bangladesh Bank, 10 Nov 2026. [Foreign Exchange Rate sheet, 10/11/2026](https://www.bb.org.bd/econdata/exchange_rate/exchange_rate_10_11_2026.pdf). Accessed 10 Nov 2026.
-3. <a id="o3"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [Notice on BMET registration](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 10 Nov 2026.
+3. <a id="o3"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [Notice on BMET registration](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 10 Nov 2026. Possibly outdated.
 4. <a id="o4"></a>BMET, 30 Sep 2026. [Citizen Charter (Bangla), page updated 30 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/65cae7ff-a58f-426d-b90c-d524620b8cbc.pdf). Accessed 10 Nov 2026.
 5. <a id="o5"></a>Ministry of Expatriates' Welfare and Overseas Employment, 5 Feb 2025. [Warning notice for people going abroad for work](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/e6465cdbe8d2431e818c72f1c88abfb7.pdf). Accessed 10 Nov 2026. Possibly outdated.
 6. <a id="o6"></a>Ministry of Foreign Affairs of the Kyrgyz Republic, e-Visa portal. [e-VISA: Do I need visa? (country: Bangladesh)](https://www.evisa.e-gov.kg/get_information.php?lng=en). Accessed 10 Nov 2026. Undated: possibly outdated.
@@ -1934,59 +1934,60 @@ Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, co
 58. <a id="o58"></a>Department of Immigration and Passports, 12 Jul 2026. [e-Passport fees and payment options](https://www.epassport.gov.bd/instructions/passport-fees). Accessed 10 Nov 2026.
 59. <a id="o59"></a>Ministry of Foreign Affairs, Bangladesh, 1 Oct 2026. [Citizen's Charter](https://mofa.gov.bd/pages/static-pages/694032e335ce18e1c0563e71). Accessed 10 Nov 2026.
 60. <a id="o60"></a>Bangladesh Police. [Online Police Clearance Certificate system](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 10 Nov 2026. Undated: possibly outdated.
-61. <a id="o61"></a>Probashi Kallyan Bank, 3 Aug 2026. [Women's migration loan](https://pkb.gov.bd/pages/static-pages/6922e03d933eb65569e2627c). Accessed 10 Nov 2026.
-62. <a id="o62"></a>myGov (Government of Bangladesh), 29 Nov 2019. [Migration loan (Probashi Kallyan Bank)](https://www.mygov.bd/services/info?id=BDGS-1726556874). Accessed 10 Nov 2026. Possibly outdated.
-63. <a id="o63"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 10 Nov 2026.
-64. <a id="o64"></a>Bureau of Manpower, Employment and Training (BMET), 24 Jun 2021. [Pre-departure training](https://bmet.gov.bd/pages/static-pages/6922e04f933eb65569e26705). Accessed 10 Nov 2026. Possibly outdated.
-65. <a id="o65"></a>Department of Immigration and Passports, 3 Aug 2026. [e-Passport form instructions](https://www.epassport.gov.bd/instructions/instructions). Accessed 10 Nov 2026.
-66. <a id="o66"></a>Security Services Division, Ministry of Home Affairs, 18 Feb 2025. [Circular: police verification relaxed for passports](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dip/2024/12/dde7e9c842ec4e4e9815fcf377688b71.pdf). Accessed 10 Nov 2026. Possibly outdated.
-67. <a id="o67"></a>Regional Passport Office, Natore, 26 Dec 2023. [Passport helpline](https://passport.natore.gov.bd/pages/news/697f6729c4774958d7c488ab). Accessed 10 Nov 2026. Possibly outdated.
-68. <a id="o68"></a>Embassy of Bangladesh, Tashkent, 29 Dec 2025. [An interactive session on postal voting with the members of Bangladeshi expatriate in Kyrgyzstan](https://tashkent.mofa.gov.bd/pages/static-pages/6952667535ce18e1c05a9400). Accessed 10 Nov 2026.
-69. <a id="o69"></a>Ministry of Foreign Affairs, Bangladesh. [List of countries acknowledging Bangladesh Apostille](https://mofa-servicedirectory.apostille.mygov.bd/recognized-country). Accessed 10 Nov 2026. Undated: possibly outdated.
-70. <a id="o70"></a>Ministry of Foreign Affairs, Bangladesh (e-Apostille). [Document Certification Authorities (chain of legalization)](https://mofa-servicedirectory.apostille.mygov.bd/chain-of-legalization). Accessed 10 Nov 2026. Undated: possibly outdated.
-71. <a id="o71"></a>Ministry of Foreign Affairs of the Kyrgyz Republic. [e-Visa portal: Get information and FAQ](https://evisa.e-gov.kg/get_information.php?lng=en). Accessed 10 Nov 2026. Undated: possibly outdated.
-72. <a id="o72"></a>Ministry of Foreign Affairs of the Kyrgyz Republic, e-Visa portal. [e-VISA: Contact us](https://www.evisa.e-gov.kg/contact_us.php?lng=en). Accessed 10 Nov 2026. Undated: possibly outdated.
-73. <a id="o73"></a>Technical Training Centre, Feni (BMET), 3 Feb 2026. [Pre-departure orientation fee notice](https://ttcf.feni.gov.bd/pages/news/6990c038c4774958d7c7f30e). Accessed 10 Nov 2026.
-74. <a id="o74"></a>Bureau of Manpower, Employment and Training (BMET). [PDO certificate download](https://training.oep.gov.bd/pdo-certificate). Accessed 10 Nov 2026. Undated: possibly outdated.
-75. <a id="o75"></a>Wage Earners' Welfare Board. [Membership / BMET clearance check (portal)](https://portal.wewb.gov.bd/bmet-wewbm-check). Accessed 10 Nov 2026. Undated: possibly outdated.
-76. <a id="o76"></a>Embassy of Bangladesh, Tashkent, 11 Jul 2025. [Address and Contacts](https://tashkent.mofa.gov.bd/pages/static-pages/6952668c35ce18e1c05a9f74). Accessed 10 Nov 2026. Possibly outdated.
-77. <a id="o77"></a>Ministry of Justice of the Kyrgyz Republic (Centralised Legal Database), 4 Sep 2026. [Cabinet of Ministers resolution No. 600 of 4 September 2026 on registration of foreigners, with the list of states exempt from registration (annex 2)](https://cbd.minjust.gov.kg/7-57819/edition/58392/ru). Accessed 10 Nov 2026.
-78. <a id="o78"></a>Ministry of Justice of the Kyrgyz Republic (Centralised Legal Database), 4 Sep 2026. [Procedure for registration of foreigners and stateless persons (annex 1 to resolution No. 600 of 4 September 2026), excerpt](https://cbd.minjust.gov.kg/230051568/edition/59274/ru). Accessed 10 Nov 2026.
-79. <a id="o79"></a>Ministry of Foreign Affairs of the Kyrgyz Republic, 18 Sep 2025. [Obtaining a work permit in the territory of the Kyrgyz Republic (Wayback copy, pre-2025 procedure)](https://mfa.gov.kg/en/dks-mid-kr-en/Consular-Services/Visa-issues/Issues-of-extending-visas-to-foreign-nationals/Obtaining-a-work-permit-in-the-territory-of-the-Kyrgyz-Republic). Accessed 10 Nov 2026. Possibly outdated.
-80. <a id="o80"></a>National Pension Authority, Bangladesh. [Universal Pension Scheme benefits (Probash scheme)](https://www.upension.gov.bd/Public/Benefits). Accessed 10 Nov 2026. Undated: possibly outdated.
-81. <a id="o81"></a>National Pension Authority, Bangladesh. [Universal Pension Scheme packages](https://www.upension.gov.bd/Public/Packages). Accessed 10 Nov 2026. Undated: possibly outdated.
-82. <a id="o82"></a>Embassy of Bangladesh, Tashkent, 14 Oct 2025. [Fees for issuance of e-passports (14 October 2025)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tashkent-mofa/2024/12/3ebc1f7d70b84a0f926d092b0febbc9e.pdf). Accessed 10 Nov 2026. Possibly outdated.
-83. <a id="o83"></a>Jogorku Kenesh of the Kyrgyz Republic (Ministry of Justice legal database). [Law On citizenship of the Kyrgyz Republic (current edition)](https://cbd.minjust.gov.kg/4-3549/edition/1272039/ru). Accessed 10 Nov 2026. Undated: possibly outdated.
-84. <a id="o84"></a>Akyikatchy (Ombudsman) of the Kyrgyz Republic, 24 Mar 2026. [115 hotline (Kyrgyz)](https://ombudsman.kg/kg/administration/hotline115). Accessed 10 Nov 2026.
-85. <a id="o85"></a>Ministry of Justice of the Kyrgyz Republic (Centralised legal database), 1 Aug 2024. [Cabinet of Ministers Decree No. 7 of 13 January 2023 'On measures to ensure the economic security of the Kyrgyz Republic' (edition of 1 August 2024)](https://cbd.minjust.gov.kg/7-21958/edition/1207218/ru). Accessed 10 Nov 2026. Possibly outdated.
-86. <a id="o86"></a>Ministry of Foreign Affairs of the Kyrgyz Republic, e-Visa portal. [Application for uniform permit from individual entrepreneur (sample statement letter)](https://www.evisa.e-gov.kg/images/up_iip.pdf?n=1). Accessed 10 Nov 2026. Undated: possibly outdated.
-87. <a id="o87"></a>Bangladesh Medical and Dental Council, 3 Jan 2016. [Letter on equivalence of medical and dental degrees obtained abroad](https://www.bmdc.org.bd/upl/doc/news/ag5zGHVMfOim.pdf). Accessed 10 Nov 2026. Possibly outdated.
-88. <a id="o88"></a>Bangladesh Medical and Dental Council, 22 Aug 2026. [Notice for Registration Qualifying Examination (MBBS/BDS), October 2026](https://www.bmdc.org.bd/upl/doc/news/oEdqZWGY0FPn.pdf). Accessed 10 Nov 2026.
-89. <a id="o89"></a>Bangladesh Medical and Dental Council, 19 Sep 2018. [Requirements to appear in Registration Qualifying Examination](https://www.bmdc.org.bd/upl/doc/news/NrKaWzqgouEZ.pdf). Accessed 10 Nov 2026. Possibly outdated.
-90. <a id="o90"></a>Government of the Kyrgyz Republic (Ministry of Justice legal database), 30 Apr 2026. [Decree No. 839 of 18 December 2012 on fees for consular services (edition of 30 April 2026)](https://cbd.minjust.gov.kg/7-15240/edition/25507/ru). Accessed 10 Nov 2026.
-91. <a id="o91"></a>Legislative and Parliamentary Affairs Division, Bangladesh. [The Bangladesh Citizenship Act, 1951](http://bdlaws.minlaw.gov.bd/act-details-242.html). Accessed 10 Nov 2026. Undated: possibly outdated.
-92. <a id="o92"></a>UNHCR, 1 Sep 2025. [Factsheet: National Office Kyrgyz Republic (figures as of 30 June 2025)](https://www.ecoi.net/en/file/local/2131331/Factsheet+-+National+Office+Kyrgyz+Republic%2C+EN%2C+2025.pdf). Accessed 10 Nov 2026. Possibly outdated.
-93. <a id="o93"></a>Finance Division, Ministry of Finance, Bangladesh, 1 Jun 2026. [National Budget Speech FY2026-27](https://customs.gov.bd/files/BudgetSpeech_2026_2027_E.pdf). Accessed 10 Nov 2026.
-94. <a id="o94"></a>National Bank of the Kyrgyz Republic, 7 Mar 2022. [Notice to consumers of financial services: complaints about banks and other financial-credit organisations](https://www.nbkr.kg/printver.jsp?item=31&lang=RUS&material=107221). Accessed 10 Nov 2026. Possibly outdated.
-95. <a id="o95"></a>Department of National Savings, Bangladesh, 14 Apr 2026. [Wage Earner Development Bond](https://nationalsavings.gov.bd/pages/static-pages/6922dfd3933eb65569e242e9). Accessed 10 Nov 2026.
-96. <a id="o96"></a>Wage Earners' Welfare Board. [Tk 3 lakh grant to the family of a worker who dies abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 10 Nov 2026. Undated: possibly outdated.
-97. <a id="o97"></a>Wage Earners' Welfare Board. [Financial help for injured and sick returnee workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 10 Nov 2026. Undated: possibly outdated.
-98. <a id="o98"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 10 Nov 2026.
-99. <a id="o99"></a>Wage Earners' Welfare Board. [Help bringing home the body of a worker who dies abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 10 Nov 2026. Undated: possibly outdated.
-100. <a id="o100"></a>Embassy of Bangladesh, Tashkent, 8 Jan 2026. [Home page](https://tashkent.mofa.gov.bd/). Accessed 10 Nov 2026.
-101. <a id="o101"></a>Wage Earners' Welfare Board. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 10 Nov 2026. Undated: possibly outdated.
-102. <a id="o102"></a>Wage Earners' Welfare Board, 1 Jan 2026. [Notice to migrant workers on insurance (image) (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/1/765079f5-04a8-4db9-ad33-031a1ba2d2eb.jpg). Accessed 7 Nov 2026.
-103. <a id="o103"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 10 Nov 2026.
-104. <a id="o104"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 10 Nov 2026.
-105. <a id="o105"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 10 Nov 2026.
-106. <a id="o106"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 10 Nov 2026.
-107. <a id="o107"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 10 Nov 2026.
-108. <a id="o108"></a>State Customs Service under the Ministry of Finance of the Kyrgyz Republic. [Information on moving cash across the border (saved by a team member on 11 November 2026)](https://www.customs.gov.kg/site/ru/master/customskg/jeke-adamdar-ucun (section: Информация относительно перемещения наличных денежных средств)). Accessed 11 Nov 2026. Undated: possibly outdated.
-109. <a id="o109"></a>Hazrat Shahjalal International Airport (Customs House, Dhaka). [Customs, HSIA (baggage rules for passengers)](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 10 Nov 2026. Undated: possibly outdated.
-110. <a id="o110"></a>Embassy of Bangladesh, Tashkent, 9 Jul 2025. [Office Hours](https://tashkent.mofa.gov.bd/pages/static-pages/6952668935ce18e1c05a9e26). Accessed 10 Nov 2026. Possibly outdated.
-111. <a id="o111"></a>Embassy of Bangladesh, Tashkent, 30 Sep 2025. [Press release: launch of e-passport services at the Embassy (30 September 2025)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tashkent-mofa/2024/12/0b5aae7e7aea4486a757f4462f01d083.pdf). Accessed 10 Nov 2026. Possibly outdated.
-112. <a id="o112"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 May 2025. [Office address](https://probashi.gov.bd/pages/static-pages/694032ef35ce18e1c05646cf). Accessed 10 Nov 2026. Possibly outdated.
-113. <a id="o113"></a>Wage Earners' Welfare Board, 16 Sep 2026. [Citizen's Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 10 Nov 2026.
+61. <a id="o61"></a>Bangladesh Police. [Online Police Clearance Certificate: notice on the fee and VAT from 21 December 2026](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 17 Dec 2026. Undated: possibly outdated.
+62. <a id="o62"></a>Probashi Kallyan Bank, 3 Aug 2026. [Women's migration loan](https://pkb.gov.bd/pages/static-pages/6922e03d933eb65569e2627c). Accessed 10 Nov 2026.
+63. <a id="o63"></a>myGov (Government of Bangladesh), 29 Nov 2019. [Migration loan (Probashi Kallyan Bank)](https://www.mygov.bd/services/info?id=BDGS-1726556874). Accessed 10 Nov 2026. Possibly outdated.
+64. <a id="o64"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 10 Nov 2026.
+65. <a id="o65"></a>Bureau of Manpower, Employment and Training (BMET), 24 Jun 2021. [Pre-departure training](https://bmet.gov.bd/pages/static-pages/6922e04f933eb65569e26705). Accessed 10 Nov 2026. Possibly outdated.
+66. <a id="o66"></a>Department of Immigration and Passports, 3 Aug 2026. [e-Passport form instructions](https://www.epassport.gov.bd/instructions/instructions). Accessed 10 Nov 2026.
+67. <a id="o67"></a>Security Services Division, Ministry of Home Affairs, 18 Feb 2025. [Circular: police verification relaxed for passports](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dip/2024/12/dde7e9c842ec4e4e9815fcf377688b71.pdf). Accessed 10 Nov 2026. Possibly outdated.
+68. <a id="o68"></a>Regional Passport Office, Natore, 26 Dec 2023. [Passport helpline](https://passport.natore.gov.bd/pages/news/697f6729c4774958d7c488ab). Accessed 10 Nov 2026. Possibly outdated.
+69. <a id="o69"></a>Embassy of Bangladesh, Tashkent, 29 Dec 2025. [An interactive session on postal voting with the members of Bangladeshi expatriate in Kyrgyzstan](https://tashkent.mofa.gov.bd/pages/static-pages/6952667535ce18e1c05a9400). Accessed 10 Nov 2026.
+70. <a id="o70"></a>Ministry of Foreign Affairs, Bangladesh. [List of countries acknowledging Bangladesh Apostille](https://mofa-servicedirectory.apostille.mygov.bd/recognized-country). Accessed 10 Nov 2026. Undated: possibly outdated.
+71. <a id="o71"></a>Ministry of Foreign Affairs, Bangladesh (e-Apostille). [Document Certification Authorities (chain of legalization)](https://mofa-servicedirectory.apostille.mygov.bd/chain-of-legalization). Accessed 10 Nov 2026. Undated: possibly outdated.
+72. <a id="o72"></a>Ministry of Foreign Affairs of the Kyrgyz Republic. [e-Visa portal: Get information and FAQ](https://evisa.e-gov.kg/get_information.php?lng=en). Accessed 10 Nov 2026. Undated: possibly outdated.
+73. <a id="o73"></a>Ministry of Foreign Affairs of the Kyrgyz Republic, e-Visa portal. [e-VISA: Contact us](https://www.evisa.e-gov.kg/contact_us.php?lng=en). Accessed 10 Nov 2026. Undated: possibly outdated.
+74. <a id="o74"></a>Technical Training Centre, Feni (BMET), 3 Feb 2026. [Pre-departure orientation fee notice](https://ttcf.feni.gov.bd/pages/news/6990c038c4774958d7c7f30e). Accessed 10 Nov 2026.
+75. <a id="o75"></a>Bureau of Manpower, Employment and Training (BMET). [PDO certificate download](https://training.oep.gov.bd/pdo-certificate). Accessed 10 Nov 2026. Undated: possibly outdated.
+76. <a id="o76"></a>Wage Earners' Welfare Board. [Membership / BMET clearance check (portal)](https://portal.wewb.gov.bd/bmet-wewbm-check). Accessed 10 Nov 2026. Undated: possibly outdated.
+77. <a id="o77"></a>Embassy of Bangladesh, Tashkent, 11 Jul 2025. [Address and Contacts](https://tashkent.mofa.gov.bd/pages/static-pages/6952668c35ce18e1c05a9f74). Accessed 10 Nov 2026. Possibly outdated.
+78. <a id="o78"></a>Ministry of Justice of the Kyrgyz Republic (Centralised Legal Database), 4 Sep 2026. [Cabinet of Ministers resolution No. 600 of 4 September 2026 on registration of foreigners, with the list of states exempt from registration (annex 2)](https://cbd.minjust.gov.kg/7-57819/edition/58392/ru). Accessed 10 Nov 2026.
+79. <a id="o79"></a>Ministry of Justice of the Kyrgyz Republic (Centralised Legal Database), 4 Sep 2026. [Procedure for registration of foreigners and stateless persons (annex 1 to resolution No. 600 of 4 September 2026), excerpt](https://cbd.minjust.gov.kg/230051568/edition/59274/ru). Accessed 10 Nov 2026.
+80. <a id="o80"></a>Ministry of Foreign Affairs of the Kyrgyz Republic, 18 Sep 2025. [Obtaining a work permit in the territory of the Kyrgyz Republic (Wayback copy, pre-2025 procedure)](https://mfa.gov.kg/en/dks-mid-kr-en/Consular-Services/Visa-issues/Issues-of-extending-visas-to-foreign-nationals/Obtaining-a-work-permit-in-the-territory-of-the-Kyrgyz-Republic). Accessed 10 Nov 2026. Possibly outdated.
+81. <a id="o81"></a>National Pension Authority, Bangladesh. [Universal Pension Scheme benefits (Probash scheme)](https://www.upension.gov.bd/Public/Benefits). Accessed 10 Nov 2026. Undated: possibly outdated.
+82. <a id="o82"></a>National Pension Authority, Bangladesh. [Universal Pension Scheme packages](https://www.upension.gov.bd/Public/Packages). Accessed 10 Nov 2026. Undated: possibly outdated.
+83. <a id="o83"></a>Embassy of Bangladesh, Tashkent, 14 Oct 2025. [Fees for issuance of e-passports (14 October 2025)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tashkent-mofa/2024/12/3ebc1f7d70b84a0f926d092b0febbc9e.pdf). Accessed 10 Nov 2026. Possibly outdated.
+84. <a id="o84"></a>Jogorku Kenesh of the Kyrgyz Republic (Ministry of Justice legal database). [Law On citizenship of the Kyrgyz Republic (current edition)](https://cbd.minjust.gov.kg/4-3549/edition/1272039/ru). Accessed 10 Nov 2026. Undated: possibly outdated.
+85. <a id="o85"></a>Akyikatchy (Ombudsman) of the Kyrgyz Republic, 24 Mar 2026. [115 hotline (Kyrgyz)](https://ombudsman.kg/kg/administration/hotline115). Accessed 10 Nov 2026.
+86. <a id="o86"></a>Ministry of Justice of the Kyrgyz Republic (Centralised legal database), 1 Aug 2024. [Cabinet of Ministers Decree No. 7 of 13 January 2023 'On measures to ensure the economic security of the Kyrgyz Republic' (edition of 1 August 2024)](https://cbd.minjust.gov.kg/7-21958/edition/1207218/ru). Accessed 10 Nov 2026. Possibly outdated.
+87. <a id="o87"></a>Ministry of Foreign Affairs of the Kyrgyz Republic, e-Visa portal. [Application for uniform permit from individual entrepreneur (sample statement letter)](https://www.evisa.e-gov.kg/images/up_iip.pdf?n=1). Accessed 10 Nov 2026. Undated: possibly outdated.
+88. <a id="o88"></a>Bangladesh Medical and Dental Council, 3 Jan 2016. [Letter on equivalence of medical and dental degrees obtained abroad](https://www.bmdc.org.bd/upl/doc/news/ag5zGHVMfOim.pdf). Accessed 10 Nov 2026. Possibly outdated.
+89. <a id="o89"></a>Bangladesh Medical and Dental Council, 22 Aug 2026. [Notice for Registration Qualifying Examination (MBBS/BDS), October 2026](https://www.bmdc.org.bd/upl/doc/news/oEdqZWGY0FPn.pdf). Accessed 10 Nov 2026.
+90. <a id="o90"></a>Bangladesh Medical and Dental Council, 19 Sep 2018. [Requirements to appear in Registration Qualifying Examination](https://www.bmdc.org.bd/upl/doc/news/NrKaWzqgouEZ.pdf). Accessed 10 Nov 2026. Possibly outdated.
+91. <a id="o91"></a>Government of the Kyrgyz Republic (Ministry of Justice legal database), 30 Apr 2026. [Decree No. 839 of 18 December 2012 on fees for consular services (edition of 30 April 2026)](https://cbd.minjust.gov.kg/7-15240/edition/25507/ru). Accessed 10 Nov 2026.
+92. <a id="o92"></a>Legislative and Parliamentary Affairs Division, Bangladesh. [The Bangladesh Citizenship Act, 1951](http://bdlaws.minlaw.gov.bd/act-details-242.html). Accessed 10 Nov 2026. Undated: possibly outdated.
+93. <a id="o93"></a>UNHCR, 1 Sep 2025. [Factsheet: National Office Kyrgyz Republic (figures as of 30 June 2025)](https://www.ecoi.net/en/file/local/2131331/Factsheet+-+National+Office+Kyrgyz+Republic%2C+EN%2C+2025.pdf). Accessed 10 Nov 2026. Possibly outdated.
+94. <a id="o94"></a>Finance Division, Ministry of Finance, Bangladesh, 1 Jun 2026. [National Budget Speech FY2026-27](https://customs.gov.bd/files/BudgetSpeech_2026_2027_E.pdf). Accessed 10 Nov 2026.
+95. <a id="o95"></a>National Bank of the Kyrgyz Republic, 7 Mar 2022. [Notice to consumers of financial services: complaints about banks and other financial-credit organisations](https://www.nbkr.kg/printver.jsp?item=31&lang=RUS&material=107221). Accessed 10 Nov 2026. Possibly outdated.
+96. <a id="o96"></a>Department of National Savings, Bangladesh, 14 Apr 2026. [Wage Earner Development Bond](https://nationalsavings.gov.bd/pages/static-pages/6922dfd3933eb65569e242e9). Accessed 10 Nov 2026.
+97. <a id="o97"></a>Wage Earners' Welfare Board. [Tk 3 lakh grant to the family of a worker who dies abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 10 Nov 2026. Undated: possibly outdated.
+98. <a id="o98"></a>Wage Earners' Welfare Board. [Financial help for injured and sick returnee workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 10 Nov 2026. Undated: possibly outdated.
+99. <a id="o99"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 10 Nov 2026.
+100. <a id="o100"></a>Wage Earners' Welfare Board. [Help bringing home the body of a worker who dies abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 10 Nov 2026. Undated: possibly outdated.
+101. <a id="o101"></a>Embassy of Bangladesh, Tashkent, 8 Jan 2026. [Home page](https://tashkent.mofa.gov.bd/). Accessed 10 Nov 2026.
+102. <a id="o102"></a>Wage Earners' Welfare Board. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 10 Nov 2026. Undated: possibly outdated.
+103. <a id="o103"></a>Wage Earners' Welfare Board, 1 Jan 2026. [Notice to migrant workers on insurance (image) (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/1/765079f5-04a8-4db9-ad33-031a1ba2d2eb.jpg). Accessed 7 Nov 2026.
+104. <a id="o104"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 10 Nov 2026.
+105. <a id="o105"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 10 Nov 2026.
+106. <a id="o106"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 10 Nov 2026.
+107. <a id="o107"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 10 Nov 2026.
+108. <a id="o108"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 10 Nov 2026.
+109. <a id="o109"></a>State Customs Service under the Ministry of Finance of the Kyrgyz Republic. [Information on moving cash across the border (saved by a team member on 11 November 2026)](https://www.customs.gov.kg/site/ru/master/customskg/jeke-adamdar-ucun (section: Информация относительно перемещения наличных денежных средств)). Accessed 11 Nov 2026. Undated: possibly outdated.
+110. <a id="o110"></a>Hazrat Shahjalal International Airport (Customs House, Dhaka). [Customs, HSIA (baggage rules for passengers)](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 10 Nov 2026. Undated: possibly outdated.
+111. <a id="o111"></a>Embassy of Bangladesh, Tashkent, 9 Jul 2025. [Office Hours](https://tashkent.mofa.gov.bd/pages/static-pages/6952668935ce18e1c05a9e26). Accessed 10 Nov 2026. Possibly outdated.
+112. <a id="o112"></a>Embassy of Bangladesh, Tashkent, 30 Sep 2025. [Press release: launch of e-passport services at the Embassy (30 September 2025)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tashkent-mofa/2024/12/0b5aae7e7aea4486a757f4462f01d083.pdf). Accessed 10 Nov 2026. Possibly outdated.
+113. <a id="o113"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 May 2025. [Office address](https://probashi.gov.bd/pages/static-pages/694032ef35ce18e1c05646cf). Accessed 10 Nov 2026. Possibly outdated.
+114. <a id="o114"></a>Wage Earners' Welfare Board, 16 Sep 2026. [Citizen's Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 10 Nov 2026.
 
 <a id="needs-an-official-source"></a>
 
@@ -2044,7 +2045,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n48"></a>N48. Economist.kg, 19 Feb 2026. [Migration in the Kyrgyz Republic: results of 2025](https://economist.kg/ekonomika/2026/02/19/mighratsiia-v-kr-novyie-pravila-stroitielnyi-bum-i-pritok-rabochiei-sily-itoghi-2025-ghoda/). Accessed 10 Nov 2026.
 - <a id="n49"></a>N49. Economist.kg, 18 Mar 2026. [V Bishkeke nakryli kanal legalizatsii migrantov iz Pakistana i Bangladesh cherez fiktivnye medosmotry (Channel legalising Pakistani and Bangladeshi migrants through fake medical checks busted in Bishkek)](https://economist.kg/society/2026/03/18/v-bishkiekie-nakryli-kanal-lieghalizatsii-mighrantov-iz-pakistana-i-banghladiesh-chieriez-fiktivnyie-miedosmotry/). Accessed 10 Nov 2026.
 - <a id="n50"></a>N50. The Daily Star. [Fake job offer in Kyrgyzstan: 3 of a trafficking syndicate held](https://thedailystar.net/news/bangladesh/news/fake-job-offer-kyrgyzstan-3-trafficking-syndicate-held-3604471). Accessed 10 Nov 2026. Undated: possibly outdated.
-- <a id="n51"></a>N51. The Business Standard, 25 Nov 2025. [Digital recruitment scams: a nightmare for thousands of Bangladeshi migrants](https://www.tbsnews.net/thoughts/digital-recruitment-scams-nightmare-thousands-bangladeshi-migrants-1294116). Accessed 10 Nov 2026.
+- <a id="n51"></a>N51. The Business Standard, 25 Nov 2025. [Digital recruitment scams: a nightmare for thousands of Bangladeshi migrants](https://www.tbsnews.net/thoughts/digital-recruitment-scams-nightmare-thousands-bangladeshi-migrants-1294116). Accessed 10 Nov 2026. Possibly outdated.
 - <a id="n52"></a>N52. The Business Standard, 16 Aug 2022. [Labour migration: allegations of falling victims of fraud in Kyrgyzstan](https://www.tbsnews.net/node/478598). Accessed 10 Nov 2026. Possibly outdated.
 - <a id="n53"></a>N53. Radio Azattyk (RFE/RL Kyrgyz Service), 21 Feb 2024. [I plan to work three years: Bangladeshis in Kyrgyzstan's sewing shops](https://www.azattyqasia.org/a/32828599.html). Accessed 10 Nov 2026. Possibly outdated.
 - <a id="n54"></a>N54. tour.too.kg (Bishkek travel and visa agency), Nov 2025. [Единое разрешение: Рабочая виза в Кыргызстан 2025 (Wayback copy)](https://tour.too.kg/rabochaya-viza-kyrgyzstan-2025). Accessed 10 Nov 2026. Possibly outdated.

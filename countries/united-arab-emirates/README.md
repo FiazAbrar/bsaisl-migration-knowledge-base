@@ -2,7 +2,7 @@
 
 # United Arab Emirates: migration guide
 
-Sources checked up to 23 Nov 2026.
+Sources checked up to 17 Dec 2026.
 
 How to go to the United Arab Emirates (UAE) on a Bangladeshi passport, visa by visa, step by step. \[3\] is an official source; \[N3\] is a news, NGO, research or guide source, listed under "Needs an official source"; a year, like \[N3 (2022)\], marks a source older than 2025. "Need to know" marks a point no source has yet confirmed. "You'll need:" lists what to have before starting a procedure.
 
@@ -675,13 +675,13 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
    3. Go to the passport office with the original NID and certificates <sup>[93](#o93)</sup>. Delivery is within 15, 7 or 2 working days of biometric enrolment <sup>[69](#o69), [94](#o94)</sup>. No police verification is needed with an online-verified NID <sup>[95](#o95)</sup>.
 
    **If it fails:** passport helpline 16445 (09666716445 from abroad), 24 hours <sup>[96 (2023)](#o96)</sup>. If the passport is lost, file a GD (General Diary, a police report) at the nearest police station and re-apply with a copy of the old passport and the GD <sup>[93](#o93)</sup>.
-2. <a id="step-4-passport-police-clearance-and-certificates-item-2"></a>**Get a police clearance only if the agency or employer asks for one.** It is not confirmed that Bangladeshi UAE workers need it: ICP asks for an attested certificate of good conduct for work entry only for "announced categories", which it doesn't name <sup>[89](#o89)</sup>. Ask before paying the Tk 1,500 fee <sup>[97](#o97)</sup>.
+2. <a id="step-4-passport-police-clearance-and-certificates-item-2"></a>**Get a police clearance only if the agency or employer asks for one.** It is not confirmed that Bangladeshi UAE workers need it: ICP asks for an attested certificate of good conduct for work entry only for "announced categories", which it doesn't name <sup>[89](#o89)</sup>. Ask before paying the fee: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) <sup>[97](#o97), [98](#o98)</sup>.
 
    You'll need <sup>[97](#o97)</sup>:
    - a passport valid at least 3 months;
    - a present address that is the permanent or emergency address in the passport, where you live;
    - a scan of the passport data page attested by a first-class gazetted officer;
-   - Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge.
+   - Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge <sup>[98](#o98)</sup>.
 
    1. Register at [pcc.police.gov.bd](https://pcc.police.gov.bd/), log in and click "Apply" <sup>[97](#o97)</sup>.
    2. Fill in your personal details, then your present and permanent addresses; police verify you at the present address <sup>[97](#o97)</sup>.
@@ -693,13 +693,13 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
    > **Need to know**
    > - Is Bangladesh among ICP's "announced categories" that need an attested police clearance for a work entry permit, and which UAE jobs or emirates ask Bangladeshi workers for one <sup>[89](#o89)</sup>?
 
-3. <a id="step-4-passport-police-clearance-and-certificates-item-3"></a>**Certificates, only for skill levels 1 to 5.** The chain is: issuing authority and Ministry of Education <sup>[98](#o98)</sup>, then MoFA (Ministry of Foreign Affairs) Bangladesh, then the UAE Embassy in Dhaka through UAE MOFA's "Attestation through UAE Missions Abroad" service <sup>[99](#o99)</sup>. In that order:
-   1. **Issuing authority and Ministry of Education.** SSC and HSC certificates are verified by the Education Board, degrees by the university, then by the Ministry of Education <sup>[98](#o98)</sup>. Experience certificates instead must be attested by BMET or the Ministry of Expatriates' Welfare and notarised; MoFA then attests them free <sup>[100](#o100)</sup>.
-   2. **MoFA online.** On mygov.bd, register, choose the attestation service for the document, upload it as JPEG/JPG/PNG and pay Tk 200 a page; it takes 5 working days, and an SMS tells you when MoFA has issued the Apostille, its attestation certificate, which you download from your mygov account <sup>[100](#o100)</sup>.
-   3. **MoFA consular counter.** The UAE does not accept Bangladesh's e-Apostille on its own <sup>[100](#o100), [N61](#n61)</sup>, so take the Apostille and documents to MoFA's consular counter, 10:00-13:00, for a consular sticker <sup>[100](#o100)</sup>.
-   4. **UAE MOFA.** Apply online: sign in, choose "Attestation through UAE Missions Abroad", pay and note the reference number; if you can't apply online, go to the mission <sup>[99](#o99)</sup>.
+3. <a id="step-4-passport-police-clearance-and-certificates-item-3"></a>**Certificates, only for skill levels 1 to 5.** The chain is: issuing authority and Ministry of Education <sup>[99](#o99)</sup>, then MoFA (Ministry of Foreign Affairs) Bangladesh, then the UAE Embassy in Dhaka through UAE MOFA's "Attestation through UAE Missions Abroad" service <sup>[100](#o100)</sup>. In that order:
+   1. **Issuing authority and Ministry of Education.** SSC and HSC certificates are verified by the Education Board, degrees by the university, then by the Ministry of Education <sup>[99](#o99)</sup>. Experience certificates instead must be attested by BMET or the Ministry of Expatriates' Welfare and notarised; MoFA then attests them free <sup>[101](#o101)</sup>.
+   2. **MoFA online.** On mygov.bd, register, choose the attestation service for the document, upload it as JPEG/JPG/PNG and pay Tk 200 a page; it takes 5 working days, and an SMS tells you when MoFA has issued the Apostille, its attestation certificate, which you download from your mygov account <sup>[101](#o101)</sup>.
+   3. **MoFA consular counter.** The UAE does not accept Bangladesh's e-Apostille on its own <sup>[101](#o101), [N61](#n61)</sup>, so take the Apostille and documents to MoFA's consular counter, 10:00-13:00, for a consular sticker <sup>[101](#o101)</sup>.
+   4. **UAE MOFA.** Apply online: sign in, choose "Attestation through UAE Missions Abroad", pay and note the reference number; if you can't apply online, go to the mission <sup>[100](#o100)</sup>.
 
-   **Check it is real:** UAE MOFA's digital verification, verify.mofa.gov.ae <sup>[99](#o99)</sup>. **If it fails:** UAE MOFA support +97180044444 <sup>[99](#o99)</sup>.
+   **Check it is real:** UAE MOFA's digital verification, verify.mofa.gov.ae <sup>[100](#o100)</sup>. **If it fails:** UAE MOFA support +97180044444 <sup>[100](#o100)</sup>.
 
    > **Need to know**
    > - What does the UAE Embassy in Dhaka charge per certificate, and how long does it take?
@@ -710,8 +710,8 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
 
 1. <a id="step-5-check-your-visa-and-permit-are-real-item-1"></a>**The job offer and work permit:** on [inquiry.mohre.gov.ae](https://inquiry.mohre.gov.ae/), "Inquire about job offers" (filled in as in [Step 2, item 3: Check the offer is real before you pay anything](#step-2-the-job-offer-and-contract-mohre-offer-letter-item-3)) and "Electronic work permit information" (معلومات تصريح العمل الإلكتروني) <sup>[6](#o6), [81](#o81), [80](#o80)</sup>. MOHRE's call centre is 600590000, 24 hours <sup>[23](#o23)</sup>.
 2. <a id="step-5-check-your-visa-and-permit-are-real-item-2"></a>**The entry permit:** first see which emirate issued it <sup>[6](#o6)</sup>.
-   - *Dubai:* GDRFA's Visa Status page, [smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx](https://smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx) <sup>[101 (2024)](#o101)</sup>. The form is in Arabic. Choose "ملف" (file) and enter the file number, nationality (207 - بنجلاديش, Bangladesh) and date of birth; or choose "طلب" (application) and enter the application number, transaction number, payment date and first name in English <sup>[102](#o102)</sup>. Help: +971 4 313 9999 from abroad, 800 5111 in the UAE <sup>[103](#o103)</sup>.
-   - *Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah:* ICP's "File Validity" page at [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/fileValidity) <sup>[6](#o6), [104](#o104)</sup>. Leave "GCC Citizen" unticked <sup>[104](#o104)</sup>. Under "Search By" choose "File No." or "Passport Information", and under "Select the Type" choose "Residency", "Visa" or "Emirates ID" <sup>[104](#o104)</sup>. With "File No." and "Residency", give the "Emirate Unified Number", the file number or the Emirates ID number, then pick the nationality and type the date of birth (dd/MM/yyyy) <sup>[104](#o104)</sup>. Help: 600522222 <sup>[103](#o103)</sup>.
+   - *Dubai:* GDRFA's Visa Status page, [smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx](https://smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx) <sup>[102 (2024)](#o102)</sup>. The form is in Arabic. Choose "ملف" (file) and enter the file number, nationality (207 - بنجلاديش, Bangladesh) and date of birth; or choose "طلب" (application) and enter the application number, transaction number, payment date and first name in English <sup>[103](#o103)</sup>. Help: +971 4 313 9999 from abroad, 800 5111 in the UAE <sup>[104](#o104)</sup>.
+   - *Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah:* ICP's "File Validity" page at [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/fileValidity) <sup>[6](#o6), [105](#o105)</sup>. Leave "GCC Citizen" unticked <sup>[105](#o105)</sup>. Under "Search By" choose "File No." or "Passport Information", and under "Select the Type" choose "Residency", "Visa" or "Emirates ID" <sup>[105](#o105)</sup>. With "File No." and "Residency", give the "Emirate Unified Number", the file number or the Emirates ID number, then pick the nationality and type the date of birth (dd/MM/yyyy) <sup>[105](#o105)</sup>. Help: 600522222 <sup>[104](#o104)</sup>.
 3. <a id="step-5-check-your-visa-and-permit-are-real-item-3"></a>**The company:** National Economic Register, [ner.economy.ae](https://ner.economy.ae/) (see [Step 2, item 3: Check the offer is real before you pay anything](#step-2-the-job-offer-and-contract-mohre-offer-letter-item-3)) <sup>[6](#o6)</sup>.
 4. <a id="step-5-check-your-visa-and-permit-are-real-item-4"></a>**After arrival, your Emirates ID application:** at smartservices.icp.gov.ae with the application number starting 010 <sup>[92](#o92)</sup>.
 
@@ -726,8 +726,8 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
 
 ### 3.6 Step 6: Orientation, BMET clearance and the flight
 
-1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the pre-departure orientation (PDO), 3 days.** It is compulsory, at one of 70 BMET institutes; pay against a money receipt (Tk 200 at Feni TTC; pay no more) <sup>[21](#o21), [70](#o70)</sup>. Download the certificate at training.oep.gov.bd/pdo-certificate: type your passport or NID number and the captcha <sup>[105](#o105)</sup>.
-2. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-2"></a>**Check the contract** at least 2 days before you go: job, employer, workplace, length, pay, leave and airfare <sup>[106 (2021)](#o106)</sup>, against the permission letter (see [Step 1, item 3: Through a recruiting agency: find an agency that holds a UAE job order, then check its permission letter](#step-1-find-a-real-job-item-3)).
+1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the pre-departure orientation (PDO), 3 days.** It is compulsory, at one of 70 BMET institutes; pay against a money receipt (Tk 200 at Feni TTC; pay no more) <sup>[21](#o21), [70](#o70)</sup>. Download the certificate at training.oep.gov.bd/pdo-certificate: type your passport or NID number and the captcha <sup>[106](#o106)</sup>.
+2. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-2"></a>**Check the contract** at least 2 days before you go: job, employer, workplace, length, pay, leave and airfare <sup>[107 (2021)](#o107)</sup>, against the permission letter (see [Step 1, item 3: Through a recruiting agency: find an agency that holds a UAE job order, then check its permission letter](#step-1-find-a-real-job-item-3)).
 3. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-3"></a>**BMET clearance (the smart card).** The agency applies with the demand letter, power of attorney, contract and skill certificates; BMET clears within 3 working days of the visa <sup>[3](#o3), [21](#o21)</sup>. Your costs:
    - welfare fee Tk 5,500 to the Wage Earners' Welfare Board from 1 October 2026 <sup>[36](#o36)</sup>;
    - insurance Tk 1,000 once (5 years, Tk 10 lakh cover) <sup>[37](#o37)</sup>;
@@ -737,9 +737,9 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
    > **Need to know**
    > - Is the Tk 250 clearance fee still charged, given the Ministry reportedly abolished the smart card fee in December 2024 <sup>[N62 (2024)](#n62)</sup>?
 
-   **Individual visa:** apply at BMET's emigration branch, Dhaka, or the Chattogram DEMO with your application, visa copy, any contract, attested OEP card copy, a Tk 300 stamp declaration and the pay order for the welfare fee and insurance <sup>[21](#o21)</sup>. Women on a single visa need a guardian's no-objection letter <sup>[106 (2021)](#o106)</sup>.
+   **Individual visa:** apply at BMET's emigration branch, Dhaka, or the Chattogram DEMO with your application, visa copy, any contract, attested OEP card copy, a Tk 300 stamp declaration and the pay order for the welfare fee and insurance <sup>[21](#o21)</sup>. Women on a single visa need a guardian's no-objection letter <sup>[107 (2021)](#o107)</sup>.
 
-   **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check: type your passport number (or membership ID) and the captcha <sup>[107](#o107)</sup>; the airport welfare desks check smart cards <sup>[21](#o21)</sup>. Workers sent on fake smart cards got neither legal status nor jobs <sup>[N46 (2022)](#n46)</sup>. **If it fails:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd, or the OEP hotline 09614445271 <sup>[21](#o21), [54](#o54)</sup>.
+   **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check: type your passport number (or membership ID) and the captcha <sup>[108](#o108)</sup>; the airport welfare desks check smart cards <sup>[21](#o21)</sup>. Workers sent on fake smart cards got neither legal status nor jobs <sup>[N46 (2022)](#n46)</sup>. **If it fails:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd, or the OEP hotline 09614445271 <sup>[21](#o21), [54](#o54)</sup>.
 4. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-4"></a>**The flight.** The employer pays the airfare, and an agency representative must fly with you or meet you at the UAE airport <sup>[3](#o3)</sup>.
 5. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-5"></a>**Before you fly:** keep one set of copies at home and 3 with you, open 2 bank accounts, and never carry a packet you don't know <sup>[37](#o37)</sup>. Save the labour wing numbers (see ["Contacts"](#contacts)).
 
@@ -747,17 +747,17 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
 
 ### 3.7 Step 7: After arrival (medical fitness test, Emirates ID, residence, bank account, SIM)
 
-1. <a id="step-7-after-arrival-medical-fitness-test-emirates-id-residence-bank-account-sim-item-1"></a>**The employer applies and pays for the medical, Emirates ID and residence within 60 days of entry; you attend.** These are employment costs the employer may not pass to you <sup>[91 (2024)](#o91), [12 (2021)](#o12)</sup>. After 60 days fines of AED 50 a day apply, and a residence visa can't be processed while you are outside the UAE <sup>[91 (2024)](#o91), [108](#o108), [6](#o6)</sup>.
+1. <a id="step-7-after-arrival-medical-fitness-test-emirates-id-residence-bank-account-sim-item-1"></a>**The employer applies and pays for the medical, Emirates ID and residence within 60 days of entry; you attend.** These are employment costs the employer may not pass to you <sup>[91 (2024)](#o91), [12 (2021)](#o12)</sup>. After 60 days fines of AED 50 a day apply, and a residence visa can't be processed while you are outside the UAE <sup>[91 (2024)](#o91), [109](#o109), [6](#o6)</sup>.
 
    > **Need to know**
    > - Is the deadline 60 days from entry (ICP) or one month (u.ae, "Preparing to work") <sup>[91 (2024)](#o91), [85](#o85)</sup>?
 
-2. <a id="step-7-after-arrival-medical-fitness-test-emirates-id-residence-bank-account-sim-item-2"></a>**Medical fitness test.** You must be found free of communicable diseases to get residence <sup>[109](#o109), [110](#o110)</sup>. The tests are HIV, hepatitis B, leprosy, syphilis and tuberculosis (TB), plus pregnancy for domestic workers <sup>[85](#o85)</sup>. Residency is refused if HIV or leprosy is positive <sup>[85](#o85)</sup>. TB scars or active or drug-resistant TB bring a conditional certificate and a one-year residence while you are treated in the UAE <sup>[109](#o109), [85](#o85)</sup>. Abu Dhabi uses a chest X-ray <sup>[109](#o109)</sup>; Emirates Health Services (EHS) centres do the laboratory tests and radiology (X-ray) examinations needed <sup>[110](#o110), [111](#o111)</sup>.
+2. <a id="step-7-after-arrival-medical-fitness-test-emirates-id-residence-bank-account-sim-item-2"></a>**Medical fitness test.** You must be found free of communicable diseases to get residence <sup>[110](#o110), [111](#o111)</sup>. The tests are HIV, hepatitis B, leprosy, syphilis and tuberculosis (TB), plus pregnancy for domestic workers <sup>[85](#o85)</sup>. Residency is refused if HIV or leprosy is positive <sup>[85](#o85)</sup>. TB scars or active or drug-resistant TB bring a conditional certificate and a one-year residence while you are treated in the UAE <sup>[110](#o110), [85](#o85)</sup>. Abu Dhabi uses a chest X-ray <sup>[110](#o110)</sup>; Emirates Health Services (EHS) centres do the laboratory tests and radiology (X-ray) examinations needed <sup>[111](#o111), [112](#o112)</sup>.
 
-   - *Dubai:* Dubai Health's 25 "Salem" medical fitness centres, including Al Quoz, Al Yalayis Jebel Ali, JAFZA (Jebel Ali Free Zone) and Al Muhaisnah; premium results in 6 to 24 hours <sup>[112](#o112)</sup>. EHS also runs residency medical centres in Dubai: Al Nahda, Salah El Deen, Ibn Battuta, Dragon Mart 2, Al Baraha Smart and Al Refaa <sup>[110](#o110)</sup>.
-   - *Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain:* EHS centres, for example Sahara and Al Khibra (Sharjah), Musheirif (Ajman), Dahan (Ras Al Khaimah), Mena Tower (Fujairah) and Al Madar (Umm Al Quwain) <sup>[110](#o110), [111](#o111)</sup>. The fee for workers is AED 250 plus the centre's printing fee <sup>[110](#o110)</sup>. For domestic workers, private drivers and nursery supervisors it is AED 350, including AED 50 vaccination for a new application and AED 50 pregnancy test; for salon, barbershop, gym and health-facility workers AED 300, including AED 50 vaccination for a new application; both also pay the centre's printing fee <sup>[110](#o110)</sup>. Apply on the EHS website or app (log in with UAE Pass, the UAE's digital ID), by the EHS call centre, at a typing centre or at the centre; pay, arrive 20 minutes before the appointment, and get an electronic report within 24 hours <sup>[110](#o110)</sup>. EHS toll free: 800 8877 <sup>[110](#o110)</sup>.
+   - *Dubai:* Dubai Health's 25 "Salem" medical fitness centres, including Al Quoz, Al Yalayis Jebel Ali, JAFZA (Jebel Ali Free Zone) and Al Muhaisnah; premium results in 6 to 24 hours <sup>[113](#o113)</sup>. EHS also runs residency medical centres in Dubai: Al Nahda, Salah El Deen, Ibn Battuta, Dragon Mart 2, Al Baraha Smart and Al Refaa <sup>[111](#o111)</sup>.
+   - *Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain:* EHS centres, for example Sahara and Al Khibra (Sharjah), Musheirif (Ajman), Dahan (Ras Al Khaimah), Mena Tower (Fujairah) and Al Madar (Umm Al Quwain) <sup>[111](#o111), [112](#o112)</sup>. The fee for workers is AED 250 plus the centre's printing fee <sup>[111](#o111)</sup>. For domestic workers, private drivers and nursery supervisors it is AED 350, including AED 50 vaccination for a new application and AED 50 pregnancy test; for salon, barbershop, gym and health-facility workers AED 300, including AED 50 vaccination for a new application; both also pay the centre's printing fee <sup>[111](#o111)</sup>. Apply on the EHS website or app (log in with UAE Pass, the UAE's digital ID), by the EHS call centre, at a typing centre or at the centre; pay, arrive 20 minutes before the appointment, and get an electronic report within 24 hours <sup>[111](#o111)</sup>. EHS toll free: 800 8877 <sup>[111](#o111)</sup>.
 
-   You'll need: a passport photo, your passport and the entry permit copy <sup>[113](#o113), [110](#o110)</sup>.
+   You'll need: a passport photo, your passport and the entry permit copy <sup>[114](#o114), [111](#o111)</sup>.
 
    > **Need to know**
    > - What happens to a worker found HIV-positive or unfit: who pays the flight home, and is the worker detained first?
@@ -792,17 +792,17 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
 1. <a id="scams-done-to-you-item-1"></a>**A "free visa" or job that doesn't exist.** The visa is real but has no job behind it; you pay again to renew <sup>[N9](#n9)</sup>.
    **Check it is real:** ask for the MOHRE offer letter and check it by reference number; check an entry permit on GDRFA Dubai (if issued in Dubai) or ICP (the other emirates) <sup>[6](#o6)</sup>. **Report it:** MOHRE, +971 6 802 7666 or ask@mohre.gov.ae <sup>[6](#o6)</sup>; in Bangladesh, 16135 or a written complaint to BMET (see ["If an agency or broker takes your money"](#if-an-agency-or-broker-takes-your-money)) <sup>[75](#o75), [21](#o21)</sup>.
 2. <a id="scams-done-to-you-item-2"></a>**A fake or oversold smart card.** It gives you neither legal status nor a job: in 2022 cards were sold beyond the UAE permissions, and workers flown on fake cards got neither <sup>[N46 (2022)](#n46)</sup>.
-   **Check it is real:** on portal.wewb.gov.bd/bmet-wewbm-check (see [Step 6, item 3: BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)) <sup>[107](#o107)</sup>. **Report it:** 16135, or in writing to BMET's Director General (see ["If an agency or broker takes your money"](#if-an-agency-or-broker-takes-your-money)) <sup>[75](#o75), [21](#o21)</sup>.
+   **Check it is real:** on portal.wewb.gov.bd/bmet-wewbm-check (see [Step 6, item 3: BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3)) <sup>[108](#o108)</sup>. **Report it:** 16135, or in writing to BMET's Director General (see ["If an agency or broker takes your money"](#if-an-agency-or-broker-takes-your-money)) <sup>[75](#o75), [21](#o21)</sup>.
 3. <a id="scams-done-to-you-item-3"></a>**"Your cancelled visa can be reinstated for a fee."** Only the UAE government can reactivate a visa; the embassy only collects details and passes them to the UAE government <sup>[N7](#n7)</sup>. In July 2026 the embassy warned that false information was circulating under the Bangladesh government's logo, the national flag and even the embassy's email address <sup>[N65](#n65), [N66](#n66)</sup>.
    **Check it is real:** check the visa yourself on GDRFA (Dubai) or ICP (the other emirates), as in [Step 5, item 2: The entry permit](#step-5-check-your-visa-and-permit-are-real-item-2) <sup>[6](#o6)</sup>; trust only official sources <sup>[N66](#n66)</sup>. **Report it:** to Dubai Police on 901, its app or the eCrime platform <sup>[N60](#n60)</sup>; in Bangladesh, taking money on a false job promise is a crime: call 16135 <sup>[78 (2023)](#o78), [75](#o75)</sup>.
 4. <a id="scams-done-to-you-item-4"></a>**"Visa ban" or "visa open" posts.** The 2025 ban story came from a website that cheated customers (see [Tourist visa](#tourist-visa), Scams, "Done to travellers") <sup>[18](#o18)</sup>.
-   **Check it is real:** only the Embassy's own channels (see ["Contacts"](#contacts)) <sup>[114](#o114), [N66](#n66)</sup>. **Report it:** a fraudulent visa website to Dubai Police's app or eCrime platform <sup>[N60](#n60)</sup>.
+   **Check it is real:** only the Embassy's own channels (see ["Contacts"](#contacts)) <sup>[115](#o115), [N66](#n66)</sup>. **Report it:** a fraudulent visa website to Dubai Police's app or eCrime platform <sup>[N60](#n60)</sup>.
 5. <a id="scams-done-to-you-item-5"></a>**Ticket gouging.** During the cancellations, Dhaka-UAE one-way fares of Tk 15,000-20,000 were sold for Tk 70,000 to 1 lakh <sup>[N23](#n23)</sup>. No check or report route is known yet (Need to know below).
 
    > **Need to know**
    > - Where can a worker check the normal Dhaka-UAE fare and complain about an overpriced ticket?
 6. <a id="scams-done-to-you-item-6"></a>**Fake certificates.** Agencies have submitted certificates from institutions that did not exist <sup>[N6](#n6)</sup>.
-   **Check it is real:** UAE MOFA's digital verification, verify.mofa.gov.ae ([Step 4, item 3: Certificates, only for skill levels 1 to 5](#step-4-passport-police-clearance-and-certificates-item-3)) <sup>[99](#o99)</sup>.
+   **Check it is real:** UAE MOFA's digital verification, verify.mofa.gov.ae ([Step 4, item 3: Certificates, only for skill levels 1 to 5](#step-4-passport-police-clearance-and-certificates-item-3)) <sup>[100](#o100)</sup>.
 
 <a id="scams-done-by-the-migrant"></a>
 
@@ -814,19 +814,19 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
 
 ### 3.9 Your rights at work
 
-Federal Decree-Law 33 of 2021 (the UAE Labour Law, in force since 2 February 2022) and its Executive Regulations (Cabinet Resolution 1 of 2022) cover private-sector workers; domestic workers have their own law <sup>[84](#o84), [12 (2021)](#o12), [79 (2022)](#o79), [115](#o115)</sup>. MOHRE (the Ministry of Human Resources and Emiratisation) enforces them <sup>[12 (2021)](#o12)</sup>. Free-zone workers come under the free zone's own regulations together with the Labour Law (see ["Work visa: free zone employee"](#work-visa-free-zone-employee)) <sup>[43](#o43)</sup>.
+Federal Decree-Law 33 of 2021 (the UAE Labour Law, in force since 2 February 2022) and its Executive Regulations (Cabinet Resolution 1 of 2022) cover private-sector workers; domestic workers have their own law <sup>[84](#o84), [12 (2021)](#o12), [79 (2022)](#o79), [116](#o116)</sup>. MOHRE (the Ministry of Human Resources and Emiratisation) enforces them <sup>[12 (2021)](#o12)</sup>. Free-zone workers come under the free zone's own regulations together with the Labour Law (see ["Work visa: free zone employee"](#work-visa-free-zone-employee)) <sup>[43](#o43)</sup>.
 
 <a id="contract"></a>
 
 #### 3.9.1 Contract
 
-Contracts are fixed-term and renewable by agreement; there are no open-ended contracts <sup>[12 (2021)](#o12)</sup>. You get one of the two copies <sup>[12 (2021)](#o12)</sup>, in Arabic plus a language you understand (Arabic prevails in a dispute) <sup>[12 (2021)](#o12)</sup>. Its terms must match the MOHRE job offer you signed in Bangladesh <sup>[116](#o116)</sup>. MOHRE job offer forms carry a barcode serial number you can check on 600590000, the MOHRE website or app <sup>[82](#o82)</sup>. MOHRE's "Know Your Rights" guide exists in Bengali <sup>[116](#o116)</sup>.
+Contracts are fixed-term and renewable by agreement; there are no open-ended contracts <sup>[12 (2021)](#o12)</sup>. You get one of the two copies <sup>[12 (2021)](#o12)</sup>, in Arabic plus a language you understand (Arabic prevails in a dispute) <sup>[12 (2021)](#o12)</sup>. Its terms must match the MOHRE job offer you signed in Bangladesh <sup>[117](#o117)</sup>. MOHRE job offer forms carry a barcode serial number you can check on 600590000, the MOHRE website or app <sup>[82](#o82)</sup>. MOHRE's "Know Your Rights" guide exists in Bengali <sup>[117](#o117)</sup>.
 
 <a id="no-fees-no-passport-keeping"></a>
 
 #### 3.9.2 No fees, no passport-keeping
 
-Recruitment, travel and residence-permit costs are the employer's <sup>[116](#o116)</sup>; charging workers recruitment fees is illegal <sup>[116](#o116)</sup>. The employer may not keep your passport or other official documents, and you need no employer permission to leave the country <sup>[116](#o116), [12 (2021)](#o12)</sup>. Forced work, threats, sexual harassment, bullying and violence are banned <sup>[12 (2021)](#o12)</sup>. If the employer keeps your passport, the Bangladesh labour wing takes complaints (see ["4. The labour wing"](#4-the-labour-wing)) <sup>[66](#o66)</sup>.
+Recruitment, travel and residence-permit costs are the employer's <sup>[117](#o117)</sup>; charging workers recruitment fees is illegal <sup>[117](#o117)</sup>. The employer may not keep your passport or other official documents, and you need no employer permission to leave the country <sup>[117](#o117), [12 (2021)](#o12)</sup>. Forced work, threats, sexual harassment, bullying and violence are banned <sup>[12 (2021)](#o12)</sup>. If the employer keeps your passport, the Bangladesh labour wing takes complaints (see ["4. The labour wing"](#4-the-labour-wing)) <sup>[66](#o66)</sup>.
 
 > **Need to know**
 > - Does MOHRE take a complaint about a kept passport through "Register Labour Complaints", and what does it do to the employer?
@@ -835,30 +835,30 @@ Recruitment, travel and residence-permit costs are the employer's <sup>[116](#o1
 
 #### 3.9.3 Hours and overtime
 
-- 8 hours a day or 48 a week; 2 hours less in Ramadan <sup>[117](#o117), [79 (2022)](#o79)</sup>.
-- After 5 hours in a row, breaks totalling at least 1 hour, not counted as working hours <sup>[117](#o117)</sup>.
-- Overtime at most 2 hours a day, and total working hours (normal plus overtime) at most 144 every 3 weeks <sup>[117](#o117), [12 (2021)](#o12)</sup>; paid at the basic hourly rate plus 25%, or plus 50% between 10 pm and 4 am (not for shift workers) <sup>[117](#o117)</sup>.
-- Work on your rest day or a public holiday: another day off, or the day's pay plus at least 50% of basic <sup>[117](#o117), [118](#o118)</sup>.
+- 8 hours a day or 48 a week; 2 hours less in Ramadan <sup>[118](#o118), [79 (2022)](#o79)</sup>.
+- After 5 hours in a row, breaks totalling at least 1 hour, not counted as working hours <sup>[118](#o118)</sup>.
+- Overtime at most 2 hours a day, and total working hours (normal plus overtime) at most 144 every 3 weeks <sup>[118](#o118), [12 (2021)](#o12)</sup>; paid at the basic hourly rate plus 25%, or plus 50% between 10 pm and 4 am (not for shift workers) <sup>[118](#o118)</sup>.
+- Work on your rest day or a public holiday: another day off, or the day's pay plus at least 50% of basic <sup>[118](#o118), [119](#o119)</sup>.
 
 <a id="summer-midday-break"></a>
 
 #### 3.9.4 Summer midday break
 
-No work in direct sun or open places from 12:30 pm to 3 pm, 15 June to 15 September every year <sup>[119](#o119)</sup>. Exempt: asphalt or concrete work that cannot wait, urgent public repairs, and permit-controlled work <sup>[119](#o119)</sup>. Employers must give shade, cooling, drinking water and first aid <sup>[120](#o120)</sup>. The fine is AED 5,000 per worker, up to AED 50,000 <sup>[121 (2023)](#o121)</sup>. Report a breach on 600590000, the MOHRE app or website ("Add Complaint") <sup>[120](#o120)</sup>; anyone can also report heat-rule, overtime, accommodation and safety breaches through MOHRE's community reporting service or 80084 <sup>[N67](#n67)</sup>.
+No work in direct sun or open places from 12:30 pm to 3 pm, 15 June to 15 September every year <sup>[120](#o120)</sup>. Exempt: asphalt or concrete work that cannot wait, urgent public repairs, and permit-controlled work <sup>[120](#o120)</sup>. Employers must give shade, cooling, drinking water and first aid <sup>[121](#o121)</sup>. The fine is AED 5,000 per worker, up to AED 50,000 <sup>[122 (2023)](#o122)</sup>. Report a breach on 600590000, the MOHRE app or website ("Add Complaint") <sup>[121](#o121)</sup>; anyone can also report heat-rule, overtime, accommodation and safety breaches through MOHRE's community reporting service or 80084 <sup>[N67](#n67)</sup>.
 
 <a id="rest-and-holidays"></a>
 
 #### 3.9.5 Rest and holidays
 
-You get at least one paid rest day a week <sup>[118](#o118)</sup>. Paid public holidays: 1 January; Eid Al Fitr 1-3 Shawwal; Arafah Day; Eid Al Adha 10-12 Dhu al-Hijjah; Hijri New Year; the Prophet's birthday; National Day 2-3 December; Islamic dates follow moon sighting <sup>[122](#o122)</sup>.
+You get at least one paid rest day a week <sup>[119](#o119)</sup>. Paid public holidays: 1 January; Eid Al Fitr 1-3 Shawwal; Arafah Day; Eid Al Adha 10-12 Dhu al-Hijjah; Hijri New Year; the Prophet's birthday; National Day 2-3 December; Islamic dates follow moon sighting <sup>[123](#o123)</sup>.
 
 <a id="leave"></a>
 
 #### 3.9.6 Leave
 
-- Annual: 30 days a year after one year; 2 days a month between 6 and 12 months <sup>[118](#o118)</sup>. The employer sets dates with one month's notice <sup>[118](#o118)</sup> and may not stop you taking it for more than two years in a row <sup>[118](#o118)</sup>. Unused leave is paid when you leave <sup>[118](#o118)</sup>.
-- Sick: none paid during probation <sup>[118](#o118)</sup>; afterwards up to 90 days a year, 15 full pay, 30 half pay, 45 unpaid <sup>[118](#o118)</sup>. Tell the employer within 3 days with a medical report <sup>[118](#o118)</sup>. You cannot be dismissed or given notice while on sick leave <sup>[118](#o118)</sup>.
-- Bereavement 5 days (spouse) or 3 days (parent, child, sibling, grandparent, grandchild) <sup>[118](#o118)</sup>; parental 5 working days within 6 months of a birth <sup>[118](#o118)</sup>; maternity 60 days (45 full, 15 half pay) <sup>[118](#o118)</sup>; Hajj up to 30 days unpaid, once per employer <sup>[118](#o118)</sup>.
+- Annual: 30 days a year after one year; 2 days a month between 6 and 12 months <sup>[119](#o119)</sup>. The employer sets dates with one month's notice <sup>[119](#o119)</sup> and may not stop you taking it for more than two years in a row <sup>[119](#o119)</sup>. Unused leave is paid when you leave <sup>[119](#o119)</sup>.
+- Sick: none paid during probation <sup>[119](#o119)</sup>; afterwards up to 90 days a year, 15 full pay, 30 half pay, 45 unpaid <sup>[119](#o119)</sup>. Tell the employer within 3 days with a medical report <sup>[119](#o119)</sup>. You cannot be dismissed or given notice while on sick leave <sup>[119](#o119)</sup>.
+- Bereavement 5 days (spouse) or 3 days (parent, child, sibling, grandparent, grandchild) <sup>[119](#o119)</sup>; parental 5 working days within 6 months of a birth <sup>[119](#o119)</sup>; maternity 60 days (45 full, 15 half pay) <sup>[119](#o119)</sup>; Hajj up to 30 days unpaid, once per employer <sup>[119](#o119)</sup>.
 
 <a id="pay"></a>
 
@@ -883,11 +883,11 @@ All deductions together may never pass 50% of the wage <sup>[12 (2021)](#o12)</s
 
 #### 3.9.9 Housing
 
-The employer must give licensed housing, or pay a housing allowance, or include it in the wage <sup>[12 (2021)](#o12)</sup>; firms with 50 or more workers earning AED 1,500 a month or less must house them <sup>[123](#o123)</sup>. Standards:
-- at least 3 square metres per person, 8 to 10 people per room at most <sup>[123](#o123)</sup>;
-- your own bed, side table and 2-metre lockable cupboard; no three-tier bunks <sup>[123](#o123)</sup>;
-- one toilet and one shower per 8 people <sup>[123](#o123)</sup>;
-- air-conditioning in every room <sup>[123](#o123)</sup>.
+The employer must give licensed housing, or pay a housing allowance, or include it in the wage <sup>[12 (2021)](#o12)</sup>; firms with 50 or more workers earning AED 1,500 a month or less must house them <sup>[124](#o124)</sup>. Standards:
+- at least 3 square metres per person, 8 to 10 people per room at most <sup>[124](#o124)</sup>;
+- your own bed, side table and 2-metre lockable cupboard; no three-tier bunks <sup>[124](#o124)</sup>;
+- one toilet and one shower per 8 people <sup>[124](#o124)</sup>;
+- air-conditioning in every room <sup>[124](#o124)</sup>.
 
 In October 2026 the law minister said that on a visit to Dubai he saw workers queue long for the bathroom in the morning and set out for work well before their start time <sup>[N50](#n50)</sup>.
 
@@ -898,7 +898,7 @@ In October 2026 the law minister said that on a visit to Dubai he saw workers qu
 
 #### 3.9.10 Health insurance
 
-The employer must insure you and pay for it: since 1 January 2025 a policy is required before your residence permit is issued or renewed <sup>[39](#o39)</sup>. The scheme is enforced in Abu Dhabi and Dubai; for Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah it is to be extended, with no date given <sup>[39](#o39)</sup>. The basic package costs AED 320 a year, with no waiting period for chronic illness <sup>[39](#o39)</sup>; you pay at most AED 100 per outpatient visit (25% co-pay) and AED 500 per inpatient stay, capped at AED 1,000 a year <sup>[39](#o39)</sup>. In Dubai a worker earning AED 4,000 or less must get at least the Essential Benefits Plan, and the employer may not deduct the premium or cut pay for it <sup>[124 (2015)](#o124)</sup>.
+The employer must insure you and pay for it: since 1 January 2025 a policy is required before your residence permit is issued or renewed <sup>[39](#o39)</sup>. The scheme is enforced in Abu Dhabi and Dubai; for Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah it is to be extended, with no date given <sup>[39](#o39)</sup>. The basic package costs AED 320 a year, with no waiting period for chronic illness <sup>[39](#o39)</sup>; you pay at most AED 100 per outpatient visit (25% co-pay) and AED 500 per inpatient stay, capped at AED 1,000 a year <sup>[39](#o39)</sup>. In Dubai a worker earning AED 4,000 or less must get at least the Essential Benefits Plan, and the employer may not deduct the premium or cut pay for it <sup>[125 (2015)](#o125)</sup>.
 
 > **Need to know**
 > - Is the employer-paid policy required for residence issue and renewal in Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah as of November 2026?
@@ -908,13 +908,13 @@ The employer must insure you and pay for it: since 1 January 2025 a policy is re
 
 #### 3.9.11 Unemployment insurance (ILOE, Involuntary Loss of Employment)
 
-ILOE is compulsory for private-sector workers (not domestic workers, temporary-contract workers or under-18s) <sup>[45](#o45)</sup>. It pays out if you lose the job; what it pays, the qualifying period and how to claim are under "If you lose the job". You pay it yourself: up to AED 5 a month if your basic salary is less than AED 16,000 <sup>[45](#o45)</sup>, through iloe.ae, the ILOE app, Tasheel or Tawjeeh centres (MOHRE's typing and service centres), Al Ansari Exchange, bank apps, du or Etisalat SMS or BOTIM <sup>[45](#o45)</sup>. Not joining, or not paying, costs a AED 400 fine <sup>[45](#o45)</sup>; after 3 months unpaid the policy is cancelled <sup>[125](#o125)</sup>. Check your policy at iloe.ae: choose your sector, enter Emirates ID and mobile, request the OTP (one-time password sent by SMS), then View Policy Details <sup>[125](#o125)</sup>.
+ILOE is compulsory for private-sector workers (not domestic workers, temporary-contract workers or under-18s) <sup>[45](#o45)</sup>. It pays out if you lose the job; what it pays, the qualifying period and how to claim are under "If you lose the job". You pay it yourself: up to AED 5 a month if your basic salary is less than AED 16,000 <sup>[45](#o45)</sup>, through iloe.ae, the ILOE app, Tasheel or Tawjeeh centres (MOHRE's typing and service centres), Al Ansari Exchange, bank apps, du or Etisalat SMS or BOTIM <sup>[45](#o45)</sup>. Not joining, or not paying, costs a AED 400 fine <sup>[45](#o45)</sup>; after 3 months unpaid the policy is cancelled <sup>[126](#o126)</sup>. Check your policy at iloe.ae: choose your sector, enter Emirates ID and mobile, request the OTP (one-time password sent by SMS), then View Policy Details <sup>[126](#o126)</sup>.
 
 <a id="worker-protection-insurance"></a>
 
 #### 3.9.12 Worker protection insurance
 
-When hiring, the employer buys a policy (AED 137.50 for skilled, AED 180 for low-skilled workers) or lodges a AED 3,000 bank guarantee <sup>[126](#o126)</sup>. If the firm goes bankrupt or will not pay, it covers up to AED 20,000 per worker: up to the last 120 days' unpaid wages, gratuity, the ticket home, body repatriation and work-injury medical costs <sup>[126](#o126)</sup>. MOHRE draws on it in a proven collective dispute without the employer's consent <sup>[44 (2022)](#o44)</sup>.
+When hiring, the employer buys a policy (AED 137.50 for skilled, AED 180 for low-skilled workers) or lodges a AED 3,000 bank guarantee <sup>[127](#o127)</sup>. If the firm goes bankrupt or will not pay, it covers up to AED 20,000 per worker: up to the last 120 days' unpaid wages, gratuity, the ticket home, body repatriation and work-injury medical costs <sup>[127](#o127)</sup>. MOHRE draws on it in a proven collective dispute without the employer's consent <sup>[44 (2022)](#o44)</sup>.
 
 > **Need to know**
 > - How does an individual worker claim the worker protection insurance: through MOHRE only, or directly with the insurer?
@@ -923,7 +923,7 @@ When hiring, the employer buys a policy (AED 137.50 for skilled, AED 180 for low
 
 #### 3.9.13 Gratuity (end-of-service pay)
 
-Gratuity is due after at least one year of service: 21 days' basic wage per year for the first five years, 30 days' per year after that, pro rata for part years, capped at two years' wage <sup>[127](#o127)</sup>. Basic wage only; housing and transport allowances do not count <sup>[127](#o127)</sup>. Unpaid absence does not count as service <sup>[127](#o127)</sup>; the employer may deduct money you owe <sup>[127](#o127)</sup>.
+Gratuity is due after at least one year of service: 21 days' basic wage per year for the first five years, 30 days' per year after that, pro rata for part years, capped at two years' wage <sup>[128](#o128)</sup>. Basic wage only; housing and transport allowances do not count <sup>[128](#o128)</sup>. Unpaid absence does not count as service <sup>[128](#o128)</sup>; the employer may deduct money you owe <sup>[128](#o128)</sup>.
 
 > **Need to know**
 > - Does a foreign private-sector worker get any pension or social-security contribution in the UAE, or only the end-of-service gratuity, and can low-wage workers join MOHRE's voluntary end-of-service savings scheme?
@@ -936,14 +936,14 @@ Gratuity is due after at least one year of service: 21 days' basic wage per year
 
 #### 3.10.1 How long you can stay
 
-A company worker's residence visa lasts two years (fees under [Step 7, item 4: Residence visa](#step-7-after-arrival-medical-fitness-test-emirates-id-residence-bank-account-sim-item-4)) <sup>[88 (2024)](#o88)</sup>, and the work permit for a worker recruited from abroad also lasts two years <sup>[20](#o20)</sup>. Other sponsored residence visas can run 1, 2 or 3 years <sup>[108](#o108)</sup>. Only the employer renews them, and renewal needs the health insurance (see ["Health insurance"](#health-insurance)) <sup>[108](#o108), [39](#o39)</sup>.
+A company worker's residence visa lasts two years (fees under [Step 7, item 4: Residence visa](#step-7-after-arrival-medical-fitness-test-emirates-id-residence-bank-account-sim-item-4)) <sup>[88 (2024)](#o88)</sup>, and the work permit for a worker recruited from abroad also lasts two years <sup>[20](#o20)</sup>. Other sponsored residence visas can run 1, 2 or 3 years <sup>[109](#o109)</sup>. Only the employer renews them, and renewal needs the health insurance (see ["Health insurance"](#health-insurance)) <sup>[109](#o109), [39](#o39)</sup>.
 
-**The 180-day rule.** The visa dies after more than 180 days in a row outside the UAE <sup>[108](#o108)</sup>. Exceptions include residents sent abroad for treatment with a UAE-approved medical report, students and investors, plus anyone ICP (the Federal Authority for Identity, Citizenship, Customs and Port Security) exempts for a fee <sup>[108](#o108)</sup>; ICP issues a permit to stay outside more than six months for a valid reason <sup>[91 (2024)](#o91)</sup>. If the visa lapsed while you were abroad for work, study or treatment, you can apply from abroad for an entry permit, with a reason, paying AED 100 per 30 days outside, and must enter within 30 days of approval; this is not available to Dubai residents <sup>[108](#o108)</sup>.
+**The 180-day rule.** The visa dies after more than 180 days in a row outside the UAE <sup>[109](#o109)</sup>. Exceptions include residents sent abroad for treatment with a UAE-approved medical report, students and investors, plus anyone ICP (the Federal Authority for Identity, Citizenship, Customs and Port Security) exempts for a fee <sup>[109](#o109)</sup>; ICP issues a permit to stay outside more than six months for a valid reason <sup>[91 (2024)](#o91)</sup>. If the visa lapsed while you were abroad for work, study or treatment, you can apply from abroad for an entry permit, with a reason, paying AED 100 per 30 days outside, and must enter within 30 days of approval; this is not available to Dubai residents <sup>[109](#o109)</sup>.
 
 > **Need to know**
 > - Is there an upper age limit for a worker's work permit or residence renewal?
 
-**After cancellation.** An ordinary worker has 30 days' grace to leave or change status <sup>[41](#o41), [15](#o15)</sup>; overstay after it costs AED 50 a day <sup>[41](#o41), [128](#o128)</sup>. Leaving with unpaid fines needs ICP's departure permit, used within 7 days <sup>[129](#o129)</sup>.
+**After cancellation.** An ordinary worker has 30 days' grace to leave or change status <sup>[41](#o41), [15](#o15)</sup>; overstay after it costs AED 50 a day <sup>[41](#o41), [129](#o129)</sup>. Leaving with unpaid fines needs ICP's departure permit, used within 7 days <sup>[130](#o130)</sup>.
 
 Since July 2026 many Bangladeshis' visas were cancelled while they were at home on leave, even within 180 days (see ["Going home on leave"](#going-home-on-leave)) <sup>[N5](#n5), [N11](#n11)</sup>.
 
@@ -953,14 +953,14 @@ Since July 2026 many Bangladeshis' visas were cancelled while they were at home 
 
 Since July 2026 the UAE has cancelled the residence visas of Bangladeshis while they were home on leave, so check your visa before you fly back (see ["Check your visa before you fly back"](#check-your-visa-before-you-fly-back)) <sup>[N5](#n5)</sup>. Staying under 180 days does not protect you: in many cases the person had been away less than six months, so the visa had not lapsed under the 180-day rule, and the main cause was cancellation through the sponsor <sup>[N11](#n11)</sup>. Some learned only at check-in or at UAE immigration <sup>[N20](#n20)</sup>. For the counts, how notices came and possible causes, see ["Is it open now, and who can go?"](#is-it-open-now-and-who-can-go).
 
-The normal leave rules still apply. Agree the dates in writing; the employer sets leave dates with a month's notice <sup>[118](#o118)</sup>. A worker who does not come back on time without a good reason is unpaid for the absence, and over 7 days can bring dismissal or an abandonment report <sup>[12 (2021)](#o12), [15](#o15), [44 (2022)](#o44)</sup>. More than 180 days in a row abroad ends the visa on its own <sup>[108](#o108)</sup>.
+The normal leave rules still apply. Agree the dates in writing; the employer sets leave dates with a month's notice <sup>[119](#o119)</sup>. A worker who does not come back on time without a good reason is unpaid for the absence, and over 7 days can bring dismissal or an abandonment report <sup>[12 (2021)](#o12), [15](#o15), [44 (2022)](#o44)</sup>. More than 180 days in a row abroad ends the visa on its own <sup>[109](#o109)</sup>.
 
 <a id="check-your-visa-before-you-fly-back"></a>
 
 #### 3.10.3 Check your visa before you fly back
 
-1. Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah or Fujairah visa: ICP's "File Validity" page (smartservices.icp.gov.ae); choose "Residency", then give the Emirate Unified Number, file number or Emirates ID number with your nationality and date of birth, or search by "Passport Information"; ICP 600522222 <sup>[103](#o103), [104](#o104)</sup>.
-2. Dubai visa: GDRFA's status inquiry (smart.gdrfad.gov.ae); from abroad call +9714-313-9999 <sup>[103](#o103)</sup>.
+1. Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah or Fujairah visa: ICP's "File Validity" page (smartservices.icp.gov.ae); choose "Residency", then give the Emirate Unified Number, file number or Emirates ID number with your nationality and date of birth, or search by "Passport Information"; ICP 600522222 <sup>[104](#o104), [105](#o105)</sup>.
+2. Dubai visa: GDRFA's status inquiry (smart.gdrfad.gov.ae); from abroad call +9714-313-9999 <sup>[104](#o104)</sup>.
 
 <a id="if-your-visa-was-cancelled-while-on-leave"></a>
 
@@ -968,17 +968,17 @@ The normal leave rules still apply. Agree the dates in writing; the employer set
 
 Only the UAE government can reinstate a cancelled visa <sup>[N7](#n7)</sup>. The Embassy collects cases and forwards them to the UAE (985 by diplomatic note by 3 August 2026), but being on its list does not guarantee reinstatement, and whether any visa has been reinstated is not confirmed (Need to know below) <sup>[N21](#n21), [N7](#n7)</sup>. These are the steps open to you:
 
-1. <a id="if-your-visa-was-cancelled-while-on-leave-item-1"></a>**Email your details to the Bangladesh Embassy,** mission.abudhabi@mofa.gov.bd, with the subject "Visa Cancellation Issue - [your name]" <sup>[130](#o130)</sup>. You'll need <sup>[130](#o130)</sup>:
+1. <a id="if-your-visa-was-cancelled-while-on-leave-item-1"></a>**Email your details to the Bangladesh Embassy,** mission.abudhabi@mofa.gov.bd, with the subject "Visa Cancellation Issue - [your name]" <sup>[131](#o131)</sup>. You'll need <sup>[131](#o131)</sup>:
    - your name, profession, current location, mobile or WhatsApp number and email address;
    - your passport number and Emirates ID number, with copies of both;
    - the company or sponsor's name and mobile number;
    - the visa expiry date, and the cancellation date with a copy of the cancellation;
    - the date of your last visit to Bangladesh.
 
-   If you already sent these, you need not send them again <sup>[130](#o130)</sup>. For urgent help call the Embassy, +971566117215, or the Dubai Consulate, +971508168253; from Bangladesh, the Probashi call centre, 16135 (+8809610102030 from abroad) <sup>[130](#o130), [131](#o131)</sup>.
+   If you already sent these, you need not send them again <sup>[131](#o131)</sup>. For urgent help call the Embassy, +971566117215, or the Dubai Consulate, +971508168253; from Bangladesh, the Probashi call centre, 16135 (+8809610102030 from abroad) <sup>[131](#o131), [132](#o132)</sup>.
 2. Ask the employer whether it cancelled or can re-apply; the Embassy was checking with employers <sup>[N24](#n24)</sup>.
 3. Don't buy a ticket until the visa shows valid (see ["Check your visa before you fly back"](#check-your-visa-before-you-fly-back)): some who bought tickets were refused boarding because the airline system showed the visa invalid, and fares rose to Tk 70,000-1 lakh (see [Scams done to you, item 5: Ticket gouging](#scams-done-to-you-item-5)) <sup>[N11](#n11), [N23](#n23)</sup>.
-4. For unpaid wages or gratuity, email the labour wing (labourwingauh@gmail.com) <sup>[132](#o132)</sup>; an ILOE payout needs you to be in the UAE <sup>[45](#o45)</sup>.
+4. For unpaid wages or gratuity, email the labour wing (labourwingauh@gmail.com) <sup>[133](#o133)</sup>; an ILOE payout needs you to be in the UAE <sup>[45](#o45)</sup>.
 
 > **Need to know**
 > - Has any cancelled Bangladeshi visa been reinstated, and by what process?
@@ -990,7 +990,7 @@ Only the UAE government can reinstate a cancelled visa <sup>[N7](#n7)</sup>. The
 
 New family visas for Bangladeshis have been restricted or stalled since July 2024 (see "Status for Bangladeshis" under "Family residence (spouse, children and parents)") <sup>[N68](#n68)</sup>. A family visit visa is restricted too (see ["Family visit visa"](#family-visit-visa)) <sup>[N1](#n1)</sup>.
 
-In law, a worker can sponsor a spouse and children only with a salary of at least AED 4,000 a month (about Tk 1.36 lakh), or AED 3,000 plus housing given by the employer, and housing big enough for the family (for the steps, see ["Family residence (spouse, children and parents)"](#family-residence-spouse-children-and-parents)) <sup>[133](#o133), [91 (2024)](#o91), [2](#o2)</sup>.
+In law, a worker can sponsor a spouse and children only with a salary of at least AED 4,000 a month (about Tk 1.36 lakh), or AED 3,000 plus housing given by the employer, and housing big enough for the family (for the steps, see ["Family residence (spouse, children and parents)"](#family-residence-spouse-children-and-parents)) <sup>[134](#o134), [91 (2024)](#o91), [2](#o2)</sup>.
 
 <a id="what-can-get-you-jailed-or-deported"></a>
 
@@ -1000,15 +1000,15 @@ In law, a worker can sponsor a spouse and children only with a salary of at leas
 
 #### 3.11.1 Papers and work
 
-- Working without a work permit is banned <sup>[50 (2022)](#o50)</sup>; using a visa for a purpose other than the one it was granted for: jail or a fine of at least AED 10,000, and deportation <sup>[134 (2021)](#o134)</sup>. Whoever employs or houses you illegally pays AED 50,000, and you are deported <sup>[134 (2021)](#o134)</sup>.
-- Forged visas or residence permits: up to 10 years and deportation <sup>[134 (2021)](#o134)</sup>. Entering illegally: jail and deportation <sup>[134 (2021)](#o134)</sup>.
-- Overstay is fined AED 50 a day <sup>[128](#o128)</sup>; not paying can bring up to 3 months' jail or a fine of up to AED 4,000, and the court may order deportation <sup>[134 (2021)](#o134)</sup>.
+- Working without a work permit is banned <sup>[50 (2022)](#o50)</sup>; using a visa for a purpose other than the one it was granted for: jail or a fine of at least AED 10,000, and deportation <sup>[135 (2021)](#o135)</sup>. Whoever employs or houses you illegally pays AED 50,000, and you are deported <sup>[135 (2021)](#o135)</sup>.
+- Forged visas or residence permits: up to 10 years and deportation <sup>[135 (2021)](#o135)</sup>. Entering illegally: jail and deportation <sup>[135 (2021)](#o135)</sup>.
+- Overstay is fined AED 50 a day <sup>[129](#o129)</sup>; not paying can bring up to 3 months' jail or a fine of up to AED 4,000, and the court may order deportation <sup>[135 (2021)](#o135)</sup>.
 
 <a id="protests"></a>
 
 #### 3.11.2 Protests
 
-Joining a public gathering of 5 or more people that disturbs order and not leaving when told: at least 1 year and AED 100,000; at least 5 years if it disrupts security, traffic or work <sup>[135](#o135)</sup>. Calling for unpermitted demonstrations online: jail and/or AED 200,000 to 1 million <sup>[136](#o136)</sup>. In July 2024, 57 Bangladeshis who protested in UAE streets got 10 years to life; they were pardoned and deported in September 2024 <sup>[9 (2024)](#o9), [34 (2024)](#o34)</sup>. The Abu Dhabi court sentenced them after a one-day hearing, investigation to verdict in under 48 hours, according to Human Rights Watch, which notes the penal code bans protests and gatherings outright <sup>[N69 (2024)](#n69)</sup>. Recording and sharing videos of the gatherings counted against them <sup>[9 (2024)](#o9)</sup>. On 20 July 2024 the Embassy and the Dubai Consulate warned that any meeting, gathering or slogan without prior permission is banned, as is spreading rumours or posting statements, photos or videos that could cause unrest, panic or confusion; the penalty can be visa cancellation, jail or fines, deportation and a future entry ban <sup>[N29 (2024)](#n29)</sup>.
+Joining a public gathering of 5 or more people that disturbs order and not leaving when told: at least 1 year and AED 100,000; at least 5 years if it disrupts security, traffic or work <sup>[136](#o136)</sup>. Calling for unpermitted demonstrations online: jail and/or AED 200,000 to 1 million <sup>[137](#o137)</sup>. In July 2024, 57 Bangladeshis who protested in UAE streets got 10 years to life; they were pardoned and deported in September 2024 <sup>[9 (2024)](#o9), [34 (2024)](#o34)</sup>. The Abu Dhabi court sentenced them after a one-day hearing, investigation to verdict in under 48 hours, according to Human Rights Watch, which notes the penal code bans protests and gatherings outright <sup>[N69 (2024)](#n69)</sup>. Recording and sharing videos of the gatherings counted against them <sup>[9 (2024)](#o9)</sup>. On 20 July 2024 the Embassy and the Dubai Consulate warned that any meeting, gathering or slogan without prior permission is banned, as is spreading rumours or posting statements, photos or videos that could cause unrest, panic or confusion; the penalty can be visa cancellation, jail or fines, deportation and a future entry ban <sup>[N29 (2024)](#n29)</sup>.
 
 What followed for those jailed: the UAE waived the sentences after the chief adviser asked its President, and the freed began returning from the first week of September 2024 <sup>[N70](#n70)</sup>; by February 2026 the UAE had pardoned 212 convicted Bangladeshis, the expatriates' welfare adviser said <sup>[N45](#n45)</sup>. Others were still in jail in 2025. A Feni woman said in June 2025 that her husband had been in a UAE jail since 29 October 2024 for joining the movement, and her brother was held too <sup>[N71](#n71)</sup>; returnees counted about 23 still jailed in August 2025 <sup>[N70](#n70)</sup>. In October 2025 the Ministry of Expatriates' Welfare said 25 were still in Abu Dhabi prison <sup>[N72](#n72)</sup>. The embassy had asked for consular access to them on 1 July 2025, the ministry hired a law firm, Hamdan Al Kaabi, on 8 July, and on 22 September the UAE foreign ministry asked for their passport copies and visa numbers, sent on 30 September <sup>[N72](#n72)</sup>. The law firm said their state-security cases made legal steps slow <sup>[N72](#n72)</sup>. Joining a strike or non-peaceful protest also cancels any ILOE claim <sup>[45](#o45)</sup>.
 
@@ -1016,17 +1016,17 @@ What followed for those jailed: the UAE waived the sentences after the chief adv
 
 #### 3.11.3 Social media and insults
 
-- False news or rumours online: at least 1 year and AED 100,000 <sup>[136](#o136)</sup>.
-- Insulting someone online: jail and/or AED 250,000 to 500,000 <sup>[136](#o136)</sup>.
+- False news or rumours online: at least 1 year and AED 100,000 <sup>[137](#o137)</sup>.
+- Insulting someone online: jail and/or AED 250,000 to 500,000 <sup>[137](#o137)</sup>.
 - During the Iranian attacks of February 2026 some of the Bangladesh missions in six Middle East countries, the UAE among the six, warned that uploading photos or videos of the situation, or spreading baseless news, is against those countries' laws <sup>[N73](#n73)</sup>. Mustafa Qadri of the rights group Equidem said in March 2026 that the risk of arrest for this is highest in the UAE, which has a record of jailing people for filming security incidents <sup>[N74](#n74)</sup>.
-- Photographing people without consent, or posting photos of accident victims: at least 6 months and/or AED 150,000 to 500,000 <sup>[136](#o136)</sup>.
-- Insulting someone by phone or in front of others: up to 6 months or AED 5,000; publicly, up to 1 year or AED 20,000 <sup>[135](#o135)</sup>.
+- Photographing people without consent, or posting photos of accident victims: at least 6 months and/or AED 150,000 to 500,000 <sup>[137](#o137)</sup>.
+- Insulting someone by phone or in front of others: up to 6 months or AED 5,000; publicly, up to 1 year or AED 20,000 <sup>[136](#o136)</sup>.
 
 <a id="drugs"></a>
 
 #### 3.11.4 Drugs
 
-Using drugs: at least 3 months' jail or a AED 20,000 to 100,000 fine for a first offence; a third offence at least 2 years and AED 100,000 <sup>[137](#o137)</sup>. Since December 2025, foreigners convicted of any narcotics offence must be deported after the sentence <sup>[138](#o138)</sup>.
+Using drugs: at least 3 months' jail or a AED 20,000 to 100,000 fine for a first offence; a third offence at least 2 years and AED 100,000 <sup>[138](#o138)</sup>. Since December 2025, foreigners convicted of any narcotics offence must be deported after the sentence <sup>[139](#o139)</sup>.
 
 > **Need to know**
 > - Does a positive blood or urine test alone, with drugs taken outside the UAE, count as "use" for prosecution?
@@ -1035,25 +1035,25 @@ Using drugs: at least 3 months' jail or a AED 20,000 to 100,000 fine for a first
 
 #### 3.11.5 Alcohol
 
-Drinking alcohol is legal only where emirate rules allow <sup>[135](#o135)</sup>. Drinking in public or unlicensed places, or being drunk and causing trouble in public: up to 6 months and/or a fine <sup>[135](#o135)</sup>. Being drunk at work allows dismissal without notice <sup>[15](#o15)</sup>.
+Drinking alcohol is legal only where emirate rules allow <sup>[136](#o136)</sup>. Drinking in public or unlicensed places, or being drunk and causing trouble in public: up to 6 months and/or a fine <sup>[136](#o136)</sup>. Being drunk at work allows dismissal without notice <sup>[15](#o15)</sup>.
 
 <a id="relationships"></a>
 
 #### 3.11.6 Relationships
 
-Consensual sex outside marriage: at least 6 months for both, but only on a complaint by a spouse or guardian <sup>[135](#o135)</sup>. Having a child outside marriage: at least 2 years for both unless they marry or acknowledge the child and get it papers <sup>[135](#o135)</sup>.
+Consensual sex outside marriage: at least 6 months for both, but only on a complaint by a spouse or guardian <sup>[136](#o136)</sup>. Having a child outside marriage: at least 2 years for both unless they marry or acknowledge the child and get it papers <sup>[136](#o136)</sup>.
 
 <a id="other"></a>
 
 #### 3.11.7 Other
 
-Begging: up to 3 months and AED 5,000 <sup>[135](#o135)</sup>. Assault causing under 20 days' injury: up to 1 year and AED 10,000 <sup>[135](#o135)</sup>. A bounced cheque for lack of funds has been a civil matter since January 2022, but an unpaid cheque debt can bring a travel ban and frozen assets, and a cheque on a closed account or with fraud is still criminal <sup>[N75](#n75)</sup>.
+Begging: up to 3 months and AED 5,000 <sup>[136](#o136)</sup>. Assault causing under 20 days' injury: up to 1 year and AED 10,000 <sup>[136](#o136)</sup>. A bounced cheque for lack of funds has been a civil matter since January 2022, but an unpaid cheque debt can bring a travel ban and frozen assets, and a cheque on a closed account or with fraud is still criminal <sup>[N75](#n75)</sup>.
 
 <a id="after-arrest"></a>
 
 #### 3.11.8 After arrest
 
-The Bangladesh labour wing visits jails and deportation centres <sup>[66](#o66)</sup>. For a worker with no valid passport the Embassy issues a Travel Permit (out pass): a form giving passport number, sponsor, arrival date, cause of jail and sentence, with two photos <sup>[139](#o139), [140](#o140)</sup>. Family can call the Abu Dhabi labour wing (+971 2 445 8182, labourwingauh@gmail.com) or the Dubai consulate's humanitarian line +971 56 847 1066 <sup>[132](#o132), [141](#o141)</sup>.
+The Bangladesh labour wing visits jails and deportation centres <sup>[66](#o66)</sup>. For a worker with no valid passport the Embassy issues a Travel Permit (out pass): a form giving passport number, sponsor, arrival date, cause of jail and sentence, with two photos <sup>[140](#o140), [141](#o141)</sup>. Family can call the Abu Dhabi labour wing (+971 2 445 8182, labourwingauh@gmail.com) or the Dubai consulate's humanitarian line +971 56 847 1066 <sup>[133](#o133), [142](#o142)</sup>.
 
 > **Need to know**
 > - Does the Embassy or consulate get notified when a Bangladeshi is arrested, and how does a family find which jail holds a worker?
@@ -1073,7 +1073,7 @@ The Bangladesh labour wing visits jails and deportation centres <sup>[66](#o66)<
 - help from Bangladesh's mission: see ["4. The labour wing"](#4-the-labour-wing);
 - a bankrupt or non-paying firm: see ["Worker protection insurance"](#worker-protection-insurance).
 
-Keep photos of your contract, MOHRE job offer, Emirates ID, passport, WPS bank or card statements and any written messages; MOHRE asks for documents supporting the claim, such as a resignation or dismissal letter <sup>[142](#o142)</sup>. Complain within 30 days of the breach <sup>[143 (2023)](#o143)</sup>.
+Keep photos of your contract, MOHRE job offer, Emirates ID, passport, WPS bank or card statements and any written messages; MOHRE asks for documents supporting the claim, such as a resignation or dismissal letter <sup>[143](#o143)</sup>. Complain within 30 days of the breach <sup>[144 (2023)](#o144)</sup>.
 
 **What MOHRE does to a late employer** (Resolution 340 of 2026) <sup>[38](#o38)</sup>:
 - day 2 after the due date: alerts to the employer;
@@ -1088,7 +1088,7 @@ Keep photos of your contract, MOHRE job offer, Emirates ID, passport, WPS bank o
 
 #### 3.12.2 1. Confidential salary complaint
 
-"My Salary Complaint" on the MOHRE website or app does not tell the employer who complained; free <sup>[144](#o144)</sup>. You must be registered in MOHRE's database and have no pending complaint or court case; it takes 14 working days <sup>[144](#o144)</sup>.
+"My Salary Complaint" on the MOHRE website or app does not tell the employer who complained; free <sup>[145](#o145)</sup>. You must be registered in MOHRE's database and have no pending complaint or court case; it takes 14 working days <sup>[145](#o145)</sup>.
 
 > **Need to know**
 > - What happens after the 14 working days of a confidential salary complaint: does MOHRE inspect or fine the employer, and does the worker get paid?
@@ -1097,19 +1097,19 @@ Keep photos of your contract, MOHRE job offer, Emirates ID, passport, WPS bank o
 
 #### 3.12.3 2. Formal labour complaint
 
-It is free, and MOHRE aims to finish within 14 days <sup>[142](#o142), [143 (2023)](#o143)</sup>.
+It is free, and MOHRE aims to finish within 14 days <sup>[143](#o143), [144 (2023)](#o144)</sup>.
 
-You'll need <sup>[142](#o142)</sup>:
+You'll need <sup>[143](#o143)</sup>:
 - passport number, name, date of birth, nationality;
 - Emirates ID number;
 - a mobile number for the OTP;
 - any supporting papers.
 
-1. Open "Register Labour Complaints - Private Sector Employees" on mohre.gov.ae or the MOHRE UAE app; filing by phone is only for UAE citizens <sup>[142](#o142), [145](#o145)</sup>. For help, call 600590000 (24 hours; also WhatsApp) or the Labour Claims and Advisory Centre on 80084 (toll free) <sup>[23](#o23), [82](#o82), [145](#o145)</sup>.
-2. Enter your details and the employer's; confirm with the OTP sent by SMS or email <sup>[142](#o142)</sup>.
-3. MOHRE calls both sides to settle; if that fails it sets a meeting and texts you the date, then tries a second time <sup>[142](#o142)</sup>.
+1. Open "Register Labour Complaints - Private Sector Employees" on mohre.gov.ae or the MOHRE UAE app; filing by phone is only for UAE citizens <sup>[143](#o143), [146](#o146)</sup>. For help, call 600590000 (24 hours; also WhatsApp) or the Labour Claims and Advisory Centre on 80084 (toll free) <sup>[23](#o23), [82](#o82), [146](#o146)</sup>.
+2. Enter your details and the employer's; confirm with the OTP sent by SMS or email <sup>[143](#o143)</sup>.
+3. MOHRE calls both sides to settle; if that fails it sets a meeting and texts you the date, then tries a second time <sup>[143](#o143)</sup>.
 
-What you get back: a settlement, or for claims under AED 50,000 a MOHRE decision that is enforceable like a court order <sup>[143 (2023)](#o143)</sup>; either side can go to court within 15 working days, which suspends it <sup>[143 (2023)](#o143)</sup>. Over AED 50,000 without settlement, the case goes to court <sup>[143 (2023)](#o143)</sup>. During the dispute MOHRE may make the employer keep paying wages for up to two months <sup>[12 (2021)](#o12)</sup>. If you are fired for a serious complaint or valid case, the court can award up to 3 months' wage on top of notice pay and gratuity <sup>[15](#o15)</sup>.
+What you get back: a settlement, or for claims under AED 50,000 a MOHRE decision that is enforceable like a court order <sup>[144 (2023)](#o144)</sup>; either side can go to court within 15 working days, which suspends it <sup>[144 (2023)](#o144)</sup>. Over AED 50,000 without settlement, the case goes to court <sup>[144 (2023)](#o144)</sup>. During the dispute MOHRE may make the employer keep paying wages for up to two months <sup>[12 (2021)](#o12)</sup>. If you are fired for a serious complaint or valid case, the court can award up to 3 months' wage on top of notice pay and gratuity <sup>[15](#o15)</sup>.
 
 > **Need to know**
 > - How long do MOHRE complaints by Bangladeshi workers actually take, and how many end in payment?
@@ -1120,13 +1120,13 @@ If MOHRE cannot reach the employer within 5 working days (10 if it asks for time
 
 #### 3.12.4 3. Labour court
 
-Cases come from MOHRE (see ["2. Formal labour complaint"](#2-formal-labour-complaint)). Register the case at court within 14 days of MOHRE's referral <sup>[44 (2022)](#o44)</sup>. If either side takes a MOHRE decision to court, the court sets a hearing within 3 working days and decides within 30 <sup>[12 (2021)](#o12)</sup>. No court fees on claims under AED 100,000 <sup>[145](#o145)</sup>; there are legal-support offices for workers in the courts <sup>[116](#o116)</sup>. While the case runs you may get a temporary permit with a new employer, unless you were reported absent <sup>[44 (2022)](#o44)</sup>; if you stopped working, your permit is cancelled 6 months after referral <sup>[44 (2022)](#o44)</sup>. Claims cannot be heard after two years from the end of the job <sup>[12 (2021)](#o12)</sup>.
+Cases come from MOHRE (see ["2. Formal labour complaint"](#2-formal-labour-complaint)). Register the case at court within 14 days of MOHRE's referral <sup>[44 (2022)](#o44)</sup>. If either side takes a MOHRE decision to court, the court sets a hearing within 3 working days and decides within 30 <sup>[12 (2021)](#o12)</sup>. No court fees on claims under AED 100,000 <sup>[146](#o146)</sup>; there are legal-support offices for workers in the courts <sup>[117](#o117)</sup>. While the case runs you may get a temporary permit with a new employer, unless you were reported absent <sup>[44 (2022)](#o44)</sup>; if you stopped working, your permit is cancelled 6 months after referral <sup>[44 (2022)](#o44)</sup>. Claims cannot be heard after two years from the end of the job <sup>[12 (2021)](#o12)</sup>.
 
 <a id="4-the-labour-wing"></a>
 
 #### 3.12.5 4. The labour wing
 
-The Bangladesh labour wing's contacts: Embassy, Abu Dhabi: +971 2 446 5100 or +971 2 445 8182, labourwingauh@gmail.com <sup>[132](#o132)</sup>. Dubai consulate (Al Wuheida, Deira): 04-2388202 or 04-2690764, labourwingdubai@gmail.com <sup>[141](#o141)</sup>. It takes complaints, visits camps and attends labour court <sup>[66](#o66)</sup>.
+The Bangladesh labour wing's contacts: Embassy, Abu Dhabi: +971 2 446 5100 or +971 2 445 8182, labourwingauh@gmail.com <sup>[133](#o133)</sup>. Dubai consulate (Al Wuheida, Deira): 04-2388202 or 04-2690764, labourwingdubai@gmail.com <sup>[142](#o142)</sup>. It takes complaints, visits camps and attends labour court <sup>[66](#o66)</sup>.
 
 > **Need to know**
 > - Does the labour wing accompany workers to MOHRE meetings, and does it charge anything?
@@ -1157,10 +1157,10 @@ A proven report means no new work permit for a year <sup>[40](#o40)</sup>, no te
 - the employer agrees to take you back.
 
 1. Call MOHRE on 600590000 (24 hours; also WhatsApp) and ask whether a work abandonment report is on your file <sup>[23](#o23), [82](#o82)</sup>.
-2. On the MOHRE website or app, use "Cancellation of an Absence from Work Complaint (Absconding Report)": enter your work permit or passport number, name, date of birth, nationality, the absence date and the company details; confirm by OTP <sup>[146](#o146)</sup>.
-3. Attach proof of the ground you rely on, such as proof you were at work or on approved leave, or that the employer let you stop or look for another job <sup>[146](#o146), [44 (2022)](#o44)</sup>.
+2. On the MOHRE website or app, use "Cancellation of an Absence from Work Complaint (Absconding Report)": enter your work permit or passport number, name, date of birth, nationality, the absence date and the company details; confirm by OTP <sup>[147](#o147)</sup>.
+3. Attach proof of the ground you rely on, such as proof you were at work or on approved leave, or that the employer let you stop or look for another job <sup>[147](#o147), [44 (2022)](#o44)</sup>.
 
-What you get back: an SMS with the result within 14 working days; free <sup>[146](#o146)</sup>. If you left over unpaid wages or abuse, file the labour complaint first (see ["2. Formal labour complaint"](#2-formal-labour-complaint)) <sup>[15](#o15)</sup>.
+What you get back: an SMS with the result within 14 working days; free <sup>[147](#o147)</sup>. If you left over unpaid wages or abuse, file the labour complaint first (see ["2. Formal labour complaint"](#2-formal-labour-complaint)) <sup>[15](#o15)</sup>.
 
 > **Need to know**
 > - Does a worker get an SMS or other notice when an employer files a work abandonment report?
@@ -1204,17 +1204,17 @@ To move to another UAE employer give one month's written notice; the new employe
 
 These are the legal steps; for Bangladeshis, transfers have been restricted or stalled since July 2024 (see ["If you want to change employer"](#if-you-want-to-change-employer)) <sup>[N15](#n15)</sup>.
 
-1. <a id="how-the-move-happens-item-1"></a>**Get a new MOHRE job offer.** The new employer issues it on MOHRE's system and you both sign it (see [Step 2, item 2: Sign it](#step-2-the-job-offer-and-contract-mohre-offer-letter-item-2)) <sup>[6](#o6), [147](#o147)</sup>. Check it at inquiry.mohre.gov.ae, "Inquire about job offers" (see [Step 2, item 3: Check the offer is real before you pay anything](#step-2-the-job-offer-and-contract-mohre-offer-letter-item-3)) <sup>[6](#o6)</sup>.
-2. <a id="how-the-move-happens-item-2"></a>**Make sure the old permit is cancelled.** You may not hold an active work permit when the new one is applied for, and the new employer must apply within 90 days of the cancellation <sup>[147](#o147)</sup>.
-3. <a id="how-the-move-happens-item-3"></a>**The new employer applies for the transfer work permit.** All skill levels qualify and it takes 2 working days <sup>[147](#o147)</sup>. It is free on MOHRE's website and app apart from the federal fee (AED 50 for categories 1-3); business centres may charge up to AED 72 a service <sup>[147](#o147)</sup>.
+1. <a id="how-the-move-happens-item-1"></a>**Get a new MOHRE job offer.** The new employer issues it on MOHRE's system and you both sign it (see [Step 2, item 2: Sign it](#step-2-the-job-offer-and-contract-mohre-offer-letter-item-2)) <sup>[6](#o6), [148](#o148)</sup>. Check it at inquiry.mohre.gov.ae, "Inquire about job offers" (see [Step 2, item 3: Check the offer is real before you pay anything](#step-2-the-job-offer-and-contract-mohre-offer-letter-item-3)) <sup>[6](#o6)</sup>.
+2. <a id="how-the-move-happens-item-2"></a>**Make sure the old permit is cancelled.** You may not hold an active work permit when the new one is applied for, and the new employer must apply within 90 days of the cancellation <sup>[148](#o148)</sup>.
+3. <a id="how-the-move-happens-item-3"></a>**The new employer applies for the transfer work permit.** All skill levels qualify and it takes 2 working days <sup>[148](#o148)</sup>. It is free on MOHRE's website and app apart from the federal fee (AED 50 for categories 1-3); business centres may charge up to AED 72 a service <sup>[148](#o148)</sup>.
 
-   You'll need <sup>[147](#o147)</sup>:
+   You'll need <sup>[148](#o148)</sup>:
    - a clear colour photo on a white background;
    - a passport copy valid at least six months;
    - the MOHRE job offer signed by you and the new employer;
    - an academic certificate for skill levels 1-5 (none for levels 6 to 9).
 
-4. <a id="how-the-move-happens-item-4"></a>**Check before you start work.** The job must fit the company's licensed activities, and its licence must be valid with no violations that suspend it <sup>[147](#o147)</sup>; look the company up on ner.economy.ae (see [Step 2, item 3: Check the offer is real before you pay anything](#step-2-the-job-offer-and-contract-mohre-offer-letter-item-3)) <sup>[6](#o6)</sup>. MOHRE notifies when the permit is issued; follow it on inquiry.mohre.gov.ae ("Electronic work permit information"), the MOHRE app or 600590000 <sup>[147](#o147), [81](#o81)</sup>. Do not work for the new firm before the permit <sup>[12 (2021)](#o12)</sup>.
+4. <a id="how-the-move-happens-item-4"></a>**Check before you start work.** The job must fit the company's licensed activities, and its licence must be valid with no violations that suspend it <sup>[148](#o148)</sup>; look the company up on ner.economy.ae (see [Step 2, item 3: Check the offer is real before you pay anything](#step-2-the-job-offer-and-contract-mohre-offer-letter-item-3)) <sup>[6](#o6)</sup>. MOHRE notifies when the permit is issued; follow it on inquiry.mohre.gov.ae ("Electronic work permit information"), the MOHRE app or 600590000 <sup>[148](#o148), [81](#o81)</sup>. Do not work for the new firm before the permit <sup>[12 (2021)](#o12)</sup>.
 
 **If it fails:** if the old employer won't cancel the permit, file a labour complaint (see ["2. Formal labour complaint"](#2-formal-labour-complaint)); MOHRE cancels the permit without the employer's consent if it cannot reach the employer within 5 working days (extendable by 5) <sup>[44 (2022)](#o44)</sup>.
 
@@ -1224,10 +1224,10 @@ These are the legal steps; for Bangladeshis, transfers have been restricted or s
 
 #### 3.13.5 Leaving at the end of the job
 
-1. <a id="leaving-at-the-end-of-the-job-item-1"></a>**Notice and last pay.** Serve the notice in your contract <sup>[15](#o15)</sup>. Within 14 days of the end the employer must pay all wages, unused leave and gratuity <sup>[127](#o127), [118](#o118)</sup>. Ask for a free experience certificate <sup>[12 (2021)](#o12)</sup>.
+1. <a id="leaving-at-the-end-of-the-job-item-1"></a>**Notice and last pay.** Serve the notice in your contract <sup>[15](#o15)</sup>. Within 14 days of the end the employer must pay all wages, unused leave and gratuity <sup>[128](#o128), [119](#o119)</sup>. Ask for a free experience certificate <sup>[12 (2021)](#o12)</sup>.
 2. <a id="leaving-at-the-end-of-the-job-item-2"></a>**Ticket home.** The employer pays unless you joined another employer or the termination was your fault <sup>[12 (2021)](#o12)</sup>.
 3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**Housing.** Leave employer housing within 30 days unless agreed otherwise <sup>[12 (2021)](#o12)</sup>.
-4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Cancellation.** The employer cancels the work permit and residence; you then have 30 days' grace to leave or change status, or 90 days if you are a skilled worker at MOHRE level 1-3 <sup>[41](#o41)</sup>. If the employer will not cancel, MOHRE can cancel on your complaint (see ["2. Formal labour complaint"](#2-formal-labour-complaint)) <sup>[44 (2022)](#o44)</sup>. To cancel, the employer needs your signature on the labour contract cancellation and on a letter confirming you received all wages and end-of-service benefits <sup>[108](#o108)</sup>.
+4. <a id="leaving-at-the-end-of-the-job-item-4"></a>**Cancellation.** The employer cancels the work permit and residence; you then have 30 days' grace to leave or change status, or 90 days if you are a skilled worker at MOHRE level 1-3 <sup>[41](#o41)</sup>. If the employer will not cancel, MOHRE can cancel on your complaint (see ["2. Formal labour complaint"](#2-formal-labour-complaint)) <sup>[44 (2022)](#o44)</sup>. To cancel, the employer needs your signature on the labour contract cancellation and on a letter confirming you received all wages and end-of-service benefits <sup>[109](#o109)</sup>.
 5. <a id="leaving-at-the-end-of-the-job-item-5"></a>**ILOE, if you were let go** (see ["If you lose the job"](#if-you-lose-the-job)).
 
 Claims under the labour law cannot be heard more than two years after the job ends, and an ILOE payout needs you to be in the UAE <sup>[12 (2021)](#o12), [45](#o45)</sup>.
@@ -1241,11 +1241,11 @@ Claims under the labour law cannot be heard more than two years after the job en
 > **Need to know**
 > - Are free zones (Jafza, SAIF Zone, Hamriyah, RAKEZ, KEZAD) issuing new employment visas to Bangladeshis in 2026?
 
-Free zones are business areas with their own authority, such as Jebel Ali Free Zone (Jafza) in Dubai. A free-zone company applies for your work permit and residence visa to the free zone authority, and the number of visas it can get depends on its package or lease <sup>[43](#o43), [148 (2021)](#o148)</sup>. You are sponsored by the free zone authority, not the company <sup>[149](#o149)</sup>. Your job is governed by the free zone's rules together with the federal Labour Law; DIFC and ADGM, the financial free zones, have their own employment law <sup>[43](#o43)</sup>.
+Free zones are business areas with their own authority, such as Jebel Ali Free Zone (Jafza) in Dubai. A free-zone company applies for your work permit and residence visa to the free zone authority, and the number of visas it can get depends on its package or lease <sup>[43](#o43), [149 (2021)](#o149)</sup>. You are sponsored by the free zone authority, not the company <sup>[150](#o150)</sup>. Your job is governed by the free zone's rules together with the federal Labour Law; DIFC and ADGM, the financial free zones, have their own employment law <sup>[43](#o43)</sup>.
 
-1. <a id="work-visa-free-zone-employee-item-1"></a>**The company applies.** In Jafza, for example, it applies on the Dubai Trade portal with your passport copy and photo, and an attested degree only for managerial or professional jobs <sup>[150 (2024)](#o150)</sup>. The residence is valid up to three years <sup>[148 (2021)](#o148)</sup>. Jafza's normal package costs the company AED 2,378 for one year or AED 2,678 for two <sup>[150 (2024)](#o150)</sup>.
-2. <a id="work-visa-free-zone-employee-item-2"></a>**After you land,** the company reports your arrival and receives a DHA (Dubai Health Authority) medical form, your employment contract and medical and Emirates ID appointments; once you are fit it uploads your health insurance card and entry permit to finish the residence <sup>[151 (2024)](#o151)</sup>.
-3. <a id="work-visa-free-zone-employee-item-3"></a>**Work only in the free zone.** A Jafza-sponsored worker may work only inside the zone unless Jafza approves temporary outside work <sup>[148 (2021)](#o148)</sup>.
+1. <a id="work-visa-free-zone-employee-item-1"></a>**The company applies.** In Jafza, for example, it applies on the Dubai Trade portal with your passport copy and photo, and an attested degree only for managerial or professional jobs <sup>[151 (2024)](#o151)</sup>. The residence is valid up to three years <sup>[149 (2021)](#o149)</sup>. Jafza's normal package costs the company AED 2,378 for one year or AED 2,678 for two <sup>[151 (2024)](#o151)</sup>.
+2. <a id="work-visa-free-zone-employee-item-2"></a>**After you land,** the company reports your arrival and receives a DHA (Dubai Health Authority) medical form, your employment contract and medical and Emirates ID appointments; once you are fit it uploads your health insurance card and entry permit to finish the residence <sup>[152 (2024)](#o152)</sup>.
+3. <a id="work-visa-free-zone-employee-item-3"></a>**Work only in the free zone.** A Jafza-sponsored worker may work only inside the zone unless Jafza approves temporary outside work <sup>[149 (2021)](#o149)</sup>.
 4. <a id="work-visa-free-zone-employee-item-4"></a>**Check it is real** the same way as for a company worker (see [Work visa: company worker](#work-visa-company-worker), [Step 5, item 2: The entry permit](#step-5-check-your-visa-and-permit-are-real-item-2)): Dubai free-zone entry permits on GDRFA, others on ICP <sup>[6](#o6)</sup>.
 
 > **Need to know**
@@ -1256,21 +1256,21 @@ Free zones are business areas with their own authority, such as Jebel Ali Free Z
 
 ## 5 Work visa: domestic worker
 
-**Status:** barely used, and not confirmed open. Of 23,044 Bangladeshis cleared for the UAE in 2026 to 7 November, about 100 had domestic job titles: 59 "House Keeper", 30 "House Keeper Female", 9 "Housemaid" and 4 "Baby Sitter"; the 2,591 "Driver" clearances do not separate house drivers from company drivers <sup>[4](#o4)</sup>. Whether UAE recruitment offices can get entry permits for Bangladeshi domestic workers is not confirmed (Need to know below). BMET cleared 764 women for the UAE from 1 January to 7 November 2026 (721 in 2025), so most women went in jobs with other titles; women going to the UAE fell from 24,307 in 2015 to 1,036 in 2024 <sup>[24](#o24), [152](#o152), [153](#o153)</sup>. For the general 2026 visa situation for Bangladeshis, see ["Is it open now, and who can go?"](#is-it-open-now-and-who-can-go).
+**Status:** barely used, and not confirmed open. Of 23,044 Bangladeshis cleared for the UAE in 2026 to 7 November, about 100 had domestic job titles: 59 "House Keeper", 30 "House Keeper Female", 9 "Housemaid" and 4 "Baby Sitter"; the 2,591 "Driver" clearances do not separate house drivers from company drivers <sup>[4](#o4)</sup>. Whether UAE recruitment offices can get entry permits for Bangladeshi domestic workers is not confirmed (Need to know below). BMET cleared 764 women for the UAE from 1 January to 7 November 2026 (721 in 2025), so most women went in jobs with other titles; women going to the UAE fell from 24,307 in 2015 to 1,036 in 2024 <sup>[24](#o24), [153](#o153), [154](#o154)</sup>. For the general 2026 visa situation for Bangladeshis, see ["Is it open now, and who can go?"](#is-it-open-now-and-who-can-go).
 
 > **Need to know**
 > - Are UAE recruitment offices getting domestic worker entry permits for Bangladeshi nationals, women or men, in November 2026, or are they refused at the visa stage?
 > - What does a UAE housemaid or house-driver visa cost a Bangladeshi worker in 2026, and who sells it?
 
-Housemaids, cooks, nannies, gardeners, home nurses, family drivers and guards working in a household come under the domestic workers law (Federal Decree-Law No. 9 of 2022, amended by Decree-Law No. 21 of 2023), not the main labour law; it lists 19 such occupations <sup>[42 (2022)](#o42), [115](#o115)</sup>. Only offices licensed by MOHRE (the Ministry of Human Resources and Emiratisation) may recruit them, and the worker must be at least 18 <sup>[42 (2022)](#o42)</sup>. Bangladesh and the UAE signed a domestic worker MoU (memorandum of understanding) on 18 April 2018: recruitment goes only through MOHRE-licensed Tadbeer centres, only licensed Bangladeshi agencies may put forward workers, and the contract must state the job, salary, food, accommodation and transport, with salary paid through the WPS (Wage Protection System, the UAE's electronic salary transfer) <sup>[N78 (2018)](#n78), [19 (2018)](#o19)</sup>. In 2022 MOHRE announced that licensed "domestic worker recruitment offices" would replace Tadbeer centres; 138 such offices were active in July 2026 <sup>[N79 (2022)](#n79), [N80](#n80)</sup>.
+Housemaids, cooks, nannies, gardeners, home nurses, family drivers and guards working in a household come under the domestic workers law (Federal Decree-Law No. 9 of 2022, amended by Decree-Law No. 21 of 2023), not the main labour law; it lists 19 such occupations <sup>[42 (2022)](#o42), [116](#o116)</sup>. Only offices licensed by MOHRE (the Ministry of Human Resources and Emiratisation) may recruit them, and the worker must be at least 18 <sup>[42 (2022)](#o42)</sup>. Bangladesh and the UAE signed a domestic worker MoU (memorandum of understanding) on 18 April 2018: recruitment goes only through MOHRE-licensed Tadbeer centres, only licensed Bangladeshi agencies may put forward workers, and the contract must state the job, salary, food, accommodation and transport, with salary paid through the WPS (Wage Protection System, the UAE's electronic salary transfer) <sup>[N78 (2018)](#n78), [19 (2018)](#o19)</sup>. In 2022 MOHRE announced that licensed "domestic worker recruitment offices" would replace Tadbeer centres; 138 such offices were active in July 2026 <sup>[N79 (2022)](#n79), [N80](#n80)</sup>.
 
 <a id="step-1-check-you-qualify"></a>
 
 ### 5.1 Step 1: Check you qualify
 
-1. <a id="step-1-check-you-qualify-item-1"></a>**Age and passport.** The UAE minimum age is 18 and the maximum 60, and your passport must be valid at least three months <sup>[42 (2022)](#o42), [154](#o154)</sup>. For BMET clearance a woman going as a domestic worker must be 25 to 45 and bring proof of age and a no-objection letter from her legal guardian <sup>[21](#o21)</sup>.
-2. <a id="step-1-check-you-qualify-item-2"></a>**Health.** Bangladesh's housekeeping course, which women need before going ([Step 2: Do the 30-day housekeeping course (women)](#step-2-do-the-30-day-housekeeping-course-women)), does not admit a woman who is pregnant, whose youngest child is under 6, or who has a contagious or incurable disease <sup>[56](#o56)</sup>. The recruiting office has you medically examined no more than 30 days before you enter the UAE <sup>[42 (2022)](#o42)</sup>. To get residence in the UAE you must be free of communicable diseases such as HIV and TB; residence is refused if HIV or leprosy is positive <sup>[109](#o109), [85](#o85)</sup>. The UAE residence medical also includes a pregnancy test for domestic workers (maids, nannies, drivers and similar) <sup>[85](#o85)</sup>, and a woman domestic worker must test negative for pregnancy to get residence <sup>[109](#o109)</sup>. The full test list and the TB rule are under Work visa: company worker, [Step 7, item 2: Medical fitness test](#step-7-after-arrival-medical-fitness-test-emirates-id-residence-bank-account-sim-item-2).
-3. <a id="step-1-check-you-qualify-item-3"></a>**Skill papers.** For jobs where the UAE requires a certificate, such as nursing and driving, the office must check you hold a certificate of experience <sup>[155 (2022)](#o155)</sup>. The office may also need a police certificate of good conduct from Bangladesh <sup>[155 (2022)](#o155)</sup>.
+1. <a id="step-1-check-you-qualify-item-1"></a>**Age and passport.** The UAE minimum age is 18 and the maximum 60, and your passport must be valid at least three months <sup>[42 (2022)](#o42), [155](#o155)</sup>. For BMET clearance a woman going as a domestic worker must be 25 to 45 and bring proof of age and a no-objection letter from her legal guardian <sup>[21](#o21)</sup>.
+2. <a id="step-1-check-you-qualify-item-2"></a>**Health.** Bangladesh's housekeeping course, which women need before going ([Step 2: Do the 30-day housekeeping course (women)](#step-2-do-the-30-day-housekeeping-course-women)), does not admit a woman who is pregnant, whose youngest child is under 6, or who has a contagious or incurable disease <sup>[56](#o56)</sup>. The recruiting office has you medically examined no more than 30 days before you enter the UAE <sup>[42 (2022)](#o42)</sup>. To get residence in the UAE you must be free of communicable diseases such as HIV and TB; residence is refused if HIV or leprosy is positive <sup>[110](#o110), [85](#o85)</sup>. The UAE residence medical also includes a pregnancy test for domestic workers (maids, nannies, drivers and similar) <sup>[85](#o85)</sup>, and a woman domestic worker must test negative for pregnancy to get residence <sup>[110](#o110)</sup>. The full test list and the TB rule are under Work visa: company worker, [Step 7, item 2: Medical fitness test](#step-7-after-arrival-medical-fitness-test-emirates-id-residence-bank-account-sim-item-2).
+3. <a id="step-1-check-you-qualify-item-3"></a>**Skill papers.** For jobs where the UAE requires a certificate, such as nursing and driving, the office must check you hold a certificate of experience <sup>[156 (2022)](#o156)</sup>. The office may also need a police certificate of good conduct from Bangladesh <sup>[156 (2022)](#o156)</sup>.
 
 > **Need to know**
 > - If a domestic worker's UAE residence medical shows she is pregnant, is she sent home, and who pays the return?
@@ -1300,24 +1300,24 @@ The certificate is valid 2 years for a first departure; between 2 and 3 years yo
 > - What is the housekeeping course fee in 2026?
 > - Does the course include Arabic for the Gulf, and for how many hours?
 > - Do men going as house drivers, cooks or gardeners need any specific BMET course?
-> - Is the housekeeping course one month for women aged 25 to 45 whose youngest child is at least 6 (2023 policy <sup>[56](#o56)</sup>), or two months for women aged 25 to 40 whose youngest child is at least 5 (2024 Gulf curriculum <sup>[156 (2024)](#o156)</sup>)?
+> - Is the housekeeping course one month for women aged 25 to 45 whose youngest child is at least 6 (2023 policy <sup>[56](#o56)</sup>), or two months for women aged 25 to 40 whose youngest child is at least 5 (2024 Gulf curriculum <sup>[157 (2024)](#o157)</sup>)?
 
 <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends"></a>
 
 ### 5.3 Step 3: Get the job through a licensed agency at both ends
 
-1. <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-1"></a>**Bangladesh side.** Only agencies the ministry has approved may send women domestic workers <sup>[21](#o21), [157](#o157)</sup>. Each must lodge a Tk 15 lakh FDR (fixed deposit) security with BMET, employ at least one woman in its office, take **no migration cost** from the woman, and sign an undertaking that its licence can be cancelled if she is abused <sup>[157](#o157)</sup>. The ministry's order of 1 September 2025 approved 21 agencies on these conditions <sup>[157](#o157)</sup>. The list of the 21 is in the order, a PDF in Bangla: [the ministry's order](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/8a41985149db47f88907870f3a49f02c.pdf) <sup>[157](#o157)</sup>. These Bangladesh-side rules (approved agencies, zero cost) are written for women domestic workers <sup>[157](#o157)</sup>.
-2. <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-2"></a>**UAE side.** Recruiting domestic workers without a MOHRE licence is a crime: up to a year in prison and/or a fine of AED 200,000 to 1,000,000 <sup>[42 (2022)](#o42)</sup>. A licensed office may deal only with licensed agencies abroad and must follow the MoU with the sending country <sup>[155 (2022)](#o155)</sup>. The UAE-side rules (licensed offices, no fees; items 2 and 3) cover every domestic worker, men included <sup>[42 (2022)](#o42)</sup>.
+1. <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-1"></a>**Bangladesh side.** Only agencies the ministry has approved may send women domestic workers <sup>[21](#o21), [158](#o158)</sup>. Each must lodge a Tk 15 lakh FDR (fixed deposit) security with BMET, employ at least one woman in its office, take **no migration cost** from the woman, and sign an undertaking that its licence can be cancelled if she is abused <sup>[158](#o158)</sup>. The ministry's order of 1 September 2025 approved 21 agencies on these conditions <sup>[158](#o158)</sup>. The list of the 21 is in the order, a PDF in Bangla: [the ministry's order](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/8a41985149db47f88907870f3a49f02c.pdf) <sup>[158](#o158)</sup>. These Bangladesh-side rules (approved agencies, zero cost) are written for women domestic workers <sup>[158](#o158)</sup>.
+2. <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-2"></a>**UAE side.** Recruiting domestic workers without a MOHRE licence is a crime: up to a year in prison and/or a fine of AED 200,000 to 1,000,000 <sup>[42 (2022)](#o42)</sup>. A licensed office may deal only with licensed agencies abroad and must follow the MoU with the sending country <sup>[156 (2022)](#o156)</sup>. The UAE-side rules (licensed offices, no fees; items 2 and 3) cover every domestic worker, men included <sup>[42 (2022)](#o42)</sup>.
 
-   **Check it is real:** ask for the UAE office's trade licence number, then search Services, Enquiry services, "Company Information" on mohre.gov.ae <sup>[N79 (2022)](#n79)</sup>; MOHRE's list of licensed offices is under Services, Authorised Service Centres <sup>[158 (2023)](#o158)</sup>. For the Bangladesh agency's RL number, see [Work visa: company worker](#work-visa-company-worker), [Step 1, item 3: Through a recruiting agency: find an agency that holds a UAE job order, then check its permission letter](#step-1-find-a-real-job-item-3).
+   **Check it is real:** ask for the UAE office's trade licence number, then search Services, Enquiry services, "Company Information" on mohre.gov.ae <sup>[N79 (2022)](#n79)</sup>; MOHRE's list of licensed offices is under Services, Authorised Service Centres <sup>[159 (2023)](#o159)</sup>. For the Bangladesh agency's RL number, see [Work visa: company worker](#work-visa-company-worker), [Step 1, item 3: Through a recruiting agency: find an agency that holds a UAE job order, then check its permission letter](#step-1-find-a-real-job-item-3).
 
-3. <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-3"></a>**Pay nothing.** A UAE office may not ask for or accept any commission or expense from you, before or after you start, directly or through anyone else, nor charge you for completing your employment papers <sup>[42 (2022)](#o42), [159 (2024)](#o159)</sup>. It must give a document saying it pays any commission abroad itself without charging you, and MOHRE tells offices to make sure brokers abroad charged the worker nothing <sup>[155 (2022)](#o155), [160 (2024)](#o160)</sup>. Your employer may not take money from you either <sup>[42 (2022)](#o42)</sup>. An office that collects extra money is fined AED 5,000 per case <sup>[155 (2022)](#o155)</sup>.
+3. <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-3"></a>**Pay nothing.** A UAE office may not ask for or accept any commission or expense from you, before or after you start, directly or through anyone else, nor charge you for completing your employment papers <sup>[42 (2022)](#o42), [160 (2024)](#o160)</sup>. It must give a document saying it pays any commission abroad itself without charging you, and MOHRE tells offices to make sure brokers abroad charged the worker nothing <sup>[156 (2022)](#o156), [161 (2024)](#o161)</sup>. Your employer may not take money from you either <sup>[42 (2022)](#o42)</sup>. An office that collects extra money is fined AED 5,000 per case <sup>[156 (2022)](#o156)</sup>.
 
    **What happens in practice:** many workers still pay fees at home and arrive in debt; the government registered 10,646 recruitment-fee complaints in 2025, across company and domestic work together <sup>[N81](#n81)</sup>.
 
-4. <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-4"></a>**Named ("direct") recruitment.** If a relative finds you a household, the office brings you by name at the employer's request; the office then skips some checks and owes the employer no refund if you leave <sup>[155 (2022)](#o155)</sup>. If you quit after probation for your own reasons, you pay your own ticket home (the employer pays if you cannot) <sup>[42 (2022)](#o42)</sup>.
+4. <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-4"></a>**Named ("direct") recruitment.** If a relative finds you a household, the office brings you by name at the employer's request; the office then skips some checks and owes the employer no refund if you leave <sup>[156 (2022)](#o156)</sup>. If you quit after probation for your own reasons, you pay your own ticket home (the employer pays if you cannot) <sup>[42 (2022)](#o42)</sup>.
 
-5. <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-5"></a>**The employer gets your work permit and entry permit.** The employer applies for your MOHRE domestic work permit with UAE Pass (the national digital ID) on MOHRE's website or app, at a service centre or through a Tawseel service provider; it is issued in 2 working days, free online apart from federal charges, and a centre's commission is capped at AED 72 <sup>[154](#o154)</sup>. The employer then gets your entry permit <sup>[N82](#n82)</sup>. A foreign-resident employer must prove a family income of at least AED 25,000 a month by a recent salary certificate (expatriate employer) and three months' bank statements (investor/employer); the permit lasts two years with a UAE citizen employer and one year with a resident employer <sup>[154](#o154)</sup>.
+5. <a id="step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-5"></a>**The employer gets your work permit and entry permit.** The employer applies for your MOHRE domestic work permit with UAE Pass (the national digital ID) on MOHRE's website or app, at a service centre or through a Tawseel service provider; it is issued in 2 working days, free online apart from federal charges, and a centre's commission is capped at AED 72 <sup>[155](#o155)</sup>. The employer then gets your entry permit <sup>[N82](#n82)</sup>. A foreign-resident employer must prove a family income of at least AED 25,000 a month by a recent salary certificate (expatriate employer) and three months' bank statements (investor/employer); the permit lasts two years with a UAE citizen employer and one year with a resident employer <sup>[155](#o155)</sup>.
 
 > **Need to know**
 > - Which Bangladeshi agencies may send men as house drivers, cooks or gardeners, and does the zero-cost rule cover them?
@@ -1328,9 +1328,9 @@ The certificate is valid 2 years for a first departure; between 2 and 3 years yo
 
 ### 5.4 Step 4: See the job offer and contract before you sign
 
-1. The office must tell you the type of work and the wage before bringing you, let you read the job offer that matches the contract and sign it yourself <sup>[42 (2022)](#o42), [155 (2022)](#o155)</sup>. MOHRE tells offices that the agency in Bangladesh must explain every term in a language you understand <sup>[160 (2024)](#o160)</sup>. The office must also tell you your rights and where to turn if they are broken <sup>[159 (2024)](#o159)</sup>.
-2. Check the contract is on MOHRE's standard form: two years, renewable <sup>[42 (2022)](#o42)</sup>. It must state the workplace, the type of work, the start date, the total wage and basic wage, how you are paid, your leave, any probation, your rest periods and how it can end <sup>[42 (2022)](#o42)</sup>. For the wage, a Dubai maid-agency website gives Tadbeer minimum rates of AED 1,000-1,400 a month for general housemaids and AED 1,400-1,800 for nannies, and lists no Bangladeshi rate <sup>[N83](#n83)</sup>. It is in Arabic plus a language you understand <sup>[42 (2022)](#o42)</sup>; four copies are signed, one for you <sup>[160 (2024)](#o160)</sup>.
-3. The Embassy's labour wing in Abu Dhabi and the Consulate's in Dubai attest individual housemaid visas <sup>[66](#o66), [65 (2021)](#o65)</sup>. The Embassy's form states the basic salary in AED per month and makes the employer pay your ticket out and your ticket home <sup>[161](#o161)</sup>.
+1. The office must tell you the type of work and the wage before bringing you, let you read the job offer that matches the contract and sign it yourself <sup>[42 (2022)](#o42), [156 (2022)](#o156)</sup>. MOHRE tells offices that the agency in Bangladesh must explain every term in a language you understand <sup>[161 (2024)](#o161)</sup>. The office must also tell you your rights and where to turn if they are broken <sup>[160 (2024)](#o160)</sup>.
+2. Check the contract is on MOHRE's standard form: two years, renewable <sup>[42 (2022)](#o42)</sup>. It must state the workplace, the type of work, the start date, the total wage and basic wage, how you are paid, your leave, any probation, your rest periods and how it can end <sup>[42 (2022)](#o42)</sup>. For the wage, a Dubai maid-agency website gives Tadbeer minimum rates of AED 1,000-1,400 a month for general housemaids and AED 1,400-1,800 for nannies, and lists no Bangladeshi rate <sup>[N83](#n83)</sup>. It is in Arabic plus a language you understand <sup>[42 (2022)](#o42)</sup>; four copies are signed, one for you <sup>[161 (2024)](#o161)</sup>.
+3. The Embassy's labour wing in Abu Dhabi and the Consulate's in Dubai attest individual housemaid visas <sup>[66](#o66), [65 (2021)](#o65)</sup>. The Embassy's form states the basic salary in AED per month and makes the employer pay your ticket out and your ticket home <sup>[162](#o162)</sup>.
 4. Have BMET check the UAE visa online: free, 3 working days; bring the visa and a copy of the passport visa page <sup>[21](#o21)</sup>. At BMET clearance a single visa costs Tk 250 tax if attested, Tk 400 if not <sup>[21](#o21)</sup>. For the rest of BMET clearance, see [Work visa: company worker](#work-visa-company-worker), [Step 6, item 3: BMET clearance (the smart card)](#step-6-orientation-bmet-clearance-and-the-flight-item-3).
 
 > **Need to know**
@@ -1349,34 +1349,34 @@ The employer or office does the residence steps ([Step 5, item 1: Go through the
    2. **Medical fitness test** at an approved government health centre; it includes a pregnancy test <sup>[N82](#n82), [85](#o85)</sup>. The certificate is valid 90 days <sup>[N82](#n82)</sup>.
    3. **Emirates ID:** give fingerprints (biometrics) within 10 days of the application, or it lapses <sup>[N82](#n82)</sup>. Track it at smartservices.icp.gov.ae with the application number starting 010 <sup>[92](#o92)</sup>.
    4. The employer buys health insurance and prints the MOHRE contract; then the residence sticker goes in your passport <sup>[N82](#n82)</sup>. The Emirates ID application is valid 1 year with a foreign resident employer or 2 years with an Emirati one <sup>[N82](#n82)</sup>.
-2. Wages are due from the day you enter the UAE <sup>[42 (2022)](#o42)</sup>. Probation can last up to six months <sup>[42 (2022)](#o42)</sup>. Under the "classic package" you are recruited onto the household's file and live with it for the two-year contract <sup>[159 (2024)](#o159)</sup>. Under the office's "temporary" (two-year) or "flexible" (hourly to yearly) packages you stay on the office's file: the office gets your residence visa and pays your salary, and flexible-package work is capped at 8 hours a day <sup>[159 (2024)](#o159)</sup>.
-3. The employer must insure you on its file before MOHRE issues your work permit <sup>[154](#o154)</sup>, and must buy health insurance before your residence permit is issued or renewed (from 1 January 2025; enforced in Abu Dhabi and Dubai, to be extended to the other five emirates with no date given; see ["Health insurance"](#health-insurance)) <sup>[39](#o39)</sup>; the basic package is AED 320 a year <sup>[39](#o39)</sup>. The employer's worker insurance covers up to AED 20,000 of unpaid wages (last 120 days), end-of-service pay, ticket home, work-injury costs and body repatriation <sup>[126](#o126)</sup>.
+2. Wages are due from the day you enter the UAE <sup>[42 (2022)](#o42)</sup>. Probation can last up to six months <sup>[42 (2022)](#o42)</sup>. Under the "classic package" you are recruited onto the household's file and live with it for the two-year contract <sup>[160 (2024)](#o160)</sup>. Under the office's "temporary" (two-year) or "flexible" (hourly to yearly) packages you stay on the office's file: the office gets your residence visa and pays your salary, and flexible-package work is capped at 8 hours a day <sup>[160 (2024)](#o160)</sup>.
+3. The employer must insure you on its file before MOHRE issues your work permit <sup>[155](#o155)</sup>, and must buy health insurance before your residence permit is issued or renewed (from 1 January 2025; enforced in Abu Dhabi and Dubai, to be extended to the other five emirates with no date given; see ["Health insurance"](#health-insurance)) <sup>[39](#o39)</sup>; the basic package is AED 320 a year <sup>[39](#o39)</sup>. The employer's worker insurance covers up to AED 20,000 of unpaid wages (last 120 days), end-of-service pay, ticket home, work-injury costs and body repatriation <sup>[127](#o127)</sup>.
 
 > **Need to know**
 > - Is the domestic worker's medical done within 30 days before entry (Executive Regulations) or within 30 days after entry (MOHRE recruitment manual)?
 
-**Check it is real:** check your residence on ICP's File Validity page (choose "Residency") or, in Dubai, GDRFA's Visa Status page (see [Work visa: company worker](#work-visa-company-worker), [Step 5, item 2: The entry permit](#step-5-check-your-visa-and-permit-are-real-item-2)) <sup>[103](#o103), [104](#o104)</sup>.
+**Check it is real:** check your residence on ICP's File Validity page (choose "Residency") or, in Dubai, GDRFA's Visa Status page (see [Work visa: company worker](#work-visa-company-worker), [Step 5, item 2: The entry permit](#step-5-check-your-visa-and-permit-are-real-item-2)) <sup>[104](#o104), [105](#o105)</sup>.
 
 <a id="scams-1"></a>
 
 ### 5.6 Scams
 
 - **Unlicensed offices and online "maid" sales.** The UAE shut 230 social media accounts recruiting domestic workers without a licence in 2025; some sponsors and agents advertise "selling" workers online <sup>[N81](#n81)</sup>.
-- **The visit-visa job.** Some workers enter on tourist visas and are kept working illegally, then threatened with their status <sup>[N81](#n81)</sup>. A visit or tourist visa gives no right to work, and working on one brings fines and legal liability <sup>[6](#o6)</sup> (see [Tourist visa](#tourist-visa), Don't work). To hire someone already in the UAE on a tourist visa, the household must first get a MOHRE domestic work permit for them <sup>[154](#o154), [6](#o6)</sup>.
+- **The visit-visa job.** Some workers enter on tourist visas and are kept working illegally, then threatened with their status <sup>[N81](#n81)</sup>. A visit or tourist visa gives no right to work, and working on one brings fines and legal liability <sup>[6](#o6)</sup> (see [Tourist visa](#tourist-visa), Don't work). To hire someone already in the UAE on a tourist visa, the household must first get a MOHRE domestic work permit for them <sup>[155](#o155), [6](#o6)</sup>.
 - **Big salary promises and contract switching.** Fake recruiters promise high pay; some workers find a lower wage on the UAE contract <sup>[N81](#n81), [N84 (2014)](#n84)</sup>.
-- **Fees.** An approved Bangladeshi agency or a UAE recruitment office that asks a woman domestic worker for money breaks the zero-cost rule and UAE law <sup>[157](#o157), [42 (2022)](#o42)</sup>; so does a UAE employer <sup>[42 (2022)](#o42)</sup>.
+- **Fees.** An approved Bangladeshi agency or a UAE recruitment office that asks a woman domestic worker for money breaks the zero-cost rule and UAE law <sup>[158](#o158), [42 (2022)](#o42)</sup>; so does a UAE employer <sup>[42 (2022)](#o42)</sup>.
 
 **Check it is real:**
 
-1. <a id="scams-1-item-1"></a>**The Bangladeshi agency** must be one of the agencies the ministry approved for women domestic workers (21 in September 2025; see [Step 3, item 1: Bangladesh side](#step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-1)) <sup>[157](#o157)</sup>.
-2. <a id="scams-1-item-2"></a>**The UAE office:** call MOHRE on 80060, choose your language, press 2 (domestic workers), choose to speak to a staff member and ask whether the office is licensed; or on mohre.gov.ae open Services > Enquiry services > Company Information and enter the licence number <sup>[N79 (2022)](#n79)</sup>. MOHRE also lists licensed offices under Services > Authorised Service Centres <sup>[158 (2023)](#o158)</sup>.
+1. <a id="scams-1-item-1"></a>**The Bangladeshi agency** must be one of the agencies the ministry approved for women domestic workers (21 in September 2025; see [Step 3, item 1: Bangladesh side](#step-3-get-the-job-through-a-licensed-agency-at-both-ends-item-1)) <sup>[158](#o158)</sup>.
+2. <a id="scams-1-item-2"></a>**The UAE office:** call MOHRE on 80060, choose your language, press 2 (domestic workers), choose to speak to a staff member and ask whether the office is licensed; or on mohre.gov.ae open Services > Enquiry services > Company Information and enter the licence number <sup>[N79 (2022)](#n79)</sup>. MOHRE also lists licensed offices under Services > Authorised Service Centres <sup>[159 (2023)](#o159)</sup>.
 3. <a id="scams-1-item-3"></a>**The visa:** have BMET check it (see [Step 4, item 4](#step-4-see-the-job-offer-and-contract-before-you-sign)) <sup>[21](#o21)</sup>.
 
 **How to report:**
 
-1. <a id="work-visa-domestic-worker-item-1"></a>**A UAE recruitment office:** MOHRE on 600590000, its website or app, or the Labour Claims and Advisory Centre on 80084 <sup>[158 (2023)](#o158), [N80](#n80)</sup>.
+1. <a id="work-visa-domestic-worker-item-1"></a>**A UAE recruitment office:** MOHRE on 600590000, its website or app, or the Labour Claims and Advisory Centre on 80084 <sup>[159 (2023)](#o159), [N80](#n80)</sup>.
 2. <a id="work-visa-domestic-worker-item-2"></a>**A fake job or visa online, in Dubai:** the Dubai Police app or eCrime platform <sup>[N60](#n60)</sup>.
-3. <a id="work-visa-domestic-worker-item-3"></a>**Abuse or trafficking of a woman:** DFWAC's free 24-hour helpline 800111 <sup>[162](#o162)</sup>.
+3. <a id="work-visa-domestic-worker-item-3"></a>**Abuse or trafficking of a woman:** DFWAC's free 24-hour helpline 800111 <sup>[163](#o163)</sup>.
 4. <a id="work-visa-domestic-worker-item-4"></a>**A Bangladeshi agency:** a written complaint with evidence to BMET's Director General (free, 30 working days); Director (Employment) 01711111544, diremi@bmet.gov.bd <sup>[21](#o21)</sup>.
 
 <a id="your-rights-at-work-1"></a>
@@ -1385,19 +1385,19 @@ The employer or office does the residence steps ([Step 5, item 1: Go through the
 
 These are minimums; any contract term worse than the law is void <sup>[42 (2022)](#o42)</sup>.
 
-- **Rest.** At least 12 hours' rest a day, 8 of them in a row <sup>[42 (2022)](#o42)</sup>. One paid day off a week, agreed with the employer; if you work it you get another day off or a day's wage, and not more than two rest days in two weeks unless you agree <sup>[42 (2022)](#o42), [155 (2022)](#o155)</sup>.
+- **Rest.** At least 12 hours' rest a day, 8 of them in a row <sup>[42 (2022)](#o42)</sup>. One paid day off a week, agreed with the employer; if you work it you get another day off or a day's wage, and not more than two rest days in two weeks unless you agree <sup>[42 (2022)](#o42), [156 (2022)](#o156)</sup>.
 - **Leave.** 30 days' paid annual leave, paid before you go; 2 days a month if you worked 6-12 months <sup>[42 (2022)](#o42)</sup>. A return ticket home every two years, a one-way ticket if the contract ends after the leave, and cash for unused leave when you finish <sup>[42 (2022)](#o42)</sup>. Sick leave up to 30 days a year with a medical report: the first 15 days on full pay <sup>[42 (2022)](#o42)</sup>.
-- **Pay.** In dirhams, within 10 days of the due date, proved by a written receipt <sup>[42 (2022)](#o42)</sup>. Deductions only for damage from your grave mistake, at most a quarter of the cost, with your consent or MOHRE's approval <sup>[42 (2022)](#o42)</sup>. WPS is compulsory only for private tutors, trainers, home care providers, private agricultural engineers and messengers <sup>[163 (2022)](#o163)</sup>; for housemaids it is voluntary <sup>[163 (2022)](#o163), [N81](#n81)</sup>.
-- **Food, room and care.** Suitable accommodation, meals and work clothes; medical treatment or health insurance; protective gloves and shoes <sup>[42 (2022)](#o42), [155 (2022)](#o155)</sup>. You may work for anyone else only through MOHRE's procedures, or for the employer's relatives (up to second degree) with your consent, and you may not be moved to another occupation without your consent <sup>[42 (2022)](#o42), [155 (2022)](#o155)</sup>.
-- **Your passport.** You keep your own passport and ID <sup>[42 (2022)](#o42), [115](#o115)</sup>. The fine on an employer who keeps them is only AED 500, and in practice it does not stop employers <sup>[155 (2022)](#o155), [N81](#n81)</sup>.
-- **Abuse.** Sexual harassment, forced labour and discrimination are banned <sup>[42 (2022)](#o42)</sup>. An employer whose household assaults or harasses you is fined AED 20,000, and MOHRE may suspend its file <sup>[155 (2022)](#o155)</sup>.
+- **Pay.** In dirhams, within 10 days of the due date, proved by a written receipt <sup>[42 (2022)](#o42)</sup>. Deductions only for damage from your grave mistake, at most a quarter of the cost, with your consent or MOHRE's approval <sup>[42 (2022)](#o42)</sup>. WPS is compulsory only for private tutors, trainers, home care providers, private agricultural engineers and messengers <sup>[164 (2022)](#o164)</sup>; for housemaids it is voluntary <sup>[164 (2022)](#o164), [N81](#n81)</sup>.
+- **Food, room and care.** Suitable accommodation, meals and work clothes; medical treatment or health insurance; protective gloves and shoes <sup>[42 (2022)](#o42), [156 (2022)](#o156)</sup>. You may work for anyone else only through MOHRE's procedures, or for the employer's relatives (up to second degree) with your consent, and you may not be moved to another occupation without your consent <sup>[42 (2022)](#o42), [156 (2022)](#o156)</sup>.
+- **Your passport.** You keep your own passport and ID <sup>[42 (2022)](#o42), [116](#o116)</sup>. The fine on an employer who keeps them is only AED 500, and in practice it does not stop employers <sup>[156 (2022)](#o156), [N81](#n81)</sup>.
+- **Abuse.** Sexual harassment, forced labour and discrimination are banned <sup>[42 (2022)](#o42)</sup>. An employer whose household assaults or harasses you is fined AED 20,000, and MOHRE may suspend its file <sup>[156 (2022)](#o156)</sup>.
 - **Travel with the family.** The UAE contract still applies abroad unless that country's law says otherwise <sup>[42 (2022)](#o42)</sup>.
-- **End-of-service pay.** MOHRE says 14 days' wage per year after a year's service, lost if you stop work illegally <sup>[160 (2024)](#o160)</sup>; dues are paid within 10 days of the end <sup>[42 (2022)](#o42)</sup>. Domestic workers get no unemployment insurance (ILOE) <sup>[45](#o45)</sup>.
+- **End-of-service pay.** MOHRE says 14 days' wage per year after a year's service, lost if you stop work illegally <sup>[161 (2024)](#o161)</sup>; dues are paid within 10 days of the end <sup>[42 (2022)](#o42)</sup>. Domestic workers get no unemployment insurance (ILOE) <sup>[45](#o45)</sup>.
 
 > **Need to know**
 > - Does any UAE rule give a domestic worker the right to keep and use her own mobile phone?
 > - Has the Cabinet issued the end-of-service gratuity system for domestic workers promised in the 2022 law <sup>[42 (2022)](#o42)</sup>?
-> - Does a domestic worker get half pay for days 16 to 30 of sick leave (the 2022 law <sup>[42 (2022)](#o42)</sup>) or no pay (MOHRE's domestic workers page <sup>[160 (2024)](#o160)</sup>)?
+> - Does a domestic worker get half pay for days 16 to 30 of sick leave (the 2022 law <sup>[42 (2022)](#o42)</sup>) or no pay (MOHRE's domestic workers page <sup>[161 (2024)](#o161)</sup>)?
 
 <a id="if-something-goes-wrong-1"></a>
 
@@ -1407,10 +1407,10 @@ These are minimums; any contract term worse than the law is void <sup>[42 (2022)
 
 #### 5.8.1 If you are mistreated or not paid
 
-1. <a id="if-you-are-mistreated-or-not-paid-item-1"></a>**MOHRE complaint.** You or the employer may complain during the contract and up to 3 months after it ends <sup>[164 (2022)](#o164), [42 (2022)](#o42)</sup>. Call 600590000, the Labour Claims and Advisory Centre on 80084, or use MOHRE's online domestic worker platform (eservices.mohre.gov.ae/Mohre.Domestic.UI) <sup>[160 (2024)](#o160), [145](#o145), [115](#o115)</sup>. A legal researcher hears both sides; if there is no settlement within two weeks MOHRE refers the case to court <sup>[155 (2022)](#o155), [115](#o115)</sup>. MOHRE itself decides claims up to AED 50,000, and its decision can be enforced; either side can go to court within 15 working days <sup>[42 (2022)](#o42)</sup>. Workers pay no court fees and cases are urgent <sup>[42 (2022)](#o42)</sup>. After referral you must file at the court within 14 days, and within 30 days you can ask for a temporary permit to work for someone else (not if you have been reported absconding); meanwhile the recruiting office must house and feed you <sup>[164 (2022)](#o164)</sup>.
-2. <a id="if-you-are-mistreated-or-not-paid-item-2"></a>**If you are assaulted.** You may leave at once if the employer or their representative assaults, humiliates or sexually assaults you; report to the police promptly and notify MOHRE within 3 days <sup>[155 (2022)](#o155)</sup>. Then go back to your recruiting office, or give MOHRE another address and a phone number <sup>[155 (2022)](#o155)</sup>. If you leave without telling the employer for any reason, lodge a complaint within 48 hours, so MOHRE can protect you <sup>[164 (2022)](#o164), [160 (2024)](#o160)</sup>.
-3. <a id="if-you-are-mistreated-or-not-paid-item-3"></a>**Police and shelters.** Police 999, ambulance 998 <sup>[160 (2024)](#o160)</sup>. Dubai Police: human trafficking hotline 8007283, labour complaints 8005005 <sup>[165](#o165)</sup>; its human rights directorate gives temporary shelter, visas and tickets home <sup>[165](#o165)</sup>. DFWAC (Dubai Foundation for Women and Children) runs a free 24/7 helpline, 800111, also on WhatsApp, with shelter, medical, legal, consular and immigration help <sup>[162](#o162), [165](#o165)</sup>. In Abu Dhabi, Ewa'a shelters victims of violence and trafficking; Sharjah's women's protection line is 800700 <sup>[165](#o165)</sup>. **In practice:** shelters need formal recognition as a trafficking victim, and police sometimes send women to their embassy instead <sup>[N81](#n81)</sup>.
-4. <a id="if-you-are-mistreated-or-not-paid-item-4"></a>**The Bangladesh missions.** The Embassy in Abu Dhabi (Villa 46-48, Al Jawwalah Street, Al Saadah; +971-2-4465100; mission.abudhabi@mofa.gov.bd) takes complaints, attends labour courts and gives distressed workers money or a ticket home <sup>[114](#o114), [66](#o66)</sup>. The Consulate in Dubai's labour wing (weekdays 9 am-5 pm; WhatsApp text +971 50 816 8253 or +971 50 816 8363) counsels women workers and forwards complaints to Bangladesh <sup>[65 (2021)](#o65), [166](#o166)</sup>. Bangladesh runs no safe home for women in the UAE; its three are in Riyadh, Jeddah and Muscat <sup>[N85](#n85)</sup>.
+1. <a id="if-you-are-mistreated-or-not-paid-item-1"></a>**MOHRE complaint.** You or the employer may complain during the contract and up to 3 months after it ends <sup>[165 (2022)](#o165), [42 (2022)](#o42)</sup>. Call 600590000, the Labour Claims and Advisory Centre on 80084, or use MOHRE's online domestic worker platform (eservices.mohre.gov.ae/Mohre.Domestic.UI) <sup>[161 (2024)](#o161), [146](#o146), [116](#o116)</sup>. A legal researcher hears both sides; if there is no settlement within two weeks MOHRE refers the case to court <sup>[156 (2022)](#o156), [116](#o116)</sup>. MOHRE itself decides claims up to AED 50,000, and its decision can be enforced; either side can go to court within 15 working days <sup>[42 (2022)](#o42)</sup>. Workers pay no court fees and cases are urgent <sup>[42 (2022)](#o42)</sup>. After referral you must file at the court within 14 days, and within 30 days you can ask for a temporary permit to work for someone else (not if you have been reported absconding); meanwhile the recruiting office must house and feed you <sup>[165 (2022)](#o165)</sup>.
+2. <a id="if-you-are-mistreated-or-not-paid-item-2"></a>**If you are assaulted.** You may leave at once if the employer or their representative assaults, humiliates or sexually assaults you; report to the police promptly and notify MOHRE within 3 days <sup>[156 (2022)](#o156)</sup>. Then go back to your recruiting office, or give MOHRE another address and a phone number <sup>[156 (2022)](#o156)</sup>. If you leave without telling the employer for any reason, lodge a complaint within 48 hours, so MOHRE can protect you <sup>[165 (2022)](#o165), [161 (2024)](#o161)</sup>.
+3. <a id="if-you-are-mistreated-or-not-paid-item-3"></a>**Police and shelters.** Police 999, ambulance 998 <sup>[161 (2024)](#o161)</sup>. Dubai Police: human trafficking hotline 8007283, labour complaints 8005005 <sup>[166](#o166)</sup>; its human rights directorate gives temporary shelter, visas and tickets home <sup>[166](#o166)</sup>. DFWAC (Dubai Foundation for Women and Children) runs a free 24/7 helpline, 800111, also on WhatsApp, with shelter, medical, legal, consular and immigration help <sup>[163](#o163), [166](#o166)</sup>. In Abu Dhabi, Ewa'a shelters victims of violence and trafficking; Sharjah's women's protection line is 800700 <sup>[166](#o166)</sup>. **In practice:** shelters need formal recognition as a trafficking victim, and police sometimes send women to their embassy instead <sup>[N81](#n81)</sup>.
+4. <a id="if-you-are-mistreated-or-not-paid-item-4"></a>**The Bangladesh missions.** The Embassy in Abu Dhabi (Villa 46-48, Al Jawwalah Street, Al Saadah; +971-2-4465100; mission.abudhabi@mofa.gov.bd) takes complaints, attends labour courts and gives distressed workers money or a ticket home <sup>[115](#o115), [66](#o66)</sup>. The Consulate in Dubai's labour wing (weekdays 9 am-5 pm; WhatsApp text +971 50 816 8253 or +971 50 816 8363) counsels women workers and forwards complaints to Bangladesh <sup>[65 (2021)](#o65), [167](#o167)</sup>. Bangladesh runs no safe home for women in the UAE; its three are in Riyadh, Jeddah and Muscat <sup>[N85](#n85)</sup>.
 5. <a id="if-you-are-mistreated-or-not-paid-item-5"></a>**From Bangladesh.** A complaint against the agency goes in writing, with evidence, to BMET's Director General: free, 30 working days; Director (Employment) 01711111544, diremi@bmet.gov.bd <sup>[21](#o21)</sup>. A woman who returns within a year after abuse gets Tk 5,000 at the airport welfare desk <sup>[21](#o21)</sup>.
 
 > **Need to know**
@@ -1421,14 +1421,14 @@ These are minimums; any contract term worse than the law is void <sup>[42 (2022)
 
 ### 5.9 Changing employer or leaving
 
-1. <a id="changing-employer-or-leaving-1-item-1"></a>**Changing employer.** Moving straight to a new household is narrower than leaving: MOHRE approves a transfer only when the contract has ended, a court finds the employer broke the contract, or the employer agrees in writing <sup>[164 (2022)](#o164)</sup>. If your wage is cut or the employer breaks the contract, notify MOHRE; after two weeks without a fix you may leave, keep your rights, and transfer or go home <sup>[155 (2022)](#o155)</sup>. For a named recruit who moves in the first contract, the new employer repays part of the old employer's costs <sup>[155 (2022)](#o155)</sup>.
-2. <a id="changing-employer-or-leaving-1-item-2"></a>**Cancelling your permit and going home.** You can ask MOHRE to cancel your work permit for any reason without the employer's consent; if the employer does not answer within 10 days it is processed <sup>[164 (2022)](#o164)</sup>. You must then change status or leave the UAE <sup>[155 (2022)](#o155)</sup>. Your residence visa is then cancelled through MOHRE or the Domestic Work Bundle <sup>[41](#o41)</sup>. If the employer ends the contract for a reason that is not your fault, it pays your ticket and all dues <sup>[42 (2022)](#o42)</sup>; dues are due within 10 days <sup>[42 (2022)](#o42)</sup>. Claims die 3 months after the job ends <sup>[42 (2022)](#o42)</sup>.
-3. <a id="changing-employer-or-leaving-1-item-3"></a>**Absconding ("absence") reports.** The employer must report you within 5 days of an unexcused absence <sup>[42 (2022)](#o42), [160 (2024)](#o160)</sup>. Ten days in a row, or 15 days in a year, without an excuse ends the contract <sup>[42 (2022)](#o42)</sup>. MOHRE can cancel the report if you were absent under 10 days or lawfully, were at work or on leave, or went back to the recruiting office <sup>[164 (2022)](#o164)</sup>. A true report bars a new work permit for a year after you leave; so do drunkenness at work, assaulting the family, or posting photos or videos of the home <sup>[164 (2022)](#o164)</sup>. A false report costs the employer AED 5,000 <sup>[155 (2022)](#o155)</sup>.
-4. <a id="changing-employer-or-leaving-1-item-4"></a>**Going back to the recruiting office.** The office must house and feed you if you come back to it for any reason, including being sent back, refusing work, illness or injury <sup>[159 (2024)](#o159), [42 (2022)](#o42)</sup>. Under the classic package the office guarantees you to the employer for two years <sup>[159 (2024)](#o159)</sup>. During the six-month probation it must replace you or refund the employer if you prove incompetent or badly behaved, are medically unfit, quit or refuse to work, or the agreed conditions are not met; after probation, if you refuse to work or abscond <sup>[159 (2024)](#o159), [155 (2022)](#o155)</sup>. The refund is the full recruitment fee in your first month, the full recruitment and government fees if you are found medically unfit during probation, and otherwise (cost ÷ contract months) × months left; for example AED 7,000 of AED 12,000 after 10 of 24 months <sup>[159 (2024)](#o159), [155 (2022)](#o155), [160 (2024)](#o160)</sup>. It is due within 14 days of your return to the office or the absence report <sup>[159 (2024)](#o159), [155 (2022)](#o155)</sup>. Late refunds were 106 of 135 fines on offices in the first half of 2026 <sup>[N80](#n80)</sup>.
+1. <a id="changing-employer-or-leaving-1-item-1"></a>**Changing employer.** Moving straight to a new household is narrower than leaving: MOHRE approves a transfer only when the contract has ended, a court finds the employer broke the contract, or the employer agrees in writing <sup>[165 (2022)](#o165)</sup>. If your wage is cut or the employer breaks the contract, notify MOHRE; after two weeks without a fix you may leave, keep your rights, and transfer or go home <sup>[156 (2022)](#o156)</sup>. For a named recruit who moves in the first contract, the new employer repays part of the old employer's costs <sup>[156 (2022)](#o156)</sup>.
+2. <a id="changing-employer-or-leaving-1-item-2"></a>**Cancelling your permit and going home.** You can ask MOHRE to cancel your work permit for any reason without the employer's consent; if the employer does not answer within 10 days it is processed <sup>[165 (2022)](#o165)</sup>. You must then change status or leave the UAE <sup>[156 (2022)](#o156)</sup>. Your residence visa is then cancelled through MOHRE or the Domestic Work Bundle <sup>[41](#o41)</sup>. If the employer ends the contract for a reason that is not your fault, it pays your ticket and all dues <sup>[42 (2022)](#o42)</sup>; dues are due within 10 days <sup>[42 (2022)](#o42)</sup>. Claims die 3 months after the job ends <sup>[42 (2022)](#o42)</sup>.
+3. <a id="changing-employer-or-leaving-1-item-3"></a>**Absconding ("absence") reports.** The employer must report you within 5 days of an unexcused absence <sup>[42 (2022)](#o42), [161 (2024)](#o161)</sup>. Ten days in a row, or 15 days in a year, without an excuse ends the contract <sup>[42 (2022)](#o42)</sup>. MOHRE can cancel the report if you were absent under 10 days or lawfully, were at work or on leave, or went back to the recruiting office <sup>[165 (2022)](#o165)</sup>. A true report bars a new work permit for a year after you leave; so do drunkenness at work, assaulting the family, or posting photos or videos of the home <sup>[165 (2022)](#o165)</sup>. A false report costs the employer AED 5,000 <sup>[156 (2022)](#o156)</sup>.
+4. <a id="changing-employer-or-leaving-1-item-4"></a>**Going back to the recruiting office.** The office must house and feed you if you come back to it for any reason, including being sent back, refusing work, illness or injury <sup>[160 (2024)](#o160), [42 (2022)](#o42)</sup>. Under the classic package the office guarantees you to the employer for two years <sup>[160 (2024)](#o160)</sup>. During the six-month probation it must replace you or refund the employer if you prove incompetent or badly behaved, are medically unfit, quit or refuse to work, or the agreed conditions are not met; after probation, if you refuse to work or abscond <sup>[160 (2024)](#o160), [156 (2022)](#o156)</sup>. The refund is the full recruitment fee in your first month, the full recruitment and government fees if you are found medically unfit during probation, and otherwise (cost ÷ contract months) × months left; for example AED 7,000 of AED 12,000 after 10 of 24 months <sup>[160 (2024)](#o160), [156 (2022)](#o156), [161 (2024)](#o161)</sup>. It is due within 14 days of your return to the office or the absence report <sup>[160 (2024)](#o160), [156 (2022)](#o156)</sup>. Late refunds were 106 of 135 fines on offices in the first half of 2026 <sup>[N80](#n80)</sup>.
 
 > **Need to know**
 > - Can a domestic worker move to a company (labour law) visa without leaving the UAE, and how?
-> - Can a domestic worker sponsor a spouse or children, and does the AED 4,000 (or AED 3,000 plus housing) salary rule apply to them <sup>[133](#o133)</sup>?
+> - Can a domestic worker sponsor a spouse or children, and does the AED 4,000 (or AED 3,000 plus housing) salary rule apply to them <sup>[134](#o134)</sup>?
 
 <a id="tourist-visa"></a>
 
@@ -1440,16 +1440,16 @@ These are minimums; any contract term worse than the law is void <sup>[42 (2022)
 > - Does ICP's or GDRFA's system still reject an application at submission when the passport nationality is Bangladesh, for every visit visa type, as of November 2026?
 > - Has any Bangladeshi-passport visit visa been issued in 2026, and through which channel (embassy courtesy visa, airline, family sponsor)?
 
-A tourist visa lasts 30 or 60 days, single or multiple entry <sup>[167](#o167), [168](#o168)</sup>. A visitor cannot apply alone: a UAE tourism establishment (licensed travel agent, hotel or tour operator) or a UAE airline applies as sponsor <sup>[167](#o167), [50 (2022)](#o50), [49](#o49)</sup>. Airlines do it only for their own passengers <sup>[49](#o49)</sup>; travel agents and hotels only if the ticket is bought through them and the hotel booking is kept <sup>[49](#o49)</sup>.
+A tourist visa lasts 30 or 60 days, single or multiple entry <sup>[168](#o168), [169](#o169)</sup>. A visitor cannot apply alone: a UAE tourism establishment (licensed travel agent, hotel or tour operator) or a UAE airline applies as sponsor <sup>[168](#o168), [50 (2022)](#o50), [49](#o49)</sup>. Airlines do it only for their own passengers <sup>[49](#o49)</sup>; travel agents and hotels only if the ticket is bought through them and the hotel booking is kept <sup>[49](#o49)</sup>.
 
 <a id="step-1-choose-who-applies-for-you"></a>
 
 ### 6.1 Step 1: Choose who applies for you
 
-1. <a id="step-1-choose-who-applies-for-you-item-1"></a>**Pick one sponsor;** you cannot apply yourself <sup>[167](#o167), [92](#o92)</sup>:
+1. <a id="step-1-choose-who-applies-for-you-item-1"></a>**Pick one sponsor;** you cannot apply yourself <sup>[168](#o168), [92](#o92)</sup>:
 
    - **a UAE airline** (Emirates, Etihad, flydubai, Air Arabia), for its own passengers only <sup>[6](#o6), [49](#o49)</sup>;
-   - **a licensed UAE travel agent or hotel,** if you buy the ticket through it and keep the hotel booking; it files with ICP (the Federal Authority for Identity, Citizenship, Customs and Port Security, for Abu Dhabi and the northern emirates) or GDRFA Dubai (the General Directorate of Identity and Foreigners Affairs, for Dubai) <sup>[49](#o49), [167](#o167)</sup>;
+   - **a licensed UAE travel agent or hotel,** if you buy the ticket through it and keep the hotel booking; it files with ICP (the Federal Authority for Identity, Citizenship, Customs and Port Security, for Abu Dhabi and the northern emirates) or GDRFA Dubai (the General Directorate of Identity and Foreigners Affairs, for Dubai) <sup>[49](#o49), [168](#o168)</sup>;
    - **a Bangladeshi travel agency** selling a package with a UAE tour operator <sup>[49](#o49)</sup>.
 
 2. <a id="step-1-choose-who-applies-for-you-item-2"></a>**With Emirates, apply through "Manage your booking":**
@@ -1469,10 +1469,10 @@ A tourist visa lasts 30 or 60 days, single or multiple entry <sup>[167](#o167), 
 
 You'll need:
 
-- a passport valid at least 6 months <sup>[89](#o89), [167](#o167)</sup>;
-- a photo and a passport copy <sup>[167](#o167), [89](#o89)</sup>;
-- a confirmed return or onward ticket <sup>[89](#o89), [167](#o167)</sup>;
-- UAE-valid health insurance <sup>[89](#o89), [167](#o167)</sup>;
+- a passport valid at least 6 months <sup>[89](#o89), [168](#o168)</sup>;
+- a photo and a passport copy <sup>[168](#o168), [89](#o89)</sup>;
+- a confirmed return or onward ticket <sup>[89](#o89), [168](#o168)</sup>;
+- UAE-valid health insurance <sup>[89](#o89), [168](#o168)</sup>;
 - for ICP, a tour programme statement <sup>[89](#o89)</sup>;
 - for Emirates, a confirmed hotel booking for the whole stay (or a tenancy contract in a family member's name) and a return Emirates ticket (number starting 176) whose dates match the hotel booking <sup>[8](#o8)</sup>.
 
@@ -1482,16 +1482,16 @@ You'll need:
 
 The official fees are:
 
-- **GDRFA, single entry:** AED 200 (30 days) or AED 300 (60 days), plus 5% VAT (value added tax); no deposit <sup>[167](#o167)</sup>;
-- **GDRFA, multiple entry:** AED 300 (30 days) or AED 500 (60 days), plus VAT <sup>[168](#o168)</sup>;
+- **GDRFA, single entry:** AED 200 (30 days) or AED 300 (60 days), plus 5% VAT (value added tax); no deposit <sup>[168](#o168)</sup>;
+- **GDRFA, multiple entry:** AED 300 (30 days) or AED 500 (60 days), plus VAT <sup>[169](#o169)</sup>;
 - **Emirates (VAT included):** US$90 for 30 days single entry up to US$231 for 60 days multiple entry; extension US$230 <sup>[8](#o8)</sup>.
 
 1. <a id="step-3-pay-item-1"></a>**Before paying an agency, compare its price** with the price list of Amer (GDRFA Dubai's visa service channel) at amer247.com <sup>[6](#o6)</sup>. An agency travel blog lists Bangladeshi agency packages for a 30-day Dubai tourist visa at Tk 1 to 2 lakh, against about AED 340 (about Tk 11,600) for the visa online <sup>[N9](#n9), [2](#o2)</sup>.
 2. <a id="step-3-pay-item-2"></a>**Pay the sponsor** the fee for your visa.
-3. <a id="step-3-pay-item-3"></a>**Wait** about 48 hours (GDRFA, ICP) or 2 to 4 working days (Emirates) <sup>[167](#o167), [92](#o92), [8](#o8)</sup>. **You get back** the visa by email, as an electronic copy <sup>[92](#o92)</sup>.
+3. <a id="step-3-pay-item-3"></a>**Wait** about 48 hours (GDRFA, ICP) or 2 to 4 working days (Emirates) <sup>[168](#o168), [92](#o92), [8](#o8)</sup>. **You get back** the visa by email, as an electronic copy <sup>[92](#o92)</sup>.
 4. <a id="step-3-pay-item-4"></a>**Enter within 60 days** of issue <sup>[89](#o89), [8](#o8)</sup>.
 
-**If it fails:** if ICP does not complete a service, ask for the issuance fee back with a bank certificate showing your account number and IBAN; application and smart-service fees are not refunded <sup>[169](#o169)</sup>.
+**If it fails:** if ICP does not complete a service, ask for the issuance fee back with a bank certificate showing your account number and IBAN; application and smart-service fees are not refunded <sup>[170](#o170)</sup>.
 
 > **Need to know**
 > - Can a refused UAE visit visa be appealed, or only re-applied for?
@@ -1501,10 +1501,10 @@ The official fees are:
 
 ### 6.4 Step 4: Check the visa is real
 
-1. <a id="step-4-check-the-visa-is-real-item-1"></a>**Find which emirate issued it:** Dubai visas are checked with GDRFA, and visas for the other six emirates with ICP <sup>[103](#o103)</sup>.
-2. <a id="step-4-check-the-visa-is-real-item-2"></a>**Dubai visa:** open the GDRFA Status Inquiry page (smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx) and enter the visa details <sup>[103](#o103)</sup>.
-3. <a id="step-4-check-the-visa-is-real-item-3"></a>**Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah or Fujairah visa:** open ICP's File Validity page (smartservices.icp.gov.ae, "fileValidity"), leave "GCC Citizen" unticked, choose "File No." or "Passport Information" under "Search By" and "Visa" under "Select the Type" <sup>[103](#o103), [104](#o104)</sup>; to track an application, enter the application number, which starts with 010, under application tracking <sup>[92](#o92)</sup>.
-4. <a id="step-4-check-the-visa-is-real-item-4"></a>**Or phone:** ICP 600522222; GDRFA 800 5111 inside the UAE, +971 4 313 9999 from abroad <sup>[103](#o103)</sup>.
+1. <a id="step-4-check-the-visa-is-real-item-1"></a>**Find which emirate issued it:** Dubai visas are checked with GDRFA, and visas for the other six emirates with ICP <sup>[104](#o104)</sup>.
+2. <a id="step-4-check-the-visa-is-real-item-2"></a>**Dubai visa:** open the GDRFA Status Inquiry page (smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx) and enter the visa details <sup>[104](#o104)</sup>.
+3. <a id="step-4-check-the-visa-is-real-item-3"></a>**Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah or Fujairah visa:** open ICP's File Validity page (smartservices.icp.gov.ae, "fileValidity"), leave "GCC Citizen" unticked, choose "File No." or "Passport Information" under "Search By" and "Visa" under "Select the Type" <sup>[104](#o104), [105](#o105)</sup>; to track an application, enter the application number, which starts with 010, under application tracking <sup>[92](#o92)</sup>.
+4. <a id="step-4-check-the-visa-is-real-item-4"></a>**Or phone:** ICP 600522222; GDRFA 800 5111 inside the UAE, +971 4 313 9999 from abroad <sup>[104](#o104)</sup>.
 
 > **Need to know**
 > - With "Visa" selected, which fields does ICP's File Validity form ask for, and what do ICP's and GDRFA's pages show for a fake visa?
@@ -1515,17 +1515,17 @@ The official fees are:
 
 1. <a id="step-5-board-the-flight-item-1"></a>**At Dhaka or Chattogram airport, answer immigration police's questions** about your purpose and family. They can stop you flying: in 2021 they stamped "offload" in the passports of visitors to Dubai they doubted <sup>[N88 (2021)](#n88)</sup>. For the "airport contract" agencies sold to get past them, see [Scams](#scams-2), Done to travellers.
 
-2. <a id="step-5-board-the-flight-item-2"></a>**On Air Arabia, get "OK to Board" on your booking before you fly;** passengers from Bangladesh with a copy of the visa or an e-visa need it <sup>[170](#o170)</sup>:
+2. <a id="step-5-board-the-flight-item-2"></a>**On Air Arabia, get "OK to Board" on your booking before you fly;** passengers from Bangladesh with a copy of the visa or an e-visa need it <sup>[171](#o171)</sup>:
 
-   1. The sponsor or a representative takes the original visa to the nearest Air Arabia office at least 24 hours before departure <sup>[170](#o170)</sup>.
-   2. They pay AED 15 to 20 <sup>[170](#o170)</sup>.
+   1. The sponsor or a representative takes the original visa to the nearest Air Arabia office at least 24 hours before departure <sup>[171](#o171)</sup>.
+   2. They pay AED 15 to 20 <sup>[171](#o171)</sup>.
 
    flydubai's OK to Board page lists advance approval only for flights from India and Pakistan and to Iraq, Bosnia, Syria and Libya, not from Bangladesh <sup>[N89](#n89)</sup>.
 
    > **Need to know**
    > - Do Biman, US-Bangla and Emirates require OK to Board for Bangladeshi visit-visa passengers, and at what fee?
 
-3. <a id="step-5-board-the-flight-item-3"></a>**At the UAE airport, do the eye scan at passport control if asked** <sup>[171](#o171)</sup>. For a visa problem in Dubai, GDRFA's visa office in Terminal 3 arrivals, near Entrance 1, is open 24 hours <sup>[171](#o171)</sup>.
+3. <a id="step-5-board-the-flight-item-3"></a>**At the UAE airport, do the eye scan at passport control if asked** <sup>[172](#o172)</sup>. For a visa problem in Dubai, GDRFA's visa office in Terminal 3 arrivals, near Entrance 1, is open 24 hours <sup>[172](#o172)</sup>.
 
 > **Need to know**
 > - Do UAE immigration officers ask Bangladeshi visitors to show a minimum amount of cash or a hotel booking on arrival?
@@ -1534,22 +1534,22 @@ The official fees are:
 
 ### 6.6 Step 6: Extend or leave
 
-1. <a id="step-6-extend-or-leave-item-1"></a>**Extend before it expires, if you need to,** up to 120 days in total <sup>[172](#o172)</sup>.
+1. <a id="step-6-extend-or-leave-item-1"></a>**Extend before it expires, if you need to,** up to 120 days in total <sup>[173](#o173)</sup>.
 
-   You'll need <sup>[172](#o172)</sup>:
+   You'll need <sup>[173](#o173)</sup>:
 
    - your passport;
    - a personal photo;
    - the same documents as when the visa was issued.
 
-   1. For an ICP visa, open ICP's "Visa Extension" service at [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/login) and log in with UAE Pass, the UAE's digital ID <sup>[172](#o172)</sup>.
-   2. Upload the documents and pay AED 100 application plus AED 500 extension <sup>[172](#o172)</sup>.
+   1. For an ICP visa, open ICP's "Visa Extension" service at [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/login) and log in with UAE Pass, the UAE's digital ID <sup>[173](#o173)</sup>.
+   2. Upload the documents and pay AED 100 application plus AED 500 extension <sup>[173](#o173)</sup>.
 
    > **Need to know**
    > - Does the visitor or the sponsoring agency, hotel or airline file a tourist visa extension, and which GDRFA service extends a Dubai-issued one?
 
-2. <a id="step-6-extend-or-leave-item-2"></a>**Leave when the visa expires** <sup>[134 (2021)](#o134)</sup>.
-3. <a id="step-6-extend-or-leave-item-3"></a>**If you overstay,** the fine is AED 50 a day <sup>[89](#o89)</sup>; check it on GDRFA's fines inquiry service and pay through ICP or GDRFA <sup>[173](#o173)</sup>.
+2. <a id="step-6-extend-or-leave-item-2"></a>**Leave when the visa expires** <sup>[135 (2021)](#o135)</sup>.
+3. <a id="step-6-extend-or-leave-item-3"></a>**If you overstay,** the fine is AED 50 a day <sup>[89](#o89)</sup>; check it on GDRFA's fines inquiry service and pay through ICP or GDRFA <sup>[174](#o174)</sup>.
 
 <a id="5-year-multiple-entry-tourist-visa"></a>
 
@@ -1560,28 +1560,28 @@ Open to Bangladeshis in law, but tourist visas for Bangladeshis have been effect
 > **Need to know**
 > - Has any Bangladeshi-passport holder been granted the 5-year visa since mid-2024?
 
-The terms: self-sponsored, valid 5 years, up to 90 days each visit, extendable by 90 days, no more than 180 days a year <sup>[49](#o49), [174](#o174), [N90](#n90)</sup>. The year counts from the first entry, and unused days don't carry over <sup>[174](#o174)</sup>.
+The terms: self-sponsored, valid 5 years, up to 90 days each visit, extendable by 90 days, no more than 180 days a year <sup>[49](#o49), [175](#o175), [N90](#n90)</sup>. The year counts from the first entry, and unused days don't carry over <sup>[175](#o175)</sup>.
 
 > **Need to know**
-> - The ICP card also says the holder must not exceed 90 days a year <sup>[174](#o174)</sup>: is the yearly limit 90 or 180 days?
+> - The ICP card also says the holder must not exceed 90 days a year <sup>[175](#o175)</sup>: is the yearly limit 90 or 180 days?
 
 You'll need:
 
-- a bank statement showing at least USD 4,000 (about Tk 5 lakh) throughout the 6 months before applying <sup>[174](#o174), [N90](#n90)</sup>;
-- UAE-issued health insurance valid 180 days <sup>[174](#o174)</sup>;
-- a return ticket and proof of where you'll stay <sup>[174](#o174)</sup>;
-- passport valid 6 months and a photo <sup>[174](#o174)</sup>.
+- a bank statement showing at least USD 4,000 (about Tk 5 lakh) throughout the 6 months before applying <sup>[175](#o175), [N90](#n90)</sup>;
+- UAE-issued health insurance valid 180 days <sup>[175](#o175)</sup>;
+- a return ticket and proof of where you'll stay <sup>[175](#o175)</sup>;
+- passport valid 6 months and a photo <sup>[175](#o175)</sup>.
 
-1. <a id="5-year-multiple-entry-tourist-visa-item-1"></a>**Apply yourself** online on ICP's smart services ("Issuance of a Long-Term Multiple-Entry Tourist Visa – 5 Years") or GDRFA's ("Issuing a multi-entry tourist visa (5 years)"), 24 hours a day, or at a GDRFA Customer Happiness Centre or Amer centre (Dubai's licensed government-service centres) <sup>[174](#o174), [175](#o175), [176](#o176)</sup>. Families use ICP's family-group version; the head of family must enter with them <sup>[177](#o177)</sup>.
-2. <a id="5-year-multiple-entry-tourist-visa-item-2"></a>**Pay** AED 100 application, AED 500 issuance, AED 100 smart-service fee and a refundable AED 3,000 guarantee plus AED 20; GDRFA's total is AED 3,713 (about Tk 1.26 lakh) <sup>[174](#o174), [175](#o175)</sup>.
-3. <a id="5-year-multiple-entry-tourist-visa-item-3"></a>**Enter within 60 days** of issue; after that the visa is multiple-entry <sup>[174](#o174)</sup>.
-4. <a id="5-year-multiple-entry-tourist-visa-item-4"></a>**Track your days** by requesting a travel report of entries and exits; an overstay is fined at the departure port and the AED 3,000 guarantee is forfeited <sup>[175](#o175)</sup>.
+1. <a id="5-year-multiple-entry-tourist-visa-item-1"></a>**Apply yourself** online on ICP's smart services ("Issuance of a Long-Term Multiple-Entry Tourist Visa – 5 Years") or GDRFA's ("Issuing a multi-entry tourist visa (5 years)"), 24 hours a day, or at a GDRFA Customer Happiness Centre or Amer centre (Dubai's licensed government-service centres) <sup>[175](#o175), [176](#o176), [177](#o177)</sup>. Families use ICP's family-group version; the head of family must enter with them <sup>[178](#o178)</sup>.
+2. <a id="5-year-multiple-entry-tourist-visa-item-2"></a>**Pay** AED 100 application, AED 500 issuance, AED 100 smart-service fee and a refundable AED 3,000 guarantee plus AED 20; GDRFA's total is AED 3,713 (about Tk 1.26 lakh) <sup>[175](#o175), [176](#o176)</sup>.
+3. <a id="5-year-multiple-entry-tourist-visa-item-3"></a>**Enter within 60 days** of issue; after that the visa is multiple-entry <sup>[175](#o175)</sup>.
+4. <a id="5-year-multiple-entry-tourist-visa-item-4"></a>**Track your days** by requesting a travel report of entries and exits; an overstay is fined at the departure port and the AED 3,000 guarantee is forfeited <sup>[176](#o176)</sup>.
 
 <a id="bangladeshis-living-in-another-gulf-country"></a>
 
 ### 6.8 Bangladeshis living in another Gulf country
 
-A Bangladeshi resident of a GCC (Gulf Cooperation Council) country applies online for an entry permit before travelling <sup>[49](#o49)</sup>. The residence must be valid at least a year from arrival and the profession must be on the UAE's approved list <sup>[49](#o49)</sup>. The permit is valid 30 days from issue, allows 30 days' stay and can be extended once for 30 days <sup>[49](#o49)</sup>. GDRFA charges AED 100 application, AED 100 issuance and AED 52.5 service fee, decided in 48 hours; you upload a photo, passport copy and your residence permit showing your profession <sup>[178](#o178)</sup>.
+A Bangladeshi resident of a GCC (Gulf Cooperation Council) country applies online for an entry permit before travelling <sup>[49](#o49)</sup>. The residence must be valid at least a year from arrival and the profession must be on the UAE's approved list <sup>[49](#o49)</sup>. The permit is valid 30 days from issue, allows 30 days' stay and can be extended once for 30 days <sup>[49](#o49)</sup>. GDRFA charges AED 100 application, AED 100 issuance and AED 52.5 service fee, decided in 48 hours; you upload a photo, passport copy and your residence permit showing your profession <sup>[179](#o179)</sup>.
 
 > **Need to know**
 > - Which professions are on the approved list for the GCC-resident entry permit?
@@ -1608,7 +1608,7 @@ This GCC-resident entry permit is open in law, but whether it has been issued to
 
 **Fake visa websites and false news.** In September 2025 a visa-agency website, uaevisaonline.com, posted that the UAE would ban tourist and work visas for Bangladesh and eight other countries from January 2026; Bangladeshi media repeated it <sup>[N92](#n92)</sup>. The Bangladesh Embassy in Abu Dhabi said the claim was false, that the UAE had made no such announcement, that the site's contacts were in the UK, US and India, that its Dubai head-office address did not exist, and that most of its customers complained of being cheated <sup>[18](#o18)</sup>.
 
-On 19 June 2026 GDRFA Dubai said it had acted against entities selling unauthorised visa and residence services on social media, and told people to use only official channels and to check the source before sharing personal information or paying <sup>[179](#o179)</sup>.
+On 19 June 2026 GDRFA Dubai said it had acted against entities selling unauthorised visa and residence services on social media, and told people to use only official channels and to check the source before sharing personal information or paying <sup>[180](#o180)</sup>.
 
 **Check before you pay or fly.** Tourist entry permits are issued by UAE airlines (Emirates, Etihad, flydubai, Air Arabia), licensed hotels and licensed travel agencies (a Bangladeshi agency must go through one of them) <sup>[6](#o6)</sup>. Check any visa on GDRFA's website if it was issued in Dubai, or on ICP's eChannels platform if it was issued in another emirate (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[6](#o6)</sup>.
 
@@ -1618,13 +1618,13 @@ On 19 June 2026 GDRFA Dubai said it had acted against entities selling unauthori
 
 #### 6.9.2 Tried by travellers
 
-A false statement to get a visa carries up to 6 months' jail and/or a fine of AED 5,000 to 10,000, and possible deportation <sup>[134 (2021)](#o134)</sup>. Forging a visa, or knowingly using a forged one, carries up to 10 years' jail and mandatory deportation <sup>[134 (2021)](#o134)</sup>.
+A false statement to get a visa carries up to 6 months' jail and/or a fine of AED 5,000 to 10,000, and possible deportation <sup>[135 (2021)](#o135)</sup>. Forging a visa, or knowingly using a forged one, carries up to 10 years' jail and mandatory deportation <sup>[135 (2021)](#o135)</sup>.
 
 <a id="dont-work"></a>
 
 ### 6.10 Don't work
 
-A visit or tourist visa gives no right to work; working on one brings fines and deportation <sup>[6](#o6), [134 (2021)](#o134)</sup>. The law forbids any work except as UAE legislation allows <sup>[134 (2021)](#o134)</sup>. Anyone who employs or houses a person in breach of the residence law is fined AED 50,000 per person, up to AED 5 million, and jailed on a repeat; the court orders the worker deported <sup>[134 (2021)](#o134)</sup>. Using or helping to use a visa for a purpose other than the one it was issued for carries jail or a fine of at least AED 10,000 per person, and deportation <sup>[134 (2021)](#o134)</sup>. Under the Labour Law, employing a worker without a work permit costs the employer AED 100,000 to 1,000,000 <sup>[12 (2021)](#o12)</sup>.
+A visit or tourist visa gives no right to work; working on one brings fines and deportation <sup>[6](#o6), [135 (2021)](#o135)</sup>. The law forbids any work except as UAE legislation allows <sup>[135 (2021)](#o135)</sup>. Anyone who employs or houses a person in breach of the residence law is fined AED 50,000 per person, up to AED 5 million, and jailed on a repeat; the court orders the worker deported <sup>[135 (2021)](#o135)</sup>. Using or helping to use a visa for a purpose other than the one it was issued for carries jail or a fine of at least AED 10,000 per person, and deportation <sup>[135 (2021)](#o135)</sup>. Under the Labour Law, employing a worker without a work permit costs the employer AED 100,000 to 1,000,000 <sup>[12 (2021)](#o12)</sup>.
 
 <a id="job-seeker-visit-visa"></a>
 
@@ -1635,12 +1635,12 @@ A visit or tourist visa gives no right to work; working on one brings fines and 
 > **Need to know**
 > - Are ICP and GDRFA issuing job-seeker visas to Bangladeshi passport holders in 2026?
 
-This visa lets a person enter once to look for work without a UAE sponsor, for 60, 90 or 120 days <sup>[180](#o180), [181](#o181)</sup>. It is only for:
+This visa lets a person enter once to look for work without a UAE sponsor, for 60, 90 or 120 days <sup>[181](#o181), [182](#o182)</sup>. It is only for:
 
 - a skilled worker at MOHRE (Ministry of Human Resources and Emiratisation) skill level 1, 2 or 3; or
 - a graduate of one of the world's top 500 universities (Ministry of Education ranking) who graduated within the last 2 years;
 
-and in both cases with at least a bachelor's degree <sup>[180](#o180), [181](#o181), [50 (2022)](#o50)</sup>.
+and in both cases with at least a bachelor's degree <sup>[181](#o181), [182](#o182), [50 (2022)](#o50)</sup>.
 
 > **Need to know**
 > - How does a Bangladeshi abroad get MOHRE's certificate of skill level, which ICP lists as a document?
@@ -1651,33 +1651,33 @@ and in both cases with at least a bachelor's degree <sup>[180](#o180), [181](#o1
 
 You'll need:
 
-- a passport valid 6 months and a colour photo <sup>[180](#o180), [89](#o89)</sup>;
-- the attested bachelor's degree certificate <sup>[180](#o180), [181](#o181)</sup>;
-- MOHRE's certificate confirming your skilled-worker level, or, for a top-500 graduate, the Ministry of Education's certificate of the university's ranking <sup>[181](#o181)</sup>;
+- a passport valid 6 months and a colour photo <sup>[181](#o181), [89](#o89)</sup>;
+- the attested bachelor's degree certificate <sup>[181](#o181), [182](#o182)</sup>;
+- MOHRE's certificate confirming your skilled-worker level, or, for a top-500 graduate, the Ministry of Education's certificate of the university's ranking <sup>[182](#o182)</sup>;
 - UAE-valid health insurance <sup>[89](#o89)</sup>.
 
 <a id="step-2-apply"></a>
 
 ### 7.2 Step 2: Apply
 
-1. <a id="step-2-apply-item-1"></a>**Apply online yourself, with UAE Pass or a GDRFA login;** no UAE sponsor is needed <sup>[180](#o180)</sup>:
+1. <a id="step-2-apply-item-1"></a>**Apply online yourself, with UAE Pass or a GDRFA login;** no UAE sponsor is needed <sup>[181](#o181)</sup>:
 
-   - **ICP:** open [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/login) or the ICP app, log in with UAE Pass (the UAE's digital ID) and choose "Issuance of a Job Exploration Visa" for 60, 90 or 120 days, single entry <sup>[181](#o181), [180](#o180), [89](#o89)</sup>;
-   - **GDRFA (Dubai):** open [smart.gdrfad.gov.ae](https://smart.gdrfad.gov.ae/SmartChannels_Th/Login.aspx?Lang=ar-AE), log in with UAE Pass or a username, search for "Issuing a visit visa to explore job opportunities", fill in the application and upload the papers <sup>[182](#o182), [180](#o180), [176](#o176)</sup>.
+   - **ICP:** open [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/login) or the ICP app, log in with UAE Pass (the UAE's digital ID) and choose "Issuance of a Job Exploration Visa" for 60, 90 or 120 days, single entry <sup>[182](#o182), [181](#o181), [89](#o89)</sup>;
+   - **GDRFA (Dubai):** open [smart.gdrfad.gov.ae](https://smart.gdrfad.gov.ae/SmartChannels_Th/Login.aspx?Lang=ar-AE), log in with UAE Pass or a username, search for "Issuing a visit visa to explore job opportunities", fill in the application and upload the papers <sup>[183](#o183), [181](#o181), [177](#o177)</sup>.
 
    > **Need to know**
    > - Can a Bangladeshi outside the UAE open a UAE Pass or a GDRFA username to apply?
 
-2. <a id="step-2-apply-item-2"></a>**Or in Dubai at a counter:** at a GDRFA Customer Happiness Centre or an Amer centre, take the automated turn ticket, hand the application and papers to the employee and pay <sup>[176](#o176)</sup>.
-3. <a id="step-2-apply-item-3"></a>**Pay:** ICP AED 100 application, AED 100 issuance, AED 100 smart-service fee and a refundable AED 1,000 guarantee <sup>[181](#o181)</sup>; GDRFA AED 200 (60 days), AED 300 (90) or AED 400 (120), plus 5% VAT and the AED 1,000 security <sup>[176](#o176)</sup>.
-4. <a id="step-2-apply-item-4"></a>**Wait about 48 hours** <sup>[176](#o176)</sup>. Enter within 60 days of issue <sup>[181](#o181)</sup>.
+2. <a id="step-2-apply-item-2"></a>**Or in Dubai at a counter:** at a GDRFA Customer Happiness Centre or an Amer centre, take the automated turn ticket, hand the application and papers to the employee and pay <sup>[177](#o177)</sup>.
+3. <a id="step-2-apply-item-3"></a>**Pay:** ICP AED 100 application, AED 100 issuance, AED 100 smart-service fee and a refundable AED 1,000 guarantee <sup>[182](#o182)</sup>; GDRFA AED 200 (60 days), AED 300 (90) or AED 400 (120), plus 5% VAT and the AED 1,000 security <sup>[177](#o177)</sup>.
+4. <a id="step-2-apply-item-4"></a>**Wait about 48 hours** <sup>[177](#o177)</sup>. Enter within 60 days of issue <sup>[182](#o182)</sup>.
 
 <a id="step-3-extend-then-leave"></a>
 
 ### 7.3 Step 3: Extend, then leave
 
-1. <a id="step-3-extend-then-leave-item-1"></a>**Extend if you need to,** up to 180 days in total, through ICP's "Visa Extension" service (see [Tourist visa](#tourist-visa), [Step 6: Extend or leave](#step-6-extend-or-leave)), for AED 100 plus AED 500 <sup>[172](#o172)</sup>.
-2. <a id="step-3-extend-then-leave-item-2"></a>**Leave, then claim the AED 1,000 back.** It is refunded only if the visa is cancelled after you leave and you have no violations <sup>[181](#o181)</sup>. ICP refunds guarantees through its online "Refund of fees for approved applications" service on smartservices.icp.gov.ae <sup>[169](#o169)</sup>.
+1. <a id="step-3-extend-then-leave-item-1"></a>**Extend if you need to,** up to 180 days in total, through ICP's "Visa Extension" service (see [Tourist visa](#tourist-visa), [Step 6: Extend or leave](#step-6-extend-or-leave)), for AED 100 plus AED 500 <sup>[173](#o173)</sup>.
+2. <a id="step-3-extend-then-leave-item-2"></a>**Leave, then claim the AED 1,000 back.** It is refunded only if the visa is cancelled after you leave and you have no violations <sup>[182](#o182)</sup>. ICP refunds guarantees through its online "Refund of fees for approved applications" service on smartservices.icp.gov.ae <sup>[170](#o170)</sup>.
 
    > **Need to know**
    > - Who files the guarantee refund once the visitor has left, and how long does it take?
@@ -1705,13 +1705,13 @@ MOHRE answers recruitment questions on +971 6 802 7666 and ask@mohre.gov.ae <sup
 
 #### 7.4.2 Tried by job-seekers
 
-A fake degree or false statement to qualify is a crime (see [Tourist visa](#tourist-visa), Tried by travellers) <sup>[134 (2021)](#o134)</sup>.
+A fake degree or false statement to qualify is a crime (see [Tourist visa](#tourist-visa), Tried by travellers) <sup>[135 (2021)](#o135)</sup>.
 
 <a id="dont-work-1"></a>
 
 ### 7.5 Don't work
 
-The job-seeker visa is for looking, not working; the penalties in Tourist visa, Don't work apply <sup>[6](#o6), [134 (2021)](#o134), [12 (2021)](#o12)</sup>.
+The job-seeker visa is for looking, not working; the penalties in Tourist visa, Don't work apply <sup>[6](#o6), [135 (2021)](#o135), [12 (2021)](#o12)</sup>.
 
 <a id="family-visit-visa"></a>
 
@@ -1722,13 +1722,13 @@ The job-seeker visa is for looking, not working; the penalties in Tourist visa, 
 > **Need to know**
 > - Are UAE residents (including Golden Visa holders) able to get visit visas for Bangladeshi parents, spouses or children in 2026?
 
-A UAE resident can sponsor a relative's or friend's visit for 30, 60 or 90 days, single or multiple entry <sup>[89](#o89), [N94](#n94), [182](#o182)</sup>. The sponsor must earn at least <sup>[89](#o89), [183](#o183)</sup>:
+A UAE resident can sponsor a relative's or friend's visit for 30, 60 or 90 days, single or multiple entry <sup>[89](#o89), [N94](#n94), [183](#o183)</sup>. The sponsor must earn at least <sup>[89](#o89), [184](#o184)</sup>:
 
 - AED 4,000 a month for a first-degree relative: father, mother, spouse, son, daughter;
 - AED 8,000 for a second- or third-degree relative: sibling, grandparent, grandchild, uncle, aunt, cousin;
 - AED 15,000 for a friend <sup>[89](#o89)</sup>.
 
-In humanitarian cases ICP's Director General of Identity and Foreigners Affairs can waive the income or kinship rule <sup>[183](#o183)</sup>.
+In humanitarian cases ICP's Director General of Identity and Foreigners Affairs can waive the income or kinship rule <sup>[184](#o184)</sup>.
 
 <a id="step-1-the-visitor-sends-papers-to-the-sponsor"></a>
 
@@ -1744,17 +1744,17 @@ You'll need:
 
 ### 8.2 Step 2: The sponsor applies in the UAE
 
-You'll need (the sponsor): a valid UAE residence visa and Emirates ID, an active sponsor file, and proof of income (salary certificate from a government or free-zone employer, employment contract for a private company, or partnership contract), plus proof of accommodation <sup>[N94](#n94), [89](#o89), [182](#o182)</sup>.
+You'll need (the sponsor): a valid UAE residence visa and Emirates ID, an active sponsor file, and proof of income (salary certificate from a government or free-zone employer, employment contract for a private company, or partnership contract), plus proof of accommodation <sup>[N94](#n94), [89](#o89), [183](#o183)</sup>.
 
 1. <a id="step-2-the-sponsor-applies-in-the-uae-item-1"></a>**Apply** through one of these:
 
    - **Abu Dhabi and the northern emirates (ICP):** open [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/login) or the ICP Smart App, log in with UAE Pass, choose "Issuance of a Visa" and the category "Visitor – For visiting relatives, friends", fill in the form and upload the papers <sup>[89](#o89)</sup>.
-   - **Dubai (GDRFA), online:** open [smart.gdrfad.gov.ae](https://smart.gdrfad.gov.ae/SmartChannels_Th/Login.aspx?Lang=ar-AE) or the GDRFA app, log in with UAE Pass or a username, search for the relative or friend visit visa, fill in the application and pay <sup>[182](#o182), [N94](#n94)</sup>.
-   - **Dubai, at a counter:** at an Amer centre or a Customer Happiness Centre, take the automatic queue ticket, hand the application and papers to the employee and pay <sup>[182](#o182), [N94](#n94)</sup>.
+   - **Dubai (GDRFA), online:** open [smart.gdrfad.gov.ae](https://smart.gdrfad.gov.ae/SmartChannels_Th/Login.aspx?Lang=ar-AE) or the GDRFA app, log in with UAE Pass or a username, search for the relative or friend visit visa, fill in the application and pay <sup>[183](#o183), [N94](#n94)</sup>.
+   - **Dubai, at a counter:** at an Amer centre or a Customer Happiness Centre, take the automatic queue ticket, hand the application and papers to the employee and pay <sup>[183](#o183), [N94](#n94)</sup>.
    - **Emirates passengers:** at any Emirates ticketing office in the UAE <sup>[8](#o8)</sup>.
 2. <a id="step-2-the-sponsor-applies-in-the-uae-item-2"></a>**Pay:**
    - ICP: AED 100 application, AED 100 per month (single entry) or AED 200 per month (multiple entry), AED 100 smart-service fee, and a refundable guarantee of AED 1,000 (single) or AED 2,000 (multiple) plus AED 20 <sup>[89](#o89)</sup>;
-   - GDRFA: AED 200 (30 days), AED 300 (60) or AED 400 (90) single entry, or AED 300, 500 or 700 multiple entry, plus 5% VAT, insurance AED 40 to 90, and a refundable AED 1,000 (single) or AED 2,000 (multiple) deposit <sup>[182](#o182), [N94](#n94)</sup>.
+   - GDRFA: AED 200 (30 days), AED 300 (60) or AED 400 (90) single entry, or AED 300, 500 or 700 multiple entry, plus 5% VAT, insurance AED 40 to 90, and a refundable AED 1,000 (single) or AED 2,000 (multiple) deposit <sup>[183](#o183), [N94](#n94)</sup>.
 3. <a id="step-2-the-sponsor-applies-in-the-uae-item-3"></a>**Wait about 48 hours**; the visa is emailed <sup>[92](#o92)</sup>. Track an ICP application at smartservices.icp.gov.ae under application tracking, with the application number starting 010 <sup>[92](#o92)</sup>.
 4. <a id="step-2-the-sponsor-applies-in-the-uae-item-4"></a>**Send the visa to the visitor,** who must enter within 60 days <sup>[89](#o89)</sup>.
 
@@ -1762,13 +1762,13 @@ You'll need (the sponsor): a valid UAE residence visa and Emirates ID, an active
 
 ### 8.3 Step 3: Stay, extend, leave
 
-1. <a id="step-3-stay-extend-leave-item-1"></a>**Extend before the visa runs out, if needed,** through ICP's "Visa Extension" service (see [Tourist visa](#tourist-visa), [Step 6: Extend or leave](#step-6-extend-or-leave)), on the same documents, for AED 100 plus AED 500 <sup>[172](#o172)</sup>. ICP's two service cards give a different maximum total stay for a relative's visit: 120 days <sup>[89](#o89)</sup> and 180 days <sup>[172](#o172)</sup>.
+1. <a id="step-3-stay-extend-leave-item-1"></a>**Extend before the visa runs out, if needed,** through ICP's "Visa Extension" service (see [Tourist visa](#tourist-visa), [Step 6: Extend or leave](#step-6-extend-or-leave)), on the same documents, for AED 100 plus AED 500 <sup>[173](#o173)</sup>. ICP's two service cards give a different maximum total stay for a relative's visit: 120 days <sup>[89](#o89)</sup> and 180 days <sup>[173](#o173)</sup>.
 
    > **Need to know**
    > - Which maximum total stay applies, 120 or 180 days?
 
-2. <a id="step-3-stay-extend-leave-item-2"></a>**The visitor leaves** when the visa expires <sup>[134 (2021)](#o134)</sup>.
-3. <a id="step-3-stay-extend-leave-item-3"></a>**The sponsor claims the guarantee back** with a refund request after the visa is cancelled or the visitor exits, if there was no violation <sup>[89](#o89)</sup>; ICP's online service is "Refund of fees for approved applications" <sup>[169](#o169)</sup>.
+2. <a id="step-3-stay-extend-leave-item-2"></a>**The visitor leaves** when the visa expires <sup>[135 (2021)](#o135)</sup>.
+3. <a id="step-3-stay-extend-leave-item-3"></a>**The sponsor claims the guarantee back** with a refund request after the visa is cancelled or the visitor exits, if there was no violation <sup>[89](#o89)</sup>; ICP's online service is "Refund of fees for approved applications" <sup>[170](#o170)</sup>.
 
 <a id="scams-4"></a>
 
@@ -1778,9 +1778,9 @@ You'll need (the sponsor): a valid UAE residence visa and Emirates ID, an active
 
 #### 8.4.1 Done to families
 
-**"Family visit visas" sold by agents or online sellers.** Entities online offer visa and residence services they are not authorised to give; GDRFA warned in June 2026 that these could expose people to exploitation <sup>[179](#o179)</sup>. A seller who is not your relative or friend in the UAE cannot get you a genuine family visit visa: only the UAE-resident sponsor can apply, and the sponsor must have an active sponsor file, a valid residence visa and Emirates ID, and proof of income <sup>[89](#o89), [N94](#n94)</sup>.
+**"Family visit visas" sold by agents or online sellers.** Entities online offer visa and residence services they are not authorised to give; GDRFA warned in June 2026 that these could expose people to exploitation <sup>[180](#o180)</sup>. A seller who is not your relative or friend in the UAE cannot get you a genuine family visit visa: only the UAE-resident sponsor can apply, and the sponsor must have an active sponsor file, a valid residence visa and Emirates ID, and proof of income <sup>[89](#o89), [N94](#n94)</sup>.
 
-**Check before you pay or fly.** Check any family visit visa you are sold on ICP's File Validity page or GDRFA's Status Inquiry page (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[103](#o103)</sup>.
+**Check before you pay or fly.** Check any family visit visa you are sold on ICP's File Validity page or GDRFA's Status Inquiry page (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[104](#o104)</sup>.
 
 > **Need to know**
 > - What do sellers in Bangladesh charge for a fake or third-party "family visit visa" to the UAE, and how is the scam usually done?
@@ -1789,7 +1789,7 @@ You'll need (the sponsor): a valid UAE residence visa and Emirates ID, an active
 
 #### 8.4.2 Tried by families
 
-A false relationship certificate or salary paper is a false statement or forgery (see [Tourist visa](#tourist-visa), Tried by travellers) <sup>[134 (2021)](#o134)</sup>; the sponsor faces AED 50,000 per person for harbouring someone who breaks the residence law <sup>[134 (2021)](#o134)</sup>.
+A false relationship certificate or salary paper is a false statement or forgery (see [Tourist visa](#tourist-visa), Tried by travellers) <sup>[135 (2021)](#o135)</sup>; the sponsor faces AED 50,000 per person for harbouring someone who breaks the residence law <sup>[135 (2021)](#o135)</sup>.
 
 <a id="dont-work-2"></a>
 
@@ -1815,19 +1815,19 @@ The rules in this section are the law, but new family visas for Bangladeshis hav
 
 ### 9.2 Who can sponsor
 
-A resident worker (man or woman) who meets all of these can sponsor family <sup>[133](#o133), [91 (2024)](#o91), [50 (2022)](#o50)</sup>:
+A resident worker (man or woman) who meets all of these can sponsor family <sup>[134](#o134), [91 (2024)](#o91), [50 (2022)](#o50)</sup>:
 
 - a valid UAE residence permit;
 - salary of at least AED 4,000 a month, or AED 3,000 plus housing given by the employer;
 - housing big enough for the family, owned or rented;
 - proof of the relationship.
 
-**Exceptions in Dubai.** Two more people can sponsor under GDRFA's humanitarian-case residence, where a committee decides each case <sup>[184](#o184)</sup>:
+**Exceptions in Dubai.** Two more people can sponsor under GDRFA's humanitarian-case residence, where a committee decides each case <sup>[185](#o185)</sup>:
 
-- a worker earning under AED 4,000 whose family's residence expired or was cancelled inside the UAE; it needs the attested marriage and birth certificates, 3 months' bank statements and an attested tenancy contract <sup>[184](#o184)</sup>;
-- a resident's widow or divorcee inside the UAE whose husband was her sponsor: she can sponsor herself within 6 months of the death or divorce, and her children if she has legal custody <sup>[184](#o184)</sup>.
+- a worker earning under AED 4,000 whose family's residence expired or was cancelled inside the UAE; it needs the attested marriage and birth certificates, 3 months' bank statements and an attested tenancy contract <sup>[185](#o185)</sup>;
+- a resident's widow or divorcee inside the UAE whose husband was her sponsor: she can sponsor herself within 6 months of the death or divorce, and her children if she has legal custody <sup>[185](#o185)</sup>.
 
-**Who can be sponsored:** a spouse, unmarried daughters of any age, sons under 25 and children with special needs <sup>[133](#o133)</sup>. In Dubai, under the same humanitarian-case residence, a child aged 25 or over can also be sponsored with certified proof of continuing studies or a certified university graduation certificate (attested by the UAE Embassy and the Ministry of Foreign Affairs in Dubai if issued abroad) <sup>[184](#o184)</sup>. Parents come under a separate rule (see [Parents](#parents)).
+**Who can be sponsored:** a spouse, unmarried daughters of any age, sons under 25 and children with special needs <sup>[134](#o134)</sup>. In Dubai, under the same humanitarian-case residence, a child aged 25 or over can also be sponsored with certified proof of continuing studies or a certified university graduation certificate (attested by the UAE Embassy and the Ministry of Foreign Affairs in Dubai if issued abroad) <sup>[185](#o185)</sup>. Parents come under a separate rule (see [Parents](#parents)).
 
 How long the family's visa lasts and what happens if the sponsor's is cancelled: see [Step 3: Apply for the entry permit, then the residence](#step-3-apply-for-the-entry-permit-then-the-residence).
 
@@ -1837,12 +1837,12 @@ How long the family's visa lasts and what happens if the sponsor's is cancelled:
 
 The UAE accepts a Bangladeshi certificate only after three attestations: Bangladesh's Ministry of Foreign Affairs (MoFA), then the UAE Embassy in Bangladesh, then the UAE Ministry of Foreign Affairs (UAE MOFA) <sup>[N95](#n95)</sup>.
 
-1. <a id="step-1-get-the-marriage-and-birth-certificates-attested-item-1"></a>**Notarise the certificates.** MoFA works from a notarised scan of the nikahnama or marriage documents issued by the nikah registrar, and of the birth certificate issued by the city corporation, municipality or union parishad <sup>[100](#o100)</sup>. A hospital birth certificate must first be attested by the Civil Surgeon or the Health Ministry <sup>[100](#o100)</sup>.
-2. <a id="step-1-get-the-marriage-and-birth-certificates-attested-item-2"></a>**Apply to MoFA on mygov.bd.** Register, choose the option for the document type (marriage certificate or birth certificate), fill in the form and upload the scan as JPEG, JPG or PNG <sup>[100](#o100)</sup>. It is free and takes 5 working days; an SMS tells you when the attested copy is ready to download from your mygov account <sup>[100](#o100)</sup>. Questions: MoFA consular section, 024152830, asconsular2@mofa.gov.bd <sup>[100](#o100)</sup>.
+1. <a id="step-1-get-the-marriage-and-birth-certificates-attested-item-1"></a>**Notarise the certificates.** MoFA works from a notarised scan of the nikahnama or marriage documents issued by the nikah registrar, and of the birth certificate issued by the city corporation, municipality or union parishad <sup>[101](#o101)</sup>. A hospital birth certificate must first be attested by the Civil Surgeon or the Health Ministry <sup>[101](#o101)</sup>.
+2. <a id="step-1-get-the-marriage-and-birth-certificates-attested-item-2"></a>**Apply to MoFA on mygov.bd.** Register, choose the option for the document type (marriage certificate or birth certificate), fill in the form and upload the scan as JPEG, JPG or PNG <sup>[101](#o101)</sup>. It is free and takes 5 working days; an SMS tells you when the attested copy is ready to download from your mygov account <sup>[101](#o101)</sup>. Questions: MoFA consular section, 024152830, asconsular2@mofa.gov.bd <sup>[101](#o101)</sup>.
 3. <a id="step-1-get-the-marriage-and-birth-certificates-attested-item-3"></a>**Apply for the UAE attestations online.** Make a UAE Pass account, log in at mofa.gov.ae and choose Services > Services for Individuals > Document Attestation > UAE Embassy and Consulate abroad > Bangladesh > mission "VFS delivery service" > "Issued from Outside UAE" <sup>[N95](#n95)</sup>. Pay AED 300 per personal document on the portal (AED 150 Embassy + AED 150 UAE MOFA) plus the service fee of VFS Global, the private company that collects and returns documents for the UAE Embassy in Bangladesh <sup>[N95](#n95)</sup>. If the application is rejected only the Embassy fee comes back <sup>[N95](#n95)</sup>.
 4. <a id="step-1-get-the-marriage-and-birth-certificates-attested-item-4"></a>**Hand over the originals.** A VFS courier collects them within 48-72 hours, or you drop them at the VFS UAE Attestation Centre; the Embassy and UAE MOFA attest digitally in 2-3 working days and nothing more is needed inside the UAE <sup>[N95](#n95)</sup>. VFS call centre: +8809606 777 919 <sup>[N95](#n95)</sup>.
 
-**Check it is real:** the original is not stamped; download the attested document at verify.mofa.gov.ae with the reference number and issue date <sup>[N95](#n95), [185](#o185)</sup>.
+**Check it is real:** the original is not stamped; download the attested document at verify.mofa.gov.ae with the reference number and issue date <sup>[N95](#n95), [186](#o186)</sup>.
 
 > **Need to know**
 > - What is VFS Global's service fee in Taka for one UAE attestation in Dhaka?
@@ -1853,7 +1853,7 @@ The UAE accepts a Bangladeshi certificate only after three attestations: Banglad
 
 ### 9.4 Step 2: Prepare the sponsor's papers and housing
 
-You'll need <sup>[91 (2024)](#o91), [186](#o186), [50 (2022)](#o50)</sup>:
+You'll need <sup>[91 (2024)](#o91), [187](#o187), [50 (2022)](#o50)</sup>:
 
 - a passport copy (valid 6 months) and photo for each family member, and the sponsor's valid residence permit and Emirates ID (the national identity card for residents);
 - the employment contract, or a salary certificate if the employer is government, semi-government or free zone;
@@ -1864,11 +1864,11 @@ You'll need <sup>[91 (2024)](#o91), [186](#o186), [50 (2022)](#o50)</sup>:
 
 **Health insurance.** In Dubai the sponsor must buy health insurance for resident dependants; in Abu Dhabi the employer or sponsor covers one spouse and 3 children under 18 <sup>[39](#o39)</sup>.
 
-**If the sponsor runs a business instead of having an employer (Dubai).** A sponsor who is a partner in a business gives GDRFA the partnership contract, and that contract must show the sponsor's share as at least AED 48,000 <sup>[186](#o186)</sup>.
+**If the sponsor runs a business instead of having an employer (Dubai).** A sponsor who is a partner in a business gives GDRFA the partnership contract, and that contract must show the sponsor's share as at least AED 48,000 <sup>[187](#o187)</sup>.
 
-**If the sponsor is the wife (Dubai).** GDRFA's document list adds "no objection from the father" when the wife is the sponsor, without saying whose father or what form the letter takes <sup>[186](#o186)</sup>.
+**If the sponsor is the wife (Dubai).** GDRFA's document list adds "no objection from the father" when the wife is the sponsor, without saying whose father or what form the letter takes <sup>[187](#o187)</sup>.
 
-**Housing.** The home must be big enough for the number of family members; it can be owned or rented <sup>[91 (2024)](#o91)</sup>. The papers that cover housing are the employment certificate showing what housing the employer gives, and a water or electricity bill <sup>[91 (2024)](#o91)</sup>. In Dubai, a rental is registered in Ejari (Dubai Land Department's tenancy register) with the unified tenancy contract and the tenant's Emirates ID, for AED 177.75 to AED 220 in total <sup>[187](#o187)</sup>.
+**Housing.** The home must be big enough for the number of family members; it can be owned or rented <sup>[91 (2024)](#o91)</sup>. The papers that cover housing are the employment certificate showing what housing the employer gives, and a water or electricity bill <sup>[91 (2024)](#o91)</sup>. In Dubai, a rental is registered in Ejari (Dubai Land Department's tenancy register) with the unified tenancy contract and the tenant's Emirates ID, for AED 177.75 to AED 220 in total <sup>[188](#o188)</sup>.
 
 > **Need to know**
 > - For a wife sponsoring in Dubai, whose no-objection does GDRFA want (her husband's, the children's father's or her own father's), and in what form (letter, attested, in Arabic)?
@@ -1879,17 +1879,17 @@ You'll need <sup>[91 (2024)](#o91), [186](#o186), [50 (2022)](#o50)</sup>:
 
 ### 9.5 Step 3: Apply for the entry permit, then the residence
 
-1. <a id="step-3-apply-for-the-entry-permit-then-the-residence-item-1"></a>**Apply for the family entry permit** in the sponsor's emirate: Dubai residents with GDRFA (General Directorate of Identity and Foreigners Affairs, Dubai) online with UAE Pass, at a GDRFA Customer Happiness Centre or at an Amer centre (Dubai's licensed typing centres); other emirates with ICP (Federal Authority for Identity, Citizenship, Customs and Port Security) on smartservices.icp.gov.ae or the ICP app, which needs UAE Pass <sup>[186](#o186), [91 (2024)](#o91)</sup>.
-2. <a id="step-3-apply-for-the-entry-permit-then-the-residence-item-2"></a>**Pay for the entry permit.** Dubai (GDRFA): AED 200 plus 5% VAT; if the family member is already in the UAE, add AED 10 knowledge fee, AED 10 innovation fee and AED 500 <sup>[186](#o186)</sup>. GDRFA quotes 48 hours for the entry permit <sup>[186](#o186)</sup>.
-3. <a id="step-3-apply-for-the-entry-permit-then-the-residence-item-3"></a>**Enter within the permit's validity and finish within 60 days.** The permit allows 60 days from entry to complete the residence; after that overstay costs AED 50 a day <sup>[186](#o186), [91 (2024)](#o91)</sup>.
-4. <a id="step-3-apply-for-the-entry-permit-then-the-residence-item-4"></a>**Medical, then the residence permit and Emirates ID.** Family members aged 18 or over must pass the medical fitness test at an approved centre in the UAE <sup>[133](#o133), [188](#o188)</sup>. Then apply for the residence permit and Emirates ID and pay:
+1. <a id="step-3-apply-for-the-entry-permit-then-the-residence-item-1"></a>**Apply for the family entry permit** in the sponsor's emirate: Dubai residents with GDRFA (General Directorate of Identity and Foreigners Affairs, Dubai) online with UAE Pass, at a GDRFA Customer Happiness Centre or at an Amer centre (Dubai's licensed typing centres); other emirates with ICP (Federal Authority for Identity, Citizenship, Customs and Port Security) on smartservices.icp.gov.ae or the ICP app, which needs UAE Pass <sup>[187](#o187), [91 (2024)](#o91)</sup>.
+2. <a id="step-3-apply-for-the-entry-permit-then-the-residence-item-2"></a>**Pay for the entry permit.** Dubai (GDRFA): AED 200 plus 5% VAT; if the family member is already in the UAE, add AED 10 knowledge fee, AED 10 innovation fee and AED 500 <sup>[187](#o187)</sup>. GDRFA quotes 48 hours for the entry permit <sup>[187](#o187)</sup>.
+3. <a id="step-3-apply-for-the-entry-permit-then-the-residence-item-3"></a>**Enter within the permit's validity and finish within 60 days.** The permit allows 60 days from entry to complete the residence; after that overstay costs AED 50 a day <sup>[187](#o187), [91 (2024)](#o91)</sup>.
+4. <a id="step-3-apply-for-the-entry-permit-then-the-residence-item-4"></a>**Medical, then the residence permit and Emirates ID.** Family members aged 18 or over must pass the medical fitness test at an approved centre in the UAE <sup>[134](#o134), [189](#o189)</sup>. Then apply for the residence permit and Emirates ID and pay:
 
-   - **Dubai (GDRFA):** AED 200 plus AED 10, AED 10, AED 500 if inside the UAE, and AED 20 delivery, rising by AED 100 a year for residence over two years <sup>[188](#o188)</sup>. If nothing is missing GDRFA emails the approval <sup>[188](#o188)</sup>.
+   - **Dubai (GDRFA):** AED 200 plus AED 10, AED 10, AED 500 if inside the UAE, and AED 20 delivery, rising by AED 100 a year for residence over two years <sup>[189](#o189)</sup>. If nothing is missing GDRFA emails the approval <sup>[189](#o189)</sup>.
    - **ICP (other emirates):** AED 100 application, AED 100 per year of residence, AED 100 smart service fee, AED 20 deposit fee, and AED 500 for a change of status inside the UAE <sup>[91 (2024)](#o91)</sup>. ICP quotes 2 days for the residence permit <sup>[91 (2024)](#o91)</sup>.
 
-**Check it is real:** check an Abu Dhabi or Northern Emirates visa on ICP's File Validity page and a Dubai visa on GDRFA's Status Inquiry page <sup>[103](#o103)</sup>. ICP call centre: 600522222 <sup>[91 (2024)](#o91)</sup>.
+**Check it is real:** check an Abu Dhabi or Northern Emirates visa on ICP's File Validity page and a Dubai visa on GDRFA's Status Inquiry page <sup>[104](#o104)</sup>. ICP call centre: 600522222 <sup>[91 (2024)](#o91)</sup>.
 
-**The family's visa depends on yours.** The family visa runs for the same period as the sponsor's and can never be longer <sup>[91 (2024)](#o91)</sup>. If the sponsor's visa is cancelled, the family's visas must be cancelled too; the family then has 6 months to get a new residence permit, and a sponsor who neither renews nor cancels can be fined <sup>[133](#o133)</sup>. A residence permit becomes void after more than 180 consecutive days outside the UAE <sup>[50 (2022)](#o50)</sup>.
+**The family's visa depends on yours.** The family visa runs for the same period as the sponsor's and can never be longer <sup>[91 (2024)](#o91)</sup>. If the sponsor's visa is cancelled, the family's visas must be cancelled too; the family then has 6 months to get a new residence permit, and a sponsor who neither renews nor cancels can be fined <sup>[134](#o134)</sup>. A residence permit becomes void after more than 180 consecutive days outside the UAE <sup>[50 (2022)](#o50)</sup>.
 
 > **Need to know**
 > - Is there a separate refundable deposit for a spouse or child's residence in any emirate in 2026?
@@ -1901,11 +1901,11 @@ You'll need <sup>[91 (2024)](#o91), [186](#o186), [50 (2022)](#o50)</sup>:
 
 Three routes, depending on where you live and which residence you hold:
 
-- **Dubai, ordinary worker:** parents (and minor brothers and sisters who depend on the worker, or the spouse's parents and minor children) come under GDRFA's humanitarian-case residence: one year, renewable, decided case by case by a committee <sup>[184](#o184)</sup>.
-- **Green visa holder:** may sponsor first-degree relatives, including parents <sup>[133](#o133), [50 (2022)](#o50)</sup>.
+- **Dubai, ordinary worker:** parents (and minor brothers and sisters who depend on the worker, or the spouse's parents and minor children) come under GDRFA's humanitarian-case residence: one year, renewable, decided case by case by a committee <sup>[185](#o185)</sup>.
+- **Green visa holder:** may sponsor first-degree relatives, including parents <sup>[134](#o134), [50 (2022)](#o50)</sup>.
 - **Golden visa holder:** may sponsor parents for a renewable 10 years <sup>[50 (2022)](#o50)</sup>.
 
-**Dubai humanitarian-case residence.** You'll need the parent's passport copy, a salary certificate or contract showing at least AED 10,000 a month (or partnership papers), an attested tenancy contract big enough for the family, and 3 months' bank statements <sup>[184](#o184)</sup>. On approval GDRFA takes a guarantee of AED 5,000 per request, up to AED 15,000 in total <sup>[184](#o184)</sup>. Fees are AED 200 plus the same extras as for a spouse or child (see [Step 3, item 2: Pay for the entry permit](#step-3-apply-for-the-entry-permit-then-the-residence-item-2)); it takes about 14 days, through the GDRFA app or website, Amer centres or the Humanitarian Cases Section at Festival Centre <sup>[184](#o184)</sup>. The grace period after it ends is 60 days <sup>[184](#o184)</sup>.
+**Dubai humanitarian-case residence.** You'll need the parent's passport copy, a salary certificate or contract showing at least AED 10,000 a month (or partnership papers), an attested tenancy contract big enough for the family, and 3 months' bank statements <sup>[185](#o185)</sup>. On approval GDRFA takes a guarantee of AED 5,000 per request, up to AED 15,000 in total <sup>[185](#o185)</sup>. Fees are AED 200 plus the same extras as for a spouse or child (see [Step 3, item 2: Pay for the entry permit](#step-3-apply-for-the-entry-permit-then-the-residence-item-2)); it takes about 14 days, through the GDRFA app or website, Amer centres or the Humanitarian Cases Section at Festival Centre <sup>[185](#o185)</sup>. The grace period after it ends is 60 days <sup>[185](#o185)</sup>.
 
 > **Need to know**
 > - What do ICP (Abu Dhabi and Northern Emirates) require to sponsor a resident's parents: salary threshold and deposit?
@@ -1914,7 +1914,7 @@ Three routes, depending on where you live and which residence you hold:
 
 ### 9.7 Can a family member work?
 
-A family member can work, but only with a work permit. A foreigner may not work, paid or unpaid, without one <sup>[50 (2022)](#o50)</sup>. The employer applies to MOHRE (Ministry of Human Resources and Emiratisation) for a "Dependents Sponsored by Family Members" work permit; the family member keeps the family visa <sup>[189](#o189)</sup>. Conditions: aged 18 or over, no other active permit, valid residence under the relative; all skill levels; no quota needed; valid 2 years; full-time, part-time, temporary, flexible, remote or job-sharing contracts <sup>[189](#o189)</sup>. Fees are AED 50 to apply and AED 250 to issue, free online apart from these, with typing-centre commission capped at AED 72; MOHRE takes 2 working days <sup>[189](#o189)</sup>. In the DMCC (Dubai Multi Commodities Centre) free zone the employer instead applies for a one-year identity card, counted in its visa quota <sup>[190](#o190)</sup>.
+A family member can work, but only with a work permit. A foreigner may not work, paid or unpaid, without one <sup>[50 (2022)](#o50)</sup>. The employer applies to MOHRE (Ministry of Human Resources and Emiratisation) for a "Dependents Sponsored by Family Members" work permit; the family member keeps the family visa <sup>[190](#o190)</sup>. Conditions: aged 18 or over, no other active permit, valid residence under the relative; all skill levels; no quota needed; valid 2 years; full-time, part-time, temporary, flexible, remote or job-sharing contracts <sup>[190](#o190)</sup>. Fees are AED 50 to apply and AED 250 to issue, free online apart from these, with typing-centre commission capped at AED 72; MOHRE takes 2 working days <sup>[190](#o190)</sup>. In the DMCC (Dubai Multi Commodities Centre) free zone the employer instead applies for a one-year identity card, counted in its visa quota <sup>[191](#o191)</sup>.
 
 <a id="business-visit"></a>
 
@@ -1926,28 +1926,28 @@ A family member can work, but only with a work permit. A foreigner may not work,
 
 ### 10.1 Explore business or investment
 
-A single-entry visa for 60, 90 or 120 days, with no UAE sponsor, for people who are financially solvent, talented or highly qualified and work in the intended business at home <sup>[191](#o191)</sup>. Since September 2025 the applicant must show financial capability for the activity, run it through a company abroad, or practise the profession <sup>[183](#o183)</sup>.
+A single-entry visa for 60, 90 or 120 days, with no UAE sponsor, for people who are financially solvent, talented or highly qualified and work in the intended business at home <sup>[192](#o192)</sup>. Since September 2025 the applicant must show financial capability for the activity, run it through a company abroad, or practise the profession <sup>[184](#o184)</sup>.
 
 You'll need:
 
-- a passport valid 6 months and a photo <sup>[192](#o192), [89](#o89)</sup>;
-- initial approval from the UAE authority for the planned business <sup>[192](#o192)</sup>;
-- a stamped bank statement for at least 6 months <sup>[192](#o192)</sup>;
-- a bachelor's degree certificate (ICP) or proof of investment (GDRFA) <sup>[192](#o192), [193](#o193)</sup>.
+- a passport valid 6 months and a photo <sup>[193](#o193), [89](#o89)</sup>;
+- initial approval from the UAE authority for the planned business <sup>[193](#o193)</sup>;
+- a stamped bank statement for at least 6 months <sup>[193](#o193)</sup>;
+- a bachelor's degree certificate (ICP) or proof of investment (GDRFA) <sup>[193](#o193), [194](#o194)</sup>.
 
 1. <a id="explore-business-or-investment-item-1"></a>**Apply** online, yourself:
 
-   - **ICP:** open [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/login), log in with UAE Pass and choose "Issuance of a Visa to Explore Business Establishment Opportunities" <sup>[192](#o192)</sup>;
-   - **GDRFA (Dubai):** open [smart.gdrfad.gov.ae](https://smart.gdrfad.gov.ae/SmartChannels_Th/Login.aspx?Lang=ar-AE), log in with UAE Pass or a username, search for "Issuing a visit visa for the purpose of exploring business opportunities" and fill in the application <sup>[182](#o182), [193](#o193)</sup>.
+   - **ICP:** open [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/login), log in with UAE Pass and choose "Issuance of a Visa to Explore Business Establishment Opportunities" <sup>[193](#o193)</sup>;
+   - **GDRFA (Dubai):** open [smart.gdrfad.gov.ae](https://smart.gdrfad.gov.ae/SmartChannels_Th/Login.aspx?Lang=ar-AE), log in with UAE Pass or a username, search for "Issuing a visit visa for the purpose of exploring business opportunities" and fill in the application <sup>[183](#o183), [194](#o194)</sup>.
 
-2. <a id="explore-business-or-investment-item-2"></a>**Pay** ICP AED 300 in fees plus a refundable AED 1,000 guarantee, or GDRFA AED 200 to 400 plus VAT and AED 1,000 <sup>[192](#o192), [193](#o193)</sup>.
-3. <a id="explore-business-or-investment-item-3"></a>**Extend** if needed, up to 180 days in total, through ICP's "Visa Extension" service (see [Tourist visa](#tourist-visa), [Step 6: Extend or leave](#step-6-extend-or-leave)), for AED 100 plus AED 500 <sup>[172](#o172)</sup>.
+2. <a id="explore-business-or-investment-item-2"></a>**Pay** ICP AED 300 in fees plus a refundable AED 1,000 guarantee, or GDRFA AED 200 to 400 plus VAT and AED 1,000 <sup>[193](#o193), [194](#o194)</sup>.
+3. <a id="explore-business-or-investment-item-3"></a>**Extend** if needed, up to 180 days in total, through ICP's "Visa Extension" service (see [Tourist visa](#tourist-visa), [Step 6: Extend or leave](#step-6-extend-or-leave)), for AED 100 plus AED 500 <sup>[173](#o173)</sup>.
 
 <a id="events-conferences-and-training"></a>
 
 ### 10.2 Events, conferences and training
 
-Since September 2025 there is an Events Visit Visa for exhibitions, conferences, seminars, festivals and similar; a UAE public or private host applies, with a letter giving the event and its dates <sup>[183](#o183)</sup>. For study or training, a licensed UAE university, institute, research body or a government or private trainer applies with a letter stating the programme and its length; GDRFA grants 30, 60 or 180 days for AED 200 to 400 plus VAT and an AED 1,000 deposit <sup>[89](#o89), [194](#o194)</sup>. The same September 2025 decision added visit visas for AI specialists, entertainment visits and cruise or leisure-boat tourism <sup>[183](#o183)</sup>.
+Since September 2025 there is an Events Visit Visa for exhibitions, conferences, seminars, festivals and similar; a UAE public or private host applies, with a letter giving the event and its dates <sup>[184](#o184)</sup>. For study or training, a licensed UAE university, institute, research body or a government or private trainer applies with a letter stating the programme and its length; GDRFA grants 30, 60 or 180 days for AED 200 to 400 plus VAT and an AED 1,000 deposit <sup>[89](#o89), [195](#o195)</sup>. The same September 2025 decision added visit visas for AI specialists, entertainment visits and cruise or leisure-boat tourism <sup>[184](#o184)</sup>.
 
 > **Need to know**
 > - Do UAE exhibitions (for example Gulfood) currently get Events Visit Visas approved for Bangladeshi participants?
@@ -1961,7 +1961,7 @@ Since September 2025 there is an Events Visit Visa for exhibitions, conferences,
 
 #### 10.3.1 Done to business travellers
 
-For fake visa websites and unauthorised visa sellers on social media, see [Tourist visa](#tourist-visa), Done to travellers. Check any business or exhibition visa before paying or travelling: ICP's File Validity page for Abu Dhabi and the Northern Emirates, GDRFA's Status Inquiry page for Dubai (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[103](#o103)</sup>.
+For fake visa websites and unauthorised visa sellers on social media, see [Tourist visa](#tourist-visa), Done to travellers. Check any business or exhibition visa before paying or travelling: ICP's File Validity page for Abu Dhabi and the Northern Emirates, GDRFA's Status Inquiry page for Dubai (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[104](#o104)</sup>.
 
 > **Need to know**
 > - What fake "business" or "exhibition" visa schemes target Bangladeshis going to the UAE?
@@ -1970,7 +1970,7 @@ For fake visa websites and unauthorised visa sellers on social media, see [Touri
 
 ### 10.4 Don't work
 
-Meetings and exploring are allowed; work is not (see [Tourist visa](#tourist-visa), Don't work) <sup>[6](#o6), [134 (2021)](#o134)</sup>.
+Meetings and exploring are allowed; work is not (see [Tourist visa](#tourist-visa), Don't work) <sup>[6](#o6), [135 (2021)](#o135)</sup>.
 
 <a id="medical-visit"></a>
 
@@ -1978,7 +1978,7 @@ Meetings and exploring are allowed; work is not (see [Tourist visa](#tourist-vis
 
 **Status, November 2026:** visit visas for Bangladeshis are restricted <sup>[N1](#n1)</sup>; the UAE ambassador promised flexibility for humanitarian cases raised by Bangladeshi authorities (May 2025) <sup>[N93](#n93)</sup>.
 
-A licensed UAE hospital applies for the patient, single or multiple entry; in Dubai the visa is for 90 or 180 days <sup>[195](#o195)</sup>.
+A licensed UAE hospital applies for the patient, single or multiple entry; in Dubai the visa is for 90 or 180 days <sup>[196](#o196)</sup>.
 
 <a id="step-1-get-the-hospital-to-sponsor-you"></a>
 
@@ -1986,27 +1986,27 @@ A licensed UAE hospital applies for the patient, single or multiple entry; in Du
 
 You'll need:
 
-- a passport copy (valid 6 months) and a photo <sup>[195](#o195), [89](#o89)</sup>;
-- a medical report <sup>[195](#o195), [89](#o89)</sup>;
-- health insurance <sup>[195](#o195)</sup>.
+- a passport copy (valid 6 months) and a photo <sup>[196](#o196), [89](#o89)</sup>;
+- a medical report <sup>[196](#o196), [89](#o89)</sup>;
+- health insurance <sup>[196](#o196)</sup>.
 
-1. <a id="step-1-get-the-hospital-to-sponsor-you-item-1"></a>**Send the papers listed at the start of this step to a licensed UAE hospital** and ask it to sponsor you <sup>[195](#o195)</sup>.
-2. <a id="step-1-get-the-hospital-to-sponsor-you-item-2"></a>**The hospital writes the letter** stating the reasons for the visit, to go with an approved medical report <sup>[89](#o89), [196](#o196)</sup>.
-3. <a id="step-1-get-the-hospital-to-sponsor-you-item-3"></a>**Pay the financial security deposit** (amounts in [Step 2: The hospital applies](#step-2-the-hospital-applies)) <sup>[195](#o195), [196](#o196)</sup>.
+1. <a id="step-1-get-the-hospital-to-sponsor-you-item-1"></a>**Send the papers listed at the start of this step to a licensed UAE hospital** and ask it to sponsor you <sup>[196](#o196)</sup>.
+2. <a id="step-1-get-the-hospital-to-sponsor-you-item-2"></a>**The hospital writes the letter** stating the reasons for the visit, to go with an approved medical report <sup>[89](#o89), [197](#o197)</sup>.
+3. <a id="step-1-get-the-hospital-to-sponsor-you-item-3"></a>**Pay the financial security deposit** (amounts in [Step 2: The hospital applies](#step-2-the-hospital-applies)) <sup>[196](#o196), [197](#o197)</sup>.
 
 <a id="step-2-the-hospital-applies"></a>
 
 ### 11.2 Step 2: The hospital applies
 
-- **GDRFA (Dubai):** the hospital logs in at [smart.gdrfad.gov.ae](https://smart.gdrfad.gov.ae/SmartChannels_Th/Login.aspx?Lang=ar-AE) with UAE Pass or a username, searches for the medical visa service, fills in the application and pays AED 200 (90 days) or AED 500 (180 days) single entry plus VAT; deposit AED 1,000 single, AED 2,000 multiple <sup>[182](#o182), [196](#o196)</sup>.
+- **GDRFA (Dubai):** the hospital logs in at [smart.gdrfad.gov.ae](https://smart.gdrfad.gov.ae/SmartChannels_Th/Login.aspx?Lang=ar-AE) with UAE Pass or a username, searches for the medical visa service, fills in the application and pays AED 200 (90 days) or AED 500 (180 days) single entry plus VAT; deposit AED 1,000 single, AED 2,000 multiple <sup>[183](#o183), [197](#o197)</sup>.
 - **ICP (other emirates):** the hospital applies at [smartservices.icp.gov.ae](https://smartservices.icp.gov.ae/echannels/web/client/default.html#/login) through "Issuance of a Visa", category licensed healthcare facilities for treatment or patient companions <sup>[89](#o89)</sup>.
 
 <a id="step-3-companions-and-extensions"></a>
 
 ### 11.3 Step 3: Companions and extensions
 
-1. <a id="step-3-companions-and-extensions-item-1"></a>**For a companion,** the hospital applies for the same type of visa with its letter and a copy of the patient's visa; ICP also asks for the health authority's approval letter; the companion must enter with the patient <sup>[89](#o89), [195](#o195)</sup>.
-2. <a id="step-3-companions-and-extensions-item-2"></a>**Extend the patient's visa** if treatment continues, up to 180 days in total, through the authority that issued it (ICP's "Visa Extension" service outside Dubai; see [Tourist visa](#tourist-visa), [Step 6: Extend or leave](#step-6-extend-or-leave)) <sup>[172](#o172)</sup>. The companion's is extended only once, on a certified medical report that treatment must continue, and only if the patient's is <sup>[195](#o195)</sup>.
+1. <a id="step-3-companions-and-extensions-item-1"></a>**For a companion,** the hospital applies for the same type of visa with its letter and a copy of the patient's visa; ICP also asks for the health authority's approval letter; the companion must enter with the patient <sup>[89](#o89), [196](#o196)</sup>.
+2. <a id="step-3-companions-and-extensions-item-2"></a>**Extend the patient's visa** if treatment continues, up to 180 days in total, through the authority that issued it (ICP's "Visa Extension" service outside Dubai; see [Tourist visa](#tourist-visa), [Step 6: Extend or leave](#step-6-extend-or-leave)) <sup>[173](#o173)</sup>. The companion's is extended only once, on a certified medical report that treatment must continue, and only if the patient's is <sup>[196](#o196)</sup>.
 
 > **Need to know**
 > - Which UAE hospitals currently sponsor Bangladeshi patients, and how long do they take?
@@ -2015,9 +2015,9 @@ You'll need:
 
 ### 11.4 Scams
 
-**A medical visa sold as a job visa.** Anyone who offers you a medical visa as a way to work in the UAE is selling you something it can't give: a medical visa is for treatment sponsored by a licensed UAE hospital and gives no right to work, so you arrive with no legal job <sup>[195](#o195), [6](#o6)</sup>.
+**A medical visa sold as a job visa.** Anyone who offers you a medical visa as a way to work in the UAE is selling you something it can't give: a medical visa is for treatment sponsored by a licensed UAE hospital and gives no right to work, so you arrive with no legal job <sup>[196](#o196), [6](#o6)</sup>.
 
-**A visa that no licensed hospital applied for.** Only a licensed UAE hospital can sponsor a medical visa <sup>[195](#o195)</sup>. Before paying or travelling, check the visa on ICP's File Validity page (Abu Dhabi and the Northern Emirates) or GDRFA's Status Inquiry page (Dubai) (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[103](#o103)</sup>.
+**A visa that no licensed hospital applied for.** Only a licensed UAE hospital can sponsor a medical visa <sup>[196](#o196)</sup>. Before paying or travelling, check the visa on ICP's File Validity page (Abu Dhabi and the Northern Emirates) or GDRFA's Status Inquiry page (Dubai) (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[104](#o104)</sup>.
 
 > **Need to know**
 > - Which of these schemes (fake hospital letters, "treatment" visas sold as job visas) have actually targeted Bangladeshis for the UAE, and what did people pay?
@@ -2037,7 +2037,7 @@ No work on a medical visa (see [Tourist visa](#tourist-visa), Don't work) <sup>[
 > **Need to know**
 > - Are mission visas being issued to Bangladeshis in 2026?
 
-A mission visa is a 3-month work permit, renewable once <sup>[197](#o197)</sup>. A UAE company registered with MOHRE gets a Mission Work Permit to bring a worker from abroad for a temporary job or time-bound project <sup>[20](#o20), [197](#o197)</sup>. In law all skill levels and professions can apply, if the worker is 18 or older and has no active work permit <sup>[197](#o197)</sup>. You cannot apply yourself: the company applies <sup>[197](#o197)</sup>.
+A mission visa is a 3-month work permit, renewable once <sup>[198](#o198)</sup>. A UAE company registered with MOHRE gets a Mission Work Permit to bring a worker from abroad for a temporary job or time-bound project <sup>[20](#o20), [198](#o198)</sup>. In law all skill levels and professions can apply, if the worker is 18 or older and has no active work permit <sup>[198](#o198)</sup>. You cannot apply yourself: the company applies <sup>[198](#o198)</sup>.
 
 <a id="step-1-the-company-applies-to-mohre"></a>
 
@@ -2045,21 +2045,21 @@ A mission visa is a 3-month work permit, renewable once <sup>[197](#o197)</sup>.
 
 You'll need (sent to the company):
 
-- a colour photo with white background <sup>[197](#o197)</sup>;
-- a passport copy valid 6 months <sup>[197](#o197)</sup>;
-- MOHRE's job offer form, signed by you and the employer <sup>[197](#o197)</sup>;
-- certificates for your skill level: bachelor's for levels 1 and 2, diploma for 3 and 4, high school for 5, none for 6 to 9 <sup>[197](#o197)</sup>;
-- a professional licence if the job needs one <sup>[197](#o197)</sup>.
+- a colour photo with white background <sup>[198](#o198)</sup>;
+- a passport copy valid 6 months <sup>[198](#o198)</sup>;
+- MOHRE's job offer form, signed by you and the employer <sup>[198](#o198)</sup>;
+- certificates for your skill level: bachelor's for levels 1 and 2, diploma for 3 and 4, high school for 5, none for 6 to 9 <sup>[198](#o198)</sup>;
+- a professional licence if the job needs one <sup>[198](#o198)</sup>.
 
-1. The company applies on the MOHRE website, app or a service centre, which needs an electronic quota <sup>[197](#o197)</sup>.
-2. MOHRE decides in 2 working days; the company pays the AED 50 federal fee (a centre's commission is capped at AED 72) and a bank guarantee or insurance <sup>[197](#o197)</sup>.
-3. **Check it:** the application status is on mohre.gov.ae (Inquiry), the MOHRE app, or 600590000 <sup>[197](#o197)</sup>.
+1. The company applies on the MOHRE website, app or a service centre, which needs an electronic quota <sup>[198](#o198)</sup>.
+2. MOHRE decides in 2 working days; the company pays the AED 50 federal fee (a centre's commission is capped at AED 72) and a bank guarantee or insurance <sup>[198](#o198)</sup>.
+3. **Check it:** the application status is on mohre.gov.ae (Inquiry), the MOHRE app, or 600590000 <sup>[198](#o198)</sup>.
 
 <a id="step-2-the-entry-visa"></a>
 
 ### 12.2 Step 2: The entry visa
 
-After MOHRE's approval, the company applies to ICP for the entry visa (work mission category) <sup>[197](#o197), [89](#o89)</sup>. ICP's work-mission visa needs an employer certificate, a temporary job contract or letter of purpose, a medical fitness certificate for work, a ticket, and an attested good-conduct certificate for some categories <sup>[89](#o89), [50 (2022)](#o50)</sup>. It can be extended once, with MOHRE's approval <sup>[172](#o172)</sup>.
+After MOHRE's approval, the company applies to ICP for the entry visa (work mission category) <sup>[198](#o198), [89](#o89)</sup>. ICP's work-mission visa needs an employer certificate, a temporary job contract or letter of purpose, a medical fitness certificate for work, a ticket, and an attested good-conduct certificate for some categories <sup>[89](#o89), [50 (2022)](#o50)</sup>. It can be extended once, with MOHRE's approval <sup>[173](#o173)</sup>.
 
 > **Need to know**
 > - Does a mission-visa worker need BMET emigration clearance, like a worker with a full work visa?
@@ -2072,13 +2072,13 @@ After MOHRE's approval, the company applies to ICP for the entry visa (work miss
 
 #### 12.3.1 Done to workers
 
-A "mission visa" sold as a two-year job is a 3-month permit, renewable once <sup>[197](#o197)</sup>. Check the MOHRE offer by its number at inquiry.mohre.gov.ae <sup>[6](#o6)</sup>.
+A "mission visa" sold as a two-year job is a 3-month permit, renewable once <sup>[198](#o198)</sup>. Check the MOHRE offer by its number at inquiry.mohre.gov.ae <sup>[6](#o6)</sup>.
 
 <a id="work-only-for-the-company-on-the-permit"></a>
 
 ### 12.4 Work only for the company on the permit
 
-Work only for the company named on the permit; working for others breaks the permit and the residence law (see [Tourist visa](#tourist-visa), Don't work) <sup>[134 (2021)](#o134), [12 (2021)](#o12)</sup>.
+Work only for the company named on the permit; working for others breaks the permit and the residence law (see [Tourist visa](#tourist-visa), Don't work) <sup>[135 (2021)](#o135), [12 (2021)](#o12)</sup>.
 
 <a id="transit"></a>
 
@@ -2086,9 +2086,9 @@ Work only for the company named on the permit; working for others breaks the per
 
 **Status, November 2026:** transit visas for Bangladeshis were reported restricted and "almost zero" in October 2025 <sup>[N12](#n12)</sup>. Seafarers are affected too: in January 2025 the Bangladesh consul general in Dubai asked MOHRE for help with Bangladeshi seafarers' difficulties getting sign-off and transit visas at UAE ports <sup>[N43](#n43)</sup>; in February 2026 the expatriates' welfare adviser also asked the UAE for help with seafarer visas <sup>[N45](#n45)</sup>.
 
-Leaving the airport during a connection needs a pre-arranged transit visa for anyone not eligible for visa on arrival, which includes Bangladeshis <sup>[198](#o198), [7](#o7), [8](#o8), [47](#o47)</sup>. It is for 48 or 96 hours, single entry, not extendable <sup>[198](#o198)</sup>. It needs a passport valid for the UAE and the next country and an onward ticket <sup>[50 (2022)](#o50)</sup>.
+Leaving the airport during a connection needs a pre-arranged transit visa for anyone not eligible for visa on arrival, which includes Bangladeshis <sup>[199](#o199), [7](#o7), [8](#o8), [47](#o47)</sup>. It is for 48 or 96 hours, single entry, not extendable <sup>[199](#o199)</sup>. It needs a passport valid for the UAE and the next country and an onward ticket <sup>[50 (2022)](#o50)</sup>.
 
-1. <a id="transit-item-1"></a>**Apply** through the UAE airline you fly, a travel agency or an airport hotel <sup>[198](#o198)</sup>. Emirates issues it for travel on Emirates tickets out of Dubai, online in "Manage your booking" or at the Emirates Commercial Visa office, Dubai airport Terminal 3 <sup>[8](#o8)</sup>.
+1. <a id="transit-item-1"></a>**Apply** through the UAE airline you fly, a travel agency or an airport hotel <sup>[199](#o199)</sup>. Emirates issues it for travel on Emirates tickets out of Dubai, online in "Manage your booking" or at the Emirates Commercial Visa office, Dubai airport Terminal 3 <sup>[8](#o8)</sup>.
 2. <a id="transit-item-2"></a>**Pay** Emirates US$10 (48 hours) or US$49 (96 hours); transit fees are never refunded <sup>[8](#o8)</sup>.
 
 > **Need to know**
@@ -2098,7 +2098,7 @@ Leaving the airport during a connection needs a pre-arranged transit visa for an
 
 ### 13.1 Scams
 
-If an agent offers a transit visa as a way to get a job in the UAE, refuse it. A transit visa is a visit visa for 48 or 96 hours, single entry and not extendable, and a visit visa gives no right to work; working on one brings fines and legal liability <sup>[92](#o92), [198](#o198), [6](#o6)</sup>.
+If an agent offers a transit visa as a way to get a job in the UAE, refuse it. A transit visa is a visit visa for 48 or 96 hours, single entry and not extendable, and a visit visa gives no right to work; working on one brings fines and legal liability <sup>[92](#o92), [199](#o199), [6](#o6)</sup>.
 
 > **Need to know**
 > - Do agents sell UAE transit visas to Bangladeshis as a way to work in the UAE, and at what price?
@@ -2118,14 +2118,14 @@ A transit visa allows no work or overstay (see [Tourist visa](#tourist-visa), Do
 > **Need to know**
 > - Are UAE universities currently getting student visas approved for applicants from Bangladesh, and which universities?
 
-A student stays either on a resident parent's sponsorship or on the university's <sup>[199](#o199)</sup>. A son over 25 can stay on a parent's visa with proof he is in higher education, and a daughter can be sponsored to study at any age until she marries <sup>[199](#o199)</sup>. The university is the sponsor for a university visa, and it must be licensed and approved by the Ministry of Education or the emirate's education authority <sup>[50 (2022)](#o50)</sup>. Students' families may stay if they can afford suitable housing <sup>[199](#o199)</sup>.
+A student stays either on a resident parent's sponsorship or on the university's <sup>[200](#o200)</sup>. A son over 25 can stay on a parent's visa with proof he is in higher education, and a daughter can be sponsored to study at any age until she marries <sup>[200](#o200)</sup>. The university is the sponsor for a university visa, and it must be licensed and approved by the Ministry of Education or the emirate's education authority <sup>[50 (2022)](#o50)</sup>. Students' families may stay if they can afford suitable housing <sup>[200](#o200)</sup>.
 
 <a id="step-1-check-the-university"></a>
 
 ### 14.1 Step 1: Check the university
 
-1. <a id="step-1-check-the-university-item-1"></a>**Check it is licensed** on caa.ae > HE Institutions (the Commission for Academic Accreditation list), filter "Active"; it shows each institution's emirate and status (Active, Inactive, Currently on Probation) <sup>[200](#o200)</sup>.
-2. <a id="step-1-check-the-university-item-2"></a>**In the DMCC free zone in Dubai,** a university student visa needs a letter from KHDA (Dubai's Knowledge and Human Development Authority), and an institute's student visa is a 90-day entry permit, extendable once by 3 months <sup>[190](#o190)</sup>.
+1. <a id="step-1-check-the-university-item-1"></a>**Check it is licensed** on caa.ae > HE Institutions (the Commission for Academic Accreditation list), filter "Active"; it shows each institution's emirate and status (Active, Inactive, Currently on Probation) <sup>[201](#o201)</sup>.
+2. <a id="step-1-check-the-university-item-2"></a>**In the DMCC free zone in Dubai,** a university student visa needs a letter from KHDA (Dubai's Knowledge and Human Development Authority), and an institute's student visa is a 90-day entry permit, extendable once by 3 months <sup>[191](#o191)</sup>.
 
 > **Need to know**
 > - Where does KHDA publish the list of free-zone universities allowed to sponsor student visas?
@@ -2135,7 +2135,7 @@ A student stays either on a resident parent's sponsorship or on the university's
 ### 14.2 Step 2: Apply through the university
 
 1. <a id="step-2-apply-through-the-university-item-1"></a>**Get an unconditional offer and pay what the university asks before the visa.** Middlesex University Dubai, for example, wants 25% of the year's tuition paid first, a passport valid one year, and a parent's no-objection letter for anyone under 18 <sup>[N97](#n97)</sup>.
-2. <a id="step-2-apply-through-the-university-item-2"></a>**Send the university your papers.** You'll need <sup>[199](#o199), [91 (2024)](#o91)</sup>:
+2. <a id="step-2-apply-through-the-university-item-2"></a>**Send the university your papers.** You'll need <sup>[200](#o200), [91 (2024)](#o91)</sup>:
 
    - passport and photo;
    - the university's enrolment certificate and acceptance letter stating the programme and its length;
@@ -2143,7 +2143,7 @@ A student stays either on a resident parent's sponsorship or on the university's
    - valid health insurance.
 
 3. <a id="step-2-apply-through-the-university-item-3"></a>**The university applies as your sponsor** through ICP's "Issuing Residency Permit" service (ICP Smart Services website or ICP Smart App) and charges you its visa fee (fee examples below, under "Fees are set by each university") <sup>[50 (2022)](#o50), [91 (2024)](#o91)</sup>.
-4. <a id="step-2-apply-through-the-university-item-4"></a>**Check the visa before you fly:** ICP's File Validity page for Abu Dhabi and the Northern Emirates, GDRFA's Status Inquiry page for Dubai (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[103](#o103)</sup>. Track an ICP application at smartservices.icp.gov.ae with the application number starting 010 <sup>[92](#o92)</sup>.
+4. <a id="step-2-apply-through-the-university-item-4"></a>**Check the visa before you fly:** ICP's File Validity page for Abu Dhabi and the Northern Emirates, GDRFA's Status Inquiry page for Dubai (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[104](#o104)</sup>. Track an ICP application at smartservices.icp.gov.ae with the application number starting 010 <sup>[92](#o92)</sup>.
 5. <a id="step-2-apply-through-the-university-item-5"></a>**Finish the residence within 60 days of entry,** or overstay fines apply <sup>[91 (2024)](#o91)</sup>.
 
 > **Need to know**
@@ -2157,7 +2157,7 @@ The visa lasts for the programme; ICP lets a student stay 180 days after finishi
 
 ### 14.3 Can a student work?
 
-A student can work only through an employer's MOHRE student training and work permit: for students aged 15 and over already in the UAE, valid 3 months, AED 50 federal fee, with guardian consent if under 18, the institution's no-objection for training, and a medical certificate <sup>[201](#o201)</sup>. University students can also get MOHRE's free 2-year private-tutoring permit <sup>[20](#o20)</sup>.
+A student can work only through an employer's MOHRE student training and work permit: for students aged 15 and over already in the UAE, valid 3 months, AED 50 federal fee, with guardian consent if under 18, the institution's no-objection for training, and a medical certificate <sup>[202](#o202)</sup>. University students can also get MOHRE's free 2-year private-tutoring permit <sup>[20](#o20)</sup>.
 
 > **Need to know**
 > - Is there a weekly hours limit for university students working on the student training and work permit?
@@ -2166,36 +2166,36 @@ A student can work only through an employer's MOHRE student training and work pe
 
 ## 15 Green visa
 
-**Status for Bangladeshis, November 2026:** not confirmed whether green visas are approved for Bangladeshis; reporting in January 2026 said only "skill visas" and "high-profile visas" were being issued to them <sup>[N42](#n42)</sup>. The skilled-worker route needs a salary of at least AED 15,000 a month, a bachelor's degree and MOHRE skill level 1 to 3 <sup>[202](#o202)</sup>.
+**Status for Bangladeshis, November 2026:** not confirmed whether green visas are approved for Bangladeshis; reporting in January 2026 said only "skill visas" and "high-profile visas" were being issued to them <sup>[N42](#n42)</sup>. The skilled-worker route needs a salary of at least AED 15,000 a month, a bachelor's degree and MOHRE skill level 1 to 3 <sup>[203](#o203)</sup>.
 
 > **Need to know**
 > - Are green visas being approved for Bangladeshi skilled workers in 2026?
 
-A green visa is a 5-year renewable residence with no employer sponsor, and the holder can sponsor family, including first-degree relatives <sup>[203](#o203), [50 (2022)](#o50)</sup>. Three routes:
+A green visa is a 5-year renewable residence with no employer sponsor, and the holder can sponsor family, including first-degree relatives <sup>[204](#o204), [50 (2022)](#o50)</sup>. Three routes:
 
-- **Skilled worker:** MOHRE work permit under a valid contract, MOHRE skill level 1, 2 or 3, at least a bachelor's degree, and salary of at least AED 15,000 a month <sup>[202](#o202), [50 (2022)](#o50)</sup>. MOHRE does not count anyone earning under AED 4,000 or without a degree as skilled <sup>[189](#o189)</sup>.
-- **Freelancer or self-employed:** MOHRE freelance permit, a bachelor's degree or specialised diploma, and self-employment income of at least AED 360,000 a year for the past two years or proof of financial solvency throughout the stay <sup>[50 (2022)](#o50), [20](#o20)</sup>; In Dubai, GDRFA requires both the income and proof of solvency <sup>[204](#o204)</sup>. Abu Dhabi's Residents Office is not taking nominations for this category <sup>[205](#o205)</sup>.
-- **Investor or partner:** a trade licence and partnership or investment contract with a paid share of at least AED 1 million <sup>[206](#o206), [91 (2024)](#o91)</sup>.
+- **Skilled worker:** MOHRE work permit under a valid contract, MOHRE skill level 1, 2 or 3, at least a bachelor's degree, and salary of at least AED 15,000 a month <sup>[203](#o203), [50 (2022)](#o50)</sup>. MOHRE does not count anyone earning under AED 4,000 or without a degree as skilled <sup>[190](#o190)</sup>.
+- **Freelancer or self-employed:** MOHRE freelance permit, a bachelor's degree or specialised diploma, and self-employment income of at least AED 360,000 a year for the past two years or proof of financial solvency throughout the stay <sup>[50 (2022)](#o50), [20](#o20)</sup>; In Dubai, GDRFA requires both the income and proof of solvency <sup>[205](#o205)</sup>. Abu Dhabi's Residents Office is not taking nominations for this category <sup>[206](#o206)</sup>.
+- **Investor or partner:** a trade licence and partnership or investment contract with a paid share of at least AED 1 million <sup>[207](#o207), [91 (2024)](#o91)</sup>.
 
 **How to apply in Dubai (GDRFA):**
 
-1. <a id="green-visa-item-1"></a>**Get the MOHRE permit first:** the work permit (skilled worker) or the self-employed permit (freelancer) <sup>[202](#o202), [204](#o204)</sup>.
-2. <a id="green-visa-item-2"></a>**Apply for the green visa entry permit.** You'll need <sup>[202](#o202), [204](#o204), [206](#o206)</sup>:
+1. <a id="green-visa-item-1"></a>**Get the MOHRE permit first:** the work permit (skilled worker) or the self-employed permit (freelancer) <sup>[203](#o203), [205](#o205)</sup>.
+2. <a id="green-visa-item-2"></a>**Apply for the green visa entry permit.** You'll need <sup>[203](#o203), [205](#o205), [207](#o207)</sup>:
 
    - a personal photo and a passport copy valid at least 6 months;
    - skilled worker: the MOHRE permit, and the employment contract if the employer is government, semi-government or in a free zone;
    - freelancer: the MOHRE self-employed permit;
    - investor or partner: the partnership or investment contract and the trade licence.
 
-   1. Log in to GDRFA smart services (smart.gdrfad.gov.ae) with UAE Pass or a username <sup>[202](#o202)</sup>.
-   2. Search for the green visa service for your category, fill in the application and pay <sup>[202](#o202), [204](#o204)</sup>.
+   1. Log in to GDRFA smart services (smart.gdrfad.gov.ae) with UAE Pass or a username <sup>[203](#o203)</sup>.
+   2. Search for the green visa service for your category, fill in the application and pay <sup>[203](#o203), [205](#o205)</sup>.
 
-   Or go to a GDRFA Customer Happiness Centre or an Amer centre, take a ticket and hand in the application and papers <sup>[202](#o202)</sup>.
+   Or go to a GDRFA Customer Happiness Centre or an Amer centre, take a ticket and hand in the application and papers <sup>[203](#o203)</sup>.
 
-3. <a id="green-visa-item-3"></a>**Pay** AED 200 plus 5% VAT, plus AED 520 if you are inside the UAE <sup>[202](#o202)</sup>. GDRFA expects the skilled-worker entry visa in 48 hours <sup>[202](#o202)</sup>.
-4. <a id="green-visa-item-4"></a>**Finish the residence within 60 days of entry** <sup>[202](#o202)</sup>; it is linked to an Emirates ID application <sup>[91 (2024)](#o91)</sup>. ICP charges AED 100 to apply, AED 100 per year and AED 100 smart service fee <sup>[91 (2024)](#o91)</sup>.
+3. <a id="green-visa-item-3"></a>**Pay** AED 200 plus 5% VAT, plus AED 520 if you are inside the UAE <sup>[203](#o203)</sup>. GDRFA expects the skilled-worker entry visa in 48 hours <sup>[203](#o203)</sup>.
+4. <a id="green-visa-item-4"></a>**Finish the residence within 60 days of entry** <sup>[203](#o203)</sup>; it is linked to an Emirates ID application <sup>[91 (2024)](#o91)</sup>. ICP charges AED 100 to apply, AED 100 per year and AED 100 smart service fee <sup>[91 (2024)](#o91)</sup>.
 
-**Check it is real:** check the permit on GDRFA's Status Inquiry page (Dubai) or ICP's File Validity page (other emirates), as in Work visa: company worker, [Step 5, item 2: The entry permit](#step-5-check-your-visa-and-permit-are-real-item-2) <sup>[103](#o103)</sup>.
+**Check it is real:** check the permit on GDRFA's Status Inquiry page (Dubai) or ICP's File Validity page (other emirates), as in Work visa: company worker, [Step 5, item 2: The entry permit](#step-5-check-your-visa-and-permit-are-real-item-2) <sup>[104](#o104)</sup>.
 
 > **Need to know**
 > - Outside Dubai, what is ICP's service name and fee for the green visa entry permit, and how long does it take?
@@ -2204,31 +2204,31 @@ A green visa is a 5-year renewable residence with no employer sponsor, and the h
 
 ## 16 Golden visa
 
-The main routes need a salary of at least AED 30,000 a month (skilled professional) or at least AED 2 million invested (investor) <sup>[50 (2022)](#o50), [207](#o207)</sup>.
+The main routes need a salary of at least AED 30,000 a month (skilled professional) or at least AED 2 million invested (investor) <sup>[50 (2022)](#o50), [208](#o208)</sup>.
 
 **Status for Bangladeshis:** Bangladeshis have received golden residence, many through investment or business <sup>[N99](#n99)</sup>; journalist Keramat Ullah Biplob got a 10-year golden residence in the "expert journalist" category in March 2025, after actor Shakib Khan and cricketers Ashraful and Tamim Iqbal <sup>[N99](#n99)</sup>. Bangladesh Bank's spokesman said in February 2025 that every permission it has given to send money abroad was for business, and none was for buying a flat or house <sup>[N100](#n100)</sup>.
 
-**Scam:** on 7 July 2025 Bangladeshi media reported a cheap "nomination-based" golden visa for Bangladeshis and Indians <sup>[N101](#n101)</sup>. ICP denied it the next day: golden visas go only through official UAE channels, no consultancy inside or outside the UAE is authorised, and nobody should pay fees or hand over documents to anyone selling one <sup>[208](#o208)</sup>. Check eligibility on icp.gov.ae or call 600522222 <sup>[208](#o208)</sup>.
+**Scam:** on 7 July 2025 Bangladeshi media reported a cheap "nomination-based" golden visa for Bangladeshis and Indians <sup>[N101](#n101)</sup>. ICP denied it the next day: golden visas go only through official UAE channels, no consultancy inside or outside the UAE is authorised, and nobody should pay fees or hand over documents to anyone selling one <sup>[209](#o209)</sup>. Check eligibility on icp.gov.ae or call 600522222 <sup>[209](#o209)</sup>.
 
-A golden visa is a 5- or 10-year renewable residence with no sponsor; the holder may stay abroad more than six months and sponsor a spouse, children of any age and parents <sup>[207](#o207), [50 (2022)](#o50)</sup>. Employers hire a golden visa holder on a 2-year golden visa work permit <sup>[20](#o20)</sup>.
+A golden visa is a 5- or 10-year renewable residence with no sponsor; the holder may stay abroad more than six months and sponsor a spouse, children of any age and parents <sup>[208](#o208), [50 (2022)](#o50)</sup>. Employers hire a golden visa holder on a 2-year golden visa work permit <sup>[20](#o20)</sup>.
 
 **How to apply:**
 
-1. <a id="golden-visa-item-1"></a>**Check you qualify** with ICP's "Check your eligibility for Golden visa" on smartservices.icp.gov.ae; Dubai also has GDRFA's golden visa services, and creatives ask the Ministry of Culture for a recommendation at mcy.gov.ae/en/goldenvisa <sup>[207](#o207)</sup>.
+1. <a id="golden-visa-item-1"></a>**Check you qualify** with ICP's "Check your eligibility for Golden visa" on smartservices.icp.gov.ae; Dubai also has GDRFA's golden visa services, and creatives ask the Ministry of Culture for a recommendation at mcy.gov.ae/en/goldenvisa <sup>[208](#o208)</sup>.
 2. <a id="golden-visa-item-2"></a>**Apply directly on ICP's platform, or be nominated** by a federal or local authority <sup>[50 (2022)](#o50)</sup>. You'll need your passport, a personal photo and proof of eligibility for your category <sup>[91 (2024)](#o91)</sup>.
 3. <a id="golden-visa-item-3"></a>**Pay ICP** AED 100 to apply, AED 100 per year and AED 100 smart service fee <sup>[91 (2024)](#o91)</sup>.
 4. <a id="golden-visa-item-4"></a>**If you are abroad,** you get a 6-month multiple-entry visa, renewable once, to come and finish the steps <sup>[50 (2022)](#o50)</sup>.
 
-**Check it is real:** apply only through ICP or GDRFA, never a consultancy; check on icp.gov.ae or call 600522222 <sup>[208](#o208)</sup>.
+**Check it is real:** apply only through ICP or GDRFA, never a consultancy; check on icp.gov.ae or call 600522222 <sup>[209](#o209)</sup>.
 
-**Categories** <sup>[207](#o207)</sup>:
+**Categories** <sup>[208](#o208)</sup>:
 
 - **Skilled professional (10 years):** MOHRE work permit, skill level 1 or 2, bachelor's degree, salary of at least AED 30,000 a month, and a practice licence where required <sup>[50 (2022)](#o50)</sup>. In Dubai without a government nomination, the AED 30,000 must be basic salary excluding allowances (since November 2025), and since December 2025 it must also have been earned for the previous two years <sup>[N102](#n102)</sup>.
-- **Investor:** AED 2 million in a fund, bank deposit or company, or a company paying AED 250,000 a year in federal tax (10 years); or property worth AED 2 million, wholly owned or with an approved local bank loan (5 years) <sup>[207](#o207), [50 (2022)](#o50)</sup>.
-- **Entrepreneur (5 years):** an approved innovative project <sup>[207](#o207)</sup>.
-- **Exceptional talent, scientists and specialists (10 years):** by recommendation <sup>[207](#o207)</sup>.
+- **Investor:** AED 2 million in a fund, bank deposit or company, or a company paying AED 250,000 a year in federal tax (10 years); or property worth AED 2 million, wholly owned or with an approved local bank loan (5 years) <sup>[208](#o208), [50 (2022)](#o50)</sup>.
+- **Entrepreneur (5 years):** an approved innovative project <sup>[208](#o208)</sup>.
+- **Exceptional talent, scientists and specialists (10 years):** by recommendation <sup>[208](#o208)</sup>.
 - **Outstanding students and graduates:** one-time; for example a GPA of 3.5 from an A-ranked UAE university, 3.8 from a B-ranked one, or 3.5 from a top-100 world university, within two years of graduating <sup>[50 (2022)](#o50)</sup>.
-- **Humanitarian pioneers and frontline heroes (10 years):** including nurses, paramedics and lab and pharmacy technicians accredited to the National Pride Office <sup>[207](#o207), [50 (2022)](#o50)</sup>.
+- **Humanitarian pioneers and frontline heroes (10 years):** including nurses, paramedics and lab and pharmacy technicians accredited to the National Pride Office <sup>[208](#o208), [50 (2022)](#o50)</sup>.
 
 <a id="other-residence-visas-freelance-partner-or-investor-remote-work-retirement-property-owner"></a>
 
@@ -2240,17 +2240,17 @@ A golden visa is a 5- or 10-year renewable residence with no sponsor; the holder
 > - What do Bangladeshis pay, all in, for a "partner visa" through a free-zone or mainland trade licence in 2026?
 > - Which free zones are refusing or holding partner visas for Bangladeshi nationals in 2026?
 
-- **Freelance permit:** MOHRE issues it to people working independently, including foreigners on self-sponsored residence, without an employer or contract <sup>[20](#o20)</sup>. It is the first requirement for the self-employed green visa <sup>[204](#o204)</sup>.
-- **Partner or investor visa through a trade licence:** a free zone company issues residence visas to its shareholders. In DMCC (Dubai Multi Commodities Centre, a Dubai free zone), a share certificate of at least 50 shares totalling AED 50,000 gives a 3-year investor visa with no immigration deposit <sup>[190](#o190)</sup>. The visa is tied to that free zone and does not allow work on the mainland <sup>[190](#o190)</sup>, and the number of visas a company gets depends on its office size (a DMCC flexi desk: up to 3) <sup>[190](#o190)</sup>. Working on it for any company other than your own is illegal, and ICP inspects for people brought in under one sponsor who work for others <sup>[50 (2022)](#o50)</sup>. How brokers sell it to workers, what they charge and what happens to holders caught working: see "Free visa, partner visa, company visa" <sup>[N10 (2019)](#n10)</sup>.
-- **Remote work visa:** one year, renewable, no sponsor; needs health insurance, medical fitness, proof of working for a company outside the UAE and a salary of at least USD 3,500 a month <sup>[209](#o209), [210](#o210)</sup>.
-- **Retirement visa:** 5 years, for people who worked at least 15 years and are 55 or older, with property worth AED 1 million plus AED 1 million savings, or income of AED 180,000 a year (AED 240,000 in Dubai) <sup>[211](#o211)</sup>.
+- **Freelance permit:** MOHRE issues it to people working independently, including foreigners on self-sponsored residence, without an employer or contract <sup>[20](#o20)</sup>. It is the first requirement for the self-employed green visa <sup>[205](#o205)</sup>.
+- **Partner or investor visa through a trade licence:** a free zone company issues residence visas to its shareholders. In DMCC (Dubai Multi Commodities Centre, a Dubai free zone), a share certificate of at least 50 shares totalling AED 50,000 gives a 3-year investor visa with no immigration deposit <sup>[191](#o191)</sup>. The visa is tied to that free zone and does not allow work on the mainland <sup>[191](#o191)</sup>, and the number of visas a company gets depends on its office size (a DMCC flexi desk: up to 3) <sup>[191](#o191)</sup>. Working on it for any company other than your own is illegal, and ICP inspects for people brought in under one sponsor who work for others <sup>[50 (2022)](#o50)</sup>. How brokers sell it to workers, what they charge and what happens to holders caught working: see "Free visa, partner visa, company visa" <sup>[N10 (2019)](#n10)</sup>.
+- **Remote work visa:** one year, renewable, no sponsor; needs health insurance, medical fitness, proof of working for a company outside the UAE and a salary of at least USD 3,500 a month <sup>[210](#o210), [211](#o211)</sup>.
+- **Retirement visa:** 5 years, for people who worked at least 15 years and are 55 or older, with property worth AED 1 million plus AED 1 million savings, or income of AED 180,000 a year (AED 240,000 in Dubai) <sup>[212](#o212)</sup>.
 - **Property-owner visa:** a fully built, wholly owned, habitable property registered with the land authority, plus income of at least AED 10,000 a month or proof of solvency <sup>[91 (2024)](#o91)</sup>.
 
 **How to apply:**
 
-1. <a id="other-residence-visas-freelance-partner-or-investor-remote-work-retirement-property-owner-item-1"></a>**Freelance or investor/partner green visa:** see [Green visa](#green-visa), How to apply in Dubai (GDRFA) <sup>[204](#o204), [206](#o206)</sup>.
-2. <a id="other-residence-visas-freelance-partner-or-investor-remote-work-retirement-property-owner-item-2"></a>**Remote work visa:** apply on ICP's smart services or with GDRFA Dubai <sup>[209](#o209)</sup>. GDRFA wants a colour photo, passport copy, health insurance, medical fitness result, proof of remote work outside the UAE, a USD 3,500 salary certificate and the ID receipt; its fee is AED 200, plus AED 10 and AED 10, plus AED 500 if you are inside the UAE and AED 20 delivery <sup>[210](#o210)</sup>. The steps are the same as the green visa: log in to GDRFA smart services, search, fill in and pay, or go to a Customer Happiness Centre or Amer centre <sup>[202](#o202), [210](#o210)</sup>.
-3. <a id="other-residence-visas-freelance-partner-or-investor-remote-work-retirement-property-owner-item-3"></a>**Retirement visa:** ICP's "Issue residence entry permit for foreigner retired" or GDRFA's "Issuing a residence permit for the retired foreigner" <sup>[211](#o211)</sup>. ICP wants your passport, photo, a utility bill, a work certificate showing your retirement and years of service, and either the municipality's property ownership certificate with a valuation certificate from the competent authority or a bank certificate of fixed annual income with 6 months' statements, plus health insurance <sup>[91 (2024)](#o91)</sup>.
+1. <a id="other-residence-visas-freelance-partner-or-investor-remote-work-retirement-property-owner-item-1"></a>**Freelance or investor/partner green visa:** see [Green visa](#green-visa), How to apply in Dubai (GDRFA) <sup>[205](#o205), [207](#o207)</sup>.
+2. <a id="other-residence-visas-freelance-partner-or-investor-remote-work-retirement-property-owner-item-2"></a>**Remote work visa:** apply on ICP's smart services or with GDRFA Dubai <sup>[210](#o210)</sup>. GDRFA wants a colour photo, passport copy, health insurance, medical fitness result, proof of remote work outside the UAE, a USD 3,500 salary certificate and the ID receipt; its fee is AED 200, plus AED 10 and AED 10, plus AED 500 if you are inside the UAE and AED 20 delivery <sup>[211](#o211)</sup>. The steps are the same as the green visa: log in to GDRFA smart services, search, fill in and pay, or go to a Customer Happiness Centre or Amer centre <sup>[203](#o203), [211](#o211)</sup>.
+3. <a id="other-residence-visas-freelance-partner-or-investor-remote-work-retirement-property-owner-item-3"></a>**Retirement visa:** ICP's "Issue residence entry permit for foreigner retired" or GDRFA's "Issuing a residence permit for the retired foreigner" <sup>[212](#o212)</sup>. ICP wants your passport, photo, a utility bill, a work certificate showing your retirement and years of service, and either the municipality's property ownership certificate with a valuation certificate from the competent authority or a bank certificate of fixed annual income with 6 months' statements, plus health insurance <sup>[91 (2024)](#o91)</sup>.
 4. <a id="other-residence-visas-freelance-partner-or-investor-remote-work-retirement-property-owner-item-4"></a>**Property-owner visa:** ICP's "Issuing Residency Permit" service, on the ICP Smart Services website or app <sup>[91 (2024)](#o91)</sup>.
 
 > **Need to know**
@@ -2263,21 +2263,21 @@ A golden visa is a 5- or 10-year renewable residence with no sponsor; the holder
 
 **Status for Bangladeshis, November 2026:** the switches below are legal for every nationality, but for Bangladeshis visit-to-work has been closed for several years, and new family and employment visas and company-to-company transfers have been restricted and stalled since July 2024 (see Family residence (spouse, children and parents), Status for Bangladeshis) <sup>[N42](#n42), [N68](#n68)</sup>.
 
-- **Visit visa to family or employment residence:** in law an entry visa can be converted to residence without leaving the UAE after paying the fee <sup>[50 (2022)](#o50)</sup>; ICP charges AED 500 for the status change, and in Dubai GDRFA charges AED 500 for a person inside the country <sup>[91 (2024)](#o91), [186](#o186)</sup>.
-- **Family residence to work:** a family member can work without changing visa. The employer gets a MOHRE dependant work permit (see ["Can a family member work?"](#can-a-family-member-work)) <sup>[189](#o189)</sup>.
+- **Visit visa to family or employment residence:** in law an entry visa can be converted to residence without leaving the UAE after paying the fee <sup>[50 (2022)](#o50)</sup>; ICP charges AED 500 for the status change, and in Dubai GDRFA charges AED 500 for a person inside the country <sup>[91 (2024)](#o91), [187](#o187)</sup>.
+- **Family residence to work:** a family member can work without changing visa. The employer gets a MOHRE dependant work permit (see ["Can a family member work?"](#can-a-family-member-work)) <sup>[190](#o190)</sup>.
 - **Employment to family residence:** you can switch if the spouse or parent qualifies to sponsor; the new residence is issued after the old one is cancelled, for AED 500 inside the country <sup>[91 (2024)](#o91)</sup>.
 - **Expired or cancelled residence to new residence:** you can get a new residence without leaving, after paying the fee <sup>[50 (2022)](#o50)</sup>.
-- **Employment to green or golden visa:** yes in law, if you meet the salary, skill-level and degree thresholds <sup>[202](#o202), [50 (2022)](#o50)</sup>; whether green visas are approved for Bangladeshis is unconfirmed (see [Green visa](#green-visa)) <sup>[N42](#n42)</sup>.
+- **Employment to green or golden visa:** yes in law, if you meet the salary, skill-level and degree thresholds <sup>[203](#o203), [50 (2022)](#o50)</sup>; whether green visas are approved for Bangladeshis is unconfirmed (see [Green visa](#green-visa)) <sup>[N42](#n42)</sup>.
 - **Student to work:** a student can work only with a work permit; a foreigner may not work, paid or unpaid, without one <sup>[50 (2022)](#o50)</sup>. A student may stay 180 days after study ends <sup>[91 (2024)](#o91)</sup>.
 
 **How to change status inside the UAE:**
 
 1. <a id="changing-visa-type-item-1"></a>**Do not let your stay lapse.** After a residence is cancelled or expires most people have 30 days' grace <sup>[41](#o41)</sup>.
 2. <a id="changing-visa-type-item-2"></a>**The new sponsor gets the new visa** (an employer through the Work Bundle; a family sponsor as in "Family residence (spouse, children and parents)", [Step 3: Apply for the entry permit, then the residence](#step-3-apply-for-the-entry-permit-then-the-residence)) <sup>[91 (2024)](#o91)</sup>.
-3. <a id="changing-visa-type-item-3"></a>**The sponsor files the change of status inside the country** with ICP, or GDRFA in Dubai, and pays AED 500; the old residence must already be cancelled, and any fines must be settled <sup>[91 (2024)](#o91), [186](#o186)</sup>.
+3. <a id="changing-visa-type-item-3"></a>**The sponsor files the change of status inside the country** with ICP, or GDRFA in Dubai, and pays AED 500; the old residence must already be cancelled, and any fines must be settled <sup>[91 (2024)](#o91), [187](#o187)</sup>.
 4. <a id="changing-visa-type-item-4"></a>**Finish the new residence** (medical test, Emirates ID, residence) as that visa's section describes; the residence is linked to an Emirates ID application <sup>[91 (2024)](#o91)</sup>.
 
-**Check it is real:** check the new permit on ICP's File Validity page or GDRFA's Status Inquiry page (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[103](#o103)</sup>.
+**Check it is real:** check the new permit on ICP's File Validity page or GDRFA's Status Inquiry page (see [Tourist visa](#tourist-visa), [Step 4: Check the visa is real](#step-4-check-the-visa-is-real)) <sup>[104](#o104)</sup>.
 
 > **Need to know**
 > - Is GDRFA or ICP refusing in-country status changes for Bangladeshi passport holders in 2026?
@@ -2296,28 +2296,28 @@ The UAE is not party to the 1951 Refugee Convention or its 1967 Protocol, and it
 
 ## 20 Having a child in the UAE
 
-The baby's residence is a family residence, so the parent must meet the family-sponsorship salary and housing rules (see [Who can sponsor](#who-can-sponsor)) <sup>[133](#o133)</sup>, and new family visas for Bangladeshis have been stalled since July 2024 (see Family residence (spouse, children and parents), Status for Bangladeshis) <sup>[N68](#n68)</sup>. If the parents are not married, read Unmarried parents first.
+The baby's residence is a family residence, so the parent must meet the family-sponsorship salary and housing rules (see [Who can sponsor](#who-can-sponsor)) <sup>[134](#o134)</sup>, and new family visas for Bangladeshis have been stalled since July 2024 (see Family residence (spouse, children and parents), Status for Bangladeshis) <sup>[N68](#n68)</sup>. If the parents are not married, read Unmarried parents first.
 
-1. <a id="having-a-child-in-the-uae-item-1"></a>**Get the birth certificate within 30 days** at the hospital or the emirate's health authority (the Ministry of Health and Prevention, MOHAP; the Dubai Health Authority, DHA, in Dubai; the Department of Health, DoH, in Abu Dhabi) <sup>[212](#o212)</sup>. You'll need the attested marriage certificate translated into Arabic, both parents' passports (originals and copies), the hospital's birth notification and discharge summary <sup>[212](#o212)</sup>. Late reporting can be fined up to AED 5,000 <sup>[213 (2022)](#o213)</sup>.
-2. <a id="having-a-child-in-the-uae-item-2"></a>**Attest it** with MOHAP (a DHA or DoH stamp counts) and the UAE MOFA <sup>[212](#o212), [214](#o214)</sup>; the UAE MOFA fee is AED 150 <sup>[214](#o214)</sup>.
+1. <a id="having-a-child-in-the-uae-item-1"></a>**Get the birth certificate within 30 days** at the hospital or the emirate's health authority (the Ministry of Health and Prevention, MOHAP; the Dubai Health Authority, DHA, in Dubai; the Department of Health, DoH, in Abu Dhabi) <sup>[213](#o213)</sup>. You'll need the attested marriage certificate translated into Arabic, both parents' passports (originals and copies), the hospital's birth notification and discharge summary <sup>[213](#o213)</sup>. Late reporting can be fined up to AED 5,000 <sup>[214 (2022)](#o214)</sup>.
+2. <a id="having-a-child-in-the-uae-item-2"></a>**Attest it** with MOHAP (a DHA or DoH stamp counts) and the UAE MOFA <sup>[213](#o213), [215](#o215)</sup>; the UAE MOFA fee is AED 150 <sup>[215](#o215)</sup>.
 3. <a id="having-a-child-in-the-uae-item-3"></a>**Register the birth with Bangladesh.**
-   - Dubai Consulate: apply online at bdris.gov.bd, then take the printed form, 2 photos, parents' passport copies, the child's UAE birth certificate attested by UAE MOFA, and the marriage certificate attested by MoFA Dhaka to Foshwa Global, 3 Reem Residency, Umm Hurair, Karama, Dubai (appointment needed; 8 am-4 pm Mon-Fri; +971 4 288 0190, WhatsApp +971 50 729 2294) <sup>[215](#o215), [N105](#n105)</sup>. Free within 45 days, then AED 10, plus AED 31.50 service charge; certificate in 3 working days <sup>[N105](#n105), [215](#o215)</sup>.
-   - Abu Dhabi: parents' digital birth certificates, the child's photo and original UAE birth certificate and parents' original passports to Room 102 at the Embassy; free within 45 days, then AED 5, cash only, 15 days <sup>[216](#o216)</sup>.
-4. <a id="having-a-child-in-the-uae-item-4"></a>**Get the child a Bangladeshi passport.** Apply online at epassport.gov.bd, then go to the Consulate or Embassy with the 17-digit online-verifiable birth certificate in English, two 3R lab photos on white, the UAE birth certificate in English and the parents' passports or NIDs; children under 5 need not attend <sup>[217](#o217)</sup>. A first passport needs police verification in Bangladesh; otherwise a regular passport takes 4-6 weeks <sup>[217](#o217)</sup>. Missions charge general applicants USD 100 (express USD 150) for a 48-page, 5-year passport <sup>[94](#o94)</sup>; in Abu Dhabi that was AED 405 (express AED 610), cash only <sup>[218 (2024)](#o218)</sup>.
-5. <a id="having-a-child-in-the-uae-item-5"></a>**Get the residence visa within 120 days.** The baby's passport, Emirates ID and residence must be done within 120 days of birth; after that AED 100 a day is charged and the baby cannot leave the UAE <sup>[212](#o212)</sup>.
+   - Dubai Consulate: apply online at bdris.gov.bd, then take the printed form, 2 photos, parents' passport copies, the child's UAE birth certificate attested by UAE MOFA, and the marriage certificate attested by MoFA Dhaka to Foshwa Global, 3 Reem Residency, Umm Hurair, Karama, Dubai (appointment needed; 8 am-4 pm Mon-Fri; +971 4 288 0190, WhatsApp +971 50 729 2294) <sup>[216](#o216), [N105](#n105)</sup>. Free within 45 days, then AED 10, plus AED 31.50 service charge; certificate in 3 working days <sup>[N105](#n105), [216](#o216)</sup>.
+   - Abu Dhabi: parents' digital birth certificates, the child's photo and original UAE birth certificate and parents' original passports to Room 102 at the Embassy; free within 45 days, then AED 5, cash only, 15 days <sup>[217](#o217)</sup>.
+4. <a id="having-a-child-in-the-uae-item-4"></a>**Get the child a Bangladeshi passport.** Apply online at epassport.gov.bd, then go to the Consulate or Embassy with the 17-digit online-verifiable birth certificate in English, two 3R lab photos on white, the UAE birth certificate in English and the parents' passports or NIDs; children under 5 need not attend <sup>[218](#o218)</sup>. A first passport needs police verification in Bangladesh; otherwise a regular passport takes 4-6 weeks <sup>[218](#o218)</sup>. Missions charge general applicants USD 100 (express USD 150) for a 48-page, 5-year passport <sup>[94](#o94)</sup>; in Abu Dhabi that was AED 405 (express AED 610), cash only <sup>[219 (2024)](#o219)</sup>.
+5. <a id="having-a-child-in-the-uae-item-5"></a>**Get the residence visa within 120 days.** The baby's passport, Emirates ID and residence must be done within 120 days of birth; after that AED 100 a day is charged and the baby cannot leave the UAE <sup>[213](#o213)</sup>.
 
-In Dubai a newborn is covered under the mother's health insurance for its first 30 days <sup>[219 (2020)](#o219)</sup>.
+In Dubai a newborn is covered under the mother's health insurance for its first 30 days <sup>[220 (2020)](#o220)</sup>.
 
 > **Need to know**
 > - What does a normal delivery cost at a government hospital for an uninsured or basic-insured Bangladeshi mother in Dubai and Abu Dhabi?
 > - What does the Dubai Consulate charge in dirhams for a child's e-passport (the official mission rate is USD 100, express USD 150 <sup>[94](#o94)</sup>)?
-> - Is the Consulate service centre's (Foshwa Global, Umm Hurair) phone +971 4 288 0190 <sup>[N105](#n105)</sup> or +971 4 570 1648 <sup>[220](#o220)</sup>, or does each serve a different desk?
+> - Is the Consulate service centre's (Foshwa Global, Umm Hurair) phone +971 4 288 0190 <sup>[N105](#n105)</sup> or +971 4 570 1648 <sup>[221](#o221)</sup>, or does each serve a different desk?
 
 <a id="unmarried-parents"></a>
 
 ### 20.1 Unmarried parents
 
-A man and an adult woman who have a child outside marriage face at least 2 years' jail, but no case is brought if they marry, or one or both acknowledge the child and get the child identity and travel documents from their country <sup>[221 (2021)](#o221)</sup>. The birth certificate needs a marriage certificate or the parents' acknowledgement of the child legalised by their embassy or a notary <sup>[213 (2022)](#o213)</sup>; if the father is unknown, a court order based on the mother's acknowledgement is needed <sup>[213 (2022)](#o213)</sup>.
+A man and an adult woman who have a child outside marriage face at least 2 years' jail, but no case is brought if they marry, or one or both acknowledge the child and get the child identity and travel documents from their country <sup>[222 (2021)](#o222)</sup>. The birth certificate needs a marriage certificate or the parents' acknowledgement of the child legalised by their embassy or a notary <sup>[214 (2022)](#o214)</sup>; if the father is unknown, a court order based on the mother's acknowledgement is needed <sup>[214 (2022)](#o214)</sup>.
 
 <a id="sending-money-home"></a>
 
@@ -2325,12 +2325,12 @@ A man and an adult woman who have a child outside marriage face at least 2 years
 
 **Use a bank or a licensed exchange house, never hundi** (sending through an unlicensed agent) <sup>[37](#o37)</sup>. Bangladeshi bankers regard the UAE as one of the main centres of hundi <sup>[N100](#n100)</sup>. Bangladesh's Financial Intelligence Unit (BFIU) had suspended or frozen about 55,000 mobile-money (MFS) accounts linked to digital hundi and online gambling by June 2026, and decided in August 2026 to freeze about 14,000 more <sup>[N106](#n106)</sup>.
 
-The UAE was Bangladesh's third-largest source of remittances in July-September 2026, USD 777 million, after Saudi Arabia and the UK <sup>[33](#o33)</sup>. It sent USD 4,636 million in FY2023-24, USD 4,168 million in FY2024-25 and USD 4,584 million in FY2025-26, out of USD 35,589 million from all countries in FY2025-26 <sup>[32](#o32)</sup>. Earlier it sent about USD 2,070 million in FY2021-22 and USD 3,030 million in FY2022-23, and it was the top source in July-September 2024 (USD 1,032 million); it sent USD 330 million in July, 340 million in August, 360 million in September and 330 million in October 2024, then USD 290 million in November <sup>[N107 (2024)](#n107), [N108 (2024)](#n108), [N109 (2024)](#n109), [N110](#n110)</sup>. It had still been the top source in August 2024 and was second in December 2024 (USD 370 million); in January 2025 remittances from the UAE fell significantly and the UK overtook both it and Saudi Arabia <sup>[N111](#n111)</sup>. From September 2024 the US overtook it in Bangladesh Bank's figures, but bankers say this may not reflect real US earnings: Western Union, MoneyGram and similar firms collect money from many countries and send it from the US, which is then recorded as the source <sup>[N109 (2024)](#n109), [N110](#n110)</sup>. Sending from the UAE is the most expensive of Bangladesh's ten main corridors: 2.92% of the amount on average in April-June 2026, and 6.49% for transfers up to USD 200 (about AED 735) <sup>[222](#o222), [2](#o2)</sup>.
+The UAE was Bangladesh's third-largest source of remittances in July-September 2026, USD 777 million, after Saudi Arabia and the UK <sup>[33](#o33)</sup>. It sent USD 4,636 million in FY2023-24, USD 4,168 million in FY2024-25 and USD 4,584 million in FY2025-26, out of USD 35,589 million from all countries in FY2025-26 <sup>[32](#o32)</sup>. Earlier it sent about USD 2,070 million in FY2021-22 and USD 3,030 million in FY2022-23, and it was the top source in July-September 2024 (USD 1,032 million); it sent USD 330 million in July, 340 million in August, 360 million in September and 330 million in October 2024, then USD 290 million in November <sup>[N107 (2024)](#n107), [N108 (2024)](#n108), [N109 (2024)](#n109), [N110](#n110)</sup>. It had still been the top source in August 2024 and was second in December 2024 (USD 370 million); in January 2025 remittances from the UAE fell significantly and the UK overtook both it and Saudi Arabia <sup>[N111](#n111)</sup>. From September 2024 the US overtook it in Bangladesh Bank's figures, but bankers say this may not reflect real US earnings: Western Union, MoneyGram and similar firms collect money from many countries and send it from the US, which is then recorded as the source <sup>[N109 (2024)](#n109), [N110](#n110)</sup>. Sending from the UAE is the most expensive of Bangladesh's ten main corridors: 2.92% of the amount on average in April-June 2026, and 6.49% for transfers up to USD 200 (about AED 735) <sup>[223](#o223), [2](#o2)</sup>.
 
 You'll need:
 - the receiver's bKash number (bKash is a Bangladeshi mobile-money account) and their full name exactly as given when the account was opened <sup>[N112](#n112)</sup>.
 
-1. <a id="sending-money-home-item-1"></a>**Check the licence.** Exchange houses must be licensed by the Central Bank of the UAE (CBUAE). Open centralbank.ae/en/licensing, "Search Financial Institutions", choose licence type "Exchange Business" and look for the name on the shop's sign <sup>[223](#o223)</sup>. Licensed examples include Lulu International Exchange, Al Fardan Exchange, Al Rostamani International Exchange, Sharaf Exchange, Index Exchange, GCC Exchange, Al Ahalia Money Exchange Bureau, Al Dahab Exchange and Unimoni Exchange <sup>[223](#o223)</sup>. A shop or person not on the register is not licensed <sup>[223](#o223)</sup>.
+1. <a id="sending-money-home-item-1"></a>**Check the licence.** Exchange houses must be licensed by the Central Bank of the UAE (CBUAE). Open centralbank.ae/en/licensing, "Search Financial Institutions", choose licence type "Exchange Business" and look for the name on the shop's sign <sup>[224](#o224)</sup>. Licensed examples include Lulu International Exchange, Al Fardan Exchange, Al Rostamani International Exchange, Sharaf Exchange, Index Exchange, GCC Exchange, Al Ahalia Money Exchange Bureau, Al Dahab Exchange and Unimoni Exchange <sup>[224](#o224)</sup>. A shop or person not on the register is not licensed <sup>[224](#o224)</sup>.
 2. <a id="sending-money-home-item-2"></a>**Send.** For bKash, bKash lists these UAE partners: Al Ahalia Exchange, Al Ansari, Al Dahab Exchange, Al Fardan Exchange, Al Rostamani, GCC Remit, Index Exchange, Ria, e&money, Wise, Worldwide CE, Western Union, Taptap Send, MoneyGram and Remitly <sup>[N112](#n112)</sup>. At the counter give the bKash number and registered name and hand over the cash; up to Tk 2.5 lakh per transfer, any number of times <sup>[N112](#n112)</sup>. In April 2024 Gulf News reported that all members of the UAE's Foreign Exchange and Remittance Group (FERG) would raise the fee for sending at an exchange-house branch by AED 2.5 per transaction, about 15%, probably from May 2024, while app and online fees would not rise; the branch fee to India and the Philippines was then AED 22 plus VAT <sup>[N107 (2024)](#n107)</sup>.
 3. <a id="sending-money-home-item-3"></a>**The family** gets the government's 2.5% cash incentive on money sent through legal channels, kept in the FY2026-27 budget <sup>[16](#o16)</sup>, and can cash out bKash remittance at Tk 7 per thousand at BRAC Bank, City Bank and Q-Cash ATMs <sup>[N112](#n112)</sup>.
 
@@ -2344,7 +2344,7 @@ You'll need:
 
 ### 21.1 Saving at home: the Wage Earner Development Bond
 
-A 5-year government bond for workers abroad, bought in taka or foreign currency in the worker's own name or a named beneficiary in Bangladesh, at authorised-dealer bank branches in Bangladesh or at Bangladeshi banks' branches and exchange houses abroad <sup>[224](#o224)</sup>. Denominations run from Tk 25,000 to Tk 50 lakh, with no upper limit on purchases <sup>[224](#o224)</sup>. It pays 12% simple profit at maturity on holdings up to Tk 15 lakh (11% for Tk 15-30 lakh, 10% for Tk 30-50 lakh, 9% above), paid every six months; the money and profit are income-tax free, you can borrow against it, name a nominee, and take the principal back in US dollars <sup>[224](#o224)</sup>.
+A 5-year government bond for workers abroad, bought in taka or foreign currency in the worker's own name or a named beneficiary in Bangladesh, at authorised-dealer bank branches in Bangladesh or at Bangladeshi banks' branches and exchange houses abroad <sup>[225](#o225)</sup>. Denominations run from Tk 25,000 to Tk 50 lakh, with no upper limit on purchases <sup>[225](#o225)</sup>. It pays 12% simple profit at maturity on holdings up to Tk 15 lakh (11% for Tk 15-30 lakh, 10% for Tk 30-50 lakh, 9% above), paid every six months; the money and profit are income-tax free, you can borrow against it, name a nominee, and take the principal back in US dollars <sup>[225](#o225)</sup>.
 
 In the UAE the bond is sold at the four branches of Janata Bank (see ["Janata Bank in the UAE"](#janata-bank-in-the-uae)) <sup>[N113](#n113)</sup>.
 
@@ -2366,9 +2366,9 @@ In 2026 the UAE central bank ordered the branches to wind down because Janata Ba
 
 ## 22 Going home without valid papers
 
-If your visa or residence permit has expired or been cancelled, the UAE fines you AED 50 (about Tk 1,700) for every day you stay after the grace period <sup>[41](#o41), [128](#o128)</sup>. The grace period after a residence permit expires or is cancelled is 30 days for most workers, 60 days for permits held with a guarantor or host, 90 days for skilled workers at levels 1-3, and 180 days for Golden, Green and Blue residence holders <sup>[41](#o41)</sup>. To leave you pay the fines, get an exit (departure) permit, and fly out within 7 days <sup>[129](#o129)</sup>. Not paying the fine can bring up to 3 months' prison or a fine of up to AED 4,000 (about Tk 1.36 lakh), and the court may deport you <sup>[225 (2021)](#o225)</sup>.
+If your visa or residence permit has expired or been cancelled, the UAE fines you AED 50 (about Tk 1,700) for every day you stay after the grace period <sup>[41](#o41), [129](#o129)</sup>. The grace period after a residence permit expires or is cancelled is 30 days for most workers, 60 days for permits held with a guarantor or host, 90 days for skilled workers at levels 1-3, and 180 days for Golden, Green and Blue residence holders <sup>[41](#o41)</sup>. To leave you pay the fines, get an exit (departure) permit, and fly out within 7 days <sup>[130](#o130)</sup>. Not paying the fine can bring up to 3 months' prison or a fine of up to AED 4,000 (about Tk 1.36 lakh), and the court may deport you <sup>[226 (2021)](#o226)</sup>.
 
-The last general amnesty (a period when overstay fines are waived) ran from 1 September to 31 December 2024 <sup>[46 (2024)](#o46), [226 (2024)](#o226), [227 (2024)](#o227)</sup>; about 50,000 Bangladeshis regularised and more than 5,500 went home on travel permits without a ban <sup>[N114](#n114)</sup>. Those who regularised did so by getting new jobs, Bangladesh's Foreign Ministry said <sup>[N36 (2024)](#n36)</sup>. After it ended the UAE announced inspections and arrests of violators from January 2025 <sup>[N114](#n114)</sup>. In 2026 ICP (the Federal Authority for Identity, Citizenship, Customs and Port Security, the federal immigration authority) waived only fines run up from 28 February 2026 by people stranded by the regional airspace closures, then gave them a final 30-day grace period, 10 June to 9 July 2026, to leave or regularise <sup>[228](#o228), [229](#o229), [230](#o230)</sup>.
+The last general amnesty (a period when overstay fines are waived) ran from 1 September to 31 December 2024 <sup>[46 (2024)](#o46), [227 (2024)](#o227), [228 (2024)](#o228)</sup>; about 50,000 Bangladeshis regularised and more than 5,500 went home on travel permits without a ban <sup>[N114](#n114)</sup>. Those who regularised did so by getting new jobs, Bangladesh's Foreign Ministry said <sup>[N36 (2024)](#n36)</sup>. After it ended the UAE announced inspections and arrests of violators from January 2025 <sup>[N114](#n114)</sup>. In 2026 ICP (the Federal Authority for Identity, Citizenship, Customs and Port Security, the federal immigration authority) waived only fines run up from 28 February 2026 by people stranded by the regional airspace closures, then gave them a final 30-day grace period, 10 June to 9 July 2026, to leave or regularise <sup>[229](#o229), [230](#o230), [231](#o231)</sup>.
 
 > **Need to know**
 > - Is a new UAE amnesty expected for 2026-2027, as Bangladeshi missions have asked?
@@ -2377,19 +2377,19 @@ The last general amnesty (a period when overstay fines are waived) ran from 1 Se
 
 ### 22.1 Step 1: Get a passport or outpass
 
-With a valid passport, go to [Step 2: Settle fines and status](#step-2-settle-fines-and-status) <sup>[140](#o140)</sup>. If your passport has expired, been lost, damaged or mutilated, or you have lived in the UAE illegally for a long time, get a Travel Permit (an "outpass", a one-way document home) from the Bangladesh mission, but only if you have or had a Bangladeshi machine-readable passport (MRP) or e-passport: the Consulate can't issue it on an old hand-written passport <sup>[140](#o140)</sup>. It is valid 3 months <sup>[140](#o140)</sup>. The Dubai Consulate issued 2,915 travel permits from January to June 2026 <sup>[231](#o231)</sup>.
+With a valid passport, go to [Step 2: Settle fines and status](#step-2-settle-fines-and-status) <sup>[141](#o141)</sup>. If your passport has expired, been lost, damaged or mutilated, or you have lived in the UAE illegally for a long time, get a Travel Permit (an "outpass", a one-way document home) from the Bangladesh mission, but only if you have or had a Bangladeshi machine-readable passport (MRP) or e-passport: the Consulate can't issue it on an old hand-written passport <sup>[141](#o141)</sup>. It is valid 3 months <sup>[141](#o141)</sup>. The Dubai Consulate issued 2,915 travel permits from January to June 2026 <sup>[232](#o232)</sup>.
 
-You'll need <sup>[140](#o140)</sup>:
-- the Travel Permit (Out Pass) application form (download it from bcgdubai.gov.bd, "Download Forms") <sup>[232 (2024)](#o232)</sup>;
+You'll need <sup>[141](#o141)</sup>:
+- the Travel Permit (Out Pass) application form (download it from bcgdubai.gov.bd, "Download Forms") <sup>[233 (2024)](#o233)</sup>;
 - a photocopy of your expired MRP;
 - if the passport is lost, the police lost report (see [If you lose your passport, item 1: Report the loss to the police](#if-you-lose-your-passport-item-1)) and a photocopy of the lost passport;
 - two passport-size colour photos;
 - your email address and phone number written on the form;
 - your Emirates ID, if you have one.
 
-1. Go yourself to the Consulate General of Bangladesh in Dubai, Villa No. 36 & 145, Abdulla Hussain Al Malik Villa, 123/3 Street, Abu Hail Road, Al Wuheida, Deira <sup>[140](#o140)</sup>. Hand in the papers at counter No. 19, Monday to Thursday 9 am to 3 pm, Friday from 9 am (the Consulate closes at 11:30 am on Fridays) <sup>[140](#o140), [233](#o233)</sup>.
-2. Pay AED 60 (about Tk 2,040) in cash at counter 19; it is not refunded if refused <sup>[140](#o140)</sup>.
-3. Collect it the same day: Monday to Thursday 3 to 4 pm, Friday 12 to 12:30 pm <sup>[140](#o140)</sup>.
+1. Go yourself to the Consulate General of Bangladesh in Dubai, Villa No. 36 & 145, Abdulla Hussain Al Malik Villa, 123/3 Street, Abu Hail Road, Al Wuheida, Deira <sup>[141](#o141)</sup>. Hand in the papers at counter No. 19, Monday to Thursday 9 am to 3 pm, Friday from 9 am (the Consulate closes at 11:30 am on Fridays) <sup>[141](#o141), [234](#o234)</sup>.
+2. Pay AED 60 (about Tk 2,040) in cash at counter 19; it is not refunded if refused <sup>[141](#o141)</sup>.
+3. Collect it the same day: Monday to Thursday 3 to 4 pm, Friday 12 to 12:30 pm <sup>[141](#o141)</sup>.
 
 The Embassy in Abu Dhabi also issues travel permits (address and hours in "Contacts") <sup>[66](#o66)</sup>.
 
@@ -2397,16 +2397,16 @@ The Embassy in Abu Dhabi also issues travel permits (address and hours in "Conta
 > - What does the Abu Dhabi Embassy charge for a travel permit, and is it also same-day?
 > - How does a worker who never had an MRP or e-passport (only a hand-written passport, or no passport at all) prove citizenship to get a travel permit?
 
-**If it fails:** Dubai Consulate labour welfare helplines +971 50 816 8253 and +971 50 816 8363, consular and passport +971 50 505 5834, all WhatsApp text only <sup>[234 (2024)](#o234)</sup>; Abu Dhabi Embassy labour wing +971 2 445 8182 or labourwingauh@gmail.com <sup>[132](#o132)</sup>.
+**If it fails:** Dubai Consulate labour welfare helplines +971 50 816 8253 and +971 50 816 8363, consular and passport +971 50 505 5834, all WhatsApp text only <sup>[235 (2024)](#o235)</sup>; Abu Dhabi Embassy labour wing +971 2 445 8182 or labourwingauh@gmail.com <sup>[133](#o133)</sup>.
 
 <a id="step-2-settle-fines-and-status"></a>
 
 ### 22.2 Step 2: Settle fines and status
 
-1. <a id="step-2-settle-fines-and-status-item-1"></a>**Check your fines.** In Dubai use the Fines Inquiry Service of GDRFA (Dubai's immigration office), gdrfad.gov.ae/en/fines-inquiry-service, with your passport number <sup>[235](#o235)</sup>. For any emirate, call ICP on 600522222 (+971600522222 from abroad) <sup>[236](#o236)</sup>.
-2. <a id="step-2-settle-fines-and-status-item-2"></a>**Check for a travel ban.** An unpaid debt, such as a bounced cheque, can bring a travel ban that stops you leaving even after the fines are paid <sup>[N75](#n75)</sup>. Dubai Police's free "Circulars and travel bans" service on the Dubai Police app or website (log in with UAE Pass, the national digital ID), at smart police stations or at police stations shows at once whether a financial-case circular or travel ban exists <sup>[237](#o237)</sup>. In Abu Dhabi, the Abu Dhabi Judicial Department (ADJD, the emirate's courts and prosecution) has an Estafser inquiry page, adjd.gov.ae/sites/eServices/EN/Pages/Estafser.aspx, that asks only for your UID number and a captcha code, with no login <sup>[238](#o238)</sup>; ADJD answers on 600 599 799, +971 2 651 2222 from abroad, WhatsApp +971 2 600 599 799 or info@adjd.gov.ae <sup>[238](#o238)</sup>.
-3. <a id="step-2-settle-fines-and-status-item-3"></a>**Check for a labour ban or absconding report.** Call MOHRE (the Ministry of Human Resources and Emiratisation) on 600590000, 8 am to 8 pm <sup>[40](#o40)</sup>. A proven "work abandonment" report (the official name for an absconding report) bars a new work permit for a year, counted from the day you leave; workers on a family visa, workers rejoining the same company, skilled workers and Golden visa holders are exempt <sup>[40](#o40)</sup>. An employer who reports that a worker has left work is exempt from the AED 50,000 fine for employing or harbouring violators <sup>[225 (2021)](#o225)</sup>.
-4. <a id="step-2-settle-fines-and-status-item-4"></a>**Pay the fines.** Online on ICP's smart services site or app (UAE Pass login, plus an AED 100 smart-services fee), or at an ICP Customer Happiness Centre <sup>[128](#o128)</sup>. After paying you must either regularise (get a new visa) or leave <sup>[128](#o128)</sup>.
+1. <a id="step-2-settle-fines-and-status-item-1"></a>**Check your fines.** In Dubai use the Fines Inquiry Service of GDRFA (Dubai's immigration office), gdrfad.gov.ae/en/fines-inquiry-service, with your passport number <sup>[236](#o236)</sup>. For any emirate, call ICP on 600522222 (+971600522222 from abroad) <sup>[237](#o237)</sup>.
+2. <a id="step-2-settle-fines-and-status-item-2"></a>**Check for a travel ban.** An unpaid debt, such as a bounced cheque, can bring a travel ban that stops you leaving even after the fines are paid <sup>[N75](#n75)</sup>. Dubai Police's free "Circulars and travel bans" service on the Dubai Police app or website (log in with UAE Pass, the national digital ID), at smart police stations or at police stations shows at once whether a financial-case circular or travel ban exists <sup>[238](#o238)</sup>. In Abu Dhabi, the Abu Dhabi Judicial Department (ADJD, the emirate's courts and prosecution) has an Estafser inquiry page, adjd.gov.ae/sites/eServices/EN/Pages/Estafser.aspx, that asks only for your UID number and a captcha code, with no login <sup>[239](#o239)</sup>; ADJD answers on 600 599 799, +971 2 651 2222 from abroad, WhatsApp +971 2 600 599 799 or info@adjd.gov.ae <sup>[239](#o239)</sup>.
+3. <a id="step-2-settle-fines-and-status-item-3"></a>**Check for a labour ban or absconding report.** Call MOHRE (the Ministry of Human Resources and Emiratisation) on 600590000, 8 am to 8 pm <sup>[40](#o40)</sup>. A proven "work abandonment" report (the official name for an absconding report) bars a new work permit for a year, counted from the day you leave; workers on a family visa, workers rejoining the same company, skilled workers and Golden visa holders are exempt <sup>[40](#o40)</sup>. An employer who reports that a worker has left work is exempt from the AED 50,000 fine for employing or harbouring violators <sup>[226 (2021)](#o226)</sup>.
+4. <a id="step-2-settle-fines-and-status-item-4"></a>**Pay the fines.** Online on ICP's smart services site or app (UAE Pass login, plus an AED 100 smart-services fee), or at an ICP Customer Happiness Centre <sup>[129](#o129)</sup>. After paying you must either regularise (get a new visa) or leave <sup>[129](#o129)</sup>.
 
 > **Need to know**
 > - Does ADJD's Estafser show Abu Dhabi travel bans or only court cases, and is the UID it asks for the unified number printed on the UAE visa?
@@ -2417,14 +2417,14 @@ The Embassy in Abu Dhabi also issues travel permits (address and hours in "Conta
 
 ### 22.3 Step 3: Leave
 
-You'll need <sup>[129](#o129), [239](#o239)</sup>:
+You'll need <sup>[130](#o130), [240](#o240)</sup>:
 - your passport, or the travel permit from [Step 1: Get a passport or outpass](#step-1-get-a-passport-or-outpass);
 - a personal photo;
 - a confirmed air ticket dated within 7 days;
 - the fine payment.
 
-1. <a id="step-3-leave-item-1"></a>**Get the exit permit.** Outside Dubai, apply on ICP's smart services (UAE Pass) or at an ICP Customer Happiness Centre; AED 200 plus AED 100 smart-services fee (about Tk 10,200); ready in 2 days <sup>[129](#o129)</sup>. In Dubai, go yourself to an Amer centre, GDRFA's Public Services Section in Al Aweer, the Terminal 3 airport service centre or Hatta port; violators also have an eye-print recorded; AED 241 (about Tk 8,200); about 48 hours <sup>[239](#o239)</sup>.
-2. <a id="step-3-leave-item-2"></a>**Fly within 7 days** of the permit's issue. If you miss it, the permit must be cancelled and a new one applied for, and from the 8th day after it expires you are fined AED 50 a day again <sup>[129](#o129)</sup>.
+1. <a id="step-3-leave-item-1"></a>**Get the exit permit.** Outside Dubai, apply on ICP's smart services (UAE Pass) or at an ICP Customer Happiness Centre; AED 200 plus AED 100 smart-services fee (about Tk 10,200); ready in 2 days <sup>[130](#o130)</sup>. In Dubai, go yourself to an Amer centre, GDRFA's Public Services Section in Al Aweer, the Terminal 3 airport service centre or Hatta port; violators also have an eye-print recorded; AED 241 (about Tk 8,200); about 48 hours <sup>[240](#o240)</sup>.
+2. <a id="step-3-leave-item-2"></a>**Fly within 7 days** of the permit's issue. If you miss it, the permit must be cancelled and a new one applied for, and from the 8th day after it expires you are fined AED 50 a day again <sup>[130](#o130)</sup>.
 
 > **Need to know**
 > - Can a violator pay fines and get the exit permit at the airport on the day of travel, outside Dubai's Terminal 3 centre?
@@ -2433,14 +2433,14 @@ You'll need <sup>[129](#o129), [239](#o239)</sup>:
 
 ### 22.4 If you lose your passport
 
-You'll need <sup>[217](#o217), [240](#o240)</sup>:
+You'll need <sup>[218](#o218), [241](#o241)</sup>:
 - a copy of the lost passport;
-- your NID (national ID card) or 17-digit online birth registration certificate <sup>[217](#o217)</sup>;
-- your Emirates ID and UAE visa copy, if you have them <sup>[217](#o217)</sup>.
+- your NID (national ID card) or 17-digit online birth registration certificate <sup>[218](#o218)</sup>;
+- your Emirates ID and UAE visa copy, if you have them <sup>[218](#o218)</sup>.
 
-1. <a id="if-you-lose-your-passport-item-1"></a>**Report the loss to the police.** In Dubai, use "Report Lost Item" on the Dubai Police app or website (UAE Pass) or at a police station, 7:30 am to 10 pm <sup>[240](#o240)</sup>. The Certificate of Loss costs AED 50 plus AED 20 in fees (about Tk 2,400), AED 100 more at a police station, takes up to 3 working days, is emailed to you and is valid one month <sup>[240](#o240)</sup>.
-2. <a id="if-you-lose-your-passport-item-2"></a>**If you want to stay and work:** apply for a new e-passport. Fill the form at epassport.gov.bd, book the appointment, then go yourself to the Consulate with the printed form, the police report, a copy of the old passport, your NID or birth certificate and your Emirates ID and visa; pay at counters 1-3 and give fingerprints and iris scan in Room 23 <sup>[217](#o217)</sup>. It takes 4-6 weeks (urgent about 15 days) if no police verification is needed and your data match your NID <sup>[217](#o217)</sup>. Missions charge labourers and students less than other applicants: 48 pages, 5 years USD 30 (express USD 45); 10 years USD 50 (USD 75) <sup>[69](#o69), [94](#o94)</sup>. Other applicants pay USD 100 (express USD 150) for 48 pages, 5 years; the Abu Dhabi Embassy charged that as AED 405 <sup>[94](#o94), [218 (2024)](#o218)</sup>.
-3. <a id="if-you-lose-your-passport-item-3"></a>**If you are going home:** get a travel permit instead (see [Step 1: Get a passport or outpass](#step-1-get-a-passport-or-outpass)); ICP issues the exit permit on the consulate's travel pass and the police report <sup>[129](#o129)</sup>.
+1. <a id="if-you-lose-your-passport-item-1"></a>**Report the loss to the police.** In Dubai, use "Report Lost Item" on the Dubai Police app or website (UAE Pass) or at a police station, 7:30 am to 10 pm <sup>[241](#o241)</sup>. The Certificate of Loss costs AED 50 plus AED 20 in fees (about Tk 2,400), AED 100 more at a police station, takes up to 3 working days, is emailed to you and is valid one month <sup>[241](#o241)</sup>.
+2. <a id="if-you-lose-your-passport-item-2"></a>**If you want to stay and work:** apply for a new e-passport. Fill the form at epassport.gov.bd, book the appointment, then go yourself to the Consulate with the printed form, the police report, a copy of the old passport, your NID or birth certificate and your Emirates ID and visa; pay at counters 1-3 and give fingerprints and iris scan in Room 23 <sup>[218](#o218)</sup>. It takes 4-6 weeks (urgent about 15 days) if no police verification is needed and your data match your NID <sup>[218](#o218)</sup>. Missions charge labourers and students less than other applicants: 48 pages, 5 years USD 30 (express USD 45); 10 years USD 50 (USD 75) <sup>[69](#o69), [94](#o94)</sup>. Other applicants pay USD 100 (express USD 150) for 48 pages, 5 years; the Abu Dhabi Embassy charged that as AED 405 <sup>[94](#o94), [219 (2024)](#o219)</sup>.
+3. <a id="if-you-lose-your-passport-item-3"></a>**If you are going home:** get a travel permit instead (see [Step 1: Get a passport or outpass](#step-1-get-a-passport-or-outpass)); ICP issues the exit permit on the consulate's travel pass and the police report <sup>[130](#o130)</sup>.
 
 > **Need to know**
 > - Do the Dubai Consulate and Abu Dhabi Embassy charge workers the USD 30 (express USD 45) labourer rate, and how much is that in dirhams at the counter?
@@ -2450,22 +2450,22 @@ You'll need <sup>[217](#o217), [240](#o240)</sup>:
 
 ### 22.5 If you are detained
 
-The UAE can hold a person under a deportation order for up to 30 days, extendable once <sup>[225 (2021)](#o225)</sup>. The deportee's own money pays for the deportation, or the employer if it broke the law, otherwise the state <sup>[225 (2021)](#o225)</sup>. GDRFA's centre in Al Aweer (Dubai) handles residency violators, including issuing exit permits with an eye-print <sup>[239](#o239)</sup>.
+The UAE can hold a person under a deportation order for up to 30 days, extendable once <sup>[226 (2021)](#o226)</sup>. The deportee's own money pays for the deportation, or the employer if it broke the law, otherwise the state <sup>[226 (2021)](#o226)</sup>. GDRFA's centre in Al Aweer (Dubai) handles residency violators, including issuing exit permits with an eye-print <sup>[240](#o240)</sup>.
 
 <a id="what-the-detainee-does"></a>
 
 #### 22.5.1 What the detainee does
 
-1. <a id="what-the-detainee-does-item-1"></a>**Ask to contact the Bangladesh mission.** Its labour wings visit jails and deportation centres to identify Bangladeshis <sup>[66](#o66), [65 (2021)](#o65)</sup>. Dubai Consulate labour welfare (WhatsApp text): +971 50 816 8253, +971 50 816 8363 <sup>[234 (2024)](#o234)</sup>; Abu Dhabi Embassy labour wing: +971 2 445 8182, labourwingauh@gmail.com <sup>[132](#o132)</sup>.
-2. <a id="what-the-detainee-does-item-2"></a>**Get a travel permit if you have no valid passport.** The Embassy's form asks for your passport number, sponsor, arrival date, the cause of jail and the sentence, with two photos <sup>[139](#o139)</sup>; papers and fee are in [Step 1: Get a passport or outpass](#step-1-get-a-passport-or-outpass) <sup>[140](#o140)</sup>.
+1. <a id="what-the-detainee-does-item-1"></a>**Ask to contact the Bangladesh mission.** Its labour wings visit jails and deportation centres to identify Bangladeshis <sup>[66](#o66), [65 (2021)](#o65)</sup>. Dubai Consulate labour welfare (WhatsApp text): +971 50 816 8253, +971 50 816 8363 <sup>[235 (2024)](#o235)</sup>; Abu Dhabi Embassy labour wing: +971 2 445 8182, labourwingauh@gmail.com <sup>[133](#o133)</sup>.
+2. <a id="what-the-detainee-does-item-2"></a>**Get a travel permit if you have no valid passport.** The Embassy's form asks for your passport number, sponsor, arrival date, the cause of jail and the sentence, with two photos <sup>[140](#o140)</sup>; papers and fee are in [Step 1: Get a passport or outpass](#step-1-get-a-passport-or-outpass) <sup>[141](#o141)</sup>.
 3. <a id="what-the-detainee-does-item-3"></a>**Ask the labour wing for the ticket if you have no money.** The Abu Dhabi labour wing gives air tickets or money to workers in distress <sup>[66](#o66)</sup>.
-4. <a id="what-the-detainee-does-item-4"></a>**Say if you are a Welfare Board (WEWB) member** (see ["Get Welfare Board membership if you have no BMET card"](#get-welfare-board-membership-if-you-have-no-bmet-card)): members get the Dubai Consulate's help to be freed and brought home <sup>[220](#o220)</sup>.
+4. <a id="what-the-detainee-does-item-4"></a>**Say if you are a Welfare Board (WEWB) member** (see ["Get Welfare Board membership if you have no BMET card"](#get-welfare-board-membership-if-you-have-no-bmet-card)): members get the Dubai Consulate's help to be freed and brought home <sup>[221](#o221)</sup>.
 
 <a id="what-the-family-does"></a>
 
 #### 22.5.2 What the family does
 
-The family follows "If your family in Bangladesh asks for help": call 16135, apply to the Welfare Board for legal help, write to the labour wing, then go to the Ministry's grievance officer <sup>[75](#o75), [241](#o241), [132](#o132), [242](#o242)</sup>.
+The family follows "If your family in Bangladesh asks for help": call 16135, apply to the Welfare Board for legal help, write to the labour wing, then go to the Ministry's grievance officer <sup>[75](#o75), [242](#o242), [133](#o133), [243](#o243)</sup>.
 
 > **Need to know**
 > - Where is the deportation centre for Abu Dhabi and the northern emirates, and can family visit?
@@ -2477,18 +2477,18 @@ The family follows "If your family in Bangladesh asks for help": call 16135, app
 
 ### 22.6 If your family in Bangladesh asks for help
 
-A close relative can ask the Ministry of Expatriates' Welfare and Overseas Employment to help bring a worker home, including one who is detained; it acts through the mission, the Welfare Board or BMET, free, within 7 working days <sup>[242](#o242)</sup>. The Welfare Board's legal help abroad needs the worker's BMET clearance or Board membership; check membership on portal.wewb.gov.bd/bmet-wewbm-check with the passport number <sup>[243](#o243), [107](#o107)</sup>.
+A close relative can ask the Ministry of Expatriates' Welfare and Overseas Employment to help bring a worker home, including one who is detained; it acts through the mission, the Welfare Board or BMET, free, within 7 working days <sup>[243](#o243)</sup>. The Welfare Board's legal help abroad needs the worker's BMET clearance or Board membership; check membership on portal.wewb.gov.bd/bmet-wewbm-check with the passport number <sup>[244](#o244), [108](#o108)</sup>.
 
-You'll need <sup>[242](#o242)</sup>:
+You'll need <sup>[243](#o243)</sup>:
 - proof the person is a migrant worker (passport copy, visa, Emirates ID);
 - their workplace and home address in the UAE;
 - the recruiting agency's name and address;
 - the employer's mobile number.
 
 1. <a id="if-your-family-in-bangladesh-asks-for-help-item-1"></a>**Call the Probashi call centre** (run by the Wage Earners' Welfare Board, WEWB), 16135 free, or +8809610102030 from abroad, 24 hours <sup>[75](#o75)</sup>.
-2. <a id="if-your-family-in-bangladesh-asks-for-help-item-2"></a>**For legal help abroad** (a case, detention, unpaid dues), if the worker has BMET clearance or Board membership, apply to the Welfare Board on myGov (mygov.bd), at the Board (Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka), or through the expatriate welfare branch of the Deputy Commissioner's office or the DEMO (District Employment and Manpower Office); the Board writes to the labour wing in 1-2 days, which takes about 15 working days; free <sup>[243](#o243), [241](#o241), [244](#o244)</sup>.
-3. <a id="if-your-family-in-bangladesh-asks-for-help-item-3"></a>**Write to the labour wing** with the same details: Abu Dhabi labourwingauh@gmail.com <sup>[132](#o132)</sup>; Dubai labour.dubai@mofa.gov.bd <sup>[245](#o245)</sup>.
-4. <a id="if-your-family-in-bangladesh-asks-for-help-item-4"></a>**If there is no reply,** contact the Ministry's grievance officer, Joint Secretary (Admin and Finance), 02-41030224, 01712992086, adsadmin@probashi.gov.bd, who has 30 working days <sup>[242](#o242)</sup>.
+2. <a id="if-your-family-in-bangladesh-asks-for-help-item-2"></a>**For legal help abroad** (a case, detention, unpaid dues), if the worker has BMET clearance or Board membership, apply to the Welfare Board on myGov (mygov.bd), at the Board (Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka), or through the expatriate welfare branch of the Deputy Commissioner's office or the DEMO (District Employment and Manpower Office); the Board writes to the labour wing in 1-2 days, which takes about 15 working days; free <sup>[244](#o244), [242](#o242), [245](#o245)</sup>.
+3. <a id="if-your-family-in-bangladesh-asks-for-help-item-3"></a>**Write to the labour wing** with the same details: Abu Dhabi labourwingauh@gmail.com <sup>[133](#o133)</sup>; Dubai labour.dubai@mofa.gov.bd <sup>[246](#o246)</sup>.
+4. <a id="if-your-family-in-bangladesh-asks-for-help-item-4"></a>**If there is no reply,** contact the Ministry's grievance officer, Joint Secretary (Admin and Finance), 02-41030224, 01712992086, adsadmin@probashi.gov.bd, who has 30 working days <sup>[243](#o243)</sup>.
 
 <a id="bans-after-you-leave"></a>
 
@@ -2496,9 +2496,9 @@ You'll need <sup>[242](#o242)</sup>:
 
 **Entry bans** stop you coming back to the UAE. How long you are kept out depends on how you left:
 
-- **Deported:** you can't return unless ICP's chairman gives permission <sup>[225 (2021)](#o225)</sup>; the protesters deported in 2024 had their fingerprints kept and may not get into the UAE or other Gulf states again <sup>[N37 (2024)](#n37)</sup>. In February 2025 one of them, Chhogir Talukdar, who said he had been arrested at Dubai airport and sentenced to life for protesting, said he could not return unless his "no entry" was lifted; in December 2024 the expatriates' welfare adviser said a country's entry ban is not lifted just by asking, and that the chief adviser would be asked to raise it with the UAE <sup>[N40](#n40), [N39 (2024)](#n39)</sup>. Forging or using a forged visa or residence permit can bring up to 10 years' prison and deportation <sup>[225 (2021)](#o225)</sup>.
+- **Deported:** you can't return unless ICP's chairman gives permission <sup>[226 (2021)](#o226)</sup>; the protesters deported in 2024 had their fingerprints kept and may not get into the UAE or other Gulf states again <sup>[N37 (2024)](#n37)</sup>. In February 2025 one of them, Chhogir Talukdar, who said he had been arrested at Dubai airport and sentenced to life for protesting, said he could not return unless his "no entry" was lifted; in December 2024 the expatriates' welfare adviser said a country's entry ban is not lifted just by asking, and that the chief adviser would be asked to raise it with the UAE <sup>[N40](#n40), [N39 (2024)](#n39)</sup>. Forging or using a forged visa or residence permit can bring up to 10 years' prison and deportation <sup>[226 (2021)](#o226)</sup>.
 - **Became illegal (broke the law, or stayed after your residence was cancelled):** an unnamed Foreign Ministry official, speaking about Gulf states in general, says re-entry is barred for 5 to 10 years <sup>[N37 (2024)](#n37)</sup>.
-- **Left under an amnesty:** people who left on an amnesty exit permit had no "entry ban stamp" <sup>[227 (2024)](#o227)</sup>; in the 2018 amnesty, people who had entered the UAE illegally left with a two-year entry ban <sup>[246 (2018)](#o246)</sup>.
+- **Left under an amnesty:** people who left on an amnesty exit permit had no "entry ban stamp" <sup>[228 (2024)](#o228)</sup>; in the 2018 amnesty, people who had entered the UAE illegally left with a two-year entry ban <sup>[247 (2018)](#o247)</sup>.
 
 **Work ban** stops you getting a new UAE work permit, not entering. A proven work abandonment report bars a new work permit for one year from the day you leave; skilled workers and Golden visa holders are exempt <sup>[40](#o40)</sup>. A labour ban can be checked and contested (see ["If you want to change employer"](#if-you-want-to-change-employer)) <sup>[40](#o40)</sup>.
 
@@ -2533,32 +2533,32 @@ From 28 February 2026 Iranian missiles and drones struck the UAE; on 1 March the
 
 ## 24 If a worker dies, is injured or loses the job
 
-In Bangladesh the Wage Earners' Welfare Board (the Welfare Board; Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka) pays grants and handles the insurance bought at BMET clearance <sup>[244](#o244), [247](#o247)</sup>. Most grants need either BMET emigration clearance (the smart card) or Welfare Board membership <sup>[248](#o248), [249](#o249)</sup>. Bangladeshis who went to the UAE on their own, often on visit visas, have no BMET clearance; Bangladesh missions register them for Welfare Board membership so they come under the government database and its welfare services <sup>[N42](#n42), [220](#o220)</sup>.
+In Bangladesh the Wage Earners' Welfare Board (the Welfare Board; Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka) pays grants and handles the insurance bought at BMET clearance <sup>[245](#o245), [248](#o248)</sup>. Most grants need either BMET emigration clearance (the smart card) or Welfare Board membership <sup>[249](#o249), [250](#o250)</sup>. Bangladeshis who went to the UAE on their own, often on visit visas, have no BMET clearance; Bangladesh missions register them for Welfare Board membership so they come under the government database and its welfare services <sup>[N42](#n42), [221](#o221)</sup>.
 
 <a id="get-welfare-board-membership-if-you-have-no-bmet-card"></a>
 
 ### 24.1 Get Welfare Board membership if you have no BMET card
 
-Workers who already have a BMET clearance card do not need membership <sup>[250](#o250)</sup>. Any Bangladeshi aged 18 to 65 in the UAE without one can register for membership (the "Probashi Kallyan Card") <sup>[220](#o220)</sup>. The Dubai Consulate issued 5,028 cards from January to June 2026 <sup>[231](#o231)</sup>.
+Workers who already have a BMET clearance card do not need membership <sup>[251](#o251)</sup>. Any Bangladeshi aged 18 to 65 in the UAE without one can register for membership (the "Probashi Kallyan Card") <sup>[221](#o221)</sup>. The Dubai Consulate issued 5,028 cards from January to June 2026 <sup>[232](#o232)</sup>.
 
-You'll need <sup>[220](#o220)</sup>:
+You'll need <sup>[221](#o221)</sup>:
 - your Bangladeshi passport;
 - your UAE visa;
 - your Emirates ID;
 - one colour passport-size photo;
 - your nominee's details.
 
-1. Apply online at portal.wewb.gov.bd and print the form <sup>[250](#o250), [220](#o220)</sup>.
-2. Hand it in with the papers and pay AED 200 (the UAE rate set for the Tk 6,500 membership fee, including life insurance); the fee is non-refundable <sup>[220](#o220), [250](#o250)</sup>:
+1. Apply online at portal.wewb.gov.bd and print the form <sup>[251](#o251), [221](#o221)</sup>.
+2. Hand it in with the papers and pay AED 200 (the UAE rate set for the Tk 6,500 membership fee, including life insurance); the fee is non-refundable <sup>[221](#o221), [251](#o251)</sup>:
 
-   - **Dubai:** pay in cash at the Consulate's service centre, Foshwa Global, No. 3 Reem Residency, Umm Hurair, Karama, Dubai (+971 4 570 1648, WhatsApp +971 50 729 2294), and collect the card there after at least 3 working days <sup>[220](#o220), [250](#o250)</sup>.
-   - **Abu Dhabi:** pay the AED 200 into the Embassy's or labour wing's bank account and hand in the application, papers and receipt; the labour wing grants membership after checking <sup>[251](#o251)</sup>.
+   - **Dubai:** pay in cash at the Consulate's service centre, Foshwa Global, No. 3 Reem Residency, Umm Hurair, Karama, Dubai (+971 4 570 1648, WhatsApp +971 50 729 2294), and collect the card there after at least 3 working days <sup>[221](#o221), [251](#o251)</sup>.
+   - **Abu Dhabi:** pay the AED 200 into the Embassy's or labour wing's bank account and hand in the application, papers and receipt; the labour wing grants membership after checking <sup>[252](#o252)</sup>.
 
-3. If you lose the card, download it again from wewb.gov.bd with your passport number <sup>[220](#o220)</sup>.
+3. If you lose the card, download it again from wewb.gov.bd with your passport number <sup>[221](#o221)</sup>.
 
 > **Need to know**
 > - How long does Welfare Board membership bought in the UAE last, and how is it renewed?
-> - Does the Tk 3 lakh death grant cover a member who went to the UAE on a visit visa, given the Consulate's page says it is for workers who went legally <sup>[220](#o220)</sup> while the Board says clearance or membership <sup>[248](#o248)</sup>?
+> - Does the Tk 3 lakh death grant cover a member who went to the UAE on a visit visa, given the Consulate's page says it is for workers who went legally <sup>[221](#o221)</sup> while the Board says clearance or membership <sup>[249](#o249)</sup>?
 
 <a id="if-you-are-injured-or-fall-ill-at-work"></a>
 
@@ -2568,35 +2568,35 @@ You'll need <sup>[220](#o220)</sup>:
 
 #### 24.2.1 In the UAE
 
-1. <a id="in-the-uae-item-1"></a>**Get treatment** at any government or private facility; the employer pays all of it, including hospital, surgery, tests, medicine, rehabilitation, artificial limbs and transport, until you recover or a disability is confirmed <sup>[79 (2022)](#o79), [252](#o252)</sup>. Accidents on the usual route to or from work count <sup>[252](#o252)</sup>.
-2. <a id="in-the-uae-item-2"></a>**Make sure it is reported.** The employer must report to MOHRE within 48 hours, via its website, app or service centre <sup>[252](#o252), [119](#o119)</sup>. If it does not, call MOHRE on 600590000 or its toll-free Labour Claims and Advisory Centre, 80084 <sup>[253](#o253), [145](#o145)</sup>.
-3. <a id="in-the-uae-item-3"></a>**Pay while off.** Full wage up to 6 months, then half wage up to 6 more <sup>[252](#o252)</sup>.
-4. <a id="in-the-uae-item-4"></a>**Compensation**, due within 10 days of the medical report <sup>[252](#o252)</sup>:
-   - total permanent disability: 24 months' basic wage, AED 18,000 to 200,000 <sup>[252](#o252)</sup>;
-   - partial: the disability percentage in Cabinet Resolution 33 of 2022 times that amount, same limits <sup>[252](#o252)</sup>.
+1. <a id="in-the-uae-item-1"></a>**Get treatment** at any government or private facility; the employer pays all of it, including hospital, surgery, tests, medicine, rehabilitation, artificial limbs and transport, until you recover or a disability is confirmed <sup>[79 (2022)](#o79), [253](#o253)</sup>. Accidents on the usual route to or from work count <sup>[253](#o253)</sup>.
+2. <a id="in-the-uae-item-2"></a>**Make sure it is reported.** The employer must report to MOHRE within 48 hours, via its website, app or service centre <sup>[253](#o253), [120](#o120)</sup>. If it does not, call MOHRE on 600590000 or its toll-free Labour Claims and Advisory Centre, 80084 <sup>[254](#o254), [146](#o146)</sup>.
+3. <a id="in-the-uae-item-3"></a>**Pay while off.** Full wage up to 6 months, then half wage up to 6 more <sup>[253](#o253)</sup>.
+4. <a id="in-the-uae-item-4"></a>**Compensation**, due within 10 days of the medical report <sup>[253](#o253)</sup>:
+   - total permanent disability: 24 months' basic wage, AED 18,000 to 200,000 <sup>[253](#o253)</sup>;
+   - partial: the disability percentage in Cabinet Resolution 33 of 2022 times that amount, same limits <sup>[253](#o253)</sup>.
 
-   Lost if the injury was self-inflicted, under alcohol or drugs, from a deliberate safety breach, or if you refused treatment <sup>[252](#o252)</sup>.
-5. <a id="in-the-uae-item-5"></a>**If the employer will not pay,** file a MOHRE labour complaint ([If you aren't paid](#if-you-arent-paid)) <sup>[142](#o142)</sup>. The Abu Dhabi labour wing visits workers in hospital and records what each needs to fly home (an escort, a stretcher or wheelchair, a ticket from the sponsor or the Embassy) <sup>[66](#o66), [254](#o254)</sup>.
+   Lost if the injury was self-inflicted, under alcohol or drugs, from a deliberate safety breach, or if you refused treatment <sup>[253](#o253)</sup>.
+5. <a id="in-the-uae-item-5"></a>**If the employer will not pay,** file a MOHRE labour complaint ([If you aren't paid](#if-you-arent-paid)) <sup>[143](#o143)</sup>. The Abu Dhabi labour wing visits workers in hospital and records what each needs to fly home (an escort, a stretcher or wheelchair, a ticket from the sponsor or the Embassy) <sup>[66](#o66), [255](#o255)</sup>.
 
 <a id="in-bangladesh"></a>
 
 #### 24.2.2 In Bangladesh
 
-1. <a id="in-bangladesh-item-1"></a>**Going home injured.** On your or your family's application, with proof of clearance or membership and a passport copy, the Welfare Board asks the mission to bring you home <sup>[255](#o255)</sup>. The Board's ambulance at Dhaka and Chattogram airports is free on request (Dhaka desk +8802 8901040, 01404 413388) <sup>[256](#o256)</sup>.
-2. <a id="in-bangladesh-item-2"></a>**Treatment money in Bangladesh.** A returnee with clearance or membership who is injured, sick or disabled can get up to Tk 2 lakh; the family applies within 1 year of return through the Board's web portal, the district probashi kallyan (migrant welfare) centre or the Board <sup>[249](#o249), [244](#o244)</sup>.
+1. <a id="in-bangladesh-item-1"></a>**Going home injured.** On your or your family's application, with proof of clearance or membership and a passport copy, the Welfare Board asks the mission to bring you home <sup>[256](#o256)</sup>. The Board's ambulance at Dhaka and Chattogram airports is free on request (Dhaka desk +8802 8901040, 01404 413388) <sup>[257](#o257)</sup>.
+2. <a id="in-bangladesh-item-2"></a>**Treatment money in Bangladesh.** A returnee with clearance or membership who is injured, sick or disabled can get up to Tk 2 lakh; the family applies within 1 year of return through the Board's web portal, the district probashi kallyan (migrant welfare) centre or the Board <sup>[250](#o250), [245](#o245)</sup>.
 
-   You'll need <sup>[249](#o249), [244](#o244)</sup>:
+   You'll need <sup>[250](#o250), [245](#o245)</sup>:
    - medical reports and prescriptions;
    - a bank statement;
    - a passport copy and a copy of its arrival stamp;
    - proof of clearance or membership;
    - one 6R (6 by 8 inch) colour photo of the worker.
 
-   A Board committee checks the case by WhatsApp video call; free; up to 60 working days after all papers are in <sup>[249](#o249), [244](#o244)</sup>.
-3. <a id="in-bangladesh-item-3"></a>**Insurance.** For workers who left with clearance from 1 January 2023, it pays Tk 10 lakh for total permanent disability and 10% to 90% of that for partial permanent disability <sup>[257](#o257), [37](#o37)</sup>; claim through the Board (see ["Claiming the BMET insurance (Jiban Bima)"](#claiming-the-bmet-insurance-jiban-bima)).
+   A Board committee checks the case by WhatsApp video call; free; up to 60 working days after all papers are in <sup>[250](#o250), [245](#o245)</sup>.
+3. <a id="in-bangladesh-item-3"></a>**Insurance.** For workers who left with clearance from 1 January 2023, it pays Tk 10 lakh for total permanent disability and 10% to 90% of that for partial permanent disability <sup>[258](#o258), [37](#o37)</sup>; claim through the Board (see ["Claiming the BMET insurance (Jiban Bima)"](#claiming-the-bmet-insurance-jiban-bima)).
 
 > **Need to know**
-> - Is the treatment grant Tk 2 lakh (Welfare Board <sup>[249](#o249)</sup>) or Tk 1 lakh (Dubai Consulate's page <sup>[220](#o220)</sup>)?
+> - Is the treatment grant Tk 2 lakh (Welfare Board <sup>[250](#o250)</sup>) or Tk 1 lakh (Dubai Consulate's page <sup>[221](#o221)</sup>)?
 
 <a id="if-a-worker-dies"></a>
 
@@ -2607,7 +2607,7 @@ You'll need <sup>[220](#o220)</sup>:
 #### 24.3.1 In the UAE
 
 1. <a id="in-the-uae-1-item-1"></a>**Police and death certificate.** A death outside hospital goes to the police, who arrange a post-mortem; the body is released with the prosecutor's permission <sup>[N122](#n122)</sup>. The death certificate is issued on the police registration, the hospital's death notification, passport and Emirates ID <sup>[N122](#n122)</sup>.
-2. <a id="in-the-uae-1-item-2"></a>**Consulate NOC.** The Embassy (Abu Dhabi) or Consulate (Dubai) issues the no-objection certificate (NOC) for the body <sup>[258](#o258), [259](#o259)</sup>. The Dubai Consulate's is free and issued the same day, Room 14, 9 am to 3 pm Monday to Thursday, 9 to 11:30 am Friday; hotline +971 50 816 8253 (WhatsApp only) <sup>[259](#o259)</sup>. The employer, sponsor, a colleague or a relative in the UAE applies with <sup>[259](#o259)</sup>:
+2. <a id="in-the-uae-1-item-2"></a>**Consulate NOC.** The Embassy (Abu Dhabi) or Consulate (Dubai) issues the no-objection certificate (NOC) for the body <sup>[259](#o259), [260](#o260)</sup>. The Dubai Consulate's is free and issued the same day, Room 14, 9 am to 3 pm Monday to Thursday, 9 to 11:30 am Friday; hotline +971 50 816 8253 (WhatsApp only) <sup>[260](#o260)</sup>. The employer, sponsor, a colleague or a relative in the UAE applies with <sup>[260](#o260)</sup>:
 
    - the death certificate and the deceased's passport (originals and copies) and Emirates ID copy;
    - the death notification or medical report;
@@ -2616,9 +2616,9 @@ You'll need <sup>[220](#o220)</sup>:
    - the family's contacts in Bangladesh, and the name and number of the person receiving the body at the airport;
    - proof that all money owed to the worker has been paid to the nominee.
 
-   In Abu Dhabi the Embassy also asks for the cargo booking, the final settlement from the employer by cash or cheque in the Embassy's name (or sent to the heirs with the remittance copy), the NID copy of the airport receiver, and a Welfare Board letter or the heirs' application recommended by the local chairman <sup>[258](#o258)</sup>. Abu Dhabi queries: 02 445 8182 or WhatsApp 050 361 4760 <sup>[258](#o258)</sup>.
-3. <a id="in-the-uae-1-item-3"></a>**Embalming and flight.** In Dubai, Dubai Health's service needs the death certificate, notification, police letter, embassy letter, airline ticket and passport copy <sup>[260](#o260)</sup>; fees: embalming AED 1,020, ambulance AED 220, body-handling company AED 1,840, typing AED 52.50 <sup>[260](#o260)</sup>. The employer pays all costs of preparing and sending the body home if the family asks <sup>[12 (2021)](#o12)</sup>.
-4. <a id="in-the-uae-1-item-4"></a>**Money owed.** Within 10 days the employer must give the family all wages, dues and gratuity <sup>[12 (2021)](#o12)</sup>; a worker can name a family member in writing to receive them <sup>[12 (2021)](#o12)</sup>. For a work death the family also gets 24 months' basic wage, AED 18,000 to 200,000 <sup>[252](#o252)</sup>. The settlement can be paid to the Embassy or straight to the heirs <sup>[258](#o258)</sup>; the labour wing recovers death compensation from companies and courts <sup>[66](#o66)</sup>. Unpaid amounts up to AED 20,000 can come from the worker protection insurance <sup>[126](#o126)</sup>.
+   In Abu Dhabi the Embassy also asks for the cargo booking, the final settlement from the employer by cash or cheque in the Embassy's name (or sent to the heirs with the remittance copy), the NID copy of the airport receiver, and a Welfare Board letter or the heirs' application recommended by the local chairman <sup>[259](#o259)</sup>. Abu Dhabi queries: 02 445 8182 or WhatsApp 050 361 4760 <sup>[259](#o259)</sup>.
+3. <a id="in-the-uae-1-item-3"></a>**Embalming and flight.** In Dubai, Dubai Health's service needs the death certificate, notification, police letter, embassy letter, airline ticket and passport copy <sup>[261](#o261)</sup>; fees: embalming AED 1,020, ambulance AED 220, body-handling company AED 1,840, typing AED 52.50 <sup>[261](#o261)</sup>. The employer pays all costs of preparing and sending the body home if the family asks <sup>[12 (2021)](#o12)</sup>.
+4. <a id="in-the-uae-1-item-4"></a>**Money owed.** Within 10 days the employer must give the family all wages, dues and gratuity <sup>[12 (2021)](#o12)</sup>; a worker can name a family member in writing to receive them <sup>[12 (2021)](#o12)</sup>. For a work death the family also gets 24 months' basic wage, AED 18,000 to 200,000 <sup>[253](#o253)</sup>. The settlement can be paid to the Embassy or straight to the heirs <sup>[259](#o259)</sup>; the labour wing recovers death compensation from companies and courts <sup>[66](#o66)</sup>. Unpaid amounts up to AED 20,000 can come from the worker protection insurance <sup>[127](#o127)</sup>.
 
 > **Need to know**
 > - How long does the Embassy take to pay a recovered death settlement to the family, and through which channel?
@@ -2627,14 +2627,14 @@ You'll need <sup>[220](#o220)</sup>:
 
 #### 24.3.2 The family in Bangladesh
 
-These steps are for the family in Bangladesh. The Dubai Consulate handled 213 body repatriations from January to June 2026 <sup>[231](#o231)</sup>.
+These steps are for the family in Bangladesh. The Dubai Consulate handled 213 body repatriations from January to June 2026 <sup>[232](#o232)</sup>.
 
 1. <a id="the-family-in-bangladesh-item-1"></a>**Ask the Welfare Board to bring the body home.** Call 16135 (from abroad +8809610102030) <sup>[75](#o75)</sup>. Then apply in one of these ways, even if the worker had no clearance or membership:
-   - on myGov, service "Application to bring home a migrant worker's body", with a myGov account (register with your mobile number at idp-v2.live.mygov.bd/registration), the worker's passport and any clearance or membership; a tracking number comes by SMS; free; up to 35 working days <sup>[261](#o261)</sup>; or
-   - to the Ministry of Expatriates' Welfare, aswelfare@probashi.gov.bd, which also handles irregular and undocumented workers, describing what happened and the cause of death, with proof the person was a migrant worker (passport, work permit, BMET smart card, Emirates ID) and the death certificate; free; 7 working days <sup>[242](#o242)</sup>.
-2. <a id="the-family-in-bangladesh-item-2"></a>**Home or burial in the UAE.** The Board passes the family's choice to the mission <sup>[262](#o262), [263](#o263)</sup>. For burial in the UAE, apply on myGov, "Application for permission to bury a migrant worker's body in the destination country", with the worker's passport or visa copy, any clearance or membership, the district office's investigation report and a certificate signed by all heirs on the union parishad (rural council) chairman's letterhead; free; 3 working days <sup>[264](#o264)</sup>. The Abu Dhabi Embassy needs the family's no-objection certificate sent through the Welfare Board or the foreign ministry <sup>[258](#o258)</sup>.
-3. <a id="the-family-in-bangladesh-item-3"></a>**The UAE side.** The NOC for the body and its papers are in "If a worker dies", "In the UAE", item 2. The Board forwards the family's request within 3-5 working days and the labour wing takes about 30 <sup>[261](#o261)</sup>.
-4. <a id="the-family-in-bangladesh-item-4"></a>**At the airport.** The Board's desk gives a Tk 35,000 cheque for transport and burial, collectable within 3 months, and a free ambulance <sup>[265](#o265), [256](#o256)</sup>. You'll need <sup>[266](#o266)</sup>:
+   - on myGov, service "Application to bring home a migrant worker's body", with a myGov account (register with your mobile number at idp-v2.live.mygov.bd/registration), the worker's passport and any clearance or membership; a tracking number comes by SMS; free; up to 35 working days <sup>[262](#o262)</sup>; or
+   - to the Ministry of Expatriates' Welfare, aswelfare@probashi.gov.bd, which also handles irregular and undocumented workers, describing what happened and the cause of death, with proof the person was a migrant worker (passport, work permit, BMET smart card, Emirates ID) and the death certificate; free; 7 working days <sup>[243](#o243)</sup>.
+2. <a id="the-family-in-bangladesh-item-2"></a>**Home or burial in the UAE.** The Board passes the family's choice to the mission <sup>[263](#o263), [264](#o264)</sup>. For burial in the UAE, apply on myGov, "Application for permission to bury a migrant worker's body in the destination country", with the worker's passport or visa copy, any clearance or membership, the district office's investigation report and a certificate signed by all heirs on the union parishad (rural council) chairman's letterhead; free; 3 working days <sup>[265](#o265)</sup>. The Abu Dhabi Embassy needs the family's no-objection certificate sent through the Welfare Board or the foreign ministry <sup>[259](#o259)</sup>.
+3. <a id="the-family-in-bangladesh-item-3"></a>**The UAE side.** The NOC for the body and its papers are in "If a worker dies", "In the UAE", item 2. The Board forwards the family's request within 3-5 working days and the labour wing takes about 30 <sup>[262](#o262)</sup>.
+4. <a id="the-family-in-bangladesh-item-4"></a>**At the airport.** The Board's desk gives a Tk 35,000 cheque for transport and burial, collectable within 3 months, and a free ambulance <sup>[266](#o266), [257](#o257)</sup>. You'll need <sup>[267](#o267)</sup>:
    - the worker's passport copy;
    - a heirship (warish) certificate from the union parishad chairman, mayor or city councillor;
    - the NID of the wife, father or mother;
@@ -2642,9 +2642,9 @@ These steps are for the family in Bangladesh. The Dubai Consulate handled 213 bo
    - the NOC;
    - the original air waybill;
    - proof of clearance or membership, if any.
-5. <a id="the-family-in-bangladesh-item-5"></a>**The Tk 3 lakh Welfare Board grant,** for the family of a worker with clearance or membership who died in the UAE, the country of the clearance <sup>[248](#o248)</sup>. If the family took the airport cheque, no application is needed; after burial in the UAE, apply within 1 year of the death to the Board's Director General or through the district office <sup>[248](#o248)</sup>. It goes to the spouse, children and parents; for an unmarried worker with no living parents, to full siblings <sup>[248](#o248)</sup>.
+5. <a id="the-family-in-bangladesh-item-5"></a>**The Tk 3 lakh Welfare Board grant,** for the family of a worker with clearance or membership who died in the UAE, the country of the clearance <sup>[249](#o249)</sup>. If the family took the airport cheque, no application is needed; after burial in the UAE, apply within 1 year of the death to the Board's Director General or through the district office <sup>[249](#o249)</sup>. It goes to the spouse, children and parents; for an unmarried worker with no living parents, to full siblings <sup>[249](#o249)</sup>.
 
-   You'll need <sup>[248](#o248)</sup>:
+   You'll need <sup>[249](#o249)</sup>:
    - a family-members certificate on the letterhead of the union parishad chairman, mayor or city councillor, countersigned by the UNO (Upazila Nirbahi Officer) or, in a city corporation, the regional executive officer;
    - an indemnity, undertaking and authorisation on Tk 400 non-judicial stamp paper, countersigned the same way (samples on wewb.gov.bd);
    - the NOC or death certificate copy;
@@ -2652,14 +2652,14 @@ These steps are for the family in Bangladesh. The Dubai Consulate handled 213 bo
    - each family member's colour photo, attested by the chairman and the district welfare centre;
    - the worker's passport copy.
 
-   Paid by bank transfer (BEFTN, the Bangladesh Electronic Funds Transfer Network) with an SMS, within 60 working days of all papers reaching the Board <sup>[248](#o248), [244](#o244)</sup>.
-6. <a id="the-family-in-bangladesh-item-6"></a>**The insurance:** Tk 10 lakh for a death within 5 years of the smart card date, for workers who left with clearance on or after 1 January 2023 <sup>[257](#o257), [244](#o244)</sup>.
+   Paid by bank transfer (BEFTN, the Bangladesh Electronic Funds Transfer Network) with an SMS, within 60 working days of all papers reaching the Board <sup>[249](#o249), [245](#o245)</sup>.
+6. <a id="the-family-in-bangladesh-item-6"></a>**The insurance:** Tk 10 lakh for a death within 5 years of the smart card date, for workers who left with clearance on or after 1 January 2023 <sup>[258](#o258), [245](#o245)</sup>.
 
    > **Need to know**
    > - Are workers who left between 1 January and 11 March 2023 covered, since BMET's leaflet gives the start as 12 March 2023 <sup>[37](#o37)</sup>?
    > - Does Welfare Board membership bought in the UAE include the Tk 10 lakh death insurance, or a different sum?
 
-7. <a id="the-family-in-bangladesh-item-7"></a>**UAE compensation and dues.** When the mission reports that compensation, unpaid wages or end-of-service benefits may be due, the Welfare Board asks the family for a power of attorney and papers (with free help from its legal cell), sends them to the mission and follows the case; it pays the heirs within 60 working days of having the papers and the money <sup>[267](#o267), [244](#o244)</sup>. The Abu Dhabi labour wing recovers death compensation from courts, companies and sponsors <sup>[66](#o66)</sup>. The family can also write to the Ministry, aswelfare@probashi.gov.bd, which writes to the mission and the Board within 7 working days <sup>[242](#o242)</sup>.
+7. <a id="the-family-in-bangladesh-item-7"></a>**UAE compensation and dues.** When the mission reports that compensation, unpaid wages or end-of-service benefits may be due, the Welfare Board asks the family for a power of attorney and papers (with free help from its legal cell), sends them to the mission and follows the case; it pays the heirs within 60 working days of having the papers and the money <sup>[268](#o268), [245](#o245)</sup>. The Abu Dhabi labour wing recovers death compensation from courts, companies and sponsors <sup>[66](#o66)</sup>. The family can also write to the Ministry, aswelfare@probashi.gov.bd, which writes to the mission and the Board within 7 working days <sup>[243](#o243)</sup>.
 
    On 9 March 2026 the expatriates' welfare minister said the government would arrange financial help for the families of migrants killed in the war, and the senior secretary said compensation could be arranged once the war situation normalised <sup>[N117](#n117)</sup>.
 
@@ -2682,41 +2682,41 @@ These steps are for the family in Bangladesh. The Dubai Consulate handled 213 bo
 
 ### 24.4 If you lose the job
 
-- **Last pay.** Within 14 days of the job ending the employer must pay all wages, unused leave and gratuity (see "Leaving at the end of the job" and "Gratuity (end-of-service pay)") <sup>[127](#o127), [118](#o118)</sup>.
+- **Last pay.** Within 14 days of the job ending the employer must pay all wages, unused leave and gratuity (see "Leaving at the end of the job" and "Gratuity (end-of-service pay)") <sup>[128](#o128), [119](#o119)</sup>.
 - **Time to stay.** Once the residence is cancelled an ordinary worker has 30 days' grace to leave or change status, 90 days for a skilled worker at MOHRE level 1-3 <sup>[41](#o41)</sup>; after that see ["Going home without valid papers"](#going-home-without-valid-papers).
 - **A new job.** You may work for another employer once the contract has ended lawfully or was ended by the employer without your fault <sup>[15](#o15)</sup>, but transfers for Bangladeshis have been restricted since July 2024 (see ["If you want to change employer"](#if-you-want-to-change-employer)) <sup>[N15](#n15)</sup>.
 
-UAE unemployment insurance (ILOE, Involuntary Loss of Employment) pays 60% of your average basic salary, up to AED 10,000 a month, for up to 3 months, if you claim within 30 days of the job ending <sup>[268](#o268), [45](#o45)</sup>.
+UAE unemployment insurance (ILOE, Involuntary Loss of Employment) pays 60% of your average basic salary, up to AED 10,000 a month, for up to 3 months, if you claim within 30 days of the job ending <sup>[269](#o269), [45](#o45)</sup>.
 
 You qualify if you subscribed for 12 months in a row, paid every premium, were not resigning or dismissed for discipline, have no open absence report, and are still in the UAE <sup>[45](#o45)</sup>.
 
-You'll need <sup>[268](#o268), [269](#o269)</sup>:
+You'll need <sup>[269](#o269), [270](#o270)</sup>:
 - Emirates ID and unified or work permit number;
 - a UAE mobile number and date of birth;
 - contract, termination letter, residence cancellation, bank statement, any labour complaint.
 
-1. Cancel the work permit first, as ILOE advises <sup>[268](#o268)</sup>.
-2. Within 30 days of the job ending (or of the labour dispute ending), go to diniloe.ae/nsure ("Submit your claim" on iloe.ae), the ILOE app, or call 600599555 <sup>[45](#o45), [125](#o125)</sup>.
-3. Log in with Emirates ID and mobile, enter the OTP, click Claim Submission, confirm the date and reason, upload papers <sup>[269](#o269)</sup>.
-4. Choose bank transfer (IBAN) or an exchange house <sup>[269](#o269)</sup>.
+1. Cancel the work permit first, as ILOE advises <sup>[269](#o269)</sup>.
+2. Within 30 days of the job ending (or of the labour dispute ending), go to diniloe.ae/nsure ("Submit your claim" on iloe.ae), the ILOE app, or call 600599555 <sup>[45](#o45), [126](#o126)</sup>.
+3. Log in with Emirates ID and mobile, enter the OTP, click Claim Submission, confirm the date and reason, upload papers <sup>[270](#o270)</sup>.
+4. Choose bank transfer (IBAN) or an exchange house <sup>[270](#o270)</sup>.
 
-What you get back: the monthly payout, worked out on your average basic salary of the last 6 months, paid within two weeks <sup>[268](#o268), [45](#o45)</sup>; stops if you start a new job; at most 12 monthly payments in a working life <sup>[45](#o45), [270](#o270)</sup>.
+What you get back: the monthly payout, worked out on your average basic salary of the last 6 months, paid within two weeks <sup>[269](#o269), [45](#o45)</sup>; stops if you start a new job; at most 12 monthly payments in a working life <sup>[45](#o45), [271](#o271)</sup>.
 
 > **Need to know**
 > - What share of ILOE claims by low-wage workers are paid, and what are the common rejection reasons?
 
-**Insurance:** coming home within 6 months of going, after losing the job, pays Tk 50,000 to workers who left with clearance from 1 January 2023 <sup>[257](#o257), [244](#o244), [37](#o37)</sup> (see ["Claiming the BMET insurance (Jiban Bima)"](#claiming-the-bmet-insurance-jiban-bima)).
+**Insurance:** coming home within 6 months of going, after losing the job, pays Tk 50,000 to workers who left with clearance from 1 January 2023 <sup>[258](#o258), [245](#o245), [37](#o37)</sup> (see ["Claiming the BMET insurance (Jiban Bima)"](#claiming-the-bmet-insurance-jiban-bima)).
 
 <a id="claiming-the-bmet-insurance-jiban-bima"></a>
 
 ### 24.5 Claiming the BMET insurance (Jiban Bima)
 
-1. <a id="claiming-the-bmet-insurance-jiban-bima-item-1"></a>**Call 16135** (+8809610102030 from abroad); the Welfare Board helps claim the insurance bought at BMET clearance from Jiban Bima Corporation, the state life insurer <sup>[247](#o247), [75](#o75)</sup>.
-2. <a id="claiming-the-bmet-insurance-jiban-bima-item-2"></a>**Apply.** For a death, nothing is needed if the body came through the airport desk; after burial abroad or a death after return, apply at portal.wewb.gov.bd or at the Board <sup>[244](#o244)</sup>. For disability or a lost job, apply to the Board's welfare section <sup>[244](#o244)</sup>:
+1. <a id="claiming-the-bmet-insurance-jiban-bima-item-1"></a>**Call 16135** (+8809610102030 from abroad); the Welfare Board helps claim the insurance bought at BMET clearance from Jiban Bima Corporation, the state life insurer <sup>[248](#o248), [75](#o75)</sup>.
+2. <a id="claiming-the-bmet-insurance-jiban-bima-item-2"></a>**Apply.** For a death, nothing is needed if the body came through the airport desk; after burial abroad or a death after return, apply at portal.wewb.gov.bd or at the Board <sup>[245](#o245)</sup>. For disability or a lost job, apply to the Board's welfare section <sup>[245](#o245)</sup>:
    - disability: Deputy Director, +88 02 48317085, 01321-158354, dd.welfare2@wewb.gov.bd;
    - lost job: Assistant Director, 01712-107301, jahanwewb@gmail.com.
-3. <a id="claiming-the-bmet-insurance-jiban-bima-item-3"></a>**You'll need:** proof of clearance or membership and a passport copy, with departure and arrival stamps for a lost job; for disability, medical papers and a 6R colour photo of the disabled part of the body <sup>[247](#o247), [244](#o244)</sup>. Free; 30 working days <sup>[244](#o244)</sup>.
-4. <a id="claiming-the-bmet-insurance-jiban-bima-item-4"></a>**If it stalls,** complain in this order <sup>[244](#o244)</sup>:
+3. <a id="claiming-the-bmet-insurance-jiban-bima-item-3"></a>**You'll need:** proof of clearance or membership and a passport copy, with departure and arrival stamps for a lost job; for disability, medical papers and a 6R colour photo of the disabled part of the body <sup>[248](#o248), [245](#o245)</sup>. Free; 30 working days <sup>[245](#o245)</sup>.
+4. <a id="claiming-the-bmet-insurance-jiban-bima-item-4"></a>**If it stalls,** complain in this order <sup>[245](#o245)</sup>:
    1. the Board's grievance officer, +88 02 55138267, 01684-501891, azizwelfare@gmail.com (30 working days);
    2. the Ministry's Joint Secretary (Administration), +88 02 41030261, jsadmin@probashi.gov.bd (20 working days);
    3. grs.gov.bd, the Cabinet Division's grievance system.
@@ -2725,26 +2725,26 @@ What you get back: the monthly payout, worked out on your average basic salary o
 
 ## 25 Coming home
 
-- **Cancel the visa properly.** The employer cancels the residence permit through ICP (AED 50 application plus AED 100 smart-services fee); a domestic worker's residence is cancelled through MOHRE or the Domestic Work Bundle <sup>[41](#o41)</sup>. Within 14 days of the job ending the employer must pay all wages, unused leave and gratuity ([Leaving at the end of the job](#leaving-at-the-end-of-the-job)) <sup>[127](#o127), [118](#o118)</sup>. The Dubai Consulate has a "Final Settlement" form and a complaint format on bcgdubai.gov.bd, "Download Forms" <sup>[232 (2024)](#o232)</sup>. After cancellation you have the grace period in "Going home without valid papers" to leave <sup>[41](#o41)</sup>.
-- **Check for bans before you buy the ticket:** travel bans (Dubai Police service; see [Going home without valid papers](#going-home-without-valid-papers), [Step 2: Settle fines and status](#step-2-settle-fines-and-status)) and fines <sup>[237](#o237), [235](#o235)</sup>.
-- **Leaving the UAE with cash.** Declare more than AED 60,000 (about Tk 20.4 lakh) in cash, other currencies, cheques, gold or precious stones to ICP, online at declare.customs.ae or on the Afseh app <sup>[271](#o271)</sup>.
+- **Cancel the visa properly.** The employer cancels the residence permit through ICP (AED 50 application plus AED 100 smart-services fee); a domestic worker's residence is cancelled through MOHRE or the Domestic Work Bundle <sup>[41](#o41)</sup>. Within 14 days of the job ending the employer must pay all wages, unused leave and gratuity ([Leaving at the end of the job](#leaving-at-the-end-of-the-job)) <sup>[128](#o128), [119](#o119)</sup>. The Dubai Consulate has a "Final Settlement" form and a complaint format on bcgdubai.gov.bd, "Download Forms" <sup>[233 (2024)](#o233)</sup>. After cancellation you have the grace period in "Going home without valid papers" to leave <sup>[41](#o41)</sup>.
+- **Check for bans before you buy the ticket:** travel bans (Dubai Police service; see [Going home without valid papers](#going-home-without-valid-papers), [Step 2: Settle fines and status](#step-2-settle-fines-and-status)) and fines <sup>[238](#o238), [236](#o236)</sup>.
+- **Leaving the UAE with cash.** Declare more than AED 60,000 (about Tk 20.4 lakh) in cash, other currencies, cheques, gold or precious stones to ICP, online at declare.customs.ae or on the Afseh app <sup>[272](#o272)</sup>.
 - **Customs in Bangladesh.**
-  - Duty-free: 65 kg of baggage, 2 used phones and 1 new phone a year, and once a year, if declared, 100 g of gold or 200 g of silver jewellery (no more than 12 pieces of one type) <sup>[272](#o272)</sup>.
-  - Once a year you may bring a declared gold bar up to 117 g (10 tola; duty Tk 5,000 per tola) or a silver bar up to 234 g; gold over 117 g is confiscated, and a passenger carrying undeclared gold is arrested and faces a criminal case <sup>[272](#o272), [273](#o273)</sup>.
-  - No alcohol on a Bangladeshi passport <sup>[272](#o272)</sup>.
-  - Declare foreign currency over USD 10,000 on the FMJ form <sup>[273](#o273)</sup>.
-  - Customs emergency line: +88 01319-056591 <sup>[273](#o273)</sup>.
+  - Duty-free: 65 kg of baggage, 2 used phones and 1 new phone a year, and once a year, if declared, 100 g of gold or 200 g of silver jewellery (no more than 12 pieces of one type) <sup>[273](#o273)</sup>.
+  - Once a year you may bring a declared gold bar up to 117 g (10 tola; duty Tk 5,000 per tola) or a silver bar up to 234 g; gold over 117 g is confiscated, and a passenger carrying undeclared gold is arrested and faces a criminal case <sup>[273](#o273), [274](#o274)</sup>.
+  - No alcohol on a Bangladeshi passport <sup>[273](#o273)</sup>.
+  - Declare foreign currency over USD 10,000 on the FMJ form <sup>[274](#o274)</sup>.
+  - Customs emergency line: +88 01319-056591 <sup>[274](#o274)</sup>.
 - **A free ticket for carrying something.** In April 2025 two Sylhet men returning from Dubai, Shajahan and Alim, were arrested at Dhaka and Sylhet airports and jailed in a Special Powers Act case after customs burned their clothes to recover more than 4 kg of gold <sup>[N129](#n129)</sup>. According to investigators, Shajahan (38, in Dubai four years) wanted to go home for gallbladder surgery that would cost over Tk 2 lakh in Dubai; one Ziaur Rahman offered to pay his travel if he carried "valuables" <sup>[N129](#n129)</sup>. The two men sent photos of themselves and their passports to Ziaur's WhatsApp; he bought their tickets, and in a fifth-floor room in Deira gave them three underpants and three vests to wear, saying his people at the airport would find them <sup>[N129](#n129)</sup>. The clothes were coated with gold <sup>[N129](#n129)</sup>. Police call Ziaur one of the smuggling ringleaders <sup>[N129](#n129)</sup>.
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports give food and water to people returning from jail or on an outpass, money to workers coming back from war, disaster or lay-off, help with customs and lost luggage, and take complaints of abuse or cheating <sup>[266](#o266)</sup>. Women returning within a year after abuse or fraud get Tk 5,000 cash <sup>[21](#o21)</sup>. Dhaka desk +8802 8901040, 01404 413388; Chattogram 01913631797; Sylhet 01558277904 <sup>[256](#o256), [21](#o21)</sup>.
-- **A place to stay.** The Wage Earners' Centre (Lonjonipara, Borua, Khilkhet, Dhaka-1229, near Shahjalal airport): Tk 100 admission, Tk 200 a night; book at wec.wewb.gov.bd or in person with proof of clearance or membership, a passport copy and the ticket; 01310 350555, 01754 715720 (24 hours) <sup>[274](#o274)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi and phone calls and food at up to 30% off with proof of clearance or membership <sup>[275](#o275)</sup>.
-- **If your family needs legal help in Bangladesh, such as protecting its property,** apply to the Welfare Board (directly, through the Deputy Commissioner's expatriate welfare branch or the DEMO); it writes to the local administration <sup>[276](#o276), [220](#o220)</sup>.
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports give food and water to people returning from jail or on an outpass, money to workers coming back from war, disaster or lay-off, help with customs and lost luggage, and take complaints of abuse or cheating <sup>[267](#o267)</sup>. Women returning within a year after abuse or fraud get Tk 5,000 cash <sup>[21](#o21)</sup>. Dhaka desk +8802 8901040, 01404 413388; Chattogram 01913631797; Sylhet 01558277904 <sup>[257](#o257), [21](#o21)</sup>.
+- **A place to stay.** The Wage Earners' Centre (Lonjonipara, Borua, Khilkhet, Dhaka-1229, near Shahjalal airport): Tk 100 admission, Tk 200 a night; book at wec.wewb.gov.bd or in person with proof of clearance or membership, a passport copy and the ticket; 01310 350555, 01754 715720 (24 hours) <sup>[275](#o275)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi and phone calls and food at up to 30% off with proof of clearance or membership <sup>[276](#o276)</sup>.
+- **If your family needs legal help in Bangladesh, such as protecting its property,** apply to the Welfare Board (directly, through the Deputy Commissioner's expatriate welfare branch or the DEMO); it writes to the local administration <sup>[277](#o277), [221](#o221)</sup>.
 
 > **Need to know**
 > - Does Dhaka airport immigration treat a returnee on a travel permit (outpass) differently, and do they keep the permit?
 
-- **Business loan:** PKB's rehabilitation loan, up to Tk 50 lakh (Tk 3 lakh without collateral), 9% over up to 10 years, at the branch for the project's area with a trade licence and return papers <sup>[277](#o277)</sup>; fees 0.5% processing (max Tk 15,000) and 0.5% documentation <sup>[277](#o277)</sup>.
+- **Business loan:** PKB's rehabilitation loan, up to Tk 50 lakh (Tk 3 lakh without collateral), 9% over up to 10 years, at the branch for the project's area with a trade licence and return papers <sup>[278](#o278)</sup>; fees 0.5% processing (max Tk 15,000) and 0.5% documentation <sup>[278](#o278)</sup>.
 - **Help given to the 2024 protesters sent back:** BRAC's migration programme paid the transport of 26 returning on 13 September 2024 (31 had come in three earlier batches) through the airport welfare desk, and said it and the Welfare Board would give psychosocial and economic reintegration support <sup>[N130 (2024)](#n130)</sup>. On 28 December 2024, 186 of them got Tk 50,000 cheques each from the Welfare Board; the expatriates' welfare adviser said they would get top priority when BOESL (Bangladesh Overseas Employment and Services Limited, the state recruiting agency) sends workers, and that 60 had already asked PKB (Probashi Kallyan Bank) for loans <sup>[N39 (2024)](#n39)</sup>. One returnee said in February 2025 that they did not get even a glass of water at the airport when sent back <sup>[N41](#n41)</sup>. Six returnees said in August 2025 that they had left unpaid wages, businesses and savings behind, had to protest to get the promised rehabilitation, and had received money in two rounds <sup>[N70](#n70)</sup>. The Welfare Board listed returnees by district and asked what help they wanted: most wanted to go abroad again, those staying wanted business support, and some wanted help repaying old loans <sup>[N70](#n70)</sup>. One, Md Yasin of Noakhali, 13 years in the UAE with a business in Dubai, jailed for a week and home on 28 October 2024, wanted a loan on easy terms to start a business at home <sup>[N70](#n70)</sup>. In June 2025 returnees protested in Dhaka for the release of those still jailed in the UAE and Saudi Arabia and for rehabilitation; they counted 189 back from UAE prisons (the ministry said 188 in August 2025), and organiser Sagir Talukdar said the adviser's promised rehabilitation had not happened <sup>[N71](#n71), [N70](#n70)</sup>. When talks at the Foreign Ministry that day brought only an official's verbal assurance, the protesters announced a hunger strike until death; Talukdar said 25 were held in the UAE's Al Sadr prison <sup>[N131](#n131)</sup>.
-- **BRAC** gives returnees airport help, counselling, money or materials to restart earning, and legal help <sup>[278](#o278)</sup>.
+- **BRAC** gives returnees airport help, counselling, money or materials to restart earning, and legal help <sup>[279](#o279)</sup>.
 
 <a id="contacts"></a>
 
@@ -2754,17 +2754,17 @@ What you get back: the monthly payout, worked out on your average basic salary o
 
 ### 26.1 In the UAE
 
-- **Bangladesh Embassy, Abu Dhabi:** Villa No. 46, 48, Sector-19, Zone-W31, Al Jawwalah Street, Al Saadah Area, P.O. Box 2504; +971 2 446 5100; mission.abudhabi@mofa.gov.bd; facebook.com/BangladeshEmbassyAbuDhabi <sup>[114](#o114)</sup>. Consular and welfare applications Monday to Thursday 9 am to 3 pm (break 1 to 2 pm), Friday 8:30 to 11 am <sup>[279](#o279)</sup>. Emergency numbers given in February 2026: +971 56 611 7215, +971 54 743 9392, +971 50 264 3396 <sup>[N73](#n73)</sup>.
-  - Labour wing: Counsellor (Labour) Mohammad Ullah Khan, counselorabudhabi@probashi.gov.bd, +971 2 446 2745; First Secretary (Labour) Mohammad Ismail, fsabudhabi@probashi.gov.bd, +971 2 445 2216 <sup>[280](#o280)</sup>; Legal Officer Mohammed Rezaul Alam (ext. 331), Welfare Officer Mollah Osman Goni (ext. 209), labourwingauh@gmail.com, direct line +971 2 445 8182 <sup>[132](#o132)</sup>.
-- **Bangladesh Consulate General, Dubai:** Villa No. 36 & 145, Abdulla Hussain Al Malik Villa, 123/3 Street, Abu Hail Road, Al Wuheida, Deira; P.O. Box 4336; +971 4 238 8199, +971 4 265 1116; mission.dubai@mofa.gov.bd <sup>[140](#o140), [234 (2024)](#o234)</sup>. Monday to Thursday 9 am to 3:30 pm, Friday 9 to 11:30 am <sup>[233](#o233)</sup>.
-  - Helplines (WhatsApp text): labour welfare +971 50 816 8253, +971 50 816 8363; consular and passport +971 50 505 5834, during office hours <sup>[234 (2024)](#o234), [231](#o231)</sup>.
-  - Labour wing: Counsellor and Head of Chancery Md Abdus Salam, labour.dubai@mofa.gov.bd; First Secretary (Labour) Shahanaz Parvin, fslabour.dubai@mofa.gov.bd <sup>[245](#o245)</sup>; also counselordubai@probashi.gov.bd and fsdubai@probashi.gov.bd <sup>[281 (2024)](#o281)</sup>.
-- **MOHRE (labour ministry):** 600590000, 24 hours, for labour questions and complaints <sup>[23](#o23), [253](#o253)</sup>; labour-ban checks on the same number 8 am to 8 pm, several languages <sup>[40](#o40)</sup>; Labour Claims and Advisory Centre 80084, toll free <sup>[145](#o145)</sup>.
-- **ICP (federal immigration):** 600522222, +971600522222 from abroad; Street 12, near Al Forsan Resort, Abu Dhabi <sup>[236](#o236)</sup>.
-- **GDRFA Dubai (Amer call centre):** 8005111, amer@gdrfad.gov.ae <sup>[282](#o282)</sup>.
-- **Emergency:** police 999, ambulance 998, civil defence 997 <sup>[253](#o253)</sup>. Dubai Police non-emergency 901 <sup>[237](#o237)</sup>.
-- **Human trafficking:** EWAA (Abu Dhabi shelter) 800 SAVE (800 7283); National Committee to Combat Human Trafficking 8007283; Dubai Police Control Center of Human Trafficking +971 4 608 2347, htccc@dubaipolice.gov.ae <sup>[253](#o253), [165](#o165)</sup>. Dubai Police's human rights directorate gives victims temporary shelter, temporary visas and air tickets home <sup>[165](#o165)</sup>.
-- **Dubai Foundation for Women and Children (shelter for women and children facing abuse or trafficking):** 800111, free, 24 hours <sup>[162](#o162)</sup>.
+- **Bangladesh Embassy, Abu Dhabi:** Villa No. 46, 48, Sector-19, Zone-W31, Al Jawwalah Street, Al Saadah Area, P.O. Box 2504; +971 2 446 5100; mission.abudhabi@mofa.gov.bd; facebook.com/BangladeshEmbassyAbuDhabi <sup>[115](#o115)</sup>. Consular and welfare applications Monday to Thursday 9 am to 3 pm (break 1 to 2 pm), Friday 8:30 to 11 am <sup>[280](#o280)</sup>. Emergency numbers given in February 2026: +971 56 611 7215, +971 54 743 9392, +971 50 264 3396 <sup>[N73](#n73)</sup>.
+  - Labour wing: Counsellor (Labour) Mohammad Ullah Khan, counselorabudhabi@probashi.gov.bd, +971 2 446 2745; First Secretary (Labour) Mohammad Ismail, fsabudhabi@probashi.gov.bd, +971 2 445 2216 <sup>[281](#o281)</sup>; Legal Officer Mohammed Rezaul Alam (ext. 331), Welfare Officer Mollah Osman Goni (ext. 209), labourwingauh@gmail.com, direct line +971 2 445 8182 <sup>[133](#o133)</sup>.
+- **Bangladesh Consulate General, Dubai:** Villa No. 36 & 145, Abdulla Hussain Al Malik Villa, 123/3 Street, Abu Hail Road, Al Wuheida, Deira; P.O. Box 4336; +971 4 238 8199, +971 4 265 1116; mission.dubai@mofa.gov.bd <sup>[141](#o141), [235 (2024)](#o235)</sup>. Monday to Thursday 9 am to 3:30 pm, Friday 9 to 11:30 am <sup>[234](#o234)</sup>.
+  - Helplines (WhatsApp text): labour welfare +971 50 816 8253, +971 50 816 8363; consular and passport +971 50 505 5834, during office hours <sup>[235 (2024)](#o235), [232](#o232)</sup>.
+  - Labour wing: Counsellor and Head of Chancery Md Abdus Salam, labour.dubai@mofa.gov.bd; First Secretary (Labour) Shahanaz Parvin, fslabour.dubai@mofa.gov.bd <sup>[246](#o246)</sup>; also counselordubai@probashi.gov.bd and fsdubai@probashi.gov.bd <sup>[282 (2024)](#o282)</sup>.
+- **MOHRE (labour ministry):** 600590000, 24 hours, for labour questions and complaints <sup>[23](#o23), [254](#o254)</sup>; labour-ban checks on the same number 8 am to 8 pm, several languages <sup>[40](#o40)</sup>; Labour Claims and Advisory Centre 80084, toll free <sup>[146](#o146)</sup>.
+- **ICP (federal immigration):** 600522222, +971600522222 from abroad; Street 12, near Al Forsan Resort, Abu Dhabi <sup>[237](#o237)</sup>.
+- **GDRFA Dubai (Amer call centre):** 8005111, amer@gdrfad.gov.ae <sup>[283](#o283)</sup>.
+- **Emergency:** police 999, ambulance 998, civil defence 997 <sup>[254](#o254)</sup>. Dubai Police non-emergency 901 <sup>[238](#o238)</sup>.
+- **Human trafficking:** EWAA (Abu Dhabi shelter) 800 SAVE (800 7283); National Committee to Combat Human Trafficking 8007283; Dubai Police Control Center of Human Trafficking +971 4 608 2347, htccc@dubaipolice.gov.ae <sup>[254](#o254), [166](#o166)</sup>. Dubai Police's human rights directorate gives victims temporary shelter, temporary visas and air tickets home <sup>[166](#o166)</sup>.
+- **Dubai Foundation for Women and Children (shelter for women and children facing abuse or trafficking):** 800111, free, 24 hours <sup>[163](#o163)</sup>.
 - **Bangladesh's Probashi call centre (24 hours, with a number for calling from abroad) and the Ministry of Expatriates' Welfare:** see In Bangladesh below.
 
 <a id="in-bangladesh-1"></a>
@@ -2772,12 +2772,12 @@ What you get back: the monthly payout, worked out on your average basic salary o
 ### 26.2 In Bangladesh
 
 - **BMET emigration:** Director (Emigration) +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[21](#o21)</sup>; OEP hotline 09614445271 <sup>[54](#o54)</sup>.
-- **Ministry and Welfare Board:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Eskaton Garden, Ramna, Dhaka <sup>[283](#o283), [244](#o244)</sup>.
+- **Ministry and Welfare Board:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Eskaton Garden, Ramna, Dhaka <sup>[284](#o284), [245](#o245)</sup>.
 - **Probashi call centre (Welfare Board), 24 hours:** 16135 in Bangladesh, +8809610102030 from abroad <sup>[75](#o75)</sup>.
-- **Ministry of Expatriates' Welfare:** deaths and compensation aswelfare@probashi.gov.bd <sup>[242](#o242)</sup>; grievance officer adsadmin@probashi.gov.bd, 02-41030224 <sup>[242](#o242)</sup>.
+- **Ministry of Expatriates' Welfare:** deaths and compensation aswelfare@probashi.gov.bd <sup>[243](#o243)</sup>; grievance officer adsadmin@probashi.gov.bd, 02-41030224 <sup>[243](#o243)</sup>.
 - **PKB:** 16238, +880 9677-787878 <sup>[72](#o72)</sup>.
 - **Airport desks:** Chattogram 01913631797, Sylhet 01558277904 <sup>[21](#o21)</sup>.
-- **UAE Embassy, Dhaka:** House 191, Road 69, Gulshan North Avenue, Gulshan-2; +8802222284295; dhakaemb@mofa.gov.ae; 9 am to 4 pm, closed Friday and Saturday <sup>[284](#o284)</sup>.
+- **UAE Embassy, Dhaka:** House 191, Road 69, Gulshan North Avenue, Gulshan-2; +8802222284295; dhakaemb@mofa.gov.ae; 9 am to 4 pm, closed Friday and Saturday <sup>[285](#o285)</sup>.
 
 
 <a id="references"></a>
@@ -2832,14 +2832,14 @@ What you get back: the monthly payout, worked out on your average basic salary o
 42. <a id="o42"></a>UAE Legislation portal (uaelegislation.gov.ae), 5 Sep 2022. [Federal Decree-Law No. 9 of 2022 on Domestic Workers](https://uaelegislation.gov.ae/en/legislations/1593/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 11 Oct 2026: [https://web.archive.org/web/20261011101100/https://uaelegislation.gov.ae/en/legislations/1593/download](https://web.archive.org/web/20261011101100/https://uaelegislation.gov.ae/en/legislations/1593/download). Possibly outdated.
 43. <a id="o43"></a>UAE Government portal (u.ae), 27 Oct 2026. [Recruiting in free zones](https://u.ae/en/information-and-services/business/Doing-business/doing-business-in-free-zones/recruiting-in-free-zones). Accessed 8 Nov 2026.
 44. <a id="o44"></a>Ministry of Human Resources and Emiratisation (MOHRE), 4 Feb 2022. [Ministerial Resolution No. (47) of 2022 Regarding the Settlement of Labor Disputes and Complaints Procedures (as amended by No. 782 of 2023)](https://www.mohre.gov.ae/handlers/download.ashx?YXNzZXQ9NjY2MA%3d%3d). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 18 Jul 2025: [https://web.archive.org/web/20250718195359/https://mohre.gov.ae/handlers/download.ashx?YXNzZXQ9NjY2MA%3D%3D](https://web.archive.org/web/20250718195359/https://mohre.gov.ae/handlers/download.ashx?YXNzZXQ9NjY2MA%3D%3D). Possibly outdated.
-45. <a id="o45"></a>UAE Government Portal (u.ae), 8 Dec 2025. [Insurance against job loss (Unemployment Insurance scheme)](https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme). Accessed 8 Nov 2026.
+45. <a id="o45"></a>UAE Government Portal (u.ae), 8 Dec 2025. [Insurance against job loss (Unemployment Insurance scheme)](https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/unemployment-insurance-scheme). Accessed 8 Nov 2026. Possibly outdated.
 46. <a id="o46"></a>Consulate General of Bangladesh, Dubai, 13 Sep 2024. [UAE government amnesty 2024: questions and answers (Bangla)](https://bcgdubai.gov.bd/wp-content/uploads/2024/09/General-Amnesty-Writeup-PDF-1-2.pdf). Accessed 8 Nov 2026. Possibly outdated.
 47. <a id="o47"></a>UAE Ministry of Foreign Affairs, 25 Jun 2026. [UAE grants visa on arrival to nationals of six countries residing outside their home countries (25 Jun 2026)](https://www.mofa.gov.ae/en/mediahub/news/2026/6/25/uae-grants-visa-on-arrival). Accessed 8 Nov 2026.
 48. <a id="o48"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Issuance of a 14-day visa for nationals of certain countries residing abroad](https://icp.gov.ae/en/services-details/?serviceid=68e3532c5ae59b0011738404). Accessed 8 Nov 2026. Undated: possibly outdated.
 49. <a id="o49"></a>UAE Government portal (u.ae), 1 Oct 2026. [Tourist visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa). Accessed 8 Nov 2026.
 50. <a id="o50"></a>UAE Legislation portal (uaelegislation.gov.ae), 2022. [Cabinet Resolution No. 65 of 2022, Executive Regulations of Decree-Law No. 29 of 2021](https://uaelegislation.gov.ae/en/legislations/1601/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 4 Oct 2026: [https://web.archive.org/web/20261004194250/https://uaelegislation.gov.ae/en/legislations/1601/download](https://web.archive.org/web/20261004194250/https://uaelegislation.gov.ae/en/legislations/1601/download). Possibly outdated.
 51. <a id="o51"></a>Bureau of Manpower, Employment and Training (BMET). [OEP job-seeker registration form](https://employee.oep.gov.bd/employee/registration). Accessed 8 Nov 2026. Undated: possibly outdated.
-52. <a id="o52"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [Notice on BMET registration](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 8 Nov 2026.
+52. <a id="o52"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [Notice on BMET registration](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 8 Nov 2026. Possibly outdated.
 53. <a id="o53"></a>Bureau of Manpower, Employment and Training (BMET), 10 Sep 2026. [List of District Employment and Manpower Offices](https://bmet.gov.bd/pages/static-pages/6922e139933eb65569e2af6c). Accessed 8 Nov 2026.
 54. <a id="o54"></a>Bureau of Manpower, Employment and Training (BMET). [OEP Country Clearance report page](https://www.oep.gov.bd/reports/country-clearance). Accessed 8 Nov 2026. Undated: possibly outdated.
 55. <a id="o55"></a>Bureau of Manpower, Employment and Training (BMET), 11 Oct 2026. [List of BIMT, IMTs and TTCs](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6). Accessed 8 Nov 2026.
@@ -2885,193 +2885,194 @@ What you get back: the monthly payout, worked out on your average basic salary o
 95. <a id="o95"></a>Security Services Division, Ministry of Home Affairs, 18 Feb 2025. [Circular: police verification relaxed for passports](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dip/2024/12/dde7e9c842ec4e4e9815fcf377688b71.pdf). Accessed 8 Nov 2026. Possibly outdated.
 96. <a id="o96"></a>Regional Passport Office, Natore, 26 Dec 2023. [Passport helpline](https://passport.natore.gov.bd/pages/news/697f6729c4774958d7c488ab). Accessed 8 Nov 2026. Possibly outdated.
 97. <a id="o97"></a>Bangladesh Police. [Online Police Clearance Certificate system](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 8 Nov 2026. Undated: possibly outdated.
-98. <a id="o98"></a>Ministry of Foreign Affairs, Bangladesh (e-Apostille). [Document Certification Authorities (chain of legalization)](https://mofa-servicedirectory.apostille.mygov.bd/chain-of-legalization). Accessed 8 Nov 2026. Undated: possibly outdated.
-99. <a id="o99"></a>Ministry of Foreign Affairs, UAE. [Attestation of Official Documents and Certificates](https://www.mofa.gov.ae/en/services/attestation). Accessed 8 Nov 2026. Undated: possibly outdated.
-100. <a id="o100"></a>Ministry of Foreign Affairs, Bangladesh, 1 Oct 2026. [Citizen's Charter](https://mofa.gov.bd/pages/static-pages/694032e335ce18e1c0563e71). Accessed 8 Nov 2026.
-101. <a id="o101"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA), 18 Aug 2024. [Visa Status](https://gdrfad.gov.ae/en/node/14321). Accessed 8 Nov 2026. Possibly outdated.
-102. <a id="o102"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Status inquiry of application or file](https://smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx?GdfraLocale=en-US). Accessed 8 Nov 2026. Undated: possibly outdated.
-103. <a id="o103"></a>UAE Government portal (u.ae), 15 Jul 2026. [Track visa application and validity](https://u.ae/en/information-and-services/visa-and-emirates-id/Apply-and-track-visa/track-visa-application-and-validity). Accessed 8 Nov 2026.
-104. <a id="o104"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 8 Nov 2026. [Smart services: file validity (screenshot)](https://smartservices.icp.gov.ae/echannels/web/client/default.html). Accessed 8 Nov 2026.
-105. <a id="o105"></a>Bureau of Manpower, Employment and Training (BMET). [PDO certificate download](https://training.oep.gov.bd/pdo-certificate). Accessed 8 Nov 2026. Undated: possibly outdated.
-106. <a id="o106"></a>Bureau of Manpower, Employment and Training (BMET), 24 Jun 2021. [Pre-departure training](https://bmet.gov.bd/pages/static-pages/6922e04f933eb65569e26705). Accessed 8 Nov 2026. Possibly outdated.
-107. <a id="o107"></a>Wage Earners' Welfare Board. [Membership / BMET clearance check (portal)](https://portal.wewb.gov.bd/bmet-wewbm-check). Accessed 8 Nov 2026. Undated: possibly outdated.
-108. <a id="o108"></a>UAE Government portal (u.ae), 28 Sep 2026. [General provisions for the residence visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa). Accessed 8 Nov 2026.
-109. <a id="o109"></a>UAE Government portal (u.ae), 8 Sep 2026. [Health conditions for UAE residence visa](https://u.ae/en/information-and-services/health-and-fitness/Health-and-travel/health-conditions-for-uae-residence-visa). Accessed 8 Nov 2026.
-110. <a id="o110"></a>Emirates Health Services (EHS), 5 Nov 2026. [Examination of medical fitness for residency visa](https://www.ehs.gov.ae/EN/services/services-directory/examination-of-medical-fitness-for-residency-visa). Accessed 8 Nov 2026.
-111. <a id="o111"></a>Emirates Health Services (EHS), 23 Oct 2025. [Examination of Medical Fitness for Residency Visa](https://www.ehs.gov.ae/EN/services/services-directory/examination-of-medical-fitness-for-residency-visa). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 22 Jan 2026: [https://web.archive.org/web/20260122230023/https://www.ehs.gov.ae/en/services/services-directory/examination-of-medical-fitness-for-residency-visa](https://web.archive.org/web/20260122230023/https://www.ehs.gov.ae/en/services/services-directory/examination-of-medical-fitness-for-residency-visa). Possibly outdated.
-112. <a id="o112"></a>Dubai Health, 5 Jun 2026. [Medical Fitness Centers - Residency Visa Examination](https://dubaihealth.ae/medical-fitness-centers). Accessed 8 Nov 2026.
-113. <a id="o113"></a>Ministry of Health and Prevention (via u.ae). [Examination of Medical Fitness for Residency Visa (service card)](https://assets.u.ae/api/public/content/2e0a8d27edbe444b85c795ca65314b95?v=9bbc52ea). Accessed 8 Nov 2026. Undated: possibly outdated.
-114. <a id="o114"></a>Embassy of Bangladesh, Abu Dhabi, 16 Mar 2026. [Contact Us](https://abudhabi.mofa.gov.bd/pages/static-pages/6952668235ce18e1c05a9ab3). Accessed 8 Nov 2026.
-115. <a id="o115"></a>UAE Government portal (u.ae), 6 Oct 2026. [Domestic workers](https://u.ae/en/information-and-services/jobs/Workplace-regulations/domestic-helpers). Accessed 8 Nov 2026.
-116. <a id="o116"></a>UAE Government Portal (u.ae), 15 Oct 2026. [Protection of workers' rights](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights). Accessed 8 Nov 2026.
-117. <a id="o117"></a>UAE Government Portal (u.ae), 12 Aug 2026. [Working hours and overtime](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/working-hours). Accessed 8 Nov 2026.
-118. <a id="o118"></a>UAE Government Portal (u.ae), 14 Oct 2026. [Types of leaves](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Types-of-leaves). Accessed 8 Nov 2026.
-119. <a id="o119"></a>UAE Government Portal (u.ae), 24 Sep 2026. [Health and safety at the workplace (incl. mid-day break)](https://u.ae/en/information-and-services/jobs/Workplace-regulations/health-and-safety-at-workplace). Accessed 8 Nov 2026.
-120. <a id="o120"></a>Ministry of Human Resources and Emiratisation (MOHRE). [Occupational Heat Stress Prevention Policy (Midday Break)](https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 25 Feb 2026: [https://web.archive.org/web/20260225173854/https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break](https://web.archive.org/web/20260225173854/https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break). Undated: possibly outdated.
-121. <a id="o121"></a>Ministry of Human Resources and Emiratisation (MOHRE), 1 Jun 2023. [UAE to implement midday work break from 15 June to 15 September for 19th consecutive year](https://mohre.gov.ae/en/media-center/news/1/6/2023/uae-to-implement-midday-work-break-from-15-june-to-15-september-for-19th-consecutive-year). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 13 Dec 2025: [https://web.archive.org/web/20251213033036/https://mohre.gov.ae/en/media-center/news/1/6/2023/uae-to-implement-midday-work-break-from-15-june-to-15-september-for-19th-consecutive-year](https://web.archive.org/web/20251213033036/https://mohre.gov.ae/en/media-center/news/1/6/2023/uae-to-implement-midday-work-break-from-15-june-to-15-september-for-19th-consecutive-year). Possibly outdated.
-122. <a id="o122"></a>UAE Government Portal (u.ae), 29 Oct 2026. [Public holidays](https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays). Accessed 8 Nov 2026.
-123. <a id="o123"></a>UAE Government Portal (u.ae), 12 Aug 2026. [Labour accommodation](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-accommodation). Accessed 8 Nov 2026.
-124. <a id="o124"></a>Dubai Health Authority (ISAHD), 1 Jul 2015. [Health Insurance Law of Dubai: employer information pack v5.0](https://www.isahd.ae/content/docs/employer%20information%20pack%20v5.0%20010715.pdf). Accessed 8 Nov 2026. Possibly outdated.
-125. <a id="o125"></a>ILOE Insurance Pool (managed by Dubai Insurance). [ILOE Frequently Asked Questions](https://www.iloe.ae/Faq.aspx). Accessed 8 Nov 2026. Undated: possibly outdated.
-126. <a id="o126"></a>UAE Government Portal (u.ae), 7 Aug 2025. [Insurance system for employees in the private sector](https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/insurance-system-for-employees-in-the-private-sector). Accessed 8 Nov 2026. Possibly outdated.
-127. <a id="o127"></a>UAE Government Portal (u.ae), 15 Oct 2026. [End of service benefits for workers in the private sector](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector). Accessed 8 Nov 2026.
-128. <a id="o128"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 8 Nov 2026. [Payment of visa or residence violation fine](https://icp.gov.ae/en/services-details/?serviceid=68e73faf5ae59b00117389f1). Accessed 8 Nov 2026.
-129. <a id="o129"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 8 Nov 2026. [Issue Departure permit](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e7e). Accessed 8 Nov 2026.
-130. <a id="o130"></a>Bangladesh Embassy, Abu Dhabi (notice published by the Ministry of Expatriates' Welfare), 31 Jul 2026. [Special notice: details of Bangladeshis affected by recent UAE visa cancellations](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/1fd92a7a-09df-4838-bbce-502da2f94523.jpg). Accessed 8 Nov 2026.
-131. <a id="o131"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 Sep 2026. [Notice: Bangladeshis whose UAE visas were recently cancelled to send details by email](https://probashi.gov.bd/pages/notices/%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%86%E0%A6%B0%E0%A6%AC-%E0%A6%86%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BF%E0%A6%B8%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B2-%E0%A6%B9%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AF%E0%A6%BE%E0%A7%9F%E0%A7%80-%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%87%E0%A6%AE%E0%A7%87%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%96%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B0%E0%A7%8B%E0%A6%A7-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%8B-h1p0wj-6a96aa1381a3682d0455995a). Accessed 8 Nov 2026.
-132. <a id="o132"></a>Embassy of Bangladesh, Abu Dhabi, 16 Sep 2026. [Embassy Officials Contact](https://abudhabi.mofa.gov.bd/pages/static-pages/6952669335ce18e1c05aa248). Accessed 8 Nov 2026.
-133. <a id="o133"></a>UAE Government portal (u.ae), 28 Sep 2026. [Residence visa for families of employees](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-family-members). Accessed 8 Nov 2026.
-134. <a id="o134"></a>UAE Legislation portal (uaelegislation.gov.ae), 27 Sep 2021. [Federal Decree-Law No. 29 of 2021 on Entry and Residence of Foreigners](https://uaelegislation.gov.ae/en/legislations/1528/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 1 Sep 2024: [https://web.archive.org/web/20240901164006/https://uaelegislation.gov.ae/en/legislations/1528/download](https://web.archive.org/web/20240901164006/https://uaelegislation.gov.ae/en/legislations/1528/download). Possibly outdated.
-135. <a id="o135"></a>UAE Legislation Platform (uaelegislation.gov.ae). [Federal Decree by Law No. (31) of 2021 Promulgating the Crimes and Penalties Law (as amended)](https://uaelegislation.gov.ae/en/legislations/1529/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 12 Oct 2026: [https://web.archive.org/web/20261012205339/https://uaelegislation.gov.ae/en/legislations/1529/download](https://web.archive.org/web/20261012205339/https://uaelegislation.gov.ae/en/legislations/1529/download). Undated: possibly outdated.
-136. <a id="o136"></a>UAE Legislation Platform (uaelegislation.gov.ae). [Federal Decree-Law No. (34) of 2021 on Countering Rumors and Cybercrimes](https://uaelegislation.gov.ae/en/legislations/1526/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 16 Aug 2026: [https://web.archive.org/web/20260816170304/https://uaelegislation.gov.ae/en/legislations/1526/download](https://web.archive.org/web/20260816170304/https://uaelegislation.gov.ae/en/legislations/1526/download). Undated: possibly outdated.
-137. <a id="o137"></a>UAE Legislation Platform (uaelegislation.gov.ae). [Federal Decree by Law No. (30) of 2021 On Combating Narcotics and Psychotropic Substances](https://uaelegislation.gov.ae/en/legislations/1540/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 15 Apr 2025: [https://web.archive.org/web/20250415110742/https://uaelegislation.gov.ae/en/legislations/1540/download](https://web.archive.org/web/20250415110742/https://uaelegislation.gov.ae/en/legislations/1540/download). Undated: possibly outdated.
-138. <a id="o138"></a>UAE Legislation Platform (uaelegislation.gov.ae), 11 Dec 2025. [UAE Government Issues a Federal Decree-Law Amending Certain Provisions of the Law on Combating Narcotic Drugs and Psychotropic Substances](https://uaelegislation.gov.ae/en/news/uae-government-issues-a-federal-decree-law-amending-certain-provisions-of-the-law-on-combating-narcotic-drugs-and-psychotropic-substances). Accessed 8 Nov 2026.
-139. <a id="o139"></a>Embassy of Bangladesh, Abu Dhabi. [Travel Permit (out pass) application form](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-abudhabi-mofa/2024/12/5b8892537f99433c8cad568c8f36f808.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-140. <a id="o140"></a>Consulate General of Bangladesh, Dubai, 27 Jul 2026. [Travel Permit (Out pass)](https://bcgdubai.gov.bd/travel-permit-out-pass/). Accessed 8 Nov 2026.
-141. <a id="o141"></a>Embassy of Bangladesh, Abu Dhabi. [Consulates General (Dubai contacts)](https://abudhabi.mofa.gov.bd/pages/static-pages/6952667335ce18e1c05a92e4). Accessed 8 Nov 2026. Undated: possibly outdated.
-142. <a id="o142"></a>Ministry of Human Resources and Emiratisation (MOHRE). [Register Labour Complaints - Private Sector Employees](https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 7 Mar 2026: [https://web.archive.org/web/20260307152706/https://mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022](https://web.archive.org/web/20260307152706/https://mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022). Undated: possibly outdated.
-143. <a id="o143"></a>Ministry of Human Resources and Emiratisation (MOHRE), 26 Dec 2023. [Ministerial Resolution No. (782) of 2023 Regulating the Process for Resolving Individual Labour Complaints](https://u.ae/-/media/Mohre-2024/Ministerial-Resolution-No-782-of-2023-Regulating-the-Process-for-Resolving-Individual-Labour-Complai.pdf). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 23 May 2024: [https://web.archive.org/web/20240523045430/https://u.ae/-/media/Mohre-2024/Ministerial-Resolution-No-782-of-2023-Regulating-the-Process-for-Resolving-Individual-Labour-Complai.pdf](https://web.archive.org/web/20240523045430/https://u.ae/-/media/Mohre-2024/Ministerial-Resolution-No-782-of-2023-Regulating-the-Process-for-Resolving-Individual-Labour-Complai.pdf). Possibly outdated.
-144. <a id="o144"></a>Ministry of Human Resources and Emiratisation (MOHRE). [My Salary Complaint - Private Sector Employees](https://www.mohre.gov.ae/en/services/my-salary-complaint-private-sector-employees-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 13 Jan 2026: [https://web.archive.org/web/20260113181726/https://mohre.gov.ae/en/services/my-salary-complaint-private-sector-employees-2022](https://web.archive.org/web/20260113181726/https://mohre.gov.ae/en/services/my-salary-complaint-private-sector-employees-2022). Undated: possibly outdated.
-145. <a id="o145"></a>UAE Government Portal (u.ae), 12 Aug 2026. [Resolving labour disputes](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-dispute). Accessed 8 Nov 2026.
-146. <a id="o146"></a>Ministry of Human Resources and Emiratisation (MOHRE). [Cancellation of an Absence from Work Complaint (Absconding Report)](https://www.mohre.gov.ae/en/services/cancellation-of-an-absence-from-work-complaint-absconding-report-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 1 Apr 2026: [https://web.archive.org/web/20260401100956/https://www.mohre.gov.ae/en/services/cancellation-of-an-absence-from-work-complaint-absconding-report-2022](https://web.archive.org/web/20260401100956/https://www.mohre.gov.ae/en/services/cancellation-of-an-absence-from-work-complaint-absconding-report-2022). Undated: possibly outdated.
-147. <a id="o147"></a>Ministry of Human Resources and Emiratisation (MOHRE). [Issuance of a New Work Permit - Transfer Work Permit](https://www.mohre.gov.ae/en/services/transfer-work-permit-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 26 Mar 2026: [https://web.archive.org/web/20260326011700/https://mohre.gov.ae/en/services/transfer-work-permit-2022](https://web.archive.org/web/20260326011700/https://mohre.gov.ae/en/services/transfer-work-permit-2022). Undated: possibly outdated.
-148. <a id="o148"></a>Jebel Ali Free Zone Authority (Jafza), 29 Sep 2021. [Issuing a visa for an employee for Jafza companies](https://www.jafza.ae/resource-centre/guides/issuing-a-visa-for-an-employee-for-jafza-companies/). Accessed 8 Nov 2026. Possibly outdated.
-149. <a id="o149"></a>UAE Government portal (u.ae), 12 Aug 2026. [Working in free zones](https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-free-zones). Accessed 8 Nov 2026.
-150. <a id="o150"></a>Jebel Ali Free Zone Authority (Jafza), 30 Jun 2024. [Apply for Employment Visa Entry Permit - New (EV EP)](https://www.jafza.ae/resource-centre/guides/apply-for-employment-visa-entry-permit/). Accessed 8 Nov 2026. Possibly outdated.
-151. <a id="o151"></a>Jebel Ali Free Zone Authority (Jafza), 30 Jun 2024. [Employee Arrival Intimation](https://www.jafza.ae/resource-centre/guides/employee-arrival-intimation/). Accessed 8 Nov 2026. Possibly outdated.
-152. <a id="o152"></a>Bureau of Manpower, Employment and Training (BMET), 8 Nov 2026. [OEP Country Clearance report: UAE, women, 2025](https://www.oep.gov.bd/reports/country-clearance?draw=1&start=0&length=10&approval_date_from=2025-01-01&approval_date_to=2025-12-31&country_id%5B%5D=188&gender_id=2). Accessed 8 Nov 2026.
-153. <a id="o153"></a>Bureau of Manpower, Employment and Training (BMET), 1 Jul 2025. [Overseas Employment of Female Workers from 2004 to 2025 (up to May 2025), country-wise](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/e74507c002bd451988df50dc0b17d569.jpg). Accessed 8 Nov 2026. Possibly outdated.
-154. <a id="o154"></a>Ministry of Human Resources and Emiratisation (MOHRE), 7 Nov 2026. [Issuance of a new work permit (domestic workers)](https://www.mohre.gov.ae/en/services/issuance-of-a-new-work-permit-domestic-workers-2022). Accessed 8 Nov 2026.
-155. <a id="o155"></a>UAE Legislation portal (uaelegislation.gov.ae), 30 Nov 2022. [Cabinet Resolution No. 106 of 2022, Executive Regulations of Federal Decree-Law No. 9 of 2022 on Domestic Workers](https://uaelegislation.gov.ae/en/legislations/1620/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 24 Apr 2025: [https://web.archive.org/web/20250424202546/https://uaelegislation.gov.ae/en/legislations/1620/download](https://web.archive.org/web/20250424202546/https://uaelegislation.gov.ae/en/legislations/1620/download). Possibly outdated.
-156. <a id="o156"></a>Ministry of Expatriates' Welfare and Overseas Employment, May 2024. [Housekeeping training curriculum for GCC-bound women migrant workers (BMET, with IOM)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/50f4a283bb184cb1932fff038b147814.pdf). Accessed 8 Nov 2026. Possibly outdated.
-157. <a id="o157"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 Sep 2025. [Approval to send women domestic workers (21 agencies), 1 September 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/8a41985149db47f88907870f3a49f02c.pdf). Accessed 8 Nov 2026. Possibly outdated.
-158. <a id="o158"></a>Ministry of Human Resources and Emiratisation (MOHRE), 5 Sep 2023. [MoHRE urges employers and families to deal exclusively with officially licensed domestic worker recruitment offices](https://mohre.gov.ae/en/media-center/news/5/9/2023/mohre-calls-business-owners-and-families-to-exclusively-deal-with-officially-licensed-domestic-worke). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 13 Dec 2025: [https://web.archive.org/web/20251213040631/https://mohre.gov.ae/en/media-center/news/5/9/2023/mohre-calls-business-owners-and-families-to-exclusively-deal-with-officially-licensed-domestic-worke](https://web.archive.org/web/20251213040631/https://mohre.gov.ae/en/media-center/news/5/9/2023/mohre-calls-business-owners-and-families-to-exclusively-deal-with-officially-licensed-domestic-worke). Possibly outdated.
-159. <a id="o159"></a>Ministry of Human Resources and Emiratisation (MOHRE), 9 Feb 2024. [Administrative Resolution No. 5 of 2024 (operation manual for domestic worker recruitment offices)](https://mohre.gov.ae/assets/download/594f4504/Administrative%20Resolution%20No.%205%20of%202024.pdf.aspx). Accessed 8 Nov 2026. Possibly outdated.
-160. <a id="o160"></a>Ministry of Human Resources and Emiratisation (MOHRE), 16 May 2024. [Domestic Workers Page (Awareness and Guidance)](https://www.mohre.gov.ae/en/media-center/awareness-and-guidance/domestic-workers-page.aspx). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 13 Jun 2025: [https://web.archive.org/web/20250613152740/https://mohre.gov.ae/en/media-center/Awareness-and-Guidance/domestic-workers-page.aspx](https://web.archive.org/web/20250613152740/https://mohre.gov.ae/en/media-center/Awareness-and-Guidance/domestic-workers-page.aspx). Possibly outdated.
-161. <a id="o161"></a>Embassy of Bangladesh, Abu Dhabi. [Agreement between Employer and Employee (form for attestation of employment, residence and housemaid visas)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-abudhabi-mofa/2024/12/39b6dff9bbe74e0dbd1a9578aa5eda8f.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-162. <a id="o162"></a>Dubai Foundation for Women and Children (DFWAC). [Helpline](https://www.dfwac.ae/services/helpline). Accessed 8 Nov 2026. Undated: possibly outdated.
-163. <a id="o163"></a>Ministry of Human Resources and Emiratisation (MOHRE), via u.ae, 20 Dec 2022. [Ministerial Resolution No. 675 of 2022 on the Coverage of Certain Domestic Work Professions under the Wages Protection System](https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-675-of-2022-On-the-Coverage-of-Certain-Domestic-Work-Professions-Under-the.pdf). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 15 Jul 2024: [https://web.archive.org/web/20240715094024/https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-675-of-2022-On-the-Coverage-of-Certain-Domestic-Work-Professions-Under-the.pdf](https://web.archive.org/web/20240715094024/https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-675-of-2022-On-the-Coverage-of-Certain-Domestic-Work-Professions-Under-the.pdf). Possibly outdated.
-164. <a id="o164"></a>Ministry of Human Resources and Emiratisation (MOHRE), via u.ae, 20 Dec 2022. [Ministerial Resolution No. 674 of 2022 on the Regulation of Labour Relations for Domestic Workers](https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-674-of-2022-Regarding-the-Regulation-of-Labor-Relations-for-Domestic-Worke.pdf). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 14 Jul 2024: [https://web.archive.org/web/20240714125325/https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-674-of-2022-Regarding-the-Regulation-of-Labor-Relations-for-Domestic-Worke.pdf](https://web.archive.org/web/20240714125325/https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-674-of-2022-Regarding-the-Regulation-of-Labor-Relations-for-Domestic-Worke.pdf). Possibly outdated.
-165. <a id="o165"></a>UAE Government portal (u.ae), 27 Aug 2026. [Combatting human trafficking](https://u.ae/en/about-the-uae/human-rights-in-the-uae/combatting-human-trafficking). Accessed 8 Nov 2026.
-166. <a id="o166"></a>Consulate General of Bangladesh, Dubai, 6 Apr 2025. [Address & Location (contact)](https://dubai.mofa.gov.bd/pages/static-pages/6952669935ce18e1c05aa471). Accessed 8 Nov 2026. Possibly outdated.
-167. <a id="o167"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuance of a single-entry tourist visa](https://www.gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-168. <a id="o168"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a tourist visa for several entries](https://www.gdrfad.gov.ae/en/services/f9e586fb-0642-11ec-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-169. <a id="o169"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Refund of Fees](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e5e). Accessed 8 Nov 2026. Undated: possibly outdated.
-170. <a id="o170"></a>Air Arabia (airline). [OK to Board (FAQ)](https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/booking/ok-to-board). Accessed 8 Nov 2026. Undated: possibly outdated.
-171. <a id="o171"></a>Dubai Airports. [Passport control and visas](https://dubaiairports.ae/information/immigration-visas). Accessed 8 Nov 2026. Undated: possibly outdated.
-172. <a id="o172"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Visa Extension](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e62). Accessed 8 Nov 2026. Undated: possibly outdated.
-173. <a id="o173"></a>UAE Government portal (u.ae), 13 Jul 2026. [Visa fees and fines](https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/visa-fees). Accessed 8 Nov 2026.
-174. <a id="o174"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Issuance of a Long-Term Multiple-Entry Tourist Visa - 5 Years](https://icp.gov.ae/en/services-details/?serviceid=68f5bc968c587a0011cb16cd). Accessed 8 Nov 2026. Undated: possibly outdated.
-175. <a id="o175"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a multi-entry tourist visa (5 years)](https://www.gdrfad.gov.ae/en/services/7fe37963-b7f8-11ed-5210-4cd98f768936). Accessed 8 Nov 2026. Undated: possibly outdated.
-176. <a id="o176"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a visit visa to explore job opportunities](https://gdrfad.gov.ae/en/services/2a679791-408a-11ed-4fe5-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-177. <a id="o177"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Issuance of a long-term multiple-entry tourist visa for a family group - 5 years](https://icp.gov.ae/en/services-details/?serviceid=68e73f2f5ae59b00117389ea). Accessed 8 Nov 2026. Undated: possibly outdated.
-178. <a id="o178"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuance of an Entry Visa for Residents of the GCC Member States](https://www.gdrfad.gov.ae/en/services/ee043e4a-5c61-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-179. <a id="o179"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai), 19 Jun 2026. [GDRFA Dubai addresses violations involving the misuse of visa procedures through social media platforms (19 Jun 2026)](https://www.gdrfad.gov.ae/en/node/14465). Accessed 8 Nov 2026.
-180. <a id="o180"></a>UAE Government portal (u.ae), 28 Sep 2026. [Jobseeker visit visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa). Accessed 8 Nov 2026.
-181. <a id="o181"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Issuance of a Job Exploration Visa - 60 Days - Single Entry](https://icp.gov.ae/en/services-details/?serviceid=68e3509b5ae59b00117383ea). Accessed 8 Nov 2026. Undated: possibly outdated.
-182. <a id="o182"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a visit visa for a relative or friend for one entry](https://www.gdrfad.gov.ae/en/services/d551ce89-52e8-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-183. <a id="o183"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 6 Oct 2025. [ICP adds four new visit visa categories and updates conditions and durations of existing visas (29 Sep 2025)](https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-port-security-adds-four-new-visit-visa-categories-and-updates-conditions-and-durations-of-existing-visas/). Accessed 8 Nov 2026. Possibly outdated.
-184. <a id="o184"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuance of a residence permit for humanitarian cases](https://www.gdrfad.gov.ae/en/services/f52024ec-b812-11ed-5210-4cd98f768936). Accessed 8 Nov 2026. Undated: possibly outdated.
-185. <a id="o185"></a>UAE Ministry of Foreign Affairs, 28 Oct 2026. [Documents Attestation](https://www.mofa.gov.ae/en/services/attestation). Accessed 8 Nov 2026.
-186. <a id="o186"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuing an entry visa for residence without work - Family Sponsorship](https://www.gdrfad.gov.ae/en/services/d551ce7b-52e8-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-187. <a id="o187"></a>Dubai Land Department. [Register / Renew Tenancy Contract (Ejari)](https://dubailand.gov.ae/en/eservices/register-renew-ejari-contract/). Accessed 8 Nov 2026. Undated: possibly outdated.
-188. <a id="o188"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuance of a residence permit for foreigner family members](https://www.gdrfad.gov.ae/en/services/bf409606-56e2-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-189. <a id="o189"></a>Ministry of Human Resources and Emiratisation (MOHRE), 26 Mar 2026. [Issuance of a New Work Permit - Dependents Sponsored by Family Members](https://www.mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 26 Mar 2026: [https://web.archive.org/web/20260326000535/https://mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022](https://web.archive.org/web/20260326000535/https://mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022).
-190. <a id="o190"></a>DMCC (Dubai Multi Commodities Centre), 30 Mar 2026. [Your Guide to Applying for Dubai Free Zone Visas with DMCC](https://dmcc.ae/blog/the-4-types-of-dubai-free-zone-visas-at-dmcc). Accessed 8 Nov 2026.
-191. <a id="o191"></a>UAE Government portal (u.ae), 28 Jul 2026. [Visit visa to explore investment opportunities](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Investor-visa/visit-visa-to-explore-investment-opportunities). Accessed 8 Nov 2026.
-192. <a id="o192"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Issuance of a Visa to Explore Business Establishment Opportunities for 90 Days - Single Entry](https://icp.gov.ae/en/services-details/?serviceid=68e350315ae59b00117383e7). Accessed 8 Nov 2026. Undated: possibly outdated.
-193. <a id="o193"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a visit visa for the purpose of exploring business opportunities](https://gdrfad.gov.ae/en/services/957ca221-4083-11ed-4fe5-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-194. <a id="o194"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a visit visa for the purpose of study, training or rehabilitation](https://www.gdrfad.gov.ae/en/services/d551ce8d-52e8-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-195. <a id="o195"></a>UAE Government portal (u.ae), 28 Sep 2026. [Medical visa (patient and companion entry permits)](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/patient-and-companion-entry-permits). Accessed 8 Nov 2026.
-196. <a id="o196"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a Medical Visa for one or several entries](https://www.gdrfad.gov.ae/en/services/d551ce91-52e8-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-197. <a id="o197"></a>Ministry of Human Resources and Emiratisation (MOHRE), 25 Mar 2026. [Issuance of a New Work Permit - Mission Work Permit](https://www.mohre.gov.ae/en/services/mission-work-permit-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 25 Mar 2026: [https://web.archive.org/web/20260325230045/https://mohre.gov.ae/en/services/mission-work-permit-2022](https://web.archive.org/web/20260325230045/https://mohre.gov.ae/en/services/mission-work-permit-2022).
-198. <a id="o198"></a>UAE Government portal (u.ae), 28 Jul 2026. [Transit visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/transit-visa). Accessed 8 Nov 2026.
-199. <a id="o199"></a>UAE Government portal (u.ae), 28 Sep 2026. [Residence visa for studying in the UAE](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-studying-in-the-uae). Accessed 8 Nov 2026.
-200. <a id="o200"></a>Commission for Academic Accreditation (CAA), UAE. [Higher Education Institutions](https://caa.ae/Pages/Institutes/All.aspx). Accessed 8 Nov 2026. Undated: possibly outdated.
-201. <a id="o201"></a>Ministry of Human Resources and Emiratisation (MOHRE), 8 Mar 2026. [Training and Work Permit for Students](https://www.mohre.gov.ae/en/services/training-and-work-permit-for-students-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 8 Mar 2026: [https://web.archive.org/web/20260308104802/https://mohre.gov.ae/en/services/training-and-work-permit-for-students-2022](https://web.archive.org/web/20260308104802/https://mohre.gov.ae/en/services/training-and-work-permit-for-students-2022).
-202. <a id="o202"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuance of a green visa (high-level skilled worker)](https://www.gdrfad.gov.ae/en/services/c4d66f28-408c-11ed-4fe5-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-203. <a id="o203"></a>UAE Government portal (u.ae), 28 Jul 2026. [Green visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Investor-visa/Green-visa). Accessed 8 Nov 2026.
-204. <a id="o204"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuance of a green visa (self-employment)](https://www.gdrfad.gov.ae/en/services/c4d66f2d-408c-11ed-4fe5-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-205. <a id="o205"></a>Abu Dhabi Residents Office (ADRO). [Green visa: Freelancers](https://adro.gov.ae/Visas/Types-of-Visas/Abu-Dhabi-Green-Visa/Freelancers). Accessed 8 Nov 2026. Undated: possibly outdated.
-206. <a id="o206"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Green visa issuance (investor/partner)](https://www.gdrfad.gov.ae/en/services/2b2f69af-408c-11ed-4fe5-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-207. <a id="o207"></a>UAE Government portal (u.ae), 28 Jul 2026. [Golden visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/golden-visa). Accessed 8 Nov 2026.
-208. <a id="o208"></a>Emirates News Agency (WAM), 8 Jul 2025. [UAE denies rumours about lifetime Golden Visa for certain nationalities](https://www.wam.ae/en/article/bkkw61s-uae-denies-rumours-about-lifetime-golden-visa-for). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 17 Apr 2026: [https://web.archive.org/web/20260417055529/https://www.wam.ae/en/article/bkkw61s-uae-denies-rumours-about-lifetime-golden-visa-for](https://web.archive.org/web/20260417055529/https://www.wam.ae/en/article/bkkw61s-uae-denies-rumours-about-lifetime-golden-visa-for). Possibly outdated.
-209. <a id="o209"></a>UAE Government portal (u.ae), 7 Aug 2026. [Residence visa for working outside the UAE (virtual work visa)](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae). Accessed 8 Nov 2026.
-210. <a id="o210"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuance of the virtual work residence permit](https://www.gdrfad.gov.ae/en/services/f52024e3-b812-11ed-5210-4cd98f768936). Accessed 8 Nov 2026. Undated: possibly outdated.
-211. <a id="o211"></a>UAE Government portal (u.ae), 28 Jul 2026. [Residence visa for the retired](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-the-retired). Accessed 8 Nov 2026.
-212. <a id="o212"></a>UAE Government portal (u.ae), 4 Nov 2026. [Having a baby](https://u.ae/en/information-and-services/social-affairs/Life-events/having-a-baby). Accessed 8 Nov 2026.
-213. <a id="o213"></a>UAE Legislation portal (uaelegislation.gov.ae), 2022. [Federal Decree by Law No. (10) of 2022 concerning the Registration of Births and Deaths](https://uaelegislation.gov.ae/en/legislations/1595/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 22 Nov 2024: [https://web.archive.org/web/20241122014721/https://uaelegislation.gov.ae/en/legislations/1595/download](https://web.archive.org/web/20241122014721/https://uaelegislation.gov.ae/en/legislations/1595/download). Possibly outdated.
-214. <a id="o214"></a>UAE Ministry of Foreign Affairs. [FAQs (attestation)](https://www.mofa.gov.ae/en/faqs). Accessed 8 Nov 2026. Undated: possibly outdated.
-215. <a id="o215"></a>Consulate General of Bangladesh, Dubai, 27 Jul 2026. [Birth Registration](https://bcgdubai.gov.bd/birth-registration/). Accessed 8 Nov 2026.
-216. <a id="o216"></a>Embassy of Bangladesh, Abu Dhabi, 20 Aug 2025. [Birth Registration Certificate (BRC)](https://abudhabi.mofa.gov.bd/pages/static-pages/6952669235ce18e1c05aa1d0). Accessed 8 Nov 2026. Possibly outdated.
-217. <a id="o217"></a>Consulate General of Bangladesh, Dubai, 6 Oct 2026. [E-Passport](https://bcgdubai.gov.bd/e-passport/). Accessed 8 Nov 2026.
-218. <a id="o218"></a>Embassy of Bangladesh, Abu Dhabi, 15 Oct 2024. [E-Passport Issue/Reissue](https://abudhabi.mofa.gov.bd/pages/static-pages/6952667d35ce18e1c05a9876). Accessed 8 Nov 2026. Possibly outdated.
-219. <a id="o219"></a>Dubai Health Authority, Health Insurance Corporation (isahd), 2020. [Policy Directive 11 of 2020: Maternity Coverage and New Born Additions](https://www.isahd.ae/content/docs/PD%2011-2020%20Maternity%20Coverage%20and%20New%20Born%20Additions.pdf). Accessed 8 Nov 2026. Possibly outdated.
-220. <a id="o220"></a>Consulate General of Bangladesh, Dubai, 2 Oct 2026. [Wage Earners' Welfare Card (WEWB membership)](https://bcgdubai.gov.bd/wage-earners-welfare-card/). Accessed 8 Nov 2026.
-221. <a id="o221"></a>UAE Legislation portal (uaelegislation.gov.ae), 2021. [Federal Law by Decree No. (31) of 2021 Promulgating the Crimes and Penalties Law](https://uaelegislation.gov.ae/en/legislations/1529/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 12 Oct 2026: [https://web.archive.org/web/20261012205339/https://uaelegislation.gov.ae/en/legislations/1529/download](https://web.archive.org/web/20261012205339/https://uaelegislation.gov.ae/en/legislations/1529/download). Possibly outdated.
-222. <a id="o222"></a>Bangladesh Bank, 1 Jul 2026. [Simple Average Cost of Wage Earners' Remittances (Jan-Jun 2026)](https://www.bb.org.bd/econdata/remittance/remittance_cost.pdf). Accessed 8 Nov 2026.
-223. <a id="o223"></a>Central Bank of the UAE. [Licensing: Search Financial Institutions (exchange business rows)](https://centralbank.ae/en/licensing/#exchange-business). Accessed 8 Nov 2026. Undated: possibly outdated.
-224. <a id="o224"></a>Department of National Savings, Bangladesh, 14 Apr 2026. [Wage Earner Development Bond](https://nationalsavings.gov.bd/pages/static-pages/6922dfd3933eb65569e242e9). Accessed 8 Nov 2026.
-225. <a id="o225"></a>General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA), 1 Sep 2021. [Federal Decree-Law No. 29 of 2021 Regarding Entry and Residence of Aliens (English translation)](https://www.gdrfad.gov.ae/themes/gdrfad/content/pdf/Law-of-Movement-and-Residence-of-Aliens-en.pdf). Accessed 8 Nov 2026. Possibly outdated.
-226. <a id="o226"></a>Consulate General of Bangladesh, Dubai, 10 Nov 2024. [General Amnesty](https://bcgdubai.gov.bd/general-amnesty/). Accessed 8 Nov 2026. Possibly outdated.
-227. <a id="o227"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 24 Sep 2024. [Passport validity period to be one month instead of 6 months to enable violators to amend their status](https://icp.gov.ae/en/media-center/identity-and-citizenship-passport-validity-period-to-be-one-month-instead-of-6-months-to-enable-violators-to-amend-their-status/). Accessed 8 Nov 2026. Possibly outdated.
-228. <a id="o228"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 4 Mar 2026. [Identity and Citizenship Waives Overstay Fines for Those Affected by Airspace Closure](https://icp.gov.ae/en/media-center/identity-and-citizenship-waives-overstay-fines-for-those-affected-by-airspace-closure/). Accessed 8 Nov 2026.
-229. <a id="o229"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 31 Mar 2026. [Measures Reinforcing the UAE's Progressive Vision](https://icp.gov.ae/en/measures-reinforcing-the-uaes-progressive-vision/). Accessed 8 Nov 2026.
-230. <a id="o230"></a>Emirates News Agency (WAM), 18 Jun 2026. [ICP grants individuals affected by exceptional circumstances a grace period](https://www.wam.ae/en/article/c0scyu2-icp-grants-individuals-affected-exceptional). Accessed 8 Nov 2026.
-231. <a id="o231"></a>Consulate General of Bangladesh, Dubai, 25 Aug 2026. [Consulate General of the People's Republic of Bangladesh, Dubai (home page, consular reports)](https://bcgdubai.gov.bd/). Accessed 8 Nov 2026.
-232. <a id="o232"></a>Consulate General of Bangladesh, Dubai, 9 Sep 2024. [Download Forms](https://bcgdubai.gov.bd/download-forms/). Accessed 8 Nov 2026. Possibly outdated.
-233. <a id="o233"></a>Consulate General of Bangladesh, Dubai, 30 Mar 2026. [Service Hour](https://bcgdubai.gov.bd/service-hour/). Accessed 8 Nov 2026.
-234. <a id="o234"></a>Consulate General of Bangladesh, Dubai, 17 Sep 2024. [Address & Location](https://bcgdubai.gov.bd/address-location/). Accessed 8 Nov 2026. Possibly outdated.
-235. <a id="o235"></a>General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA). [Fines Inquiry Service](https://www.gdrfad.gov.ae/en/fines-inquiry-service). Accessed 8 Nov 2026. Undated: possibly outdated.
-236. <a id="o236"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Contact Us](https://icp.gov.ae/en/contact-us/). Accessed 8 Nov 2026. Undated: possibly outdated.
-237. <a id="o237"></a>Dubai Police. [Circulars and travel bans](https://www.dubaipolice.gov.ae/app/services/financial-cases#fc). Accessed 8 Nov 2026. Undated: possibly outdated.
-238. <a id="o238"></a>Abu Dhabi Judicial Department. [Estafser (case and travel-ban inquiry)](https://www.adjd.gov.ae/sites/eServices/EN/Pages/Estafser.aspx). Accessed 8 Nov 2026. Undated: possibly outdated.
-239. <a id="o239"></a>General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA). [Issuance of an Departure Permit](https://www.gdrfad.gov.ae/en/services/a39eb497-5ba5-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
-240. <a id="o240"></a>Dubai Police. [Report Lost Item](https://www.dubaipolice.gov.ae/app/services/lost-and-found/report-lost-item). Accessed 8 Nov 2026. Undated: possibly outdated.
-241. <a id="o241"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help through labour welfare wings (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dd0e933eb65569e1356c). Accessed 8 Nov 2026.
-242. <a id="o242"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 8 Nov 2026.
-243. <a id="o243"></a>myGov (Government of Bangladesh), Wage Earners' Welfare Board service. [Application for legal help abroad](https://www.mygov.bd/services/info?id=BDGS-1638179893). Accessed 8 Nov 2026. Undated: possibly outdated.
-244. <a id="o244"></a>Wage Earners' Welfare Board, 16 Sep 2026. [Citizen's Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 8 Nov 2026.
-245. <a id="o245"></a>Consulate General of Bangladesh, Dubai. [Meet Our Team (list of officers)](https://bcgdubai.gov.bd/list-of-officers/). Accessed 8 Nov 2026. Undated: possibly outdated.
-246. <a id="o246"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 8 Aug 2018. ['Protect Yourself by Changing Your Status'.. UAE Makes People Happier](https://icp.gov.ae/en/media-center/protect-yourself-by-changing-your-status-uae-makes-people-happier/). Accessed 8 Nov 2026. Possibly outdated.
-247. <a id="o247"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Migrant worker insurance (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dbcb933eb65569e0c955). Accessed 8 Nov 2026.
-248. <a id="o248"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Tk 3 lakh financial grant (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 8 Nov 2026.
-249. <a id="o249"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Financial help for injured/sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 8 Nov 2026.
-250. <a id="o250"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Membership registration](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 8 Nov 2026.
-251. <a id="o251"></a>Embassy of Bangladesh, Abu Dhabi, 29 Sep 2026. [Notice: Wage Earners' Welfare Board welfare fee / membership fee re-adjustment (attachment)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-abudhabi-mofa/2026/8/1523a741-1cea-4d98-93f8-5346122d222d.jpeg). Accessed 8 Nov 2026.
-252. <a id="o252"></a>UAE Government Portal (u.ae), 15 Oct 2026. [Work Injury Compensation in the UAE](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Work-Injury-Compensation-in-the-UAE). Accessed 8 Nov 2026.
-253. <a id="o253"></a>UAE Government portal (u.ae), 1 Oct 2026. [Handling emergencies](https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/handling-emergencies). Accessed 8 Nov 2026.
-254. <a id="o254"></a>Embassy of Bangladesh, Abu Dhabi. [Patient visit report form](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-abudhabi-mofa/2024/12/70e3358aab544e4fbe85af1dcdfcc1fb.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-255. <a id="o255"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Bringing home injured and sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e05e933eb65569e26b8b). Accessed 8 Nov 2026.
-256. <a id="o256"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 8 Nov 2026.
-257. <a id="o257"></a>Wage Earners' Welfare Board, 1 Jan 2026. [Notice to migrant workers on insurance (image) (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/1/765079f5-04a8-4db9-ad33-031a1ba2d2eb.jpg). Accessed 8 Nov 2026.
-258. <a id="o258"></a>Embassy of Bangladesh, Abu Dhabi, 30 Apr 2025. [Required documents for clearance of human remains](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-abudhabi-mofa/2024/12/cf770f60f7434f889ef24d1765a293b6.pdf). Accessed 8 Nov 2026. Possibly outdated.
-259. <a id="o259"></a>Consulate General of Bangladesh, Dubai, 7 Jul 2026. [Dead Body Repatriation](https://bcgdubai.gov.bd/dead-body-repatriation/). Accessed 8 Nov 2026.
-260. <a id="o260"></a>Dubai Health. [Embalming and repatriation of the deceased](https://dubaihealth.ae/service/embalming-and-repatriation-of-the-deceased). Accessed 8 Nov 2026. Undated: possibly outdated.
-261. <a id="o261"></a>myGov (Government of Bangladesh), for the Wage Earners' Welfare Board. [Application to bring home a migrant worker's body (Wage Earners' Welfare Board)](https://www.mygov.bd/services/?id=BDGS-1638167134). Accessed 8 Nov 2026. Undated: possibly outdated.
-262. <a id="o262"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 8 Nov 2026.
-263. <a id="o263"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help with local burial abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db9e933eb65569e0b57c). Accessed 8 Nov 2026.
-264. <a id="o264"></a>myGov (Government of Bangladesh), Wage Earners' Welfare Board service. [Application for permission to bury a migrant worker's body in the destination country](https://www.mygov.bd/services/info?id=BDGS-1638246958). Accessed 8 Nov 2026. Undated: possibly outdated.
-265. <a id="o265"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 8 Nov 2026.
-266. <a id="o266"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 8 Nov 2026.
-267. <a id="o267"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help recovering death compensation and dues (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5a933eb65569e2165e). Accessed 8 Nov 2026.
-268. <a id="o268"></a>ILOE Insurance Pool (managed by Dubai Insurance). [ILOE scheme brochure (claims)](https://www.iloe.ae/pdf/Brochure-iloe-claim.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-269. <a id="o269"></a>ILOE Insurance Pool (managed by Dubai Insurance). [ILOE Claims Submission Guideline](https://www.iloe.ae/pdf/Customer%20Journey%20-%20ILOE%20Claims%20-%20AR%20-%20EN.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
-270. <a id="o270"></a>ILOE Insurance Pool (managed by Dubai Insurance). [About the Involuntary Loss of Employment Scheme](https://www.iloe.ae/). Accessed 8 Nov 2026. Undated: possibly outdated.
-271. <a id="o271"></a>UAE Government portal (u.ae), 27 Oct 2026. [Customs clearance](https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance). Accessed 8 Nov 2026.
-272. <a id="o272"></a>National Board of Revenue, Bangladesh (Bangladesh Gazette), 3 Jun 2025. [Non-Tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71-Customs)](https://nbr.gov.bd/uploads/sros/%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%9F%E0%A6%95_%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80_%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%87%E0%A6%9C_%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB.pdf). Accessed 8 Nov 2026. Possibly outdated.
-273. <a id="o273"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 8 Nov 2026. Undated: possibly outdated.
-274. <a id="o274"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 8 Nov 2026.
-275. <a id="o275"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 8 Nov 2026.
-276. <a id="o276"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 8 Nov 2026.
-277. <a id="o277"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 8 Nov 2026.
-278. <a id="o278"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 8 Nov 2026. Undated: possibly outdated.
-279. <a id="o279"></a>Embassy of Bangladesh, Abu Dhabi, 16 Mar 2026. [Consular Hours](https://abudhabi.mofa.gov.bd/pages/static-pages/6952667d35ce18e1c05a9809). Accessed 8 Nov 2026.
-280. <a id="o280"></a>Embassy of Bangladesh, Abu Dhabi. [Officers Profile](https://abudhabi.mofa.gov.bd/pages/officers-profile). Accessed 8 Nov 2026. Undated: possibly outdated.
-281. <a id="o281"></a>Wage Earners' Welfare Board, 10 Sep 2024. [Annual Report 2023-24](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 8 Nov 2026. Possibly outdated.
-282. <a id="o282"></a>General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA). [Contact Information](https://www.gdrfad.gov.ae/en/contact-information). Accessed 8 Nov 2026. Undated: possibly outdated.
-283. <a id="o283"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 May 2025. [Office address](https://probashi.gov.bd/pages/static-pages/694032ef35ce18e1c05646cf). Accessed 8 Nov 2026. Possibly outdated.
-284. <a id="o284"></a>UAE Ministry of Foreign Affairs. [UAE Embassy, Dhaka (mission page)](https://www.mofa.gov.ae/en/missions/dhaka). Accessed 8 Nov 2026. Undated: possibly outdated.
+98. <a id="o98"></a>Bangladesh Police. [Online Police Clearance Certificate: notice on the fee and VAT from 21 December 2026](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 17 Dec 2026. Undated: possibly outdated.
+99. <a id="o99"></a>Ministry of Foreign Affairs, Bangladesh (e-Apostille). [Document Certification Authorities (chain of legalization)](https://mofa-servicedirectory.apostille.mygov.bd/chain-of-legalization). Accessed 8 Nov 2026. Undated: possibly outdated.
+100. <a id="o100"></a>Ministry of Foreign Affairs, UAE. [Attestation of Official Documents and Certificates](https://www.mofa.gov.ae/en/services/attestation). Accessed 8 Nov 2026. Undated: possibly outdated.
+101. <a id="o101"></a>Ministry of Foreign Affairs, Bangladesh, 1 Oct 2026. [Citizen's Charter](https://mofa.gov.bd/pages/static-pages/694032e335ce18e1c0563e71). Accessed 8 Nov 2026.
+102. <a id="o102"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA), 18 Aug 2024. [Visa Status](https://gdrfad.gov.ae/en/node/14321). Accessed 8 Nov 2026. Possibly outdated.
+103. <a id="o103"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Status inquiry of application or file](https://smart.gdrfad.gov.ae/Public_Th/StatusInquiry_New.aspx?GdfraLocale=en-US). Accessed 8 Nov 2026. Undated: possibly outdated.
+104. <a id="o104"></a>UAE Government portal (u.ae), 15 Jul 2026. [Track visa application and validity](https://u.ae/en/information-and-services/visa-and-emirates-id/Apply-and-track-visa/track-visa-application-and-validity). Accessed 8 Nov 2026.
+105. <a id="o105"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 8 Nov 2026. [Smart services: file validity (screenshot)](https://smartservices.icp.gov.ae/echannels/web/client/default.html). Accessed 8 Nov 2026.
+106. <a id="o106"></a>Bureau of Manpower, Employment and Training (BMET). [PDO certificate download](https://training.oep.gov.bd/pdo-certificate). Accessed 8 Nov 2026. Undated: possibly outdated.
+107. <a id="o107"></a>Bureau of Manpower, Employment and Training (BMET), 24 Jun 2021. [Pre-departure training](https://bmet.gov.bd/pages/static-pages/6922e04f933eb65569e26705). Accessed 8 Nov 2026. Possibly outdated.
+108. <a id="o108"></a>Wage Earners' Welfare Board. [Membership / BMET clearance check (portal)](https://portal.wewb.gov.bd/bmet-wewbm-check). Accessed 8 Nov 2026. Undated: possibly outdated.
+109. <a id="o109"></a>UAE Government portal (u.ae), 28 Sep 2026. [General provisions for the residence visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa). Accessed 8 Nov 2026.
+110. <a id="o110"></a>UAE Government portal (u.ae), 8 Sep 2026. [Health conditions for UAE residence visa](https://u.ae/en/information-and-services/health-and-fitness/Health-and-travel/health-conditions-for-uae-residence-visa). Accessed 8 Nov 2026.
+111. <a id="o111"></a>Emirates Health Services (EHS), 5 Nov 2026. [Examination of medical fitness for residency visa](https://www.ehs.gov.ae/EN/services/services-directory/examination-of-medical-fitness-for-residency-visa). Accessed 8 Nov 2026.
+112. <a id="o112"></a>Emirates Health Services (EHS), 23 Oct 2025. [Examination of Medical Fitness for Residency Visa](https://www.ehs.gov.ae/EN/services/services-directory/examination-of-medical-fitness-for-residency-visa). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 22 Jan 2026: [https://web.archive.org/web/20260122230023/https://www.ehs.gov.ae/en/services/services-directory/examination-of-medical-fitness-for-residency-visa](https://web.archive.org/web/20260122230023/https://www.ehs.gov.ae/en/services/services-directory/examination-of-medical-fitness-for-residency-visa). Possibly outdated.
+113. <a id="o113"></a>Dubai Health, 5 Jun 2026. [Medical Fitness Centers - Residency Visa Examination](https://dubaihealth.ae/medical-fitness-centers). Accessed 8 Nov 2026.
+114. <a id="o114"></a>Ministry of Health and Prevention (via u.ae). [Examination of Medical Fitness for Residency Visa (service card)](https://assets.u.ae/api/public/content/2e0a8d27edbe444b85c795ca65314b95?v=9bbc52ea). Accessed 8 Nov 2026. Undated: possibly outdated.
+115. <a id="o115"></a>Embassy of Bangladesh, Abu Dhabi, 16 Mar 2026. [Contact Us](https://abudhabi.mofa.gov.bd/pages/static-pages/6952668235ce18e1c05a9ab3). Accessed 8 Nov 2026.
+116. <a id="o116"></a>UAE Government portal (u.ae), 6 Oct 2026. [Domestic workers](https://u.ae/en/information-and-services/jobs/Workplace-regulations/domestic-helpers). Accessed 8 Nov 2026.
+117. <a id="o117"></a>UAE Government Portal (u.ae), 15 Oct 2026. [Protection of workers' rights](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-rights). Accessed 8 Nov 2026.
+118. <a id="o118"></a>UAE Government Portal (u.ae), 12 Aug 2026. [Working hours and overtime](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/working-hours). Accessed 8 Nov 2026.
+119. <a id="o119"></a>UAE Government Portal (u.ae), 14 Oct 2026. [Types of leaves](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Types-of-leaves). Accessed 8 Nov 2026.
+120. <a id="o120"></a>UAE Government Portal (u.ae), 24 Sep 2026. [Health and safety at the workplace (incl. mid-day break)](https://u.ae/en/information-and-services/jobs/Workplace-regulations/health-and-safety-at-workplace). Accessed 8 Nov 2026.
+121. <a id="o121"></a>Ministry of Human Resources and Emiratisation (MOHRE). [Occupational Heat Stress Prevention Policy (Midday Break)](https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 25 Feb 2026: [https://web.archive.org/web/20260225173854/https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break](https://web.archive.org/web/20260225173854/https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break). Undated: possibly outdated.
+122. <a id="o122"></a>Ministry of Human Resources and Emiratisation (MOHRE), 1 Jun 2023. [UAE to implement midday work break from 15 June to 15 September for 19th consecutive year](https://mohre.gov.ae/en/media-center/news/1/6/2023/uae-to-implement-midday-work-break-from-15-june-to-15-september-for-19th-consecutive-year). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 13 Dec 2025: [https://web.archive.org/web/20251213033036/https://mohre.gov.ae/en/media-center/news/1/6/2023/uae-to-implement-midday-work-break-from-15-june-to-15-september-for-19th-consecutive-year](https://web.archive.org/web/20251213033036/https://mohre.gov.ae/en/media-center/news/1/6/2023/uae-to-implement-midday-work-break-from-15-june-to-15-september-for-19th-consecutive-year). Possibly outdated.
+123. <a id="o123"></a>UAE Government Portal (u.ae), 29 Oct 2026. [Public holidays](https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays). Accessed 8 Nov 2026.
+124. <a id="o124"></a>UAE Government Portal (u.ae), 12 Aug 2026. [Labour accommodation](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-accommodation). Accessed 8 Nov 2026.
+125. <a id="o125"></a>Dubai Health Authority (ISAHD), 1 Jul 2015. [Health Insurance Law of Dubai: employer information pack v5.0](https://www.isahd.ae/content/docs/employer%20information%20pack%20v5.0%20010715.pdf). Accessed 8 Nov 2026. Possibly outdated.
+126. <a id="o126"></a>ILOE Insurance Pool (managed by Dubai Insurance). [ILOE Frequently Asked Questions](https://www.iloe.ae/Faq.aspx). Accessed 8 Nov 2026. Undated: possibly outdated.
+127. <a id="o127"></a>UAE Government Portal (u.ae), 7 Aug 2025. [Insurance system for employees in the private sector](https://u.ae/en/information-and-services/jobs/Workplace-regulations/insurance/insurance-system-for-employees-in-the-private-sector). Accessed 8 Nov 2026. Possibly outdated.
+128. <a id="o128"></a>UAE Government Portal (u.ae), 15 Oct 2026. [End of service benefits for workers in the private sector](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/end-of-service-benefits-for-employees-in-the-private-sector). Accessed 8 Nov 2026.
+129. <a id="o129"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 8 Nov 2026. [Payment of visa or residence violation fine](https://icp.gov.ae/en/services-details/?serviceid=68e73faf5ae59b00117389f1). Accessed 8 Nov 2026.
+130. <a id="o130"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 8 Nov 2026. [Issue Departure permit](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e7e). Accessed 8 Nov 2026.
+131. <a id="o131"></a>Bangladesh Embassy, Abu Dhabi (notice published by the Ministry of Expatriates' Welfare), 31 Jul 2026. [Special notice: details of Bangladeshis affected by recent UAE visa cancellations](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/1fd92a7a-09df-4838-bbce-502da2f94523.jpg). Accessed 8 Nov 2026.
+132. <a id="o132"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 Sep 2026. [Notice: Bangladeshis whose UAE visas were recently cancelled to send details by email](https://probashi.gov.bd/pages/notices/%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%86%E0%A6%B0%E0%A6%AC-%E0%A6%86%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%AD%E0%A6%BF%E0%A6%B8%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B2-%E0%A6%B9%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AF%E0%A6%BE%E0%A7%9F%E0%A7%80-%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%87%E0%A6%AE%E0%A7%87%E0%A6%87%E0%A6%B2%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%96%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B0%E0%A7%8B%E0%A6%A7-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%8B-h1p0wj-6a96aa1381a3682d0455995a). Accessed 8 Nov 2026.
+133. <a id="o133"></a>Embassy of Bangladesh, Abu Dhabi, 16 Sep 2026. [Embassy Officials Contact](https://abudhabi.mofa.gov.bd/pages/static-pages/6952669335ce18e1c05aa248). Accessed 8 Nov 2026.
+134. <a id="o134"></a>UAE Government portal (u.ae), 28 Sep 2026. [Residence visa for families of employees](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-family-members). Accessed 8 Nov 2026.
+135. <a id="o135"></a>UAE Legislation portal (uaelegislation.gov.ae), 27 Sep 2021. [Federal Decree-Law No. 29 of 2021 on Entry and Residence of Foreigners](https://uaelegislation.gov.ae/en/legislations/1528/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 1 Sep 2024: [https://web.archive.org/web/20240901164006/https://uaelegislation.gov.ae/en/legislations/1528/download](https://web.archive.org/web/20240901164006/https://uaelegislation.gov.ae/en/legislations/1528/download). Possibly outdated.
+136. <a id="o136"></a>UAE Legislation Platform (uaelegislation.gov.ae). [Federal Decree by Law No. (31) of 2021 Promulgating the Crimes and Penalties Law (as amended)](https://uaelegislation.gov.ae/en/legislations/1529/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 12 Oct 2026: [https://web.archive.org/web/20261012205339/https://uaelegislation.gov.ae/en/legislations/1529/download](https://web.archive.org/web/20261012205339/https://uaelegislation.gov.ae/en/legislations/1529/download). Undated: possibly outdated.
+137. <a id="o137"></a>UAE Legislation Platform (uaelegislation.gov.ae). [Federal Decree-Law No. (34) of 2021 on Countering Rumors and Cybercrimes](https://uaelegislation.gov.ae/en/legislations/1526/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 16 Aug 2026: [https://web.archive.org/web/20260816170304/https://uaelegislation.gov.ae/en/legislations/1526/download](https://web.archive.org/web/20260816170304/https://uaelegislation.gov.ae/en/legislations/1526/download). Undated: possibly outdated.
+138. <a id="o138"></a>UAE Legislation Platform (uaelegislation.gov.ae). [Federal Decree by Law No. (30) of 2021 On Combating Narcotics and Psychotropic Substances](https://uaelegislation.gov.ae/en/legislations/1540/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 15 Apr 2025: [https://web.archive.org/web/20250415110742/https://uaelegislation.gov.ae/en/legislations/1540/download](https://web.archive.org/web/20250415110742/https://uaelegislation.gov.ae/en/legislations/1540/download). Undated: possibly outdated.
+139. <a id="o139"></a>UAE Legislation Platform (uaelegislation.gov.ae), 11 Dec 2025. [UAE Government Issues a Federal Decree-Law Amending Certain Provisions of the Law on Combating Narcotic Drugs and Psychotropic Substances](https://uaelegislation.gov.ae/en/news/uae-government-issues-a-federal-decree-law-amending-certain-provisions-of-the-law-on-combating-narcotic-drugs-and-psychotropic-substances). Accessed 8 Nov 2026. Possibly outdated.
+140. <a id="o140"></a>Embassy of Bangladesh, Abu Dhabi. [Travel Permit (out pass) application form](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-abudhabi-mofa/2024/12/5b8892537f99433c8cad568c8f36f808.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+141. <a id="o141"></a>Consulate General of Bangladesh, Dubai, 27 Jul 2026. [Travel Permit (Out pass)](https://bcgdubai.gov.bd/travel-permit-out-pass/). Accessed 8 Nov 2026.
+142. <a id="o142"></a>Embassy of Bangladesh, Abu Dhabi. [Consulates General (Dubai contacts)](https://abudhabi.mofa.gov.bd/pages/static-pages/6952667335ce18e1c05a92e4). Accessed 8 Nov 2026. Undated: possibly outdated.
+143. <a id="o143"></a>Ministry of Human Resources and Emiratisation (MOHRE). [Register Labour Complaints - Private Sector Employees](https://www.mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 7 Mar 2026: [https://web.archive.org/web/20260307152706/https://mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022](https://web.archive.org/web/20260307152706/https://mohre.gov.ae/en/services/register-labor-complaints-private-sector-employees-2022). Undated: possibly outdated.
+144. <a id="o144"></a>Ministry of Human Resources and Emiratisation (MOHRE), 26 Dec 2023. [Ministerial Resolution No. (782) of 2023 Regulating the Process for Resolving Individual Labour Complaints](https://u.ae/-/media/Mohre-2024/Ministerial-Resolution-No-782-of-2023-Regulating-the-Process-for-Resolving-Individual-Labour-Complai.pdf). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 23 May 2024: [https://web.archive.org/web/20240523045430/https://u.ae/-/media/Mohre-2024/Ministerial-Resolution-No-782-of-2023-Regulating-the-Process-for-Resolving-Individual-Labour-Complai.pdf](https://web.archive.org/web/20240523045430/https://u.ae/-/media/Mohre-2024/Ministerial-Resolution-No-782-of-2023-Regulating-the-Process-for-Resolving-Individual-Labour-Complai.pdf). Possibly outdated.
+145. <a id="o145"></a>Ministry of Human Resources and Emiratisation (MOHRE). [My Salary Complaint - Private Sector Employees](https://www.mohre.gov.ae/en/services/my-salary-complaint-private-sector-employees-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 13 Jan 2026: [https://web.archive.org/web/20260113181726/https://mohre.gov.ae/en/services/my-salary-complaint-private-sector-employees-2022](https://web.archive.org/web/20260113181726/https://mohre.gov.ae/en/services/my-salary-complaint-private-sector-employees-2022). Undated: possibly outdated.
+146. <a id="o146"></a>UAE Government Portal (u.ae), 12 Aug 2026. [Resolving labour disputes](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/labour-dispute). Accessed 8 Nov 2026.
+147. <a id="o147"></a>Ministry of Human Resources and Emiratisation (MOHRE). [Cancellation of an Absence from Work Complaint (Absconding Report)](https://www.mohre.gov.ae/en/services/cancellation-of-an-absence-from-work-complaint-absconding-report-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 1 Apr 2026: [https://web.archive.org/web/20260401100956/https://www.mohre.gov.ae/en/services/cancellation-of-an-absence-from-work-complaint-absconding-report-2022](https://web.archive.org/web/20260401100956/https://www.mohre.gov.ae/en/services/cancellation-of-an-absence-from-work-complaint-absconding-report-2022). Undated: possibly outdated.
+148. <a id="o148"></a>Ministry of Human Resources and Emiratisation (MOHRE). [Issuance of a New Work Permit - Transfer Work Permit](https://www.mohre.gov.ae/en/services/transfer-work-permit-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 26 Mar 2026: [https://web.archive.org/web/20260326011700/https://mohre.gov.ae/en/services/transfer-work-permit-2022](https://web.archive.org/web/20260326011700/https://mohre.gov.ae/en/services/transfer-work-permit-2022). Undated: possibly outdated.
+149. <a id="o149"></a>Jebel Ali Free Zone Authority (Jafza), 29 Sep 2021. [Issuing a visa for an employee for Jafza companies](https://www.jafza.ae/resource-centre/guides/issuing-a-visa-for-an-employee-for-jafza-companies/). Accessed 8 Nov 2026. Possibly outdated.
+150. <a id="o150"></a>UAE Government portal (u.ae), 12 Aug 2026. [Working in free zones](https://u.ae/en/information-and-services/jobs/Sector-of-employment/working-in-free-zones). Accessed 8 Nov 2026.
+151. <a id="o151"></a>Jebel Ali Free Zone Authority (Jafza), 30 Jun 2024. [Apply for Employment Visa Entry Permit - New (EV EP)](https://www.jafza.ae/resource-centre/guides/apply-for-employment-visa-entry-permit/). Accessed 8 Nov 2026. Possibly outdated.
+152. <a id="o152"></a>Jebel Ali Free Zone Authority (Jafza), 30 Jun 2024. [Employee Arrival Intimation](https://www.jafza.ae/resource-centre/guides/employee-arrival-intimation/). Accessed 8 Nov 2026. Possibly outdated.
+153. <a id="o153"></a>Bureau of Manpower, Employment and Training (BMET), 8 Nov 2026. [OEP Country Clearance report: UAE, women, 2025](https://www.oep.gov.bd/reports/country-clearance?draw=1&start=0&length=10&approval_date_from=2025-01-01&approval_date_to=2025-12-31&country_id%5B%5D=188&gender_id=2). Accessed 8 Nov 2026.
+154. <a id="o154"></a>Bureau of Manpower, Employment and Training (BMET), 1 Jul 2025. [Overseas Employment of Female Workers from 2004 to 2025 (up to May 2025), country-wise](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/e74507c002bd451988df50dc0b17d569.jpg). Accessed 8 Nov 2026. Possibly outdated.
+155. <a id="o155"></a>Ministry of Human Resources and Emiratisation (MOHRE), 7 Nov 2026. [Issuance of a new work permit (domestic workers)](https://www.mohre.gov.ae/en/services/issuance-of-a-new-work-permit-domestic-workers-2022). Accessed 8 Nov 2026.
+156. <a id="o156"></a>UAE Legislation portal (uaelegislation.gov.ae), 30 Nov 2022. [Cabinet Resolution No. 106 of 2022, Executive Regulations of Federal Decree-Law No. 9 of 2022 on Domestic Workers](https://uaelegislation.gov.ae/en/legislations/1620/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 24 Apr 2025: [https://web.archive.org/web/20250424202546/https://uaelegislation.gov.ae/en/legislations/1620/download](https://web.archive.org/web/20250424202546/https://uaelegislation.gov.ae/en/legislations/1620/download). Possibly outdated.
+157. <a id="o157"></a>Ministry of Expatriates' Welfare and Overseas Employment, May 2024. [Housekeeping training curriculum for GCC-bound women migrant workers (BMET, with IOM)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/50f4a283bb184cb1932fff038b147814.pdf). Accessed 8 Nov 2026. Possibly outdated.
+158. <a id="o158"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 Sep 2025. [Approval to send women domestic workers (21 agencies), 1 September 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2024/12/8a41985149db47f88907870f3a49f02c.pdf). Accessed 8 Nov 2026. Possibly outdated.
+159. <a id="o159"></a>Ministry of Human Resources and Emiratisation (MOHRE), 5 Sep 2023. [MoHRE urges employers and families to deal exclusively with officially licensed domestic worker recruitment offices](https://mohre.gov.ae/en/media-center/news/5/9/2023/mohre-calls-business-owners-and-families-to-exclusively-deal-with-officially-licensed-domestic-worke). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 13 Dec 2025: [https://web.archive.org/web/20251213040631/https://mohre.gov.ae/en/media-center/news/5/9/2023/mohre-calls-business-owners-and-families-to-exclusively-deal-with-officially-licensed-domestic-worke](https://web.archive.org/web/20251213040631/https://mohre.gov.ae/en/media-center/news/5/9/2023/mohre-calls-business-owners-and-families-to-exclusively-deal-with-officially-licensed-domestic-worke). Possibly outdated.
+160. <a id="o160"></a>Ministry of Human Resources and Emiratisation (MOHRE), 9 Feb 2024. [Administrative Resolution No. 5 of 2024 (operation manual for domestic worker recruitment offices)](https://mohre.gov.ae/assets/download/594f4504/Administrative%20Resolution%20No.%205%20of%202024.pdf.aspx). Accessed 8 Nov 2026. Possibly outdated.
+161. <a id="o161"></a>Ministry of Human Resources and Emiratisation (MOHRE), 16 May 2024. [Domestic Workers Page (Awareness and Guidance)](https://www.mohre.gov.ae/en/media-center/awareness-and-guidance/domestic-workers-page.aspx). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 13 Jun 2025: [https://web.archive.org/web/20250613152740/https://mohre.gov.ae/en/media-center/Awareness-and-Guidance/domestic-workers-page.aspx](https://web.archive.org/web/20250613152740/https://mohre.gov.ae/en/media-center/Awareness-and-Guidance/domestic-workers-page.aspx). Possibly outdated.
+162. <a id="o162"></a>Embassy of Bangladesh, Abu Dhabi. [Agreement between Employer and Employee (form for attestation of employment, residence and housemaid visas)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-abudhabi-mofa/2024/12/39b6dff9bbe74e0dbd1a9578aa5eda8f.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+163. <a id="o163"></a>Dubai Foundation for Women and Children (DFWAC). [Helpline](https://www.dfwac.ae/services/helpline). Accessed 8 Nov 2026. Undated: possibly outdated.
+164. <a id="o164"></a>Ministry of Human Resources and Emiratisation (MOHRE), via u.ae, 20 Dec 2022. [Ministerial Resolution No. 675 of 2022 on the Coverage of Certain Domestic Work Professions under the Wages Protection System](https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-675-of-2022-On-the-Coverage-of-Certain-Domestic-Work-Professions-Under-the.pdf). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 15 Jul 2024: [https://web.archive.org/web/20240715094024/https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-675-of-2022-On-the-Coverage-of-Certain-Domestic-Work-Professions-Under-the.pdf](https://web.archive.org/web/20240715094024/https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-675-of-2022-On-the-Coverage-of-Certain-Domestic-Work-Professions-Under-the.pdf). Possibly outdated.
+165. <a id="o165"></a>Ministry of Human Resources and Emiratisation (MOHRE), via u.ae, 20 Dec 2022. [Ministerial Resolution No. 674 of 2022 on the Regulation of Labour Relations for Domestic Workers](https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-674-of-2022-Regarding-the-Regulation-of-Labor-Relations-for-Domestic-Worke.pdf). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 14 Jul 2024: [https://web.archive.org/web/20240714125325/https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-674-of-2022-Regarding-the-Regulation-of-Labor-Relations-for-Domestic-Worke.pdf](https://web.archive.org/web/20240714125325/https://u.ae/-/media/Mohre-resolutions/Ministerial-Resolution-No-674-of-2022-Regarding-the-Regulation-of-Labor-Relations-for-Domestic-Worke.pdf). Possibly outdated.
+166. <a id="o166"></a>UAE Government portal (u.ae), 27 Aug 2026. [Combatting human trafficking](https://u.ae/en/about-the-uae/human-rights-in-the-uae/combatting-human-trafficking). Accessed 8 Nov 2026.
+167. <a id="o167"></a>Consulate General of Bangladesh, Dubai, 6 Apr 2025. [Address & Location (contact)](https://dubai.mofa.gov.bd/pages/static-pages/6952669935ce18e1c05aa471). Accessed 8 Nov 2026. Possibly outdated.
+168. <a id="o168"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuance of a single-entry tourist visa](https://www.gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+169. <a id="o169"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a tourist visa for several entries](https://www.gdrfad.gov.ae/en/services/f9e586fb-0642-11ec-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+170. <a id="o170"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Refund of Fees](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e5e). Accessed 8 Nov 2026. Undated: possibly outdated.
+171. <a id="o171"></a>Air Arabia (airline). [OK to Board (FAQ)](https://www.airarabia.com/en/help/frequently-asked-questions/faq-source/booking/ok-to-board). Accessed 8 Nov 2026. Undated: possibly outdated.
+172. <a id="o172"></a>Dubai Airports. [Passport control and visas](https://dubaiairports.ae/information/immigration-visas). Accessed 8 Nov 2026. Undated: possibly outdated.
+173. <a id="o173"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Visa Extension](https://icp.gov.ae/en/services-details/?serviceid=64afe3c1035448005bd52e62). Accessed 8 Nov 2026. Undated: possibly outdated.
+174. <a id="o174"></a>UAE Government portal (u.ae), 13 Jul 2026. [Visa fees and fines](https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/visa-fees). Accessed 8 Nov 2026.
+175. <a id="o175"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Issuance of a Long-Term Multiple-Entry Tourist Visa - 5 Years](https://icp.gov.ae/en/services-details/?serviceid=68f5bc968c587a0011cb16cd). Accessed 8 Nov 2026. Undated: possibly outdated.
+176. <a id="o176"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a multi-entry tourist visa (5 years)](https://www.gdrfad.gov.ae/en/services/7fe37963-b7f8-11ed-5210-4cd98f768936). Accessed 8 Nov 2026. Undated: possibly outdated.
+177. <a id="o177"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a visit visa to explore job opportunities](https://gdrfad.gov.ae/en/services/2a679791-408a-11ed-4fe5-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+178. <a id="o178"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Issuance of a long-term multiple-entry tourist visa for a family group - 5 years](https://icp.gov.ae/en/services-details/?serviceid=68e73f2f5ae59b00117389ea). Accessed 8 Nov 2026. Undated: possibly outdated.
+179. <a id="o179"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuance of an Entry Visa for Residents of the GCC Member States](https://www.gdrfad.gov.ae/en/services/ee043e4a-5c61-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+180. <a id="o180"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai), 19 Jun 2026. [GDRFA Dubai addresses violations involving the misuse of visa procedures through social media platforms (19 Jun 2026)](https://www.gdrfad.gov.ae/en/node/14465). Accessed 8 Nov 2026.
+181. <a id="o181"></a>UAE Government portal (u.ae), 28 Sep 2026. [Jobseeker visit visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Visit-visa/jobseeker-visit-visa). Accessed 8 Nov 2026.
+182. <a id="o182"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Issuance of a Job Exploration Visa - 60 Days - Single Entry](https://icp.gov.ae/en/services-details/?serviceid=68e3509b5ae59b00117383ea). Accessed 8 Nov 2026. Undated: possibly outdated.
+183. <a id="o183"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a visit visa for a relative or friend for one entry](https://www.gdrfad.gov.ae/en/services/d551ce89-52e8-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+184. <a id="o184"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 6 Oct 2025. [ICP adds four new visit visa categories and updates conditions and durations of existing visas (29 Sep 2025)](https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-port-security-adds-four-new-visit-visa-categories-and-updates-conditions-and-durations-of-existing-visas/). Accessed 8 Nov 2026. Possibly outdated.
+185. <a id="o185"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuance of a residence permit for humanitarian cases](https://www.gdrfad.gov.ae/en/services/f52024ec-b812-11ed-5210-4cd98f768936). Accessed 8 Nov 2026. Undated: possibly outdated.
+186. <a id="o186"></a>UAE Ministry of Foreign Affairs, 28 Oct 2026. [Documents Attestation](https://www.mofa.gov.ae/en/services/attestation). Accessed 8 Nov 2026.
+187. <a id="o187"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuing an entry visa for residence without work - Family Sponsorship](https://www.gdrfad.gov.ae/en/services/d551ce7b-52e8-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+188. <a id="o188"></a>Dubai Land Department. [Register / Renew Tenancy Contract (Ejari)](https://dubailand.gov.ae/en/eservices/register-renew-ejari-contract/). Accessed 8 Nov 2026. Undated: possibly outdated.
+189. <a id="o189"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuance of a residence permit for foreigner family members](https://www.gdrfad.gov.ae/en/services/bf409606-56e2-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+190. <a id="o190"></a>Ministry of Human Resources and Emiratisation (MOHRE), 26 Mar 2026. [Issuance of a New Work Permit - Dependents Sponsored by Family Members](https://www.mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 26 Mar 2026: [https://web.archive.org/web/20260326000535/https://mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022](https://web.archive.org/web/20260326000535/https://mohre.gov.ae/en/services/work-permits-for-dependents-sponsored-by-family-members-2022).
+191. <a id="o191"></a>DMCC (Dubai Multi Commodities Centre), 30 Mar 2026. [Your Guide to Applying for Dubai Free Zone Visas with DMCC](https://dmcc.ae/blog/the-4-types-of-dubai-free-zone-visas-at-dmcc). Accessed 8 Nov 2026.
+192. <a id="o192"></a>UAE Government portal (u.ae), 28 Jul 2026. [Visit visa to explore investment opportunities](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Investor-visa/visit-visa-to-explore-investment-opportunities). Accessed 8 Nov 2026.
+193. <a id="o193"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Issuance of a Visa to Explore Business Establishment Opportunities for 90 Days - Single Entry](https://icp.gov.ae/en/services-details/?serviceid=68e350315ae59b00117383e7). Accessed 8 Nov 2026. Undated: possibly outdated.
+194. <a id="o194"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a visit visa for the purpose of exploring business opportunities](https://gdrfad.gov.ae/en/services/957ca221-4083-11ed-4fe5-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+195. <a id="o195"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a visit visa for the purpose of study, training or rehabilitation](https://www.gdrfad.gov.ae/en/services/d551ce8d-52e8-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+196. <a id="o196"></a>UAE Government portal (u.ae), 28 Sep 2026. [Medical visa (patient and companion entry permits)](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/patient-and-companion-entry-permits). Accessed 8 Nov 2026.
+197. <a id="o197"></a>General Directorate of Identity and Foreigners Affairs - Dubai (GDRFA Dubai). [Issuing a Medical Visa for one or several entries](https://www.gdrfad.gov.ae/en/services/d551ce91-52e8-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+198. <a id="o198"></a>Ministry of Human Resources and Emiratisation (MOHRE), 25 Mar 2026. [Issuance of a New Work Permit - Mission Work Permit](https://www.mohre.gov.ae/en/services/mission-work-permit-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 25 Mar 2026: [https://web.archive.org/web/20260325230045/https://mohre.gov.ae/en/services/mission-work-permit-2022](https://web.archive.org/web/20260325230045/https://mohre.gov.ae/en/services/mission-work-permit-2022).
+199. <a id="o199"></a>UAE Government portal (u.ae), 28 Jul 2026. [Transit visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/transit-visa). Accessed 8 Nov 2026.
+200. <a id="o200"></a>UAE Government portal (u.ae), 28 Sep 2026. [Residence visa for studying in the UAE](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/residence-visa-for-studying-in-the-uae). Accessed 8 Nov 2026.
+201. <a id="o201"></a>Commission for Academic Accreditation (CAA), UAE. [Higher Education Institutions](https://caa.ae/Pages/Institutes/All.aspx). Accessed 8 Nov 2026. Undated: possibly outdated.
+202. <a id="o202"></a>Ministry of Human Resources and Emiratisation (MOHRE), 8 Mar 2026. [Training and Work Permit for Students](https://www.mohre.gov.ae/en/services/training-and-work-permit-for-students-2022). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 8 Mar 2026: [https://web.archive.org/web/20260308104802/https://mohre.gov.ae/en/services/training-and-work-permit-for-students-2022](https://web.archive.org/web/20260308104802/https://mohre.gov.ae/en/services/training-and-work-permit-for-students-2022).
+203. <a id="o203"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuance of a green visa (high-level skilled worker)](https://www.gdrfad.gov.ae/en/services/c4d66f28-408c-11ed-4fe5-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+204. <a id="o204"></a>UAE Government portal (u.ae), 28 Jul 2026. [Green visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Investor-visa/Green-visa). Accessed 8 Nov 2026.
+205. <a id="o205"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuance of a green visa (self-employment)](https://www.gdrfad.gov.ae/en/services/c4d66f2d-408c-11ed-4fe5-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+206. <a id="o206"></a>Abu Dhabi Residents Office (ADRO). [Green visa: Freelancers](https://adro.gov.ae/Visas/Types-of-Visas/Abu-Dhabi-Green-Visa/Freelancers). Accessed 8 Nov 2026. Undated: possibly outdated.
+207. <a id="o207"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Green visa issuance (investor/partner)](https://www.gdrfad.gov.ae/en/services/2b2f69af-408c-11ed-4fe5-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+208. <a id="o208"></a>UAE Government portal (u.ae), 28 Jul 2026. [Golden visa](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/golden-visa). Accessed 8 Nov 2026.
+209. <a id="o209"></a>Emirates News Agency (WAM), 8 Jul 2025. [UAE denies rumours about lifetime Golden Visa for certain nationalities](https://www.wam.ae/en/article/bkkw61s-uae-denies-rumours-about-lifetime-golden-visa-for). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 17 Apr 2026: [https://web.archive.org/web/20260417055529/https://www.wam.ae/en/article/bkkw61s-uae-denies-rumours-about-lifetime-golden-visa-for](https://web.archive.org/web/20260417055529/https://www.wam.ae/en/article/bkkw61s-uae-denies-rumours-about-lifetime-golden-visa-for). Possibly outdated.
+210. <a id="o210"></a>UAE Government portal (u.ae), 7 Aug 2026. [Residence visa for working outside the UAE (virtual work visa)](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae). Accessed 8 Nov 2026.
+211. <a id="o211"></a>General Directorate of Identity and Foreigners Affairs Dubai (GDRFA). [Issuance of the virtual work residence permit](https://www.gdrfad.gov.ae/en/services/f52024e3-b812-11ed-5210-4cd98f768936). Accessed 8 Nov 2026. Undated: possibly outdated.
+212. <a id="o212"></a>UAE Government portal (u.ae), 28 Jul 2026. [Residence visa for the retired](https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-the-retired). Accessed 8 Nov 2026.
+213. <a id="o213"></a>UAE Government portal (u.ae), 4 Nov 2026. [Having a baby](https://u.ae/en/information-and-services/social-affairs/Life-events/having-a-baby). Accessed 8 Nov 2026.
+214. <a id="o214"></a>UAE Legislation portal (uaelegislation.gov.ae), 2022. [Federal Decree by Law No. (10) of 2022 concerning the Registration of Births and Deaths](https://uaelegislation.gov.ae/en/legislations/1595/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 22 Nov 2024: [https://web.archive.org/web/20241122014721/https://uaelegislation.gov.ae/en/legislations/1595/download](https://web.archive.org/web/20241122014721/https://uaelegislation.gov.ae/en/legislations/1595/download). Possibly outdated.
+215. <a id="o215"></a>UAE Ministry of Foreign Affairs. [FAQs (attestation)](https://www.mofa.gov.ae/en/faqs). Accessed 8 Nov 2026. Undated: possibly outdated.
+216. <a id="o216"></a>Consulate General of Bangladesh, Dubai, 27 Jul 2026. [Birth Registration](https://bcgdubai.gov.bd/birth-registration/). Accessed 8 Nov 2026.
+217. <a id="o217"></a>Embassy of Bangladesh, Abu Dhabi, 20 Aug 2025. [Birth Registration Certificate (BRC)](https://abudhabi.mofa.gov.bd/pages/static-pages/6952669235ce18e1c05aa1d0). Accessed 8 Nov 2026. Possibly outdated.
+218. <a id="o218"></a>Consulate General of Bangladesh, Dubai, 6 Oct 2026. [E-Passport](https://bcgdubai.gov.bd/e-passport/). Accessed 8 Nov 2026.
+219. <a id="o219"></a>Embassy of Bangladesh, Abu Dhabi, 15 Oct 2024. [E-Passport Issue/Reissue](https://abudhabi.mofa.gov.bd/pages/static-pages/6952667d35ce18e1c05a9876). Accessed 8 Nov 2026. Possibly outdated.
+220. <a id="o220"></a>Dubai Health Authority, Health Insurance Corporation (isahd), 2020. [Policy Directive 11 of 2020: Maternity Coverage and New Born Additions](https://www.isahd.ae/content/docs/PD%2011-2020%20Maternity%20Coverage%20and%20New%20Born%20Additions.pdf). Accessed 8 Nov 2026. Possibly outdated.
+221. <a id="o221"></a>Consulate General of Bangladesh, Dubai, 2 Oct 2026. [Wage Earners' Welfare Card (WEWB membership)](https://bcgdubai.gov.bd/wage-earners-welfare-card/). Accessed 8 Nov 2026.
+222. <a id="o222"></a>UAE Legislation portal (uaelegislation.gov.ae), 2021. [Federal Law by Decree No. (31) of 2021 Promulgating the Crimes and Penalties Law](https://uaelegislation.gov.ae/en/legislations/1529/download). Accessed 8 Nov 2026. Archived copy, Wayback Machine, 12 Oct 2026: [https://web.archive.org/web/20261012205339/https://uaelegislation.gov.ae/en/legislations/1529/download](https://web.archive.org/web/20261012205339/https://uaelegislation.gov.ae/en/legislations/1529/download). Possibly outdated.
+223. <a id="o223"></a>Bangladesh Bank, 1 Jul 2026. [Simple Average Cost of Wage Earners' Remittances (Jan-Jun 2026)](https://www.bb.org.bd/econdata/remittance/remittance_cost.pdf). Accessed 8 Nov 2026.
+224. <a id="o224"></a>Central Bank of the UAE. [Licensing: Search Financial Institutions (exchange business rows)](https://centralbank.ae/en/licensing/#exchange-business). Accessed 8 Nov 2026. Undated: possibly outdated.
+225. <a id="o225"></a>Department of National Savings, Bangladesh, 14 Apr 2026. [Wage Earner Development Bond](https://nationalsavings.gov.bd/pages/static-pages/6922dfd3933eb65569e242e9). Accessed 8 Nov 2026.
+226. <a id="o226"></a>General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA), 1 Sep 2021. [Federal Decree-Law No. 29 of 2021 Regarding Entry and Residence of Aliens (English translation)](https://www.gdrfad.gov.ae/themes/gdrfad/content/pdf/Law-of-Movement-and-Residence-of-Aliens-en.pdf). Accessed 8 Nov 2026. Possibly outdated.
+227. <a id="o227"></a>Consulate General of Bangladesh, Dubai, 10 Nov 2024. [General Amnesty](https://bcgdubai.gov.bd/general-amnesty/). Accessed 8 Nov 2026. Possibly outdated.
+228. <a id="o228"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 24 Sep 2024. [Passport validity period to be one month instead of 6 months to enable violators to amend their status](https://icp.gov.ae/en/media-center/identity-and-citizenship-passport-validity-period-to-be-one-month-instead-of-6-months-to-enable-violators-to-amend-their-status/). Accessed 8 Nov 2026. Possibly outdated.
+229. <a id="o229"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 4 Mar 2026. [Identity and Citizenship Waives Overstay Fines for Those Affected by Airspace Closure](https://icp.gov.ae/en/media-center/identity-and-citizenship-waives-overstay-fines-for-those-affected-by-airspace-closure/). Accessed 8 Nov 2026.
+230. <a id="o230"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 31 Mar 2026. [Measures Reinforcing the UAE's Progressive Vision](https://icp.gov.ae/en/measures-reinforcing-the-uaes-progressive-vision/). Accessed 8 Nov 2026.
+231. <a id="o231"></a>Emirates News Agency (WAM), 18 Jun 2026. [ICP grants individuals affected by exceptional circumstances a grace period](https://www.wam.ae/en/article/c0scyu2-icp-grants-individuals-affected-exceptional). Accessed 8 Nov 2026.
+232. <a id="o232"></a>Consulate General of Bangladesh, Dubai, 25 Aug 2026. [Consulate General of the People's Republic of Bangladesh, Dubai (home page, consular reports)](https://bcgdubai.gov.bd/). Accessed 8 Nov 2026.
+233. <a id="o233"></a>Consulate General of Bangladesh, Dubai, 9 Sep 2024. [Download Forms](https://bcgdubai.gov.bd/download-forms/). Accessed 8 Nov 2026. Possibly outdated.
+234. <a id="o234"></a>Consulate General of Bangladesh, Dubai, 30 Mar 2026. [Service Hour](https://bcgdubai.gov.bd/service-hour/). Accessed 8 Nov 2026.
+235. <a id="o235"></a>Consulate General of Bangladesh, Dubai, 17 Sep 2024. [Address & Location](https://bcgdubai.gov.bd/address-location/). Accessed 8 Nov 2026. Possibly outdated.
+236. <a id="o236"></a>General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA). [Fines Inquiry Service](https://www.gdrfad.gov.ae/en/fines-inquiry-service). Accessed 8 Nov 2026. Undated: possibly outdated.
+237. <a id="o237"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). [Contact Us](https://icp.gov.ae/en/contact-us/). Accessed 8 Nov 2026. Undated: possibly outdated.
+238. <a id="o238"></a>Dubai Police. [Circulars and travel bans](https://www.dubaipolice.gov.ae/app/services/financial-cases#fc). Accessed 8 Nov 2026. Undated: possibly outdated.
+239. <a id="o239"></a>Abu Dhabi Judicial Department. [Estafser (case and travel-ban inquiry)](https://www.adjd.gov.ae/sites/eServices/EN/Pages/Estafser.aspx). Accessed 8 Nov 2026. Undated: possibly outdated.
+240. <a id="o240"></a>General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA). [Issuance of an Departure Permit](https://www.gdrfad.gov.ae/en/services/a39eb497-5ba5-11ea-0320-0050569629e8). Accessed 8 Nov 2026. Undated: possibly outdated.
+241. <a id="o241"></a>Dubai Police. [Report Lost Item](https://www.dubaipolice.gov.ae/app/services/lost-and-found/report-lost-item). Accessed 8 Nov 2026. Undated: possibly outdated.
+242. <a id="o242"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help through labour welfare wings (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dd0e933eb65569e1356c). Accessed 8 Nov 2026.
+243. <a id="o243"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 8 Nov 2026.
+244. <a id="o244"></a>myGov (Government of Bangladesh), Wage Earners' Welfare Board service. [Application for legal help abroad](https://www.mygov.bd/services/info?id=BDGS-1638179893). Accessed 8 Nov 2026. Undated: possibly outdated.
+245. <a id="o245"></a>Wage Earners' Welfare Board, 16 Sep 2026. [Citizen's Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 8 Nov 2026.
+246. <a id="o246"></a>Consulate General of Bangladesh, Dubai. [Meet Our Team (list of officers)](https://bcgdubai.gov.bd/list-of-officers/). Accessed 8 Nov 2026. Undated: possibly outdated.
+247. <a id="o247"></a>Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), 8 Aug 2018. ['Protect Yourself by Changing Your Status'.. UAE Makes People Happier](https://icp.gov.ae/en/media-center/protect-yourself-by-changing-your-status-uae-makes-people-happier/). Accessed 8 Nov 2026. Possibly outdated.
+248. <a id="o248"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Migrant worker insurance (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dbcb933eb65569e0c955). Accessed 8 Nov 2026.
+249. <a id="o249"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Tk 3 lakh financial grant (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 8 Nov 2026.
+250. <a id="o250"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Financial help for injured/sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 8 Nov 2026.
+251. <a id="o251"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Membership registration](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 8 Nov 2026.
+252. <a id="o252"></a>Embassy of Bangladesh, Abu Dhabi, 29 Sep 2026. [Notice: Wage Earners' Welfare Board welfare fee / membership fee re-adjustment (attachment)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-abudhabi-mofa/2026/8/1523a741-1cea-4d98-93f8-5346122d222d.jpeg). Accessed 8 Nov 2026.
+253. <a id="o253"></a>UAE Government Portal (u.ae), 15 Oct 2026. [Work Injury Compensation in the UAE](https://u.ae/en/information-and-services/jobs/Sector-of-employment/employment-in-the-private-sector/Work-Injury-Compensation-in-the-UAE). Accessed 8 Nov 2026.
+254. <a id="o254"></a>UAE Government portal (u.ae), 1 Oct 2026. [Handling emergencies](https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/handling-emergencies). Accessed 8 Nov 2026.
+255. <a id="o255"></a>Embassy of Bangladesh, Abu Dhabi. [Patient visit report form](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-abudhabi-mofa/2024/12/70e3358aab544e4fbe85af1dcdfcc1fb.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+256. <a id="o256"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Bringing home injured and sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e05e933eb65569e26b8b). Accessed 8 Nov 2026.
+257. <a id="o257"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 8 Nov 2026.
+258. <a id="o258"></a>Wage Earners' Welfare Board, 1 Jan 2026. [Notice to migrant workers on insurance (image) (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/1/765079f5-04a8-4db9-ad33-031a1ba2d2eb.jpg). Accessed 8 Nov 2026.
+259. <a id="o259"></a>Embassy of Bangladesh, Abu Dhabi, 30 Apr 2025. [Required documents for clearance of human remains](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-abudhabi-mofa/2024/12/cf770f60f7434f889ef24d1765a293b6.pdf). Accessed 8 Nov 2026. Possibly outdated.
+260. <a id="o260"></a>Consulate General of Bangladesh, Dubai, 7 Jul 2026. [Dead Body Repatriation](https://bcgdubai.gov.bd/dead-body-repatriation/). Accessed 8 Nov 2026.
+261. <a id="o261"></a>Dubai Health. [Embalming and repatriation of the deceased](https://dubaihealth.ae/service/embalming-and-repatriation-of-the-deceased). Accessed 8 Nov 2026. Undated: possibly outdated.
+262. <a id="o262"></a>myGov (Government of Bangladesh), for the Wage Earners' Welfare Board. [Application to bring home a migrant worker's body (Wage Earners' Welfare Board)](https://www.mygov.bd/services/?id=BDGS-1638167134). Accessed 8 Nov 2026. Undated: possibly outdated.
+263. <a id="o263"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 8 Nov 2026.
+264. <a id="o264"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help with local burial abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db9e933eb65569e0b57c). Accessed 8 Nov 2026.
+265. <a id="o265"></a>myGov (Government of Bangladesh), Wage Earners' Welfare Board service. [Application for permission to bury a migrant worker's body in the destination country](https://www.mygov.bd/services/info?id=BDGS-1638246958). Accessed 8 Nov 2026. Undated: possibly outdated.
+266. <a id="o266"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 8 Nov 2026.
+267. <a id="o267"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 8 Nov 2026.
+268. <a id="o268"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help recovering death compensation and dues (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5a933eb65569e2165e). Accessed 8 Nov 2026.
+269. <a id="o269"></a>ILOE Insurance Pool (managed by Dubai Insurance). [ILOE scheme brochure (claims)](https://www.iloe.ae/pdf/Brochure-iloe-claim.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+270. <a id="o270"></a>ILOE Insurance Pool (managed by Dubai Insurance). [ILOE Claims Submission Guideline](https://www.iloe.ae/pdf/Customer%20Journey%20-%20ILOE%20Claims%20-%20AR%20-%20EN.pdf). Accessed 8 Nov 2026. Undated: possibly outdated.
+271. <a id="o271"></a>ILOE Insurance Pool (managed by Dubai Insurance). [About the Involuntary Loss of Employment Scheme](https://www.iloe.ae/). Accessed 8 Nov 2026. Undated: possibly outdated.
+272. <a id="o272"></a>UAE Government portal (u.ae), 27 Oct 2026. [Customs clearance](https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance). Accessed 8 Nov 2026.
+273. <a id="o273"></a>National Board of Revenue, Bangladesh (Bangladesh Gazette), 3 Jun 2025. [Non-Tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71-Customs)](https://nbr.gov.bd/uploads/sros/%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%9F%E0%A6%95_%E0%A6%AF%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80_%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97%E0%A7%87%E0%A6%9C_%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE,_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB.pdf). Accessed 8 Nov 2026. Possibly outdated.
+274. <a id="o274"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 8 Nov 2026. Undated: possibly outdated.
+275. <a id="o275"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 8 Nov 2026.
+276. <a id="o276"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 8 Nov 2026.
+277. <a id="o277"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 8 Nov 2026.
+278. <a id="o278"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 8 Nov 2026.
+279. <a id="o279"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 8 Nov 2026. Undated: possibly outdated.
+280. <a id="o280"></a>Embassy of Bangladesh, Abu Dhabi, 16 Mar 2026. [Consular Hours](https://abudhabi.mofa.gov.bd/pages/static-pages/6952667d35ce18e1c05a9809). Accessed 8 Nov 2026.
+281. <a id="o281"></a>Embassy of Bangladesh, Abu Dhabi. [Officers Profile](https://abudhabi.mofa.gov.bd/pages/officers-profile). Accessed 8 Nov 2026. Undated: possibly outdated.
+282. <a id="o282"></a>Wage Earners' Welfare Board, 10 Sep 2024. [Annual Report 2023-24](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 8 Nov 2026. Possibly outdated.
+283. <a id="o283"></a>General Directorate of Residency and Foreigners Affairs, Dubai (GDRFA). [Contact Information](https://www.gdrfad.gov.ae/en/contact-information). Accessed 8 Nov 2026. Undated: possibly outdated.
+284. <a id="o284"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 May 2025. [Office address](https://probashi.gov.bd/pages/static-pages/694032ef35ce18e1c05646cf). Accessed 8 Nov 2026. Possibly outdated.
+285. <a id="o285"></a>UAE Ministry of Foreign Affairs. [UAE Embassy, Dhaka (mission page)](https://www.mofa.gov.ae/en/missions/dhaka). Accessed 8 Nov 2026. Undated: possibly outdated.
 
 <a id="needs-an-official-source"></a>
 

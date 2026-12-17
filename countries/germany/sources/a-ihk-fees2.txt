@@ -1,0 +1,164 @@
+PAGE META: date: 2025-04-17
+
+Informationen zu Gebühren und Förderung
+
+    Keyboard shortcuts
+
+    You can use the following keyboard shortcuts to navigate more quickly:
+
+Alt
+ +
+
+Arrow Left
+:
+
+    Go back to the previous page
+
+Alt
+ +
+
+Arrow Right
+:
+
+    Go back to the next page
+
+Home
+:
+
+    Scroll to the top of the page
+
+End
+:
+
+    Scroll to the bottom of the page
+
+Space
+:
+
+    Scroll down
+
+Shift
+ +
+
+Space
+:
+
+    Scroll up
+
+de
+
+en
+
+fr
+
+es
+
+ru
+
+pl
+
+tr
+
+ar
+
+uk
+
+Home
+
+Procedure
+
+Informationen zu Gebühren und Förderung
+
+Fees and support for procedure fees
+
+The fees IHK FOSA is authorised to set for its administrative decisions can be viewed in approved IHK FOSA 
+schedule of fees
+. The fee for a recognition procedure is based on the procedural costs, which range between € 100 and € 600. 
+
+Support for procedure fees
+
+For skilled workers with place of residence in Germany there's an opportunity to receive financial support in regards to the incurring fee for the recognition procedure. Possible financial support needs to be clarified with the relevant authorities before applying for the recognition procedure. Information on existing funding opportunities: 
+Recognition in Germany
+. 
+
+IHK FOSA 
+
+(Foreign Skills Approval) 
+
+Contact
+
+| 
+Career
+ | 
+Privacy&Policy 
+| 
+Imprint 
+|
+ Accessibility Statement
+
+Welcome to askFOSA! I'm an AI assistant. How can I assist you?
+
+Privacy Notice for the Use of the Chatbot 
+
+We offer a chatbot on our website to assist users with navigation and information search, as well as automated translation services. The information provided by the chatbot is based exclusively on the contents of our website. No external data sources are accessed.
+
+Legal Basis for Processing
+
+The use of the chatbot is voluntary and based solely on your explicit consent pursuant to Art. 6 (1) lit. a GDPR. Without your consent, no data will be processed by the chatbot.
+
+Purpose of Processing and storage duration
+
+Assisting users in navigating and searching for information on the website
+
+Providing automated translation functionality
+
+Interactive guidance using AI-based technology (Copilot)
+
+Data Processed
+
+When using the chatbot, the following data may be processed:
+
+Your text input in the chat
+
+Technical metadata (e.g. IP address, time of access, browser details)
+
+Cookies and local storage items
+
+Please do not enter sensitive personal data (e.g. health data, banking details, third-party information) into the chat interface.
+
+The chatbot does not store any personal data upon input. Only the IP address, metadata, and communication data are retained for 90 days. Cookies up to one Year.
+
+Third-Party Services and Data Transfers
+
+The chatbot is powered by Microsoft Copilot Studio and hosted on Microsoft Azure. The following services/platforms may be involved:
+
+Microsoft Azure (Germany, France, Ireland, Netherlands, USA)
+
+Microsoft Copilot Studio
+
+Microsoft Bot Framework
+
+content.powerapps.com
+
+shellprod.msocdn.com
+
+csp.microsoft.com
+
+events.data.microsoft.com
+
+Some of these services operate outside the EU, particularly in the United States. Where data is transferred to third countries, Microsoft relies on the EU Standard Contractual Clauses in accordance with Art. 46 (2) lit. c GDPR.
+
+Data Processing Agreement
+
+Microsoft Ireland Operations Limited acts as a data processor pursuant to Art. 28 GDPR in the operation of the chatbot.
+
+No Automated Decision-Making
+
+There is no automated decision-making or profiling within the meaning of Art. 22 GDPR.
+
+Withdrawal of Consent
+
+You may withdraw your consent at any time with effect for the future, e.g. via the cookie banner or chatbot settings. The lawfulness of the processing carried out until the withdrawal remains unaffected.
+
+I consent to the processing of my personal data in accordance with this privacy policy.
+

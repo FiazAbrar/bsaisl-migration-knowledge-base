@@ -412,13 +412,13 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
    3. Go to the passport office with the original NID and certificates [SA0011, SA0012]. Delivery is within 15, 7 or 2 working days of biometric enrolment [B0065, MB0035]. No police verification is needed with an online-verified NID [B0071].
 
    **If it fails:** passport helpline 16445 (09666716445 from abroad), 24 hours [B0072]. If the passport is lost, file a GD (General Diary, a police report) at the nearest police station and re-apply with a copy of the old passport and the GD [B0070].
-2. **Get a police clearance only if the agency or employer asks for one.** It is not confirmed that Bangladeshi UAE workers need it: ICP asks for an attested certificate of good conduct for work entry only for "announced categories", which it doesn't name [W0093]. Ask before paying the Tk 1,500 fee [B0074].
+2. **Get a police clearance only if the agency or employer asks for one.** It is not confirmed that Bangladeshi UAE workers need it: ICP asks for an attested certificate of good conduct for work entry only for "announced categories", which it doesn't name [W0093]. Ask before paying the fee: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) [B0074, PF0001].
 
    You'll need [B0073, B0074]:
    - a passport valid at least 3 months;
    - a present address that is the permanent or emergency address in the passport, where you live;
    - a scan of the passport data page attested by a first-class gazetted officer;
-   - Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge.
+   - Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge [PF0001].
 
    1. Register at [pcc.police.gov.bd](https://pcc.police.gov.bd/), log in and click "Apply" [B0073, SA0007].
    2. Fill in your personal details, then your present and permanent addresses; police verify you at the present address [SA0008].

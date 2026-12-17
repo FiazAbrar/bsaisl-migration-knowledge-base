@@ -288,7 +288,7 @@ A company worker's Unified Permit is applied for by the employer, for a worker i
    - OEP registration: Tk 200 (Step 1, item 1) [B0003];
    - passport: Tk 4,025 to Tk 10,350 (Step 4, item 1) [B0024];
    - apostille of certificates: Tk 200 a page (Step 4, item 3) [B0035];
-   - police clearance, if asked: Tk 1,500 (Step 4, item 2) [B0032];
+   - police clearance, if asked: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (Step 4, item 2) [B0032, PF0001];
    - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee and source tax of Tk 250 to Tk 1,200 (Step 6, item 2) [B0019, B0010, B0153].
 
    What people really pay, and to whom, is in Background (see "What you pay, and what you earn and keep").
@@ -404,7 +404,7 @@ You do nothing at this step except send documents; the employer files everything
 
    - a passport valid at least 3 months;
    - a present address that is one of the addresses in your passport;
-   - Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge.
+   - Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge [PF0001].
 
    1. Register at [pcc.police.gov.bd](https://pcc.police.gov.bd/), log in and click "Apply" [B0065].
    2. Fill in your personal details and your present and permanent addresses; the police verify you at the present address [B0066].

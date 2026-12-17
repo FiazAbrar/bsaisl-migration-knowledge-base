@@ -1,0 +1,20 @@
+![](../img/lay/BMJV_de_v1__BfJ_de_v1__Web_farbig.svg)
+
+[![vorherige Einzelnorm](../img/button/p_left.gif "vorherige Einzelnorm")zurück](__45b.html "zur vorherigen Einzelnorm")
+
+[weiter![nachfolgende Einzelnorm](../img/button/p_right.gif "nachfolgende Einzelnorm")](__46.html "zur nachfolgenden Einzelnorm")
+
+[Nichtamtliches Inhaltsverzeichnis](index.html#BJNR195010004BJNE023100311)
+
+Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet 1) (Aufenthaltsgesetz - AufenthG)\
+§ 45c Informationspflicht bei Anwerbung aus dem Ausland
+======================================================================================================================================
+
+Schließt ein Arbeitgeber mit Sitz im Bundesgebiet mit einem Drittstaatsangehörigen mit Wohnsitz oder gewöhnlichem Aufenthalt im Ausland einen Arbeitsvertrag zur Arbeitsleistung im Inland, hat er den Drittstaatsangehörigen spätestens am ersten Tag der Arbeitsleistung in Textform auf die Möglichkeit einer Information oder Beratung nach § 45b Absatz 1 Satz 1 und 2 hinzuweisen. Er hat dabei zumindest die aktuellen Kontaktdaten der vom Arbeitsplatz nächstgelegenen Beratungsstelle anzugeben. Die Hinweispflicht des Arbeitgebers entfällt bei einer grenzüberschreitenden Vermittlung im Sinne des § 299 des Dritten Buches Sozialgesetzbuch.
+
+- [zum Seitenanfang](#Seitenanfang)
+- [Impressum](../impressum.html)
+- [Datenschutz](../datenschutz.html "Datenschutz")
+- [Barrierefreiheitserklärung](../barrierefreiheit.html "Erklärung zur Barrierefreiheit")
+- [Feedback-Formular](../feedbackformular.html "Barriere melden")
+- 
