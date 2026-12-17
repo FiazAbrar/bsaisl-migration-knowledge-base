@@ -2,7 +2,7 @@
 
 # Services for migrants and their families
 
-Sources checked up to 24 Nov 2026.
+Sources checked up to 17 Dec 2026.
 
 The government, BRAC and other services that help people before they go, while they are abroad and when they come home: loans, training, the Wage Earners' Welfare Board, help with deaths, injuries and unpaid wages, and help to restart after return, as of November 2026. Each country's own doc gives the services specific to that country. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
 
@@ -485,7 +485,7 @@ Some embassies warned that posting photos or videos of the situation on social m
 
 **Lebanon, October 2024.** On 21 October 2024 the first 54 Bangladeshis, 7 of them children, came home from war-hit Lebanon on a Saudi Airlines flight, with 65 more due two days later <sup>[N68 (2024)](#n68)</sup>. The expatriates' welfare adviser, Asif Nazrul, said about one lakh Bangladeshis were in Lebanon and 1,800 had asked to return, that the government would bear the cost and bring home everyone who wanted to come, and that IOM would bring 200 at its own cost <sup>[N68 (2024)](#n68)</sup>. IOM's acting head in Bangladesh, Fathima Nusrath Ghazzali, said IOM helps the government bring Bangladeshis home from many countries, that each of the 54 got food and Tk 5,000 from IOM along with mental-health support, and that IOM was also working to bring home Bangladeshis without legal papers <sup>[N68 (2024)](#n68)</sup>.
 
-**An industrial disaster: Russia.** After an explosion at a gas complex in Amur, Russia, in August 2026, the Bangladesh Embassy in Moscow said it would oversee the treatment of seven injured Bangladeshi workers being moved to a Moscow hospital, and opened a 24-hour hotline run by its head of chancery and its labour wing's first secretary <sup>[N69](#n69)</sup>.
+**An industrial disaster: Russia.** After an explosion at a gas complex in Amur, Russia, in August 2026, the Bangladesh Embassy in Moscow said it would oversee the treatment of seven injured Bangladeshi workers being moved to a Moscow hospital, and opened a 24-hour hotline run by its head of chancery and its labour wing's first secretary <sup>[N69](#n69)</sup>. By 17 September 2026 the fire had killed 15 people, four of them Bangladeshis, and 36 Bangladeshi workers had been injured <sup>[N70](#n70)</sup>. The labour officer's numbers on the Welfare Board's list are +7 499 246 1850 and +7 968 443 4951 <sup>[15](#o15)</sup>.
 
 > **Need to know**
 > - Does a worker evacuated with Welfare Board money, as from Iran in 2026, have to repay any of it later <sup>[N18](#n18)</sup>?
@@ -495,46 +495,46 @@ Some embassies warned that posting photos or videos of the situation on social m
 
 ### 4.2 Passports and NIDs from abroad
 
-Bangladesh missions abroad issue e-passports: the embassy in France became the 48th mission to do so on 24 November 2024, and its ambassador said it would take few applications at first and more as staff grew, and that applicants should take care over the required papers <sup>[N70 (2024)](#n70)</sup>. The passport's fees and rules are in "How do I get a passport, and what does it cost?" in the Frequently asked questions about going abroad doc.
+Bangladesh missions abroad issue e-passports: the embassy in France became the 48th mission to do so on 24 November 2024, and its ambassador said it would take few applications at first and more as staff grew, and that applicants should take care over the required papers <sup>[N71 (2024)](#n71)</sup>. The passport's fees and rules are in "How do I get a passport, and what does it cost?" in the Frequently asked questions about going abroad doc.
 
-The common snag, as a Kuwait-based migrant described it in September 2024 <sup>[N71 (2024)](#n71)</sup>:
+The common snag, as a Kuwait-based migrant described it in September 2024 <sup>[N72 (2024)](#n72)</sup>:
 - many migrants' birth registration and NID do not match the passport, with names or dates of birth differing, so they cannot apply for an e-passport;
 - the old MRP (machine-readable passport) was being phased out;
 - with an expired passport, many cannot renew their akama (Gulf residence permit), and migrants asked to be allowed to apply for an e-passport on their old passport's data.
 
-The Election Commission has begun voter registration and NID for migrants: Bangladeshis in Ottawa could apply online or offline, as reported in September 2025, and the Election Commissioner, A K M Humayun Kabir, said a digital registration centre would be set up at Bangladesh's missions <sup>[N72](#n72)</sup>. The same report said not every migrant will get an NID, because most whose passports have expired have no NID data <sup>[N72](#n72)</sup>.
+The Election Commission has begun voter registration and NID for migrants: Bangladeshis in Ottawa could apply online or offline, as reported in September 2025, and the Election Commissioner, A K M Humayun Kabir, said a digital registration centre would be set up at Bangladesh's missions <sup>[N73](#n73)</sup>. The same report said not every migrant will get an NID, because most whose passports have expired have no NID data <sup>[N73](#n73)</sup>.
 
 > **Need to know**
-> - Which missions take NID registration in 2026, and what does a migrant without an NID bring to apply <sup>[N72](#n72)</sup>?
-> - Can a migrant whose MRP and NID differ get an e-passport at the mission on the MRP's data in 2026 <sup>[N71 (2024)](#n71)</sup>?
+> - Which missions take NID registration in 2026, and what does a migrant without an NID bring to apply <sup>[N73](#n73)</sup>?
+> - Can a migrant whose MRP and NID differ get an e-passport at the mission on the MRP's data in 2026 <sup>[N72 (2024)](#n72)</sup>?
 
 <a id="sending-parcels-by-post"></a>
 
 ### 4.3 Sending parcels by post
 
-The Department of Posts sends parcels of up to 20 kg abroad from district and upazila post offices, by international air parcel to 183 countries or by EMS (Express Mail Service) to 43, its officials said in December 2025; migrants abroad also use it to send goods to relatives at home, because it costs up to several times less than many foreign couriers <sup>[N73](#n73)</sup>. Prices and times, as reported in December 2025:
-- **Air parcel:** usually 15 to 20 days; no separate duty or tax <sup>[N73](#n73)</sup>.
-- **EMS:** 7 to 8 days at a little more; a fixed charge for the first 100 grams and for each further 100 grams, plus 15% duty and tax <sup>[N73](#n73)</sup>.
-- **A 1 kg parcel, Dhaka to Montreal:** Tk 2,400 by EMS plus Tk 180 for packing and data entry, Tk 2,580 in all, against Tk 7,630 at a well-known international courier, which took 3 to 4 working days <sup>[N73](#n73)</sup>.
-- **Air parcel, first 500 grams (2022 rates):** Canada Tk 2,050, United States Tk 1,850, Britain Tk 1,670, Italy Tk 1,610, Saudi Arabia Tk 1,250, Japan Tk 1,220, Qatar Tk 1,050, the UAE Tk 1,030 <sup>[N73](#n73)</sup>.
-- **Each further 500 grams by air parcel:** for example the UAE Tk 170, Italy Tk 270, the United States Tk 380 <sup>[N73](#n73)</sup>.
+The Department of Posts sends parcels of up to 20 kg abroad from district and upazila post offices, by international air parcel to 183 countries or by EMS (Express Mail Service) to 43, its officials said in December 2025; migrants abroad also use it to send goods to relatives at home, because it costs up to several times less than many foreign couriers <sup>[N74](#n74)</sup>. Prices and times, as reported in December 2025:
+- **Air parcel:** usually 15 to 20 days; no separate duty or tax <sup>[N74](#n74)</sup>.
+- **EMS:** 7 to 8 days at a little more; a fixed charge for the first 100 grams and for each further 100 grams, plus 15% duty and tax <sup>[N74](#n74)</sup>.
+- **A 1 kg parcel, Dhaka to Montreal:** Tk 2,400 by EMS plus Tk 180 for packing and data entry, Tk 2,580 in all, against Tk 7,630 at a well-known international courier, which took 3 to 4 working days <sup>[N74](#n74)</sup>.
+- **Air parcel, first 500 grams (2022 rates):** Canada Tk 2,050, United States Tk 1,850, Britain Tk 1,670, Italy Tk 1,610, Saudi Arabia Tk 1,250, Japan Tk 1,220, Qatar Tk 1,050, the UAE Tk 1,030 <sup>[N74](#n74)</sup>.
+- **Each further 500 grams by air parcel:** for example the UAE Tk 170, Italy Tk 270, the United States Tk 380 <sup>[N74](#n74)</sup>.
 
 To send from the Dhaka GPO (General Post Office), as Prothom Alo found it in December 2025:
-1. Enter by the GPO's back gate and walk left to the shed where parcels are taken in <sup>[N73](#n73)</sup>.
-2. Letter writers, registered with the Department of Posts, check and pack the goods and enter the sender's and recipient's details online, for a set fee <sup>[N73](#n73)</sup>.
-3. Pay at the designated office to book the parcel, and take the tracking number <sup>[N73](#n73)</sup>.
-4. Follow the parcel on your phone with the tracking number; if it does not arrive on time, an inquiry can find out why <sup>[N73](#n73)</sup>.
+1. Enter by the GPO's back gate and walk left to the shed where parcels are taken in <sup>[N74](#n74)</sup>.
+2. Letter writers, registered with the Department of Posts, check and pack the goods and enter the sender's and recipient's details online, for a set fee <sup>[N74](#n74)</sup>.
+3. Pay at the designated office to book the parcel, and take the tracking number <sup>[N74](#n74)</sup>.
+4. Follow the parcel on your phone with the tracking number; if it does not arrive on time, an inquiry can find out why <sup>[N74](#n74)</sup>.
 
-Every outgoing parcel is scanned and opened if anything looks suspicious, and every incoming parcel is opened and checked, under CCTV, the Deputy Postmaster General, Shahnaz Siddiqui, said <sup>[N73](#n73)</sup>.
+Every outgoing parcel is scanned and opened if anything looks suspicious, and every incoming parcel is opened and checked, under CCTV, the Deputy Postmaster General, Shahnaz Siddiqui, said <sup>[N74](#n74)</sup>.
 
 > **Need to know**
-> - What does a letter writer charge, and which items (medicines, food) may not be sent to the Gulf by post <sup>[N73](#n73)</sup>?
+> - What does a letter writer charge, and which items (medicines, food) may not be sent to the Gulf by post <sup>[N74](#n74)</sup>?
 
 <a id="finishing-school-or-a-degree-from-abroad"></a>
 
 ### 4.4 Finishing school or a degree from abroad
 
-Bangladesh Open University (BOU) runs overseas programmes (called NISH-2) that Bangladeshi migrants join through the Bangladesh embassy in their country <sup>[N11 (2024)](#n11), [N13 (2024)](#n13)</sup>. Its International Academic Program Wing, set up in 2019, began them in South Korea and now offers them in Saudi Arabia, Qatar, Kuwait, Oman, the UAE and Italy <sup>[15](#o15)</sup>. As of the 2024 batch:
+Bangladesh Open University (BOU) runs overseas programmes (called NISH-2) that Bangladeshi migrants join through the Bangladesh embassy in their country <sup>[N11 (2024)](#n11), [N13 (2024)](#n13)</sup>. Its International Academic Program Wing, set up in 2019, began them in South Korea and now offers them in Saudi Arabia, Qatar, Kuwait, Oman, the UAE and Italy <sup>[16](#o16)</sup>. As of the 2024 batch:
 
 <a id="ssc"></a>
 
@@ -580,27 +580,27 @@ In 2024 admission closed on 30 March and classes began in April <sup>[N13 (2024)
 ## 5 If a worker dies abroad
 
 What the family gets, and how the body comes home, are also in "If a worker dies abroad, what does the family get?" and "How is the body brought home?" in the Frequently asked questions about going abroad doc. The Welfare Board's steps:
-1. <a id="if-a-worker-dies-abroad-item-1"></a>**To bring the body home:** a family member applies to the Welfare Board (form sample on www.wewb.gov.bd, or call 16135); the Board sends the family's wishes to the embassy and follows up until the body arrives; the service is free <sup>[16](#o16)</sup>. For a worker who was irregular, undocumented, destitute or helpless, the ministry acts under its 2022 policy on the cost of transporting such workers' bodies and tells the family by letter: a close relative applies to the ministry (aswelfare@probashi.gov.bd) with what happened, the cause of death, proof that the dead person was a migrant worker (passport, work permit, smart card or foreign ID) and the death certificate; the ministry answers within 7 working days <sup>[17](#o17)</sup>.
-2. <a id="if-a-worker-dies-abroad-item-2"></a>**At the airport:** the Probashi Kallyan desk hands the body to the family with a Tk 35,000 cheque for transport and burial, for every dead worker <sup>[18](#o18), [4](#o4)</sup>. Bring an heirship (warish) certificate from the union parishad chairman, mayor or city councillor, and the nominated family member's photo and NID or passport photocopy; anyone else collecting the cheque brings their own photo and NID or passport copy <sup>[18](#o18)</sup>. If the family does not collect the cheque within three months of the body's arrival, it is not paid <sup>[18](#o18)</sup>.
-3. <a id="if-a-worker-dies-abroad-item-3"></a>**The Tk 3 lakh grant:** paid if the worker went abroad with BMET emigration clearance or Board membership and died in the country the clearance was for (any Schengen country, for a worker cleared for one; Saudi Arabia, for one who died on Hajj or Umrah) <sup>[19](#o19)</sup>. A family that took the airport cheque need not apply: the Board writes asking for the papers <sup>[19](#o19)</sup>. If the worker was buried abroad, apply within one year of the death to the Board's director general or through the district Probashi Kallyan centre <sup>[19](#o19)</sup>.
-4. <a id="if-a-worker-dies-abroad-item-4"></a>**Papers for the grant:** a family-member certificate from the union parishad chairman, mayor or councillor, countersigned by the UNO (upazila nirbahi officer), or in a city corporation area by the regional executive officer; a "release, undertaking and authorisation" on Tk 400 non-judicial stamp paper, countersigned the same way (samples on www.wewb.gov.bd); the embassy's NOC or the death certificate; the receiving bank's certificate or original statement with routing number (a minor child's own account, where there is one); each family member's colour photo, attested by the chairman and by the district Probashi Kallyan centre; and the dead worker's passport photocopy <sup>[19](#o19)</sup>. The money goes by electronic transfer to the bank account, with an SMS <sup>[19](#o19)</sup>.
-5. <a id="if-a-worker-dies-abroad-item-5"></a>**Compensation and dues from the employer:** where the embassy reports that compensation can be claimed, the Board asks the family for a power of attorney and papers and sends them to the embassy, which runs the case abroad; the Board's legal cell helps prepare the power of attorney <sup>[20](#o20)</sup>.
+1. <a id="if-a-worker-dies-abroad-item-1"></a>**To bring the body home:** a family member applies to the Welfare Board (form sample on www.wewb.gov.bd, or call 16135); the Board sends the family's wishes to the embassy and follows up until the body arrives; the service is free <sup>[17](#o17)</sup>. For a worker who was irregular, undocumented, destitute or helpless, the ministry acts under its 2022 policy on the cost of transporting such workers' bodies and tells the family by letter: a close relative applies to the ministry (aswelfare@probashi.gov.bd) with what happened, the cause of death, proof that the dead person was a migrant worker (passport, work permit, smart card or foreign ID) and the death certificate; the ministry answers within 7 working days <sup>[18](#o18)</sup>.
+2. <a id="if-a-worker-dies-abroad-item-2"></a>**At the airport:** the Probashi Kallyan desk hands the body to the family with a Tk 35,000 cheque for transport and burial, for every dead worker <sup>[19](#o19), [4](#o4)</sup>. Bring an heirship (warish) certificate from the union parishad chairman, mayor or city councillor, and the nominated family member's photo and NID or passport photocopy; anyone else collecting the cheque brings their own photo and NID or passport copy <sup>[19](#o19)</sup>. If the family does not collect the cheque within three months of the body's arrival, it is not paid <sup>[19](#o19)</sup>.
+3. <a id="if-a-worker-dies-abroad-item-3"></a>**The Tk 3 lakh grant:** paid if the worker went abroad with BMET emigration clearance or Board membership and died in the country the clearance was for (any Schengen country, for a worker cleared for one; Saudi Arabia, for one who died on Hajj or Umrah) <sup>[20](#o20)</sup>. A family that took the airport cheque need not apply: the Board writes asking for the papers <sup>[20](#o20)</sup>. If the worker was buried abroad, apply within one year of the death to the Board's director general or through the district Probashi Kallyan centre <sup>[20](#o20)</sup>.
+4. <a id="if-a-worker-dies-abroad-item-4"></a>**Papers for the grant:** a family-member certificate from the union parishad chairman, mayor or councillor, countersigned by the UNO (upazila nirbahi officer), or in a city corporation area by the regional executive officer; a "release, undertaking and authorisation" on Tk 400 non-judicial stamp paper, countersigned the same way (samples on www.wewb.gov.bd); the embassy's NOC or the death certificate; the receiving bank's certificate or original statement with routing number (a minor child's own account, where there is one); each family member's colour photo, attested by the chairman and by the district Probashi Kallyan centre; and the dead worker's passport photocopy <sup>[20](#o20)</sup>. The money goes by electronic transfer to the bank account, with an SMS <sup>[20](#o20)</sup>.
+5. <a id="if-a-worker-dies-abroad-item-5"></a>**Compensation and dues from the employer:** where the embassy reports that compensation can be claimed, the Board asks the family for a power of attorney and papers and sends them to the embassy, which runs the case abroad; the Board's legal cell helps prepare the power of attorney <sup>[21](#o21)</sup>.
 
-Speakers at a May 2025 dialogue said handing bodies over at Dhaka airport had been made easier and faster than before <sup>[N74](#n74)</sup>. If the worker had a PKB migration loan, the loan risk cover writes off everything still owed (see [The loan risk cover](#the-loan-risk-cover)) <sup>[N2 (2024)](#n2)</sup>.
+Speakers at a May 2025 dialogue said handing bodies over at Dhaka airport had been made easier and faster than before <sup>[N75](#n75)</sup>. If the worker had a PKB migration loan, the loan risk cover writes off everything still owed (see [The loan risk cover](#the-loan-risk-cover)) <sup>[N2 (2024)](#n2)</sup>.
 
 **What one family got.** The family of S M Tarek, killed in Bahrain in the Middle East war, was given Tk 35,000 for burial and Tk 50,000 at once by the Welfare Board, and was to get Tk 3 lakh in financial help and Tk 10 lakh of insurance, the minister said on 3 April 2026 <sup>[N62](#n62)</sup>.
 
-A Bangladeshi migrant in Doha wrote in June 2024 that sending a body home costs a large sum many families can't pay, that in many Middle Eastern countries other migrants have to collect money to send a body home, and that a family left with the dead worker's migration debt gets no help from the state with it <sup>[N75 (2024)](#n75)</sup>. He wrote that at the embassy too, without going through a broker, a one-day task can take three months <sup>[N75 (2024)](#n75)</sup>. In November 2024 Boishommobirodhi Probashi Andolon asked that the bodies of poor migrants be brought home free at the government's initiative <sup>[N55 (2024)](#n55)</sup>. The 2026-27 budget of 11 June 2026 announced a move to make it easier to bring home the bodies of workers who die abroad <sup>[N16](#n16)</sup>. The minister, Ariful Haque Chowdhury, promised on 30 August 2026 that when a Bangladeshi dies abroad the body would be brought home and the family given financial help and help with the children's education <sup>[N76](#n76)</sup>.
+A Bangladeshi migrant in Doha wrote in June 2024 that sending a body home costs a large sum many families can't pay, that in many Middle Eastern countries other migrants have to collect money to send a body home, and that a family left with the dead worker's migration debt gets no help from the state with it <sup>[N76 (2024)](#n76)</sup>. He wrote that at the embassy too, without going through a broker, a one-day task can take three months <sup>[N76 (2024)](#n76)</sup>. In November 2024 Boishommobirodhi Probashi Andolon asked that the bodies of poor migrants be brought home free at the government's initiative <sup>[N55 (2024)](#n55)</sup>. The 2026-27 budget of 11 June 2026 announced a move to make it easier to bring home the bodies of workers who die abroad <sup>[N16](#n16)</sup>. The minister, Ariful Haque Chowdhury, promised on 30 August 2026 that when a Bangladeshi dies abroad the body would be brought home and the family given financial help and help with the children's education <sup>[N77](#n77)</sup>.
 
-**One woman worker's body.** Dipali Begum, from Charbhadrasan, Faridpur, in Lebanon since 2011, died after an Israeli air strike in Beirut on 8 April 2026; her body came home about a month later, after the embassy had obtained a certified police report and the permit to send the body <sup>[N77](#n77)</sup>. The Faridpur Probashi Kallyan Centre's assistant director, Md. Ashik Siddiqui, said the body would go to her village by free government ambulance, and the family would get Tk 35,000 for burial at the airport and later Tk 3 lakh in financial help <sup>[N77](#n77)</sup>.
+**One woman worker's body.** Dipali Begum, from Charbhadrasan, Faridpur, in Lebanon since 2011, died after an Israeli air strike in Beirut on 8 April 2026; her body came home about a month later, after the embassy had obtained a certified police report and the permit to send the body <sup>[N78](#n78)</sup>. The Faridpur Probashi Kallyan Centre's assistant director, Md. Ashik Siddiqui, said the body would go to her village by free government ambulance, and the family would get Tk 35,000 for burial at the airport and later Tk 3 lakh in financial help <sup>[N78](#n78)</sup>.
 
-**When the family doubts the cause of death.** Another migrant in Doha, Minhaj bin Mahbub, wrote in September 2025 that many families of migrants who took their own lives abroad believe their relative was murdered, pointing to wounds on the body, that most such bodies are of women domestic workers, and that the body should be examined again by post-mortem when it reaches Bangladesh <sup>[N78](#n78)</sup>. A paper presented at a dialogue held by RMMRU and the National Human Rights Commission in May 2025 said the government does no post-mortem to check the death certificates sent with bodies, though many bodies sent home as natural deaths had injury marks, and that 48% of dead workers' families do not believe the cause on the certificate; it recommended cold storage at the airport to keep bodies for post-mortem <sup>[N74](#n74)</sup>. The ministry's senior secretary, Neyamat Ullah Bhuiyan, said there that a post-mortem after the body arrives is possible, but that the reaction of the country the body came from must be considered <sup>[N74](#n74)</sup>. A former National Human Rights Commission member, Selim Reza, said there are allegations in Middle Eastern countries of kidneys being taken from dying patients and kept to sell, and that embassies must make sure no worker's organs are sold <sup>[N74](#n74)</sup>.
-
-> **Need to know**
-> - How does a family get a second post-mortem in Bangladesh: whom do they apply to (police, the magistrate, the Welfare Board desk at the airport), and does it cost anything <sup>[N78](#n78), [N74](#n74)</sup>?
+**When the family doubts the cause of death.** Another migrant in Doha, Minhaj bin Mahbub, wrote in September 2025 that many families of migrants who took their own lives abroad believe their relative was murdered, pointing to wounds on the body, that most such bodies are of women domestic workers, and that the body should be examined again by post-mortem when it reaches Bangladesh <sup>[N79](#n79)</sup>. A paper presented at a dialogue held by RMMRU and the National Human Rights Commission in May 2025 said the government does no post-mortem to check the death certificates sent with bodies, though many bodies sent home as natural deaths had injury marks, and that 48% of dead workers' families do not believe the cause on the certificate; it recommended cold storage at the airport to keep bodies for post-mortem <sup>[N75](#n75)</sup>. The ministry's senior secretary, Neyamat Ullah Bhuiyan, said there that a post-mortem after the body arrives is possible, but that the reaction of the country the body came from must be considered <sup>[N75](#n75)</sup>. A former National Human Rights Commission member, Selim Reza, said there are allegations in Middle Eastern countries of kidneys being taken from dying patients and kept to sell, and that embassies must make sure no worker's organs are sold <sup>[N75](#n75)</sup>.
 
 > **Need to know**
-> - For a worker who was legal and had clearance, who pays the cost of sending the body home from abroad (the employer, the Welfare Board or the family), and is a collection among workers still needed in 2026 <sup>[N75 (2024)](#n75), [16](#o16)</sup>?
+> - How does a family get a second post-mortem in Bangladesh: whom do they apply to (police, the magistrate, the Welfare Board desk at the airport), and does it cost anything <sup>[N79](#n79), [N75](#n75)</sup>?
+
+> **Need to know**
+> - For a worker who was legal and had clearance, who pays the cost of sending the body home from abroad (the employer, the Welfare Board or the family), and is a collection among workers still needed in 2026 <sup>[N76 (2024)](#n76), [17](#o17)</sup>?
 
 <a id="help-for-the-family-at-home"></a>
 
@@ -610,14 +610,14 @@ A Bangladeshi migrant in Doha wrote in June 2024 that sending a body home costs 
 
 ### 6.1 Scholarships for migrants' children
 
-The Welfare Board pays scholarships to high-achieving children of migrants; the amounts are in "Is there help for my children?" in the Frequently asked questions about going abroad doc <sup>[N8 (2024)](#n8)</sup>. The 2026 round, announced in the Board's notice of 8 October 2026, takes online applications from 25 October to 24 November 2026 <sup>[21](#o21)</sup>. Its rules:
-- **Whose children:** the father or mother must have taken BMET emigration clearance or be a Welfare Board member, and at most two children of one worker can apply <sup>[21](#o21)</sup>. Earlier rounds also named children of a worker who died and whose family got or will get the Board's grant <sup>[N8 (2024)](#n8)</sup>.
-- **Which students:** those who passed SSC in 2026 and are in class 11 or the first semester or year of a Diploma in Engineering; those who passed HSC in 2025 and are in the first semester or year at a university or medical college; and those who passed the Diploma in Engineering in 2025 and are in the first semester or year of a BSc in Engineering <sup>[N79](#n79)</sup>.
-- **Results needed, child of a worker abroad:** SSC GPA 5.00 in science or 4.75 in humanities and business studies; HSC GPA 4.80 in science or 4.50 in humanities and business studies; Diploma in Engineering GPA 3.25, down from 3.50 in the 2025 round <sup>[21](#o21), [N80](#n80)</sup>.
-- **Results needed, child of a worker who died abroad:** GPA 4.00 in any group at SSC or HSC; GPA 3.00 for the diploma <sup>[21](#o21)</sup>.
-- **How long it is paid:** from SSC, two years for classes 11 and 12 or four years for a diploma; from HSC, three years for a pass degree, four for honours and five for MBBS, BDS, DVM, B.Arch and similar courses, whatever the session delays; from the Diploma in Engineering, four years <sup>[N8 (2024)](#n8), [N79](#n79), [N80](#n80)</sup>.
+The Welfare Board pays scholarships to high-achieving children of migrants; the amounts are in "Is there help for my children?" in the Frequently asked questions about going abroad doc <sup>[N8 (2024)](#n8)</sup>. The 2026 round, announced in the Board's notice of 8 October 2026, takes online applications from 25 October to 24 November 2026 <sup>[22](#o22)</sup>. Its rules:
+- **Whose children:** the father or mother must have taken BMET emigration clearance or be a Welfare Board member, and at most two children of one worker can apply <sup>[22](#o22)</sup>. Earlier rounds also named children of a worker who died and whose family got or will get the Board's grant <sup>[N8 (2024)](#n8)</sup>.
+- **Which students:** those who passed SSC in 2026 and are in class 11 or the first semester or year of a Diploma in Engineering; those who passed HSC in 2025 and are in the first semester or year at a university or medical college; and those who passed the Diploma in Engineering in 2025 and are in the first semester or year of a BSc in Engineering <sup>[N80](#n80)</sup>.
+- **Results needed, child of a worker abroad:** SSC GPA 5.00 in science or 4.75 in humanities and business studies; HSC GPA 4.80 in science or 4.50 in humanities and business studies; Diploma in Engineering GPA 3.25, down from 3.50 in the 2025 round <sup>[22](#o22), [N81](#n81)</sup>.
+- **Results needed, child of a worker who died abroad:** GPA 4.00 in any group at SSC or HSC; GPA 3.00 for the diploma <sup>[22](#o22)</sup>.
+- **How long it is paid:** from SSC, two years for classes 11 and 12 or four years for a diploma; from HSC, three years for a pass degree, four for honours and five for MBBS, BDS, DVM, B.Arch and similar courses, whatever the session delays; from the Diploma in Engineering, four years <sup>[N8 (2024)](#n8), [N80](#n80), [N81](#n81)</sup>.
 
-Papers to scan, as listed for the 2026 round <sup>[21](#o21)</sup>:
+Papers to scan, as listed for the 2026 round <sup>[22](#o22)</sup>:
 - a copy of the migrant worker's passport, and the BMET emigration clearance or proof of Welfare Board membership;
 - a certificate from the student's institution, carrying the institution head's mobile number;
 - for a child of a worker who died abroad, an NOC (no-objection certificate) from the Bangladesh mission abroad;
@@ -626,15 +626,15 @@ Papers to scan, as listed for the 2026 round <sup>[21](#o21)</sup>:
 - a copy of the student's birth registration or NID.
 
 To apply:
-1. Go to https://portal.wewb.gov.bd; applications are online only, not in person or by post <sup>[21](#o21)</sup>.
+1. Go to https://portal.wewb.gov.bd; applications are online only, not in person or by post <sup>[22](#o22)</sup>.
 2. Give the student's mobile number and a parent's or guardian's mobile number <sup>[N8 (2024)](#n8)</sup>.
-3. Upload the scanned papers <sup>[21](#o21)</sup>.
-4. Check the parents' names on the student's certificate match the name in the migrant's passport: a mismatch, or an incomplete or wrong application, is rejected <sup>[21](#o21)</sup>.
+3. Upload the scanned papers <sup>[22](#o22)</sup>.
+4. Check the parents' names on the student's certificate match the name in the migrant's passport: a mismatch, or an incomplete or wrong application, is rejected <sup>[22](#o22)</sup>.
 
-Past rounds: the 2025 round closed on 25 November 2025, and its final lists of winners were published on the Welfare Board's website on 16 March 2026; the 2024 round ran from 25 November to 24 December 2024; the round before closed on 31 January 2024, and its winners' lists were published in April 2024 <sup>[N80](#n80), [22](#o22), [N8 (2024)](#n8), [N81 (2024)](#n81), [N59 (2024)](#n59)</sup>. At one Welfare Board event on 16 April 2025, 65 students were given scholarships <sup>[N10](#n10)</sup>. For details call the Probashi call centre, 16135 toll-free in Bangladesh or +8809610102030 from abroad, or the district Probashi Kallyan centre <sup>[21](#o21)</sup>.
+Past rounds: the 2025 round closed on 25 November 2025, and its final lists of winners were published on the Welfare Board's website on 16 March 2026; the 2024 round ran from 25 November to 24 December 2024; the round before closed on 31 January 2024, and its winners' lists were published in April 2024 <sup>[N81](#n81), [23](#o23), [N8 (2024)](#n8), [N82 (2024)](#n82), [N59 (2024)](#n59)</sup>. At one Welfare Board event on 16 April 2025, 65 students were given scholarships <sup>[N10](#n10)</sup>. For details call the Probashi call centre, 16135 toll-free in Bangladesh or +8809610102030 from abroad, or the district Probashi Kallyan centre <sup>[22](#o22)</sup>.
 
 > **Need to know**
-> - When is a winner's first scholarship payment made after the list is published, and is it paid into the student's bank account <sup>[22](#o22)</sup>?
+> - When is a winner's first scholarship payment made after the list is published, and is it paid into the student's bank account <sup>[23](#o23)</sup>?
 
 <a id="allowance-for-a-migrants-disabled-child"></a>
 
@@ -651,7 +651,7 @@ To apply, either <sup>[N9 (2024)](#n9)</sup>:
 1. apply online; or
 2. collect the form free from the Board's head office, its website, a Welfare Centre or the district employment and manpower office (DEMO), and send it with the papers to the Wage Earners' Welfare Board, 9th floor (despatch section), Probashi Kallyan Bhaban, Eskaton Garden, Ramna, Dhaka.
 
-In 2024 applications ran from 16 May to 27 June, and those who had already applied did not need to again <sup>[N9 (2024)](#n9)</sup>. The list of children selected for the 2025 allowance, 228 names, was published on the Board's website on 26 January 2026 <sup>[23](#o23), [24](#o24)</sup>.
+In 2024 applications ran from 16 May to 27 June, and those who had already applied did not need to again <sup>[N9 (2024)](#n9)</sup>. The list of children selected for the 2025 allowance, 228 names, was published on the Board's website on 26 January 2026 <sup>[24](#o24), [25](#o25)</sup>.
 
 > **Need to know**
 > - Is the disabled-child allowance open to new applicants in 2026, and when <sup>[N9 (2024)](#n9)</sup>?
@@ -660,18 +660,18 @@ In 2024 applications ran from 16 May to 27 June, and those who had already appli
 
 ### 6.3 If a husband is violent at home
 
-A Supreme Court lawyer, Barrister Miti Sanjana, answering the child of a returnee who beats the mother, wrote in Prothom Alo in April 2024 that under the Domestic Violence (Prevention and Protection) Act 2010 the woman can seek protection <sup>[N82 (2024)](#n82)</sup>:
-1. Apply to the officer in charge of any police station, to a women affairs officer, or directly to the court; an enforcement officer, a service provider or anyone else can also apply on her behalf <sup>[N82 (2024)](#n82)</sup>.
-2. The court sets a hearing date within seven days of receiving the application <sup>[N82 (2024)](#n82)</sup>.
+A Supreme Court lawyer, Barrister Miti Sanjana, answering the child of a returnee who beats the mother, wrote in Prothom Alo in April 2024 that under the Domestic Violence (Prevention and Protection) Act 2010 the woman can seek protection <sup>[N83 (2024)](#n83)</sup>:
+1. Apply to the officer in charge of any police station, to a women affairs officer, or directly to the court; an enforcement officer, a service provider or anyone else can also apply on her behalf <sup>[N83 (2024)](#n83)</sup>.
+2. The court sets a hearing date within seven days of receiving the application <sup>[N83 (2024)](#n83)</sup>.
 
 What the court can order, as she listed it:
-- **Interim protection order:** made without hearing the husband first, if the court is satisfied violence has happened or may happen (section 13) <sup>[N82 (2024)](#n82)</sup>.
-- **Residence order:** bars the husband from living in or visiting the place where she lives, with safe shelter arranged for her and the children if the home is unsafe (section 15) <sup>[N82 (2024)](#n82)</sup>.
-- **Compensation and maintenance:** money for her and the children's upkeep, as a lump sum or monthly (section 16) <sup>[N82 (2024)](#n82)</sup>.
-- **Free legal help:** advice and help at no cost under the Legal Aid Act 2000, where it applies <sup>[N82 (2024)](#n82)</sup>.
+- **Interim protection order:** made without hearing the husband first, if the court is satisfied violence has happened or may happen (section 13) <sup>[N83 (2024)](#n83)</sup>.
+- **Residence order:** bars the husband from living in or visiting the place where she lives, with safe shelter arranged for her and the children if the home is unsafe (section 15) <sup>[N83 (2024)](#n83)</sup>.
+- **Compensation and maintenance:** money for her and the children's upkeep, as a lump sum or monthly (section 16) <sup>[N83 (2024)](#n83)</sup>.
+- **Free legal help:** advice and help at no cost under the Legal Aid Act 2000, where it applies <sup>[N83 (2024)](#n83)</sup>.
 
 > **Need to know**
-> - Does filing under the 2010 Act at the court cost anything, and does the upazila women affairs officer help a woman fill in the application <sup>[N82 (2024)](#n82)</sup>?
+> - Does filing under the 2010 Act at the court cost anything, and does the upazila women affairs officer help a woman fill in the application <sup>[N83 (2024)](#n83)</sup>?
 
 <a id="coming-home"></a>
 
@@ -683,18 +683,18 @@ What the court can order, as she listed it:
 
 In July 2024 PKB's six loans were the migration loan, the rehabilitation loan, the special rehabilitation loan, the Bangabandhu migrant large-family loan, the self-employment loan, and the women's migration and rehabilitation loan <sup>[N2 (2024)](#n2)</sup>. What returnees say about the help that reaches them: see "What help is there when I come back?" in the Frequently asked questions about going abroad doc and "Help after you get home" in the Departure bottlenecks doc.
 
-**The rehabilitation loan**, for a returnee starting any lawful business <sup>[25](#o25)</sup>:
+**The rehabilitation loan**, for a returnee starting any lawful business <sup>[26](#o26)</sup>:
 - **Amount and security:** up to Tk 50 lakh; no collateral up to Tk 3 lakh, collateral above Tk 3 to 5 lakh, and a registered mortgage on immovable property above Tk 5 lakh.
 - **Terms:** 9% simple interest, up to 10 years; fees of 0.50% for processing and 0.50% for documentation, each at most Tk 15,000, and no service charge.
 - **Where and how fast:** apply at the PKB branch in the area of the business, on the bank's free form; the bank decides within 15 working days of a complete application.
 
-Bring three recent photos, the passport, an NID photocopy and a municipality or union parishad certificate of present and permanent address; an up-to-date trade licence (compulsory); details of the business with two years' income and expenditure; the lease or ownership papers of the business premises; a declaration of your own investment and of any other loans; copies of all papers on your return from abroad; and three signed MICR cheques from the business's account <sup>[25](#o25)</sup>. The guarantor, who can be anyone able to repay, such as a parent, sibling, spouse, close relative or a solvent person, gives two photos, an NID or passport copy, an address certificate and three cheques, and must have a clean CIB (credit bureau) report <sup>[25](#o25)</sup>.
+Bring three recent photos, the passport, an NID photocopy and a municipality or union parishad certificate of present and permanent address; an up-to-date trade licence (compulsory); details of the business with two years' income and expenditure; the lease or ownership papers of the business premises; a declaration of your own investment and of any other loans; copies of all papers on your return from abroad; and three signed MICR cheques from the business's account <sup>[26](#o26)</sup>. The guarantor, who can be anyone able to repay, such as a parent, sibling, spouse, close relative or a solvent person, gives two photos, an NID or passport copy, an address certificate and three cheques, and must have a clean CIB (credit bureau) report <sup>[26](#o26)</sup>.
 
-**For women returnees.** PKB's women's rehabilitation loan, for a woman who came home after harassment abroad and starts a business, carries 7% simple interest and no service charge, up to Tk 50 lakh, collateral-free up to Tk 3 lakh; it still needs a guarantor (a parent, spouse, sibling, close relative or a solvent, respected person) <sup>[26 (2024)](#o26)</sup>. PKB's managing director said in July 2024 that it lends to returnee women for self-employment at 4 to 7% interest <sup>[N2 (2024)](#n2)</sup>.
+**For women returnees.** PKB's women's rehabilitation loan, for a woman who came home after harassment abroad and starts a business, carries 7% simple interest and no service charge, up to Tk 50 lakh, collateral-free up to Tk 3 lakh; it still needs a guarantor (a parent, spouse, sibling, close relative or a solvent, respected person) <sup>[27 (2024)](#o27)</sup>. PKB's managing director said in July 2024 that it lends to returnee women for self-employment at 4 to 7% interest <sup>[N2 (2024)](#n2)</sup>.
 
-**Treatment for a returned sick or injured worker.** The Welfare Board gives up to Tk 2 lakh to treat a worker who came home injured, sick, disabled or dying, if he or she left with BMET clearance or Board membership <sup>[27](#o27)</sup>. Apply to the Board's director general within one year of return, with the medical reports and prescriptions, a bank statement, a copy of the passport's arrival stamp and the passport copy; a committee sees the worker on a WhatsApp video call before the director general approves <sup>[27](#o27)</sup>.
+**Treatment for a returned sick or injured worker.** The Welfare Board gives up to Tk 2 lakh to treat a worker who came home injured, sick, disabled or dying, if he or she left with BMET clearance or Board membership <sup>[28](#o28)</sup>. Apply to the Board's director general within one year of return, with the medical reports and prescriptions, a bank statement, a copy of the passport's arrival stamp and the passport copy; a committee sees the worker on a WhatsApp video call before the director general approves <sup>[28](#o28)</sup>.
 
-**Legal help at home.** A migrant or the family who needs legal help in Bangladesh applies to the Probashi Kallyan branch of the deputy commissioner's office, to the DEMO (district employment and manpower office) or directly to the Welfare Board; the Board writes to the local administration or the embassy to act and tells the applicant <sup>[28](#o28)</sup>. In November 2024 Boishommobirodhi Probashi Andolon asked for jobs for returnees, enough interest-free PKB loans for those who want to start a business, compensation for workers cheated by brokers, and a pension for Middle East workers who retire and come home <sup>[N55 (2024)](#n55)</sup>.
+**Legal help at home.** A migrant or the family who needs legal help in Bangladesh applies to the Probashi Kallyan branch of the deputy commissioner's office, to the DEMO (district employment and manpower office) or directly to the Welfare Board; the Board writes to the local administration or the embassy to act and tells the applicant <sup>[29](#o29)</sup>. In November 2024 Boishommobirodhi Probashi Andolon asked for jobs for returnees, enough interest-free PKB loans for those who want to start a business, compensation for workers cheated by brokers, and a pension for Middle East workers who retire and come home <sup>[N55 (2024)](#n55)</sup>.
 
 <a id="government-and-brac-reintegration-projects"></a>
 
@@ -707,26 +707,26 @@ RAISE (Recovery and Advancement of Informal Sector Employment), the government's
 > **Need to know**
 > - Has RAISE been extended or followed by a new project after June 2026, and where does a returnee register now <sup>[6](#o6), [N20](#n20)</sup>?
 
-**Prottasha.** Prottasha II is a four-year project funded by the European Union and co-financed by BRAC; IOM worked with BRAC in its first phase and gives policy support in the second <sup>[N83](#n83), [N21](#n21)</sup>. BRAC describes help at the airport for vulnerable returnees, psychosocial counselling, skills training, material help to start a livelihood and referrals; by 30 September 2025 it had given airport help to 4,242 returnees, counselling to 1,159, skills training to 3,707 and material help to 3,091 <sup>[N83](#n83), [N84](#n84)</sup>. Separately from Prottasha, a Bangladeshi returned from the United Kingdom under the UK Home Office's Returns Reintegration Programme gets help through BRAC, the programme's partner in Bangladesh, if he or she contacts BRAC within 3 months of return: BRAC Centre, 75 Mohakhali, Dhaka-1212, Sunday to Thursday 9 am to 5 pm, +8801964964292 or +8801329742981; the help lasts up to 12 months <sup>[29](#o29)</sup>. Two returnees told a Prottasha event in May 2026 what it gave them:
+**Prottasha.** Prottasha II is a four-year project funded by the European Union and co-financed by BRAC; IOM worked with BRAC in its first phase and gives policy support in the second <sup>[N84](#n84), [N21](#n21)</sup>. BRAC describes help at the airport for vulnerable returnees, psychosocial counselling, skills training, material help to start a livelihood and referrals; by 30 September 2025 it had given airport help to 4,242 returnees, counselling to 1,159, skills training to 3,707 and material help to 3,091 <sup>[N84](#n84), [N85](#n85)</sup>. Separately from Prottasha, a Bangladeshi returned from the United Kingdom under the UK Home Office's Returns Reintegration Programme gets help through BRAC, the programme's partner in Bangladesh, if he or she contacts BRAC within 3 months of return: BRAC Centre, 75 Mohakhali, Dhaka-1212, Sunday to Thursday 9 am to 5 pm, +8801964964292 or +8801329742981; the help lasts up to 12 months <sup>[30](#o30)</sup>. Two returnees told a Prottasha event in May 2026 what it gave them:
 - **Selina Begum, Tangail, back empty-handed from Cyprus:** a scooter bought with BRAC's help, which she uses to supply tea across her thana <sup>[N21](#n21)</sup>.
 - **Sohel Rana, Tangail, back from Italy unable even to walk:** a grocery shop set up with Prottasha's help <sup>[N21](#n21)</sup>.
 
-A concept paper presented in August 2026 by BRAC's associate director (migration), Shariful Islam Hasan, put returnees' main problems as having no savings, no chance to use skills gained abroad and being unable to start a new livelihood at home <sup>[N85](#n85)</sup>.
+A concept paper presented in August 2026 by BRAC's associate director (migration), Shariful Islam Hasan, put returnees' main problems as having no savings, no chance to use skills gained abroad and being unable to start a new livelihood at home <sup>[N86](#n86)</sup>.
 
 > **Need to know**
-> - How does a returnee join Prottasha: in which districts does it work, where does he or she register, who qualifies, and what papers are needed <sup>[N83](#n83)</sup>?
+> - How does a returnee join Prottasha: in which districts does it work, where does he or she register, who qualifies, and what papers are needed <sup>[N84](#n84)</sup>?
 
 <a id="farming-after-return-two-cases"></a>
 
 ### 7.3 Farming after return: two cases
 
-Shah Alam (45), of Niamatpur village in Sadar upazila, Sirajganj, came home after about 12 years in Saudi Arabia and in 2022 began farming chui jhal, a spice vine, with the help of NDP (National Development Programme), a local NGO running a high-value spice demonstration for PKSF (Palli Karma-Sahayak Foundation) <sup>[N86](#n86)</sup>. He leased 33 decimals next to his house for three years for Tk 60,000 on 30 August 2022 <sup>[N86](#n86)</sup>. By his own account, he had spent Tk 1 lakh 17 thousand since starting, and in 2025 sold Tk 7 lakh 37 thousand of chui jhal in two batches <sup>[N86](#n86)</sup>.
+Shah Alam (45), of Niamatpur village in Sadar upazila, Sirajganj, came home after about 12 years in Saudi Arabia and in 2022 began farming chui jhal, a spice vine, with the help of NDP (National Development Programme), a local NGO running a high-value spice demonstration for PKSF (Palli Karma-Sahayak Foundation) <sup>[N87](#n87)</sup>. He leased 33 decimals next to his house for three years for Tk 60,000 on 30 August 2022 <sup>[N87](#n87)</sup>. By his own account, he had spent Tk 1 lakh 17 thousand since starting, and in 2025 sold Tk 7 lakh 37 thousand of chui jhal in two batches <sup>[N87](#n87)</sup>.
 
-Lokman Hossain, of Charwadel village in Bauphal upazila, Patuakhali, went abroad in 2018 after graduating, came home in early 2022 and began farming with his father <sup>[N87](#n87)</sup>. In the 2025 monsoon he grew watermelon out of season for the third time, on 5 decimals beside his house, and he says that the time before he sold about Tk 1 lakh of watermelon after spending Tk 20,000 <sup>[N87](#n87)</sup>. Bauphal's upazila agriculture officer, Md. Milon, said off-season watermelon is very profitable and that the agriculture department would give Lokman every kind of help <sup>[N87](#n87)</sup>.
+Lokman Hossain, of Charwadel village in Bauphal upazila, Patuakhali, went abroad in 2018 after graduating, came home in early 2022 and began farming with his father <sup>[N88](#n88)</sup>. In the 2025 monsoon he grew watermelon out of season for the third time, on 5 decimals beside his house, and he says that the time before he sold about Tk 1 lakh of watermelon after spending Tk 20,000 <sup>[N88](#n88)</sup>. Bauphal's upazila agriculture officer, Md. Milon, said off-season watermelon is very profitable and that the agriculture department would give Lokman every kind of help <sup>[N88](#n88)</sup>.
 
 > **Need to know**
-> - Do PKSF's partner NGOs give returnees priority for farm demonstrations or loans, and how does a returnee find the partner NGO in his upazila <sup>[N86](#n86)</sup>?
-> - What help (seed, training, advice) does an upazila agriculture office give a returnee starting a farm, and does it cost anything <sup>[N87](#n87)</sup>?
+> - Do PKSF's partner NGOs give returnees priority for farm demonstrations or loans, and how does a returnee find the partner NGO in his upazila <sup>[N87](#n87)</sup>?
+> - What help (seed, training, advice) does an upazila agriculture office give a returnee starting a farm, and does it cost anything <sup>[N88](#n88)</sup>?
 
 <a id="a-promised-migrants-hospital"></a>
 
@@ -741,7 +741,7 @@ On 16 April 2025 the expatriates' welfare adviser, Asif Nazrul, said he intended
 
 ### 7.5 Plans announced in 2026
 
-At the 5 May 2026 roundtable the state minister, Nurul Haque, spoke of a plan to form a large special fund to rehabilitate returnees <sup>[N23](#n23)</sup>. The 2026-27 budget of 11 June 2026 said various programmes would be taken for returnees' rehabilitation and social protection, without naming them <sup>[N16](#n16)</sup>. On 30 August 2026 the minister, Ariful Haque Chowdhury, described a plan to reintegrate returnees with financial and logistic support according to the work they did before <sup>[N76](#n76)</sup>. On 13 October 2026 the state minister said steps were being taken to settle migrants' land-related legal disputes quickly, with a plan, discussed with the land and law ministries, to resolve them on priority within seven days <sup>[N26](#n26)</sup>.
+At the 5 May 2026 roundtable the state minister, Nurul Haque, spoke of a plan to form a large special fund to rehabilitate returnees <sup>[N23](#n23)</sup>. The 2026-27 budget of 11 June 2026 said various programmes would be taken for returnees' rehabilitation and social protection, without naming them <sup>[N16](#n16)</sup>. On 30 August 2026 the minister, Ariful Haque Chowdhury, described a plan to reintegrate returnees with financial and logistic support according to the work they did before <sup>[N77](#n77)</sup>. On 13 October 2026 the state minister said steps were being taken to settle migrants' land-related legal disputes quickly, with a plan, discussed with the land and law ministries, to resolve them on priority within seven days <sup>[N26](#n26)</sup>.
 
 > **Need to know**
 > - Has the returnee rehabilitation fund, or any of the budget's returnee programmes, started; how large is it, and who can apply <sup>[N23](#n23), [N16](#n16)</sup>?
@@ -751,21 +751,21 @@ At the 5 May 2026 roundtable the state minister, Nurul Haque, spoke of a plan to
 
 ### 7.6 Bank loans to start a business
 
-A deputy managing director of Dhaka Bank PLC wrote in August 2026 of these refinance schemes and lenders for small businesses <sup>[N88](#n88)</sup>:
+A deputy managing director of Dhaka Bank PLC wrote in August 2026 of these refinance schemes and lenders for small businesses <sup>[N89](#n89)</sup>:
 - **Bangladesh Bank's New Entrepreneurs Refinance Scheme:** collateral-free working-capital and term loans of up to Tk 30 lakh for cottage, micro and small enterprises, at no more than 7% interest.
 - **Women Entrepreneur Refinance Fund:** for women who cannot give collateral, up to Tk 25 lakh on a personal guarantee, and up to Tk 1 crore for growing small entrepreneurs, at 5% interest.
 - **Karmasangsthan Bank (the state employment bank):** small loans of up to Tk 75 lakh.
 
-He wrote that many would-be entrepreneurs miss these schemes for lack of information, complex applications and poor coordination <sup>[N88](#n88)</sup>.
+He wrote that many would-be entrepreneurs miss these schemes for lack of information, complex applications and poor coordination <sup>[N89](#n89)</sup>.
 
 > **Need to know**
-> - Can a returnee migrant apply to these schemes, at which banks, with which papers, and is there a migrant quota <sup>[N88](#n88)</sup>?
+> - Can a returnee migrant apply to these schemes, at which banks, with which papers, and is there a migrant quota <sup>[N89](#n89)</sup>?
 
 <a id="investing-at-home-bidas-desk-for-non-resident-bangladeshis"></a>
 
 ### 7.7 Investing at home: BIDA's desk for non-resident Bangladeshis
 
-The Bangladesh Investment Development Authority (BIDA) set up a separate desk for non-resident Bangladeshi (NRB) investors after it was restructured, with a designated officer giving them end-to-end support, its executive chairman, Chowdhury Ashik Mahmud Bin Harun, said in April 2026 <sup>[N89](#n89)</sup>. An investor can submit a proposal directly to BIDA or through a Bangladesh consulate <sup>[N89](#n89)</sup>.
+The Bangladesh Investment Development Authority (BIDA) set up a separate desk for non-resident Bangladeshi (NRB) investors after it was restructured, with a designated officer giving them end-to-end support, its executive chairman, Chowdhury Ashik Mahmud Bin Harun, said in April 2026 <sup>[N90](#n90)</sup>. An investor can submit a proposal directly to BIDA or through a Bangladesh consulate <sup>[N90](#n90)</sup>.
 
 <a id="how-the-services-are-paid-for"></a>
 
@@ -781,14 +781,14 @@ The Welfare Board's help is not government money but migrants' own: the fees wor
 
 It was also said there that during the interim government's term the Board had given Tk 273 crore 81 lakh in various help to 12,158 people <sup>[N10](#n10)</sup>.
 
-The Board's own accounts for 2023-24, in its annual report for that year, show where the money comes from and goes <sup>[30 (2024)](#o30)</sup>:
+The Board's own accounts for 2023-24, in its annual report for that year, show where the money comes from and goes <sup>[31 (2024)](#o31)</sup>:
 - **In:** Tk 444 crore in welfare fees paid by departing workers, Tk 121 crore for workers' insurance, Tk 129 crore from 42 missions abroad and Tk 90 crore in interest on fixed deposits.
 - **Out, to migrants and families:** Tk 128 crore in grants to families of workers who died, Tk 121 crore on departing workers' insurance, Tk 18 crore on body transport and burial, Tk 13.6 crore on scholarships, Tk 5.7 crore on treatment for sick and injured workers and Tk 1 crore for disabled children.
 
-In June 2025 Nahid Islam, convener of the National Citizen Party (NCP), condemned the halving of the Ministry of Expatriates' Welfare's budget in the budget the interim government announced <sup>[N90](#n90)</sup>.
+In June 2025 Nahid Islam, convener of the National Citizen Party (NCP), condemned the halving of the Ministry of Expatriates' Welfare's budget in the budget the interim government announced <sup>[N91](#n91)</sup>.
 
 > **Need to know**
-> - Has the Welfare Board published an annual report or accounts for 2024-25 or 2025-26, and what did it collect in welfare fees and spend on migrants and families <sup>[30 (2024)](#o30)</sup>?
+> - Has the Welfare Board published an annual report or accounts for 2024-25 or 2025-26, and what did it collect in welfare fees and spend on migrants and families <sup>[31 (2024)](#o31)</sup>?
 
 <a id="women-workers"></a>
 
@@ -805,9 +805,9 @@ In May 2024 CWCS asked the government for services that did not then exist <sup>
 - free legal help, through the government's legal aid service, for women who suffered sexual exploitation, abuse, forced labour or trafficking;
 - migrant service centres at people's doorsteps, and a separate database of returnee women.
 
-PKB's loans for returnee women, which need a guarantor: see PKB loans to restart <sup>[26 (2024)](#o26)</sup>. The airport payment to women back after abuse and PKB's eased conditions for returnee women: see "What help is there when I come back?" in the Frequently asked questions about going abroad doc.
+PKB's loans for returnee women, which need a guarantor: see PKB loans to restart <sup>[27 (2024)](#o27)</sup>. The airport payment to women back after abuse and PKB's eased conditions for returnee women: see "What help is there when I come back?" in the Frequently asked questions about going abroad doc.
 
-Selim Reza, coordinator of North South University's Centre for Migration Studies, wrote in August 2026 that returnee women's skills are not assessed, their chances of starting a business are limited, rehabilitation is weak and mental health care is almost absent <sup>[N91](#n91)</sup>. Fewer women are going: 1,05,466 in 2022, 76,108 in 2023, 61,158 in 2024 and 61,977 in 2025, about 41% below 2022, by his count <sup>[N91](#n91)</sup>.
+Selim Reza, coordinator of North South University's Centre for Migration Studies, wrote in August 2026 that returnee women's skills are not assessed, their chances of starting a business are limited, rehabilitation is weak and mental health care is almost absent <sup>[N92](#n92)</sup>. Fewer women are going: 1,05,466 in 2022, 76,108 in 2023, 61,158 in 2024 and 61,977 in 2025, about 41% below 2022, by his count <sup>[N92](#n92)</sup>.
 
 At a roundtable on 5 May 2026, the ILO's senior national programme manager, Rahnuma Salam Khan, spoke of a plan to introduce a special cash scheme for returnee women with ILO support, and a UNDP (United Nations Development Programme) Bangladesh gender expert, Sharmin Islam, called on the government to ensure psycho-social counselling for returnee women workers <sup>[N23](#n23)</sup>.
 
@@ -836,22 +836,23 @@ At a roundtable on 5 May 2026, the ILO's senior national programme manager, Rahn
 12. <a id="o12"></a>Wage Earners' Welfare Board, 29 Jan 2026. [ওয়েজ আর্নার্স সেন্টার (Wage Earners' Centre)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 24 Nov 2026.
 13. <a id="o13"></a>Wage Earners' Welfare Board, 24 Feb 2026. [প্রবাসী কল সেন্টার (Probashi call centre)](https://wewb.gov.bd/pages/static-pages/6922db7d933eb65569e0a5ea). Accessed 24 Nov 2026.
 14. <a id="o14"></a>Wage Earners' Welfare Board, 7 Oct 2026. [সদস্যপদ নিবন্ধন (Membership registration)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 24 Nov 2026.
-15. <a id="o15"></a>Bangladesh Open University. [International Academic Program Wing (IAPW): About](https://www.bou.ac.bd/public/index.php/IAPW/About). Accessed 24 Nov 2026. Undated: possibly outdated.
-16. <a id="o16"></a>Wage Earners' Welfare Board, 7 Oct 2026. [প্রবাসে মৃত্যুবরণকারী কর্মীর মৃতদেহ দেশে আনয়নে সহায়তা (Help bringing home the body of a worker who died abroad)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 24 Nov 2026.
-17. <a id="o17"></a>Ministry of Expatriates' Welfare and Overseas Employment, Sep 2026. [সেবা প্রদান প্রতিশ্রুতি (Citizen's Charter)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 24 Nov 2026.
-18. <a id="o18"></a>Wage Earners' Welfare Board, 7 Oct 2026. [মৃতদেহ পরিবহন ও দাফন খরচ (Body transport and burial costs)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 24 Nov 2026.
-19. <a id="o19"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আর্থিক অনুদান (Financial grant)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 24 Nov 2026.
-20. <a id="o20"></a>Wage Earners' Welfare Board, 7 Oct 2026. [মৃত্যুজনিত ক্ষতিপূরণ (Death compensation)](https://wewb.gov.bd/pages/static-pages/6922df5a933eb65569e2165e). Accessed 24 Nov 2026.
-21. <a id="o21"></a>Wage Earners' Welfare Board, 8 Oct 2026. [এসএসসি/সমমান-২০২৬, এইচএসসি/সমমান-২০২৫ ও ডিপ্লোমা-ইন-ইঞ্জিনিয়ারিং-২০২৫ ক্যাটাগরিতে শিক্ষাবৃত্তির আবেদন আহ্বান (2026 scholarship call)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/9/b7c493e5-87ee-4740-9894-15a0dd96e5ec.pdf). Accessed 24 Nov 2026.
-22. <a id="o22"></a>Wage Earners' Welfare Board, 16 Mar 2026. [শিক্ষাবৃত্তির চূড়ান্তভাবে নির্বাচিত তালিকা (Final scholarship lists, HSC 2024, SSC 2025, Diploma 2024)](https://wewb.gov.bd/pages/notices/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%9A%E0%A7%82%E0%A7%9C%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%8F%E0%A6%87%E0%A6%9A%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%8F%E0%A6%B8-%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%A1%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%87%E0%A6%A8-%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-efil4v-69b7be5b6a84b38c59091e03). Accessed 24 Nov 2026.
-23. <a id="o23"></a>Wage Earners' Welfare Board, 26 Jan 2026. [নির্বাচিত প্রবাসী কর্মীর প্রতিবন্ধী সন্তানদের প্রতিবন্ধী ভাতা - ২০২৫ (Disability allowance 2025, selected children)](https://wewb.gov.bd/pages/notices/%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%80-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%80-%E0%A6%AD%E0%A6%BE%E0%A6%A4%E0%A6%BE-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB-twcgx0-697734150243b752c3c349e9). Accessed 24 Nov 2026.
-24. <a id="o24"></a>Wage Earners' Welfare Board, 26 Jan 2026. [Disability Allowance for the Children with Disabilities of Selected Expatriate Workers – 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/2/29c32b70-5730-419b-b54e-eeef8bfdfec4.pdf). Accessed 24 Nov 2026.
-25. <a id="o25"></a>Probashi Kallyan Bank, 23 Sep 2026. [পুনর্বাসন ঋণ (Rehabilitation loan)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 24 Nov 2026.
-26. <a id="o26"></a>Probashi Kallyan Bank, 21 Nov 2024. [নারী পুনর্বাসন ঋণ (Women's rehabilitation loan)](https://pkb.gov.bd/pages/static-pages/6922dbb6933eb65569e0c09e). Accessed 24 Nov 2026. Possibly outdated.
-27. <a id="o27"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আহত/অসুস্থ কর্মীদের আর্থিক সাহায্য প্রদান (Financial help for injured or sick workers)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 24 Nov 2026.
-28. <a id="o28"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আইনগত সহায়তা (Legal help)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 24 Nov 2026.
-29. <a id="o29"></a>UK Home Office, May 2026. [Returning to Bangladesh (Home Office Returns Reintegration Programme)](https://assets.publishing.service.gov.uk/media/6a9eceaff36e1f225ecb7e92/HORRP_Bangladesh_-_v1.0_May_26.pdf). Accessed 24 Nov 2026.
-30. <a id="o30"></a>Wage Earners' Welfare Board, 10 Sep 2024. [বার্ষিক প্রতিবেদন ২০২৩-২০২৪ (Annual report 2023-24)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 24 Nov 2026. Possibly outdated.
+15. <a id="o15"></a>Wage Earners' Welfare Board, 6 Oct 2025. [List of labour welfare wings and officers in Bangladesh missions abroad](https://wewb.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0). Accessed 17 Dec 2026. Possibly outdated.
+16. <a id="o16"></a>Bangladesh Open University. [International Academic Program Wing (IAPW): About](https://www.bou.ac.bd/public/index.php/IAPW/About). Accessed 24 Nov 2026. Undated: possibly outdated.
+17. <a id="o17"></a>Wage Earners' Welfare Board, 7 Oct 2026. [প্রবাসে মৃত্যুবরণকারী কর্মীর মৃতদেহ দেশে আনয়নে সহায়তা (Help bringing home the body of a worker who died abroad)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 24 Nov 2026.
+18. <a id="o18"></a>Ministry of Expatriates' Welfare and Overseas Employment, Sep 2026. [সেবা প্রদান প্রতিশ্রুতি (Citizen's Charter)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 24 Nov 2026.
+19. <a id="o19"></a>Wage Earners' Welfare Board, 7 Oct 2026. [মৃতদেহ পরিবহন ও দাফন খরচ (Body transport and burial costs)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 24 Nov 2026.
+20. <a id="o20"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আর্থিক অনুদান (Financial grant)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 24 Nov 2026.
+21. <a id="o21"></a>Wage Earners' Welfare Board, 7 Oct 2026. [মৃত্যুজনিত ক্ষতিপূরণ (Death compensation)](https://wewb.gov.bd/pages/static-pages/6922df5a933eb65569e2165e). Accessed 24 Nov 2026.
+22. <a id="o22"></a>Wage Earners' Welfare Board, 8 Oct 2026. [এসএসসি/সমমান-২০২৬, এইচএসসি/সমমান-২০২৫ ও ডিপ্লোমা-ইন-ইঞ্জিনিয়ারিং-২০২৫ ক্যাটাগরিতে শিক্ষাবৃত্তির আবেদন আহ্বান (2026 scholarship call)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/9/b7c493e5-87ee-4740-9894-15a0dd96e5ec.pdf). Accessed 24 Nov 2026.
+23. <a id="o23"></a>Wage Earners' Welfare Board, 16 Mar 2026. [শিক্ষাবৃত্তির চূড়ান্তভাবে নির্বাচিত তালিকা (Final scholarship lists, HSC 2024, SSC 2025, Diploma 2024)](https://wewb.gov.bd/pages/notices/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%9A%E0%A7%82%E0%A7%9C%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%8F%E0%A6%87%E0%A6%9A%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%8F%E0%A6%B8-%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%A1%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%87%E0%A6%A8-%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-efil4v-69b7be5b6a84b38c59091e03). Accessed 24 Nov 2026.
+24. <a id="o24"></a>Wage Earners' Welfare Board, 26 Jan 2026. [নির্বাচিত প্রবাসী কর্মীর প্রতিবন্ধী সন্তানদের প্রতিবন্ধী ভাতা - ২০২৫ (Disability allowance 2025, selected children)](https://wewb.gov.bd/pages/notices/%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%80-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%80-%E0%A6%AD%E0%A6%BE%E0%A6%A4%E0%A6%BE-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB-twcgx0-697734150243b752c3c349e9). Accessed 24 Nov 2026.
+25. <a id="o25"></a>Wage Earners' Welfare Board, 26 Jan 2026. [Disability Allowance for the Children with Disabilities of Selected Expatriate Workers – 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/2/29c32b70-5730-419b-b54e-eeef8bfdfec4.pdf). Accessed 24 Nov 2026.
+26. <a id="o26"></a>Probashi Kallyan Bank, 23 Sep 2026. [পুনর্বাসন ঋণ (Rehabilitation loan)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 24 Nov 2026.
+27. <a id="o27"></a>Probashi Kallyan Bank, 21 Nov 2024. [নারী পুনর্বাসন ঋণ (Women's rehabilitation loan)](https://pkb.gov.bd/pages/static-pages/6922dbb6933eb65569e0c09e). Accessed 24 Nov 2026. Possibly outdated.
+28. <a id="o28"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আহত/অসুস্থ কর্মীদের আর্থিক সাহায্য প্রদান (Financial help for injured or sick workers)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 24 Nov 2026.
+29. <a id="o29"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আইনগত সহায়তা (Legal help)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 24 Nov 2026.
+30. <a id="o30"></a>UK Home Office, May 2026. [Returning to Bangladesh (Home Office Returns Reintegration Programme)](https://assets.publishing.service.gov.uk/media/6a9eceaff36e1f225ecb7e92/HORRP_Bangladesh_-_v1.0_May_26.pdf). Accessed 24 Nov 2026.
+31. <a id="o31"></a>Wage Earners' Welfare Board, 10 Sep 2024. [বার্ষিক প্রতিবেদন ২০২৩-২০২৪ (Annual report 2023-24)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 24 Nov 2026. Possibly outdated.
 
 <a id="needs-an-official-source"></a>
 
@@ -894,7 +895,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n33"></a>N33. Prothom Alo, 12 Oct 2026. [কারিগরি শিক্ষায় বিনিয়োগে বদলাবে অর্থনীতি](https://www.prothomalo.com/education/isyfhfu7x6). Accessed 23 Nov 2026.
 - <a id="n34"></a>N34. Prothom Alo, 15 Sep 2026. [সিলভার ইকোনমি: ট্রিলিয়ন ডলারের বাজারে কতটা প্রস্তুত বাংলাদেশ](https://www.prothomalo.com/opinion/column/47xqlrmi6a). Accessed 23 Nov 2026.
 - <a id="n35"></a>N35. Prothom Alo, 5 Mar 2026. [দক্ষ জনশক্তি গড়তে ভাষা প্রশিক্ষণ কেন্দ্র খোলার নির্দেশ প্রধানমন্ত্রীর](https://www.prothomalo.com/education/higher-education/402381fhiz). Accessed 23 Nov 2026.
-- <a id="n36"></a>N36. Prothom Alo, 3 Dec 2025. [বিদেশে দক্ষতা অর্জনে ১০ লাখ টাকা পর্যন্ত ঋণ দিচ্ছে প্রবাসী কল্যাণ ব্যাংক](https://www.prothomalo.com/business/personal-finance/6dlq7doam9). Accessed 23 Nov 2026.
+- <a id="n36"></a>N36. Prothom Alo, 3 Dec 2025. [বিদেশে দক্ষতা অর্জনে ১০ লাখ টাকা পর্যন্ত ঋণ দিচ্ছে প্রবাসী কল্যাণ ব্যাংক](https://www.prothomalo.com/business/personal-finance/6dlq7doam9). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n37"></a>N37. Prothom Alo, 14 Jan 2026. [কর্মসংস্থান ও প্রবাসী আয় বাড়াতে ৬০ হাজার গাড়িচালককে প্রশিক্ষণ দেওয়া হবে](https://www.prothomalo.com/business/economics/1wm9wda390). Accessed 23 Nov 2026.
 - <a id="n38"></a>N38. Prothom Alo, 25 Aug 2025. [ঢাকায় কোরিয়ান ভাষাশিক্ষা কোর্সে ভর্তি, আবেদন শেষ ২৬ আগস্ট](https://www.prothomalo.com/education/admission/wiv0qp84jv). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n39"></a>N39. Prothom Alo, 12 Dec 2024. [ইউরোপীয় ইউনিয়নের অর্থায়নে ট্যালেন্ট পার্টনারশিপ প্রকল্প শুরু](https://www.prothomalo.com/business/corporate/j63gu3gbhr). Accessed 23 Nov 2026. Possibly outdated.
@@ -929,25 +930,26 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n67"></a>N67. Prothom Alo, 18 Mar 2026. [ঈদের আগেই ইরান থেকে দেশে আসছেন ২০০ বাংলাদেশি](https://www.prothomalo.com/bangladesh/iyqdrr55xt). Accessed 23 Nov 2026.
 - <a id="n68"></a>N68. Prothom Alo, 21 Oct 2024. [লেবানন থেকে প্রথম ধাপে দেশে ফিরলেন ৫৪ বাংলাদেশি](https://www.prothomalo.com/bangladesh/dkkws4hb3r). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n69"></a>N69. Prothom Alo, 27 Aug 2026. [রাশিয়ায় গ্যাস কমপ্লেক্সে বিস্ফোরণে এক বাংলাদেশি শ্রমিক নিহত, আরেকজন নিখোঁজ](https://www.prothomalo.com/bangladesh/awccpsgclx). Accessed 23 Nov 2026.
-- <a id="n70"></a>N70. Prothom Alo, 26 Nov 2024. [ফ্রান্সে বাংলাদেশিদের জন্য ই-পাসপোর্ট চালু](https://nagorik.prothomalo.com/durporobash/8717925vcn). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n71"></a>N71. Prothom Alo, 16 Sep 2024. [পুরোনো পাসপোর্ট ডেটা দিয়ে নতুন ই–পাসপোর্ট আবেদনের সুযোগ চান প্রবাসীরা](https://nagorik.prothomalo.com/durporobash/csikw424v2). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n72"></a>N72. Prothom Alo, 13 Sep 2025. [কানাডায় বাংলাদেশিদের জন্য এনআইডি ও ভোটার নিবন্ধন সেবা চালু](https://nagorik.prothomalo.com/durporobash/taukr3clfi). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n73"></a>N73. Prothom Alo, 15 Dec 2025. [কুরিয়ারে বিদেশে পণ্য পাঠানোর খরচ যেখানে এক-তৃতীয়াংশ](https://www.prothomalo.com/business/personal-finance/ocuuu2xnqj). Accessed 23 Nov 2026.
-- <a id="n74"></a>N74. Prothom Alo, 30 May 2025. [গড়ে ৩৭ বছর বয়সে মারা যাচ্ছেন প্রবাসী কর্মীরা: রামরুর সংলাপ](https://www.prothomalo.com/bangladesh/lr4ijw2s4u). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n75"></a>N75. Prothom Alo, 25 Jun 2024. [রেমিট্যান্স–যোদ্ধাদের সম্মান নেই দেশের বিমানবন্দরে](https://www.prothomalo.com/opinion/reaction/naooc5xvrx). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n76"></a>N76. Prothom Alo, 31 Aug 2026. [লস অ্যাঞ্জেলেসে প্রবাসীদের নানা প্রত্যাশার কথা শুনলেন প্রবাসীকল্যাণমন্ত্রী](https://www.prothomalo.com/bangladesh/xr745r2u4c). Accessed 23 Nov 2026.
-- <a id="n77"></a>N77. Prothom Alo, 5 May 2026. [লেবাননে ইসরায়েলি হামলায় নিহত বাংলাদেশি নারী শ্রমিক দিপালীর লাশ বৃহস্পতিবার দেশে আসছে](https://www.prothomalo.com/bangladesh/district/pdoxw4ux5m). Accessed 23 Nov 2026.
-- <a id="n78"></a>N78. Prothom Alo, 30 Sep 2025. [প্রবাসে বাংলাদেশিদের মধ্যে বাড়ছে আত্মহনন প্রবণতা](https://www.prothomalo.com/opinion/letter/g6wu72fsk3). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n79"></a>N79. Prothom Alo, 20 Oct 2026. [প্রবাসী কর্মীদের সন্তানেরা পাবে শিক্ষাবৃত্তি, আবেদনের খুঁটিনাটি জেনে নিন](https://www.prothomalo.com/education/scholarship/4xjbabm8wh). Accessed 23 Nov 2026.
-- <a id="n80"></a>N80. Prothom Alo, 20 Oct 2025. [প্রবাসী কর্মীর মেধাবী সন্তানদের শিক্ষাবৃত্তি, আবেদন শেষ ২৫ নভেম্বর](https://www.prothomalo.com/education/scholarship/b16i9frje9). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n81"></a>N81. Prothom Alo, 2 Jan 2024. [প্রবাসী কর্মীদের সন্তানের জন্য সরকারের শিক্ষাবৃত্তি](https://www.prothomalo.com/education/scholarship/ws1cgs3i1q). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n82"></a>N82. Prothom Alo, 17 Apr 2024. [সন্তান হিসেবে আমাদের অস্বীকার করছেন বিদেশ ফেরত বাবা](https://www.prothomalo.com/lifestyle/8l1c9npxq1). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n83"></a>N83. BRAC, Feb 2026. [Prottasha II: Improved Sustainable Reintegration of Bangladeshi Returnee Migrants](https://explore.brac.net/program/migration/prottasha-ii/). Accessed 24 Nov 2026.
-- <a id="n84"></a>N84. BRAC. [Migration](https://www.brac.net/program/migration/). Accessed 24 Nov 2026. Undated: possibly outdated.
-- <a id="n85"></a>N85. Prothom Alo, 19 Aug 2026. [বিদেশফেরত কর্মীদের পুনর্বাসনে সমন্বিত উদ্যোগ নিতে হবে](https://www.prothomalo.com/roundtable/q253lpvts1). Accessed 23 Nov 2026.
-- <a id="n86"></a>N86. Prothom Alo, 13 Jun 2025. [চুইঝাল চাষে সাফল্য পেয়ে প্রবাসফেরত শাহ আলম বললেন, ‘আর বিদেশে যাব না’](https://www.prothomalo.com/bangladesh/district/gd2lf12mxu). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n87"></a>N87. Prothom Alo, 23 Sep 2025. [অসময়ের তরমুজ চাষে সফল বিদেশফেরত লোকমান](https://www.prothomalo.com/bangladesh/district/04u2somvtx). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n88"></a>N88. Prothom Alo, 13 Aug 2026. [সমৃদ্ধ বাংলাদেশ বিনির্মাণে মানবসম্পদকে শক্তিতে রূপান্তরের মাধ্যমে জাতীয় আকাঙ্ক্ষা পূরণ সম্ভব](https://www.prothomalo.com/chakri/chakri-suggestion/4t1le1hk4b). Accessed 23 Nov 2026.
-- <a id="n89"></a>N89. Prothom Alo, 28 Apr 2026. [তথ্যপ্রযুক্তি, জ্বালানিসহ বিভিন্ন খাতে বিনিয়োগে প্রবাসীদের প্রতি আহ্বান](https://www.prothomalo.com/bangladesh/97zesnn0z8). Accessed 23 Nov 2026.
-- <a id="n90"></a>N90. Prothom Alo, 3 Jun 2025. [বৈষম্যহীন সমাজের ‘ভিশন’ বাজেটে আসেনি: নাহিদ](https://www.prothomalo.com/politics/q82eul9jqn). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n91"></a>N91. Prothom Alo, 6 Aug 2026. [নারী কর্মীদের বিদেশ যাওয়া কমে যাচ্ছে কেন](https://www.prothomalo.com/opinion/column/pefsw3b8s2). Accessed 23 Nov 2026.
+- <a id="n70"></a>N70. bdnews24.com, 17 Sep 2026. [Bodies of 2 Bangladeshi workers killed in separate Russia fires brought home](https://bdnews24.com/bangladesh/xqzjkw6aqu). Accessed 17 Dec 2026.
+- <a id="n71"></a>N71. Prothom Alo, 26 Nov 2024. [ফ্রান্সে বাংলাদেশিদের জন্য ই-পাসপোর্ট চালু](https://nagorik.prothomalo.com/durporobash/8717925vcn). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n72"></a>N72. Prothom Alo, 16 Sep 2024. [পুরোনো পাসপোর্ট ডেটা দিয়ে নতুন ই–পাসপোর্ট আবেদনের সুযোগ চান প্রবাসীরা](https://nagorik.prothomalo.com/durporobash/csikw424v2). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n73"></a>N73. Prothom Alo, 13 Sep 2025. [কানাডায় বাংলাদেশিদের জন্য এনআইডি ও ভোটার নিবন্ধন সেবা চালু](https://nagorik.prothomalo.com/durporobash/taukr3clfi). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n74"></a>N74. Prothom Alo, 15 Dec 2025. [কুরিয়ারে বিদেশে পণ্য পাঠানোর খরচ যেখানে এক-তৃতীয়াংশ](https://www.prothomalo.com/business/personal-finance/ocuuu2xnqj). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n75"></a>N75. Prothom Alo, 30 May 2025. [গড়ে ৩৭ বছর বয়সে মারা যাচ্ছেন প্রবাসী কর্মীরা: রামরুর সংলাপ](https://www.prothomalo.com/bangladesh/lr4ijw2s4u). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n76"></a>N76. Prothom Alo, 25 Jun 2024. [রেমিট্যান্স–যোদ্ধাদের সম্মান নেই দেশের বিমানবন্দরে](https://www.prothomalo.com/opinion/reaction/naooc5xvrx). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n77"></a>N77. Prothom Alo, 31 Aug 2026. [লস অ্যাঞ্জেলেসে প্রবাসীদের নানা প্রত্যাশার কথা শুনলেন প্রবাসীকল্যাণমন্ত্রী](https://www.prothomalo.com/bangladesh/xr745r2u4c). Accessed 23 Nov 2026.
+- <a id="n78"></a>N78. Prothom Alo, 5 May 2026. [লেবাননে ইসরায়েলি হামলায় নিহত বাংলাদেশি নারী শ্রমিক দিপালীর লাশ বৃহস্পতিবার দেশে আসছে](https://www.prothomalo.com/bangladesh/district/pdoxw4ux5m). Accessed 23 Nov 2026.
+- <a id="n79"></a>N79. Prothom Alo, 30 Sep 2025. [প্রবাসে বাংলাদেশিদের মধ্যে বাড়ছে আত্মহনন প্রবণতা](https://www.prothomalo.com/opinion/letter/g6wu72fsk3). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n80"></a>N80. Prothom Alo, 20 Oct 2026. [প্রবাসী কর্মীদের সন্তানেরা পাবে শিক্ষাবৃত্তি, আবেদনের খুঁটিনাটি জেনে নিন](https://www.prothomalo.com/education/scholarship/4xjbabm8wh). Accessed 23 Nov 2026.
+- <a id="n81"></a>N81. Prothom Alo, 20 Oct 2025. [প্রবাসী কর্মীর মেধাবী সন্তানদের শিক্ষাবৃত্তি, আবেদন শেষ ২৫ নভেম্বর](https://www.prothomalo.com/education/scholarship/b16i9frje9). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n82"></a>N82. Prothom Alo, 2 Jan 2024. [প্রবাসী কর্মীদের সন্তানের জন্য সরকারের শিক্ষাবৃত্তি](https://www.prothomalo.com/education/scholarship/ws1cgs3i1q). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n83"></a>N83. Prothom Alo, 17 Apr 2024. [সন্তান হিসেবে আমাদের অস্বীকার করছেন বিদেশ ফেরত বাবা](https://www.prothomalo.com/lifestyle/8l1c9npxq1). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n84"></a>N84. BRAC, Feb 2026. [Prottasha II: Improved Sustainable Reintegration of Bangladeshi Returnee Migrants](https://explore.brac.net/program/migration/prottasha-ii/). Accessed 24 Nov 2026.
+- <a id="n85"></a>N85. BRAC. [Migration](https://www.brac.net/program/migration/). Accessed 24 Nov 2026. Undated: possibly outdated.
+- <a id="n86"></a>N86. Prothom Alo, 19 Aug 2026. [বিদেশফেরত কর্মীদের পুনর্বাসনে সমন্বিত উদ্যোগ নিতে হবে](https://www.prothomalo.com/roundtable/q253lpvts1). Accessed 23 Nov 2026.
+- <a id="n87"></a>N87. Prothom Alo, 13 Jun 2025. [চুইঝাল চাষে সাফল্য পেয়ে প্রবাসফেরত শাহ আলম বললেন, ‘আর বিদেশে যাব না’](https://www.prothomalo.com/bangladesh/district/gd2lf12mxu). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n88"></a>N88. Prothom Alo, 23 Sep 2025. [অসময়ের তরমুজ চাষে সফল বিদেশফেরত লোকমান](https://www.prothomalo.com/bangladesh/district/04u2somvtx). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n89"></a>N89. Prothom Alo, 13 Aug 2026. [সমৃদ্ধ বাংলাদেশ বিনির্মাণে মানবসম্পদকে শক্তিতে রূপান্তরের মাধ্যমে জাতীয় আকাঙ্ক্ষা পূরণ সম্ভব](https://www.prothomalo.com/chakri/chakri-suggestion/4t1le1hk4b). Accessed 23 Nov 2026.
+- <a id="n90"></a>N90. Prothom Alo, 28 Apr 2026. [তথ্যপ্রযুক্তি, জ্বালানিসহ বিভিন্ন খাতে বিনিয়োগে প্রবাসীদের প্রতি আহ্বান](https://www.prothomalo.com/bangladesh/97zesnn0z8). Accessed 23 Nov 2026.
+- <a id="n91"></a>N91. Prothom Alo, 3 Jun 2025. [বৈষম্যহীন সমাজের ‘ভিশন’ বাজেটে আসেনি: নাহিদ](https://www.prothomalo.com/politics/q82eul9jqn). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n92"></a>N92. Prothom Alo, 6 Aug 2026. [নারী কর্মীদের বিদেশ যাওয়া কমে যাচ্ছে কেন](https://www.prothomalo.com/opinion/column/pefsw3b8s2). Accessed 23 Nov 2026.

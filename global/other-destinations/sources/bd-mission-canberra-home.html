@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+html{
+--color-primary-bg:#00A63E;
+--color-primary-light:#2DAB5B;
+--color-primary-dark:#008532;
+--color-primary-text:#ffffff;
+--color-secondary-bg:#DC2626;
+--color-secondary-light:#FEF2F2;
+--color-secondary-dark:#ED3131;
+--color-secondary-text:#ffffff;
+--color-normal-bg:#ffffff;
+--color-normal-light:#f0f0f0;
+--color-normal-dark:#e0e0e0;
+--color-normal-text:#000000;
+--color-dark-bg:#000000;
+--color-dark-light:#202020;
+--color-dark-dark:#404040;
+--color-dark-text:#ffffff;
+--color-success-bg:#28a745;
+--color-success-text:#ffffff;
+--color-danger-bg:#dc3545;
+--color-danger-text:#dc3545;
+--color-warning-bg:#FF6600;
+--color-warning-text:#FF6600;
+--color-info-bg:#17a2b8;
+--color-info-text:#ffffff;
+--color-link-normal:#1568b2;
+--color-link-dark:#1b81dd;
+--color-border-normal:#d0d0d0;
+--color-border-dark:#909090;
+--color-widget-title:#202B5D;
+--color-widget-subtitle:#62718D;
+--color-content-dark:#1E202C;
+--color-content-normal:#313545;
+--background-primary-image:url(/site-assets/images/bg.png);
+--background-primary-repeat:repeat;
+--background-primary-position:center center;
+--background-primary-color:#ffffff;
+--background-secondary-image:url(/site-assets/images/bg.png);
+--background-secondary-repeat:repeat;
+--background-secondary-position:center center;
+--background-secondary-color:#ffffff;
+--container-small:600px;
+--container-medium:900px;
+--container-large:1200px;
+--spacing-small:8px;
+--spacing-medium:16px;
+--spacing-large:24px;
+--radius-small:4px;
+--radius-medium:8px;
+--radius-large:16px;
+--shadow-small:0px 2px 4px rgba(0, 0, 0, 0.1);
+--shadow-medium:0px 4px 8px rgba(0, 0, 0, 0.1);
+--shadow-large:0px 8px 16px rgba(0, 0, 0, 0.1);
+--text-small:0.75rem;
+--text-medium:0.9rem;
+--text-large:1.25rem;
+--font-heading-en:Roboto-Regular, sans-serif;
+--font-heading-bn:NotoSansBengali-Regular, sans-serif;
+--font-primary-en:Roboto-Regular, sans-serif;
+--font-primary-bn:NotoSansBengali-Regular, sans-serif;
+--font-secondary-en:Roboto-Regular, sans-serif;
+--font-secondary-bn:NotoSansBengali-Regular, sans-serif;
+--typography-h1-font-family:var(--font-heading);
+--typography-h1-font-weight:700;
+--typography-h1-font-size:32px;
+--typography-h1-line-height:1.2;
+--typography-h2-font-family:var(--font-heading);
+--typography-h2-font-weight:700;
+--typography-h2-font-size:28px;
+--typography-h2-line-height:1.2;
+--typography-h3-font-family:var(--font-heading);
+--typography-h3-font-weight:600;
+--typography-h3-font-size:24px;
+--typography-h3-line-height:1.5;
+--typography-h4-font-family:var(--font-heading);
+--typography-h4-font-weight:500;
+--typography-h4-font-size:20px;
+--typography-h4-line-height:1.5;
+--typography-h5-font-family:var(--font-heading);
+--typography-h5-font-weight:500;
+--typography-h5-font-size:18px;
+--typography-h5-line-height:1.5;
+--typography-h6-font-family:var(--font-heading);
+--typography-h6-font-weight:400;
+--typography-h6-font-size:16px;
+--typography-h6-line-height:1.5;
+--typography-body-font-family:var(--font-primary);
+--typography-body-font-weight:400;
+--typography-body-font-size:14px;
+--typography-body-line-height:1.2;
+--typography-p-font-family:var(--font-primary);
+--typography-p-font-weight:400;
+--typography-p-font-size:14px;
+--typography-p-line-height:1.2;
+--typography-a-font-family:var(--font-secondary);
+--typography-a-font-weight:400;
+--typography-a-font-size:14px;
+--typography-a-line-height:1.2;
+}
+html,html[lang="en"]{
+--font-heading:Roboto-Regular, sans-serif;
+--font-primary:Roboto-Regular, sans-serif;
+--font-secondary:Roboto-Regular, sans-serif;
+}
+html[lang="bn"]{
+--font-heading:NotoSansBengali-Regular, sans-serif;
+--font-primary:NotoSansBengali-Regular, sans-serif;
+--font-secondary:NotoSansBengali-Regular, sans-serif;
+}
+
+/* ===== CONTAINER ===== */
+body{overflow-x:hidden;}
+.col{flex:0 0 auto;}
+.container-row,.widget-container-row{
+  --col-gutter-x: var(--spacing-medium);
+  --col-gutter-y:0;
+  /*
+  --col-gutter-y: var(--spacing-medium);
+  */
+  display:flex;
+  flex-wrap:wrap;
+  margin-top:calc(-1 * var(--col-gutter-y));
+  margin-right:calc(-.5 * var(--col-gutter-x));
+  margin-left:calc(-.5 * var(--col-gutter-x))
+  /*
+  width:calc(100% + var(--col-gutter-x));
+  margin-top:calc(-1 * var(--col-gutter-y));
+  margin-left:calc(-1 * var(--col-gutter-x));
+  */
+}
+.container-row>*,.widget-container-row>*{
+  box-sizing:border-box;
+  flex-shrink:0;
+  width:100%;
+  max-width:100%;
+  padding-right:calc(var(--col-gutter-x) * .5);
+  padding-left:calc(var(--col-gutter-x) * .5);
+  margin-top:var(--col-gutter-y)
+  /*
+  width:calc(100% - var(--col-gutter-x));
+  max-width:calc(100% - var(--col-gutter-x));
+  margin-top:var(--col-gutter-y);
+  margin-left:var(--col-gutter-x);
+  */
+}
+
+@media (min-width:600px) {
+  .container-col-1{width:8.3333%;}
+  .container-col-2{width:16.666%;}
+  .container-col-3{width:25%;}
+  .container-col-4{width:33.333%;}
+  .container-col-5{width:41.666%;}
+  .container-col-6{width:50%;}
+  .container-col-7{width:58.333%;}
+  .container-col-8{width:66.666%;}
+  .container-col-9{width:75%;}
+  .container-col-10{width:83.333%;}
+  .container-col-11{width:91.666%;}
+  .container-col-12{width:100%;}
+}
+
+  </style>
+  <!-- analytics script -->
+  <!-- Matomo Id n/a -->
+  <script defer data-domain="canberra.mofa.gov.bd" src="https://analytics-plausible.portal.gov.bd/js/script.file-downloads.hash.outbound-links.pageview-props.tagged-events.js"></script>
+  <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+  <link rel="stylesheet" href="/site-assets/css/phosphor.css">
+  <link rel="stylesheet" href="/site-assets/css/phosphor-fill.css">
+  <link rel="stylesheet" href="/site-assets/css/index.css">
+  <link rel="stylesheet" href="/widget-assets/css/SimpleHeaderWidget">
+  <link rel="stylesheet" href="/widget-assets/css/LanguageSwitcherWidget">
+  <link rel="stylesheet" href="/widget-assets/css/MenusSliderWidget">
+  <link rel="stylesheet" href="/widget-assets/css/MenusWidget">
+  <link rel="stylesheet" href="/widget-assets/css/EmbassyBannerSliderImageWidget">
+  <link rel="stylesheet" href="/widget-assets/css/BannerSliderImageWidget">
+  <link rel="stylesheet" href="/widget-assets/css/MofaAmbassadorWidget">
+  <link rel="stylesheet" href="/widget-assets/css/MofaDynamicServiceBoxWidget">
+  <link rel="stylesheet" href="/widget-assets/css/MofaLatestNewsWidget">
+  <link rel="stylesheet" href="/widget-assets/css/FooterBlockWidget">
+  <link rel="stylesheet" href="/widget-assets/css/AccessibilityWidget">
+  <link rel="stylesheet" href="/widget-assets/css/GoToTopWidget">
+  <link rel="stylesheet" href="/widget-assets/css/NewLandingFooterWidget">
+  <style>/* END */</style>
+  <link rel="stylesheet" href="/assets/css/index.css">
+
+  <!-- RENDERING 6922f81a003631e6b5c0eade : 1797512627404 -->
+  <title>Home | High Commission for the People’s Republic of Bangladesh, Canberra</title>
+  <meta name="description" content=""/>
+  <meta name="keywords" content="Home, High Commission for the People’s Republic of Bangladesh, Canberra, http://canberra.mofa.gov.bd, Bangladesh, Bangladesh National Portal, Government of the People's Republic of Bangladesh, গণপ্রজাতন্ত্রী বাংলাদেশ সরকার"/>
+  <link rel="canonical" href="http://canberra.mofa.gov.bd/"/>
+  <link rel="icon" type="image/x-icon" href="/site-assets/images/favicon.ico"/>
+  <link rel="shortcut icon" type="image/x-icon" href="/site-assets/images/favicon.ico"/>
+  <link rel="shortcut icon" type="image/png" href="/site-assets/images/favicon.png"/>
+  <link rel="shortcut icon" type="image/png" href="http://canberra.mofa.gov.bd/site-assets/images/favicon.png"/>
+  <meta name="author" content="High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="fb:app_id" content="..............."/>
+  <meta property="og:url" content="http://canberra.mofa.gov.bd/"/>
+  <meta property="og:site_name" content="High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:article:section" content="Home | High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="og:article:author" content="High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="og:article:tag" content="High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="og:article:tag" content="Bangladesh"/>
+  <meta property="og:article:tag" content="Bangladesh National Portal"/>
+  <meta property="og:article:tag" content="Government of the People's Republic of Bangladesh"/>
+  <meta property="og:article:tag" content="গণপ্রজাতন্ত্রী বাংলাদেশ সরকার"/>
+  <meta property="og:title" content="Home | High Commission for the People’s Republic of Bangladesh, Canberra"/>
+  <meta property="og:description" content=""/>
+  <meta property="og:image:type" content="image/jpeg"/>
+  <meta property="og:image:width" content="687"/>
+  <meta property="og:image:height" content="570"/>
+  <meta property="og:image:secure_url" content="http://canberra.mofa.gov.bd/site-assets/images/portal_banner.jpg"/>
+  <meta property="og:image" content="http://canberra.mofa.gov.bd/site-assets/images/portal_banner.jpg"/>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+</head>
+<body>
+<div class="container">
+  <div class="header"><div data-section_type="header" class="droppable">
+        
+         <div data-widget_type="widget" data-widget_name="SimpleHeaderWidget" class="widget simple-header-widget"> <div class="simple-header-container"> <div class="simple-header-left"> <a href="/" class="logo-link"> <img class="office-logo" src="/site-assets/images/logo.png" alt="Office Logo"> </a> <div class="office-title-wrapper"> <a class="header-title" href="/" title="High Commission for the People’s Republic of Bangladesh, Canberra"> <span class="title-text"> High Commission for the People’s Republic of Bangladesh, Canberra </span> </a> </div> </div> <div class="simple-header-right"> <div class="date-section"> <i class="ph ph-calendar-dots"></i> <span class="date-text">18 / 12 / 2026, 12:03 am</span> </div> <div class='widget language-switcher-widget'> <input type="hidden" name="lang" id="5392992433" value="en" /> <button type="button" id="4776365919" data-type="en" class="btn-lang-change" onclick="window.toggleLanguage('4776365919', '5392992433')"> বাংলা </button> </div> </div> </div> </div> 
+        <div class="container-row">
+            <div class="container-col container-col-12" data-widget_type="layout">
+                <section data-widget_type="widget" data-widget_name="MenusSliderWidget" class="widget menus-slider-widget max-view"> <div class="expand-btn home-btn" style="display: none"> <a href="/" title="Home"><i class="ph ph-house"></i></a> </div> <div class="expand-btn prev-btn" style="display: none"> <span title="Previous"><i class="ph ph-arrow-fat-left"></i></span> </div> <div class="menus-widget-container" style="--home-label:'Home';"> <section class="widget menu-widget"> <span id="menu-toggle" class="hamburger-menu-block"> <icon class="hamburger-menu ph ph-list"></icon> <span>Select Menu</span> </span> <ul class="menu-list menu-parent-unordered-list custom-items-center"> <li class="megamenu-link "> <a class="menu-parent-list-link home-link" href="/"> </a> </li> <li class="megamenu-link menu-parent-list"> <a title=" Documentary" href="/pages/static-pages/6952667635ce18e1c05a94f9" class="menu-parent-list-link"> Documentary </a> </li> <li class="megamenu-link menu-parent-list"> <a title=" About High commission" href="" class="menu-parent-list-link"> About High commission <icon class="menu-parent-list-link-icon ph ph-caret-double-down"></icon> </a> <div class="mega-menu-dropdown megaMenu"> <div class="menu-child-box "> <h6 title=" About High commission" class="menu-child-title"> <a title="About High commission" href="#"> <div>About High commission</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" The High Commission" class="menu-sub-child-link" href="/pages/static-pages/6952668a35ce18e1c05a9e61" > <div>The High Commission</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" The High Commissioner" class="menu-child-title"> <a title="The High Commissioner" href="/pages/static-pages/6952667635ce18e1c05a9487"> <div>The High Commissioner</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" The High Commissioner" class="menu-sub-child-link" href="/pages/static-pages/6952668635ce18e1c05a9cc5" > <div>The High Commissioner</div> </a> </li> </ul> </div> </div> </li> <li class="megamenu-link menu-parent-list"> <a title=" Consular Services" href="" class="menu-parent-list-link"> Consular Services <icon class="menu-parent-list-link-icon ph ph-caret-double-down"></icon> </a> <div class="mega-menu-dropdown megaMenu"> <div class="menu-child-box "> <h6 title=" Consular Services" class="menu-child-title"> <a title="Consular Services" href="#"> <div>Consular Services</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" National Identity Registration (NID)" class="menu-sub-child-link" href="/pages/static-pages/6952668835ce18e1c05a9d92" > <div>National Identity Registration (NID)</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Modes of Payment" class="menu-sub-child-link" href="/pages/static-pages/6952668035ce18e1c05a9986" > <div>Modes of Payment</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Modes of Delivery" class="menu-sub-child-link" href="/pages/static-pages/695266ae35ce18e1c05aabfa" > <div>Modes of Delivery</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Forms" class="menu-sub-child-link" href="/pages/static-pages/6952669b35ce18e1c05aa4e8" > <div>Forms</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Passport" class="menu-child-title"> <a title="Passport" href="#"> <div>Passport</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" Machine Readable Passport (MRP)" class="menu-sub-child-link" href="" > <div>Machine Readable Passport (MRP)</div> </a> <ul class="menu-sub-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-sub-child-list"> <a title=" Machine Readable Passport (MRP) - FAQ" class="menu-sub-sub-child-link" href="/pages/static-pages/695266a035ce18e1c05aa706" > <div>Machine Readable Passport (MRP) - FAQ</div> </a> </li> <li class="menu-sub-sub-child-list"> <a title=" New MRP" class="menu-sub-sub-child-link" href="/pages/static-pages/6952667235ce18e1c05a9283" > <div>New MRP</div> </a> </li> <li class="menu-sub-sub-child-list"> <a title=" Renewal of MRP" class="menu-sub-sub-child-link" href="/pages/static-pages/6952667335ce18e1c05a9346" > <div>Renewal of MRP</div> </a> </li> <li class="menu-sub-sub-child-list"> <a title=" New MRP against lost passport" class="menu-sub-sub-child-link" href="/pages/static-pages/6952668235ce18e1c05a9abf" > <div>New MRP against lost passport</div> </a> </li> </ul> </li> <li class="menu-sub-child-list"> <a title=" e-Passport" class="menu-sub-child-link" href="/pages/static-pages/6952669c35ce18e1c05aa569" > <div>e-Passport</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Bangladesh Visa" class="menu-child-title"> <a title="Bangladesh Visa" href="#"> <div>Bangladesh Visa</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" VISA - FAQ" class="menu-sub-child-link" href="/pages/static-pages/6952669535ce18e1c05aa2dc" > <div>VISA - FAQ</div> </a> </li> <li class="menu-sub-child-list"> <a title=" NVR - FAQ" class="menu-sub-child-link" href="/pages/static-pages/6952668035ce18e1c05a99b8" > <div>NVR - FAQ</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Apply" class="menu-sub-child-link" href="/pages/static-pages/6952668035ce18e1c05a9987" > <div>Apply</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Endorsement for No Visa Required (NVR)" class="menu-sub-child-link" href="/pages/static-pages/695266b535ce18e1c05aae57" > <div>Endorsement for No Visa Required (NVR)</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Visa on Arrival (VOA)" class="menu-sub-child-link" href="/pages/static-pages/6952667e35ce18e1c05a98a8" > <div>Visa on Arrival (VOA)</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Birth Registration" class="menu-child-title"> <a title="Birth Registration" href="#"> <div>Birth Registration</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" FAQ" class="menu-sub-child-link" href="/pages/static-pages/6952668d35ce18e1c05a9fa7" > <div>FAQ</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Apply" class="menu-sub-child-link" href="/pages/static-pages/6952668a35ce18e1c05a9e7b" > <div>Apply</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Other consular matters" class="menu-child-title"> <a title="Other consular matters" href="#"> <div>Other consular matters</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" Attestation, Driving Licence verification etc." class="menu-sub-child-link" href="/pages/static-pages/6952667335ce18e1c05a92ee" > <div>Attestation, Driving Licence verification etc.</div> </a> </li> <li class="menu-sub-child-list"> <a title=" FAQ" class="menu-sub-child-link" href="/pages/static-pages/6952669a35ce18e1c05aa4b7" > <div>FAQ</div> </a> </li> </ul> </div> </div> </li> <li class="megamenu-link menu-parent-list"> <a title=" Education &amp; Employment" href="" class="menu-parent-list-link"> Education &amp; Employment <icon class="menu-parent-list-link-icon ph ph-caret-double-down"></icon> </a> <div class="mega-menu-dropdown megaMenu"> <div class="menu-child-box "> <h6 title=" Education &amp; Employment" class="menu-child-title"> <a title="Education &amp; Employment" href="#"> <div>Education &amp; Employment</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" ফিজি সম্পর্কে অভিবাসী বাংলাদেশি কর্মীদের জন্য সাধারণ প্রশ্নোত্তর" class="menu-sub-child-link" href="/pages/static-pages/695266a535ce18e1c05aa8a9" > <div>ফিজি সম্পর্কে অভিবাসী বাংলাদেশি কর্মীদের জন্য সাধারণ প্রশ্নোত্তর</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Bangladesh Expatriate Awards" class="menu-sub-child-link" href="/pages/static-pages/6952669e35ce18e1c05aa628" > <div>Bangladesh Expatriate Awards</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Education and Migration" class="menu-child-title"> <a title="Education and Migration" href="#"> <div>Education and Migration</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" Education in Australia" class="menu-sub-child-link" href="/pages/static-pages/6952667e35ce18e1c05a98a7" > <div>Education in Australia</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Pathway to migration from education" class="menu-sub-child-link" href="/pages/static-pages/6952667f35ce18e1c05a990b" > <div>Pathway to migration from education</div> </a> </li> <li class="menu-sub-child-list"> <a title=" General Migration in Australia" class="menu-sub-child-link" href="/pages/static-pages/695266a535ce18e1c05aa8ef" > <div>General Migration in Australia</div> </a> </li> </ul> </div> <div class="menu-child-box "> <h6 title=" Manpower and Welfare" class="menu-child-title"> <a title="Manpower and Welfare" href="#"> <div>Manpower and Welfare</div> </a> </h6> <ul class="menu-sub-child-unordered-list" aria-labelledby="mega-menu-dropdown-button"> <li class="menu-sub-child-list"> <a title=" Manpower from Bangladesh" class="menu-sub-child-link" href="/pages/static-pages/6952667935ce18e1c05a9655" > <div>Manpower from Bangladesh</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Work Permit Verification" class="menu-sub-child-link" href="/pages/static-pages/6952668b35ce18e1c05a9ed5" > <div>Work Permit Verification</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Wage Earners Welfare Board Membership" class="menu-sub-child-link" href="/pages/static-pages/6952669f35ce18e1c05aa6b5" > <div>Wage Earners Welfare Board Membership</div> </a> </li> <li class="menu-sub-child-list"> <a title=" Dead Body Repatriation" class="menu-sub-child-link" href="/pages/static-pages/695266b435ce18e1c05aae33" > <div>Dead Body Repatriation</div> </a> </li> </ul> </div> </div> </li> <li class="megamenu-link menu-parent-list"> <a title=" Announcements" href="" class="menu-parent-list-link"> Announcements </a> </li> <li class="megamenu-link menu-parent-list"> <a title=" Contact us" href="/pages/static-pages/695266ad35ce18e1c05aaba4" class="menu-parent-list-link"> Contact us </a> </li> </ul> </section> </div> <div class="expand-btn next-btn" style="display: none"> <span title="Next"><i class="ph ph-arrow-fat-right"></i></span> </div> </section> 
+            </div>
+        </div>
+        <div data-widget_type="widget" data-widget_name="EmbassyBannerSliderImageWidget" class="widget embassy-banner-slider-image-widget"> <div class="widget banner-slider-image-widget"> <div class="home-carousel"> <a class="slider images" target="_blank"> <img class="slider-image" src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-central-mofa/2024/12/09fc0d8006f34741810847cca5097d98.jpg " alt="MoFA"> </a> <div class="slider-overlay widget-container-row"> <div class="slider-left container-col-4"> <a href="/"> <img class="office-logo" src="/site-assets/images/logo.png" alt="Office Logo"> </a> <div class="office-left-section"> <h1><a style="text-decoration: none" href="/" class="office-title"> High Commission for the People’s Republic of Bangladesh, Canberra </a></h1> <!--<p class="office-subtitle">Government of the People's Republic of Bangladesh</p>--> <p class="office-subtitle"></p> </div> </div> <!-- <div class="container-col-4">--> <!-- <p class="office-caption">--> <!-- </p>--> <!-- </div>--> <div class="slider-controls container-col-4"> <button class="nav-btn slider-previous"> <svg width="8" height="13" viewBox="0 0 8 13" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M6.70508 11.7868L1.79976 6.88151L6.70508 1.9762" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> </svg> </button> <button class="nav-btn slider-play"> <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg"> <path fill-rule="evenodd" clip-rule="evenodd" d="M10.6445 20.8813C13.2967 20.8813 15.8402 19.8278 17.7156 17.9524C19.591 16.0771 20.6445 13.5335 20.6445 10.8813C20.6445 8.22918 19.591 5.68564 17.7156 3.81028C15.8402 1.93492 13.2967 0.881348 10.6445 0.881348C7.99237 0.881348 5.44883 1.93492 3.57346 3.81028C1.6981 5.68564 0.644531 8.22918 0.644531 10.8813C0.644531 13.5335 1.6981 16.0771 3.57346 17.9524C5.44883 19.8278 7.99237 20.8813 10.6445 20.8813ZM10.0883 7.34135C9.90003 7.21575 9.68121 7.14361 9.45518 7.13263C9.22914 7.12165 9.00436 7.17224 8.80482 7.27901C8.60529 7.38577 8.43848 7.5447 8.32219 7.73884C8.2059 7.93298 8.1445 8.15504 8.14453 8.38135V13.3813C8.1445 13.6077 8.2059 13.8297 8.32219 14.0239C8.43848 14.218 8.60529 14.3769 8.80482 14.4837C9.00436 14.5905 9.22914 14.641 9.45518 14.6301C9.68121 14.6191 9.90003 14.5469 10.0883 14.4213L13.8383 11.9213C14.0095 11.8072 14.1498 11.6525 14.2469 11.4711C14.344 11.2897 14.3948 11.0871 14.3948 10.8813C14.3948 10.6756 14.344 10.473 14.2469 10.2916C14.1498 10.1102 14.0095 9.9555 13.8383 9.84135L10.0883 7.34135Z" fill="currentColor" /> </svg> </button> <button class="nav-btn slider-next"> <svg width="8" height="13" viewBox="0 0 8 13" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M1.58447 11.7868L6.48979 6.88151L1.58447 1.9762" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /> </svg> </button> </div> </div> </div> </div> </div>
+        
+    </div></div>
+  <div class="wrapper">
+    <div class="body"><div data-section_type="body" class="droppable">
+        <div class="container-row">
+            <div class="container-col container-col-12" data-widget_type="layout">
+                 <div data-widget_type="widget" data-widget_name="MofaAmbassadorWidget" class="widget-mofa-ambassador-widget"> <div class="mofa-ambassador-container"> <!-- Left Side: Profile Card --> <div class="mofa-ambassador-profile-card"> <!-- Green Quotation Badge --> <div class="mofa-ambassador-badge"> <img src="/site-assets/images/quote.svg" alt="quote" /> </div> <!-- Image Wrapper --> <div class="mofa-ambassador-image-wrapper"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/2af8ee5b61a64836b597084975660339.jpg" alt="H.E. F. M. Borhan Uddin" class="mofa-ambassador-image" /> <!-- Overlay Info --> <div class="mofa-ambassador-overlay-info"> <div class="overlay-content"> <div class="title-wrapper"> <div class="mofa-ambassador-title">The High Commissioner</div> </div> <div class="name-wrapper"> <a href="/pages/static-pages/6952668635ce18e1c05a9cc5" style="text-decoration: none; color: inherit;"> <div class="mofa-ambassador-name">H.E. F. M. Borhan Uddin</div> </a> </div> </div> </div> </div> </div> <!-- Right Side: Content Card --> <!-- todo: has css issue have to fix --> <div class="mofa-ambassador-content-card"> <div style="padding:40px 40px 0px 40px"> <div class="mofa-ambassador-text-content"> <div class="mofa-ambassador-message-text"> </div> <div class="mofa-ambassador-btn-wrapper"> <button class="mofa-ambassador-read-more" style="display: none"> ... See More </button> <button class="mofa-ambassador-read-less" style="display: none"> See Less </button> </div> </div> </div> <div style="padding: 0px 40px 40px"> <div class="mofa-ambassador-signature-block"> <div class="signature-greeting-wrapper"> <div class="mofa-ambassador-signature-greeting"> With warm regards, </div> </div> <div class="signature-name-wrapper"> <!--<div class="mofa-ambassador-signature-name">The High Commissioner of Bangladesh</div>--> <div class="mofa-ambassador-signature-name">The High Commissioner</div> </div> </div> </div> </div> </div> </div> 
+            </div>
+        </div>
+        <div class="container-row">
+            <div class="container-col container-col-12" data-widget_type="layout">
+                 <section data-widget_type="widget" data-widget_name="MofaDynamicServiceBoxWidget" class="widget mofa-dynamic-service-box-widget"> <div class="mofa-header-container"> <div class="mofa-header-title-container"> <div class="mofa-header-title">Explore Our Services</div> <div class="mofa-header-subtitle">Official embassy services designed to serve the public efficiently</div> </div> <div class="mofa-dynamic-service-box-container"> <div class="mofa-dynamic-service-box-card"> <div class="mofa-card-content"> <div class="mofa-card-header"> <div class="mofa-card-icon-container"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/137bcc6f26dc43e090d132f8b0692a0e.png" alt="Announcements" /> </div> <div class="mofa-card-title">Announcements</div> </div> <div class="mofa-card-list"> <a href="/pages/files/circular-l483so-6b1f6bf2684a5b166fcd18f6" class="mofa-card-list-item" title="Circular"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Circular</div> </a> <a href="/pages/files/আন্তর্জাতিক-অভিবাসী-দিবস-ও-জাতীয়-প্রবাসী-দিবস-উদযাপন-9bhwef-6b18ae2088dac9ad30fb928c" class="mofa-card-list-item" title="আন্তর্জাতিক অভিবাসী দিবস ও জাতীয় প্রবাসী দিবস উদযাপন"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">আন্তর্জাতিক অভিবাসী দিবস ও জাতীয় প্রবাসী দিবস উদযাপন</div> </a> <a href="/pages/files/নৌপরিবহন-মন্ত্রণালয়-কর্তৃক-প্রকাশিত-আন্তর্জাতিক-দরপত্র-প্রচার-qoqjzm-6afe2fb48fe07d539bf482bb" class="mofa-card-list-item" title="নৌপরিবহন মন্ত্রণালয় কর্তৃক প্রকাশিত আন্তর্জাতিক দরপত্র প্রচার"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">নৌপরিবহন মন্ত্রণালয় কর্তৃক প্রকাশিত আন্তর্জাতিক দরপত্র প্রচার</div> </a> <a href="/pages/files/national-revolution-and-solidarity-day-2026-0xlyck-6aea6705d7c2cddbef247535" class="mofa-card-list-item" title="National Revolution and Solidarity Day 2026"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">National Revolution and Solidarity Day 2026</div> </a> </div> <a href="/pages/service-box-items?filters=%7B%22service_box_category%22%3A%2269526637a31054345f10207c%22%7D" class="mofa-card-learn-more"> <div class="mofa-card-learn-more-text">Learn More →</div> </a> </div> </div> <div class="mofa-dynamic-service-box-card"> <div class="mofa-card-content"> <div class="mofa-card-header"> <div class="mofa-card-icon-container"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/2c2b6a8cd3db40a0a53584be07787ff9.png" alt="Press releases" /> </div> <div class="mofa-card-title">Press releases</div> </div> <div class="mofa-card-list"> <a href="/pages/files/honble-prime-ministers-message-on-human-rights-day-riyp45-6b1f65e9e4dbc25b457d7688" class="mofa-card-list-item" title="Hon&#39;ble Prime Minister&#39;s Message on Human Rights Day"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Hon&#39;ble Prime Minister&#39;s Message on Human Rights Day</div> </a> <a href="/pages/files/notice-for-expatriate-bangladeshis-and-foreign-nationals-residing-in-new-zealand-samoa-tonga-and-tuvalu-fojenk-6b12376248165b9764d153f0" class="mofa-card-list-item" title="Notice for expatriate Bangladeshis and foreign nationals residing in New Zealand, Samoa, Tonga and Tuvalu"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Notice for expatriate Bangladeshis and foreign nationals residing in New Zealand, Samoa, Tonga and Tuvalu</div> </a> <a href="/pages/files/সতর্কীকরণ-বিজ্ঞপ্তি-lphjgh-6affc4e6eaa39c8ddfdd32a1" class="mofa-card-list-item" title="সতর্কীকরণ বিজ্ঞপ্তি"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">সতর্কীকরণ বিজ্ঞপ্তি</div> </a> </div> <a href="/pages/service-box-items?filters=%7B%22service_box_category%22%3A%226952663ca31054345f1028fe%22%7D" class="mofa-card-learn-more"> <div class="mofa-card-learn-more-text">Learn More →</div> </a> </div> </div> <div class="mofa-dynamic-service-box-card"> <div class="mofa-card-content"> <div class="mofa-card-header"> <div class="mofa-card-icon-container"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/ccfb6c425b314de49c779ab8dcfc979f.png" alt="Consular camp" /> </div> <div class="mofa-card-title">Consular camp</div> </div> <div class="mofa-card-list"> <a href="/pages/files/schedule-of-consular-camp-in-perth-on-30-october-to-01-november-2026-ueupqa-6abc7b8805656bf13706100b" class="mofa-card-list-item" title="Schedule of Consular Camp in Perth on 30 October to 01 November 2026"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Schedule of Consular Camp in Perth on 30 October to 01 November 2026</div> </a> <a href="/pages/files/schedule-of-consular-camp-in-melbourne-on19-21-september-2026-vp2it5-6a7e7cfe703a9fcbdda65c9b" class="mofa-card-list-item" title="Schedule of Consular Camp in Melbourne on19-21 September 2026"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Schedule of Consular Camp in Melbourne on19-21 September 2026</div> </a> <a href="/pages/files/schedule-of-consular-camp-in-christchurch-new-zealand-on-04-05-september-2026-0gmk21-6a7545a3f78d9dd91102d9b9" class="mofa-card-list-item" title="Schedule of Consular Camp in Christchurch, New Zealand on 04-05 September 2026"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Schedule of Consular Camp in Christchurch, New Zealand on 04-05 September 2026</div> </a> <a href="/pages/files/revised-schedule-of-consular-camp-in-darwin-2026-1vrysc-6a71596bdd7060ff092b4171" class="mofa-card-list-item" title="Revised schedule of Consular Camp in Darwin 2026"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Revised schedule of Consular Camp in Darwin 2026</div> </a> </div> <a href="/pages/service-box-items?filters=%7B%22service_box_category%22%3A%2269526639a31054345f1023cc%22%7D" class="mofa-card-learn-more"> <div class="mofa-card-learn-more-text">Learn More →</div> </a> </div> </div> <div class="mofa-dynamic-service-box-card"> <div class="mofa-card-content"> <div class="mofa-card-header"> <div class="mofa-card-icon-container"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/18f64d069e0d4c339da27b5d1d673db1.png" alt="Special Supplements" /> </div> <div class="mofa-card-title">Special Supplements</div> </div> <div class="mofa-card-list"> <a href="/pages/files/শহীদ-বুদ্ধিজীবি-দিবস-উপলক্ষে-মাননীয়-প্রধানমন্ত্রীর-বাণী-vv2r7n-6b1f671ae4dbc25b457d783c" class="mofa-card-list-item" title="শহীদ বুদ্ধিজীবি দিবস উপলক্ষে মাননীয় প্রধানমন্ত্রীর বাণী"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">শহীদ বুদ্ধিজীবি দিবস উপলক্ষে মাননীয় প্রধানমন্ত্রীর বাণী</div> </a> <a href="/pages/files/honble-prime-ministers-message-on-the-occasion-of-the-international-day-of-solidarity-with-palestinian-people-llvk31-6b0ced8596fdaee72fab95c5" class="mofa-card-list-item" title="Hon&#39;ble Prime Minister&#39;s message on the occasion of the International Day of Solidarity with Palestinian People"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Hon&#39;ble Prime Minister&#39;s message on the occasion of the International Day of Solidarity with Palestinian People</div> </a> <a href="/pages/files/message-from-the-honourable-prime-minister-on-the-occasion-of-independence-and-national-day-8f8va6-69c377f68a7a37bfd7f5c48b" class="mofa-card-list-item" title="Message from the Honourable Prime Minister on the occasion of &#39;Independence and National Day&#39;"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Message from the Honourable Prime Minister on the occasion of &#39;Independence and National Day&#39;</div> </a> <a href="/pages/files/message-from-the-honourable-president-on-the-occasion-of-independence-and-national-day-p01664-69c3772d27680be947565b10" class="mofa-card-list-item" title="Message from the Honourable President on the occasion of &#39;Independence and National Day&#39;"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Message from the Honourable President on the occasion of &#39;Independence and National Day&#39;</div> </a> </div> <a href="/pages/service-box-items?filters=%7B%22service_box_category%22%3A%2269526638a31054345f10220b%22%7D" class="mofa-card-learn-more"> <div class="mofa-card-learn-more-text">Learn More →</div> </a> </div> </div> <div class="mofa-dynamic-service-box-card"> <div class="mofa-card-content"> <div class="mofa-card-header"> <div class="mofa-card-icon-container"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/4f552c56d34048e185838d9f7787984f.png" alt="List of holidays" /> </div> <div class="mofa-card-title">List of holidays</div> </div> <div class="mofa-card-list"> <a href="/pages/files/holiday-notice-1fgaac-6b1f6b0fde32d1e6ffdbb697" class="mofa-card-list-item" title="Holiday Notice"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Holiday Notice</div> </a> <a href="/pages/files/holiday-on-the-occasion-of-sharadiya-durga-puja-2026-ykpif2-6ad01d173c97e6c4ab65023b" class="mofa-card-list-item" title="Holiday on the occasion of Sharadiya Durga Puja 2026"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Holiday on the occasion of Sharadiya Durga Puja 2026</div> </a> <a href="/pages/files/holiday-notice-holy-janmashtami-ntso41-6a976cd7c640346be3b05022" class="mofa-card-list-item" title="Holiday Notice: Holy Janmashtami"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Holiday Notice: Holy Janmashtami</div> </a> <a href="/pages/files/holiday-notice-july-mass-uprising-day-0glcls-6a700532555ee404c497609d" class="mofa-card-list-item" title="Holiday Notice: July Mass Uprising Day"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Holiday Notice: July Mass Uprising Day</div> </a> </div> <a href="/pages/service-box-items?filters=%7B%22service_box_category%22%3A%226952663da31054345f102aa1%22%7D" class="mofa-card-learn-more"> <div class="mofa-card-learn-more-text">Learn More →</div> </a> </div> </div> <div class="mofa-dynamic-service-box-card"> <div class="mofa-card-content"> <div class="mofa-card-header"> <div class="mofa-card-icon-container"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/333ebb7c33db4c658327b04fe294b436.png" alt="Important Links" /> </div> <div class="mofa-card-title">Important Links</div> </div> <div class="mofa-card-list"> <a href="https://pmo.gov.bd/" class="mofa-card-list-item" title="Prime Minister’s Office"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Prime Minister’s Office</div> </a> <a href="https://apps.apple.com/ae/app/shubheccha/id6752567907" class="mofa-card-list-item" title="NRB connect app"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">NRB connect app</div> </a> <a href="http://www.bangladesh.gov.bd/" class="mofa-card-list-item" title="National Web Portal"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">National Web Portal</div> </a> </div> <a href="/pages/service-box-items?filters=%7B%22service_box_category%22%3A%226952663ba31054345f1028c1%22%7D" class="mofa-card-learn-more"> <div class="mofa-card-learn-more-text">Learn More →</div> </a> </div> </div> <div class="mofa-dynamic-service-box-card"> <div class="mofa-card-content"> <div class="mofa-card-header"> <div class="mofa-card-icon-container"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/e7161abfda7b467da83c06fc54e9c26e.png" alt="Video Gallery" /> </div> <div class="mofa-card-title">Video Gallery</div> </div> <div class="mofa-card-list"> <a href="/pages/video-galleries/the-honorable-state-minister-for-foreign-affairs-shares-valuable-insight-on-the-key-forces-shaping-bangladeshs-trajectory-today-5run2g-69f05d9c36ce3217c797b491" class="mofa-card-list-item" title="The Honorable State Minister for Foreign Affairs shares valuable insight on the key forces shaping Bangladesh’s trajectory today"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">The Honorable State Minister for Foreign Affairs shares valuable insight on the key forces shaping Bangladesh’s trajectory today</div> </a> <a href="/pages/video-galleries/6952663ac4774958d7b6d910" class="mofa-card-list-item" title="Video Message of Honourable Chief Election Commissioner on the upcoming 13th National Parliamentary Election"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">Video Message of Honourable Chief Election Commissioner on the upcoming 13th National Parliamentary Election</div> </a> <a href="/pages/video-galleries/6952663ac4774958d7b6d8d0" class="mofa-card-list-item" title="গণলুটতন্ত্রী-আওয়ামী-সরকার"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">গণলুটতন্ত্রী-আওয়ামী-সরকার</div> </a> <a href="/pages/video-galleries/69526636c4774958d7b6d5df" class="mofa-card-list-item" title="সাদা জুব্বা : লাল রক্ত"> <div class="mofa-card-bullet"></div> <div class="mofa-card-list-text">সাদা জুব্বা : লাল রক্ত</div> </a> </div> <a href="/pages/service-box-items?filters=%7B%22service_box_category%22%3A%2269526638a31054345f1022b2%22%7D" class="mofa-card-learn-more"> <div class="mofa-card-learn-more-text">Learn More →</div> </a> </div> </div> <div class="mofa-dynamic-service-box-card"> <div class="mofa-card-content"> <div class="mofa-card-header"> <div class="mofa-card-icon-container"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/bad98689763e4fa398b9f4ccfb464883.png" alt="Photo Gallery" /> </div> <div class="mofa-card-title">Photo Gallery</div> </div> <div class="mofa-card-list"> </div> <a href="/pages/service-box-items?filters=%7B%22service_box_category%22%3A%226952663ba31054345f10284d%22%7D" class="mofa-card-learn-more"> <div class="mofa-card-learn-more-text">Learn More →</div> </a> </div> </div> <div class="mofa-dynamic-service-box-card"> <div class="mofa-card-content"> <div class="mofa-card-header"> <div class="mofa-card-icon-container"> <img src="https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-canberra-mofa/2024/12/19868e14a83545e99639f2b85412fc45.png" alt="Bangladeshi Newspapers" /> </div> <div class="mofa-card-title">Bangladeshi Newspapers</div> </div> <div class="mofa-card-list"> </div> <a href="/pages/service-box-items?filters=%7B%22service_box_category%22%3A%226952663ca31054345f102951%22%7D" class="mofa-card-learn-more"> <div class="mofa-card-learn-more-text">Learn More →</div> </a> </div> </div> </div> </div> </section> 
+            </div>
+        </div>
+        <div class="container-row">
+            <div class="container-col container-col-12" data-widget_type="layout">
+                
+            </div>
+        </div>
+        <div class="container-row">
+            <div class="container-col container-col-12" data-widget_type="layout">
+                 <div data-widget_type="widget" data-widget_name="MofaLatestNewsWidget" class="container-fluid mofa-latest-news-widget" style="--widget-theme-color: #098a5b; --widget-bg-color: #f6fdf6; --widget-title-color: #202b5d; --widget-subtitle-color: #62718d; --widget-button-bg: #098a5b; --widget-check-color: #098a5b; --widget-arrow-color: #283a8a; --widget-date-color: #919191;"> <div class="mofa-news-header"> <div class="mofa-news-title-section"> <h2 class="mofa-news-title">Latest News</h2> </div> <a href="pages/news" class="mofa-all-news-btn"> All News </a> </div> <div class="mofa-news-separator"></div> <ul class="mofa-news-list"> </ul> </div> 
+            </div>
+        </div>
+        <div class="container-row">
+            <div class="container-col container-col-12" data-widget_type="layout">
+                
+            </div>
+        </div>
+        <div data-widget_type="widget" data-widget_name="FooterBlockWidget" class="widget footer-block-widget"> <div class="footer-block-widget-content"> <rt-renderer><div class="jumbotron bg-dark text-white"> <p><strong>© Bangladesh High Commission, Canberra<br> All rights reserved</strong></p> <p>57, Culgoa Circuit, O'Malley, ACT 2606 <br>Canberra, Australia</p> <p><strong>Contact numbers:</strong> <br>Telephone: <a class="text-white" href="tel:+61262900511">+61 2 6290 0511</a> <br>Fax: +61 2 6290 0544</p> </div></rt-renderer> </div> </div>
+    <div data-widget_type="widget" data-widget_name="AccessibilityWidget" class="widget accessibility-widget"> <div class="accessibility-float fab-icon" id="accessibility-btn" title="Accessibility"> <i class="ph ph-wheelchair-motion"></i> </div> <div class="accessibility-card" id="accessibility-card"> <h3 id="accessibility-card-title" tabindex="0">Accessibility</h3> <div id="accessibility-close" tabindex="0" title="Close"> <icon class="ph ph-x-circle"></icon> </div> <div class="item"> <button id="font-increase">Font Increase</button> <button id="font-decrease">Font Decrease</button> </div> <div class="item"> <input type="checkbox" id="monochrome" title="Monochrome" /> <label for="monochrome">Monochrome</label> </div> <div class="item"> <input type="checkbox" id="inverted" title="Invert" /> <label for="inverted">Invert</label> </div> <div class="item"> <input type="checkbox" id="bigCursor" title="Big Cursor" /> <label for="bigCursor">Big Cursor</label> </div> <div class="item"> <input type="checkbox" id="highlightLinks" title="Highlight Links" /> <label for="highlightLinks">Highlight Links</label> </div> <div class="item"> <input type="checkbox" id="highlightHeadings" title="Highlight Headings" /> <label for="highlightHeadings">Highlight Headings</label> </div> <div class="item"> <input type="checkbox" id="readingGuideCheckbox" title="Reading Guide" /> <label for="readingGuideCheckbox">Reading Guide</label> </div> <div class="item"> <button class="accessibility-reset">Reset</button> </div> <a class='screen-reader' target="_blank" rel="noreferrer" href="https://www.nvaccess.org/files/nvda/releases/2020.4/nvda_2020.4.exe">Download Screen Reader</a> </div> <!-- TODO: [naeemur] add some more tab navigate options --> <div class="tab-menu"> <a href="#main-content" class="skip-link">Skip to content</a> <a href="#accessibility-card-title" class="skip-link menu-href">Go to accessibility menu</a> </div> </div> 
+<div data-widget_type="widget" data-widget_name="GoToTopWidget" class="widget go-to-top-widget"> <div class="go-to-top-float x-fab-icon" id="go-to-top-btn" title="Go to top"> <i class="ph ph-caret-up"></i> </div> </div> 
+</div></div>
+  </div>
+  <div class="footer"><div data-section_type="footer" class="droppable">
+         <footer data-widget_type="widget" data-widget_name="NewLandingFooterWidget" class="widget new-landing-footer-widget"> <div class="footer-decoration"> <div class="decorative-left"> <img src="/site-assets/images/left-footer.png" alt="Decorative Left"> </div> <div class="decorative-right"> <img src="/site-assets/images/right-footer.png" alt="Decorative Right"> </div> </div> <div class="footer-disclaimer"> All information published on this website is regularly updated by the respective government office. The office makes every effort to ensure that the information is accurate, correct, and reliable. </div> <div class="footer-content container"> <div class="footer-left"> <ul class="footer-links"> </ul> <div class="copyright"> <p> &copy; 2026 All Rights Reserved to bangladesh.gov.bd(National Portal) </p> <p class="last-updated"> Site last updated: Monday, December 14, 2026 at 12:57:03 </p> </div> </div> <div class="footer-right"> <div class="planning-section"> <p class="planning-title">Planning and implementation</p> <div class="planning-logos"> <img src="/site-assets/images/a2iset.png" alt="a2i"> </div> </div> </div> </div> </footer> 
+        
+    </div></div>
+</div>
+<script>const _window=window; const _document=document;</script>
+<script src="/site-assets/js/index.js"></script>
+<script src="/widget-assets/js/SimpleHeaderWidget"></script>
+<script src="/widget-assets/js/LanguageSwitcherWidget"></script>
+<script src="/widget-assets/js/MenusSliderWidget"></script>
+<script src="/widget-assets/js/MenusWidget"></script>
+<script src="/widget-assets/js/EmbassyBannerSliderImageWidget"></script>
+<script src="/widget-assets/js/BannerSliderImageWidget"></script>
+<script src="/widget-assets/js/MofaAmbassadorWidget"></script>
+<script src="/widget-assets/js/MofaDynamicServiceBoxWidget"></script>
+<script src="/widget-assets/js/MofaLatestNewsWidget"></script>
+<script src="/widget-assets/js/FooterBlockWidget"></script>
+<script src="/widget-assets/js/AccessibilityWidget"></script>
+<script src="/widget-assets/js/GoToTopWidget"></script>
+<script src="/widget-assets/js/NewLandingFooterWidget"></script>
+
+<script src="/assets/js/index.js"></script>
+</body>
+</html>

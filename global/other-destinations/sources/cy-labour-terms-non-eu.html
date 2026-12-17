@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>DEPARTMENT OF LABOUR - Terms and Conditions of Employment</title><meta http-equiv="content-type" content="text/html;charset=UTF-8"><meta name="language" content="en"><meta name="keywords" content=""><meta name="description" content="">
+<link rel="stylesheet" href="../aristodemos.css" type="text/css">
+<link rel="stylesheet" href="../stylesheet.css" type="text/css">
+<link rel="stylesheet" href="../screen.css" type="text/css">
+<link rel="stylesheet" href="../footer.css" type="text/css">
+<link rel="shortcut icon" href="../favicon.ico">
+<script language="JavaScript" type="text/javascript">
+<!-- 
+document._domino_target = "_self";
+function _doClick(v, o, t) {
+  var returnValue = false;
+  var url="/mlsi/dl/dl.nsf/page5d_en/page5d_en?OpenDocument&Click=" + v;
+  if (o.href != null) {
+    o.href = url;
+    returnValue = true;
+  } else {
+    if (t == null)
+      t = document._domino_target;
+    window.open(url, t);
+  }
+  return returnValue;
+}
+// -->
+</script>
+
+<script language="JavaScript" type="text/javascript">
+<!-- 
+function search(){var pathname = (window.location.pathname);var ft = document.forms[0].FTSearch.valuevar b = "&p=1" + "&w=&t=&s=" + ft + "&L=E&e=&i=1"var c = pathname.substring(0,(pathname.lastIndexOf('.nsf')+5)) + 'AdvancedSearch_en/AdvancedSearch_en?OpenForm&q=' + bwindow.location.href = c}
+
+// -->
+</script>
+
+<script language="JavaScript" type="text/javascript">
+<!-- 
+// SpryAccordion.js - version 0.15 - Spry Pre-Release 1.6.1//// Copyright (c) 2006. Adobe Systems Incorporated.// All rights reserved.//// Redistribution and use in source and binary forms, with or without// modification, are permitted provided that the following conditions are met:////   * Redistributions of source code must retain the above copyright notice,//     this list of conditions and the following disclaimer.//   * Redistributions in binary form must reproduce the above copyright notice,//     this list of conditions and the following disclaimer in the documentation//     and/or other materials provided with the distribution.//   * Neither the name of Adobe Systems Incorporated nor the names of its//     contributors may be used to endorse or promote products derived from this//     software without specific prior written permission.//// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"// AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE// IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE// ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE// LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR// CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF// SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS// INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN// CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)// ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE// POSSIBILITY OF SUCH DAMAGE.var Spry;if (!Spry) Spry = {};if (!Spry.Widget) Spry.Widget = {};Spry.Widget.Accordion = function(element, opts){	this.element = this.getElement(element);	this.defaultPanel = 0;	this.hoverClass = "AccordionPanelTabHover";	this.openClass = "AccordionPanelOpen";	this.closedClass = "AccordionPanelClosed";	this.focusedClass = "AccordionFocused";	this.enableAnimation = false;	this.enableKeyboardNavigation = true;	this.currentPanel = null;	this.animator = null;	this.hasFocus = null;	this.previousPanelKeyCode = Spry.Widget.Accordion.KEY_UP;	this.nextPanelKeyCode = Spry.Widget.Accordion.KEY_DOWN;	this.useFixedPanelHeights = true;	this.fixedPanelHeight = 0;	Spry.Widget.Accordion.setOptions(this, opts, true);	this.attachBehaviors();};Spry.Widget.Accordion.prototype.getElement = function(ele){	if (ele && typeof ele == "string")		return document.getElementById(ele);	return ele;};Spry.Widget.Accordion.prototype.addClassName = function(ele, className){	if (!ele || !className || (ele.className && ele.className.search(new RegExp("\\b" + className + "\\b")) != -1))		return;	ele.className += (ele.className ? " " : "") + className;};Spry.Widget.Accordion.prototype.removeClassName = function(ele, className){	if (!ele || !className || (ele.className && ele.className.search(new RegExp("\\b" + className + "\\b")) == -1))		return;	ele.className = ele.className.replace(new RegExp("\\s*\\b" + className + "\\b", "g"), "");};Spry.Widget.Accordion.setOptions = function(obj, optionsObj, ignoreUndefinedProps){	if (!optionsObj)		return;	for (var optionName in optionsObj)	{		if (ignoreUndefinedProps && optionsObj[optionName] == undefined)			continue;		obj[optionName] = optionsObj[optionName];	}};Spry.Widget.Accordion.prototype.onPanelTabMouseOver = function(e, panel){	if (panel)		this.addClassName(this.getPanelTab(panel), this.hoverClass);	return false;};Spry.Widget.Accordion.prototype.onPanelTabMouseOut = function(e, panel){	if (panel)		this.removeClassName(this.getPanelTab(panel), this.hoverClass);	return false;};Spry.Widget.Accordion.prototype.openPanel = function(elementOrIndex){	var panelA = this.currentPanel;	var panelB;	if (typeof elementOrIndex == "number")		panelB = this.getPanels()[elementOrIndex];	else		panelB = this.getElement(elementOrIndex);		if (!panelB || panelA == panelB)			return null;	var contentA = panelA ? this.getPanelContent(panelA) : null;	var contentB = this.getPanelContent(panelB);	if (!contentB)		return null;	if (this.useFixedPanelHeights && !this.fixedPanelHeight)		this.fixedPanelHeight = (contentA.offsetHeight) ? contentA.offsetHeight : contentA.scrollHeight;	if (this.enableAnimation)	{		if (this.animator)			this.animator.stop();		this.animator = new Spry.Widget.Accordion.PanelAnimator(this, panelB, { duration: this.duration, fps: this.fps, transition: this.transition });		this.animator.start();	}	else	{		if(contentA)		{			contentA.style.display = "none";			contentA.style.height = "0px";		}		contentB.style.display = "block";		contentB.style.height = this.useFixedPanelHeights ? this.fixedPanelHeight + "px" : "auto";	}	if(panelA)	{		this.removeClassName(panelA, this.openClass);		this.addClassName(panelA, this.closedClass);	}	this.removeClassName(panelB, this.closedClass);	this.addClassName(panelB, this.openClass);	this.currentPanel = panelB;	return panelB;};Spry.Widget.Accordion.prototype.closePanel = function(){	// The accordion can only ever have one panel open at any	// give time, so this method only closes the current panel.	// If the accordion is in fixed panel heights mode, this	// method does nothing.	if (!this.useFixedPanelHeights && this.currentPanel)	{		var panel = this.currentPanel;		var content = this.getPanelContent(panel);		if (content)		{			if (this.enableAnimation)			{				if (this.animator)					this.animator.stop();				this.animator = new Spry.Widget.Accordion.PanelAnimator(this, null, { duration: this.duration, fps: this.fps, transition: this.transition });				this.animator.start();			}			else			{				content.style.display = "none";				content.style.height = "0px";			}		}				this.removeClassName(panel, this.openClass);		this.addClassName(panel, this.closedClass);		this.currentPanel = null;	}};Spry.Widget.Accordion.prototype.openNextPanel = function(){	return this.openPanel(this.getCurrentPanelIndex() + 1);};Spry.Widget.Accordion.prototype.openPreviousPanel = function(){	return this.openPanel(this.getCurrentPanelIndex() - 1);};Spry.Widget.Accordion.prototype.openFirstPanel = function(){	return this.openPanel(0);};Spry.Widget.Accordion.prototype.openLastPanel = function(){	var panels = this.getPanels();	return this.openPanel(panels[panels.length - 1]);};Spry.Widget.Accordion.prototype.onPanelTabClick = function(e, panel){	if (panel != this.currentPanel)		this.openPanel(panel);	else		this.closePanel();	if (this.enableKeyboardNavigation)		this.focus();	if (e.preventDefault) e.preventDefault();	else e.returnValue = false;	if (e.stopPropagation) e.stopPropagation();	else e.cancelBubble = true;	return false;};Spry.Widget.Accordion.prototype.onFocus = function(e){	this.hasFocus = true;	this.addClassName(this.element, this.focusedClass);	return false;};Spry.Widget.Accordion.prototype.onBlur = function(e){	this.hasFocus = false;	this.removeClassName(this.element, this.focusedClass);	return false;};Spry.Widget.Accordion.KEY_UP = 38;Spry.Widget.Accordion.KEY_DOWN = 40;Spry.Widget.Accordion.prototype.onKeyDown = function(e){	var key = e.keyCode;	if (!this.hasFocus || (key != this.previousPanelKeyCode && key != this.nextPanelKeyCode))		return true;		var panels = this.getPanels();	if (!panels || panels.length < 1)		return false;	var currentPanel = this.currentPanel ? this.currentPanel : panels[0];	var nextPanel = (key == this.nextPanelKeyCode) ? currentPanel.nextSibling : currentPanel.previousSibling;	while (nextPanel)	{		if (nextPanel.nodeType == 1 /* Node.ELEMENT_NODE */)			break;		nextPanel = (key == this.nextPanelKeyCode) ? nextPanel.nextSibling : nextPanel.previousSibling;	}	if (nextPanel && currentPanel != nextPanel)		this.openPanel(nextPanel);	if (e.preventDefault) e.preventDefault();	else e.returnValue = false;	if (e.stopPropagation) e.stopPropagation();	else e.cancelBubble = true;	return false;};Spry.Widget.Accordion.prototype.attachPanelHandlers = function(panel){	if (!panel)		return;	var tab = this.getPanelTab(panel);	if (tab)	{		var self = this;		Spry.Widget.Accordion.addEventListener(tab, "click", function(e) { return self.onPanelTabClick(e, panel); }, false);		Spry.Widget.Accordion.addEventListener(tab, "mouseover", function(e) { return self.onPanelTabMouseOver(e, panel); }, false);		Spry.Widget.Accordion.addEventListener(tab, "mouseout", function(e) { return self.onPanelTabMouseOut(e, panel); }, false);	}};Spry.Widget.Accordion.addEventListener = function(element, eventType, handler, capture){	try	{		if (element.addEventListener)			element.addEventListener(eventType, handler, capture);		else if (element.attachEvent)			element.attachEvent("on" + eventType, handler);	}	catch (e) {}};Spry.Widget.Accordion.prototype.initPanel = function(panel, isDefault){	var content = this.getPanelContent(panel);	if (isDefault)	{		this.currentPanel = panel;		this.removeClassName(panel, this.closedClass);		this.addClassName(panel, this.openClass);		// Attempt to set up the height of the default panel. We don't want to		// do any dynamic panel height calculations here because our accordion		// or one of its parent containers may be display:none.		if (content)		{			if (this.useFixedPanelHeights)			{				// We are in fixed panel height mode and the user passed in				// a panel height for us to use.					if (this.fixedPanelHeight)					content.style.height = this.fixedPanelHeight + "px";			}			else			{				// We are in variable panel height mode, but since we can't				// calculate the panel height here, we just set the height to				// auto so that it expands to show all of its content.					content.style.height = "auto";			}		}	}	else	{		this.removeClassName(panel, this.openClass);		this.addClassName(panel, this.closedClass);		if (content)		{			content.style.height = "0px";			content.style.display = "none";		}	}		this.attachPanelHandlers(panel);};Spry.Widget.Accordion.prototype.attachBehaviors = function(){	var panels = this.getPanels();	for (var i = 0; i < panels.length; i++)		this.initPanel(panels[i], i == this.defaultPanel);	// Advanced keyboard navigation requires the tabindex attribute	// on the top-level element.	this.enableKeyboardNavigation = (this.enableKeyboardNavigation && this.element.attributes.getNamedItem("tabindex"));	if (this.enableKeyboardNavigation)	{		var self = this;		Spry.Widget.Accordion.addEventListener(this.element, "focus", function(e) { return self.onFocus(e); }, false);		Spry.Widget.Accordion.addEventListener(this.element, "blur", function(e) { return self.onBlur(e); }, false);		Spry.Widget.Accordion.addEventListener(this.element, "keydown", function(e) { return self.onKeyDown(e); }, false);	}};Spry.Widget.Accordion.prototype.getPanels = function(){	return this.getElementChildren(this.element);};Spry.Widget.Accordion.prototype.getCurrentPanel = function(){	return this.currentPanel;};Spry.Widget.Accordion.prototype.getPanelIndex = function(panel){	var panels = this.getPanels();	for( var i = 0 ; i < panels.length; i++ )	{		if( panel == panels[i] )			return i;	}	return -1;};Spry.Widget.Accordion.prototype.getCurrentPanelIndex = function(){	return this.getPanelIndex(this.currentPanel);};Spry.Widget.Accordion.prototype.getPanelTab = function(panel){	if (!panel)		return null;	return this.getElementChildren(panel)[0];};Spry.Widget.Accordion.prototype.getPanelContent = function(panel){	if (!panel)		return null;	return this.getElementChildren(panel)[1];};Spry.Widget.Accordion.prototype.getElementChildren = function(element){	var children = [];	var child = element.firstChild;	while (child)	{		if (child.nodeType == 1 /* Node.ELEMENT_NODE */)			children.push(child);		child = child.nextSibling;	}	return children;};Spry.Widget.Accordion.prototype.focus = function(){	if (this.element && this.element.focus)		this.element.focus();};Spry.Widget.Accordion.prototype.blur = function(){	if (this.element && this.element.blur)		this.element.blur();};/////////////////////////////////////////////////////Spry.Widget.Accordion.PanelAnimator = function(accordion, panel, opts){	this.timer = null;	this.interval = 0;	this.fps = 60;	this.duration = 500;	this.startTime = 0;	this.transition = Spry.Widget.Accordion.PanelAnimator.defaultTransition;	this.onComplete = null;	this.panel = panel;	this.panelToOpen = accordion.getElement(panel);	this.panelData = [];	this.useFixedPanelHeights = accordion.useFixedPanelHeights;	Spry.Widget.Accordion.setOptions(this, opts, true);	this.interval = Math.floor(1000 / this.fps);	// Set up the array of panels we want to animate.	var panels = accordion.getPanels();	for (var i = 0; i < panels.length; i++)	{		var p = panels[i];		var c = accordion.getPanelContent(p);		if (c)		{			var h = c.offsetHeight;			if (h == undefined)				h = 0;			if (p == panel && h == 0)				c.style.display = "block";			if (p == panel || h > 0)			{				var obj = new Object;				obj.panel = p;				obj.content = c;				obj.fromHeight = h;				obj.toHeight = (p == panel) ? (accordion.useFixedPanelHeights ? accordion.fixedPanelHeight : c.scrollHeight) : 0;				obj.distance = obj.toHeight - obj.fromHeight;				obj.overflow = c.style.overflow;				this.panelData.push(obj);				c.style.overflow = "hidden";				c.style.height = h + "px";			}		}	}};Spry.Widget.Accordion.PanelAnimator.defaultTransition = function(time, begin, finish, duration) { time /= duration; return begin + ((2 - time) * time * finish); };Spry.Widget.Accordion.PanelAnimator.prototype.start = function(){	var self = this;	this.startTime = (new Date).getTime();	this.timer = setTimeout(function() { self.stepAnimation(); }, this.interval);};Spry.Widget.Accordion.PanelAnimator.prototype.stop = function(){	if (this.timer)	{		clearTimeout(this.timer);		// If we're killing the timer, restore the overflow		// properties on the panels we were animating!		for (i = 0; i < this.panelData.length; i++)		{			obj = this.panelData[i];			obj.content.style.overflow = obj.overflow;		}	}	this.timer = null;};Spry.Widget.Accordion.PanelAnimator.prototype.stepAnimation = function(){	var curTime = (new Date).getTime();	var elapsedTime = curTime - this.startTime;	var i, obj;	if (elapsedTime >= this.duration)	{		for (i = 0; i < this.panelData.length; i++)		{			obj = this.panelData[i];			if (obj.panel != this.panel)			{				obj.content.style.display = "none";				obj.content.style.height = "0px";			}			obj.content.style.overflow = obj.overflow;			obj.content.style.height = (this.useFixedPanelHeights || obj.toHeight == 0) ? obj.toHeight + "px" : "auto";		}		if (this.onComplete)			this.onComplete();		return;	}	for (i = 0; i < this.panelData.length; i++)	{		obj = this.panelData[i];		var ht = this.transition(elapsedTime, obj.fromHeight, obj.distance, this.duration);		obj.content.style.height = ((ht < 0) ? 0 : ht) + "px";	}		var self = this;	this.timer = setTimeout(function() { self.stepAnimation(); }, this.interval);};
+
+// -->
+</script>
+</head>
+<body text="#000000" bgcolor="#FFFFFF">
+
+<form onsubmit="if (document.forms[0].FTSearch.value != &quot;&quot;){	var pathname = (window.location.pathname);	var ft = encodeURI(document.forms[0].FTSearch.value)	var b = &quot;&amp;p=1&quot; + &quot;&amp;w=&amp;t=&amp;s=&quot; + ft + &quot;&amp;L=E&amp;e=&amp;i=1&quot;	var c = pathname.substring(0,(pathname.lastIndexOf('.nsf')+5)) + 'AdvancedSearch_en/AdvancedSearch_en?OpenForm&amp;q=' + b	window.location.href = c	}	return falsereturn true;" action=""><div id="container">
+<div class="toprow">
+<div class="languages">
+<a href=" ../index_gr/index_gr?OpenDocument">ΕΛΛΗΝΙΚΑ</a>
+<a href=" ../index_en/index_en?OpenDocument"> ENGLISH</a>
+</div>
+<div class="services">
+<a href=" ../contact_en/contact_en?OpenDocument">CONTACT THE DEPARTMENT</a> <font face="Arial">|</font><a href=/mlsi/dl/dl.nsf/page5d_en/page5d_en&print onclick="window.open(this.href, '#', 'width=700,height=500, left=200, top=50, scrollbars'); return false;" target="_blank">PRINT</a>
+</div>
+</div>
+<div id="content">
+<div class="title">
+<div class="form-wrapper cf">
+<label><span style="display:none">Search</span><input name="FTSearch" size="11" maxlength="50" class="searchinput" placeholder="I am looking for..."></label>
+	  <button type="submit">SEARCH</button>
+</div>
+<div class="ribbon">
+<div class="theribbon"><b><font color="#008000" face="Arial">  </font></b>Department of Labour<br></div>
+</div>
+</div>
+<script type="text/javascript" src="../jquery13.js"></script>
+<script type="text/javascript">
+$(function() {
+    changeWidth(786);
+
+    $('#buttons input').click(function(){
+        changeWidth($(this).val());
+    });
+
+    function changeWidth(menuWidth){
+        var menuItems = $('#menu li').size();
+        var itemWidth = (menuWidth/menuItems)-2;
+
+        $('#menu').css({'width': menuWidth +'px'});
+        $('#menu a').css({'width': itemWidth +'px'});
+
+
+
+    }
+});
+        </script>
+</ul></div>
+<div class="menu">
+<link href="../SpryAccordion_white.css" rel="stylesheet" type="text/css" />
+<div id="Accordion1" class="Accordion" tabindex="0">
+<div class="AccordionPanel">
+<div class="AccordionPanelTab"><span class="menuchevron bottom"></span>The Department<br></div>
+<div class="AccordionPanelContent">
+<div class="onelinemenu"><a href="../page0a_en/page0a_en?OpenDocument"><span class="menuchevron right"></span>Director΄s Message</a></div>
+<div class="onelinemenu"><a href="../page0b_en/page0b_en?OpenDocument"><span class="menuchevron right"></span>Mission </a></div>
+<div class="onelinemenu"><a href="../page0c_en/page0c_en?OpenDocument"><span class="menuchevron right"></span>Historical Background</a><br></div>
+<div class="onelinemenu"><a href="../page0d_en/page0d_en?OpenDocument"><span class="menuchevron right"></span>Activities  </a></div>
+<div class="onelinemenu"><a href="../page0e_en/page0e_en?OpenDocument"><span class="menuchevron right"></span> Organisational Structure</a></div>
+<div class="onelinemenu"><a href="../page0f_en/page0f_en?OpenDocument"><span class="menuchevron right"></span>District Labour Offices</a><br></div>
+</div></div><div class="AccordionPanel">
+<div class="AccordionPanelTab"><span class="menuchevron bottom"></span>Labour Market<br></div>
+<div class="AccordionPanelContent">
+<div class="onelinemenu"><a href="../page1a_en/page1a_en?OpenDocument"><span class="menuchevron right"></span> Employment Policy</a></div>
+<div class="onelinemenu"><a href="../paratiritirio2_en/paratiritirio2_en?OpenDocument"><span class="menuchevron right"></span>Labour Market Situation</a></div>
+<div class="onelinemenu"><a href="../page1c_en/page1c_en?OpenDocument"><span class="menuchevron right"></span>Job Search</a><br></div>
+<div class="onelinemenu"><a href="../page1d_en/page1d_en?OpenDocument"><span class="menuchevron right"></span>Staff Requirements</a></div>
+<div class="onelinemenu"><a href="../page1e_en/page1e_en?OpenDocument"><span class="menuchevron right"></span>Repatriates</a></div>
+<div class="onelinemenu"><a href="../page1f_en/page1f_en?OpenDocument"><span class="menuchevron right"></span> Equality in Employment </a></div>
+<div class="onelinemenu"><a href="../page1g_en/page1g_en?OpenDocument"><span class="menuchevron right"></span>Programmes/ Schemes  </a></div>
+<div class="onelinemenu"><a href="../page1h_en/page1h_en?OpenDocument"><span class="menuchevron right"></span>Training </a></div>
+<div class="onelinemenu"><a href="../page1i_en/page1i_en?OpenDocument"><span class="menuchevron right"></span>Private Employment Agency-Licence Issue</a></div>
+<div class="onelinemenu"><a href="../page1j_en/page1j_en?OpenDocument"><span class="menuchevron right"></span>Temporary  Employment- Licence Issue </a></div>
+<div class="onelinemenu"><a href="../page1k_en/page1k_en?OpenDocument"><span class="menuchevron right"></span>Posting of Workers </a></div>
+<br></div></div>
+<div class="AccordionPanelTab"><a href="#" value=" Promotion of Equality in the Workplace "  onclick="location.href='../page3a_en/page3a_en?OpenDocument'"> Promotion of Equality in the Workplace </a></div>
+<div class="AccordionPanel">
+<div class="AccordionPanelTab"><span class="menuchevron bottom"></span>Employment of E.U. Citizens  </div>
+<div class="AccordionPanelContent">
+<div class="onelinemenu"><a href="../page4a_en/page4a_en?OpenDocument"><span class="menuchevron right"></span> Living and Working Conditions  </a></div>
+<div class="onelinemenu"><a href="../page4b_en/page4b_en?OpenDocument"><span class="menuchevron right"></span>Procedure for the Employment of EU Citizens </a></div>
+<div class="onelinemenu"><a href="../page4c_en/page4c_en?OpenDocument"><span class="menuchevron right"></span>   Regulated Professions/ Recognition of Qualifications </a></div>
+</div></div>
+<div class="AccordionPanel">
+<div class="AccordionPanelTab"><span class="menuchevron bottom"></span> Employment of NON-E.U. Citizens </div>
+<div class="AccordionPanelContent">
+<div class="onelinemenu"><a href="../page5a_en/page5a_en?OpenDocument"><span class="menuchevron right"></span> General Information</a></div>
+<div class="onelinemenu"><a href="../page5b_en/page5b_en?OpenDocument"><span class="menuchevron right"></span>  Criteria for Employment  </a></div>
+<div class="onelinemenu"><a href="../page5c_en/page5c_en?OpenDocument"><span class="menuchevron right"></span>  Bilateral Agreements </a></div>
+<div class="onelinemenu"><a href="../page5d_en/page5d_en?OpenDocument"><span class="menuchevron right"></span>Terms and Conditions of Employment  </a></div>
+<div class="onelinemenu"><a href="../page5e_en/page5e_en?OpenDocument"><span class="menuchevron right"></span>Applications by Employers  </a></div>
+<div class="onelinemenu"><a href="../page5f_en/page5f_en?OpenDocument"><span class="menuchevron right"></span> Application Examination Procedure   </a></div>
+<div class="onelinemenu"><a href="../page5g_en/page5g_en?OpenDocument"><span class="menuchevron right"></span>Labour Disputes</a></div>
+<div class="onelinemenu"><a href="../page5h_en/page5h_en?OpenDocument"><span class="menuchevron right"></span>  Employment of Students from Third Countries </a></div>
+<div class="onelinemenu"><a href="../page5j_en/page5j_en?OpenDocument"><span class="menuchevron right"></span> Employment of Asylum Seekers </a></div>
+</div></div>
+<div class="AccordionPanel">
+<div class="AccordionPanelTab"><span class="menuchevron bottom"></span> Intermediate Body for Subsidies II </div>
+<div class="AccordionPanelContent">
+<div class="onelinemenu"><a href="../page6a_en/page6a_en?OpenDocument"><span class="menuchevron right"></span>   General Information   </a></div>
+<div class="onelinemenu"><a href="../dmlschemes_en/dmlschemes_en?OpenDocument"><span class="menuchevron right"></span>   Schemes for Subsidies  </a></div>
+</div></div>
+<div class="AccordionPanel">
+<div class="AccordionPanelTab"><span class="menuchevron bottom"></span> Publications/ Statistics </div>
+<div class="AccordionPanelContent">
+<div class="onelinemenu"><a href="../dmlinformational_en/dmlinformational_en?OpenDocument"><span class="menuchevron right"></span>   Information Material 
+<p> </a></div>
+<div class="onelinemenu"><a href="../page9b_en/page9b_en?OpenDocument"><span class="menuchevron right"></span> Statistics  </a></div>
+<div class="onelinemenu"><a href="../page9c_en/page9c_en?OpenDocument"><span class="menuchevron right"></span>   Publications of Employment Observatory  <br>
+ </a></div>
+</div></div>
+
+
+<div class="AccordionPanel">
+<div class="AccordionPanelTab"><span class="menuchevron bottom"></span>Press Room <br></div>
+<div class="AccordionPanelContent">
+<div class="onelinemenu"><a href="../dmlnews_en
+/dmlnews_en?OpenDocument"><span class="menuchevron right"></span>    News/Events </a></div>
+<div class="onelinemenu"><a href="../page7b_en/page7b_en?OpenDocument"><span class="menuchevron right"></span>    Tenders </a></div>
+</div></div>
+
+
+<div class="AccordionPanelTab"><a href="#" value="Legislation"  onclick="location.href='../dmllegislation_en/dmllegislation_en?OpenDocument'">Legislation</a><br></div>
+
+
+<div class="AccordionPanelTab"><a href="#" value="Forms/Applications  "  onclick="location.href='../dmlforms_en/dmlforms_en?OpenDocument'">Forms/Applications </a><br></div>
+
+<div class="AccordionPanelTab"><a href="#" value="  Councils/Committees  "  onclick="location.href='../page11_en/page11_en?OpenDocument'">  Councils/Committees  </a><br></div>
+
+
+</div>
+<br><br>
+<script type="text/javascript">
+<!--
+var Accordion1 = new Spry.Widget.Accordion("Accordion1", { useFixedPanelHeights: false, defaultPanel: 4, duration: 250, fps: 120 });
+//-->
+</script>
+
+</div>
+<br>
+<div class="print">
+</div>
+<div class="main">
+<h1>Terms and Conditions of Employment</h1>
+
+<p><br>
+<br>
+<div><font class="simpletext"><br>
+
+<p><font face="Arial">The Republic of Cyprus secures equal treatment between foreign workers and local personnel through its Constitution, which guarantees the protection of human rights regardless race, religion or ethnic origin. More specifically Article 28(2) of the Constitution provides that:</font>
+<p><font face="Arial">“Every person shall enjoy all the rights and liberties provided for in this Constitution, without any direct or indirect discrimination against any person on the ground of his community, race, religion, language, sex, political or other convictions, national or social descent, birth, colour, wealth, social class or any other ground whatsoever”.</font>
+<p><font face="Arial">The Cyprus Government has also, ratified, inter alia, the following conventions:</font>
+<ul type="disc">
+<li><i><font face="Arial">The ILO Migration for Employment (Revised) Convention, 1949, No. 97, </font></i>
+<li><i><font face="Arial">The Migrant Workers (Supplementary provisions) Convention, 1975, No.143 </font></i>
+<li><i><font face="Arial">The Discrimination (Employment &amp; Occupation) Convention, 1958, No. 111 </font></i></ul>
+<br>
+<font face="Arial">Moreover the Cyprus Government has also accepted Article 19 of the Revised European Social Charter (i.e. The right of the migrant workers and their families to protection and assistance). These instruments provide, inter alia, for no less favourable treatment for migrant workers than that of nationals.</font>
+<p><font face="Arial">Ministerial Council Decisions as well as a number of administrative arrangements also exist, to promote and guarantee that migrant workers are at least treated equally with nationals, in respect to, among other things, terms and conditions of employment.</font>
+<p><font face="Arial">Finally the Ministry of Labour, Welfare and Social Insurance safeguards the equal treatment between foreign workers and local personnel through written contracts of employment signed by both the employer and the foreign employee. These contracts contain all terms and conditions of employment (hours of work, salary and other benefits, holidays, overtime pay, duties etc.), which also apply for Cypriot employees, mainly on the basis of collective agreements.</font>
+</font></div><br>
+<h2>No documents found</h2><br>
+</div><div class="banners">
+<br><center><a href="https://www.pescps.dl.mlsi.gov.cy/CPSWeb/f001w.jsp" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/9334D4C8F94E3289C22585DC002929B0/$file/PES__1.jpg?OpenElement" alt="Public Employment Services Online Platform " title="Public Employment Services Online Platform "></a></center>
+<br><center><a href="../page1c_en/page1c_en?OpenDocument" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/BE6A5DF80F40C829C22580F000306F81/$file/PES2__1.jpg?OpenElement" alt="Public Employment Services" title="Public Employment Services"></a></center>
+<br><center><a href="http://www.mlsi.gov.cy/mlsi/sdg/sdg.nsf/administration_en/administration_en?opendocument" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/160E57690FFF622BC225862D002D882E/$file/SDG_en.png?OpenElement" alt="Department of Labour- Single Digital Gateway" title="Department of Labour- Single Digital Gateway"></a></center>
+<br><center><a href="https://eures.ec.europa.eu/eu-talent-pool-pilot_en" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/8BC0CF1A7FC5CE62C225890F003B75CF/$file/EU Talent Pool Pilot2.jpg?OpenElement" alt="EU Talent Pool Pilot" title="EU Talent Pool Pilot"></a></center>
+<br><center><a href="http://www.eures.gov.cy" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/2FC5E51764478DAAC22580F0002FF0E1/$file/banner EURES Epixeirimatiki.gif?OpenElement" alt="EURES" title="EURES"></a></center>
+<br><center><a href="http://www.euroguidance.gov.cy" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/C697FB897A89A207C2258574002C1AF9/$file/euroguidance_logo.gif?OpenElement" alt="EUROGUIDANCE" title="EUROGUIDANCE"></a></center>
+<br><center><a href="http://ec.europa.eu/programmes/erasmus-plus/about_en" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/9729A6D315FD5F49C22580F000303F9D/$file/erasmus.gif?OpenElement" alt="Erasmus +" title="Erasmus +"></a></center>
+<br><center><a href="http://www.eures.gov.cy/mlsi/dl/eures/eures.nsf/All/BAD629DC1E65F429C225871800289FF3" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/F9F4FDF0B96B2981C225873E003B9585/$file/ELA.gif?OpenElement" alt="SEASONAL WORKERS" title="SEASONAL WORKERS"></a></center>
+<br><center><a href="https://www.mim.ac.cy/mim/mim.nsf/home2_en/home2_en?opendocument" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/29E8D3EC241CA471C2258574002BDD79/$file/MIM 2022.gif?OpenElement" alt="MIM" title="MIM"></a></center>
+<br><center><a href="https://end-gender-stereotypes.campaign.europa.eu/index_en" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/92A2C23AB01C5976C225896E00296B29/$file/EN_03-LifeChoices-01_0.jpg?OpenElement" alt="#EndGenderStereotypes " title="#EndGenderStereotypes "></a></center>
+<br><center><a href="http://www.cyprus.gov.cy/portal/portal.nsf/citizen_en?OpenForm&access=0&SectionId=citizen&CategoryId=none&SelectionId=home&print=0&lang=en" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/065121BB6B80A50DC225806B00481D7F/$file/portal_en.gif?OpenElement" alt="Government Web Portal" title="Government Web Portal"></a></center>
+</div></div>
+<p><br>
+
+</div>
+
+
+
+
+<div id="footer">
+<div class="lastupdate">
+<br><div style="padding-top: 60px; padding-left:10px">Last update: 26/11/2026 11:23:43 AM
+<div style="float: right; padding-right:40px"><a href="#top"><span class="chevron top"></span></a>
+
+
+
+</div></div>
+</div>
+
+<br>
+<div class="bannersmobile">
+<br><center><a href="https://www.pescps.dl.mlsi.gov.cy/CPSWeb/f001w.jsp" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/9334D4C8F94E3289C22585DC002929B0/$file/PES__1.jpg?OpenElement" alt="Public Employment Services Online Platform " title="Public Employment Services Online Platform "></a></center>
+<br><center><a href="../page1c_en/page1c_en?OpenDocument" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/BE6A5DF80F40C829C22580F000306F81/$file/PES2__1.jpg?OpenElement" alt="Public Employment Services" title="Public Employment Services"></a></center>
+<br><center><a href="http://www.mlsi.gov.cy/mlsi/sdg/sdg.nsf/administration_en/administration_en?opendocument" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/160E57690FFF622BC225862D002D882E/$file/SDG_en.png?OpenElement" alt="Department of Labour- Single Digital Gateway" title="Department of Labour- Single Digital Gateway"></a></center>
+<br><center><a href="https://eures.ec.europa.eu/eu-talent-pool-pilot_en" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/8BC0CF1A7FC5CE62C225890F003B75CF/$file/EU Talent Pool Pilot2.jpg?OpenElement" alt="EU Talent Pool Pilot" title="EU Talent Pool Pilot"></a></center>
+<br><center><a href="http://www.eures.gov.cy" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/2FC5E51764478DAAC22580F0002FF0E1/$file/banner EURES Epixeirimatiki.gif?OpenElement" alt="EURES" title="EURES"></a></center>
+<br><center><a href="http://www.euroguidance.gov.cy" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/C697FB897A89A207C2258574002C1AF9/$file/euroguidance_logo.gif?OpenElement" alt="EUROGUIDANCE" title="EUROGUIDANCE"></a></center>
+<br><center><a href="http://ec.europa.eu/programmes/erasmus-plus/about_en" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/9729A6D315FD5F49C22580F000303F9D/$file/erasmus.gif?OpenElement" alt="Erasmus +" title="Erasmus +"></a></center>
+<br><center><a href="http://www.eures.gov.cy/mlsi/dl/eures/eures.nsf/All/BAD629DC1E65F429C225871800289FF3" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/F9F4FDF0B96B2981C225873E003B9585/$file/ELA.gif?OpenElement" alt="SEASONAL WORKERS" title="SEASONAL WORKERS"></a></center>
+<br><center><a href="https://www.mim.ac.cy/mim/mim.nsf/home2_en/home2_en?opendocument" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/29E8D3EC241CA471C2258574002BDD79/$file/MIM 2022.gif?OpenElement" alt="MIM" title="MIM"></a></center>
+<br><center><a href="https://end-gender-stereotypes.campaign.europa.eu/index_en" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/92A2C23AB01C5976C225896E00296B29/$file/EN_03-LifeChoices-01_0.jpg?OpenElement" alt="#EndGenderStereotypes " title="#EndGenderStereotypes "></a></center>
+<br><center><a href="http://www.cyprus.gov.cy/portal/portal.nsf/citizen_en?OpenForm&access=0&SectionId=citizen&CategoryId=none&SelectionId=home&print=0&lang=en" target="_blank"><img style="border:1px solid #cccccc;" width="160" src="/mlsi/dl/dl.nsf/All/065121BB6B80A50DC225806B00481D7F/$file/portal_en.gif?OpenElement" alt="Government Web Portal" title="Government Web Portal"></a></center>
+</div>
+<div class="legend">
+<div class="bottom_left">
+<div class = "thyreos"></div>
+<br>© 2017 - 2026 Republic of Cyprus,<br>
+<a href=http://www.mlsi.gov.cy target="_blank"  class="bottom_left">Ministry of Labour and Social Insurance</a>Department of Information Technology Services
+</div>
+
+<div class="bottom_right">
+<br><ul>
+<li><a href="../index_en/index_en?OpenDocument">Home Page</a>&nbsp;</li>|
+<li><a href="../disclaimer_en/disclaimer_en?OpenDocument">Terms of Use</a>&nbsp;</li>|
+<li> <a href="../webmaster_en/webmaster_en?OpenDocument">Webmaster</a>&nbsp;</li>
+
+</ul><br><br>
+</div></div>
+<p></div>
+<br><br>
+<br>
+<br>
+<br>
+<br>
+<br>
+</form>
+</body>
+</html>

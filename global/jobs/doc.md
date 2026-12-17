@@ -488,7 +488,7 @@ About 10,000 people: Maldives 2,000, UAE 1,800, Singapore 1,100, Qatar 1,000, Fi
 
 ## Sewing and tailoring
 
-About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000 [JC0010]. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory [JC0023]. In Jordan the government agency BOESL takes women, mostly aged 20 to 35 (21 to 39 on some notices), who pass a sewing test (Jordan guide, Who qualifies; Step 1: Find a real job). Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army [JC0042].
+About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000 [JC0010]. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory [JC0023]. In Jordan the government agency BOESL takes women, mostly aged 20 to 35 (21 to 39 on some notices), who pass a sewing test (Jordan guide, Who qualifies; Step 1: Find a real job). Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army [JC0042]. About 800 people at least were cleared for Russia as sewing workers from 1 January to 16 December 2026 [XQ0001]. We would not go to Russia while the war lasts, even for real sewing work: see "Russia" in the Other destinations doc.
 
 ### Sewing in a factory in Jordan
 

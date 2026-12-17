@@ -1,0 +1,130 @@
+[Home![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgdmlld2JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiBjbGFzcz0iaC0zLjUgdy0zLjUgdGV4dC1zbGF0ZS00MDAiPjxwYXRoIGQ9Ik02IDMuNUwxMC41IDhMNiAxMi41IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48L3N2Zz4=)](/en-US)[Tools hub![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgdmlld2JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiBjbGFzcz0iaC0zLjUgdy0zLjUgdGV4dC1zbGF0ZS00MDAiPjxwYXRoIGQ9Ik02IDMuNUwxMC41IDhMNiAxMi41IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48L3N2Zz4=)](/en-US/tools)[Australian student visa grant rates![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgdmlld2JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiBjbGFzcz0iaC0zLjUgdy0zLjUgdGV4dC1zbGF0ZS00MDAiPjxwYXRoIGQ9Ik02IDMuNUwxMC41IDhMNiAxMi41IiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz48L3N2Zz4=)](/en-US/tools/student-visa-grant-rates)Bangladesh
+
+# Bangladesh: Australian student visa grant rates
+
+Compare Australian student visa grant rates for Bangladesh over the last 12 months and previous financial year. Explore rates by education sector, location, state and age.
+
+Data cut-off31 Oct 2026Data coverage period:Jul 2005 – Oct 2026[data.gov.au![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgdmlld2JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiBjbGFzcz0iaC0zLjUgdy0zLjUgdGV4dC1icmFuZC02MDAiPjxwYXRoIGQ9Ik02LjUgMy41SDMuNzVDMy4zMzU3OSAzLjUgMyAzLjgzNTc5IDMgNC4yNVYxMi4yNUMzIDEyLjY2NDIgMy4zMzU3OSAxMyAzLjc1IDEzSDExLjc1QzEyLjE2NDIgMTMgMTIuNSAxMi42NjQyIDEyLjUgMTIuMjVWOS41TTkuNSAzSDEzVjYuNU0xMi43NSAzLjI1TDcuNSA4LjUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjwvc3ZnPg==)](https://data.gov.au/data/dataset/student-visas)
+
+[Australian student visa grant rates](/en-US/tools/student-visa-grant-rates)[Mainland China](/en-US/tools/student-visa-grant-rates/china)[India](/en-US/tools/student-visa-grant-rates/india)[Nepal](/en-US/tools/student-visa-grant-rates/nepal)[Bangladesh](/en-US/tools/student-visa-grant-rates/bangladesh)[Philippines](/en-US/tools/student-visa-grant-rates/philippines)[Vietnam](/en-US/tools/student-visa-grant-rates/vietnam)[Indonesia](/en-US/tools/student-visa-grant-rates/indonesia)[Pakistan](/en-US/tools/student-visa-grant-rates/pakistan)[Bhutan](/en-US/tools/student-visa-grant-rates/bhutan)[Brazil](/en-US/tools/student-visa-grant-rates/brazil)
+
+## Last 12 months
+
+Nov 2025 – Oct 2026
+
+- Applicant location: Outside Australia
+
+Grant rate  
+54.6%
+
+Grants  
+7,778
+
+Refusals  
+6,466
+
+Decisions  
+14,244
+
+## Previous financial year
+
+Jul 2025 – Jun 2026
+
+Grant rate  
+68.4%
+
+Grants  
+11,541
+
+Refusals  
+5,338
+
+Decisions  
+16,879
+
+## Monthly grant rate
+
+Nov 2025 – Oct 2026
+
+Oct 2026Grant rate41.4%
+
+Grants: **84**Refusals: **119**Decisions: **203**
+
+100%80%60%40%20%
+
+![](data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0iOlIyNzZrcWttOiIgY2xhc3M9ImFic29sdXRlIGluc2V0LTAgaC1mdWxsIHctZnVsbCBvdmVyZmxvdy12aXNpYmxlIiB2aWV3Ym94PSIwIDAgMTAwIDEwMCIgcHJlc2VydmVhc3BlY3RyYXRpbz0ibm9uZSI+PHRpdGxlIGlkPSI6UjI3Nmtxa206Ij5Nb250aGx5IGdyYW50IHJhdGU8L3RpdGxlPjxkZWZzPjxsaW5lYXJncmFkaWVudCBpZD0iOlIyNzZrcWttSDE6IiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2ZmOTgxZSIgc3RvcC1vcGFjaXR5PSIwLjI4Ij48L3N0b3A+PHN0b3Agb2Zmc2V0PSI4NSUiIHN0b3AtY29sb3I9IiNmZjk4MWUiIHN0b3Atb3BhY2l0eT0iMC4wNCI+PC9zdG9wPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2ZmOTgxZSIgc3RvcC1vcGFjaXR5PSIwLjAiPjwvc3RvcD48L2xpbmVhcmdyYWRpZW50PjwvZGVmcz48bGluZSB4MT0iMCIgeDI9IjEwMCIgeTE9IjAiIHkyPSIwIiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS1kYXNoYXJyYXk9IjMgMyIgc3Ryb2tlLXdpZHRoPSIxIiB2ZWN0b3ItZWZmZWN0PSJub24tc2NhbGluZy1zdHJva2UiPjwvbGluZT48bGluZSB4MT0iMCIgeDI9IjEwMCIgeTE9IjI1IiB5Mj0iMjUiIHN0cm9rZT0iI2UyZThmMCIgc3Ryb2tlLWRhc2hhcnJheT0iMyAzIiBzdHJva2Utd2lkdGg9IjEiIHZlY3Rvci1lZmZlY3Q9Im5vbi1zY2FsaW5nLXN0cm9rZSI+PC9saW5lPjxsaW5lIHgxPSIwIiB4Mj0iMTAwIiB5MT0iNTAiIHkyPSI1MCIgc3Ryb2tlPSIjZTJlOGYwIiBzdHJva2UtZGFzaGFycmF5PSIzIDMiIHN0cm9rZS13aWR0aD0iMSIgdmVjdG9yLWVmZmVjdD0ibm9uLXNjYWxpbmctc3Ryb2tlIj48L2xpbmU+PGxpbmUgeDE9IjAiIHgyPSIxMDAiIHkxPSI3NSIgeTI9Ijc1IiBzdHJva2U9IiNlMmU4ZjAiIHN0cm9rZS1kYXNoYXJyYXk9IjMgMyIgc3Ryb2tlLXdpZHRoPSIxIiB2ZWN0b3ItZWZmZWN0PSJub24tc2NhbGluZy1zdHJva2UiPjwvbGluZT48bGluZSB4MT0iMCIgeDI9IjEwMCIgeTE9IjEwMCIgeTI9IjEwMCIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEiIHZlY3Rvci1lZmZlY3Q9Im5vbi1zY2FsaW5nLXN0cm9rZSI+PC9saW5lPjxyZWN0IHg9Ii0xLjc1IiB5PSI5MC4xODM3NzQ4MzQ0MzcwOSIgd2lkdGg9IjMuNSIgaGVpZ2h0PSI5LjgxNjIyNTE2NTU2MjkxNCIgcng9IjAuNiIgZmlsbD0iI2NiZDVlMSIgZmlsbC1vcGFjaXR5PSIwLjM1IiAvPjxyZWN0IHg9IjcuMzQwOTA5MDkwOTA5MDkyIiB5PSI4Mi45NjI3NDgzNDQzNzA4NyIgd2lkdGg9IjMuNSIgaGVpZ2h0PSIxNy4wMzcyNTE2NTU2MjkxMzgiIHJ4PSIwLjYiIGZpbGw9IiNjYmQ1ZTEiIGZpbGwtb3BhY2l0eT0iMC4zNSIgLz48cmVjdCB4PSIxNi40MzE4MTgxODE4MTgxODMiIHk9IjgwLjQxMzA3OTQ3MDE5ODY4IiB3aWR0aD0iMy41IiBoZWlnaHQ9IjE5LjU4NjkyMDUyOTgwMTMyNiIgcng9IjAuNiIgZmlsbD0iI2NiZDVlMSIgZmlsbC1vcGFjaXR5PSIwLjM1IiAvPjxyZWN0IHg9IjI1LjUyMjcyNzI3MjcyNzI3MyIgeT0iNzgiIHdpZHRoPSIzLjUiIGhlaWdodD0iMjIiIHJ4PSIwLjYiIGZpbGw9IiNjYmQ1ZTEiIGZpbGwtb3BhY2l0eT0iMC4zNSIgLz48cmVjdCB4PSIzNC42MTM2MzYzNjM2MzYzNyIgeT0iODUuMTI5OTY2ODg3NDE3MjMiIHdpZHRoPSIzLjUiIGhlaWdodD0iMTQuODcwMDMzMTEyNTgyNzgyIiByeD0iMC42IiBmaWxsPSIjY2JkNWUxIiBmaWxsLW9wYWNpdHk9IjAuMzUiIC8+PHJlY3QgeD0iNDMuNzA0NTQ1NDU0NTQ1NDUiIHk9IjkxLjQ0MDM5NzM1MDk5MzM4IiB3aWR0aD0iMy41IiBoZWlnaHQ9IjguNTU5NjAyNjQ5MDA2NjIzIiByeD0iMC42IiBmaWxsPSIjY2JkNWUxIiBmaWxsLW9wYWNpdHk9IjAuMzUiIC8+PHJlY3QgeD0iNTIuNzk1NDU0NTQ1NDU0NTUiIHk9IjkwLjY1NzI4NDc2ODIxMTkyIiB3aWR0aD0iMy41IiBoZWlnaHQ9IjkuMzQyNzE1MjMxNzg4MDc5IiByeD0iMC42IiBmaWxsPSIjY2JkNWUxIiBmaWxsLW9wYWNpdHk9IjAuMzUiIC8+PHJlY3QgeD0iNjEuODg2MzYzNjM2MzYzNjMiIHk9Ijg3LjY5Nzg0NzY4MjExOTIiIHdpZHRoPSIzLjUiIGhlaWdodD0iMTIuMzAyMTUyMzE3ODgwNzk1IiByeD0iMC42IiBmaWxsPSIjY2JkNWUxIiBmaWxsLW9wYWNpdHk9IjAuMzUiIC8+PHJlY3QgeD0iNzAuOTc3MjcyNzI3MjcyNzMiIHk9IjkwLjE3NDY2ODg3NDE3MjE4IiB3aWR0aD0iMy41IiBoZWlnaHQ9IjkuODI1MzMxMTI1ODI3ODE0IiByeD0iMC42IiBmaWxsPSIjY2JkNWUxIiBmaWxsLW9wYWNpdHk9IjAuMzUiIC8+PHJlY3QgeD0iODAuMDY4MTgxODE4MTgxODEiIHk9Ijk2LjcwMzY0MjM4NDEwNTk2IiB3aWR0aD0iMy41IiBoZWlnaHQ9IjMuMjk2MzU3NjE1ODk0MDM5MyIgcng9IjAuNiIgZmlsbD0iI2NiZDVlMSIgZmlsbC1vcGFjaXR5PSIwLjM1IiAvPjxyZWN0IHg9Ijg5LjE1OTA5MDkwOTA5MDkiIHk9Ijk4IiB3aWR0aD0iMy41IiBoZWlnaHQ9IjIiIHJ4PSIwLjYiIGZpbGw9IiNjYmQ1ZTEiIGZpbGwtb3BhY2l0eT0iMC4zNSIgLz48cmVjdCB4PSI5OC4yNSIgeT0iOTgiIHdpZHRoPSIzLjUiIGhlaWdodD0iMiIgcng9IjAuNiIgZmlsbD0iI2ZiOTIzYyIgZmlsbC1vcGFjaXR5PSIwLjQ1IiAvPjxsaW5lIHgxPSIxMDAiIHgyPSIxMDAiIHkxPSIwIiB5Mj0iMTAwIiBzdHJva2U9IiNlNTdmMDciIHN0cm9rZS1kYXNoYXJyYXk9IjIgMiIgc3Ryb2tlLXdpZHRoPSIxIiB2ZWN0b3ItZWZmZWN0PSJub24tc2NhbGluZy1zdHJva2UiPjwvbGluZT48Zz48cG9seWdvbiBwb2ludHM9IjAsMTAwIDAsMTguNDk5OTk5OTk5OTk5OTk2IDkuMDkwOTA5MDkwOTA5MDkyLDM1LjYyNSAxOC4xODE4MTgxODE4MTgxODMsMzcuMTI1IDI3LjI3MjcyNzI3MjcyNzI3Myw1OS4wMDAwMDAwMDAwMDAwMSAzNi4zNjM2MzYzNjM2MzYzNyw2MS44NzUgNDUuNDU0NTQ1NDU0NTQ1NDUsNDUuMjUgNTQuNTQ1NDU0NTQ1NDU0NTUsNzQgNjMuNjM2MzYzNjM2MzYzNjMsOTIuMzc1IDcyLjcyNzI3MjcyNzI3MjczLDk0LjM3NSA4MS44MTgxODE4MTgxODE4MSw3OS4zNzUgOTAuOTA5MDkwOTA5MDkwOSw3MS44NzUgMTAwLDczLjI1IDEwMCwxMDAiIGZpbGw9InVybCgjOlIyNzZrcWttSDE6KSI+PC9wb2x5Z29uPjxwb2x5bGluZSBmaWxsPSJub25lIiBwb2ludHM9IjAsMTguNDk5OTk5OTk5OTk5OTk2IDkuMDkwOTA5MDkwOTA5MDkyLDM1LjYyNSAxOC4xODE4MTgxODE4MTgxODMsMzcuMTI1IDI3LjI3MjcyNzI3MjcyNzI3Myw1OS4wMDAwMDAwMDAwMDAwMSAzNi4zNjM2MzYzNjM2MzYzNyw2MS44NzUgNDUuNDU0NTQ1NDU0NTQ1NDUsNDUuMjUgNTQuNTQ1NDU0NTQ1NDU0NTUsNzQgNjMuNjM2MzYzNjM2MzYzNjMsOTIuMzc1IDcyLjcyNzI3MjcyNzI3MjczLDk0LjM3NSA4MS44MTgxODE4MTgxODE4MSw3OS4zNzUgOTAuOTA5MDkwOTA5MDkwOSw3MS44NzUgMTAwLDczLjI1IiBzdHJva2U9IiNlNTdmMDciIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHZlY3Rvci1lZmZlY3Q9Im5vbi1zY2FsaW5nLXN0cm9rZSI+PC9wb2x5bGluZT48L2c+PC9zdmc+)
+
+Nov 2025Jan 2026Mar 2026Jun 2026Aug 2026Oct 2026
+
+View monthly decisions and grant rates12![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgdmlld2JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiBjbGFzcz0iaC00IHctNCB0ZXh0LXNsYXRlLTYwMCB0cmFuc2l0aW9uLXRyYW5zZm9ybSBkdXJhdGlvbi0yMDAgZ3JvdXAtb3Blbjpyb3RhdGUtMTgwIj48cGF0aCBkPSJNNCA2TDggMTBMMTIgNiIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIC8+PC9zdmc+)
+
+[TABLE]
+
+## Education sector by applicant location
+
+Each cell shows the grant rate and number of decisions. Combinations with no records are shown as “—”.From 2 Oct 2026, Student visa (subclass 500) holders applying for another 500 as the primary applicant generally must apply from outside Australia (item 1222(3)(aa), inserted by F2026L01347; exceptions are set out in LIN 26/087). In our view, onshore grant rates are now of historical interest only, so this page counts offshore applications by default. [Read the reform explainer](/en-US/visa/policy-updates/student-visa-onshore-application-changes-october-2026)
+
+[TABLE]
+
+## By state or territory of institution registration
+
+[TABLE]
+
+## By age group
+
+### Primary
+
+[TABLE]
+
+### Secondary
+
+[TABLE]
+
+## View details by nationality
+
+![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgdmlld2JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiBjbGFzcz0icG9pbnRlci1ldmVudHMtbm9uZSBhYnNvbHV0ZSBsZWZ0LTMuNSB0b3AtMS8yIGgtNCB3LTQgLXRyYW5zbGF0ZS15LTEvMiB0ZXh0LXNsYXRlLTUwMCI+PGNpcmNsZSBjeD0iNyIgY3k9IjciIHI9IjQuMjUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuNSI+PC9jaXJjbGU+PHBhdGggZD0iTTEwLjI1IDEwLjI1TDEzLjUgMTMuNSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIC8+PC9zdmc+)
+
+- [Mainland China](/en-US/tools/student-visa-grant-rates/china)
+- [India](/en-US/tools/student-visa-grant-rates/india)
+- [Nepal](/en-US/tools/student-visa-grant-rates/nepal)
+- [Bangladesh](/en-US/tools/student-visa-grant-rates/bangladesh)
+- [Philippines](/en-US/tools/student-visa-grant-rates/philippines)
+- [Vietnam](/en-US/tools/student-visa-grant-rates/vietnam)
+- [Indonesia](/en-US/tools/student-visa-grant-rates/indonesia)
+- [Pakistan](/en-US/tools/student-visa-grant-rates/pakistan)
+- [Bhutan](/en-US/tools/student-visa-grant-rates/bhutan)
+- [Brazil](/en-US/tools/student-visa-grant-rates/brazil)
+
+## View details by education sector
+
+- [Foreign Affairs or Defence](/en-US/tools/student-visa-grant-rates/sector/foreign-affairs-or-defence)
+- [Higher Education](/en-US/tools/student-visa-grant-rates/sector/higher-education)
+- [Independent ELICOS](/en-US/tools/student-visa-grant-rates/sector/independent-elicos)
+- [Non-Award](/en-US/tools/student-visa-grant-rates/sector/non-award)
+- [Postgraduate Research](/en-US/tools/student-visa-grant-rates/sector/postgraduate-research)
+- [Schools](/en-US/tools/student-visa-grant-rates/sector/schools)
+- [Vocational Education and Training](/en-US/tools/student-visa-grant-rates/sector/vocational-education-and-training)
+
+## Data source and methodology
+
+1[Department of Home Affairs · Student visa program (data.gov.au)![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgdmlld2JveD0iMCAwIDE2IDE2IiBmaWxsPSJub25lIiBjbGFzcz0iaC0zLjUgdy0zLjUgc2hyaW5rLTAgdGV4dC1icmFuZC02MDAiPjxwYXRoIGQ9Ik02LjUgMy41SDMuNzVDMy4zMzU3OSAzLjUgMyAzLjgzNTc5IDMgNC4yNVYxMi4yNUMzIDEyLjY2NDIgMy4zMzU3OSAxMyAzLjc1IDEzSDExLjc1QzEyLjE2NDIgMTMgMTIuNSAxMi42NjQyIDEyLjUgMTIuMjVWOS41TTkuNSAzSDEzVjYuNU0xMi43NSAzLjI1TDcuNSA4LjUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiAvPjwvc3ZnPg==)](https://data.gov.au/data/dataset/student-visas)
+
+Data coverage period: Jul 2005 – Oct 2026
+
+2Grant rate
+
+Grant rate = grants ÷ (grants + refusals). Figures count visa decisions by month. They do not show any individual applicant’s chance of a grant.
+
+3Small sample
+
+Grant rates are not shown for fewer than 30 decisions; 30–99 decisions are flagged as a small sample.
+
+These figures are provisional, and the Department of Home Affairs may revise historical months in later releases.
+
+AI assistants can look up this page's data directly
+
+This data is also available through the One U Education MCP server. Add the One U Education plugin in ChatGPT, Claude or another AI tool to ask about it directly. [See setup steps →](/en-US/agent-tools/ai-plugin?from=grant-rates)
+
+Tool:`get_student_visa_grant_rates(country="Bangladesh")`
+
+MCP endpoint:`https://mcp.oneuedu.com/mcp`

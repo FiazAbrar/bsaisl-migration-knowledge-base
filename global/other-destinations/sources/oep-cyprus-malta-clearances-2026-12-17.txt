@@ -1,0 +1,13 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR CYPRUS AND MALTA, BY YEAR AND JOB NAME
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026. Added up from the saved monthly counts (passes/2026-12-17-jobs-study/map/clearances.csv). December 2026 is counted to the 16th. Job names that differ only in capital letters are added together.
+
+A clearance is permission to leave. It doesn't show that the person flew, what work they found or what they earned. Some names don't say the work at all. The report has one "Cyprus": it doesn't say whether the person was going to the Republic of Cyprus or to the north. Students are not in it unless they were cleared as workers.
+
+Cleared for Cyprus: 2023: 666; 2024: 1,073; 2025: 4,360; 1 January to 16 December 2026: 2,798.
+Cyprus 2026, women: 161. Cyprus 2026, men: 2,637.
+Cyprus 2026, biggest job names: a casual worker 932; general labour 501; worker 337; labour 207; agriculture labour 136; spa employee 75; kitchen assistant 67; cleaner 58; waiter 58; porter 50; domestic worker 44; house worker 39; house keeper female 33.
+
+Cleared for Malta: 2023: 1,004; 2024: 421; 2025: 539; 1 January to 16 December 2026: 793.
+Malta 2026, women: 40. Malta 2026, men: 753.
+Malta 2026, biggest job names: a casual worker 173; waiter 75; cleaner 73; worker 71; general labour 40; construction worker 23; labour 20; construction labour 16; steel fixer 14; kitchen worker 10; cleaning labour 10; room attendant 10; general worker 10.

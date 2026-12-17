@@ -640,7 +640,7 @@ You prove your living costs in one of three ways <sup>[4](#o4)</sup>. Fees for t
 
 **When to pay it in.** Have the blocking confirmation before you send your application. The portal wants every paper uploaded first <sup>[4](#o4)</sup>, and the embassy's list asks for an account that shows the full sum <sup>[4](#o4)</sup>. The transfer can take up to two weeks <sup>[N28](#n28)</sup>, so start in good time.
 
-Two stories you may hear are about another visa, the Opportunity Card. An engineer paid in only when the portal showed one to one and a half months left <sup>[N31](#n31), [8:35](https://www.youtube.com/watch?v=5CWpMNaOqek&t=515s)</sup>. Others uploaded only the paper that the account was open, and paid later. The man who tells this can't promise it works for students <sup>[N32](#n32)</sup>.
+Two stories you may hear are about another visa, the Opportunity Card. An engineer paid in only when the portal showed one to one and a half months left <sup>[N31](#n31), [8:35](https://www.youtube.com/watch?v=5CWpMNaOqek&t=515s)</sup>. Others uploaded only the paper that the account was open, and paid later. The man who tells this can't promise it works for students <sup>[N32](#n32), [10:00](https://www.youtube.com/watch?v=BjHhk8BoMQc&t=600s)</sup>.
 
 **A trap.** You pay the money in before you apply, nobody knows how long the queue is <sup>[13](#o13)</sup>, and your bank checks that you left within one year <sup>[77](#o77)</sup>. If the queue passes a year, ask your bank in writing what happens to the money.
 

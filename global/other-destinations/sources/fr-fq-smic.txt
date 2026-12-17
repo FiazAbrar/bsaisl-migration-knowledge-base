@@ -1,0 +1,426 @@
+Voir le fil d'ariane
+
+1.  Accueil
+2.  Travail - Formation
+3.  Rémunération dans le secteur privé
+4.  Smic (salaire minimum interprofessionnel de croissance)
+
+- Ajouter à mes favoris
+
+- []
+
+- []
+
+- []
+  []
+
+- []
+  Focus
+
+FR - Français
+
+- FR - Français
+- EN - English
+
+Partager la page
+
+- Facebook
+
+- X
+
+- Linkedin
+
+- Courriel
+
+- Copier le lien
+
+  [] Lien copié
+
+Fermer
+
+Ce sujet vous intéresse ?
+
+Ajoutez cette page à vos favoris et recevez un courriel dès que l’information « Smic (salaire minimum interprofessionnel de croissance) » est mise à jour.
+
+Ajouter à mes favoris
+
+Fermer
+
+Ce sujet a été ajouté à vos favoris
+
+Vous recevrez un courriel dès que la page « Smic (salaire minimum interprofessionnel de croissance) » sera mise à jour.
+
+Vous pouvez à tout moment supprimer votre abonnement dans mon compte > mes alertes
+
+Votre abonnement n’a pas pu être pris en compte.
+
+Vous devez vous connecter à votre espace personnel afin de vous abonner à la mise à jour de cette page.
+
+Pour vous abonner aux mises à jour des pages Service Public, vous devez activer votre espace personnel.
+
+Vous serez alerté(e) par courriel dès que la page « Smic (salaire minimum interprofessionnel de croissance) » sera mise à jour significativement.
+
+ACTIVER MON ESPACE PERSONNEL
+
+Le lien vers cette page a été envoyé avec succès aux destinataires.
+
+Smic (salaire minimum interprofessionnel de croissance)
+
+Vérifié le 01 décembre 2026 - Service Public / Direction de l'information légale et administrative (Premier ministre)
+
+Qu'est-ce que le salaire minimum interprofessionnel de croissance (Smic) ? Le Smic est le montant légal minimum brut horaire que doit percevoir chaque salarié. Des dispositions particulières s'appliquent pour les
+salariés mineurs et les salariés résidant à Mayotte. Nous vous expliquons les conditions de son versement et son montant.
+
+- Cas général
+- À Mayotte
+
+Cas général
+
+Tout déplier
+
+[]Qu'est-ce que le Smic ?
+
+Le Smic correspond au salaire horaire minimum légal sur la base de la durée du travail de 35 heures hebdomadaires en dessous duquel le salarié ne peut pas être rémunéré.
+
+Il s'applique à tout salarié majeur, quelle que soit la forme de sa rémunération (au temps, au rendement, à la tâche, à la pièce, à la commission ou au pourboire).
+
+L'employeur peut être condamné à une amende d'un montant de 1 500 € s'il verse au salarié une rémunération inférieure au Smic.
+
+L'employeur peut être condamné également à verser au salarié des dommages et intérêts: titleContent.
+
+À noter
+
+Ces dispositions légales concernant le salaire horaire minimum légal ne s'appliquent pas aux VRP: titleContent. Le salarié travaillant sous ce régime peut être rémunéré, en général, d'un salaire fixe et de commissions ou
+de primes.
+
+[]Quel est le montant du Smic ?
+
+Le montant du Smic net est donné à titre indicatif.
+
+Les règles varient selon que le salarié est majeur ou mineur :
+
+- Salarié majeur
+- Salarié mineur
+
+Salarié majeur
+
+La rémunération ne peut pas être inférieure au montant du Smic.
+
++------------------------------------------------------------------------+------------------------------------------------------------------------+------------------------------------------------------------------------+
+| Smic                                                                   | Montant brut                                                           | Montant net                                                            |
+|                                                                        |                                                                        |                                                                        |
+|                                                                        |                                                                        | (déduction des cotisations salariales)                                 |
++========================================================================+========================================================================+========================================================================+
+| Smic horaire                                                           | 12,51 €                                                                | 9,90 €                                                                 |
++------------------------------------------------------------------------+------------------------------------------------------------------------+------------------------------------------------------------------------+
+| Smic mensuel                                                           | 1 897,35 €                                                             | 1 501,94 €                                                             |
++------------------------------------------------------------------------+------------------------------------------------------------------------+------------------------------------------------------------------------+
+| Smic annuel                                                            | 22 768,20 €                                                            | 18 023,34 €                                                            |
++------------------------------------------------------------------------+------------------------------------------------------------------------+------------------------------------------------------------------------+
+
+: [] Tableau - Montants du Smic {.fr-cell--multiline .sp-table}
+
+Salarié mineur
+
+Un salarié de moins de 18 ans qui n'a pas encore 6 mois de pratique professionnelle dans sa branche d'activité peut percevoir un Smic minoré :
+
+  Âge du salarié      Smic horaire brut minoré
+  ------------------- --------------------------
+  17 ans              11,26 €
+  16 ans (et moins)   10,01 €
+
+  : [] Tableau - Montants du Smic minoré d'un salarié mineur {.fr-cell--multiline .sp-table}
+
+Un abattement spécifique est également prévu si vous êtes en contrat de professionnalisation ou en contrat d'apprentissage.
+
+  Salaire, avantages et primes                                                                            Somme prise en compte ?
+  ------------------------------------------------------------------------------------------------------- -------------------------
+  Salaire de base                                                                                         Oui
+  Avantages en nature                                                                                     Oui
+  Primes liées à la productivité                                                                          Oui
+  Remboursements de frais (y compris la prime de transport)                                               Non
+  Majorations pour heures supplémentaires                                                                 Non
+  Primes de participation et d'intéressement                                                              Non
+  Primes d'ancienneté, d'assiduité ou relatives à des conditions particulières de travail (insalubrité)   Non
+  Primes de vacances, de fin d'année, sauf si elles sont versées par acomptes mensuels                    Non
+
+  : [] Tableau - Montants pris en compte dans le calcul du Smic {.fr-cell--multiline .sp-table}
+
+[]La convention collective peut-elle prévoir un salaire minimum conventionnel ?
+
+La convention collective: titleContent applicable prévoit généralement un salaire minimum conventionnel.
+
+Si le minimum conventionnel est inférieur au Smic, l'employeur verse un complément de salaire permettant d'atteindre le montant du Smic.
+
+Si le minimum conventionnel est supérieur au Smic, l'employeur verse ce qui est prévu par la convention collective.
+
+Un simulateur est disponible :
+
+[]Connaître le montant du salaire minimum en fonction de la convention collective de l’entreprise
+
+[]Comment le Smic est-il revalorisé ?
+
+Répondez aux questions successives et les réponses s’afficheront automatiquement
+
+Au 1er janvier
+
+Le Smic est revalorisé chaque année au 1^(er) janvier.
+
+Il est indexé sur l'inflation mesurée pour les 20 % des ménages ayant les revenus les plus faibles.
+
+La revalorisation du Smic est effectuée sur la base de la moitié du gain de pouvoir d'achat du salaire horaire moyen des ouvriers et des employés.
+
+En cours d'année
+
+Si l'indice des prix à la consommation augmente d'au moins 2 % par rapport à l'indice constaté lors de l'établissement du dernier montant du Smic, il est augmenté automatiquement dans les mêmes proportions.
+
+Augmentation coup de pouce
+
+À tout moment, le gouvernement peut procéder à l'augmentation du Smic.
+
+À Mayotte
+
+Tout déplier
+
+[]Qu'est-ce que le Smic ?
+
+Le Smic correspond au salaire horaire minimum légal sur la base de la durée du travail de 35 heures hebdomadaires en dessous duquel le salarié ne peut pas être rémunéré.
+
+Il s'applique à tout salarié majeur, quelle que soit la forme de sa rémunération (au temps, au rendement, à la tâche, à la pièce, à la commission ou au pourboire).
+
+L'employeur peut être condamné à une amende d'un montant de 1 500 € s'il verse au salarié une rémunération inférieure au Smic.
+
+L'employeur peut être condamné également à verser au salarié des dommages et intérêts: titleContent.
+
+À noter
+
+Ces dispositions légales concernant le salaire horaire minimum légal ne s'appliquent pas aux VRP: titleContent. Le salarié travaillant sous ce régime peut être rémunéré, en général, d'un salaire fixe et de commissions ou
+de primes.
+
+[]Quel est le montant du Smic ?
+
+  Smic           Montant brut
+  -------------- --------------
+  Smic horaire   9,71 €
+  Smic mensuel   1 472,68 €
+  Smic annuel    17 672,20 €
+
+  : [] Tableau - Montant du Smic à Mayotte {.fr-cell--multiline .sp-table}
+
+Pour vérifier si le salaire versé est au moins égal au Smic, seules certaines sommes sont prises en compte.
+
+  Salaire, avantages et primes                                                                            Somme prise en compte ?
+  ------------------------------------------------------------------------------------------------------- -------------------------
+  Salaire de base                                                                                         Oui
+  Avantages en nature                                                                                     Oui
+  Primes liées à la productivité                                                                          Oui
+  Remboursements de frais (y compris la prime de transport)                                               Non
+  Majorations pour heures supplémentaires                                                                 Non
+  Primes de participation et d'intéressement                                                              Non
+  Primes d'ancienneté, d'assiduité ou relatives à des conditions particulières de travail (insalubrité)   Non
+  Primes de vacances, de fin d'année, sauf si elles sont versées par acomptes mensuels                    Non
+
+  : [] Tableau - Montants pris en compte dans le calcul du Smic {.fr-cell--multiline .sp-table}
+
+[]La convention collective peut-elle prévoir un salaire minimum conventionnel ?
+
+La convention collective: titleContent applicable prévoit généralement un salaire minimum conventionnel.
+
+Si le minimum conventionnel est inférieur au Smic, l'employeur verse un complément de salaire permettant d'atteindre le montant du Smic.
+
+Si le minimum conventionnel est supérieur au Smic, l'employeur verse ce qui est prévu par la convention collective.
+
+[]Comment le Smic est-il revalorisé ?
+
+Répondez aux questions successives et les réponses s’afficheront automatiquement
+
+Au 1er janvier
+
+Le Smic est revalorisé chaque année au 1^(er) janvier.
+
+Il est indexé sur l'inflation mesurée pour les 20 % des ménages ayant les revenus les plus faibles.
+
+La revalorisation du Smic est effectuée sur la base de la moitié du gain de pouvoir d'achat du salaire horaire moyen des ouvriers et des employés.
+
+En cours d'année
+
+Si l'indice des prix à la consommation augmente d'au moins 2 % par rapport à l'indice constaté lors de l'établissement du dernier montant du Smic, il est augmenté automatiquement dans les mêmes proportions.
+
+Augmentation coup de pouce
+
+À tout moment, le gouvernement peut procéder à l'augmentation du Smic.
+
+[]Qui peut m'aider ?
+
+Vous avez une question ? Vous souhaitez être accompagné(e) dans vos démarches ?
+
+Trouver un interlocuteur
+
+- Renseignement administratif par téléphone - Allô Service Public
+
+  - []
+    Pour plus d'informations sur ce sujet, vous pouvez contacter Allô Service Public.
+
+    Attention : le service n'a pas accès aux dossiers personnels des usagers et ne peut donc pas renseigner sur leur état d'avancement.
+
+    Il ne répond pas aux questions portant sur l'indemnisation du chômage et les démarches auprès de France Travail (anciennement Pôle emploi), les fonctionnaires ou contractuels de la fonction publique, le montant ou le
+    versement des cotisations sociales, salariales ou patronales.
+
+  - []
+    - Lundi : de 08h30 à 17h30
+    - Mardi : de 08h30 à 12h15
+    - Mercredi : de 08h30 à 12h15-de 14h00 à 16h15
+    - Jeudi : de 08h30 à 17h30
+    - Vendredi : de 08h30 à 11h15-de 13h00 à 16h15
+
+  -  Être rappelé(e)
+
+    [] Service Gratuit
+
+  - []
+    Les informateurs qui vous répondent appartiennent au ministère chargé du travail.
+
+Textes de loi et références
+
+- 
+  Code du travail : articles L3231-2 à L3231-3
+
+  Principes du Smic
+
+- 
+  Code du travail : articles R3231-1 à D3231-3
+
+  Minoration du Smic (jeunes salariés)
+
+- 
+  Code du travail : articles R3231-4 à D3231-6
+
+  Vérification du Smic
+
+- 
+  Décret n° 2026-1082 du 25 novembre 2026 portant relèvement du salaire minimum de croissance
+
+Services en ligne et formulaires
+
+- 
+  Connaître le montant du salaire minimum en fonction de la convention collective de l’entreprise
+
+  Simulateur
+
+Questions ? Réponses !
+
+- 
+  Un ressortissant européen salarié en France a-t-il les mêmes droits qu'un salarié français ?
+
+Voir aussi
+
+- 
+  Cotisations salariales - Salarié du secteur privé
+
+  Service Public
+
+- 
+  Évolution du Smic : données annuelles de 1980 à 2026
+
+  Institut national de la statistique et des études économiques (Insee)
+
+Cette page vous a-t-elle été utile ?
+
+- []1Pas du toutCette page ne pas m'a pas du tout été utile
+- []2Un peuCette page m'a été un peu utile
+- []3MoyenCette page m'a été moyennement utile
+- []4BeaucoupCette page m'a été très utile
+- []5Parfait !Cette page m'a été parfaitement utile
+
+Cette page vous a-t-elle été utile ?
+
+- []1
+
+- []2
+
+- []3
+
+- []4
+
+- []5
+
+Pas du tout
+
+Un peu
+
+Moyen
+
+Beaucoup
+
+Parfait !
+
+L’équipe Service Public vous remercie
+
+Je vais sur la page d’accueil
+
+Masquer le message
+
+Vous avez noté 1 sur 5 : Pas du tout
+
+Vous avez noté 2 sur 5 : Un peu
+
+Vous avez noté 3 sur 5 : Moyen
+
+Vous avez noté 4 sur 5 : Beaucoup
+
+Vous avez noté 5 sur 5 : Parfait !
+
+Je fais une remarque sur cette page
+
+L’équipe Service Public vous remercie pour vos remarques utiles à l'amélioration du site.
+
+Pour des raisons de sécurité, nous ne pouvons valider ce formulaire suite à une trop longue période d’inactivité. Merci de recharger la page si vous souhaitez le soumettre à nouveau.
+
+Une erreur technique s'est produite. Merci de réessayer ultérieurement.
+
+Vos remarques pour améliorer la page
+
+La page est-elle facile à comprendre ?
+
+[]Pas du tout
+
+[]Moyen
+
+[]Parfait !
+
+L’information a-t-elle été utile ?
+
+[]Pas du tout
+
+[]Moyen
+
+[]Parfait !
+
+Avez-vous rencontré une difficulté ?
+
+Non
+
+Je ne suis  pas satisfait(e)  de cette réglementation
+
+Cette page  ne correspond pas  à ma situation
+
+Il  manque des informations 
+
+Les informations ne sont  pas claires 
+
+Il y a une erreur dans la page
+
+Envoyer vos remarques
+
+VRP : 
+
+Voyageur représentant placier
+
+Somme d'argent destinée à réparer le préjudice subi
+
+Accord écrit négocié entre les représentants syndicaux de salariés et des groupements d'employeurs. Il complète et adapte la législation du travail dans un secteur d'activité donné, souvent de façon plus favorable pour
+les salariés.
+
+VRP : 
+
+Voyageur représentant placier

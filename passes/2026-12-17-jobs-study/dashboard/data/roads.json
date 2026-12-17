@@ -138,7 +138,7 @@
   "listed": 74,
   "transcribed": 20,
   "minutes": 233,
-  "used": 15,
+  "used": 16,
   "learned": "A real visa is not a job. What matters most is an employer who really needs you and signs in the first days.",
   "missing": "Anyone on a 2026 visa, shipyard workers, women who came to work, people who came home with nothing."
  },
@@ -262,5 +262,71 @@
   "used": 17,
   "learned": "Brunei works only through BOESL. Laos has been closed since September 2026. A company's name on a Cambodia paper proves nothing.",
   "missing": "People who went through BOESL, the Vietnam welders, women."
+ },
+ {
+  "road": "Romania and Bulgaria",
+  "people": 1728,
+  "searches": 12,
+  "listed": 75,
+  "transcribed": 20,
+  "minutes": 152,
+  "used": 14,
+  "learned": "In Romania people whose work papers ended have one way back until 31 December 2026, through a new employer. Look up the employer free before you pay. In Bulgaria you have 7 working days to act after losing a job.",
+  "missing": "Anyone who came under Romania's new law, people with a year in a Bulgarian factory, women."
+ },
+ {
+  "road": "Serbia, North Macedonia, Croatia, Bosnia and neighbours",
+  "people": 7657,
+  "searches": 12,
+  "listed": 69,
+  "transcribed": 21,
+  "minutes": 158,
+  "used": 18,
+  "learned": "Bosnia and Croatia are closed in practice. Serbia depends on the labour supplier that sends you. North Macedonia is open but pays little.",
+  "missing": "People sent back at the airport, women, anyone who came home with a debt."
+ },
+ {
+  "road": "Cyprus and Malta",
+  "people": 3591,
+  "searches": 12,
+  "listed": 72,
+  "transcribed": 21,
+  "minutes": 166,
+  "used": 19,
+  "learned": "Legal work can't pay for the Cyprus student road, and the north is a trap. In Malta the first permit may cost EUR 1,200 from January 2027.",
+  "missing": "House and farm workers in Cyprus, anyone who lost a job in Malta."
+ },
+ {
+  "road": "Mauritius, Fiji, Seychelles",
+  "people": 8967,
+  "searches": 14,
+  "listed": 68,
+  "transcribed": 25,
+  "minutes": 143,
+  "used": 21,
+  "learned": "The employer must pay the cost in Mauritius. For Fiji the whole cost should never pass Tk 2.75 lakh, the High Commission says. For Seychelles ask BOESL or BMET first.",
+  "missing": "Masons telling their own pay, hotel workers, women."
+ },
+ {
+  "road": "Russia, Belarus, Kyrgyzstan, Mongolia",
+  "people": 8788,
+  "searches": 13,
+  "listed": 74,
+  "transcribed": 24,
+  "minutes": 195,
+  "used": 22,
+  "learned": "We would not go to Russia while the war lasts: some men with real visas were made to sign army contracts. The embassy's stamp protected nobody.",
+  "missing": "Women, shipyard workers, anyone sent to Belarus in 2026."
+ },
+ {
+  "road": "Spain, France, Australia",
+  "people": 30,
+  "searches": 12,
+  "listed": 68,
+  "transcribed": 21,
+  "minutes": 195,
+  "used": 16,
+  "learned": "Hold that country's own permit for a real job before you go to Spain or France. Don't borrow the fee for Australia.",
+  "missing": "Women telling their own story, refused students, anyone with a lawful work visa."
  }
 ]

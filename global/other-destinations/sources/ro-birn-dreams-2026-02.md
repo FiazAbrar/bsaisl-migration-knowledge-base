@@ -1,5 +1,3 @@
-(Text only. Lines marked [cut] were left out: they could help someone travel, stay or work against the law.)
-
 [Back to BalkanInsight](https://balkaninsight.com)[About](https://balkaninsight.com/about-birn/)[Premium Subscription](https://balkaninsight.com/premium-subscription/)[Newsletters](https://balkaninsight.com/newsletters/)[Contact](https://balkaninsight.com/contact-us/)
 
 Follow us
@@ -154,7 +152,7 @@ However, when confronted with Rafi’s work permit, Cimpan threatened to call th
 
 In Italy, Rafi applied for asylum, a process that can drag on for years. At the time of publication, he was working without a contract in a restaurant in Rome.
 
-“If I had found the job they promised me, I would have stayed in Romania,” he said. “But I had only two months left when I decided to move to Italy. At that point, if I didn’t find work, I would become illegal. [cut]”
+“If I had found the job they promised me, I would have stayed in Romania,” he said. “But I had only two months left when I decided to move to Italy. At that point, if I didn’t find work, I would become illegal. Being illegal in Romania is terrible; you don’t even have the option to apply for asylum. Romania had just entered Schengen, and I didn’t even know how asylum worked or anything like that. That’s why I left.”
 
 Professor Silvia Tabusca, director of the Centre for Migration and Human Rights at the Romanian-American University, said such exploitation “would not be possible without some degree of political involvement, at least at the local level”.
 
@@ -210,11 +208,11 @@ The fine for employers who hire undocumented workers is up to 2,000 euros per em
 
 His 90 days up, Vinith was effectively illegal; he approached a lawyer, who asked for a fee of 2,000 euros, a sum he could ill afford.
 
-[cut]
+Instead, Vinith borrowed 2,000 euros from a friend of his father in Italy, topped it up with his own savings and sold some jewellery in Sri Lanka, raising 4,400 euros for a trafficker to smuggle him out of Romania. In 2022, the country had yet to join the EU’s borderless Schengen zone.
 
-[cut]
+“Emotionally and mentally, it was the first time I felt like I was living a nightmare,” he said. “I had never done anything so risky in my life. If they caught me, I would be deported.”
 
-[cut]
+He crossed into Hungary, hidden under a mattress in the back of a truck, and made his way to Milan, where he spoke to BIRN. After two years barely scraping together enough money to live on, Vinith decided to return to his wife in Sri Lanka.
 
 ## **Asylum in Romania not an option**
 
@@ -228,7 +226,7 @@ Also from Sri Lanka, 46-year-old Chaminda arrived in Romania to work in a wareho
 
 Six months later, however, the company was behind on wages and ceased operating, leaving Chaminda jobless and on a 90-day deadline to find new work and obtain a new permit.
 
-[cut]
+Unable to afford a trafficker, Chaminda found his own way into Hungary and eventually Italy. As in the case of Vinith, it was 2022.
 
 **From pillar to post**
 
@@ -236,7 +234,7 @@ According to Eurostat data, between 2021 – when Romania first opened its doors
 
 In the period 2015-2020 there were just 211 such requests; between 2021 and 2024, France sent Romania 5,294 such requests, Germany 6,412 and Austria 5,409.
 
-[cut]
+“My last job in Romania was in a city near the border, so I started researching how to cross into Hungary,” said Chaminda. “I found a river and checked where it went. It flowed through Hungary and several other countries. I followed the river until I reached a big road, like a highway, and I got on a bus. That’s how I got here, to Italy.”
 
 Madalina Petre, a legal expert specialising in recruitment and migration-related bureaucracy, told BIRN: “Many times, the bundle of papers sent to secure a visa interview at the embassy includes a work contract that is different from the one that migrants sign upon arrival in Romania. And often that contract mentions a much higher salary. On top of that, agencies in their home countries tell them the gross wage but never mention anything about Romania’s taxes.”
 
@@ -252,17 +250,17 @@ The GII says returns are a last resort and “strictly administrative”.
 
 Badescu disputed this, saying: “In fact, it’s practically the only thing they do once someone falls into illegality.”
 
-[cut]
+Chaminda ended up in the coastal town of Sorrento, southwestern Italy, where he had a friend.
 
-[cut]
+“There are many restaurants there and some people work illegally there,” he said. “In big hotels they only hire documented workers, but in smaller, less-known areas, you can easily find illegal work.”
 
 [Italy’s National Institute of Statistics](https://quifinanza.it/lavoro/economia-non-osservata-istat-2025/933617/) estimates that in 2023, more than three million people, migrants as well as Italian nationals, were working illegally in Italy.
 
-[cut]
+Eventually, Chaminda was able to apply for asylum and, with his papers in order, find legal work in a restaurant.
 
-[cut]
+“I work here with a contract, and I now have everything,” he said.
 
-[cut]
+With a mortgage to pay in Sri Lanka, he said he has no intention of returning home regardless of whether or not he is granted asylum, knowing that he still has to earn the money to pay back the bank.
 
 “The EU cannot stop this because the EU is the one inviting illegal people to the country,” said Sirajul Amin, administrator of HCM Infinity, a major Bangladeshi recruitment agency with branches in Albania, Romania, Serbia and Montenegro. “Why? First of all – cheap labour, so they can exploit the workers; secondly – no need to pay taxes; thirdly – the government doesn’t need to take care of these people.”
 
@@ -274,7 +272,7 @@ In 2024, Romanian investigative media outlet [Rise Project](https://www.riseproj
 
 In October 2025, [investigative outlet Snoop](https://snoop.ro/retele-locale-escrocheaza-muncitori-asiatici-in-romania-si-ii-lasa-in-ilegalitate/) reported that trafficking and fraud networks disguised as recruitment agencies are charging migrants for their ‘services’, promising work permits but then sabotaging their applications, knowing that an undocumented migrant will find it nearly impossible to secure justice in court.
 
-Hiring a lawyer costs upwards of 1,500 euros and many simply take the money to open a case and then abandon it. [cut]
+Hiring a lawyer costs upwards of 1,500 euros and many simply take the money to open a case and then abandon it. The court process can take years, during which the migrant must live in hiding to avoid deportation and can only work in the grey economy.
 
 *\*The names of the migrant workers quoted in this article have been changed to protect their identities.*
 

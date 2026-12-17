@@ -1,0 +1,151 @@
+[](https://en.bonikbarta.com/cdn-cgi/content?id=8JmBIDdqj4Nr6odiL.ZqYOC7d7xS0lCBf2lkhbDsMuc-1797512576.1237285-1.2.1.1-fCPpfuWTBRx.zSIrZrLIHJSFOoJy0l4XObIuax.15_.RbWJsRrMZTEiOsnckgOq7)
+
+[](/)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iY3VycmVudENvbG9yIiBjbGFzcz0iYmkgYmktYm9keS10ZXh0IGZsZXgtc2hyaW5rLTAgc2l6ZS00IiB2aWV3Ym94PSIwIDAgMTYgMTYiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgLjVBLjUuNSAwIDAgMSAuNSAwaDRhLjUuNSAwIDAgMSAwIDFoLTRBLjUuNSAwIDAgMSAwIC41bTAgMkEuNS41IDAgMCAxIC41IDJoN2EuNS41IDAgMCAxIDAgMWgtN2EuNS41IDAgMCAxLS41LS41bTkgMGEuNS41IDAgMCAxIC41LS41aDVhLjUuNSAwIDAgMSAwIDFoLTVhLjUuNSAwIDAgMS0uNS0uNW0tOSAyQS41LjUgMCAwIDEgLjUgNGgzYS41LjUgMCAwIDEgMCAxaC0zYS41LjUgMCAwIDEtLjUtLjVtNSAwYS41LjUgMCAwIDEgLjUtLjVoNWEuNS41IDAgMCAxIDAgMWgtNWEuNS41IDAgMCAxLS41LS41bTcgMGEuNS41IDAgMCAxIC41LS41aDNhLjUuNSAwIDAgMSAwIDFoLTNhLjUuNSAwIDAgMS0uNS0uNW0tMTIgMkEuNS41IDAgMCAxIC41IDZoNmEuNS41IDAgMCAxIDAgMWgtNmEuNS41IDAgMCAxLS41LS41bTggMGEuNS41IDAgMCAxIC41LS41aDVhLjUuNSAwIDAgMSAwIDFoLTVhLjUuNSAwIDAgMS0uNS0uNW0tOCAyQS41LjUgMCAwIDEgLjUgOGg1YS41LjUgMCAwIDEgMCAxaC01YS41LjUgMCAwIDEtLjUtLjVtNyAwYS41LjUgMCAwIDEgLjUtLjVoN2EuNS41IDAgMCAxIDAgMWgtN2EuNS41IDAgMCAxLS41LS41bS03IDJhLjUuNSAwIDAgMSAuNS0uNWg4YS41LjUgMCAwIDEgMCAxaC04YS41LjUgMCAwIDEtLjUtLjVtMCAyYS41LjUgMCAwIDEgLjUtLjVoNGEuNS41IDAgMCAxIDAgMWgtNGEuNS41IDAgMCAxLS41LS41bTAgMmEuNS41IDAgMCAxIC41LS41aDJhLjUuNSAwIDAgMSAwIDFoLTJhLjUuNSAwIDAgMS0uNS0uNSIgLz48L3N2Zz4=)
+
+[E-paper](https://epaper.bonikbarta.com/) [বাংলা](https://www.bonikbarta.com)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iaHMtZHJvcGRvd24tb3Blbjpyb3RhdGUtMTgwIHNpemUtNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdib3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJtNiA5IDYgNiA2LTYiIC8+PC9zdmc+)
+
+[![](/icons/facebook.svg)](https://www.facebook.com/dailybonikbarta "Facebook") [![](/icons/youtube.svg)](https://www.youtube.com/@DailyBonikbartanews/ "YouTube") [![](/icons/x.svg)](https://x.com/bonikbartadaily/ "X") [![](/icons/instagram.svg)](https://www.instagram.com/dailybonikbarta/ "Instagram")
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iY3VycmVudENvbG9yIiBjbGFzcz0iYmkgYmktYm9keS10ZXh0IGZsZXgtc2hyaW5rLTAgc2l6ZS00IiB2aWV3Ym94PSIwIDAgMTYgMTYiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgLjVBLjUuNSAwIDAgMSAuNSAwaDRhLjUuNSAwIDAgMSAwIDFoLTRBLjUuNSAwIDAgMSAwIC41bTAgMkEuNS41IDAgMCAxIC41IDJoN2EuNS41IDAgMCAxIDAgMWgtN2EuNS41IDAgMCAxLS41LS41bTkgMGEuNS41IDAgMCAxIC41LS41aDVhLjUuNSAwIDAgMSAwIDFoLTVhLjUuNSAwIDAgMS0uNS0uNW0tOSAyQS41LjUgMCAwIDEgLjUgNGgzYS41LjUgMCAwIDEgMCAxaC0zYS41LjUgMCAwIDEtLjUtLjVtNSAwYS41LjUgMCAwIDEgLjUtLjVoNWEuNS41IDAgMCAxIDAgMWgtNWEuNS41IDAgMCAxLS41LS41bTcgMGEuNS41IDAgMCAxIC41LS41aDNhLjUuNSAwIDAgMSAwIDFoLTNhLjUuNSAwIDAgMS0uNS0uNW0tMTIgMkEuNS41IDAgMCAxIC41IDZoNmEuNS41IDAgMCAxIDAgMWgtNmEuNS41IDAgMCAxLS41LS41bTggMGEuNS41IDAgMCAxIC41LS41aDVhLjUuNSAwIDAgMSAwIDFoLTVhLjUuNSAwIDAgMS0uNS0uNW0tOCAyQS41LjUgMCAwIDEgLjUgOGg1YS41LjUgMCAwIDEgMCAxaC01YS41LjUgMCAwIDEtLjUtLjVtNyAwYS41LjUgMCAwIDEgLjUtLjVoN2EuNS41IDAgMCAxIDAgMWgtN2EuNS41IDAgMCAxLS41LS41bS03IDJhLjUuNSAwIDAgMSAuNS0uNWg4YS41LjUgMCAwIDEgMCAxaC04YS41LjUgMCAwIDEtLjUtLjVtMCAyYS41LjUgMCAwIDEgLjUtLjVoNGEuNS41IDAgMCAxIDAgMWgtNGEuNS41IDAgMCAxLS41LS41bTAgMmEuNS41IDAgMCAxIC41LS41aDJhLjUuNSAwIDAgMSAwIDFoLTJhLjUuNSAwIDAgMS0uNS0uNSIgLz48L3N2Zz4=)
+
+[](/)
+
+![home](../favicon.webp)
+
+Thursday, December 17, 2026
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iZmxleC1zaHJpbmstMCBzaXplLTQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Ym94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEyIDNhNiA2IDAgMCAwIDkgOSA5IDkgMCAxIDEtOS05WiIgLz48L3N2Zz4=)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iZmxleC1zaHJpbmstMCBzaXplLTQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Ym94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iNCI+PC9jaXJjbGU+PHBhdGggZD0iTTEyIDhhMiAyIDAgMSAwIDQgNCIgLz48cGF0aCBkPSJNMTIgMnYyIiAvPjxwYXRoIGQ9Ik0xMiAyMHYyIiAvPjxwYXRoIGQ9Im00LjkzIDQuOTMgMS40MSAxLjQxIiAvPjxwYXRoIGQ9Im0xNy42NiAxNy42NiAxLjQxIDEuNDEiIC8+PHBhdGggZD0iTTIgMTJoMiIgLz48cGF0aCBkPSJNMjAgMTJoMiIgLz48cGF0aCBkPSJtNi4zNCAxNy42Ni0xLjQxIDEuNDEiIC8+PHBhdGggZD0ibTE5LjA3IDQuOTMtMS40MSAxLjQxIiAvPjwvc3ZnPg==)
+
+[![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iY3VycmVudENvbG9yIiBjbGFzcz0iYmkgYmktc2VhcmNoIiB2aWV3Ym94PSIwIDAgMTYgMTYiPjxwYXRoIGQ9Ik0xMS43NDIgMTAuMzQ0YTYuNSA2LjUgMCAxIDAtMS4zOTcgMS4zOThoLS4wMDFxLjA0NC4wNi4wOTguMTE1bDMuODUgMy44NWExIDEgMCAwIDAgMS40MTUtMS40MTRsLTMuODUtMy44NWExIDEgMCAwIDAtLjExNS0uMXpNMTIgNi41YTUuNSA1LjUgMCAxIDEtMTEgMCA1LjUgNS41IDAgMCAxIDExIDAiIC8+PC9zdmc+)](/search) [](https://epaper.bonikbarta.com)
+
+![home](../epaper.png)
+
+[BN](https://www.bonikbarta.com)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iaHMtY29sbGFwc2Utb3BlbjpoaWRkZW4gZmxleC1zaHJpbmstMCBzaXplLTQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Ym94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGxpbmUgeDE9IjMiIHgyPSIyMSIgeTE9IjYiIHkyPSI2Ij48L2xpbmU+PGxpbmUgeDE9IjMiIHgyPSIyMSIgeTE9IjEyIiB5Mj0iMTIiPjwvbGluZT48bGluZSB4MT0iMyIgeDI9IjIxIiB5MT0iMTgiIHkyPSIxOCI+PC9saW5lPjwvc3ZnPg==) ![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iaHMtY29sbGFwc2Utb3BlbjpibG9jayBoaWRkZW4gZmxleC1zaHJpbmstMCBzaXplLTQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Ym94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTE4IDYgNiAxOCIgLz48cGF0aCBkPSJtNiA2IDEyIDEyIiAvPjwvc3ZnPg==)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iZmxleC1zaHJpbmstMCBzaXplLTQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiB2aWV3Ym94PSIwIDAgMjQgMjQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0ibTYgOSA2IDYgNi02IiAvPjwvc3ZnPg==)
+
+1.  [![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iY3VycmVudENvbG9yIiBjbGFzcz0iYmkgYmktYm9va21hcmsgc2hyaW5rLTAgbWUtMS41IHNpemUtNSIgdmlld2JveD0iMCAwIDE2IDE2Ij48cGF0aCBkPSJNMiAyYTIgMiAwIDAgMSAyLTJoOGEyIDIgMCAwIDEgMiAydjEzLjVhLjUuNSAwIDAgMS0uNzc3LjQxNkw4IDEzLjEwMWwtNS4yMjMgMi44MTVBLjUuNSAwIDAgMSAyIDE1LjV6bTItMWExIDEgMCAwIDAtMSAxdjEyLjU2Nmw0LjcyMy0yLjQ4MmEuNS41IDAgMCAxIC41NTQgMEwxMyAxNC41NjZWMmExIDEgMCAwIDAtMS0xeiIgLz48L3N2Zz4=) Bangladesh](/bangladesh)
+
+## Five agencies sent nearly half of Bangladesh’s Russia-bound workers
+
+*BMET data show 8,247 Bangladeshis went to Russia between 2024 and June 2026*
+
+[Shafiqul Islam](/sources/7mWxZaf8NHyg1MRS)
+
+Publish: Saturday August 8 2026, 18:24 ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iY3VycmVudENvbG9yIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgY2xhc3M9ImJpIGJpLWFycm93LWRvd24tdXAgaW5saW5lLWJsb2NrIHNpemUtMyBtcy0xIHByaW50OmhpZGRlbiIgdmlld2JveD0iMCAwIDE2IDE2Ij48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xMS41IDE1YS41LjUgMCAwIDAgLjUtLjVWMi43MDdsMy4xNDYgMy4xNDdhLjUuNSAwIDAgMCAuNzA4LS43MDhsLTQtNGEuNS41IDAgMCAwLS43MDggMGwtNCA0YS41LjUgMCAxIDAgLjcwOC43MDhMMTEgMi43MDdWMTQuNWEuNS41IDAgMCAwIC41LjVtLTctMTRhLjUuNSAwIDAgMSAuNS41djExLjc5M2wzLjE0Ni0zLjE0N2EuNS41IDAgMCAxIC43MDguNzA4bC00IDRhLjUuNSAwIDAgMS0uNzA4IDBsLTQtNGEuNS41IDAgMCAxIC43MDgtLjcwOEw0IDEzLjI5M1YxLjVhLjUuNSAwIDAgMSAuNS0uNSIgLz48L3N2Zz4=)
+
+[](https://facebook.com/sharer/sharer.php?u=http://en.bonikbarta.com/bangladesh/DxItZXhvVloXL0VS/&quote=Five%20agencies%20sent%20nearly%20half%20of%20Bangladesh%E2%80%99s%20Russia-bound%20workers)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTE4Ljc3IDcuNDZIMTQuNXYtMS45YzAtLjkuNi0xLjEgMS0xLjFoM1YuNWgtNC4zM0MxMC4yNC41IDkuNSAzLjQ0IDkuNSA1LjMydjIuMTVoLTN2NGgzdjEyaDV2LTEyaDMuODVsLjQyLTR6IiAvPjwvc3ZnPg==)
+
+[](https://x.com/intent/tweet/?text=Five%20agencies%20sent%20nearly%20half%20of%20Bangladesh%E2%80%99s%20Russia-bound%20workers&hashtags=&via=&related=&url=http://en.bonikbarta.com/bangladesh/DxItZXhvVloXL0VS/)
+
+![](data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjUiIGhlaWdodD0iMjMiIHZpZXdib3g9IjAgMCAyNSAyMyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTkuMzggMC42MjI4MDNIMjMuMDZMMTQuOTggOS43OTQ4MUwyNC40MiAyMi4yMzY4SDE3LjAxMkwxMS4yMTIgMTQuNjc1OUw0LjU3MTk5IDIyLjIzNjhIMC44OTE5ODdMOS40NTE5OSAxMi40MjY4TDAuNDExOTg3IDAuNjIyODAzSDguMDAzOTlMMTMuMjQ0IDcuNTI5NzJMMTkuMzggMC42MjI4MDNaTTE4LjA5MiAyMC4wODM0SDIwLjEzMkw2LjkzMTk5IDIuNjk2NDdINC43Mzk5OUwxOC4wOTIgMjAuMDgzNFoiIGZpbGw9IndoaXRlIiAvPjwvc3ZnPg==)
+
+[](whatsapp://send?text=Five%20agencies%20sent%20nearly%20half%20of%20Bangladesh%E2%80%99s%20Russia-bound%20workers%20http://en.bonikbarta.com/bangladesh/DxItZXhvVloXL0VS/)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTIwLjEgMy45QzE3LjkgMS43IDE1IC41IDEyIC41IDUuOC41LjcgNS42LjcgMTEuOWMwIDIgLjUgMy45IDEuNSA1LjZMLjYgMjMuNGw2LTEuNmMxLjYuOSAzLjUgMS4zIDUuNCAxLjMgNi4zIDAgMTEuNC01LjEgMTEuNC0xMS40LS4xLTIuOC0xLjItNS43LTMuMy03Ljh6TTEyIDIxLjRjLTEuNyAwLTMuMy0uNS00LjgtMS4zbC0uNC0uMi0zLjUgMSAxLTMuNEw0IDE3Yy0xLTEuNS0xLjQtMy4yLTEuNC01LjEgMC01LjIgNC4yLTkuNCA5LjQtOS40IDIuNSAwIDQuOSAxIDYuNyAyLjggMS44IDEuOCAyLjggNC4yIDIuOCA2LjctLjEgNS4yLTQuMyA5LjQtOS41IDkuNHptNS4xLTcuMWMtLjMtLjEtMS43LS45LTEuOS0xLS4zLS4xLS41LS4xLS43LjEtLjIuMy0uOCAxLS45IDEuMS0uMi4yLS4zLjItLjYuMXMtMS4yLS41LTIuMy0xLjRjLS45LS44LTEuNC0xLjctMS42LTItLjItLjMgMC0uNS4xLS42cy4zLS4zLjQtLjVjLjItLjEuMy0uMy40LS41LjEtLjIgMC0uNCAwLS41QzEwIDkgOS4zIDcuNiA5IDdjLS4xLS40LS40LS4zLS41LS4zaC0uNnMtLjQuMS0uNy4zYy0uMy4zLTEgMS0xIDIuNHMxIDIuOCAxLjEgM2MuMS4yIDIgMy4xIDQuOSA0LjMuNy4zIDEuMi41IDEuNi42LjcuMiAxLjMuMiAxLjguMS42LS4xIDEuNy0uNyAxLjktMS4zLjItLjcuMi0xLjIuMi0xLjMtLjEtLjMtLjMtLjQtLjYtLjV6IiAvPjwvc3ZnPg==)
+
+[](https://telegram.me/share/url?text=Five%20agencies%20sent%20nearly%20half%20of%20Bangladesh%E2%80%99s%20Russia-bound%20workers&url=http://en.bonikbarta.com/bangladesh/DxItZXhvVloXL0VS/)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTS43MDcgOC40NzVDLjI3NSA4LjY0IDAgOS41MDggMCA5LjUwOHMuMjg0Ljg2Ny43MTggMS4wM2w1LjA5IDEuODk3IDEuOTg2IDYuMzhhMS4xMDIgMS4xMDIgMCAwIDAgMS43NS41MjdsMi45Ni0yLjQxYS40MDUuNDA1IDAgMCAxIC40OTQtLjAxM2w1LjM0IDMuODdhMS4xIDEuMSAwIDAgMCAxLjA0Ni4xMzUgMS4xIDEuMSAwIDAgMCAuNjgyLS44MDNsMy45MS0xOC43OTVBMS4xMDIgMS4xMDIgMCAwIDAgMjIuNS4wNzVMLjcwNiA4LjQ3NXoiIC8+PC9zdmc+)
+
+[](https://www.linkedin.com/sharing/share-offsite/?url=http://en.bonikbarta.com/bangladesh/DxItZXhvVloXL0VS/)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTYuNSAyMS41aC01di0xM2g1djEzek00IDYuNUMyLjUgNi41IDEuNSA1LjMgMS41IDRzMS0yLjQgMi41LTIuNGMxLjYgMCAyLjUgMSAyLjYgMi41IDAgMS40LTEgMi41LTIuNiAyLjV6bTExLjUgNmMtMSAwLTIgMS0yIDJ2N2gtNXYtMTNoNVYxMHMxLjYtMS41IDQtMS41YzMgMCA1IDIuMiA1IDYuM3Y2LjdoLTV2LTdjMC0xLTEtMi0yLTJ6IiAvPjwvc3ZnPg==)
+
+[](/cdn-cgi/l/email-protection#bf80cccaddd5dadccb82f9d6c9da9a8d8fded8dad1dcd6dacc9a8d8fccdad1cb9a8d8fd1dadecdd3c69a8d8fd7ded3d99a8d8fd0d99a8d8ffdded1d8d3dedbdaccd79afa8d9a878f9a8686cc9a8d8fedcaccccd6de92ddd0cad1db9a8d8fc8d0cdd4dacdcc99ded2cf84ddd0dbc682efcdd6c9decbda9a8d8fcddadccdcad6cbdacdcc9a8d8fd9dedcda9a8d8fded3d3dad8decbd6d0d1cc9a8d8fd0d99a8d8fdbd6c9dacdcbd6d1d89a8d8fdcd6c9d6d3d6ded19a8d8fc8d0cdd4dacdcc9a8d8fd6d1cbd09a8d8fdcd0d2dddecb9a8d8fded9cbdacd9a8d8fcfcdd0d2d6ccd6d1d89a8d8fdcd0d1cccbcdcadccbd6d0d19a8d8fded1db9a8d8fd0cbd7dacd9a8d8fd5d0ddcc919a8d8fd7cbcbcf859090dad191ddd0d1d6d4dddecdcbde91dcd0d290ddded1d8d3dedbdaccd790fbc7f6cbe5e7d7c9e9d3d0e7f38fe9ec90)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTIyIDRIMkMuOSA0IDAgNC45IDAgNnYxMmMwIDEuMS45IDIgMiAyaDIwYzEuMSAwIDItLjkgMi0yVjZjMC0xLjEtLjktMi0yLTJ6TTcuMjUgMTQuNDNsLTMuNSAyYy0uMDguMDUtLjE3LjA3LS4yNS4wNy0uMTcgMC0uMzQtLjEtLjQzLS4yNS0uMTQtLjI0LS4wNi0uNTUuMTgtLjY4bDMuNS0yYy4yNC0uMTQuNTUtLjA2LjY4LjE4LjE0LjI0LjA2LjU1LS4xOC42OHptNC43NS4wN2MtLjEgMC0uMi0uMDMtLjI3LS4wOGwtOC41LTUuNWMtLjIzLS4xNS0uMy0uNDYtLjE1LS43LjE1LS4yMi40Ni0uMy43LS4xNEwxMiAxMy40bDguMjMtNS4zMmMuMjMtLjE1LjU0LS4wOC43LjE1LjE0LjIzLjA3LjU0LS4xNi43bC04LjUgNS41Yy0uMDguMDQtLjE3LjA3LS4yNy4wN3ptOC45MyAxLjc1Yy0uMS4xNi0uMjYuMjUtLjQzLjI1LS4wOCAwLS4xNy0uMDItLjI1LS4wN2wtMy41LTJjLS4yNC0uMTMtLjMyLS40NC0uMTgtLjY4cy40NC0uMzIuNjgtLjE4bDMuNSAyYy4yNC4xMy4zMi40NC4xOC42OHoiIC8+PC9zdmc+)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iY3VycmVudENvbG9yIiBjbGFzcz0iYmkgYmktcGx1cy1jaXJjbGUgc2l6ZS1bMThweF0iIHZpZXdib3g9IjAgMCAxNiAxNiI+PHBhdGggZD0iTTggMTVBNyA3IDAgMSAxIDggMWE3IDcgMCAwIDEgMCAxNG0wIDFBOCA4IDAgMSAwIDggMGE4IDggMCAwIDAgMCAxNiIgLz48cGF0aCBkPSJNOCA0YS41LjUgMCAwIDEgLjUuNXYzaDNhLjUuNSAwIDAgMSAwIDFoLTN2M2EuNS41IDAgMCAxLTEgMHYtM2gtM2EuNS41IDAgMCAxIDAtMWgzdi0zQS41LjUgMCAwIDEgOCA0IiAvPjwvc3ZnPg==)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iY3VycmVudENvbG9yIiBjbGFzcz0iYmkgYmktZGFzaC1jaXJjbGUgc2l6ZS1bMThweF0iIHZpZXdib3g9IjAgMCAxNiAxNiI+PHBhdGggZD0iTTggMTVBNyA3IDAgMSAxIDggMWE3IDcgMCAwIDEgMCAxNG0wIDFBOCA4IDAgMSAwIDggMGE4IDggMCAwIDAgMCAxNiIgLz48cGF0aCBkPSJNNCA4YS41LjUgMCAwIDEgLjUtLjVoN2EuNS41IDAgMCAxIDAgMWgtN0EuNS41IDAgMCAxIDQgOCIgLz48L3N2Zz4=)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgZmlsbD0iY3VycmVudENvbG9yIiBjbGFzcz0iYmkgYmktcHJpbnRlciBzaXplLVsxOHB4XSIgdmlld2JveD0iMCAwIDE2IDE2Ij48cGF0aCBkPSJNMi41IDhhLjUuNSAwIDEgMCAwLTEgLjUuNSAwIDAgMCAwIDEiIC8+PHBhdGggZD0iTTUgMWEyIDIgMCAwIDAtMiAydjJIMmEyIDIgMCAwIDAtMiAydjNhMiAyIDAgMCAwIDIgMmgxdjFhMiAyIDAgMCAwIDIgMmg2YTIgMiAwIDAgMCAyLTJ2LTFoMWEyIDIgMCAwIDAgMi0yVjdhMiAyIDAgMCAwLTItMmgtMVYzYTIgMiAwIDAgMC0yLTJ6TTQgM2ExIDEgMCAwIDEgMS0xaDZhMSAxIDAgMCAxIDEgMXYySDR6bTEgNWEyIDIgMCAwIDAtMiAydjFIMmExIDEgMCAwIDEtMS0xVjdhMSAxIDAgMCAxIDEtMWgxMmExIDEgMCAwIDEgMSAxdjNhMSAxIDAgMCAxLTEgMWgtMXYtMWEyIDIgMCAwIDAtMi0yem03IDJ2M2ExIDEgMCAwIDEtMSAxSDVhMSAxIDAgMCAxLTEtMXYtM2ExIDEgMCAwIDEgMS0xaDZhMSAxIDAgMCAxIDEgMSIgLz48L3N2Zz4=)
+
+Private recruiters face allegations of diverting civilian workers into combat after promising construction and other jobs.
+
+A young Bangladeshi man lies in a Moscow hospital bed in pain, his body covered in wounds. He has undergone three abdominal surgeries and faces a fourth on his hip.
+
+Three months ago, Adnan, a Narayanganj native, left Bangladesh believing a construction job in Russia would secure a better life for his family. On paper, his departure on May 7 was entirely legal, cleared by the Bureau of Manpower, Employment and Training (BMET) on a valid work visa.
+
+That expectation collapsed upon arrival. Handlers transferred him to a site 1,200 kilometres from Moscow, ostensibly to complete “company formalities”. There, he was handed documents written in Russian. Unable to speak the language and without a local SIM card or internet access to run translation software, Adnan signed without understanding a word.
+
+Within a week, authorities dispatched him to a military camp. Reclassified as a recruit, he received basic training, was handed a weapon and sent straight to the frontline. Severely wounded in combat, he was evacuated to hospital, where he remains under treatment.
+
+Accounts indicate that scores of Bangladeshi workers travelling to Russia for civilian jobs face deception much like Adnan did. In one recent cohort of 30 men, every individual was tricked into fighting despite departing with valid visas for construction and other non-military sectors.
+
+BMET data show that 8,247 Bangladeshi labourers migrated to Russia between 2024 and June 2026. Annual departures surged from 1,395 in 2024 to a peak of 4,727 in 2025, before dropping to 2,125 in the first six months of 2026. BMET cleared a further 140 workers in July.
+
+Five private recruiting agencies managed nearly half of those departures in the past three years. Banna Bijoy Overseas sent the highest number, dispatching 949 workers in 2024 and 1,459 in 2025.
+
+Over the three-year period, Runway International sent 555, Noakhali Overseas 425, TS Overseas 266 and Flair Express sent 253 individuals. By contrast, the state-run Bangladesh Overseas Employment and Services Ltd (BOESEL) sent only 426 workers, all of whom remain safe in their jobs.
+
+Private agency recruits have suffered a very different fate. Recruiters allegedly tricked several thousand of these workers into combat, thrusting them onto the battlefield and triggering widespread alarm over the safety of the Russian labour market.
+
+The government has revoked the licences of three recruiting agencies — RS International, Jabal E Noor and TS Overseas Limited — and seized their security deposits for allegedly luring workers to Russian battlefields with promises of high pay and benefits. On December 9, 2025, authorities also blocked server access for Banna Bijoy Overseas, the corridor’s largest recruiter, over fraud allegations.
+
+“Jabal E Noor promised us construction work, but transferred us to a military camp within seven days of our arrival,” Adnan told *Bonik Barta* from his Moscow hospital bed.
+
+“All 30 of us in the group were sent to war. They told us nothing and took our phones away. One man managed to alert his family about the rest of us. Many have since been killed or wounded at war.”
+
+*Bonik Barta* has maintained regular contact via WhatsApp since May 2025 with Rasel Shikdar (pseudonym), speaking from a military base in the Russian-controlled Donetsk region of Ukraine. Banna Bijoy Overseas recruited Shikdar and five other Bangladeshis in November 2024 for jobs at a Chinese firm in Russia. They lost those positions after two months, whereupon brokers sold them to Russian forces as mercenaries.
+
+Shikdar said he has completed a one-year combat contract, holds a Russian passport and joined a company. The four other men who arrived with him died in the war.
+
+A representative of Ukraine’s “Prisoners of War” (POW) anonymously contacted *Bonik Barta* on WhatsApp with photographs of two Bangladeshi nationals, identified as Kamrul and Shovon. The men surrendered voluntarily to a Ukrainian unit without their passports, which handlers had confiscated before deploying them to the frontline. Both remain in Ukrainian military custody under international law. The official added that numerous other Bangladeshis are fighting for Russian forces across Ukraine.
+
+Bangladesh’s embassy in Moscow is pursuing diplomatic routes to repatriate citizens involved in the war, according to the embassy’s first secretary (labour), Mohammad Mizanur Rahman.
+
+“We have formally proposed that the Russian government add Bangladesh, like India, to the list of countries whose citizens are barred from military service,” the first secretary told *Bonik Barta*, adding that foreign ministry officials and Bangladesh’s ambassador had also raised the issue directly with Russia’s deputy defence minister.
+
+Mizanur Rahman acknowledged that contracts signed in Russian complicate legal remedies, but stressed that diplomatic efforts to secure their return remain ongoing.
+
+In a written response to *Bonik Barta* regarding civilian workers drawn into combat, the Russian embassy in Dhaka stated: “All the contracts to serve in the special military operation zone are signed with the Ministry of Defence of the Russian Federation on a voluntary basis. The applicants are provided with extensive information on the conditions of the military service.”
+
+The statement added: “Recently, the Russian Embassy has come across a growing number of allegations circulated by Bangladeshi media that some people become victims of fraud from the part of recruiting agencies. The Russian side considers that this problem falls within the authority of Bangladeshi law enforcement agencies, as it is their direct obligation to prevent and combat crime in the country.”
+
+Regarding compliance with labour laws and visa terms, the embassy stated: “Every employment visa is issued for a specific company. Before going to Russia, Bangladeshis have to sign a notary document, which states that they are not allowed to join the army and change their workplace without receiving permission from their employer and notifying the Embassy of Bangladesh in Moscow. In case a foreign migrant wants to work for another Russian company, he or she has to return to Bangladesh, and apply for employment visa once again with a new invitation.”
+
+The crisis underscores systemic vulnerabilities in pre-departure protections, recruitment transparency and overseas oversight. Md Nurul Haque, state minister for expatriates’ welfare and overseas employment, told *Bonik Barta* that embassies in high-risk destinations must now conduct physical workplace verifications before clearing further deployments.
+
+“We are identifying and acting against fraudulent operators, but closing an entire labour market over isolated irregularities is not the solution,” the state minister said. “Where legitimate opportunities exist, our focus is ensuring workers travel safely through official channels.”
+
+Editor and Publisher: Dewan Hanif Mahmud
+
+BDBL Building (Level 17), 12 Kazi Nazrul Islam Avenue, Kawran Bazar, Dhaka-1215
+
+News & Editorial Department: Phone: 55014301-06, E-mail: [\[email protected\]](/cdn-cgi/l/email-protection), [\[email protected\]](/cdn-cgi/l/email-protection) (Online)
+
+Advertising and Circulation Department: Phone: 55014308-14, Fax: 55014315
+
+### আরও
+
+[](/)
+
+Editor & Publisher: Dewan Hanif Mahmud
+
+BDBL Building (Level 17), 12 Kazi Nazrul Islam Avenue, Karwan Bazar, Dhaka-1215
+
+News & Editorial Department: Phone: 55014301-06, E-mail: [\[email protected\]](/cdn-cgi/l/email-protection), [\[email protected\]](/cdn-cgi/l/email-protection) (Online)
+
+Advertising and Circulation Department: Phone: 55014308-14, Fax: 55014315
+
+[![](/icons/facebook.svg)](https://www.facebook.com/dailybonikbarta "Facebook") [![](/icons/youtube.svg)](https://www.youtube.com/@DailyBonikbartanews/ "YouTube") [![](/icons/x.svg)](https://x.com/bonikbartadaily/ "X") [![](/icons/instagram.svg)](https://www.instagram.com/dailybonikbarta/ "Instagram")
+
+Copyright © 2011-2026 Bonik Barta
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmVyc2lvbj0iMS4yIiBpZD0idXAtYXJyb3ciPjxwYXRoIGQ9Ik0xMiAyMWMtMS42NTQgMC0zLTEuMzQ2LTMtM3YtNC43NjRjLTEuMTQzIDEuMDI0LTMuMDI1Ljk3OS00LjEyMS0uMTE1YTMuMDAyIDMuMDAyIDAgMCAxIDAtNC4yNDJMMTIgMS43NThsNy4xMjEgNy4xMjFhMy4wMDIgMy4wMDIgMCAwIDEgMCA0LjI0MmMtMS4wOTQgMS4wOTUtMi45NzkgMS4xNC00LjEyMS4xMTVWMThjMCAxLjY1NC0xLjM0NiAzLTMgM3pNMTEgOC40MTRWMThhMS4wMDEgMS4wMDEgMCAwIDAgMiAwVjguNDE0bDMuMjkzIDMuMjkzYTEuMDIzIDEuMDIzIDAgMCAwIDEuNDE0IDAgLjk5OS45OTkgMCAwIDAgMC0xLjQxNEwxMiA0LjU4NmwtNS43MDcgNS43MDdhLjk5OS45OTkgMCAwIDAgMCAxLjQxNCAxLjAyMyAxLjAyMyAwIDAgMCAxLjQxNCAwTDExIDguNDE0eiIgLz48L3N2Zz4=)
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0idy02IGgtNiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiBmaWxsPSJub25lIiB2aWV3Ym94PSIwIDAgMjQgMjQiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiPjxwYXRoIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTYgMThMMTggNk02IDZsMTIgMTIiIC8+PC9zdmc+)
+
+Close ![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0ic2hyaW5rLTAgc2l6ZS00IiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld2JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xOCA2IDYgMTgiIC8+PHBhdGggZD0ibTYgNiAxMiAxMiIgLz48L3N2Zz4=)

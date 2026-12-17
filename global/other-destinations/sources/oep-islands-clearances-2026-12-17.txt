@@ -1,0 +1,29 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR MAURITIUS, FIJI AND SEYCHELLES, BY YEAR AND JOB NAME
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026. Added up from the saved monthly counts (passes/2026-12-17-jobs-study/map/clearances.csv). December 2026 is counted to the 16th. Job names that differ only in capital letters are added together.
+
+A clearance is permission to leave. It doesn't show that the person flew, what work they found or what they earned.
+
+## Mauritius
+
+Cleared for Mauritius: 2023: 1,189; 2024: 7; 2025: 31; 1 January to 16 December 2026: 3,841.
+Mauritius 2026, women: 99. 2026, men: 3,742.
+Mauritius 2026, biggest job names: machine operator 799; mason 266; mason grade 2 153; bakery product stacker 122; carpenter (a grade) 111; dry cleaner 108; shelf filler 102; baker 100; bakery operator 73; coiling machine operator 53; sewing equipment operator 50; labour 49; field crop workers 48; cabinet maker,installer 46.
+Mauritius 2026, added by words in the job name: names with "mason": 511; names with "bak", "bread" or "pastry" (bakery): 330; names with "carpent": 158; names with "farm", "agri" or "crop": 141; names with "clean": 143; names with "shop", "sales", "shelf" or "store": 130; names with "waiter", "hotel", "housekeep", "house keep", "cook", "chef", "kitchen" or "room": 53.
+Mauritius by month: 2025-07: 0; 2025-08: 0; 2025-09: 0; 2025-10: 1; 2025-11: 8; 2025-12: 22; 2026-01: 65; 2026-02: 38; 2026-03: 76; 2026-04: 482; 2026-05: 550; 2026-06: 329; 2026-07: 539; 2026-08: 251; 2026-09: 385; 2026-10: 276; 2026-11: 502; 2026-12: 348.
+
+## Fiji
+
+Cleared for Fiji: 2023: 1,210; 2024: 1,879; 2025: 1,628; 1 January to 16 December 2026: 3,774.
+Fiji 2026, women: 13. 2026, men: 3,761.
+Fiji 2026, biggest job names: mason 578; carpenter 361; block layer 142; welding 131; joiner 114; bus driver 102; diesel mechanic 101; electrician 74; carpenter (a grade) 69; driver 59; a casual worker 57; finish carpenter 52; painter 52; steel fixer 52.
+Fiji 2026, added by words in the job name: names with "mason": 670; names with "bak", "bread" or "pastry" (bakery): 21; names with "carpent": 533; names with "farm", "agri" or "crop": 91; names with "clean": 12; names with "shop", "sales", "shelf" or "store": 40; names with "waiter", "hotel", "housekeep", "house keep", "cook", "chef", "kitchen" or "room": 45.
+Fiji by month: 2025-07: 153; 2025-08: 61; 2025-09: 63; 2025-10: 107; 2025-11: 259; 2025-12: 311; 2026-01: 132; 2026-02: 345; 2026-03: 273; 2026-04: 257; 2026-05: 343; 2026-06: 279; 2026-07: 260; 2026-08: 256; 2026-09: 472; 2026-10: 363; 2026-11: 474; 2026-12: 320.
+
+## Seychelles
+
+Cleared for Seychelles: 2023: 647; 2024: 871; 2025: 1,143; 1 January to 16 December 2026: 1,352.
+Seychelles 2026, women: 6. 2026, men: 1,346.
+Seychelles 2026, biggest job names: mason 274; carpenter 153; farm worker 119; steel fixer 39; farmer 32; a casual worker 24; shuttering carpenter 23; mason helper 20; driver 19; mason (bricks) 17; care taker 17; cook 16; worker 16; assistant mason 14.
+Seychelles 2026, added by words in the job name: names with "mason": 355; names with "bak", "bread" or "pastry" (bakery): 18; names with "carpent": 201; names with "farm", "agri" or "crop": 152; names with "clean": 6; names with "shop", "sales", "shelf" or "store": 17; names with "waiter", "hotel", "housekeep", "house keep", "cook", "chef", "kitchen" or "room": 54.
+Seychelles by month: 2025-07: 100; 2025-08: 83; 2025-09: 135; 2025-10: 88; 2025-11: 104; 2025-12: 87; 2026-01: 103; 2026-02: 110; 2026-03: 59; 2026-04: 182; 2026-05: 59; 2026-06: 131; 2026-07: 133; 2026-08: 115; 2026-09: 148; 2026-10: 119; 2026-11: 116; 2026-12: 77.
