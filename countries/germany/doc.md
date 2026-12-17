@@ -66,7 +66,7 @@ Open, with long queues. Who you are decides the road, and the road decides how l
 
 #### Status
 
-On 17 December 2026 the German embassy in Dhaka takes applications for study, work, training, the Opportunity Card and family.
+The German embassy in Dhaka is open for study, work, training, the Opportunity Card and family applications (checked 17 December 2026).
 
 - **Students:** the old waiting list ends with 2026. All students apply on the Consular Services Portal. Nobody knows yet how long the new queue takes [GC0212, GC0032].
 - **Family:** the embassy's newest page says 12 to 16 months to process the visa, and the wait before that is extra [GD0090]. Older pages say 6 to 8 months.
