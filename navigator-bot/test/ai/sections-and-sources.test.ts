@@ -226,7 +226,8 @@ describe("AiAnswerer safeguards", () => {
     expect(last.filter((m) => m.role === "tool")).toHaveLength(2);
     const marked = (msgs: typeof last) =>
       msgs.filter(
-        (m) => m.role !== "system" && JSON.stringify(m.providerOptions ?? {}).includes("ephemeral"),
+        // On a tool message the mark sits on its last result, not on the message (see withCachePoint).
+        (m) => m.role !== "system" && JSON.stringify(m).includes("ephemeral"),
       );
     for (const p of prompts) {
       expect(marked(p)).toHaveLength(1);

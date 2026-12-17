@@ -72,6 +72,18 @@ export function tidyAnswer(text: string, lang: "en" | "bn" = "bn"): string {
 
 const CACHE_5M = { openrouter: { cacheControl: { type: "ephemeral" } } };
 
+/** A tool result without the cache mark an earlier step may have left on it. */
+function withoutMark<T>(part: T): T {
+  const { providerOptions, ...rest } = part as T & {
+    providerOptions?: { openrouter?: Record<string, unknown> };
+  };
+  if (!providerOptions?.openrouter?.cacheControl) return part;
+  const { openrouter, ...others } = providerOptions;
+  const { cacheControl: _dropped, ...kept } = openrouter;
+  const options = { ...others, ...(Object.keys(kept).length > 0 ? { openrouter: kept } : {}) };
+  return (Object.keys(options).length > 0 ? { ...rest, providerOptions: options } : rest) as T;
+}
+
 /**
  * The step's messages with one 5-minute cache point, on the newest message, so the next step reads the
  * whole conversation and the tool results so far from the cache. Earlier points are taken off: Anthropic
@@ -88,9 +100,26 @@ export function withCachePoint(messages: ModelMessage[]): ModelMessage[] {
       ...otherProviders,
       ...(Object.keys(restOpenrouter).length > 0 ? { openrouter: restOpenrouter } : {}),
     };
+    // OpenRouter sends each result of a tool message as a message of its own and copies the message's mark onto
+    // every one. With three sections opened side by side that made five marks, and the request was refused. So
+    // the mark goes on the last result alone.
+    if (i === messages.length - 1 && m.role === "tool") {
+      const content = m.content.map((part, j) => {
+        if (j < m.content.length - 1) return part;
+        const own = (part as { providerOptions?: Record<string, unknown> }).providerOptions ?? {};
+        return { ...part, providerOptions: { ...own, ...CACHE_5M } };
+      });
+      const { providerOptions: _old, ...rest } = m;
+      return {
+        ...rest,
+        ...(Object.keys(kept).length > 0 ? { providerOptions: kept } : {}),
+        content,
+      } as ModelMessage;
+    }
     if (i === messages.length - 1) return { ...m, providerOptions: { ...kept, ...CACHE_5M } } as ModelMessage;
     const { providerOptions: _old, ...rest } = m;
-    return (Object.keys(kept).length > 0 ? { ...rest, providerOptions: kept } : rest) as ModelMessage;
+    const clean = m.role === "tool" ? { ...rest, content: m.content.map(withoutMark) } : rest;
+    return (Object.keys(kept).length > 0 ? { ...clean, providerOptions: kept } : clean) as ModelMessage;
   });
 }
 
