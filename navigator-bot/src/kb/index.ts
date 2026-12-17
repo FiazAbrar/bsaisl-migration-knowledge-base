@@ -177,7 +177,18 @@ export class KnowledgeBase {
   }
 }
 
-async function loadFacts(folder: string, slug: string): Promise<Fact[]> {
+/** A CSV file's rows. Lines may end in either way, even mixed in one file, as when a tool adds rows to an old file. */
+function readRows(csv: string): Record<string, string>[] {
+  return parseCsv(csv, {
+    columns: true,
+    bom: true,
+    skip_empty_lines: true,
+    relax_column_count: true,
+    record_delimiter: ["\r\n", "\n"],
+  });
+}
+
+export async function loadFacts(folder: string, slug: string): Promise<Fact[]> {
   let factsCsv: string;
   try {
     factsCsv = await readFile(path.join(folder, "facts.csv"), "utf-8");
@@ -186,22 +197,15 @@ async function loadFacts(folder: string, slug: string): Promise<Fact[]> {
   }
   const publishers = new Map<string, string>();
   try {
-    const sources = parseCsv(await readFile(path.join(folder, "sources.csv"), "utf-8"), {
-      columns: true,
-      bom: true,
-      skip_empty_lines: true,
-      relax_column_count: true,
-    }) as Record<string, string>[];
+    const sources = readRows(await readFile(path.join(folder, "sources.csv"), "utf-8")) as Record<
+      string,
+      string
+    >[];
     for (const r of sources) publishers.set(r.url ?? "", r.publisher ?? "");
   } catch {
     // No sources.csv: facts keep an empty publisher.
   }
-  const rows = parseCsv(factsCsv, {
-    columns: true,
-    bom: true,
-    skip_empty_lines: true,
-    relax_column_count: true,
-  }) as Record<string, string>[];
+  const rows = readRows(factsCsv) as Record<string, string>[];
   return rows.map((r) => {
     if (r.id === undefined) throw new Error("facts.csv has no id column");
     return {

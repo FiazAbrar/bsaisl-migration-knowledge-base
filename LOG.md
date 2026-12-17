@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Fix: the bot couldn't read the facts of ten guides · agent for Abrar
+
+- **What went wrong:** `facts.py` added rows with one kind of line ending to files that use the other, and the bot's reader gave up on the mix. In ten guides, among them Saudi Arabia, Germany, Japan and the UAE, it lost the marks that tell an official fact from a news report or a video. Guides and answers still worked. The pull-request check said OK, because the problem was only a warning on the bot's health page.
+- **Done:** the reader takes either kind, even mixed. `facts.py` keeps a file's own kind. 46 mixed files were made consistent, with no other change. The check now fails when a `facts.csv` can't be read.
+- **Checked by:** two new tests, one of them with a broken file, and all 31 guides read again.
+
 ## 2026-12-17 · Bot: test mode removed · agent for Abrar
 
 - **Why:** without an AI key the bot quietly answered people with an old keyword search. That is worse than no answer. Abrar approved removing it.
