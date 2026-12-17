@@ -1,5 +1,5 @@
 /**
- * Turns a voice note into text with an audio model through OpenRouter (VOICE_MODEL), so people who can't type
+ * Turns a voice note into text with an audio model through OpenRouter (src/ai/models.ts), so people who can't type
  * well can speak their question. The model only writes down what was said: it never translates, summarises
  * or answers. The transcript is then handled exactly as if the person had typed it (src/voice/flow.ts,
  * src/conversation/pipeline.ts).

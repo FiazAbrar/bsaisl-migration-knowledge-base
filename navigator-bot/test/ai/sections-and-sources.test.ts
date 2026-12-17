@@ -281,7 +281,7 @@ describe("AiAnswerer safeguards", () => {
 
 describe("thinking budget", () => {
   it("is off unless LLM_REASONING_TOKENS is set", () => {
-    const base = { OPENROUTER_API_KEY: "k", LLM_MODEL: "anthropic/claude-sonnet-5.5" };
+    const base = { OPENROUTER_API_KEY: "k" };
     expect(loadConfig(base).ai.reasoningTokens).toBe(0);
     expect(loadConfig({ ...base, LLM_REASONING_TOKENS: "2000" }).ai.reasoningTokens).toBe(2000);
   });

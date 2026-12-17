@@ -1,4 +1,5 @@
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
+import { MODELS } from "../../src/ai/models.ts";
 import { audioFile, toIncoming } from "../../src/channels/handler.ts";
 import { loadConfig } from "../../src/config.ts";
 import { TestModeAnswerer } from "../../src/conversation/answerer.ts";
@@ -451,18 +452,27 @@ describe("voice notes in the chat", () => {
 });
 
 describe("voice settings", () => {
-  const base = { OPENROUTER_API_KEY: "k", LLM_MODEL: "anthropic/claude-sonnet-5.5" };
+  const base = { OPENROUTER_API_KEY: "k" };
   it("are on with the AI, with a default audio model, and can be switched off", () => {
     const on = loadConfig(base);
     expect(on.voice).toMatchObject({ enabled: true, maxBytes: 5 * 1024 * 1024, maxSeconds: 120 });
     expect(on.voice.model).toMatch(/^google\/gemini/);
     expect(loadConfig({ ...base, VOICE_NOTES: "off" }).voice.enabled).toBe(false);
     expect(loadConfig({}).voice.enabled).toBe(false);
-    expect(loadConfig({ ...base, VOICE_MODEL: "google/gemini-3.1-flash-lite" }).voice.model).toBe(
-      "google/gemini-3.1-flash-lite",
-    );
   });
-  it("refuses a model setting that isn't an OpenRouter id", () => {
-    expect(() => loadConfig({ ...base, VOICE_MODEL: "gemini flash" })).toThrow(/VOICE_MODEL/);
+  it("takes models from the code, whatever the server's settings say", () => {
+    const old = {
+      LLM_MODEL: "anthropic/claude-sonnet-5.5",
+      LLM_SMALL_MODEL: "x/y",
+      VOICE_MODEL: "x/y",
+      DOC_MODEL: "x/y",
+    };
+    const c = loadConfig({ ...base, ...old });
+    expect([c.ai.model, c.ai.smallModel, c.docs.model, c.voice.model]).toEqual([
+      MODELS.answer,
+      MODELS.memory,
+      MODELS.documents,
+      MODELS.voice,
+    ]);
   });
 });

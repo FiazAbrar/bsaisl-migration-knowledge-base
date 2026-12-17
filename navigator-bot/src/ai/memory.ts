@@ -3,7 +3,7 @@
  * - the profile card: a few facts about the person's situation, updated from the latest exchange;
  * - the summary: when older messages no longer fit the context budget, a small model folds them into
  *   a short running summary, so nothing important is forgotten.
- * Both use a small, cheap model (LLM_SMALL_MODEL) and never store ID numbers (they are removed earlier).
+ * Both use a small, cheap model (models.ts) and never store ID numbers (they are removed earlier).
  */
 import { generateText, type LanguageModel, Output } from "ai";
 import { z } from "zod";
