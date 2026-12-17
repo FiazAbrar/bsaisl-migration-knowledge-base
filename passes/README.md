@@ -23,3 +23,4 @@ Inputs too large for git (the Prothom Alo article dumps, 319 MB raw and 23 MB fi
 | XU, XC, XK, XI, XL, XG | countries/united-states, canada, united-kingdom, india, lebanon, greece (new docs) | 2026-11-23-prothom-alo-countries |
 | OU, OC, OK, OI, OL, OG | countries/united-states, canada, united-kingdom, india, lebanon, greece | 2026-11-24-official-research |
 | OM, OV, OD | global/money, services, other-destinations | 2026-11-24-official-research |
+| VA, VB; VC, VE | countries/saudi-arabia; countries/singapore | 2026-12-17-visa-chains |

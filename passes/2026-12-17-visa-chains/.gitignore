@@ -1,0 +1,3 @@
+# Saved pages go into countries/<country>/sources when merged; not kept twice.
+work/*/sources/*
+!work/*/sources/.gitkeep
