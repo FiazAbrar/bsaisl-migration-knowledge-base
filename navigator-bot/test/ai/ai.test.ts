@@ -164,7 +164,8 @@ describe("helpers", () => {
     expect(prompt).not.toContain("{{");
     expect(prompt).toContain("- stage: abroad");
     expect(prompt).toContain("Asked about wages.");
-    expect(prompt).toContain("Guide chosen in this conversation: malaysia.");
+    // The AI is never told which country the code thinks this is about.
+    expect(prompt).not.toContain("Guide chosen");
     const malaysia = kb.sections.find((s) => s.slug === "malaysia");
     expect(prompt).toContain(`[${malaysia?.id}] ${malaysia?.heading}`);
     expect(prompt).toContain("## Shared guides: contents");

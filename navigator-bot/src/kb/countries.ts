@@ -4,7 +4,9 @@
  * title are recognised automatically, and it gets a web button under its English name.
  */
 
-/** Nicknames, cities and spellings, per guide id. Bangla is matched anywhere; Latin as whole words. */
+/**
+ * Used only by the test mode, which has no AI. Don't add to this list: the AI understands country names by itself.
+ * Nicknames, cities and spellings, per guide id. Bangla is matched anywhere; Latin as whole words. */
 export const ALIASES: Readonly<Record<string, readonly string[]>> = {
   "saudi-arabia": ["saudi", "soudi", "sowdi", "saudia", "ksa", "riyadh", "jeddah", "সৌদি", "সৌদি আরব"],
   malaysia: [
