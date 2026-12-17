@@ -426,10 +426,10 @@ The government may fix by order the most a worker pays to go abroad [G0129]. Wha
    - an attested copy of your NID, birth certificate or ward councillor certificate, if your passport shows no address [G0137].
 
    1. Open pcc.police.gov.bd, register, log in and press Apply; fill in personal details, then addresses, upload the scans, check and submit; nothing can be changed afterwards [G0136, G0137].
-   2. Pay Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge [G0136].
+   2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge [G0136, PF0001].
 
       > **Need to know**
-      > - Is the fee Tk 1,500 (the portal) or Tk 500 (Bangladesh Police's guidance) [G0136, G0140]?
+      > - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance) [G0136, G0140, PF0001]?
 
    3. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969 [G0138].
    4. Collect it with a copy of your passport or application [G0138]. If you apply from abroad, someone else can collect it if you upload an attested authorisation letter with their name and NID number [G0139]. Certificates are issued in English [G0140].

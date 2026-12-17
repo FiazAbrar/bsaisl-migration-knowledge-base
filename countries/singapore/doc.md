@@ -380,10 +380,10 @@ Get these ready before the employer applies: the Work Permit can't outlast your 
    - an attested copy of your NID, birth certificate or ward councillor certificate, if your MRP (machine-readable passport) shows no address [B0015].
 
    1. Open pcc.police.gov.bd, register, log in and press Apply; fill in personal details, then addresses, upload the scans, check and submit; nothing can be changed afterwards [B0014, B0015].
-   2. Pay Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank (the central bank) or Sonali Bank branch, or online by card with a service charge [B0014].
+   2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank (the central bank) or Sonali Bank branch, or online by card with a service charge [B0014, PF0001].
 
       > **Need to know**
-      > - Is the fee Tk 1,500 (the portal) or Tk 500 (Bangladesh Police's guidance) [B0014, B0018]?
+      > - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance) [B0014, B0018, PF0001]?
 
    3. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969 [B0016].
    4. Collect it with a copy of your passport or application [B0016]. If you apply from abroad, someone else can collect it if you upload, with the application, an attested authorisation letter naming them and their NID number [B0017]. Certificates are issued in English [B0018].

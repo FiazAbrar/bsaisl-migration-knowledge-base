@@ -624,10 +624,10 @@ Get these ready while the employer applies for the visa: QVC won't book an appoi
    - an attested copy of your NID, birth certificate or ward councillor certificate, if your MRP (machine-readable passport) shows no address [B0044].
 
    1. Open pcc.police.gov.bd, register, log in and press Apply; fill in personal details, then addresses, upload the scans, check and submit; nothing can be changed afterwards [B0043, B0044].
-   2. Pay Tk 1,500 by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank (the central bank) or Sonali Bank branch, or online by card with a service charge [B0043].
+   2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank (the central bank) or Sonali Bank branch, or online by card with a service charge [B0043, PF0001].
 
       > **Need to know**
-      > - Is the fee Tk 1,500 (the portal) or Tk 500 (Bangladesh Police's guidance and the Embassy in Doha) [B0043, B0047, B0150]?
+      > - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance and the Embassy in Doha) [B0043, B0047, B0150, PF0001]?
 
    3. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969 [B0045].
    4. Collect it with a copy of your passport or application [B0045]. If you apply from abroad, someone else can collect it if you upload, with the application, an attested authorisation letter naming them and their NID number [B0046]. Certificates are issued in English [B0047].

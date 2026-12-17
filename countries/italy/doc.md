@@ -298,7 +298,7 @@ A worker in Bangladesh can't apply for a nulla osta; only an Italian employer ca
    - OEP registration: Tk 200 (Step 1, item 1) [B0124];
    - passport: Tk 4,025 to Tk 10,350 (Step 4, item 1) [B0145];
    - apostille of certificates: Tk 200 a page (Step 4, item 3) [B0156];
-   - police clearance, if asked: Tk 1,500 (Step 4, item 2) [B0153];
+   - police clearance, if asked: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December 2026 (Step 4, item 2) [B0153, PF0001];
    - the visa at VFS Global, the Embassy's visa application centre: Tk 21,830 (Step 5, item 2) [M0018, M0019, M0020, W0099];
    - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee and Tk 250 or Tk 400 source tax (Step 6, item 2) [B0140, B0131, B0133];
    - in Italy, the residence permit application: EUR 116.46 or EUR 126.46 (about Tk 16,260 or Tk 17,650) (Step 7, item 3) [K0021, K0022, W0135, W0136, G0001].
@@ -394,7 +394,7 @@ The employer, or its labour consultant or employer organisation, files the appli
 2. **Police clearance, if the Embassy or employer asks for it.** You'll need a passport valid at least 3 months, and your present address must be one of your passport's addresses [B0152].
 
    1. Apply at [pcc.police.gov.bd](https://pcc.police.gov.bd/) [B0152].
-   2. Pay Tk 1,500 by treasury challan, code 1-7301-0001-2681, at Bangladesh Bank or Sonali Bank, or online by card with a service charge [B0153].
+   2. Pay Tk 1,500 until 20 December 2026, or Tk 1,725 from 21 December 2026, by treasury challan, code 1-7301-0001-2681, at Bangladesh Bank or Sonali Bank, or online by card with a service charge [B0153, PF0001].
    3. Track it by texting PCC S and your reference number to 26969 [B0154].
 
    Helpdesk: Sunday to Thursday, 9 am to 5 pm, 01320001824, 01320001825, help.pcc@police.gov.bd [B0155].

@@ -302,7 +302,7 @@ The legal jobs on BMET's permission letters for Cambodia are for men aged 20 to 
 
    - OEP registration: Tk 200 (Step 1, item 1) [B0002];
    - passport: Tk 4,025 to Tk 10,350 (Step 4, item 1) [B0022];
-   - police clearance, if asked: Tk 1,500 (Step 4, item 2) [B0030];
+   - police clearance, if asked: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (Step 4, item 2) [B0030, PF0001];
    - pre-departure orientation: set by the training centre, Tk 200 at Feni TTC (Step 6, item 1) [B0013, B0068];
    - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee and source tax of Tk 250 to Tk 1,200 (Step 6, item 2) [B0017, B0009, B0073].
 
@@ -403,7 +403,7 @@ No foreigner may work in Cambodia without both a work permit and an employment c
 
    - a passport valid at least 3 more months;
    - a present address that is one of the addresses in your passport;
-   - Tk 1,500 by treasury challan, code 1-7301-0001-2681, at Bangladesh Bank or Sonali Bank, or online by card with a service charge.
+   - Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at Bangladesh Bank or Sonali Bank, or online by card with a service charge [PF0001].
 
    1. Register at [pcc.police.gov.bd](https://pcc.police.gov.bd/), log in and click Apply [B0061].
    2. Fill in your personal details and your present and permanent addresses; the police check is done where you live now [B0062].

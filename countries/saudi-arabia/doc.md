@@ -265,7 +265,7 @@ Brokers sell guaranteed "fit" results from the Wafid medical check (the Gulf hea
 The Saudi employer is meant to pay nearly every cost, and the legal maximum a worker may pay is Tk 1.65 lakh in all; yet a man pays two to three times that, about Tk 5 lakh on average and up to Tk 9 lakh, mostly borrowed [C0020, A0013, A0014, SJ0025]. Most of the jobs pay SR 800-1,000 a month [SJ0007]; a man on SR 800 who buys his own food and phone keeps at most SR 250 (Tk 8,250) (see What reaches home, and how long the debt takes) [SM0008]. The rule and the whole cost: see The legal maximum and what people really pay.
 
 #### What the visa, medical and fingerprints really cost
-- The visa: it costs the Saudi sponsor about SR 2,000 to issue, the sponsor sells it for Tk 1-1.5 lakh, and with each commission on the way the worker ends up paying three or four times the original price [SB0006, SI0037, SB0007]. On a genuine company visa you should pay only the Bangladesh-side fees, about Tk 19,800 in all, plus the skill test and passport (who pays the ticket: see Who pays what; what it costs on a relative's visa: see If a relative or friend offers you a visa, What it costs, official against real) [A0028, RB0021, B0052, RB0024, B0166, A0011, A0012, B0096]. A free visa (also called an azad visa, আযাদ ভিসা) is the scam visa with no real job [SM0045]; what it costs: see the same section. What men who died in the 2026 Riyadh factory fire had paid: see The Riyadh factory fire [SP0722, SP0723].
+- The visa: it costs the Saudi sponsor about SR 2,000 to issue, the sponsor sells it for Tk 1-1.5 lakh, and with each commission on the way the worker ends up paying three or four times the original price [SB0006, SI0037, SB0007]. On a genuine company visa you should pay only the Bangladesh-side fees, about Tk 19,800 in all until 20 December 2026 and about Tk 20,000 from 21 December, plus the skill test and passport (who pays the ticket: see Who pays what; what it costs on a relative's visa: see If a relative or friend offers you a visa, What it costs, official against real) [A0028, RB0021, B0052, PF0001, RB0024, B0166, A0011, A0012, B0096]. A free visa (also called an azad visa, আযাদ ভিসা) is the scam visa with no real job [SM0045]; what it costs: see the same section. What men who died in the 2026 Riyadh factory fire had paid: see The Riyadh factory fire [SP0722, SP0723].
 - The medical: the set fee is about Tk 10,000, but most workers pay double or more; a worker declared unfit pays Tk 30,000-80,000 for a "fit" report, and many make a "contract" (কন্ট্রাক্ট) with a broker in advance to be passed [SJ0013, SJ0014]. A bought "fit" report can get you deported (see The medical) [B0031].
 - Tasheer's fingerprints: the service fee is about Tk 660-694, or about Tk 2,100-2,200 in its premium Lounge; the appointment slip is free, so an agency asking money for it is overcharging (see Who pays what) [RB0024, SJ0010, RB0026].
 - The ticket and extras: in January 2025 Bangladeshis in Saudi Arabia complained to Asif Nazrul in Riyadh about high air ticket prices and recruiting agencies collecting extra money, and he promised solutions [SP0206].
@@ -454,14 +454,14 @@ This visa is for a job with a Saudi company. The whole process usually takes abo
 
 **The flight out:** in two BMET permission letters from September 2025 (for RL-1059 and for Bonanza Overseas, RL-0579), the employer pays the airfare [A0016, ZZ0017]. Find the letter for your own job on BMET's website and check that it says the same (how: see Before you pay anyone). On a single visa there is no such letter, so nothing official says who pays the flight out [RB0034] (see Need to know below).
 
-**You pay** about Tk 19,800 in Bangladesh-side fees, plus the skill test, a passport and any course (list below), and the agency may take only a capped amount (see The legal maximum and what people really pay) [A0028, RB0021, B0052, RB0024, B0166, A0011, A0012, B0096]. The list:
+**You pay** about Tk 19,800 in Bangladesh-side fees until 20 December 2026, about Tk 20,000 from 21 December, plus the skill test, a passport and any course (list below), and the agency may take only a capped amount (see The legal maximum and what people really pay) [A0028, RB0021, B0052, PF0001, RB0024, B0166, A0011, A0012, B0096]. The list:
 
 - OEP registration: Tk 200 [A0028].
 - A TTC course admission fee, if you take a course: Tk 748 [A0030].
 - A passport: Tk 4,025 for a 48-page, 5-year e-passport, regular delivery [A0124].
 - The skill test, if your trade is listed: USD 85 per attempt (see Step 3) [A0007, A0008].
 - The Wafid medical: agencies put it at about Tk 10,000 (2025), the USD 10 booking (about Tk 1,500 through a shop) plus about Tk 8,500 at the centre; the centre's official fee is not published (see Step 4) [B0004, RB0021].
-- Police clearance: Tk 1,500 (see Step 6) [B0052].
+- Police clearance: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (see Step 6) [B0052, PF0001].
 - Tasheer's service fee: about Tk 660-694, or about Tk 2,100-2,200 in its premium Lounge (see Step 5) [RB0024, SJ0010].
 - The pre-departure orientation (PDO): Tk 100 plus a Tk 100 platform charge (see Step 8) [B0166].
 - The Wage Earners' Welfare Board fee: Tk 5,500 [A0011].
@@ -676,7 +676,7 @@ Some are free visas or household visas with no real job (2020, 2025) [SH0024, RA
 
 **What it costs, official against real.** A relative's visa is not cheaper than an agency's: workers paid relatives Tk 286,642 on average, brokers Tk 303,351 and agencies Tk 243,531 [RD0023].
 
-- *Genuine company visa:* you pay only the Bangladesh-side fees, about Tk 19,800 in all (the list under Who pays what), plus the skill test and passport [A0028, RB0021, B0052, RB0024, B0166, A0011, A0012, B0096]. In practice the agency's processing fee is whatever you negotiate [RB0047], and a visa seller can rent an agency's licence for Tk 15,000-20,000 a visa to get the clearance [RD0006].
+- *Genuine company visa:* you pay only the Bangladesh-side fees, about Tk 19,800 in all until 20 December 2026 and about Tk 20,000 from 21 December (the list under Who pays what), plus the skill test and passport [A0028, RB0021, B0052, PF0001, RB0024, B0166, A0011, A0012, B0096]. In practice the agency's processing fee is whatever you negotiate [RB0047], and a visa seller can rent an agency's licence for Tk 15,000-20,000 a visa to get the clearance [RD0006].
 - *Free visa:* Tk 3-5 lakh through an agency and up to Tk 5-7 lakh through a broker [SM0026, SM0011]; another 2026 account puts the whole trip at Tk 8-9 lakh [RA0030], and in July 2026 two relatives of a Cumilla worker paid one man Tk 12 lakh between them, with Tk 4 lakh more due after arrival [RA0029].
 
 > **Need to know**
@@ -904,11 +904,11 @@ Apply for police clearance first: it takes 7-15 working days, some agencies won'
 - a scan of its information page attested by a first-class gazetted officer [B0053];
 - if it shows no address, an attested NID, birth registration or ward councillor's certificate [B0051];
 - a mobile number;
-- Tk 1,500 [B0052, B0165].
+- Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) [B0052, B0165, PF0001].
 
 1. **Register** with your mobile number and click Apply [B0054]. Forgot the password: SMS PCC PR and your mobile number to 26969 [B0058].
 2. **Fill in the form** (personal details, then current and permanent addresses) and upload the scans; as your current address give the permanent or emergency address written in your passport, since the police check you at your current address, in that district or city [B0050, B0054]. Check everything on the last page before you submit: nothing can be changed after [B0055]. Keep the reference number [B0071].
-3. **Pay Tk 1,500** by treasury challan at Bangladesh Bank or Sonali Bank (code 1-7301-0001-2681), or by card with a service charge [B0052, B0165].
+3. **Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT)** by treasury challan at Bangladesh Bank or Sonali Bank (code 1-7301-0001-2681), or by card with a service charge [B0052, B0165, PF0001].
 4. **Track it:** SMS PCC S and your reference number to 26969 [B0071]. It takes about 7-10 working days in Dhaka, 10-15 elsewhere [B0060].
 5. **Collect it** at Ready for Delivery [B0160]: from the Metropolitan Police headquarters counter in a metropolitan city, or the Police Clearance Cell at the District Superintendent of Police's office elsewhere [B0159], with a copy of your passport or application; someone collecting for you needs your authorisation letter [B0056].
 6. **If delayed,** call 01320001824 or 01320001825 (Sunday to Thursday, 9 am to 5 pm) or email help.pcc@police.gov.bd [B0057]; DMP in Dhaka: 01320037339, 01320037329 [B0072].

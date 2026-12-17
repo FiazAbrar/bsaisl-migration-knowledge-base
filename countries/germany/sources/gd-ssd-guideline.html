@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<!--[if IE 8]>
+<html lang="bn" class="ie8 no-js"> <![endif]-->
+<!--[if IE 9]>
+<html lang="bn" class="ie9 no-js"> <![endif]-->
+<!--[if !IE]><!-->
+<html lang="bn" class="no-js">
+<!--<![endif]-->
+<head>
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Ministry of Home Affairs</title>
+    <!-- Tell the browser to be responsive to screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="author" content="Security Service Division (MoHA)"/>
+    <meta name="keywords" content="Welcome to Security Service Devision (MoHA)">
+    <meta name="description" content="Welcome to Security Service Devision (MoHA)"/>
+
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+    <meta http-equiv="Pragma" content="no-cache"/>
+    <meta http-equiv="Expires" content="0"/>
+
+    <!-- Fav icon -->
+    <link rel="shortcut icon" type="image/png" href="https://scs.ssd.gov.bd/assets/images/favicon.ico"/>
+
+    <link rel="stylesheet" type="text/css" href="/css/front.css?id=20d6b71e9b2d48e41de3" media="all"/>
+
+    <link rel="stylesheet" type="text/css" href="https://scs.ssd.gov.bd/assets/plugins/newsTicker/ticker-style.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://scs.ssd.gov.bd/assets/plugins/toastr/toastr.min.css"/>
+    <link rel="stylesheet" href="https://scs.ssd.gov.bd/assets/stylesheets/homepage_custom.css"/>
+
+
+    <script async src="https://scs.ssd.gov.bd/assets/scripts/html5shiv.min.js"></script>
+    <script async src="https://scs.ssd.gov.bd/assets/scripts/respond.min.js"></script>
+    <![endif]-->
+
+        <style>
+        .faq-section {
+            background-color: #F0F3F8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .faq-container {
+            background-image: linear-gradient(180deg, #f5f7f6 0%, #fffaf9 60%);
+            max-width: 1170px;
+            width: 100%;
+            text-align: center;
+            padding: 50px 40px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .faq-container2{
+            max-width: 1170px;
+            width: 100%;
+            background-color: #ffffff;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .faq-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #22c55e 0%, #ef4444 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .faq-icon::before {
+            content: '';
+            position: absolute;
+            top: -3px;
+            left: -3px;
+            right: -3px;
+            bottom: -3px;
+            background: linear-gradient(135deg, #22c55e 0%, #ef4444 100%);
+            border-radius: 50%;
+            z-index: -1;
+            filter: blur(10px);
+            opacity: 0.2;
+        }
+
+        .faq-icon svg {
+            width: 40px;
+            height: 40px;
+            color: #ffffff;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+        }
+
+        .faq-title {
+            color: #006a4e;
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            margin-top: 0px;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .faq-subtitle {
+            color: #64748b;
+            font-size: 17px;
+            font-weight: 400;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .faq-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            min-height: calc(100vh - 850px);
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 50px;
+            text-align: left;
+        }
+
+        .faq-accordion {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .faq-item {
+            margin-bottom: 16px;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            background: #ffffff;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .faq-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .faq-question {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 24px;
+            cursor: pointer;
+            background: #ffffff;
+            border: none;
+            width: 100%;
+            text-align: left;
+            transition: background-color 0.3s ease;
+            position: relative;
+        }
+
+        .faq-question-text {
+            color: #006a4e;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 1.4;
+            margin: 0;
+            flex: 1;
+        }
+
+        .faq-toggle {
+            color: #6b7280;
+            font-size: 16px;
+            font-weight: 400;
+            margin-left: 20px;
+            transition: all 0.3s ease;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(50deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease, padding 0.3s ease;
+            background: #ffffff;
+            padding: 0 24px;
+        }
+
+
+
+        .faq-item.active .faq-answer {
+            padding: 0 24px 24px;
+            max-height: 1000px;
+        }
+
+        .faq-answer-content {
+            color: #6b7280;
+            font-size: 16px;
+            line-height: 1.6;
+            padding: 16px 0 0 0;
+            border-top: 1px solid #ebe6e7;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+
+            .faq-container {
+                padding: 60px 30px;
+            }
+
+            .faq-content {
+                margin: 20px 20px;
+                padding: 30px 25px;
+                border-radius: 12px;
+            }
+
+            .faq-icon {
+                width: 50px;
+                height: 50px;
+                margin-bottom: 30px;
+            }
+
+            .faq-icon svg {
+                width: 30px;
+                height: 30px;
+            }
+
+            .faq-title {
+                font-size: 32px;
+                margin-bottom: 20px;
+            }
+
+            .faq-subtitle {
+                font-size: 16px;
+            }
+
+            .faq-question {
+                padding: 16px 20px;
+            }
+
+            .faq-question-text {
+                font-size: 16px;
+            }
+
+            .faq-toggle {
+                font-size: 14px;
+                margin-left: 15px;
+                width: 20px;
+                height: 20px;
+            }
+
+            .faq-item.active .faq-answer {
+                padding: 0 20px 20px;
+            }
+
+            .faq-answer-content {
+                font-size: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .faq-container {
+                padding: 40px 20px;
+            }
+
+            .faq-content {
+                margin: 20px 10px;
+                padding: 25px 20px;
+            }
+
+            .faq-icon {
+                width: 40px;
+                height: 40px;
+                margin-bottom: 25px;
+            }
+
+            .faq-icon svg {
+                width: 20px;
+                height: 20px;
+            }
+
+            .faq-title {
+                font-size: 28px;
+                margin-bottom: 15px;
+            }
+
+            .faq-subtitle {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .faq-question {
+                padding: 14px 16px;
+            }
+
+            .faq-question-text {
+                font-size: 15px;
+                line-height: 1.3;
+            }
+
+            .faq-toggle {
+                font-size: 12px;
+                margin-left: 12px;
+                width: 18px;
+                height: 18px;
+            }
+
+            .faq-item.active .faq-answer {
+                padding: 0 16px 16px;
+            }
+
+            .faq-answer-content {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+        }
+    </style>
+</head>
+
+<body class="">
+<input type="hidden" name="_token" value="j3WLfejUP7JwcHA2QqUfTD1MK6GXw15B2wtcyHyx" autocomplete="off">
+<style>
+        .nav-bottom{
+            background-color: #F0F3F8;
+            padding-top: 0;
+            padding-bottom: 0;
+        }
+        .nav-menu-container{
+            background-color: #ffffff;
+            max-width: 1170px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+        .navbar{
+            border: none;
+        }
+        @media only screen and (max-width: 767px){
+            .nav-bottom .navbar-brand > img {
+                 width: auto;
+            }
+            . nav-bottom.navbar-brand > img {
+                width: 64px !important;
+            }
+            .navbar-header {
+                width: 100% !important;
+            }
+            .home-wrapper {
+                margin-top: 90px;
+            }
+        }
+        
+        .navbar-header p span{
+            display: none;
+        }
+        
+        @media(max-width: 480px){
+            .navbar-header{
+                width: 100% !important;
+            }
+            .navbar-header p{
+                font-size: 12px !important;
+            }
+            .navbar-header h4{
+                font-size: 14px !important;
+            }
+            .navbar-header p span{
+                display: inline;
+                margin-left: 0px;
+            }
+            .nav-bottom .navbar-toggle{
+                margin: 20px 0 13px 0;
+            }
+            .label .welcome_label h4{
+                font-size: 15px!important;
+            }
+            .info_widget_left img {
+                width: 55px;
+            }
+            .nav-menu-container{
+                transition: 0.3s !important;
+            }
+        }
+        
+        /* Mobile Menu Styles */
+        @media (max-width: 767px) {
+            .navbar-collapse {
+                border-top: 1px solid #e7e7e7;
+                box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+                background-color: #fff;
+                margin-top: 10px;
+                border-radius: 5px;
+            }
+            
+            .navbar-nav {
+                margin: 0 !important;
+            }
+            
+            .nav-menu-container ul li > a {
+                display: block;
+                padding: 15px 20px;
+                border-bottom: 1px solid #f0f0f0;
+                color: #333;
+                text-decoration: none;
+                font-size: 16px;
+                font-weight: 500;
+            }
+            
+            .nav-menu-container ul li:last-child > a {
+                border-bottom: none;
+            }
+            
+            .nav-menu-container ul li > a:hover {
+                background-color: #f8f9fa;
+                color: #006a4e;
+                margin-top: 0;
+                border-radius: 0;
+                padding: 15px 20px;
+                box-shadow: none;
+            }
+            
+            .nav-menu-container ul li.active > a {
+                background-color: #006a4e;
+                color: #fff !important;
+                margin-top: 0;
+                border-radius: 0;
+                padding: 15px 20px;
+                box-shadow: none;
+            }
+        }
+        
+        /* Media Query For Header Nav Title */
+        @media (max-width: 480px) {
+            .navbar-title {
+                margin: -35px 0 0 0 !important;
+                font-size: 14px;
+            }
+            .navbar-subtitle {
+                margin: -15px 0 0 0 !important;
+                font-size: 12px;
+            }
+        }
+
+        .home-wrapper {
+            margin-top: 84px;
+        }
+
+        /* Desktop Navigation Styles */
+        .navfont > li > a{
+            font-size: 16px !important;
+            font-weight: 500;
+            padding: 9px 16px !important;
+            margin: 0 10px 0 0;
+        }
+        
+        .dropdown a{
+            border: unset!important;
+            background-color: transparent;
+        }
+        
+        .dropdown:hover .dropdown-menu {
+            display: block;
+            margin-top: 0;
+        }
+        
+        .dropdown-menu > li > a {
+            margin: 5px 5px;
+            font-size: 16px;
+            padding: 8px 15px;
+        }
+
+        .navbar-default .navbar-nav > a{
+            background-color: #dbeafe;
+        }
+
+        .navbar-default .navbar-nav > .active > a{
+            background-color: #006a4e;
+            color: #fff !important;
+        }
+
+        .navbar-default .navbar-nav > li > a{
+            color: black;
+            font-weight: 500;
+        }
+
+        .navbar-default .navbar-nav > li > a:hover{
+            color: black;
+            background-color: #dbeafe;
+        }
+
+        .navbar-default .navbar-nav > .active > a:hover{
+            background-color: #dbeafe;
+            color: #fff !important;
+        }
+        .admin-login{
+            background-color: #f2f7f6;
+            border: 1px solid #dbeafe;
+            border-radius: 12px;
+        }
+        
+        /* Desktop menu hover effects */
+        @media (min-width: 768px) {
+            .nav-menu-container ul li > a:hover {
+                border-radius: 12px;
+                padding: 9px 16px;
+                font-weight: 500;
+                background-color: #dbeafe;
+            }
+
+            .nav-menu-container ul li.active > a {
+                color: #fff !important;
+                border-radius: 12px;
+                padding: 9px 16px;
+                font-weight: 500;
+            }
+
+            .nav-menu-container ul li.active > a:hover {
+                background-color: #004d39;
+                color: #fff !important;
+            }
+        }
+        
+        /* Header branding styles */
+        .navbar-brand img {
+            max-height: 60px;
+            width: auto;
+        }
+        
+        .navbar-title {
+            color: #006a4e;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+        .navbar-subtitle {
+            font-size: 12px;
+            color: #006a4e;
+            font-weight: 500;
+            line-height: 1.2;
+        }
+        
+        /* Navigation toggle button */
+        .navbar-toggle {
+            border-color: #006a4e;
+            background-color: #fff;
+        }
+        
+        .navbar-toggle .icon-bar {
+            background-color: #006a4e;
+        }
+        
+        .navbar-toggle:hover,
+        .navbar-toggle:focus {
+            background-color: #f0f9ff;
+            border-color: #004d39;
+        }
+        
+        /* Administrative Login icon */
+        .menu-text a i.fa-user {
+            margin-right: 8px;
+            font-size: 14px;
+        }
+    </style>
+    <header>
+        <nav class="navbar navbar-default navbar-fixed-top front-nav">
+            <div class="nav-bottom">
+                <div class="container nav-menu-container">
+                    <div class="navbar-header" style="width: 35%">
+                        <button id="showHideButton" type="button" class="navbar-toggle" data-target=".navbar-collapse">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                        <div class="row" style="margin: 0!important;padding: 0!important;">
+                            <div class="col-xs-3 col-lg-3 col-md-3 col-sm-3" style="margin: 0!important;">
+                                <a class="navbar-brand" href="https://scs.ssd.gov.bd">
+                                    <img src="https://scs.ssd.gov.bd/assets/images/logo.gif" class="is-logo"
+                                         class="img-responsive" onerror="this.src=`https://scs.ssd.gov.bd/assets/images/logo_default.png`" alt="logo"/>
+                                </a>
+                            </div>
+                            <div class="col-xs-9 col-lg-9 col-md-9 col-sm-9" style="margin: 0!important;padding: 0!important;">
+
+                                <h4 class="navbar-title pull-left " style="margin: 20px 0 0 0; font-size: 18px; font-weight: bold" >Ministry of Home Affairs (MoHA)</h4>
+                            </div>
+                        </div>
+                    </div><!-- ./navbar-header -->
+
+
+                                        <!-- nnn -->
+
+
+
+                    <div class="collapse navbar-collapse" id="mobile-menu">
+                        <ul class="nav navbar-nav pull-right navfont" style="margin-left: 2px; margin-right: 2px">
+                            <li class=" menu-text">
+                                <a href="https://scs.ssd.gov.bd">Home</a>
+                            </li>
+                            <li class=" menu-text">
+                                <a href="https://scs.ssd.gov.bd/at-a-glance">At a Glance</a>
+                            </li>
+                            <li class="active menu-text">
+                                <a href="https://scs.ssd.gov.bd/faq">FAQ</a>
+                            </li>
+                            <li class=" menu-text">
+                                <a href="https://scs.ssd.gov.bd/help">Help</a>
+                            </li>
+                            <li class=" menu-text">
+                                <a href="https://scs.ssd.gov.bd/new-notice">Notice</a>
+                            </li>
+                            <li class="menu-text">
+                                <a href="https://scs.ssd.gov.bd/admin-login " class="admin-login"><i class="fa fa-user"></i> Administrative Login</a>
+                            </li>
+
+
+
+
+    
+    
+    
+    
+    
+    
+    
+<!-- More menu -->
+
+
+
+
+
+
+
+
+
+
+
+
+                        </ul><!-- ./ul -->
+                    </div><!-- ./nav-collapse navbar-collapse -->
+                </div><!-- ./container nav-menu-container -->
+            </div><!-- ./nav-bottom -->
+        </nav><!-- ./nav -->
+    </header><!-- ./header -->
+
+
+
+<div class="home-wrapper">
+        <div class="faq-section">
+        <div class="faq-container">
+            <div class="faq-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-question-mark h-8 w-8 text-white" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><path d="M12 17h.01"></path></svg>
+            </div>
+            <h1 class="faq-title">Frequently Asked Questions</h1>
+            <p class="faq-subtitle">
+                Find answers to the most commonly asked questions about our services. If you can't find what you're looking for, feel free to contact our support team.
+            </p>
+        </div>
+    </div>
+    <div class="faq-section">
+        <div class="faq-container2">
+            <div class="faq-content">
+                <div class="faq-accordion">
+                                                                        <div class="faq-item">
+                                <button class="faq-question" onclick="toggleFAQ(this)">
+                                    <h3 class="faq-question-text">How I can apply for Dual Citizenship certificate?</h3>
+                                    <span class="faq-toggle"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p class="faq-answer-content">Visit home page of scs.ssd.gov.bd. You need a gmail for applying this service (If you need more than one application then you need different gmail for each application).  Read guidline from Dual Citizenship box, prepare your required ducument, keep ready your online payment and then click on ‘Apply Now’ button.</p>
+                                </div>
+                            </div>
+                                                    <div class="faq-item">
+                                <button class="faq-question" onclick="toggleFAQ(this)">
+                                    <h3 class="faq-question-text">How I can apply for Police Clearance certificate for Spain?</h3>
+                                    <span class="faq-toggle"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p class="faq-answer-content">Visit home page of scs.ssd.gov.bd. You need a gmail for applying this service (If you need more than one application then you need different gmail for each application). Read guidline form Police Clearance (Spain) box, prepare your required ducument, keep ready your online payment and then click on ‘Apply Now’ button.</p>
+                                </div>
+                            </div>
+                                                    <div class="faq-item">
+                                <button class="faq-question" onclick="toggleFAQ(this)">
+                                    <h3 class="faq-question-text">How I can pay govt. service pay for Dual Citizenship Certificate and Police Clearance Certificate for Spain?</h3>
+                                    <span class="faq-toggle"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p class="faq-answer-content">You can make online payment at the time of your application submission. You will get online payment option at the last step of your application submission. If you apply from Bangladesh, you can pay using visa card/debit card/mobile banking. If you apply from outside of Bangladesh, you can pay using credit card.</p>
+                                </div>
+                            </div>
+                                                    <div class="faq-item">
+                                <button class="faq-question" onclick="toggleFAQ(this)">
+                                    <h3 class="faq-question-text">How I can apply for Security Clearance for foreigner?</h3>
+                                    <span class="faq-toggle"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down text-muted-foreground pointer-events-none size-4 shrink-0 translate-y-0.5 transition-transform duration-200"><path d="m6 9 6 6 6-6"></path></svg></span>
+                                </button>
+                                <div class="faq-answer">
+                                    <p class="faq-answer-content">You can not submit application to this website for Security Clearance for foreigner. To get Security Clearance for foreigner, the concern authority needs to submit application to Bangladesh Investment Development Authority (BIDA), Bangladesh Economic Zones Authority (BEZA), Bangladesh Export Processing Zones Authority (BEPZA), Bangladesh Hi-Tech Park Authority (BHTPA). This software is integrated with BIDA, BEZA, BEPZA, BHTPA. If any application for Security Clearance comes to our website from BIDA, BEZA, BEPZA, BHTPA then the rest process for Security Clearance will process in this website.</p>
+                                </div>
+                            </div>
+                                            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+<footer class="footer-section py-5">
+    <div class="footer-container">
+        <div class="container">
+            <div class="row g-4 mb-4" style="margin-top: 20px">
+            <div class="col-lg-6 col-md-12 col-sm-12 footer-data">
+                <h4 class="fw-bold mb-3" style="font-weight: bold">Important Links</h4>
+                <ul class="list-unstyled">
+                                            <li>
+                            <a target="_blank" href="https://moha.gov.bd/" class="text-dark text-decoration-none">
+                                Ministry of Home Affairs (MoHA)
+                            </a>
+                        </li>
+                                            <li>
+                            <a target="_blank" href="https://investbangladesh.gov.bd/" class="text-dark text-decoration-none">
+                                Invest Bangladesh Authority
+                            </a>
+                        </li>
+                                            <li>
+                            <a target="_blank" href="https://oss.beza.gov.bd/" class="text-dark text-decoration-none">
+                                Bangladesh Economic Zones Authority
+                            </a>
+                        </li>
+                                            <li>
+                            <a target="_blank" href="https://www.bepza.gov.bd/" class="text-dark text-decoration-none">
+                                Bangladesh Export Processing Zones Authority
+                            </a>
+                        </li>
+                                            <li>
+                            <a target="_blank" href="https://bhtpa.gov.bd/" class="text-dark text-decoration-none">
+                                Bangladesh Hi-Tech Park Authority
+                            </a>
+                        </li>
+                                    </ul>
+            </div>
+
+            <div class="col-lg-6 col-md-12 col-sm-12 footer-data">
+                <h4 class="fw-bold mb-3" style="font-weight: bold">Others</h4>
+                <ul class="list-unstyled">
+                                            <li>
+                            <a href="https://scs.ssd.gov.bd/privacy-policy" class="text-dark text-decoration-none">
+                                Privacy Policy
+                            </a>
+                        </li>
+                                            <li>
+                            <a href="https://scs.ssd.gov.bd/terms-of-condition" class="text-dark text-decoration-none">
+                                Terms of condition
+                            </a>
+                        </li>
+                                    </ul>
+            </div>
+        </div>
+
+        <!-- Divider -->
+        <hr class="my-3" style="border-top: 1px solid rgba(0,0,0,0.1);">
+
+        <!-- Copyright -->
+        <div class="row">
+            <div class="col text-center text-muted footer-copyright">
+                © 2026 Ministry of Home Affairs (MoHA). All rights reserved.
+                
+                            </div>
+        </div>
+        </div>
+    </div>
+</footer>
+
+<style>
+    .footer-section{
+        background-color: #F0F3F8 !important; /* Gray background for sides */
+    }
+
+    .footer-container {
+        background: linear-gradient(90deg, #E8F5B8, #7FD4A0);
+        max-width: 1170px;
+        margin: 0 auto;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+        padding: 20px 0;
+    }
+    footer ul li {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+    footer ul li a:hover {
+        text-decoration: underline;
+    }
+    
+    .footer-copyright {
+        font-size: 16px;
+    }
+    
+    /* Mobile responsive footer */
+    @media (max-width: 768px) {
+
+        .footer-container {
+            box-shadow: none; /* Remove shadow on mobile */
+            max-width: 100%;
+        }
+        
+        footer ul li {
+            font-size: 15px;
+            margin-bottom: 6px;
+        }
+        
+        .footer-copyright {
+            font-size: 14px;
+            line-height: 1.4;
+        }
+        
+        footer h4 {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+    }
+
+    @media (min-width: 1000px) {
+        .footer-data{
+            padding-left: 200px;
+        }
+    }
+    
+    @media (max-width: 480px) {
+
+        .footer-container {
+            max-width: 100%;
+            box-shadow: none;
+        }
+        
+        footer ul li {
+            font-size: 14px;
+        }
+        
+        .footer-copyright {
+            font-size: 13px;
+            padding: 0 10px;
+        }
+        
+        footer h4 {
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+        
+        .container {
+            padding-left: 15px;
+            padding-right: 15px;
+        }
+    }
+</style>
+
+    <!-- jQuery -->
+    
+    <script type="text/javascript" src="https://scs.ssd.gov.bd/assets/scripts/jquery_v3.5.1.min.js"></script>
+    <script type="text/javascript" src="https://scs.ssd.gov.bd/assets/plugins/toastr/toastr.min.js"></script>
+    <script type="text/javascript" src="/js/front.js?id=524c89d9a8c7b38d1584"></script>
+
+
+<script defer type="text/javascript" src="https://scs.ssd.gov.bd/assets/plugins/newsTicker/jquery.ticker.min.js"></script>
+
+
+
+<script>
+function toggleFAQ(button) {
+    const faqItem = button.parentElement;
+    const isActive = faqItem.classList.contains('active');
+    
+    // Close all FAQ items
+    const allItems = document.querySelectorAll('.faq-item');
+    allItems.forEach(item => {
+        item.classList.remove('active');
+    });
+    
+    // If the clicked item wasn't active, open it
+    if (!isActive) {
+        faqItem.classList.add('active');
+    }
+}
+</script>
+<script>
+    function languageSwitch(status) {
+        console.log(status);
+        let lang = 'bn';
+        if (status) {
+            lang = 'bn'
+        } else {
+            lang = 'en';
+        }
+        const lang_url = 'https://scs.ssd.gov.bd/lang' + '/' + lang;
+        $(location).attr('href', lang_url)
+    }
+    $(document).ready(function () {
+        // Mobile menu toggle functionality for right-side slide-in
+        $('#showHideButton').on('click',function(){
+            const mobileMenu = $('#mobile-menu');
+            const overlay = $('#mobile-menu-overlay');
+
+            if(mobileMenu.hasClass('in')){
+                // Hide menu
+                mobileMenu.removeClass('in');
+                overlay.removeClass('active');
+                $('body').removeClass('mobile-menu-open');
+            } else {
+                // Show menu
+                mobileMenu.addClass('in');
+                overlay.addClass('active');
+                $('body').addClass('mobile-menu-open');
+            }
+        });
+
+        // Close menu when clicking overlay
+        $('#mobile-menu-overlay').on('click', function(){
+            $('#mobile-menu').removeClass('in');
+            $(this).removeClass('active');
+            $('body').removeClass('mobile-menu-open');
+        });
+
+        // Close menu when clicking close button
+        $('#mobile-menu-close').on('click', function(){
+            $('#mobile-menu').removeClass('in');
+            $('#mobile-menu-overlay').removeClass('active');
+            $('body').removeClass('mobile-menu-open');
+        });
+
+        // Close menu when clicking on menu links
+        $('#mobile-menu a').on('click', function(){
+            $('#mobile-menu').removeClass('in');
+            $('#mobile-menu-overlay').removeClass('active');
+            $('body').removeClass('mobile-menu-open');
+        });
+    })
+</script>
+</body>
+</html>
+

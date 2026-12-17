@@ -2,7 +2,7 @@
 
 # Italy: migration guide
 
-Sources checked up to 23 Nov 2026.
+Sources checked up to 17 Dec 2026.
 
 How to go to Italy on a Bangladeshi passport, visa by visa, step by step. A raised number such as 3 is an official source; N3 is a news, NGO, research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed. "You'll need:" lists what to have before starting a procedure.
 
@@ -545,10 +545,10 @@ A worker in Bangladesh can't apply for a nulla osta; only an Italian employer ca
    - OEP registration: Tk 200 ([Step 1, item 1: Register on the Overseas Employment Platform (OEP)](#step-1-find-a-real-job-item-1)) <sup>[3](#o3)</sup>;
    - passport: Tk 4,025 to Tk 10,350 ([Step 4, item 1: Get an e-passport](#step-4-passport-police-clearance-and-certificates-item-1)) <sup>[85](#o85)</sup>;
    - apostille of certificates: Tk 200 a page ([Step 4, item 3: Apostille your certificates in Bangladesh, not at the Italian Embassy](#step-4-passport-police-clearance-and-certificates-item-3)) <sup>[86](#o86)</sup>;
-   - police clearance, if asked: Tk 1,500 ([Step 4, item 2: Police clearance, if the Embassy or employer asks for it](#step-4-passport-police-clearance-and-certificates-item-2)) <sup>[87](#o87)</sup>;
+   - police clearance, if asked: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December 2026 ([Step 4, item 2: Police clearance, if the Embassy or employer asks for it](#step-4-passport-police-clearance-and-certificates-item-2)) <sup>[87](#o87), [88](#o88)</sup>;
    - the visa at VFS Global, the Embassy's visa application centre: Tk 21,830 ([Step 5, item 2: Submit the application at VFS](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-2)) <sup>[2](#o2), [10](#o10)</sup>;
    - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee and Tk 250 or Tk 400 source tax ([Step 6, item 2: Get BMET clearance (the smart card) yourself](#step-6-orientation-bmet-clearance-and-the-flight-item-2)) <sup>[53](#o53), [54](#o54), [4](#o4)</sup>;
-   - in Italy, the residence permit application: EUR 116.46 or EUR 126.46 (about Tk 16,260 or Tk 17,650) ([Step 7, item 3: Apply for the permesso di soggiorno through the SUI and the post office](#step-7-after-arrival-item-3)) <sup>[88](#o88), [89](#o89), [1](#o1)</sup>.
+   - in Italy, the residence permit application: EUR 116.46 or EUR 126.46 (about Tk 16,260 or Tk 17,650) ([Step 7, item 3: Apply for the permesso di soggiorno through the SUI and the post office](#step-7-after-arrival-item-3)) <sup>[89](#o89), [90](#o90), [1](#o1)</sup>.
 
    What people really pay, and to whom, is in Background (see What you pay, and what you earn and keep).
 
@@ -560,10 +560,10 @@ A worker in Bangladesh can't apply for a nulla osta; only an Italian employer ca
    > **Need to know**
    > - Does PKB lend against an Italian nulla osta, or only once the visa is stamped?
 
-7. <a id="step-1-find-a-real-job-item-7"></a>**If a broker or agency takes your money,** complain in writing to BMET's Director General with your evidence; it is free and meant to be settled within 30 working days <sup>[4](#o4)</sup>. Hand it in at BMET, 89/2 Kakrail, Dhaka-1000 <sup>[90 (2021)](#o90)</sup>. Then, in this order:
+7. <a id="step-1-find-a-real-job-item-7"></a>**If a broker or agency takes your money,** complain in writing to BMET's Director General with your evidence; it is free and meant to be settled within 30 working days <sup>[4](#o4)</sup>. Hand it in at BMET, 89/2 Kakrail, Dhaka-1000 <sup>[91 (2021)](#o91)</sup>. Then, in this order:
 
    1. BMET's Additional Director General (Employment): 02-48321949, 01720105492, adgemp@bmet.gov.bd <sup>[4](#o4)</sup>.
-   2. The Ministry of Expatriates' Welfare's grievance officer: 02-41030224, 01712992086, adsadmin@probashi.gov.bd (30 working days) <sup>[91](#o91)</sup>.
+   2. The Ministry of Expatriates' Welfare's grievance officer: 02-41030224, 01712992086, adsadmin@probashi.gov.bd (30 working days) <sup>[92](#o92)</sup>.
    3. Call 16135, the Welfare Board's toll-free Probashi call centre <sup>[82](#o82)</sup>.
 
    Neither the Embassy nor VFS asks for money beyond the published fees; if either does, report it to the authorities <sup>[11](#o11)</sup>.
@@ -580,7 +580,7 @@ A worker in Bangladesh can't apply for a nulla osta; only an Italian employer ca
 
    - a proposed contratto di soggiorno (contract of stay): the job's conditions, the employer's guarantee of housing and its promise to pay your journey home <sup>[8](#o8), [55](#o55)</sup>;
    - documents on where you will live, signed digitally; a hotel, or a fixed dormitory on a building site with the employer's own declaration, is accepted <sup>[8](#o8)</sup>;
-   - an asseverazione: a certificate from a labour consultant or employer organisation that the employer follows the CCNL (contratto collettivo nazionale di lavoro, the national collective contract for its sector, which sets pay) and can afford the number of workers it asks for, judged on its assets, turnover and staff <sup>[84](#o84), [92 (2016)](#o92)</sup>.
+   - an asseverazione: a certificate from a labour consultant or employer organisation that the employer follows the CCNL (contratto collettivo nazionale di lavoro, the national collective contract for its sector, which sets pay) and can afford the number of workers it asks for, judged on its assets, turnover and staff <sup>[84](#o84), [93 (2016)](#o93)</sup>.
 
    Minimum pay and hours under each CCNL are in Your rights at work <sup>[84](#o84)</sup>.
 
@@ -588,13 +588,13 @@ A worker in Bangladesh can't apply for a nulla osta; only an Italian employer ca
    > - Do Italian employers send the worker the proposed contratto di soggiorno before click day, or does the worker first see it after arrival?
    > - What job titles and monthly pay appear on the offers Bangladeshis actually receive in 2026 (construction, food industry, logistics, hotels)?
 
-2. <a id="step-2-the-job-offer-and-contract-item-2"></a>**Give the employer exactly what is in your passport.** The visa is delayed if the name, surname, sex or date of birth on the nulla osta do not match your passport, so send a clear scan of the passport data page and check the spelling the employer types <sup>[93](#o93)</sup>. Get the passport first ([Step 4, item 1: Get an e-passport](#step-4-passport-police-clearance-and-certificates-item-1)) <sup>[93](#o93)</sup>.
+2. <a id="step-2-the-job-offer-and-contract-item-2"></a>**Give the employer exactly what is in your passport.** The visa is delayed if the name, surname, sex or date of birth on the nulla osta do not match your passport, so send a clear scan of the passport data page and check the spelling the employer types <sup>[94](#o94)</sup>. Get the passport first ([Step 4, item 1: Get an e-passport](#step-4-passport-police-clearance-and-certificates-item-1)) <sup>[94](#o94)</sup>.
 
-3. <a id="step-2-the-job-offer-and-contract-item-3"></a>**Ask the employer to forward everything.** The employer must promptly tell you of every communication it receives about your nulla osta <sup>[21](#o21), [6](#o6)</sup>. You can send this message <sup>[21](#o21), [93](#o93)</sup>:
+3. <a id="step-2-the-job-offer-and-contract-item-3"></a>**Ask the employer to forward everything.** The employer must promptly tell you of every communication it receives about your nulla osta <sup>[21](#o21), [6](#o6)</sup>. You can send this message <sup>[21](#o21), [94](#o94)</sup>:
 
    "Dear [employer name], please send me (1) a copy of the nulla osta with its number and the SUI (Prefettura) that issued it, and (2) every email you receive from the Sportello Unico about my application. My name must be exactly as in my passport: [SURNAME], [Given names], born [DD/MM/YYYY], passport [number]. Thank you, [your name], [WhatsApp number]."
 
-   **If it fails:** checks on a nulla osta are made in Italy, so without the employer's copies you can check little yourself ([Step 5: The visa at the Italian Embassy in Dhaka, and checking it is real](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real), "Check it is real") <sup>[94 (2024)](#o94), [21](#o21)</sup>. The Embassy tells applicants to know every document presented in their name <sup>[11](#o11)</sup>.
+   **If it fails:** checks on a nulla osta are made in Italy, so without the employer's copies you can check little yourself ([Step 5: The visa at the Italian Embassy in Dhaka, and checking it is real](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real), "Check it is real") <sup>[95 (2024)](#o95), [21](#o21)</sup>. The Embassy tells applicants to know every document presented in their name <sup>[11](#o11)</sup>.
 
 <a id="step-3-the-employer-gets-your-nulla-osta"></a>
 
@@ -602,7 +602,7 @@ A worker in Bangladesh can't apply for a nulla osta; only an Italian employer ca
 
 The employer, or its labour consultant or employer organisation, files the application on the Interior Ministry's ALI portal with the SUI (Sportello Unico per l'Immigrazione) of its province <sup>[21](#o21), [8](#o8)</sup>. The dates are for the 2027 round, the next one <sup>[21](#o21)</sup>.
 
-1. <a id="step-3-the-employer-gets-your-nulla-osta-item-1"></a>**The employer checks the Italian labour market first.** It asks the Centro per l'Impiego (public job centre) whether a worker already in Italy is available; if the centre does not answer within 8 days, the check counts as negative and the employer may hire from abroad <sup>[95](#o95), [8](#o8)</sup>.
+1. <a id="step-3-the-employer-gets-your-nulla-osta-item-1"></a>**The employer checks the Italian labour market first.** It asks the Centro per l'Impiego (public job centre) whether a worker already in Italy is available; if the centre does not answer within 8 days, the check counts as negative and the employer may hire from abroad <sup>[96](#o96), [8](#o8)</sup>.
 
 2. <a id="step-3-the-employer-gets-your-nulla-osta-item-2"></a>**The employer pre-fills the application** on the Portale Servizi ALI ([portaleservizi.dlci.interno.it](https://portaleservizi.dlci.interno.it/AliSportello/ali/home.htm)) from 9:00 on 23 October 2026 to 20:00 on 7 December 2026, on form B2020 for non-seasonal work <sup>[21](#o21)</sup>. Pre-filling is compulsory, and the authorities check the truth of the employer's declarations when it logs in <sup>[49](#o49)</sup>. From 9 to 13 December 2026 the portal reopens only to complete and save forms already started; no new applications can be added <sup>[21](#o21)</sup>. The INL (Ispettorato Nazionale del Lavoro, the labour inspectorate) may check pre-filled applications in advance, and can run random checks on employers with the Agenzia delle Entrate (tax agency) <sup>[6](#o6), [84](#o84)</sup>.
 
@@ -614,9 +614,9 @@ The employer, or its labour consultant or employer organisation, files the appli
 
    Applications are handled mostly in order of arrival, and the quota is usually gone within the first ten minutes <sup>[50](#o50), [N3](#n3)</sup>. They can be sent until 31 December 2027 while quota remains <sup>[21](#o21)</sup>. The 2027 national figures are 76,200 non-seasonal places (14,000 of them for domestic and care work), 89,000 seasonal and 650 self-employed, 165,850 in all <sup>[21](#o21)</sup>.
 
-4. <a id="step-3-the-employer-gets-your-nulla-osta-item-4"></a>**The quota is shared out, then the SUI decides.** The Ministry of Labour splits the quota by province within 10 days of click day <sup>[95](#o95), [50](#o50)</sup>. From that allocation the SUI has at most 60 days to issue the nulla osta <sup>[8](#o8), [50](#o50)</sup>. Applications that have not entered the quota six months after 31 December of the year lapse and are archived <sup>[96](#o96)</sup>. A nulla osta is valid for up to six months from issue <sup>[8](#o8)</sup>.
+4. <a id="step-3-the-employer-gets-your-nulla-osta-item-4"></a>**The quota is shared out, then the SUI decides.** The Ministry of Labour splits the quota by province within 10 days of click day <sup>[96](#o96), [50](#o50)</sup>. From that allocation the SUI has at most 60 days to issue the nulla osta <sup>[8](#o8), [50](#o50)</sup>. Applications that have not entered the quota six months after 31 December of the year lapse and are archived <sup>[97](#o97)</sup>. A nulla osta is valid for up to six months from issue <sup>[8](#o8)</sup>.
 
-5. <a id="step-3-the-employer-gets-your-nulla-osta-item-5"></a>**Know the extra checks on Bangladeshis.** For the 2026-2028 rounds, a nulla osta for a worker from Bangladesh, Pakistan, Sri Lanka or Morocco is never issued automatically when the time runs out: it always needs a favourable opinion from the Questura (the provincial police immigration office), and the INL first checks the employer <sup>[16](#o16)</sup>. The earlier rule in Decree-Law 145/2024 that singled out Bangladesh, Pakistan and Sri Lanka ran until 31 December 2025, pending a Foreign Ministry decree naming high-risk countries, and the law's text as updated to February 2026 does not extend it <sup>[15](#o15), [97](#o97)</sup>. Why, and what happened to the nulla osta frozen in October 2024, is in Background (see [Status](#status)) <sup>[14 (2024)](#o14)</sup>.
+5. <a id="step-3-the-employer-gets-your-nulla-osta-item-5"></a>**Know the extra checks on Bangladeshis.** For the 2026-2028 rounds, a nulla osta for a worker from Bangladesh, Pakistan, Sri Lanka or Morocco is never issued automatically when the time runs out: it always needs a favourable opinion from the Questura (the provincial police immigration office), and the INL first checks the employer <sup>[16](#o16)</sup>. The earlier rule in Decree-Law 145/2024 that singled out Bangladesh, Pakistan and Sri Lanka ran until 31 December 2025, pending a Foreign Ministry decree naming high-risk countries, and the law's text as updated to February 2026 does not extend it <sup>[15](#o15), [98](#o98)</sup>. Why, and what happened to the nulla osta frozen in October 2024, is in Background (see [Status](#status)) <sup>[14 (2024)](#o14)</sup>.
 
    > **Need to know**
    > - Has the Foreign Ministry named high-risk countries, and is Bangladesh on the list in 2026?
@@ -631,23 +631,23 @@ The employer, or its labour consultant or employer organisation, files the appli
 
 ### 3.4 Step 4: Passport, police clearance and certificates
 
-1. <a id="step-4-passport-police-clearance-and-certificates-item-1"></a>**Get an e-passport** before the employer files, so the nulla osta carries your exact details ([Step 2, item 2: Give the employer exactly what is in your passport](#step-2-the-job-offer-and-contract-item-2)) <sup>[93](#o93)</sup>. Over age 20 you need your NID, and you fill in the form exactly as on it <sup>[98](#o98)</sup>. A 48-page passport costs <sup>[85](#o85)</sup>:
+1. <a id="step-4-passport-police-clearance-and-certificates-item-1"></a>**Get an e-passport** before the employer files, so the nulla osta carries your exact details ([Step 2, item 2: Give the employer exactly what is in your passport](#step-2-the-job-offer-and-contract-item-2)) <sup>[94](#o94)</sup>. Over age 20 you need your NID, and you fill in the form exactly as on it <sup>[99](#o99)</sup>. A 48-page passport costs <sup>[85](#o85)</sup>:
 
    - 5 years: Tk 4,025 (regular), Tk 6,325 (express), Tk 8,625 (super express);
    - 10 years: Tk 5,750, Tk 8,050 or Tk 10,350.
 
    1. Pay online through A-Challan, DGePay or ShurjoPay, or at any bank through A-Challan <sup>[85](#o85)</sup>.
-   2. Enrol at the passport office; with an online-verified NID there is no police verification <sup>[99](#o99)</sup>.
+   2. Enrol at the passport office; with an online-verified NID there is no police verification <sup>[100](#o100)</sup>.
    3. Delivery takes up to 15, 7 or 2 working days from enrolment (regular, express, super express) <sup>[85](#o85)</sup>.
 
-   The visa needs a passport valid at least 3 months beyond the visa's end, with two blank visa pages <sup>[93](#o93)</sup>.
+   The visa needs a passport valid at least 3 months beyond the visa's end, with two blank visa pages <sup>[94](#o94)</sup>.
 
-   **If it is lost or stolen:** file a GD (general diary, a police report) at the nearest police station quickly, then re-apply with a copy of the old passport and the GD <sup>[98](#o98)</sup>. Passport helpline: 16445 (09666716445 from abroad), 24 hours <sup>[100 (2023)](#o100)</sup>.
+   **If it is lost or stolen:** file a GD (general diary, a police report) at the nearest police station quickly, then re-apply with a copy of the old passport and the GD <sup>[99](#o99)</sup>. Passport helpline: 16445 (09666716445 from abroad), 24 hours <sup>[101 (2023)](#o101)</sup>.
 
 2. <a id="step-4-passport-police-clearance-and-certificates-item-2"></a>**Police clearance, if the Embassy or employer asks for it.** You'll need a passport valid at least 3 months, and your present address must be one of your passport's addresses <sup>[87](#o87)</sup>.
 
    1. Apply at [pcc.police.gov.bd](https://pcc.police.gov.bd/) <sup>[87](#o87)</sup>.
-   2. Pay Tk 1,500 by treasury challan, code 1-7301-0001-2681, at Bangladesh Bank or Sonali Bank, or online by card with a service charge <sup>[87](#o87)</sup>.
+   2. Pay Tk 1,500 until 20 December 2026, or Tk 1,725 from 21 December 2026, by treasury challan, code 1-7301-0001-2681, at Bangladesh Bank or Sonali Bank, or online by card with a service charge <sup>[87](#o87), [88](#o88)</sup>.
    3. Track it by texting PCC S and your reference number to 26969 <sup>[87](#o87)</sup>.
 
    Helpdesk: Sunday to Thursday, 9 am to 5 pm, 01320001824, 01320001825, help.pcc@police.gov.bd <sup>[87](#o87)</sup>.
@@ -655,9 +655,9 @@ The employer, or its labour consultant or employer organisation, files the appli
    > **Need to know**
    > - Does the Italian Embassy in Dhaka require a police clearance for a Decreto Flussi work visa?
 
-3. <a id="step-4-passport-police-clearance-and-certificates-item-3"></a>**Apostille your certificates in Bangladesh, not at the Italian Embassy.** The visa needs documents or certificates for the job sector you will work in ([Step 5, item 2: Submit the application at VFS](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-2)) <sup>[93](#o93)</sup>. Since June 2025 the Italian Embassy in Dhaka no longer legalises Bangladeshi public documents; they need an apostille (the international certificate under the Hague Apostille Convention) from Bangladesh's Ministry of Foreign Affairs (MoFA) through MyGov <sup>[101](#o101)</sup>. Italy accepts Bangladesh's apostille <sup>[102](#o102), [12](#o12)</sup>.
+3. <a id="step-4-passport-police-clearance-and-certificates-item-3"></a>**Apostille your certificates in Bangladesh, not at the Italian Embassy.** The visa needs documents or certificates for the job sector you will work in ([Step 5, item 2: Submit the application at VFS](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-2)) <sup>[94](#o94)</sup>. Since June 2025 the Italian Embassy in Dhaka no longer legalises Bangladeshi public documents; they need an apostille (the international certificate under the Hague Apostille Convention) from Bangladesh's Ministry of Foreign Affairs (MoFA) through MyGov <sup>[102](#o102)</sup>. Italy accepts Bangladesh's apostille <sup>[103](#o103), [12](#o12)</sup>.
 
-   You'll need <sup>[86](#o86), [103](#o103)</sup>:
+   You'll need <sup>[86](#o86), [104](#o104)</sup>:
 
    - a scan of each certificate (JPEG, JPG or PNG);
    - Tk 200 per page;
@@ -667,24 +667,24 @@ The employer, or its labour consultant or employer organisation, files the appli
    2. Pay Tk 200 per page online; it takes 5 working days <sup>[86](#o86)</sup>.
    3. An SMS comes when the apostille is issued; download it from your MyGov account <sup>[86](#o86)</sup>.
 
-   A birth certificate is first notarised, then attested by the Law Ministry, then by MoFA <sup>[104](#o104)</sup>. The Embassy accepts only one apostille per document <sup>[105](#o105), [106](#o106)</sup>.
+   A birth certificate is first notarised, then attested by the Law Ministry, then by MoFA <sup>[105](#o105)</sup>. The Embassy accepts only one apostille per document <sup>[106](#o106), [107](#o107)</sup>.
 
    > **Need to know**
    > - Must experience letters be apostilled for a Decreto Flussi visa, or only for the Blue Card?
 
-4. <a id="step-4-passport-police-clearance-and-certificates-item-4"></a>**Translate into Italian with an Embassy-authorised translator, if asked.** VFS Global takes all translation and legalisation requests, and legalising an e-apostille is free <sup>[101](#o101), [107](#o107), [108](#o108)</sup>. The Embassy's authorised translators are <sup>[101](#o101)</sup>:
+4. <a id="step-4-passport-police-clearance-and-certificates-item-4"></a>**Translate into Italian with an Embassy-authorised translator, if asked.** VFS Global takes all translation and legalisation requests, and legalising an e-apostille is free <sup>[102](#o102), [108](#o108), [109](#o109)</sup>. The Embassy's authorised translators are <sup>[102](#o102)</sup>:
 
    - Tradusoft.com, 136 Link Road, Middle Badda, Dhaka; +8801776015230;
    - EXINSO Ltd., House 63/4 (1st floor), Progoti Sharani, North Badda, Dhaka 1212; +8801797-412712;
    - Prof. Stefania Chiapello; +8801755596360.
 
-   The Embassy's 2026 fee list, at EUR 1 = Tk 140, charges EUR 37 (Tk 5,180) each for a police clearance or a study certificate <sup>[108](#o108)</sup>. A dichiarazione di valore (the Embassy's statement of what a foreign qualification is worth in Italy) is EUR 50 (Tk 7,000), free for study in Italy <sup>[108](#o108)</sup>.
+   The Embassy's 2026 fee list, at EUR 1 = Tk 140, charges EUR 37 (Tk 5,180) each for a police clearance or a study certificate <sup>[109](#o109)</sup>. A dichiarazione di valore (the Embassy's statement of what a foreign qualification is worth in Italy) is EUR 50 (Tk 7,000), free for study in Italy <sup>[109](#o109)</sup>.
 
    > **Need to know**
    > - What does the Embassy's EUR 37 fee for a police clearance or study certificate pay for: translation, legalisation or a certificate?
    > - Does a Decreto Flussi worker ever need a dichiarazione di valore, or only for the Blue Card and study?
 
-   **Scams:** Embassy appointments are always free, including through VFS; anyone selling a slot is not the Embassy <sup>[101](#o101)</sup>. Forging documents, signatures or seals is prosecuted <sup>[101](#o101)</sup>.
+   **Scams:** Embassy appointments are always free, including through VFS; anyone selling a slot is not the Embassy <sup>[102](#o102)</sup>. Forging documents, signatures or seals is prosecuted <sup>[102](#o102)</sup>.
 
 <a id="step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real"></a>
 
@@ -697,25 +697,25 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
 - Sylhet: Nirvana Inn Complex (4th floor), Ramer Dighir Par, Mirzajungle Road <sup>[10](#o10)</sup>;
 - help: info.itbd@vfshelpline.com, +880 9606777666 <sup>[10](#o10)</sup>.
 
-1. <a id="step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-1"></a>**Register on VFS's work-visa webform** as soon as you have the nulla osta <sup>[109](#o109), [24](#o24)</sup>.
+1. <a id="step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-1"></a>**Register on VFS's work-visa webform** as soon as you have the nulla osta <sup>[110](#o110), [24](#o24)</sup>.
 
-   You'll need <sup>[24](#o24), [110](#o110)</sup>:
+   You'll need <sup>[24](#o24), [111](#o111)</sup>:
 
    - your own email address;
    - a copy of the nulla osta, which the employer in Italy can provide.
 
-   1. Open [vfseu.mioot.com/forms/ITABDE](https://vfseu.mioot.com/forms/ITABDE/), enter your email and the captcha, and press "Get One Time Password" <sup>[110](#o110), [23](#o23)</sup>.
-   2. Enter the code from your email, fill in the form and upload the nulla osta; the same login later shows the status of your application <sup>[110](#o110), [24](#o24)</sup>.
-   3. Registering stops the nulla osta from expiring while you wait for an appointment <sup>[109](#o109)</sup>.
+   1. Open [vfseu.mioot.com/forms/ITABDE](https://vfseu.mioot.com/forms/ITABDE/), enter your email and the captcha, and press "Get One Time Password" <sup>[111](#o111), [23](#o23)</sup>.
+   2. Enter the code from your email, fill in the form and upload the nulla osta; the same login later shows the status of your application <sup>[111](#o111), [24](#o24)</sup>.
+   3. Registering stops the nulla osta from expiring while you wait for an appointment <sup>[110](#o110)</sup>.
    4. The Embassy checks the nulla osta and then gives you an appointment, within a few days for a 2025 nulla osta <sup>[24](#o24)</sup>. Holders of a 2023 or 2024 nulla osta who already applied wait until the immigration office in Italy finishes its review, after which VFS contacts them <sup>[24](#o24)</sup>.
 
-   Give your own phone and email, so VFS reaches you directly and not through an intermediary <sup>[11](#o11)</sup>. Before the webform, in 2024, workers waited six to seven months after the nulla osta for an appointment, and local brokers took money promising to guarantee one <sup>[N31 (2024)](#n31)</sup>. An L/N nulla osta (Article 27, outside the quota) follows a walk-in route instead (see Work visa: highly skilled and out-of-quota (EU Blue Card, Article 27)) <sup>[111](#o111), [29](#o29)</sup>.
+   Give your own phone and email, so VFS reaches you directly and not through an intermediary <sup>[11](#o11)</sup>. Before the webform, in 2024, workers waited six to seven months after the nulla osta for an appointment, and local brokers took money promising to guarantee one <sup>[N31 (2024)](#n31)</sup>. An L/N nulla osta (Article 27, outside the quota) follows a walk-in route instead (see Work visa: highly skilled and out-of-quota (EU Blue Card, Article 27)) <sup>[112](#o112), [29](#o29)</sup>.
 
    > **Need to know**
    > - In 2026, how many days pass between registering a nulla osta on the webform and getting the appointment email?
    > - Do brokers still sell "guaranteed" VFS work-visa appointments in Dhaka in 2026, now that the Embassy gives them from the webform, and for how much?
 
-2. <a id="step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-2"></a>**Submit the application at VFS.** You'll need <sup>[93](#o93)</sup>:
+2. <a id="step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-2"></a>**Submit the application at VFS.** You'll need <sup>[94](#o94)</sup>:
 
    - the original national ("D") visa form, filled in in English or Italian and signed;
    - one photo, 3.5 x 4.0 cm, colour, white background, taken in the last 6 months;
@@ -724,7 +724,7 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
    - documents or certificates for the job sector you will work in, such as experience letters or training certificates ([Step 4, item 3: Apostille your certificates in Bangladesh, not at the Italian Embassy](#step-4-passport-police-clearance-and-certificates-item-3));
    - anything else the Embassy asks for.
 
-   You give fingerprints at VFS; they are compulsory for every work visa applicant <sup>[2](#o2)</sup>. You may file only one visa application at a time, even with two passports <sup>[93](#o93)</sup>. Pay in cash, in taka, at the Embassy's rate of EUR 1 = Tk 140 <sup>[2](#o2)</sup>:
+   You give fingerprints at VFS; they are compulsory for every work visa applicant <sup>[2](#o2)</sup>. You may file only one visa application at a time, even with two passports <sup>[94](#o94)</sup>. Pay in cash, in taka, at the Embassy's rate of EUR 1 = Tk 140 <sup>[2](#o2)</sup>:
 
    - the visa fee: Tk 16,240 (EUR 116) <sup>[2](#o2)</sup>;
    - the VFS service charge: Tk 5,320 (EUR 38), VAT included <sup>[2](#o2)</sup>;
@@ -736,9 +736,9 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
    > - Which work-visa applicants pay the lower fee of Tk 12,600 (EUR 90) that VFS also lists <sup>[2](#o2)</sup>?
    > - What do Dhaka agents charge in 2026 to fill in the form or "manage" the file, on top of the Tk 21,830?
 
-3. <a id="step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-3"></a>**The employer must confirm within 15 days.** When the Embassy finishes its checks, the SUI emails the employer by PEC (posta elettronica certificata, certified email) asking it to confirm it still wants to hire you; if it does not confirm within 15 days the request counts as refused and the nulla osta is revoked <sup>[8](#o8), [93](#o93), [50](#o50), [21](#o21)</sup>. Only after this confirmation does the Embassy issue the visa <sup>[8](#o8)</sup>. Tell the employer to watch its PEC inbox once you have applied <sup>[21](#o21)</sup>.
+3. <a id="step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-3"></a>**The employer must confirm within 15 days.** When the Embassy finishes its checks, the SUI emails the employer by PEC (posta elettronica certificata, certified email) asking it to confirm it still wants to hire you; if it does not confirm within 15 days the request counts as refused and the nulla osta is revoked <sup>[8](#o8), [94](#o94), [50](#o50), [21](#o21)</sup>. Only after this confirmation does the Embassy issue the visa <sup>[8](#o8)</sup>. Tell the employer to watch its PEC inbox once you have applied <sup>[21](#o21)</sup>.
 
-4. <a id="step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-4"></a>**Follow the application and collect the passport.** If the Embassy wants more documents, VFS's passport tracker shows it with a deadline, and a wrong phone number or email is your loss <sup>[112](#o112)</sup>. Collect the passport within 90 days, or it goes back to the Embassy and on to Bangladesh's Ministry of Home Affairs <sup>[112](#o112)</sup>. To take your passport back before a decision, ask VFS in person with the signed withdrawal form, a copy of a valid ID and the VFS receipt <sup>[107](#o107)</sup>. By law the Embassy issues a Decreto Flussi work visa within 30 days of the application, but the deadline does not hold when checks with foreign authorities are needed <sup>[113](#o113)</sup>. Consulates also run their own checks and may ask for more documents or an interview <sup>[N13](#n13)</sup>. Across all consulates the wait for issue averaged 18 days in the 2025 round, but Dhaka took 290 days on average for the files suspended in 2024, and applicants from Bangladesh and the other countries under extra checks have waited up to almost ten months <sup>[N13](#n13)</sup>. A refusal comes without advance warning, so you cannot add missing papers first; it must give reasons, in a language you understand or else in English, French, Spanish or Arabic <sup>[N13](#n13), [114](#o114), [115](#o115)</sup>. You can appeal to the TAR (Tribunale Amministrativo Regionale, the regional administrative court) of Lazio within 60 days of notification, serving the appeal also on the Avvocatura dello Stato (the State Legal Service) <sup>[114](#o114), [115](#o115)</sup>. TAR appeals against a revoked nulla osta or visa can cost thousands of euros <sup>[N13](#n13)</sup>. A visa already issued is revoked if facts come to light that would have barred it <sup>[113](#o113)</sup>.
+4. <a id="step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-4"></a>**Follow the application and collect the passport.** If the Embassy wants more documents, VFS's passport tracker shows it with a deadline, and a wrong phone number or email is your loss <sup>[113](#o113)</sup>. Collect the passport within 90 days, or it goes back to the Embassy and on to Bangladesh's Ministry of Home Affairs <sup>[113](#o113)</sup>. To take your passport back before a decision, ask VFS in person with the signed withdrawal form, a copy of a valid ID and the VFS receipt <sup>[108](#o108)</sup>. By law the Embassy issues a Decreto Flussi work visa within 30 days of the application, but the deadline does not hold when checks with foreign authorities are needed <sup>[114](#o114)</sup>. Consulates also run their own checks and may ask for more documents or an interview <sup>[N13](#n13)</sup>. Across all consulates the wait for issue averaged 18 days in the 2025 round, but Dhaka took 290 days on average for the files suspended in 2024, and applicants from Bangladesh and the other countries under extra checks have waited up to almost ten months <sup>[N13](#n13)</sup>. A refusal comes without advance warning, so you cannot add missing papers first; it must give reasons, in a language you understand or else in English, French, Spanish or Arabic <sup>[N13](#n13), [115](#o115), [116](#o116)</sup>. You can appeal to the TAR (Tribunale Amministrativo Regionale, the regional administrative court) of Lazio within 60 days of notification, serving the appeal also on the Avvocatura dello Stato (the State Legal Service) <sup>[115](#o115), [116](#o116)</sup>. TAR appeals against a revoked nulla osta or visa can cost thousands of euros <sup>[N13](#n13)</sup>. A visa already issued is revoked if facts come to light that would have barred it <sup>[114](#o114)</sup>.
 
    > **Need to know**
    > - How many working days from VFS submission to visa does the Dhaka Embassy take in 2026 for a new (2025 or later) Decreto Flussi nulla osta?
@@ -746,11 +746,11 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
 
 **Check it is real:**
 
-1. <a id="work-visa-decreto-flussi-worker-non-seasonal-item-1"></a>**Your details.** The nulla osta, issued by the SUI, must carry your exact name, surname, sex and date of birth <sup>[93](#o93), [8](#o8)</sup>.
+1. <a id="work-visa-decreto-flussi-worker-non-seasonal-item-1"></a>**Your details.** The nulla osta, issued by the SUI, must carry your exact name, surname, sex and date of birth <sup>[94](#o94), [8](#o8)</sup>.
 2. <a id="work-visa-decreto-flussi-worker-non-seasonal-item-2"></a>**The Embassy's check.** The Embassy verifies every nulla osta registered on the webform before it gives an appointment; in May 2025 it said over 70% of webform entries carried fake or invalid nulla osta <sup>[24](#o24), [11](#o11)</sup>.
-3. <a id="work-visa-decreto-flussi-worker-non-seasonal-item-3"></a>**Ask the employer for the SUI's emails.** Verification of a nulla osta is done in Italy, and the Embassy tells holders to ask their employer for updates <sup>[94 (2024)](#o94), [21](#o21)</sup>. Official messages about the file usually go only to the employer, and there is no public portal to check a nulla osta by its number <sup>[N13](#n13)</sup>.
+3. <a id="work-visa-decreto-flussi-worker-non-seasonal-item-3"></a>**Ask the employer for the SUI's emails.** Verification of a nulla osta is done in Italy, and the Embassy tells holders to ask their employer for updates <sup>[95 (2024)](#o95), [21](#o21)</sup>. Official messages about the file usually go only to the employer, and there is no public portal to check a nulla osta by its number <sup>[N13](#n13)</sup>.
 4. <a id="work-visa-decreto-flussi-worker-non-seasonal-item-4"></a>**Ask the Embassy in writing** at visti.dhaka@esteri.it, attaching the nulla osta <sup>[10](#o10)</sup>.
-5. <a id="work-visa-decreto-flussi-worker-non-seasonal-item-5"></a>**The webform status** on vfseu.mioot.com shows your application's progress, and VFS notices come by SMS and email <sup>[110](#o110), [2](#o2)</sup>.
+5. <a id="work-visa-decreto-flussi-worker-non-seasonal-item-5"></a>**The webform status** on vfseu.mioot.com shows your application's progress, and VFS notices come by SMS and email <sup>[111](#o111), [2](#o2)</sup>.
 
 > **Need to know**
 > - Can a worker check an Italian visa sticker's number online, or only by writing to visti.dhaka@esteri.it?
@@ -764,7 +764,7 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
 
 ### 3.6 Step 6: Orientation, BMET clearance and the flight
 
-1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the compulsory 3-day pre-departure orientation (PDO)** at one of BMET's 70 training institutes; the institute sets the fee, paid against a money receipt <sup>[4](#o4)</sup>. Institute list: [bmet.gov.bd](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6) <sup>[116](#o116)</sup>. Download your certificate at [training.oep.gov.bd/pdo-certificate](https://training.oep.gov.bd/pdo-certificate) with your passport or NID number and the captcha <sup>[117](#o117)</sup>.
+1. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-1"></a>**Do the compulsory 3-day pre-departure orientation (PDO)** at one of BMET's 70 training institutes; the institute sets the fee, paid against a money receipt <sup>[4](#o4)</sup>. Institute list: [bmet.gov.bd](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6) <sup>[117](#o117)</sup>. Download your certificate at [training.oep.gov.bd/pdo-certificate](https://training.oep.gov.bd/pdo-certificate) with your passport or NID number and the captcha <sup>[118](#o118)</sup>.
 
    > **Need to know**
    > - How does an Italy-bound worker book a PDO place, and does any institute run an Italy session?
@@ -787,16 +787,16 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
    - clearance fee: Tk 250 <sup>[4](#o4)</sup>;
    - source tax on a single visa: Tk 400 (unattested visa) or Tk 250 (attested visa) <sup>[4](#o4)</sup>.
 
-   A woman going on a single visa also needs a no-objection letter from her legal guardian on Tk 150 non-judicial stamp paper <sup>[118 (2021)](#o118)</sup>.
+   A woman going on a single visa also needs a no-objection letter from her legal guardian on Tk 150 non-judicial stamp paper <sup>[119 (2021)](#o119)</sup>.
 
-   **Check it is real** at [portal.wewb.gov.bd/bmet-wewbm-check](https://portal.wewb.gov.bd/bmet-wewbm-check) with your passport number and the captcha <sup>[119](#o119)</sup>; the airport welfare desks at Dhaka, Chattogram and Sylhet check every departing worker's smart card <sup>[4](#o4)</sup>. **If it fails:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[4](#o4)</sup>.
+   **Check it is real** at [portal.wewb.gov.bd/bmet-wewbm-check](https://portal.wewb.gov.bd/bmet-wewbm-check) with your passport number and the captcha <sup>[120](#o120)</sup>; the airport welfare desks at Dhaka, Chattogram and Sylhet check every departing worker's smart card <sup>[4](#o4)</sup>. **If it fails:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[4](#o4)</sup>.
 
    > **Need to know**
    > - Does BMET check an Italian nulla osta or visa before clearance, and how? BMET's online visa check covers only Saudi Arabia, Qatar, Bahrain, Singapore and the UAE <sup>[4](#o4)</sup>.
    > - Is an Italy worker always cleared as a "single visa", or must an agency file it?
    > - Is the source tax for an Italian visa Tk 400 or Tk 250 (does a stamped D visa count as "attested")?
 
-3. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-3"></a>**Before you fly,** keep one set of copies at home and at least 3 with you, open at least 2 bank accounts (one yours, one a family member's), and never carry a packet whose contents you don't know <sup>[54](#o54)</sup>. Carry the contacts of the Embassy of Bangladesh in Rome: Via dell'Antartide 5-7, 00144 Rome; +39 06 808 3595; emergency +39 3511 766 537 <sup>[120](#o120)</sup>. The contratto di soggiorno includes the employer's promise to pay your journey home ([Step 2, item 1: Get a named offer from the employer, not a "visa"](#step-2-the-job-offer-and-contract-item-1)) <sup>[55](#o55)</sup>.
+3. <a id="step-6-orientation-bmet-clearance-and-the-flight-item-3"></a>**Before you fly,** keep one set of copies at home and at least 3 with you, open at least 2 bank accounts (one yours, one a family member's), and never carry a packet whose contents you don't know <sup>[54](#o54)</sup>. Carry the contacts of the Embassy of Bangladesh in Rome: Via dell'Antartide 5-7, 00144 Rome; +39 06 808 3595; emergency +39 3511 766 537 <sup>[121](#o121)</sup>. The contratto di soggiorno includes the employer's promise to pay your journey home ([Step 2, item 1: Get a named offer from the employer, not a "visa"](#step-2-the-job-offer-and-contract-item-1)) <sup>[55](#o55)</sup>.
 
    > **Need to know**
    > - Which airlines fly Dhaka to Rome or Milan in 2026, and what does a one-way ticket cost?
@@ -805,27 +805,27 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
 
 ### 3.7 Step 7: After arrival
 
-You have 8 working days from entry to apply for the permesso di soggiorno (residence permit), and 15 days to sign the contratto di soggiorno <sup>[9](#o9), [121](#o121), [8](#o8)</sup>.
+You have 8 working days from entry to apply for the permesso di soggiorno (residence permit), and 15 days to sign the contratto di soggiorno <sup>[9](#o9), [122](#o122), [8](#o8)</sup>.
 
 1. <a id="step-7-after-arrival-item-1"></a>**Sign the contratto di soggiorno within 15 days of entering Italy.** You and the employer sign it, digitally or you by hand, and the employer uploads it to the SUI on the ALI portal within the same 15 days <sup>[8](#o8), [50](#o50), [21](#o21)</sup>. You may work on the nulla osta while it is being signed <sup>[8](#o8)</sup>. If it is not sent in time the nulla osta is revoked, unless the delay was not your fault <sup>[8](#o8)</sup>.
 
    > **Need to know**
    > - Do SUIs still call workers in person after arrival (for the integration agreement, the codice fiscale and the kit), or is everything now done online by the employer?
 
-2. <a id="step-7-after-arrival-item-2"></a>**Get your codice fiscale (tax code).** You need the codice fiscale to enrol with the health service and choose a doctor <sup>[122 (2023)](#o122)</sup>. For a worker coming on a nulla osta, the SUI gives it <sup>[122 (2023)](#o122)</sup>.
+2. <a id="step-7-after-arrival-item-2"></a>**Get your codice fiscale (tax code).** You need the codice fiscale to enrol with the health service and choose a doctor <sup>[123 (2023)](#o123)</sup>. For a worker coming on a nulla osta, the SUI gives it <sup>[123 (2023)](#o123)</sup>.
 
-   1. The SUI first gives a provisional code made only of numbers <sup>[122 (2023)](#o122)</sup>.
-   2. The permanent code, of letters and numbers, is assigned when your permit is issued <sup>[122 (2023)](#o122)</sup>. It never expires <sup>[122 (2023)](#o122)</sup>.
-   3. If your details produce the same code as someone else's, the SUI sends you to any Agenzia delle Entrate office for a permanent one <sup>[122 (2023)](#o122)</sup>.
+   1. The SUI first gives a provisional code made only of numbers <sup>[123 (2023)](#o123)</sup>.
+   2. The permanent code, of letters and numbers, is assigned when your permit is issued <sup>[123 (2023)](#o123)</sup>. It never expires <sup>[123 (2023)](#o123)</sup>.
+   3. If your details produce the same code as someone else's, the SUI sends you to any Agenzia delle Entrate office for a permanent one <sup>[123 (2023)](#o123)</sup>.
 
-   If you have no codice fiscale at all, go to any Agenzia delle Entrate office with form AA4/8, filled in and signed, and your passport with visa or your permit <sup>[122 (2023)](#o122)</sup>. The Agenzia publishes its guide to the codice fiscale for foreigners in Bengali <sup>[123](#o123)</sup>.
+   If you have no codice fiscale at all, go to any Agenzia delle Entrate office with form AA4/8, filled in and signed, and your passport with visa or your permit <sup>[123 (2023)](#o123)</sup>. The Agenzia publishes its guide to the codice fiscale for foreigners in Bengali <sup>[124](#o124)</sup>.
 
    > **Need to know**
    > - With only the provisional numeric code from the SUI, do banks, phone shops and the comune accept it, or do they ask for the permanent code?
 
-3. <a id="step-7-after-arrival-item-3"></a>**Apply for the permesso di soggiorno through the SUI and the post office.** If you have a nulla osta, the SUI fills in the permit application and hands it to you in an envelope; you then take it to a post office with a Sportello Amico (the post-office counter that accepts permit applications) <sup>[88](#o88)</sup>. Some comuni (town councils) and authorised patronati (union-linked advice offices) also fill in the yellow-band kit free of charge <sup>[88](#o88)</sup>. Only you can hand it in, not a lawyer or agent <sup>[88](#o88)</sup>.
+3. <a id="step-7-after-arrival-item-3"></a>**Apply for the permesso di soggiorno through the SUI and the post office.** If you have a nulla osta, the SUI fills in the permit application and hands it to you in an envelope; you then take it to a post office with a Sportello Amico (the post-office counter that accepts permit applications) <sup>[89](#o89)</sup>. Some comuni (town councils) and authorised patronati (union-linked advice offices) also fill in the yellow-band kit free of charge <sup>[89](#o89)</sup>. Only you can hand it in, not a lawyer or agent <sup>[89](#o89)</sup>.
 
-   You'll need <sup>[89](#o89), [124 (2024)](#o124), [88](#o88)</sup>:
+   You'll need <sup>[90](#o90), [125 (2024)](#o125), [89](#o89)</sup>:
 
    - the application from the SUI (or the yellow-band kit, one per person);
    - a copy of the nulla osta and of the signed contratto di soggiorno;
@@ -835,24 +835,24 @@ You have 8 working days from entry to apply for the permesso di soggiorno (resid
    - a copy of the UNILAV (the employer's hiring notice to the job centre);
    - the money below.
 
-   **What it costs** <sup>[88](#o88), [121](#o121), [124 (2024)](#o124), [89](#o89), [1](#o1)</sup>:
+   **What it costs** <sup>[89](#o89), [122](#o122), [125 (2024)](#o125), [90](#o90), [1](#o1)</sup>:
 
    - EUR 16 (about Tk 2,230) revenue stamp (marca da bollo), bought at a tabaccheria (tobacconist);
    - EUR 30 (about Tk 4,190) paid to the post office clerk when you hand in the envelope;
    - one postal payment slip (bollettino) for EUR 30.46 (the permit card) plus a contribution: EUR 40 for a permit up to 1 year (slip total EUR 70.46, about Tk 9,840) or EUR 50 for a permit over 1 and up to 2 years (slip total EUR 80.46, about Tk 11,230).
 
-   A permanent contract gives a permit of up to 2 years and a fixed-term one up to 1 year, so expect EUR 126.46 (about Tk 17,650) or EUR 116.46 (about Tk 16,260) in all <sup>[9](#o9), [88](#o88), [89](#o89), [1](#o1)</sup>.
+   A permanent contract gives a permit of up to 2 years and a fixed-term one up to 1 year, so expect EUR 126.46 (about Tk 17,650) or EUR 116.46 (about Tk 16,260) in all <sup>[9](#o9), [89](#o89), [90](#o90), [1](#o1)</sup>.
 
-   1. **Book a slot** at a Sportello Amico post office on poste.it or the Poste Italiane app (optional, saves queueing) <sup>[88](#o88)</sup>. The list of Sportello Amico offices is on poste.it, or call 800.200.309 free, Monday to Saturday, 8:00 to 20:00 <sup>[88](#o88)</sup>.
-   2. **Fill in the bollettino** for the card plus contribution; slips are at every post office <sup>[88](#o88)</sup>.
-   3. **Hand in the envelope open,** with your passport for identification and all copies <sup>[88](#o88)</sup>.
-   4. **Keep the two papers the clerk gives you** <sup>[88](#o88)</sup>:
+   1. **Book a slot** at a Sportello Amico post office on poste.it or the Poste Italiane app (optional, saves queueing) <sup>[89](#o89)</sup>. The list of Sportello Amico offices is on poste.it, or call 800.200.309 free, Monday to Saturday, 8:00 to 20:00 <sup>[89](#o89)</sup>.
+   2. **Fill in the bollettino** for the card plus contribution; slips are at every post office <sup>[89](#o89)</sup>.
+   3. **Hand in the envelope open,** with your passport for identification and all copies <sup>[89](#o89)</sup>.
+   4. **Keep the two papers the clerk gives you** <sup>[89](#o89)</sup>:
       - the ricevuta (receipt), with codes to follow your application on portaleimmigrazione.it;
-      - the letter calling you to the Questura, with date, time and place; if no date can be set yet, the letter says it will come by registered post to the Italian address you gave <sup>[88](#o88)</sup>.
-   5. **Go to the Questura on the date** for fotosegnalamento (photo and fingerprints) <sup>[121](#o121), [88](#o88)</sup>. Bring the original passport and originals of every document copied into the kit, the post-office receipt, the appointment letter and 4 passport-size photos <sup>[124 (2024)](#o124)</sup>.
-   6. **Check when the card is ready** on poliziadistato.it after the fingerprint appointment <sup>[88](#o88)</sup>. The card shows your photo, fingerprints, codice fiscale and reason for stay <sup>[121](#o121)</sup>.
+      - the letter calling you to the Questura, with date, time and place; if no date can be set yet, the letter says it will come by registered post to the Italian address you gave <sup>[89](#o89)</sup>.
+   5. **Go to the Questura on the date** for fotosegnalamento (photo and fingerprints) <sup>[122](#o122), [89](#o89)</sup>. Bring the original passport and originals of every document copied into the kit, the post-office receipt, the appointment letter and 4 passport-size photos <sup>[125 (2024)](#o125)</sup>.
+   6. **Check when the card is ready** on poliziadistato.it after the fingerprint appointment <sup>[89](#o89)</sup>. The card shows your photo, fingerprints, codice fiscale and reason for stay <sup>[122](#o122)</sup>.
 
-   **What the receipt allows:** with the receipt of a first work-permit application you have the same rights as a permit holder, you are lawfully present and you may work while you wait, unless the police notify you and your employer of a reason to refuse <sup>[121](#o121), [50](#o50)</sup>. Keep it with your passport: it lets you move around in Italy <sup>[88](#o88)</sup>.
+   **What the receipt allows:** with the receipt of a first work-permit application you have the same rights as a permit holder, you are lawfully present and you may work while you wait, unless the police notify you and your employer of a reason to refuse <sup>[122](#o122), [50](#o50)</sup>. Keep it with your passport: it lets you move around in Italy <sup>[89](#o89)</sup>.
 
    **How long it takes:** by law the permit is issued within 90 days <sup>[9](#o9)</sup>. In practice some Questure are far slower: in March 2024 Florence organisations reported first appointments being set for September 2025, and in February 2025 protesters there put the average wait to collect a permit at 1 year, 6 months and 15 days <sup>[N78 (2024)](#n78), [N79](#n79)</sup>. In January 2025 a man died of cold outside the Rome Questura's immigration office, where people queue overnight for appointments <sup>[N79](#n79)</sup>. In March 2026 the founding president of BIMAS (Bangladesh Immigrants Association), a migrants' association in Rome, told Italian politicians that many Bangladeshis who came on Decreto Flussi visas since 2022 still had no residence permit despite a valid nulla osta and visa <sup>[N21](#n21)</sup>. Renewing the permit is in Your residence permit <sup>[9](#o9)</sup>.
 
@@ -861,51 +861,51 @@ You have 8 working days from entry to apply for the permesso di soggiorno (resid
    > - How long after fingerprints does a first work permit actually arrive in those cities in 2026?
    > - Can a worker holding only the first-issue receipt fly to Bangladesh and back, and what do Questure tell Bangladeshi workers in 2026?
 
-4. <a id="step-7-after-arrival-item-4"></a>**Sign the Accordo di integrazione (integration agreement).** Every newcomer over 16 asking for a permit of at least one year signs it with the state, at the SUI for a work permit; without it the permit is not issued <sup>[125](#o125), [121](#o121), [124 (2024)](#o124), [126](#o126)</sup>. You get a copy in a language you choose, or in English <sup>[127](#o127)</sup>.
+4. <a id="step-7-after-arrival-item-4"></a>**Sign the Accordo di integrazione (integration agreement).** Every newcomer over 16 asking for a permit of at least one year signs it with the state, at the SUI for a work permit; without it the permit is not issued <sup>[126](#o126), [122](#o122), [125 (2024)](#o125), [127](#o127)</sup>. You get a copy in a language you choose, or in English <sup>[128](#o128)</sup>.
 
-   - **How it works:** you start with 16 credits and must reach 30 credits within two years, including spoken Italian at level A2 and basic knowledge of the Constitution and civil life (health, school, work, tax) <sup>[127](#o127), [128](#o128)</sup>. If you have children, you commit to send them to school <sup>[127](#o127)</sup>.
-   - **The civic course:** a free session of 5 to 10 hours, within three months of signing; missing it costs 15 of your 16 credits <sup>[129](#o129)</sup>.
-   - **Earning credits:** without certificates, the SUI can test you, also at a CPIA (public adult-education centre) <sup>[130](#o130)</sup>. Enrolling with the health service and choosing a doctor gives 4 credits ([Step 7, item 6: Enrol with the health service (SSN) and choose a doctor](#step-7-after-arrival-item-6)) <sup>[131 (2024)](#o131)</sup>.
-   - **The check:** one month before the two years end, the SUI asks you to send documents within 15 days and offers a free test <sup>[128](#o128)</sup>. 30 credits or more closes the agreement; 1 to 29 extends it one year; zero or less means the permit is revoked or not renewed and you are expelled <sup>[128](#o128), [126](#o126)</sup>. Credits are also taken away for crimes or serious breaches of the law <sup>[132 (2024)](#o132)</sup>.
+   - **How it works:** you start with 16 credits and must reach 30 credits within two years, including spoken Italian at level A2 and basic knowledge of the Constitution and civil life (health, school, work, tax) <sup>[128](#o128), [129](#o129)</sup>. If you have children, you commit to send them to school <sup>[128](#o128)</sup>.
+   - **The civic course:** a free session of 5 to 10 hours, within three months of signing; missing it costs 15 of your 16 credits <sup>[130](#o130)</sup>.
+   - **Earning credits:** without certificates, the SUI can test you, also at a CPIA (public adult-education centre) <sup>[131](#o131)</sup>. Enrolling with the health service and choosing a doctor gives 4 credits ([Step 7, item 6: Enrol with the health service (SSN) and choose a doctor](#step-7-after-arrival-item-6)) <sup>[132 (2024)](#o132)</sup>.
+   - **The check:** one month before the two years end, the SUI asks you to send documents within 15 days and offers a free test <sup>[129](#o129)</sup>. 30 credits or more closes the agreement; 1 to 29 extends it one year; zero or less means the permit is revoked or not renewed and you are expelled <sup>[129](#o129), [127](#o127)</sup>. Credits are also taken away for crimes or serious breaches of the law <sup>[133 (2024)](#o133)</sup>.
 
    > **Need to know**
    > - Do Prefetture in 2026 actually call Bangladeshi workers to the civic session, and is it in person or online?
    > - Has any Bangladeshi worker had a permit refused for failing the integration agreement check?
 
-5. <a id="step-7-after-arrival-item-5"></a>**Register your residence at the comune (iscrizione anagrafica).** A non-EU citizen with a regular permit registers in the anagrafe (population register) of the comune where they live, on the same terms as Italians; in Rome it is compulsory <sup>[17](#o17), [133 (2024)](#o133)</sup>. The law requires you to ask for registration within 20 days of posting your permit application <sup>[134 (2024)](#o134)</sup>. You can register before the permit card arrives <sup>[135 (2024)](#o135), [136](#o136)</sup>.
+5. <a id="step-7-after-arrival-item-5"></a>**Register your residence at the comune (iscrizione anagrafica).** A non-EU citizen with a regular permit registers in the anagrafe (population register) of the comune where they live, on the same terms as Italians; in Rome it is compulsory <sup>[17](#o17), [134 (2024)](#o134)</sup>. The law requires you to ask for registration within 20 days of posting your permit application <sup>[135 (2024)](#o135)</sup>. You can register before the permit card arrives <sup>[136 (2024)](#o136), [137](#o137)</sup>.
 
-   You'll need (Rome and Milan lists for a worker awaiting the first work permit) <sup>[135 (2024)](#o135), [136](#o136)</sup>:
+   You'll need (Rome and Milan lists for a worker awaiting the first work permit) <sup>[136 (2024)](#o136), [137](#o137)</sup>:
 
    - a valid passport;
    - the post-office receipt of the permit application;
    - the SUI nulla osta, the contratto di soggiorno and the permit application filed at the SUI;
    - your codice fiscale (Milan asks for original and copy);
-   - if others already live in the flat, a declaration from the resident accepting you, with a copy of their ID <sup>[135 (2024)](#o135)</sup>.
+   - if others already live in the flat, a declaration from the resident accepting you, with a copy of their ID <sup>[136 (2024)](#o136)</sup>.
 
-   1. **Rome:** fill in the ministerial residence form, sign it, and hand it to the anagrafe office of your Municipio (city district) in person, by PEC or ordinary email, or by registered letter, with a copy of your ID <sup>[135 (2024)](#o135)</sup>. It is free <sup>[135 (2024)](#o135)</sup>. The office registers you within two working days, and registration counts from the day you declared <sup>[133 (2024)](#o133)</sup>.
-   2. **Milan:** apply online on the comune's form "Cambio di residenza per persone straniere provenienti dall'estero" and upload the documents; files sent by email are ignored, and each file may be up to 7MB <sup>[137](#o137), [138](#o138)</sup>. If you live as a guest, upload the host's consent declaration with the host's details and the rental or ownership references <sup>[138](#o138)</sup>.
+   1. **Rome:** fill in the ministerial residence form, sign it, and hand it to the anagrafe office of your Municipio (city district) in person, by PEC or ordinary email, or by registered letter, with a copy of your ID <sup>[136 (2024)](#o136)</sup>. It is free <sup>[136 (2024)](#o136)</sup>. The office registers you within two working days, and registration counts from the day you declared <sup>[134 (2024)](#o134)</sup>.
+   2. **Milan:** apply online on the comune's form "Cambio di residenza per persone straniere provenienti dall'estero" and upload the documents; files sent by email are ignored, and each file may be up to 7MB <sup>[138](#o138), [139](#o139)</sup>. If you live as a guest, upload the host's consent declaration with the host's details and the rental or ownership references <sup>[139](#o139)</sup>.
 
-   After every permit renewal, renew your declaration of residence at the anagrafe within 60 days, or you are removed from the register one year after the permit expires <sup>[135 (2024)](#o135)</sup>.
+   After every permit renewal, renew your declaration of residence at the anagrafe within 60 days, or you are removed from the register one year after the permit expires <sup>[136 (2024)](#o136)</sup>.
 
    > **Need to know**
    > - Do comuni with many Bangladeshis (Rome Municipio V and VI, Milan, Venice-Mestre, Monfalcone, Palermo) accept a residence at a shared flat where the landlord refuses to sign, and what do brokers charge for a residence address?
 
-6. <a id="step-7-after-arrival-item-6"></a>**Enrol with the health service (SSN) and choose a doctor.** As an employed worker you must enrol in the SSN (Servizio Sanitario Nazionale, the national health service) and you get the same care as Italians; your dependent family members are covered too <sup>[139](#o139)</sup>. Go to the ASL (Azienda Sanitaria Locale, local health authority) of your comune of residence or, if you are not yet resident, of the address on your permit <sup>[131 (2024)](#o131), [139](#o139)</sup>.
+6. <a id="step-7-after-arrival-item-6"></a>**Enrol with the health service (SSN) and choose a doctor.** As an employed worker you must enrol in the SSN (Servizio Sanitario Nazionale, the national health service) and you get the same care as Italians; your dependent family members are covered too <sup>[140](#o140)</sup>. Go to the ASL (Azienda Sanitaria Locale, local health authority) of your comune of residence or, if you are not yet resident, of the address on your permit <sup>[132 (2024)](#o132), [140](#o140)</sup>.
 
-   You'll need <sup>[140](#o140), [141](#o141), [122 (2023)](#o122)</sup>:
+   You'll need <sup>[141](#o141), [142](#o142), [123 (2023)](#o123)</sup>:
 
    - your permit or the post-office receipt of the application;
    - with only the receipt: your employment contract or last payslip;
    - your codice fiscale;
    - a signed undertaking to report any change in your status.
 
-   1. **Choose your medico di base** (family doctor) at the ASL counter; this also earns 4 integration credits <sup>[131 (2024)](#o131)</sup>.
-   2. **Collect the tessera sanitaria** (health card). With only the receipt, it is given on showing your passport and visa, and enrolment lasts up to 3 months, extendable <sup>[142 (2013)](#o142)</sup>. Enrolment ends when the permit expires or is revoked <sup>[141](#o141)</sup>.
+   1. **Choose your medico di base** (family doctor) at the ASL counter; this also earns 4 integration credits <sup>[132 (2024)](#o132)</sup>.
+   2. **Collect the tessera sanitaria** (health card). With only the receipt, it is given on showing your passport and visa, and enrolment lasts up to 3 months, extendable <sup>[143 (2013)](#o143)</sup>. Enrolment ends when the permit expires or is revoked <sup>[142](#o142)</sup>.
 
    > **Need to know**
    > - In Rome and Milan in 2026, does the ASL enrol a newly arrived worker with only the post-office receipt and the provisional numeric codice fiscale?
 
-7. <a id="step-7-after-arrival-item-7"></a>**Get an identity card (carta d'identità), if you want one.** Once registered as a resident, you can ask the comune for an electronic identity card (CIE); for non-EU residents it is valid only as ID in Italy, not for travel abroad <sup>[143](#o143)</sup>. In Rome, show a valid ID and your permit, book on prenotazionicie.interno.gov.it, and pay EUR 22.21 (about Tk 3,100); the card comes by post within 6 days <sup>[143](#o143), [144](#o144), [145](#o145), [1](#o1)</sup>.
+7. <a id="step-7-after-arrival-item-7"></a>**Get an identity card (carta d'identità), if you want one.** Once registered as a resident, you can ask the comune for an electronic identity card (CIE); for non-EU residents it is valid only as ID in Italy, not for travel abroad <sup>[144](#o144)</sup>. In Rome, show a valid ID and your permit, book on prenotazionicie.interno.gov.it, and pay EUR 22.21 (about Tk 3,100); the card comes by post within 6 days <sup>[144](#o144), [145](#o145), [146](#o146), [1](#o1)</sup>.
 
 8. <a id="step-7-after-arrival-item-8"></a>**SIM card and bank account.** To activate a SIM online, an operator such as ho. Mobile asks for your name, surname and codice fiscale and checks your ID document by video selfie <sup>[N80](#n80)</sup>. Opening a bank or post-office account is in Sending money home <sup>[N81 (2022)](#n81)</sup>.
 
@@ -924,7 +924,7 @@ The main scams, each covered where it happens:
 
 - **The fake or empty nulla osta.** Firms in Italy have filed hiring requests only to sell the nulla osta, with no job behind it, and networks have used employers' names without their knowledge ([Step 1, item 4: If a relative, broker or agency brings you an employer, check the employer can legally hire you](#step-1-find-a-real-job-item-4)) <sup>[N2](#n2), [N32](#n32), [N33](#n33)</sup>. In May 2025 the Embassy found fake or invalid nulla osta in over 70% of webform entries; check yours as in [Step 5: The visa at the Italian Embassy in Dhaka, and checking it is real](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real), "Check it is real" <sup>[11](#o11), [24](#o24)</sup>.
 - **"I know someone at the Embassy."** Italian Foreign Ministry staff and two Bangladeshi middlemen were arrested in 2025 over exactly this offer (see [How a job reaches you](#how-a-job-reaches-you-and-who-takes-a-cut), and who takes a cut) <sup>[N36](#n36), [51](#o51)</sup>. The Embassy and VFS take only the published fees, and paying an intermediary risks cancellation of the visa and legal action <sup>[11](#o11), [N11](#n11)</sup>.
-- **Paid appointments.** Embassy appointments are free, including through VFS; brokers have taken money promising to guarantee one ([Step 5, item 1: Register on VFS's work-visa webform](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-1)) <sup>[101](#o101), [N31 (2024)](#n31)</sup>.
+- **Paid appointments.** Embassy appointments are free, including through VFS; brokers have taken money promising to guarantee one ([Step 5, item 1: Register on VFS's work-visa webform](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real-item-1)) <sup>[102](#o102), [N31 (2024)](#n31)</sup>.
 - **The "L/N carta blu" nulla osta,** sold as a sure route; it is only for highly qualified workers ([Step 5: The visa at the Italian Embassy in Dhaka, and checking it is real](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real), "Scams") <sup>[29](#o29)</sup>.
 - **The passport held as security.** One broker kept a worker's passport until the last instalment; a ring working from a Gulshan-1 travel agency in Dhaka took a woman's passport and returned it only after she paid Tk 4.4 lakh into their bank accounts <sup>[N5](#n5), [N72](#n72)</sup>. Neither the Embassy nor VFS holds a passport against your will <sup>[11](#o11)</sup>.
 - **Someone else flies on your visa.** In July 2026 the CID (Criminal Investigation Department) arrested seven members of the same ring, who had sent another woman to Italy on a woman's family visa; she learned at Dhaka airport that the other woman had flown on 24 April <sup>[N72](#n72)</sup>. The broker approached her as she collected her passport from the Embassy <sup>[N72](#n72)</sup>. Its alleged leader had sent about 30 people this way since 2016 <sup>[N72](#n72)</sup>.
@@ -936,14 +936,14 @@ Complain as in [Step 1, item 7: If a broker or agency takes your money](#step-1-
 #### 3.8.2 Tried by workers
 
 - **Fake Schengen visas.** In May 2026 three men flew to Rome on fake Schengen visas with a Biman ground officer's help; two were caught at Rome airport and sent back, after agreeing Tk 30 lakh each and paying Tk 20 lakh up front, and the CID arrested the officer <sup>[N70](#n70)</sup>. The Embassy warns that entering with a fraudulent visa leads to immediate repatriation <sup>[77](#o77)</sup>.
-- **Two applications with two passports.** Only one visa application per person is allowed at a time <sup>[93](#o93), [105](#o105)</sup>.
-- **Forged papers.** A nulla osta obtained with forged or fraudulent documents is refused or revoked, and forging or using a forged visa, permit or contratto di soggiorno carries 1 to 6 years' prison in Italy (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[8](#o8), [9](#o9)</sup>. Italian embassies report every forged document behind a visa application to the Italian judicial authorities <sup>[113](#o113)</sup>.
+- **Two applications with two passports.** Only one visa application per person is allowed at a time <sup>[94](#o94), [106](#o106)</sup>.
+- **Forged papers.** A nulla osta obtained with forged or fraudulent documents is refused or revoked, and forging or using a forged visa, permit or contratto di soggiorno carries 1 to 6 years' prison in Italy (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[8](#o8), [9](#o9)</sup>. Italian embassies report every forged document behind a visa application to the Italian judicial authorities <sup>[114](#o114)</sup>.
 
 <a id="your-rights-at-work"></a>
 
 ### 3.9 Your rights at work
 
-With a valid permit you have, by law, the same treatment and rights at work as an Italian worker <sup>[68](#o68)</sup>. Minimum pay and overtime premiums are set by the CCNL (contratto collettivo nazionale di lavoro, the national collective contract) for your sector; if you came on a Decreto Flussi (Italy's yearly work-quota decree) nulla osta (work authorisation), a labour consultant or employer organisation had to certify that your employer follows it, as part of the employer's hiring request, unless you work as a domestic worker for an employer who is not self-sufficient (["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 2: The job offer and contract](#step-2-the-job-offer-and-contract)) <sup>[67](#o67), [N41](#n41), [N42](#n42), [84](#o84), [8](#o8), [16](#o16)</sup>. Each CCNL has a code in the register of CNEL (Consiglio Nazionale dell'Economia e del Lavoro, the national council that keeps the archive of national collective contracts deposited with it); the main sector contracts, each signed by member federations of the trade union confederations CGIL, CISL and UIL, are A011 for farm workers, F012 for construction, H052 for hotels and tourism, H05Y for bars, restaurants and catering (the contract signed by the employers' federation FIPE), K511 for cleaning and multiservices, I100 for logistics and H501 for domestic work <sup>[146](#o146)</sup>. For unpaid or underpaid wages, overtime, 13th month or TFR (trattamento di fine rapporto, end-of-service pay), use the steps under If you aren't paid <sup>[147](#o147)</sup>.
+With a valid permit you have, by law, the same treatment and rights at work as an Italian worker <sup>[68](#o68)</sup>. Minimum pay and overtime premiums are set by the CCNL (contratto collettivo nazionale di lavoro, the national collective contract) for your sector; if you came on a Decreto Flussi (Italy's yearly work-quota decree) nulla osta (work authorisation), a labour consultant or employer organisation had to certify that your employer follows it, as part of the employer's hiring request, unless you work as a domestic worker for an employer who is not self-sufficient (["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 2: The job offer and contract](#step-2-the-job-offer-and-contract)) <sup>[67](#o67), [N41](#n41), [N42](#n42), [84](#o84), [8](#o8), [16](#o16)</sup>. Each CCNL has a code in the register of CNEL (Consiglio Nazionale dell'Economia e del Lavoro, the national council that keeps the archive of national collective contracts deposited with it); the main sector contracts, each signed by member federations of the trade union confederations CGIL, CISL and UIL, are A011 for farm workers, F012 for construction, H052 for hotels and tourism, H05Y for bars, restaurants and catering (the contract signed by the employers' federation FIPE), K511 for cleaning and multiservices, I100 for logistics and H501 for domestic work <sup>[147](#o147)</sup>. For unpaid or underpaid wages, overtime, 13th month or TFR (trattamento di fine rapporto, end-of-service pay), use the steps under If you aren't paid <sup>[148](#o148)</sup>.
 
 > **Need to know**
 > - Which CCNL code do most Bangladeshi Decreto Flussi workers find on their contratto di soggiorno (contract of stay), and how often is it a "pirate" contract signed by minor unions with lower minimums instead of the CGIL-CISL-UIL contract for the sector?
@@ -969,11 +969,11 @@ Monthly or hourly minimums, gross (before tax and contributions), in the sectors
 
 #### 3.9.2 Your payslip, and the "paga globale" trick
 
-Your employer must pay wages through a bank or post office (transfer, cheque or card), never in cash, and is fined EUR 1,000 to 5,000 (about Tk 1,39,600 to 6,98,000) for paying cash; opening an account is in Sending money home <sup>[57 (2018)](#o57), [1](#o1)</sup>. Your signature on the busta paga (payslip) does not prove you were paid, so keep your bank statements <sup>[57 (2018)](#o57)</sup>. The Labour Inspectorate takes claims for wages whether or not they appear on the payslip <sup>[147](#o147)</sup>.
+Your employer must pay wages through a bank or post office (transfer, cheque or card), never in cash, and is fined EUR 1,000 to 5,000 (about Tk 1,39,600 to 6,98,000) for paying cash; opening an account is in Sending money home <sup>[57 (2018)](#o57), [1](#o1)</sup>. Your signature on the busta paga (payslip) does not prove you were paid, so keep your bank statements <sup>[57 (2018)](#o57)</sup>. The Labour Inspectorate takes claims for wages whether or not they appear on the payslip <sup>[148](#o148)</sup>.
 
 A known trick in subcontracting is the "paga globale": a flat sum that folds in holiday pay, leave and TFR, while the payslip carries invented items that are never paid <sup>[N46 (2023)](#n46)</sup>. Among subcontractors at the Fincantieri shipyards, whose workers included Bangladeshis, the Guardia di Finanza (Italy's financial police) found 1,951 workers paid irregularly and about EUR 6 million (about Tk 84 crore) paid off the books; 383 workers took under EUR 7 gross an hour (about Tk 977) because they needed the job to renew their permit <sup>[N46 (2023)](#n46), [1](#o1)</sup>.
 
-Keep your own sheet of the days and hours you work and every payment you receive; the Labour Inspectorate asks for exactly this ([If you aren't paid, item 2: File a request for inspection (Modulo INL 31) with the Ispettorato Territoriale del Lavoro (ITL, the Labour Inspectorate) of the province where you work](#if-you-arent-paid-item-2)) <sup>[147](#o147)</sup>.
+Keep your own sheet of the days and hours you work and every payment you receive; the Labour Inspectorate asks for exactly this ([If you aren't paid, item 2: File a request for inspection (Modulo INL 31) with the Ispettorato Territoriale del Lavoro (ITL, the Labour Inspectorate) of the province where you work](#if-you-arent-paid-item-2)) <sup>[148](#o148)</sup>.
 
 > **Need to know**
 > - Does the "paga globale" still run among the Monfalcone shipyard subcontractors in 2026, and what hourly rate do Bangladeshi welders and fitters there actually take home?
@@ -983,24 +983,24 @@ Keep your own sheet of the days and hours you work and every payment you receive
 
 #### 3.9.3 Hours, rest and leave
 
-Normal hours are 40 a week <sup>[148](#o148)</sup>. With overtime, the average may not exceed 48 hours a week <sup>[149](#o149)</sup>. Overtime is counted separately and paid with the premium set in your CCNL; where the CCNL says nothing, it needs your agreement and is capped at 250 hours a year <sup>[67](#o67)</sup>. You are entitled to 11 hours' rest in a row every 24 hours, and at least 24 hours in a row every 7 days, normally on Sunday <sup>[150](#o150), [151](#o151)</sup>. Paid leave is at least four weeks a year, and it can't be swapped for money except when the job ends <sup>[152](#o152)</sup>.
+Normal hours are 40 a week <sup>[149](#o149)</sup>. With overtime, the average may not exceed 48 hours a week <sup>[150](#o150)</sup>. Overtime is counted separately and paid with the premium set in your CCNL; where the CCNL says nothing, it needs your agreement and is capped at 250 hours a year <sup>[67](#o67)</sup>. You are entitled to 11 hours' rest in a row every 24 hours, and at least 24 hours in a row every 7 days, normally on Sunday <sup>[151](#o151), [152](#o152)</sup>. Paid leave is at least four weeks a year, and it can't be swapped for money except when the job ends <sup>[153](#o153)</sup>.
 
 <a id="sick-pay"></a>
 
 #### 3.9.4 Sick pay
 
-1. <a id="sick-pay-item-1"></a>**Go to your medico di base (family doctor),** chosen when you enrol with the health service (["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 7: After arrival](#step-7-after-arrival)); the doctor sends the sickness certificate online to INPS (Istituto Nazionale della Previdenza Sociale, the national social security institute), so you don't send it yourself <sup>[131 (2024)](#o131), [153](#o153)</sup>.
-2. <a id="sick-pay-item-2"></a>**Stay at home during check hours,** 10:00 to 12:00 and 17:00 to 19:00, every day on the certificate, weekends and holidays included <sup>[153](#o153)</sup>.
+1. <a id="sick-pay-item-1"></a>**Go to your medico di base (family doctor),** chosen when you enrol with the health service (["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 7: After arrival](#step-7-after-arrival)); the doctor sends the sickness certificate online to INPS (Istituto Nazionale della Previdenza Sociale, the national social security institute), so you don't send it yourself <sup>[132 (2024)](#o132), [154](#o154)</sup>.
+2. <a id="sick-pay-item-2"></a>**Stay at home during check hours,** 10:00 to 12:00 and 17:00 to 19:00, every day on the certificate, weekends and holidays included <sup>[154](#o154)</sup>.
 
-What you get: INPS pays from day 4, at 50% of average daily pay up to day 20 and 66.66% from day 21 to day 180; the first three days are paid by the employer only if your CCNL says so <sup>[153](#o153)</sup>.
+What you get: INPS pays from day 4, at 50% of average daily pay up to day 20 and 66.66% from day 21 to day 180; the first three days are paid by the employer only if your CCNL says so <sup>[154](#o154)</sup>.
 
 <a id="injury-at-work"></a>
 
 #### 3.9.5 Injury at work
 
-Tell the employer at once, even about a small injury; if you don't and the employer doesn't know, the days before the employer learns of it are not paid <sup>[154](#o154)</sup>.
+Tell the employer at once, even about a small injury; if you don't and the employer doesn't know, the days before the employer learns of it are not paid <sup>[155](#o155)</sup>.
 
-What you get: INAIL (Istituto Nazionale Assicurazione Infortuni sul Lavoro, the national work-accident insurer) pays 60% of daily pay from the fourth day after the accident while you can't work, and 75% from day 91 <sup>[155](#o155)</sup>. For long-term disability, death and an employer who hides the accident, see [If a worker dies](#if-a-worker-dies), is injured or loses the job <sup>[155](#o155)</sup>.
+What you get: INAIL (Istituto Nazionale Assicurazione Infortuni sul Lavoro, the national work-accident insurer) pays 60% of daily pay from the fourth day after the accident while you can't work, and 75% from day 91 <sup>[156](#o156)</sup>. For long-term disability, death and an employer who hides the accident, see [If a worker dies](#if-a-worker-dies), is injured or loses the job <sup>[156](#o156)</sup>.
 
 > **Need to know**
 > - Who issues the INAIL injury certificate to a worker (the hospital emergency department or the family doctor), and must the worker keep or send a copy?
@@ -1009,13 +1009,13 @@ What you get: INAIL (Istituto Nazionale Assicurazione Infortuni sul Lavoro, the 
 
 #### 3.9.6 End-of-service pay (TFR)
 
-Every employee gets the TFR whenever the job ends, however it ends <sup>[156](#o156)</sup>. Each year adds that year's pay divided by 13.5, roughly one month's pay <sup>[156](#o156)</sup>. A missing TFR can be claimed through the Labour Inspectorate ([If you aren't paid, item 2: File a request for inspection (Modulo INL 31) with the Ispettorato Territoriale del Lavoro (ITL, the Labour Inspectorate) of the province where you work](#if-you-arent-paid-item-2)) <sup>[147](#o147)</sup>.
+Every employee gets the TFR whenever the job ends, however it ends <sup>[157](#o157)</sup>. Each year adds that year's pay divided by 13.5, roughly one month's pay <sup>[157](#o157)</sup>. A missing TFR can be claimed through the Labour Inspectorate ([If you aren't paid, item 2: File a request for inspection (Modulo INL 31) with the Ispettorato Territoriale del Lavoro (ITL, the Labour Inspectorate) of the province where you work](#if-you-arent-paid-item-2)) <sup>[148](#o148)</sup>.
 
 <a id="your-italian-pension"></a>
 
 #### 3.9.7 Your Italian pension
 
-The INPS contributions taken from your pay build an Italian pension you keep after going home for good; how to claim it from Bangladesh is under Coming home (see [Pension after you go home](#pension-after-you-go-home)) <sup>[157](#o157), [8](#o8)</sup>.
+The INPS contributions taken from your pay build an Italian pension you keep after going home for good; how to claim it from Bangladesh is under Coming home (see [Pension after you go home](#pension-after-you-go-home)) <sup>[158](#o158), [8](#o8)</sup>.
 
 <a id="your-residence-permit"></a>
 
@@ -1025,7 +1025,7 @@ The INPS contributions taken from your pay build an Italian pension you keep aft
 
 #### 3.10.1 How long you can stay
 
-The permesso di soggiorno (residence permit) for work lasts as long as your contratto di soggiorno (contract of stay), up to 1 year on a fixed-term contract and 2 years on a permanent one <sup>[9](#o9)</sup>. Each renewal can last up to 3 years <sup>[9](#o9), [121](#o121)</sup>. While a permit is being issued, renewed or converted, the post-office receipt lets you stay and work, even after the 60-day limit, unless the police notify you of a reason to refuse <sup>[49](#o49)</sup>.
+The permesso di soggiorno (residence permit) for work lasts as long as your contratto di soggiorno (contract of stay), up to 1 year on a fixed-term contract and 2 years on a permanent one <sup>[9](#o9)</sup>. Each renewal can last up to 3 years <sup>[9](#o9), [122](#o122)</sup>. While a permit is being issued, renewed or converted, the post-office receipt lets you stay and work, even after the 60-day limit, unless the police notify you of a reason to refuse <sup>[49](#o49)</sup>.
 
 <a id="renewing"></a>
 
@@ -1033,26 +1033,26 @@ The permesso di soggiorno (residence permit) for work lasts as long as your cont
 
 Ask the Questore (head of the Questura, the provincial police immigration office) of the province where you live to renew your permit at least 90 days before it expires <sup>[9](#o9)</sup>. If it expired more than 60 days ago and you did not ask to renew it, the Prefetto (the government's representative in the province) orders your expulsion <sup>[69](#o69)</sup>.
 
-You'll need <sup>[88](#o88), [89](#o89)</sup>:
+You'll need <sup>[89](#o89), [90](#o90)</sup>:
 
-- the yellow-band kit (one per person), free at every post office <sup>[88](#o88)</sup>;
-- your passport, and A4 copies of every passport page with your details, visas and stamps <sup>[88](#o88)</sup>;
-- copies of your UNILAV (the employer's hiring notice to the job centre) and your last tax return or CUD (Certificazione Unica, the employer's yearly income statement) <sup>[89](#o89)</sup>;
+- the yellow-band kit (one per person), free at every post office <sup>[89](#o89)</sup>;
+- your passport, and A4 copies of every passport page with your details, visas and stamps <sup>[89](#o89)</sup>;
+- copies of your UNILAV (the employer's hiring notice to the job centre) and your last tax return or CUD (Certificazione Unica, the employer's yearly income statement) <sup>[90](#o90)</sup>;
 - the money below.
 
-**What it costs** <sup>[88](#o88), [121](#o121), [89](#o89), [1](#o1)</sup>:
+**What it costs** <sup>[89](#o89), [122](#o122), [90](#o90), [1](#o1)</sup>:
 
-- EUR 16 (about Tk 2,234) revenue stamp (marca da bollo), from a tabaccheria (tobacconist) <sup>[88](#o88), [1](#o1)</sup>;
-- EUR 30 (about Tk 4,188) to the post-office clerk when you hand in the kit <sup>[88](#o88), [1](#o1)</sup>;
-- one postal slip (bollettino): EUR 70.46 (about Tk 9,836) for a permit of up to 1 year, or EUR 80.46 (about Tk 11,232) for over 1 and up to 2 years <sup>[88](#o88), [121](#o121), [89](#o89), [1](#o1)</sup>.
+- EUR 16 (about Tk 2,234) revenue stamp (marca da bollo), from a tabaccheria (tobacconist) <sup>[89](#o89), [1](#o1)</sup>;
+- EUR 30 (about Tk 4,188) to the post-office clerk when you hand in the kit <sup>[89](#o89), [1](#o1)</sup>;
+- one postal slip (bollettino): EUR 70.46 (about Tk 9,836) for a permit of up to 1 year, or EUR 80.46 (about Tk 11,232) for over 1 and up to 2 years <sup>[89](#o89), [122](#o122), [90](#o90), [1](#o1)</sup>.
 
-1. <a id="renewing-item-1"></a>**Have the kit filled in.** Some comuni (town councils) and patronati fill it in free of charge <sup>[88](#o88)</sup>.
-2. <a id="renewing-item-2"></a>**Hand it in, yourself, at a Sportello Amico post office** (the counters that take permit applications), open, with your passport and the copies; no agent or lawyer can do it for you <sup>[88](#o88)</sup>. Find the offices on poste.it or on 800.200.309, free, Monday to Saturday, 8:00 to 20:00 <sup>[88](#o88)</sup>.
-3. <a id="renewing-item-3"></a>**Keep the receipt and the Questura appointment letter** the clerk gives you; the receipt lets you stay and work while you wait ([How long you can stay](#how-long-you-can-stay)) <sup>[88](#o88), [49](#o49)</sup>.
-4. <a id="renewing-item-4"></a>**Go to the Questura on the date** to be fingerprinted again <sup>[9](#o9)</sup>. Then check when the card is ready on poliziadistato.it <sup>[88](#o88)</sup>.
-5. <a id="renewing-item-5"></a>**Renew your residence registration at the comune within 60 days of every renewal,** or you are struck off the register one year after the permit expires <sup>[135 (2024)](#o135)</sup>.
+1. <a id="renewing-item-1"></a>**Have the kit filled in.** Some comuni (town councils) and patronati fill it in free of charge <sup>[89](#o89)</sup>.
+2. <a id="renewing-item-2"></a>**Hand it in, yourself, at a Sportello Amico post office** (the counters that take permit applications), open, with your passport and the copies; no agent or lawyer can do it for you <sup>[89](#o89)</sup>. Find the offices on poste.it or on 800.200.309, free, Monday to Saturday, 8:00 to 20:00 <sup>[89](#o89)</sup>.
+3. <a id="renewing-item-3"></a>**Keep the receipt and the Questura appointment letter** the clerk gives you; the receipt lets you stay and work while you wait ([How long you can stay](#how-long-you-can-stay)) <sup>[89](#o89), [49](#o49)</sup>.
+4. <a id="renewing-item-4"></a>**Go to the Questura on the date** to be fingerprinted again <sup>[9](#o9)</sup>. Then check when the card is ready on poliziadistato.it <sup>[89](#o89)</sup>.
+5. <a id="renewing-item-5"></a>**Renew your residence registration at the comune within 60 days of every renewal,** or you are struck off the register one year after the permit expires <sup>[136 (2024)](#o136)</sup>.
 
-What you get back: a permit, issued or renewed by law within 90 days <sup>[9](#o9)</sup>. A permit is also revoked or not renewed if your integration agreement (accordo di integrazione, signed on arrival) ends with zero credits (["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 7: After arrival](#step-7-after-arrival)) <sup>[128](#o128)</sup>.
+What you get back: a permit, issued or renewed by law within 90 days <sup>[9](#o9)</sup>. A permit is also revoked or not renewed if your integration agreement (accordo di integrazione, signed on arrival) ends with zero credits (["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 7: After arrival](#step-7-after-arrival)) <sup>[129](#o129)</sup>.
 
 > **Need to know**
 > - What contribution goes on the bollettino for a 3-year renewal (the 2017 decree lists EUR 40 and EUR 50 only for permits up to 2 years)?
@@ -1073,16 +1073,16 @@ Losing the job, even by resigning, does not cancel your permit or your family's 
 
 #### 3.10.4 Long-term EU permit
 
-After 5 years with a valid permit, you can ask the Questura for the EU long-term residence permit (permesso di soggiorno UE per soggiornanti di lungo periodo) <sup>[158](#o158)</sup>.
+After 5 years with a valid permit, you can ask the Questura for the EU long-term residence permit (permesso di soggiorno UE per soggiornanti di lungo periodo) <sup>[159](#o159)</sup>.
 
-You'll need <sup>[158](#o158), [89](#o89)</sup>:
+You'll need <sup>[159](#o159), [90](#o90)</sup>:
 
-- lawful income of at least the yearly assegno sociale (the state's minimum social allowance), EUR 7,101.12 (about Tk 9,91,300) in 2026 <sup>[159](#o159), [1](#o1)</sup>;
-- a pass in an Italian language test <sup>[158](#o158)</sup>;
-- a housing suitability certificate from your comune (how to get one: Family reunification, [Step 2: Apply for the nulla osta on the ALI portal](#step-2-apply-for-the-nulla-osta-on-the-ali-portal)) <sup>[89](#o89)</sup>;
-- the post-office kit, with a slip of EUR 130.46 (about Tk 18,212), which includes a EUR 100 contribution <sup>[89](#o89), [121](#o121), [1](#o1)</sup>.
+- lawful income of at least the yearly assegno sociale (the state's minimum social allowance), EUR 7,101.12 (about Tk 9,91,300) in 2026 <sup>[160](#o160), [1](#o1)</sup>;
+- a pass in an Italian language test <sup>[159](#o159)</sup>;
+- a housing suitability certificate from your comune (how to get one: Family reunification, [Step 2: Apply for the nulla osta on the ALI portal](#step-2-apply-for-the-nulla-osta-on-the-ali-portal)) <sup>[90](#o90)</sup>;
+- the post-office kit, with a slip of EUR 130.46 (about Tk 18,212), which includes a EUR 100 contribution <sup>[90](#o90), [122](#o122), [1](#o1)</sup>.
 
-What you get back: a permit issued within 90 days, valid 10 years and renewed automatically <sup>[158](#o158)</sup>. People in the sector say a worker must work at least 5 years in the country that gave the work permit, and can work in another country only after getting a residence permit; going earlier makes him an irregular worker there <sup>[N18](#n18)</sup>. Your children under 18 living with you get the long-term permit too, you no longer have to prove Italian at B1 for citizenship, and losing all integration-agreement credits no longer costs you the permit <sup>[160](#o160), [161](#o161), [126](#o126)</sup>.
+What you get back: a permit issued within 90 days, valid 10 years and renewed automatically <sup>[159](#o159)</sup>. People in the sector say a worker must work at least 5 years in the country that gave the work permit, and can work in another country only after getting a residence permit; going earlier makes him an irregular worker there <sup>[N18](#n18)</sup>. Your children under 18 living with you get the long-term permit too, you no longer have to prove Italian at B1 for citizenship, and losing all integration-agreement credits no longer costs you the permit <sup>[161](#o161), [162](#o162), [127](#o127)</sup>.
 
 > **Need to know**
 > - What level is the Italian test for the long-term permit, where is it booked, and does it cost anything?
@@ -1091,23 +1091,23 @@ What you get back: a permit issued within 90 days, valid 10 years and renewed au
 
 #### 3.10.5 Becoming an Italian citizen
 
-You can be granted Italian citizenship after ten years' uninterrupted legal residence; a June 2025 referendum to cut this to five years failed for lack of quorum <sup>[162 (2024)](#o162), [161](#o161), [N83](#n83)</sup>.
+You can be granted Italian citizenship after ten years' uninterrupted legal residence; a June 2025 referendum to cut this to five years failed for lack of quorum <sup>[163 (2024)](#o163), [162](#o162), [N83](#n83)</sup>.
 
 **Who qualifies:**
 
-- **Ten years' legal residence:** registered as a resident at the comune and in order with permit rules for the whole period <sup>[161](#o161)</sup>.
-- **Income:** enough to support yourself <sup>[163](#o163)</sup>.
-- **No criminal record** and no security bar <sup>[163](#o163)</sup>.
-- **Italian at B1 or above,** proved by an Italian school diploma, a certificate from a recognised body, or an attestation from a CPIA (Centro Provinciale per l'Istruzione degli Adulti, the public adult school); EU long-term permit holders are exempt <sup>[164](#o164), [161](#o161)</sup>.
+- **Ten years' legal residence:** registered as a resident at the comune and in order with permit rules for the whole period <sup>[162](#o162)</sup>.
+- **Income:** enough to support yourself <sup>[164](#o164)</sup>.
+- **No criminal record** and no security bar <sup>[164](#o164)</sup>.
+- **Italian at B1 or above,** proved by an Italian school diploma, a certificate from a recognised body, or an attestation from a CPIA (Centro Provinciale per l'Istruzione degli Adulti, the public adult school); EU long-term permit holders are exempt <sup>[165](#o165), [162](#o162)</sup>.
 
-1. <a id="becoming-an-italian-citizen-item-1"></a>**Get your Bangladeshi birth certificate and police clearance;** the police clearance is valid six months from issue, the birth certificate does not expire <sup>[161](#o161)</sup>.
-2. <a id="becoming-an-italian-citizen-item-2"></a>**Make every name match** across your Italian and Bangladeshi documents; any difference needs an attestation from the Bangladesh Embassy, legalised by the Prefettura (the central government's office in the province) <sup>[161](#o161)</sup>.
-3. <a id="becoming-an-italian-citizen-item-3"></a>**Pay EUR 250** (about Tk 34,900) by post-office bollettino, bank transfer or PagoPA (Italy's online payment system for public bodies) <sup>[165](#o165), [161](#o161), [1](#o1)</sup>.
-4. <a id="becoming-an-italian-citizen-item-4"></a>**Apply online** at portaleservizi.dlci.interno.it <sup>[161](#o161)</sup>.
-5. <a id="becoming-an-italian-citizen-item-5"></a>**Wait:** the law gives the Ministry 24 months to decide, extendable to 36 <sup>[166](#o166)</sup>.
-6. <a id="becoming-an-italian-citizen-item-6"></a>**Read the decision** on SEND, the state's digital notifications platform, which also tells you how to take the oath <sup>[161](#o161)</sup>.
+1. <a id="becoming-an-italian-citizen-item-1"></a>**Get your Bangladeshi birth certificate and police clearance;** the police clearance is valid six months from issue, the birth certificate does not expire <sup>[162](#o162)</sup>.
+2. <a id="becoming-an-italian-citizen-item-2"></a>**Make every name match** across your Italian and Bangladeshi documents; any difference needs an attestation from the Bangladesh Embassy, legalised by the Prefettura (the central government's office in the province) <sup>[162](#o162)</sup>.
+3. <a id="becoming-an-italian-citizen-item-3"></a>**Pay EUR 250** (about Tk 34,900) by post-office bollettino, bank transfer or PagoPA (Italy's online payment system for public bodies) <sup>[166](#o166), [162](#o162), [1](#o1)</sup>.
+4. <a id="becoming-an-italian-citizen-item-4"></a>**Apply online** at portaleservizi.dlci.interno.it <sup>[162](#o162)</sup>.
+5. <a id="becoming-an-italian-citizen-item-5"></a>**Wait:** the law gives the Ministry 24 months to decide, extendable to 36 <sup>[167](#o167)</sup>.
+6. <a id="becoming-an-italian-citizen-item-6"></a>**Read the decision** on SEND, the state's digital notifications platform, which also tells you how to take the oath <sup>[162](#o162)</sup>.
 
-Whether you keep Bangladeshi citizenship depends on Bangladesh's law <sup>[161](#o161)</sup>. Children: see Having a child in Italy <sup>[167](#o167)</sup>.
+Whether you keep Bangladeshi citizenship depends on Bangladesh's law <sup>[162](#o162)</sup>. Children: see Having a child in Italy <sup>[168](#o168)</sup>.
 
 > **Need to know**
 > - What income does the Ministry expect in 2026 for a single applicant and for a family (older circulars used EUR 8,263.31 and EUR 11,362.05)?
@@ -1130,7 +1130,7 @@ Entering or staying in Italy without a valid permit is a crime, fined EUR 5,000 
 
 You can ask for 7 to 30 days to leave by yourself, including through an assisted voluntary return programme ([Going home without valid papers](#going-home-without-valid-papers)) <sup>[69](#o69)</sup>. If you can't be removed at once, the Questore can hold you in a CPR (Centro di Permanenza per i Rimpatri, repatriation detention centre): three months at first, extendable by three months and then by up to twelve more months in total <sup>[76](#o76)</sup>. At the court hearing that confirms your removal you have the right to free legal aid and an interpreter <sup>[69](#o69)</sup>. An expulsion brings a 3 to 5 year entry ban, recorded in the Schengen Information System, which closes every EU and Schengen country, not only Italy; coming back without authorisation is punished by 1 to 4 years in prison <sup>[69](#o69)</sup>. Where irregular stays end, and the CPRs: Irregular routes and undocumented workers <sup>[76](#o76)</sup>.
 
-**Help from the Bangladesh side:** the Consulate General in Milan visits Bangladeshis held in Italian jails, and gives a certificate of financial hardship so a person who can't pay gets a free lawyer from the Italian state ([Help from the Bangladesh Embassy in Rome and Consulate in Milan](#help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan)) <sup>[168 (2022)](#o168), [169 (2022)](#o169)</sup>.
+**Help from the Bangladesh side:** the Consulate General in Milan visits Bangladeshis held in Italian jails, and gives a certificate of financial hardship so a person who can't pay gets a free lawyer from the Italian state ([Help from the Bangladesh Embassy in Rome and Consulate in Milan](#help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan)) <sup>[169 (2022)](#o169), [170 (2022)](#o170)</sup>.
 
 <a id="fake-documents"></a>
 
@@ -1142,13 +1142,13 @@ Forging a visa, permit or contratto di soggiorno, using one, or forging papers t
 
 #### 3.11.4 Drugs and crime
 
-Selling drugs, or holding them to sell, is punished by 6 to 20 years and a fine of EUR 26,000 to 260,000 (about Tk 36.3 lakh to 3.63 crore), or 6 months to 5 years for minor cases <sup>[170](#o170), [1](#o1)</sup>. Even possession for your own use brings administrative penalties, including suspension of your passport <sup>[171](#o171)</sup>. A conviction for a serious crime, even before appeal, bars a permit <sup>[172](#o172)</sup>. A judge can replace a prison sentence of up to two years with expulsion <sup>[173](#o173)</sup>.
+Selling drugs, or holding them to sell, is punished by 6 to 20 years and a fine of EUR 26,000 to 260,000 (about Tk 36.3 lakh to 3.63 crore), or 6 months to 5 years for minor cases <sup>[171](#o171), [1](#o1)</sup>. Even possession for your own use brings administrative penalties, including suspension of your passport <sup>[172](#o172)</sup>. A conviction for a serious crime, even before appeal, bars a permit <sup>[173](#o173)</sup>. A judge can replace a prison sentence of up to two years with expulsion <sup>[174](#o174)</sup>.
 
 <a id="working-without-papers"></a>
 
 #### 3.11.5 Working without papers
 
-An employer who employs someone without a valid permit faces 6 months to 3 years in prison and a EUR 5,000 (about Tk 6.98 lakh) fine per worker <sup>[8](#o8), [1](#o1)</sup>. If you are exploited by a caporale (an illegal gangmaster), a special permit protects you when you report it ([Caporalato: illegal gangmasters](#caporalato-illegal-gangmasters)) <sup>[174](#o174)</sup>.
+An employer who employs someone without a valid permit faces 6 months to 3 years in prison and a EUR 5,000 (about Tk 6.98 lakh) fine per worker <sup>[8](#o8), [1](#o1)</sup>. If you are exploited by a caporale (an illegal gangmaster), a special permit protects you when you report it ([Caporalato: illegal gangmasters](#caporalato-illegal-gangmasters)) <sup>[175](#o175)</sup>.
 
 <a id="if-you-arent-paid"></a>
 
@@ -1156,22 +1156,22 @@ An employer who employs someone without a valid permit faces 6 months to 3 years
 
 **If you are not paid, paid less than your CCNL, or your overtime, 13th month or TFR is missing, act in this order:**
 
-1. <a id="if-you-arent-paid-item-1"></a>**Write to the employer by registered letter with return receipt (raccomandata A/R)** asking for the money; this formal notice (messa in mora) stops your claim from expiring <sup>[147](#o147)</sup>.
-   Sample wording: "Io sottoscritto [name], nato a [place] il [date], codice fiscale [number], dipendente dal [start date] con mansione di [job], chiedo il pagamento delle retribuzioni non pagate per i mesi di [months], pari a euro [amount], oltre a [straordinari / tredicesima / TFR]. In mancanza, mi rivolgerò all'Ispettorato del Lavoro e al giudice." ("I, [name], born in [place] on [date], tax code [number], employed since [start date] as [job], ask for payment of unpaid wages for [months], EUR [amount], plus [overtime / 13th month / TFR]. Otherwise I will go to the Labour Inspectorate and the court.") <sup>[147](#o147)</sup>
-2. <a id="if-you-arent-paid-item-2"></a>**File a request for inspection (Modulo INL 31) with the Ispettorato Territoriale del Lavoro (ITL, the Labour Inspectorate) of the province where you work** <sup>[147](#o147)</sup>.
-   You'll need <sup>[147](#o147)</sup>:
-   - a copy of your passport or permit (without it the complaint is not accepted) <sup>[147](#o147)</sup>;
-   - copies of payslips, bank statements or receipts, and your own sheet of days and hours worked <sup>[147](#o147)</sup>.
-   1. Download Modulo INL 31 from ispettorato.gov.it; it exists in English and in Bangla <sup>[175](#o175)</sup>.
-   2. Tick what is owed: unpaid wages (on or off the payslip), the 13th or 14th month, TFR, unpaid overtime, or work "in nero" (off the books) <sup>[147](#o147)</sup>.
-   3. Write the facts in Bangla if you need to, but add Italian too <sup>[147](#o147)</sup>.
-   4. Send it to the ITL (Ispettorato territoriale del lavoro, the local labour inspectorate) of the province where you work; the list of offices is at ispettorato.gov.it/contatti <sup>[147](#o147)</sup>.
+1. <a id="if-you-arent-paid-item-1"></a>**Write to the employer by registered letter with return receipt (raccomandata A/R)** asking for the money; this formal notice (messa in mora) stops your claim from expiring <sup>[148](#o148)</sup>.
+   Sample wording: "Io sottoscritto [name], nato a [place] il [date], codice fiscale [number], dipendente dal [start date] con mansione di [job], chiedo il pagamento delle retribuzioni non pagate per i mesi di [months], pari a euro [amount], oltre a [straordinari / tredicesima / TFR]. In mancanza, mi rivolgerò all'Ispettorato del Lavoro e al giudice." ("I, [name], born in [place] on [date], tax code [number], employed since [start date] as [job], ask for payment of unpaid wages for [months], EUR [amount], plus [overtime / 13th month / TFR]. Otherwise I will go to the Labour Inspectorate and the court.") <sup>[148](#o148)</sup>
+2. <a id="if-you-arent-paid-item-2"></a>**File a request for inspection (Modulo INL 31) with the Ispettorato Territoriale del Lavoro (ITL, the Labour Inspectorate) of the province where you work** <sup>[148](#o148)</sup>.
+   You'll need <sup>[148](#o148)</sup>:
+   - a copy of your passport or permit (without it the complaint is not accepted) <sup>[148](#o148)</sup>;
+   - copies of payslips, bank statements or receipts, and your own sheet of days and hours worked <sup>[148](#o148)</sup>.
+   1. Download Modulo INL 31 from ispettorato.gov.it; it exists in English and in Bangla <sup>[176](#o176)</sup>.
+   2. Tick what is owed: unpaid wages (on or off the payslip), the 13th or 14th month, TFR, unpaid overtime, or work "in nero" (off the books) <sup>[148](#o148)</sup>.
+   3. Write the facts in Bangla if you need to, but add Italian too <sup>[148](#o148)</sup>.
+   4. Send it to the ITL (Ispettorato territoriale del lavoro, the local labour inspectorate) of the province where you work; the list of offices is at ispettorato.gov.it/contatti <sup>[148](#o148)</sup>.
 
-   What happens: the ITL may call you and the employer to a conciliation, where a union or a professional can assist you <sup>[147](#o147), [176](#o176)</sup>. If inspectors find money owed, they order the employer to pay (diffida accertativa), and the employer has 30 days to seek conciliation <sup>[177](#o177)</sup>. Form 31 can't be used against a dismissal ([Changing employer](#changing-employer)) <sup>[147](#o147)</sup>.
-3. <a id="if-you-arent-paid-item-3"></a>**Go to a union or a patronato,** which serve workers with a permit, can assist you at the conciliation, and can send resignation forms and NASpI claims for you <sup>[8](#o8), [176](#o176), [64](#o64), [65](#o65)</sup>.
-4. <a id="if-you-arent-paid-item-4"></a>**Tell the Bangladesh Embassy's labour welfare wing** in Rome, welfare.rome@gmail.com, which visits workplaces to check conditions and pay; Milan's is fslbcgmilan@gmail.com <sup>[178 (2021)](#o178), [179](#o179)</sup>.
+   What happens: the ITL may call you and the employer to a conciliation, where a union or a professional can assist you <sup>[148](#o148), [177](#o177)</sup>. If inspectors find money owed, they order the employer to pay (diffida accertativa), and the employer has 30 days to seek conciliation <sup>[178](#o178)</sup>. Form 31 can't be used against a dismissal ([Changing employer](#changing-employer)) <sup>[148](#o148)</sup>.
+3. <a id="if-you-arent-paid-item-3"></a>**Go to a union or a patronato,** which serve workers with a permit, can assist you at the conciliation, and can send resignation forms and NASpI claims for you <sup>[8](#o8), [177](#o177), [64](#o64), [65](#o65)</sup>.
+4. <a id="if-you-arent-paid-item-4"></a>**Tell the Bangladesh Embassy's labour welfare wing** in Rome, welfare.rome@gmail.com, which visits workplaces to check conditions and pay; Milan's is fslbcgmilan@gmail.com <sup>[179 (2021)](#o179), [180](#o180)</sup>.
 
-If the pay is far below the CCNL and comes with degrading work or housing, it may be caporalato (illegal gangmaster labour), a crime: see Caporalato: illegal gangmasters <sup>[92 (2016)](#o92), [174](#o174)</sup>.
+If the pay is far below the CCNL and comes with degrading work or housing, it may be caporalato (illegal gangmaster labour), a crime: see Caporalato: illegal gangmasters <sup>[93 (2016)](#o93), [175](#o175)</sup>.
 
 > **Need to know**
 > - Which CGIL, CISL or UIL union offices in Rome, Milan, Venice-Mestre, Naples and Latina have Bangla-speaking staff, and what are their phone numbers?
@@ -1195,25 +1195,25 @@ A permit for employment can be used for other legal work, and losing or leaving 
 
 **If you resign:** resign only online, on the Ministry of Labour form at lavoro.gov.it; a paper letter has no effect <sup>[64](#o64)</sup>. A patronato, union or the ITL can send it for you, and you can withdraw it within seven days <sup>[64](#o64)</sup>. Resigning loses NASpI unemployment pay, unless you resign for just cause, forced by the employer's conduct so the job cannot go on <sup>[65](#o65)</sup>.
 
-**If you are dismissed:** challenge the dismissal in writing within 60 days of receiving it (a union letter counts), then file at the labour court (giudice del lavoro) or ask for conciliation within 180 days, or you lose the right <sup>[180](#o180)</sup>.
+**If you are dismissed:** challenge the dismissal in writing within 60 days of receiving it (a union letter counts), then file at the labour court (giudice del lavoro) or ask for conciliation within 180 days, or you lose the right <sup>[181](#o181)</sup>.
 
 <a id="going-home-on-leave"></a>
 
 #### 3.13.2 Going home on leave
 
-**With only the renewal receipt** (permit expired, renewal filed at the post office), the Polizia di Stato lets you leave and come back showing your valid passport, the post-office receipt and the expired permit, original or copy <sup>[181 (2007)](#o181)</sup>. If you are waiting for your first permit, you must leave and come back through the same border crossing, with no transit through another Schengen country, and the border officer stamps both the passport and the receipt <sup>[182 (2008)](#o182)</sup>.
+**With only the renewal receipt** (permit expired, renewal filed at the post office), the Polizia di Stato lets you leave and come back showing your valid passport, the post-office receipt and the expired permit, original or copy <sup>[182 (2007)](#o182)</sup>. If you are waiting for your first permit, you must leave and come back through the same border crossing, with no transit through another Schengen country, and the border officer stamps both the passport and the receipt <sup>[183 (2008)](#o183)</sup>.
 
-**If you are stuck in Bangladesh** (permit expired, lost or stolen), apply for a re-entry visa (visto di reingresso) at the Italian Embassy in Dhaka; it is issued only after the Questura in Italy clears it <sup>[183](#o183)</sup>.
+**If you are stuck in Bangladesh** (permit expired, lost or stolen), apply for a re-entry visa (visto di reingresso) at the Italian Embassy in Dhaka; it is issued only after the Questura in Italy clears it <sup>[184](#o184)</sup>.
 
-You'll need <sup>[183](#o183)</sup>:
+You'll need <sup>[184](#o184)</sup>:
 
-- the national (type D) visa form and one passport-standard photo to ICAO (International Civil Aviation Organization) rules (3.5 x 4 cm, white background, taken in the last 6 months) <sup>[183](#o183)</sup>;
-- a passport valid at least 15 more months, with two blank visa pages <sup>[183](#o183)</sup>;
-- if the permit expired no more than 60 days before you apply: a copy of the expired permit and the renewal receipt <sup>[183](#o183)</sup>;
-- if it was lost or stolen: an apostilled police report from the country where it happened <sup>[183](#o183)</sup>;
-- proof of the date you left Italy (the exit stamp, or the ticket if the passport was lost) <sup>[183](#o183)</sup>;
-- a letter in English or Italian explaining why you need to return <sup>[183](#o183)</sup>;
-- a flight booking <sup>[183](#o183)</sup>.
+- the national (type D) visa form and one passport-standard photo to ICAO (International Civil Aviation Organization) rules (3.5 x 4 cm, white background, taken in the last 6 months) <sup>[184](#o184)</sup>;
+- a passport valid at least 15 more months, with two blank visa pages <sup>[184](#o184)</sup>;
+- if the permit expired no more than 60 days before you apply: a copy of the expired permit and the renewal receipt <sup>[184](#o184)</sup>;
+- if it was lost or stolen: an apostilled police report from the country where it happened <sup>[184](#o184)</sup>;
+- proof of the date you left Italy (the exit stamp, or the ticket if the passport was lost) <sup>[184](#o184)</sup>;
+- a letter in English or Italian explaining why you need to return <sup>[184](#o184)</sup>;
+- a flight booking <sup>[184](#o184)</sup>.
 
 > **Need to know**
 > - Is the 2007-2008 Polizia di Stato guidance on travelling with the receipt still applied in 2026, and do Rome Fiumicino and Milan Malpensa let workers fly via the Gulf or Istanbul (Emirates, Qatar, Turkish) with only the receipt?
@@ -1223,21 +1223,21 @@ You'll need <sup>[183](#o183)</sup>:
 
 #### 3.13.3 Leaving at the end of the job
 
-1. <a id="leaving-at-the-end-of-the-job-item-1"></a>**Check your last payslip** for unused leave, the 13th (and 14th) month pro rata, and the TFR; claim anything missing through If you aren't paid <sup>[152](#o152), [N43](#n43), [156](#o156)</sup>.
+1. <a id="leaving-at-the-end-of-the-job-item-1"></a>**Check your last payslip** for unused leave, the 13th (and 14th) month pro rata, and the TFR; claim anything missing through If you aren't paid <sup>[153](#o153), [N43](#n43), [157](#o157)</sup>.
 2. <a id="leaving-at-the-end-of-the-job-item-2"></a>**Claim NASpI within 68 days** if the job ended against your will ([If a worker dies](#if-a-worker-dies), is injured or loses the job) <sup>[65](#o65)</sup>.
-3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**If you leave Italy for good,** your INPS contributions stay yours for a pension ([Your Italian pension](#your-italian-pension)) <sup>[157](#o157)</sup>.
+3. <a id="leaving-at-the-end-of-the-job-item-3"></a>**If you leave Italy for good,** your INPS contributions stay yours for a pension ([Your Italian pension](#your-italian-pension)) <sup>[158](#o158)</sup>.
 
 <a id="bringing-your-family"></a>
 
 ### 3.14 Bringing your family
 
-You can bring your wife and children under 18 once you hold a permit of at least one year, earn above the income line and have a home the comune certifies as suitable; for your wife (not your children) you must also have lived legally in Italy for two years without a break <sup>[184](#o184), [71](#o71)</sup>. With a contract of at least one year, your family can instead come with you on your first entry, if you meet the same housing and income conditions <sup>[71](#o71)</sup>. Blue Card holders can bring family whatever the length of their permit <sup>[66](#o66)</sup>. The whole procedure, from the online application to the visa in Dhaka, is in Family reunification <sup>[71](#o71), [185](#o185)</sup>. Your wife can work in Italy once she arrives on her family permit <sup>[186](#o186), [30](#o30)</sup>.
+You can bring your wife and children under 18 once you hold a permit of at least one year, earn above the income line and have a home the comune certifies as suitable; for your wife (not your children) you must also have lived legally in Italy for two years without a break <sup>[185](#o185), [71](#o71)</sup>. With a contract of at least one year, your family can instead come with you on your first entry, if you meet the same housing and income conditions <sup>[71](#o71)</sup>. Blue Card holders can bring family whatever the length of their permit <sup>[66](#o66)</sup>. The whole procedure, from the online application to the visa in Dhaka, is in Family reunification <sup>[71](#o71), [186](#o186)</sup>. Your wife can work in Italy once she arrives on her family permit <sup>[187](#o187), [30](#o30)</sup>.
 
 <a id="work-visa-seasonal-worker"></a>
 
 ## 4 Work visa: seasonal worker
 
-A seasonal permit lets you work in Italy on farms or in tourism and hotels for at most nine months in any twelve, then go home <sup>[26](#o26)</sup>. Many in Bangladesh call it the কৃষি ভিসা (agriculture visa) <sup>[N3](#n3)</sup>. Bangladesh is on the list of countries whose citizens can take these jobs, and you can't apply yourself: an employer in Italy, or its trade association, files a named request for you <sup>[187](#o187), [26](#o26)</sup>.
+A seasonal permit lets you work in Italy on farms or in tourism and hotels for at most nine months in any twelve, then go home <sup>[26](#o26)</sup>. Many in Bangladesh call it the কৃষি ভিসা (agriculture visa) <sup>[N3](#n3)</sup>. Bangladesh is on the list of countries whose citizens can take these jobs, and you can't apply yourself: an employer in Italy, or its trade association, files a named request for you <sup>[188](#o188), [26](#o26)</sup>.
 
 For Bangladeshis the nulla osta (the work authorisation issued by the SUI, the Sportello Unico per l'Immigrazione, the immigration desk at each province's Prefettura, the state's office in the province) is never issued by silent consent: the Questura (provincial police headquarters) must approve it, and the INL (Ispettorato Nazionale del Lavoro, the national labour inspectorate) first checks the employer, together with AGEA (the state agency for farm payments) for farm jobs <sup>[16](#o16)</sup>.
 
@@ -1249,11 +1249,11 @@ For Bangladeshis the nulla osta (the work authorisation issued by the SUI, the S
 
 ### 4.1 How the seasonal quota works
 
-Italy allows 88,000 seasonal entries in 2026, 89,000 in 2027 and 90,000 in 2028, for all countries together <sup>[187](#o187), [6](#o6)</sup>. Most places are reserved for applications filed through employers' organisations, so who files decides whether you can be brought in <sup>[187](#o187), [188](#o188)</sup>:
+Italy allows 88,000 seasonal entries in 2026, 89,000 in 2027 and 90,000 in 2028, for all countries together <sup>[188](#o188), [6](#o6)</sup>. Most places are reserved for applications filed through employers' organisations, so who files decides whether you can be brought in <sup>[188](#o188), [189](#o189)</sup>:
 
-- **Farm jobs through farmers' organisations:** 47,000 places a year, for applications filed by Coldiretti (the national confederation of direct farmers), CIA (the Italian farmers' confederation), Confagricoltura (the general confederation of Italian agriculture) and the farm cooperative federations <sup>[187](#o187), [188](#o188)</sup>.
-- **Tourism jobs through tourism employers' organisations:** 13,000 places in 2026 and 14,000 in 2027 <sup>[187](#o187)</sup>.
-- **Returning seasonal workers:** 5,000 places in 2026 for workers who have done seasonal work in Italy at least once in the last five years and whose employer asks for a multi-year nulla osta <sup>[188](#o188)</sup>.
+- **Farm jobs through farmers' organisations:** 47,000 places a year, for applications filed by Coldiretti (the national confederation of direct farmers), CIA (the Italian farmers' confederation), Confagricoltura (the general confederation of Italian agriculture) and the farm cooperative federations <sup>[188](#o188), [189](#o189)</sup>.
+- **Tourism jobs through tourism employers' organisations:** 13,000 places in 2026 and 14,000 in 2027 <sup>[188](#o188)</sup>.
+- **Returning seasonal workers:** 5,000 places in 2026 for workers who have done seasonal work in Italy at least once in the last five years and whose employer asks for a multi-year nulla osta <sup>[189](#o189)</sup>.
 
 A private employer filing alone may send at most three nulla osta requests a year; the limit does not apply to employers' organisations, labour consultants and staffing agencies <sup>[16](#o16), [49](#o49)</sup>.
 
@@ -1269,14 +1269,14 @@ A private employer filing alone may send at most three nulla osta requests a yea
 
 1. <a id="step-1-find-a-real-seasonal-employer-item-1"></a>**Know who can hire you.** Only an employer in Italy, or its trade association on its behalf, can ask for you by name <sup>[26](#o26)</sup>. The nulla osta is refused or revoked if the employer has been sanctioned for undeclared work or has no real business <sup>[26](#o26)</sup>. An employer that did not sign the contratto di soggiorno (the contract of stay signed after you arrive) for workers it asked for in the last three years cannot apply, nor can one sent to trial for slavery, trafficking or caporalato (illegal gangmaster labour) <sup>[16](#o16)</sup>. How to check an employer: see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 1: Find a real job](#step-1-find-a-real-job).
 
-   **Scams:** in Bangladesh, one man paid an agency over EUR 7,000 (about Tk 9.8 lakh) for an employer contact and expected to pay as much again when the visa came <sup>[N4](#n4), [1](#o1)</sup>. Networks have filed applications in the names of employers who did not know their names were used <sup>[N33](#n33)</sup>. One, broken up in Grosseto in September 2025, brought in nearly 200 Bangladeshis with fake employers, charging EUR 2,000-4,000 (about Tk 2.8-5.6 lakh) per application, collected in Bangladesh and Italy; some families mortgaged land to pay <sup>[N33](#n33), [1](#o1)</sup>. In a network broken up around Latina in 2014, about 40 farm employers had filed false hiring requests for money, and migrants paid the network EUR 6,000-8,000 (about Tk 8.4-11.2 lakh) each <sup>[189 (2014)](#o189), [1](#o1)</sup>. One worker who arrived for a company that did not exist fell into irregular status <sup>[N4](#n4)</sup>. More: Work visa: Decreto Flussi worker (non-seasonal), Scams.
+   **Scams:** in Bangladesh, one man paid an agency over EUR 7,000 (about Tk 9.8 lakh) for an employer contact and expected to pay as much again when the visa came <sup>[N4](#n4), [1](#o1)</sup>. Networks have filed applications in the names of employers who did not know their names were used <sup>[N33](#n33)</sup>. One, broken up in Grosseto in September 2025, brought in nearly 200 Bangladeshis with fake employers, charging EUR 2,000-4,000 (about Tk 2.8-5.6 lakh) per application, collected in Bangladesh and Italy; some families mortgaged land to pay <sup>[N33](#n33), [1](#o1)</sup>. In a network broken up around Latina in 2014, about 40 farm employers had filed false hiring requests for money, and migrants paid the network EUR 6,000-8,000 (about Tk 8.4-11.2 lakh) each <sup>[190 (2014)](#o190), [1](#o1)</sup>. One worker who arrived for a company that did not exist fell into irregular status <sup>[N4](#n4)</sup>. More: Work visa: Decreto Flussi worker (non-seasonal), Scams.
 
    > **Need to know**
    > - What does a seasonal farm nulla osta sell for in Dhaka, Cumilla, Shariatpur and Madaripur in 2026?
    > - Can a worker in Bangladesh ask Coldiretti, CIA or Confagricoltura to confirm that they filed an application in the worker's name, and how?
    > - Do Bangladeshi-owned businesses in Italy (shops, restaurants) file seasonal applications for relatives, and in which provinces?
 
-2. <a id="step-1-find-a-real-seasonal-employer-item-2"></a>**If you have worked a season in Italy before, ask the same employer to call you back.** A seasonal worker admitted at least once in the last five years, who kept to the permit's conditions and went home when it expired, has priority over first-timers, with the same or another employer <sup>[16](#o16)</sup>. The employer can ask for a three-year nulla osta for you (see [Staying on: another season or a non-seasonal permit](#staying-on-another-season-or-a-non-seasonal-permit)) <sup>[188](#o188), [26](#o26)</sup>.
+2. <a id="step-1-find-a-real-seasonal-employer-item-2"></a>**If you have worked a season in Italy before, ask the same employer to call you back.** A seasonal worker admitted at least once in the last five years, who kept to the permit's conditions and went home when it expired, has priority over first-timers, with the same or another employer <sup>[16](#o16)</sup>. The employer can ask for a three-year nulla osta for you (see [Staying on: another season or a non-seasonal permit](#staying-on-another-season-or-a-non-seasonal-permit)) <sup>[189](#o189), [26](#o26)</sup>.
 
 <a id="step-2-the-employer-applies-on-click-day"></a>
 
@@ -1322,7 +1322,7 @@ Farm and hotel pay follow their own national collective contracts (CCNL, contrat
 - **Housing:** if the employer gives you a place to live, the rent can't be more than one third of your pay and can't be taken automatically from your wages <sup>[26](#o26)</sup>. An employer who gives unfit housing, overcharges or deducts rent from pay is fined EUR 350-5,500 (about Tk 49,000-7.7 lakh) per worker <sup>[26](#o26), [1](#o1)</sup>.
 - **If the nulla osta is revoked through the employer's fault:** the employer must pay you an indemnity based on the CCNL wages it owes you <sup>[26](#o26)</sup>.
 - **If you lose the job:** the rule that lets a worker who loses a job stay at least a year to look for another does not apply on a seasonal permit <sup>[8](#o8)</sup>; NASpI (unemployment pay) is not paid on a seasonal permit <sup>[65](#o65)</sup>.
-- **Pension after you go home:** the rule that keeps a worker's Italian pension rights after going home for good, without a social security agreement, does not cover seasonal workers <sup>[157](#o157), [8](#o8)</sup>.
+- **Pension after you go home:** the rule that keeps a worker's Italian pension rights after going home for good, without a social security agreement, does not cover seasonal workers <sup>[158](#o158), [8](#o8)</sup>.
 
 <a id="staying-on-another-season-or-a-non-seasonal-permit"></a>
 
@@ -1330,8 +1330,8 @@ Farm and hotel pay follow their own national collective contracts (CCNL, contrat
 
 1. <a id="staying-on-another-season-or-a-non-seasonal-permit-item-1"></a>**Take a second seasonal job.** Within the nine months, your permit can be extended for a new seasonal job with the same or another employer, if it starts within 60 days of the end of the last contract <sup>[26](#o26)</sup>.
 2. <a id="staying-on-another-season-or-a-non-seasonal-permit-item-2"></a>**Come back on a multi-year nulla osta.** With a three-year seasonal nulla osta, the Embassy issues the visa for the second and third years when you show the employer's contract proposal <sup>[26](#o26)</sup>. In those later years a different employer can make the request <sup>[26](#o26)</sup>.
-3. <a id="staying-on-another-season-or-a-non-seasonal-permit-item-3"></a>**Convert to a non-seasonal permit.** After at least three months of regular work, if an employer offers you a fixed-term or permanent contract, you can ask the SUI to convert your seasonal permit into a work permit <sup>[26](#o26), [190](#o190)</sup> (see [Changing visa type](#changing-visa-type)). By December 2025, 16,360 nulla osta had been issued on 32,016 such requests made in 2025 <sup>[N13](#n13)</sup>.
-4. <a id="staying-on-another-season-or-a-non-seasonal-permit-item-4"></a>**Otherwise, go home** at the end of the nine months, unless you hold a permit for another reason <sup>[26](#o26)</sup>. Going home on time keeps your priority for the next season <sup>[16](#o16)</sup>. Italy closed seasonal work to Bangladeshis in 2012 after Bangladeshi farm workers did not go home after each season <sup>[N26 (2023)](#n26)</sup> (see [What closed it before](#what-closed-it-before)). A seasonal permit lasts at most nine months in twelve, and only a permit of at least one year lets you bring your family, so a seasonal worker cannot sponsor a wife or children <sup>[26](#o26), [184](#o184)</sup>.
+3. <a id="staying-on-another-season-or-a-non-seasonal-permit-item-3"></a>**Convert to a non-seasonal permit.** After at least three months of regular work, if an employer offers you a fixed-term or permanent contract, you can ask the SUI to convert your seasonal permit into a work permit <sup>[26](#o26), [191](#o191)</sup> (see [Changing visa type](#changing-visa-type)). By December 2025, 16,360 nulla osta had been issued on 32,016 such requests made in 2025 <sup>[N13](#n13)</sup>.
+4. <a id="staying-on-another-season-or-a-non-seasonal-permit-item-4"></a>**Otherwise, go home** at the end of the nine months, unless you hold a permit for another reason <sup>[26](#o26)</sup>. Going home on time keeps your priority for the next season <sup>[16](#o16)</sup>. Italy closed seasonal work to Bangladeshis in 2012 after Bangladeshi farm workers did not go home after each season <sup>[N26 (2023)](#n26)</sup> (see [What closed it before](#what-closed-it-before)). A seasonal permit lasts at most nine months in twelve, and only a permit of at least one year lets you bring your family, so a seasonal worker cannot sponsor a wife or children <sup>[26](#o26), [185](#o185)</sup>.
 
 > **Need to know**
 > - What does converting a seasonal permit to a non-seasonal one cost, and how long does the SUI take in 2026?
@@ -1341,7 +1341,7 @@ Farm and hotel pay follow their own national collective contracts (CCNL, contrat
 
 ### 4.8 Caporalato: illegal gangmasters
 
-Caporalato is when a caporale (gangmaster) recruits workers to work for others under exploitative conditions <sup>[92 (2016)](#o92)</sup>. Recent cases were around Latina (the Agro Pontino), near Naples and in Calabria <sup>[58](#o58), [N84](#n84), [N85](#n85)</sup>.
+Caporalato is when a caporale (gangmaster) recruits workers to work for others under exploitative conditions <sup>[93 (2016)](#o93)</sup>. Recent cases were around Latina (the Agro Pontino), near Naples and in Calabria <sup>[58](#o58), [N84](#n84), [N85](#n85)</sup>.
 
 <a id="what-it-looks-like"></a>
 
@@ -1356,7 +1356,7 @@ Caporalato is when a caporale (gangmaster) recruits workers to work for others u
 
 #### 4.8.2 The law
 
-Law 199/2016 punishes both the recruiter and the employer who uses exploited workers with 1-6 years in prison and a fine of EUR 500-1,000 (about Tk 70,000-1.4 lakh) per worker, or 5-8 years with violence or threats <sup>[92 (2016)](#o92), [1](#o1)</sup>. Signs of exploitation include pay repeatedly far below the national contracts, and degrading working conditions, surveillance or housing <sup>[92 (2016)](#o92)</sup>.
+Law 199/2016 punishes both the recruiter and the employer who uses exploited workers with 1-6 years in prison and a fine of EUR 500-1,000 (about Tk 70,000-1.4 lakh) per worker, or 5-8 years with violence or threats <sup>[93 (2016)](#o93), [1](#o1)</sup>. Signs of exploitation include pay repeatedly far below the national contracts, and degrading working conditions, surveillance or housing <sup>[93 (2016)](#o93)</sup>.
 
 <a id="if-you-are-exploited"></a>
 
@@ -1364,9 +1364,9 @@ Law 199/2016 punishes both the recruiter and the employer who uses exploited wor
 
 Act in this order:
 
-1. <a id="if-you-are-exploited-item-1"></a>**Call the anti-trafficking helpline, 800 290 290:** free, anonymous and open 24 hours a day, every day, for victims of trafficking or exploitation and anyone reporting it <sup>[191](#o191)</sup>. Its interpreters cover English, Arabic and ten other languages, not Bengali <sup>[191](#o191)</sup>.
-2. <a id="if-you-are-exploited-item-2"></a>**Report it to the INL or the police** (see [If you aren't paid](#if-you-arent-paid)). The INL can pass the case to the prosecutor or the Questore (the head of the Questura) and give its opinion on a permit for you <sup>[174](#o174)</sup>.
-3. <a id="if-you-are-exploited-item-3"></a>**Ask for the special permit for victims.** If police or prosecutors find violence, abuse or exploitation of a foreign worker who helps bring out the facts and identify those responsible, the Questore issues an Article 18-ter permit at once, on the prosecutor's proposal <sup>[174](#o174)</sup>. It is marked "casi speciali" (special cases), lasts one year, can be renewed and lets you work, employed or self-employed <sup>[174](#o174)</sup>. While you wait, the receipt for your application lets you stay and work <sup>[174](#o174)</sup>. When it expires it can be converted into a work permit outside the quotas <sup>[174](#o174)</sup>.
+1. <a id="if-you-are-exploited-item-1"></a>**Call the anti-trafficking helpline, 800 290 290:** free, anonymous and open 24 hours a day, every day, for victims of trafficking or exploitation and anyone reporting it <sup>[192](#o192)</sup>. Its interpreters cover English, Arabic and ten other languages, not Bengali <sup>[192](#o192)</sup>.
+2. <a id="if-you-are-exploited-item-2"></a>**Report it to the INL or the police** (see [If you aren't paid](#if-you-arent-paid)). The INL can pass the case to the prosecutor or the Questore (the head of the Questura) and give its opinion on a permit for you <sup>[175](#o175)</sup>.
+3. <a id="if-you-are-exploited-item-3"></a>**Ask for the special permit for victims.** If police or prosecutors find violence, abuse or exploitation of a foreign worker who helps bring out the facts and identify those responsible, the Questore issues an Article 18-ter permit at once, on the prosecutor's proposal <sup>[175](#o175)</sup>. It is marked "casi speciali" (special cases), lasts one year, can be renewed and lets you work, employed or self-employed <sup>[175](#o175)</sup>. While you wait, the receipt for your application lets you stay and work <sup>[175](#o175)</sup>. When it expires it can be converted into a work permit outside the quotas <sup>[175](#o175)</sup>.
 
 > **Need to know**
 > - Can the 800 290 290 helpline bring in a Bengali interpreter on request?
@@ -1377,7 +1377,7 @@ Act in this order:
 
 ## 5 Work visa: domestic and care worker
 
-This visa lets a family in Italy hire you as a colf (house worker) or badante (carer), both called collaboratori familiari (domestic workers) <sup>[188](#o188), [16](#o16), [153](#o153)</sup>. Italy allows 13,600 domestic and care workers in 2026, 14,000 in 2027 and 14,200 in 2028, inside the non-seasonal quota and from the same list of countries, which includes Bangladesh <sup>[188](#o188), [6](#o6), [187](#o187)</sup>. This quota is only for jobs in a household; care jobs in clinics or care homes use the general non-seasonal quota (see Work visa: Decreto Flussi worker (non-seasonal)) <sup>[16](#o16)</sup>. Separately, up to 10,000 carers a year can enter outside the quota until 2028 (see [The out-of-quota care route](#the-out-of-quota-care-route)) <sup>[27](#o27), [49](#o49)</sup>. As for seasonal work, a Bangladeshi worker's nulla osta always needs the Questura's approval and the INL's check of the employer <sup>[16](#o16)</sup>.
+This visa lets a family in Italy hire you as a colf (house worker) or badante (carer), both called collaboratori familiari (domestic workers) <sup>[189](#o189), [16](#o16), [154](#o154)</sup>. Italy allows 13,600 domestic and care workers in 2026, 14,000 in 2027 and 14,200 in 2028, inside the non-seasonal quota and from the same list of countries, which includes Bangladesh <sup>[189](#o189), [6](#o6), [188](#o188)</sup>. This quota is only for jobs in a household; care jobs in clinics or care homes use the general non-seasonal quota (see Work visa: Decreto Flussi worker (non-seasonal)) <sup>[16](#o16)</sup>. Separately, up to 10,000 carers a year can enter outside the quota until 2028 (see [The out-of-quota care route](#the-out-of-quota-care-route)) <sup>[27](#o27), [49](#o49)</sup>. As for seasonal work, a Bangladeshi worker's nulla osta always needs the Questura's approval and the INL's check of the employer <sup>[16](#o16)</sup>.
 
 > **Need to know**
 > - How many domestic-work nulla osta and visas went to Bangladeshis in 2025 and 2026?
@@ -1419,21 +1419,21 @@ The family does this step; you can only check it was done <sup>[16](#o16), [6](#
 
 ### 5.4 Your rights as a domestic worker
 
-The domestic-work CCNL (CCNL lavoro domestico, code H501 in the register of CNEL, the national council that files collective contracts) was renewed on 28 October 2025 and runs to 31 October 2028; it is signed by the families' associations FIDALDO (Nuova Collaborazione, Assindatcolf, ADLD and ADLC) and DOMINA, and by the unions FILCAMS CGIL, FISASCAT CISL, UILTUCS UIL and Federcolf <sup>[N50](#n50), [146](#o146)</sup>.
+The domestic-work CCNL (CCNL lavoro domestico, code H501 in the register of CNEL, the national council that files collective contracts) was renewed on 28 October 2025 and runs to 31 October 2028; it is signed by the families' associations FIDALDO (Nuova Collaborazione, Assindatcolf, ADLD and ADLC) and DOMINA, and by the unions FILCAMS CGIL, FISASCAT CISL, UILTUCS UIL and Federcolf <sup>[N50](#n50), [147](#o147)</sup>.
 
 <a id="pay"></a>
 
 #### 5.4.1 Pay
 
-Minimum pay from 1 January 2026 <sup>[192](#o192)</sup>:
+Minimum pay from 1 January 2026 <sup>[193](#o193)</sup>:
 
-- **Live-in, level B** (general home helper): EUR 983.16 (about Tk 1.37 lakh) a month <sup>[192](#o192), [1](#o1)</sup>.
-- **Live-in, level BS** (carer of a person who can look after themselves, or babysitter): EUR 1,053.39 (about Tk 1.47 lakh) a month <sup>[192](#o192), [N50](#n50), [1](#o1)</sup>.
-- **Live-in, level CS** (untrained carer of a person who can't look after themselves): EUR 1,193.84 (about Tk 1.67 lakh) a month <sup>[192](#o192), [N50](#n50), [1](#o1)</sup>.
-- **Live-in, level DS** (trained carer of a person who can't look after themselves): EUR 1,474.73 (about Tk 2.06 lakh) a month plus a EUR 207.69 (about Tk 29,000) allowance <sup>[192](#o192), [1](#o1)</sup>.
-- **Not live-in:** EUR 7.45 (about Tk 1,040) an hour at level BS and EUR 8.30 (about Tk 1,160) at level CS <sup>[192](#o192), [1](#o1)</sup>.
+- **Live-in, level B** (general home helper): EUR 983.16 (about Tk 1.37 lakh) a month <sup>[193](#o193), [1](#o1)</sup>.
+- **Live-in, level BS** (carer of a person who can look after themselves, or babysitter): EUR 1,053.39 (about Tk 1.47 lakh) a month <sup>[193](#o193), [N50](#n50), [1](#o1)</sup>.
+- **Live-in, level CS** (untrained carer of a person who can't look after themselves): EUR 1,193.84 (about Tk 1.67 lakh) a month <sup>[193](#o193), [N50](#n50), [1](#o1)</sup>.
+- **Live-in, level DS** (trained carer of a person who can't look after themselves): EUR 1,474.73 (about Tk 2.06 lakh) a month plus a EUR 207.69 (about Tk 29,000) allowance <sup>[193](#o193), [1](#o1)</sup>.
+- **Not live-in:** EUR 7.45 (about Tk 1,040) an hour at level BS and EUR 8.30 (about Tk 1,160) at level CS <sup>[193](#o193), [1](#o1)</sup>.
 
-Food and lodging are valued at EUR 6.66 (about Tk 930) a day <sup>[192](#o192), [1](#o1)</sup>. A 13th month's pay (tredicesima) is due in December <sup>[N50](#n50)</sup>.
+Food and lodging are valued at EUR 6.66 (about Tk 930) a day <sup>[193](#o193), [1](#o1)</sup>. A 13th month's pay (tredicesima) is due in December <sup>[N50](#n50)</sup>.
 
 <a id="hours-rest-and-leave-1"></a>
 
@@ -1459,7 +1459,7 @@ For unpaid wages see [If you aren't paid](#if-you-arent-paid).
 
 ### 5.5 The out-of-quota care route
 
-Each year from 2025 to 2028, up to 10,000 workers can enter outside the quota to care for people with disabilities, very old people or children up to six <sup>[27](#o27), [49](#o49)</sup>. The family can't apply on its own: it applies through a registered employment agency (APL, agenzia per il lavoro) or an employers' association that signed the domestic-work CCNL, that is FIDALDO (Nuova Collaborazione, Assindatcolf, ADLD, ADLC) or DOMINA <sup>[27](#o27), [146](#o146)</sup>. It can't hire its own spouse or relatives up to the third degree this way <sup>[27](#o27)</sup>. For the first 12 months you may only do that care work, and changing employer needs the local labour inspectorate's prior approval <sup>[27](#o27)</sup>. In 2025, 238 carers entered this way, from 599 applications <sup>[N13](#n13)</sup>.
+Each year from 2025 to 2028, up to 10,000 workers can enter outside the quota to care for people with disabilities, very old people or children up to six <sup>[27](#o27), [49](#o49)</sup>. The family can't apply on its own: it applies through a registered employment agency (APL, agenzia per il lavoro) or an employers' association that signed the domestic-work CCNL, that is FIDALDO (Nuova Collaborazione, Assindatcolf, ADLD, ADLC) or DOMINA <sup>[27](#o27), [147](#o147)</sup>. It can't hire its own spouse or relatives up to the third degree this way <sup>[27](#o27)</sup>. For the first 12 months you may only do that care work, and changing employer needs the local labour inspectorate's prior approval <sup>[27](#o27)</sup>. In 2025, 238 carers entered this way, from 599 applications <sup>[N13](#n13)</sup>.
 
 > **Need to know**
 > - Has any Bangladeshi entered on the out-of-quota care route, and which agencies (APL) filed for them?
@@ -1469,7 +1469,7 @@ Each year from 2025 to 2028, up to 10,000 workers can enter outside the quota to
 
 ## 6 Work visa: highly skilled and out-of-quota (EU Blue Card, Article 27)
 
-Article 27 of the TUI (Testo Unico Immigrazione, Italy's immigration law) lets some workers enter outside the yearly quota: managers and highly specialised staff, university teachers, translators, seafarers, posted workers, artists, athletes, journalists, digital nomads and nurses hired by health facilities <sup>[7](#o7)</sup>. The EU Blue Card is for highly qualified jobs; the Embassy and VFS Global call its nulla osta code "L/N" <sup>[66](#o66), [29](#o29), [111](#o111)</sup>.
+Article 27 of the TUI (Testo Unico Immigrazione, Italy's immigration law) lets some workers enter outside the yearly quota: managers and highly specialised staff, university teachers, translators, seafarers, posted workers, artists, athletes, journalists, digital nomads and nurses hired by health facilities <sup>[7](#o7)</sup>. The EU Blue Card is for highly qualified jobs; the Embassy and VFS Global call its nulla osta code "L/N" <sup>[66](#o66), [29](#o29), [112](#o112)</sup>.
 
 <a id="who-qualifies-for-the-blue-card"></a>
 
@@ -1488,7 +1488,7 @@ The employer needs a contract or binding offer of at least six months, at pay no
 ### 6.2 Step 1: The employer gets your L/N nulla osta
 
 1. <a id="step-1-the-employer-gets-your-ln-nulla-osta-item-1"></a>**The employer applies to the SUI,** which issues or refuses the nulla osta within 30 days <sup>[66](#o66)</sup>. The employer's declarations are checked for truthfulness <sup>[49](#o49)</sup>.
-2. <a id="step-1-the-employer-gets-your-ln-nulla-osta-item-2"></a>**Take the L/N nulla osta to a VFS centre, walk-in.** No webform booking is needed: bring a printed copy of the nulla osta and a copy of your passport data page; the Embassy checks the nulla osta and emails you a date to submit the application <sup>[111](#o111)</sup>. VFS addresses and hours: see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 5: The visa at the Italian Embassy in Dhaka, and checking it is real](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real).
+2. <a id="step-1-the-employer-gets-your-ln-nulla-osta-item-2"></a>**Take the L/N nulla osta to a VFS centre, walk-in.** No webform booking is needed: bring a printed copy of the nulla osta and a copy of your passport data page; the Embassy checks the nulla osta and emails you a date to submit the application <sup>[112](#o112)</sup>. VFS addresses and hours: see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 5: The visa at the Italian Embassy in Dhaka, and checking it is real](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real).
 
 **Scams:** the Embassy has warned against brokers selling a "Nulla Osta L/N code - carta blu" <sup>[29](#o29)</sup>. Very few Bangladeshi L/N applicants have succeeded, most because they were not highly qualified, and a valid L/N nulla osta does not guarantee a visa <sup>[29](#o29)</sup>.
 
@@ -1496,7 +1496,7 @@ The employer needs a contract or binding offer of at least six months, at pay no
 
 ### 6.3 Step 2: The visa at VFS
 
-1. <a id="step-2-the-visa-at-vfs-item-1"></a>**Submit the application at VFS** on the date in the Embassy's email <sup>[111](#o111)</sup>. You'll need:
+1. <a id="step-2-the-visa-at-vfs-item-1"></a>**Submit the application at VFS** on the date in the Embassy's email <sup>[112](#o112)</sup>. You'll need:
 
    - the original national ("D") visa form, filled in in English or Italian and signed <sup>[33](#o33)</sup>;
    - a passport valid at least 15 months from the application date, with two blank pages <sup>[33](#o33)</sup>;
@@ -1504,7 +1504,7 @@ The employer needs a contract or binding offer of at least six months, at pay no
    - your degree with a dichiarazione di valore (the Italian Embassy's statement of the degree's value) or a CIMEA certificate (from Italy's centre for recognising foreign qualifications), or contracts or payslips proving five years in the sector, translated and apostilled <sup>[33](#o33)</sup>.
 
    Fees, photos and fingerprints are as in "Work visa: Decreto Flussi worker (non-seasonal)", [Step 5: The visa at the Italian Embassy in Dhaka, and checking it is real](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real).
-2. <a id="step-2-the-visa-at-vfs-item-2"></a>**Follow the after-arrival steps** in "Work visa: Decreto Flussi worker (non-seasonal)", [Step 7: After arrival](#step-7-after-arrival). A permit for managers and specialised workers under Article 27 carries a EUR 100 (about Tk 14,000) contribution <sup>[121](#o121), [1](#o1)</sup>. For the first 12 months, changing employer needs the labour office's prior approval <sup>[66](#o66)</sup>. You may bring your family whatever the length of your permit (see [Family reunification](#family-reunification)) <sup>[66](#o66)</sup>.
+2. <a id="step-2-the-visa-at-vfs-item-2"></a>**Follow the after-arrival steps** in "Work visa: Decreto Flussi worker (non-seasonal)", [Step 7: After arrival](#step-7-after-arrival). A permit for managers and specialised workers under Article 27 carries a EUR 100 (about Tk 14,000) contribution <sup>[122](#o122), [1](#o1)</sup>. For the first 12 months, changing employer needs the labour office's prior approval <sup>[66](#o66)</sup>. You may bring your family whatever the length of your permit (see [Family reunification](#family-reunification)) <sup>[66](#o66)</sup>.
 
 > **Need to know**
 > - How many Blue Card visas did the Embassy issue to Bangladeshis in 2025 and 2026, and in which jobs?
@@ -1522,7 +1522,7 @@ Workers who complete vocational and civic-language training in Bangladesh, in pr
 
 ## 7 Self-employment visa
 
-Italy admits 650 self-employed workers in 2027, from all countries together <sup>[6](#o6)</sup>. You must show enough money, the qualifications Italian law requires for the activity, suitable housing and lawful yearly income above the level that exempts people from health charges <sup>[193](#o193)</sup>. The Embassy decides within 120 days, and the visa must be used within 180 days of issue <sup>[193](#o193)</sup>. The permit lasts up to 2 years, and each renewal up to 3 <sup>[9](#o9)</sup>. A self-employment permit of at least one year lets you bring your family, but for a wife you must first have lived legally in Italy for two years without a break (see [Family reunification](#family-reunification)) <sup>[184](#o184)</sup>.
+Italy admits 650 self-employed workers in 2027, from all countries together <sup>[6](#o6)</sup>. You must show enough money, the qualifications Italian law requires for the activity, suitable housing and lawful yearly income above the level that exempts people from health charges <sup>[194](#o194)</sup>. The Embassy decides within 120 days, and the visa must be used within 180 days of issue <sup>[194](#o194)</sup>. The permit lasts up to 2 years, and each renewal up to 3 <sup>[9](#o9)</sup>. A self-employment permit of at least one year lets you bring your family, but for a wife you must first have lived legally in Italy for two years without a break (see [Family reunification](#family-reunification)) <sup>[185](#o185)</sup>.
 
 > **Need to know**
 > - Has any Bangladeshi obtained an Italian self-employment visa in 2025 or 2026, and in which category?
@@ -1532,13 +1532,13 @@ Italy admits 650 self-employed workers in 2027, from all countries together <sup
 
 ### 7.1 Step 1: The nulla osta and certificates in Italy
 
-The Embassy's checklist covers consultants and officers of an existing Italian company <sup>[106](#o106), [194](#o194)</sup>.
+The Embassy's checklist covers consultants and officers of an existing Italian company <sup>[107](#o107), [195](#o195)</sup>.
 
 1. <a id="step-1-the-nulla-osta-and-certificates-in-italy-item-1"></a>**Get these papers from Italy.** You'll need:
 
-   - a nulla osta from the Questura, issued within the 90 days before you apply <sup>[106](#o106)</sup>;
-   - a certificate from the competent Italian authority for the activity, no older than three months <sup>[193](#o193)</sup>;
-   - a certificate from the Direzione Provinciale del Lavoro (the provincial labour office) that the contract is not employment <sup>[194](#o194)</sup>.
+   - a nulla osta from the Questura, issued within the 90 days before you apply <sup>[107](#o107)</sup>;
+   - a certificate from the competent Italian authority for the activity, no older than three months <sup>[194](#o194)</sup>;
+   - a certificate from the Direzione Provinciale del Lavoro (the provincial labour office) that the contract is not employment <sup>[195](#o195)</sup>.
 
 > **Need to know**
 > - Who asks the Questura for a self-employment nulla osta (the company or the worker's representative), with which papers, and how long it takes?
@@ -1549,35 +1549,35 @@ The Embassy's checklist covers consultants and officers of an existing Italian c
 
 1. <a id="step-2-the-visa-at-vfs-1-item-1"></a>**Gather the documents.** You'll need:
 
-   - the original national ("D") visa form, filled in in English or Italian <sup>[194](#o194)</sup>;
-   - a passport valid at least 3 months after you leave the Schengen area, with two blank pages, and a copy of all its pages <sup>[194](#o194)</sup>;
+   - the original national ("D") visa form, filled in in English or Italian <sup>[195](#o195)</sup>;
+   - a passport valid at least 3 months after you leave the Schengen area, with two blank pages, and a copy of all its pages <sup>[195](#o195)</sup>;
    - the papers from [Step 1: The nulla osta and certificates in Italy](#step-1-the-nulla-osta-and-certificates-in-italy);
-   - a Chamber of Commerce certificate that the company has been active for at least three years, and its visura camerale (registration extract) <sup>[106](#o106), [194](#o194)</sup>;
-   - the company legal representative's guarantee of pay of at least EUR 8,500 (about Tk 11.9 lakh) a year <sup>[106](#o106), [1](#o1)</sup>;
-   - the company's last balance sheet or tax return <sup>[194](#o194)</sup>;
-   - 6 months of your personal bank statements from a bank in Bangladesh <sup>[106](#o106)</sup>;
-   - proof of housing: a purchase or rental contract, or a housing declaration from an Italian or a legal resident, with a copy of their ID <sup>[194](#o194)</sup>;
-   - travel insurance valid across the Schengen area for medical, hospital and repatriation costs up to EUR 30,000 (about Tk 41.9 lakh) for the first 3 months <sup>[194](#o194), [1](#o1)</sup>;
-   - civil-status papers: if married, the nikahnama translated into English and apostilled (one apostille per document); a talaknama if divorced; the spouse's death certificate if widowed <sup>[106](#o106), [194](#o194)</sup>;
-   - a flight booking with a PNR (booking reference) <sup>[194](#o194)</sup>.
+   - a Chamber of Commerce certificate that the company has been active for at least three years, and its visura camerale (registration extract) <sup>[107](#o107), [195](#o195)</sup>;
+   - the company legal representative's guarantee of pay of at least EUR 8,500 (about Tk 11.9 lakh) a year <sup>[107](#o107), [1](#o1)</sup>;
+   - the company's last balance sheet or tax return <sup>[195](#o195)</sup>;
+   - 6 months of your personal bank statements from a bank in Bangladesh <sup>[107](#o107)</sup>;
+   - proof of housing: a purchase or rental contract, or a housing declaration from an Italian or a legal resident, with a copy of their ID <sup>[195](#o195)</sup>;
+   - travel insurance valid across the Schengen area for medical, hospital and repatriation costs up to EUR 30,000 (about Tk 41.9 lakh) for the first 3 months <sup>[195](#o195), [1](#o1)</sup>;
+   - civil-status papers: if married, the nikahnama translated into English and apostilled (one apostille per document); a talaknama if divorced; the spouse's death certificate if widowed <sup>[107](#o107), [195](#o195)</sup>;
+   - a flight booking with a PNR (booking reference) <sup>[195](#o195)</sup>.
 
-2. <a id="step-2-the-visa-at-vfs-1-item-2"></a>**Submit at VFS and pay** in cash the EUR 116 visa fee (Tk 16,240) and the EUR 38 VFS charge (Tk 5,320), at the Embassy's rate of EUR 1 = Tk 140, plus a Tk 270 bank draft charge <sup>[2](#o2)</sup>. VFS addresses, hours and booking: see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 5: The visa at the Italian Embassy in Dhaka, and checking it is real](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real). By law the Embassy has 120 days to issue a self-employment visa <sup>[113](#o113)</sup>.
+2. <a id="step-2-the-visa-at-vfs-1-item-2"></a>**Submit at VFS and pay** in cash the EUR 116 visa fee (Tk 16,240) and the EUR 38 VFS charge (Tk 5,320), at the Embassy's rate of EUR 1 = Tk 140, plus a Tk 270 bank draft charge <sup>[2](#o2)</sup>. VFS addresses, hours and booking: see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 5: The visa at the Italian Embassy in Dhaka, and checking it is real](#step-5-the-visa-at-the-italian-embassy-in-dhaka-and-checking-it-is-real). By law the Embassy has 120 days to issue a self-employment visa <sup>[114](#o114)</sup>.
 
 <a id="student-visa"></a>
 
 ## 8 Student visa
 
-The student visa is a type D (national, long-stay) visa called "Immatricolazione Università" (university enrolment), valid 365 days with multiple entries <sup>[195](#o195)</sup>. Italy issued about 500 study visas to Bangladeshis in 2025 and expects to issue more in 2026, but the Italian ambassador says many more would not be sustainable because universities have few places for foreign students <sup>[52](#o52)</sup>. A university's acceptance does not guarantee a visa appointment or a visa: the Italian Embassy in Dhaka also judges the "migration risk" from the family's money, your past studies and how well the course fits them <sup>[195](#o195)</sup>.
+The student visa is a type D (national, long-stay) visa called "Immatricolazione Università" (university enrolment), valid 365 days with multiple entries <sup>[196](#o196)</sup>. Italy issued about 500 study visas to Bangladeshis in 2025 and expects to issue more in 2026, but the Italian ambassador says many more would not be sustainable because universities have few places for foreign students <sup>[52](#o52)</sup>. A university's acceptance does not guarantee a visa appointment or a visa: the Italian Embassy in Dhaka also judges the "migration risk" from the family's money, your past studies and how well the course fits them <sup>[196](#o196)</sup>.
 
-For courses starting in 2026/27, the Embassy's deadline for visa applications is 30 November 2026, and universities may set earlier dates for each course <sup>[196](#o196), [195](#o195)</sup>. For 2027/28 the deadline is 31 October 2027 <sup>[195](#o195)</sup>.
+For courses starting in 2026/27, the Embassy's deadline for visa applications is 30 November 2026, and universities may set earlier dates for each course <sup>[197](#o197), [196](#o196)</sup>. For 2027/28 the deadline is 31 October 2027 <sup>[196](#o196)</sup>.
 
 <a id="step-1-choose-a-course-and-check-you-qualify"></a>
 
 ### 8.1 Step 1: Choose a course and check you qualify
 
-1. <a id="step-1-choose-a-course-and-check-you-qualify-item-1"></a>**Check the entry level.** A bachelor's course needs a school-leaving certificate after at least 12 years of schooling (in Bangladesh, the HSC, Higher Secondary Certificate) <sup>[195](#o195)</sup>.
-2. <a id="step-1-choose-a-course-and-check-you-qualify-item-2"></a>**Check the language.** Courses taught in Italian need Italian at level B2 or above, tested by the university <sup>[195](#o195)</sup>. For courses in English, the Dhaka Embassy accepts only IELTS, with a score of at least 6, issued within the two years before you apply <sup>[197](#o197)</sup>. The certificate must come from a recognised institute or university and cover all four skills (listening, reading, speaking, writing) <sup>[196](#o196), [195](#o195)</sup>.
-3. <a id="step-1-choose-a-course-and-check-you-qualify-item-3"></a>**Check the money.** You must show EUR 10,179.85 (about Tk 14.2 lakh) a year, from lawful, traceable sources, preferably your own or your family's <sup>[195](#o195), [1](#o1)</sup>. The Embassy accepts money held by you or by your parents, grandparents, brothers and sisters, uncles and aunts, or cousins <sup>[196](#o196)</sup>. It checks where the money came from, the account's movements, and whether the sum fits the family's income and assets <sup>[195](#o195)</sup>. The bank statements must cover the last 12 months, and the sponsor's money must be explained by salary, property or savings held for some time <sup>[197](#o197)</sup>. A scholarship does not replace this proof <sup>[197](#o197)</sup>.
+1. <a id="step-1-choose-a-course-and-check-you-qualify-item-1"></a>**Check the entry level.** A bachelor's course needs a school-leaving certificate after at least 12 years of schooling (in Bangladesh, the HSC, Higher Secondary Certificate) <sup>[196](#o196)</sup>.
+2. <a id="step-1-choose-a-course-and-check-you-qualify-item-2"></a>**Check the language.** Courses taught in Italian need Italian at level B2 or above, tested by the university <sup>[196](#o196)</sup>. For courses in English, the Dhaka Embassy accepts only IELTS, with a score of at least 6, issued within the two years before you apply <sup>[198](#o198)</sup>. The certificate must come from a recognised institute or university and cover all four skills (listening, reading, speaking, writing) <sup>[197](#o197), [196](#o196)</sup>.
+3. <a id="step-1-choose-a-course-and-check-you-qualify-item-3"></a>**Check the money.** You must show EUR 10,179.85 (about Tk 14.2 lakh) a year, from lawful, traceable sources, preferably your own or your family's <sup>[196](#o196), [1](#o1)</sup>. The Embassy accepts money held by you or by your parents, grandparents, brothers and sisters, uncles and aunts, or cousins <sup>[197](#o197)</sup>. It checks where the money came from, the account's movements, and whether the sum fits the family's income and assets <sup>[196](#o196)</sup>. The bank statements must cover the last 12 months, and the sponsor's money must be explained by salary, property or savings held for some time <sup>[198](#o198)</sup>. A scholarship does not replace this proof <sup>[198](#o198)</sup>.
 
 > **Need to know**
 > - What balance and account history does the Dhaka Embassy accept in practice for a sponsor's FDR (fixed deposit) or savings account?
@@ -1587,16 +1587,16 @@ For courses starting in 2026/27, the Embassy's deadline for visa applications is
 
 ### 8.2 Step 2: Get your certificates checked
 
-The visa needs your HSC (or bachelor's) certificate backed either by statements from CIMEA (Italy's official centre for comparing foreign qualifications) or by a Declaration of Value (Dichiarazione di Valore, DoV: the Italian Embassy's statement of what your certificate is worth in Italy) <sup>[195](#o195), [196](#o196)</sup>. Whichever the university uses, the Embassy needs a DoV or a CIMEA statement that also confirms the certificate is genuine <sup>[198](#o198)</sup>. From 2026/27 a university can no longer accept you "with reservation" while these papers are missing <sup>[198](#o198)</sup>.
+The visa needs your HSC (or bachelor's) certificate backed either by statements from CIMEA (Italy's official centre for comparing foreign qualifications) or by a Declaration of Value (Dichiarazione di Valore, DoV: the Italian Embassy's statement of what your certificate is worth in Italy) <sup>[196](#o196), [197](#o197)</sup>. Whichever the university uses, the Embassy needs a DoV or a CIMEA statement that also confirms the certificate is genuine <sup>[199](#o199)</sup>. From 2026/27 a university can no longer accept you "with reservation" while these papers are missing <sup>[199](#o199)</sup>.
 
-1. <a id="step-2-get-your-certificates-checked-item-1"></a>**Apostille your certificates first,** following "Work visa: Decreto Flussi worker (non-seasonal)", [Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates). The Italian Embassy no longer legalises Bangladeshi documents; they need an apostille (the international stamp of authenticity) from Bangladesh's Ministry of Foreign Affairs (MoFA) through the MyGov portal, at Tk 200 a page, in 5 working days, after your Education Board and the Ministry of Education verify the SSC (Secondary School Certificate) and HSC <sup>[199](#o199), [86](#o86), [103](#o103)</sup>.
-2. <a id="step-2-get-your-certificates-checked-item-2"></a>**Either: apply to CIMEA yourself** on [cimea-diplome.it](https://cimea-diplome.it/), its only official channel <sup>[200](#o200)</sup>. Use the Comparability & Verification service, meant for qualifications from countries outside the Lisbon Recognition Convention (the European treaty on recognising qualifications) <sup>[201](#o201)</sup>:
-   - **Cost:** EUR 300 (about Tk 41,900) per qualification, which is EUR 245.90 plus VAT <sup>[201](#o201), [1](#o1)</sup>.
-   - **Time:** 60 working days; the comparability part can be done in 30 working days for EUR 100 (about Tk 14,000) more, but the verification part always takes the ordinary time <sup>[201](#o201), [1](#o1)</sup>.
-   - **Who applies:** only the certificate holder; CIMEA takes no requests through agents and prohibits brokerage <sup>[201](#o201), [200](#o200)</sup>.
-3. <a id="step-2-get-your-certificates-checked-item-3"></a>**Or: ask for a DoV** from the Italian Embassy <sup>[196](#o196)</sup>. The Embassy's 2026 fee list prices a DoV at EUR 50 (Tk 7,000) and marks it free for study in Italy <sup>[108](#o108)</sup>.
+1. <a id="step-2-get-your-certificates-checked-item-1"></a>**Apostille your certificates first,** following "Work visa: Decreto Flussi worker (non-seasonal)", [Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates). The Italian Embassy no longer legalises Bangladeshi documents; they need an apostille (the international stamp of authenticity) from Bangladesh's Ministry of Foreign Affairs (MoFA) through the MyGov portal, at Tk 200 a page, in 5 working days, after your Education Board and the Ministry of Education verify the SSC (Secondary School Certificate) and HSC <sup>[200](#o200), [86](#o86), [104](#o104)</sup>.
+2. <a id="step-2-get-your-certificates-checked-item-2"></a>**Either: apply to CIMEA yourself** on [cimea-diplome.it](https://cimea-diplome.it/), its only official channel <sup>[201](#o201)</sup>. Use the Comparability & Verification service, meant for qualifications from countries outside the Lisbon Recognition Convention (the European treaty on recognising qualifications) <sup>[202](#o202)</sup>:
+   - **Cost:** EUR 300 (about Tk 41,900) per qualification, which is EUR 245.90 plus VAT <sup>[202](#o202), [1](#o1)</sup>.
+   - **Time:** 60 working days; the comparability part can be done in 30 working days for EUR 100 (about Tk 14,000) more, but the verification part always takes the ordinary time <sup>[202](#o202), [1](#o1)</sup>.
+   - **Who applies:** only the certificate holder; CIMEA takes no requests through agents and prohibits brokerage <sup>[202](#o202), [201](#o201)</sup>.
+3. <a id="step-2-get-your-certificates-checked-item-3"></a>**Or: ask for a DoV** from the Italian Embassy <sup>[197](#o197)</sup>. The Embassy's 2026 fee list prices a DoV at EUR 50 (Tk 7,000) and marks it free for study in Italy <sup>[109](#o109)</sup>.
 
-**Check it is real:** a genuine CIMEA statement carries a QR code and a verification link recorded on a blockchain; fake CIMEA certificates have been submitted to Italian universities <sup>[200](#o200)</sup>.
+**Check it is real:** a genuine CIMEA statement carries a QR code and a verification link recorded on a blockchain; fake CIMEA certificates have been submitted to Italian universities <sup>[201](#o201)</sup>.
 
 > **Need to know**
 > - How long does the Dhaka Embassy take to issue a DoV for an HSC or bachelor's certificate in 2026, and which documents does VFS ask for?
@@ -1606,10 +1606,10 @@ The visa needs your HSC (or bachelor's) certificate backed either by statements 
 
 ### 8.3 Step 3: Pre-enrol on Universitaly
 
-1. <a id="step-3-pre-enrol-on-universitaly-item-1"></a>**Apply to the university first, by its own deadline.** Each university posts on its own portal, course by course, the date by which it needs your visa application, which may be earlier than the national deadline <sup>[195](#o195)</sup>.
-2. <a id="step-3-pre-enrol-on-universitaly-item-2"></a>**Pre-enrol on [universitaly.it](https://www.universitaly.it/),** the free official portal of Italy's Ministry of University and Research; no other channel is accepted <sup>[195](#o195)</sup>.
-3. <a id="step-3-pre-enrol-on-universitaly-item-3"></a>**Wait for the university to validate your pre-enrolment.** Only validated students can apply for the visa <sup>[195](#o195)</sup>. From 2026/27 each university may validate only up to its places for foreign students plus 20% <sup>[195](#o195)</sup>. Uni-Italia, a non-profit association, gives guidance on Universitaly through its centres abroad <sup>[195](#o195)</sup>.
-4. <a id="step-3-pre-enrol-on-universitaly-item-4"></a>**Do not pay tuition yet:** university fees are normally paid only after the visa is issued <sup>[195](#o195)</sup>.
+1. <a id="step-3-pre-enrol-on-universitaly-item-1"></a>**Apply to the university first, by its own deadline.** Each university posts on its own portal, course by course, the date by which it needs your visa application, which may be earlier than the national deadline <sup>[196](#o196)</sup>.
+2. <a id="step-3-pre-enrol-on-universitaly-item-2"></a>**Pre-enrol on [universitaly.it](https://www.universitaly.it/),** the free official portal of Italy's Ministry of University and Research; no other channel is accepted <sup>[196](#o196)</sup>.
+3. <a id="step-3-pre-enrol-on-universitaly-item-3"></a>**Wait for the university to validate your pre-enrolment.** Only validated students can apply for the visa <sup>[196](#o196)</sup>. From 2026/27 each university may validate only up to its places for foreign students plus 20% <sup>[196](#o196)</sup>. Uni-Italia, a non-profit association, gives guidance on Universitaly through its centres abroad <sup>[196](#o196)</sup>.
+4. <a id="step-3-pre-enrol-on-universitaly-item-4"></a>**Do not pay tuition yet:** university fees are normally paid only after the visa is issued <sup>[196](#o196)</sup>.
 
 > **Need to know**
 > - Does Uni-Italia have a centre or desk serving Bangladesh, and how do students reach it?
@@ -1618,26 +1618,26 @@ The visa needs your HSC (or bachelor's) certificate backed either by statements 
 
 ### 8.4 Step 4: Apply for the visa at VFS
 
-1. <a id="step-4-apply-for-the-visa-at-vfs-item-1"></a>**Wait for VFS's email.** VFS Global emails students registered on Universitaly, at the address used there, to book the appointment <sup>[196](#o196)</sup>. Appointments are always free, also through VFS <sup>[199](#o199)</sup>.
+1. <a id="step-4-apply-for-the-visa-at-vfs-item-1"></a>**Wait for VFS's email.** VFS Global emails students registered on Universitaly, at the address used there, to book the appointment <sup>[197](#o197)</sup>. Appointments are always free, also through VFS <sup>[200](#o200)</sup>.
 2. <a id="step-4-apply-for-the-visa-at-vfs-item-2"></a>**You'll need** (the Embassy's checklist):
-   - the type D visa form, one ICAO photo (the international passport-photo standard: 3.5 x 4.0 cm, white background), and your passport (original and one copy), valid at least 3 months beyond the visa, with two blank pages <sup>[197](#o197)</sup>;
-   - the Universitaly pre-enrolment receipt showing the tuition fees <sup>[197](#o197)</sup>;
-   - the DoV, or the receipt of your DoV application, or a verifiable CIMEA certificate <sup>[196](#o196), [197](#o197)</sup>;
-   - the IELTS (6 or more) or Italian B2 certificate <sup>[197](#o197), [195](#o195)</sup>;
-   - 12 months' bank statements of the student and the sponsor, and the birth certificate linking the sponsor to you, apostilled by MoFA <sup>[197](#o197)</sup>;
-   - proof of accommodation: a booking of at least 30 days, a lease, or a hosting declaration by a legal resident of Italy with a copy of their ID <sup>[197](#o197)</sup>;
-   - a one-way flight booking <sup>[197](#o197)</sup>, and health insurance valid in the whole Schengen area for your whole stay, covering medical, hospital and repatriation costs of at least EUR 30,000 (about Tk 41.9 lakh) <sup>[197](#o197), [202](#o202), [1](#o1)</sup>;
-   - if married, divorced or widowed: the nikahnama (Muslim marriage contract), talaknama (divorce deed) or spouse's death certificate, in English and apostilled <sup>[203](#o203)</sup>.
+   - the type D visa form, one ICAO photo (the international passport-photo standard: 3.5 x 4.0 cm, white background), and your passport (original and one copy), valid at least 3 months beyond the visa, with two blank pages <sup>[198](#o198)</sup>;
+   - the Universitaly pre-enrolment receipt showing the tuition fees <sup>[198](#o198)</sup>;
+   - the DoV, or the receipt of your DoV application, or a verifiable CIMEA certificate <sup>[197](#o197), [198](#o198)</sup>;
+   - the IELTS (6 or more) or Italian B2 certificate <sup>[198](#o198), [196](#o196)</sup>;
+   - 12 months' bank statements of the student and the sponsor, and the birth certificate linking the sponsor to you, apostilled by MoFA <sup>[198](#o198)</sup>;
+   - proof of accommodation: a booking of at least 30 days, a lease, or a hosting declaration by a legal resident of Italy with a copy of their ID <sup>[198](#o198)</sup>;
+   - a one-way flight booking <sup>[198](#o198)</sup>, and health insurance valid in the whole Schengen area for your whole stay, covering medical, hospital and repatriation costs of at least EUR 30,000 (about Tk 41.9 lakh) <sup>[198](#o198), [203](#o203), [1](#o1)</sup>;
+   - if married, divorced or widowed: the nikahnama (Muslim marriage contract), talaknama (divorce deed) or spouse's death certificate, in English and apostilled <sup>[204](#o204)</sup>.
 
-   Applying for a university residence place is not proof of accommodation <sup>[195](#o195)</sup>.
-3. <a id="step-4-apply-for-the-visa-at-vfs-item-3"></a>**Give your fingerprints:** since 11 January 2025 they are taken for national visas too <sup>[195](#o195)</sup>.
+   Applying for a university residence place is not proof of accommodation <sup>[196](#o196)</sup>.
+3. <a id="step-4-apply-for-the-visa-at-vfs-item-3"></a>**Give your fingerprints:** since 11 January 2025 they are taken for national visas too <sup>[196](#o196)</sup>.
 4. <a id="step-4-apply-for-the-visa-at-vfs-item-4"></a>**Pay in cash, in Taka** <sup>[2](#o2)</sup>:
    - visa fee: Tk 7,000 (EUR 50) <sup>[2](#o2)</sup>;
    - VFS service charge: Tk 5,320 (EUR 38) <sup>[2](#o2)</sup>;
    - bank draft charge: Tk 270 <sup>[2](#o2)</sup>.
 
    Depending on the course's length the Embassy may grant the visa free, and then the VFS charge is waived too <sup>[2](#o2)</sup>.
-5. <a id="step-4-apply-for-the-visa-at-vfs-item-5"></a>**If your admission or language test is in Italy,** you get a type D visa with a fixed validity of 100 days, and you do not need to come home for a new visa after passing <sup>[195](#o195)</sup>.
+5. <a id="step-4-apply-for-the-visa-at-vfs-item-5"></a>**If your admission or language test is in Italy,** you get a type D visa with a fixed validity of 100 days, and you do not need to come home for a new visa after passing <sup>[196](#o196)</sup>.
 
 **Check it is real:** VFS only handles the logistics and has no say in the decision; neither VFS nor the Embassy asks for money beyond the published fees <sup>[11](#o11)</sup>.
 
@@ -1649,30 +1649,30 @@ The visa needs your HSC (or bachelor's) certificate backed either by statements 
 
 ### 8.5 Step 5: After you arrive
 
-1. <a id="step-5-after-you-arrive-item-1"></a>**Apply for the study permit within 8 working days,** at the Questura (the provincial police headquarters that issues residence permits) of the city where you will live, with the kit from a post office or a desk at the university <sup>[195](#o195)</sup>. The post office receipt proves you are in Italy legally until the permit is ready <sup>[195](#o195)</sup>. Patronati (free advice offices run by trade unions) and some municipalities help fill in the kit free <sup>[195](#o195)</sup>. Information: poliziadistato.it, portaleimmigrazione.it, toll-free 803160 <sup>[195](#o195)</sup>.
-2. <a id="step-5-after-you-arrive-item-2"></a>**Enrol at the university by 31 January.** From 31 January of the academic year the visas of students not yet enrolled are revoked and the Questura is told <sup>[195](#o195)</sup>.
+1. <a id="step-5-after-you-arrive-item-1"></a>**Apply for the study permit within 8 working days,** at the Questura (the provincial police headquarters that issues residence permits) of the city where you will live, with the kit from a post office or a desk at the university <sup>[196](#o196)</sup>. The post office receipt proves you are in Italy legally until the permit is ready <sup>[196](#o196)</sup>. Patronati (free advice offices run by trade unions) and some municipalities help fill in the kit free <sup>[196](#o196)</sup>. Information: poliziadistato.it, portaleimmigrazione.it, toll-free 803160 <sup>[196](#o196)</sup>.
+2. <a id="step-5-after-you-arrive-item-2"></a>**Enrol at the university by 31 January.** From 31 January of the academic year the visas of students not yet enrolled are revoked and the Questura is told <sup>[196](#o196)</sup>.
 3. <a id="step-5-after-you-arrive-item-3"></a>**For the codice fiscale (tax code), the health service and a bank account,** follow "Work visa: Decreto Flussi worker (non-seasonal)", [Step 7: After arrival](#step-7-after-arrival).
 
 <a id="how-long-you-can-stay-1"></a>
 
 ### 8.6 How long you can stay
 
-1. <a id="how-long-you-can-stay-1-item-1"></a>**Renew the permit** at the Questura at least 60 days before it expires <sup>[195](#o195)</sup>.
-2. <a id="how-long-you-can-stay-1-item-2"></a>**Pass your exams:** renewal needs one exam passed in the first year and at least two in each later year <sup>[195](#o195)</sup>. Permits are not issued for more than three years beyond the course's length <sup>[195](#o195)</sup>.
-3. <a id="how-long-you-can-stay-1-item-3"></a>**Changing course:** you may move to another university degree with approval, but not to a private course <sup>[195](#o195)</sup>. Formally withdrawing from your studies ends your right to stay, and you must leave Italy <sup>[195](#o195)</sup>.
-4. <a id="how-long-you-can-stay-1-item-4"></a>**After graduating:** see Changing visa type <sup>[204](#o204)</sup>.
+1. <a id="how-long-you-can-stay-1-item-1"></a>**Renew the permit** at the Questura at least 60 days before it expires <sup>[196](#o196)</sup>.
+2. <a id="how-long-you-can-stay-1-item-2"></a>**Pass your exams:** renewal needs one exam passed in the first year and at least two in each later year <sup>[196](#o196)</sup>. Permits are not issued for more than three years beyond the course's length <sup>[196](#o196)</sup>.
+3. <a id="how-long-you-can-stay-1-item-3"></a>**Changing course:** you may move to another university degree with approval, but not to a private course <sup>[196](#o196)</sup>. Formally withdrawing from your studies ends your right to stay, and you must leave Italy <sup>[196](#o196)</sup>.
+4. <a id="how-long-you-can-stay-1-item-4"></a>**After graduating:** see Changing visa type <sup>[205](#o205)</sup>.
 
 <a id="can-you-work"></a>
 
 ### 8.7 Can you work?
 
-A study permit allows a job of up to 20 hours a week, and at most 1,040 hours a year <sup>[205](#o205)</sup>. No contract may go over 20 hours a week, even within the 1,040-hour yearly limit, and working more needs a conversion to a work permit first (see [Changing visa type](#changing-visa-type)) <sup>[206 (2022)](#o206)</sup>.
+A study permit allows a job of up to 20 hours a week, and at most 1,040 hours a year <sup>[206](#o206)</sup>. No contract may go over 20 hours a week, even within the 1,040-hour yearly limit, and working more needs a conversion to a work permit first (see [Changing visa type](#changing-visa-type)) <sup>[207 (2022)](#o207)</sup>.
 
 <a id="grants-for-students-from-poor-countries"></a>
 
 ### 8.8 Grants for students from poor countries
 
-Bangladesh is on Italy's 2026/27 list of "particularly poor countries" <sup>[207](#o207)</sup>. For students from these countries, the regional grants for university students (DSU, diritto allo studio, the right to study) judge need by a certificate from the Italian Embassy that the student does not come from a notably high-income, high-status family <sup>[208](#o208)</sup>. Being eligible for a grant does not count as money for the visa until the grant is formally awarded <sup>[195](#o195)</sup>.
+Bangladesh is on Italy's 2026/27 list of "particularly poor countries" <sup>[208](#o208)</sup>. For students from these countries, the regional grants for university students (DSU, diritto allo studio, the right to study) judge need by a certificate from the Italian Embassy that the student does not come from a notably high-income, high-status family <sup>[209](#o209)</sup>. Being eligible for a grant does not count as money for the visa until the grant is formally awarded <sup>[196](#o196)</sup>.
 
 > **Need to know**
 > - How does a Bangladeshi student get the Italian Embassy's "not from a high-income family" certificate for DSU in 2026, and how long does it take?
@@ -1681,13 +1681,13 @@ Bangladesh is on Italy's 2026/27 list of "particularly poor countries" <sup>[207
 
 ### 8.9 Bringing your family
 
-A student whose permit lasts at least one year can bring children under 18 once the income and housing rules are met, and a wife or husband after two years' legal residence in Italy (see [Family reunification](#family-reunification)) <sup>[184](#o184), [71](#o71)</sup>.
+A student whose permit lasts at least one year can bring children under 18 once the income and housing rules are met, and a wife or husband after two years' legal residence in Italy (see [Family reunification](#family-reunification)) <sup>[185](#o185), [71](#o71)</sup>.
 
 <a id="if-the-visa-is-refused"></a>
 
 ### 8.10 If the visa is refused
 
-The refusal must give reasons, and you can appeal to the Regional Administrative Court (TAR, Tribunale Amministrativo Regionale) of Lazio within 60 days <sup>[114](#o114)</sup>. Nobody has a right to a visa, only a "legitimate interest" the court can protect <sup>[114](#o114)</sup>.
+The refusal must give reasons, and you can appeal to the Regional Administrative Court (TAR, Tribunale Amministrativo Regionale) of Lazio within 60 days <sup>[115](#o115)</sup>. Nobody has a right to a visa, only a "legitimate interest" the court can protect <sup>[115](#o115)</sup>.
 
 > **Need to know**
 > - How many Bangladeshi study visa applications did the Dhaka Embassy refuse in 2025, and for what main reasons?
@@ -1700,21 +1700,21 @@ The refusal must give reasons, and you can appeal to the Regional Administrative
 
 #### 8.11.1 Done to students
 
-Pre-enrolment on Universitaly is free, CIMEA takes no requests through agents, and visa appointments are free, so you can do all three yourself <sup>[195](#o195), [201](#o201), [199](#o199)</sup>. The Embassy itself has warned students not to use intermediaries or brokers <sup>[209 (2019)](#o209)</sup>. Fake CIMEA certificates have been submitted to Italian universities; check the QR code (see [Student visa](#student-visa), [Step 2: Get your certificates checked](#step-2-get-your-certificates-checked)) <sup>[200](#o200)</sup>. If an agent asks for money beyond the published fees or holds your passport, report it (see [Contacts in Bangladesh](#contacts-in-bangladesh)) <sup>[11](#o11)</sup>.
+Pre-enrolment on Universitaly is free, CIMEA takes no requests through agents, and visa appointments are free, so you can do all three yourself <sup>[196](#o196), [202](#o202), [200](#o200)</sup>. The Embassy itself has warned students not to use intermediaries or brokers <sup>[210 (2019)](#o210)</sup>. Fake CIMEA certificates have been submitted to Italian universities; check the QR code (see [Student visa](#student-visa), [Step 2: Get your certificates checked](#step-2-get-your-certificates-checked)) <sup>[201](#o201)</sup>. If an agent asks for money beyond the published fees or holds your passport, report it (see [Contacts in Bangladesh](#contacts-in-bangladesh)) <sup>[11](#o11)</sup>.
 
 <a id="tried-by-applicants"></a>
 
 #### 8.11.2 Tried by applicants
 
-Forged or altered documents lead to immediate refusal, and the Embassy has said applicants with fake papers are banned from applying and reported to the Italian and Bangladeshi police <sup>[N86](#n86), [209 (2019)](#o209)</sup>. A student visa used only to get into Italy is revoked if you do not enrol by 31 January <sup>[195](#o195)</sup>.
+Forged or altered documents lead to immediate refusal, and the Embassy has said applicants with fake papers are banned from applying and reported to the Italian and Bangladeshi police <sup>[N86](#n86), [210 (2019)](#o210)</sup>. A student visa used only to get into Italy is revoked if you do not enrol by 31 January <sup>[196](#o196)</sup>.
 
 <a id="visit-visa-schengen"></a>
 
 ## 9 Visit visa (Schengen)
 
-A Schengen visa (type C, short stay) allows up to 90 days in any 180 days in Italy and the other Schengen countries <sup>[210](#o210)</sup>. It covers tourism, visiting family or friends, business and medical treatment <sup>[203](#o203), [211](#o211), [212](#o212)</sup>. It never allows work, study or applying to stay in Italy (see [Changing visa type](#changing-visa-type)) <sup>[31](#o31)</sup>. Bangladesh's Ministry of Expatriates' Welfare warns people not to go to work on a tourist or visit visa on a broker's promise <sup>[73](#o73)</sup>.
+A Schengen visa (type C, short stay) allows up to 90 days in any 180 days in Italy and the other Schengen countries <sup>[211](#o211)</sup>. It covers tourism, visiting family or friends, business and medical treatment <sup>[204](#o204), [212](#o212), [213](#o213)</sup>. It never allows work, study or applying to stay in Italy (see [Changing visa type](#changing-visa-type)) <sup>[31](#o31)</sup>. Bangladesh's Ministry of Expatriates' Welfare warns people not to go to work on a tourist or visit visa on a broker's promise <sup>[73](#o73)</sup>.
 
-Most Bangladeshi applicants are refused. In 2025 Italy's consulate in Dhaka received 6,521 Schengen applications and refused 3,948 (60%), after refusing 65% in 2024 <sup>[32](#o32), [213](#o213)</sup>. Italy refused 11% worldwide, and its consulates in New Delhi, Karachi and Colombo refused 17%, 40% and 38% <sup>[32](#o32)</sup>. In Dhaka, Germany refused 30%, Spain 40%, France 47% and Sweden 74% <sup>[32](#o32)</sup>. The Italian ambassador says the rate is high because many people who try to enter Italy illegally through these visas submit fake documents <sup>[52](#o52)</sup>.
+Most Bangladeshi applicants are refused. In 2025 Italy's consulate in Dhaka received 6,521 Schengen applications and refused 3,948 (60%), after refusing 65% in 2024 <sup>[32](#o32), [214](#o214)</sup>. Italy refused 11% worldwide, and its consulates in New Delhi, Karachi and Colombo refused 17%, 40% and 38% <sup>[32](#o32)</sup>. In Dhaka, Germany refused 30%, Spain 40%, France 47% and Sweden 74% <sup>[32](#o32)</sup>. The Italian ambassador says the rate is high because many people who try to enter Italy illegally through these visas submit fake documents <sup>[52](#o52)</sup>.
 
 <a id="step-1-prepare-the-papers"></a>
 
@@ -1722,29 +1722,29 @@ Most Bangladeshi applicants are refused. In 2025 Italy's consulate in Dhaka rece
 
 You'll need (the Embassy's tourism checklist):
 
-- the Schengen visa form, filled in in English or Italian and signed <sup>[203](#o203)</sup>;
-- one ICAO photo (the international passport-photo standard): 3.5 x 4.0 cm, colour, white background, under 6 months old <sup>[203](#o203)</sup>;
-- a passport valid at least three months beyond the visa, with two blank visa pages <sup>[203](#o203)</sup>;
-- your own bank statement from a bank in Bangladesh for the last 6 months <sup>[203](#o203)</sup>;
-- if employed: your employer's original letter giving your salary, years of service, leave approval and confirmation that your job is kept for your return <sup>[203](#o203)</sup>;
-- if self-employed: trade licence, incorporation certificate, tax return and TIN (Taxpayer Identification Number), and 6 months' company bank statements <sup>[203](#o203)</sup>;
-- a return flight booking with a PNR (the booking reference) <sup>[203](#o203)</sup>;
-- a hotel booking, or other proof of where you will stay, for the whole trip <sup>[203](#o203)</sup>;
-- travel insurance for all Schengen countries and the whole stay, covering at least EUR 30,000 (about Tk 41.9 lakh) <sup>[203](#o203), [1](#o1)</sup>;
-- if married, divorced or widowed: nikahnama (marriage contract), talaknama (divorce deed) or death certificate, in English and apostilled, one apostille per document <sup>[203](#o203)</sup>.
+- the Schengen visa form, filled in in English or Italian and signed <sup>[204](#o204)</sup>;
+- one ICAO photo (the international passport-photo standard): 3.5 x 4.0 cm, colour, white background, under 6 months old <sup>[204](#o204)</sup>;
+- a passport valid at least three months beyond the visa, with two blank visa pages <sup>[204](#o204)</sup>;
+- your own bank statement from a bank in Bangladesh for the last 6 months <sup>[204](#o204)</sup>;
+- if employed: your employer's original letter giving your salary, years of service, leave approval and confirmation that your job is kept for your return <sup>[204](#o204)</sup>;
+- if self-employed: trade licence, incorporation certificate, tax return and TIN (Taxpayer Identification Number), and 6 months' company bank statements <sup>[204](#o204)</sup>;
+- a return flight booking with a PNR (the booking reference) <sup>[204](#o204)</sup>;
+- a hotel booking, or other proof of where you will stay, for the whole trip <sup>[204](#o204)</sup>;
+- travel insurance for all Schengen countries and the whole stay, covering at least EUR 30,000 (about Tk 41.9 lakh) <sup>[204](#o204), [1](#o1)</sup>;
+- if married, divorced or widowed: nikahnama (marriage contract), talaknama (divorce deed) or death certificate, in English and apostilled, one apostille per document <sup>[204](#o204)</sup>.
 
-The Embassy may ask for more <sup>[203](#o203)</sup>. The money you must show for a visit is set by an Interior Ministry table <sup>[214](#o214), [1](#o1)</sup>. For one person it is:
+The Embassy may ask for more <sup>[204](#o204)</sup>. The money you must show for a visit is set by an Interior Ministry table <sup>[215](#o215), [1](#o1)</sup>. For one person it is:
 
-- 1 to 5 days: EUR 269.60 in all (about Tk 37,600) <sup>[214](#o214), [1](#o1)</sup>;
-- 6 to 10 days: EUR 44.93 a day (about Tk 6,300) <sup>[214](#o214), [1](#o1)</sup>;
-- 11 to 20 days: EUR 51.64 (about Tk 7,200) plus EUR 36.67 a day (about Tk 5,100) <sup>[214](#o214), [1](#o1)</sup>;
-- over 20 days: EUR 206.58 (about Tk 28,800) plus EUR 27.89 a day (about Tk 3,900) <sup>[214](#o214), [1](#o1)</sup>.
+- 1 to 5 days: EUR 269.60 in all (about Tk 37,600) <sup>[215](#o215), [1](#o1)</sup>;
+- 6 to 10 days: EUR 44.93 a day (about Tk 6,300) <sup>[215](#o215), [1](#o1)</sup>;
+- 11 to 20 days: EUR 51.64 (about Tk 7,200) plus EUR 36.67 a day (about Tk 5,100) <sup>[215](#o215), [1](#o1)</sup>;
+- over 20 days: EUR 206.58 (about Tk 28,800) plus EUR 27.89 a day (about Tk 3,900) <sup>[215](#o215), [1](#o1)</sup>.
 
-**Visiting family or friends in Italy:** add the invitation letter in the Embassy's format, proof of the relationship, the host's ID and, if the host is not Italian, their residence permit <sup>[203](#o203)</sup>.
+**Visiting family or friends in Italy:** add the invitation letter in the Embassy's format, proof of the relationship, the host's ID and, if the host is not Italian, their residence permit <sup>[204](#o204)</sup>.
 
-**Business:** add the Italian company's invitation in the Embassy's format on company paper, its Chamber of Commerce registration (Visura Camerale) no older than 6 months, and proof of recent trade such as bills of lading and receipts <sup>[211](#o211)</sup>.
+**Business:** add the Italian company's invitation in the Embassy's format on company paper, its Chamber of Commerce registration (Visura Camerale) no older than 6 months, and proof of recent trade such as bills of lading and receipts <sup>[212](#o212)</sup>.
 
-**Medical treatment:** add the hospital's appointment confirmation, the expected length of treatment, and proof you can pay for it <sup>[215 (2017)](#o215), [212](#o212)</sup>. For treatment paid by the Italian state, add the Region's act or a Ministry of Health authorisation <sup>[212](#o212)</sup>.
+**Medical treatment:** add the hospital's appointment confirmation, the expected length of treatment, and proof you can pay for it <sup>[216 (2017)](#o216), [213](#o213)</sup>. For treatment paid by the Italian state, add the Region's act or a Ministry of Health authorisation <sup>[213](#o213)</sup>.
 
 > **Need to know**
 > - Do Dhaka agents' "visa files" (bank solvency, employer letters, hotel bookings) for Italian tourist visas cost Tk 1 to 3 lakh in 2026, and what share are refused?
@@ -1753,18 +1753,18 @@ The Embassy may ask for more <sup>[203](#o203)</sup>. The money you must show fo
 
 ### 9.2 Step 2: Book and apply at VFS
 
-1. <a id="step-2-book-and-apply-at-vfs-item-1"></a>**Apply only through VFS Global,** the Embassy's only visa service provider in Bangladesh <sup>[216](#o216)</sup>. Apply no more than six months and, as a rule, at least 15 calendar days before the trip; the decision is due within 15 days, extendable to 45 in specific cases <sup>[113](#o113)</sup>. Book at [visa.vfsglobal.com/bgd/en/ita](https://visa.vfsglobal.com/bgd/en/ita/), call +880 9606777666 or +880 966611384 (from mobiles only), or email info.itbd@vfshelpline.com <sup>[216](#o216)</sup>. The appointment is free <sup>[199](#o199)</sup>.
-2. <a id="step-2-book-and-apply-at-vfs-item-2"></a>**Go to a VFS centre,** Sunday to Thursday, 9 am to 12 noon <sup>[216](#o216)</sup>:
-   - **Dhaka:** Nafi Tower (4th and 5th floor), 53 South Gulshan Avenue, Gulshan 1, Dhaka 1212 <sup>[216](#o216)</sup>;
-   - **Chattogram:** World Trade Center, 102/103 Agrabad C/A, Commerce College Road, Chattogram 4100 <sup>[216](#o216)</sup>;
-   - **Sylhet:** Nirvana Inn Complex, 4th floor, Ramer Dighir Par, Mirzajungle Road, Sylhet 3100 <sup>[216](#o216)</sup>.
-3. <a id="step-2-book-and-apply-at-vfs-item-3"></a>**Give your fingerprints** at the centre <sup>[195](#o195)</sup>.
+1. <a id="step-2-book-and-apply-at-vfs-item-1"></a>**Apply only through VFS Global,** the Embassy's only visa service provider in Bangladesh <sup>[217](#o217)</sup>. Apply no more than six months and, as a rule, at least 15 calendar days before the trip; the decision is due within 15 days, extendable to 45 in specific cases <sup>[114](#o114)</sup>. Book at [visa.vfsglobal.com/bgd/en/ita](https://visa.vfsglobal.com/bgd/en/ita/), call +880 9606777666 or +880 966611384 (from mobiles only), or email info.itbd@vfshelpline.com <sup>[217](#o217)</sup>. The appointment is free <sup>[200](#o200)</sup>.
+2. <a id="step-2-book-and-apply-at-vfs-item-2"></a>**Go to a VFS centre,** Sunday to Thursday, 9 am to 12 noon <sup>[217](#o217)</sup>:
+   - **Dhaka:** Nafi Tower (4th and 5th floor), 53 South Gulshan Avenue, Gulshan 1, Dhaka 1212 <sup>[217](#o217)</sup>;
+   - **Chattogram:** World Trade Center, 102/103 Agrabad C/A, Commerce College Road, Chattogram 4100 <sup>[217](#o217)</sup>;
+   - **Sylhet:** Nirvana Inn Complex, 4th floor, Ramer Dighir Par, Mirzajungle Road, Sylhet 3100 <sup>[217](#o217)</sup>.
+3. <a id="step-2-book-and-apply-at-vfs-item-3"></a>**Give your fingerprints** at the centre <sup>[196](#o196)</sup>.
 
    > **Need to know**
    > - Are fingerprints taken at VFS for every Schengen applicant, and are children under 12 exempt as for family visas?
 
-4. <a id="step-2-book-and-apply-at-vfs-item-4"></a>**Pay in cash, in Taka,** at the Embassy's rate of EUR 1 = Tk 140: EUR 90 (Tk 12,600), or EUR 45 (Tk 6,300) for a child aged 6 to 12 <sup>[217](#o217), [108](#o108)</sup>.
-5. <a id="step-2-book-and-apply-at-vfs-item-5"></a>**Questions** go to the Embassy's visa office: visti.dhaka@esteri.it <sup>[216](#o216)</sup>. The Embassy also takes Schengen visa applications for Malta and Slovakia <sup>[216](#o216)</sup>.
+4. <a id="step-2-book-and-apply-at-vfs-item-4"></a>**Pay in cash, in Taka,** at the Embassy's rate of EUR 1 = Tk 140: EUR 90 (Tk 12,600), or EUR 45 (Tk 6,300) for a child aged 6 to 12 <sup>[218](#o218), [109](#o109)</sup>.
+5. <a id="step-2-book-and-apply-at-vfs-item-5"></a>**Questions** go to the Embassy's visa office: visti.dhaka@esteri.it <sup>[217](#o217)</sup>. The Embassy also takes Schengen visa applications for Malta and Slovakia <sup>[217](#o217)</sup>.
 
 **Check it is real:** VFS only handles the logistics and has no say in the decision; neither VFS nor the Embassy asks for money beyond the published fees or keeps a passport against your will <sup>[11](#o11)</sup>.
 
@@ -1777,9 +1777,9 @@ The Embassy may ask for more <sup>[203](#o203)</sup>. The money you must show fo
 
 ### 9.3 Step 3: At the border
 
-1. <a id="step-3-at-the-border-item-1"></a>**A visa does not guarantee entry:** border police can refuse you if you cannot show the purpose of the trip and that the conditions are met <sup>[210](#o210)</sup>. Carry the return ticket, the hotel booking or invitation, the money, and the EUR 30,000 insurance <sup>[218](#o218)</sup>.
-2. <a id="step-3-at-the-border-item-2"></a>**Get your passport stamped** when you enter the Schengen area from Bangladesh: the stamp is your "declaration of presence" <sup>[210](#o210)</sup>. If you arrive through another Schengen country, declare your presence at the Questura (the provincial police headquarters) within 8 days; a hotel's registration counts <sup>[210](#o210)</sup>.
-3. <a id="step-3-at-the-border-item-3"></a>**The emergency number in Italy is 112** <sup>[210](#o210)</sup>.
+1. <a id="step-3-at-the-border-item-1"></a>**A visa does not guarantee entry:** border police can refuse you if you cannot show the purpose of the trip and that the conditions are met <sup>[211](#o211)</sup>. Carry the return ticket, the hotel booking or invitation, the money, and the EUR 30,000 insurance <sup>[219](#o219)</sup>.
+2. <a id="step-3-at-the-border-item-2"></a>**Get your passport stamped** when you enter the Schengen area from Bangladesh: the stamp is your "declaration of presence" <sup>[211](#o211)</sup>. If you arrive through another Schengen country, declare your presence at the Questura (the provincial police headquarters) within 8 days; a hotel's registration counts <sup>[211](#o211)</sup>.
+3. <a id="step-3-at-the-border-item-3"></a>**The emergency number in Italy is 112** <sup>[211](#o211)</sup>.
 
 **Changing planes in Italy without entering:** Bangladeshis need an airport transit visa even for this, unless they hold a valid Schengen or national visa or residence permit, or another listed exemption <sup>[78](#o78)</sup>.
 
@@ -1787,13 +1787,13 @@ The Embassy may ask for more <sup>[203](#o203)</sup>. The money you must show fo
 
 ### 9.4 Can you work?
 
-No: a visit visa does not allow work, study or applying to stay in Italy <sup>[31](#o31)</sup>. A visitor who overstays can be expelled (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[210](#o210)</sup>.
+No: a visit visa does not allow work, study or applying to stay in Italy <sup>[31](#o31)</sup>. A visitor who overstays can be expelled (see [What can get you jailed or deported](#what-can-get-you-jailed-or-deported)) <sup>[211](#o211)</sup>.
 
 <a id="if-the-visa-is-refused-1"></a>
 
 ### 9.5 If the visa is refused
 
-The refusal letter must give reasons, in a language you understand or else in English, French, Spanish or Arabic; you can appeal to the TAR (Regional Administrative Court) of Lazio within 60 days of notification, and the appeal must also be served on the Avvocatura dello Stato (the State Legal Service) <sup>[114](#o114), [115](#o115)</sup>.
+The refusal letter must give reasons, in a language you understand or else in English, French, Spanish or Arabic; you can appeal to the TAR (Regional Administrative Court) of Lazio within 60 days of notification, and the appeal must also be served on the Avvocatura dello Stato (the State Legal Service) <sup>[115](#o115), [116](#o116)</sup>.
 
 <a id="scams-2"></a>
 
@@ -1803,7 +1803,7 @@ The refusal letter must give reasons, in a language you understand or else in En
 
 #### 9.6.1 Done to travellers
 
-In February 2025 Rome prosecutors obtained a custody order against five people, among them two Italian Foreign Ministry employees who had served at the Embassy in Dhaka and two Bangladeshis; their syndicate allegedly sold tourist visas for EUR 7,000 (about Tk 9.8 lakh) and work visas for EUR 15,000 <sup>[51](#o51), [N36](#n36), [N87](#n87), [1](#o1)</sup>. Foreign Ministry inspections since 2023 have uncovered criminal networks in Italy that profit from fraudulent tourist visas <sup>[51](#o51)</sup>. Anyone who charges you for a VFS appointment is cheating you: appointments are free <sup>[199](#o199)</sup>.
+In February 2025 Rome prosecutors obtained a custody order against five people, among them two Italian Foreign Ministry employees who had served at the Embassy in Dhaka and two Bangladeshis; their syndicate allegedly sold tourist visas for EUR 7,000 (about Tk 9.8 lakh) and work visas for EUR 15,000 <sup>[51](#o51), [N36](#n36), [N87](#n87), [1](#o1)</sup>. Foreign Ministry inspections since 2023 have uncovered criminal networks in Italy that profit from fraudulent tourist visas <sup>[51](#o51)</sup>. Anyone who charges you for a VFS appointment is cheating you: appointments are free <sup>[200](#o200)</sup>.
 
 <a id="tried-by-travellers"></a>
 
@@ -1815,7 +1815,7 @@ Fake or altered documents lead to immediate refusal <sup>[N86](#n86)</sup>. Two 
 
 ## 10 Family reunification
 
-Ricongiungimento familiare (family reunification) is how a foreigner living legally in Italy brings a wife or husband, children or parents from Bangladesh <sup>[71](#o71)</sup>. It runs in two halves: you apply in Italy for a nulla osta (entry clearance) from the SUI (Sportello Unico per l'Immigrazione, the immigration desk at the Prefettura, the central government's office in each province), then your family applies with it for a visa at VFS Global in Dhaka <sup>[71](#o71), [185](#o185)</sup>. The Embassy says it issues about 12,000 to 13,000 family visas a year, with few refusals on new applications <sup>[30](#o30)</sup>. Family members can work as soon as they arrive <sup>[30](#o30), [186](#o186)</sup>.
+Ricongiungimento familiare (family reunification) is how a foreigner living legally in Italy brings a wife or husband, children or parents from Bangladesh <sup>[71](#o71)</sup>. It runs in two halves: you apply in Italy for a nulla osta (entry clearance) from the SUI (Sportello Unico per l'Immigrazione, the immigration desk at the Prefettura, the central government's office in each province), then your family applies with it for a visa at VFS Global in Dhaka <sup>[71](#o71), [186](#o186)</sup>. The Embassy says it issues about 12,000 to 13,000 family visas a year, with few refusals on new applications <sup>[30](#o30)</sup>. Family members can work as soon as they arrive <sup>[30](#o30), [187](#o187)</sup>.
 
 <a id="who-can-come"></a>
 
@@ -1823,23 +1823,23 @@ Ricongiungimento familiare (family reunification) is how a foreigner living lega
 
 - **Your wife or husband,** aged 18 or over and not legally separated <sup>[71](#o71)</sup>. If you already live in Italy with one wife, a second wife cannot come <sup>[71](#o71)</sup>.
 - **Children under 18** on the day you apply, unmarried, including your wife's children and children born outside marriage; the other parent, if alive, must consent <sup>[71](#o71)</sup>.
-- **Adult children** only if they depend on you because of a health condition amounting to total disability <sup>[71](#o71)</sup>. A doctor appointed by the Italian Embassy certifies the condition, at your cost; the same applies to the illness of the other children when a parent over 65 comes for that reason <sup>[134 (2024)](#o134)</sup>.
+- **Adult children** only if they depend on you because of a health condition amounting to total disability <sup>[71](#o71)</sup>. A doctor appointed by the Italian Embassy certifies the condition, at your cost; the same applies to the illness of the other children when a parent over 65 comes for that reason <sup>[135 (2024)](#o135)</sup>.
 - **Parents** who depend on you and have no other children in Bangladesh, or parents over 65 whose other children cannot support them for documented serious health reasons <sup>[71](#o71), [72](#o72)</sup>.
 
-The other parent of your child under 18 living legally in Italy can also come, to join the child, if the income and housing rules are met; your income and housing count for this <sup>[134 (2024)](#o134)</sup>. No other relatives, such as brothers, sisters or in-laws, can come on a family visa <sup>[72](#o72)</sup>.
+The other parent of your child under 18 living legally in Italy can also come, to join the child, if the income and housing rules are met; your income and housing count for this <sup>[135 (2024)](#o135)</sup>. No other relatives, such as brothers, sisters or in-laws, can come on a family visa <sup>[72](#o72)</sup>.
 
 <a id="who-can-sponsor-and-the-income-line"></a>
 
 ### 10.2 Who can sponsor, and the income line
 
-1. <a id="who-can-sponsor-and-the-income-line-item-1"></a>**Your permit:** an EU long-term permit, or a permit of at least one year for work, self-employment, international protection, study, religious or family reasons <sup>[184](#o184)</sup>. An EU Blue Card holder can bring family whatever the length of the permit <sup>[66](#o66)</sup>. An asylum seeker still waiting for a final decision cannot apply <sup>[71](#o71)</sup>.
-2. <a id="who-can-sponsor-and-the-income-line-item-2"></a>**Two years in Italy:** to bring a wife or husband, a disabled adult child or a parent, you must have lived legally in Italy without a break for at least two years when you apply <sup>[184](#o184)</sup>. This does not apply to children under 18, or to people with international protection <sup>[184](#o184)</sup>.
-3. <a id="who-can-sponsor-and-the-income-line-item-3"></a>**Income:** a lawful yearly income of at least the assegno sociale (Italy's state minimum pension, EUR 7,101.12 a year in 2026) plus half of it for each person you bring <sup>[71](#o71), [159](#o159)</sup>. Count it from last year's tax return or CUD (Certificazione Unica, the employer's yearly income statement), or from all your payslips if you started work less than a year ago <sup>[219 (2024)](#o219)</sup>. The income of relatives living with you also counts <sup>[71](#o71)</sup>. Refugees and people with subsidiary protection (the second form of international protection) don't have to meet the income line <sup>[134 (2024)](#o134)</sup>. The 2026 lines are <sup>[159](#o159), [1](#o1)</sup>:
-   - 1 person: EUR 10,651.68 a year (about Tk 14.9 lakh) <sup>[159](#o159), [1](#o1)</sup>;
-   - 2 people: EUR 14,202.24 (about Tk 19.8 lakh) <sup>[159](#o159), [1](#o1)</sup>;
-   - 3 people: EUR 17,752.80 (about Tk 24.8 lakh) <sup>[159](#o159), [1](#o1)</sup>;
-   - each more person: EUR 3,550.56 (about Tk 5 lakh) more <sup>[159](#o159), [1](#o1)</sup>;
-   - two or more children under 14: at least EUR 14,202.24 in any case <sup>[71](#o71), [159](#o159)</sup>.
+1. <a id="who-can-sponsor-and-the-income-line-item-1"></a>**Your permit:** an EU long-term permit, or a permit of at least one year for work, self-employment, international protection, study, religious or family reasons <sup>[185](#o185)</sup>. An EU Blue Card holder can bring family whatever the length of the permit <sup>[66](#o66)</sup>. An asylum seeker still waiting for a final decision cannot apply <sup>[71](#o71)</sup>.
+2. <a id="who-can-sponsor-and-the-income-line-item-2"></a>**Two years in Italy:** to bring a wife or husband, a disabled adult child or a parent, you must have lived legally in Italy without a break for at least two years when you apply <sup>[185](#o185)</sup>. This does not apply to children under 18, or to people with international protection <sup>[185](#o185)</sup>.
+3. <a id="who-can-sponsor-and-the-income-line-item-3"></a>**Income:** a lawful yearly income of at least the assegno sociale (Italy's state minimum pension, EUR 7,101.12 a year in 2026) plus half of it for each person you bring <sup>[71](#o71), [160](#o160)</sup>. Count it from last year's tax return or CUD (Certificazione Unica, the employer's yearly income statement), or from all your payslips if you started work less than a year ago <sup>[220 (2024)](#o220)</sup>. The income of relatives living with you also counts <sup>[71](#o71)</sup>. Refugees and people with subsidiary protection (the second form of international protection) don't have to meet the income line <sup>[135 (2024)](#o135)</sup>. The 2026 lines are <sup>[160](#o160), [1](#o1)</sup>:
+   - 1 person: EUR 10,651.68 a year (about Tk 14.9 lakh) <sup>[160](#o160), [1](#o1)</sup>;
+   - 2 people: EUR 14,202.24 (about Tk 19.8 lakh) <sup>[160](#o160), [1](#o1)</sup>;
+   - 3 people: EUR 17,752.80 (about Tk 24.8 lakh) <sup>[160](#o160), [1](#o1)</sup>;
+   - each more person: EUR 3,550.56 (about Tk 5 lakh) more <sup>[160](#o160), [1](#o1)</sup>;
+   - two or more children under 14: at least EUR 14,202.24 in any case <sup>[71](#o71), [160](#o160)</sup>.
 4. <a id="who-can-sponsor-and-the-income-line-item-4"></a>**Housing:** a home that meets health and hygiene standards, certified suitable by the comune (municipality) (see [Family reunification](#family-reunification), [Step 1: Get the housing suitability certificate](#step-1-get-the-housing-suitability-certificate)); for a single child under 14, the consent of the home's holder is enough <sup>[71](#o71)</sup>.
 5. <a id="who-can-sponsor-and-the-income-line-item-5"></a>**A parent over 65:** you also need health insurance for them covering all risks in Italy, or their enrolment in the SSN (Servizio Sanitario Nazionale, the national health service) for a fee <sup>[71](#o71)</sup>.
 
@@ -1869,18 +1869,18 @@ VFS takes cash only, at the Embassy's rate of EUR 1 = Tk 140 <sup>[2](#o2)</sup>
 
 ### 10.4 Step 1: Get the housing suitability certificate
 
-The certificato di idoneità alloggiativa (housing suitability certificate) is issued by the comune where you live <sup>[219 (2024)](#o219), [71](#o71)</sup>. It is valid for at most 6 months from issue <sup>[134 (2024)](#o134)</sup>.
+The certificato di idoneità alloggiativa (housing suitability certificate) is issued by the comune where you live <sup>[220 (2024)](#o220), [71](#o71)</sup>. It is valid for at most 6 months from issue <sup>[135 (2024)](#o135)</sup>.
 
 You'll need:
 
-- a rental contract, registered and running at least six months from the date you will apply <sup>[219 (2024)](#o219)</sup>, or, if you own the home, the purchase deed (contratto di compravendita) <sup>[219 (2024)](#o219)</sup>, or a registered comodato d'uso (free-loan contract) running at least six months, with form S2 signed by the owner <sup>[134 (2024)](#o134)</sup>; if you or your family will live as guests in someone else's home, the host's rental contract, deed or loan contract, the host's family status certificate, a declaration of who else lives there, and form S2 signed by the owner and by the tenant if different <sup>[134 (2024)](#o134)</sup>;
-- if you are not the only holder of the home, form S2 signed by the holder(s), consenting to host your family, with a signed copy of their ID <sup>[219 (2024)](#o219)</sup>.
+- a rental contract, registered and running at least six months from the date you will apply <sup>[220 (2024)](#o220)</sup>, or, if you own the home, the purchase deed (contratto di compravendita) <sup>[220 (2024)](#o220)</sup>, or a registered comodato d'uso (free-loan contract) running at least six months, with form S2 signed by the owner <sup>[135 (2024)](#o135)</sup>; if you or your family will live as guests in someone else's home, the host's rental contract, deed or loan contract, the host's family status certificate, a declaration of who else lives there, and form S2 signed by the owner and by the tenant if different <sup>[135 (2024)](#o135)</sup>;
+- if you are not the only holder of the home, form S2 signed by the holder(s), consenting to host your family, with a signed copy of their ID <sup>[220 (2024)](#o220)</sup>.
 
 **In Rome:**
 
-1. Fill in the request online on the Prefettura di Roma's RIA site, [servizi.utgroma.it/ria/richiesta/nuova](http://servizi.utgroma.it/ria/richiesta/nuova), and give your email address: you are told by email when the Municipio has told the Prefettura it has your documents, and the outcome <sup>[220](#o220)</sup>.
-2. Print the request with the list of attached documents and hand it in at your Municipio <sup>[220](#o220)</sup>.
-3. Keep the receipt with the RIA code: you can attach it to the nulla osta application if the certificate has not arrived yet <sup>[219 (2024)](#o219)</sup>.
+1. Fill in the request online on the Prefettura di Roma's RIA site, [servizi.utgroma.it/ria/richiesta/nuova](http://servizi.utgroma.it/ria/richiesta/nuova), and give your email address: you are told by email when the Municipio has told the Prefettura it has your documents, and the outcome <sup>[221](#o221)</sup>.
+2. Print the request with the list of attached documents and hand it in at your Municipio <sup>[221](#o221)</sup>.
+3. Keep the receipt with the RIA code: you can attach it to the nulla osta application if the certificate has not arrived yet <sup>[220 (2024)](#o220)</sup>.
 
 > **Need to know**
 > - How do Milan and other comuni take the request, how long do they and Rome's Municipi take in 2026, and do they send an inspector?
@@ -1890,27 +1890,27 @@ You'll need:
 
 ### 10.5 Step 2: Apply for the nulla osta on the ALI portal
 
-You apply online, on the Interior Ministry's immigration portal (ALI); the law gives the SUI 150 days to decide <sup>[221 (2023)](#o221), [71](#o71), [49](#o49)</sup>. Employers' associations, trade unions and authorised associations can file the application for you <sup>[134 (2024)](#o134)</sup>.
+You apply online, on the Interior Ministry's immigration portal (ALI); the law gives the SUI 150 days to decide <sup>[222 (2023)](#o222), [71](#o71), [49](#o49)</sup>. Employers' associations, trade unions and authorised associations can file the application for you <sup>[135 (2024)](#o135)</sup>.
 
 You'll need:
 
 - SPID (Sistema Pubblico di Identità Digitale, Italy's free digital ID), opened with an email, a mobile number, a valid ID and your health card with your codice fiscale (tax code) <sup>[N89](#n89)</sup>;
 - a EUR 16 revenue stamp <sup>[N89](#n89)</sup>;
-- scans of your passport and your family's passports (the pages with number and personal details), your valid permit (or the expired one with the renewal receipt), your codice fiscale and your family status certificate from the comune <sup>[219 (2024)](#o219)</sup>;
-- the housing certificate ([Family reunification](#family-reunification), [Step 1: Get the housing suitability certificate](#step-1-get-the-housing-suitability-certificate)), or the receipt of its request <sup>[219 (2024)](#o219)</sup>;
-- income papers: last tax return or CUD (all payslips if employed under a year), your contract or Unilav (the employer's hiring notice), the last three payslips, and form S3 signed by your employer within the last month showing the job continues and your monthly pay <sup>[219 (2024)](#o219)</sup>; a domestic worker gives instead the last tax return (730 or Unico) with its e-filing receipt, the hiring notice filed with INPS (Istituto Nazionale della Previdenza Sociale, Italy's social security agency), the last three INPS contribution slips with proof of payment, and form S3 <sup>[134 (2024)](#o134)</sup>; a self-employed worker gives a visura camerale (chamber of commerce extract) no more than a month old, any licence or professional registration the work needs, and an accountant's statement (bilancino) of this year's income, plus last year's Modello Unico tax return if the business is over a year old <sup>[134 (2024)](#o134)</sup>;
-- for a parent over 65, your signed undertaking to take out health insurance <sup>[219 (2024)](#o219)</sup>.
+- scans of your passport and your family's passports (the pages with number and personal details), your valid permit (or the expired one with the renewal receipt), your codice fiscale and your family status certificate from the comune <sup>[220 (2024)](#o220)</sup>;
+- the housing certificate ([Family reunification](#family-reunification), [Step 1: Get the housing suitability certificate](#step-1-get-the-housing-suitability-certificate)), or the receipt of its request <sup>[220 (2024)](#o220)</sup>;
+- income papers: last tax return or CUD (all payslips if employed under a year), your contract or Unilav (the employer's hiring notice), the last three payslips, and form S3 signed by your employer within the last month showing the job continues and your monthly pay <sup>[220 (2024)](#o220)</sup>; a domestic worker gives instead the last tax return (730 or Unico) with its e-filing receipt, the hiring notice filed with INPS (Istituto Nazionale della Previdenza Sociale, Italy's social security agency), the last three INPS contribution slips with proof of payment, and form S3 <sup>[135 (2024)](#o135)</sup>; a self-employed worker gives a visura camerale (chamber of commerce extract) no more than a month old, any licence or professional registration the work needs, and an accountant's statement (bilancino) of this year's income, plus last year's Modello Unico tax return if the business is over a year old <sup>[135 (2024)](#o135)</sup>;
+- for a parent over 65, your signed undertaking to take out health insurance <sup>[220 (2024)](#o220)</sup>.
 
-1. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-1"></a>**Log in with SPID** at nullaostalavoro.dlci.interno.it, fill in the family reunification form, and enter the revenue stamp's number <sup>[221 (2023)](#o221), [N89](#n89)</sup>.
-2. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-2"></a>**Attach the documents as PDF, JPEG or TIFF files of at most 3MB each,** with forms S1 (one child under 14), S2 and S3 or S3 bis as needed <sup>[221 (2023)](#o221), [134 (2024)](#o134)</sup>.
-3. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-3"></a>**Watch the "communications" section** of the ALI portal and your email: the SUI first asks the Questura (provincial police headquarters) to check for criminal records, then handles files in order of arrival <sup>[221 (2023)](#o221)</sup>.
-4. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-4"></a>**If you get a notice that papers are missing,** go to the SUI on the date it gives with the missing papers and the originals; if they are still incomplete that day, the application is rejected <sup>[221 (2023)](#o221)</sup>.
+1. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-1"></a>**Log in with SPID** at nullaostalavoro.dlci.interno.it, fill in the family reunification form, and enter the revenue stamp's number <sup>[222 (2023)](#o222), [N89](#n89)</sup>.
+2. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-2"></a>**Attach the documents as PDF, JPEG or TIFF files of at most 3MB each,** with forms S1 (one child under 14), S2 and S3 or S3 bis as needed <sup>[222 (2023)](#o222), [135 (2024)](#o135)</sup>.
+3. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-3"></a>**Watch the "communications" section** of the ALI portal and your email: the SUI first asks the Questura (provincial police headquarters) to check for criminal records, then handles files in order of arrival <sup>[222 (2023)](#o222)</sup>.
+4. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-4"></a>**If you get a notice that papers are missing,** go to the SUI on the date it gives with the missing papers and the originals; if they are still incomplete that day, the application is rejected <sup>[222 (2023)](#o222)</sup>.
 5. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-5"></a>**Go to the SUI when called** with the original revenue stamp, a second EUR 16 stamp, your permit and a copy <sup>[N89](#n89)</sup>.
-6. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-6"></a>**When the nulla osta is issued,** the SUI sends it electronically to the Embassy in Dhaka; send the original to your family <sup>[221 (2023)](#o221), [N89](#n89)</sup>.
+6. <a id="step-2-apply-for-the-nulla-osta-on-the-ali-portal-item-6"></a>**When the nulla osta is issued,** the SUI sends it electronically to the Embassy in Dhaka; send the original to your family <sup>[222 (2023)](#o222), [N89](#n89)</sup>.
 
-**Check it is real:** a genuine nulla osta appears in your own ALI portal account, under communications <sup>[221 (2023)](#o221)</sup>. Check that your family's names, sex and dates of birth on it match their passports exactly, or the visa will be badly delayed <sup>[222](#o222), [223 (2024)](#o223)</sup>.
+**Check it is real:** a genuine nulla osta appears in your own ALI portal account, under communications <sup>[222 (2023)](#o222)</sup>. Check that your family's names, sex and dates of birth on it match their passports exactly, or the visa will be badly delayed <sup>[223](#o223), [224 (2024)](#o224)</sup>.
 
-**Time limit:** the nulla osta is valid 6 months from the date it is issued and cannot be extended; your family must apply for the visa within that time <sup>[221 (2023)](#o221), [134 (2024)](#o134)</sup>.
+**Time limit:** the nulla osta is valid 6 months from the date it is issued and cannot be extended; your family must apply for the visa within that time <sup>[222 (2023)](#o222), [135 (2024)](#o135)</sup>.
 
 > **Need to know**
 > - How long do the SUIs in Rome, Milan and Venice actually take to issue a family nulla osta in 2026?
@@ -1920,19 +1920,19 @@ You'll need:
 
 ### 10.6 Step 3: Prepare and apostille the papers in Bangladesh
 
-Bangladesh joined the Apostille Convention on 30 March 2025, and the Embassy now wants the marriage, family and child documents in original with an apostille from MoFA (Bangladesh's Ministry of Foreign Affairs), one apostille per document <sup>[224](#o224), [101](#o101), [72](#o72)</sup>. How to get an apostille: see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates) <sup>[86](#o86)</sup>.
+Bangladesh joined the Apostille Convention on 30 March 2025, and the Embassy now wants the marriage, family and child documents in original with an apostille from MoFA (Bangladesh's Ministry of Foreign Affairs), one apostille per document <sup>[225](#o225), [102](#o102), [72](#o72)</sup>. How to get an apostille: see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates) <sup>[86](#o86)</sup>.
 
 You'll need:
 
-- **For a wife or husband:** the nikahnama (Muslim marriage contract) in Bangla and English and the marriage certificate, both original and apostilled; the marriage certificate must give the solemnisation date (nikahnama column 12), the registration date (column 24), and the volume, page and serial number; if either of you married before, the apostilled talaknama (divorce deed); Hindu and other-faith couples bring the marriage certificate or a true copy of the register, translated into English and apostilled <sup>[72](#o72), [105](#o105)</sup>;
-- **For every applicant:** a family certificate (paribarik sanad) from the Union Parishad (rural council) chairman or the ward councillor, original and apostilled <sup>[185](#o185), [72](#o72)</sup>;
-- **For children:** the original birth certificate and both parents' consent, apostilled; for a guardian, court papers from a Bangladeshi court, apostilled <sup>[72](#o72), [105](#o105)</sup>;
-- **For parents:** a dependent certificate from the chairman or councillor on letterhead, or from a lawyer on stamp paper <sup>[185](#o185)</sup>.
+- **For a wife or husband:** the nikahnama (Muslim marriage contract) in Bangla and English and the marriage certificate, both original and apostilled; the marriage certificate must give the solemnisation date (nikahnama column 12), the registration date (column 24), and the volume, page and serial number; if either of you married before, the apostilled talaknama (divorce deed); Hindu and other-faith couples bring the marriage certificate or a true copy of the register, translated into English and apostilled <sup>[72](#o72), [106](#o106)</sup>;
+- **For every applicant:** a family certificate (paribarik sanad) from the Union Parishad (rural council) chairman or the ward councillor, original and apostilled <sup>[186](#o186), [72](#o72)</sup>;
+- **For children:** the original birth certificate and both parents' consent, apostilled; for a guardian, court papers from a Bangladeshi court, apostilled <sup>[72](#o72), [106](#o106)</sup>;
+- **For parents:** a dependent certificate from the chairman or councillor on letterhead, or from a lawyer on stamp paper <sup>[186](#o186)</sup>.
 
-1. <a id="step-3-prepare-and-apostille-the-papers-in-bangladesh-item-1"></a>**Make every name match.** Name, father's name and date of birth must be identical in every document, with no exceptions; your wife's passport must show your name as her husband <sup>[185](#o185)</sup>.
-2. <a id="step-3-prepare-and-apostille-the-papers-in-bangladesh-item-2"></a>**Get the family certificate in the Embassy's format:** issued in the name of the living head of the family, listing all immediate family members from senior to junior, with dead members marked "late" and real addresses (your Italian address if you live in Italy) <sup>[185](#o185)</sup>.
-3. <a id="step-3-prepare-and-apostille-the-papers-in-bangladesh-item-3"></a>**If you married by phone or video,** make sure the nikahnama says so and shows the kazi (marriage registrar) was physically present <sup>[185](#o185)</sup>.
-4. <a id="step-3-prepare-and-apostille-the-papers-in-bangladesh-item-4"></a>**Do not use correction fluid or overwrite anything** <sup>[185](#o185)</sup>.
+1. <a id="step-3-prepare-and-apostille-the-papers-in-bangladesh-item-1"></a>**Make every name match.** Name, father's name and date of birth must be identical in every document, with no exceptions; your wife's passport must show your name as her husband <sup>[186](#o186)</sup>.
+2. <a id="step-3-prepare-and-apostille-the-papers-in-bangladesh-item-2"></a>**Get the family certificate in the Embassy's format:** issued in the name of the living head of the family, listing all immediate family members from senior to junior, with dead members marked "late" and real addresses (your Italian address if you live in Italy) <sup>[186](#o186)</sup>.
+3. <a id="step-3-prepare-and-apostille-the-papers-in-bangladesh-item-3"></a>**If you married by phone or video,** make sure the nikahnama says so and shows the kazi (marriage registrar) was physically present <sup>[186](#o186)</sup>.
+4. <a id="step-3-prepare-and-apostille-the-papers-in-bangladesh-item-4"></a>**Do not use correction fluid or overwrite anything** <sup>[186](#o186)</sup>.
 
 **Check it is real:** the Embassy verifies every civil status document, and the law lets it hold the visa until it has <sup>[71](#o71)</sup>. If it doubts the papers, it can confirm a parent or child relationship by a DNA test the family pays for <sup>[71](#o71)</sup>.
 
@@ -1945,24 +1945,24 @@ You'll need:
 
 You'll need:
 
-- the D-type (long-stay) visa form, signed (both parents sign for a child) <sup>[72](#o72), [223 (2024)](#o223)</sup>;
+- the D-type (long-stay) visa form, signed (both parents sign for a child) <sup>[72](#o72), [224 (2024)](#o224)</sup>;
 - a recent ICAO photo (the international passport-photo standard): 3.5 x 4.0 cm, in colour, white background, taken within the last 6 months <sup>[72](#o72)</sup>;
 - a passport valid at least three months beyond the visa, with two blank pages <sup>[72](#o72)</sup>;
 - a copy of the nulla osta <sup>[72](#o72)</sup>;
 - a one-way flight booking with the booking reference <sup>[72](#o72)</sup>;
-- copies of all the sponsor's passports, past and present, all pages, and the sponsor's Italian permit and identity card <sup>[72](#o72), [185](#o185)</sup>;
+- copies of all the sponsor's passports, past and present, all pages, and the sponsor's Italian permit and identity card <sup>[72](#o72), [186](#o186)</sup>;
 - the documents from Family reunification, [Step 3: Prepare and apostille the papers in Bangladesh](#step-3-prepare-and-apostille-the-papers-in-bangladesh);
 - recommended for a wife: certified copies of all pages of the husband's passports since the wedding and the ID of all wedding witnesses, and for a phone or video marriage the ID and Italian permits of the witnesses in Italy <sup>[72](#o72)</sup>;
 - the fees (see [What it costs](#what-it-costs)).
 
-1. <a id="step-4-the-visa-at-vfs-dhaka-item-1"></a>**Book and submit at a VFS centre** with all originals (addresses and booking in Visit visa (Schengen), [Step 2: Apply for the nulla osta on the ALI portal](#step-2-apply-for-the-nulla-osta-on-the-ali-portal)) <sup>[185](#o185), [216](#o216)</sup>.
-2. <a id="step-4-the-visa-at-vfs-dhaka-item-2"></a>**Give fingerprints,** except children aged 12 or under <sup>[195](#o195), [2](#o2)</sup>.
-3. <a id="step-4-the-visa-at-vfs-dhaka-item-3"></a>**For a wife, bring passport stamps showing the husband was in Bangladesh for the wedding** <sup>[185](#o185)</sup>.
+1. <a id="step-4-the-visa-at-vfs-dhaka-item-1"></a>**Book and submit at a VFS centre** with all originals (addresses and booking in Visit visa (Schengen), [Step 2: Apply for the nulla osta on the ALI portal](#step-2-apply-for-the-nulla-osta-on-the-ali-portal)) <sup>[186](#o186), [217](#o217)</sup>.
+2. <a id="step-4-the-visa-at-vfs-dhaka-item-2"></a>**Give fingerprints,** except children aged 12 or under <sup>[196](#o196), [2](#o2)</sup>.
+3. <a id="step-4-the-visa-at-vfs-dhaka-item-3"></a>**For a wife, bring passport stamps showing the husband was in Bangladesh for the wedding** <sup>[186](#o186)</sup>.
 4. <a id="step-4-the-visa-at-vfs-dhaka-item-4"></a>**File only one application per person:** the same person cannot have two applications at once, even with two passports <sup>[72](#o72)</sup>.
-5. <a id="step-4-the-visa-at-vfs-dhaka-item-5"></a>**Track the application on VFS's passport tracker** and keep the phone number and email you gave working: if the Embassy wants more documents, the tracker shows it with a deadline, and missed messages are your own responsibility <sup>[112](#o112)</sup>.
-6. <a id="step-4-the-visa-at-vfs-dhaka-item-6"></a>**Collect the passport within 90 days,** or it goes back to the Embassy and on to Bangladesh's Ministry of Home Affairs <sup>[112](#o112)</sup>.
+5. <a id="step-4-the-visa-at-vfs-dhaka-item-5"></a>**Track the application on VFS's passport tracker** and keep the phone number and email you gave working: if the Embassy wants more documents, the tracker shows it with a deadline, and missed messages are your own responsibility <sup>[113](#o113)</sup>.
+6. <a id="step-4-the-visa-at-vfs-dhaka-item-6"></a>**Collect the passport within 90 days,** or it goes back to the Embassy and on to Bangladesh's Ministry of Home Affairs <sup>[113](#o113)</sup>.
 
-A family reunion visa needs a minimum of 21 calendar days at VFS <sup>[185](#o185)</sup>; by law the Embassy issues it within 30 days of the application, unless checks with foreign authorities are needed <sup>[113](#o113)</sup>.
+A family reunion visa needs a minimum of 21 calendar days at VFS <sup>[186](#o186)</sup>; by law the Embassy issues it within 30 days of the application, unless checks with foreign authorities are needed <sup>[114](#o114)</sup>.
 
 > **Need to know**
 > - How long did a family visa take at VFS Dhaka in 2026, from submission to passport return?
@@ -1973,26 +1973,26 @@ A family reunion visa needs a minimum of 21 calendar days at VFS <sup>[185](#o18
 
 ### 10.8 Step 5: After arrival
 
-1. <a id="step-5-after-arrival-item-1"></a>**Within 48 hours,** you or the host give a written declaration of hospitality to the police or the comune <sup>[221 (2023)](#o221)</sup>.
-2. <a id="step-5-after-arrival-item-2"></a>**Within 8 working days,** book an SUI appointment on the ALI portal ("book an appointment") and go to it, with the SPID used for the application; the passport entry stamp proves the date <sup>[221 (2023)](#o221), [134 (2024)](#o134)</sup>. For a parent over 65, take out the health insurance in this time, before going to the SUI <sup>[134 (2024)](#o134)</sup>.
-3. <a id="step-5-after-arrival-item-3"></a>**At the SUI,** the entry is registered, the residence permit papers are completed and the family member gets a codice fiscale; the permit is the permesso di soggiorno per motivi familiari (family residence permit) <sup>[221 (2023)](#o221), [122 (2023)](#o122), [186](#o186)</sup>. Each family member over 16 also signs the integration agreement and is called to a civic session (see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 7, item 4: Sign the Accordo di integrazione (integration agreement)](#step-7-after-arrival-item-4)) <sup>[134 (2024)](#o134), [125](#o125)</sup>.
-4. <a id="step-5-after-arrival-item-4"></a>**Register the family's residence at the comune within 20 days of posting the permit application,** with copies of the nulla osta, the permit application form (Mod. 209) and the post-office receipt <sup>[134 (2024)](#o134)</sup>. For health service enrolment and fingerprints, follow "Work visa: Decreto Flussi worker (non-seasonal)", [Step 7: After arrival](#step-7-after-arrival); health cover extends to dependent family members staying legally in Italy <sup>[139](#o139)</sup>.
+1. <a id="step-5-after-arrival-item-1"></a>**Within 48 hours,** you or the host give a written declaration of hospitality to the police or the comune <sup>[222 (2023)](#o222)</sup>.
+2. <a id="step-5-after-arrival-item-2"></a>**Within 8 working days,** book an SUI appointment on the ALI portal ("book an appointment") and go to it, with the SPID used for the application; the passport entry stamp proves the date <sup>[222 (2023)](#o222), [135 (2024)](#o135)</sup>. For a parent over 65, take out the health insurance in this time, before going to the SUI <sup>[135 (2024)](#o135)</sup>.
+3. <a id="step-5-after-arrival-item-3"></a>**At the SUI,** the entry is registered, the residence permit papers are completed and the family member gets a codice fiscale; the permit is the permesso di soggiorno per motivi familiari (family residence permit) <sup>[222 (2023)](#o222), [123 (2023)](#o123), [187](#o187)</sup>. Each family member over 16 also signs the integration agreement and is called to a civic session (see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 7, item 4: Sign the Accordo di integrazione (integration agreement)](#step-7-after-arrival-item-4)) <sup>[135 (2024)](#o135), [126](#o126)</sup>.
+4. <a id="step-5-after-arrival-item-4"></a>**Register the family's residence at the comune within 20 days of posting the permit application,** with copies of the nulla osta, the permit application form (Mod. 209) and the post-office receipt <sup>[135 (2024)](#o135)</sup>. For health service enrolment and fingerprints, follow "Work visa: Decreto Flussi worker (non-seasonal)", [Step 7: After arrival](#step-7-after-arrival); health cover extends to dependent family members staying legally in Italy <sup>[140](#o140)</sup>.
 
 <a id="keeping-the-family-permit"></a>
 
 ### 10.9 Keeping the family permit
 
-- It lasts as long as the sponsor's permit and is renewed with it <sup>[186](#o186)</sup>.
-- It allows work as an employee or self-employed, study, and registering at job centres <sup>[186](#o186)</sup>.
-- A child under 18 living with you gets a family permit valid until 18, or the EU long-term permit if you hold one <sup>[160](#o160)</sup>.
-- If the sponsor dies, or the couple legally separate or divorce, the family permit can be converted into a work or study permit <sup>[186](#o186)</sup>. It can also be converted into a work permit on request whenever you meet the conditions for one <sup>[134 (2024)](#o134)</sup>.
-- A permit given on marriage is revoked at once if the couple do not actually live together, unless they have a child <sup>[186](#o186)</sup>. A marriage made only to get a permit gets the application refused <sup>[71](#o71)</sup>.
+- It lasts as long as the sponsor's permit and is renewed with it <sup>[187](#o187)</sup>.
+- It allows work as an employee or self-employed, study, and registering at job centres <sup>[187](#o187)</sup>.
+- A child under 18 living with you gets a family permit valid until 18, or the EU long-term permit if you hold one <sup>[161](#o161)</sup>.
+- If the sponsor dies, or the couple legally separate or divorce, the family permit can be converted into a work or study permit <sup>[187](#o187)</sup>. It can also be converted into a work permit on request whenever you meet the conditions for one <sup>[135 (2024)](#o135)</sup>.
+- A permit given on marriage is revoked at once if the couple do not actually live together, unless they have a child <sup>[187](#o187)</sup>. A marriage made only to get a permit gets the application refused <sup>[71](#o71)</sup>.
 
 <a id="if-the-nulla-osta-or-visa-is-refused"></a>
 
 ### 10.10 If the nulla osta or visa is refused
 
-You can challenge a refused nulla osta or family permit in the ordinary court (tribunale ordinario) of the place where you live <sup>[186](#o186), [134 (2024)](#o134)</sup>. A refused family visa can also be appealed to the ordinary court, with no time limit, and the appeal is served on the Avvocatura dello Stato (the State Legal Service) <sup>[115](#o115)</sup>.
+You can challenge a refused nulla osta or family permit in the ordinary court (tribunale ordinario) of the place where you live <sup>[187](#o187), [135 (2024)](#o135)</sup>. A refused family visa can also be appealed to the ordinary court, with no time limit, and the appeal is served on the Avvocatura dello Stato (the State Legal Service) <sup>[116](#o116)</sup>.
 
 > **Need to know**
 > - What is the deadline to appeal a refused family nulla osta, and which lawyers or patronati (free welfare advice offices, most run by trade unions) in Rome and Milan take these cases?
@@ -2001,8 +2001,8 @@ You can challenge a refused nulla osta or family permit in the ordinary court (t
 
 ### 10.11 Scams
 
-- **Fake civil status papers:** in May 2025 the Embassy said it was finding more and more fake Bangladeshi and Italian civil status documents in family applications <sup>[225](#o225)</sup>. A forged paper means refusal and a flag in the Schengen system that permanently affects future travel to the EU <sup>[225](#o225)</sup>. Each applicant is personally responsible for every document filed in their name <sup>[105](#o105)</sup>. A sponsor who makes false statements or files forged papers is reported to the courts in Italy and in his home country <sup>[134 (2024)](#o134)</sup>.
-- **Duplicate applications:** a second application in another passport is not allowed <sup>[72](#o72), [105](#o105)</sup>.
+- **Fake civil status papers:** in May 2025 the Embassy said it was finding more and more fake Bangladeshi and Italian civil status documents in family applications <sup>[226](#o226)</sup>. A forged paper means refusal and a flag in the Schengen system that permanently affects future travel to the EU <sup>[226](#o226)</sup>. Each applicant is personally responsible for every document filed in their name <sup>[106](#o106)</sup>. A sponsor who makes false statements or files forged papers is reported to the courts in Italy and in his home country <sup>[135 (2024)](#o135)</sup>.
+- **Duplicate applications:** a second application in another passport is not allowed <sup>[72](#o72), [106](#o106)</sup>.
 
 > **Need to know**
 > - Do brokers in Rome or Milan sell fake employer S3 statements, payslips or rental contracts to reach the income and housing line, and what do they charge?
@@ -2012,22 +2012,22 @@ You can challenge a refused nulla osta or family permit in the ordinary court (t
 
 ### 10.12 Family of an Italian or EU citizen
 
-- **Visa:** the wife or husband, parents, parents-in-law and children under 21 of an Italian or EU citizen apply at VFS for the EU family member visa <sup>[185](#o185)</sup>. The visa fee and VFS charge are waived for those who prove they depend on the citizen <sup>[185](#o185)</sup>. They need an invitation letter from the citizen stating the intention to exercise the right to family unity, with the citizen's ID; a wife or husband also needs the marriage extract from the Italian comune plus the apostilled nikahnama and marriage certificate <sup>[226](#o226)</sup>.
-- **Residence card:** after three months the family member applies to the Questura for the residence card of a family member of an EU citizen, valid five years and free apart from the cost of the forms <sup>[227](#o227)</sup>.
-- **Marrying in Italy:** a foreigner legally resident for at least a year who marries an Italian, an EU citizen or a legal resident of Italy can get a family permit <sup>[186](#o186)</sup>.
-- **Parent of an Italian child:** a foreign parent of an Italian child living in Italy gets a family permit even without a valid permit <sup>[186](#o186)</sup>.
-- **Citizenship by marriage:** the spouse of an Italian can apply after two years' legal residence in Italy after the marriage (three years if living abroad), halved if the couple have children <sup>[228](#o228)</sup>.
+- **Visa:** the wife or husband, parents, parents-in-law and children under 21 of an Italian or EU citizen apply at VFS for the EU family member visa <sup>[186](#o186)</sup>. The visa fee and VFS charge are waived for those who prove they depend on the citizen <sup>[186](#o186)</sup>. They need an invitation letter from the citizen stating the intention to exercise the right to family unity, with the citizen's ID; a wife or husband also needs the marriage extract from the Italian comune plus the apostilled nikahnama and marriage certificate <sup>[227](#o227)</sup>.
+- **Residence card:** after three months the family member applies to the Questura for the residence card of a family member of an EU citizen, valid five years and free apart from the cost of the forms <sup>[228](#o228)</sup>.
+- **Marrying in Italy:** a foreigner legally resident for at least a year who marries an Italian, an EU citizen or a legal resident of Italy can get a family permit <sup>[187](#o187)</sup>.
+- **Parent of an Italian child:** a foreign parent of an Italian child living in Italy gets a family permit even without a valid permit <sup>[187](#o187)</sup>.
+- **Citizenship by marriage:** the spouse of an Italian can apply after two years' legal residence in Italy after the marriage (three years if living abroad), halved if the couple have children <sup>[229](#o229)</sup>.
 
 <a id="changing-visa-type"></a>
 
 ## 11 Changing visa type
 
 - **Visit visa to anything else:** Not allowed. A tourist visa does not allow work, study or applying to stay <sup>[31](#o31)</sup>.
-- **Study permit to work permit:** Allowed, outside the Decreto Flussi quotas, before the study permit expires, once a contratto di soggiorno (contract of stay) is signed at the SUI or, for self-employment, once the certification that the self-employment requirements are met is issued <sup>[229](#o229), [124 (2024)](#o124)</sup>. People admitted for a training course or traineeship can convert only after finishing it <sup>[205](#o205)</sup>. A student who wants to work more than 20 hours a week must convert first <sup>[205](#o205), [206 (2022)](#o206)</sup>.
-- **Study to job search, after graduating:** Allowed. A graduate with a degree, master's, PhD or ITS (Istituto Tecnologico Superiore, higher technical) diploma from Italy can get a permit of 9 to 12 months to look for a job or start a business linked to the studies, then convert it to a work permit <sup>[204](#o204)</sup>. This needs the minimum income set for family reunification, health cover, and registering as available for work at a Centro per l'Impiego (public job centre) <sup>[204](#o204)</sup>.
-- **Seasonal to non-seasonal work:** Allowed after at least three months of regular work, if an employer offers a fixed-term or permanent contract; ask the SUI (see [Work visa: seasonal worker](#work-visa-seasonal-worker)) <sup>[190](#o190)</sup>.
-- **Family permit to work or study:** Not needed to work, since the family permit already allows it <sup>[186](#o186)</sup>. If the sponsor dies, or the couple separate or divorce, it can be converted into a work or study permit <sup>[186](#o186)</sup>.
-- **Any permit to family permit:** A foreigner legally resident at least a year who marries in Italy an Italian, an EU citizen or a legal resident can get a family permit <sup>[186](#o186)</sup>. A family member already living legally in Italy can convert their own permit into a family permit within a year of its expiry, if the sponsor meets the requirements <sup>[186](#o186)</sup>.
+- **Study permit to work permit:** Allowed, outside the Decreto Flussi quotas, before the study permit expires, once a contratto di soggiorno (contract of stay) is signed at the SUI or, for self-employment, once the certification that the self-employment requirements are met is issued <sup>[230](#o230), [125 (2024)](#o125)</sup>. People admitted for a training course or traineeship can convert only after finishing it <sup>[206](#o206)</sup>. A student who wants to work more than 20 hours a week must convert first <sup>[206](#o206), [207 (2022)](#o207)</sup>.
+- **Study to job search, after graduating:** Allowed. A graduate with a degree, master's, PhD or ITS (Istituto Tecnologico Superiore, higher technical) diploma from Italy can get a permit of 9 to 12 months to look for a job or start a business linked to the studies, then convert it to a work permit <sup>[205](#o205)</sup>. This needs the minimum income set for family reunification, health cover, and registering as available for work at a Centro per l'Impiego (public job centre) <sup>[205](#o205)</sup>.
+- **Seasonal to non-seasonal work:** Allowed after at least three months of regular work, if an employer offers a fixed-term or permanent contract; ask the SUI (see [Work visa: seasonal worker](#work-visa-seasonal-worker)) <sup>[191](#o191)</sup>.
+- **Family permit to work or study:** Not needed to work, since the family permit already allows it <sup>[187](#o187)</sup>. If the sponsor dies, or the couple separate or divorce, it can be converted into a work or study permit <sup>[187](#o187)</sup>.
+- **Any permit to family permit:** A foreigner legally resident at least a year who marries in Italy an Italian, an EU citizen or a legal resident can get a family permit <sup>[187](#o187)</sup>. A family member already living legally in Italy can convert their own permit into a family permit within a year of its expiry, if the sponsor meets the requirements <sup>[187](#o187)</sup>.
 - **Asylum seeker's or special protection permit to work permit:** Not allowed. An asylum seeker's permit cannot be converted into a work permit even after working, and special protection permits cannot be converted since 2023 (see [Asylum](#asylum)) <sup>[N90](#n90), [N52](#n52)</sup>.
 
 A permit must be issued, renewed or converted within 90 days of the application <sup>[9](#o9)</sup>. While waiting with the post office receipt, you may stay and work until the police notify a reason to refuse <sup>[49](#o49)</sup>.
@@ -2039,14 +2039,14 @@ A permit must be issued, renewed or converted within 90 days of the application 
 
 ## 12 Having a child in Italy
 
-A child born in Italy to Bangladeshi parents is not Italian at birth, because Italian citizenship passes by blood <sup>[163](#o163)</sup>. The child follows the legal status of the parent it lives with, and needs an Italian permit, a Bangladeshi birth registration and a Bangladeshi passport <sup>[160](#o160), [230](#o230)</sup>.
+A child born in Italy to Bangladeshi parents is not Italian at birth, because Italian citizenship passes by blood <sup>[164](#o164)</sup>. The child follows the legal status of the parent it lives with, and needs an Italian permit, a Bangladeshi birth registration and a Bangladeshi passport <sup>[161](#o161), [231](#o231)</sup>.
 
 <a id="step-1-register-the-birth-in-italy"></a>
 
 ### 12.1 Step 1: Register the birth in Italy
 
-1. <a id="step-1-register-the-birth-in-italy-item-1"></a>**Declare the birth** within 3 days at the hospital's office (direzione sanitaria), or within 10 days at the comune where the baby was born or at your own comune of residence <sup>[231](#o231)</sup>.
-2. <a id="step-1-register-the-birth-in-italy-item-2"></a>**Get the atto di nascita (Italian birth record)** naming the child and both parents; the Bangladesh Embassy needs it for the birth registration and the child's passport <sup>[230](#o230)</sup>.
+1. <a id="step-1-register-the-birth-in-italy-item-1"></a>**Declare the birth** within 3 days at the hospital's office (direzione sanitaria), or within 10 days at the comune where the baby was born or at your own comune of residence <sup>[232](#o232)</sup>.
+2. <a id="step-1-register-the-birth-in-italy-item-2"></a>**Get the atto di nascita (Italian birth record)** naming the child and both parents; the Bangladesh Embassy needs it for the birth registration and the child's passport <sup>[231](#o231)</sup>.
 
 > **Need to know**
 > - How long does the comune take to record the birth so the atto di nascita can be printed, and does parents' missing residence registration delay it?
@@ -2055,7 +2055,7 @@ A child born in Italy to Bangladeshi parents is not Italian at birth, because It
 
 ### 12.2 Step 2: Get the child's residence permit
 
-A child under 18 living with a legally resident parent gets a family permit valid until 18, or the EU long-term permit if the parent holds one <sup>[160](#o160)</sup>.
+A child under 18 living with a legally resident parent gets a family permit valid until 18, or the EU long-term permit if the parent holds one <sup>[161](#o161)</sup>.
 
 > **Need to know**
 > - Is a newborn's permit requested with the post office kit or directly at the Questura, and what does it cost?
@@ -2064,25 +2064,25 @@ A child under 18 living with a legally resident parent gets a family permit vali
 
 ### 12.3 Step 3: Register the birth with the Bangladesh Embassy in Rome
 
-1. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-rome-item-1"></a>**Apply online at [bdris.gov.bd](https://bdris.gov.bd/),** Bangladesh's birth and death registration system, choosing the Embassy in Rome as the office; an application not submitted within 15 days is deleted <sup>[230](#o230)</sup>.
-2. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-rome-item-2"></a>**Submit the printed application at the Embassy** with the Italian birth record naming the child and both parents and copies of both parents' passports; the baby does not need to come <sup>[230](#o230)</sup>. The fee is EUR 1 (about Tk 140) <sup>[232](#o232), [1](#o1)</sup>.
-3. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-rome-item-3"></a>**Collect the certificate:** it usually takes 5 working days <sup>[230](#o230)</sup>.
+1. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-rome-item-1"></a>**Apply online at [bdris.gov.bd](https://bdris.gov.bd/),** Bangladesh's birth and death registration system, choosing the Embassy in Rome as the office; an application not submitted within 15 days is deleted <sup>[231](#o231)</sup>.
+2. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-rome-item-2"></a>**Submit the printed application at the Embassy** with the Italian birth record naming the child and both parents and copies of both parents' passports; the baby does not need to come <sup>[231](#o231)</sup>. The fee is EUR 1 (about Tk 140) <sup>[233](#o233), [1](#o1)</sup>.
+3. <a id="step-3-register-the-birth-with-the-bangladesh-embassy-in-rome-item-3"></a>**Collect the certificate:** it usually takes 5 working days <sup>[231](#o231)</sup>.
 
-Register a birth only once: registering the same person twice is an offence <sup>[230](#o230)</sup>. The Consulate in Milan also registers births, with the online bdris form, both parents' passport copies, the comune or hospital birth certificate naming the child and both parents, and one colour photo; a parent must come in person <sup>[233](#o233)</sup>. To correct a registration later, fill in the form at [bdris.gov.bd/br/correction](https://bdris.gov.bd/br/correction) and attach the proof online, such as the atto di nascita for a wrong name or age <sup>[233](#o233)</sup>.
+Register a birth only once: registering the same person twice is an offence <sup>[231](#o231)</sup>. The Consulate in Milan also registers births, with the online bdris form, both parents' passport copies, the comune or hospital birth certificate naming the child and both parents, and one colour photo; a parent must come in person <sup>[234](#o234)</sup>. To correct a registration later, fill in the form at [bdris.gov.bd/br/correction](https://bdris.gov.bd/br/correction) and attach the proof online, such as the atto di nascita for a wrong name or age <sup>[234](#o234)</sup>.
 
 <a id="step-4-get-the-child-a-bangladeshi-passport"></a>
 
 ### 12.4 Step 4: Get the child a Bangladeshi passport
 
-1. <a id="step-4-get-the-child-a-bangladeshi-passport-item-1"></a>**Fill in the e-passport form at [epassport.gov.bd/onboarding](https://www.epassport.gov.bd/onboarding)** and print it with its barcode (see [Help from the Bangladesh Embassy in Rome and Consulate in Milan](#help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan), item 1); machine-readable passports stopped on 31 December 2025 <sup>[233](#o233)</sup>.
-2. <a id="step-4-get-the-child-a-bangladeshi-passport-item-2"></a>**Book one appointment for the whole family** online at [bdembassyrome.com](https://www.bdembassyrome.com) <sup>[230](#o230), [234](#o234)</sup>. In Milan a newborn's first passport needs no appointment <sup>[233](#o233)</sup>.
-3. <a id="step-4-get-the-child-a-bangladeshi-passport-item-3"></a>**Bring** the printed form, the Bangladeshi birth registration certificate, a copy of the Italian birth record, copies of both parents' passports, and a 4R-size photo of the child <sup>[230](#o230), [233](#o233)</sup>. For a child under 6 the photo must be clear, on a white background, face straight, both ears showing, with no cap or band, or the application is refused; from age 6 the photo is taken by camera at enrolment <sup>[233](#o233)</sup>. Under the old machine-readable passport rules a child under 2 did not need to come; an older child had to <sup>[230](#o230)</sup>.
+1. <a id="step-4-get-the-child-a-bangladeshi-passport-item-1"></a>**Fill in the e-passport form at [epassport.gov.bd/onboarding](https://www.epassport.gov.bd/onboarding)** and print it with its barcode (see [Help from the Bangladesh Embassy in Rome and Consulate in Milan](#help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan), item 1); machine-readable passports stopped on 31 December 2025 <sup>[234](#o234)</sup>.
+2. <a id="step-4-get-the-child-a-bangladeshi-passport-item-2"></a>**Book one appointment for the whole family** online at [bdembassyrome.com](https://www.bdembassyrome.com) <sup>[231](#o231), [235](#o235)</sup>. In Milan a newborn's first passport needs no appointment <sup>[234](#o234)</sup>.
+3. <a id="step-4-get-the-child-a-bangladeshi-passport-item-3"></a>**Bring** the printed form, the Bangladeshi birth registration certificate, a copy of the Italian birth record, copies of both parents' passports, and a 4R-size photo of the child <sup>[231](#o231), [234](#o234)</sup>. For a child under 6 the photo must be clear, on a white background, face straight, both ears showing, with no cap or band, or the application is refused; from age 6 the photo is taken by camera at enrolment <sup>[234](#o234)</sup>. Under the old machine-readable passport rules a child under 2 did not need to come; an older child had to <sup>[231](#o231)</sup>.
 
 > **Need to know**
 > - For a child's first e-passport, must a child under 2 come to the Embassy or Consulate, now that under-6s give no fingerprints and their photo is uploaded?
-4. <a id="step-4-get-the-child-a-bangladeshi-passport-item-4"></a>**Pay by bank card,** not cash: a child's passport costs EUR 100 (about Tk 14,000) <sup>[230](#o230), [1](#o1)</sup>.
+4. <a id="step-4-get-the-child-a-bangladeshi-passport-item-4"></a>**Pay by bank card,** not cash: a child's passport costs EUR 100 (about Tk 14,000) <sup>[231](#o231), [1](#o1)</sup>.
 
-The passport is printed in Dhaka and usually reaches the Embassy within 2 months; there is no urgent service <sup>[230](#o230)</sup>.
+The passport is printed in Dhaka and usually reaches the Embassy within 2 months; there is no urgent service <sup>[231](#o231)</sup>.
 
 > **Need to know**
 > - Does the Rome Embassy charge EUR 100 for a child's first passport, as its FAQ says, or EUR 105 or 130 as on its 2026 fee list, and is it still paid at the counter (the old form's "Skip Payment") with the e-passport form?
@@ -2091,24 +2091,24 @@ The passport is printed in Dhaka and usually reaches the Embassy within 2 months
 
 ### 12.5 Can the child become Italian?
 
-- **At 18:** a child born in Italy who has lived there legally without a break becomes Italian by declaring it within one year of turning 18 <sup>[167](#o167)</sup>.
-- **Earlier:** a child born in Italy can apply after three years' legal residence <sup>[162 (2024)](#o162)</sup>.
+- **At 18:** a child born in Italy who has lived there legally without a break becomes Italian by declaring it within one year of turning 18 <sup>[168](#o168)</sup>.
+- **Earlier:** a child born in Italy can apply after three years' legal residence <sup>[163 (2024)](#o163)</sup>.
 
 For the parents' own citizenship, see [Becoming an Italian citizen](#becoming-an-italian-citizen).
 
-**Travelling to Bangladesh on an Italian passport:** the child needs a No Visa Required (NVR) seal from the Bangladesh Embassy <sup>[235](#o235)</sup>:
+**Travelling to Bangladesh on an Italian passport:** the child needs a No Visa Required (NVR) seal from the Bangladesh Embassy <sup>[236](#o236)</sup>:
 
-1. Fill in the form on visa.gov.bd <sup>[235](#o235)</sup>.
-2. Email it with the passports to bdvisa.rome@gmail.com and wait for approval <sup>[235](#o235)</sup>.
-3. Book an appointment and pay EUR 50 (about Tk 7,000) per passport; the seal takes 5 working days <sup>[235](#o235), [1](#o1)</sup>.
+1. Fill in the form on visa.gov.bd <sup>[236](#o236)</sup>.
+2. Email it with the passports to bdvisa.rome@gmail.com and wait for approval <sup>[236](#o236)</sup>.
+3. Book an appointment and pay EUR 50 (about Tk 7,000) per passport; the seal takes 5 working days <sup>[236](#o236), [1](#o1)</sup>.
 
-A child without a Bangladeshi passport also needs the Bangladeshi birth certificate and the parents' Bangladeshi passports for the seal <sup>[235](#o235)</sup>. In Milan, hand in the online visa form with the photo uploaded, one passport-size colour photo, and copies of the Bangladeshi passport, the parents' passports and the birth registration or NID; from outside Milan add a DHL or TNT return envelope <sup>[233](#o233)</sup>.
+A child without a Bangladeshi passport also needs the Bangladeshi birth certificate and the parents' Bangladeshi passports for the seal <sup>[236](#o236)</sup>. In Milan, hand in the online visa form with the photo uploaded, one passport-size colour photo, and copies of the Bangladeshi passport, the parents' passports and the birth registration or NID; from outside Milan add a DHL or TNT return envelope <sup>[234](#o234)</sup>.
 
 <a id="if-a-parent-has-no-permit"></a>
 
 ### 12.6 If a parent has no permit
 
-The juvenile court can authorise a parent or other family member to enter or stay in Italy for a set time, for serious reasons linked to a child living in Italy <sup>[160](#o160)</sup>. A foreign parent of an Italian child living in Italy gets a family permit even without a valid permit <sup>[186](#o186)</sup>.
+The juvenile court can authorise a parent or other family member to enter or stay in Italy for a set time, for serious reasons linked to a child living in Italy <sup>[161](#o161)</sup>. A foreign parent of an Italian child living in Italy gets a family permit even without a valid permit <sup>[187](#o187)</sup>.
 
 > **Need to know**
 > - How does an undocumented Bangladeshi parent apply to the juvenile court for this authorisation, and which patronati or lawyers in Rome and Milan handle it?
@@ -2117,9 +2117,9 @@ The juvenile court can authorise a parent or other family member to enter or sta
 
 ## 13 Asylum
 
-Asylum (international protection) is only for someone who cannot go home because they fear persecution or serious harm and cannot get protection from their own country <sup>[N91](#n91)</sup>. Italy and the EU both list Bangladesh as a "safe country of origin" (a country whose people are presumed not to need protection), and the EU list applies from 12 June 2026 <sup>[19](#o19), [20](#o20)</sup>. In 2025 Italy refused 26,240 of 29,595 Bangladeshi claims at first decision, 88.66% <sup>[N7](#n7)</sup>. Across all nationalities Italy's first-instance protection rate that year was 30%, and four of the five main nationalities of applicants (Bangladesh, Peru, Pakistan, Egypt and Morocco) are on Italy's safe list <sup>[N7](#n7), [N92](#n92)</sup>. From January to September 2026 it refused 24,065 of 27,790 and gave refugee status to 375 people <sup>[236](#o236)</sup>. A refusal is also a return order and an entry ban <sup>[N52](#n52)</sup>. Italy's Ambassador in Dhaka said in November 2025 that most Bangladeshis who arrive irregularly ask for asylum with false papers, fail and have to go home <sup>[N93](#n93)</sup>.
+Asylum (international protection) is only for someone who cannot go home because they fear persecution or serious harm and cannot get protection from their own country <sup>[N91](#n91)</sup>. Italy and the EU both list Bangladesh as a "safe country of origin" (a country whose people are presumed not to need protection), and the EU list applies from 12 June 2026 <sup>[19](#o19), [20](#o20)</sup>. In 2025 Italy refused 26,240 of 29,595 Bangladeshi claims at first decision, 88.66% <sup>[N7](#n7)</sup>. Across all nationalities Italy's first-instance protection rate that year was 30%, and four of the five main nationalities of applicants (Bangladesh, Peru, Pakistan, Egypt and Morocco) are on Italy's safe list <sup>[N7](#n7), [N92](#n92)</sup>. From January to September 2026 it refused 24,065 of 27,790 and gave refugee status to 375 people <sup>[237](#o237)</sup>. A refusal is also a return order and an entry ban <sup>[N52](#n52)</sup>. Italy's Ambassador in Dhaka said in November 2025 that most Bangladeshis who arrive irregularly ask for asylum with false papers, fail and have to go home <sup>[N93](#n93)</sup>.
 
-Bangladeshis were still the largest group of applicants in Italy in 2025: 28,365 people, with 37,130 cases waiting at year end <sup>[N7](#n7)</sup>. First-time applications from Bangladeshis fell from 1,875 in June 2026 to 720 in July, the first full month of the new EU rules <sup>[237](#o237), [20](#o20)</sup>.
+Bangladeshis were still the largest group of applicants in Italy in 2025: 28,365 people, with 37,130 cases waiting at year end <sup>[N7](#n7)</sup>. First-time applications from Bangladeshis fell from 1,875 in June 2026 to 720 in July, the first full month of the new EU rules <sup>[238](#o238), [20](#o20)</sup>.
 
 > **Need to know**
 > - How many Bangladeshis who entered on a Decreto Flussi (Italy's yearly work-quota decree) visa later applied for asylum in 2025-2026, and how did their cases end?
@@ -2128,15 +2128,15 @@ Bangladeshis were still the largest group of applicants in Italy in 2025: 28,365
 
 ### 13.1 Bangladesh is a "safe country"
 
-Bangladesh has been on Italy's list of safe countries of origin since a Ministerial Decree of 7 May 2024 <sup>[N8](#n8)</sup>. In October 2024 the government wrote the list into Article 2-bis of Legislative Decree 25/2008 (the Procedure Decree, Italy's main asylum procedure law), and Bangladesh is still on it <sup>[N8](#n8), [19](#o19)</sup>. On 23 February 2026 the EU adopted its first common list, Regulation (EU) 2026/464: Bangladesh, Colombia, Egypt, India, Kosovo, Morocco and Tunisia <sup>[20](#o20), [238](#o238)</sup>. In listing Bangladesh, the EU noted that six member states already treated it as safe and found, in general, no persecution there <sup>[238](#o238)</sup>. It is part of the EU Asylum Procedure Regulation and applies from 12 June 2026 with the rest of the EU Pact on Migration and Asylum (the EU's common asylum and return rules), and Italy keeps its own list alongside it <sup>[238](#o238), [20](#o20)</sup>. The European Commission can suspend a country from the EU list after an assessment <sup>[239](#o239)</sup>. When the Commission proposed the list on 16 April 2025, Bangladeshis were 21% of asylum applicants in Italy in 2024 (33,455 people), Bangladeshis and Egyptians together filed about 30% of Italy's applications, and more than two-thirds of Bangladeshi and Egyptian applicants in the EU applied in Italy <sup>[N94](#n94)</sup>. The EU's suggested test was a significant number of applications with 5% or fewer approved <sup>[N94](#n94)</sup>.
+Bangladesh has been on Italy's list of safe countries of origin since a Ministerial Decree of 7 May 2024 <sup>[N8](#n8)</sup>. In October 2024 the government wrote the list into Article 2-bis of Legislative Decree 25/2008 (the Procedure Decree, Italy's main asylum procedure law), and Bangladesh is still on it <sup>[N8](#n8), [19](#o19)</sup>. On 23 February 2026 the EU adopted its first common list, Regulation (EU) 2026/464: Bangladesh, Colombia, Egypt, India, Kosovo, Morocco and Tunisia <sup>[20](#o20), [239](#o239)</sup>. In listing Bangladesh, the EU noted that six member states already treated it as safe and found, in general, no persecution there <sup>[239](#o239)</sup>. It is part of the EU Asylum Procedure Regulation and applies from 12 June 2026 with the rest of the EU Pact on Migration and Asylum (the EU's common asylum and return rules), and Italy keeps its own list alongside it <sup>[239](#o239), [20](#o20)</sup>. The European Commission can suspend a country from the EU list after an assessment <sup>[240](#o240)</sup>. When the Commission proposed the list on 16 April 2025, Bangladeshis were 21% of asylum applicants in Italy in 2024 (33,455 people), Bangladeshis and Egyptians together filed about 30% of Italy's applications, and more than two-thirds of Bangladeshi and Egyptian applicants in the EU applied in Italy <sup>[N94](#n94)</sup>. The EU's suggested test was a significant number of applications with 5% or fewer approved <sup>[N94](#n94)</sup>.
 
 What it means for an applicant:
 
-- **You must prove Bangladesh is unsafe for you personally.** A claim can be rejected as "manifestly unfounded" (obviously without basis) if you have not shown serious reasons why Bangladesh is not safe for you in particular <sup>[N8](#n8)</sup>. Each claim is still assessed individually, and the EU rules name LGBTIQ people, victims of gender-based violence, human rights defenders, religious minorities and journalists as needing special attention <sup>[238](#o238)</sup>. The Questura (the provincial police headquarters, which registers asylum claims) must warn you of this when the claim is lodged <sup>[N8](#n8)</sup>.
-- **Fast track.** A nationality with an EU-wide recognition rate of 20% or lower goes into the accelerated procedure, which must end within three months <sup>[240 (2024)](#o240)</sup>. Across the EU, 4% of Bangladeshi applicants succeeded in 2024 <sup>[238](#o238)</sup>.
-- **Border procedure.** Italy's law implementing the Pact makes the border procedure compulsory for people from countries with an acceptance rate below 20% <sup>[N95](#n95)</sup>. Italy must examine up to 16,032 claims a year this way between 12 June 2026 and 12 June 2027 <sup>[N95](#n95)</sup>. During it you must stay at or near the border or in a designated place, which does not count as entering Italy <sup>[N95](#n95)</sup>; in practice this has amounted to detention <sup>[N96](#n96)</sup>. The Territorial Commission (the local panel that decides asylum claims) must decide within four weeks, and the whole border procedure must end within twelve weeks <sup>[N97](#n97), [241](#o241), [242](#o242)</sup>.
+- **You must prove Bangladesh is unsafe for you personally.** A claim can be rejected as "manifestly unfounded" (obviously without basis) if you have not shown serious reasons why Bangladesh is not safe for you in particular <sup>[N8](#n8)</sup>. Each claim is still assessed individually, and the EU rules name LGBTIQ people, victims of gender-based violence, human rights defenders, religious minorities and journalists as needing special attention <sup>[239](#o239)</sup>. The Questura (the provincial police headquarters, which registers asylum claims) must warn you of this when the claim is lodged <sup>[N8](#n8)</sup>.
+- **Fast track.** A nationality with an EU-wide recognition rate of 20% or lower goes into the accelerated procedure, which must end within three months <sup>[241 (2024)](#o241)</sup>. Across the EU, 4% of Bangladeshi applicants succeeded in 2024 <sup>[239](#o239)</sup>.
+- **Border procedure.** Italy's law implementing the Pact makes the border procedure compulsory for people from countries with an acceptance rate below 20% <sup>[N95](#n95)</sup>. Italy must examine up to 16,032 claims a year this way between 12 June 2026 and 12 June 2027 <sup>[N95](#n95)</sup>. During it you must stay at or near the border or in a designated place, which does not count as entering Italy <sup>[N95](#n95)</sup>; in practice this has amounted to detention <sup>[N96](#n96)</sup>. The Territorial Commission (the local panel that decides asylum claims) must decide within four weeks, and the whole border procedure must end within twelve weeks <sup>[N97](#n97), [242](#o242), [243](#o243)</sup>.
 
-**The August 2025 court ruling:** on 1 August 2025 the EU Court of Justice ruled, in the case of two Bangladeshis taken from the sea to Italy's detention centre in Albania, that a country designated safe by law must be open to review by a court, on sources the applicant can see <sup>[243](#o243)</sup>. It also ruled that a country that does not protect its whole population cannot be listed, but only until the new EU Regulation took effect on 12 June 2026, which allows exceptions for groups of people <sup>[243](#o243)</sup>. The ruling affected transfers to Albania but did not take Bangladesh off either list <sup>[N96](#n96), [19](#o19), [20](#o20)</sup>.
+**The August 2025 court ruling:** on 1 August 2025 the EU Court of Justice ruled, in the case of two Bangladeshis taken from the sea to Italy's detention centre in Albania, that a country designated safe by law must be open to review by a court, on sources the applicant can see <sup>[244](#o244)</sup>. It also ruled that a country that does not protect its whole population cannot be listed, but only until the new EU Regulation took effect on 12 June 2026, which allows exceptions for groups of people <sup>[244](#o244)</sup>. The ruling affected transfers to Albania but did not take Bangladesh off either list <sup>[N96](#n96), [19](#o19), [20](#o20)</sup>.
 
 > **Need to know**
 > - Has any Italian court since 12 June 2026 refused to apply the safe-country presumption to a Bangladeshi applicant (for example an Awami League activist after 2024), and on what grounds?
@@ -2146,22 +2146,22 @@ What it means for an applicant:
 
 ### 13.2 How to apply
 
-These rules apply to claims made from 12 June 2026; a claim made before that date continues under the old rules until it ends <sup>[241](#o241)</sup>.
+These rules apply to claims made from 12 June 2026; a claim made before that date continues under the old rules until it ends <sup>[242](#o242)</sup>.
 
-1. <a id="how-to-apply-item-1"></a>**Ask for asylum at the Questura or the border.** Already in Italy, go to the Ufficio immigrazione (Immigration Office) of the nearest Questura; on arrival, ask the Border Police <sup>[N91](#n91)</sup>. You can ask orally or in writing, with a free interpreter <sup>[N91](#n91), [244](#o244)</sup>. People in prison or in a CPR (Centro di Permanenza per i Rimpatri, a closed centre where people are held before removal) can also apply <sup>[N91](#n91), [245](#o245)</sup>. Questure and border police offices registered all asylum claims until 31 October 2026 <sup>[241](#o241)</sup>.
+1. <a id="how-to-apply-item-1"></a>**Ask for asylum at the Questura or the border.** Already in Italy, go to the Ufficio immigrazione (Immigration Office) of the nearest Questura; on arrival, ask the Border Police <sup>[N91](#n91)</sup>. You can ask orally or in writing, with a free interpreter <sup>[N91](#n91), [245](#o245)</sup>. People in prison or in a CPR (Centro di Permanenza per i Rimpatri, a closed centre where people are held before removal) can also apply <sup>[N91](#n91), [246](#o246)</sup>. Questure and border police offices registered all asylum claims until 31 October 2026 <sup>[242](#o242)</sup>.
 
-   You'll need <sup>[N91](#n91), [244](#o244)</sup>:
+   You'll need <sup>[N91](#n91), [245](#o245)</sup>:
    - your passport, if you have one (the police may ask for it);
    - every document that supports your story;
    - if you want, a written account of your story, in Italian or another language.
 
    1. Give your personal details and reasons; the police take your photo and fingerprints, which go into Eurodac, the EU fingerprint database <sup>[N91](#n91)</sup>.
    2. Your claim is recorded on form C3 (personal history, journey, reasons for leaving), which you sign; you get a copy <sup>[N98](#n98)</sup>.
-   3. You receive a document with your name, a unique identity code, your photo and the details you declared; it proves the claim is registered <sup>[241](#o241)</sup>.
-   4. You are given the National Commission for the Right of Asylum's "Practical guide for applicants for international protection in Italy", which exists in Bengali <sup>[244](#o244)</sup>.
+   3. You receive a document with your name, a unique identity code, your photo and the details you declared; it proves the claim is registered <sup>[242](#o242)</sup>.
+   4. You are given the National Commission for the Right of Asylum's "Practical guide for applicants for international protection in Italy", which exists in Bengali <sup>[245](#o245)</sup>.
    5. If you need a place to live, say so now: a reception place must be asked for when you apply ([While you wait: reception](#while-you-wait-reception-work-and-papers), work and papers, item 1) <sup>[N99](#n99)</sup>.
 
-   **Apply early:** a claim made without good reason more than 90 days after entering irregularly, or after your permit expired, goes into the accelerated procedure and gives no right to a reception place <sup>[N97](#n97), [246](#o246)</sup>. **Only one EU country examines your claim,** generally the first one you entered, and you cannot choose <sup>[N91](#n91)</sup>.
+   **Apply early:** a claim made without good reason more than 90 days after entering irregularly, or after your permit expired, goes into the accelerated procedure and gives no right to a reception place <sup>[N97](#n97), [247](#o247)</sup>. **Only one EU country examines your claim,** generally the first one you entered, and you cannot choose <sup>[N91](#n91)</sup>.
 
    **If it fails:** in big cities registration can take weeks or months after you ask, and a Questura that turns people away gives them no paper, which leaves them open to arrest and deportation <sup>[N98](#n98)</sup>. In 2024, waits of 90 to 100 days were recorded at the Questure of Vicenza and Venice <sup>[N98](#n98)</sup>. For help, in this order:
    1. The free legal service at your reception centre, or a free NGO legal desk <sup>[N91](#n91)</sup>.
@@ -2173,13 +2173,13 @@ These rules apply to claims made from 12 June 2026; a claim made before that dat
    > - Which Questure in Rome, Milan, Naples and Venice take asylum claims by online booking, and how long is the wait in late 2026?
    > - Does the 90-day late-claim rule still apply now that Decree-Law 100/2026 repealed most of Article 28-bis of the Procedure Decree?
 
-2. <a id="how-to-apply-item-2"></a>**Go to the interview at the Territorial Commission.** Only the Commission judges your claim; the police cannot <sup>[N97](#n97)</sup>. A Bangla interpreter must be present <sup>[244](#o244)</sup>. You must attend, state every relevant fact and hand over all your documents, including your passport <sup>[244](#o244)</sup>. Missing the interview can count as withdrawing your claim <sup>[244](#o244)</sup>.
-   - Tell the Questura and the Commission at once of any change of address; otherwise letters, including the decision, count as delivered to your last declared address <sup>[244](#o244)</sup>.
-   - You may bring a lawyer at your own cost; none is needed at this stage <sup>[244](#o244), [N91](#n91)</sup>.
+2. <a id="how-to-apply-item-2"></a>**Go to the interview at the Territorial Commission.** Only the Commission judges your claim; the police cannot <sup>[N97](#n97)</sup>. A Bangla interpreter must be present <sup>[245](#o245)</sup>. You must attend, state every relevant fact and hand over all your documents, including your passport <sup>[245](#o245)</sup>. Missing the interview can count as withdrawing your claim <sup>[245](#o245)</sup>.
+   - Tell the Questura and the Commission at once of any change of address; otherwise letters, including the decision, count as delivered to your last declared address <sup>[245](#o245)</sup>.
+   - You may bring a lawyer at your own cost; none is needed at this stage <sup>[245](#o245), [N91](#n91)</sup>.
    - What you say is confidential and is not shared with Bangladeshi authorities without your consent <sup>[N91](#n91)</sup>.
-   - For people rescued at sea, caught crossing irregularly or held in a CPR, the Questore (head of the Questura) can order a check of their phone and SIM to establish identity, nationality and route; messages are excluded <sup>[244](#o244)</sup>.
+   - For people rescued at sea, caught crossing irregularly or held in a CPR, the Questore (head of the Questura) can order a check of their phone and SIM to establish identity, nationality and route; messages are excluded <sup>[245](#o245)</sup>.
 
-   **Time limits:** a decision is due within 8 months in the ordinary procedure, 4 months in the accelerated procedure and four weeks in the border procedure <sup>[N100](#n100), [241](#o241)</sup>.
+   **Time limits:** a decision is due within 8 months in the ordinary procedure, 4 months in the accelerated procedure and four weeks in the border procedure <sup>[N100](#n100), [242](#o242)</sup>.
 
    > **Need to know**
    > - How long are Bangladeshis waiting in late 2026 between registration and the Commission interview in Rome, Milan and Naples?
@@ -2189,7 +2189,7 @@ These rules apply to claims made from 12 June 2026; a claim made before that dat
 ### 13.3 While you wait: reception, work and papers
 
 1. <a id="while-you-wait-reception-work-and-papers-item-1"></a>**Reception.** You get a reception place only if you ask for it when you apply, and you cannot choose the town <sup>[N99](#n99)</sup>. Most people are placed in CAS (Centri di Accoglienza Straordinaria, emergency reception centres), which held 101,106 people on 31 December 2025 <sup>[N96](#n96)</sup>. Pocket money is EUR 2.50 (about Tk 350) a day, and there is no allowance outside the system <sup>[N101](#n101), [1](#o1)</sup>. Italian lessons and job orientation are optional services <sup>[N101](#n101)</sup>. You lose the place if you leave without permission, are violent or have enough money of your own <sup>[N99](#n99)</sup>. If the centre's manager does not fix a problem, complain to the local Prefettura (the central government's office in each province) <sup>[N99](#n99)</sup>.
-2. <a id="while-you-wait-reception-work-and-papers-item-2"></a>**Work.** You may work once 90 days have passed since your claim was formalised, if no decision has been made and the delay is not your fault <sup>[247](#o247)</sup>. The asylum permit cannot be turned into a work permit, even if you have a job <sup>[N90](#n90)</sup>. Employers are often wary of hiring someone who holds only an asylum receipt <sup>[N90](#n90)</sup>.
+2. <a id="while-you-wait-reception-work-and-papers-item-2"></a>**Work.** You may work once 90 days have passed since your claim was formalised, if no decision has been made and the delay is not your fault <sup>[248](#o248)</sup>. The asylum permit cannot be turned into a work permit, even if you have a job <sup>[N90](#n90)</sup>. Employers are often wary of hiring someone who holds only an asylum receipt <sup>[N90](#n90)</sup>.
 
 > **Need to know**
 > - Under Decree-Law 100/2026, what permit does an asylum seeker hold after formalisation, for how long, and is it renewed at the Questura or the Prefettura?
@@ -2198,7 +2198,7 @@ These rules apply to claims made from 12 June 2026; a claim made before that dat
 
 ### 13.4 The decision
 
-The Commission can grant refugee status or subsidiary protection (both with 5-year permits), find that special protection applies (a 2-year permit), or reject the claim <sup>[N96](#n96), [N52](#n52)</sup>. For Bangladeshis in January to September 2026, 375 got refugee status and 3,255 special protection, out of 27,790 decisions <sup>[236](#o236)</sup>.
+The Commission can grant refugee status or subsidiary protection (both with 5-year permits), find that special protection applies (a 2-year permit), or reject the claim <sup>[N96](#n96), [N52](#n52)</sup>. For Bangladeshis in January to September 2026, 375 got refugee status and 3,255 special protection, out of 27,790 decisions <sup>[237](#o237)</sup>.
 
 **Special protection (protezione speciale):** a national permit for people who cannot be expelled because they risk persecution, torture or inhuman treatment, or because of Italy's constitutional and international obligations <sup>[N52](#n52)</sup>. Many workers caught by fake job contracts try to regularise through it <sup>[N35](#n35)</sup>. Since Decree-Law 20/2023, it can no longer be asked for directly at the Questura, and your private and family life in Italy no longer counts as a ground <sup>[N52](#n52)</sup>. The permit lasts two years and is renewable, but can no longer be converted into a work permit <sup>[N52](#n52)</sup>. Renewals can take 16 to 18 months <sup>[N96](#n96)</sup>.
 
@@ -2212,11 +2212,11 @@ The rejection is also a return order and an entry ban, with the effect of an exp
 
 1. <a id="if-it-is-refused-item-1"></a>**Appeal within the deadline.** It runs from the day the decision is notified:
    - ordinary procedure: 30 days (60 if you are abroad) <sup>[N100](#n100)</sup>;
-   - accelerated cases under Article 67(7)(a) of the EU Asylum Procedure Regulation: 7 days <sup>[241](#o241)</sup>;
-   - border procedure: 5 days <sup>[241](#o241)</sup>.
+   - accelerated cases under Article 67(7)(a) of the EU Asylum Procedure Regulation: 7 days <sup>[242](#o242)</sup>;
+   - border procedure: 5 days <sup>[242](#o242)</sup>.
 
-   The appeal goes to the specialised immigration section of the civil court (tribunale) <sup>[N97](#n97)</sup>. A lawyer is required, and people without money have the right to a free, state-paid lawyer (patrocinio a spese dello Stato) <sup>[N91](#n91), [244](#o244)</sup>.
-2. <a id="if-it-is-refused-item-2"></a>**Ask to stay while the court decides, where needed.** As a rule an appeal stops removal, except in the cases set by Article 68(3) of the Regulation <sup>[241](#o241)</sup>. In the border procedure it does not, except for unaccompanied children, so file a request to stay with the appeal; you cannot be removed while the judge decides it <sup>[241](#o241)</sup>. A second or later repeat claim gives no right to stay <sup>[N100](#n100)</sup>.
+   The appeal goes to the specialised immigration section of the civil court (tribunale) <sup>[N97](#n97)</sup>. A lawyer is required, and people without money have the right to a free, state-paid lawyer (patrocinio a spese dello Stato) <sup>[N91](#n91), [245](#o245)</sup>.
+2. <a id="if-it-is-refused-item-2"></a>**Ask to stay while the court decides, where needed.** As a rule an appeal stops removal, except in the cases set by Article 68(3) of the Regulation <sup>[242](#o242)</sup>. In the border procedure it does not, except for unaccompanied children, so file a request to stay with the appeal; you cannot be removed while the judge decides it <sup>[242](#o242)</sup>. A second or later repeat claim gives no right to stay <sup>[N100](#n100)</sup>.
 3. <a id="if-it-is-refused-item-3"></a>**Wait for the court.** Appeals often take far longer than the 4 months the law sets, in some cases ten times longer <sup>[N97](#n97)</sup>. After the civil court, only a challenge on points of law at the Court of Cassation remains, within 30 days <sup>[N97](#n97)</sup>.
 
 > **Need to know**
@@ -2244,7 +2244,7 @@ The return order and entry ban stand, with the effect of an expulsion order (see
 
 ## 14 Irregular routes and undocumented workers
 
-The main irregular way into Italy for Bangladeshis is a legal flight to Benghazi in eastern Libya, then a boat to Italy <sup>[N39](#n39), [N104](#n104)</sup>. Bangladeshis are the largest nationality landing in Italy by sea: 6,160 of 27,242 people from 1 January to 6 November 2026, 20,164 of 66,296 in 2025, and 13,779 in 2024 <sup>[46](#o46), [18](#o18), [248 (2024)](#o248)</sup>. Italy's Ambassador in Dhaka warns that irregular entrants are very likely to be sent back, lose their money and may face future limits on travel to Europe <sup>[52](#o52)</sup>, and said in November 2025 that abuse of the asylum process by many Bangladeshis affects the standing of the Bangladeshi passport <sup>[N105](#n105)</sup>. What brokers charge is under Irregular routes, and where an irregular stay ends. In September 2026 Bangladesh's State Minister for Foreign Affairs, Shama Obaid, said the government had met the Italian and Libyan governments several times to close the Libya route and was working against trafficking in 14 districts <sup>[N106](#n106)</sup>.
+The main irregular way into Italy for Bangladeshis is a legal flight to Benghazi in eastern Libya, then a boat to Italy <sup>[N39](#n39), [N104](#n104)</sup>. Bangladeshis are the largest nationality landing in Italy by sea: 6,160 of 27,242 people from 1 January to 6 November 2026, 20,164 of 66,296 in 2025, and 13,779 in 2024 <sup>[46](#o46), [18](#o18), [249 (2024)](#o249)</sup>. Italy's Ambassador in Dhaka warns that irregular entrants are very likely to be sent back, lose their money and may face future limits on travel to Europe <sup>[52](#o52)</sup>, and said in November 2025 that abuse of the asylum process by many Bangladeshis affects the standing of the Bangladeshi passport <sup>[N105](#n105)</sup>. What brokers charge is under Irregular routes, and where an irregular stay ends. In September 2026 Bangladesh's State Minister for Foreign Affairs, Shama Obaid, said the government had met the Italian and Libyan governments several times to close the Libya route and was working against trafficking in 14 districts <sup>[N106](#n106)</sup>.
 
 <a id="the-libya-sea-route"></a>
 
@@ -2371,9 +2371,9 @@ What families have done <sup>[N56](#n56), [N107](#n107)</sup>:
 
 ### 14.3 Living without papers in Italy
 
-- **It is an offence:** entering or staying without permission is punished by a fine of EUR 5,000 to 10,000 (about Tk 7 to 14 lakh); expulsion is under What can get you jailed or deported <sup>[249 (2024)](#o249), [1](#o1)</sup>.
-- **Health care:** people without papers get urgent or essential outpatient and hospital care, including continuing care, in public and accredited facilities <sup>[250 (2017)](#o250)</sup>. Going to a hospital cannot lead to a report to the police, except where an Italian would also be reported <sup>[250 (2017)](#o250)</sup>.
-- **Work:** an employer who hires a worker without a valid permit faces 6 months to 3 years in prison and EUR 5,000 (about Tk 7 lakh) per worker <sup>[251](#o251), [1](#o1)</sup>.
+- **It is an offence:** entering or staying without permission is punished by a fine of EUR 5,000 to 10,000 (about Tk 7 to 14 lakh); expulsion is under What can get you jailed or deported <sup>[250 (2024)](#o250), [1](#o1)</sup>.
+- **Health care:** people without papers get urgent or essential outpatient and hospital care, including continuing care, in public and accredited facilities <sup>[251 (2017)](#o251)</sup>. Going to a hospital cannot lead to a report to the police, except where an Italian would also be reported <sup>[251 (2017)](#o251)</sup>.
+- **Work:** an employer who hires a worker without a valid permit faces 6 months to 3 years in prison and EUR 5,000 (about Tk 7 lakh) per worker <sup>[252](#o252), [1](#o1)</sup>.
 - **Losing a permit:** people who lost a regular job, and with it their permit, have been detained and sent to the centre in Albania <sup>[N51](#n51)</sup>.
 - **Regularisation:** the 2020 emersione (regularisation) took 207,542 employer applications, for domestic and care work or farming and fishing only <sup>[74 (2020)](#o74)</sup>. Bangladeshis filed 16,102 domestic and care applications, the second most after Ukrainians, and 2,222 in farming <sup>[74 (2020)](#o74)</sup>; most applied as caregivers <sup>[N139 (2020)](#n139)</sup>. In February 2025 Prothom Alo reported that about 10,000 undocumented Bangladeshis were getting a chance to become legal by correcting their passport information, open until 30 April 2025 <sup>[N20](#n20)</sup>.
 
@@ -2386,13 +2386,13 @@ What families have done <sup>[N56](#n56), [N107](#n107)</sup>:
 
 ### 14.4 Detention in a CPR
 
-Police hold people awaiting deportation in a CPR <sup>[245](#o245), [76](#o76)</sup>. Italy had 11 CPRs with 883 places and 6,835 entries in 2025, and plans six more <sup>[N140](#n140)</sup>. Bangladeshis are among those held <sup>[N141](#n141)</sup>.
+Police hold people awaiting deportation in a CPR <sup>[246](#o246), [76](#o76)</sup>. Italy had 11 CPRs with 883 places and 6,835 entries in 2025, and plans six more <sup>[N140](#n140)</sup>. Bangladeshis are among those held <sup>[N141](#n141)</sup>.
 
-- **How long:** a judge must validate detention, which then lasts 3 months; it can be extended by 3 months, then in 3-month steps up to 12 more months <sup>[245](#o245)</sup>.
+- **How long:** a judge must validate detention, which then lasts 3 months; it can be extended by 3 months, then in 3-month steps up to 12 more months <sup>[246](#o246)</sup>.
 - **Legal help:** at the hearing that validates an expulsion, you can get free legal aid and an interpreter <sup>[69](#o69)</sup>.
-- **Who is detained:** having no valid passport counts as a "risk of flight", which allows removal by police escort <sup>[252](#o252)</sup>.
-- **Voluntary return from inside:** a detainee admitted to assisted voluntary return stays in the CPR until departure ([Going home without valid papers](#going-home-without-valid-papers), [Step 2, item 1: Apply for assisted voluntary return (AVR)](#step-2-choose-how-to-leave-item-1)) <sup>[253](#o253)</sup>.
-- **If not removed:** if you cannot be held or removed, the Questore orders you in writing to leave within 7 days <sup>[245](#o245)</sup>. Ignoring the order can bring a fine of EUR 10,000 to 20,000 (about Tk 14 to 28 lakh), or EUR 6,000 to 15,000 (about Tk 8.4 to 21 lakh) if the expulsion came with time to leave voluntarily <sup>[245](#o245), [1](#o1)</sup>.
+- **Who is detained:** having no valid passport counts as a "risk of flight", which allows removal by police escort <sup>[253](#o253)</sup>.
+- **Voluntary return from inside:** a detainee admitted to assisted voluntary return stays in the CPR until departure ([Going home without valid papers](#going-home-without-valid-papers), [Step 2, item 1: Apply for assisted voluntary return (AVR)](#step-2-choose-how-to-leave-item-1)) <sup>[254](#o254)</sup>.
+- **If not removed:** if you cannot be held or removed, the Questore orders you in writing to leave within 7 days <sup>[246](#o246)</sup>. Ignoring the order can bring a fine of EUR 10,000 to 20,000 (about Tk 14 to 28 lakh), or EUR 6,000 to 15,000 (about Tk 8.4 to 21 lakh) if the expulsion came with time to leave voluntarily <sup>[246](#o246), [1](#o1)</sup>.
 
 <a id="the-albania-centre"></a>
 
@@ -2408,7 +2408,7 @@ Under the five-year agreement Italy and Albania signed in November 2023, male mi
 
 ### 14.5 Deportation to Bangladesh
 
-Italy and Bangladesh signed an MoU (Memorandum of Understanding) on Migration and Mobility in Dhaka on 5-6 May 2025, covering returns under the 2017 Bangladesh-EU Standard Operating Procedures for returning people with no right to stay <sup>[254](#o254), [48](#o48)</sup>. About 5,000 Bangladeshis have been returned from Europe under those procedures, many from Italy <sup>[N147](#n147)</sup>.
+Italy and Bangladesh signed an MoU (Memorandum of Understanding) on Migration and Mobility in Dhaka on 5-6 May 2025, covering returns under the 2017 Bangladesh-EU Standard Operating Procedures for returning people with no right to stay <sup>[255](#o255), [48](#o48)</sup>. About 5,000 Bangladeshis have been returned from Europe under those procedures, many from Italy <sup>[N147](#n147)</sup>.
 
 - Over 120 Bangladeshis were returned from Italy in 2025, to early November <sup>[77](#o77)</sup>.
 - On 31 October 2025 Italy returned 4 Bangladeshis, 2 of whom had arrived from Libya without a visa a month before; they were arrested around Rome and flown from Fiumicino <sup>[77](#o77), [N148](#n148)</sup>.
@@ -2436,13 +2436,13 @@ Italy and Bangladesh signed an MoU (Memorandum of Understanding) on Migration an
 
 ## 15 Going home without valid papers
 
-Without a valid permit there are three ways out of Italy: assisted voluntary return (AVR), leaving on your own, or deportation <sup>[255](#o255), [252](#o252)</sup>. AVR is free: it pays for the travel document, the ticket and a cash grant, and admission suspends any expulsion order <sup>[255](#o255), [253](#o253)</sup>. Leaving on your own means no forced expulsion, but you can still be given a re-entry ban of 1 to 3 years <sup>[252](#o252)</sup>. Deportation brings a ban of 3 to 5 years <sup>[252](#o252)</sup>.
+Without a valid permit there are three ways out of Italy: assisted voluntary return (AVR), leaving on your own, or deportation <sup>[256](#o256), [253](#o253)</sup>. AVR is free: it pays for the travel document, the ticket and a cash grant, and admission suspends any expulsion order <sup>[256](#o256), [254](#o254)</sup>. Leaving on your own means no forced expulsion, but you can still be given a re-entry ban of 1 to 3 years <sup>[253](#o253)</sup>. Deportation brings a ban of 3 to 5 years <sup>[253](#o253)</sup>.
 
 <a id="step-1-get-a-passport-or-travel-permit"></a>
 
 ### 15.1 Step 1: Get a passport or Travel Permit
 
-With a valid Bangladeshi passport, go to [Step 2: Choose how to leave](#step-2-choose-how-to-leave). If it has expired or been lost, get a Travel Permit (a one-way document to return home) from the Embassy of Bangladesh in Rome (address under Help from the Bangladesh Embassy in Rome and Consulate in Milan), which charges EUR 28 (about Tk 3,900) <sup>[232](#o232), [1](#o1)</sup>. Under AVR the programme pays for it <sup>[255](#o255)</sup>.
+With a valid Bangladeshi passport, go to [Step 2: Choose how to leave](#step-2-choose-how-to-leave). If it has expired or been lost, get a Travel Permit (a one-way document to return home) from the Embassy of Bangladesh in Rome (address under Help from the Bangladesh Embassy in Rome and Consulate in Milan), which charges EUR 28 (about Tk 3,900) <sup>[233](#o233), [1](#o1)</sup>. Under AVR the programme pays for it <sup>[256](#o256)</sup>.
 
 > **Need to know**
 > - What documents does the Embassy in Rome ask for a Travel Permit (NID, old passport copy, photos, a police report for a lost passport)?
@@ -2452,18 +2452,18 @@ With a valid Bangladeshi passport, go to [Step 2: Choose how to leave](#step-2-c
 
 ### 15.2 Step 2: Choose how to leave
 
-1. <a id="step-2-choose-how-to-leave-item-1"></a>**Apply for assisted voluntary return (AVR).** Italy's national AVR project is run by IOM, with local authorities and migrant-support associations; it takes departures until 2 February 2027 <sup>[256](#o256), [253](#o253)</sup>.
+1. <a id="step-2-choose-how-to-leave-item-1"></a>**Apply for assisted voluntary return (AVR).** Italy's national AVR project is run by IOM, with local authorities and migrant-support associations; it takes departures until 2 February 2027 <sup>[257](#o257), [254](#o254)</sup>.
 
-   You'll need: your passport or, without one, a Travel Permit from the Bangladesh mission, which the programme pays for ([Step 1: Get a passport or Travel Permit](#step-1-get-a-passport-or-travel-permit)) <sup>[255](#o255)</sup>.
+   You'll need: your passport or, without one, a Travel Permit from the Bangladesh mission, which the programme pays for ([Step 1: Get a passport or Travel Permit](#step-1-get-a-passport-or-travel-permit)) <sup>[256](#o256)</sup>.
 
-   1. Contact IOM or a migrant-support association working on AVR; the F.A.S.T.E.R. project gives counselling to prepare departure and reintegration <sup>[253](#o253), [256](#o256)</sup>.
-   2. A representative you give a mandate to can help with the application; since April 2026 the State pays that representative at the end of the procedure <sup>[257](#o257), [256](#o256)</sup>.
-   3. Once you are admitted, the Prefettura tells the Questura, and any expulsion order is suspended <sup>[253](#o253)</sup>.
-   4. The project gives guidance, pays the travel document and the ticket to your final destination, gives a cash grant before departure or on arrival, and gives help in Bangladesh to restart work, now payable in goods, by money transfer or in cash <sup>[255](#o255), [256](#o256)</sup>.
+   1. Contact IOM or a migrant-support association working on AVR; the F.A.S.T.E.R. project gives counselling to prepare departure and reintegration <sup>[254](#o254), [257](#o257)</sup>.
+   2. A representative you give a mandate to can help with the application; since April 2026 the State pays that representative at the end of the procedure <sup>[258](#o258), [257](#o257)</sup>.
+   3. Once you are admitted, the Prefettura tells the Questura, and any expulsion order is suspended <sup>[254](#o254)</sup>.
+   4. The project gives guidance, pays the travel document and the ticket to your final destination, gives a cash grant before departure or on arrival, and gives help in Bangladesh to restart work, now payable in goods, by money transfer or in cash <sup>[256](#o256), [257](#o257)</sup>.
 
-   **Who can't:** anyone who has used AVR before, or who was expelled as a criminal penalty or is wanted on an arrest warrant <sup>[258](#o258), [253](#o253)</sup>.
+   **Who can't:** anyone who has used AVR before, or who was expelled as a criminal penalty or is wanted on an arrest warrant <sup>[259](#o259), [254](#o254)</sup>.
 
-   **If you drop out:** you are removed by police escort at once <sup>[253](#o253)</sup>.
+   **If you drop out:** you are removed by police escort at once <sup>[254](#o254)</sup>.
 
    > **Need to know**
    > - What are IOM Italy's AVR phone number and offices for Bangladeshis in Rome and Milan?
@@ -2472,14 +2472,14 @@ With a valid Bangladeshi passport, go to [Step 2: Choose how to leave](#step-2-c
    > - Will a new AVR programme take departures after 2 February 2027?
    > - How many of the 1,063 AVR departures in 2026 to 4 November went to Bangladesh <sup>[46](#o46)</sup>?
 
-2. <a id="step-2-choose-how-to-leave-item-2"></a>**Leave on your own.** Buy a ticket and leave; a person without papers identified at the border on the way out is not expelled by force, but can be given a re-entry ban of 1 to 3 years from the day of exit <sup>[252](#o252)</sup>.
-3. <a id="step-2-choose-how-to-leave-item-3"></a>**If you already have an expulsion order, ask for time to leave.** Ask the Prefect for a voluntary departure period of 7 to 30 days, which can also be done through AVR <sup>[252](#o252)</sup>. The Questura must explain this option with leaflets in several languages; if you don't ask, you are removed by escort <sup>[252](#o252)</sup>. The Questore can ask you to show lawful funds of 1 to 3 months of the assegno sociale (Italy's basic social allowance) <sup>[252](#o252)</sup>. Missing the deadline without good reason means removal by escort <sup>[252](#o252)</sup>.
+2. <a id="step-2-choose-how-to-leave-item-2"></a>**Leave on your own.** Buy a ticket and leave; a person without papers identified at the border on the way out is not expelled by force, but can be given a re-entry ban of 1 to 3 years from the day of exit <sup>[253](#o253)</sup>.
+3. <a id="step-2-choose-how-to-leave-item-3"></a>**If you already have an expulsion order, ask for time to leave.** Ask the Prefect for a voluntary departure period of 7 to 30 days, which can also be done through AVR <sup>[253](#o253)</sup>. The Questura must explain this option with leaflets in several languages; if you don't ask, you are removed by escort <sup>[253](#o253)</sup>. The Questore can ask you to show lawful funds of 1 to 3 months of the assegno sociale (Italy's basic social allowance) <sup>[253](#o253)</sup>. Missing the deadline without good reason means removal by escort <sup>[253](#o253)</sup>.
 
 <a id="step-3-at-the-airport"></a>
 
 ### 15.3 Step 3: At the airport
 
-Police check people leaving Italy at the external border <sup>[252](#o252)</sup>. If you left under a voluntary departure order, keep proof that you left on time: the ban can then be revoked on request <sup>[252](#o252)</sup>.
+Police check people leaving Italy at the external border <sup>[253](#o253)</sup>. If you left under a voluntary departure order, keep proof that you left on time: the ban can then be revoked on request <sup>[253](#o253)</sup>.
 
 > **Need to know**
 > - What proof of exit do the Italian border police give (stamp, form), and how is a request to revoke the ban sent from Bangladesh?
@@ -2488,16 +2488,16 @@ Police check people leaving Italy at the external border <sup>[252](#o252)</sup>
 
 ### 15.4 If you are detained
 
-A detainee admitted to AVR stays in the CPR until the flight, within the maximum detention time (see [Detention in a CPR](#detention-in-a-cpr)) <sup>[253](#o253)</sup>. Having no valid passport counts as a risk of flight and leads to removal by escort <sup>[252](#o252)</sup>. The Consulate General in Milan visits Bangladeshis held in Italian jails, contacts their families and advises on legal help (welfare.milan@gmail.com) <sup>[168 (2022)](#o168)</sup>.
+A detainee admitted to AVR stays in the CPR until the flight, within the maximum detention time (see [Detention in a CPR](#detention-in-a-cpr)) <sup>[254](#o254)</sup>. Having no valid passport counts as a risk of flight and leads to removal by escort <sup>[253](#o253)</sup>. The Consulate General in Milan visits Bangladeshis held in Italian jails, contacts their families and advises on legal help (welfare.milan@gmail.com) <sup>[169 (2022)](#o169)</sup>.
 
 <a id="bans-after-you-leave"></a>
 
 ### 15.5 Bans after you leave
 
-- **After deportation:** you cannot re-enter without the Interior Minister's special authorisation; the ban lasts 3 to 5 years <sup>[252](#o252), [5](#o5)</sup>.
-- **Re-entering in breach of the ban:** 1 to 4 years in prison and a new expulsion by escort <sup>[252](#o252)</sup>.
-- **After voluntary departure:** the ban runs from the end of the time given and can be revoked if you prove you left in time <sup>[252](#o252)</sup>.
-- **After leaving on your own and being identified at the border:** 1 to 3 years <sup>[252](#o252)</sup>.
+- **After deportation:** you cannot re-enter without the Interior Minister's special authorisation; the ban lasts 3 to 5 years <sup>[253](#o253), [5](#o5)</sup>.
+- **Re-entering in breach of the ban:** 1 to 4 years in prison and a new expulsion by escort <sup>[253](#o253)</sup>.
+- **After voluntary departure:** the ban runs from the end of the time given and can be revoked if you prove you left in time <sup>[253](#o253)</sup>.
+- **After leaving on your own and being identified at the border:** 1 to 3 years <sup>[253](#o253)</sup>.
 
 > **Need to know**
 > - Does leaving through AVR bring an entry ban, and does it block a later Decreto Flussi visa?
@@ -2506,7 +2506,7 @@ A detainee admitted to AVR stays in the CPR until the flight, within the maximum
 
 ## 16 Sending money home
 
-**Send through a licensed money-transfer company, Poste Italiane (the Italian post office) or a bank, never hundi** (money passed through informal brokers outside the banking system) <sup>[N47 (2024)](#n47), [259](#o259), [N151](#n151)</sup>. Hundi is illegal in Bangladesh, and in Italy running a banking or payment business without authorisation is a crime <sup>[N47 (2024)](#n47), [259](#o259)</sup>. By June 2026 Bangladesh's Financial Intelligence Unit (BFIU) had frozen or suspended about 55,000 mobile-money accounts linked to digital hundi and online gambling <sup>[N48](#n48)</sup>. Money sent legally earns the family the government's 2.5% cash incentive, kept in the FY2026-27 budget, and in some cases another 2.5% from the bank <sup>[260](#o260), [N152](#n152)</sup>. Italy charges no tax on money sent home: its 2018 tax of 1.5% on transfers above EUR 10 (about Tk 1,400) to non-EU countries was repealed by the 2021 Budget Law <sup>[N153 (2021)](#n153), [1](#o1)</sup>.
+**Send through a licensed money-transfer company, Poste Italiane (the Italian post office) or a bank, never hundi** (money passed through informal brokers outside the banking system) <sup>[N47 (2024)](#n47), [260](#o260), [N151](#n151)</sup>. Hundi is illegal in Bangladesh, and in Italy running a banking or payment business without authorisation is a crime <sup>[N47 (2024)](#n47), [260](#o260)</sup>. By June 2026 Bangladesh's Financial Intelligence Unit (BFIU) had frozen or suspended about 55,000 mobile-money accounts linked to digital hundi and online gambling <sup>[N48](#n48)</sup>. Money sent legally earns the family the government's 2.5% cash incentive, kept in the FY2026-27 budget, and in some cases another 2.5% from the bank <sup>[261](#o261), [N152](#n152)</sup>. Italy charges no tax on money sent home: its 2018 tax of 1.5% on transfers above EUR 10 (about Tk 1,400) to non-EU countries was repealed by the 2021 Budget Law <sup>[N153 (2021)](#n153), [1](#o1)</sup>.
 
 <a id="your-salary-and-bank-account"></a>
 
@@ -2514,7 +2514,7 @@ A detainee admitted to AVR stays in the CPR until the flight, within the maximum
 
 Since 1 July 2018 every employer in Italy must pay wages, and any advance, through a bank or post office by a traceable method, never in cash; an employer who pays cash is fined EUR 1,000 to 5,000 (about Tk 1.4 lakh to Tk 7 lakh) <sup>[57 (2018)](#o57), [1](#o1)</sup>. Payment onto a prepaid card in your name counts, even a card without an IBAN (international bank account number) <sup>[57 (2018)](#o57)</sup>. Your signature on the payslip (busta paga) does not prove you were paid, so keep your bank statements as proof (see [If you aren't paid](#if-you-arent-paid)) <sup>[57 (2018)](#o57)</sup>.
 
-1. <a id="your-salary-and-bank-account-item-1"></a>**Open a conto di base (basic bank account).** Banks, Poste Italiane and other payment providers must offer it to everyone staying legally in the EU, not only in Italy, including people with no fixed address, refugees and asylum seekers; you need not be resident in Italy <sup>[261](#o261)</sup>. It gives transfers, salary credit, a bank card, cash withdrawals and deposits, and automatic bill payment <sup>[N154](#n154)</sup>. It is free if your ISEE (indicatore della situazione economica equivalente, the official family means figure) is below EUR 11,600 (about Tk 16.2 lakh) a year; above that it still costs much less than an ordinary account <sup>[N154](#n154), [261](#o261), [1](#o1)</sup>. You can't open one if you already have another current account in Italy, unless you close it, or use it for a business <sup>[N154](#n154)</sup>.
+1. <a id="your-salary-and-bank-account-item-1"></a>**Open a conto di base (basic bank account).** Banks, Poste Italiane and other payment providers must offer it to everyone staying legally in the EU, not only in Italy, including people with no fixed address, refugees and asylum seekers; you need not be resident in Italy <sup>[262](#o262)</sup>. It gives transfers, salary credit, a bank card, cash withdrawals and deposits, and automatic bill payment <sup>[N154](#n154)</sup>. It is free if your ISEE (indicatore della situazione economica equivalente, the official family means figure) is below EUR 11,600 (about Tk 16.2 lakh) a year; above that it still costs much less than an ordinary account <sup>[N154](#n154), [262](#o262), [1](#o1)</sup>. You can't open one if you already have another current account in Italy, unless you close it, or use it for a business <sup>[N154](#n154)</sup>.
 
    You'll need:
    - your codice fiscale (Italian tax code), even a numeric provisional one <sup>[N81 (2022)](#n81)</sup>;
@@ -2523,7 +2523,7 @@ Since 1 July 2018 every employer in Italy must pay wages, and any advance, throu
    1. Go to a bank branch or post office and say: "Vorrei aprire un conto di base. Il mio ISEE è sotto 11.600 euro, quindi deve essere gratuito." ("I want to open a basic account. My ISEE is below EUR 11,600, so it must be free.") <sup>[N154](#n154)</sup>
    2. Show the codice fiscale and the permit or receipt <sup>[N81 (2022)](#n81)</sup>.
 
-   **If it fails:** in 2026 Banca d'Italia (Italy's central bank) found that banks resisted opening basic accounts for people legally in the EU but not resident, people seen as a money-laundering risk and people with little money, and had computer systems that shut out numeric provisional tax codes and permit receipts, while customers reported being offered dearer accounts instead <sup>[261](#o261)</sup>; only 180,000 basic accounts existed at the end of 2025 against 7 million people eligible <sup>[N154](#n154)</sup>. It told banks that your personal or money situation is no reason to refuse, that nobody may be refused just for belonging to a group seen as risky, that the basic account must always be offered next to any other account, that their systems must accept those documents, and that their compliance and internal audit staff were told to check, by 30 November 2026, that every obstacle was gone <sup>[261](#o261)</sup>. A bank that refuses should tell you promptly why, unless the reason is public order, security or money laundering, and that you can turn to Banca d'Italia or the ABF (Arbitro Bancario Finanziario, the banking ombudsman) <sup>[261](#o261)</sup>. If a bank refuses your numeric codice fiscale, permit or receipt, go to a patronato (a free welfare advice office, most run by trade unions), a trade union or a migrants' association such as ASGI (Associazione per gli Studi Giuridici sull'Immigrazione, a migration lawyers' association) <sup>[N81 (2022)](#n81)</sup>. Then complain in writing (see [If the money doesn't arrive](#if-the-money-doesnt-arrive), which gives the same complaint route for banks) <sup>[262](#o262)</sup>.
+   **If it fails:** in 2026 Banca d'Italia (Italy's central bank) found that banks resisted opening basic accounts for people legally in the EU but not resident, people seen as a money-laundering risk and people with little money, and had computer systems that shut out numeric provisional tax codes and permit receipts, while customers reported being offered dearer accounts instead <sup>[262](#o262)</sup>; only 180,000 basic accounts existed at the end of 2025 against 7 million people eligible <sup>[N154](#n154)</sup>. It told banks that your personal or money situation is no reason to refuse, that nobody may be refused just for belonging to a group seen as risky, that the basic account must always be offered next to any other account, that their systems must accept those documents, and that their compliance and internal audit staff were told to check, by 30 November 2026, that every obstacle was gone <sup>[262](#o262)</sup>. A bank that refuses should tell you promptly why, unless the reason is public order, security or money laundering, and that you can turn to Banca d'Italia or the ABF (Arbitro Bancario Finanziario, the banking ombudsman) <sup>[262](#o262)</sup>. If a bank refuses your numeric codice fiscale, permit or receipt, go to a patronato (a free welfare advice office, most run by trade unions), a trade union or a migrants' association such as ASGI (Associazione per gli Studi Giuridici sull'Immigrazione, a migration lawyers' association) <sup>[N81 (2022)](#n81)</sup>. Then complain in writing (see [If the money doesn't arrive](#if-the-money-doesnt-arrive), which gives the same complaint route for banks) <sup>[263](#o263)</sup>.
 
 > **Need to know**
 > - Which banks and Poste Italiane branches in Rome and Milan open a conto di base for a Decreto Flussi (quota work visa) worker holding only his first permit receipt, and how many days does it take?
@@ -2537,7 +2537,7 @@ Since 1 July 2018 every employer in Italy must pay wages, and any advance, throu
 You'll need:
 - for a bKash wallet (a Bangladeshi mobile-money account): the receiver's bKash number and full name exactly as registered with bKash <sup>[N152](#n152)</sup>;
 
-1. <a id="how-to-send-item-1"></a>**Check the company is licensed.** Banks and payment institutions are on Banca d'Italia's public registers at [infostat.bancaditalia.it/GIAVAInquiry-public/ng/](https://infostat.bancaditalia.it/GIAVAInquiry-public/ng/) <sup>[259](#o259)</sup>. In 2020 the Guardia di Finanza (Italy's financial police) seized a payment institution and six money-transfer shops in Rome run by Bangladeshis, accused of moving over EUR 20 million to Bangladesh without identifying the senders <sup>[N155 (2020)](#n155)</sup>. The case grew out of a 2019 investigation into a Bangladeshi network that, for profit, helped compatriots stay in Italy illegally <sup>[N155 (2020)](#n155)</sup>.
+1. <a id="how-to-send-item-1"></a>**Check the company is licensed.** Banks and payment institutions are on Banca d'Italia's public registers at [infostat.bancaditalia.it/GIAVAInquiry-public/ng/](https://infostat.bancaditalia.it/GIAVAInquiry-public/ng/) <sup>[260](#o260)</sup>. In 2020 the Guardia di Finanza (Italy's financial police) seized a payment institution and six money-transfer shops in Rome run by Bangladeshis, accused of moving over EUR 20 million to Bangladesh without identifying the senders <sup>[N155 (2020)](#n155)</sup>. The case grew out of a 2019 investigation into a Bangladeshi network that, for profit, helped compatriots stay in Italy illegally <sup>[N155 (2020)](#n155)</sup>.
 2. <a id="how-to-send-item-2"></a>**Choose the channel.** bKash lists these partners for sending from Italy straight to a bKash wallet: Ria, Remitly, National Exchange, Placid Express, WorldRemit, Wise, NEC Money, Taptap Send, Western Union, MoneyGram and ACE Money Transfer <sup>[N152](#n152)</sup>. In the World Bank's survey of August-September 2025, sending EUR 140 (about Tk 19,500) cost, fee and exchange-rate margin together <sup>[N151](#n151), [1](#o1)</sup>:
    - 2.98% (fee EUR 0.99, about Tk 140) online with a debit card through Poste Italiane's Western Union service, for cash pickup, the cheapest <sup>[N151](#n151), [1](#o1)</sup>;
    - 4.57% (fee EUR 2.50, about Tk 350) in cash at a National Exchange Company agent, to a bank account <sup>[N151](#n151), [1](#o1)</sup>;
@@ -2560,8 +2560,8 @@ Undocumented workers have no formal channel for sending money <sup>[N47 (2024)](
 
 Complain in this order:
 
-1. <a id="if-the-money-doesnt-arrive-item-1"></a>**The company or bank,** by written complaint (reclamo) to its customer service; it normally has 60 days to answer, and 15 working days for payment services such as money transfers <sup>[262](#o262)</sup>.
-2. <a id="if-the-money-doesnt-arrive-item-2"></a>**The ABF (Arbitro Bancario Finanziario, the banking ombudsman run with Banca d'Italia),** after your written complaint to the company, within 12 months of it; it costs EUR 20 (about Tk 2,800), repaid by the company if you win even in part <sup>[262](#o262), [1](#o1)</sup>. Information and past decisions: [arbitrobancariofinanziario.it](https://www.arbitrobancariofinanziario.it) <sup>[262](#o262)</sup>.
+1. <a id="if-the-money-doesnt-arrive-item-1"></a>**The company or bank,** by written complaint (reclamo) to its customer service; it normally has 60 days to answer, and 15 working days for payment services such as money transfers <sup>[263](#o263)</sup>.
+2. <a id="if-the-money-doesnt-arrive-item-2"></a>**The ABF (Arbitro Bancario Finanziario, the banking ombudsman run with Banca d'Italia),** after your written complaint to the company, within 12 months of it; it costs EUR 20 (about Tk 2,800), repaid by the company if you win even in part <sup>[263](#o263), [1](#o1)</sup>. Information and past decisions: [arbitrobancariofinanziario.it](https://www.arbitrobancariofinanziario.it) <sup>[263](#o263)</sup>.
 3. <a id="if-the-money-doesnt-arrive-item-3"></a>**bKash,** for a wallet transfer: +88-02-55663001 from abroad, 16247 in Bangladesh, support@bkash.com <sup>[N152](#n152)</sup>.
 
 > **Need to know**
@@ -2571,7 +2571,7 @@ Complain in this order:
 
 ### 16.4 Tax on your pay
 
-IRPEF (imposta sul reddito delle persone fisiche, Italy's income tax) is 23% on income up to EUR 28,000 a year (about Tk 39 lakh) and 33% from EUR 28,000 to 50,000 (about Tk 70 lakh), after the 2026 Budget Law cut the middle rate from 35% <sup>[N156](#n156), [1](#o1)</sup>. Since 2025 a worker who is not an Italian, EU or EEA (European Economic Area) citizen gets no tax deduction for family members living abroad, such as a wife, children or parents in Bangladesh <sup>[263](#o263), [264](#o264)</sup>. For family living in Italy, the yearly deduction until 31 December 2026 is up to EUR 800 (about Tk 1.1 lakh) for a wife or husband, EUR 950 (about Tk 1.3 lakh) for each child aged 21 to 29, and EUR 750 (about Tk 1 lakh) for each parent living with you, each shrinking as your income rises <sup>[264](#o264), [263](#o263), [1](#o1)</sup>. A family member counts only if their own income is no more than EUR 2,840.51 a year (about Tk 4 lakh), or EUR 4,000 (about Tk 5.6 lakh) for a child up to 24 <sup>[264](#o264), [1](#o1)</sup>. The article of the income tax code that sets these family deductions (TUIR article 12) is repealed from 1 January 2027 <sup>[265](#o265)</sup>.
+IRPEF (imposta sul reddito delle persone fisiche, Italy's income tax) is 23% on income up to EUR 28,000 a year (about Tk 39 lakh) and 33% from EUR 28,000 to 50,000 (about Tk 70 lakh), after the 2026 Budget Law cut the middle rate from 35% <sup>[N156](#n156), [1](#o1)</sup>. Since 2025 a worker who is not an Italian, EU or EEA (European Economic Area) citizen gets no tax deduction for family members living abroad, such as a wife, children or parents in Bangladesh <sup>[264](#o264), [265](#o265)</sup>. For family living in Italy, the yearly deduction until 31 December 2026 is up to EUR 800 (about Tk 1.1 lakh) for a wife or husband, EUR 950 (about Tk 1.3 lakh) for each child aged 21 to 29, and EUR 750 (about Tk 1 lakh) for each parent living with you, each shrinking as your income rises <sup>[265](#o265), [264](#o264), [1](#o1)</sup>. A family member counts only if their own income is no more than EUR 2,840.51 a year (about Tk 4 lakh), or EUR 4,000 (about Tk 5.6 lakh) for a child up to 24 <sup>[265](#o265), [1](#o1)</sup>. The article of the income tax code that sets these family deductions (TUIR article 12) is repealed from 1 January 2027 <sup>[266](#o266)</sup>.
 
 > **Need to know**
 > - What replaces the TUIR article 12 family deductions from 1 January 2027 under Legislative Decree 117/2026, and does any of it cover family in Bangladesh?
@@ -2582,17 +2582,17 @@ IRPEF (imposta sul reddito delle persone fisiche, Italy's income tax) is 23% on 
 
 ## 17 If a worker dies, is injured or loses the job
 
-In Italy, INAIL (Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, the national work-accident insurer) pays for work injuries, and INPS pays unemployment benefit <sup>[155](#o155), [65](#o65)</sup>. In Bangladesh the Wage Earners' Welfare Board (the Welfare Board, the government board for migrants' welfare) pays grants to members' families and runs the Probashi call centre, 16135 <sup>[179](#o179), [82](#o82)</sup>. The Bangladesh Embassy in Rome and Consulate General in Milan issue the papers to send a body home <sup>[266 (2021)](#o266), [267](#o267)</sup>.
+In Italy, INAIL (Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro, the national work-accident insurer) pays for work injuries, and INPS pays unemployment benefit <sup>[156](#o156), [65](#o65)</sup>. In Bangladesh the Wage Earners' Welfare Board (the Welfare Board, the government board for migrants' welfare) pays grants to members' families and runs the Probashi call centre, 16135 <sup>[180](#o180), [82](#o82)</sup>. The Bangladesh Embassy in Rome and Consulate General in Milan issue the papers to send a body home <sup>[267 (2021)](#o267), [268](#o268)</sup>.
 
 <a id="if-you-are-injured"></a>
 
 ### 17.1 If you are injured
 
-1. <a id="if-you-are-injured-item-1"></a>**Call 112 in an emergency,** Italy's emergency number <sup>[210](#o210)</sup>.
-2. <a id="if-you-are-injured-item-2"></a>**Tell the employer at once,** even for a small injury; if you don't and the employer doesn't know, the days before the employer learns of it are not paid <sup>[154](#o154)</sup>.
-3. <a id="if-you-are-injured-item-3"></a>**Know what INAIL pays while you can't work:** see Injury at work <sup>[155](#o155)</sup>.
-4. <a id="if-you-are-injured-item-4"></a>**If the employer won't report the injury or you worked off the books,** a patronato serves workers working legally in Italy, and the national anti-trafficking helpline, 800 290 290, takes calls from victims of exploitation, anonymously, 24 hours a day <sup>[8](#o8), [191](#o191)</sup>.
-5. <a id="if-you-are-injured-item-5"></a>**Going home injured.** Welfare Board membership covers bringing home workers in distress, and the Board's ambulance takes injured or sick workers free from Dhaka or Chattogram airport <sup>[179](#o179), [268](#o268)</sup>.
+1. <a id="if-you-are-injured-item-1"></a>**Call 112 in an emergency,** Italy's emergency number <sup>[211](#o211)</sup>.
+2. <a id="if-you-are-injured-item-2"></a>**Tell the employer at once,** even for a small injury; if you don't and the employer doesn't know, the days before the employer learns of it are not paid <sup>[155](#o155)</sup>.
+3. <a id="if-you-are-injured-item-3"></a>**Know what INAIL pays while you can't work:** see Injury at work <sup>[156](#o156)</sup>.
+4. <a id="if-you-are-injured-item-4"></a>**If the employer won't report the injury or you worked off the books,** a patronato serves workers working legally in Italy, and the national anti-trafficking helpline, 800 290 290, takes calls from victims of exploitation, anonymously, 24 hours a day <sup>[8](#o8), [192](#o192)</sup>.
+5. <a id="if-you-are-injured-item-5"></a>**Going home injured.** Welfare Board membership covers bringing home workers in distress, and the Board's ambulance takes injured or sick workers free from Dhaka or Chattogram airport <sup>[180](#o180), [269](#o269)</sup>.
 
 > **Need to know**
 > - Who issues the INAIL injury certificate (the hospital emergency department or the family doctor), and must the worker keep or send a copy?
@@ -2606,10 +2606,10 @@ In Italy, INAIL (Istituto nazionale per l'assicurazione contro gli infortuni sul
 
 These steps are for a relative or friend in Italy and the family in Bangladesh.
 
-1. <a id="if-a-worker-dies-item-1"></a>**Get the death certificate** from the Italian hospital or the comune (town hall) <sup>[267](#o267)</sup>. To also register the death in Bangladesh, one relative fills in the form at [bdris.gov.bd/dr/application](https://bdris.gov.bd/dr/application) and brings the Italian death certificate to the Consulate in Milan <sup>[233](#o233)</sup>.
-2. <a id="if-a-worker-dies-item-2"></a>**Ask the Embassy or Consulate for the nulla osta (no-objection letter) to send the body home.** It is free; the mission pays the air freight if the worker was a Welfare Board member, or on application if the family is poor <sup>[266 (2021)](#o266), [267](#o267)</sup>. Email Rome's labour welfare wing, welfare.rome@gmail.com, or in Milan fslbcgmilan@gmail.com and mission.milan@mofa.gov.bd <sup>[266 (2021)](#o266), [267](#o267)</sup>.
+1. <a id="if-a-worker-dies-item-1"></a>**Get the death certificate** from the Italian hospital or the comune (town hall) <sup>[268](#o268)</sup>. To also register the death in Bangladesh, one relative fills in the form at [bdris.gov.bd/dr/application](https://bdris.gov.bd/dr/application) and brings the Italian death certificate to the Consulate in Milan <sup>[234](#o234)</sup>.
+2. <a id="if-a-worker-dies-item-2"></a>**Ask the Embassy or Consulate for the nulla osta (no-objection letter) to send the body home.** It is free; the mission pays the air freight if the worker was a Welfare Board member, or on application if the family is poor <sup>[267 (2021)](#o267), [268](#o268)</sup>. Email Rome's labour welfare wing, welfare.rome@gmail.com, or in Milan fslbcgmilan@gmail.com and mission.milan@mofa.gov.bd <sup>[267 (2021)](#o267), [268](#o268)</sup>.
 
-   You'll need <sup>[266 (2021)](#o266), [267](#o267)</sup>:
+   You'll need <sup>[267 (2021)](#o267), [268](#o268)</sup>:
    - the death certificate;
    - the original passport and a copy;
    - the name, phone number and ID of a Bangladeshi in Italy who handles the transport;
@@ -2624,15 +2624,15 @@ These steps are for a relative or friend in Italy and the family in Bangladesh.
    > - How many days does the mission take to issue the nulla osta?
    > - How does a family arrange burial in Italy instead?
 
-3. <a id="if-a-worker-dies-item-3"></a>**At Dhaka airport,** the Welfare Board's desk gives a Tk 35,000 cheque for transport and burial, and its ambulance carries the body free from Dhaka or Chattogram airport <sup>[179](#o179), [4](#o4), [268](#o268)</sup>.
-4. <a id="if-a-worker-dies-item-4"></a>**The Tk 3 lakh grant.** The Welfare Board pays the family of a member who dies abroad a Tk 3 lakh grant <sup>[179](#o179)</sup>. Bangladeshis in Italy aged 18 to 65 can become members at the Embassy or Consulate (see [Help from the Bangladesh Embassy in Rome and Consulate in Milan](#help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan)) <sup>[269](#o269), [179](#o179), [232](#o232)</sup>.
-5. <a id="if-a-worker-dies-item-5"></a>**The insurance.** Workers who left with BMET (Bureau of Manpower, Employment and Training) clearance since 1 January 2023 are insured for Tk 10 lakh for 5 years <sup>[270](#o270)</sup>, bought with a one-time Tk 1,000 premium paid at clearance (["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight)) <sup>[54](#o54), [4](#o4)</sup>. Call 16135 (+8809610102030 from abroad) to start a claim <sup>[82](#o82)</sup>.
-6. <a id="if-a-worker-dies-item-6"></a>**Italian pension.** If the worker died after pensionable age, the family can get a survivors' pension under the general rules <sup>[157](#o157)</sup>.
+3. <a id="if-a-worker-dies-item-3"></a>**At Dhaka airport,** the Welfare Board's desk gives a Tk 35,000 cheque for transport and burial, and its ambulance carries the body free from Dhaka or Chattogram airport <sup>[180](#o180), [4](#o4), [269](#o269)</sup>.
+4. <a id="if-a-worker-dies-item-4"></a>**The Tk 3 lakh grant.** The Welfare Board pays the family of a member who dies abroad a Tk 3 lakh grant <sup>[180](#o180)</sup>. Bangladeshis in Italy aged 18 to 65 can become members at the Embassy or Consulate (see [Help from the Bangladesh Embassy in Rome and Consulate in Milan](#help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan)) <sup>[270](#o270), [180](#o180), [233](#o233)</sup>.
+5. <a id="if-a-worker-dies-item-5"></a>**The insurance.** Workers who left with BMET (Bureau of Manpower, Employment and Training) clearance since 1 January 2023 are insured for Tk 10 lakh for 5 years <sup>[271](#o271)</sup>, bought with a one-time Tk 1,000 premium paid at clearance (["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 6: Orientation, BMET clearance and the flight](#step-6-orientation-bmet-clearance-and-the-flight)) <sup>[54](#o54), [4](#o4)</sup>. Call 16135 (+8809610102030 from abroad) to start a claim <sup>[82](#o82)</sup>.
+6. <a id="if-a-worker-dies-item-6"></a>**Italian pension.** If the worker died after pensionable age, the family can get a survivors' pension under the general rules <sup>[158](#o158)</sup>.
 
 In September 2025 a 21-year-old from Rajoir, Madaripur, who had reached Italy from Libya two and a half years earlier and worked in a restaurant, went missing on 18 September and was found dead by Italian police on 23 September; his father alleged friends in Italy killed him, and Rajoir police offered every help to bring the body home <sup>[N157](#n157)</sup>. In April 2026 a 55-year-old from Kasba, Brahmanbaria, who had worked in Italy for about 27 years, was killed by a train in Levate, Bergamo province, on his way to work; police took the body to a hospital morgue, a Bangladeshi friend told the family, and the family asked the government to bring the body home quickly <sup>[N158](#n158)</sup>. In June 2026 a man from Companiganj, Noakhali, who went to Italy in 2009 and brought his family in 2024, was killed with his wife and 5-year-old daughter by attackers who, relatives in Italy said, followed him into their home in Casalotti, western Rome, as he came back from work; relatives in Bangladesh learned of it on social media <sup>[N159](#n159)</sup>.
 
 > **Need to know**
-> - Does the Tk 10 lakh cover start for departures from 1 January 2023, as the Welfare Board's notice says, or from 12 March 2023, as BMET's leaflet says <sup>[270](#o270), [54](#o54)</sup>?
+> - Does the Tk 10 lakh cover start for departures from 1 January 2023, as the Welfare Board's notice says, or from 12 March 2023, as BMET's leaflet says <sup>[271](#o271), [54](#o54)</sup>?
 > - Does BMET clearance for Italy make a worker a Welfare Board member for the Tk 3 lakh grant, or must he also join at the Embassy or Consulate?
 > - Which papers does the family need for the Tk 35,000 airport cheque, the Tk 3 lakh grant and the insurance, and where does it apply?
 > - What does INAIL pay the family in Bangladesh after a fatal work accident, and how does a widow in Bangladesh claim it?
@@ -2643,7 +2643,7 @@ In September 2025 a 21-year-old from Rajoir, Madaripur, who had reached Italy fr
 ### 17.3 If you lose the job
 
 1. <a id="if-you-lose-the-job-item-1"></a>**Your permit stays valid.** Losing the job, even by resigning, does not cancel your permit or your family's (see [Your residence permit](#your-residence-permit), If you lose your job) <sup>[8](#o8)</sup>.
-2. <a id="if-you-lose-the-job-item-2"></a>**If you were dismissed,** challenge it in writing within 60 days (see [If you aren't paid](#if-you-arent-paid)) <sup>[180](#o180)</sup>.
+2. <a id="if-you-lose-the-job-item-2"></a>**If you were dismissed,** challenge it in writing within 60 days (see [If you aren't paid](#if-you-arent-paid)) <sup>[181](#o181)</sup>.
 3. <a id="if-you-lose-the-job-item-3"></a>**Claim NASpI (Nuova Assicurazione Sociale per l'Impiego, unemployment pay).**
 
    Who gets it: employees who lost the job against their will, with at least 13 weeks of contributions in the last four years <sup>[65](#o65)</sup>. Not people who resigned, unless for just cause (forced out by the employer's conduct); not holders of a seasonal permit; not fixed-term farm workers <sup>[65](#o65)</sup>.
@@ -2655,7 +2655,7 @@ In September 2025 a 21-year-old from Rajoir, Madaripur, who had reached Italy fr
    3. Give a bank or postal account in your own name or joint name (see [Your salary and bank account](#your-salary-and-bank-account)) <sup>[65](#o65)</sup>.
 
    A trip to Bangladesh for reasons other than looking for work keeps NASpI only while you keep its conditions <sup>[65](#o65)</sup>.
-4. <a id="if-you-lose-the-job-item-4"></a>**Check your final pay,** including the TFR (see [Changing employer or leaving](#changing-employer-or-leaving), Leaving at the end of the job) <sup>[156](#o156)</sup>.
+4. <a id="if-you-lose-the-job-item-4"></a>**Check your final pay,** including the TFR (see [Changing employer or leaving](#changing-employer-or-leaving), Leaving at the end of the job) <sup>[157](#o157)</sup>.
 
 > **Need to know**
 > - What login (SPID, Italy's digital identity, or CIE, the electronic ID card) does a Bangladeshi worker need to claim NASpI on inps.it, and do patronati charge to file it?
@@ -2666,17 +2666,17 @@ In September 2025 a 21-year-old from Rajoir, Madaripur, who had reached Italy fr
 
 ## 18 Coming home
 
-- **Leaving Italy with cash.** Declare EUR 10,000 (about Tk 14 lakh) or more in cash, or the same in other currencies, to Italian customs on the EU cash declaration form when you leave the EU <sup>[271](#o271), [272 (2024)](#o272), [1](#o1)</sup>. Gold bars of at least 99.5% gold and coins of at least 90% gold count as cash <sup>[271](#o271)</sup>. Customs can act below EUR 10,000 if they suspect the money is linked to crime, and not declaring is penalised <sup>[271](#o271)</sup>.
+- **Leaving Italy with cash.** Declare EUR 10,000 (about Tk 14 lakh) or more in cash, or the same in other currencies, to Italian customs on the EU cash declaration form when you leave the EU <sup>[272](#o272), [273 (2024)](#o273), [1](#o1)</sup>. Gold bars of at least 99.5% gold and coins of at least 90% gold count as cash <sup>[272](#o272)</sup>. Customs can act below EUR 10,000 if they suspect the money is linked to crime, and not declaring is penalised <sup>[272](#o272)</sup>.
 - **Customs in Dhaka.**
-  - Up to 2 used mobile phones and 1 new phone once a year, without duty or tax <sup>[273](#o273)</sup>.
-  - At most 117 g (10 tola) of gold, one bar, once a year, declared at customs <sup>[273](#o273)</sup>.
-  - Declare foreign currency over USD 10,000 on the FMJ form <sup>[273](#o273)</sup>.
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet help with customs clearance and lost luggage, and take complaints from workers coming home after abuse or fraud <sup>[274](#o274), [4](#o4)</sup>. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: 01913631797; Sylhet: 01558277904 <sup>[268](#o268), [4](#o4)</sup>. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers get a free ambulance from Dhaka or Chattogram airport <sup>[4](#o4), [268](#o268)</sup>.
-- **A place to stay.** The Wage Earners' Centre near Shahjalal airport costs Tk 100 to enter and Tk 200 a night; book at wec.wewb.gov.bd <sup>[275](#o275)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi and telephone and cheaper food to workers who show BMET clearance or Welfare Board membership <sup>[276](#o276)</sup>.
-- **If your family needs legal help in Bangladesh,** apply to the Welfare Board directly, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or the DEMO (District Employment and Manpower Office, BMET's district office) <sup>[277](#o277)</sup>.
-- **A business loan.** Probashi Kallyan Bank (PKB, the government bank for migrants) lends returnees up to Tk 50 lakh, up to Tk 3 lakh without collateral; you need an up-to-date trade licence <sup>[278](#o278)</sup>. Helpline 16238, or +880 9677-787878 from abroad <sup>[56](#o56)</sup>.
+  - Up to 2 used mobile phones and 1 new phone once a year, without duty or tax <sup>[274](#o274)</sup>.
+  - At most 117 g (10 tola) of gold, one bar, once a year, declared at customs <sup>[274](#o274)</sup>.
+  - Declare foreign currency over USD 10,000 on the FMJ form <sup>[274](#o274)</sup>.
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet help with customs clearance and lost luggage, and take complaints from workers coming home after abuse or fraud <sup>[275](#o275), [4](#o4)</sup>. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: 01913631797; Sylhet: 01558277904 <sup>[269](#o269), [4](#o4)</sup>. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers get a free ambulance from Dhaka or Chattogram airport <sup>[4](#o4), [269](#o269)</sup>.
+- **A place to stay.** The Wage Earners' Centre near Shahjalal airport costs Tk 100 to enter and Tk 200 a night; book at wec.wewb.gov.bd <sup>[276](#o276)</sup>. The Probashi Lounge at Shahjalal airport gives free wifi and telephone and cheaper food to workers who show BMET clearance or Welfare Board membership <sup>[277](#o277)</sup>.
+- **If your family needs legal help in Bangladesh,** apply to the Welfare Board directly, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or the DEMO (District Employment and Manpower Office, BMET's district office) <sup>[278](#o278)</sup>.
+- **A business loan.** Probashi Kallyan Bank (PKB, the government bank for migrants) lends returnees up to Tk 50 lakh, up to Tk 3 lakh without collateral; you need an up-to-date trade licence <sup>[279](#o279)</sup>. Helpline 16238, or +880 9677-787878 from abroad <sup>[56](#o56)</sup>.
 - **BRAC's help.** At Dhaka airport BRAC's Migration Programme has given returnees from Italy emergency help, counselling and money to get home, followed by counselling, training and financial help <sup>[N147](#n147)</sup>. Its Prottasha project, supported by the European Union, helps returnees rebuild; one man back from Italy opened a grocery shop with its help <sup>[N73](#n73)</sup>.
-- **Children.** Welfare Board membership gives members' children scholarships and a migrant quota for school admission <sup>[179](#o179)</sup>.
+- **Children.** Welfare Board membership gives members' children scholarships and a migrant quota for school admission <sup>[180](#o180)</sup>.
 
 > **Need to know**
 > - How does a returnee contact BRAC's Migration Programme for help after coming home?
@@ -2685,12 +2685,12 @@ In September 2025 a 21-year-old from Rajoir, Madaripur, who had reached Italy fr
 
 ### 18.1 Pension after you go home
 
-A worker on a non-seasonal contract who goes home for good keeps the pension rights earned in Italy, even if Italy has no social security agreement with the home country <sup>[157](#o157), [8](#o8)</sup>. Seasonal workers are excluded <sup>[157](#o157), [8](#o8)</sup>.
+A worker on a non-seasonal contract who goes home for good keeps the pension rights earned in Italy, even if Italy has no social security agreement with the home country <sup>[158](#o158), [8](#o8)</sup>. Seasonal workers are excluded <sup>[158](#o158), [8](#o8)</sup>.
 
-- **Hired after 1 January 1996:** you get a pension at Italy's pensionable age, given as 67 for 2023-2024 and rising with life expectancy, even with fewer than 20 years of contributions <sup>[157](#o157)</sup>.
-- **Hired before 1996:** you need 20 years of contributions <sup>[157](#o157)</sup>.
+- **Hired after 1 January 1996:** you get a pension at Italy's pensionable age, given as 67 for 2023-2024 and rising with life expectancy, even with fewer than 20 years of contributions <sup>[158](#o158)</sup>.
+- **Hired before 1996:** you need 20 years of contributions <sup>[158](#o158)</sup>.
 
-At pensionable age, apply in one of these ways <sup>[157](#o157)</sup>:
+At pensionable age, apply in one of these ways <sup>[158](#o158)</sup>:
 - online, if you have INPS login details, attaching documents authenticated by the Italian consulate, then posting them to INPS, Direzione provinciale di Perugia, via Canali 5, 06122 Perugia;
 - at the Italian consulate where you live, if you have no login;
 - through a patronato.
@@ -2709,46 +2709,46 @@ At pensionable age, apply in one of these ways <sup>[157](#o157)</sup>:
 
 ### 19.1 Help from the Bangladesh Embassy in Rome and Consulate in Milan
 
-Bangladesh has an Embassy in Rome, a Consulate General in Milan, and honorary consuls in Catania, Florence, Palermo, Genoa, Cagliari, Naples, Venice (Marghera) and Bari <sup>[120](#o120), [279 (2023)](#o279), [280](#o280)</sup>. The Milan Consulate also runs mobile consular services in other cities, such as Ravenna in July 2026 and Udine in September 2026 <sup>[281](#o281)</sup>. Amounts below are converted at about Tk 139.6 per euro <sup>[1](#o1)</sup>.
+Bangladesh has an Embassy in Rome, a Consulate General in Milan, and honorary consuls in Catania, Florence, Palermo, Genoa, Cagliari, Naples, Venice (Marghera) and Bari <sup>[121](#o121), [280 (2023)](#o280), [281](#o281)</sup>. The Milan Consulate also runs mobile consular services in other cities, such as Ravenna in July 2026 and Udine in September 2026 <sup>[282](#o282)</sup>. Amounts below are converted at about Tk 139.6 per euro <sup>[1](#o1)</sup>.
 
 **Passport.**
 
-1. <a id="help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan-item-1"></a>**Apply online** at [epassport.gov.bd/onboarding](https://www.epassport.gov.bd/onboarding), choosing country Italy and your mission; choosing a Bangladesh district sends the file to that district's passport office instead <sup>[282](#o282)</sup>. Machine-readable passports (MRP) stopped on 31 December 2025, so every application is for an e-passport <sup>[233](#o233)</sup>. Living abroad, you can apply with an English birth registration that is online instead of an NID (national ID card), unless your earlier MRP was made with an NID <sup>[233](#o233)</sup>. Fill in the form in Acrobat Reader, save it and reopen it offline to print, so the full small barcode shows: Milan cannot enrol a form with an incomplete, large barcode <sup>[233](#o233)</sup>.
-2. <a id="help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan-item-2"></a>**Book an appointment:** Rome at [bdembassyrome.com](https://www.bdembassyrome.com); Milan at [passport.bcgmilan.it](https://passport.bcgmilan.it/), which opens every Thursday, asks for the OID number from the online form and confirms by email within 72 hours <sup>[234](#o234), [282](#o282)</sup>. Milan also gives dates for urgent cases through a [Google form](https://docs.google.com/forms/d/1QZ_aqFhPqt6wrLZXHddZrQerC25w_AA1VdCaY0aIZfo/viewform), and a newborn's first passport needs no appointment there <sup>[233](#o233)</sup>. At enrolment, everyone aged 12 or over gives fingerprints and an iris scan, children aged 6 to 11 fingerprints only, and children under 6 neither <sup>[233](#o233)</sup>.
-3. <a id="help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan-item-3"></a>**Pay by bank card;** the Rome Embassy takes no cash <sup>[234](#o234)</sup>. Rome charges EUR 130 (about Tk 18,100) for 10 years and EUR 105 (about Tk 14,700) for 5 years <sup>[232](#o232), [1](#o1)</sup>. In Milan, students get a discount with a student certificate (ছাত্রত্ব সনদ) from their school, university or comune (municipality) <sup>[233](#o233)</sup>.
-4. <a id="help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan-item-4"></a>**Wait and collect.** Passports are printed in Dhaka; at the Rome Embassy they usually arrive within 2 months of enrolment, and there is no emergency passport service <sup>[234](#o234)</sup>. Check progress with the ITA100000... number on your enrolment slip; return by DHL usually costs EUR 10 to 20 (about Tk 1,400 to Tk 2,800) <sup>[234](#o234), [1](#o1)</sup>. To collect in Milan, bring the customer copy of the receipt, the enrolment slip or a copy of the old passport, the previous original passport, and the police report if it was lost; a parent comes for a minor <sup>[233](#o233)</sup>.
+1. <a id="help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan-item-1"></a>**Apply online** at [epassport.gov.bd/onboarding](https://www.epassport.gov.bd/onboarding), choosing country Italy and your mission; choosing a Bangladesh district sends the file to that district's passport office instead <sup>[283](#o283)</sup>. Machine-readable passports (MRP) stopped on 31 December 2025, so every application is for an e-passport <sup>[234](#o234)</sup>. Living abroad, you can apply with an English birth registration that is online instead of an NID (national ID card), unless your earlier MRP was made with an NID <sup>[234](#o234)</sup>. Fill in the form in Acrobat Reader, save it and reopen it offline to print, so the full small barcode shows: Milan cannot enrol a form with an incomplete, large barcode <sup>[234](#o234)</sup>.
+2. <a id="help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan-item-2"></a>**Book an appointment:** Rome at [bdembassyrome.com](https://www.bdembassyrome.com); Milan at [passport.bcgmilan.it](https://passport.bcgmilan.it/), which opens every Thursday, asks for the OID number from the online form and confirms by email within 72 hours <sup>[235](#o235), [283](#o283)</sup>. Milan also gives dates for urgent cases through a [Google form](https://docs.google.com/forms/d/1QZ_aqFhPqt6wrLZXHddZrQerC25w_AA1VdCaY0aIZfo/viewform), and a newborn's first passport needs no appointment there <sup>[234](#o234)</sup>. At enrolment, everyone aged 12 or over gives fingerprints and an iris scan, children aged 6 to 11 fingerprints only, and children under 6 neither <sup>[234](#o234)</sup>.
+3. <a id="help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan-item-3"></a>**Pay by bank card;** the Rome Embassy takes no cash <sup>[235](#o235)</sup>. Rome charges EUR 130 (about Tk 18,100) for 10 years and EUR 105 (about Tk 14,700) for 5 years <sup>[233](#o233), [1](#o1)</sup>. In Milan, students get a discount with a student certificate (ছাত্রত্ব সনদ) from their school, university or comune (municipality) <sup>[234](#o234)</sup>.
+4. <a id="help-from-the-bangladesh-embassy-in-rome-and-consulate-in-milan-item-4"></a>**Wait and collect.** Passports are printed in Dhaka; at the Rome Embassy they usually arrive within 2 months of enrolment, and there is no emergency passport service <sup>[235](#o235)</sup>. Check progress with the ITA100000... number on your enrolment slip; return by DHL usually costs EUR 10 to 20 (about Tk 1,400 to Tk 2,800) <sup>[235](#o235), [1](#o1)</sup>. To collect in Milan, bring the customer copy of the receipt, the enrolment slip or a copy of the old passport, the previous original passport, and the police report if it was lost; a parent comes for a minor <sup>[234](#o234)</sup>.
 
-You can renew when 6 months or less are left <sup>[234](#o234)</sup>. If your passport is lost in Italy, file a denuncia (police report) at the Questura (provincial police headquarters) or the Carabinieri (the military police force), and bring the original report with a copy of the old passport and your NID or English birth certificate <sup>[282](#o282), [283](#o283)</sup>. Without an NID, a birth certificate and a valid permesso di soggiorno (residence permit) let you correct your name, parents' names or age (by up to 8 years), but Milan took these applications only until 30 June 2026 <sup>[283](#o283), [233](#o233)</sup>. For a Travel Permit to go home without a valid passport, see [Going home without valid papers](#going-home-without-valid-papers), [Step 1: Get a passport or Travel Permit](#step-1-get-a-passport-or-travel-permit) <sup>[232](#o232)</sup>.
+You can renew when 6 months or less are left <sup>[235](#o235)</sup>. If your passport is lost in Italy, file a denuncia (police report) at the Questura (provincial police headquarters) or the Carabinieri (the military police force), and bring the original report with a copy of the old passport and your NID or English birth certificate <sup>[283](#o283), [284](#o284)</sup>. Without an NID, a birth certificate and a valid permesso di soggiorno (residence permit) let you correct your name, parents' names or age (by up to 8 years), but Milan took these applications only until 30 June 2026 <sup>[284](#o284), [234](#o234)</sup>. For a Travel Permit to go home without a valid passport, see [Going home without valid papers](#going-home-without-valid-papers), [Step 1: Get a passport or Travel Permit](#step-1-get-a-passport-or-travel-permit) <sup>[233](#o233)</sup>.
 
 > **Need to know**
-> - The Rome Embassy's FAQ gives EUR 100 for any passport <sup>[234](#o234)</sup>; which fee does it charge at the counter in November 2026, and what do the Milan Consulate's passport fee and student discount come to?
+> - The Rome Embassy's FAQ gives EUR 100 for any passport <sup>[235](#o235)</sup>; which fee does it charge at the counter in November 2026, and what do the Milan Consulate's passport fee and student discount come to?
 
-**NID.** Apply at the Rome Embassy with the online form, your English birth registration and its online-verified copy, your valid passport and a copy, and one photo <sup>[284 (2024)](#o284)</sup>. To correct details in a passport, an adult needs the NID and an undertaking (অঙ্গীকারনামা, a signed declaration), and a minor under 18 the birth registration and an undertaking <sup>[233](#o233)</sup>.
+**NID.** Apply at the Rome Embassy with the online form, your English birth registration and its online-verified copy, your valid passport and a copy, and one photo <sup>[285 (2024)](#o285)</sup>. To correct details in a passport, an adult needs the NID and an undertaking (অঙ্গীকারনামা, a signed declaration), and a minor under 18 the birth registration and an undertaking <sup>[234](#o234)</sup>.
 
 > **Need to know**
 > - After 30 June 2026, can a Bangladeshi in Italy without an NID still correct a passport in Rome or Milan with a birth registration and a permesso di soggiorno?
 
-**Power of attorney** (to let someone in Bangladesh act for you, for example on land or a court case). Bring a written power of attorney with the full names, dates of birth and document numbers of everyone giving and receiving it, 2 passport photos of each, copies of the givers' valid passports and the receivers' passports or NIDs; everyone giving it must come in person <sup>[285](#o285)</sup>. Rome charges EUR 50 (about Tk 7,000) for the first 5 pages, then EUR 5 (about Tk 700) a page <sup>[232](#o232), [1](#o1)</sup>.
+**Power of attorney** (to let someone in Bangladesh act for you, for example on land or a court case). Bring a written power of attorney with the full names, dates of birth and document numbers of everyone giving and receiving it, 2 passport photos of each, copies of the givers' valid passports and the receivers' passports or NIDs; everyone giving it must come in person <sup>[286](#o286)</sup>. Rome charges EUR 50 (about Tk 7,000) for the first 5 pages, then EUR 5 (about Tk 700) a page <sup>[233](#o233), [1](#o1)</sup>.
 
-**Certificates.** The Milan Consulate issues family, dependent, unmarried, marriage, divorce, nationality, education, income and other certificates against your valid passport and a copy, and you come in person <sup>[233](#o233)</sup>. The Bangladeshi marriage and divorce deeds, family details certificate, parent's affidavit and unmarried certificate must first be attested by the Law Ministry and MoFA (Bangladesh's Ministry of Foreign Affairs) in Dhaka and apostilled, and school certificates by the Education Ministry and MoFA (see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[233](#o233), [86](#o86)</sup>. Also bring:
-- **Family certificate (paribarik sanad):** the nikahnama (marriage deed) and every family member's birth registration or passport copy <sup>[233](#o233)</sup>.
-- **Dependent certificate:** the family details certificate from the Pourashava (municipality) or City Corporation, or every member's birth registration, passport or NID; for a student, a parent's affidavit on non-judicial stamp paper giving the family's yearly income, or the same family documents <sup>[233](#o233)</sup>.
-- **Unmarried certificate:** one from your home district's Deputy Commissioner (the district administrator), less than 6 months old, handed in 7 working days early, because MoFA in Dhaka verifies it <sup>[233](#o233)</sup>.
-- **Marriage or divorce certificate:** your spouse's passport or NID copy and the nikahnama or talaknama (divorce deed); for a marriage by phone the nikahnama must say so, and you add copies of both sides' witnesses' passport, carta d'identità (Italian ID card) and permesso di soggiorno, and the Italian address and phone number used <sup>[233](#o233)</sup>.
-- **Nationality certificate:** a recent passport-size colour photo <sup>[233](#o233)</sup>.
-- **Birth certificate in Italian:** a copy of your birth registration <sup>[233](#o233)</sup>.
-- **Same person certificate** (for an Italian document with your name or place wrong): a copy of that document <sup>[233](#o233)</sup>.
-- **Income certificate:** your original Italian income statement (CUD, Redditi, Unico or Telematico) <sup>[233](#o233)</sup>.
-- **Lost passport certificate:** every previous passport and the original denuncia <sup>[233](#o233)</sup>.
+**Certificates.** The Milan Consulate issues family, dependent, unmarried, marriage, divorce, nationality, education, income and other certificates against your valid passport and a copy, and you come in person <sup>[234](#o234)</sup>. The Bangladeshi marriage and divorce deeds, family details certificate, parent's affidavit and unmarried certificate must first be attested by the Law Ministry and MoFA (Bangladesh's Ministry of Foreign Affairs) in Dhaka and apostilled, and school certificates by the Education Ministry and MoFA (see ["Work visa: Decreto Flussi worker (non-seasonal)"](#work-visa-decreto-flussi-worker-non-seasonal), [Step 4: Passport, police clearance and certificates](#step-4-passport-police-clearance-and-certificates)) <sup>[234](#o234), [86](#o86)</sup>. Also bring:
+- **Family certificate (paribarik sanad):** the nikahnama (marriage deed) and every family member's birth registration or passport copy <sup>[234](#o234)</sup>.
+- **Dependent certificate:** the family details certificate from the Pourashava (municipality) or City Corporation, or every member's birth registration, passport or NID; for a student, a parent's affidavit on non-judicial stamp paper giving the family's yearly income, or the same family documents <sup>[234](#o234)</sup>.
+- **Unmarried certificate:** one from your home district's Deputy Commissioner (the district administrator), less than 6 months old, handed in 7 working days early, because MoFA in Dhaka verifies it <sup>[234](#o234)</sup>.
+- **Marriage or divorce certificate:** your spouse's passport or NID copy and the nikahnama or talaknama (divorce deed); for a marriage by phone the nikahnama must say so, and you add copies of both sides' witnesses' passport, carta d'identità (Italian ID card) and permesso di soggiorno, and the Italian address and phone number used <sup>[234](#o234)</sup>.
+- **Nationality certificate:** a recent passport-size colour photo <sup>[234](#o234)</sup>.
+- **Birth certificate in Italian:** a copy of your birth registration <sup>[234](#o234)</sup>.
+- **Same person certificate** (for an Italian document with your name or place wrong): a copy of that document <sup>[234](#o234)</sup>.
+- **Income certificate:** your original Italian income statement (CUD, Redditi, Unico or Telematico) <sup>[234](#o234)</sup>.
+- **Lost passport certificate:** every previous passport and the original denuncia <sup>[234](#o234)</sup>.
 
 > **Need to know**
 > - What does the Milan Consulate charge for each certificate and for a power of attorney, and how many working days does each take?
 
-**Welfare Board membership.** Workers aged 18 to 65 who came to Italy on their own can join at the mission <sup>[269](#o269)</sup>. Fill in the form at [portal.wewb.gov.bd/register](https://portal.wewb.gov.bd/register), then hand in the printout with copies of your passport and permesso di soggiorno, a colour photo, a return envelope (DHL or TNT) and EUR 32 (about Tk 4,500); Milan needs no appointment and takes applications every day until 1 pm <sup>[269](#o269), [179](#o179), [232](#o232), [1](#o1)</sup>. What membership pays is under If a worker dies, is injured or loses the job and Coming home <sup>[179](#o179)</sup>.
+**Welfare Board membership.** Workers aged 18 to 65 who came to Italy on their own can join at the mission <sup>[270](#o270)</sup>. Fill in the form at [portal.wewb.gov.bd/register](https://portal.wewb.gov.bd/register), then hand in the printout with copies of your passport and permesso di soggiorno, a colour photo, a return envelope (DHL or TNT) and EUR 32 (about Tk 4,500); Milan needs no appointment and takes applications every day until 1 pm <sup>[270](#o270), [180](#o180), [233](#o233), [1](#o1)</sup>. What membership pays is under If a worker dies, is injured or loses the job and Coming home <sup>[180](#o180)</sup>.
 
-**If a Bangladeshi dies in Italy,** the mission issues the nulla osta to send the body home (see [If a worker dies](#if-a-worker-dies)) <sup>[266 (2021)](#o266), [267](#o267)</sup>.
+**If a Bangladeshi dies in Italy,** the mission issues the nulla osta to send the body home (see [If a worker dies](#if-a-worker-dies)) <sup>[267 (2021)](#o267), [268](#o268)</sup>.
 
-**Legal help.** If you face a court case and can't pay a lawyer, the Milan Consulate issues a no-income certificate (a certificate of financial hardship) so you can get gratuito patrocinio, a free lawyer paid by the Italian state <sup>[169 (2022)](#o169), [233](#o233)</sup>. Bring your original passport and a copy, the case papers from the police, Carabinieri or Guardia di Finanza (Italy's financial police), and a parent's affidavit on non-judicial stamp paper giving the family's yearly income, attested by the Law Ministry and MoFA and apostilled, or every family member's birth registration, passport or NID copy, and come for an interview in person <sup>[286 (2022)](#o286), [233](#o233)</sup>. The Consulate also visits Bangladeshis in Italian jails and contacts their families (welfare.milan@gmail.com) <sup>[168 (2022)](#o168)</sup>. The Rome Embassy's labour welfare wing visits workplaces to check conditions and timely pay (welfare.rome@gmail.com) <sup>[178 (2021)](#o178)</sup>.
+**Legal help.** If you face a court case and can't pay a lawyer, the Milan Consulate issues a no-income certificate (a certificate of financial hardship) so you can get gratuito patrocinio, a free lawyer paid by the Italian state <sup>[170 (2022)](#o170), [234](#o234)</sup>. Bring your original passport and a copy, the case papers from the police, Carabinieri or Guardia di Finanza (Italy's financial police), and a parent's affidavit on non-judicial stamp paper giving the family's yearly income, attested by the Law Ministry and MoFA and apostilled, or every family member's birth registration, passport or NID copy, and come for an interview in person <sup>[287 (2022)](#o287), [234](#o234)</sup>. The Consulate also visits Bangladeshis in Italian jails and contacts their families (welfare.milan@gmail.com) <sup>[169 (2022)](#o169)</sup>. The Rome Embassy's labour welfare wing visits workplaces to check conditions and timely pay (welfare.rome@gmail.com) <sup>[179 (2021)](#o179)</sup>.
 
 > **Need to know**
 > - Does the Rome Embassy's labour welfare wing take unpaid-wage complaints against Italian employers, and what does it do with them?
@@ -2757,30 +2757,30 @@ You can renew when 6 months or less are left <sup>[234](#o234)</sup>. If your pa
 
 ### 19.2 Contacts in Italy
 
-- **Embassy of Bangladesh, Rome:** Via dell'Antartide 5-7, 00144 Rome; +39 06 808 3595; emergency +39 3511 766 537; mission.rome@mofa.gov.bd, embassyofbangladeshrome@gmail.com; facebook.com/bdemrome <sup>[120](#o120)</sup>. Consular hours Monday to Thursday 9:30 to 12:30 and 14:00 to 16:30, Friday 9:30 to 13:00 and 15:00 to 16:30 <sup>[287 (2022)](#o287)</sup>. Labour welfare wing: welfare.rome@gmail.com <sup>[266 (2021)](#o266)</sup>.
-- **Consulate General of Bangladesh, Milan:** Via Giambellino 7, 20146 Milan; mission.milan@mofa.gov.bd; labour welfare wing fslbcgmilan@gmail.com <sup>[279 (2023)](#o279), [267](#o267), [179](#o179)</sup>.
-- **Honorary consuls:** Naples, Via Petrarca 50, consolato.bangladesh@bellieforti.com; Palermo, Piazza Vittorio E. Orlando 41, studiolegaleditanto@libero.it; Venice, Via Ulloa 3, 30175 Marghera; Bari, consolatobangladeshbari@yahoo.com <sup>[280](#o280)</sup>.
-- **Emergency (police, ambulance, fire):** 112 <sup>[210](#o210)</sup>.
-- **Anti-trafficking helpline,** for victims of trafficking or exploitation and anyone reporting it, anonymous, 24 hours: 800 290 290 <sup>[191](#o191)</sup>.
+- **Embassy of Bangladesh, Rome:** Via dell'Antartide 5-7, 00144 Rome; +39 06 808 3595; emergency +39 3511 766 537; mission.rome@mofa.gov.bd, embassyofbangladeshrome@gmail.com; facebook.com/bdemrome <sup>[121](#o121)</sup>. Consular hours Monday to Thursday 9:30 to 12:30 and 14:00 to 16:30, Friday 9:30 to 13:00 and 15:00 to 16:30 <sup>[288 (2022)](#o288)</sup>. Labour welfare wing: welfare.rome@gmail.com <sup>[267 (2021)](#o267)</sup>.
+- **Consulate General of Bangladesh, Milan:** Via Giambellino 7, 20146 Milan; mission.milan@mofa.gov.bd; labour welfare wing fslbcgmilan@gmail.com <sup>[280 (2023)](#o280), [268](#o268), [180](#o180)</sup>.
+- **Honorary consuls:** Naples, Via Petrarca 50, consolato.bangladesh@bellieforti.com; Palermo, Piazza Vittorio E. Orlando 41, studiolegaleditanto@libero.it; Venice, Via Ulloa 3, 30175 Marghera; Bari, consolatobangladeshbari@yahoo.com <sup>[281](#o281)</sup>.
+- **Emergency (police, ambulance, fire):** 112 <sup>[211](#o211)</sup>.
+- **Anti-trafficking helpline,** for victims of trafficking or exploitation and anyone reporting it, anonymous, 24 hours: 800 290 290 <sup>[192](#o192)</sup>.
 - **INPS contact centre** (NASpI, pensions): 803 164 (free from a landline), 06 164 164 (from a mobile) <sup>[65](#o65)</sup>.
-- **Residence permit information:** 803160, poliziadistato.it, portaleimmigrazione.it <sup>[195](#o195)</sup>.
-- **Labour Inspectorate (ITL, Ispettorato Territoriale del Lavoro) offices,** for unpaid wages: ispettorato.gov.it/contatti (see [If you aren't paid](#if-you-arent-paid)) <sup>[147](#o147)</sup>.
+- **Residence permit information:** 803160, poliziadistato.it, portaleimmigrazione.it <sup>[196](#o196)</sup>.
+- **Labour Inspectorate (ITL, Ispettorato Territoriale del Lavoro) offices,** for unpaid wages: ispettorato.gov.it/contatti (see [If you aren't paid](#if-you-arent-paid)) <sup>[148](#o148)</sup>.
 - **ARCI-UNHCR helpline for asylum seekers and refugees** (ARCI, an Italian social association, with UNHCR, the UN refugee agency): 800 905 570, or +39 3511376335 for Lycamobile and WhatsApp, numeroverderifugiati@arci.it <sup>[N99](#n99)</sup>.
-- **Banca d'Italia register of banks and payment companies:** [infostat.bancaditalia.it/GIAVAInquiry-public/ng/](https://infostat.bancaditalia.it/GIAVAInquiry-public/ng/) <sup>[259](#o259)</sup>.
+- **Banca d'Italia register of banks and payment companies:** [infostat.bancaditalia.it/GIAVAInquiry-public/ng/](https://infostat.bancaditalia.it/GIAVAInquiry-public/ng/) <sup>[260](#o260)</sup>.
 
 <a id="contacts-in-bangladesh"></a>
 
 ### 19.3 Contacts in Bangladesh
 
 - **Probashi call centre (Welfare Board), toll free:** 16135, or +8809610102030 from abroad <sup>[82](#o82)</sup>.
-- **BMET:** 89/2 Kakrail, Dhaka-1000; complaints against a recruiting agency, in writing with evidence, to the Director General, free, 30 working days <sup>[90 (2021)](#o90), [4](#o4)</sup>. Director (Emigration): +8802222222415, 01711-135901, diremi@bmet.gov.bd; Additional Director General (Employment): 02-48321949, 01720105492, adgemp@bmet.gov.bd <sup>[4](#o4)</sup>.
-- **Ministry of Expatriates' Welfare:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000; grievance officer 02-41030224, 01712992086, adsadmin@probashi.gov.bd, 30 working days <sup>[288](#o288), [91](#o91)</sup>.
-- **Wage Earners' Welfare Board:** Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka <sup>[289](#o289)</sup>.
-- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com <sup>[268](#o268), [4](#o4)</sup>.
+- **BMET:** 89/2 Kakrail, Dhaka-1000; complaints against a recruiting agency, in writing with evidence, to the Director General, free, 30 working days <sup>[91 (2021)](#o91), [4](#o4)</sup>. Director (Emigration): +8802222222415, 01711-135901, diremi@bmet.gov.bd; Additional Director General (Employment): 02-48321949, 01720105492, adgemp@bmet.gov.bd <sup>[4](#o4)</sup>.
+- **Ministry of Expatriates' Welfare:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000; grievance officer 02-41030224, 01712992086, adsadmin@probashi.gov.bd, 30 working days <sup>[289](#o289), [92](#o92)</sup>.
+- **Wage Earners' Welfare Board:** Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka <sup>[290](#o290)</sup>.
+- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com <sup>[269](#o269), [4](#o4)</sup>.
 - **PKB:** 16238, or +880 9677-787878 from abroad <sup>[56](#o56)</sup>.
-- **Passport helpline, 24 hours:** 16445, or 09666716445 from abroad <sup>[100 (2023)](#o100)</sup>.
-- **Italian Embassy, Dhaka,** visa queries: visti.dhaka@esteri.it <sup>[10](#o10), [107](#o107)</sup>.
-- **VFS Global** (the Italian Embassy's visa agency): +880 9606777666, info.itbd@vfshelpline.com; Dhaka centre, Nafi Tower (4th and 5th floors), 53 South Gulshan Avenue, Gulshan 1; also Chattogram (World Trade Center, 5th floor, 102/103 Agrabad) and Sylhet (Nirvana Inn Complex, Ramer Dighir Par, Mirzajungle Road) <sup>[10](#o10), [107](#o107)</sup>.
+- **Passport helpline, 24 hours:** 16445, or 09666716445 from abroad <sup>[101 (2023)](#o101)</sup>.
+- **Italian Embassy, Dhaka,** visa queries: visti.dhaka@esteri.it <sup>[10](#o10), [108](#o108)</sup>.
+- **VFS Global** (the Italian Embassy's visa agency): +880 9606777666, info.itbd@vfshelpline.com; Dhaka centre, Nafi Tower (4th and 5th floors), 53 South Gulshan Avenue, Gulshan 1; also Chattogram (World Trade Center, 5th floor, 102/103 Agrabad) and Sylhet (Nirvana Inn Complex, Ramer Dighir Par, Mirzajungle Road) <sup>[10](#o10), [108](#o108)</sup>.
 - **bKash:** 16247, or +88-02-55663001 from abroad, support@bkash.com <sup>[N152](#n152)</sup>.
 
 
@@ -2794,7 +2794,7 @@ You can renew when 6 months or less are left <sup>[234](#o234)</sup>. If your pa
 
 1. <a id="o1"></a>Bangladesh Bank, 10 Nov 2026. [Foreign exchange rate sheet, 10/11/2026](https://www.bb.org.bd/econdata/exchange_rate/exchange_rate_10_11_2026.pdf). Accessed 10 Nov 2026.
 2. <a id="o2"></a>VFS Global (Italy visa application centres in Bangladesh), 10 Nov 2026. [Italy visa fees in Bangladesh: work, family reunion, study, self-employment (screenshots)](https://visa.vfsglobal.com/bgd/en/ita/visa-type). Accessed 10 Nov 2026.
-3. <a id="o3"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [Notice on BMET registration](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 10 Nov 2026.
+3. <a id="o3"></a>District Employment and Manpower Office, Sylhet (BMET), 15 Dec 2025. [Notice on BMET registration](https://bmet.sylhet.gov.bd/pages/notices/696ca428a31054345f1359d9). Accessed 10 Nov 2026. Possibly outdated.
 4. <a id="o4"></a>BMET, 30 Sep 2026. [Citizen Charter (Bangla), page updated 30 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/65cae7ff-a58f-426d-b90c-d524620b8cbc.pdf). Accessed 10 Nov 2026.
 5. <a id="o5"></a>Ministry of the Interior. [Entry mode (Modalita d'ingresso: decreto flussi page, English version)](https://www.interno.gov.it/it/temi/immigrazione-e-asilo/modalita-dingresso/decreto-flussi). Accessed 10 Nov 2026. Undated: possibly outdated.
 6. <a id="o6"></a>Ministry of the Interior, Ministry of Labour and Social Policies, Ministry of Agriculture, Ministry of Tourism, 1 Oct 2026. [Joint circular prot. 7185 of 1 October 2026: DPCM 2 October 2025, year 2027, entry quotas, pre-filling and click days](https://www.lavoro.gov.it/ (joint circular 7185 of 1 October 2026, PDF saved by team)). Accessed 10 Nov 2026.
@@ -2815,17 +2815,17 @@ You can renew when 6 months or less are left <sup>[234](#o234)</sup>. If your pa
 21. <a id="o21"></a>Ministry of the Interior, Ministry of Labour, Ministry of Agriculture, Ministry of Tourism (Italy), 1 Oct 2026. [Circolare congiunta prot. n. 7185 del 1 ottobre 2026: flussi 2027, quote, precompilazione e click day](https://www.lavoro.gov.it/documenti-e-norme/normativa/CC-7185-del-01102026). Accessed 10 Nov 2026.
 22. <a id="o22"></a>Embassy of Italy in Dhaka, 17 Oct 2024. [Important news for work visa applicant](https://ambdhaka.esteri.it/en/news/dall_ambasciata/2024/10/important-news-for-work-visa-applicants/). Accessed 10 Nov 2026. Possibly outdated.
 23. <a id="o23"></a>Embassy of Italy in Dhaka, 9 Sep 2025. [Communique: suspended Nulla Osta for work visa (9 September 2025, image notice)](https://ambdhaka.esteri.it/wp-content/uploads/2025/09/Screenshot-2025-09-09-165920.png). Accessed 10 Nov 2026. Possibly outdated.
-24. <a id="o24"></a>Embassy of Italy in Dhaka (Facebook), 8 Dec 2025. [Notice to work visa applicants (5 December 2025)](https://www.facebook.com/ItalyinBangladesh (post of 8 December 2025)). Accessed 10 Nov 2026.
+24. <a id="o24"></a>Embassy of Italy in Dhaka (Facebook), 8 Dec 2025. [Notice to work visa applicants (5 December 2025)](https://www.facebook.com/ItalyinBangladesh (post of 8 December 2025)). Accessed 10 Nov 2026. Possibly outdated.
 25. <a id="o25"></a>Gazzetta Ufficiale, 15 Oct 2025. [DPCM 2 ottobre 2025, programmazione dei flussi 2026-2028, art. 6](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=2&art.flagTipoArticolo=0&art.codiceRedazionale=25A05656&art.idArticolo=6&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2025-10-15&art.progressivo=0). Accessed 10 Nov 2026. Possibly outdated.
-26. <a id="o26"></a>Normattiva (Italian State legislation portal), 2 Dec 2025. [D.Lgs. 286/1998 (Testo Unico Immigrazione), Art. 24 Lavoro stagionale, text in force from 2 December 2025](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art24!vig=). Accessed 10 Nov 2026.
-27. <a id="o27"></a>Normattiva (Italian State legislation portal), 2 Dec 2025. [Decree-Law 145/2024, Art. 2 Urgent provisions on entry of foreign workers (out-of-quota care workers), text in force from 2 December 2025](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-10-11;145~art2!vig=). Accessed 10 Nov 2026.
+26. <a id="o26"></a>Normattiva (Italian State legislation portal), 2 Dec 2025. [D.Lgs. 286/1998 (Testo Unico Immigrazione), Art. 24 Lavoro stagionale, text in force from 2 December 2025](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art24!vig=). Accessed 10 Nov 2026. Possibly outdated.
+27. <a id="o27"></a>Normattiva (Italian State legislation portal), 2 Dec 2025. [Decree-Law 145/2024, Art. 2 Urgent provisions on entry of foreign workers (out-of-quota care workers), text in force from 2 December 2025](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2024-10-11;145~art2!vig=). Accessed 10 Nov 2026. Possibly outdated.
 28. <a id="o28"></a>Embassy of Italy in Dhaka, 4 Nov 2026. [The Embassy of Italy in Dhaka celebrates the Week of the Italian Language in the World 2026](https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/11/the-embassy-of-italy-in-dhaka-celebrates-the-week-of-the-italian-language-in-the-world-2026-2/). Accessed 10 Nov 2026.
 29. <a id="o29"></a>Embassy of Italy in Dhaka, 31 Aug 2025. [Communique: Nulla Osta code L/N, Carta Blu (31 August 2025, image notice)](https://ambdhaka.esteri.it/wp-content/uploads/2025/09/Screenshot-2025-09-01-180925.png). Accessed 10 Nov 2026. Possibly outdated.
 30. <a id="o30"></a>Embassy of Italy in Dhaka, 16 Sep 2026. [Interview with the Italian Ambassador to Bangladesh, Antonio Alessandro, with Kaler Kantho](https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/09/interview-with-the-italian-ambassador-to-bangladesh-antonio-alessandro-with-kaler-kantho/). Accessed 10 Nov 2026.
 31. <a id="o31"></a>Embassy of Italy in Tunis, May 2026. [Visto di ingresso per turismo (scheda informativa)](https://ambtunisi.esteri.it/wp-content/uploads/2026/05/scheda_informativa_visto_turismo.pdf). Accessed 10 Nov 2026.
 32. <a id="o32"></a>European Commission (DG Migration and Home Affairs), 2026. [Visa statistics for consulates 2025](https://home-affairs.ec.europa.eu/document/download/56816949-e59f-442b-9091-5d03360bf860_en). Accessed 10 Nov 2026.
 33. <a id="o33"></a>Embassy of Italy in Dhaka, 14 Sep 2026. [Check-list for Qualified Work VISA L/N ART 27 (D type), Blue Card](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Bluecard-L-N.pdf). Accessed 10 Nov 2026.
-34. <a id="o34"></a>Ministry of Labour and Social Policies (Italy), 1 Dec 2025. [The Bangladeshi Community in Italy: Annual Report 2025](https://lavoro.gov.it/documenti-e-norme/studi-e-statistiche/bangladeshi-community-italy-2025). Accessed 10 Nov 2026.
+34. <a id="o34"></a>Ministry of Labour and Social Policies (Italy), 1 Dec 2025. [The Bangladeshi Community in Italy: Annual Report 2025](https://lavoro.gov.it/documenti-e-norme/studi-e-statistiche/bangladeshi-community-italy-2025). Accessed 10 Nov 2026. Possibly outdated.
 35. <a id="o35"></a>BMET (OEP), 10 Nov 2026. [Country-wise clearance report: Italy, 2026 women](https://www.oep.gov.bd/reports/country-clearance?draw=1&start=0&length=10&approval_date_from=2026-01-01&approval_date_to=2026-11-09&country_id%5B%5D=85&gender_id=2). Accessed 10 Nov 2026.
 36. <a id="o36"></a>BMET (OEP), 10 Nov 2026. [Country-wise clearance report: Italy, 2023](https://www.oep.gov.bd/reports/country-clearance?draw=1&start=0&length=10&approval_date_from=2023-01-01&approval_date_to=2023-12-31&country_id%5B%5D=85&gender_id=). Accessed 10 Nov 2026.
 37. <a id="o37"></a>BMET (OEP), 10 Nov 2026. [Country-wise clearance report: Italy, 2024](https://www.oep.gov.bd/reports/country-clearance?draw=1&start=0&length=10&approval_date_from=2024-01-01&approval_date_to=2024-12-31&country_id%5B%5D=85&gender_id=). Accessed 10 Nov 2026.
@@ -2849,7 +2849,7 @@ You can renew when 6 months or less are left <sup>[234](#o234)</sup>. If your pa
 55. <a id="o55"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 5-bis, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art5bis!vig=). Accessed 10 Nov 2026.
 56. <a id="o56"></a>Probashi Kallyan Bank, 23 Sep 2026. [Migration loan](https://pkb.gov.bd/pages/static-pages/6922dca4933eb65569e11660). Accessed 10 Nov 2026.
 57. <a id="o57"></a>Ispettorato Nazionale del Lavoro, 4 Jul 2018. [Nota prot. 5828 del 4 luglio 2018: divieto di pagamento in contanti delle retribuzioni](https://portist-int.ispettorato.gov.it/files/2023/02/nota-prot-5828-del-040072018-Divieto-pagamento-in-contanti-retribuzioni.pdf). Accessed 10 Nov 2026. Possibly outdated.
-58. <a id="o58"></a>Procura della Repubblica presso il Tribunale di Napoli Nord, 10 Dec 2025. [Press release of 10 December 2025 on labour exploitation arrests in the Aversa area](https://procura-napolinord.giustizia.it/resources/cms/documents/COMUNICATO_STAMPA_DEL_10_DICEMBRE_2025.pdf). Accessed 10 Nov 2026.
+58. <a id="o58"></a>Procura della Repubblica presso il Tribunale di Napoli Nord, 10 Dec 2025. [Press release of 10 December 2025 on labour exploitation arrests in the Aversa area](https://procura-napolinord.giustizia.it/resources/cms/documents/COMUNICATO_STAMPA_DEL_10_DICEMBRE_2025.pdf). Accessed 10 Nov 2026. Possibly outdated.
 59. <a id="o59"></a>Bangladesh Bank, 1 Sep 2026. [Monthly report on remittance, August 2026 (Annex III, country-wise yearly)](https://www.bb.org.bd/pub/monthly/remittance/publication%20august%202026.pdf). Accessed 10 Nov 2026.
 60. <a id="o60"></a>Bangladesh Bank, Oct 2026. [Workers' Remittance Inflows: Top 30 Countries, July-September 2026](https://www.bb.org.bd/econdata/remittance/top_30_country.pdf). Accessed 10 Nov 2026.
 61. <a id="o61"></a>Banca d'Italia, 9 Oct 2026. [Rimesse verso l'estero dei lavoratori stranieri (second quarter 2026)](https://www.bancaditalia.it/statistiche/tematiche/rapporti-estero/rimesse-immigrati/index.html). Accessed 10 Nov 2026.
@@ -2879,208 +2879,209 @@ You can renew when 6 months or less are left <sup>[234](#o234)</sup>. If your pa
 85. <a id="o85"></a>Department of Immigration and Passports, 12 Jul 2026. [e-Passport fees and payment options](https://www.epassport.gov.bd/instructions/passport-fees). Accessed 10 Nov 2026.
 86. <a id="o86"></a>Ministry of Foreign Affairs, Bangladesh, 1 Oct 2026. [Citizen's Charter](https://mofa.gov.bd/pages/static-pages/694032e335ce18e1c0563e71). Accessed 10 Nov 2026.
 87. <a id="o87"></a>Bangladesh Police. [Online Police Clearance Certificate system](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 10 Nov 2026. Undated: possibly outdated.
-88. <a id="o88"></a>Poste Italiane. [Permessi di soggiorno: come richiedere il permesso o la carta di soggiorno](https://www.poste.it/prodotti/guida-rilascio-e-rinnovo-permesso-di-soggiorno.html). Accessed 10 Nov 2026. Undated: possibly outdated.
-89. <a id="o89"></a>Polizia di Stato (Questura). [Documenti da inserire nel kit postale per le principali tipologie di permesso di soggiorno](https://questure.poliziadistato.it/statics/29/documenti-da-inserire-nel-kit-postale-per-le-principali-tipologie-di-permesso-di-soggiorno.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-90. <a id="o90"></a>Bureau of Manpower, Employment and Training (BMET), 31 Jan 2021. [Contacts](https://bmet.gov.bd/pages/static-pages/6922dee8933eb65569e1e4cf). Accessed 10 Nov 2026. Possibly outdated.
-91. <a id="o91"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 10 Nov 2026.
-92. <a id="o92"></a>Normattiva (Italian State legislation portal), 29 Oct 2016. [Law 199/2016, Art. 1 replacing Art. 603-bis of the Criminal Code (illegal intermediation and labour exploitation)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-10-29;199~art1!vig=). Accessed 10 Nov 2026. Possibly outdated.
-93. <a id="o93"></a>Embassy of Italy in Dhaka, 14 Sep 2026. [Check-list for Work VISA (D type), Decreto Flussi](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Subordinate-work-type-D.pdf). Accessed 10 Nov 2026.
-94. <a id="o94"></a>Embassy of Italy in Dhaka, 17 Oct 2024. [Important news for work visa applicant (communique, 17 October 2024)](https://ambdhaka.esteri.it/en/?p=2804). Accessed 10 Nov 2026. Possibly outdated.
-95. <a id="o95"></a>Gazzetta Ufficiale, 15 Oct 2025. [DPCM 2 ottobre 2025, programmazione dei flussi 2026-2028, art. 9](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=3&art.flagTipoArticolo=0&art.codiceRedazionale=25A05656&art.idArticolo=9&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2025-10-15&art.progressivo=0). Accessed 10 Nov 2026. Possibly outdated.
-96. <a id="o96"></a>Gazzetta Ufficiale, 15 Oct 2025. [DPCM 2 ottobre 2025, programmazione dei flussi 2026-2028, art. 8](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=3&art.flagTipoArticolo=0&art.codiceRedazionale=25A05656&art.idArticolo=8&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2025-10-15&art.progressivo=0). Accessed 10 Nov 2026. Possibly outdated.
-97. <a id="o97"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 28 Feb 2026. [Decree-Law 11 October 2024 n. 145, art. 3, current version (updated to acts published by 28 February 2026; English machine translation saved by a team member)](https://www.normattiva.it (Decree-Law 11 October 2024 n. 145, art. 3, version in force, English machine translation)). Accessed 10 Nov 2026.
-98. <a id="o98"></a>Department of Immigration and Passports, 3 Aug 2026. [e-Passport form instructions](https://www.epassport.gov.bd/instructions/instructions). Accessed 10 Nov 2026.
-99. <a id="o99"></a>Security Services Division, Ministry of Home Affairs, 18 Feb 2025. [Circular: police verification relaxed for passports](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dip/2024/12/dde7e9c842ec4e4e9815fcf377688b71.pdf). Accessed 10 Nov 2026. Possibly outdated.
-100. <a id="o100"></a>Regional Passport Office, Natore, 26 Dec 2023. [Passport helpline](https://passport.natore.gov.bd/pages/news/697f6729c4774958d7c488ab). Accessed 10 Nov 2026. Possibly outdated.
-101. <a id="o101"></a>Embassy of Italy in Dhaka, 30 Jun 2026. [Consular Services & Visas](https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/). Accessed 10 Nov 2026.
-102. <a id="o102"></a>Ministry of Foreign Affairs, Bangladesh. [List of countries acknowledging Bangladesh Apostille](https://mofa-servicedirectory.apostille.mygov.bd/recognized-country). Accessed 10 Nov 2026. Undated: possibly outdated.
-103. <a id="o103"></a>Ministry of Foreign Affairs, Bangladesh (e-Apostille). [Document Certification Authorities (chain of legalization)](https://mofa-servicedirectory.apostille.mygov.bd/chain-of-legalization). Accessed 10 Nov 2026. Undated: possibly outdated.
-104. <a id="o104"></a>Ministry of Foreign Affairs, Bangladesh. [Chain of Legalization (Document Certification Authorities)](https://mofa-servicedirectory.apostille.mygov.bd/chain-of-legalization). Accessed 10 Nov 2026. Undated: possibly outdated.
-105. <a id="o105"></a>VFS Global (Italy visa centre, Bangladesh). [Check-list for Family Reunion Visa (FAMILY-SUI updated, apostille; English, Italian and Bangla)](https://visa.vfsglobal.com/one-pager/italy/bangladesh/bangali/pdf/FAMILY-SUI_updated.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-106. <a id="o106"></a>Embassy of Italy in Dhaka, 14 Sep 2026. [Check-list for SELF-EMPLOYMENT visa](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Self-employment.pdf). Accessed 10 Nov 2026.
-107. <a id="o107"></a>Embassy of Italy in Dhaka, 6 Jul 2026. [Services for the foreign citizen](https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/). Accessed 10 Nov 2026.
-108. <a id="o108"></a>Embassy of Italy in Dhaka, 1 Dec 2025. [Translation and Legalization Fee from 01/01/2026](https://ambdhaka.esteri.it/wp-content/uploads/2025/12/Translation-and-Legalization-Fee.pdf). Accessed 10 Nov 2026.
-109. <a id="o109"></a>VFS Global (Italy visa centre, Bangladesh), 31 Mar 2025. [Important Notice for the work visa application](https://visa.vfsglobal.com/bgd/en/ita/news/notice-for-work-visa). Accessed 10 Nov 2026. Possibly outdated.
-110. <a id="o110"></a>VFS Global (Italy visa centre, Bangladesh). [Italy Bangladesh work visa webform (login page)](https://vfseu.mioot.com/forms/ITABDE/). Accessed 10 Nov 2026. Undated: possibly outdated.
-111. <a id="o111"></a>VFS Global (Italy visa centre, Bangladesh), 1 Aug 2026. [Update on L/N Nulla Osta submission process](https://visa.vfsglobal.com/bgd/en/ita/news/nulla-osta-submission-process). Accessed 10 Nov 2026.
-112. <a id="o112"></a>Embassy of Italy in Dhaka, 22 Apr 2026. [Important information on requests for additional documents for family visas](https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/04/important-information-on-requests-for-additional-documents-for-family-visas/). Accessed 10 Nov 2026.
-113. <a id="o113"></a>Ministry of Foreign Affairs of Italy. [Terms for issuing visas](https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/termini_rilascio_visti/). Accessed 10 Nov 2026. Undated: possibly outdated.
-114. <a id="o114"></a>Ministry of Foreign Affairs of Italy. [Visa refusal](https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/diniego_visto/). Accessed 10 Nov 2026. Undated: possibly outdated.
+88. <a id="o88"></a>Bangladesh Police. [Online Police Clearance Certificate: notice on the fee and VAT from 21 December 2026](https://pcc.police.gov.bd/ords/r/pcc/pcc/home). Accessed 17 Dec 2026. Undated: possibly outdated.
+89. <a id="o89"></a>Poste Italiane. [Permessi di soggiorno: come richiedere il permesso o la carta di soggiorno](https://www.poste.it/prodotti/guida-rilascio-e-rinnovo-permesso-di-soggiorno.html). Accessed 10 Nov 2026. Undated: possibly outdated.
+90. <a id="o90"></a>Polizia di Stato (Questura). [Documenti da inserire nel kit postale per le principali tipologie di permesso di soggiorno](https://questure.poliziadistato.it/statics/29/documenti-da-inserire-nel-kit-postale-per-le-principali-tipologie-di-permesso-di-soggiorno.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+91. <a id="o91"></a>Bureau of Manpower, Employment and Training (BMET), 31 Jan 2021. [Contacts](https://bmet.gov.bd/pages/static-pages/6922dee8933eb65569e1e4cf). Accessed 10 Nov 2026. Possibly outdated.
+92. <a id="o92"></a>Ministry of Expatriates' Welfare and Overseas Employment, Aug 2026. [Citizen Charter (Bangla), undated (uploaded 2026/8)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 10 Nov 2026.
+93. <a id="o93"></a>Normattiva (Italian State legislation portal), 29 Oct 2016. [Law 199/2016, Art. 1 replacing Art. 603-bis of the Criminal Code (illegal intermediation and labour exploitation)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-10-29;199~art1!vig=). Accessed 10 Nov 2026. Possibly outdated.
+94. <a id="o94"></a>Embassy of Italy in Dhaka, 14 Sep 2026. [Check-list for Work VISA (D type), Decreto Flussi](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Subordinate-work-type-D.pdf). Accessed 10 Nov 2026.
+95. <a id="o95"></a>Embassy of Italy in Dhaka, 17 Oct 2024. [Important news for work visa applicant (communique, 17 October 2024)](https://ambdhaka.esteri.it/en/?p=2804). Accessed 10 Nov 2026. Possibly outdated.
+96. <a id="o96"></a>Gazzetta Ufficiale, 15 Oct 2025. [DPCM 2 ottobre 2025, programmazione dei flussi 2026-2028, art. 9](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=3&art.flagTipoArticolo=0&art.codiceRedazionale=25A05656&art.idArticolo=9&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2025-10-15&art.progressivo=0). Accessed 10 Nov 2026. Possibly outdated.
+97. <a id="o97"></a>Gazzetta Ufficiale, 15 Oct 2025. [DPCM 2 ottobre 2025, programmazione dei flussi 2026-2028, art. 8](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=3&art.flagTipoArticolo=0&art.codiceRedazionale=25A05656&art.idArticolo=8&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2025-10-15&art.progressivo=0). Accessed 10 Nov 2026. Possibly outdated.
+98. <a id="o98"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 28 Feb 2026. [Decree-Law 11 October 2024 n. 145, art. 3, current version (updated to acts published by 28 February 2026; English machine translation saved by a team member)](https://www.normattiva.it (Decree-Law 11 October 2024 n. 145, art. 3, version in force, English machine translation)). Accessed 10 Nov 2026.
+99. <a id="o99"></a>Department of Immigration and Passports, 3 Aug 2026. [e-Passport form instructions](https://www.epassport.gov.bd/instructions/instructions). Accessed 10 Nov 2026.
+100. <a id="o100"></a>Security Services Division, Ministry of Home Affairs, 18 Feb 2025. [Circular: police verification relaxed for passports](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dip/2024/12/dde7e9c842ec4e4e9815fcf377688b71.pdf). Accessed 10 Nov 2026. Possibly outdated.
+101. <a id="o101"></a>Regional Passport Office, Natore, 26 Dec 2023. [Passport helpline](https://passport.natore.gov.bd/pages/news/697f6729c4774958d7c488ab). Accessed 10 Nov 2026. Possibly outdated.
+102. <a id="o102"></a>Embassy of Italy in Dhaka, 30 Jun 2026. [Consular Services & Visas](https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/). Accessed 10 Nov 2026.
+103. <a id="o103"></a>Ministry of Foreign Affairs, Bangladesh. [List of countries acknowledging Bangladesh Apostille](https://mofa-servicedirectory.apostille.mygov.bd/recognized-country). Accessed 10 Nov 2026. Undated: possibly outdated.
+104. <a id="o104"></a>Ministry of Foreign Affairs, Bangladesh (e-Apostille). [Document Certification Authorities (chain of legalization)](https://mofa-servicedirectory.apostille.mygov.bd/chain-of-legalization). Accessed 10 Nov 2026. Undated: possibly outdated.
+105. <a id="o105"></a>Ministry of Foreign Affairs, Bangladesh. [Chain of Legalization (Document Certification Authorities)](https://mofa-servicedirectory.apostille.mygov.bd/chain-of-legalization). Accessed 10 Nov 2026. Undated: possibly outdated.
+106. <a id="o106"></a>VFS Global (Italy visa centre, Bangladesh). [Check-list for Family Reunion Visa (FAMILY-SUI updated, apostille; English, Italian and Bangla)](https://visa.vfsglobal.com/one-pager/italy/bangladesh/bangali/pdf/FAMILY-SUI_updated.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+107. <a id="o107"></a>Embassy of Italy in Dhaka, 14 Sep 2026. [Check-list for SELF-EMPLOYMENT visa](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Self-employment.pdf). Accessed 10 Nov 2026.
+108. <a id="o108"></a>Embassy of Italy in Dhaka, 6 Jul 2026. [Services for the foreign citizen](https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/). Accessed 10 Nov 2026.
+109. <a id="o109"></a>Embassy of Italy in Dhaka, 1 Dec 2025. [Translation and Legalization Fee from 01/01/2026](https://ambdhaka.esteri.it/wp-content/uploads/2025/12/Translation-and-Legalization-Fee.pdf). Accessed 10 Nov 2026. Possibly outdated.
+110. <a id="o110"></a>VFS Global (Italy visa centre, Bangladesh), 31 Mar 2025. [Important Notice for the work visa application](https://visa.vfsglobal.com/bgd/en/ita/news/notice-for-work-visa). Accessed 10 Nov 2026. Possibly outdated.
+111. <a id="o111"></a>VFS Global (Italy visa centre, Bangladesh). [Italy Bangladesh work visa webform (login page)](https://vfseu.mioot.com/forms/ITABDE/). Accessed 10 Nov 2026. Undated: possibly outdated.
+112. <a id="o112"></a>VFS Global (Italy visa centre, Bangladesh), 1 Aug 2026. [Update on L/N Nulla Osta submission process](https://visa.vfsglobal.com/bgd/en/ita/news/nulla-osta-submission-process). Accessed 10 Nov 2026.
+113. <a id="o113"></a>Embassy of Italy in Dhaka, 22 Apr 2026. [Important information on requests for additional documents for family visas](https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/04/important-information-on-requests-for-additional-documents-for-family-visas/). Accessed 10 Nov 2026.
+114. <a id="o114"></a>Ministry of Foreign Affairs of Italy. [Terms for issuing visas](https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/termini_rilascio_visti/). Accessed 10 Nov 2026. Undated: possibly outdated.
 115. <a id="o115"></a>Ministry of Foreign Affairs of Italy. [Visa refusal](https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/diniego_visto/). Accessed 10 Nov 2026. Undated: possibly outdated.
-116. <a id="o116"></a>Bureau of Manpower, Employment and Training (BMET), 11 Oct 2026. [List of BIMT, IMTs and TTCs](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6). Accessed 10 Nov 2026.
-117. <a id="o117"></a>Bureau of Manpower, Employment and Training (BMET). [PDO certificate download](https://training.oep.gov.bd/pdo-certificate). Accessed 10 Nov 2026. Undated: possibly outdated.
-118. <a id="o118"></a>Bureau of Manpower, Employment and Training (BMET), 24 Jun 2021. [Pre-departure training](https://bmet.gov.bd/pages/static-pages/6922e04f933eb65569e26705). Accessed 10 Nov 2026. Possibly outdated.
-119. <a id="o119"></a>Wage Earners' Welfare Board. [Membership / BMET clearance check (portal)](https://portal.wewb.gov.bd/bmet-wewbm-check). Accessed 10 Nov 2026. Undated: possibly outdated.
-120. <a id="o120"></a>Embassy of Bangladesh, Rome, 4 Dec 2025. [Address and contact](https://rome.mofa.gov.bd/pages/static-pages/695266a235ce18e1c05aa7e0). Accessed 10 Nov 2026.
-121. <a id="o121"></a>Polizia di Stato. [Il rilascio del permesso di soggiorno](https://poliziadistato.it/articolo/pdf/225). Accessed 10 Nov 2026. Undated: possibly outdated.
-122. <a id="o122"></a>Agenzia delle Entrate, 8 Mar 2023. [Tax code for foreign nationals (mini guide, English)](https://www.agenziaentrate.gov.it/portale/documents/20143/233505/Folder_CodiceFiscaleStranieri_ING.pdf/23b9c5b2-4713-155c-9e18-07e60798dbfa?t=1682082532628). Accessed 10 Nov 2026. Possibly outdated.
-123. <a id="o123"></a>Agenzia delle Entrate. [Mini guida codice fiscale per stranieri (page with the guide in 17 languages)](https://www.agenziaentrate.gov.it/portale/mini-guida-codice-fiscale-per-stranieri). Accessed 10 Nov 2026. Undated: possibly outdated.
-124. <a id="o124"></a>Polizia di Stato, Questura di Treviso (Ufficio Immigrazione), 16 May 2024. [Documenti per il primo rilascio del permesso di soggiorno elettronico tramite kit postale](https://questure.poliziadistato.it/statics/03/3_rilascio_ps_elettronici__kit_-postale_maggio_24.pdf?lang=it). Accessed 10 Nov 2026. Possibly outdated.
-125. <a id="o125"></a>Normattiva, 10 Nov 2026. [D.P.R. 14 settembre 2011, n. 179 (Regolamento sull'accordo di integrazione), art. 1, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-09-14;179!vig=). Accessed 10 Nov 2026.
-126. <a id="o126"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 4-bis (Accordo di integrazione), text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art4bis!vig=). Accessed 10 Nov 2026.
-127. <a id="o127"></a>Normattiva, 10 Nov 2026. [D.P.R. 179/2011 (accordo di integrazione), art. 2, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-09-14;179~art2!vig=). Accessed 10 Nov 2026.
-128. <a id="o128"></a>Normattiva, 10 Nov 2026. [D.P.R. 179/2011 (accordo di integrazione), art. 6, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-09-14;179~art6!vig=). Accessed 10 Nov 2026.
-129. <a id="o129"></a>Normattiva, 10 Nov 2026. [D.P.R. 179/2011 (accordo di integrazione), art. 3, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-09-14;179~art3!vig=). Accessed 10 Nov 2026.
-130. <a id="o130"></a>Normattiva, 10 Nov 2026. [D.P.R. 179/2011 (accordo di integrazione), art. 5, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-09-14;179~art5!vig=). Accessed 10 Nov 2026.
-131. <a id="o131"></a>Ministry of Health (Italy), 23 Dec 2024. [Assistenza ai cittadini dei Paesi extra UE in Italia](https://www.salute.gov.it/new/it/tema/assistenza-sanitaria-paesi-extra-ue/assistenza-ai-cittadini-dei-paesi-extra-ue-italia/). Accessed 10 Nov 2026. Possibly outdated.
-132. <a id="o132"></a>Prefettura di Udine (Ministry of the Interior), Mar 2024. [Integration agreement between the foreigner and the Italian State (DPR 179/2011)](https://prefettura.interno.gov.it/sites/default/files/13/2024-04/accordo_di_integrazione.docx). Accessed 10 Nov 2026. Possibly outdated.
-133. <a id="o133"></a>Roma Capitale, 21 May 2024. [Iscrizione anagrafica cittadini extra comunitari](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF33606). Accessed 10 Nov 2026. Possibly outdated.
-134. <a id="o134"></a>Prefettura di Ascoli Piceno (Ministry of the Interior), Jan 2024. [Family reunification guide (vademecum): requirements, documents and procedure](https://prefettura.interno.gov.it/sites/default/files/31/2024-01/vademecum_ricongiungimenti_familiari.docx). Accessed 10 Nov 2026. Possibly outdated.
-135. <a id="o135"></a>Roma Capitale, 21 May 2024. [Iscrizione anagrafica: come presentare richiesta](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF33606&pagina=4). Accessed 10 Nov 2026. Possibly outdated.
-136. <a id="o136"></a>Comune di Milano. [Dichiarazione di residenza, Allegato A: documentazione per l'iscrizione anagrafica di cittadini di Stati non UE](https://www.comune.milano.it/documents/20118/42443/Elenco+documenti+per+persone+provenienti+da+Paesi+extraUE.pdf/f59656a6-d8aa-7960-fc88-60daf732aeb3?version=1.0&t=1743091608057&download=true). Accessed 10 Nov 2026. Undated: possibly outdated.
-137. <a id="o137"></a>Comune di Milano, 27 Jul 2026. [Cambio di residenza per persone straniere provenienti dall'estero](https://www.comune.milano.it/servizi/anagrafe/cambio-di-residenza-per-persone-straniere-provenienti-dall-estero). Accessed 10 Nov 2026.
-138. <a id="o138"></a>Comune di Milano, 16 Jun 2026. [Modulistica: richiesta di residenza per persone straniere provenienti dall'estero](https://www.comune.milano.it/servizi/anagrafe/richiesta-di-residenza-per-persone-straniere-provenienti-dall-estero/modulistica-richiesta-di-residenza-per-persone-straniere-provenienti-dall-estero). Accessed 10 Nov 2026.
-139. <a id="o139"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 34 (health service enrolment), text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art34!vig=). Accessed 10 Nov 2026.
-140. <a id="o140"></a>AUSL di Modena (local health authority). [Modulo di iscrizione al SSN e scelta del medico per cittadini stranieri non UE](https://www.ausl.mo.it/come-fare-per/scelta-del-medico-o-pediatra-e-iscrizione-al-ssn-per-cittadini-stranieri/allegati/modulo-di-iscrizione-al-ssn-e-scelta-del-medico-e-del-pediatra-per-cittadini-stranieri-che-provengono-da-paesi-che-non-appartengono-allue/@@download/file/141.%20Modulo%20autocertificazione%20per%20iscriversi%20al%20SSN%20e%20scelta%20del%20medico%20e%20del%20pediatra%20nel%20territorio%20dell%27AUSL%20di%20Modena%20per%20cittadini%20stranieri.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-141. <a id="o141"></a>ASL Roma 1 (local health authority). [Assistenza sanitaria ai cittadini non comunitari](https://www.aslroma1.it/assistenza-sanitaria-ai-cittadini-extracomunitari). Accessed 10 Nov 2026. Undated: possibly outdated.
-142. <a id="o142"></a>Istituto Superiore di Sanita and Ministry of Health (Italy), 31 Dec 2013. [L'accesso alle cure della persona straniera: indicazioni operative](https://www.aslroma3.it/wp-content/uploads/2020/08/C_17_opuscoliPoster_199_allegato.pdf). Accessed 10 Nov 2026. Possibly outdated.
-143. <a id="o143"></a>Roma Capitale, 3 Jun 2026. [Carta d'identita (maggiorenni): destinatari del servizio](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF36126&pagina=3). Accessed 10 Nov 2026.
-144. <a id="o144"></a>Roma Capitale, 3 Jun 2026. [Carta d'identita (maggiorenni): descrizione del servizio](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF36126). Accessed 10 Nov 2026.
-145. <a id="o145"></a>Roma Capitale, 3 Jun 2026. [Carta d'identita (maggiorenni): tempi di risposta e costi](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF36126&pagina=5). Accessed 10 Nov 2026.
-146. <a id="o146"></a>CNEL (Consiglio Nazionale dell'Economia e del Lavoro), 31 Oct 2026. [Archive of national collective agreements filed at CNEL: private-sector CCNLs in force, updated 31 October 2026](https://www.cnel.it (archive of national collective agreements: list of CCNL in force and extended)). Accessed 10 Nov 2026.
-147. <a id="o147"></a>Ispettorato Nazionale del Lavoro. [Modulo INL 31: Richiesta di intervento ispettivo / Request for inspection (English)](https://ispettorato.gov.it/files/2025/02/INL-31-Modulo-richiesta-di-intervento-ispettivo-inglese.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-148. <a id="o148"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 66/2003, art. 3 (orario normale)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art3!vig=). Accessed 10 Nov 2026.
-149. <a id="o149"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 66/2003, art. 4 (durata massima)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art4!vig=). Accessed 10 Nov 2026.
-150. <a id="o150"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 66/2003, art. 7 (riposo giornaliero)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art7!vig=). Accessed 10 Nov 2026.
-151. <a id="o151"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 66/2003, art. 9 (riposo settimanale)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art9!vig=). Accessed 10 Nov 2026.
-152. <a id="o152"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 66/2003, art. 10 (ferie annuali)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10!vig=). Accessed 10 Nov 2026.
-153. <a id="o153"></a>INPS, 21 Sep 2026. [Indennita di malattia e visite mediche di controllo](https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit--di-malattia-e-visite-mediche-di-controllo.html). Accessed 10 Nov 2026.
-154. <a id="o154"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.P.R. 1124/1965 (assicurazione infortuni INAIL), art. 52](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1965-06-30;1124~art52!vig=). Accessed 10 Nov 2026.
-155. <a id="o155"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.P.R. 1124/1965 (assicurazione infortuni INAIL), art. 68](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1965-06-30;1124~art68!vig=). Accessed 10 Nov 2026.
-156. <a id="o156"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [Codice civile, art. 2120 (trattamento di fine rapporto)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2120!vig=). Accessed 10 Nov 2026.
-157. <a id="o157"></a>INPS, 12 Jun 2026. [Trattamenti pensionistici ai lavoratori stranieri rimpatriati](https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.trattamenti-pensionistici-ai-lavoratori-stranieri-rimpatriati-50629.trattamenti-pensionistici-ai-lavoratori-stranieri-rimpatriati.html). Accessed 10 Nov 2026.
-158. <a id="o158"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 9, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art9!vig=). Accessed 10 Nov 2026.
-159. <a id="o159"></a>INPS, 20 Oct 2026. [Assegno sociale](https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-sociale-50184.assegno-sociale.html). Accessed 10 Nov 2026.
-160. <a id="o160"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 286/1998 art. 31, text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art31!vig=). Accessed 10 Nov 2026.
-161. <a id="o161"></a>Prefettura di Firenze, 29 Oct 2026. [F.A.Q. Cittadinanza](https://prefettura.interno.gov.it/it/prefetture/firenze/faq-cittadinanza). Accessed 10 Nov 2026.
-162. <a id="o162"></a>Ministero dell'Interno, Dipartimento Liberta Civili e Immigrazione, 11 Nov 2024. [Concessione della cittadinanza italiana per residenza (art. 9 legge 91/1992)](https://libertaciviliimmigrazione.dlci.interno.gov.it/temi/concessione-della-cittadinanza-italiana-residenza-sul-territorio-italiano-ai-sensi-dellart-9). Accessed 10 Nov 2026. Possibly outdated.
-163. <a id="o163"></a>Ministero dell'Interno. [Cittadinanza](https://www.interno.gov.it/it/temi/cittadinanza-e-altri-diritti-civili/cittadinanza). Accessed 10 Nov 2026. Undated: possibly outdated.
-164. <a id="o164"></a>Normattiva (Italian State), 10 Nov 2026. [Law 91/1992 art. 9.1 (Italian language B1), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art9.1!vig=). Accessed 10 Nov 2026.
-165. <a id="o165"></a>Normattiva (Italian State), 10 Nov 2026. [Law 91/1992 art. 9-bis (EUR 250 fee), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art9bis!vig=). Accessed 10 Nov 2026.
-166. <a id="o166"></a>Normattiva (Italian State), 10 Nov 2026. [Law 91/1992 art. 9-ter (time limit), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art9ter!vig=). Accessed 10 Nov 2026.
-167. <a id="o167"></a>Normattiva (Italian State), 10 Nov 2026. [Law 91/1992 art. 4, text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art4!vig=). Accessed 10 Nov 2026.
-168. <a id="o168"></a>Consulate General of Bangladesh, Milan, 16 Jan 2022. [Jail Visit](https://milan.mofa.gov.bd/pages/static-pages/6952667835ce18e1c05a95e4). Accessed 10 Nov 2026. Possibly outdated.
-169. <a id="o169"></a>Consulate General of Bangladesh, Milan, 16 Jan 2022. [Legal Services](https://milan.mofa.gov.bd/pages/static-pages/6952667835ce18e1c05a95cc). Accessed 10 Nov 2026. Possibly outdated.
-170. <a id="o170"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.P.R. 309/1990 (Testo Unico stupefacenti), art. 73](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1990-10-09;309~art73!vig=). Accessed 10 Nov 2026.
-171. <a id="o171"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.P.R. 309/1990 (Testo Unico stupefacenti), art. 75](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1990-10-09;309~art75!vig=). Accessed 10 Nov 2026.
-172. <a id="o172"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 4](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art4!vig=). Accessed 10 Nov 2026.
-173. <a id="o173"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 16](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art16!vig=). Accessed 10 Nov 2026.
-174. <a id="o174"></a>Normattiva (Italian State legislation portal), 2 Dec 2025. [D.Lgs. 286/1998, Art. 18-ter Permit for foreign victims of illegal intermediation and labour exploitation, text in force from 2 December 2025](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art18ter!vig=). Accessed 10 Nov 2026.
-175. <a id="o175"></a>Ispettorato Nazionale del Lavoro. [Modulo INL 31: Richiesta di intervento ispettivo (Bangla)](https://ispettorato.gov.it/files/2025/02/INL-31-Modulo-richiesta-di-intervento-ispettivo-bengalese.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-176. <a id="o176"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 124/2004, art. 11 (conciliazione monocratica)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2004-04-23;124~art11!vig=). Accessed 10 Nov 2026.
-177. <a id="o177"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 124/2004, art. 12 (diffida accertativa)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2004-04-23;124~art12!vig=). Accessed 10 Nov 2026.
-178. <a id="o178"></a>Embassy of Bangladesh, Rome, 1 Dec 2021. [Expatriate Workplace Inspection](https://rome.mofa.gov.bd/pages/static-pages/6952668d35ce18e1c05a9ff3). Accessed 10 Nov 2026. Possibly outdated.
-179. <a id="o179"></a>Consulate General of Bangladesh, Milan, 2 Jul 2026. [Wage Earners' Welfare Board membership](https://drive.google.com/file/d/1VOR9lsIUsa_228Yv5_cbXJveUDXCVJ25/view). Accessed 10 Nov 2026.
-180. <a id="o180"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [Legge 604/1966, art. 6 (impugnazione del licenziamento)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1966-07-15;604~art6!vig=). Accessed 10 Nov 2026.
-181. <a id="o181"></a>Polizia di Stato, 8 Aug 2007. [Immigrati: per uscire dall'Italia basta la ricevuta postale](https://poliziadistato.it/articolo/pdf/378). Accessed 10 Nov 2026. Possibly outdated.
-182. <a id="o182"></a>Polizia di Stato, 31 Jul 2008. [Stranieri: per uscire dall'Italia basta la ricevuta postale](https://poliziadistato.it/articolo/pdf/10929). Accessed 10 Nov 2026. Possibly outdated.
-183. <a id="o183"></a>Embassy of Italy in Dhaka. [Check-list for RE-ENTRY visa](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Re-entry.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-184. <a id="o184"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 286/1998 art. 28, text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art28!vig=). Accessed 10 Nov 2026.
-185. <a id="o185"></a>VFS Global (Italy visa centre, Bangladesh). [Italy visa information Bangladesh: Family Re-Union, EU/EEA Citizen Family Member](https://visa.vfsglobal.com/one-pager/italy/bangladesh/english/). Accessed 10 Nov 2026. Undated: possibly outdated.
-186. <a id="o186"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 286/1998 art. 30, text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art30!vig=). Accessed 10 Nov 2026.
-187. <a id="o187"></a>Gazzetta Ufficiale della Repubblica Italiana, 15 Oct 2025. [Serie generale n. 240, 15 October 2025: DPCM 2 October 2025, programming of legal entry flows of foreign workers 2026-2028](https://www.gazzettaufficiale.it/eli/gu/2025/10/15/240/sg/pdf). Accessed 10 Nov 2026. Possibly outdated.
-188. <a id="o188"></a>Ministry of the Interior, Ministry of Labour, Ministry of Agriculture, Ministry of Tourism, 16 Oct 2025. [Joint circular no. 8047 of 16 October 2025 on the DPCM flussi 2026-2028](https://certifico.com/component/attachments/download/45821). Accessed 10 Nov 2026. Possibly outdated.
-189. <a id="o189"></a>Polizia di Stato, 1 Jul 2014. [Falsi documenti per immigrati, 8 arresti a Latina](https://poliziadistato.it/articolo/pdf/34588). Accessed 10 Nov 2026. Possibly outdated.
-190. <a id="o190"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 24, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art24!vig=). Accessed 10 Nov 2026.
-191. <a id="o191"></a>Osservatorio Interventi Tratta (Department for Equal Opportunities / Veneto Region). [Helpline 800 290 290](https://osservatoriointerventitratta.it/en/helpline-800-290-290/). Accessed 10 Nov 2026. Undated: possibly outdated.
-192. <a id="o192"></a>Ministry of Labour and Social Policies, 1 Jan 2026. [Lavoro domestico - tabella minimi retributivi - decorrenza 1 gennaio 2026](https://www.lavoro.gov.it/temi-e-priorita-rapporti-di-lavoro-e-relazioni-industriali/focus/tabella-lavoro-domestico-2026). Accessed 10 Nov 2026.
-193. <a id="o193"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 26, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art26!vig=). Accessed 10 Nov 2026.
-194. <a id="o194"></a>VFS Global (Italy visa centre, Bangladesh). [Check-list for Self-employment visa: consultants of existing companies](https://visa.vfsglobal.com/one-pager/Italy/Bangladesh/italian/pdf/checklist-for-selfemployment-new.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-195. <a id="o195"></a>Ministry of University and Research (MUR) / Ministry of Foreign Affairs, 2026. [Circolare: procedure per l'ingresso, il soggiorno, l'immatricolazione degli studenti internazionali 2026-2027 e 2027-2028](https://universitaly-private.cineca.it/uploads/universitaly-pubblico/Circolare_2026-2027_studenti_internazionali.pdf). Accessed 10 Nov 2026.
-196. <a id="o196"></a>Embassy of Italy in Dhaka, 10 Jun 2026. [Notice for Student Visa Applicants](https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/06/notice-for-student-visa-applicants/). Accessed 10 Nov 2026.
-197. <a id="o197"></a>Embassy of Italy in Dhaka, Jul 2026. [Check-list for study visa (university pre-enrolment)](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Study-University-pre-enrolment.pdf). Accessed 10 Nov 2026.
-198. <a id="o198"></a>Ministry of University and Research (MUR), Universitaly, Jun 2026. [FAQ sulla circolare studenti internazionali 2026-2028](https://universitaly-private.cineca.it/uploads/universitaly-pubblico/FAQ.pdf). Accessed 10 Nov 2026.
-199. <a id="o199"></a>Embassy of Italy in Dhaka, 30 Jun 2026. [Consular Services & Visas](https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/). Accessed 10 Nov 2026.
-200. <a id="o200"></a>CIMEA (Italian ENIC-NARIC centre). [Important notice: False CIMEA certificates](https://www.cimea-diplome.it/page-important-notice-false-cimea-certificate). Accessed 10 Nov 2026. Undated: possibly outdated.
-201. <a id="o201"></a>CIMEA (Italian ENIC-NARIC centre). [Comparability & Verification Service](https://cimea-diplome.it/page-comparability-verification-service). Accessed 10 Nov 2026. Undated: possibly outdated.
-202. <a id="o202"></a>Embassy of Italy in Dhaka (VFS Global). [Check-list for study visa (university pre-enrolment), VFS Global copy](https://www.vfsglobal.com/one-pager/italy/bangladesh/english/pdf/STUDY-VISA-University-pre-enrolment_updated.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-203. <a id="o203"></a>Embassy of Italy in Dhaka, Jul 2026. [Check-list for tourism visa](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Turism.pdf). Accessed 10 Nov 2026.
-204. <a id="o204"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 39-bis.1, version in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art39bis.1). Accessed 10 Nov 2026.
-205. <a id="o205"></a>Normattiva (Italian State), 10 Nov 2026. [D.P.R. 394/1999, art. 14, version in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1999-08-31;394~art14). Accessed 10 Nov 2026.
-206. <a id="o206"></a>Ispettorato Nazionale del Lavoro, 24 May 2022. [Nota n. 1074 del 24 maggio 2022: permesso di soggiorno per studio, attivita lavorativa, limiti](https://portist-int.ispettorato.gov.it/files/2023/01/INL-DCGiuridica-nota-24052022-permesso-soggiorno-per-studio-e-attivita-lavorativa.pdf). Accessed 10 Nov 2026. Possibly outdated.
-207. <a id="o207"></a>Ministry of University and Research (MUR), 24 Feb 2026. [Decreto Ministeriale n. 176 del 24 febbraio 2026: elenco dei Paesi particolarmente poveri a.a. 2026/2027](https://www.mur.gov.it/sites/default/files/2026-03/Decreto%20Ministeriale%20n.%20176%20del%2024-2-2026.pdf). Accessed 10 Nov 2026.
-208. <a id="o208"></a>Universita Vita-Salute San Raffaele, 2026. [Bando di concorso per i benefici per il diritto allo studio universitario a.a. 2026-2027](https://www.medicine.unisr.it/action/albo-documents/bando-di-concorso-per-l-assegnazione-dei-benefici-per-il-diritto-allo-studio-universitario---a.a.-2026-2027/79b392fb-0546-45b5-b1b5-3c14f11c1bd9.pdf). Accessed 10 Nov 2026.
-209. <a id="o209"></a>Embassy of Italy in Dhaka (VFS Global), 2019. [Guidelines for prospective Bangladeshi students, academic year 2019-2020](https://www.vfsglobal.com/one-pager/italy/bangladesh/consular-services/english/pdf/DOV_Guidelines.pdf). Accessed 10 Nov 2026. Possibly outdated.
-210. <a id="o210"></a>Ministry of Foreign Affairs of Italy (Embassy of Italy in Dhaka), Jun 2026. [Short-stay visa: rights and duties of foreign nationals](https://ambdhaka.esteri.it/wp-content/uploads/2026/06/Diritti-e-doveri-dello-straniero-allatto-dellingresso-in-Italia-C-in-ENG.pdf). Accessed 10 Nov 2026.
-211. <a id="o211"></a>Embassy of Italy in Dhaka, Jul 2026. [Check-list for business visa](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Business.pdf). Accessed 10 Nov 2026.
-212. <a id="o212"></a>Embassy of Italy in Dhaka, Jul 2026. [Check-list for medical treatment visa](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Medical-visa.pdf). Accessed 10 Nov 2026.
-213. <a id="o213"></a>European Commission (DG Migration and Home Affairs), 2025. [Visa statistics for consulates 2024](https://home-affairs.ec.europa.eu/document/download/6552447c-1d75-4f7c-bed6-1bd17a5d59f8_en?filename=2024-schengen-visa-statistics-consulates_en.xlsx). Accessed 10 Nov 2026. Possibly outdated.
-214. <a id="o214"></a>Ministry of Foreign Affairs of Italy. [Tabella per la determinazione dei mezzi di sussistenza (Wayback copy 19 Feb 2026)](https://www.esteri.it/it/servizi-consolari-e-visti/ingressosoggiornoinitalia/mezzi_finanziari/tabella_mezzi_sussistenza/). Accessed 10 Nov 2026. Undated: possibly outdated.
-215. <a id="o215"></a>European Commission (hosted by Embassy of Italy in Dhaka), 30 Aug 2017. [Annexes to Commission Implementing Decision C(2017) 5853: supporting documents for short-stay visas in Bangladesh](https://ambdhaka.esteri.it/wp-content/uploads/2026/06/Lista-armonizzata-Bangladesh-ENG.pdf). Accessed 10 Nov 2026. Possibly outdated.
-216. <a id="o216"></a>Embassy of Italy in Dhaka, 30 Jun 2026. [Where to apply for a visa](https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/). Accessed 10 Nov 2026.
-217. <a id="o217"></a>Embassy of Italy in Dhaka, 30 Jun 2026. [Cost for a visa and how to pay](https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/). Accessed 10 Nov 2026.
-218. <a id="o218"></a>Embassy of Italy in Dhaka, Jun 2026. [Notice (Schengen visa)](https://ambdhaka.esteri.it/wp-content/uploads/2026/06/Brief-Notice-to-be-Handed-to-Foreign-Nationals-C-pdf.pdf). Accessed 10 Nov 2026.
-219. <a id="o219"></a>Ministero dell'Interno (posted by a Prefettura), 1 Mar 2024. [Elenchi documentazione e modulistica per il rilascio del nulla osta al ricongiungimento familiare (modelli SM e GN)](https://prefettura.interno.gov.it/sites/default/files/3/2024-03/elenco_documenti_per_il_ricongiungimento.pdf). Accessed 10 Nov 2026. Possibly outdated.
-220. <a id="o220"></a>Roma Capitale. [Idoneita alloggiativa per immigrati](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF41416). Accessed 10 Nov 2026. Undated: possibly outdated.
-221. <a id="o221"></a>Prefettura di Reggio Emilia, 1 Dec 2023. [Family reunification (English guide)](https://prefettura.interno.gov.it/sites/default/files/98/2023-12/family_reunification.pdf). Accessed 10 Nov 2026. Possibly outdated.
-222. <a id="o222"></a>VFS Global (Italy visa centre, Bangladesh). [Check-list for Family Reunion Visa (older version, legalisation)](https://visa.vfsglobal.com/one-pager/Italy/Bangladesh/italian/pdf/Family-Reunion-New.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-223. <a id="o223"></a>VFS Global (Italy visa centre, Bangladesh), 2 Dec 2024. [Check-list for Family Reunion Visa (update 02/12/24, legalisation by MOFA and Embassy)](https://visa.vfsglobal.com/one-pager/italy/bangladesh/english/pdf/family_reunion_visa_checklist_new.pdf). Accessed 10 Nov 2026. Possibly outdated.
-224. <a id="o224"></a>HCCH (Hague Conference on Private International Law), 30 Mar 2025. [1961 Apostille Convention enters into force for Bangladesh](https://www.hcch.net/en/news-archive/details/?varevent=1060). Accessed 10 Nov 2026. Possibly outdated.
-225. <a id="o225"></a>Embassy of Italy in Dhaka, 19 May 2025. [Communiques on Family Reunion Visa of 13 and 19 May 2025 (transcribed from images)](https://ambdhaka.esteri.it/wp-content/uploads/2025/05/Comunicato-family-19.05.png). Accessed 10 Nov 2026. Possibly outdated.
-226. <a id="o226"></a>VFS Global (Italy visa centre, Bangladesh), 1 May 2025. [Check-list for Family Reunion EU Visa (May 2025)](https://visa.vfsglobal.com/one-pager/italy/bangladesh/english/pdf/family-eu-checklist-May-2025.pdf). Accessed 10 Nov 2026. Possibly outdated.
-227. <a id="o227"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 30/2007 art. 10 (residence card of family member of an EU citizen), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-06;30~art10!vig=). Accessed 10 Nov 2026.
-228. <a id="o228"></a>Normattiva (Italian State), 10 Nov 2026. [Law 91/1992 art. 5 (spouse of an Italian), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art5!vig=). Accessed 10 Nov 2026.
-229. <a id="o229"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 6, version in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art6). Accessed 10 Nov 2026.
-230. <a id="o230"></a>Embassy of Bangladesh, Rome. [FAQ: passport, birth/death certificate, attestation](https://rome.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a92b7). Accessed 10 Nov 2026. Undated: possibly outdated.
-231. <a id="o231"></a>Normattiva (Italian State), 10 Nov 2026. [DPR 396/2000 art. 30 (birth declaration), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2000-11-03;396~art30!vig=). Accessed 10 Nov 2026.
-232. <a id="o232"></a>Embassy of Bangladesh, Rome, 8 Jan 2026. [Consular fees (fee schedule)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rome-mofa/2026/0/22a6a916-16a3-4ee5-9438-36e3fd71ad8a.pdf). Accessed 10 Nov 2026.
-233. <a id="o233"></a>Consulate General of Bangladesh, Milan. [Consular services information (combined): documents for certificates, passports, power of attorney, sending a body home and Welfare Board membership](https://drive.google.com/file/d/1Z2T1oP8Kc0YSnMrhp99O_evhNd4pm-UG/view). Accessed 10 Nov 2026. Undated: possibly outdated.
-234. <a id="o234"></a>Embassy of Bangladesh, Rome, 1 Oct 2026. [FAQ (passport, birth and death certificates, attestation)](https://rome.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a92b7). Accessed 10 Nov 2026.
-235. <a id="o235"></a>Embassy of Bangladesh, Rome. [NVR (No Visa Required seal)](https://rome.mofa.gov.bd/pages/static-pages/6952667e35ce18e1c05a98ad). Accessed 10 Nov 2026. Undated: possibly outdated.
-236. <a id="o236"></a>Eurostat, 9 Nov 2026. [First instance decisions on asylum applications, quarterly (migr_asydcfstq): Bangladeshi citizens, Italy, 2025-Q1 to 2026-Q3](https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/migr_asydcfstq/Q.PER.BD.T.TOTAL..IT/?format=SDMX-CSV&startPeriod=2025-Q1). Accessed 10 Nov 2026.
-237. <a id="o237"></a>Eurostat, 9 Nov 2026. [First-time asylum applicants, monthly (migr_asyappctzm): Bangladeshi citizens, Italy, January 2025 to September 2026](https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/migr_asyappctzm/M.PER.BD.T.FRST.TOTAL.IT/?format=SDMX-CSV&startPeriod=2025-01). Accessed 10 Nov 2026.
-238. <a id="o238"></a>European Union (Official Journal), 26 Feb 2026. [Regulation (EU) 2026/464 establishing a list of safe countries of origin at Union level](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202600464). Accessed 10 Nov 2026.
-239. <a id="o239"></a>European Union Agency for Asylum (EUAA), 23 Jan 2026. [Situational Update No 24: Overview of the implementation of safe country concepts](https://www.euaa.europa.eu/sites/default/files/publications/2026-01/2026_January_safe_country_concept_EN.pdf). Accessed 10 Nov 2026.
-240. <a id="o240"></a>EUR-Lex (Publications Office of the EU), 22 May 2024. [Regulation (EU) 2024/1348 establishing a common procedure for international protection (Asylum Procedure Regulation), excerpts](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401348). Accessed 10 Nov 2026. Possibly outdated.
-241. <a id="o241"></a>Gazzetta Ufficiale (copy hosted by the Milan Bar), 12 Jun 2026. [Decree-Law 100 of 12 June 2026: urgent measures on justice and implementing the EU Pact on Migration and Asylum (GU 134, 12 June 2026)](https://www.ordineavvocatimilano.it/media/news/GIUGNO%202026/DL_100-2026_GU.pdf). Accessed 10 Nov 2026.
-242. <a id="o242"></a>Normattiva (Italian Government), 8 Aug 2026. [Decree-Law 100 of 12 June 2026, coordinated text after conversion by Law 145 of 7 August 2026](https://www.normattiva.it/eli/id/2026/08/08/26A04115/CONSOLIDATED). Accessed 10 Nov 2026.
-243. <a id="o243"></a>Court of Justice of the European Union, 1 Aug 2025. [Press release 103/25: Judgment in Joined Cases C-758/24 Alace and C-759/24 Canpelli](https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-08/cp250103en.pdf). Accessed 10 Nov 2026. Possibly outdated.
-244. <a id="o244"></a>Ministry of the Interior, National Commission for the Right of Asylum, 20 Feb 2026. [Operational guidelines for Territorial Commissions No 4: rights and duties of the applicant](https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2026-03/LINEE%20GUIDA%20N%204%20ON-LINE%2028%20pp%2020%20febbraio.pdf). Accessed 10 Nov 2026.
-245. <a id="o245"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 12 Jun 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 14 (esecuzione dell'espulsione)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art14). Accessed 10 Nov 2026.
-246. <a id="o246"></a>Normattiva (Italian Government), 10 Nov 2026. [Legislative Decree 142/2015 (Reception Decree), Article 1, text in force](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-08-18;142~art1). Accessed 10 Nov 2026.
-247. <a id="o247"></a>Normattiva (Italian Government), 10 Nov 2026. [Legislative Decree 142/2015 (Reception Decree), Article 22: work and training, text in force](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-08-18;142~art22). Accessed 10 Nov 2026.
-248. <a id="o248"></a>Ministry of the Interior (Dipartimento per le libertà civili e l'immigrazione), 31 Dec 2024. [Cruscotto statistico giornaliero, data to 31 December 2024](https://immigrazione.it/docs/2025/cruscotto-statistico-giornaliero-31-dicembre-2024.pdf). Accessed 10 Nov 2026. Possibly outdated.
-249. <a id="o249"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 11 Dec 2024. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 10-bis](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art10bis). Accessed 10 Nov 2026. Possibly outdated.
-250. <a id="o250"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 24 Apr 2017. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 35](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art35). Accessed 10 Nov 2026. Possibly outdated.
-251. <a id="o251"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 4 Jun 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 22](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art22). Accessed 10 Nov 2026.
-252. <a id="o252"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 12 Jun 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 13 (espulsione amministrativa)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art13). Accessed 10 Nov 2026.
-253. <a id="o253"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 25 Apr 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 14-ter (programmi di rimpatrio assistito)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art14ter). Accessed 10 Nov 2026.
-254. <a id="o254"></a>Embassy of Italy in Dhaka, 6 May 2025. [Joint Press Statement: visit to Bangladesh of the Minister of the Interior of Italy, Matteo Piantedosi](https://ambdhaka.esteri.it/wp-content/uploads/2025/05/Joint-Press-Statement.pdf). Accessed 10 Nov 2026. Possibly outdated.
-255. <a id="o255"></a>Ministry of the Interior (Dipartimento per le libertà civili e l'immigrazione), 27 Mar 2025. [The Assisted Voluntary Return](https://libertaciviliimmigrazione.dlci.interno.gov.it/temi/assisted-voluntary-return). Accessed 10 Nov 2026. Possibly outdated.
-256. <a id="o256"></a>Ministry of the Interior, Department for Civil Liberties and Immigration (Central Directorate for Civil Services for Immigration and Asylum), 28 May 2026. [Decree of 28 May 2026 extending the FAMI 2021-2027 system action for assisted voluntary return and reintegration (RVA&R) run by IOM](https://www.interno.gov.it/ (assisted voluntary return 2026 page, saved by team)). Accessed 10 Nov 2026.
-257. <a id="o257"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 20 Jun 2026. [Decreto-legge 24 aprile 2026, n. 55: Disposizioni urgenti in materia di rimpatri volontari assistiti](https://www.normattiva.it/eli/id/2026/04/24/26G00081/CONSOLIDATED/20260620). Accessed 10 Nov 2026.
-258. <a id="o258"></a>Ministry of the Interior (Dipartimento per le libertà civili e l'immigrazione), 27 Mar 2025. [Chi può accedere alla misura del RVA&R](https://libertaciviliimmigrazione.dlci.interno.gov.it/temi/chi-puo-accedere-alla-misura-del-rvar). Accessed 10 Nov 2026. Possibly outdated.
-259. <a id="o259"></a>Banca d'Italia. [Albi ed elenchi di vigilanza](https://www.bancaditalia.it/compiti/vigilanza/albi-elenchi/index.html). Accessed 10 Nov 2026. Undated: possibly outdated.
-260. <a id="o260"></a>Finance Division, Ministry of Finance, Bangladesh, 1 Jun 2026. [National Budget Speech FY2026-27](https://customs.gov.bd/files/BudgetSpeech_2026_2027_E.pdf). Accessed 10 Nov 2026.
-261. <a id="o261"></a>Banca d'Italia, 4 Aug 2026. [Basic payment account (conto di base): supervisory guidance on banks' conduct](https://www.bancaditalia.it (Conto di pagamento con caratteristiche di base: supervisory guidance, 2026)). Accessed 10 Nov 2026.
-262. <a id="o262"></a>Arbitro Bancario Finanziario / Banca d'Italia (guide distributed by Poste Italiane). [ABF in parole semplici](https://www.poste.it/resources/bancoposta/pdf/trasparenza/guida_arbitro_finanziario.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
-263. <a id="o263"></a>INPS (copy hosted by informazionefiscale.it), 26 Feb 2025. [Messaggio n. 698 del 26-02-2025: detrazioni per carichi di famiglia (Legge 207/2024)](https://informazionefiscale.it/IMG/pdf/15929_messaggio-numero-698-del-26-02-2025.pdf). Accessed 10 Nov 2026. Possibly outdated.
-264. <a id="o264"></a>Normattiva (Italian State legislation portal), 25 Sep 2026. [Income Tax Code (DPR 917/1986), art. 12: deductions for family dependants, text in force 12 August to 31 December 2026](https://www.normattiva.it/atto/caricaDettaglioAtto (TUIR, DPR 917/1986, art. 12)). Accessed 10 Nov 2026.
-265. <a id="o265"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 25 Sep 2026. [TUIR (DPR 917/1986) art. 12, text in force from 1 January 2027](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.presidente.repubblica:1986-12-22;917~art12). Accessed 10 Nov 2026.
-266. <a id="o266"></a>Embassy of Bangladesh, Rome, 1 Dec 2021. [Repatriation of Dead Body](https://rome.mofa.gov.bd/pages/static-pages/6952669e35ce18e1c05aa658). Accessed 10 Nov 2026. Possibly outdated.
-267. <a id="o267"></a>Consulate General of Bangladesh, Milan, 2 Jul 2026. [Rules for sending a body home (nulla osta)](https://drive.google.com/file/d/1s_-lKunEqwqzAoCtAq5I8Bg4mWBZgdKB/view). Accessed 10 Nov 2026.
-268. <a id="o268"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 10 Nov 2026.
-269. <a id="o269"></a>Consulate General of Bangladesh, Milan, 5 Nov 2026. [Wage Earners Welfare Board Membership Registration](https://milan.mofa.gov.bd/pages/static-pages/wage-earners-welfare-board-membership-registration-ea69d1-6952668735ce18e1c05a9d12). Accessed 10 Nov 2026.
-270. <a id="o270"></a>Wage Earners' Welfare Board, 1 Jan 2026. [Notice to migrant workers on insurance (image) (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/1/765079f5-04a8-4db9-ad33-031a1ba2d2eb.jpg). Accessed 7 Nov 2026.
-271. <a id="o271"></a>European Union (Your Europe). [Rules for travelling with cash when entering or leaving the EU](https://europa.eu/youreurope/citizens/travel/carry/carrying-cash/index_en.htm). Accessed 10 Nov 2026. Undated: possibly outdated.
-272. <a id="o272"></a>Agenzia delle Dogane e dei Monopoli, 7 May 2024. [Circolare 12/2024 on cash entering and leaving Italy](https://www.adm.gov.it/portale/documents/20182/153447511/DOG-c-12-07052024.pdf/0ae342f1-47ea-cec2-eba9-96a98393d6a1). Accessed 10 Nov 2026. Possibly outdated.
-273. <a id="o273"></a>Hazrat Shahjalal International Airport (Customs House, Dhaka). [Customs, HSIA (baggage rules for passengers)](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 10 Nov 2026. Undated: possibly outdated.
-274. <a id="o274"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 10 Nov 2026.
-275. <a id="o275"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 10 Nov 2026.
-276. <a id="o276"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 10 Nov 2026.
-277. <a id="o277"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 10 Nov 2026.
-278. <a id="o278"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 10 Nov 2026.
-279. <a id="o279"></a>Consulate General of Bangladesh, Milan, 18 Jul 2023. [Address](https://milan.mofa.gov.bd/pages/static-pages/695266b235ce18e1c05aad4f). Accessed 10 Nov 2026. Possibly outdated.
-280. <a id="o280"></a>Embassy of Bangladesh, Rome, 26 Feb 2026. [Honorary Consuls](https://rome.mofa.gov.bd/pages/static-pages/6952669335ce18e1c05aa254). Accessed 10 Nov 2026.
-281. <a id="o281"></a>Consulate General of Bangladesh, Milan, 10 Nov 2026. [Home page](https://milan.mofa.gov.bd/). Accessed 10 Nov 2026.
-282. <a id="o282"></a>Consulate General of Bangladesh, Milan, 2 Jul 2026. [Passport information](https://drive.google.com/file/d/1kGTKIhmXvX-MOHXNJtXWnCNXSHa4FNMZ/view). Accessed 10 Nov 2026.
-283. <a id="o283"></a>Embassy of Bangladesh, Rome, 21 Aug 2025. [E-passport application instructions](https://rome.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a92be). Accessed 10 Nov 2026. Possibly outdated.
-284. <a id="o284"></a>Embassy of Bangladesh, Rome, 7 Feb 2024. [Documents required for NID](https://rome.mofa.gov.bd/pages/static-pages/695266a135ce18e1c05aa740). Accessed 10 Nov 2026. Possibly outdated.
-285. <a id="o285"></a>Consulate General of Bangladesh, Milan, 2 Jul 2026. [Power of attorney](https://drive.google.com/file/d/1L9ws1UXrhC9mcvHLBQBtE7OGgF75JPWG/view). Accessed 10 Nov 2026.
-286. <a id="o286"></a>Consulate General of Bangladesh, Milan, 14 Jan 2022. [No-income certificate (to appoint an Italian lawyer)](https://milan.mofa.gov.bd/pages/static-pages/6952667135ce18e1c05a920d). Accessed 10 Nov 2026. Possibly outdated.
-287. <a id="o287"></a>Embassy of Bangladesh, Rome, 20 Sep 2022. [Office Hours](https://rome.mofa.gov.bd/pages/static-pages/6952667b35ce18e1c05a9768). Accessed 10 Nov 2026. Possibly outdated.
-288. <a id="o288"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 May 2025. [Office address](https://probashi.gov.bd/pages/static-pages/694032ef35ce18e1c05646cf). Accessed 10 Nov 2026. Possibly outdated.
-289. <a id="o289"></a>Wage Earners' Welfare Board, 16 Sep 2026. [Citizen's Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 10 Nov 2026.
+116. <a id="o116"></a>Ministry of Foreign Affairs of Italy. [Visa refusal](https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/diniego_visto/). Accessed 10 Nov 2026. Undated: possibly outdated.
+117. <a id="o117"></a>Bureau of Manpower, Employment and Training (BMET), 11 Oct 2026. [List of BIMT, IMTs and TTCs](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6). Accessed 10 Nov 2026.
+118. <a id="o118"></a>Bureau of Manpower, Employment and Training (BMET). [PDO certificate download](https://training.oep.gov.bd/pdo-certificate). Accessed 10 Nov 2026. Undated: possibly outdated.
+119. <a id="o119"></a>Bureau of Manpower, Employment and Training (BMET), 24 Jun 2021. [Pre-departure training](https://bmet.gov.bd/pages/static-pages/6922e04f933eb65569e26705). Accessed 10 Nov 2026. Possibly outdated.
+120. <a id="o120"></a>Wage Earners' Welfare Board. [Membership / BMET clearance check (portal)](https://portal.wewb.gov.bd/bmet-wewbm-check). Accessed 10 Nov 2026. Undated: possibly outdated.
+121. <a id="o121"></a>Embassy of Bangladesh, Rome, 4 Dec 2025. [Address and contact](https://rome.mofa.gov.bd/pages/static-pages/695266a235ce18e1c05aa7e0). Accessed 10 Nov 2026. Possibly outdated.
+122. <a id="o122"></a>Polizia di Stato. [Il rilascio del permesso di soggiorno](https://poliziadistato.it/articolo/pdf/225). Accessed 10 Nov 2026. Undated: possibly outdated.
+123. <a id="o123"></a>Agenzia delle Entrate, 8 Mar 2023. [Tax code for foreign nationals (mini guide, English)](https://www.agenziaentrate.gov.it/portale/documents/20143/233505/Folder_CodiceFiscaleStranieri_ING.pdf/23b9c5b2-4713-155c-9e18-07e60798dbfa?t=1682082532628). Accessed 10 Nov 2026. Possibly outdated.
+124. <a id="o124"></a>Agenzia delle Entrate. [Mini guida codice fiscale per stranieri (page with the guide in 17 languages)](https://www.agenziaentrate.gov.it/portale/mini-guida-codice-fiscale-per-stranieri). Accessed 10 Nov 2026. Undated: possibly outdated.
+125. <a id="o125"></a>Polizia di Stato, Questura di Treviso (Ufficio Immigrazione), 16 May 2024. [Documenti per il primo rilascio del permesso di soggiorno elettronico tramite kit postale](https://questure.poliziadistato.it/statics/03/3_rilascio_ps_elettronici__kit_-postale_maggio_24.pdf?lang=it). Accessed 10 Nov 2026. Possibly outdated.
+126. <a id="o126"></a>Normattiva, 10 Nov 2026. [D.P.R. 14 settembre 2011, n. 179 (Regolamento sull'accordo di integrazione), art. 1, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-09-14;179!vig=). Accessed 10 Nov 2026.
+127. <a id="o127"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 4-bis (Accordo di integrazione), text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art4bis!vig=). Accessed 10 Nov 2026.
+128. <a id="o128"></a>Normattiva, 10 Nov 2026. [D.P.R. 179/2011 (accordo di integrazione), art. 2, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-09-14;179~art2!vig=). Accessed 10 Nov 2026.
+129. <a id="o129"></a>Normattiva, 10 Nov 2026. [D.P.R. 179/2011 (accordo di integrazione), art. 6, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-09-14;179~art6!vig=). Accessed 10 Nov 2026.
+130. <a id="o130"></a>Normattiva, 10 Nov 2026. [D.P.R. 179/2011 (accordo di integrazione), art. 3, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-09-14;179~art3!vig=). Accessed 10 Nov 2026.
+131. <a id="o131"></a>Normattiva, 10 Nov 2026. [D.P.R. 179/2011 (accordo di integrazione), art. 5, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:2011-09-14;179~art5!vig=). Accessed 10 Nov 2026.
+132. <a id="o132"></a>Ministry of Health (Italy), 23 Dec 2024. [Assistenza ai cittadini dei Paesi extra UE in Italia](https://www.salute.gov.it/new/it/tema/assistenza-sanitaria-paesi-extra-ue/assistenza-ai-cittadini-dei-paesi-extra-ue-italia/). Accessed 10 Nov 2026. Possibly outdated.
+133. <a id="o133"></a>Prefettura di Udine (Ministry of the Interior), Mar 2024. [Integration agreement between the foreigner and the Italian State (DPR 179/2011)](https://prefettura.interno.gov.it/sites/default/files/13/2024-04/accordo_di_integrazione.docx). Accessed 10 Nov 2026. Possibly outdated.
+134. <a id="o134"></a>Roma Capitale, 21 May 2024. [Iscrizione anagrafica cittadini extra comunitari](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF33606). Accessed 10 Nov 2026. Possibly outdated.
+135. <a id="o135"></a>Prefettura di Ascoli Piceno (Ministry of the Interior), Jan 2024. [Family reunification guide (vademecum): requirements, documents and procedure](https://prefettura.interno.gov.it/sites/default/files/31/2024-01/vademecum_ricongiungimenti_familiari.docx). Accessed 10 Nov 2026. Possibly outdated.
+136. <a id="o136"></a>Roma Capitale, 21 May 2024. [Iscrizione anagrafica: come presentare richiesta](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF33606&pagina=4). Accessed 10 Nov 2026. Possibly outdated.
+137. <a id="o137"></a>Comune di Milano. [Dichiarazione di residenza, Allegato A: documentazione per l'iscrizione anagrafica di cittadini di Stati non UE](https://www.comune.milano.it/documents/20118/42443/Elenco+documenti+per+persone+provenienti+da+Paesi+extraUE.pdf/f59656a6-d8aa-7960-fc88-60daf732aeb3?version=1.0&t=1743091608057&download=true). Accessed 10 Nov 2026. Undated: possibly outdated.
+138. <a id="o138"></a>Comune di Milano, 27 Jul 2026. [Cambio di residenza per persone straniere provenienti dall'estero](https://www.comune.milano.it/servizi/anagrafe/cambio-di-residenza-per-persone-straniere-provenienti-dall-estero). Accessed 10 Nov 2026.
+139. <a id="o139"></a>Comune di Milano, 16 Jun 2026. [Modulistica: richiesta di residenza per persone straniere provenienti dall'estero](https://www.comune.milano.it/servizi/anagrafe/richiesta-di-residenza-per-persone-straniere-provenienti-dall-estero/modulistica-richiesta-di-residenza-per-persone-straniere-provenienti-dall-estero). Accessed 10 Nov 2026.
+140. <a id="o140"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 34 (health service enrolment), text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art34!vig=). Accessed 10 Nov 2026.
+141. <a id="o141"></a>AUSL di Modena (local health authority). [Modulo di iscrizione al SSN e scelta del medico per cittadini stranieri non UE](https://www.ausl.mo.it/come-fare-per/scelta-del-medico-o-pediatra-e-iscrizione-al-ssn-per-cittadini-stranieri/allegati/modulo-di-iscrizione-al-ssn-e-scelta-del-medico-e-del-pediatra-per-cittadini-stranieri-che-provengono-da-paesi-che-non-appartengono-allue/@@download/file/141.%20Modulo%20autocertificazione%20per%20iscriversi%20al%20SSN%20e%20scelta%20del%20medico%20e%20del%20pediatra%20nel%20territorio%20dell%27AUSL%20di%20Modena%20per%20cittadini%20stranieri.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+142. <a id="o142"></a>ASL Roma 1 (local health authority). [Assistenza sanitaria ai cittadini non comunitari](https://www.aslroma1.it/assistenza-sanitaria-ai-cittadini-extracomunitari). Accessed 10 Nov 2026. Undated: possibly outdated.
+143. <a id="o143"></a>Istituto Superiore di Sanita and Ministry of Health (Italy), 31 Dec 2013. [L'accesso alle cure della persona straniera: indicazioni operative](https://www.aslroma3.it/wp-content/uploads/2020/08/C_17_opuscoliPoster_199_allegato.pdf). Accessed 10 Nov 2026. Possibly outdated.
+144. <a id="o144"></a>Roma Capitale, 3 Jun 2026. [Carta d'identita (maggiorenni): destinatari del servizio](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF36126&pagina=3). Accessed 10 Nov 2026.
+145. <a id="o145"></a>Roma Capitale, 3 Jun 2026. [Carta d'identita (maggiorenni): descrizione del servizio](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF36126). Accessed 10 Nov 2026.
+146. <a id="o146"></a>Roma Capitale, 3 Jun 2026. [Carta d'identita (maggiorenni): tempi di risposta e costi](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF36126&pagina=5). Accessed 10 Nov 2026.
+147. <a id="o147"></a>CNEL (Consiglio Nazionale dell'Economia e del Lavoro), 31 Oct 2026. [Archive of national collective agreements filed at CNEL: private-sector CCNLs in force, updated 31 October 2026](https://www.cnel.it (archive of national collective agreements: list of CCNL in force and extended)). Accessed 10 Nov 2026.
+148. <a id="o148"></a>Ispettorato Nazionale del Lavoro. [Modulo INL 31: Richiesta di intervento ispettivo / Request for inspection (English)](https://ispettorato.gov.it/files/2025/02/INL-31-Modulo-richiesta-di-intervento-ispettivo-inglese.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+149. <a id="o149"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 66/2003, art. 3 (orario normale)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art3!vig=). Accessed 10 Nov 2026.
+150. <a id="o150"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 66/2003, art. 4 (durata massima)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art4!vig=). Accessed 10 Nov 2026.
+151. <a id="o151"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 66/2003, art. 7 (riposo giornaliero)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art7!vig=). Accessed 10 Nov 2026.
+152. <a id="o152"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 66/2003, art. 9 (riposo settimanale)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art9!vig=). Accessed 10 Nov 2026.
+153. <a id="o153"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 66/2003, art. 10 (ferie annuali)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art10!vig=). Accessed 10 Nov 2026.
+154. <a id="o154"></a>INPS, 21 Sep 2026. [Indennita di malattia e visite mediche di controllo](https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit--di-malattia-e-visite-mediche-di-controllo.html). Accessed 10 Nov 2026.
+155. <a id="o155"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.P.R. 1124/1965 (assicurazione infortuni INAIL), art. 52](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1965-06-30;1124~art52!vig=). Accessed 10 Nov 2026.
+156. <a id="o156"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.P.R. 1124/1965 (assicurazione infortuni INAIL), art. 68](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1965-06-30;1124~art68!vig=). Accessed 10 Nov 2026.
+157. <a id="o157"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [Codice civile, art. 2120 (trattamento di fine rapporto)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2120!vig=). Accessed 10 Nov 2026.
+158. <a id="o158"></a>INPS, 12 Jun 2026. [Trattamenti pensionistici ai lavoratori stranieri rimpatriati](https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.trattamenti-pensionistici-ai-lavoratori-stranieri-rimpatriati-50629.trattamenti-pensionistici-ai-lavoratori-stranieri-rimpatriati.html). Accessed 10 Nov 2026.
+159. <a id="o159"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 9, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art9!vig=). Accessed 10 Nov 2026.
+160. <a id="o160"></a>INPS, 20 Oct 2026. [Assegno sociale](https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.assegno-sociale-50184.assegno-sociale.html). Accessed 10 Nov 2026.
+161. <a id="o161"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 286/1998 art. 31, text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art31!vig=). Accessed 10 Nov 2026.
+162. <a id="o162"></a>Prefettura di Firenze, 29 Oct 2026. [F.A.Q. Cittadinanza](https://prefettura.interno.gov.it/it/prefetture/firenze/faq-cittadinanza). Accessed 10 Nov 2026.
+163. <a id="o163"></a>Ministero dell'Interno, Dipartimento Liberta Civili e Immigrazione, 11 Nov 2024. [Concessione della cittadinanza italiana per residenza (art. 9 legge 91/1992)](https://libertaciviliimmigrazione.dlci.interno.gov.it/temi/concessione-della-cittadinanza-italiana-residenza-sul-territorio-italiano-ai-sensi-dellart-9). Accessed 10 Nov 2026. Possibly outdated.
+164. <a id="o164"></a>Ministero dell'Interno. [Cittadinanza](https://www.interno.gov.it/it/temi/cittadinanza-e-altri-diritti-civili/cittadinanza). Accessed 10 Nov 2026. Undated: possibly outdated.
+165. <a id="o165"></a>Normattiva (Italian State), 10 Nov 2026. [Law 91/1992 art. 9.1 (Italian language B1), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art9.1!vig=). Accessed 10 Nov 2026.
+166. <a id="o166"></a>Normattiva (Italian State), 10 Nov 2026. [Law 91/1992 art. 9-bis (EUR 250 fee), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art9bis!vig=). Accessed 10 Nov 2026.
+167. <a id="o167"></a>Normattiva (Italian State), 10 Nov 2026. [Law 91/1992 art. 9-ter (time limit), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art9ter!vig=). Accessed 10 Nov 2026.
+168. <a id="o168"></a>Normattiva (Italian State), 10 Nov 2026. [Law 91/1992 art. 4, text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art4!vig=). Accessed 10 Nov 2026.
+169. <a id="o169"></a>Consulate General of Bangladesh, Milan, 16 Jan 2022. [Jail Visit](https://milan.mofa.gov.bd/pages/static-pages/6952667835ce18e1c05a95e4). Accessed 10 Nov 2026. Possibly outdated.
+170. <a id="o170"></a>Consulate General of Bangladesh, Milan, 16 Jan 2022. [Legal Services](https://milan.mofa.gov.bd/pages/static-pages/6952667835ce18e1c05a95cc). Accessed 10 Nov 2026. Possibly outdated.
+171. <a id="o171"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.P.R. 309/1990 (Testo Unico stupefacenti), art. 73](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1990-10-09;309~art73!vig=). Accessed 10 Nov 2026.
+172. <a id="o172"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.P.R. 309/1990 (Testo Unico stupefacenti), art. 75](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1990-10-09;309~art75!vig=). Accessed 10 Nov 2026.
+173. <a id="o173"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 4](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art4!vig=). Accessed 10 Nov 2026.
+174. <a id="o174"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 16](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art16!vig=). Accessed 10 Nov 2026.
+175. <a id="o175"></a>Normattiva (Italian State legislation portal), 2 Dec 2025. [D.Lgs. 286/1998, Art. 18-ter Permit for foreign victims of illegal intermediation and labour exploitation, text in force from 2 December 2025](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art18ter!vig=). Accessed 10 Nov 2026. Possibly outdated.
+176. <a id="o176"></a>Ispettorato Nazionale del Lavoro. [Modulo INL 31: Richiesta di intervento ispettivo (Bangla)](https://ispettorato.gov.it/files/2025/02/INL-31-Modulo-richiesta-di-intervento-ispettivo-bengalese.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+177. <a id="o177"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 124/2004, art. 11 (conciliazione monocratica)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2004-04-23;124~art11!vig=). Accessed 10 Nov 2026.
+178. <a id="o178"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [D.Lgs. 124/2004, art. 12 (diffida accertativa)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2004-04-23;124~art12!vig=). Accessed 10 Nov 2026.
+179. <a id="o179"></a>Embassy of Bangladesh, Rome, 1 Dec 2021. [Expatriate Workplace Inspection](https://rome.mofa.gov.bd/pages/static-pages/6952668d35ce18e1c05a9ff3). Accessed 10 Nov 2026. Possibly outdated.
+180. <a id="o180"></a>Consulate General of Bangladesh, Milan, 2 Jul 2026. [Wage Earners' Welfare Board membership](https://drive.google.com/file/d/1VOR9lsIUsa_228Yv5_cbXJveUDXCVJ25/view). Accessed 10 Nov 2026.
+181. <a id="o181"></a>Normattiva (Gazzetta Ufficiale), 10 Nov 2026. [Legge 604/1966, art. 6 (impugnazione del licenziamento)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1966-07-15;604~art6!vig=). Accessed 10 Nov 2026.
+182. <a id="o182"></a>Polizia di Stato, 8 Aug 2007. [Immigrati: per uscire dall'Italia basta la ricevuta postale](https://poliziadistato.it/articolo/pdf/378). Accessed 10 Nov 2026. Possibly outdated.
+183. <a id="o183"></a>Polizia di Stato, 31 Jul 2008. [Stranieri: per uscire dall'Italia basta la ricevuta postale](https://poliziadistato.it/articolo/pdf/10929). Accessed 10 Nov 2026. Possibly outdated.
+184. <a id="o184"></a>Embassy of Italy in Dhaka. [Check-list for RE-ENTRY visa](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Re-entry.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+185. <a id="o185"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 286/1998 art. 28, text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art28!vig=). Accessed 10 Nov 2026.
+186. <a id="o186"></a>VFS Global (Italy visa centre, Bangladesh). [Italy visa information Bangladesh: Family Re-Union, EU/EEA Citizen Family Member](https://visa.vfsglobal.com/one-pager/italy/bangladesh/english/). Accessed 10 Nov 2026. Undated: possibly outdated.
+187. <a id="o187"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 286/1998 art. 30, text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art30!vig=). Accessed 10 Nov 2026.
+188. <a id="o188"></a>Gazzetta Ufficiale della Repubblica Italiana, 15 Oct 2025. [Serie generale n. 240, 15 October 2025: DPCM 2 October 2025, programming of legal entry flows of foreign workers 2026-2028](https://www.gazzettaufficiale.it/eli/gu/2025/10/15/240/sg/pdf). Accessed 10 Nov 2026. Possibly outdated.
+189. <a id="o189"></a>Ministry of the Interior, Ministry of Labour, Ministry of Agriculture, Ministry of Tourism, 16 Oct 2025. [Joint circular no. 8047 of 16 October 2025 on the DPCM flussi 2026-2028](https://certifico.com/component/attachments/download/45821). Accessed 10 Nov 2026. Possibly outdated.
+190. <a id="o190"></a>Polizia di Stato, 1 Jul 2014. [Falsi documenti per immigrati, 8 arresti a Latina](https://poliziadistato.it/articolo/pdf/34588). Accessed 10 Nov 2026. Possibly outdated.
+191. <a id="o191"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 24, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art24!vig=). Accessed 10 Nov 2026.
+192. <a id="o192"></a>Osservatorio Interventi Tratta (Department for Equal Opportunities / Veneto Region). [Helpline 800 290 290](https://osservatoriointerventitratta.it/en/helpline-800-290-290/). Accessed 10 Nov 2026. Undated: possibly outdated.
+193. <a id="o193"></a>Ministry of Labour and Social Policies, 1 Jan 2026. [Lavoro domestico - tabella minimi retributivi - decorrenza 1 gennaio 2026](https://www.lavoro.gov.it/temi-e-priorita-rapporti-di-lavoro-e-relazioni-industriali/focus/tabella-lavoro-domestico-2026). Accessed 10 Nov 2026.
+194. <a id="o194"></a>Normattiva, 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 26, text in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art26!vig=). Accessed 10 Nov 2026.
+195. <a id="o195"></a>VFS Global (Italy visa centre, Bangladesh). [Check-list for Self-employment visa: consultants of existing companies](https://visa.vfsglobal.com/one-pager/Italy/Bangladesh/italian/pdf/checklist-for-selfemployment-new.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+196. <a id="o196"></a>Ministry of University and Research (MUR) / Ministry of Foreign Affairs, 2026. [Circolare: procedure per l'ingresso, il soggiorno, l'immatricolazione degli studenti internazionali 2026-2027 e 2027-2028](https://universitaly-private.cineca.it/uploads/universitaly-pubblico/Circolare_2026-2027_studenti_internazionali.pdf). Accessed 10 Nov 2026.
+197. <a id="o197"></a>Embassy of Italy in Dhaka, 10 Jun 2026. [Notice for Student Visa Applicants](https://ambdhaka.esteri.it/en/news/dall_ambasciata/2026/06/notice-for-student-visa-applicants/). Accessed 10 Nov 2026.
+198. <a id="o198"></a>Embassy of Italy in Dhaka, Jul 2026. [Check-list for study visa (university pre-enrolment)](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Study-University-pre-enrolment.pdf). Accessed 10 Nov 2026.
+199. <a id="o199"></a>Ministry of University and Research (MUR), Universitaly, Jun 2026. [FAQ sulla circolare studenti internazionali 2026-2028](https://universitaly-private.cineca.it/uploads/universitaly-pubblico/FAQ.pdf). Accessed 10 Nov 2026.
+200. <a id="o200"></a>Embassy of Italy in Dhaka, 30 Jun 2026. [Consular Services & Visas](https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/). Accessed 10 Nov 2026.
+201. <a id="o201"></a>CIMEA (Italian ENIC-NARIC centre). [Important notice: False CIMEA certificates](https://www.cimea-diplome.it/page-important-notice-false-cimea-certificate). Accessed 10 Nov 2026. Undated: possibly outdated.
+202. <a id="o202"></a>CIMEA (Italian ENIC-NARIC centre). [Comparability & Verification Service](https://cimea-diplome.it/page-comparability-verification-service). Accessed 10 Nov 2026. Undated: possibly outdated.
+203. <a id="o203"></a>Embassy of Italy in Dhaka (VFS Global). [Check-list for study visa (university pre-enrolment), VFS Global copy](https://www.vfsglobal.com/one-pager/italy/bangladesh/english/pdf/STUDY-VISA-University-pre-enrolment_updated.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+204. <a id="o204"></a>Embassy of Italy in Dhaka, Jul 2026. [Check-list for tourism visa](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Turism.pdf). Accessed 10 Nov 2026.
+205. <a id="o205"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 39-bis.1, version in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art39bis.1). Accessed 10 Nov 2026.
+206. <a id="o206"></a>Normattiva (Italian State), 10 Nov 2026. [D.P.R. 394/1999, art. 14, version in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1999-08-31;394~art14). Accessed 10 Nov 2026.
+207. <a id="o207"></a>Ispettorato Nazionale del Lavoro, 24 May 2022. [Nota n. 1074 del 24 maggio 2022: permesso di soggiorno per studio, attivita lavorativa, limiti](https://portist-int.ispettorato.gov.it/files/2023/01/INL-DCGiuridica-nota-24052022-permesso-soggiorno-per-studio-e-attivita-lavorativa.pdf). Accessed 10 Nov 2026. Possibly outdated.
+208. <a id="o208"></a>Ministry of University and Research (MUR), 24 Feb 2026. [Decreto Ministeriale n. 176 del 24 febbraio 2026: elenco dei Paesi particolarmente poveri a.a. 2026/2027](https://www.mur.gov.it/sites/default/files/2026-03/Decreto%20Ministeriale%20n.%20176%20del%2024-2-2026.pdf). Accessed 10 Nov 2026.
+209. <a id="o209"></a>Universita Vita-Salute San Raffaele, 2026. [Bando di concorso per i benefici per il diritto allo studio universitario a.a. 2026-2027](https://www.medicine.unisr.it/action/albo-documents/bando-di-concorso-per-l-assegnazione-dei-benefici-per-il-diritto-allo-studio-universitario---a.a.-2026-2027/79b392fb-0546-45b5-b1b5-3c14f11c1bd9.pdf). Accessed 10 Nov 2026.
+210. <a id="o210"></a>Embassy of Italy in Dhaka (VFS Global), 2019. [Guidelines for prospective Bangladeshi students, academic year 2019-2020](https://www.vfsglobal.com/one-pager/italy/bangladesh/consular-services/english/pdf/DOV_Guidelines.pdf). Accessed 10 Nov 2026. Possibly outdated.
+211. <a id="o211"></a>Ministry of Foreign Affairs of Italy (Embassy of Italy in Dhaka), Jun 2026. [Short-stay visa: rights and duties of foreign nationals](https://ambdhaka.esteri.it/wp-content/uploads/2026/06/Diritti-e-doveri-dello-straniero-allatto-dellingresso-in-Italia-C-in-ENG.pdf). Accessed 10 Nov 2026.
+212. <a id="o212"></a>Embassy of Italy in Dhaka, Jul 2026. [Check-list for business visa](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Business.pdf). Accessed 10 Nov 2026.
+213. <a id="o213"></a>Embassy of Italy in Dhaka, Jul 2026. [Check-list for medical treatment visa](https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Medical-visa.pdf). Accessed 10 Nov 2026.
+214. <a id="o214"></a>European Commission (DG Migration and Home Affairs), 2025. [Visa statistics for consulates 2024](https://home-affairs.ec.europa.eu/document/download/6552447c-1d75-4f7c-bed6-1bd17a5d59f8_en?filename=2024-schengen-visa-statistics-consulates_en.xlsx). Accessed 10 Nov 2026. Possibly outdated.
+215. <a id="o215"></a>Ministry of Foreign Affairs of Italy. [Tabella per la determinazione dei mezzi di sussistenza (Wayback copy 19 Feb 2026)](https://www.esteri.it/it/servizi-consolari-e-visti/ingressosoggiornoinitalia/mezzi_finanziari/tabella_mezzi_sussistenza/). Accessed 10 Nov 2026. Undated: possibly outdated.
+216. <a id="o216"></a>European Commission (hosted by Embassy of Italy in Dhaka), 30 Aug 2017. [Annexes to Commission Implementing Decision C(2017) 5853: supporting documents for short-stay visas in Bangladesh](https://ambdhaka.esteri.it/wp-content/uploads/2026/06/Lista-armonizzata-Bangladesh-ENG.pdf). Accessed 10 Nov 2026. Possibly outdated.
+217. <a id="o217"></a>Embassy of Italy in Dhaka, 30 Jun 2026. [Where to apply for a visa](https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/). Accessed 10 Nov 2026.
+218. <a id="o218"></a>Embassy of Italy in Dhaka, 30 Jun 2026. [Cost for a visa and how to pay](https://ambdhaka.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/quanto-costa-un-visto-e-come-pagare/). Accessed 10 Nov 2026.
+219. <a id="o219"></a>Embassy of Italy in Dhaka, Jun 2026. [Notice (Schengen visa)](https://ambdhaka.esteri.it/wp-content/uploads/2026/06/Brief-Notice-to-be-Handed-to-Foreign-Nationals-C-pdf.pdf). Accessed 10 Nov 2026.
+220. <a id="o220"></a>Ministero dell'Interno (posted by a Prefettura), 1 Mar 2024. [Elenchi documentazione e modulistica per il rilascio del nulla osta al ricongiungimento familiare (modelli SM e GN)](https://prefettura.interno.gov.it/sites/default/files/3/2024-03/elenco_documenti_per_il_ricongiungimento.pdf). Accessed 10 Nov 2026. Possibly outdated.
+221. <a id="o221"></a>Roma Capitale. [Idoneita alloggiativa per immigrati](https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF41416). Accessed 10 Nov 2026. Undated: possibly outdated.
+222. <a id="o222"></a>Prefettura di Reggio Emilia, 1 Dec 2023. [Family reunification (English guide)](https://prefettura.interno.gov.it/sites/default/files/98/2023-12/family_reunification.pdf). Accessed 10 Nov 2026. Possibly outdated.
+223. <a id="o223"></a>VFS Global (Italy visa centre, Bangladesh). [Check-list for Family Reunion Visa (older version, legalisation)](https://visa.vfsglobal.com/one-pager/Italy/Bangladesh/italian/pdf/Family-Reunion-New.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+224. <a id="o224"></a>VFS Global (Italy visa centre, Bangladesh), 2 Dec 2024. [Check-list for Family Reunion Visa (update 02/12/24, legalisation by MOFA and Embassy)](https://visa.vfsglobal.com/one-pager/italy/bangladesh/english/pdf/family_reunion_visa_checklist_new.pdf). Accessed 10 Nov 2026. Possibly outdated.
+225. <a id="o225"></a>HCCH (Hague Conference on Private International Law), 30 Mar 2025. [1961 Apostille Convention enters into force for Bangladesh](https://www.hcch.net/en/news-archive/details/?varevent=1060). Accessed 10 Nov 2026. Possibly outdated.
+226. <a id="o226"></a>Embassy of Italy in Dhaka, 19 May 2025. [Communiques on Family Reunion Visa of 13 and 19 May 2025 (transcribed from images)](https://ambdhaka.esteri.it/wp-content/uploads/2025/05/Comunicato-family-19.05.png). Accessed 10 Nov 2026. Possibly outdated.
+227. <a id="o227"></a>VFS Global (Italy visa centre, Bangladesh), 1 May 2025. [Check-list for Family Reunion EU Visa (May 2025)](https://visa.vfsglobal.com/one-pager/italy/bangladesh/english/pdf/family-eu-checklist-May-2025.pdf). Accessed 10 Nov 2026. Possibly outdated.
+228. <a id="o228"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 30/2007 art. 10 (residence card of family member of an EU citizen), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-06;30~art10!vig=). Accessed 10 Nov 2026.
+229. <a id="o229"></a>Normattiva (Italian State), 10 Nov 2026. [Law 91/1992 art. 5 (spouse of an Italian), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91~art5!vig=). Accessed 10 Nov 2026.
+230. <a id="o230"></a>Normattiva (Italian State), 10 Nov 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 6, version in force 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art6). Accessed 10 Nov 2026.
+231. <a id="o231"></a>Embassy of Bangladesh, Rome. [FAQ: passport, birth/death certificate, attestation](https://rome.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a92b7). Accessed 10 Nov 2026. Undated: possibly outdated.
+232. <a id="o232"></a>Normattiva (Italian State), 10 Nov 2026. [DPR 396/2000 art. 30 (birth declaration), text in force on 10 Nov 2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:2000-11-03;396~art30!vig=). Accessed 10 Nov 2026.
+233. <a id="o233"></a>Embassy of Bangladesh, Rome, 8 Jan 2026. [Consular fees (fee schedule)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rome-mofa/2026/0/22a6a916-16a3-4ee5-9438-36e3fd71ad8a.pdf). Accessed 10 Nov 2026.
+234. <a id="o234"></a>Consulate General of Bangladesh, Milan. [Consular services information (combined): documents for certificates, passports, power of attorney, sending a body home and Welfare Board membership](https://drive.google.com/file/d/1Z2T1oP8Kc0YSnMrhp99O_evhNd4pm-UG/view). Accessed 10 Nov 2026. Undated: possibly outdated.
+235. <a id="o235"></a>Embassy of Bangladesh, Rome, 1 Oct 2026. [FAQ (passport, birth and death certificates, attestation)](https://rome.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a92b7). Accessed 10 Nov 2026.
+236. <a id="o236"></a>Embassy of Bangladesh, Rome. [NVR (No Visa Required seal)](https://rome.mofa.gov.bd/pages/static-pages/6952667e35ce18e1c05a98ad). Accessed 10 Nov 2026. Undated: possibly outdated.
+237. <a id="o237"></a>Eurostat, 9 Nov 2026. [First instance decisions on asylum applications, quarterly (migr_asydcfstq): Bangladeshi citizens, Italy, 2025-Q1 to 2026-Q3](https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/migr_asydcfstq/Q.PER.BD.T.TOTAL..IT/?format=SDMX-CSV&startPeriod=2025-Q1). Accessed 10 Nov 2026.
+238. <a id="o238"></a>Eurostat, 9 Nov 2026. [First-time asylum applicants, monthly (migr_asyappctzm): Bangladeshi citizens, Italy, January 2025 to September 2026](https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/migr_asyappctzm/M.PER.BD.T.FRST.TOTAL.IT/?format=SDMX-CSV&startPeriod=2025-01). Accessed 10 Nov 2026.
+239. <a id="o239"></a>European Union (Official Journal), 26 Feb 2026. [Regulation (EU) 2026/464 establishing a list of safe countries of origin at Union level](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202600464). Accessed 10 Nov 2026.
+240. <a id="o240"></a>European Union Agency for Asylum (EUAA), 23 Jan 2026. [Situational Update No 24: Overview of the implementation of safe country concepts](https://www.euaa.europa.eu/sites/default/files/publications/2026-01/2026_January_safe_country_concept_EN.pdf). Accessed 10 Nov 2026.
+241. <a id="o241"></a>EUR-Lex (Publications Office of the EU), 22 May 2024. [Regulation (EU) 2024/1348 establishing a common procedure for international protection (Asylum Procedure Regulation), excerpts](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401348). Accessed 10 Nov 2026. Possibly outdated.
+242. <a id="o242"></a>Gazzetta Ufficiale (copy hosted by the Milan Bar), 12 Jun 2026. [Decree-Law 100 of 12 June 2026: urgent measures on justice and implementing the EU Pact on Migration and Asylum (GU 134, 12 June 2026)](https://www.ordineavvocatimilano.it/media/news/GIUGNO%202026/DL_100-2026_GU.pdf). Accessed 10 Nov 2026.
+243. <a id="o243"></a>Normattiva (Italian Government), 8 Aug 2026. [Decree-Law 100 of 12 June 2026, coordinated text after conversion by Law 145 of 7 August 2026](https://www.normattiva.it/eli/id/2026/08/08/26A04115/CONSOLIDATED). Accessed 10 Nov 2026.
+244. <a id="o244"></a>Court of Justice of the European Union, 1 Aug 2025. [Press release 103/25: Judgment in Joined Cases C-758/24 Alace and C-759/24 Canpelli](https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-08/cp250103en.pdf). Accessed 10 Nov 2026. Possibly outdated.
+245. <a id="o245"></a>Ministry of the Interior, National Commission for the Right of Asylum, 20 Feb 2026. [Operational guidelines for Territorial Commissions No 4: rights and duties of the applicant](https://libertaciviliimmigrazione.dlci.interno.gov.it/sites/default/files/2026-03/LINEE%20GUIDA%20N%204%20ON-LINE%2028%20pp%2020%20febbraio.pdf). Accessed 10 Nov 2026.
+246. <a id="o246"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 12 Jun 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 14 (esecuzione dell'espulsione)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art14). Accessed 10 Nov 2026.
+247. <a id="o247"></a>Normattiva (Italian Government), 10 Nov 2026. [Legislative Decree 142/2015 (Reception Decree), Article 1, text in force](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-08-18;142~art1). Accessed 10 Nov 2026.
+248. <a id="o248"></a>Normattiva (Italian Government), 10 Nov 2026. [Legislative Decree 142/2015 (Reception Decree), Article 22: work and training, text in force](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2015-08-18;142~art22). Accessed 10 Nov 2026.
+249. <a id="o249"></a>Ministry of the Interior (Dipartimento per le libertà civili e l'immigrazione), 31 Dec 2024. [Cruscotto statistico giornaliero, data to 31 December 2024](https://immigrazione.it/docs/2025/cruscotto-statistico-giornaliero-31-dicembre-2024.pdf). Accessed 10 Nov 2026. Possibly outdated.
+250. <a id="o250"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 11 Dec 2024. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 10-bis](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art10bis). Accessed 10 Nov 2026. Possibly outdated.
+251. <a id="o251"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 24 Apr 2017. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 35](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art35). Accessed 10 Nov 2026. Possibly outdated.
+252. <a id="o252"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 4 Jun 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 22](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art22). Accessed 10 Nov 2026.
+253. <a id="o253"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 12 Jun 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 13 (espulsione amministrativa)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art13). Accessed 10 Nov 2026.
+254. <a id="o254"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 25 Apr 2026. [D.Lgs. 286/1998 (Testo Unico Immigrazione), art. 14-ter (programmi di rimpatrio assistito)](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-07-25;286~art14ter). Accessed 10 Nov 2026.
+255. <a id="o255"></a>Embassy of Italy in Dhaka, 6 May 2025. [Joint Press Statement: visit to Bangladesh of the Minister of the Interior of Italy, Matteo Piantedosi](https://ambdhaka.esteri.it/wp-content/uploads/2025/05/Joint-Press-Statement.pdf). Accessed 10 Nov 2026. Possibly outdated.
+256. <a id="o256"></a>Ministry of the Interior (Dipartimento per le libertà civili e l'immigrazione), 27 Mar 2025. [The Assisted Voluntary Return](https://libertaciviliimmigrazione.dlci.interno.gov.it/temi/assisted-voluntary-return). Accessed 10 Nov 2026. Possibly outdated.
+257. <a id="o257"></a>Ministry of the Interior, Department for Civil Liberties and Immigration (Central Directorate for Civil Services for Immigration and Asylum), 28 May 2026. [Decree of 28 May 2026 extending the FAMI 2021-2027 system action for assisted voluntary return and reintegration (RVA&R) run by IOM](https://www.interno.gov.it/ (assisted voluntary return 2026 page, saved by team)). Accessed 10 Nov 2026.
+258. <a id="o258"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 20 Jun 2026. [Decreto-legge 24 aprile 2026, n. 55: Disposizioni urgenti in materia di rimpatri volontari assistiti](https://www.normattiva.it/eli/id/2026/04/24/26G00081/CONSOLIDATED/20260620). Accessed 10 Nov 2026.
+259. <a id="o259"></a>Ministry of the Interior (Dipartimento per le libertà civili e l'immigrazione), 27 Mar 2025. [Chi può accedere alla misura del RVA&R](https://libertaciviliimmigrazione.dlci.interno.gov.it/temi/chi-puo-accedere-alla-misura-del-rvar). Accessed 10 Nov 2026. Possibly outdated.
+260. <a id="o260"></a>Banca d'Italia. [Albi ed elenchi di vigilanza](https://www.bancaditalia.it/compiti/vigilanza/albi-elenchi/index.html). Accessed 10 Nov 2026. Undated: possibly outdated.
+261. <a id="o261"></a>Finance Division, Ministry of Finance, Bangladesh, 1 Jun 2026. [National Budget Speech FY2026-27](https://customs.gov.bd/files/BudgetSpeech_2026_2027_E.pdf). Accessed 10 Nov 2026.
+262. <a id="o262"></a>Banca d'Italia, 4 Aug 2026. [Basic payment account (conto di base): supervisory guidance on banks' conduct](https://www.bancaditalia.it (Conto di pagamento con caratteristiche di base: supervisory guidance, 2026)). Accessed 10 Nov 2026.
+263. <a id="o263"></a>Arbitro Bancario Finanziario / Banca d'Italia (guide distributed by Poste Italiane). [ABF in parole semplici](https://www.poste.it/resources/bancoposta/pdf/trasparenza/guida_arbitro_finanziario.pdf). Accessed 10 Nov 2026. Undated: possibly outdated.
+264. <a id="o264"></a>INPS (copy hosted by informazionefiscale.it), 26 Feb 2025. [Messaggio n. 698 del 26-02-2025: detrazioni per carichi di famiglia (Legge 207/2024)](https://informazionefiscale.it/IMG/pdf/15929_messaggio-numero-698-del-26-02-2025.pdf). Accessed 10 Nov 2026. Possibly outdated.
+265. <a id="o265"></a>Normattiva (Italian State legislation portal), 25 Sep 2026. [Income Tax Code (DPR 917/1986), art. 12: deductions for family dependants, text in force 12 August to 31 December 2026](https://www.normattiva.it/atto/caricaDettaglioAtto (TUIR, DPR 917/1986, art. 12)). Accessed 10 Nov 2026.
+266. <a id="o266"></a>Normattiva (Istituto Poligrafico e Zecca dello Stato), 25 Sep 2026. [TUIR (DPR 917/1986) art. 12, text in force from 1 January 2027](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.presidente.repubblica:1986-12-22;917~art12). Accessed 10 Nov 2026.
+267. <a id="o267"></a>Embassy of Bangladesh, Rome, 1 Dec 2021. [Repatriation of Dead Body](https://rome.mofa.gov.bd/pages/static-pages/6952669e35ce18e1c05aa658). Accessed 10 Nov 2026. Possibly outdated.
+268. <a id="o268"></a>Consulate General of Bangladesh, Milan, 2 Jul 2026. [Rules for sending a body home (nulla osta)](https://drive.google.com/file/d/1s_-lKunEqwqzAoCtAq5I8Bg4mWBZgdKB/view). Accessed 10 Nov 2026.
+269. <a id="o269"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 10 Nov 2026.
+270. <a id="o270"></a>Consulate General of Bangladesh, Milan, 5 Nov 2026. [Wage Earners Welfare Board Membership Registration](https://milan.mofa.gov.bd/pages/static-pages/wage-earners-welfare-board-membership-registration-ea69d1-6952668735ce18e1c05a9d12). Accessed 10 Nov 2026.
+271. <a id="o271"></a>Wage Earners' Welfare Board, 1 Jan 2026. [Notice to migrant workers on insurance (image) (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/1/765079f5-04a8-4db9-ad33-031a1ba2d2eb.jpg). Accessed 7 Nov 2026.
+272. <a id="o272"></a>European Union (Your Europe). [Rules for travelling with cash when entering or leaving the EU](https://europa.eu/youreurope/citizens/travel/carry/carrying-cash/index_en.htm). Accessed 10 Nov 2026. Undated: possibly outdated.
+273. <a id="o273"></a>Agenzia delle Dogane e dei Monopoli, 7 May 2024. [Circolare 12/2024 on cash entering and leaving Italy](https://www.adm.gov.it/portale/documents/20182/153447511/DOG-c-12-07052024.pdf/0ae342f1-47ea-cec2-eba9-96a98393d6a1). Accessed 10 Nov 2026. Possibly outdated.
+274. <a id="o274"></a>Hazrat Shahjalal International Airport (Customs House, Dhaka). [Customs, HSIA (baggage rules for passengers)](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 10 Nov 2026. Undated: possibly outdated.
+275. <a id="o275"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 10 Nov 2026.
+276. <a id="o276"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 10 Nov 2026.
+277. <a id="o277"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 10 Nov 2026.
+278. <a id="o278"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 10 Nov 2026.
+279. <a id="o279"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 10 Nov 2026.
+280. <a id="o280"></a>Consulate General of Bangladesh, Milan, 18 Jul 2023. [Address](https://milan.mofa.gov.bd/pages/static-pages/695266b235ce18e1c05aad4f). Accessed 10 Nov 2026. Possibly outdated.
+281. <a id="o281"></a>Embassy of Bangladesh, Rome, 26 Feb 2026. [Honorary Consuls](https://rome.mofa.gov.bd/pages/static-pages/6952669335ce18e1c05aa254). Accessed 10 Nov 2026.
+282. <a id="o282"></a>Consulate General of Bangladesh, Milan, 10 Nov 2026. [Home page](https://milan.mofa.gov.bd/). Accessed 10 Nov 2026.
+283. <a id="o283"></a>Consulate General of Bangladesh, Milan, 2 Jul 2026. [Passport information](https://drive.google.com/file/d/1kGTKIhmXvX-MOHXNJtXWnCNXSHa4FNMZ/view). Accessed 10 Nov 2026.
+284. <a id="o284"></a>Embassy of Bangladesh, Rome, 21 Aug 2025. [E-passport application instructions](https://rome.mofa.gov.bd/pages/static-pages/6952667235ce18e1c05a92be). Accessed 10 Nov 2026. Possibly outdated.
+285. <a id="o285"></a>Embassy of Bangladesh, Rome, 7 Feb 2024. [Documents required for NID](https://rome.mofa.gov.bd/pages/static-pages/695266a135ce18e1c05aa740). Accessed 10 Nov 2026. Possibly outdated.
+286. <a id="o286"></a>Consulate General of Bangladesh, Milan, 2 Jul 2026. [Power of attorney](https://drive.google.com/file/d/1L9ws1UXrhC9mcvHLBQBtE7OGgF75JPWG/view). Accessed 10 Nov 2026.
+287. <a id="o287"></a>Consulate General of Bangladesh, Milan, 14 Jan 2022. [No-income certificate (to appoint an Italian lawyer)](https://milan.mofa.gov.bd/pages/static-pages/6952667135ce18e1c05a920d). Accessed 10 Nov 2026. Possibly outdated.
+288. <a id="o288"></a>Embassy of Bangladesh, Rome, 20 Sep 2022. [Office Hours](https://rome.mofa.gov.bd/pages/static-pages/6952667b35ce18e1c05a9768). Accessed 10 Nov 2026. Possibly outdated.
+289. <a id="o289"></a>Ministry of Expatriates' Welfare and Overseas Employment, 1 May 2025. [Office address](https://probashi.gov.bd/pages/static-pages/694032ef35ce18e1c05646cf). Accessed 10 Nov 2026. Possibly outdated.
+290. <a id="o290"></a>Wage Earners' Welfare Board, 16 Sep 2026. [Citizen's Charter (Bangla)](https://wewb.gov.bd/pages/office-citizen-charters). Accessed 10 Nov 2026.
 
 <a id="needs-an-official-source"></a>
 
@@ -3141,7 +3142,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n51"></a>N51. Avvenire, 27 Feb 2026. [Il centro migranti in Albania si è ripopolato. Ecco chi è entrato e perché](https://www.avvenire.it/attualita/il-centro-migranti-in-albania-si-e-ripopolato-ecco-chi-e-entrato-e-perche_105120). Accessed 10 Nov 2026.
 - <a id="n52"></a>N52. AIDA / ECRE (author: ASGI), 14 Sep 2026. [Country Report Italy: National protection statuses and return procedure](https://asylumineurope.org/reports/country/italy/asylum-procedure/procedures/national-protection-statuses-and-return-procedure/). Accessed 10 Nov 2026.
 - <a id="n53"></a>N53. The Business Standard, 11 Aug 2025. [Italy's seasonal work visa processing resumes for Bangladeshis amid backlogs](https://www.tbsnews.net/bangladesh/migration/italys-seasonal-work-visa-processing-resumes-bangladeshis-amid-backlogs-1209961). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n54"></a>N54. Migration Concern, 28 Nov 2025. [ইতালিতে ফ্যামিলি ভিসায় বাবা-মা, ভাই-বোনের সুযোগ নেই](https://www.migrationconcern.com/news/3756). Accessed 10 Nov 2026.
+- <a id="n54"></a>N54. Migration Concern, 28 Nov 2025. [ইতালিতে ফ্যামিলি ভিসায় বাবা-মা, ভাই-বোনের সুযোগ নেই](https://www.migrationconcern.com/news/3756). Accessed 10 Nov 2026. Possibly outdated.
 - <a id="n55"></a>N55. Prothom Alo (English), 30 Sep 2026. [Diversification of migration destination: Focusing on talent partnership programme](https://en.prothomalo.com/opinion/op-ed/khdlq6ckn2). Accessed 10 Nov 2026.
 - <a id="n56"></a>N56. Bangla Tribune, 20 Jul 2026. [20 lakh diye chheleke Italy pathalam, ekhon Libyay atke dedh koti taka chay](https://www.banglatribune.com/country/chitagong/958113/). Accessed 10 Nov 2026.
 - <a id="n57"></a>N57. Prothom Alo, 23 Jul 2026. [লিবিয়ায় ‘মাফিয়া’ চক্রের আস্তানায় জিম্মি কুমিল্লার ৬ তরুণ, ভিডিও কলে দেখানো হচ্ছে নির্যাতন](https://www.prothomalo.com/bangladesh/district/gc0ykhuddm). Accessed 23 Nov 2026.
@@ -3190,7 +3191,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n100"></a>N100. AIDA / ECRE (author: ASGI), 14 Sep 2026. [Country Report Italy: Annex II, EU Pact on Migration and Asylum](https://asylumineurope.org/reports/country/italy/annex-ii-eu-pact-on-migration-and-asylum/). Accessed 10 Nov 2026.
 - <a id="n101"></a>N101. AIDA / ECRE (author: ASGI), 14 Sep 2026. [Country Report Italy: Forms and levels of material reception conditions](https://asylumineurope.org/reports/country/italy/reception-conditions/access-and-forms-reception-conditions/forms-and-levels-material-reception-conditions/). Accessed 10 Nov 2026.
 - <a id="n102"></a>N102. Dhaka Tribune (from Bangla Tribune), 27 Sep 2025. [Strict EU migration policy: more Bangladeshi asylum seekers face return](https://www.dhakatribune.com/bangladesh/foreign-affairs/392629/strict-eu-migration-policy-more-bangladeshi). Accessed 10 Nov 2026. Possibly outdated.
-- <a id="n103"></a>N103. Dhaka Tribune, 10 Dec 2025. [Bangladeshi asylum seekers face highest risk under new EU migration policy](https://www.dhakatribune.com/bangladesh/foreign-affairs/398371/bangladeshi-asylum-seekers-face-highest-risk-under). Accessed 10 Nov 2026.
+- <a id="n103"></a>N103. Dhaka Tribune, 10 Dec 2025. [Bangladeshi asylum seekers face highest risk under new EU migration policy](https://www.dhakatribune.com/bangladesh/foreign-affairs/398371/bangladeshi-asylum-seekers-face-highest-risk-under). Accessed 10 Nov 2026. Possibly outdated.
 - <a id="n104"></a>N104. UNHCR (based on Ministry of the Interior figures), 11 Apr 2025. [Italy Sea arrivals dashboard, December 2024 (with 2024 focus)](https://data.unhcr.org/en/documents (Italy sea arrivals dashboard, PDF saved by team; first sought on interno.gov.it)). Accessed 10 Nov 2026. Possibly outdated.
 - <a id="n105"></a>N105. Prothom Alo, 8 Jan 2026. [বাংলাদেশের পাসপোর্টের মান হ্রাসের কারণ: কে দায়ী, জনগণ না রাষ্ট্র?](https://nagorik.prothomalo.com/reader/6ygtzdse3e). Accessed 23 Nov 2026.
 - <a id="n106"></a>N106. Prothom Alo, 8 Sep 2026. [লিবিয়া হয়ে ইতালি যাওয়ার রুট বন্ধের চেষ্টা করছি: মাদারীপুরে পররাষ্ট্র প্রতিমন্ত্রী](https://www.prothomalo.com/bangladesh/district/hlbikdb2s8). Accessed 23 Nov 2026.
@@ -3222,7 +3223,7 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n132"></a>N132. Prothom Alo, 3 May 2024. [ভূমধ্যসাগরে প্রাণ হারানো আট বাংলাদেশির মরদেহ পরিবারের কাছে হস্তান্তর](https://www.prothomalo.com/bangladesh/78bf4ruago). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n133"></a>N133. Prothom Alo, 6 Sep 2024. [ভূমধ্যসাগরে নৌকাডুবিতে শেষ দুই ভাইয়ের ইতালি যাওয়ার স্বপ্ন](https://www.prothomalo.com/video/bangladesh/91bovry9dj). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n134"></a>N134. Prothom Alo, 10 May 2025. [ভূমধ্যসাগরে নৌকাডুবি, লিবিয়া থেকে লাশ হয়ে ফিরলেন মাদারীপুরের তরুণ](https://www.prothomalo.com/bangladesh/district/go26kba2hz). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n135"></a>N135. Prothom Alo, 29 Nov 2025. [ইউক্রেনে মিসাইলে, ভূমধ্যসাগরে জলদস্যুদের গুলিতে আমরা মরবই?](https://www.prothomalo.com/opinion/column/7csztpuoji). Accessed 23 Nov 2026.
+- <a id="n135"></a>N135. Prothom Alo, 29 Nov 2025. [ইউক্রেনে মিসাইলে, ভূমধ্যসাগরে জলদস্যুদের গুলিতে আমরা মরবই?](https://www.prothomalo.com/opinion/column/7csztpuoji). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n136"></a>N136. Prothom Alo, 3 May 2024. [‘বাজানের স্বপ্ন লাশ হইয়া ফিরা আইলো’](https://www.prothomalo.com/bangladesh/district/xgxxben7kr). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n137"></a>N137. Prothom Alo, 22 Nov 2025. [মাদারীপুরে মানব পাচার মামলার জেরে প্রতিপক্ষের হামলায় আহত ১৫](https://www.prothomalo.com/bangladesh/district/1sbnq7r05t). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n138"></a>N138. Prothom Alo, 29 Mar 2024. [ইতালি নেওয়ার কথা বলে লিবিয়ায় নির্যাতন, ফরিদপুরে ছাত্রলীগ নেতা গ্রেপ্তার](https://www.prothomalo.com/bangladesh/district/rt6vlp3m0e). Accessed 23 Nov 2026. Possibly outdated.

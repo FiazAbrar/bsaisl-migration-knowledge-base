@@ -31,57 +31,56 @@ Countries with no doc of their own yet where Bangladeshis go, or are sold a way 
   - [6.2 What goes wrong](#what-goes-wrong-2)
   - [6.3 Help and contacts](#help-and-contacts-2)
 - [7 Germany](#germany)
-  - [7.1 Is it open, and how people go](#is-it-open-and-how-people-go-4)
 - [8 Austria](#austria)
-  - [8.1 Is it open, and how people go](#is-it-open-and-how-people-go-5)
+  - [8.1 Is it open, and how people go](#is-it-open-and-how-people-go-4)
 - [9 Hungary](#hungary)
-  - [9.1 Is it open, and how people go](#is-it-open-and-how-people-go-6)
+  - [9.1 Is it open, and how people go](#is-it-open-and-how-people-go-5)
 - [10 Taiwan](#taiwan)
-  - [10.1 Is it open, and how people go](#is-it-open-and-how-people-go-7)
+  - [10.1 Is it open, and how people go](#is-it-open-and-how-people-go-6)
 - [11 New Zealand](#new-zealand)
-  - [11.1 Is it open, and how people go](#is-it-open-and-how-people-go-8)
+  - [11.1 Is it open, and how people go](#is-it-open-and-how-people-go-7)
 - [12 Denmark](#denmark)
-  - [12.1 Is it open, and how people go](#is-it-open-and-how-people-go-9)
+  - [12.1 Is it open, and how people go](#is-it-open-and-how-people-go-8)
 - [13 Bahrain](#bahrain)
-  - [13.1 Is it open, and how people go](#is-it-open-and-how-people-go-10)
+  - [13.1 Is it open, and how people go](#is-it-open-and-how-people-go-9)
   - [13.2 What goes wrong](#what-goes-wrong-3)
   - [13.3 Help and contacts](#help-and-contacts-3)
 - [14 Cyprus](#cyprus)
-  - [14.1 Is it open, and how people go](#is-it-open-and-how-people-go-11)
+  - [14.1 Is it open, and how people go](#is-it-open-and-how-people-go-10)
   - [14.2 What goes wrong](#what-goes-wrong-4)
 - [15 France](#france)
   - [15.1 What goes wrong](#what-goes-wrong-5)
   - [15.2 Help and contacts](#help-and-contacts-4)
 - [16 Portugal](#portugal)
-  - [16.1 Is it open, and how people go](#is-it-open-and-how-people-go-12)
+  - [16.1 Is it open, and how people go](#is-it-open-and-how-people-go-11)
 - [17 South Africa](#south-africa)
   - [17.1 What goes wrong](#what-goes-wrong-6)
 - [18 Egypt](#egypt)
-  - [18.1 Is it open, and how people go](#is-it-open-and-how-people-go-13)
+  - [18.1 Is it open, and how people go](#is-it-open-and-how-people-go-12)
 - [19 Thailand](#thailand)
-  - [19.1 Is it open, and how people go](#is-it-open-and-how-people-go-14)
+  - [19.1 Is it open, and how people go](#is-it-open-and-how-people-go-13)
   - [19.2 What goes wrong](#what-goes-wrong-7)
 - [20 Fiji](#fiji)
-  - [20.1 Is it open, and how people go](#is-it-open-and-how-people-go-15)
+  - [20.1 Is it open, and how people go](#is-it-open-and-how-people-go-14)
   - [20.2 What it costs and pays](#what-it-costs-and-pays-3)
   - [20.3 What goes wrong](#what-goes-wrong-8)
 - [21 China](#china)
-  - [21.1 Is it open, and how people go](#is-it-open-and-how-people-go-16)
+  - [21.1 Is it open, and how people go](#is-it-open-and-how-people-go-15)
 - [22 Sri Lanka](#sri-lanka)
-  - [22.1 Is it open, and how people go](#is-it-open-and-how-people-go-17)
+  - [22.1 Is it open, and how people go](#is-it-open-and-how-people-go-16)
   - [22.2 What goes wrong](#what-goes-wrong-9)
 - [23 Nepal](#nepal)
-  - [23.1 Is it open, and how people go](#is-it-open-and-how-people-go-18)
+  - [23.1 Is it open, and how people go](#is-it-open-and-how-people-go-17)
 - [24 Mauritius](#mauritius)
-  - [24.1 Is it open, and how people go](#is-it-open-and-how-people-go-19)
+  - [24.1 Is it open, and how people go](#is-it-open-and-how-people-go-18)
 - [25 Indonesia](#indonesia)
   - [25.1 What goes wrong](#what-goes-wrong-10)
 - [26 Bulgaria](#bulgaria)
-  - [26.1 Is it open, and how people go](#is-it-open-and-how-people-go-20)
+  - [26.1 Is it open, and how people go](#is-it-open-and-how-people-go-19)
 - [27 Romania](#romania)
-  - [27.1 Is it open, and how people go](#is-it-open-and-how-people-go-21)
+  - [27.1 Is it open, and how people go](#is-it-open-and-how-people-go-20)
 - [28 Algeria](#algeria)
-  - [28.1 Is it open, and how people go](#is-it-open-and-how-people-go-22)
+  - [28.1 Is it open, and how people go](#is-it-open-and-how-people-go-21)
 - [References](#references)
 
 <a id="in-one-minute"></a>
@@ -293,50 +292,26 @@ Bangladesh's ambassador to Spain, Masudur Rahman, said in 2026 he had raised the
 
 ## 7 Germany
 
-<a id="is-it-open-and-how-people-go-4"></a>
-
-### 7.1 Is it open, and how people go
-
-**The Opportunity Card (Chancenkarte),** as an October 2024 guide described it, is a residence permit of up to one year for skilled people from outside the EU, the EEA and Switzerland to come and look for a job <sup>[N41 (2024)](#n41)</sup>. It goes to people with a qualification fully recognised by Germany, or to those with a degree or at least two years' vocational training recognised in the country where it was obtained <sup>[N41 (2024)](#n41), [14](#o14)</sup>. The second group needs a confirmation from the ZAB (Germany's Central Office for Foreign Education), a Goethe Institute certificate of at least A1 German or at least B2 English from an examiner certified by ALTE (the Association of Language Testers in Europe) or TOEFL, and at least 6 points <sup>[14](#o14), [N41 (2024)](#n41)</sup>:
-
-- partial recognition of the degree or training: 4 <sup>[N41 (2024)](#n41)</sup>;
-- experience: 2 points for two years in the last five, 3 for five in the last seven <sup>[N41 (2024)](#n41)</sup>;
-- German: 1 for A2, 3 for B2 or above; 1 more for English at C1 or native <sup>[N41 (2024)](#n41)</sup>;
-- age: 2 under 35, 1 for 35 to 40 <sup>[N41 (2024)](#n41)</sup>.
-
-The card allows work of up to 20 hours a week on average and one trial of up to two weeks with an employer; other work needs the visa changed to a work residence permit first <sup>[14](#o14)</sup>. It can be extended up to two years from inside Germany <sup>[N41 (2024)](#n41)</sup>. A spouse and children can apply for family reunion visas but must wait their turn on the embassy's family reunion waiting list <sup>[15](#o15)</sup>.
-
-**How to apply at the German embassy in Dhaka:**
-
-1. Get the qualification recognised: vocational qualifications through the ZAB for 150 euros; university degrees must appear in the anabin database with the exact same university and degree as on the diploma, or have a ZAB statement of comparability <sup>[N41 (2024)](#n41), [15](#o15)</sup>. The embassy does not accept WES (World Education Services) evaluations <sup>[15](#o15)</sup>.
-2. Open a blocked account (Sperrkonto) in Germany with at least 1,091 euros for each month of the card, plus money for the return flight, or get a formal declaration of commitment from someone who undertakes to pay your costs <sup>[14](#o14), [15](#o15)</sup>. Take Schengen-wide health insurance with at least 30,000 euros cover for the whole card period <sup>[14](#o14)</sup>. Both can be handed in later, but before the decision <sup>[15](#o15)</sup>.
-3. Apply on the Consular Services Portal, the only way the embassy takes Opportunity Card applications <sup>[15](#o15)</sup>. Have English or German translations of every Bangla document <sup>[14](#o14)</sup>. Flight and hotel bookings are not needed <sup>[14](#o14)</sup>.
-4. Pay the 75-euro fee in taka at the embassy, 11 Madani Avenue, Baridhara Diplomatic Enclave, Dhaka 1212; it is not refunded if the card is refused <sup>[N41 (2024)](#n41), [14](#o14)</sup>.
-5. Wait at least about 6 weeks <sup>[14](#o14)</sup>; the embassy emails or phones when the card is ready <sup>[N41 (2024)](#n41)</sup>.
-
-**Students.** The German embassy in Dhaka now takes student visa applications through the Consular Services Portal: register, answer the questionnaire and upload every document, then, after a preliminary review, book an appointment with VFS to hand in the documents and biometrics <sup>[16](#o16)</sup>. The old appointment waiting list is closed; anyone on it without an appointment must register on the portal and upload their documents there <sup>[16](#o16)</sup>. Funds are shown with a blocked account of at least 11,904 euros (992 euros a month) or a sponsor's formal declaration of commitment <sup>[16](#o16)</sup>.
-
-> **Need to know**
-> - How many Bangladeshis have received the Opportunity Card?
+Germany has its own guide now: see the Germany guide for study, vocational training, skilled work, the Opportunity Card and family.
 
 <a id="austria"></a>
 
 ## 8 Austria
 
-<a id="is-it-open-and-how-people-go-5"></a>
+<a id="is-it-open-and-how-people-go-4"></a>
 
 ### 8.1 Is it open, and how people go
 
-On 29 April 2024 Austria's foreign minister proposed taking skilled workers from Bangladesh and agreed to sign an MoU on migration and mobility <sup>[N42 (2024)](#n42)</sup>.
+On 29 April 2024 Austria's foreign minister proposed taking skilled workers from Bangladesh and agreed to sign an MoU on migration and mobility <sup>[N41 (2024)](#n41)</sup>.
 
-**Students.** Austria has no embassy in Bangladesh; the Austrian Embassy in New Delhi covers it, at EP-13, Chandragupta Marg, Chanakyapuri, New Delhi 110021, phone +91 11 2419 2700 <sup>[17](#o17)</sup>. A first residence permit must be applied for at the embassy responsible for where you live <sup>[18](#o18)</sup>. As an August 2024 guide described the steps:
+**Students.** Austria has no embassy in Bangladesh; the Austrian Embassy in New Delhi covers it, at EP-13, Chandragupta Marg, Chanakyapuri, New Delhi 110021, phone +91 11 2419 2700 <sup>[14](#o14)</sup>. A first residence permit must be applied for at the embassy responsible for where you live <sup>[15](#o15)</sup>. As an August 2024 guide described the steps:
 
-1. Book an appointment through the embassy's online appointment system as early as allowed (at the earliest 6 months before travel), since waits can be long; at the appointment give fingerprints and a photo <sup>[17](#o17), [N16 (2024)](#n16)</sup>. The file goes to Austria for decision, so apply at least three months before entry <sup>[N16 (2024)](#n16)</sup>.
-2. Bring proof of at least 6,630 euros for a year's living costs and health insurance (about 69.13 euros a month); documents in Bangla need a certified German translation <sup>[N16 (2024)](#n16)</sup>. You need not show a lease, but rent counts against the money you must show <sup>[18](#o18)</sup>.
+1. Book an appointment through the embassy's online appointment system as early as allowed (at the earliest 6 months before travel), since waits can be long; at the appointment give fingerprints and a photo <sup>[14](#o14), [N16 (2024)](#n16)</sup>. The file goes to Austria for decision, so apply at least three months before entry <sup>[N16 (2024)](#n16)</sup>.
+2. Bring proof of at least 6,630 euros for a year's living costs and health insurance (about 69.13 euros a month); documents in Bangla need a certified German translation <sup>[N16 (2024)](#n16)</sup>. You need not show a lease, but rent counts against the money you must show <sup>[15](#o15)</sup>.
 3. Pay 120 euros; processing takes about 15 working days, or 30 to 60 if more papers are needed <sup>[N16 (2024)](#n16)</sup>.
 4. Once told the permit is approved, apply within three months for entry and get a Type D visa, then reach Austria and collect the permit within three more months <sup>[N16 (2024)](#n16)</sup>.
 
-The permit is usually issued for 12 months, and to extend it you must show you made successful progress in your studies the year before <sup>[19](#o19)</sup>. Public universities charge foreign students about 1,452 euros a year on average; living costs are 900 to 1,300 euros a month in Vienna or Salzburg <sup>[N16 (2024)](#n16)</sup>. To work, even in a small job, a student needs an employment permit, which the employer applies for at the AMS (Public Employment Service), for up to 20 hours a week without a labour market test <sup>[18](#o18)</sup>. After graduating you can renew the permit once for 12 months to look for work or start a business, or switch to a Red-White-Red Card, the work permit, after a job offer (decision in 15 days, up to 40 hours a week) <sup>[18](#o18), [N16 (2024)](#n16)</sup>.
+The permit is usually issued for 12 months, and to extend it you must show you made successful progress in your studies the year before <sup>[16](#o16)</sup>. Public universities charge foreign students about 1,452 euros a year on average; living costs are 900 to 1,300 euros a month in Vienna or Salzburg <sup>[N16 (2024)](#n16)</sup>. To work, even in a small job, a student needs an employment permit, which the employer applies for at the AMS (Public Employment Service), for up to 20 hours a week without a labour market test <sup>[15](#o15)</sup>. After graduating you can renew the permit once for 12 months to look for work or start a business, or switch to a Red-White-Red Card, the work permit, after a job offer (decision in 15 days, up to 40 hours a week) <sup>[15](#o15), [N16 (2024)](#n16)</sup>.
 
 > **Need to know**
 > - Was the Austria-Bangladesh migration and mobility MoU signed, and does it open any work route?
@@ -346,39 +321,39 @@ The permit is usually issued for 12 months, and to extend it you must show you m
 
 ## 9 Hungary
 
-<a id="is-it-open-and-how-people-go-6"></a>
+<a id="is-it-open-and-how-people-go-5"></a>
 
 ### 9.1 Is it open, and how people go
 
 **No work route.** Under Hungary's Government Decree 450/2024, employment visa applications made after 1 January 2025 can be approved only for citizens of the countries listed in the decree's Annex 1, with no end date; Bangladesh is not among them, so Bangladeshis cannot get a Hungarian residence permit for employment or as a guest worker <sup>[1](#o1)</sup>. The Hungarian embassy gives no appointments for employment D (long-stay) visa applications <sup>[1](#o1)</sup>.
 
-**Where Bangladeshis apply.** The Consular Section of the Embassy of Hungary in New Delhi (2/50-M Niti Marg, Chanakyapuri, New Delhi 110021) covers Bangladesh <sup>[20](#o20)</sup>. Its Dhaka Office takes D-visa cases (for study and other long stays) by appointment, booked by email to consulate.dec@mfa.gov.hu; Schengen short-stay visas for Hungary are handled by the Embassy of Switzerland in Dhaka <sup>[20](#o20)</sup>. A D visa lets the holder enter Hungary within 3 months of issue to collect the residence permit, and fingerprints are taken when applying <sup>[1](#o1)</sup>. Bangladesh's ambassador in Vienna also covers Hungary: Embassy of Bangladesh, Peter-Jordan-Strasse 50, 1190 Vienna, phone +43 1 3681111, consular email consular.vienna@mofa.gov.bd <sup>[21](#o21), [22](#o22)</sup>.
+**Where Bangladeshis apply.** The Consular Section of the Embassy of Hungary in New Delhi (2/50-M Niti Marg, Chanakyapuri, New Delhi 110021) covers Bangladesh <sup>[17](#o17)</sup>. Its Dhaka Office takes D-visa cases (for study and other long stays) by appointment, booked by email to consulate.dec@mfa.gov.hu; Schengen short-stay visas for Hungary are handled by the Embassy of Switzerland in Dhaka <sup>[17](#o17)</sup>. A D visa lets the holder enter Hungary within 3 months of issue to collect the residence permit, and fingerprints are taken when applying <sup>[1](#o1)</sup>. Bangladesh's ambassador in Vienna also covers Hungary: Embassy of Bangladesh, Peter-Jordan-Strasse 50, 1190 Vienna, phone +43 1 3681111, consular email consular.vienna@mofa.gov.bd <sup>[18](#o18), [19](#o19)</sup>.
 
 **The Stipendium Hungaricum,** the Hungarian government's scholarship, as described in January 2024:
 
-- It started in Bangladesh in 2019, and more than a hundred Bangladeshi students get it each year <sup>[N43 (2024)](#n43)</sup>.
-- It covers bachelor's, master's and doctoral study; an applicant chooses one level only, and applying for more than one voids the application <sup>[N43 (2024)](#n43)</sup>.
-- It pays full tuition, health insurance and, for bachelor's and master's students, a monthly living allowance until the end of study <sup>[N43 (2024)](#n43)</sup>.
-- The applicant must be 18 by 31 August of the year, and incomplete applications are not accepted <sup>[N43 (2024)](#n43)</sup>.
-- The application form comes from the Stipendium Hungaricum website; for 2024-25 the deadline was 15 January 2024, with selection from 28 February, medical certificates by 15 April, results in mid-June, visa applications in July and August, and arrival by 30 September <sup>[N43 (2024)](#n43)</sup>.
-- Bangladesh's nominating office (the "sending partner") is the Secondary and Higher Education Division of the Ministry of Education, Building 6, floors 17-18, Bangladesh Secretariat, Dhaka; its deadline is the same as that of the Tempus Public Foundation, which runs the programme, and Bangladeshis may apply in any field, including medicine <sup>[23](#o23)</sup>.
-- There is one deadline a year; a late application is not accepted and the applicant must wait a year <sup>[24](#o24)</sup>.
-- Applying is free; the programme tells applicants not to apply through agencies or pay them, since it works only through the sending partners <sup>[24](#o24)</sup>.
+- It started in Bangladesh in 2019, and more than a hundred Bangladeshi students get it each year <sup>[N42 (2024)](#n42)</sup>.
+- It covers bachelor's, master's and doctoral study; an applicant chooses one level only, and applying for more than one voids the application <sup>[N42 (2024)](#n42)</sup>.
+- It pays full tuition, health insurance and, for bachelor's and master's students, a monthly living allowance until the end of study <sup>[N42 (2024)](#n42)</sup>.
+- The applicant must be 18 by 31 August of the year, and incomplete applications are not accepted <sup>[N42 (2024)](#n42)</sup>.
+- The application form comes from the Stipendium Hungaricum website; for 2024-25 the deadline was 15 January 2024, with selection from 28 February, medical certificates by 15 April, results in mid-June, visa applications in July and August, and arrival by 30 September <sup>[N42 (2024)](#n42)</sup>.
+- Bangladesh's nominating office (the "sending partner") is the Secondary and Higher Education Division of the Ministry of Education, Building 6, floors 17-18, Bangladesh Secretariat, Dhaka; its deadline is the same as that of the Tempus Public Foundation, which runs the programme, and Bangladeshis may apply in any field, including medicine <sup>[20](#o20)</sup>.
+- There is one deadline a year; a late application is not accepted and the applicant must wait a year <sup>[21](#o21)</sup>.
+- Applying is free; the programme tells applicants not to apply through agencies or pay them, since it works only through the sending partners <sup>[21](#o21)</sup>.
 
 <a id="taiwan"></a>
 
 ## 10 Taiwan
 
-<a id="is-it-open-and-how-people-go-7"></a>
+<a id="is-it-open-and-how-people-go-6"></a>
 
 ### 10.1 Is it open, and how people go
 
-Taiwan has no mission in Bangladesh; its Bureau of Consular Affairs sends people in Bangladesh to the Taipei Economic and Cultural Center (TECC) in India or the Taipei Economic and Cultural Office in Thailand <sup>[25 (2022)](#o25)</sup>. TECC India is at No. 34, Paschimi Marg, Vasant Vihar, New Delhi 110057, phone (91-11) 4607-7777, email ind@mofa.gov.tw <sup>[26](#o26)</sup>. It takes applications only in person at its counter, Monday to Friday 9:00 to 11:00, with collection 15:30 to 16:30; nothing by post, courier, fax or email <sup>[26](#o26)</sup>. The steps, from TECC and a September 2024 guide:
+Taiwan has no mission in Bangladesh; its Bureau of Consular Affairs sends people in Bangladesh to the Taipei Economic and Cultural Center (TECC) in India or the Taipei Economic and Cultural Office in Thailand <sup>[22 (2022)](#o22)</sup>. TECC India is at No. 34, Paschimi Marg, Vasant Vihar, New Delhi 110057, phone (91-11) 4607-7777, email ind@mofa.gov.tw <sup>[23](#o23)</sup>. It takes applications only in person at its counter, Monday to Friday 9:00 to 11:00, with collection 15:30 to 16:30; nothing by post, courier, fax or email <sup>[23](#o23)</sup>. The steps, from TECC and a September 2024 guide:
 
 1. Fill in the resident visa form (for stays over 180 days, valid one year) at visawebapp.boca.gov.tw, upload the papers, print it with its barcode and sign <sup>[N17 (2024)](#n17)</sup>.
-2. Get a visa guarantee letter from the person inviting you in Taiwan, which every Bangladeshi passport holder needs: download the form from TECC's website and send it to the inviter, who fills it in, scans it to you and keeps the original <sup>[26](#o26)</sup>. TECC gives you a visa number, which you pass to the inviter, who then submits the original letter to Taiwan's Bureau of Consular Affairs; checking takes at least seven working days <sup>[26](#o26)</sup>.
-3. Show funds with the original and a copy of your own or a parent's income tax return and the latest 3 months' bank statement <sup>[26](#o26)</sup>; the guide says they should cover at least six months' living costs <sup>[N17 (2024)](#n17)</sup>.
-4. Bring the admission letter and the original degree certificate and transcript; a student with only a provisional certificate gets a 60-day visitor visa instead of a resident visa <sup>[26](#o26)</sup>.
+2. Get a visa guarantee letter from the person inviting you in Taiwan, which every Bangladeshi passport holder needs: download the form from TECC's website and send it to the inviter, who fills it in, scans it to you and keeps the original <sup>[23](#o23)</sup>. TECC gives you a visa number, which you pass to the inviter, who then submits the original letter to Taiwan's Bureau of Consular Affairs; checking takes at least seven working days <sup>[23](#o23)</sup>.
+3. Show funds with the original and a copy of your own or a parent's income tax return and the latest 3 months' bank statement <sup>[23](#o23)</sup>; the guide says they should cover at least six months' living costs <sup>[N17 (2024)](#n17)</sup>.
+4. Bring the admission letter and the original degree certificate and transcript; a student with only a provisional certificate gets a 60-day visitor visa instead of a resident visa <sup>[23](#o23)</sup>.
 5. Pay for document authentication (400 NTD, New Taiwan dollars, per original and 200 per copy) and the visa: 2,200 NTD single entry or 4,400 multiple <sup>[N17 (2024)](#n17)</sup>. Processing takes eight working days <sup>[N17 (2024)](#n17)</sup>.
 
 Students may work up to 20 hours a week in term, with an ARC (Alien Resident Certificate) and a work permit from the Workforce Development Agency renewed every semester or six months; part-time jobs pay 120 to 400 NTD an hour <sup>[N17 (2024)](#n17)</sup>. Graduates may stay six months to find work, extendable by six more, and may apply for permanent residence after five continuous years with no criminal record <sup>[N17 (2024)](#n17)</sup>.
@@ -390,20 +365,20 @@ Students may work up to 20 hours a week in term, with an ARC (Alien Resident Cer
 
 ## 11 New Zealand
 
-<a id="is-it-open-and-how-people-go-8"></a>
+<a id="is-it-open-and-how-people-go-7"></a>
 
 ### 11.1 Is it open, and how people go
 
-About 10,000 Bangladeshis live in New Zealand and about 1,000 study there, according to Bangladesh's Cabinet Division in December 2024 <sup>[N44 (2024)](#n44)</sup>. They are served from the mission in Australia, and going there for consular services costs them a lot; the interim government approved opening a high commission in Wellington, funded from 2025-26 <sup>[N44 (2024)](#n44)</sup>. The High Commission is now open at Plimmer Tower, Suite 3108, Level 31, 2-6 Gilmer Terrace, Wellington 6011, Monday to Friday 9am to 5pm, phone +64 22 531 4441, email mission.wellington@mofa.gov.bd; Samina Naz has been High Commissioner since 9 September 2026 <sup>[27](#o27)</sup>.
+About 10,000 Bangladeshis live in New Zealand and about 1,000 study there, according to Bangladesh's Cabinet Division in December 2024 <sup>[N43 (2024)](#n43)</sup>. They are served from the mission in Australia, and going there for consular services costs them a lot; the interim government approved opening a high commission in Wellington, funded from 2025-26 <sup>[N43 (2024)](#n43)</sup>. The High Commission is now open at Plimmer Tower, Suite 3108, Level 31, 2-6 Gilmer Terrace, Wellington 6011, Monday to Friday 9am to 5pm, phone +64 22 531 4441, email mission.wellington@mofa.gov.bd; Samina Naz has been High Commissioner since 9 September 2026 <sup>[24](#o24)</sup>.
 
-**Students.** From 16 November 2026 New Zealand widens post-study work visa eligibility for certain graduates and adds a six-month short-term graduate work visa for those who do not qualify <sup>[N45](#n45)</sup>. Immigration New Zealand listed 24 qualifying courses for 2026, from Level 4 certificates to Level 7 graduate diplomas, in engineering, construction, education and farming <sup>[N45](#n45)</sup>. Examples: a Level 6 engineering diploma leads to technician jobs, a Level 4 agriculture certificate to dairy cattle farming, and a Level 4 automotive certificate to automotive electrician or diesel mechanic work <sup>[N45](#n45)</sup>. Graduates of non-degree courses at Level 7 or below may work only in jobs related to their study, and teachers must also register with the New Zealand Teaching Council <sup>[N45](#n45)</sup>. An IDP Education Bangladesh manager said this route gives at most one year of post-study work, against up to three years after a university degree <sup>[N45](#n45)</sup>.
+**Students.** From 16 November 2026 New Zealand widens post-study work visa eligibility for certain graduates and adds a six-month short-term graduate work visa for those who do not qualify <sup>[N44](#n44)</sup>. Immigration New Zealand listed 24 qualifying courses for 2026, from Level 4 certificates to Level 7 graduate diplomas, in engineering, construction, education and farming <sup>[N44](#n44)</sup>. Examples: a Level 6 engineering diploma leads to technician jobs, a Level 4 agriculture certificate to dairy cattle farming, and a Level 4 automotive certificate to automotive electrician or diesel mechanic work <sup>[N44](#n44)</sup>. Graduates of non-degree courses at Level 7 or below may work only in jobs related to their study, and teachers must also register with the New Zealand Teaching Council <sup>[N44](#n44)</sup>. An IDP Education Bangladesh manager said this route gives at most one year of post-study work, against up to three years after a university degree <sup>[N44](#n44)</sup>.
 
 
 <a id="denmark"></a>
 
 ## 12 Denmark
 
-<a id="is-it-open-and-how-people-go-9"></a>
+<a id="is-it-open-and-how-people-go-8"></a>
 
 ### 12.1 Is it open, and how people go
 
@@ -414,15 +389,15 @@ In a notice of 18 September 2025 its Ministry of Immigration and Integration sai
 - a review for fraud of residence permits already given to Bangladeshi and Nepali students <sup>[N19](#n19)</sup>;
 - higher tuition fees and closer watch on agents selling Denmark as an easy route to residence <sup>[N19](#n19)</sup>.
 
-**The rules in force.** For students from outside the EU who apply on or after 1 October 2026 for a state-approved bachelor's or master's programme, the job-seeking permit after graduating is cut from up to 3 years to up to 1 year, and spouses, partners and children can no longer get residence permits to accompany them; PhD students are not affected <sup>[28](#o28)</sup>. The date the application is submitted decides which rules apply <sup>[28](#o28)</sup>. How to apply, from SIRI (the Danish Agency for International Recruitment and Integration):
+**The rules in force.** For students from outside the EU who apply on or after 1 October 2026 for a state-approved bachelor's or master's programme, the job-seeking permit after graduating is cut from up to 3 years to up to 1 year, and spouses, partners and children can no longer get residence permits to accompany them; PhD students are not affected <sup>[25](#o25)</sup>. The date the application is submitted decides which rules apply <sup>[25](#o25)</sup>. How to apply, from SIRI (the Danish Agency for International Recruitment and Integration):
 
-1. Get admission; the Danish institution fills in its part of the ST1 application form and forwards it to you <sup>[29](#o29)</sup>.
-2. Pay SIRI's DKK 3,060 processing fee and keep the receipt <sup>[30](#o30)</sup>.
-3. Show money of DKK 7,426 a month of study (2026 level), at most DKK 89,112 for a year; a paid first-semester tuition fee counts as enough <sup>[30](#o30)</sup>.
-4. If you apply online, have your fingerprints and photo taken at a Danish mission or application centre within 14 days, or the application can be rejected <sup>[30](#o30)</sup>.
-5. Wait about 2 months, up to 3 if SIRI asks for more <sup>[30](#o30)</sup>.
+1. Get admission; the Danish institution fills in its part of the ST1 application form and forwards it to you <sup>[26](#o26)</sup>.
+2. Pay SIRI's DKK 3,060 processing fee and keep the receipt <sup>[27](#o27)</sup>.
+3. Show money of DKK 7,426 a month of study (2026 level), at most DKK 89,112 for a year; a paid first-semester tuition fee counts as enough <sup>[27](#o27)</sup>.
+4. If you apply online, have your fingerprints and photo taken at a Danish mission or application centre within 14 days, or the application can be rejected <sup>[27](#o27)</sup>.
+5. Wait about 2 months, up to 3 if SIRI asks for more <sup>[27](#o27)</sup>.
 
-A student may work 90 hours a month from September to May and full time in June, July and August; working more can bring a warning, a fine or loss of the permit <sup>[30](#o30)</sup>. The Danish Embassy in Dhaka does not endorse or work with agents <sup>[29](#o29)</sup>.
+A student may work 90 hours a month from September to May and full time in June, July and August; working more can bring a warning, a fine or loss of the permit <sup>[27](#o27)</sup>. The Danish Embassy in Dhaka does not endorse or work with agents <sup>[26](#o26)</sup>.
 
 Between 2022 and 2024, 58% of Bangladeshi students brought family, against 1% of Chinese and 2% of US students <sup>[N19](#n19)</sup>. An Aarhus University survey found a 13% first-year dropout rate among Bangladeshi students against 4% for other international students, and pass rates of 55-65% against 90% <sup>[N19](#n19)</sup>.
 
@@ -430,7 +405,7 @@ Between 2022 and 2024, 58% of Bangladeshi students brought family, against 1% of
 
 ## 13 Bahrain
 
-<a id="is-it-open-and-how-people-go-10"></a>
+<a id="is-it-open-and-how-people-go-9"></a>
 
 ### 13.1 Is it open, and how people go
 
@@ -445,39 +420,39 @@ Bahrain has in effect issued no new labour visas to Bangladeshis since 2018, and
 
 ### 13.2 What goes wrong
 
-- **Summer heat.** Bahrain bans outdoor work in direct sun from noon to 4 pm in July and August; a labour ministry official said a worker forced to work during the ban should call the government hotline 80008001 and the ministry will investigate <sup>[N46 (2024)](#n46)</sup>.
-- **War.** Abul Mohsin, in Bahrain since 2009 and working at ARC Drydock in Manama, was killed in 2026 by an Iranian missile aimed at a US base; his family was trying to bring the body home <sup>[N47](#n47)</sup>.
+- **Summer heat.** Bahrain bans outdoor work in direct sun from noon to 4 pm in July and August; a labour ministry official said a worker forced to work during the ban should call the government hotline 80008001 and the ministry will investigate <sup>[N45 (2024)](#n45)</sup>.
+- **War.** Abul Mohsin, in Bahrain since 2009 and working at ARC Drydock in Manama, was killed in 2026 by an Iranian missile aimed at a US base; his family was trying to bring the body home <sup>[N46](#n46)</sup>.
 
 <a id="help-and-contacts-3"></a>
 
 ### 13.3 Help and contacts
 
-The embassy in Manama held a consular camp on a weekly holiday: on 24 April 2026 in Hamad Town about 300 people got passport, birth registration, legal, Wage Earners' Welfare Board membership and free medical services <sup>[N48](#n48)</sup>. Workers asked for camps elsewhere in Bahrain <sup>[N48](#n48)</sup>. At an August 2024 awareness event it gave workers free medical coupons <sup>[N46 (2024)](#n46)</sup>.
+The embassy in Manama held a consular camp on a weekly holiday: on 24 April 2026 in Hamad Town about 300 people got passport, birth registration, legal, Wage Earners' Welfare Board membership and free medical services <sup>[N47](#n47)</sup>. Workers asked for camps elsewhere in Bahrain <sup>[N47](#n47)</sup>. At an August 2024 awareness event it gave workers free medical coupons <sup>[N45 (2024)](#n45)</sup>.
 
 <a id="cyprus"></a>
 
 ## 14 Cyprus
 
-<a id="is-it-open-and-how-people-go-11"></a>
+<a id="is-it-open-and-how-people-go-10"></a>
 
 ### 14.1 Is it open, and how people go
 
-In the case reported, a Bangladeshi went to Cyprus on a student visa after enrolling online from home, and then looked for work there <sup>[N49](#n49)</sup>. For how student visas are used as work routes, see "Student visas used as work routes" in the Illegal routes doc.
+In the case reported, a Bangladeshi went to Cyprus on a student visa after enrolling online from home, and then looked for work there <sup>[N48](#n48)</sup>. For how student visas are used as work routes, see "Student visas used as work routes" in the Illegal routes doc.
 
 **Student rules,** from the EU's immigration portal and Cyprus's Department of Higher Education:
 
-1. Get admission to a recognised higher education institution as a full-time student; permits are issued only to full-time students <sup>[31](#o31)</sup>.
-2. Before travelling, get a visa from a Cypriot consulate or an entry permit from the Civil Registry and Migration Department; you need proof of enough money for living costs and health insurance, a criminal record certificate (police clearance) and a passport copy <sup>[31](#o31)</sup>.
-3. On arrival, register at the District Aliens and Immigration Unit of the Police, have the medical check, and apply to the Civil Registry and Migration Department for a residence permit within 10 days <sup>[31](#o31), [32](#o32)</sup>.
-4. The residence permit lasts one year; apply to renew it a month before it expires <sup>[31](#o31)</sup>.
+1. Get admission to a recognised higher education institution as a full-time student; permits are issued only to full-time students <sup>[28](#o28)</sup>.
+2. Before travelling, get a visa from a Cypriot consulate or an entry permit from the Civil Registry and Migration Department; you need proof of enough money for living costs and health insurance, a criminal record certificate (police clearance) and a passport copy <sup>[28](#o28)</sup>.
+3. On arrival, register at the District Aliens and Immigration Unit of the Police, have the medical check, and apply to the Civil Registry and Migration Department for a residence permit within 10 days <sup>[28](#o28), [29](#o29)</sup>.
+4. The residence permit lasts one year; apply to renew it a month before it expires <sup>[28](#o28)</sup>.
 
-A student may work at most 20 hours a week, and only in listed sectors (domestic work, waste management, restaurants, recreation centres, cleaning, wholesale trade and repairs, health and social care, agriculture, animal husbandry, fishing, manufacturing and food delivery), on a contract certified by the Department of Labour <sup>[31](#o31)</sup>. A refused or cancelled permit can be challenged before the Administrative Court <sup>[31](#o31)</sup>.
+A student may work at most 20 hours a week, and only in listed sectors (domestic work, waste management, restaurants, recreation centres, cleaning, wholesale trade and repairs, health and social care, agriculture, animal husbandry, fishing, manufacturing and food delivery), on a contract certified by the Department of Labour <sup>[28](#o28)</sup>. A refused or cancelled permit can be challenged before the Administrative Court <sup>[28](#o28)</sup>.
 
 <a id="what-goes-wrong-4"></a>
 
 ### 14.2 What goes wrong
 
-- **Shahriar Ahmed Emon, Larnaca, June 2026.** He went on a student visa three months earlier and needed Tk 40,000-50,000 a month from home, so he looked for work <sup>[N49](#n49)</sup>. On 11 June he told his mother he had a night job starting that evening, and disappeared after 9 pm <sup>[N49](#n49)</sup>. Unknown people used his WhatsApp to demand 35,000 euros from his father; the family agreed to pay Tk 5 lakh but were refused proof he was alive <sup>[N49](#n49)</sup>. His buried body was found in the Kofinou area ten days after he left; police arrested a Bangladeshi, Shahin Babu, 22, whose information led to the body and knife, and relatives said police told them he was stabbed the night he vanished <sup>[N49](#n49)</sup>. The Raipura upazila executive officer said no official word had come from the embassy <sup>[N49](#n49)</sup>.
+- **Shahriar Ahmed Emon, Larnaca, June 2026.** He went on a student visa three months earlier and needed Tk 40,000-50,000 a month from home, so he looked for work <sup>[N48](#n48)</sup>. On 11 June he told his mother he had a night job starting that evening, and disappeared after 9 pm <sup>[N48](#n48)</sup>. Unknown people used his WhatsApp to demand 35,000 euros from his father; the family agreed to pay Tk 5 lakh but were refused proof he was alive <sup>[N48](#n48)</sup>. His buried body was found in the Kofinou area ten days after he left; police arrested a Bangladeshi, Shahin Babu, 22, whose information led to the body and knife, and relatives said police told them he was stabbed the night he vanished <sup>[N48](#n48)</sup>. The Raipura upazila executive officer said no official word had come from the embassy <sup>[N48](#n48)</sup>.
 
 > **Need to know**
 > - Which Bangladesh embassy is accredited to Cyprus, and does the Bangladesh honorary consulate in Larnaca that directories list still help families?
@@ -491,43 +466,43 @@ A student may work at most 20 hours a week, and only in listed sectors (domestic
 
 ### 15.1 What goes wrong
 
-During cost-of-living protests in October 2026, Bangladeshi businesses in Paris were looted; one trader said his phone and electronics shop lost about 90,000 euros of goods <sup>[N50](#n50)</sup>. Bangladeshis running Ria and MoneyGram money-transfer outlets feared attack <sup>[N50](#n50)</sup>. A Bangladeshi day labourer without papers said police checks made it hard to go out to work <sup>[N50](#n50)</sup>. Authorities told foreign residents to carry proof of legal papers, to avoid protest centres and large crowds, and to take care around Bastille, République, Nation and Les Halles <sup>[N50](#n50)</sup>. Buying, keeping or selling looted goods carries up to five years' prison and a 375,000-euro fine <sup>[N50](#n50)</sup>.
+During cost-of-living protests in October 2026, Bangladeshi businesses in Paris were looted; one trader said his phone and electronics shop lost about 90,000 euros of goods <sup>[N49](#n49)</sup>. Bangladeshis running Ria and MoneyGram money-transfer outlets feared attack <sup>[N49](#n49)</sup>. A Bangladeshi day labourer without papers said police checks made it hard to go out to work <sup>[N49](#n49)</sup>. Authorities told foreign residents to carry proof of legal papers, to avoid protest centres and large crowds, and to take care around Bastille, République, Nation and Les Halles <sup>[N49](#n49)</sup>. Buying, keeping or selling looted goods carries up to five years' prison and a 375,000-euro fine <sup>[N49](#n49)</sup>.
 
 <a id="help-and-contacts-4"></a>
 
 ### 15.2 Help and contacts
 
-The Paris and Île-de-France Chamber of Commerce and Industry helps damaged businesses with insurance papers and compensation claims <sup>[N50](#n50)</sup>. The French government offered partial-unemployment pay for workers, more time for taxes, interest-free loans up to 50,000 euros and a small-business fund <sup>[N50](#n50)</sup>.
+The Paris and Île-de-France Chamber of Commerce and Industry helps damaged businesses with insurance papers and compensation claims <sup>[N49](#n49)</sup>. The French government offered partial-unemployment pay for workers, more time for taxes, interest-free loans up to 50,000 euros and a small-business fund <sup>[N49](#n49)</sup>.
 
-The Bangladesh Embassy in Paris is at 109 Avenue Henri Martin, 75116 Paris; the consular counter takes applications Monday to Friday 9:30 am to 12:30 pm and hands documents back 3:00 to 4:30 pm <sup>[33](#o33)</sup>. A Bangladeshi without a valid passport who needs to go home can get a Travel Permit there <sup>[33](#o33)</sup>:
+The Bangladesh Embassy in Paris is at 109 Avenue Henri Martin, 75116 Paris; the consular counter takes applications Monday to Friday 9:30 am to 12:30 pm and hands documents back 3:00 to 4:30 pm <sup>[30](#o30)</sup>. A Bangladeshi without a valid passport who needs to go home can get a Travel Permit there <sup>[30](#o30)</sup>:
 
-1. Download the Travel Permit form from paris.mofa.gov.bd and fill it in <sup>[33](#o33)</sup>.
-2. Bring a copy of the old Bangladeshi passport, a valid 17-digit digital birth registration certificate and three passport photos, and come in person for an interview <sup>[33](#o33)</sup>.
-3. Pay 20 euros by debit or credit card at the counter (no cash or cheques; not refunded) <sup>[33](#o33)</sup>.
-4. Collect it after at least 2-3 working days; it is valid for 3 months <sup>[33](#o33)</sup>.
+1. Download the Travel Permit form from paris.mofa.gov.bd and fill it in <sup>[30](#o30)</sup>.
+2. Bring a copy of the old Bangladeshi passport, a valid 17-digit digital birth registration certificate and three passport photos, and come in person for an interview <sup>[30](#o30)</sup>.
+3. Pay 20 euros by debit or credit card at the counter (no cash or cheques; not refunded) <sup>[30](#o30)</sup>.
+4. Collect it after at least 2-3 working days; it is valid for 3 months <sup>[30](#o30)</sup>.
 
 <a id="portugal"></a>
 
 ## 16 Portugal
 
-<a id="is-it-open-and-how-people-go-12"></a>
+<a id="is-it-open-and-how-people-go-11"></a>
 
 ### 16.1 Is it open, and how people go
 
-More than 50,000 Bangladeshis live in Portugal, which has no embassy or consular office in Bangladesh, so relatives must go to Delhi, and there is no direct flight, community members said in September 2024 <sup>[N51 (2024)](#n51)</sup>. Talks on a Portuguese mission in Dhaka never produced one <sup>[N51 (2024)](#n51)</sup>.
+More than 50,000 Bangladeshis live in Portugal, which has no embassy or consular office in Bangladesh, so relatives must go to Delhi, and there is no direct flight, community members said in September 2024 <sup>[N50 (2024)](#n50)</sup>. Talks on a Portuguese mission in Dhaka never produced one <sup>[N50 (2024)](#n50)</sup>.
 
-**Residence.** Migrants could not renew residence cards for a long time; when AIMA (Portugal's immigration agency) reopened renewals in June 2025 it asked for a declaration from the property's actual owner as proof of address and detailed proof of income scaled to family size <sup>[N13](#n13)</sup>. A Bangladeshi there six years said he had always used a municipality address certificate, and his landlord would not give the declaration <sup>[N13](#n13)</sup>. AIMA's form requires it of tenants: a tenant must give a declaration from the landlord or housing provider stating on what basis they live there <sup>[34](#o34)</sup>.
+**Residence.** Migrants could not renew residence cards for a long time; when AIMA (Portugal's immigration agency) reopened renewals in June 2025 it asked for a declaration from the property's actual owner as proof of address and detailed proof of income scaled to family size <sup>[N13](#n13)</sup>. A Bangladeshi there six years said he had always used a municipality address certificate, and his landlord would not give the declaration <sup>[N13](#n13)</sup>. AIMA's form requires it of tenants: a tenant must give a declaration from the landlord or housing provider stating on what basis they live there <sup>[31](#o31)</sup>.
 
-**Bringing family.** Parliament passed a stricter immigration law on 30 September 2025 <sup>[N13](#n13)</sup>; as Law 61/2025 it came into force on 23 October 2025 <sup>[N14](#n14)</sup>. A resident must now have held a valid residence permit for at least 2 years before asking to bring family, with exceptions including spouses, minor children and highly qualified workers, and family members who join must attend Portuguese language training <sup>[N14](#n14)</sup>. Family who may come: the spouse, minor children, dependent adult children who are single and studying in Portugal, and dependent parents of the resident or spouse <sup>[34](#o34)</sup>. The steps:
+**Bringing family.** Parliament passed a stricter immigration law on 30 September 2025 <sup>[N13](#n13)</sup>; as Law 61/2025 it came into force on 23 October 2025 <sup>[N14](#n14)</sup>. A resident must now have held a valid residence permit for at least 2 years before asking to bring family, with exceptions including spouses, minor children and highly qualified workers, and family members who join must attend Portuguese language training <sup>[N14](#n14)</sup>. Family who may come: the spouse, minor children, dependent adult children who are single and studying in Portugal, and dependent parents of the resident or spouse <sup>[31](#o31)</sup>. The steps:
 
-1. The resident books an appointment and applies in person at any AIMA office, on AIMA's form, with the residence permit, an authenticated copy of the relative's passport, authenticated birth or marriage certificates, the sworn address declaration with the landlord's declaration or property record, proof of means of subsistence, and the relative's criminal record <sup>[34](#o34)</sup>. AIMA's contact centre: +351 217 115 000, Monday to Friday 8:00 to 20:00 <sup>[34](#o34)</sup>.
-2. Within 90 days of AIMA's approval notice, the relative applies for a D6 (family reunification) visa through the Embassy of Portugal in New Delhi, which covers Bangladesh; missing the 90 days cancels the approval <sup>[35](#o35)</sup>. The Consular Section is at N4 Panchsheel Marg, Chanakyapuri, New Delhi 110021, phone +91 11 460 71001, email visas.novadeli@mne.pt <sup>[35](#o35)</sup>.
-3. Before applying, have the police clearance certificate and the birth and marriage certificates legalised by Bangladesh's Ministry of Foreign Affairs and then by Bangladesh's mission in New Delhi; originals are shown at VFS (the Portuguese embassy's visa centre), which keeps copies <sup>[35](#o35)</sup>. The visa fee is not refunded if the visa is refused <sup>[35](#o35)</sup>.
-4. The D6 visa gives two entries and lasts 4 months (120 days); in that time the relative applies to AIMA in Portugal for a residence permit <sup>[35](#o35)</sup>.
+1. The resident books an appointment and applies in person at any AIMA office, on AIMA's form, with the residence permit, an authenticated copy of the relative's passport, authenticated birth or marriage certificates, the sworn address declaration with the landlord's declaration or property record, proof of means of subsistence, and the relative's criminal record <sup>[31](#o31)</sup>. AIMA's contact centre: +351 217 115 000, Monday to Friday 8:00 to 20:00 <sup>[31](#o31)</sup>.
+2. Within 90 days of AIMA's approval notice, the relative applies for a D6 (family reunification) visa through the Embassy of Portugal in New Delhi, which covers Bangladesh; missing the 90 days cancels the approval <sup>[32](#o32)</sup>. The Consular Section is at N4 Panchsheel Marg, Chanakyapuri, New Delhi 110021, phone +91 11 460 71001, email visas.novadeli@mne.pt <sup>[32](#o32)</sup>.
+3. Before applying, have the police clearance certificate and the birth and marriage certificates legalised by Bangladesh's Ministry of Foreign Affairs and then by Bangladesh's mission in New Delhi; originals are shown at VFS (the Portuguese embassy's visa centre), which keeps copies <sup>[32](#o32)</sup>. The visa fee is not refunded if the visa is refused <sup>[32](#o32)</sup>.
+4. The D6 visa gives two entries and lasts 4 months (120 days); in that time the relative applies to AIMA in Portugal for a residence permit <sup>[32](#o32)</sup>.
 
-**Bangladesh Embassy in Lisbon:** Estrada Forte do Alto do Duque Lt 1587, 1400-157 Lisbon, phone +351 21 301 0840; consular queries consular.lisbon@mofa.gov.bd or +351 21 26 97 037 <sup>[36](#o36)</sup>.
+**Bangladesh Embassy in Lisbon:** Estrada Forte do Alto do Duque Lt 1587, 1400-157 Lisbon, phone +351 21 301 0840; consular queries consular.lisbon@mofa.gov.bd or +351 21 26 97 037 <sup>[33](#o33)</sup>.
 
-In October 2025 a Chega party billboard in Montijo with its leader André Ventura read "This is not Bangladesh", part of its anti-immigration campaign <sup>[N52](#n52)</sup>. The Casa do Bangladesh organisation said the matter had come to the attention of the Bangladesh embassy and government <sup>[N52](#n52)</sup>.
+In October 2025 a Chega party billboard in Montijo with its leader André Ventura read "This is not Bangladesh", part of its anti-immigration campaign <sup>[N51](#n51)</sup>. The Casa do Bangladesh organisation said the matter had come to the attention of the Bangladesh embassy and government <sup>[N51](#n51)</sup>.
 
 > **Need to know**
 > - Does AIMA apply Law 61/2025's 2-year wait to the spouse of an ordinary work-permit holder, and how long is the wait for an AIMA reunification appointment in 2026?
@@ -543,11 +518,11 @@ In October 2025 a Chega party billboard in Montijo with its leader André Ventur
 
 Md Fahad, 18, of Chandanaish, Chattogram, whose two uncles run businesses in South Africa after going the same way, was sent by his father on Tk 9 lakh borrowed from various people <sup>[N10](#n10)</sup>. The father paid the broker ring Tk 2 lakh first and Tk 7 lakh into a bank account when the journey began, with Tk 1.5 lakh more due on arrival <sup>[N10](#n10)</sup>. Fahad flew from Dhaka on 30 January 2026, meant to fly on via Ethiopia and Zimbabwe; instead brokers took him from Ethiopia through forest to Zimbabwe and by road to South Africa, walking long stretches over about two weeks <sup>[N10](#n10)</sup>. He reached Musina on 15 February, and news of his death came by phone that night <sup>[N10](#n10)</sup>. The family believe hunger, illness and lack of treatment killed him, and say everything he carried was robbed in the forest; the brokers promised to return the money <sup>[N10](#n10)</sup>.
 
-Six Bangladeshis died in a fire at a supershop in Queenstown, Eastern Cape, on the night of 27 July 2026; one, Md Rajikul Islam, 53, was from Mirkadim, Munshiganj, and the other five from Narayanganj <sup>[N53](#n53)</sup>. Relatives said Rajikul worked at the shop and slept there at night, and the men inside could not get out <sup>[N53](#n53)</sup>. He had gone on 13 May 2026, leaving a wife four months pregnant and three daughters, on about Tk 10 lakh borrowed from relatives <sup>[N53](#n53)</sup>. The local MP said steps were being taken with the local administration to give the family whatever government help was possible <sup>[N53](#n53)</sup>.
+Six Bangladeshis died in a fire at a supershop in Queenstown, Eastern Cape, on the night of 27 July 2026; one, Md Rajikul Islam, 53, was from Mirkadim, Munshiganj, and the other five from Narayanganj <sup>[N52](#n52)</sup>. Relatives said Rajikul worked at the shop and slept there at night, and the men inside could not get out <sup>[N52](#n52)</sup>. He had gone on 13 May 2026, leaving a wife four months pregnant and three daughters, on about Tk 10 lakh borrowed from relatives <sup>[N52](#n52)</sup>. The local MP said steps were being taken with the local administration to give the family whatever government help was possible <sup>[N52](#n52)</sup>.
 
-The Bangladesh High Commission in South Africa is at 410 Farenden Street, Sunnyside, Pretoria 0002, phone 012 343 2105 <sup>[37](#o37)</sup>.
+The Bangladesh High Commission in South Africa is at 410 Farenden Street, Sunnyside, Pretoria 0002, phone 012 343 2105 <sup>[34](#o34)</sup>.
 
-**The legal work route.** South Africa's General Work Visa needs a certificate or waiver from the Minister of Labour confirming that, despite a diligent search, the employer could not find a suitable South African citizen or permanent resident, that the worker's pay and benefits are not below those of locals in similar jobs, and that a signed contract exists <sup>[38 (2024)](#o38)</sup>. The worker also needs qualifications evaluated by SAQA (the South African Qualifications Authority), a medical report, police clearance from every country lived in for 12 months or more in the last 5 years, and the employer's written undertaking to pay deportation costs if needed <sup>[38 (2024)](#o38)</sup>.
+**The legal work route.** South Africa's General Work Visa needs a certificate or waiver from the Minister of Labour confirming that, despite a diligent search, the employer could not find a suitable South African citizen or permanent resident, that the worker's pay and benefits are not below those of locals in similar jobs, and that a signed contract exists <sup>[35 (2024)](#o35)</sup>. The worker also needs qualifications evaluated by SAQA (the South African Qualifications Authority), a medical report, police clearance from every country lived in for 12 months or more in the last 5 years, and the employer's written undertaking to pay deportation costs if needed <sup>[35 (2024)](#o35)</sup>.
 
 > **Need to know**
 > - Where do Bangladeshis lodge a South African work visa (a South African mission in Dhaka or New Delhi, or VFS), and does BMET give clearance for South Africa?
@@ -556,59 +531,59 @@ The Bangladesh High Commission in South Africa is at 410 Farenden Street, Sunnys
 
 ## 18 Egypt
 
-<a id="is-it-open-and-how-people-go-13"></a>
+<a id="is-it-open-and-how-people-go-12"></a>
 
 ### 18.1 Is it open, and how people go
 
-For 2026-27 Egypt's government offered Bangladeshi students 24 scholarships at Al-Azhar University's Al-Sharif Institutes, 18 undergraduate and 6 master's; Bangladesh's foreign ministry asked the Ministry of Education to nominate them, plus up to half as many again for a waiting list <sup>[N54](#n54), [39](#o39)</sup>. The Ministry of Education's notice of 2 November 2026 opened the online form from 3 November to midnight on 17 November 2026, with hard copies due by 3:30 pm on 18 November; anyone already nominated for another government scholarship was asked not to apply <sup>[39](#o39)</sup>. Applicants need basic Arabic (proficiency gets priority); the latest certificate, police clearance, a doctor's fitness certificate and a negative PCR test, each attested by Bangladesh's Ministry of Foreign Affairs (documents authenticated by Bangladesh's Ministry of Foreign Affairs and certified by the Egyptian Embassy, per the embassy's guidelines, which also ask for the original birth certificate showing the mother's name and nationality) <sup>[39](#o39)</sup>; the original birth certificate, showing the mother's name and nationality and attested by the ministry; six photos; and the original passport, valid at least six months <sup>[39](#o39), [N54](#n54)</sup>. Hard copies go in the box at the reception room by Gate 2 of the Bangladesh Secretariat, 9 am to 3:30 pm, addressed to the Deputy Secretary, Scholarship and Engineering University Branch, Room 1706, Building 6, Secondary and Higher Education Division, Ministry of Education <sup>[N54](#n54), [39](#o39)</sup>.
+For 2026-27 Egypt's government offered Bangladeshi students 24 scholarships at Al-Azhar University's Al-Sharif Institutes, 18 undergraduate and 6 master's; Bangladesh's foreign ministry asked the Ministry of Education to nominate them, plus up to half as many again for a waiting list <sup>[N53](#n53), [36](#o36)</sup>. The Ministry of Education's notice of 2 November 2026 opened the online form from 3 November to midnight on 17 November 2026, with hard copies due by 3:30 pm on 18 November; anyone already nominated for another government scholarship was asked not to apply <sup>[36](#o36)</sup>. Applicants need basic Arabic (proficiency gets priority); the latest certificate, police clearance, a doctor's fitness certificate and a negative PCR test, each attested by Bangladesh's Ministry of Foreign Affairs (documents authenticated by Bangladesh's Ministry of Foreign Affairs and certified by the Egyptian Embassy, per the embassy's guidelines, which also ask for the original birth certificate showing the mother's name and nationality) <sup>[36](#o36)</sup>; the original birth certificate, showing the mother's name and nationality and attested by the ministry; six photos; and the original passport, valid at least six months <sup>[36](#o36), [N53](#n53)</sup>. Hard copies go in the box at the reception room by Gate 2 of the Bangladesh Secretariat, 9 am to 3:30 pm, addressed to the Deputy Secretary, Scholarship and Engineering University Branch, Room 1706, Building 6, Secondary and Higher Education Division, Ministry of Education <sup>[N53](#n53), [36](#o36)</sup>.
 
-Egypt's other government scholarships for international students are applied for directly on the Egyptian higher education ministry's "Study in Egypt" platform, study-in-egypt.gov.eg; for Al-Azhar scholarships the Egyptian Embassy in Dhaka (House NE(N) 9, Road 90, Gulshan-2, Dhaka 1212, egyptembassydhaka@gmail.com) asks for the documents by email <sup>[39](#o39)</sup>. The Bangladesh Embassy in Cairo is at House 03, Street 259, New Maadi, Cairo, phone +20 2 2516 2808, email mission.cairo@mofa.gov.bd <sup>[40](#o40)</sup>.
+Egypt's other government scholarships for international students are applied for directly on the Egyptian higher education ministry's "Study in Egypt" platform, study-in-egypt.gov.eg; for Al-Azhar scholarships the Egyptian Embassy in Dhaka (House NE(N) 9, Road 90, Gulshan-2, Dhaka 1212, egyptembassydhaka@gmail.com) asks for the documents by email <sup>[36](#o36)</sup>. The Bangladesh Embassy in Cairo is at House 03, Street 259, New Maadi, Cairo, phone +20 2 2516 2808, email mission.cairo@mofa.gov.bd <sup>[37](#o37)</sup>.
 
 <a id="thailand"></a>
 
 ## 19 Thailand
 
-<a id="is-it-open-and-how-people-go-14"></a>
+<a id="is-it-open-and-how-people-go-13"></a>
 
 ### 19.1 Is it open, and how people go
 
-From 2 January 2025 Bangladeshis apply for Thai visas online at thaievisa.go.th: open an account, fill in the form, upload documents and pay; the e-visa comes by email and the printout is shown at immigration <sup>[N55 (2024)](#n55)</sup>. The application centre stopped taking applications on 24 December 2024 <sup>[N55 (2024)](#n55)</sup>. With India's tourist visas closed to Bangladeshis since the July 2024 uprising, Bangladeshis were looking elsewhere for travel, shopping and treatment <sup>[N55 (2024)](#n55)</sup>. A Thai official advised patients to apply through the Thai embassy in Dhaka for the DT (Destination Thailand) visa: five years, up to six months a stay, one caregiver allowed, and no recommendation letter needed from the Bangladesh embassy in Bangkok <sup>[N56 (2024)](#n56)</sup>.
+From 2 January 2025 Bangladeshis apply for Thai visas online at thaievisa.go.th: open an account, fill in the form, upload documents and pay; the e-visa comes by email and the printout is shown at immigration <sup>[N54 (2024)](#n54)</sup>. The application centre stopped taking applications on 24 December 2024 <sup>[N54 (2024)](#n54)</sup>. With India's tourist visas closed to Bangladeshis since the July 2024 uprising, Bangladeshis were looking elsewhere for travel, shopping and treatment <sup>[N54 (2024)](#n54)</sup>. A Thai official advised patients to apply through the Thai embassy in Dhaka for the DT (Destination Thailand) visa: five years, up to six months a stay, one caregiver allowed, and no recommendation letter needed from the Bangladesh embassy in Bangkok <sup>[N55 (2024)](#n55)</sup>.
 
-**Fees** (Royal Thai Embassy, Dhaka, from 1 September 2025; the embassy resets the taka amounts with the exchange rate, and the fee in force on the day of payment applies whatever the Payment Info Summary says) <sup>[41](#o41)</sup>:
+**Fees** (Royal Thai Embassy, Dhaka, from 1 September 2025; the embassy resets the taka amounts with the exchange rate, and the fee in force on the day of payment applies whatever the Payment Info Summary says) <sup>[38](#o38)</sup>:
 
-- tourist visa: Tk 4,500 single entry, Tk 22,500 multiple entry <sup>[41](#o41)</sup>;
-- Non-Immigrant visa: Tk 9,000 single entry <sup>[41](#o41)</sup>;
-- Destination Thailand Visa (DTV): Tk 45,000 <sup>[41](#o41)</sup>.
+- tourist visa: Tk 4,500 single entry, Tk 22,500 multiple entry <sup>[38](#o38)</sup>;
+- Non-Immigrant visa: Tk 9,000 single entry <sup>[38](#o38)</sup>;
+- Destination Thailand Visa (DTV): Tk 45,000 <sup>[38](#o38)</sup>.
 
 **How to apply for a tourist visa:**
 
-1. Gather the papers: a passport valid at least six months with two blank pages, one 3.5 x 4.5 cm photo on white, the original bank solvency letter and the last 6 months' bank statement showing at least Tk 60,000 per person (Tk 120,000 per family), a return or onward ticket, a visa request letter, and, if employed, the employer's no-objection certificate with salary proof; first-time applicants also submit any old passports <sup>[42 (2022)](#o42), [43 (2023)](#o43)</sup>.
-2. For treatment, add the Thai hospital's appointment letter; an attendant needs a sponsorship letter with the sponsor's bank statement and solvency letter <sup>[42 (2022)](#o42)</sup>.
-3. Apply on thaievisa.go.th and download the Payment Information Summary (PIS) <sup>[44](#o44)</sup>.
-4. Pay online through Commercial Bank of Ceylon (combank.net.bd/thaievisa) or Eastern Bank (onboarding.ebl-bd.com/thaipayment/start), 9:00 to 12:00 on the embassy's working days, and upload the PIS page; the amount must match the PIS exactly, in one payment, or the application is rejected, and nothing is refunded <sup>[44](#o44)</sup>.
-5. Allow 7 working days and apply at least two weeks before travel <sup>[43 (2023)](#o43)</sup>.
+1. Gather the papers: a passport valid at least six months with two blank pages, one 3.5 x 4.5 cm photo on white, the original bank solvency letter and the last 6 months' bank statement showing at least Tk 60,000 per person (Tk 120,000 per family), a return or onward ticket, a visa request letter, and, if employed, the employer's no-objection certificate with salary proof; first-time applicants also submit any old passports <sup>[39 (2022)](#o39), [40 (2023)](#o40)</sup>.
+2. For treatment, add the Thai hospital's appointment letter; an attendant needs a sponsorship letter with the sponsor's bank statement and solvency letter <sup>[39 (2022)](#o39)</sup>.
+3. Apply on thaievisa.go.th and download the Payment Information Summary (PIS) <sup>[41](#o41)</sup>.
+4. Pay online through Commercial Bank of Ceylon (combank.net.bd/thaievisa) or Eastern Bank (onboarding.ebl-bd.com/thaipayment/start), 9:00 to 12:00 on the embassy's working days, and upload the PIS page; the amount must match the PIS exactly, in one payment, or the application is rejected, and nothing is refunded <sup>[41](#o41)</sup>.
+5. Allow 7 working days and apply at least two weeks before travel <sup>[40 (2023)](#o40)</sup>.
 
-A DTV application must be approved by the embassy before the fee is paid; the DTV allows 180 days a stay, extendable once by 180 days, and needs a passport valid 24 months <sup>[45 (2024)](#o45)</sup>.
+A DTV application must be approved by the embassy before the fee is paid; the DTV allows 180 days a stay, extendable once by 180 days, and needs a passport valid 24 months <sup>[42 (2024)](#o42)</sup>.
 
-**Contacts.** Royal Thai Embassy, 18 & 20 Madani Avenue, Baridhara, Dhaka 1212, Sunday to Thursday 9:00-13:00 and 14:00-17:00, visa enquiries 02-222291248 <sup>[43 (2023)](#o43)</sup>. Bangladesh Embassy in Bangkok: 47/8 Ekamai Soi 30, Sukhumvit 63, Bangkok 10110, phone +66 2 390 5107-8; labour and welfare matters fsbangkok@probashi.gov.bd; welfare hotline for Bangladeshis in Thailand and Cambodia +66 818 70 84 43 <sup>[46](#o46)</sup>.
+**Contacts.** Royal Thai Embassy, 18 & 20 Madani Avenue, Baridhara, Dhaka 1212, Sunday to Thursday 9:00-13:00 and 14:00-17:00, visa enquiries 02-222291248 <sup>[40 (2023)](#o40)</sup>. Bangladesh Embassy in Bangkok: 47/8 Ekamai Soi 30, Sukhumvit 63, Bangkok 10110, phone +66 2 390 5107-8; labour and welfare matters fsbangkok@probashi.gov.bd; welfare hotline for Bangladeshis in Thailand and Cambodia +66 818 70 84 43 <sup>[43](#o43)</sup>.
 
 <a id="what-goes-wrong-7"></a>
 
 ### 19.2 What goes wrong
 
-The Thai official warned that papers submitted through agents should be checked, that there could be fines, and that an applicant with forged or false documents may be blacklisted <sup>[N56 (2024)](#n56)</sup>. In May 2026 tourism sector people said Thai visas were taking a long time and applications were regularly refused, some even from people who had held a Thai visa before <sup>[N57](#n57)</sup>.
+The Thai official warned that papers submitted through agents should be checked, that there could be fines, and that an applicant with forged or false documents may be blacklisted <sup>[N55 (2024)](#n55)</sup>. In May 2026 tourism sector people said Thai visas were taking a long time and applications were regularly refused, some even from people who had held a Thai visa before <sup>[N56](#n56)</sup>.
 
 <a id="fiji"></a>
 
 ## 20 Fiji
 
-<a id="is-it-open-and-how-people-go-15"></a>
+<a id="is-it-open-and-how-people-go-14"></a>
 
 ### 20.1 Is it open, and how people go
 
 In May 2026 BOESL advertised 105 jobs for men in Fiji in 38 categories, ages 22 to 35, applied for online by 10 May with no application fee <sup>[N8](#n8)</sup>. Contracts were three years, renewable, 8 hours a day, 6 days a week <sup>[N8](#n8)</sup>.
 
-**The work permit.** Fiji's long-term work permit covers a job with a locally registered company for one to three years; it is lodged online on Fiji Immigration's Immi Hub portal, and a first-time applicant must be outside Fiji <sup>[47](#o47)</sup>. It needs a police report from the country the worker lived in for 12 months or more, a medical report, a passport valid more than six months, a CV, academic qualifications and a signed employment contract <sup>[47](#o47)</sup>. The fee is FJD 650.05 (Fiji dollars) to apply and FJD 185.00 to issue the permit <sup>[47](#o47), [48](#o48)</sup>. False information in the application can bring prison, a fine or both <sup>[47](#o47)</sup>. Fiji Immigration's website has a Permit Letter Verification service on Immi Hub (immihub.immigration.gov.fj) for checking a permit letter <sup>[47](#o47)</sup>.
+**The work permit.** Fiji's long-term work permit covers a job with a locally registered company for one to three years; it is lodged online on Fiji Immigration's Immi Hub portal, and a first-time applicant must be outside Fiji <sup>[44](#o44)</sup>. It needs a police report from the country the worker lived in for 12 months or more, a medical report, a passport valid more than six months, a CV, academic qualifications and a signed employment contract <sup>[44](#o44)</sup>. The fee is FJD 650.05 (Fiji dollars) to apply and FJD 185.00 to issue the permit <sup>[44](#o44), [45](#o45)</sup>. False information in the application can bring prison, a fine or both <sup>[44](#o44)</sup>. Fiji Immigration's website has a Permit Letter Verification service on Immi Hub (immihub.immigration.gov.fj) for checking a permit letter <sup>[44](#o44)</sup>.
 
 <a id="what-it-costs-and-pays-3"></a>
 
@@ -624,53 +599,53 @@ In May 2026 BOESL advertised 105 jobs for men in Fiji in 38 categories, ages 22 
 
 ### 20.3 What goes wrong
 
-In 2025, 26 Bangladeshi workers at a supermarket complained in person to Fiji's prime minister Sitiveni Rabuka of unfit housing, too little food and broken job conditions; he ordered the employment and immigration minister to investigate <sup>[N58](#n58)</sup>.
+In 2025, 26 Bangladeshi workers at a supermarket complained in person to Fiji's prime minister Sitiveni Rabuka of unfit housing, too little food and broken job conditions; he ordered the employment and immigration minister to investigate <sup>[N57](#n57)</sup>.
 
 <a id="china"></a>
 
 ## 21 China
 
-<a id="is-it-open-and-how-people-go-16"></a>
+<a id="is-it-open-and-how-people-go-15"></a>
 
 ### 21.1 Is it open, and how people go
 
-Chinese government scholarships for 2027-28 (Type A, through China's embassy in Bangladesh) cover bachelor's to PhD and scholar programmes, closing on campuschina.org on 10 January 2027 <sup>[N59](#n59), [N60](#n60)</sup>. In the embassy's last call they paid full tuition, on-campus housing, medical insurance, a monthly allowance of about CNY 2,500-3,500 (Chinese yuan) depending on level, and the international return fare <sup>[49](#o49)</sup>. Applications are made online only, at www.campuschina.org <sup>[49](#o49)</sup>. Age limits: under 25 for bachelor's, 35 for master's, 40 for PhD, 45 and 50 for general and senior scholars <sup>[N59](#n59)</sup>. Apply on the scholarship website, choosing "Type A" and agency number 0501 <sup>[N59](#n59)</sup>. The Bangladesh Embassy in Beijing is at 42 Guang Hua Lu, Chaoyang District, Beijing 100600, phone +86 10 6532 2521, email mission.beijing@mofa.gov.bd <sup>[50](#o50)</sup>.
+Chinese government scholarships for 2027-28 (Type A, through China's embassy in Bangladesh) cover bachelor's to PhD and scholar programmes, closing on campuschina.org on 10 January 2027 <sup>[N58](#n58), [N59](#n59)</sup>. In the embassy's last call they paid full tuition, on-campus housing, medical insurance, a monthly allowance of about CNY 2,500-3,500 (Chinese yuan) depending on level, and the international return fare <sup>[46](#o46)</sup>. Applications are made online only, at www.campuschina.org <sup>[46](#o46)</sup>. Age limits: under 25 for bachelor's, 35 for master's, 40 for PhD, 45 and 50 for general and senior scholars <sup>[N58](#n58)</sup>. Apply on the scholarship website, choosing "Type A" and agency number 0501 <sup>[N58](#n58)</sup>. The Bangladesh Embassy in Beijing is at 42 Guang Hua Lu, Chaoyang District, Beijing 100600, phone +86 10 6532 2521, email mission.beijing@mofa.gov.bd <sup>[47](#o47)</sup>.
 
 <a id="sri-lanka"></a>
 
 ## 22 Sri Lanka
 
-<a id="is-it-open-and-how-people-go-17"></a>
+<a id="is-it-open-and-how-people-go-16"></a>
 
 ### 22.1 Is it open, and how people go
 
-Tourists can go to Sri Lanka after applying online; a direct ticket costs at least Tk 70,000, tourism sector people said in May 2026 <sup>[N57](#n57)</sup>. Every visitor needs an ETA (Electronic Travel Authorization) before arriving <sup>[51](#o51)</sup>. For Bangladeshis, as SAARC (South Asian Association for Regional Cooperation) nationals, a 30-day double-entry tourist ETA costs US$20 applied for in advance and US$25 on arrival <sup>[52](#o52)</sup>. Bangladesh is not among the 40 countries whose nationals get the tourist ETA free from 25 May 2026 <sup>[51](#o51)</sup>. The Bangladesh High Commission in Colombo is at No. 3, Srimath R.G. Senanayake Mawatha, Colombo 07, phone +94 11 2695 744 <sup>[53](#o53)</sup>.
+Tourists can go to Sri Lanka after applying online; a direct ticket costs at least Tk 70,000, tourism sector people said in May 2026 <sup>[N56](#n56)</sup>. Every visitor needs an ETA (Electronic Travel Authorization) before arriving <sup>[48](#o48)</sup>. For Bangladeshis, as SAARC (South Asian Association for Regional Cooperation) nationals, a 30-day double-entry tourist ETA costs US$20 applied for in advance and US$25 on arrival <sup>[49](#o49)</sup>. Bangladesh is not among the 40 countries whose nationals get the tourist ETA free from 25 May 2026 <sup>[48](#o48)</sup>. The Bangladesh High Commission in Colombo is at No. 3, Srimath R.G. Senanayake Mawatha, Colombo 07, phone +94 11 2695 744 <sup>[50](#o50)</sup>.
 
 <a id="what-goes-wrong-9"></a>
 
 ### 22.2 What goes wrong
 
-On 1 November 2025 immigration police at Dhaka airport stopped 22 of 30 workers going to Sri Lanka through China Civil Engineering Construction Corporation (CCECC) for a two-year ADB-funded (Asian Development Bank) project, and told them to get clearance from the Special Branch head office <sup>[N61](#n61)</sup>. CCECC's recruiter said they had BMET certificates and both embassies' no-objection letters and the other eight flew on the same papers; a Special Branch officer said their visas read "no work permit" <sup>[N61](#n61)</sup>.
+On 1 November 2025 immigration police at Dhaka airport stopped 22 of 30 workers going to Sri Lanka through China Civil Engineering Construction Corporation (CCECC) for a two-year ADB-funded (Asian Development Bank) project, and told them to get clearance from the Special Branch head office <sup>[N60](#n60)</sup>. CCECC's recruiter said they had BMET certificates and both embassies' no-objection letters and the other eight flew on the same papers; a Special Branch officer said their visas read "no work permit" <sup>[N60](#n60)</sup>.
 
 <a id="nepal"></a>
 
 ## 23 Nepal
 
-<a id="is-it-open-and-how-people-go-18"></a>
+<a id="is-it-open-and-how-people-go-17"></a>
 
 ### 23.1 Is it open, and how people go
 
-Nepal still gives Bangladeshis a visa on arrival, tourism sector people said in May 2026; a ticket under Tk 40,000 is hard to find <sup>[N57](#n57)</sup>. As SAARC citizens, Bangladeshis get a free visa of up to 30 days on their first visit in a visa year; after that a multiple-entry tourist visa costs US$30 for 15 days, US$50 for 30 days or US$125 for 90 days <sup>[54](#o54)</sup>. An extension costs US$45 for at least 15 days plus US$3 for each extra day, with a late fine of US$5 a day <sup>[54](#o54)</sup>. The Bangladesh Embassy in Kathmandu is at Basundhara, Ward No. 3, Chakrapath, phone +977 1 4970130 <sup>[55](#o55)</sup>. Brokers have flown young men promised Australia to Kathmandu instead and held them there for ransom (see [Australia](#australia)) <sup>[N21](#n21)</sup>.
+Nepal still gives Bangladeshis a visa on arrival, tourism sector people said in May 2026; a ticket under Tk 40,000 is hard to find <sup>[N56](#n56)</sup>. As SAARC citizens, Bangladeshis get a free visa of up to 30 days on their first visit in a visa year; after that a multiple-entry tourist visa costs US$30 for 15 days, US$50 for 30 days or US$125 for 90 days <sup>[51](#o51)</sup>. An extension costs US$45 for at least 15 days plus US$3 for each extra day, with a late fine of US$5 a day <sup>[51](#o51)</sup>. The Bangladesh Embassy in Kathmandu is at Basundhara, Ward No. 3, Chakrapath, phone +977 1 4970130 <sup>[52](#o52)</sup>. Brokers have flown young men promised Australia to Kathmandu instead and held them there for ransom (see [Australia](#australia)) <sup>[N21](#n21)</sup>.
 
 <a id="mauritius"></a>
 
 ## 24 Mauritius
 
-<a id="is-it-open-and-how-people-go-19"></a>
+<a id="is-it-open-and-how-people-go-18"></a>
 
 ### 24.1 Is it open, and how people go
 
-Mauritius's market for Bangladeshi workers has long been closed; on 8 June 2026 the two governments agreed in principle to sign an MoU quickly to reopen it <sup>[N9](#n9)</sup>. Mauritius said it wants skilled workers especially for textiles and would send a draft; Bangladesh offered doctors, engineers and nurses too <sup>[N9](#n9)</sup>. Hiring more Bangladeshis had been discussed in April 2024 <sup>[N62 (2024)](#n62)</sup>. The Bangladesh High Commission in Port Louis is on the 8th floor of Hennessey Court, Pope Hennessey Street, phone +230 212 9527; migrant worker matters go to fsportlouis@probashi.gov.bd and passport and other consular matters to consular.portlouis@mofa.gov.bd <sup>[56](#o56)</sup>.
+Mauritius's market for Bangladeshi workers has long been closed; on 8 June 2026 the two governments agreed in principle to sign an MoU quickly to reopen it <sup>[N9](#n9)</sup>. Mauritius said it wants skilled workers especially for textiles and would send a draft; Bangladesh offered doctors, engineers and nurses too <sup>[N9](#n9)</sup>. Hiring more Bangladeshis had been discussed in April 2024 <sup>[N61 (2024)](#n61)</sup>. The Bangladesh High Commission in Port Louis is on the 8th floor of Hennessey Court, Pope Hennessey Street, phone +230 212 9527; migrant worker matters go to fsportlouis@probashi.gov.bd and passport and other consular matters to consular.portlouis@mofa.gov.bd <sup>[53](#o53)</sup>.
 
 > **Need to know**
 > - Has the Bangladesh-Mauritius recruitment MoU been signed since the June 2026 agreement in principle, and which agencies may recruit under it?
@@ -683,19 +658,19 @@ Mauritius's market for Bangladeshi workers has long been closed; on 8 June 2026 
 
 ### 25.1 What goes wrong
 
-On Monday 31 August 2026 Indonesia's navy detained 16 migrants, 8 of them Bangladeshi, crossing illegally from Malaysia to Riau province by speedboat, at Pantai Purnama, West Dumai, acting on intelligence about an illegal landing point <sup>[N63](#n63)</sup>.
+On Monday 31 August 2026 Indonesia's navy detained 16 migrants, 8 of them Bangladeshi, crossing illegally from Malaysia to Riau province by speedboat, at Pantai Purnama, West Dumai, acting on intelligence about an illegal landing point <sup>[N62](#n62)</sup>.
 
 <a id="bulgaria"></a>
 
 ## 26 Bulgaria
 
-<a id="is-it-open-and-how-people-go-20"></a>
+<a id="is-it-open-and-how-people-go-19"></a>
 
 ### 26.1 Is it open, and how people go
 
-In December 2024 Bulgaria let Bangladeshi students apply for visas at its embassies in Hanoi and Jakarta, agreed to take work visa applications at convenient embassies, and confirmed a VFS visa service would start in Dhaka <sup>[N64 (2024)](#n64)</sup>.
+In December 2024 Bulgaria let Bangladeshi students apply for visas at its embassies in Hanoi and Jakarta, agreed to take work visa applications at convenient embassies, and confirmed a VFS visa service would start in Dhaka <sup>[N63 (2024)](#n63)</sup>.
 
-Bulgaria has no functioning embassy in Bangladesh; its embassy in New Delhi covers Bangladesh <sup>[57](#o57)</sup>. It is at 16/17 Chandragupta Marg, Chanakyapuri, New Delhi 110021; the consular office takes visa applications Monday to Thursday 10:00 to 15:00, by appointment booked only by email at consular.delhi@mfa.bg, phone +91 966 776 5100 <sup>[57](#o57)</sup>. Bangladesh's embassy in Bucharest, Romania, covers Bulgaria (see [Romania](#romania)) <sup>[57](#o57)</sup>.
+Bulgaria has no functioning embassy in Bangladesh; its embassy in New Delhi covers Bangladesh <sup>[54](#o54)</sup>. It is at 16/17 Chandragupta Marg, Chanakyapuri, New Delhi 110021; the consular office takes visa applications Monday to Thursday 10:00 to 15:00, by appointment booked only by email at consular.delhi@mfa.bg, phone +91 966 776 5100 <sup>[54](#o54)</sup>. Bangladesh's embassy in Bucharest, Romania, covers Bulgaria (see [Romania](#romania)) <sup>[54](#o54)</sup>.
 
 > **Need to know**
 > - Has the VFS centre for Bulgaria opened in Dhaka, and does BMET clear workers for Bulgaria?
@@ -704,11 +679,11 @@ Bulgaria has no functioning embassy in Bangladesh; its embassy in New Delhi cove
 
 ## 27 Romania
 
-<a id="is-it-open-and-how-people-go-21"></a>
+<a id="is-it-open-and-how-people-go-20"></a>
 
 ### 27.1 Is it open, and how people go
 
-Romania's government offers a free summer course in Romanian language and culture; in 2026 applications went by email to ro.summercourses@edu.gov.ro and international@edu.gov.ro by 15 May, notified through Romania's embassy in New Delhi <sup>[N65](#n65)</sup>. Romania's embassy in New Delhi normally receives Bangladeshis' visa applications; since December 2025 student and family reunification visa files can also be handed in at Romania's missions in Kuala Lumpur, Hanoi and Bangkok <sup>[N66](#n66)</sup>. The Bangladesh Embassy in Bucharest is at Strada Dr. Burgehlea nr. 5, Sector 2, Bucharest 030167; office +40 374 469 050, consular service +40 753 385 877, email mission.bucharest@mofa.gov.bd <sup>[58](#o58)</sup>.
+Romania's government offers a free summer course in Romanian language and culture; in 2026 applications went by email to ro.summercourses@edu.gov.ro and international@edu.gov.ro by 15 May, notified through Romania's embassy in New Delhi <sup>[N64](#n64)</sup>. Romania's embassy in New Delhi normally receives Bangladeshis' visa applications; since December 2025 student and family reunification visa files can also be handed in at Romania's missions in Kuala Lumpur, Hanoi and Bangkok <sup>[N65](#n65)</sup>. The Bangladesh Embassy in Bucharest is at Strada Dr. Burgehlea nr. 5, Sector 2, Bucharest 030167; office +40 374 469 050, consular service +40 753 385 877, email mission.bucharest@mofa.gov.bd <sup>[55](#o55)</sup>.
 
 > **Need to know**
 > - Where do Bangladeshis now lodge Romanian work visas (only New Delhi, or also Kuala Lumpur, Hanoi or Bangkok), and how long is the wait for an appointment?
@@ -717,11 +692,11 @@ Romania's government offers a free summer course in Romanian language and cultur
 
 ## 28 Algeria
 
-<a id="is-it-open-and-how-people-go-22"></a>
+<a id="is-it-open-and-how-people-go-21"></a>
 
 ### 28.1 Is it open, and how people go
 
-In June 2025 Algeria's ambassador said in Chapainawabganj that Bangladeshis who go to set up mango orchards would get land free, with electricity and gas, and that direct flights were being sought <sup>[N67](#n67)</sup>. The Bangladesh Embassy in Algiers is at 24 Chemin Cheikh Bachir El Ibrahimi, Poirson, El Biar, Algiers; reception +213 23 05 03 01, emergency +213 552 18 18 18, email mission.algiers@mofa.gov.bd <sup>[59](#o59)</sup>.
+In June 2025 Algeria's ambassador said in Chapainawabganj that Bangladeshis who go to set up mango orchards would get land free, with electricity and gas, and that direct flights were being sought <sup>[N66](#n66)</sup>. The Bangladesh Embassy in Algiers is at 24 Chemin Cheikh Bachir El Ibrahimi, Poirson, El Biar, Algiers; reception +213 23 05 03 01, emergency +213 552 18 18 18, email mission.algiers@mofa.gov.bd <sup>[56](#o56)</sup>.
 
 <a id="references"></a>
 
@@ -744,52 +719,49 @@ In June 2025 Algeria's ambassador said in Chapainawabganj that Bangladeshis who 
 11. <a id="o11"></a>Embassy of Bangladesh, Tehran. [Address of the Embassy and contact details](https://tehran.mofa.gov.bd/pages/static-pages/695266a335ce18e1c05aa822). Accessed 24 Nov 2026. Undated: possibly outdated.
 12. <a id="o12"></a>Government of Spain, Ministry of Inclusion, Social Security and Migration (La Moncloa), 16 Apr 2026. [Preguntas y respuestas: regularización extraordinaria 2026](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Documents/2026/160426-preguntas-frecuentes-regularizacion-extraordinaria.pdf). Accessed 24 Nov 2026.
 13. <a id="o13"></a>Government of Spain, La Moncloa, 2 Jul 2026. [El plazo de presentación para la regularización extraordinaria concluye con 1.174.978 solicitudes recibidas](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2026/020726-balance-regularizacion-extraordinaria.aspx). Accessed 24 Nov 2026.
-14. <a id="o14"></a>German Embassy Dhaka, 14 Jan 2026. [Information for visa applicants for Opportunity card (Sections 20a + 20b Residence Act)](https://dhaka.diplo.de/bd-en/service/2685670-2685670). Accessed 24 Nov 2026.
-15. <a id="o15"></a>German Embassy Dhaka, 12 Jan 2026. [FAQ - Opportunity Card](https://dhaka.diplo.de/bd-en/service/2689564-2689564). Accessed 24 Nov 2026.
-16. <a id="o16"></a>German Embassy Dhaka, 22 Nov 2026. [Information regarding Study Visa](https://dhaka.diplo.de/bd-en/service/2685884-2685884). Accessed 24 Nov 2026.
-17. <a id="o17"></a>Austrian Embassy New Delhi (Federal Ministry for European and International Affairs). [Austrian Embassy New Delhi](https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/). Accessed 24 Nov 2026. Undated: possibly outdated.
-18. <a id="o18"></a>Austrian Federal Government, migration.gv.at. [Temporary residence](https://www.migration.gv.at/en/types-of-immigration/temporary-residence/). Accessed 24 Nov 2026. Undated: possibly outdated.
-19. <a id="o19"></a>Austrian Federal Ministry of the Interior. [Residence permit student](https://bmi.gv.at/312_EN/33/start.aspx). Accessed 24 Nov 2026. Undated: possibly outdated.
-20. <a id="o20"></a>Embassy of Hungary, New Delhi. [1.2 General Consular Information](https://delhi.mfa.gov.hu/en/1_2-general-consular-information). Accessed 24 Nov 2026. Undated: possibly outdated.
-21. <a id="o21"></a>Embassy of Bangladesh, Vienna. [Home page (Ambassador's message)](https://vienna.mofa.gov.bd/). Accessed 24 Nov 2026. Undated: possibly outdated.
-22. <a id="o22"></a>Embassy of Bangladesh, Vienna. [Address and Phone Number](https://vienna.mofa.gov.bd/pages/static-pages/695266a335ce18e1c05aa80f). Accessed 24 Nov 2026. Undated: possibly outdated.
-23. <a id="o23"></a>Tempus Public Foundation (Stipendium Hungaricum). [Sending partners: Bangladesh](https://stipendiumhungaricum.hu/partners/?partner=bangladesh). Accessed 24 Nov 2026. Undated: possibly outdated.
-24. <a id="o24"></a>Tempus Public Foundation (Stipendium Hungaricum). [Apply for Scholarship](https://stipendiumhungaricum.hu/apply/). Accessed 24 Nov 2026. Undated: possibly outdated.
-25. <a id="o25"></a>Bureau of Consular Affairs, Ministry of Foreign Affairs, Republic of China (Taiwan), 21 Jun 2022. [ROC Embassies and Missions Abroad: Bangladesh](https://www.boca.gov.tw/sp-foof-countrycp-01-122-07ecd-2.html). Accessed 24 Nov 2026. Possibly outdated.
-26. <a id="o26"></a>Taipei Economic and Cultural Center in India. [Student Visa for pursuing degrees](https://www.roc-taiwan.org/in_en/post/163.html). Accessed 24 Nov 2026. Undated: possibly outdated.
-27. <a id="o27"></a>New Zealand Ministry of Foreign Affairs and Trade. [High Commission for the People's Republic of Bangladesh](https://www.mfat.govt.nz/en/countries-and-regions/asia/bangladesh/high-commission-for-the-peoples-republic-of-bangladesh). Accessed 24 Nov 2026. Undated: possibly outdated.
-28. <a id="o28"></a>Danish Agency for International Recruitment and Integration (SIRI), 30 Sep 2026. [New rules for third-country students in state-approved higher educational programmes](https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/09/SIRI---Nye-regler-for-studerende). Accessed 24 Nov 2026.
-29. <a id="o29"></a>Embassy of Denmark in Bangladesh. [Study Permit](https://um.dk/bangladesh/en/travel-and-residence/practical-information/residence-permit/study-permit/). Accessed 24 Nov 2026. Undated: possibly outdated.
-30. <a id="o30"></a>Danish Agency for International Recruitment and Integration (SIRI), 1 Oct 2026. [Higher education (residence permit as a student)](https://nyidanmark.dk/en-GB/Applying/Study/Higher%20education). Accessed 24 Nov 2026.
-31. <a id="o31"></a>European Commission, EU Immigration Portal. [Student: Cyprus](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-cyprus_en). Accessed 24 Nov 2026. Undated: possibly outdated.
-32. <a id="o32"></a>Cyprus Department of Higher Education. [Applications from candidate students outside the EU](https://highereducation.ac.cy/index.php/en/spoudes-cyprus/aitiseis-ektos-ee). Accessed 24 Nov 2026. Undated: possibly outdated.
-33. <a id="o33"></a>Embassy of Bangladesh, Paris, 21 Oct 2026. [Travel Permit (Emergency Repatriation)](https://paris.mofa.gov.bd/pages/static-pages/6a7ae4c7ee403ad10610bdfe). Accessed 24 Nov 2026.
-34. <a id="o34"></a>AIMA (Agency for Integration, Migration and Asylum), Portugal. [Family reunification with a family member outside Portugal (Art. 98(1))](https://aima.gov.pt/en/viver/reagrupamento-familiar-com-familiar-fora-de-territorio-nacional-art-98-o-n-o-1). Accessed 24 Nov 2026. Undated: possibly outdated.
-35. <a id="o35"></a>Embassy of Portugal, New Delhi. [D6 checklist: family reunification](https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/CHECKLIST_FOR_D6.pdf). Accessed 24 Nov 2026. Undated: possibly outdated.
-36. <a id="o36"></a>Embassy of Bangladesh, Lisbon. [Address and Phone Number](https://lisbon.mofa.gov.bd/pages/static-pages/695266aa35ce18e1c05aaa81). Accessed 24 Nov 2026. Undated: possibly outdated.
-37. <a id="o37"></a>South African Government (gov.za). [Bangladesh [People's Republic of] High Commission](https://www.gov.za/about-government/contact-directory/foreign-reps/bangladesh-peoples-republic-high-commission). Accessed 24 Nov 2026. Undated: possibly outdated.
-38. <a id="o38"></a>South African Embassy, Washington DC (DIRCO), 11 Apr 2024. [Requirements for General Work Visa](https://dirco.gov.za/washingtondc/wp-content/uploads/sites/76/2025/04/GENERAL-WORK-VISA.pdf). Accessed 24 Nov 2026. Possibly outdated.
-39. <a id="o39"></a>Secondary and Higher Education Division, Ministry of Education, Bangladesh, 2 Nov 2026. [Scholarships for study at Al-Azhar Al-Sharif Institutes, Egypt, 2026-27 (notice of 2 Nov 2026)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/10/15077635-03be-4790-9cbb-599ccd3ff40f.pdf). Accessed 24 Nov 2026.
-40. <a id="o40"></a>Embassy of Bangladesh, Cairo. [Address and Phone Numbers](https://cairo.mofa.gov.bd/pages/static-pages/6952667635ce18e1c05a949a). Accessed 24 Nov 2026. Undated: possibly outdated.
-41. <a id="o41"></a>Royal Thai Embassy, Dhaka, 6 Aug 2025. [Updated e-Visa Fee and Legalization](https://image.mfa.go.th/mfa/0/LkQFxO2KRZ/Consular_Fee_sep2025.jpg). Accessed 24 Nov 2026. Possibly outdated.
-42. <a id="o42"></a>Royal Thai Embassy, Dhaka, 1 Dec 2022. [Thai visa application: Tourist Visa (TR) checklist](https://image.mfa.go.th/mfa/0/LkQFxO2KRZ/Tourist_Visa_(TR_METV_MT)_1_December_2022-1.png). Accessed 24 Nov 2026. Possibly outdated.
-43. <a id="o43"></a>Royal Thai Embassy, Dhaka, 7 Dec 2023. [Tourist Visa (TR)](https://dhaka.thaiembassy.org/en/publicservice/tourist-visa-tr-2?page=5d83296315e39c2540006a60&menu=5d83296215e39c2540006a10). Accessed 24 Nov 2026. Possibly outdated.
-44. <a id="o44"></a>Royal Thai Embassy, Dhaka, 21 Aug 2025. [Facilitation of Payment for e-Visa Application](https://image.mfa.go.th/mfa/0/LkQFxO2KRZ/Facilitation_of_e-visa_payment.jpg). Accessed 24 Nov 2026. Possibly outdated.
-45. <a id="o45"></a>Royal Thai Embassy, Dhaka, 26 Aug 2024. [Destination Thailand Visa (DTV) checklist](https://image.mfa.go.th/mfa/0/LkQFxO2KRZ/DTV/9032E00F3DFFC3C44AD6CDAFAB748E1980F37F3C_THAI_VISA_APPLICATION_FOR_DTV_page-0001.jpg). Accessed 24 Nov 2026. Possibly outdated.
-46. <a id="o46"></a>Embassy of Bangladesh, Bangkok. [Address and Phone Number](https://bangkok.mofa.gov.bd/pages/static-pages/695266af35ce18e1c05aac7c). Accessed 24 Nov 2026. Undated: possibly outdated.
-47. <a id="o47"></a>Fiji Immigration Department. [Long Term Work Permit](https://immigration.gov.fj/long-term-work-permit/). Accessed 24 Nov 2026. Archived copy, Wayback Machine, 12 Oct 2026: [https://web.archive.org/web/20261012073807/https://www.immigration.gov.fj/long-term-work-permit](https://web.archive.org/web/20261012073807/https://www.immigration.gov.fj/long-term-work-permit). Undated: possibly outdated.
-48. <a id="o48"></a>Fiji Immigration Department, 1 Aug 2025. [Public notice: new immigration services fees](https://www.immigration.gov.fj/wp-content/uploads/2025/08/new-fees-for-2025.pdf). Accessed 24 Nov 2026. Archived copy, Wayback Machine, 12 Oct 2026: [https://web.archive.org/web/20261012073015/https://www.immigration.gov.fj/wp-content/uploads/2025/08/new-fees-for-2025.pdf](https://web.archive.org/web/20261012073015/https://www.immigration.gov.fj/wp-content/uploads/2025/08/new-fees-for-2025.pdf). Possibly outdated.
-49. <a id="o49"></a>Embassy of China in Bangladesh, 19 Dec 2025. [Announcement: Chinese Government Scholarship (CGS) / CSC Type A](https://bd.china-embassy.gov.cn/eng/sghd/202512/t20251219_11776194.htm). Accessed 24 Nov 2026.
-50. <a id="o50"></a>Embassy of Bangladesh, Beijing. [Address and Phone Number](https://beijing.mofa.gov.bd/pages/static-pages/6952668e35ce18e1c05aa034). Accessed 24 Nov 2026. Undated: possibly outdated.
-51. <a id="o51"></a>Department of Immigration and Emigration, Sri Lanka, 25 May 2026. [Special notice: free tourist visas for nationals of 40 countries](https://www.immigration.gov.lk/content/files/visa/Free%20Tourist%20Visas%20for%20Nationals%20of%2040%20Selected%20Countries.pdf). Accessed 24 Nov 2026.
-52. <a id="o52"></a>Department of Immigration and Emigration, Sri Lanka. [Visa Fees](https://www.immigration.gov.lk/pages_e.php?id=45). Accessed 24 Nov 2026. Undated: possibly outdated.
-53. <a id="o53"></a>Bangladesh High Commission, Colombo. [Contact Detail](https://colombo.mofa.gov.bd/pages/static-pages/695266a635ce18e1c05aa927). Accessed 24 Nov 2026. Undated: possibly outdated.
-54. <a id="o54"></a>Nepal Tourism Board. [Tourist Visa](https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa). Accessed 24 Nov 2026. Undated: possibly outdated.
-55. <a id="o55"></a>Embassy of Bangladesh, Kathmandu. [Address and Phone Number](https://kathmandu.mofa.gov.bd/pages/static-pages/6952667c35ce18e1c05a97c7). Accessed 24 Nov 2026. Undated: possibly outdated.
-56. <a id="o56"></a>Bangladesh High Commission, Port Louis. [Address, Email, Phone](https://portlouis.mofa.gov.bd/pages/static-pages/695266af35ce18e1c05aac47). Accessed 24 Nov 2026. Undated: possibly outdated.
-57. <a id="o57"></a>Ministry of Foreign Affairs of Bulgaria. [Bangladesh: embassy information](https://mfa.bg/en/embassyinfo/bangladesh). Accessed 24 Nov 2026. Undated: possibly outdated.
-58. <a id="o58"></a>Embassy of Bangladesh, Bucharest. [Address and Phone Number](https://bucharest.mofa.gov.bd/pages/static-pages/695266b835ce18e1c05aaf58). Accessed 24 Nov 2026. Undated: possibly outdated.
-59. <a id="o59"></a>Embassy of Bangladesh, Algiers. [Address and Phone Number](https://algiers.mofa.gov.bd/pages/static-pages/6952668f35ce18e1c05aa0a2). Accessed 24 Nov 2026. Undated: possibly outdated.
+14. <a id="o14"></a>Austrian Embassy New Delhi (Federal Ministry for European and International Affairs). [Austrian Embassy New Delhi](https://www.bmeia.gv.at/en/austrian-embassy-new-delhi/). Accessed 24 Nov 2026. Undated: possibly outdated.
+15. <a id="o15"></a>Austrian Federal Government, migration.gv.at. [Temporary residence](https://www.migration.gv.at/en/types-of-immigration/temporary-residence/). Accessed 24 Nov 2026. Undated: possibly outdated.
+16. <a id="o16"></a>Austrian Federal Ministry of the Interior. [Residence permit student](https://bmi.gv.at/312_EN/33/start.aspx). Accessed 24 Nov 2026. Undated: possibly outdated.
+17. <a id="o17"></a>Embassy of Hungary, New Delhi. [1.2 General Consular Information](https://delhi.mfa.gov.hu/en/1_2-general-consular-information). Accessed 24 Nov 2026. Undated: possibly outdated.
+18. <a id="o18"></a>Embassy of Bangladesh, Vienna. [Home page (Ambassador's message)](https://vienna.mofa.gov.bd/). Accessed 24 Nov 2026. Undated: possibly outdated.
+19. <a id="o19"></a>Embassy of Bangladesh, Vienna. [Address and Phone Number](https://vienna.mofa.gov.bd/pages/static-pages/695266a335ce18e1c05aa80f). Accessed 24 Nov 2026. Undated: possibly outdated.
+20. <a id="o20"></a>Tempus Public Foundation (Stipendium Hungaricum). [Sending partners: Bangladesh](https://stipendiumhungaricum.hu/partners/?partner=bangladesh). Accessed 24 Nov 2026. Undated: possibly outdated.
+21. <a id="o21"></a>Tempus Public Foundation (Stipendium Hungaricum). [Apply for Scholarship](https://stipendiumhungaricum.hu/apply/). Accessed 24 Nov 2026. Undated: possibly outdated.
+22. <a id="o22"></a>Bureau of Consular Affairs, Ministry of Foreign Affairs, Republic of China (Taiwan), 21 Jun 2022. [ROC Embassies and Missions Abroad: Bangladesh](https://www.boca.gov.tw/sp-foof-countrycp-01-122-07ecd-2.html). Accessed 24 Nov 2026. Possibly outdated.
+23. <a id="o23"></a>Taipei Economic and Cultural Center in India. [Student Visa for pursuing degrees](https://www.roc-taiwan.org/in_en/post/163.html). Accessed 24 Nov 2026. Undated: possibly outdated.
+24. <a id="o24"></a>New Zealand Ministry of Foreign Affairs and Trade. [High Commission for the People's Republic of Bangladesh](https://www.mfat.govt.nz/en/countries-and-regions/asia/bangladesh/high-commission-for-the-peoples-republic-of-bangladesh). Accessed 24 Nov 2026. Undated: possibly outdated.
+25. <a id="o25"></a>Danish Agency for International Recruitment and Integration (SIRI), 30 Sep 2026. [New rules for third-country students in state-approved higher educational programmes](https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/09/SIRI---Nye-regler-for-studerende). Accessed 24 Nov 2026.
+26. <a id="o26"></a>Embassy of Denmark in Bangladesh. [Study Permit](https://um.dk/bangladesh/en/travel-and-residence/practical-information/residence-permit/study-permit/). Accessed 24 Nov 2026. Undated: possibly outdated.
+27. <a id="o27"></a>Danish Agency for International Recruitment and Integration (SIRI), 1 Oct 2026. [Higher education (residence permit as a student)](https://nyidanmark.dk/en-GB/Applying/Study/Higher%20education). Accessed 24 Nov 2026.
+28. <a id="o28"></a>European Commission, EU Immigration Portal. [Student: Cyprus](https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-cyprus_en). Accessed 24 Nov 2026. Undated: possibly outdated.
+29. <a id="o29"></a>Cyprus Department of Higher Education. [Applications from candidate students outside the EU](https://highereducation.ac.cy/index.php/en/spoudes-cyprus/aitiseis-ektos-ee). Accessed 24 Nov 2026. Undated: possibly outdated.
+30. <a id="o30"></a>Embassy of Bangladesh, Paris, 21 Oct 2026. [Travel Permit (Emergency Repatriation)](https://paris.mofa.gov.bd/pages/static-pages/6a7ae4c7ee403ad10610bdfe). Accessed 24 Nov 2026.
+31. <a id="o31"></a>AIMA (Agency for Integration, Migration and Asylum), Portugal. [Family reunification with a family member outside Portugal (Art. 98(1))](https://aima.gov.pt/en/viver/reagrupamento-familiar-com-familiar-fora-de-territorio-nacional-art-98-o-n-o-1). Accessed 24 Nov 2026. Undated: possibly outdated.
+32. <a id="o32"></a>Embassy of Portugal, New Delhi. [D6 checklist: family reunification](https://www.vfsglobal.com/one-pager/portugal/india/english/pdf/CHECKLIST_FOR_D6.pdf). Accessed 24 Nov 2026. Undated: possibly outdated.
+33. <a id="o33"></a>Embassy of Bangladesh, Lisbon. [Address and Phone Number](https://lisbon.mofa.gov.bd/pages/static-pages/695266aa35ce18e1c05aaa81). Accessed 24 Nov 2026. Undated: possibly outdated.
+34. <a id="o34"></a>South African Government (gov.za). [Bangladesh [People's Republic of] High Commission](https://www.gov.za/about-government/contact-directory/foreign-reps/bangladesh-peoples-republic-high-commission). Accessed 24 Nov 2026. Undated: possibly outdated.
+35. <a id="o35"></a>South African Embassy, Washington DC (DIRCO), 11 Apr 2024. [Requirements for General Work Visa](https://dirco.gov.za/washingtondc/wp-content/uploads/sites/76/2025/04/GENERAL-WORK-VISA.pdf). Accessed 24 Nov 2026. Possibly outdated.
+36. <a id="o36"></a>Secondary and Higher Education Division, Ministry of Education, Bangladesh, 2 Nov 2026. [Scholarships for study at Al-Azhar Al-Sharif Institutes, Egypt, 2026-27 (notice of 2 Nov 2026)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/10/15077635-03be-4790-9cbb-599ccd3ff40f.pdf). Accessed 24 Nov 2026.
+37. <a id="o37"></a>Embassy of Bangladesh, Cairo. [Address and Phone Numbers](https://cairo.mofa.gov.bd/pages/static-pages/6952667635ce18e1c05a949a). Accessed 24 Nov 2026. Undated: possibly outdated.
+38. <a id="o38"></a>Royal Thai Embassy, Dhaka, 6 Aug 2025. [Updated e-Visa Fee and Legalization](https://image.mfa.go.th/mfa/0/LkQFxO2KRZ/Consular_Fee_sep2025.jpg). Accessed 24 Nov 2026. Possibly outdated.
+39. <a id="o39"></a>Royal Thai Embassy, Dhaka, 1 Dec 2022. [Thai visa application: Tourist Visa (TR) checklist](https://image.mfa.go.th/mfa/0/LkQFxO2KRZ/Tourist_Visa_(TR_METV_MT)_1_December_2022-1.png). Accessed 24 Nov 2026. Possibly outdated.
+40. <a id="o40"></a>Royal Thai Embassy, Dhaka, 7 Dec 2023. [Tourist Visa (TR)](https://dhaka.thaiembassy.org/en/publicservice/tourist-visa-tr-2?page=5d83296315e39c2540006a60&menu=5d83296215e39c2540006a10). Accessed 24 Nov 2026. Possibly outdated.
+41. <a id="o41"></a>Royal Thai Embassy, Dhaka, 21 Aug 2025. [Facilitation of Payment for e-Visa Application](https://image.mfa.go.th/mfa/0/LkQFxO2KRZ/Facilitation_of_e-visa_payment.jpg). Accessed 24 Nov 2026. Possibly outdated.
+42. <a id="o42"></a>Royal Thai Embassy, Dhaka, 26 Aug 2024. [Destination Thailand Visa (DTV) checklist](https://image.mfa.go.th/mfa/0/LkQFxO2KRZ/DTV/9032E00F3DFFC3C44AD6CDAFAB748E1980F37F3C_THAI_VISA_APPLICATION_FOR_DTV_page-0001.jpg). Accessed 24 Nov 2026. Possibly outdated.
+43. <a id="o43"></a>Embassy of Bangladesh, Bangkok. [Address and Phone Number](https://bangkok.mofa.gov.bd/pages/static-pages/695266af35ce18e1c05aac7c). Accessed 24 Nov 2026. Undated: possibly outdated.
+44. <a id="o44"></a>Fiji Immigration Department. [Long Term Work Permit](https://immigration.gov.fj/long-term-work-permit/). Accessed 24 Nov 2026. Archived copy, Wayback Machine, 12 Oct 2026: [https://web.archive.org/web/20261012073807/https://www.immigration.gov.fj/long-term-work-permit](https://web.archive.org/web/20261012073807/https://www.immigration.gov.fj/long-term-work-permit). Undated: possibly outdated.
+45. <a id="o45"></a>Fiji Immigration Department, 1 Aug 2025. [Public notice: new immigration services fees](https://www.immigration.gov.fj/wp-content/uploads/2025/08/new-fees-for-2025.pdf). Accessed 24 Nov 2026. Archived copy, Wayback Machine, 12 Oct 2026: [https://web.archive.org/web/20261012073015/https://www.immigration.gov.fj/wp-content/uploads/2025/08/new-fees-for-2025.pdf](https://web.archive.org/web/20261012073015/https://www.immigration.gov.fj/wp-content/uploads/2025/08/new-fees-for-2025.pdf). Possibly outdated.
+46. <a id="o46"></a>Embassy of China in Bangladesh, 19 Dec 2025. [Announcement: Chinese Government Scholarship (CGS) / CSC Type A](https://bd.china-embassy.gov.cn/eng/sghd/202512/t20251219_11776194.htm). Accessed 24 Nov 2026.
+47. <a id="o47"></a>Embassy of Bangladesh, Beijing. [Address and Phone Number](https://beijing.mofa.gov.bd/pages/static-pages/6952668e35ce18e1c05aa034). Accessed 24 Nov 2026. Undated: possibly outdated.
+48. <a id="o48"></a>Department of Immigration and Emigration, Sri Lanka, 25 May 2026. [Special notice: free tourist visas for nationals of 40 countries](https://www.immigration.gov.lk/content/files/visa/Free%20Tourist%20Visas%20for%20Nationals%20of%2040%20Selected%20Countries.pdf). Accessed 24 Nov 2026.
+49. <a id="o49"></a>Department of Immigration and Emigration, Sri Lanka. [Visa Fees](https://www.immigration.gov.lk/pages_e.php?id=45). Accessed 24 Nov 2026. Undated: possibly outdated.
+50. <a id="o50"></a>Bangladesh High Commission, Colombo. [Contact Detail](https://colombo.mofa.gov.bd/pages/static-pages/695266a635ce18e1c05aa927). Accessed 24 Nov 2026. Undated: possibly outdated.
+51. <a id="o51"></a>Nepal Tourism Board. [Tourist Visa](https://ntb.gov.np/plan-your-trip/before-you-come/tourist-visa). Accessed 24 Nov 2026. Undated: possibly outdated.
+52. <a id="o52"></a>Embassy of Bangladesh, Kathmandu. [Address and Phone Number](https://kathmandu.mofa.gov.bd/pages/static-pages/6952667c35ce18e1c05a97c7). Accessed 24 Nov 2026. Undated: possibly outdated.
+53. <a id="o53"></a>Bangladesh High Commission, Port Louis. [Address, Email, Phone](https://portlouis.mofa.gov.bd/pages/static-pages/695266af35ce18e1c05aac47). Accessed 24 Nov 2026. Undated: possibly outdated.
+54. <a id="o54"></a>Ministry of Foreign Affairs of Bulgaria. [Bangladesh: embassy information](https://mfa.bg/en/embassyinfo/bangladesh). Accessed 24 Nov 2026. Undated: possibly outdated.
+55. <a id="o55"></a>Embassy of Bangladesh, Bucharest. [Address and Phone Number](https://bucharest.mofa.gov.bd/pages/static-pages/695266b835ce18e1c05aaf58). Accessed 24 Nov 2026. Undated: possibly outdated.
+56. <a id="o56"></a>Embassy of Bangladesh, Algiers. [Address and Phone Number](https://algiers.mofa.gov.bd/pages/static-pages/6952668f35ce18e1c05aa0a2). Accessed 24 Nov 2026. Undated: possibly outdated.
 
 <a id="needs-an-official-source"></a>
 
@@ -837,30 +809,29 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n38"></a>N38. Prothom Alo, 23 May 2026. [স্পেনে বাংলাদেশিরা পাচ্ছেন সরাসরি পুলিশ ক্লিয়ারেন্স সেবা](https://nagorik.prothomalo.com/durporobash/uim7wrodx6). Accessed 23 Nov 2026.
 - <a id="n39"></a>N39. Prothom Alo, 5 Jun 2024. [স্পেনে পাঁচ বাংলাদেশির জামিনে মুক্তি](https://www.prothomalo.com/bangladesh/bya6loi76b). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n40"></a>N40. Prothom Alo, 3 Mar 2024. [স্পেনের আলিকান্তে ও এলচেতে বাংলাদেশের ব্যবসায়িক সম্ভাবনা](https://nagorik.prothomalo.com/durporobash/tjypp0oyio). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n41"></a>N41. Prothom Alo, 12 Oct 2024. [জার্মানির অপরচুনিটি কার্ড: শিক্ষার্থীরা জেনে নিন আবেদনপদ্ধতি ও বিস্তারিত](https://www.prothomalo.com/education/scholarship/8uy7oddt87). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n42"></a>N42. Prothom Alo, 29 Apr 2024. [বাংলাদেশ থেকে দক্ষ কর্মী নিতে আগ্রহী অস্ট্রিয়া](https://www.prothomalo.com/bangladesh/97wmdkzeub). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n43"></a>N43. Prothom Alo, 14 Jan 2024. [হাঙ্গেরিতে বাংলাদেশিদের জন্য শতাধিক বৃত্তি, আবেদন শেষ ১৫ জানুয়ারি](https://www.prothomalo.com/education/scholarship/nm0derncg8). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n44"></a>N44. Prothom Alo, 5 Dec 2024. [নিউজিল্যান্ডে হাইকমিশন হবে, কাজী নজরুলকে ‘জাতীয় কবি’ ভূষিত করে হবে প্রজ্ঞাপন](https://www.prothomalo.com/bangladesh/4ppw93hjef). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n45"></a>N45. Prothom Alo, 5 Oct 2026. [নিউজিল্যান্ডে উচ্চশিক্ষা: ২৪টি যোগ্যতা থাকলেই পাবেন পোস্ট-স্টাডি ওয়ার্ক ভিসা](https://www.prothomalo.com/education/higher-education/fbgg20k59q). Accessed 23 Nov 2026.
-- <a id="n46"></a>N46. Prothom Alo, 31 Aug 2024. [বাহরাইনে দূতাবাসে প্রবাসী শ্রমিকদের জন্য গ্রীষ্মকালীন সচেতনতামূলক অনুষ্ঠান](https://nagorik.prothomalo.com/durporobash/yrrurjrnwp). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n47"></a>N47. Prothom Alo, 3 Mar 2026. [কাউকে যাতে বাবা হারাতে না হয়, এ যুদ্ধ বন্ধ হোক](https://www.prothomalo.com/bangladesh/district/4n50ld6ol1). Accessed 23 Nov 2026.
-- <a id="n48"></a>N48. Prothom Alo, 26 Apr 2026. [ছুটির দিনে কনস্যুলার সেবা নিয়ে প্রবাসীদের দোরগোড়ায় বাহরাইন দূতাবাস](https://nagorik.prothomalo.com/durporobash/koojkhzlk4). Accessed 23 Nov 2026.
-- <a id="n49"></a>N49. Prothom Alo, 23 Jun 2026. [সাইপ্রাসে বাংলাদেশি শিক্ষার্থীকে হত্যা, মাটিচাপা দেওয়ার পরও চাওয়া হচ্ছিল মুক্তিপণ](https://www.prothomalo.com/bangladesh/district/eh3cy290ek). Accessed 23 Nov 2026.
-- <a id="n50"></a>N50. Prothom Alo, 23 Oct 2026. [ফ্রান্সে প্রবাসী বাংলাদেশিদের দোকানেও ভাঙচুর-লুটপাট, আতঙ্কে ব্যবসায়ীরা](https://www.prothomalo.com/bangladesh/gm3ugus9bd). Accessed 23 Nov 2026.
-- <a id="n51"></a>N51. Prothom Alo, 1 Oct 2024. [বাংলাদেশে পর্তুগাল দূতাবাস স্থাপনের লক্ষ্যে প্রবাসীদের খোলা চিঠি](https://nagorik.prothomalo.com/durporobash/nsc4y0gckg). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n52"></a>N52. Prothom Alo, 28 Oct 2025. [পর্তুগালে বাংলাদেশবিরোধী প্রচারণা: আন্দ্রে ভেনচুরার বিলবোর্ডে ক্ষুব্ধ প্রবাসীরা](https://nagorik.prothomalo.com/durporobash/ng51w34ral). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n53"></a>N53. Prothom Alo, 29 Jul 2026. [‘ভাগ্য বদলাইতে ধারদেনা কইরা বিদেশ গেল, হেই আমাগো দুর্ভাগ্যের সাগরে ফালাইয়া গেল’](https://www.prothomalo.com/bangladesh/district/3ssqy94nuu). Accessed 23 Nov 2026.
-- <a id="n54"></a>N54. Prothom Alo, 5 Nov 2026. [মিসরের আল-আজহারের ইনস্টিটিউটে পড়াশোনা, বাংলাদেশি শিক্ষার্থীরা যেভাবে আবেদন করবেন](https://www.prothomalo.com/education/scholarship/f9t0zlxeg4). Accessed 23 Nov 2026.
-- <a id="n55"></a>N55. Prothom Alo, 19 Dec 2024. [ঘরে বসে ১০ দিনেই মিলবে থাইল্যান্ডের ভিসা](https://www.prothomalo.com/lifestyle/travel/mt7mb0z3q8). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n56"></a>N56. Prothom Alo, 27 Oct 2024. [আগামী বছরের শুরুতেই বাংলাদেশিদের জন্য থাইল্যান্ডের ই–ভিসা চালু হবে](https://www.prothomalo.com/bangladesh/le87l44bi5). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n57"></a>N57. Prothom Alo, 28 May 2026. [ভিসা সীমিত, টিকিটের দাম চড়া, তাই বেড়ানোও বন্ধ তাঁদের](https://www.prothomalo.com/bangladesh/zsjjvaite8). Accessed 23 Nov 2026.
-- <a id="n58"></a>N58. Prothom Alo, 2 May 2025. [ফিজিতে ২৬ বাংলাদেশি শ্রমিকের কষ্টের কথা শুনলেন প্রধানমন্ত্রী, নিলেন ব্যবস্থা](https://www.prothomalo.com/world/63edgsdiq0). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n59"></a>N59. Prothom Alo, 17 Nov 2026. [বিনা খরচে চীনে উচ্চশিক্ষার সুযোগ বাংলাদেশি শিক্ষার্থীদের, আবেদন যেভাবে](https://www.prothomalo.com/education/scholarship/kz0drlf2ve). Accessed 23 Nov 2026.
-- <a id="n60"></a>N60. bdnews24.com, 18 Nov 2026. [China offers fully funded scholarships to Bangladeshi students](https://bdnews24.com/education/nem2wgbzkl). Accessed 24 Nov 2026.
-- <a id="n61"></a>N61. Prothom Alo, 1 Nov 2025. [২২ বাংলাদেশি শ্রমিককে বিমানবন্দরে আটকে দিল ইমিগ্রেশন পুলিশ](https://www.prothomalo.com/bangladesh/bx88fr6nt4). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n62"></a>N62. Prothom Alo, 24 Apr 2024. [বাংলাদেশে বিনিয়োগ করতে মরিশাসের প্রতি আহ্বান তথ্য প্রতিমন্ত্রীর](https://www.prothomalo.com/bangladesh/l8gf33bq2t). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n63"></a>N63. Prothom Alo, 4 Sep 2026. [মালয়েশিয়া থেকে অবৈধ পথে ইন্দোনেশিয়ায়, আট বাংলাদেশিসহ ১৬ অভিবাসী শ্রমিক আটক](https://www.prothomalo.com/world/asia/qj712ze17s). Accessed 23 Nov 2026.
-- <a id="n64"></a>N64. Prothom Alo, 9 Dec 2024. [ঢাকা থেকে শিক্ষার্থীসহ সব ভিসা–সুবিধা দেবে বুলগেরিয়া: রাষ্ট্রদূত](https://www.prothomalo.com/education/higher-education/0j0cc1ajfp). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n65"></a>N65. Prothom Alo, 4 May 2026. [রোমানিয়ায় বিনা মূল্যে বাংলাদেশি শিক্ষার্থীদের কোর্স করার সুযোগ](https://www.prothomalo.com/education/scholarship/no49lqdcdt). Accessed 23 Nov 2026.
-- <a id="n66"></a>N66. The Business Standard, 8 Dec 2025. [Romania expands visa application submission points for Bangladeshis](https://www.tbsnews.net/node/1304511). Accessed 24 Nov 2026.
-- <a id="n67"></a>N67. Prothom Alo, 27 Jun 2025. [বাংলাদেশিরা আলজেরিয়ায় আমবাগান করলে বিনা মূল্যে জমি দেওয়া হবে: রাষ্ট্রদূত](https://www.prothomalo.com/bangladesh/district/p7okaoam3t). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n41"></a>N41. Prothom Alo, 29 Apr 2024. [বাংলাদেশ থেকে দক্ষ কর্মী নিতে আগ্রহী অস্ট্রিয়া](https://www.prothomalo.com/bangladesh/97wmdkzeub). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n42"></a>N42. Prothom Alo, 14 Jan 2024. [হাঙ্গেরিতে বাংলাদেশিদের জন্য শতাধিক বৃত্তি, আবেদন শেষ ১৫ জানুয়ারি](https://www.prothomalo.com/education/scholarship/nm0derncg8). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n43"></a>N43. Prothom Alo, 5 Dec 2024. [নিউজিল্যান্ডে হাইকমিশন হবে, কাজী নজরুলকে ‘জাতীয় কবি’ ভূষিত করে হবে প্রজ্ঞাপন](https://www.prothomalo.com/bangladesh/4ppw93hjef). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n44"></a>N44. Prothom Alo, 5 Oct 2026. [নিউজিল্যান্ডে উচ্চশিক্ষা: ২৪টি যোগ্যতা থাকলেই পাবেন পোস্ট-স্টাডি ওয়ার্ক ভিসা](https://www.prothomalo.com/education/higher-education/fbgg20k59q). Accessed 23 Nov 2026.
+- <a id="n45"></a>N45. Prothom Alo, 31 Aug 2024. [বাহরাইনে দূতাবাসে প্রবাসী শ্রমিকদের জন্য গ্রীষ্মকালীন সচেতনতামূলক অনুষ্ঠান](https://nagorik.prothomalo.com/durporobash/yrrurjrnwp). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n46"></a>N46. Prothom Alo, 3 Mar 2026. [কাউকে যাতে বাবা হারাতে না হয়, এ যুদ্ধ বন্ধ হোক](https://www.prothomalo.com/bangladesh/district/4n50ld6ol1). Accessed 23 Nov 2026.
+- <a id="n47"></a>N47. Prothom Alo, 26 Apr 2026. [ছুটির দিনে কনস্যুলার সেবা নিয়ে প্রবাসীদের দোরগোড়ায় বাহরাইন দূতাবাস](https://nagorik.prothomalo.com/durporobash/koojkhzlk4). Accessed 23 Nov 2026.
+- <a id="n48"></a>N48. Prothom Alo, 23 Jun 2026. [সাইপ্রাসে বাংলাদেশি শিক্ষার্থীকে হত্যা, মাটিচাপা দেওয়ার পরও চাওয়া হচ্ছিল মুক্তিপণ](https://www.prothomalo.com/bangladesh/district/eh3cy290ek). Accessed 23 Nov 2026.
+- <a id="n49"></a>N49. Prothom Alo, 23 Oct 2026. [ফ্রান্সে প্রবাসী বাংলাদেশিদের দোকানেও ভাঙচুর-লুটপাট, আতঙ্কে ব্যবসায়ীরা](https://www.prothomalo.com/bangladesh/gm3ugus9bd). Accessed 23 Nov 2026.
+- <a id="n50"></a>N50. Prothom Alo, 1 Oct 2024. [বাংলাদেশে পর্তুগাল দূতাবাস স্থাপনের লক্ষ্যে প্রবাসীদের খোলা চিঠি](https://nagorik.prothomalo.com/durporobash/nsc4y0gckg). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n51"></a>N51. Prothom Alo, 28 Oct 2025. [পর্তুগালে বাংলাদেশবিরোধী প্রচারণা: আন্দ্রে ভেনচুরার বিলবোর্ডে ক্ষুব্ধ প্রবাসীরা](https://nagorik.prothomalo.com/durporobash/ng51w34ral). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n52"></a>N52. Prothom Alo, 29 Jul 2026. [‘ভাগ্য বদলাইতে ধারদেনা কইরা বিদেশ গেল, হেই আমাগো দুর্ভাগ্যের সাগরে ফালাইয়া গেল’](https://www.prothomalo.com/bangladesh/district/3ssqy94nuu). Accessed 23 Nov 2026.
+- <a id="n53"></a>N53. Prothom Alo, 5 Nov 2026. [মিসরের আল-আজহারের ইনস্টিটিউটে পড়াশোনা, বাংলাদেশি শিক্ষার্থীরা যেভাবে আবেদন করবেন](https://www.prothomalo.com/education/scholarship/f9t0zlxeg4). Accessed 23 Nov 2026.
+- <a id="n54"></a>N54. Prothom Alo, 19 Dec 2024. [ঘরে বসে ১০ দিনেই মিলবে থাইল্যান্ডের ভিসা](https://www.prothomalo.com/lifestyle/travel/mt7mb0z3q8). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n55"></a>N55. Prothom Alo, 27 Oct 2024. [আগামী বছরের শুরুতেই বাংলাদেশিদের জন্য থাইল্যান্ডের ই–ভিসা চালু হবে](https://www.prothomalo.com/bangladesh/le87l44bi5). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n56"></a>N56. Prothom Alo, 28 May 2026. [ভিসা সীমিত, টিকিটের দাম চড়া, তাই বেড়ানোও বন্ধ তাঁদের](https://www.prothomalo.com/bangladesh/zsjjvaite8). Accessed 23 Nov 2026.
+- <a id="n57"></a>N57. Prothom Alo, 2 May 2025. [ফিজিতে ২৬ বাংলাদেশি শ্রমিকের কষ্টের কথা শুনলেন প্রধানমন্ত্রী, নিলেন ব্যবস্থা](https://www.prothomalo.com/world/63edgsdiq0). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n58"></a>N58. Prothom Alo, 17 Nov 2026. [বিনা খরচে চীনে উচ্চশিক্ষার সুযোগ বাংলাদেশি শিক্ষার্থীদের, আবেদন যেভাবে](https://www.prothomalo.com/education/scholarship/kz0drlf2ve). Accessed 23 Nov 2026.
+- <a id="n59"></a>N59. bdnews24.com, 18 Nov 2026. [China offers fully funded scholarships to Bangladeshi students](https://bdnews24.com/education/nem2wgbzkl). Accessed 24 Nov 2026.
+- <a id="n60"></a>N60. Prothom Alo, 1 Nov 2025. [২২ বাংলাদেশি শ্রমিককে বিমানবন্দরে আটকে দিল ইমিগ্রেশন পুলিশ](https://www.prothomalo.com/bangladesh/bx88fr6nt4). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n61"></a>N61. Prothom Alo, 24 Apr 2024. [বাংলাদেশে বিনিয়োগ করতে মরিশাসের প্রতি আহ্বান তথ্য প্রতিমন্ত্রীর](https://www.prothomalo.com/bangladesh/l8gf33bq2t). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n62"></a>N62. Prothom Alo, 4 Sep 2026. [মালয়েশিয়া থেকে অবৈধ পথে ইন্দোনেশিয়ায়, আট বাংলাদেশিসহ ১৬ অভিবাসী শ্রমিক আটক](https://www.prothomalo.com/world/asia/qj712ze17s). Accessed 23 Nov 2026.
+- <a id="n63"></a>N63. Prothom Alo, 9 Dec 2024. [ঢাকা থেকে শিক্ষার্থীসহ সব ভিসা–সুবিধা দেবে বুলগেরিয়া: রাষ্ট্রদূত](https://www.prothomalo.com/education/higher-education/0j0cc1ajfp). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n64"></a>N64. Prothom Alo, 4 May 2026. [রোমানিয়ায় বিনা মূল্যে বাংলাদেশি শিক্ষার্থীদের কোর্স করার সুযোগ](https://www.prothomalo.com/education/scholarship/no49lqdcdt). Accessed 23 Nov 2026.
+- <a id="n65"></a>N65. The Business Standard, 8 Dec 2025. [Romania expands visa application submission points for Bangladeshis](https://www.tbsnews.net/node/1304511). Accessed 24 Nov 2026. Possibly outdated.
+- <a id="n66"></a>N66. Prothom Alo, 27 Jun 2025. [বাংলাদেশিরা আলজেরিয়ায় আমবাগান করলে বিনা মূল্যে জমি দেওয়া হবে: রাষ্ট্রদূত](https://www.prothomalo.com/bangladesh/district/p7okaoam3t). Accessed 23 Nov 2026. Possibly outdated.

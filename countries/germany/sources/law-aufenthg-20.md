@@ -1,0 +1,39 @@
+![](../img/lay/BMJV_de_v1__BfJ_de_v1__Web_farbig.svg)
+
+[![vorherige Einzelnorm](../img/button/p_left.gif "vorherige Einzelnorm")zurück](__19f.html "zur vorherigen Einzelnorm")
+
+[weiter![nachfolgende Einzelnorm](../img/button/p_right.gif "nachfolgende Einzelnorm")](__20a.html "zur nachfolgenden Einzelnorm")
+
+[Nichtamtliches Inhaltsverzeichnis](index.html#BJNR195010004BJNE012914311)
+
+Gesetz über den Aufenthalt, die Erwerbstätigkeit und die Integration von Ausländern im Bundesgebiet 1) (Aufenthaltsgesetz - AufenthG)\
+§ 20 Arbeitsplatzsuche im Anschluss an Aufenthalte im Bundesgebiet
+======================================================================================================================================
+
+\(1\) Zur Suche nach einer Erwerbstätigkeit
+
+1\.  
+wird einem Ausländer nach erfolgreichem Abschluss eines Studiums im Bundesgebiet im Rahmen eines Aufenthalts nach § 16b oder § 16c eine Aufenthaltserlaubnis erteilt,
+
+2\.  
+wird einem Ausländer nach Abschluss der Forschungstätigkeit im Rahmen eines Aufenthalts nach § 18d oder § 18f eine Aufenthaltserlaubnis erteilt,
+
+3\.  
+ist einem Ausländer nach erfolgreichem Abschluss einer qualifizierten Berufsausbildung im Bundesgebiet im Rahmen eines Aufenthalts nach § 16a eine Aufenthaltserlaubnis zu erteilen,
+
+4\.  
+ist einem Ausländer nach der Feststellung der Gleichwertigkeit der Berufsqualifikation oder der Erteilung der Berufsausübungserlaubnis im Bundesgebiet im Rahmen eines Aufenthalts nach § 16d eine Aufenthaltserlaubnis zu erteilen,
+
+5\.  
+wird einem Ausländer nach erfolgreichem Abschluss einer Assistenz- oder Helferausbildung in einem staatlich anerkannten oder vergleichbar geregelten Ausbildungsberuf in einem Beruf im Gesundheits- und Pflegewesen im Bundesgebiet eine Aufenthaltserlaubnis erteilt,
+
+sofern die Tätigkeit nach den Bestimmungen der §§ 18a, 18b, 18d, 18g, 19c und 21 von Ausländern ausgeübt werden darf.
+
+\(2\) Die Erteilung einer Aufenthaltserlaubnis nach Absatz 1 setzt die Lebensunterhaltssicherung voraus. Sie wird in den Fällen des Absatzes 1 Nummer 1 bis 4 für einen Zeitraum von bis zu 18 Monaten erteilt. In den Fällen des Absatzes 1 Nummer 5 wird sie für einen Zeitraum von bis zu zwölf Monaten erteilt und kann einmalig um bis zu sechs Monate verlängert werden, wenn der Lebensunterhalt gesichert ist. Die Verlängerung nach Absatz 1 über diese Zeiträume hinaus ist ausgeschlossen.
+
+- [zum Seitenanfang](#Seitenanfang)
+- [Impressum](../impressum.html)
+- [Datenschutz](../datenschutz.html "Datenschutz")
+- [Barrierefreiheitserklärung](../barrierefreiheit.html "Erklärung zur Barrierefreiheit")
+- [Feedback-Formular](../feedbackformular.html "Barriere melden")
+- 
