@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+	<head>
+    <link rel="preconnect" href="https://cmp.inmobi.com">
+<link rel="preconnect" href="https://cmp.inmobi.com" crossorigin>
+<link rel="dns-prefetch" href="https://cmp.inmobi.com">
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', functionality_storage: 'denied', personalization_storage: 'denied', security_storage: 'denied'});
+gtag('js', new Date());
+gtag('config', 'G-GDNCXZDS8T', {send_page_view: false});
+window._iefGtagInit = 1;
+(function (w, d) {
+  var el = d.createElement('script'), first = d.getElementsByTagName('script')[0];
+  el.async = true;
+  el.type = 'text/javascript';
+  el.src = 'https://cmp.inmobi.com/choice/b0xUC-p4nMqe1/iefimerida.gr/choice.js?tag_version=V3';
+  first.parentNode.insertBefore(el, first);
+  w._gdpr_consent_pg = 0;
+  w._gdpr_string = '';
+  w._pageview = 0;
+  w._iefCmpEarly = 1;
+
+  var L = '__tcfapiLocator', queue = [], win = w, cmpFrame, gdprApplies;
+  function addFrame() {
+    var doc = win.document, other = !!win.frames[L];
+    if (!other) {
+      if (doc.body) {
+        var f = doc.createElement('iframe');
+        f.style.cssText = 'display:none';
+        f.name = L;
+        doc.body.appendChild(f);
+      }
+      else { setTimeout(addFrame, 5); }
+    }
+    return !other;
+  }
+  function tcfAPIHandler() {
+    var a = arguments;
+    if (!a.length) { return queue; }
+    if (a[0] === 'setGdprApplies') {
+      if (a.length > 3 && a[2] === 2 && typeof a[3] === 'boolean') {
+        gdprApplies = a[3];
+        if (typeof a[2] === 'function') { a[2]('set', true); }
+      }
+    }
+    else if (a[0] === 'ping') {
+      if (typeof a[2] === 'function') { a[2]({gdprApplies: gdprApplies, cmpLoaded: false, cmpStatus: 'stub'}); }
+    }
+    else { queue.push(a); }
+  }
+  function postMessageEventHandler(e) {
+    var str = typeof e.data === 'string', json = {};
+    try { json = str ? JSON.parse(e.data) : e.data; } catch (ignore) {}
+    var p = json && json.__tcfapiCall;
+    if (p) {
+      w.__tcfapi(p.command, p.version, function (ret, ok) {
+        var msg = {__tcfapiReturn: {returnValue: ret, success: ok, callId: p.callId}};
+        e.source.postMessage(str ? JSON.stringify(msg) : msg, '*');
+      }, p.parameter);
+    }
+  }
+  while (win) {
+    try { if (win.frames[L]) { cmpFrame = win; break; } } catch (ignore) {}
+    if (win === w.top) { break; }
+    win = win.parent;
+  }
+  if (!cmpFrame) {
+    addFrame();
+    win.__tcfapi = tcfAPIHandler;
+    win.addEventListener('message', postMessageEventHandler, false);
+  }
+
+  var uspTries = 0, uspInterval;
+  var uspStub = function () {
+    var arg = arguments;
+    setTimeout(function () { if (typeof w.__uspapi !== 'undefined') { w.__uspapi.apply(w.__uspapi, arg); } }, 500);
+  };
+  if (typeof w.__uspapi === 'undefined') {
+    w.__uspapi = uspStub;
+    uspInterval = setInterval(function () {
+      uspTries++;
+      if (w.__uspapi === uspStub && uspTries < 3) { console.warn('USP is not accessible'); }
+      else { clearInterval(uspInterval); }
+    }, 6000);
+  }
+
+  // Register for consent events now, so none is missed; footer_loader.js
+  // drains the buffer (iefTcfDrain) once it has run and the window has loaded.
+  // iefAfterConsent(fn): run fn at idle once the visitor's consent decision
+  // is known (Clarity, Google Preferred Sources). Queues until then.
+  w._iefTcf = [];
+  w._iefAfterConsent = [];
+  w.iefAfterConsent = function (fn) { w._iefAfterConsent.push(fn); };
+  if (typeof w.__tcfapi === 'function') {
+    w.__tcfapi('addEventListener', 2, function (tcData, success) {
+      w._iefTcf.push([tcData, success]);
+      if (typeof w.iefTcfDrain === 'function') { w.iefTcfDrain(); }
+    });
+  }
+})(window, document);
+</script>
+<script type='text/javascript'>
+  function isIE() {
+    var myNav = navigator.userAgent.toLowerCase();
+    return (myNav.indexOf('msie') != -1) ? parseInt(myNav.split('msie')[1]) : false;
+  }
+
+  if (isIE() && isIE() <= 10) {
+    alert("Ο περιηγητής ιστού που χρησιμοποιείτε είναι πολύ παλιός και δεν υποστηρίζεται πλέον. Παρακαλώ εγκαταστήστε έναν πιο σύγχρονο.");
+  }
+</script>
+<script type='text/javascript'>
+  // Probe webp + avif support, then — once BOTH have settled — point the lazy
+  // loader at the matching data-* attributes and fire the (avif-aware) LCP
+  // preload, so we preload and lazy-load the exact format the page will use.
+  //
+  // The srcAttr/srcsetAttr switch lives HERE, not in footer.html.twig, for two
+  // reasons:
+  //   1. It used to sit INSIDE footer's `img.on-start` forEach, so a page with
+  //      no `.on-start` image never ran it at all and every lazy image on that
+  //      page loaded the raw jpg. /podcast (21 lazy images) and /opinions (24)
+  //      were fully affected; 19 teaser templates emit `lazyload` with no
+  //      `on-start`.
+  //   2. Even where it did run it raced the probes: footer's script is
+  //      synchronous at end of body, `window.hasAvif` is set by an async image
+  //      decode, so on a small/fast page the footer read `undefined` and fell
+  //      through to the raw-jpg branch.
+  // Safe to assign after lazysizes has been requested: lazysizes' internal
+  // config object IS `window.lazySizesConfig` by identity (it copies defaults
+  // INTO it), and this runs long before the deferred loader unveils anything.
+  window._imgFmtLeft = 2;
+  window._imgFmtReady = [];
+  function _imgFmtSettle() {
+    if (--window._imgFmtLeft !== 0) { return; }
+    window._imgFmtDone = true;
+    window.lazySizesConfig = window.lazySizesConfig || {};
+    if (window.hasAvif) {
+      window.lazySizesConfig.srcAttr = 'data-avifsrc';
+      window.lazySizesConfig.srcsetAttr = 'data-avifsrcset';
+    }
+    else if (window.hasWebp) {
+      window.lazySizesConfig.srcAttr = 'data-webpsrc';
+      window.lazySizesConfig.srcsetAttr = 'data-webpsrcset';
+    }
+    if (typeof preloadImage === 'function') { preloadImage(); }
+    while (window._imgFmtReady.length) { window._imgFmtReady.shift()(); }
+  }
+  // Run `fn` once both probes have settled — immediately if they already have.
+  // footer.html.twig uses this for its `img.on-start` pass.
+  window.onImgFmt = function (fn) {
+    if (window._imgFmtDone) { fn(); } else { window._imgFmtReady.push(fn); }
+  };
+  var img = new Image();img.onload = function () { window.hasWebp = (img.width > 0) && (img.height > 0); _imgFmtSettle(); };img.onerror = function () { window.hasWebp = false; _imgFmtSettle(); }; img.src = "data:image/webp;base64,UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA==";
+  var aimg = new Image();aimg.onload = function () { window.hasAvif = (aimg.width > 0) && (aimg.height > 0); _imgFmtSettle(); };aimg.onerror = function () { window.hasAvif = false; _imgFmtSettle(); }; aimg.src = "data:image/avif;base64,AAAAIGZ0eXBhdmlmAAAAAGF2aWZtaWYxbWlhZk1BMUIAAADybWV0YQAAAAAAAAAoaGRscgAAAAAAAAAAcGljdAAAAAAAAAAAAAAAAGxpYmF2aWYAAAAADnBpdG0AAAAAAAEAAAAeaWxvYwAAAABEAAABAAEAAAABAAABGgAAAB0AAAAoaWluZgAAAAAAAQAAABppbmZlAgAAAAABAABhdjAxQ29sb3IAAAAAamlwcnAAAABLaXBjbwAAABRpc3BlAAAAAAAAAAEAAAABAAAAEHBpeGkAAAAAAwgICAAAAAxhdjFDgQAMAAAAABNjb2xybmNseAACAAIABoAAAAAXaXBtYQAAAAAAAAABAAEEAQKDBAAAACVtZGF0EgAKCBgABogQEDQgMgkQAAAAB8dSLfI=";
+  function createScript(u,n,i,m,l){var s=document.createElement('script');if(!n){s.defer=1;s.async=1;}if(m){s.type='module';}s.src=u;if(i){s.id=i;}if(l){for(var k in l){if(l.hasOwnProperty(k)){s.setAttribute('data-'+k,l[k]);}}}document.head.appendChild(s);}
+</script>
+<noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=590266244822380&ev=PageView&noscript=1"/></noscript>
+<script async src="https://ua.realtimely.io/script.js" data-site="IEF"></script>
+<script async src="https://s.iefimerida.gr/js/t.js"></script>
+<script>
+(function () {
+  function swap() {
+    document.querySelectorAll('script[type="text/ief-late"]').forEach(function (old) {
+      var s = document.createElement('script');
+      for (var i = 0; i < old.attributes.length; i++) {
+        if (old.attributes[i].name !== 'type') { s.setAttribute(old.attributes[i].name, old.attributes[i].value); }
+      }
+      s.async = false;
+      old.parentNode.replaceChild(s, old);
+    });
+  }
+  function run() { 'requestIdleCallback' in window ? requestIdleCallback(swap, {timeout: 2000}) : setTimeout(swap, 1); }
+  document.readyState === 'complete' ? run() : window.addEventListener('load', run);
+})();
+</script>
+
+
+    <link rel="preload" as="font" type="font/woff2" href="/themes/on/fonts/SofiaSansCondensed-wght-core.woff2" crossorigin="anonymous" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=1">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=1">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=1">
+<link rel="manifest" href="/site.webmanifest?v=1">
+<link rel="mask-icon" href="/safari-pinned-tab.svg?v=1" color="#ff0000">
+<meta name="apple-mobile-web-app-title" content="iefimerida.gr">
+<meta name="application-name" content="iefimerida.gr">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+                                                                              <link rel="preload" as="image" type="image/avif" fetchpriority="high"
+            imagesrcset="/sites/default/files/styles/big_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=UomFxcsm 1290w, /sites/default/files/styles/medium_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=4-HYXz9E 992w, /sites/default/files/styles/phablet_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=w3m1PLwG 480w"
+            imagesizes="(min-width: 1400px) 960px, (min-width: 1024px) 63vw, (min-width: 768px) 53vw, 100vw">
+      <script type='text/javascript'>
+        function preloadImage() {
+          // AVIF browsers already have the static <link type="image/avif">
+          // above, which the preload scanner picked up before this script ran.
+          if (window.hasAvif) { return; }
+          var t = document.createElement('link');
+          t.rel = "preload";
+          t.as = "image";
+          t.setAttribute("fetchpriority", "high");
+          t.setAttribute("imagesizes", "(min-width: 1400px) 960px, (min-width: 1024px) 63vw, (min-width: 768px) 53vw, 100vw");
+          if (window.hasWebp) {
+            t.setAttribute("imagesrcset", "/sites/default/files/styles/big_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=UomFxcsm 1290w, /sites/default/files/styles/medium_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=4-HYXz9E 992w, /sites/default/files/styles/phablet_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=w3m1PLwG 480w");
+          }
+          else {
+            t.setAttribute("imagesrcset", "/sites/default/files/styles/big_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=UomFxcsm 1290w, /sites/default/files/styles/medium_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=4-HYXz9E 992w, /sites/default/files/styles/phablet_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=w3m1PLwG 480w");
+          }
+          document.head.appendChild(t);
+        }
+      </script>
+        <script type='text/javascript'>
+      window.lazySizesConfig = window.lazySizesConfig || {};
+      lazySizesConfig.loadMode = 0;
+    </script>
+		<meta charset="utf-8" />
+<meta name="description" content="The Greek Ministry of Migration and Asylum has extended its legal visa program for seasonal agricultural workers until March 31, 2026, while clarifying that no program exists to issue work permits to undocumented migrants." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" />
+<link rel="image_src" href="https://www.iefimerida.gr/sites/default/files/styles/big_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=UomFxcsm" />
+<meta property="og:site_name" content="iefimerida.gr" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" />
+<meta property="og:title" content="Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants - iefimerida.gr" />
+<meta property="og:description" content="The Greek Ministry of Migration and Asylum has extended its legal visa program for seasonal agricultural workers until March 31, 2026, while clarifying that no program exists to issue work permits to undocumented migrants." />
+<meta property="og:image" content="https://www.iefimerida.gr/sites/default/files/styles/facebook/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=uDeD69TR" />
+<meta property="og:image:url" content="https://www.iefimerida.gr/sites/default/files/styles/facebook/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=uDeD69TR" />
+<meta property="og:image:secure_url" content="https://www.iefimerida.gr/sites/default/files/styles/facebook/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=uDeD69TR" />
+<meta property="og:updated_time" content="2025-11-01T12:53:36+02:00" />
+<meta property="og:locale" content="en_US" />
+<meta property="article:author" content="ANTHEE CARASSAVA" />
+<meta property="article:publisher" content="iefimerida.gr" />
+<meta property="article:section" content="English" />
+<meta property="article:tag" content="English" />
+<meta property="article:tag" content="Greece" />
+<meta property="article:published_time" content="2025-11-01T11:50:00+02:00" />
+<meta property="article:modified_time" content="2025-11-01T12:53:36+02:00" />
+<meta property="fb:app_id" content="3694616443957564" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants - iefimerida.gr" />
+<meta name="twitter:description" content="The Greek Ministry of Migration and Asylum has extended its legal visa program for seasonal agricultural workers until March 31, 2026, while clarifying that no program exists to issue work permits to undocumented migrants." />
+<meta name="twitter:site" content="@iefimerida" />
+<meta name="twitter:creator" content="@iefimerida" />
+<meta name="twitter:image" content="https://www.iefimerida.gr/sites/default/files/styles/big_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=UomFxcsm" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "NewsArticle",
+            "headline": "Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants",
+            "name": "Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants",
+            "about": [
+                "English",
+                "Greece"
+            ],
+            "description": "The Greek Ministry of Migration and Asylum has extended its legal visa program for seasonal agricultural workers until March 31, 2026, while clarifying that no program exists to issue work permits to undocumented migrants.",
+            "image": {
+                "@type": "ImageObject",
+                "representativeOfPage": true,
+                "url": "https://www.iefimerida.gr/sites/default/files/styles/big_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=UomFxcsm",
+                "width": 1290,
+                "height": 806
+            },
+            "datePublished": "2025-11-01T11:50:00+02:00",
+            "dateModified": "2025-11-01T12:53:36+02:00",
+            "isAccessibleForFree": true,
+            "author": {
+                "@type": "Person",
+                "@id": "https://www.iefimerida.gr/author/anthee-carassava",
+                "name": "ANTHEE CARASSAVA",
+                "url": "https://www.iefimerida.gr/author/anthee-carassava"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "@id": "https://www.iefimerida.gr/#organization",
+                "name": "iefimerida.gr",
+                "url": "https://www.iefimerida.gr",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://www.iefimerida.gr/themes/on/images/logo-schema.png",
+                    "width": 512,
+                    "height": 512
+                },
+                "sameAs": [
+                    "https://www.facebook.com/iefimerida",
+                    "https://www.twitter.com/iefimerida",
+                    "https://www.instagram.com/iefimerida.gr/",
+                    "https://www.youtube.com/user/iefimerida1",
+                    "https://gr.linkedin.com/company/iefimerida-gr",
+                    "https://www.tiktok.com/@iefimerida.gr"
+                ]
+            },
+            "articleBody": "The Greek Ministry of Migration and Asylum has extended its legal visa program for seasonal agricultural workers until March 31, 2026, while clarifying that no program exists to issue work permits to undocumented migrants.\n\n\n\nMinistry sources said the extension is intended to support urgent labor needs in the agricultural sector, particularly for the current olive harvest. \n\n\n\nThe ministry issued the clarification to end media speculation that a separate regularization program for illegal migration was being considered.\n\n\n\nUnder the renewed measure, all incoming agricultural laborers must enter Greece through this specific, lawful seasonal migration route.\n\n\n\nAt the same time, the ministry emphasized that its policy for undocumented migrants residing in the country remains unchanged. \n\n\n\nThose without legal permits will face strict enforcement, including imprisonment and deportation.\n\n\n\nThe government\u0027s approach aims to balance the economic demands of the agricultural sector with a commitment to curbing unauthorized work and enforcing immigration regulations.",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants"
+            },
+            "inLanguage": "en",
+            "url": "https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants",
+            "articleSection": "English",
+            "keywords": "Greece",
+            "wordCount": 147,
+            "@id": "https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants#article"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "iefimerida.gr",
+                    "item": "https://www.iefimerida.gr/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "English",
+                    "item": "https://www.iefimerida.gr/english"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants"
+                }
+            ]
+        }
+    ]
+}</script>
+<script type="text/javascript">
+var googletag = googletag || {};
+var ocm_category = 'english';
+window.googletag = window.googletag || {}
+window.googletag.cmd = window.googletag.cmd || []
+googletag.cmd.push(function() {
+  // Initialize the google variables.
+    var mapping = googletag.sizeMapping().
+        addSize([0, 0], [300, 250]).
+        addSize([376, 200], [[300, 250], [320, 100], [320, 50], [336, 280]]).
+        addSize([770, 200], [728, 90]).
+        addSize([1024, 200], [[970, 250], [970, 90], [728, 90]]).
+        build();
+    var mapping2 = googletag.sizeMapping().
+        addSize([0, 0], [[320, 90], 'fluid']).
+        addSize([490, 200], [[468, 60], [320, 90]]).
+        addSize([740, 200], [[715, 90], [468, 60]]).
+        build();
+    var mapping3 = googletag.sizeMapping().
+        addSize([0, 0], [300, 250]).
+        addSize([376, 0], [[300, 250], [336, 280]]).
+        build();
+    var mapping4 = googletag.sizeMapping().
+        addSize([0, 0], [[300, 250], [300, 600]]).
+        addSize([376, 0], [[300, 250], [336, 280], [300, 600]]).
+        build();
+    var mapping5 = googletag.sizeMapping().
+        addSize([0, 0], [[300, 250], [300, 600]]).
+        addSize([376, 200], [[300, 250], [320, 100], [320, 50], [336, 280], [300, 600]]).
+        addSize([770, 200], [728, 90]).
+        addSize([1024, 200], [[970, 250], [970, 90], [728, 90]]).
+        build();
+    var onlymob = googletag.sizeMapping().
+        addSize([0, 0], [[300, 250], [300, 600]]).
+        addSize([376, 0], [[300, 250], [336, 280], [300, 600]]).
+        addSize([768, 0], []).
+        build();
+          googletag.defineSlot("/17536639/iefimerida.gr/skin", [[1340, 800], [1, 1]], "skin")
+            .addService(googletag.pubads());
+        googletag.defineSlot("/17536639/iefimerida.gr/prestitial", [1, 1], "prestitial")
+            .addService(googletag.pubads());
+        googletag.defineSlot("/17536639/iefimerida.gr/ros_sidebar_1", [[300, 600], [300, 250]], "ros_sidebar_1")
+            .addService(googletag.pubads());
+        googletag.defineSlot("/17536639/iefimerida.gr/ros_undermenu", [[970, 250], [970, 90], [728, 90], [320, 100], [320, 50], [300, 250], [336, 280], [300, 600]], "ros_undermenu")
+            .defineSizeMapping(mapping5)
+        .addService(googletag.pubads());
+        googletag.defineSlot("/17536639/iefimerida.gr/ros_sidebar_2", [[300, 600], [300, 250]], "ros_sidebar_2")
+            .addService(googletag.pubads());
+      googletag.pubads().setTargeting('category', ['english'])
+    googletag.pubads().setTargeting('nid', ['1208285'])
+      googletag.pubads().enableSingleRequest();
+      googletag.pubads().setCentering(true);
+    googletag.pubads().disableInitialLoad();
+    googletag.enableServices();
+});
+</script><script type="text/javascript">
+function lazyLoadPushAds(ad, count) {
+  if (count < 1) {
+    return;
+  }
+  googletag.cmd.push(function() {
+                                                                    var onlymob = googletag.sizeMapping().
+                addSize([0, 0], [[300, 250], [300, 600]]).
+                addSize([376, 0], [[300, 250], [336, 280], [300, 600]]).
+                addSize([768, 0], []).
+                build();
+                  var unitName = ad + '-' + count;
+    googletag.defineSlot("/17536639/iefimerida.gr/in_category_1", "[[300, 600], [300, 250], [336, 280]]", unitName)
+      .defineSizeMapping(onlymob)
+      .addService(googletag.pubads());
+  });
+}
+</script><link rel="icon" href="/favicon.ico" type="image/vnd.microsoft.icon" />
+<link rel="amphtml" href="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants?amp" />
+
+    <title>Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants</title>
+    <link rel="stylesheet" media="all" href="/themes/on/css/dist/styles.css?tq1dyb" />
+
+    <script src="/themes/on/js/inp.js?v=1.1" type="text/ief-late"></script>
+
+  </head>
+  <body class="not-front nid-1208285 node-news node-article">
+    
+      <a href="#content" class="skip-link">Μετάβαση στο περιεχόμενο</a>
+<div class="skin-wrapper">
+  <div style="height: 800px;" class="ad-block ad-skin" data-rec="0" data-slot="skin">
+  <div class="ad-container" data-id="skin"></div>
+</div>
+</div>
+<div id="page">
+    <header id="header" class="header" role="banner" aria-label="Κεφαλίδα ιστοσελίδας">
+      <div class="logo">
+        <div class="container">
+                                        <a href="/" aria-label="iefimerida.gr — Αρχική">
+            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 358.3 57"><defs/><path fill="#F00" d="M0 56.5h11.4V14.9H0v41.6zM0 0v10h11.4V0H0z"/><path d="M104.6 14.9H93.1v41.6h11.4V14.9zM48.1 30.8H28.4c1.8-4.1 5.7-6.8 10.1-6.8 4.6 0 8.5 2.7 9.6 6.8m11.6 9c0-1.4.1-5-.3-8-.6-4.3-3.1-8.6-6.9-11.9-4-3.5-9-5.4-14-5.4-12.2 0-22.1 9.5-22.1 21.3 0 11.7 9.9 21.3 22.1 21.3 8.6 0 16.5-4.9 20-12.5l.3-.6H46.5l-.1.1c-2.1 2.2-4.9 3.4-7.9 3.4-4.4 0-8.3-2.6-10.1-6.8l-.3-1H59.7zM79 10h9V0H77c-6 0-10.9 5.1-11 11.4v3.5h-4.2v9.5H66v32.1h11.4v-32h8.1V15h-8.1v-3.4c.1-.9.8-1.6 1.6-1.6m14.1 0h11.4V0H93.1v10zm76.3 45.8V31.3c0-9.6-4.6-15.4-12.8-16.5-1.1-.2-3.5 0-4.4.2-3 .4-6.1 2.3-9 5.5-2.2-3.2-5.5-5-10-5.6-1.1-.2-3.5 0-4.4.2-2 .3-4.1 1.2-6.1 2.7V15h-11.4v41.6h11.4V32.2c0-3.4 1.7-7 4.4-7.4.3-.1.8-.1 1.5-.1s1.5 0 2 .1c1.8.3 3.9 1.7 3.9 4.8v26.9H146V32.2c0-3.4 1.7-7 4.4-7.4.3-.1.8-.1 1.5-.1s1.5 0 2 .1c1.8.3 3.9 1.7 3.9 4.8v26.9h11.5l.1-.7zm36.2-25h-19.7c1.8-4.1 5.7-6.8 10.1-6.8 4.6 0 8.4 2.7 9.6 6.8m11.5 9c0-1.4.1-5-.3-8-.6-4.3-3.1-8.6-6.9-11.9-4-3.5-9-5.4-14-5.4-12.2 0-22.1 9.5-22.1 21.3 0 11.7 9.9 21.3 22.1 21.3 8.6 0 16.5-4.9 20.1-12.5l.3-.6h-12.4l-.1.1c-2.1 2.2-4.9 3.4-7.9 3.4-4.4 0-8.3-2.6-10.1-6.8l-.3-1H217.1zm23.2-15.3h4.1V14.3h-1.9c-.5 0-.7 0-1.9.1-3.1.3-5.2 1.8-7.2 3.5V15H222v41.6h11.4v-25c0-1.9.4-6.5 3.7-6.9.5-.1 2.5-.2 3.2-.2m9.8-14.5h11.4V0h-11.4v10zm0 46.5h11.4V14.9h-11.4v41.6zm48.5-20.8c0 6.6-4.7 11.7-10.8 11.8-6.1 0-10.9-5.2-10.9-11.8 0-6.6 4.8-11.7 10.9-11.8h.4c4.9.1 9 3.7 10.2 8.8.1 1 .2 2 .2 3M309.8 0h-11v17.5c-3.2-1.9-7.1-3.1-10.8-3.1h-.2c-5.9 0-11.4 2.2-15.5 6.2s-6.3 9.4-6.3 15c0 5.2 2 10.3 5.6 14.2 4.1 4.5 10.1 7.1 16.3 7.1h1c3.5-.1 7.1-1.2 10.2-3.1v2.7h11L309.8 0zm37.3 35.7c0 6.6-4.8 11.8-10.8 11.8-6.1 0-10.9-5.2-10.9-11.8 0-6.6 4.8-11.8 10.9-11.8 6.1.1 10.8 5.2 10.8 11.8m11.2 20.8V14.7h-11v2.9c-3.1-1.9-6.8-3-10.3-3.1H336.3c-5.9 0-11.4 2.2-15.5 6.2s-6.3 9.3-6.3 15v.1c0 5.7 2.3 11 6.3 15 4.1 4 9.6 6.2 15.5 6.2h.8v-.4.4c3.5-.1 7.2-1.2 10.3-3.1v2.6h10.9z"/></svg>
+          </a>
+                    <div class="header-meta">  <div id="block-socialmedia" class="block block-custom block-custom-social-media">
+      <a href="https://www.facebook.com/iefimerida" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο Facebook">
+<svg aria-hidden="true" viewBox="0 0 7 15"><path d="M4.49 4.5V2.85s0-.41.6-.41h1.64V0H3.88S1.63.2 1.63 2.25v2.24H0v2.45h1.63v7.15H4.5V6.94h1.83l.41-2.45H4.5z"/></svg>
+</a>
+<a href="https://www.twitter.com/iefimerida" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο X">
+<svg viewBox="0 0 24 24" aria-hidden="true" class="r-1nao33i r-4qtqp9 r-yyyyoo r-16y2uox r-8kz0gk r-dnmrzs r-bnwqim r-1plcrui r-lrvibr r-lrsllp"><g><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></g></svg>
+</a>
+<a href="https://www.youtube.com/user/iefimerida1?feature=mhum" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο YouTube">
+<svg aria-hidden="true" overflow="visible" viewBox="0 0 71.4 50"><path d="M69.94 7.82a8.95 8.95 0 00-6.3-6.3C58.07 0 35.72 0 35.72 0S13.35 0 7.76 1.47c-3 .82-5.47 3.3-6.29 6.35C0 13.42 0 25 0 25s0 11.65 1.47 17.18a8.95 8.95 0 006.3 6.3C13.4 50 35.7 50 35.7 50s22.35 0 27.94-1.47a8.95 8.95 0 006.3-6.3c1.46-5.58 1.46-17.17 1.46-17.17s.06-11.65-1.47-17.24z"/><path class="no-hover" fill="white" d="M47.18 25l-18.6-10.7v21.4z"/></svg>
+</a>
+<a href="https://www.instagram.com/iefimerida.gr/" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο Instagram">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><defs><clipPath id="a"><path fill="none" d="M0 0h14v14H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M12.43 11.98c0 .22-.18.39-.39.39H1.99a.39.39 0 0 1-.39-.39V5.89h1.31c-.1.36-.15.73-.15 1.12 0 2.34 1.91 4.25 4.26 4.25s4.26-1.91 4.26-4.25c0-.39-.05-.76-.15-1.12h1.31v6.09ZM7.01 4.33c1.49 0 2.69 1.2 2.69 2.69S8.5 9.71 7.01 9.71s-2.69-1.2-2.69-2.69 1.21-2.69 2.69-2.69m2.71-2.34c0-.22.18-.39.39-.39H12c.22 0 .39.18.39.39v1.89c0 .22-.18.39-.39.39h-1.89a.39.39 0 0 1-.39-.39V1.99ZM12.33 0H1.67C.75 0 0 .74 0 1.66v10.68C0 13.26.75 14 1.67 14h10.67c.92 0 1.66-.74 1.66-1.66V1.66C14 .74 13.26 0 12.34 0"/></g></svg>
+</a>
+<a href="https://gr.linkedin.com/company/iefimerida-gr" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο LinkedIn">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><defs><clipPath id="a"><path fill="none" d="M0 0h14v14H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M12.53 12.12c0 .19-.15.34-.34.34h-1.68c-.19 0-.34-.15-.34-.34V9.04c0-.46.14-2.02-1.2-2.02-1.04 0-1.25 1.06-1.29 1.54v3.56c0 .19-.15.34-.34.34H5.71c-.19 0-.34-.15-.34-.34V5.48c0-.19.15-.34.34-.34h1.63c.19 0 .34.15.34.34v.57c.39-.58.96-1.02 2.17-1.02 2.7 0 2.68 2.52 2.68 3.9v3.18Zm-9.35-7.6c-.82 0-1.49-.67-1.49-1.49s.67-1.49 1.49-1.49 1.49.67 1.49 1.49S4 4.52 3.18 4.52m1.15 7.56c0 .2-.16.37-.37.37H2.39a.37.37 0 0 1-.37-.37V5.5c0-.2.16-.37.37-.37h1.57c.2 0 .37.16.37.37v6.58ZM12.73 0H1.27C.57 0 0 .57 0 1.27v11.47c0 .7.57 1.27 1.27 1.27h11.47c.7 0 1.27-.57 1.27-1.27V1.27c0-.7-.57-1.27-1.27-1.27"/></g></svg>
+</a>
+<a href="https://invite.viber.com/?g2=AQAaJQxgVko9VVEUdxkRF7oTmAld4Xx8RerqxV2bcWOGlDvMfyHIpS2oWtRUfvmN&lang=el " rel="noreferrer" target="_blank" aria-label="Το iefimerida στο Viber">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14.23 15"><defs><clipPath id="a"><path fill="none" d="M0 0h14.23v15H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M13.03 8.41c-.38 3.05-2.61 3.24-3.02 3.37-.18.06-1.8.46-3.85.33 0 0-1.52 1.84-2 2.32-.07.07-.16.1-.22.09-.08-.02-.1-.12-.1-.26l.01-2.51c-2.98-.83-2.8-3.93-2.77-5.56.03-1.63.34-2.96 1.25-3.86C3.96.85 7.32 1.07 7.32 1.07c2.84.01 4.2.87 4.51 1.15 1.05.9 1.58 3.04 1.19 6.18Zm-.41-6.95C12.25 1.12 10.74.03 7.39.01c0 0-3.96-.24-5.89 1.53C.43 2.62.05 4.19 0 6.14s-.09 5.6 3.43 6.59v1.51s-.02.61.38.74c.49.15.77-.31 1.24-.82.26-.27.61-.68.87-.99 2.41.2 4.26-.26 4.47-.33.49-.16 3.24-.51 3.68-4.16.46-3.76-.22-6.14-1.46-7.22"/><path d="M10.72 6.96c-.11 0-.21-.09-.21-.21 0-1.13-.35-2.02-1-2.67-.66-.64-1.49-.97-2.48-.98-.12 0-.21-.09-.21-.21 0-.11.09-.21.21-.21 1.1 0 2.03.38 2.76 1.1.74.72 1.12 1.72 1.13 2.96 0 .12-.09.21-.21.21Zm-.99-.39c-.12 0-.21-.1-.2-.21.01-.64-.17-1.15-.55-1.57-.39-.42-.92-.65-1.62-.7-.12 0-.2-.11-.19-.22 0-.11.09-.21.22-.19.8.06 1.44.34 1.9.84.46.5.68 1.13.66 1.87 0 .11-.1.2-.21.2Zm-.96-.32c-.11 0-.2-.09-.21-.2-.03-.63-.32-.93-.92-.96-.12 0-.2-.1-.2-.22s.11-.21.22-.2c.82.04 1.28.51 1.32 1.36 0 .12-.08.21-.2.22h-.01Zm-1.1 2.34s.27.02.41-.15l.28-.35a.62.62 0 0 1 .78-.11c.24.14.47.28.7.44.21.16.65.52.65.52.21.18.26.43.11.7-.16.27-.35.51-.58.72-.2.17-.4.26-.59.29h-.09a.69.69 0 0 1-.25-.04c-.3-.09-.8-.3-1.63-.76-.48-.26-.94-.56-1.37-.9-.22-.17-.42-.35-.62-.55l-.02-.02-.02-.02-.02-.02-.02-.02c-.19-.19-.38-.4-.55-.61-.34-.43-.64-.89-.9-1.37-.46-.83-.67-1.33-.75-1.63a.783.783 0 0 1-.04-.26v-.09c.02-.19.12-.39.29-.59.21-.23.45-.43.72-.58.27-.14.53-.09.7.11 0 0 .36.43.52.65.16.22.31.46.45.7.18.32.07.65-.11.78l-.35.28c-.18.14-.15.41-.15.41s.52 1.97 2.47 2.47"/></g></svg>
+</a>
+
+  </div>
+<div class="font-family-main rest-block-wrapper">
+  <div class="datetime">
+    <div id="calendar-date" class="date"></div>
+    <div id="clock" class="time w-bold"></div>
+  </div>
+  <div id="rest-block">
+    <div class="temperature"><span id="weather-text"></span></div>
+    <div id="search-button" class="search-button">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 15.97 16.07">
+      <g>
+        <path fill="#000" d="M1.14,6.99c-.01,1.6.54,2.97,1.67,4.09,1.12,1.12,2.49,1.68,4.09,1.66,1.6-.01,2.97-.59,4.11-1.73,1.14-1.14,1.71-2.51,1.73-4.12.01-1.6-.54-2.97-1.66-4.09-1.12-1.12-2.48-1.68-4.08-1.67-1.6.01-2.98.59-4.12,1.73-1.14,1.14-1.72,2.52-1.73,4.12M.25,7c.01-1.85.68-3.44,2-4.75C3.56.93,5.15.27,7,.25c1.85-.02,3.42.63,4.72,1.92,1.3,1.29,1.93,2.87,1.92,4.72-.01,1.65-.55,3.09-1.6,4.32l3.59,3.68-.82.83-3.59-3.68c-1.23,1.05-2.66,1.59-4.32,1.6-1.85.01-3.42-.62-4.72-1.92C.88,10.42.24,8.85.25,7"/>
+        <path class="search-outline" fill="none" stroke="#000" stroke-width=".5" d="M1.14,6.99c-.01,1.6.54,2.97,1.67,4.09,1.12,1.12,2.49,1.68,4.09,1.66,1.6-.01,2.97-.59,4.11-1.73,1.14-1.14,1.71-2.51,1.73-4.12.01-1.6-.54-2.97-1.66-4.09-1.12-1.12-2.48-1.68-4.08-1.67-1.6.01-2.98.59-4.12,1.73-1.14,1.14-1.72,2.52-1.73,4.12ZM.25,7c.01-1.85.68-3.44,2-4.75C3.56.93,5.15.27,7,.25c1.85-.02,3.42.63,4.72,1.92,1.3,1.29,1.93,2.87,1.92,4.72-.01,1.65-.55,3.09-1.6,4.32l3.59,3.68-.82.83-3.59-3.68c-1.23,1.05-2.66,1.59-4.32,1.6-1.85.01-3.42-.62-4.72-1.92C.88,10.42.24,8.85.25,7Z"/>
+      </g>
+    </svg>
+    </div>
+  </div>
+</div>
+
+</div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="menu-container">
+          <div class="block block-custom block-burger-block">
+      <span class="middle"></span>
+  </div>
+
+            <nav role="navigation" aria-labelledby="block-kentrikiploigisi-menu" id="block-kentrikiploigisi" class="block block-menu goodmornin navigation menu--main f-menu font-family-main f-alt-letter-spacing">
+      
+																																																																																																																																																																																				<a href="/eidiseis" title="Όλες οι ειδήσεις και τα τελευταία νέα από την κορυφαία online εφημερίδα" data-drupal-link-system-path="eidiseis">ΕΙΔΗΣΕΙΣ</a>
+					<a href="/politiki" title="Διαβάστε ειδήσεις και νέα από την πολιτική επικαιρότητα, την Κυβέρνηση, την Αντιπολίτευση, την Βουλή, τις εκλογές, τις δημοσκοπήσεις και τα κόμματα." data-drupal-link-system-path="taxonomy/term/2">ΠΟΛΙΤΙΚΗ</a>
+					<a href="/ellada" title="Διαβάστε ειδήσεις, ρεπορτάζ και τα σημαντικότερα νέα από ολόκληρη την Ελλάδα. Ολες οι εξελίξεις και η έκτακτη επικαιρότητα." data-drupal-link-system-path="taxonomy/term/21">ΕΛΛΑΔΑ</a>
+					<a href="/oikonomia" title="Διαβάστε ειδήσεις και τα σημαντικότερα νέα για την ελληνική και παγκόσμια Οικονομία, τις επιχειρήσεις, το Χρηματιστήριο και τις διεθνείς αγορές, την κρίση χρέους, την Τρόικα, το Μνημόνιο. Όλη η έκτακτη οικονομική επικαιρότητα." data-drupal-link-system-path="taxonomy/term/1">ΟΙΚΟΝΟΜΙΑ</a>
+					<a href="/kosmos" title="Τα σημαντικότερα νέα και ειδήσεις από όλον τον κόσμο: Ενημερωθείτε για τις παγκόσμιες εξελίξεις και τη διεθνή επικαιρότητα. Έκτακτη επικαιρότητα." data-drupal-link-system-path="taxonomy/term/16">ΚΟΣΜΟΣ</a>
+					<a href="/politismos" title="Διαβάστε νέα και ειδήσεις από το χώρο του Πολιτισμού, της Τέχνης και της αρχαιολογίας. Αρθρα και κριτικές για σινεμά, θεατρικές παραστάσεις και συναυλίες." data-drupal-link-system-path="taxonomy/term/26">ΠΟΛΙΤΙΣΜΟΣ</a>
+					<a href="/zoi" title="Διαβάστε όλες τις ειδήσεις και τα νέα του lifestyle, της show biz, του θεάματος και της διασκέδασης. Διάσημοι, gossip και ό,τι συμβαίνει στις τηλεοπτικές σειρές." data-drupal-link-system-path="taxonomy/term/14">ΖΩΗ</a>
+					<a href="/spor" title="Οι σημαντικότερες ειδήσεις και νέα από τον Αθλητισμό και τα Σπορ. Ρεπορτάζ για Ποδόσφαιρο, Champions League, Mundial, Μπάσκετ, Eurobasket, Euroleague, Βόλει, Τένις, Ποδηλασία" data-drupal-link-system-path="taxonomy/term/15">ΣΠΟΡ</a>
+					<a href="/gynaika" title="Οσα ενδιαφέρουν τη γυναίκα σήμερα: fashion, μόδα, παπουτσια, μαγιο, ρουχα, νυφικα, αρώματα, μαγειρική, παιδί, ψυχολογία, διακόσμηση, σπίτι, beauty, fitness." data-drupal-link-system-path="taxonomy/term/3">ΓΥΝΑΙΚΑ</a>
+					<a href="/english" data-drupal-link-system-path="taxonomy/term/164955">ENGLISH EDITION</a>
+			
+
+
+  </nav>
+
+
+        </div>
+      </div>
+      <div class="full-menu">
+          <nav role="navigation" aria-labelledby="block-main-menu-full-menu" id="block-main-menu-full" class="block block-menu navigation menu--main container">
+    <div class="flex tab:items-end justify-between tab:flex-row flex-col item-center tab:gap-0 gap-10">
+    <div class="grid">
+      
+											<a href="/eidiseis" title="Όλες οι ειδήσεις και τα τελευταία νέα από την κορυφαία online εφημερίδα" class="c-menu-gray" data-drupal-link-system-path="eidiseis">Ειδήσεις</a>
+												<a href="/politiki" title="Διαβάστε ειδήσεις και νέα από την πολιτική επικαιρότητα, την Κυβέρνηση, την Αντιπολίτευση, την Βουλή, τις εκλογές, τις δημοσκοπήσεις και τα κόμματα." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/2">Πολιτική</a>
+												<a href="/ellada" title="Διαβάστε ειδήσεις, ρεπορτάζ και τα σημαντικότερα νέα από ολόκληρη την Ελλάδα. Ολες οι εξελίξεις και η έκτακτη επικαιρότητα." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/21">Ελλάδα</a>
+												<a href="/oikonomia" title="Διαβάστε ειδήσεις και τα σημαντικότερα νέα για την ελληνική και παγκόσμια Οικονομία, τις επιχειρήσεις, το Χρηματιστήριο και τις διεθνείς αγορές, την κρίση χρέους, την Τρόικα, το Μνημόνιο. Όλη η έκτακτη οικονομική επικαιρότητα." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/1">Οικονομία</a>
+												<a href="/kosmos" title="Τα σημαντικότερα νέα και ειδήσεις από όλον τον κόσμο: Ενημερωθείτε για τις παγκόσμιες εξελίξεις και τη διεθνή επικαιρότητα. Έκτακτη επικαιρότητα." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/16">Κόσμος</a>
+												<a href="/politismos" title="Διαβάστε νέα και ειδήσεις από το χώρο του Πολιτισμού, της Τέχνης και της αρχαιολογίας. Αρθρα και κριτικές για σινεμά, θεατρικές παραστάσεις και συναυλίες." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/26">Πολιτισμός</a>
+												<a href="/zoi" title="Διαβάστε όλες τις ειδήσεις και τα νέα του lifestyle, της show biz, του θεάματος και της διασκέδασης. Διάσημοι, gossip και ό,τι συμβαίνει στις τηλεοπτικές σειρές." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/14">Ζωή</a>
+												<a href="/spor" title="Οι σημαντικότερες ειδήσεις και νέα από τον Αθλητισμό και τα Σπορ. Ρεπορτάζ για Ποδόσφαιρο, Champions League, Mundial, Μπάσκετ, Eurobasket, Euroleague, Βόλει, Τένις, Ποδηλασία" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/15">Σπορ</a>
+												<a href="/gynaika" title="Οσα ενδιαφέρουν τη γυναίκα σήμερα: fashion, μόδα, παπουτσια, μαγιο, ρουχα, νυφικα, αρώματα, μαγειρική, παιδί, ψυχολογία, διακόσμηση, σπίτι, beauty, fitness." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/3">Γυναίκα</a>
+												<a href="/english" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/164955">English Edition</a>
+																	<a href="/poli" title="Τα σημαντικότερα νέα για τα γεγονότα που συμβαίνουν στην Πόλη: Οδηγός ψυχαγωγίας και διασκέδασης" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/19">Πόλη</a>
+												<a href="/stories" title="Stories" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/31">Stories</a>
+												<a href="/ekloges" title="Διαβάστε ειδήσεις και νέα για τις Εκλογές 2019 και για την πολιτική επικαιρότητα, την Κυβέρνηση, την Αντιπολίτευση, την Βουλή, τις δημοσκοπήσεις και τα κόμματα." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/240179">Εκλογές</a>
+												<a href="/travel" title="Νέα, ειδήσεις και προτάσεις για ταξίδια και αναψυχή" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/173939">Travel</a>
+												<a href="/tehnologia" title="Ολες οι ειδήσεις από τον κόσμο της Τεχνολογίας, της Επιστήμης, του Ιντερνετ και των smartphones. Ενημερωθείτε για τις εξελίξεις στα apps, τα λειτουργικά συστήματα, και τα επιστημονικά επιτεύγματα σε Μαθηματικά, Φυσική, Αστρονομία κλπ." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/20">Τεχνολογία</a>
+												<a href="/ygeia" title="Ειδήσεις και νέα από τον χώρος της Υγεία και της Ιατρικής: Σημαντικές ανακαλύψεις, επιστημονικές έρευνες και ανακοινώσεις" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/22">Υγεία</a>
+												<a href="/design" title="Διαβάστε ειδήσεις και νέα από τον κόσμο του Design" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/173938">Design</a>
+												<a href="/panellinies" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/240326">Πανελλήνιες</a>
+												<a href="/olympiakoi-agones" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/247174">Ολυμπιακοί Αγώνες</a>
+												<a href="/uefa-euro" title="Οι σημαντικότερες ειδήσεις και νέα από το EURO." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/246304">Euro</a>
+												<a href="/green" title="Ειδήσεις και νέα από τον χώρο της οικολογίας και πρωτοβουλίες για την αειφόρο ανάπτυξη: Κλιματική αλλαγή και συνέπειες, απειλούμενα είδη, Φαινόμενο Θερμοκηπίου κλπ" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/17">Green</a>
+												<a href="/podcast" title="Ακούστε ειδήσεις, νέα, συνεντεύξεις από την πολιτική, κοινωνική επικαιρότητα, την τέχνη, τον πολιτισμό, το θέατρο, το σινεμά και την πόλη." class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/254625">Podcast</a>
+												<a href="/aytokinito" title="Διαβάστε ειδήσεις και νέα από τον χώρο του Αυτοκινήτου" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/97451">iAutokinito</a>
+												<a href="/opinions" class="c-menu-gray" data-drupal-link-system-path="opinions">iOpinions</a>
+												<a href="/gastronomie" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/73196">iGastronomie</a>
+												<a href="/books" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/159420">iBooks</a>
+												<a href="/zodia" title="Ζώδια" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/30">Ζώδια</a>
+												<a href="/oscars" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/191306">Oscars</a>
+												<a href="/the-ocean" class="c-menu-gray" data-drupal-link-system-path="the-ocean">The Ocean</a>
+												<a href="/media" title="Διαβάστε ειδήσεις και νέα για τον χώρο των Μέσων Μαζικής Ενημέρωσης, της Δημοσιογραφίας και των Media " class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/4">Media</a>
+												<a href="/elamefora" class="c-menu-gray" data-drupal-link-system-path="taxonomy/term/252549">Elamefora</a>
+						
+
+
+
+    </div>
+    <div class="full-menu-social [&_.block-custom-social-media]:flex tab:[&_.block-custom-social-media]:px-0 [&_.block-custom-social-media]:px-5">
+      <div class="font-medium font-main text-[18px] tracking-[0.1em] mb-5 tab:text-right tab:px-0 px-5">FOLLOW US</div>
+      <div class="block block-custom block-custom-social-media">
+      <a href="https://www.facebook.com/iefimerida" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο Facebook">
+<svg aria-hidden="true" viewBox="0 0 7 15"><path d="M4.49 4.5V2.85s0-.41.6-.41h1.64V0H3.88S1.63.2 1.63 2.25v2.24H0v2.45h1.63v7.15H4.5V6.94h1.83l.41-2.45H4.5z"/></svg>
+</a>
+<a href="https://www.twitter.com/iefimerida" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο X">
+<svg viewBox="0 0 24 24" aria-hidden="true" class="r-1nao33i r-4qtqp9 r-yyyyoo r-16y2uox r-8kz0gk r-dnmrzs r-bnwqim r-1plcrui r-lrvibr r-lrsllp"><g><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></g></svg>
+</a>
+<a href="https://www.youtube.com/user/iefimerida1?feature=mhum" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο YouTube">
+<svg aria-hidden="true" overflow="visible" viewBox="0 0 71.4 50"><path d="M69.94 7.82a8.95 8.95 0 00-6.3-6.3C58.07 0 35.72 0 35.72 0S13.35 0 7.76 1.47c-3 .82-5.47 3.3-6.29 6.35C0 13.42 0 25 0 25s0 11.65 1.47 17.18a8.95 8.95 0 006.3 6.3C13.4 50 35.7 50 35.7 50s22.35 0 27.94-1.47a8.95 8.95 0 006.3-6.3c1.46-5.58 1.46-17.17 1.46-17.17s.06-11.65-1.47-17.24z"/><path class="no-hover" fill="white" d="M47.18 25l-18.6-10.7v21.4z"/></svg>
+</a>
+<a href="https://www.instagram.com/iefimerida.gr/" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο Instagram">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><defs><clipPath id="a"><path fill="none" d="M0 0h14v14H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M12.43 11.98c0 .22-.18.39-.39.39H1.99a.39.39 0 0 1-.39-.39V5.89h1.31c-.1.36-.15.73-.15 1.12 0 2.34 1.91 4.25 4.26 4.25s4.26-1.91 4.26-4.25c0-.39-.05-.76-.15-1.12h1.31v6.09ZM7.01 4.33c1.49 0 2.69 1.2 2.69 2.69S8.5 9.71 7.01 9.71s-2.69-1.2-2.69-2.69 1.21-2.69 2.69-2.69m2.71-2.34c0-.22.18-.39.39-.39H12c.22 0 .39.18.39.39v1.89c0 .22-.18.39-.39.39h-1.89a.39.39 0 0 1-.39-.39V1.99ZM12.33 0H1.67C.75 0 0 .74 0 1.66v10.68C0 13.26.75 14 1.67 14h10.67c.92 0 1.66-.74 1.66-1.66V1.66C14 .74 13.26 0 12.34 0"/></g></svg>
+</a>
+<a href="https://gr.linkedin.com/company/iefimerida-gr" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο LinkedIn">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><defs><clipPath id="a"><path fill="none" d="M0 0h14v14H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M12.53 12.12c0 .19-.15.34-.34.34h-1.68c-.19 0-.34-.15-.34-.34V9.04c0-.46.14-2.02-1.2-2.02-1.04 0-1.25 1.06-1.29 1.54v3.56c0 .19-.15.34-.34.34H5.71c-.19 0-.34-.15-.34-.34V5.48c0-.19.15-.34.34-.34h1.63c.19 0 .34.15.34.34v.57c.39-.58.96-1.02 2.17-1.02 2.7 0 2.68 2.52 2.68 3.9v3.18Zm-9.35-7.6c-.82 0-1.49-.67-1.49-1.49s.67-1.49 1.49-1.49 1.49.67 1.49 1.49S4 4.52 3.18 4.52m1.15 7.56c0 .2-.16.37-.37.37H2.39a.37.37 0 0 1-.37-.37V5.5c0-.2.16-.37.37-.37h1.57c.2 0 .37.16.37.37v6.58ZM12.73 0H1.27C.57 0 0 .57 0 1.27v11.47c0 .7.57 1.27 1.27 1.27h11.47c.7 0 1.27-.57 1.27-1.27V1.27c0-.7-.57-1.27-1.27-1.27"/></g></svg>
+</a>
+<a href="https://invite.viber.com/?g2=AQAaJQxgVko9VVEUdxkRF7oTmAld4Xx8RerqxV2bcWOGlDvMfyHIpS2oWtRUfvmN&lang=el " rel="noreferrer" target="_blank" aria-label="Το iefimerida στο Viber">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14.23 15"><defs><clipPath id="a"><path fill="none" d="M0 0h14.23v15H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M13.03 8.41c-.38 3.05-2.61 3.24-3.02 3.37-.18.06-1.8.46-3.85.33 0 0-1.52 1.84-2 2.32-.07.07-.16.1-.22.09-.08-.02-.1-.12-.1-.26l.01-2.51c-2.98-.83-2.8-3.93-2.77-5.56.03-1.63.34-2.96 1.25-3.86C3.96.85 7.32 1.07 7.32 1.07c2.84.01 4.2.87 4.51 1.15 1.05.9 1.58 3.04 1.19 6.18Zm-.41-6.95C12.25 1.12 10.74.03 7.39.01c0 0-3.96-.24-5.89 1.53C.43 2.62.05 4.19 0 6.14s-.09 5.6 3.43 6.59v1.51s-.02.61.38.74c.49.15.77-.31 1.24-.82.26-.27.61-.68.87-.99 2.41.2 4.26-.26 4.47-.33.49-.16 3.24-.51 3.68-4.16.46-3.76-.22-6.14-1.46-7.22"/><path d="M10.72 6.96c-.11 0-.21-.09-.21-.21 0-1.13-.35-2.02-1-2.67-.66-.64-1.49-.97-2.48-.98-.12 0-.21-.09-.21-.21 0-.11.09-.21.21-.21 1.1 0 2.03.38 2.76 1.1.74.72 1.12 1.72 1.13 2.96 0 .12-.09.21-.21.21Zm-.99-.39c-.12 0-.21-.1-.2-.21.01-.64-.17-1.15-.55-1.57-.39-.42-.92-.65-1.62-.7-.12 0-.2-.11-.19-.22 0-.11.09-.21.22-.19.8.06 1.44.34 1.9.84.46.5.68 1.13.66 1.87 0 .11-.1.2-.21.2Zm-.96-.32c-.11 0-.2-.09-.21-.2-.03-.63-.32-.93-.92-.96-.12 0-.2-.1-.2-.22s.11-.21.22-.2c.82.04 1.28.51 1.32 1.36 0 .12-.08.21-.2.22h-.01Zm-1.1 2.34s.27.02.41-.15l.28-.35a.62.62 0 0 1 .78-.11c.24.14.47.28.7.44.21.16.65.52.65.52.21.18.26.43.11.7-.16.27-.35.51-.58.72-.2.17-.4.26-.59.29h-.09a.69.69 0 0 1-.25-.04c-.3-.09-.8-.3-1.63-.76-.48-.26-.94-.56-1.37-.9-.22-.17-.42-.35-.62-.55l-.02-.02-.02-.02-.02-.02-.02-.02c-.19-.19-.38-.4-.55-.61-.34-.43-.64-.89-.9-1.37-.46-.83-.67-1.33-.75-1.63a.783.783 0 0 1-.04-.26v-.09c.02-.19.12-.39.29-.59.21-.23.45-.43.72-.58.27-.14.53-.09.7.11 0 0 .36.43.52.65.16.22.31.46.45.7.18.32.07.65-.11.78l-.35.28c-.18.14-.15.41-.15.41s.52 1.97 2.47 2.47"/></g></svg>
+</a>
+
+  </div>
+
+    </div>
+  </div>
+  </nav>
+<div id="block-newsletter-block">
+  
+    
+      <form class="newsletter-form-front container" data-drupal-selector="newsletter-form-front" action="" method="post" id="newsletter-form-front" accept-charset="UTF-8">
+  <div class="form-top"><div class="newsletter-title" data-drupal-selector="edit-title">NEWSLETTER</div>
+<div class="js-form-item form-item form-type-email js-form-type-email form-item-email js-form-item-email form-no-label">
+        <input class="font-family-main f-menu f-alt-letter-spacing form-email required" data-drupal-selector="edit-email" type="email" id="edit-email" name="email" value="" size="60" maxlength="254" placeholder="Εισάγετε το email σας" required="required" />
+
+        </div>
+<input data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="ΕΓΓΡΑΦΗ" class="button js-form-submit form-submit" />
+</div><div class="form-bottom"><div class="newsletter-description" data-drupal-selector="edit-description">Τα <strong>breaking news</strong> και οι πιο σημαντικές ειδήσεις της ημέρας έρχονται <strong>καθημερινά</strong> στο email σου</div>
+<div class="js-form-item form-item form-type-checkbox js-form-type-checkbox form-item-terms js-form-item-terms">
+        <input data-drupal-selector="edit-terms" type="checkbox" id="edit-terms" name="terms" value="1" class="form-checkbox required" required="required" />
+
+        <label for="edit-terms" class="option js-form-required form-required">Έχω διαβάσει και αποδέχομαι τους <a href="/privacy-policy" target="_blank">όρους της πολιτικής προστασίας δεδομένων</a></label>
+      </div>
+</div><input autocomplete="off" data-drupal-selector="form-jw4lxjy7etehlocaigcluewa1xu4fkutqt5208fjqpw" type="hidden" name="form_build_id" value="form-jW4lXjy7EtEhLocAIgCLuewA1xu4FKUTqT5208fjQPw" />
+<input data-drupal-selector="edit-newsletter-form-front" type="hidden" name="form_id" value="newsletter_form_front" />
+
+</form>
+
+  </div>
+
+
+      </div>
+      <div id="search-header-wrapper" class="search">
+        <div class="container">
+          <div class="form-wrapper">
+            <a id="close-search" class="close-search" href="#" aria-label="Κλείσιμο αναζήτησης"><svg aria-hidden="true" xmlns:xlink="http://www.w3.org/1999/xlink" overflow="visible" viewBox="0 0 17.2 16"><defs/><defs><path id="SVGID_1_" d="M0 0h17.2v16H0z"/></defs><clipPath id="SVGID_2_"><use overflow="visible" xlink:href="#SVGID_1_"/></clipPath><g class="st0"><path d="M-.0405 1.4695L1.3085-.007l15.8713 14.5017-1.349 1.4764z" class="st1"/></g><g class="st0"><path d="M.0308 14.4922L15.9064-.0074l1.3488 1.4768L1.3796 15.969z" class="st1"/></g></svg></a>
+            <form class="views-exposed-form" data-drupal-selector="views-exposed-form-search-page-1" action="/search" method="get" id="views-exposed-form-search-page-1" accept-charset="UTF-8">
+  <div class="js-form-item form-item form-type-textfield js-form-type-textfield form-item-search js-form-item-search form-no-label">
+      <label for="edit-search" class="visually-hidden">Κείμενο αναζήτησης</label>
+        <input placeholder="ΑΝΑΖΗΤΗΣΗ" data-drupal-selector="edit-search" type="text" id="edit-search" name="search" value="" size="30" maxlength="128" class="form-text" />
+
+        </div>
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><input data-drupal-selector="edit-submit-search" type="submit" id="edit-submit-search" value="Αναζήτηση" class="button js-form-submit form-submit" />
+</div>
+
+
+</form>
+
+          </div>
+        </div>
+      </div>
+  </header>
+  <main id="content" class="main-content" role="main">
+          <div style="height: 1px;" class="ad-block ad-prestitial" data-rec="0" data-slot="prestitial">
+  <div class="ad-container" data-id="prestitial"></div>
+</div>
+
+        <div data-drupal-messages-fallback class="hidden"></div>  
+
+<article class="node i-article whole-article huge-gap-bot" data-published="1" data-nid="1208285" data-category="164955">
+      
+<div class="container">
+  <div class="article-header">
+    <div class="details f-details-alt c-red">
+      <a href="/english" hreflang="el">ENGLISH</a>
+    </div>
+    <h1 class="f-big w-bold pb-5 border-b border-border-gray">Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants</h1>
+  </div>
+</div>
+    <div class="container article-container font-main mb-[70px]">
+  <div class="article-content relative">
+        <div class="grid tab:grid-cols-[1fr_auto] grid-cols-1 gap-5 items-start my-7.5">
+      <div class="author f-letter-spacing c-black w-bold f-details-author font-main flex gap-5 items-start">
+    <div class="[&>a::after]:content-['/'] [&>a:last-of-type::after]:content-none [&>a::after]:text-black [&>a::after]:ml-1">
+                <a href="/author/anthee-carassava" hreflang="el">ANTHEE CARASSAVA</a>
+
+        <div class="f-details text-black/70 font-medium details-below">
+      <time class='time' datetime='2025-11-01T11:50:00+02:00'>01/11/2025&nbsp; 11:50</time>
+    </div>
+  </div>
+</div>
+
+      <div class="share-tools-bar-compact tab:block hidden  h-10">
+        <div class="share-tools-compact h-3.5 flex flex-row gap-7.5 justify-end [&>a]:flex [&>a]:items-center [&>a]:justify-center [&>a]:w-auto [&>a]:h-full [&>a]:bg-white [&>a]:border-none">
+          <a class="icon share fb" onclick="share(this, event, 'f')" data-url="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" href="#fb" aria-label="Κοινοποίηση στο Facebook">
+  <svg aria-hidden="true" width="7px" height="14px" viewBox="0 0 7 14" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4.5 4.5L4.5 2.90002C4.5 2.90002 4.5 2.5 5.1 2.5C5.7 2.5 6.7 2.5 6.7 2.5L6.7 0L3.8 0C3.8 0 1.6 0.199951 1.6 2.30005C1.6 4.30005 1.6 4.5 1.6 4.5L0 4.5L0 6.90002L1.6 6.90002L1.6 14L4.5 14L4.5 6.90002L6.40001 6.90002L6.80001 4.5L4.5 4.5L4.5 4.5L4.5 4.5Z" id="Shape" fill="#000000" stroke="none" />
+  </svg>
+</a>
+<a class="icon share tw" onclick="share(this, event, 't')" data-text="Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants" data-url="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" href="#tw" aria-label="Κοινοποίηση στο X">
+  <svg width="14px" height="14px" viewBox="0 0 24 24" aria-hidden="true" class="r-1nao33i r-4qtqp9 r-yyyyoo r-16y2uox r-8kz0gk r-dnmrzs r-bnwqim r-1plcrui r-lrvibr r-lrsllp"><g><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></g></svg>
+</a>
+<a class="icon share li" onclick="share(this, event, 'li')" data-text="Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants" data-url="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" href="#li" aria-label="Κοινοποίηση στο LinkedIn">
+  <svg aria-hidden="true" width="14px" height="14px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><defs><clipPath id="a"><path fill="none" d="M0 0h14v14H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M12.53 12.12c0 .19-.15.34-.34.34h-1.68c-.19 0-.34-.15-.34-.34V9.04c0-.46.14-2.02-1.2-2.02-1.04 0-1.25 1.06-1.29 1.54v3.56c0 .19-.15.34-.34.34H5.71c-.19 0-.34-.15-.34-.34V5.48c0-.19.15-.34.34-.34h1.63c.19 0 .34.15.34.34v.57c.39-.58.96-1.02 2.17-1.02 2.7 0 2.68 2.52 2.68 3.9v3.18Zm-9.35-7.6c-.82 0-1.49-.67-1.49-1.49s.67-1.49 1.49-1.49 1.49.67 1.49 1.49S4 4.52 3.18 4.52m1.15 7.56c0 .2-.16.37-.37.37H2.39a.37.37 0 0 1-.37-.37V5.5c0-.2.16-.37.37-.37h1.57c.2 0 .37.16.37.37v6.58ZM12.73 0H1.27C.57 0 0 .57 0 1.27v11.47c0 .7.57 1.27 1.27 1.27h11.47c.7 0 1.27-.57 1.27-1.27V1.27c0-.7-.57-1.27-1.27-1.27"/></g></svg>
+</a>
+<a class="icon share copy-link" onclick="copyLink(this, event)" data-url="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" href="#copy" aria-label="Αντιγραφή συνδέσμου">
+  <svg aria-hidden="true" width="14px" height="14px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+  </svg>
+</a>
+
+        </div>
+      </div>
+    </div>
+                                                                                                                                          <figure class="image">
+          <div class="aspect-ratio eight-five">
+            <picture class="image [&_img]:w-full [&_img]:h-full! [&_img]:object-cover">
+              <source type="image/avif" srcset="/sites/default/files/styles/big_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=UomFxcsm 1290w, /sites/default/files/styles/medium_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=4-HYXz9E 992w, /sites/default/files/styles/phablet_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=w3m1PLwG 480w" sizes="(min-width: 1400px) 960px, (min-width: 1024px) 63vw, (min-width: 768px) 53vw, 100vw">
+              <source type="image/webp" srcset="/sites/default/files/styles/big_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=UomFxcsm 1290w, /sites/default/files/styles/medium_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=4-HYXz9E 992w, /sites/default/files/styles/phablet_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg.webp?itok=w3m1PLwG 480w" sizes="(min-width: 1400px) 960px, (min-width: 1024px) 63vw, (min-width: 768px) 53vw, 100vw">
+              <img
+                src="/sites/default/files/styles/big_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=UomFxcsm"
+                srcset="/sites/default/files/styles/big_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=UomFxcsm 1290w, /sites/default/files/styles/medium_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=4-HYXz9E 992w, /sites/default/files/styles/phablet_article_image/public/2025-11/ypoyrgeio-metanastefsis-ergates-xorafi.jpg?itok=w3m1PLwG 480w"
+                sizes="(min-width: 1400px) 960px, (min-width: 1024px) 63vw, (min-width: 768px) 53vw, 100vw"
+                width="1290"
+                height="806"
+                fetchpriority="high"
+                decoding="async"
+                class="on-start"
+                alt="Υπουργειο Μετανάστευσης"
+              >
+            </picture>
+          </div>
+          <figcaption>
+            © LEONIDAS TZEKAS/EUROKINISSI
+          </figcaption>
+        </figure>
+                      <div class="wide:grid wide:grid-cols-[var(--spacing-body-indent)_minmax(0,1fr)] wide:gap-wide-gap wide:gap-wide-gap wide:items-stretch  wide:mt-[70px] mt-7.5 ">
+
+            <div class="article-details wide:!static">
+        <div class="follow-google-wrapper">
+                    <div google-add-preferred-source-btn>
+          <a target="_blank" rel="nofollow" href="https://www.google.com/preferences/source?q=iefimerida.gr" class="font-normal text-[16px] leading-[18px] tracking-[-0.01em] font-main follow-google">
+            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 28.2 28.3"><defs><style>.gg-1{fill:#eb4236;}.gg-2{fill:#fabd05;}.gg-3{fill:#33a854;}.gg-4{fill:none;}.gg-5{fill:#4285f5;}.gg-6{clip-path:url(#gg-clip);}</style><clipPath id="gg-clip"><path class="gg-4" d="M.08,14.13c0,7.76,6.23,13.99,13.99,13.99,6.99,0,13.35-5.09,13.35-13.99,0-.83-.12-1.71-.32-2.54h-13.04v5.41h7.5c-.7,3.44-3.62,5.41-7.5,5.41-4.58,0-8.27-3.69-8.27-8.27s3.69-8.26,8.27-8.26c1.97,0,3.75.7,5.15,1.84l4.07-4.07C20.82,1.48,17.64.14,14.08.14,6.32.14.08,6.37.08,14.13"/></clipPath></defs><g><g class="gg-6"><polygon class="gg-2" points="0 29.41 0 8.74 13.51 19.08 0 29.41"/><polygon class="gg-1" points="0 8.74 13.51 19.08 19.08 14.23 38.16 11.13 38.16 0 0 0 0 8.74"/><polygon class="gg-3" points="0 29.41 23.85 11.13 30.13 11.92 38.16 0 38.16 38.16 0 38.16 0 29.41"/><polygon class="gg-5" points="38.16 38.16 13.51 19.08 10.33 16.69 38.16 8.75 38.16 38.16"/></g></g></svg>
+            Πρόσθεσε το iefimerida.gr ως προτιμώμενη πηγή στη Google
+          </a>
+          </div>
+        </div>
+        <div class="share-tools-bar">
+          <div class="share-tools vertical">
+            <a class="icon share fb" onclick="share(this, event, 'f')" data-url="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" href="#fb" aria-label="Κοινοποίηση στο Facebook">
+  <svg aria-hidden="true" width="7px" height="14px" viewBox="0 0 7 14" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+    <path d="M4.5 4.5L4.5 2.90002C4.5 2.90002 4.5 2.5 5.1 2.5C5.7 2.5 6.7 2.5 6.7 2.5L6.7 0L3.8 0C3.8 0 1.6 0.199951 1.6 2.30005C1.6 4.30005 1.6 4.5 1.6 4.5L0 4.5L0 6.90002L1.6 6.90002L1.6 14L4.5 14L4.5 6.90002L6.40001 6.90002L6.80001 4.5L4.5 4.5L4.5 4.5L4.5 4.5Z" id="Shape" fill="#000000" stroke="none" />
+  </svg>
+</a>
+<a class="icon share tw" onclick="share(this, event, 't')" data-text="Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants" data-url="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" href="#tw" aria-label="Κοινοποίηση στο X">
+  <svg viewBox="0 0 24 24" aria-hidden="true" class="r-1nao33i r-4qtqp9 r-yyyyoo r-16y2uox r-8kz0gk r-dnmrzs r-bnwqim r-1plcrui r-lrvibr r-lrsllp"><g><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></g></svg>
+</a>
+<a target="_blank" class="icon share mail" href="mailto:?subject=Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants | www.iefimerida.gr&body=https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" aria-label="Αποστολή με email">
+  <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" data-name="Layer 2" viewBox="0 0 17.95 13.35"><path d="M17.95 13.35H0V0h17.95v13.35ZM1.99 12.2h13.94l-4.95-4.7-1.24 1.24c-.55.54-1.19.54-1.73 0L6.77 7.5l-4.78 4.7Zm10.02-5.53 4.79 4.71V1.97l-4.79 4.71ZM1.15 1.97v9.41l4.79-4.71-4.79-4.7ZM2 1.15l6.94 6.76h.1l6.91-6.76H2Z" data-name="Layer 1"/></svg>
+</a>
+<a class="icon share li" onclick="share(this, event, 'li')" data-text="Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants" data-url="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" href="#li" aria-label="Κοινοποίηση στο LinkedIn">
+  <svg aria-hidden="true" width="15px" height="15px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><defs><clipPath id="a"><path fill="none" d="M0 0h14v14H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M12.53 12.12c0 .19-.15.34-.34.34h-1.68c-.19 0-.34-.15-.34-.34V9.04c0-.46.14-2.02-1.2-2.02-1.04 0-1.25 1.06-1.29 1.54v3.56c0 .19-.15.34-.34.34H5.71c-.19 0-.34-.15-.34-.34V5.48c0-.19.15-.34.34-.34h1.63c.19 0 .34.15.34.34v.57c.39-.58.96-1.02 2.17-1.02 2.7 0 2.68 2.52 2.68 3.9v3.18Zm-9.35-7.6c-.82 0-1.49-.67-1.49-1.49s.67-1.49 1.49-1.49 1.49.67 1.49 1.49S4 4.52 3.18 4.52m1.15 7.56c0 .2-.16.37-.37.37H2.39a.37.37 0 0 1-.37-.37V5.5c0-.2.16-.37.37-.37h1.57c.2 0 .37.16.37.37v6.58ZM12.73 0H1.27C.57 0 0 .57 0 1.27v11.47c0 .7.57 1.27 1.27 1.27h11.47c.7 0 1.27-.57 1.27-1.27V1.27c0-.7-.57-1.27-1.27-1.27"/></g></svg>
+</a>
+<a class="icon share viber" onclick="share(this, event, 'vi')" data-text="Greece Extends Legal Farm Visas, Ends Permit Path for Undocumented Migrants" data-url="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" href="#viber" aria-label="Κοινοποίηση στο Viber">
+  <svg aria-hidden="true" width="18px" height="18px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14.23 15"><defs><clipPath id="a"><path fill="none" d="M0 0h14.23v15H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M13.03 8.41c-.38 3.05-2.61 3.24-3.02 3.37-.18.06-1.8.46-3.85.33 0 0-1.52 1.84-2 2.32-.07.07-.16.1-.22.09-.08-.02-.1-.12-.1-.26l.01-2.51c-2.98-.83-2.8-3.93-2.77-5.56.03-1.63.34-2.96 1.25-3.86C3.96.85 7.32 1.07 7.32 1.07c2.84.01 4.2.87 4.51 1.15 1.05.9 1.58 3.04 1.19 6.18Zm-.41-6.95C12.25 1.12 10.74.03 7.39.01c0 0-3.96-.24-5.89 1.53C.43 2.62.05 4.19 0 6.14s-.09 5.6 3.43 6.59v1.51s-.02.61.38.74c.49.15.77-.31 1.24-.82.26-.27.61-.68.87-.99 2.41.2 4.26-.26 4.47-.33.49-.16 3.24-.51 3.68-4.16.46-3.76-.22-6.14-1.46-7.22"/><path d="M10.72 6.96c-.11 0-.21-.09-.21-.21 0-1.13-.35-2.02-1-2.67-.66-.64-1.49-.97-2.48-.98-.12 0-.21-.09-.21-.21 0-.11.09-.21.21-.21 1.1 0 2.03.38 2.76 1.1.74.72 1.12 1.72 1.13 2.96 0 .12-.09.21-.21.21Zm-.99-.39c-.12 0-.21-.1-.2-.21.01-.64-.17-1.15-.55-1.57-.39-.42-.92-.65-1.62-.7-.12 0-.2-.11-.19-.22 0-.11.09-.21.22-.19.8.06 1.44.34 1.9.84.46.5.68 1.13.66 1.87 0 .11-.1.2-.21.2Zm-.96-.32c-.11 0-.2-.09-.21-.2-.03-.63-.32-.93-.92-.96-.12 0-.2-.1-.2-.22s.11-.21.22-.2c.82.04 1.28.51 1.32 1.36 0 .12-.08.21-.2.22h-.01Zm-1.1 2.34s.27.02.41-.15l.28-.35a.62.62 0 0 1 .78-.11c.24.14.47.28.7.44.21.16.65.52.65.52.21.18.26.43.11.7-.16.27-.35.51-.58.72-.2.17-.4.26-.59.29h-.09a.69.69 0 0 1-.25-.04c-.3-.09-.8-.3-1.63-.76-.48-.26-.94-.56-1.37-.9-.22-.17-.42-.35-.62-.55l-.02-.02-.02-.02-.02-.02-.02-.02c-.19-.19-.38-.4-.55-.61-.34-.43-.64-.89-.9-1.37-.46-.83-.67-1.33-.75-1.63a.783.783 0 0 1-.04-.26v-.09c.02-.19.12-.39.29-.59.21-.23.45-.43.72-.58.27-.14.53-.09.7.11 0 0 .36.43.52.65.16.22.31.46.45.7.18.32.07.65-.11.78l-.35.28c-.18.14-.15.41-.15.41s.52 1.97 2.47 2.47"/></g></svg>
+</a>
+<a data-nid="1208285" data-url="https://www.iefimerida.gr/english/greece-extends-legal-farm-visas-ends-permit-path-undocumented-migrants" class="icon comments-button comments-open comment" onclick="toggleComments(this, event)" href="#" aria-label="Σχόλια">
+  <svg aria-hidden="true" width="23px" height="17.5px" viewBox="0 0 23 17.42">
+    <path d="M23,17.42V7a6.71,6.71,0,0,0-2.07-5A6.69,6.69,0,0,0,16,0H7A6.78,6.78,0,0,0,2,2,6.7,6.7,0,0,0,0,7a6.71,6.71,0,0,0,2,4.92,6.66,6.66,0,0,0,4.93,2H19.51Z"/>
+  </svg>
+</a>
+
+          </div>
+        </div>
+      </div>
+
+            <div class="wide:[&_.field--name-body>*:not(.wp-block-image)]:!ml-0">
+        <div class="field--name-body">
+<p>The Greek Ministry of Migration and Asylum has extended its legal visa program for seasonal agricultural workers until March 31, 2026, while clarifying that no program exists to issue work permits to undocumented migrants.</p>
+
+<p>Ministry sources said the extension is intended to support urgent labor needs in the agricultural sector, particularly for the current olive harvest. </p>
+<div class='inline-ad-wrapper'><div class='font-family-main description'></div><div id='ocm-inread'></div></div>
+<p>The ministry issued the clarification to end media speculation that a separate regularization program for illegal migration was being considered.</p>
+
+<p>Under the renewed measure, all incoming agricultural laborers must enter Greece through this specific, lawful seasonal migration route.</p>
+
+<p>At the same time, the ministry emphasized that its policy for undocumented migrants residing in the country remains unchanged. </p>
+
+<p>Those without legal permits will face strict enforcement, including imprisonment and deportation.</p>
+
+<p>The government's approach aims to balance the economic demands of the agricultural sector with a commitment to curbing unauthorized work and enforcing immigration regulations.</p>
+<div class="news-list extras"><div id="storyteller-box"></div></div><div class="news-list extras"><div id="video-box"></div></div><div class="google-news-block font-main">
+  <div class="row">Ακολουθήστε το <a rel="noreferrer noopener" href="https://news.google.com/publications/CAAiEIih-MLVG3RZuIgtNPx3p1IqFAgKIhCIofjC1Rt0WbiILTT8d6dS?hl=el&gl=GR&ceid=GR%3Ael" class="font-bold">iefimerida</a> στο <a class="w-bold font-bold text-red underline" rel="noreferrer noopener" href="https://news.google.com/publications/CAAiEIih-MLVG3RZuIgtNPx3p1IqFAgKIhCIofjC1Rt0WbiILTT8d6dS?hl=el&gl=GR&ceid=GR%3Ael">Google News</a> και μάθετε πρώτοι όλες τις ειδήσεις</div>
+  <div class="row">Δείτε όλες τις τελευταίες <a class="w-bold" href="/eidiseis">Ειδήσεις</a> από την Ελλάδα και τον Κόσμο, στο <a href="/" class="font-bold">iefimerida</a></div>
+</div>
+</div>
+
+        <span class="load-more"></span>
+                          <div class="tags f-letter-spacing font-main [&>a::after]:content-['/'] [&>a:last-of-type::after]:content-none [&>a::after]:ml-1.5 [&>a::after]:inline-block [&>a::after]:no-underline">
+    <span class="c-red w-bold mr-1 font-semibold">ΔΙΑΒΑΣΤΕ ΠΕΡΙΣΣΟΤΕΡΑ</span>
+      <a href="/tag/greece" hreflang="el">Greece</a>
+  </div>
+
+              </div>
+
+    </div>
+  </div>
+    <div class="sidebar  tab:mt-25 mt-28.5 ">
+            
+    <div class="news-feed-container mb-25">
+      <div class="news-feed-container-helper">
+        <div class="i-heading news-feed-heading bg-red"><a href="/eidiseis"><h2 class="title font-main c-white f-letter-spacing font-black px-5!">Ροή ειδήσεων</h2></a></div>
+        <div class="news-feed-body"></div>
+      </div>
+    </div>
+        <div style="height: 600px;" class="ad-block ad-ros_sidebar_1" data-rec="0" data-slot="ros_sidebar_1">
+  <div class="ad-container" data-id="ros_sidebar_1"></div>
+</div>
+
+  </div>
+</div>
+  </article>
+<div id="disqus-wrapper">
+    <div class="close-wrapper"><button type="button" class="comments-close details f-details-alt c-red appearance-none bg-transparent border-0 p-0 cursor-pointer" aria-label="Κλείσιμο σχολίων" onclick="toggleComments(this, event)">×</button></div>
+  <div class="info-wrapper">
+    <div class="label details f-details-alt c-red">ΣΧΟΛΙΑΣΜΟΣ</div>
+    <div class="info-content">
+      Tο iefimerida.gr δημοσιεύει άμεσα κάθε σχόλιο. Ωστόσο δεν υιοθετούμε τις απόψεις αυτές καθώς εκφράζουν αποκλειστικά τον εκάστοτε σχολιαστή. Σχόλια με ύβρεις διαγράφονται χωρίς προειδοποίηση. Χρήστες που δεν τηρούν τους όρους χρήσης αποκλείονται.
+    </div>
+  </div>
+  <div id="disqus_thread"></div>
+</div>
+
+<div class="b-main-bg-gray"><div style="height: 600px;" class="ad-block ad-ros_undermenu" data-rec="0" data-slot="ros_undermenu">
+  <div class="ad-container" data-id="ros_undermenu"></div>
+</div>
+</div>
+
+<div class="i-heading article-huge-gap-top taboola-feed-wrapper-mob">
+  <div class="container tab:px-0 px-5">
+    <h2 class="border-t border-border-gray wide:pt-3 tab:pt-1 pt-2.5 font-main font-black wide:text-[48px] desk:text-[36px] text-[28px] desk:leading-[52px] leading-[30px] -tracking-[0.01em]">Δείτε επίσης</h2>
+  </div>
+</div>
+<div class="container taboola-feed-wrapper-mob">
+  <div class="gap-helper"></div>
+</div>
+<div class="taboola-feed-wrapper-mob">
+  <div class="container tab:px-0 px-5">
+  <div id="taboola-alternating-below-article-3"></div>
+  </div>
+</div>
+<div class="sidebar-layout heading-gap-top mob-margin-bot more-article-wrapper-mob">
+  <div class="i-heading helper alt"><span class="title"></span></div>
+  <div class="container relative">
+    <div class="main-content">
+      <div class="i-heading tab:px-0 px-5">
+        <h2 class="border-t border-border-gray wide:pt-3 tab:pt-1 pt-2.5 font-main font-black wide:text-[48px] desk:text-[36px] text-[28px] desk:leading-[52px] leading-[30px] -tracking-[0.01em]">Περισσότερα</h2>
+      </div>
+      <div class="gap-helper"></div>
+      <div class="more-container">
+      </div>
+    </div>
+    <div class="sidebar font-family-main heading-gap-top">
+      <div class="sticky heading-gap-top">
+        <div style="height: 600px;" class="ad-block ad-ros_sidebar_2" data-rec="0" data-slot="ros_sidebar_2">
+  <div class="ad-container" data-id="ros_sidebar_2"></div>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+      </main>
+  <footer class="container-wrapper site-footer b-black font-family-main">
+    <div class="top-footer container">
+      <a class="logo-link" href="/" aria-label="iefimerida.gr — Αρχική">
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" overflow="visible" viewBox="0 0 358.3 57"><defs/><path fill="#f00" d="M0 56.5h11.4V14.9H0v41.6zM0 0v10h11.4V0H0z"/><path fill="#fff" d="M104.6 14.9H93.1v41.6h11.4V14.9zM48.1 30.8H28.4c1.8-4.1 5.7-6.8 10.1-6.8 4.6 0 8.5 2.7 9.6 6.8m11.6 9c0-1.4.1-5-.3-8-.6-4.3-3.1-8.6-6.9-11.9-4-3.5-9-5.4-14-5.4-12.2 0-22.1 9.5-22.1 21.3 0 11.7 9.9 21.3 22.1 21.3 8.6 0 16.5-4.9 20-12.5l.3-.6H46.5l-.1.1c-2.1 2.2-4.9 3.4-7.9 3.4-4.4 0-8.3-2.6-10.1-6.8l-.3-1H59.7zM79 10h9V0H77c-6 0-10.9 5.1-11 11.4v3.5h-4.2v9.5H66v32.1h11.4v-32h8.1V15h-8.1v-3.4c.1-.9.8-1.6 1.6-1.6m14.1 0h11.4V0H93.1v10zm76.3 45.8V31.3c0-9.6-4.6-15.4-12.8-16.5-1.1-.2-3.5 0-4.4.2-3 .4-6.1 2.3-9 5.5-2.2-3.2-5.5-5-10-5.6-1.1-.2-3.5 0-4.4.2-2 .3-4.1 1.2-6.1 2.7V15h-11.4v41.6h11.4V32.2c0-3.4 1.7-7 4.4-7.4.3-.1.8-.1 1.5-.1s1.5 0 2 .1c1.8.3 3.9 1.7 3.9 4.8v26.9H146V32.2c0-3.4 1.7-7 4.4-7.4.3-.1.8-.1 1.5-.1s1.5 0 2 .1c1.8.3 3.9 1.7 3.9 4.8v26.9h11.5l.1-.7zm36.2-25h-19.7c1.8-4.1 5.7-6.8 10.1-6.8 4.6 0 8.4 2.7 9.6 6.8m11.5 9c0-1.4.1-5-.3-8-.6-4.3-3.1-8.6-6.9-11.9-4-3.5-9-5.4-14-5.4-12.2 0-22.1 9.5-22.1 21.3 0 11.7 9.9 21.3 22.1 21.3 8.6 0 16.5-4.9 20.1-12.5l.3-.6h-12.4l-.1.1c-2.1 2.2-4.9 3.4-7.9 3.4-4.4 0-8.3-2.6-10.1-6.8l-.3-1H217.1zm23.2-15.3h4.1V14.3h-1.9c-.5 0-.7 0-1.9.1-3.1.3-5.2 1.8-7.2 3.5V15H222v41.6h11.4v-25c0-1.9.4-6.5 3.7-6.9.5-.1 2.5-.2 3.2-.2m9.8-14.5h11.4V0h-11.4v10zm0 46.5h11.4V14.9h-11.4v41.6zm48.5-20.8c0 6.6-4.7 11.7-10.8 11.8-6.1 0-10.9-5.2-10.9-11.8 0-6.6 4.8-11.7 10.9-11.8h.4c4.9.1 9 3.7 10.2 8.8.1 1 .2 2 .2 3M309.8 0h-11v17.5c-3.2-1.9-7.1-3.1-10.8-3.1h-.2c-5.9 0-11.4 2.2-15.5 6.2s-6.3 9.4-6.3 15c0 5.2 2 10.3 5.6 14.2 4.1 4.5 10.1 7.1 16.3 7.1h1c3.5-.1 7.1-1.2 10.2-3.1v2.7h11L309.8 0zm37.3 35.7c0 6.6-4.8 11.8-10.8 11.8-6.1 0-10.9-5.2-10.9-11.8 0-6.6 4.8-11.8 10.9-11.8 6.1.1 10.8 5.2 10.8 11.8m11.2 20.8V14.7h-11v2.9c-3.1-1.9-6.8-3-10.3-3.1H336.3c-5.9 0-11.4 2.2-15.5 6.2s-6.3 9.3-6.3 15v.1c0 5.7 2.3 11 6.3 15 4.1 4 9.6 6.2 15.5 6.2h.8v-.4.4c3.5-.1 7.2-1.2 10.3-3.1v2.6h10.9z"/></svg>
+      </a>
+        <div id="block-social-footer" class="block block-custom block-custom-social-media">
+      <a href="https://www.facebook.com/iefimerida" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο Facebook">
+<svg aria-hidden="true" viewBox="0 0 7 15"><path d="M4.49 4.5V2.85s0-.41.6-.41h1.64V0H3.88S1.63.2 1.63 2.25v2.24H0v2.45h1.63v7.15H4.5V6.94h1.83l.41-2.45H4.5z"/></svg>
+</a>
+<a href="https://www.twitter.com/iefimerida" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο X">
+<svg viewBox="0 0 24 24" aria-hidden="true" class="r-1nao33i r-4qtqp9 r-yyyyoo r-16y2uox r-8kz0gk r-dnmrzs r-bnwqim r-1plcrui r-lrvibr r-lrsllp"><g><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></g></svg>
+</a>
+<a href="https://www.youtube.com/user/iefimerida1?feature=mhum" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο YouTube">
+<svg aria-hidden="true" overflow="visible" viewBox="0 0 71.4 50"><path d="M69.94 7.82a8.95 8.95 0 00-6.3-6.3C58.07 0 35.72 0 35.72 0S13.35 0 7.76 1.47c-3 .82-5.47 3.3-6.29 6.35C0 13.42 0 25 0 25s0 11.65 1.47 17.18a8.95 8.95 0 006.3 6.3C13.4 50 35.7 50 35.7 50s22.35 0 27.94-1.47a8.95 8.95 0 006.3-6.3c1.46-5.58 1.46-17.17 1.46-17.17s.06-11.65-1.47-17.24z"/><path class="no-hover" fill="white" d="M47.18 25l-18.6-10.7v21.4z"/></svg>
+</a>
+<a href="https://www.instagram.com/iefimerida.gr/" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο Instagram">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><defs><clipPath id="a"><path fill="none" d="M0 0h14v14H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M12.43 11.98c0 .22-.18.39-.39.39H1.99a.39.39 0 0 1-.39-.39V5.89h1.31c-.1.36-.15.73-.15 1.12 0 2.34 1.91 4.25 4.26 4.25s4.26-1.91 4.26-4.25c0-.39-.05-.76-.15-1.12h1.31v6.09ZM7.01 4.33c1.49 0 2.69 1.2 2.69 2.69S8.5 9.71 7.01 9.71s-2.69-1.2-2.69-2.69 1.21-2.69 2.69-2.69m2.71-2.34c0-.22.18-.39.39-.39H12c.22 0 .39.18.39.39v1.89c0 .22-.18.39-.39.39h-1.89a.39.39 0 0 1-.39-.39V1.99ZM12.33 0H1.67C.75 0 0 .74 0 1.66v10.68C0 13.26.75 14 1.67 14h10.67c.92 0 1.66-.74 1.66-1.66V1.66C14 .74 13.26 0 12.34 0"/></g></svg>
+</a>
+<a href="https://gr.linkedin.com/company/iefimerida-gr" rel="noreferrer" target="_blank" aria-label="Το iefimerida στο LinkedIn">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 14"><defs><clipPath id="a"><path fill="none" d="M0 0h14v14H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M12.53 12.12c0 .19-.15.34-.34.34h-1.68c-.19 0-.34-.15-.34-.34V9.04c0-.46.14-2.02-1.2-2.02-1.04 0-1.25 1.06-1.29 1.54v3.56c0 .19-.15.34-.34.34H5.71c-.19 0-.34-.15-.34-.34V5.48c0-.19.15-.34.34-.34h1.63c.19 0 .34.15.34.34v.57c.39-.58.96-1.02 2.17-1.02 2.7 0 2.68 2.52 2.68 3.9v3.18Zm-9.35-7.6c-.82 0-1.49-.67-1.49-1.49s.67-1.49 1.49-1.49 1.49.67 1.49 1.49S4 4.52 3.18 4.52m1.15 7.56c0 .2-.16.37-.37.37H2.39a.37.37 0 0 1-.37-.37V5.5c0-.2.16-.37.37-.37h1.57c.2 0 .37.16.37.37v6.58ZM12.73 0H1.27C.57 0 0 .57 0 1.27v11.47c0 .7.57 1.27 1.27 1.27h11.47c.7 0 1.27-.57 1.27-1.27V1.27c0-.7-.57-1.27-1.27-1.27"/></g></svg>
+</a>
+<a href="https://invite.viber.com/?g2=AQAaJQxgVko9VVEUdxkRF7oTmAld4Xx8RerqxV2bcWOGlDvMfyHIpS2oWtRUfvmN&lang=el " rel="noreferrer" target="_blank" aria-label="Το iefimerida στο Viber">
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14.23 15"><defs><clipPath id="a"><path fill="none" d="M0 0h14.23v15H0z"/></clipPath></defs><g clip-path="url(#a)"><path d="M13.03 8.41c-.38 3.05-2.61 3.24-3.02 3.37-.18.06-1.8.46-3.85.33 0 0-1.52 1.84-2 2.32-.07.07-.16.1-.22.09-.08-.02-.1-.12-.1-.26l.01-2.51c-2.98-.83-2.8-3.93-2.77-5.56.03-1.63.34-2.96 1.25-3.86C3.96.85 7.32 1.07 7.32 1.07c2.84.01 4.2.87 4.51 1.15 1.05.9 1.58 3.04 1.19 6.18Zm-.41-6.95C12.25 1.12 10.74.03 7.39.01c0 0-3.96-.24-5.89 1.53C.43 2.62.05 4.19 0 6.14s-.09 5.6 3.43 6.59v1.51s-.02.61.38.74c.49.15.77-.31 1.24-.82.26-.27.61-.68.87-.99 2.41.2 4.26-.26 4.47-.33.49-.16 3.24-.51 3.68-4.16.46-3.76-.22-6.14-1.46-7.22"/><path d="M10.72 6.96c-.11 0-.21-.09-.21-.21 0-1.13-.35-2.02-1-2.67-.66-.64-1.49-.97-2.48-.98-.12 0-.21-.09-.21-.21 0-.11.09-.21.21-.21 1.1 0 2.03.38 2.76 1.1.74.72 1.12 1.72 1.13 2.96 0 .12-.09.21-.21.21Zm-.99-.39c-.12 0-.21-.1-.2-.21.01-.64-.17-1.15-.55-1.57-.39-.42-.92-.65-1.62-.7-.12 0-.2-.11-.19-.22 0-.11.09-.21.22-.19.8.06 1.44.34 1.9.84.46.5.68 1.13.66 1.87 0 .11-.1.2-.21.2Zm-.96-.32c-.11 0-.2-.09-.21-.2-.03-.63-.32-.93-.92-.96-.12 0-.2-.1-.2-.22s.11-.21.22-.2c.82.04 1.28.51 1.32 1.36 0 .12-.08.21-.2.22h-.01Zm-1.1 2.34s.27.02.41-.15l.28-.35a.62.62 0 0 1 .78-.11c.24.14.47.28.7.44.21.16.65.52.65.52.21.18.26.43.11.7-.16.27-.35.51-.58.72-.2.17-.4.26-.59.29h-.09a.69.69 0 0 1-.25-.04c-.3-.09-.8-.3-1.63-.76-.48-.26-.94-.56-1.37-.9-.22-.17-.42-.35-.62-.55l-.02-.02-.02-.02-.02-.02-.02-.02c-.19-.19-.38-.4-.55-.61-.34-.43-.64-.89-.9-1.37-.46-.83-.67-1.33-.75-1.63a.783.783 0 0 1-.04-.26v-.09c.02-.19.12-.39.29-.59.21-.23.45-.43.72-.58.27-.14.53-.09.7.11 0 0 .36.43.52.65.16.22.31.46.45.7.18.32.07.65-.11.78l-.35.28c-.18.14-.15.41-.15.41s.52 1.97 2.47 2.47"/></g></svg>
+</a>
+
+  </div>
+
+
+    </div>
+    <div class="main-footer">
+      <div class="container">
+          <nav role="navigation" aria-labelledby="block-main-menu-full-footer-menu" id="block-main-menu-full-footer" class="block block-menu goodmornin navigation menu--main f-menu font-family-main f-alt-letter-spacing">
+      
+																																																																																																																																																																																				<a href="/eidiseis" title="Όλες οι ειδήσεις και τα τελευταία νέα από την κορυφαία online εφημερίδα" data-drupal-link-system-path="eidiseis">ΕΙΔΗΣΕΙΣ</a>
+					<a href="/politiki" title="Διαβάστε ειδήσεις και νέα από την πολιτική επικαιρότητα, την Κυβέρνηση, την Αντιπολίτευση, την Βουλή, τις εκλογές, τις δημοσκοπήσεις και τα κόμματα." data-drupal-link-system-path="taxonomy/term/2">ΠΟΛΙΤΙΚΗ</a>
+					<a href="/ellada" title="Διαβάστε ειδήσεις, ρεπορτάζ και τα σημαντικότερα νέα από ολόκληρη την Ελλάδα. Ολες οι εξελίξεις και η έκτακτη επικαιρότητα." data-drupal-link-system-path="taxonomy/term/21">ΕΛΛΑΔΑ</a>
+					<a href="/oikonomia" title="Διαβάστε ειδήσεις και τα σημαντικότερα νέα για την ελληνική και παγκόσμια Οικονομία, τις επιχειρήσεις, το Χρηματιστήριο και τις διεθνείς αγορές, την κρίση χρέους, την Τρόικα, το Μνημόνιο. Όλη η έκτακτη οικονομική επικαιρότητα." data-drupal-link-system-path="taxonomy/term/1">ΟΙΚΟΝΟΜΙΑ</a>
+					<a href="/kosmos" title="Τα σημαντικότερα νέα και ειδήσεις από όλον τον κόσμο: Ενημερωθείτε για τις παγκόσμιες εξελίξεις και τη διεθνή επικαιρότητα. Έκτακτη επικαιρότητα." data-drupal-link-system-path="taxonomy/term/16">ΚΟΣΜΟΣ</a>
+					<a href="/politismos" title="Διαβάστε νέα και ειδήσεις από το χώρο του Πολιτισμού, της Τέχνης και της αρχαιολογίας. Αρθρα και κριτικές για σινεμά, θεατρικές παραστάσεις και συναυλίες." data-drupal-link-system-path="taxonomy/term/26">ΠΟΛΙΤΙΣΜΟΣ</a>
+					<a href="/zoi" title="Διαβάστε όλες τις ειδήσεις και τα νέα του lifestyle, της show biz, του θεάματος και της διασκέδασης. Διάσημοι, gossip και ό,τι συμβαίνει στις τηλεοπτικές σειρές." data-drupal-link-system-path="taxonomy/term/14">ΖΩΗ</a>
+					<a href="/spor" title="Οι σημαντικότερες ειδήσεις και νέα από τον Αθλητισμό και τα Σπορ. Ρεπορτάζ για Ποδόσφαιρο, Champions League, Mundial, Μπάσκετ, Eurobasket, Euroleague, Βόλει, Τένις, Ποδηλασία" data-drupal-link-system-path="taxonomy/term/15">ΣΠΟΡ</a>
+					<a href="/gynaika" title="Οσα ενδιαφέρουν τη γυναίκα σήμερα: fashion, μόδα, παπουτσια, μαγιο, ρουχα, νυφικα, αρώματα, μαγειρική, παιδί, ψυχολογία, διακόσμηση, σπίτι, beauty, fitness." data-drupal-link-system-path="taxonomy/term/3">ΓΥΝΑΙΚΑ</a>
+					<a href="/english" data-drupal-link-system-path="taxonomy/term/164955">ENGLISH EDITION</a>
+			
+
+
+  </nav>
+
+
+        <div class="back-to-top" onclick="scrollToTop()"></div>
+      </div>
+    </div>
+    <div class="sub-footer container">
+      <div class="f-details c-details-contrast f-letter-spacing">© 2026 IEFIMERIDA  ALL RIGHTS RESERVED</div>
+        <div class="back-to-top" onclick="scrollToTop()"></div>
+
+        <nav role="navigation" aria-labelledby="block-yposelido-menu" id="block-yposelido" class="block block-menu goodmornin navigation menu--footer f-menu font-family-main f-alt-letter-spacing">
+      
+            <a href="/taytotita" data-drupal-link-system-path="node/500139">ΤΑΥΤΟΤΗΤΑ</a>
+          <a href="/xrisima" data-drupal-link-system-path="node/500148">ΧΡΗΣΙΜΑ</a>
+          <a href="/contact" data-drupal-link-system-path="node/505758">ΕΠΙΚΟΙΝΩΝΙΑ</a>
+          <a href="/oroi-xrisis" data-drupal-link-system-path="node/500149">ΟΡΟΙ ΧΡΗΣΗΣ</a>
+          <a href="https://www.iefimerida.gr/privacy-policy">PRIVACY</a>
+          <a href="/advertising" data-drupal-link-system-path="node/500152">ΔΙΑΦΗΜΙΣΗ</a>
+      
+
+
+  </nav>
+
+
+      <a target="_blank" href="http://www.ened.gr" class="c-details-contrast f-letter-spacing ened">
+        <span>ΜΕΛΟΣ</span>
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Layer_2" viewBox="0 0 76.47 18"><defs><style>.ened-1{fill:#fff;}.ened-2{fill:none;}.ened-3{clip-path:url(#clippath-1);}.ened-4{fill:#f2f7fa;}.ened-5{clip-path:url(#clippath);}</style><clipPath id="clippath"><path class="ened-2" d="M3.55,7.16c0-1.89,1.54-3.4,3.41-3.4h6.99v4.01c0,2.12-1.72,3.87-3.86,3.87h-4.18v-3.68c0-1.05.86-1.91,1.91-1.91h3.78v1.32c0,1.05-.86,1.91-1.91,1.91h-2.83v1.41h3.23c1.6,0,2.92-1.3,2.92-2.92v-3.06h-6.05c-1.37,0-2.46,1.11-2.46,2.46v5.78h9.45v.95H3.55v-6.72ZM1.31.2C.56.51.03,1.23,0,2.08v15.63h15.56c1.17,0,2.12-.94,2.12-2.12V.2H1.31Z"/></clipPath><clipPath id="clippath-1"><rect class="ened-2" x="-3.6" y="-3.49" width="24.88" height="24.88" transform="translate(-3.74 8.87) rotate(-45)"/></clipPath></defs><g id="Layer_1-2"><rect class="ened-1" x="1.79" y="2.02" width="13.8" height="13.71"/><polygon class="ened-4" points="31.48 11.66 31.48 14.16 20.62 14.16 20.62 0 31.06 0 31.06 2.5 23.42 2.5 23.42 6.09 29.82 6.09 29.82 8.51 23.42 8.51 23.42 11.68 31.48 11.66"/><polygon class="ened-4" points="46.52 0 46.52 14.16 45.11 14.16 36.67 5.25 36.67 14.16 33.79 14.16 33.79 0 35.2 0 43.62 8.91 43.62 0 46.52 0"/><polygon class="ened-4" points="60.32 11.66 60.32 14.16 49.46 14.16 49.46 0 59.9 0 59.9 2.5 52.26 2.5 52.26 6.09 58.66 6.09 58.66 8.51 52.26 8.51 52.26 11.68 60.32 11.66"/><path class="ened-4" d="M65.53,11.68h6.59l-3.32-7.33-3.28,7.33ZM76.18,14.16h-14.72L68.14,0h1.39l6.66,14.16Z"/><polygon class="ened-4" points="22.6 17.52 22.6 17.96 20.69 17.96 20.69 15.48 22.52 15.48 22.52 15.92 21.17 15.92 21.17 16.55 22.31 16.55 22.31 16.97 21.17 16.97 21.17 17.54 22.6 17.52"/><polygon class="ened-4" points="25.25 15.48 25.25 17.98 24.99 17.98 23.5 16.4 23.5 17.98 23 17.98 23 15.48 23.25 15.48 24.74 17.05 24.74 15.48 25.25 15.48"/><path class="ened-4" d="M27.79,17.54h.48v.44h-1.07v-.48c.27-.08.59-.38.59-.84s-.36-.76-.8-.76-.8.27-.8.76.29.78.59.84v.48h-1.07v-.44h.48c-.25-.13-.53-.46-.53-.88,0-.84.59-1.2,1.32-1.2s1.32.36,1.32,1.2c-.02.42-.27.73-.52.88"/><polygon class="ened-4" points="30.66 17.52 30.66 17.96 28.56 17.96 28.56 17.73 29.36 16.72 28.61 15.71 28.61 15.48 30.64 15.48 30.64 15.92 29.34 15.92 29.95 16.74 29.32 17.54 30.66 17.52"/><polygon class="ened-4" points="33.21 15.48 33.21 17.98 32.7 17.98 32.7 17.14 31.55 17.14 31.55 17.98 31.06 17.98 31.06 15.48 31.55 15.48 31.55 16.7 32.7 16.7 32.7 15.48 33.21 15.48"/><polygon class="ened-4" points="36.76 17.52 36.76 17.96 34.84 17.96 34.84 15.48 36.67 15.48 36.67 15.92 35.33 15.92 35.33 16.55 36.46 16.55 36.46 16.97 35.33 16.97 35.33 17.54 36.76 17.52"/><polygon class="ened-4" points="39.4 17.96 38.73 17.96 37.95 17.1 37.66 17.39 37.66 17.96 37.18 17.96 37.18 15.48 37.66 15.48 37.66 16.68 38.75 15.48 39.36 15.48 38.27 16.72 39.4 17.96"/><path class="ened-4" d="M40.18,17.54h1.15l-.59-1.28-.57,1.28ZM42.05,17.96h-2.58l1.18-2.5h.25l1.16,2.5Z"/><path class="ened-4" d="M44.23,16.72c0-.44-.36-.8-.82-.8s-.8.36-.8.8.36.8.8.8.82-.36.82-.8M44.76,16.72c0,.69-.59,1.28-1.32,1.28s-1.32-.57-1.32-1.28.59-1.28,1.32-1.28c.74.02,1.32.59,1.32,1.28"/><polygon class="ened-4" points="47.13 15.92 46.33 15.92 46.33 17.98 45.83 17.98 45.83 15.92 45.03 15.92 45.03 15.48 47.13 15.48 47.13 15.92"/><path class="ened-4" d="M49.44,17.54h.48v.44h-1.07v-.48c.27-.08.59-.38.59-.84s-.36-.76-.8-.76-.8.27-.8.76.29.78.59.84v.48h-1.07v-.44h.48c-.25-.13-.53-.46-.53-.88,0-.84.59-1.2,1.32-1.2s1.32.36,1.32,1.2c0,.42-.25.73-.52.88"/><polygon class="ened-4" points="52.61 15.48 52.61 17.98 52.36 17.98 50.87 16.4 50.87 17.98 50.37 17.98 50.37 15.48 50.62 15.48 52.11 17.05 52.11 15.48 52.61 15.48"/><path class="ened-4" d="M54.78,17.54h1.15l-.59-1.28-.57,1.28ZM56.67,17.96h-2.58l1.18-2.5h.25l1.16,2.5Z"/><rect class="ened-4" x="56.98" y="15.48" width=".5" height="2.48"/><path class="ened-4" d="M58.75,17.03h.76l-.38-.82-.38.82ZM59.67,17.45h-1.11l-.23.5h-.52l1.2-2.5h.25l1.2,2.5h-.53l-.25-.5Z"/><path class="ened-4" d="M61.25,17.54h1.15l-.59-1.28-.57,1.28ZM63.11,17.96h-2.58l1.18-2.5h.25l1.16,2.5Z"/><polygon class="ened-4" points="63.43 15.48 63.43 17.96 63.96 17.96 63.94 17.96 63.94 15.48 63.43 15.48"/><polygon class="ened-4" points="66.71 17.96 66.03 17.96 65.26 17.1 64.96 17.39 64.96 17.96 64.48 17.96 64.48 15.48 64.96 15.48 64.96 16.68 66.06 15.48 66.66 15.48 65.57 16.72 66.71 17.96"/><polygon class="ened-4" points="68.93 15.92 68.13 15.92 68.13 17.98 67.63 17.98 67.63 15.92 66.83 15.92 66.83 15.48 68.93 15.48 68.93 15.92"/><polygon class="ened-4" points="71.5 15.48 70.53 17.12 70.53 17.96 70.03 17.96 70.03 17.12 69.08 15.48 69.65 15.48 70.28 16.57 70.91 15.48 71.5 15.48"/><path class="ened-4" d="M73.57,16.72c0-.44-.36-.8-.82-.8s-.8.36-.8.8.36.8.8.8.82-.36.82-.8M74.08,16.72c0,.69-.59,1.28-1.32,1.28s-1.32-.57-1.32-1.28.59-1.28,1.32-1.28c.74.02,1.32.59,1.32,1.28"/><polygon class="ened-4" points="76.47 15.48 75.51 17.12 75.51 17.96 75 17.96 75 17.12 74.06 15.48 74.62 15.48 75.26 16.57 75.89 15.48 76.47 15.48"/><g class="ened-5"><g class="ened-3"><image width="147" height="148" transform="translate(-8.78 -8.84) scale(.24)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJAAAACUCAYAAAB816CuAAAACXBIWXMAAC4jAAAuIwF4pT92AAAG+ElEQVR4nO3dS34TRxTF4T9eQAO7kC0gCZsjITwMBifZCatxIMiyZ4wYO4EFKAOp0KtLfSX141bVORMk3aNqQ38/uSW1xL3ZbDZD+ZG/rq+5/fbtx/Vn4zGjqhrwJ/Kdk6F/AE/ZxBO7TVlGgBbZBUWI4hEgbECEqD7FA9oHhhBtp2hAh4AQovUUC+gYCEK0TJGA2gAgRPMUB6jNHS9EhQHqYoeXjqgYQF3u6JIRFQGojx1cKqLsAfW5Y0tElDWgIXZoaYiyBTTUjpxxjz+vp8UgyhLQkHhCSkGUHSAPeEJKQJQVIE94QnJHlA0gj3hCckaUBSDPeEL+mOT57Cx5QCngCaed54goaUAp4QnJDVGygFLEE5IToiQBpYwnJBdEyQHKAU/I5ecpt/+ljSgpQDnhmc3ma15O0kaUDKAc8YSkjCgJQDnjCUkVkXtAJeAJeT+ZcpMYIteASsITVrlMDJFbQCXiCVcuP6eDyCWgkvGEP94ngsgdIOFZJgVErgAJz3beOUfkBpDwxHueEbkAJDzNvXf/+EQ0OCDhsfUALhwiGhSQ8Nh6qxe9IRoMkPDYenVdT4gGASQ8tl6sC34Q9Q5IeGy9WHd1ePFpeES9AhIeWy/WrRsOjag3QMJj68W6u4ZDIuoFkPDYerGuZXjxacp0AESdAxIeWy/WtQ3n4yEQdQpIeGy9WNc2XB9ffJwy/be/f/POAAmPrRfr2ob1a7791B+iTgAJj60X69qGu7fdF6LWAQmPrRfr2oa2bfeBqFVAwmPrxbq2oX3bAG86RtQaIOGx9WJd23A/POH2Nx9vOkPUCiDhsfViXdvwMDws/j5dIToakPDYerGubXgcnnDbeQeIjgIkPLZerGsbtoMnpG1EBwMSHlsv1rUN28UT0iaigwAJj60X69qG3eAJOf94w3ULiPYGJDy2XqxrG3aLB2A2g/O/j0e0FyDhsfViXduwHzwhxyIyAxIeWy/WtQ37xRNyDCITIOGx9WJd23AYPCGvD0TUCEh4bL1Y1zYcFk8YHYJoJyDhsfViXdvQB55w5fXVfoiigITH1ot1bUNfeEJe7YGoFpDw2Hqxrm3oE0+4aEW0BUh4bL1Y1zb0jSfEgmgNkPDYerGubZgGnpBXVzdc38VN/AAkPLZerGsbpoUnrPdyB6ITEB7haV4vhuhEeGy9WNc2TBtPSB2iE+Fp7sW6tmEeeEJeXt0wWUHU+7dzCE+6eMJ9VxH1Ckh40scT8uLqlsnd9/4ACU8+eMK+/PDlaz+AhCc/PI8eVrx7OuoekPDkiwc6PgYSnrzxAJw8G493r3JghCd/PAAno6qibUTCUwYeWPwKaxOR8JSDB1aOgdpAJDxl4YGNg+hjEAlPeXig5lnYIYiEp0w8EHkavw8i4SkXD+x4HciCSHjKxgMNLyTuQiQ8wgOGV6LrEAmP8ISY3spYRSQ8wrMa83th+z47E5788cCeb6aOqopfx2eNPeEpAw8c8G58EyLhKQcPHHg6RwyR8JSFB444H2gTkfCUhweOPKEsIBKeMvFAC2ckjqqK3x41PzsTHvu2m9b0ggdaOqW1CZHw2LfdtKYnPNDiOdExRMJj33bTmt7wQMsn1W8iEh77tpvW9IgHOvhURkAkPPZtN63pFQ909LGeUVXx/NGOFxtrrgjP/utt3rdvPNDh58JG9+sRCQ/Z4IGOP1i4iUh4yAoP9PDtHAGR8JAdHujp613WHomEJxs80OP3A52uIBKe/dfbvK8HPNDzF0yd3q94/th2YL11+847NYyFp7P0/hV3p/crfn+8+8B66/bNCI8LPDAAIFgiEp608cBAgGCO6MXj9QPrjYvbER5XeGBAQLCBCOGJrekVDwwMCBaInpwJT2RNz3jAASCYI3r5JPLemfC4xQNOAEEEkfC4xgOOAMEGIuFxjwecAYKGX2eLCI+fuAMEC0Q/1SMSHl9xCQjqEQmPv7gFBOuIhMdnXAOCxetEq49EwuMq7gEBnIVHIuFxlyQAwRKR8PhKMoAAzh5UvKp5diY8wyUpQLCNSHiGTXKAYIlIeIZPkoBgjuj1T2fCM3CSBQQLRD+fAsIzVJIGBOuIYhGe7pI8IJgjOo8gEp5ukwUgqEckPN0nG0Cwjkh4+klWgKD5mEh42k12gADGDyrOf9lGJDztJ0tAsI1IeLpJtoBgiUh4ukvWgGCO6E14JBKe1pM9INhAhPC0mSIAwQLR01PhaTnFAII5ordP93/FGoQnlqIAQT0i4Tk8xQGCdUTCc1yKBAQLRDUvNq5GeJpTLCCA8cOKi9gx0dpl4YmlaEBQj0h47CkeEKwjEp79IkCLjB+uPzsTHlvuzaz/4Wkhmdx948XVLSA8lghQTSZ33/nw5avwGCJAiqIMl/8BPIJlL/CaLQ0AAAAASUVORK5CYII="/></g></g></g></svg>
+      </a>
+    </div>
+  </footer>
+</div>
+
+
+    
+    <script type='text/javascript'>
+// The eager `.on-start` images carry no src of their own — this pass installs
+// one in the best supported format. It runs through onImgFmt() (js.html.twig)
+// so it cannot read `window.hasAvif` before the probes have settled; it used to
+// be a plain synchronous pass and, on a page that parsed faster than the probe
+// decoded, silently installed the raw jpg. The srcAttr/srcsetAttr switch that
+// used to live inside this loop moved into _imgFmtSettle() — it must run on
+// every page, including the ones with no `.on-start` image at all.
+// window.iefImgStart(root) runs the pass on markup added later (a front page
+// zone swapped in by js/front-refresh.js); call it through onImgFmt() too.
+window.iefImgStart = function (root) {
+  var images = (root || document).querySelectorAll("img.on-start");
+  var fmt = window.hasAvif ? 'avifsrcset' : (window.hasWebp ? 'webpsrcset' : 'srcset');
+  images.forEach(function (t) {
+    // <source data-on-start> (data-* only, e.g. the top story's deferred
+    // slides at 1024+) gets its srcset BEFORE the img does, the way lazysizes
+    // orders it. Setting the img first made the browser fetch the img
+    // candidate, then fetch again once the source matched. Opt-in by
+    // attribute: other eager pictures with data-only sources (center-square,
+    // mob-square, mob-landscape) currently paint the img fallback, and filling
+    // their sources would change what they show.
+    var pic = t.parentNode;
+    if (pic && pic.nodeName === 'PICTURE') {
+      pic.querySelectorAll('source[data-on-start]:not([srcset])').forEach(function (s) {
+        s.dataset[fmt] && s.setAttribute('srcset', s.dataset[fmt]);
+      });
+    }
+    if (window.hasAvif) {
+      t.dataset.avifsrc && (t.src = t.dataset.avifsrc), t.dataset.avifsrcset && (t.srcset = t.dataset.avifsrcset);
+    }
+    else if (window.hasWebp) {
+      t.dataset.webpsrc && (t.src = t.dataset.webpsrc), t.dataset.webpsrcset && (t.srcset = t.dataset.webpsrcset);
+    }
+    else {
+      t.dataset.src && (t.src = t.dataset.src), t.dataset.srcset && (t.srcset = t.dataset.srcset);
+    }
+    if (t.complete) {
+      window.firstImageLoaded = true;
+    }
+    else {
+      t.addEventListener('load', function (e) {
+        window.firstImageLoaded = true;
+      });
+      t.addEventListener('error', function (e) {
+        window.firstImageLoaded = true;
+      });
+    }
+  });
+};
+window.onImgFmt(function () { window.iefImgStart(document); });
+
+// Ad slots are created by the vendor's script, so their iframes never pass
+// through a template and land with no `title` - a screen reader announces an
+// unlabelled frame. Name them as they appear. Existing titles are never
+// overwritten, so the one embed the markup does title keeps its own.
+(function () {
+  var name = function (f) { if (f && !f.title) { f.title = 'Διαφήμιση'; } };
+  document.querySelectorAll('iframe').forEach(name);
+  new MutationObserver(function (muts) {
+    for (var i = 0; i < muts.length; i++) {
+      var added = muts[i].addedNodes;
+      for (var j = 0; j < added.length; j++) {
+        var n = added[j];
+        if (n.nodeType !== 1) { continue; }
+        if (n.tagName === 'IFRAME') { name(n); }
+        else if (n.querySelectorAll) { n.querySelectorAll('iframe').forEach(name); }
+      }
+    }
+  }).observe(document.body, { childList: true, subtree: true });
+})();
+
+var video = document.querySelector('.first-video iframe');
+
+if (video) {
+  video.addEventListener('load', function(e) {
+    window.firstImageLoaded = true;
+  });
+}
+</script>
+    <script src="/modules/custom/js/article_news_feed.js?v=1.10" type="text/ief-late"></script>
+<script src="/modules/custom/js/infinite.scroll.js?v=1.10" type="text/ief-late"></script>
+<script src="/modules/custom/js/preferred-source-track.js?v=1.2" type="text/ief-late"></script>
+<script src="/themes/on/js/article.js?v=4.4" defer async></script>
+<script src="/themes/on/js/external/lazysizes.min.js?v=5.x-dev" async></script>
+<script src="/themes/on/js/global.behaviors.js?v=4.5.6" defer async></script>
+<script src="/themes/on/js/external/cookie.min.js?v=4.5.6" defer async></script>
+<script src="/themes/on/js/footer_loader.js?v=4.5.6" defer async></script>
+
+  </body>
+</html>
+

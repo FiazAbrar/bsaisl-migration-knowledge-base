@@ -10,7 +10,9 @@ If you have never been abroad, read this first. Every point is set out in full f
 
 ### Can you go now?
 
-Yes, but few go: BMET (the Bureau of Manpower, Employment and Training) cleared 1,945 workers for Japan from 1 January to 18 November 2026 [C0006]. The main work visa, Specified Skilled Worker (SSW), needs a Japanese test (the JLPT at N4, or the Japan Foundation's JFT-Basic) and a skills test for your field [C0088]. A visit visa never lets you work [V0037].
+Yes, but few go: BMET (the Bureau of Manpower, Employment and Training) cleared 2,114 workers for Japan from 1 January to 16 December 2026 [YT0082]. The main work visa, Specified Skilled Worker (SSW), needs a Japanese test (the JLPT at N4, or the Japan Foundation's JFT-Basic) and a skills test for your field [C0088]. A visit visa never lets you work [V0037].
+
+**Restaurant work on SSW is closed to newcomers.** Since 13 April 2026 Japan refuses new applications, from Bangladesh and from students already there, and the restaurant test is suspended with no date to restart [YT0060, YT0061, YT0066, YT0067]. Don't pay for restaurant training or a restaurant test for Japan now. People who already hold this visa can renew it and change to another restaurant [YT0071, YT0072].
 
 ### Your first five steps
 
@@ -22,7 +24,7 @@ Yes, but few go: BMET (the Bureau of Manpower, Employment and Training) cleared 
 
 ### What it really costs
 
-The tests, VFS charge and BMET fees come to about Tk 14,000 to 17,000; a BMET training-centre principal said in June 2026 that the government-approved total is Tk 148,500 [R0191, R0192, R0194, R0283, R0036, R0033, R0038, R0037, C0119]. In 2019 RAB (the Rapid Action Battalion) said an unauthorised agency took Tk 8 lakh a person [C0146]. Pay agencies only by bank, into their own account, and keep receipts [R0046].
+The tests, VFS charge and BMET fees come to about Tk 14,000 to 17,000; a BMET training-centre principal said in June 2026 that the government-approved total is Tk 148,500 [R0191, R0192, R0194, R0283, R0036, R0033, R0038, R0037, C0119]. People in videos from 2025 and 2026 speak of Tk 5 to 11 lakh for work visas and at most Tk 12 to 14 lakh for the student road; few of them paid it themselves (see What people who went say) [YT0001, YT0002, YT0003, YT0004, YT0005, YT0006]. In 2019 RAB (the Rapid Action Battalion) said an unauthorised agency took Tk 8 lakh a person [C0146]. Pay agencies only by bank, into their own account, and keep receipts [R0046].
 
 ### Three scams to watch for
 
@@ -40,30 +42,32 @@ The tests, VFS charge and BMET fees come to about Tk 14,000 to 17,000; a BMET tr
 
 ### In one minute
 
-Japan is short of workers and is opening up, but Bangladesh sends very few: BMET (the Bureau of Manpower, Employment and Training, which clears every worker leaving Bangladesh) cleared 1,945 workers for Japan from 1 January to 18 November 2026, out of 652,482 for all countries [C0006, C0007]. Japan counted 44,938 Bangladeshis living there at the end of 2025, a third of them students, against 300,992 Nepalis [C0010, C0050, C0011]. There are three ways in for work. Technical intern training (TITP, officially a scheme for learning skills, run through Japanese "supervising organisations") ties you to one employer, and from 1 April 2027 it is replaced for newcomers by Employment for Skill Development (ESD) [C0083, C0065]. Specified Skilled Worker (SSW) (i) is a work visa for people who pass a Japanese test and a skills test in one of Japan's labour-short fields, and lets you change employer within your field [C0088, C0086]. Graduates go on the Engineer/Specialist in Humanities/International Services visa, which 8,719 Bangladeshis held at the end of 2025 [C0052]. The gate is Japanese, not money: you need JLPT N4 or the JFT-Basic test, and only a few fields' skills tests are held in Bangladesh [C0088, C0161, R0148, R0149, R0166]. Since 2019 the government has said Japan-bound workers should pay little or nothing, and in June 2026 the principal of a BMET training centre told a recruiting agency's job fair that the government-approved cost is Tk 148,500; in 2019 a mobile court fined an agency that, the ministry and the Rapid Action Battalion said, was taking Tk 4 to 8 lakh per candidate [C0145, C0129, C0119, R0267, KA0016, C0144, C0146]. Japan's minimum wages set in 2026 run from 1,085 to 1,280 yen an hour depending on the prefecture, all in force by 2 December 2026, and tax, insurance and agreed rent come off the wage [C0094, C0090, C0095, C0154]. The traps are debt to brokers, being stuck with one employer as an intern, students working beyond 28 hours a week, and refugee claims: Japan recognised 187 refugees in 2025, and since June 2024 a third or later claim no longer stops deportation unless it brings material showing substantial reasons for recognition [C0140, C0083, C0098, C0103, C0106, C0107].
+Japan is short of workers and is opening up, but Bangladesh sends very few: BMET (the Bureau of Manpower, Employment and Training, which clears every worker leaving Bangladesh) cleared 2,114 workers for Japan from 1 January to 16 December 2026, out of 707,397 for all countries [YT0082, YT0083]. Japan counted 44,938 Bangladeshis living there at the end of 2025, a third of them students, against 300,992 Nepalis [C0010, C0050, C0011]. There are three ways in for work. Technical intern training (TITP, officially a scheme for learning skills, run through Japanese "supervising organisations") ties you to one employer [C0083]. It is closing: a new intern can come only if the training plan is applied for by 31 March 2027 and the training starts by 30 June 2027 [YT0074]. Employment for Skill Development (ESD) replaces it from 1 April 2027 [C0065]. Specified Skilled Worker (SSW) (i) is a work visa for people who pass a Japanese test and a skills test in one of Japan's labour-short fields, and lets you change employer within your field [C0088, C0086]. Restaurant work on SSW (i) is closed to newcomers: since 13 April 2026 Japan refuses new SSW (i) food-service applications from abroad and from students and others in Japan changing to it; people already on SSW (i) food service can renew and change employer [YT0060, YT0061, YT0071, YT0072]. The SSW (i) food-service test is not held anywhere for now, and no reopening date is set [YT0066, YT0067]. Graduates go on the Engineer/Specialist in Humanities/International Services visa, which 8,719 Bangladeshis held at the end of 2025 [C0052]. The gate is Japanese, not money: you need JLPT N4 or the JFT-Basic test, and only a few fields' skills tests are held in Bangladesh [C0088, C0161, R0148, R0149, R0166]. Since 2019 the government has said Japan-bound workers should pay little or nothing, and in June 2026 the principal of a BMET training centre told a recruiting agency's job fair that the government-approved cost is Tk 148,500; in 2019 a mobile court fined an agency that, the ministry and the Rapid Action Battalion said, was taking Tk 4 to 8 lakh per candidate [C0145, C0129, C0119, R0267, KA0016, C0144, C0146]. Japan's minimum wages set in 2026 run from 1,085 to 1,280 yen an hour depending on the prefecture, all in force by 2 December 2026, and tax, insurance and agreed rent come off the wage [C0094, C0090, C0095, C0154]. The traps are debt to brokers, being stuck with one employer as an intern, students working beyond 28 hours a week, and refugee claims: Japan recognised 187 refugees in 2025, and since June 2024 a third or later claim no longer stops deportation unless it brings material showing substantial reasons for recognition [C0140, C0083, C0098, C0103, C0106, C0107].
 
 ### Is it open now, and who can go?
 
-Japan is open to Bangladeshi workers on 19 November 2026, but the flow is small and depends on passing Japanese: 1,945 workers were cleared for Japan from 1 January to 18 November 2026, 23rd among destinations [C0006, C0088].
+Japan is open to Bangladeshi workers on 17 December 2026, except for restaurant work on SSW, but the flow is small and depends on passing Japanese: 2,114 workers were cleared for Japan from 1 January to 16 December 2026, 23rd among destinations [YT0082, C0088, YT0060].
 
 #### Status
 
-- *Open, and growing from a small base.* BMET's Overseas Employment Platform (OEP, its online system for registering and clearing workers) cleared 965 workers for Japan in 2023, 1,088 in 2024, 1,564 in 2025 and 1,945 from 1 January to 18 November 2026 [C0009, C0008, C0005, C0006].
-- *TITP closes to newcomers after March 2027.* The law promulgated on 21 June 2024 abolishes technical intern training and creates Employment for Skill Development (ESD, ikusei shūrō), which starts on 1 April 2027 [KA0003, C0065]. Interns already in Japan on that date carry on under the old rules and cannot switch into ESD [C0173].
-- *A new ceiling.* A Cabinet decision of 23 January 2026 set Japan's intake ceiling to the end of March 2029 at 805,700 SSW (i) workers and 426,200 ESD workers, 1,231,900 in all [C0151]. It also added three SSW fields: linen supply, logistics warehousing and resource recycling [C0152].
+- *Open, and growing from a small base.* BMET's Overseas Employment Platform (OEP, its online system for registering and clearing workers) cleared 965 workers for Japan in 2023, 1,088 in 2024, 1,564 in 2025 and 2,114 from 1 January to 16 December 2026 [C0009, C0008, C0005, YT0082]. A clearance is permission to leave, not proof of going.
+- *Restaurant work on SSW is closed to newcomers.* Since 13 April 2026 Japan refuses new SSW (i) food-service applications from abroad and from students and others in Japan changing to it; people already on SSW (i) food service can renew and change employer [YT0060, YT0061, YT0071, YT0072]. The SSW (i) food-service test is not held anywhere for now, and no reopening date is set [YT0066, YT0067]. The places were almost full: at the end of September 2026, 48,928 of the 50,000 places were taken [YT0073]. Applications for a COE (Certificate of Eligibility, the paper a visa is issued on) received before 13 April are not refused but wait: on 10 December 2026 Japan was at those received by 4 March, and 4,683 from 1 to 12 April were still waiting [YT0069, YT0070]. SSW (ii) is not covered by the stop [YT0068]. Don't pay for restaurant training or a restaurant test for Japan now.
+- *Clearance needs the ministry's permission.* On 4 November 2026 the expatriates' ministry told BMET not to clear workers for 12 countries, Japan among them, without its recruitment permission or approval [YT0085].
+- *TITP closes to newcomers.* The training plan must be applied for by 31 March 2027 and the training must start by 30 June 2027 [YT0074]. The law promulgated on 21 June 2024 abolishes technical intern training and creates Employment for Skill Development (ESD, ikusei shūrō), which starts on 1 April 2027 [KA0003, C0065]. Interns already in Japan on that date carry on under the old rules and cannot switch into ESD [C0173].
+- *A new ceiling.* A Cabinet decision of 23 January 2026 set Japan's intake ceiling to the end of March 2029 at 805,700 SSW (i) workers and 426,200 ESD workers, 1,231,900 in all [C0151]. On 15 December 2026 the Cabinet moved 20,000 care places from ESD to SSW (i) and gave ESD 300 aviation places, so the ceilings are now 825,400 for SSW (i) and 406,500 for ESD, with the same total (our sum) [YT0075, YT0076]. The January decision also added three SSW fields: linen supply, logistics warehousing and resource recycling [C0152].
 - *Students face closer checks.* From April 2026 Japanese language schools must check every three months where and how long each student works, and from July 2026 new entrants must prove A1 Japanese by a test certificate or an interview rather than 150 hours of study [C0147, C0150].
 
 > **Need to know**
-> - How many of the 1,945 workers cleared for Japan in 2026 went as technical interns, how many on SSW, and how many on other visas?
+> - How many of the 2,114 workers cleared for Japan in 2026 went as technical interns, how many on SSW, and how many on other visas?
 
 #### The channels
 
-- *Technical intern training (TITP).* An intern works for one Japanese company, placed through a supervising organisation (kanri dantai, a non-profit cooperative licensed to oversee the companies that take interns), for up to 1 year in stage (i) and up to 2 years each in stages (ii) and (iii) [C0042, R0294, C0084]. At the end of 2025, 2,198 Bangladeshis were interns: 816 in stage (i), 1,335 in stage (ii) and 47 in stage (iii); all but 6 came through supervising organisations [C0054, KA0004, KA0005, KA0006, C0055, KA0007]. Bangladesh and Japan signed a Memorandum of Cooperation (MOC) on TITP on 29 January 2018 [C0041]. In October 2025 Prothom Alo reported that Japan was taking the most technical interns in care, industrial packaging, welding and car mechanics [PJ0053].
+- *Technical intern training (TITP), closing to newcomers in 2027 (see Status).* An intern works for one Japanese company, placed through a supervising organisation (kanri dantai, a non-profit cooperative licensed to oversee the companies that take interns), for up to 1 year in stage (i) and up to 2 years each in stages (ii) and (iii) [C0042, R0294, C0084]. At the end of 2025, 2,198 Bangladeshis were interns: 816 in stage (i), 1,335 in stage (ii) and 47 in stage (iii); all but 6 came through supervising organisations [C0054, KA0004, KA0005, KA0006, C0055, KA0007]. Bangladesh and Japan signed a Memorandum of Cooperation (MOC) on TITP on 29 January 2018 [C0041]. In October 2025 Prothom Alo reported that Japan was taking the most technical interns in care, industrial packaging, welding and car mechanics [PJ0053].
 - *IM Japan, the government intern route.* In 2023 IM Japan (International Manpower Development Organization, Japan) took people who finished BMET's six-month Japanese course at 39 Technical Training Centres (TTCs) and 5 marine institutes, tested their language and fitness, and trained those it selected for five more months [C0166]. By August 2023, 461 had gone this way without paying migration costs, earning 150,000 to 190,000 yen a month, and those who complete 3 to 5 years get a one-off 600,000 to 1,000,000 yen business fund from IM Japan on return [C0165, C0168, C0167]. In 2019 candidates needed HSC, had to be aged 20 to 28, and men had to be at least 5 ft 4 in tall and women 5 ft [C0137]. In April 2025 the expatriates' welfare adviser said 695 technical interns had gone in seven years, and the ministry signed another zero-cost training agreement, with the Japanese company Onodera User Run [PJ0015, PJ0013].
-- *Employment for Skill Development (ESD), from April 2027.* Three years of work meant to bring the worker up to SSW (i) level, in 17 fields [C0066, C0069, C0073]. Supervising organisations must get a new, stricter licence as "supervision and support organisations" [C0072]. ESD allows a change of employer at the worker's own wish under conditions (see What ties you to the employer) [C0067].
-- *Specified Skilled Worker (SSW, tokutei ginō) (i) and (ii).* SSW (i) allows up to 5 years in total in one of 19 fields; SSW (ii), for workers at a higher skill level, has no limit on stay and is open in 11 fields [C0085, C0069, C0073]. Bangladesh signed its SSW MOC with Japan in Tokyo on 27 August 2019 [C0025]. On 30 June 2026, 1,189 Bangladeshis held SSW (i): 334 in agriculture, 326 in care, 168 in construction, 105 in food service, 71 in car repair, 69 in food manufacturing, 65 in industrial products, 17 in hotels, 15 in aviation, 12 in building cleaning and 7 in driving [C0019]. 13 Bangladeshis held SSW (ii) at the end of 2025 [C0057].
+- *Employment for Skill Development (ESD), from April 2027.* Three years of work meant to bring the worker up to SSW (i) level, in 17 fields, and aviation since December 2026 [C0066, C0069, C0073, YT0076]. Supervising organisations must get a new, stricter licence as "supervision and support organisations" [C0072]. ESD allows a change of employer at the worker's own wish under conditions (see What ties you to the employer) [C0067].
+- *Specified Skilled Worker (SSW, tokutei ginō) (i) and (ii).* SSW (i) allows up to 5 years in total in one of 19 fields; SSW (ii), for workers at a higher skill level, has no limit on stay and is open in 11 fields [C0085, C0069, C0073]. Bangladesh signed its SSW MOC with Japan in Tokyo on 27 August 2019 [C0025]. On 30 June 2026, 1,189 Bangladeshis held SSW (i): 334 in agriculture, 326 in care, 168 in construction, 105 in food service (closed to newcomers, see Status), 71 in car repair, 69 in food manufacturing, 65 in industrial products, 17 in hotels, 15 in aviation, 12 in building cleaning and 7 in driving [C0019]. 13 Bangladeshis held SSW (ii) at the end of 2025 [C0057].
 - *Engineer/Specialist in Humanities/International Services (gijinkoku).* The visa for graduates in office, IT, engineering and interpreting jobs; 8,719 Bangladeshis held it at the end of 2025, the largest work visa among them [C0052].
-- *Students.* 14,983 Bangladeshis held student status at the end of 2025 [C0050]. About 4,000 went in 2025, the government's 2026 target is 10,000, and Probashi Kallyan Bank (PKB, the state bank for migrants) lends up to Tk 10 lakh per student [C0116, C0117]. Students may work at most 28 hours a week, and only with permission (see Beliefs against the facts) [C0098].
+- *Students.* 14,983 Bangladeshis held student status at the end of 2025 [C0050]. About 4,000 went in 2025, the government's 2026 target is 10,000, and Probashi Kallyan Bank (PKB, the state bank for migrants) lends up to Tk 10 lakh per student [C0116, C0117]. PKB's loan for a language course abroad was at 11%, over three years at most, in April 2026 [YT0054]. A second loan, at 9% over three years with six months before the first instalment, is for people going abroad to work, not for students [YT0055, YT0088, YT0089]; under it the bank pays the school directly [YT0086]. Students may work at most 28 hours a week, and only with permission (see Beliefs against the facts) [C0098].
 
 #### Who qualifies
 
@@ -72,8 +76,8 @@ Japan is open to Bangladeshi workers on 19 November 2026, but the flow is small 
 - *Education and age.* The 2019 ministry guideline for interns sent by private agencies required SSC and age 18 to 35, and BMET keeps a databank of candidates who finished TTC Japanese courses [C0176, C0177].
 
 > **Need to know**
-> - How many Bangladeshi women went to Japan in 2025 and 2026, and on which visas?
-> - Are SSW tests for food service, food manufacturing or industrial products planned in Bangladesh, or must candidates sit them in Japan or another country?
+> - On which visas did Bangladeshi women go to Japan? 205 were cleared in 2025 and 323 from 1 January to 16 December 2026 [YT0084, YT0082].
+> - Are SSW tests for food manufacturing or industrial products planned in Bangladesh, or must candidates sit them in Japan or another country?
 
 #### The size of the flow
 
@@ -90,7 +94,7 @@ By BMET's count 5,152 workers went to Japan from 2004 to May 2025, 0.04% of all 
 - 2023: 967 (OEP: 965) [C0001, C0009]
 - 2024: 1,088 [C0001, C0008]
 - 2025: 1,564 (OEP) [C0005]
-- 2026, to 18 November: 1,945 (OEP) [C0006]
+- 2026, to 16 December: 2,114 (OEP), 323 of them women [YT0082]
 
 The government plans far more: the minister told parliament in April 2026 that Bangladesh intends to send 100,000 technical interns over five years without migration cost, and ministry sources told Prothom Alo in October 2025 that the yearly number could rise from 2,000 workers in 2026 to 50,000 in 2030 [C0133, C0125]. An MoI (memorandum of intent) with Japan's National Business Support Combined Cooperatives (NBCC, a federation of more than 65 Japanese companies) foresees 2,000 workers in 2026, 6,000 in 2027 and 18,000 in 2028 [C0134, PJ0020, PJ0072]. At a Tokyo seminar in May 2025 NBCC's chairman, Mikio Kesagayama, said his federation was ready to welcome 100,000 Bangladeshi workers in the next five years, and in October 2025 NBCC told the Chief Adviser it aims to recruit them under TITP and SSW [PJ0018, PJ0019, PJ0071]. After returning from Japan in early September 2025, the finance adviser said that 100,000 workers could be sent within three months if they know Japanese [PJ0055]. In August 2025 a presentation by the Association of Japanese Language Institutes in Bangladesh (AJLIB) said at least 43,000 students could be sent in three years with proper planning [PJ0037]. In March 2026 a ministry committee was told that more than 100,000 new workers could be sent to Japan by 2030 if Bangladesh prepares properly and Japanese companies confirm demand [PJ0087]. Officials at a June 2026 job fair said Bangladesh aims to send 500,000 workers to Japan within two and a half years [C0120]. On 29 October 2026 Japan's Ministry of Foreign Affairs said claims that Japan had agreed to take 100,000 Bangladeshi workers were false, and that Japan allocates no jobs by country (see SSW scams) [R0259, KB0002, R0260].
 
@@ -114,8 +118,8 @@ The flow has never been banned, but it has stalled: departures fell from 229 in 
 #### Where it may grow
 
 - *The overall gap.* Bangladesh's ambassador in Tokyo said in May 2025 that Japan's labour shortage could reach 11 million by 2040, and the expatriates' ministry's senior secretary said in November 2025 that Japan will need about 11 million foreign workers by then [PJ0023, PJ0080].
-- *Care.* Ministry sources put Japanese demand for Bangladeshi care workers at 60,000, and care is already the second-largest Bangladeshi SSW field [C0126, C0019]. A North South University teacher wrote in September 2026 that Japan's Ministry of Health, Labour and Welfare (MHLW) counted about 2.15 million care workers in 2022 and expects to need about 2.4 million in 2026 and 2.72 million in 2040, about 570,000 more [PJ0097].
-- *ESD from 2027.* ESD's ceiling is 426,200 workers to March 2029 [C0151]. Bangladesh signed its ESD Memorandum of Cooperation with Japan on 17 October 2026 (see What changes from April 2027: Employment for Skill Development) [PJ0100].
+- *Care.* On 15 December 2026 Japan raised the SSW (i) places in care to 146,900 [YT0075]. Ministry sources put Japanese demand for Bangladeshi care workers at 60,000, and care is already the second-largest Bangladeshi SSW field [C0126, C0019]. A North South University teacher wrote in September 2026 that Japan's Ministry of Health, Labour and Welfare (MHLW) counted about 2.15 million care workers in 2022 and expects to need about 2.4 million in 2026 and 2.72 million in 2040, about 570,000 more [PJ0097].
+- *ESD from 2027.* ESD's ceiling was set at 426,200 workers to March 2029 in January 2026, and is 406,500 since the change of 15 December 2026 (our sum) [C0151, YT0075, YT0076]. Bangladesh signed its ESD Memorandum of Cooperation with Japan on 17 October 2026 (see What changes from April 2027: Employment for Skill Development) [PJ0100].
 - *Construction, factories and farms.* The same ministry sources put the possible numbers by 2030 at 40,000 construction, 20,000 factory, 20,000 care and 20,000 farm and car-service workers [C0125]. NBCC said in October 2025 that its members need the most workers in construction, services, aviation, garments and agriculture [PJ0073].
 - *Nurses.* NBCC said in October 2025 that Japan will need more than 400,000 skilled nurses in the next few years and that it would consider recruiting more from Bangladesh [PJ0076]. The Philippines has long used its Economic Partnership Agreement (EPA) with Japan to train and send nurses and caregivers, with Japanese lessons and preparation for Japan's professional exams, the same North South University teacher wrote in September 2026; Bangladesh signed its own EPA with Japan in February 2026 [PJ0098, PJ0091].
 - *Drivers.* NBCC expects demand for drivers, automobile and recycling workers to grow [PJ0073]. In October 2025 Miki Watanabe, founder of Japan's Watami Group, told the Chief Adviser he plans a driving school in Bangladesh to train drivers for jobs in Japan and was looking for a 12,000 square-metre site [PJ0067]. A Prothom Alo column in January 2026 quoted the expatriates' ministry policy adviser, Zia Hasan, as writing that three Japanese companies had money, technology and an MoU ready to build a 30-acre driving track and would take 10,000 drivers a year, and that with the land they would have trained and taken 30,000 people, including teaching them Japanese, within six months; he wrote that after at least five meetings there was no positive response, and the investors were told to look for land in Kaliakair [PJ0082, PJ0084, PJ0083].
@@ -149,7 +153,7 @@ A Japanese job becomes a visa only when a Japanese employer picks a candidate, t
 
 #### Language centres and training
 
-The language course is where the time and money go. BMET teaches Japanese in 53 TTCs (online in 15), and more than 200 private language institutes operate across the country [C0113, C0114]. BMET's TTC course runs four months, 40 trainees a batch, up to N4, for anyone with SSC; in 2019 the TTC course fee was Tk 1,000 [C0123, C0132]. In November 2025 the ministry's senior secretary said 33 TTCs had been designated to prepare workers for Japan [PJ0078]. Ministry officials admit the TTCs lack skilled Japanese teachers, and in 2025 the chairman of JITCO (Japan International Trainee and Skilled Worker Cooperation Organization, the body that promotes Japan's intern and SSW schemes) said Bangladesh still lacks Japanese teachers, and NBCC's chairman said trainers' Japanese could be better [C0124, PJ0022, PJ0075]. The expatriates' welfare adviser said in 2025 that he had asked Japan to give language training itself and take the people it trains [PJ0057]. In March 2026 a ministry committee heard a proposal to start Japanese courses at all TTCs in phases, hiring enough local Japanese-language instructors and adding Japanese instructors through a virtual teaching platform [PJ0088]. An academic at North South University's Centre for Migration Studies wrote in October 2026 that Japanese courses are concentrated in Dhaka, cost a lot and lack good teachers, so rural young people often struggle to pay for language study, tests and papers [PJ0108]. Japanese companies and their partners are building their own training pipelines [C0128, C0135]:
+The language course is where the time and money go. BMET teaches Japanese in 53 TTCs (online in 15), and more than 200 private language institutes operate across the country [C0113, C0114]. BMET's TTC course runs four months, 40 trainees a batch, up to N4, for anyone with SSC; in 2019 the TTC course fee was Tk 1,000 [C0123, C0132]. In November 2025 the ministry's senior secretary said 33 TTCs had been designated to prepare workers for Japan [PJ0078]. Ministry officials admit the TTCs lack skilled Japanese teachers, and in 2025 the chairman of JITCO (Japan International Trainee and Skilled Worker Cooperation Organization, the body that promotes Japan's intern and SSW schemes) said Bangladesh still lacks Japanese teachers, and NBCC's chairman said trainers' Japanese could be better [C0124, PJ0022, PJ0075]. The Japan Foundation says many Bangladeshi teachers outside the universities are themselves at about N4 to N5 (2025) [YT0062]. The expatriates' welfare adviser said in 2025 that he had asked Japan to give language training itself and take the people it trains [PJ0057]. In March 2026 a ministry committee heard a proposal to start Japanese courses at all TTCs in phases, hiring enough local Japanese-language instructors and adding Japanese instructors through a virtual teaching platform [PJ0088]. An academic at North South University's Centre for Migration Studies wrote in October 2026 that Japanese courses are concentrated in Dhaka, cost a lot and lack good teachers, so rural young people often struggle to pay for language study, tests and papers [PJ0108]. Japanese companies and their partners are building their own training pipelines [C0128, C0135]:
 - *Kawai Group Japan:* a residential training centre on 22 bighas in Birulia, Dhaka, which began training with Japanese teachers on 1 October 2025 [C0128, PJ0062].
 - *Watami Group:* a language academy at Monohardi, Narsingdi, which its founder said in October 2025 trains 40 people a batch, plans to train and place at least 3,000; he said 52 workers had already gone to Japan for construction and farm work [PJ0068, PJ0069]; in May 2025 he said a Watami school in Bangladesh trained 1,500 students a year and was planning to raise this to 3,000 [PJ0021].
 - *NBCC:* training-and-recruitment agreements with Bangladesh, with candidates trained at centres in Khulna and at Kapasia, Gazipur [C0135, PJ0074].
@@ -245,6 +249,113 @@ The problems Bangladeshis meet are paying brokers for jobs that do not exist, in
 - *Runaway interns.* Of 36,386 interns who went missing in 2021-2025, 6,609 were still unlocated in May 2026 (see Overstay and unauthorised work) [C0109].
 - *Students who drop out to work.* Schools now check students' work every three months and report illegal work to immigration, which takes it into account when the student applies to extend [C0147, C0175].
 
+### What people who went say
+
+This comes from 21 YouTube videos on 15 channels, January 2024 to November 2026. Seven people tell their own story: six came as students, one works in a care house. The rest are presenters and sellers. No technical intern or SSW worker here tells us their own pay, and nobody who was sent home speaks. It can't show how often things happen.
+
+"The agency owner" is one man in Japan with two Japanese centres in Bangladesh. He sells the student road and work-visa courses, and still warns against borrowing for the student road.
+
+**What it costs now**
+
+- **Student:** at most Tk 12 to 14 lakh with the first year's fees, say two men in one video (April 2026) [YT0006]. The agency owner's own charge is Tk 80,000, after the visa [YT0007].
+- **Technical intern:** a new intern told the agency owner he had spent Tk 5 lakh in all [YT0001]. A presenter says Tk 7 to 10 lakh [YT0004]. The agency owner has heard of Tk 11 lakh [YT0002]. The government's 2019 rule for interns was no cost at all [C0129].
+- **SSW:** Tk 5 to 7 lakh, says an engineer in Japan (2025); at least Tk 6 to 7 lakh, says the agency owner [YT0005, YT0003]. Neither man paid it himself.
+
+In June 2026 the head of a government training centre gave Tk 1,48,500 as the approved cost for workers [C0119]. If you are asked for more, don't pay until BMET has checked it.
+
+**Language comes first**
+
+- **How many pass:** in August and September 2026, 1,209 of 2,891 JFT-Basic tests in Bangladesh reached the SSW level, about the same share as in all countries together [YT0058, YT0081]. In the JLPT N4 of December 2024, a different test, 511 of 3,091 passed, a newspaper reported [R0255]. These count tests, not people: someone who fails can sit again after 45 days [R0180]. They don't show how many who start a course ever pass, or get a job.
+- **Who teaches you:** many teachers outside the universities are only at N4 to N5 themselves (2025) [YT0062]. Ask to see your teacher's certificate.
+- **How long:** about ten months for the language and skills tests, and one to one and a half years in all, says the agency owner, who sells the course [YT0040, YT0041]. You may still not go [YT0042].
+
+**What students found**
+
+It can go well. One man came in 2018 after a polytechnic diploma, studied Japanese and then cars, and now works for a car company [YT0051, YT0052]. Fees and rules were different then. After HSC, expect at least four years of study, says the agency owner [YT0063].
+
+Some find work within a month, but many need three or four, he says [YT0014]. With N5 you can do almost nothing, says one who came to Osaka [YT0029]. New workers don't get the full 28 hours: one earned ¥50,000 in his first month and paid ¥35,000 rent [YT0028, YT0026, YT0027].
+
+The full 28 hours by day pays ¥115,000 to 140,000 a month, says the agency owner [YT0016, YT0017]. A student there since 2023 says ¥130,000 to 150,000 [YT0024]. Living in a shared room costs ¥50,000 to 70,000 [YT0018, YT0023].
+
+**A student's first year** (¥1,000 is about Tk 782 [KA0001]; the months of work are our guess)
+
+| | Best case | A common start | Goes badly |
+|---|---|---|---|
+| Work | 11 months at ¥130,000 | first pay in month 4 (¥50,000), then 8 months at ¥120,000 | first pay in month 5 (¥50,000), then 7 months at ¥120,000 |
+| Living, 12 months | ¥780,000 | ¥780,000 | ¥840,000 |
+| Second year's fee [YT0020] | ¥750,000 | ¥750,000 | ¥800,000 |
+| Short | ¥100,000 (Tk 78,000) | ¥520,000 (Tk 4.1 lakh) | ¥750,000 (Tk 5.9 lakh) |
+
+Most of these figures come from one man, the agency owner. Health insurance and setting up a room are not counted, so the real gap is bigger. The student there since 2023 is more hopeful, but he counts no months without work.
+
+After language school it gets harder. A vocational college costs about ¥1,300,000 in the first year [V0121]. Twelve months at ¥130,000, less your living, leaves about ¥780,000. You would be about ¥520,000 (Tk 4.1 lakh) short again.
+
+In your school's own long holidays, and only then, you may work up to 8 hours a day [V0089]. At five days a week that is about ¥13,000 more a week, if your employer has the hours. It would take about eight such weeks to close even the smallest gap here. Ask the school for its holiday dates in writing.
+
+So there is nothing left for your family or a debt. Tk 12 lakh borrowed at 24%, the most a microcredit NGO may charge [YT0065], adds Tk 2.9 lakh of interest a year.
+
+**Probashi Kallyan Bank's loan won't fix this.** It lends up to Tk 10 lakh for a language course abroad, at 11% over at most three years (April 2026) [YT0054]. That is about Tk 33,000 a month, and a student can't pay that and the school. Its cheaper loan, at 9%, is for people going to work, not for students [YT0088]. Its own policy gives other terms, with the first six months free of instalments (see The PKB loan for language study and skills abroad, in the Services for migrants and their families doc). Ask the bank which terms you would get.
+
+**Don't work more than 28 hours**
+
+Outside the school's long holidays, more than 28 hours a week is a crime, however you are paid and however many employers you have.
+
+- **The penalty:** up to a year in prison, a fine of up to ¥2 million, or both [V0125]. If work is clearly your main activity, it is up to three years, ¥3 million, or both [V0124].
+- **You can be deported** if work is clearly your main activity, or if you are sentenced to prison for this [YT0079, YT0080]. After a first deportation you can't come back for five years [E0174].
+- **You are likely to be found:** your school checks your hours every three months, and immigration compares employers' reports [V0106, V0108]. It uses this when you ask to renew [C0175]. The agency owner says students are losing their visas for it now (October 2026) [YT0022].
+
+Then the fee is lost and the debt stays. If your sum only works with more hours, don't go as a student.
+
+**What interns keep**
+
+**This sum rests on one man's talk with four or five interns, and on prices told second-hand. Use it to test your own numbers, not as what will happen.** The interns told him in 2025 that they save ¥50,000 to 80,000 a month [YT0035].
+
+| | Goes well | Goes badly |
+|---|---|---|
+| Price, all borrowed at 24% | Tk 8.5 lakh | Tk 11 lakh |
+| Saved each month, after month 6 | ¥70,000 (Tk 54,700) | ¥50,000 (Tk 39,100) |
+| To repay, family gets nothing | 28 months | 61 months |
+| To repay, family gets Tk 20,000 a month | 54 months | never |
+
+You may save little for the first six months to a year, says the agency owner [YT0077]. The first month is training, on about ¥60,000 [YT0038]. So we count six months of interest before you fly, nothing saved in month 1, and half the usual saving until month 6 (our guesses). An intern's first two stages last three years, 36 months [C0084]. Only one of these four ends in time: a lower price, and nothing sent home.
+
+Check the pay you are offered: 160 hours at the lowest minimum wage is about ¥174,000 before deductions [C0094].
+
+**The intern road is closing.** A new intern can still come only if the company applies for the training plan by 31 March 2027 and the training starts by 30 June 2027 [YT0074]. The COE alone takes four to five months after the contract, says a presenter [YT0078]. If someone sells you an intern place now, ask for proof that the plan has been filed before you pay. If you are only starting Japanese, plan for SSW or the new system, ESD, where fees to the sending organisation may not pass two months' basic pay [R0119, C0074].
+
+**What decides it**
+
+We think two things: how well you speak before you fly, and whether the money is borrowed. A student with family money and good Japanese may manage. Don't borrow for the student road.
+
+A worker road has no school fee and allows full-time work. But you first study for a year or more without pay and may still not go [YT0041, YT0042], and may save little in the first months. It makes sense only at a price near the approved one, and only if you borrow after you have passed the tests. The agency owner also sends people without money to the worker roads, and he sells courses for both. This rests on few people and our sums.
+
+**Before you pay**
+
+1. **Don't pay for a restaurant job on SSW, or for restaurant training or a restaurant test for Japan.**
+   - Since 13 April 2026 Japan refuses new applications for SSW (i) restaurant work, from people in Bangladesh and from students in Japan who want to change to it [YT0060, YT0061].
+   - The restaurant test for SSW (i) is not being held in any country, and no date is set for either to start again [YT0066, YT0067].
+   - If you applied before 13 April, you aren't refused, but you may wait long. On 10 December 2026 Japan was at those received by 4 March [YT0069].
+   - If you already hold SSW for restaurant work, you can renew and change to another restaurant [YT0071, YT0072].
+2. **Don't hand over your passport, certificates or money for an interview.** Some agencies take them, with Tk 50,000, and no interview comes, says a man in Japan who follows the trade [YT0044].
+3. **Pay an SSW agency after the visa, not before.** The same man in Japan says money normally changes hands after the COE or the visa [YT0048]. A COE doesn't guarantee a visa [V0050]. If the agency wants money at the COE, first get the contract, the amount and the refund rule in writing. Pay by bank into the agency's own account and keep receipts [R0046].
+4. **Never use a made-up bank statement.** One man wrote in 2024 that he was asked Tk 30,000 for one [YT0008]. A teacher in Japan said in November 2026 that seven students had just lost their visas over their papers; we couldn't check it [YT0010]. Japan can cancel your visa for it [V0127].
+5. **Student:** choose a fee of ¥700,000 to 750,000 a year [YT0020]. Carry living money for four months, about ¥280,000 (Tk 2.2 lakh). Have someone who can pay up to ¥520,000 (Tk 4.1 lakh) of the second year's fee without a loan.
+6. **Don't go on a tourist visa to work.** It is illegal [V0037]. A student tells of a young man who paid over Tk 15 lakh and is stuck [YT0049].
+
+**If you have already paid or gone**
+
+- **Agency holds your passport or money:** complain to BMET now (see Where to get help, by stage).
+- **Can't pay the next fee:** tell the school before the due date and ask to pay in parts. Don't stop classes: after three months without study your visa can be cancelled [V0128].
+- **Already over 28 hours:** stop now. Before you renew, get legal advice from Hou Terrasu, the legal aid centre, 0570-078377, in several languages [E0114]. Don't hide it or give false hours. If your employer forces the hours, tell your school: it must report this to immigration [V0107].
+- **Intern, unpaid or hit:** get somewhere safe, then call 110 or OTIT (see If you are harassed, hit or your passport is taken). Don't just leave: ask to change company (see Technical intern trainees: changing training site).
+- **If debt or loneliness is too heavy:** tell someone today. TELL listens free, in English, on 0800-300-8355 [YT0056]: Saturday 9:00 to Monday 23:00 without a break, Tuesday to Thursday 9:00 to 23:00, Friday 9:00 to 2:00 at night [YT0057]. The Bangladesh Embassy has a 24-hour emergency number, 080-7004-1971 [V0140]. If a life is in danger, call 119.
+
+> **Need to know**
+> - How many Bangladeshi students lost their visa for working over 28 hours in 2026?
+> - What does an SSW worker from Bangladesh really keep each month?
+> - How many who start a Japanese course in Bangladesh ever reach Japan?
+> - Does Probashi Kallyan Bank count a language-school student as a student or as a worker, and over how many years must he repay?
+
 ## Visas not open to Bangladeshis
 
 These routes exist but a Bangladesh passport holder cannot use them [V0041, V0043, V0060].
@@ -260,7 +371,9 @@ These routes exist but a Bangladesh passport holder cannot use them [V0041, V004
 
 ## Work visa: Specified Skilled Worker (SSW)
 
-Specified Skilled Worker (SSW, "tokutei ginou" in Japanese) is Japan's work status for people who pass a skills test and a Japanese test in a field with labour shortages; it started on 1 April 2019 [R0062]. There are two levels. SSW (i) lasts up to 3 years per grant and 5 years in total (6 if there are reasonable grounds), does not normally allow family, and comes with compulsory support from the employer or a registered support organisation [R0067, R0071, R0072]. SSW (ii) is for proficient workers: it can be renewed without limit and allows a spouse and children to join [R0074, R0076]. Japan and Bangladesh signed the SSW Memorandum of Cooperation (MOC, the inter-government agreement that lets a country send SSW workers) on 27 August 2019 [R0107, R0233]. Under it the two governments share information on brokers who take deposits, impose penalties, use false documents or make unlawful charges [R0108]. Japan plans to accept at most 805,700 SSW workers across all fields until the end of March 2029; 425,961 people held SSW (i) and 18,295 held SSW (ii) at the end of June 2026 [R0073, R0078, R0079]. On 29 October 2026 Japan's Ministry of Foreign Affairs said that claims of Japan agreeing to take 100,000 Bangladeshi workers were false [R0259, KB0002]. There is no allocation per country: recruitment runs through language tests, skills certification and employer demand [R0260].
+Specified Skilled Worker (SSW, "tokutei ginou" in Japanese) is Japan's work status for people who pass a skills test and a Japanese test in a field with labour shortages; it started on 1 April 2019 [R0062]. There are two levels. SSW (i) lasts up to 3 years per grant and 5 years in total (6 if there are reasonable grounds), does not normally allow family, and comes with compulsory support from the employer or a registered support organisation [R0067, R0071, R0072]. SSW (ii) is for proficient workers: it can be renewed without limit and allows a spouse and children to join [R0074, R0076]. Japan and Bangladesh signed the SSW Memorandum of Cooperation (MOC, the inter-government agreement that lets a country send SSW workers) on 27 August 2019 [R0107, R0233]. Under it the two governments share information on brokers who take deposits, impose penalties, use false documents or make unlawful charges [R0108]. Japan plans to accept at most 825,400 SSW (i) workers across all fields until the end of March 2029 (805,700 until the change of 15 December 2026; our sum); 425,961 people held SSW (i) and 18,295 held SSW (ii) at the end of June 2026 [R0073, YT0075, YT0076, R0078, R0079]. On 29 October 2026 Japan's Ministry of Foreign Affairs said that claims of Japan agreeing to take 100,000 Bangladeshi workers were false [R0259, KB0002]. There is no allocation per country: recruitment runs through language tests, skills certification and employer demand [R0260].
+
+**Restaurant work (food service) is closed to newcomers:** since 13 April 2026 Japan refuses new SSW (i) food-service applications from abroad and from students and others in Japan changing to it; people already on SSW (i) food service can renew and change employer [YT0060, YT0061, YT0071, YT0072]. The SSW (i) food-service test is not held anywhere for now, and no reopening date is set [YT0066, YT0067]. Don't pay for restaurant training or a restaurant test for Japan now (see Status).
 
 The order is: pass the Japanese test and the skills test, find an employer and sign a contract, the employer gets your Certificate of Eligibility (COE) from Japan's Immigration Services Agency (ISA), you get the visa from the Japanese Embassy in Dhaka through VFS Global (the company that runs the embassy's visa application centre), then BMET (the Bureau of Manpower, Employment and Training) clears you to leave [R0083, R0084, R0086, R0088, R0089, R0240, R0034].
 
@@ -311,21 +424,18 @@ Pay any agency only through the bank, into the agency's own account, and keep ev
    - agriculture;
    - fishery;
    - food and beverage manufacturing;
-   - food service;
+   - food service (closed to newcomers since 13 April 2026, see Status) [YT0060];
    - forestry;
    - wood industry;
    - linen supply (added in January 2026) [R0065, KB0005];
    - warehousing and resource circulation (added in January 2026; they start only once preparations are complete) [R0065, R0066, KB0003, KB0004].
 3. **Extra rules in some fields:** nursing care needs the Nursing Care Japanese Language Evaluation Test as well as JLPT N4 or JFT-Basic; taxi and bus drivers and train operators need JLPT N3 or higher [R0070, R0152, R0153].
-4. **Which tests are held in Bangladesh:** Bangladesh had November 2026 dates for JFT-Basic and the SSW (i) tests in long-term care, building cleaning, construction, automobile transportation and agriculture, and December dates for all of these tests except agriculture [R0146, R0147, R0148, R0149, R0208]. JFT-Basic runs again in Bangladesh from 1 December 2026 to 15 January 2027 [R0183]. For other fields, ISA says you can enter Japan on a Temporary Visitor (short-stay) visa and take the test there, or take it in another country that holds it [R0166].
+4. **Which tests are held in Bangladesh:** Bangladesh had November 2026 dates for JFT-Basic and the SSW (i) tests in long-term care, building cleaning, construction, automobile transportation and agriculture, and December dates for all of these tests except agriculture [R0146, R0147, R0148, R0149, R0208]. JFT-Basic runs again in Bangladesh from 1 December 2026 to 15 January 2027 [R0183]. For other fields, ISA says you can enter Japan on a Temporary Visitor (short-stay) visa and take the test there, or take it in another country that holds it [R0166]. You can't work on that visa, and a pass doesn't promise a job [V0037, R0184]. Sellers also offer test trips to other countries, such as Nepal, Vietnam, Pakistan or India, for Tk 1.5 to 3 lakh, says a man in Japan who follows the trade (March 2026) [YT0045].
 5. **What SSW (i) does not allow:** no side jobs, no family on SSW (i), and no move to a different field without passing that field's skills test [R0165, R0071, R0160, R0145].
-
-> **Need to know**
-> - Is the food-service SSW test still held in Bangladesh, and when is the next session? It had no Bangladesh dates in November and December 2026 [R0201, R0146].
 
 ### Step 2: Learn Japanese and pass JFT-Basic or JLPT N4
 
-SSW (i) needs Japanese at level A2.2, shown by passing either the Japan Foundation Test for Basic Japanese (JFT-Basic) at A2.2 or the Japanese-Language Proficiency Test (JLPT) at N4 or higher [R0068, R0084, R0085, R0174]. People who completed Technical Intern Training (ii) are exempt from both tests in the same field [R0068, R0145]. Language is the main barrier: in December 2024, 3,091 people sat JLPT N4 in Bangladesh and 511 passed [R0255]. BMET's Director General said it takes about six months to learn, and many drop out because they cannot pay their costs that long [R0258].
+SSW (i) needs Japanese at level A2.2, shown by passing either the Japan Foundation Test for Basic Japanese (JFT-Basic) at A2.2 or the Japanese-Language Proficiency Test (JLPT) at N4 or higher [R0068, R0084, R0085, R0174]. People who completed Technical Intern Training (ii) are exempt from both tests in the same field [R0068, R0145]. Language is the main barrier: in December 2024, 3,091 people sat JLPT N4 in Bangladesh and 511 passed, a newspaper reported [R0255]. In the JFT-Basic of August and September 2026, 1,209 of 2,891 tests in Bangladesh (41.8%) reached the SSW level, about the same as in all countries together (41.3%) [YT0058, YT0081]. These count tests, not people: someone who fails can sit again after 45 days [R0180]. BMET's Director General said it takes about six months to learn, and many drop out because they cannot pay their costs that long [R0258].
 
 #### Where to learn
 
@@ -376,7 +486,7 @@ The JLPT is held in Dhaka twice a year, in July and December by the Japanese Uni
 
 ### Step 3: Pass the skills test for your field
 
-Each field has its own skills test, run by the body the field's ministry appoints [R0083]. Prometric runs the SSW (i) tests for long-term care, food service, agriculture, food and beverage manufacturing, automobile repair, fishery, construction and accommodation [R0201]. In Bangladesh, the long-term care, construction and agriculture tests are taken at the same Prometric centres and booked the same way as JFT-Basic (see JFT-Basic in Dhaka) [R0147, R0208, R0196]. Building cleaning and automobile transportation tests, which are not on Prometric's list, had dates in Bangladesh in November and December 2026 [R0148, R0149, R0201]. ISA's SSW portal lists every test with its organiser's website [R0150]. SSW (ii) needs a separate SSW (ii) test, which may require work experience [R0151].
+Each field has its own skills test, run by the body the field's ministry appoints [R0083]. Prometric runs the SSW (i) tests for long-term care, agriculture, food and beverage manufacturing, automobile repair, fishery, construction and accommodation [R0201]. The SSW (i) food-service test is not being held in any country for now, and no date is set for it to restart [YT0066, YT0067]. In Bangladesh, the long-term care, construction and agriculture tests are taken at the same Prometric centres and booked the same way as JFT-Basic (see JFT-Basic in Dhaka) [R0147, R0208, R0196]. Building cleaning and automobile transportation tests, which are not on Prometric's list, had dates in Bangladesh in November and December 2026 [R0148, R0149, R0201]. ISA's SSW portal lists every test with its organiser's website [R0150]. SSW (ii) needs a separate SSW (ii) test, which may require work experience [R0151].
 
 > **Need to know**
 > - Who runs the building cleaning and automobile transportation SSW tests in Dhaka, where, at what fee, and how does a worker book?
@@ -496,6 +606,10 @@ SSW (ii) needs an SSW (ii) skills test, which may require work experience [R0151
 
 In May 2025 the chairman of NBCC, a Japanese business federation, told a Tokyo seminar his federation was ready to welcome 100,000 Bangladeshi workers over five years (see The size of the flow) [PJ0019]. In October 2026 several Bangladeshi TV channels reported, and social-media posts spread, that Japan would take 100,000 Bangladeshi workers a year; one such post on X had 1.8 million views [KB0001, R0259, PJ0109]. On 29 October 2026 Japan's Ministry of Foreign Affairs said no such agreement existed, and its press secretary, Kitamura Toshihiro, said the 27 October summit made no decision or agreement on it [KB0002, PJ0110]. The summit's joint statement instead expects up to 1 trillion yen of Japanese private investment over five years to create 200,000 jobs inside Bangladesh, and Prothom Alo found that the ESD MOC signed on 17 October 2026 sets no target or guarantee of 100,000 workers a year [PJ0111, PJ0112]. The same fact-check traced the claim to a May 2025 report in which Japanese authorities and businesspeople spoke of at least 100,000 workers over five years, not each year [PJ0115]. **Spot it:** there is no quota per country; a job needs your own test passes and an employer [R0260].
 
+**A restaurant job on SSW**
+
+Some still sell it, but since 13 April 2026 Japan refuses new SSW (i) food-service applications from abroad and from students and others in Japan changing to it; people already on SSW (i) food service can renew and change employer [YT0060, YT0061, YT0071, YT0072]. The SSW (i) food-service test is not held anywhere for now, and no reopening date is set [YT0066, YT0067]. **Spot it:** nobody can get a new COE for it, and there is no test to pass, so don't trust any new offer of restaurant training, a restaurant test or a restaurant visa on SSW (i).
+
 **Training firms that charge for a Japan job**
 
 In 2019 a mobile court fined TMSS ICT Tk 10.5 lakh for advertising Japan training and recruitment without authorisation; it was about to take Tk 4 lakh from each candidate [R0274]. By October 2025 one agency approved for Japan had had its licence cancelled for overcharging [R0265]. In August 2025 the Chief Adviser's special envoy on international affairs said manpower syndicates charge extra money to send workers to Japan [KB0008, R0278]. **Spot it:** publishing a job-abroad advertisement without the government's or BMET's prior approval is itself an offence, punishable by up to 1 year in jail and a fine of at least Tk 50,000 [R0025]; BMET checks a demand letter free (see Through BMET and licensed agencies) [R0044].
@@ -531,7 +645,7 @@ Taking a deposit or setting a penalty is grounds to refuse the status, and the t
 
 ## Work visa: Technical Intern Training (TITP) and the new Employment for Skill Development system
 
-The Technical Intern Training Program (TITP, "ginou jisshu") brings people to Japan as "technical intern trainees" for up to 5 years: 1 year in TITP (i), 2 in TITP (ii) and 2 in TITP (iii) [R0293]. From 1 April 2027 it is replaced by Employment for Skill Development (ESD, "ikusei shuro"), a 3-year route designed to bring workers to SSW (i) level [R0112, R0113]. Japan and Bangladesh signed the TITP MOC on 29 January 2018, and Japan takes Bangladeshi trainees only from sending organisations the Ministry of Expatriates' Welfare has accredited [R0233, R0232]. About 2,500 Bangladeshi technical interns are in Japan, according to the Bangladesh Embassy in Tokyo [R0234]. People who complete TITP (ii) can move to SSW (i) in the same field without the tests [R0068, R0069].
+The Technical Intern Training Program (TITP, "ginou jisshu") brings people to Japan as "technical intern trainees" for up to 5 years: 1 year in TITP (i), 2 in TITP (ii) and 2 in TITP (iii) [R0293]. From 1 April 2027 it is replaced by Employment for Skill Development (ESD, "ikusei shuro"), a 3-year route designed to bring workers to SSW (i) level [R0112, R0113]. A new intern can still come only if the company applies for the training plan by 31 March 2027 and the training starts by 30 June 2027 [YT0074]. If someone sells you an intern place now, ask for proof that the plan has been filed before you pay. Japan and Bangladesh signed the TITP MOC on 29 January 2018, and Japan takes Bangladeshi trainees only from sending organisations the Ministry of Expatriates' Welfare has accredited [R0233, R0232]. About 2,500 Bangladeshi technical interns are in Japan, according to the Bangladesh Embassy in Tokyo [R0234]. People who complete TITP (ii) can move to SSW (i) in the same field without the tests [R0068, R0069].
 
 ### How a TITP job reaches you
 
@@ -591,6 +705,7 @@ The COE, visa and Bangladesh-side steps are the same as for SSW: the company's s
 ### What changes from April 2027: Employment for Skill Development
 
 - **Start date:** ESD starts on 1 April 2027 and lasts up to 3 years, with an individual plan certified by the Organization for Employment for Skill Development of Foreign Nationals, which OTIT becomes in April 2027 [R0112, R0114, R0296].
+- **Last date for new interns:** the training plan must be applied for by 31 March 2027 and the training must start by 30 June 2027; after that nobody new can come as an intern [YT0074].
 - **Only through the MOC:** Japan in principle accepts ESD workers only from countries that have signed an ESD MOC, through their listed sending organisations [R0280]. Bangladesh's ESD MOC is dated 17 October 2026, and OTIT published a tentative list of Bangladeshi sending organisations (BMET and BOESL first) on 6 October 2026 [R0216, R0218]. An organisation on the tentative list but not on the final list cannot be used [R0281].
 - **The Bangladesh MOC:** the Memorandum of Cooperation on Employment Skills Development (ESDP-MOC) was signed on 17 October 2026, for Bangladesh by the expatriates' ministry secretary and for Japan by representatives of its Ministry of Justice, Ministry of Foreign Affairs, MHLW and National Police Agency; it runs five years and renews automatically for five more, and the ministry said Japan will start recruiting Bangladeshi workers under it from 1 April 2027 [PJ0100, PJ0101, PJ0102, PJ0099]. The expatriates' minister said it gives Bangladeshi workers the same legal protection as Japanese workers, that women cannot be dismissed or treated unfairly because of pregnancy or childbirth, and that it therefore has no mandatory forced-return provision [PJ0103, PJ0104]. Prothom Alo found that it sets no target or guarantee of 100,000 workers a year [PJ0112].
 - **Fee cap:** everything you pay a sending organisation must not exceed 2 months' salary, meaning the scheduled monthly wage of the first year without overtime; Japan's aim is as close to zero as possible [R0119, R0120, R0121]. The sending organisation must publish how it calculates its fees online, and Japan checks the amount you declare against your salary and reports bad sending organisations to Bangladesh [R0125, R0123].
@@ -599,7 +714,7 @@ The COE, visa and Bangladesh-side steps are the same as for SSW: the company's s
 - **Skills:** pass the basic-grade trade skills test after one year, and trade skills grade 3 or the SSW (i) test by the end; anyone who fails at the end can stay up to 1 more year to retake it [R0142, R0118].
 - **Changing employer by choice:** allowed after a period set for each field of 1 to 2 years, if you meet the skill and Japanese levels (see The new rules from April 2027) [R0132].
 - **Your terms:** pay at least equal to a Japanese worker's, paid leave to visit home, proper housing, and no supervising fee passed on to you [R0130, R0131].
-- **Fields:** ESD covers the SSW fields except automobile transportation and aviation [R0140].
+- **Fields:** ESD covers the SSW fields except automobile transportation [R0140]; aviation was added on 15 December 2026, with 300 places [YT0076]. Restaurant work under ESD is being prepared for April 2027 (as of April 2026) [YT0087].
 - **Going straight to SSW:** you can still pass the tests in Bangladesh and go directly on SSW (i) without ESD [R0117].
 
 > **Need to know**
@@ -745,7 +860,7 @@ A registered support organisation may not hand the work on to anyone else [E0131
 #### How long you can stay
 
 - **SSW (i):** each grant is for up to 3 years, set individually, and your total time in SSW (i) is limited to 5 years (6 if there are reasonable grounds), not counting time off for pregnancy, childbirth or childcare [E0125, E0126, E0247]. SSW (ii) has no total limit [E0152].
-- **Technical intern trainee:** 3 years for TITP (i) and (ii), and up to 5 years away from home if you go on to TITP (iii) in the 4th and 5th years [E0193, KC0017]; the new Employment for Skill Development (ESD) programme that replaces it from April 2027 is also 3 years [E0152, E0144].
+- **Technical intern trainee:** 3 years for TITP (i) and (ii), and up to 5 years away from home if you go on to TITP (iii) in the 4th and 5th years [E0193, KC0017]; the new Employment for Skill Development (ESD) programme that replaces it from April 2027 (new interns only if the plan is applied for by 31 March 2027 and training starts by 30 June 2027 [YT0074]) is also 3 years [E0152, E0144].
 
 You can move from TITP to SSW without going home [E0242].
 
@@ -919,7 +1034,7 @@ A trainee who went home because of illness, injury, family reasons or pregnancy 
 
 #### The new rules from April 2027
 
-On 1 April 2027 the Technical Intern Training Programme ends and the Employment for Skill Development (ESD, "ikusei shūrō") programme replaces it [E0144, E0146]. Under ESD you may change employer by your own choice once you have worked a set period of 1 to 2 years (set for each field) and reached a set level of skill and Japanese; A2.1 on JFT-Basic is the Japanese level mainly used for this [E0147, E0148, E0151, R0132, R0174]. Where the period is over a year, the employer must raise your pay or improve your treatment [R0133]. A worker whose ESD period has been extended beyond 3 years cannot move by choice [R0134]. The move must be arranged by the supervising and support organisation, ESDO or Hello Work, not a private broker [E0149, R0136]. The new employer must be rated "excellent" at developing skills and Japanese, may not have more than a third of its ESD workers from such transfers (and in big-city areas no more than a sixth from rural areas), and pays your old employer part of a recruiting and training cost set by the ministers: 5/6 if you move within 18 months, 2/3 at 18 months to 2 years, 1/2 at 2 to 2.5 years and 1/4 after [E0150, KB0009, R0135, E0154, KC0045, KC0046, R0143, R0144]. ESD runs 3 years and leads to SSW (i); if you fail the SSW (i) test you may stay up to 1 more year to retake it [E0152, E0153].
+On 1 April 2027 the Technical Intern Training Programme ends, except for interns already there and those whose plan was applied for by 31 March 2027 and who start by 30 June 2027 [YT0074], and the Employment for Skill Development (ESD, "ikusei shūrō") programme replaces it [E0144, E0146]. Under ESD you may change employer by your own choice once you have worked a set period of 1 to 2 years (set for each field) and reached a set level of skill and Japanese; A2.1 on JFT-Basic is the Japanese level mainly used for this [E0147, E0148, E0151, R0132, R0174]. Where the period is over a year, the employer must raise your pay or improve your treatment [R0133]. A worker whose ESD period has been extended beyond 3 years cannot move by choice [R0134]. The move must be arranged by the supervising and support organisation, ESDO or Hello Work, not a private broker [E0149, R0136]. The new employer must be rated "excellent" at developing skills and Japanese, may not have more than a third of its ESD workers from such transfers (and in big-city areas no more than a sixth from rural areas), and pays your old employer part of a recruiting and training cost set by the ministers: 5/6 if you move within 18 months, 2/3 at 18 months to 2 years, 1/2 at 2 to 2.5 years and 1/4 after [E0150, KB0009, R0135, E0154, KC0045, KC0046, R0143, R0144]. ESD runs 3 years and leads to SSW (i); if you fail the SSW (i) test you may stay up to 1 more year to retake it [E0152, E0153].
 
 > **Need to know**
 > - Under ESD, must a worker's own-choice transfer stay within the same job category ("gyōmu kubun") of the same field?
@@ -1205,7 +1320,7 @@ Overstaying is a crime punished by up to 3 years' imprisonment, a fine of up to 
 
 ### Can you work on a visit visa?
 
-No. Any business that earns money or any paid activity is forbidden on this visa [V0037, V0059]. Working without permission is punished by up to 1 year's imprisonment or a 2 million yen fine, and working as your main activity by up to 3 years or 3 million yen [V0125, V0124]. The employer and anyone who arranged the job face up to 3 years or 3 million yen [V0126].
+No. Any business that earns money or any paid activity is forbidden on this visa [V0037, V0059]. Working without permission is punished by up to 1 year's imprisonment or a 2 million yen fine, and working as your main activity by up to 3 years or 3 million yen [V0125, V0124]. You can be deported if work is clearly your main activity, or if you are sentenced to prison for this [YT0079, YT0080]. The employer and anyone who arranged the job face up to 3 years or 3 million yen [V0126].
 
 ### If the visit visa is refused
 
@@ -1301,7 +1416,7 @@ You choose a school in Japan; the school applies to the Immigration Services Age
 
 > **Need to know**
 > - What do Dhaka agencies charge in 2026 on top of school fees for a Japanese-language school "processing" package, and what is usually included?
-> - Which Bangladeshi bank gives the government student loans for Japan that the ambassador mentioned, and on what terms? [V0158]
+> - Probashi Kallyan Bank's 11% loan is for a language course abroad and its 9% loan is only for people going to work (see The channels) [YT0054, YT0088]: which one can a language-school student get now?
 > - Is the Japan visa still free for Bangladeshi students after the 1 July 2026 fee change? [V0004, V0166]
 
 ### Scholarships and research internships
@@ -1390,7 +1505,7 @@ You may not work on student status unless you hold "permission to engage in acti
 
 **How you get caught.** Every three months your school checks whether you have permission, where you work, what you do and how many hours; ISA uses employers' reports of foreign staff to find students working in several places and tells the school [V0106, V0108]. The school must report a student who keeps breaking the rules, and any student who says an employer forces them to work more than 28 hours a week; ISA investigates and reflects the findings in its residence screening [V0107]. The school also reports any student whose monthly attendance falls below 50%, together with the name of their part-time employer, and any student who drops out [V0118, V0117].
 
-Working beyond the permission is punished by up to 1 year's imprisonment or 2 million yen; working as your main activity by up to 3 years or 3 million yen [V0125, V0124].
+Working beyond the permission is punished by up to 1 year's imprisonment or 2 million yen; working as your main activity by up to 3 years or 3 million yen [V0125, V0124]. You can be deported if work is clearly your main activity, or if you are sentenced to prison for this [YT0079, YT0080].
 
 ### Schools that treat students as cheap labour
 
@@ -1404,7 +1519,7 @@ ISA's April 2026 rules name the case of an employer forcing a student to work mo
 The law caps work at 28 hours a week, and the school reports breaches to immigration (see Part-time work) [V0089, V0107]. ISA asks for the sponsor's bank balance, how it was built up over a year, and their income, not the student's expected earnings (Step 3) [V0112, V0113].
 
 > **Need to know**
-> - What do Bangladeshi language students in Japan actually earn per month from 28 hours a week, and how long does it take to repay an agent's fee?
+> - What do Bangladeshi language students in Japan earn from 28 hours a week, shown by payslips? Two men in videos say ¥115,000 to 150,000 a month for full hours by day (see What people who went say) [YT0016, YT0017, YT0024].
 > - Which Dhaka agencies have been prosecuted for Japan student-visa fraud?
 
 ### After graduation: job-hunting visa
@@ -1650,7 +1765,7 @@ For questions about a change of status or permanent residence, call ISA's Immigr
 
 1. **Get a job offer that fits Engineer/Specialist** (see Engineer/Specialist in Humanities/International Services) and apply for a change of status [P0001, P0033].
 2. **If you graduate without a job,** graduates of Japanese universities, and some graduates of senmon gakko and of Japanese language schools who already hold a foreign degree, can switch to Designated Activities to keep job hunting; you can apply before graduation with the school's recommendation and an expected-graduation certificate [P0255, P0256].
-3. **For SSW instead,** a student must pass the SSW tests [P0252].
+3. **For SSW instead,** a student must pass the SSW tests [P0252]. Food service is closed to this change since 13 April 2026 [YT0061].
 
 While studying, part-time work is limited to 28 hours a week (8 hours a day in long holidays) [P0257].
 

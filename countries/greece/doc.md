@@ -8,11 +8,11 @@ Tk is the Bangladeshi taka (1 lakh is Tk 100,000); EUR is the euro. The MoU (mem
 
 ### In one minute
 
-Greece has two doors for Bangladeshis. The legal door is the 2022 MoU: up to 4,000 five-year work permits a year for Bangladeshis with a job contract in Greek farming or other sectors, plus 15,000 five-year permits for Bangladeshis who were already living in Greece when it was signed [OG0003, OG0002]. Both permits let the holder work nine months in any twelve and give no right to bring family; at the end of the five years the holder must leave [OG0008, OG0013, OG0010]. The permits for people already in Greece were handed out: more than 10,000 got legal residence, Bangladesh's foreign minister said in April 2024, and many went home to visit as soon as they had the card, the Bangladesh ambassador at the time said [XG0015, XG0012]. For new workers, the job comes first: a Greek employer applies online for approval, and only then does the worker apply for the visa at the GVCW centre in Banani, Dhaka; the file is decided by the Greek Embassy in New Delhi [OG0061, OG0041, OG0035, OG0056]. The other door is a rubber boat from Libya to Crete, sold to young men from Sunamganj and Habiganj for Tk 12 to 15 lakh, part of it paid only once the young man is in Libya [XG0076, XG0043, XG0083, XG0052]. Brokers call the crossing the "game" [XG0063]. In March 2026 a boat lost its way, drifted six days, and at least 22 people died for lack of food and water, at least 13 of them from Sunamganj; the bodies were thrown into the sea [XG0032, XG0036, XG0041, XG0037, XG0046, XG0057]. Those who reach Crete are registered and held in camps [XG0070, XG0072]. Since September 2025, staying in Greece without the right to stay is a crime punishable by 2 to 5 years in prison, and a person can be held in detention for up to 24 months before removal [OG0071, OG0073].
+Greece has two doors for Bangladeshis. The legal door is the 2022 MoU: up to 4,000 five-year work permits a year for Bangladeshis with a job contract in Greek farming or other sectors, plus 15,000 five-year permits for Bangladeshis who were already living in Greece when it was signed [OG0003, OG0002]. One unnamed official of Bangladesh's expatriates' welfare ministry said in December 2026 that the MoU runs out in February 2027 and that renewal is in doubt [YT0066, YT0067]. The permit lasts up to five years, depending on the contract [YT0079]. Both permits let the holder work nine months in any twelve and give no right to bring family; at the end of the five years the holder must leave [OG0008, OG0013, OG0010]. The permits for people already in Greece were handed out: more than 10,000 got legal residence, Bangladesh's foreign minister said in April 2024, and many went home to visit as soon as they had the card, the Bangladesh ambassador at the time said [XG0015, XG0012]. For new workers, the job comes first: a Greek employer applies online for approval, and only then does the worker apply for the visa at the GVCW centre in Banani, Dhaka; the file is decided by the Greek Embassy in New Delhi, and the worker must go there in person to sign the contract [OG0061, OG0041, OG0035, OG0056, YT0070, YT0002]. A real visa doesn't prove a real job: in March 2026 TV news reported over a hundred Bangladeshis in Greece with valid papers and no employer [YT0003]. The other door is a rubber boat from Libya to Crete, sold to young men from Sunamganj and Habiganj for Tk 12 to 15 lakh, and for up to Tk 26 lakh in a November 2026 report, part of it paid only once the young man is in Libya [XG0076, XG0043, XG0083, XG0052, YT0096]. Brokers call the crossing the "game" [XG0063]. In March 2026 a boat lost its way, drifted six days, and at least 22 people died for lack of food and water, at least 13 of them from Sunamganj; the bodies were thrown into the sea [XG0032, XG0036, XG0041, XG0037, XG0046, XG0057]. Those who reach Crete are registered and held in camps [XG0070, XG0072]. Since September 2025, staying in Greece without the right to stay is a crime punishable by 2 to 5 years in prison, and a person can be held in detention for up to 24 months before removal [OG0071, OG0073].
 
 ### Is it open now, and who can go?
 
-The legal work route exists: the MoU runs for an initial five years and can be extended, and the work visa can be applied for in Dhaka [OG0017, OG0032]. The boat from Libya to Crete, now the main entry point for asylum seekers into Greece, was still carrying Bangladeshis at the end of October 2026 [XG0076, XG0079].
+The legal work route is open now, but may not stay open. One unnamed official of Bangladesh's expatriates' welfare ministry said in December 2026 that the MoU runs out in February 2027 and that renewal is in doubt; without it, the official said, legal travel to Greece would end [YT0066, YT0067]. The MoU runs for five years from the day it took effect, and can be extended if both countries agree [OG0017, YT0068]. Ask the Probashi call centre, 16135, whether it has been renewed before paying anyone [YT0093]. The visa file is lodged in Dhaka, but the worker must go in person to the Greek Embassy in New Delhi to sign the contract [OG0032, YT0070, YT0002]. The boat from Libya to Crete, now the main entry point for asylum seekers into Greece, was still carrying Bangladeshis at the end of October 2026 [XG0076, XG0079].
 
 #### Status
 
@@ -26,13 +26,15 @@ The legal work route exists: the MoU runs for an initial five years and can be e
 - **3 September 2025:** Greece's parliament passed a law making illegal stay a crime (see Living without papers and deportation) [OG0071].
 - **August 2025:** Greece still had no embassy in Dhaka; its Embassy in New Delhi covers Bangladesh [OG0029].
 - **June 2026:** the new EU migration and asylum pact was due to take effect [XG0029].
+- **11 December 2026:** one unnamed ministry official said the MoU runs out in February 2027 and that renewal is in doubt [YT0066, YT0067].
 
 > **Need to know**
+> - On what exact day does the MoU run out, and has it been renewed?
 > - How many Bangladeshis have received a Greek seasonal or dependent-employment D visa through the Dhaka centre each year since 2023?
 
 #### The channels
 
-- **Work visa under the MoU:** up to 4,000 five-year permits a year, for a named job with a Greek employer (see Work visa: seasonal worker under the 2022 MoU) [OG0003].
+- **Work visa under the MoU:** up to 4,000 permits a year, each for up to five years depending on the contract, for a named job with a Greek employer (see Work visa: seasonal worker under the 2022 MoU) [OG0003, YT0079].
 - **Regularisation:** for Bangladeshis who were in Greece without papers before 9 February 2022 (see Regularisation of Bangladeshis already in Greece) [OG0020].
 - **Other visas:** study and short visits (see Other visas) [OG0094, OG0055].
 - **Not a legal route:** the boat from Libya to Crete (see Irregular entry: Libya to Crete by boat) [XG0076].
@@ -40,14 +42,12 @@ The legal work route exists: the MoU runs for an initial five years and can be e
 
 #### Size
 
+- **Cleared to leave for work in Greece:** 76 people in 2023, 408 in 2024, 394 in 2025, and 1,767 from 1 January to 16 December 2026 [YT0060, YT0059, YT0058, YT0091]. A clearance is permission to leave Bangladesh; it doesn't show who flew or who found the job. Over half of the 2026 clearances have a job name that says only "Worker" or "A Casual Worker" [YT0092].
 - **Bangladeshis in Greece:** about 45,000 in 2023, of whom 15,000 had valid residence permits [OG0021].
 - **Regularised:** 10,337 Bangladeshis applied in 2023; 10,833 had registered with the Bangladesh embassy in Athens in the first phase by January 2024, and Bangladesh's foreign minister said in April 2024 that more than 10,000 had been given legal residence [OG0022, XG0007, XG0015].
 - **Arrivals by sea of all nationalities:** 13,857 in the four months before 1 December 2025, against 27,324 in the same months a year earlier, when they came from Afghanistan, Pakistan, Bangladesh, Sudan, Egypt and Syria, the Greek migration minister said [OG0082].
 - **Asylum claims:** Bangladeshis made 3,132 asylum applications in Greece in 2025 [OG0086].
 - **Bangladeshis on the boats:** of two boats of 56 people each that reached Crete in early August 2026, one carried 25 Bangladeshis and the other 47 [XG0071].
-
-> **Need to know**
-> - How many Bangladeshis did BMET (Bureau of Manpower, Employment and Training) clear for Greece each year from 2022 to 2026?
 
 ### How a job reaches you, and who takes a cut
 
@@ -63,7 +63,7 @@ On the legal route the root is a Greek employer's approval: the employer applies
 
 ### What you pay, and what you earn and keep
 
-The legal visa costs the worker EUR 135 in fees for a seasonal work visa (EUR 240 for dependent employment) plus Tk 10,200 for the courier to New Delhi (see Step 4: Lodge the application at the GVCW centre in Dhaka) [OG0044, OG0045, OG0046, OG0047]. The boat route costs Tk 12 to 15 lakh per person, raised by selling land and cattle and borrowing at high interest [XG0083, XG0052, XG0060].
+The legal visa costs the worker EUR 135 in fees for a seasonal work visa (EUR 240 for dependent employment) plus Tk 10,200 for the courier to New Delhi (see Step 4: Lodge the application at the GVCW centre in Dhaka) [OG0044, OG0045, OG0046, OG0047]. Brokers ask far more: Tk 15 to 20 lakh in 2026 (see What people who went say) [YT0011]. The boat route costs Tk 12 to 15 lakh per person in the cases below, and Tk 14 to 26 lakh in a November 2026 report, raised by selling land and cattle and borrowing at high interest [XG0083, XG0052, XG0060, YT0096].
 
 #### What people really pay for the boat
 
@@ -79,25 +79,27 @@ How brokers stage payments to keep families paying is explained under "The stage
 The Bangladeshi diaspora in Greece works mostly in agriculture and hospitality [OG0030]. A significant number live in western Manolada and work on farms: strawberries, olives, oranges and other crops [XG0002]. From 1 April 2026 Greece's minimum wage for full-time work is EUR 920 a month for salaried employees and EUR 41.09 a day for manual workers, and a seasonal worker's contract may never pay less than an unskilled worker's pay [OG0093, OG0064]. The embassy said regularised workers now send money home through legal channels [XG0009].
 
 > **Need to know**
-> - What does a Bangladeshi farm worker in Manolada actually earn a day, with papers and without, and how much goes on housing?
+> - What does a Bangladeshi farm worker on a seasonal visa actually earn a day, and how much goes on housing?
 > - What does a broker or agency in Bangladesh charge for arranging a Greek employer's approval?
 
 ### What ties you to the employer
 
 - **To enter:** tied; the visa needs an approval for a specific employer and a contract signed by that employer [OG0048, OG0050].
-- **To renew or come back each year:** the permit covers five years, but to come back each season the worker must show an active seasonal contract before leaving for Greece [OG0026, OG0024].
-- **To change employer:** allowed within the five years under a new contract with another employer [OG0009].
+- **To renew or come back each year:** the permit covers up to five years, depending on the contract, but to come back each season the worker must show an active seasonal contract before leaving for Greece [OG0026, YT0079, OG0024].
+- **To change employer, on the visa:** the visa is only for the employer who invited the worker; before it ends the worker can ask once to extend the stay with a new contract from a different employer (see If there is no employer when you arrive) [YT0071, YT0072, YT0073].
+- **To change employer, on the permit:** allowed with a new contract, reported to the migration office [OG0009, YT0082]. Since February 2026 the worker must stay with the first employer for the first contract, at most six months, unless that employer seriously breaks the contract, agrees to let the worker go, or dismisses him [YT0089, YT0090].
 - **To leave:** the worker must spend three months of every year outside Greece and must leave for good when the five years end [OG0023, OG0010].
 - **Which law:** workers have the same employment and social security rights as Greek law gives others [OG0012].
 - **Without a permit:** illegal stay is a crime punishable by 2 to 5 years in prison and a fine of at least EUR 5,000 (see Living without papers and deportation) [OG0071].
 
 > **Need to know**
-> - How long may a seasonal worker whose contract ends early stay in Greece to find a new employer, and how is the new contract registered on the permit?
+> - How long may a seasonal worker on the permit stay in Greece without work while looking for a new employer?
 
 ### What goes wrong most, and what people wrongly believe
 
 #### What people believe, and the facts
 
+- **"A real visa means a real job."** In March 2026 TV news reported over a hundred Bangladeshis who came on valid papers and found that the employer didn't exist [YT0003]. Their visas ran out (see If there is no employer when you arrive) [YT0008].
 - **"The broker will put you on a proper boat."** Mohibur Rahman's father said the broker promised a wooden boat and put his son on a plastic one [XG0061]. The March 2026 boat was rubber, and the 31 October 2026 one an inflatable rubber boat [XG0032, XG0079].
 - **"There will be food for the trip."** These boats leave with food for 24 hours, and on the March 2026 boat the food and water ran out after one day, Shayek Ahmad's uncle said [XG0055].
 - **"The broker will tell the family the truth."** Broker Nabi Hossain told Mohibur's family he had reached Greece and was in a camp where he could not talk, while his body was already in the sea (see If a relative dies or goes missing on the crossing) [XG0066].
@@ -109,9 +111,76 @@ The Bangladeshi diaspora in Greece works mostly in agriculture and hospitality [
 
 The boat crossing from Libya ends in death at sea for some (see Deaths on the crossing), in a camp on Crete for those who arrive (see Arrival on Crete), and for those not entitled to asylum, in detention and return or prison (see Living without papers and deportation) [XG0032, XG0072, OG0071, OG0073]. Before the regularisation, life without papers meant hiding from police raids in Athens and the risk of being sent home [XG0001].
 
+### What people who went say
+
+This comes from 11 YouTube videos, 2020 to 2026. About eight men speak about their own work in Greece. The rest are news reports and video makers. No woman speaks, and we found nobody on the farm visa whose job was real. Some who tell their pay have no papers, so a visa worker's pay may differ. The videos can't show how often things happen.
+
+**Does the farm visa really work?**
+
+- **The agreement may end soon.** One unnamed ministry official said in December 2026 that it runs out in February 2027 and that renewal is in doubt [YT0066, YT0067]. Before you pay anyone, call 16135 and ask if it has been renewed [YT0093]. If it hasn't, pay nothing you can't get back: your visa may not come before the agreement ends, and we don't know what happens after that.
+- **More people now get permission to leave.** Bangladesh cleared 408 people for work in Greece in 2024, 394 in 2025, and 1,767 from 1 January to 16 December 2026 [YT0059, YT0058, YT0091]. The agreement allows 4,000 a year [OG0003]. A clearance doesn't show who flew, or who found the job. News reports say about 500 or fewer entered in the two years after 2023 [YT0001, YT0044], when 802 were cleared.
+- **A real visa doesn't mean a real job.** In March 2026, TV news reported over a hundred Bangladeshis in Greece with valid papers and no employer [YT0003]. One of them says 200 to 250 [YT0004]. The Embassy says only "some" [YT0094]. All this is from one report. They paid brokers Tk 10 to 15 lakh [YT0005]. They say brokers pay landowners a little for false work permits [YT0006]. Their permits couldn't be renewed, and their visas ran out [YT0007, YT0008].
+
+**What it costs, and who gets the money**
+
+- **Asked in 2026:** people told one video maker they paid Tk 15, 16 or 18 lakh (February) [YT0012]. Another says Tk 15 to 20 lakh (November) [YT0011].
+- **Official fees:** about Tk 29,000 for the visa (see Step 4: Lodge the application at the GVCW centre in Dhaka), and EUR 91 for the permit [YT0051]. The ticket, insurance and medical are extra. We think most of the rest goes to middlemen.
+- **The interview:** you must go in person to the Greek consular authority to sign the contract [YT0070]. For Bangladesh that is the Embassy in New Delhi [OG0027], so you need an Indian visa [YT0002]. One man with a work permit couldn't get one, and lost the job [YT0069]. Before you pay, ask the visa centre in Dhaka which Indian visa is right for this, and ask the seller who pays if you can't go.
+
+**The work**
+
+- **Strawberries, Manolada (2025):** EUR 35 to 40 for seven hours, one worker says [YT0018, YT0019]. The legal minimum is EUR 41.09 for a full day [OG0093], about EUR 36 for seven hours out of eight.
+- **Olives (2024):** about EUR 55 for eight hours, 24 to 25 days a month, says a worker who makes videos [YT0023, YT0025].
+- **No work lasts all year.** People move from crop to crop [YT0028]. Hotels have work for five or six months [YT0039].
+- **Sewing shops in Athens (2026):** new people without papers get EUR 3 to 3.50 an hour, for 10 to 12 hours a day [YT0035].
+- **The room:** on farms, often a container with cold water [YT0026]. A 2020 video shows huts of bamboo and plastic [YT0033].
+- **The foreman (mastura, মাস্তুরা) holds your pay.** The 2020 video says the owner pays him, and he pays you. It says some foremen took EUR 100 to 150 from each man a season, and EUR 20 to 30 a month for a hut [YT0030, YT0031, YT0032]. In 2025 one worker said his pays in full, but he was filmed at work with his crew [YT0020].
+
+**What is left**
+
+Both sums start from Tk 18 lakh, with food at EUR 160 a month [YT0027] and EUR 1 = Tk 139.6 [YT0055].
+
+- **Goes well:** the employer is real and gives a room. You earn the minimum, EUR 920, and about EUR 800 reaches you [OG0093, YT0016]. After food, nine months leave about Tk 8 lakh. Take off Tk 1.5 lakh for the ticket and three months at home without pay (our guess). The Tk 18 lakh takes about 2 years 9 months to earn back. If you borrowed it all at 24% a year, the most a microcredit NGO may charge [YT0056], it takes four to five years, nearly the whole permit. One video maker says most employers give no room [YT0017]. At EUR 150 a month for a room (our guess), you may still owe more than Tk 11 lakh after five years. All this needs a contract for five years and full pay for nine months of each.
+- **Goes badly:** there is no employer. Each month without work adds about Tk 58,000 to your debt, for interest and food. After three months you owe about Tk 19.8 lakh. Then you find strawberry work 12 days a month (our guess). After food and a hut, about Tk 37,000 is left, but the interest is about Tk 39,600, so the debt grows. This work is also illegal, and once your visa ends you can be jailed or sent home [OG0071].
+
+**What decides it**
+
+We think it is a real farm owner who needs you for nine months and takes you back each year. The visa doesn't prove that. Next is the loan: if you borrow the whole price, even a good job may leave you nothing. This is our own view, from one news report, a few workers and a sum.
+
+**Before you pay**
+
+1. **Ask for copies of four papers the owner must already have:** the approval, the contract with his certified signature [OG0064], the Farmers' Register certificate with his crop declaration [YT0083], and the statement on your housing [OG0065]. No papers, no money.
+2. **Compare land and workers.** Ask which crops, how much land, and how many people he is inviting. Many workers for a little land is a bad sign.
+3. **Speak to someone who worked there last season.** Find him yourself, not through the broker. Ask if he got work and pay every month. This is the best test. An owner who was paid to sign is a real person with real land. He can show papers and answer a video call too.
+4. **Check how many years the approval and contract cover.** The permit lasts up to five years, depending on the contract [YT0079].
+5. **Check that the approval reached the Embassy** (see Step 2: Check the approval has reached the Embassy). This shows the paper is real, but not the job.
+6. **When to pay:** before the visa, only the official fees, yourself. A visa isn't proof either: the stranded men had visas [YT0003]. Agree in writing that most of the money waits until you are working at that farm and have asked for the permit. If they refuse, don't go. Never borrow the whole price.
+
+Points 2, 3 and 6 are our own advice.
+
+**If you are there and can't find the employer**
+
+- **Look at the date your visa ends, today.** Until then, the law lets you ask to stay with a new contract from a different employer, once [YT0072, YT0073]. After it, we found no lawful way to start again from inside Greece. See a lawyer in the first week (see If there is no employer when you arrive).
+- **Tell the Bangladesh Embassy in Athens** (see Contacts). More than 20 of these men did, and the ambassador raised it with the Greek ministry [YT0009, YT0010]. We found no result. She says helping people who came legally is the Embassy's duty [YT0095].
+- **Don't claim asylum to gain time.** It is a reason to refuse or cancel the visa and the permit [YT0075]. Don't buy a contract: papers got by fraud are another [YT0076].
+
+**If you have no papers now**
+
+- **You can't lawfully work, and staying is a crime** (see Living without papers and deportation). In November 2025 the ministry said no programme gives papers [YT0052]. On 10 December 2026, 40 Bangladeshis were flown home [YT0054].
+- **You can still claim unpaid wages.** Labour rights cover all workers, wherever they are from [YT0061]. The Labour Inspectorate answers 1555, Monday to Friday, 9 am to 3 pm, and takes complaints without a name [YT0062, YT0053]. We don't know if it tells the police, so ask a lawyer first.
+- **In danger, or forced to work:** get to a safe place, then call 100 (police) or 1109 (help for exploited people) [YT0063, YT0064]. A victim may get a permit, under conditions [YT0065].
+- **Going home:** people stuck there can choose to return, with help from Greece and the Embassy, Prothom Alo says [YT0043]. But the ambassador says the Embassy has no role for those who came irregularly [YT0095]. Ask first about a ban on coming back.
+- **Asylum** is for people in danger at home. In 2026 under 1% of Bangladeshis won at the first decision [YT0042].
+
+> **Need to know**
+> - Has the agreement been renewed beyond February 2027?
+> - Has anyone whose employer was false got a permit through a new employer?
+> - What is the most an agency may lawfully charge for Greece?
+> - What happened to the men who complained in March 2026?
+
 ## Work visa: seasonal worker under the 2022 MoU
 
-Under the MoU, Greece grants up to 4,000 Bangladeshis a year a five-year permit for temporary work in agriculture and other sectors; each year Greece may tell Bangladesh which sectors besides agriculture are included [OG0003, OG0004]. The holder works nine months in any 12-month period, may change employer under a new contract, cannot bring family and must leave at the end of the five years [OG0008, OG0009, OG0013, OG0010]. The visa goes into the passport only once; the residence permit then covers the whole five years [OG0026]. Seasonal permits are given only where an employer or farmer has signed a contract [OG0025].
+Under the MoU, Greece grants up to 4,000 Bangladeshis a year a permit of up to five years, depending on the contract, for temporary work in agriculture and other sectors; each year Greece may tell Bangladesh which sectors besides agriculture are included [OG0003, YT0079, OG0004]. One unnamed official of Bangladesh's expatriates' welfare ministry said in December 2026 that the MoU runs out in February 2027 and that renewal is in doubt [YT0066, YT0067]. The holder works nine months in any 12-month period, may change employer under a new contract, cannot bring family and must leave at the end of the five years [OG0008, OG0009, OG0013, OG0010]. The visa goes into the passport only once; the residence permit then covers the whole five years [OG0026]. Seasonal permits are given only where an employer or farmer has signed a contract [OG0025].
 
 ### Step 1: The Greek employer gets approval
 
@@ -119,8 +188,9 @@ Under the MoU, Greece grants up to 4,000 Bangladeshis a year a five-year permit 
 2. The employer uploads a contract with the worker that states the type and place of work, start date, duration, weekly or monthly hours and pay (never below an unskilled worker's pay), signed with the employer's signature authenticated by a public office [OG0064].
 3. The employer declares the housing it gives the worker, or proves the worker has housing that meets the legal standards; if the worker pays rent, the employer gives a lease [OG0065].
 4. The employer declares it will pay the worker's return costs where the law requires it, and names the Greek consular authority where the worker will get the visa (for Bangladesh, the Embassy in New Delhi) [OG0066, OG0027].
-5. The employer attaches a copy of the worker's passport pages with his details and photo, and pays EUR 100 per worker [OG0067, OG0062].
-6. The regional Directorate for Aliens and Migration has 10 days to decide, and emails the approval and the employer-signed contract to the Greek consulate [OG0063, OG0068].
+5. A farm owner attaches a certificate from the Farmers' Register, based on his crop declaration [YT0083].
+6. The employer attaches a copy of the worker's passport pages with his details and photo, and pays EUR 100 per worker [OG0067, OG0062].
+7. The regional Directorate for Aliens and Migration has 10 days to decide, and emails the approval and the employer-signed contract to the Greek consulate [OG0063, OG0068]. Once the visa is issued, the approval is copied to the tax office, social insurance and the Labour Inspectorate [YT0085].
 
 If the employer's application is refused, an administrative appeal can be lodged within two months with the office that decided, for EUR 50; it decides within 30 days [OG0069].
 
@@ -141,6 +211,7 @@ If the employer's application is refused, an administrative appeal can be lodged
 - A certified copy of the employment contract, showing the kind and period of work and pay at least equal to the monthly salary of unskilled workers [OG0049].
 - Travel medical insurance starting two months after the day you apply and covering the whole visa (365 days for a one-year visa, 270 days for nine months, 180 days for six months) [OG0039].
 - A police clearance certificate no more than three months old, attested by Bangladesh's Ministry of Foreign Affairs in Dhaka [OG0038].
+- To carry to Greece: a family status certificate or a birth certificate showing both parents' names, officially translated into Greek and certified; it is needed there for the permit, the tax number and the social insurance number [YT0084].
 - Originals with a copy of each, and an English translation of anything not in Greek or English [OG0053].
 
 The medical fitness certificate comes later (see Step 5: Interview, medical and signing the contract) [OG0052].
@@ -164,24 +235,44 @@ The medical fitness certificate comes later (see Step 5: Interview, medical and 
 
 ### Step 5: Interview, medical and signing the contract
 
-1. After the application is lodged, the Greek Embassy schedules an interview [OG0043].
+1. After the application is lodged, the Greek Embassy schedules an interview [OG0043]. The worker must appear in person to sign the contract and get the visa [YT0070]. For Bangladesh that is the Embassy in New Delhi, so the worker needs an Indian visa [OG0027, YT0002]. One man with a job and a work permit couldn't get one, and lost the job [YT0069].
 2. After the interview the consular office asks for a medical fitness certificate, issued at the Dente Medical Center, 14 Nizamuddin East, New Delhi 110013 (tel. 9811157759, 9811444469); the certificate reaches the Embassy in about a week [OG0052, OG0043].
-3. Processing time is entirely at the Embassy's discretion [OG0042].
+3. The law gives the consular authority 60 days from a complete application to decide [YT0086]. GVCW says the time is entirely at the Embassy's discretion [OG0042].
 
 > **Need to know**
-> - Must a Bangladeshi applicant travel to New Delhi for the interview and the Dente medical, and what does the medical cost?
+> - Which Indian visa is right for the interview and the Dente medical in New Delhi, and what does the medical cost?
 > - How long does a seasonal work visa take from lodging in Dhaka to passport return?
 
 ### Step 6: After you arrive
 
-1. Apply for the residence permit in Greece immediately after entering on the D visa [OG0036].
+1. Apply for the seasonal farm permit (E-6) as soon as you enter, and before the visa ends [OG0036, YT0048, YT0080]. The application is online, on the ministry's platform, portal.immigration.gov.gr/electronic-applications [YT0050].
+2. File the contract signed by you and an employer established in Greece, the farm's crop declaration, and the birth or family certificate from Step 3 [YT0049, YT0081, YT0084].
+3. Pay EUR 91; it takes 50 to 80 days [YT0051].
+4. If you applied in time, you may stay until the decision, even if the visa ends meanwhile [YT0077].
+
+### If there is no employer when you arrive
+
+The visa lets you work only for the employer who invited you [YT0071]. If he can't be found or has no work:
+
+1. **Look at the date your visa ends.** Everything below must be filed before that day [YT0072, YT0080].
+2. **In the first week, see a lawyer and tell the Bangladesh Embassy in Athens** (see Contacts). Bring the passport, the contract, any copy of the approval, and proof of what you paid and to whom. More than 20 stranded men went to the Embassy by March 2026, and the ambassador raised it with the Greek ministry; no result was reported [YT0009, YT0010].
+3. **Find a different employer in Greece who will sign a new contract.** The law gives two ways to use it:
+   - **Extend the stay:** once only, asked for before the visa ends, and not past the nine-month limit [YT0072, YT0073, YT0074]. If the visa already covers nine months, there is nothing left to extend.
+   - **Apply for the permit** (see Step 6: After you arrive): it needs a contract signed by an employer established in Greece and the farm's crop declaration [YT0049, YT0081]. The paragraph doesn't say he must be the first employer. Ask the lawyer whether the office accepts a new one.
+4. **Don't start the new job before you have applied,** and ask the lawyer whether you may start then: the visa is only for the first employer [YT0071].
+5. **If you applied in time, you may stay until the decision** [YT0077].
+6. **Ask about compensation.** If the visa is cancelled because the conditions weren't met, or because the employer was punished for illegal work, the employer must pay you [YT0087].
+7. **Don't claim asylum to gain time, and don't buy a contract.** An asylum claim, or papers got by fraud, is a reason to refuse or cancel the visa and the permit [YT0075, YT0076].
+
+After the visa has ended, we found no lawful way to start again from inside Greece. Staying is a crime [OG0071], and a seasonal worker who stays on can be barred from coming back for up to five years [YT0078]. Ask the lawyer and the Embassy about going home (see Living without papers and deportation). If you were cheated or forced to work, a permit for victims may be possible, under conditions [YT0065].
 
 > **Need to know**
-> - Where and how does a seasonal worker apply for the residence permit after arrival, and what does it cost?
+> - Has anyone whose employer was false got an extension or a permit through a new employer?
+> - Who gives free legal help to stranded farm workers in Athens and Patras, and in which languages?
 
 ### Leaving each year and at the end
 
-The worker must spend three months of every year outside Greece, and to come back must show an active seasonal contract before leaving for Greece [OG0023, OG0024]. When the five years end the worker must leave Greece [OG0010]. Greece may make it easier to come back later for someone who complied fully with the MoU and Greek law [OG0011].
+The worker must spend three months of every year outside Greece, and to come back must show an active seasonal contract before leaving for Greece [OG0023, OG0024]. When the five years end the worker must leave Greece under the MoU [OG0010]. Greek law lets other seasonal permits be renewed, up to ten years in all [YT0088]. Greece may make it easier to come back later for someone who complied fully with the MoU and Greek law [OG0011].
 
 ### Bringing family
 
@@ -261,13 +352,13 @@ The overland route used by Bangladeshis working in the Gulf, its prices and what
 
 ## Asylum
 
-On 11 July 2025 the Greek parliament suspended asylum applications from people arriving by sea from North Africa for three months and ordered their deportation without registration [OG0077]. The suspension was in force from July to October 2025; arrivals were moved to pre-removal detention centres on the mainland such as Amygdaleza near Athens, and internal circulars exempted vulnerable people and, from mid-September, Sudanese and Eritreans, while other nationalities stayed in detention [OG0078, OG0079, OG0080]. Everyone entering Greece is now told at once that if the asylum claim is not justified, return follows [OG0083]. The September 2025 law also limits repeat asylum applications [OG0076]. In January 2024, 15 Bangladeshis whose asylum claims had been rejected as unfounded were flown home on a Frontex-coordinated return flight from the Amygdaleza centre [OG0085]. Greece planned more return flights including Bangladeshis in September 2025 [XG0024]. UNHCR said the 2025 law could expose people who need protection to punishment [XG0025].
+On 11 July 2025 the Greek parliament suspended asylum applications from people arriving by sea from North Africa for three months and ordered their deportation without registration [OG0077]. The suspension was in force from July to October 2025; arrivals were moved to pre-removal detention centres on the mainland such as Amygdaleza near Athens, and internal circulars exempted vulnerable people and, from mid-September, Sudanese and Eritreans, while other nationalities stayed in detention [OG0078, OG0079, OG0080]. Everyone entering Greece is now told at once that if the asylum claim is not justified, return follows [OG0083]. The September 2025 law also limits repeat asylum applications [OG0076]. The Bangladesh ambassador said in November 2026 that Bangladesh is treated as a safe country, and that Bangladeshis aren't getting asylum; under 1% got protection at the first decision in 2026 [YT0041, YT0042]. In January 2024, 15 Bangladeshis whose asylum claims had been rejected as unfounded were flown home on a Frontex-coordinated return flight from the Amygdaleza centre [OG0085]. Greece planned more return flights including Bangladeshis in September 2025 [XG0024]. UNHCR said the 2025 law could expose people who need protection to punishment [XG0025].
 
 Under the new EU migration and asylum pact, due in June 2026, Greece gets EU help with migration, and Prime Minister Kyriakos Mitsotakis said returning those whose asylum claims are rejected will be a priority [XG0029, XG0030]. Greece is in talks with Germany and other EU countries about return hubs outside the EU [XG0078]. What happened to one Bangladeshi who claimed asylum in Greece as a Rohingya is under "From the Gulf overland through Iran and Turkey to Greece" in the Illegal routes doc, and how false asylum stories are sold is under "Asylum claims built on a false story" in the same doc.
 
 > **Need to know**
 > - Was the July 2025 suspension renewed after October 2025, or can a Bangladeshi landing on Crete in 2026 lodge an asylum claim?
-> - Does Greece list Bangladesh as a safe country of origin, and what share of Bangladeshi asylum claims did it reject in 2025?
+> - Is Bangladesh on Greece's written list of safe countries of origin?
 
 ## Living without papers and deportation
 
@@ -287,8 +378,10 @@ Before the regularisation, Bangladeshis without papers lived in inhuman conditio
 
 Workers under the MoU have the same employment and social security rights as Greek law gives others [OG0012]. From 1 April 2026 the minimum wage is EUR 920 a month for salaried employees and EUR 41.09 a day for manual workers [OG0093]. Since the regularisation, regularised Bangladeshis work freely in various firms, and the embassy said they now send money home through legal channels [XG0008, XG0009]. How to send money and what each way costs is under "Ways to send money and what each costs" in the Sending money home doc.
 
+**Not paid.** Complain to the Labour Inspectorate: call 1555, Monday to Friday, 9 am to 3 pm, or use its website, hli.gov.gr, with or without your name [YT0062, YT0053]. Labour rights, such as the minimum wage, apply to all workers, wherever they come from [YT0061].
+
 > **Need to know**
-> - Where does a farm worker in Manolada complain if not paid: the Labour Inspectorate (SEPE) office in Patras or Pyrgos, or elsewhere, and in which language?
+> - In which languages does the Labour Inspectorate take complaints, which office covers Manolada, and does it tell the police about a worker without papers?
 
 ## If a worker dies in Greece
 
@@ -306,4 +399,4 @@ For bringing a body home, the Bangladesh Embassy in Athens asks families and fri
 - **In Bangladesh, for a missing relative:** the upazila nirbahi officer, then a formal application to the relevant ministry (see If a relative dies or goes missing on the crossing) [XG0085].
 
 > **Need to know**
-> - Does the Bangladesh Embassy in Athens have a labour welfare wing, and what is its phone number?
+> - What is the phone number of the labour secretary at the Bangladesh Embassy in Athens?

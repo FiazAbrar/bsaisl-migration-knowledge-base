@@ -1,0 +1,9 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR WORK IN GREECE
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026. Added up from the saved report (passes/2026-12-17-jobs-study/map/clearances.csv). The saved file starts in July 2022, so it has no full figure for 2022.
+
+What it can't show: a clearance is permission to leave. It doesn't show that the person flew, or found the job.
+
+Greece, by year: 2023: 76 people; 2024: 408 people; 2025: 394 people.
+Greece, 1 January to 16 December 2026: 1,767 people, of whom 1,650 since 1 April.
+Greece, 2026 job names: 'Worker' or 'A Casual Worker' 1,040 people of the 1,767.

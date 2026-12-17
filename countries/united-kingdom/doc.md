@@ -1,12 +1,20 @@
 # United Kingdom: migration guide
 
-How Bangladeshis go to the United Kingdom (UK), visa by visa, as of November 2026. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
+How Bangladeshis go to the United Kingdom (UK), visa by visa, as of 17 December 2026. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
 
 ## Background
 
 ### In one minute
 
-For Bangladeshis the UK is mainly a study destination: in the year to June 2026 Bangladeshis made 12,468 student visa applications, against 3,785 work visa and 37,254 visitor visa applications, and 86% of that year's student visa decisions were grants, against 60% for work visas and 45% for visitor visas [OK0146, OK0147, OK0149]. The care-worker route that drew many South Asians in 2021-2023 closed to applicants abroad in July 2025 [OK0156, OK0104]. Since 1 June 2026 a UK university must keep its foreign students' visa refusals below 5% to pass the yearly check on sponsors by UKVI (UK Visas and Immigration, the Home Office's visa department), and at least 42 UK institutions have closed or limited admission for Bangladeshis, 20 of them for students from the Sylhet region [OK0128, XK0060, XK0061]. Many people who came on a visa then claim asylum: 5,769 Bangladeshis claimed in the year to June 2026, 4,789 of them after holding a visa or other permission, and only 11% of Bangladeshi claims decided that year were granted [OK0151, OK0153]. Since May 2024 a UK-Bangladesh agreement speeds up the return of refused asylum seekers, offenders and overstayers [OK0158, OK0159]. Deception in a visa application brings a 10-year ban from the UK [OK0139]. A work visa needs a certificate of sponsorship from a licensed employer; brokers inside the UK sold fake certificates for £10,000 to £20,000, the BBC reported in 2024 [OK0083, XK0093, XK0097]. Advisers also sell made-up asylum stories, the BBC reported in April 2026, and in October 2026 UK immigration officers raided a ring that investigators suspect was linked to a Bangladeshi LGBT (lesbian, gay, bisexual and transgender) group in east London; status gained by fraud can be revoked and proven asylum fraud carries up to 10 years in prison [XK0123, XK0131, XK0148, XK0149, XK0145].
+**Dates that are close.**
+
+- **31 December 2026, for people who have finished a UK degree:** apply for the Graduate visa by this day and you can stay 2 years. From 1 January 2027 it is 18 months [YT0100] (see Graduate visa).
+- **26 January 2027, for people on a Skilled Worker or Health and Care Worker visa who finish 5 years by about 23 February 2027:** apply to settle by this day. From 27 January most will need 10 years [YT0031, YT0033, YT0092, YT0093]. See a registered adviser now (see Settling after 5 or 10 years).
+- **31 December 2026 and 1 January 2027, for people with an offer in a trade or another job below degree level:** the old job lists close and a new one starts [YT0087, YT0037] (see What changes on 31 December 2026 and 1 January 2027).
+
+**Care workers and senior care workers whose sponsor lost its licence** (job codes 6135 and 6136, not nursing auxiliaries, 6131): since September 2026, and only for now, your visa isn't cut for that reason alone [YT0082, YT0083]. Don't leave in a panic (see If your sponsor gives no work or loses its licence).
+
+For Bangladeshis the UK is mainly a study destination: in the year to June 2026 Bangladeshis made 12,468 student visa applications, against 3,785 work visa and 37,254 visitor visa applications, and 86% of that year's student visa decisions were grants, against 60% for work visas and 45% for visitor visas [OK0146, OK0147, OK0149]. It is falling: from January to September 2026, 63% of student decisions were visas, 22% were refusals and 15% were withdrawn applications [YT0001]. The care-worker route that drew many South Asians in 2021-2023 closed to applicants abroad in July 2025 [OK0156, OK0104]. Since 1 June 2026 a UK university must keep its foreign students' visa refusals below 5% to pass the yearly check on sponsors by UKVI (UK Visas and Immigration, the Home Office's visa department), and at least 42 UK institutions have closed or limited admission for Bangladeshis, 20 of them for students from the Sylhet region [OK0128, XK0060, XK0061]. Many people who came on a visa then claim asylum: 5,769 Bangladeshis claimed in the year to June 2026, 4,789 of them after holding a visa or other permission, and only 11% of Bangladeshi claims decided that year were granted [OK0151, OK0153]. Since May 2024 a UK-Bangladesh agreement speeds up the return of refused asylum seekers, offenders and overstayers [OK0158, OK0159]. Deception in a visa application brings a 10-year ban from the UK [OK0139]. A work visa needs a certificate of sponsorship from a licensed employer; brokers inside the UK sold fake certificates for £10,000 to £20,000, the BBC reported in 2024 [OK0083, XK0093, XK0097]. Advisers also sell made-up asylum stories, the BBC reported in April 2026, and in October 2026 UK immigration officers raided a ring that investigators suspect was linked to a Bangladeshi LGBT (lesbian, gay, bisexual and transgender) group in east London; status gained by fraud can be revoked and proven asylum fraud carries up to 10 years in prison [XK0123, XK0131, XK0148, XK0149, XK0145].
 
 ### Is it open now, and who can go?
 
@@ -22,23 +30,27 @@ Open to students who get past a university's checks and the visa decision, thoug
 - **26 March 2026:** the UK began a "visa brake" refusing all student visas from some nationalities whose visa holders often claim asylum; Bangladesh is not on the list (see Visa brake) [OK0143, OK0144].
 - **1 June 2026:** UKVI (UK Visas and Immigration, the visa department of the Home Office, the UK's interior ministry) began a stricter test of universities that sponsor foreign students (see Why universities are turning Bangladeshis away) [OK0128].
 - **September 2026 intake:** a consultant at a student-recruitment firm said several hundred Bangladeshi students lost their university sponsorship after being called for a UKVI interview [XK0067].
+- **14 September 2026:** the Home Office told its staff not to cut the visa of a care worker or senior care worker only because the sponsor lost its licence, for now (see If your sponsor gives no work or loses its licence) [YT0082, YT0083].
 - **6 October 2026:** UK immigration officers raided several places in London over fake gay asylum claims and arrested three people, including a Bangladeshi singer (see False asylum stories and the advisers who sell them) [XK0131].
-- **1 January 2027:** the Graduate visa after a degree falls from 2 years to 18 months for applications made from this date (see Graduate visa) [OK0032].
+- **9 October 2026:** a Skilled Worker whom the Home Office recognises as a victim of modern slavery can leave the sponsor and work for anyone until the visa ends [YT0021].
+- **30 November 2026:** the living money a student must show went up to £1,570 a month in London and £1,203 elsewhere [YT0011].
+- **31 December 2026:** last day to apply for a 2-year Graduate visa [YT0100]. The old lists of jobs below degree level close [YT0087, YT0088].
+- **1 January 2027:** the Graduate visa after a degree falls from 2 years to 18 months for applications made from this date (see Graduate visa) [YT0100]. A new shortage list starts (see What changes on 31 December 2026 and 1 January 2027) [YT0037].
+- **27 January 2027:** Skilled Workers normally wait 10 years to settle, not 5 (see Settling after 5 or 10 years) [YT0031, YT0033].
+- **22 July 2028:** moving into care work from inside the UK ends [YT0036].
 
 #### The channels
 
-- **Student visa:** the main route; 12,468 Bangladeshi applications in the year to June 2026, and 10,021 grants, 86% of the decisions made that year (see Student visa) [OK0146].
+- **Student visa:** the main route; 12,468 Bangladeshi applications in the year to June 2026, and 10,021 grants, 86% of the decisions made that year, not counting withdrawn applications. From January to September 2026 it was 63% of all decisions (see Student visa) [OK0146, YT0001].
 - **Standard Visitor visa:** 37,254 Bangladeshi applications in the year to June 2026, and 17,568 grants, 45% of the decisions made that year; it does not allow work (see Standard Visitor visa) [OK0149, OK0116].
 - **Skilled Worker and Health and Care Worker visas:** 3,091 Bangladeshi applications in the year to June 2026 in the Home Office's 'Worker' category, which includes both visas, and 64% of that year's decisions were grants; needs a certificate of sponsorship from a licensed UK employer (see Care-worker and Skilled Worker visa) [OK0148, OK0083].
 - **Family visas:** 2,069 Bangladeshi applications in the year to June 2026, and 89% of that year's decisions were grants [OK0150].
+- **Seasonal Worker visa:** farm work for up to 6 months. 13 went to Bangladeshis in 2025, and none from January to September 2026 (see Seasonal Worker visa) [YT0005].
 - **Scholarships:** Commonwealth, GREAT and Women in STEM scholarships fund a small number of Bangladeshis for postgraduate study (see Scholarships) [XK0022, XK0072, XK0116].
 - **Asylum after arriving on another visa:** 5,769 Bangladeshi claims in the year to June 2026, 11% granted (see Asylum) [OK0151].
 - **Not a legal route:** crossing the English Channel from Europe; 5 Bangladeshi asylum claimants in the year to June 2026 had come by small boat (see Irregular entry and removal) [OK0153].
 
-BMET (the Bureau of Manpower, Employment and Training, which clears Bangladeshis going abroad for work) recorded 10,383 Bangladeshis going to the UK in 2023 and 3,550 in 2024 [OK0215].
-
-> **Need to know**
-> - How many workers did BMET clear for the UK in 2025 and 2026, and in which jobs?
+BMET (the Bureau of Manpower, Employment and Training, which clears Bangladeshis going abroad for work) recorded 10,383 Bangladeshis going to the UK in 2023 and 3,550 in 2024 [OK0215]. The government's clearance report shows 442 in 2025 and 59 from 1 January to 16 December 2026 [YT0007]. A clearance is permission to leave. It doesn't show who flew.
 
 #### Size
 
@@ -59,7 +71,7 @@ For students, the way in is a university's admission, often through a student-re
 
 Tighter admission, rising tuition fees, the taka's fall against the pound, and higher housing and visa costs in the UK put heavy financial pressure on students, and many now choose other countries, the Sylhet-region student adviser at Global Admission, a UK student-recruitment firm, said in October 2026 [XK0068].
 
-- **Student visa:** £558, plus the immigration health surcharge of £776 a year, plus proof of one year's tuition and £1,171 to £1,529 a month for up to 9 months (see Step 2: Gather the money, English and TB certificate) [OK0006, OK0048, OK0012, OK0013, OK0014].
+- **Student visa:** £558, plus the immigration health surcharge of £776 a year, plus proof of one year's tuition and £1,203 to £1,570 a month for up to 9 months (see Step 2: Gather the money, English and TB certificate) [OK0006, OK0048, OK0012, YT0011]. The fee and the living money are needed at the same time: about Tk 44 to 51 lakh (see What people who went say).
 - **Skilled Worker visa:** £819 for up to 3 years or £1,618 for longer, plus £1,035 a year surcharge and £1,270 in savings [OK0095, OK0096, OK0049, OK0097].
 - **Certificate of sponsorship for a work visa:** issued by the employer, with no fee to the worker; victims of the care-visa fraud reported by the BBC paid from £8,000 to as much as £20,000 for fake ones (see Fake sponsorship certificates) [OK0186, XK0093, XK0101, XK0104, XK0097].
 - **Made-up asylum evidence:** investigators allege the ring raided in October 2026 charged £1,000 to £4,500 per claimant; a BBC investigation reported allegations that one firm charged up to £7,000 for a fake claim (see False asylum stories and the advisers who sell them) [XK0133, XK0140].
@@ -72,8 +84,10 @@ Tighter admission, rising tuition fees, the taka's fall against the pound, and h
 - **Workers:** a Skilled Worker or Health and Care Worker cannot change job or employer without applying to update the visa with a new certificate of sponsorship from the new employer [OK0086, OK0109, OK0110].
 - **Universities:** a university that fails UKVI's test gets a red rating, and serious or repeated failure risks its sponsor licence [OK0131, XK0053].
 
+- **If the sponsor loses its licence:** most workers are normally left 60 calendar days. Care workers and senior care workers aren't cut for that reason, for now (see If your sponsor gives no work or loses its licence) [YT0014, YT0082].
+
 > **Need to know**
-> - How long does a Skilled Worker or care worker whose job ends have before the Home Office cuts their visa, and how often does that happen in practice?
+> - How often does the Home Office cut the visa of a worker whose job ends, and how soon?
 
 ### What goes wrong most, and what people wrongly believe
 
@@ -93,12 +107,75 @@ The reported problems are university offers withdrawn from Bangladeshi students,
 - **The English Channel from Europe:** researchers wrote in May 2024 that many Bangladeshis who reached Italy irregularly tried to cross to the UK [XK0009]. In the year to June 2026, 5 Bangladeshi asylum claimants had come by small boat and 26 hidden in vehicles [OK0153].
 - **Staying on after a refusal or an expired visa:** it ends in removal to Bangladesh and a re-entry ban (see Removal to Bangladesh) [OK0159, OK0139].
 
-## Student visa
+### What people who went say
 
-The student visa is getting harder for Bangladeshis to get, as universities withdraw offers to avoid losing their sponsor licence [XK0053]. In the year to June 2026, 1,635 Bangladeshi student visa applications were refused and 10,021 granted [OK0146]. In the first six months of 2026 the rate reported for Bangladeshi students' visa applications rose to 23.5% from 7.1% a year earlier, the second highest after Pakistan, according to the Financial Times' analysis of Home Office data; across all countries it rose from 2.3% to 10.5% [XK0054, XK0055, XK0056].
+This comes from 19 YouTube videos, 2022 to September 2026, and UK rules as of 17 December 2026. Four people who came as students speak for themselves, and two nursing auxiliaries whose sponsor lost its licence ask for advice. The rest are lawyers, presenters and sellers. They can't show how often things happen.
+
+**What is really open**
+
+- **Study:** 63% of the decisions on Bangladeshi student visas from January to September 2026 were visas [YT0001]. Don't read that as your own chance (see Student visa).
+- **Care worker jobs:** closed from abroad [OK0104]. Anyone selling you one in Bangladesh today is cheating you.
+- **Farm work:** open on paper. Bangladeshis got 13 of the 38,724 farm visas in 2025, and none from January to September 2026 [YT0005, YT0006].
+- **Restaurants:** closed to new people (see Visas not open to Bangladeshis). If a restaurant offers to sell you a sponsorship, it is a trap. The owner then says there is no work, warns a woman who studied there [YT0050].
+- **Trades:** electricians, welders, plumbers, bricklayers and carpenters can be sponsored, if the pay is high enough (see Care-worker and Skilled Worker visa). Very few Bangladeshis get a Skilled Worker visa from abroad: 38 from January to September 2026. In 2025, 347 got it and 1,056 were refused [YT0004].
+
+**What study costs**
+
+- **You need two amounts at the same time: the fee, and the living money in the bank.** For a £16,000 fee outside London that is £26,827, about Tk 44 lakh. For a £17,000 fee in London it is £31,130, about Tk 51 lakh. These are our sums, at Tk 165 to a pound [YT0011, YT0043, YT0046]. What you have already paid the university counts. The living money must stay in the account for 28 days in a row [OK0015].
+- **On top:** £558 for the visa and £1,164 for the health surcharge, about Tk 2.8 lakh, then the flight [OK0006, OK0048, OK0054].
+- A Dhaka consultant, paid by commission, says Tk 27 to 28 lakh is enough for a master's in January 2027 [YT0044, YT0047]. He counts a £14,700 fee, says most universities charge more, and leaves out the living money [YT0108].
+- Many universities now want the whole first-year fee before they give the CAS. Half used to be enough [YT0042].
+- The Home Office may check with your bank [YT0012]. Don't pay anyone to put money in your account: deception means a 10-year ban [OK0139].
+
+**Part-time work can pay for a room and food. Don't count on it for the fees.**
+
+- A student in Birmingham earns £1,015 for 80 hours a month (2026) and lives on about £450 [YT0059, YT0061]. London costs £150 to £200 more [YT0062].
+- Finding work takes a week for some and half a year for others. A couple who came about 2022 found café work in seven days [YT0106]. One woman got her first regular job after six months (2021). Before that she did cash jobs, which she calls illegal [YT0052]. One man still had none at the end of his second month (2025) [YT0065].
+- The same woman paid for the later years of her bachelor's from 20 hours a week and full-time summers. Her family paid the first year, and she says not to come without family money [YT0107, YT0053]. In the couple, the husband's 65 to 70 hours a week paid the fees [YT0056]. Most students can't bring a husband or wife now (see Student visa, Bringing family).
+- More than 20 hours a week in term-time, or self-employed work, breaks your visa [OK0033, OK0035]. Cash jobs count too.
+
+**Two sums for a one-year master's.** These are ours. All the money is borrowed and nothing is sent home. Interest is 24% a year, the most a microcredit NGO may charge [YT0081].
+
+- **Goes well:** you bring Tk 30 lakh, for a £16,000 fee. You find 20 hours a week after two months (our guess), and full-time work the day the course ends. The 18-month Graduate visa costs £2,490 with the surcharge [OK0040, OK0042]. The minimum wage brings about £1,880 a month after tax [YT0066]. If you live on £580 a month, as the Birmingham student's list comes to [YT0061], you are clear after two years and two months, or two years and ten months with interest. On £800 a month (our guess) you aren't clear when the visa ends after two and a half years. With interest you still owe about Tk 21 lakh then.
+- **Goes badly:** you bring Tk 32 lakh, for a £17,000 fee. You have no regular work for six months, then 12 hours a week, in London on £780. Full-time work takes two more months to find (all our guesses). After a year, with the Graduate visa paid, you owe about Tk 45 lakh even without interest. When the Graduate visa ends you still owe about Tk 18 lakh, or Tk 48 lakh with interest.
+- **Worse:** the visa is refused, or you fail the course and get no Graduate visa. The health surcharge comes back if you are refused [YT0079]. The university decides about its fee.
+
+After that you need a new visa, and the job in these sums can't give you one. It pays about £26,400 a year. A sponsor must pay at least £33,400 to someone coming from a Student or Graduate visa, and £41,700 to most others [YT0090, OK0087].
+
+**What we know about people who paid for a care visa.** Nobody who paid tells their own story in these videos. A barrister described two or three people he knew in 2023. They had spent Tk 30 to 40 lakh, and one woman had waited three months for training and was promised only 15 hours' work [YT0067, YT0068, YT0069]. He said such workers also hand over £400 to £500 a month as "tax" [YT0070]. An adviser to a London care association said firms that needed five workers brought 40 or 50 [YT0071]. The Home Office told of the same thing in October 2026: a care worker, nationality not given, paid an agency £20,000, got little or no work, and was told to pay £400 a month to keep her visa [YT0022]. Over 4,400 sponsors, in all kinds of work, lost their licence in the year to June 2026 [YT0023].
+
+**What decides it.** We think it is two things: whether your own family can pay the fee and six months of living without a loan, and whether the job is real. This rests on a few people and on our sums, which are tight even at full legal pay.
+
+**Before you pay**
+
+1. Email the university. Does it take students from your district now? What does it pay back if you get no visa?
+2. Pay only into the university's own account, and only when you have the offer and that answer in writing.
+3. Pay nothing for a job or a certificate of sponsorship. In the UK an agency may not charge you for finding work [YT0098]. An employer who makes you pay for the certificate can lose its licence, and then you can lose your visa [YT0020, YT0014]. If you knowingly buy a job that doesn't exist, you must leave the UK at once [YT0015], and lying in an application means a 10-year ban [OK0139].
+4. Don't marry a stranger for a visa. A marriage made only for a visa is fraud and can end in a 10-year ban [OK0139]. A news channel read out the story of a woman from Sylhet who came this way. She was beaten, then left with no money for rent [YT0077].
+
+**If you are already there**
+
+- **You are in danger:** get to safety and call 999. If you are beaten at home, the helpline in England is 0808 2000 247, free, day and night [YT0038].
+- **No work, no pay, or the sponsor lost its licence:** see If your sponsor gives no work or loses its licence. Look at your job code before you do anything.
+- **You have finished your course:** see Graduate visa. Apply by 31 December 2026 for two years.
+- **You are near 5 years on a work visa:** see Settling after 5 or 10 years.
+- **Before you pay for advice,** check that the adviser is registered [OK0178].
 
 > **Need to know**
-> - Is the Financial Times' 23.5% figure for Bangladeshi students in January-June 2026 a refusal rate or a withdrawal rate? Prothom Alo calls it a withdrawal rate in a report about refusals.
+> - How long after a licence is lost does the 60-day letter come, for people who aren't care workers?
+> - What do universities pay back when they withdraw a CAS?
+> - Does any UK farm scheme still hire in Bangladesh?
+
+## Student visa
+
+The student visa is getting harder for Bangladeshis to get, as universities withdraw offers to avoid losing their sponsor licence [XK0053]. In the year to June 2026, 1,635 Bangladeshi student visa applications were refused and 10,021 granted [OK0146]. In the first six months of 2026, 23.5% of Bangladeshi students' applications were withdrawn, against 7.1% a year earlier: the second highest withdrawal rate after Pakistan. Across all countries it rose from 2.3% to 10.5% [XK0054, XK0055, XK0056, YT0101].
+
+**The newest figures:** from January to September 2026 the UK made 6,376 decisions on Bangladeshi student applications: 63% were visas, 22% refusals and 15% withdrawn [YT0001]. In 2025, 84% were visas [YT0002]. Don't read this as your own chance:
+
+- It counts decisions, not people, and one person can apply twice.
+- It doesn't say which university, course or district, or why an application was withdrawn.
+- It leaves out everyone whose university never gave a CAS.
+- It moves in the year: 55% were visas in January to June 2026 and 68% in July to September [YT0101, YT0102]. The 2026 figures can still change.
 
 **Who can apply:** anyone 16 or over with an unconditional offer from a licensed student sponsor, enough money and enough English [OK0001, OK0011]. A degree-level student aged 18 or over can usually stay up to 5 years; below degree level, up to 2 years [OK0004]. Students cannot claim benefits or be self-employed [OK0008, OK0220].
 
@@ -130,7 +207,7 @@ The University of East Anglia also said it had started withdrawing offers to stu
 
 ### Step 2: Gather the money, English and TB certificate
 
-1. **Money:** hold the first year's tuition (up to 9 months, the amount shown on the CAS) plus £1,529 a month for up to 9 months for a course in London or £1,171 a month elsewhere [OK0012, OK0013, OK0014]. The money must sit in the account for at least 28 days in a row, and the 28-day period must end within 31 days of the visa application [OK0015]. A student with a loan or a sponsor brings a letter from the lender or sponsor [OK0016]. Each partner or child coming too needs £845 a month (London) or £680 a month (elsewhere) on top [OK0030].
+1. **Money:** hold the first year's tuition (up to 9 months, the amount shown on the CAS) plus £1,570 a month for up to 9 months for a course in London or £1,203 a month elsewhere [OK0012, YT0011]. It was £1,529 and £1,171 until late November 2026. With a £16,000 fee outside London that is about Tk 44 lakh at one time, and with a £17,000 fee in London about Tk 51 lakh (see What people who went say). What you have paid the university counts. The account must be yours, your parent's or your partner's [YT0013]. The money must sit in the account for at least 28 days in a row, and the 28-day period must end within 31 days of the visa application [OK0015]. A student with a loan or a sponsor brings a letter from the lender or sponsor [OK0016]. Each partner or child coming too needs £845 a month (London) or £680 a month (elsewhere) on top [OK0030].
 2. **English:** for a degree course, show English at level B2 of the CEFR (Common European Framework of Reference) with a SELT (Secure English Language Test) from an approved provider, or, for a degree taught in English outside the UK, an Ecctis assessment code confirming it [OK0019, OK0018, OK0017]. A university may assess a degree-level student's English itself and ask for a different test [OK0020].
 3. **Tuberculosis (TB) test:** anyone coming for 6 months or more who has lived in Bangladesh needs a chest x-ray at a Home Office-approved clinic; the certificate is valid 6 months [OK0056, OK0057, OK0058]. Approved clinics:
    - **Dhaka:** Green Crescent Health Services, 60 Park Road, Baridhara Diplomatic Zone, no appointment needed, Saturday to Thursday 9am to 5pm, Tk 5,500 at 11 and over, Tk 3,500 under 11 [OK0060, OK0059, OK0062, OK0061]; IOM Migration Health Assessment Center, UN House, 1st floor, House 1, Road 88, Gulshan 2, Sunday to Thursday 8:30am to 5pm, USD 70 (USD 30 under 11) paid in taka [OK0064, OK0065, OK0063, OK0066].
@@ -139,7 +216,7 @@ The University of East Anglia also said it had started withdrawing offers to stu
    - **What to bring:** passport or NID (national identity card), a photocopy of it, the fee and any earlier chest x-ray or TB reports; the fee is not refunded if the visa is refused [OK0069, OK0070].
 
 > **Need to know**
-> - Which Bangladeshi banks' statements does UKVI accept, and does it check them with the bank?
+> - Which Bangladeshi banks' statements does UKVI accept? It may check them with the bank, and refuse the visa if it can't [YT0012].
 
 ### Step 3: Apply for the visa
 
@@ -169,8 +246,9 @@ Since 15 July 2025 Bangladeshi students get an eVisa, a digital record of the vi
 
 1. A full-time degree-level student at a university with a track record of compliance may work up to 20 hours a week in term-time and full time in breaks; below degree level the limit is 10 hours, and other study allows no work [OK0033, OK0034].
 2. Students may not be self-employed, work as entertainers or professional sportspeople, or fill a permanent full-time job [OK0035].
-3. Students may also work in a placement that is an assessed part of the course [XK0162].
-4. A student on a course of 12 months or longer keeps permission for 4 months after the course ends; to stay on, switch to the Graduate visa in that time (see Graduate visa) [OK0036, OK0032].
+3. A student who wants to move into care work inside the UK must first work legally in the job for that sponsor for 3 months, can't bring family, and must do it before 22 July 2028 [OK0105, OK0100, YT0036].
+4. Students may also work in a placement that is an assessed part of the course [XK0162].
+5. A student on a course of 12 months or longer keeps permission for 4 months after the course ends; to stay on, switch to the Graduate visa in that time (see Graduate visa) [OK0036, OK0032].
 
 ### Bringing family
 
@@ -182,7 +260,7 @@ Since 15 July 2025 Bangladeshi students get an eVisa, a digital record of the vi
 
 1. Apply from inside the UK, before the Student visa expires, once the university has told the Home Office the course is complete [OK0038, OK0039, OK0037]. The university must have "Student Sponsor - Track Record" on the register, and you must have studied in the UK at least 12 months (or the whole course if shorter) [OK0046, OK0047].
 2. Pay £937 and the health surcharge: £2,070 for 2 years or £1,552.50 for 18 months [OK0040, OK0041, OK0042].
-3. The visa lasts 2 years if applied for by 31 December 2026, 18 months from 1 January 2027, and 3 years after a PhD [OK0032]. A decision takes about 8 weeks [OK0043].
+3. **31 December 2026 is the last day for 2 years.** Apply on or before it and the visa lasts 2 years. Apply on or after 1 January 2027 and it lasts 18 months [YT0100]. After a PhD it stays 3 years [OK0032]. The day you apply counts, not the day you finished. You can apply only when your university has told the Home Office that you finished [OK0037]. If you have finished and it hasn't, ask the university today. If your course ends in 2027, you get 18 months. A decision takes about 8 weeks [OK0043].
 4. You may work in most jobs, look for work and be self-employed [OK0044]. It cannot be extended; staying on needs a switch to another visa such as the Skilled Worker visa [OK0045].
 
 ### Scholarships
@@ -249,8 +327,20 @@ To work in the UK a worker needs a confirmed job offer from a Home Office-approv
 
 **Who can still come from Bangladesh:**
 
-- **Skilled Worker:** a job in a "higher skilled" occupation, or a "medium skilled" one on the immigration salary list or temporary shortage list, paying at least £41,700 a year or the job's going rate, whichever is higher [OK0089, OK0087]. Bricklayers, roofers and carpenters qualify; construction labourers do not [OK0090]. The job must also pay at least the minimum wage and follow UK working-hours rules, or the visa is refused [OK0088].
+- **Skilled Worker:** a job in a "higher skilled" occupation, or a "medium skilled" one (below degree level) on the official lists, paying at least £41,700 a year or the job's going rate, whichever is higher [OK0089, OK0087]. Until 30 December 2026 those are the immigration salary list and the temporary shortage list. From 1 January 2027 there is only the new shortage list, to 31 July 2028 (see What changes on 31 December 2026 and 1 January 2027) [YT0087, YT0088, YT0037]. Bricklayers, roofers and carpenters qualify; construction labourers do not [OK0090]. The job must also pay at least the minimum wage and follow UK working-hours rules, or the visa is refused [OK0088].
 - **Health and Care Worker:** doctors, nurses and other listed health professionals; care workers and home carers (code 6135) and senior care workers (6136) qualify only when extending, updating or switching inside the UK, and someone switching from another visa must first have worked legally in the job for the sponsor for at least 3 months [OK0104, OK0105]. The salary floor for care roles is £31,300 or the lower going rate [OK0108].
+
+### What changes on 31 December 2026 and 1 January 2027
+
+This is for people with a job offer below degree level. The date that counts is the day the employer issues the certificate of sponsorship, not the day you apply.
+
+- **Still on the new list:** electricians, welders, plumbers, bricklayers, roofers, carpenters, plasterers, painters, floor and wall tilers, and other technical jobs. It runs to 31 July 2028 [YT0037].
+- **The pay goes up** for bricklayers, roofers and carpenters. On the old list £33,400 a year was enough [YT0088, YT0089]. From 1 January they need at least £41,700 or the going rate, like other jobs [OK0087].
+- **Off the list:** car mechanics, air-conditioning installers, steel erectors, stonemasons and nursing auxiliaries. New workers in these jobs need a certificate issued before 31 December 2026 [YT0087, YT0088].
+- **It is for a time only.** Once a job comes off the list, you can't apply again for a visa in that job [YT0097].
+- **No family.** You can't bring a partner or children from abroad in these jobs, except in narrow cases [YT0091].
+
+Don't let anyone hurry you into paying "before the rule changes". A real employer issues the certificate and doesn't charge you for it [YT0020].
 
 ### Step 1: Check the employer and the certificate
 
@@ -279,7 +369,42 @@ To work in the UK a worker needs a confirmed job offer from a Home Office-approv
 
 ### Bringing family
 
-A care worker or senior care worker cannot bring a partner or children from abroad except in narrow cases, such as a child born in the UK [OK0100]. Other Skilled Workers' dependants need £285 for a partner, £315 for the first child and £200 for each other child [OK0101]. After 5 years a Skilled Worker may apply to settle permanently [OK0085].
+In a job below degree level started after 22 July 2025, you can't bring a partner or children from abroad, except in narrow cases such as a child born in the UK [YT0091]. That covers the trades on the shortage list. A care worker or senior care worker cannot bring a partner or children from abroad except in narrow cases, such as a child born in the UK [OK0100]. The family of other Skilled Workers need £285 for a partner, £315 for the first child and £200 for each other child [OK0101].
+
+### Settling after 5 or 10 years
+
+**Until 26 January 2027** a Skilled Worker or Health and Care Worker can apply to settle after 5 years [OK0085]. **From 27 January 2027** it is normally 10 years [YT0031, YT0033].
+
+1. **You have finished 5 years, or will by about 23 February 2027:** see a registered adviser this month. You can apply up to 28 days before the 5 years are complete [YT0092]. An application made by 26 January 2027 should be decided by the old rules [YT0093].
+2. **It stays 5 years for:**
+   - people paid at least £50,271 a year by their sponsor [YT0032];
+   - people in listed public service jobs at degree level, such as nurses [YT0096];
+   - care workers who applied before 12 May 2025, if their pay is £25,000 a year and they really earned that from the sponsor in the last 12 months [YT0034].
+3. **You get one chance** under the £50,271 and care-worker rules. If you hold a visa on 27 January 2027 and finish the 5 years before it ends, apply before it ends [YT0095]. Otherwise you have 28 days after finishing [YT0035].
+4. **The sponsor must still have its licence** when the decision is made, and must still need you [YT0094]. If yours has lost it, find a new sponsor first.
+
+### If your sponsor gives no work or loses its licence
+
+**If you are in danger,** get to safety and call 999. If your passport or pay is held, or you are made to pay to keep your visa, call the Modern Slavery Helpline, 08000 121 700 [YT0039], or the Fair Work Agency, 0800 432 0804. That call is free, Monday to Friday 9am to 5pm, and they can get an interpreter [YT0024]. They don't tell the employer who you are [YT0026]. If the Home Office recognises you as a victim of modern slavery, you can work for anyone until your visa ends [YT0021]. Wait for that in writing.
+
+**The sponsor gives you no work.** Don't just leave. It must report you after more than 10 working days away without permission [YT0019], and a visa can be ended at once if you stop work with no good reason [YT0085]. Keep your contract and pay slips, and look for a new sponsor now (see Changing employer).
+
+**The sponsor loses its licence.** First look at the job code on your certificate of sponsorship.
+
+- **Care worker or senior care worker (6135, 6136, or the old 6145, 6146):** since September 2026 the Home Office doesn't cut your visa only because your sponsor lost its licence [YT0082]. The rule is temporary. It doesn't protect you if there is another reason, such as a job you knew was false [YT0083, YT0015]. Your visa still ends on its own date, and you still need a new sponsor. Start now.
+- **Any other code, including nursing auxiliary (6131):** you normally get a letter that leaves you 60 calendar days [YT0014]. If your visa has 60 days or less left, it just ends on its own date. Nobody makes it longer [YT0104].
+
+Then, step by step:
+
+1. **No letter yet:** look for a new sponsor today, and read your email and spam folder every day. The 60 days start the day the email is sent, not the day you open it [YT0086]. You can't live on another job meanwhile: the extra 20 hours are only for people still doing their sponsored job [YT0080].
+2. **The letter has come:** find the end date in it. Before that date you must have applied for a visa you qualify for. A job offer alone isn't enough [YT0016]. If your family's visas were cut too, they must also apply by then [YT0076]. One adviser says that if you get a new visa before any letter comes, the family keep theirs [YT0109]. Ask a registered adviser.
+3. **Care workers in England** can get free help to find a sponsor. Email the team for your region, with your name, address, phone number and the name of your sponsor [YT0028]. London: london.internationalrecruits@camden.gov.uk [YT0029]. West Midlands, with Birmingham: info@revoked.support [YT0105]. The other regions are in the table on the same page. The page is from May 2025, and the money for the help runs to March 2027 [YT0030].
+4. **You can't apply in time:** leave before the end date. If you are already late, leaving by yourself and paying your own ticket is much better than being removed. Up to 30 days late is ignored. Later means a 12-month ban [OK0141, OK0139]. If you stay, you can be detained and removed, and refused a visa for 10 years [YT0017]. An asylum claim that isn't true doesn't fix it (see False asylum stories and the advisers who sell them).
+
+**You have the visa but are still in Bangladesh.** If the sponsor loses its licence before you travel, your visa is cancelled [YT0018]. If you are still waiting for a decision, you are refused [YT0103]. Look for the company in the register of licensed sponsors on the day you buy the ticket, and again before you fly (see Step 1: Check the employer and the certificate).
+
+> **Need to know**
+> - How long after a licence is lost does the 60-day letter come, for people who aren't care workers?
 
 ### Fake sponsorship certificates
 
@@ -291,9 +416,22 @@ In 2024 the BBC found that brokers acting as recruitment agents sold fake work-v
 
 Victims who tried to stay on legally now risk being sent home [XK0105]. Most did not go to the police for fear of the Home Office, said Luke Piper, head of immigration at the Work Rights Centre; many went instead to Sikh gurdwaras in the West Midlands, whose members recovered money for some [XK0106, XK0107].
 
+## Seasonal Worker visa
+
+A visa for farm work: picking fruit, vegetables or flowers for up to 6 months, or poultry work from 2 October to 31 December [YT0008]. Bangladeshis hardly get it. They got 40 in 2024, 13 in 2025 (14 were refused) and none from January to September 2026 [YT0005]. All nationalities together got 38,724 in 2025 [YT0006].
+
+- You need a certificate of sponsorship from a UK sponsor, which can't charge you for it [YT0020]. The visa costs £340 [YT0010].
+- You can't change to a permanent job, take a second job or bring family [YT0009].
+
+If someone in Bangladesh sells you this visa, be very careful. Ask which UK sponsor will issue the certificate, find it in the register of licensed sponsors, and write to it yourself before you pay anyone.
+
+> **Need to know**
+> - Does any UK farm scheme still hire in Bangladesh, and through whom?
+
 ## Visas not open to Bangladeshis
 
 - **Care worker or senior care worker visa from abroad:** closed since 22 July 2025 [OK0104, OK0156].
+- **Restaurant work:** cooks, waiters and kitchen helpers can't be sponsored at all [YT0041]. Chefs and restaurant managers can't get a first work visa, from Bangladesh or from inside the UK. They are below degree level, and they aren't on today's lists or on the one that starts on 1 January 2027 [YT0040, YT0110, YT0087, YT0037].
 
 ### Visa brake
 
@@ -304,7 +442,7 @@ Since 26 March 2026 the UK refuses all Student visas from outside the UK for nat
 Asylum claims by Bangladeshis rose from 4,483 in 2022 to 7,225 in 2024 and 6,419 in 2025 [OK0152]. Of the 5,769 Bangladeshis who claimed in the year to June 2026, 4,789 had held a visa or other permission first: 1,083 a study visa, 3,113 a work visa and 497 a visitor visa [OK0153, OK0154]. Of 8,657 Bangladeshis who got a first decision that year, 822 were granted and 7,835 refused; the Home Office's grant rate, counted by case (main applicants only), was 11% [OK0151]. Refused claimants are returned to Bangladesh under the May 2024 agreement (see Removal to Bangladesh) [OK0159]. For claims built on a false story, and the UK's penalties for asylum fraud, see "Asylum claims built on a false story" in the Illegal routes doc.
 
 1. **Claiming:** claim on arrival or as soon as you fear return; a late claim is more likely to be refused [OK0162]. From inside the UK, call the asylum registration appointment line to book a screening interview; the claim is registered only once screening is done [OK0163, OK0164].
-2. **While waiting:** no work, unless the claim has waited over 12 months through no fault of yours, and then only in jobs on the Immigration Salary List; apply free on form PTW1 to the Home Office's Permission to Work Team (AsylumPTW@homeoffice.gov.uk) [OK0165, OK0171, OK0172, OK0174]. Someone who claims while a work visa is still valid usually keeps the right to work; claiming after it expired ends it [OK0173]. A destitute claimant can get housing, chosen by the Home Office and unlikely to be in London, and £49.18 a week per person on a debit card [OK0176, OK0175]. Migrant Help UK answers free on 0808 801 0503, Monday to Friday 8am to 8pm, with a 24-hour emergency line [OK0177].
+2. **While waiting:** no work, unless the claim has waited over 12 months through no fault of yours, and then only in jobs at degree level or above on the skilled occupations list, not self-employed; apply free on form PTW1 to the Home Office's Permission to Work Team (AsylumPTW@homeoffice.gov.uk) [OK0165, OK0171, YT0099, OK0174]. Someone who claims while a work visa is still valid usually keeps the right to work; claiming after it expired ends it [OK0173]. A destitute claimant can get housing, chosen by the Home Office and unlikely to be in London, and £49.18 a week per person on a debit card [OK0176, OK0175]. Migrant Help UK answers free on 0808 801 0503, Monday to Friday 8am to 8pm, with a 24-hour emergency line [OK0177].
 3. **If granted:** people who claimed from 2 March 2026 get 30 months' permission and must apply to renew within 28 days of expiry if they still need protection; earlier claimants get 5 years [OK0166, OK0167, OK0168].
 4. **If refused:** leave, appeal within the time allowed, or face detention without warning and removal [OK0169]. A claim may not be considered at all if the person passed through a safe third country [OK0170].
 

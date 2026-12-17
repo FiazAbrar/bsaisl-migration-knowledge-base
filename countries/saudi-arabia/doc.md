@@ -10,6 +10,8 @@ Tk is the Bangladeshi taka (1 lakh is Tk 100,000), SR the Saudi riyal and USD th
 
 Saudi Arabia takes two of every three Bangladeshis who go abroad for work, though 2026 departures are 45% down on 2025 [E0129]. In 2026 the war reached Saudi Arabia: missiles and drones hit a labour camp, Aramco oil sites and the Riyadh and Dammam airports, killing and injuring Bangladeshis, and Dhaka-Riyadh flights are suspended (see Current situation) [SP0641, SP0779, SP0794, SP0520, SH0007]. Every work visa belongs to a Saudi sponsor (kafil, কফিল), who can sell it, and it reaches the village through agents and brokers at several times its price [SB0007]. A man pays Tk 3.5-5 lakh or more, most often Tk 4-5 lakh, mostly borrowed, against a legal maximum of Tk 1.65 lakh [SJ0004, SB0024, SJ0025, A0013, KR0001]. A cleaner or labourer earns SR 500-1,200 a month (Tk 16,500-40,000) [SJ0007, SL0033]. The sponsor holds the iqama (আকামা, the residence card), and a visa sold for a job that doesn't exist (a "free visa") leaves the worker without an iqama, work or pay [E0128]. A woman going as a domestic worker should pay nothing, yet none of the returnee women IOM interviewed in 2020 had gone free [D0059, SI0030].
 
+**Two dates are close.** The Saudi labour ministry's time to correct a work permit that expired over 12 months ago, or was never issued over 6 months after joining the firm, ends on 31 December 2026 [YT0110]; this is not an amnesty for workers, and a company worker whose permit or iqama has expired can already move to a new employer without his employer's consent [C0055] (what to do now: see Amnesties and grace periods). On 21 January 2027 small firms' levy exemption ends, so a cheap iqama under a small sponsor may cost far more (see The iqama: the employer's bill) [YT0112].
+
 ### Is it open now, and who can go?
 
 Open as of 7 November 2026, but disrupted (see Current situation), and still the largest destination [E0129]. A man can go on a visa for a named job, and usually needs a Saudi skill certificate; a woman can go as a domestic worker, and needs none [SM0036, D0161]. Ages: see Who qualifies.
@@ -111,15 +113,14 @@ A visa also names a profession (মিহনা, the job title on the visa): a m
 Men must be 21 to 60, women going as domestic workers 25 to 45 [SH0001, D0039]. Most men going for labouring jobs need the skill test, the Skills Verification Program (SVP, run by Takamol): it is compulsory only for trades Takamol has listed, 108 by late 2026, but the list includes street, hospital, office and roof cleaners, load-and-unload workers and construction workers; domestic workers don't need it [SM0036, SM0037, SM0038, D0161]. When BMET and Takamol for Business Services signed the agreement to run the SVP in Bangladesh on 27 September 2022, workers could take the test in Bangladesh in 29 occupations [SP0003, SP0004]. In December 2024 tests were held in Bangladesh in 33 occupations, and the embassy's chargé d'affaires urged workers to train in a trade at a Technical Training Centre (TTC, the government's trade schools) and come with a skills certificate [SP0160, SP0161]. On 30 January 2025 Bangladesh invited Saudi authorities to inspect its TTCs and consider recognising the skills of some, and Saudi Arabia agreed to a possible evaluation [SP0216]. How to take the test: Work visa: company worker, Step 3 [A0058]. The Saudi embassy in Dhaka's 2019 rules also set higher minimum ages for some trades (industrial tailor 30, barber 35, garment shop worker 40), and drivers need a valid licence [SH0001, SH0003, SH0005]. Saudisation (reserving jobs for Saudis) closes some trades: housing supervisor became Saudi-only in 2026, and firms must give Saudis 60% of sales and marketing jobs [E0124, E0125].
 
 > **Need to know**
-> - Does a farm worker visa need the SVP certificate?
-> - Does a shepherd visa need the SVP certificate?
+> - Does a farm worker or shepherd visa need the SVP certificate? Neither is on BMET's early 2026 list of tests held in Bangladesh, which doesn't prove no test is needed [YT0105].
 > - Does a private driver visa need the SVP certificate?
 > - Does the Saudi embassy in Dhaka still apply its 2019 minimum-age rules?
 > - Has Saudi Arabia recognised the certificates of any TTC?
 
 #### Size
 
-In 2025, 755,194 Bangladeshis went to Saudi Arabia for work; Qatar came next with 107,598 [SB0017]. From January to 17 October 2026, 315,935 went, 45% fewer than a year before [E0129].
+In 2025, 755,194 Bangladeshis went to Saudi Arabia for work; Qatar came next with 107,598 [SB0017]. From January to 17 October 2026, 315,935 went, 45% fewer than a year before [E0129]. From 1 January to 16 December 2026, 375,161 were cleared to go [YT0122].
 
 **Departures by year:**
 - Fiscal 2022-23: nearly 4.5 lakh of the 11,25,833 workers who went abroad, the most to any country, by the expatriates' welfare ministry's count [SP0068].
@@ -290,6 +291,8 @@ Each year a company worker's iqama costs the employer SR 9,150-10,350, plus comp
 - expat levy: SR 800 a month (SR 700 for each foreign worker up to the number of Saudis in the firm);
 - health insurance.
 
+**A date to watch: 21 January 2027.** Firms of nine people or fewer, with an owner who works there full time, have paid no levy for up to two foreign workers, or four if they also employ another Saudi (see "Rules for a load-unload visa" in the Jobs abroad guide). Qiwa says this ends on 21 January 2027, and permits are charged by the day for the time after it, even if renewed earlier [YT0112, YT0113]. We found no extension as of 17 December 2026. By law the firm owes the levy, not you [C0020]. Ask your sponsor before then, in a message you can keep, who will pay. If he says you must, call 19911 or the embassy's free line, 8001000125 [B0109, E0024].
+
 Every item is the employer's cost, and nothing may be deducted from wages for it [C0020, C0014]. If you are asked to pay any of it, complain to the labour ministry on 19911 (see If you aren't paid) [B0109]. In practice some small kafils and supply companies deduct the iqama and health-insurance cost from wages [SM0033]. The work permit and levy can be renewed for 3, 6, 9 or 12 months at a time [SM0024]: that is how a kafil hands a worker a 3-month iqama and comes back for money every quarter [A0080]. Check the expiry date yourself on Absher, the interior ministry's app [SM0040]. Absher Business, the interior ministry's business platform, raised its fees for seven services, Prothom Alo reported in January 2025; Absher said on X that the fees apply to services taken through Absher Business and are not part of the annual packages employers pay for [SQ0013, SQ0014, SQ0015]:
 - re-entry visa, or extending an exit: SR 103.5;
 - iqama renewal or a new iqama: SR 51.75;
@@ -308,7 +311,7 @@ On a free visa the worker pays the whole iqama renewal himself, SR 8,000-12,000 
 
 #### What the job pays
 
-What workers say about pay, hours and who they really worked for, and how long the money takes to come back: see "Cleaning work in Saudi Arabia" and "Warehouse, packing and shop-floor work in Saudi Arabia" in the Jobs abroad guide.
+What workers say about pay, hours and who they really worked for, and how long the money takes to come back: see "Cleaning work in Saudi Arabia" and "Warehouse, packing and shop-floor work in Saudi Arabia" in the Jobs abroad guide. For restaurants, petrol pumps, herding, building and driving: see What people who went say.
 
 Nearly 80% of those going are cleaners, loaders and other low-skilled workers on SR 800-1,000 by recruiters' account, and cleaners promised SR 1,000-1,200 often get no more than SR 500 [SJ0008, SJ0007, SL0033]. Foreign Minister Hasan Mahmud told parliament on 1 July 2024 that West Asia is the source of 60% of Bangladesh's remittances and that about 60% of the Bangladeshi workers employed there are semi-skilled or unskilled [SP0084]. Saudi Arabia sets no minimum wage for foreign workers; the contract wage is what counts [C0092]. Monthly wages in BMET's 2025 permission letters [SJ0012, SJ0003, SJ0002]:
 - kitchen workers: SR 800 plus SR 200 for food;
@@ -316,7 +319,7 @@ Nearly 80% of those going are cleaners, loaders and other low-skilled workers on
 - carpenters, masons, steel fixers, electricians and painters: SR 1,200 plus SR 300 for food;
 - heavy equipment operators: SR 1,500.
 
-New house drivers get about SR 1,500-1,800 [D0077]. A writer from King Saud University in Riyadh wrote in December 2024 that most Bangladeshis in Saudi Arabia are seen doing low-level work because they lack Arabic, while Indian and Pakistani workers with Arabic are hired for office jobs [SP0154, SP0155, SP0156].
+New house drivers get about SR 1,500-1,800, one guide says [D0077]; a presenter there said SR 1,200-1,500 in May 2026 [YT0062]. A writer from King Saud University in Riyadh wrote in December 2024 that most Bangladeshis in Saudi Arabia are seen doing low-level work because they lack Arabic, while Indian and Pakistani workers with Arabic are hired for office jobs [SP0154, SP0155, SP0156].
 
 #### What it costs to live
 
@@ -362,8 +365,9 @@ Officially you pay nothing: the new employer pays the government transfer fee, S
 
 The Labour Law covers expatriate workers in private companies [SK0005]. It excludes domestic workers and those counted as such, and agricultural workers [SK0001, SK0002]. Domestic workers, including house drivers, gardeners and cooks, come under the Domestic Workers Regulation (Work visa: domestic worker) [D0023], and can move without consent only in listed cases, such as 3 months' unpaid wages or no iqama in time [D0031]. Moves with everyone's agreement (to a company job only in the first year): see Domestic worker to another household, and Domestic worker to a company job.
 
+A farm worker or herder who works for a person, not a firm, comes under the Regulations for Agricultural Workers, Private Shepherds, and Those in Similar Positions, published in February 2025 [YT0088, YT0125]. The employer pays recruitment and the iqama [YT0089], and may not keep your passport [YT0114]. Work is 8 hours a day, with extra pay for more [YT0091], a weekly rest day [YT0092], room, and food or money for it [YT0093]. For every two years you get 30 days' paid leave and a ticket home [YT0094]. A contract counts even if it isn't written [YT0115]. You may leave without notice if the employer breaks his duties, is cruel or gives you other work [YT0095]; go home without a good reason and you pay your own ticket [YT0116]. You may not work for anyone else [YT0096]. You can complain to the labour ministry [YT0097].
+
 > **Need to know**
-> - Which regulation covers Bangladeshi farm workers and shepherds?
 > - Can a farm worker or shepherd change employer without consent?
 
 #### Your passport
@@ -372,7 +376,7 @@ Your employer may not keep it (see Your rights at work, Your passport) [C0022].
 
 #### Huroob (হুরুব), or "absent from work"
 
-Huroob is the employer's report on Qiwa that you stopped coming to work. An employer can file it only if your contract isn't recorded on Qiwa [C0062], and for a company worker the report can't be withdrawn [C0064]. Kafils answer workers who protest about money or the iqama with huroob [SL0036], and in 2022 workers reported employers filing false reports and demanding bribes to withdraw them [C0114]. Left unresolved, it makes you illegal and brings a 3 to 5 year re-entry ban [C0067, E0057]. The deadline and what to do: see "If your employer reports you absent (huroob)".
+Huroob is the employer's report on Qiwa that you stopped coming to work. An employer can file it only if your contract isn't recorded on Qiwa [C0062], and for a company worker the report can't be withdrawn [C0064]. Kafils answer workers who protest about money or the iqama with huroob [SL0036], and in 2022 workers reported employers filing false reports and demanding bribes to withdraw them [C0114]. Left unresolved, it makes you illegal and brings a 3 to 5 year re-entry ban [C0067, E0057]. A company worker has 60 days to act: with over 12 months in Saudi Arabia he can move to a new employer; with less he can only leave [C0063]. A household worker doesn't have those 60 days [SK0021, D0036], and for farm workers and herders we found no rule. What to do: see "If your employer reports you absent (huroob)".
 
 > **Need to know**
 > - What does a worker pay in 2026 to have a huroob report lifted?
@@ -380,7 +384,12 @@ Huroob is the employer's report on Qiwa that you stopped coming to work. An empl
 
 #### An expired iqama
 
-You are undocumented: no bank, money transfer or SIM, and detention and deportation if stopped [B0132]. The passports directorate fined a failure to renew SR 500, then SR 1,000, then deported (2019) [SK0018]. An expired iqama also lets you change employer without consent, if a new employer takes you [C0055]. Getting home: see Going home without valid papers.
+You are undocumented: no bank, money transfer or SIM, and detention and deportation if stopped [B0132]. The passports directorate fined a failure to renew SR 500, then SR 1,000, then deported (2019) [SK0018]. What you can do:
+
+- **Make the employer renew it.** It is his job and his bill [C0020]: complain on 19911 [B0109]. If the work permit expired over 12 months ago, act before 31 December 2026 (see Amnesties and grace periods) [YT0110].
+- **Company worker:** you can move to a new employer without consent, if one takes you [C0055].
+- **Household worker:** if it isn't renewed within 30 days, the ministry can move you without your employer's consent [D0031, D0034].
+- **Going home:** you can't issue your own final exit without a valid iqama [C0165], so the way home is the Special Exit Programme (see Going home without valid papers) [E0027].
 
 ### What goes wrong most, and what people wrongly believe
 
@@ -410,7 +419,7 @@ Other problems officials and organisations have named, oldest first:
 
 #### Irregular routes and how they end
 
-Irregular status can end in a raid: those detained usually spend one to two weeks in a deportation centre and land in Dhaka with almost nothing [SG0032, SG0033], then face a re-entry ban [E0057], and irregular returnees get no Welfare Board benefits [E0092]. Saudi Arabia tops the countries from which workers return empty-handed without a passport, Prothom Alo reported in January 2025, amid complaints of workers not getting work as contracted, becoming illegal, and being detained by Saudi police and sent home [SP0183]. There are ways out without a raid: the embassy's Special Exit Programme, grace periods, and, until the end of 2026, an employer regularising an expired permit (see Going home without valid papers) [E0026, E0087, G0014].
+Irregular status can end in a raid: those detained usually spend one to two weeks in a deportation centre and land in Dhaka with almost nothing [SG0032, SG0033], then face a re-entry ban [E0057], and irregular returnees get no Welfare Board benefits [E0092]. Saudi Arabia tops the countries from which workers return empty-handed without a passport, Prothom Alo reported in January 2025, amid complaints of workers not getting work as contracted, becoming illegal, and being detained by Saudi police and sent home [SP0183]. There are ways out without a raid: the embassy's Special Exit Programme, grace periods, and, until 31 December 2026, an employer regularising a work permit expired over 12 months (see Amnesties and grace periods) [E0026, E0087, YT0110, G0014].
 
 Workers fall out of status in four ways:
 - a free visa with no real job [A0081];
@@ -443,6 +452,84 @@ A fire at midday on Sunday 9 August 2026 at a sofa-making factory in Riyadh kill
 
 > **Need to know**
 > - Can the family of a worker who died without a valid iqama claim the Welfare Board's death grant and insurance (see What the family can claim)?
+
+### What people who went say
+
+From 22 YouTube videos. About a dozen men tell of their own work, filmed 2021 to 2025; none says he arrived in 2026. The rest are presenters. It shows what can happen, not how often. For loading, house work, cleaning, warehouses and shops, see the Jobs abroad guide. "1,000 taka" there usually means SR 1,000.
+
+**What they paid and found**
+
+- **A restaurant chain and a petrol pump company:** two men paid Tk 3.7 lakh (2025) [YT0001] and Tk 4.7 lakh (2021) [YT0020], and got the jobs they were sold [YT0107, YT0021].
+- **Desert work:** a broker took Tk 4 lakh from a man who doesn't name his job (2023), and promised an air-conditioned room in a company of 4,000 people [YT0038, YT0039]. He found camels and dogs [YT0041]. His employer had taken nothing, he says [YT0040].
+- **Herding:** one man is paid every month, but lives alone [YT0031, YT0035]. He says they work you day and night for about three months, until your iqama (আকামা, residence card) is made [YT0033].
+- **Food delivery:** some firms rent their app account to free-visa men. Don't do it: by a 2024 rule, foreigners may deliver only through a licensed transport company [YT0098].
+
+**Pay and hours**
+
+| Job | Hours a day | Pay a month |
+|---|---|---|
+| Restaurant chain, new | 9 | SR 1,000 [YT0002, YT0003] |
+| The same man, a year and a half on | about 13, every day: over the legal 12 | SR 2,200 with overtime [YT0006, YT0007, YT0118] |
+| Restaurant chains, another worker (2025) | 8, and 4 overtime | SR 1,400 to 2,000 [YT0015, YT0018] |
+| Petrol pump (2021) | 12 | SR 1,000, own food [YT0022, YT0023, YT0024] |
+| Herder (2024) | 8 to 11 am, 3 pm to evening, feeding, and watering fields at night [YT0108, YT0117] | SR 1,000 and food [YT0030, YT0037] |
+| Building, new (a presenter) | 8 to 10 | SR 1,000 to 1,200 [YT0049, YT0050] |
+| House driver, new (a presenter, 2026) | on call, morning to night | SR 1,200 to 1,500, own food [YT0062, YT0063, YT0065] |
+
+Owner-run restaurants usually give no day off, the second restaurant worker says [YT0017]. A company worker may work 12 hours a day at most, overtime included (see Your rights at work, Hours, rest and leave). For a herder it is 8, and more must be paid extra [YT0091]. For a house driver it is 10 [D0004].
+
+**Who pays the iqama each year**
+
+- **By law, always the employer** (see The iqama: the employer's bill), for farm and herding work too [YT0089].
+- **On a free visa, or in "your own" barber shop, in practice you.** A barber said in 2023 that it cost SR 1,200 to 1,400 if the sponsor has up to four men, and SR 9,000 or more if he has five [YT0056, YT0057, YT0058]. The low price fits a discount for small firms that ends on 21 January 2027 [YT0112]: don't pay for a year ahead on the old price. Running a shop in a Saudi's name is a serious crime (see Irregular routes and how they end).
+
+**Two men at one pump (one video, 2021).** One was hired by the pump company. He gets SR 1,000 for 12 hours, with room and ticket home paid [YT0022, YT0023, YT0024]. The other is there illegally: his visa is for a private house [YT0028]. A household worker who works for anyone else can be fined up to SR 2,000, banned from work, or both [D0020], and deported if caught [C0131]. He gets SR 1,900, but pays his own iqama and ticket, and says he has no guarantee of staying [YT0025, YT0026, YT0027]. He had been there four months, so we don't know how it ended [YT0120]. Don't copy him: since February 2026 a firm that employs men illegally can be fined up to SR 100,000 [RC0034].
+
+**Two sums.** SR 1 is Tk 33. Interest is 24% a year, the most a microcredit NGO may charge [YT0106].
+
+- **Goes well:** you pay Tk 4.5 lakh, wait one month (our guess), then earn what the restaurant man first earned, with one hour's overtime on 26 days (our guess; he got two at most): SR 1,143 [YT0002, YT0004]. The room is the employer's to give [C0014]. Food is SR 400 (our guess; he pays about SR 300 [YT0008]) and phone SR 75 [SM0008]. About Tk 22,000 a month is left. The debt takes about 23 months, or 30 with interest, if your family gets nothing. If they need Tk 15,000 a month (our guess), it takes over five years, and with interest it is never paid. He did better: he paid less, his pay rose, and he says he cleared it in almost a year [YT0009].
+- **Goes badly:** you pay Tk 5 lakh for a free visa and sit four months without work [YT0073]. Then you find helper work at SR 1,500, outside your sponsor, which is illegal: you can be fined and deported [YT0051, RA0009, D0030]. Living costs at least SR 1,450 [SM0008], and the iqama SR 8,000 a year [SM0013]. You fall about SR 620 behind every month. The debt is never paid.
+
+**What decides it.** We think it is whether the company on your visa has work for you and pays your iqama. A trade raises your pay, but it doesn't fix a visa with no job behind it. This rests on few men. No electrician or plumber told his story. Few were cleared under those names: electricians 382 in 2025 and 87 in 2026, plumbers 295 and 81 [YT0102, YT0103, YT0104]. Some may go under other job names.
+
+**Before you pay**
+
+1. Does the company itself interview you, or only an agent?
+2. Does the visa show that company and your real job (see Step 7: Check the visa yourself)?
+3. How many months is the first iqama, and who pays the next? Three months is a warning.
+4. Is the job on BMET's skill test list? Builder, electrician, plumber, barber, driver and kitchen worker are (see Step 3: Pass the skill test) [YT0105, YT0109]. Herder, farm worker and crane operator aren't, which doesn't prove no test is needed [YT0105].
+5. Is it a crane visa? People cleared as crane operators went from 59 in 2025 to 4,877 in 2026, half of them in August and September; since October it is about 150 a month or fewer [YT0101, YT0121]. We don't know why, or what work they found. If you can't drive a crane, don't take one: you may work only in the job on your papers.
+6. Is the price near the legal maximum, Tk 1.65 lakh in all [A0013]? Pay most of it only after the visa and BMET clearance (see When to pay, when to fly, and Hajj-season pauses).
+
+**If you are already there.** What you can do depends on your visa.
+
+*Company worker*
+
+- **No iqama yet:** it is due within 90 days of landing [B0108]. Call the embassy's free line, 8001000125, before then. After that you are illegal: complain on 19911 [B0109], and look for a new employer. You don't need your sponsor's consent (see If you want to change employer) [C0055].
+- **Iqama expired:** you can be detained and deported [B0132]. Make your employer renew it, or move to a new one without his consent (see An expired iqama) [C0020, C0055]. If the work permit expired over 12 months ago, or was still not made over 6 months after you joined, act before 31 December 2026 (see Amnesties and grace periods) [YT0110].
+- **Reported absent (huroob, হুরুব):** you have 60 days. With over 12 months there, you can move to a new employer. With less, you can only leave, and your own final exit needs a valid iqama (see If your employer reports you absent (huroob)) [C0063, C0165].
+
+*House driver or other household worker*
+
+- **No iqama, or not renewed, within 30 days:** the ministry can move you without your employer's consent (see Work visa: domestic worker, If something goes wrong) [D0031].
+- **Reported absent:** those 60 days aren't for you. Your employer can withdraw the report within 15 days; after that it is final [D0036]. Call the embassy at once.
+
+*Herder or farm worker for one man*
+
+- **He doesn't pay, is cruel or gives you other work:** you may leave without notice and keep your rights [YT0095] (see Which law covers you). First call the embassy, and complain on 19911 [YT0097], so that you have proof if he reports you absent. If you aren't safe, leave first, then call.
+- **Reported absent:** we found no rule on this. Call the embassy at once.
+
+*Anyone*
+
+- **Paid for a renewal:** check on Absher that the date changed and that you aren't reported absent. One man paid his sponsor SR 6,250 on the 12th and was reported on the 17th. He learned it at a police checkpoint, was held 11 days and sent home [YT0079, YT0080, YT0081, YT0082, YT0119].
+- **Nobody takes you:** use the embassy's Special Exit Programme, unless you are wanted or have a police or court case [E0028]. It can take six or seven months, a presenter said in July 2025 [YT0075]. If your sponsor is on the Jeddah side, call 8002440051 (see Going home without valid papers).
+- **Unpaid:** claim (see If you aren't paid), and leave copies of your proof with someone at home. One man owed SR 58,000, 29 months' pay, says he was sent home with his case still open [YT0083, YT0084].
+- **In danger:** get to safety, then call the police, 911 or 999 (see Contacts).
+
+> **Need to know**
+> - What do electricians, plumbers and masons with a real company job earn in 2026?
+> - Can a herder use the Special Exit Programme, and what can he do if he is reported absent?
+> - What does a barber on a salary get a month?
 
 ## Work visa: company worker
 
@@ -691,13 +778,13 @@ Some are free visas or household visas with no real job (2020, 2025) [SH0024, RA
 
 *The iqama traps.* By law the employer gets and pays for your iqama within 90 days of arrival, and a late one costs the employer a SR 500 fine, not you [B0108, RC0033, C0020]. On a bought visa it rarely works that way. A three-month iqama is legal, but it is the classic sign of a free visa: if no job turns up before it runs out, you are illegal [RC0059, A0080]. Nine men from Gurudaspur, Natore, each paid a villager settled in Saudi Arabia Tk 4-5 lakh; two years later none had an iqama, and his wife said it was because they hadn't paid extra for it [RC0051, RC0052]. In May 2025 the uncle of Sajib, of Talson, Adamdighi, Bogura, said the company that Motiur Rahman, a manpower trader from Raninagar, Naogaon, had sent Sajib to had still not given him an iqama, and that Motiur had promised one and kept making excuses; family sources told Prothom Alo that Sajib had gone two years earlier and got no iqama because of problems with his papers, while Sajib's father said the next day that he had sent him 40 days earlier (see The village end) [SP0329, SP0330, SP0331, SP0334]. On a free visa the kafil passes the levy and iqama fee to you (see "What you pay, and what you earn and keep", On a free visa you pay it yourself) [SM0022, SG0054]. In 2026 kafils took SR 16,000-18,000 a year for making and renewing the iqama [RA0023]; one 2025 account puts the yearly cut, called faida (ফায়দা), at SR 10,000-12,000 on average, rising as the years go on [RA0027]. Anything above the levy and fees, or any levy demanded from a company worker, is the sponsor's cut. Brokers have sold a "one-year" iqama for SR 5,000 and handed over a three-month one [RA0024]. One worker flown home from a Saudi jail in November 2026 had paid a middleman Tk 3.7 lakh for an iqama that was never made [RC0056].
 
-*The sponsor's weapons:* working for anyone but the sponsor breaks Article 39 of the Labour Law, a SR 10,000 fine and deportation for the worker the first time [RA0009, D0030]; since February 2026 a business that lets its workers work for others faces up to SR 100,000 [RC0034]. So a sponsor whose worker is caught outside reports him absent (huroob), and one worker-writer described kafils filing theft cases, sometimes for over a crore taka, which stop the worker going home [RC0035]. Don't sign or thumbprint blank or unexplained papers for the kafil [RC0036].
+*The sponsor's weapons:* working for anyone but the sponsor breaks Article 39 of the Labour Law, a SR 10,000 fine and deportation for the worker the first time [RA0009, D0030] (a household worker isn't under that law: a fine up to SR 2,000, a ban on working in Saudi Arabia, or both [SK0001, D0020]); since February 2026 a business that lets its workers work for others faces up to SR 100,000 [RC0034]. So a sponsor whose worker is caught outside reports him absent (huroob), and one worker-writer described kafils filing theft cases, sometimes for over a crore taka, which stop the worker going home [RC0035]. Don't sign or thumbprint blank or unexplained papers for the kafil [RC0036].
 
-*If it fails, on a company visa:* no iqama after 90 days, complain on 19911 (After you arrive) [B0109]. You can move employer without consent once your work permit has expired or was never issued [C0055], issue your own exit and re-entry or final exit visa on Absher or Qiwa [C0146], and if reported absent you have 60 days to transfer or take a final exit [C0063].
+*If it fails, on a company visa:* no iqama after 90 days, complain on 19911 (After you arrive) [B0109]. You can move employer without consent once your work permit has expired or was never issued [C0055], issue your own exit and re-entry or final exit visa on Absher or Qiwa [C0146], and if reported absent you have 60 days to transfer, if you have been in Saudi Arabia over 12 months, or to take a final exit, which needs a valid iqama [C0063, C0165].
 
 *If it fails, on a household visa:* only the domestic worker rules apply. The ministry can move you to another employer if your iqama isn't issued or renewed within 30 days [D0031], but you cannot issue your own final exit visa; the employer does it on Absher, which is the kafil's real hold over free-visa men [SK0021].
 
-*Either way:* the embassy's online form has a "no iqama after arrival" option, and the Special Exit Programme covers workers whose iqama was never issued (Going home without valid papers) [E0089, E0027]. Until the end of 2026 an employer can still regularise a permit never issued within 6 months of joining [G0015].
+*Either way:* the embassy's online form has a "no iqama after arrival" option, and the Special Exit Programme covers workers whose iqama was never issued (Going home without valid papers) [E0089, E0027]. Until 31 December 2026 an employer can still regularise a permit not issued within 6 months of joining [YT0110, G0015]; on a company visa don't wait for him, you can move without consent [C0055].
 
 #### While you look: register on OEP and learn a trade
 
@@ -1284,7 +1371,7 @@ Most new Bangladeshi labourers can't bring family to live: family residence is o
   > - How many Bangladeshis were executed in Saudi Arabia in 2026, and for what offences?
 
 - **Medicines:** your own only, at most 30 days' supply, in original packs, with a medical report and a prescription under 6 months old, both translated into Arabic [C0105, C0106].
-- **Don't work for anyone but the employer on your permit, or in another job,** even for a few hours [C0021]. Arifur Rahman, a Bangladeshi doctor in Saudi Arabia, said police took and questioned him as a suspect on a complaint that he, a doctor, was involved in recruiting workers, a breach of his iqama rules he did not know of; he was released after about three months when it was not proved [SP0402, SP0403, SP0404].
+- **Don't work for anyone but the employer on your permit, or in another job,** even for a few hours [C0021]. Food delivery counts: a 2024 rule lets foreigners deliver only through licensed light transport companies, phased in over 14 months [YT0098], so don't rent a delivery app account. Arifur Rahman, a Bangladeshi doctor in Saudi Arabia, said police took and questioned him as a suspect on a complaint that he, a doctor, was involved in recruiting workers, a breach of his iqama rules he did not know of; he was released after about three months when it was not proved [SP0402, SP0403, SP0404].
 - **Don't join a protest or public gathering:** gatherings of any kind are banned in the Middle East; some Bangladeshis were reported arrested in Saudi Arabia in 2024 for protesting in support of the July 2024 student movement, and a UAE court sentenced 57 Bangladeshis for street protests, 53 to 10 years, one to 11 years and three to life [SP0101, SP0102, SP0103].
 - **Don't help anyone do Hajj without a permit:** for Hajj 2025 the interior ministry said anyone who helps faces a fine of up to SR 100,000, and if it is proved a court orders the helper's own vehicle confiscated [SP0306, SP0307]. Bangladesh's religious affairs ministry asked Bangladeshis in Saudi Arabia not to sponsor, transport, help into the restricted Hajj area, or house in hotels or homes any visit-visa holder breaking the Hajj rules, and not to perform Hajj without a permit themselves [SP0308, SP0309, SP0310].
 - **HIV or pregnancy:** Saudi Arabia does not let foreigners with HIV stay, under its immigration, public health or residence rules (how it is found: see Residence card (iqama) and medical) [SP0612, SP0613]. Tasneem Siddiqui, acting executive director of RMMRU (Refugee and Migratory Movements Research Unit, a non-governmental organisation working on migration), said in February 2026 that in these countries a woman worker who becomes pregnant is also sent back at once [SP0616, SP0617].
@@ -1441,10 +1528,13 @@ Huroob ("running away") is a Qiwa report that you stopped coming to work: your s
 - **The employer files it.** It can't while you have an active contract recorded on Qiwa, so make sure yours is recorded. It can file only once there is no active Qiwa contract (none was recorded, or it has ended), your permit or iqama has at least 60 days left, and you have been absent over 30 days in a contract year or 15 in a row [C0062, C0147].
 - **Qiwa files it automatically.** When your Qiwa contract ends you get 60 days to move, leave or sign again; after that Qiwa marks you absent without any report from the employer [C0147, C0148, C0069].
 
-These are the rules for company workers on Qiwa; for a domestic worker, see Work visa: domestic worker, If something goes wrong.
+**Who these steps are for:** company workers on Qiwa.
+
+- **House driver or other household worker:** the 60 days below aren't for you. Your employer can withdraw the report within 15 days; after that it is final, and you can't issue your own final exit [D0036, SK0021]. Call the embassy, 8001000125, at once (see Work visa: domestic worker, If something goes wrong) [E0024].
+- **Herder or farm worker:** we found no rule on this. Call the embassy at once.
 
 1. **Check your status often** on your Absher dashboard ("Absent from Work" or blocked services) [C0112] or, with your iqama number or passport number and nationality, on the ministry's [expatriate employee inquiry](https://es.hrsd.gov.sa/services/inquiry/nonsaudiempinquiry.aspx) [C0111]. The SMS alert may not arrive if your number isn't linked to the government system [C0065, C0088].
-2. **Within 60 days, move or leave:** transfer on Qiwa if you have been in Saudi Arabia over 12 months, or issue yourself a final exit visa on Absher and go home [C0063, C0066, SM0027]. Do nothing and you stay "absent" and illegal, and leaving that way brings a 3-5 year re-entry ban [C0067, E0057]. A final exit visa needs [C0165, C0167, C0168]:
+2. **Within 60 days of the report, move or leave.** If you have been in Saudi Arabia over 12 months, find a new employer and transfer on Qiwa. If not, you can't transfer: the way out is your own final exit visa on Absher [C0063, C0066, SM0027]. Do nothing and you stay "absent" and illegal, and leaving that way brings a 3-5 year re-entry ban [C0067, E0057]. A final exit visa needs [C0165, C0167, C0168]:
 
    - you in Saudi Arabia;
    - a valid iqama;
@@ -1458,7 +1548,7 @@ These are the rules for company workers on Qiwa; for a domestic worker, see Work
    > - What is the fee for a worker's own final exit visa?
    > - How long is a worker's own final exit visa valid?
 
-3. **After 60 days,** if you have been in Saudi Arabia over 12 months, a new employer can still move you on Qiwa, paying overdue permit fees [C0070, C0071]; otherwise apply to the embassy's Special Exit Programme (who it covers and how: see Going home without valid papers) [C0121].
+3. **After 60 days,** if you have been in Saudi Arabia over 12 months, a new employer can still move you on Qiwa, if he takes you and pays the overdue permit fees [C0070, C0071]; otherwise apply to the embassy's Special Exit Programme (who it covers and how: see Going home without valid papers) [C0121].
 4. **If the report is false:** employers file false huroob reports to exploit workers; the burden of proof is on you, and some workers are asked for bribes to withdraw it [C0114]. Tell the labour wing on its online form (see If you aren't paid, item 3), choosing the huroob problem type, or the court or jail type if you are also accused of a crime [C0118].
 
    > **Need to know**
@@ -1788,7 +1878,7 @@ Bangladesh's foreign ministry told a parliamentary committee in October 2026 tha
 
 A house driver is a domestic worker in law, even if he was promised a company job: everything under Work visa: domestic worker applies to him, including working only for the household on the visa and depending on the employer for his exit visa (see Work visa: domestic worker, If something goes wrong) [D0023, SK0001, C0131, D0012].
 
-- **Cost and pay.** Agencies have asked Tk 4-6 lakh for a house-driver visa [D0076], though the employer pays recruitment (see Work visa: domestic worker) [D0008, D0024]. Get any payment agreed in writing and pay only into the agency's bank account (see Before you pay anyone). New private drivers earn about SR 1,500-1,800 a month [D0077].
+- **Cost and pay.** Agencies have asked Tk 4-6 lakh for a house-driver visa [D0076], though the employer pays recruitment (see Work visa: domestic worker) [D0008, D0024]. Get any payment agreed in writing and pay only into the agency's bank account (see Before you pay anyone). New private drivers earn about SR 1,500-1,800 a month, one guide says [D0077]; a presenter there said SR 1,200-1,500 in May 2026 [YT0062].
 - **Check the visa.** Brokers promise a company job and send the worker as a private driver, or never arrange the licence [D0078]. Check the visa (see Work visa: company worker, Step 7); it shows the occupation and the sponsor's name [B0073, B0075]. The occupation must be private driver and the sponsor the household you were told about [D0023, B0075].
 
   > **Need to know**
@@ -2331,14 +2421,20 @@ A relative in Bangladesh can ask the Ministry of Expatriates' Welfare, free, to 
 
 The last known window to leave without a fine ended on 18 April 2026 [E0087]. In it, people whose visit, Umrah or final exit visa expired on 25 February 2026 could leave without a fine by going to the airport with a ticket [E0087]; the embassy's notice of 23 March 2026 listed every kind of visit visa, Umrah, transit and final exit visas past their validity on 25 February, and warned that anyone not leaving by 18 April could face serious legal trouble and punishment [SP0657, SP0658, SP0659]. The embassy announces such windows on [bangladeshembassy.org.sa/notice.html](https://www.bangladeshembassy.org.sa/notice.html); check it for a new one [E0176, E0175].
 
-Separately, until the end of 2026 an employer can regularise a work permit that expired more than 12 months ago or was never issued within 6 months of joining; cases not regularised then face legal measures [G0014, G0015, G0016]. On 30 June 2026 the embassy relayed this labour ministry call on its verified Facebook page: work permits (rukhsa amal) expired over 12 months, or not issued over 6 months after entry or transfer, must be issued or renewed within 2026, or legal action follows [SP0704, SP0705, SP0706].
+**Work permits: 31 December 2026.** The Saudi labour ministry's time to correct a work permit that expired more than 12 months ago, or was still not issued more than 6 months after the worker joined the firm, ends on 31 December 2026 [YT0110, G0014, G0015]. This is not an amnesty for workers: the permit must be renewed or issued. After that date the ministry says the set legal measures follow; it doesn't say which [YT0111, G0016]. The embassy passed on the call on 30 June 2026 [SP0704, SP0705, SP0706]. If this is you, do it now:
+
+1. Look up your status on the ministry's [expatriate employee inquiry](https://es.hrsd.gov.sa/services/inquiry/nonsaudiempinquiry.aspx) with your iqama or border number [C0111].
+2. Ask your employer, in a message you can keep, to renew or issue the permit before 31 December.
+3. If he won't, call 19911, and the embassy in Bangla on 8001000125 [B0109, E0024]. Don't give him money for it: it is his bill [C0020].
+4. Look for a new employer at the same time. With an expired permit or iqama a company worker can move without consent (see If you want to change employer) [C0055].
+
+**Household workers reported absent: closed.** They could be moved to a new employer through Musaned in a correction period that the ministry extended on 11 November 2025 for six months [YT0124], so by our count to about 11 May 2026. We found no later extension as of 17 December 2026. Don't pay anyone who says it is still open.
 
 Bangladesh's expatriates' welfare adviser said on 31 May 2025 that Saudi Arabia had assured him it would regularise irregular Bangladeshi workers and had already started [SP0352]. A working team of officials from the Saudi labour ministry (the Ministry of Human Resources and Social Development) and the Bangladesh embassy, promised at a meeting on 30 January 2025, was formed to solve specific problems of irregular Bangladeshi workers, and a high-powered task force on illegal workers and recruitment irregularities had been formed under the two countries' latest foreign office consultations, according to a press release reported in May 2025 [SP0324, SP0325].
 
 > **Need to know**
 > - Is any amnesty for overstayers open now or announced?
 > - How does a worker check whether their case qualifies for regularisation?
-> - What can a worker do if the employer won't regularise the work permit?
 > - What has the 2025 Saudi-Bangladesh working team on irregular workers delivered, and can a worker bring a case to it?
 > - Was the regularisation the adviser announced in May 2025 the employer-led work-permit scheme above, or a separate one, and how does a worker apply?
 

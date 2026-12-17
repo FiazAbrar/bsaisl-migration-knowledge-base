@@ -1,0 +1,11 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR THE UNITED KINGDOM, BY YEAR AND JOB NAME
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, as read for this project on 17 December 2026. Added up from the saved monthly counts (passes/2026-12-17-jobs-study/map/clearances.csv). December 2026 is counted to the 16th.
+
+A clearance is permission to leave for work. It doesn't show that the person flew, what work they found or what they earned. Students don't need one. Some names don't say the work at all.
+
+Cleared for the United Kingdom: 2023: 10,409; 2024: 3,547; 2025: 442; 1 January to 16 December 2026: 59.
+2023, women: 5,300. 2023, men: 5,109.
+2026, women: 18. 2026, men: 41.
+2023, biggest job names: skilled worker 4,335; worker 2,957; nurse 1,799.
+2026, biggest job names: worker 12; skilled worker 7; a casual worker 5; cook/chef 5; kitchen assistant 3.
