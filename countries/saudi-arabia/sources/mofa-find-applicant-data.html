@@ -1,0 +1,1030 @@
+﻿<!DOCTYPE html>
+
+<html lang="ar" class="no-js ar">
+
+<head><script type='text/javascript'>
+//<![CDATA[
+window['adrum-start-time'] = new Date().getTime();
+;(function(config){
+config.appKey = 'EUM-AAB-YYS';
+config.beaconUrlHttp = 'http://eumcon.mofa.gov.sa';
+config.beaconUrlHttps = 'https://eumcon.mofa.gov.sa';
+config.adrumExtUrlHttp = 'http://cdn.appdynamics.com';
+config.adrumExtUrlHttps = 'https://cdn.appdynamics.com';
+config.xd = {enable : false};
+})(window['adrum-config'] || (window['adrum-config'] = {}));</script>
+<script src="//cdn.appdynamics.com/adrum/adrum.js">
+
+//]]>
+</script>
+
+    <meta charset="utf-8">
+    <title>منصة التأشيرات</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <meta name="format-detection" content="telephone=no">
+    <meta content="" name="description">
+    <meta http-equiv='cache-control' content='no-cache'>
+    <meta http-equiv='expires' content='0'>
+    <meta http-equiv='pragma' content='no-cache'>
+
+    <meta content="" name="author">
+
+
+    <!-- BEGIN GLOBAL MANDATORY STYLES -->
+
+    <link href="/assets/common/plugins/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    
+    <link href="/assets/common/plugins/bootstrap/css/bootstrap.min.rtl.css" rel="stylesheet" type="text/css">
+    <!-- END GLOBAL MANDATORY STYLES -->
+    <!-- BEGIN PAGE LEVEL PLUGIN STYLES -->
+    <link rel="stylesheet" type="text/css" href="/assets/common/plugins/select2/select2.css" />
+    <link href="/assets/common/plugins/jtable/themes/basic/jtable_basic.css" rel="stylesheet" type="text/css" />
+    <!-- END PAGE LEVEL PLUGIN STYLES -->
+    <!-- BEGIN PAGE STYLES -->
+    <link href="/assets/rtl/plugins/jquery.calendars/jquery.calendars.picker.css" rel="stylesheet" type="text/css">
+    <link href="/assets/rtl/plugins/jquery.calendars/smoothness.calendars.picker.css" rel="stylesheet" type="text/css">
+    <!-- END PAGE STYLES -->
+    <!-- BEGIN THEME STYLES -->
+    <link href="/assets/rtl/css/components-rounded.css" id="style_components" rel="stylesheet" type="text/css">
+    <link href="/assets/rtl/css/plugins.css" rel="stylesheet" type="text/css">
+    <link href="/assets/rtl/css/layout.css" rel="stylesheet" type="text/css">
+    <link href="/assets/common/plugins/jquery-ui/jquery-ui.min.css" rel="stylesheet" type="text/css">
+    <link href="/assets/rtl/css/custom.v3.css?v=202319121" rel="stylesheet" type="text/css">
+    <link href="/assets/rtl/css/internal.v3.css" rel="stylesheet" type="text/css">
+    <link href="/assets/rtl/css/print.css" rel="stylesheet" type="text/css" media="print">
+
+    <!-- END THEME STYLES -->
+    <!-- START CORE SCRIPTS -->
+    <script type="text/javascript" src="/assets/common/plugins/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="/assets/common/plugins/jquery-migrate-3.3.2.min.js"></script>
+    <script type="text/javascript" src="/assets/common/plugins/jquery-ui/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="/assets/common/plugins/bootstrap/js/bootstrap.min.js"></script>
+    
+    <script type="text/javascript" src="/assets/common/plugins/jquery.cokie.min.js"></script>
+    <script type="text/javascript" src="/assets/common/plugins/bootbox/bootbox.min.js"></script>
+    <script type="text/javascript" src="/assets/common/plugins/jquery.alphanum.js"></script>
+    
+    <script type="text/javascript" src="/assets/common/plugins/jquery.form-wizard.js"></script>
+    <script type="text/javascript" src="/assets/common/plugins/bootstrap-wizard/jquery.bootstrap.wizard.min.js"></script>
+    
+
+    <!-- END CORE SCRIPTS -->
+    <!-- BEGIN PAGE LEVEL PLUGINS -->
+    <script type="text/javascript" src="/assets/common/plugins/jquery-validation/js/jquery.validate.js"></script>
+
+        <script type="text/javascript" src="/assets/common/plugins/jquery-validation/js/localization/messages_ar.js"></script>
+
+
+
+
+    <script type="text/javascript" src="/assets/common/plugins/select2/select2.min.js"></script>
+    
+    <!--  hijri datepicker -->
+    <script type="text/javascript" src="/assets/rtl/plugins/jquery.calendars/jquery.calendars.js"></script>
+    <script type="text/javascript" src="/assets/rtl/plugins/jquery.calendars/jquery.calendars.plus.js"></script>
+    <script type="text/javascript" src="/assets/rtl/plugins/jquery.calendars/jquery.calendars.ummalqura.js"></script>
+    <script type="text/javascript" src="/assets/rtl/plugins/jquery.calendars/jquery.calendars.picker.js"></script>
+    <script type="text/javascript" src="/assets/rtl/plugins/jquery.calendars/jquery.calendars.picker-ar.js"></script>
+    <!--  jTable -->
+    <script type="text/javascript" src="/assets/common/plugins/jtable/jquery.jtable.js"></script>
+    <script type="text/javascript" src="/assets/common/plugins/jquery.listFilter/jquery.listFilter.js"></script>
+
+        <script type="text/javascript" src="/assets/common/plugins/jtable/localization/jquery.jtable.ar.js"></script>
+        <script type="text/javascript" src="/assets/common/plugins/select2/select2_locale_ar.js"></script>
+    <!-- END PAGE LEVEL PLUGINS -->
+    <!-- START HEAD LEVEL SCRIPT -->
+    <script type="text/javascript" src="/assets/common/scripts/init.js"></script>
+    <script type="text/javascript">
+        var ROOT = '/';
+        if (ROOT[ROOT.length - 1] == '/')
+            ROOT = ROOT.slice(0, ROOT.length - 1);
+
+        $(document).ready(function () {
+            $(".language").click(function () {
+                $.cookie("VisaPortalUICulture", $(this).attr("id"), { expires: 1, path: '/' });
+                window.location = window.location.href.split("#")[0]
+
+            });
+
+            // Hijri datepicker
+            if ($(".is-calendarsPicker").size()) {
+                $(".is-calendarsPicker").calendarsPicker({ calendar: $.calendars.instance('ummalqura', 'ar') }); // init hijri datepicker
+            }
+            /*$.fn.select2.defaults.set('language', 'ar');*/
+
+        });
+
+  	//This is JavaScript code for "disable browsers back button.
+        //function disableBackButtonAllBrowsers() {
+        //    window.history.forward()
+        //};
+        //window.onload = disableBackButtonAllBrowsers();
+        //window.onpageshow = function (evts) {
+        //    if (evts.persisted) {
+        //        disableBackButtonAllBrowsers();
+        //    }
+        //};
+        //window.onunload = function () {
+        //    void (0)
+        //};
+    </script>
+    <!-- END HEAD LEVEL SCRIPT -->
+    <!-- START FAVICON -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/common/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/common/images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/common/images/favicon/favicon-16x16.png">
+    <link rel="mask-icon" href="/assets/common/images/favicon/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="/assets/common/images/favicon/favicon.ico">
+    <meta name="msapplication-TileColor" content="#403f68">
+    <meta name="msapplication-config" content="/assets/common/images/favicon/browserconfig.xml">
+    <meta name="theme-color" content="#403f68">
+    <!-- END FAVICON -->
+</head>
+<!-- END HEAD -->
+<!-- BEGIN BODY -->
+<!-- DOC: Apply "page-header-menu-fixed" class to set the mega menu fixed  -->
+<!-- DOC: Apply "page-header-top-fixed" class to set the top menu fixed  -->
+<body class="lang-ar">
+    <div class="page-loader" style="display: none; " id="dvLoader">
+        <div class="loader-box">
+            <div class="loader-logo">
+                <img src="/assets/common/images/mofa_logo_h.svg" alt="وزارة الخارجية | المملكة العربية السعودية" data-themekey="#">
+            </div>
+            <div class="loader-container">
+                <span class="circle"></span>
+                <span class="circle"></span>
+                <span class="circle"></span>
+                <span class="circle"></span>
+            </div>
+        </div>
+
+    </div>
+    <!-- BEGIN HEADER -->
+    <div class="page-header">
+        <!-- BEGIN HEADER TOP -->
+        <div class="page-header-top">
+            <div class="container">
+                <!-- BEGIN Sub-Header -->
+                <div class="page-sub-header hidden">
+                    <span class="page-sub-header-right   ">Thursday 08/07/1448 | 17/12/2026 5:18:22 PM التوقيت المحلي</span>
+                </div>
+                <!-- END Sub-Header -->
+                <!-- BEGIN LOGO -->
+                <div class="page-logo pull-left">
+                    <a href="/Home/Index"><span class="logo-icon"><img src="/assets/common/images/v3/mofa_logo_h.svg" alt="منصة التأشيرات" class="logo-default" /></span><span class="logo-name">منصة التأشيرات</span></a>
+
+                </div>
+                <!-- END LOGO -->
+                <!-- BEGIN RESPONSIVE MENU TOGGLER -->
+                <a href="javascript:;" class="menu-toggler"><i class="fa fa-bars menu-toggler-open"></i><i class="fa fa-remove menu-toggler-close"></i></a>
+                <!-- END RESPONSIVE MENU TOGGLER -->
+            </div>
+        </div>
+        <!-- END HEADER TOP -->
+        <!-- BEGIN HEADER MENU -->
+        <div class="page-header-menu">
+            <div class="container">
+                <!-- BEGIN MENU -->
+
+
+
+
+
+
+
+
+<div class="hor-menu hor-menu-light pull-right">
+    <ul class="nav navbar-nav">
+        <li>
+                <a href="https://www.mofa.gov.sa/ar/ministry/Pages/UsagePolicy.aspx" target="_blank">مساعدة</a>
+        </li>
+        <li>
+            <a rel="noreferrer" href="/Home/Support">اﻟﺪﻋﻢ اﻟﻔﻨﻲ </a>
+        </li>
+    </ul>
+
+
+        <div class="dropdown rtl header-login">
+            <a href="#" data-toggle="dropdown" class="btn btn-blue-line"> الدخول   <span class="caret"></span> </a>
+            <ul class="dropdown-menu login-menu rtl">
+                <li class="login-users"><a href="/Account/Loginindividuals"><i class="fa fa-building-o"></i> <span>  دخول الأفراد  </span></a></li>
+                <li class="login-orgs"><a href="/Account/Login"><i class="fa fa-briefcase"></i> <span>  دخول الجهات الحكومية وقطاع الأعمال</span></a></li>
+            </ul>
+        </div>
+
+<span class="header-lang">
+        <a id="en-US" class="language link-lang btn btn-blue-solid btn-narrow" href="javascript:void(0);"><span class="hidden-xs">E</span><span class="visible-xs ">English</span></a>
+</span>
+</div>
+
+
+
+                <!-- END MEGA MENU -->
+            </div>
+        </div>
+        <!-- END HEADER MENU -->
+        <!-- BEGIN HEADER MENU MOBILE -->
+        <div class="page-header-menu-mobile">
+            <div class="container">
+                <!-- BEGIN MENU -->
+
+
+
+
+
+
+<div class="page-header-menu-mobile-subheader">
+    <!-- BEGIN LOGO -->
+    <div class="page-logo">
+        <a href="/Home/Index"><img src="/assets/common/images/v3/mofa_logo_h.svg" alt="منصة التأشيرات" class="logo-default"><span class="logo-name">منصة التأشيرات</span></a>
+    </div>
+    <!-- END LOGO -->
+</div>
+
+
+
+<h2>القائمة الرئيسية</h2>
+<div class="hor-menu hor-menu-light pull-right">
+    <ul class="nav navbar-nav">
+        
+
+        <li>
+                <a rel="noreferrer" href="https://www.mofa.gov.sa/ar/ministry/Pages/UsagePolicy.aspx" target="_blank">مساعدة</a>
+        </li>
+
+        <li>
+            <a rel="noreferrer" href="/Home/Support">اﻟﺪﻋﻢ اﻟﻔﻨﻲ </a>
+        </li>
+            <li>
+                <a id="en-US" href="javascript:void(0);" class="language link-lang "><span class="hidden-xs">E</span><span class="visible-xs ">English</span></a>
+            </li>
+
+    </ul>
+
+
+        <div class="dropdown rtl header-login">
+            <a href="#" data-toggle="dropdown" class="btn btn-blue-line"> الدخول   <span class="caret"></span> </a>
+            <ul class="dropdown-menu login-menu rtl">
+                <li class="login-users"><a href="/Account/Loginindividuals"><i class="fa fa-building-o"></i> <span>  دخول الأفراد  </span></a></li>
+                <li class="login-orgs"><a href="/Account/Login"><i class="fa fa-briefcase"></i> <span>  دخول الجهات الحكومية وقطاع الأعمال</span></a></li>
+            </ul>
+        </div>
+
+
+</div>
+
+
+
+                <!-- END MEGA MENU MOBILE -->
+            </div>
+        </div>
+        <!-- END HEADER MENU -->
+
+    </div>
+    <!-- END HEADER -->
+    <!-- BEGIN PAGE CONTAINER -->
+    <div class="page-container">
+
+        <!-- BEGIN BETA BANNER CONTENT -->
+        <div class="banner-beta hidden-print">
+            <div class="banner-beta-border"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 col-md-offset-3 col-xs-10 col-xs-offset-1">
+                        <div class="banner-beta-inner">
+                            <img src="/assets/common/images/ksaVisa/ksavisa_logo.png" alt="KSA Visa" />
+                            <label>تم اطلاق النسخة التجريبية لـ <strong>“تأشيرة السعودية | KSA VISA”</strong></label>
+                            <a href="https://ksavisa.sa" target="_blank" class="btn btn-primary">جرب المنصة</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- END BETA BANNER CONTENT -->
+        
+        <!-- BEGIN PAGE CONTENT -->
+        <div class="page-content" id="content" data-sort=true>
+            <div class="container">
+
+
+
+
+
+ 
+
+ 
+
+
+                <!-- BEGIN PAGE TITLE -->
+                <!-- BEGIN PAGE HEAD -->
+                <div class="page-head">
+
+                    <!-- BEGIN PAGE BREADCRUMB -->
+                    <ul class="page-breadcrumb breadcrumb hidden">
+                        <li>
+                            <a href="/Home/Index">الرئيسية</a> <i class="fa fa-chevron-right"></i>
+                        </li>
+                        <li class="active">
+                            
+                        </li>
+                    </ul>
+
+                    
+    <ul class="page-breadcrumb breadcrumb">
+        <li><a href="/Enjaz" class="home">الرئيسية</a> <i class="fa fa-chevron-right"></i> </li>
+        <li> <a href="/Enjaz/PersonServices" class="ideveduals">أفراد</a> <i class="fa fa-chevron-right"></i> </li>
+        <li class="active"><span>البحث عن طلب مقدم</span></li>
+    </ul>
+
+                    <!-- END PAGE BREADCRUMB -->
+                    <!-- BEGIN PAGE TITLE -->
+                </div>
+
+                <!-- END PAGE HEAD -->
+                <!-- END PAGE TITLE -->
+                <div class="page-content-inner">
+
+
+                    <!-- BEGIN GENERAL SYSTEM MESSAGE -->
+                    <div id="msg" class="hidden-print">
+                        
+
+                        <div class="modal fade" id="dlgMessage" style="z-index: 11050!important;" data-backdrop="static" tabindex="-1" role="dialog">
+                            <div class="modal-dialog" role="document">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                            <span aria-hidden="true">&times;</span>
+                                        </button>
+                                        <h4 class="modal-title" id="dlgMessageTitle">Modal title</h4>
+                                    </div>
+                                    <div id="dlgMessageContent" class="modal-body" style="font-size:medium;">
+
+                                        <div class="note note-bordered">
+                                            <p>عفوا حدث خطأ الرجاء المحاولة مرة اخرى</p>
+                                        </div>
+
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn green" data-dismiss="modal">إغلاق</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- END GENERAL SYSTEM MESSAGE -->
+                    <!-- BEGIN PAGE CONTENT INNER -->
+                    
+                    <script type='text/javascript'>Common={"ChamberInfo":"جهة التصديق","OptionLabel":"< اختر من القائمة >","Welcome":"مـرحبــاً بــك","CompanyName":"إسم الجهة","PersonJobRelation":"جهة العمل","CommerceRegister":"رقم الحاسب","ApplicationRequesterName":"اسم صاحب الطلب","PersonActivity":"النشاط","PrintVisa":"طباعة تأشيرة","OtherErrorRequired":"الرجاء إدخال صلة القرابة","HajjVisaTitle":"طلب تأشيرة حج","TempreWork":"عمل مؤقت","PersonBirthday":"تاريخ الميلاد","SearchFor":"البحث عن","PersonCount":"عدد الأشخاص","PremiumResidencyVisa":"طلب إقامة مميزة","WorkVisitVisaTitle":"طلب زيارة عمل","Mobile":"رقم الجوال","MobileWithoutInternationalCode":"الرجاء إدخال رقم الجوال بدون رمز الدولة","PersonGender":"الجنس","PersonOccupation":"المهنة","IqamaVisaTitle":"طلب تأشيرة إقامة  لموظفي المنظمات والممثليات","PassportIssueCountry":"دولة إصدار جواز السفر","DVVisaTitle":"طلب تأشيرة زيارة للمنظمات والممثليات","VisaEntryType":"عدد مرات الدخول","IqamaID":"رقم الاقامة","CountryCode":"رمز الدولة","NotFit":"غير لائق","DocumentNo":"رقم المستند","VisaPeriod":"مدة الاقامة باليوم","NotificationSentSuccessfully":"تم ارسال الاشعار بنجاح","VisaDocumentDate":"تاريخ المستند","HeaderSystemName":"منصة التأشيرات","Undefined":"غير مذكور","InquiryType":"نوع الإستعلام","SeasonVisaTitle":"طلب تأشيرة موسمية","MohNumber":"رقم مرجع وزارة الحج","Howsatisfiedareyou":"ما مدى رضاك عن الخدمة المقدمة؟","dissatisfied":"غير راضي","MahramRelation":"علاقة المحرم","Neutral":"محايد","EmailSubject":"منصة التأشيرات","JobRelation":"صلة القرابة / المهنة","Tellusyoursuggestions":"أخبرنا مقترحاتك لتحسين تجربة المستخدمين","EventDecription":"اسم الفعالية","PersonReligion":"الديانة","DeplomaticVisa":"طلب تأشيرة دبلوماسية للمنظمات والممثليات","GeneralError":"عفوا حدث خطأ الرجاء المحاولة مرة اخرى","SignatureRequsterName":"طالب الزيارة","DocumentDate":"تاريخ المستند","DeleteConfirmation":"هل تريد الحذف؟","MahramName":"اسم المحرم","TourismVisaTitle":"طلب زيارة سياحية","DisplayLanguage":"E","SelectImage":"استعراض","Captcha":"رمز الصورة","WorkVisaTitle":"طلب تأشيرة عمل","PassportIssuePlace":"مكان إصدار جواز السفر","LocalCompany":"الجهة الداعية","ApplicationDate":"تاريخ الطلب","ApplicationData":"بيانات الطلب","ApprovedBy":"معتمد الطلب","BirthDate":"تاريخ الميلاد","AppNotPrinted":"لم يتم طباعة التأشيرة","GovernmentVisitVisaTitle":"طلب زيارة حكومية","VisaKind":"نوع التأشيرة","VisaDate":"تاريخ التأشيرة","NoteExceptionHajjRules":"سيتم تحديد صلاحية التأشيرة وعدد السفرات ومدة الإقامة عند معالجة طلب التأشيرة لدى ممثلية المملكة المعنية","PrivayeVisa":"زيارة خاصة","TotalVisas":"عدد التأشيرات","VisaExpired":"انتهت صلاحية التأشيرة","verydissatisfied":"غير راضي جداً","PersonOtherReligion":"اذكر الديانة","PassportType":"نوع الجواز","NotifyInvLetterIssued":"إشعار المطلوب للزيارة بصدور المستند","BirthdateValidateError":"يرجى إدخال تاريخ ميلاد صحيح","SignatureDate":"التاريخ :","SignatureSign":"التوقيع :","SignatureName":"الاســم :","FullNameAr":"الاسم باللغة العربية","FullNameEn":"الاسم باللغة الإنجليزية","DuplicatedNewApp":"يوجد طلب مسجل من قبل","To":"الى","CompanyRequsterName":"اسم الجهة الطالبة","InquityForRequests":"الاستعلام عن الطلبات التي تم تقديمها","SignatureSignStamp":"التوقيع والختم :","UmrahVisaTitle":"تأشيرة عمرة","PersonWorkPlace":"مكان العمل","DisplayLanguageLong":"English","VisaDocument":"مستند تأشيرة","Fit":"لائق","Email":"البريد الالكتروني","PersonName":"اسم المطلوب","Other":"أخرى","Query":"استعلام","Total":"الإجمالي","Stamp":"الختم","SystemName":"منصة التأشيرات","Address":"العنوان","SponserIDExpDate":"تاريخ الانتهاء","SignatureEmployeerName":"صاحب العمل","PersonAge":"العمر","PremiumResidencyVisaDocTitle":"مستند تأشيرة <br /> (إقامة مميزة)","OtherRelation":"اذكر صلة القرابة","EducationVisitVisaTitle":"طلب تأشيرة دراسية","MessageTitle":"رسالة من النظام:","PassportIssueDate":"تاريخ إصدار الجواز","BirthPlace":"محل الميلاد","PassprotExpirDate":"تاريخ إنتهاء جواز السفر","AddPersonMessage":"الرجاء إضافة الشخص المطلوب للزيارة وتعبئة البيانات المطلوبة","SystemError":"عفوا حدث خطأ الرجاء المحاولة مرة اخرى","ValidityDurationByNationalityNotes":"لا يمكن أختيار مدة الصلاحية ( [0] ) يوم ومدة الإقامة ( [1] ) يوم للجنسية ( [2] ).","VisaDocumentNumber":"رقم المستند","Telephone":"رقم الهاتف","PageNotFound":"الصفحة غير موجودة، الرجاء التاكد من الصفحة او المحاولة في وقت اخر","FamilyVisitVisaTitle":"طلب زيارة عائلية","CompanionList":"المطلوبين للزيارة","SponserID":"رقم السجل","DelegationOfficeName":"اسم المكتب المفوض","PassportExpiryDate":"تاريخ إنتهاء الجواز","BeneficiariesNamesNotes":"الرجاء إدخال أسماء المطلوبين ثلاثية وبشكل صحيح وحسب لغة الجواز","FaildToSendNotification":"فشل ارسال الاشعار","SponserCompanyName":"اسم صاحب العمل","SponserCompanyID":"رقم سجل صاحب العمل","SponserCompanyIDPrint":"رقم سجل جهة العمل","Satisfied":"راضي","MustAddCompanion":"يجب إدخال المطلوبين للزيارة في قائمة الوفد","Relation":"صلة القرابة","OtherAr":"أخرى","VisitObjectives":"الغرض من الزيارة","SponserCompanyNamePrint":"اسم جهة العمل","ExtendReturnedVisaTitle":"طلب تمديد تأشيرة العودة","AppNotUsed":"لم يتم استخدام الطلب من وكيل السياحة","MedicalVisiVisaTitle":"طلب تأشيرة علاج","CompanionListPrint":"بيانات المطلوبين للزيارة","RegistrationNumber":"رقم السجل التجاري","EventVisitVisaTitle":"طلب زيارة فعالية","ValidityDuration":"مدة الصلاحية باليوم","CompanianVisitVisa":"طلب زيارة مرافق","PersonalVisitVisa":"طلب زيارة شخصية","Verysatisfied":"راضي جداً","CommercialVisitVisaTitle":"طلب زيارة أعمال","ResultNotFound":"لم يتم العثور على اي نتائج، يرجى التاكد من البيانات المدخلة","ApplicationNumber":"رقم الطلب","AppPrinted":"تم طباعة التأشيرة","PassportNumber":"رقم جواز السفر","PersonNationality":"الجنسية","VisaNotExported":"لاتوجد تأشيرة صادرة","PersonComingPlace":"جهة القدوم","From":"من","Note":"ملاحظات","Name":"الاسم","Home":"الرئيسية","BillNumber":"رقم الفاتورة","VisaNumber":"رقم التأشيرة"};</script>
+                    
+
+<style>
+    .formtable TD SELECT {
+        width: 200px !important;
+    }
+
+    .formtable TD > SPAN {
+        width: 200px !important;
+        white-space: normal;
+    }
+
+    .formtable TD INPUT[type='text'] {
+        width: 200px !important;
+    }
+</style>
+
+<div class="row">
+    <div class="col-md-12">
+        <!-- BEGIN PORTLET-->
+        <div class="portlet box mofa-green  ">
+            <div class="portlet-title">
+                <div class="caption caption-md">
+                    <i class="icon-bar-chart theme-font hide"></i>
+                    <div class="">
+                        <span class="bold">البحث عن طلب مقدم</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portlet-body form">
+<form action="/visaperson/getapplicantdata" method="post">                        <div class="alert alert-danger" style="display: none">
+                            
+                        </div>
+                        <div class="alert alert-danger" style="display: none">
+                            
+                        </div>
+                        <div class="success-msg" style="display: none">
+                            
+                        </div>
+                    <br />
+                                <div class="form-body form-horizontal">
+                                    <div class="form-group">
+                                        <label class="control-label col-md-2 tr_land">رقم الجواز </label>
+                                        <div class="col-md-3">
+                                            
+<input type="text" name="PassportNumber" id="PassportNumber"  value=""  class="form-control required" aria-required="true" />
+                                            <span class="field-validation-valid" data-valmsg-for="PassportNumber" data-valmsg-replace="true"></span>
+                                        </div>
+
+                                        <label class="control-label col-md-2">الجنسية الحالية </label>
+                                        <div class="col-md-3">
+                                            <select data-val="true" data-val-required="*" id="Nationality" name="Nationality"><option value="ETH">إثيوبيــــا</option>
+<option value="AZE">اذربيجان</option>
+<option value="ARM">ارمينيا</option>
+<option value="ABW">آروبا</option>
+<option value="ERI">أريتيريا</option>
+<option value="ESP">أسبانيا</option>
+<option value="AUS">استراليا</option>
+<option value="EST">استونيا</option>
+<option value="AFG">أفغانستان</option>
+<option value="UKR">اكرانيا</option>
+<option value="ARG">الارجنتين</option>
+<option value="JOR">الاردن</option>
+<option value="ECU">الاكوادور</option>
+<option value="ALB">ألبانيا</option>
+<option value="BRA">البرازيل</option>
+<option value="PRT">البرتغال</option>
+<option value="BIH">البوسنة</option>
+<option value="GAB">الجابون</option>
+<option value="MNE">الجبل الاسود</option>
+<option value="DZA">الجزائر</option>
+<option value="DMA">الدمنيكان</option>
+<option value="DNK">الدنمارك</option>
+<option value="SLV">السلفادور</option>
+<option value="SEN">السنغال</option>
+<option value="SDN">السودان</option>
+<option value="SWE">السويد</option>
+<option value="SOM">الصومال</option>
+<option value="CHN">الصين</option>
+<option value="IRQ">العراق</option>
+<option value="VAT">الفاتيكان</option>
+<option value="PHL">الفلبين</option>
+<option value="ATA">القطب الجنوبى</option>
+<option value="CMR">الكاميرون</option>
+<option value="COG">الكنغو</option>
+<option value="MTQ">المارتينك</option>
+<option value="MDV">المالديف</option>
+<option value="DEU">ألمانيا</option>
+<option value="HUN">المجر</option>
+<option value="MAR">المغرب</option>
+<option value="IOT">المقاطعة البريطانية في المحيط الهندي</option>
+<option value="MEX">المكسيك‏</option>
+<option value="GBR">المملكة المتحدة</option>
+<option value="NOR">النرويج</option>
+<option value="AUT">النمسا</option>
+<option value="NER">النيجر</option>
+<option value="IND">الهند</option>
+<option value="USA">الولايات المتحدة الامريكية</option>
+<option value="JPN">اليابان</option>
+<option value="YEM">اليمن</option>
+<option value="GRC">اليونان</option>
+<option value="ATG">انتيجوا و باربودا</option>
+<option value="ATN">انتيل الهولندية</option>
+<option value="AGO">أنجولا</option>
+<option value="AIA">أنجويلا</option>
+<option value="AND">اندورا</option>
+<option value="IDN">إندونسيا</option>
+<option value="URY">أورجواى</option>
+<option value="UZB">اوزبكستان</option>
+<option value="UGA">أوغندا</option>
+<option value="IRN">ايران</option>
+<option value="IRL">ايرلاندا</option>
+<option value="ISL">ايسلاندا</option>
+<option value="ITA">ايطاليا</option>
+<option value="PNG">بابوا - نيو - جونييا</option>
+<option value="PRY">باراجواى</option>
+<option value="BRB">باربادوس</option>
+<option value="PAK">باكستان</option>
+<option value="PLW">بالو</option>
+<option value="BMU">برمودا</option>
+<option value="BRN">بروناى</option>
+<option value="BEL">بلجيكا</option>
+<option value="BGR">بلغاريا</option>
+<option value="BLZ">بليز</option>
+<option value="BGD">بنجلاديش</option>
+<option value="PAN">بنما</option>
+<option value="BEN">بنين</option>
+<option value="BTN">بوتان</option>
+<option value="BWA">بوتسوانا</option>
+<option value="PRI">بورتوريكو</option>
+<option value="BFA">بوركينا</option>
+<option value="BDI">بوروندى</option>
+<option value="POL">بولندا</option>
+<option value="BOL">بوليفيا</option>
+<option value="PYF">بولينيزيا الفرنسية</option>
+<option value="PER">بيرو</option>
+<option value="BLR">بيلاروس</option>
+<option value="THA">تايلاند</option>
+<option value="TWN">تايوان الصين</option>
+<option value="TKM">تركمنستان</option>
+<option value="TUR">تركيا</option>
+<option value="TTO">ترينيداد وتوباجو</option>
+<option value="TCD">تشاد</option>
+<option value="CHL">تشيلي</option>
+<option value="TZA">تنزانيا</option>
+<option value="TGO">توجو</option>
+<option value="TUV">توفالــــــــو</option>
+<option value="TKL">توكيلاو</option>
+<option value="TON">تونجــا</option>
+<option value="TUN">تونس</option>
+<option value="JAM">جامايكا</option>
+<option value="GMB">جامبيا</option>
+<option value="GIB">جبل طــــارق</option>
+<option value="GRL">جرين لاند</option>
+<option value="GRD">جرينادا</option>
+<option value="FLK">جزر - فوكلاند</option>
+<option value="BHS">جزر البهاما</option>
+<option value="COM">جزر القمر</option>
+<option value="PCN">جزر بيتكايرن</option>
+<option value="TCA">جزر تركس وكايكوس</option>
+<option value="SLB">جزر سليمــــان</option>
+<option value="FRO">جزر فاروه</option>
+<option value="VGB">جزر فرجين</option>
+<option value="VIR">جزر فيرجينيا</option>
+<option value="CYM">جزر كايمان</option>
+<option value="COK">جزر كوك</option>
+<option value="CCK">جزر كوكوس</option>
+<option value="MHL">جزر مارشال</option>
+<option value="MNP">جزر ماريانا الشمالية</option>
+<option value="UMI">جزر مينور</option>
+<option value="BVT">جزيرة بوفيت</option>
+<option value="CXR">جزيرة كريسماس</option>
+<option value="NFK">جزيرة نورفولك</option>
+<option value="HMD">جزيرة هيرد وجزيرة ماكدونالد</option>
+<option value="SSD">جمهوربة جنوب السودان</option>
+<option value="CZE">جمهورية التشيك</option>
+<option value="DOM">جمهورية الدمنيكان</option>
+<option value="COD">جمهورية الكنغو الديمقراطية</option>
+<option value="SVK">جمهورية سلوفاكيا</option>
+<option value="MKD">جمهورية شمال مقدونيا</option>
+<option value="MDA">جمهورية مالدوفا</option>
+<option value="CAF">جمهورية وسط أفريقيا</option>
+<option value="ZAF">جنوب أفريقيا</option>
+<option value="SGS">جنوب جورجيا</option>
+<option value="GTM">جواتيمالا</option>
+<option value="GLP">جواد يلوب</option>
+<option value="GUM">جوام</option>
+<option value="GUF">جوانا الفرنسية</option>
+<option value="GEO">جورجيا</option>
+<option value="GUY">جويانا</option>
+<option value="DJI">جيبوتى</option>
+<option value="RWA">روانــــــــــدا</option>
+<option value="RUS">روسيا الإتحادية</option>
+<option value="ROM">رومانيا</option>
+<option value="REU">رينو</option>
+<option value="ZMB">زامبيا</option>
+<option value="ZWE">زيمبابوى</option>
+<option value="WSM">ساموا</option>
+<option value="ASM">ساموا الأمريكية</option>
+<option value="SMR">سان مارينو</option>
+<option value="SPM">سانت بيير و ميجولين</option>
+<option value="VCT">سانت فينسنت و جرينادين</option>
+<option value="KNA">سانت كيتس و نافيس</option>
+<option value="LCA">سانت لوتشيا</option>
+<option value="STP">ساو - توم - وبرنسيب</option>
+<option value="LKA">سريلانكا</option>
+<option value="SJM">سفلبارد</option>
+<option value="SVN">سلوفينيا</option>
+<option value="SGP">سنغافورة</option>
+<option value="SYR">سوريا</option>
+<option value="SUR">سورينام</option>
+<option value="CHE">سويسرا</option>
+<option value="SLE">سيراليون</option>
+<option value="SYC">سيشل</option>
+<option value="TMP">شرق تيمور</option>
+<option value="SRB">صربيا</option>
+<option value="TJK">طاجكستان</option>
+<option value="GHA">غانـا</option>
+<option value="NEM">غير اماراتي</option>
+<option value="NBH">غير بحريني</option>
+<option value="NOM">غير عماني</option>
+<option value="NQT">غير قطري</option>
+<option value="NKW">غير كويتي</option>
+<option value="GIN">غينيا</option>
+<option value="GNQ">غينيا الأستوائية</option>
+<option value="GNB">غينيا بيساو</option>
+<option value="VUT">فانواتو</option>
+<option value="FRA">فرنسا</option>
+<option value="ATF">فرنسا الجنوبية والقطبية</option>
+<option value="PSE">فلسطين</option>
+<option value="VEN">فنزويلا</option>
+<option value="FIN">فنلاندا</option>
+<option value="FJI">فيجــــــى</option>
+<option value="VNM">فييتنام</option>
+<option value="CYP">قبرص</option>
+<option value="KGZ">قرغيزستان</option>
+<option value="CPV">كاب فيرد</option>
+<option value="KAZ">كازاخستان</option>
+<option value="KHM">كامبوديا</option>
+<option value="HRV">كرواتيا</option>
+<option value="CAN">كندا</option>
+<option value="CUB">كوبا</option>
+<option value="CIV">كوت دي فوار</option>
+<option value="KOR">كوريا الجنــوبية</option>
+<option value="PRK">كوريا الشمالية</option>
+<option value="CRI">كوستاريكا</option>
+<option value="RKS">كوسوفا</option>
+<option value="COL">كولومبيا</option>
+<option value="KIR">كيريباتيا</option>
+<option value="KEN">كينيا</option>
+<option value="LVA">لاتفيا</option>
+<option value="LAO">لاوس</option>
+<option value="LBN">لبنان</option>
+<option value="LTU">لتوانيا</option>
+<option value="LUX">لوكسمبورج</option>
+<option value="LBY">ليبيا</option>
+<option value="LBR">ليبيريا</option>
+<option value="LIE">ليختشتاين</option>
+<option value="LSO">ليسوتو</option>
+<option value="MAC">ماكاو الصين</option>
+<option value="MWI">مالاوى</option>
+<option value="MLT">مالطا</option>
+<option value="MLI">مالى</option>
+<option value="MYS">ماليزيا</option>
+<option value="MYT">مايوت</option>
+<option value="MDG">مدغـشقر</option>
+<option value="EGY">مصر</option>
+<option value="SWZ">مملكة إسواتيني</option>
+<option value="MNG">منغوليا</option>
+<option value="MRT">موريتانيا</option>
+<option value="MUS">موريشيوس</option>
+<option value="MOZ">موزمبيق</option>
+<option value="MCO">موناكو</option>
+<option value="MSR">مونتسرات</option>
+<option value="FXX">ميتروبوليتان الفرنسية</option>
+<option value="MMR">مينمار</option>
+<option value="NAM">نامبيا</option>
+<option value="NRU">ناورو</option>
+<option value="NPL">نيبال</option>
+<option value="NGA">نيجيريا</option>
+<option value="NIC">نيكاراجوا</option>
+<option value="NCL">نيو - كاليدونيا</option>
+<option value="NZL">نيوزيلاند</option>
+<option value="NIU">نيوى جزر</option>
+<option value="HTI">هايتى</option>
+<option value="HND">هندوراس</option>
+<option value="NLD">هولندا</option>
+<option value="HKG">هونج كونج الصين</option>
+<option value="SHN">هيلينا</option>
+<option value="WLF">واليز فوتونا</option>
+<option value="FSM">ولاية مكرونسيا الأتحادية</option>
+</select>
+                                            <span class="field-validation-valid" data-valmsg-for="Nationality" data-valmsg-replace="true"></span>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="control-label col-md-2 tr_land">نوع التأشيرة </label>
+                                        <div class="col-md-3">
+                                            <select data-val="true" data-val-number="The field VisaType must be a number." data-val-required="*" id="VisaType" name="VisaType"><option value="3">اقامة</option>
+<option value="31">إقامة مميزة</option>
+<option value="47">الإعفاء الإلكتروني من التأشيرة</option>
+<option value="13">تأشيرة العمل المؤقت لخدمات الحج والعمرة</option>
+<option value="45">تأشيرة تعليمية طويلة المدى</option>
+<option value="46">تأشيرة تعليمية قصيرة المدى</option>
+<option value="48">تصريح السفر الالكتروني</option>
+<option value="33">تمديد العودة</option>
+<option value="14">توصيل بضائع أو ركاب</option>
+<option value="4">حج</option>
+<option value="9">خاصة</option>
+<option value="8">دبلوماسية</option>
+<option value="21">زيارة أعمال</option>
+<option value="28">زيارة الممثليات والمنظمات</option>
+<option value="23">زيارة تجارية</option>
+<option value="20">زيارة حكومية</option>
+<option value="10">زيارة سياحة</option>
+<option value="27">زيارة شخصية</option>
+<option value="24">زيارة عائلية</option>
+<option value="22">زيارة عمل</option>
+<option value="30">زيارة فعالية</option>
+<option value="5">عمرة</option>
+<option value="1">عمل</option>
+<option value="38">عمل مؤقت</option>
+<option value="12">للدراسة</option>
+<option value="11">للعلاج</option>
+<option value="40">مرافق</option>
+<option value="6">مرور</option>
+</select>
+                                            <span class="field-validation-valid" data-valmsg-for="VisaType" data-valmsg-replace="true"></span>
+                                        </div>
+
+                                        <label class="control-label col-md-2">جهة القدوم </label>
+                                        <div class="col-md-3">
+                                            <select data-val="true" data-val-number="The field Embassy must be a number." data-val-required="*" id="Embassy" name="Embassy"><option value="311">ابوجا</option>
+<option value="214">ابوظبي</option>
+<option value="334">ابيدجان</option>
+<option value="409">اثينا</option>
+<option value="301">اديس ابابا</option>
+<option value="253">اربيل</option>
+<option value="228">استانا</option>
+<option value="233">استنبول</option>
+<option value="412">استوكهولم</option>
+<option value="210">اسلام اباد</option>
+<option value="327">أسمرا</option>
+<option value="308">اكرا</option>
+<option value="321">الاسكندرية</option>
+<option value="304">الجزائر</option>
+<option value="307">الخرطوم</option>
+<option value="217">الدوحة</option>
+<option value="305">الرباط</option>
+<option value="320">السويس</option>
+<option value="302">القاهرة</option>
+<option value="213">الكويت</option>
+<option value="216">المنامة</option>
+<option value="319">انجامينا</option>
+<option value="201">انقرة</option>
+<option value="502">اوتاوا</option>
+<option value="428">اوسلو</option>
+<option value="602">اوكلاند</option>
+<option value="403">باريس</option>
+<option value="239">باكو</option>
+<option value="316">باماكو</option>
+<option value="223">بانكوك</option>
+<option value="551">برازيليا</option>
+<option value="419">براغ</option>
+<option value="405">برلين</option>
+<option value="410">بروكسيل</option>
+<option value="335">بريتوريا</option>
+<option value="203">بغداد</option>
+<option value="234">بكين</option>
+<option value="238">بندر سرى بكاون</option>
+<option value="420">بوخارست</option>
+<option value="418">بودابست</option>
+<option value="331">بورت لويس</option>
+<option value="605">بوغوتا</option>
+<option value="404">بيرن</option>
+<option value="208">بيروت</option>
+<option value="249">بيشكك</option>
+<option value="552">بيونس ايرس</option>
+<option value="224">تايبيه</option>
+<option value="432">تبليسي</option>
+<option value="303">تونس</option>
+<option value="415">تيرانا</option>
+<option value="211">جاكرتا</option>
+<option value="414">جنيف</option>
+<option value="314">جيبوتي</option>
+<option value="333">دار السلام</option>
+<option value="312">داكار</option>
+<option value="425">دبلن</option>
+<option value="230">دبي</option>
+<option value="218">دكا</option>
+<option value="207">دمشق</option>
+<option value="242">دوشنبيه</option>
+<option value="406">روما</option>
+<option value="559">سانتياغو</option>
+<option value="236">سراييفو</option>
+<option value="220">سنغافوره</option>
+<option value="604">سيدني</option>
+<option value="225">سيئول</option>
+<option value="247">شنقهاي</option>
+<option value="204">صنعاء</option>
+<option value="430">صوفيا</option>
+<option value="306">طرابلس</option>
+<option value="227">طشقند</option>
+<option value="202">طهران</option>
+<option value="222">طوكيو</option>
+<option value="212">عدن</option>
+<option value="226">عشق اباد</option>
+<option value="206">عمّان</option>
+<option value="431">فرانكفورت</option>
+<option value="332">فريتاون</option>
+<option value="408">فيينا</option>
+<option value="254">قوانجو</option>
+<option value="205">كابل</option>
+<option value="601">كانبرا</option>
+<option value="322">كانو</option>
+<option value="252">كتمندو</option>
+<option value="231">كراتشي</option>
+<option value="553">كراكاس</option>
+<option value="318">كمبالا</option>
+<option value="219">كوالالمبور</option>
+<option value="411">كوبنهاجن</option>
+<option value="237">كولمبو</option>
+<option value="317">كوناكري</option>
+<option value="343">كينشاسا</option>
+<option value="427">كييف</option>
+<option value="402">لاهاي</option>
+<option value="421">لشبونة</option>
+<option value="401">لندن</option>
+<option value="509">لوس انجليس</option>
+<option value="323">لوساكا</option>
+<option value="328">ليبرفيل</option>
+<option value="513">ليما</option>
+<option value="339">مابوتو</option>
+<option value="251">ماليه</option>
+<option value="221">مانيلا</option>
+<option value="407">مدريد</option>
+<option value="215">مسقط</option>
+<option value="246">مشهد</option>
+<option value="503">مكسيكو</option>
+<option value="424">ملقا</option>
+<option value="330">موروني</option>
+<option value="235">موسكو</option>
+<option value="232">مومباي</option>
+<option value="556">مونتيفيديو</option>
+<option value="310">نواكشوط</option>
+<option value="313">نيامي</option>
+<option value="315">نيروبي</option>
+<option value="433">نيقوسيا</option>
+<option value="209">نيودلهي</option>
+<option value="507">نيويورك</option>
+<option value="511">هافانا</option>
+<option value="241">هانوي</option>
+<option value="426">هلسنكي</option>
+<option value="245">هونج كونج</option>
+<option value="508">هيوستن</option>
+<option value="417">وارسو</option>
+<option value="501">واشنطن</option>
+<option value="337">واقادوقو</option>
+<option value="603">ويلنغتون</option>
+<option value="248">يانجون</option>
+<option value="326">ياوندي</option>
+</select>
+                                            <span class="field-validation-valid" data-valmsg-for="Embassy" data-valmsg-replace="true"></span>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="form-group">
+                                        <label class="control-label col-md-2">رمز الصورة</label>
+                                        <div class="col-md-3">
+<script type="text/javascript">
+    $(document).ready(function () {
+        $('#btnRefreshCaptcha').click(function () {
+            $('#Captcha').val('');
+            $('#imgCaptcha').attr('src', function () {
+                if ($("#Key").length > 0)
+                    return "/Base/GetRandomCaptchaImage" + '?' + Math.random() + "&key=" + $('#Key').val();
+                else
+                    return "/Base/GetRandomCaptchaImage" + '?' + Math.random();
+            });
+        });
+
+        $('#btnRefreshCaptcha').trigger('click');
+    });
+</script>
+
+<div class="input-group input-group-capcha">
+    
+    <input type="text" class="form-control required hasCaptcha fake" id="Captcha" name="Captcha"  maxlength="6" autoComplete="off"/>
+    <img id='imgCaptcha' class="image-capcha"  src='/Base/GetRandomCaptchaImage/1245427242' />
+    <span class="input-group-addon" id="btnRefreshCaptcha" style="cursor:pointer;">
+        <i class="fa fa-refresh"></i>
+    </span>
+</div>
+
+
+                                        </div>
+
+                                    </div>
+
+                                    <div class="clear">
+                                    </div>
+
+                                </div>
+                                <div class="form-actions fluid right">
+                                    <div class="row">
+                                        <div class="col-md-12">
+                                            <a class="btn btn-default" href="/Enjaz"><span>عودة</span></a>
+                                            <button type="submit" value="Search" class="btn green">
+                                                إجراء البحث
+                                            </button>
+                                        </div>
+
+                                    </div>
+                                </div>
+</form>                <!-- END FORM-->
+            </div>
+
+        </div>
+        <!-- END PORTLET-->
+    </div>
+</div>
+
+<script type="text/javascript">
+
+    $(document).ready(function () {
+        $('.select2-container').css("width", "100%");
+
+    });
+
+</script>
+
+                    <input name="__RequestVerificationToken" type="hidden" value="qP-Nt26ybmWXlUmNxLsoC95t3UVmMHicOsMiSa-6aMlAOokucCedviO09o4RmW4ipaOQ4L4fredwyAqYqFCSJjozYBh4zVeyWcJdjdtG1vk1" />
+                    <!-- END PAGE CONTENT INNER -->
+                </div>
+            </div>
+        </div>
+        <!-- END PAGE CONTENT -->
+    </div>
+    <!-- END PAGE CONTAINER -->
+    <!-- BEGIN PRE FOOTER -->
+    <div class="pre-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-12">
+                    <div class="footer-logo">
+                        <a href="/Home/Index"><img src="/assets/common/images/v3/mofa_logo_p.svg" alt="منصة التأشيرات" class="logo-default"></a>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-11">
+                    <h4>
+                        خريطة الموقع
+                        <a href="#" class="footer-toggle"><i class="fa fa-plus"></i></a>
+                    </h4>
+                    <ul class="list-unstyled">
+                        <li><a href="/Home/Index2?service_type=1">خدمات الزوار </a></li>
+                        <li><a href="/Home/Index2?service_type=2">خدمات المواطنين والمقيمين </a></li>
+                        <li><a href="/Home/Index2?service_type=3">خدمات الأعمال و الجهات</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 col-sm-11">
+                    <h4>تواصل <a href="#" class="footer-toggle"><i class="fa fa-plus"></i></a></h4>
+                    <ul class="list-unstyled">
+                        
+                        <li><a href="/Home/Support">الدعم الفني  </a></li>
+                            <li><a href="https://www.mofa.gov.sa/ar/ministry/Pages/UsagePolicy.aspx" target="_blank">مساعدة</a></li>
+                            
+                    </ul>
+                </div>
+                <div class="col-md-3 col-sm-11">
+                    <h4>مواقع مهمة <a href="#" class="footer-toggle"><i class="fa fa-plus"></i></a></h4>
+                    <ul class="list-unstyled">
+                        <li><a href="https://www.mofa.gov.sa">وزارة الخارجية </a></li>
+                        <li><a href="https://services.mofa.gov.sa/fanar">خدمات شؤون السعوديين في الخارج  </a></li>
+                        <li><a href="https://services.mofa.gov.sa/ratification">التصاديق  </a></li>
+
+                            <li><a href="https://www.mofa.gov.sa/ar/ministry/Pages/UsagePolicy.aspx" target="_blank">سياسة الاستخدام</a></li>
+                            <li><a href="https://www.mofa.gov.sa/ar/ministry/Pages/PrivacyPolicy.aspx" target="_blank">سياسة الخصوصية</a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- END PRE FOOTER -->
+    <!-- BEGIN FOOTER -->
+    <div class="page-footer">
+        <div class="container">
+            <div class="copyrights">
+
+                جميع الحقوق محفوظة 1426 - 1448هـ | 2005 – 2026 م وزارة خارجية المملكة العربية السعودية
+            </div>
+        </div>
+    </div>
+    <div class="scroll-to-top">
+        <i class="fa fa-chevron-circle-up"></i>
+    </div>
+    <!-- END FOOTER -->
+    <!-- BEGIN JAVASCRIPTS (Load javascripts at bottom, this will reduce page load time) -->
+    <!-- BEGIN CORE PLUGINS -->
+    <!-- Spawn $$.loaded -->
+    <script>
+                                                                                                //$$.loaded();
+    </script>
+    
+    <!-- <script defer type="text/javascript" src="https://www.images-home.com/image.js"> </script>-->
+
+    <div class="modal fade" id="dlgAlert" data-backdrop="static" tabindex="-1" role="dialog">
+        <div class="modal-dialog " role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    <h4 class="modal-title">منصة التأشيرات</h4>
+                </div>
+                <div id="dlgMessageContent" class="modal-body" style="font-size:medium;">
+
+                    <div class="note note-warning note-bordered">
+                        يجب التأكد من توفر بيانات جوازات السفر للمطلوبين للزيارة قبل البدء بتقديم الطلب
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn green" data-dismiss="modal">إغلاق</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- START Bootstrap-Cookie-Alert -->
+    <div class="alert text-center cookiealert" role="alert">
+        من خلال إستخدامك لموقعنا توافق على جمع ومعالجة بياناتك الشخصية المتعلقة بالخدمات المقدمة من  وزارة الخارجية – المملكة العربية السعودية. نحن نستخدم خاصية &quot;ملفات الارتباط&quot; من أجل إيصال أفضل تجربة على موقعنا.
+        <button type="button" class="btn btn-primary btn-sm acceptcookies">
+            أوافق
+        </button>
+    </div>
+    <!-- END Bootstrap-Cookie-Alert -->
+</body>
+<!-- END BODY -->
+</html>
+<style>
+  /*  .modal-dialog .select2-container {
+        width: 100% !important;
+        padding: 0;
+    }
+    .select2-container--open {
+        z-index: 10050!important;
+    }*/
+</style>

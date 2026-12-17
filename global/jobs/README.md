@@ -175,7 +175,7 @@ Women on video tell of both kinds of home. This shows what can happen, but not h
 
 Both got word out, and their families complained to the expatriates' welfare authorities <sup>[N22](#n22), [9:00](https://www.youtube.com/watch?v=7HXeZhF-HiY&t=540s), [N23](#n23), [6:54](https://www.youtube.com/watch?v=AQcdEMupCrk&t=414s)</sup>. It still wasn't easy. For one, a cousin knew people at the ministry, and Tk 6.5 lakh was paid, by the man who sent her as she tells it, before she was flown home <sup>[N22](#n22), [10:00](https://www.youtube.com/watch?v=7HXeZhF-HiY&t=600s)</sup>. The other sent her husband photos of her injuries <sup>[N23](#n23), [3:52](https://www.youtube.com/watch?v=AQcdEMupCrk&t=232s)</sup>, and an embassy officer then promised a ticket within two days <sup>[N23](#n23), [4:20](https://www.youtube.com/watch?v=AQcdEMupCrk&t=260s)</sup>. Before she left she was made to say on video, falsely, that no one had hit her and she was owed nothing <sup>[N23](#n23), [0:25](https://www.youtube.com/watch?v=AQcdEMupCrk&t=25s)</sup>.
 
-If you are in danger, get out and go to the embassy or consulate, never to a stranger. If you can, call the embassy's free line first, 8001000125: leaving without telling anyone can get you reported absent, which makes you illegal (Saudi Arabia guide, Work visa: domestic worker, If something goes wrong).
+If you are in danger, get out and go to the embassy or consulate, never to a stranger. If you can, call the embassy's free line first, 8001000125: leaving without telling anyone can get you reported absent. From the day you stop working you have 60 days to leave for good, or, after two years in the country, to move to a new employer; after that you are illegal <sup>[5](#o5), [6](#o6)</sup>. Act the same day and don't wait for a message: "absent from work" may show only when the 60 days are over <sup>[7 (2024)](#o7)</sup>. After a report you may ask for your own final exit <sup>[8 (2024)](#o8)</sup> (Saudi Arabia guide, Work visa: domestic worker, If something goes wrong).
 
 **Before you fly**
 
@@ -205,6 +205,8 @@ About 25,300 of those cleared for house work in Saudi Arabia in 2026 were men <s
 **Outside work.** One man pays his sponsor SR 300 a month and works in a hotel, his friend says <sup>[N29 (2024)](#n29), [1:55](https://www.youtube.com/watch?v=iqcAj8dImuI&t=115s)</sup>. The rule forbids it: work only for that household, or you can be fined, banned or deported (Saudi Arabia guide, Work visa: domestic worker, Your rights at work).
 
 **Iqama.** The sponsor must pay. One man says it costs only SR 600 a year <sup>[N27 (2024)](#n27), [1:31](https://www.youtube.com/watch?v=fKp-kmO51r4&t=91s)</sup>. Yet some new workers are told SR 8,000 to 10,000, or the sponsor won't make it <sup>[N30](#n30), [0:04](https://www.youtube.com/watch?v=QBC2NRRRVC8&t=4s)</sup>. If you have none after 30 days, the ministry can move you without the sponsor's consent (Saudi Arabia guide, Domestic worker to another household).
+
+**If the sponsor has no work or you stop going,** he can report you absent. From the day you stop working you have 60 days to leave for good, or, after two years in the country, to move to a new employer; after that you are illegal <sup>[5](#o5), [6](#o6)</sup>. Act the same day and don't wait for a message: "absent from work" may show only when the 60 days are over <sup>[7 (2024)](#o7)</sup>. After a report you may ask for your own final exit <sup>[8 (2024)](#o8)</sup>. Call the embassy free on 8001000125 (Saudi Arabia guide, Work visa: domestic worker, If something goes wrong).
 
 **Ask before paying**
 
@@ -591,7 +593,7 @@ About 10,000 people: Maldives 2,000, UAE 1,800, Singapore 1,100, Qatar 1,000, Fi
 
 ## 13 Sewing and tailoring
 
-About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000 <sup>[1](#o1)</sup>. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory <sup>[1](#o1)</sup>. In Jordan the government agency BOESL takes women, mostly aged 20 to 35 (21 to 39 on some notices), who pass a sewing test (Jordan guide, Who qualifies; Step 1: Find a real job). Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army <sup>[N101](#n101)</sup>. About 800 people at least were cleared for Russia as sewing workers from 1 January to 16 December 2026 <sup>[5](#o5)</sup>. We would not go to Russia while the war lasts, even for real sewing work: see "Russia" in the Other destinations doc.
+About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000 <sup>[1](#o1)</sup>. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory <sup>[1](#o1)</sup>. In Jordan the government agency BOESL takes women, mostly aged 20 to 35 (21 to 39 on some notices), who pass a sewing test (Jordan guide, Who qualifies; Step 1: Find a real job). Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army <sup>[N101](#n101)</sup>.
 
 <a id="sewing-in-a-factory-in-jordan"></a>
 
@@ -681,7 +683,7 @@ About 900 people, just over half of them to Qatar and the UAE (about 240 each) <
 
 ## 21 Phone, mobile and electronics repair
 
-Almost closed. About 400 people went for phone, electronics or telecom repair: Saudi Arabia 200, Maldives 100 <sup>[1](#o1)</sup>. Saudi Arabia has kept selling and repairing phones for Saudis since 2016 <sup>[6 (2016)](#o6)</sup>, so a "mobile technician" visa there needs a hard look. So few people go for this that you should compare the roads above too. South Korean factories take Bangladeshis for electrical and electronics work through BOESL, with a Korean language test first (South Korea guide, Step 1: Check you qualify); experience in repair does not replace the test.
+Almost closed. About 400 people went for phone, electronics or telecom repair: Saudi Arabia 200, Maldives 100 <sup>[1](#o1)</sup>. Saudi Arabia has kept selling and repairing phones for Saudis since 2016 <sup>[9 (2016)](#o9)</sup>, so a "mobile technician" visa there needs a hard look. So few people go for this that you should compare the roads above too. South Korean factories take Bangladeshis for electrical and electronics work through BOESL, with a Korean language test first (South Korea guide, Step 1: Check you qualify); experience in repair does not replace the test.
 
 <a id="caring-for-old-sick-or-young-people"></a>
 
@@ -718,8 +720,11 @@ About 500 people: Saudi Arabia 200, and about 100 each in the Maldives, Japan an
 2. <a id="o2"></a>BMET, Mar 2026. [TTC-wise occupations tested under SVP (Bangla, Word file)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/2/dc7e2b1f-5458-4a46-9197-958e2cd8941e.docx). Accessed 17 Dec 2026.
 3. <a id="o3"></a>Ministry of Human Resources and Social Development, Saudi Arabia, 20 Feb 2024. [Cabinet extends the levy exemption for small establishments (Arabic)](https://www.hrsd.gov.sa/media-center/news/200220241). Accessed 17 Dec 2026. Possibly outdated.
 4. <a id="o4"></a>Umm al-Qura, the Saudi official gazette, 1 Mar 2024. [Cabinet Decision 665: extension of items two and three of Decision 515 (Arabic)](https://www.uqn.gov.sa/details?p=24615). Accessed 17 Dec 2026. Possibly outdated.
-5. <a id="o5"></a>BMET (Overseas Employment Platform), 17 Dec 2026. [Country clearance report by month and job name: Russia, Belarus, Mongolia and Central Asia, 2023 to 16 December 2026](https://www.oep.gov.bd/reports/country-clearance). Accessed 17 Dec 2026.
-6. <a id="o6"></a>Ministry of Labor, Saudi Arabia, Mar 2016. [Ministerial Decision No. 1592: selling and maintaining mobile phones limited to Saudis](https://www.hrsd.gov.sa/sites/default/files/2023-02/1592.pdf). Accessed 17 Dec 2026. Possibly outdated.
+5. <a id="o5"></a>Saudi Ministry of Human Resources and Social Development (MHRSD), 15 Feb 2026. [Work interruption service for household workers on Musaned (Arabic)](https://www.hrsd.gov.sa/n/5579557). Accessed 17 Dec 2026.
+6. <a id="o6"></a>Saudi Ministry of Human Resources and Social Development (MHRSD), 8 Mar 2026. [Work Stoppage Service for domestic workers on Musaned](https://www.hrsd.gov.sa/en/media-center/news/%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9-%D8%B9%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D9%84). Accessed 17 Dec 2026.
+7. <a id="o7"></a>Saudi Ministry of Human Resources and Social Development (MHRSD), Apr 2024. [Controls to improve the contractual relationship of domestic workers (Arabic text)](https://www.hrsd.gov.sa/sites/default/files/2024-04/%D8%B8%D9%88%D8%A7%D8%A8%D8%B7%20%D8%AA%D8%AD%D8%B3%D9%8A%D9%86%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF%D9%8A%D8%A9%20%D9%84%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9.pdf). Accessed 17 Dec 2026. Possibly outdated.
+8. <a id="o8"></a>Saudi Ministry of Human Resources and Social Development, May 2024. [Controls to Improve the Contractual Relationship of Domestic Workers](https://www.hrsd.gov.sa/sites/default/files/2024-05/Controls%20to%20Improve%20the%20Contractual%20Relationship%20%20of%20Domestic%20Workers%20and%20their%20Equivalents.pdf). Accessed 7 Nov 2026. Possibly outdated.
+9. <a id="o9"></a>Ministry of Labor, Saudi Arabia, Mar 2016. [Ministerial Decision No. 1592: selling and maintaining mobile phones limited to Saudis](https://www.hrsd.gov.sa/sites/default/files/2023-02/1592.pdf). Accessed 17 Dec 2026. Possibly outdated.
 
 <a id="needs-an-official-source"></a>
 

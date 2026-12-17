@@ -966,3 +966,17 @@ Citation-precision or wording points found in the final independent check and no
   - A search by CR National Number (unified number) is not yet tried live.
   - Whether ZATCA shows a struck-off CR as not registered.
 - **ZATCA's terms (read 5 Dec 2026):** the lookup's disclaimer forbids using the data "for marketing, promotion, data analysis or exploited for selling purposes" and says ZATCA isn't responsible for its accuracy. A worker checking an employer fits; the bot guides only. The text is in `sources/zatca-vat-lookup-2026-12.md`.
+
+# apps and government sites, 17 December 2026
+
+Full trace: passes/2026-12-17-jobs-study/roads/portals-saudi/ (findings.md, check.md).
+
+- **Household workers, 60 days.** The ministry's Arabic page of 15 February 2026 counts from the day of the stoppage (after two years in the country); for the first two years it gives no start day. The 2024 controls count both groups from the day the report was filed. The guide says count from the day you stopped working, the earlier of the two. The rule dates from 4 April 2024; February 2026 is only the launch of the Musaned service.
+- **Two statuses.** "Interrupted from work" (منقطع) during the 60 days, "absent" (متغيب) after them. The ministry's English text of the controls says "absent" for both; the Arabic is followed.
+- **Own final exit, household workers.** The 2024 controls let the worker ask from the day of the report. SK0021 (a travel blog) says Absher's ordinary service excludes them. Both are in the guide.
+- **Transfer notice.** The 2021 guide says 90 days; Qiwa said on 12 June 2026 that the contract's own notice counts, 90 only with no recorded contract. Qiwa is followed.
+- **Own exit visa on Absher.** One filmed refusal (22 April 2025), for leave, not final exit. The only list of excluded occupations is from 2021.
+- **Final exit visa length.** 60 days; Jawazat (January 2025): with 30 to 60 days left on the iqama it ends with the iqama. In January 2024 Jawazat had said 60 days whatever the iqama (ajel.sa/thehour/sl6d7ihfd6, not saved).
+- **Final exit permit fee.** Two workers say the request is free (2025); the ministry in January 2021 spoke of a fee before the visa.
+- **Recheck in March 2027:** changes to the household workers' regulation, published 9 December 2026, start 90 days after the Official Gazette. Al-Watan says recruitment offices must then house a worker for two years after arrival, also when he has stopped working (alwatan.com.sa/article/1190869).
+- Not reachable from here on 17 December 2026: absher.sa, qiwa.sa, najiz.sa, chi.gov.sa.

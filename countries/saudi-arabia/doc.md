@@ -343,14 +343,14 @@ Cases:
 
 ### What ties you to the employer
 
-You are tied to your kafil, normally your employer: your visa and iqama belong to him [A0002]. After 12 months a company worker can change employer without consent if his contract is recorded on Qiwa, and he can resign and leave on his own exit visa, which needs a valid iqama; domestic and farm workers don't have these rights [C0053, C0179, C0146, C0165, SK0006].
+You are tied to your kafil, normally your employer: your visa and iqama belong to him [A0002]. After 12 months a company worker can change employer without consent if his contract is recorded on Qiwa, and he can resign and ask for his own exit visa, which needs a valid iqama though Absher doesn't always accept the request; domestic and farm workers don't have these rights [C0053, C0179, C0146, C0165, SK0006, SV0118].
 
 - *To enter:* only your sponsor can bring you in, because the work visa names the sponsor and your occupation [A0002, B0075]. On arrival you get a border number (বর্ডার নম্বর), the 10-digit number Jawazat (the passports directorate) gives you until the iqama is issued [SM0030].
 - *To renew:* only the employer gets and renews your iqama and work permit, and pays for them [C0020].
 - *The first six months:* since 19 February 2025 a trial period of up to 180 days can be written into the contract, and either side may end the contract during it [SM0002, SM0003]. Who pays the ticket home: see If you resign or are dismissed.
 - *To quit:* you are free to quit with notice, and without notice if the employer breaks its duties (see If you resign or are dismissed) [C0027, C0029]. Just stopping work lets the employer dismiss you without end-of-service pay and report you absent [C0028].
-- *To change employer (kafil bodol, কফিল বদল, or kafala, কাফালা):* for the first 12 months you are tied to your employer; after that you can move mid-contract with 90 days' notice, and at any time, even without a valid iqama or a Qiwa contract, if you go unpaid 3 months, your iqama or permit expires or the employer disappears; the employer is only notified [C0053, C0055, C0057]. How: see If you want to change employer.
-- *To leave:* a company worker issues his own exit and re-entry visa (khuruj, খুরুজ) or final exit (khuruj nihai) on Absher or Qiwa [C0146, SM0047]; a domestic worker can't, because the employer issues it [SK0021]. A worker the sponsor reports for a crime or damage, such as theft, is declared matloob (মাতলুব, wanted) and must settle the case before he can leave [SM0046, SM0039].
+- *To change employer (kafil bodol, কফিল বদল, or kafala, কাফালা):* for the first 12 months you are tied to your employer; after that you can move mid-contract with the notice in your contract (90 days if none is recorded) [SV0136], and at any time, even without a valid iqama or a Qiwa contract, if you go unpaid 3 months, your iqama or permit expires or the employer disappears; the employer is only notified [C0053, C0055, C0057]. How: see If you want to change employer.
+- *To leave:* since 2021 a company worker may issue his own exit and re-entry visa (khuruj, খুরুজ) or final exit (khuruj nihai) on Absher or Qiwa [C0146, SM0047], but it doesn't always work: in April 2025 Absher refused an ordinary labourer's (amel adi) own request for leave (see Going home on leave and coming back) [SV0118]; for a domestic worker the employer issues it [SK0021], except after an absence report, when the worker may ask himself (see Work visa: domestic worker, If something goes wrong) [SV0129]. A worker the sponsor reports for a crime or damage, such as theft, is declared matloob (মাতলুব, wanted) and must settle the case before he can leave [SM0046, SM0039].
 - *Working for someone else:* only through Ajeer, the labour ministry's platform for temporary work for a company that isn't your sponsor; the other company applies for an Ajeer permit, the proof you are lawfully at its site [SM0006, SM0007]. Any other outside work is illegal [C0021].
 
 #### Changing employer: what it costs
@@ -359,7 +359,6 @@ Officially you pay nothing: the new employer pays the government transfer fee, S
 
 > **Need to know**
 > - What do brokers or kafils charge a worker in 2026 to arrange a transfer?
-> - Does the 90-day notice rule for changing employer from the 2021 reforms still stand under the 2025 Labour Law?
 
 #### Which law covers you
 
@@ -376,7 +375,7 @@ Your employer may not keep it (see Your rights at work, Your passport) [C0022].
 
 #### Huroob (হুরুব), or "absent from work"
 
-Huroob is the employer's report on Qiwa that you stopped coming to work. An employer can file it only if your contract isn't recorded on Qiwa [C0062], and for a company worker the report can't be withdrawn [C0064]. Kafils answer workers who protest about money or the iqama with huroob [SL0036], and in 2022 workers reported employers filing false reports and demanding bribes to withdraw them [C0114]. Left unresolved, it makes you illegal and brings a 3 to 5 year re-entry ban [C0067, E0057]. A company worker has 60 days to act: with over 12 months in Saudi Arabia he can move to a new employer; with less he can only leave [C0063]. A household worker doesn't have those 60 days [SK0021, D0036], and for farm workers and herders we found no rule. What to do: see "If your employer reports you absent (huroob)".
+Huroob is the employer's report on Qiwa that you stopped coming to work. An employer can file it only if your contract isn't recorded on Qiwa [C0062], and for a company worker the report can't be withdrawn [C0064]. Kafils answer workers who protest about money or the iqama with huroob [SL0036], and in 2022 workers reported employers filing false reports and demanding bribes to withdraw them [C0114]. Left unresolved, it makes you illegal and brings a 3 to 5 year re-entry ban [C0067, E0057]. A company worker has 60 days to act: with over 12 months in Saudi Arabia he can move to a new employer; with less he can only leave [C0063]. A household worker has 60 days too, counted from the day he stopped working: in his first two years in Saudi Arabia he can only leave for good; after two years he can leave or move to a new employer [SV0127, SV0098, SV0099]. For farm workers and herders we found no rule. What to do: see "If your employer reports you absent (huroob)".
 
 > **Need to know**
 > - What does a worker pay in 2026 to have a huroob report lifted?
@@ -389,7 +388,7 @@ You are undocumented: no bank, money transfer or SIM, and detention and deportat
 - **Make the employer renew it.** It is his job and his bill [C0020]: complain on 19911 [B0109]. If the work permit expired over 12 months ago, act before 31 December 2026 (see Amnesties and grace periods) [YT0110].
 - **Company worker:** you can move to a new employer without consent, if one takes you [C0055].
 - **Household worker:** if it isn't renewed within 30 days, the ministry can move you without your employer's consent [D0031, D0034].
-- **Going home:** you can't issue your own final exit without a valid iqama [C0165], so the way home is the Special Exit Programme (see Going home without valid papers) [E0027].
+- **Going home:** you can't issue your own final exit without a valid iqama [C0165], so the way home is the labour ministry's final exit permit, which you ask for in its app, or the embassy's Special Exit Programme (see Going home without valid papers) [SV0111, E0027]. Decide first whether you want to stay: a valid exit permit stops a move to a new employer on Qiwa [SV0137].
 
 ### What goes wrong most, and what people wrongly believe
 
@@ -505,14 +504,14 @@ Owner-run restaurants usually give no day off, the second restaurant worker says
 
 *Company worker*
 
-- **No iqama yet:** it is due within 90 days of landing [B0108]. Call the embassy's free line, 8001000125, before then. After that you are illegal: complain on 19911 [B0109], and look for a new employer. You don't need your sponsor's consent (see If you want to change employer) [C0055].
+- **No iqama yet:** it is due within 90 days of landing [B0108]. Call the embassy's free line, 8001000125, before then. After that you are illegal: complain on 19911 [B0109], and look for a new employer. You don't need your sponsor's consent (see If you want to change employer) [C0055]. Qiwa can't move you on a border number alone: you need an iqama number first, which people take out at Jawazat through a service office (maktab khidmat) [SV0137, SV0146].
 - **Iqama expired:** you can be detained and deported [B0132]. Make your employer renew it, or move to a new one without his consent (see An expired iqama) [C0020, C0055]. If the work permit expired over 12 months ago, or was still not made over 6 months after you joined, act before 31 December 2026 (see Amnesties and grace periods) [YT0110].
-- **Reported absent (huroob, হুরুব):** you have 60 days. With over 12 months there, you can move to a new employer. With less, you can only leave, and your own final exit needs a valid iqama (see If your employer reports you absent (huroob)) [C0063, C0165].
+- **Reported absent (huroob, হুরুব):** you have 60 days. Act at once; "Absent from work" may show only when they are over [SV0135]. With over 12 months there, you can move to a new employer. With less, you can only leave, and your own final exit needs a valid iqama (see If your employer reports you absent (huroob)) [C0063, C0165].
 
 *House driver or other household worker*
 
 - **No iqama, or not renewed, within 30 days:** the ministry can move you without your employer's consent (see Work visa: domestic worker, If something goes wrong) [D0031].
-- **Reported absent:** those 60 days aren't for you. Your employer can withdraw the report within 15 days; after that it is final [D0036]. Call the embassy at once.
+- **Reported absent:** you have 60 days; count from the day you stopped working [SV0127, D0038]. In your first two years there you can only leave for good; after two years you can leave or move to a new employer [SV0098, SV0099]. Act the same day: don't wait for a message, or for the 15 days in which your employer can withdraw the report [D0036, SV0134]. Call the embassy on 8001000125 and ask how to file for your own final exit [SV0129, E0024].
 
 *Herder or farm worker for one man*
 
@@ -553,7 +552,7 @@ This visa is for a job with a Saudi company. The whole process usually takes abo
 - The pre-departure orientation (PDO): Tk 100 plus a Tk 100 platform charge (see Step 8) [B0166].
 - The Wage Earners' Welfare Board fee: Tk 5,500 [A0011].
 - Migrant worker insurance: Tk 1,000, covering death or permanent disability for Tk 10 lakh over 5 years [A0012].
-- BMET clearance and smart card: Tk 250 [B0096].
+- BMET clearance and smart card: Tk 250 (abolished in December 2024, still in BMET's charter) [B0096].
 - Source income tax at BMET clearance: Tk 500 for a Saudi single visa [B0096].
 
 > **Need to know**
@@ -662,6 +661,15 @@ Pay nothing until the agency (item 1), the company (below) and the visa (Step 7)
   > - Which web address does the QR code on a new CR certificate open, and does it show whether the CR is active or suspended?
   > - Can someone without a Saudi ID or iqama see a CR's status anywhere, for example on business.sa?
 
+- **Ask whether the firm will employ you or lend you out.** A labour supplier sponsors workers and rents them to other firms through Ajeer, the labour ministry's platform for that [SV0097, SM0006]. The visa paper can't tell you which one you have: nearly every visa names a firm, and some firms exist only to sell visas, a travel agency owner said in September 2025 [SV0094, SV0095]. He also said McDonald's, KFC and Albaik don't send visas to Bangladesh for cleaners or beginners, so be doubtful of a visa sold that way [SV0096].
+
+  1. Ask the agency in writing: "Will I work at the firm on my visa, or be sent to other firms? Where is the workplace, and who pays my wage each month?" Compare the answer with the contract (see Step 2).
+  2. Look at the sponsor's name on the visa (see Step 7, item 2). Finding a firm of the same name on Google or Facebook proves nothing about your visa.
+  3. After you arrive, you may work for another firm only with an Ajeer permit, which that firm applies for; ask to see it before you start [SM0007].
+
+  > **Need to know**
+  > - Is there a public list of Saudi firms licensed to lend out labour?
+
 - **Look for BMET's permission letter for your job.** A worker on a single visa won't find a letter (see The legal maximum and what people really pay), so for them the DEMO check (next point) is the one that counts [RB0034]. A letter names the agency and RL number, the Saudi company and sponsor ID, the visa and demand numbers, the job, the number of workers, salary and benefits, and the most the agency may take from each worker [A0017].
 
   You'll need: the agency's name or RL number.
@@ -738,7 +746,7 @@ Some are free visas or household visas with no real job (2020, 2025) [SH0024, RA
 5. **Let the agency carry the file, in this order.** From medical to flight usually takes 1.5-2.5 months, a month at the fastest [RB0031].
 
    1. *Medical:* book the Wafid slip yourself (see Step 4). Agencies say you can't, and take it for about Tk 1,500 (USD 10 plus about Tk 200 for the shop) [RB0044, RB0021].
-   2. *MOFA (মোফা):* after a fit result the agency files your visa application on Enjaz with your passport and photo; from then a search shows the sponsor's name and the application number (see Step 7) [RB0023, SI0006]. Check the sponsor and agency on it before paying the next part. Drop out after MOFA and the agency charges a "MOFA fine", usually Tk 3,000 [RB0023]. Some agencies won't file until you bring police clearance, so apply early (see Step 6) [RB0025].
+   2. *MOFA (মোফা):* after a fit result the agency files your visa application on Enjaz with your passport and photo; from then a search by your passport number shows the sponsor's name, your job and the application number (see Step 7, item 2) [RB0023, SI0006, SV0091]. Check the sponsor and agency on it before paying the next part. Drop out after MOFA and the agency charges a "MOFA fine", usually Tk 3,000 [RB0023]. Some agencies won't file until you bring police clearance, so apply early (see Step 6) [RB0025].
    3. *Skill test,* if the occupation is a listed trade (see Step 3) [A0058]. It can also come before the medical, since the certificate lasts five years [A0104].
    4. *Tasheer fingerprints:* the agency books the slip (what it costs and what the agency may charge: see Step 5). Once all papers reach the Saudi mission the e-visa can be issued in 3-4 days; agencies quote a week to two months [RB0046, RB0029]. Check the e-visa yourself (see Step 7) [B0075, B0077].
    5. *Orientation and BMET's own fingerprint:* the 3-day orientation (see Step 8), then a second fingerprint, BMET's bio-enrolment ("bio finger"), for the clearance card [RB0028].
@@ -780,15 +788,15 @@ Some are free visas or household visas with no real job (2020, 2025) [SH0024, RA
 
 *The sponsor's weapons:* working for anyone but the sponsor breaks Article 39 of the Labour Law, a SR 10,000 fine and deportation for the worker the first time [RA0009, D0030] (a household worker isn't under that law: a fine up to SR 2,000, a ban on working in Saudi Arabia, or both [SK0001, D0020]); since February 2026 a business that lets its workers work for others faces up to SR 100,000 [RC0034]. So a sponsor whose worker is caught outside reports him absent (huroob), and one worker-writer described kafils filing theft cases, sometimes for over a crore taka, which stop the worker going home [RC0035]. Don't sign or thumbprint blank or unexplained papers for the kafil [RC0036].
 
-*If it fails, on a company visa:* no iqama after 90 days, complain on 19911 (After you arrive) [B0109]. You can move employer without consent once your work permit has expired or was never issued [C0055], issue your own exit and re-entry or final exit visa on Absher or Qiwa [C0146], and if reported absent you have 60 days to transfer, if you have been in Saudi Arabia over 12 months, or to take a final exit, which needs a valid iqama [C0063, C0165].
+*If it fails, on a company visa:* no iqama after 90 days, complain on 19911 (After you arrive) [B0109]. You can move employer without consent once your work permit has expired or was never issued, but not on a border number alone: you need an iqama number first [C0055, SV0137], issue your own exit and re-entry or final exit visa on Absher or Qiwa (it doesn't always work: see Going home on leave and coming back) [C0146, SV0118], and if reported absent you have 60 days to transfer, if you have been in Saudi Arabia over 12 months, or to take a final exit, which needs a valid iqama [C0063, C0165].
 
-*If it fails, on a household visa:* only the domestic worker rules apply. The ministry can move you to another employer if your iqama isn't issued or renewed within 30 days [D0031], but you cannot issue your own final exit visa; the employer does it on Absher, which is the kafil's real hold over free-visa men [SK0021].
+*If it fails, on a household visa:* only the domestic worker rules apply. The ministry can move you to another employer if your iqama isn't issued or renewed within 30 days [D0031], but the employer normally issues your final exit visa on Absher, which is the kafil's real hold over free-visa men [SK0021]. If he reports you absent, you have 60 days from the day you stopped working and may ask for the exit yourself [SV0129, SV0127].
 
 *Either way:* the embassy's online form has a "no iqama after arrival" option, and the Special Exit Programme covers workers whose iqama was never issued (Going home without valid papers) [E0089, E0027]. Until 31 December 2026 an employer can still regularise a permit not issued within 6 months of joining [YT0110, G0015]; on a company visa don't wait for him, you can move without consent [C0055].
 
 #### While you look: register on OEP and learn a trade
 
-1. **Register on the Overseas Employment Platform (OEP),** BMET's website for applying for TTC training, the compulsory 3-day pre-departure orientation and BMET clearance [A0109, A0027].
+1. **Register on the Overseas Employment Platform (OEP),** BMET's website for applying for TTC training, the compulsory 3-day pre-departure orientation and BMET clearance [A0109, A0027]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [A0026, A0029, A0027]:
 
@@ -868,22 +876,27 @@ You'll need [A0062, A0063, A0007]:
 - the occupation on your visa.
 
 1. **Check which centre tests your trade** in BMET's [list of occupations by test centre](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/2/dc7e2b1f-5458-4a46-9197-958e2cd8941e.docx) ("TTC wise Occupation under SVP", on bmet.gov.bd under Training, Takamol); some centres test only loading and unloading, while Bangladesh-Korea TTC Dhaka tests 32 occupations [A0105, A0106].
-2. **Register** on [svp-international.pacc.sa](https://svp-international.pacc.sa/) [A0117, A0118]: press Sign-up, enter your names, NID, passport number and expiry, country, nationality, email, date of birth and a password (8+ characters with a capital, a small letter, a number and a symbol), all exactly as in your passport; tick "Agree to acknowledge that all the data are correct" and type the code emailed to you [A0062]. With only one name, write it as the first name and your father's name as the last; the same name in both counts as an error [A0064]. With a wrong passport number you can't sit the test, so fix it first through Support at the bottom right [A0067].
-3. **Book:** sign in with your email, password and the emailed code; in Account Dashboard press Start Verification and choose your occupation (fixed after this), Direct Assessment (In-person), your division or city (the centre is assigned automatically), the test language and a green date; tick "I declare that the information entered is correct" and press Confirm [A0063, A0064, A0068].
+2. **Register** on [svp-international.pacc.sa](https://svp-international.pacc.sa/), which now opens as svp-international.qiwa.sa [A0117, A0118, SV0117]: press Sign-up, enter your names, NID, passport number and expiry, country, nationality, email, date of birth and a password (8+ characters with a capital, a small letter, a number and a symbol), all exactly as in your passport; tick "Agree to acknowledge that all the data are correct" and type the code emailed to you [A0062]. With only one name, write it as the first name and your father's name as the last; the same name in both counts as an error [A0064]. With a wrong passport number you can't sit the test, so fix it first through Support at the bottom right [A0067].
+3. **Book:** sign in with your email, password and the emailed code; in Account Dashboard press Start Verification and choose your occupation (fixed after this, and the Saudi foreign ministry checks that its code matches the visa [SV0070]), Direct Assessment (In-person), your division or city (the centre is assigned automatically), the test language and a green date; tick "I declare that the information entered is correct" and press Confirm [A0063, A0064, A0068].
 4. **Pay USD 85** with the card's number, CVV, expiry date and holder name, then press Pay; the test ticket appears under Reservation and is emailed to you [A0007, A0008, A0063, A0066]. Each retake costs the full fee again [A0009]. Pay no one more than the fee: there is no way to pass for extra money, and a worker caught paying to pass has the account locked and can't go to Saudi Arabia [A0070, A0071]. **If someone offers to fix the test for money,** report it to the police (call 999, or your local police station) [A0070, B0171], tell BMET's Takamol and Japan Support Centre (BMET Bhaban, 4th floor, Kakrail, Dhaka; 01901165981 or 01901165982) [A0072], and complain to BMET (see "If an agency, broker or relative takes your money") [A0056].
-5. **Prepare if you want:** a 3-day loading and unloading course costs Tk 2,000 at 24 TTCs, and its certificate isn't an SVP certificate [A0069]. Free courses [A0116]:
+5. **Prepare if you want:** a trainer said in May 2026 that the loading and unloading examiner asks the names of the tools, and that people who can do the work still fail because they put the safety gear on wrongly or hurry [SV0074, SV0075]. A 3-day loading and unloading course costs Tk 2,000 at 24 TTCs, and its certificate isn't an SVP certificate [A0069]. Free courses [A0116]:
 
    - 5 days: gas station attendants (Kishoreganj TTC), sellers (Bangladesh-Korea TTC Chattogram);
    - 10 days: food and beverage counter staff (Dhaka Mohila TTC), barbers (Sylhet TTC), concrete finishers (Bangladesh-Korea TTC Dhaka), building and construction workers (Khulna, Jhalokathi, Moulvibazar, Nilphamari and Chapainawabganj TTCs).
 
 6. **Take the test** with your original passport, a photocopy, the ticket and one photo, arriving before the 30-minute briefing [A0066, A0059]. The computer test is 15 questions in 30 minutes in your chosen language; the practical test is 1 hour 30 minutes, in Bangla [A0059, A0060]. Phones and bags go in a locker; looking at another candidate counts as cheating [A0066].
-7. **To change the date,** cancel and rebook once, up to 96 hours before [A0068]. Miss it and you are marked absent; you can pay and book again 96 hours after the slot [A0068].
-8. **Get the result** on the SVP portal, where anyone can check a certificate is genuine [A0073]. A score of at least 50% passes, and the certificate is valid for five years [A0104]. Pakistan's SVP partner says a pass is uploaded within 24 hours; after a fail you book a new test [A0119]. To correct the certificate, press Support at the bottom right and raise a ticket with your name, email, a subject and description, Request Type "Suggestion", Client "Test Taker", your country and passport number, attaching your passport, ticket and certificate [A0068].
+7. **To change the date,** cancel and rebook once, up to 96 hours before [A0068] (in November 2025 the site itself said 72 hours [SV0071]). Miss it and you are marked absent; you can pay and book again 96 hours after the slot [A0068].
+8. **Get the result.** It comes to your email two to three hours after the test, a September 2025 video says [SV0067]. Anyone can check it on the SVP site without logging in; scroll down the front page [SV0065, SV0066, A0073]:
+
+   - *Check result:* passport number, occupation key (the code on the booking) and nationality code BGD, then Verify [SV0065];
+   - *Check certificate:* passport number and the serial number printed on the certificate [SV0066]. Do this with a certificate an agency hands you: a PDF alone proves nothing;
+   - *Your own copy:* sign in and press Download certificate [SV0068]. If an agency made the account, press Forgot password with the email used for the booking [SV0069].
+
+   A score of at least 50% passes, and the certificate is valid for five years [A0104]. Pakistan's SVP partner says a pass is uploaded within 24 hours; after a fail you book a new test [A0119]. The trainer said the account stays blocked for some days after a fail, and that the test can be taken three times in six months [SV0073, SV0072]. To correct the certificate, press Support at the bottom right and raise a ticket with your name, email, a subject and description, Request Type "Suggestion", Client "Test Taker", your country and passport number, attaching your passport, ticket and certificate [A0068].
 
 > **Need to know**
 > - How do you pay without a dollar-endorsed card?
 > - Does a card in someone else's name work?
-> - What is the exact SVP page for checking a certificate?
 > - How do you dispute a fail?
 
 ### Step 4: Pass the Wafid medical check
@@ -1017,19 +1030,26 @@ Check the sponsor and occupation on your visa before you pay the rest and again 
 
 **You'll need:** the visa number (10 digits, different from the application number) or application number, and your passport number; before the agency files the MOFA, use the sponsor's Saudi ID, iqama or CR number instead (see If a relative or friend offers you a visa, item 1) [B0073, B0074, B0076].
 
-1. **Online:** on [KSA Visa Track Application](https://ksavisa.sa/track-application), the Saudi Foreign Ministry's platform, enter the number, your passport number and the captcha, and press Track my application [B0073, B0074]. Press View to see your occupation, sponsor, visa type, validity and length of stay [B0075].
-2. **At BMET or your DEMO:** take copies of the visa and the passport's visa page to BMET at 89/2 Kakrail, Dhaka-1000, or your DEMO (addresses: see Step 1, While you look, item 1) [B0173]; BMET checks it online, free, within 3 working days [B0077, B0078, A0110]. BMET also has a visa-check app on Google Play [B0077].
-3. **If the visa is fake, refused or cancelled,** use the complaint route (see "If an agency, broker or relative takes your money").
+1. **Online, with the visa number:** on [KSA Visa Track Application](https://ksavisa.sa/track-application), the Saudi Foreign Ministry's platform, enter the number, your passport number and the captcha, and press Track my application [B0073, B0074]. Press View to see your occupation, sponsor, visa type, validity and length of stay [B0075].
+2. **Online, with only your passport number,** once the agency has filed your application (the MOFA). The Saudi Foreign Ministry's [Find Applicant Data](https://visa.mofa.gov.sa/visaperson/getapplicantdata) page is open to all and needs no login [SV0116]. A September 2026 video shows it:
+
+   1. Press E (English) at the top. Type your passport number and choose Bangladesh, visa type "Work" and issuing authority "Dhaka"; copy the number in the picture and press Search [SV0090]. From the [front page](https://visa.mofa.gov.sa/), you reach it under "Citizens and Residents" by typing "Find" in the search box [SV0089].
+   2. Read the result: your photo, the visa type (Work), the length of stay (for example "Single - 90 Day"), the sponsor's name and your occupation [SV0091]. The last two are in Arabic: press and hold the words, copy them and translate them on your phone [SV0092]. A sponsor that begins with مؤسسة is an establishment [SV0091]; what each kind of sponsor means: see Who the sponsor is.
+   3. Compare the sponsor and the job with your contract. Another name, another job, a visit visa or no result after the agency says it has filed: don't pay more until it is explained.
+
+   *A printed visa:* the number under the QR code is the application number, which item 1 also takes [SV0093, B0074]. Type the site's address yourself: the Foreign Ministry's site ends in mofa.gov.sa, and the visa platform is ksavisa.sa [SV0116, B0073].
+3. **At BMET or your DEMO:** take copies of the visa and the passport's visa page to BMET at 89/2 Kakrail, Dhaka-1000, or your DEMO (addresses: see Step 1, While you look, item 1) [B0173]; BMET checks it online, free, within 3 working days [B0077, B0078, A0110]. BMET's charter of September 2026 says it has a visa-check app on Google Play [B0077], but on 17 December 2026 we found none by BMET there [PV0001]. The apps called "BMET" and "BMET Check" belong to private firms in India and the UAE: don't type your passport number into them.
+4. **If the visa is fake, refused or cancelled,** use the complaint route (see "If an agency, broker or relative takes your money").
 
 > **Need to know**
 > - Does a refused work visa come with a reason or appeal?
-> - What is the name of BMET's visa-check app?
+> - Is BMET's visa-check app still running anywhere, and what is its exact name?
 
 ### Step 8: Orientation, BMET clearance and the flight
 
 #### Do the compulsory 3-day pre-departure orientation (PDO)
 
-The orientation is compulsory, lasts 3 days and costs Tk 200 (Tk 100 plus a Tk 100 platform charge); get BMET clearance within 3 months of its certificate or do it again [B0083, B0166, B0084]. It covers migration, laws, work, safety and health abroad [B0083, B0093].
+The orientation is compulsory, lasts 3 days and costs Tk 200 [B0083, B0166]. A 2022 notice made its certificate valid for 3 months [B0084]; two people, one of them a training-centre teacher, said in 2026 that it is now one year (see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc, which also has the steps to book it). It covers migration, laws, work, safety and health abroad [B0083, B0093].
 
 **You'll need,**
 at TTC Munshiganj [B0086, B0087, B0088, B0091]:
@@ -1038,14 +1058,11 @@ at TTC Munshiganj [B0086, B0087, B0088, B0091]:
 - copies of your passport and visa;
 - proof of a bank account in your name (a cheque leaf or deposit slip copy) and one in a family member's.
 
-1. **Enrol** at any TTC or Institute of Marine Technology [B0085]: apply on OEP and download the [enrolment card](https://www.oep.gov.bd/pdo-enrollment-card) [B0083, B0107]. In August 2025 the adviser, Asif Nazrul, said the interim government had shut the private Ami Probashi app and built its own online platform, on which BMET issues emigration clearance fully online [SP0397, SP0398]. The app's route, if it still works: verify your passport, open PDO Training, choose a TTC and batch, pay Tk 100 plus a Tk 100 platform charge by bKash or Nagad, and download the admit card, which you show on the first day [B0166, B0167].
-
-   > **Need to know**
-   > - Does the Ami Probashi app still enrol workers in the PDO, and is the Tk 100 platform charge also taken on OEP?
+1. **Enrol** at any TTC or Institute of Marine Technology [B0085]: apply on OEP and download the [enrolment card](https://www.oep.gov.bd/pdo-enrollment-card) [B0083, B0107]. In August 2025 the adviser, Asif Nazrul, said the interim government had shut the private Ami Probashi app and built its own online platform, on which BMET issues emigration clearance fully online [SP0397, SP0398]. Show the enrolment card on the first day [B0167].
 
 2. **Attend all 3 days** (TTC Munshiganj: 9 am to 5 pm) [B0089, B0090].
 3. **Download the certificate** from [OEP](https://www.oep.gov.bd/pdo-certificate) [B0107]; the centre's office corrects errors [B0092].
-4. **Get BMET clearance within 3 months** of the certificate's date, or redo the orientation [B0084].
+4. **Get BMET clearance while the certificate is valid,** or redo the orientation [B0084]. If yours is more than 3 months old, ask the training centre before the agency applies.
 
 If anyone offers to get you through a course or clearance for money, call the police on 999, free and open 24 hours [B0106, B0171], or complain to BMET (see "If an agency, broker or relative takes your money") [A0037].
 
@@ -1058,10 +1075,10 @@ BMET clearance is the emigration clearance, on a smart card [B0083, B0095]. The 
 
 **Use the agency.** For Saudi Arabia only recruiting agencies the Saudi embassy has approved can process visas and send workers, and once the okala is filed the visa sits in the agency's name, so the agency applies for the clearance [SI0007, SI0004]. It takes 3 working days [B0095].
 
-1. **Do the orientation first** and get clearance within 3 months of its certificate (see Do the compulsory 3-day pre-departure orientation) [B0084].
+1. **Do the orientation first;** its certificate must still be valid (see Do the compulsory 3-day pre-departure orientation) [B0084].
 2. **Give BMET's own fingerprint,** the bio-enrolment ("bio finger"), for the clearance card; this is a second fingerprint after the Tasheer one, and the agency then gets the card [RB0028].
-3. **Pay the fees:** the Wage Earners' Welfare Board's Tk 5,500 welfare fee and the one-time Tk 1,000 insurance premium (5 years, Tk 10 lakh on death) [B0099, E0099, E0044, E0045], the Tk 250 clearance and smart card fee, and income tax: Tk 500 for a single visa; group visas Tk 1,200 skilled, Tk 800 unskilled [B0096]. The agency hands BMET the welfare fee as a pay order and the tax as a challan (list below) [B0095]. Agencies expect you to settle their bill before they take the clearance and buy the ticket [RB0030].
-4. **Download the card** from [OEP](https://www.oep.gov.bd/employee-card) [B0107].
+3. **Pay the fees:** the Wage Earners' Welfare Board's Tk 5,500 welfare fee and the one-time Tk 1,000 insurance premium (5 years, Tk 10 lakh on death) [B0099, E0099, E0044, E0045], the Tk 250 clearance and smart card fee (the ministry abolished it in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc), and income tax: Tk 500 for a single visa; group visas Tk 1,200 skilled, Tk 800 unskilled [B0096]. The agency hands BMET the welfare fee as a pay order and the tax as a challan (list below) [B0095]. Agencies expect you to settle their bill before they take the clearance and buy the ticket [RB0030].
+4. **Download the card** from your own OEP account, under "বহির্গমন ছাড়পত্রের অবস্থা" (Emigration Clearance Status), which also shows whether the agency has applied (see "How do I see whether my agency has applied for my clearance?" in the Frequently asked questions about going abroad doc). The "Employee Card" page on OEP's public site gives only your registration card and shows whether your BMET fingerprint was recorded (see "Where do I give BMET fingerprints and check they were taken?" in the same doc).
 
 The agency applies with these [B0095]:
 
@@ -1169,31 +1186,61 @@ Do both in your first week [B0129].
 
 **Set up Absher,** the Interior Ministry's portal for your iqama, visas and appointments [B0124].
 
-**You'll need**
-[B0125, B0128]:
+**You'll need** [B0125, B0128, SV0001, SV0002]:
 
-- your iqama number;
-- a Saudi mobile number.
+- your 10-digit iqama number, or your border number before the iqama comes [SV0005];
+- a Saudi SIM registered to your own iqama, not a friend's;
+- an email address;
+- a username of at least 8 characters that starts with an English letter, with small letters and numbers; it can't be changed later;
+- a password of at least 8 characters with a capital, a small letter and a number.
 
-1. On [absher.sa](https://www.absher.sa/) press New User, enter your iqama number, a password and the SMS code [B0125, B0128].
-2. Activate it with Nafath, the Saudi digital ID app [B0127], or at an Absher kiosk in a mall or Jawazat office (iqama number, both index fingers, mobile number, code) [B0126].
-3. If that fails, book an appointment on Absher and activate it free at a Jawazat office [B0176].
+It is free and takes minutes, so pay no shop or helper to do it, and give no one the codes [B0176, C0087].
+
+1. **Register.** Type absher.sa yourself, choose Individuals and press New User [SV0003, B0125]. Fill in the iqama number, mobile number, email, username, password and language, copy the picture code, tick the terms and press Next, then type the SMS code [SV0003, B0128]. If it says the number is already used by another Absher account, Accept takes it away from that account [SV0008].
+2. **Activate it from home with Nafath,** the Saudi digital ID app [B0127, SV0004]. In Nafath open Settings, "Absher self service services", "Activate your national digital identity" [SV0006]. Type the iqama number, password, SMS code and birth date, then hold your face in the circle for about a minute; it says your Absher account is activated, and you log in after 10 minutes [SV0007].
+3. **If the face scan fails,** use an Absher kiosk in a mall or Jawazat office (iqama number, both index fingers, mobile number, code) [B0126], or book an appointment on Absher and activate it free at a Jawazat office [B0176]. If your iqama has expired or you are reported absent, call the embassy on 8001000125 before you go to a Jawazat office [E0024].
 
 Support: 920020405 [B0175].
 
+**Open Tawakkalna,** the Saudi government app that shows your iqama card and its expiry date on your phone [SV0010]. Install it, press "Sign in using Nafath", type your iqama number, and accept the same number in Nafath [SV0009].
+
 **Check your contract on Qiwa,** the labour ministry's platform, where every contract must be recorded [B0117].
 
-**You'll need**
-[B0130]:
+**You'll need** [B0130]:
 
 - your iqama number;
 - your date of birth as on the iqama;
-- Nafath.
+- Nafath, or Absher;
+- your mobile number and an email address.
 
-1. Register at [sso.qiwa.sa](https://sso.qiwa.sa/en/registration) and confirm your identity with Nafath [B0142].
-2. The employer sends the contract to your account. What you approve there is the record of your pay and terms, so before approving check that the job title and wage match your attested contract (Step 2) and what you were promised, understand every term, and keep a copy [B0129, C0173, B0123, B0118].
+1. **Register** at [sso.qiwa.sa](https://sso.qiwa.sa/en/registration): press Register now, type your iqama number and your date of birth as in the passport, and approve the request in Nafath or Absher [B0142, SV0011, SV0012]. Add your mobile number, email and a password of at least 10 characters, type the codes, and choose "Individual account" [SV0013, SV0014].
+2. **Open the contract.** The employer sends it to your account [B0129]. The home page shows "Decide on your contract" with the days left; press "Go to Employment Contracts" [SV0016]. You have 10 days to answer, then it lapses [SV0015].
+3. **Read it before you press anything.** What you approve there is the record of your pay and terms [B0129, C0173]. Check the job title, basic salary, length, notice period and probation against your attested contract (Step 2) and what you were promised; understand every term [B0123, B0118, SV0016, SV0017]. One contract shown in August 2026 said: labour, 24 months, basic salary SR 900, notice 60 days, probation 180 days [SV0016, SV0017].
+4. **Answer with one of three buttons** [SV0017]:
+   - *Accept:* tick the terms box, press "Accept and continue" and type the 4-digit code [SV0018]. Never give that code to anyone [C0087];
+   - *Request modification,* if the wage or job is not what you agreed;
+   - *Reject.*
+5. **Keep a copy:** Employment Contracts, "Your current contracts", "Contract preview", then Download [SV0020].
+6. **Leave "Terminate contract" alone.** It sits on the job page after you accept [SV0019]. Ending the contract starts the 60 days to move or leave (see "If your employer reports you absent (huroob)") [C0147], and the reason chosen decides your end-of-service pay (see Leaving at the end of the job, item 4).
 
 Support: 920000105, support@qiwa.sa [B0174].
+
+#### Check your iqama, work permit and status
+
+Do it every month and after any payment for a renewal. All three checks are free; computer shops take SR 20-30 for the second [SV0026].
+
+1. **Qiwa** shows what Absher doesn't: the work permit. Log in with Nafath, open the menu (three lines), "My information", and scroll to "Employment statuses": work permit, iqama and current contract, each active or expired [SV0021]. They can differ: one man's permit had expired while his iqama and contract were still active [SV0022]. The employer must renew it and pay for it [C0020]. While it is expired you can move to a new employer without his consent (see If you want to change employer) [C0055].
+2. **The labour ministry's [expatriate employee inquiry](https://es.hrsd.gov.sa/services/inquiry/nonsaudiempinquiry.aspx)** needs no account [C0111]. Choose "Translate" in the browser menu, type your iqama number, or your border number, or your passport number and nationality, copy the code and press the green search button [C0111, SV0023]. Read the "worker condition":
+   - *On the job:* no report against you [SV0023];
+   - *anything like "interrupted", "disconnected" or "stopped" work (منقطع عن العمل):* your 60 days to move or leave are running [SV0134, C0068]. Act today: see "If your employer reports you absent (huroob)", or for a household worker Work visa: domestic worker, If something goes wrong;
+   - *Absent from work (متغيب عن العمل):* huroob; the 60 days have probably run out [SV0024, SV0135]. Call the embassy today on 8001000125 [E0024];
+   - *Final exit:* a final exit visa has been issued in your name [SV0025]. If you didn't ask for it, call the embassy at once on 8001000125 [E0024].
+
+   > **Need to know**
+   > - What exactly does this page show during the 60 days?
+
+   The same page shows whether the firm's own permits are valid and its Nitaqat colour (the rating by share of Saudi staff) [SV0023]. A firm in red can't take new workers [SM0017]. Saved as a PDF (Share, Print), the result also served one worker as proof of work for a bank in Bangladesh that refused a Qiwa screenshot [SV0028].
+3. **Absher or Tawakkalna** shows the iqama's expiry date [SV0010].
 
 #### Welfare Board sign-up if you left without BMET clearance
 
@@ -1216,13 +1263,13 @@ Probation can last up to 180 days if the contract sets it; either side can end t
 #### Pay and deductions
 
 **How you are paid**
-There is no minimum wage for foreign workers; the contract wage is what you can claim [C0092]. The employer must pay it on time, into your bank account on the contract date, through the Wage Protection Program, which records each payment [C0006, B0121]. Never sign that you were paid before the money arrives; it can block a later claim [C0025].
+There is no minimum wage for foreign workers; the contract wage is what you can claim [C0092]. The employer must pay it on time, into your bank account on the contract date, through the Wage Protection Program, which records each payment [C0006, B0121]. Never sign that you were paid before the money arrives; it can block a later claim [C0025]. When a firm explains a late or cut wage, Mudad, the wage payment system, sends you a link to accept or reject the explanation [SV0109]; reject it if it isn't true.
 
 > **Need to know**
-> - How can a worker see their recorded wage payments?
+> - Where can a worker see every wage payment recorded for him?
 
 **What can't be taken from your pay**
-Recruitment, iqama and work permit fees and renewals, job-title changes, exit and re-entry visas, transfer fees and your ticket home at the contract's end are the employer's and can't be taken from your pay [C0020, B0116]. Some brokers, small kafils (sponsors) and labour-supply companies still cut the iqama and health-insurance cost from wages [SM0033]. If the health-insurance premium is taken: see Housing, food and health care.
+Recruitment, iqama and work permit fees and renewals, job-title changes, exit and re-entry visas, transfer fees and your ticket home at the contract's end are the employer's and can't be taken from your pay [C0020, B0116]. Some brokers, small kafils (sponsors) and labour-supply companies still cut the iqama and health-insurance cost from wages [SM0033]. Nor can GOSI, the social insurance: for a foreign worker the employer pays it all, 2% of the wage, SR 20 on a wage of SR 1,000 [E0100, E0101, SV0077]. Sponsors of free-visa workers still take SR 100-200 a month in its name [SV0076]. If the health-insurance premium is taken: see Housing, food and health care.
 
 **What can be taken**
 These rules come from the Labour Law (Royal Decree M/51 of 27 September 2005), in the English text on the labour ministry's website [ZX0007]. Amendments to the law took effect on 19 February 2025 [SM0002]. Without your written consent the employer may deduct only what the law lists, such as repayment of its loan (at most 10% of the wage), fines for your violations and damage you cause [ZZ0002, ZZ0004]. A fine for one violation is at most five days' wage, and fines taken in one month are at most five days' wage [ZZ0001]. For loss or damage you cause, by your own fault, to the employer's machinery or products, the employer may take what repair costs but at most five days' wage a month [ZY0005]. You can dispute the claim or the amount at the labour court within 15 work days of the employer telling you; if the court finds for you, the employer must return what it took wrongly within seven days [ZY0006]. All deductions together may not exceed half your wage, unless the labour court allows more [ZZ0003, ZY0007].
@@ -1258,11 +1305,14 @@ Overtime pays your full hourly wage plus half the basic hourly wage per extra ho
 The employer gives housing and transport or allowances for them [C0014, B0122]; food only if the contract says so [C0099]. In August 2025 the adviser, Asif Nazrul, said he had seen migrant workers at one place in Saudi Arabia living in conditions worse than anyone lives in Bangladesh's worst slum [SP0387]. The workers killed in the 9 August 2026 fire at a Riyadh sofa factory were asleep in the factory, and its main gate was locked from outside so they could not get out, according to the uncle of one of them [SP0721].
 
 **Health insurance**
-The employer must insure you, but the cover doesn't pay for serious illness, so go only if you are fit [C0015, C0101]. Check your cover with the Council of Health Insurance's Insurance Information Inquiry at [chi.gov.sa](https://www.chi.gov.sa/en/ServicesDirectory/Pages/Eservices-CheckInsurance.aspx) [C0110].
+The employer must insure you, but the cover doesn't pay for serious illness, so go only if you are fit [C0015, C0101]. Check your cover with the Council of Health Insurance's Insurance Information Inquiry at [chi.gov.sa](https://www.chi.gov.sa/en/ServicesDirectory/Pages/Eservices-CheckInsurance.aspx) [C0110]. As shown in a video of March 2026:
+
+1. Press "Start the service", type your iqama number and the picture code, tick the consent box and press OK [SV0062].
+2. Read the insurance company, the policy number, the class, the "deductible rate", the "max limit" and the expiry date [SV0063]. No policy, or an expired date, means you aren't insured.
+3. To find a hospital that takes it, search Google for the insurance company's name with "hospital list" and open its PDF; the list goes by city [SV0064].
 
 > **Need to know**
-> - Which number does the check ask for (iqama or passport)?
-> - What does the result show?
+> - When the check shows "deductible rate 20%" and "max limit 75", how much of each bill does the worker pay?
 
 If you aren't insured or the premium is taken from your pay, complain at [care.chi.gov.sa](https://care.chi.gov.sa/) (guest or account) with your details, the employer's contact details, what happened and scanned proof; it is handled within 15 working days without naming you to the employer [C0159].
 
@@ -1324,7 +1374,19 @@ According to the Bangladesh embassy in Riyadh in January 2024, workers in Saudi 
 
 #### Going home on leave and coming back
 
-Apply for an exit and re-entry visa yourself on Absher; the employer is notified, its approval isn't needed, and it pays the fee [C0146, C0020]:
+By the rules you can apply for an exit and re-entry visa yourself on Absher; the employer is notified, its approval isn't needed, and it pays the fee [C0146, C0020].
+
+**Try it early: Absher may refuse you.** In April 2025 an ordinary labourer (amel adi) filmed the answer to his request for leave: "Sorry, your occupation does not allow to self issue exit / re-entry visa currently" [SV0118]. He said he had got it every time he tried, for himself and others, and thought a final exit would be refused too, but he didn't show that [SV0119]. He is one man and it was April 2025; the rule itself still says a company worker may [C0146]. In 2021 only private drivers, home guards, domestic workers, shepherds and gardeners or farmers were left out [SV0144]. Trying costs nothing: the fee comes only when the visa is issued [SV0041].
+
+So ask your employer in writing at the same time and keep a copy; he can issue the visa. If he won't and Absher refuses you, take that letter to the labour office by appointment, and it contacts him; do this only while your iqama is valid [SV0121].
+
+Start at least two weeks before you want to fly. On absher.sa, in a browser, as shown in a video of April 2025 [SV0037]:
+
+1. Open My Services, Passports, Visa Requests, "Create Request for Visa", choose "Exit Re-Entry Visa (Single)" and confirm [SV0037]. Asked for this way, the trip can be at most 30 days [SV0042].
+2. Wait 10 days. The employer can object in that time; the labour ministry then decides within the same 10 days [SV0038, SV0039].
+3. After the tenth day, pay the fee and issue the visa within 5 days, or the request expires [SV0038, SV0041]. Follow it under "View Requests Report".
+
+Official fees:
 
 - SR 200 for one trip up to 2 months;
 - SR 100 per extra month;
@@ -1338,20 +1400,23 @@ You must be in Saudi Arabia, with [C0165, C0167, C0129]:
 - a valid iqama and Qiwa contract;
 - for a trip set in months, an iqama covering 90 days plus the trip.
 
-"Return Before" on the visa is your last day to come back [C0166]. Your contract says who pays the ticket [C0152]. At the airport in Bangladesh, the Probashi Kallyan (expatriate welfare) desk checks the re-entry visa [C0125]. On Absher you declare you understand the measures taken if you don't return before your approved leave ends [C0171].
+"Return Before" on the visa is your last day to come back [C0166]. Your contract says who pays the ticket [C0152]. At the airport in Bangladesh, the Probashi Kallyan (expatriate welfare) desk checks the re-entry visa [C0125]. On Absher you declare you understand the measures taken if you don't return before your approved leave ends [C0171]: the worker's own form names a permanent ban on working in Saudi Arabia [SV0120].
 
 > **Need to know**
-> - What are those measures, now that the old three-year entry ban is lifted [C0170]?
+> - Is the permanent ban on the form really applied, now that the old three-year entry ban is lifted [C0170]?
+> - Which occupations may issue their own exit visa on Absher in 2026?
 
 **Cheaper flights home in the Hajj season.** In January 2026 the interim government set a special Biman Bangladesh Airlines fare for migrant workers of at least Tk 20,500 one way on Madinah-Dhaka and Jeddah-Dhaka and Tk 42,000 return on Madinah-Dhaka-Madinah and Jeddah-Dhaka-Jeddah, according to the Chief Adviser's press wing [SP0606, SP0607, SP0608]. It applied to travel home from 18 April to 25 May 2026 and back from 30 May to 30 June 2026, on flights that the civil aviation adviser said usually return empty during Hajj, with a target of 80,000 tickets sold in Saudi Arabia and Bangladesh [SP0609, SP0610, SP0611]. On 18 June 2026 the civil aviation minister, Afroza Khanam, told parliament the fare was Tk 20,000, against Tk 50,000-55,000 before on the same routes [SP0700, SP0701].
 
 > **Need to know**
 > - Will the worker fare run again in the 2027 Hajj season, and is it Tk 20,000 or Tk 20,500 one way?
 
+**If you can't be back in time,** ask your employer before the "Return Before" date, not after: he can extend the visa from Saudi Arabia on Muqeem, the passports platform for employers, for SR 200 for each added month on a single visa, SR 400 on a multiple one, which he pays [SV0112, SV0141, C0020], but only while the visa and the iqama are still valid [SV0113].
+
 **When the trip back goes wrong.** Md Shahed Ahmmad of Bogura, a plumber with an iqama on a Saudi contractor's Jeddah project, was returning to work through Riyadh after leave in Bangladesh when he was one of two Bangladeshis killed in the 10 October 2026 attack on Riyadh airport [SP0796, SP0797, SP0798]. Abul Hossain of Senbag, Noakhali, a tile mason six years in Saudi Arabia, had booked his return three months ahead, but his 12 October 2026 Biman flight to Dammam was cancelled, and he said that if he could not go back he would struggle to keep his job [SP0824, SP0825, SP0826].
 
 > **Need to know**
-> - If cancelled flights keep a worker in Bangladesh past "Return Before", can the employer extend the re-entry visa, and does the worker lose the job?
+> - If cancelled flights keep a worker in Bangladesh past "Return Before", does he lose the job?
 
 #### Bringing your family
 
@@ -1452,11 +1517,24 @@ If you cause a crash that kills someone, the family can claim blood money (diya)
 
 #### If you aren't paid
 
-File within 12 months [C0035]. You can claim unpaid wages, overtime, leave pay and end-of-service pay. Act in this order.
+File within 12 months [C0035]. You can claim unpaid wages, overtime, leave pay and end-of-service pay.
+
+**First see if you can use the fast way.** Since October 2025 the wage written in a new or updated Qiwa contract can be collected directly through Najiz, the Justice Ministry's online court system, with no labour lawsuit and no friendly settlement first [SV0102, SV0107]. It covers the basic wage and the housing, transport and other cash allowances, not overtime or end-of-service pay [SV0103].
+
+1. *Check your contract on Qiwa.* It counts if it was newly recorded or updated since 6 October 2025, or is a fixed-term contract renewed since 6 March 2026, and it has an execution number [SV0142, SV0106, SV0105]. A contract that hasn't been touched since before then doesn't count yet [SV0108]; open-ended ones were planned for 6 August 2026 [SV0142]. Household workers aren't on Qiwa, so this isn't for them.
+2. *Count the days.* You can ask once the full wage is 30 days late, or 90 days after the due date if you got only part [SV0102].
+3. *Ask.* Log in to [najiz.sa](https://najiz.sa), choose Enforcement, "Submit Enforcement Request", and fill in the details [SV0104]. Have your iqama number, Nafath and the contract ready; no other papers are asked for [SV0145]. The system reads the wage record on Mudad, the wage payment system, so before you ask, reject any false explanation Mudad sends you and never confirm pay you didn't get [SV0109, C0025]. The employer has five days to pay or object [SV0102].
+
+> **Need to know**
+> - Has a Bangladeshi worker been paid this way, and how long did it take?
+> - Where on Qiwa does the worker see the execution number?
+> - What happens if the employer objects within the five days, and does enforcement cost anything?
+
+For everything else, or if your contract doesn't count, act in this order.
 
 1. **Collect proof:** your Qiwa contract, bank statements, payslips, messages about pay, and a list of missing months and amounts [C0143, C0016]. Sign nothing saying you were paid [C0025].
 
-2. **File a friendly-settlement claim with the labour ministry.** Every wage claim starts here; unsettled claims go to the labour court [C0024, C0039]. Claims recover money slowly, and wage-theft victims are rarely paid, sometimes only after years [C0085].
+2. **File a friendly-settlement claim with the labour ministry.** Every claim that can't go straight to Najiz (above) starts here; unsettled claims go to the labour court [C0024, C0039]. Claims recover money slowly, and wage-theft victims are rarely paid, sometimes only after years [C0085].
    You'll need [C0039, C0048, C0034, C0049, C0043]:
 
    - your iqama number;
@@ -1523,32 +1601,27 @@ File within 12 months [C0035]. You can claim unpaid wages, overtime, leave pay a
 
 #### If your employer reports you absent (huroob)
 
-Huroob ("running away") is a Qiwa report that you stopped coming to work: your status becomes "Absent from Work", the report can't be withdrawn, and you are removed from the company's records [C0063, C0064]. You can be reported absent in two ways:
+Huroob ("running away") is a Qiwa report that you stopped coming to work: your status first becomes "disconnected from work", and "Absent from Work" after 60 days [C0068, C0148]; the report can't be withdrawn, and you are removed from the company's records [C0063, C0064]. You can be reported absent in two ways:
 
 - **The employer files it.** It can't while you have an active contract recorded on Qiwa, so make sure yours is recorded. It can file only once there is no active Qiwa contract (none was recorded, or it has ended), your permit or iqama has at least 60 days left, and you have been absent over 30 days in a contract year or 15 in a row [C0062, C0147].
 - **Qiwa files it automatically.** When your Qiwa contract ends you get 60 days to move, leave or sign again; after that Qiwa marks you absent without any report from the employer [C0147, C0148, C0069].
 
 **Who these steps are for:** company workers on Qiwa.
 
-- **House driver or other household worker:** the 60 days below aren't for you. Your employer can withdraw the report within 15 days; after that it is final, and you can't issue your own final exit [D0036, SK0021]. Call the embassy, 8001000125, at once (see Work visa: domestic worker, If something goes wrong) [E0024].
+- **House driver or other household worker:** the steps below aren't for you. You have 60 days from the day you stopped working: in your first two years in Saudi Arabia only to leave for good, after two years to leave or move to a new employer [SV0127, SV0098, SV0099]. Do nothing and you count as absent and illegal [SV0100]. Your employer can withdraw the report within 15 days; don't wait for it, or for any message [D0036, SV0134]. Call the embassy, 8001000125, at once (see Work visa: domestic worker, If something goes wrong) [E0024].
 - **Herder or farm worker:** we found no rule on this. Call the embassy at once.
 
-1. **Check your status often** on your Absher dashboard ("Absent from Work" or blocked services) [C0112] or, with your iqama number or passport number and nationality, on the ministry's [expatriate employee inquiry](https://es.hrsd.gov.sa/services/inquiry/nonsaudiempinquiry.aspx) [C0111]. The SMS alert may not arrive if your number isn't linked to the government system [C0065, C0088].
-2. **Within 60 days of the report, move or leave.** If you have been in Saudi Arabia over 12 months, find a new employer and transfer on Qiwa. If not, you can't transfer: the way out is your own final exit visa on Absher [C0063, C0066, SM0027]. Do nothing and you stay "absent" and illegal, and leaving that way brings a 3-5 year re-entry ban [C0067, E0057]. A final exit visa needs [C0165, C0167, C0168]:
+1. **Check your status often** on your Absher dashboard ("Absent from Work" or blocked services) [C0112] or, with your iqama number or passport number and nationality, on the ministry's [expatriate employee inquiry](https://es.hrsd.gov.sa/services/inquiry/nonsaudiempinquiry.aspx) [C0111], (how to read it: see Check your iqama, work permit and status). Don't wait for the word "Absent": it can appear only after the 60 days [SV0135]. Any status that isn't "On the job" means act. The SMS alert may not arrive if your number isn't linked to the government system [C0065, C0088].
+2. **Within 60 days of the report, move or leave.** If you have been in Saudi Arabia over 12 months, find a new employer and transfer on Qiwa. If not, you can't transfer: the way out is your own final exit visa on Absher (the buttons: see Leaving at the end of the job, item 3) [C0063, C0066, SM0027]. Absher refuses a worker who is already registered as absconding, so ask for it early in the 60 days [SV0040]. If Absher refuses you, call the embassy the same day on 8001000125 and apply to the Special Exit Programme, which takes huroob cases from Riyadh, Al Qassim, Hail, Al Jouf, Northern Borders and the Eastern Province [E0024, E0027]. Do nothing and you stay "absent" and illegal, and leaving that way brings a 3-5 year re-entry ban [C0067, E0057]. A final exit visa is valid for 60 days; Jawazat said in 2025 that with 30 to 60 days left on the iqama it ends with the iqama [SV0140]. It needs [C0165, C0167, C0168]:
 
    - you in Saudi Arabia;
-   - a valid iqama;
+   - an iqama with at least 30 days left on the day the visa is issued, so ask when 45 or more are left [SV0140, SV0038];
    - a passport valid at least 60 days;
    - traffic fines paid;
    - fingerprints registered;
    - no vehicle in your name.
 
-   > **Need to know**
-   > - What is the Absher menu path for a worker's own final exit visa?
-   > - What is the fee for a worker's own final exit visa?
-   > - How long is a worker's own final exit visa valid?
-
-3. **After 60 days,** if you have been in Saudi Arabia over 12 months, a new employer can still move you on Qiwa, if he takes you and pays the overdue permit fees [C0070, C0071]; otherwise apply to the embassy's Special Exit Programme (who it covers and how: see Going home without valid papers) [C0121].
+3. **After 60 days,** if you have been in Saudi Arabia over 12 months, a new employer can still move you on Qiwa, if he takes you and pays the overdue permit fees [C0070, C0071]. Huroob locks you out of Absher and Qiwa; a man who helps workers said in November 2026 that they open again once the new employer sends the request on your iqama number, and you then accept it [SV0027]. If nobody takes you, apply to the embassy's Special Exit Programme (who it covers and how: see Going home without valid papers) [C0121].
 4. **If the report is false:** employers file false huroob reports to exploit workers; the burden of proof is on you, and some workers are asked for bribes to withdraw it [C0114]. Tell the labour wing on its online form (see If you aren't paid, item 3), choosing the huroob problem type, or the court or jail type if you are also accused of a crime [C0118].
 
    > **Need to know**
@@ -1562,7 +1635,7 @@ Anyone offering to remove a huroob for a fee is a scammer; a real change shows o
 Which route takes which problem:
 
 - **A right broken at work** (hours, heat, housing, leave): report it in the labour ministry's (Ministry of Human Resources and Social Development) app, on Google Play and the App Store, or in Tawakkalna, the Saudi government app: service Reporting Violations of Labor Regulations, sign in with Absher, pick the report type, give the workplace location, company details and proof; it is free, the ministry acts within 3 days and the status shows in the app [C0157, C0158].
-- **Money owed:** friendly settlement (If you aren't paid) [C0024].
+- **Money owed:** enforcement on Najiz if your Qiwa contract allows it, otherwise friendly settlement (If you aren't paid) [SV0102, C0024].
 - **Help from Bangladesh's own officials:** the embassy labour wing, free on 8001000125 or through its online form (If you aren't paid, item 3) [C0145, C0118].
 - **No iqama, or questions about your rights:** the ministry help line 19911, Sunday to Thursday 8 am to 5 pm, Arabic and English [C0050, B0109].
 - **No health insurance, or the premium taken from your pay:** care.chi.gov.sa (see Housing, food and health care) [C0159].
@@ -1579,6 +1652,8 @@ Which route takes which problem:
 
 #### If an agency, broker or relative takes your money
 
+What to do today, this week and this month, for any country, and what each road really brings back: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc. What follows is the Saudi side and more office names.
+
 **If the agency takes your money and doesn't send you, sends you to a different job or overcharges, complain to BMET.** It is free and meant to take 30 working days: an inquiry committee hears both sides, BMET recommends, the ministry decides [A0056]. It recovers at most the official cost of the job, Tk 1.65 lakh, not what you paid [A0013, RC0047]. In practice many complaints stay unresolved for years [A0044]; in one study of BMET complaints only 39% were resolved, typically with Tk 20,000 to just over Tk 1 lakh [SL0007].
 
 You'll need:
@@ -1589,7 +1664,7 @@ You'll need:
 - any earlier complaints against them [A0037];
 - proof such as receipts and the contract [A0056].
 
-1. **File online** on OEP's complaint system (BMET's "online complaint" link goes to employee.oep.gov.bd); you or your family can upload documents and follow progress [A0039, A0038].
+1. **File online** on OEP's complaint system (BMET's "online complaint" link goes to employee.oep.gov.bd); you or your family can upload documents and follow progress [A0039, A0038]. What to press and what the form asks: see "Filing the complaint on OEP" in the Dalal scams doc.
 2. **Or on paper:** fill in BMET's [complaint form (Form Ka)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/fe647f3d68c14792a15f496990376a8a.PDF) with the reason and what happened, sign or thumbprint it, and hand it with copies of your proof to BMET (89/2 Kakrail, Dhaka-1000), your DEMO, or the Bangladesh Embassy's labour wing if abroad [A0037, A0110].
 3. **No action in 30 working days:** write to BMET's complaint officer, the Director (Employment), diremi@bmet.gov.bd, 01711111544, who has 3 months [A0036, A0056].
 4. **Then** appeal to the Secretary, Ministry of Expatriates' Welfare, secretary@probashi.gov.bd, 02-41030444 (+880 2 41030444 from abroad), who has 1 month; then [grs.gov.bd](https://www.grs.gov.bd/), 3 months [A0036].
@@ -1598,7 +1673,6 @@ You'll need:
 **Free legal help:** OKUP (Ovibashi Karmi Unnayan Program, a migrant workers' organisation), 01842773300, gives legal advice and helps file a case [A0046, A0047].
 
 > **Need to know**
-> - What is the menu path to OEP's complaint form?
 > - Does a paper complaint get a receipt or complaint number?
 > - How do you follow up a paper complaint?
 > - Does IOM in Dhaka take up individual complaints (the ILO doesn't [C0123])?
@@ -1638,8 +1712,8 @@ Relatives, friends and neighbours with connections are the people who most often
 **You can move without your employer's consent:**
 
 - when your Qiwa contract has ended [C0052];
-- after 12 months' work since entering Saudi Arabia, with 90 days' notice (less if the employer agrees) and a valid contract on Qiwa [C0053, C0054, C0179];
-- at any time if you haven't been paid for 3 months in a row, your work permit or iqama has expired, the employer has disappeared (travel, prison, death), or you report that the business is secretly run by a foreigner in a Saudi's name and you weren't part of it [C0055, C0056];
+- after 12 months' work since entering Saudi Arabia, with the notice written in your Qiwa contract (60 days in the contract shown under Set up Absher and check your Qiwa contract; 90 days if no contract is recorded), less if the employer agrees [C0053, C0054, SV0136, SV0016, C0179];
+- at any time if you haven't been paid for 3 months in a row, your work permit or iqama has expired, the employer has disappeared (travel, prison, death), or you report that the business is secretly run by a foreigner in a Saudi's name and you weren't part of it [C0055, C0056]. When the iqama has expired the notice still runs, but you don't need the 12 months [SV0136];
 - if the employer keeps missing your friendly-settlement sessions [C0040].
 
 Your employer is only notified and can't refuse [C0057]. These are the company-worker rules; a domestic worker's routes are different (see Work visa: domestic worker; see Domestic worker to another household; see Domestic worker to a company job) [D0031, E0153, E0133].
@@ -1649,14 +1723,19 @@ Your employer is only notified and can't refuse [C0057]. These are the company-w
    > **Need to know**
    > - Does any official service match foreign workers already in Saudi Arabia with employers?
 
-2. **Accept its offer on Qiwa:** log in with Nafath, open the offer, check the job title and wage, accept or reject [C0151, C0051].
-3. **Your employer is notified and your notice runs,** unless waived [C0051, C0153].
+2. **Accept its offer on Qiwa within 10 days,** or it is cancelled [SV0029, C0151, C0051]:
+   1. Log in with Nafath, choose "Individual account", press "Go to Employment Contracts", then "Go to Employee Transfers" [SV0030].
+   2. Check the new employer's name, the job title and the wage. "Download details" saves the new contract; read it first [SV0031].
+   3. Press Accept, tick the terms, press "Accept and continue", type the 4-digit code and press Confirm [SV0030]. While the notice runs you can still press "Cancel approval" [SV0033].
+3. **Your employer is notified and your notice runs,** unless waived [C0051, C0153]. If he agrees, you move at once; if not, Qiwa counts down the notice in your contract and then moves you; it was 60 days in a video of October 2026 [SV0136, SV0032].
 4. **The new employer completes the move;** once approved, the new work permit is issued at once, at no cost to you [C0051, C0172, C0020, C0153].
 
 Keep working for your current employer until Qiwa shows the move is done, or you may never get a permit and stay illegal [C0150]. Never share your Absher or Qiwa password or SMS codes, even with your employer [C0087]. Some employers block moves by cancelling the iqama with a final exit visa or accusing the worker of theft or debt, and some new employers wrongly ask for the old employer's approval [C0086, C0060, C0061]; if blocked, file friendly settlement [C0072].
 
+**If the request shows "Cancelled (no response)",** it may have passed its 10 days [SV0029], or you may not yet have been 12 months in Saudi Arabia while your iqama is valid, a video maker said in January 2026 [SV0034]. If your employer agrees to let you go before 12 months, go together to the labour office (maktab al-amal) of his area: it sometimes arranges the move and sometimes doesn't [SV0035]. Small offices outside it prepare the papers for SR 20-50 [SV0036].
+
 > **Need to know**
-> - What do you do if the transfer is rejected or never completed?
+> - Does Qiwa tell the worker why a transfer was rejected, and how do you challenge it?
 
 #### If you resign or are dismissed
 
@@ -1677,8 +1756,14 @@ You may stop work without notice and keep all your rights if the employer doesn'
 
 1. **Check for a travel ban before you book.** An unpaid loan, credit card, rent or a cheque given as security can bring a court travel ban of up to 3 years per order [SG0039, SG0040]. A ban shows in Absher's travel ban enquiry, and the debt case on Najiz, the Justice Ministry's portal (log in with Nafath) [SG0037, SG0038].
 2. **Give notice** (how much: see If you resign or are dismissed).
-3. **Get your final exit visa yourself** on Absher or Qiwa, without the employer's consent; the employer is notified, and you bear the consequences of any breach of contract [C0128, C0127]. Conditions: see "If your employer reports you absent (huroob)", item 2 [C0165, C0167, C0168].
-4. **Collect what you are owed** within 1 week of the contract ending, or 2 if you ended it [C0093]. End-of-service pay is half a month's last wage per year for the first 5 years and a full month per later year, part-years counted [C0031]; if you resign, you get a third after 2 to 5 years, two-thirds after 5 to 10, all after 10 [C0032]. Untaken leave is paid [C0008].
+3. **Get your final exit visa yourself** on Absher or Qiwa, without the employer's consent; the employer is notified, and you bear the consequences of any breach of contract [C0128, C0127]. Collect your money first (item 4). Absher may refuse: it refused an ordinary labourer's request for leave in April 2025, and we found no one who showed the answer for a final exit [SV0118]. So don't give up the job, the room or the ticket money before the request goes through, and ask the employer in writing at the same time (see Going home on leave and coming back) [SV0121]. On absher.sa, in a browser, as shown in a video of April 2025:
+   1. Open My Services, Passports, Visa Requests, "Create Request for Visa", choose "Final Exit Visa" and press Next [SV0037].
+   2. **Read the box before you tick it.** It says you know the penalty for breaking the contract, "and it includes the prohibition of returning to work in the kingdom of Saudi Arabia permanently" [SV0043]. Everyone who asks for a final exit this way must tick it. It speaks of breaking the contract, so end the contract properly first and keep Qiwa's page showing it has ended (see If you resign or are dismissed) [C0128]. We found no source saying whether the ban is applied. This box is on the worker's own form; an exit visa the employer issues doesn't pass through it.
+   3. Press Confirm and wait 10 days. The employer can object, and the labour ministry decides within the same 10 days [SV0038, SV0039].
+   4. After the tenth day, issue the visa within 5 days, or the request expires [SV0038]. The iqama must still have at least 30 days left on that day, so ask while 45 or more are left [SV0140, SV0038]. Absher asks for a visa fee only for exit and re-entry, not for a final exit [SV0041].
+
+   Conditions: see "If your employer reports you absent (huroob)", item 2 [C0165, C0167, C0168].
+4. **Collect what you are owed** within 1 week of the contract ending, or 2 if you ended it [C0093]. End-of-service pay is half a month's last wage per year for the first 5 years and a full month per later year, part-years counted [C0031]; if you resign, you get a third after 2 to 5 years, two-thirds after 5 to 10, all after 10 [C0032]. Work it out on Qiwa: Services, Tools and Calculators, "End of Service Reward Calculator", then your wage, start date, end date and the reason the contract ends [SV0057, SV0110]. **The reason changes the sum.** On SR 1,000 a month for 3 years 4 months 26 days it showed, in December 2026, SR 1,702.78 for an end by mutual agreement (Article 74) or when you leave because the employer broke his duties (Article 81), SR 567.59 for a resignation, and SR 0 for an end in probation (Article 53) [SV0060, SV0061, SV0058, SV0059]. Before you accept an end to the contract on Qiwa, see which article the company has chosen. Untaken leave is paid [C0008].
 5. **Get your service certificate,** free, with your dates, job and last wage, and your papers back [C0030]. Or issue it yourself: qiwa.sa > Individual Account > Employment Certificates (Suggested Actions) > Apply Now > Service Certificate > select the job > Next Step > submit; it is approved at once for download [C0149, C0176].
 6. **The employer pays your ticket home** [C0020]. Under Saudi labour law the employer or the Saudi government must bear a worker's cost of going home, and the labour ministry's spokesperson, Mike Goldstein, told the New York Times in 2025 that under no circumstances will a worker bear it; returned (Kenyan and Ugandan) workers and labour-rights groups said workers are in practice forced to pay, and those who cannot are sometimes held [SP0263, SP0264, SP0265]. If anything is unpaid, file friendly settlement within 12 months [C0035].
 
@@ -1793,9 +1878,23 @@ Age changes (see Step 1), bought certificates (see Step 3) and fees taken from w
 
 ### If something goes wrong
 
-**You can end the contract and keep your rights** if the employer breaks the contract, lied about the work, assaults you or behaves immorally towards you, gives you dangerous work or rents you out [D0017]. But don't just walk out (see If you are reported absent). Only your employer can issue your final exit visa [SK0021].
+**You can end the contract and keep your rights** if the employer breaks the contract, lied about the work, assaults you or behaves immorally towards you, gives you dangerous work or rents you out [D0017]. But don't just walk out (see If you are reported absent). Normally your employer issues your final exit visa [SK0021]; after an absence report you may ask for it yourself [SV0129].
 
-**If you are reported absent (huroob).** Leaving without telling anyone can bring an absence (huroob) report, which makes you illegal [D0063, D0037]. The employer can withdraw it within 15 days of filing, after which it is final [D0036]. The company-worker rules in "If your employer reports you absent (huroob)" (60 days to transfer, issuing your own final exit) are for company workers on Qiwa, not for you [SK0021]. If you must leave, go to the embassy or consulate (Complain in this order, item 2). Going home once the report is final: see Going home without valid papers.
+**If you are reported absent (huroob).** If you stop working, your employer can report it on Musaned and end your contract, which makes you illegal if you do nothing [D0063, D0037, SV0101]. You then have 60 days. Count them from the day you stopped working: the ministry's pages count from that day or from the day of the report, so this is the safe way [SV0127, D0038]. The rule covers all household workers, men and women [SV0128].
+
+- *In your first two years in Saudi Arabia:* you can only leave for good [SV0098].
+- *After two years:* you can leave for good or move to a new employer [SV0099]. To move you need a valid iqama, a contract on Musaned and no claim against you, and you don't need the old employer's consent [SV0133, D0038]. If your request is refused because the new employer isn't eligible, the ministry can give more time, but only if you asked at least a day before the 60 days end [SV0133].
+
+**Act the same day; don't wait for a message.** During the 60 days the ministry's systems show "interrupted from work" (منقطع عن العمل); "absent from work" may come only when they are over [SV0134, SV0100]. Your employer can take the report back within 15 days, but not if he filed it in your first 90 days in the country [D0036, SV0131]. Don't wait for that either: your 60 days are already running.
+
+1. Call the embassy at once on 8001000125, say the date you stopped working, and ask where to file for your own final exit [E0024]. By the ministry's rules you can ask for that visa yourself from the day of the report [SV0129], though Absher's ordinary exit service isn't open to household workers [SK0021].
+2. After two years in the country, look for a new employer at the same time (see Domestic worker to another household).
+3. Don't let the 60 days pass. After them you are off your employer's record and count as absent and illegal [SV0132, SV0100]; going home then: see Going home without valid papers. For a woman this matters most: the embassy's Special Exit Programme doesn't take women household workers [E0028].
+
+**Complain before you leave, if you safely can.** An employer may not report you absent while your claim against him is open at the domestic workers' disputes committee [SV0130] (how to file: Complain in this order, item 3). If you are in danger, get out first and go to the embassy or consulate (Complain in this order, item 2). Check your status: see Check your iqama, work permit and status.
+
+> **Need to know**
+> - Where does a household worker ask for his own final exit visa after a report: Musaned, Absher or the labour office?
 
 **The labour ministry can move you to a new employer without your employer's consent** if [D0031, D0032, D0033, D0034, D0035, D0163, D0164]:
 
@@ -2259,10 +2358,14 @@ A transfer is done on Musaned ([musaned.gov.sa](https://musaned.gov.sa)) [E0153]
    > - How long does a Musaned transfer to another household take?
    > - How can the worker see the new contract's terms before agreeing to the transfer?
 
-**Without your employer's consent,** only the ministry can move you, and only in the listed cases, such as 3 months' unpaid wages or no iqama within 30 days (Work visa: domestic worker, If something goes wrong) [D0031].
+**Without your employer's consent** you can move in two ways. After an absence report, if you have been in Saudi Arabia over two years, you can move within the 60 days (see Work visa: domestic worker, If something goes wrong) [SV0099, SV0133]. Otherwise only the ministry can move you, and only in the listed cases, such as 3 months' unpaid wages or no iqama within 30 days (Work visa: domestic worker, If something goes wrong) [D0031]. You need a decision first [SV0114]:
+
+1. File against the employer with the domestic workers' dispute committees, free (the last paragraph of this part says where) [E0155].
+2. The first session tries to settle within 5 days; the committee then decides within 10 days, and either side can appeal within 10 days [SV0115].
+3. With the decision, the labour office moves you to the new employer, free; the employer pays any transfer fee [SV0114, E0180].
 
 > **Need to know**
-> - How does a domestic worker ask the ministry for a transfer in one of these cases, and how long does it take?
+> - How long does a move by the ministry take from the first complaint to the new iqama?
 
 **If your employer refuses or there is a money dispute,** file a free claim with the domestic workers' dispute committees on the ministry's Individuals Portal or unified app (My Services, Settlement Claims for Domestic Workers) with your original iqama or passport [E0155]. Musaned: 920002866 [E0140]; embassy labour wing, free: 8001000125 [E0024].
 
@@ -2317,8 +2420,22 @@ Toll-free line 009668001000281, Sunday, Tuesday and Thursday [E0163]. The Riyadh
 
 Bangladesh Bank's governor said in October 2025 that expatriates in Saudi Arabia pay 6 to 10% to send money, comparatively much higher and a huge burden on them [SP0421, SP0422].
 
+**To open STC Bank** (the new name of STC Pay) on your phone, as shown in a video of February 2026. You'll need [SV0079, SV0080, SV0081]:
+
+- a SIM registered to your iqama; a SIM bought with your passport won't work at any Saudi bank;
+- an iqama valid for at least 30 more days;
+- Absher and Nafath working on the same phone (see Set up Absher and check your Qiwa contract);
+- a registered National Address.
+
+1. Install "STC Bank" and type your mobile number, iqama number and date of birth, then the code, a password and a 6-digit PIN.
+2. The bank calls your phone and asks you to press a key [SV0082]. Accept the request in Nafath, then a second one in Absher, which the bank added in early 2026 [SV0083].
+3. Give the city that issued your iqama, your employer, start date, job, schooling and monthly pay [SV0084]. Give the true figures.
+
+Give no one the codes or the PIN.
+
 > **Need to know**
-> - What documents do STC Pay, TeleMoney and the other remittance apps need to open an account?
+> - How does a worker without a fixed address register a National Address?
+> - What documents do TeleMoney and the other remittance apps need to open an account?
 
 **To a bKash account:**
 
@@ -2327,7 +2444,7 @@ Bangladesh Bank's governor said in October 2025 that expatriates in Saudi Arabia
    - their full name exactly as registered when the account was opened;
    - the cash or money in your app.
 2. **Use a bKash partner:** Saudi Awwal Bank, STC Pay, URpay, Mobily Pay, tiqmo, barq, Western Union or MoneyGram [E0082].
-3. **Give the number and name with the cash, or enter them in its app** [E0083].
+3. **Give the number and name with the cash, or enter them in its app** [E0083]. In STC Bank (December 2025): Transfers, International transfer, Western Union, "Add new recipient", country Bangladesh, delivery option bKash [SV0085]. Type the number from the 1, without the first 0 [SV0086], and check every digit: money sent to a wrong number that has bKash goes through at once [SV0087]. On 28 December 2025 one transfer cost SR 15 plus SR 2.25 tax [SV0088].
 
 The limit is Tk 2.5 lakh per transfer, as many times as you like [E0084]. Your family gets the money plus the 2.5% government incentive automatically, and can cash out at BRAC Bank, City Bank and Q-Cash ATMs for Tk 7 per thousand [E0076, E0081, E0085, E0084]. A banker's column in April 2025 also gave the incentive as 2.5% [SP0284], but the expatriates' ministry said in June 2025 that the government continues a 2% incentive on remittances sent through banks [SP0377]. In March 2024 many banks added their own incentive equal to the government's, so a legal transfer fetched over Tk 115 a dollar against an official rate of Tk 110, and some banks short of dollars paid over Tk 120 [SP0037, SP0038, SP0039].
 
@@ -2362,7 +2479,7 @@ Overstaying any visa can bring a fine up to SR 50,000, up to 6 months in prison 
    - your original iqama;
    - a passport copy showing its validity.
 3. **Apply online** at [bangladeshembassy.org.sa/sepsrv.html](https://www.bangladeshembassy.org.sa/sepsrv.html) ("Special Exit programme(SEP) Application Form"); no visit or call needed [E0026, E0031].
-4. **Check progress** with your iqama number at [bangladeshembassy.org.sa/seppub](https://www.bangladeshembassy.org.sa/seppub/); when an appointment appears, print it and go to the embassy on that day with the documents [E0031].
+4. **Check progress** with your iqama number at [bangladeshembassy.org.sa/seppub](https://www.bangladeshembassy.org.sa/seppub/); when an appointment appears, print it and go to the embassy on that day with the documents [E0031]. Have every paper read to you before you sign: the embassy's final exit paper says you claim no wages (see "If you are owed wages, stop before you sign anything" below) [SV0139].
 5. **Get the exit visa:**
    - For a Riyadh company, the embassy gets labour office clearance; you then hand in your original iqama and passport copy, and the embassy sends them to Jawazat for the exit visa [E0029].
    - For a company under another labour office, or a huroob case with a sponsor outside Riyadh, the embassy gives you a letter to take to that labour office or Jawazat, where you collect the exit visa [E0029, E0030].
@@ -2372,10 +2489,40 @@ Overstaying any visa can bring a fine up to SR 50,000, up to 6 months in prison 
 > - Must Saudi fines be paid before SEP issues an exit visa?
 > - What can a worker do if an SEP application is refused?
 
-**Sponsors under the Makkah, Madinah, Tabuk, Asir, Jazan, Najran or Al Baha labour office** aren't covered by SEP [E0027]. Contact the Jeddah consulate's labour wing (Contacts) [E0166]. Workers seeking special exit, and domestic workers, call the consulate's toll-free hotline, 8002440051, from Jeddah and from outside it, to get the labour welfare wing's service [SP0436, SP0435].
+**Ask the labour ministry for the final exit permit on your phone.** The ministry gives a worker whose iqama has expired a "work permit for the purpose of final exit" (رخصة عمل بغرض الخروج النهائي) [SV0047, SV0056]. It gave the steps itself in February 2026 [SV0111], and two workers filmed them in November 2025 and August 2026 [SV0044, SV0047]. Sending the request is free, two workers say [SV0045, SV0143]; in 2021 the ministry spoke of a fee to pay before the exit visa [SV0138], so if a later message asks for one, pay it only through SADAD, the Saudi bill payment system, never to a person. It is only for a worker whose iqama was never made or has expired; if you are reported absent or have another problem, ask the embassy what to do [SV0122, SV0138]. With only a border number you can ask once you have been there more than 90 days, the ministry said in 2021 [SV0138].
+
+**If you want to stay and work, don't ask for this permit.** While it is valid, Qiwa won't move you to a new employer [SV0137]. With an expired iqama a company worker can move without consent (see If you want to change employer) [C0055].
+
+**If you are owed wages, stop before you sign anything.** The embassy's paper for this request itself says you claim nothing from your employer and have no legal case, one worker showed in November 2025 [SV0139]. Another wrote in his request that he had received all his dues [SV0051]. The ministry's own guide says not to sign for money before you have it [C0025]. So do this first:
+
+- have every line of the paper read to you in Bangla before you sign;
+- file the wage claim (see If you aren't paid) and keep the claim number;
+- tell the labour wing on 8001000125 that you are owed wages, give the claim number, and ask what happens to the claim if you leave and whether the line can be left out [E0024];
+- in your own request, write only what is true.
+
+You'll need [SV0052, SV0046, SV0123, SV0126]:
+
+- the two papers from the embassy in Riyadh, free, or from the consulate in Jeddah if your sponsor is in its area; both also give them when their teams visit other towns. Call first on 8001000125 and ask when a team comes to yours: on the road with an expired iqama you can be stopped and detained [SV0123, B0132, E0024];
+- your iqama, or a copy of the visa in your passport if you never got one;
+- your passport;
+- all of these saved together as one PDF;
+- Nafath on your phone. Without it, make an account on the ministry's [request page](https://www.hrsd.gov.sa/ministry-services/services/client-page) with your iqama number, your birth date in the Hijri calendar and a mobile number [SV0125].
+
+1. Install the ministry's app, HRSD, press Log In, type your iqama number, and accept the same number in Nafath [SV0044].
+2. Press Services, "Complaints & Requests", "Start New Request", and choose "Request" [SV0044].
+3. The next lists are in Arabic. Choose the labour sector (قطاع العمل), then work permits (رخص العمل), then رخصة عمل بغرض الخروج النهائي [SV0111, SV0047].
+4. Choose the region of your sponsor's labour office, or it won't go through; the iqama shows it as the work region [SV0049]. The list includes Makkah, Madinah, Jazan and Najran, which the embassy's programme doesn't cover; the end of the list isn't seen [SV0048, E0027].
+5. Write why in English or Arabic, for example: "My iqama has expired and my company has not renewed it. I ask for a final exit visa." Attach the PDF, tick the box and press "Confirm and Submit". Keep the request number [SV0052].
+6. Wait. One worker's answer came after about 15 days [SV0053]; another man says a month, a month and a half or longer [SV0124]: "COMPLETED", the permit is issued [SV0054]. A later SMS gives a letter number and says whether to go to the labour office or Jawazat, or that the final exit itself is issued [SV0055]. Check it (see Check your iqama, work permit and status), then buy the ticket: you must leave within 60 days [SV0050]. Before you go to any office, call 8001000125 and ask whether it is safe and whether someone can go with you: with an expired iqama you can be detained if you are stopped [E0024, B0132]. Carry the ministry's SMS, the letter number and the embassy's papers.
 
 > **Need to know**
-> - What is the exit procedure for a worker without valid papers whose sponsor is under the Makkah, Madinah, Tabuk, Asir, Jazan, Najran or Al Baha labour office?
+> - Does the ministry accept the request without the embassy's papers? The app marks them "Optional", but everyone filmed attached them.
+> - Can a household worker use it?
+
+**Sponsors under the Makkah, Madinah, Tabuk, Asir, Jazan, Najran or Al Baha labour office** aren't covered by SEP [E0027]. The labour ministry's app lists Makkah, Madinah, Jazan and Najran (above); Tabuk, Asir and Al Baha we haven't seen, because the video doesn't show the end of the list [SV0048]. For the papers, contact the Jeddah consulate's labour wing (Contacts) [E0166, SV0123]. Workers seeking special exit, and domestic workers, call the consulate's toll-free hotline, 8002440051, from Jeddah and from outside it, to get the labour welfare wing's service [SP0436, SP0435].
+
+> **Need to know**
+> - Has a worker whose sponsor is under one of these labour offices got his final exit through the ministry's app?
 
 **Women domestic workers,** excluded from SEP (item 1), can report their case on the labour wing's online form ([bangladeshembassy.org.sa/srspub](https://www.bangladeshembassy.org.sa/srspub/)), choosing the domestic worker problem type [E0089]; how they get an exit visa is not known. In May and June 2025 the expatriates' welfare adviser and his ministry said that, after his talks in Saudi Arabia, a chance had been created to regularise women workers living there illegally, giving no procedure, deadline or cost [SP0328, SP0376]; the ministry's one-year report in August 2025 said measures had been taken to regularise irregular women workers in Saudi Arabia, Jordan and Oman [SP0389, SP0390].
 
@@ -2428,7 +2575,7 @@ The last known window to leave without a fine ended on 18 April 2026 [E0087]. In
 3. If he won't, call 19911, and the embassy in Bangla on 8001000125 [B0109, E0024]. Don't give him money for it: it is his bill [C0020].
 4. Look for a new employer at the same time. With an expired permit or iqama a company worker can move without consent (see If you want to change employer) [C0055].
 
-**Household workers reported absent: closed.** They could be moved to a new employer through Musaned in a correction period that the ministry extended on 11 November 2025 for six months [YT0124], so by our count to about 11 May 2026. We found no later extension as of 17 December 2026. Don't pay anyone who says it is still open.
+**Household workers reported absent before 11 November 2025: closed.** They could be moved to a new employer through Musaned in a correction period that the ministry extended on 11 November 2025 for six months [YT0124], so by our count to about 11 May 2026. We found no later extension as of 17 December 2026. Don't pay anyone who says it is still open. If you are reported now, you have the ordinary 60 days (see Work visa: domestic worker, If something goes wrong) [SV0127, SV0098, SV0099].
 
 Bangladesh's expatriates' welfare adviser said on 31 May 2025 that Saudi Arabia had assured him it would regularise irregular Bangladeshi workers and had already started [SP0352]. A working team of officials from the Saudi labour ministry (the Ministry of Human Resources and Social Development) and the Bangladesh embassy, promised at a meeting on 30 January 2025, was formed to solve specific problems of irregular Bangladeshi workers, and a high-powered task force on illegal workers and recruitment irregularities had been formed under the two countries' latest foreign office consultations, according to a press release reported in May 2025 [SP0324, SP0325].
 
@@ -2575,7 +2722,7 @@ Saudi law doesn't guarantee that the body of an executed person is handed over: 
 > - What are the time limits and method for registering a worker and for reporting a work injury to GOSI?
 > - What medical care, daily allowance and lump sums does the earlier Social Insurance Law (2000) give a worker who was registered with GOSI before July 2024?
 
-**GOSI work-injury compensation:** GOSI insures workers against work injury at the employer's cost; domestic workers only if its board decides so [E0100, E0101, E0160]. If a work injury leaves 50-99% or total permanent disability, GOSI pays a non-Saudi worker a lump sum; claim at a GOSI office (toll-free 199044) [E0161, E0162]. Under the 2024 law (for who it covers, see Treatment of a work injury), the monthly benefit behind the lump sum is 100% of your average registered wage over the three months before the month of the injury for total disability, or that times your disability percentage for 50% or more [E0158, ZZ0015, ZZ0012]. The lump sum is 84 times that monthly benefit for total disability and 60 times for partial disability [ZZ0011]. Below 50% disability you get a lump sum of 60 times the partial-disability monthly benefit if you were 45 or under on the day of the injury [ZZ0013, ZY0008]. If you were older, take off one month's benefit for each year over 45, counting part of a year of six months or more as a full year [ZZ0016, ZY0004]. Whatever the age, the under-50% lump sum is at least 36 times the assumed monthly benefit [ZZ0014].
+**GOSI work-injury compensation:** GOSI insures workers against work injury at the employer's cost; domestic workers only if its board decides so [E0100, E0101, E0160]. If a work injury leaves 50-99% or total permanent disability, GOSI pays a non-Saudi worker a lump sum; claim at a GOSI office (toll-free 199044) [E0161, E0162]. You can log in to GOSI's site ([gosi.gov.sa](https://www.gosi.gov.sa)) with your iqama number and Nafath [SV0078]. Under the 2024 law (for who it covers, see Treatment of a work injury), the monthly benefit behind the lump sum is 100% of your average registered wage over the three months before the month of the injury for total disability, or that times your disability percentage for 50% or more [E0158, ZZ0015, ZZ0012]. The lump sum is 84 times that monthly benefit for total disability and 60 times for partial disability [ZZ0011]. Below 50% disability you get a lump sum of 60 times the partial-disability monthly benefit if you were 45 or under on the day of the injury [ZZ0013, ZY0008]. If you were older, take off one month's benefit for each year over 45, counting part of a year of six months or more as a full year [ZZ0016, ZY0004]. Whatever the age, the under-50% lump sum is at least 36 times the assumed monthly benefit [ZZ0014].
 
 > **Need to know**
 > - Are domestic workers now covered by GOSI work-injury insurance?

@@ -1506,16 +1506,16 @@ The law also leaves out people who go on their own to work for an international 
 
 **If your road is "needed", do it yourself.** You don't need an agency.
 
-1. **Register with BMET** at http://employee.oep.gov.bd. Print the slip twice and take both copies to your district employment office (DEMO) for fingerprints [GF0117]. The fee is Tk 200 [GF0116].
+1. **Register with BMET** at http://employee.oep.gov.bd. Print the slip twice and take both copies to your district employment office (DEMO) for fingerprints [GF0117]. The fee is Tk 200 [GF0116]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 2. **Do the 3-day pre-departure orientation (PDO).** BMET runs it at 70 training centres. Each centre sets its own fee and must give you a receipt [GF0120].
 3. **Pay,** after you have the visa. The welfare fee and insurance are paid by bank pay order, and you hand in the original [GF0118]:
    - welfare fee: Tk 5,500, since 1 October 2026 [GF0123];
    - insurance: Tk 1,000, once [GF0124];
-   - clearance fee: Tk 250 [GF0119];
+   - clearance fee: Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) [GF0119];
    - income tax: Tk 400, or Tk 250 if the visa is attested [GF0119].
 
-   That is about Tk 7,150 with the higher tax.
-4. **Apply** at BMET's emigration branch in Dhaka or the district employment office in Chattogram. It takes 3 working days. Bring [GF0118]:
+   That is about Tk 6,900 with the higher tax, or Tk 7,150 if the Tk 250 is still taken.
+4. **Apply** at BMET's emigration branch in Dhaka or the district employment office in Chattogram. It takes 3 working days. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc). Bring [GF0118]:
    - your application;
    - a copy of the visa;
    - your contract, if you have it;

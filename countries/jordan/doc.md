@@ -318,7 +318,7 @@ The government may fix by order the most a worker pays to go abroad [G0129]. Wha
 
 ### Step 1: Find a real job
 
-1. **Register on OEP.** Agencies must pick workers from BMET's database, and BMET gives no clearance to anyone outside it [G0155, G0154].
+1. **Register on OEP.** Agencies must pick workers from BMET's database, and BMET gives no clearance to anyone outside it [G0155, G0154]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [G0157, G0158]:
    - your NID (national ID card);
@@ -330,9 +330,6 @@ The government may fix by order the most a worker pays to go abroad [G0129]. Wha
    3. Type the OTP (one-time code) sent to your mobile and press Submit, then "সংরক্ষণ করুন ও এগিয়ে যান" (Save and continue), and fill in the full form [G0158].
    4. Press "পেমেন্ট করতে এগিয়ে যান" (Proceed to payment), then "পেমেন্ট করুন" (Pay); choose Mobile Banking, then bKash, Nagad or another service, and enter the account number, OTP and PIN [G0158].
    5. Download your Registration Card [G0158].
-
-   > **Need to know**
-   > - What is the OEP registration fee in 2026 [G0157]?
 
    **If it fails:** call the OEP hotline, 09614445271 [G0118], or Probash Bondhu, the 24-hour call centre of the Wage Earners' Welfare Board (WEWB, the government's welfare body for migrant workers): 16135 free in Bangladesh, +8809610102030 from abroad [G0119].
 
@@ -428,9 +425,6 @@ The government may fix by order the most a worker pays to go abroad [G0129]. Wha
    1. Open pcc.police.gov.bd, register, log in and press Apply; fill in personal details, then addresses, upload the scans, check and submit; nothing can be changed afterwards [G0136, G0137].
    2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank or Sonali Bank branch, or online by card with a service charge [G0136, PF0001].
 
-      > **Need to know**
-      > - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance) [G0136, G0140, PF0001]?
-
    3. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969 [G0138].
    4. Collect it with a copy of your passport or application [G0138]. If you apply from abroad, someone else can collect it if you upload an attested authorisation letter with their name and NID number [G0139]. Certificates are issued in English [G0140].
 
@@ -478,10 +472,7 @@ Once selected you pay, through the bank, only the items on your notice (Who pays
    > **Need to know**
    > - What are the fingerprints for: BMET's smart card, Jordan's visa, or both?
 
-3. **Do the compulsory 3-day PDO** at a BMET training institute: apply on OEP and pay against a money receipt; BOESL's notices put the fee at Tk 305 (Tk 200 on one) [G0164, G0165, G0005, G0023].
-
-   > **Need to know**
-   > - What is the click path for booking the PDO on OEP?
+3. **Do the compulsory 3-day PDO** at a BMET training institute: apply on OEP and pay against a money receipt; BOESL's notices put the fee at Tk 305 (Tk 200 on one) [G0164, G0165, G0005, G0023]. How to book it step by step and download the certificate: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc.
 
 4. **Read the contract before you sign.** Jordan's garment factories use one unified contract for migrants [G0076]. Under the sector's 2025 agreement the minimum pay is JD 230 a month, of which a migrant gets at least JD 130 in cash and JD 100 as housing and food [G0074]. With a private agency, the contract must be signed before clearance and you must be given a Bangla translation attested by BMET; check the pay, hours and leave against Your rights at work [G0048].
 
@@ -494,7 +485,7 @@ Once selected you pay, through the bank, only the items on your notice (Who pays
 
 6. **BMET clearance (the smart card).** The smart card is your emigration clearance, and it makes you a member of the Welfare Board with its insurance [G0144, G0173].
    1. **The agency applies** (BOESL or a private agency) with the visa copy, the attested contract, an attested copy of your registration card, its undertaking on job certainty on Tk 300 stamp paper, the bank pay order for the welfare and smart card fees and the source-tax challan; BMET's emigration branch clears within 3 working days [G0166, G0167].
-   2. **Fees:** welfare fee Tk 5,500 from 1 October 2026; insurance premium Tk 1,000 once; clearance fee Tk 250; source income tax Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa [G0172, G0173, G0168]. On BOESL's notices the factory pays the welfare fee, life insurance and emigration tax [G0005].
+   2. **Fees:** welfare fee Tk 5,500 from 1 October 2026; insurance premium Tk 1,000 once; clearance fee Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc); source income tax Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa [G0172, G0173, G0168]. On BOESL's notices the factory pays the welfare fee, life insurance and emigration tax [G0005].
    3. **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check [G0144]; welfare desks at Dhaka, Chattogram and Sylhet airports check smart cards before departure [G0176].
 
    **If it goes wrong:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd; then the Additional Director General (Employment), adgemp@bmet.gov.bd [G0171].
@@ -2115,7 +2106,7 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 
    > **Need to know**
    > - What phone number or office does a returnee from Jordan use to reach BRAC's Migration Programme [R0086]?
-4. **Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level), reserves 0.5% of HSC admission seats for them, and pays disabled children Tk 1,000 a month for 5 years (at most 2 children per worker) [R0114, R0115].
+4. **Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them [R0114, R0115]. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child [PV0001], at most 2 children per worker [PV0002] (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
 5. **If your family is threatened** or its property seized, apply to WEWB directly or through the expatriate welfare branch of the DC's office or the DEMO; WEWB writes to the local administration, such as the Deputy Commissioner or Superintendent of Police [R0087, R0116].
 6. **Savings.** An NRCTA can be kept after coming home for good, and Probash pension contributions can continue in taka (Sending money home) [R0012, R0015].
 

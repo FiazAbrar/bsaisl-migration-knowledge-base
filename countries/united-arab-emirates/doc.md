@@ -309,7 +309,7 @@ The standard work visa is a two-year residence visa, renewable, and only the emp
 
 There are two routes: a visa found by a relative in the UAE (Step 1, item 5), the most common, or an agency job order (Step 1, items 3 and 4) [N0117]. Both start with OEP registration (Step 1, item 1): an agency must choose workers from BMET's database, and an individual-visa clearance needs an attested OEP card copy (Step 6, item 3) [B0009, B0018].
 
-1. **Register on the Overseas Employment Platform (OEP),** BMET's (Bureau of Manpower, Employment and Training) website for job-seekers. A UAE permission letter requires the agency to choose workers from BMET's database, and BMET clears no worker outside it [B0009].
+1. **Register on the Overseas Employment Platform (OEP),** BMET's (Bureau of Manpower, Employment and Training) website for job-seekers. A UAE permission letter requires the agency to choose workers from BMET's database, and BMET clears no worker outside it [B0009]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [B0052, B0053]:
 
@@ -368,7 +368,7 @@ There are two routes: a visa found by a relative in the UAE (Step 1, item 5), th
    > **Need to know**
    > - Can a worker ask the Consulate or Embassy labour wing to confirm an attestation number, and how?
 
-5. **Through a relative in the UAE (individual visa): the relative's employer applies for you.** Only the employer can apply for the work visa, and the process starts with a MOHRE offer letter in your name, then the contract, the work permit and the visa (Step 2, item 3) [W0057, W0009, N0129]. The employer needs a MOHRE quota free for the job [W0065, W0038]. The Consulate's labour wing attests individual employment, residence and housemaid visas [B0026, B0032]. A worker with a visa they got themselves applies for clearance at BMET's emigration branch in Dhaka or the Chattogram DEMO (see Step 6, item 3) [B0018]. Source tax on a single visa is Tk 250 if the visa is attested and Tk 400 if not [B0017].
+5. **Through a relative in the UAE (individual visa): the relative's employer applies for you.** Only the employer can apply for the work visa, and the process starts with a MOHRE offer letter in your name, then the contract, the work permit and the visa (Step 2, item 3) [W0057, W0009, N0129]. The employer needs a MOHRE quota free for the job [W0065, W0038]. The Consulate's labour wing attests individual employment, residence and housemaid visas [B0026, B0032]. A worker with a visa they got themselves applies for clearance at BMET's emigration branch in Dhaka or the Chattogram DEMO (see Step 6, item 3) [B0018]. Sources disagree on whether BMET still takes such an application, so ask BMET first (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc). Source tax on a single visa is Tk 250 if the visa is attested and Tk 400 if not [B0017].
 
    > **Need to know**
    > - How does a relative in the UAE get his own company, or another employer, to issue a visa for a named worker, and what do relatives charge for it in 2026?
@@ -394,12 +394,9 @@ There are two routes: a visa found by a relative in the UAE (Step 1, item 5), th
 
 #### If an agency or broker takes your money
 
-Call the Probashi call centre, 16135 (toll free, run by the Wage Earners' Welfare Board) [B0063]. Then complain in writing, with evidence, to BMET's Director General: free, decided within 30 working days; Director (Employment) 01711111544, diremi@bmet.gov.bd [D0222]. From the UAE, the Consulate in Dubai forwards complaints to the District Commissioner in Bangladesh on its complaint form [B0041]. Free legal advice: 16699 [B0095].
+Call the Probashi call centre, 16135 (toll free, run by the Wage Earners' Welfare Board) [B0063]. Then complain in writing, with evidence, to BMET's Director General: free, decided within 30 working days; Director (Employment) 01711111544, diremi@bmet.gov.bd [D0222]. You or your family can also file it online on OEP: see "Filing the complaint on OEP" in the Dalal scams doc. From the UAE, the Consulate in Dubai forwards complaints to the District Commissioner in Bangladesh on its complaint form [B0041]. Free legal advice: 16699 [B0095].
 
 Taking money on a false job promise or holding a migrant's passport is a crime punishable by up to 5 years' jail and a fine of at least Tk 1 lakh [B0098].
-
-> **Need to know**
-> - Can a complaint against a recruiting agency be filed with BMET online, and which form does it use?
 
 ### Step 2: The job offer and contract (MOHRE offer letter)
 
@@ -545,13 +542,13 @@ Taking money on a false job promise or holding a migrant's passport is a crime p
 3. **BMET clearance (the smart card).** The agency applies with the demand letter, power of attorney, contract and skill certificates; BMET clears within 3 working days of the visa [B0011, B0015]. Your costs:
    - welfare fee Tk 5,500 to the Wage Earners' Welfare Board from 1 October 2026 [B0024];
    - insurance Tk 1,000 once (5 years, Tk 10 lakh cover) [B0086];
-   - clearance fee Tk 250 [B0017];
+   - clearance fee Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) [B0017];
    - source tax Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa [B0017].
 
    > **Need to know**
-   > - Is the Tk 250 clearance fee still charged, given the Ministry reportedly abolished the smart card fee in December 2024 [B0099]?
+   > - Is the Tk 250 clearance fee still charged, given that the Ministry abolished the smart card fee in December 2024 [B0099], or has any worker paid it since?
 
-   **Individual visa:** apply at BMET's emigration branch, Dhaka, or the Chattogram DEMO with your application, visa copy, any contract, attested OEP card copy, a Tk 300 stamp declaration and the pay order for the welfare fee and insurance [B0018]. Women on a single visa need a guardian's no-objection letter [B0059].
+   **Individual visa:** apply at BMET's emigration branch, Dhaka, or the Chattogram DEMO with your application, visa copy, any contract, attested OEP card copy, a Tk 300 stamp declaration and the pay order for the welfare fee and insurance [B0018]. Women on a single visa need a guardian's no-objection letter [B0059]. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check: type your passport number (or membership ID) and the captcha [B0061]; the airport welfare desks check smart cards [B0022]. Workers sent on fake smart cards got neither legal status nor jobs [A0003]. **If it fails:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd, or the OEP hotline 09614445271 [B0020, B0062].
 4. **The flight.** The employer pays the airfare, and an agency representative must fly with you or meet you at the UAE airport [B0008, B0013].

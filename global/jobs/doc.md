@@ -106,7 +106,7 @@ Women on video tell of both kinds of home. This shows what can happen, but not h
 
 Both got word out, and their families complained to the expatriates' welfare authorities [JH0015, JH0021]. It still wasn't easy. For one, a cousin knew people at the ministry, and Tk 6.5 lakh was paid, by the man who sent her as she tells it, before she was flown home [JH0016]. The other sent her husband photos of her injuries [JH0019], and an embassy officer then promised a ticket within two days [JH0020]. Before she left she was made to say on video, falsely, that no one had hit her and she was owed nothing [JH0022].
 
-If you are in danger, get out and go to the embassy or consulate, never to a stranger. If you can, call the embassy's free line first, 8001000125: leaving without telling anyone can get you reported absent, which makes you illegal (Saudi Arabia guide, Work visa: domestic worker, If something goes wrong).
+If you are in danger, get out and go to the embassy or consulate, never to a stranger. If you can, call the embassy's free line first, 8001000125: leaving without telling anyone can get you reported absent. From the day you stop working you have 60 days to leave for good, or, after two years in the country, to move to a new employer; after that you are illegal [SV0001, SV0002, SV0003, SV0004]. Act the same day and don't wait for a message: "absent from work" may show only when the 60 days are over [SV0005]. After a report you may ask for your own final exit [SV0006] (Saudi Arabia guide, Work visa: domestic worker, If something goes wrong).
 
 **Before you fly**
 
@@ -134,6 +134,8 @@ About 25,300 of those cleared for house work in Saudi Arabia in 2026 were men [J
 **Outside work.** One man pays his sponsor SR 300 a month and works in a hotel, his friend says [JH0050]. The rule forbids it: work only for that household, or you can be fined, banned or deported (Saudi Arabia guide, Work visa: domestic worker, Your rights at work).
 
 **Iqama.** The sponsor must pay. One man says it costs only SR 600 a year [JH0040]. Yet some new workers are told SR 8,000 to 10,000, or the sponsor won't make it [JH0052]. If you have none after 30 days, the ministry can move you without the sponsor's consent (Saudi Arabia guide, Domestic worker to another household).
+
+**If the sponsor has no work or you stop going,** he can report you absent. From the day you stop working you have 60 days to leave for good, or, after two years in the country, to move to a new employer; after that you are illegal [SV0001, SV0002, SV0003, SV0004]. Act the same day and don't wait for a message: "absent from work" may show only when the 60 days are over [SV0005]. After a report you may ask for your own final exit [SV0006]. Call the embassy free on 8001000125 (Saudi Arabia guide, Work visa: domestic worker, If something goes wrong).
 
 **Ask before paying**
 
@@ -488,7 +490,7 @@ About 10,000 people: Maldives 2,000, UAE 1,800, Singapore 1,100, Qatar 1,000, Fi
 
 ## Sewing and tailoring
 
-About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000 [JC0010]. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory [JC0023]. In Jordan the government agency BOESL takes women, mostly aged 20 to 35 (21 to 39 on some notices), who pass a sewing test (Jordan guide, Who qualifies; Step 1: Find a real job). Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army [JC0042]. About 800 people at least were cleared for Russia as sewing workers from 1 January to 16 December 2026 [XQ0001]. We would not go to Russia while the war lasts, even for real sewing work: see "Russia" in the Other destinations doc.
+About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000 [JC0010]. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory [JC0023]. In Jordan the government agency BOESL takes women, mostly aged 20 to 35 (21 to 39 on some notices), who pass a sewing test (Jordan guide, Who qualifies; Step 1: Find a real job). Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army [JC0042].
 
 ### Sewing in a factory in Jordan
 

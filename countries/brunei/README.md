@@ -592,7 +592,7 @@ Pay BOESL's charge by pay order in the name "BOESL, Dhaka", made at Sonali Bank'
    2. Pay online through A-Challan (the government's online payment-slip system) or the gateways DGePay or ShurjoPay (card, bKash or Nagad), or at a bank <sup>[7](#o7)</sup>. A 48-page e-passport for 5 years costs Tk 4,025 (regular), Tk 6,325 (express) or Tk 8,625 (super express); for 10 years Tk 5,750, Tk 8,050 or Tk 10,350, VAT included <sup>[7](#o7)</sup>.
    3. Take the original NID to the divisional or regional passport office for your present address <sup>[41](#o41)</sup>. Delivery after biometrics is within 15 working days (regular), 7 (express) or 2 (super express) <sup>[7](#o7)</sup>.
 
-3. <a id="step-1-check-you-qualify-and-get-your-papers-ready-item-3"></a>**Register on OEP.** OEP (the Overseas Employment Platform, the online system of BMET, the Bureau of Manpower, Employment and Training) is where you apply for the pre-departure orientation and emigration clearance <sup>[40](#o40), [42](#o42)</sup>.
+3. <a id="step-1-check-you-qualify-and-get-your-papers-ready-item-3"></a>**Register on OEP.** OEP (the Overseas Employment Platform, the online system of BMET, the Bureau of Manpower, Employment and Training) is where you apply for the pre-departure orientation and emigration clearance <sup>[40](#o40), [42](#o42)</sup>. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need <sup>[6](#o6), [43](#o43)</sup>:
    - your NID;
@@ -677,11 +677,11 @@ How a job reaches BOESL: a Brunei employer goes to a licensed Brunei employment 
    > **Need to know**
    > - In practice, does BOESL take the passports to Brunei's High Commission in Dhaka, or must each worker go in person, and how long does endorsement take?
 
-2. <a id="step-5-before-you-fly-item-2"></a>**The pre-departure orientation (PDO).** BOESL's process includes registration and fingerprints, the BMET smart card and the PEPT (pre-exit process and training) or PDO <sup>[21 (2024)](#o21)</sup>. The compulsory 3-day PDO is given at 70 training institutes; book it on OEP and pay the institute's fee against a money receipt <sup>[12](#o12), [40](#o40)</sup>.
+2. <a id="step-5-before-you-fly-item-2"></a>**The pre-departure orientation (PDO).** BOESL's process includes registration and fingerprints, the BMET smart card and the PEPT (pre-exit process and training) or PDO <sup>[21 (2024)](#o21)</sup>. The compulsory 3-day PDO is given at 70 training institutes; book it on OEP and pay the institute's fee against a money receipt <sup>[12](#o12), [40](#o40)</sup>. How to book it step by step and download the certificate: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc.
 3. <a id="step-5-before-you-fly-item-3"></a>**BMET clearance (the smart card).** The smart card is your emigration clearance; with it you need no separate Welfare Board membership, your family gets a Tk 3 lakh grant from the Board if you die in Brunei, and you are insured ([Step 5, item 4: Know your insurance](#step-5-before-you-fly-item-4)) <sup>[13](#o13), [47](#o47), [40](#o40)</sup>. The recruiting body applies after the visa; BMET's emigration branch clears within 3 working days <sup>[12](#o12)</sup>. Fees:
    - welfare fee: Tk 5,500 from 1 October 2026 <sup>[48](#o48)</sup>;
    - insurance premium: Tk 1,000, once <sup>[40](#o40)</sup>;
-   - clearance (smart card) fee: Tk 250 <sup>[12](#o12)</sup>;
+   - clearance (smart card) fee: Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) <sup>[12](#o12)</sup>;
    - source income tax: Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa <sup>[12](#o12)</sup>.
 
    **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check <sup>[13](#o13)</sup>. Welfare desks at Dhaka, Chattogram and Sylhet airports check smart cards before departure <sup>[12](#o12)</sup>. **If it goes wrong:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[12](#o12)</sup>.

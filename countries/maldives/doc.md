@@ -271,7 +271,7 @@ Every Bangladeshi worker goes the same way: a Maldivian employer with a quota ge
    - photos of the worksite and accommodation;
    - USD 20 cash per entry pass.
 
-   The High Commission attests on the same conditions as a demand letter (Step 1, item 2), plus a contract of at least 2 years for unskilled workers, signed when you arrive, with a copy for you [B0139, B0140]. The appointment letter must show your job title, monthly basic pay, the Employment Approval number and dates, the work site, contract length, weekly hours, food and housing [B0142]. With your own visa, you apply for BMET clearance yourself (Step 6, item 3) [B0009].
+   The High Commission attests on the same conditions as a demand letter (Step 1, item 2), plus a contract of at least 2 years for unskilled workers, signed when you arrive, with a copy for you [B0139, B0140]. The appointment letter must show your job title, monthly basic pay, the Employment Approval number and dates, the work site, contract length, weekly hours, food and housing [B0142]. With your own visa, you apply for BMET clearance yourself (Step 6, item 3) [B0009]. Sources disagree on whether BMET still takes such an application, so ask BMET first (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    > **Need to know**
    > - Does the High Commission still attest individual entry passes, and does BMET refuse clearance on an unattested Maldives entry pass?
@@ -279,7 +279,7 @@ Every Bangladeshi worker goes the same way: a Maldivian employer with a quota ge
 
 4. **Government jobs (BOESL).** BOESL (Bangladesh Overseas Employment and Services Limited, the state recruiting agency) got permission in June 2024 to send 76 doctors (medical officers and specialists) to the Maldives Ministry of Health on 2-year contracts; their route is under Work visa: professional (teachers, doctors, nurses, engineers) [B0156].
 
-5. **Register on the Overseas Employment Platform (OEP),** BMET's website for job-seekers [B0002].
+5. **Register on the Overseas Employment Platform (OEP),** BMET's website for job-seekers [B0002]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [B0001, B0002]:
 
@@ -511,12 +511,12 @@ The regulation counts these days without government holidays [W0150].
    - welfare fee Tk 5,500 to the Wage Earners' Welfare Board from 1 October 2026 [B0045];
    - insurance Tk 1,000 once (5 years, Tk 10 lakh cover) [B0046];
    - source tax Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa, Tk 250 (attested) or Tk 400 (unattested) on a single visa [B0010];
-   - clearance fee Tk 250 [B0010].
+   - clearance fee Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) [B0010].
 
    > **Need to know**
-   > - Is the Tk 250 clearance fee still charged, given the Ministry reportedly abolished the smart card fee in December 2024 [B0047]?
+   > - Is the Tk 250 clearance fee still charged, given that the Ministry abolished the smart card fee in December 2024 [B0047], or has any worker paid it since?
 
-   **Individual visa:** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO with your application, visa copy, contract if any, attested OEP registration, a Tk 300 stamp undertaking and the pay order for the welfare fee and insurance; 3 working days [B0009, B0044]. Women on a single visa need a guardian's no-objection letter [B0048].
+   **Individual visa:** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO with your application, visa copy, contract if any, attested OEP registration, a Tk 300 stamp undertaking and the pay order for the welfare fee and insurance; 3 working days [B0009, B0044]. Women on a single visa need a guardian's no-objection letter [B0048]. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    **Check it is real** at portal.wewb.gov.bd/bmet-wewbm-check: type your passport number (or membership ID) and the captcha [B0049]; the airport welfare desks check smart cards [B0050]. **If it fails:** BMET's Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd, or the OEP hotline 09614445271 [B0051, B0004].
 

@@ -478,7 +478,7 @@ Pay the agency only through the bank, into the agency's own bank account, keep e
 
 There are two ways in: a licensed Bangladeshi agency selects you from BMET's database for an employer's job order (Step 1, items 1 to 4), or a relative, friend or broker in Qatar sends you a visa, often a bought "free" visa (Step 1, item 5) [A0030, QI0007, QH0002].
 
-1. **Register on OEP.** Agencies must select workers from BMET's database, and BMET gives no clearance to anyone outside it [W0041, A0030].
+1. **Register on OEP.** Agencies must select workers from BMET's database, and BMET gives no clearance to anyone outside it [W0041, A0030]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [B0001, U0001]:
    - your NID (national ID card);
@@ -490,9 +490,6 @@ There are two ways in: a licensed Bangladeshi agency selects you from BMET's dat
    3. Type the OTP (one-time code) sent to your mobile and press Submit, then "সংরক্ষণ করুন ও এগিয়ে যান" (Save and continue), and fill in the full form correctly [U0001].
    4. Press "পেমেন্ট করতে এগিয়ে যান" (Proceed to payment), then "পেমেন্ট করুন" (Pay); choose Mobile Banking, then bKash, Nagad or another service, and enter the account number, OTP and PIN [U0001].
    5. Download your Registration Card; your BMET registration is then complete [U0001].
-
-   > **Need to know**
-   > - What is the OEP registration fee in 2026 [B0001]?
 
    **If it fails:** call the OEP hotline, 09614445271 [B0003], or Probash-Bondhu, the 24-hour call centre of the Wage Earners' Welfare Board (WEWB, the Ministry's welfare body for migrant workers and their families): 16135 free in Bangladesh, +8809610102030 from abroad [B0069, B0172].
 
@@ -624,7 +621,7 @@ There are two ways in: a licensed Bangladeshi agency selects you from BMET's dat
       > - In 2026, does BMET's emigration branch refuse a Qatar single visa whose contract the Embassy in Doha hasn't attested?
       > - Which agencies processed the unattested Qatar visas reported in June 2026?
 
-   5. **PDO and BMET clearance (the "manpower card").** Do the PDO first (Step 6, item 1), then apply for clearance yourself with the papers in Step 6, item 3; it takes 3 working days [B0006, B0052]. A Dhaka processor says a worker who got his own visa can also apply on BMET's online platform, oc.bmet.gov.bd [QH0033]. The official fees are in Step 6, item 3 [B0055, B0051]. One Dhaka processor charges Tk 9,000 all-in on an attested visa and Tk 9,500 to 10,000 on a non-attested one [QH0030].
+   5. **PDO and BMET clearance (the "manpower card").** Do the PDO first (Step 6, item 1), then apply for clearance yourself with the papers in Step 6, item 3; it takes 3 working days [B0006, B0052]. A Dhaka processor says a worker who got his own visa can also apply on BMET's online platform, at the old address oc.bmet.gov.bd [QH0033]; since 2025 it is OEP, and two people said in 2026 that BMET now wants an agency's licence number even then, so look in your account and ask BMET first (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc). The official fees are in Step 6, item 3 [B0055, B0051]. One Dhaka processor charges Tk 9,000 all-in on an attested visa and Tk 9,500 to 10,000 on a non-attested one [QH0030].
 
       > **Need to know**
       > - Who attests the copy of the OEP registration card for a worker clearing his own visa: a gazetted officer, or BMET itself?
@@ -698,9 +695,6 @@ Get these ready while the employer applies for the visa: QVC won't book an appoi
 
    1. Open pcc.police.gov.bd, register, log in and press Apply; fill in personal details, then addresses, upload the scans, check and submit; nothing can be changed afterwards [B0043, B0044].
    2. Pay Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT), by treasury challan, code 1-7301-0001-2681, at any Bangladesh Bank (the central bank) or Sonali Bank branch, or online by card with a service charge [B0043, PF0001].
-
-      > **Need to know**
-      > - Is the fee Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (the portal) or Tk 500 (Bangladesh Police's guidance and the Embassy in Doha) [B0043, B0047, B0150, PF0001]?
 
    3. The police verify you at your present address; track it by texting "PCC S <reference number>" to 26969 [B0045].
    4. Collect it with a copy of your passport or application [B0045]. If you apply from abroad, someone else can collect it if you upload, with the application, an attested authorisation letter naming them and their NID number [B0046]. Certificates are issued in English [B0047].
@@ -817,7 +811,7 @@ QVC offers no jobs of any kind and warns against people posing as its agents [W0
 
    In Metrash (MOI's app, Step 7, item 6), choose Visa, then visa status inquiry, and enter the application details [M0055].
 
-2. **At BMET.** BMET checks job visas and demand letters free within 3 working days, and checks Qatar visas online; it also has a visa-check app on Google Play [B0014]. Bring the visa and, where it applies, a copy of the passport page with the visa stamp to BMET in Dhaka or your district employment and manpower office [B0015, B0011]. Ami Probashi, a digital platform for Bangladeshi migrants, checks Qatar visas on its helpline 16768 for a small fee and answers valid or invalid by SMS [N0032, U0015].
+2. **At BMET.** BMET checks job visas and demand letters free within 3 working days, and checks Qatar visas online [B0014]. BMET's charter of September 2026 says it has a visa-check app on Google Play [B0014], but on 17 December 2026 we found none by BMET there [PV0001]. The apps called "BMET" and "BMET Check" belong to private firms in India and the UAE: don't type your passport number into them. Bring the visa and, where it applies, a copy of the passport page with the visa stamp to BMET in Dhaka or your district employment and manpower office [B0015, B0011]. Ami Probashi, a digital platform for Bangladeshi migrants, checks Qatar visas on its helpline 16768 for a small fee and answers valid or invalid by SMS [N0032, U0015].
 
    > **Need to know**
    > - What web address or app name does BMET use for its visa check [B0014]?
@@ -833,10 +827,7 @@ Qatari government websites end in gov.qa; look-alikes such as gov-qa.com are use
 
 ### Step 6: Orientation, BMET clearance, insurance, a loan and the flight
 
-1. **Do the compulsory 3-day pre-departure orientation (PDO)** at one of 70 training institutes: apply on OEP and pay the institute's fee against a money receipt [B0006, B0004].
-
-   > **Need to know**
-   > - What is the click path for booking the PDO on OEP?
+1. **Do the compulsory 3-day pre-departure orientation (PDO)** at one of 70 training institutes: apply on OEP and pay the institute's fee against a money receipt [B0006, B0004]. How to book it step by step and download the certificate: see "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc.
 
 2. **The contract before clearance.**
 
@@ -845,11 +836,11 @@ Qatari government websites end in gov.qa; look-alikes such as gov-qa.com are use
 
 3. **Get BMET clearance (the smart card).** The smart card is your emigration clearance; it also makes you a member of the Welfare Board (WEWB), whose members get a school admission quota and scholarships for their children, financial help when sick, loans on easier terms from Probashi Kallyan Bank (PKB, the government bank for migrant workers) and Tk 3 lakh to the heir if the member dies; and it gives you migrant insurance (Step 6, item 4) [B0142, B0140, B0056].
    1. **If an agency recruited you,** it applies after the visa with its application, the visa copy, the attested contract (where applicable), an attested copy of your registration card, its undertaking on job certainty on Tk 300 non-judicial stamp paper, the original bank pay order for the welfare and smart card fees, and the original source income-tax challan; BMET's emigration branch clears within 3 working days [B0049, B0050].
-   2. **If you got the visa yourself,** apply at BMET's emigration branch in Dhaka or the Chattogram district employment and manpower office with your application, the visa copy, the contract (if any), an attested copy of your registration card, a declaration on Tk 300 stamp paper and pay orders for the welfare and insurance fees; 3 working days [B0052].
+   2. **If you got the visa yourself,** apply at BMET's emigration branch in Dhaka or the Chattogram district employment and manpower office with your application, the visa copy, the contract (if any), an attested copy of your registration card, a declaration on Tk 300 stamp paper and pay orders for the welfare and insurance fees; 3 working days [B0052]. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
    3. **Fees:**
       - welfare fee: Tk 5,500 from 1 October 2026 [B0055];
       - insurance premium: Tk 1,000, once [B0056];
-      - clearance (smart card) fee: Tk 250 per worker, on either route [B0051, B0053, B0050];
+      - clearance (smart card) fee: Tk 250 per worker, on either route (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) [B0051, B0053, B0050];
       - source income tax: Tk 400 (single visa, not attested) or Tk 250 (attested), and Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa [B0051].
 
       > **Need to know**
@@ -3013,7 +3004,7 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
    > **Need to know**
    > - Which RAISE services continue after June 2026 [B0108, B0109]?
 3. **BRAC Migration Programme.** BRAC, a development organisation founded in Bangladesh in 1972, runs a Migration Programme that gives returnees airport help, counselling, help to start earning, and legal assistance [FH0001, B0112].
-4. **Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level), reserves 0.5% of HSC admission seats for them, and pays disabled children Tk 1,000 a month for 5 years (at most 2 children per worker) [GE0001, B0110].
+4. **Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children (Tk 27,500 a year at SSC level, Tk 34,000 at HSC level) and reserves 0.5% of HSC admission seats for them [GE0001, B0110]. It also pays Tk 2,000 a month for 7 years for a migrant's disabled child [PV0002], at most 2 children per worker [PV0003] (how to apply: see "Allowance for a migrant's disabled child" in the Services for migrants and their families doc).
 5. **If your family is threatened** or its property seized, apply to WEWB directly or through the expatriate welfare branch of the DC's office or the DEMO; WEWB writes to the local administration, such as the Deputy Commissioner or Superintendent of Police [B0088, B0111].
 6. **Savings.** An NRCTA can be kept after coming home for good, and Probash pension contributions can continue in taka (Sending money home) [H0022, X0027].
 

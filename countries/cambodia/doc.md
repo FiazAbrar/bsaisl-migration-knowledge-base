@@ -121,7 +121,7 @@ On paper the employer pays the costs of getting to Cambodia and the agency may t
 - **The agency's fee:** at most Tk 80,520 to Tk 1,55,450, depending on the permission letter (see The Bangladeshi agencies), taken only by cheque, bank draft or pay order once the visa and flight are confirmed [B0143, N0081, B0155, B0157, B0166].
 - **Travel to Cambodia:** the employer bears all costs until arrival, including the levy and airfare [B0143].
 - **Visa and work permit fees:** the employer pays them in advance and then deducts them from the worker's salary [B0156, B0158].
-- **BMET's fees:** a Tk 5,500 welfare fee to the WEWB (Wage Earners' Welfare Board, the government's welfare board for migrant workers), Tk 1,000 insurance and a Tk 250 clearance fee (Work visa: company worker, Step 6) [B0017, B0009, B0073].
+- **BMET's fees:** a Tk 5,500 welfare fee to the WEWB (Wage Earners' Welfare Board, the government's welfare board for migrant workers), Tk 1,000 insurance and a Tk 250 clearance fee (abolished in December 2024, still in BMET's charter) (Work visa: company worker, Step 6) [B0017, B0009, B0073].
 
 > **Need to know**
 > - How does BMET set the cap for Cambodia, and why did it rise from Tk 80,770 to Tk 1,55,450 within 2025?
@@ -297,7 +297,7 @@ A Cambodian employer with an approved foreign-worker quota hires you; you enter 
 
 The legal jobs on BMET's permission letters for Cambodia are for men aged 20 to 45, as construction workers for firms in Phnom Penh, at USD 420 a month (about Tk 52,400), or USD 450 (about Tk 56,100) in one letter, on 2-year contracts [B0141, B0142, B0151, B0157, B0161, K0051, G0002]. How a job order reaches a village, and who sells it, is in Background (see How a job reaches you, and who takes a cut).
 
-1. **Register on the OEP (Overseas Employment Platform),** BMET's website for job-seekers [B0002]. Agencies must pick workers for Cambodia from this database [B0144].
+1. **Register on the OEP (Overseas Employment Platform),** BMET's website for job-seekers [B0002]. Agencies must pick workers for Cambodia from this database [B0144]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [B0001, B0002]:
 
@@ -350,7 +350,7 @@ The legal jobs on BMET's permission letters for Cambodia are for men aged 20 to 
    - passport: Tk 4,025 to Tk 10,350 (Step 4, item 1) [B0022];
    - police clearance, if asked: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (Step 4, item 2) [B0030, PF0001];
    - pre-departure orientation: set by the training centre, Tk 200 at Feni TTC (Step 6, item 1) [B0013, B0068];
-   - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee and source tax of Tk 250 to Tk 1,200 (Step 6, item 2) [B0017, B0009, B0073].
+   - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee (abolished in December 2024, still in BMET's charter) and source tax of Tk 250 to Tk 1,200 (Step 6, item 2) [B0017, B0009, B0073].
 
    What people really pay, and to whom, is in Background (see "What you pay, and what you earn and keep").
 
@@ -516,13 +516,13 @@ To work you enter on the E-class visa, which is for people who have accepted a j
 2. **Get BMET clearance (the smart card).**
 
    - **Through an agency (group visa):** the agency applies to BMET's emigration branch with the visa copy, the attested contract, your attested registration, a Tk 300 stamp-paper undertaking that the job is certain, and the pay orders; BMET clears within 3 working days once the visa is issued [B0059].
-   - **On your own (single visa):** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO with an application, the visa copy, the contract if you have one, an attested copy of your OEP registration, an undertaking on Tk 300 non-judicial stamp paper and the original pay order for the welfare fee and insurance; it takes 3 working days [B0010]. A woman on a single visa also needs a no-objection letter from her legal guardian on Tk 150 stamp paper [B0019].
+   - **On your own (single visa):** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO with an application, the visa copy, the contract if you have one, an attested copy of your OEP registration, an undertaking on Tk 300 non-judicial stamp paper and the original pay order for the welfare fee and insurance; it takes 3 working days [B0010]. A woman on a single visa also needs a no-objection letter from her legal guardian on Tk 150 stamp paper [B0019]. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    Your costs:
 
    - welfare fee to the WEWB (Wage Earners' Welfare Board, the government's welfare board for migrant workers): Tk 5,500 from 1 October 2026 [B0017];
    - insurance: Tk 1,000 once, 5 years' cover, Tk 10 lakh [B0009];
-   - clearance (smart card) fee: Tk 250 [B0073];
+   - clearance (smart card) fee: Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) [B0073];
    - source tax: Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa; Tk 400 on an unattested single visa, Tk 250 on an attested one [B0073].
 
    **Check it is real** at [portal.wewb.gov.bd/bmet-wewbm-check](https://portal.wewb.gov.bd/bmet-wewbm-check) with your passport number or membership ID and the captcha [B0020]. The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports check departing workers' smart cards [B0014]. Before you fly, check again that your visa is the E-class (business) visa, not a visit or tourist visa (Step 5): a returnee told the Dhaka Tribune (June 2026) that he left with BMET clearance but was let into Cambodia on a visit visa that was never renewed [W0069, B0219].

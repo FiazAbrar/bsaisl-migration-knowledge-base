@@ -112,7 +112,7 @@ The legal costs are small for the worker: the employer pays the Unified Permit f
 
 - **Recruiting agency in Kyrgyzstan:** a one-time fee of at most half of the worker's monthly wage [N0145].
 - **Unified Permit:** under the 2025 rules (Resolution No. 367), 30,000 som plus USD 300 per worker (about Tk 80,000), paid by the employer in two stages [W0062, W0063, W0091, W0054, G0002, G0003]. Garment companies in the Chamber of Commerce and Industry paid the same amounts as a special rate (USD 75 plus 20,000 som and a 5,000 som deposit for the permit, USD 225 plus 5,000 som for the resident card) until that rate lapsed on 1 November 2026 (see Work visa: company worker, Step 3) [K0001, K0002, K0003, K0004, K0006, K0007, K0008]. Whoever invites a foreigner must arrange his stay documents [W0018].
-- **BMET's fees:** a Tk 5,500 welfare fee, Tk 1,000 insurance and a Tk 250 clearance fee (Work visa: company worker, Step 6) [B0019, B0010, B0153].
+- **BMET's fees:** a Tk 5,500 welfare fee, Tk 1,000 insurance and a Tk 250 clearance fee (abolished in December 2024, still in BMET's charter) (Work visa: company worker, Step 6) [B0019, B0010, B0153].
 
 > **Need to know**
 > - Has BMET set a maximum migration cost for Kyrgyzstan, and has it issued permission letters for Kyrgyzstan job orders stating what an agency may take?
@@ -274,7 +274,7 @@ A Kyrgyz employer applies online for a Unified Permit (Единое разреш
 
 A company worker's Unified Permit is applied for by the employer, for a worker it names [W0049, W0053]. Bangladesh and Kyrgyzstan have no labour agreement: on 14 October 2026 their officials only explored signing an MoU (memorandum of understanding) [B0139]. How names reach employers, and who sells them, is in Background (see How a job reaches you, and who takes a cut).
 
-1. **Register on the OEP (Overseas Employment Platform),** BMET's website for job-seekers [B0003]. The Ministry of Expatriates' Welfare warns never to go without BMET clearance (Step 6, item 2) [B0006].
+1. **Register on the OEP (Overseas Employment Platform),** BMET's website for job-seekers [B0003]. The Ministry of Expatriates' Welfare warns never to go without BMET clearance (Step 6, item 2) [B0006]. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc. The steps as they are now, with the live photo the site has asked for since November 2026: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc.
 
    You'll need [B0002, B0003]:
 
@@ -324,7 +324,7 @@ A company worker's Unified Permit is applied for by the employer, for a worker i
    - passport: Tk 4,025 to Tk 10,350 (Step 4, item 1) [B0024];
    - apostille of certificates: Tk 200 a page (Step 4, item 3) [B0035];
    - police clearance, if asked: Tk 1,500 until 20 December 2026, Tk 1,725 from 21 December (Tk 1,500 plus 15% VAT) (Step 4, item 2) [B0032, PF0001];
-   - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee and source tax of Tk 250 to Tk 1,200 (Step 6, item 2) [B0019, B0010, B0153].
+   - BMET clearance: Tk 5,500 welfare fee, Tk 1,000 insurance, Tk 250 clearance fee (abolished in December 2024, still in BMET's charter) and source tax of Tk 250 to Tk 1,200 (Step 6, item 2) [B0019, B0010, B0153].
 
    What people really pay, and to whom, is in Background (see "What you pay, and what you earn and keep").
 
@@ -496,13 +496,13 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
 2. **Get BMET clearance (the smart card).**
 
    - **Through an agency (group visa):** the agency applies to BMET's emigration branch with the visa copy, the attested contract, your attested registration, a Tk 300 stamp-paper undertaking that the job is certain, and the pay orders; BMET clears within 3 working days once the visa is issued [B0063].
-   - **On your own (single visa):** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO [B0011]. You'll need an application, the visa copy, the contract if you have one, an attested copy of your OEP registration, an undertaking on Tk 300 non-judicial stamp paper and the original pay order for the welfare fee and insurance; it takes 3 working days [B0011]. A woman on a single visa also needs a no-objection letter from her legal guardian on Tk 150 non-judicial stamp paper [B0021].
+   - **On your own (single visa):** apply at BMET's emigration branch in Dhaka or the Chattogram DEMO [B0011]. You'll need an application, the visa copy, the contract if you have one, an attested copy of your OEP registration, an undertaking on Tk 300 non-judicial stamp paper and the original pay order for the welfare fee and insurance; it takes 3 working days [B0011]. A woman on a single visa also needs a no-objection letter from her legal guardian on Tk 150 non-judicial stamp paper [B0021]. This is BMET's written rule, and sources disagree on whether it still works: two people said in 2026 that an agency's licence number is now needed. Look in your own OEP account (employee.oep.gov.bd): open "বহির্গমন ছাড়পত্রের আবেদন" and see whether there is a button "নতুন আবেদন" (New Application), which the site shows only to some accounts. If it isn't there, ask BMET whether it will take your application for this country, Director (Emigration) 01711-135901, diremi@bmet.gov.bd, before you pay an agency to lend you its licence (see "How do I get BMET clearance?" in the Frequently asked questions about going abroad doc).
 
    Your costs:
 
    - welfare fee to the Wage Earners' Welfare Board (the government's welfare board for migrant workers): Tk 5,500, from 1 October 2026 [B0019];
    - insurance: Tk 1,000 once, 5 years' cover, Tk 10 lakh [B0010];
-   - clearance (smart card) fee: Tk 250 [B0153];
+   - clearance (smart card) fee: Tk 250 (the ministry abolished this fee in December 2024, but BMET's charter still lists it: see "How much does clearance cost?" in the Frequently asked questions about going abroad doc) [B0153];
    - source tax: Tk 1,200 (skilled) or Tk 800 (unskilled) on a group visa; Tk 400 on an unattested single visa, Tk 250 on an attested one [B0153].
 
    **Check it is real** at [portal.wewb.gov.bd/bmet-wewbm-check](https://portal.wewb.gov.bd/bmet-wewbm-check) with your passport number or membership ID and the captcha [B0022]. The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports check departing workers' smart cards [B0016]. In the Jannat Trade case, immigration at Dhaka airport found the visa, ticket and BMET card fake [B0142].
