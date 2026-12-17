@@ -22,11 +22,12 @@ export const MAX_STEPS = 8;
 const NO_TEXT = "The model returned no text";
 const CUT_OFF =
   "[Automatic check, not from the person] Your reply was cut off at the length limit. Write the whole " +
-  "answer again, shorter: under 180 words, with its source line.";
+  "answer again, shorter, with its source line.";
 
 export interface AiAnswererOptions {
   model: LanguageModel;
-  maxOutputTokens: number;
+  /** Only for tests: the bot sets no limit (models.ts). */
+  maxOutputTokens?: number;
   timeoutMs: number;
   /** Extra options passed to the provider (OpenRouter: privacy and usage accounting). */
   providerOptions?: Record<string, Record<string, unknown>>;
@@ -237,7 +238,7 @@ export class AiAnswerer implements Answerer {
         // On the last step allowed, no more tools: the model must write its reply rather than stop without one.
         ...(stepNumber >= MAX_STEPS - 1 ? { toolChoice: "none" as const } : {}),
       }),
-      maxOutputTokens: this.opts.maxOutputTokens,
+      ...(this.opts.maxOutputTokens ? { maxOutputTokens: this.opts.maxOutputTokens } : {}),
       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
       maxRetries: 1,
       ...(this.opts.providerOptions ? { providerOptions: this.opts.providerOptions as never } : {}),

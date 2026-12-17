@@ -44,8 +44,8 @@ Every channel goes through the same steps (`src/conversation/pipeline.ts`):
    **Language:** answers are in Bangla unless the person asks for English ("English please", "reply in English",
    "english e bolen", "ইংরেজিতে বলুন"); the choice is kept (`users.reply_lang`) until they ask for Bangla or reset.
    A question about English ("do I need an English test?") changes nothing (`src/conversation/language.ts`).
-3. Typed messages over 500 characters are refused (each voice note's transcript may be up to 2,000, and up to
-   3 notes are joined); then the abuse limits (`src/guard/guard.ts`).
+3. People may write as much as they need (only a flood of over 20,000 characters is refused). Then the abuse
+   limits (`src/guard/guard.ts`); up to 3 voice notes sent together are joined.
 4. Phone, NID, passport and card numbers are removed before anything is stored or sent to the AI.
 5. The guide is the country named in the message, or the one chosen earlier.
 6. The answer: with `OPENROUTER_API_KEY` set, the AI searches and reads the guides and answers following
@@ -58,7 +58,7 @@ gets Bangla, anything else English. AI answers are always in Bangla script (`pro
 
 **Memory**, the way Claude Code manages its own context (`src/conversation/context.ts`, `src/ai/memory.ts`):
 the AI sees a short profile card about the person, a running summary of older messages, and as many recent
-messages as fit `CONTEXT_TOKEN_BUDGET`. After each reply, a small model updates the profile card and folds
+messages as fit `HISTORY_TOKENS` (`src/ai/models.ts`). After each reply, a small model updates the profile card and folds
 messages that no longer fit into the summary. Guide text is never kept in the history; it is searched fresh
 for every question. Retention: messages 90 days, the person (profile, summary, chosen guide) 12 months after
 their last message, checked daily. "delete my data" removes everything at once. See `docs/PRIVACY.md`
@@ -91,7 +91,7 @@ when `OPENROUTER_API_KEY` is set; `VOICE_NOTES=off` switches it off.
 3. Silence, music or speech it can't make out → "please send it again or type", in Bangla and English. Over
    `VOICE_MAX_MB` (5) or `VOICE_MAX_SECONDS` (120) → "please send a shorter one", before the model is called.
    Compressed audio whose length can't be read (MP3, M4A, AAC on WhatsApp) is capped at 24 kB a second of that
-   length instead (WAV and FLAC only by `VOICE_MAX_MB`); a transcript over 2,000 characters, or cut off by the
+   length instead (WAV and FLAC only by `VOICE_MAX_MB`); a transcript over 20,000 characters, or cut off by the
    model, also gets "shorter one" and isn't counted. If a note can't be used but text was typed with it, the
    reply says why and answers the text.
 

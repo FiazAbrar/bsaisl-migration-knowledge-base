@@ -523,8 +523,6 @@ textarea:focus-visible { outline: none; }  /* the whole input shell shows focus 
   margin-top: 6px; padding: 0 12px;
   font-size: 0.74rem; color: var(--ink-muted);
 }
-.counter { margin-left: auto; font-variant-numeric: tabular-nums; }
-.counter.near { color: var(--magenta-ink); font-weight: 700; }
 
 .link-btn {
   padding: 4px 0; border: 0; background: none;

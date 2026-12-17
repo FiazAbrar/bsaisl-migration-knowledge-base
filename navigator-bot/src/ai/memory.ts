@@ -74,7 +74,6 @@ export function createMemoryUpdater(opts: MemoryUpdaterOptions) {
           `Current profile (JSON): ${JSON.stringify(user.profile)}\n\nLatest exchange:\n` +
           latest.map((t) => `${t.role === "user" ? "Person" : "Bot"}: ${t.text}`).join("\n"),
         output: Output.object({ schema: profileSchema }),
-        maxOutputTokens: 300,
         abortSignal: AbortSignal.timeout(opts.timeoutMs),
       });
       await opts.store.setProfile(userKey, stripEmpty(result.output));
@@ -91,7 +90,6 @@ export function createMemoryUpdater(opts: MemoryUpdaterOptions) {
       prompt:
         `Running summary so far:\n${user.summary || "(none)"}\n\nOlder messages to fold in:\n` +
         older.map((t) => `${t.role === "user" ? "Person" : "Bot"}: ${t.text}`).join("\n"),
-      maxOutputTokens: 400,
       abortSignal: AbortSignal.timeout(opts.timeoutMs),
     });
     await opts.store.setSummary(userKey, result.text.trim(), context.overflow.toId);

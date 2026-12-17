@@ -4,7 +4,7 @@ import { buildContext, estimateTokens } from "../../src/conversation/context.ts"
 import { MESSAGES } from "../../src/conversation/i18n.ts";
 import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
 import type { Database } from "../../src/db/client.ts";
-import { Guard } from "../../src/guard/guard.ts";
+import { Guard, MAX_CHARS } from "../../src/guard/guard.ts";
 import { KnowledgeBase } from "../../src/kb/index.ts";
 import { MemoryStore } from "../../src/memory/store.ts";
 import { memoryDb } from "../helpers/db.ts";
@@ -120,7 +120,7 @@ describe("Conversation", () => {
 
   it("refuses long messages every time, and floods only once", async () => {
     const c = conversation();
-    expect((await c.handle(msg("x".repeat(501))))?.text).toBe(MESSAGES.en.tooLong);
+    expect((await c.handle(msg("x".repeat(MAX_CHARS + 1))))?.text).toBe(MESSAGES.en.tooLong);
     vi.stubEnv("GUARD_WHATSAPP_PER_MINUTE", "1");
     await c.handle(msg("Malaysia"));
     expect((await c.handle(msg("calling visa")))?.text).toBe(MESSAGES.en.refusal.minute);
