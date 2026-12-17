@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Jobs guide: driving in Qatar, and how long until you get your money back · agent for Abrar
+
+- **Why:** 14,400 people were cleared as drivers for Qatar in 2026, and the guide gave prices and pay without the sum that matters to a person deciding.
+- **Done:** a part on driving in Qatar from six videos transcribed in full and our Qatar guide: how long the licence takes, house driver pay and work, "licence and all" packages, a rider's own costs. A part with worked examples for Qatar, Kuwait and the Saudi load-unload visa, and how to do the sum yourself.
+- **How the sums were made:** QR 1 = Tk 34, SR 1 = Tk 33, KD 1 = Tk 403, as in the country guides. Our own assumptions: QR 200 a month of own spending for a house driver; KD 30 for food and phone in Kuwait and KD 20 a month while waiting; SR 600 (well) and SR 550 (badly) for food and phone in Saudi Arabia and SR 500 a month while waiting; no interest.
+- **Checked by:** not yet checked independently.
+- **Open:** Saudi house workers, Singapore construction and Jordan garments still to do.
+
 ## 2026-12-17 · Bot: limits on thinking, answers and messages removed · agent for Abrar
 
 - **Why:** after the move to Haiku 5.5 a real question got an answer that stopped mid-sentence. Haiku thinks before it writes and the limit on an answer counted that: 3 of 3 tries hit 3,000 tokens. The other limits dated from when each answer was expensive.

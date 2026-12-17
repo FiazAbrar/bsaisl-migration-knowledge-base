@@ -83,7 +83,7 @@ About 72,900 people: Saudi Arabia 64,100 (38,800 of them women), Kuwait 4,300, Q
 
 About 48,400 people: Kuwait 19,600, Qatar 14,400, Saudi Arabia 10,100, UAE 2,600. A driver visa is not a driving licence.
 
-- **Kuwait:** see the next part.
+- **Kuwait and Qatar:** see the next two parts.
 - **Saudi Arabia:** company drivers need the skill test as well as a Saudi licence.
 - **UAE:** visas have almost stopped (4,442 cleared in September for all jobs, 120 in November).
 - **Singapore:** service and factory firms may hire as heavy-vehicle drivers only people who already held a Singapore licence for them on 1 September 2025. Building and plant firms have their own driver jobs.
@@ -121,6 +121,64 @@ In Kuwait people say "taka" for dinar: "80 taka" means KD 80.
 > **Need to know**
 > - Since 7 December 2026, can a man on a new driver visa get a licence at all?
 > - What are the 3,000 or more men cleared as drivers each month doing when they arrive?
+
+### Driving in Qatar
+
+About 14,400 Bangladeshis were cleared as drivers in 2026. Clearances fell from about 1,900 a month in summer to 951 in November.
+
+**A driver visa is not a licence, and the licence takes months.** A man who drives there goes through it step by step:
+
+1. Enrol in a driving school: about QR 2,850 now for the ordinary course, he says.
+2. Study the rules on an app for about a month, then a computer test. A new try costs QR 50.
+3. Wait for lessons: one to three months, because the schools are full.
+4. 40 lessons for the full course, often two or three days a week.
+5. Wait two weeks to a month and a half for the road test, parking first.
+
+Pass the first time and it takes about five or six months. Fail and you do more lessons and wait again. **So a dalal who promises a licence in three months is not telling you the truth.**
+
+A licence from another Gulf country lets you go straight to the test. A Bangladeshi one doesn't.
+
+**Read the job on the visa first.** Some jobs can't get a car licence in Qatar, such as builder, plumber, cook, waiter, guard and farm worker. The official list isn't published, and special approvals exist. The job is printed in Arabic, so have someone read it.
+
+**House driver**
+
+- **Pay:** about QR 1,200 to 1,300 at first, later QR 1,500 to 1,800, says a house driver. Food and a room usually come with it. The legal minimum is QR 1,000.
+- **Before the licence** you may get only QR 300 to 400 a month as pocket money, and if you fail three times the sponsor may send you home, one man who makes videos about these visas says.
+- **The work:** no fixed hours and no weekly day off. You come when called, even while eating. A big family means one trip after another, and you may wash the cars and the yard.
+- **The visa itself is free.** The same house driver says the sponsor takes no money at all; people who pass it on take Tk 1.5 to 3 lakh, and more when it goes through several hands. Asking prices of Tk 3 to 3.5 lakh were reported in April 2026.
+
+**"Licence and all" packages for food delivery.** Dalals sell these for Tk 4.5 to 6 lakh: visa, school and a licence in three months, then delivery work. Ask who pays if you fail, and who pays for food and room after the third month: about Tk 20,000 to 25,000 a month. After six months on a company visa you may also have to pay for your residence card, up to about QR 3,000.
+
+**What a delivery rider keeps.** One rider's own count for 2026: about QR 10 an order, and about QR 1,800 to 1,900 a month in costs (room 300, food 400, bike 650, fuel 350, phone 100). At 300 orders he keeps QR 1,100 to 1,200 (about Tk 38,000). At 400 orders, about QR 2,000 (about Tk 68,000). To get there he says you need about 14 hours a day.
+
+Another man filmed streets full of parked cars in May 2026 and said there are more cars for hire than passengers.
+
+> **Need to know**
+> - How many new drivers never get a licence, and what happens to them?
+> - Who usually pays the driving school for a house driver?
+
+## How long until you get your money back
+
+Worked examples from the prices and pay above, sending home everything that is left. They leave out interest, which can make it much longer, and what you would have earned at home. They show how the sum works, not what will happen to you.
+
+| Road | If it goes well | If it goes badly |
+|---|---|---|
+| **Qatar, house driver** | about 8 months: paid Tk 1.5 lakh, licence in 5 months, then QR 1,500 | about 16 months: paid Tk 3.5 lakh, 6 months of waiting, then QR 1,200 |
+| **Qatar, licence package and food delivery** | about 12 months: paid Tk 4.5 lakh, 5 months of waiting, then 400 orders a month | about 27 months: paid Tk 5.5 lakh, 7 months of waiting, then 300 orders a month |
+| **Kuwait, company driver** (before new licences stopped) | about 7 months: paid Tk 2.5 lakh through family, 2 months of waiting, then KD 150 | about 28 months: paid Tk 12 lakh, 3 months of waiting, then KD 150 |
+| **Saudi Arabia, load-unload** | about 20 months: paid Tk 4 lakh, work from the first month at SR 1,200, free room. About 33 months if you pay SR 7,500 for your own second iqama | never within a two-year contract: paid Tk 5.5 lakh, 6 months without work, then SR 800 |
+
+**What changes the answer most:** the price you pay, the months you wait without pay, and who pays for the second residence card.
+
+### How to work it out for yourself
+
+1. **What you pay:** visa, ticket, medical, test and everything else.
+2. **Months without pay** after you arrive, and what you spend in each.
+3. **What is left each month:** pay minus food, room, phone, transport and residence card.
+4. Divide what you paid, plus what you spent while waiting, by what is left each month. Add the waiting months.
+5. If you borrow, take the interest off what is left each month first. If interest is more than what is left, the debt never ends.
+
+Then compare that with how long the contract and the residence card last.
 
 ## Farming, gardening and animals
 
