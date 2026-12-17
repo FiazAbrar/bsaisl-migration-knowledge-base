@@ -1,10 +1,12 @@
 # Other destinations
 
-Countries with no doc of their own yet where Bangladeshis go, or are sold a way to go, for work, study or refuge, as of November 2026, one section per country. This version is built from Prothom Alo reporting, with official sources added for every country section except Iraq, Bahrain and Indonesia, where none was found. The Portugal section, updated in December 2026, also uses YouTube videos by Bangladeshis who live there. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
+Countries with no doc of their own yet where Bangladeshis go, or are sold a way to go, for work, study or refuge, as of November 2026, one section per country. This version is built from Prothom Alo reporting, with official sources added for every country section except Bahrain and Indonesia, where none was found. The Portugal section, updated in December 2026, also uses YouTube videos by Bangladeshis who live there. So do the Iraq, Thailand, Laos and Vietnam sections, written or updated in the same month. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
 
 ## In one minute
 
-For work, the reporting shows Bangladeshis going to Iraq through relatives already there, some working irregularly, with deaths from fire, missiles, poisoning and murder over unpaid wages [GO0116, GO0130, GO0131, GO0217, GO0126, GO0179]; Bangladesh and Iraq signed an MoU (memorandum of understanding) in October 2025 for recruitment on embassy-attested demand letters [GO0161, GO0142]. In November 2025 Bangladesh asked Bahrain to reopen visas for Bangladeshis, and Bahrain said it was reopening them step by step, but in July 2026 new labour visas were still frozen, as they had been since 2018 [GO0149, GO0151, OD0113]. Fiji takes small numbers through BOESL, the government recruiting company [GO0188], and Mauritius agreed in principle in June 2026 to reopen its closed market [GO0221]. Since 1 January 2025 Hungary approves employment visa applications only from listed countries, and Bangladesh is not among them [OD0172, OD0173]. In one South Africa case, brokers took an 18-year-old overland through Ethiopia and Zimbabwe and news of his death came the night he arrived, in February 2026 [GO0212, GO0213, GO0193]. Portugal takes people who already have a work contract: 7,968 were cleared from 1 January to 16 December 2026, but people there say it cost up to Tk 28 lakh and work is scarce [YT0135, YT0095, YT0102]. In Spain, Portugal and France there are settled communities; Spain's 2026 regularisation could cover about 20,000 Bangladeshis who arrived before 1 January 2026 [GO0155, GO0349], while Portugal has made residence renewals harder and, since October 2025, requires a resident to have held a residence permit for 2 years before bringing family, with exceptions including spouses and minor children [GO0140, OD0156, OD0157].
+Laos is closed to new Bangladeshi workers until at least 31 December 2026, so don't pay for it: people still go with clearance, and at least 20 found no company and no job [SQ0093, SQ0024, SQ0028]. For Vietnam each worker now needs the ministry's approval, and people who went on short visas through brokers were cheated [SQ0050, SQ0056, SQ0057]. Thailand has no labour agreement with Bangladesh, so a "Thailand work visa" from a broker is false [SQ0001, SQ0002].
+
+For work, Bangladesh cleared 5,990 people for Iraq from 1 January to 16 December 2026, mostly as cleaners, and since 4 November each one needs the ministry's approval [LQ0006, LQ0011, LQ0004]. Clearance doesn't show that Iraq lets them work, and Iraq is not safe: the UK tells its own people never to go to several provinces, and to the rest only if they must [LQ0013, LQ0014]. People whose papers have ended in Kurdistan can pay 25% of the fine until 31 December 2026 [LQ0021, LQ0022]. Others went through relatives already there, some working irregularly, with deaths from fire, missiles, poisoning and murder over unpaid wages [GO0116, GO0130, GO0131, GO0217, GO0126, GO0179]; Bangladesh and Iraq signed an MoU (memorandum of understanding) in October 2025 for recruitment on embassy-attested demand letters [GO0161, GO0142]. In November 2025 Bangladesh asked Bahrain to reopen visas for Bangladeshis, and Bahrain said it was reopening them step by step, but in July 2026 new labour visas were still frozen, as they had been since 2018 [GO0149, GO0151, OD0113]. Fiji takes small numbers through BOESL, the government recruiting company [GO0188], and Mauritius agreed in principle in June 2026 to reopen its closed market [GO0221]. Since 1 January 2025 Hungary approves employment visa applications only from listed countries, and Bangladesh is not among them [OD0172, OD0173]. In one South Africa case, brokers took an 18-year-old overland through Ethiopia and Zimbabwe and news of his death came the night he arrived, in February 2026 [GO0212, GO0213, GO0193]. Portugal takes people who already have a work contract: 7,968 were cleared from 1 January to 16 December 2026, but people there say it cost up to Tk 28 lakh and work is scarce [YT0135, YT0095, YT0102]. In Spain, Portugal and France there are settled communities; Spain's 2026 regularisation could cover about 20,000 Bangladeshis who arrived before 1 January 2026 [GO0155, GO0349], while Portugal has made residence renewals harder and, since October 2025, requires a resident to have held a residence permit for 2 years before bringing family, with exceptions including spouses and minor children [GO0140, OD0156, OD0157].
 
 For study, Australia, Ireland, Germany, Austria, Taiwan, Denmark, New Zealand, Cyprus, Egypt and China all take Bangladeshi students, several of them through embassies in New Delhi [GO0038, GO0029, GO0055]. Australia and Denmark tightened student rules in 2025-26; both limited family members, Australia also targeted course-hopping, and Denmark named Bangladesh and Nepal outright, and in January 2026 Australia put Bangladesh in its highest-risk student visa category [GO0255, GO0263, GO0132, GO0316]. What goes wrong most in this reporting: a family pays a dalal for "Australia" and the young man is flown to Nepal or Kazakhstan, held and beaten for more money, and returned with the family in debt [GO0187, GO0224, GO0238, GO0239]; and workers die abroad, after which the body takes weeks or months to come home [GO0218, GO0129].
 
@@ -97,31 +99,103 @@ Bangladeshis go to Ireland as students and, rarely, as doctors and nurses [GO001
 
 ### Is it open, and how people go
 
-At a joint committee in Dhaka on 13-14 October 2025, Bangladesh and Iraq signed an MoU and discussed sending skilled, semi-skilled and unskilled workers and regularising irregular Bangladeshis in Iraq, according to the Ministry of Expatriates' Welfare [GO0161, GO0162]. The agreed route: Iraq gives work visas, workers are recruited on demand letters from Iraqi employers attested by the Bangladesh embassy, and each worker signs an employment contract before leaving [GO0163, GO0142]. The embassy is to find out which sectors need workers [GO0144]. Before the MoU, Iraq's Cabinet had banned the entry of Bangladeshi workers; in March 2024 Iraq's labour minister said tens of thousands had entered anyway, especially undocumented workers, that the number who registered under the ministry's 45-day regularisation window (later extended) did not match the number in the country, and that foreign workers should come only as skilled workers, as assistants for people with special needs, or matched one-to-one with an Iraqi worker on a project [OD0117, OD0118, OD0119]. The Iraqi side was positive about regularisation, and Bangladesh was to ask through the foreign ministry for an amnesty; the committee is to meet at least once a year [GO0143]. Whether BMET now clears workers for Iraq: see "Why won't BMET clear workers for some countries?" in the Frequently asked questions about going abroad doc.
+**Bangladesh lets people go, but only with the ministry's approval. It isn't safe.** Since 4 November 2026 BMET may clear nobody for Iraq unless the Ministry of Expatriates' Welfare has approved that demand letter, the employer's written request for workers [LQ0004, LQ0005].
 
-In the cases reported, people went through relatives already in Iraq: a cousin in Azad Ali Khan's case and a father in Mehedi Hasan's [GO0116, GO0180, GO0182].
+**Places not to go.** The UK government gives its own people this list (18 November 2026, still current on 17 December):
+
+- **Never:** Kirkuk, Ninawa and Salah al-Din; Diyala, except Baqubah City; Anbar west of Ramadi; Jurf al-Sakr in Babil; Sadr City in Baghdad; and land within 5 km of the Saudi and Kuwaiti borders, or of the Iranian border in Wasit, Maysan and Basra [LQ0013, LQ0060, LQ0061, LQ0062, LQ0063].
+- **Only if you must:** everywhere else, Baghdad and Kurdistan too [LQ0014]. In Kurdistan, strikes go on around Rawanduz and Koya [LQ0064].
+
+It warns of sudden attacks, and of a high threat of kidnapping in the whole country [LQ0015, LQ0058]. The last warning we found from the Bangladesh Embassy is from the first day of the war, 28 February 2026: keep away from military sites and stay at home or somewhere safe [LQ0065]. We found nothing newer, and that doesn't mean it is safe. Ask for the province and town of the job before you pay.
+
+**Your papers have ended and you are already in Kurdistan (Erbil, Sulaymaniyah, Duhok)?** Kurdistan's own government has two offers. They don't cover Baghdad or the south. Don't travel there to use them: you can be stopped on the road.
+
+- **You came into Kurdistan legally, and your visa or residence permit has ended:** you pay 25% of the fine if you go to any Residency Directorate, the office for foreigners' papers, by **31 December 2026** [LQ0021, LQ0022]. We don't know if you can then stay. An offer at the same rate in April covered both staying and leaving [LQ0077]. Before you pay, ask: "Can I renew, or must I leave?"
+- **You came in illegally, or live there without a permit:** you can get an exit stamp for 500,000 Iraqi dinars, however long you stayed [LQ0023, LQ0024]. This is only for going home. No last day is given.
+
+Call the Embassy first and ask which one fits you (+964 782 788 3680, also on WhatsApp) [LQ0066]. No source lists the papers. Take your passport or a copy, your old visa and card, and photos. Pay only at the office, take the receipt, and give no money to a broker.
+
+**How many go.** Bangladesh cleared 68 people for Iraq in 2024, 6,465 in 2025 and 5,990 from 1 January to 16 December 2026 [LQ0008, LQ0007, LQ0006]. It almost stopped from August to October 2026 [LQ0009]. Then 1,084 were cleared in November and 58 in the first half of December [LQ0010]. We don't know why it stopped, or if the November people were cleared under the new rule. The count doesn't show who flew, what work they found, if they were paid, or if Iraq gave them a residence card. Iraq said in February 2026 that it had 47,000 legally registered foreign workers from all countries together [LQ0020].
+
+**The official road.** In October 2025 Bangladesh and Iraq signed an MoU, a written agreement, on sending skilled and unskilled workers and on giving papers to Bangladeshis there without them [GO0161, GO0162]. Iraq gives a work visa, the Bangladesh Embassy attests the employer's demand letter, and you sign a contract before you leave [GO0163, GO0142]. The Embassy is to find out which sectors need workers [GO0144]. One agency had approval to send about 1,875 people to one Baghdad company [LQ0012]. Bangladesh was also to ask for an amnesty for people without papers, and the two sides are to meet at least once a year [GO0143].
+
+**What Iraq itself says.** In March 2024 its labour minister said the Cabinet had banned Bangladeshi workers from coming, yet tens of thousands had come, many without papers [OD0117]. We found no source that says the ban was lifted. Far fewer people registered for papers in a 45-day offer than were in the country [OD0118]. He said foreigners should come only as skilled workers, to help people with special needs, or one for each Iraqi on a project [OD0119]. In February 2026 the ministry said a foreigner must have rare skills that no Iraqi can offer [LQ0018].
+
+**What the visa really is.** Of 5,959 men cleared in 2026, 3,896 had "cleaner" on the paper and 1,575 "a casual worker" [LQ0011]. A presenter says most people fly in on a "multiple visa" (December 2025), but he gives no source [LQ0040]. Don't work on a visit or tourist visa. It is illegal: you can be deported and banned for two years [LQ0019].
+
+Others went through relatives already there: one man through a cousin, another through his father [GO0116, GO0180, GO0182].
 
 > **Need to know**
-> - Has any recruitment under the October 2025 MoU taken place, through which agencies, and what does a worker pay?
-> - Did Iraq announce the amnesty for irregular Bangladeshis, and how does a worker apply?
+> - Was Iraq's ban on Bangladeshi workers (March 2024) ever lifted?
+> - Does the 25% offer in Kurdistan let a person stay, and does it cover someone who flew into Baghdad?
+> - Did Iraq give the amnesty Bangladesh asked for? We found none for Baghdad or the south.
+> - Does leaving Kurdistan with the exit stamp bring a ban?
 
 ### What it costs and pays
 
-- Azad Ali Khan paid Tk 7.25 lakh through his cousin in 2025 for a promised well-paid job, and in four months could send home only Tk 60,000 [GO0116, GO0118].
-- Mehedi Hasan's family borrowed about Tk 10 lakh to send him through his father in October 2025 [GO0182].
+Some of this part and the next comes from ten YouTube videos on eight channels, 2021 to 2026. Only one man tells of his own work. They can't show how often things happen, and no cleaner sent since 2025 speaks.
+
+- **The official maximum.** The last one we found for a man is Tk 1,29,540, air fare included, from 2019 [LQ0003]. Nobody says what the new cleaners really pay.
+- **What two families paid.** One man paid Tk 7.25 lakh through his cousin in 2025, and in four months could send home only Tk 60,000 [GO0116, GO0118]. Another family borrowed about Tk 10 lakh in October 2025 [GO0182].
+- **A visit visa is not a cheap way in.** Brokers took Tk 4.5 to 5.5 lakh, a presenter said in May 2025, and it gives no right to work. Without a card, people feared even going to the market [LQ0036, LQ0038].
+- **The promise.** An advert from January 2026: city cleaner, US$350 a month for eight hours a day, with food, room and residence card, for two years [LQ0028, LQ0029]. This is a seller's word. We found nobody who was really paid this.
+- **One man's real month.** A helper in a car showroom in Erbil, Kurdistan, gets US$500, or about US$600 with tips (July 2026). The work is very heavy: 11 to 12 hours with no fixed meal or rest time, and Friday off. He pays over US$50 for a bed and US$100 to 150 for food [LQ0030, LQ0031, LQ0079, LQ0032, LQ0033]. He had been in that job about two months, and doesn't say which country he is from [LQ0080].
+
+**A worked sum on US$350.** US$1 is Tk 124 [LQ0001]. US$50 a month for small things is our guess.
+
+- *If the advert is true,* with food, room and card given: Tk 37,000 is left each month. Every Tk 1 lakh you pay takes about 2 months 3 weeks to earn back, without interest. At the official maximum that is about 3 and a half months. At Tk 5 lakh it is about 1 year 2 months.
+- *If it goes badly:* you borrowed Tk 7.25 lakh at 24% a year, the most a microcredit NGO may charge [LQ0002]. You get no pay for three months and buy your own food, then go on buying it. Tk 25,000 is left each month. It takes about 4 years 10 months. When a two-year contract ends you still owe about Tk 6 lakh.
+
+**What decides it.** We think three things: the place (war and kidnapping), whether a real employer pays you, and whether you get a valid residence card. Without the card you can be deported, and in 2022 gangs chose people whose card had ended [LQ0044]. One man there says police in Baghdad and Basra pick people up even with a card [LQ0035]. This is our own view, from few people.
+
+**Before you pay:**
+
+1. Ask the agency for the number and date of the ministry's approval letter. Ask the government call centre, 16135, if they can check it [SQ0078].
+2. See the demand letter attested by the Bangladesh Embassy in Baghdad, the visa and your contract.
+3. Pay through a bank.
+4. If someone offers to send you through another country instead, stop.
+
+> **Need to know**
+> - What do the cleaners sent since 2025 really pay, earn and sign, and through which agencies? How does their visa fit Iraq's "rare skills" rule?
 
 ### What goes wrong
 
-- **Unpaid, then killed, Baghdad, September 2025.** Azad, 47, a tailor from Goalanda, Rajbari, went on 24 June 2025; relatives said his cousin left him at a hotel in Kazimiya, Baghdad, and he took work in a house [GO0116, GO0130]. He was not paid for more than three months, and on 12 September the house owner killed him in an argument over it; the body was found in a drain six days later and the owner surrendered and confessed [GO0131, GO0117, GO0119].
+- **Held for ransom.** We found cases from 2021 and 2022, by at least three groups, and arrests up to August 2023 [LQ0043, LQ0067, LQ0071]. We found no newer case. It may not have stopped: one leader was still in Iraq in 2023 [LQ0074].
+  - **How it starts:** an offer from another Bangladeshi. One man was told US$500 a month for eight hours a day, and a residence card [LQ0041, LQ0042]. Another was promised Europe [LQ0056]. In 2022 they picked people whose card had ended, because those people were afraid of the police [LQ0044, LQ0045].
+  - **What happened to them:** one man was held for 29 days, made to pay again and again, and got out after paying. His wife borrowed at interest [LQ0043, LQ0076, LQ0075, LQ0050]. In three other cases the gang asked for more once it was paid [LQ0052, LQ0069, LQ0072]. A father paid Tk 10 lakh and his son was still missing when the report was made [LQ0055]. One man who refused to ask his family for money was killed [LQ0048]. One got his chains open and escaped [LQ0073].
+  - **What worked:** in June 2022 a father went to the Dhaka police's counter-terrorism unit, CTTC. They arrested two members in Dhaka and Narayanganj, and the gang then let men go in Iraq: two at first, seven by the next day's report [LQ0067, LQ0068, LQ0070].
+- **Caught without papers.** Iraq deported 43,986 foreigners in 2025, and 32,457 more from 1 January to 19 October 2026, over 20,000 of them from Baghdad [LQ0078, LQ0016]. Most of those held in January 2026 had come legally and stayed too long [LQ0017]. No source says how many were Bangladeshi.
+- **Unpaid, then killed, Baghdad, September 2025.** Azad, 47, a tailor from Goalanda, Rajbari, went on 24 June 2025; relatives said his cousin left him at a hotel in Kazimiya, Baghdad, and he took work in a house [GO0116, GO0130]. He was not paid for more than three months, and on 12 September the house owner killed him in an argument over it; the body was found six days later and the owner surrendered and confessed [GO0131, GO0117, GO0119].
 - **Fire, Baghdad, June 2025.** Mohammad Ali, 25, of Bhola, in Iraq since 2020, was burned when his workplace generator room caught fire on 15 June 2025 and died in hospital [GO0126, GO0127]. His employer did not object to sending the body home, but flights from Iraq were suspended because of the Iran-Israel conflict [GO0128, GO0129]. He had borrowed from his company's owner to build a house at home [GO0112]. Bhola's deputy commissioner said no letter had come from the ministry [GO0113].
 - **Poisoning, Kurdistan, March 2026.** Mehedi Hasan, 21, of Feni, and Mohammad Tarek, 45, and his son Md Sabbir, 22, of Brahmanbaria, fell ill after iftar, got first aid and went home, and were found dead in their room the next afternoon; the family and the Bangladesh embassy in Baghdad said the cause was food poisoning [GO0194, GO0195, GO0181, GO0179]. The Feni Sadar upazila executive officer said his office had not been told [GO0183].
 - **Missile, Baghdad, March 2026.** Md Srabon, in Iraq since 2016 and working irregularly in Baghdad, was killed in a missile attack on 14 March 2026 [GO0217]. His body came home on a Turkish Airlines flight under government arrangement, with help from Munshiganj local administration and the Bangladesh embassy, about two and a half months later, on 29 May [GO0218, GO0219]. His widow asked the government for help to build a house on his village land [GO0220].
 
 ### Help and contacts
 
-In the death cases above, the Bangladesh embassy in Baghdad and the district administration were the offices involved [GO0179, GO0219]; for what the family can claim, see "If a worker dies abroad" in the Services for migrants and their families doc.
+**In danger?** Get to a busy place first. Then call the police on 911, or an ambulance on 122 [LQ0059]. Then the Embassy: +964 782 788 3680, also on WhatsApp [LQ0066]. Without a card the police may hold you and send you home. That is still safer than being with a gang.
+
+**Your family gets a call for money?**
+
+1. Don't refuse and don't shout at the caller. A man has been killed over this [LQ0048]. Say you are collecting the money.
+2. Go to the police station in Bangladesh at once, the same hour if you can. Ask them to bring in CTTC in Dhaka, who handled a case like this in 2022 [LQ0067].
+3. Take the caller's number, the bKash or bank numbers, the videos, his passport copy and his last address in Iraq.
+4. Message the Embassy on WhatsApp too.
+5. Decide about paying together with the police. In three cases the gang asked for more after it was paid [LQ0052, LQ0069, LQ0072].
+
+**Someone in Iraq offers you a better job or a card?** Before you go, give the address to the Embassy and to two people you trust. The Embassy said in 2022 that it can check such an address [LQ0047].
+
+**Bangladesh Embassy in Baghdad** (its page, updated 31 August 2026). From Bangladesh, dial +964 and drop the first 0.
+
+- Emergency line and WhatsApp, also for passports: 07827883680 [LQ0027, LQ0066]
+- Welfare and community: 07729004010 [LQ0025]
+- Death and legal matters: 07806337058 [LQ0026]
+
+**Your papers have ended and you are in Baghdad or the south?** We found no offer there like Kurdistan's. Call the Embassy before you go to any office.
+
+**If someone dies.** The Bangladesh embassy in Baghdad and the district administration were the offices involved in the cases above [GO0179, GO0219]. For what the family can claim, see "If a worker dies abroad" in the Services for migrants and their families doc.
 
 > **Need to know**
+> - How does a person with ended papers go home from Baghdad in 2026, and at what cost?
 > - Does the Wage Earners' Welfare Board pay death compensation for a worker who went to Iraq without BMET clearance?
 
 ## Iran
@@ -465,9 +539,13 @@ Egypt's other government scholarships for international students are applied for
 
 ### Is it open, and how people go
 
-From 2 January 2025 Bangladeshis apply for Thai visas online at thaievisa.go.th: open an account, fill in the form, upload documents and pay; the e-visa comes by email and the printout is shown at immigration [GO0087, GO0088, GO0089]. The application centre stopped taking applications on 24 December 2024 [GO0090]. With India's tourist visas closed to Bangladeshis since the July 2024 uprising, Bangladeshis were looking elsewhere for travel, shopping and treatment [GO0091]. A Thai official advised patients to apply through the Thai embassy in Dhaka for the DT (Destination Thailand) visa: five years, up to six months a stay, one caregiver allowed, and no recommendation letter needed from the Bangladesh embassy in Bangkok [GO0084, GO0085].
+**For work: no, not through an agency or broker.** Thailand and Bangladesh have no agreement on sending workers, said a Bangladeshi who has lived in Pattaya for about 20 years and runs a business there, in August 2026 [SQ0001]. That month Bangladesh's minister said one could be signed soon [SQ0012], and the state minister asked Thailand to recruit through BOESL [SQ0013]. In July the two sides talked of about 10,000 jobs [SQ0011]. We found no report that it was signed by 17 December 2026. The Thai side also raised Bangladeshis who overstay or use Thailand to reach other countries [SQ0014]. So a misused tourist visa can harm the workers who come later. Bangladesh cleared three people for Thailand from 1 January to 16 December 2026 [SQ0015].
 
-**Fees** (Royal Thai Embassy, Dhaka, from 1 September 2025; the embassy resets the taka amounts with the exchange rate, and the fee in force on the day of payment applies whatever the Payment Info Summary says) [OD0129]:
+**One lawful way exists, for a person an employer there really wants.** The employer first gets an approval letter from Thailand's labour ministry [SQ0009]. You then apply yourself for a Non-Immigrant B visa on thaievisa.go.th; the fee is Tk 9,000 [OD0127]. You need a work permit before you start work [SQ0008]. The page we took this from has no date, so ask the Thai embassy in Dhaka for today's papers. If you work without a permit you can be fined THB 5,000 to 50,000, sent home, and refused a work permit for two years [SQ0080].
+
+**To visit.** From 2 January 2025 Bangladeshis apply for Thai visas online at thaievisa.go.th: open an account, fill in the form, upload documents and pay; the e-visa comes by email and the printout is shown at immigration [GO0087, GO0088, GO0089]. The application centre stopped taking applications on 24 December 2024 [GO0090]. With India's tourist visas closed to Bangladeshis since the July 2024 uprising, Bangladeshis were looking elsewhere for travel, shopping and treatment [GO0091]. A Thai official advised patients to apply through the Thai embassy in Dhaka for the DT (Destination Thailand) visa: five years, up to six months a stay, one caregiver allowed, and no recommendation letter needed from the Bangladesh embassy in Bangkok [GO0084, GO0085].
+
+**Visa fees** (Royal Thai Embassy, Dhaka, from 1 September 2025; the embassy resets the taka amounts with the exchange rate, and the fee in force on the day of payment applies whatever the Payment Info Summary says) [OD0129]:
 
 - tourist visa: Tk 4,500 single entry, Tk 22,500 multiple entry [OD0126];
 - Non-Immigrant visa: Tk 9,000 single entry [OD0127];
@@ -483,11 +561,116 @@ From 2 January 2025 Bangladeshis apply for Thai visas online at thaievisa.go.th:
 
 A DTV application must be approved by the embassy before the fee is paid; the DTV allows 180 days a stay, extendable once by 180 days, and needs a passport valid 24 months [OD0138, OD0139].
 
-**Contacts.** Royal Thai Embassy, 18 & 20 Madani Avenue, Baridhara, Dhaka 1212, Sunday to Thursday 9:00-13:00 and 14:00-17:00, visa enquiries 02-222291248 [OD0134]. Bangladesh Embassy in Bangkok: 47/8 Ekamai Soi 30, Sukhumvit 63, Bangkok 10110, phone +66 2 390 5107-8; labour and welfare matters fsbangkok@probashi.gov.bd; welfare hotline for Bangladeshis in Thailand and Cambodia +66 818 70 84 43 [OD0142, OD0140, OD0141].
+> **Need to know**
+> - Has the agreement with Thailand been signed, and will BOESL be the only sender?
 
 ### What goes wrong
 
-The Thai official warned that papers submitted through agents should be checked, that there could be fines, and that an applicant with forged or false documents may be blacklisted [GO0086]. In May 2026 tourism sector people said Thai visas were taking a long time and applications were regularly refused, some even from people who had held a Thai visa before [GO0362].
+**A "Thailand work visa" is the bait.** Anyone who offers you a work visa or permit for Thailand is a broker who will take your money, the Pattaya businessman says [SQ0002]. The exception is an employer who can show you the labour ministry's letter with your name on it. The businessman gains nothing by warning you: he would like Bangladeshi staff, but has to hire others [SQ0003].
+
+**Tk 1.8 to 2 lakh for a visit visa is a sign of something else.** He puts the whole visit visa at Tk 8,000 to 9,000 with an agency's charge [SQ0007]. Brokers who ask far more may be moving people on to Cambodia [SQ0005]. On a tourist visa you must go home again [SQ0004].
+
+**Malaysia or "a better country" through Thailand.** Crossing without papers is illegal. People who are caught go to jail in Thailand, he says [SQ0006].
+
+**Myanmar.** A news report in October 2026 tells the pattern: an IT or customer service job at USD 800 to 1,500 a month, a fee of Tk 4 to 8 lakh, and a car waiting at Bangkok airport [SQ0016, SQ0017, SQ0018]. The car goes to the border, and the job is forced online cheating (see "Cambodia, Myanmar and Laos: scam compounds" in the Illegal routes doc). If a driver won't say where he is going, stay inside the airport, among people. Go to the airport police or an immigration officer, and call the embassy.
+
+**Visit visas.** The Thai official warned that papers submitted through agents should be checked, that there could be fines, and that an applicant with forged or false documents may be blacklisted [GO0086]. In May 2026 tourism sector people said Thai visas were taking a long time and applications were regularly refused, some even from people who had held a Thai visa before [GO0362].
+
+### Help and contacts
+
+- **In danger, or held?** Get to a safe place first. The Thai Tourist Police answer emergencies on 1155, day and night, as listed by the Singapore embassy [SQ0081]. Then call the Bangladesh Embassy's welfare hotline for Thailand and Cambodia, +66 818 70 84 43 [OD0141].
+- **Held across the border?** Send your place and photo to your family, if you can do it unseen. They call the embassy and go to BRAC. Families who went to BRAC got 18 men out of Myanmar in March 2025 (see "Where to get help" in the Illegal routes doc).
+- **Visa run out?** Call the embassy before you go to the airport or the police. Don't let a broker "fix" it.
+
+**Contacts.** Royal Thai Embassy, 18 & 20 Madani Avenue, Baridhara, Dhaka 1212, Sunday to Thursday 9:00-13:00 and 14:00-17:00, visa enquiries 02-222291248 [OD0134]. Bangladesh Embassy in Bangkok: 47/8 Ekamai Soi 30, Sukhumvit 63, Bangkok 10110, phone +66 2 390 5107-8; labour and welfare matters fsbangkok@probashi.gov.bd; welfare hotline for Bangladeshis in Thailand and Cambodia +66 818 70 84 43 [OD0142, OD0140, OD0141].
+
+> **Need to know**
+> - Which Thai hotline helps a trafficked foreigner, and in which languages?
+
+## Laos
+
+### Is it open, and how people go
+
+**Closed to new workers until at least 31 December 2026. Don't pay anyone for Laos now.** Laos's labour ministry stopped new work permits and work visas (LA-B2) for Bangladeshis from 1 September, in an order of 9 September [SQ0092, SQ0093, SQ0024, SQ0025]. We have seen only news reports of it. Only large projects approved by the Lao government are exempt [SQ0094]. If a broker says your job is one of those, ask him for the Lao ministry's approval and Bangladesh's, and don't pay until the Bangladesh Embassy in Hanoi confirms it. Bangladesh's ministry tells workers not to go until further notice [SQ0027, SQ0097]. Since 4 November Bangladesh also clears nobody for Laos without its approval [SQ0050]. We found no word on what happens in January.
+
+**People were still cleared after it closed:** 692 in September, 331 in October, 71 in November and 29 from 1 to 16 December [SQ0020, SQ0021, SQ0022, SQ0023]. On 5 October a BMET officer said those cleared until then, 715 people, already had visas checked before the stop [SQ0026, SQ0096]. About 400 more have been cleared since. We found no explanation for them. So a BMET clearance for Laos doesn't mean Laos will let you work. At least 20 who went in August and September found no company and no job [SQ0028].
+
+Before that Laos grew fast. 4,034 people were cleared in 2026 up to 16 December, more than for Cambodia [SQ0019]. Most had building, casual or general work written on the clearance: 818 casual workers, 688 building helpers and 500 construction workers were the largest groups [SQ0102, SQ0103, SQ0104].
+
+### What it costs and pays
+
+This comes from one presenter who sends people to Laos, the men he filmed at one building site, and news reports. He says good things about Laos, so his warnings count for more than his praise. The men's labour supplier stood beside them while they spoke.
+
+- **Cost:** a foreman he sent paid Tk 3.5 lakh [SQ0032]. The stranded men paid Tk 4.5 to 6 lakh [SQ0029]. At Dhaka airport he met men who had paid Tk 8.5 lakh and thought Laos was in Europe [SQ0040]. It is a poor country in Asia, next to Thailand.
+- **Who keeps part of the pay:** most people go through a labour supplier [SQ0069]. He says the site pays USD 600 to 700 and the worker gets USD 400 to 450, and some USD 350 [SQ0042, SQ0041, SQ0105].
+- **Pay on site:** one man got USD 460 in a month, with nothing for days without work [SQ0036, SQ0037]. No one gives his hours.
+
+**A worked sum, for before Laos closed.** It is not open now. USD 1 is Tk 124 [LQ0001]. Interest at 24% a year is the most a microcredit NGO may charge [LQ0002].
+
+- *Goes well:* you paid Tk 4.5 lakh, earn USD 450 every month and spend Tk 10,000 on living costs (the presenter's figure [SQ0070]). About Tk 46,000 is left. The debt takes about 11 months. We count no day without work and no month held back.
+- *Goes badly,* as for the 20 men: you paid Tk 6 lakh and have no work for three months. With food and interest you owe about Tk 6.7 lakh, and have earned nothing.
+
+### What goes wrong
+
+- **The supplier runs off with the pay.** At the site he filmed, one had left with the pay of 25 men [SQ0038]. Two of the men there were still owed for earlier sites: two months, and a month and a half [SQ0034, SQ0035].
+- **Another job, or none** [SQ0043].
+- **No residence card.** Some stay on illegally [SQ0044]. One supplier says putting a worker's late papers right costs him USD 800, with fines [SQ0039].
+- **Held from the first day.** The 20 men say their passports were taken as they left the airport and they were kept in a house for over two months, with no work and little food [SQ0098, SQ0031]. They are told to pay again to get the passports back [SQ0030]. The men who arranged it blame each other and say money is owed [SQ0101]. On 23 November the house owner told them to leave [SQ0099]. We don't know what happened next.
+- **Scam compounds** hold people in Laos too (see "Cambodia, Myanmar and Laos: scam compounds" in the Illegal routes doc).
+
+**What decides it.** We think it is who holds your pay and your papers. At the site he filmed, the owner now hands over wages only if they are paid out in front of her and the men [SQ0075]. One man who is still owed for an earlier site has been paid there [SQ0076]. This rests on one site and one presenter.
+
+**Before you pay:** don't, while Laos is closed. If it opens again, see the embassy's check of the company and the ministry's approval first. Get in writing who pays you, and who makes the residence card and by when.
+
+**Already paid, not flown?** Don't fly. Ask in writing for your money and passport back, keep every receipt, and complain to BMET.
+
+### Help and contacts
+
+**If you are stranded in Laos**
+
+- **In danger?** Get among people first. Police: 1191. Tourist police in Vientiane: 021 251 128 [SQ0082, SQ0083]. Have someone who speaks Lao with you if you can.
+- **Then the Bangladesh Embassy in Hanoi, Vietnam,** which also covers Laos [SQ0084]: +84 24 3771 6625, mission.hanoi@mofa.gov.bd [SQ0047, SQ0048]. Send your names, passport numbers, where you are, who holds the passports, and photos of your visa and BMET card. If you are a group, send one list.
+- **Your passport is held?** That is no reason to pay again. Tell the embassy in the first message, and ask how to get a travel paper.
+- **Your family** calls 16135 [SQ0078] and applies to the Wage Earners' Welfare Board. Anirban Survivor Voice Foundation, a group of trafficking survivors, took the 20 men's case to the ministry [SQ0100]. BRAC's Migration Centre has helped people home from Cambodia.
+- **Don't take other work to survive,** even if a broker finds it. The fine is 1 million kip (about USD 44) each time, and you are sent home within 30 days [SQ0095].
+- **No residence card yet?** Look at the date on your visa today. Ask the supplier in writing for the card before that date. If it won't come, ask the embassy how to leave while your visa still runs. If it has run out, ask the embassy first what to do: you may owe a fine. Laos has waived it for some trafficking victims [SQ0086].
+- **Not paid?** Keep a list of days worked, photos of the site and the supplier's name and number. Send them to the embassy, and complain to BMET about the agency.
+
+> **Need to know**
+> - Will Laos open again to Bangladeshis on 1 January 2027, and for which companies?
+> - What happened to the men stranded in Vientiane in November 2026?
+> - How does a foreign man ask for a place in the government shelter in Vientiane? It has room for about 15 men [SQ0085].
+> - What is the fine for each day after the visa runs out?
+
+## Vietnam
+
+### Is it open, and how people go
+
+**Only with the Ministry's approval.** Since 4 November 2026 Bangladesh clears nobody for Vietnam without the expatriates' welfare ministry's permission [SQ0050]. 133 people were still cleared from 1 to 16 December, and 2,234 since January [SQ0054, SQ0051]. The biggest groups with a trade were wood workers (346) and welders (214) [SQ0052, SQ0053]. We found nobody from these groups who tells how it went. So we can't say what they pay or earn.
+
+**A real job starts with the employer.** He asks the Vietnamese authorities in writing for a foreign worker [SQ0072]. They decide within ten working days of getting full papers [SQ0073]. Ask for that permit, with your name and the company's, and for the Ministry's approval, before you pay.
+
+### What goes wrong
+
+About nine men tell the same story in three videos from 2024 and 2025. All went through brokers. We don't know how common it is.
+
+- **A visa of three months or less, and a promise.** They were told a work permit or a residence card would follow. It didn't [SQ0056, SQ0060].
+- **Little or no pay.** One paid Tk 3.5 lakh, was promised Tk 40,000 a month and got about Tk 25,000 [SQ0055, SQ0057]. Another says he worked 19 hours a day for Tk 22,000 to 24,000 [SQ0059], and that living took Tk 12,000 to 15,000 of it [SQ0106].
+- **Locked in.** Men at Ho Chi Minh City airport in 2024 said they had been held and had to escape [SQ0107, SQ0108].
+- **"Wait a little longer."** One broker said this until the visa was nearly over [SQ0077]. The man bought his own ticket and left two days before it ended [SQ0058, SQ0109]. He still lost his Tk 3.5 lakh.
+
+"Go now, the card comes later" means no. Working on such a visa is illegal [SQ0079], and it is you who is fined.
+
+### Help and contacts
+
+- **Held, or not safe?** Get among people first. Then call the Bangladesh Embassy in Hanoi, +84 24 3771 6625, mission.hanoi@mofa.gov.bd [SQ0047, SQ0048]. Your family can call 16135 in Bangladesh, free [SQ0078].
+- **Visa still running, no permit?** Look at the end date today, and go home before it.
+- **Visa already over?** The embassy's notice of 31 July 2026 says: go yourself to the nearest police station or immigration office and report. They give you a letter with the fine. Pay it only into the bank account in that letter. Then you get an exit pass and can fly. Give no money to anyone who says he can arrange it, even in the embassy's name [SQ0087, SQ0088, SQ0089, SQ0090].
+- **No passport?** The embassy gives a travel permit for USD 10, and often free if you can't pay [SQ0091].
+
+> **Need to know**
+> - What do the wood workers and welders cleared in 2026 pay, earn and sign?
+> - How much is the fine for each day over?
 
 ## Fiji
 

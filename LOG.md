@@ -18,6 +18,23 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · What people who went say: United States, Canada, Lebanon, Iraq, Brunei, Cambodia, Thailand, Laos, Vietnam · agent for Abrar
+
+- **Why:** the rest of the second wave of the YouTube study. Kurdistan's offer to people with ended papers stops on 31 December 2026.
+- **Done:** each guide, or its part in Other destinations, now says what people pay, find, earn and can do. Laos and Vietnam are new parts; Iraq and Thailand are rewritten as one part each.
+- **Dates and warnings now near the top:**
+  - Iraq: not safe; each demand letter needs the ministry's approval; where never to go. Kurdistan: 25% of the overstay fine until 31 December 2026, only for people who entered legally. What a family does when a gang calls for money.
+  - Laos: closed to new Bangladeshi workers since 1 September 2026, yet 1,123 people were cleared after that.
+  - Lebanon: places not to go; what a woman locked in can do; two versions of the re-entry ban, each with its source.
+  - Canada: rules for low-wage jobs in cities change on 8 January and 1 March 2027; what a student must show and pay.
+  - United States: Bangladesh is not on the entry ban list; a court order of 9 December on refused green card visas, told by a law firm, not by a government page; EB-3 can't be sold.
+  - Cambodia: a company's name on the papers proves nothing. No company is called false.
+- **Where:** `countries/united-states/`, `countries/canada/`, `countries/lebanon/`, `countries/brunei/`, `countries/cambodia/`, `global/other-destinations/`, `global/illegal-routes/`, `global/faq/`. Findings, checks and viewers' questions in `passes/2026-12-17-jobs-study/roads/`.
+- **Checked by:** one fresh checker per group, against the saved sources, transcripts and official pages. Every problem is fixed, or the reason is in `findings.md`. Nobody who has been through it has read any of it yet.
+- **Limits:** the US State Department's and the Dhaka Embassy's pages blocked us. Kurdistan's own ministry page could not be opened. Very few people speak on Iraq, Laos and Vietnam.
+- **Kept out on purpose:** 20-odd transcripts are cut to the quoted lines or left out, because the rest describes irregular routes, false papers or names private people.
+- **Tried and dropped:** the phone cleaner kept removing helplines from drafts; it now only lists them.
+
 ## 2026-12-17 · Dates that are close, and what people who went say: Saudi Arabia, United Kingdom, Japan, Greece · agent for Abrar
 
 - **Why:** second wave of the YouTube study. The checks turned up dates within weeks, so these four go first.

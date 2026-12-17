@@ -1,6 +1,7 @@
 """Replace personal phone numbers in everything that comes from videos with [phone removed]. Run before every commit.
 
 A number that a guide itself prints (an embassy, BMET, BOESL, a helpline) is public and stays.
+What we write ourselves (drafts, checks, findings) is never changed: helplines belong there. It only lists the numbers to look at.
 
   python3 scripts/mask_phones.py"""
 import glob, os, re
@@ -28,5 +29,8 @@ for p in whole + rows:
         parts = [clean(l) if re.search(r"(?:^|[,;])yt-", l) else (l, 0) for l in s.splitlines(keepends=True)]
         t, k = "".join(a for a, _ in parts), sum(b for _, b in parts)
     else: t, k = clean(s)
+    if re.match(r"(draft|check|findings)", os.path.basename(p)):
+        if k: print("look at", os.path.relpath(p, REPO), [m[0] for m in PHONE.finditer(s) if key(m[0]) not in public])
+        continue
     if k: open(p, "w", encoding="utf-8", newline="").write(t); n += k; print(k, os.path.relpath(p, REPO))
 print(n, "removed;", len(public), "public numbers kept")

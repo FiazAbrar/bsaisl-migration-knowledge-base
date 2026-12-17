@@ -2,9 +2,9 @@
 
 # Lebanon: migration guide
 
-Sources checked up to 24 Nov 2026.
+Sources checked up to 17 Dec 2026.
 
-What happens to Bangladeshis who go to Lebanon for work, for Bangladesh passport holders, as of November 2026. It is built from Prothom Alo reporting (2024 to May 2026) and from the official pages of Lebanon's General Directorate of General Security and Ministry of Labour, the Bangladesh Embassy in Beirut, BMET (the Bureau of Manpower, Employment and Training, which clears Bangladeshis going abroad for work) and the Wage Earners' Welfare Board. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
+What happens to Bangladeshis who go to Lebanon for work, for Bangladesh passport holders, as of December 2026. It is built from Prothom Alo reporting (2024 to May 2026), from YouTube videos by Bangladeshis who went, and from the official pages of Lebanon's General Directorate of General Security and Ministry of Labour, the Bangladesh Embassy in Beirut, BMET (the Bureau of Manpower, Employment and Training, which clears Bangladeshis going abroad for work) and the Wage Earners' Welfare Board. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
 
 Tk is the Bangladeshi taka (1 lakh is Tk 100,000; 1 crore is 100 lakh). LBP is the Lebanese pound (also called the Lebanese lira). IOM is the International Organization for Migration, the UN migration agency, which helped bring Bangladeshis home from Lebanon in 2024 <sup>[N1 (2024)](#n1), [N2 (2024)](#n2), [N3 (2024)](#n3)</sup>. General Security (GS) is the Lebanese agency that issues visas and residence permits to foreigners and runs the border posts; the Ministry of Labour (MoL) issues work permits <sup>[1](#o1), [2](#o2)</sup>. The "kafil" is the sponsor, normally the employer, under whose name a worker's visa and residence permit are issued; the system is called kafala <sup>[N4](#n4), [N5 (2020)](#n5)</sup>. The "akama" is the residence permit <sup>[3 (2024)](#o3)</sup>.
 
@@ -25,6 +25,7 @@ Tk is the Bangladeshi taka (1 lakh is Tk 100,000; 1 crore is 100 lakh). LBP is t
   - [1.6 What goes wrong most, and what people wrongly believe](#what-goes-wrong-most-and-what-people-wrongly-believe)
     - [1.6.1 War](#war)
     - [1.6.2 Losing papers](#losing-papers)
+  - [1.7 What people who went say](#what-people-who-went-say)
 - [2 Work visa: domestic worker](#work-visa-domestic-worker)
   - [2.1 Step 1: The employer's papers in Lebanon](#step-1-the-employers-papers-in-lebanon)
   - [2.2 Step 2: In Bangladesh](#step-2-in-bangladesh)
@@ -52,7 +53,8 @@ Tk is the Bangladeshi taka (1 lakh is Tk 100,000; 1 crore is 100 lakh). LBP is t
 - [10 Contacts](#contacts)
   - [10.1 Bangladesh Embassy in Beirut](#bangladesh-embassy-in-beirut)
   - [10.2 Lebanese authorities](#lebanese-authorities)
-  - [10.3 In Bangladesh](#in-bangladesh)
+  - [10.3 Lebanese organisations that help workers](#lebanese-organisations-that-help-workers)
+  - [10.4 In Bangladesh](#in-bangladesh)
 - [References](#references)
 
 <a id="background"></a>
@@ -63,7 +65,7 @@ Tk is the Bangladeshi taka (1 lakh is Tk 100,000; 1 crore is 100 lakh). LBP is t
 
 ### 1.1 In one minute
 
-Somewhere between 70,000 and 150,000 Bangladeshis live in Lebanon, by the government's and a research group's estimates, and by the research group's count more than half are women (see [The size of the community](#the-size-of-the-community)) <sup>[N6 (2024)](#n6), [N4](#n4)</sup>. Under the 2024 regularisation programme women could, for the time being, be regularised only as domestic workers; the other jobs it names are farm worker, building concierge (natur) and company worker <sup>[3 (2024)](#o3), [4 (2024)](#o4)</sup>. BMET cleared 119,169 workers for Lebanon in 2011 but no more than 4,225 a year since 2020 <sup>[5](#o5)</sup>. A Lebanese employer brings a worker through a Lebanese recruitment office and its partner agency in Dhaka, and under kafala the worker's legal stay depends on that employer: changing jobs needs the employer's signed waiver, and a worker who leaves the house can be reported to General Security (see [What ties you to the employer](#what-ties-you-to-the-employer)) <sup>[N7 (2015)](#n7), [N5 (2020)](#n5), [6](#o6), [7](#o7)</sup>. Lebanon has twice been a war zone for them since 2024 <sup>[N1 (2024)](#n1), [N4](#n4)</sup>. In the Israeli strikes and ground attack of autumn 2024, about 1,800 Bangladeshis registered to come home, and only 167 of them had valid papers; the government and IOM flew 1,246 home free of charge by January 2025 (see [Leaving during a war: the 2024 evacuation](#leaving-during-a-war-the-2024-evacuation)) <sup>[N2 (2024)](#n2), [N6 (2024)](#n6), [N8 (2024)](#n8), [N9](#n9)</sup>. Many did not want to come home despite the danger, the Foreign Adviser said, because they had spent a lot of money to go and did not know what they would do at home <sup>[N6 (2024)](#n6)</sup>. In the 2026 war, a woman worker was killed with her employer and members of his family in Beirut in April and two men in south Lebanon in May; her body took a month to come home (see [If a worker dies](#if-a-worker-dies)) <sup>[N4](#n4), [N10](#n10), [N11](#n11)</sup>.
+Somewhere between 70,000 and 150,000 Bangladeshis live in Lebanon, by the government's and a research group's estimates, and by the research group's count more than half are women (see [The size of the community](#the-size-of-the-community)) <sup>[N6 (2024)](#n6), [N4](#n4)</sup>. Under the 2024 regularisation programme women could, for the time being, be regularised only as domestic workers; the other jobs it names are farm worker, building concierge (natur) and company worker <sup>[3 (2024)](#o3), [4 (2024)](#o4)</sup>. BMET cleared 119,169 workers for Lebanon in 2011 but no more than about 4,200 a year since 2020 <sup>[5](#o5), [6](#o6)</sup>. A Lebanese employer brings a worker through a Lebanese recruitment office and its partner agency in Dhaka, and under kafala the worker's legal stay depends on that employer: changing jobs needs the employer's signed waiver, and a worker who leaves the house can be reported to General Security (see [What ties you to the employer](#what-ties-you-to-the-employer)) <sup>[N7 (2015)](#n7), [N5 (2020)](#n5), [7](#o7), [8](#o8)</sup>. Lebanon has twice been a war zone for them since 2024, and parts of it are still not safe (see [Status](#status)) <sup>[N1 (2024)](#n1), [N4](#n4), [9](#o9)</sup>. In September 2026 the Embassy said people without papers could go home with no fine, but with a long ban on coming back (see [Leaving Lebanon with expired papers](#leaving-lebanon-with-expired-papers)) <sup>[N8](#n8)</sup>. In the Israeli strikes and ground attack of autumn 2024, about 1,800 Bangladeshis registered to come home, and only 167 of them had valid papers; the government and IOM flew 1,246 home free of charge by January 2025 (see [Leaving during a war: the 2024 evacuation](#leaving-during-a-war-the-2024-evacuation)) <sup>[N2 (2024)](#n2), [N6 (2024)](#n6), [N9 (2024)](#n9), [N10](#n10)</sup>. Many did not want to come home despite the danger, the Foreign Adviser said, because they had spent a lot of money to go and did not know what they would do at home <sup>[N6 (2024)](#n6)</sup>. In the 2026 war, a woman worker was killed with her employer and members of his family in Beirut in April and two men in south Lebanon in May; her body took a month to come home (see [If a worker dies](#if-a-worker-dies)) <sup>[N4](#n4), [N11](#n11), [N12](#n12)</sup>.
 
 <a id="is-it-open-now-and-who-can-go"></a>
 
@@ -73,19 +75,32 @@ Somewhere between 70,000 and 150,000 Bangladeshis live in Lebanon, by the govern
 
 #### 1.2.1 Status
 
-Lebanon's General Security lists Bangladesh among the countries whose nationals may enter for work in Categories 3 and 4, with no special condition; it bars recruitment of domestic workers from Nepal, Myanmar, Indonesia and some others <sup>[8](#o8)</sup>. The Bangladesh government stopped sending workers to Lebanon by a notice of 13 August 2024 because of the war, and lifted the ban on 4 March 2025 <sup>[N12](#n12)</sup>. Since then each demand letter (the employer's job offer, which a Bangladeshi agency uses to recruit) must be certified by the Bangladesh Embassy in Beirut, and workers must not be placed in the south near the Israeli border <sup>[N12](#n12)</sup>.
+**Open, but not safe everywhere.** We found no Bangladesh ban on 17 December 2026. Bangladesh cleared 3,856 people for Lebanon from 1 January to 16 December 2026, 417 of them in November <sup>[6](#o6)</sup>. A clearance is permission to leave. It doesn't mean you are safe.
 
-In April 2026 Israel was still attacking Lebanon, and Bangladeshi workers there were living in fear; the Middle East war began on 28 February 2026, and the attacks on Lebanon did not stop with the US-Iran ceasefire of 8 April 2026 <sup>[N4](#n4), [N11](#n11)</sup>. On 11 May 2026 an Israeli drone strike killed two Bangladeshi workers in south Lebanon <sup>[N10](#n10)</sup>. In the earlier war, Israel began air strikes on Lebanon on 17 September 2024 and a ground attack across its southern border on 30 September 2024 <sup>[N1 (2024)](#n1)</sup>.
+**Places not to go.** Ask for the town and street of the job. If it is on either list, don't take it.
+
+- **The Bangladesh Embassy,** 9 April 2026, told people to leave 14 areas of Beirut: Sabra, Shatila, Burj al-Barajneh, al-Rihab, Jnah, Bir Hassan, Hay al-Sellum, Airport Road, Ouzai, Chiyah, the edges of Tariq el-Jdideh and Furn el-Chebbak, Tayouneh, and Badaro near Chiyah <sup>[N13](#n13)</sup>. A week later it said to go back only when the employer confirms the place is safe <sup>[N14](#n14)</sup>. We found no newer Embassy warning. That doesn't mean these places are safe.
+- **The UK government,** 15 December 2026, tells its own people never to go to:
+  - all of the South and Nabatiyeh <sup>[9](#o9)</sup>;
+  - the north and east of Baalbek-Hermel, the north and east of Akkar, and the east of the Beqaa <sup>[9](#o9)</sup>;
+  - Beirut's southern suburbs: Ghobeiry, Chiyah, Haret Hraik, Burj al-Barajneh, Mraije, Laylaki, the south of Jnah, the south of Tariq el-Jdideh, and the land from there to the airport <sup>[9](#o9)</sup>;
+  - the 12 Palestinian refugee camps <sup>[9](#o9)</sup>.
+- **The UK also says go only if you must** to the rest of Baalbek-Hermel, the east of Tripoli and the south of Mount Lebanon <sup>[9](#o9)</sup>. The same goes for some other parts of Beirut, among them Bachoura, Zekak al-Blat and the main road to the airport <sup>[9](#o9)</sup>.
+
+Lebanon's General Security lists Bangladesh among the countries whose nationals may enter for work in Categories 3 and 4, with no special condition; it bars recruitment of domestic workers from Nepal, Myanmar, Indonesia and some others <sup>[10](#o10)</sup>. The Bangladesh government stopped sending workers to Lebanon by a notice of 13 August 2024 because of the war, and lifted the ban on 4 March 2025 <sup>[N15](#n15)</sup>. Since then each demand letter (the employer's job offer, which a Bangladeshi agency uses to recruit) must be certified by the Bangladesh Embassy in Beirut, and workers must not be placed in the south near the Israeli border <sup>[N15](#n15)</sup>.
+
+In April 2026 Israel was still attacking Lebanon, and Bangladeshi workers there were living in fear; the Middle East war began on 28 February 2026, and the attacks on Lebanon did not stop with the US-Iran ceasefire of 8 April 2026 <sup>[N4](#n4), [N12](#n12)</sup>. On 11 May 2026 an Israeli drone strike killed two Bangladeshi workers in south Lebanon <sup>[N11](#n11)</sup>. In the earlier war, Israel began air strikes on Lebanon on 17 September 2024 and a ground attack across its southern border on 30 September 2024 <sup>[N1 (2024)](#n1)</sup>.
 
 > **Need to know**
-> - Did the Ministry of Expatriates' Welfare stop or restrict sending workers to Lebanon again after the war resumed on 28 February 2026?
-> - Of the workers BMET cleared for Lebanon in 2024 and 2025, how many were women?
+> - Has the Embassy or the Ministry of Expatriates' Welfare said since April 2026 which parts of Lebanon are safe to work in?
 
 <a id="the-size-of-the-flow"></a>
 
 #### 1.2.2 The size of the flow
 
-- **BMET clearances:** 235 in 2021, 858 in 2022, 2,594 in 2023, 4,225 in 2024 and 2,181 from January to May 2025 <sup>[5](#o5)</sup>. BMET is the Bureau of Manpower, Employment and Training, which clears Bangladeshis going abroad for work.
+- **BMET clearances:** 235 in 2021, 858 in 2022, 2,594 in 2023 <sup>[5](#o5)</sup>; 4,230 in 2024, 4,044 in 2025, and 3,856 from 1 January to 16 December 2026 <sup>[6](#o6)</sup>. We found no stop after the war began on 28 February 2026. They fell to 30 in March and went on <sup>[6](#o6)</sup>.
+- **Women among them:** 682 in 2024, 172 in 2025 and 338 in 2026 to 16 December <sup>[6](#o6)</sup>.
+- **The job on the paper, 2026:** "cleaner" for 2,974 of the 3,518 men <sup>[6](#o6)</sup>.
 - **Earlier peak:** 119,169 in 2011, and 13,900 to 19,100 a year in the other years from 2009 to 2016 <sup>[5](#o5)</sup>.
 - **All years:** 273,770 from 2004 to May 2025, 1.96% of all Bangladeshis cleared for work abroad <sup>[5](#o5)</sup>.
 
@@ -93,14 +108,14 @@ In April 2026 Israel was still attacking Lebanon, and Bangladeshi workers there 
 
 #### 1.2.3 The size of the community
 
-- **Government estimates, October 2024:** 70,000 to 100,000 Bangladeshis in Lebanon (the Foreign Adviser and the Bangladesh Embassy in Beirut); about 100,000 (the Expatriates' Welfare Adviser) <sup>[N6 (2024)](#n6), [N13 (2024)](#n13), [N14 (2024)](#n14)</sup>.
+- **Government estimates, October 2024:** 70,000 to 100,000 Bangladeshis in Lebanon (the Foreign Adviser and the Bangladesh Embassy in Beirut); about 100,000 (the Expatriates' Welfare Adviser) <sup>[N6 (2024)](#n6), [N16 (2024)](#n16), [N17 (2024)](#n17)</sup>.
 - **RMMRU, April 2026:** about 150,000 Bangladeshi workers, more than half of them women. RMMRU is the Refugee and Migratory Movements Research Unit, a Dhaka migration research group <sup>[N4](#n4)</sup>.
 
 <a id="who-works-there-and-where"></a>
 
 #### 1.2.4 Who works there and where
 
-The embassy's papers for regularising workers name four kinds of job: domestic worker (the only one open to women), company worker, farm worker and concierge (natur, a building caretaker); no worker may be regularised under a cleaning company <sup>[4 (2024)](#o4), [3 (2024)](#o3)</sup>. The reporting shows a woman who worked as a domestic worker, and a woman worker who lived and moved with her employer's family <sup>[N15 (2024)](#n15), [N4](#n4)</sup>. It shows men working in Beirut (one was killed in the Hazmieh area on his way to work) and living in the south, in Nabatieh, one of them as a labourer in a fruit orchard <sup>[N16 (2024)](#n16), [N10](#n10), [N17](#n17)</sup>. One man lived there with his wife, and their son was born there (see [Family in Lebanon](#family-in-lebanon)) <sup>[N14 (2024)](#n14)</sup>.
+The embassy's papers for regularising workers name four kinds of job: domestic worker (the only one open to women), company worker, farm worker and concierge (natur, a building caretaker); no worker may be regularised under a cleaning company <sup>[4 (2024)](#o4), [3 (2024)](#o3)</sup>. The reporting shows a woman who worked as a domestic worker, and a woman worker who lived and moved with her employer's family <sup>[N18 (2024)](#n18), [N4](#n4)</sup>. It shows men working in Beirut (one was killed in the Hazmieh area on his way to work) and living in the south, in Nabatieh, one of them as a labourer in a fruit orchard <sup>[N19 (2024)](#n19), [N11](#n11), [N20](#n20)</sup>. One man lived there with his wife, and their son was born there (see [Family in Lebanon](#family-in-lebanon)) <sup>[N17 (2024)](#n17)</sup>.
 
 <a id="how-a-job-reaches-you-and-who-takes-a-cut"></a>
 
@@ -108,7 +123,7 @@ The embassy's papers for regularising workers name four kinds of job: domestic w
 
 By 2015 Lebanon and Bangladesh had signed no bilateral labour agreement, leaving recruitment between them subject only to each country's own rules and the Standard Unified Contract for domestic workers <sup>[N7 (2015)](#n7)</sup>. A Lebanese family pays a Lebanese recruitment office, which works with a partner agency in Dhaka; in an ILO (International Labour Organization) study of 2015, Lebanese offices charged employers US$1,300 to 1,500 for a Bangladeshi domestic worker, the cheapest of any nationality, and paid the Dhaka agency about US$300 a recruit <sup>[N7 (2015)](#n7)</sup>. The Dhaka agency finds women through village sub-agents (brokers), who collect the woman's fee in two or three instalments and keep a "tip"; the women in the study paid tips of Tk 2,500 to 5,000 <sup>[N7 (2015)](#n7)</sup>. Recruitment from Bangladesh to a Lebanese home took 45 to 70 days <sup>[N7 (2015)](#n7)</sup>.
 
-In 2026 a Satkhira man went to Lebanon through a neighbour, his family said <sup>[N17](#n17)</sup>. The Foreign Adviser said in October 2024 that many did not want to come home from the war because they had spent a lot of money to go <sup>[N6 (2024)](#n6)</sup>.
+In 2026 a Satkhira man went to Lebanon through a neighbour, his family said <sup>[N20](#n20)</sup>. The Foreign Adviser said in October 2024 that many did not want to come home from the war because they had spent a lot of money to go <sup>[N6 (2024)](#n6)</sup>.
 
 > **Need to know**
 > - In 2026, does a Lebanon domestic-worker job still come through a Dhaka agency and a village sub-agent, or mostly through relatives already in Lebanon?
@@ -118,9 +133,9 @@ In 2026 a Satkhira man went to Lebanon through a neighbour, his family said <sup
 
 ### 1.4 What you pay, and what you earn and keep
 
-General Security lists the only fees that may be paid to bring a domestic worker: the Ministry of Labour's prior authorisation (LBP 2,000,000) and work permit (LBP 6,000,000), a deposit at the Housing Bank, the GS residence permit (LBP 18,000,000 for a woman, LBP 24,000,000 for a man), notary fees for the guarantee and contract, insurance and medical tests <sup>[9](#o9)</sup>. GS says it refuses the visa if the recruitment office, an embassy or a consulate charged anything beyond these <sup>[9](#o9)</sup>. In the 2015 ILO study, Dhaka agencies said they charged women Tk 60,000 to 80,000, against a legal maximum of Tk 20,000 <sup>[N7 (2015)](#n7)</sup>.
+General Security lists the only fees that may be paid to bring a domestic worker: the Ministry of Labour's prior authorisation (LBP 2,000,000) and work permit (LBP 6,000,000), a deposit at the Housing Bank, the GS residence permit (LBP 18,000,000 for a woman, LBP 24,000,000 for a man), notary fees for the guarantee and contract, insurance and medical tests <sup>[11](#o11)</sup>. GS says it refuses the visa if the recruitment office, an embassy or a consulate charged anything beyond these <sup>[11](#o11)</sup>. A woman should pay nothing, because the sponsor bears her costs, and the most for a man is Tk 1,17,780, said an embassy notice of March 2019, the newest we found <sup>[N21 (2019)](#n21)</sup>. In the 2015 ILO study, Dhaka agencies said they charged women Tk 60,000 to 80,000, when the legal maximum was Tk 20,000 <sup>[N7 (2015)](#n7)</sup>.
 
-In 2026 a Satkhira man who went to work in a fruit orchard spent about Tk 12 lakh, most of it borrowed, his family said: his father sold a cow, took a loan from an NGO and borrowed from relatives <sup>[N17](#n17)</sup>. A man who returned in October 2024 after 10 years in Lebanon said he came back empty-handed <sup>[N15 (2024)](#n15)</sup>.
+In 2026 a Satkhira man who went to work in a fruit orchard spent about Tk 12 lakh, most of it borrowed, his family said: his father sold a cow, took a loan from an NGO and borrowed from relatives <sup>[N20](#n20)</sup>. A man who returned in October 2024 after 10 years in Lebanon said he came back empty-handed <sup>[N18 (2024)](#n18)</sup>.
 
 > **Need to know**
 > - What does a woman pay to go to Lebanon as a domestic worker in 2026, and what does a man pay for a farm, concierge or company job?
@@ -130,13 +145,14 @@ In 2026 a Satkhira man who went to work in a fruit orchard spent about Tk 12 lak
 
 ### 1.5 What ties you to the employer
 
-Migrant domestic workers are outside Lebanon's Labour Law; their stay is governed by kafala, which ties their legal residence to the employer <sup>[N5 (2020)](#n5)</sup>. A 2020 contract that would have let them resign with a month's notice and banned passport confiscation was suspended by Lebanon's top administrative court on 14 October 2020 after the recruitment agencies' syndicate complained <sup>[N18 (2020)](#n18), [N5 (2020)](#n5)</sup>.
+Migrant domestic workers are outside Lebanon's Labour Law; their stay is governed by kafala, which ties their legal residence to the employer <sup>[N5 (2020)](#n5)</sup>. A 2020 contract that would have let them resign with a month's notice and banned passport confiscation was suspended by Lebanon's top administrative court on 14 October 2020 after the recruitment agencies' syndicate complained <sup>[N22 (2020)](#n22), [N5 (2020)](#n5)</sup>.
 
 - **To enter:** the employer gets the Ministry of Labour's approval and the GS visa; the worker does not apply (see [Step 1: The employer's papers in Lebanon](#step-1-the-employers-papers-in-lebanon)) <sup>[1](#o1)</sup>.
 - **To renew:** the employer renews the work permit and residence permit every year (see [Step 3: Work permit and residence permit](#step-3-work-permit-and-residence-permit)) <sup>[1](#o1)</sup>.
-- **To change employer:** the old sponsor signs a waiver, the new one an undertaking, and the worker signs the waiver in person at GS to show consent; the worker keeps working for the old sponsor until it is approved (see [Changing employer](#changing-employer)) <sup>[6](#o6)</sup>.
-- **To leave the job:** an employer whose worker leaves the house can file a "Leaving the Workplace" notice against her at GS, and the earlier rules on paying, or being exempted from, fees for the time she is away still apply when she is found (see [Being reported for leaving the workplace](#being-reported-for-leaving-the-workplace)) <sup>[7](#o7)</sup>.
-- **To leave Lebanon:** a worker whose papers have expired needs a Ministry of Labour clearance certificate and must settle fines at the border (see [Without valid papers](#without-valid-papers)) <sup>[10](#o10), [2](#o2)</sup>.
+- **To change employer:** the old sponsor signs a waiver, the new one an undertaking, and the worker signs the waiver in person at GS to show consent; the worker keeps working for the old sponsor until it is approved (see [Changing employer](#changing-employer)) <sup>[7](#o7)</sup>.
+- **To work for someone else:** you need the Ministry of Labour's approval first. Without it the permit can be cancelled, and you can be fined, jailed or deported <sup>[N23 (2023)](#n23)</sup>.
+- **To leave the job:** an employer whose worker leaves the house can file a "Leaving the Workplace" notice against her at GS, and the earlier rules on paying, or being exempted from, fees for the time she is away still apply when she is found (see [Being reported for leaving the workplace](#being-reported-for-leaving-the-workplace)) <sup>[8](#o8)</sup>.
+- **To leave Lebanon:** a worker whose papers have expired needs a Ministry of Labour clearance certificate and must settle fines at the border (see [Without valid papers](#without-valid-papers)) <sup>[12](#o12), [2](#o2)</sup>.
 
 In 2026 one woman worker moved with her employer's family from the Tyre area to Beirut to escape the war, where she, her employer and members of his family were killed in an air strike on his house <sup>[N4](#n4)</sup>. About 90% of those who registered to leave in 2024 had become irregular, the Foreign Adviser said <sup>[N6 (2024)](#n6)</sup>.
 
@@ -151,13 +167,59 @@ In 2026 one woman worker moved with her employer's family from the Tyre area to 
 
 #### 1.6.1 War
 
-People who moved from south to north Lebanon in 2024 to escape the bombing were attacked there too, and were living in inhuman conditions by the sea, returnees told the Expatriates' Welfare Adviser <sup>[N15 (2024)](#n15)</sup>. A returnee who lived 15 days by the sea with his wife and baby said no place in Lebanon was safe <sup>[N15 (2024)](#n15)</sup>. At least one Bangladeshi was killed in the 2024 war and three in the 2026 war by May 2026 (see [Cases](#cases)) <sup>[N9](#n9), [N4](#n4), [N10](#n10)</sup>.
+People who moved from south to north Lebanon in 2024 to escape the bombing were attacked there too, and were living in inhuman conditions by the sea, returnees told the Expatriates' Welfare Adviser <sup>[N18 (2024)](#n18)</sup>. A returnee who lived 15 days by the sea with his wife and baby said no place in Lebanon was safe <sup>[N18 (2024)](#n18)</sup>. At least one Bangladeshi was killed in the 2024 war and three in the 2026 war by May 2026 (see [Cases](#cases)) <sup>[N10](#n10), [N4](#n4), [N11](#n11)</sup>.
 
 <a id="losing-papers"></a>
 
 #### 1.6.2 Losing papers
 
 Of the 1,800 who registered to leave in October 2024, no one except 167 had valid papers, the Foreign Adviser said <sup>[N6 (2024)](#n6)</sup>. The embassy warns that paying a broker to fix papers cancels a regularisation application (see [Regularising your papers](#regularising-your-papers)) <sup>[3 (2024)](#o3)</sup>.
+
+<a id="what-people-who-went-say"></a>
+
+### 1.7 What people who went say
+
+This comes from nine YouTube videos on seven channels, January 2022 to December 2026. One woman tells how she got out. Two men who live there made four of them. The rest are news. It can't show how often things happen, and no woman working there this year speaks.
+
+**First, is it safe?** Not everywhere. Ask for the town and street of the job, and look at Places not to go, at the start of Status. If it is on that list, don't take the job. A Bangladeshi living there told newcomers in August 2026 to wait until things are normal <sup>[N24](#n24), [5:18](https://www.youtube.com/watch?v=suhg8_aG6jM&t=318s)</sup>. If you fly now, ask about the road to Beirut airport: it has been closed at times since 1 December 2026 <sup>[9](#o9)</sup>.
+
+**What it costs**
+
+- **A woman should pay nothing.** The sponsor bears her costs, says an embassy notice of 2019, as one newspaper reported it <sup>[N21 (2019)](#n21)</sup>. If someone asks you for money, refuse and report it (see "Where to complain and get help" in the Dalal scams doc).
+- **The last official maximum we found for a man,** from 2019, is Tk 1,17,780 <sup>[N21 (2019)](#n21), [13 (2019)](#o13)</sup>.
+- People who arrange visas ask Tk 5, 6 or 7 lakh (August 2026) <sup>[N24](#n24), [4:08](https://www.youtube.com/watch?v=suhg8_aG6jM&t=248s)</sup>. One man's family spent about Tk 12 lakh <sup>[N20](#n20)</sup>.
+- Newcomers who went home because of the war lost all of it, says the man who filmed in August <sup>[N24](#n24), [5:13](https://www.youtube.com/watch?v=suhg8_aG6jM&t=313s)</sup>.
+- Fake visas are common <sup>[N24](#n24), [2:44](https://www.youtube.com/watch?v=suhg8_aG6jM&t=164s)</sup>, and now look exactly like real ones, the Embassy says <sup>[N8](#n8)</sup>.
+
+**"Free visa".** There is no such visa, the same man says. The people who bring you keep your passport, and you pay for the card every year <sup>[N24](#n24), [7:14](https://www.youtube.com/watch?v=suhg8_aG6jM&t=434s), [9:08](https://www.youtube.com/watch?v=suhg8_aG6jM&t=548s)</sup>. It is illegal. Your permit is for one employer, and to work for another you need the Labour Ministry's approval first <sup>[N23 (2023)](#n23)</sup>. Without it your permit can be cancelled, and you can be fined, jailed or deported <sup>[N23 (2023)](#n23)</sup>. General Security can also ban you for three years <sup>[14](#o14)</sup>. If the sponsor is fake, you can't get legal papers later <sup>[3 (2024)](#o3)</sup>.
+
+**Pay**
+
+- **Men:** about US$350 a month. One man calls it the Embassy's rate (2026), the other the lowest pay (2024) <sup>[N24](#n24), [8:27](https://www.youtube.com/watch?v=suhg8_aG6jM&t=507s), [N25 (2024)](#n25), [1:55](https://www.youtube.com/watch?v=kJ-O5aqqqAI&t=115s)</sup>. Neither gives the hours. Food is about US$100 <sup>[N24](#n24), [8:40](https://www.youtube.com/watch?v=suhg8_aG6jM&t=520s)</sup>. One says the company gives the room free, the other says only about half do <sup>[N24](#n24), [8:35](https://www.youtube.com/watch?v=suhg8_aG6jM&t=515s), [N26 (2024)](#n26), [6:19](https://www.youtube.com/watch?v=qT426v-gCsY&t=379s)</sup>. Get it in the contract. Without a trade the work is cleaning <sup>[N26 (2024)](#n26), [3:54](https://www.youtube.com/watch?v=qT426v-gCsY&t=234s)</sup>. If your papers end in a cleaning firm, that firm can't make you legal again <sup>[3 (2024)](#o3)</sup>.
+- **Women:** nobody gives this year's pay for a live-in house worker. Women who have been there for years work by the hour. One man used US$4 an hour as his example in 2024 <sup>[N27 (2024)](#n27), [0:58](https://www.youtube.com/watch?v=YWyIXj3XV7s&t=58s)</sup>, and one worker made US$400 to 500 a month in 2023 <sup>[N28 (2023)](#n28), [1:51](https://www.youtube.com/watch?v=KHdn7XO6W28&t=111s)</sup>. A newcomer can't start like that, and a room for a single woman is very hard to find <sup>[N27 (2024)](#n27), [1:16](https://www.youtube.com/watch?v=YWyIXj3XV7s&t=76s), [1:35](https://www.youtube.com/watch?v=YWyIXj3XV7s&t=95s)</sup>. He says a woman should not go if she has another choice <sup>[N27 (2024)](#n27), [3:38](https://www.youtube.com/watch?v=YWyIXj3XV7s&t=218s)</sup>.
+- **Dollars or pounds?** When the pound fell, Jamuna TV said women's income fell from about US$800 to US$100 a month (2022) <sup>[N29 (2022)](#n29), [1:31](https://www.youtube.com/watch?v=X0p7C7CvPFg&t=91s)</sup>. By October 2023 workers were paid in dollars again <sup>[N28 (2023)](#n28), [1:06](https://www.youtube.com/watch?v=KHdn7XO6W28&t=66s)</sup>. Get "US dollars" in the contract.
+
+**A worked sum for a man on US$350,** with a free room. US$1 is Tk 124 <sup>[15](#o15)</sup>. After food and US$25 for small things (our guess), Tk 28,000 is left.
+
+- Every Tk 1 lakh you pay takes about 3 and a half months to earn back, without interest.
+- *Goes well:* you paid Tk 6 lakh and are paid every month. It takes about 1 year 9 months. If you borrowed it at 24% a year, the most a microcredit NGO may charge <sup>[N30 (2024)](#n30)</sup>, it takes about 2 years 4 months. If you pay for your own bed, it is longer still.
+- *Goes badly:* you borrowed Tk 7 lakh at 24%, and war stops your pay for three months while you still buy food. It takes about 3 years 9 months. After two years you still owe about Tk 4.8 lakh. If you must fly home, you keep the debt.
+
+**One woman's way out (2007 to 2008).** A broker promised garment work and put her in a house <sup>[N31](#n31), [2:13](https://www.youtube.com/watch?v=bKxpyOicYOo&t=133s)</sup>. She was beaten, kept hungry and given electric shocks <sup>[N31](#n31), [0:05](https://www.youtube.com/watch?v=bKxpyOicYOo&t=5s), [3:07](https://www.youtube.com/watch?v=bKxpyOicYOo&t=187s)</sup>. She had spoken to a women's organisation in Bangladesh before she left. At night she phoned them on the family's phone <sup>[N31](#n31), [4:01](https://www.youtube.com/watch?v=bKxpyOicYOo&t=241s), [3:46](https://www.youtube.com/watch?v=bKxpyOicYOo&t=226s)</sup>. The Embassy rang the house, and people came for her. She was beaten again that day, and spent two days in hospital <sup>[N31](#n31), [4:40](https://www.youtube.com/watch?v=bKxpyOicYOo&t=280s), [5:43](https://www.youtube.com/watch?v=bKxpyOicYOo&t=343s), [6:38](https://www.youtube.com/watch?v=bKxpyOicYOo&t=398s)</sup>. She was home after five months <sup>[N31](#n31), [1:20](https://www.youtube.com/watch?v=bKxpyOicYOo&t=80s)</sup>, and says the state has given her no money since <sup>[N31](#n31), [7:13](https://www.youtube.com/watch?v=bKxpyOicYOo&t=433s)</sup>.
+
+**What decides it.** We think three things: where the job is, whether pay comes in dollars every month, and whether you can reach help when the door is shut. This is our own view, from few people.
+
+**Before you go**
+
+1. Pay nothing until you have the contract, the visa and the employer's address, and the Bangladesh Embassy in Beirut has certified the demand letter (see [Status](#status)). Pay through a bank.
+2. Learn two phone numbers by heart, because your phone may be taken: KAFA in Lebanon, 03 018 019 (for women and children), and the Bangladesh government's call centre from abroad, +8809610102030 <sup>[N32](#n32), [16](#o16)</sup>.
+
+**If you are there:** in danger, locked in or not paid, see [If you aren't paid or are mistreated](#if-you-arent-paid-or-are-mistreated). No papers, see [Leaving Lebanon with expired papers](#leaving-lebanon-with-expired-papers).
+
+> **Need to know**
+> - What does a new live-in house worker earn in 2026, in dollars, and with what rest?
+> - Why were 113 of the 338 women cleared in 2026 named as architects <sup>[6](#o6)</sup>?
+> - Does anyone at KAFA or Caritas speak Bangla?
 
 <a id="work-visa-domestic-worker"></a>
 
@@ -169,16 +231,16 @@ More than half of the Bangladeshi workers in Lebanon are women, by RMMRU's count
 
 ### 2.1 Step 1: The employer's papers in Lebanon
 
-1. The employer gets the Ministry of Labour's initial approval, with a copy of the worker's passport valid for at least 18 months, the employer's ID and the house title deed showing at least 300 square metres <sup>[11](#o11)</sup>.
-2. The employer gets the Ministry's prior authorisation (LBP 2,000,000) and deposits LBP 1,500,000 at the Housing Bank, which the employer can withdraw when the worker leaves Lebanon, changes sponsor or runs away <sup>[9](#o9), [11](#o11)</sup>.
-3. The employer applies to GS for the entry visa, showing means: for example a blocked bank account of at least LBP 150,000,000 held for 3 months, or a bank-certified salary <sup>[12](#o12)</sup>. The work visa costs LBP 2,000,000 <sup>[13](#o13)</sup>.
+1. The employer gets the Ministry of Labour's initial approval, with a copy of the worker's passport valid for at least 18 months, the employer's ID and the house title deed showing at least 300 square metres <sup>[17](#o17)</sup>.
+2. The employer gets the Ministry's prior authorisation (LBP 2,000,000) and deposits LBP 1,500,000 at the Housing Bank, which the employer can withdraw when the worker leaves Lebanon, changes sponsor or runs away <sup>[11](#o11), [17](#o17)</sup>.
+3. The employer applies to GS for the entry visa, showing means: for example a blocked bank account of at least LBP 150,000,000 held for 3 months, or a bank-certified salary <sup>[18](#o18)</sup>. The work visa costs LBP 2,000,000 <sup>[19](#o19)</sup>.
 
 <a id="step-2-in-bangladesh"></a>
 
 ### 2.2 Step 2: In Bangladesh
 
-1. Since March 2025 the demand letter must be certified by the Bangladesh Embassy in Beirut before an agency recruits against it <sup>[N12](#n12)</sup>.
-2. Make sure your passport has at least 18 months' validity, because the Ministry of Labour needs it <sup>[11](#o11)</sup>.
+1. Since March 2025 the demand letter must be certified by the Bangladesh Embassy in Beirut before an agency recruits against it <sup>[N15](#n15)</sup>.
+2. Make sure your passport has at least 18 months' validity, because the Ministry of Labour needs it <sup>[17](#o17)</sup>.
 
 > **Need to know**
 > - Which medical test centre does a Lebanon-bound worker use in Bangladesh, and is there a Technical Training Centre course for Lebanon?
@@ -188,10 +250,10 @@ More than half of the Bangladeshi workers in Lebanon are women, by RMMRU's count
 
 ### 2.3 Step 3: Work permit and residence permit
 
-1. After arrival the employer gets the Ministry of Labour work permit (LBP 6,000,000), with an insurance policy, your medical laboratory tests and a work contract signed before a notary <sup>[1](#o1), [9](#o9)</sup>.
-2. The employer then gets your GS residence permit: LBP 18,000,000 a year for a woman, LBP 24,000,000 for a man <sup>[9](#o9)</sup>.
-3. Each year the employer renews both; the passport must have a year's validity and the work permit 6 months <sup>[1](#o1)</sup>. No new medical test is needed unless you travelled and came back, when a tuberculosis test and chest X-ray from a government hospital are required <sup>[11](#o11)</sup>.
-4. If your passport is expiring, apply for a new one at the embassy (US$33, 6 weeks); with the embassy's receipt GS gives a free temporary residence permit while you wait, if your residence permit is still valid <sup>[14 (2021)](#o14), [15](#o15)</sup>.
+1. After arrival the employer gets the Ministry of Labour work permit (LBP 6,000,000), with an insurance policy, your medical laboratory tests and a work contract signed before a notary <sup>[1](#o1), [11](#o11)</sup>.
+2. The employer then gets your GS residence permit: LBP 18,000,000 a year for a woman, LBP 24,000,000 for a man <sup>[11](#o11)</sup>.
+3. Each year the employer renews both; the passport must have a year's validity and the work permit 6 months <sup>[1](#o1)</sup>. No new medical test is needed unless you travelled and came back, when a tuberculosis test and chest X-ray from a government hospital are required <sup>[17](#o17)</sup>.
+4. If your passport is expiring, apply for a new one at the embassy (US$33, 6 weeks); with the embassy's receipt GS gives a free temporary residence permit while you wait, if your residence permit is still valid <sup>[20 (2021)](#o20), [21](#o21)</sup>.
 
 > **Need to know**
 > - What are the minimum age, the contract length and the rules on rest days and phone use in the contract a Bangladeshi domestic worker signs in 2026?
@@ -200,8 +262,19 @@ More than half of the Bangladeshi workers in Lebanon are women, by RMMRU's count
 
 ### 2.4 If you aren't paid or are mistreated
 
-1. The Ministry of Labour's website takes an online work complaint and a complaint against a recruitment office for domestic workers <sup>[16](#o16)</sup>.
-2. In 2015 the Ministry opened a 24-hour hotline, 1740 from inside Lebanon, for women domestic workers to report abuse, advertised in Bengali among other languages <sup>[N19 (2015)](#n19)</sup>.
+**Hurt, or afraid you will be?** If the door is open, get out and go to a neighbour or a shop. **If you are locked in, don't climb or jump from a window or balcony.** Call or send a message:
+
+- **Police:** 112 or 1745 <sup>[N32](#n32)</sup>. **Ambulance:** 140 <sup>[22](#o22)</sup>.
+- **KAFA,** a Lebanese women's organisation: **03 018 019**, day and night, free, for women and children of any nationality. From abroad: +961 3 018 019. It has a shelter and lawyers, and it follows up with the police <sup>[N32](#n32), [N33](#n33)</sup>. Tell them your papers are with your employer. Ask them to speak to the police for you.
+- **The Bangladesh Embassy's helpline:** 81744207, from a notice of January 2024 <sup>[3 (2024)](#o3)</sup>.
+- Say three things first: the street and building, your name, and "I am locked in" or "I am being beaten".
+- If you can only reach home, your family can call KAFA and the Embassy, and 16135 in Bangladesh <sup>[16](#o16)</sup>.
+- A man in danger should call 112 and the Embassy.
+
+**Not paid, but not in danger?** Before you leave the house, call KAFA, or Caritas on 01 517 012, 8 am to 4 pm <sup>[N34](#n34)</sup>. If you leave, you are treated as undocumented at once <sup>[N34](#n34)</sup>. Caritas also has a shelter for house workers <sup>[N34](#n34)</sup>. Keeping your pay can be a crime, says a lawyer's paper for KAFA <sup>[N35](#n35)</sup>. You can also complain:
+
+1. The Ministry of Labour's website takes an online work complaint and a complaint against a recruitment office for domestic workers <sup>[23](#o23)</sup>.
+2. In 2015 the Ministry opened a 24-hour hotline, 1740 from inside Lebanon, for women domestic workers to report abuse, advertised in Bengali among other languages <sup>[N36 (2015)](#n36)</sup>. We could not confirm that it still works.
 3. Contact the embassy's labour officer (see [Contacts](#contacts)).
 
 > **Need to know**
@@ -212,9 +285,9 @@ More than half of the Bangladeshi workers in Lebanon are women, by RMMRU's count
 
 ### 2.5 Changing employer
 
-1. The old sponsor signs a waiver and the new sponsor an undertaking before a notary, or all three fill in a transfer form at a GS office <sup>[6](#o6), [11](#o11)</sup>.
-2. The application goes to the GS office covering the new sponsor's home at least 15 days before your residence permit expires <sup>[6](#o6)</sup>. Instructions in force until further notice accept transfers whatever the number of earlier waivers, even more than 15 days after the waiver and undertaking were made <sup>[2](#o2)</sup>.
-3. You go in person to sign the waiver; you keep working for the old sponsor until it is approved <sup>[6](#o6)</sup>. GS charges LBP 2,000,000 <sup>[17](#o17)</sup>.
+1. The old sponsor signs a waiver and the new sponsor an undertaking before a notary, or all three fill in a transfer form at a GS office <sup>[7](#o7), [17](#o17)</sup>.
+2. The application goes to the GS office covering the new sponsor's home at least 15 days before your residence permit expires <sup>[7](#o7)</sup>. Instructions in force until further notice accept transfers whatever the number of earlier waivers, even more than 15 days after the waiver and undertaking were made <sup>[2](#o2)</sup>.
+3. You go in person to sign the waiver; you keep working for the old sponsor until it is approved <sup>[7](#o7)</sup>. GS charges LBP 2,000,000 <sup>[24](#o24)</sup>.
 
 > **Need to know**
 > - GS's transfer page says sponsorship transfer is not permitted for domestic workers, while the Ministry of Labour describes how a domestic worker's sponsorship is transferred: can a Bangladeshi domestic worker change employer in 2026?
@@ -223,15 +296,16 @@ More than half of the Bangladeshi workers in Lebanon are women, by RMMRU's count
 
 ### 2.6 Being reported for leaving the workplace
 
-1. If you leave the employer's house, the employer can file a "Leaving the Workplace" notice (formerly an absconding notice) at a GS regional office, without going to a prosecutor unless he accuses you of a crime such as theft <sup>[7](#o7)</sup>.
-2. The notice is withdrawn if the employer asks, or when you transfer to a new sponsor <sup>[7](#o7)</sup>.
-3. The earlier rules on paying, or being exempted from, fees for the time away from the job still apply when you are found, arrested or transferred to a new sponsor <sup>[7](#o7)</sup>.
+1. If you leave the employer's house, the employer can file a "Leaving the Workplace" notice (formerly an absconding notice) at a GS regional office, without going to a prosecutor unless he accuses you of a crime such as theft <sup>[8](#o8)</sup>.
+2. The notice is withdrawn if the employer asks, or when you transfer to a new sponsor <sup>[8](#o8)</sup>.
+3. The earlier rules on paying, or being exempted from, fees for the time away from the job still apply when you are found, arrested or transferred to a new sponsor <sup>[8](#o8)</sup>.
+4. General Security's page, with no date, says a foreigner sent home for breaking the rules of his residence is banned for 3 years the first time and 10 years the second <sup>[14](#o14)</sup>.
 
 <a id="without-valid-papers"></a>
 
 ## 3 Without valid papers
 
-About 90% of the Bangladeshis who registered to leave Lebanon in October 2024 had become irregular, the Foreign Adviser said; to leave, they needed an exit pass, which carries a fine, and he said the government was arranging to have the fine waived <sup>[N6 (2024)](#n6)</sup>. IOM said it was also working to bring home Bangladeshis without valid papers <sup>[N14 (2024)](#n14)</sup>. How deportees and people on an outpass are received at Dhaka airport is covered elsewhere (see "Deportees and outpass holders" in the Departure bottlenecks doc).
+About 90% of the Bangladeshis who registered to leave Lebanon in October 2024 had become irregular, the Foreign Adviser said; to leave, they needed an exit pass, which carries a fine, and he said the government was arranging to have the fine waived <sup>[N6 (2024)](#n6)</sup>. IOM said it was also working to bring home Bangladeshis without valid papers <sup>[N17 (2024)](#n17)</sup>. How deportees and people on an outpass are received at Dhaka airport is covered elsewhere (see "Deportees and outpass holders" in the Departure bottlenecks doc).
 
 <a id="regularising-your-papers"></a>
 
@@ -260,11 +334,19 @@ Do not pay any broker: dealing through a third person cancels the application <s
 
 ### 3.2 Leaving Lebanon with expired papers
 
-1. Get a clearance certificate on the Ministry of Labour website (www.labor.gov.lb), paid through the authorised payment company; since 1 November 2024 it is required to leave with an expired work visa or residence permit <sup>[10](#o10)</sup>.
+**You may be able to go home with no fine, but expect a long ban.**
+
+- **Is it still open?** The Embassy began to take names for this on 10 May 2026, with 306 on the first day <sup>[N37](#n37)</sup>. In September it spoke of it again, to people who already had General Security's first clearance <sup>[N8](#n8)</sup>. Call the Embassy and ask if it is still open, what to bring and what it costs. In May people handed in their passport, residence card and photos, and paid a fee <sup>[N37](#n37)</sup>.
+- **Ask about the ban before you sign.** We found two versions. One newspaper, in September 2026, says the Embassy's labour secretary told people the ban is now 15 years, up from 5 <sup>[N8](#n8)</sup>. General Security's own page, with no date, says 3 years the first time you break the rules of your residence, and 10 the second <sup>[14](#o14)</sup>. Look at the stamp in your passport.
+- **Someone offers to bring you back?** Don't pay. Brokers hide the ban and take Tk 5 to 7 lakh <sup>[N8](#n8)</sup>. The Embassy says women are cheated this way more often. They are turned back at the airport when their fingerprints are checked <sup>[N8](#n8)</sup>. Only the employer himself can ask General Security to lift the ban <sup>[N8](#n8)</sup>.
+
+The steps we know from before:
+
+1. Get a clearance certificate on the Ministry of Labour website (www.labor.gov.lb), paid through the authorised payment company; since 1 November 2024 it is required to leave with an expired work visa or residence permit <sup>[12](#o12)</sup>.
 2. Settle your status at the border post, whatever the length of the violation, with your original residence permit; fines are counted to the day you leave <sup>[2](#o2)</sup>. You can also ask for a travel grace period at GS's Public Relations Department or a regional centre <sup>[2](#o2)</sup>.
-3. The embassy issues a travel permit for US$15 in 3 working days <sup>[14 (2021)](#o14)</sup>.
-4. From 13 June 2025, GS said, foreigners whose visas or residence permits had expired could settle their status free at the airport if they showed an airline ticket and left at once <sup>[N20](#n20)</sup>.
-5. GS questions: 1717 (see [Contacts](#contacts)) <sup>[10](#o10)</sup>.
+3. The embassy issues a travel permit for US$15 in 3 working days <sup>[20 (2021)](#o20)</sup>.
+4. From 13 June 2025, GS said, foreigners whose visas or residence permits had expired could settle their status free at the airport if they showed an airline ticket and left at once <sup>[N38](#n38)</sup>. We don't know if this still holds, or if a ban comes with it.
+5. GS questions: 1717 (see [Contacts](#contacts)) <sup>[12](#o12)</sup>.
 
 > **Need to know**
 > - What does the Ministry of Labour clearance certificate cost in 2026, and was the 2024 exit-fine waiver the Foreign Adviser sought granted?
@@ -274,16 +356,16 @@ Do not pay any broker: dealing through a third person cancels the application <s
 
 ## 4 Family in Lebanon
 
-A man from Narsingdi who went to Lebanon seven years before October 2024 took his wife there three years before; their son was born there and was 11 months old when the family came home <sup>[N14 (2024)](#n14)</sup>. A domestic worker from Rupganj who came home with her five-year-old son had five more family members still in Lebanon <sup>[N15 (2024)](#n15)</sup>.
+A man from Narsingdi who went to Lebanon seven years before October 2024 took his wife there three years before; their son was born there and was 11 months old when the family came home <sup>[N17 (2024)](#n17)</sup>. A domestic worker from Rupganj who came home with her five-year-old son had five more family members still in Lebanon <sup>[N18 (2024)](#n18)</sup>.
 
-**To take a child born in Lebanon home, the embassy needs** <sup>[18 (2021)](#o18)</sup>:
+**To take a child born in Lebanon home, the embassy needs** <sup>[25 (2021)](#o25)</sup>:
 - the hospital birth certificate, attested by the hospital, with Arabic and English translation;
 - the mukhtar's certificate (from the local Lebanese registrar) in Arabic and English, sealed and signed by Lebanon's Ministry of Foreign Affairs;
 - both parents' passport copies;
 - the marriage certificate (kabinnama) attested by Bangladesh's Ministry of Foreign Affairs, or passports that each name the other spouse;
 - if one parent travels alone with the child, the other's notarised permission letter.
 
-The embassy issues a birth certificate for US$1 in 15 working days and a newborn's passport for US$33 in 6 weeks <sup>[14 (2021)](#o14)</sup>.
+The embassy issues a birth certificate for US$1 in 15 working days and a newborn's passport for US$33 in 6 weeks <sup>[20 (2021)](#o20)</sup>.
 
 > **Need to know**
 > - Can a Bangladeshi worker in Category 3 or 4 sponsor a spouse's residence in Lebanon?
@@ -292,7 +374,7 @@ The embassy issues a birth certificate for US$1 in 15 working days and a newborn
 
 ## 5 Leaving during a war: the 2024 evacuation
 
-When Israel's 2024 attacks began, the Bangladesh government said it would bring home everyone who wanted to return and bear the cost, and it paid the repatriation costs, with IOM's help <sup>[N14 (2024)](#n14), [N8 (2024)](#n8), [N2 (2024)](#n2)</sup>. For those who chose to stay, the Ministry of Foreign Affairs said steps were being taken for their safety <sup>[N1 (2024)](#n1), [N8 (2024)](#n8)</sup>. These are the steps returnees went through.
+When Israel's 2024 attacks began, the Bangladesh government said it would bring home everyone who wanted to return and bear the cost, and it paid the repatriation costs, with IOM's help <sup>[N17 (2024)](#n17), [N9 (2024)](#n9), [N2 (2024)](#n2)</sup>. For those who chose to stay, the Ministry of Foreign Affairs said steps were being taken for their safety <sup>[N1 (2024)](#n1), [N9 (2024)](#n9)</sup>. These are the steps returnees went through.
 
 <a id="step-1-register-with-the-embassy-or-iom"></a>
 
@@ -316,33 +398,33 @@ When Israel's 2024 attacks began, the Bangladesh government said it would bring 
 
 1. In early October 2024 Beirut's airport was not safe for flights, the Foreign Adviser said, and the government had advised looking for alternative places outside the war zone from which to evacuate Bangladeshis <sup>[N1 (2024)](#n1)</sup>.
 2. No more than about 50 seats a day were available from Beirut, the Foreign Adviser said, so the government considered taking people by sea to Mersin in Turkey and flying them on <sup>[N6 (2024)](#n6)</sup>.
-3. Groups flew from Rafic Hariri International Airport in Beirut to Dhaka through Jeddah, or through Dubai; later groups came on Emirates, including a flight the government chartered <sup>[N2 (2024)](#n2), [N13 (2024)](#n13), [N3 (2024)](#n3), [N8 (2024)](#n8)</sup>.
+3. Groups flew from Rafic Hariri International Airport in Beirut to Dhaka through Jeddah, or through Dubai; later groups came on Emirates, including a flight the government chartered <sup>[N2 (2024)](#n2), [N16 (2024)](#n16), [N3 (2024)](#n3), [N9 (2024)](#n9)</sup>.
 
 <a id="step-4-at-dhaka-airport"></a>
 
 ### 5.4 Step 4: At Dhaka airport
 
-1. Officials from the Ministry of Foreign Affairs, the Ministry of Expatriates' Welfare and IOM met the returnees at the airport <sup>[N8 (2024)](#n8)</sup>.
-2. IOM gave each returnee Tk 5,000, food and first aid, and the first group also psychological support <sup>[N8 (2024)](#n8), [N9](#n9), [N14 (2024)](#n14)</sup>.
+1. Officials from the Ministry of Foreign Affairs, the Ministry of Expatriates' Welfare and IOM met the returnees at the airport <sup>[N9 (2024)](#n9)</sup>.
+2. IOM gave each returnee Tk 5,000, food and first aid, and the first group also psychological support <sup>[N9 (2024)](#n9), [N10](#n10), [N17 (2024)](#n17)</sup>.
 
 <a id="how-many-came-home"></a>
 
 ### 5.5 How many came home
 
-- 54 on 21 October 2024, the first group, including 7 children <sup>[N14 (2024)](#n14)</sup>.
+- 54 on 21 October 2024, the first group, including 7 children <sup>[N17 (2024)](#n17)</sup>.
 - 119 by 23 October 2024, after a second group of 65 <sup>[N2 (2024)](#n2)</sup>.
-- 268 by 31 October 2024, in six groups <sup>[N13 (2024)](#n13)</sup>.
+- 268 by 31 October 2024, in six groups <sup>[N16 (2024)](#n16)</sup>.
 - 697 by 21 November 2024 <sup>[N3 (2024)](#n3)</sup>.
-- 963 by 5 December 2024 <sup>[N8 (2024)](#n8)</sup>.
-- 1,246 on 19 flights by 17 January 2025 <sup>[N9](#n9)</sup>.
+- 963 by 5 December 2024 <sup>[N9 (2024)](#n9)</sup>.
+- 1,246 on 19 flights by 17 January 2025 <sup>[N10](#n10)</sup>.
 
-By 21 October 2024 the government had spent Tk 17.55 crore on support, Tk 55 lakh of it on food aid, the Expatriates' Welfare Adviser said <sup>[N14 (2024)](#n14)</sup>.
+By 21 October 2024 the government had spent Tk 17.55 crore on support, Tk 55 lakh of it on food aid, the Expatriates' Welfare Adviser said <sup>[N17 (2024)](#n17)</sup>.
 
 <a id="health-care"></a>
 
 ## 6 Health care
 
-The employer must provide insurance from an insurance company to get the work permit <sup>[1](#o1)</sup>. On 23 June 2024 the Bangladesh Embassy in Beirut ran a free health camp at the Al Classico stadium in Beirut, where more than 300 Bangladeshis got free care and medicine; the medical team of the Bangladesh Navy ship BNS Sangram, serving in the UN peacekeeping mission in Lebanon, gave the advice and medicine <sup>[N21 (2024)](#n21)</sup>.
+The employer must provide insurance from an insurance company to get the work permit <sup>[1](#o1)</sup>. On 23 June 2024 the Bangladesh Embassy in Beirut ran a free health camp at the Al Classico stadium in Beirut, where more than 300 Bangladeshis got free care and medicine; the medical team of the Bangladesh Navy ship BNS Sangram, serving in the UN peacekeeping mission in Lebanon, gave the advice and medicine <sup>[N39 (2024)](#n39)</sup>.
 
 > **Need to know**
 > - What does the work-permit insurance cover, and who pays a hospital bill when a domestic worker's insurance has lapsed?
@@ -351,7 +433,7 @@ The employer must provide insurance from an insurance company to get the work pe
 
 ## 7 Sending money home
 
-The Bangladesh Embassy in Beirut gave awards for the first time to the workers who sent the most money home through legal channels in 2023: nine workers, two of them women <sup>[N22 (2024)](#n22)</sup>. One woman worker sent money home through a shop: her family learned of her death from the shop's owner, who phoned them <sup>[N4](#n4)</sup>. Informal transfers carry their own risks (see "Hundi: how it works and the risks" in the Sending money home doc).
+The Bangladesh Embassy in Beirut gave awards for the first time to the workers who sent the most money home through legal channels in 2023: nine workers, two of them women <sup>[N40 (2024)](#n40)</sup>. One woman worker sent money home through a shop: her family learned of her death from the shop's owner, who phoned them <sup>[N4](#n4)</sup>. Informal transfers carry their own risks (see "Hundi: how it works and the risks" in the Sending money home doc).
 
 > **Need to know**
 > - Which banks and exchange houses in Lebanon send money to Bangladesh legally, and what do they charge?
@@ -364,9 +446,9 @@ The Bangladesh Embassy in Beirut gave awards for the first time to the workers w
 
 ### 8.1 Bringing the body home
 
-The family applies to the Wage Earners' Welfare Board (the Bangladesh government board that runs welfare services for migrant workers and their families), which passes the family's wishes to the embassy and follows up until the body arrives; the service is free <sup>[19](#o19)</sup>. The Board's call centre is 16135 from Bangladesh, +8809610102030 from abroad <sup>[20](#o20)</sup>.
+The family applies to the Wage Earners' Welfare Board (the Bangladesh government board that runs welfare services for migrant workers and their families), which passes the family's wishes to the embassy and follows up until the body arrives; the service is free <sup>[26](#o26)</sup>. The Board's call centre is 16135 from Bangladesh, +8809610102030 from abroad <sup>[16](#o16)</sup>.
 
-**The embassy needs** <sup>[18 (2021)](#o18)</sup>:
+**The embassy needs** <sup>[25 (2021)](#o25)</sup>:
 - the passport or a copy;
 - the akama or a copy, if valid;
 - the insurance card or a copy, if insured;
@@ -374,16 +456,16 @@ The family applies to the Wage Earners' Welfare Board (the Bangladesh government
 - the hospital death certificate;
 - the name, identity and mobile number of the person receiving the body in Bangladesh.
 
-In both wars, flights limited when a body could come home. In November 2024 a killed man's wife in Lebanon was told that his body could not be sent to Bangladesh because there were no flights during the war, diplomatic sources said <sup>[N16 (2024)](#n16)</sup>. In April 2026 the State Minister for Foreign Affairs said flights were not good enough to bring a killed woman's body home at once <sup>[N23](#n23)</sup>. The Ministry of Foreign Affairs said the embassy would bring her body home when the situation allowed <sup>[N24](#n24)</sup>. Her body came home a month after her death; the steps in her case were:
+In both wars, flights limited when a body could come home. In November 2024 a killed man's wife in Lebanon was told that his body could not be sent to Bangladesh because there were no flights during the war, diplomatic sources said <sup>[N19 (2024)](#n19)</sup>. In April 2026 the State Minister for Foreign Affairs said flights were not good enough to bring a killed woman's body home at once <sup>[N41](#n41)</sup>. The Ministry of Foreign Affairs said the embassy would bring her body home when the situation allowed <sup>[N42](#n42)</sup>. Her body came home a month after her death; the steps in her case were:
 
 1. The body was kept at the hospital morgue in Beirut, and the embassy contacted the hospital <sup>[N4](#n4)</sup>.
-2. Her sister said officials told the family to come to Faridpur, their home district, and apply; she said she would apply to the Foreign Minister and to the Faridpur Probashi Kallyan Centre, the government's migrant welfare office in the district <sup>[N23](#n23)</sup>.
-3. The Faridpur centre started work and contacted Lebanon through the embassy <sup>[N23](#n23)</sup>.
-4. The embassy got a certified police report and a permit to send the body, and completed the other paperwork <sup>[N11](#n11)</sup>.
-5. The body flew from Beirut on Emirates through Dubai to Dhaka <sup>[N11](#n11)</sup>.
-6. At Dhaka airport on 7 May 2026 the State Minister for Foreign Affairs handed the body to the family, who took it to the village overnight in a government-arranged ambulance <sup>[N25](#n25)</sup>.
+2. Her sister said officials told the family to come to Faridpur, their home district, and apply; she said she would apply to the Foreign Minister and to the Faridpur Probashi Kallyan Centre, the government's migrant welfare office in the district <sup>[N41](#n41)</sup>.
+3. The Faridpur centre started work and contacted Lebanon through the embassy <sup>[N41](#n41)</sup>.
+4. The embassy got a certified police report and a permit to send the body, and completed the other paperwork <sup>[N12](#n12)</sup>.
+5. The body flew from Beirut on Emirates through Dubai to Dhaka <sup>[N12](#n12)</sup>.
+6. At Dhaka airport on 7 May 2026 the State Minister for Foreign Affairs handed the body to the family, who took it to the village overnight in a government-arranged ambulance <sup>[N43](#n43)</sup>.
 
-The Faridpur centre's assistant director said the war and disrupted flights caused the delay <sup>[N11](#n11)</sup>. The State Minister said that in wartime a body comes home only through talks with various countries and when flights are running, often with Saudi Arabia's help, and that following each government's rules takes time <sup>[N25](#n25)</sup>.
+The Faridpur centre's assistant director said the war and disrupted flights caused the delay <sup>[N12](#n12)</sup>. The State Minister said that in wartime a body comes home only through talks with various countries and when flights are running, often with Saudi Arabia's help, and that following each government's rules takes time <sup>[N43](#n43)</sup>.
 
 > **Need to know**
 > - Who pays the flight to bring a body home from Lebanon: the employer, the embassy or the Wage Earners' Welfare Board?
@@ -392,25 +474,25 @@ The Faridpur centre's assistant director said the war and disrupted flights caus
 
 ### 8.2 What the family gets
 
-- **Tk 35,000 at the airport** for every migrant worker's body, for transport and burial; bring the heirship certificate from the union parishad chairman, mayor or councillor, and a photo and national ID card (NID) or passport copy of the family's nominee <sup>[21](#o21)</sup>.
-- **Tk 3 lakh grant** from the Wage Earners' Welfare Board, only if the worker had BMET emigration clearance or Board membership, and only for a death in the country the clearance was for <sup>[20](#o20)</sup>. It goes to the spouse, children and parents, or to full siblings if the worker was unmarried and both parents are dead <sup>[20](#o20)</sup>. A family that took the Tk 35,000 cheque need not apply separately; if the body was buried in Lebanon, apply within a year to the Board or the district probashi kallyan centre <sup>[20](#o20)</sup>. The papers include a family certificate countersigned by the UNO (upazila nirbahi officer, the head of the sub-district administration), an indemnity on Tk 400 stamp paper, the embassy's NOC (no-objection certificate) or death certificate and a bank certificate <sup>[20](#o20)</sup>.
-- **Compensation from Lebanon,** if any, goes through the embassy: send it an original power of attorney in the embassy's favour and an original letter of succession, both attested by the Ministry of Foreign Affairs, and the recipient's bank details through the Wage Earners' Welfare Board <sup>[18 (2021)](#o18)</sup>.
+- **Tk 35,000 at the airport** for every migrant worker's body, for transport and burial; bring the heirship certificate from the union parishad chairman, mayor or councillor, and a photo and national ID card (NID) or passport copy of the family's nominee <sup>[27](#o27)</sup>.
+- **Tk 3 lakh grant** from the Wage Earners' Welfare Board, only if the worker had BMET emigration clearance or Board membership, and only for a death in the country the clearance was for <sup>[16](#o16)</sup>. It goes to the spouse, children and parents, or to full siblings if the worker was unmarried and both parents are dead <sup>[16](#o16)</sup>. A family that took the Tk 35,000 cheque need not apply separately; if the body was buried in Lebanon, apply within a year to the Board or the district probashi kallyan centre <sup>[16](#o16)</sup>. The papers include a family certificate countersigned by the UNO (upazila nirbahi officer, the head of the sub-district administration), an indemnity on Tk 400 stamp paper, the embassy's NOC (no-objection certificate) or death certificate and a bank certificate <sup>[16](#o16)</sup>.
+- **Compensation from Lebanon,** if any, goes through the embassy: send it an original power of attorney in the embassy's favour and an original letter of succession, both attested by the Ministry of Foreign Affairs, and the recipient's bank details through the Wage Earners' Welfare Board <sup>[25 (2021)](#o25)</sup>.
 
-In the April 2026 case, Faridpur officials said the government would take the body home by free ambulance, give the family Tk 35,000 for burial at the airport and later Tk 3 lakh <sup>[N23](#n23), [N11](#n11)</sup>. When the body arrived in May, the Tk 35,000 was paid at the airport, with the Tk 3 lakh to follow under government rules <sup>[N25](#n25)</sup>. It could not be said whether any help would come from the Lebanese government, since she died in war, the district employment and manpower office said <sup>[N23](#n23)</sup>. The UNO gave the family Tk 10,000 and a dry-food package from the Ministry of Relief <sup>[N23](#n23)</sup>. The general rules for all countries are covered elsewhere (see "If a worker dies abroad" in the Services for migrants and their families doc).
+In the April 2026 case, Faridpur officials said the government would take the body home by free ambulance, give the family Tk 35,000 for burial at the airport and later Tk 3 lakh <sup>[N41](#n41), [N12](#n12)</sup>. When the body arrived in May, the Tk 35,000 was paid at the airport, with the Tk 3 lakh to follow under government rules <sup>[N43](#n43)</sup>. It could not be said whether any help would come from the Lebanese government, since she died in war, the district employment and manpower office said <sup>[N41](#n41)</sup>. The UNO gave the family Tk 10,000 and a dry-food package from the Ministry of Relief <sup>[N41](#n41)</sup>. The general rules for all countries are covered elsewhere (see "If a worker dies abroad" in the Services for migrants and their families doc).
 
 <a id="cases"></a>
 
 ### 8.3 Cases
 
-- **2 November 2024:** Mohammad Nizam, 31, of Kasba, Brahmanbaria, killed by an air strike at a coffee shop in Beirut's Hazmieh area on his way to work <sup>[N16 (2024)](#n16)</sup>.
-- **8 April 2026:** Dipali Begum, 34, of Charbhadrasan, Faridpur, a woman worker, killed with her employer and his family, seven people in all, when an Israeli air strike brought down the employer's house in Beirut's Hamra area; she died in Rafic Hariri Hospital <sup>[N4](#n4), [N11](#n11)</sup>.
-- **11 May 2026:** two men from Satkhira district, Shafikul Islam, 45, of Satkhira Sadar, a fruit-orchard labourer who had arrived two and a half months earlier, and Nahidul Islam, 40, of Ashashuni, the neighbour through whom he went, killed by an Israeli drone strike on a residence in the Zebdine area of Nabatieh, south Lebanon; their bodies were at Nabih Berri Hospital in Nabatieh; Shafikul's wife, left with two children, asked how she would repay the money he borrowed to go <sup>[N10](#n10), [N17](#n17)</sup>.
+- **2 November 2024:** Mohammad Nizam, 31, of Kasba, Brahmanbaria, killed by an air strike at a coffee shop in Beirut's Hazmieh area on his way to work <sup>[N19 (2024)](#n19)</sup>.
+- **8 April 2026:** Dipali Begum, 34, of Charbhadrasan, Faridpur, a woman worker, killed with her employer and his family, seven people in all, when an Israeli air strike brought down the employer's house in Beirut's Hamra area; she died in Rafic Hariri Hospital <sup>[N4](#n4), [N12](#n12)</sup>.
+- **11 May 2026:** two men from Satkhira district, Shafikul Islam, 45, of Satkhira Sadar, a fruit-orchard labourer who had arrived two and a half months earlier, and Nahidul Islam, 40, of Ashashuni, the neighbour through whom he went, killed by an Israeli drone strike on a residence in the Zebdine area of Nabatieh, south Lebanon; their bodies were at Nabih Berri Hospital in Nabatieh; Shafikul's wife, left with two children, asked how she would repay the money he borrowed to go <sup>[N11](#n11), [N20](#n20)</sup>.
 
 <a id="coming-home"></a>
 
 ## 9 Coming home
 
-Returnees of 2024 asked the government for help to restart: one, back with his wife and baby, asked to be rehabilitated; another, back empty-handed after 10 years, asked for work at home or to be sent to another country <sup>[N15 (2024)](#n15)</sup>. What is offered to returnees is covered elsewhere (see "Coming home" in the Services for migrants and their families doc).
+Returnees of 2024 asked the government for help to restart: one, back with his wife and baby, asked to be rehabilitated; another, back empty-handed after 10 years, asked for work at home or to be sent to another country <sup>[N18 (2024)](#n18)</sup>. What is offered to returnees is covered elsewhere (see "Coming home" in the Services for migrants and their families doc).
 
 <a id="contacts"></a>
 
@@ -420,10 +502,10 @@ Returnees of 2024 asked the government for help to restart: one, back with his w
 
 ### 10.1 Bangladesh Embassy in Beirut
 
-- **Hours:** 9:00 am to 4:30 pm, Monday to Friday, break 1:30 to 2:00 pm; closed Saturday and Sunday <sup>[22](#o22)</sup>.
-- **Labour officer:** Mohammad Anwar Hossain, First Secretary (Labour) and Head of Chancery, fslebanon@probashi.gov.bd, +961 1 486 312, 313 or 314 <sup>[23](#o23)</sup>. In May 2026 he headed the embassy <sup>[N11](#n11)</sup>.
+- **Hours:** 9:00 am to 4:30 pm, Monday to Friday, break 1:30 to 2:00 pm; closed Saturday and Sunday <sup>[28](#o28)</sup>.
+- **Labour officer:** Mohammad Anwar Hossain, First Secretary (Labour) and Head of Chancery, fslebanon@probashi.gov.bd, +961 1 486 312, 313 or 314 <sup>[29](#o29)</sup>. In May 2026 he headed the embassy <sup>[N12](#n12)</sup>.
 - **Phones in the January 2024 notice:** front desk 71217139, helpline 81744207, landline 01842586 <sup>[3 (2024)](#o3)</sup>.
-- **What it has done:** registered people to fly home in 2024; handled the papers to send a body home in 2026; held a special service week for consular and welfare services from 22 to 31 December 2023, with a public hearing, and a free health camp in June 2024 <sup>[N1 (2024)](#n1), [N11](#n11), [N22 (2024)](#n22), [N21 (2024)](#n21)</sup>.
+- **What it has done:** registered people to fly home in 2024; handled the papers to send a body home in 2026; held a special service week for consular and welfare services from 22 to 31 December 2023, with a public hearing, and a free health camp in June 2024 <sup>[N1 (2024)](#n1), [N12](#n12), [N40 (2024)](#n40), [N39 (2024)](#n39)</sup>.
 
 > **Need to know**
 > - What is the embassy's street address in 2026, and does it have a WhatsApp line for workers?
@@ -432,14 +514,22 @@ Returnees of 2024 asked the government for help to restart: one, back with his w
 
 ### 10.2 Lebanese authorities
 
-- **General Security:** 1717 inside Lebanon, +961 1 424668 from abroad; complaints 01 389116 or 01 389117, complaints@general-security.gov.lb <sup>[24](#o24)</sup>.
-- **Ministry of Labour:** online complaints at www.labor.gov.lb; hotline for domestic workers 1740 (see [If you aren't paid or are mistreated](#if-you-arent-paid-or-are-mistreated)) <sup>[16](#o16), [N19 (2015)](#n19)</sup>.
+- **General Security:** 1717 inside Lebanon, +961 1 424668 from abroad; complaints 01 389116 or 01 389117, complaints@general-security.gov.lb <sup>[30](#o30)</sup>.
+- **Ministry of Labour:** online complaints at www.labor.gov.lb; hotline for domestic workers 1740, from 2015 and not confirmed (see [If you aren't paid or are mistreated](#if-you-arent-paid-or-are-mistreated)) <sup>[23](#o23), [N36 (2015)](#n36)</sup>.
+- **Emergency:** police 112, ambulance 140 <sup>[22](#o22)</sup>.
+
+<a id="lebanese-organisations-that-help-workers"></a>
+
+### 10.3 Lebanese organisations that help workers
+
+- **KAFA:** 03 018 019, day and night; from abroad +961 3 018 019. For women and children; free, any nationality <sup>[N32](#n32)</sup>.
+- **Caritas Lebanon:** 01 517 012, 8 am to 4 pm <sup>[N34](#n34)</sup>. It has a shelter for house workers, and is in the detention centre for foreigners day and night <sup>[N34](#n34)</sup>.
 
 <a id="in-bangladesh"></a>
 
-### 10.3 In Bangladesh
+### 10.4 In Bangladesh
 
-- **Wage Earners' Welfare Board call centre:** 16135 (free from Bangladesh), +8809610102030 from abroad <sup>[20](#o20)</sup>.
+- **Wage Earners' Welfare Board call centre:** 16135 (free from Bangladesh), +8809610102030 from abroad <sup>[16](#o16)</sup>.
 
 <a id="references"></a>
 
@@ -454,31 +544,39 @@ Returnees of 2024 asked the government for help to restart: one, back with his w
 3. <a id="o3"></a>Embassy of Bangladesh, Beirut, 29 Jan 2024. [Notice: regularisation (settlement) programme for irregular Bangladeshi workers in Lebanon](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-beirut-mofa/2024/12/a5bbf380d17241a89c5d7c96666e1392.pdf). Accessed 23 Nov 2026. Possibly outdated.
 4. <a id="o4"></a>Embassy of Bangladesh, Beirut, 30 Jan 2024. [Notice to irregular Bangladeshi workers: documents for regularisation (settlement)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-beirut-mofa/2024/12/0bda7f21656944eebc694a682bec7a6c.pdf). Accessed 23 Nov 2026. Possibly outdated.
 5. <a id="o5"></a>BMET (Bureau of Manpower, Employment and Training), 1 Jul 2025. [Overseas employment and remittances by country 2004 to May 2025 (Lebanon column)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/5a7da9cf93d747148e3069c06faa0370.jpg#lebanon). Accessed 24 Nov 2026. Possibly outdated.
-6. <a id="o6"></a>General Directorate of General Security, Lebanon. [Sponsorship Transfer Applications](https://www.general-security.gov.lb/en/posts/170). Accessed 23 Nov 2026. Undated: possibly outdated.
-7. <a id="o7"></a>General Directorate of General Security, Lebanon. [Complaint Regarding an Escaping Foreign Worker](https://www.general-security.gov.lb/en/posts/324). Accessed 23 Nov 2026. Undated: possibly outdated.
-8. <a id="o8"></a>General Directorate of General Security, Lebanon. [Entry of Nationals from Labour-Supplying Countries](https://www.general-security.gov.lb/en/posts/561). Accessed 23 Nov 2026. Undated: possibly outdated.
-9. <a id="o9"></a>General Directorate of General Security, Lebanon. [Fees for hiring a domestic worker](https://www.general-security.gov.lb/en/posts/168). Accessed 23 Nov 2026. Undated: possibly outdated.
-10. <a id="o10"></a>General Directorate of General Security, Lebanon. [Clearance Certificate for Violators of Work Visas and Residence Permits upon Departure](https://www.general-security.gov.lb/en/posts/431). Accessed 23 Nov 2026. Undated: possibly outdated.
-11. <a id="o11"></a>Ministry of Labour, Lebanon. [Frequently asked questions (Arabic)](https://www.labor.gov.lb/FAQ.aspx). Accessed 23 Nov 2026. Archived copy, Wayback Machine, 10 Feb 2026: [https://web.archive.org/web/20260210055657/https://labor.gov.lb/FAQ.aspx](https://web.archive.org/web/20260210055657/https://labor.gov.lb/FAQ.aspx). Undated: possibly outdated.
-12. <a id="o12"></a>General Directorate of General Security, Lebanon. [Application for a domestic worker entry visa](https://www.general-security.gov.lb/en/posts/171). Accessed 23 Nov 2026. Undated: possibly outdated.
-13. <a id="o13"></a>General Directorate of General Security, Lebanon. [Types Of Visas](https://www.general-security.gov.lb/en/posts/37). Accessed 23 Nov 2026. Undated: possibly outdated.
-14. <a id="o14"></a>Embassy of Bangladesh, Beirut, 16 Apr 2021. [Consular Fees Chart](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-beirut-mofa/2024/12/2de11d5182764fd4b2925ffe716e9996.pdf). Accessed 23 Nov 2026. Possibly outdated.
-15. <a id="o15"></a>General Directorate of General Security, Lebanon. [Temporary Residence Permit for Passport Renewal](https://www.general-security.gov.lb/en/posts/68). Accessed 23 Nov 2026. Undated: possibly outdated.
-16. <a id="o16"></a>Ministry of Labour, Lebanon. [Complaints (Arabic)](https://www.labor.gov.lb/ComplainsLanding.aspx). Accessed 23 Nov 2026. Archived copy, Wayback Machine, 10 Feb 2026: [https://web.archive.org/web/20260210055943/https://labor.gov.lb/ComplainsLanding.aspx](https://web.archive.org/web/20260210055943/https://labor.gov.lb/ComplainsLanding.aspx). Undated: possibly outdated.
-17. <a id="o17"></a>General Directorate of General Security, Lebanon. [Residence Permit Application Fees](https://www.general-security.gov.lb/en/posts/169). Accessed 23 Nov 2026. Undated: possibly outdated.
-18. <a id="o18"></a>Embassy of Bangladesh, Beirut, 26 Apr 2021. [Information guide for services: children born in Lebanon, repatriation of bodies, death compensation (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-beirut-mofa/2024/12/03e319b4c200474c8a984e3324654761.pdf). Accessed 23 Nov 2026. Possibly outdated.
-19. <a id="o19"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 24 Nov 2026.
-20. <a id="o20"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Tk 3 lakh financial grant (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 24 Nov 2026.
-21. <a id="o21"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 24 Nov 2026.
-22. <a id="o22"></a>Embassy of Bangladesh, Beirut, 4 Oct 2026. [Office Hours](https://beirut.mofa.gov.bd/pages/static-pages/695266a435ce18e1c05aa857). Accessed 23 Nov 2026.
-23. <a id="o23"></a>Embassy of Bangladesh, Beirut. [Officers Profile](https://beirut.mofa.gov.bd/pages/officers-profile). Accessed 23 Nov 2026. Undated: possibly outdated.
-24. <a id="o24"></a>General Directorate of General Security, Lebanon. [1717 (telephone assistance and complaints)](https://www.general-security.gov.lb/en/posts/141). Accessed 23 Nov 2026. Undated: possibly outdated.
+6. <a id="o6"></a>Overseas Employment Platform (OEP), Government of Bangladesh, 17 Dec 2026. [Country clearance report: people cleared for Lebanon, added up for this guide](https://www.oep.gov.bd/reports/country-clearance). Accessed 17 Dec 2026.
+7. <a id="o7"></a>General Directorate of General Security, Lebanon. [Sponsorship Transfer Applications](https://www.general-security.gov.lb/en/posts/170). Accessed 23 Nov 2026. Undated: possibly outdated.
+8. <a id="o8"></a>General Directorate of General Security, Lebanon. [Complaint Regarding an Escaping Foreign Worker](https://www.general-security.gov.lb/en/posts/324). Accessed 23 Nov 2026. Undated: possibly outdated.
+9. <a id="o9"></a>Foreign, Commonwealth & Development Office, United Kingdom, 15 Dec 2026. [Foreign travel advice: Lebanon](https://www.gov.uk/foreign-travel-advice/lebanon). Accessed 17 Dec 2026.
+10. <a id="o10"></a>General Directorate of General Security, Lebanon. [Entry of Nationals from Labour-Supplying Countries](https://www.general-security.gov.lb/en/posts/561). Accessed 23 Nov 2026. Undated: possibly outdated.
+11. <a id="o11"></a>General Directorate of General Security, Lebanon. [Fees for hiring a domestic worker](https://www.general-security.gov.lb/en/posts/168). Accessed 23 Nov 2026. Undated: possibly outdated.
+12. <a id="o12"></a>General Directorate of General Security, Lebanon. [Clearance Certificate for Violators of Work Visas and Residence Permits upon Departure](https://www.general-security.gov.lb/en/posts/431). Accessed 23 Nov 2026. Undated: possibly outdated.
+13. <a id="o13"></a>Bangladesh Bank, Research Department, Jan 2019. [A Survey Report on Loans for Expatriates: Its Uses and Impact (Special Research Work 1902)](https://www.bb.org.bd/pub/research/sp_research_work/srw1902old.pdf). Accessed 9 Nov 2026. Possibly outdated.
+14. <a id="o14"></a>Lebanese General Security. [The expulsion of Arab refugees and foreigners which are considered offenders, and Entry prohibitions](https://www.general-security.gov.lb/en/posts/147). Accessed 17 Dec 2026. Undated: possibly outdated.
+15. <a id="o15"></a>Bangladesh Bank, 10 Nov 2026. [Exchange rate sheet, 10 November 2026](https://www.bb.org.bd/econdata/exchange_rate/exchange_rate_10_11_2026.pdf). Accessed 17 Dec 2026.
+16. <a id="o16"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Tk 3 lakh financial grant (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 24 Nov 2026.
+17. <a id="o17"></a>Ministry of Labour, Lebanon. [Frequently asked questions (Arabic)](https://www.labor.gov.lb/FAQ.aspx). Accessed 23 Nov 2026. Archived copy, Wayback Machine, 10 Feb 2026: [https://web.archive.org/web/20260210055657/https://labor.gov.lb/FAQ.aspx](https://web.archive.org/web/20260210055657/https://labor.gov.lb/FAQ.aspx). Undated: possibly outdated.
+18. <a id="o18"></a>General Directorate of General Security, Lebanon. [Application for a domestic worker entry visa](https://www.general-security.gov.lb/en/posts/171). Accessed 23 Nov 2026. Undated: possibly outdated.
+19. <a id="o19"></a>General Directorate of General Security, Lebanon. [Types Of Visas](https://www.general-security.gov.lb/en/posts/37). Accessed 23 Nov 2026. Undated: possibly outdated.
+20. <a id="o20"></a>Embassy of Bangladesh, Beirut, 16 Apr 2021. [Consular Fees Chart](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-beirut-mofa/2024/12/2de11d5182764fd4b2925ffe716e9996.pdf). Accessed 23 Nov 2026. Possibly outdated.
+21. <a id="o21"></a>General Directorate of General Security, Lebanon. [Temporary Residence Permit for Passport Renewal](https://www.general-security.gov.lb/en/posts/68). Accessed 23 Nov 2026. Undated: possibly outdated.
+22. <a id="o22"></a>Foreign, Commonwealth & Development Office, United Kingdom. [Foreign travel advice: Lebanon, getting help](https://www.gov.uk/foreign-travel-advice/lebanon/getting-help). Accessed 17 Dec 2026. Undated: possibly outdated.
+23. <a id="o23"></a>Ministry of Labour, Lebanon. [Complaints (Arabic)](https://www.labor.gov.lb/ComplainsLanding.aspx). Accessed 23 Nov 2026. Archived copy, Wayback Machine, 10 Feb 2026: [https://web.archive.org/web/20260210055943/https://labor.gov.lb/ComplainsLanding.aspx](https://web.archive.org/web/20260210055943/https://labor.gov.lb/ComplainsLanding.aspx). Undated: possibly outdated.
+24. <a id="o24"></a>General Directorate of General Security, Lebanon. [Residence Permit Application Fees](https://www.general-security.gov.lb/en/posts/169). Accessed 23 Nov 2026. Undated: possibly outdated.
+25. <a id="o25"></a>Embassy of Bangladesh, Beirut, 26 Apr 2021. [Information guide for services: children born in Lebanon, repatriation of bodies, death compensation (Bangla)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-beirut-mofa/2024/12/03e319b4c200474c8a984e3324654761.pdf). Accessed 23 Nov 2026. Possibly outdated.
+26. <a id="o26"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 24 Nov 2026.
+27. <a id="o27"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 24 Nov 2026.
+28. <a id="o28"></a>Embassy of Bangladesh, Beirut, 4 Oct 2026. [Office Hours](https://beirut.mofa.gov.bd/pages/static-pages/695266a435ce18e1c05aa857). Accessed 23 Nov 2026.
+29. <a id="o29"></a>Embassy of Bangladesh, Beirut. [Officers Profile](https://beirut.mofa.gov.bd/pages/officers-profile). Accessed 23 Nov 2026. Undated: possibly outdated.
+30. <a id="o30"></a>General Directorate of General Security, Lebanon. [1717 (telephone assistance and complaints)](https://www.general-security.gov.lb/en/posts/141). Accessed 23 Nov 2026. Undated: possibly outdated.
 
 <a id="needs-an-official-source"></a>
 
 ### Needs an official source
 
 These facts come only from news or third-party sources. Each needs an official source, or a reviewer's confirmation, before the Navigator uses it.
+
+For a video, the time after the number, such as 4:08, opens the video at the moment the words are said.
 
 - <a id="n1"></a>N1. Prothom Alo, 9 Oct 2024. [লেবানন থেকে ফিরতে ইচ্ছুক বাংলাদেশিদের নথিভুক্ত হতে হবে](https://www.prothomalo.com/bangladesh/7jle94xbcc). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n2"></a>N2. Prothom Alo, 23 Oct 2024. [লেবানন থেকে দেশে ফিরেছেন ৬৫ বাংলাদেশি](https://www.prothomalo.com/bangladesh/tzrrlwlfan). Accessed 23 Nov 2026. Possibly outdated.
@@ -487,21 +585,39 @@ These facts come only from news or third-party sources. Each needs an official s
 - <a id="n5"></a>N5. Amnesty International and Human Rights Watch, 30 Oct 2020. [Lebanon: Blow to Migrant Domestic Worker Rights](https://www.amnesty.org/en/latest/press-release/2020/10/lebanon-blow-to-migrant-domestic-worker-rights/). Accessed 24 Nov 2026. Possibly outdated.
 - <a id="n6"></a>N6. Prothom Alo, 17 Oct 2024. [যুদ্ধের কারণে লেবানন থেকে বাংলাদেশিদের ফিরিয়ে আনার চেষ্টা চলছে: পররাষ্ট্র উপদেষ্টা](https://www.prothomalo.com/bangladesh/d4rwvi8f6z). Accessed 23 Nov 2026. Possibly outdated.
 - <a id="n7"></a>N7. International Labour Organization (Katharine Jones), 1 Aug 2015. [For a fee: the business of recruiting Bangladeshi women for domestic work in Jordan and Lebanon](https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_protect/%40protrav/documents/publication/wcms_377806.pdf). Accessed 24 Nov 2026. Possibly outdated.
-- <a id="n8"></a>N8. Prothom Alo, 6 Dec 2024. [লেবানন থেকে ফিরেছেন আরও ১০৫ বাংলাদেশি](https://www.prothomalo.com/bangladesh/zqws7xgf68). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n9"></a>N9. Prothom Alo, 18 Jan 2025. [লেবানন থেকে দেশে ফিরলেন আরও ৪৭ বাংলাদেশি](https://www.prothomalo.com/bangladesh/8s0qw09gzs). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n10"></a>N10. Prothom Alo, 11 May 2026. [লেবাননে ইসরায়েলের ড্রোন হামলায় দুই বাংলাদেশি নিহত](https://www.prothomalo.com/bangladesh/myqoac3d6c). Accessed 23 Nov 2026.
-- <a id="n11"></a>N11. Prothom Alo, 5 May 2026. [লেবাননে ইসরায়েলি হামলায় নিহত বাংলাদেশি নারী শ্রমিক দিপালীর লাশ বৃহস্পতিবার দেশে আসছে](https://www.prothomalo.com/bangladesh/district/pdoxw4ux5m). Accessed 23 Nov 2026.
-- <a id="n12"></a>N12. Dhaka Tribune, 5 Mar 2025. [Ban on sending workers to Lebanon lifted](https://www.dhakatribune.com/bangladesh/foreign-affairs/375519/ban-on-sending-workers-to-lebanon-lifted). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n13"></a>N13. Prothom Alo, 31 Oct 2024. [রাতে দেশে ফিরছেন ৫২ লেবাননপ্রবাসী](https://www.prothomalo.com/bangladesh/hzv9obu26x). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n14"></a>N14. Prothom Alo, 21 Oct 2024. [লেবানন থেকে প্রথম ধাপে দেশে ফিরলেন ৫৪ বাংলাদেশি](https://www.prothomalo.com/bangladesh/dkkws4hb3r). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n15"></a>N15. Prothom Alo, 21 Oct 2024. [স্ত্রী–সন্তানকে নিয়ে ১৫ দিন সাগরপারে খোলা আকাশের নিচে ছিলাম: লেবাননফেরত হোসাইন](https://www.prothomalo.com/bangladesh/mboqfudx9w). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n16"></a>N16. Prothom Alo, 3 Nov 2024. [লেবাননের রাজধানী বৈরুতে বিমান হামলায় বাংলাদেশি নিহত](https://www.prothomalo.com/bangladesh/rjna7sd6tb). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n17"></a>N17. Prothom Alo, 12 May 2026. [সচ্ছলতার আশায় ঋণ করে গিয়েছিলেন লেবাননে, আড়াই মাসে ফিরছেন কফিনে](https://www.prothomalo.com/bangladesh/district/nadmbwv0it). Accessed 23 Nov 2026.
-- <a id="n18"></a>N18. International Labour Organization, 10 Sep 2020. [Lebanon takes crucial first step towards dismantling Kafala in Lebanon](https://www.ilo.org/resource/news/lebanon-takes-crucial-first-step-towards-dismantling-kafala-lebanon). Accessed 24 Nov 2026. Possibly outdated.
-- <a id="n19"></a>N19. International Labour Organization, 22 Jun 2015. [ILO-funded hotline for women migrant domestic workers launched by Lebanon's Ministry of Labour](https://www.ilo.org/resource/news/ilo-funded-hotline-women-migrant-domestic-workers-launched-lebanon%E2%80%99s). Accessed 24 Nov 2026. Possibly outdated.
-- <a id="n20"></a>N20. L'Orient Today, 18 Jun 2025. [Foreigners free to leave Lebanon despite expired documents, says GS](https://today.lorientlejour.com/article/1465385/foreigners-free-to-leave-lebanon-despite-expired-documents-says-gs.html). Accessed 24 Nov 2026. Archived copy, Wayback Machine, 4 Aug 2025: [https://web.archive.org/web/20250804131901/https://today.lorientlejour.com/article/1465385/foreigners-free-to-leave-lebanon-despite-expired-documents-says-gs.html](https://web.archive.org/web/20250804131901/https://today.lorientlejour.com/article/1465385/foreigners-free-to-leave-lebanon-despite-expired-documents-says-gs.html). Possibly outdated.
-- <a id="n21"></a>N21. Prothom Alo, 29 Jun 2024. [লেবাননে প্রবাসী বাংলাদেশিরা পেলেন বিনা মূল্যে স্বাস্থ্যসেবা](https://nagorik.prothomalo.com/durporobash/sai5l3bc1r). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n22"></a>N22. Prothom Alo, 2 Jan 2024. [লেবাননে জাতীয় প্রবাসী দিবস পালিত](https://nagorik.prothomalo.com/durporobash/8isxerrepk). Accessed 23 Nov 2026. Possibly outdated.
-- <a id="n23"></a>N23. Prothom Alo, 12 Apr 2026. [‘সবাই সান্ত্বনা দেয়, কেউ কয় না আপারে কবে আইনা দেবে’](https://www.prothomalo.com/bangladesh/district/vx26rse37x). Accessed 23 Nov 2026.
-- <a id="n24"></a>N24. Prothom Alo, 11 Apr 2026. [লেবাননে ইসরায়েলি হামলা ও দিপালী নিহতের ঘটনায় বাংলাদেশের নিন্দা](https://www.prothomalo.com/bangladesh/3yzjmcnw5b). Accessed 23 Nov 2026.
-- <a id="n25"></a>N25. Prothom Alo, 8 May 2026. [লেবাননে হামলায় নিহত দিপালীর মরদেহ এক মাস পর দেশে এল](https://www.prothomalo.com/bangladesh/district/9l29my32co). Accessed 23 Nov 2026.
+- <a id="n8"></a>N8. Probash Mela, 21 Sep 2026. [Embassy warns undocumented workers in Lebanon of a 15-year ban and cheating brokers](https://www.probash-mela.com/%E0%A6%B2%E0%A7%87%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A6%A8%E0%A7%87-%E0%A6%85%E0%A6%AC%E0%A7%88%E0%A6%A7-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0/). Accessed 17 Dec 2026.
+- <a id="n9"></a>N9. Prothom Alo, 6 Dec 2024. [লেবানন থেকে ফিরেছেন আরও ১০৫ বাংলাদেশি](https://www.prothomalo.com/bangladesh/zqws7xgf68). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n10"></a>N10. Prothom Alo, 18 Jan 2025. [লেবানন থেকে দেশে ফিরলেন আরও ৪৭ বাংলাদেশি](https://www.prothomalo.com/bangladesh/8s0qw09gzs). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n11"></a>N11. Prothom Alo, 11 May 2026. [লেবাননে ইসরায়েলের ড্রোন হামলায় দুই বাংলাদেশি নিহত](https://www.prothomalo.com/bangladesh/myqoac3d6c). Accessed 23 Nov 2026.
+- <a id="n12"></a>N12. Prothom Alo, 5 May 2026. [লেবাননে ইসরায়েলি হামলায় নিহত বাংলাদেশি নারী শ্রমিক দিপালীর লাশ বৃহস্পতিবার দেশে আসছে](https://www.prothomalo.com/bangladesh/district/pdoxw4ux5m). Accessed 23 Nov 2026.
+- <a id="n13"></a>N13. Asian TV, 10 Apr 2026. [Embassy tells Bangladeshis to leave 14 areas of Beirut](https://www.asiantvonline.com/news/immigrant/62437/eaaf-20260410). Accessed 17 Dec 2026.
+- <a id="n14"></a>N14. The Daily Ittefaq, 17 Apr 2026. [Embassy warning to Bangladeshis in Lebanon after the ceasefire](https://www.ittefaq.com.bd/784675/%E0%A6%B2%E0%A7%87%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A6%A8%E0%A7%87-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A6%B0%E0%A6%A4-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%A6%E0%A7%82%E0%A6%A4%E0%A6%BE%E0%A6%AC%E0%A6%BE%E2%80%8C%E0%A6%B8%E0%A7%87%E0%A6%B0). Accessed 17 Dec 2026.
+- <a id="n15"></a>N15. Dhaka Tribune, 5 Mar 2025. [Ban on sending workers to Lebanon lifted](https://www.dhakatribune.com/bangladesh/foreign-affairs/375519/ban-on-sending-workers-to-lebanon-lifted). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n16"></a>N16. Prothom Alo, 31 Oct 2024. [রাতে দেশে ফিরছেন ৫২ লেবাননপ্রবাসী](https://www.prothomalo.com/bangladesh/hzv9obu26x). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n17"></a>N17. Prothom Alo, 21 Oct 2024. [লেবানন থেকে প্রথম ধাপে দেশে ফিরলেন ৫৪ বাংলাদেশি](https://www.prothomalo.com/bangladesh/dkkws4hb3r). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n18"></a>N18. Prothom Alo, 21 Oct 2024. [স্ত্রী–সন্তানকে নিয়ে ১৫ দিন সাগরপারে খোলা আকাশের নিচে ছিলাম: লেবাননফেরত হোসাইন](https://www.prothomalo.com/bangladesh/mboqfudx9w). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n19"></a>N19. Prothom Alo, 3 Nov 2024. [লেবাননের রাজধানী বৈরুতে বিমান হামলায় বাংলাদেশি নিহত](https://www.prothomalo.com/bangladesh/rjna7sd6tb). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n20"></a>N20. Prothom Alo, 12 May 2026. [সচ্ছলতার আশায় ঋণ করে গিয়েছিলেন লেবাননে, আড়াই মাসে ফিরছেন কফিনে](https://www.prothomalo.com/bangladesh/district/nadmbwv0it). Accessed 23 Nov 2026.
+- <a id="n21"></a>N21. Probash Mela, 30 Mar 2019. [Women need pay nothing to come to Lebanon (embassy notice)](https://www.probash-mela.com/%E0%A6%B2%E0%A7%87%E0%A6%AC%E0%A6%BE%E0%A6%A8%E0%A6%A8%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%A4%E0%A7%87-%E0%A6%AE%E0%A6%B9%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A6%BE/). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n22"></a>N22. International Labour Organization, 10 Sep 2020. [Lebanon takes crucial first step towards dismantling Kafala in Lebanon](https://www.ilo.org/resource/news/lebanon-takes-crucial-first-step-towards-dismantling-kafala-lebanon). Accessed 24 Nov 2026. Possibly outdated.
+- <a id="n23"></a>N23. Norwegian Refugee Council, 2023. [Guide to Employment Rights in Lebanon](https://www.nrc.no/globalassets/pdf/guidelines/guide-to-employment-rights/lebanon-employment-rights-guide---english.pdf). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n24"></a>N24. RafiKings (YouTube), 17 Aug 2026. [লেবাননে এখন কাজের ভিসা খোলা নাকি বন্ধ? 😱 সত্যিটা জানুন | lebanon work visa update 2026.](https://www.youtube.com/watch?v=suhg8_aG6jM). Accessed 17 Dec 2026.
+- <a id="n25"></a>N25. Miras official (YouTube), 19 Jan 2024. [লেবানন: নতুন এসে কত টাকা ইনকাম করতে পারবেন ২০২৪ । Lebanon How much can newcomers earn in](https://www.youtube.com/watch?v=kJ-O5aqqqAI). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n26"></a>N26. Miras official (YouTube), 28 Apr 2024. [লেবানন দেশে (২০২৪) ফ্রি ভিসায় কি কাজ পাবেন । LEBANON-Miras Official-lebanon work permit visa](https://www.youtube.com/watch?v=qT426v-gCsY). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n27"></a>N27. Miras official (YouTube), 20 Apr 2024. [লেবানন দেশ ( ২০২৪ ) মহিলা ফ্রি ভিসা । কাজ । থাকা । খাওয়া । লেবানন মহিলাদের ভিসা](https://www.youtube.com/watch?v=YWyIXj3XV7s). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n28"></a>N28. NEWS24 (YouTube), 10 Oct 2023. [লেবাননে বাড়ছে নারী শ্রমিকের চাহিদা | Lebanon | Women Labour | News24](https://www.youtube.com/watch?v=KHdn7XO6W28). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n29"></a>N29. Jamuna TV Plus (YouTube), 16 Jan 2022. [লেবাননে আর্থিক সংকট; মানবেতর দিন কাটছে নারী প্রবাসীদের | Female Workers](https://www.youtube.com/watch?v=X0p7C7CvPFg). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n30"></a>N30. The Daily Star Bangla, 25 Jan 2024. [Microcredit service charge cap](https://bangla.thedailystar.net/news/bangladesh/news-554251). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n31"></a>N31. Probash24 (YouTube), 2 Dec 2026. [মায়ের বাড়ি বিক্রির টাকা নিয়ে লেবানন, নির্যাতনের শিকার রানু এখন হকার | Lebanon | Probash24](https://www.youtube.com/watch?v=bKxpyOicYOo). Accessed 17 Dec 2026.
+- <a id="n32"></a>N32. KAFA (enough) Violence & Exploitation. [Support center](https://kafa.org.lb/en/node/178). Accessed 17 Dec 2026. Undated: possibly outdated.
+- <a id="n33"></a>N33. KAFA (enough) Violence & Exploitation. [Exploitation and trafficking in women](https://kafa.org.lb/en/node/176). Accessed 17 Dec 2026. Undated: possibly outdated.
+- <a id="n34"></a>N34. Caritas Lebanon. [Migrants and Safe Shelters](https://caritas.org.lb/migrants-safe-shelters/). Accessed 17 Dec 2026. Undated: possibly outdated.
+- <a id="n35"></a>N35. KAFA (enough) Violence & Exploitation, Nov 2025. [Non-Payment of Wages to Migrant Domestic Workers: Between Contractual Breach and Criminal Exploitation](https://kafa.org.lb/sites/default/files/2025-11/legal-analysis-paper-on-non-payment-of-wages-to-migrant-domestic-workers-en.pdf). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n36"></a>N36. International Labour Organization, 22 Jun 2015. [ILO-funded hotline for women migrant domestic workers launched by Lebanon's Ministry of Labour](https://www.ilo.org/resource/news/ilo-funded-hotline-women-migrant-domestic-workers-launched-lebanon%E2%80%99s). Accessed 24 Nov 2026. Possibly outdated.
+- <a id="n37"></a>N37. The Daily Ittefaq, 14 May 2026. [Lebanon lets undocumented migrants go home without a fine](https://www.ittefaq.com.bd/788799/). Accessed 17 Dec 2026.
+- <a id="n38"></a>N38. L'Orient Today, 18 Jun 2025. [Foreigners free to leave Lebanon despite expired documents, says GS](https://today.lorientlejour.com/article/1465385/foreigners-free-to-leave-lebanon-despite-expired-documents-says-gs.html). Accessed 24 Nov 2026. Archived copy, Wayback Machine, 4 Aug 2025: [https://web.archive.org/web/20250804131901/https://today.lorientlejour.com/article/1465385/foreigners-free-to-leave-lebanon-despite-expired-documents-says-gs.html](https://web.archive.org/web/20250804131901/https://today.lorientlejour.com/article/1465385/foreigners-free-to-leave-lebanon-despite-expired-documents-says-gs.html). Possibly outdated.
+- <a id="n39"></a>N39. Prothom Alo, 29 Jun 2024. [লেবাননে প্রবাসী বাংলাদেশিরা পেলেন বিনা মূল্যে স্বাস্থ্যসেবা](https://nagorik.prothomalo.com/durporobash/sai5l3bc1r). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n40"></a>N40. Prothom Alo, 2 Jan 2024. [লেবাননে জাতীয় প্রবাসী দিবস পালিত](https://nagorik.prothomalo.com/durporobash/8isxerrepk). Accessed 23 Nov 2026. Possibly outdated.
+- <a id="n41"></a>N41. Prothom Alo, 12 Apr 2026. [‘সবাই সান্ত্বনা দেয়, কেউ কয় না আপারে কবে আইনা দেবে’](https://www.prothomalo.com/bangladesh/district/vx26rse37x). Accessed 23 Nov 2026.
+- <a id="n42"></a>N42. Prothom Alo, 11 Apr 2026. [লেবাননে ইসরায়েলি হামলা ও দিপালী নিহতের ঘটনায় বাংলাদেশের নিন্দা](https://www.prothomalo.com/bangladesh/3yzjmcnw5b). Accessed 23 Nov 2026.
+- <a id="n43"></a>N43. Prothom Alo, 8 May 2026. [লেবাননে হামলায় নিহত দিপালীর মরদেহ এক মাস পর দেশে এল](https://www.prothomalo.com/bangladesh/district/9l29my32co). Accessed 23 Nov 2026.

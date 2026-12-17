@@ -1,0 +1,436 @@
+
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8">
+    <meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0' name='viewport' />
+    <!--Enable Responsive-->
+    <link rel="stylesheet" type="text/css" href="/css/uikit.min.css" />
+    <link rel="stylesheet" type="text/css" href="/css/style-en.css" />
+    <link rel="stylesheet" type="text/css" href="/css/responsive.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+    <!-- Le HTML5 shim, for IE6-8 support of HTML5 elements -->
+    <!--[if lt IE 9]>-->
+    <!--<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>-->
+    <!--<![endif]-->
+    <!--<script type="text/javascript" src="js/jquery.3.4.1.min.js"></script>-->
+    <script src="/scripts/jquery.3.6.min.js"></script>
+    <script type="text/javascript" src="/scripts/timer_en.js"></script>
+    <script type="text/javascript" src="/scripts/jquery.marquee.min.js"></script>
+    <script type="text/javascript" src="/scripts/uikit.min.js"></script>
+    <script type="text/javascript" src="/scripts/uikit-icons.min.js"></script>
+   <script type="text/javascript" src="/scripts/jwplayer/jwplayer.js"></script>
+	<script type="text/javascript">	    jwplayer.key = "5qMQ1qMprX8KZ79H695ZPnH4X4zDHiI0rCXt1g==";</script>
+	<script>
+	    (function(i, s, o, g, r, a, m) {
+	        i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function() {
+	            (i[r].q = i[r].q || []).push(arguments)
+	        }, i[r].l = 1 * new Date(); a = s.createElement(o),
+  m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+	    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+
+	    ga('create', 'UA-57954684-1', 'auto');
+	    ga('send', 'pageview');
+
+    </script>
+    <script type="text/javascript">
+        goforit();
+    </script>
+    <script type="text/javascript">
+        function Trim(text) {
+            return text1 = (text || "").replace(/^\s+|\s+$/g, "");
+            //return encodeURI(text1);
+        }
+        function CheckValue(o) {
+            if (Trim(o) == 'Search' || Trim(o) == '') {
+                return false;
+            }
+            else {
+                return true;
+            }
+        }
+        (function ($) {
+            $(document).ready(function () {
+                $('#btnSearchDefault').click(function () {
+                    var str = $('#txtSearchDefault').val().ReplaceAll("'", "’");
+                    //var str1 = encodeURI(str);
+                    if (CheckValue(str) == true) {
+                        var l = window.location = '/EN/search.aspx?search='.concat(str);
+                        window.location.href = l;
+                    }
+                });
+                $('#btnSearchDefaultMobile').click(function () {
+                    var str = $('#txtSearchDefaultMobile').val().ReplaceAll("'", "’");;
+                    //var str1 = encodeURI(str);
+                    if (CheckValue(str) == true) {
+                        var l = window.location = '/EN/search.aspx?search='.concat(str);
+                        window.location.href = l;
+                    }
+                });
+
+                $('#txtSearchDefault').keypress(function (event) {
+                    var keycode = (event.keyCode ? event.keyCode : event.which);
+                    if (keycode == '13') {
+                        var str = $('#txtSearchDefault').val().ReplaceAll("'", "’");;
+                        //var str1 = encodeURI(str);
+                        if (CheckValue(str) == true) {
+                            var l = window.location = '/EN/search.aspx?search='.concat(str);
+                            window.location.href = l;
+                        }
+                    }
+
+                });
+            });
+        })(jQuery);
+        String.prototype.ReplaceAll = function (stringToFind, stringToReplace) {
+            var temp = this;
+            var index = temp.indexOf(stringToFind);
+            while (index != -1) {
+                temp = temp.replace(stringToFind, stringToReplace);
+                index = temp.indexOf(stringToFind);
+            }
+            return temp;
+        }
+    </script>
+    
+    <title>Laos, Bangladesh establish foreign office consultations </title>
+    <meta name="Description" content="A signing ceremony was held at the Embassy of Bangladesh to Laos, based in Hanoi, Vietnam, for a Memorandum of Understanding (MoU) on the establishment of Foreign Office Consultations (FOC) between the Ministries of Foreign Affairs of the Lao PDR and the People’s Republic of Bangladesh.">
+    <meta property="og:url" content="https://kpl.gov.la/detail.aspx?id=93061" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Laos, Bangladesh establish foreign office consultations " />
+    <meta property="og:description" content="A signing ceremony was held at the Embassy of Bangladesh to Laos, based in Hanoi, Vietnam, for a Memorandum of Understanding (MoU) on the establishment of Foreign Office Consultations (FOC) between the Ministries of Foreign Affairs of the Lao PDR and the People’s Republic of Bangladesh." />
+    <meta property="og:image" content="https://kpl.gov.la/Media/Upload/News/Hot/2025/08/07/ab49424e-5565-4811-9b3e-76521f7b7ae9.jpg" />
+
+
+</head>
+
+<body>
+
+    <header id="header">
+        <!-- Header -->
+        <section class="uk-visible@s m-banner">
+            <h1 class="uk-hidden">Lao News Agency</h1>
+            <a href="/EN">
+                <img src="/images/banner-en.jpg" class="m-banner" alt="Lao News agency" uk-img></a>
+            <div class="uk-container ">
+                <div class="uk-flex uk-flex-between m-container uk-position-top m-border-bottom">
+                    <ul class="uk-navbar-nav m-padding-first-child-left">
+                        <!--<li><a class="uk-navbar-toggle m-height" href="#nav-offcanvas" uk-toggle="">
+                        <span uk-navbar-toggle-icon></span>
+                    </a></li>-->
+                        <li><a href="/" class="m-height">ພາສາລາວ</a></li>
+                        <li><a href="/En" class="m-height uk-text-warning">English</a></li>
+                        <li><a href="/Fr" class="m-height">Français</a></li>
+                    </ul>
+                    <div class="uk-navbar-nav">
+                        <div class="m-text-white m-clock">
+                            
+                            <span id="clock"></span>
+
+                        </div>
+                        <div class="uk-margin-small">
+                            <div class="uk-search uk-search-default m-search-form">
+                                <a style="cursor: pointer" class="uk-search-icon-flip" uk-search-icon id="btnSearchDefault"></a>
+                                <input class="uk-search-input uk-text-small" type="search" placeholder="Search..." id="txtSearchDefault">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section class="top-hd" uk-sticky="animation: uk-animation-slide-top; bottom: #footer">
+            <div class="uk-position-relative">
+                <div class="top-hd-left uk-position-left uk-flex uk-flex-middle uk-width-auto">
+                    <a class="uk-navbar-toggle uk-padding-remove-left" href="#nav-offcanvas" uk-toggle="">
+                        <span uk-navbar-toggle-icon></span>
+                    </a>
+                </div>
+                <div class="uk-container">
+                    <nav class="nav-hd uk-visible@m" uk-navbar="">
+                        <ul class="uk-navbar-nav">
+                            <li class="uk-active"><a href="/EN"><span uk-icon="home"></span></a></li>
+                            <li><a href='#' class='uk-text-uppercase'>Politics<span class='m-margin-small-left' uk-icon='icon: chevron-down; ratio: 0.7'></span></a><div class='uk-navbar-dropdown uk-margin-remove-top uk-padding-small'><ul class='uk-nav uk-navbar-dropdown-nav'><li><a href = '/En/Page/Politic/partyx.aspx'>Party Congress X</a></li><li><a href = '/En/Page/Politic/laonationalassemblyVIII.aspx'>Lao National Assembly</a></li><li><a href = '/En/Page/Politic/governmentVIII.aspx'>Government</a></li></ul></div></li><li><a href='#' class='uk-text-uppercase'>News<span class='m-margin-small-left' uk-icon='icon: chevron-down; ratio: 0.7'></span></a><div class='uk-navbar-dropdown uk-margin-remove-top uk-padding-small'><ul class='uk-nav uk-navbar-dropdown-nav'><li><a href = '/En/News.aspx?cat=9'>Politics</a></li><li><a href = '/En/News.aspx?cat=10'>Economics</a></li><li><a href = '/En/News.aspx?cat=11'>Education</a></li><li><a href = '/En/News.aspx?cat=12'>Tourism</a></li><li><a href = '/En/News.aspx?cat=13'>General</a></li><li><a href = '/En/News.aspx?cat=31'>World News</a></li><li><a href = '/En/News.aspx?cat=23'>Sports</a></li><li><a href = '/En/News.aspx?cat=34'>ASEAN</a></li></ul></div></li><li><a href='/En/Newspaper.aspx'>Newspaper</a></li><li><a href='/En/Page/OtherLink/OtherLink.aspx'>Others Link</a></li><li><a href='#' class='uk-text-uppercase'>About Us<span class='m-margin-small-left' uk-icon='icon: chevron-down; ratio: 0.7'></span></a><div class='uk-navbar-dropdown uk-margin-remove-top uk-padding-small'><ul class='uk-nav uk-navbar-dropdown-nav'><li><a href = '/En/Page/AboutUs/AboutUs1.aspx'>Background</a></li><li><a href = '/En/Page/AboutUs/AdministrationStructure.aspx 	'>Administration Structure</a></li></ul></div></li><li><a href='/En/Page/ContactUs/ContactUs.aspx'>Contact Us</a></li>
+                        </ul>
+                    </nav>
+                    <div class="logo-hd-mobile uk-hidden@s">
+                        <a href="/">
+                            <img src="/images/logo.png"></a>
+                    </div>
+                </div>
+                <div class="top-hd-right uk-position-right uk-flex uk-flex-middle uk-width-auto">
+                    <ul class="list-control-hd uk-visible@m">
+                        <li class="uk-margin-small-left"><a href="https://www.facebook.com/LaoNewsAgency/"><span uk-icon="facebook"></span></a></li>
+                        <li class="uk-margin-small-left"><a href="https://www.youtube.com/@laonewsagencykpl4951"><span uk-icon="youtube"></span></a></li>
+                    </ul>
+                    <div class="search-hd uk-inline uk-hidden@s">
+                        <button class="uk-button" type="button">
+                            <span class="icon-search m-text-white" uk-search-icon></span>
+                        </button>
+                        <div uk-drop="mode: click; pos: left-center; animation: uk-animation-slide-right-small;">
+                            <div class="uk-card uk-card-default">
+                                <div class="uk-search uk-search-default">
+                                    <a class="uk-search-icon-flip" href="" uk-search-icon="" id="btnSearchDefaultMobile"></a>
+                                    <input class="uk-search-input" type="search" placeholder="ຄົ້ນຫາ" id="txtSearchDefaultMobile">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </header>
+    <!-- End header -->
+
+    <form method="post" action="./detail.aspx?id=93061" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="vt2Gx4+N50MaaM7SlSj83MHQnLfvzc6ioMmf4iul5m02Fho+8ElNOHiuw+wCmC+8B8okYRxEp/OZylb2pWiiAsvSqktSL6OMT/1Eo3wWwso=" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="680E1405" />
+</div>
+        <div class="uk-container m-dynamic-page">
+            
+    <main id="main">
+        <!-- Main -->
+        <article class="uk-container">
+            <section class="row-main">
+                <div class="inner-main">
+                    <div uk-grid="">
+                        <div class="uk-width-expand@m uk-width-1-1">
+                            <article class="content-main">
+                                <section class="row-main">
+                                    <div class="m-breadcrumb-cate">
+                                        <ul class="m-breadcrumb-1">
+                                            <li><a href="/">ຫນ້າທຳອິດ</a></li>
+                                            <i class="bi bi-chevron-right"></i>
+                                            <li><a href="/news.aspx?cat=9">Politics</a></li>
+                                        </ul>
+                                        
+                                    </div>
+                                    <div class="post-entry">
+                                        <div class="post-top-entry">
+                                            <h1>Laos, Bangladesh establish foreign office consultations </h1>
+                                            <div uk-grid="">
+                                                <div class="uk-width-expand@m uk-width-1-1">
+                                                    <span class="post-time uk-text-muted">07/08/2025 15:53</span>
+                                                </div>
+                                                <div class="uk-width-auto@m uk-width-1-1">
+
+                                                    <span><a href="mailto:domnews@kpl.gov.la" class="uk-text-muted"><i class="bi bi-envelope uk-margin-small-right"></i>Email</a></span>
+                                                    <span><a href="javascript:window.print()" class="uk-text-muted"><i class="bi bi-printer uk-margin-small-right"></i>Print</a></span>
+                                                    <span class="uk-text-muted"><i class="bi bi-eye uk-margin-small-right"></i>3415</span>
+
+                                                    <div class="fb-like uk-float-right" data-href="https://kpl.gov.la/detail.aspx?id=93061"
+                                                        data-width=""
+                                                        data-layout="button"
+                                                        data-action="like"
+                                                        data-size="small"
+                                                        data-share="true">
+                                                    </div>
+                                                    
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="post-mid-entry">
+                                            <div uk-grid="">
+                                                <div class="uk-width-auto uk-visible@s uk-margin-small-right">
+                                                    <div class="post-share">
+                                                        <ul uk-sticky="offset: 200; bottom: #end-post-share" class="kpl-control-post">
+
+                                                            <li><a class="uk-text-muted uk-margin-small-bottom" href="mailto:domnews@kpl.gov.la" target="_self" rel="noopener" uk-tooltip="Email" title="" aria-expanded="false"><i class="bi bi-envelope-fill"></i></a></li>
+                                                            <li><a class="uk-text-muted uk-margin-small-bottom" href="javascript:window.print()" target="_blank" uk-tooltip="Print" title="" aria-expanded="false"><i class="bi bi-printer-fill"></i></a></li>
+                                                            <li>
+                                                                <div class="fb-like" data-href="https://kpl.gov.la/detail.aspx?id=93061"
+                                                                    data-width=""
+                                                                    data-layout="box_count"
+                                                                    data-action="like" data-size="small" data-share="true">
+                                                                </div>
+
+                                                            </li>
+                                                            
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="uk-width-expand">
+                                                    <div class="post-ct-entry">
+                                                        <div class="post-summary">
+                                                            <span>KPL</span>
+                                                            A signing ceremony was held at the Embassy of Bangladesh to Laos, based in Hanoi, Vietnam, for a Memorandum of Understanding (MoU) on the establishment of Foreign Office Consultations (FOC) between the Ministries of Foreign Affairs of the Lao PDR and the People’s Republic of Bangladesh.
+                                                        </div>
+                                                        
+                                                        <p style="text-indent:0in;text-align:center;"><img alt="" src="https://kpl.gov.la/Media/Upload/News/Thumb/2025/08/07/528643002_1248133834007587_1781673423623415361_n.jpg" /><br /></p><p style="text-indent:0in;text-align:justify;"><span style="font-size:12.0pt;font-family:'Times New Roman','serif';">(KPL) A signing ceremony was held at the Embassy of Bangladesh to Laos, based in Hanoi, Vietnam, for a Memorandum of Understanding (MoU) on the establishment of Foreign Office Consultations (FOC) between the Ministries of Foreign Affairs of the Lao PDR and the People&rsquo;s Republic of Bangladesh.</span></p><p style="text-align:justify;"><span style="font-size:12.0pt;font-family:'Times New Roman','serif';">The MoU was signed by Mrs. Khamphao Eunthavanh, Lao Ambassador to Vietnam, and Mr. Md. Lutfor Rahman, Bangladeshi Ambassador to the Lao PDR, with diplomatic staff from both embassies witnessing the event.</span></p><p style="text-align:justify;"><span style="font-size:12.0pt;font-family:'Times New Roman','serif';">The signing of this MoU strengthens the foundation of friendly relations between the two foreign ministries. It aims to promote and enhance bilateral cooperation in various mutually beneficial areas, particularly political, economic, and social domains. </span></p><p style="text-align:justify;"><span style="font-size:12.0pt;font-family:'Times New Roman','serif';">It also establishes a mechanism for regular high-level consultations, reinforcing the shared vision of both countries to build a prosperous future together.</span></p><p style="text-align:justify;"><span style="font-size:12.0pt;font-family:'Times New Roman','serif';">Both sides expressed confidence that the MoU will contribute significantly to regional stability, development, and foster mutual understanding and solidarity between the Lao PDR and Bangladesh.</span></p><p style="text-align:justify;"><span style="font-size:12.0pt;font-family:'Times New Roman','serif';">The MoU will also serve as a platform for experience sharing, lesson learning, and exchange of views on regional and international issues of common interest. Moreover, it will act as a framework for future cooperation between the two countries.</span></p><p style="text-align:justify;"><span style="font-size:12.0pt;font-family:'Times New Roman','serif';">The Lao PDR and Bangladesh have enjoyed 37 years of diplomatic relations since 1988. Over the years, their partnership has steadily grown, with ongoing mutual support. In 2013, the two countries signed a visa exemption agreement for diplomatic and official passport holders.</span></p>
+                                                        <h5 class="uk-float-right">KPL</h5>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div id="end-post-share"></div>
+                                        <div class="post-related-list">
+                                            <h2 class="news-menu-cate">
+                                                <a href="#">ຂ່າວອື່ນໆ</a>
+                                            </h2>
+                                            <ul class="news-story">
+                                                <ul><li><span class='thumb-img thumb-img-3 uk-inline-clip uk-transition-toggle' tabindex='0'><a href = 'detail.aspx?id=112378'><img class='uk-transition-scale-up uk-transition-opaque' src='https://kpl.gov.la/Media/Upload/News/Small/2026/12/16/Ausand Lao 2.jpg' alt='Presidential Office Head Bids Farewell to Australian Ambassador'></a></span><a class='news-cate-story' href='/news.aspx?cat='9>Politics</a><h3><a href = 'detail.aspx?id=112378'>Presidential Office Head Bids Farewell to Australian Ambassador</a></h3><p class='uk-text-small uk-text-muted uk-margin-small'>12/16/2026 8:14:37 AM</p><p class='uk-margin-small'>Head of the Presidential Office Phongsamouth Anlavan received a farewell call from Australian Ambassador to Laos Megan Jones on December 15, marking the completion of her diplomatic tenure in the Lao PDR.</p></li><li><span class='thumb-img thumb-img-3 uk-inline-clip uk-transition-toggle' tabindex='0'><a href = 'detail.aspx?id=112377'><img class='uk-transition-scale-up uk-transition-opaque' src='https://kpl.gov.la/Media/Upload/News/Small/2026/12/16/Mr Sonexay meeting.jpg' alt='National Assembly President Meets Vietnamese Supreme People’s Court Chief Justice'></a></span><a class='news-cate-story' href='/news.aspx?cat='9>Politics</a><h3><a href = 'detail.aspx?id=112377'>National Assembly President Meets Vietnamese Supreme People’s Court Chief Justice</a></h3><p class='uk-text-small uk-text-muted uk-margin-small'>12/16/2026 8:10:54 AM</p><p class='uk-margin-small'>National Assembly President Sonexay Siphandone received a courtesy call from Nguyen Van Quang, Chief Justice of the Supreme People’s Court of Vietnam, in Vientiane on December 14, reaffirming the commitment of Laos and Vietnam to strengthening judicial cooperation and bilateral ties.</p></li><li><span class='thumb-img thumb-img-3 uk-inline-clip uk-transition-toggle' tabindex='0'><a href = 'detail.aspx?id=112349'><img class='uk-transition-scale-up uk-transition-opaque' src='https://kpl.gov.la/Media/Upload/News/Small/2026/12/15/Pre Thongloun meeting.jpg' alt='Lao Party Central Committee Adopts Two Draft Resolutions at Fourth Plenary Session'></a></span><a class='news-cate-story' href='/news.aspx?cat='9>Politics</a><h3><a href = 'detail.aspx?id=112349'>Lao Party Central Committee Adopts Two Draft Resolutions at Fourth Plenary Session</a></h3><p class='uk-text-small uk-text-muted uk-margin-small'>12/15/2026 10:00:27 AM</p><p class='uk-margin-small'>The Fourth Plenary Session of the 12th Party Central Committee opened on December 14, 2026, under the chairmanship of Thongloun Sisoulith, General Secretary of the Party Central Committee and President of the Lao PDR.</p></li><li><span class='thumb-img thumb-img-3 uk-inline-clip uk-transition-toggle' tabindex='0'><a href = 'detail.aspx?id=112348'><img class='uk-transition-scale-up uk-transition-opaque' src='https://kpl.gov.la/Media/Upload/News/Small/2026/12/15/Lao Viet 2 pp.jpg' alt='Laos and Vietnam Strengthen Cooperation Between Supreme People’s Courts'></a></span><a class='news-cate-story' href='/news.aspx?cat='9>Politics</a><h3><a href = 'detail.aspx?id=112348'>Laos and Vietnam Strengthen Cooperation Between Supreme People’s Courts</a></h3><p class='uk-text-small uk-text-muted uk-margin-small'>12/15/2026 9:57:33 AM</p><p class='uk-margin-small'>The Supreme People’s Courts of Laos and Vietnam have agreed to strengthen bilateral cooperation in judicial affairs, with a new two-year cooperation plan for 2027–2028 aimed at improving legal systems, judicial administration and professional capacity.</p></li><li><span class='thumb-img thumb-img-3 uk-inline-clip uk-transition-toggle' tabindex='0'><a href = 'detail.aspx?id=112325'><img class='uk-transition-scale-up uk-transition-opaque' src='https://kpl.gov.la/Media/Upload/News/Small/2026/12/14/Mr Khamlieng 1.jpg' alt='Kaysone Phomvihane National Defense Academy Marks 30 Years of Service'></a></span><a class='news-cate-story' href='/news.aspx?cat='9>Politics</a><h3><a href = 'detail.aspx?id=112325'>Kaysone Phomvihane National Defense Academy Marks 30 Years of Service</a></h3><p class='uk-text-small uk-text-muted uk-margin-small'>12/14/2026 9:59:01 AM</p><p class='uk-margin-small'>The Kaysone Phomvihane National Defense Academy celebrated its 30th anniversary on December 13, marking three decades of training military officers and strengthening the capabilities of the Lao People&rsquo;s Army.</p></li></ul>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </section>
+                            </article>
+                            
+                        </div>
+                        <div class="uk-width-auto@m uk-width-1-1">
+                            <aside class="sidebar-main uk-margin-medium-top">
+                                <article class="row-sidebar">
+                                    <div class="box-widget">
+                                        <h2 class="tt-box tt-box-1 ">ຂ່າວ</h2>
+                                        <ul class="block-news-nb color-links">
+                                            <li><a href = 'detail.aspx?id=112433'>R. Korea&rsquo;s parental leave takers hit record high in 2025</a><p class='uk-text-small uk-text-muted uk-margin-small'>17/12/2026 16:26</p></li><li><a href = 'detail.aspx?id=112432'>Thailand holds royal cremation ceremony for Queen Mother Sirikit</a><p class='uk-text-small uk-text-muted uk-margin-small'>17/12/2026 16:19</p></li><li><a href = 'detail.aspx?id=112431'>Free Cleft Lip and Palate Surgery Programme to Be Held at Mahosot Hospital in January 2027</a><p class='uk-text-small uk-text-muted uk-margin-small'>17/12/2026 15:51</p></li><li><a href = 'detail.aspx?id=112430'>Youth Diplomats from Kalradia Forge New Educational Ties at Lao National Day Reception in Moscow</a><p class='uk-text-small uk-text-muted uk-margin-small'>17/12/2026 15:09</p></li><li><a href = 'detail.aspx?id=112429'>Luang Prabang to Launch 12 Signature Fragrances Inspired by Lao Culture to Boost Tourism Souvenir Industry</a><p class='uk-text-small uk-text-muted uk-margin-small'>17/12/2026 13:09</p></li>
+                                        </ul>
+                                    </div>
+                                </article>
+                                <article class="row-sidebar">
+                                    <div class="news-block-sdb">
+                                        <h3><a class="m-text-white" href="/Newspaper.aspx">ຫນ້ັງສືພິມ<span class="m-icon-right"><i class="bi bi-circle-fill"></i></span></a></h3>
+                                        <div class="uk-margin-small-top">
+                                            <a href="https://kpl.gov.la/Media/Upload/Newspaper/en/2018/07/2960/html5">
+                                                <img src="https://kpl.gov.la/Media/Upload/Newspaper/en/2018/07/2960/files/assets/cover/1.jpg" class="uk-margin-auto uk-width-expand" alt="ຫນ້ັງສືພິມ" uk-img></a>
+                                        </div>
+                                    </div>
+                                </article>
+                                
+<article class="row-sidebar">
+    <div class="news-block-sdb">
+        <h3>MOST VIEWED<span class="m-icon-right"><i class="bi bi-circle-fill"></i></span></h3>
+        <ul class="m-sidebar-list color-links">
+            <li><a href='detail.aspx?id=112301' >Rong’an Kumquats Grow into a Billion-Yuan Industry, Expanding into Overseas Markets</a></li><li><a href='detail.aspx?id=112299' >Lao President Receives Singapore Parliament Speaker</a></li><li><a href='detail.aspx?id=112311' >Laos–China Railway Marks Five Years of Operations, Sets New Priorities for Self-Management</a></li><li><a href='detail.aspx?id=112298' >Laos, Singapore Strengthen Parliamentary Cooperation</a></li><li><a href='detail.aspx?id=112300' >Laos, Thailand Strengthen Joint Water Rescue Preparedness</a></li>
+        </ul>
+    </div>
+</article>
+                            </aside>
+                            <div class="fb-page" data-href="https://www.facebook.com/LaoNewsAgency" data-tabs="timeline" data-width="" data-height="" data-small-header="false" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="true"><blockquote cite="https://www.facebook.com/LaoNewsAgency" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/LaoNewsAgency">ຂ່າວ KPL Laos News</a></blockquote></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </article>
+    </main>
+    <!-- End main -->
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v14.0" nonce="UElLSbMU"></script>
+
+        </div>
+    </form>
+
+
+    <footer id="footer">
+        <!-- Footer -->
+        <section class="row-main uk-visible@m">
+            <div class="uk-container">
+                <marquee onmouseout="this.start();" behavior="scroll" truespeed="truespeed" onmouseover="this.stop();" scrollamount="1" scrolldelay="10" direction="left">
+                    <article class="partner-footer">
+                        <ul>
+                            <li><a href='https://vnanet.vn' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/vna.jpg' uk-tooltip='Vietnam News Agency'></a></li><li><a href='https://vietnam.vnanet.vn' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/6.jpg' uk-tooltip='Vietnam.vnanet.vn'></a></li><li><a href='https://vietnam.vnanet.vn' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/vc.jpg' uk-tooltip='Vietnamplus'></a></li><li><a href='http://www.xinhua.org/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/xinhua.jpg' uk-tooltip='XinHua'></a></li><li><a href='http://laos.cri.cn/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/cri.jpg' uk-tooltip='CRI'></a></li><li><a href='https://tass.com/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/60.jpg' uk-tooltip='Tass'></a></li><li><a href='https://www.prensa-latina.cu/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/cb60.jpg' uk-tooltip='https://www.prensa-latina.cu/'></a></li><li><a href='http://www.kcna.kp/kp' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/krr.jpg' uk-tooltip='https://www.prensa-latina.cu/'></a></li><li><a href='http://www.oananews.org/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/oana.jpg' uk-tooltip='http://www.oananews.org/'></a></li><li><a href='http://www.pasaxon.org.la/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/pasaxon.jpg' uk-tooltip='http://www.pasaxon.org.la/'></a></li><li><a href='https://www.vientianetimes.org.la/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/laopress.jpg' uk-tooltip='https://www.vientianetimes.org.la/'></a></li><li><a href='http://www.vientianemai.net/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/11.jpg' uk-tooltip='http://www.vientianemai.net/'></a></li><li><a href='https://lnr.org.la/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/08.jpg' uk-tooltip='https://lnr.org.la/'></a></li><li><a href='http://www.kongthap.gov.la/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/09.jpg' uk-tooltip='http://www.kongthap.gov.la/'></a></li><li><a href='http://www.mpdf.org/' target='_blank'><img src='https://kpl.gov.la/Media/Upload/ADV/footer-logo/2022/11/24/10.jpg' uk-tooltip='http://www.mpdf.org/'></a></li><li><a href='https://laoschairmanship2024.gov.la/' target='_blank'><img src='https://kpl.gov.la' uk-tooltip='official lao asean 2024'></a></li><li><a href='' target='_blank'><img src='https://kpl.gov.la' uk-tooltip='test'></a></li>
+
+                        </ul>
+                    </article>
+                </marquee>
+
+            </div>
+        </section>
+        <section class="row-main">
+            <div class="m-nav-footer uk-visible@s">
+                <nav class="uk-navbar-container" uk-navbar>
+                    <div class="uk-navbar-center">
+                        <div class="uk-navbar-center">
+                            <ul class="uk-navbar-nav">
+                                <li><a href="/"><span uk-icon="home"></span></a></li>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">General</a></li>
+                                <li><a href="#">Legal Documents</a></li>
+                                <li><a href="#">Leader & Officials</a></li>
+                                <li><a href="#">Culture</a></li>
+                                <li><a href="#">Tourism</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <div class="info-footer">
+                <div class="uk-container uk-margin-auto uk-text-center m-text-white">
+                    <p><b>Copyright &copy 2014 by Lao News Agency</b></p>
+                    <p>Khaosan Pathet Lao (KPL) - 80 Setthathirath rd, Vientiane, Lao PDR -Tel (856-21) 21 5402, 25 1090- fax 21 2446</p>
+                </div>
+            </div>
+        </section>
+    </footer>
+    <!-- End footer -->
+
+
+    <div id="nav-offcanvas" uk-offcanvas="mode: slide">
+        <!-- This is the off-canvas -->
+
+        <div class="uk-offcanvas-bar">
+            <button class="uk-offcanvas-close uk-text-warning" type="button" uk-close></button>
+            .
+            <div class="uk-flex uk-flex-center uk-margin-small-bottom uk-hidden@s">
+                <a href="/" class="uk-margin-small-right m-text-dark uk-text-small">ພາສາລາວ</a>
+                <a href="/En" class="uk-margin-small-right uk-text-warning uk-text-small">English</a>
+                <a href="/Fr" class="uk-margin-small-right m-text-dark uk-text-small">Français</a>
+            </div>
+            <nav>
+                <ul uk-accordion>
+                    <li>
+                        <a class="uk-accordion-title-canvas" href="/EN">Home</a>
+                        <span class="uk-accordion-title uk-accordion-title-none"></span>
+                    </li>
+                    <li><a class='uk-accordion-title-canvas' href='#'>Politics</a><span class='uk-accordion-title'></span><div class='uk-accordion-content'><ul><li><a href = '/En/Page/Politic/partyx.aspx'>Party Congress X</a></li><li><a href = '/En/Page/Politic/laonationalassemblyVIII.aspx'>Lao National Assembly</a></li><li><a href = '/En/Page/Politic/governmentVIII.aspx'>Government</a></li></ul></div></li><li><a class='uk-accordion-title-canvas' href='/En/News.aspx'>News</a><span class='uk-accordion-title'></span><div class='uk-accordion-content'><ul><li><a href = '/En/News.aspx?cat=9'>Politics</a></li><li><a href = '/En/News.aspx?cat=10'>Economics</a></li><li><a href = '/En/News.aspx?cat=11'>Education</a></li><li><a href = '/En/News.aspx?cat=12'>Tourism</a></li><li><a href = '/En/News.aspx?cat=13'>General</a></li><li><a href = '/En/News.aspx?cat=31'>World News</a></li><li><a href = '/En/News.aspx?cat=23'>Sports</a></li><li><a href = '/En/News.aspx?cat=34'>ASEAN</a></li></ul></div></li><li><a class='uk-accordion-title-canvas' href='/En/Newspaper.aspx'>Newspaper</a><span class='uk-accordion-title uk-accordion-title-none'></span></li><li><a class='uk-accordion-title-canvas' href='/En/Page/OtherLink/OtherLink.aspx'>Others Link</a><span class='uk-accordion-title uk-accordion-title-none'></span></li><li><a class='uk-accordion-title-canvas' href='#'>About Us</a><span class='uk-accordion-title'></span><div class='uk-accordion-content'><ul><li><a href = '/En/Page/AboutUs/AboutUs1.aspx'>Background</a></li><li><a href = '/En/Page/AboutUs/AdministrationStructure.aspx 	'>Administration Structure</a></li></ul></div></li><li><a class='uk-accordion-title-canvas' href='/En/Page/ContactUs/ContactUs.aspx'>Contact Us</a><span class='uk-accordion-title uk-accordion-title-none'></span></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <!-- End off-canvas -->
+
+    <div class="kpl-totop uk-position-fixed uk-position-small uk-position-bottom-right">
+        <a class="scrollup-icon" href="#header" uk-scroll=""><i class="bi bi-arrow-bar-up"></i>
+            <br />
+            <span class="uk-visible@m">Top</span></a>
+    </div>
+
+    <script type="text/javascript">
+        //<![CDATA[
+        // --------------- Top Top --------------- //
+        $(function () {
+            $(window).scroll(function () {
+                if ($(this).scrollTop() > 500) {
+                    $('.scrollup-icon').fadeIn();
+                } else {
+                    $('.scrollup-icon').fadeOut();
+                }
+            });
+        });
+
+        // --------------- Marquee --------------- //
+        $('.slogan-hd').marquee({
+            //speed in milliseconds of the marquee
+            duration: 20000,
+            //gap in pixels between the tickers
+            gap: 30,
+            //time in milliseconds before the marquee will start animating
+            delayBeforeStart: 0,
+            //'left' or 'right'
+            direction: 'left',
+            //true or false - should the marquee be duplicated to show an effect of continues flow
+            duplicated: true
+        });
+    //]]>
+    </script>
+</body>
+</html>

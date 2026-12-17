@@ -77,6 +77,8 @@ The reporting covers the 2024 war and evacuation (registration with the embassy,
 - OL0094 (2021 contract attestation fee): superseded by OL0049.
 
 ### Pages we could not download
+- https://www.bd-pratidin.com/probash-potro/2026/04/17/1239919 (403, 17 December 2026): the Embassy's notice of 16 April 2026. Ittefaq carries the same notice (YT0047).
+- https://armlebanon.org/ (406, 17 December 2026): the Anti-Racism Movement's contact details, so it is not listed under Contacts.
 - https://www.labor.gov.lb/ (and every live page on it): Cloudflare 403. Should prove the current clearance-certificate fee and the domestic-worker complaint route. Saved from Wayback: FAQ and complaints only. Suggested names: mol-clearance-certificate, mol-domestic-worker-complaint.
 - https://mofa.portal.gov.bd/site/page/2914cb0c-50ca-4c0d-be0e-f7bf49438ac9 (Ministry of Foreign Affairs list of missions): connection failed. Should give the embassy's street address and phones. Suggested name: mofa-missions-list.
 - https://dailynewnation.com/guidelines-for-irregular-workers-in-lebanon: bot wall (Anubis); saved file holds only the challenge page and is not used. It reportedly quotes an embassy statement that irregular workers must get an exit visa from GS after paying service charges and fines.

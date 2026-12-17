@@ -2,13 +2,13 @@
 
 How Bangladeshis go to the United States, visa by visa, as of November 2026. A raised number such as 3 is an official source; N3 is a news, NGO (non-governmental organisation), research or guide source, listed under "Needs an official source"; a year, like N3 (2022), marks a source older than 2025. Built from Prothom Alo reporting and from US and Bangladesh government sources. "Need to know" marks a point no source has yet confirmed.
 
-USD is the US dollar; Tk is the Bangladeshi taka (1 lakh is Tk 100,000; 1 crore is 100 lakh). Prothom Alo converted at USD 1 = Tk 122.31 in January 2026 [XU0060].
+USD is the US dollar; Tk is the Bangladeshi taka (1 lakh is Tk 100,000; 1 crore is 100 lakh). USD 1 was about Tk 124.65 at Bangladesh Bank on 11 November 2026; Prothom Alo converted at Tk 122.31 in January 2026 [YT0051, XU0060].
 
 ## Background
 
 ### In one minute
 
-Bangladeshis go to the United States as students, exchange scholars, visitors, family immigrants, or irregularly overland from South America [XU0013, XU0007, XU0093, XU0112]. More than 17,000 Bangladeshi students were in US higher education in 2023-24, a record [XU0013]. A Bangladeshi found eligible for a business or tourist visa must post a bond of up to USD 20,000 before the visa is issued, and may enter and leave only through commercial airports; the bond rule began for Bangladesh on 21 January 2026 and was made permanent on 3 August 2026 [OU0001, OU0022, OU0003, OU0009]. From 21 January to 21 August 2026 the US issued no immigrant (green card) visas to Bangladeshis; a court order ended that pause [OU0026]. Brokers in Bangladesh sell the irregular route through Brazil and Mexico, and in one case a young man paid a broker ring Tk 25 lakh and never left [XU0114, XU0112, XU0045]. People without valid papers are being sent back: about 500 by March 2026, with about 5,000 more in process [XU0099]. USCIS (US Citizenship and Immigration Services, which decides immigration applications) put all asylum decisions on hold in late 2025 until a court ordered normal processing in August 2026, and the US had revoked more than 300,000 visas of all kinds by October 2026 [XU0187, OU0091, XU0213]. For skilled work, one Bangladeshi engineer's route was a funded US master's and then a US job; staying on to work needs an employer to sponsor an H-1B visa, whose USD 100,000 payment for workers hired from abroad had its guidance vacated by a court in June 2026, with DHS saying it would comply, and never applied to a former student switching status inside the US [XU0148, XU0150, XU0152, OU0072, OU0074, OU0076].
+Bangladeshis go to the United States as students, exchange scholars, visitors, family immigrants, or irregularly overland from South America [XU0013, XU0007, XU0093, XU0112]. More than 17,000 Bangladeshi students were in US higher education in 2023-24, a record [XU0013]. A Bangladeshi found eligible for a business or tourist visa must post a bond of up to USD 20,000 before the visa is issued, and may enter and leave only through commercial airports; the bond rule began for Bangladesh on 21 January 2026 and was made permanent on 3 August 2026 [OU0001, OU0022, OU0003, OU0009]. Bangladesh is not on the list of 39 countries under the US entry ban [YT0052, YT0053]. From 21 January to 21 August 2026 the US issued no immigrant (green card) visas to Bangladeshis; a court order ended that pause, and on 9 December another told the State Department to look again by 19 March 2027 at the cases it had refused because of it, a law firm reports (see The 2026 pause) [OU0026, YT0054]. Nobody can sell you a job visa: EB-3, the one now being offered for lakhs of taka, is slow, and its labour certificate may not be sold (see Work visa: EB-3 green card) [YT0049]. Brokers in Bangladesh sell the irregular route through Brazil and Mexico, and in one case a young man paid a broker ring Tk 25 lakh and never left [XU0114, XU0112, XU0045]. People without valid papers are being sent back: about 500 by March 2026, with about 5,000 more in process [XU0099]. USCIS (US Citizenship and Immigration Services, which decides immigration applications) put all asylum decisions on hold in late 2025 until a court ordered normal processing in August 2026, and the US had revoked more than 300,000 visas of all kinds by October 2026 [XU0187, OU0091, XU0213]. For skilled work, one Bangladeshi engineer's route was a funded US master's and then a US job; staying on to work needs an employer to sponsor an H-1B visa, whose USD 100,000 payment for workers hired from abroad had its guidance vacated by a court in June 2026, with DHS saying it would comply, and never applied to a former student switching status inside the US [XU0148, XU0150, XU0152, OU0072, OU0074, OU0076].
 
 ### Is it open now, and who can go?
 
@@ -22,18 +22,22 @@ Open for students, exchange visitors, visitors (with a bond) and family immigran
 - **September 2025:** a USD 100,000 payment on certain new H-1B work visa petitions took effect on 21 September (see Work visa: H-1B) [OU0075, XU0166].
 - **30 October 2025:** work permits (EADs, Employment Authorization Documents) stopped being extended automatically while a renewal is pending (see Work permits) [OU0117].
 - **November 2025:** the State Department told visa officers to weigh applicants' health and ability to pay for their own care (see Health and means checks); on 27 November President Trump wrote that he would permanently pause immigration from all third-world countries; on 28 November USCIS halted all asylum decisions (see Asylum) [XU0184, XU0189, XU0187].
+- **1 January 2026:** the entry ban grew to 39 countries; Bangladesh is not on the list [YT0052, YT0053].
 - **21 January 2026:** the visa bond started for Bangladeshi visitors (see Visit visa and the visa bond), and the US paused immigrant visas for citizens of 75 countries including Bangladesh (see Family immigrant visa: the green card) [OU0022, OU0026].
 - **March 2026:** Bangladesh planned to ask for B-1 business travellers to be exempted from the bond [XU0100].
 - **May 2026:** people in the US on temporary visas were told they must go home to apply for a green card (see Applying from inside the US) [XU0199].
 - **June and July 2026:** a federal court vacated the guidance for the USD 100,000 H-1B payment, an appeals court refused to pause that ruling on 24 July, and DHS (the Department of Homeland Security) said it would comply [OU0072, OU0073].
+- **July 2026:** a rule was published that would have limited how long students may stay and how they change university; a judge struck it down on 16 November 2026, before it took effect, Boston University and ICEF Monitor report [YT0021, YT0022, YT0062].
 - **3 August 2026:** the visa bond became permanent, with amounts of USD 10,000, 15,000 or 20,000 [OU0004, OU0005].
 - **21 August 2026:** the immigrant visa pause for the 75 countries ended under a court order [OU0026].
 - **24 August 2026:** a court ordered USCIS to decide held applications, including asylum, in the normal way (see Asylum) [OU0091].
 - **September 2026:** the H-1B payment order was extended for another year [XU0209].
 - **October 2026:** the State Department said more than 300,000 visas had been revoked since January 2025 [XU0213].
+- **9 December 2026:** a court ordered the State Department to finish looking again, by 19 March 2027, at immigrant visas refused because of the pause; this is from a law firm and the groups that sued, not an official page (see The 2026 pause) [YT0054, YT0058].
+- **9 February 2027:** a new rule raises by about 30% the lowest pay for H-1B and job-based green card cases, Boston University says; it may be fought in court [YT0061].
 
 > **Need to know**
-> - Is the US Embassy in Dhaka again issuing immigrant visas to Bangladeshis after the 21 August 2026 ruling, or are interviews still held up by the global appointment pause the plaintiffs reported on 26 August?
+> - Is the US Embassy in Dhaka again issuing immigrant visas to Bangladeshis, or are interviews still held up by the global appointment pause the plaintiffs reported on 26 August 2026? The State Department's and the Embassy's pages couldn't be opened on 17 December 2026; what this guide says from them was read on 23 November.
 
 #### The channels
 
@@ -42,6 +46,7 @@ Open for students, exchange visitors, visitors (with a bond) and family immigran
 - **Visit visa (B1/B2):** business and tourism, with a bond (see Visit visa and the visa bond) [OU0001].
 - **Family immigrant visa: the green card:** for relatives of US citizens and permanent residents, sponsored by a petition (see Family immigrant visa: the green card) [XU0086].
 - **Work visa: H-1B:** used by US companies to hire skilled foreign workers (see Work visa: H-1B) [XU0082].
+- **Job green card: EB-3:** for a permanent job with a US company; slow, and often sold falsely (see Work visa: EB-3 green card) [YT0059, YT0031].
 - **Not a legal route:** the overland route through South America and Mexico (see Irregular routes and undocumented stay) [XU0112].
 
 #### Size
@@ -53,6 +58,7 @@ Open for students, exchange visitors, visitors (with a bond) and family immigran
 - **Income:** in 2023 a Bangladeshi household in the US earned USD 78,400 a year on average, against USD 105,600 for Asian households; 14% of Bangladeshis were below the poverty line, against 10% of Asians [XU0196, XU0197].
 - **Students:** 4,802 in 2013-14 and 17,099 in 2023-24, up 26% in a year, making Bangladesh the 8th-largest sender of students to the US (13th a year before) [XU0015, XU0013, XU0014].
 - **Waiting family:** some Bangladeshi families have 15 to 16 immigration applications pending, and US immigration lawyers put those waiting at several lakh [XU0096]. In November 2026 brothers and sisters of US citizens were being reached with petitions filed before 22 October 2012 (see Step 1: The petition and the queue) [OU0032].
+- **Workers cleared by BMET** (the Bureau of Manpower, Employment and Training, which clears Bangladeshis going abroad for work): 13 in 2025, most of them for office or skilled jobs, and none from 1 January to 16 December 2026 [YT0035].
 - **Remittance:** see Sending money home [XU0039].
 
 ### How a job reaches you, and who takes a cut
@@ -60,11 +66,11 @@ Open for students, exchange visitors, visitors (with a bond) and family immigran
 The reported ways in are a university's admission, a Fulbright grant or a relative's immigrant petition, and brokers in Bangladesh sell the irregular route (see Irregular routes and undocumented stay) [XU0013, XU0052, XU0086, XU0114]. In a US Justice Department case, migrants paid large sums to brokers in Bangladesh, and a Bangladeshi ring then housed them in São Paulo, Brazil, and in Tapachula and Monterrey, Mexico, before telling them how to cross the Rio Grande river into the US [XU0114, XU0112, XU0113]. A young man from Chatkhil, Noakhali, paid Tk 25 lakh to a broker ring from Lakshmipur and Feni to go to the US and had not gone two and a half years later [XU0045]. For a skilled job, one reported route is a US degree, then a US employer that agrees to sponsor an H-1B visa, which is usually the only realistic way for a skilled foreigner to work long-term in the US and later get a green card (see After graduation: getting a US job) [XU0152, XU0178].
 
 > **Need to know**
-> - How many Bangladeshis did BMET (the Bureau of Manpower, Employment and Training, which clears Bangladeshis going abroad for work) clear for the United States in 2024, 2025 and 2026, and on which visas (H-1B; H-2A seasonal farm work; H-2B seasonal non-farm work; EB-3, an employer-sponsored green card for skilled and other workers)?
+> - On which visas did the 13 people BMET cleared for the United States in 2025 go? Can a Bangladeshi get H-2A (seasonal farm work) or H-2B (other seasonal work) in practice?
 
 ### What you pay, and what you earn and keep
 
-- **Visa fees:** USD 185 for a visitor, student or exchange visa, USD 205 for an H-1B; students also pay a USD 350 SEVIS fee, for the Student and Exchange Visitor Information System (see Step 1: Get admission and the I-20) [OU0061, OU0062, OU0064].
+- **Visa fees:** USD 185 for a visitor, student or exchange visa, USD 205 for an H-1B; students also pay a USD 350 SEVIS fee, for the Student and Exchange Visitor Information System (see Step 1: Get admission and the I-20) [OU0061, OU0062, OU0064]. US law also sets a USD 250 visa integrity fee for visit, student and work visas, paid when the visa is given [YT0060]. We found no official notice that says when or where it starts; Boston University said in May 2026 that some US offices had begun to charge it [YT0023]. Don't pay it to an agent.
 - **The visa bond:** USD 10,000, 15,000 or 20,000 for a visit visa, set by the officer, usually 15,000; it is returned without interest if the conditions are kept (see Visit visa and the visa bond) [OU0005, OU0006, OU0012].
 - **A family immigrant visa:** USD 675 for the relative's I-130 petition and USD 325 per person for the visa application (see Family immigrant visa: the green card) [OU0039, OU0038].
 - **The H-1B payment:** USD 100,000 on certain new petitions for workers outside the US, paid by the employer; a court vacated the guidance for it in June 2026 and DHS said it would comply; not charged when a former US student changes status inside the US (see Work visa: H-1B) [OU0075, OU0125, OU0072, OU0074, OU0076].
@@ -92,6 +98,7 @@ The reported problems are removal of people who lost their immigration cases, vi
 - **"Come on a visitor visa and switch to asylum."** Bangladeshis post this on Facebook; a US-based columnist warned that such posts make visas harder for ordinary Bangladeshis, and the State Department treats a bond holder who claims asylum as a possible bond breach (see Asylum) [XU0025, XU0026, OU0023].
 - **"A student can openly find restaurant or gas-station work."** A student's visa was cancelled after he asked on Facebook for help finding such work; off-campus work needs approval (see Can you work?) [XU0020, OU0067].
 - **"Paying the bond gets me the visa."** It does not; if the officer then refuses the visa, the bond is cancelled and returned [OU0025, OU0011].
+- **"An agent can sell me an EB-3 job."** The labour certificate an EB-3 job needs may not be sold, and the employer may not take any payment from you for it (see Work visa: EB-3 green card) [YT0049, YT0033].
 - **"The immigrant visa pause stops all US visas."** It never applied to tourist, student or business visas, and it ended on 21 August 2026 [XU0081, OU0026].
 - **"Once in the US on a student or visit visa, I can apply for a green card there."** Since May 2026 people on temporary visas must go home to apply, except some "dual intent" visa categories (see Applying from inside the US) [XU0199, XU0203].
 - **"Only criminals lose their visas."** The US has revoked visas en masse of foreigners who joined pro-Palestine protests, and over social media comments on the killing of the commentator Charlie Kirk [XU0216, XU0217].
@@ -101,6 +108,77 @@ The reported problems are removal of people who lost their immigration cases, vi
 
 - **Overland through Brazil and Mexico: for the smugglers it has ended in US prison.** Two Bangladeshi smugglers were each sentenced to 46 months, and a third Bangladeshi accused, extradited from Brazil, faces 5 to 15 years if convicted (see Irregular routes and undocumented stay) [XU0115, XU0110, XU0116].
 - **Staying without papers: it ends in removal to Dhaka**, sometimes in handcuffs on the plane (see Deportation to Bangladesh) [XU0051].
+
+### What people who went say
+
+This comes from 15 YouTube videos, December 2022 to October 2026. About a dozen people tell their own story: four students, a food delivery rider, two visitors, police officers, three or four men who went without papers, and a family that came through a brother, told in the office of the adviser who sold them the service. They can't show how often things happen. We found no woman who tells her own story, and nobody who came this year through family.
+
+**What is true for Bangladeshis on 17 December 2026**
+
+- **The US entry ban:** Bangladesh isn't on the list. The ban has covered 39 countries since 1 January 2026 [YT0052, YT0053]. The list can change.
+- **Green card visas through family or a job:** the pause ended on 21 August 2026 [OU0026]. **Were you refused between 21 January and 21 August only because of it?** On 9 December a US court told the State Department to finish looking at those cases again by 19 March 2027, a law firm reports, and so do the groups that brought the case [YT0054, YT0058]. We haven't seen this on a US government page. By 3 December 6,106 of about 44,274 cases had been looked at again, and 3,932 were approved [YT0055]. Approval isn't promised, and the government is still appealing [YT0056].
+- **Visit visa:** you pay a bond of USD 10,000 to 20,000 first (see Visit visa and the visa bond).
+- **Student visa:** open. The rule that would have limited students to four years isn't in force. Videos from July 2026 still warn about it, and say you can't change university in the first year [YT0021]. A judge struck the whole rule down on 16 November 2026, two university-sector sources report [YT0022, YT0062]. We found no new court order up to 17 December.
+- **A new USD 250 visa fee:** it is in US law for visit, student and work visas [YT0060]. We found no official notice that says when or where it starts. Boston University said in May 2026 that some US offices had begun to charge it [YT0023]. If it applies, you pay when the visa is given, not before the interview. Never pay it to an agent.
+
+**If your green card visa was refused because of the pause, do this now.** Keep any letter from the State Department that says so [YT0057]. Check your online case and your email every week. Answer only messages from a .gov address or inside your own case account. Check the end dates of your police certificate and medical test. You don't need to pay anyone for the new look. If you are refused again, ask a US immigration lawyer, as the firm advises.
+
+**Almost nobody is cleared to go from Bangladesh for ordinary labour.** Bangladesh cleared 13 people for work in the United States in 2025, most of them for office or skilled jobs, and nobody from 1 January to 16 December 2026 [YT0035]. Someone who left without clearance isn't in this count. One video says a labourer there keeps Tk 2.5 lakh a month [YT0001]. At the end its maker says he hopes to go one day himself [YT0002].
+
+**"EB-3" is the job visa now being sold.** It is real, but nobody can sell it, and for unskilled work it takes years (see Work visa: EB-3 green card). A Bangladeshi lawyer there, who earns from such cases, hears from people who paid Tk 20 lakh and then couldn't reach the seller [YT0031].
+
+**Family visas: slow, and the papers decide.** One man's family got their visas in 2024, 18 years after his brother asked for them [YT0044]. They were held up at the interview because the money papers from the United States hadn't come [YT0028]. The passports were called for 15 days after those were sent [YT0029].
+
+**What newcomers earn and spend in New York.** The lowest legal pay in the city is USD 17 an hour, and stays so in 2027 [YT0003].
+
+- **Food delivery:** a rider made USD 41 in a busy hour he filmed in 2024, and works 15 to 16 hours on some days [YT0006, YT0007]. Petrol and tax come out of that, and three traffic tickets cost him USD 450 [YT0009]. The apps then kept new riders on a waiting list [YT0008].
+- **City traffic jobs:** a police officer from Bangladesh says you can apply as soon as you have a green card [YT0041].
+- **Costs in New York:** one adult with a flat of their own in Queens needs about USD 4,800 a month after tax, and a family of four with one earner about USD 8,000, researchers at MIT work out [YT0064, YT0065]. The city's own study says someone on the lowest pay would have needed 90 hours of work a week to cover the full cost of living in 2022 [YT0063].
+- **America as a whole:** a Bangladeshi channel gives USD 2,500 to 3,500 a month for one person and 6,000 to 7,500 for a family of four [YT0004, YT0005]. It is an average for the country, and it names no source.
+
+These sums are ours, for someone allowed to work, at about Tk 125 to a dollar [YT0051]. USD 17 for 40 hours a week is about USD 2,950 a month, or 2,400 after 18% for tax (our guess).
+
+- **Goes well:** you share a room and live on USD 1,500 (our guess, far below the cost of a flat of your own). About USD 900, or Tk 1.1 lakh, is left.
+- **Goes badly:** one person earns for a family of four in Queens. The month is short by about USD 5,500 [YT0065]. Even two such pays don't cover it. And the first weeks may bring no pay at all.
+
+Half of working Bangladeshis in the United States made less than about USD 35,400 in 2023. That is about what USD 17 an hour pays in a year [XU0196].
+
+**Students: costs against pay.** One student in Alabama lives on USD 350 to 500 a month in a shared home, and pays USD 10,000 to 12,000 a year for classes [YT0043, YT0011]. Work on campus pays him about USD 720 a month [YT0012]. One year, our sums:
+
+- **Goes well: your family sends about USD 11,500, or Tk 14 lakh.** The course is 12,000 and living is 500 a month. You work on campus 20 hours a week for nine months and earn about 6,500 before tax. A full-time campus job in the summer would bring about 4,300 more, if you find one.
+- **Goes badly: your family sends about USD 52,000, or Tk 65 lakh.** The university costs 40,000 after a scholarship, one student's example [YT0045]. You live in New York on about USD 1,000 a month, a figure the Alabama student heard from friends and likely too low [YT0013]. You find no work on campus.
+
+Before the visa, you must prove you have the money for tuition and living [YT0048]. Here that is about USD 18,000 or 52,000 for one year. Health insurance is extra. Before leaving, a flight cost one student Tk 1,70,000 and shopping Tk 2.5 to 3 lakh [YT0024, YT0025].
+
+The best deal we heard was a teaching post at the university: one semester with no fees and USD 2,000 to 3,000 a month [YT0017, YT0018]. That graduate still wrote to 200 to 300 companies for his first job [YT0019].
+
+Work off campus without permission is illegal [YT0015]. A student's visa was cancelled after he asked for such work on Facebook (see Done by students) [XU0020].
+
+**What decides it.** We think it is the road you came by. With a green card you can take any job. With a funded place your fees are paid. A student whose family can't cover the fees is pushed to illegal work, and can lose everything.
+
+Going without papers costs the most. In a video from April 2024, a man who did says he paid Tk 35 lakh [YT0036]. In the same group, one says the same hard work at home would earn double, and one says they can't go home to their families [YT0037, YT0038]. People sent back in September 2025 had paid Tk 30 to 80 lakh each, a news report says. It names no source [YT0039].
+
+**Before you pay anyone**
+
+1. Someone sells an EB-3 job? Get the company's name, find its phone number yourself, and ask its staff office if the job is real [YT0032]. If you must pay the employer for it, stop [YT0033].
+2. Someone "has a man inside the Embassy"? It is a lie, says a man who got his visit visa with no agent [YT0040].
+3. Never pay a visa bond before the officer tells you to (see Step 2: Post the bond).
+4. For a family visa, ask your relative for the tax and income papers months early. Check that all are in your online case before the interview (see Step 2: Two visits to the Embassy).
+5. Going to study? Ask the university in writing for the full cost of a year with health insurance, and for campus jobs open to new students. Some let you apply free if you ask [YT0026].
+
+**If you have already paid or already gone**
+
+- **Paid and not sent:** stop paying, and keep every receipt and message (see "File a police case" in the Dalal scams doc). Report a visa seller to DhakaFraud@state.gov [OU0053].
+- **Student short of money:** talk to the university's international student office before you miss a payment or drop a class. It must approve any work off campus before you start (see Can you work?) [OU0067].
+- **On a visit visa:** leave by the date you were given, or you lose the bond (see Losing the bond) [OU0017].
+- **You aren't safe:** get out first and call 911. The Embassy and consulates are under Contacts.
+- **You are paid less than the legal wage in New York:** call the State Department of Labor, 888-525-2267 [YT0047].
+
+> **Need to know**
+> - Are green card interviews in Dhaka back to normal, and what does the Embassy say about the cases the court sent back? On 17 December 2026 the State Department's and the Embassy's pages couldn't be opened to check. What this guide says from them was read on 23 November.
+> - Does the Embassy in Dhaka charge the USD 250 fee, and how is it paid back?
+> - What do new Bangladeshi families in New York really earn and pay for rent in their first year?
+> - Does New York's wage complaint line help in Bangla, and is it safe for someone without papers to call?
 
 ## Visas not open to Bangladeshis
 
@@ -261,6 +339,8 @@ Since 1 June 2026 the US Embassy in Dhaka handles every immigrant visa in two vi
 - **Why:** on 27 November 2025 President Trump wrote that he would permanently pause immigration from all third-world countries [XU0189]. The State Department said the pause follows a November 2025 order to tighten screening of would-be immigrants who might become a financial burden [XU0078]. On a list of 120 countries ranked by immigrant welfare use that President Trump posted on social media in January 2026, Bangladesh was 19th, with 54.8% of Bangladeshi immigrant households in the US taking US government benefits [XU0070].
 - **Who was hit:** relatives of US citizens with petitions already filed, including people whose interviews were already scheduled, and US citizens who newly married; three US immigration lawyers said lakhs of Bangladeshis would be harmed [XU0087, XU0089, XU0088, XU0091].
 - **How it ended:** on 21 August 2026 a federal court in CLINIC v. Rubio struck the pause down and the State Department said it was no longer in effect; the plaintiffs then reported that the State Department had ordered a new global pause on immigrant visa appointments, citing a training programme [OU0026, OU0027, OU0028].
+- **Cases refused during the pause:** on 9 December 2026 the court told the State Department to finish looking again at them by 19 March 2027, and to report every week, a US law firm and the groups that sued report [YT0054, YT0058]. About 44,274 applications had been refused; by 3 December 6,106 had been looked at again, 3,932 approved and 2,174 refused [YT0055]. Approval isn't promised, the government is appealing, and a higher court has partly held back the cancelling of single refusals [YT0056]. We haven't seen this on a US government page.
+- **If yours was refused because of the pause:** keep any State Department letter that says so, and watch your online case and your email for a message from the Embassy [YT0057]. You don't need to pay anyone for the new look.
 - **Screening:** USCIS updated its policy in August 2025 to extend social media vetting of applications to searches for "anti-American activity" [XU0071].
 
 ### Children who turn 21
@@ -309,6 +389,20 @@ In October 2025 DHS also proposed a rule to change which employers are exempt fr
 > **Need to know**
 > - How many Bangladeshis got H-1B visas in 2025?
 > - How many days may an H-1B worker stay in the US after losing the job, to find a new employer or leave?
+
+## Work visa: EB-3 green card
+
+**What it is.** A green card for someone a US company hires for a permanent job. Unskilled work here means a job that needs less than two years of training or experience [YT0059]. The company usually first gets a labour certificate from the US Department of Labor, then sponsors you (see Family immigrant visa: the green card for the steps at the Embassy).
+
+**How long it takes.** For unskilled work, the queue in November 2026 had reached cases from before 1 June 2022 [YT0034]. Those people had waited over four years. If you start now, expect at least as long.
+
+**Nobody can sell it.** US rules say the labour certificate "shall not be offered for sale" [YT0049]. The employer may not take any payment from you for it, not even by cutting your pay [YT0033]. A certificate that was sold can be refused or cancelled [YT0068].
+
+**Who pays what.** The employer pays its own costs and its own lawyer. You may pay your own lawyer, but if the same lawyer also works for the employer, the employer must pay [YT0050]. You pay the visa fee to the Embassy, USD 345 a person in November 2026 [YT0066].
+
+**What sellers do.** A Bangladeshi lawyer in the US, who earns from such cases, hears from people who paid Tk 20 lakh and then couldn't reach the seller [YT0031]. A new pay rule is due on 9 February 2027 [YT0061]. "Pay before February, the rule is changing" is no reason to pay.
+
+**Before you sign anything:** get the company's name, address and phone number, find the number again yourself, and ask its staff office if the job is real [YT0032]. You must really do that job after you arrive. Anyone who says you needn't is lying, the lawyer says [YT0067].
 
 ## Work permits
 

@@ -1,0 +1,10 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR THE UNITED STATES, BY YEAR AND JOB NAME
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026. Added up from the saved monthly counts (passes/2026-12-17-jobs-study/map/clearances.csv). December 2026 is counted to the 16th. Job names that differ only in capital letters are added together.
+
+A clearance is permission to leave. It doesn't show that the person flew, what work they found or what they earned. Some names don't say the work at all.
+
+Cleared: 2023: 21; 2024: 5; 2025: 13; 1 January to 16 December 2026: 0.
+Women: 2025: 0; 2026: 0.
+2025, job names: software engineer 2; marketing manager 2; worker 1; security services 1; computer operator 1; operation manager 1; chef/cook 1; it professional 1; accountant 1; assistant manager 1; nurse 1.
+2026, job names: none.
