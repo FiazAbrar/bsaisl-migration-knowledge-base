@@ -137,7 +137,7 @@ An agency usually does this, but anyone can. Don't book before the job and the v
 
 **A wrong name or number on the slip** is corrected free. Ask the medical centre to send Wafid a change request, and ask for its number and date [PV0049].
 
-**What makes you unfit, by Wafid's list:** HIV, hepatitis B or C, malaria or microfilaria, leprosy, signs of TB or other trouble on the chest X-ray, kidney, liver or heart failure, uncontrolled blood pressure or diabetes, cancer, mental or nerve illness, a disability that stops the work, and very low haemoglobin [PV0050]. If you think you may have one of these, get an ordinary blood test and chest X-ray at a local diagnostic centre before the official medical and before you pay an agency, as a teacher at a government training centre tells a class of mostly Malaysia-bound workers (TTC Training, November 2026) [PV0052].
+**What makes you unfit, by Wafid's list:** HIV, hepatitis B or C, malaria or microfilaria, leprosy, signs of TB or other trouble on the chest X-ray, kidney, liver or heart failure, uncontrolled blood pressure or diabetes, cancer, mental or nerve illness, a disability that stops the work, and very low haemoglobin [PV0050]. If you think you may have one of these, get an ordinary blood test and chest X-ray at a local diagnostic centre before the official medical and before you pay an agency, as a teacher at a training centre tells a class of mostly Malaysia-bound workers (TTC Training, November 2026) [PV0052].
 
 ### The "unfit, then pay" scheme and the slip racket
 

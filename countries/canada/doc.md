@@ -149,7 +149,7 @@ These sums are ours, for one year, at about Tk 86 to a dollar [YT0064]:
 
 **You must show more than this before you go.** For the permit you show the first year's tuition, CAD 23,448 for living, and travel [OC0029, OC0032]. That is about CAD 45,000 (Tk 39 lakh) in the first case and CAD 73,000 (Tk 63 lakh) in the second, plus travel. You can't count pay from work in Canada [OC0029]. The money must really be yours or your sponsor's (see Lying on an application). Flights, fees and health insurance are extra.
 
-**If you go on a visit visa.** You can't work on it [OC0113]. A Bangladeshi who came in July 2023 did get a building job and a permit, after 15 years in the trade in Singapore, and paid nobody (Sharif Canada, December 2023) [YT0024]. That road closed on 28 August 2024: a visitor can no longer apply for a work permit from inside Canada [YT0051].
+**If you go on a visit visa.** You can't work on it [OC0113]. A Bangladeshi who came in July 2023 did get a building job and a permit, after 15 years in the trade in Singapore, and paid nobody (interviewed by Sharif Canada, December 2023) [YT0024]. That road closed on 28 August 2024: a visitor can no longer apply for a work permit from inside Canada [YT0051].
 
 Newcomers filmed by Deepto News in Toronto in March 2024 don't say what visa they have. One says people who came six or seven months before him still had no job [YT0052]. He had spent about Tk 5 lakh in about his first three months, in a shared room [YT0025]. Working without a permit is illegal, and you can be sent home [OC0113].
 
@@ -173,7 +173,7 @@ Newcomers filmed by Deepto News in Toronto in March 2024 don't say what visa the
 - **In Canada and someone charged you for the job, or you aren't paid:** you can ask for a free open work permit, but only while your own permit is valid. Do it before it ends (see If you are abused or not paid) [OC0121, OC0122]. Service Canada: 1-866-602-9448. The employer isn't told who called [OC0119].
 - **You aren't safe:** get out first and call 911. For forced work, call the Canadian Human Trafficking Hotline, 1-833-900-1010 [OC0132]. A real advert doesn't make a job safe (see The Saskatchewan restaurant case).
 - **You lost the job:** don't work for anyone else until a new permit or IRCC's email comes (see Changing employer) [OC0115].
-- **Your visit visa is ending:** leave before the date you were given. Brokers in Toronto offer to take newcomers to the United States, one of them told Deepto News in March 2024 [YT0026]. It is illegal (see Crossing into the United States).
+- **Your visit visa is ending:** leave before the date you were given. Brokers in Toronto offer to take newcomers to the United States, a man newly come to Toronto told Deepto News (filmed in March 2024) [YT0026]. It is illegal (see Crossing into the United States).
 
 > **Need to know**
 > - How many Bangladeshis apply for a work permit each year, and how many are refused?

@@ -483,11 +483,11 @@ You can have only one application open until it is approved or rejected [OV0018]
 
 Three men who applied in 2026 tell it in two videos: one borrower on his own channel (Aslam pro 0.2, June 2026), and two on Visa Information (July 2026), one of them from Chandpur. They can't show how often each thing happens.
 
-- **It can go well.** A borrower on Visa Information (July 2026) brought two guarantors, three cheques from one of them, land papers, his contract, visa and ticket, and got the loan with no trouble [PV0009].
-- **The guarantor is the hard part.** A man from Chandpur (Visa Information, July 2026) went to the branch on four days and saw that most people were stopped there, because nobody would sign cheques for them [PV0010].
+- **It can go well.** A borrower interviewed by the channel Visa Information (July 2026) brought two guarantors, three cheques from one of them, land papers, his contract, visa and ticket, and got the loan with no trouble [PV0009].
+- **The guarantor is the hard part.** A man from Chandpur (interviewed by the same channel) went to the branch on four days and saw that most people were stopped there, because nobody would sign cheques for them [PV0010].
 - **Who can be one.** Aslam, who got Tk 2 lakh in April 2026 (Aslam pro 0.2, June 2026), says a government job is not needed. A person with a private job will do, with a certificate from the employer, six months of bank statements and three cheque leaves [PV0001]. So will a shopkeeper with a trade licence and a bank account [PV0002]. He says first-time borrowers get Tk 2 lakh and no more [PV0003]; the bank's own limit is Tk 3 lakh [OV0011].
 - **The visit.** Within seven working days people from the bank come to your village to ask about you [PV0004].
-- **The time.** Aslam waited 12 to 13 working days from applying to the money [PV0006]. The Chandpur man was told he would be paid on the 15th, and his visa ran out on the 10th [PV0007]. Apply the day the smart card is ready, show the bank the last day of your visa, and don't promise the agency money that depends on this loan.
+- **The time.** Aslam, who got his loan in April 2026, says it takes 12 to 13 working days from applying to the money [PV0006]. The Chandpur man was told he would be paid on the 15th, and his visa ran out on the 10th [PV0007]. Apply the day the smart card is ready, show the bank the last day of your visa, and don't promise the agency money that depends on this loan.
 - **A bribe.** The Chandpur man says he met a borrower who had paid Tk 35,000 to get the loan [PV0008]. This is his word alone. The real costs are under What it costs. If anyone asks for more, call 16238 [OV0017].
 
 #### How the loan is decided and repaid

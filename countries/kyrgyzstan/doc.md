@@ -223,8 +223,8 @@ This comes from six YouTube videos on three channels, May 2024 to October 2026. 
 
 **What people found**
 
-- **Wages come late, or never.** A Bangladeshi worker there said in April 2026 (Kg Safu 07) that this is the main trouble. Pay due on the 1st comes on the 15th or 20th, sometimes half of it [YT0012, YT0014]. Some work two or three months and get little or nothing [YT0013]. He thinks 80 in 100 have this trouble. That is his guess, not a count. He says it is better not to come [YT0018].
-- **Some factories do pay.** Another Bangladeshi worker has had a year in a garment factory (Kg Safu 07, October 2026). His pay comes by the 10th every month [YT0020]. He also offers to help people come, so weigh his good words with care.
+- **Wages come late, or never.** A Bangladeshi worker there told the channel Kg Safu 07 in April 2026 that this is the main trouble. Pay due on the 1st comes on the 15th or 20th, sometimes half of it [YT0012, YT0014]. Some work two or three months and get little or nothing [YT0013]. He thinks 80 in 100 have this trouble. That is his guess, not a count. He says it is better not to come [YT0018].
+- **Some factories do pay.** Another Bangladeshi worker has had a year in a garment factory (interviewed by Kg Safu 07, October 2026). His pay comes by the 10th every month [YT0020]. He also offers to help people come, so weigh his good words with care.
 - **The target is the trap.** You can sew 500 pieces and are told to do 700. The extra hours are not paid [YT0016].
 - **Another country, another job.** Ten young men were promised Malaysia and sent to Kyrgyzstan after two years, ATN News reported in May 2024 [YT0024]. One had a garment visa and was put in a strawberry field. He says they were beaten when they asked for pay [YT0025, YT0026]. The ten slept in one container [YT0027].
 
@@ -246,7 +246,7 @@ This comes from six YouTube videos on three channels, May 2024 to October 2026. 
 - **Held or beaten?** Get among people first. Call the Bangladesh Embassy in Tashkent's 24-hour line, +998 93 000 9780 (given in May 2024) [V0133], and the Ombudsman, 115, free [L0184]. Then see If an employer holds you or you are trafficked.
 - **Sending money?** The man in Bishkek (Ami Bangladeshi, October 2026) says hundi is the commonest fraud among Bangladeshis there [YT0006]. Hundi is also illegal. Use a licensed company (see How to send).
 
-The garment worker of Kg Safu 07 was renewing a one-year visa in October 2026 [YT0023]. So some of the 3,872 permits are renewals.
+The garment worker interviewed by Kg Safu 07 was renewing a one-year visa in October 2026 [YT0023]. So some of the 3,872 permits are renewals.
 
 ## Visas not open to Bangladeshis
 

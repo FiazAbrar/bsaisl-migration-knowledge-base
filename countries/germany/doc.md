@@ -239,7 +239,7 @@ Less than in the Gulf, but more than most people think.
 - **No work in the first months.** Rokon, a Bangladeshi master's student in Koblenz and then Cologne, found none for two or three months and lived on his blocked money (Rokon on the Road, September 2026) [GV0020].
 - **A university that doesn't count.** Berlin refused almost 200 students of mostly online or mixed courses by January 2026 [GC0196].
 - **Training breaks off.** The company can end it in the first months without a reason [GB0130]. See "If it goes wrong" for how often it happens.
-- **A computing degree brings no quick job.** A Bangladeshi who leads a computing team there says (Mostafiz, September 2026) he has hired nobody in four years [GV0108].
+- **A computing degree brings no quick job.** A Bangladeshi who leads a computing team there told the channel Mostafiz (September 2026) that he has hired nobody in four years [GV0108].
 
 #### What people believe, and the facts
 
@@ -376,7 +376,7 @@ You prove your living costs in one of three ways [GC0024]. Fees for the course a
 
 **When to pay it in.** Have the blocking confirmation before you send your application. The portal wants every paper uploaded first [GC0006], and the embassy's list asks for an account that shows the full sum [GC0024]. The transfer can take up to two weeks [GC0163], so start in good time.
 
-Two stories you may hear are about another visa, the Opportunity Card. A Bangladeshi electrical engineer who came on it in October 2025 (Life360 Germany, December 2025) paid in only when the portal showed one to one and a half months left [GV0096]. Others uploaded only the paper that the account was open, and paid later. The man in Germany who tells this (Rakibul on Point, November 2026) can't promise it works for students [GC0165].
+Two stories you may hear are about another visa, the Opportunity Card. A Bangladeshi electrical engineer who came on it in October 2025 (interviewed by Life360 Germany, December 2025) paid in only when the portal showed one to one and a half months left [GV0096]. Others uploaded only the paper that the account was open, and paid later. The man in Germany who tells this (Rakibul on Point, November 2026) can't promise it works for students [GC0165].
 
 **A trap.** You pay the money in before you apply, nobody knows how long the queue is [GC0032], and your bank checks that you left within one year [GC0147]. If the queue passes a year, ask your bank in writing what happens to the money.
 
@@ -588,7 +588,7 @@ The hard part is here in Bangladesh: learning German to B1, then finding a compa
 
 ### Who qualifies
 
-**School.** For dual training a lower or middle school certificate is usually enough [GB0076]. The company decides if yours is good enough [GB0078]. School-based training usually asks for a middle certificate [GB0077]. For nursing, the law accepts a completed ten-year general schooling [GB0080], and the SSC comes after class 10. The state office for nursing has the last word. People who wanted to study now apply for the same places, says a man with experience of this training (Mostafiz, May 2026) [GV0081], so an HSC or diploma helps.
+**School.** For dual training a lower or middle school certificate is usually enough [GB0076]. The company decides if yours is good enough [GB0078]. School-based training usually asks for a middle certificate [GB0077]. For nursing, the law accepts a completed ten-year general schooling [GB0080], and the SSC comes after class 10. The state office for nursing has the last word. People who wanted to study now apply for the same places, says a man who knows this training (interviewed by the channel Mostafiz, May 2026) [GV0081], so an HSC or diploma helps.
 
 **German.** The embassy's minimum is A2. For health and care jobs it is B1 [GB0081]. If your company wants more, you must prove that level [GB0082]. Outside health care, the company may write that it has tested your German itself [GB0083]. In practice plan for B1. The law asks for B1 unless the company or school has tested you, or you take a German course first [GB0084]. Your stay can include that course [GB0085].
 
@@ -613,7 +613,7 @@ The embassy won't find you a company [GB0079]. Do this:
 4. Send a short application in German: a one-page letter, a CV with a table, your school certificates with a translation, and your German certificate. Say that you live in Bangladesh, can start on the date given, and will need a visa.
 5. Keep trying in summer. At the end of September 2025, 54,000 places in Germany were still unfilled [GB0091].
 
-Expect many refusals. A Bangladeshi nursing trainee in Stuttgart had a contract a week after passing B1 (Asif Rahaman, April 2025) [GV0072]. Tanjil Hossen (his own channel, May 2026) sent close to 1,000 applications in four to five months, mostly for nursing, without success. He later found a building place [GV0078, GV0079].
+Expect many refusals. A Bangladeshi nursing trainee in Stuttgart (interviewed by the channel Asif Rahaman, April 2025) had a contract a week after passing B1 [GV0072]. Tanjil Hossen (his own channel, May 2026) sent close to 1,000 applications in four to five months, mostly for nursing, without success. He later found a building place [GV0078, GV0079].
 
 **Nobody may charge you for this.** German law lets an agent take money for a training place only from the employer [GB0094]. A contract in which you promise to pay the agent is void [GB0095]. For nursing there is a stricter ban (see "Nursing and care work").
 
@@ -633,7 +633,7 @@ Expect many refusals. A Bangladeshi nursing trainee in Stuttgart had a contract 
 2. Prepare the contract signed by both sides [GB0099], the training plan, all certificates from the highest down to your school leaving certificate [GB0102], the German certificate, a motivation letter, a CV, the form and photo, and the insurance certificate from the employer. Add travel insurance from the day you land until the job starts [GB0267].
 3. Show the money if your pay is below the line (see "Is the pay enough for the visa?").
 4. Go to the embassy on the day. Pay EUR 75, about Tk 10,700, in taka and in cash [GB0063, GB0064]. A check of your papers, if needed, is Tk 35,000 more [GB0065].
-5. Wait at least about four weeks [GB0098]. Two Bangladeshi nursing trainees in Stuttgart waited 37 and 45 days (Asif Rahaman, April 2025) [GV0073].
+5. Wait at least about four weeks [GB0098]. Two Bangladeshi nursing trainees in Stuttgart waited 37 and 45 days (interviewed by the channel Asif Rahaman, April 2025) [GV0073].
 6. If the start date passes while you wait, ask the company for a letter that you may start later [GB0101].
 
 ### Is the pay enough for the visa?
@@ -718,7 +718,7 @@ Don't use a language course visa for this. It is not meant as the start of a lon
 
 ### Learning German in Bangladesh
 
-**How long it takes.** A1, the first level, takes 80 to 200 lessons of 45 minutes [GB0232]. A2 takes 200 to 350 from zero [GB0233]. Two Bangladeshi nursing trainees in Stuttgart needed 14 and 16 months to pass B1 (Asif Rahaman, April 2025) [GV0069, GV0070]. A German government guide from 2020 counts at least 15 months to reach B2, the level for nurses [GB0199].
+**How long it takes.** A1, the first level, takes 80 to 200 lessons of 45 minutes [GB0232]. A2 takes 200 to 350 from zero [GB0233]. Two Bangladeshi nursing trainees in Stuttgart needed 14 and 16 months to pass B1 (interviewed by the channel Asif Rahaman, April 2025) [GV0069, GV0070]. A German government guide from 2020 counts at least 15 months to reach B2, the level for nurses [GB0199].
 
 **Which certificate counts.** The embassy generally accepts only the Goethe-Institut. It says no other school in Bangladesh gives certificates it can trust [GB0224]. An exam taken in person at another school may pass if that school is a member of ALTE [GB0225].
 
@@ -734,7 +734,7 @@ Don't use a language course visa for this. It is not meant as the start of a lon
 
 Only the Goethe exam counts for the visa, whichever course you take.
 
-**Exam seats run short.** Two nursing trainees now in Stuttgart sat exams in Kolkata because Dhaka had no seats (Asif Rahaman, April 2025) [GV0071]. Tanjil Hossen, a building trainee (May 2026), was refused an Indian visa for this [GV0077]. The exam has four parts. He failed two the first time [GV0076]. One try costs about Tk 19,000 [GV0052]. Book the date as soon as your course begins.
+**Exam seats run short.** Two nursing trainees now in Stuttgart sat exams in Kolkata because Dhaka had no seats (interviewed by the channel Asif Rahaman, April 2025) [GV0071]. Tanjil Hossen, a building trainee (May 2026), was refused an Indian visa for this [GV0077]. The exam has four parts. He failed two the first time [GV0076]. One try costs about Tk 19,000 [GV0052]. Book the date as soon as your course begins.
 
 **Loans.** No loan we found pays for first German lessons in Bangladesh. What there is comes later, with an offer letter or visa. See "Before you leave Bangladesh: papers every road needs".
 
@@ -875,7 +875,7 @@ Do this before you look for a job. It can take minutes for a degree and months f
 4. Send it straight to the company, by email or on its website [GA0039].
 5. Stuck? Use the agency's live chat, Monday to Friday, 9 am to 3 pm German time, in English or German [GA0044]. Or call +49 30 1815 1111 [GA0045].
 
-How much German you need depends on the job [GA0012]. The job itself is hard to get, even in computing. A Bangladeshi who leads a computing team in Germany said in September 2026 (Mostafiz) that he had hired nobody in four years, and knew graduates without work after 10 to 15 months [GV0108, GV0107]. That is his word alone, about people already living there.
+How much German you need depends on the job [GA0012]. The job itself is hard to get, even in computing. A Bangladeshi who leads a computing team in Germany told the channel Mostafiz in September 2026 that he had hired nobody in four years, and knew graduates without work after 10 to 15 months [GV0108, GV0107]. That is his word alone, about people already living there.
 
 ### Step 3: Check the employer is real
 
@@ -1210,7 +1210,7 @@ The ZAB (Central Office for Foreign Education) compares one degree with the Germ
 
 It can be refused if your university or programme was not approved when you graduated [GA0214]. It is not enough for a regulated job [GA0254].
 
-A Bangladeshi electrical engineer who came in October 2025 says his took 88 days and about EUR 208 (Life360 Germany, December 2025) [GV0098].
+A Bangladeshi electrical engineer who came in October 2025 says his took 88 days and about EUR 208 (interviewed by Life360 Germany, December 2025) [GV0098].
 
 ### A diploma or trade training
 
@@ -1322,7 +1322,7 @@ Translate Bangla papers into German or English, and use one language for all of 
 1. Go to digital.diplo.de/chancenkarte. The embassy takes this application nowhere else [GB0052]. Make the account yourself, with your own email.
 2. Fill in the form and upload your papers.
 3. If your money is not ready, upload a page that says the blocked account and insurance will follow [GB0038, GB0037].
-4. Wait. The embassy says there is a waiting time but gives no figure [GB0039]. In October 2026 the man in Germany who runs Life360 Germany and sells German courses said it had grown from 12 months to 15 [GV0103]. A Bangladeshi electrical engineer who came in October 2025 waited nine months in all (Life360 Germany, December 2025) [GV0095].
+4. Wait. The embassy says there is a waiting time but gives no figure [GB0039]. In October 2026 the man in Germany who runs Life360 Germany and sells German courses said it had grown from 12 months to 15 [GV0103]. A Bangladeshi electrical engineer who came in October 2025 waited nine months in all (interviewed by Life360 Germany, December 2025) [GV0095].
 5. The portal tells you if something is wrong or missing [GB0060]. After that you book the embassy appointment in the portal [GB0061].
 
 ### Step 3: Put the money in place
@@ -1339,7 +1339,7 @@ Two other ways:
 - **A person in Germany signs for you.** The paper is called Verpflichtungserklärung. He or she must then pay all your costs [GB0040].
 - **A signed part-time job** of up to 20 hours a week can count towards the money [GB0041]. Offices don't all accept it [GB0042].
 
-Don't lock the money in too early. The Bangladeshi engineer who came in October 2025 (Life360 Germany) paid only when the portal showed one to one and a half months to go [GV0096]. How to open a blocked account is in "Step 6: Put the money in place" under the student visa.
+Don't lock the money in too early. The Bangladeshi engineer who came in October 2025 (interviewed by Life360 Germany) paid only when the portal showed one to one and a half months to go [GV0096]. How to open a blocked account is in "Step 6: Put the money in place" under the student visa.
 
 ### Step 4: Go to the embassy
 
@@ -1368,7 +1368,7 @@ If the answer is no, read "If the visa is refused" under the skilled worker visa
 
 Nobody knows how many. The German government said in June 2025 that it has no count [GB0238]. It can see 767 people who moved from the card to a work permit by October 2025, and says the true number is much higher [GB0239, GB0240]. By November 2025 about 17,500 card visas had been given [GB0237].
 
-The stories you hear are mostly from those who did well. We found no video by anyone who came on this card, found no work and went home. The electrical engineer who came in October 2025 (Life360 Germany, December 2025) says he started a job three days after landing, but not what job or pay [GV0100]. He also says nobody will hire you with no German at all [GV0101].
+The stories you hear are mostly from those who did well. We found no video by anyone who came on this card, found no work and went home. The electrical engineer who came in October 2025 (interviewed by Life360 Germany, December 2025) says he started a job three days after landing, but not what job or pay [GV0100]. He also says nobody will hire you with no German at all [GV0101].
 
 > **Need to know**
 > - How many months does an Opportunity Card applicant wait in Dhaka now, from registering to the appointment?
@@ -1406,7 +1406,7 @@ You will meet Bangladeshis in Germany who do this work. On 31 March 2026, 6,331 
 **Other patterns:**
 
 - A video titled "Germany Work Visa 2027" (BS Sultan Official, November 2026) says agencies may take Tk 5 to 10 lakh for an ordinary visa [GV0127]. It never says you need a job offer.
-- For Denmark, says the licensed recruiter who runs tGal (May 2026), a man was trained, taken to a false embassy interview and given a false visa [GV0128].
+- For Denmark, says Rakib Khan, a licensed recruiter (his channel tGal, May 2026), a man was trained, taken to a false embassy interview and given a false visa [GV0128].
 - People write to applicants and pretend to be the German embassy [GB0248].
 
 The embassy says: don't trust anyone who promises a work permit or visa papers for a high fee [GB0214]. It works with no visa agent [GB0215]. If you hand in fake papers you are refused and your details stay in its system [GB0216], even if an agent made them, because you answer for what he does [GB0067].
@@ -1669,7 +1669,7 @@ So a single worker on EUR 2,500 loses about 29%, and on EUR 4,000 about 35%. A s
 - **Renting from another tenant.** The landlord must agree [GE0070]. Ask to see that in writing, or you may not get the paper for registration.
 - **Help.** A tenants' association (Mieterverein) advises members for about EUR 50 a year. Find one at mieterbund.de [GE0069].
 
-**The fake flat.** The "owner" says he is abroad and will post the key once you pay the deposit [GE0072]. Or he asks for a fee to view or reserve [GE0073]. The electrical engineer who came from Bangladesh in October 2025 (Life360 Germany) was asked for money before a viewing too [GV0102].
+**The fake flat.** The "owner" says he is abroad and will post the key once you pay the deposit [GE0072]. Or he asks for a fee to view or reserve [GE0073]. The electrical engineer who came from Bangladesh in October 2025 (interviewed by Life360 Germany) was asked for money before a viewing too [GV0102].
 1. Never pay for a flat you have not seen [GE0071]. If you are still in Bangladesh, ask someone in that city to view it, or take a dormitory or hostel first.
 2. Don't email your passport copy to an unknown advertiser [GE0074].
 3. If you have paid, ask your bank at once to stop the transfer. Then report the advert to the website and go to the police [GE0075].

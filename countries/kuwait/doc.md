@@ -217,14 +217,14 @@ This comes from videos of 14 people telling their own story (2024 to 2026), ten 
 
 **What it costs, and who gets the money**
 
-- **Cleaner on a government contract (akud hukuma, আকুদ হুকুমা):** two hospital cleaners and a doctor's messenger paid Tk 7 lakh (Probashi Bangla Vlog, June 2024, two videos; BD Jahangir Vlog, August 2025) [YT0043, YT0045, YT0087] and another cleaner Tk 9 lakh (BD Jahangir Vlog, April 2026) [YT0011]. Two who came in 2025 paid Tk 8 and 8.5 lakh (Monir Mirza Eid, November 2025) [YT0018, YT0023]. A businessman there since 1991 (The Business Standard, October 2025) and two men there since 2017 (BD Jahangir Vlog, August 2026) now speak of up to Tk 12 lakh [YT0101, YT0067].
-- **Women cleaners:** Tk 5 to 5.5 lakh, says a woman cleaner a year and a half there (Monir Mirza Eid, September 2026) [YT0097].
-- **Who takes it:** a Kuwaiti, then an Egyptian in the company, then a Bangladeshi there, then travel agents, says a Bangladeshi businessman there since 1991 (The Business Standard, October 2025) [YT0100].
+- **Cleaner on a government contract (akud hukuma, আকুদ হুকুমা):** a hospital cleaner and a doctor's messenger told Probashi Bangla Vlog in June 2024 they paid Tk 7 lakh [YT0043, YT0045]. Another hospital cleaner told BD Jahangir Vlog the same in August 2025 [YT0087]. A cleaner interviewed on that channel in April 2026 paid Tk 9 lakh [YT0011]. Two who came in 2025 paid Tk 8 and 8.5 lakh (interviewed by Monir Mirza Eid, November 2025) [YT0018, YT0023]. A businessman there since 1991 (interviewed by The Business Standard, October 2025) and two men there since 2017 (interviewed by BD Jahangir Vlog, August 2026) now speak of up to Tk 12 lakh [YT0101, YT0067].
+- **Women cleaners:** Tk 5 to 5.5 lakh, says a woman cleaner a year and a half there (interviewed by Monir Mirza Eid, September 2026) [YT0097].
+- **Who takes it:** a Kuwaiti, then an Egyptian in the company, then a Bangladeshi there, then travel agents, says a Bangladeshi businessman there since 1991 (interviewed by The Business Standard, October 2025) [YT0100].
 - **It is a crime for the buyer too:** up to a year in prison, a fine of up to KD 1,000, or both. You are exempt if you report it [L0416, L0415].
 
 **What they found**
 
-Four cleaners who came together in 2025, all in one video (Monir Mirza Eid, November 2025):
+Four cleaners who came together in 2025, all in one video (interviewed by Monir Mirza Eid, November 2025):
 
 - **Lower pay:** one was promised KD 120 for eight hours, another KD 90. Both get KD 75 [YT0019, YT0020, YT0107, YT0024].
 - **Late pay:** after three months these two had been paid KD 39 and KD 36 in all [YT0021, YT0024].
@@ -234,11 +234,11 @@ Four cleaners who came together in 2025, all in one video (Monir Mirza Eid, Nove
 From others:
 
 - **One reason, says the presenter of Voice Of Probashi (October 2025):** the visa seller kept the money, so the company won't take the worker [YT0032].
-- **One got what he was promised:** a hospital cleaner says the job and the pay matched what he was told (Probashi Bangla Vlog, June 2024) [YT0002, YT0115].
+- **One got what he was promised:** a hospital cleaner says the job and the pay matched what he was told (interviewed by Probashi Bangla Vlog, June 2024) [YT0002, YT0115].
 
 **Side work**
 
-Brokers use it to fill the gap. A hospital cleaner two years in Kuwait (BD Jahangir Vlog, August 2025) was told Tk 1 to 1.5 lakh a month. He says people find side work only after many days of looking, at their own risk [YT0091, YT0092]. It goes to people with a trade, or with their own people there [YT0010, YT0070]. It is a crime, and you can be sent home (see Working for someone else and visa trading).
+Brokers use it to fill the gap. A hospital cleaner two years in Kuwait (interviewed by BD Jahangir Vlog, August 2025) was told Tk 1 to 1.5 lakh a month. He says people find side work only after many days of looking, at their own risk [YT0091, YT0092]. It goes to people with a trade, or with their own people there [YT0010, YT0070]. It is a crime, and you can be sent home (see Working for someone else and visa trading).
 
 **Pay for a month**
 
@@ -256,9 +256,9 @@ These are the figures of the presenter of BD Jahangir Vlog, who lives there (Aug
 
 **What is left**
 
-Food is KD 20 to 30 [YT0089, YT0048]. A room, if the company gives none, is about KD 20 [YT0039]. Companies also take KD 120 a year from workers for the residence, say two men there since 2017 (BD Jahangir Vlog, August 2026) [YT0069]. The official fees are KD 20 for the residence and KD 100 for health insurance, and the sponsor must pay the insurance (see Work visa: private-sector worker (Article 18), Step 7) [W0021, W0027, W0030].
+Food is KD 20 to 30 [YT0089, YT0048]. A room, if the company gives none, is about KD 20 [YT0039]. Companies also take KD 120 a year from workers for the residence, say two men there since 2017 (interviewed by BD Jahangir Vlog, August 2026) [YT0069]. The official fees are KD 20 for the residence and KD 100 for health insurance, and the sponsor must pay the insurance (see Work visa: private-sector worker (Article 18), Step 7) [W0021, W0027, W0030].
 
-Two cleaners on KD 75 say what they send home: a hospital cleaner about Tk 20,000 a month (Probashi Bangla Vlog, June 2024) [YT0044]; another, two years there, finds even that hard (BD Jahangir Vlog, August 2025) [YT0090].
+Two cleaners on KD 75 say what they send home: a hospital cleaner about Tk 20,000 a month (interviewed by Probashi Bangla Vlog, June 2024) [YT0044]; another, two years there, finds even that hard (interviewed by BD Jahangir Vlog, August 2025) [YT0090].
 
 For a visa of Tk 8 lakh (our guess for all three), with a room given, food at KD 30 and no loan interest:
 
@@ -279,7 +279,7 @@ The price against the basic pay, and that is settled before you fly. On KD 75, w
 Bangladesh's ambassador in Kuwait calls the "free visa" a fraud (Jamuna TV, October 2026) [YT0112].
 
 - **Sold on soun ahli (শোন আহলি):** a man there wrote to Asikul, who lives in Kuwait and makes videos, that he had no work after a month (Life in Kuwait with Asikul, October 2025) [YT0053]. Asikul says trained welders, electricians and AC technicians needn't worry about finding work [YT0055]. But he also says to drop the "free visa" idea: with your residence at one place and your work at another, you can be fined or jailed [YT0113]. The residence must be with the company you really work for [YT0114].
-- **Sold on khadem (house visa):** a security guard two and a half years there, earning at most KD 150 (BD Jahangir Vlog, January 2026) [YT0038], pays KD 900 to 1,000 every two years to renew [YT0036]. If caught, nothing protects him [YT0040].
+- **Sold on khadem (house visa):** a security guard two and a half years there, earning at most KD 150 (interviewed by BD Jahangir Vlog, January 2026) [YT0038], pays KD 900 to 1,000 every two years to renew [YT0036]. If caught, nothing protects him [YT0040].
 - **House visas, new ones:** reported closed to Bangladeshis (see Who can go now). Don't pay for one. The Embassy attests a house visa only with the sponsor or his attorney there [D0024].
 - **Farm (majra, মাজরা):** KD 100 with food and room, says the man who runs Tushar Mia 16, who may be selling (June 2024) [YT0060]. In Abdali there is no bank, so your pay goes home through your sponsor [YT0063].
 

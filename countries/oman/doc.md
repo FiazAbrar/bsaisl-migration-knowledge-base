@@ -225,14 +225,14 @@ Don't go on a visit visa to work. Since 31 October 2023 nobody can change one in
 | Supermarket, new (Easy life vlog, from friends who work there, February 2026) | 12 to 13, some 15 to 16 [YT0030, YT0031] | RO 80 to 120 [YT0029] | Given, with room [YT0032] |
 | Labourer, no trade, the sum of the man who runs K Danger2 and works in the Gulf (March 2026) | 10 | RO 120 to 130 [YT0027] | Already taken off, with room |
 | Mall in Ibri (MR.Mahfuz, who works there, June 2025) | 12, no days off [YT0034] | RO 150, or 169 with overtime [YT0033] | He cooks |
-| Housework, a Bangladeshi woman (Probash Time, June 2025) | Shut in until Eid [YT0046] | RO 80, then RO 120 in a second house [YT0044, YT0045] | She keeps RO 20 |
+| Housework, a Bangladeshi woman (interviewed by Probash Time, June 2025) | Shut in until Eid [YT0046] | RO 80, then RO 120 in a second house [YT0044, YT0045] | She keeps RO 20 |
 
 The presenter of Probashi 24 says fishing pays little but gives no figure (September 2026) [YT0041]. In September 2026 an immigration officer said Oman had stopped taking women for housework [C0121].
 
 **A worked sum for farm work.** RO 1 is Tk 322 [KA0002]. We use the older prices and leave out interest. Both sums assume full pay every month.
 
 - *Goes well:* you paid Tk 2.5 lakh [YT0016] and earn RO 100 with food and room [YT0065, YT0036]. You spend RO 10 on phone and small things, our guess. About Tk 29,000 is left each month. The debt takes about 9 months.
-- *Goes badly:* you paid Tk 4 lakh [YT0016], earn RO 100 and spend about RO 35 on all living costs, which the man of Batagashi official, filming on a farm (February 2026), calls tight [YT0040]. About Tk 21,000 is left. The debt takes about 19 months.
+- *Goes badly:* you paid Tk 4 lakh [YT0016], earn RO 100 and spend about RO 35 on all living costs, which the man who runs Batagashi official, filming on a farm (February 2026), calls tight [YT0040]. About Tk 21,000 is left. The debt takes about 19 months.
 
 Ask who pays renewal too. An individual farm owner's ministry fee is RO 141 or RO 241 a worker [KB0053, KB0054]. Oman's leaflet says the employer pays [E0151].
 

@@ -365,10 +365,10 @@ This comes from 20 videos by 12 makers (2020 to 2026), the comments under them, 
 In 2026, 11,389 people were cleared for Qatar as supervisors or foremen and 4,051 as managers, directors or owners [YT0001]. The counts show the name on the form. They don't show what work anyone did. Some do that work. We think many do not, but nobody has counted.
 
 - **The names change too fast.** Managers were 11 of 1,768 people in April 2023 and 2,920 of 8,325 that November [YT0003, YT0004]. Supervisors and foremen were 2,108 in July 2026 and 149 in November [YT0005, YT0008]. Real jobs rarely change that fast. Why the names do, the counts can't say.
-- **Some people report it.** In comments we couldn't check, a man with "civil engineer" on his visa said he is no engineer [YT0017], and a "development manager" said his agency told him he would deliver food [YT0018]. Neither said he had started work. A man who sends workers abroad and runs the channel Rakib On Camera said in December 2025 that men with titles like accountant do building labour [YT0011].
-- **Why, perhaps:** Qatar approves workers by number, job and nationality [W0023]. The man who runs the channel tGal, who also sends workers abroad, says a person sending a visa may use an approval in another job's name because he has none for the real one (September 2023) [YT0015].
+- **Some people report it.** In comments we couldn't check, a man with "civil engineer" on his visa said he is no engineer [YT0017], and a "development manager" said his agency told him he would deliver food [YT0018]. Neither said he had started work. Rakib Khan, who sends workers abroad, said on his channel Rakib On Camera (December 2025) that men with titles like accountant do building labour [YT0011].
+- **Why, perhaps:** Qatar approves workers by number, job and nationality [W0023]. Rakib Khan also says a person sending a visa may use an approval in another job's name because he has none for the real one (on his other channel, tGal, September 2023) [YT0015].
 
-**Don't accept a wrong title for its benefits.** It won't bring your family: that needs a technical or specialised job and QR 10,000 a month, or QR 6,000 with family housing [E0058]. Some titles can take a car licence and others can't, but the list changes and isn't published [QM0014]. Qatar asks for education certificates that match the job [W0028]. The man of Rakib On Camera, who sends workers abroad, says police can fine, jail or send home someone found in other work [YT0012]; we couldn't confirm this for a man working for his own sponsor.
+**Don't accept a wrong title for its benefits.** It won't bring your family: that needs a technical or specialised job and QR 10,000 a month, or QR 6,000 with family housing [E0058]. Some titles can take a car licence and others can't, but the list changes and isn't published [QM0014]. Qatar asks for education certificates that match the job [W0028]. Rakib Khan says police can fine, jail or send home someone found in other work [YT0012]; we couldn't confirm this for a man working for his own sponsor.
 
 **What it costs to go**
 
@@ -386,12 +386,12 @@ In 2026, 11,389 people were cleared for Qatar as supervisors or foremen and 4,05
 
 | Job | Pay | Hours |
 |---|---|---|
-| Building helper (Probashi Raihan, filmed on a site, August 2025) | QR 1,300 with food money [YT0060] | 8; the man of K Danger2 says two more bring QR 250 to 290 (February 2026) [YT0065] |
+| Building helper (Probashi Raihan, filmed on a site, August 2025) | QR 1,300 with food money [YT0060] | 8; the man who runs K Danger2 says two more bring QR 250 to 290 (February 2026) [YT0065] |
 | Mason (Probashi Raihan, August 2025) | QR 1,800 to 1,900 [YT0062] | not said |
 | Electrician who knows the whole job (Probashi Raihan, August 2025) | QR 2,200 [YT0061] | not said |
 | Supermarket (K Danger2, September 2026) | QR 1,200 to 1,300, basic pay [YT0067] | long, he says [YT0086] |
 | Car washer, who told it to the maker of Infory (January 2025) | QR 1,000 [YT0081]; tips QR 500 to 600, by luck [YT0070] | 12 [YT0080] |
-| Coffee shop, an Indian worker (Samar007 Vlogs, February 2023) | QR 1,800 with food money; QR 100 of it is for giving up his one day off a month [YT0074, YT0087] | 9; at first 12 [YT0073] |
+| Coffee shop, an Indian worker interviewed by Samar007 Vlogs (February 2023) | QR 1,800 with food money; QR 100 of it is for giving up his one day off a month [YT0074, YT0087] | 9; at first 12 [YT0073] |
 
 The law allows 10 hours at most, overtime included [L0027], so the car washer works too long for the lowest legal wage. A trade adds about QR 200 to 900 a month, by the figures of Probashi Raihan and K Danger2 [YT0062, YT0061, YT0085].
 
@@ -411,7 +411,7 @@ We give no payback time for a free visa. It is illegal work, and one QR 12,000 s
 
 **Before you pay**
 
-1. Read the job and the company on the visa printout and in the contract (see Work visa: company worker, Step 1, item 5). If it isn't the job you were promised, don't sign the contract at the visa centre and don't take the medical. The man who runs tGal and sends workers abroad says cancelling after the medical costs money (September 2023) [YT0016].
+1. Read the job and the company on the visa printout and in the contract (see Work visa: company worker, Step 1, item 5). If it isn't the job you were promised, don't sign the contract at the visa centre and don't take the medical. Rakib Khan, who sends workers abroad, says cancelling after the medical costs money (his channel tGal, September 2023) [YT0016].
 2. Ask: who pays my salary, who pays for my residence card, and where will I work? Talk to a worker there.
 3. "We'll change the title later": who does it, and who pays? (See Changing the job title on the permit.)
 

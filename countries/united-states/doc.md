@@ -132,7 +132,7 @@ This comes from 15 YouTube videos, December 2022 to October 2026. About a dozen 
 **What newcomers earn and spend in New York.** The lowest legal pay in the city is USD 17 an hour, and stays so in 2027 [YT0003].
 
 - **Food delivery:** a Bangladeshi rider in New York made USD 41 in a busy hour he filmed in April 2024 (Asraful Vlog USA), and works 15 to 16 hours on some days [YT0006, YT0007]. Petrol and tax come out of that, and three traffic tickets cost him USD 450 [YT0009]. The apps then kept new riders on a waiting list [YT0008].
-- **City traffic jobs:** a New York police officer from Bangladesh says (Me n More, March 2025) you can apply as soon as you have a green card [YT0041].
+- **City traffic jobs:** a New York police officer from Bangladesh told the channel Me n More (March 2025) you can apply as soon as you have a green card [YT0041].
 - **Costs in New York:** one adult with a flat of their own in Queens needs about USD 4,800 a month after tax, and a family of four with one earner about USD 8,000, researchers at MIT work out [YT0064, YT0065]. The city's own study says someone on the lowest pay would have needed 90 hours of work a week to cover the full cost of living in 2022 [YT0063].
 - **America as a whole:** the Bangladeshi channel America Bangla 24 gives (July 2026) USD 2,500 to 3,500 a month for one person and 6,000 to 7,500 for a family of four [YT0004, YT0005]. It is an average for the country, and it names no source.
 
@@ -161,7 +161,7 @@ Going without papers costs the most. In a video by Ruhul Khan USA from April 202
 **Before you pay anyone**
 
 1. Someone sells an EB-3 job? Get the company's name, find its phone number yourself, and ask its staff office if the job is real [YT0032]. If you must pay the employer for it, stop [YT0033].
-2. Someone "has a man inside the Embassy"? It is a lie, says a Bangladeshi who got his visit visa with no agent (Ruhul Khan USA, April 2023) [YT0040].
+2. Someone "has a man inside the Embassy"? It is a lie, says a Bangladeshi who got his visit visa with no agent (interviewed by Ruhul Khan USA, April 2023) [YT0040].
 3. Never pay a visa bond before the officer tells you to (see Step 2: Post the bond).
 4. For a family visa, ask your relative for the tax and income papers months early. Check that all are in your online case before the interview (see Step 2: Two visits to the Embassy).
 5. Going to study? Ask the university in writing for the full cost of a year with health insurance, and for campus jobs open to new students. Some let you apply free if you ask [YT0026].

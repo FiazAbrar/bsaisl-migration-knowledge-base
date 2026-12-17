@@ -247,19 +247,19 @@ This comes from six YouTube videos on five channels, February 2023 to October 20
 
 **What it costs, and who gets it.** BOESL takes Tk 44,850 or Tk 56,350, and you pay the visa fee and the Dhaka medical yourself [KB0001, KB0002]. We found no total from anyone who paid it. Our sums use Tk 1 lakh, which is our guess.
 
-People in Brunei still hear other prices. In January 2026 a Bangladeshi driver there for 12 years said (Man From Bangladesh) brokers take Tk 2.5 to 4 lakh, and that it takes two years to earn back [YT0016, YT0017]. The government way costs little, he said [YT0029]. Another man in the same video, there about three and a half years, had heard of Tk 5 lakh even "the government way", because brokers take it [YT0015]. BOESL has no agents and takes no cash [KB0009]. So anyone who asks for lakhs in BOESL's name isn't BOESL.
+People in Brunei still hear other prices. In January 2026 a Bangladeshi driver there for 12 years told the channel Man From Bangladesh that brokers take Tk 2.5 to 4 lakh, and that it takes two years to earn back [YT0016, YT0017]. The government way costs little, he said [YT0029]. Another man in the same video, there about three and a half years, had heard of Tk 5 lakh even "the government way", because brokers take it [YT0015]. BOESL has no agents and takes no cash [KB0009]. So anyone who asks for lakhs in BOESL's name isn't BOESL.
 
 **The interview.** Sumon Khan, who had worked in Brunei before, applied in 2024 and filmed it (his own channel, October 2024). A text message with his date came about a month later [YT0023]. He was asked by video call which tools and materials his trade uses [YT0024]. He had seven or eight years there and still wasn't picked [YT0025]. He says he first went there without learning a trade [YT0030]. He suspects a ring, but has no proof, and thought so before he went [YT0026]. Be ready to name the tools and steps of the trade you apply for.
 
 **What people find**
 
-- **Pay by the day.** Hasibur, a Bangladeshi building worker there, gets BND 20 a day (Probashi Hasibur, October 2026) [YT0004]. He also asks viewers who want to come to contact him [YT0031]. Don't: only BOESL may send you [R0107]. A man there about three and a half years (Man From Bangladesh, January 2026) says Chinese companies pay a labourer BND 35 to 40 a day, and Bangladeshi-run ones BND 30 to 35 [YT0012, YT0028]. BOESL's notices offer BND 20 to 22 [KB0003], so plan on that.
+- **Pay by the day.** Hasibur, a Bangladeshi building worker there, gets BND 20 a day (Probashi Hasibur, October 2026) [YT0004]. He also asks viewers who want to come to contact him [YT0031]. Don't: only BOESL may send you [R0107]. A man there about three and a half years (interviewed by Man From Bangladesh, January 2026) says Chinese companies pay a labourer BND 35 to 40 a day, and Bangladeshi-run ones BND 30 to 35 [YT0012, YT0028]. BOESL's notices offer BND 20 to 22 [KB0003], so plan on that.
 - **Rain.** At Bangladeshi-run companies, says the same man, no work means no pay that day [YT0013].
 - **The first month's pay is held back,** says Hasibur, the building worker (April 2026) [YT0007].
 - **Medical and insurance.** Hasibur says workers pay these (April 2026) [YT0008]. The agreement with BOESL says the employer pays [C0112].
 - **No work at first.** In February 2023 Arif, a Bangladeshi five years in Brunei, said on his channel BdArif Bruneii that newcomers may sit for one or two months [YT0019]. That was before BOESL became the only way.
 
-**What a building worker sent home.** Hasibur sent BND 465 in one month (Probashi Hasibur, October 2026), about Tk 44,000 [YT0005, YT0006]. He doesn't say what his full pay was. He puts living costs at Tk 10,000 to 15,000 [YT0011]. The man there about three and a half years (Man From Bangladesh, January 2026) says Tk 20,000 at the very least [YT0014].
+**What a building worker sent home.** Hasibur sent BND 465 in one month (Probashi Hasibur, October 2026), about Tk 44,000 [YT0005, YT0006]. He doesn't say what his full pay was. He puts living costs at Tk 10,000 to 15,000 [YT0011]. The man there about three and a half years (interviewed by Man From Bangladesh, January 2026) says Tk 20,000 at the very least [YT0014].
 
 **A worked sum.** BND 1 is Tk 95, the rate Hasibur got at the counter [YT0006]. We count interest at 24% a year, the most a microcredit NGO may charge [YT0027].
 

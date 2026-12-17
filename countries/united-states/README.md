@@ -231,7 +231,7 @@ This comes from 15 YouTube videos, December 2022 to October 2026. About a dozen 
 **What newcomers earn and spend in New York.** The lowest legal pay in the city is USD 17 an hour, and stays so in 2027 <sup>[19](#o19)</sup>.
 
 - **Food delivery:** a Bangladeshi rider in New York made USD 41 in a busy hour he filmed in April 2024 (Asraful Vlog USA), and works 15 to 16 hours on some days <sup>[N46 (2024)](#n46), [21:37](https://www.youtube.com/watch?v=bo_-DNMq5kc&t=1297s), [2:54](https://www.youtube.com/watch?v=bo_-DNMq5kc&t=174s)</sup>. Petrol and tax come out of that, and three traffic tickets cost him USD 450 <sup>[N46 (2024)](#n46), [18:14](https://www.youtube.com/watch?v=bo_-DNMq5kc&t=1094s)</sup>. The apps then kept new riders on a waiting list <sup>[N46 (2024)](#n46), [23:45](https://www.youtube.com/watch?v=bo_-DNMq5kc&t=1425s)</sup>.
-- **City traffic jobs:** a New York police officer from Bangladesh says (Me n More, March 2025) you can apply as soon as you have a green card <sup>[N47](#n47), [7:08](https://www.youtube.com/watch?v=5x_VDHa8ipg&t=428s)</sup>.
+- **City traffic jobs:** a New York police officer from Bangladesh told the channel Me n More (March 2025) you can apply as soon as you have a green card <sup>[N47](#n47), [7:08](https://www.youtube.com/watch?v=5x_VDHa8ipg&t=428s)</sup>.
 - **Costs in New York:** one adult with a flat of their own in Queens needs about USD 4,800 a month after tax, and a family of four with one earner about USD 8,000, researchers at MIT work out <sup>[N48](#n48)</sup>. The city's own study says someone on the lowest pay would have needed 90 hours of work a week to cover the full cost of living in 2022 <sup>[20](#o20)</sup>.
 - **America as a whole:** the Bangladeshi channel America Bangla 24 gives (July 2026) USD 2,500 to 3,500 a month for one person and 6,000 to 7,500 for a family of four <sup>[N49](#n49), [0:40](https://www.youtube.com/watch?v=YztsV2n0tes&t=40s), [1:25](https://www.youtube.com/watch?v=YztsV2n0tes&t=85s)</sup>. It is an average for the country, and it names no source.
 
@@ -260,7 +260,7 @@ Going without papers costs the most. In a video by Ruhul Khan USA from April 202
 **Before you pay anyone**
 
 1. Someone sells an EB-3 job? Get the company's name, find its phone number yourself, and ask its staff office if the job is real <sup>[N29](#n29), [2:45](https://www.youtube.com/watch?v=BRIwFvKik6U&t=165s)</sup>. If you must pay the employer for it, stop <sup>[6](#o6)</sup>.
-2. Someone "has a man inside the Embassy"? It is a lie, says a Bangladeshi who got his visit visa with no agent (Ruhul Khan USA, April 2023) <sup>[N55 (2023)](#n55), [8:21](https://www.youtube.com/watch?v=B4VZOusUulo&t=501s)</sup>.
+2. Someone "has a man inside the Embassy"? It is a lie, says a Bangladeshi who got his visit visa with no agent (interviewed by Ruhul Khan USA, April 2023) <sup>[N55 (2023)](#n55), [8:21](https://www.youtube.com/watch?v=B4VZOusUulo&t=501s)</sup>.
 3. Never pay a visa bond before the officer tells you to (see [Step 2: Post the bond](#step-2-post-the-bond)).
 4. For a family visa, ask your relative for the tax and income papers months early. Check that all are in your online case before the interview (see [Step 2: Two visits to the Embassy](#step-2-two-visits-to-the-embassy)).
 5. Going to study? Ask the university in writing for the full cost of a year with health insurance, and for campus jobs open to new students. Some let you apply free if you ask <sup>[N51](#n51), [2:30](https://www.youtube.com/watch?v=yQB4paRuEp8&t=150s)</sup>.

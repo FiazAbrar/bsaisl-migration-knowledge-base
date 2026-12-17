@@ -592,7 +592,7 @@ Your work pass ties you to one employer for everything. The PLKS (Pas Lawatan Ke
   > **Need to know**
   > - Does any agency refund part of the package when a worker fails FOMEMA, and is this ever written into the চুক্তি?
 
-- **Renew:** only your employer can renew the pass, once a year, up to 10 years (see How long you can stay and renewing) [L0079, L0044, L0050]. Workers call it ভিসা রিনিউ (visa renewal) [YI0016]. The official cost in manufacturing, construction or services is about RM2,055 (Tk 63,000): the RM1,850 levy, RM60 for the pass, RM125 processing and RM20 visa, all payable by the employer [M0227, M0226, M0228, L0068]. In practice many workers pay RM2,500 to 3,200 a year (Tk 77,000 to 98,000), a CPD researcher says [YG0001]; a Bangladeshi worker in Kuala Lumpur, on what he calls a kind of free visa, said in August 2026 (Unseen Africa) that it now costs him about RM4,000 [YT0028].
+- **Renew:** only your employer can renew the pass, once a year, up to 10 years (see How long you can stay and renewing) [L0079, L0044, L0050]. Workers call it ভিসা রিনিউ (visa renewal) [YI0016]. The official cost in manufacturing, construction or services is about RM2,055 (Tk 63,000): the RM1,850 levy, RM60 for the pass, RM125 processing and RM20 visa, all payable by the employer [M0227, M0226, M0228, L0068]. In practice many workers pay RM2,500 to 3,200 a year (Tk 77,000 to 98,000), a CPD researcher says [YG0001]; a Bangladeshi worker in Kuala Lumpur, on what he calls a kind of free visa, told the channel Unseen Africa in August 2026 that it now costs him about RM4,000 [YT0028].
 - **Quit:** to quit, you give 2 months' notice or pay 2 months' wages, and pay your own fare home; Immigration normally cancels the pass at once [L0145, M0066, J0035].
 
   > **Need to know**
@@ -679,23 +679,23 @@ This comes from 21 YouTube videos, 2022 to November 2026. About a dozen men who 
 
 **What it costs now.** The announced maximum for a private agency is Tk 1,54,000 [YT0002]. Real deals are far higher. In November 2026 Somoy TV found many people agreeing Tk 6 to 7 lakh with brokers, and one man, in Dhaka for his medical, who had paid Tk 7.5 lakh without knowing which agency was sending him [YT0005, YT0004]. A few go free: 103 workers chosen through BOESL landed on 27 November 2026 [YT0001]. [Where a Tk 5.5 lakh deal goes](#where-a-tk-55-lakh-deal-goes) shows who gets the money.
 
-The price often rises after you start paying. A furniture-factory worker who arrived in February 2024 was told Tk 4 to 4.5 lakh by a man from the next village (Tazuddin Hawlader, September 2025) [YT0007]. After about Tk 5 lakh he was told to pay more or lose it all [YT0009]. In the end he paid Tk 6,45,000, then had to say on video that it was Tk 78,990 [YT0010, YT0011].
+The price often rises after you start paying. A furniture-factory worker who arrived in February 2024 (interviewed by Tazuddin Hawlader, September 2025) was told Tk 4 to 4.5 lakh by a man from the next village [YT0007]. After about Tk 5 lakh he was told to pay more or lose it all [YT0009]. In the end he paid Tk 6,45,000, then had to say on video that it was Tk 78,990 [YT0010, YT0011].
 
 **What they found.**
 
-- The job can change. A factory worker two years in Malaysia was promised packing work and given other work (Tazuddin Hawlader, October 2025) [YT0017].
+- The job can change. A factory worker two years in Malaysia (interviewed by Tazuddin Hawlader, October 2025) was promised packing work and given other work [YT0017].
 - A "free" room can cost RM50 to 60 a month, says the furniture-factory worker [YT0015].
-- Don't count on a cashier's job. Work-pass holders may not do customer-facing work [L0054], and a supermarket worker in Kuala Lumpur says Immigration stopped it there (Jalan Misu, August 2026) [YT0055].
+- Don't count on a cashier's job. Work-pass holders may not do customer-facing work [L0054], and a supermarket worker in Kuala Lumpur says Immigration stopped it there (interviewed by Jalan Misu, August 2026) [YT0055].
 - If too many men come, there is no overtime, as a new company worker found in October 2023 (Monir Bhai) [YT0026].
-- Many workers go five to seven months without pay, says a Bangladeshi 15 years in Malaysia (Unseen Africa, August 2026) [YT0029].
+- Many workers go five to seven months without pay, says a Bangladeshi 15 years in Malaysia (interviewed by the channel Unseen Africa, August 2026) [YT0029].
 
 **Pay and hours.** The basic is RM1,700 for almost every job, so overtime makes the difference [Z0137].
 
-- **Supermarket:** 11.5 hours of work a day, 4 of them overtime, for RM2,800 to 2,900 a month. The worker who says this (Jalan Misu, August 2026) buys his own food [YT0050, YT0051, YT0052].
+- **Supermarket:** 11.5 hours of work a day, 4 of them overtime, for RM2,800 to 2,900 a month. The worker who says this (interviewed by Jalan Misu, August 2026) buys his own food [YT0050, YT0051, YT0052].
 - **Restaurant:** about RM2,500 with overtime, and food is free, workers at a small roadside restaurant told Eman Khan (his own channel, October 2026) [YT0040, YT0041].
 - **Factory:** a 2024 payslip that Manik Shah, a factory operator, read out on his channel (June 2024) shows about 343 hours in a month for RM2,551 [YT0022, YT0023, YT0024, YT0025]. By law he looks RM200 to 500 short (our sum). Check yours: see What the job pays: a correct payslip.
 
-Two workers say they send home Tk 50,000 or a little more a month: the factory worker two years there (Tazuddin Hawlader, October 2025) and Bipul, who makes videos (Bipul bd vlogs, November 2026) [YT0020, YT0056]. The factory worker says it is better not to come than to pay Tk 5 to 6 lakh [YT0018]. Bipul says come.
+Two workers say they send home Tk 50,000 or a little more a month: the factory worker two years there (interviewed by Tazuddin Hawlader, October 2025) and Bipul, who makes videos (Bipul bd vlogs, November 2026) [YT0020, YT0056]. The factory worker says it is better not to come than to pay Tk 5 to 6 lakh [YT0018]. Bipul says come.
 
 **Two sums, each with a Tk 7 lakh debt.** RM1 is Tk 30.6 [YI0024]. Interest here is 24% a year, the most a microcredit NGO may charge [YI0021].
 
@@ -718,7 +718,7 @@ Two workers say they send home Tk 50,000 or a little more a month: the factory w
 - **No job or no pay:** go to the High Commission and the Labour Office (see [After you arrive, item 1](#after-you-arrive-item-1); see If you aren't paid).
 - **No valid pass:** some people can go home for RM520 plus the ticket (see Going home without valid papers) [L0120, L0123]. If your employer reported you as run away, you are blacklisted and appear not to qualify [L0060, H0008]. Nor do you if you registered in an earlier programme and stayed [H0008].
 - **If you are caught:** it is usually three months' jail and RM3,100, says the presenter of J For Jamal, who talks to returned men (July 2026) [YT0037]. Some are fined RM10,000, and those who can't pay stay longer [YT0081, YT0082].
-- **Prepare for an arrest:** learn by heart your passport number and the phone number of someone in Malaysia. Leave copies of your papers with them [YT0064]. A Bangladeshi caught in a raid at work showed copies of his permit and was still held about two weeks, until his boss came with his papers (J For Jamal, March 2025) [YT0068, YT0069, YT0070]. Another had nothing to prove he was Bangladeshi and was held nine months on a three-month sentence, the presenter of J For Jamal says (July 2026) [YT0038] (see If you are detained).
+- **Prepare for an arrest:** learn by heart your passport number and the phone number of someone in Malaysia. Leave copies of your papers with them [YT0064]. A Bangladeshi caught in a raid at work (interviewed by J For Jamal, March 2025) showed copies of his permit and was still held about two weeks, until his boss came with his papers [YT0068, YT0069, YT0070]. Another had nothing to prove he was Bangladeshi and was held nine months on a three-month sentence, the presenter of J For Jamal says (July 2026) [YT0038] (see If you are detained).
 
 > **Need to know**
 > - Has any private agency sent workers yet, and what did they pay?
@@ -3589,7 +3589,7 @@ PRM is run by Immigration alone, with no agents; don't pay any broker or anyone 
 
 ### If you are detained
 
-With a valid passport a detainee needs only a ticket, and the depot takes them to the airport and clears them [L0017]. A Bangladeshi caught at work said (J For Jamal, March 2025) copies of his permit and passport didn't get him out; he was held about two weeks, until his company boss came with his papers [YT0068, YT0069, YT0070]. If the pass is valid, the family should tell the employer at once. Anyone at risk should learn by heart a passport number and the phone number of someone in Malaysia: without them, a three-month sentence can last many months longer, say the presenters of Al Qays International (December 2024) and J For Jamal (July 2026), who talk to returned men [YT0062, YT0038, YT0039]. Without a passport, the camp sends the Travel Permit application and the High Commission issues the Travel Permit to the camp [L0017]. High Commission officers visit prisons as well as detention camps [H0023]. For family contact with a detainee, see [What can get you jailed or deported, After arrest](#after-arrest).
+With a valid passport a detainee needs only a ticket, and the depot takes them to the airport and clears them [L0017]. A Bangladeshi caught at work told J For Jamal (March 2025) that copies of his permit and passport didn't get him out; he was held about two weeks, until his company boss came with his papers [YT0068, YT0069, YT0070]. If the pass is valid, the family should tell the employer at once. Anyone at risk should learn by heart a passport number and the phone number of someone in Malaysia: without them, a three-month sentence can last many months longer, say the presenters of Al Qays International (December 2024) and J For Jamal (July 2026), who talk to returned men [YT0062, YT0038, YT0039]. Without a passport, the camp sends the Travel Permit application and the High Commission issues the Travel Permit to the camp [L0017]. High Commission officers visit prisons as well as detention camps [H0023]. For family contact with a detainee, see [What can get you jailed or deported, After arrest](#after-arrest).
 
 > **Need to know**
 > - How does family visit a detainee in an Immigration depot?

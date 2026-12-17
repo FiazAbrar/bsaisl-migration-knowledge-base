@@ -129,12 +129,12 @@ This comes from 11 YouTube videos, 2020 to 2026. About eight men speak about the
 
 **The work**
 
-- **Strawberries, Manolada (2025):** EUR 35 to 40 for seven hours, says a Bangladeshi strawberry worker there (Hasan Bro, November 2025) [YT0018, YT0019]. The legal minimum is EUR 41.09 for a full day [OG0093], about EUR 36 for seven hours out of eight.
+- **Strawberries, Manolada (2025):** EUR 35 to 40 for seven hours, says a Bangladeshi strawberry worker there (interviewed by Hasan Bro, November 2025) [YT0018, YT0019]. The legal minimum is EUR 41.09 for a full day [OG0093], about EUR 36 for seven hours out of eight.
 - **Olives (2024):** about EUR 55 for eight hours, 24 to 25 days a month, says Hasan, a Bangladeshi farm worker who makes videos (Hasan In Europe, November 2024) [YT0023, YT0025].
-- **No work lasts all year.** People move from crop to crop, says Hasan, the farm worker (September 2024) [YT0028]. Hotels have work for five or six months, says a hotel worker there (Bappy Eu Vlog, January 2026) [YT0039].
+- **No work lasts all year.** People move from crop to crop, says Hasan, the farm worker (September 2024) [YT0028]. Hotels have work for five or six months, says a hotel worker there (interviewed by Bappy Eu Vlog, January 2026) [YT0039].
 - **Sewing shops in Athens (2026):** new people without papers get EUR 3 to 3.50 an hour, for 10 to 12 hours a day, say men filmed there by Hasan In Europe (March 2026) [YT0035].
 - **The room:** on farms, often a container with cold water [YT0026]. A video of April 2020 by ATHENSBD24, a channel of Bangladeshis in Athens, shows huts of bamboo and plastic [YT0033].
-- **The foreman (mastura, মাস্তুরা) holds your pay.** The 2020 video of ATHENSBD24 says the owner pays him, and he pays you. It says some foremen took EUR 100 to 150 from each man a season, and EUR 20 to 30 a month for a hut [YT0030, YT0031, YT0032]. In November 2025 a strawberry worker two years in Greece said his pays in full (Hasan Bro), but he was filmed at work with his crew [YT0020].
+- **The foreman (mastura, মাস্তুরা) holds your pay.** The 2020 video of ATHENSBD24 says the owner pays him, and he pays you. It says some foremen took EUR 100 to 150 from each man a season, and EUR 20 to 30 a month for a hut [YT0030, YT0031, YT0032]. In November 2025 a strawberry worker two years in Greece told Hasan Bro that his pays in full, but he was filmed at work with his crew [YT0020].
 
 **What is left**
 
