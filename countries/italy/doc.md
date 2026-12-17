@@ -80,7 +80,7 @@ A legal job reaches a Bangladeshi worker through a person, not a list: an employ
 
 #### The quota and the click day
 
-The government sets the quota; employers pre-fill their applications online, then race to send them on click day, which are handled mostly in order of arrival [P0036, W0142]. Applications ran at about five times the places: 609,000 for 132,000 in 2023 and 718,000 for 147,000 in 2024 [N0160]. Few end in a job: of 127,707 places given out for 2023, only 16,188 (about 13%) led to a signed contract and a permit request [N0052]. By December 2025 the 2024 round had produced 24,858 permit requests for 146,850 places (16.9%), and the 2025 round 14,349 for 181,450 (7.9%) [QA0005, QA0004]. Since October 2025 a private employer may file at most three requests a year; more must go through an employer organisation or labour consultant, who must keep the number in line with the firm's turnover and staff ("Work visa: Decreto Flussi worker (non-seasonal)", Step 2) [P0038, P0039, W0034].
+The government sets the quota; employers pre-fill their applications online, then race to send them on click day, which are handled mostly in order of arrival [P0036, W0142]. Applications ran at about five times the places: 609,000 for 132,000 in 2023 and 718,000 for 147,000 in 2024 [N0160]. Few places end in a permit: of 127,707 places given out for 2023, only 16,188 (about 13%) led to a signed contract and a permit request [N0052]. By December 2025 the 2024 round had produced 24,858 permit requests for 146,850 places (16.9%), and the 2025 round 14,349 for 181,450 (7.9%) [QA0005, QA0004]. These are shares of all places, for every nationality, and most of the other places never became a visa, so they don't show how many people arrive to no employer (for Bangladeshis, see Size). Since October 2025 a private employer may file at most three requests a year; more must go through an employer organisation or labour consultant, who must keep the number in line with the firm's turnover and staff ("Work visa: Decreto Flussi worker (non-seasonal)", Step 2) [P0038, P0039, W0034].
 
 #### Who sells the nulla osta
 
@@ -126,6 +126,7 @@ The contract of stay commits the employer to pay your journey home [W0067]. Work
 
 #### What people really pay
 
+- **Tk 25 to 26 lakh for a sponsor visa, Tk 12 to 16 lakh for a farm visa:** what brokers ask, says one man who had paid them, in September 2026 [YT0001].
 - **USD 10,000 to 15,000 (about Tk 12.4 to 18.7 lakh):** what brokers charge, the Embassy's November 2026 seminar heard [N0034, G0077].
 - **EUR 15,000 (about Tk 20.9 lakh):** what Prime Minister Meloni said migrants paid for click days, and the work-visa price of the 2025 embassy bribery ring [N0101, N0078, G0001].
 - **EUR 7,000 up front and as much again on the visa (about Tk 19.5 lakh in all):** a Gazipur man in 2025 [N0115, D0090, G0001].
@@ -157,7 +158,7 @@ Families sell land, pool savings and take bank loans: the Madaripur man took loa
 - **Hotels:** EUR 1,412.60 a month (about Tk 1.97 lakh) at the lowest level, paid 14 times a year [L0040, L0042, G0001].
 - **Cleaning:** EUR 1,413.50 a month (about Tk 1.97 lakh) full-time [L0046, G0001].
 
-Full tables are under Your rights at work. In practice, unskilled or seasonal workers earn at most Tk 1 to 1.5 lakh a month, and skilled workers EUR 1,500 to 2,500 (about Tk 2.1 to 3.5 lakh) [N0146, N0147, G0001]. Wages must be paid through a bank or post office, never in cash, and an employer who pays cash is fined EUR 1,000 to 5,000 [G0057, G0058]. Income tax and the end of tax deductions for family in Bangladesh: see Sending money home.
+Full tables are under Your rights at work. In practice, unskilled or seasonal workers earn at most Tk 1 to 1.5 lakh a month, and skilled workers EUR 1,500 to 2,500 (about Tk 2.1 to 3.5 lakh) [N0146, N0147, G0001]. Wages must be paid through a bank or post office, never in cash, and an employer who pays cash is fined EUR 1,000 to 5,000 [G0057, G0058]. Room and food took about EUR 300 to 400 (about Tk 42,000 to 56,000) a month in 2024, two workers said [YT0031, YT0018, G0001]. Income tax and the end of tax deductions for family in Bangladesh: see Sending money home.
 
 #### What goes unpaid
 
@@ -186,7 +187,7 @@ A seasonal worker who paid Tk 6 lakh can't save it back in one nine-month season
 The nulla osta ties you to one employer until you arrive and sign your contract; after that the permit for work is looser: losing or leaving the job does not cancel it, and it lets you do other legal work [W0031, W0041, L0013, L0114].
 
 - **To enter:** only the employer, or its employer organisation or labour consultant, can file the nulla osta naming you, and after the Embassy's checks it must confirm within 15 days or the nulla osta is revoked ("Work visa: Decreto Flussi worker (non-seasonal)", Step 3; "Work visa: Decreto Flussi worker (non-seasonal)", Step 5) [N0113, W0034, P0024, P0025].
-- **To get the first permit:** the employer must sign the contratto di soggiorno (contract of stay) with you and send it online to the SUI within 15 days of your entry, or the nulla osta is revoked unless the delay was not your fault; until then you work only on the nulla osta ("Work visa: Decreto Flussi worker (non-seasonal)", Step 7) [P0027, P0028, W0038, W0043]. In practice workers have waited up to a year for a Prefettura appointment while employers disappeared, and one worker could work only for the employer that had filed for him, with no permit or health care, because it was behind on its social security payments [D0095, N0055, N0056]. In August 2026 Bangladesh told Italy that several hundred workers who entered in 2022-23 could not change employer or extend their permits because their sponsors could not be reached [B0038]. If the employer never signs, a job-seeking permit needs the written authorisation of the head of the SUI, and Questure issued only 666 job-seeking permits in all in 2025 (see Changing employer) [QA0023, QA0025].
+- **To get the first permit:** the employer must sign the contratto di soggiorno (contract of stay) with you and send it online to the SUI within 15 days of your entry, or the nulla osta is revoked unless the delay was not your fault; until then you work only on the nulla osta ("Work visa: Decreto Flussi worker (non-seasonal)", Step 7) [P0027, P0028, W0038, W0043]. In practice workers have waited up to a year for a Prefettura appointment while employers disappeared, and one worker could work only for the employer that had filed for him, with no permit or health care, because it was behind on its social security payments [D0095, N0055, N0056]. In August 2026 Bangladesh told Italy that several hundred workers who entered in 2022-23 could not change employer or extend their permits because their sponsors could not be reached [B0038]. If the employer never signs, a job-seeking permit needs the written authorisation of the head of the SUI, and Questure issued only 666 job-seeking permits in all in 2025 (see If the employer never signs) [QA0023, QA0025].
 - **To renew:** the permit lasts as long as the contract, up to 1 year for a fixed-term contract and 2 years for a permanent one, and each renewal up to 3 years; you ask the Questura of the province where you live at least 90 days before it expires (see Your residence permit) [W0057, L0109]. Workers have accepted under EUR 7 an hour because they needed the job to renew [L0051].
 - **To quit:** resign only online on the Ministry of Labour form, since a paper letter has no effect; resigning does not cancel the permit, but it loses NASpI (unemployment pay) unless you resign for just cause (see Changing employer or leaving) [L0095, L0015, L0070, L0071].
 - **To change employer:** a permit for employment can be used for other legal work [L0114]. Blue Card holders and out-of-quota carers need the labour office's approval to change employer in their first 12 months, and seasonal workers change through SIISL, the government job-matching platform (see Changing employer) [W0083, D0064, D0037].
@@ -205,7 +206,7 @@ A common failure is paying for a nulla osta and arriving to no job, no contract 
 #### What people believe, and the facts
 
 - **"A nulla osta means I can go."** It only authorises the employer to hire you: the Embassy decides the visa, and only after the employer confirms [N0028, W0040, P0025]. Many 2023-24 nulla osta were frozen and then rejected (see Status) [W0094].
-- **"With the visa, a job is waiting."** Many found no employer: one man fell into irregular status because the company that was to hire him did not exist [N0124]. Only about 13% of the 2023 quota, 16.9% of the 2024 quota and 7.9% of the 2025 quota had ended in a contract and a permit request at the last count (see The quota and the click day) [N0052, QA0005, QA0004].
+- **"With the visa, a job is waiting."** Many found no employer: one man fell into irregular status because the company that was to hire him did not exist [N0124]. How many is not known. Of the Bangladeshis given visas in the 2025 round, 1,038 of 1,874 had asked for a permit by December 2025, and some had not travelled yet [QA0011]. One association estimates that about 80% of those who came in 2020 to 2023 became undocumented [B0035].
 - **"I came legally, so Italy will treat me as a victim."** A Naples social worker says the state treats such workers as fraudsters, and many try special protection instead, a two-year permit that can no longer be turned into a work permit (see Asylum) [N0087, N0088, A0085].
 - **"Someone at the Embassy can speed it up."** Officials and middlemen were arrested over exactly this offer in 2025 (see The embassy queue), and the Embassy says paying intermediaries risks cancellation of the visa and legal action [N0072, N0073, K0012].
 - **"An L/N 'carta blu' nulla osta is a sure visa."** Brokers sell it, but it is only for highly qualified jobs, holding one does not guarantee a visa, and very few Bangladeshi applicants have got one [M0015, M0013, M0014].
@@ -225,6 +226,66 @@ A common failure is paying for a nulla osta and arriving to no job, no contract 
 - **Through another EU country:** one man paid an agency EUR 11,000 (about Tk 15.4 lakh) to go to Bucharest, in Romania, where he was offered undeclared building work, 12 hours a day, 7 days a week [N0122, R0012, G0001]. He refused, paid EUR 300 (about Tk 41,900) more for the Romanian nulla osta he needed to look for another job, then flew to Italy to join a cousin, since Romania is now in the Schengen area [R0013, R0014, G0001]. A Tangail man who worked two years in Romania through a broker went on to Italy irregularly after several attempts, found no work and came home unable to walk [PI0304, PI0305].
 - **Through the Balkans: it can end in a forest.** A Feni man, back from Saudi Arabia, agreed Tk 18 lakh with a broker ring for Italy; on 16 June 2026 he was taken to the United Arab Emirates, then through North Macedonia and Serbia by road to Hungary, where he was kept in a forest, fell ill and died in hospital [PI0319, PI0320]. A ring member told the family he was in hospital and could not talk, then could not be found again, and the family learned of the death from the local police [PI0362, PI0332].
 - **Staying without a permit: it ends in a CPR, expulsion and a ban across Europe.** If police can't remove someone at once, the Questore (head of the Questura) can hold them in a CPR (Centro di Permanenza per i Rimpatri, a detention centre before removal) for three months, which a judge can extend [L0106, L0107, L0108]. An expulsion brings a 3 to 5-year ban recorded in the Schengen Information System, which bars every EU and Schengen country [L0103, L0104]. Italy returned over 120 Bangladeshis in 2025, and the Embassy warns that entering through dalals leads to immediate repatriation [M0034, M0035]. Workers who entered legally have ended there too: a Bangladeshi who came in 2023 was refused a permit by the Latina Questura, ordered expelled and held at Rome's Ponte Galeria CPR [D0097].
+
+### What people who went say
+
+This comes from 18 YouTube videos, 2022 to 2026. Ten men speak about their own lives. The rest is a TV report and video makers in Italy. They can't show how often things happen.
+
+**What it costs now, and who takes it**
+
+- One man said in September 2026 that brokers ask Tk 25 to 26 lakh for a sponsor visa and Tk 12 to 16 lakh for a farm ("agriculture") visa [YT0001]. He is one voice, and he praises some agencies under his video. The visa itself costs Tk 21,830 at VFS [M0018, M0019, M0020]. The rest goes to middlemen, and the Embassy says paying one can get your visa cancelled [K0012].
+- He had filed three or four times, at Tk 50,000 to 1 lakh each, and got nothing back [YT0002]. The paper he was shown was someone else's, with his name put in [YT0003].
+- In 2023, says a video maker in Italy, a man he knew paid Tk 17 lakh when a nulla osta came. It was fake. After he filed it, the broker, who lived in Italy, stopped answering [YT0004, YT0005].
+- People who filed in 2023 and 2024 were still waiting in July 2025 [YT0006] (see Status).
+
+**A real visa, and no job**
+
+- One man spent Tk 22 lakh to go on a farm visa through a broker, Tk 10 lakh of it borrowed [YT0068, YT0069, YT0008]. He found no work in Rome for seven months [YT0009], and his sister says he never told the family [YT0010]. He died by suicide [YT0070]. Nobody can know all his reasons.
+- **If debt or having no work is weighing on you,** tell one person today: someone you live with, or your family. They would rather know. If you think about ending your life, call 112 now [V0042], or Telefono Amico, an Italian listening line, day and night: 02 2327 2327 [YT0063]. They may not speak Bangla.
+- A video maker in Italy says he has seen many come on a sponsor visa and get no papers, because the employer never did them [YT0011]. When it works, the first permit takes two or three months in a small place and about a year or more in a city [YT0012].
+- A video maker in Milan says people ask him about deals like this: the seller brings you, with no employer and no papers [YT0036]. Don't accept that.
+
+**Work, hours and pay**
+
+- **New, no papers:** a Bangladeshi owner pays EUR 700 to 1,000 a month for 9 to 12 hours a day, six or seven days a week, a factory worker said in 2023. Italian owners pay more: EUR 1,000 to 1,300 [YT0045, YT0046, YT0065]. Another man said EUR 5 to 6 an hour in 2024 [YT0016].
+- **Farm work when new:** years ago, one man found only 10 to 15 days a month, for four or five months [YT0013].
+- **Vineyard:** EUR 6.50 an hour in 2025, in a video that looks rehearsed [YT0022]. The overseer says EUR 5 [YT0066]. This worker's contract says 4 hours, but he works five or six, and mornings on another farm too [YT0023, YT0024, YT0067]. He spent Tk 12 lakh to come; he doesn't say how he came. After a year and a half he still couldn't pay his debt [YT0025, YT0026].
+- **Restaurants in Rome, October 2026:** EUR 1,000 to 1,200 a month for washing dishes [YT0027]. Waiters in the tourist area start at EUR 1,600 to 2,000, with English and Italian [YT0028, YT0029]. This is one video maker who praises the work and gives no hours.
+- **Factory, with papers:** EUR 8.90 an hour in 2023, five days a week [YT0047].
+- **New shipyard welder, with papers:** EUR 8 to 9 an hour in 2024, no room or food, says a video maker [YT0030]. Some got less (see What goes unpaid).
+- **Selling:** a stall needs a licence [YT0042]. On beaches, police take your goods [YT0019].
+
+**What is left each month**
+
+Two men put room and food at about EUR 300 to 400 a month in 2024 [YT0031, YT0018]. These sums leave out interest, at EUR 1 = Tk 139.6 [G0001].
+
+- **Goes well:** you pay Tk 25 lakh [YT0001] and the employer is real. At EUR 1,000 to 1,200 a month [YT0027], after EUR 400 for living, the debt takes about two to two and a half years, if you are never without work.
+- **Goes badly:** there is no employer. You get EUR 5.50 an hour [YT0016], 12 days a month [YT0013], 8 hours a day (our guess): about EUR 530. After EUR 400 for living, about Tk 18,000 is left. In a month with no work, the debt grows by about Tk 56,000. Seven such months add about Tk 3.9 lakh.
+
+**The sea route**
+
+Two men from Madaripur came through Libya. One said in January 2022 that he paid Tk 15 lakh [YT0037], after being told Tk 2.5 lakh would cover the crossing [YT0039]. The boy who slept beside him died on a later boat [YT0038]. The other was shut in crowded houses for about three months [YT0044]. He begs people not to come [YT0040]. Prices are higher now (see Irregular routes, and where an irregular stay ends).
+
+**What decides it**
+
+We think one thing matters most: an employer in Italy who really needs you and signs your papers in the first days. A real visa doesn't prove that. After that, a contract and some Italian help. This rests on these stories, so it is our view, not a count. The official counts are mixed. By December 2025, Bangladeshis had 1,874 visas in the 2025 round and 1,038 had asked for a permit [QA0011]. Some of the others had not travelled yet. For 2020 to 2023, one association thinks about 80% lost their papers [B0035].
+
+**Before you pay, ask**
+
+- What is the employer's full name and address? Can I speak to him at the workplace, on video?
+- Who signs my contract in the first 15 days? What do I get back, in writing, if he doesn't?
+- Is the nulla osta real? Check before you pay the rest ("Work visa: Decreto Flussi worker (non-seasonal)", Step 5).
+
+**If you have already paid, or are there**
+
+- **Cheated:** complain as in "Work visa: Decreto Flussi worker (non-seasonal)", Step 1, item 7.
+- **The employer won't sign, or can't be found:** act in the first days. Ask for the permit within 8 working days of entering [W0060], keep proof that it isn't your fault [W0038], and ask in writing for a job-seeking permit, with a lawyer or a union. It is often refused, and a new job alone doesn't fix it. The steps, and what the courts say, are in If the employer never signs.
+- **"Just claim asylum":** two video makers tell people this [YT0035, YT0064]. Asylum is for people in danger at home, not for a missing employer [A0106]. In 2025 Italy refused about 89% of Bangladeshi claims [A0039]. A refusal is also an order to leave and an entry ban [A0087]. An asylum permit can't become a work permit [A0030]. If you are in real danger at home, ask, and tell the truth (see Asylum).
+
+> **Need to know**
+> - Of the Bangladeshis who landed on a 2025 or 2026 visa, how many found the employer waiting? (The counts show permit requests, not real jobs.)
+> - What do a bed and food cost now in Rome?
+> - Do employers or brokers sell contracts for renewing a permit, and for how much?
 
 ## Visas not open to Bangladeshis
 
@@ -499,7 +560,7 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
 
 > **Need to know**
 > - Can a worker check an Italian visa sticker's number online, or only by writing to visti.dhaka@esteri.it?
-> - What does a forged nulla osta sold in Dhaka typically get wrong (protocol number, SUI name, QR code)?
+> - What does a forged nulla osta sold in Dhaka typically get wrong (protocol number, SUI name, QR code)? In one case it was a real paper with the name changed [YT0003].
 
 **If any check fails:** complain as in Step 1, item 7 [B0139]. Neither the Embassy nor VFS asks for money beyond the published fees or holds a passport against your will, and the Embassy says such cases should be reported to the authorities [M0007].
 
@@ -548,7 +609,7 @@ All Italian visa applications in Bangladesh go through VFS Global, never to the 
 
 You have 8 working days from entry to apply for the permesso di soggiorno (residence permit), and 15 days to sign the contratto di soggiorno [W0060, K0040, W0041].
 
-1. **Sign the contratto di soggiorno within 15 days of entering Italy.** You and the employer sign it, digitally or you by hand, and the employer uploads it to the SUI on the ALI portal within the same 15 days [W0041, W0042, W0141, W0019]. You may work on the nulla osta while it is being signed [W0043]. If it is not sent in time the nulla osta is revoked, unless the delay was not your fault [W0038].
+1. **Sign the contratto di soggiorno within 15 days of entering Italy.** You and the employer sign it, digitally or you by hand, and the employer uploads it to the SUI on the ALI portal within the same 15 days [W0041, W0042, W0141, W0019]. You may work on the nulla osta while it is being signed [W0043]. If it is not sent in time the nulla osta is revoked, unless the delay was not your fault [W0038]. If the employer can't be found or won't sign, act now: see If the employer never signs.
 
    > **Need to know**
    > - Do SUIs still call workers in person after arrival (for the integration agreement, the codice fiscale and the kit), or is everything now done online by the employer?
@@ -876,15 +937,43 @@ If the pay is far below the CCNL and comes with degrading work or housing, it ma
 
 #### Changing employer
 
-A permit for employment can be used for other legal work, and losing or leaving a job does not cancel it (If you lose your job) [L0114, L0014, L0015]. The exceptions are EU Blue Card holders (the permit for highly qualified workers) and out-of-quota care workers, who need the labour office's prior approval to change employer in their first 12 months [W0083, D0064]. In August 2026 Bangladesh raised with Italy the case of several hundred workers who entered regularly in 2022-23 but cannot change employer or extend their permits because their sponsors can't be reached [B0038]. If the Decreto Flussi employer loses interest after you arrive and never signs the contratto di soggiorno, a 2007 circular allows a permesso per attesa occupazione (job-seeking permit), but only with the written authorisation of the head of the SUI (Sportello Unico per l'Immigrazione, the immigration desk at the Prefettura); Questure issued 886 job-seeking permits in all in 2023, 835 in 2024 and 666 in 2025 [QA0024, QA0023, QA0025]. In one case caseworkers followed, no other employer could sign the contract, because only the employer who had called the worker could hire her for the permit [QA0026].
+A permit for employment can be used for other legal work, and losing or leaving a job does not cancel it (If you lose your job) [L0114, L0014, L0015]. The exceptions are EU Blue Card holders (the permit for highly qualified workers) and out-of-quota care workers, who need the labour office's prior approval to change employer in their first 12 months [W0083, D0064]. In August 2026 Bangladesh raised with Italy the case of several hundred workers who entered regularly in 2022-23 but cannot change employer or extend their permits because their sponsors can't be reached [B0038]. If the employer who brought you never signs, the rules are different: see If the employer never signs.
 
 > **Need to know**
-> - How does a worker ask the head of the SUI for a job-seeking permit when the Decreto Flussi employer never signs, how long does it take, and have TAR rulings (TAR Veneto, TAR Campania, 2024-2025) let another employer take the worker on?
 > - What does a new employer have to file, and where, to take on a worker whose permit names another employer, and does the Questura accept the new employer at the first renewal?
 
 **If you resign:** resign only online, on the Ministry of Labour form at lavoro.gov.it; a paper letter has no effect [L0095]. A patronato, union or the ITL can send it for you, and you can withdraw it within seven days [L0097, L0096]. Resigning loses NASpI unemployment pay, unless you resign for just cause, forced by the employer's conduct so the job cannot go on [L0070, L0071].
 
 **If you are dismissed:** challenge the dismissal in writing within 60 days of receiving it (a union letter counts), then file at the labour court (giudice del lavoro) or ask for conciliation within 180 days, or you lose the right [L0093, L0094].
+
+#### If the employer never signs
+
+If you came on a real nulla osta and visa and the employer can't be found, or won't sign, the nulla osta is revoked unless the delay is not your fault [W0038]. What you do in the first days decides how much you can prove.
+
+1. **Ask for the residence permit within 8 working days of entering Italy,** even with no employer (Step 7, item 3) [W0060]. The receipt for a first work-permit application gives the same rights as a permit while you wait [K0044]. It doesn't settle the case: an Algerian on a seasonal visa worked for another employer on the receipt, and still lost his nulla osta, the job and his legal stay [YT0062].
+2. **Keep everything that shows it is not your fault:** the visa and entry stamp, the nulla osta, your messages and calls to the employer, and receipts for money you paid. The law spares you only if the delay is not your fault [W0038].
+3. **See an immigration lawyer, or a union that works with migrants.** If you can't pay, a lawyer can be paid by the state: a worker in a case like this had one [YT0058]. The Milan Consulate gives the certificate that shows you have no income (see Help from the Bangladesh Embassy in Rome and Consulate in Milan) [B0101].
+4. **Write to the SUI, through the lawyer, by PEC (certified email).** In one case, workers asked for "Modello 209", the form for a permesso per attesa occupazione (job-seeking permit), because the employer was at fault [YT0052]. A 2007 circular allows this permit when the employer no longer wants to hire you after you arrive, but the head of the SUI must approve it in writing [QA0024, QA0023]. Few are given: 886 in 2023, 835 in 2024 and 666 in 2025, for all nationalities [QA0025].
+   - **What they may ask for:** a registered rental or free-loan contract for your home, and the certificate that the home is suitable [YT0053].
+   - **If they don't answer:** the lawyer can go to court. On 2 November 2026 the Council of State, Italy's highest administrative court, ordered one SUI to answer within 30 days, yes or no [YT0051, YT0054]. That is a right to an answer. It is not a right to the permit.
+5. **Ask the lawyer about a police complaint (denuncia-querela) against the employer or whoever cheated you.** It is made at the Questura or to the Carabinieri (the military police force). One court took it as proof that the worker was not at fault [YT0060].
+6. **If a letter refuses or revokes your papers, take it to the lawyer the same day.** A worker can't open his own file online, so ask the lawyer to check it too [YT0059]. One court cancelled a revocation because the worker had never been told [YT0057].
+
+**Can another employer take you on?** Courts disagree:
+
+- **For the worker:** TAR Marche (a TAR is a regional administrative court), 21 October 2026. A seasonal worker was not at fault, had made a police complaint and had a new job. The court cancelled the refusal and sent the case back to be looked at again. It did not give him a permit. He had paid a go-between for his nulla osta, and the court still helped him [YT0043, YT0060, YT0061, YT0071].
+- **Against the worker:** TAR Lombardia, 7 January 2026. He also had a contract with a new employer. The court said the job must be with the employer named in the nulla osta, and that a job-seeking permit needs a job that had really started [YT0055, YT0056].
+- **At the help desk:** in one case no other employer could sign, because only the one who had called the worker could hire her for the permit [QA0026].
+
+**On a seasonal visa,** the law's one-year job search after losing a job doesn't cover you, so tell the lawyer first which visa you have [L0013].
+
+**Don't buy a contract or a hosting paper.** Using false papers to get a permit is punished with 1 to 6 years in prison [L0112]. Asylum is for people in danger at home, not for a missing employer (see Asylum) [A0106]. If the work you found is forced, underpaid or threatening, there is a separate permit for victims (see Caporalato: illegal gangmasters). If nothing works, see Going home without valid papers.
+
+> **Need to know**
+> - How long does a SUI take in 2026 to decide a request for a job-seeking permit when the employer never signed?
+> - How many days does a worker have to appeal a revoked nulla osta or a refused permit, and from when?
+> - Can someone whose employer never signed lawfully work for another employer while the request is open?
+> - Which unions or lawyers in Rome, Naples and Milan take these cases for Bangladeshis, and what do they charge?
 
 #### Going home on leave
 
@@ -973,7 +1062,7 @@ You apply at VFS Global, the company that takes all Italian visa applications in
 
 ### Step 4: After arrival
 
-1. **Start work, and sign the contratto di soggiorno.** You can start work as soon as you arrive with the nulla osta and visa, before the contract is signed [D0032]. Signing, the permesso di soggiorno (residence permit) and the codice fiscale (tax code): see "Work visa: Decreto Flussi worker (non-seasonal)", Step 7. In practice, workers have waited up to a year for a Prefettura appointment to sign, and employers often disappear [D0095]. One Bangladeshi farm worker who arrived in October 2022 was paid and housed, never got the appointment, and three years later had his nulla osta revoked [D0096]. Another, who entered legally in 2023, was refused a permit by the Latina Questura, ordered expelled and held at Ponte Galeria in Rome, a CPR (Centro di permanenza per il rimpatrio, a detention centre for people being deported) [D0097]. Bangladeshis who entered on the Decreto Flussi and found no job, because the employer could not be found or was a scam, have formed a committee in Rome, Tikase [D0094].
+1. **Start work, and sign the contratto di soggiorno.** You can start work as soon as you arrive with the nulla osta and visa, before the contract is signed [D0032]. Signing, the permesso di soggiorno (residence permit) and the codice fiscale (tax code): see "Work visa: Decreto Flussi worker (non-seasonal)", Step 7. In practice, workers have waited up to a year for a Prefettura appointment to sign, and employers often disappear [D0095]. One Bangladeshi farm worker who arrived in October 2022 was paid and housed, never got the appointment, and three years later had his nulla osta revoked [D0096]. Another, who entered legally in 2023, was refused a permit by the Latina Questura, ordered expelled and held at Ponte Galeria in Rome, a CPR (Centro di permanenza per il rimpatrio, a detention centre for people being deported) [D0097]. Bangladeshis who entered on the Decreto Flussi and found no job, because the employer could not be found or was a scam, have formed a committee in Rome, Tikase [D0094]. What to do: see If the employer never signs.
 
    > **Need to know**
    > - Now that the contract is uploaded online within 15 days of entry, do seasonal workers still wait for a Prefettura appointment, and in which provinces (Rome, Latina, Naples, Caserta)?
@@ -2216,6 +2305,7 @@ You can renew when 6 months or less are left [B0087]. If your passport is lost i
 - **Consulate General of Bangladesh, Milan:** Via Giambellino 7, 20146 Milan; mission.milan@mofa.gov.bd; labour welfare wing fslbcgmilan@gmail.com [B0100, B0112, B0109].
 - **Honorary consuls:** Naples, Via Petrarca 50, consolato.bangladesh@bellieforti.com; Palermo, Piazza Vittorio E. Orlando 41, studiolegaleditanto@libero.it; Venice, Via Ulloa 3, 30175 Marghera; Bari, consolatobangladeshbari@yahoo.com [B0098, B0099, B0097].
 - **Emergency (police, ambulance, fire):** 112 [V0042].
+- **If you think about ending your life:** 112 [V0042], or Telefono Amico, an Italian listening line, every day, 24 hours: 02 2327 2327 [YT0063].
 - **Anti-trafficking helpline,** for victims of trafficking or exploitation and anyone reporting it, anonymous, 24 hours: 800 290 290 [D0114].
 - **INPS contact centre** (NASpI, pensions): 803 164 (free from a landline), 06 164 164 (from a mobile) [L0073].
 - **Residence permit information:** 803160, poliziadistato.it, portaleimmigrazione.it [V0096].

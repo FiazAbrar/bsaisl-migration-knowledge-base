@@ -1,0 +1,349 @@
+[Vai al contenuto](#content)
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1waG9uZS1hbHQiIHZpZXdib3g9IjAgMCA1MTIgNTEyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik00OTcuMzkgMzYxLjhsLTExMi00OGEyNCAyNCAwIDAgMC0yOCA2LjlsLTQ5LjYgNjAuNkEzNzAuNjYgMzcwLjY2IDAgMCAxIDEzMC42IDIwNC4xMWw2MC42LTQ5LjZhMjMuOTQgMjMuOTQgMCAwIDAgNi45LTI4bC00OC0xMTJBMjQuMTYgMjQuMTYgMCAwIDAgMTIyLjYuNjFsLTEwNCAyNEEyNCAyNCAwIDAgMCAwIDQ4YzAgMjU2LjUgMjA3LjkgNDY0IDQ2NCA0NjRhMjQgMjQgMCAwIDAgMjMuNC0xOC42bDI0LTEwNGEyNC4yOSAyNC4yOSAwIDAgMC0xNC4wMS0yNy42eiIgLz48L3N2Zz4=) ](tel:00390223272327)
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhYi13aGF0c2FwcCIgdmlld2JveD0iMCAwIDQ0OCA1MTIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTM4MC45IDk3LjFDMzM5IDU1LjEgMjgzLjIgMzIgMjIzLjkgMzJjLTEyMi40IDAtMjIyIDk5LjYtMjIyIDIyMiAwIDM5LjEgMTAuMiA3Ny4zIDI5LjYgMTExTDAgNDgwbDExNy43LTMwLjljMzIuNCAxNy43IDY4LjkgMjcgMTA2LjEgMjdoLjFjMTIyLjMgMCAyMjQuMS05OS42IDIyNC4xLTIyMiAwLTU5LjMtMjUuMi0xMTUtNjcuMS0xNTd6bS0xNTcgMzQxLjZjLTMzLjIgMC02NS43LTguOS05NC0yNS43bC02LjctNC02OS44IDE4LjNMNzIgMzU5LjJsLTQuNC03Yy0xOC41LTI5LjQtMjguMi02My4zLTI4LjItOTguMiAwLTEwMS43IDgyLjgtMTg0LjUgMTg0LjYtMTg0LjUgNDkuMyAwIDk1LjYgMTkuMiAxMzAuNCA1NC4xIDM0LjggMzQuOSA1Ni4yIDgxLjIgNTYuMSAxMzAuNSAwIDEwMS44LTg0LjkgMTg0LjYtMTg2LjYgMTg0LjZ6bTEwMS4yLTEzOC4yYy01LjUtMi44LTMyLjgtMTYuMi0zNy45LTE4LTUuMS0xLjktOC44LTIuOC0xMi41IDIuOC0zLjcgNS42LTE0LjMgMTgtMTcuNiAyMS44LTMuMiAzLjctNi41IDQuMi0xMiAxLjQtMzIuNi0xNi4zLTU0LTI5LjEtNzUuNS02Ni01LjctOS44IDUuNy05LjEgMTYuMy0zMC4zIDEuOC0zLjcuOS02LjktLjUtOS43LTEuNC0yLjgtMTIuNS0zMC4xLTE3LjEtNDEuMi00LjUtMTAuOC05LjEtOS4zLTEyLjUtOS41LTMuMi0uMi02LjktLjItMTAuNi0uMi0zLjcgMC05LjcgMS40LTE0LjggNi45LTUuMSA1LjYtMTkuNCAxOS0xOS40IDQ2LjMgMCAyNy4zIDE5LjkgNTMuNyAyMi42IDU3LjQgMi44IDMuNyAzOS4xIDU5LjcgOTQuOCA4My44IDM1LjIgMTUuMiA0OSAxNi41IDY2LjYgMTMuOSAxMC43LTEuNiAzMi44LTEzLjQgMzcuNC0yNi40IDQuNi0xMyA0LjYtMjQuMSAzLjItMjYuNC0xLjMtMi41LTUtMy45LTEwLjUtNi42eiIgLz48L3N2Zz4=) ](https://wa.me/+393240117252)
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1lbnZlbG9wZS1vcGVuLXRleHQiIHZpZXdib3g9IjAgMCA1MTIgNTEyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0xNzYgMjE2aDE2MGM4Ljg0IDAgMTYtNy4xNiAxNi0xNnYtMTZjMC04Ljg0LTcuMTYtMTYtMTYtMTZIMTc2Yy04Ljg0IDAtMTYgNy4xNi0xNiAxNnYxNmMwIDguODQgNy4xNiAxNiAxNiAxNnptLTE2IDgwYzAgOC44NCA3LjE2IDE2IDE2IDE2aDE2MGM4Ljg0IDAgMTYtNy4xNiAxNi0xNnYtMTZjMC04Ljg0LTcuMTYtMTYtMTYtMTZIMTc2Yy04Ljg0IDAtMTYgNy4xNi0xNiAxNnYxNnptOTYgMTIxLjEzYy0xNi40MiAwLTMyLjg0LTUuMDYtNDYuODYtMTUuMTlMMCAyNTAuODZWNDY0YzAgMjYuNTEgMjEuNDkgNDggNDggNDhoNDE2YzI2LjUxIDAgNDgtMjEuNDkgNDgtNDhWMjUwLjg2TDMwMi44NiA0MDEuOTRjLTE0LjAyIDEwLjEyLTMwLjQ0IDE1LjE5LTQ2Ljg2IDE1LjE5em0yMzcuNjEtMjU0LjE4Yy04Ljg1LTYuOTQtMTcuMjQtMTMuNDctMjkuNjEtMjIuODFWOTZjMC0yNi41MS0yMS40OS00OC00OC00OGgtNzcuNTVjLTMuMDQtMi4yLTUuODctNC4yNi05LjA0LTYuNTZDMzEyLjYgMjkuMTcgMjc5LjItLjM1IDI1NiAwYy0yMy4yLS4zNS01Ni41OSAyOS4xNy03My40MSA0MS40NC0zLjE3IDIuMy02IDQuMzYtOS4wNCA2LjU2SDk2Yy0yNi41MSAwLTQ4IDIxLjQ5LTQ4IDQ4djQ0LjE0Yy0xMi4zNyA5LjMzLTIwLjc2IDE1Ljg3LTI5LjYxIDIyLjgxQTQ3Ljk5NSA0Ny45OTUgMCAwIDAgMCAyMDAuNzJ2MTAuNjVsOTYgNjkuMzVWOTZoMzIwdjE4NC43Mmw5Ni02OS4zNXYtMTAuNjVjMC0xNC43NC02Ljc4LTI4LjY3LTE4LjM5LTM3Ljc3eiIgLz48L3N2Zz4=) mail@micaTAI ](http://www.telefonoamico.it/mailamica)
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1lbnZlbG9wZS1vcGVuLXRleHQiIHZpZXdib3g9IjAgMCA1MTIgNTEyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0xNzYgMjE2aDE2MGM4Ljg0IDAgMTYtNy4xNiAxNi0xNnYtMTZjMC04Ljg0LTcuMTYtMTYtMTYtMTZIMTc2Yy04Ljg0IDAtMTYgNy4xNi0xNiAxNnYxNmMwIDguODQgNy4xNiAxNiAxNiAxNnptLTE2IDgwYzAgOC44NCA3LjE2IDE2IDE2IDE2aDE2MGM4Ljg0IDAgMTYtNy4xNiAxNi0xNnYtMTZjMC04Ljg0LTcuMTYtMTYtMTYtMTZIMTc2Yy04Ljg0IDAtMTYgNy4xNi0xNiAxNnYxNnptOTYgMTIxLjEzYy0xNi40MiAwLTMyLjg0LTUuMDYtNDYuODYtMTUuMTlMMCAyNTAuODZWNDY0YzAgMjYuNTEgMjEuNDkgNDggNDggNDhoNDE2YzI2LjUxIDAgNDgtMjEuNDkgNDgtNDhWMjUwLjg2TDMwMi44NiA0MDEuOTRjLTE0LjAyIDEwLjEyLTMwLjQ0IDE1LjE5LTQ2Ljg2IDE1LjE5em0yMzcuNjEtMjU0LjE4Yy04Ljg1LTYuOTQtMTcuMjQtMTMuNDctMjkuNjEtMjIuODFWOTZjMC0yNi41MS0yMS40OS00OC00OC00OGgtNzcuNTVjLTMuMDQtMi4yLTUuODctNC4yNi05LjA0LTYuNTZDMzEyLjYgMjkuMTcgMjc5LjItLjM1IDI1NiAwYy0yMy4yLS4zNS01Ni41OSAyOS4xNy03My40MSA0MS40NC0zLjE3IDIuMy02IDQuMzYtOS4wNCA2LjU2SDk2Yy0yNi41MSAwLTQ4IDIxLjQ5LTQ4IDQ4djQ0LjE0Yy0xMi4zNyA5LjMzLTIwLjc2IDE1Ljg3LTI5LjYxIDIyLjgxQTQ3Ljk5NSA0Ny45OTUgMCAwIDAgMCAyMDAuNzJ2MTAuNjVsOTYgNjkuMzVWOTZoMzIwdjE4NC43Mmw5Ni02OS4zNXYtMTAuNjVjMC0xNC43NC02Ljc4LTI4LjY3LTE4LjM5LTM3Ljc3eiIgLz48L3N2Zz4=) mail@micaTAI ](http://www.telefonoamico.it/mailamica)
+
+[ ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTcuOTI0IiBoZWlnaHQ9IjE1LjgyMyIgdmlld2JveD0iMCAwIDE3LjkyNCAxNS44MjMiPjxkZWZzPjxsaW5lYXJncmFkaWVudCBpZD0ibGluZWFyLWdyYWRpZW50IiB4MT0iMC4wNzQiIHkxPSIwLjUiIHgyPSIwLjk0MSIgeTI9IjAuNSIgZ3JhZGllbnR1bml0cz0ib2JqZWN0Qm91bmRpbmdCb3giPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzRjYTdkZSI+PC9zdG9wPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzkwZTdmNyI+PC9zdG9wPjwvbGluZWFyZ3JhZGllbnQ+PC9kZWZzPjxnIGlkPSJsaWtlIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIC0zMCkiPjxnIGlkPSJSYWdncnVwcGFfNTAiIGRhdGEtbmFtZT0iUmFnZ3J1cHBhIDUwIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwIDMwKSI+PHBhdGggaWQ9IlRyYWNjaWF0b180OSIgZGF0YS1uYW1lPSJUcmFjY2lhdG8gNDkiIGQ9Ik0xMy4xNjMsMzBhNC4yNDQsNC4yNDQsMCwwLDAtMi42NS45MTYsNi4wMzcsNi4wMzcsMCwwLDAtMS41NTEsMS44NjUsNi4wMzcsNi4wMzcsMCwwLDAtMS41NTEtMS44NjVBNC4yNDQsNC4yNDQsMCwwLDAsNC43NjEsMzAsNC44NjUsNC44NjUsMCwwLDAsMCwzNS4xNjRjMCwzLjE4MSwyLjU1NCw1LjM1Nyw2LjQxOSw4LjY1MS42NTYuNTU5LDEuNCwxLjE5NCwyLjE3NCwxLjg3YS41Ni41NiwwLDAsMCwuNzM3LDBjLjc3My0uNjc2LDEuNTE3LTEuMzEsMi4xNzQtMS44NywzLjg2NS0zLjI5NCw2LjQxOS01LjQ3LDYuNDE5LTguNjUxQTQuODY1LDQuODY1LDAsMCwwLDEzLjE2MywzMFoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgLTMwKSIgZmlsbD0idXJsKCNsaW5lYXItZ3JhZGllbnQpIiAvPjwvZz48L2c+PC9zdmc+) DONA ](https://www.telefonoamico.it/sostienici/dona-ora/)
+
+[![](https://www.telefonoamico.it/z_site2021/wp-content/uploads/2021/04/cropped-Telefono-Amico-Italia-logo-sito.png)](https://www.telefonoamico.it)
+
+- [Chi siamo](#)
+  - [Storia](https://www.telefonoamico.it/chi-siamo/storia/)
+  - [Missione e Valori](https://www.telefonoamico.it/chi-siamo/missione-e-valori/)
+  - [Le nostre sedi](https://www.telefonoamico.it/chi-siamo/le-nostre-sedi/)
+  - [Comitato Scientifico](https://www.telefonoamico.it/comitato-scientifico/)
+  - [Il Bilancio](https://www.telefonoamico.it/chi-siamo/il-bilancio/)
+- [Cosa facciamo](#)
+  - [La relazione d’aiuto](https://www.telefonoamico.it/cosa-facciamo/la-relazione-daiuto/)
+  - [Come contattarci](https://www.telefonoamico.it/cosa-facciamo/come-contattarci/)
+  - [SOS Giovani](https://www.telefonoamico.it/sos-giovani/)
+  - [I progetti](https://www.telefonoamico.it/cosa-facciamo/i-progetti-e-le-attivita/)
+  - [Le storie dell’ascolto](https://www.telefonoamico.it/cosa-facciamo/le-storie-dellascolto/)
+  - [Le modalità di intervento](https://www.telefonoamico.it/le-modalita-di-intervento/)
+- [Diventa volontario](#)
+  - [Chi è il volontario di TAI](https://www.telefonoamico.it/diventa-un-volontario/chi-e-il-volontario-di-tai/)
+  - [Inviaci la tua richiesta](https://www.telefonoamico.it/diventa-un-volontario/inviaci-la-tua-richiesta/)
+- [Sostienici](#)
+  - [Ogni mese](https://telefono-amico-italia-odv.riseact.site/campaigns/ogni-mese/)
+  - [In memoria](https://telefono-amico-italia-odv.riseact.site/campaigns/in-memoria/)
+  - [Lieti eventi](https://telefono-amico-italia-odv.riseact.site/campaigns/lieti-eventi/)
+  - [Liberi professionisti](https://telefono-amico-italia-odv.riseact.site/campaigns/professionisti/)
+  - [Aziende](https://telefono-amico-italia-odv.riseact.site/campaigns/aziende/)
+  - [Organizza un’iniziativa](https://telefono-amico-italia-odv.riseact.site/campaigns/organizza-un-iniziativa/)
+  - [Dona il tuo 5×1000](https://www.telefonoamico.it/sostienici/dona-il-tuo-5x1000/)
+- [Una luce nella notte](https://www.telefonoamico.it/sostienici/una-luce-nella-notte/)
+- [Press Media](https://www.telefonoamico.it/press-media/)
+- [Contatti](https://www.telefonoamico.it/contatti/)
+
+![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgcm9sZT0icHJlc2VudGF0aW9uIiBjbGFzcz0iZWxlbWVudG9yLW1lbnUtdG9nZ2xlX19pY29uLS1vcGVuIGUtZm9udC1pY29uLXN2ZyBlLWVpY29uLW1lbnUtYmFyIiB2aWV3Ym94PSIwIDAgMTAwMCAxMDAwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0xMDQgMzMzSDg5NkM5MjkgMzMzIDk1OCAzMDQgOTU4IDI3MVM5MjkgMjA4IDg5NiAyMDhIMTA0QzcxIDIwOCA0MiAyMzcgNDIgMjcxUzcxIDMzMyAxMDQgMzMzWk0xMDQgNTgzSDg5NkM5MjkgNTgzIDk1OCA1NTQgOTU4IDUyMVM5MjkgNDU4IDg5NiA0NThIMTA0QzcxIDQ1OCA0MiA0ODcgNDIgNTIxUzcxIDU4MyAxMDQgNTgzWk0xMDQgODMzSDg5NkM5MjkgODMzIDk1OCA4MDQgOTU4IDc3MVM5MjkgNzA4IDg5NiA3MDhIMTA0QzcxIDcwOCA0MiA3MzcgNDIgNzcxUzcxIDgzMyAxMDQgODMzWiIgLz48L3N2Zz4=)![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgcm9sZT0icHJlc2VudGF0aW9uIiBjbGFzcz0iZWxlbWVudG9yLW1lbnUtdG9nZ2xlX19pY29uLS1jbG9zZSBlLWZvbnQtaWNvbi1zdmcgZS1laWNvbi1jbG9zZSIgdmlld2JveD0iMCAwIDEwMDAgMTAwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNzQyIDE2N0w1MDAgNDA4IDI1OCAxNjdDMjQ2IDE1NCAyMzMgMTUwIDIxNyAxNTAgMTk2IDE1MCAxNzkgMTU4IDE2NyAxNjcgMTU0IDE3OSAxNTAgMTk2IDE1MCAyMTIgMTUwIDIyOSAxNTQgMjQyIDE3MSAyNTRMNDA4IDUwMCAxNjcgNzQyQzEzOCA3NzEgMTM4IDgwMCAxNjcgODI5IDE5NiA4NTggMjI1IDg1OCAyNTQgODI5TDQ5NiA1ODcgNzM4IDgyOUM3NTAgODQyIDc2NyA4NDYgNzgzIDg0NiA4MDAgODQ2IDgxNyA4NDIgODI5IDgyOSA4NDIgODE3IDg0NiA4MDQgODQ2IDc4MyA4NDYgNzY3IDg0MiA3NTAgODI5IDczN0w1ODggNTAwIDgzMyAyNThDODYzIDIyOSA4NjMgMjAwIDgzMyAxNzEgODA0IDEzNyA3NzUgMTM3IDc0MiAxNjdaIiAvPjwvc3ZnPg==) Menu
+
+- [Chi siamo](#)
+  - [Storia](https://www.telefonoamico.it/chi-siamo/storia/)
+  - [Missione e Valori](https://www.telefonoamico.it/chi-siamo/missione-e-valori/)
+  - [Le nostre sedi](https://www.telefonoamico.it/chi-siamo/le-nostre-sedi/)
+  - [Comitato Scientifico](https://www.telefonoamico.it/comitato-scientifico/)
+  - [Il Bilancio](https://www.telefonoamico.it/chi-siamo/il-bilancio/)
+- [Cosa facciamo](#)
+  - [La relazione d’aiuto](https://www.telefonoamico.it/cosa-facciamo/la-relazione-daiuto/)
+  - [Come contattarci](https://www.telefonoamico.it/cosa-facciamo/come-contattarci/)
+  - [SOS Giovani](https://www.telefonoamico.it/sos-giovani/)
+  - [I progetti](https://www.telefonoamico.it/cosa-facciamo/i-progetti-e-le-attivita/)
+  - [Le storie dell’ascolto](https://www.telefonoamico.it/cosa-facciamo/le-storie-dellascolto/)
+  - [Le modalità di intervento](https://www.telefonoamico.it/le-modalita-di-intervento/)
+- [Diventa volontario](#)
+  - [Chi è il volontario di TAI](https://www.telefonoamico.it/diventa-un-volontario/chi-e-il-volontario-di-tai/)
+  - [Inviaci la tua richiesta](https://www.telefonoamico.it/diventa-un-volontario/inviaci-la-tua-richiesta/)
+- [Sostienici](#)
+  - [Ogni mese](https://telefono-amico-italia-odv.riseact.site/campaigns/ogni-mese/)
+  - [In memoria](https://telefono-amico-italia-odv.riseact.site/campaigns/in-memoria/)
+  - [Lieti eventi](https://telefono-amico-italia-odv.riseact.site/campaigns/lieti-eventi/)
+  - [Liberi professionisti](https://telefono-amico-italia-odv.riseact.site/campaigns/professionisti/)
+  - [Aziende](https://telefono-amico-italia-odv.riseact.site/campaigns/aziende/)
+  - [Organizza un’iniziativa](https://telefono-amico-italia-odv.riseact.site/campaigns/organizza-un-iniziativa/)
+  - [Dona il tuo 5×1000](https://www.telefonoamico.it/sostienici/dona-il-tuo-5x1000/)
+- [Una luce nella notte](https://www.telefonoamico.it/sostienici/una-luce-nella-notte/)
+- [Press Media](https://www.telefonoamico.it/press-media/)
+- [Contatti](https://www.telefonoamico.it/contatti/)
+
+![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1zZWFyY2giIHZpZXdib3g9IjAgMCA1MTIgNTEyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik01MDUgNDQyLjdMNDA1LjMgMzQzYy00LjUtNC41LTEwLjYtNy0xNy03SDM3MmMyNy42LTM1LjMgNDQtNzkuNyA0NC0xMjhDNDE2IDkzLjEgMzIyLjkgMCAyMDggMFMwIDkzLjEgMCAyMDhzOTMuMSAyMDggMjA4IDIwOGM0OC4zIDAgOTIuNy0xNi40IDEyOC00NHYxNi4zYzAgNi40IDIuNSAxMi41IDcgMTdsOTkuNyA5OS43YzkuNCA5LjQgMjQuNiA5LjQgMzMuOSAwbDI4LjMtMjguM2M5LjQtOS40IDkuNC0yNC42LjEtMzR6TTIwOCAzMzZjLTcwLjcgMC0xMjgtNTcuMi0xMjgtMTI4IDAtNzAuNyA1Ny4yLTEyOCAxMjgtMTI4IDcwLjcgMCAxMjggNTcuMiAxMjggMTI4IDAgNzAuNy01Ny4yIDEyOC0xMjggMTI4eiIgLz48L3N2Zz4=)
+
+Cerca
+
+Cerca
+
+![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWVpY29uLWNsb3NlIiB2aWV3Ym94PSIwIDAgMTAwMCAxMDAwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik03NDIgMTY3TDUwMCA0MDggMjU4IDE2N0MyNDYgMTU0IDIzMyAxNTAgMjE3IDE1MCAxOTYgMTUwIDE3OSAxNTggMTY3IDE2NyAxNTQgMTc5IDE1MCAxOTYgMTUwIDIxMiAxNTAgMjI5IDE1NCAyNDIgMTcxIDI1NEw0MDggNTAwIDE2NyA3NDJDMTM4IDc3MSAxMzggODAwIDE2NyA4MjkgMTk2IDg1OCAyMjUgODU4IDI1NCA4MjlMNDk2IDU4NyA3MzggODI5Qzc1MCA4NDIgNzY3IDg0NiA3ODMgODQ2IDgwMCA4NDYgODE3IDg0MiA4MjkgODI5IDg0MiA4MTcgODQ2IDgwNCA4NDYgNzgzIDg0NiA3NjcgODQyIDc1MCA4MjkgNzM3TDU4OCA1MDAgODMzIDI1OEM4NjMgMjI5IDg2MyAyMDAgODMzIDE3MSA4MDQgMTM3IDc3NSAxMzcgNzQyIDE2N1oiIC8+PC9zdmc+) Chiudi questo box di ricerca.
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1waG9uZS1hbHQiIHZpZXdib3g9IjAgMCA1MTIgNTEyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik00OTcuMzkgMzYxLjhsLTExMi00OGEyNCAyNCAwIDAgMC0yOCA2LjlsLTQ5LjYgNjAuNkEzNzAuNjYgMzcwLjY2IDAgMCAxIDEzMC42IDIwNC4xMWw2MC42LTQ5LjZhMjMuOTQgMjMuOTQgMCAwIDAgNi45LTI4bC00OC0xMTJBMjQuMTYgMjQuMTYgMCAwIDAgMTIyLjYuNjFsLTEwNCAyNEEyNCAyNCAwIDAgMCAwIDQ4YzAgMjU2LjUgMjA3LjkgNDY0IDQ2NCA0NjRhMjQgMjQgMCAwIDAgMjMuNC0xOC42bDI0LTEwNGEyNC4yOSAyNC4yOSAwIDAgMC0xNC4wMS0yNy42eiIgLz48L3N2Zz4=) 02 2327 2327 ](tel:00390223272327)
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhYi13aGF0c2FwcCIgdmlld2JveD0iMCAwIDQ0OCA1MTIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTM4MC45IDk3LjFDMzM5IDU1LjEgMjgzLjIgMzIgMjIzLjkgMzJjLTEyMi40IDAtMjIyIDk5LjYtMjIyIDIyMiAwIDM5LjEgMTAuMiA3Ny4zIDI5LjYgMTExTDAgNDgwbDExNy43LTMwLjljMzIuNCAxNy43IDY4LjkgMjcgMTA2LjEgMjdoLjFjMTIyLjMgMCAyMjQuMS05OS42IDIyNC4xLTIyMiAwLTU5LjMtMjUuMi0xMTUtNjcuMS0xNTd6bS0xNTcgMzQxLjZjLTMzLjIgMC02NS43LTguOS05NC0yNS43bC02LjctNC02OS44IDE4LjNMNzIgMzU5LjJsLTQuNC03Yy0xOC41LTI5LjQtMjguMi02My4zLTI4LjItOTguMiAwLTEwMS43IDgyLjgtMTg0LjUgMTg0LjYtMTg0LjUgNDkuMyAwIDk1LjYgMTkuMiAxMzAuNCA1NC4xIDM0LjggMzQuOSA1Ni4yIDgxLjIgNTYuMSAxMzAuNSAwIDEwMS44LTg0LjkgMTg0LjYtMTg2LjYgMTg0LjZ6bTEwMS4yLTEzOC4yYy01LjUtMi44LTMyLjgtMTYuMi0zNy45LTE4LTUuMS0xLjktOC44LTIuOC0xMi41IDIuOC0zLjcgNS42LTE0LjMgMTgtMTcuNiAyMS44LTMuMiAzLjctNi41IDQuMi0xMiAxLjQtMzIuNi0xNi4zLTU0LTI5LjEtNzUuNS02Ni01LjctOS44IDUuNy05LjEgMTYuMy0zMC4zIDEuOC0zLjcuOS02LjktLjUtOS43LTEuNC0yLjgtMTIuNS0zMC4xLTE3LjEtNDEuMi00LjUtMTAuOC05LjEtOS4zLTEyLjUtOS41LTMuMi0uMi02LjktLjItMTAuNi0uMi0zLjcgMC05LjcgMS40LTE0LjggNi45LTUuMSA1LjYtMTkuNCAxOS0xOS40IDQ2LjMgMCAyNy4zIDE5LjkgNTMuNyAyMi42IDU3LjQgMi44IDMuNyAzOS4xIDU5LjcgOTQuOCA4My44IDM1LjIgMTUuMiA0OSAxNi41IDY2LjYgMTMuOSAxMC43LTEuNiAzMi44LTEzLjQgMzcuNC0yNi40IDQuNi0xMyA0LjYtMjQuMSAzLjItMjYuNC0xLjMtMi41LTUtMy45LTEwLjUtNi42eiIgLz48L3N2Zz4=) 324 011 72 52 ](https://wa.me/+393240117252)
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1lbnZlbG9wZS1vcGVuLXRleHQiIHZpZXdib3g9IjAgMCA1MTIgNTEyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0xNzYgMjE2aDE2MGM4Ljg0IDAgMTYtNy4xNiAxNi0xNnYtMTZjMC04Ljg0LTcuMTYtMTYtMTYtMTZIMTc2Yy04Ljg0IDAtMTYgNy4xNi0xNiAxNnYxNmMwIDguODQgNy4xNiAxNiAxNiAxNnptLTE2IDgwYzAgOC44NCA3LjE2IDE2IDE2IDE2aDE2MGM4Ljg0IDAgMTYtNy4xNiAxNi0xNnYtMTZjMC04Ljg0LTcuMTYtMTYtMTYtMTZIMTc2Yy04Ljg0IDAtMTYgNy4xNi0xNiAxNnYxNnptOTYgMTIxLjEzYy0xNi40MiAwLTMyLjg0LTUuMDYtNDYuODYtMTUuMTlMMCAyNTAuODZWNDY0YzAgMjYuNTEgMjEuNDkgNDggNDggNDhoNDE2YzI2LjUxIDAgNDgtMjEuNDkgNDgtNDhWMjUwLjg2TDMwMi44NiA0MDEuOTRjLTE0LjAyIDEwLjEyLTMwLjQ0IDE1LjE5LTQ2Ljg2IDE1LjE5em0yMzcuNjEtMjU0LjE4Yy04Ljg1LTYuOTQtMTcuMjQtMTMuNDctMjkuNjEtMjIuODFWOTZjMC0yNi41MS0yMS40OS00OC00OC00OGgtNzcuNTVjLTMuMDQtMi4yLTUuODctNC4yNi05LjA0LTYuNTZDMzEyLjYgMjkuMTcgMjc5LjItLjM1IDI1NiAwYy0yMy4yLS4zNS01Ni41OSAyOS4xNy03My40MSA0MS40NC0zLjE3IDIuMy02IDQuMzYtOS4wNCA2LjU2SDk2Yy0yNi41MSAwLTQ4IDIxLjQ5LTQ4IDQ4djQ0LjE0Yy0xMi4zNyA5LjMzLTIwLjc2IDE1Ljg3LTI5LjYxIDIyLjgxQTQ3Ljk5NSA0Ny45OTUgMCAwIDAgMCAyMDAuNzJ2MTAuNjVsOTYgNjkuMzVWOTZoMzIwdjE4NC43Mmw5Ni02OS4zNXYtMTAuNjVjMC0xNC43NC02Ljc4LTI4LjY3LTE4LjM5LTM3Ljc3eiIgLz48L3N2Zz4=) mail@micaTAI ](http://www.telefonoamico.it/mailamica)
+
+- [Chi siamo](#)
+  - [Storia](https://www.telefonoamico.it/chi-siamo/storia/)
+  - [Missione e Valori](https://www.telefonoamico.it/chi-siamo/missione-e-valori/)
+  - [Le nostre sedi](https://www.telefonoamico.it/chi-siamo/le-nostre-sedi/)
+  - [Comitato Scientifico](https://www.telefonoamico.it/comitato-scientifico/)
+  - [Il Bilancio](https://www.telefonoamico.it/chi-siamo/il-bilancio/)
+- [Cosa facciamo](#)
+  - [La relazione d’aiuto](https://www.telefonoamico.it/cosa-facciamo/la-relazione-daiuto/)
+  - [Come contattarci](https://www.telefonoamico.it/cosa-facciamo/come-contattarci/)
+  - [SOS Giovani](https://www.telefonoamico.it/sos-giovani/)
+  - [I progetti](https://www.telefonoamico.it/cosa-facciamo/i-progetti-e-le-attivita/)
+  - [Le storie dell’ascolto](https://www.telefonoamico.it/cosa-facciamo/le-storie-dellascolto/)
+  - [Le modalità di intervento](https://www.telefonoamico.it/le-modalita-di-intervento/)
+- [Diventa volontario](#)
+  - [Chi è il volontario di TAI](https://www.telefonoamico.it/diventa-un-volontario/chi-e-il-volontario-di-tai/)
+  - [Inviaci la tua richiesta](https://www.telefonoamico.it/diventa-un-volontario/inviaci-la-tua-richiesta/)
+- [Sostienici](#)
+  - [Ogni mese](https://telefono-amico-italia-odv.riseact.site/campaigns/ogni-mese/)
+  - [In memoria](https://telefono-amico-italia-odv.riseact.site/campaigns/in-memoria/)
+  - [Lieti eventi](https://telefono-amico-italia-odv.riseact.site/campaigns/lieti-eventi/)
+  - [Liberi professionisti](https://telefono-amico-italia-odv.riseact.site/campaigns/professionisti/)
+  - [Aziende](https://telefono-amico-italia-odv.riseact.site/campaigns/aziende/)
+  - [Organizza un’iniziativa](https://telefono-amico-italia-odv.riseact.site/campaigns/organizza-un-iniziativa/)
+  - [Dona il tuo 5×1000](https://www.telefonoamico.it/sostienici/dona-il-tuo-5x1000/)
+- [Una luce nella notte](https://www.telefonoamico.it/sostienici/una-luce-nella-notte/)
+- [Press Media](https://www.telefonoamico.it/press-media/)
+- [Contatti](https://www.telefonoamico.it/contatti/)
+
+![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgcm9sZT0icHJlc2VudGF0aW9uIiBjbGFzcz0iZWxlbWVudG9yLW1lbnUtdG9nZ2xlX19pY29uLS1vcGVuIGUtZm9udC1pY29uLXN2ZyBlLWVpY29uLW1lbnUtYmFyIiB2aWV3Ym94PSIwIDAgMTAwMCAxMDAwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0xMDQgMzMzSDg5NkM5MjkgMzMzIDk1OCAzMDQgOTU4IDI3MVM5MjkgMjA4IDg5NiAyMDhIMTA0QzcxIDIwOCA0MiAyMzcgNDIgMjcxUzcxIDMzMyAxMDQgMzMzWk0xMDQgNTgzSDg5NkM5MjkgNTgzIDk1OCA1NTQgOTU4IDUyMVM5MjkgNDU4IDg5NiA0NThIMTA0QzcxIDQ1OCA0MiA0ODcgNDIgNTIxUzcxIDU4MyAxMDQgNTgzWk0xMDQgODMzSDg5NkM5MjkgODMzIDk1OCA4MDQgOTU4IDc3MVM5MjkgNzA4IDg5NiA3MDhIMTA0QzcxIDcwOCA0MiA3MzcgNDIgNzcxUzcxIDgzMyAxMDQgODMzWiIgLz48L3N2Zz4=)![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgcm9sZT0icHJlc2VudGF0aW9uIiBjbGFzcz0iZWxlbWVudG9yLW1lbnUtdG9nZ2xlX19pY29uLS1jbG9zZSBlLWZvbnQtaWNvbi1zdmcgZS1laWNvbi1jbG9zZSIgdmlld2JveD0iMCAwIDEwMDAgMTAwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNzQyIDE2N0w1MDAgNDA4IDI1OCAxNjdDMjQ2IDE1NCAyMzMgMTUwIDIxNyAxNTAgMTk2IDE1MCAxNzkgMTU4IDE2NyAxNjcgMTU0IDE3OSAxNTAgMTk2IDE1MCAyMTIgMTUwIDIyOSAxNTQgMjQyIDE3MSAyNTRMNDA4IDUwMCAxNjcgNzQyQzEzOCA3NzEgMTM4IDgwMCAxNjcgODI5IDE5NiA4NTggMjI1IDg1OCAyNTQgODI5TDQ5NiA1ODcgNzM4IDgyOUM3NTAgODQyIDc2NyA4NDYgNzgzIDg0NiA4MDAgODQ2IDgxNyA4NDIgODI5IDgyOSA4NDIgODE3IDg0NiA4MDQgODQ2IDc4MyA4NDYgNzY3IDg0MiA3NTAgODI5IDczN0w1ODggNTAwIDgzMyAyNThDODYzIDIyOSA4NjMgMjAwIDgzMyAxNzEgODA0IDEzNyA3NzUgMTM3IDc0MiAxNjdaIiAvPjwvc3ZnPg==) Menu
+
+- [Chi siamo](#)
+  - [Storia](https://www.telefonoamico.it/chi-siamo/storia/)
+  - [Missione e Valori](https://www.telefonoamico.it/chi-siamo/missione-e-valori/)
+  - [Le nostre sedi](https://www.telefonoamico.it/chi-siamo/le-nostre-sedi/)
+  - [Comitato Scientifico](https://www.telefonoamico.it/comitato-scientifico/)
+  - [Il Bilancio](https://www.telefonoamico.it/chi-siamo/il-bilancio/)
+- [Cosa facciamo](#)
+  - [La relazione d’aiuto](https://www.telefonoamico.it/cosa-facciamo/la-relazione-daiuto/)
+  - [Come contattarci](https://www.telefonoamico.it/cosa-facciamo/come-contattarci/)
+  - [SOS Giovani](https://www.telefonoamico.it/sos-giovani/)
+  - [I progetti](https://www.telefonoamico.it/cosa-facciamo/i-progetti-e-le-attivita/)
+  - [Le storie dell’ascolto](https://www.telefonoamico.it/cosa-facciamo/le-storie-dellascolto/)
+  - [Le modalità di intervento](https://www.telefonoamico.it/le-modalita-di-intervento/)
+- [Diventa volontario](#)
+  - [Chi è il volontario di TAI](https://www.telefonoamico.it/diventa-un-volontario/chi-e-il-volontario-di-tai/)
+  - [Inviaci la tua richiesta](https://www.telefonoamico.it/diventa-un-volontario/inviaci-la-tua-richiesta/)
+- [Sostienici](#)
+  - [Ogni mese](https://telefono-amico-italia-odv.riseact.site/campaigns/ogni-mese/)
+  - [In memoria](https://telefono-amico-italia-odv.riseact.site/campaigns/in-memoria/)
+  - [Lieti eventi](https://telefono-amico-italia-odv.riseact.site/campaigns/lieti-eventi/)
+  - [Liberi professionisti](https://telefono-amico-italia-odv.riseact.site/campaigns/professionisti/)
+  - [Aziende](https://telefono-amico-italia-odv.riseact.site/campaigns/aziende/)
+  - [Organizza un’iniziativa](https://telefono-amico-italia-odv.riseact.site/campaigns/organizza-un-iniziativa/)
+  - [Dona il tuo 5×1000](https://www.telefonoamico.it/sostienici/dona-il-tuo-5x1000/)
+- [Una luce nella notte](https://www.telefonoamico.it/sostienici/una-luce-nella-notte/)
+- [Press Media](https://www.telefonoamico.it/press-media/)
+- [Contatti](https://www.telefonoamico.it/contatti/)
+
+[ ![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBpZD0iTGl2ZWxsb18xIiBkYXRhLW5hbWU9IkxpdmVsbG8gMSIgdmlld2JveD0iMCAwIDE3Ljk0IDE1LjgyIj48ZGVmcz48bGluZWFyZ3JhZGllbnQgaWQ9IlNmdW1hdHVyYV9zZW56YV9ub21lIiB4MT0iLTg0LjkxIiB5MT0iMTAyLjc1IiB4Mj0iLTg0LjA0IiB5Mj0iMTAyLjc1IiBncmFkaWVudHRyYW5zZm9ybT0ibWF0cml4KDE3Ljk0LCAwLCAwLCAtMTUuODIsIDE1MjQuNzQsIDE2MzMuNzUpIiBncmFkaWVudHVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNGNhN2RlIj48L3N0b3A+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjOTBlN2Y3Ij48L3N0b3A+PC9saW5lYXJncmFkaWVudD48L2RlZnM+PHRpdGxlPmRvbmEtdGVsLWFtaWNvLWl0YWxpYTwvdGl0bGU+PGcgaWQ9Imxpa2UiPjxnIGlkPSJSYWdncnVwcGFfNTAiIGRhdGEtbmFtZT0iUmFnZ3J1cHBhIDUwIj48cGF0aCBpZD0iVHJhY2NpYXRvXzQ5IiBkYXRhLW5hbWU9IlRyYWNjaWF0byA0OSIgZD0iTTEzLjE2LDBhNC4yNyw0LjI3LDAsMCwwLTIuNjUuOTJBNi4xOSw2LjE5LDAsMCwwLDksMi43OCw1LjkxLDUuOTEsMCwwLDAsNy40MS45Miw0LjI1LDQuMjUsMCwwLDAsNC43NiwwLDQuODYsNC44NiwwLDAsMCwwLDVDMCw1LDAsNS4xLDAsNS4xNmMwLDMuMTksMi41NSw1LjM2LDYuNDIsOC42Ni42Ni41NSwxLjQsMS4xOSwyLjE3LDEuODdhLjU3LjU3LDAsMCwwLC43NCwwYy43Ny0uNjgsMS41Mi0xLjMxLDIuMTctMS44NywzLjg3LTMuMyw2LjQyLTUuNDcsNi40Mi04LjY2QTQuODUsNC44NSwwLDAsMCwxMy4zNywwWiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4wMSAwKSIgc3R5bGU9ImZpbGw6dXJsKCNTZnVtYXR1cmFfc2VuemFfbm9tZSkiIC8+PC9nPjwvZz48L3N2Zz4=) DONA ORA ](https://telefono-amico-italia-odv.riseact.site/campaigns/dona-ora/)
+
+[](https://telefono-amico-italia-odv.riseact.site/campaigns/unalucenellanotte/)
+
+[](https://www.telefonoamico.it/diventa-un-volontario/inviaci-la-tua-richiesta/)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBpZD0iTGl2ZWxsb18xIiBkYXRhLW5hbWU9IkxpdmVsbG8gMSIgdmlld2JveD0iMCAwIDE3Ljk0IDE1LjgyIj48ZGVmcz48bGluZWFyZ3JhZGllbnQgaWQ9IlNmdW1hdHVyYV9zZW56YV9ub21lIiB4MT0iLTg0LjkxIiB5MT0iMTAyLjc1IiB4Mj0iLTg0LjA0IiB5Mj0iMTAyLjc1IiBncmFkaWVudHRyYW5zZm9ybT0ibWF0cml4KDE3Ljk0LCAwLCAwLCAtMTUuODIsIDE1MjQuNzQsIDE2MzMuNzUpIiBncmFkaWVudHVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjNGNhN2RlIj48L3N0b3A+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjOTBlN2Y3Ij48L3N0b3A+PC9saW5lYXJncmFkaWVudD48L2RlZnM+PHRpdGxlPmRvbmEtdGVsLWFtaWNvLWl0YWxpYTwvdGl0bGU+PGcgaWQ9Imxpa2UiPjxnIGlkPSJSYWdncnVwcGFfNTAiIGRhdGEtbmFtZT0iUmFnZ3J1cHBhIDUwIj48cGF0aCBpZD0iVHJhY2NpYXRvXzQ5IiBkYXRhLW5hbWU9IlRyYWNjaWF0byA0OSIgZD0iTTEzLjE2LDBhNC4yNyw0LjI3LDAsMCwwLTIuNjUuOTJBNi4xOSw2LjE5LDAsMCwwLDksMi43OCw1LjkxLDUuOTEsMCwwLDAsNy40MS45Miw0LjI1LDQuMjUsMCwwLDAsNC43NiwwLDQuODYsNC44NiwwLDAsMCwwLDVDMCw1LDAsNS4xLDAsNS4xNmMwLDMuMTksMi41NSw1LjM2LDYuNDIsOC42Ni42Ni41NSwxLjQsMS4xOSwyLjE3LDEuODdhLjU3LjU3LDAsMCwwLC43NCwwYy43Ny0uNjgsMS41Mi0xLjMxLDIuMTctMS44NywzLjg3LTMuMyw2LjQyLTUuNDcsNi40Mi04LjY2QTQuODUsNC44NSwwLDAsMCwxMy4zNywwWiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC4wMSAwKSIgc3R5bGU9ImZpbGw6dXJsKCNTZnVtYXR1cmFfc2VuemFfbm9tZSkiIC8+PC9nPjwvZz48L3N2Zz4=) DIVENTA VOLONTARIO
+
+![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWVpY29uLWNoZXZyb24tbGVmdCIgdmlld2JveD0iMCAwIDEwMDAgMTAwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNjQ2IDEyNUM2MjkgMTI1IDYxMyAxMzMgNjA0IDE0MkwzMDggNDQyQzI5NiA0NTQgMjkyIDQ3MSAyOTIgNDg3IDI5MiA1MDQgMjk2IDUyMSAzMDggNTMzTDYwNCA4NTRDNjE3IDg2NyA2MjkgODc1IDY0NiA4NzUgNjYzIDg3NSA2NzkgODcxIDY5MiA4NTggNzA0IDg0NiA3MTMgODI5IDcxMyA4MTIgNzEzIDc5NiA3MDggNzc5IDY5MiA3NjdMNDM4IDQ4NyA2OTIgMjI1QzcwMCAyMTcgNzA4IDIwNCA3MDggMTg3IDcwOCAxNzEgNzA0IDE1NCA2OTIgMTQyIDY3NSAxMjkgNjYzIDEyNSA2NDYgMTI1WiIgLz48L3N2Zz4=) Diapositiva precedente
+
+![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWVpY29uLWNoZXZyb24tcmlnaHQiIHZpZXdib3g9IjAgMCAxMDAwIDEwMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTY5NiA1MzNDNzA4IDUyMSA3MTMgNTA0IDcxMyA0ODcgNzEzIDQ3MSA3MDggNDU0IDY5NiA0NDZMNDAwIDE0NkMzODggMTMzIDM3NSAxMjUgMzU0IDEyNSAzMzggMTI1IDMyNSAxMjkgMzEzIDE0MiAzMDAgMTU0IDI5MiAxNzEgMjkyIDE4NyAyOTIgMjA0IDI5NiAyMjEgMzA4IDIzM0w1NjMgNDkyIDMwNCA3NzFDMjkyIDc4MyAyODggODAwIDI4OCA4MTcgMjg4IDgzMyAyOTYgODUwIDMwOCA4NjMgMzIxIDg3MSAzMzggODc1IDM1NCA4NzUgMzcxIDg3NSAzODggODY3IDQwMCA4NTRMNjk2IDUzM1oiIC8+PC9zdmc+) Prossima diapositiva
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAxMDAwIDEwMCIgcHJlc2VydmVhc3BlY3RyYXRpbz0ibm9uZSI+CiAgICA8cGF0aCBjbGFzcz0iZWxlbWVudG9yLXNoYXBlLWZpbGwiIGQ9Ik01MDAsOTdDMTI2LjcsOTYuMywwLjgsMTkuOCwwLDB2MTAwbDEwMDAsMFYxQzEwMDAsMTkuNCw4NzMuMyw5Ny44LDUwMCw5N3oiIC8+Cjwvc3ZnPg==)
+
+# Chi siamo
+
+Dal 1967 Telefono Amico Italia si impegna per dare a chiunque si trovi in stato di crisi o emergenza emozionale, in qualunque momento e in modo completamente gratuito, la possibilità di trovare un volontario aperto all’ascolto e al dialogo per favorire il benessere personale e la salute sociale.
+
+[ Scopri di più ](https://www.telefonoamico.it/chi-siamo/storia/)
+
+# Hai bisogno d’aiuto?
+
+Chiamaci al numero 02 2327 2327, tutti i giorni 24 ore su 24, o scopri tutti i modi in cui puoi contattarci
+
+[ Clicca qui ](https://www.telefonoamico.it/cosa-facciamo/come-contattarci/)
+
+![](https://www.telefonoamico.it/z_site2021/wp-content/uploads/telefono-amico-icona3.png)
+
+# La nostra Mission
+
+I Centri di Telefono Amico Italia garantiscono apertura e riservatezza, salvaguardando l’anonimato. Il servizio è aconfessionale e apartitico e chi chiama è libero di mantenere, interrompere o ristabilire il contatto. 
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1hbmdsZS1yaWdodCIgdmlld2JveD0iMCAwIDI1NiA1MTIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTIyNC4zIDI3M2wtMTM2IDEzNmMtOS40IDkuNC0yNC42IDkuNC0zMy45IDBsLTIyLjYtMjIuNmMtOS40LTkuNC05LjQtMjQuNiAwLTMzLjlsOTYuNC05Ni40LTk2LjQtOTYuNGMtOS40LTkuNC05LjQtMjQuNiAwLTMzLjlMNTQuMyAxMDNjOS40LTkuNCAyNC42LTkuNCAzMy45IDBsMTM2IDEzNmM5LjUgOS40IDkuNSAyNC42LjEgMzR6IiAvPjwvc3ZnPg==) Scopri di più ](https://www.telefonoamico.it/chi-siamo/missione-e-valori/)
+
+![](https://www.telefonoamico.it/z_site2021/wp-content/uploads/telefono-amico-icona1.png)
+
+# Il Contatto Telefonico
+
+Telefono Amico Italia si impegna ogni giorno per dare a chiunque ne abbia bisogno la possibilità di esprimere la propria sofferenza in modo anonimo e confidenziale, permettendo ad ogni individuo di recuperare la propria storia e il proprio senso all’interno della società.
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1hbmdsZS1yaWdodCIgdmlld2JveD0iMCAwIDI1NiA1MTIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTIyNC4zIDI3M2wtMTM2IDEzNmMtOS40IDkuNC0yNC42IDkuNC0zMy45IDBsLTIyLjYtMjIuNmMtOS40LTkuNC05LjQtMjQuNiAwLTMzLjlsOTYuNC05Ni40LTk2LjQtOTYuNGMtOS40LTkuNC05LjQtMjQuNiAwLTMzLjlMNTQuMyAxMDNjOS40LTkuNCAyNC42LTkuNCAzMy45IDBsMTM2IDEzNmM5LjUgOS40IDkuNSAyNC42LjEgMzR6IiAvPjwvc3ZnPg==) Scopri di più ](https://www.telefonoamico.it/contatti/)
+
+![](https://www.telefonoamico.it/z_site2021/wp-content/uploads/telefono-amico-icona1.png)
+
+![](https://www.telefonoamico.it/z_site2021/wp-content/uploads/telefono-amico-img-volontari.jpg)
+
+# I volontari TAI
+
+I volontari di Telefono Amico Italia sono persone che credono nell’importanza dell’ascolto reciproco; si impegnano a sviluppare al meglio la consapevolezza di sé e l’attenzione verso gli altri al fine di dare vita a relazioni di aiuto positive ed efficaci.
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1hbmdsZS1yaWdodCIgdmlld2JveD0iMCAwIDI1NiA1MTIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTIyNC4zIDI3M2wtMTM2IDEzNmMtOS40IDkuNC0yNC42IDkuNC0zMy45IDBsLTIyLjYtMjIuNmMtOS40LTkuNC05LjQtMjQuNiAwLTMzLjlsOTYuNC05Ni40LTk2LjQtOTYuNGMtOS40LTkuNC05LjQtMjQuNiAwLTMzLjlMNTQuMyAxMDNjOS40LTkuNCAyNC42LTkuNCAzMy45IDBsMTM2IDEzNmM5LjUgOS40IDkuNSAyNC42LjEgMzR6IiAvPjwvc3ZnPg==) Scopri di più ](https://www.telefonoamico.it/diventa-un-volontario/chi-e-il-volontario-di-tai/)
+
+# LE NOSTRE STORIE
+
+# Testimonianza
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NCIgaGVpZ2h0PSIxNDQiIHZpZXdib3g9IjAgMCAzMCAxNjAiPgogIDx0ZXh0IGlkPSJfIiBkYXRhLW5hbWU9IuKAnCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAxMDcpIiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjEwNiIgZm9udC1mYW1pbHk9Ik51bml0by1TZW1pQm9sZCwgTnVuaXRvIiBmb250LXdlaWdodD0iNjAwIj48dHNwYW4geD0iMCIgeT0iMCI+4oCcPC90c3Bhbj48L3RleHQ+Cjwvc3ZnPg==)
+
+> Ho chiamato per la prima volta perchè una mia amica mi ha detto che vi aveva scritto e si era trovata molto bene. Ero in un momento molto difficile, avevo bisogno di parlare con qualcuno.
+>
+> Sonia
+
+[ Scopri di più ](https://www.telefonoamico.it/cosa-facciamo/le-storie-dellascolto/)
+
+# SOSTIENICI
+
+# Cosa puoi fare tu?
+
+Ognuno di noi nella vita si trova ad affrontare momenti difficili. Telefono Amico Italia ha aiutato negli ultimi 15 anni oltre 2 milioni di persone che hanno contattato i nostri volontari per avere un aiuto emotivo. Aiutaci a continuare ad esserci per tutte le persone che hanno bisogno di essere ascoltate.
+
+[ Sostienici ](https://www.telefonoamico.it/sostienici/dona-ora/)
+
+![](https://www.telefonoamico.it/z_site2021/wp-content/uploads/tai-stellina-2021.png)
+
+# TAI, la stella dell'ascolto
+
+![](https://www.telefonoamico.it/z_site2021/wp-content/uploads/tai-stellina-2021.png)
+
+![](https://www.telefonoamico.it/z_site2021/wp-content/uploads/pallina.png)
+
+# TAI, la stella dell'ascolto
+
+**Ciao sono TAI** e sono stata creata per ascoltare chiunque stia vivendo uno stato di sofferenza. **Rispondo al bisogno di ritrovare il benessere emotivo** e aiuto le persone a riscoprire la fiducia in se stessi e negli altri. **Sono stata creata priva di forma specifica** per potermi adattare all’unicità di ogni chiamata, di ogni persona, di ogni emozione, **credo infatti che l’empatia sia priva di spigoli e rigidità, proprio come me.**
+
+La mia missione è aiutare tutti, senza distinzione, accogliere la solitudine e dare sostegno. Il mio ascolto è sempre attivo, ma non giudico mai nè le azioni nè i sentimenti e garantisco con rigore la riservatezza e la libertà di chi mi cerca. Dove mi trovi? Io vivo in tutti i volontari di Telefono Amico Italia, in tutte le persone che ti sanno ascoltare.
+
+[ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1hbmdsZS1yaWdodCIgdmlld2JveD0iMCAwIDI1NiA1MTIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTIyNC4zIDI3M2wtMTM2IDEzNmMtOS40IDkuNC0yNC42IDkuNC0zMy45IDBsLTIyLjYtMjIuNmMtOS40LTkuNC05LjQtMjQuNiAwLTMzLjlsOTYuNC05Ni40LTk2LjQtOTYuNGMtOS40LTkuNC05LjQtMjQuNiAwLTMzLjlMNTQuMyAxMDNjOS40LTkuNCAyNC42LTkuNCAzMy45IDBsMTM2IDEzNmM5LjUgOS40IDkuNSAyNC42LjEgMzR6IiAvPjwvc3ZnPg==) Continua a leggere ](#sezionestella)
+
+![](https://www.telefonoamico.it/z_site2021/wp-content/uploads/pallina.png)
+
+![](https://www.telefonoamico.it/z_site2021/wp-content/uploads/pallina.png)
+
+![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdib3g9IjAgMCAxMDAwIDEwMCIgcHJlc2VydmVhc3BlY3RyYXRpbz0ibm9uZSI+CiAgICA8cGF0aCBjbGFzcz0iZWxlbWVudG9yLXNoYXBlLWZpbGwiIGQ9Ik01MDAsOTdDMTI2LjcsOTYuMywwLjgsMTkuOCwwLDB2MTAwbDEwMDAsMFYxQzEwMDAsMTkuNCw4NzMuMyw5Ny44LDUwMCw5N3oiIC8+Cjwvc3ZnPg==)
+
+# Newsletter
+
+# Iscriviti alla nostra Newsletter
+
+Per rimanere aggiornato sulle attività, gli eventi e le iniziative di Telefono Amico Italia, compila il form di iscrizione, riceverai una mail di conferma dell’avvenuta iscrizione. Potrai decidere in ogni momento di non aderire più al servizio o richiedere l’aggiornamento dei tuoi dati personali all’indirizzo: privacy@telefonoamico.it
+
+Nome
+
+Cognome
+
+Email
+
+Dichiaro di aver letto e compreso la privacy
+
+![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1jaGV2cm9uLXJpZ2h0IiB2aWV3Ym94PSIwIDAgMzIwIDUxMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjg1LjQ3NiAyNzIuOTcxTDkxLjEzMiA0NjcuMzE0Yy05LjM3MyA5LjM3My0yNC41NjkgOS4zNzMtMzMuOTQxIDBsLTIyLjY2Ny0yMi42NjdjLTkuMzU3LTkuMzU3LTkuMzc1LTI0LjUyMi0uMDQtMzMuOTAxTDE4OC41MDUgMjU2IDM0LjQ4NCAxMDEuMjU1Yy05LjMzNS05LjM3OS05LjMxNy0yNC41NDQuMDQtMzMuOTAxbDIyLjY2Ny0yMi42NjdjOS4zNzMtOS4zNzMgMjQuNTY5LTkuMzczIDMzLjk0MSAwTDI4NS40NzUgMjM5LjAzYzkuMzczIDkuMzcyIDkuMzczIDI0LjU2OC4wMDEgMzMuOTQxeiIgLz48L3N2Zz4=) Iscriviti
+
+## TELEFONO AMICO ITALIA ODV
+
+-  ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1tYXAtbWFya2VyLWFsdCIgdmlld2JveD0iMCAwIDM4NCA1MTIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTE3Mi4yNjggNTAxLjY3QzI2Ljk3IDI5MS4wMzEgMCAyNjkuNDEzIDAgMTkyIDAgODUuOTYxIDg1Ljk2MSAwIDE5MiAwczE5MiA4NS45NjEgMTkyIDE5MmMwIDc3LjQxMy0yNi45NyA5OS4wMzEtMTcyLjI2OCAzMDkuNjctOS41MzUgMTMuNzc0LTI5LjkzIDEzLjc3My0zOS40NjQgMHpNMTkyIDI3MmM0NC4xODMgMCA4MC0zNS44MTcgODAtODBzLTM1LjgxNy04MC04MC04MC04MCAzNS44MTctODAgODAgMzUuODE3IDgwIDgwIDgweiIgLz48L3N2Zz4=) Viale degli Olmi 24 - Trento 38123
+-  ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1hdCIgdmlld2JveD0iMCAwIDUxMiA1MTIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTI1NiA4QzExOC45NDEgOCA4IDExOC45MTkgOCAyNTZjMCAxMzcuMDU5IDExMC45MTkgMjQ4IDI0OCAyNDggNDguMTU0IDAgOTUuMzQyLTE0LjE0IDEzNS40MDgtNDAuMjIzIDEyLjAwNS03LjgxNSAxNC42MjUtMjQuMjg4IDUuNTUyLTM1LjM3MmwtMTAuMTc3LTEyLjQzM2MtNy42NzEtOS4zNzEtMjEuMTc5LTExLjY2Ny0zMS4zNzMtNS4xMjlDMzI1LjkyIDQyOS43NTcgMjkxLjMxNCA0NDAgMjU2IDQ0MGMtMTAxLjQ1OCAwLTE4NC04Mi41NDItMTg0LTE4NFMxNTQuNTQyIDcyIDI1NiA3MmMxMDAuMTM5IDAgMTg0IDU3LjYxOSAxODQgMTYwIDAgMzguNzg2LTIxLjA5MyA3OS43NDItNTguMTcgODMuNjkzLTE3LjM0OS0uNDU0LTE2LjkxLTEyLjg1Ny0xMy40NzYtMzAuMDI0bDIzLjQzMy0xMjEuMTFDMzk0LjY1MyAxNDkuNzUgMzgzLjMwOCAxMzYgMzY4LjIyNSAxMzZoLTQ0Ljk4MWExMy41MTggMTMuNTE4IDAgMCAwLTEzLjQzMiAxMS45OTNsLS4wMS4wOTJjLTE0LjY5Ny0xNy45MDEtNDAuNDQ4LTIxLjc3NS01OS45NzEtMjEuNzc1LTc0LjU4IDAtMTM3LjgzMSA2Mi4yMzQtMTM3LjgzMSAxNTEuNDYgMCA2NS4zMDMgMzYuNzg1IDEwNS44NyA5NiAxMDUuODcgMjYuOTg0IDAgNTcuMzY5LTE1LjYzNyA3NC45OTEtMzguMzMzIDkuNTIyIDM0LjEwNCA0MC42MTMgMzQuMTAzIDcwLjcxIDM0LjEwM0M0NjIuNjA5IDM3OS40MSA1MDQgMzA3Ljc5OCA1MDQgMjMyIDUwNCA5NS42NTMgMzk0LjAyMyA4IDI1NiA4em0tMjEuNjggMzA0LjQzYy0yMi4yNDkgMC0zNi4wNy0xNS42MjMtMzYuMDctNDAuNzcxIDAtNDQuOTkzIDMwLjc3OS03Mi43MjkgNTguNjMtNzIuNzI5IDIyLjI5MiAwIDM1LjYwMSAxNS4yNDEgMzUuNjAxIDQwLjc3IDAgNDUuMDYxLTMzLjg3NSA3Mi43My01OC4xNjEgNzIuNzN6IiAvPjwvc3ZnPg==) info@telefonoamico.it
+- CF: 97516120017
+- IBAN IT80 U030 6909 6061 0000 0002 960
+- [ ![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgY2xhc3M9ImUtZm9udC1pY29uLXN2ZyBlLWZhcy1ib29rLW9wZW4iIHZpZXdib3g9IjAgMCA1NzYgNTEyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik01NDIuMjIgMzIuMDVjLTU0LjggMy4xMS0xNjMuNzIgMTQuNDMtMjMwLjk2IDU1LjU5LTQuNjQgMi44NC03LjI3IDcuODktNy4yNyAxMy4xN3YzNjMuODdjMCAxMS41NSAxMi42MyAxOC44NSAyMy4yOCAxMy40OSA2OS4xOC0zNC44MiAxNjkuMjMtNDQuMzIgMjE4LjctNDYuOTIgMTYuODktLjg5IDMwLjAyLTE0LjQzIDMwLjAyLTMwLjY2VjYyLjc1Yy4wMS0xNy43MS0xNS4zNS0zMS43NC0zMy43Ny0zMC43ek0yNjQuNzMgODcuNjRDMTk3LjUgNDYuNDggODguNTggMzUuMTcgMzMuNzggMzIuMDUgMTUuMzYgMzEuMDEgMCA0NS4wNCAwIDYyLjc1VjQwMC42YzAgMTYuMjQgMTMuMTMgMjkuNzggMzAuMDIgMzAuNjYgNDkuNDkgMi42IDE0OS41OSAxMi4xMSAyMTguNzcgNDYuOTUgMTAuNjIgNS4zNSAyMy4yMS0xLjk0IDIzLjIxLTEzLjQ2VjEwMC42M2MwLTUuMjktMi42Mi0xMC4xNC03LjI3LTEyLjk5eiIgLz48L3N2Zz4=) STATUTO](https://www.telefonoamico.it/z_site2021/wp-content/uploads/Statuto-Telefono-Amico-Italia.pdf)
+
+[Facebook ![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iZS1mb250LWljb24tc3ZnIGUtZmFiLWZhY2Vib29rIiB2aWV3Ym94PSIwIDAgNTEyIDUxMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNTA0IDI1NkM1MDQgMTE5IDM5MyA4IDI1NiA4UzggMTE5IDggMjU2YzAgMTIzLjc4IDkwLjY5IDIyNi4zOCAyMDkuMjUgMjQ1VjMyNy42OWgtNjNWMjU2aDYzdi01NC42NGMwLTYyLjE1IDM3LTk2LjQ4IDkzLjY3LTk2LjQ4IDI3LjE0IDAgNTUuNTIgNC44NCA1NS41MiA0Ljg0djYxaC0zMS4yOGMtMzAuOCAwLTQwLjQxIDE5LjEyLTQwLjQxIDM4LjczVjI1Nmg2OC43OGwtMTEgNzEuNjloLTU3Ljc4VjUwMUM0MTMuMzEgNDgyLjM4IDUwNCAzNzkuNzggNTA0IDI1NnoiIC8+PC9zdmc+)](https://www.facebook.com/telefonoamicoitalia) [Youtube ![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iZS1mb250LWljb24tc3ZnIGUtZmFiLXlvdXR1YmUiIHZpZXdib3g9IjAgMCA1NzYgNTEyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik01NDkuNjU1IDEyNC4wODNjLTYuMjgxLTIzLjY1LTI0Ljc4Ny00Mi4yNzYtNDguMjg0LTQ4LjU5N0M0NTguNzgxIDY0IDI4OCA2NCAyODggNjRTMTE3LjIyIDY0IDc0LjYyOSA3NS40ODZjLTIzLjQ5NyA2LjMyMi00Mi4wMDMgMjQuOTQ3LTQ4LjI4NCA0OC41OTctMTEuNDEyIDQyLjg2Ny0xMS40MTIgMTMyLjMwNS0xMS40MTIgMTMyLjMwNXMwIDg5LjQzOCAxMS40MTIgMTMyLjMwNWM2LjI4MSAyMy42NSAyNC43ODcgNDEuNSA0OC4yODQgNDcuODIxQzExNy4yMiA0NDggMjg4IDQ0OCAyODggNDQ4czE3MC43OCAwIDIxMy4zNzEtMTEuNDg2YzIzLjQ5Ny02LjMyMSA0Mi4wMDMtMjQuMTcxIDQ4LjI4NC00Ny44MjEgMTEuNDEyLTQyLjg2NyAxMS40MTItMTMyLjMwNSAxMS40MTItMTMyLjMwNXMwLTg5LjQzOC0xMS40MTItMTMyLjMwNXptLTMxNy41MSAyMTMuNTA4VjE3NS4xODVsMTQyLjczOSA4MS4yMDUtMTQyLjczOSA4MS4yMDF6IiAvPjwvc3ZnPg==)](https://www.youtube.com/channel/UC_wioI1TK69kSKRQePpXCcw) [Instagram ![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iZS1mb250LWljb24tc3ZnIGUtZmFiLWluc3RhZ3JhbSIgdmlld2JveD0iMCAwIDQ0OCA1MTIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTIyNC4xIDE0MWMtNjMuNiAwLTExNC45IDUxLjMtMTE0LjkgMTE0LjlzNTEuMyAxMTQuOSAxMTQuOSAxMTQuOVMzMzkgMzE5LjUgMzM5IDI1NS45IDI4Ny43IDE0MSAyMjQuMSAxNDF6bTAgMTg5LjZjLTQxLjEgMC03NC43LTMzLjUtNzQuNy03NC43czMzLjUtNzQuNyA3NC43LTc0LjcgNzQuNyAzMy41IDc0LjcgNzQuNy0zMy42IDc0LjctNzQuNyA3NC43em0xNDYuNC0xOTQuM2MwIDE0LjktMTIgMjYuOC0yNi44IDI2LjgtMTQuOSAwLTI2LjgtMTItMjYuOC0yNi44czEyLTI2LjggMjYuOC0yNi44IDI2LjggMTIgMjYuOCAyNi44em03Ni4xIDI3LjJjLTEuNy0zNS45LTkuOS02Ny43LTM2LjItOTMuOS0yNi4yLTI2LjItNTgtMzQuNC05My45LTM2LjItMzctMi4xLTE0Ny45LTIuMS0xODQuOSAwLTM1LjggMS43LTY3LjYgOS45LTkzLjkgMzYuMXMtMzQuNCA1OC0zNi4yIDkzLjljLTIuMSAzNy0yLjEgMTQ3LjkgMCAxODQuOSAxLjcgMzUuOSA5LjkgNjcuNyAzNi4yIDkzLjlzNTggMzQuNCA5My45IDM2LjJjMzcgMi4xIDE0Ny45IDIuMSAxODQuOSAwIDM1LjktMS43IDY3LjctOS45IDkzLjktMzYuMiAyNi4yLTI2LjIgMzQuNC01OCAzNi4yLTkzLjkgMi4xLTM3IDIuMS0xNDcuOCAwLTE4NC44ek0zOTguOCAzODhjLTcuOCAxOS42LTIyLjkgMzQuNy00Mi42IDQyLjYtMjkuNSAxMS43LTk5LjUgOS0xMzIuMSA5cy0xMDIuNyAyLjYtMTMyLjEtOWMtMTkuNi03LjgtMzQuNy0yMi45LTQyLjYtNDIuNi0xMS43LTI5LjUtOS05OS41LTktMTMyLjFzLTIuNi0xMDIuNyA5LTEzMi4xYzcuOC0xOS42IDIyLjktMzQuNyA0Mi42LTQyLjYgMjkuNS0xMS43IDk5LjUtOSAxMzIuMS05czEwMi43LTIuNiAxMzIuMSA5YzE5LjYgNy44IDM0LjcgMjIuOSA0Mi42IDQyLjYgMTEuNyAyOS41IDkgOTkuNSA5IDEzMi4xczIuNyAxMDIuNy05IDEzMi4xeiIgLz48L3N2Zz4=)](https://www.instagram.com/telefonoamicoit/) [Whatsapp ![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iZS1mb250LWljb24tc3ZnIGUtZmFiLXdoYXRzYXBwIiB2aWV3Ym94PSIwIDAgNDQ4IDUxMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMzgwLjkgOTcuMUMzMzkgNTUuMSAyODMuMiAzMiAyMjMuOSAzMmMtMTIyLjQgMC0yMjIgOTkuNi0yMjIgMjIyIDAgMzkuMSAxMC4yIDc3LjMgMjkuNiAxMTFMMCA0ODBsMTE3LjctMzAuOWMzMi40IDE3LjcgNjguOSAyNyAxMDYuMSAyN2guMWMxMjIuMyAwIDIyNC4xLTk5LjYgMjI0LjEtMjIyIDAtNTkuMy0yNS4yLTExNS02Ny4xLTE1N3ptLTE1NyAzNDEuNmMtMzMuMiAwLTY1LjctOC45LTk0LTI1LjdsLTYuNy00LTY5LjggMTguM0w3MiAzNTkuMmwtNC40LTdjLTE4LjUtMjkuNC0yOC4yLTYzLjMtMjguMi05OC4yIDAtMTAxLjcgODIuOC0xODQuNSAxODQuNi0xODQuNSA0OS4zIDAgOTUuNiAxOS4yIDEzMC40IDU0LjEgMzQuOCAzNC45IDU2LjIgODEuMiA1Ni4xIDEzMC41IDAgMTAxLjgtODQuOSAxODQuNi0xODYuNiAxODQuNnptMTAxLjItMTM4LjJjLTUuNS0yLjgtMzIuOC0xNi4yLTM3LjktMTgtNS4xLTEuOS04LjgtMi44LTEyLjUgMi44LTMuNyA1LjYtMTQuMyAxOC0xNy42IDIxLjgtMy4yIDMuNy02LjUgNC4yLTEyIDEuNC0zMi42LTE2LjMtNTQtMjkuMS03NS41LTY2LTUuNy05LjggNS43LTkuMSAxNi4zLTMwLjMgMS44LTMuNy45LTYuOS0uNS05LjctMS40LTIuOC0xMi41LTMwLjEtMTcuMS00MS4yLTQuNS0xMC44LTkuMS05LjMtMTIuNS05LjUtMy4yLS4yLTYuOS0uMi0xMC42LS4yLTMuNyAwLTkuNyAxLjQtMTQuOCA2LjktNS4xIDUuNi0xOS40IDE5LTE5LjQgNDYuMyAwIDI3LjMgMTkuOSA1My43IDIyLjYgNTcuNCAyLjggMy43IDM5LjEgNTkuNyA5NC44IDgzLjggMzUuMiAxNS4yIDQ5IDE2LjUgNjYuNiAxMy45IDEwLjctMS42IDMyLjgtMTMuNCAzNy40LTI2LjQgNC42LTEzIDQuNi0yNC4xIDMuMi0yNi40LTEuMy0yLjUtNS0zLjktMTAuNS02LjZ6IiAvPjwvc3ZnPg==)](https://wa.me/+393240117252) [Envelope ![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iZS1mb250LWljb24tc3ZnIGUtZmFzLWVudmVsb3BlIiB2aWV3Ym94PSIwIDAgNTEyIDUxMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNTAyLjMgMTkwLjhjMy45LTMuMSA5LjctLjIgOS43IDQuN1Y0MDBjMCAyNi41LTIxLjUgNDgtNDggNDhINDhjLTI2LjUgMC00OC0yMS41LTQ4LTQ4VjE5NS42YzAtNSA1LjctNy44IDkuNy00LjcgMjIuNCAxNy40IDUyLjEgMzkuNSAxNTQuMSAxMTMuNiAyMS4xIDE1LjQgNTYuNyA0Ny44IDkyLjIgNDcuNiAzNS43LjMgNzItMzIuOCA5Mi4zLTQ3LjYgMTAyLTc0LjEgMTMxLjYtOTYuMyAxNTQtMTEzLjd6TTI1NiAzMjBjMjMuMi40IDU2LjYtMjkuMiA3My40LTQxLjQgMTMyLjctOTYuMyAxNDIuOC0xMDQuNyAxNzMuNC0xMjguNyA1LjgtNC41IDkuMi0xMS41IDkuMi0xOC45di0xOWMwLTI2LjUtMjEuNS00OC00OC00OEg0OEMyMS41IDY0IDAgODUuNSAwIDExMnYxOWMwIDcuNCAzLjQgMTQuMyA5LjIgMTguOSAzMC42IDIzLjkgNDAuNyAzMi40IDE3My40IDEyOC43IDE2LjggMTIuMiA1MC4yIDQxLjggNzMuNCA0MS40eiIgLz48L3N2Zz4=)](http://servizi.telefonoamico.it/mailamica/ITA/www/index.php) [Linkedin ![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iZS1mb250LWljb24tc3ZnIGUtZmFiLWxpbmtlZGluIiB2aWV3Ym94PSIwIDAgNDQ4IDUxMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNDE2IDMySDMxLjlDMTQuMyAzMiAwIDQ2LjUgMCA2NC4zdjM4My40QzAgNDY1LjUgMTQuMyA0ODAgMzEuOSA0ODBINDE2YzE3LjYgMCAzMi0xNC41IDMyLTMyLjNWNjQuM2MwLTE3LjgtMTQuNC0zMi4zLTMyLTMyLjN6TTEzNS40IDQxNkg2OVYyMDIuMmg2Ni41VjQxNnptLTMzLjItMjQzYy0yMS4zIDAtMzguNS0xNy4zLTM4LjUtMzguNVM4MC45IDk2IDEwMi4yIDk2YzIxLjIgMCAzOC41IDE3LjMgMzguNSAzOC41IDAgMjEuMy0xNy4yIDM4LjUtMzguNSAzOC41em0yODIuMSAyNDNoLTY2LjRWMzEyYzAtMjQuOC0uNS01Ni43LTM0LjUtNTYuNy0zNC42IDAtMzkuOSAyNy0zOS45IDU0LjlWNDE2aC02Ni40VjIwMi4yaDYzLjd2MjkuMmguOWM4LjktMTYuOCAzMC42LTM0LjUgNjIuOS0zNC41IDY3LjIgMCA3OS43IDQ0LjMgNzkuNyAxMDEuOVY0MTZ6IiAvPjwvc3ZnPg==)](https://it.linkedin.com/in/telefonoamicoitalia-odv-28b689166)
+
+- [Chi siamo](#)
+  - [Storia](https://www.telefonoamico.it/chi-siamo/storia/)
+  - [Missione e Valori](https://www.telefonoamico.it/chi-siamo/missione-e-valori/)
+  - [Le nostre sedi](https://www.telefonoamico.it/chi-siamo/le-nostre-sedi/)
+  - [Comitato Scientifico](https://www.telefonoamico.it/comitato-scientifico/)
+  - [Il Bilancio](https://www.telefonoamico.it/chi-siamo/il-bilancio/)
+- [Cosa facciamo](#)
+  - [La relazione d’aiuto](https://www.telefonoamico.it/cosa-facciamo/la-relazione-daiuto/)
+  - [Come contattarci](https://www.telefonoamico.it/cosa-facciamo/come-contattarci/)
+  - [SOS Giovani](https://www.telefonoamico.it/sos-giovani/)
+  - [I progetti](https://www.telefonoamico.it/cosa-facciamo/i-progetti-e-le-attivita/)
+  - [Le storie dell’ascolto](https://www.telefonoamico.it/cosa-facciamo/le-storie-dellascolto/)
+  - [Le modalità di intervento](https://www.telefonoamico.it/le-modalita-di-intervento/)
+- [Diventa volontario](#)
+  - [Chi è il volontario di TAI](https://www.telefonoamico.it/diventa-un-volontario/chi-e-il-volontario-di-tai/)
+  - [Inviaci la tua richiesta](https://www.telefonoamico.it/diventa-un-volontario/inviaci-la-tua-richiesta/)
+- [Sostienici](#)
+  - [Ogni mese](https://telefono-amico-italia-odv.riseact.site/campaigns/ogni-mese/)
+  - [In memoria](https://telefono-amico-italia-odv.riseact.site/campaigns/in-memoria/)
+  - [Lieti eventi](https://telefono-amico-italia-odv.riseact.site/campaigns/lieti-eventi/)
+  - [Liberi professionisti](https://telefono-amico-italia-odv.riseact.site/campaigns/professionisti/)
+  - [Aziende](https://telefono-amico-italia-odv.riseact.site/campaigns/aziende/)
+  - [Organizza un’iniziativa](https://telefono-amico-italia-odv.riseact.site/campaigns/organizza-un-iniziativa/)
+  - [Dona il tuo 5×1000](https://www.telefonoamico.it/sostienici/dona-il-tuo-5x1000/)
+- [Una luce nella notte](https://www.telefonoamico.it/sostienici/una-luce-nella-notte/)
+- [Press Media](https://www.telefonoamico.it/press-media/)
+- [Contatti](https://www.telefonoamico.it/contatti/)
+
+![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgcm9sZT0icHJlc2VudGF0aW9uIiBjbGFzcz0iZWxlbWVudG9yLW1lbnUtdG9nZ2xlX19pY29uLS1vcGVuIGUtZm9udC1pY29uLXN2ZyBlLWVpY29uLW1lbnUtYmFyIiB2aWV3Ym94PSIwIDAgMTAwMCAxMDAwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik0xMDQgMzMzSDg5NkM5MjkgMzMzIDk1OCAzMDQgOTU4IDI3MVM5MjkgMjA4IDg5NiAyMDhIMTA0QzcxIDIwOCA0MiAyMzcgNDIgMjcxUzcxIDMzMyAxMDQgMzMzWk0xMDQgNTgzSDg5NkM5MjkgNTgzIDk1OCA1NTQgOTU4IDUyMVM5MjkgNDU4IDg5NiA0NThIMTA0QzcxIDQ1OCA0MiA0ODcgNDIgNTIxUzcxIDU4MyAxMDQgNTgzWk0xMDQgODMzSDg5NkM5MjkgODMzIDk1OCA4MDQgOTU4IDc3MVM5MjkgNzA4IDg5NiA3MDhIMTA0QzcxIDcwOCA0MiA3MzcgNDIgNzcxUzcxIDgzMyAxMDQgODMzWiIgLz48L3N2Zz4=)![](data:image/svg+xml;base64,PHN2ZyBhcmlhLWhpZGRlbj0idHJ1ZSIgcm9sZT0icHJlc2VudGF0aW9uIiBjbGFzcz0iZWxlbWVudG9yLW1lbnUtdG9nZ2xlX19pY29uLS1jbG9zZSBlLWZvbnQtaWNvbi1zdmcgZS1laWNvbi1jbG9zZSIgdmlld2JveD0iMCAwIDEwMDAgMTAwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNNzQyIDE2N0w1MDAgNDA4IDI1OCAxNjdDMjQ2IDE1NCAyMzMgMTUwIDIxNyAxNTAgMTk2IDE1MCAxNzkgMTU4IDE2NyAxNjcgMTU0IDE3OSAxNTAgMTk2IDE1MCAyMTIgMTUwIDIyOSAxNTQgMjQyIDE3MSAyNTRMNDA4IDUwMCAxNjcgNzQyQzEzOCA3NzEgMTM4IDgwMCAxNjcgODI5IDE5NiA4NTggMjI1IDg1OCAyNTQgODI5TDQ5NiA1ODcgNzM4IDgyOUM3NTAgODQyIDc2NyA4NDYgNzgzIDg0NiA4MDAgODQ2IDgxNyA4NDIgODI5IDgyOSA4NDIgODE3IDg0NiA4MDQgODQ2IDc4MyA4NDYgNzY3IDg0MiA3NTAgODI5IDczN0w1ODggNTAwIDgzMyAyNThDODYzIDIyOSA4NjMgMjAwIDgzMyAxNzEgODA0IDEzNyA3NzUgMTM3IDc0MiAxNjdaIiAvPjwvc3ZnPg==) Menu
+
+- [Chi siamo](#)
+  - [Storia](https://www.telefonoamico.it/chi-siamo/storia/)
+  - [Missione e Valori](https://www.telefonoamico.it/chi-siamo/missione-e-valori/)
+  - [Le nostre sedi](https://www.telefonoamico.it/chi-siamo/le-nostre-sedi/)
+  - [Comitato Scientifico](https://www.telefonoamico.it/comitato-scientifico/)
+  - [Il Bilancio](https://www.telefonoamico.it/chi-siamo/il-bilancio/)
+- [Cosa facciamo](#)
+  - [La relazione d’aiuto](https://www.telefonoamico.it/cosa-facciamo/la-relazione-daiuto/)
+  - [Come contattarci](https://www.telefonoamico.it/cosa-facciamo/come-contattarci/)
+  - [SOS Giovani](https://www.telefonoamico.it/sos-giovani/)
+  - [I progetti](https://www.telefonoamico.it/cosa-facciamo/i-progetti-e-le-attivita/)
+  - [Le storie dell’ascolto](https://www.telefonoamico.it/cosa-facciamo/le-storie-dellascolto/)
+  - [Le modalità di intervento](https://www.telefonoamico.it/le-modalita-di-intervento/)
+- [Diventa volontario](#)
+  - [Chi è il volontario di TAI](https://www.telefonoamico.it/diventa-un-volontario/chi-e-il-volontario-di-tai/)
+  - [Inviaci la tua richiesta](https://www.telefonoamico.it/diventa-un-volontario/inviaci-la-tua-richiesta/)
+- [Sostienici](#)
+  - [Ogni mese](https://telefono-amico-italia-odv.riseact.site/campaigns/ogni-mese/)
+  - [In memoria](https://telefono-amico-italia-odv.riseact.site/campaigns/in-memoria/)
+  - [Lieti eventi](https://telefono-amico-italia-odv.riseact.site/campaigns/lieti-eventi/)
+  - [Liberi professionisti](https://telefono-amico-italia-odv.riseact.site/campaigns/professionisti/)
+  - [Aziende](https://telefono-amico-italia-odv.riseact.site/campaigns/aziende/)
+  - [Organizza un’iniziativa](https://telefono-amico-italia-odv.riseact.site/campaigns/organizza-un-iniziativa/)
+  - [Dona il tuo 5×1000](https://www.telefonoamico.it/sostienici/dona-il-tuo-5x1000/)
+- [Una luce nella notte](https://www.telefonoamico.it/sostienici/una-luce-nella-notte/)
+- [Press Media](https://www.telefonoamico.it/press-media/)
+- [Contatti](https://www.telefonoamico.it/contatti/)
+
+Cerca
+
+![](data:image/svg+xml;base64,PHN2ZyBjbGFzcz0iZmEgZmEtc2VhcmNoIGUtZm9udC1pY29uLXN2ZyBlLWZhcy1zZWFyY2giIHZpZXdib3g9IjAgMCA1MTIgNTEyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxwYXRoIGQ9Ik01MDUgNDQyLjdMNDA1LjMgMzQzYy00LjUtNC41LTEwLjYtNy0xNy03SDM3MmMyNy42LTM1LjMgNDQtNzkuNyA0NC0xMjhDNDE2IDkzLjEgMzIyLjkgMCAyMDggMFMwIDkzLjEgMCAyMDhzOTMuMSAyMDggMjA4IDIwOGM0OC4zIDAgOTIuNy0xNi40IDEyOC00NHYxNi4zYzAgNi40IDIuNSAxMi41IDcgMTdsOTkuNyA5OS43YzkuNCA5LjQgMjQuNiA5LjQgMzMuOSAwbDI4LjMtMjguM2M5LjQtOS40IDkuNC0yNC42LjEtMzR6TTIwOCAzMzZjLTcwLjcgMC0xMjgtNTcuMi0xMjgtMTI4IDAtNzAuNyA1Ny4yLTEyOCAxMjgtMTI4IDcwLjcgMCAxMjggNTcuMiAxMjggMTI4IDAgNzAuNy01Ny4yIDEyOC0xMjggMTI4eiIgLz48L3N2Zz4=)
+
+Cerca
+
+LINK
+
+[ NOTE LEGALI  ](https://www.telefonoamico.it/note-legali/)
+
+[PRIVACY E TUTELA DEI DATI PERSONALI ](https://www.telefonoamico.it/privacy-policy/)
+
+[SOCIAL MEDIA POLICY](https://www.telefonoamico.it/social-media-policy/)
+
+## [Credits](https://www.flowerscreative.net/)
+
+×
+
+### WhatsAppAmico è attivo tutti i giorni dalle ore 18 alle ore 21.
+
+Puoi comunque contattarci tutti i giorni chiamando il nostro numero 02 2327 2327\
+oppure tramite mail@mica attraverso il nostro sito telefonoamico.it\
+**Se tu o altre persone siete in una situazione di pericolo imminente ti invitiamo a chiamare il 112 o il 118**.\
+
+Ho capito
+
+Utilizziamo i cookie per essere sicuri che tu possa avere la migliore esperienza sul nostro sito. [Ok](#)[Privacy policy](https://www.telefonoamico.it/privacy-policy/)
