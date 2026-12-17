@@ -125,7 +125,7 @@ The questions people in Bangladesh ask most before, during and after working abr
 
 ### 1.1 Which countries can I go to for work right now?
 
-As of November 2026:
+As of December 2026:
 - **Saudi Arabia:** open, and the largest destination, though departures from January to 17 October 2026 were 45% below the same period of 2025 <sup>[1](#o1), [N1](#n1)</sup>.
 - **Singapore:** open; BMET (the Bureau of Manpower, Employment and Training, the government body that registers and clears migrant workers) cleared 66,657 workers for it from January to 7 November 2026, the second destination <sup>[1](#o1)</sup>.
 - **Qatar:** no closure announced, but clearances have fallen sharply: 57,052 from 1 January to 16 December 2026, the third destination, with only 2,643 in October and 2,662 in November, about a quarter of the same months in 2025 <sup>[2](#o2)</sup>.

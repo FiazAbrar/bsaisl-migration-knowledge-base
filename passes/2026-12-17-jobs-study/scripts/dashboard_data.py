@@ -8,12 +8,15 @@ import csv, glob, json, os, re, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); out = sys.argv[1]; os.makedirs(out, exist_ok=True)
 rows = lambda p: list(csv.DictReader(open(os.path.join(HERE, p), encoding="utf-8-sig"))) if os.path.exists(os.path.join(HERE, p)) else []
 minutes = lambda p: float((re.search(r"^- minutes: ([\d.]+)", open(p, encoding="utf-8").read(), re.M) or [0, 0])[1])
-guide = open(os.path.join(HERE, "../../global/jobs/doc.md"), encoding="utf-8").read()
-used = {r["saved_file"][3:-3] for r in csv.DictReader(open(os.path.join(HERE, "../../global/jobs/facts.csv"), encoding="utf-8")) if r["saved_file"].startswith("yt-") and r["id"] in guide}
+used = set()
+for doc in glob.glob(os.path.join(HERE, "../../countries/*/doc.md")) + glob.glob(os.path.join(HERE, "../../global/*/doc.md")):
+    text = open(doc, encoding="utf-8").read()
+    for r in csv.DictReader(open(os.path.join(os.path.dirname(doc), "facts.csv"), encoding="utf-8", newline="")):
+        if (r["saved_file"] or "").startswith("yt-") and r["id"] in text: used.add(r["saved_file"].split(";")[0][3:-3])
 searches, videos, roads, problems = rows("roads/searches.csv"), [], [], []
 reputation = {r["channel"]: r["reputation"] for r in rows("roads/saudi-loaders/channels.csv")}
 for road in rows("roads/roads.csv"):
-    key, files = road["road"], glob.glob(os.path.join(HERE, "roads", road["road"], "transcripts", "*.md"))
+    key, files = road["road"], glob.glob(os.path.join(HERE, "roads", road["road"], "transcripts", "*.md")) + glob.glob(os.path.join(HERE, "roads", road["road"], "held-back", "*.md"))
     done = {os.path.basename(f)[:-3]: minutes(f) for f in files}
     listed = rows(f"roads/{key}/videos.csv")
     missing = set(done) - {v["id"] for v in listed}
@@ -28,6 +31,11 @@ for road in rows("roads/roads.csv"):
                   "transcribed": len(done), "minutes": round(sum(done.values())), "used": len(set(done) & used), "learned": road["learned"], "missing": road["missing"]})
 videos.sort(key=lambda v: (v["transcribed"] != "Yes", -v["worth"]))
 name = {r["road"]: r["name"] for r in rows("roads/roads.csv")}
+for key in name:  # corridors keep their searches in two other places
+    if any(s["road"] == key for s in searches): continue
+    first = [l.strip().split("|", 1)[1] for l in open(os.path.join(HERE, "roads/corridor-searches.txt"), encoding="utf-8") if l.startswith(key + "|")]
+    searches += [{"road": key, "words": w, "results_asked": 15} for w in first] + [{"road": key, "words": r["words"], "results_asked": r.get("results_asked") or 20} for r in rows(f"roads/{key}/searches.csv")]
+for r in roads: r["searches"] = sum(name[s["road"]] == r["road"] for s in searches)
 cost = sum(float(r["usd"]) for r in rows("scripts/spend.csv"))
 total = {k: sum(r[k] for r in roads) for k in ("searches", "listed", "transcribed", "minutes", "used")}
 for f, d in (("roads", roads), ("videos", videos), ("searches", [{"n": i + 1, "road": name[s["road"]], "words": s["words"], "results": int(s["results_asked"])} for i, s in enumerate(searches)]),
