@@ -22,7 +22,7 @@ Numbers that look like a phone, national ID (NID), passport or bank card number 
 - The note about your situation: deleted **12 months after your last message**.
 - Send **delete my data** (or **আমার তথ্য মুছে দিন**, or /delete on Telegram, or the button on the web page) at any time to delete everything at once. **reset** also deletes everything and starts a new conversation.
 
-Using the bot means you agree to this. The bot's first reply to a new person says so.
+Using the bot means you agree to this. The bot's "help" message and the web page link to this policy.
 
 ## How we use it
 - To answer your questions and keep the context of your conversation.

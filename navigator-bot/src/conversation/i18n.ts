@@ -34,15 +34,14 @@ export interface Abilities {
 }
 
 interface Messages {
-  welcome: (countries: string) => string;
-  /** The examples sent for "help" (commands.ts), ending with the urgent-help numbers. */
-  help: (can: Abilities) => string;
+  welcome: string;
+  /** The examples sent for "help" (commands.ts), then what is remembered and how to erase it, ending with the urgent-help numbers. */
+  help: (can: Abilities, privacyLink?: string) => string;
   /** Above the greeting's buttons (conversation/buttons.ts), and their labels (20 characters at most). */
   menuAsk: string;
   menuCompany: string;
   menuVisa: string;
   menuHelp: string;
-  privacy: (link: string | undefined) => string;
   deleted: string;
   reset: string;
   /** After "English please" or "বাংলায় বলুন" (conversation/language.ts), in the language now chosen. */
@@ -74,13 +73,8 @@ interface Messages {
 
 export const MESSAGES: Record<Lang, Messages> = {
   en: {
-    welcome: (countries) =>
-      "Hello! I answer questions about going abroad to work, from BRAC's guides for Bangladeshi workers.\n" +
-      `I have guides for: ${countries}.\n` +
-      "Ask your question with the country, for example: **How much does it cost to go to Malaysia?**\n" +
-      "To check a company or a visa, and for more examples, send **help**.\n" +
-      "Send **reset** to start over, or **delete my data** to erase your history.",
-    help: (can) =>
+    welcome: "Hello! Ask me anything about going abroad for work. Which country are you thinking about?",
+    help: (can, privacyLink) =>
       [
         "Some ways to use me:",
         "• Ask a question in Bangla, Banglish or English, for example: **How much does it cost to go to Malaysia?** or **dalal 3 lakh chaiche, thik ache?**",
@@ -91,7 +85,8 @@ export const MESSAGES: Record<Lang, Messages> = {
         can.files ? "• Send a **photo or PDF** of a job offer, contract or visa, and I'll check it." : "",
         can.voice ? "• Send your question as a **voice message**." : "",
         "Say the country, the job, and whether you are a man or a woman: the answer will fit you better.",
-        "Answers in Bangla: **Bangla**. Start over: **reset**. Erase your data: **delete my data**.",
+        "Answers in Bangla: **Bangla**. Start over: **reset**.",
+        `I remember what you tell me, so you don't have to repeat it. To erase it all: **delete my data**.${privacyLink ? ` More: ${privacyLink}` : ""}`,
         HELP_LINE.en,
       ]
         .filter(Boolean)
@@ -100,10 +95,6 @@ export const MESSAGES: Record<Lang, Messages> = {
     menuCompany: "Check a company",
     menuVisa: "Check a visa",
     menuHelp: "Examples",
-    privacy: (link) =>
-      "Privacy: to help you next time, I keep a short note about your situation for 12 months after your last " +
-      "message, and our messages for 90 days. Never send your NID, passport or bank details. " +
-      `Send **delete my data** at any time to erase everything.${link ? ` More: ${link}` : ""}`,
     deleted: "Your conversation history with this bot has been deleted.",
     reset: "OK, let's start again. Which country are you asking about?",
     langSet: "OK, I'll answer in English from now on. To switch back to Bangla, send **Bangla**.",
@@ -139,13 +130,8 @@ export const MESSAGES: Record<Lang, Messages> = {
     },
   },
   bn: {
-    welcome: (countries) =>
-      "হ্যালো! বিদেশে কাজে যাওয়া নিয়ে আপনার প্রশ্নের উত্তর দিই, বাংলাদেশি কর্মীদের জন্য ব্র্যাকের গাইড থেকে।\n" +
-      `যেসব দেশের গাইড আছে: ${countries}।\n` +
-      "দেশের নামসহ প্রশ্ন লিখুন, যেমন: **মালয়েশিয়া যেতে কত টাকা লাগে?**\n" +
-      "কোম্পানি বা ভিসা যাচাই করতে আর আরও উদাহরণ দেখতে **সাহায্য** লিখুন।\n" +
-      "নতুন করে শুরু করতে **reset** লিখুন, আর আপনার সব তথ্য মুছতে **আমার তথ্য মুছে দিন** লিখুন।",
-    help: (can) =>
+    welcome: "হ্যালো! বিদেশে কাজে যাওয়া নিয়ে যা জানতে চান, আমাকে জিজ্ঞেস করুন। কোন দেশের কথা ভাবছেন?",
+    help: (can, privacyLink) =>
       [
         "যেভাবে আমাকে ব্যবহার করতে পারেন:",
         "• বাংলা, Banglish বা English-এ প্রশ্ন করুন, যেমন: **মালয়েশিয়া যেতে কত টাকা লাগে?** বা **dalal 3 lakh chaiche, thik ache?**",
@@ -156,7 +142,8 @@ export const MESSAGES: Record<Lang, Messages> = {
         can.files ? "• চাকরির অফার, চুক্তি বা ভিসার **ছবি বা PDF** পাঠান, আমি সেটা যাচাই করব।" : "",
         can.voice ? "• **ভয়েস মেসেজে** প্রশ্ন বলতে পারেন।" : "",
         "কোন দেশ, কী কাজ, আর আপনি নারী না পুরুষ, লিখলে উত্তর আপনার সঙ্গে বেশি মিলবে।",
-        "উত্তর ইংরেজিতে চাইলে: **English**। নতুন করে শুরু: **reset**। সব তথ্য মুছতে: **আমার তথ্য মুছে দিন**।",
+        "উত্তর ইংরেজিতে চাইলে: **English**। নতুন করে শুরু: **reset**।",
+        `আপনার কথা আমি মনে রাখি, যাতে বারবার বলতে না হয়। সব মুছতে: **আমার তথ্য মুছে দিন**।${privacyLink ? ` বিস্তারিত: ${privacyLink}` : ""}`,
         HELP_LINE.bn,
       ]
         .filter(Boolean)
@@ -165,10 +152,6 @@ export const MESSAGES: Record<Lang, Messages> = {
     menuCompany: "কোম্পানি যাচাই",
     menuVisa: "ভিসা যাচাই",
     menuHelp: "উদাহরণ দেখুন",
-    privacy: (link) =>
-      "গোপনীয়তা: পরের বার সাহায্য করতে আপনার অবস্থা নিয়ে একটি ছোট নোট আপনার শেষ বার্তার পর 12 মাস, " +
-      "আর আমাদের বার্তাগুলো 90 দিন রাখা হয়। কখনো আপনার এনআইডি, পাসপোর্ট বা ব্যাংকের তথ্য পাঠাবেন না। " +
-      `সব মুছতে যেকোনো সময় **আমার তথ্য মুছে দিন** লিখুন।${link ? ` বিস্তারিত: ${link}` : ""}`,
     deleted: "এই বটের সঙ্গে আপনার কথোপকথন ও তথ্য মুছে ফেলা হয়েছে।",
     reset: "ঠিক আছে, নতুন করে শুরু করি। কোন দেশ নিয়ে জানতে চান?",
     langSet: "ঠিক আছে, এখন থেকে বাংলায় উত্তর দেব। ইংরেজিতে চাইলে **English** লিখুন।",

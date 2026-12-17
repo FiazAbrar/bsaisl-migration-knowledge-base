@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Bot: a first reply that talks about the person, not the bot · agent for Abrar
+
+- **Why:** Abrar wrote "hello ami bidesh jaite chae" and got an introduction, all 21 countries, a warning about paying, a numbered form and a privacy paragraph. It read as robotic and off-putting.
+- **Done:** the first reply responds to what the person said and asks one question. It no longer introduces itself, lists countries or warns about money nobody mentioned; it says it is BRAC's AI assistant when asked. For broad questions it asks one thing at a time instead of a numbered list of three (`prompts/system.md`). The fixed welcome ("hi", `/start`) is two sentences.
+- **Done, privacy:** the privacy paragraph is no longer added to a new person's first answer. `help` says what is remembered and how to erase it, with the link; the web page now links to `/privacy` next to "Delete my data".
+- **Checked by:** lint, types and all tests pass. The new prompt has not been run through the evals; Abrar is trying it by hand.
+- **Open:** whether people on WhatsApp and Telegram need to be told about privacy before a public launch, since they now see it only in `help`. How long chats are kept (90 days; on the web a session lasts 24 hours): Abrar wants them kept like WhatsApp.
+
 ## 2026-12-16 · Bot: five fixes from an end-to-end Italy test; a check for foreign work permits · agent for Angkon-Dutta-Joy
 
 - **Why:** Angkon asked if the bot is really useful to someone who knows nothing and wants to work in Italy. A 14-message test on a local copy, with eight of the same questions put to Gemini and GPT with web search, showed it is more exact on Bangladesh costs and steps, but weaker when the person must decide about a dalal.

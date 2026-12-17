@@ -51,7 +51,8 @@ Every channel goes through the same steps (`src/conversation/pipeline.ts`):
 5. The guide is the country named in the message, or the one chosen earlier.
 6. The answer: with `OPENROUTER_API_KEY` set, the AI searches and reads the guides and answers following
    `prompts/system.md`; without it, test mode lists the closest guide sections.
-7. A new person's first reply ends with the privacy notice (using the bot means agreeing to it).
+7. What is remembered and how to erase it is in `help`, with a link to the privacy page (also linked on the web
+   page). It is not added to answers.
 
 Fixed texts (welcome, refusals, errors) are in English and Bangla (`src/conversation/i18n.ts`): Bangla script
 gets Bangla, anything else English. AI answers are always in Bangla script (`prompts/system.md`, Language).
