@@ -268,7 +268,10 @@ export class Conversation {
 
     if (isGreeting(safeText)) {
       await store.addTurn(msg.userKey, "user", safeText);
-      const current = user.country && kb.guide(user.country) ? user.country : undefined;
+      const current =
+        this.deps.answerer.mode === "test" && user.country && kb.guide(user.country)
+          ? user.country
+          : undefined;
       const reply = current
         ? MESSAGES[lang].welcomeBack(guideName(kb, current, lang))
         : MESSAGES[lang].welcome;
@@ -277,10 +280,15 @@ export class Conversation {
       return out({ text: reply, lang, ...(menu ? { buttons: menu } : {}) }, safeText);
     }
 
-    // The guide: one named in this message, else the one chosen earlier (if it still exists).
-    let country = kb.countries.detect(safeText);
-    if (country && country !== user.country) await store.setCountry(msg.userKey, country);
-    if (!country && user.country && kb.guide(user.country)) country = user.country;
+    // The AI sees every guide and works out for itself which country a message is about. Matching words here told
+    // it the wrong one: "I live in Dubai, I want to go to Germany" became the UAE. Only the test mode, which has
+    // no AI, still needs a guide picked for it: one named in this message, else the one chosen earlier.
+    let country: string | undefined;
+    if (this.deps.answerer.mode === "test") {
+      country = kb.countries.detect(safeText);
+      if (country && country !== user.country) await store.setCountry(msg.userKey, country);
+      if (!country && user.country && kb.guide(user.country)) country = user.country;
+    }
 
     const context = await buildContext(store, user, this.deps.contextTokenBudget);
     await store.addTurn(msg.userKey, "user", safeText);
@@ -394,7 +402,9 @@ export class Conversation {
     }
     if (!flow) return { text: bilingual((mm) => mm.sendText), lang: "bn" };
     const kb = this.deps.kb();
-    const guide = user.country && kb.guide(user.country) ? user.country : undefined;
+    // A file shows its own country. No guess from earlier messages is added (see answering, above).
+    const guide =
+      this.deps.answerer.mode === "test" && user.country && kb.guide(user.country) ? user.country : undefined;
     const expected = openEvidence(user.checkFlow);
     const answer = await flow.handle({
       channel: msg.channel,
