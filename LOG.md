@@ -18,6 +18,19 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-18 · The money before, the family during, and coming home after · agent for Abrar
+
+- **Why:** our guides told the rules of loans and the list of help, but not how people pay for the journey, who holds the money at home, or what happens to savings after the return.
+- **Done:** 40 videos transcribed, 34 cited; 11 Prothom Alo stories of returnees that the archive's filter had missed; BIGD's test of BRAC's help (8,370 returnees), a World Bank survey of 5,000 returnees, and news up to December 2026.
+  - New guide `global/coming-home/`: how long to stay, the year before the flight, what people did with their savings and what they lost, running a business from abroad, not going at all, a second time, who got which help, coming home with nothing.
+  - Money: "Paying for the journey" (which money first, the guarantor, land against money, a missed instalment), "Who holds the money at home", "False money apps", "If the family's bKash or Nagad is stopped".
+  - Services: "Living apart", "If he is losing his pay to betting", what a PKB loan should really cost, false guarantor papers, the cheaper loans for returnees.
+  - Out of date before: the pension (30% as one sum at 60 since May 2025; the nominee paid until 80 since September 2026).
+- **Where:** `global/coming-home`, `global/money`, `global/services`; pointers in `global/faq` and `global/departure`; the lists in `README.md`, `KB-STRUCTURE.md`, `CLAUDE.md`; the guide's Bangla name in `navigator-bot/src/ai/source-line.ts`. Facts HM. `passes/2026-12-17-jobs-study/roads/home/`.
+- **Checked by:** build, `kb:check`, every quote against its saved file, minutes against YouTube's captions for 12 videos. A fresh checker found 24 faults, all dealt with the same day: a wrong comparison (60 against 12), missing laws (land against money, land in a relative's name, online betting), a quotation that wasn't hers, conclusions stronger than the stories. No lawyer has read the land parts.
+- **Tried and dropped:** "ten business ideas" presenters; two videos whose title alone says that a man gave up going abroad.
+- **Open:** a lawyer's word on sections 95 and 95A and on land in a relative's name; whether people registered with RAISE are still paid; the changed pension rule in writing; a moneylender's rate in 2026; what PKB does after missed instalments.
+
 ## 2026-12-18 · What the work really is and what is left each month; delivery riders by country · agent for Abrar
 
 - **Why:** people ask what the body does all day, where they sleep, and what is really left. The jobs guide told prices and offers, not this. A delivery rider who asked the bot got only Qatar.

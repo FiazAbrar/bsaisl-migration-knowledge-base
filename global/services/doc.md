@@ -334,6 +334,15 @@ Every district has a legal aid office, in the district judge's court building. I
 
 Who gets the lawyer, what to bring and what can go wrong: see "Free legal help" in the Dalal scams doc. If you paid someone to go abroad and did not go: see "I paid and did not go, or found no job: what to do today, this week, this month" in the same doc.
 
+### Free legal help from the government
+
+Every district has a legal aid office, in the district judge's court building. Its helpline is 16699, free in Bangladesh, and +8809612316699 from abroad, at the price of the call [MR0003].
+
+- **Advice and mediation are free for anyone,** rich or poor [MR0001]. The office accepts a request in 1 to 7 days [MR0002].
+- **A free lawyer** is decided in 7 to 15 days [MR0002].
+
+Who gets the lawyer, what to bring and what can go wrong: see "Free legal help" in the Dalal scams doc. If you paid someone to go abroad and did not go: see "I paid and did not go, or found no job: what to do today, this week, this month" in the same doc.
+
 ### The Probashi card
 
 The Probashi card, its announced benefits and the July 2026 pilot plan (Janata Bank first, then Probashi Kallyan Bank) are in "The Probashi Card" in the Sending money home doc [GV0213]. In short:
@@ -510,6 +519,8 @@ Three men who applied in 2026 tell it in two videos: one borrower on his own cha
 - **The visit.** Within seven working days people from the bank come to your village to ask about you [PV0004].
 - **The time.** Aslam, who got his loan in April 2026, says it takes 12 to 13 working days from applying to the money [PV0006]. The Chandpur man was told he would be paid on the 15th, and his visa ran out on the 10th [PV0007]. Apply the day the smart card is ready, show the bank the last day of your visa, and don't promise the agency money that depends on this loan.
 - **A bribe.** The Chandpur man says he met a borrower who had paid Tk 35,000 to get the loan [PV0008]. This is his word alone. The real costs are under What it costs. If anyone asks for more, call 16238 [OV0017].
+- **What you should really pay.** For a loan of Tk 3 lakh the list under What it costs comes to about Tk 6,900: two fees of Tk 1,500 and VAT on them (we took 15%), Tk 2,700 for the risk cover, and stamps of Tk 160 for you and Tk 600 for two guarantors. A man who wanted to go to Saudi Arabia says he was asked for Tk 12,000 before the loan, and for three blank cheques from a government officer (News Flash 71, May 2025) [HM0024, HM0025]. He gave up. You pay the fees after the bank has said yes, and a private job or a shop is enough for the guarantor. Ask for a receipt for every taka.
+- **False papers.** An engineer who works at PKB showed ten files cancelled in one day, because an agency had prepared false bank statements for the guarantors (RIFAT OVI - Life Talks, October 2025) [HM0026]. Go to the branch yourself.
 
 #### How the loan is decided and repaid
 
@@ -1128,6 +1139,38 @@ The list of children selected for the 2025 allowance, 228 names, was published o
 > - On what date does the 2027 round open [PV0022]?
 > - Do children chosen before 2026 now get Tk 2,000 a month too?
 
+- **The signs at home:** the money gets smaller or comes late, there is always a new reason, and he won't talk.
+- **What he says himself:** while he lived with his brothers he couldn't play. Alone in a room it began [HM0018]. So ask someone he respects to live with him, or to eat with him every day.
+- **The agents call him back.** When he stops, they write "how are you" [HM0019]. Block every one of them and delete the apps [HM0021].
+- **It is also a crime.** In Bangladesh online betting carries up to seven years in prison, a fine of up to Tk 5 crore, or both, since 1 July 2026 (Gambling Prevention Act 2026, sections 6 and 17) [HM0030, HM0031]. Moving the money through a bank, bKash or hundi falls under the money-laundering law [HM0032]. So never lend him your bKash account, your SIM or your NID for it.
+- **Let the pay go out on pay day,** before the evening. A fixed sum home, and the rest into a monthly savings plan or a fixed deposit at his bank in Bangladesh, by standing order if the bank offers it. He can still break it, but not from his phone in a minute. Ask the bank how long breaking it takes.
+- **Don't send money to pay his betting debt** before the phone is clean. Don't shame him either: he hides more.
+- If he says that he can't go on: If someone says he can't go on, in this guide.
+A car mechanic in Saudi Arabia on about SR 2,700 a month lost about Tk 12 lakh in four years, betting on cricket on his phone (Prince Farhad, September 2025) [HM0016]. He no longer sends money, and he doesn't pick up when the family calls [HM0017]. He married by phone a year ago and can't go home to his wife [HM0020]. He isn't a bad man. He made the umrah pilgrimage and stopped. Within two weeks he was pulled back [HM0029].
+### If he is losing his pay to betting
+> **Need to know**
+> - What is the penalty for online betting in Saudi Arabia and the other Gulf countries, in the words of the law? Gambling is forbidden in Saudi Arabia, but we found no text of the law with the penalty.
+> - Does the Bangladesh law reach a man who bets from Saudi Arabia?
+> - What do children say themselves, ten years later, about a father who was away? We found no one who tells it on video except in songs.
+> - Who helps old parents when all the sons are abroad?
+**If someone threatens you with a picture or a film,** stop paying. It happened to the woman above [HM0008]. Each payment buys only the next demand. Keep the messages, the number and the account he wants the money on, and tell one person you trust. A woman can call the **Police Cyber Support for Women, 01320000888**, or write to cybersupport.women@police.gov.bd [HM0033]. A man goes to the police station or calls 999.
+**When a couple builds something together,** it goes better. In Ghatail, Tangail, a man working in Singapore left two cows with his wife in 2019. She kept them, he helped by phone, and now it is their farm (Shakti Foundation, May 2025) [HM0023] (Coming home guide, Running a business while you are still abroad).
+**For his parents and hers:** the same electrician thanks his wife. She has looked after his parents all these years [HM0013]. Tell her so, in front of others. She has work enough. She doesn't need to be watched as well.
+1. **When you will see each other.** A date for the first visit, not "when there is money". Put the ticket into the sum.
+2. **A time to talk, every day, also when there is nothing to say.** Some men only text "I am well" for two or three weeks, a counselling psychologist says. He asks for five or ten minutes of voice a day. Some, he says, have to come home with an illness of the mind that could have been treated where they were (Raju Akon, July 2024; he sells counselling online) [HM0014, HM0015].
+3. **No hiding.** If there is no rice, no work, an illness or a man at the gate, say it the same day. Both sides.
+4. **The child hears him too.** He asks about the school himself. He says no himself, so that she isn't always the one.
+5. **Who decides what,** and how much comes each month (Money guide, Who holds the money at home).
+6. **What people say isn't proof.** If someone tells you a story about your wife or your husband, ask her or him first, not the village.
+**What to agree before he goes**
+- **"He only gives money."** A woman whose husband went to Europe soon after the wedding told a talk show: for about five years he sent money every month and didn't come once, though she asked him to. "I am a person too," she says (RJ Nirob, July 2026; such shows like a strong story) [HM0006, HM0007]. She let another man into her life, and lost everything.
+- **Nobody tells him.** An electrician from Pabna came home after four years in Saudi Arabia and learned that his parents and his sister had gone hungry while he was away. They had hidden it from him [HM0011]. Later they hid his father's accident until the old man was out of hospital [HM0012].
+- **The lender comes to her door.** A woman in Tangail brings up two children on money that comes now and then, with a loan of Tk 3 lakh that he took to go and that she can't pay [HM0005].
+- **The sons grow up without him.** A man whose marriage broke while he was in Malaysia says that his two sons don't speak to him (RJ Nirob, October 2026) [HM0010].
+**What people tell**
+RMMRU, a migration research group, talked with 831 wives of men abroad between 2014 and 2018. About 70% told of the pain of living without him [HM0001]. Two in three carried too much work alone. One in three was under strain, and heard from people around her that she had an easy life on her husband's money [HM0002]. Four in ten said that in-laws and neighbours watched and judged them [HM0003]. About 15 of every 100 children could not cope with the parent's absence [HM0004]. So if it is hard in your house, it isn't because you are weak, and it isn't only your house.
+### Living apart: what it does, and what helps
+
 ### If a husband is violent at home
 
 A Supreme Court lawyer, Barrister Miti Sanjana, answering the child of a returnee who beats the mother, wrote in Prothom Alo in April 2024 that under the Domestic Violence (Prevention and Protection) Act 2010 the woman can seek protection [GV0272]:
@@ -1149,6 +1192,7 @@ What the court can order, as she listed it:
 
 In July 2024 PKB's six loans were the migration loan, the rehabilitation loan, the special rehabilitation loan, the Bangabandhu migrant large-family loan, the self-employment loan, and the women's migration and rehabilitation loan [GV0012]. What returnees say about the help that reaches them: see "What help is there when I come back?" in the Frequently asked questions about going abroad doc and "Help after you get home" in the Departure bottlenecks doc.
 
+There is a cheaper one: a Tk 3,000 crore programme with Bangladesh Bank's money through PKB, now in its third round, at no more than 8% [HM0027]. Ask at the branch or on 16238 for "the Bangladesh Bank fund for returnees, 8%", before you sign for 9%. And since July 2026 there is a fund at Karmasangsthan Bank at 7% [HM0028]. What to do with your savings first, what other returnees did with theirs and who got help: Coming home guide.
 
 **The rehabilitation loan**, for a returnee starting any lawful business [OV0041, OV0042, OV0043, OV0044, OV0046, OV0049]:
 - **Amount and security:** up to Tk 50 lakh; no collateral up to Tk 3 lakh, collateral above Tk 3 to 5 lakh, and a registered mortgage on immovable property above Tk 5 lakh.
@@ -1165,12 +1209,15 @@ Bring three recent photos, the passport, an NID photocopy and a municipality or 
 
 ### Government and BRAC reintegration projects
 
-RAISE (Recovery and Advancement of Informal Sector Employment), the government's returnee project, and BRAC's Prottasha project both work on rehabilitating returned workers [GV0304]. What returnees say about the help: see "Help after you get home" in the Departure bottlenecks doc.
+RAISE (Recovery and Advancement of Informal Sector Employment), the government's returnee project, and BRAC's Prottasha project were both reported as working on the rehabilitation of returned workers [GV0304]. What returnees say about the help: see "Help after you get home" in the Departure bottlenecks doc.
 
 **RAISE.** The Welfare Board lists it as its project for July 2021 to June 2026, costing Tk 427.30 crore, of which Tk 425 crore is a World Bank loan; the project director is Dr A.T.M. Mahbub-ul Karim, 02-55138261, pdraise6841@gmail.com [OV0096, OV0097]. By the World Bank's April 2025 count, over 1,40,000 returnees had registered at 31 new district welfare centres and received counselling, cash transfers and referrals to job training [OV0120]. RMMRU, which ran four of the welfare centres covering eight districts, reported in January 2026 that Tk 39 crore 84 lakh 93 thousand had been paid to 29,518 returnees as cash incentives (about Tk 13,500 each), and that many returnees were left on the waiting list because of the project's limited scope and time [OV0121, OV0122]. On 14 May 2026 the state minister, Nurul Haque, called the government's help to migrants perfunctory and said the Tk 13,500 given for rehabilitation is far too little and must be raised [GV0303]. On 13 October 2026 he said help, training and rehabilitation for workers who come home harmed within six months of going abroad is given through a project run with World Bank and donor support, which the report calls "RACE" [GV0270].
 
 > **Need to know**
-> - Has RAISE been extended or followed by a new project after June 2026, and where does a returnee register now [OV0097, OV0122]?
+> - Where does a returnee register now that RAISE has closed, and is anyone who registered still being paid [OV0097, OV0122]?
+> - PKB's 8% programme: how much, for whom, and which papers?
+
+**Is RAISE still open? Probably not for new people.** The World Bank's record gives 30 June 2026 as its closing date. New money runs until the end of 2030, but for young people with little income and small businesses, not for returnees by name. If you registered and weren't paid, call 16135, or +880 9610102030 from abroad. How many got the Tk 13,500, and what two men did to get it: Coming home guide, The Tk 13,500 from RAISE.
 
 
 **Prottasha.** Prottasha II is a four-year project funded by the European Union and co-financed by BRAC; IOM worked with BRAC in its first phase and gives policy support in the second [OV0118, GV0306]. BRAC describes help at the airport for vulnerable returnees, psychosocial counselling, skills training, material help to start a livelihood and referrals; by 30 September 2025 it had given airport help to 4,242 returnees, counselling to 1,159, skills training to 3,707 and material help to 3,091 [OV0118, OV0116]. Separately from Prottasha, a Bangladeshi returned from the United Kingdom under the UK Home Office's Returns Reintegration Programme gets help through BRAC, the programme's partner in Bangladesh, if he or she contacts BRAC within 3 months of return: BRAC Centre, 75 Mohakhali, Dhaka-1212, Sunday to Thursday 9 am to 5 pm, +8801964964292 or +8801329742981; the help lasts up to 12 months [OV0119]. Two returnees told a Prottasha event in May 2026 what it gave them:
