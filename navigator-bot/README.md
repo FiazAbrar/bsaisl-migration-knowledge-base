@@ -47,20 +47,19 @@ Every channel goes through the same steps (`src/conversation/pipeline.ts`):
 3. People may write as much as they need (only a flood of over 20,000 characters is refused). Then the abuse
    limits (`src/guard/guard.ts`); up to 3 voice notes sent together are joined.
 4. Phone, NID, passport and card numbers are removed before anything is stored or sent to the AI.
-5. The guide is the country named in the message, or the one chosen earlier.
-6. The answer: with `OPENROUTER_API_KEY` set, the AI searches and reads the guides and answers following
-   `prompts/system.md`; without it, test mode lists the closest guide sections.
-7. What is remembered and how to erase it is in `help`, with a link to the privacy page (also linked on the web
+5. The answer: the AI works out which country the message is about, opens the guide sections it needs and
+   answers following `prompts/system.md`. If the AI fails, the person gets a short apology, never a guess.
+6. What is remembered and how to erase it is in `help`, with a link to the privacy page (also linked on the web
    page). It is not added to answers.
 
-Fixed texts (welcome, refusals, errors) are in English and Bangla (`src/conversation/i18n.ts`): Bangla script
-gets Bangla, anything else English. AI answers are always in Bangla script (`prompts/system.md`, Language).
+Fixed texts (welcome, refusals, errors) are in English and Bangla (`src/conversation/i18n.ts`). Like
+the answers, they go out in Bangla unless the person asked for English.
 
 **Memory**, the way Claude Code manages its own context (`src/conversation/context.ts`, `src/ai/memory.ts`):
 the AI sees a short profile card about the person, a running summary of older messages, and as many recent
 messages as fit `HISTORY_TOKENS` (`src/ai/models.ts`). After each reply, a small model updates the profile card and folds
-messages that no longer fit into the summary. Guide text is never kept in the history; it is searched fresh
-for every question. Retention: messages 90 days, the person (profile, summary, chosen guide) 12 months after
+messages that no longer fit into the summary. Guide text is never kept in the history; it is read fresh
+for every question. Retention: messages 90 days, the person (profile, summary) 12 months after
 their last message, checked daily. "delete my data" removes everything at once. See `docs/PRIVACY.md`
 (also served at `/privacy`).
 
@@ -70,7 +69,7 @@ for 7 days. Messages sent while one is being answered are answered together.
 
 ## The AI step
 
-Set `OPENROUTER_API_KEY`. The models are chosen in `src/ai/models.ts`. Everything about the AI (the OpenRouter
+Set `OPENROUTER_API_KEY`: the bot refuses to start without it. The models are chosen in `src/ai/models.ts`. Everything about the AI (the OpenRouter
 account and spend, models and prices, how an answer is found, prompt caching, measured cost per answer,
 limits and settings) is in [docs/AI.md](docs/AI.md). In short: the model gets the guides' contents lists in
 its prompt, opens the sections it needs with a read-only tool (`read_sections`; no
@@ -79,8 +78,8 @@ guide's figures. About $0.01 to $0.02 an answer with Haiku 5.5 (two questions, 1
 
 ## Voice notes
 
-Many people can't type well, so a WhatsApp or Telegram voice message (or an audio file) is answered too. On
-when `OPENROUTER_API_KEY` is set; `VOICE_NOTES=off` switches it off.
+Many people can't type well, so a WhatsApp or Telegram voice message (or an audio file) is answered too.
+`VOICE_NOTES=off` switches it off.
 
 1. The bot downloads the note and sends it to the voice model (`src/ai/models.ts`, `google/gemini-3.5-flash-lite`, about
    $0.002 a minute), which writes down exactly what was said: Bangla in Bangla script, English in English,
@@ -165,7 +164,7 @@ Bangla/English templates (no AI words a result). Plan, rules and what each count
   expired), couldn't confirm (still being processed), or couldn't check (site down). Each source is one file in
   `src/visa/sources/`.
 - **Guided** (Saudi Arabia, Qatar, UAE, Singapore, Kyrgyzstan, Cambodia, South Korea, Oman): a CAPTCHA, a login or the site's terms stop the bot, so it gives the official page, the steps, what a good
-  and a bad result look like, and asks for a screenshot of the result. With the AI connected it reads the
+  and a bad result look like, and asks for a screenshot of the result. It reads the
   screenshot (`src/visa/screenshot.ts`) and checks the website, the status, the visa type (a visit visa for a
   job is a red flag), the expiry and, if known, the last 4 characters of the number. It says a screenshot can be
   edited. The bot never touches a CAPTCHA.
@@ -252,8 +251,8 @@ testing.** Before a public launch, set the public values (names in `.env.example
 
 The bot never edits the guides. A guide is any folder with a `doc.md`; folders under `countries/` are
 destinations, the rest apply to every country. New guides need no code change. The rules the team keeps to are
-in `../KB-STRUCTURE.md`. Country names people type (English, Bangla, Banglish, cities) are in
-`src/kb/countries.ts`.
+in `../KB-STRUCTURE.md`. The web page's
+country buttons and their Bangla names are in `src/kb/countries.ts`.
 
 On a server, `KB_REPO` makes the bot fetch the guides from GitHub: a shallow, sparse copy of only the files it
 reads (each `doc.md`, `facts.csv`, `sources.csv`; never the `sources/` archives), refreshed every
@@ -276,12 +275,12 @@ The image holds only the bot's code: `docker build -t navigator-bot .` (or `dock
 `/health`, build filter `navigator-bot/**` (so guide pushes don't redeploy; they arrive through `KB_REPO`).
 Enter each value from `.env.example` as an environment variable on Render:
 
-- Required: `USER_HASH_SECRET`, `KB_REPO`, `DATABASE_URL` (Neon's pooled address), `PUBLIC_DOMAIN` (the Render
+- Required: `OPENROUTER_API_KEY`, `USER_HASH_SECRET`, `KB_REPO`, `DATABASE_URL` (Neon's pooled address), `PUBLIC_DOMAIN` (the Render
   host, without https://), `PROXY_IP_HEADER=X-Forwarded-For`, `NODE_ENV=production`.
 - WhatsApp: `WHATSAPP_PHONE_NUMBER_ID`, `WHATSAPP_ACCESS_TOKEN`, `WHATSAPP_APP_SECRET`, `WHATSAPP_VERIFY_TOKEN`
   (keep the same verify token), `WHATSAPP_BUSINESS_ACCOUNT_ID`.
 - Telegram: `TELEGRAM_BOT_TOKEN`. Web: `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`, the public `GUARD_*` values.
-- Recommended: `SENTRY_DSN`. Later: `OPENROUTER_API_KEY`.
+- Recommended: `SENTRY_DSN`.
 
 **Switching Meta to the new address.** In the Meta app: WhatsApp > Configuration > Webhook > Edit. Callback URL
 `https://<host>/webhook`, the same verify token, Verify and save; check the `messages` field is subscribed.
@@ -296,7 +295,7 @@ and number, Telegram token, OpenRouter key, Postgres address and Sentry project.
 - `src/main.ts` start-up and shutdown · `src/app.ts` builds the bot · `src/server.ts` HTTP routes · `src/config.ts` settings
 - `src/channels/` Chat SDK bot (WhatsApp, Telegram, web), message handler, Telegram webhook registration
 - `src/conversation/` the pipeline, commands, Bangla/English texts, safeguards, context builder
-- `src/kb/` guide discovery, parsing, search, country names, GitHub sync and safe swap, the PR check
+- `src/kb/` guide discovery, parsing, country buttons, GitHub sync and safe swap, the PR check
 - `src/memory/` people and messages (hashed, with retention), the restart inbox
 - `src/verify/` the employer check: registers, matching, verdicts, answers (`src/conversation/check-flow.ts` asks the questions)
 - `src/visa/` the visa check: official sources, the 15-country catalogue, verdicts, screenshot checks (`src/conversation/visa-flow.ts` asks the questions)

@@ -131,7 +131,6 @@ export function costOf(providerMetadata: unknown): number {
 }
 
 export class AiAnswerer implements Answerer {
-  readonly mode = "ai" as const;
   private readonly opts: AiAnswererOptions;
 
   constructor(opts: AiAnswererOptions) {
@@ -143,7 +142,6 @@ export class AiAnswerer implements Answerer {
     const parts = systemPromptParts(input.kb, {
       lang: input.lang,
       context: input.context,
-      country: input.country,
       channel: input.channel,
     });
     // A cache point at the end of the fixed part, kept 1 hour, so every conversation reuses it (reads cost

@@ -270,8 +270,7 @@ html:lang(bn) .sb-label { text-transform: none; letter-spacing: 0; font-size: 0.
 }
 .guide-chip svg { color: var(--magenta-ink); font-size: 17px; }
 .guide-prefix { color: var(--ink-muted); }
-.guide-name { font-weight: 700; overflow: hidden; text-overflow: ellipsis; }
-.guide-chip.empty .guide-name { font-weight: 400; color: var(--magenta-ink); }
+.guide-name { overflow: hidden; text-overflow: ellipsis; color: var(--magenta-ink); }
 .guide-chip:hover { border-color: var(--magenta); }
 
 .topbar-actions { display: flex; align-items: center; gap: 8px; margin-left: auto; }
@@ -394,7 +393,6 @@ html:lang(bn) .section-label { text-transform: none; letter-spacing: 0; font-siz
 }
 .country:hover { border-color: var(--magenta); background: var(--magenta-tint); }
 .country:active { transform: scale(0.97); }
-.country.active { border-color: var(--magenta); background: var(--magenta); color: var(--on-magenta); font-weight: 700; }
 .country:disabled { opacity: 0.55; cursor: default; }
 
 .topic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }

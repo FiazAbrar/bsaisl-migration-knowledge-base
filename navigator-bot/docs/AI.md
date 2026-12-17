@@ -11,8 +11,8 @@ several companies, so a model is changed by changing a setting, not code. The bo
 Vercel's [AI SDK](https://ai-sdk.dev) (`ai`), which runs the tool loop.
 
 - **The key** goes in `OPENROUTER_API_KEY` in `.env` (on a PC) or in the host's settings (in the cloud).
-  Never in git, chat or screenshots. `.env` is ignored by git. Without a key the bot runs in test mode
-  (lists the closest guide sections, no AI).
+  Never in git, chat or screenshots. `.env` is ignored by git. Without a key the bot refuses to start
+  and says so; tests and `npm run kb:check` need none.
 - **Credit limit.** Set one on the key in OpenRouter (Settings > API Keys). When it is spent, AI answers
   stop and people get the error message.
 - **Checking what was spent:**

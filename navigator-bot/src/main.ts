@@ -3,7 +3,7 @@
  */
 import { serve } from "@hono/node-server";
 import { buildApp } from "./app.ts";
-import { ConfigError, config } from "./config.ts";
+import { ConfigError, config, requireAiKey } from "./config.ts";
 import { describeError, logger } from "./ops/logger.ts";
 import { captureError, flushSentry, initSentry } from "./ops/sentry.ts";
 
@@ -11,6 +11,7 @@ async function main(): Promise<void> {
   let settings: ReturnType<typeof config>;
   try {
     settings = config();
+    requireAiKey(settings);
   } catch (err) {
     if (err instanceof ConfigError) {
       logger.fatal(err.message);

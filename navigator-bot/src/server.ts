@@ -5,7 +5,7 @@
  *   POST /telegram        Telegram updates
  *   GET  /                the web chat page                   GET  /privacy   the privacy notice
  *   GET  /api/config      what the page needs to start        POST /api/session  bot check → session cookie
- *   POST /api/chat        one web message (AI SDK stream)     GET  /api/me    the guide this chat is about
+ *   POST /api/chat        one web message (AI SDK stream)
  *   POST /api/lang        answers in English or Bangla, from the page's language button
  *   POST /api/rate        👍/👎 on this chat's latest answer
  */
@@ -60,18 +60,17 @@ export interface ServerDeps {
   guard: Guard;
   store: MemoryStore;
   database: string;
-  aiMode: "test" | "ai";
   /** Keeps background work (answers after the webhook returned) alive; awaited on shutdown. */
   waitUntil: (task: Promise<unknown>) => void;
   fetchFn?: typeof fetch;
   /** The employer checker, when the chat check or the API is on. */
   verifier?: VerifyService;
-  /** Reads photos and PDFs (POST /api/v1/document), when the AI is connected. */
+  /** Reads photos and PDFs (POST /api/v1/document), when DOC_READING is on. */
   docReader?: DocReader;
-  /** The visa checker (VISA_CHECK), and its screenshot reader when the AI is connected. */
+  /** The visa checker (VISA_CHECK), and its screenshot reader when DOC_READING is on. */
   visaChecker?: VisaService;
   visaReader?: VisaReader;
-  /** True when voice messages are written down (VOICE, with the AI connected). */
+  /** True when voice messages are written down (VOICE_NOTES). */
   voice?: boolean;
 }
 
@@ -184,7 +183,6 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
     const body = {
       status: kb.ready ? "ok" : "starting",
       database: deps.database,
-      ai: deps.aiMode,
       channels: {
         whatsapp: Boolean(config.whatsapp),
         telegram: Boolean(config.telegram),
@@ -251,7 +249,7 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
       return c.json({
         turnstile_site_key: config.web.turnstileSecretKey ? (config.web.turnstileSiteKey ?? null) : null,
         max_chars: MAX_CHARS,
-        countries: k ? k.countries.buttons() : [],
+        countries: k ? k.countryButtons() : [],
         guides_updated: k?.meta.guidesUpdated ?? null,
         // The largest photo or PDF the chat takes (0: files aren't read here).
         file_max_bytes: deps.docReader ? config.docs.maxBytes : 0,
@@ -358,14 +356,6 @@ export function createServer(deps: ServerDeps, webIps: WebIpRegistry): Hono {
         }
       },
     );
-
-    app.get("/api/me", async (c) => {
-      const sid = sessionOf(c);
-      if (!sid) return c.json({ error: "no_session" }, 401);
-      const user = await store.get(userKey(`web:${sid}`, config.userHashSecret));
-      const country = user?.country && kb.ready && kb.current.guide(user.country) ? user.country : null;
-      return c.json({ country });
-    });
 
     const root = path.relative(process.cwd(), WEB_DIST) || ".";
     if (!existsSync(WEB_DIST)) logger.warn("The web page is not built yet: run `npm run build:web`");

@@ -17,7 +17,7 @@ The Migration Navigator bot (WhatsApp, Telegram and the web chat, in `navigator-
 
 ## Inside `doc.md`
 
-- **Headings:** one `#` title, then `##`, `###` and `####` headings. The bot splits each guide into sections at the headings, and the heading path is what it searches and quotes, so headings should say what the section is about.
+- **Headings:** one `#` title, then `##`, `###` and `####` headings. The bot splits each guide into sections at the headings, and the headings are what it picks sections by and quotes, so headings should say what the section is about.
 - **Citations:** in square brackets, like `[A0123]` or `[A0123, N0045]`. The ids must match the `id` column of `facts.csv` beside the doc.
 - **Open questions:** in a quote block that starts `> **Need to know**`. The bot never states these as facts.
 - **Title:** for a country guide, starts with the country's name (`# Saudi Arabia: migration guide`). The bot uses it as the country's name in chats and on the web page.

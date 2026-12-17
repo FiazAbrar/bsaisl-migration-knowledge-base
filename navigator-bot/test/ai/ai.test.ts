@@ -141,7 +141,7 @@ describe("helpers", () => {
     expect(tidyAnswer("Brokers charge more (news report).", "en")).toBe("Brokers charge more (news report).");
   });
   it("tells the AI to answer in English only when the person asked", () => {
-    const ctx = { context: emptyContext, country: undefined, channel: "whatsapp" };
+    const ctx = { context: emptyContext, channel: "whatsapp" };
     expect(systemPrompt(kb, { ...ctx, lang: "en" })).toContain("Reply language: English.");
     expect(systemPrompt(kb, ctx)).not.toContain("Reply language: English.");
   });
@@ -154,7 +154,6 @@ describe("helpers", () => {
       kb,
       {
         context: { ...emptyContext, profile: { stage: "abroad" }, summary: "Asked about wages." },
-        country: "malaysia",
         channel: "whatsapp",
       },
       new Date("2026-11-24T00:00:00Z"),
@@ -170,7 +169,7 @@ describe("helpers", () => {
     expect(prompt).toContain(`[${malaysia?.id}] ${malaysia?.heading}`);
     expect(prompt).toContain("## Shared guides: contents");
     expect(prompt).toContain("## The countries in one minute");
-    // Every country's contents, not only the chosen one's.
+    // Every country's contents.
     const saudi = kb.sections.find((s) => s.slug === "saudi-arabia");
     expect(prompt).toContain(`[${saudi?.id}] ${saudi?.heading}`);
   });
@@ -182,7 +181,6 @@ describe("AiAnswerer", () => {
     userKey: "u",
     text,
     lang: "en" as const,
-    country: "saudi-arabia",
     kb,
     context: emptyContext,
   });

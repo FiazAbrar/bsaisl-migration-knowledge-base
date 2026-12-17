@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · Bot: test mode removed · agent for Abrar
+
+- **Why:** without an AI key the bot quietly answered people with an old keyword search. That is worse than no answer. Abrar approved removing it.
+- **Done:** the bot refuses to start without `OPENROUTER_API_KEY` and says so in one line. Gone: the keyword search, its Bangla and Banglish word list, the list of country names, the texts only they used, and the search package (Orama). Replies are in Bangla unless the person asked for English, as before. `/health` no longer has an `ai` field. The web page no longer asks the bot which guide the chat is about (`/api/me`), because nothing sets that any more; its "Choose a country" button stays.
+- **Kept:** the country buttons and their Bangla names; the company check's own country list; the `country` column in the database, unused now, because dropping it needs a migration.
+- **Checked by:** all 599 tests (618 before: 21 that only tested the search, the word lists and test mode are gone, 2 are new), the guide check, and the server started once without a key (it refused) and once with one (`/health` was fine). Tests that read test-mode replies now use a stand-in for the AI. No question was put to the real AI.
+- **Open:** make sure the key is set on every server before this goes live, or the bot won't start there. Drop the unused `country` column with the next migration. The company check's country word list.
+
 ## 2026-12-17 · Bot: the code no longer guesses which country a message is about · agent for Abrar
 
 - **Why:** a list of country names, matched letter by letter, picked the first one in each message and told the AI "guide chosen". "I live in Dubai, I want to go to Germany" became the UAE, and ordinary spellings such as ইটালি matched nothing. It dates from November, before the AI could see every guide.

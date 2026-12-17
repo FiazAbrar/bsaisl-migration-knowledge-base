@@ -29,7 +29,6 @@ export interface Turn {
 
 export interface UserRecord {
   userKey: string;
-  country: string | null;
   profile: Record<string, unknown>;
   summary: string;
   summarisedTo: number;
@@ -67,7 +66,6 @@ export class MemoryStore {
       .onConflictDoUpdate({ target: users.userKey, set: { lastSeen: sql`now()` } })
       .returning({
         userKey: users.userKey,
-        country: users.country,
         profile: users.profile,
         summary: users.summary,
         summarisedTo: users.summarisedTo,
@@ -87,10 +85,6 @@ export class MemoryStore {
   async get(key: string): Promise<UserRecord | undefined> {
     const rows = await this.db.select().from(users).where(eq(users.userKey, key)).limit(1);
     return rows[0];
-  }
-
-  async setCountry(key: string, slug: string): Promise<void> {
-    await this.db.update(users).set({ country: slug }).where(eq(users.userKey, key));
   }
 
   /** "en" for answers in English; null for Bangla (the default). */

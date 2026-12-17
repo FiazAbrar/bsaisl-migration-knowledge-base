@@ -1,6 +1,5 @@
 import { readFileSync } from "node:fs";
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
-import { TestModeAnswerer } from "../../src/conversation/answerer.ts";
 import { CheckFlow, isTrigger, startsCheck } from "../../src/conversation/check-flow.ts";
 import { MESSAGES } from "../../src/conversation/i18n.ts";
 import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
@@ -14,8 +13,10 @@ import { MemoryStore } from "../../src/memory/store.ts";
 import { createVerifier } from "../../src/verify/index.ts";
 import { foldSponsors, gbSponsors } from "../../src/verify/sources/gb-sponsors.ts";
 import { jpNta } from "../../src/verify/sources/jp-nta.ts";
+import { StandInAnswerer } from "../helpers/answerer.ts";
 import { memoryDb } from "../helpers/db.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
+import { askedForEnglish } from "../helpers/people.ts";
 import { frenchFetch } from "../verify/helpers.ts";
 
 let kb: KnowledgeBase;
@@ -36,9 +37,11 @@ afterAll(async () => {
 
 let userN = 0;
 let user: string;
-beforeEach(() => {
+// These people asked for English, so the tests read the English texts; Bangla, the default, has its own tests.
+beforeEach(async () => {
   store = new MemoryStore(database.db);
   user = `check-user-${++userN}`;
+  await askedForEnglish(store, user);
 });
 afterEach(() => vi.unstubAllEnvs());
 
@@ -57,7 +60,7 @@ function conversation(opts: { withCheck?: boolean; now?: () => number; fail?: bo
     kb: () => kb,
     store,
     guard,
-    answerer: new TestModeAnswerer(),
+    answerer: new StandInAnswerer(),
     contextTokenBudget: 3000,
     ...(checkFlow ? { checkFlow } : {}),
   });
@@ -95,6 +98,7 @@ describe("employer check flow", () => {
 
     const d = conversation();
     user = `${user}-b`;
+    await askedForEnglish(store, user);
     const r2 = await d.handle(msg("380129866 SIREN number"));
     expect(r2?.text).toContain("380129866");
     expect(r2?.text).toContain("company's name");
@@ -110,12 +114,14 @@ describe("employer check flow", () => {
     expect(r1?.text).not.toContain("do you have the company's registration number");
 
     user = `${user}-b`;
+    await askedForEnglish(store, user);
     const r2 = await c.handle(msg("check company france 380129866"));
     expect(r2?.text).toContain("380129866");
     expect(r2?.text).toContain("company's name");
 
     // A country with no valid number in the message still asks for it.
     user = `${user}-c`;
+    await askedForEnglish(store, user);
     const r3 = await c.handle(msg("check company france 12345"));
     expect(r3?.text).toContain("do you have the company's registration number");
   });
@@ -136,6 +142,7 @@ describe("employer check flow", () => {
 
     // A number that fails its format is asked for again, never searched as a name.
     user = `${user}-b`;
+    await askedForEnglish(store, user);
     const r4 = await c.handle(msg("Check this France company: SIREN number 12345"));
     expect(r4?.text).toContain("do you have the company's registration number");
   });
@@ -166,6 +173,7 @@ describe("employer check flow", () => {
   });
 
   it("skips the country question when it is named, and works in Bangla", async () => {
+    await store.setReplyLang(user, null);
     const c = conversation();
     const r1 = await c.handle(msg("কোম্পানি যাচাই ফ্রান্স"));
     expect(r1?.text).toContain("নিবন্ধন নম্বর");
@@ -202,6 +210,7 @@ describe("employer check flow", () => {
   });
 
   it("asks for Latin letters when the register has no Bangla names", async () => {
+    await store.setReplyLang(user, null);
     const c = conversation();
     await c.handle(msg("check company france"));
     await c.handle(msg("no"));
@@ -265,7 +274,7 @@ describe("employer check flow", () => {
       kb: () => kb,
       store,
       guard: new Guard(database.db),
-      answerer: new TestModeAnswerer(),
+      answerer: new StandInAnswerer(),
       contextTokenBudget: 3000,
       checkFlow: new CheckFlow({
         verifier: createVerifier({ fetchFn: frenchFetch({ calls }) }),
@@ -312,7 +321,7 @@ describe("employer check flow", () => {
       kb: () => kb,
       store,
       guard: new Guard(database.db),
-      answerer: new TestModeAnswerer(),
+      answerer: new StandInAnswerer(),
       contextTokenBudget: 3000,
       checkFlow: new CheckFlow({
         verifier: createVerifier({ fetchFn: frenchFetch({ calls }) }),
@@ -331,7 +340,7 @@ describe("employer check flow", () => {
       kb: () => kb,
       store,
       guard: new Guard(database.db),
-      answerer: new TestModeAnswerer(),
+      answerer: new StandInAnswerer(),
       contextTokenBudget: 3000,
       checkFlow: new CheckFlow({
         verifier: createVerifier({ fetchFn: frenchFetch({ calls }) }),
@@ -393,7 +402,7 @@ describe("employer check flow, second review", () => {
       kb: () => kb,
       store,
       guard: new Guard(database.db),
-      answerer: new TestModeAnswerer(),
+      answerer: new StandInAnswerer(),
       contextTokenBudget: 3000,
       checkFlow: new CheckFlow({
         verifier: createVerifier({ fetchFn: frenchFetch({ calls }) }),
@@ -422,7 +431,7 @@ describe("employer check flow, review of 8 Dec", () => {
       kb: () => kb,
       store,
       guard,
-      answerer: new TestModeAnswerer(),
+      answerer: new StandInAnswerer(),
       contextTokenBudget: 3000,
       checkFlow: new CheckFlow({ verifier, store, guard }),
     });
@@ -477,6 +486,6 @@ describe("employer check flow, review of 8 Dec", () => {
     expect(r2?.text).toContain("BRAC Saajan Exchange Limited");
     // A Bangla name after the colon: told at once to use English letters.
     const r3 = await c.handle(msg("check uk company: ব্র্যাক সাজন"));
-    expect(r3?.text).toContain("ইংরেজি অক্ষরে");
+    expect(r3?.text).toContain("in English letters");
   });
 });

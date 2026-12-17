@@ -1,12 +1,8 @@
-/**
- * Picks how questions are answered: with the AI model when OPENROUTER_API_KEY is set, otherwise the
- * test mode that lists the closest guide sections. The models are chosen in
- * models.ts.
- */
+/** Sets up the AI model that answers questions. The models are chosen in models.ts. */
 import { createOpenRouter } from "@openrouter/ai-sdk-provider";
 import type { LanguageModel } from "ai";
-import type { Config } from "../config.ts";
-import { type Answerer, TestModeAnswerer } from "../conversation/answerer.ts";
+import { type Config, requireAiKey } from "../config.ts";
+import type { Answerer } from "../conversation/answerer.ts";
 import type { ConversationDeps } from "../conversation/pipeline.ts";
 import type { Guard } from "../guard/guard.ts";
 import type { MemoryStore } from "../memory/store.ts";
@@ -38,13 +34,13 @@ export function openRouterModel(apiKey: string, model: string, reasoningTokens =
 
 export function createAnswerer(config: Config, deps: { store: MemoryStore; guard: Guard }): AnswererSetup {
   const { ai } = config;
-  if (!ai.apiKey) return { answerer: new TestModeAnswerer() };
+  const apiKey = requireAiKey(config);
   const answerer = new AiAnswerer({
-    model: openRouterModel(ai.apiKey, ai.model, ai.reasoningTokens),
+    model: openRouterModel(apiKey, ai.model, ai.reasoningTokens),
     timeoutMs: ai.timeoutMs,
   });
   const afterAnswer = createMemoryUpdater({
-    model: openRouterModel(ai.apiKey, ai.smallModel),
+    model: openRouterModel(apiKey, ai.smallModel),
     store: deps.store,
     guard: deps.guard,
     contextTokenBudget: ai.contextTokenBudget,

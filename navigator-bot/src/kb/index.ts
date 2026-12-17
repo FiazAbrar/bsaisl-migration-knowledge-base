@@ -1,6 +1,6 @@
 /**
- * The knowledge base in memory: every guide split into sections, each cited fact's source, and a full-text
- * index over them. Built from the guides at start-up and after every update; never written back.
+ * The knowledge base in memory: every guide split into sections, and each cited fact's source.
+ * Built from the guides at start-up and after every update; never written back.
  */
 
 import { execFile } from "node:child_process";
@@ -8,13 +8,10 @@ import { createHash } from "node:crypto";
 import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
-import { create, insertMultiple, type Orama, search as oramaSearch } from "@orama/orama";
-import { tokenizer as oramaTokenizer } from "@orama/orama/components";
 import { parse as parseCsv } from "csv-parse/sync";
-import { CountryMatcher } from "./countries.ts";
+import { countryButtons } from "./countries.ts";
 import { discover, type GuideKind } from "./discover.ts";
-import { type FactKinds, parseDoc, withoutOpenQuestions } from "./parse.ts";
-import { BANGLISH_STOPWORDS, englishFor } from "./synonyms.ts";
+import { type FactKinds, parseDoc } from "./parse.ts";
 
 const run = promisify(execFile);
 
@@ -50,16 +47,6 @@ export interface Fact {
   pageDate: string;
 }
 
-export interface SearchHit {
-  id: number;
-  slug: string;
-  path: string;
-  part: number;
-  openQuestions: boolean;
-  snippet: string;
-  score: number;
-}
-
 export interface KbMeta {
   builtAt: string;
   kbDir: string;
@@ -68,77 +55,17 @@ export interface KbMeta {
   warnings: string[];
 }
 
-const STOPWORDS = new Set(
-  (
-    "a an the and or of to in on for with from by at is are was were be been can do does did how what " +
-    "when where which who whom why will would should could i me my we our you your he she it they them " +
-    "this that these those there here about into as if not no yes any all " +
-    "hi hello hey salam assalamualaikum please thanks thank ok okay"
-  ).split(" "),
-);
-
-const english = oramaTokenizer.createTokenizer({ language: "english", stemming: true });
-
-/** Words in any script: letters, combining marks (Bangla vowel signs) and digits stay together. */
-export function words(text: string): string[] {
-  return (
-    text
-      .normalize("NFC")
-      .toLowerCase()
-      .match(/[\p{L}\p{M}\p{N}]+/gu) ?? []
-  );
-}
-
-/** Search terms: English words are stemmed ("visas" → "visa"); other scripts are kept as typed. */
-export function terms(text: string): string[] {
-  return words(text).map((w) => (/^[a-z]+$/.test(w) ? (english.tokenize(w)[0] ?? w) : w));
-}
-
-const tokenizer = {
-  language: "english",
-  normalizationCache: new Map<string, string>(),
-  tokenize: (raw: string) => terms(raw),
-};
-
-const schema = { slug: "enum", path: "string", text: "string" } as const;
-type SectionDb = Orama<typeof schema>;
-
-/** A short extract around the query words, like a search engine's snippet. */
-export function snippet(text: string, query: readonly string[], size = 24): string {
-  const tokens = text.split(/\s+/).filter(Boolean);
-  if (tokens.length <= size) return tokens.join(" ");
-  const wanted = new Set(query);
-  const hits = tokens.map((t) => (terms(t).some((x) => wanted.has(x)) ? 1 : 0));
-  let best = 0;
-  let bestScore = -1;
-  let window = hits.slice(0, size).reduce<number>((a, b) => a + b, 0);
-  for (let start = 0; start + size <= tokens.length; start++) {
-    if (start > 0) window += (hits[start + size - 1] ?? 0) - (hits[start - 1] ?? 0);
-    if (window > bestScore) {
-      bestScore = window;
-      best = start;
-    }
-  }
-  const pre = best > 0 ? "… " : "";
-  const post = best + size < tokens.length ? " …" : "";
-  return `${pre}${tokens.slice(best, best + size).join(" ")}${post}`;
-}
-
 export class KnowledgeBase {
   readonly meta: KbMeta;
   readonly guides: readonly Guide[];
   readonly sections: readonly Section[];
-  readonly countries: CountryMatcher;
   private readonly facts: Map<string, Fact>;
-  private readonly db: SectionDb;
 
-  private constructor(meta: KbMeta, guides: Guide[], sections: Section[], facts: Fact[], db: SectionDb) {
+  private constructor(meta: KbMeta, guides: Guide[], sections: Section[], facts: Fact[]) {
     this.meta = meta;
     this.guides = guides;
     this.sections = sections;
     this.facts = new Map(facts.map((f) => [`${f.slug}\u0000${f.id}`, f]));
-    this.db = db;
-    this.countries = new CountryMatcher(guides.filter((g) => g.kind === "country"));
   }
 
   /** Read every guide under kbDir. One broken guide is skipped with a warning; it never stops the rest. */
@@ -198,18 +125,6 @@ export class KnowledgeBase {
       facts.push(...factRows);
     }
 
-    const db = create({ schema, components: { tokenizer } });
-    await insertMultiple(
-      db,
-      // Open questions are gaps, not content: they neither match a search nor show in a snippet.
-      sections.map((s) => ({
-        id: String(s.id),
-        slug: s.slug,
-        path: s.path,
-        text: withoutOpenQuestions(s.text),
-      })),
-    );
-
     const meta: KbMeta = {
       builtAt: new Date().toISOString().replace(/\.\d{3}Z$/, "Z"),
       kbDir,
@@ -217,7 +132,7 @@ export class KnowledgeBase {
       commit,
       warnings,
     };
-    return new KnowledgeBase(meta, guides, sections, facts, db);
+    return new KnowledgeBase(meta, guides, sections, facts);
   }
 
   /** Number of sections per guide, used to refuse a broken update. */
@@ -235,6 +150,11 @@ export class KnowledgeBase {
     return this.guides.filter((g) => kind === undefined || g.kind === kind);
   }
 
+  /** The web page's country buttons. */
+  countryButtons(): ReturnType<typeof countryButtons> {
+    return countryButtons(this.listGuides("country"));
+  }
+
   /** The headings of one guide, for the AI to pick sections from. */
   contents(slug: string): Pick<Section, "id" | "path" | "part" | "words" | "openQuestions">[] {
     return this.sections
@@ -250,38 +170,6 @@ export class KnowledgeBase {
 
   sourcesFor(slug: string, factIds: readonly string[]): Fact[] {
     return factIds.map((id) => this.facts.get(`${slug}\u0000${id}`)).filter((f) => f !== undefined);
-  }
-
-  /** Full-text search; a match in the heading path counts four times a match in the text. */
-  search(query: string, slug?: string, limit = 6): SearchHit[] {
-    const typed = words(query).filter((w) => w.length > 1 && !STOPWORDS.has(w) && !BANGLISH_STOPWORDS.has(w));
-    // Bangla and Banglish words also search for the English words the guides use (synonyms.ts).
-    const queryTerms = [...new Set(typed.flatMap((w) => [w, ...englishFor(w)]))];
-    if (queryTerms.length === 0) return [];
-    // No typo tolerance: tried on the evals (Nov 2026), it lowered English results and fixed no typos.
-    const result = oramaSearch(this.db, {
-      term: queryTerms.join(" "),
-      properties: ["path", "text"],
-      boost: { path: 4 },
-      threshold: 1,
-      tolerance: 0,
-      limit,
-      ...(slug ? { where: { slug: { eq: slug } } } : {}),
-    });
-    if (result instanceof Promise) throw new Error("Orama search unexpectedly returned a promise");
-    const stemmed = queryTerms.flatMap(terms);
-    return result.hits.map((hit) => {
-      const s = this.sections[Number(hit.id) - 1] as Section;
-      return {
-        id: s.id,
-        slug: s.slug,
-        path: s.path,
-        part: s.part,
-        openQuestions: s.openQuestions,
-        snippet: snippet(withoutOpenQuestions(s.text), stemmed),
-        score: hit.score,
-      };
-    });
   }
 
   info(): KbMeta & { sections: number; guides: number } {

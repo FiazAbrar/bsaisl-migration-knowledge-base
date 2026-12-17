@@ -1,8 +1,7 @@
 /**
- * Every fixed message the bot sends, in English and Bangla. With AI answers on, everything is in Bangla, as
- * the answers are (prompts/system.md, Language); in test mode these texts go by the script of the message:
- * Bangla script gets Bangla, anything else English (Conversation.replyLang). Numbers use English digits, as
- * the AI answers do. Texts are Markdown (`**bold**`); each channel converts it to its own format.
+ * Every fixed message the bot sends, in English and Bangla. Like the AI's answers, they are in Bangla unless
+ * the person asked for English (Conversation.replyLang). Numbers use English digits, as the answers do.
+ * Texts are Markdown (`**bold**`); each channel converts it to its own format.
  */
 
 import type { RefusalReason } from "../guard/guard.ts";
@@ -46,12 +45,6 @@ interface Messages {
   reset: string;
   /** After "English please" or "বাংলায় বলুন" (conversation/language.ts), in the language now chosen. */
   langSet: string;
-  whichCountry: (countries: string) => string;
-  testMode: string;
-  guideChosen: (guide: string) => string;
-  welcomeBack: (guide: string) => string;
-  noMatch: (guide: string) => string;
-  closest: (guide: string) => string;
   sendText: string;
   /** sendText when the bot can read photos and PDFs. */
   sendTextOrFile: string;
@@ -98,14 +91,6 @@ export const MESSAGES: Record<Lang, Messages> = {
     deleted: "Your conversation history with this bot has been deleted.",
     reset: "OK, let's start again. Which country are you asking about?",
     langSet: "OK, I'll answer in English from now on. To switch back to Bangla, send **Bangla**.",
-    whichCountry: (countries) => `Which country are you asking about? I have guides for: ${countries}.`,
-    testMode: "(Test mode: AI answers are not connected yet.)",
-    guideChosen: (guide) => `OK, the **${guide}** guide. What would you like to know?`,
-    welcomeBack: (guide) =>
-      `Hello again! We were talking about the **${guide}** guide. Ask your question, or name another country. For examples, send **help**.`,
-    noMatch: (guide) =>
-      `Guide: **${guide}**. I couldn't find a section that matches your words. Try other words, or English keywords.`,
-    closest: (guide) => `Closest sections in the **${guide}** guide:`,
     sendText: "Please send your question as a text message.",
     sendTextOrFile:
       "Please send your question as a text message. I can also check a photo, screenshot or PDF of a job offer, contract, visa or company-register result.",
@@ -155,14 +140,6 @@ export const MESSAGES: Record<Lang, Messages> = {
     deleted: "এই বটের সঙ্গে আপনার কথোপকথন ও তথ্য মুছে ফেলা হয়েছে।",
     reset: "ঠিক আছে, নতুন করে শুরু করি। কোন দেশ নিয়ে জানতে চান?",
     langSet: "ঠিক আছে, এখন থেকে বাংলায় উত্তর দেব। ইংরেজিতে চাইলে **English** লিখুন।",
-    whichCountry: (countries) => `কোন দেশ নিয়ে জানতে চান? যেসব দেশের গাইড আছে: ${countries}।`,
-    testMode: "(পরীক্ষামূলক: এআই উত্তর এখনো চালু হয়নি।)",
-    guideChosen: (guide) => `ঠিক আছে, **${guide}** গাইড। কী জানতে চান?`,
-    welcomeBack: (guide) =>
-      `আবার স্বাগতম! আমরা **${guide}** গাইড নিয়ে কথা বলছিলাম। আপনার প্রশ্ন লিখুন, অথবা অন্য দেশের নাম লিখুন। উদাহরণ দেখতে **সাহায্য** লিখুন।`,
-    noMatch: (guide) =>
-      `গাইড: **${guide}**। আপনার কথার সঙ্গে মেলে এমন অংশ পাইনি। অন্য শব্দে, বা ইংরেজি শব্দে চেষ্টা করুন।`,
-    closest: (guide) => `**${guide}** গাইডের সবচেয়ে কাছের অংশ:`,
     sendText: "দয়া করে আপনার প্রশ্নটি লিখে পাঠান।",
     sendTextOrFile:
       "দয়া করে আপনার প্রশ্নটি লিখে পাঠান। চাকরির অফার, চুক্তি, ভিসা বা কোম্পানি নিবন্ধনের ফলাফলের ছবি, স্ক্রিনশট বা PDF পাঠালে আমি সেটাও যাচাই করতে পারি।",

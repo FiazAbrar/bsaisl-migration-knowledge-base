@@ -135,7 +135,6 @@ describe("AiAnswerer safeguards", () => {
     userKey: "u",
     text,
     lang: "bn" as const,
-    country: "saudi-arabia",
     kb,
     context: { profile: {}, summary: "", turns: [], overflow: undefined },
   });

@@ -1,7 +1,6 @@
 /**
  * The system prompt: prompts/system.md (written and tested with the knowledge-base team) with its
- * placeholders filled (including the shared guides' contents lists), then what the bot remembers about this person, then the contents list of the
- * chosen country's guide (so the AI can open sections straight away). The fixed part comes first so
+ * placeholders filled (including the shared guides' contents lists), then what the bot remembers about this person. The fixed part comes first so
  * providers that cache prompts can reuse it.
  */
 import { readFileSync } from "node:fs";
@@ -51,7 +50,6 @@ export interface PromptContext {
   /** "en" when the person asked for answers in English (conversation/language.ts); Bangla otherwise. */
   lang?: "en" | "bn";
   context: ConversationContext;
-  country: string | undefined;
   channel: string;
 }
 
@@ -64,7 +62,7 @@ export function systemPrompt(kb: KnowledgeBase, ctx: PromptContext, today = new 
 /**
  * The system prompt in two parts. `fixed` is the same for everyone on a given day (rules, guide list,
  * every guide's contents): the answerer marks it for prompt caching so every conversation reuses it.
- * `conversation` is this person's: memory and the chosen country.
+ * `conversation` is this person's: what the bot remembers about them.
  */
 export function systemPromptParts(
   kb: KnowledgeBase,

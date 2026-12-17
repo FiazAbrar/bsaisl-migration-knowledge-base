@@ -31,15 +31,14 @@ describe("MemoryStore", () => {
     expect((await store.touch("u1")).isNew).toBe(false);
   });
 
-  it("keeps country, profile, summary and turns, and forgets them all on request", async () => {
+  it("keeps profile, summary and turns, and forgets them all on request", async () => {
     await store.touch("u1");
-    await store.setCountry("u1", "malaysia");
     await store.setProfile("u1", { stage: "agent found" });
     const a = await store.addTurn("u1", "user", "hello");
     const b = await store.addTurn("u1", "bot", "hi");
     await store.setSummary("u1", "Asked about Malaysia.", b);
     const user = await store.get("u1");
-    expect(user).toMatchObject({ country: "malaysia", profile: { stage: "agent found" }, summarisedTo: b });
+    expect(user).toMatchObject({ profile: { stage: "agent found" }, summarisedTo: b });
     expect((await store.recentTurns("u1", 10)).map((t) => t.text)).toEqual(["hello", "hi"]);
     expect((await store.recentTurns("u1", 10, a)).map((t) => t.text)).toEqual(["hi"]);
     expect((await store.turnsBetween("u1", 0, a)).map((t) => t.text)).toEqual(["hello"]);

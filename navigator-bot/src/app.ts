@@ -3,11 +3,12 @@
  * src/main.ts runs it; tests build it with their own settings.
  */
 import type { Hono } from "hono";
-import { createAnswerer, openRouterModel } from "./ai/factory.ts";
+import { type AnswererSetup, createAnswerer, openRouterModel } from "./ai/factory.ts";
 import { type Bot, createBot } from "./channels/bot.ts";
 import { channelOf, MessageHandler, toIncoming } from "./channels/handler.ts";
 import { registerTelegramWebhook } from "./channels/telegram-setup.ts";
 import type { Config } from "./config.ts";
+import type { Answerer } from "./conversation/answerer.ts";
 import { RatingSampler } from "./conversation/buttons.ts";
 import { CheckFlow } from "./conversation/check-flow.ts";
 import { Conversation } from "./conversation/pipeline.ts";
@@ -52,6 +53,8 @@ export interface BuildOptions {
   /** Tests: skip registering the Telegram webhook. */
   skipTelegramSetup?: boolean;
   fetchFn?: typeof fetch;
+  /** Tests: answers in place of the AI, so no key is needed. */
+  answerer?: Answerer;
 }
 
 export async function buildApp({
@@ -59,6 +62,7 @@ export async function buildApp({
   memoryDatabase,
   skipTelegramSetup,
   fetchFn,
+  answerer: standIn,
 }: BuildOptions): Promise<App> {
   const startedAt = new Date();
   const database = await openDatabase({
@@ -89,8 +93,10 @@ export async function buildApp({
   const store = new MemoryStore(database.db);
   const guard = new Guard(database.db);
   const inbox = new Inbox(database.db);
-  const { answerer, afterAnswer } = createAnswerer(config, { store, guard });
-  // Reads photos, screenshots and PDFs (chat and API), when the AI is connected.
+  const { answerer, afterAnswer }: AnswererSetup = standIn
+    ? { answerer: standIn }
+    : createAnswerer(config, { store, guard });
+  // Reads photos, screenshots and PDFs (chat and API).
   const docReader =
     config.docs.enabled && config.ai.apiKey && config.docs.model
       ? new AiDocReader({
@@ -191,7 +197,6 @@ export async function buildApp({
       guard,
       store,
       database: database.kind,
-      aiMode: answerer.mode,
       waitUntil,
       ...(fetchFn ? { fetchFn } : {}),
       ...(verifier ? { verifier } : {}),

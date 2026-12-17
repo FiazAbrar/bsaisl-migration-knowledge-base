@@ -1,7 +1,7 @@
 /**
  * One message in, at most one reply out, the same way for every channel:
  *   not text → "send text" · empty → "send text" · command (reset, delete, /start) → done
- *   → too long → abuse limits → personal numbers removed → remember → guide → answer → remember.
+ *   → too long → abuse limits → personal numbers removed → remember → answer → remember.
  * A refused message gets a reply only the first time in a window (Decision.notify), so a flood gets
  * silence. Channels turn the reply's *bold* into their own format.
  * An employer check ("check company", src/conversation/check-flow.ts) takes over after the abuse limits
@@ -21,7 +21,7 @@ import type { Channel, MemoryStore } from "../memory/store.ts";
 import { describeError, logger } from "../ops/logger.ts";
 import { openVisaEvidence } from "../visa/screenshot.ts";
 import { heard, type IncomingAudio, type VoiceFlow } from "../voice/flow.ts";
-import { type Answerer, guideName } from "./answerer.ts";
+import type { Answerer } from "./answerer.ts";
 import { type Buttons, followUpChoices, type MenuItem, type RatingSampler } from "./buttons.ts";
 import type { CheckFlow } from "./check-flow.ts";
 import { isGreeting, parseCommand } from "./commands.ts";
@@ -51,8 +51,6 @@ export interface IncomingMessage {
 export interface Reply {
   text: string;
   lang: Lang;
-  /** The guide this conversation is about, for the web page's guide chip. */
-  country?: string;
   /** Buttons to show under the reply, where the channel has them (conversation/buttons.ts). */
   buttons?: Buttons;
 }
@@ -71,11 +69,11 @@ export interface ConversationDeps {
   afterAnswer?: (info: { userKey: string; lang: Lang; channel: Channel }) => Promise<void>;
   /** The employer check (only when EMPLOYER_CHECK is on). */
   checkFlow?: CheckFlow;
-  /** Reading photos, screenshots and PDFs (only when DOC_READING is on and the AI is connected). */
+  /** Reading photos, screenshots and PDFs (only when DOC_READING is on). */
   docFlow?: DocFlow;
   /** The visa check (only when VISA_CHECK is on). */
   visaFlow?: VisaFlow;
-  /** Transcribing voice notes (only when VOICE_NOTES is on and the AI is connected). */
+  /** Transcribing voice notes (only when VOICE_NOTES is on). */
   voiceFlow?: VoiceFlow;
   /** Which answers get "was this useful?" (FEEDBACK_EVERY); never without it. */
   ratingSampler?: RatingSampler;
@@ -95,13 +93,12 @@ export class Conversation {
 
   /**
    * The reply's language. English if the person asked for it (`chosen`, kept in users.reply_lang; see
-   * conversation/language.ts). Otherwise AI answers are in Bangla (prompts/system.md, Language), and so are
+   * conversation/language.ts). Otherwise answers are in Bangla (prompts/system.md, Language), and so are
    * the texts around them: a person who taps "Saudi Arabia" or writes Banglish shouldn't get an English
-   * privacy notice. Test mode follows the message's script, because its replies quote the English guides.
+   * privacy notice.
    */
-  replyLang(text: string, chosen?: string | null): Lang {
-    if (chosen === "en") return "en";
-    return this.deps.answerer.mode === "ai" ? "bn" : detectLang(text);
+  replyLang(chosen?: string | null): Lang {
+    return chosen === "en" ? "en" : "bn";
   }
 
   /** The language this person chose earlier, if any. */
@@ -134,7 +131,7 @@ export class Conversation {
     opts: HandleOptions,
   ): Promise<Reply | null> {
     const typed = cleanText(msg.text ?? "");
-    const lang = this.replyLang(typed, await this.chosenLang(msg.userKey));
+    const lang = this.replyLang(await this.chosenLang(msg.userKey));
     if (charCount(typed) > MAX_CHARS) return { text: MESSAGES[lang].tooLong, lang };
     const decision = await this.deps.guard.check(msg.channel, msg.userKey, msg.ipKey);
     if (!decision.ok)
@@ -166,7 +163,7 @@ export class Conversation {
   ): Promise<Reply | null> {
     // "English please" or "বাংলায় বলুন" sets the language from this message on.
     const asked = languageAsked(text);
-    const lang = asked ?? this.replyLang(text, await this.chosenLang(msg.userKey));
+    const lang = asked ?? this.replyLang(await this.chosenLang(msg.userKey));
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
     const out = <R extends Reply | null>(reply: R, shown: string): R =>
@@ -244,7 +241,6 @@ export class Conversation {
     const flow = this.deps.checkFlow;
     const inCheck = flow?.wants(text, user) ?? false;
     let { text: safeText, masked } = maskPersonal(text, inCheck && flow ? flow.keepSpans(text, user) : []);
-    const kb = this.deps.kb();
 
     if (inCheck && flow) {
       const answer = await flow.handle({
@@ -268,28 +264,14 @@ export class Conversation {
 
     if (isGreeting(safeText)) {
       await store.addTurn(msg.userKey, "user", safeText);
-      const current =
-        this.deps.answerer.mode === "test" && user.country && kb.guide(user.country)
-          ? user.country
-          : undefined;
-      const reply = current
-        ? MESSAGES[lang].welcomeBack(guideName(kb, current, lang))
-        : MESSAGES[lang].welcome;
-      await store.addTurn(msg.userKey, "bot", reply);
+      await store.addTurn(msg.userKey, "bot", m.welcome);
       const menu = this.menu(msg);
-      return out({ text: reply, lang, ...(menu ? { buttons: menu } : {}) }, safeText);
+      return out({ text: m.welcome, lang, ...(menu ? { buttons: menu } : {}) }, safeText);
     }
 
     // The AI sees every guide and works out for itself which country a message is about. Matching words here told
-    // it the wrong one: "I live in Dubai, I want to go to Germany" became the UAE. Only the test mode, which has
-    // no AI, still needs a guide picked for it: one named in this message, else the one chosen earlier.
-    let country: string | undefined;
-    if (this.deps.answerer.mode === "test") {
-      country = kb.countries.detect(safeText);
-      if (country && country !== user.country) await store.setCountry(msg.userKey, country);
-      if (!country && user.country && kb.guide(user.country)) country = user.country;
-    }
-
+    // it the wrong one: "I live in Dubai, I want to go to Germany" became the UAE.
+    const kb = this.deps.kb();
     const context = await buildContext(store, user, this.deps.contextTokenBudget);
     await store.addTurn(msg.userKey, "user", safeText);
     let answerText: string;
@@ -299,7 +281,6 @@ export class Conversation {
         userKey: msg.userKey,
         text: safeText,
         lang,
-        country,
         kb,
         context,
       });
@@ -307,7 +288,7 @@ export class Conversation {
       if (answer.costUsd) await guard.addCost(msg.channel, answer.costUsd);
     } catch (err) {
       logger.error({ err: describeError(err), channel: msg.channel }, "Answering failed");
-      return out({ text: m.error, lang, ...(country ? { country } : {}) }, safeText);
+      return out({ text: m.error, lang }, safeText);
     }
 
     const parts = [masked ? m.personalRemoved : "", answerText];
@@ -320,10 +301,7 @@ export class Conversation {
         .catch((err) => logger.warn({ err: describeError(err) }, "Updating the profile or summary failed"));
       if (this.deps.defer) this.deps.defer(task);
     }
-    return out(
-      { text: reply, lang, ...(country ? { country } : {}), ...(buttons ? { buttons } : {}) },
-      safeText,
-    );
+    return out({ text: reply, lang, ...(buttons ? { buttons } : {}) }, safeText);
   }
 
   /**
@@ -331,7 +309,7 @@ export class Conversation {
    * else, for a factual answer (one with a source line), sometimes "was this useful?".
    */
   private buttonsFor(msg: IncomingMessage, answer: string, turnId: number): Buttons | undefined {
-    if (msg.channel === "web" || this.deps.answerer.mode !== "ai") return undefined;
+    if (msg.channel === "web") return undefined;
     const choices = followUpChoices(answer);
     if (choices.length > 0) return { kind: "choices", choices };
     const factual = /(^|\n)\s*\**\s*(সূত্র|Source)\s*:/u.test(answer);
@@ -370,7 +348,7 @@ export class Conversation {
   ): Promise<Reply | null> {
     const flow = this.deps.docFlow;
     const caption = cleanText(msg.text ?? "");
-    const lang = this.replyLang(caption, await this.chosenLang(msg.userKey));
+    const lang = this.replyLang(await this.chosenLang(msg.userKey));
     const m = MESSAGES[lang];
     const { store, guard } = this.deps;
     if (charCount(caption) > MAX_CHARS) return { text: m.tooLong, lang };
@@ -401,10 +379,7 @@ export class Conversation {
       return { text: parts.filter(Boolean).join("\n\n"), lang };
     }
     if (!flow) return { text: bilingual((mm) => mm.sendText), lang: "bn" };
-    const kb = this.deps.kb();
     // A file shows its own country. No guess from earlier messages is added (see answering, above).
-    const guide =
-      this.deps.answerer.mode === "test" && user.country && kb.guide(user.country) ? user.country : undefined;
     const expected = openEvidence(user.checkFlow);
     const answer = await flow.handle({
       channel: msg.channel,
@@ -412,7 +387,6 @@ export class Conversation {
       lang,
       file,
       ...(safeCaption ? { caption: safeCaption } : {}),
-      ...(guide ? { guide } : {}),
       ...(expected ? { expected } : {}),
       ...(opts.progress ? { progress: opts.progress } : {}),
     });
@@ -429,6 +403,6 @@ export class Conversation {
     );
     await store.addTurn(msg.userKey, "bot", maskPersonal(answer.text).text);
     const parts = [masked ? m.personalRemoved : "", answer.text];
-    return { text: parts.filter(Boolean).join("\n\n"), lang, ...(guide ? { country: guide } : {}) };
+    return { text: parts.filter(Boolean).join("\n\n"), lang };
   }
 }

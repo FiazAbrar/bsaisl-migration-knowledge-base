@@ -96,28 +96,6 @@ export function cleanSection(
   return { body, facts: [...new Set(facts)], openQuestions };
 }
 
-/**
- * A section's text without its OPEN QUESTIONS blocks: what search matches and what test mode shows.
- * The questions are gaps, not content, and the label is written for the AI, not for people.
- */
-export function withoutOpenQuestions(text: string): string {
-  const out: string[] = [];
-  let blockIndent: string | undefined;
-  for (const line of text.split("\n")) {
-    if (line.trim() === OPEN_QUESTIONS_LABEL) {
-      blockIndent = /^ */.exec(line)?.[0] ?? "";
-      continue;
-    }
-    if (blockIndent !== undefined && line.trim() !== "" && line.startsWith(`${blockIndent}  `)) continue;
-    blockIndent = undefined;
-    out.push(line);
-  }
-  return out
-    .join("\n")
-    .replace(/\n{3,}/g, "\n\n")
-    .trim();
-}
-
 /** Split a long section into parts of at most MAX_WORDS, at blank lines (or at lines inside a long list). */
 export function splitLong(body: string): string[] {
   if (wordCount(body) <= MAX_WORDS) return [body];

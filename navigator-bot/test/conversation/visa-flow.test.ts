@@ -1,5 +1,4 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
-import { TestModeAnswerer } from "../../src/conversation/answerer.ts";
 import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
 import { extractFields, startsVisaCheck, VisaFlow } from "../../src/conversation/visa-flow.ts";
 import type { Database } from "../../src/db/client.ts";
@@ -10,8 +9,10 @@ import { VISA_CATALOG } from "../../src/visa/catalog.ts";
 import type { VisaReader, VisaReading } from "../../src/visa/screenshot.ts";
 import { mvXpat } from "../../src/visa/sources/mv-xpat.ts";
 import { myImms } from "../../src/visa/sources/my-imms.ts";
+import { StandInAnswerer } from "../helpers/answerer.ts";
 import { memoryDb } from "../helpers/db.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
+import { askedForEnglish } from "../helpers/people.ts";
 import { MY_APPROVED, MY_EMPLOYER, visaService } from "../visa/helpers.ts";
 
 let kb: KnowledgeBase;
@@ -32,9 +33,11 @@ afterAll(async () => {
 
 let userN = 0;
 let user: string;
-beforeEach(() => {
+// These people asked for English, so the tests read the English texts; Bangla, the default, has its own tests.
+beforeEach(async () => {
   store = new MemoryStore(database.db);
   user = `visa-user-${++userN}`;
+  await askedForEnglish(store, user);
 });
 
 const shot: VisaReading = {
@@ -64,7 +67,7 @@ function conversation(opts: { reader?: VisaReader; calls?: string[] } = {}) {
     kb: () => kb,
     store,
     guard,
-    answerer: new TestModeAnswerer(),
+    answerer: new StandInAnswerer(),
     contextTokenBudget: 3000,
     visaFlow,
   });

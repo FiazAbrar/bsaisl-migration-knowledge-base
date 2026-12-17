@@ -30,8 +30,6 @@ export interface DocTurn {
   lang: Lang;
   file: IncomingFile;
   caption?: string;
-  /** The guide the person chose earlier ("saudi-arabia"), used when the document shows no country. */
-  guide?: string;
   /** An open evidence session: the company the person was asked to search for themselves. */
   expected?: Expected;
   progress?: (text: string) => Promise<void>;
@@ -111,12 +109,10 @@ export class DocFlow {
       });
       if (costUsd) await guard.addCost(turn.channel, costUsd).catch(() => undefined);
       if (!reading.legible) await refund();
-      const countryHint = turn.guide ? this.deps.catalog.find((c) => c.guide === turn.guide)?.id : undefined;
       const assessment = await assess(reading, {
         service: this.deps.verifier,
         catalog: this.deps.catalog,
         lang: turn.lang,
-        ...(countryHint ? { countryHint } : {}),
         ...(turn.expected ? { expected: turn.expected } : {}),
       });
       logger.info(

@@ -2,7 +2,7 @@ import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } 
 import { MODELS } from "../../src/ai/models.ts";
 import { audioFile, toIncoming } from "../../src/channels/handler.ts";
 import { loadConfig } from "../../src/config.ts";
-import { TestModeAnswerer } from "../../src/conversation/answerer.ts";
+import type { AnswerInput } from "../../src/conversation/answerer.ts";
 import { CheckFlow } from "../../src/conversation/check-flow.ts";
 import { MESSAGES } from "../../src/conversation/i18n.ts";
 import { Conversation, type IncomingMessage } from "../../src/conversation/pipeline.ts";
@@ -27,8 +27,10 @@ import {
   type Transcript,
   TranscriptTooLongError,
 } from "../../src/voice/transcriber.ts";
+import { StandInAnswerer } from "../helpers/answerer.ts";
 import { memoryDb } from "../helpers/db.ts";
 import { makeKb } from "../helpers/kb-fixture.ts";
+import { askedForEnglish } from "../helpers/people.ts";
 import { frenchFetch } from "../verify/helpers.ts";
 
 /** One Ogg page: header, one segment table entry per 255 bytes, then the body (CRC not checked). */
@@ -206,13 +208,15 @@ describe("voice notes in the chat", () => {
     const checkFlow = opts.check
       ? new CheckFlow({ verifier: createVerifier({ fetchFn: frenchFetch() }), store, guard })
       : undefined;
+    const answerer = new StandInAnswerer();
     return {
       guard,
+      answerer,
       conversation: new Conversation({
         kb: () => kb,
         store,
         guard,
-        answerer: new TestModeAnswerer(),
+        answerer,
         contextTokenBudget: 3000,
         ...(voiceFlow ? { voiceFlow } : {}),
         ...(checkFlow ? { checkFlow } : {}),
@@ -246,13 +250,16 @@ describe("voice notes in the chat", () => {
   it("echoes what it heard, then answers exactly as if it had been typed", async () => {
     const question = "Saudi Arabia medical test cost";
     const transcriber = new FakeTranscriber(said(question));
-    const { conversation } = chat(transcriber);
+    const { conversation, answerer } = chat(transcriber);
     const spoken = await conversation.handle(voiceMsg([note()]));
-    const typed = await chat().conversation.handle(typedMsg(question, `${user}-typed`));
+    const typist = chat();
+    const typed = await typist.conversation.handle(typedMsg(question, `${user}-typed`));
     expect(transcriber.calls).toHaveLength(1);
     expect(transcriber.calls[0]?.mediaType).toBe("audio/ogg");
     expect(spoken?.text).toBe(`🎤 I heard: “${question}”\n\n${typed?.text}`);
-    expect(spoken?.country).toBe(typed?.country);
+    const given = ({ text, lang, context }: AnswerInput) => ({ text, lang, context });
+    expect(answerer.inputs.map(given)).toEqual(typist.answerer.inputs.map(given));
+    expect(answerer.inputs[0]?.text).toBe(question);
     // The history keeps the transcript as a typed message would be kept; never the audio.
     const turns = await store.recentTurns(user, 10);
     expect(turns.map((t) => [t.role, t.text])).toEqual(
@@ -346,6 +353,7 @@ describe("voice notes in the chat", () => {
 
   it("goes into an open employer check, as typed answers do", async () => {
     const { conversation } = chat(new FakeTranscriber(said("380 129 866"), said("Orange")), { check: true });
+    await askedForEnglish(store, user);
     const r1 = await conversation.handle(typedMsg("check company france", user));
     expect(r1?.text).toContain("SIREN");
     const r2 = await conversation.handle(voiceMsg([note()]));
@@ -364,7 +372,7 @@ describe("voice notes in the chat", () => {
   it("review 8 Dec: text typed with a voice note keeps the flood limit", async () => {
     const transcriber = new FakeTranscriber(said("hello"));
     const reply = await chat(transcriber).conversation.handle(voiceMsg([note()], user, "x ".repeat(12_000)));
-    expect(reply?.text).toBe(MESSAGES.en.tooLong);
+    expect(reply?.text).toBe(MESSAGES.bn.tooLong);
     expect(transcriber.calls).toHaveLength(0);
   });
 
@@ -372,7 +380,7 @@ describe("voice notes in the chat", () => {
     const reply = await chat().conversation.handle(
       voiceMsg([note()], user, "Saudi Arabia medical test cost"),
     );
-    expect(reply?.text).not.toContain(MESSAGES.en.sendText);
+    expect(reply?.text).toBe("stand-in answer");
   });
 
   it("review 8 Dec: the transcript limit is per note, so three long notes together are answered", async () => {
@@ -424,7 +432,7 @@ describe("voice notes in the chat", () => {
     );
     expect(reply?.text).toContain(VOICE_TEXTS.en.unsupported);
     expect(reply?.text).not.toContain("🎤 I heard");
-    expect(reply?.text.length).toBeGreaterThan(VOICE_TEXTS.en.unsupported.length + 40);
+    expect(reply?.text.endsWith("\n\nstand-in answer")).toBe(true);
   });
 
   it("review 8 Dec: WAV isn't held to the compressed-audio size cap", async () => {
