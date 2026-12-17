@@ -89,7 +89,7 @@ This comes from seven videos, January 2025 to November 2026. Six students speak 
 
 **The money to show.** Take a master's in business at Flinders University, at AUD 44,200 a year [FQ0134]. Other universities can cost more or less. With AUD 29,710 to live on and AUD 2,000 to travel, you must show AUD 75,910 for the first year, about Tk 62 lakh [OD0006, OD0009, OD0010, FQ0135]. The visa fee of AUD 2,500, about Tk 2 lakh, is on top [OD0017].
 
-**Work doesn't pay the fee.** A student ten months in Australia (interviewed by the channel Bangladeshi Migrant in Australia, March 2026) and Zihad, a student two years there (Travel With Zihad, August 2026), say the same: a job can pay for a room and food, not for a university's whole fee [FQ0100, FQ0101].
+**Work doesn't pay the fee.** A student ten months in Australia says a job can't pay both living and fees at the top universities (interviewed by the channel Bangladeshi Migrant in Australia, March 2026) [FQ0100]. Zihad, a student two years there, says a job can pay your living or part of the fee, not the whole fee (Travel With Zihad, August 2026) [FQ0101].
 
 - **Pay by law:** AUD 26.44 an hour from July 2026, and at least AUD 33.05 for casual work [FQ0090, FQ0091]. Many food delivery riders on apps must get AUD 31.30 for each hour on a job. Waiting time isn't paid by this rule [FQ0092].
 - **Hours by law:** 48 in two weeks while the course runs [OD0001].
@@ -356,7 +356,7 @@ The rider says it himself: don't come on a loan [FQ0118].
 
 - **The address is cancelled.** Newcomers pay EUR 700 to 800 for an address at the town hall. Three months later they find it cancelled [FQ0115, FQ0116]. Giving a false address to the town hall is an offence too [FQ0175, FQ0173].
 - **The contract is bought.** Job contracts for the papers are sold for EUR 4,000 to 5,000 [FQ0039, FQ0138]. Don't buy one. A pretend job for a foreigner is a very serious offence, with a fine of EUR 10,001 or more [FQ0145, FQ0146]. Some bosses give a real contract free to a man who has worked for them [FQ0184].
-- **Money is asked for before the visa.** If someone wants Tk 15 to 20 lakh first, stop [FQ0032]. Pay nothing until you have spoken to the employer yourself and seen Spain's permit in your own name. Even the man who sells visa files on the channel Moon Raj Chowdhury says nothing moves without a real job offer (October 2026) [FQ0033].
+- **Money is asked for before the visa.** If someone wants Tk 15 to 20 lakh first, stop [FQ0032]. Pay nothing until you have spoken to the employer yourself and seen Spain's permit in your own name. Even the man who runs the channel Moon Raj Chowdhury, and gives a WhatsApp number for his visa team under the video, says nothing moves without a real job offer (October 2026) [FQ0033].
 - **Paying for "help".** The president of the Bangladesh Association in Spain told people not to pay anyone promising help with the regularisation before the final bulletin came out [GO0158].
 - **Seafarers held, 2020-2024.** Five Bangladeshi crew of the ship MV Karar were detained by Spain's coast guard with 19 other foreigners on suspicion of smuggling drugs from Colombia, held in custody from 20 March 2020, and bailed on 24 April 2024 on condition they attend hearings and do not leave Spain [GO0013, GO0014, GO0010]. The embassy in Madrid said it pressed Spanish ministries for a quick hearing [GO0002].
 
@@ -1638,7 +1638,7 @@ We read the law in Serbian on a law publisher's page. Newer changes may be missi
 
 **Fake permits nearly closed this road.** In October 2025 the ambassador said Bangladeshis had been given no work permits for two months, and that visas might stop altogether [BQ0069]. Bangladesh still cleared 128 people in September and 178 in October [BQ0142]. Unnamed diplomats said about 90% of the permits Bangladeshis showed were fake [BQ0070].
 
-**The journey.** The permit of the man from Tangail took three and a half to four months, and his visa a month and a half more (interviewed by SULTAN EUROPASS, April 2026) [BQ0081, BQ0082]. When he flew in February 2026, he was asked in Dhaka for a confirmed return ticket [BQ0083]. In Skopje the police kept his group at the airport until the company owner came [BQ0084]. Another man in the same video says his group got out on its papers alone, in under an hour [BQ0147]. Carry the company's address and a phone number that someone answers.
+**The journey.** The permit of the man from Tangail took three and a half to four months, and his visa a month and a half more (interviewed by SULTAN EUROPASS, April 2026) [BQ0081, BQ0082]. When he flew in February 2026, he was asked in Dhaka for a confirmed return ticket [BQ0083]. In Skopje the police kept his group at the airport until the company owner came [BQ0084]. Sultan, who runs the channel, says his own group got out on its papers alone, in 40 to 50 minutes [BQ0147]. Carry the company's address and a phone number that someone answers.
 
 > **Need to know**
 > - Is the 2026 quota finished, and when do places for 2027 open?
@@ -1941,7 +1941,7 @@ This comes from four videos on four channels. Only one worker tells of his pay, 
 
 **We would wait. 59 men sent there are being brought home this month.** They say they were held, not paid in full, and some were beaten. See "What goes wrong" below.
 
-**It is open on paper.** BMET gives the permission, and Mongolia is not among the 12 countries that need the ministry's approval for each demand letter [LQ0004]. So there is one check fewer than for Russia. Bangladesh has no embassy there to visit the workplace [XQ0144]. In November 2025 an Ekhon TV reporter could find no real office for a Mongolian employer, LB Platinum Line, or for its Dhaka agency, Starling International (RL-2400), though BMET had allowed 290 men [XQ0203, XQ0204]. We found no word that clearances will stop because of the 59.
+**It is open on paper.** BMET gives the permission, and Mongolia is not among the 12 countries that need the ministry's approval for each demand letter [LQ0004]. So there is one check fewer than for Russia. Bangladesh has no embassy there to visit the workplace [XQ0144]. In November 2025 Ekhon TV reported that a Mongolian employer, LB Platinum Line, has no real office, though BMET had allowed 290 men to go to it [XQ0203]. Its reporter didn't find the Dhaka agency, Starling International (RL-2400), at its address in Purana Paltan. The managing director said by phone he would give the new address, and hung up [XQ0204]. We found no word that clearances will stop because of the 59.
 
 Bangladesh cleared 440 people in 2025 and 2,493 from 1 January to 16 December 2026: 270 in November, and 41 in the first half of December [XQ0130, XQ0131, XQ0132].
 

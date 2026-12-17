@@ -143,7 +143,7 @@ These sums are ours, for someone allowed to work, at about Tk 125 to a dollar [Y
 
 Half of working Bangladeshis in the United States made less than about USD 35,400 in 2023. That is about what USD 17 an hour pays in a year [XU0196].
 
-**Students: costs against pay.** Sayem Emon, a Bangladeshi student in Alabama (his own channel, April 2025), lives on USD 350 to 500 a month in a shared home, and pays USD 10,000 to 12,000 a year for classes [YT0043, YT0011]. Work on campus pays him about USD 720 a month [YT0012]. One year, our sums:
+**Students: costs against pay.** Sayem Emon, a Bangladeshi student in Alabama (his own channel, April 2025), says a student there can live on USD 300 to 350 a month in a shared home, or 350 to 500 with a car, and that classes cost USD 10,000 to 12,000 a year [YT0043, YT0011]. Work on campus pays him about USD 720 a month [YT0012]. One year, our sums:
 
 - **Goes well: your family sends about USD 11,500, or Tk 14 lakh.** The course is 12,000 and living is 500 a month. You work on campus 20 hours a week for nine months and earn about 6,500 before tax. A full-time campus job in the summer would bring about 4,300 more, if you find one.
 - **Goes badly: your family sends about USD 52,000, or Tk 65 lakh.** The university costs 40,000 after a scholarship, the example of Zayn, a student there (Zayn in USA, July 2026) [YT0045]. You live in New York on about USD 1,000 a month, a figure Sayem Emon in Alabama heard from friends and likely too low [YT0013]. You find no work on campus.
