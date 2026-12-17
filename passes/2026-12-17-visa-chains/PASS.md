@@ -1,5 +1,7 @@
 # Who sells the job
 
+**Paused, 17 Dec 2026.** Folded into the jobs study (`passes/2026-12-17-jobs-study/DESIGN.md`): who sold the visa and every payment are recorded for each person there. The folders and merge check here are reused; the six questions are withdrawn.
+
 How a job abroad reaches a worker in Bangladesh: who holds it, who sells it on, for how much, and who answers when there is no job. First Saudi Arabia, where most go on single visas, and Singapore, where a few companies control the way in.
 
 The findings go into each country guide's existing section, "How a job reaches you, and who takes a cut". This folder holds the work, not a new guide.
