@@ -5,14 +5,16 @@
  * uses before it swaps in a new version of the guides (src/kb/index.ts, compareCounts):
  * - a guide on the base branch must still exist (same folder, with its doc.md);
  * - a guide with 20 or more sections must keep at least half of them;
- * - every guide must have text under its headings.
+ * - every guide must have text under its headings;
+ * - every guide's facts.csv must be readable. If it isn't, the bot can't tell an official fact from a news report
+ *   or a video, and it says so only in a warning nobody reads (17 Dec 2026).
  */
 import { execFile } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { promisify } from "node:util";
 import { discover, isSkipped, slugsFor } from "./discover.ts";
-import { compareCounts } from "./index.ts";
+import { compareCounts, loadFacts } from "./index.ts";
 import { parseDoc } from "./parse.ts";
 
 const run = promisify(execFile);
@@ -34,6 +36,11 @@ export async function headCounts(
     const n = parseDoc(markdown, g.slug).sections.length;
     if (n === 0) problems.push(`${rel}: has no text under its headings`);
     counts[g.slug] = n;
+    try {
+      await loadFacts(path.join(kbDir, g.folder), g.slug);
+    } catch (err) {
+      problems.push(`${g.folder}/facts.csv: can't be read (${(err as Error).message})`);
+    }
   }
   return { counts, problems };
 }

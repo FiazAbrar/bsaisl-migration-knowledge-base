@@ -69,8 +69,13 @@ def rows(path):
 
 def write_row(path, cols, row):
     new = not os.path.exists(path)
+    # Keep the file's own line endings: a mix of the two kinds made the bot unable to read the file (17 Dec 2026).
+    ending = "\r\n"
+    if not new:
+        with open(path, "rb") as f:
+            ending = "\r\n" if f.readline().endswith(b"\r\n") else "\n"
     with open(path, "a", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=cols)
+        w = csv.DictWriter(f, fieldnames=cols, lineterminator=ending)
         if new:
             w.writeheader()
         w.writerow(row)
