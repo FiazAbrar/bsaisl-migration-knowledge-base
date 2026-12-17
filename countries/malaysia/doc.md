@@ -8,13 +8,13 @@ Tk is the Bangladeshi taka (1 lakh is Tk 100,000); RM is the Malaysian ringgit, 
 
 ### In one minute
 
-**Malaysia is reopening to new Bangladeshi workers after being shut since 31 May 2024. Recruitment through the agencies on Malaysia's list was announced on 15 October 2026, medical tests began at 51 approved centres by 19 November, and the minister expected the first workers to go by the end of November, with BOESL's first flights due from the first week of December** [U0042, Z0151, MP0465, MP0462, MP0453]. On 15 November the minister said the cost had been fixed at Tk 1,54,000 [MP0459]. BOESL, the government's recruiting agency, ran its own call: a 5 November circular for 112 men at DHL, with applications taken on OEP (the Overseas Employment Platform, BMET's job-seeker website) from 6 to 8 November and the shortlist drawn by lottery (Step 1, item 3) [W0001, W0002, MP0453]. BOESL and the minister say that job is zero-cost, but what zero cost covers is disputed (see Status) [W0001, YD0006].
+**Malaysia is reopening to new Bangladeshi workers after being shut since 31 May 2024. Recruitment through the agencies on Malaysia's list was announced on 15 October 2026, medical tests began at 51 approved centres by 19 November, and the first 103 workers, sent free by BOESL, landed on 27 November** [U0042, Z0151, MP0465, YT0001]. In mid-November the minister fixed the cost at Tk 1,54,000, reported as the most a private agency may take, but agencies and brokers ask Tk 6 to 8 lakh (see The cap; What people really pay) [MP0459, YT0002, YT0005, MP0460]. The agreement the workers go under expires on 18 December 2026; both sides agreed to extend it by a year (see Status) [YT0072, YT0077]. BOESL, the government's recruiting agency, ran its own call: a 5 November circular for 112 men at DHL, with applications taken on OEP (the Overseas Employment Platform, BMET's job-seeker website) from 6 to 8 November and the shortlist drawn by lottery (Step 1, item 3) [W0001, W0002, MP0453]. BOESL and the minister say that job is zero-cost, but what zero cost covers is disputed (see Status) [W0001, YD0006].
 
 A Malaysia job starts as a quota: permission for one Malaysian employer to bring in a set number of foreign workers [W0043]. Each slot becomes a "calling visa" (কলিং ভিসা) that is resold down a chain of agencies and brokers to the village, and every link takes a cut (see How a job reaches you, and who takes a cut) [YE0029, A0028, YE0018, YE0016]. The legal cap was Tk 78,990, but in 2022-24 workers paid about Tk 4.5 to 6 lakh, nearly all of it borrowed [R0008, A0001, YF0021, A0064]. The job pays the RM1,700 minimum (about Tk 52,000) plus overtime, and the debt takes one to three years to clear, longer if the job or the pay doesn't come [Z0137, YI0024, YF0003, YF0025]. The work pass ties you to one employer, and a second medical in Malaysia decides whether you get it at all [W0052, L0043]. The corridor has shut three times, each after a surge of departures and allegations against the agencies; the 2024 shutdown stranded 17,777 workers who had paid [U0041, YA0003, A0045, MP0539]. Under the restart, the medical checks set for 31 October 2026 did not start until Malaysia had vetted the centres [Z0159, YI0001, MP0465].
 
 ### Is it open now, and who can go?
 
-**Reopening. Closed to new workers since 31 May 2024, recruitment through the agencies on Malaysia's list was announced on 15 October 2026; medical tests had started by 19 November at 51 centres Malaysia approved, and the minister said on 15 November that workers should be able to go from the end of the following week to the end of November** [U0042, Z0151, MP0465, MP0466, MP0462]. Before the tests started, the Ministry told people not to pay anyone, do a medical or hand over a passport until it issued formal instructions, and a medical done before the official start of 31 October does not count (Step 2) [YI0005, Z0159].
+**Reopening. Closed to new workers since 31 May 2024, recruitment through the agencies on Malaysia's list was announced on 15 October 2026; medical tests had started by 19 November at 51 centres Malaysia approved, and the first 103 of 112 BOESL workers landed on 27 November** [U0042, Z0151, MP0465, MP0466, YT0001]. Before the tests started, the Ministry told people not to pay anyone, do a medical or hand over a passport until it issued formal instructions, and a medical done before the official start of 31 October does not count (Step 2) [YI0005, Z0159].
 
 **Who can go:** Immigration sets three conditions [W0073, W0041]:
 
@@ -29,17 +29,19 @@ No agreement covers recruiting Bangladeshi women, and the High Commission tells 
 
 #### Status
 
-As of 19 November 2026 [Z0151, MP0441, MP0465, MP0459, MP0453]:
+As of 17 December 2026 [Z0151, MP0441, MP0465, YT0001, YT0072, YT0080]:
 
 - **Agencies:** Malaysia agreed to list 338 Bangladeshi agencies: BOESL (Bangladesh Overseas Employment and Services Ltd, the government-owned recruiting agency), 25 processing agencies and 312 recruiting agencies; under the Bangladesh-Malaysia MoU (memorandum of understanding), choosing and listing the agencies is the job of Malaysia's human resources ministry (see The processing agency: the toll gate; see Who controls it) [Z0144, MP0438].
 - **Medical tests:** started by 19 November at the 51 centres Malaysia approved (Step 2) [MP0465, MP0466]. On 4 November the expatriates' welfare minister, Ariful Haque Chowdhury, had said centres already testing Malaysia-bound workers were doing so illegally and would face action [YI0002].
-- **Cost:** the minister told parliament on 15 November 2026 that the cost of sending a worker had been cut and fixed at Tk 1,54,000, and that strict action would be taken against anyone who collects more (see The cap) [MP0459]. On 5 November he had said the private-agency cost could be Tk 2.5 to 3 lakh, the range most agencies proposed, and no cost for private agencies was then set [YA0066, YD0007, U0043].
-- **First flights:** the minister said on 15 November that workers should be able to go from the end of the following week to the end of November; BOESL's managing director, Mohammad Rashedul Haque, said on 8 November that flights for the selected DHL workers would start from the first week of December [MP0462, MP0453]. On 5 November the minister had hoped the first zero-cost flights would leave in December [YD0005].
+- **Cost:** on 12 November 2026 the minister announced Tk 1,54,000 a worker, and on 15 November he told parliament that strict action would be taken against anyone who collects more (see The cap) [YT0002, MP0459]. A news report says it is the most a worker should pay a private agency [YT0002]; a TV report ties it to BOESL [YT0046]. On 5 November he had said the private-agency cost could be Tk 2.5 to 3 lakh, the range most agencies proposed, and no cost for private agencies was then set [YA0066, YD0007, U0043].
+- **First flights:** the first 103 of 112 BOESL workers, bound for DHL, landed on 27 November 2026; the other nine were to follow once their papers were complete, and 225 more were expected to go free in December [YT0001, YT0078].
+- **Clearances:** BMET cleared 528 workers for Malaysia in November 2026 and 1,648 from 1 to 15 December [YT0079, YT0080].
+- **The agreement:** the 2021 agreement expires on 18 December 2026; both sides agreed a protocol to extend it by a year, not confirmed signed [YT0072, YT0073, YT0077].
 
 > **Need to know**
-> - Does the Tk 1,54,000 the minister announced on 15 November 2026 [MP0459] apply to workers sent by private agencies, or only to BOESL's workers, and does it replace the Tk 2.5 to 3 lakh he mentioned on 5 November [YA0066]?
+> - Which order or notice sets the Tk 1,54,000 the minister announced in November 2026, and what does it cover [MP0459, YT0002]?
 > - Did Malaysia allow 337 Bangladeshi agencies [MP0441] or 338 [Z0144]?
-> - When did the first worker fly under the 2026 restart?
+> - Has any private agency sent a worker under the 2026 restart yet?
 
 Some workers still go outside the restart (see Size) [B0089, YD0016].
 
@@ -50,10 +52,10 @@ The government contradicts itself on what "zero cost" means. The Ministry says t
 > **Need to know**
 > - Do zero-cost workers still pay the airfare, the medical and a small BOESL service charge, as the state minister said in late October [YD0008]?
 
-**The agreement.** Employers have begun filing demand letters (চাহিদাপত্র, job orders) through FWCMS (Foreign Workers Centralised Management System, Malaysia's online visa system) [YD0011]. The Bangladesh-Malaysia MoU runs to 31 December 2026; on 5 November 2026 the minister said a new one would be signed on 31 December and wants every licensed agency allowed in [Z0156, YA0068, YA0067]. Prothom Alo reported in April 2025 that the MoU was valid until August 2026, that agency selection would stay in Malaysia's hands if sending started within that period, and that the clause could be amended by agreement at renewal [MP0492].
+**The agreement.** Employers have begun filing demand letters (চাহিদাপত্র, job orders) through FWCMS (Foreign Workers Centralised Management System, Malaysia's online visa system) [YD0011]. The 2021 Bangladesh-Malaysia agreement expires on 18 December 2026 [YT0072]. Both sides agreed a protocol that extends it by a year, and aim to sign a new agreement by the end of March 2027, which would replace the old one at once [YT0077, YT0076, YT0074]. On 13 December the protocol was still to be signed [YT0073]. The minister said on 5 November that he wants every licensed agency allowed to send workers [YA0067]. Prothom Alo reported in April 2025 that the MoU was valid until August 2026, that agency selection would stay in Malaysia's hands if sending started within that period, and that the clause could be amended by agreement at renewal [MP0492].
 
 > **Need to know**
-> - Was the MoU signed on 19 December 2021 [W0027] or 18 December 2022 [MP0438], and does it expire on 31 December 2026 [Z0156], or did it expire in December 2025 [MP0538] or August 2026 [MP0492]? Under which terms are the 2026 workers going?
+> - Was the MoU signed on 19 December 2021 [W0027] or 18 December 2022 [MP0438], and when was the protocol that extends it past 18 December 2026 signed [YT0073]?
 
 #### How the restart came about
 
@@ -156,7 +158,7 @@ Bangladesh is Malaysia's largest source of foreign workers, and Malaysia has for
 - 2025: of 11,30,757 who went abroad, 67% went to Saudi Arabia, then Qatar (10%), Singapore (6%), Kuwait (4%) and the Maldives (4%), RMMRU reported [MP0756, MP0757].
 - 2026: BOESL's managing director still called Malaysia Bangladesh's second-largest labour market on 12 November [MP0458]. BAIRA's general members estimated in April 2025 that a reopened Malaysia could take at least 2 lakh Bangladeshis a year, 10 lakh in five years, bringing at least USD 500 crore a year in remittances [MP0506, MP0507, MP0508].
 
-**In 2026, before the restart:** BMET cleared 1,592 workers for Malaysia from 1 January to 6 November 2026, though the restart had sent no one by then [B0089, YI0001, Z0159]. CLAB accepted about 800 construction workers in December 2025 and January 2026 [YD0016]; 120 to 150 stranded 2024 workers were still waiting to go through BOESL in October 2026 (see What closed it before) [A0037].
+**In 2026:** BMET cleared 1,592 workers for Malaysia from 1 January to 6 November 2026, though the restart had sent no one by then [B0089, YI0001, Z0159]. Since then: 528 cleared in the whole of November and 1,648 from 1 to 15 December [YT0079, YT0080]. CLAB accepted about 800 construction workers in December 2025 and January 2026 [YD0016]; 120 to 150 stranded 2024 workers were still waiting to go through BOESL in October 2026 (see What closed it before) [A0037].
 
 > **Need to know**
 > - Who were the 1,592 workers BMET cleared for Malaysia in 2026: stranded 2024 workers, CLAB construction workers, or others?
@@ -351,7 +353,7 @@ A Malaysian committee chose the 25 with no involvement of the Bangladesh governm
 - **9 April 2026:** the two governments' joint statement said Malaysia had begun introducing an AI-based, technology-driven recruitment system for all source countries, meant to cut middlemen and migration cost and bring the cost to workers to zero in line with the ILO (International Labour Organization) "employer pays" principle; Bangladesh said it fully supported such a digital platform [MP0317, MP0318].
 - **30 July 2026:** Mahdi Amin, the Prime Minister's spokesperson, said Bangladesh had asked Malaysia to run the first phase of recruitment through BOESL, and that under the MoU valid until December 2026 Malaysia would set the final number of Bangladeshi agencies on its own vetting, from the list of 423 [MP0414, MP0415].
 - **21 August 2026:** Malaysia published the 25 on FWCMS [MB0018].
-- **28 August 2026:** the Ministry's notice said a high-level joint committee of Malaysia's human resources, foreign and home ministries, its anti-corruption commission and law-enforcement agencies vetted the agencies, with not the slightest involvement of the Bangladesh government [MB0042, MB0043]. It said that because the MoU signed in 2022 gives Malaysia's government alone the job of choosing Bangladeshi agencies and runs until 31 December 2026, it is not easy for Bangladesh to change Malaysia's conditions, and that it hopes a new MoU after that date will protect Bangladesh's interest in approving agencies [MP0425, MP0426].
+- **28 August 2026:** the Ministry's notice said a high-level joint committee of Malaysia's human resources, foreign and home ministries, its anti-corruption commission and law-enforcement agencies vetted the agencies, with not the slightest involvement of the Bangladesh government [MB0042, MB0043]. It said that because the MoU signed in 2022 gives Malaysia's government alone the job of choosing Bangladeshi agencies and runs until 31 December 2026, it is not easy for Bangladesh to change Malaysia's conditions, and that it hopes a new MoU after that date will protect Bangladesh's interest in approving agencies [MP0425, MP0426]. In December 2026 the expiry date was given as 18 December (see Status) [YT0072].
 - **September 2026:** Malaysia approved 25 agencies each for Nepal and Bangladesh and 10 each for India, Pakistan and Myanmar, while everyone on the lists sent by countries such as Sri Lanka and the Philippines was approved; the agency owners' associations of four countries protested in a joint statement, and Nepal has begun investigating its list of 25, Prothom Alo reported [MB0046, MB0047, MB0048].
 
 #### Objections and allegations
@@ -466,21 +468,21 @@ Cases:
 
 ### What you pay, and what you earn and keep
 
-No cap had been set for 2026 [YD0007] until the minister told parliament on 15 November 2026 that the cost had been fixed at Tk 1,54,000 [MP0459]. Both governments say the employer pays, yet people are told to keep Tk 6 to 7.5 lakh ready, and an MP told parliament the same day that it costs Tk 7 to 8 lakh [A0097, G0011, YD0010, MP0460]. Much less than the headline wage reaches home: a 2024 permission letter leaves food to the worker, and over 40% of income goes on the mess (shared lodging), transport and food [W0035, YF0002].
+No cap had been set for 2026 [YD0007] until the minister announced Tk 1,54,000 in mid-November 2026 (see The cap) [YT0002, MP0459]. Both governments say the employer pays, yet people are told to keep Tk 6 to 7.5 lakh ready, and an MP told parliament the same day that it costs Tk 7 to 8 lakh [A0097, G0011, YD0010, MP0460]. Much less than the headline wage reaches home: a 2024 permission letter leaves food to the worker, and over 40% of income goes on the mess (shared lodging), transport and food [W0035, YF0002].
 
 > **Need to know**
 > - What does a plantation worker take home after food in 2026?
 
 #### The cap
 
-Until mid-November 2026 no cap was set for 2026 private-agency recruitment: on 5 November the agencies proposed at most Tk 2.5 to 3 lakh and the minister said the private-agency cost could fall in that range, and in October the state minister said nobody had followed the old cap [YD0007, YA0066, G0012]. On 15 November 2026 the expatriates' welfare minister, Ariful Haque Chowdhury, told parliament that the cost of sending a worker to Malaysia had been cut and fixed at Tk 1,54,000, and that strict action would be taken against anyone who collects more or breaks the government's arrangements [MP0459]. In April 2026 both governments said employers will bear the full cost [A0097]. Malaysia officially follows an "employer pays" policy for recruitment costs, but under the current system it is still hard to implement, and the money changing hands in the Bangladeshi recruitment market runs to several hundred crore ringgit while the real cost of recruitment is far lower, The Edge reported in June 2026 [MP0362, MP0363]. The old cap, in the Ministry's July 2022 order, was Tk 78,990 for the worker's costs inside Bangladesh, with the employer paying everything in Malaysia, airfare both ways included (Step 1, "Before paying") [R0008, R0009, W0027]. Some 2024 permission letters set less, Tk 41,240 or Tk 38,710 (Step 1, item 6) [W0028, W0034]. For the BOESL zero-cost route, see Status.
+Until mid-November 2026 no cap was set for 2026 private-agency recruitment: on 5 November the agencies proposed at most Tk 2.5 to 3 lakh and the minister said the private-agency cost could fall in that range, and in October the state minister said nobody had followed the old cap [YD0007, YA0066, G0012]. On 12 November 2026 the expatriates' welfare minister, Ariful Haque Chowdhury, announced Tk 1,54,000, which a news report of the briefing says is the most a worker should pay a private agency [YT0002]; a TV report ties the figure to BOESL [YT0046]. On 15 November he told parliament that strict action would be taken against anyone who collects more or breaks the government's arrangements [MP0459]. In April 2026 both governments said employers will bear the full cost [A0097]. Malaysia officially follows an "employer pays" policy for recruitment costs, but under the current system it is still hard to implement, and the money changing hands in the Bangladeshi recruitment market runs to several hundred crore ringgit while the real cost of recruitment is far lower, The Edge reported in June 2026 [MP0362, MP0363]. The old cap, in the Ministry's July 2022 order, was Tk 78,990 for the worker's costs inside Bangladesh, with the employer paying everything in Malaysia, airfare both ways included (Step 1, "Before paying") [R0008, R0009, W0027]. Some 2024 permission letters set less, Tk 41,240 or Tk 38,710 (Step 1, item 6) [W0028, W0034]. For the BOESL zero-cost route, see Status.
 
 > **Need to know**
-> - Is the Tk 1,54,000 the minister announced on 15 November 2026 [MP0459] a cap on what a private agency may take, in which order or notice is it set, and what does it cover?
+> - In which order or notice is the Tk 1,54,000 announced in November 2026 set, and what does it cover [YT0002, MP0459]?
 
 #### What people really pay
 
-For 2026, brokers collecting passports tell people to keep Tk 7 to 7.5 lakh ready, and a listed agency's owner says no less than Tk 6 lakh [G0011, YD0010]; members of BAIRA (Bangladesh Association of International Recruiting Agencies) said in September 2026 that workers may have to spend Tk 6 to 7 lakh, and the opposition party Jamaat-e-Islami said on 23 August 2026 it feared the cost could reach that (see Who controls it) [MB0033, MB0034, MB0022, MB0023]. An MP, Atikur Rahman Mujahid, told parliament on 15 November 2026 that sending a worker to Malaysia currently costs Tk 7 to 8 lakh, and asked whether a separate parliamentary committee could check that workers go at the fixed Tk 1,54,000 [MP0460, MP0461].
+In November 2026 a TV report found many men agreeing Tk 6 to 7 lakh with brokers, and one who had paid Tk 7.5 lakh [YT0005, YT0004]. For 2026, brokers collecting passports tell people to keep Tk 7 to 7.5 lakh ready, and a listed agency's owner says no less than Tk 6 lakh [G0011, YD0010]; members of BAIRA (Bangladesh Association of International Recruiting Agencies) said in September 2026 that workers may have to spend Tk 6 to 7 lakh, and the opposition party Jamaat-e-Islami said on 23 August 2026 it feared the cost could reach that (see Who controls it) [MB0033, MB0034, MB0022, MB0023]. An MP, Atikur Rahman Mujahid, told parliament on 15 November 2026 that sending a worker to Malaysia currently costs Tk 7 to 8 lakh, and asked whether a separate parliamentary committee could check that workers go at the fixed Tk 1,54,000 [MP0460, MP0461].
 
 In 2022-24 the average was Tk 5.44 lakh, with press and workers' groups giving Tk 3.5 to 6 lakh [A0001, YF0021, B0124]. BAIRA's joint secretary general, Fakhrul Islam, said in March 2024 that though a worker was supposed to go for Tk 80,000, nobody could go for less than Tk 4.5 lakh [MA0006]. Other figures for that round:
 
@@ -590,7 +592,7 @@ Your work pass ties you to one employer for everything. The PLKS (Pas Lawatan Ke
   > **Need to know**
   > - Does any agency refund part of the package when a worker fails FOMEMA, and is this ever written into the চুক্তি?
 
-- **Renew:** only your employer can renew the pass, once a year, up to 10 years (see How long you can stay and renewing) [L0079, L0044, L0050]. Workers call it ভিসা রিনিউ (visa renewal) [YI0016]. The official cost in manufacturing, construction or services is about RM2,055 (Tk 63,000): the RM1,850 levy, RM60 for the pass, RM125 processing and RM20 visa, all payable by the employer [M0227, M0226, M0228, L0068]. Workers report paying RM2,500 to 3,200 a year (Tk 77,000 to 98,000) [YG0001].
+- **Renew:** only your employer can renew the pass, once a year, up to 10 years (see How long you can stay and renewing) [L0079, L0044, L0050]. Workers call it ভিসা রিনিউ (visa renewal) [YI0016]. The official cost in manufacturing, construction or services is about RM2,055 (Tk 63,000): the RM1,850 levy, RM60 for the pass, RM125 processing and RM20 visa, all payable by the employer [M0227, M0226, M0228, L0068]. In practice many workers pay RM2,500 to 3,200 a year (Tk 77,000 to 98,000), a CPD researcher says [YG0001]; a man on what he calls a kind of free visa said in August 2026 that it now costs him about RM4,000 [YT0028].
 - **Quit:** to quit, you give 2 months' notice or pay 2 months' wages, and pay your own fare home; Immigration normally cancels the pass at once [L0145, M0066, J0035].
 
   > **Need to know**
@@ -671,6 +673,58 @@ Most workers go on what they were told rather than on a contract, so a false bel
 
 - **Overstaying, or staying on after running away: it ends in arrest, the depot and removal.** Undocumented work is there to be had: Prothom Alo reported in December 2025 that because Malaysia sets a minimum wage, many businesses hire undocumented workers to save costs, Bangladeshis the largest group among them, mostly in construction, services and manufacturing [MP0735, MP0736]. Detention is in a crowded immigration depot, where 465 detainees died in 2021 to 2025, and removal comes with no appeal (see What can get you jailed or deported) [K0019, F0056, F0054]. Deportees pay their own tickets or their families or embassy do, and they are blacklisted [H0020, H0021]. Forged papers bought to stay carry jail and caning (see Tried by workers) [D0045, L0088]. Crackdowns follow crises: a 21 May 2020 OHCHR statement, cited in a Prothom Alo column of 3 April 2026 by Mohammad Jalal Uddin Sikder of North South University, said that during COVID-19 migrant workers in Malaysia were blamed for spreading the virus, detained, and many sent back [MP0311].
 
+### What people who went say
+
+This comes from 21 YouTube videos, 2022 to November 2026. About a dozen men who work in Malaysia tell their own story; the rest are presenters and TV reports. They can't show how often things happen.
+
+**What it costs now.** The announced maximum for a private agency is Tk 1,54,000 [YT0002]. Real deals are far higher. In November 2026 a TV report found many people agreeing Tk 6 to 7 lakh with brokers, and one man who had paid Tk 7.5 lakh without knowing which agency was sending him [YT0005, YT0004]. A few go free: 103 workers chosen through BOESL landed on 27 November 2026 [YT0001]. [Where a Tk 5.5 lakh deal goes](#where-a-tk-55-lakh-deal-goes) shows who gets the money.
+
+The price often rises after you start paying. One man was told Tk 4 to 4.5 lakh by a man from the next village [YT0007]. After about Tk 5 lakh he was told to pay more or lose it all [YT0009]. In the end he paid Tk 6,45,000, then had to say on video that it was Tk 78,990 [YT0010, YT0011].
+
+**What they found.**
+
+- The job can change. One man was promised packing work and given other work [YT0017].
+- A "free" room can cost RM50 to 60 a month [YT0015].
+- Don't count on a cashier's job. Work-pass holders may not do customer-facing work [L0054], and a supermarket worker says Immigration stopped it there [YT0055].
+- If too many men come, there is no overtime, as one new worker found in 2023 [YT0026].
+- Many workers go five to seven months without pay, says a man 15 years in Malaysia [YT0029].
+
+**Pay and hours.** The basic is RM1,700 for almost every job, so overtime makes the difference [Z0137].
+
+- **Supermarket:** 11.5 hours of work a day, 4 of them overtime, for RM2,800 to 2,900 a month. He buys his own food [YT0050, YT0051, YT0052].
+- **Restaurant:** about RM2,500 with overtime, and food is free, a presenter was told [YT0040, YT0041].
+- **Factory:** one 2024 payslip shows about 343 hours in a month for RM2,551 [YT0022, YT0023, YT0024, YT0025]. By law he looks RM200 to 500 short (our sum). Check yours: see What the job pays: a correct payslip.
+
+Two workers say they send home Tk 50,000 or a little more a month [YT0020, YT0056]. One says it is better not to come than to pay Tk 5 to 6 lakh [YT0018]. The other, who makes videos, says come.
+
+**Two sums, each with a Tk 7 lakh debt.** RM1 is Tk 30.6 [YI0024]. Interest here is 24% a year, the most a microcredit NGO may charge [YI0021].
+
+- **Goes well:** RM1,700 plus 2 hours' overtime on 26 days (our guess) is about RM2,337. Take off RM46 for EPF and SOCSO, RM55 for the room and RM550 to live on [I0014, M0170, YT0015, YT0056]. About Tk 51,600 a month is left, if the employer pays the renewal. The debt takes 14 months, or 16 with interest, if your family gets nothing. If they need Tk 20,000 a month (our guess), it takes 22 months, or 30 with interest.
+- **Goes badly:** three months with no work (our guess), eating on borrowed money. Then basic pay only, and you pay RM3,200 a year to renew the pass [YG0001]. About Tk 24,000 a month is left. The debt takes almost three years, or over four and a half with interest, and your family gets nothing.
+
+**What decides it.** We think it is two things: the price, and whether the company named on your visa has enough work for you. Most men here who are doing all right work for that company. But a good company can't fix a bad price: the man who paid Tk 6,45,000 got the right job and still owed money after 20 months [YT0012, YT0016]. This rests on a few men, and on other cases (see Which employer).
+
+**Before you pay**
+
+1. Get the agency's name and RL number, and check both (Step 1, item 4). If the broker won't say, stop.
+2. Ask which company will be on your visa, and whether you will work at its own site. Don't buy a free visa: working for anyone but the company on your pass breaks it [W0052, K0025].
+3. Speak to someone who works there now. How much overtime last month? What is cut from pay? Who paid your last renewal? The employer should [L0068].
+4. Pay nothing, and don't hand over your passport, until you have seen the visa approval (VDR) papers for your job [Z0161, D0008]. One 2025 permission letter let the agency take money only once the visa and flight were confirmed [W0028]. Pay only into the agency's own bank account, never in cash, and keep every receipt [B0003].
+5. If the price is above Tk 1,54,000, don't pay. It is over the announced maximum [YT0002].
+
+**If you have already paid or already gone**
+
+- **Paid and not sent:** see If an agency or broker takes your money.
+- **No job or no pay:** go to the High Commission and the Labour Office (see [After you arrive, item 1](#after-you-arrive-item-1); see If you aren't paid).
+- **No valid pass:** some people can go home for RM520 plus the ticket (see Going home without valid papers) [L0120, L0123]. If your employer reported you as run away, you are blacklisted and appear not to qualify [L0060, H0008]. Nor do you if you registered in an earlier programme and stayed [H0008].
+- **If you are caught:** it is usually three months' jail and RM3,100, says a presenter who talks to returned men [YT0037]. Some are fined RM10,000, and those who can't pay stay longer [YT0081, YT0082].
+- **Prepare for an arrest:** learn by heart your passport number and the phone number of someone in Malaysia. Leave copies of your papers with them [YT0064]. One man showed copies of his permit and was still held about two weeks, until his boss came with his papers [YT0068, YT0069, YT0070]. Another had nothing to prove he was Bangladeshi and was held nine months on a three-month sentence, the presenter says [YT0038] (see If you are detained).
+
+> **Need to know**
+> - Has any private agency sent workers yet, and what did they pay?
+> - In the 2026 contracts, who pays the yearly renewal in practice?
+> - What has happened to those stranded on 31 May 2024 who got neither a refund nor a flight?
+
 ## Visas not open to Bangladeshis
 
 - **Visa-free visit:** Bangladeshis need a visa [V0001, V0002]
@@ -700,18 +754,17 @@ The PLKS is valid 12 months at a time and renewed by the employer [W0048, L0044]
 How the job order passes from the employer through the agencies to you is in Background (see How a job reaches you, and who takes a cut); the order of events is under Step 1, "How long".
 
 > **Need to know**
-> - What is the most a private agency may take from a worker since the October 2026 reopening [G0009, G0010]?
 > - Does the employer still pay the worker's airfare?
-> - What terms will the new MoU due on 31 December set?
+> - What terms will the new agreement, aimed for by the end of March 2027, set [YT0076]?
 
 ### Who pays what
 
 **On paper the employer pays almost everything; in practice workers have paid lakhs.**
 
-**The employer** pays the levy, the visa, the pass and a deposit [W0054]. Under the Bangladesh-Malaysia MoU (valid to 31 December 2026) the employer also pays all Malaysian-side costs, including your airfare both ways, and BMET clears you only once that is ensured (Step 6, item 4) [W0028, R0009, Z0156, W0036]. What the new MoU will set from 1 January 2027 is not known, and whether zero-cost BOESL workers pay their own airfare is disputed (see Status) [Z0156, YD0008].
+**The employer** pays the levy, the visa, the pass and a deposit [W0054]. Under the 2021 Bangladesh-Malaysia agreement the employer also pays all Malaysian-side costs, including your airfare both ways, and BMET clears you only once that is ensured (Step 6, item 4) [W0028, R0009, W0036]. That agreement expires on 18 December 2026; both sides agreed a protocol to extend it by a year, which was still to be signed on 13 December (see Status) [YT0072, YT0073, YT0077]. What the new agreement will set is not known, and whether zero-cost BOESL workers pay their own airfare is disputed (see Status) [YT0076, YD0008].
 
 > **Need to know**
-> - Was a new MoU signed on 31 December 2026, and does it keep the rule that the employer pays all Malaysian-side costs?
+> - Was the protocol extending the 2021 agreement signed, and will the new agreement keep the rule that the employer pays all Malaysian-side costs [YT0073]?
 
 **The worker** pays the Bangladesh-side fees, each in the step that owns it [R0008]:
 
@@ -981,7 +1034,7 @@ These times are the fastest possible, not promises; delays raise the price (see 
 
 **Before paying:**
 
-- **Know what you should pay.** On 15 November 2026 the minister told parliament the cost of sending a worker had been fixed at Tk 1,54,000; which notice sets it, and whether it binds private agencies, is not yet published (see The cap; What people really pay) [MP0459]. The old cap was not followed [G0012]. The 2022 cap covered everything the worker pays in Bangladesh (passport, medical, registration, welfare fee, insurance, smart card, pre-departure training, clothing, agency service charge and other costs); the employer paid the security deposit, pass, insurance and air tickets [R0008, R0009]. Your job's permission letter states its maximum, in some letters nothing [W0026, W0034]. The agency must display in writing at its office the migration cost fixed for your destination and the monthly wage [YB0003]; compare both with your permission letter (Step 1, item 6).
+- **Know what you should pay.** In mid-November 2026 the minister announced Tk 1,54,000, reported as the most a worker should pay a private agency; the order that sets it and what it covers haven't been found (see The cap; What people really pay) [YT0002, MP0459]. The old cap was not followed [G0012]. The 2022 cap covered everything the worker pays in Bangladesh (passport, medical, registration, welfare fee, insurance, smart card, pre-departure training, clothing, agency service charge and other costs); the employer paid the security deposit, pass, insurance and air tickets [R0008, R0009]. Your job's permission letter states its maximum, in some letters nothing [W0026, W0034]. The agency must display in writing at its office the migration cost fixed for your destination and the monthly wage [YB0003]; compare both with your permission letter (Step 1, item 6).
 - **Pay only by cheque, bank draft or pay order into the agency's own bank account, and keep every receipt** [W0028, B0003]. Agencies and middlemen have started collecting passports from people who want to go [G0011]; on 10 September 2026 a BMET mobile court sealed Triple A Overseas (RL-2630), fined it Tk 50,000 and seized passports it had collected with promises of Malaysian visas [A0043]; the expatriates' welfare secretary said on 16 September that three boxes of passports were seized [MP0433]. The Ministry has warned against paying anything before the Malaysia process is finalised, or handing over a passport or money without confirming approval [A0031, Z0161].
 - **If a local broker brings you the job.** An agency may use only a sub-agent registered with BMET, and must list its registered sub-agents on its own website [YB0001, YB0002]. A registered sub-agent has an office with a signboard showing his name, registration number and date and the agency's name and licence number, and his BMET registration certificate on display inside [YB0005, YB0006]. The agency and the sub-agent are both liable for what he does, and a worker cheated by a sub-agent is compensated from the Tk 3 lakh security he lodges with the agency [YB0004, YB0007].
 
@@ -3461,7 +3514,7 @@ You'll need [L0183]:
 
 ### Step 2: Buy a ticket home
 
-You'll need: your passport or Travel Permit, and the fare.
+You'll need: your passport or Travel Permit, and the fare, RM600 to 700 in December 2026 by the Ministry secretary's account [YT0075].
 
 1. Buy a confirmed ticket to Bangladesh dated 5 to 14 days after the day you go to Immigration [L0116, H0002, T0007].
 2. **Check it is real** on the airline's website with the six-character PNR (booking reference) and your last name; on Biman, "Manage Booking" [T0035].
@@ -3469,7 +3522,6 @@ You'll need: your passport or Travel Permit, and the fare.
 
 > **Need to know**
 > - Where can a worker buy the ticket home safely?
-> - What is the usual fare from Malaysia to Bangladesh?
 > - Does Immigration accept a ticket whose date was changed?
 
 ### Step 3: Go to Immigration
@@ -3535,7 +3587,7 @@ PRM is run by Immigration alone, with no agents; don't pay any broker or anyone 
 
 ### If you are detained
 
-With a valid passport a detainee needs only a ticket, and the depot takes them to the airport and clears them [L0017]. Without a passport, the camp sends the Travel Permit application and the High Commission issues the Travel Permit to the camp [L0017]. High Commission officers visit prisons as well as detention camps [H0023]. For family contact with a detainee, see [What can get you jailed or deported, After arrest](#after-arrest).
+With a valid passport a detainee needs only a ticket, and the depot takes them to the airport and clears them [L0017]. A Bangladeshi caught at work said copies of his permit and passport didn't get him out; he was held about two weeks, until his company boss came with his papers [YT0068, YT0069, YT0070]. If the pass is valid, the family should tell the employer at once. Anyone at risk should learn by heart a passport number and the phone number of someone in Malaysia: without them, a three-month sentence can last many months longer, say presenters who talk to returned men [YT0062, YT0038, YT0039]. Without a passport, the camp sends the Travel Permit application and the High Commission issues the Travel Permit to the camp [L0017]. High Commission officers visit prisons as well as detention camps [H0023]. For family contact with a detainee, see [What can get you jailed or deported, After arrest](#after-arrest).
 
 > **Need to know**
 > - How does family visit a detainee in an Immigration depot?

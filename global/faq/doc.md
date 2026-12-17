@@ -15,7 +15,7 @@ As of November 2026:
 - **Jordan:** open for garment factories and for women in domestic work, closed to new recruits in most other jobs since 1 June 2026 [F0023, F0175].
 - **Italy:** only through an employer in Italy who names you under the yearly quota; about 10,000 Bangladeshis got work visas in 2025 [F0176, F0177].
 - **The UAE:** don't pay for an ordinary job now. Work and visit visas for Bangladeshis have been restricted since July 2024, with no published ban, and clearances have almost stopped: 4,442 in September 2026, 120 in November and 23 from 1 to 16 December [F0178, F0179, WO0001, WO0002, WO0003].
-- **Malaysia:** a restart was announced on 15 October 2026, but the medical tests it needs had not been approved by 4 November 2026 [F0180, F0181].
+- **Malaysia:** reopening. The restart was announced on 15 October 2026, medical tests began in November, and the first 103 workers, sent free by the government agency BOESL, landed on 27 November [F0180, MY0001, MY0002]. The most a private agency may charge is reported as Tk 1,54,000 [MY0003]. The agreement between the two countries expires on 18 December 2026; a one-year extension was agreed but not yet signed on 13 December [MY0004, MY0005].
 - **Oman:** new visas for Bangladeshis suspended since 31 October 2023, apart from a few categories [F0182, F0183, F0184]. Bangladesh is clearing a few hundred people a month again: 441 in November 2026 and 564 from 1 to 16 December, 197 of them fishermen [WO0007, WO0006, WO0008]. Don't pay anyone who says Oman is open.
 - **Kyrgyzstan:** BMET cleared only 11 workers from January to 9 November 2026 [F0185].
 - **Cambodia:** BMET cleared none in October 2026, and the Ministry told BMET not to clear workers for 12 countries, Cambodia among them, without its own approval [F0186, F0187].
@@ -728,7 +728,7 @@ In the UAE an employer can cancel a visa online without the worker knowing [F016
 
 ### "Malaysia has opened again."
 
-In early September 2026 the Ministry warned that the process of sending workers to Malaysia was not final, that it would be announced by notice, and that no one should pay anyone before then [MB0076, MB0077]. Recruitment was announced on 15 October 2026, but on 4 November 2026 the minister said the medical tests it needs had not yet been approved [F0180, F0181]. BOESL ran its own call for 112 DHL jobs (see Can I go through the government agency, BOESL?) [F0043].
+In early September 2026 the Ministry warned that the process of sending workers to Malaysia was not final, that it would be announced by notice, and that no one should pay anyone before then [MB0076, MB0077]. Recruitment was announced on 15 October 2026, and medical tests began in November [F0180, MY0001]. The first workers to land, on 27 November, went free through BOESL [MY0002]. Through a private agency the most you should pay is reported as Tk 1,54,000 [MY0003]. Pay nothing until you have seen the visa approval papers for your own job (see "What people who went say" in the Malaysia doc). BOESL ran its own call for 112 DHL jobs (see Can I go through the government agency, BOESL?) [F0043].
 
 ### "Oman is opening soon."
 
