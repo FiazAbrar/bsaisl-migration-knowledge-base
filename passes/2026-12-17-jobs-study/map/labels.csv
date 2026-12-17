@@ -1,0 +1,1657 @@
+label,group,sure,why
+Worker,Label does not say the work,yes,what the work is isn't stated
+Construction Worker,Building labour,yes,"building site, no trade named"
+Labour,Label does not say the work,yes,what the work is isn't stated
+Loading Unloading Labour,Loading and unloading,yes,label says it
+Cleaner,Cleaning,yes,label says it
+Warehouse Worker,"Warehouse, packing and shelves",yes,label says it
+Factory Worker,Factory work,yes,label says it
+House Worker,"House work (cleaning, cooking, children)",yes,label says it
+Driver,Driving,yes,label says it
+House Keeper,"House work (cleaning, cooking, children)",no,"could be a home, a hotel or an office"
+Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Cleaning Labour,Cleaning,yes,label says it
+Accountant,"Accounts, office and clerk work",yes,label says it
+A Builder,Building labour,yes,"building site, no trade named"
+Packaging Worker,"Warehouse, packing and shelves",yes,label says it
+A Casual Worker,Label does not say the work,yes,what the work is isn't stated
+Office and Facility Cleaner,Cleaning,yes,label says it
+House Keeper Female,"House work (cleaning, cooking, children)",yes,label says it
+Mason,"Masonry, tiling and plastering",yes,label says it
+Construction Labour,Building labour,yes,"building site, no trade named"
+Agriculture Labour,Farming and gardening,yes,label says it
+Street Clean Worker,Cleaning,yes,label says it
+Loader,Loading and unloading,yes,label says it
+General Labour,Label does not say the work,yes,what the work is isn't stated
+Private Service,Label does not say the work,no,one word that could be several jobs
+Kitchen Worker,Kitchen help (not cook),yes,label says it
+Supervisor,Supervisors and foremen,yes,label says it
+Cook,Cooking and baking,yes,label says it
+Tailor,Sewing and garment factories,yes,label says it
+Sales Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Manufacturing,Factory work,yes,label says it
+Office and Facility Cleaning Worker,Cleaning,yes,label says it
+Work Team Leader,Label does not say the work,no,one word that could be several jobs
+Servant,"House work (cleaning, cooking, children)",yes,label says it
+Carpenter,Carpentry and furniture,yes,label says it
+Foreman,Supervisors and foremen,yes,label says it
+Waiter,"Waiter, coffee and hotel work",yes,label says it
+Machine Operator,Factory work,no,"a machine, kind not stated"
+Building / Construction Helper,Building labour,yes,"building site, no trade named"
+Electrician,Electrical work,yes,label says it
+Loader Unloader,Loading and unloading,yes,label says it
+Engineer,"Engineers, designers and computer professionals",yes,label says it
+Chef/Cook,Cooking and baking,yes,label says it
+Salesman,Shop and sales work,yes,label says it
+Director,"Managers, directors and owners",no,a title; says nothing about the work
+Garden Clean Worker,Cleaning,yes,Saudi test list puts garden cleaners with cleaners
+Hospital Cleaning Labour,Cleaning,yes,label says it
+Concrete Worker,"Concrete, road, digging and drilling work",yes,label says it
+Cattle Herder,Animals and poultry,yes,label says it
+Representitive,Shop and sales work,no,a broad word; could be almost any trade role
+Crew,Label does not say the work,no,one word that could be several jobs
+Barber,Barber and beauty,yes,label says it
+Marketing Executive,Shop and sales work,no,a broad title
+Machine Operator(Female),Sewing and garment factories,no,"mostly Jordan garment factories, but the label says only ""machine"""
+Painter,Painting,yes,label says it
+Skilled Worker,Label does not say the work,yes,what the work is isn't stated
+Helper,Label does not say the work,yes,what the work is isn't stated
+Farm Worker,Farming and gardening,yes,label says it
+Port Worker,Loading and unloading,no,port work of an unstated kind
+Farmer,Farming and gardening,yes,label says it
+Process maintenance & Construction Worker,Building labour,yes,"building site, no trade named"
+Operator,Label does not say the work,no,one word that could be several jobs
+Plumber,Plumbing and pipes,yes,label says it
+Steel Fixer,Steel fixing and scaffolding,yes,label says it
+Sewing Operator(Female),Sewing and garment factories,yes,label says it
+Technician,Label does not say the work,no,one word that could be several jobs
+Crane Operator,"Crane, digger and forklift operating",yes,label says it
+Vehicle Clearer,Car wash and fuel pump,yes,label says it
+Water tank cleaning worker,Cleaning,yes,label says it
+Agent,Shop and sales work,no,a broad word; could be almost any trade role
+Planter,Farming and gardening,yes,label says it
+Embroidery/Tailor,Sewing and garment factories,yes,label says it
+ANY JOB,Label does not say the work,yes,what the work is isn't stated
+Shepherd,Animals and poultry,yes,label says it
+Purchaser,Shop and sales work,no,a broad word; could be almost any trade role
+Project Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Maker,Label does not say the work,no,one word that could be several jobs
+Welder/Fabricator,Welding,yes,label says it
+Workshop Worker,Machine upkeep and technical work,no,"workshop could be for cars, metal or machines"
+Civil Engineer,"Engineers, designers and computer professionals",yes,label says it
+Marketing Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Welding,Welding,yes,label says it
+Packing Technician,"Warehouse, packing and shelves",yes,label says it
+Assistant Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Resturant Crew,"Waiter, coffee and hotel work",no,restaurant work of an unstated kind
+Black Smith,Metal and shipyard work (not welding),yes,label says it
+Plantation Worker,Farming and gardening,yes,label says it
+Garments Worker,Sewing and garment factories,yes,label says it
+Domestic Worker,"House work (cleaning, cooking, children)",yes,label says it
+Private Driver,Driving,yes,label says it
+Consultant,"Engineers, designers and computer professionals",no,a title; says little about the work
+Process Operator(Amonia),Factory work,no,"a machine, kind not stated"
+Building Labour,Building labour,yes,"building site, no trade named"
+Loaders,Loading and unloading,yes,label says it
+Clerk,"Accounts, office and clerk work",yes,label says it
+Sales Representative,Shop and sales work,yes,label says it
+Service Assistant,Label does not say the work,no,one word that could be several jobs
+Cook/Chef,Cooking and baking,yes,label says it
+Housekeeping Attendant,"Waiter, coffee and hotel work",yes,label says it
+Mechanics,Vehicle repair,no,"label may mean machines, not vehicles"
+Fitter,Machine upkeep and technical work,no,"technical, trade not clear"
+Restaurant Labour,"Waiter, coffee and hotel work",no,restaurant work of an unstated kind
+Drafts Man,"Engineers, designers and computer professionals",yes,label says it
+Auto Labour,Label does not say the work,no,one word that could be several jobs
+Nurse,"Doctors, nurses and health staff",yes,label says it
+Cashier,Shop and sales work,yes,label says it
+Washer,Laundry and ironing,yes,label says it
+General/SemiSkill,Label does not say the work,yes,what the work is isn't stated
+Cleaning Labour(Female),Cleaning,yes,label says it
+Shuttering Carpenter,Carpentry and furniture,yes,label says it
+Fast Food Prepared,Cooking and baking,yes,label says it
+Food Server,"Waiter, coffee and hotel work",yes,label says it
+Guard,Guarding,yes,label says it
+Laundry Man,Laundry and ironing,yes,label says it
+Aircraft cleaner,Cleaning,yes,label says it
+Landscaping worker,Farming and gardening,yes,label says it
+House Boy,"House work (cleaning, cooking, children)",yes,label says it
+Messenger,"Accounts, office and clerk work",yes,label says it
+Smith / Black Smith,Metal and shipyard work (not welding),yes,label says it
+Packer,"Warehouse, packing and shelves",yes,label says it
+Kitchen Tools Cleaner,Kitchen help (not cook),yes,label says it
+Civil Supervisor,Supervisors and foremen,yes,label says it
+Public Area Cleaner,Cleaning,yes,label says it
+Maintenance Technicians,Machine upkeep and technical work,no,"technical, trade not clear"
+Office Assistant,"Accounts, office and clerk work",yes,label says it
+Process Technician,Factory work,no,"a machine, kind not stated"
+Compactor/Roller Driver,"Crane, digger and forklift operating",no,"roller, or a rubbish truck that presses waste"
+Cleaning Labour (Female),Cleaning,yes,label says it
+Mason (Bricks),"Masonry, tiling and plastering",yes,label says it
+Common Labour,Label does not say the work,yes,what the work is isn't stated
+Tile Cleaning worker,Cleaning,yes,label says it
+Surveyor,"Engineers, designers and computer professionals",yes,label says it
+Mechanical Engineer,"Engineers, designers and computer professionals",yes,label says it
+Project Coordinator,"Managers, directors and owners",no,a title; says nothing about the work
+Auditor,"Accounts, office and clerk work",yes,label says it
+Swing Line Checker,Sewing and garment factories,yes,label says it
+Fisherman,Fishing and ships' crew,yes,label says it
+Carpenter (A Grade),Carpentry and furniture,yes,label says it
+Store Keeper,"Warehouse, packing and shelves",yes,label says it
+All Round Foreman,Supervisors and foremen,yes,label says it
+Executive,"Managers, directors and owners",no,a title; says nothing about the work
+Gas Pump Attendant,Car wash and fuel pump,yes,label says it
+Hotel Housekeeper,"Waiter, coffee and hotel work",yes,label says it
+Product sorter,"Warehouse, packing and shelves",yes,label says it
+Barista,"Waiter, coffee and hotel work",yes,label says it
+Electrical Engineer,"Engineers, designers and computer professionals",yes,label says it
+Administrator,"Managers, directors and owners",no,a title; says nothing about the work
+Scaffolder Grade-A,Steel fixing and scaffolding,yes,label says it
+Coordinator,"Managers, directors and owners",no,a title; says nothing about the work
+Gardener,Farming and gardening,yes,label says it
+Coffee Maker,"Waiter, coffee and hotel work",yes,label says it
+Designer,"Engineers, designers and computer professionals",yes,label says it
+Car Driver,Driving,yes,label says it
+Delivery Man,Delivery by motorbike or on foot,yes,label says it
+Office and Platform Cleaner (Female),Cleaning,yes,label says it
+Plantation Workder,Farming and gardening,yes,label says it
+Car Cleaner,Car wash and fuel pump,yes,label says it
+Shelf Packer,"Warehouse, packing and shelves",yes,label says it
+Sewing Equipment Operator,Sewing and garment factories,yes,label says it
+Heavy Truck Driver,Driving,yes,label says it
+Maintenance Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Security Guard,Guarding,yes,label says it
+Administrative Officer,"Managers, directors and owners",no,a title; says nothing about the work
+Dry Cleaner,Laundry and ironing,yes,label says it
+General/Unskilled Workers,Label does not say the work,yes,what the work is isn't stated
+Cargo Handler,Loading and unloading,yes,label says it
+Vendor,Shop and sales work,yes,label says it
+Shelf Filler,"Warehouse, packing and shelves",yes,label says it
+Support Woker,Label does not say the work,yes,what the work is isn't stated
+Assistant Mason,"Masonry, tiling and plastering",yes,label says it
+Shelving Worker,"Warehouse, packing and shelves",yes,label says it
+Butcher,"Meat, fish and food processing",yes,label says it
+Wood Worker,Carpentry and furniture,yes,label says it
+Pipe Fitter,Plumbing and pipes,yes,label says it
+General Labour (Junior),Label does not say the work,yes,what the work is isn't stated
+Assistant Carpenter,Carpentry and furniture,yes,label says it
+Delivery Bike Ryders,Delivery by motorbike or on foot,yes,label says it
+Security Services,Guarding,yes,label says it
+Receptionist,"Accounts, office and clerk work",yes,label says it
+Production Harvesting and Post Harvesting,Farming and gardening,yes,label says it
+Architect Labour,Building labour,yes,"building site, no trade named"
+Officer,"Accounts, office and clerk work",yes,label says it
+Pest Control,Cleaning,yes,label says it
+BARBENDER,Steel fixing and scaffolding,yes,label says it
+Plasterer,"Masonry, tiling and plastering",yes,label says it
+Kitchen Steward,Kitchen help (not cook),yes,label says it
+Scaffolding Labour,Steel fixing and scaffolding,yes,label says it
+Kitchen Assistant,Kitchen help (not cook),yes,label says it
+Barbar,Barber and beauty,yes,label says it
+Welder Grade-A,Welding,yes,label says it
+Quality Controller,Supervisors and foremen,no,checking work; trade not stated
+Partner,Label does not say the work,no,one word that could be several jobs
+CleanerFemale,Cleaning,yes,label says it
+Brick Worker,"Masonry, tiling and plastering",yes,label says it
+Petrol Filling Labor,Car wash and fuel pump,yes,label says it
+Tiles Worker,"Masonry, tiling and plastering",yes,label says it
+Baker,Cooking and baking,yes,label says it
+Building Painter,Painting,yes,label says it
+Tiler,"Masonry, tiling and plastering",yes,label says it
+Manufacturing Officer,"Accounts, office and clerk work",yes,label says it
+CONSTRUCTION WORKER,Building labour,yes,"building site, no trade named"
+Green space worker,Farming and gardening,yes,label says it
+Plaster,"Masonry, tiling and plastering",yes,label says it
+Sponsor,Label does not say the work,no,one word that could be several jobs
+House Keeping Attendent,"Waiter, coffee and hotel work",yes,label says it
+Poultry Man,Animals and poultry,yes,label says it
+Cow Boy,Animals and poultry,yes,label says it
+LD Driver,Driving,yes,label says it
+Asst. Auto Labour,Label does not say the work,no,one word that could be several jobs
+Machine Operator-Landscape,Farming and gardening,yes,label says it
+Heavy Driver,Driving,yes,label says it
+Vehicle Polishing Worker,Car wash and fuel pump,yes,label says it
+Animal Farm Worker,Animals and poultry,yes,label says it
+AC Technicain,AC and refrigeration,yes,label says it
+Janitor,Cleaning,yes,label says it
+Cleaning Supervisor,Supervisors and foremen,yes,label says it
+Tiles Fixer,"Masonry, tiling and plastering",yes,label says it
+Seamstress,Sewing and garment factories,yes,label says it
+Office Boy,"Accounts, office and clerk work",yes,label says it
+Siler Assistant,Label does not say the work,no,one word that could be several jobs
+Loader In A Packaging Section,Loading and unloading,yes,label says it
+Garbage Truck Driver,Driving,yes,label says it
+Food & Beverage Counter Server,"Waiter, coffee and hotel work",yes,label says it
+Bus Driver,Driving,yes,label says it
+GENERAL WORKER,Label does not say the work,yes,what the work is isn't stated
+Labour (Junior),Label does not say the work,yes,what the work is isn't stated
+Assistant Store Keeper,"Warehouse, packing and shelves",yes,label says it
+Executive Chef,Cooking and baking,yes,label says it
+Road Maintanence Labour,"Concrete, road, digging and drilling work",yes,label says it
+Seaman,Fishing and ships' crew,yes,label says it
+House Farmer,Farming and gardening,yes,label says it
+Financial Controller,"Accounts, office and clerk work",yes,label says it
+Mining and Quarrying,"Concrete, road, digging and drilling work",yes,label says it
+Car Painter,Vehicle repair,yes,label says it
+Assistant Cook,Cooking and baking,yes,label says it
+Production Manager,"Managers, directors and owners",no,a title; says nothing about the work
+AC Engineer,"Engineers, designers and computer professionals",yes,label says it
+Production Worker,Factory work,yes,label says it
+Commis Waiter/Waitress,"Waiter, coffee and hotel work",yes,label says it
+Mig Welder 3g,Welding,yes,label says it
+Marine Engineer,Fishing and ships' crew,yes,label says it
+Washing Worker,Laundry and ironing,yes,label says it
+Drilling Worker,"Concrete, road, digging and drilling work",yes,label says it
+Workshop Labour,Machine upkeep and technical work,no,"workshop could be for cars, metal or machines"
+Female Labour,Label does not say the work,yes,what the work is isn't stated
+Gas Worker,Car wash and fuel pump,no,could be fuel or piped gas
+Hotel boy,"Waiter, coffee and hotel work",yes,label says it
+Welder & Flame Cutter,Welding,yes,label says it
+Diabled Persons-Care Assistant,"Caring for old, sick or young people",yes,label says it
+Fiber Assembling and Bundling Worker,"Warehouse, packing and shelves",no,"product line work, stacking or making unclear"
+Pickup Truck Driver,Driving,yes,label says it
+Transport Car Worker,Loading and unloading,no,port work of an unstated kind
+Concrete Foreman,Supervisors and foremen,yes,label says it
+Landcsaping Technician,Farming and gardening,yes,label says it
+Sweet Maker,Cooking and baking,yes,label says it
+Poultry and bird farm worker,Animals and poultry,yes,label says it
+1st Commis(Kitchen),Cooking and baking,yes,label says it
+Electrical and Electronic Engineer,"Engineers, designers and computer professionals",yes,label says it
+Auto Mechanic,Vehicle repair,yes,label says it
+Representative,Shop and sales work,no,a broad word; could be almost any trade role
+General Clean Worker Male,Cleaning,yes,label says it
+Food Processing And Preservation,"Meat, fish and food processing",yes,label says it
+Business,Label does not say the work,no,one word that could be several jobs
+Arabic Cook,Cooking and baking,yes,label says it
+Coffee or Tea Maker,"Waiter, coffee and hotel work",yes,label says it
+Paper Container and Corrugated Cardboard Box Manufacturing Work,Factory work,yes,label says it
+Graves Worker,Cleaning,no,grave digging or cemetery upkeep
+Architect,"Engineers, designers and computer professionals",yes,label says it
+Pipe Fitting Labour,Plumbing and pipes,yes,label says it
+Computer Programmer/Software Developer,"Engineers, designers and computer professionals",yes,label says it
+Electrical Drafts Man,"Engineers, designers and computer professionals",yes,label says it
+Grocer,Shop and sales work,yes,label says it
+Account Manager,"Accounts, office and clerk work",yes,label says it
+Construction Worker- Cum-Driver,Driving,no,building work and driving together
+Auto Electrician,Vehicle repair,yes,label says it
+Carrier,Label does not say the work,no,one word that could be several jobs
+Web Designer/Developer,"Engineers, designers and computer professionals",yes,label says it
+Marketing Specialist,Shop and sales work,yes,label says it
+Assistant Electrician,Electrical work,yes,label says it
+Welder Assistant,Welding,yes,label says it
+Assembler,Label does not say the work,no,one word that could be several jobs
+Cutter,Label does not say the work,no,one word that could be several jobs
+Translator,"Accounts, office and clerk work",yes,label says it
+AGRICULTURAL WORKER,Farming and gardening,yes,label says it
+Financial Analyzer,"Accounts, office and clerk work",yes,label says it
+Construction Bricklayer,"Masonry, tiling and plastering",yes,label says it
+Duct Foreman,Supervisors and foremen,yes,label says it
+Reinforcing,Steel fixing and scaffolding,yes,label says it
+Car Washing and Painting,Car wash and fuel pump,yes,label says it
+Tamer,Label does not say the work,no,one word that could be several jobs
+Workshop Labor,Machine upkeep and technical work,no,"workshop could be for cars, metal or machines"
+Operation Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Excavator Operator,"Crane, digger and forklift operating",yes,label says it
+Iron man,Metal and shipyard work (not welding),no,could mean metal or ironing clothes
+CO@ Welding,Welding,yes,label says it
+Porter,Loading and unloading,yes,label says it
+SUPERVISOR & GENERAL FOREMAN,Supervisors and foremen,yes,label says it
+Frameworker,Carpentry and furniture,yes,label says it
+Diesel Mechanic,Vehicle repair,yes,label says it
+Aircraft Loader,Loading and unloading,yes,label says it
+"Charge Hand Tile Setter,Marble layer",Supervisors and foremen,yes,label says it
+Business Executive,"Managers, directors and owners",no,a title; says nothing about the work
+Installer,Label does not say the work,no,one word that could be several jobs
+Product Coordinator,"Managers, directors and owners",no,a title; says nothing about the work
+Typist,"Accounts, office and clerk work",yes,label says it
+Handler Cargo,Loading and unloading,yes,label says it
+House Cook,"House work (cleaning, cooking, children)",yes,label says it
+FARM LABOURER,Farming and gardening,yes,label says it
+Fish Cutter,"Meat, fish and food processing",yes,label says it
+Sewer,Sewing and garment factories,yes,label says it
+Quantity Surveyor,"Engineers, designers and computer professionals",yes,label says it
+Steel Worker,Steel fixing and scaffolding,yes,label says it
+Ceramic Mason,"Masonry, tiling and plastering",yes,label says it
+Pipe Welder,Welding,yes,label says it
+Dock worker,Loading and unloading,yes,label says it
+Concreter,"Concrete, road, digging and drilling work",yes,label says it
+Expert,Label does not say the work,yes,what the work is isn't stated
+Bakery product stacker,"Warehouse, packing and shelves",yes,label says it
+Mechanic Assistant,Vehicle repair,no,"label may mean machines, not vehicles"
+CEO,"Managers, directors and owners",no,a title; says nothing about the work
+Disabled Persons-Care Assistant,"Caring for old, sick or young people",yes,label says it
+Production Operator,Factory work,yes,label says it
+Embroidery Labour,Sewing and garment factories,yes,label says it
+Telecom Technician,"Phone, electronics and telecom repair",no,"telecom lines or equipment, not shop repair"
+A/C and Refrigerator Electrician,AC and refrigeration,yes,label says it
+Confectioner,Cooking and baking,yes,label says it
+Dish Cleaner,Kitchen help (not cook),yes,label says it
+Scaffolder,Steel fixing and scaffolding,yes,label says it
+Rider,Driving,no,could be a driver or a car attendant
+Chemical Food Maker,"Meat, fish and food processing",yes,label says it
+Presser General,Laundry and ironing,yes,label says it
+Vehicle Cleaner,Car wash and fuel pump,yes,label says it
+Repairer,"Phone, electronics and telecom repair",no,could be repairing anything
+Coiling machine operator,Factory work,no,"a machine, kind not stated"
+Dry Clean Worker,Laundry and ironing,yes,label says it
+Generator Labour,Machine upkeep and technical work,no,"technical, trade not clear"
+Waitress,"Waiter, coffee and hotel work",yes,label says it
+Oil and Gas Well Linking Worker,"Concrete, road, digging and drilling work",yes,label says it
+AC Technician Central,AC and refrigeration,yes,label says it
+Water Treatment Operator,Machine upkeep and technical work,no,"technical, trade not clear"
+Bar Man,"Waiter, coffee and hotel work",yes,label says it
+Buruh binaan,Building labour,yes,"building site, no trade named"
+Air Conditioning Technician,AC and refrigeration,yes,label says it
+Camel men,Animals and poultry,yes,label says it
+Plumber & Pipe Fitter,Plumbing and pipes,yes,label says it
+Unique occupation worker,Label does not say the work,yes,what the work is isn't stated
+Baby Sitter,"Caring for old, sick or young people",yes,label says it
+General Attendant,Label does not say the work,yes,what the work is isn't stated
+Process equipment adjuster,Machine upkeep and technical work,no,"technical, trade not clear"
+Marine Fitter,Metal and shipyard work (not welding),yes,label says it
+Blaster Painter,Painting,no,spraying could be paint or blasting
+coastal worker,Loading and unloading,no,port work of an unstated kind
+Layer Man,Label does not say the work,no,one word that could be several jobs
+Muncitor necalificat in silvicultura(unskilled forestry worker),Farming and gardening,yes,label says it
+Upholsterer,Carpentry and furniture,yes,label says it
+Store and yarn manager,"Warehouse, packing and shelves",yes,label says it
+Nurse(Female),"Doctors, nurses and health staff",yes,label says it
+Shopkeeper,Shop and sales work,yes,label says it
+Customer Service,Shop and sales work,yes,label says it
+Field Cropping Vegetable Work,Farming and gardening,yes,label says it
+Housemaid,"House work (cleaning, cooking, children)",yes,label says it
+General Supervisor,Supervisors and foremen,yes,label says it
+Hairdresser,Barber and beauty,yes,label says it
+Waters,Label does not say the work,no,one word that could be several jobs
+Automobile Mechanic/Technician,Vehicle repair,yes,label says it
+Reclamation Worker,"Concrete, road, digging and drilling work",yes,label says it
+General Assistant,Label does not say the work,yes,what the work is isn't stated
+Joiner,Carpentry and furniture,yes,label says it
+Insulator,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Mechanical Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+CEMENTER,"Masonry, tiling and plastering",yes,label says it
+Concrete Labour,"Concrete, road, digging and drilling work",yes,label says it
+Finisher,Label does not say the work,no,one word that could be several jobs
+Structural Steel Worker,Steel fixing and scaffolding,yes,label says it
+Skilled Labour,Label does not say the work,yes,what the work is isn't stated
+Archives Clerk,"Accounts, office and clerk work",yes,label says it
+Assistant Plumber,Plumbing and pipes,yes,label says it
+Computer Engineer,"Engineers, designers and computer professionals",yes,label says it
+Asst. Technician,Label does not say the work,no,one word that could be several jobs
+Dairy Farm,Animals and poultry,yes,label says it
+Chief Editor,"Managers, directors and owners",no,a title; says nothing about the work
+Finish Carpenter,Carpentry and furniture,yes,label says it
+Agriculture Engineer,"Engineers, designers and computer professionals",yes,label says it
+Furniture Upholsterer,Carpentry and furniture,yes,label says it
+Cook Helper,Kitchen help (not cook),yes,label says it
+Grinder,Label does not say the work,no,one word that could be several jobs
+Forman(Civil),Supervisors and foremen,yes,label says it
+Nursery Labour,Farming and gardening,yes,label says it
+Decoration Labor,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Labour Controller,Supervisors and foremen,yes,label says it
+Wiring Electrician,Electrical work,yes,label says it
+Computer Operator,"Accounts, office and clerk work",yes,label says it
+Hand Pressers,Laundry and ironing,yes,label says it
+Wheelbarrow worker,Loading and unloading,yes,label says it
+Erector,Label does not say the work,no,one word that could be several jobs
+Architectural Labour,Building labour,yes,"building site, no trade named"
+Galvanizer,Metal and shipyard work (not welding),yes,label says it
+Caregiver,"Caring for old, sick or young people",yes,label says it
+Rigger,Steel fixing and scaffolding,yes,label says it
+Electrician / Electrical Technician,Electrical work,yes,label says it
+Interior Designer,"Engineers, designers and computer professionals",yes,label says it
+Metal Press Processing,Metal and shipyard work (not welding),yes,label says it
+Steel Bender,Steel fixing and scaffolding,yes,label says it
+Swing operator,Sewing and garment factories,yes,label says it
+Seller of food products,Shop and sales work,yes,label says it
+Air Host,"Waiter, coffee and hotel work",no,could be cabin crew or a steward
+Meat Processing,"Meat, fish and food processing",yes,label says it
+Secretary,"Accounts, office and clerk work",yes,label says it
+Software Engineer,"Engineers, designers and computer professionals",yes,label says it
+Block Layer,"Masonry, tiling and plastering",yes,label says it
+Tile Mason,"Masonry, tiling and plastering",yes,label says it
+Asst. Plaster Mason,"Masonry, tiling and plastering",yes,label says it
+Excavating Machine Operator,"Crane, digger and forklift operating",yes,label says it
+General Builder,Building labour,yes,"building site, no trade named"
+Decoration Labour,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Formwork,Carpentry and furniture,yes,label says it
+Electracal Power Labor,Electrical work,yes,label says it
+Purchage Assistant,Shop and sales work,no,a broad word; could be almost any trade role
+Spray Painter,Painting,yes,label says it
+Tile Roofing,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Automatic Slitter Operator,Factory work,yes,label says it
+Cooker,Cooking and baking,yes,label says it
+Supervisor(Store),Supervisors and foremen,yes,label says it
+Supervisor (Finishing),Supervisors and foremen,yes,label says it
+Constrcution Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Garments Packer (Male),Sewing and garment factories,yes,label says it
+Sewing Operator,Sewing and garment factories,yes,label says it
+Scarf Folder,Sewing and garment factories,yes,label says it
+LANDSCAPE MAINTENANCE WORKER,Farming and gardening,yes,label says it
+Garments Operator ( Seamstress),Sewing and garment factories,yes,label says it
+Glass Labour,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Graphics And Animation,"Engineers, designers and computer professionals",yes,label says it
+Production Operator (Male),Factory work,yes,label says it
+Tile Fixer (Wall),"Masonry, tiling and plastering",yes,label says it
+Food product loader unloader,Loading and unloading,yes,label says it
+Packing the Shelves Worker,"Warehouse, packing and shelves",yes,label says it
+Project Engineer,"Engineers, designers and computer professionals",yes,label says it
+Electrical Technician,Electrical work,yes,label says it
+STRUCTURAL STEEL & SHIP PAINTER/ BLASTER,Metal and shipyard work (not welding),yes,label says it
+Machine Labour,Factory work,no,"a machine, kind not stated"
+Heavy Vehicle Driver,Driving,yes,label says it
+Steward,"Waiter, coffee and hotel work",yes,label says it
+Mobile Tech,"Phone, electronics and telecom repair",yes,label says it
+Staff,Label does not say the work,yes,what the work is isn't stated
+Care Taker,"House work (cleaning, cooking, children)",no,"could be a home, a hotel or an office"
+House Tailor,Sewing and garment factories,no,"household tailor, or a sewing job in a shop"
+Hotel Boy,"Waiter, coffee and hotel work",yes,label says it
+Auto Painter,Vehicle repair,yes,label says it
+Control Room Engineer,"Engineers, designers and computer professionals",yes,label says it
+Sheet Metal Worker,Metal and shipyard work (not welding),yes,label says it
+ELV. Electric Technician,Electrical work,yes,label says it
+Preparer,Label does not say the work,no,one word that could be several jobs
+Maintenance Supervisor,Supervisors and foremen,yes,label says it
+Ship unloading and rigging worker,Loading and unloading,yes,label says it
+GARDENER,Farming and gardening,yes,label says it
+Fishery Processing,"Meat, fish and food processing",yes,label says it
+Asst. Auto Electrician,Vehicle repair,yes,label says it
+Flexible Package Scaleman,"Warehouse, packing and shelves",no,"product line work, stacking or making unclear"
+Stone cutter,"Masonry, tiling and plastering",yes,label says it
+Waterproof Construction,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Welder 6G(GTAW/SMAW),Welding,yes,label says it
+Green Space Worker,Farming and gardening,yes,label says it
+Juice Maker,"Waiter, coffee and hotel work",yes,label says it
+Maintenance Engineer,"Engineers, designers and computer professionals",yes,label says it
+Cleaner High Level,Cleaning,yes,label says it
+Gold Smith,Metal and shipyard work (not welding),yes,label says it
+Assistant Ductman,AC and refrigeration,yes,label says it
+CONSERVANCY WORKER,Cleaning,yes,label says it
+Mason Helper,"Masonry, tiling and plastering",yes,label says it
+Journalist,Other,yes,label says it
+Stone Mason,"Masonry, tiling and plastering",yes,label says it
+Assistant Supervisor(Construction),Supervisors and foremen,yes,label says it
+System Analyst,"Engineers, designers and computer professionals",yes,label says it
+Labor Services,Label does not say the work,yes,what the work is isn't stated
+Wood Designer,Carpentry and furniture,yes,label says it
+WELDER & FLAME CUTTER,Welding,yes,label says it
+Crop Farming,Farming and gardening,yes,label says it
+Programmer,"Engineers, designers and computer professionals",yes,label says it
+Electrical Main. Labor,Electrical work,yes,label says it
+Duct Man,AC and refrigeration,yes,label says it
+Excavating Work,"Concrete, road, digging and drilling work",yes,label says it
+Construction Technician,Building labour,yes,"building site, no trade named"
+Textile worker,Sewing and garment factories,yes,label says it
+Stractural Fitter,Metal and shipyard work (not welding),yes,label says it
+Garbage Collector,Cleaning,yes,label says it
+MARKETING REPRESNT,Shop and sales work,yes,label says it
+Service Agent,Shop and sales work,no,a broad word; could be almost any trade role
+Heavy Viehcle Driver,Driving,yes,label says it
+Concrete Mixer Man,"Concrete, road, digging and drilling work",yes,label says it
+Electronic Mechanic,"Phone, electronics and telecom repair",yes,label says it
+Heavy Duty Driver,Driving,yes,label says it
+Nurse (Male),"Doctors, nurses and health staff",yes,label says it
+Mason (Roof Insulation),"Masonry, tiling and plastering",yes,label says it
+Asphalting Worker,"Concrete, road, digging and drilling work",yes,label says it
+MARINE TRADES WORKER,Metal and shipyard work (not welding),yes,label says it
+Pipe-Fitter Landscape,Plumbing and pipes,yes,label says it
+Production Supervisor,Supervisors and foremen,yes,label says it
+Behind Cashier,Shop and sales work,yes,label says it
+Software Developer,"Engineers, designers and computer professionals",yes,label says it
+Food Inspector,Supervisors and foremen,yes,label says it
+Electro Mechanical Technician,Electrical work,no,electrical mixed with other work
+Motorcycle Driver,Driving,yes,label says it
+Mason grade 2,"Masonry, tiling and plastering",yes,label says it
+Germents Manufacturing,Sewing and garment factories,yes,label says it
+Room Boy,"Waiter, coffee and hotel work",yes,label says it
+Joiner Carpenters,Carpentry and furniture,yes,label says it
+System Administrator,"Engineers, designers and computer professionals",yes,label says it
+Civil Helpers/Labors,Building labour,yes,"building site, no trade named"
+Site Supervisor,Supervisors and foremen,yes,label says it
+MANUFACTURING INDUSTRY (ELECTRONIC ASSEMBLY WORK),Factory work,yes,label says it
+Air Hostess/Stewards,"Waiter, coffee and hotel work",no,could be cabin crew or a steward
+Sanitation Worker,Cleaning,yes,label says it
+Fabricator,Metal and shipyard work (not welding),yes,label says it
+Asst. Human Resource,"Accounts, office and clerk work",yes,label says it
+Delivery Ryders,Delivery by motorbike or on foot,yes,label says it
+Laboratory Assistant,"Doctors, nurses and health staff",yes,label says it
+Decoration Furniture,Carpentry and furniture,yes,label says it
+Construction Installer,Building labour,yes,"building site, no trade named"
+Rough Carpenter,Carpentry and furniture,yes,label says it
+Quality Checker,Supervisors and foremen,no,checking work; trade not stated
+Market Metal,Shop and sales work,yes,label says it
+Storekeeper Sorter,"Warehouse, packing and shelves",yes,label says it
+FACTORY GENERAL WORKER,Factory work,yes,label says it
+Auto Lubricator And Washing Labour,Car wash and fuel pump,yes,label says it
+Vegetoanimal Production Farmer,Farming and gardening,yes,label says it
+Machinist,Metal and shipyard work (not welding),yes,label says it
+Sailor,Fishing and ships' crew,yes,label says it
+Press Labour,Laundry and ironing,yes,label says it
+Data Entry Operator,"Accounts, office and clerk work",yes,label says it
+Electrician Assistant,Electrical work,yes,label says it
+Building Electrician,Electrical work,yes,label says it
+Floor Man,Label does not say the work,no,one word that could be several jobs
+BUILDING WORKER,Building labour,yes,"building site, no trade named"
+Laundry Attendant,Laundry and ironing,yes,label says it
+Plaster Mason,"Masonry, tiling and plastering",yes,label says it
+Metal Ship Hull Assembler,Metal and shipyard work (not welding),yes,label says it
+Spa Employee,Barber and beauty,yes,label says it
+Buruh Pertanian,Farming and gardening,yes,label says it
+SAWMILL LOADER OPERATOR,Carpentry and furniture,yes,label says it
+Sandwich Maker,Cooking and baking,yes,label says it
+Mechanical Fitter,Machine upkeep and technical work,no,"technical, trade not clear"
+Electrical Foreman,Supervisors and foremen,yes,label says it
+REINFORCING IRON WORKER,Steel fixing and scaffolding,yes,label says it
+Aluminium Frabicator,Metal and shipyard work (not welding),yes,label says it
+Horticulture Supervisor,Supervisors and foremen,yes,label says it
+Collector Scrap,Cleaning,yes,label says it
+Wood Painter,Carpentry and furniture,yes,label says it
+Bee Collector,Animals and poultry,yes,label says it
+Metal Painting Work,Painting,yes,label says it
+"Operator of automatic and semi- automatic lines, machines and installations",Factory work,yes,label says it
+Mason (Mixer),"Masonry, tiling and plastering",yes,label says it
+Carpet Labour,"Other building finishing (roofs, glass, insulation, decoration)",no,laying or making carpet
+Fixer,Label does not say the work,no,one word that could be several jobs
+Production in charge,Supervisors and foremen,yes,label says it
+Drawing machine operator,Factory work,yes,label says it
+Asst. Head Chief,Cooking and baking,yes,label says it
+ASSISTANT,Label does not say the work,yes,what the work is isn't stated
+Stone Man,"Masonry, tiling and plastering",yes,label says it
+Coastal worker foreman,Loading and unloading,no,port work of an unstated kind
+Teacher,Other,yes,label says it
+Electrical Supervisor,Supervisors and foremen,yes,label says it
+Process Control Specialist,"Engineers, designers and computer professionals",yes,label says it
+BRICKLAYER,"Masonry, tiling and plastering",yes,label says it
+Architecture Labour,Building labour,yes,"building site, no trade named"
+Pastry Chief,Cooking and baking,yes,label says it
+Heavy Eqiupment Mechanic,Vehicle repair,no,"label may mean machines, not vehicles"
+Conc Worker,"Concrete, road, digging and drilling work",yes,label says it
+Lawyer,"Accounts, office and clerk work",yes,label says it
+Operation Technician,Factory work,no,"a machine, kind not stated"
+Management Information System,"Engineers, designers and computer professionals",yes,label says it
+Mason (Plaster/Block),"Masonry, tiling and plastering",yes,label says it
+Coiling Machine Operator,Factory work,no,"a machine, kind not stated"
+Digger,"Concrete, road, digging and drilling work",yes,label says it
+Mig Welder Smaw CS,Welding,yes,label says it
+Gas Pipeline Erection Labour,Plumbing and pipes,yes,label says it
+Khadem/Cleaner,Cleaning,yes,label says it
+Window Cleaner,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Car Decoration Labor,Vehicle repair,yes,label says it
+Nursing Care,"Caring for old, sick or young people",yes,label says it
+conservancy worker,Cleaning,yes,label says it
+Pressing,Laundry and ironing,yes,label says it
+Lift & Escalator Installer,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Locksmith,Metal and shipyard work (not welding),yes,label says it
+Artist,Other,yes,label says it
+Construction Machinery,"Crane, digger and forklift operating",yes,label says it
+Floor Tiler,"Masonry, tiling and plastering",yes,label says it
+Sofa Maker,Carpentry and furniture,yes,label says it
+Collector,"Warehouse, packing and shelves",no,"product line work, stacking or making unclear"
+Steel And Reinforced Concrete Structure Fitter,"Concrete, road, digging and drilling work",yes,label says it
+Pastry Maker,Cooking and baking,yes,label says it
+Moulder,Metal and shipyard work (not welding),yes,label says it
+Site Engineer,"Engineers, designers and computer professionals",yes,label says it
+Asst. Ceramic Mason,"Masonry, tiling and plastering",yes,label says it
+Garment Production Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Administrative Supervisor,"Managers, directors and owners",no,a title; says nothing about the work
+Head Waiter,"Waiter, coffee and hotel work",yes,label says it
+Heavy Machinery Operator,"Crane, digger and forklift operating",yes,label says it
+Weaving Tech,Sewing and garment factories,yes,label says it
+Ship Fitter,Metal and shipyard work (not welding),yes,label says it
+Stractural Welder,Welding,yes,label says it
+SHIP GRINDER,Metal and shipyard work (not welding),yes,label says it
+Statistics Specialist,"Engineers, designers and computer professionals",yes,label says it
+Executive Sales,"Managers, directors and owners",no,a title; says nothing about the work
+STEEL REINFORCEMENT WORKER,Steel fixing and scaffolding,yes,label says it
+Offset Printing,Factory work,yes,label says it
+Vehicle Spray Painter,Vehicle repair,yes,label says it
+Mason (Charge Hand),Supervisors and foremen,yes,label says it
+Technical Intern,Label does not say the work,yes,what the work is isn't stated
+Laundress/Washing,Laundry and ironing,yes,label says it
+Panel Beater,Vehicle repair,yes,label says it
+Metal Painter,Painting,yes,label says it
+Hospital Attendant,"Caring for old, sick or young people",no,could be hospital portering
+Equipment Operator,Label does not say the work,no,one word that could be several jobs
+Structural Fabricators,Metal and shipyard work (not welding),yes,label says it
+Electronic Technician,"Phone, electronics and telecom repair",yes,label says it
+Mechanical Drafts Man,"Engineers, designers and computer professionals",yes,label says it
+Charge Hand Tile Setter/Marble layer,Supervisors and foremen,yes,label says it
+Meat Boning,"Meat, fish and food processing",yes,label says it
+MANAGER VARIETY,"Managers, directors and owners",no,a title; says nothing about the work
+Welder Grade-B,Welding,yes,label says it
+Bakery Operator,Cooking and baking,yes,label says it
+Washers,Label does not say the work,no,one word that could be several jobs
+Contract Assistant,Label does not say the work,no,one word that could be several jobs
+Supervisor(civil),Supervisors and foremen,yes,label says it
+6G SMAW,Welding,yes,label says it
+Bar Tender,"Waiter, coffee and hotel work",yes,label says it
+Investor,Label does not say the work,no,one word that could be several jobs
+MARINE ENGINE FITTER,Metal and shipyard work (not welding),yes,label says it
+Power Station Technician,Electrical work,no,"power station or overhead lines, not house wiring"
+Trades Foreman,Supervisors and foremen,yes,label says it
+Assembly Fitter,Factory work,yes,label says it
+ELECTRICAL FITTER,Electrical work,yes,label says it
+Sewing Machine Operator (straight-stitch machine),Sewing and garment factories,yes,label says it
+Doctor,"Doctors, nurses and health staff",yes,label says it
+Industrial Engineer,"Engineers, designers and computer professionals",yes,label says it
+Gen. Surgery Specialist,"Doctors, nurses and health staff",yes,label says it
+BMS Operator,Electrical work,yes,label says it
+Sorter Operator,"Warehouse, packing and shelves",yes,label says it
+General Doctor,"Doctors, nurses and health staff",yes,label says it
+Plastic Molding,Factory work,yes,label says it
+Reinforce Fitter,Steel fixing and scaffolding,yes,label says it
+Maintanance Electrician,Electrical work,yes,label says it
+Linking Operator (Male),Sewing and garment factories,yes,label says it
+Bread Maker,Cooking and baking,yes,label says it
+IT Consultant,"Engineers, designers and computer professionals",yes,label says it
+FLOOR & WALL TILE SETTER,"Masonry, tiling and plastering",yes,label says it
+Stone Keeper,"Warehouse, packing and shelves",yes,label says it
+Equipment Electrician,Electrical work,yes,label says it
+Assistant Steel Fixer,Steel fixing and scaffolding,yes,label says it
+Tinsmith,Metal and shipyard work (not welding),yes,label says it
+Quality Supervisor,Supervisors and foremen,yes,label says it
+Agriculture & Livestock Raising,Animals and poultry,yes,label says it
+WATERPROOFING WORKER,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Aluminium Technician,Metal and shipyard work (not welding),yes,label says it
+Plater,Metal and shipyard work (not welding),yes,label says it
+Safety Controller,Supervisors and foremen,no,checking work; trade not stated
+Finising Forman,Supervisors and foremen,yes,label says it
+Service Agent/ General,Shop and sales work,no,a broad word; could be almost any trade role
+Air Conditioning Engineer,"Engineers, designers and computer professionals",yes,label says it
+Fork Lift Driver,"Crane, digger and forklift operating",yes,label says it
+Petro-Chemical Engineer,"Engineers, designers and computer professionals",yes,label says it
+Readymade Meal Processing,Cooking and baking,yes,label says it
+Metro Cleaner,Cleaning,yes,label says it
+Beautician,Barber and beauty,yes,label says it
+Civil Engineering Technician,"Engineers, designers and computer professionals",yes,label says it
+Trainer,Other,yes,label says it
+IT Professional,"Engineers, designers and computer professionals",yes,label says it
+Safety Inspector,Supervisors and foremen,yes,label says it
+Industrial,Label does not say the work,no,one word that could be several jobs
+Architect Engineer,"Engineers, designers and computer professionals",yes,label says it
+Still Structure Fabricator,Metal and shipyard work (not welding),yes,label says it
+Team Leader,Label does not say the work,no,one word that could be several jobs
+Batch Plant Operator,"Crane, digger and forklift operating",yes,label says it
+Marketing Incharge,Supervisors and foremen,yes,label says it
+CONSTRUCTION LORRY DRIVER,Driving,yes,label says it
+Asst. Tile Fitter,"Masonry, tiling and plastering",yes,label says it
+Tyre Man,Vehicle repair,yes,label says it
+Markers,Label does not say the work,no,one word that could be several jobs
+Core Worker,Label does not say the work,no,one word that could be several jobs
+Assist. Tug Master,Fishing and ships' crew,yes,label says it
+Hull Fitter,Metal and shipyard work (not welding),yes,label says it
+Catering Handler,"Waiter, coffee and hotel work",no,restaurant work of an unstated kind
+Dcs Engineer,"Engineers, designers and computer professionals",yes,label says it
+Researcher,"Engineers, designers and computer professionals",yes,label says it
+Building Facade Cleaner,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Tower Crane Operator,"Crane, digger and forklift operating",yes,label says it
+GRASSCUTTING & LANDSCAPE MAINTENANCE WORKER,Farming and gardening,yes,label says it
+Turner,Metal and shipyard work (not welding),yes,label says it
+Vehicle Traffic Controller,Supervisors and foremen,no,checking work; trade not stated
+Civil F/M,Supervisors and foremen,yes,label says it
+Water Purifying Chemist,"Engineers, designers and computer professionals",yes,label says it
+INDUSTRIAL WORKER,Factory work,yes,label says it
+FOOD DELIVERY WORKER,Delivery by motorbike or on foot,yes,label says it
+Crewman,Fishing and ships' crew,yes,label says it
+Scaffolder Grade-B,Steel fixing and scaffolding,yes,label says it
+Lift Supervisor,Supervisors and foremen,yes,label says it
+Chicken Fryer,Cooking and baking,yes,label says it
+HVAC Technician,AC and refrigeration,yes,label says it
+Mechanical Enginner Water,"Engineers, designers and computer professionals",yes,label says it
+Cleaner Team Leader,Supervisors and foremen,yes,label says it
+Admin Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Vineyard Worker,Farming and gardening,yes,label says it
+Plastic Machine Operator,Factory work,yes,label says it
+Formworks installer(Skilled),Carpentry and furniture,yes,label says it
+Electrical(Ext) Helper,Electrical work,yes,label says it
+Analyst,"Engineers, designers and computer professionals",yes,label says it
+Insulation Worker,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+BAR BENDERS,Steel fixing and scaffolding,yes,label says it
+Maintenance Mechanic Assistant,Machine upkeep and technical work,no,"technical, trade not clear"
+T/T Lineman,Electrical work,yes,label says it
+Boatman,Fishing and ships' crew,yes,label says it
+VEGETABLE FARM WORKER,Farming and gardening,yes,label says it
+Pipe Fabricators,Plumbing and pipes,yes,label says it
+Meat Frier,Cooking and baking,yes,label says it
+Oxygen Welder,Welding,yes,label says it
+Executing huttonholes and keys with automatic machines,Sewing and garment factories,yes,label says it
+Planner,"Engineers, designers and computer professionals",yes,label says it
+Equipment Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Bee Care Taker,Animals and poultry,yes,label says it
+Cemetery Worker,Cleaning,no,grave digging or cemetery upkeep
+Fashion Designer,"Engineers, designers and computer professionals",yes,label says it
+Captain,Fishing and ships' crew,yes,label says it
+Lathe Machine Operator,Metal and shipyard work (not welding),yes,label says it
+Electronics Supervisor,"Phone, electronics and telecom repair",yes,label says it
+Swash Chef,Label does not say the work,no,one word that could be several jobs
+Finishing Man,Label does not say the work,no,one word that could be several jobs
+Electrician Wiring Technician,Electrical work,yes,label says it
+Production Assistant,Factory work,yes,label says it
+Ship Building Engineer,"Engineers, designers and computer professionals",yes,label says it
+Public Relation Officer,"Accounts, office and clerk work",yes,label says it
+Semi Skilled Worker,Label does not say the work,yes,what the work is isn't stated
+Supervisor(Operation),Supervisors and foremen,yes,label says it
+Buldozer Operator,"Crane, digger and forklift operating",yes,label says it
+Stone Care Helper,"Masonry, tiling and plastering",yes,label says it
+Horse Stable Man,Animals and poultry,yes,label says it
+TIG Welding,Welding,yes,label says it
+Personal Assistant,"Accounts, office and clerk work",yes,label says it
+Field Crop Workers,Farming and gardening,yes,label says it
+Merchandiser,Shop and sales work,yes,label says it
+Asst. Butcher,"Meat, fish and food processing",yes,label says it
+Technical Assistant,Label does not say the work,no,one word that could be several jobs
+Spinning Technician,Sewing and garment factories,yes,label says it
+Maintenance And System Support,"Engineers, designers and computer professionals",yes,label says it
+Thermal Treatments Technician,AC and refrigeration,yes,label says it
+Refrigeration Engineer,"Engineers, designers and computer professionals",yes,label says it
+Safety Assistant,Supervisors and foremen,no,checking work; trade not stated
+Chicken cutting,"Meat, fish and food processing",yes,label says it
+Sales Man,Shop and sales work,yes,label says it
+Auxiliary Worker,Label does not say the work,yes,what the work is isn't stated
+Diesel Engine Operator,Machine upkeep and technical work,no,"technical, trade not clear"
+Interpreter,"Accounts, office and clerk work",yes,label says it
+Heavy Vehicle Operator,"Crane, digger and forklift operating",yes,label says it
+Grader Operator,"Crane, digger and forklift operating",yes,label says it
+Masonary Asst. Concrete,"Concrete, road, digging and drilling work",yes,label says it
+Gypsum Carpenters,Carpentry and furniture,yes,label says it
+Sales Supervisor,Supervisors and foremen,yes,label says it
+Packing Worker,"Warehouse, packing and shelves",yes,label says it
+Machine Technician,Factory work,yes,label says it
+Ship Pipe Fitter,Metal and shipyard work (not welding),yes,label says it
+"ATTENDANT,NURSING HOME","Caring for old, sick or young people",yes,label says it
+Tile Fixer(Wall),"Masonry, tiling and plastering",yes,label says it
+Skilled Mechanical/Electrical Workers,Electrical work,no,electrical mixed with other work
+Automotive Mechanic,Vehicle repair,yes,label says it
+Steel Concrete Labour,"Concrete, road, digging and drilling work",yes,label says it
+Actor,Other,yes,label says it
+Shutterer,Carpentry and furniture,yes,label says it
+Engine Mechanics,Vehicle repair,yes,label says it
+Shop Assistant,Shop and sales work,yes,label says it
+REFRIGERATION & AIR-CONDITIONING PLANT INSTALLER,AC and refrigeration,yes,label says it
+Seasonal Land Worker,Farming and gardening,yes,label says it
+Building Trades Worker,Building labour,yes,"building site, no trade named"
+Life Guard,Guarding,yes,label says it
+Executing over lock stitching,Sewing and garment factories,yes,label says it
+Goldsmith,Metal and shipyard work (not welding),yes,label says it
+Petrol Engine Mechanic,Vehicle repair,yes,label says it
+Industry Equipment Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Floor In Charge,Supervisors and foremen,yes,label says it
+Pesticide Spray Technician,Farming and gardening,yes,label says it
+Guest Relation Officer,"Waiter, coffee and hotel work",yes,label says it
+Ship Repairer,Metal and shipyard work (not welding),yes,label says it
+Checker,Label does not say the work,no,one word that could be several jobs
+Injection Technician,Factory work,yes,label says it
+Sewing line chef in charge,Supervisors and foremen,yes,label says it
+"CABINET MAKER,INSTALLER",Carpentry and furniture,yes,label says it
+Jewlery Maker,Metal and shipyard work (not welding),yes,label says it
+Public Driver,Driving,yes,label says it
+Rebar,Steel fixing and scaffolding,yes,label says it
+Heavy operation,"Crane, digger and forklift operating",yes,label says it
+Veneer Wood,Carpentry and furniture,yes,label says it
+LOGISTIC CONTROLLER,"Warehouse, packing and shelves",yes,label says it
+Construction Assistant,Building labour,yes,"building site, no trade named"
+Communication Network Technision,"Engineers, designers and computer professionals",yes,label says it
+Technician Helper,Label does not say the work,no,one word that could be several jobs
+Caster,Label does not say the work,no,one word that could be several jobs
+House waiter,"House work (cleaning, cooking, children)",yes,label says it
+Skilled Welder,Welding,yes,label says it
+Door Maker,Carpentry and furniture,yes,label says it
+Banker,"Accounts, office and clerk work",yes,label says it
+Database Administrator,"Engineers, designers and computer professionals",yes,label says it
+Cont. Cook,Cooking and baking,yes,label says it
+OPERATOR OF FORESTRY,Farming and gardening,yes,label says it
+BUILDING CONSTRUCTION SUPERVISOR/CONSTRUCTION SUPERVISOR,Supervisors and foremen,yes,label says it
+Lab. Technician,"Doctors, nurses and health staff",yes,label says it
+Cutting Master,Sewing and garment factories,yes,label says it
+Ship Breaker,Metal and shipyard work (not welding),yes,label says it
+Computer Technician/Hardware Engineer,"Engineers, designers and computer professionals",yes,label says it
+Hospital Management,Other,no,did not fit a group
+General Practitioner (GP),"Doctors, nurses and health staff",yes,label says it
+Electrical And Electronics Engineer,"Engineers, designers and computer professionals",yes,label says it
+Duct Insulator,AC and refrigeration,yes,label says it
+Hospitality,Label does not say the work,no,one word that could be several jobs
+Hr Assistant,"Accounts, office and clerk work",yes,label says it
+Wall/Ceiling Paper installer,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Fireman,Other,no,did not fit a group
+Linking Operator (Female),Sewing and garment factories,yes,label says it
+Shipping Labour,Loading and unloading,yes,label says it
+Safety Engineer,"Engineers, designers and computer professionals",yes,label says it
+Site Agent,Other,no,did not fit a group
+Chief the Party,Cooking and baking,yes,label says it
+Internist,"Doctors, nurses and health staff",yes,label says it
+Oiler and Greaser,Vehicle repair,no,"label may mean machines, not vehicles"
+HSE Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Operator/Forklift truck,"Crane, digger and forklift operating",yes,label says it
+Elevator Mechanic,Machine upkeep and technical work,no,"technical, trade not clear"
+Road Construction,"Concrete, road, digging and drilling work",yes,label says it
+Lineman,Electrical work,yes,label says it
+Shoe Maker,Factory work,yes,label says it
+ICT BUSINESS ANALYST,"Engineers, designers and computer professionals",yes,label says it
+ReBar Worker,Steel fixing and scaffolding,yes,label says it
+Aluminum Technician,Metal and shipyard work (not welding),yes,label says it
+Systems Analyst,"Engineers, designers and computer professionals",yes,label says it
+Weeding Technician,Farming and gardening,yes,label says it
+Banks Man Rigger,Steel fixing and scaffolding,yes,label says it
+Material Controller,"Warehouse, packing and shelves",no,"product line work, stacking or making unclear"
+Swear,Label does not say the work,no,one word that could be several jobs
+General Health Specialist,"Doctors, nurses and health staff",yes,label says it
+Chartered Accountant,"Accounts, office and clerk work",yes,label says it
+Flight Attendant,"Waiter, coffee and hotel work",no,could be cabin crew or a steward
+Asfalt Mixing,"Concrete, road, digging and drilling work",yes,label says it
+Mechanical Supervisor,Supervisors and foremen,yes,label says it
+Wrap Knitting Producing Work,Sewing and garment factories,yes,label says it
+Carpet and rug Cleaner,Cleaning,yes,label says it
+SEASONAL LAND WORKER,Farming and gardening,yes,label says it
+Steam Presser,Laundry and ironing,yes,label says it
+Automobile Engineer,"Engineers, designers and computer professionals",yes,label says it
+PAINTER GRADE-2,Painting,yes,label says it
+ADMINISTRATIVE ASSISTANT,"Managers, directors and owners",no,a title; says nothing about the work
+Photographer,Other,yes,label says it
+Metal Board Fixer,Metal and shipyard work (not welding),yes,label says it
+Laundry Manager,"Managers, directors and owners",no,a title; says nothing about the work
+Document Controller,"Accounts, office and clerk work",yes,label says it
+Tree Trimmer,Farming and gardening,yes,label says it
+Deckhand,Fishing and ships' crew,yes,label says it
+COURIER,Delivery by motorbike or on foot,yes,label says it
+Orchard Solding,Farming and gardening,yes,label says it
+Asfalt Cutting,"Concrete, road, digging and drilling work",yes,label says it
+Tinker,Metal and shipyard work (not welding),yes,label says it
+Wheel Checker,Label does not say the work,no,one word that could be several jobs
+Senior Staff Nurse,"Doctors, nurses and health staff",yes,label says it
+Machine Operator Wood Panel,Carpentry and furniture,yes,label says it
+ROOFER,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+ASSISTANT CHEF,Cooking and baking,yes,label says it
+Poter,Loading and unloading,yes,label says it
+Laminator,Factory work,yes,label says it
+Network Administration,"Engineers, designers and computer professionals",yes,label says it
+Guest Services Agent,"Waiter, coffee and hotel work",yes,label says it
+Car Maintenance,Vehicle repair,yes,label says it
+Operation Theatre Technician,"Doctors, nurses and health staff",yes,label says it
+Security,Guarding,yes,label says it
+Elevator Electrician,Electrical work,yes,label says it
+Catering Hand,"Waiter, coffee and hotel work",no,restaurant work of an unstated kind
+Fuel Truck Transport,Driving,yes,label says it
+HOUSE BUILDER,Building labour,yes,"building site, no trade named"
+MUSHROOM GROWER FOR ARTIFICIAL CULTIVATION OF MUSHROOMS,Farming and gardening,yes,label says it
+Juice Labour,"Waiter, coffee and hotel work",yes,label says it
+Stractural Foreman,Supervisors and foremen,yes,label says it
+Office Engineer,"Engineers, designers and computer professionals",yes,label says it
+Optiq Viber Technision,"Engineers, designers and computer professionals",yes,label says it
+Linking and finishig incharge,Supervisors and foremen,yes,label says it
+Fiberglass Specialist,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Meat and Offal tenant,"Meat, fish and food processing",yes,label says it
+Handyperson,Machine upkeep and technical work,no,"technical, trade not clear"
+Material Assistant,"Warehouse, packing and shelves",no,"product line work, stacking or making unclear"
+Fuel Attendant,Car wash and fuel pump,yes,label says it
+Car Wheel Repair,Vehicle repair,yes,label says it
+Economics Teacher,Other,yes,label says it
+Ship Builder Repairman,Metal and shipyard work (not welding),yes,label says it
+ATTENDANT COUNTER CAFETERIA,"Waiter, coffee and hotel work",yes,label says it
+Tin Blacksmith,Metal and shipyard work (not welding),yes,label says it
+Anesthesiologist,"Doctors, nurses and health staff",yes,label says it
+Riveter,Metal and shipyard work (not welding),yes,label says it
+"Spinning,Dyeing",Factory work,yes,label says it
+Personal Worker,Label does not say the work,yes,what the work is isn't stated
+TILE AND BRICK MOULDER,"Masonry, tiling and plastering",yes,label says it
+Reporter,Other,yes,label says it
+Tourist Guide,Other,yes,label says it
+Chemist,"Engineers, designers and computer professionals",yes,label says it
+Commercial and Performance Engineer,"Engineers, designers and computer professionals",yes,label says it
+1st Commis(Pastry),Cooking and baking,yes,label says it
+Shovel Operator,"Crane, digger and forklift operating",yes,label says it
+Paviour,"Concrete, road, digging and drilling work",yes,label says it
+Medium Viehcle Driver,Driving,yes,label says it
+Tofu Making,"Meat, fish and food processing",yes,label says it
+Sales Officer,Shop and sales work,yes,label says it
+"DOOR,WINDOW FRAME,GRILL & DRY-WALL INSTALLER","Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+WALL TILER,"Masonry, tiling and plastering",yes,label says it
+SALES PERSON AND MERCHANDISER,Shop and sales work,yes,label says it
+Electroplating Labour,Metal and shipyard work (not welding),yes,label says it
+Forklift,"Crane, digger and forklift operating",yes,label says it
+Senior Seaman,Fishing and ships' crew,yes,label says it
+Pekerja Binaan,Building labour,yes,"building site, no trade named"
+Gypsum Board Worker,"Masonry, tiling and plastering",yes,label says it
+NQV IN AGRICULTURE,Farming and gardening,yes,label says it
+Nursery Worker,Farming and gardening,yes,label says it
+QA/QC Engineer,"Engineers, designers and computer professionals",yes,label says it
+Catering / Supplier,"Waiter, coffee and hotel work",no,restaurant work of an unstated kind
+Telecommunication Engineer,"Engineers, designers and computer professionals",yes,label says it
+Tower Fixing Technision,"Engineers, designers and computer professionals",yes,label says it
+Sample Man,Label does not say the work,no,one word that could be several jobs
+Electrical Generator Technician,Electrical work,yes,label says it
+Egg Collector,Animals and poultry,yes,label says it
+Commissioning Personnel,Machine upkeep and technical work,no,"technical, trade not clear"
+Sales Assistant Officer,Shop and sales work,yes,label says it
+Medicine Specialist,"Doctors, nurses and health staff",yes,label says it
+Pipe Worker,Plumbing and pipes,yes,label says it
+3G/4G SMAW,Welding,yes,label says it
+Instructor,Other,yes,label says it
+Insect Specialist,Cleaning,yes,label says it
+Doorman,"Waiter, coffee and hotel work",yes,label says it
+Semi Skilled Mechanical/Electrical Workers,Electrical work,no,electrical mixed with other work
+AUTOLUBRICATAR AND OILIER,Vehicle repair,yes,label says it
+Import Agent,Shop and sales work,no,a broad word; could be almost any trade role
+Elevators Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Grain Processing Operator,"Meat, fish and food processing",yes,label says it
+Engineer for automation and mechanization of production processes,"Engineers, designers and computer professionals",yes,label says it
+Helper assistant,Label does not say the work,yes,what the work is isn't stated
+Security Officer,Guarding,yes,label says it
+Aluminium Operator,Metal and shipyard work (not welding),yes,label says it
+Backer,Cooking and baking,yes,label says it
+AC Technician Split Windows,AC and refrigeration,yes,label says it
+Sawmill,Carpentry and furniture,yes,label says it
+Printer,Factory work,yes,label says it
+Welding Foreman,Welding,yes,label says it
+Chamber Man,Label does not say the work,no,one word that could be several jobs
+Sea Guard,Guarding,yes,label says it
+Specialist Doctor,"Doctors, nurses and health staff",yes,label says it
+Indian Cook,Cooking and baking,yes,label says it
+Piping Supervisor,Supervisors and foremen,yes,label says it
+Lunch Delivery Staff,"Waiter, coffee and hotel work",yes,label says it
+BUILDING CONSTRUCTION ENGINEER,"Engineers, designers and computer professionals",yes,label says it
+RO Plant Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Pharmacist,"Doctors, nurses and health staff",yes,label says it
+Bean Maker,Cooking and baking,yes,label says it
+Bookbinding,Factory work,yes,label says it
+Driver-Motorcycle,Driving,yes,label says it
+FURNITURE CARPENTER,Carpentry and furniture,yes,label says it
+Technical Coating,Painting,yes,label says it
+Information Technology Engineer,"Engineers, designers and computer professionals",yes,label says it
+H/EU/Chassis,Label does not say the work,no,one word that could be several jobs
+ICT Lines Installer,Other,no,did not fit a group
+Art Tile,"Masonry, tiling and plastering",yes,label says it
+Chainsaw Operator,Farming and gardening,yes,label says it
+DECORATION TECH,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+CONSTRUCTION SITE MANAGER,"Managers, directors and owners",no,a title; says nothing about the work
+Manicurist,Barber and beauty,yes,label says it
+Welding Supervisor,Welding,yes,label says it
+Continental Cook,Cooking and baking,yes,label says it
+Window Cleaning Labour,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Imam/Muazzem,Other,yes,label says it
+Lathe,Metal and shipyard work (not welding),yes,label says it
+Plumber specialized in Textile finishing,Plumbing and pipes,yes,label says it
+ASSISTANT WORKER IN PAINTING,Painting,yes,label says it
+Light metal operator,Metal and shipyard work (not welding),yes,label says it
+Textile Engineer,"Engineers, designers and computer professionals",yes,label says it
+Scassolder,Steel fixing and scaffolding,yes,label says it
+Physician,"Doctors, nurses and health staff",yes,label says it
+Breakfast Cook,Cooking and baking,yes,label says it
+Window & Glass factory assistant worker,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Pakistani Cook,Cooking and baking,yes,label says it
+Interior Finishing Work Board Finishing Work,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Transmission Specialist,Electrical work,yes,label says it
+Swing Line Helper (Female),Sewing and garment factories,yes,label says it
+Domestic Helper,"House work (cleaning, cooking, children)",yes,label says it
+Supplier(Building Material),Shop and sales work,yes,label says it
+Substation Supervisor,Supervisors and foremen,yes,label says it
+Chemical Engineer,"Engineers, designers and computer professionals",yes,label says it
+Closing pockest,Sewing and garment factories,yes,label says it
+Craftsman,Other,no,did not fit a group
+Gen. Transf. Supervisor,Electrical work,yes,label says it
+Senior QA Inspector,"Engineers, designers and computer professionals",yes,label says it
+Machine Operator Diecasting,Metal and shipyard work (not welding),yes,label says it
+Production Preparation Engineer,"Engineers, designers and computer professionals",yes,label says it
+SEASONAL WORKER FOR PICKING AND PACKING FRUIT,Farming and gardening,yes,label says it
+Tire,Vehicle repair,yes,label says it
+Fuel Operator,Car wash and fuel pump,yes,label says it
+Technician Copper,Metal and shipyard work (not welding),yes,label says it
+Mixing Raw Material Technician,Factory work,yes,label says it
+Marble Technician,"Masonry, tiling and plastering",yes,label says it
+Health & Safety Engineer,"Engineers, designers and computer professionals",yes,label says it
+TILE LAYER (COMPOSITION TILES),"Masonry, tiling and plastering",yes,label says it
+Digging Operator,"Crane, digger and forklift operating",yes,label says it
+Oven Operator,Factory work,yes,label says it
+Mason(Breacks),"Masonry, tiling and plastering",yes,label says it
+Asst. Marable Mason,"Masonry, tiling and plastering",yes,label says it
+Butler/Host,"House work (cleaning, cooking, children)",no,"could be a home, a hotel or an office"
+Steel Wire Machine Operator,Steel fixing and scaffolding,yes,label says it
+Boiler and elctrician,Electrical work,no,electrical mixed with other work
+Glass & aluminium specialist,Factory work,yes,label says it
+Facade Technician,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Machine Operator Weeden Spindle,Factory work,yes,label says it
+DEEP-BORING MACHINE OPERATOR,"Crane, digger and forklift operating",yes,label says it
+DIVER,Fishing and ships' crew,yes,label says it
+Poultry Processor,"Meat, fish and food processing",yes,label says it
+Construction Steel Erector,Steel fixing and scaffolding,yes,label says it
+Quality Control Technician,Supervisors and foremen,no,checking work; trade not stated
+MANUAL PACKER,"Warehouse, packing and shelves",yes,label says it
+HORTICULTURAL & NURSERY FARM WORKER,Farming and gardening,yes,label says it
+Rod Binder,Steel fixing and scaffolding,yes,label says it
+Fitter Grade-B,Machine upkeep and technical work,no,"technical, trade not clear"
+Bellman,"Waiter, coffee and hotel work",yes,label says it
+Lead Maintenance Engineer,"Engineers, designers and computer professionals",yes,label says it
+Fire System Technician,"Engineers, designers and computer professionals",yes,label says it
+Beam Panel Saw Operator,Carpentry and furniture,yes,label says it
+Extrader Metal,Metal and shipyard work (not welding),yes,label says it
+Corian Carpenter,Carpentry and furniture,yes,label says it
+LIVESTOCK BREEDER,Animals and poultry,yes,label says it
+STACKER PACKER,"Warehouse, packing and shelves",yes,label says it
+DEMOLITION WORKER,Building labour,yes,"building site, no trade named"
+Ship Rigger,Metal and shipyard work (not welding),yes,label says it
+RESTAURANT COOK,Cooking and baking,yes,label says it
+Herdsman,Animals and poultry,yes,label says it
+PROTECTED VEGETABLES FARMER,Farming and gardening,yes,label says it
+Metal Melters Reheater,Metal and shipyard work (not welding),yes,label says it
+General Details Visitor,Label does not say the work,no,one word that could be several jobs
+Sports Organizer,Other,yes,label says it
+Wheel Loader Driver,"Crane, digger and forklift operating",yes,label says it
+Distributer,Shop and sales work,yes,label says it
+Mess Attendent,"Waiter, coffee and hotel work",no,restaurant work of an unstated kind
+Plumbing Drafts Man,"Engineers, designers and computer professionals",yes,label says it
+Loader In a Railway Transport Section,Loading and unloading,yes,label says it
+Interior Assistant,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Duct Worker,AC and refrigeration,yes,label says it
+jacquard Operator,Sewing and garment factories,yes,label says it
+CONSTRUCTION METALWORKER,Metal and shipyard work (not welding),yes,label says it
+PRODUCTION AND PROCESSING OF DAIRY PRODUCTS,"Meat, fish and food processing",yes,label says it
+Labeling Worker,Factory work,yes,label says it
+Watchman,Guarding,yes,label says it
+Gen. Internal Specialist,"Doctors, nurses and health staff",yes,label says it
+Electrician (Distribution Board),Electrical work,yes,label says it
+M E Worker(Skilled),Electrical work,no,electrical mixed with other work
+Generator Operator,Factory work,yes,label says it
+Piling Hand,"Concrete, road, digging and drilling work",yes,label says it
+Kniting Inspector,Supervisors and foremen,yes,label says it
+Concrete Pressure Feeding,"Concrete, road, digging and drilling work",yes,label says it
+Supervisor Interior & Joinery Background,Supervisors and foremen,yes,label says it
+Pig Farm Operator,Animals and poultry,yes,label says it
+House Manager,"House work (cleaning, cooking, children)",yes,label says it
+Cutting Man,Label does not say the work,no,one word that could be several jobs
+Draughtman,"Engineers, designers and computer professionals",yes,label says it
+Seasonal Worker For Picking And Packing Fruit,Farming and gardening,yes,label says it
+Room Attendant,"Waiter, coffee and hotel work",yes,label says it
+BUILDING MAINTENANCE WORKER,Machine upkeep and technical work,no,"technical, trade not clear"
+Metal Door Fixer,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Pump Operator,Factory work,yes,label says it
+Audio Technician,"Phone, electronics and telecom repair",yes,label says it
+Rehabilitation Nurse,"Doctors, nurses and health staff",yes,label says it
+Steel Marker,Steel fixing and scaffolding,yes,label says it
+Maintenance Planning Assistant,"Engineers, designers and computer professionals",yes,label says it
+Steeple Jack,Steel fixing and scaffolding,yes,label says it
+Interphase iron pressing on pressing table,Sewing and garment factories,yes,label says it
+Jacquard technician,Sewing and garment factories,yes,label says it
+Senior Maint. Technicians,Machine upkeep and technical work,no,"technical, trade not clear"
+Tree Climber,Farming and gardening,yes,label says it
+FACTORY ASSISTANT WORKER,Factory work,yes,label says it
+FRUITS PLUCKER,Farming and gardening,yes,label says it
+Transportation Tickets Seller,Shop and sales work,yes,label says it
+FOOD PREPARE,Cooking and baking,yes,label says it
+Door Fixer,Carpentry and furniture,yes,label says it
+Telephone Operator,"Accounts, office and clerk work",yes,label says it
+Pediatric Nurse,"Doctors, nurses and health staff",yes,label says it
+System Designer,"Engineers, designers and computer professionals",yes,label says it
+TT Sorter,Label does not say the work,no,one word that could be several jobs
+Anesthesia Technician,"Doctors, nurses and health staff",yes,label says it
+Metallurgical Engineering,"Engineers, designers and computer professionals",yes,label says it
+Carpet Fitter,Carpentry and furniture,yes,label says it
+Telecom Labor,"Phone, electronics and telecom repair",no,"telecom lines or equipment, not shop repair"
+Pluming Serviceman,Plumbing and pipes,yes,label says it
+Mechanical Technician (Maintenance),Machine upkeep and technical work,no,"technical, trade not clear"
+Metal Polishing & Equipment Operator,Metal and shipyard work (not welding),yes,label says it
+SORTER OF RECYLED RAW MATERIALS,Cleaning,yes,label says it
+IRONWORKS WORKER,Metal and shipyard work (not welding),yes,label says it
+Physical Worker,Label does not say the work,yes,what the work is isn't stated
+COURIR SERVICES,Delivery by motorbike or on foot,yes,label says it
+Rubber Products Assembly Worker,Factory work,yes,label says it
+Pipe Fitter(Structural),Plumbing and pipes,yes,label says it
+Massage/Beauty Therapist,"Doctors, nurses and health staff",yes,label says it
+Eqiupment Mechanic Grade-B,Machine upkeep and technical work,no,"technical, trade not clear"
+Recreation Attendant,"Waiter, coffee and hotel work",yes,label says it
+Mechanical Technician(Maintenance),Machine upkeep and technical work,no,"technical, trade not clear"
+Electronic Telephone Maintenance,"Phone, electronics and telecom repair",yes,label says it
+Technical mourning doors and windows,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Bobcats/JCB Operator,"Crane, digger and forklift operating",yes,label says it
+Stevedore,Loading and unloading,yes,label says it
+Seat Maker,Label does not say the work,no,one word that could be several jobs
+Ship Hull Reairman,Metal and shipyard work (not welding),yes,label says it
+Auto Greasing Lubricator,Vehicle repair,yes,label says it
+Final iron pressing(On pressing table),Sewing and garment factories,yes,label says it
+Resort Cleaner Worker,Cleaning,yes,label says it
+PRINTING MACHINE OPERATOR,Factory work,yes,label says it
+WOODEN PRODUCT ASSEMBLER,Carpentry and furniture,yes,label says it
+COMPOSITION (COMPOSITION TILES),"Masonry, tiling and plastering",yes,label says it
+Product Sorting Worker,"Warehouse, packing and shelves",yes,label says it
+Guide,Other,yes,label says it
+Occupational Safety Technician,Supervisors and foremen,no,checking work; trade not stated
+Network Technician,"Phone, electronics and telecom repair",no,"telecom lines or equipment, not shop repair"
+CCU Nurse,"Doctors, nurses and health staff",yes,label says it
+Tank Truck Transport,Driving,yes,label says it
+Biochemistry Specialist,"Doctors, nurses and health staff",yes,label says it
+Sign Writer,Other,no,did not fit a group
+Steel Fixer(unskilled),Steel fixing and scaffolding,yes,label says it
+Auto Denter,Vehicle repair,yes,label says it
+Chapati Maker,Cooking and baking,yes,label says it
+Childrens Hostess,"Caring for old, sick or young people",yes,label says it
+Elect. Mech. Compress Technician,Electrical work,yes,label says it
+Mechanical Technician (Workshop),Machine upkeep and technical work,no,"technical, trade not clear"
+Male Security (A-Grade),Guarding,yes,label says it
+Estimator,"Engineers, designers and computer professionals",yes,label says it
+Construction Drilling Operation,"Concrete, road, digging and drilling work",yes,label says it
+Window & Glass factory team,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Garments Packer (Female),Sewing and garment factories,yes,label says it
+Joinery polisher,Carpentry and furniture,yes,label says it
+SEASONAL WORKER,Label does not say the work,yes,what the work is isn't stated
+GRINDING MACHINE OPERATOR,Metal and shipyard work (not welding),yes,label says it
+Fitter Grade-A,Machine upkeep and technical work,no,"technical, trade not clear"
+Reservation Agent,"Accounts, office and clerk work",yes,label says it
+Program Officer,"Accounts, office and clerk work",yes,label says it
+Metal Stamping,Metal and shipyard work (not welding),yes,label says it
+Communication System Engineer,"Engineers, designers and computer professionals",yes,label says it
+Recorders,Other,no,did not fit a group
+Civil Multi Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Art graphite,Other,no,did not fit a group
+Training Engineer,"Engineers, designers and computer professionals",yes,label says it
+Atomic Measuring Instrument Engineer,"Engineers, designers and computer professionals",yes,label says it
+HVAC Supervisor,Supervisors and foremen,yes,label says it
+Army,Label does not say the work,no,one word that could be several jobs
+Paper Hanging,Factory work,yes,label says it
+Production Management Engineer,"Engineers, designers and computer professionals",yes,label says it
+Soyal Leveling,Farming and gardening,yes,label says it
+AIR-CONDITIONING AND REFRIGERATING EQUIPMENT INSTALLER,AC and refrigeration,yes,label says it
+ALUMINUM FABRICATOR,Metal and shipyard work (not welding),yes,label says it
+SEASONAL AGRICULTURAL WORKER,Farming and gardening,yes,label says it
+VARNISHER GRADE 2,Painting,yes,label says it
+Network Engineer,"Engineers, designers and computer professionals",yes,label says it
+Commis I,Cooking and baking,yes,label says it
+NEO Specialist,Label does not say the work,no,one word that could be several jobs
+QA/QC Inspector,"Engineers, designers and computer professionals",yes,label says it
+OT Nurses,"Doctors, nurses and health staff",yes,label says it
+ICU Nurse,"Doctors, nurses and health staff",yes,label says it
+M E Worker (Unskilled),Electrical work,no,electrical mixed with other work
+Buttonhole Maker,Sewing and garment factories,yes,label says it
+Highly skilled MEchanical/Electrical Workers,Electrical work,no,electrical mixed with other work
+Color Composing Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Mason(Roof Insulation),"Masonry, tiling and plastering",yes,label says it
+Pipe Foreman,Supervisors and foremen,yes,label says it
+Leather Technician,Factory work,yes,label says it
+Mechanical Technician(Workshop),Machine upkeep and technical work,no,"technical, trade not clear"
+Roller Operator,"Crane, digger and forklift operating",yes,label says it
+Senior Engineer,"Engineers, designers and computer professionals",yes,label says it
+Female Security,Guarding,yes,label says it
+Catering Supplier,"Waiter, coffee and hotel work",no,restaurant work of an unstated kind
+D/T,Label does not say the work,no,one word that could be several jobs
+Linen Supply,Laundry and ironing,yes,label says it
+Palm Cutter,Farming and gardening,yes,label says it
+Senior Kitchen Technician,Cooking and baking,yes,label says it
+Foremen Interior & Joinery Background,Supervisors and foremen,yes,label says it
+Butler,"House work (cleaning, cooking, children)",no,"could be a home, a hotel or an office"
+Poultry Farm and Mechanized Farm Operator,Animals and poultry,yes,label says it
+TIRE TECHNICIAN,Vehicle repair,yes,label says it
+HOISTING EQUIPMENT RIGGER,Steel fixing and scaffolding,yes,label says it
+Unqualified Construction Worker / Muncitor necalificat în construcții,Building labour,yes,"building site, no trade named"
+Hairstylist,Barber and beauty,yes,label says it
+BUSINESS DEVELOPMENT MANAGER,"Managers, directors and owners",no,a title; says nothing about the work
+OUTDOOR PAINTER (CONSTRUCTION),Painting,yes,label says it
+Irrigation Technician,Farming and gardening,yes,label says it
+Swarma Frier,Cooking and baking,yes,label says it
+Horse Rider,Animals and poultry,yes,label says it
+Moulding Maker,Metal and shipyard work (not welding),yes,label says it
+Imam,Other,yes,label says it
+Field Engineer,"Engineers, designers and computer professionals",yes,label says it
+Language Teacher,Other,yes,label says it
+Kansai Machine Operator,Sewing and garment factories,yes,label says it
+Mid Wife,"Doctors, nurses and health staff",yes,label says it
+Duct Fabricator,AC and refrigeration,yes,label says it
+Barber(female),Barber and beauty,yes,label says it
+ENT Specialist,"Doctors, nurses and health staff",yes,label says it
+Physiotherapist,"Doctors, nurses and health staff",yes,label says it
+Pattern Maker,Sewing and garment factories,yes,label says it
+BEEF AND PORK PROCESSOR,"Meat, fish and food processing",yes,label says it
+Block Man,Label does not say the work,no,one word that could be several jobs
+Tukang Tile,"Masonry, tiling and plastering",yes,label says it
+Mechanical Technician Engineer,"Engineers, designers and computer professionals",yes,label says it
+Charge Hand Mechanical,Supervisors and foremen,yes,label says it
+Mason(Plaster/Block),"Masonry, tiling and plastering",yes,label says it
+Form Charge Hand,Supervisors and foremen,yes,label says it
+Ship Wright,Metal and shipyard work (not welding),yes,label says it
+Mason(Mixer),"Masonry, tiling and plastering",yes,label says it
+PRODUCT AND STRUCTURE MOLDER,Metal and shipyard work (not welding),yes,label says it
+"Textile Printing, Dyeing and Washing Process Technician",Sewing and garment factories,yes,label says it
+RECEPTIONIST ( F ),"Accounts, office and clerk work",yes,label says it
+REINFORCED CONCRETER,"Concrete, road, digging and drilling work",yes,label says it
+COMMIS CHEF,Cooking and baking,yes,label says it
+Cargo clearance officer,"Accounts, office and clerk work",yes,label says it
+Industrial Electric Circuit Diagram Soldering,Factory work,no,"soldering circuits, in a factory or a repair shop"
+SHELVES WORKER,"Warehouse, packing and shelves",yes,label says it
+Gymsum Carving,"Masonry, tiling and plastering",yes,label says it
+Radiologist,"Doctors, nurses and health staff",yes,label says it
+Winders Operator (Male),Factory work,yes,label says it
+Superintendent,"Managers, directors and owners",no,a title; says nothing about the work
+Vulcanizer,Vehicle repair,yes,label says it
+Practitioners F,"Doctors, nurses and health staff",yes,label says it
+Network Administrator,"Engineers, designers and computer professionals",yes,label says it
+Dental Technician,"Doctors, nurses and health staff",yes,label says it
+Ceramic Technician,"Masonry, tiling and plastering",yes,label says it
+Systems Designer,"Engineers, designers and computer professionals",yes,label says it
+Pediatrician,"Doctors, nurses and health staff",yes,label says it
+Ship Out Fitting Supervisor,Supervisors and foremen,yes,label says it
+Lead Electrical Engineer,"Engineers, designers and computer professionals",yes,label says it
+Paper And Board Maker,Factory work,yes,label says it
+Chartered Accountants,"Accounts, office and clerk work",yes,label says it
+Rigger Team Leader,Steel fixing and scaffolding,yes,label says it
+Supervisor(Female),Supervisors and foremen,yes,label says it
+Tukang Besi,Metal and shipyard work (not welding),yes,Malay for iron worker
+Charge Hand Civil,Supervisors and foremen,yes,label says it
+Yarn Controller,Sewing and garment factories,yes,label says it
+Drainage Nets Technician,Plumbing and pipes,yes,label says it
+Scrap Metal Handler,Cleaning,yes,label says it
+Human Resource Specialist,Other,no,did not fit a group
+Higher Casting Specialist,Metal and shipyard work (not welding),yes,label says it
+Professional Welder,Welding,yes,label says it
+Frier,Cooking and baking,yes,label says it
+Telephone Mechanic,"Phone, electronics and telecom repair",yes,label says it
+Sandblaster,Painting,no,spraying could be paint or blasting
+Sample Maker Polyvalent,Sewing and garment factories,yes,label says it
+Senior Staff Nurse OT (Female),"Doctors, nurses and health staff",yes,label says it
+Formworks installer(unskilled),Carpentry and furniture,yes,label says it
+Dentist,"Doctors, nurses and health staff",yes,label says it
+Librarian,"Accounts, office and clerk work",yes,label says it
+Ceramic Cerver,"Masonry, tiling and plastering",yes,label says it
+Thread Permeation dyeing work,Sewing and garment factories,yes,label says it
+Ledger,"Accounts, office and clerk work",yes,label says it
+Rinen Supply Finishing,Laundry and ironing,yes,label says it
+Office Automation Technicians,"Phone, electronics and telecom repair",yes,label says it
+Generator Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Senior Technician Water,Machine upkeep and technical work,no,"technical, trade not clear"
+Charge Hand Electrical,Supervisors and foremen,yes,label says it
+Tukang Ceiling,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Counterhand Asistant,"Waiter, coffee and hotel work",yes,label says it
+Billing and Credit Control,"Accounts, office and clerk work",yes,label says it
+Standard Specification Inspector,Supervisors and foremen,yes,label says it
+Pipes Cleaning Labour (With Spray),Plumbing and pipes,yes,label says it
+Electric Stacker operator,"Crane, digger and forklift operating",yes,label says it
+ELECTRICAL LINE INSTALLER,Electrical work,yes,label says it
+Assistant Executive Man,"Managers, directors and owners",no,a title; says nothing about the work
+Healthcare Assistant,"Caring for old, sick or young people",yes,label says it
+RIGGER/ CABLE SPLICER,Electrical work,yes,label says it
+ELECTRIC CABLE JOINTER,Electrical work,yes,label says it
+MACHINERY FITTER,Factory work,yes,label says it
+STEEL BENDER,Steel fixing and scaffolding,yes,label says it
+Grinder-polisher of stone products,"Masonry, tiling and plastering",yes,label says it
+CURIER,Delivery by motorbike or on foot,yes,label says it
+STRUCTURAL STEEL ERECTOR,Steel fixing and scaffolding,yes,label says it
+Doctor (Female),"Doctors, nurses and health staff",yes,label says it
+Execution of Pockets with automatic Machines,Sewing and garment factories,yes,label says it
+Pumps Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Salad Cook,Cooking and baking,yes,label says it
+Surgeon,"Doctors, nurses and health staff",yes,label says it
+Eqiupment Mechanic Grade-A,Machine upkeep and technical work,no,"technical, trade not clear"
+Oil Selsman,Other,no,did not fit a group
+Neonatal Nurse,"Doctors, nurses and health staff",yes,label says it
+Dialysis Nurse,"Doctors, nurses and health staff",yes,label says it
+Practitioners M,"Doctors, nurses and health staff",yes,label says it
+Professional Armed Carpenter,Carpentry and furniture,yes,label says it
+Operations executted with simple linear machines,Sewing and garment factories,yes,label says it
+Core Technician,"Concrete, road, digging and drilling work",yes,label says it
+Autolubricator and Oiler,Vehicle repair,yes,label says it
+Road Paving,"Concrete, road, digging and drilling work",yes,label says it
+Ships Locksmith,Metal and shipyard work (not welding),yes,label says it
+Denter,Vehicle repair,yes,label says it
+CPE Operator,"Engineers, designers and computer professionals",yes,label says it
+T/T Erector,Electrical work,yes,label says it
+Biologist,"Doctors, nurses and health staff",yes,label says it
+Female Lifegaurd,Guarding,yes,label says it
+House Nurse,"Doctors, nurses and health staff",yes,label says it
+Senior Product Designer,"Engineers, designers and computer professionals",yes,label says it
+Flatlock Machine Operator,Sewing and garment factories,yes,label says it
+Industrial Wrapping Wrok,Factory work,yes,label says it
+Unskilled Worker In Grain Production,Farming and gardening,yes,label says it
+RAW METAL SMELTING PLANT OPERATOR,Metal and shipyard work (not welding),yes,label says it
+Electric Cable Jointer,Electrical work,yes,label says it
+Machine Maintenance and Repair Technician,Factory work,yes,label says it
+General Freight Forwarding Business,Shop and sales work,yes,label says it
+Forklift Operator,"Crane, digger and forklift operating",yes,label says it
+AQUARIUM FISH FARM WORKER,Fishing and ships' crew,yes,label says it
+Juice Server,"Waiter, coffee and hotel work",yes,label says it
+Marable Mason,"Masonry, tiling and plastering",yes,label says it
+Physiotherapy Specialist,"Doctors, nurses and health staff",yes,label says it
+Orderly(Med),"Caring for old, sick or young people",no,could be hospital portering
+Double Niddle Operator,Sewing and garment factories,yes,label says it
+Electrician(Distribution Board),Electrical work,yes,label says it
+Fixing Labour,Label does not say the work,no,one word that could be several jobs
+Planning Engineer,"Engineers, designers and computer professionals",yes,label says it
+Syrup Maker,Cooking and baking,yes,label says it
+Television Photographer,Other,yes,label says it
+Professional Body Governing,Label does not say the work,no,one word that could be several jobs
+Recretion Tutor,Other,yes,label says it
+Millwright,Factory work,yes,label says it
+Performance Engineer,"Engineers, designers and computer professionals",yes,label says it
+Mechanical Technician (Compressor),Machine upkeep and technical work,no,"technical, trade not clear"
+Overlock Machine Operator,Sewing and garment factories,yes,label says it
+Data Palm cleaner,Farming and gardening,yes,label says it
+Lead Hand,Label does not say the work,no,one word that could be several jobs
+Yarn Distributor,"Warehouse, packing and shelves",yes,label says it
+Office Boy/Girl,"Accounts, office and clerk work",yes,label says it
+Plumbing Foreman,Supervisors and foremen,yes,label says it
+Patrolling Security,Guarding,yes,label says it
+Gang Leader,Label does not say the work,no,one word that could be several jobs
+Ward Boy,"Caring for old, sick or young people",no,could be hospital portering
+Feed of the arm Operator,Sewing and garment factories,yes,label says it
+Semi Skilled Technician,Label does not say the work,no,one word that could be several jobs
+Dump Operator,"Crane, digger and forklift operating",yes,label says it
+Granulator operator,Factory work,yes,label says it
+Admin Officer,"Accounts, office and clerk work",yes,label says it
+Agritechnology Worker,Farming and gardening,yes,label says it
+TENNIS COASH & TENNIS INSTRUCTOR,Other,yes,label says it
+Civil Construction Project Engineer,"Engineers, designers and computer professionals",yes,label says it
+PILE DRIVER OPERATOR,"Crane, digger and forklift operating",yes,label says it
+Steel structure fitter,Steel fixing and scaffolding,yes,label says it
+Assembler of products,Factory work,yes,label says it
+WORKPLACE SAFETY HEALTH OFFICER,Supervisors and foremen,no,checking work; trade not stated
+CLADDING & CURTAIN WALL ERECTOR,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+TRANSACTIONS BROKER,Shop and sales work,yes,label says it
+Single Nidle Operator,Sewing and garment factories,yes,label says it
+Packing the Selves Worker,"Warehouse, packing and shelves",yes,label says it
+Tiles Murbel,"Masonry, tiling and plastering",yes,label says it
+Scientist,"Engineers, designers and computer professionals",yes,label says it
+H/E Engine,Machine upkeep and technical work,no,"technical, trade not clear"
+General Surgery Specialist,"Doctors, nurses and health staff",yes,label says it
+Oil Changer,Vehicle repair,yes,label says it
+Nero Nurse,"Doctors, nurses and health staff",yes,label says it
+Internal Medicine Specialist,"Doctors, nurses and health staff",yes,label says it
+Medical Technician,"Doctors, nurses and health staff",yes,label says it
+Documentation Assistant,"Accounts, office and clerk work",yes,label says it
+Pressing zone chef in charge,Factory work,yes,label says it
+Products Qualify Control Engineer,"Engineers, designers and computer professionals",yes,label says it
+Road Eqipment Driver,"Crane, digger and forklift operating",yes,label says it
+Camp Boss,"Waiter, coffee and hotel work",no,restaurant work of an unstated kind
+Telephone Line Man,"Phone, electronics and telecom repair",yes,label says it
+Supervisor(Planning),"Engineers, designers and computer professionals",yes,label says it
+Obstetrics & Gynecology Specialist,"Doctors, nurses and health staff",yes,label says it
+Orthopedics,"Doctors, nurses and health staff",yes,label says it
+Physiologist,"Doctors, nurses and health staff",yes,label says it
+Janitress,Cleaning,yes,label says it
+Rice Cook,Cooking and baking,yes,label says it
+Joinery Helper,Carpentry and furniture,yes,label says it
+Heavy Trunk Mechanic,Vehicle repair,yes,label says it
+Time keeping Clerk,"Accounts, office and clerk work",yes,label says it
+Tukang Simen,"Masonry, tiling and plastering",yes,label says it
+Chiseler,"Masonry, tiling and plastering",yes,label says it
+Foundry And Pattern Maker,Metal and shipyard work (not welding),yes,label says it
+Chemical Food,"Meat, fish and food processing",yes,label says it
+Shooter,Guarding,no,could be a guard or a hunter
+Cut Lister,Label does not say the work,no,one word that could be several jobs
+Charge Hand Plumbing,Supervisors and foremen,yes,label says it
+Bell Boy,"Waiter, coffee and hotel work",yes,label says it
+Lifting Engineer,"Engineers, designers and computer professionals",yes,label says it
+Ductless Glands Specialist,"Doctors, nurses and health staff",yes,label says it
+Charcoal Burner,Other,no,did not fit a group
+Processing of Cashew Nuts,"Meat, fish and food processing",yes,label says it
+Textile Wet Processing Technician,Sewing and garment factories,yes,label says it
+Environmental Health And Safety officer,Supervisors and foremen,no,checking work; trade not stated
+METAL SHIPWRIGHT,Metal and shipyard work (not welding),yes,label says it
+MOULDING MACHINE OPERATOR,Metal and shipyard work (not welding),yes,label says it
+STOCKLIST,"Warehouse, packing and shelves",yes,label says it
+ADMIN DIRECTOR,"Managers, directors and owners",no,a title; says nothing about the work
+MARKETING,Shop and sales work,yes,label says it
+EARTH MOVING MACHINERY OPERATOR,"Crane, digger and forklift operating",yes,label says it
+CNC MACHINE TOOL OPERATOR,Metal and shipyard work (not welding),yes,label says it
+Ships woodcutter,Metal and shipyard work (not welding),yes,label says it
+Private Chauffeur,Driving,yes,label says it
+Commercial Project Manager,"Managers, directors and owners",no,a title; says nothing about the work
+AIRPORT GROUND HANDLING,Loading and unloading,no,port work of an unstated kind
+HOTEL AND TOURIST ACCOMMODATION CLEANER,Cleaning,yes,label says it
+CHEF DE PARTIE,Cooking and baking,yes,label says it
+EXECUTIVE PASTRY CHEF,Cooking and baking,yes,label says it
+Fiberglass molder,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Driver/Helper,Driving,no,could be a driver or a car attendant
+NIGHT STOCK MANAGER (RETAILING),"Managers, directors and owners",no,a title; says nothing about the work
+Ultrasound(male),"Doctors, nurses and health staff",yes,label says it
+CCR Operator P and W,"Engineers, designers and computer professionals",yes,label says it
+Mechanic Stationary Grade-A,Machine upkeep and technical work,no,"technical, trade not clear"
+Production Operator (Female),Factory work,yes,label says it
+Gantry Operator,"Crane, digger and forklift operating",yes,label says it
+Instrument Fitter,Machine upkeep and technical work,no,"technical, trade not clear"
+Transf. Equip. Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Mechanical Technician(Compressor),Machine upkeep and technical work,no,"technical, trade not clear"
+Artificial Kidney Technician,"Doctors, nurses and health staff",yes,label says it
+Tug Master,Fishing and ships' crew,yes,label says it
+Mechanical Technician (Material),Machine upkeep and technical work,no,"technical, trade not clear"
+Pesticide Technician,Farming and gardening,yes,label says it
+Thermal Engineer,"Engineers, designers and computer professionals",yes,label says it
+Mobils Software,"Phone, electronics and telecom repair",yes,label says it
+Dyeing,Sewing and garment factories,yes,label says it
+Maintenance and System Support,"Engineers, designers and computer professionals",yes,label says it
+Respiratory Technician,"Doctors, nurses and health staff",yes,label says it
+Math Teacher,Other,yes,label says it
+Psychologist,"Doctors, nurses and health staff",yes,label says it
+Stuart,Label does not say the work,no,one word that could be several jobs
+Yarn Distributor and Supervisor,Supervisors and foremen,yes,label says it
+Technical Haddad doors and windows,Metal and shipyard work (not welding),yes,label says it
+Pipes Cleaning Labour,Plumbing and pipes,yes,label says it
+Accumulation and Testing Engineer,"Engineers, designers and computer professionals",yes,label says it
+Roast Maker,Cooking and baking,yes,label says it
+Staging Team Leader,Supervisors and foremen,yes,label says it
+Seeds Grinding Man,Factory work,yes,label says it
+Pemandu Klass 3 & 5,Driving,yes,label says it
+Vaneer Stiching Cutting Machine Operator,Carpentry and furniture,yes,label says it
+Bushcutter,Farming and gardening,yes,label says it
+Assistant CNC Operator,Metal and shipyard work (not welding),yes,label says it
+CLINICAL ASSISTANT,"Doctors, nurses and health staff",yes,label says it
+"SPECIALIST,SALES",Shop and sales work,yes,label says it
+CIVIL ENGINEER,"Engineers, designers and computer professionals",yes,label says it
+Driver grade 1,Driving,yes,label says it
+TAPE SETTING TECHNICIAN,Machine upkeep and technical work,no,"technical, trade not clear"
+MILL OPERATOR,Factory work,yes,label says it
+SHOE ASSEMBLER,Factory work,yes,label says it
+RESTAURANT HOSTESS,"Waiter, coffee and hotel work",yes,label says it
+sewing,Sewing and garment factories,yes,label says it
+Harvester,Farming and gardening,yes,label says it
+Beauty Therapist,Barber and beauty,yes,label says it
+Milker,Animals and poultry,yes,label says it
+MEP Coordinator,"Managers, directors and owners",no,a title; says nothing about the work
+Car Up Holesterer,Vehicle repair,yes,label says it
+Final pressing(with pressing machines),Sewing and garment factories,yes,label says it
+Technical Haddad Armed,Metal and shipyard work (not welding),yes,label says it
+Kidney Specialist,"Doctors, nurses and health staff",yes,label says it
+Senior DCS Tech,"Engineers, designers and computer professionals",yes,label says it
+Dispensers,"Doctors, nurses and health staff",yes,label says it
+Metallurgical Engineer,"Engineers, designers and computer professionals",yes,label says it
+Jacquard programmer,"Engineers, designers and computer professionals",yes,label says it
+Less Skilled Technician,Label does not say the work,no,one word that could be several jobs
+Mechanical Technician(Amonia Storage),Machine upkeep and technical work,no,"technical, trade not clear"
+Network Electrical Technician,Electrical work,yes,label says it
+Overhead Line Electrician,Electrical work,yes,label says it
+Screen Maker,Label does not say the work,no,one word that could be several jobs
+Xerox Machine Technician,"Phone, electronics and telecom repair",yes,label says it
+Rope Acces Level 2,Other,no,did not fit a group
+Chemistry Teacher,Other,yes,label says it
+Playing Technician,Label does not say the work,no,one word that could be several jobs
+Trimming and mending,Sewing and garment factories,yes,label says it
+Blood Disease Specialist,"Doctors, nurses and health staff",yes,label says it
+Linking Distributor,Sewing and garment factories,yes,label says it
+Remove oil spots,Car wash and fuel pump,yes,label says it
+Supervisor(Electrical),Supervisors and foremen,yes,label says it
+Elect. Mech. Sewage Technician,Electrical work,yes,label says it
+Psychiartrist,"Doctors, nurses and health staff",yes,label says it
+Camp Bars,"Waiter, coffee and hotel work",yes,label says it
+Welfare,Label does not say the work,no,one word that could be several jobs
+Male Security(A-Grade),Guarding,yes,label says it
+Joinery Touch up worker,Carpentry and furniture,yes,label says it
+Rigger Grade-A,Steel fixing and scaffolding,yes,label says it
+Swing Line Checker(Female),Sewing and garment factories,yes,label says it
+Tukang Piling,"Concrete, road, digging and drilling work",yes,label says it
+"Operation executed with sew and cut Machines(collar,margins,flaps)",Sewing and garment factories,yes,label says it
+Senior Tech. Protection,Machine upkeep and technical work,no,"technical, trade not clear"
+Physiotherapist/Specialist,"Doctors, nurses and health staff",yes,label says it
+BMS Technician,Electrical work,yes,label says it
+Swing Line Checker (Female),Sewing and garment factories,yes,label says it
+Mixer Man,Factory work,yes,label says it
+Material Sorter,"Warehouse, packing and shelves",yes,label says it
+Communications Assistant,"Phone, electronics and telecom repair",no,"telecom lines or equipment, not shop repair"
+GRAPHICS DESIGNER,"Engineers, designers and computer professionals",yes,label says it
+CUTTER OPERATOR,Factory work,yes,label says it
+SAWMILL OPERATOR,Carpentry and furniture,yes,label says it
+BARTENDER,"Waiter, coffee and hotel work",yes,label says it
+Fuel Pump Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+"OPERATOR, PRESS: PRINTING",Factory work,yes,label says it
+STONEMASON(CONSTRUCTION),"Masonry, tiling and plastering",yes,label says it
+Loader Driver,"Crane, digger and forklift operating",yes,label says it
+Assistant Painter,Painting,yes,label says it
+Technician(female),Label does not say the work,no,one word that could be several jobs
+Senior I and C Tech,Machine upkeep and technical work,no,"technical, trade not clear"
+Mechanic Stationary Grade-B,Machine upkeep and technical work,no,"technical, trade not clear"
+Rivet and Button Operator,Sewing and garment factories,yes,label says it
+Autocat,"Engineers, designers and computer professionals",yes,label says it
+Shift Charge Engineer,"Engineers, designers and computer professionals",yes,label says it
+Double Nidle Operator,Sewing and garment factories,yes,label says it
+Neonatal Specialist,"Doctors, nurses and health staff",yes,label says it
+Fuel Man,Car wash and fuel pump,yes,label says it
+Screen Fitter,Machine upkeep and technical work,no,"technical, trade not clear"
+Supervisor(Finishing),Supervisors and foremen,yes,label says it
+Security Duard Female,Guarding,yes,label says it
+Staff Locker Attendant,Other,no,did not fit a group
+Tester,Label does not say the work,no,one word that could be several jobs
+Electro Medical Technician,"Doctors, nurses and health staff",yes,label says it
+Lead Chemist,"Engineers, designers and computer professionals",yes,label says it
+Tiles Seramic,"Masonry, tiling and plastering",yes,label says it
+Multi Technician Facility Background,Machine upkeep and technical work,no,"technical, trade not clear"
+Planters Technician,Farming and gardening,yes,label says it
+Nutrition Specialist,"Doctors, nurses and health staff",yes,label says it
+Gynecologist,"Doctors, nurses and health staff",yes,label says it
+Amah,"House work (cleaning, cooking, children)",yes,label says it
+Medical Science Technician,"Doctors, nurses and health staff",yes,label says it
+CCTV Technician,"Phone, electronics and telecom repair",yes,label says it
+Mechanist Grade-B,Machine upkeep and technical work,no,"technical, trade not clear"
+Orderly(CSU),"Caring for old, sick or young people",no,could be hospital portering
+Sanding worker,Other,no,did not fit a group
+Solid Machine Operator,Factory work,yes,label says it
+Linking Operator and technician,Sewing and garment factories,yes,label says it
+Female Teacher(Biology),Other,yes,label says it
+Pengawas,Supervisors and foremen,yes,label says it
+Chest Doctor,"Doctors, nurses and health staff",yes,label says it
+Comet Keeper,Label does not say the work,no,one word that could be several jobs
+Buruh Kasar,Label does not say the work,yes,what the work is isn't stated
+Islamic Preacher,Other,yes,label says it
+Single Niddle Operator,Sewing and garment factories,yes,label says it
+Material Dump Truck Transport,Driving,yes,label says it
+Physics Teacher,Other,yes,label says it
+Kansai W/Band Operator,Sewing and garment factories,yes,label says it
+Finishing Button,Sewing and garment factories,yes,label says it
+Auto Lubricator,Vehicle repair,yes,label says it
+Fixing shoulder pads and sleeves with automatic machines,Sewing and garment factories,yes,label says it
+Machinist Flatlock,Sewing and garment factories,yes,label says it
+Mechanical Technician (Ammonia),Machine upkeep and technical work,no,"technical, trade not clear"
+Head of Jute Goods Department,Other,no,did not fit a group
+Road Equipment Driver,"Crane, digger and forklift operating",yes,label says it
+Charge Hand Block Layer,Supervisors and foremen,yes,label says it
+Steward Captain,"Waiter, coffee and hotel work",yes,label says it
+Circular Loom Operator,Sewing and garment factories,yes,label says it
+Machinist Interlock,Sewing and garment factories,yes,label says it
+Naval Architect,Metal and shipyard work (not welding),yes,label says it
+Technician to his despair,Label does not say the work,no,one word that could be several jobs
+Road Equipment Technician,"Concrete, road, digging and drilling work",yes,label says it
+Network Electrician,Electrical work,yes,label says it
+Operator of Poultry Factories And Mechanised farms,Animals and poultry,yes,label says it
+Senior Textile Technician,Sewing and garment factories,yes,label says it
+COMMERCIAL FLOORING INSTALLER,"Other building finishing (roofs, glass, insulation, decoration)",yes,label says it
+Pedicurist (Hairdressing and other beauty treatment),Barber and beauty,yes,label says it
+DISPATCHER,"Accounts, office and clerk work",yes,label says it
+KLERK,"Accounts, office and clerk work",yes,label says it
+Extruder Operator,Factory work,yes,label says it
+GRAFTING TECHNICIAN,Farming and gardening,yes,label says it
+Lotus root cultivation,Farming and gardening,yes,label says it
+Massagist,Barber and beauty,yes,label says it
+MANAGING DIRECTOR(COMPANY),"Managers, directors and owners",no,a title; says nothing about the work
+FABRIC CUTTER,Sewing and garment factories,yes,label says it
+CYBER SECURITY SPECIALIST,"Engineers, designers and computer professionals",yes,label says it
+FRIGO BOYS,AC and refrigeration,yes,label says it
+SECRETARY,"Accounts, office and clerk work",yes,label says it
+METAL PAINTING,Painting,yes,label says it
+Jumping work,Label does not say the work,no,one word that could be several jobs
+Power Lines Operator,Electrical work,no,"power station or overhead lines, not house wiring"
+HIGHLY SKILLED PROFESSIONAL,Label does not say the work,yes,what the work is isn't stated
+OPERATIONS LIAISON ASSISTANT,Other,no,did not fit a group
+FACTORY SHEET METAL WORK (MACHINE SHEET METAL OPERATION),Metal and shipyard work (not welding),yes,label says it
+ELECTRICAL SURVEYOR,"Engineers, designers and computer professionals",yes,label says it
+Packaging Machine Operator,"Warehouse, packing and shelves",yes,label says it
+BOOK KEEPER,"Accounts, office and clerk work",yes,label says it
+Concrete Blacksmith,"Concrete, road, digging and drilling work",yes,label says it
+LIAISON OFFICER,"Accounts, office and clerk work",yes,label says it
+STRUCTURAL STEEL WORKS,Steel fixing and scaffolding,yes,label says it
+Dyeing Operator,Sewing and garment factories,yes,label says it
+Wholesaler,Shop and sales work,yes,label says it
+Singer,Other,no,did not fit a group
+I and C Engineer,"Engineers, designers and computer professionals",yes,label says it
+X-Ray Technician,"Doctors, nurses and health staff",yes,label says it
+Cardiologist,"Doctors, nurses and health staff",yes,label says it
+Swarma Maker,Cooking and baking,yes,label says it
+Tea Boy,"Waiter, coffee and hotel work",yes,label says it
+TTE F/M,Label does not say the work,no,one word that could be several jobs
+Time Keeper,"Accounts, office and clerk work",yes,label says it
+Infectious Disease Specialist,"Doctors, nurses and health staff",yes,label says it
+Ophthalmologist,"Doctors, nurses and health staff",yes,label says it
+Mechanist Grade-A,Machine upkeep and technical work,no,"technical, trade not clear"
+Microbiologist,"Doctors, nurses and health staff",yes,label says it
+Tumors Specialist,"Doctors, nurses and health staff",yes,label says it
+Oxigen Driver,Driving,yes,label says it
+Stagers,Label does not say the work,no,one word that could be several jobs
+Lead I and C Engineer,"Engineers, designers and computer professionals",yes,label says it
+Mep Multi Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Edge band machine operator,Factory work,yes,label says it
+Mechanical Technician(Material),Machine upkeep and technical work,no,"technical, trade not clear"
+Schedular,Label does not say the work,no,one word that could be several jobs
+Bellboys,"Waiter, coffee and hotel work",yes,label says it
+G.R.P.,Label does not say the work,no,one word that could be several jobs
+G.R.C.,Label does not say the work,no,one word that could be several jobs
+Supervisor(Instrument),Supervisors and foremen,yes,label says it
+Unskilled Worker In Sugas Production,Farming and gardening,yes,label says it
+Tukang Kimpal,Welding,yes,label says it
+Patrolling Security(With valid UAE Driving License),Guarding,yes,label says it
+Student,Label does not say the work,no,one word that could be several jobs
+Texturising,Sewing and garment factories,yes,label says it
+Pilot,"Engineers, designers and computer professionals",yes,label says it
+Senior Staff Nurse OT (Male),"Doctors, nurses and health staff",yes,label says it
+Private Speech and Hearing Therapist,"Doctors, nurses and health staff",yes,label says it
+Rotating Mechanic Grade-A,Machine upkeep and technical work,no,"technical, trade not clear"
+Hunter,Animals and poultry,yes,label says it
+Mechanical Technician (Ammonia Storage),Machine upkeep and technical work,no,"technical, trade not clear"
+Matrix Designing Technician,Machine upkeep and technical work,no,"technical, trade not clear"
+Porter(Female),Loading and unloading,yes,label says it
+Graphics,"Engineers, designers and computer professionals",yes,label says it
+Agronomist,"Engineers, designers and computer professionals",yes,label says it
+3D MODELLER,"Engineers, designers and computer professionals",yes,label says it
+Product and Construction Designer,"Engineers, designers and computer professionals",yes,label says it
+Dairy Operation,"Meat, fish and food processing",yes,label says it
+HYDRAULICS TOOL SYSTEM SPECIALIST,"Engineers, designers and computer professionals",yes,label says it
+REVERSE ENGINEERING SPECIALIST,"Engineers, designers and computer professionals",yes,label says it
+SHEET PILE TECHNICIAN,"Concrete, road, digging and drilling work",yes,label says it
+Confectionary Development Personnel,"Meat, fish and food processing",yes,label says it
+Workshop Machinery Supervisor,Supervisors and foremen,yes,label says it
+CONSTRUCTION ASSISTAN WORKER,Building labour,yes,"building site, no trade named"
+ENGINEERING MANAGER,"Engineers, designers and computer professionals",yes,label says it
+F&b Runner,"Waiter, coffee and hotel work",yes,label says it
+RESIDENT TECHNICAL OFFICER,Supervisors and foremen,no,checking work; trade not stated
+CARER,"Caring for old, sick or young people",yes,label says it
+POWER PLANT OPERATION IN CHARGE,Supervisors and foremen,yes,label says it
+DESIGN OF VESSELS & RETALTED OPERATION,"Engineers, designers and computer professionals",yes,label says it
+Rotating Mechanic Grade-B,Machine upkeep and technical work,no,"technical, trade not clear"
+ENDOCRINOLOGIST,"Doctors, nurses and health staff",yes,label says it
+LEGAL COUNSEL,"Accounts, office and clerk work",yes,label says it
+TEXTILE CARD GRINDER,Sewing and garment factories,yes,label says it
+CHOREOGRAPHER,Other,yes,label says it
+MARQUEES ERECTOR,Other,no,did not fit a group
+POWER PLANT OPERATION,Electrical work,no,"power station or overhead lines, not house wiring"
+Baby Tutor Employee,"Caring for old, sick or young people",yes,label says it
+Pipe Fitter / Helper,Plumbing and pipes,yes,label says it
+TRAINEE-INDIRECT RELATIONSHIP BETWEEN LOCAL AND OVERSEAS COMPANY,Label does not say the work,no,one word that could be several jobs
+DECOR ENGINEER,"Engineers, designers and computer professionals",yes,label says it
+Male Teacher(Physics),Other,yes,label says it
+Male teacher(Biology),Other,yes,label says it
+Boulanger,Cooking and baking,yes,label says it
+Denting Technician,Vehicle repair,yes,label says it
+OPERATIONS MANGER (construction),"Managers, directors and owners",no,a title; says nothing about the work
+PARQUETRY WORKER,Carpentry and furniture,yes,label says it
+SLAUGHTER,"Meat, fish and food processing",yes,label says it
+JCB Operator,"Crane, digger and forklift operating",yes,label says it
+Specialy & Scope Of Worker,Label does not say the work,yes,what the work is isn't stated
+POWER PLANT ELECTRICAL IN-CHARGE,Electrical work,yes,label says it
+Household Appliance Assembly Fitter (refrigeration equipment),AC and refrigeration,yes,label says it
+Placer(Plasator),Label does not say the work,no,one word that could be several jobs
+Supply and Distribution Manager,"Managers, directors and owners",no,a title; says nothing about the work
+AUXILIARY COINSTRUCTION WORkER,Building labour,yes,"building site, no trade named"
+EXPORT MANAGER,"Managers, directors and owners",no,a title; says nothing about the work
+Maintenance Worker,Machine upkeep and technical work,no,"technical, trade not clear"
+NIGHT STEWARD,"Waiter, coffee and hotel work",yes,label says it
+Sewing Production Technologist,Sewing and garment factories,yes,label says it
+Young Professional,Label does not say the work,yes,what the work is isn't stated

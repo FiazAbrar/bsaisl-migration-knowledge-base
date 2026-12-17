@@ -1,0 +1,11 @@
+# Brief: the map of real roads
+
+Read `DESIGN.md` (Part 1, Standards) and `evidence/demand.md` first.
+
+1. **Counts.** The government's report at https://www.oep.gov.bd/reports/country-clearance answers a data request: GET the same address with the header `X-Requested-With: XMLHttpRequest` and the fields draw, start, length, approval_date_from, approval_date_to, country_id[], gender_id, all_skills=1 (the page's own script shows them). Save clearances by month, country, job label and sex, July 2022 to 16 December 2026, as `map/clearances.csv`. One request at a time, two seconds apart; stop if the site slows or refuses. Check that the months add up to the yearly totals in `evidence/demand-clearances.csv`, and explain any difference.
+2. **Labels.** Sort the labels into about 40 plain groups by what a villager would call the work. Save `map/labels.csv` (label, group, sure: yes or no, why). Keep one group for labels that don't say what the work is ("Worker", "Labour").
+3. **Jumps.** Find every country and label that at least doubled or halved within two months (at least 500 people a month at one end). For the largest twenty, find out what happened: a rule, a war, a closure, a change of label. Save `map/jumps.md`. Where you can't find out, say so.
+4. **Barriers.** For driving, electrical, welding, plumbing, masonry, tailoring, AC repair, phone repair, vehicle repair, cooking, barbering, farming, caregiving and "no trade", in the countries where at least 200 Bangladeshis went for that work in 2026: what stands in the way (nationality, licence, test, language, age, sex). Save `map/barriers.csv` (trade, country, cleared_2026, barrier, rule in one sentence, source url, source date, official yes or no, how to check it). Use our country guides first, and recheck anything older than a year or not official.
+5. **The map.** `map/MAP.md`, at most 1,500 words, in plain words for someone with no background: for each trade, how many went, where, and what stops people; which doors are nearly shut; what the labels can't tell us. Never "in demand". Every number with its dates.
+
+Work only in `map/`. Don't commit, don't start other agents, don't put this project's name or anyone's email in web requests. If a site refuses automated reading, use another source. Your final message: at most 12 lines and the file paths.
