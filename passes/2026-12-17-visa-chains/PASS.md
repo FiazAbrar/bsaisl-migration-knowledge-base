@@ -37,14 +37,14 @@ The lead merges, writes `findings/`, and is the only one who edits `countries/` 
 - `work/<prefix>/`: one researcher's sources, facts and links.
 - `checks/`: the checker's verdicts, one file per round.
 - `findings/<country>.md`: at most two pages for Abrar: the chain, what's new, what's still unknown.
+- `interviews/`: notes from everyone we talk to, one file each, so every agent has the same context.
 - `people-questions.md`: what only a person can answer.
 - `scripts/merge.py`: checks a researcher's work and adds it to the country folder.
-
-Interview notes and names of people we talk to never go in this repository, which is public. They stay in `visa-chains-private/` on Abrar's machine.
 
 ## Decisions
 
 - 17 Dec 2026: only these two countries first; findings go into the existing guides, no new guide (Abrar: no custom documents for each question).
+- 17 Dec 2026: interviews stay in the repository with everything else, because the agents and the guides need the full context (Abrar).
 
 ## Limits
 

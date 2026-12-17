@@ -19,8 +19,9 @@ For the country: what share goes on single visas and on group visas, how "single
 
 ## Before you search
 
-1. Read your country's section "How a job reaches you, and who takes a cut", its Need to know questions, and what `facts.csv` already holds on it. Don't log again what is there.
-2. Check whether a page is already saved: `python3 ../../../../tools/fetch.py --find <text>` from your work folder, and search the country's `sources/_fetchlog.csv`.
+1. Read everything in `interviews/`. It is what insiders told us: use it to know what to look for, and look for evidence for and against it. To cite one, copy the file into your `sources/`, log it with `fetch.py --log`, register it as not official, and say what kind of person said it.
+2. Read your country's section "How a job reaches you, and who takes a cut", its Need to know questions, and what `facts.csv` already holds on it. Don't log again what is there.
+3. Check whether a page is already saved: `python3 ../../../../tools/fetch.py --find <text>` from your work folder, and search the country's `sources/_fetchlog.csv`.
 
 ## Where to look
 
