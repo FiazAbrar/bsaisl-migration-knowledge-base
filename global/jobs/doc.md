@@ -70,7 +70,7 @@ Ask the person selling it, and ask for the answer in writing or a voice message:
 ### Rules for a load-unload visa
 
 - **The skill test:** a loader needs the Saudi skill test (Saudi Arabia guide, Step 3: Pass the skill test). Until about 20 July 2025 visas were given without it [JL0067], and some sellers may still say so. BMET's list from early 2026 has 25 centres that test it [JL0068].
-- **The levy:** firms of nine people or fewer, with an owner who works there full time, have paid no monthly levy on up to two foreign workers [JL0069], or four if they also employ another Saudi [JL0070]. The last extension was for three years [JL0071]. It ends on 21 January 2027 [JL0072], and we found no new extension as of 17 December 2026 [JL0073]. The levy is SR 700 or 800 a month for each worker [JL0074].
+- **The levy:** firms of nine people or fewer, with an owner who works there full time, have paid no monthly levy on up to two foreign workers [JL0069], or four if they also employ another Saudi [JL0070]. The last extension was for three years [JL0071]. It ends on 21 January 2027, Qiwa says [JL0168], and permits are charged by the day for the time after that date, even if renewed earlier [JL0169]. We found no new extension as of 17 December 2026 [JL0073]. By law the firm owes it, not you (Saudi Arabia guide, The iqama: the employer's bill). The levy is SR 700 or 800 a month for each worker [JL0074].
 - **If the sponsor is a labour supplier:** it may lend you to another firm only with an Ajeer permit, and you may work only in the job on your permit (Saudi Arabia guide, What people believe, and the facts).
 
 > **Need to know**

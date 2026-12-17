@@ -1,0 +1,34 @@
+PEOPLE CLEARED TO LEAVE BANGLADESH FOR SAUDI ARABIA, BY THE JOB NAME ON THE VISA
+
+Source: the government's country clearance report, https://www.oep.gov.bd/reports/country-clearance, read on 17 December 2026.
+Added up from the saved report (passes/2026-12-17-jobs-study/map/clearances.csv). 2026 runs from 1 January to 16 December. A clearance is permission to leave Bangladesh, not proof of the work done.
+
+All jobs, 2026: 375,161.
+
+Job name "Cattle Herder": 2025 2,304; 2026 5,489.
+Job name "Kitchen Worker": 2025 5,615; 2026 5,217.
+Job name "Crane Operator": 2025 59; 2026 4,877.
+Job name "Construction Labour": 2025 4,350; 2026 4,756.
+Job name "Driver": 2025 6,443; 2026 4,384.
+Job name "A Builder": 2025 2,813; 2026 3,351.
+Job name "Farm Worker": 2025 1,276; 2026 3,014.
+Job name "Private Driver": 2025 1,186; 2026 2,262.
+Job name "Construction Worker": 2025 15,892; 2026 1,621.
+Job name "Barber": 2025 1,648; 2026 1,032.
+Job name "Heavy Truck Driver": 2025 322; 2026 958.
+Job name "Car Driver": 2025 605; 2026 889.
+Job name "Electrician": 2025 382; 2026 8.
+Job name "Building Electrician": 2025 0; 2026 79.
+Job name "Plumber": 2025 295; 2026 81.
+Job name "Mason": 2025 49; 2026 78.
+Job name "Carpenter": 2025 255; 2026 73.
+Job name "Welder": 2025 0; 2026 0.
+Job name "Painter": 2025 238; 2026 200.
+Job name "Plasterer": 2025 22; 2026 5.
+Job name "Tile Setter": 2025 0; 2026 0.
+Job name "Steel Fixer": 2025 27; 2026 0.
+Job name "Bus Driver": 2025 131; 2026 522.
+Job name "Cook": 2025 275; 2026 82.
+Job name "Waiter": 2025 491; 2026 101.
+
+Job name "Crane Operator" by month in 2026: 2026-01 27; 2026-02 48; 2026-03 87; 2026-04 182; 2026-05 525; 2026-06 390; 2026-07 784; 2026-08 1,287; 2026-09 1,202; 2026-10 156; 2026-11 142; 2026-12 47.
