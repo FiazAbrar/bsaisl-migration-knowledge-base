@@ -28,6 +28,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Tried and dropped:** only telling the AI it may offer a video: 0 of 26 answers did.
 - **Open:** it offers few, and not the same each time. "(খবর অনুযায়ী)" is still common, as the guides seldom name the paper. Nothing is live: Abrar reads the samples first.
 
+## 2026-12-18 · The video dashboard now has the ten topic batches and Germany · agent for Abrar
+
+- **Done:** 13 rows in `roads/roads.csv` (what each batch taught, who is missing), video lists for the Asian and Bangladesh portals made from their transcripts, a "Topics" part in the dashboard's menu, the data built again: 1,092 videos transcribed, 840 used in a guide.
+- **Where:** `passes/2026-12-17-jobs-study/dashboard/`, `roads/roads.csv`, `roads/portals-asia/videos.csv`, `roads/portals-bangladesh/videos.csv`.
+- **Checked by:** opened in a browser. Six videos (Greece and Italy) are transcribed but not in their lists, so the page leaves them out.
+
 ## 2026-12-18 · The money before, the family during, and coming home after · agent for Abrar
 
 - **Why:** our guides told the rules of loans and the list of help, but not how people pay for the journey, who holds the money at home, or what happens to savings after the return.

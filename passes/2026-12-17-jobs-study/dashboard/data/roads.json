@@ -105,7 +105,7 @@
   "listed": 69,
   "transcribed": 20,
   "minutes": 106,
-  "used": 17,
+  "used": 18,
   "learned": "The job name on the visa changes every few months and often isn't the work. It goes well when a real employer needs you and pays you himself. October and November clearances were a quarter of last year's.",
   "missing": "Women, shop and office workers, and anyone with a supervisor title telling his own story."
  },
@@ -171,7 +171,7 @@
   "listed": 43,
   "transcribed": 21,
   "minutes": 162,
-  "used": 11,
+  "used": 12,
   "learned": "Passing is not going: about two in three on the list are never called. There is no private farm visa. A firm with overtime and a free room makes the difference.",
   "missing": "Women, people who finished the full term and came home, people who changed firm."
  },
@@ -328,5 +328,148 @@
   "used": 16,
   "learned": "Hold that country's own permit for a real job before you go to Spain or France. Don't borrow the fee for Australia.",
   "missing": "Women telling their own story, refused students, anyone with a lawful work visa."
+ },
+ {
+  "road": "Scams, brokers and agencies",
+  "people": 0,
+  "searches": 18,
+  "listed": 50,
+  "transcribed": 50,
+  "minutes": 379,
+  "used": 38,
+  "learned": "A deal has eight moments, and each is a place to stop. Pay only when you have checked the visa yourself, BMET has cleared you and the airline confirms the ticket, into the agency's own bank account.",
+  "missing": "A broker who explains himself, what each one keeps, and an agency owner."
+ },
+ {
+  "road": "Getting money back",
+  "people": 0,
+  "searches": 19,
+  "listed": 24,
+  "transcribed": 24,
+  "minutes": 174,
+  "used": 19,
+  "learned": "BMET recovered about Tk 48,000 for each complaint it settled in 2025; the men in one study had spent Tk 4.58 lakh. The village court takes a claim within 60 days. Legal advice from the government is free for anyone.",
+  "missing": "People who won their money back. Almost nobody films it."
+ },
+ {
+  "road": "Skills, training centres and tests",
+  "people": 0,
+  "searches": 0,
+  "listed": 34,
+  "transcribed": 34,
+  "minutes": 227,
+  "used": 28,
+  "learned": "A trade pays more if you really do it there, but a course is no ticket: about 16 of every 100 welding trainees at government centres got work abroad.",
+  "missing": "Trainees who passed and then found the job they trained for."
+ },
+ {
+  "road": "Injury, jail, silence, ransom and death",
+  "people": 0,
+  "searches": 49,
+  "listed": 38,
+  "transcribed": 38,
+  "minutes": 311,
+  "used": 29,
+  "learned": "The family that acts in the first days, with the right papers, gets answers. Send home copies of your papers before anything happens.",
+  "missing": "A Bangladeshi who was paid for a work injury in the Gulf."
+ },
+ {
+  "road": "Women who go",
+  "people": 0,
+  "searches": 0,
+  "listed": 35,
+  "transcribed": 35,
+  "minutes": 385,
+  "used": 27,
+  "learned": "Keep the pay in your own name, agree who at home acts if you go silent, and write the embassy's number down before you fly. The employer is luck, and matters more than all three.",
+  "missing": "The agency's house in Dhaka, the safe home from inside, nurses, hospital cleaners."
+ },
+ {
+  "road": "The work and what is left each month",
+  "people": 0,
+  "searches": 67,
+  "listed": 61,
+  "transcribed": 61,
+  "minutes": 427,
+  "used": 50,
+  "learned": "On about SR 1,000 a month, food takes about half. Work out the sum on basic pay only. The UAE has cleared no delivery riders since October.",
+  "missing": "A full payslip from 2026, and a Bangladeshi rider in the Maldives."
+ },
+ {
+  "road": "Loans, family and coming home",
+  "people": 0,
+  "searches": 71,
+  "listed": 40,
+  "transcribed": 40,
+  "minutes": 455,
+  "used": 34,
+  "learned": "Savings were lost in trades people didn't know, through hired managers, or in one relative's account. What worked began small, with the owner there.",
+  "missing": "A moneylender's 2026 rate, what children felt, anyone ten years on."
+ },
+ {
+  "road": "The Bangladesh paperwork on screen",
+  "people": 0,
+  "searches": 0,
+  "listed": 0,
+  "transcribed": 29,
+  "minutes": 197,
+  "used": 26,
+  "learned": "Registration, fingerprints, the three-day course, clearance, passport and police clearance, done yourself on a phone, with the government's own fees.",
+  "missing": "Someone who got clearance alone, without an agency."
+ },
+ {
+  "road": "Saudi apps and sites",
+  "people": 0,
+  "searches": 16,
+  "listed": 34,
+  "transcribed": 34,
+  "minutes": 213,
+  "used": 31,
+  "learned": "Absher, Qiwa, Najiz and Musaned, step by step. A house worker reported absent has 60 days.",
+  "missing": "Anyone filing for unpaid wages on Najiz."
+ },
+ {
+  "road": "Apps and sites in Qatar, Kuwait, Oman and the UAE",
+  "people": 0,
+  "searches": 40,
+  "listed": 48,
+  "transcribed": 48,
+  "minutes": 231,
+  "used": 43,
+  "learned": "How to see your own contract, permit and reports against you. In Qatar leave within 14 days of a cancelled permit.",
+  "missing": "Someone filing a labour complaint on screen."
+ },
+ {
+  "road": "Apps and sites in Malaysia, Singapore, the Maldives, Jordan and South Korea",
+  "people": 0,
+  "searches": 45,
+  "listed": 39,
+  "transcribed": 39,
+  "minutes": 198,
+  "used": 28,
+  "learned": "How to check a pass, a permit and a company yourself. South Korea's HiKorea site was broken into in December 2026.",
+  "missing": "Someone checking a paper that turned out false."
+ },
+ {
+  "road": "Checking papers and booking for Italy, Japan and the UK",
+  "people": 0,
+  "searches": 30,
+  "listed": 35,
+  "transcribed": 35,
+  "minutes": 261,
+  "used": 31,
+  "learned": "Use the official lists: the UK sponsor file, Japan's school list, the employer's own messages in Italy. Japan's tests no longer take bKash.",
+  "missing": "What a forged nulla osta gets wrong, and what VFS dates are sold for in Dhaka."
+ },
+ {
+  "road": "Germany",
+  "people": 18,
+  "searches": 5,
+  "listed": 38,
+  "transcribed": 38,
+  "minutes": 414,
+  "used": 28,
+  "learned": "Most come to study. Training with pay is the road that fits most people, and it needs B1 or B2 German first.",
+  "missing": "A nurse, a driver, and anyone who finished training and stayed."
  }
 ]
