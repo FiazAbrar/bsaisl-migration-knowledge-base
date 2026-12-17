@@ -125,13 +125,11 @@ open more sections cost more. Each answer's tokens, cache reads and writes, and 
 - **Daily AI budget per channel:** web $3, WhatsApp $10, Telegram $3 (`BUDGET_*_USD`). When one is spent, only
   that channel pauses until midnight Bangladesh time. Counted from the cost OpenRouter reports for each reply.
 - At most 8 tool steps per answer (`MAX_STEPS`, `src/ai/answerer.ts`).
-- `LLM_MAX_OUTPUT_TOKENS` (default 1,500) caps each step's output. Bangla takes many more tokens than English:
-  at 900, Bangla answers were cut off mid-line.
-- `LLM_TIMEOUT_MS` (default 45 seconds).
-- Messages over 500 characters are refused before they reach the model.
+- Nothing caps how long the AI thinks or writes (`src/ai/models.ts` says why).
+- One answer may take up to 2 minutes (`AI_TIMEOUT_MS`).
+- Messages over 20,000 characters are refused before they reach the model.
 
 ## Settings
 
-All in `.env.example`, with explanations: `OPENROUTER_API_KEY`, `LLM_TIMEOUT_MS`, `LLM_MAX_OUTPUT_TOKENS`, `CONTEXT_TOKEN_BUDGET` (how much of the
-conversation the model sees, besides the profile card and summary), `BUDGET_*_USD`,
+All in `.env.example`, with explanations: `OPENROUTER_API_KEY`, `BUDGET_*_USD`,
 `VOICE_NOTES`, `VOICE_MAX_MB`, `VOICE_MAX_SECONDS`, `GUARD_VOICE_PER_DAY`.

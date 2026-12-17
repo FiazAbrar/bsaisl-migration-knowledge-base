@@ -31,8 +31,7 @@ export function openRouterModel(apiKey: string, model: string, reasoningTokens =
     usage: { include: true },
     provider: { data_collection: "deny", zdr: true },
     cache_control: { type: "ephemeral" },
-    // Thinking before answering, within a fixed budget; the caller adds it to the output cap, because
-    // Anthropic counts thinking against it and a Bangla answer alone can take 1,400 tokens.
+    // A fixed thinking budget, if one is set; otherwise the model thinks as much as it needs.
     ...(reasoningTokens > 0 ? { reasoning: { max_tokens: reasoningTokens } } : {}),
   });
 }
@@ -42,7 +41,6 @@ export function createAnswerer(config: Config, deps: { store: MemoryStore; guard
   if (!ai.apiKey) return { answerer: new TestModeAnswerer() };
   const answerer = new AiAnswerer({
     model: openRouterModel(ai.apiKey, ai.model, ai.reasoningTokens),
-    maxOutputTokens: ai.maxOutputTokens + ai.reasoningTokens,
     timeoutMs: ai.timeoutMs,
   });
   const afterAnswer = createMemoryUpdater({

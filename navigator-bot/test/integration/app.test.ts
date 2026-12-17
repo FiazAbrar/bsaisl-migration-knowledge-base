@@ -229,7 +229,7 @@ describe("Telegram", () => {
 describe("web chat", () => {
   it("gives a session, then answers through the AI SDK stream", async () => {
     const config = await (await app.http.request("/api/config")).json();
-    expect(config).toMatchObject({ max_chars: 500, turnstile_site_key: null });
+    expect(config).toMatchObject({ max_chars: 20_000, turnstile_site_key: null });
     expect((config as { countries: { slug: string }[] }).countries.map((c) => c.slug)).toEqual([
       "saudi-arabia",
       "malaysia",
