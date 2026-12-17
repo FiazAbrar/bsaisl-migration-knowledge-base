@@ -1,5 +1,7 @@
 # How to do one corridor from what people say, start to finish
 
+**Hard rule: no paid API** (OpenRouter or any other) unless the job can't be done without it and Abrar has said yes to that run and its price. Read, sort, check and write yourself.
+
 For the person or agent given one corridor. The question: **what really happens to people who go, and what decides whether it goes well?** Assume every claim is false until you have a reason to believe it. Videos are where you get ideas and see what the official pages never say. The conclusion is yours. Read `ROAD.md` (step 7, the mistakes checkers keep finding) and `SOURCING.md` first. This file wins where they differ. Work from this folder. Don't commit. Never put a project or personal name in a web request.
 
 1. **Read our guide on the country first,** all of "Background" and the main work visa, so you know what we already say. Write down for yourself what it can't answer.

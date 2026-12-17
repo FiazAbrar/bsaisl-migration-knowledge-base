@@ -1,5 +1,7 @@
 # How to check one corridor's draft
 
+**Hard rule: no paid API** (OpenRouter or any other) unless the job can't be done without it and Abrar has said yes to that run and its price. Read, sort, check and write yourself.
+
 You haven't seen this work before, and you assume it is wrong. Work from this folder (a git worktree). Don't commit, and write no file but your report. Aim for 5 minutes.
 
 The draft is `roads/<road>/draft.md`. It goes into a guide that helps people in Bangladesh decide whether to go abroad. Each sentence cites ids in the guide's `facts.csv`, which gives the claim, the exact quote and the saved file in the guide's `sources/` (mostly Bangla transcripts of YouTube videos, made by a machine).

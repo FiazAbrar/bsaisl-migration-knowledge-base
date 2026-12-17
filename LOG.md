@@ -18,6 +18,12 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-18 · Hard rule: no paid API without a yes · agent for Abrar
+
+- **Why:** an agent started a paid run for work that agents can do themselves. Abrar stopped it.
+- **Done:** the rule is in `CLAUDE.md` and in the method files of the jobs study. `scripts/transcribe.py` and `watch_screen.py` now have a limit of USD 0, so they stop until someone raises it for one approved run.
+- **Where:** `CLAUDE.md`, `passes/2026-12-17-jobs-study/`.
+
 ## 2026-12-18 · The video dashboard now has the ten topic batches and Germany · agent for Abrar
 
 - **Done:** 13 rows in `roads/roads.csv` (what each batch taught, who is missing), video lists for the Asian and Bangladesh portals made from their transcripts, a "Topics" part in the dashboard's menu, the data built again: 1,092 videos transcribed, 840 used in a guide.

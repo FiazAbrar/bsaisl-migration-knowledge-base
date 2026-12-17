@@ -79,6 +79,12 @@ Two drafts exist: Saudi Arabia (`countries/saudi-arabia/`) and Malaysia (`countr
 - **Read official PDFs in full,** page by page if the text layer garbles the Bangla.
 - **Never stop at the first answer.** Research every step more deeply than feels necessary.
 
+## Hard rule: no paid API
+
+No agent uses the paid API (OpenRouter, or any other paid service) unless the job can't be done without it **and the person who pays for it has said yes to that run and its price**. Reading, summarising, sorting, translating, checking and writing are done by Claude and its subagents, never by an API call.
+
+The API is needed only for turning sound into text, reading what is on a video's screen, and the bot's own answers. Before such a run: say what it is for and what it costs, then wait. Trying the bot by hand means three questions at most. Every brief for a subagent repeats this rule.
+
 ## Research process
 
 1. **Split the research by topic:** the main work route; every other visa (visit, family, tourist, student, pilgrimage and so on), visa change, asylum and children; the Bangladesh side and corridor numbers; scams and how to check each document is real. Subagents can run these in parallel.
