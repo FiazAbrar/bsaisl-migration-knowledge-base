@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-18 · Every video fact now says who said it, where he is and in which video · agent for Abrar
+
+- **Done:** "one man says", "a presenter says", "a worker there", "a video maker" and the like, where the fact comes from a YouTube video, now give the person's job and place, and the channel with its month and year. About 740 places in 25 guides: Other destinations 204, Jobs 129, Germany 67, Saudi Arabia 40, UAE 30, Qatar 24, Malaysia 22, Italy 21, Oman 19, Japan 18, United States 18, Cambodia 17, Canada 16, Greece 16, Kuwait 15, Brunei 14, United Kingdom 13, South Korea 11, FAQ 11, Kyrgyzstan 9, Lebanon 9, Departure 7, Services 6, Singapore 1, Dalal scams 1. No figure, citation, advice or order changed. People are named only where they run the channel under that name or are public; a worker filmed by others is told by job and place.
+- **Where:** `doc.md`, `README.md` and the .docx of those guides. The rule is in `passes/2026-12-17-jobs-study/CORRIDOR.md`, "The rule on sources".
+- **Checked by:** each guide rebuilt; no citation missing; the cited ids are the same, in the same order, as before; a script checked that no number was lost; `npm run kb:check` run. Who each speaker is comes from the videos' lists, the logged facts and the transcript heads, with the transcript opened where those weren't clear. Not every transcript was read again in full, and no independent reader has checked it.
+- **Corrected on the way:** Jobs said a "deported worker" was being interviewed in the Bp Shojib Khan video of December 2026. He works at a McDonald's and wasn't deported.
+- **Open:** three facts whose source is unclear. Greece: "more than 20" stranded men complained to the Embassy (our transcript says at least 30, YouTube's captions 23). Oman: "sometimes more" than Tk 4 lakh (the line is garbled). Lebanon: US$400 to 500 a month stands under Women, but the transcript doesn't show the speaker is a woman. Facts from saved files that don't start with `yt-` (comments, older video notes) were left as they are.
+
 ## 2026-12-17 · Saudi apps and sites, step by step; household workers do have 60 days · agent for Abrar
 
 - **Corrected, and urgent:** earlier today the guide said a household worker reported absent doesn't have 60 days. The Saudi labour ministry's pages say he or she does: 60 days from the day the work stopped or the report was made; in the first two years only to leave for good, after two years to leave or move. "Absent from work" may show only after they are over, so the guide says to act the same day. Changed in every sentence, in the Saudi and Jobs guides.

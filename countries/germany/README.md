@@ -6,7 +6,7 @@ Sources checked up to 17 Dec 2026.
 
 How to go to Germany on a Bangladeshi passport, road by road, step by step. A raised number such as 3 is an official source. N3 is a news, NGO, research or video source, listed under "Needs an official source". A year, like N3 (2022), marks a source older than 2025. "Need to know" marks a point no source has yet confirmed.
 
-Tk is the Bangladeshi taka (1 lakh is Tk 100,000). One euro (EUR, €) costs you more when you pay from Bangladesh than it brings when you send it home. So money you pay from Bangladesh is counted at Tk 142 for one euro, the rate one Bangladeshi graduate in Stuttgart counted with in October 2026 <sup>[N1](#n1), [1:18](https://www.youtube.com/watch?v=iNFfUbTpxww&t=78s)</sup>. Money you earn in Germany is counted at Tk 133, the market rate on 17 December 2026 <sup>[N2](#n2)</sup>.
+Tk is the Bangladeshi taka (1 lakh is Tk 100,000). One euro (EUR, €) costs you more when you pay from Bangladesh than it brings when you send it home. So money you pay from Bangladesh is counted at Tk 142 for one euro, the rate Asif Rahaman, a Bangladeshi graduate in Stuttgart, counted with on his channel in October 2026 <sup>[N1](#n1), [1:18](https://www.youtube.com/watch?v=iNFfUbTpxww&t=78s)</sup>. Money you earn in Germany is counted at Tk 133, the market rate on 17 December 2026 <sup>[N2](#n2)</sup>.
 
 <a id="contents"></a>
 
@@ -249,7 +249,7 @@ B1 is the level of German where you manage everyday talk. A visit visa never let
 ### 1.3 What it really costs
 
 - **Student:** about Tk 19 to 21.5 lakh before you fly <sup>[N3](#n3), [10:00](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=600s), [N4](#n4), [17:22](https://www.youtube.com/watch?v=rbwbkaECjH8&t=1042s)</sup>. About Tk 16.9 lakh of it is locked in your name and pays your rent and food in the first year <sup>[4](#o4)</sup>. About Tk 2 to 4 lakh never comes back <sup>[N4](#n4), [17:49](https://www.youtube.com/watch?v=rbwbkaECjH8&t=1069s)</sup>.
-- **Training:** about Tk 3.4 to 4.8 lakh for a person who does it alone. That is our sum from one trainee's bills <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s), [12:05](https://www.youtube.com/watch?v=m6E2fXjebAc&t=725s), [8:49](https://www.youtube.com/watch?v=m6E2fXjebAc&t=529s)</sup>. If the pay is under EUR 1,048 a month you also lock in the gap <sup>[6](#o6)</sup>. Unpaid school training needs about Tk 16.3 lakh in the account.
+- **Training:** about Tk 3.4 to 4.8 lakh for a person who does it alone. That is our sum from the bills of Sajjadur Rahman, a Bangladeshi trainee in Germany (his own channel, March 2026) <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s), [12:05](https://www.youtube.com/watch?v=m6E2fXjebAc&t=725s), [8:49](https://www.youtube.com/watch?v=m6E2fXjebAc&t=529s)</sup>. If the pay is under EUR 1,048 a month you also lock in the gap <sup>[6](#o6)</sup>. Unpaid school training needs about Tk 16.3 lakh in the account.
 - **Opportunity Card:** about Tk 18.6 lakh to lock in for the year, plus the check of your papers, the visa fee, insurance and the flight.
 - **Skilled job or recognition partnership:** about Tk 40,000 with a degree and Tk 32,000 with a diploma, for the check of your papers and the visa fee. A diploma holder who wants full recognition first pays EUR 100 to 600 (Tk 14,200 to 85,200) for that instead of the EUR 150 paper <sup>[7](#o7)</sup>. Add Tk 35,000 if the embassy checks your papers <sup>[8](#o8)</sup>, about Tk 7,150 for BMET clearance, the flight and the first weeks.
 
@@ -442,7 +442,7 @@ Nobody sells the German visa at its root. There is no quota for Bangladeshis tha
 - **The state checks the job.** The Federal Employment Agency looks at the contract and the pay before most work visas are given (see "[Step 4: Approval of the job](#step-4-approval-of-the-job)").
 - **You apply in person** with your own account, fingerprints and passport.
 
-So the money is made around the visa: language courses, "file processing", translations and promises. The choke point is the embassy's queue. One video maker says agencies are busy selling help with the new portal <sup>[N14](#n14), [4:04](https://www.youtube.com/watch?v=T7EQ-SUmlk4&t=244s)</sup>. The embassy itself works with no visa agent <sup>[N6](#n6)</sup>.
+So the money is made around the visa: language courses, "file processing", translations and promises. The choke point is the embassy's queue. The man in Germany who runs Rakibul on Point and sells services himself says (November 2026) agencies are busy selling help with the new portal <sup>[N14](#n14), [4:04](https://www.youtube.com/watch?v=T7EQ-SUmlk4&t=244s)</sup>. The embassy itself works with no visa agent <sup>[N6](#n6)</sup>.
 
 <a id="what-you-pay-and-what-you-earn-and-keep"></a>
 
@@ -454,7 +454,7 @@ So the money is made around the visa: language courses, "file processing", trans
 
 | A month in Germany, 2026 | Before deductions | In your hand | What is left after living |
 |---|---|---|---|
-| Part-time work, 80 hours (one former student's figures) | | EUR 1,047 <sup>[N1](#n1), [3:53](https://www.youtube.com/watch?v=iNFfUbTpxww&t=233s)</sup> | EUR 184, about Tk 24,000 <sup>[N1](#n1), [7:09](https://www.youtube.com/watch?v=iNFfUbTpxww&t=429s)</sup>. About EUR 70 to 80 at the insurance price after age 30 <sup>[N1](#n1), [5:40](https://www.youtube.com/watch?v=iNFfUbTpxww&t=340s)</sup> |
+| Part-time work, 80 hours (figures of Asif Rahaman, a graduate in Stuttgart, October 2026) | | EUR 1,047 <sup>[N1](#n1), [3:53](https://www.youtube.com/watch?v=iNFfUbTpxww&t=233s)</sup> | EUR 184, about Tk 24,000 <sup>[N1](#n1), [7:09](https://www.youtube.com/watch?v=iNFfUbTpxww&t=429s)</sup>. About EUR 70 to 80 at the insurance price after age 30 <sup>[N1](#n1), [5:40](https://www.youtube.com/watch?v=iNFfUbTpxww&t=340s)</sup> |
 | Nurse in the first year of training | EUR 1,491 <sup>[48](#o48)</sup> | about EUR 1,160 | about EUR 340 to 460, Tk 45,000 to 61,000 |
 | Cook in the first year of training | EUR 1,120 <sup>[49](#o49)</sup> | about EUR 880 | about EUR 60 to 180, Tk 8,000 to 24,000 |
 | Single worker on EUR 2,500 | EUR 2,500 | about EUR 1,769 | depends on rent |
@@ -482,10 +482,10 @@ Less than in the Gulf, but more than most people think.
 #### 2.6.1 What goes wrong
 
 - **The wait eats the plan.** Admission letters and language certificates run out while people wait for the embassy.
-- **No work in the first months.** One student found none for two or three months and lived on his blocked money <sup>[N15](#n15), [18:14](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=1094s)</sup>.
+- **No work in the first months.** Rokon, a Bangladeshi master's student in Koblenz and then Cologne, found none for two or three months and lived on his blocked money (Rokon on the Road, September 2026) <sup>[N15](#n15), [18:14](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=1094s)</sup>.
 - **A university that doesn't count.** Berlin refused almost 200 students of mostly online or mixed courses by January 2026 <sup>[N16](#n16)</sup>.
 - **Training breaks off.** The company can end it in the first months without a reason <sup>[52](#o52)</sup>. See "If it goes wrong" for how often it happens.
-- **A computing degree brings no quick job.** A Bangladeshi team leader there says he has hired nobody in four years <sup>[N17](#n17), [12:42](https://www.youtube.com/watch?v=dWa2Nc6dKzk&t=762s)</sup>.
+- **A computing degree brings no quick job.** A Bangladeshi who leads a computing team there says (Mostafiz, September 2026) he has hired nobody in four years <sup>[N17](#n17), [12:42](https://www.youtube.com/watch?v=dWa2Nc6dKzk&t=762s)</sup>.
 
 <a id="what-people-believe-and-the-facts"></a>
 
@@ -521,7 +521,7 @@ Study is the main road from Bangladesh to Germany. In 2025 the embassy in Dhaka 
 
 - **Fees:** most public universities charge no tuition, only a fee each semester <sup>[57](#o57)</sup>. Some now charge, so check (see [Step 2: Choose a real university and a course you can pay for](#step-2-choose-a-real-university-and-a-course-you-can-pay-for)).
 - **Money:** you must show €11,904 (about Tk 16.9 lakh) for one year, which you get back month by month <sup>[4](#o4)</sup>.
-- **Time:** in February 2026 the embassy was calling master's applicants after 30 months <sup>[N20](#n20), [0:58](https://www.youtube.com/watch?v=xNyOigzqwyk&t=58s)</sup> and bachelor's applicants after 27 months <sup>[N20](#n20), [4:40](https://www.youtube.com/watch?v=xNyOigzqwyk&t=280s)</sup>, says one former student who follows the list. Nobody knows yet how long the new portal takes <sup>[13](#o13)</sup>.
+- **Time:** in February 2026 the embassy was calling master's applicants after 30 months <sup>[N20](#n20), [0:58](https://www.youtube.com/watch?v=xNyOigzqwyk&t=58s)</sup> and bachelor's applicants after 27 months <sup>[N20](#n20), [4:40](https://www.youtube.com/watch?v=xNyOigzqwyk&t=280s)</sup>, says Asif Rahaman, a graduate in Stuttgart who follows the list (his own channel). Nobody knows yet how long the new portal takes <sup>[13](#o13)</sup>.
 - **Work:** you can work part-time, but not enough hours to count on it for everything (see [Working while you study](#working-while-you-study)).
 
 <a id="step-1-find-your-way-in-after-hsc-a-levels-or-a-bachelors"></a>
@@ -571,7 +571,7 @@ Read the university's own fee page for the semester you start. If your course ha
 
 ### 3.3 Step 3: Take the language test
 
-1. <a id="step-3-take-the-language-test-item-1"></a>**Course in English:** take IELTS or TOEFL. You are excused only if your bachelor's is from Australia, the UK or the US <sup>[4](#o4)</sup>. A letter saying you studied in English may win you admission, but it is not on the embassy's list. One man who prepares students says the same <sup>[N25](#n25), [31:16](https://www.youtube.com/watch?v=76cyfZy11OE&t=1876s)</sup>.
+1. <a id="step-3-take-the-language-test-item-1"></a>**Course in English:** take IELTS or TOEFL. You are excused only if your bachelor's is from Australia, the UK or the US <sup>[4](#o4)</sup>. A letter saying you studied in English may win you admission, but it is not on the embassy's list. MK Haque, who prepares students for applications, says the same (his own channel, November 2026) <sup>[N25](#n25), [31:16](https://www.youtube.com/watch?v=76cyfZy11OE&t=1876s)</sup>.
 2. <a id="step-3-take-the-language-test-item-2"></a>**Course in German:** the embassy recommends at least a B1 certificate with a good result <sup>[4](#o4)</sup>. B1 is the level where you manage everyday talk. Your course may ask for more, so read its page.
 3. <a id="step-3-take-the-language-test-item-3"></a>**Which tests count:** TELC, TOEFL, IELTS and other tests certified by ALTE, a European group of testing bodies. You must sit them in person. Tests taken online at home are normally refused <sup>[13](#o13)</sup>.
 4. <a id="step-3-take-the-language-test-item-4"></a>**How old:** as a rule, no more than one year <sup>[13](#o13)</sup>. If you retook one part, the date of the oldest part counts <sup>[13](#o13)</sup>. The queue in the portal can be longer than that, so ask the embassy before you pay for a second test. If you already used a certificate to enrol at the university, bring that one, even if it has run out since <sup>[13](#o13)</sup>. The embassy can ask for a new one if it doubts your level <sup>[13](#o13)</sup>.
@@ -587,7 +587,7 @@ Read the university's own fee page for the semester you start. If your course ha
 3. <a id="step-4-apply-to-universities-item-3"></a>**Pay** €75 (about Tk 10,700) for the first course and €30 (about Tk 4,300) for each further course in the same semester <sup>[70](#o70)</sup>. Pay only inside your My assist account, by Visa or Mastercard or by bank transfer. uni-assist works with no agency and sends payment requests nowhere else <sup>[62](#o62)</sup>.
 4. <a id="step-4-apply-to-universities-item-4"></a>**Send for Bangladesh:** your SSC and HSC certificates with mark sheets, your degree and transcripts if you have them, and your university's grading system <sup>[62](#o62)</sup>. If you apply after one year of study, the transcript must show the courses by semester or year <sup>[62](#o62)</sup>.
 5. <a id="step-4-apply-to-universities-item-5"></a>**Start early.** HTW Berlin, for example, advises sending papers two months before the last date <sup>[71](#o71)</sup>. It keeps only 5% of its places for people from outside Europe, and 12% in international courses <sup>[71](#o71)</sup>.
-6. <a id="step-4-apply-to-universities-item-6"></a>**Apply to several.** Offers are uneven: one student got three from four applications <sup>[N3](#n3), [2:47](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=167s)</sup>, another got one from twelve <sup>[N4](#n4), [5:21](https://www.youtube.com/watch?v=rbwbkaECjH8&t=321s)</sup>.
+6. <a id="step-4-apply-to-universities-item-6"></a>**Apply to several.** Offers are uneven: a bachelor's student who came in 2026 got three from four applications (Bindu Cristiano, August 2026) <sup>[N3](#n3), [2:47](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=167s)</sup>, and Rokon, a master's student, got one from twelve (Rokon on the Road, October 2026) <sup>[N4](#n4), [5:21](https://www.youtube.com/watch?v=rbwbkaECjH8&t=321s)</sup>.
 
 The admission letter is called "Zulassungsbescheid". Without it you can't enter the visa portal <sup>[4](#o4)</sup>.
 
@@ -597,7 +597,7 @@ The admission letter is called "Zulassungsbescheid". Without it you can't enter 
 
 **What you don't get back,** for one person at a public university with no tuition:
 
-- IELTS, one try: about Tk 25,000 <sup>[N3](#n3), [2:31](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=151s)</sup>. That student had to sit it twice.
+- IELTS, one try: about Tk 25,000 <sup>[N3](#n3), [2:31](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=151s)</sup>. The bachelor's student who gives this price had to sit it twice (Bindu Cristiano, August 2026).
 - uni-assist, three courses: €135, about Tk 19,000 <sup>[70](#o70)</sup>
 - Student file at the bank: Tk 8,625 at Eastern Bank <sup>[N26](#n26)</sup>
 - Blocked account fees for 12 months: about €209 to €327, or Tk 30,000 to 46,000 <sup>[N27](#n27)</sup>
@@ -610,7 +610,7 @@ That adds up to about Tk 1.8 to 2.3 lakh. Travel insurance, translations, a room
 
 **What you lock away and get back:** €11,904, about Tk 16.9 lakh <sup>[4](#o4)</sup>.
 
-**What it came to in real life in 2026.** A bachelor's student spent about Tk 21.5 lakh in all <sup>[N3](#n3), [10:00](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=600s)</sup>, and a master's student Tk 21,39,832 <sup>[N4](#n4), [17:22](https://www.youtube.com/watch?v=rbwbkaECjH8&t=1042s)</sup>. The master's student says about Tk 4.2 lakh of that never comes back <sup>[N4](#n4), [17:49](https://www.youtube.com/watch?v=rbwbkaECjH8&t=1069s)</sup>. He had no work in his first two or three months and lived on the blocked money <sup>[N15](#n15), [18:14](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=1094s)</sup>. So don't count on that money to repay a loan.
+**What it came to in real life in 2026.** A bachelor's student spent about Tk 21.5 lakh in all (Bindu Cristiano, August 2026) <sup>[N3](#n3), [10:00](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=600s)</sup>, and Rokon, a master's student who landed in March 2026, Tk 21,39,832 (Rokon on the Road, October 2026) <sup>[N4](#n4), [17:22](https://www.youtube.com/watch?v=rbwbkaECjH8&t=1042s)</sup>. Rokon says about Tk 4.2 lakh of that never comes back <sup>[N4](#n4), [17:49](https://www.youtube.com/watch?v=rbwbkaECjH8&t=1069s)</sup>. He had no work in his first two or three months and lived on the blocked money <sup>[N15](#n15), [18:14](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=1094s)</sup>. So don't count on that money to repay a loan.
 
 <a id="step-6-put-the-money-in-place"></a>
 
@@ -618,7 +618,7 @@ That adds up to about Tk 1.8 to 2.3 lakh. Travel insurance, translations, a room
 
 You prove your living costs in one of three ways <sup>[4](#o4)</sup>. Fees for the course are separate.
 
-**How much.** For 2026 it is €992 a month, or €11,904 for a year. The interior ministry sets it <sup>[73](#o73)</sup>. The embassy asks for the same sum <sup>[4](#o4)</sup>. One student blocked €12,160 <sup>[N3](#n3), [5:45](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=345s)</sup>. The embassy doesn't ask for that. Some account providers add a small buffer and fees on top <sup>[N27](#n27)</sup>.
+**How much.** For 2026 it is €992 a month, or €11,904 for a year. The interior ministry sets it <sup>[73](#o73)</sup>. The embassy asks for the same sum <sup>[4](#o4)</sup>. A bachelor's student who came in 2026 blocked €12,160 (Bindu Cristiano) <sup>[N3](#n3), [5:45](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=345s)</sup>. The embassy doesn't ask for that. Some account providers add a small buffer and fees on top <sup>[N27](#n27)</sup>.
 
 **In 2027.** The sum follows the rates of the German student grant (BAföG) <sup>[74](#o74)</sup>. One student guide says it stays at €992 in 2027 <sup>[N27](#n27)</sup>. But a bill would raise the housing part of that grant by €60 a month from the summer semester of 2027, and parliament was still discussing it in November 2026 <sup>[75](#o75)</sup>. Check the embassy's checklist again before you send the money. The ministry had to publish the 2027 amount by 31 August 2026 <sup>[74](#o74)</sup>, but we could not find the notice.
 
@@ -627,7 +627,7 @@ You prove your living costs in one of three ways <sup>[4](#o4)</sup>. Fees for t
 
 **Way 1: a blocked account (Sperrkonto).** This is an account in your name that lets you take out only €992 a month.
 
-1. <a id="step-6-put-the-money-in-place-item-1"></a>**Choose a provider.** You are free to choose, and you open it online <sup>[76](#o76)</sup>. One student compared three: Fintiba, Expatrio and Coracle <sup>[N3](#n3), [5:07](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=307s)</sup>. The German foreign ministry recommends none of them and takes no responsibility if one fails <sup>[76](#o76)</sup>.
+1. <a id="step-6-put-the-money-in-place-item-1"></a>**Choose a provider.** You are free to choose, and you open it online <sup>[76](#o76)</sup>. The same bachelor's student compared three: Fintiba, Expatrio and Coracle <sup>[N3](#n3), [5:07](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=307s)</sup>. The German foreign ministry recommends none of them and takes no responsibility if one fails <sup>[76](#o76)</sup>.
 2. <a id="step-6-put-the-money-in-place-item-2"></a>**Register with your passport** on the provider's own website <sup>[N28](#n28)</sup>.
 3. <a id="step-6-put-the-money-in-place-item-3"></a>**Open a "student file" at your bank in Bangladesh.** This is the legal way to send study money abroad. Bangladesh Bank lets banks send money to a blocked account abroad for a visa <sup>[77](#o77)</sup>. You do not need the visa first, though some reports say so <sup>[N29](#n29)</sup>. Standard Chartered tells you to start when you have the offer letter <sup>[N30](#n30)</sup>. Eastern Bank asks for a visa copy only "if available" <sup>[N26](#n26)</sup>. If a branch refuses, name the rule: FEPD-1 Circular No. 40 of 30 September 2026, Part C, paragraph 10(2).
    - **Bring:** your admission letter <sup>[77](#o77)</sup> and the university's estimate of yearly costs <sup>[77](#o77)</sup>, each as original and photocopy. Also attested copies of your certificates <sup>[77](#o77)</sup>, and your passport.
@@ -640,7 +640,7 @@ You prove your living costs in one of three ways <sup>[4](#o4)</sup>. Fees for t
 
 **When to pay it in.** Have the blocking confirmation before you send your application. The portal wants every paper uploaded first <sup>[4](#o4)</sup>, and the embassy's list asks for an account that shows the full sum <sup>[4](#o4)</sup>. The transfer can take up to two weeks <sup>[N28](#n28)</sup>, so start in good time.
 
-Two stories you may hear are about another visa, the Opportunity Card. An engineer paid in only when the portal showed one to one and a half months left <sup>[N31](#n31), [8:35](https://www.youtube.com/watch?v=5CWpMNaOqek&t=515s)</sup>. Others uploaded only the paper that the account was open, and paid later. The man who tells this can't promise it works for students <sup>[N32](#n32), [10:00](https://www.youtube.com/watch?v=BjHhk8BoMQc&t=600s)</sup>.
+Two stories you may hear are about another visa, the Opportunity Card. A Bangladeshi electrical engineer who came on it in October 2025 (Life360 Germany, December 2025) paid in only when the portal showed one to one and a half months left <sup>[N31](#n31), [8:35](https://www.youtube.com/watch?v=5CWpMNaOqek&t=515s)</sup>. Others uploaded only the paper that the account was open, and paid later. The man in Germany who tells this (Rakibul on Point, November 2026) can't promise it works for students <sup>[N32](#n32), [10:00](https://www.youtube.com/watch?v=BjHhk8BoMQc&t=600s)</sup>.
 
 **A trap.** You pay the money in before you apply, nobody knows how long the queue is <sup>[13](#o13)</sup>, and your bank checks that you left within one year <sup>[77](#o77)</sup>. If the queue passes a year, ask your bank in writing what happens to the money.
 
@@ -683,11 +683,11 @@ The portal has been open for all student visas since mid-November 2026 <sup>[13]
 - Money proof <sup>[4](#o4)</sup>
 - An English or German translation of everything in Bangla <sup>[4](#o4)</sup>. Send one language, not both. The embassy prefers German <sup>[4](#o4)</sup>.
 
-**The motivation letter** must answer the embassy's own questions: what you studied and why, what you will study and why, why Germany and not another country, and what you will do after the degree <sup>[4](#o4)</sup>. One bachelor's student who moved from law to engineering was told at his interview that his reason was not good enough. He still got the visa <sup>[N3](#n3), [8:05](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=485s)</sup>. Explain any change of subject in the letter.
+**The motivation letter** must answer the embassy's own questions: what you studied and why, what you will study and why, why Germany and not another country, and what you will do after the degree <sup>[4](#o4)</sup>. A bachelor's student who moved from law to engineering (Bindu Cristiano, August 2026) was told at his interview that his reason was not good enough. He still got the visa <sup>[N3](#n3), [8:05](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=485s)</sup>. Explain any change of subject in the letter.
 
 **Not too early.** The embassy gives a visa only within 3 months before you arrive <sup>[4](#o4)</sup>. It asks you not to apply if your arrival is further away <sup>[4](#o4)</sup>. It doesn't say how this fits with the portal's waiting list.
 
-**Then do this** (the clicks are from one video maker's walkthrough of 17 November 2026):
+**Then do this** (the clicks are from the walkthrough by MK Haque, who prepares students, on his channel on 17 November 2026):
 
 1. Open https://digital.diplo.de. Choose "visa for study purpose and seeking a university place", then Bangladesh and Dhaka <sup>[N25](#n25), [3:14](https://www.youtube.com/watch?v=76cyfZy11OE&t=194s)</sup>.
 2. Make an account with an email address that only you can open. The portal confirms it with a code sent by email <sup>[N25](#n25), [3:14](https://www.youtube.com/watch?v=76cyfZy11OE&t=194s)</sup>.
@@ -696,7 +696,7 @@ The portal has been open for all student visas since mid-November 2026 <sup>[13]
 5. Send it. VFS, the embassy's service company, does a first check <sup>[5](#o5)</sup>.
 6. Log in often and answer every request by its date. A missing paper is likely to end in refusal <sup>[4](#o4)</sup>.
 
-The embassy can't say how long the wait is, and doesn't promise it gets shorter <sup>[4](#o4)</sup>. It also doesn't hurry for your semester dates <sup>[13](#o13)</sup>. Many people called from the old list no longer had a valid admission letter, says the same former student <sup>[N20](#n20), [3:22](https://www.youtube.com/watch?v=xNyOigzqwyk&t=202s)</sup>. Ask your university how long your letter stays valid, and apply again for the next semester if it runs out.
+The embassy can't say how long the wait is, and doesn't promise it gets shorter <sup>[4](#o4)</sup>. It also doesn't hurry for your semester dates <sup>[13](#o13)</sup>. Many people called from the old list no longer had a valid admission letter, says Asif Rahaman, a graduate in Stuttgart who follows the list (February 2026) <sup>[N20](#n20), [3:22](https://www.youtube.com/watch?v=xNyOigzqwyk&t=202s)</sup>. Ask your university how long your letter stays valid, and apply again for the next semester if it runs out.
 
 > **Need to know**
 > - Can you register in the portal more than 3 months before your semester starts, to hold a place on the waiting list? Or must you wait?
@@ -710,8 +710,8 @@ The embassy can't say how long the wait is, and doesn't promise it gets shorter 
 1. <a id="step-8-go-to-vfs-then-wait-for-the-decision-item-1"></a>**Book and pay.** When the first check is done, you book a date with VFS <sup>[4](#o4)</sup>. Pay its fee first. You don't get it back <sup>[72](#o72)</sup>. VFS shows Tk 1,422 for master's students and for qualified students <sup>[72](#o72)</sup>. If you go for a bachelor's, check the amount shown to you. Upload the receipt to the portal <sup>[72](#o72)</sup>.
 2. <a id="step-8-go-to-vfs-then-wait-for-the-decision-item-2"></a>**Go to the VFS Germany centre in Banani, Dhaka** <sup>[72](#o72)</sup>. Be early: more than 15 minutes late means a new date <sup>[4](#o4)</sup>.
 3. <a id="step-8-go-to-vfs-then-wait-for-the-decision-item-3"></a>**Bring the originals** of every certificate. Certified copies are refused <sup>[4](#o4)</sup>. Bring your passport, and the visa fee of Tk 10,600 in cash <sup>[72](#o72), [N4](#n4), [10:58](https://www.youtube.com/watch?v=rbwbkaECjH8&t=658s)</sup>. They take your fingerprints and photo <sup>[5](#o5)</sup>.
-4. <a id="step-8-go-to-vfs-then-wait-for-the-decision-item-4"></a>**You may be called for an interview** at the embassy. Your case isn't looked at until after it <sup>[4](#o4)</sup>. One student says only bachelor's applicants are called <sup>[N3](#n3), [7:45](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=465s)</sup>; the embassy says it depends on the case.
-5. <a id="step-8-go-to-vfs-then-wait-for-the-decision-item-5"></a>**Wait at least about four weeks** for the decision <sup>[4](#o4)</sup>. One master's student in 2026 had his visa three to four days after he handed in his papers <sup>[N4](#n4), [11:12](https://www.youtube.com/watch?v=rbwbkaECjH8&t=672s)</sup>. If the embassy checks your papers with the places that issued them, you pay Tk 35,000 more <sup>[5](#o5)</sup>.
+4. <a id="step-8-go-to-vfs-then-wait-for-the-decision-item-4"></a>**You may be called for an interview** at the embassy. Your case isn't looked at until after it <sup>[4](#o4)</sup>. A bachelor's student who came in 2026 says only bachelor's applicants are called (Bindu Cristiano, August 2026) <sup>[N3](#n3), [7:45](https://www.youtube.com/watch?v=e1Ch3IQDa6U&t=465s)</sup>; the embassy says it depends on the case.
+5. <a id="step-8-go-to-vfs-then-wait-for-the-decision-item-5"></a>**Wait at least about four weeks** for the decision <sup>[4](#o4)</sup>. Rokon, a master's student who landed in March 2026, had his visa three to four days after he handed in his papers (Rokon on the Road) <sup>[N4](#n4), [11:12](https://www.youtube.com/watch?v=rbwbkaECjH8&t=672s)</sup>. If the embassy checks your papers with the places that issued them, you pay Tk 35,000 more <sup>[5](#o5)</sup>.
 6. <a id="step-8-go-to-vfs-then-wait-for-the-decision-item-6"></a>**VFS calls you** to collect your passport <sup>[4](#o4)</sup>. Check the name, passport number and dates on the visa at once.
 
 VFS has no say in the decision <sup>[13](#o13)</sup>. You must live in Bangladesh to apply in Dhaka <sup>[4](#o4)</sup>.
@@ -729,21 +729,21 @@ Don't buy a ticket you can't change before you have the visa. For what to do bef
 3. <a id="if-your-visa-is-refused-item-3"></a>**Choose between two roads:**
    - **Apply again,** at any time, with the fault fixed and the full fee <sup>[82](#o82)</sup>. This is the normal road if a paper was missing or weak.
    - **Go to court in Berlin** (Verwaltungsgericht Berlin). You have one month from the day you get the refusal <sup>[82](#o82)</sup>. It costs about €480 (about Tk 68,000), paid first <sup>[82](#o82)</sup>, and takes several months <sup>[82](#o82)</sup>. The claim must be in German, with your address, your reasons and a copy of the refusal <sup>[84](#o84)</sup>. You send it by post or fax. Name someone in Germany who can receive the court's letters for you <sup>[84](#o84)</sup>. You don't need a lawyer <sup>[84](#o84)</sup>.
-4. <a id="if-your-visa-is-refused-item-4"></a>**Get your blocked money back.** Send the refusal letter to your provider. The letter alone is enough to free the money <sup>[76](#o76)</sup>. One video maker says it goes back to the bank account it came from <sup>[N32](#n32), [13:05](https://www.youtube.com/watch?v=BjHhk8BoMQc&t=785s)</sup>. An adviser said in 2022 that this took about a week, less a first fee of about €89 <sup>[N34 (2022)](#n34), [3:10](https://www.youtube.com/watch?v=dEjbt1bJBHw&t=190s)</sup>. Your bank in Bangladesh expects it, because you signed for that <sup>[77](#o77)</sup>.
+4. <a id="if-your-visa-is-refused-item-4"></a>**Get your blocked money back.** Send the refusal letter to your provider. The letter alone is enough to free the money <sup>[76](#o76)</sup>. The man in Germany who runs Rakibul on Point says it goes back to the bank account it came from (November 2026) <sup>[N32](#n32), [13:05](https://www.youtube.com/watch?v=BjHhk8BoMQc&t=785s)</sup>. MK Haque, who prepares students, said on his channel in October 2022 that this took about a week, less a first fee of about €89 <sup>[N34 (2022)](#n34), [3:10](https://www.youtube.com/watch?v=dEjbt1bJBHw&t=190s)</sup>. Your bank in Bangladesh expects it, because you signed for that <sup>[77](#o77)</sup>.
 5. <a id="if-your-visa-is-refused-item-5"></a>**If you give up before a decision,** or get the visa and don't go, you need a paper from the embassy to free the money <sup>[76](#o76)</sup>. Fill in the embassy's form for lifting the block, and book an appointment in its system <sup>[13](#o13)</sup>. It costs €36 (about Tk 5,100) in cash taka <sup>[13](#o13)</sup>. If you are already in Germany, your immigration office does it <sup>[13](#o13)</sup>.
 
 <a id="step-9-arrive-and-get-your-residence-permit"></a>
 
 ### 3.10 Step 9: Arrive and get your residence permit
 
-1. <a id="step-9-arrive-and-get-your-residence-permit-item-1"></a>**Take health insurance first.** You must prove it to the university before you can enrol <sup>[85](#o85)</sup>. Choose a public insurer (gesetzliche Krankenkasse) and ask it to send your proof to the university, which it does electronically <sup>[N35](#n35)</sup>. Students up to 30 are in the public system by law <sup>[86](#o86)</sup>. At one big insurer, TK, it costs €141.16 a month until you are 23 and €146.29 after that (2026, no children) <sup>[N35](#n35)</sup>. The student price ends with the semester in which you turn 30 <sup>[N35](#n35)</sup>. One graduate then counts €260 to €270 <sup>[N1](#n1), [5:40](https://www.youtube.com/watch?v=iNFfUbTpxww&t=340s)</sup>.
-2. <a id="step-9-arrive-and-get-your-residence-permit-item-2"></a>**Enrol** at the university. One student was asked by email for his ticket, visa, passport and offer letter, and was enrolled when he paid the semester fee <sup>[N4](#n4), [13:20](https://www.youtube.com/watch?v=rbwbkaECjH8&t=800s)</sup>.
+1. <a id="step-9-arrive-and-get-your-residence-permit-item-1"></a>**Take health insurance first.** You must prove it to the university before you can enrol <sup>[85](#o85)</sup>. Choose a public insurer (gesetzliche Krankenkasse) and ask it to send your proof to the university, which it does electronically <sup>[N35](#n35)</sup>. Students up to 30 are in the public system by law <sup>[86](#o86)</sup>. At one big insurer, TK, it costs €141.16 a month until you are 23 and €146.29 after that (2026, no children) <sup>[N35](#n35)</sup>. The student price ends with the semester in which you turn 30 <sup>[N35](#n35)</sup>. Asif Rahaman, a graduate in Stuttgart, then counts €260 to €270 (October 2026) <sup>[N1](#n1), [5:40](https://www.youtube.com/watch?v=iNFfUbTpxww&t=340s)</sup>.
+2. <a id="step-9-arrive-and-get-your-residence-permit-item-2"></a>**Enrol** at the university. Rokon, the master's student (Rokon on the Road, October 2026), was asked by email for his ticket, visa, passport and offer letter, and was enrolled when he paid the semester fee <sup>[N4](#n4), [13:20](https://www.youtube.com/watch?v=rbwbkaECjH8&t=800s)</sup>.
 3. <a id="step-9-arrive-and-get-your-residence-permit-item-3"></a>**Register your address** within two weeks of moving in (Anmeldung) <sup>[87](#o87)</sup>. See "Life and work in Germany: your rights" for how.
 4. <a id="step-9-arrive-and-get-your-residence-permit-item-4"></a>**Open a normal bank account** and connect it to the blocked one. Then €992 comes each month <sup>[N28](#n28)</sup>.
 5. <a id="step-9-arrive-and-get-your-residence-permit-item-5"></a>**Apply for the residence permit** (Aufenthaltserlaubnis) at the immigration office of your town before the visa ends. Study visas are now given for one year, says HTW Berlin <sup>[88](#o88)</sup>. In Berlin you apply only online, and not earlier than 8 weeks before the visa ends <sup>[88](#o88)</sup>.
 6. <a id="step-9-arrive-and-get-your-residence-permit-item-6"></a>**Know how long it lasts.** The permit is normally for two years and is renewed while you can still finish in a reasonable time <sup>[65](#o65)</sup>. It can be taken away if you make too little progress <sup>[89](#o89)</sup>. For renewal you show money again. Munich also accepts a parents' promise made before a notary, with proof of their income <sup>[90](#o90)</sup>.
 
-**Rent is the big cost.** A room in a shared flat (WG) costs about €510 a month on average in winter 2026/27, about Tk 68,000 <sup>[N36](#n36)</sup>. In Munich it is €850, in Berlin and Hamburg €650 <sup>[N36](#n36)</sup>. A public dormitory is cheaper: one graduate in Stuttgart pays €420, and says some pay €300 to €350 in the north and east <sup>[N1](#n1), [4:22](https://www.youtube.com/watch?v=iNFfUbTpxww&t=262s)</sup>. Ask for a dormitory place at the student services office (Studierendenwerk) of your city on the day you get admission.
+**Rent is the big cost.** A room in a shared flat (WG) costs about €510 a month on average in winter 2026/27, about Tk 68,000 <sup>[N36](#n36)</sup>. In Munich it is €850, in Berlin and Hamburg €650 <sup>[N36](#n36)</sup>. A public dormitory is cheaper: Asif Rahaman, a graduate in Stuttgart (October 2026), pays €420, and says some pay €300 to €350 in the north and east <sup>[N1](#n1), [4:22](https://www.youtube.com/watch?v=iNFfUbTpxww&t=262s)</sup>. Ask for a dormitory place at the student services office (Studierendenwerk) of your city on the day you get admission.
 
 <a id="working-while-you-study"></a>
 
@@ -762,11 +762,11 @@ Student assistant jobs at the university don't count at all <sup>[65](#o65)</sup
 
 **What is left, in real life:**
 
-- A graduate in Stuttgart takes home €1,047 for 80 hours a month <sup>[N1](#n1), [3:53](https://www.youtube.com/watch?v=iNFfUbTpxww&t=233s)</sup>, spends €863 <sup>[N1](#n1), [6:58](https://www.youtube.com/watch?v=iNFfUbTpxww&t=418s)</sup> and keeps about €184, or Tk 24,000 <sup>[N1](#n1), [7:09](https://www.youtube.com/watch?v=iNFfUbTpxww&t=429s)</sup>. That uses the student insurance price of €155. At €260 to €270, after 30, he would keep only about €70 to €80 <sup>[N1](#n1), [5:40](https://www.youtube.com/watch?v=iNFfUbTpxww&t=340s)</sup>.
-- The master's student who came in March 2026 got €425 for three warehouse shifts in the holidays, each from 9 am to 7 pm <sup>[N15](#n15), [0:00](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=0s)</sup>.
+- Asif Rahaman, a graduate in Stuttgart (his own channel, October 2026), takes home €1,047 for 80 hours a month <sup>[N1](#n1), [3:53](https://www.youtube.com/watch?v=iNFfUbTpxww&t=233s)</sup>, spends €863 <sup>[N1](#n1), [6:58](https://www.youtube.com/watch?v=iNFfUbTpxww&t=418s)</sup> and keeps about €184, or Tk 24,000 <sup>[N1](#n1), [7:09](https://www.youtube.com/watch?v=iNFfUbTpxww&t=429s)</sup>. That uses the student insurance price of €155. At €260 to €270, after 30, he would keep only about €70 to €80 <sup>[N1](#n1), [5:40](https://www.youtube.com/watch?v=iNFfUbTpxww&t=340s)</sup>.
+- Rokon, a master's student who came in March 2026 (Rokon on the Road, September 2026), got €425 for three warehouse shifts in the holidays, each from 9 am to 7 pm <sup>[N15](#n15), [0:00](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=0s)</sup>.
 - Food delivery: riders on a student permit must have an employer too <sup>[65](#o65)</sup>, and no visa is given for this work. See "Food delivery work".
-- He found no work for two or three months in a small city <sup>[N15](#n15), [18:14](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=1094s)</sup>. Shifts appeared when he set the job app to bigger cities nearby <sup>[N15](#n15), [19:13](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=1153s)</sup>.
-- He says work hurts his studies, but his loans at home come first <sup>[N15](#n15), [15:41](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=941s)</sup>.
+- Rokon found no work for two or three months in a small city <sup>[N15](#n15), [18:14](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=1094s)</sup>. Shifts appeared when he set the job app to bigger cities nearby <sup>[N15](#n15), [19:13](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=1153s)</sup>.
+- Rokon says work hurts his studies, but his loans at home come first <sup>[N15](#n15), [15:41](https://www.youtube.com/watch?v=WgM-TW1c7wY&t=941s)</sup>.
 
 At €184 a month, earning back Tk 4.2 lakh takes about 17 months, if you find work at once. At €70 to €80 it takes more than three years.
 
@@ -835,13 +835,13 @@ You pay the school before you know the visa answer, so ask for its refund rule i
 2. <a id="after-you-graduate-18-months-to-find-work-item-2"></a>**Find a job that fits a skilled visa.** Then change to a work permit (see ["Work visa: skilled worker (degree or recognised training)"](#work-visa-skilled-worker-degree-or-recognised-training), "Work visa: EU Blue Card" and "Changing visa type").
 3. <a id="after-you-graduate-18-months-to-find-work-item-3"></a>**Permanent residence comes faster** with a German degree: after two years in skilled work and 24 months of pension payments <sup>[105](#o105)</sup>.
 
-Health insurance costs more now: the Stuttgart graduate counts €260 to €270 a month on this permit <sup>[N1](#n1), [5:40](https://www.youtube.com/watch?v=iNFfUbTpxww&t=340s)</sup>.
+Health insurance costs more now: Asif Rahaman, the graduate in Stuttgart (October 2026), counts €260 to €270 a month on this permit <sup>[N1](#n1), [5:40](https://www.youtube.com/watch?v=iNFfUbTpxww&t=340s)</sup>.
 
 <a id="scams-on-students"></a>
 
 ### 3.17 Scams on students
 
-**Agents.** The embassy works with no agency in Bangladesh, only with VFS <sup>[13](#o13)</sup>. It says you don't need an agent, and that you answer for whatever an agent does in your name <sup>[5](#o5)</sup>. One video maker said in November 2026 that agencies were busy selling help with the new portal <sup>[N14](#n14), [4:04](https://www.youtube.com/watch?v=T7EQ-SUmlk4&t=244s)</sup>. If you still pay one, keep the email address and passwords in your own hands, and read every paper before it is sent.
+**Agents.** The embassy works with no agency in Bangladesh, only with VFS <sup>[13](#o13)</sup>. It says you don't need an agent, and that you answer for whatever an agent does in your name <sup>[5](#o5)</sup>. The man in Germany who runs Rakibul on Point and sells services himself said in November 2026 that agencies were busy selling help with the new portal <sup>[N14](#n14), [4:04](https://www.youtube.com/watch?v=T7EQ-SUmlk4&t=244s)</sup>. If you still pay one, keep the email address and passwords in your own hands, and read every paper before it is sent.
 
 **False papers.** The German ambassador said in November 2025 that a high number of false documents makes every check slower <sup>[N38](#n38)</sup>. False papers mean a refusal <sup>[5](#o5)</sup>, and the embassy keeps a record of you <sup>[N6](#n6)</sup>. In Germany too, the Munich office checks language certificates and reports forgeries to the police <sup>[90](#o90)</sup>. A bought bank solvency letter is also useless: the embassy's list has the German blocked account, not a Bangladeshi bank letter <sup>[4](#o4)</sup>.
 
@@ -869,7 +869,7 @@ It is a real road, but a narrow one. On 31 March 2026 only 316 Bangladeshis were
 
 Many contracts break off early. In company trades it was 29.7% in 2024 <sup>[108](#o108)</sup>, and 38.2% for foreign trainees against 28.3% for Germans <sup>[108](#o108)</sup>. Nursing is not in this count. Some of these people start again elsewhere.
 
-The hard part is here in Bangladesh: learning German to B1, then finding a company that says yes. A building trainee planned one year for it. He began German in 2023 and arrived in 2025 <sup>[N42](#n42), [4:49](https://www.youtube.com/watch?v=D3bz9s_LCiI&t=289s)</sup>.
+The hard part is here in Bangladesh: learning German to B1, then finding a company that says yes. Tanjil Hossen, a Bangladeshi building trainee (his own channel, May 2026), planned one year for it. He began German in 2023 and arrived in 2025 <sup>[N42](#n42), [4:49](https://www.youtube.com/watch?v=D3bz9s_LCiI&t=289s)</sup>.
 
 <a id="the-two-kinds"></a>
 
@@ -882,7 +882,7 @@ The hard part is here in Bangladesh: learning German to B1, then finding a compa
 
 ### 4.3 Who qualifies
 
-**School.** For dual training a lower or middle school certificate is usually enough <sup>[110](#o110)</sup>. The company decides if yours is good enough <sup>[111](#o111)</sup>. School-based training usually asks for a middle certificate <sup>[110](#o110)</sup>. For nursing, the law accepts a completed ten-year general schooling <sup>[112](#o112)</sup>, and the SSC comes after class 10. The state office for nursing has the last word. People who wanted to study now apply for the same places <sup>[N43](#n43), [2:02](https://www.youtube.com/watch?v=6zYCYg6qH6E&t=122s)</sup>, so an HSC or diploma helps.
+**School.** For dual training a lower or middle school certificate is usually enough <sup>[110](#o110)</sup>. The company decides if yours is good enough <sup>[111](#o111)</sup>. School-based training usually asks for a middle certificate <sup>[110](#o110)</sup>. For nursing, the law accepts a completed ten-year general schooling <sup>[112](#o112)</sup>, and the SSC comes after class 10. The state office for nursing has the last word. People who wanted to study now apply for the same places, says a man with experience of this training (Mostafiz, May 2026) <sup>[N43](#n43), [2:02](https://www.youtube.com/watch?v=6zYCYg6qH6E&t=122s)</sup>, so an HSC or diploma helps.
 
 **German.** The embassy's minimum is A2. For health and care jobs it is B1 <sup>[1](#o1)</sup>. If your company wants more, you must prove that level <sup>[1](#o1)</sup>. Outside health care, the company may write that it has tested your German itself <sup>[113](#o113)</sup>. In practice plan for B1. The law asks for B1 unless the company or school has tested you, or you take a German course first <sup>[114](#o114)</sup>. Your stay can include that course <sup>[114](#o114)</sup>.
 
@@ -911,7 +911,7 @@ The embassy won't find you a company <sup>[111](#o111)</sup>. Do this:
 4. Send a short application in German: a one-page letter, a CV with a table, your school certificates with a translation, and your German certificate. Say that you live in Bangladesh, can start on the date given, and will need a visa.
 5. Keep trying in summer. At the end of September 2025, 54,000 places in Germany were still unfilled <sup>[N44](#n44)</sup>.
 
-Expect many refusals. One nursing trainee had a contract a week after passing B1 <sup>[N45](#n45), [0:00](https://www.youtube.com/watch?v=o44oTaX2zBE&t=0s)</sup>. One man sent close to 1,000 applications in four to five months, mostly for nursing, without success. He later found a building place <sup>[N42](#n42), [13:16](https://www.youtube.com/watch?v=D3bz9s_LCiI&t=796s), [4:49](https://www.youtube.com/watch?v=D3bz9s_LCiI&t=289s)</sup>.
+Expect many refusals. A Bangladeshi nursing trainee in Stuttgart had a contract a week after passing B1 (Asif Rahaman, April 2025) <sup>[N45](#n45), [0:00](https://www.youtube.com/watch?v=o44oTaX2zBE&t=0s)</sup>. Tanjil Hossen (his own channel, May 2026) sent close to 1,000 applications in four to five months, mostly for nursing, without success. He later found a building place <sup>[N42](#n42), [13:16](https://www.youtube.com/watch?v=D3bz9s_LCiI&t=796s), [4:49](https://www.youtube.com/watch?v=D3bz9s_LCiI&t=289s)</sup>.
 
 **Nobody may charge you for this.** German law lets an agent take money for a training place only from the employer <sup>[15](#o15)</sup>. A contract in which you promise to pay the agent is void <sup>[116](#o116)</sup>. For nursing there is a stricter ban (see ["Nursing and care work"](#nursing-and-care-work)).
 
@@ -924,7 +924,7 @@ Expect many refusals. One nursing trainee had a contract a week after passing B1
    - **Company trades:** ask which chamber the company belongs to, the IHK (industry and trade) or the HWK (crafts). The chamber checks and registers the contract, and checks that the company may train people <sup>[52](#o52)</sup>. Email it the company's name and ask if it trains in this trade.
    - **Nursing:** find the website of the nursing school named in the contract. Write to the school and ask if it has a place in your name.
 3. Ask for the training plan (Ausbildungsplan). The embassy wants it <sup>[113](#o113)</sup>.
-4. Ask for a room in writing. By one trainee's figures a company room saves about Tk 1.35 lakh at the start <sup>[N5](#n5), [8:49](https://www.youtube.com/watch?v=m6E2fXjebAc&t=529s)</sup>.
+4. Ask for a room in writing. By the figures of Sajjadur Rahman, a trainee there (March 2026), a company room saves about Tk 1.35 lakh at the start <sup>[N5](#n5), [8:49](https://www.youtube.com/watch?v=m6E2fXjebAc&t=529s)</sup>.
 5. Ask the company to get pre-approval (Vorabzustimmung) from the Federal Employment Agency. You don't have to have it, but it makes the visa much faster <sup>[113](#o113)</sup>.
 
 <a id="step-4-apply-for-the-visa"></a>
@@ -935,7 +935,7 @@ Expect many refusals. One nursing trainee had a contract a week after passing B1
 2. Prepare the contract signed by both sides <sup>[113](#o113)</sup>, the training plan, all certificates from the highest down to your school leaving certificate <sup>[113](#o113)</sup>, the German certificate, a motivation letter, a CV, the form and photo, and the insurance certificate from the employer. Add travel insurance from the day you land until the job starts <sup>[113](#o113)</sup>.
 3. Show the money if your pay is below the line (see ["Is the pay enough for the visa?"](#is-the-pay-enough-for-the-visa)).
 4. Go to the embassy on the day. Pay EUR 75, about Tk 10,700, in taka and in cash <sup>[5](#o5)</sup>. A check of your papers, if needed, is Tk 35,000 more <sup>[5](#o5)</sup>.
-5. Wait at least about four weeks <sup>[113](#o113)</sup>. Two nursing trainees waited 37 and 45 days <sup>[N45](#n45), [13:59](https://www.youtube.com/watch?v=o44oTaX2zBE&t=839s)</sup>.
+5. Wait at least about four weeks <sup>[113](#o113)</sup>. Two Bangladeshi nursing trainees in Stuttgart waited 37 and 45 days (Asif Rahaman, April 2025) <sup>[N45](#n45), [13:59](https://www.youtube.com/watch?v=o44oTaX2zBE&t=839s)</sup>.
 6. If the start date passes while you wait, ask the company for a letter that you may start later <sup>[113](#o113)</sup>.
 
 <a id="is-the-pay-enough-for-the-visa"></a>
@@ -967,15 +967,15 @@ The legal minimum pay is far below that line. For training that starts in 2027 i
 
 These are averages from union pay agreements. A company outside such an agreement may pay up to 20% less <sup>[117](#o117)</sup>. A cook would then get about EUR 900 and need a blocked account too. Even on average pay a cook is only EUR 72 above the 2026 line. The line for 2027 was not out when we checked, so look it up before you sign.
 
-In a hotel or restaurant you may have to serve alcohol and meat that isn't halal, as one Bangladeshi trainee did <sup>[N46](#n46), [1:55](https://www.youtube.com/watch?v=5KpSagPtHl0&t=115s)</sup>. Ask in the interview.
+In a hotel or restaurant you may have to serve alcohol and meat that isn't halal, as a Bangladeshi hotel trainee did (Aim Genius, May 2025) <sup>[N46](#n46), [1:55](https://www.youtube.com/watch?v=5KpSagPtHl0&t=115s)</sup>. Ask in the interview.
 
 <a id="what-it-costs-and-what-you-keep"></a>
 
 ### 4.9 What it costs and what you keep
 
-**To get there.** These figures come mostly from the videos of one Bangladeshi trainee. He is not in nursing. He counts about Tk 4.3 lakh if you find your own room, and Tk 2.95 lakh if the company gives you one <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s), [12:05](https://www.youtube.com/watch?v=m6E2fXjebAc&t=725s), [8:49](https://www.youtube.com/watch?v=m6E2fXjebAc&t=529s)</sup>. That is German to B1 with one exam, a short course, the flight, and living until the first pay. He calls videos that promise it for Tk 1.5 lakh a lie <sup>[N5](#n5), [0:20](https://www.youtube.com/watch?v=m6E2fXjebAc&t=20s)</sup>. With the visa fee and a check of papers it is about **Tk 4.8 lakh** or **Tk 3.4 lakh**.
+**To get there.** These figures come mostly from the videos of Sajjadur Rahman, a Bangladeshi trainee in Germany (his own channel, December 2025 and March 2026). He is not in nursing. He counts about Tk 4.3 lakh if you find your own room, and Tk 2.95 lakh if the company gives you one <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s), [12:05](https://www.youtube.com/watch?v=m6E2fXjebAc&t=725s), [8:49](https://www.youtube.com/watch?v=m6E2fXjebAc&t=529s)</sup>. That is German to B1 with one exam, a short course, the flight, and living until the first pay. He calls videos that promise it for Tk 1.5 lakh a lie <sup>[N5](#n5), [0:20](https://www.youtube.com/watch?v=m6E2fXjebAc&t=20s)</sup>. With the visa fee and a check of papers it is about **Tk 4.8 lakh** or **Tk 3.4 lakh**.
 
-**Each month in the first year.** About 21.6% goes to insurance and pension. That share comes from the government's own example <sup>[6](#o6)</sup>. Living costs are shown twice: EUR 700, which the same trainee counts in a shared flat <sup>[N47](#n47), [5:04](https://www.youtube.com/watch?v=auBVQeYVtv4&t=304s)</sup>, and EUR 822, which the government counts.
+**Each month in the first year.** About 21.6% goes to insurance and pension. That share comes from the government's own example <sup>[6](#o6)</sup>. Living costs are shown twice: EUR 700, which Sajjadur counts in a shared flat <sup>[N47](#n47), [5:04](https://www.youtube.com/watch?v=auBVQeYVtv4&t=304s)</sup>, and EUR 822, which the government counts.
 
 | | Nurse, public hospital | Cook | Electrician, small firm |
 |---|---|---|---|
@@ -993,7 +993,7 @@ These sums are ours. They leave out loan interest, trips home, and the year or m
 
 **A second job.** The permit allows up to 20 hours a week beside the training <sup>[114](#o114)</sup>. But another law counts all your jobs together <sup>[118](#o118)</sup>, and the limit is 48 hours a week <sup>[119](#o119)</sup>. After a training week of 38 to 40 hours, only 8 to 10 hours are left. At the lowest legal wage, EUR 14.60 an hour in 2027 <sup>[47](#o47)</sup>, eight hours a week bring about EUR 500 a month. Tell your company first <sup>[52](#o52)</sup>.
 
-With such a job the same trainee takes home EUR 1,650 to 1,700 <sup>[N47](#n47), [1:11](https://www.youtube.com/watch?v=auBVQeYVtv4&t=71s)</sup>. He says he sent about Tk 21 lakh home in 22 months <sup>[N47](#n47), [0:24](https://www.youtube.com/watch?v=auBVQeYVtv4&t=24s)</sup>. Don't plan a loan on one man's word.
+With such a job Sajjadur Rahman, in his second year of training, takes home EUR 1,650 to 1,700 (December 2025) <sup>[N47](#n47), [1:11](https://www.youtube.com/watch?v=auBVQeYVtv4&t=71s)</sup>. He says he sent about Tk 21 lakh home in 22 months <sup>[N47](#n47), [0:24](https://www.youtube.com/watch?v=auBVQeYVtv4&t=24s)</sup>. Don't plan a loan on his word alone.
 
 <a id="if-it-goes-wrong"></a>
 
@@ -1032,7 +1032,7 @@ Don't use a language course visa for this. It is not meant as the start of a lon
 
 ### 4.13 Learning German in Bangladesh
 
-**How long it takes.** A1, the first level, takes 80 to 200 lessons of 45 minutes <sup>[N48 (2023)](#n48)</sup>. A2 takes 200 to 350 from zero <sup>[N48 (2023)](#n48)</sup>. Two Bangladeshi nursing trainees needed 14 and 16 months to pass B1 <sup>[N45](#n45), [3:11](https://www.youtube.com/watch?v=o44oTaX2zBE&t=191s), [3:20](https://www.youtube.com/watch?v=o44oTaX2zBE&t=200s)</sup>. A German government guide from 2020 counts at least 15 months to reach B2, the level for nurses <sup>[125 (2020)](#o125)</sup>.
+**How long it takes.** A1, the first level, takes 80 to 200 lessons of 45 minutes <sup>[N48 (2023)](#n48)</sup>. A2 takes 200 to 350 from zero <sup>[N48 (2023)](#n48)</sup>. Two Bangladeshi nursing trainees in Stuttgart needed 14 and 16 months to pass B1 (Asif Rahaman, April 2025) <sup>[N45](#n45), [3:11](https://www.youtube.com/watch?v=o44oTaX2zBE&t=191s), [3:20](https://www.youtube.com/watch?v=o44oTaX2zBE&t=200s)</sup>. A German government guide from 2020 counts at least 15 months to reach B2, the level for nurses <sup>[125 (2020)](#o125)</sup>.
 
 **Which certificate counts.** The embassy generally accepts only the Goethe-Institut. It says no other school in Bangladesh gives certificates it can trust <sup>[126](#o126)</sup>. An exam taken in person at another school may pass if that school is a member of ALTE <sup>[126](#o126)</sup>.
 
@@ -1043,12 +1043,12 @@ Don't use a language course visa for this. It is not meant as the start of a lon
    - Log in at employee.oep.gov.bd and apply in the training portal <sup>[2](#o2)</sup>.
    - The last intake was in August 2026. Call 01815-472675 for the next one <sup>[2](#o2)</sup>.
 2. <a id="learning-german-in-bangladesh-item-2"></a>**The women's training centre in Mirpur, Dhaka (Mohila TTC), for A1 to B1.** It takes men too. The course costs Tk 1,000 <sup>[N49](#n49)</sup> and runs six months <sup>[N49](#n49)</sup>, Sunday to Thursday from 9 am <sup>[N49](#n49)</sup>. It had 40 places, for people aged 17 to 40 with an SSC <sup>[N49](#n49)</sup>. You enrol at employee.oep.gov.bd <sup>[N49](#n49)</sup>, then pass a written and a spoken test <sup>[N49](#n49)</sup>. The last intake we found was for May to October 2026. Six months is short for B1.
-3. <a id="learning-german-in-bangladesh-item-3"></a>**An online teacher.** The second-year trainee counts about Tk 70,000 to B1, with one exam in it <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s)</sup>.
-4. <a id="learning-german-in-bangladesh-item-4"></a>**Goethe-Institut, Dhaka.** The same trainee says it can cost up to Tk 1.6 lakh to B1 <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s)</sup>. People who sit the exam right after a Goethe course pay less for it <sup>[N48 (2023)](#n48)</sup>.
+3. <a id="learning-german-in-bangladesh-item-3"></a>**An online teacher.** Sajjadur Rahman, a Bangladeshi trainee in Germany (March 2026), counts about Tk 70,000 to B1, with one exam in it <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s)</sup>.
+4. <a id="learning-german-in-bangladesh-item-4"></a>**Goethe-Institut, Dhaka.** Sajjadur Rahman says it can cost up to Tk 1.6 lakh to B1 <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s)</sup>. People who sit the exam right after a Goethe course pay less for it <sup>[N48 (2023)](#n48)</sup>.
 
 Only the Goethe exam counts for the visa, whichever course you take.
 
-**Exam seats run short.** Two nursing trainees sat exams in Kolkata because Dhaka had no seats <sup>[N45](#n45), [2:33](https://www.youtube.com/watch?v=o44oTaX2zBE&t=153s)</sup>. A building trainee was refused an Indian visa for this <sup>[N42](#n42), [7:55](https://www.youtube.com/watch?v=D3bz9s_LCiI&t=475s)</sup>. The exam has four parts. He failed two the first time <sup>[N42](#n42), [7:24](https://www.youtube.com/watch?v=D3bz9s_LCiI&t=444s)</sup>. One try costs about Tk 19,000 <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s)</sup>. Book the date as soon as your course begins.
+**Exam seats run short.** Two nursing trainees now in Stuttgart sat exams in Kolkata because Dhaka had no seats (Asif Rahaman, April 2025) <sup>[N45](#n45), [2:33](https://www.youtube.com/watch?v=o44oTaX2zBE&t=153s)</sup>. Tanjil Hossen, a building trainee (May 2026), was refused an Indian visa for this <sup>[N42](#n42), [7:55](https://www.youtube.com/watch?v=D3bz9s_LCiI&t=475s)</sup>. The exam has four parts. He failed two the first time <sup>[N42](#n42), [7:24](https://www.youtube.com/watch?v=D3bz9s_LCiI&t=444s)</sup>. One try costs about Tk 19,000 <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s)</sup>. Book the date as soon as your course begins.
 
 **Loans.** No loan we found pays for first German lessons in Bangladesh. What there is comes later, with an offer letter or visa. See "Before you leave Bangladesh: papers every road needs".
 
@@ -1089,7 +1089,7 @@ The list comes from the WHO's list of countries short of health workers. A WHO b
 
 ### 5.3 What the work is
 
-A nurse in Germany washes people and changes nappies, says a Bangladeshi trainee who spent 15 hours in a care home to see it <sup>[N50](#n50), [5:15](https://www.youtube.com/watch?v=SZzBGGxwozw&t=315s)</sup>. Many patients have dementia and some hit out <sup>[N50](#n50), [6:40](https://www.youtube.com/watch?v=SZzBGGxwozw&t=400s)</sup>. Men wash women and women wash men <sup>[N46](#n46), [3:43](https://www.youtube.com/watch?v=5KpSagPtHl0&t=223s)</sup>. Some leave the training because it isn't what they expected <sup>[N46](#n46), [6:25](https://www.youtube.com/watch?v=5KpSagPtHl0&t=385s)</sup>.
+A nurse in Germany washes people and changes nappies, says Sajjadur Rahman, a Bangladeshi trainee in another job, who spent 15 hours in a care home to see it (September 2025) <sup>[N50](#n50), [5:15](https://www.youtube.com/watch?v=SZzBGGxwozw&t=315s)</sup>. Many patients have dementia and some hit out <sup>[N50](#n50), [6:40](https://www.youtube.com/watch?v=SZzBGGxwozw&t=400s)</sup>. Men wash women and women wash men, says a Bangladeshi hotel trainee (Aim Genius, May 2025) <sup>[N46](#n46), [3:43](https://www.youtube.com/watch?v=5KpSagPtHl0&t=223s)</sup>. Some leave the training because it isn't what they expected <sup>[N46](#n46), [6:25](https://www.youtube.com/watch?v=5KpSagPtHl0&t=385s)</sup>.
 
 **Pay.** In 2024 the middle pay for nurses was about EUR 4,330 a month before deductions in hospitals, and about EUR 4,150 in care for the old <sup>[134](#o134)</sup>. New nurses start lower. No home may pay a nurse less than EUR 21.03 an hour until June 2027, or a helper less than EUR 16.52 <sup>[135](#o135)</sup>.
 
@@ -1129,7 +1129,7 @@ All three start in the portal at digital.diplo.de/visa. The steps are in "[Step 
 1. <a id="if-you-are-not-a-nurse-item-1"></a>**This week:** register with BMET and ask for the next online German course, Tk 3,000 to A2. If you live in Dhaka, ask the Mirpur centre for its next course to B1 too. Both are in "Learning German in Bangladesh".
 2. <a id="if-you-are-not-a-nurse-item-2"></a>**Reach B1 and pass the Goethe exam.** B1 is the least the embassy takes for nursing <sup>[1](#o1)</sup>. One exam try costs about Tk 19,000 <sup>[N5](#n5), [1:43](https://www.youtube.com/watch?v=m6E2fXjebAc&t=103s)</sup>.
 3. <a id="if-you-are-not-a-nurse-item-3"></a>**Get your papers ready while you learn.** You need your SSC and HSC certificates translated into German. The law asks for ten years of school <sup>[112](#o112)</sup>.
-4. <a id="if-you-are-not-a-nurse-item-4"></a>**Apply from about B1,** a year before the start. Search arbeitsagentur.de/jobsuche for "Ausbildung Pflegefachfrau" or "Ausbildung Pflegefachmann" with the year. Also open the websites of hospitals and care homes and look for "Karriere", then "Ausbildung". Write to them, or to their nursing school, yourself. One trainee says brokers who sell a "reference" send people to the same schools <sup>[N50](#n50), [9:45](https://www.youtube.com/watch?v=SZzBGGxwozw&t=585s)</sup>.
+4. <a id="if-you-are-not-a-nurse-item-4"></a>**Apply from about B1,** a year before the start. Search arbeitsagentur.de/jobsuche for "Ausbildung Pflegefachfrau" or "Ausbildung Pflegefachmann" with the year. Also open the websites of hospitals and care homes and look for "Karriere", then "Ausbildung". Write to them, or to their nursing school, yourself. Sajjadur Rahman, a Bangladeshi trainee in another job (September 2025), says brokers who sell a "reference" send people to the same schools <sup>[N50](#n50), [9:45](https://www.youtube.com/watch?v=SZzBGGxwozw&t=585s)</sup>.
 5. <a id="if-you-are-not-a-nurse-item-5"></a>**Ask each one three things:** the pay, a room, and the name of the nursing school.
 6. <a id="if-you-are-not-a-nurse-item-6"></a>**Apply for the visa** as in "[Step 4: Apply for the visa](#step-4-apply-for-the-visa)". You show the contract, the training plan, B1 and your school papers. With EUR 1,048 a month or more before deductions you need no blocked account <sup>[6](#o6)</sup>. Public hospitals pay about EUR 1,490 <sup>[48](#o48)</sup>.
 
@@ -1211,7 +1211,7 @@ Do this before you look for a job. It can take minutes for a degree and months f
 4. Send it straight to the company, by email or on its website <sup>[156](#o156)</sup>.
 5. Stuck? Use the agency's live chat, Monday to Friday, 9 am to 3 pm German time, in English or German <sup>[157](#o157)</sup>. Or call +49 30 1815 1111 <sup>[158 (2023)](#o158)</sup>.
 
-How much German you need depends on the job <sup>[1](#o1)</sup>. The job itself is hard to get, even in computing. A Bangladeshi team leader in computing in Germany said in September 2026 that he had hired nobody in four years, and knew graduates without work after 10 to 15 months <sup>[N17](#n17), [12:42](https://www.youtube.com/watch?v=dWa2Nc6dKzk&t=762s), [1:52](https://www.youtube.com/watch?v=dWa2Nc6dKzk&t=112s)</sup>. That is one man's word, about people already living there.
+How much German you need depends on the job <sup>[1](#o1)</sup>. The job itself is hard to get, even in computing. A Bangladeshi who leads a computing team in Germany said in September 2026 (Mostafiz) that he had hired nobody in four years, and knew graduates without work after 10 to 15 months <sup>[N17](#n17), [12:42](https://www.youtube.com/watch?v=dWa2Nc6dKzk&t=762s), [1:52](https://www.youtube.com/watch?v=dWa2Nc6dKzk&t=112s)</sup>. That is his word alone, about people already living there.
 
 <a id="step-3-check-the-employer-is-real"></a>
 
@@ -1600,7 +1600,7 @@ The ZAB (Central Office for Foreign Education) compares one degree with the Germ
 
 It can be refused if your university or programme was not approved when you graduated <sup>[172](#o172)</sup>. It is not enough for a regulated job <sup>[172](#o172)</sup>.
 
-One Bangladeshi engineer says his took 88 days and about EUR 208 <sup>[N31](#n31), [5:13](https://www.youtube.com/watch?v=5CWpMNaOqek&t=313s)</sup>.
+A Bangladeshi electrical engineer who came in October 2025 says his took 88 days and about EUR 208 (Life360 Germany, December 2025) <sup>[N31](#n31), [5:13](https://www.youtube.com/watch?v=5CWpMNaOqek&t=313s)</sup>.
 
 <a id="a-diploma-or-trade-training"></a>
 
@@ -1726,7 +1726,7 @@ Translate Bangla papers into German or English, and use one language for all of 
 1. Go to digital.diplo.de/chancenkarte. The embassy takes this application nowhere else <sup>[194](#o194)</sup>. Make the account yourself, with your own email.
 2. Fill in the form and upload your papers.
 3. If your money is not ready, upload a page that says the blocked account and insurance will follow <sup>[194](#o194)</sup>.
-4. Wait. The embassy says there is a waiting time but gives no figure <sup>[194](#o194)</sup>. In October 2026 a man who sells German courses said it had grown from 12 months to 15 <sup>[N55](#n55), [3:22](https://www.youtube.com/watch?v=s3tlPCFS1nw&t=202s)</sup>. One Bangladeshi engineer waited nine months in all <sup>[N31](#n31), [8:28](https://www.youtube.com/watch?v=5CWpMNaOqek&t=508s)</sup>.
+4. Wait. The embassy says there is a waiting time but gives no figure <sup>[194](#o194)</sup>. In October 2026 the man in Germany who runs Life360 Germany and sells German courses said it had grown from 12 months to 15 <sup>[N55](#n55), [3:22](https://www.youtube.com/watch?v=s3tlPCFS1nw&t=202s)</sup>. A Bangladeshi electrical engineer who came in October 2025 waited nine months in all (Life360 Germany, December 2025) <sup>[N31](#n31), [8:28](https://www.youtube.com/watch?v=5CWpMNaOqek&t=508s)</sup>.
 5. The portal tells you if something is wrong or missing <sup>[3](#o3)</sup>. After that you book the embassy appointment in the portal <sup>[3](#o3)</sup>.
 
 <a id="step-3-put-the-money-in-place"></a>
@@ -1745,7 +1745,7 @@ Two other ways:
 - **A person in Germany signs for you.** The paper is called Verpflichtungserklärung. He or she must then pay all your costs <sup>[193](#o193)</sup>.
 - **A signed part-time job** of up to 20 hours a week can count towards the money <sup>[6](#o6)</sup>. Offices don't all accept it <sup>[N56](#n56)</sup>.
 
-Don't lock the money in too early. The engineer paid only when the portal showed one to one and a half months to go <sup>[N31](#n31), [8:35](https://www.youtube.com/watch?v=5CWpMNaOqek&t=515s)</sup>. How to open a blocked account is in "[Step 6: Put the money in place](#step-6-put-the-money-in-place)" under the student visa.
+Don't lock the money in too early. The Bangladeshi engineer who came in October 2025 (Life360 Germany) paid only when the portal showed one to one and a half months to go <sup>[N31](#n31), [8:35](https://www.youtube.com/watch?v=5CWpMNaOqek&t=515s)</sup>. How to open a blocked account is in "[Step 6: Put the money in place](#step-6-put-the-money-in-place)" under the student visa.
 
 <a id="step-4-go-to-the-embassy"></a>
 
@@ -1782,7 +1782,7 @@ If the answer is no, read "If the visa is refused" under the skilled worker visa
 
 Nobody knows how many. The German government said in June 2025 that it has no count <sup>[30](#o30)</sup>. It can see 767 people who moved from the card to a work permit by October 2025, and says the true number is much higher <sup>[180](#o180)</sup>. By November 2025 about 17,500 card visas had been given <sup>[180](#o180)</sup>.
 
-The stories you hear are mostly from those who did well. We found no video by anyone who came on this card, found no work and went home. The engineer says he started a job three days after landing, but not what job or pay <sup>[N31](#n31), [0:04](https://www.youtube.com/watch?v=5CWpMNaOqek&t=4s)</sup>. He also says nobody will hire you with no German at all <sup>[N31](#n31), [17:13](https://www.youtube.com/watch?v=5CWpMNaOqek&t=1033s)</sup>.
+The stories you hear are mostly from those who did well. We found no video by anyone who came on this card, found no work and went home. The electrical engineer who came in October 2025 (Life360 Germany, December 2025) says he started a job three days after landing, but not what job or pay <sup>[N31](#n31), [0:04](https://www.youtube.com/watch?v=5CWpMNaOqek&t=4s)</sup>. He also says nobody will hire you with no German at all <sup>[N31](#n31), [17:13](https://www.youtube.com/watch?v=5CWpMNaOqek&t=1033s)</sup>.
 
 > **Need to know**
 > - How many months does an Opportunity Card applicant wait in Dhaka now, from registering to the appointment?
@@ -1827,8 +1827,8 @@ You will meet Bangladeshis in Germany who do this work. On 31 March 2026, 6,331 
 
 **Other patterns:**
 
-- A video titled "Germany Work Visa 2027" says agencies may take Tk 5 to 10 lakh for an ordinary visa <sup>[N59](#n59), [1:26](https://www.youtube.com/watch?v=N1kB-Q9uBjU&t=86s)</sup>. It never says you need a job offer.
-- For Denmark, a man was trained, taken to a false embassy interview and given a false visa <sup>[N60](#n60), [4:06](https://www.youtube.com/watch?v=sKULa9EvWA0&t=246s)</sup>.
+- A video titled "Germany Work Visa 2027" (BS Sultan Official, November 2026) says agencies may take Tk 5 to 10 lakh for an ordinary visa <sup>[N59](#n59), [1:26](https://www.youtube.com/watch?v=N1kB-Q9uBjU&t=86s)</sup>. It never says you need a job offer.
+- For Denmark, says the licensed recruiter who runs tGal (May 2026), a man was trained, taken to a false embassy interview and given a false visa <sup>[N60](#n60), [4:06](https://www.youtube.com/watch?v=sKULa9EvWA0&t=246s)</sup>.
 - People write to applicants and pretend to be the German embassy <sup>[N40](#n40)</sup>.
 
 The embassy says: don't trust anyone who promises a work permit or visa papers for a high fee <sup>[N6](#n6)</sup>. It works with no visa agent <sup>[N6](#n6)</sup>. If you hand in fake papers you are refused and your details stay in its system <sup>[N6](#n6)</sup>, even if an agent made them, because you answer for what he does <sup>[5](#o5)</sup>.
@@ -2099,7 +2099,7 @@ A mini-job is about 43 hours a month at the lowest wage <sup>[236](#o236)</sup>.
 | **In your hand** | **about 1,082** | **about 1,769** | **about 2,606** |
 | In taka | 1,44,000 | 2,35,000 | 3,47,000 |
 
-So a single worker on EUR 2,500 loses about 29%, and on EUR 4,000 about 35%. A single Bangladeshi hotel worker on EUR 2,400 to 2,800 said 27.64% was taken from his pay <sup>[N70](#n70), [1:25](https://www.youtube.com/watch?v=aquq2WGYxz8&t=85s), [3:25](https://www.youtube.com/watch?v=aquq2WGYxz8&t=205s)</sup>. A man who has lived there for years said EUR 4,000 leaves EUR 2,800 to 3,200 <sup>[N71](#n71), [2:55](https://www.youtube.com/watch?v=aR3fJYTfjQM&t=175s)</sup>. A single person gets less than that. He also said rent with heating is at least EUR 1,200 to 1,300 for a family <sup>[N71](#n71), [5:59](https://www.youtube.com/watch?v=aR3fJYTfjQM&t=359s)</sup>. The tax-free part of your income may rise in 2027 from EUR 12,348 to EUR 12,564 a year, but that was still a draft law in October 2026 <sup>[241](#o241), [244](#o244), [245](#o245)</sup>.
+So a single worker on EUR 2,500 loses about 29%, and on EUR 4,000 about 35%. A single Bangladeshi hotel worker on EUR 2,400 to 2,800 said 27.64% was taken from his pay (Aim Genius, March 2026) <sup>[N70](#n70), [1:25](https://www.youtube.com/watch?v=aquq2WGYxz8&t=85s), [3:25](https://www.youtube.com/watch?v=aquq2WGYxz8&t=205s)</sup>. A Bangladeshi who has lived there for years said (eGaL, May 2026) EUR 4,000 leaves EUR 2,800 to 3,200 <sup>[N71](#n71), [2:55](https://www.youtube.com/watch?v=aR3fJYTfjQM&t=175s)</sup>. A single person gets less than that. He also said rent with heating is at least EUR 1,200 to 1,300 for a family <sup>[N71](#n71), [5:59](https://www.youtube.com/watch?v=aR3fJYTfjQM&t=359s)</sup>. The tax-free part of your income may rise in 2027 from EUR 12,348 to EUR 12,564 a year, but that was still a draft law in October 2026 <sup>[241](#o241), [244](#o244), [245](#o245)</sup>.
 
 **Tax classes (Steuerklasse).** They change how much is taken each month.
 - Single, or married with a wife or husband still in Bangladesh: class I <sup>[246](#o246)</sup>.
@@ -2119,11 +2119,11 @@ So a single worker on EUR 2,500 loses about 29%, and on EUR 4,000 about 35%. A s
 
 - **Two prices.** Cold rent (Kaltmiete) is the flat alone. Warm rent (Warmmiete) is what you really pay <sup>[N74](#n74)</sup>.
 - **Deposit (Kaution).** At most three months' cold rent <sup>[250](#o250)</sup>. You may pay it in three equal parts, the first when the tenancy starts <sup>[250](#o250)</sup>. The landlord must keep it apart from his own money <sup>[250](#o250)</sup>.
-- **Leaving.** You usually give three months' notice in a signed letter. It must arrive by the third working day of the month <sup>[N74](#n74)</sup>. Check for a longer tie before you sign: one trainee can't leave his room for two years unless someone takes it over <sup>[N5](#n5), [10:23](https://www.youtube.com/watch?v=m6E2fXjebAc&t=623s)</sup>.
+- **Leaving.** You usually give three months' notice in a signed letter. It must arrive by the third working day of the month <sup>[N74](#n74)</sup>. Check for a longer tie before you sign: Sajjadur Rahman, a Bangladeshi trainee (March 2026), can't leave his room for two years unless someone takes it over <sup>[N5](#n5), [10:23](https://www.youtube.com/watch?v=m6E2fXjebAc&t=623s)</sup>.
 - **Renting from another tenant.** The landlord must agree <sup>[N74](#n74)</sup>. Ask to see that in writing, or you may not get the paper for registration.
 - **Help.** A tenants' association (Mieterverein) advises members for about EUR 50 a year. Find one at mieterbund.de <sup>[N74](#n74)</sup>.
 
-**The fake flat.** The "owner" says he is abroad and will post the key once you pay the deposit <sup>[N75](#n75)</sup>. Or he asks for a fee to view or reserve <sup>[N75](#n75)</sup>. An engineer who came from Bangladesh was asked for money before a viewing too <sup>[N31](#n31), [15:52](https://www.youtube.com/watch?v=5CWpMNaOqek&t=952s)</sup>.
+**The fake flat.** The "owner" says he is abroad and will post the key once you pay the deposit <sup>[N75](#n75)</sup>. Or he asks for a fee to view or reserve <sup>[N75](#n75)</sup>. The electrical engineer who came from Bangladesh in October 2025 (Life360 Germany) was asked for money before a viewing too <sup>[N31](#n31), [15:52](https://www.youtube.com/watch?v=5CWpMNaOqek&t=952s)</sup>.
 1. Never pay for a flat you have not seen <sup>[N75](#n75)</sup>. If you are still in Bangladesh, ask someone in that city to view it, or take a dormitory or hostel first.
 2. Don't email your passport copy to an unknown advertiser <sup>[N75](#n75)</sup>.
 3. If you have paid, ask your bank at once to stop the transfer. Then report the advert to the website and go to the police <sup>[251 (2024)](#o251)</sup>.
@@ -2205,9 +2205,9 @@ Many South Asian students do this work.
 
 **When the middleman vanishes.** A phone shop in Berlin ran riders for Wolt. One Indian student was owed more than EUR 3,200 <sup>[N89](#n89)</sup>. Workers' groups count over 120 such riders <sup>[N89](#n89)</sup>. In June 2025 the Berlin labour court ruled for Wolt in such a case: the rider could not prove a contract with the company <sup>[275](#o275)</sup>. A Berlin lawyer who has represented hundreds of riders says cases go well mainly when the app company itself is the employer <sup>[N90](#n90)</sup>.
 
-**What it pays.** A Bangladeshi student filmed one evening in May 2026. He was out for four hours and was paid for three, at EUR 14.50 an hour <sup>[N91](#n91), [6:05](https://www.youtube.com/watch?v=eq0sbfA764Y&t=365s), [6:14](https://www.youtube.com/watch?v=eq0sbfA764Y&t=374s)</sup>. He got EUR 5 in tips <sup>[N91](#n91), [6:42](https://www.youtube.com/watch?v=eq0sbfA764Y&t=402s)</sup>. That is about EUR 12 for each hour out. Don't believe a video that promises EUR 1,000 or more a month in tips <sup>[N92 (2024)](#n92), [5:15](https://www.youtube.com/watch?v=4qk-DSNnZrQ&t=315s)</sup>. The same man says many stop after a month or two because of cold and rain <sup>[N92 (2024)](#n92), [1:27](https://www.youtube.com/watch?v=4qk-DSNnZrQ&t=87s)</sup>.
+**What it pays.** Rokon, a Bangladeshi master's student, filmed one evening in May 2026 (Rokon on the Road). He was out for four hours and was paid for three, at EUR 14.50 an hour <sup>[N91](#n91), [6:05](https://www.youtube.com/watch?v=eq0sbfA764Y&t=365s), [6:14](https://www.youtube.com/watch?v=eq0sbfA764Y&t=374s)</sup>. He got EUR 5 in tips <sup>[N91](#n91), [6:42](https://www.youtube.com/watch?v=eq0sbfA764Y&t=402s)</sup>. That is about EUR 12 for each hour out. Don't believe the video by Mayajaal Tech All (July 2024) that promises EUR 1,000 or more a month in tips <sup>[N92 (2024)](#n92), [5:15](https://www.youtube.com/watch?v=4qk-DSNnZrQ&t=315s)</sup>. The man in Germany who made it, who doesn't do the job, says many stop after a month or two because of cold and rain <sup>[N92 (2024)](#n92), [1:27](https://www.youtube.com/watch?v=4qk-DSNnZrQ&t=87s)</sup>.
 
-**Can a student ride as his own boss?** One video says you can work freely for yourself <sup>[N92 (2024)](#n92), [0:44](https://www.youtube.com/watch?v=4qk-DSNnZrQ&t=44s)</sup>. The law says otherwise. A student permit allows jobs with an employer only <sup>[65](#o65)</sup>. Self-employment needs separate permission from the immigration office <sup>[91](#o91)</sup>. Without it the fine can reach EUR 5,000 <sup>[276](#o276)</sup>.
+**Can a student ride as his own boss?** The video by Mayajaal Tech All (July 2024) says you can work freely for yourself <sup>[N92 (2024)](#n92), [0:44](https://www.youtube.com/watch?v=4qk-DSNnZrQ&t=44s)</sup>. The law says otherwise. A student permit allows jobs with an employer only <sup>[65](#o65)</sup>. Self-employment needs separate permission from the immigration office <sup>[91](#o91)</sup>. Without it the fine can reach EUR 5,000 <sup>[276](#o276)</sup>.
 
 **Before you start:**
 1. Ask for a written contract with the firm's full name and address, and an hourly wage.
@@ -2298,7 +2298,7 @@ Both of you must be 18 <sup>[56](#o56)</sup>. The person in Germany needs a resi
 - **Marry before the permit is given.** Unless the person in Germany has a Blue Card or a settlement permit, you must have been married already when their permit was given, and their stay must be expected to last more than a year <sup>[56](#o56)</sup>. This covers skilled workers too.
 - **If you marry later:** a skilled worker gets the right after two years on the permit <sup>[93](#o93)</sup>. Before that, and for students, trainees and Opportunity Card holders, the office can make an exception but doesn't have to <sup>[56](#o56)</sup>.
 - **The Opportunity Card** is first given for one year at most <sup>[56](#o56)</sup>. The embassy says a family can apply, but must wait in the same queue as everyone else <sup>[194](#o194)</sup>.
-- **Money.** The family must live, with health insurance, without public support <sup>[56](#o56)</sup>. The husband's or wife's own income counts too <sup>[56](#o56)</sup>. The embassy's page names no sum. For the family of a German this rule is normally dropped <sup>[56](#o56)</sup>. A video maker who also sells services gives this example: if you earn 1,500 euros a month and the two of you need 2,000, you lock the missing 6,000 euros for the year in a blocked account <sup>[N100](#n100), [3:10](https://www.youtube.com/watch?v=lrtbgs0VfkM&t=190s)</sup>.
+- **Money.** The family must live, with health insurance, without public support <sup>[56](#o56)</sup>. The husband's or wife's own income counts too <sup>[56](#o56)</sup>. The embassy's page names no sum. For the family of a German this rule is normally dropped <sup>[56](#o56)</sup>. The man in Germany who runs Rakibul on Point and also sells services gives this example (November 2026): if you earn 1,500 euros a month and the two of you need 2,000, you lock the missing 6,000 euros for the year in a blocked account <sup>[N100](#n100), [3:10](https://www.youtube.com/watch?v=lrtbgs0VfkM&t=190s)</sup>.
 - **Space.** The measure is what is accepted for social housing. Children under two are not counted <sup>[56](#o56)</sup>.
 - **Second wives.** If a man lives with one wife in Germany, no other wife gets a permit <sup>[56](#o56)</sup>.
 - **Paper marriages.** A marriage made only to get to Germany brings no permit <sup>[56](#o56)</sup>. Lying to get a permit can bring up to three years in prison <sup>[56](#o56)</sup>.
@@ -2313,7 +2313,7 @@ Both of you must be 18 <sup>[56](#o56)</sup>. The person in Germany needs a resi
 
 ### 15.3 Step 1: Pass A1 if you need it
 
-A1 is the first level of German: simple sentences about yourself. The embassy generally accepts only the Goethe-Institut certificate <sup>[294](#o294)</sup>. Another school's certificate can count if you sat the exam in person and it carries the ALTE mark <sup>[294](#o294)</sup>. An illness or disability that stops you learning is an excuse <sup>[56](#o56)</sup>. A husband or wife with a university degree may be excused too <sup>[56](#o56), [295](#o295)</sup>. Ask the embassy in writing before you rely on this. A couple's channel put a missing A1 certificate first among the reasons for refusals in 2023 <sup>[N101 (2023)](#n101), [0:13](https://www.youtube.com/watch?v=8qbcGXUymPM&t=13s)</sup>.
+A1 is the first level of German: simple sentences about yourself. The embassy generally accepts only the Goethe-Institut certificate <sup>[294](#o294)</sup>. Another school's certificate can count if you sat the exam in person and it carries the ALTE mark <sup>[294](#o294)</sup>. An illness or disability that stops you learning is an excuse <sup>[56](#o56)</sup>. A husband or wife with a university degree may be excused too <sup>[56](#o56), [295](#o295)</sup>. Ask the embassy in writing before you rely on this. A Bangladeshi couple in Germany (Bristy & Baker Vlogs, June 2023) put a missing A1 certificate first among the reasons for refusals in 2023 <sup>[N101 (2023)](#n101), [0:13](https://www.youtube.com/watch?v=8qbcGXUymPM&t=13s)</sup>.
 
 <a id="step-2-collect-the-papers"></a>
 
@@ -2342,7 +2342,7 @@ The maps and the neighbour are for the check of your papers. Germany doesn't acc
 
 There are no faster appointments <sup>[95](#o95)</sup>. How long it takes:
 
-- **To get an appointment: several years**, in the embassy's own words <sup>[297](#o297)</sup>. The same video maker said in November 2026 that a student's husband or wife waits about two to two and a half years <sup>[N100](#n100), [1:42](https://www.youtube.com/watch?v=lrtbgs0VfkM&t=102s)</sup>. That is longer than most master's courses.
+- **To get an appointment: several years**, in the embassy's own words <sup>[297](#o297)</sup>. The man who runs Rakibul on Point said in November 2026 that a student's husband or wife waits about two to two and a half years <sup>[N100](#n100), [1:42](https://www.youtube.com/watch?v=lrtbgs0VfkM&t=102s)</sup>. That is longer than most master's courses.
 - **After the appointment:** the embassy's own pages differ. One says up to 6 months <sup>[95](#o95)</sup>, a sheet of July 2026 says at least about 8 <sup>[96](#o96)</sup>, and the newest, of 3 December 2026, says 12 to 16 <sup>[5](#o5)</sup>. Count on the longest. The immigration office in Germany must also agree <sup>[96](#o96)</sup>.
 
 <a id="step-4-the-appointment"></a>
@@ -2369,7 +2369,7 @@ Register your address, then apply for the residence permit before the entry visa
 
 ### 15.8 Can a student really do it?
 
-One master's graduate in Stuttgart has about 184 euros left each month after living costs <sup>[N1](#n1), [7:09](https://www.youtube.com/watch?v=iNFfUbTpxww&t=429s)</sup>. That does not carry a second person. Unpaid debts of the person in Germany were another reason for refusal in 2023, according to the couple's channel <sup>[N101 (2023)](#n101), [2:55](https://www.youtube.com/watch?v=8qbcGXUymPM&t=175s)</sup>.
+Asif Rahaman, a master's graduate in Stuttgart (October 2026), has about 184 euros left each month after living costs <sup>[N1](#n1), [7:09](https://www.youtube.com/watch?v=iNFfUbTpxww&t=429s)</sup>. That does not carry a second person. Unpaid debts of the person in Germany were another reason for refusal in 2023, according to the couple of Bristy & Baker Vlogs (June 2023) <sup>[N101 (2023)](#n101), [2:55](https://www.youtube.com/watch?v=8qbcGXUymPM&t=175s)</sup>.
 
 > **Need to know**
 > - What monthly income does an immigration office ask of a student, a trainee and a worker with a wife and one child in 2026?
@@ -2803,7 +2803,7 @@ In a reception centre, food, a bed and clothes come as things, not money <sup>[3
 
 **Germany does send people back.** It deported 31 people to Bangladesh in 2025 <sup>[342](#o342)</sup> and 18 in the first half of 2026 <sup>[343](#o343)</sup>. The government's list of its own charter flights in that half year shows none to Bangladesh <sup>[343](#o343)</sup>. Other EU countries still fly groups home: 40 came from Greece on 10 December 2026 <sup>[N111](#n111)</sup>. BRAC counts more than 5,500 people returned from Europe under the 2017 agreement <sup>[N111](#n111)</sup>. It names Italy, Greece and Germany as the largest sources in recent years <sup>[N112](#n112)</sup>.
 
-One man's story, from a 2021 film about returnees: he sold his shop in Dhaka, went to Italy and then on to Germany to claim asylum. He was refused <sup>[N113 (2021)](#n113), [1:24](https://www.youtube.com/watch?v=GcO4AA1YDhY&t=84s)</sup>. One night at 2.15 the police took him to the airport and put him on a plane to Bangladesh <sup>[N113 (2021)](#n113), [1:32](https://www.youtube.com/watch?v=GcO4AA1YDhY&t=92s)</sup>. He landed with no money and was given Tk 3,500 and some food <sup>[N113 (2021)](#n113), [1:47](https://www.youtube.com/watch?v=GcO4AA1YDhY&t=107s)</sup>. He says the talk of earning Tk 1 to 1.5 lakh a month in Europe is false <sup>[N113 (2021)](#n113), [2:39](https://www.youtube.com/watch?v=GcO4AA1YDhY&t=159s)</sup>.
+The story of a Dhaka shopkeeper, from a January 2021 film about returnees (Life in Europe): he sold his shop, went to Italy and then on to Germany to claim asylum. He was refused <sup>[N113 (2021)](#n113), [1:24](https://www.youtube.com/watch?v=GcO4AA1YDhY&t=84s)</sup>. One night at 2.15 the police took him to the airport and put him on a plane to Bangladesh <sup>[N113 (2021)](#n113), [1:32](https://www.youtube.com/watch?v=GcO4AA1YDhY&t=92s)</sup>. He landed with no money and was given Tk 3,500 and some food <sup>[N113 (2021)](#n113), [1:47](https://www.youtube.com/watch?v=GcO4AA1YDhY&t=107s)</sup>. He says the talk of earning Tk 1 to 1.5 lakh a month in Europe is false <sup>[N113 (2021)](#n113), [2:39](https://www.youtube.com/watch?v=GcO4AA1YDhY&t=159s)</sup>.
 
 <a id="false-stories"></a>
 
