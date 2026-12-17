@@ -1014,7 +1014,7 @@ People or firms in Qatar take large sums promising to move migrants to Europe or
 
 #### If the agency cheats you
 
-This is for an agency that takes money and doesn't send you, or sends you to a different job.
+This is for an agency that takes money and doesn't send you, or sends you to a different job. What people really get back, the court deadlines and what not to do: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
 
 1. **Write down the facts:** who took the money, from whom, when and how much; a Ministry joint secretary said in 2025 that action follows when these are given [A0012].
 2. **Complain to BMET.** Address a self-explanatory application with your proof to BMET's Director General and file it at the workers' complaint cell; it is free and meant to be settled within 30 working days [B0016]. BMET forms an inquiry committee, holds a hearing and recommends a decision to the Ministry, which decides [B0016, B0017].

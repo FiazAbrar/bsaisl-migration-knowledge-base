@@ -13,37 +13,38 @@ The government, BRAC and other services that help people before they go, while t
 - [1 In one minute](#in-one-minute)
 - [2 Before you go](#before-you-go)
   - [2.1 Advice near home before you decide](#advice-near-home-before-you-decide)
-  - [2.2 Government offices and training centres near you](#government-offices-and-training-centres-near-you)
-    - [2.2.1 How many from each course got work abroad](#how-many-from-each-course-got-work-abroad)
-    - [2.2.2 Offices and training centres in Dhaka division](#offices-and-training-centres-in-dhaka-division)
-    - [2.2.3 Offices and training centres in Mymensingh division](#offices-and-training-centres-in-mymensingh-division)
-    - [2.2.4 Offices and training centres in Chattogram division](#offices-and-training-centres-in-chattogram-division)
-    - [2.2.5 Offices and training centres in Rajshahi division](#offices-and-training-centres-in-rajshahi-division)
-    - [2.2.6 Offices and training centres in Khulna division](#offices-and-training-centres-in-khulna-division)
-    - [2.2.7 Offices and training centres in Barishal division](#offices-and-training-centres-in-barishal-division)
-    - [2.2.8 Offices and training centres in Rangpur division](#offices-and-training-centres-in-rangpur-division)
-    - [2.2.9 Offices and training centres in Sylhet division](#offices-and-training-centres-in-sylhet-division)
-  - [2.3 The Probashi card](#the-probashi-card)
-  - [2.4 Ami Probashi: CV builder and online doctors](#ami-probashi-cv-builder-and-online-doctors)
-  - [2.5 Training centres](#training-centres)
-    - [2.5.1 Language courses at the TTCs](#language-courses-at-the-ttcs)
-    - [2.5.2 Online courses at BMET's Foreign Language and Skills Centre](#online-courses-at-bmets-foreign-language-and-skills-centre)
-    - [2.5.3 Heavy-vehicle driver training](#heavy-vehicle-driver-training)
-    - [2.5.4 A language course: Korean at the Dhaka Mohila TTC](#a-language-course-korean-at-the-dhaka-mohila-ttc)
-    - [2.5.5 Training for jobs in Europe: the EU Talent Partnership](#training-for-jobs-in-europe-the-eu-talent-partnership)
-  - [2.6 The PKB migration loan](#the-pkb-migration-loan)
-    - [2.6.1 What you get](#what-you-get)
-    - [2.6.2 What it costs](#what-it-costs)
-    - [2.6.3 What to bring](#what-to-bring)
-    - [2.6.4 Applying online on MyGov](#applying-online-on-mygov)
-    - [2.6.5 What borrowers say](#what-borrowers-say)
-    - [2.6.6 How the loan is decided and repaid](#how-the-loan-is-decided-and-repaid)
-    - [2.6.7 The loan risk cover](#the-loan-risk-cover)
-    - [2.6.8 Who uses it, and how it is going](#who-uses-it-and-how-it-is-going)
-  - [2.7 The PKB loan for language study and skills abroad](#the-pkb-loan-for-language-study-and-skills-abroad)
-  - [2.8 The skills and language loan funded by Bangladesh Bank](#the-skills-and-language-loan-funded-by-bangladesh-bank)
-  - [2.9 Private insurance: Guardian Probashi Prohori](#private-insurance-guardian-probashi-prohori)
-  - [2.10 Air tickets: the Remittance Fighter Fare](#air-tickets-the-remittance-fighter-fare)
+  - [2.2 Free legal help from the government](#free-legal-help-from-the-government)
+  - [2.3 Government offices and training centres near you](#government-offices-and-training-centres-near-you)
+    - [2.3.1 How many from each course got work abroad](#how-many-from-each-course-got-work-abroad)
+    - [2.3.2 Offices and training centres in Dhaka division](#offices-and-training-centres-in-dhaka-division)
+    - [2.3.3 Offices and training centres in Mymensingh division](#offices-and-training-centres-in-mymensingh-division)
+    - [2.3.4 Offices and training centres in Chattogram division](#offices-and-training-centres-in-chattogram-division)
+    - [2.3.5 Offices and training centres in Rajshahi division](#offices-and-training-centres-in-rajshahi-division)
+    - [2.3.6 Offices and training centres in Khulna division](#offices-and-training-centres-in-khulna-division)
+    - [2.3.7 Offices and training centres in Barishal division](#offices-and-training-centres-in-barishal-division)
+    - [2.3.8 Offices and training centres in Rangpur division](#offices-and-training-centres-in-rangpur-division)
+    - [2.3.9 Offices and training centres in Sylhet division](#offices-and-training-centres-in-sylhet-division)
+  - [2.4 The Probashi card](#the-probashi-card)
+  - [2.5 Ami Probashi: CV builder and online doctors](#ami-probashi-cv-builder-and-online-doctors)
+  - [2.6 Training centres](#training-centres)
+    - [2.6.1 Language courses at the TTCs](#language-courses-at-the-ttcs)
+    - [2.6.2 Online courses at BMET's Foreign Language and Skills Centre](#online-courses-at-bmets-foreign-language-and-skills-centre)
+    - [2.6.3 Heavy-vehicle driver training](#heavy-vehicle-driver-training)
+    - [2.6.4 A language course: Korean at the Dhaka Mohila TTC](#a-language-course-korean-at-the-dhaka-mohila-ttc)
+    - [2.6.5 Training for jobs in Europe: the EU Talent Partnership](#training-for-jobs-in-europe-the-eu-talent-partnership)
+  - [2.7 The PKB migration loan](#the-pkb-migration-loan)
+    - [2.7.1 What you get](#what-you-get)
+    - [2.7.2 What it costs](#what-it-costs)
+    - [2.7.3 What to bring](#what-to-bring)
+    - [2.7.4 Applying online on MyGov](#applying-online-on-mygov)
+    - [2.7.5 What borrowers say](#what-borrowers-say)
+    - [2.7.6 How the loan is decided and repaid](#how-the-loan-is-decided-and-repaid)
+    - [2.7.7 The loan risk cover](#the-loan-risk-cover)
+    - [2.7.8 Who uses it, and how it is going](#who-uses-it-and-how-it-is-going)
+  - [2.8 The PKB loan for language study and skills abroad](#the-pkb-loan-for-language-study-and-skills-abroad)
+  - [2.9 The skills and language loan funded by Bangladesh Bank](#the-skills-and-language-loan-funded-by-bangladesh-bank)
+  - [2.10 Private insurance: Guardian Probashi Prohori](#private-insurance-guardian-probashi-prohori)
+  - [2.11 Air tickets: the Remittance Fighter Fare](#air-tickets-the-remittance-fighter-fare)
 - [3 At the airport](#at-the-airport)
   - [3.1 The Probashi Kallyan desk](#the-probashi-kallyan-desk)
   - [3.2 The migrant lounge and helpers at Dhaka airport](#the-migrant-lounge-and-helpers-at-dhaka-airport)
@@ -100,14 +101,24 @@ At a roundtable on 5 May 2026 the state minister for expatriates' welfare, Nurul
 How far the state's own offices reach: Mohiuddin Ahmed, a Canada-based analyst, wrote in July 2026 that a World Bank assessment found BMET's databases are not linked to each other and that the DEMO (district employment and manpower) offices cannot reach the large population in remote areas <sup>[N24](#n24)</sup>. He cited a 2024 CPD (Centre for Policy Dialogue) study that of more than 11 lakh workers who went abroad in 2023, only 15,294 (1.3%) went through BOESL, the government's recruiting agency <sup>[N24](#n24)</sup>. The government said in its 2026-27 budget that the migration process had already been made fully digital through OEP (the Overseas Employment Platform, BMET's online system for registration and clearance) <sup>[N16](#n16)</sup>. What BOESL offers and how to apply: see "Can I go through the government agency, BOESL?" in the Frequently asked questions about going abroad doc.
 
 **Migrants' records.** TechGlobal Institute (TGI), a technology research institute, claims in a report covering January 2023 to May 2026 that in one incident the Ministry of Expatriates' Welfare's database put migrants' passports, NIDs (national identity cards), e-TINs (tax numbers) and financial and banking documents at risk of exposure together, and that there were three attempts to break into the migrant workers' database, which holds the data of more than 10 lakh workers, within about six weeks in April and May 2026 <sup>[N25](#n25)</sup>.
+<a id="free-legal-help-from-the-government"></a>
+
+### 2.2 Free legal help from the government
+
+Every district has a legal aid office, in the district judge's court building. Its helpline is 16699, free in Bangladesh, and +8809612316699 from abroad, at the price of the call <sup>[7](#o7)</sup>.
+
+- **Advice and mediation are free for anyone,** rich or poor <sup>[8](#o8)</sup>. The office accepts a request in 1 to 7 days <sup>[7](#o7)</sup>.
+- **A free lawyer** is decided in 7 to 15 days <sup>[7](#o7)</sup>.
+
+Who gets the lawyer, what to bring and what can go wrong: see "Free legal help" in the Dalal scams doc. If you paid someone to go abroad and did not go: see "I paid and did not go, or found no job: what to do today, this week, this month" in the same doc.
 
 <a id="government-offices-and-training-centres-near-you"></a>
 
-### 2.2 Government offices and training centres near you
+### 2.3 Government offices and training centres near you
 
 Every district has a DEMO (District Employment and Manpower Office, BMET's local office) and at least one government training centre: a TTC (Technical Training Centre) or an IMT (Institute of Marine Technology). What the DEMO does: see "How do I register on OEP?" and "How do I check my visa is real?" in the Frequently asked questions about going abroad doc. How to apply for a course: see "How do I join a TTC course?" in the same doc.
 
-**Call before you travel.** The numbers are from the lists BMET updated on 10 September and 11 October 2026, and many are the mobile of the officer in charge, who can be moved. Where only a town is given, BMET prints no more than that. Storeys are counted from the ground, so the 2nd storey is one flight up. "Courses" are the main ones each centre took people into between July 2024 and June 2025, not a promise that one is open now <sup>[7](#o7)</sup>; computer, design, beauty, batik and food-processing courses are left out, and a centre with no courses named here had none in BMET's table. Ask three things:
+**Call before you travel.** The numbers are from the lists BMET updated on 10 September and 11 October 2026, and many are the mobile of the officer in charge, who can be moved. Where only a town is given, BMET prints no more than that. Storeys are counted from the ground, so the 2nd storey is one flight up. "Courses" are the main ones each centre took people into between July 2024 and June 2025, not a promise that one is open now <sup>[9](#o9)</sup>; computer, design, beauty, batik and food-processing courses are left out, and a centre with no courses named here had none in BMET's table. Ask three things:
 
 - when the next batch of that course starts, and what it costs;
 - whether there is a stipend;
@@ -115,9 +126,9 @@ Every district has a DEMO (District Employment and Manpower Office, BMET's local
 
 <a id="how-many-from-each-course-got-work-abroad"></a>
 
-#### 2.2.1 How many from each course got work abroad
+#### 2.3.1 How many from each course got work abroad
 
-A course is not a job. Of the people BMET's centres took in from July 2022 to June 2025, BMET's table shows this many employed abroad (our sums, rounded) <sup>[7](#o7)</sup>:
+A course is not a job. Of the people BMET's centres took in from July 2022 to June 2025, BMET's table shows this many employed abroad (our sums, rounded) <sup>[9](#o9)</sup>:
 
 - **Plumbing:** about 17 of every 100 who took the course.
 - **Welding:** about 16 of every 100 who took the course.
@@ -129,295 +140,295 @@ A course is not a job. Of the people BMET's centres took in from July 2022 to Ju
 - **Sewing machine operation:** about 7 of every 100 who took the course.
 - **Computer and design:** about 6 of every 100 who took the course.
 - **Tailoring:** about 4 of every 100 who took the course.
-- **Japanese:** about 15 of every 100, leaving out the IM Japan technical intern course at TTC Manikganj, where all 555 went <sup>[7](#o7)</sup>.
-- **Housekeeping:** 4 of every 100 at the Mohila TTC in Dhaka, about 85 of every 100 at the other centres together <sup>[7](#o7)</sup>. Women going to the Middle East for domestic work must take this course (see "What is the housekeeping course?" in the Frequently asked questions about going abroad doc).
+- **Japanese:** about 15 of every 100, leaving out the IM Japan technical intern course at TTC Manikganj, where all 555 went <sup>[9](#o9)</sup>.
+- **Housekeeping:** 4 of every 100 at the Mohila TTC in Dhaka, about 85 of every 100 at the other centres together <sup>[9](#o9)</sup>. Women going to the Middle East for domestic work must take this course (see "What is the housekeeping course?" in the Frequently asked questions about going abroad doc).
 
-Treat these as rough. Centres differ widely, and the table doesn't say whether people went to a job in the trade they learned <sup>[7](#o7)</sup>.
+Treat these as rough. Centres differ widely, and the table doesn't say whether people went to a job in the trade they learned <sup>[9](#o9)</sup>.
 
 > **Need to know**
 > - Does a TTC help its trainees find a job abroad, or only give the certificate?
 
 <a id="offices-and-training-centres-in-dhaka-division"></a>
 
-#### 2.2.2 Offices and training centres in Dhaka division
+#### 2.3.2 Offices and training centres in Dhaka division
 
 - **Dhaka**
-  - District office (DEMO): Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna; 02-55138684, 01817-675801 <sup>[8](#o8)</sup>.
-  - Bangladesh-German TTC: Mirpur-2; 01404-413148, 01715-029096 <sup>[9](#o9)</sup>. Courses: driving, electrical work, housekeeping, car repair, AC and fridge repair, sewing machine operation, English language, welding, tailoring, Korean language, plumbing and pipe fitting, German language, Cantonese with housekeeping <sup>[7](#o7)</sup>.
-  - Bangladesh-Korea TTC: Darus Salam, Mirpur; 02-48031107, 01711-731248 <sup>[9](#o9)</sup>. Courses: driving, machine shop (lathe, CNC), AC and fridge repair, plumbing and pipe fitting, electrical work, welding, Korean language, sewing machine operation, car repair, Japanese language, electronics and phone repair, housekeeping, masonry and rod binding <sup>[7](#o7)</sup>.
-  - Mohila (women's) TTC: Darus Salam, Mirpur; 01710-490997 <sup>[9](#o9)</sup>. Courses: housekeeping, tailoring, electronics and phone repair, driving, English language, Korean language, Japanese language, sewing machine operation, AC and fridge repair <sup>[7](#o7)</sup>.
-  - TTC Keraniganj: Hazratpur, Keraniganj; 02-7760037, 01711-986019 <sup>[9](#o9)</sup>. Courses: housekeeping, driving, electrical work, sewing machine operation, electronics and phone repair, AC and fridge repair, welding <sup>[7](#o7)</sup>.
+  - District office (DEMO): Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna; 02-55138684, 01817-675801 <sup>[10](#o10)</sup>.
+  - Bangladesh-German TTC: Mirpur-2; 01404-413148, 01715-029096 <sup>[11](#o11)</sup>. Courses: driving, electrical work, housekeeping, car repair, AC and fridge repair, sewing machine operation, English language, welding, tailoring, Korean language, plumbing and pipe fitting, German language, Cantonese with housekeeping <sup>[9](#o9)</sup>.
+  - Bangladesh-Korea TTC: Darus Salam, Mirpur; 02-48031107, 01711-731248 <sup>[11](#o11)</sup>. Courses: driving, machine shop (lathe, CNC), AC and fridge repair, plumbing and pipe fitting, electrical work, welding, Korean language, sewing machine operation, car repair, Japanese language, electronics and phone repair, housekeeping, masonry and rod binding <sup>[9](#o9)</sup>.
+  - Mohila (women's) TTC: Darus Salam, Mirpur; 01710-490997 <sup>[11](#o11)</sup>. Courses: housekeeping, tailoring, electronics and phone repair, driving, English language, Korean language, Japanese language, sewing machine operation, AC and fridge repair <sup>[9](#o9)</sup>.
+  - TTC Keraniganj: Hazratpur, Keraniganj; 02-7760037, 01711-986019 <sup>[11](#o11)</sup>. Courses: housekeeping, driving, electrical work, sewing machine operation, electronics and phone repair, AC and fridge repair, welding <sup>[9](#o9)</sup>.
 - **Faridpur**
-  - District office (DEMO): 23/23 Rathkhola (beside the old bus stand); 0631-62620, 01748-949529 <sup>[8](#o8)</sup>.
-  - IMT Faridpur: Beribadh, Chunaghata, Faridpur Sadar; 01781-173431 <sup>[9](#o9)</sup>.
-  - TTC Faridpur: Sree Angan; 01716-280022, 01733-527941 <sup>[9](#o9)</sup>. Courses: driving, electrical work, masonry and rod binding, AC and fridge repair, welding, sewing machine operation, plumbing and pipe fitting, Japanese language, machine shop (lathe, CNC), car repair, Korean language, electronics and phone repair <sup>[7](#o7)</sup>.
-  - TTC Alfadanga: Kamargram, Alfadanga; 01964-087993 <sup>[9](#o9)</sup>. Courses: electrical work, driving, AC and fridge repair <sup>[7](#o7)</sup>.
-  - TTC Nagarkanda: Nagarkanda; 01712-585555 <sup>[9](#o9)</sup>. Courses: driving, electrical work, sewing machine operation <sup>[7](#o7)</sup>.
+  - District office (DEMO): 23/23 Rathkhola (beside the old bus stand); 0631-62620, 01748-949529 <sup>[10](#o10)</sup>.
+  - IMT Faridpur: Beribadh, Chunaghata, Faridpur Sadar; 01781-173431 <sup>[11](#o11)</sup>.
+  - TTC Faridpur: Sree Angan; 01716-280022, 01733-527941 <sup>[11](#o11)</sup>. Courses: driving, electrical work, masonry and rod binding, AC and fridge repair, welding, sewing machine operation, plumbing and pipe fitting, Japanese language, machine shop (lathe, CNC), car repair, Korean language, electronics and phone repair <sup>[9](#o9)</sup>.
+  - TTC Alfadanga: Kamargram, Alfadanga; 01964-087993 <sup>[11](#o11)</sup>. Courses: electrical work, driving, AC and fridge repair <sup>[9](#o9)</sup>.
+  - TTC Nagarkanda: Nagarkanda; 01712-585555 <sup>[11](#o11)</sup>. Courses: driving, electrical work, sewing machine operation <sup>[9](#o9)</sup>.
 - **Gopalganj**
-  - District office (DEMO): Combined Government Office Building, level 8; 02-479961638, 01748-949529 <sup>[8](#o8)</sup>.
-  - TTC Gopalganj: Dhaka-Khulna highway, Ghonapara; 01724-524267 <sup>[9](#o9)</sup>. Courses: driving, electrical work, AC and fridge repair, tailoring, welding, Korean language, sewing machine operation, car repair, Japanese language, housekeeping <sup>[7](#o7)</sup>.
-  - TTC Tungipara: Gimadanga, Tungipara; 01714-773428 <sup>[9](#o9)</sup>. Courses: electrical work, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): Combined Government Office Building, level 8; 02-479961638, 01748-949529 <sup>[10](#o10)</sup>.
+  - TTC Gopalganj: Dhaka-Khulna highway, Ghonapara; 01724-524267 <sup>[11](#o11)</sup>. Courses: driving, electrical work, AC and fridge repair, tailoring, welding, Korean language, sewing machine operation, car repair, Japanese language, housekeeping <sup>[9](#o9)</sup>.
+  - TTC Tungipara: Gimadanga, Tungipara; 01714-773428 <sup>[11](#o11)</sup>. Courses: electrical work, driving <sup>[9](#o9)</sup>.
 - **Kishoreganj**
-  - District office (DEMO): Gaital (beside the Circuit House); 02-997761712, 01715-412465 <sup>[8](#o8)</sup>.
-  - TTC Kishoreganj: Katabaria; 01712-769871 <sup>[9](#o9)</sup>. Courses: driving, electrical work, plumbing and pipe fitting, sewing machine operation, machine shop (lathe, CNC), car repair, housekeeping, Korean language <sup>[7](#o7)</sup>.
-  - TTC Mithamain: Mithamain; 01731-925605 <sup>[9](#o9)</sup>. Courses: tailoring, sewing machine operation, driving, electrical work, welding <sup>[7](#o7)</sup>.
+  - District office (DEMO): Gaital (beside the Circuit House); 02-997761712, 01715-412465 <sup>[10](#o10)</sup>.
+  - TTC Kishoreganj: Katabaria; 01712-769871 <sup>[11](#o11)</sup>. Courses: driving, electrical work, plumbing and pipe fitting, sewing machine operation, machine shop (lathe, CNC), car repair, housekeeping, Korean language <sup>[9](#o9)</sup>.
+  - TTC Mithamain: Mithamain; 01731-925605 <sup>[11](#o11)</sup>. Courses: tailoring, sewing machine operation, driving, electrical work, welding <sup>[9](#o9)</sup>.
 - **Manikganj**
-  - District office (DEMO): 49 Beutha Main Road; 02-7710230, 01678-024180 <sup>[8](#o8)</sup>.
-  - TTC Manikganj: Beula, Manikganj Sadar; 02-996612025, 01726-020454 <sup>[9](#o9)</sup>. Courses: electrical work, driving, English language, car repair, Korean language, Japanese language, tailoring, sewing machine operation, housekeeping <sup>[7](#o7)</sup>.
-  - TTC Singair: Singair; 01911-410959 <sup>[9](#o9)</sup>. Courses: electrical work, masonry and rod binding, plumbing and pipe fitting, sewing machine operation <sup>[7](#o7)</sup>.
+  - District office (DEMO): 49 Beutha Main Road; 02-7710230, 01678-024180 <sup>[10](#o10)</sup>.
+  - TTC Manikganj: Beula, Manikganj Sadar; 02-996612025, 01726-020454 <sup>[11](#o11)</sup>. Courses: electrical work, driving, English language, car repair, Korean language, Japanese language, tailoring, sewing machine operation, housekeeping <sup>[9](#o9)</sup>.
+  - TTC Singair: Singair; 01911-410959 <sup>[11](#o11)</sup>. Courses: electrical work, masonry and rod binding, plumbing and pipe fitting, sewing machine operation <sup>[9](#o9)</sup>.
 - **Munshiganj**
-  - District office (DEMO): Bogdadia Plaza, holding 681 (old 345), Bagmamudali Para, Sadar Road; 02-7620185, 01727-331874 <sup>[8](#o8)</sup>.
-  - IMT Munshiganj: Borlia, Tongibari; 01816-342594 <sup>[9](#o9)</sup>. Courses: welding, Korean language, diploma in marine technology or shipbuilding, Japanese language <sup>[7](#o7)</sup>.
-  - TTC Munshiganj Sadar: Bara Keowar, Munshiganj Sadar; 01768-295957 <sup>[9](#o9)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): Bogdadia Plaza, holding 681 (old 345), Bagmamudali Para, Sadar Road; 02-7620185, 01727-331874 <sup>[10](#o10)</sup>.
+  - IMT Munshiganj: Borlia, Tongibari; 01816-342594 <sup>[11](#o11)</sup>. Courses: welding, Korean language, diploma in marine technology or shipbuilding, Japanese language <sup>[9](#o9)</sup>.
+  - TTC Munshiganj Sadar: Bara Keowar, Munshiganj Sadar; 01768-295957 <sup>[11](#o11)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[9](#o9)</sup>.
 - **Narsingdi**
-  - District office (DEMO): Collectorate Karmachari Kallyan Samity Bhaban; 02-224452362, 01912-676727 <sup>[8](#o8)</sup>.
-  - TTC Narsingdi: Shibpur; 01818-481126 <sup>[9](#o9)</sup>. Courses: driving, housekeeping, electrical work, AC and fridge repair, Japanese language, electronics and phone repair, welding, Korean language, car repair <sup>[7](#o7)</sup>.
-  - TTC Monohardi: Gotashia Union, Monohardi; 01712-460321 <sup>[9](#o9)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): Collectorate Karmachari Kallyan Samity Bhaban; 02-224452362, 01912-676727 <sup>[10](#o10)</sup>.
+  - TTC Narsingdi: Shibpur; 01818-481126 <sup>[11](#o11)</sup>. Courses: driving, housekeeping, electrical work, AC and fridge repair, Japanese language, electronics and phone repair, welding, Korean language, car repair <sup>[9](#o9)</sup>.
+  - TTC Monohardi: Gotashia Union, Monohardi; 01712-460321 <sup>[11](#o11)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[9](#o9)</sup>.
 - **Tangail**
-  - District office (DEMO): Ashekpur, Dhaka Road; 0921-63395, 01716-160580 <sup>[8](#o8)</sup>.
-  - TTC Tangail: Nagar Jalphai; 02-997753240, 01712-284092 <sup>[9](#o9)</sup>. Courses: driving, electrical work, electronics and phone repair, Japanese language, Korean language, car repair, welding, housekeeping, AC and fridge repair, masonry and rod binding, plumbing and pipe fitting, scaffolding, machine shop (lathe, CNC), carpentry, cooking, baking and food service <sup>[7](#o7)</sup>.
-  - TTC Kalihati: Kalihati; 01714-313623 <sup>[9](#o9)</sup>. Courses: driving, electrical work, masonry and rod binding <sup>[7](#o7)</sup>.
-  - TTC Nagarpur: Nagarpur; 01714-202338 <sup>[9](#o9)</sup>. Courses: driving, electrical work, car repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): Ashekpur, Dhaka Road; 0921-63395, 01716-160580 <sup>[10](#o10)</sup>.
+  - TTC Tangail: Nagar Jalphai; 02-997753240, 01712-284092 <sup>[11](#o11)</sup>. Courses: driving, electrical work, electronics and phone repair, Japanese language, Korean language, car repair, welding, housekeeping, AC and fridge repair, masonry and rod binding, plumbing and pipe fitting, scaffolding, machine shop (lathe, CNC), carpentry, cooking, baking and food service <sup>[9](#o9)</sup>.
+  - TTC Kalihati: Kalihati; 01714-313623 <sup>[11](#o11)</sup>. Courses: driving, electrical work, masonry and rod binding <sup>[9](#o9)</sup>.
+  - TTC Nagarpur: Nagarpur; 01714-202338 <sup>[11](#o11)</sup>. Courses: driving, electrical work, car repair <sup>[9](#o9)</sup>.
 - **Gazipur**
-  - District office (DEMO): Mohsin Mina Bhaban, D-174/2, Jor Pukur Road, Maddhyapara, Joydebpur; 0751-64015, 01914-818180 <sup>[8](#o8)</sup>.
-  - TTC Kapasia: Kapasia; 01739-994524 <sup>[9](#o9)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): Mohsin Mina Bhaban, D-174/2, Jor Pukur Road, Maddhyapara, Joydebpur; 0751-64015, 01914-818180 <sup>[10](#o10)</sup>.
+  - TTC Kapasia: Kapasia; 01739-994524 <sup>[11](#o11)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[9](#o9)</sup>.
 - **Narayanganj**
-  - District office (DEMO): on the TTC campus, Narayanganj Sadar; 01727-331874 <sup>[8](#o8)</sup>.
-  - BIMT (Bangladesh Institute of Marine Technology): Bandar; 01404-413144, 01892-555266 <sup>[9](#o9)</sup>.
-  - TTC Narayanganj Sadar: Narayanganj Sadar; 01715-552310 <sup>[9](#o9)</sup>. Courses: electrical work, sewing machine operation <sup>[7](#o7)</sup>.
+  - District office (DEMO): on the TTC campus, Narayanganj Sadar; 01727-331874 <sup>[10](#o10)</sup>.
+  - BIMT (Bangladesh Institute of Marine Technology): Bandar; 01404-413144, 01892-555266 <sup>[11](#o11)</sup>.
+  - TTC Narayanganj Sadar: Narayanganj Sadar; 01715-552310 <sup>[11](#o11)</sup>. Courses: electrical work, sewing machine operation <sup>[9](#o9)</sup>.
 - **Rajbari**
-  - District office (DEMO): at the TTC, Rajbari; 01715-867938 <sup>[8](#o8)</sup>.
-  - TTC Rajbari: Aladipur; email rajbarittc@gmail.com <sup>[9](#o9)</sup>. Courses: driving, electrical work, sewing machine operation, machine shop (lathe, CNC), welding, housekeeping <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Rajbari; 01715-867938 <sup>[10](#o10)</sup>.
+  - TTC Rajbari: Aladipur; email rajbarittc@gmail.com <sup>[11](#o11)</sup>. Courses: driving, electrical work, sewing machine operation, machine shop (lathe, CNC), welding, housekeeping <sup>[9](#o9)</sup>.
 - **Madaripur**
-  - District office (DEMO): at the TTC, Madaripur; 01718-737111 <sup>[8](#o8)</sup>.
-  - TTC Madaripur: 01720-609580 <sup>[9](#o9)</sup>. Courses: driving, welding, electronics and phone repair, sewing machine operation, electrical work, Japanese language <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Madaripur; 01718-737111 <sup>[10](#o10)</sup>.
+  - TTC Madaripur: 01720-609580 <sup>[11](#o11)</sup>. Courses: driving, welding, electronics and phone repair, sewing machine operation, electrical work, Japanese language <sup>[9](#o9)</sup>.
 - **Shariatpur**
-  - District office (DEMO): at the TTC, Shariatpur; 01716-522911, 01616-522911 <sup>[8](#o8)</sup>.
-  - TTC Shariatpur: 01712-088229, 01404-413206 <sup>[9](#o9)</sup>. Courses: electrical work, sewing machine operation, car repair, welding, electronics and phone repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Shariatpur; 01716-522911, 01616-522911 <sup>[10](#o10)</sup>.
+  - TTC Shariatpur: 01712-088229, 01404-413206 <sup>[11](#o11)</sup>. Courses: electrical work, sewing machine operation, car repair, welding, electronics and phone repair <sup>[9](#o9)</sup>.
 
 <a id="offices-and-training-centres-in-mymensingh-division"></a>
 
-#### 2.2.3 Offices and training centres in Mymensingh division
+#### 2.3.3 Offices and training centres in Mymensingh division
 
 - **Mymensingh**
-  - District office (DEMO): Maitri Tower (2nd storey), 28 Madan Babu Road, Golpukur Par; 02-996662996, 01938-988097 <sup>[8](#o8)</sup>.
-  - TTC Mymensingh: Maskanda; 01710-834885, 01689-016992 <sup>[9](#o9)</sup>. Courses: driving, electrical work, masonry and rod binding, sewing machine operation, plumbing and pipe fitting, English language, Korean language, Japanese language, housekeeping, car repair, welding, AC and fridge repair, electronics and phone repair, general mechanics <sup>[7](#o7)</sup>.
-  - TTC Haluaghat: Darshapar, Haluaghat; 01717-255570 <sup>[9](#o9)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): Maitri Tower (2nd storey), 28 Madan Babu Road, Golpukur Par; 02-996662996, 01938-988097 <sup>[10](#o10)</sup>.
+  - TTC Mymensingh: Maskanda; 01710-834885, 01689-016992 <sup>[11](#o11)</sup>. Courses: driving, electrical work, masonry and rod binding, sewing machine operation, plumbing and pipe fitting, English language, Korean language, Japanese language, housekeeping, car repair, welding, AC and fridge repair, electronics and phone repair, general mechanics <sup>[9](#o9)</sup>.
+  - TTC Haluaghat: Darshapar, Haluaghat; 01717-255570 <sup>[11](#o11)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[9](#o9)</sup>.
 - **Jamalpur**
-  - District office (DEMO): Vocational Mor, Bajrapur; 01788-686631 <sup>[8](#o8)</sup>.
-  - TTC Jamalpur: Beltia; 01818-959342, 01760-355592 <sup>[9](#o9)</sup>. Courses: driving, electrical work, AC and fridge repair, welding, electronics and phone repair, car repair <sup>[7](#o7)</sup>.
-  - TTC Melandaha: Fulchhinna, Melandaha; 01846-780000 <sup>[9](#o9)</sup>. Courses: sewing machine operation, electrical work, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): Vocational Mor, Bajrapur; 01788-686631 <sup>[10](#o10)</sup>.
+  - TTC Jamalpur: Beltia; 01818-959342, 01760-355592 <sup>[11](#o11)</sup>. Courses: driving, electrical work, AC and fridge repair, welding, electronics and phone repair, car repair <sup>[9](#o9)</sup>.
+  - TTC Melandaha: Fulchhinna, Melandaha; 01846-780000 <sup>[11](#o11)</sup>. Courses: sewing machine operation, electrical work, driving <sup>[9](#o9)</sup>.
 - **Netrokona**
-  - District office (DEMO): Bhai Bhai Mansion, Hosenpur, Dhaka bus stand; 01715-412465 <sup>[8](#o8)</sup>.
-  - TTC Netrokona: 01711-979417 <sup>[9](#o9)</sup>. Courses: driving, electrical work, welding, sewing machine operation, tailoring, Japanese language <sup>[7](#o7)</sup>.
+  - District office (DEMO): Bhai Bhai Mansion, Hosenpur, Dhaka bus stand; 01715-412465 <sup>[10](#o10)</sup>.
+  - TTC Netrokona: 01711-979417 <sup>[11](#o11)</sup>. Courses: driving, electrical work, welding, sewing machine operation, tailoring, Japanese language <sup>[9](#o9)</sup>.
 - **Sherpur**
-  - District office (DEMO): on the Sherpur Sadar TTC campus, Kanashakhola; 01938-988097, 01746-763582 <sup>[8](#o8)</sup>.
-  - TTC Sherpur: Ganapaddi, Nakla; 01914-040453 <sup>[9](#o9)</sup>.
-  - TTC Sherpur Sadar: Maddhyabayra, Sherpur Sadar; 01712-488039 <sup>[9](#o9)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): on the Sherpur Sadar TTC campus, Kanashakhola; 01938-988097, 01746-763582 <sup>[10](#o10)</sup>.
+  - TTC Sherpur: Ganapaddi, Nakla; 01914-040453 <sup>[11](#o11)</sup>.
+  - TTC Sherpur Sadar: Maddhyabayra, Sherpur Sadar; 01712-488039 <sup>[11](#o11)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[9](#o9)</sup>.
 
 <a id="offices-and-training-centres-in-chattogram-division"></a>
 
-#### 2.2.4 Offices and training centres in Chattogram division
+#### 2.3.4 Offices and training centres in Chattogram division
 
 - **Chattogram**
-  - District office (DEMO): CGO Building no. 2, Agrabad; 031-720881, 01913-631797 <sup>[8](#o8)</sup>.
-  - Bangladesh-Korea TTC: Nasirabad; 01814-102512 <sup>[9](#o9)</sup>. Courses: machine shop (lathe, CNC), car repair, driving, electronics and phone repair, AC and fridge repair, plumbing and pipe fitting, sewing machine operation, Korean language, Japanese language, solar electrical work, welding, tailoring, carpentry, motorcycle repair <sup>[7](#o7)</sup>.
-  - Mohila (women's) TTC: Nasirabad; 02-41380186, 01990-198268 <sup>[9](#o9)</sup>. Courses: driving, tailoring, sewing machine operation, housekeeping, cooking, baking and food service <sup>[7](#o7)</sup>.
-  - TTC Raozan: Chikdair, Raozan; 01739-350092 <sup>[9](#o9)</sup>. Courses: sewing machine operation, electrical work <sup>[7](#o7)</sup>.
-  - TTC Sandwip: ward 8, Sandwip municipality; 01918-635049 <sup>[9](#o9)</sup>. Courses: electrical work, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): CGO Building no. 2, Agrabad; 031-720881, 01913-631797 <sup>[10](#o10)</sup>.
+  - Bangladesh-Korea TTC: Nasirabad; 01814-102512 <sup>[11](#o11)</sup>. Courses: machine shop (lathe, CNC), car repair, driving, electronics and phone repair, AC and fridge repair, plumbing and pipe fitting, sewing machine operation, Korean language, Japanese language, solar electrical work, welding, tailoring, carpentry, motorcycle repair <sup>[9](#o9)</sup>.
+  - Mohila (women's) TTC: Nasirabad; 02-41380186, 01990-198268 <sup>[11](#o11)</sup>. Courses: driving, tailoring, sewing machine operation, housekeeping, cooking, baking and food service <sup>[9](#o9)</sup>.
+  - TTC Raozan: Chikdair, Raozan; 01739-350092 <sup>[11](#o11)</sup>. Courses: sewing machine operation, electrical work <sup>[9](#o9)</sup>.
+  - TTC Sandwip: ward 8, Sandwip municipality; 01918-635049 <sup>[11](#o11)</sup>. Courses: electrical work, driving <sup>[9](#o9)</sup>.
 - **Khagrachhari**
-  - District office (DEMO): Halima Manzil, Shantinagar Road, Khagrachhari municipality; 0371-61959, 01936-993651 <sup>[8](#o8)</sup>.
-  - TTC Khagrachhari: Golabari; 0371-61899, 01732-676089 <sup>[9](#o9)</sup>. Courses: sewing machine operation, driving, electrical work, AC and fridge repair, welding, electronics and phone repair, Cantonese with housekeeping, housekeeping <sup>[7](#o7)</sup>.
+  - District office (DEMO): Halima Manzil, Shantinagar Road, Khagrachhari municipality; 0371-61959, 01936-993651 <sup>[10](#o10)</sup>.
+  - TTC Khagrachhari: Golabari; 0371-61899, 01732-676089 <sup>[11](#o11)</sup>. Courses: sewing machine operation, driving, electrical work, AC and fridge repair, welding, electronics and phone repair, Cantonese with housekeeping, housekeeping <sup>[9](#o9)</sup>.
 - **Rangamati**
-  - District office (DEMO): Bijoy Sarani, Kalindipur; 02-333304583, 01822-069402 <sup>[8](#o8)</sup>.
-  - TTC Rangamati: College Gate; 01711-780114 <sup>[9](#o9)</sup>. Courses: electrical work, car repair, plumbing and pipe fitting, sewing machine operation, welding, driving, tailoring, Japanese language, electronics and phone repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): Bijoy Sarani, Kalindipur; 02-333304583, 01822-069402 <sup>[10](#o10)</sup>.
+  - TTC Rangamati: College Gate; 01711-780114 <sup>[11](#o11)</sup>. Courses: electrical work, car repair, plumbing and pipe fitting, sewing machine operation, welding, driving, tailoring, Japanese language, electronics and phone repair <sup>[9](#o9)</sup>.
 - **Bandarban**
-  - District office (DEMO): Timber Trade Bhaban, Gorosthan Masjid Road; 0361-62387, 01822-069402 <sup>[8](#o8)</sup>.
-  - TTC Bandarban: Meghla; 01711-971858 <sup>[9](#o9)</sup>.
+  - District office (DEMO): Timber Trade Bhaban, Gorosthan Masjid Road; 0361-62387, 01822-069402 <sup>[10](#o10)</sup>.
+  - TTC Bandarban: Meghla; 01711-971858 <sup>[11](#o11)</sup>.
 - **Cox's Bazar**
-  - District office (DEMO): in front of the Deputy Commissioner's office; 0341-52208, 01936-993651 <sup>[8](#o8)</sup>.
-  - TTC Ramu: Ramu; 01817-714880 <sup>[9](#o9)</sup>. Courses: electrical work, sewing machine operation, tailoring <sup>[7](#o7)</sup>.
+  - District office (DEMO): in front of the Deputy Commissioner's office; 0341-52208, 01936-993651 <sup>[10](#o10)</sup>.
+  - TTC Ramu: Ramu; 01817-714880 <sup>[11](#o11)</sup>. Courses: electrical work, sewing machine operation, tailoring <sup>[9](#o9)</sup>.
 - **Cumilla**
-  - District office (DEMO): Chandla House, 25 Bagichagaon; 081-65487, 01404-413111 <sup>[8](#o8)</sup>.
-  - TTC Cumilla: Kotbari; 02-334436718, 01711-947860 <sup>[9](#o9)</sup>. Courses: electrical work, driving, AC and fridge repair, plumbing and pipe fitting, car repair, welding, electronics and phone repair, sewing machine operation, housekeeping, Cantonese with housekeeping, masonry and rod binding <sup>[7](#o7)</sup>.
-  - TTC Chauddagram: Chauddagram; 01819-893254 <sup>[9](#o9)</sup>. Courses: electrical work, AC and fridge repair, driving <sup>[7](#o7)</sup>.
-  - TTC Nangalkot: Nangalkot; 01718-409112 <sup>[9](#o9)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[7](#o7)</sup>.
-  - TTC Daudkandi: Daudkandi; 01752-617938 <sup>[9](#o9)</sup>. Courses: tailoring, electrical work, plumbing and pipe fitting <sup>[7](#o7)</sup>.
+  - District office (DEMO): Chandla House, 25 Bagichagaon; 081-65487, 01404-413111 <sup>[10](#o10)</sup>.
+  - TTC Cumilla: Kotbari; 02-334436718, 01711-947860 <sup>[11](#o11)</sup>. Courses: electrical work, driving, AC and fridge repair, plumbing and pipe fitting, car repair, welding, electronics and phone repair, sewing machine operation, housekeeping, Cantonese with housekeeping, masonry and rod binding <sup>[9](#o9)</sup>.
+  - TTC Chauddagram: Chauddagram; 01819-893254 <sup>[11](#o11)</sup>. Courses: electrical work, AC and fridge repair, driving <sup>[9](#o9)</sup>.
+  - TTC Nangalkot: Nangalkot; 01718-409112 <sup>[11](#o11)</sup>. Courses: electrical work, sewing machine operation, driving <sup>[9](#o9)</sup>.
+  - TTC Daudkandi: Daudkandi; 01752-617938 <sup>[11](#o11)</sup>. Courses: tailoring, electrical work, plumbing and pipe fitting <sup>[9](#o9)</sup>.
 - **Brahmanbaria**
-  - District office (DEMO): at the TTC, Brahmanbaria; 01619-324262 <sup>[8](#o8)</sup>.
-  - TTC Brahmanbaria: Chinair, Brahmanbaria Sadar; 01938-369327 <sup>[9](#o9)</sup>. Courses: electrical work, car repair, sewing machine operation, welding, electronics and phone repair, machine shop (lathe, CNC) <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Brahmanbaria; 01619-324262 <sup>[10](#o10)</sup>.
+  - TTC Brahmanbaria: Chinair, Brahmanbaria Sadar; 01938-369327 <sup>[11](#o11)</sup>. Courses: electrical work, car repair, sewing machine operation, welding, electronics and phone repair, machine shop (lathe, CNC) <sup>[9](#o9)</sup>.
 - **Chandpur**
-  - District office (DEMO): Sadar Upazila Muktijoddha Complex Bhaban, Baburhat; 02-337742888, 01716-372417 <sup>[8](#o8)</sup>.
-  - IMT Chandpur: Gachhtala, beside the Dakatia river bridge; 01775-948662 <sup>[9](#o9)</sup>. Courses: diploma in marine technology or shipbuilding, electrical work, machine shop (lathe, CNC), welding <sup>[7](#o7)</sup>.
-  - TTC Chandpur Sadar: Chandpur Sadar; 01920-814916, 01724-251030 <sup>[9](#o9)</sup>. Courses: electrical work, driving, sewing machine operation <sup>[7](#o7)</sup>.
+  - District office (DEMO): Sadar Upazila Muktijoddha Complex Bhaban, Baburhat; 02-337742888, 01716-372417 <sup>[10](#o10)</sup>.
+  - IMT Chandpur: Gachhtala, beside the Dakatia river bridge; 01775-948662 <sup>[11](#o11)</sup>. Courses: diploma in marine technology or shipbuilding, electrical work, machine shop (lathe, CNC), welding <sup>[9](#o9)</sup>.
+  - TTC Chandpur Sadar: Chandpur Sadar; 01920-814916, 01724-251030 <sup>[11](#o11)</sup>. Courses: electrical work, driving, sewing machine operation <sup>[9](#o9)</sup>.
 - **Noakhali**
-  - District office (DEMO): Saleha Tower (Agrani Bank building, 3rd and 4th storeys), holding 306, Datter Hat Road, Noakhali Sadar; 0321-61312, 01742-820988 <sup>[8](#o8)</sup>.
-  - TTC Noakhali: Gabua; 0321-62863, 01843-673245 <sup>[9](#o9)</sup>. Courses: electrical work, driving, sewing machine operation, plumbing and pipe fitting, welding <sup>[7](#o7)</sup>.
+  - District office (DEMO): Saleha Tower (Agrani Bank building, 3rd and 4th storeys), holding 306, Datter Hat Road, Noakhali Sadar; 0321-61312, 01742-820988 <sup>[10](#o10)</sup>.
+  - TTC Noakhali: Gabua; 0321-62863, 01843-673245 <sup>[11](#o11)</sup>. Courses: electrical work, driving, sewing machine operation, plumbing and pipe fitting, welding <sup>[9](#o9)</sup>.
 - **Lakshmipur**
-  - District office (DEMO): at the TTC, Lakshmipur; 01742-820988 <sup>[8](#o8)</sup>.
-  - TTC Lakshmipur: Masim Nagar; 0381-61958, 01816-920434 <sup>[9](#o9)</sup>. Courses: driving, AC and fridge repair, electronics and phone repair, electrical work, tailoring, welding, Korean language, sewing machine operation <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Lakshmipur; 01742-820988 <sup>[10](#o10)</sup>.
+  - TTC Lakshmipur: Masim Nagar; 0381-61958, 01816-920434 <sup>[11](#o11)</sup>. Courses: driving, AC and fridge repair, electronics and phone repair, electrical work, tailoring, welding, Korean language, sewing machine operation <sup>[9](#o9)</sup>.
 - **Feni**
-  - District office (DEMO): House 377 (ground floor), Shaheed Sangbadik Selina Parvin Road; 02-334474146, 01867-631048 <sup>[8](#o8)</sup>.
-  - TTC Feni: Kashimpur, Feni Sadar; 01538-140073 <sup>[9](#o9)</sup>. Courses: driving, electrical work, electronics and phone repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): House 377 (ground floor), Shaheed Sangbadik Selina Parvin Road; 02-334474146, 01867-631048 <sup>[10](#o10)</sup>.
+  - TTC Feni: Kashimpur, Feni Sadar; 01538-140073 <sup>[11](#o11)</sup>. Courses: driving, electrical work, electronics and phone repair <sup>[9](#o9)</sup>.
 
 <a id="offices-and-training-centres-in-rajshahi-division"></a>
 
-#### 2.2.5 Offices and training centres in Rajshahi division
+#### 2.3.5 Offices and training centres in Rajshahi division
 
 - **Rajshahi**
-  - District office (DEMO): RD Bhaban (2nd storey), TTC campus, Sapura; 02-588801495, 01404-413120 <sup>[8](#o8)</sup>.
-  - TTC Rajshahi: Sapura; 01715-150336 <sup>[9](#o9)</sup>. Courses: electrical work, driving, welding, car repair, AC and fridge repair, tailoring, electronics and phone repair, sewing machine operation, tiles and marble, machine shop (lathe, CNC), cooking, baking and food service <sup>[7](#o7)</sup>.
-  - Mohila (women's) TTC: Sapura; 02-47860880, 01712-313424 <sup>[9](#o9)</sup>. Courses: cooking, baking and food service, tailoring, sewing machine operation, electronics and phone repair <sup>[7](#o7)</sup>.
-  - TTC Mohanpur: Mohanpur; 01711-902064 <sup>[9](#o9)</sup>.
+  - District office (DEMO): RD Bhaban (2nd storey), TTC campus, Sapura; 02-588801495, 01404-413120 <sup>[10](#o10)</sup>.
+  - TTC Rajshahi: Sapura; 01715-150336 <sup>[11](#o11)</sup>. Courses: electrical work, driving, welding, car repair, AC and fridge repair, tailoring, electronics and phone repair, sewing machine operation, tiles and marble, machine shop (lathe, CNC), cooking, baking and food service <sup>[9](#o9)</sup>.
+  - Mohila (women's) TTC: Sapura; 02-47860880, 01712-313424 <sup>[11](#o11)</sup>. Courses: cooking, baking and food service, tailoring, sewing machine operation, electronics and phone repair <sup>[9](#o9)</sup>.
+  - TTC Mohanpur: Mohanpur; 01711-902064 <sup>[11](#o11)</sup>.
 - **Bogura**
-  - District office (DEMO): beside the Convention Centre, Malatinagar; 02-589904650, 01745-851542 <sup>[8](#o8)</sup>.
-  - TTC Bogura: Nishindara, Santahar Road; 02-588813391 <sup>[9](#o9)</sup>. Courses: electrical work, AC and fridge repair, tailoring, crane, forklift and road roller, driving, plumbing and pipe fitting, car repair, electronics and phone repair, sewing machine operation, masonry and rod binding, welding <sup>[7](#o7)</sup>.
+  - District office (DEMO): beside the Convention Centre, Malatinagar; 02-589904650, 01745-851542 <sup>[10](#o10)</sup>.
+  - TTC Bogura: Nishindara, Santahar Road; 02-588813391 <sup>[11](#o11)</sup>. Courses: electrical work, AC and fridge repair, tailoring, crane, forklift and road roller, driving, plumbing and pipe fitting, car repair, electronics and phone repair, sewing machine operation, masonry and rod binding, welding <sup>[9](#o9)</sup>.
 - **Pabna**
-  - District office (DEMO): Kafil Uddin Para, Chartala Mor; 02-588805131, 01716-186362 <sup>[8](#o8)</sup>.
-  - TTC Pabna: Lakshminathpur, Rajapur; 01721-801903 <sup>[9](#o9)</sup>. Courses: car repair, driving, electrical work, AC and fridge repair, welding, English language, electronics and phone repair, cooking, baking and food service, sewing machine operation, Japanese language <sup>[7](#o7)</sup>.
-  - TTC Sujanagar: Bhabanipur, Sujanagar; 01718-910275 <sup>[9](#o9)</sup>. Courses: electrical work, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): Kafil Uddin Para, Chartala Mor; 02-588805131, 01716-186362 <sup>[10](#o10)</sup>.
+  - TTC Pabna: Lakshminathpur, Rajapur; 01721-801903 <sup>[11](#o11)</sup>. Courses: car repair, driving, electrical work, AC and fridge repair, welding, English language, electronics and phone repair, cooking, baking and food service, sewing machine operation, Japanese language <sup>[9](#o9)</sup>.
+  - TTC Sujanagar: Bhabanipur, Sujanagar; 01718-910275 <sup>[11](#o11)</sup>. Courses: electrical work, driving <sup>[9](#o9)</sup>.
 - **Sirajganj**
-  - District office (DEMO): holding 90/1, Kazipur road crossing, Sayadhangara; 02-588830287, 01749-229076 <sup>[8](#o8)</sup>.
-  - IMT Sirajganj: Mulibari, Saydabad; 01716-038018 <sup>[9](#o9)</sup>. Courses: diploma in marine technology or shipbuilding <sup>[7](#o7)</sup>.
-  - TTC Sirajganj Sadar: Sirajganj Sadar; 01712-126755 <sup>[9](#o9)</sup>. Courses: electrical work, driving, tailoring <sup>[7](#o7)</sup>.
-  - TTC Kamarkhanda: Dhopakandi, Kamarkhanda; 01714-717012 <sup>[9](#o9)</sup>. Courses: driving, plumbing and pipe fitting, AC and fridge repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): holding 90/1, Kazipur road crossing, Sayadhangara; 02-588830287, 01749-229076 <sup>[10](#o10)</sup>.
+  - IMT Sirajganj: Mulibari, Saydabad; 01716-038018 <sup>[11](#o11)</sup>. Courses: diploma in marine technology or shipbuilding <sup>[9](#o9)</sup>.
+  - TTC Sirajganj Sadar: Sirajganj Sadar; 01712-126755 <sup>[11](#o11)</sup>. Courses: electrical work, driving, tailoring <sup>[9](#o9)</sup>.
+  - TTC Kamarkhanda: Dhopakandi, Kamarkhanda; 01714-717012 <sup>[11](#o11)</sup>. Courses: driving, plumbing and pipe fitting, AC and fridge repair <sup>[9](#o9)</sup>.
 - **Chapainawabganj**
-  - District office (DEMO): 249 Shahibag (Circuit House Mor); 0781-53091, 01727-318353 <sup>[8](#o8)</sup>.
-  - TTC Chapainawabganj: Chapainawabganj Sadar; 01715-294771 <sup>[9](#o9)</sup>. Courses: English language, electrical work, sewing machine operation, Korean language, car repair, electronics and phone repair, Japanese language, cooking, baking and food service, AC and fridge repair, crane, forklift and road roller, masonry and rod binding <sup>[7](#o7)</sup>.
+  - District office (DEMO): 249 Shahibag (Circuit House Mor); 0781-53091, 01727-318353 <sup>[10](#o10)</sup>.
+  - TTC Chapainawabganj: Chapainawabganj Sadar; 01715-294771 <sup>[11](#o11)</sup>. Courses: English language, electrical work, sewing machine operation, Korean language, car repair, electronics and phone repair, Japanese language, cooking, baking and food service, AC and fridge repair, crane, forklift and road roller, masonry and rod binding <sup>[9](#o9)</sup>.
 - **Joypurhat**
-  - District office (DEMO): Saudagar House, Jamalganj Road; 0571-62131, 01718-995510 <sup>[8](#o8)</sup>.
-  - TTC Joypurhat: Hanail; 01726-826318 <sup>[9](#o9)</sup>. Courses: electrical work, electronics and phone repair, car repair, driving, sewing machine operation, Korean language, tailoring, Japanese language <sup>[7](#o7)</sup>.
+  - District office (DEMO): Saudagar House, Jamalganj Road; 0571-62131, 01718-995510 <sup>[10](#o10)</sup>.
+  - TTC Joypurhat: Hanail; 01726-826318 <sup>[11](#o11)</sup>. Courses: electrical work, electronics and phone repair, car repair, driving, sewing machine operation, Korean language, tailoring, Japanese language <sup>[9](#o9)</sup>.
 - **Naogaon**
-  - District office (DEMO): at the TTC, Naogaon; 01731-331136 <sup>[8](#o8)</sup>.
-  - TTC Naogaon: 02-587747316, 01407-021220 <sup>[9](#o9)</sup>. Courses: driving, electrical work, car repair, machine shop (lathe, CNC), Korean language, Japanese language <sup>[7](#o7)</sup>.
-  - TTC Raninagar: Raninagar; 01715-545930 <sup>[9](#o9)</sup>. Courses: driving, electrical work, masonry and rod binding <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Naogaon; 01731-331136 <sup>[10](#o10)</sup>.
+  - TTC Naogaon: 02-587747316, 01407-021220 <sup>[11](#o11)</sup>. Courses: driving, electrical work, car repair, machine shop (lathe, CNC), Korean language, Japanese language <sup>[9](#o9)</sup>.
+  - TTC Raninagar: Raninagar; 01715-545930 <sup>[11](#o11)</sup>. Courses: driving, electrical work, masonry and rod binding <sup>[9](#o9)</sup>.
 - **Natore**
-  - District office (DEMO): at the TTC, Natore; 01710-866489 <sup>[8](#o8)</sup>.
-  - TTC Natore: Naldanga; 01928-717828, 01717-138455 <sup>[9](#o9)</sup>. Courses: driving, AC and fridge repair, electronics and phone repair, electrical work, sewing machine operation, car repair <sup>[7](#o7)</sup>.
-  - TTC Singra: Singra; 01712-990937 <sup>[9](#o9)</sup>. Courses: electrical work, electronics and phone repair, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Natore; 01710-866489 <sup>[10](#o10)</sup>.
+  - TTC Natore: Naldanga; 01928-717828, 01717-138455 <sup>[11](#o11)</sup>. Courses: driving, AC and fridge repair, electronics and phone repair, electrical work, sewing machine operation, car repair <sup>[9](#o9)</sup>.
+  - TTC Singra: Singra; 01712-990937 <sup>[11](#o11)</sup>. Courses: electrical work, electronics and phone repair, driving <sup>[9](#o9)</sup>.
 
 <a id="offices-and-training-centres-in-khulna-division"></a>
 
-#### 2.2.6 Offices and training centres in Khulna division
+#### 2.3.6 Offices and training centres in Khulna division
 
 - **Khulna**
-  - District office (DEMO): Fatema Villa, 105/19Ka Majid Sarani, Thana Road, Sonadanga; 02-477726594, 01782-173902 <sup>[8](#o8)</sup>.
-  - TTC Khulna: Teligati; 041-2870047, 01716-966627 <sup>[9](#o9)</sup>. Courses: driving, electronics and phone repair, AC and fridge repair, tailoring, electrical work, sewing machine operation, machine shop (lathe, CNC), plumbing and pipe fitting, welding, Japanese language, car repair, masonry and rod binding <sup>[7](#o7)</sup>.
-  - Mohila (women's) TTC: Teligati; 02-477733139, 01712-806707 <sup>[9](#o9)</sup>. Courses: tailoring, electronics and phone repair, cooking, baking and food service <sup>[7](#o7)</sup>.
-  - TTC Dighalia: Senhati, Dighalia; 01715-107077 <sup>[9](#o9)</sup>. Courses: electrical work, driving, AC and fridge repair <sup>[7](#o7)</sup>.
-  - TTC Paikgachha: Paikgachha; 01711-751474 <sup>[9](#o9)</sup>. Courses: electrical work <sup>[7](#o7)</sup>.
+  - District office (DEMO): Fatema Villa, 105/19Ka Majid Sarani, Thana Road, Sonadanga; 02-477726594, 01782-173902 <sup>[10](#o10)</sup>.
+  - TTC Khulna: Teligati; 041-2870047, 01716-966627 <sup>[11](#o11)</sup>. Courses: driving, electronics and phone repair, AC and fridge repair, tailoring, electrical work, sewing machine operation, machine shop (lathe, CNC), plumbing and pipe fitting, welding, Japanese language, car repair, masonry and rod binding <sup>[9](#o9)</sup>.
+  - Mohila (women's) TTC: Teligati; 02-477733139, 01712-806707 <sup>[11](#o11)</sup>. Courses: tailoring, electronics and phone repair, cooking, baking and food service <sup>[9](#o9)</sup>.
+  - TTC Dighalia: Senhati, Dighalia; 01715-107077 <sup>[11](#o11)</sup>. Courses: electrical work, driving, AC and fridge repair <sup>[9](#o9)</sup>.
+  - TTC Paikgachha: Paikgachha; 01711-751474 <sup>[11](#o11)</sup>. Courses: electrical work <sup>[9](#o9)</sup>.
 - **Jashore**
-  - District office (DEMO): Plot 64, Sector 2, holding 5, New Market, Dhaka Road; 0421-66916, 01911-931431 <sup>[8](#o8)</sup>.
-  - TTC Jashore: beside the Khulna bus stand; 01404-708998 <sup>[9](#o9)</sup>. Courses: driving, electrical work, car repair, electronics and phone repair, English language, AC and fridge repair, Korean language, tailoring, housekeeping <sup>[7](#o7)</sup>.
-  - TTC Keshabpur: Keshabpur; 01685-454774 <sup>[9](#o9)</sup>. Courses: driving, electrical work, AC and fridge repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): Plot 64, Sector 2, holding 5, New Market, Dhaka Road; 0421-66916, 01911-931431 <sup>[10](#o10)</sup>.
+  - TTC Jashore: beside the Khulna bus stand; 01404-708998 <sup>[11](#o11)</sup>. Courses: driving, electrical work, car repair, electronics and phone repair, English language, AC and fridge repair, Korean language, tailoring, housekeeping <sup>[9](#o9)</sup>.
+  - TTC Keshabpur: Keshabpur; 01685-454774 <sup>[11](#o11)</sup>. Courses: driving, electrical work, AC and fridge repair <sup>[9](#o9)</sup>.
 - **Jhenaidah**
-  - District office (DEMO): 982 Circuit House Road, Chaklapara; 02-477747152, 01740-849525 <sup>[8](#o8)</sup>.
-  - TTC Jhenaidah: Arappur (beside the Cadet College); 02-477746534, 01716-599162 <sup>[9](#o9)</sup>. Courses: driving, electrical work, tailoring, welding, masonry and rod binding <sup>[7](#o7)</sup>.
+  - District office (DEMO): 982 Circuit House Road, Chaklapara; 02-477747152, 01740-849525 <sup>[10](#o10)</sup>.
+  - TTC Jhenaidah: Arappur (beside the Cadet College); 02-477746534, 01716-599162 <sup>[11](#o11)</sup>. Courses: driving, electrical work, tailoring, welding, masonry and rod binding <sup>[9](#o9)</sup>.
 - **Chuadanga**
-  - District office (DEMO): House 5, Road 5, Sadar Hospital Road; 02-477788215, 01688-752228 <sup>[8](#o8)</sup>.
-  - TTC Chuadanga: Darshana Road, Bhimrulla; 02-477787056, 01711-712029 <sup>[9](#o9)</sup>. Courses: driving, welding, electrical work, masonry and rod binding, car repair, sewing machine operation, tailoring <sup>[7](#o7)</sup>.
+  - District office (DEMO): House 5, Road 5, Sadar Hospital Road; 02-477788215, 01688-752228 <sup>[10](#o10)</sup>.
+  - TTC Chuadanga: Darshana Road, Bhimrulla; 02-477787056, 01711-712029 <sup>[11](#o11)</sup>. Courses: driving, welding, electrical work, masonry and rod binding, car repair, sewing machine operation, tailoring <sup>[9](#o9)</sup>.
 - **Kushtia**
-  - District office (DEMO): Matrichhaya, 7/9 PTI Road; 071-73386, 01740-849525 <sup>[8](#o8)</sup>.
-  - TTC Kushtia: Chourhas, BSCIC Road; 071-62512, 01404-413179, 01712-052139 <sup>[9](#o9)</sup>. Courses: driving, electrical work, AC and fridge repair, sewing machine operation, car repair, plumbing and pipe fitting, tailoring, masonry and rod binding <sup>[7](#o7)</sup>.
+  - District office (DEMO): Matrichhaya, 7/9 PTI Road; 071-73386, 01740-849525 <sup>[10](#o10)</sup>.
+  - TTC Kushtia: Chourhas, BSCIC Road; 071-62512, 01404-413179, 01712-052139 <sup>[11](#o11)</sup>. Courses: driving, electrical work, AC and fridge repair, sewing machine operation, car repair, plumbing and pipe fitting, tailoring, masonry and rod binding <sup>[9](#o9)</sup>.
 - **Satkhira**
-  - District office (DEMO): Shaheed Nazmul Sarani, Master Para Mor, Katia; 02479-950182, 01782-173902 <sup>[8](#o8)</sup>.
-  - TTC Satkhira: Binerpota; 01404-413204 <sup>[9](#o9)</sup>. Courses: electrical work, electronics and phone repair, tailoring, welding, driving, car repair, sewing machine operation <sup>[7](#o7)</sup>.
+  - District office (DEMO): Shaheed Nazmul Sarani, Master Para Mor, Katia; 02479-950182, 01782-173902 <sup>[10](#o10)</sup>.
+  - TTC Satkhira: Binerpota; 01404-413204 <sup>[11](#o11)</sup>. Courses: electrical work, electronics and phone repair, tailoring, welding, driving, car repair, sewing machine operation <sup>[9](#o9)</sup>.
 - **Bagerhat**
-  - District office (DEMO): at the Institute of Marine Technology, Bagerhat; 01672-704533 <sup>[8](#o8)</sup>.
-  - IMT Bagerhat: Chitali, Baitpur, Bagerhat Sadar; 01717-745702 <sup>[9](#o9)</sup>. Courses: diploma in marine technology or shipbuilding, caregiving, welding, electrical work, machine shop (lathe, CNC) <sup>[7](#o7)</sup>.
-  - TTC Chitalmari: Chitalmari; 01730-264266 <sup>[9](#o9)</sup>. Courses: electrical work, driving, electronics and phone repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the Institute of Marine Technology, Bagerhat; 01672-704533 <sup>[10](#o10)</sup>.
+  - IMT Bagerhat: Chitali, Baitpur, Bagerhat Sadar; 01717-745702 <sup>[11](#o11)</sup>. Courses: diploma in marine technology or shipbuilding, caregiving, welding, electrical work, machine shop (lathe, CNC) <sup>[9](#o9)</sup>.
+  - TTC Chitalmari: Chitalmari; 01730-264266 <sup>[11](#o11)</sup>. Courses: electrical work, driving, electronics and phone repair <sup>[9](#o9)</sup>.
 - **Meherpur**
-  - District office (DEMO): at the TTC, Meherpur; 01737-513425 <sup>[8](#o8)</sup>.
-  - TTC Meherpur: 02-479918045 <sup>[9](#o9)</sup>. Courses: driving, electronics and phone repair, electrical work, masonry and rod binding, tailoring, machine shop (lathe, CNC) <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Meherpur; 01737-513425 <sup>[10](#o10)</sup>.
+  - TTC Meherpur: 02-479918045 <sup>[11](#o11)</sup>. Courses: driving, electronics and phone repair, electrical work, masonry and rod binding, tailoring, machine shop (lathe, CNC) <sup>[9](#o9)</sup>.
 - **Narail**
-  - District office (DEMO): SA Bhaban (3rd storey), Rupganj Bazar, Jashore Road; 01716-379817 <sup>[8](#o8)</sup>.
-  - TTC Narail: Dumurtala; email prin.ttc.narail@bmet.gov.bd <sup>[9](#o9)</sup>. Courses: driving, car repair, electrical work, plumbing and pipe fitting, tailoring, welding <sup>[7](#o7)</sup>.
+  - District office (DEMO): SA Bhaban (3rd storey), Rupganj Bazar, Jashore Road; 01716-379817 <sup>[10](#o10)</sup>.
+  - TTC Narail: Dumurtala; email prin.ttc.narail@bmet.gov.bd <sup>[11](#o11)</sup>. Courses: driving, car repair, electrical work, plumbing and pipe fitting, tailoring, welding <sup>[9](#o9)</sup>.
 - **Magura**
-  - District office (DEMO): at the TTC, Magura; 01924-659342 <sup>[8](#o8)</sup>.
-  - TTC Magura: 01624-713133, 01818-057752 <sup>[9](#o9)</sup>. Courses: electrical work, car repair, driving, tailoring, machine shop (lathe, CNC), electronics and phone repair, Japanese language <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Magura; 01924-659342 <sup>[10](#o10)</sup>.
+  - TTC Magura: 01624-713133, 01818-057752 <sup>[11](#o11)</sup>. Courses: electrical work, car repair, driving, tailoring, machine shop (lathe, CNC), electronics and phone repair, Japanese language <sup>[9](#o9)</sup>.
 
 <a id="offices-and-training-centres-in-barishal-division"></a>
 
-#### 2.2.7 Offices and training centres in Barishal division
+#### 2.3.7 Offices and training centres in Barishal division
 
 - **Barishal**
-  - District office (DEMO): Muslim Para, Choumatha, opposite Government Syed Hatem Ali College; 0431-63643, 01715-851533 <sup>[8](#o8)</sup>.
-  - TTC Barishal: C&B Road; 0431-65072, 01712-754483 <sup>[9](#o9)</sup>. Courses: driving, electrical work, car repair, welding, masonry and rod binding, AC and fridge repair, tailoring, English language, electronics and phone repair, hospitality <sup>[7](#o7)</sup>.
-  - Mohila (women's) TTC: C&B Road; 02-478861476, 01819-911361 <sup>[9](#o9)</sup>. Courses: sewing machine operation, driving, tailoring, electronics and phone repair <sup>[7](#o7)</sup>.
-  - TTC Gournadi: Gournadi; BMET's list has no working contact, so ask the district office <sup>[9](#o9)</sup>. Courses: electrical work, masonry and rod binding, AC and fridge repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): Muslim Para, Choumatha, opposite Government Syed Hatem Ali College; 0431-63643, 01715-851533 <sup>[10](#o10)</sup>.
+  - TTC Barishal: C&B Road; 0431-65072, 01712-754483 <sup>[11](#o11)</sup>. Courses: driving, electrical work, car repair, welding, masonry and rod binding, AC and fridge repair, tailoring, English language, electronics and phone repair, hospitality <sup>[9](#o9)</sup>.
+  - Mohila (women's) TTC: C&B Road; 02-478861476, 01819-911361 <sup>[11](#o11)</sup>. Courses: sewing machine operation, driving, tailoring, electronics and phone repair <sup>[9](#o9)</sup>.
+  - TTC Gournadi: Gournadi; BMET's list has no working contact, so ask the district office <sup>[11](#o11)</sup>. Courses: electrical work, masonry and rod binding, AC and fridge repair <sup>[9](#o9)</sup>.
 - **Barguna**
-  - District office (DEMO): Rashid Bhaban, College Branch Road; 0448-62256, 01939-658808 <sup>[8](#o8)</sup>.
-  - TTC Barguna: Police Line Road; 0448-51355, 01716-445746 <sup>[9](#o9)</sup>. Courses: driving, electrical work, welding, sewing machine operation, masonry and rod binding, electronics and phone repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): Rashid Bhaban, College Branch Road; 0448-62256, 01939-658808 <sup>[10](#o10)</sup>.
+  - TTC Barguna: Police Line Road; 0448-51355, 01716-445746 <sup>[11](#o11)</sup>. Courses: driving, electrical work, welding, sewing machine operation, masonry and rod binding, electronics and phone repair <sup>[9](#o9)</sup>.
 - **Bhola**
-  - District office (DEMO): Talukdar Sarak, Kalinath Bazar, 4th storey; 01715-851533 <sup>[8](#o8)</sup>.
-  - TTC Bhola: Joynagar, Banglabazar; 01711-198979 <sup>[9](#o9)</sup>. Courses: driving, electrical work, electronics and phone repair, sewing machine operation, welding <sup>[7](#o7)</sup>.
+  - District office (DEMO): Talukdar Sarak, Kalinath Bazar, 4th storey; 01715-851533 <sup>[10](#o10)</sup>.
+  - TTC Bhola: Joynagar, Banglabazar; 01711-198979 <sup>[11](#o11)</sup>. Courses: driving, electrical work, electronics and phone repair, sewing machine operation, welding <sup>[9](#o9)</sup>.
 - **Patuakhali**
-  - District office (DEMO): 19/1 Kalikapur, Chhoto Chourasta, above Khandakar Motors (2nd storey); 01939-658808 <sup>[8](#o8)</sup>.
-  - TTC Patuakhali: Patuakhali Sadar; 02-478835676 <sup>[9](#o9)</sup>. Courses: electrical work, AC and fridge repair, electronics and phone repair, car repair, tailoring, driving, Japanese language, Korean language <sup>[7](#o7)</sup>.
-  - TTC Dashmina: Dashmina; 01715-743075 <sup>[9](#o9)</sup>. Courses: electrical work, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): 19/1 Kalikapur, Chhoto Chourasta, above Khandakar Motors (2nd storey); 01939-658808 <sup>[10](#o10)</sup>.
+  - TTC Patuakhali: Patuakhali Sadar; 02-478835676 <sup>[11](#o11)</sup>. Courses: electrical work, AC and fridge repair, electronics and phone repair, car repair, tailoring, driving, Japanese language, Korean language <sup>[9](#o9)</sup>.
+  - TTC Dashmina: Dashmina; 01715-743075 <sup>[11](#o11)</sup>. Courses: electrical work, driving <sup>[9](#o9)</sup>.
 - **Jhalokathi**
-  - District office (DEMO): at the TTC, Jhalokathi; 01972-223364 <sup>[8](#o8)</sup>.
-  - TTC Jhalokathi: Bikna; 01818-426124 <sup>[9](#o9)</sup>. Courses: driving, electrical work, welding, sewing machine operation, car repair, electronics and phone repair, tailoring, housekeeping <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Jhalokathi; 01972-223364 <sup>[10](#o10)</sup>.
+  - TTC Jhalokathi: Bikna; 01818-426124 <sup>[11](#o11)</sup>. Courses: driving, electrical work, welding, sewing machine operation, car repair, electronics and phone repair, tailoring, housekeeping <sup>[9](#o9)</sup>.
 - **Pirojpur**
-  - District office (DEMO): at the TTC, Pirojpur; 01672-704533 <sup>[8](#o8)</sup>.
-  - TTC Pirojpur: Bypass, Muktarkathi; 01718-438863 <sup>[9](#o9)</sup>. Courses: electronics and phone repair, electrical work, masonry and rod binding, tailoring <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Pirojpur; 01672-704533 <sup>[10](#o10)</sup>.
+  - TTC Pirojpur: Bypass, Muktarkathi; 01718-438863 <sup>[11](#o11)</sup>. Courses: electronics and phone repair, electrical work, masonry and rod binding, tailoring <sup>[9](#o9)</sup>.
 
 <a id="offices-and-training-centres-in-rangpur-division"></a>
 
-#### 2.2.8 Offices and training centres in Rangpur division
+#### 2.3.8 Offices and training centres in Rangpur division
 
 - **Rangpur**
-  - District office (DEMO): House 16, Road 1, Madrasa Road, Kotwali; 02-589962452, 01712-298389 <sup>[8](#o8)</sup>.
-  - TTC Rangpur: Taluk Dharmadas; 0521-57070 <sup>[9](#o9)</sup>. Courses: driving, tailoring, electrical work, electronics and phone repair, car repair, AC and fridge repair, welding, English language, Korean language, Japanese language, sewing machine operation <sup>[7](#o7)</sup>.
-  - TTC Gangachara: Gangachara; 01715-468855 <sup>[9](#o9)</sup>. Courses: driving, electrical work, sewing machine operation <sup>[7](#o7)</sup>.
-  - TTC Pirganj: Mokimpur, Pirganj; 01713-412599 <sup>[9](#o9)</sup>. Courses: electrical work, electronics and phone repair, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): House 16, Road 1, Madrasa Road, Kotwali; 02-589962452, 01712-298389 <sup>[10](#o10)</sup>.
+  - TTC Rangpur: Taluk Dharmadas; 0521-57070 <sup>[11](#o11)</sup>. Courses: driving, tailoring, electrical work, electronics and phone repair, car repair, AC and fridge repair, welding, English language, Korean language, Japanese language, sewing machine operation <sup>[9](#o9)</sup>.
+  - TTC Gangachara: Gangachara; 01715-468855 <sup>[11](#o11)</sup>. Courses: driving, electrical work, sewing machine operation <sup>[9](#o9)</sup>.
+  - TTC Pirganj: Mokimpur, Pirganj; 01713-412599 <sup>[11](#o11)</sup>. Courses: electrical work, electronics and phone repair, driving <sup>[9](#o9)</sup>.
 - **Gaibandha**
-  - District office (DEMO): DB Road, Sadullapur road crossing; 0541-51842, 01712-298389 <sup>[8](#o8)</sup>.
-  - TTC Gaibandha: Kholahati, Gaibandha Sadar; 01845-771293 <sup>[9](#o9)</sup>. Courses: car repair, driving, electrical work, tailoring, welding, AC and fridge repair, sewing machine operation, machine shop (lathe, CNC), plumbing and pipe fitting, Japanese language, masonry and rod binding, electronics and phone repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): DB Road, Sadullapur road crossing; 0541-51842, 01712-298389 <sup>[10](#o10)</sup>.
+  - TTC Gaibandha: Kholahati, Gaibandha Sadar; 01845-771293 <sup>[11](#o11)</sup>. Courses: car repair, driving, electrical work, tailoring, welding, AC and fridge repair, sewing machine operation, machine shop (lathe, CNC), plumbing and pipe fitting, Japanese language, masonry and rod binding, electronics and phone repair <sup>[9](#o9)</sup>.
 - **Panchagarh**
-  - District office (DEMO): Collector Road, Panchagarh Sadar; 02-589942077, 01755-429814 <sup>[8](#o8)</sup>.
-  - TTC Panchagarh: Baganbari, Mirgarh; 02-589941439, 01727-499178 <sup>[9](#o9)</sup>. Courses: electronics and phone repair, electrical work, sewing machine operation, driving, welding <sup>[7](#o7)</sup>.
+  - District office (DEMO): Collector Road, Panchagarh Sadar; 02-589942077, 01755-429814 <sup>[10](#o10)</sup>.
+  - TTC Panchagarh: Baganbari, Mirgarh; 02-589941439, 01727-499178 <sup>[11](#o11)</sup>. Courses: electronics and phone repair, electrical work, sewing machine operation, driving, welding <sup>[9](#o9)</sup>.
 - **Dinajpur**
-  - District office (DEMO): holding 122 (2nd storey), Mission Road, beside the Shishu Academy and public library; 0531-65059, 01755-429814 <sup>[8](#o8)</sup>.
-  - TTC Dinajpur: Mata Sagar, Sheikhpura; 02-588817678, 01750-746706 <sup>[9](#o9)</sup>. Courses: driving, electrical work, car repair, electronics and phone repair, sewing machine operation, AC and fridge repair, plumbing and pipe fitting, welding, Japanese language <sup>[7](#o7)</sup>.
-  - TTC Khansama: Khansama; 01718-677399 <sup>[9](#o9)</sup>. Courses: tailoring, sewing machine operation, driving, electrical work <sup>[7](#o7)</sup>.
+  - District office (DEMO): holding 122 (2nd storey), Mission Road, beside the Shishu Academy and public library; 0531-65059, 01755-429814 <sup>[10](#o10)</sup>.
+  - TTC Dinajpur: Mata Sagar, Sheikhpura; 02-588817678, 01750-746706 <sup>[11](#o11)</sup>. Courses: driving, electrical work, car repair, electronics and phone repair, sewing machine operation, AC and fridge repair, plumbing and pipe fitting, welding, Japanese language <sup>[9](#o9)</sup>.
+  - TTC Khansama: Khansama; 01718-677399 <sup>[11](#o11)</sup>. Courses: tailoring, sewing machine operation, driving, electrical work <sup>[9](#o9)</sup>.
 - **Nilphamari**
-  - District office (DEMO): at the TTC, Nilphamari; 01713-711084 <sup>[8](#o8)</sup>.
-  - TTC Nilphamari: Kukhapara; 01712-070563 <sup>[9](#o9)</sup>. Courses: machine shop (lathe, CNC), sewing machine operation, AC and fridge repair, car repair, electrical work, welding, electronics and phone repair, masonry and rod binding, housekeeping, crane, forklift and road roller <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Nilphamari; 01713-711084 <sup>[10](#o10)</sup>.
+  - TTC Nilphamari: Kukhapara; 01712-070563 <sup>[11](#o11)</sup>. Courses: machine shop (lathe, CNC), sewing machine operation, AC and fridge repair, car repair, electrical work, welding, electronics and phone repair, masonry and rod binding, housekeeping, crane, forklift and road roller <sup>[9](#o9)</sup>.
 - **Lalmonirhat**
-  - District office (DEMO): at the TTC, Lalmonirhat; 01724-672117 <sup>[8](#o8)</sup>.
-  - TTC Lalmonirhat: Lalmonirhat Sadar; 01752-544431 <sup>[9](#o9)</sup>. Courses: AC and fridge repair, electrical work, sewing machine operation, electronics and phone repair, driving, welding <sup>[7](#o7)</sup>.
-  - TTC Hatibandha: Hatibandha; 01712-991138 <sup>[9](#o9)</sup>. Courses: electronics and phone repair, electrical work, masonry and rod binding, driving <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Lalmonirhat; 01724-672117 <sup>[10](#o10)</sup>.
+  - TTC Lalmonirhat: Lalmonirhat Sadar; 01752-544431 <sup>[11](#o11)</sup>. Courses: AC and fridge repair, electrical work, sewing machine operation, electronics and phone repair, driving, welding <sup>[9](#o9)</sup>.
+  - TTC Hatibandha: Hatibandha; 01712-991138 <sup>[11](#o11)</sup>. Courses: electronics and phone repair, electrical work, masonry and rod binding, driving <sup>[9](#o9)</sup>.
 - **Thakurgaon**
-  - District office (DEMO): at the TTC, Thakurgaon; 01713-711084 <sup>[8](#o8)</sup>.
-  - TTC Thakurgaon: Thakurgaon Sadar; 0561-53599, 01712-800449 <sup>[9](#o9)</sup>. Courses: electrical work, AC and fridge repair, sewing machine operation, car repair, electronics and phone repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Thakurgaon; 01713-711084 <sup>[10](#o10)</sup>.
+  - TTC Thakurgaon: Thakurgaon Sadar; 0561-53599, 01712-800449 <sup>[11](#o11)</sup>. Courses: electrical work, AC and fridge repair, sewing machine operation, car repair, electronics and phone repair <sup>[9](#o9)</sup>.
 - **Kurigram**
-  - District office (DEMO): at the TTC, Kurigram; 01724-672117 <sup>[8](#o8)</sup>.
-  - TTC Kurigram: Technical Mor; 0581-62537 <sup>[9](#o9)</sup>. Courses: driving, masonry and rod binding, AC and fridge repair, electrical work, sewing machine operation, Japanese language, electronics and phone repair, welding, car repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Kurigram; 01724-672117 <sup>[10](#o10)</sup>.
+  - TTC Kurigram: Technical Mor; 0581-62537 <sup>[11](#o11)</sup>. Courses: driving, masonry and rod binding, AC and fridge repair, electrical work, sewing machine operation, Japanese language, electronics and phone repair, welding, car repair <sup>[9](#o9)</sup>.
 
 <a id="offices-and-training-centres-in-sylhet-division"></a>
 
-#### 2.2.9 Offices and training centres in Sylhet division
+#### 2.3.9 Offices and training centres in Sylhet division
 
 - **Sylhet**
-  - District office (DEMO): House 1, Road 41, Block C, Uposhohor; 0821-717534, 01677-555393 <sup>[8](#o8)</sup>.
-  - TTC Sylhet: Alampur; 02-996643456, 01930-842074 <sup>[9](#o9)</sup>. Courses: cooking, baking and food service, car repair, electrical work, electronics and phone repair, AC and fridge repair, plumbing and pipe fitting <sup>[7](#o7)</sup>.
-  - Mohila (women's) TTC: Alampur; 02-997700266, 01915-770757 <sup>[9](#o9)</sup>. Courses: driving, tailoring, sewing machine operation, electronics and phone repair <sup>[7](#o7)</sup>.
-  - TTC Fenchuganj: Fenchuganj; 01714-882739 <sup>[9](#o9)</sup>. Courses: driving, masonry and rod binding, electrical work <sup>[7](#o7)</sup>.
+  - District office (DEMO): House 1, Road 41, Block C, Uposhohor; 0821-717534, 01677-555393 <sup>[10](#o10)</sup>.
+  - TTC Sylhet: Alampur; 02-996643456, 01930-842074 <sup>[11](#o11)</sup>. Courses: cooking, baking and food service, car repair, electrical work, electronics and phone repair, AC and fridge repair, plumbing and pipe fitting <sup>[9](#o9)</sup>.
+  - Mohila (women's) TTC: Alampur; 02-997700266, 01915-770757 <sup>[11](#o11)</sup>. Courses: driving, tailoring, sewing machine operation, electronics and phone repair <sup>[9](#o9)</sup>.
+  - TTC Fenchuganj: Fenchuganj; 01714-882739 <sup>[11](#o11)</sup>. Courses: driving, masonry and rod binding, electrical work <sup>[9](#o9)</sup>.
 - **Moulvibazar**
-  - District office (DEMO): 968 Shamshernagar Road, Saiyarpur; 02-41110306, 01915-080936 <sup>[8](#o8)</sup>.
-  - TTC Moulvibazar: 01715-211672 <sup>[9](#o9)</sup>. Courses: electrical work, machine shop (lathe, CNC), plumbing and pipe fitting, tailoring, masonry and rod binding, sewing machine operation <sup>[7](#o7)</sup>.
-  - TTC Barlekha: Barlekha; 01712-137283 <sup>[9](#o9)</sup>. Courses: electrical work, masonry and rod binding <sup>[7](#o7)</sup>.
+  - District office (DEMO): 968 Shamshernagar Road, Saiyarpur; 02-41110306, 01915-080936 <sup>[10](#o10)</sup>.
+  - TTC Moulvibazar: 01715-211672 <sup>[11](#o11)</sup>. Courses: electrical work, machine shop (lathe, CNC), plumbing and pipe fitting, tailoring, masonry and rod binding, sewing machine operation <sup>[9](#o9)</sup>.
+  - TTC Barlekha: Barlekha; 01712-137283 <sup>[11](#o11)</sup>. Courses: electrical work, masonry and rod binding <sup>[9](#o9)</sup>.
 - **Habiganj**
-  - District office (DEMO): on the TTC campus, Habiganj; 01714-875658, 01915-080936 <sup>[8](#o8)</sup>.
-  - TTC Habiganj Sadar: Habiganj Sadar; 01550-002687 <sup>[9](#o9)</sup>. Courses: electrical work, AC and fridge repair, masonry and rod binding <sup>[7](#o7)</sup>.
+  - District office (DEMO): on the TTC campus, Habiganj; 01714-875658, 01915-080936 <sup>[10](#o10)</sup>.
+  - TTC Habiganj Sadar: Habiganj Sadar; 01550-002687 <sup>[11](#o11)</sup>. Courses: electrical work, AC and fridge repair, masonry and rod binding <sup>[9](#o9)</sup>.
 - **Sunamganj**
-  - District office (DEMO): at the TTC, Sunamganj; 01677-555393 <sup>[8](#o8)</sup>.
-  - TTC Sunamganj: Haluargaon; 01772-003545 <sup>[9](#o9)</sup>. Courses: electrical work, welding, electronics and phone repair, car repair <sup>[7](#o7)</sup>.
+  - District office (DEMO): at the TTC, Sunamganj; 01677-555393 <sup>[10](#o10)</sup>.
+  - TTC Sunamganj: Haluargaon; 01772-003545 <sup>[11](#o11)</sup>. Courses: electrical work, welding, electronics and phone repair, car repair <sup>[9](#o9)</sup>.
 
 <a id="the-probashi-card"></a>
 
-### 2.3 The Probashi card
+### 2.4 The Probashi card
 
 The Probashi card, its announced benefits and the July 2026 pilot plan (Janata Bank first, then Probashi Kallyan Bank) are in "The Probashi Card" in the Sending money home doc <sup>[N15](#n15)</sup>. In short:
 - **Announced:** in the 2026-27 budget of 11 June 2026, for people going abroad and migrants already working abroad, to keep workers' information and make government services and welfare benefits easier to get <sup>[N15](#n15)</sup>.
@@ -433,7 +444,7 @@ The airport benefits promised to card holders are under At the airport (see [The
 
 <a id="ami-probashi-cv-builder-and-online-doctors"></a>
 
-### 2.4 Ami Probashi: CV builder and online doctors
+### 2.5 Ami Probashi: CV builder and online doctors
 
 Ami Probashi, a private digital platform for would-be migrants, said in September 2024 that about 60 lakh of them had used its services and more than 2,200 licensed recruiting agencies were linked to it <sup>[N28 (2024)](#n28)</sup>. What happened to its role in BMET registration and clearance, and the government's own platform, OEP, that replaced it: see "How do I register on OEP?" in the Frequently asked questions about going abroad doc. Two services it announced:
 - **CV builder (May 2025):** free on the Ami Probashi website and app; tell its chatbot, in Bangla, your skills, experience and education, and it makes a CV in 5 to 7 minutes that you download as a PDF, by the company's account <sup>[N29](#n29)</sup>.
@@ -445,7 +456,7 @@ Ami Probashi, a private digital platform for would-be migrants, said in Septembe
 
 <a id="training-centres"></a>
 
-### 2.5 Training centres
+### 2.6 Training centres
 
 Prime Minister Sheikh Hasina said in May 2024 that her government had built 112 technical training centres (TTCs) across the country to train a skilled workforce <sup>[N31 (2024)](#n31)</sup>. In March 2024 the state minister said the TTCs would be overhauled and new training equipment bought, and an MP, Tanvir Shakil Joy, said many problems remain with pre-departure training <sup>[N14 (2024)](#n14)</sup>. In July 2024 South Korea's development agency KOICA offered USD 1 crore (Tk 117 crore) to help produce skilled migrant workers, through modernising the Bangladesh-Korea Technical Training Centre in Chattogram <sup>[N32 (2024)](#n32)</sup>. How to join a TTC course and what the pre-departure orientation covers: see "How do I join a TTC course?" and "What is the pre-departure orientation (PDO)?" in the Frequently asked questions about going abroad doc.
 
@@ -463,7 +474,7 @@ Training in elderly caregiving is also given under the National Skills Developme
 
 <a id="language-courses-at-the-ttcs"></a>
 
-#### 2.5.1 Language courses at the TTCs
+#### 2.6.1 Language courses at the TTCs
 
 BMET hires guest trainers to run language courses at the government TTCs, and its 2026 adverts show which languages they teach <sup>[N5](#n5), [N6](#n6)</sup>:
 - **March 2026, 99 trainers:** Japanese 50, English 20, Arabic 8, Italian 8, German 7, Korean 6 <sup>[N5](#n5)</sup>.
@@ -479,7 +490,7 @@ How far this reaches: Bdjobs' chief executive, Fahim Masroor, said in December 2
 
 <a id="online-courses-at-bmets-foreign-language-and-skills-centre"></a>
 
-#### 2.5.2 Online courses at BMET's Foreign Language and Skills Centre
+#### 2.6.2 Online courses at BMET's Foreign Language and Skills Centre
 
 BMET's Foreign Language and Skills Centre (FLSC), on the DTTTI (Dhaka Technical Teachers' Training Institute) campus, Technical More, Mirpur Road, Darus-Salam, Dhaka, runs language courses online in the evening, five days a week, Sunday to Thursday <sup>[3](#o3)</sup>. Its August 2026 call <sup>[3](#o3)</sup>:
 - **Japanese:** level A1-A2, age 18 to 35, Tk 3,000, 6 months.
@@ -501,7 +512,7 @@ In 2026 applications ran from 16 to 30 August and classes began on 14 September 
 
 <a id="heavy-vehicle-driver-training"></a>
 
-#### 2.5.3 Heavy-vehicle driver training
+#### 2.6.3 Heavy-vehicle driver training
 
 On 13 January 2026 the government purchase committee approved Tk 231 crore to train 60,000 drivers through the state Bangladesh Road Transport Corporation (BRTC), with BMET assisting, to create jobs and increase remittance <sup>[N38](#n38)</sup>. The plan, as reported <sup>[N38](#n38)</sup>:
 - **New drivers:** 40,000, trained for 80 days over 4 months.
@@ -516,9 +527,9 @@ The finance adviser, Salehuddin Ahmed, said the drivers would be trained to driv
 
 <a id="a-language-course-korean-at-the-dhaka-mohila-ttc"></a>
 
-#### 2.5.4 A language course: Korean at the Dhaka Mohila TTC
+#### 2.6.4 A language course: Korean at the Dhaka Mohila TTC
 
-The Dhaka Mohila (women's) Technical Training Centre, at Darus Salam, Mirpur, Dhaka (principal's mobile 01710490997, sfmmttc@gmail.com), runs a Korean language course under the Ministry of Expatriates' Welfare and Overseas Employment, run by BMET; the ninth batch was the September-December 2025 session <sup>[9](#o9), [N39](#n39)</sup>. As announced for that batch:
+The Dhaka Mohila (women's) Technical Training Centre, at Darus Salam, Mirpur, Dhaka (principal's mobile 01710490997, sfmmttc@gmail.com), runs a Korean language course under the Ministry of Expatriates' Welfare and Overseas Employment, run by BMET; the ninth batch was the September-December 2025 session <sup>[11](#o11), [N39](#n39)</sup>. As announced for that batch:
 - **Course:** four months, 40 trainees, women or men, with a government certificate at the end <sup>[N39](#n39)</sup>.
 - **Who:** at least SSC or equivalent, aged 18 to 35; the admission fee is Tk 1,000 <sup>[N39](#n39)</sup>.
 - **Bring:** two recent passport-size photos, a photocopy of your NID or birth registration, and photocopies of all your educational certificates <sup>[N39](#n39)</sup>.
@@ -534,7 +545,7 @@ How the 2025 batch was filled:
 
 <a id="training-for-jobs-in-europe-the-eu-talent-partnership"></a>
 
-#### 2.5.5 Training for jobs in Europe: the EU Talent Partnership
+#### 2.6.5 Training for jobs in Europe: the EU Talent Partnership
 
 An EU-funded Talent Partnership project of EUR 30 lakh (3 million) formally began in December 2024; BMET and the ILO (International Labour Organization) run it from 1 July 2024 to 30 June 2027 <sup>[N40 (2024)](#n40), [N41](#n41)</sup>. It aims to upgrade the skills of 3,000 migrant workers for EU jobs in sectors such as health, engineering, ICT, care, hospitality, construction and agriculture, and to upgrade the ministry's website for job matching <sup>[N41](#n41)</sup>.
 
@@ -545,13 +556,13 @@ On 10 June 2026 an EU delegation told the Prime Minister's adviser Mahdi Amin th
 
 <a id="the-pkb-migration-loan"></a>
 
-### 2.6 The PKB migration loan
+### 2.7 The PKB migration loan
 
 PKB was opened on 20 April 2011; helping jobless people go abroad and helping returnees find work are two of its four aims <sup>[N2 (2024)](#n2)</sup>. In July 2024 it had 122 branches, 65 at district level and 57 at upazila level, plus an arrivals booth and a departures booth at Hazrat Shahjalal International Airport in Dhaka <sup>[N2 (2024)](#n2)</sup>. The basic terms, eligibility and the helpline are in "Can I get a government loan to go abroad?" in the Frequently asked questions about going abroad doc <sup>[N2 (2024)](#n2)</sup>.
 
 <a id="what-you-get"></a>
 
-#### 2.6.1 What you get
+#### 2.7.1 What you get
 
 - **Who can borrow:** a Bangladeshi citizen aged 18 to 60 who is not in default on any bank, financial institution or NGO loan; the borrower and both guarantors must be permanent residents of the branch's area <sup>[1](#o1)</sup>.
 - **Amount and term:** up to Tk 3 lakh, for at most 3 years including the grace period, repaid in equal monthly instalments after it <sup>[1](#o1)</sup>.
@@ -561,7 +572,7 @@ PKB was opened on 20 April 2011; helping jobless people go abroad and helping re
 
 <a id="what-it-costs"></a>
 
-#### 2.6.2 What it costs
+#### 2.7.2 What it costs
 
 The application form is free, but the borrower pays <sup>[1](#o1)</sup>:
 - a processing fee of 0.50% of the loan plus VAT;
@@ -571,7 +582,7 @@ The application form is free, but the borrower pays <sup>[1](#o1)</sup>:
 
 <a id="what-to-bring"></a>
 
-#### 2.6.3 What to bring
+#### 2.7.3 What to bring
 
 Open a savings account at the PKB branch with at least Tk 500 before taking the loan <sup>[1](#o1)</sup>. Bring <sup>[1](#o1)</sup>:
 - **Your own papers:** three recent passport-size photos; a photocopy of your NID (national identity card); your passport and visa copy; a photocopy of the BMET manpower card (the clearance smart card), not needed for a re-entry visa; the labour contract if you have it.
@@ -586,16 +597,16 @@ Because the visa and smart card are needed, you can apply only near the end of t
 
 <a id="applying-online-on-mygov"></a>
 
-#### 2.6.4 Applying online on MyGov
+#### 2.7.4 Applying online on MyGov
 
-Since 3 December 2025 the migration loan can be applied for online through MyGov, the government's digital service platform; after a pilot, the service runs at 122 of PKB's branches, and PKB asks borrowers to apply this way <sup>[N3](#n3), [10](#o10)</sup>. The amount is set after PKB checks what the worker's migration actually costs, up to the Tk 3 lakh limit, at 9% interest <sup>[N3](#n3)</sup>. How it works on MyGov <sup>[11](#o11)</sup>:
+Since 3 December 2025 the migration loan can be applied for online through MyGov, the government's digital service platform; after a pilot, the service runs at 122 of PKB's branches, and PKB asks borrowers to apply this way <sup>[N3](#n3), [12](#o12)</sup>. The amount is set after PKB checks what the worker's migration actually costs, up to the Tk 3 lakh limit, at 9% interest <sup>[N3](#n3)</sup>. How it works on MyGov <sup>[13](#o13)</sup>:
 1. On mygov.bd, open "অভিবাসন ঋণ (প্রবাসী কল্যাণ ব্যাংক)" (migration loan, Probashi Kallyan Bank) and fill in the form.
 2. Upload your passport-size photo, passport copy, visa copy, BMET card and NID copy, and each guarantor's NID copy and photo, as JPEG, JPG or PNG files of at most 1 MB each.
 3. Click the button to submit the application to the office; a saved form that is not submitted does not reach the bank.
 4. Pay nothing yet: the fees (see [What it costs](#what-it-costs)) are paid after the bank decides, and the decision comes to your MyGov dashboard or by SMS.
 5. Follow progress with the application and tracking numbers MyGov sends by SMS.
 
-You can have only one application open until it is approved or rejected <sup>[11](#o11)</sup>. As reported in November 2026 <sup>[N3](#n3)</sup>:
+You can have only one application open until it is approved or rejected <sup>[13](#o13)</sup>. As reported in November 2026 <sup>[N3](#n3)</sup>:
 - **Uptake:** more than 10,000 workers had applied online and PKB had approved more than Tk 200 crore in about a year.
 - **Speed:** approval was taking 3 to 4 days from application, according to a press release from the government's a2i programme.
 - **Cost to the applicant:** a survey PKB published found that applicants' time, travel and application costs each fell by 50%.
@@ -605,7 +616,7 @@ You can have only one application open until it is approved or rejected <sup>[11
 
 <a id="what-borrowers-say"></a>
 
-#### 2.6.5 What borrowers say
+#### 2.7.5 What borrowers say
 
 Three men who applied in 2026 tell it in two videos. They can't show how often each thing happens.
 
@@ -618,18 +629,18 @@ Three men who applied in 2026 tell it in two videos. They can't show how often e
 
 <a id="how-the-loan-is-decided-and-repaid"></a>
 
-#### 2.6.6 How the loan is decided and repaid
+#### 2.7.6 How the loan is decided and repaid
 
 1. If every paper is in order, the bank gives its decision within 7 working days of the application; for online applications on MyGov, a2i said in November 2026 that approval takes 3 to 4 days <sup>[1](#o1), [N3](#n3)</sup>.
 2. Once the application is processed, PKB tells you by SMS that the loan is approved <sup>[N2 (2024)](#n2)</sup>.
 3. Repay the instalments at any PKB branch or at any Sonali Bank branch, under an agreement between the two banks <sup>[N2 (2024)](#n2)</sup>.
-4. While abroad, tell the bank if your address, mobile number or email changes <sup>[10](#o10)</sup>.
+4. While abroad, tell the bank if your address, mobile number or email changes <sup>[12](#o12)</sup>.
 
-For problems getting the loan, call PKB on 16238 from Bangladesh or +880 9677-787878 from abroad <sup>[1](#o1)</sup>. If the branch does not resolve a complaint, write to PKB's General Manager (Administration and Accounts), +88-02-48321195, gm2@pkb.gov.bd, Probashi Kallyan Bhaban, 71-72 Eskaton Garden Road, Dhaka-1000, who has 30 working days; then the Deputy Managing Director, dmd@pkb.gov.bd (20 working days); then the Managing Director, md@pkb.gov.bd (60 working days) <sup>[10](#o10)</sup>.
+For problems getting the loan, call PKB on 16238 from Bangladesh or +880 9677-787878 from abroad <sup>[1](#o1)</sup>. If the branch does not resolve a complaint, write to PKB's General Manager (Administration and Accounts), +88-02-48321195, gm2@pkb.gov.bd, Probashi Kallyan Bhaban, 71-72 Eskaton Garden Road, Dhaka-1000, who has 30 working days; then the Deputy Managing Director, dmd@pkb.gov.bd (20 working days); then the Managing Director, md@pkb.gov.bd (60 working days) <sup>[12](#o12)</sup>.
 
 <a id="the-loan-risk-cover"></a>
 
-#### 2.6.7 The loan risk cover
+#### 2.7.7 The loan risk cover
 
 Every migration-loan borrower must pay Tk 900 per lakh of the loan to join PKB's loan risk cover scheme <sup>[N2 (2024)](#n2), [1](#o1)</sup>. It pays out in two cases:
 - **The borrower dies during the loan term:** 100% of what is still owed is written off <sup>[N2 (2024)](#n2)</sup>. By July 2024 the bank had written off Tk 2 crore 74 lakh owed by 168 borrowers who died at home or abroad, according to PKB sources <sup>[N2 (2024)](#n2)</sup>.
@@ -641,7 +652,7 @@ Every migration-loan borrower must pay Tk 900 per lakh of the loan to join PKB's
 
 <a id="who-uses-it-and-how-it-is-going"></a>
 
-#### 2.6.8 Who uses it, and how it is going
+#### 2.7.8 Who uses it, and how it is going
 
 From 2011 to the 2023-24 financial year PKB lent Tk 3,311 crore 86 lakh to 1,70,194 migrants, by its own count <sup>[N2 (2024)](#n2)</sup>. Most applicants are going to Saudi Arabia, Malaysia, Oman, the UAE, Kuwait, Qatar and Bahrain, and applications for Italy, Romania, South Korea and Singapore were rising in 2024, according to PKB sources <sup>[N2 (2024)](#n2)</sup>. The managing director said in July 2024 that the share of loans in default, 12% two years earlier, had fallen to 7.4% after the bank set up 15 regional offices <sup>[N2 (2024)](#n2)</sup>. PKB also runs savings schemes for migrants and their families, but few people use them because the interest is low <sup>[N2 (2024)](#n2)</sup>.
 
@@ -656,7 +667,7 @@ In November 2026 the migration loan was still up to Tk 3 lakh <sup>[N3](#n3)</su
 
 <a id="the-pkb-loan-for-language-study-and-skills-abroad"></a>
 
-### 2.7 The PKB loan for language study and skills abroad
+### 2.8 The PKB loan for language study and skills abroad
 
 PKB lends Tk 1 lakh to Tk 10 lakh to students and trainees who want to take a language or skills course abroad as a route to work there, especially in Japan, Germany, South Korea, Italy and Russia; it can be taken at any PKB branch <sup>[2](#o2), [N37](#n37)</sup>. The terms below are those of PKB's loan policy, circular 22/2025 of 16 November 2025 <sup>[2](#o2)</sup>.
 
@@ -691,7 +702,7 @@ PKB lends Tk 1 lakh to Tk 10 lakh to students and trainees who want to take a la
 
 <a id="the-skills-and-language-loan-funded-by-bangladesh-bank"></a>
 
-### 2.8 The skills and language loan funded by Bangladesh Bank
+### 2.9 The skills and language loan funded by Bangladesh Bank
 
 Bangladesh Bank, the central bank, has launched a Tk 1,000 crore pre-finance scheme, lent through PKB, to pay for skills and language training for Bangladeshis going abroad to work, as reported in October 2026 <sup>[N4](#n4)</sup>. Bangladesh Bank's additional director Mohammad Salahuddin Tafadar said the money goes to PKB in five instalments of Tk 200 crore, each released after the previous one is checked to have been properly used <sup>[N4](#n4)</sup>. By PKB's figures, Tk 13.03 crore had been lent to 481 people by 4 October 2026 <sup>[N4](#n4)</sup>.
 
@@ -719,7 +730,7 @@ To apply <sup>[N4](#n4)</sup>:
 
 <a id="private-insurance-guardian-probashi-prohori"></a>
 
-### 2.9 Private insurance: Guardian Probashi Prohori
+### 2.10 Private insurance: Guardian Probashi Prohori
 
 In November 2024 BRAC and Guardian Life Insurance Limited signed an agreement and launched an insurance policy for migrant workers, Guardian Probashi Prohori; BRAC Microfinance's senior director signed for BRAC <sup>[N49 (2024)](#n49)</sup>. Guardian Life's chief executive said it would reduce migrants' financial risk and make their families' future more secure <sup>[N49 (2024)](#n49)</sup>. As The Financial Express reported it, the policy is bought for a one-time premium and pays the nominee if the worker dies while employed, covers hospital and medical care if the worker falls ill, and gives financial help if the worker loses the job abroad <sup>[N50 (2024)](#n50)</sup>. The government's compulsory migrant insurance is in "What does the migrant insurance cover?" in the Frequently asked questions about going abroad doc.
 
@@ -728,7 +739,7 @@ In November 2024 BRAC and Guardian Life Insurance Limited signed an agreement an
 
 <a id="air-tickets-the-remittance-fighter-fare"></a>
 
-### 2.10 Air tickets: the Remittance Fighter Fare
+### 2.11 Air tickets: the Remittance Fighter Fare
 
 For May Day 2025 the online travel agency Flight Expert launched a "Remittance Fighter Fare" for people going abroad on a work visa for the first time: a discounted ticket with extra baggage, an eSIM, seat and meal selection and Blue Ribbon baggage insurance, by the company's account <sup>[N51](#n51)</sup>. To book it, search the route and date on Flight Expert's website, then pick "Remittance Fighter" under "Fare type" <sup>[N51](#n51)</sup>. Who pays for the ticket in the first place: see "Who pays for the air ticket?" in the Frequently asked questions about going abroad doc.
 
@@ -758,7 +769,7 @@ The desk's hours and phone numbers are under "At the airport: the welfare desk" 
 
 > **Need to know**
 > - Does the third terminal have a Probashi Kallyan desk in 2026, and where in the terminal is it <sup>[N1 (2024)](#n1)</sup>?
-> - BMET lists a desk at Osmani airport, Sylhet, but the minister said in February 2026 that Sylhet had no such service centre: is the Sylhet desk staffed in 2026, and where in the terminal is it <sup>[12](#o12), [N52](#n52)</sup>?
+> - BMET lists a desk at Osmani airport, Sylhet, but the minister said in February 2026 that Sylhet had no such service centre: is the Sylhet desk staffed in 2026, and where in the terminal is it <sup>[14](#o14), [N52](#n52)</sup>?
 > - Where does a worker on leave now print the leave permission if the third terminal has no desk <sup>[N1 (2024)](#n1)</sup>?
 
 <a id="the-migrant-lounge-and-helpers-at-dhaka-airport"></a>
@@ -773,14 +784,14 @@ On 11 November 2024 the Chief Adviser, Muhammad Yunus, opened the first lounge f
 - **Priority check-in and boarding:** the civil aviation ministry would arrange them, said its state minister, M Rashiduzzaman Millat <sup>[N27](#n27)</sup>.
 - **Hotels and motels of Bangladesh Parjatan Corporation (the state tourism corporation):** a discount was being considered <sup>[N27](#n27)</sup>.
 
-**What the lounge offers.** The Welfare Board lists free Wi-Fi, food at up to 30% off, a free telephone, television, newspapers, and photocopying and printing of urgent papers <sup>[13](#o13)</sup>. To use it, show proof of BMET emigration clearance or Welfare Board membership <sup>[13](#o13)</sup>. The officer in charge is the deputy director of the Probashi Kallyan desk, Dhaka: phone +8802 8901040, mobile +8801971430203 <sup>[13](#o13)</sup>.
+**What the lounge offers.** The Welfare Board lists free Wi-Fi, food at up to 30% off, a free telephone, television, newspapers, and photocopying and printing of urgent papers <sup>[15](#o15)</sup>. To use it, show proof of BMET emigration clearance or Welfare Board membership <sup>[15](#o15)</sup>. The officer in charge is the deputy director of the Probashi Kallyan desk, Dhaka: phone +8802 8901040, mobile +8801971430203 <sup>[15](#o15)</sup>.
 
 The lounge was in use in March 2025: when Prothom Alo visited, 15 to 20 travellers were there, some talking to relatives, some eating food from the shop beside it and some charging their phones <sup>[N55](#n55)</sup>. The shop's worker said it was set up so migrants can buy food at low cost; Alif Hossain of Bancharampur, Brahmanbaria, in Kuwait since 1996, said he heard of the lounge after clearing immigration, and that it was much better than other places, with cheaper food <sup>[N55](#n55)</sup>.
 
-**The Wage Earners' Centre.** A worker leaving or coming back can stay at the Welfare Board's Wage Earners' Centre near Hazrat Shahjalal International Airport <sup>[14](#o14)</sup>:
-- **Where:** Lanjanipara, Barua, Ward 48, Khilkhet, Dhaka-1229; round-the-clock contact numbers 01310 350555 and 01754 715720 <sup>[14](#o14)</sup>.
-- **Cost:** a Tk 100 admission fee and Tk 200 a night for a seat <sup>[14](#o14)</sup>.
-- **Book:** online at wec.wewb.gov.bd, or apply in person, with proof of BMET clearance or Board membership, a passport copy and an air ticket copy <sup>[14](#o14)</sup>.
+**The Wage Earners' Centre.** A worker leaving or coming back can stay at the Welfare Board's Wage Earners' Centre near Hazrat Shahjalal International Airport <sup>[16](#o16)</sup>:
+- **Where:** Lanjanipara, Barua, Ward 48, Khilkhet, Dhaka-1229; round-the-clock contact numbers 01310 350555 and 01754 715720 <sup>[16](#o16)</sup>.
+- **Cost:** a Tk 100 admission fee and Tk 200 a night for a seat <sup>[16](#o16)</sup>.
+- **Book:** online at wec.wewb.gov.bd, or apply in person, with proof of BMET clearance or Board membership, a passport copy and an air ticket copy <sup>[16](#o16)</sup>.
 
 Prothom Alo reported in May 2024 that two years after opening, the centre, built for about Tk 30 crore, was largely empty for lack of publicity <sup>[N56 (2024)](#n56)</sup>.
 
@@ -793,7 +804,7 @@ Prothom Alo reported in May 2024 that two years after opening, the centre, built
 
 ## 4 While abroad
 
-The Welfare Board's Probashi call centre (Probash-Bondhu) answers migrants and their families round the clock: 16135 toll-free from Bangladesh, +8809610102030 from abroad <sup>[15](#o15)</sup>. A worker abroad who left without BMET clearance can join the Welfare Board, and so get its services, by applying online at portal.wewb.gov.bd through the embassy's labour welfare wing with the passport and work permit, paying the local equivalent of Tk 6,500, which includes life insurance; a worker with BMET clearance need not join <sup>[16](#o16)</sup>. Hotlines, the labour wings and legal help while abroad: see "Who can I call for help while abroad?" in the Frequently asked questions about going abroad doc. The ministry had 29 labour welfare wings in 27 countries, but no separate expatriate welfare wing anywhere, according to a reader's column in Prothom Alo in November 2024 <sup>[N57 (2024)](#n57)</sup>. Boishommobirodhi Probashi Andolon (Anti-Discrimination Migrants' Movement), a migrants' rights group started in London during the July-August 2024 movement, asked in November 2024 for a direct way to complain from abroad to the relevant government offices and for a round-the-clock help desk for migrants in any emergency <sup>[N58 (2024)](#n58)</sup>. Around National Expatriates' Day, 30 December, the embassy in Beirut ran a special service week from 22 to 31 December 2023, giving special consular and welfare services on top of its regular ones, and held a public hearing for migrants on 2 January 2024 <sup>[N59 (2024)](#n59)</sup>.
+The Welfare Board's Probashi call centre (Probash-Bondhu) answers migrants and their families round the clock: 16135 toll-free from Bangladesh, +8809610102030 from abroad <sup>[17](#o17)</sup>. A worker abroad who left without BMET clearance can join the Welfare Board, and so get its services, by applying online at portal.wewb.gov.bd through the embassy's labour welfare wing with the passport and work permit, paying the local equivalent of Tk 6,500, which includes life insurance; a worker with BMET clearance need not join <sup>[18](#o18)</sup>. Hotlines, the labour wings and legal help while abroad: see "Who can I call for help while abroad?" in the Frequently asked questions about going abroad doc. The ministry had 29 labour welfare wings in 27 countries, but no separate expatriate welfare wing anywhere, according to a reader's column in Prothom Alo in November 2024 <sup>[N57 (2024)](#n57)</sup>. Boishommobirodhi Probashi Andolon (Anti-Discrimination Migrants' Movement), a migrants' rights group started in London during the July-August 2024 movement, asked in November 2024 for a direct way to complain from abroad to the relevant government offices and for a round-the-clock help desk for migrants in any emergency <sup>[N58 (2024)](#n58)</sup>. Around National Expatriates' Day, 30 December, the embassy in Beirut ran a special service week from 22 to 31 December 2023, giving special consular and welfare services on top of its regular ones, and held a public hearing for migrants on 2 January 2024 <sup>[N59 (2024)](#n59)</sup>.
 
 The Welfare Board's director (finance and budget), ATM Mahbub-ul Karim, said in May 2026 that the Board stands by migrants abroad in illness, death or legal trouble <sup>[N23](#n23)</sup>. At the same event the state minister, Nurul Haque, spoke of a plan to hire legal firms to protect women workers abroad <sup>[N23](#n23)</sup>.
 
@@ -825,7 +836,7 @@ Some embassies warned that posting photos or videos of the situation on social m
 
 **Lebanon, October 2024.** On 21 October 2024 the first 54 Bangladeshis, 7 of them children, came home from war-hit Lebanon on a Saudi Airlines flight, with 65 more due two days later <sup>[N71 (2024)](#n71)</sup>. The expatriates' welfare adviser, Asif Nazrul, said about one lakh Bangladeshis were in Lebanon and 1,800 had asked to return, that the government would bear the cost and bring home everyone who wanted to come, and that IOM would bring 200 at its own cost <sup>[N71 (2024)](#n71)</sup>. IOM's acting head in Bangladesh, Fathima Nusrath Ghazzali, said IOM helps the government bring Bangladeshis home from many countries, that each of the 54 got food and Tk 5,000 from IOM along with mental-health support, and that IOM was also working to bring home Bangladeshis without legal papers <sup>[N71 (2024)](#n71)</sup>.
 
-**An industrial disaster: Russia.** After an explosion at a gas complex in Amur, Russia, in August 2026, the Bangladesh Embassy in Moscow said it would oversee the treatment of seven injured Bangladeshi workers being moved to a Moscow hospital, and opened a 24-hour hotline run by its head of chancery and its labour wing's first secretary <sup>[N72](#n72)</sup>. By 17 September 2026 the fire had killed 15 people, four of them Bangladeshis, and 36 Bangladeshi workers had been injured <sup>[N73](#n73)</sup>. The labour officer's numbers on the Welfare Board's list are +7 499 246 1850 and +7 968 443 4951 <sup>[17](#o17)</sup>.
+**An industrial disaster: Russia.** After an explosion at a gas complex in Amur, Russia, in August 2026, the Bangladesh Embassy in Moscow said it would oversee the treatment of seven injured Bangladeshi workers being moved to a Moscow hospital, and opened a 24-hour hotline run by its head of chancery and its labour wing's first secretary <sup>[N72](#n72)</sup>. By 17 September 2026 the fire had killed 15 people, four of them Bangladeshis, and 36 Bangladeshi workers had been injured <sup>[N73](#n73)</sup>. The labour officer's numbers on the Welfare Board's list are +7 499 246 1850 and +7 968 443 4951 <sup>[19](#o19)</sup>.
 
 > **Need to know**
 > - Does a worker evacuated with Welfare Board money, as from Iran in 2026, have to repay any of it later <sup>[N18](#n18)</sup>?
@@ -874,7 +885,7 @@ Every outgoing parcel is scanned and opened if anything looks suspicious, and ev
 
 ### 4.4 Finishing school or a degree from abroad
 
-Bangladesh Open University (BOU) runs overseas programmes (called NISH-2) that Bangladeshi migrants join through the Bangladesh embassy in their country <sup>[N11 (2024)](#n11), [N13 (2024)](#n13)</sup>. Its International Academic Program Wing, set up in 2019, began them in South Korea and now offers them in Saudi Arabia, Qatar, Kuwait, Oman, the UAE and Italy <sup>[18](#o18)</sup>. As of the 2024 batch:
+Bangladesh Open University (BOU) runs overseas programmes (called NISH-2) that Bangladeshi migrants join through the Bangladesh embassy in their country <sup>[N11 (2024)](#n11), [N13 (2024)](#n13)</sup>. Its International Academic Program Wing, set up in 2019, began them in South Korea and now offers them in Saudi Arabia, Qatar, Kuwait, Oman, the UAE and Italy <sup>[20](#o20)</sup>. As of the 2024 batch:
 
 <a id="ssc"></a>
 
@@ -920,11 +931,11 @@ In 2024 admission closed on 30 March and classes began in April <sup>[N13 (2024)
 ## 5 If a worker dies abroad
 
 What the family gets, and how the body comes home, are also in "If a worker dies abroad, what does the family get?" and "How is the body brought home?" in the Frequently asked questions about going abroad doc. The Welfare Board's steps:
-1. <a id="if-a-worker-dies-abroad-item-1"></a>**To bring the body home:** a family member applies to the Welfare Board (form sample on www.wewb.gov.bd, or call 16135); the Board sends the family's wishes to the embassy and follows up until the body arrives; the service is free <sup>[19](#o19)</sup>. For a worker who was irregular, undocumented, destitute or helpless, the ministry acts under its 2022 policy on the cost of transporting such workers' bodies and tells the family by letter: a close relative applies to the ministry (aswelfare@probashi.gov.bd) with what happened, the cause of death, proof that the dead person was a migrant worker (passport, work permit, smart card or foreign ID) and the death certificate; the ministry answers within 7 working days <sup>[20](#o20)</sup>.
-2. <a id="if-a-worker-dies-abroad-item-2"></a>**At the airport:** the Probashi Kallyan desk hands the body to the family with a Tk 35,000 cheque for transport and burial, for every dead worker <sup>[21](#o21), [4](#o4)</sup>. Bring an heirship (warish) certificate from the union parishad chairman, mayor or city councillor, and the nominated family member's photo and NID or passport photocopy; anyone else collecting the cheque brings their own photo and NID or passport copy <sup>[21](#o21)</sup>. If the family does not collect the cheque within three months of the body's arrival, it is not paid <sup>[21](#o21)</sup>.
-3. <a id="if-a-worker-dies-abroad-item-3"></a>**The Tk 3 lakh grant:** paid if the worker went abroad with BMET emigration clearance or Board membership and died in the country the clearance was for (any Schengen country, for a worker cleared for one; Saudi Arabia, for one who died on Hajj or Umrah) <sup>[22](#o22)</sup>. A family that took the airport cheque need not apply: the Board writes asking for the papers <sup>[22](#o22)</sup>. If the worker was buried abroad, apply within one year of the death to the Board's director general or through the district Probashi Kallyan centre <sup>[22](#o22)</sup>.
-4. <a id="if-a-worker-dies-abroad-item-4"></a>**Papers for the grant:** a family-member certificate from the union parishad chairman, mayor or councillor, countersigned by the UNO (upazila nirbahi officer), or in a city corporation area by the regional executive officer; a "release, undertaking and authorisation" on Tk 400 non-judicial stamp paper, countersigned the same way (samples on www.wewb.gov.bd); the embassy's NOC or the death certificate; the receiving bank's certificate or original statement with routing number (a minor child's own account, where there is one); each family member's colour photo, attested by the chairman and by the district Probashi Kallyan centre; and the dead worker's passport photocopy <sup>[22](#o22)</sup>. The money goes by electronic transfer to the bank account, with an SMS <sup>[22](#o22)</sup>.
-5. <a id="if-a-worker-dies-abroad-item-5"></a>**Compensation and dues from the employer:** where the embassy reports that compensation can be claimed, the Board asks the family for a power of attorney and papers and sends them to the embassy, which runs the case abroad; the Board's legal cell helps prepare the power of attorney <sup>[23](#o23)</sup>.
+1. <a id="if-a-worker-dies-abroad-item-1"></a>**To bring the body home:** a family member applies to the Welfare Board (form sample on www.wewb.gov.bd, or call 16135); the Board sends the family's wishes to the embassy and follows up until the body arrives; the service is free <sup>[21](#o21)</sup>. For a worker who was irregular, undocumented, destitute or helpless, the ministry acts under its 2022 policy on the cost of transporting such workers' bodies and tells the family by letter: a close relative applies to the ministry (aswelfare@probashi.gov.bd) with what happened, the cause of death, proof that the dead person was a migrant worker (passport, work permit, smart card or foreign ID) and the death certificate; the ministry answers within 7 working days <sup>[22](#o22)</sup>.
+2. <a id="if-a-worker-dies-abroad-item-2"></a>**At the airport:** the Probashi Kallyan desk hands the body to the family with a Tk 35,000 cheque for transport and burial, for every dead worker <sup>[23](#o23), [4](#o4)</sup>. Bring an heirship (warish) certificate from the union parishad chairman, mayor or city councillor, and the nominated family member's photo and NID or passport photocopy; anyone else collecting the cheque brings their own photo and NID or passport copy <sup>[23](#o23)</sup>. If the family does not collect the cheque within three months of the body's arrival, it is not paid <sup>[23](#o23)</sup>.
+3. <a id="if-a-worker-dies-abroad-item-3"></a>**The Tk 3 lakh grant:** paid if the worker went abroad with BMET emigration clearance or Board membership and died in the country the clearance was for (any Schengen country, for a worker cleared for one; Saudi Arabia, for one who died on Hajj or Umrah) <sup>[24](#o24)</sup>. A family that took the airport cheque need not apply: the Board writes asking for the papers <sup>[24](#o24)</sup>. If the worker was buried abroad, apply within one year of the death to the Board's director general or through the district Probashi Kallyan centre <sup>[24](#o24)</sup>.
+4. <a id="if-a-worker-dies-abroad-item-4"></a>**Papers for the grant:** a family-member certificate from the union parishad chairman, mayor or councillor, countersigned by the UNO (upazila nirbahi officer), or in a city corporation area by the regional executive officer; a "release, undertaking and authorisation" on Tk 400 non-judicial stamp paper, countersigned the same way (samples on www.wewb.gov.bd); the embassy's NOC or the death certificate; the receiving bank's certificate or original statement with routing number (a minor child's own account, where there is one); each family member's colour photo, attested by the chairman and by the district Probashi Kallyan centre; and the dead worker's passport photocopy <sup>[24](#o24)</sup>. The money goes by electronic transfer to the bank account, with an SMS <sup>[24](#o24)</sup>.
+5. <a id="if-a-worker-dies-abroad-item-5"></a>**Compensation and dues from the employer:** where the embassy reports that compensation can be claimed, the Board asks the family for a power of attorney and papers and sends them to the embassy, which runs the case abroad; the Board's legal cell helps prepare the power of attorney <sup>[25](#o25)</sup>.
 
 Speakers at a May 2025 dialogue said handing bodies over at Dhaka airport had been made easier and faster than before <sup>[N78](#n78)</sup>. If the worker had a PKB migration loan, the loan risk cover writes off everything still owed (see [The loan risk cover](#the-loan-risk-cover)) <sup>[N2 (2024)](#n2)</sup>.
 
@@ -940,7 +951,7 @@ A Bangladeshi migrant in Doha wrote in June 2024 that sending a body home costs 
 > - How does a family get a second post-mortem in Bangladesh: whom do they apply to (police, the magistrate, the Welfare Board desk at the airport), and does it cost anything <sup>[N82](#n82), [N78](#n78)</sup>?
 
 > **Need to know**
-> - For a worker who was legal and had clearance, who pays the cost of sending the body home from abroad (the employer, the Welfare Board or the family), and is a collection among workers still needed in 2026 <sup>[N79 (2024)](#n79), [19](#o19)</sup>?
+> - For a worker who was legal and had clearance, who pays the cost of sending the body home from abroad (the employer, the Welfare Board or the family), and is a collection among workers still needed in 2026 <sup>[N79 (2024)](#n79), [21](#o21)</sup>?
 
 <a id="help-for-the-family-at-home"></a>
 
@@ -953,8 +964,8 @@ A Bangladeshi migrant in Doha wrote in June 2024 that sending a body home costs 
 Most of the Board's help is now asked for on one website, **portal.wewb.gov.bd**, or in its phone app, **প্রবাস বন্ধু** (Probash Bondhu, by the Wage Earners' Welfare Board) <sup>[N83](#n83)</sup>. It is free.
 
 1. Register with a mobile number and log in.
-2. Open "অনলাইন আবেদন" (Online application). It lists the children's scholarship, reintegration after return, the disability allowance, membership, bringing a worker home, treatment money, grants and the Surokkha insurance scheme <sup>[24](#o24)</sup>.
-3. Later, check it under "যাচাইকরণ" (Check), then "আবেদনের স্ট্যাটাস" (Application status). The site also has "অভিযোগ দাখিল" to file a complaint to the Board <sup>[24](#o24)</sup>.
+2. Open "অনলাইন আবেদন" (Online application). It lists the children's scholarship, reintegration after return, the disability allowance, membership, bringing a worker home, treatment money, grants and the Surokkha insurance scheme <sup>[26](#o26)</sup>.
+3. Later, check it under "যাচাইকরণ" (Check), then "আবেদনের স্ট্যাটাস" (Application status). The site also has "অভিযোগ দাখিল" to file a complaint to the Board <sup>[26](#o26)</sup>.
 
 The papers for each kind of help are in its own part of this doc. Questions: 16135, free in Bangladesh, or +880 9610102030 from abroad, day and night.
 
@@ -962,14 +973,14 @@ The papers for each kind of help are in its own part of this doc. Questions: 161
 
 ### 6.2 Scholarships for migrants' children
 
-The Welfare Board pays scholarships to high-achieving children of migrants; the amounts are in "Is there help for my children?" in the Frequently asked questions about going abroad doc <sup>[N8 (2024)](#n8)</sup>. The 2026 round, announced in the Board's notice of 8 October 2026, takes online applications from 25 October to 24 November 2026 <sup>[25](#o25)</sup>. Its rules:
-- **Whose children:** the father or mother must have taken BMET emigration clearance or be a Welfare Board member, and at most two children of one worker can apply <sup>[25](#o25)</sup>. Earlier rounds also named children of a worker who died and whose family got or will get the Board's grant <sup>[N8 (2024)](#n8)</sup>.
+The Welfare Board pays scholarships to high-achieving children of migrants; the amounts are in "Is there help for my children?" in the Frequently asked questions about going abroad doc <sup>[N8 (2024)](#n8)</sup>. The 2026 round, announced in the Board's notice of 8 October 2026, takes online applications from 25 October to 24 November 2026 <sup>[27](#o27)</sup>. Its rules:
+- **Whose children:** the father or mother must have taken BMET emigration clearance or be a Welfare Board member, and at most two children of one worker can apply <sup>[27](#o27)</sup>. Earlier rounds also named children of a worker who died and whose family got or will get the Board's grant <sup>[N8 (2024)](#n8)</sup>.
 - **Which students:** those who passed SSC in 2026 and are in class 11 or the first semester or year of a Diploma in Engineering; those who passed HSC in 2025 and are in the first semester or year at a university or medical college; and those who passed the Diploma in Engineering in 2025 and are in the first semester or year of a BSc in Engineering <sup>[N84](#n84)</sup>.
-- **Results needed, child of a worker abroad:** SSC GPA 5.00 in science or 4.75 in humanities and business studies; HSC GPA 4.80 in science or 4.50 in humanities and business studies; Diploma in Engineering GPA 3.25, down from 3.50 in the 2025 round <sup>[25](#o25), [N85](#n85)</sup>.
-- **Results needed, child of a worker who died abroad:** GPA 4.00 in any group at SSC or HSC; GPA 3.00 for the diploma <sup>[25](#o25)</sup>.
+- **Results needed, child of a worker abroad:** SSC GPA 5.00 in science or 4.75 in humanities and business studies; HSC GPA 4.80 in science or 4.50 in humanities and business studies; Diploma in Engineering GPA 3.25, down from 3.50 in the 2025 round <sup>[27](#o27), [N85](#n85)</sup>.
+- **Results needed, child of a worker who died abroad:** GPA 4.00 in any group at SSC or HSC; GPA 3.00 for the diploma <sup>[27](#o27)</sup>.
 - **How long it is paid:** from SSC, two years for classes 11 and 12 or four years for a diploma; from HSC, three years for a pass degree, four for honours and five for MBBS, BDS, DVM, B.Arch and similar courses, whatever the session delays; from the Diploma in Engineering, four years <sup>[N8 (2024)](#n8), [N84](#n84), [N85](#n85)</sup>.
 
-Papers to scan, as listed for the 2026 round <sup>[25](#o25)</sup>:
+Papers to scan, as listed for the 2026 round <sup>[27](#o27)</sup>:
 - a copy of the migrant worker's passport, and the BMET emigration clearance or proof of Welfare Board membership;
 - a certificate from the student's institution, carrying the institution head's mobile number;
 - for a child of a worker who died abroad, an NOC (no-objection certificate) from the Bangladesh mission abroad;
@@ -978,37 +989,37 @@ Papers to scan, as listed for the 2026 round <sup>[25](#o25)</sup>:
 - a copy of the student's birth registration or NID.
 
 To apply:
-1. Go to https://portal.wewb.gov.bd; applications are online only, not in person or by post <sup>[25](#o25)</sup>.
+1. Go to https://portal.wewb.gov.bd; applications are online only, not in person or by post <sup>[27](#o27)</sup>.
 2. Give the student's mobile number and a parent's or guardian's mobile number <sup>[N8 (2024)](#n8)</sup>.
-3. Upload the scanned papers <sup>[25](#o25)</sup>.
-4. Check the parents' names on the student's certificate match the name in the migrant's passport: a mismatch, or an incomplete or wrong application, is rejected <sup>[25](#o25)</sup>.
+3. Upload the scanned papers <sup>[27](#o27)</sup>.
+4. Check the parents' names on the student's certificate match the name in the migrant's passport: a mismatch, or an incomplete or wrong application, is rejected <sup>[27](#o27)</sup>.
 
-Past rounds: the 2025 round closed on 25 November 2025, and its final lists of winners were published on the Welfare Board's website on 16 March 2026; the 2024 round ran from 25 November to 24 December 2024; the round before closed on 31 January 2024, and its winners' lists were published in April 2024 <sup>[N85](#n85), [26](#o26), [N8 (2024)](#n8), [N86 (2024)](#n86), [N62 (2024)](#n62)</sup>. At one Welfare Board event on 16 April 2025, 65 students were given scholarships <sup>[N10](#n10)</sup>. For details call the Probashi call centre, 16135 toll-free in Bangladesh or +8809610102030 from abroad, or the district Probashi Kallyan centre <sup>[25](#o25)</sup>.
+Past rounds: the 2025 round closed on 25 November 2025, and its final lists of winners were published on the Welfare Board's website on 16 March 2026; the 2024 round ran from 25 November to 24 December 2024; the round before closed on 31 January 2024, and its winners' lists were published in April 2024 <sup>[N85](#n85), [28](#o28), [N8 (2024)](#n8), [N86 (2024)](#n86), [N62 (2024)](#n62)</sup>. At one Welfare Board event on 16 April 2025, 65 students were given scholarships <sup>[N10](#n10)</sup>. For details call the Probashi call centre, 16135 toll-free in Bangladesh or +8809610102030 from abroad, or the district Probashi Kallyan centre <sup>[27](#o27)</sup>.
 
 > **Need to know**
-> - When is a winner's first scholarship payment made after the list is published, and is it paid into the student's bank account <sup>[26](#o26)</sup>?
+> - When is a winner's first scholarship payment made after the list is published, and is it paid into the student's bank account <sup>[28](#o28)</sup>?
 
 <a id="allowance-for-a-migrants-disabled-child"></a>
 
 ### 6.3 Allowance for a migrant's disabled child
 
-The Welfare Board pays Tk 2,000 a month for seven years, as one payment of Tk 24,000 a year <sup>[27](#o27)</sup>. In the 2024 round it was Tk 1,000 a month for five years <sup>[N9 (2024)](#n9)</sup>. The child's parent must have taken BMET emigration clearance or Board membership, or be a worker who died and whose family got the Board's grant <sup>[N9 (2024)](#n9)</sup>. At most two children of one worker can get it <sup>[N87](#n87), [1:32](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=92s)</sup>. A parent or guardian applies, separately for each child <sup>[N9 (2024)](#n9)</sup>. Bring <sup>[N9 (2024)](#n9)</sup>:
+The Welfare Board pays Tk 2,000 a month for seven years, as one payment of Tk 24,000 a year <sup>[29](#o29)</sup>. In the 2024 round it was Tk 1,000 a month for five years <sup>[N9 (2024)](#n9)</sup>. The child's parent must have taken BMET emigration clearance or Board membership, or be a worker who died and whose family got the Board's grant <sup>[N9 (2024)](#n9)</sup>. At most two children of one worker can get it <sup>[N87](#n87), [1:32](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=92s)</sup>. A parent or guardian applies, separately for each child <sup>[N9 (2024)](#n9)</sup>. Bring <sup>[N9 (2024)](#n9)</sup>:
 - photocopies of the parents' passports, including the page with the BMET emigration clearance;
 - if the worker died abroad, an NOC (no-objection certificate) from the Bangladesh embassy;
 - the child's photos: two attested passport-size photos on paper, one for an online application;
 - an attested photocopy of the child's Subarna Nagorik card (the disability identity card from the upazila social services office);
 - a bank statement, with routing number, of the parent or guardian who will receive the cheque.
 
-**When.** The Board advertises in the national newspapers early each year <sup>[27](#o27)</sup>. The 2026 round took online applications from 15 February to 31 March 2026, for an allowance counted from 1 January 2026 <sup>[N87](#n87), [2:46](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=166s), [1:20](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=80s)</sup>. Those already getting it from the 2021 to 2025 rounds didn't have to apply again <sup>[N87](#n87), [4:00](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=240s)</sup>.
+**When.** The Board advertises in the national newspapers early each year <sup>[29](#o29)</sup>. The 2026 round took online applications from 15 February to 31 March 2026, for an allowance counted from 1 January 2026 <sup>[N87](#n87), [2:46](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=166s), [1:20](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=80s)</sup>. Those already getting it from the 2021 to 2025 rounds didn't have to apply again <sup>[N87](#n87), [4:00](https://www.youtube.com/watch?v=8DcrGuhG2cw&t=240s)</sup>.
 
 To apply, either <sup>[N9 (2024)](#n9)</sup>:
-1. apply online <sup>[27](#o27)</sup>: open portal.wewb.gov.bd, register, log in, and under "অনলাইন আবেদন" (Online application) choose "প্রতিবন্ধী ভাতা" (Disability allowance) <sup>[24](#o24)</sup>; or
+1. apply online <sup>[29](#o29)</sup>: open portal.wewb.gov.bd, register, log in, and under "অনলাইন আবেদন" (Online application) choose "প্রতিবন্ধী ভাতা" (Disability allowance) <sup>[26](#o26)</sup>; or
 2. collect the form free from the Board's head office, its website, a Welfare Centre or the district employment and manpower office (DEMO), and send it with the papers to the Wage Earners' Welfare Board, 9th floor (despatch section), Probashi Kallyan Bhaban, Eskaton Garden, Ramna, Dhaka.
 
-The list of children selected for the 2025 allowance, 228 names, was published on the Board's website on 26 January 2026 <sup>[28](#o28), [29](#o29)</sup>.
+The list of children selected for the 2025 allowance, 228 names, was published on the Board's website on 26 January 2026 <sup>[30](#o30), [31](#o31)</sup>.
 
 > **Need to know**
-> - On what date does the 2027 round open <sup>[27](#o27)</sup>?
+> - On what date does the 2027 round open <sup>[29](#o29)</sup>?
 > - Do children chosen before 2026 now get Tk 2,000 a month too?
 
 <a id="if-a-husband-is-violent-at-home"></a>
@@ -1038,18 +1049,18 @@ What the court can order, as she listed it:
 
 In July 2024 PKB's six loans were the migration loan, the rehabilitation loan, the special rehabilitation loan, the Bangabandhu migrant large-family loan, the self-employment loan, and the women's migration and rehabilitation loan <sup>[N2 (2024)](#n2)</sup>. What returnees say about the help that reaches them: see "What help is there when I come back?" in the Frequently asked questions about going abroad doc and "Help after you get home" in the Departure bottlenecks doc.
 
-**The rehabilitation loan**, for a returnee starting any lawful business <sup>[30](#o30)</sup>:
+**The rehabilitation loan**, for a returnee starting any lawful business <sup>[32](#o32)</sup>:
 - **Amount and security:** up to Tk 50 lakh; no collateral up to Tk 3 lakh, collateral above Tk 3 to 5 lakh, and a registered mortgage on immovable property above Tk 5 lakh.
 - **Terms:** 9% simple interest, up to 10 years; fees of 0.50% for processing and 0.50% for documentation, each at most Tk 15,000, and no service charge.
 - **Where and how fast:** apply at the PKB branch in the area of the business, on the bank's free form; the bank decides within 15 working days of a complete application.
 
-Bring three recent photos, the passport, an NID photocopy and a municipality or union parishad certificate of present and permanent address; an up-to-date trade licence (compulsory); details of the business with two years' income and expenditure; the lease or ownership papers of the business premises; a declaration of your own investment and of any other loans; copies of all papers on your return from abroad; and three signed MICR cheques from the business's account <sup>[30](#o30)</sup>. The guarantor, who can be anyone able to repay, such as a parent, sibling, spouse, close relative or a solvent person, gives two photos, an NID or passport copy, an address certificate and three cheques, and must have a clean CIB (credit bureau) report <sup>[30](#o30)</sup>.
+Bring three recent photos, the passport, an NID photocopy and a municipality or union parishad certificate of present and permanent address; an up-to-date trade licence (compulsory); details of the business with two years' income and expenditure; the lease or ownership papers of the business premises; a declaration of your own investment and of any other loans; copies of all papers on your return from abroad; and three signed MICR cheques from the business's account <sup>[32](#o32)</sup>. The guarantor, who can be anyone able to repay, such as a parent, sibling, spouse, close relative or a solvent person, gives two photos, an NID or passport copy, an address certificate and three cheques, and must have a clean CIB (credit bureau) report <sup>[32](#o32)</sup>.
 
-**For women returnees.** PKB's women's rehabilitation loan, for a woman who came home after harassment abroad and starts a business, carries 7% simple interest and no service charge, up to Tk 50 lakh, collateral-free up to Tk 3 lakh; it still needs a guarantor (a parent, spouse, sibling, close relative or a solvent, respected person) <sup>[31 (2024)](#o31)</sup>. PKB's managing director said in July 2024 that it lends to returnee women for self-employment at 4 to 7% interest <sup>[N2 (2024)](#n2)</sup>.
+**For women returnees.** PKB's women's rehabilitation loan, for a woman who came home after harassment abroad and starts a business, carries 7% simple interest and no service charge, up to Tk 50 lakh, collateral-free up to Tk 3 lakh; it still needs a guarantor (a parent, spouse, sibling, close relative or a solvent, respected person) <sup>[33 (2024)](#o33)</sup>. PKB's managing director said in July 2024 that it lends to returnee women for self-employment at 4 to 7% interest <sup>[N2 (2024)](#n2)</sup>.
 
-**Treatment for a returned sick or injured worker.** The worker or the family applies online at portal.wewb.gov.bd, under "চিকিৎসা সহায়তা" (Treatment aid), within one year of coming home <sup>[N89](#n89), [0:28](https://www.youtube.com/watch?v=TaQzWaiSqBc&t=28s), [24](#o24)</sup>. A committee with a doctor in it talks to the sick worker by video call <sup>[N89](#n89), [0:55](https://www.youtube.com/watch?v=TaQzWaiSqBc&t=55s)</sup>. The Welfare Board gives up to Tk 2 lakh to treat a worker who came home injured, sick, disabled or dying, if he or she left with BMET clearance or Board membership <sup>[32](#o32)</sup>. Apply to the Board's director general within one year of return, with the medical reports and prescriptions, a bank statement, a copy of the passport's arrival stamp and the passport copy; a committee sees the worker on a WhatsApp video call before the director general approves <sup>[32](#o32)</sup>.
+**Treatment for a returned sick or injured worker.** The worker or the family applies online at portal.wewb.gov.bd, under "চিকিৎসা সহায়তা" (Treatment aid), within one year of coming home <sup>[N89](#n89), [0:28](https://www.youtube.com/watch?v=TaQzWaiSqBc&t=28s), [26](#o26)</sup>. A committee with a doctor in it talks to the sick worker by video call <sup>[N89](#n89), [0:55](https://www.youtube.com/watch?v=TaQzWaiSqBc&t=55s)</sup>. The Welfare Board gives up to Tk 2 lakh to treat a worker who came home injured, sick, disabled or dying, if he or she left with BMET clearance or Board membership <sup>[34](#o34)</sup>. Apply to the Board's director general within one year of return, with the medical reports and prescriptions, a bank statement, a copy of the passport's arrival stamp and the passport copy; a committee sees the worker on a WhatsApp video call before the director general approves <sup>[34](#o34)</sup>.
 
-**Legal help at home.** A migrant or the family who needs legal help in Bangladesh applies to the Probashi Kallyan branch of the deputy commissioner's office, to the DEMO (district employment and manpower office) or directly to the Welfare Board; the Board writes to the local administration or the embassy to act and tells the applicant <sup>[33](#o33)</sup>. In November 2024 Boishommobirodhi Probashi Andolon asked for jobs for returnees, enough interest-free PKB loans for those who want to start a business, compensation for workers cheated by brokers, and a pension for Middle East workers who retire and come home <sup>[N58 (2024)](#n58)</sup>.
+**Legal help at home.** A migrant or the family who needs legal help in Bangladesh applies to the Probashi Kallyan branch of the deputy commissioner's office, to the DEMO (district employment and manpower office) or directly to the Welfare Board; the Board writes to the local administration or the embassy to act and tells the applicant <sup>[35](#o35)</sup>. In November 2024 Boishommobirodhi Probashi Andolon asked for jobs for returnees, enough interest-free PKB loans for those who want to start a business, compensation for workers cheated by brokers, and a pension for Middle East workers who retire and come home <sup>[N58 (2024)](#n58)</sup>.
 
 <a id="government-and-brac-reintegration-projects"></a>
 
@@ -1062,7 +1073,7 @@ RAISE (Recovery and Advancement of Informal Sector Employment), the government's
 > **Need to know**
 > - Has RAISE been extended or followed by a new project after June 2026, and where does a returnee register now <sup>[6](#o6), [N20](#n20)</sup>?
 
-**Prottasha.** Prottasha II is a four-year project funded by the European Union and co-financed by BRAC; IOM worked with BRAC in its first phase and gives policy support in the second <sup>[N90](#n90), [N21](#n21)</sup>. BRAC describes help at the airport for vulnerable returnees, psychosocial counselling, skills training, material help to start a livelihood and referrals; by 30 September 2025 it had given airport help to 4,242 returnees, counselling to 1,159, skills training to 3,707 and material help to 3,091 <sup>[N90](#n90), [N91](#n91)</sup>. Separately from Prottasha, a Bangladeshi returned from the United Kingdom under the UK Home Office's Returns Reintegration Programme gets help through BRAC, the programme's partner in Bangladesh, if he or she contacts BRAC within 3 months of return: BRAC Centre, 75 Mohakhali, Dhaka-1212, Sunday to Thursday 9 am to 5 pm, +8801964964292 or +8801329742981; the help lasts up to 12 months <sup>[34](#o34)</sup>. Two returnees told a Prottasha event in May 2026 what it gave them:
+**Prottasha.** Prottasha II is a four-year project funded by the European Union and co-financed by BRAC; IOM worked with BRAC in its first phase and gives policy support in the second <sup>[N90](#n90), [N21](#n21)</sup>. BRAC describes help at the airport for vulnerable returnees, psychosocial counselling, skills training, material help to start a livelihood and referrals; by 30 September 2025 it had given airport help to 4,242 returnees, counselling to 1,159, skills training to 3,707 and material help to 3,091 <sup>[N90](#n90), [N91](#n91)</sup>. Separately from Prottasha, a Bangladeshi returned from the United Kingdom under the UK Home Office's Returns Reintegration Programme gets help through BRAC, the programme's partner in Bangladesh, if he or she contacts BRAC within 3 months of return: BRAC Centre, 75 Mohakhali, Dhaka-1212, Sunday to Thursday 9 am to 5 pm, +8801964964292 or +8801329742981; the help lasts up to 12 months <sup>[36](#o36)</sup>. Two returnees told a Prottasha event in May 2026 what it gave them:
 - **Selina Begum, Tangail, back empty-handed from Cyprus:** a scooter bought with BRAC's help, which she uses to supply tea across her thana <sup>[N21](#n21)</sup>.
 - **Sohel Rana, Tangail, back from Italy unable even to walk:** a grocery shop set up with Prottasha's help <sup>[N21](#n21)</sup>.
 
@@ -1136,14 +1147,14 @@ The Welfare Board's help is not government money but migrants' own: the fees wor
 
 It was also said there that during the interim government's term the Board had given Tk 273 crore 81 lakh in various help to 12,158 people <sup>[N10](#n10)</sup>.
 
-The Board's own accounts for 2023-24, in its annual report for that year, show where the money comes from and goes <sup>[35 (2024)](#o35)</sup>:
+The Board's own accounts for 2023-24, in its annual report for that year, show where the money comes from and goes <sup>[37 (2024)](#o37)</sup>:
 - **In:** Tk 444 crore in welfare fees paid by departing workers, Tk 121 crore for workers' insurance, Tk 129 crore from 42 missions abroad and Tk 90 crore in interest on fixed deposits.
 - **Out, to migrants and families:** Tk 128 crore in grants to families of workers who died, Tk 121 crore on departing workers' insurance, Tk 18 crore on body transport and burial, Tk 13.6 crore on scholarships, Tk 5.7 crore on treatment for sick and injured workers and Tk 1 crore for disabled children.
 
 In June 2025 Nahid Islam, convener of the National Citizen Party (NCP), condemned the halving of the Ministry of Expatriates' Welfare's budget in the budget the interim government announced <sup>[N97](#n97)</sup>.
 
 > **Need to know**
-> - Has the Welfare Board published an annual report or accounts for 2024-25 or 2025-26, and what did it collect in welfare fees and spend on migrants and families <sup>[35 (2024)](#o35)</sup>?
+> - Has the Welfare Board published an annual report or accounts for 2024-25 or 2025-26, and what did it collect in welfare fees and spend on migrants and families <sup>[37 (2024)](#o37)</sup>?
 
 <a id="women-workers"></a>
 
@@ -1160,7 +1171,7 @@ In May 2024 CWCS asked the government for services that did not then exist <sup>
 - free legal help, through the government's legal aid service, for women who suffered sexual exploitation, abuse, forced labour or trafficking;
 - migrant service centres at people's doorsteps, and a separate database of returnee women.
 
-PKB's loans for returnee women, which need a guarantor: see PKB loans to restart <sup>[31 (2024)](#o31)</sup>. The airport payment to women back after abuse and PKB's eased conditions for returnee women: see "What help is there when I come back?" in the Frequently asked questions about going abroad doc.
+PKB's loans for returnee women, which need a guarantor: see PKB loans to restart <sup>[33 (2024)](#o33)</sup>. The airport payment to women back after abuse and PKB's eased conditions for returnee women: see "What help is there when I come back?" in the Frequently asked questions about going abroad doc.
 
 Selim Reza, coordinator of North South University's Centre for Migration Studies, wrote in August 2026 that returnee women's skills are not assessed, their chances of starting a business are limited, rehabilitation is weak and mental health care is almost absent <sup>[N98](#n98)</sup>. Fewer women are going: 1,05,466 in 2022, 76,108 in 2023, 61,158 in 2024 and 61,977 in 2025, about 41% below 2022, by his count <sup>[N98](#n98)</sup>.
 
@@ -1183,35 +1194,37 @@ At a roundtable on 5 May 2026, the ILO's senior national programme manager, Rahn
 4. <a id="o4"></a>Wage Earners' Welfare Board, 9 Jun 2026. [প্রবাসী কল্যাণ ডেস্কের সহায়তাসমূহ (Services of the Probashi Kallyan desk)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 24 Nov 2026.
 5. <a id="o5"></a>Ministry of Expatriates' Welfare and Overseas Employment, 12 Nov 2026. [প্রেস রিলিজ (প্রবাসী কার্ড) (Press release: Probashi card)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/10/4d37a59d-8f59-457d-94ce-6571eac7c000.pdf). Accessed 24 Nov 2026.
 6. <a id="o6"></a>Wage Earners' Welfare Board, 11 Mar 2026. [চলমান প্রকল্পসমূহ (Ongoing projects)](https://wewb.gov.bd/pages/static-pages/6922df5c933eb65569e217af). Accessed 24 Nov 2026.
-7. <a id="o7"></a>Bureau of Manpower, Employment and Training (BMET). [Courses at each training centre, people admitted and people working abroad, July 2022 to June 2025 (PDF)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/353ffc1cda3b4426874ce7ef3ab69e4a.pdf). Accessed 17 Dec 2026. Undated: possibly outdated.
-8. <a id="o8"></a>Bureau of Manpower, Employment and Training (BMET), 10 Sep 2026. [List of the 64 district employment and manpower offices (PDF)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/d7fb5c62-ff62-4ff6-97d2-382edbd67ff9.pdf). Accessed 17 Dec 2026.
-9. <a id="o9"></a>BMET, 11 Oct 2026. [প্রশিক্ষণ প্রতিষ্ঠানসমূহের কর্মকর্তাদের নাম, ঠিকানা, ফোন ও ইমেইল (BMET training institutes: principals and contacts)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/9/a70f44bf-0e3a-4ecb-bdf2-f0ddee3d5026.pdf). Accessed 24 Nov 2026.
-10. <a id="o10"></a>Probashi Kallyan Bank, Sep 2026. [সেবা প্রদান প্রতিশ্রুতি (Citizen's Charter)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pkb/2026/8/1bb6bf6a-6525-4239-8bef-8c54e36d06bf.pdf). Accessed 24 Nov 2026.
-11. <a id="o11"></a>MyGov (Government of Bangladesh). [অভিবাসন ঋণ (প্রবাসী কল্যাণ ব্যাংক) (Migration loan, Probashi Kallyan Bank)](https://www.mygov.bd/services/info?id=BDGS-1726556874). Accessed 24 Nov 2026. Undated: possibly outdated.
-12. <a id="o12"></a>BMET. [প্রবাসী কল্যাণ ডেস্কসমূহের কর্মকর্তাদের নাম, পদবী, ঠিকানা ও ফোন (Probashi Kallyan desks: officers and contacts)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/c8dc219c0cbe498aa13777d7b3d4c1fc.pdf). Accessed 24 Nov 2026. Undated: possibly outdated.
-13. <a id="o13"></a>Wage Earners' Welfare Board, 9 Jun 2026. [প্রবাসী লাউঞ্জ সেবা (Probashi lounge service)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 24 Nov 2026.
-14. <a id="o14"></a>Wage Earners' Welfare Board, 29 Jan 2026. [ওয়েজ আর্নার্স সেন্টার (Wage Earners' Centre)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 24 Nov 2026.
-15. <a id="o15"></a>Wage Earners' Welfare Board, 24 Feb 2026. [প্রবাসী কল সেন্টার (Probashi call centre)](https://wewb.gov.bd/pages/static-pages/6922db7d933eb65569e0a5ea). Accessed 24 Nov 2026.
-16. <a id="o16"></a>Wage Earners' Welfare Board, 7 Oct 2026. [সদস্যপদ নিবন্ধন (Membership registration)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 24 Nov 2026.
-17. <a id="o17"></a>Wage Earners' Welfare Board, 6 Oct 2025. [List of labour welfare wings and officers in Bangladesh missions abroad](https://wewb.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0). Accessed 17 Dec 2026. Possibly outdated.
-18. <a id="o18"></a>Bangladesh Open University. [International Academic Program Wing (IAPW): About](https://www.bou.ac.bd/public/index.php/IAPW/About). Accessed 24 Nov 2026. Undated: possibly outdated.
-19. <a id="o19"></a>Wage Earners' Welfare Board, 7 Oct 2026. [প্রবাসে মৃত্যুবরণকারী কর্মীর মৃতদেহ দেশে আনয়নে সহায়তা (Help bringing home the body of a worker who died abroad)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 24 Nov 2026.
-20. <a id="o20"></a>Ministry of Expatriates' Welfare and Overseas Employment, Sep 2026. [সেবা প্রদান প্রতিশ্রুতি (Citizen's Charter)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 24 Nov 2026.
-21. <a id="o21"></a>Wage Earners' Welfare Board, 7 Oct 2026. [মৃতদেহ পরিবহন ও দাফন খরচ (Body transport and burial costs)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 24 Nov 2026.
-22. <a id="o22"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আর্থিক অনুদান (Financial grant)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 24 Nov 2026.
-23. <a id="o23"></a>Wage Earners' Welfare Board, 7 Oct 2026. [মৃত্যুজনিত ক্ষতিপূরণ (Death compensation)](https://wewb.gov.bd/pages/static-pages/6922df5a933eb65569e2165e). Accessed 24 Nov 2026.
-24. <a id="o24"></a>Wage Earners' Welfare Board, 17 Dec 2026. [WEWB portal: online applications and services](https://portal.wewb.gov.bd/). Accessed 17 Dec 2026.
-25. <a id="o25"></a>Wage Earners' Welfare Board, 8 Oct 2026. [এসএসসি/সমমান-২০২৬, এইচএসসি/সমমান-২০২৫ ও ডিপ্লোমা-ইন-ইঞ্জিনিয়ারিং-২০২৫ ক্যাটাগরিতে শিক্ষাবৃত্তির আবেদন আহ্বান (2026 scholarship call)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/9/b7c493e5-87ee-4740-9894-15a0dd96e5ec.pdf). Accessed 24 Nov 2026.
-26. <a id="o26"></a>Wage Earners' Welfare Board, 16 Mar 2026. [শিক্ষাবৃত্তির চূড়ান্তভাবে নির্বাচিত তালিকা (Final scholarship lists, HSC 2024, SSC 2025, Diploma 2024)](https://wewb.gov.bd/pages/notices/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%9A%E0%A7%82%E0%A7%9C%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%8F%E0%A6%87%E0%A6%9A%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%8F%E0%A6%B8-%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%A1%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%87%E0%A6%A8-%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-efil4v-69b7be5b6a84b38c59091e03). Accessed 24 Nov 2026.
-27. <a id="o27"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Allowance for migrants' disabled children](https://wewb.gov.bd/pages/static-pages/6922dfaa933eb65569e23567). Accessed 17 Dec 2026.
-28. <a id="o28"></a>Wage Earners' Welfare Board, 26 Jan 2026. [নির্বাচিত প্রবাসী কর্মীর প্রতিবন্ধী সন্তানদের প্রতিবন্ধী ভাতা - ২০২৫ (Disability allowance 2025, selected children)](https://wewb.gov.bd/pages/notices/%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%80-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%80-%E0%A6%AD%E0%A6%BE%E0%A6%A4%E0%A6%BE-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB-twcgx0-697734150243b752c3c349e9). Accessed 24 Nov 2026.
-29. <a id="o29"></a>Wage Earners' Welfare Board, 26 Jan 2026. [Disability Allowance for the Children with Disabilities of Selected Expatriate Workers – 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/2/29c32b70-5730-419b-b54e-eeef8bfdfec4.pdf). Accessed 24 Nov 2026.
-30. <a id="o30"></a>Probashi Kallyan Bank, 23 Sep 2026. [পুনর্বাসন ঋণ (Rehabilitation loan)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 24 Nov 2026.
-31. <a id="o31"></a>Probashi Kallyan Bank, 21 Nov 2024. [নারী পুনর্বাসন ঋণ (Women's rehabilitation loan)](https://pkb.gov.bd/pages/static-pages/6922dbb6933eb65569e0c09e). Accessed 24 Nov 2026. Possibly outdated.
-32. <a id="o32"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আহত/অসুস্থ কর্মীদের আর্থিক সাহায্য প্রদান (Financial help for injured or sick workers)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 24 Nov 2026.
-33. <a id="o33"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আইনগত সহায়তা (Legal help)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 24 Nov 2026.
-34. <a id="o34"></a>UK Home Office, May 2026. [Returning to Bangladesh (Home Office Returns Reintegration Programme)](https://assets.publishing.service.gov.uk/media/6a9eceaff36e1f225ecb7e92/HORRP_Bangladesh_-_v1.0_May_26.pdf). Accessed 24 Nov 2026.
-35. <a id="o35"></a>Wage Earners' Welfare Board, 10 Sep 2024. [বার্ষিক প্রতিবেদন ২০২৩-২০২৪ (Annual report 2023-24)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 24 Nov 2026. Possibly outdated.
+7. <a id="o7"></a>Bangladesh Legal Aid Directorate, 29 Oct 2026. [Citizen charter of the district legal aid offices, 29 October 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nlaso/2026/10/23b468ad-1800-4ca0-ba89-7cc7ed821c53.pdf). Accessed 17 Dec 2026.
+8. <a id="o8"></a>Bangladesh Legal Aid Directorate, 23 Apr 2026. [Legal Aid Policy 2014, as amended on 23 April 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nlaso/2026/4/7325ef08-65d6-4487-91aa-9c9ab189afff.pdf). Accessed 17 Dec 2026.
+9. <a id="o9"></a>Bureau of Manpower, Employment and Training (BMET). [Courses at each training centre, people admitted and people working abroad, July 2022 to June 2025 (PDF)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/353ffc1cda3b4426874ce7ef3ab69e4a.pdf). Accessed 17 Dec 2026. Undated: possibly outdated.
+10. <a id="o10"></a>Bureau of Manpower, Employment and Training (BMET), 10 Sep 2026. [List of the 64 district employment and manpower offices (PDF)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/8/d7fb5c62-ff62-4ff6-97d2-382edbd67ff9.pdf). Accessed 17 Dec 2026.
+11. <a id="o11"></a>BMET, 11 Oct 2026. [প্রশিক্ষণ প্রতিষ্ঠানসমূহের কর্মকর্তাদের নাম, ঠিকানা, ফোন ও ইমেইল (BMET training institutes: principals and contacts)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2026/9/a70f44bf-0e3a-4ecb-bdf2-f0ddee3d5026.pdf). Accessed 24 Nov 2026.
+12. <a id="o12"></a>Probashi Kallyan Bank, Sep 2026. [সেবা প্রদান প্রতিশ্রুতি (Citizen's Charter)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-pkb/2026/8/1bb6bf6a-6525-4239-8bef-8c54e36d06bf.pdf). Accessed 24 Nov 2026.
+13. <a id="o13"></a>MyGov (Government of Bangladesh). [অভিবাসন ঋণ (প্রবাসী কল্যাণ ব্যাংক) (Migration loan, Probashi Kallyan Bank)](https://www.mygov.bd/services/info?id=BDGS-1726556874). Accessed 24 Nov 2026. Undated: possibly outdated.
+14. <a id="o14"></a>BMET. [প্রবাসী কল্যাণ ডেস্কসমূহের কর্মকর্তাদের নাম, পদবী, ঠিকানা ও ফোন (Probashi Kallyan desks: officers and contacts)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bmet/2024/12/c8dc219c0cbe498aa13777d7b3d4c1fc.pdf). Accessed 24 Nov 2026. Undated: possibly outdated.
+15. <a id="o15"></a>Wage Earners' Welfare Board, 9 Jun 2026. [প্রবাসী লাউঞ্জ সেবা (Probashi lounge service)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 24 Nov 2026.
+16. <a id="o16"></a>Wage Earners' Welfare Board, 29 Jan 2026. [ওয়েজ আর্নার্স সেন্টার (Wage Earners' Centre)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 24 Nov 2026.
+17. <a id="o17"></a>Wage Earners' Welfare Board, 24 Feb 2026. [প্রবাসী কল সেন্টার (Probashi call centre)](https://wewb.gov.bd/pages/static-pages/6922db7d933eb65569e0a5ea). Accessed 24 Nov 2026.
+18. <a id="o18"></a>Wage Earners' Welfare Board, 7 Oct 2026. [সদস্যপদ নিবন্ধন (Membership registration)](https://wewb.gov.bd/pages/static-pages/6922decd933eb65569e1d77d). Accessed 24 Nov 2026.
+19. <a id="o19"></a>Wage Earners' Welfare Board, 6 Oct 2025. [List of labour welfare wings and officers in Bangladesh missions abroad](https://wewb.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0). Accessed 17 Dec 2026. Possibly outdated.
+20. <a id="o20"></a>Bangladesh Open University. [International Academic Program Wing (IAPW): About](https://www.bou.ac.bd/public/index.php/IAPW/About). Accessed 24 Nov 2026. Undated: possibly outdated.
+21. <a id="o21"></a>Wage Earners' Welfare Board, 7 Oct 2026. [প্রবাসে মৃত্যুবরণকারী কর্মীর মৃতদেহ দেশে আনয়নে সহায়তা (Help bringing home the body of a worker who died abroad)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 24 Nov 2026.
+22. <a id="o22"></a>Ministry of Expatriates' Welfare and Overseas Employment, Sep 2026. [সেবা প্রদান প্রতিশ্রুতি (Citizen's Charter)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/31a84167-1243-425e-b460-b8b3da81009e.pdf). Accessed 24 Nov 2026.
+23. <a id="o23"></a>Wage Earners' Welfare Board, 7 Oct 2026. [মৃতদেহ পরিবহন ও দাফন খরচ (Body transport and burial costs)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 24 Nov 2026.
+24. <a id="o24"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আর্থিক অনুদান (Financial grant)](https://wewb.gov.bd/pages/static-pages/6922e14b933eb65569e2b5d5). Accessed 24 Nov 2026.
+25. <a id="o25"></a>Wage Earners' Welfare Board, 7 Oct 2026. [মৃত্যুজনিত ক্ষতিপূরণ (Death compensation)](https://wewb.gov.bd/pages/static-pages/6922df5a933eb65569e2165e). Accessed 24 Nov 2026.
+26. <a id="o26"></a>Wage Earners' Welfare Board, 17 Dec 2026. [WEWB portal: online applications and services](https://portal.wewb.gov.bd/). Accessed 17 Dec 2026.
+27. <a id="o27"></a>Wage Earners' Welfare Board, 8 Oct 2026. [এসএসসি/সমমান-২০২৬, এইচএসসি/সমমান-২০২৫ ও ডিপ্লোমা-ইন-ইঞ্জিনিয়ারিং-২০২৫ ক্যাটাগরিতে শিক্ষাবৃত্তির আবেদন আহ্বান (2026 scholarship call)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/9/b7c493e5-87ee-4740-9894-15a0dd96e5ec.pdf). Accessed 24 Nov 2026.
+28. <a id="o28"></a>Wage Earners' Welfare Board, 16 Mar 2026. [শিক্ষাবৃত্তির চূড়ান্তভাবে নির্বাচিত তালিকা (Final scholarship lists, HSC 2024, SSC 2025, Diploma 2024)](https://wewb.gov.bd/pages/notices/%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%9A%E0%A7%82%E0%A7%9C%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A6%8F%E0%A6%87%E0%A6%9A%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%8F%E0%A6%B8-%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB-%E0%A6%8F%E0%A6%AC%E0%A6%82-%E0%A6%A1%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A7%8B%E0%A6%AE%E0%A6%BE-%E0%A6%87%E0%A6%A8-%E0%A6%87%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%82-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA-efil4v-69b7be5b6a84b38c59091e03). Accessed 24 Nov 2026.
+29. <a id="o29"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Allowance for migrants' disabled children](https://wewb.gov.bd/pages/static-pages/6922dfaa933eb65569e23567). Accessed 17 Dec 2026.
+30. <a id="o30"></a>Wage Earners' Welfare Board, 26 Jan 2026. [নির্বাচিত প্রবাসী কর্মীর প্রতিবন্ধী সন্তানদের প্রতিবন্ধী ভাতা - ২০২৫ (Disability allowance 2025, selected children)](https://wewb.gov.bd/pages/notices/%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%BF%E0%A6%A4-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%80-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%80-%E0%A6%B8%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%80-%E0%A6%AD%E0%A6%BE%E0%A6%A4%E0%A6%BE-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AB-twcgx0-697734150243b752c3c349e9). Accessed 24 Nov 2026.
+31. <a id="o31"></a>Wage Earners' Welfare Board, 26 Jan 2026. [Disability Allowance for the Children with Disabilities of Selected Expatriate Workers – 2025](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2026/2/29c32b70-5730-419b-b54e-eeef8bfdfec4.pdf). Accessed 24 Nov 2026.
+32. <a id="o32"></a>Probashi Kallyan Bank, 23 Sep 2026. [পুনর্বাসন ঋণ (Rehabilitation loan)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 24 Nov 2026.
+33. <a id="o33"></a>Probashi Kallyan Bank, 21 Nov 2024. [নারী পুনর্বাসন ঋণ (Women's rehabilitation loan)](https://pkb.gov.bd/pages/static-pages/6922dbb6933eb65569e0c09e). Accessed 24 Nov 2026. Possibly outdated.
+34. <a id="o34"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আহত/অসুস্থ কর্মীদের আর্থিক সাহায্য প্রদান (Financial help for injured or sick workers)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 24 Nov 2026.
+35. <a id="o35"></a>Wage Earners' Welfare Board, 7 Oct 2026. [আইনগত সহায়তা (Legal help)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 24 Nov 2026.
+36. <a id="o36"></a>UK Home Office, May 2026. [Returning to Bangladesh (Home Office Returns Reintegration Programme)](https://assets.publishing.service.gov.uk/media/6a9eceaff36e1f225ecb7e92/HORRP_Bangladesh_-_v1.0_May_26.pdf). Accessed 24 Nov 2026.
+37. <a id="o37"></a>Wage Earners' Welfare Board, 10 Sep 2024. [বার্ষিক প্রতিবেদন ২০২৩-২০২৪ (Annual report 2023-24)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 24 Nov 2026. Possibly outdated.
 
 <a id="needs-an-official-source"></a>
 

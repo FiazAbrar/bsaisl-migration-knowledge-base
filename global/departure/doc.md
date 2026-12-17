@@ -324,6 +324,14 @@ Special Branch figures, as reported by Bonik Barta [D0028, D0029, D0030]:
 
 In 2021 Dhaka Post found travel agencies charging Tk 30,000 for an "airport contract" for visit-visa trips to Dubai, saying the money went to immigration police [D0083]. Travellers given an "offload" stamp were told to pay more, such as Tk 45,000 to immigration police through the agency, and one who paid a broker Tk 1.65 lakh was waved through when an officer said "cut his offload" [D0084, D0085]. In 2026 a Home Ministry additional secretary said some complaints of people paying police to get through, or being unjustly stopped, are true [D0036]. In a case the US Embassy in Dhaka filed in February 2024, an accused broker, Ashraful Alam Bhuiyan, admitted that an immigration officer at Shahjalal airport helps him with trafficking for money (see "Forged documents and impersonation" in the Illegal routes doc) [AA0056, LB0003].
 
+- October 2020: travel agencies in Bangladesh asked Tk 1.7 to 2 lakh for a Dubai visit visa with the contract, says Akter Hossain, a Bangladeshi in the UAE, on his channel [SC0004].
+- February 2021: a traveller from Chattogram going to Dubai paid Tk 80,000 and was stopped at Chattogram airport. He paid again, Tk 1.25 lakh this time, and travelled (Dhaka Post) [SC0001, SC0002, SC0014]. So he paid twice for one journey, over Tk 2 lakh.
+- February 2021: another man going to Dubai had all his papers in order. He was stopped, paid Tk 30,000, and travelled (Dhaka Post) [SC0013].
+- July 2022: an arrested member of a fake-visa ring spoke of Tk 5 lakh for Dhaka airport (Jamuna TV) [SC0009]. Police said they would look into whether airport staff were involved [SC0010].
+- October 2023: an agency took Tk 52,000 from a man to lift an offload, and it wasn't lifted, says a Bangladeshi in the Philippines who runs the channel Pinoy Bangla Vlog and knows him [SC0007].
+- July 2026: the owner of "Trust and Network", a firm with no licence, told Channel 24 that it sends workers to Europe this way [SC0011, SC0015]. A man from Madaripur had paid it Tk 15 lakh for Belarus. He reached the airport at dawn for his flight. The channel says that he was kept there all day; then nobody was at the office either [SC0016, SC0012, SC0017].
+The agency has an excuse ready: "The officer isn't on duty today" [SC0005]. Two people wrote to the Pinoy Bangla vlogger that this happened to them. They were offloaded, and the money was gone [SC0006]. He believes that the agency keeps half of it anyway [SC0008]. In 2021 police headquarters said that there was very little room for such things, and that a specific complaint would be investigated [SC0003].
+
 ### Your rights
 
 - The Constitution guarantees equality, non-discrimination by sex, protection of law, personal liberty and freedom of movement (Articles 27, 28, 31, 32 and 36); the three women's writ rests on these [D0048].

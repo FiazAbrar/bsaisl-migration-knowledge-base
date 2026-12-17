@@ -1080,6 +1080,8 @@ These times are the fastest possible, not promises; delays raise the price (see 
 
 #### If an agency or broker takes your money
 
+What to do today, this week and this month, with the court deadlines: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc.
+
 **Expect slow, partial recovery.** BMET cases take 4 months to a year, and in August 2023 the average award was about Tk 74,000 against Tk 3.5 to 5 lakh paid; workers with full documents get more back [A0073, A0076, A0077]. Keep proof of every payment from the start (Step 1, "Before paying") [W0028, B0003].
 
 **If it doesn't send you, or sends you to a different job:**
@@ -1139,6 +1141,8 @@ These times are the fastest possible, not promises; delays raise the price (see 
 
    - Free legal advice: the government legal aid helpline, 16699 (+8809612316699 from abroad), run by NLASO (National Legal Aid Services Organization), which has a legal aid office in each district [G0050, G0051, G0052].
    - A village court can order money owed under a contract, receipt or other document repaid, up to Tk 3 lakh [G0018].
+   - A village court can order money owed under a contract, receipt or other document repaid, up to Tk 3 lakh [G0018]. Apply to the chairman of the Union Parishad where it happened, within 60 days of the day the right to claim arose; to be safe, count from the day he should have sent you or paid you back [MR0001]. It can also hear a complaint of cheating of up to Tk 3 lakh, within 30 days of the day it happened [MR0001, MR0002]. The steps, and what is still open if you are late: see "The village court" and "If a deadline has passed" in the Dalal scams doc.
+   - Which case and which court to use against an agency or a broker: see "File a police case", "Sue for compensation" and "If his cheque bounces" in the Dalal scams doc.
    - Migrant NGOs such as WARBE (Welfare Association for the Rights of Bangladeshi Emigrants) and the Ovibashi Odhikar Forum settle some disputes by village mediation and pass agency cases to BMET [A0080]; WARBE does not take fraud by local sub-agents [G0019].
 
    > **Need to know**

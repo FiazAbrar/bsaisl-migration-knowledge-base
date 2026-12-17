@@ -247,11 +247,14 @@ One agency has outside evidence of fair recruitment: Bonanza Overseas (RL-0579) 
 
 ### The agency took my money and didn't send me. What can I do?
 
+Act this week, and don't pay anyone again. Most people get back only a part: in 2025 people made 4,900 complaints, and BMET settled 2,054 and recovered about Tk 48,000 for each one settled, while the men in one study had spent Tk 4.58 lakh each [MR0001, MR0002]. What to do today, this week and this month, what each road brings, and what to avoid: see "I paid and did not go, or found no job: what to do today, this week, this month" in the Dalal scams doc. In short:
+
 1. Write down who took the money, from whom, when and how much; a Ministry joint secretary said in 2025 that action follows when these are given [F0246].
 2. Apply to BMET's Director General with your proof at the workers' complaint cell; it is free and meant to be settled within 30 working days [F0247].
 3. Or send an application with proof, your address and the agency's RL number to the Ministry's enforcement branch, sasenforcement@probashi.gov.bd; action starts within 3 to 5 working days [F0062, F0063].
 4. Mobile courts give immediate remedies to people about to go and returned migrants, free, within 7 working days [F0064].
 5. If nothing happens, go up BMET's grievance ladder to the Ministry's Secretary and then the Cabinet Division's system at www.grs.gov.bd [F0065].
+6. Call the government's free legal aid line, 16699, before you go to the police or pay a lawyer. Advice and mediation are free for anyone [MR0003, MR0004].
 
 The full route is in the Qatar doc, Work visa: company worker, Scams, If the agency cheats you.
 
@@ -601,12 +604,14 @@ Yes, in Bangladesh sending money outside banking channels is a punishable offenc
 
 - Probash-Bondhu, WEWB's 24-hour call centre: 16135 free in Bangladesh, +8809610102030 from abroad [F0143].
 - The Ministry's Complaint Resolution Cell: minister.expat@gmail.com [F0144].
+- The government's legal aid line: 16699 free in Bangladesh, +8809612316699 from abroad, at the price of the call [MR0003].
 - The Bangladesh embassy's labour wing in your country (for example, in Saudi Arabia, 8001000125 free) [F0145].
 
-The labour wing's numbers are under Contacts in each country doc. On legal aid through the missions: 395 migrant workers, 11 of them women, received legal aid through Bangladesh missions abroad in the 2024-25 financial year, according to Wage Earners' Welfare Board data cited in a Prothom Alo column of 17 October 2026, and in September 2026 parliament was told legal-aid agreements had been made with 22 law firms in 13 countries [CQ0199, CQ0200]. The law minister, Md Asaduzzaman, said on 13 October 2026 that migrants facing harassment can call a hotline for initial legal help from the government, and that special courts for migrants' cases were being set up, with their launch at divisional level in process [GF0142, GF0143]. A complaint about an embassy official's hostile behaviour must be made in writing to be investigated, through the Foreign Ministry, the expatriates' welfare adviser said in December 2024 [GF0139].
+The labour wing's numbers are under Contacts in each country doc. On legal aid through the missions: 395 migrant workers, 11 of them women, received legal aid through Bangladesh missions abroad in the 2024-25 financial year, according to Wage Earners' Welfare Board data cited in a Prothom Alo column of 17 October 2026, and in September 2026 parliament was told legal-aid agreements had been made with 22 law firms in 13 countries [CQ0199, CQ0200]. The law minister, Md Asaduzzaman, said on 13 October 2026 that migrants facing harassment can call a hotline for initial legal help from the government, and that special courts for migrants' cases were being set up, with their launch at divisional level in process [GF0142, GF0143]. He said the help is given round the clock by the Legal Aid Directorate, whose line is above [MR0005]. A complaint about an embassy official's hostile behaviour must be made in writing to be investigated, through the Foreign Ministry, the expatriates' welfare adviser said in December 2024 [GF0139].
 
 > **Need to know**
 > - What is the number of the law ministry's legal-help hotline for migrants, and have the migrants' courts opened [GF0142, GF0143]?
+> - Have the migrants' courts opened? They were still a draft on 13 October 2026 [GF0143, MR0006].
 > - Are the Welfare Board's 22 law firms in 13 countries or 12 (see "Where victims and families get help" in the Illegal routes doc), and how does a worker ask for one [CQ0200, OA0200]?
 
 ## Women
