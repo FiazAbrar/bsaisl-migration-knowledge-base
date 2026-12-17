@@ -19,6 +19,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CUTOFF  # noqa: E402
 
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+# Said once under the references of a guide that quotes videos.
+VIDEO_NOTE = ("For a video, the time after the number, such as 4:08, opens the video at the moment the words are said.")
 NEWS_NOTE = ("These facts come only from news or third-party sources. Each needs an official source, "
              "or a reviewer's confirmation, before the Navigator uses it.")
 
@@ -77,7 +79,13 @@ def load_sources():
             errors.append(f"{key} has status {L[key]['status']} but source {stem} is not official")
         pd = S[stem]["page_date"]
         tag = f" ({pd[:4]})" if pd and pd != "undated" and int(pd[:4]) < 2025 else ""
-        return stem, official, tag, ref_line(stem)
+        # A video fact with a time (facts.py add --at) also links straight to that second.
+        at = re.search(r"youtube\.com/watch\?.*&t=(\d+)s$", L[key]["url"])
+        moment = None
+        if at:
+            h, rest = divmod(int(at.group(1)), 3600)
+            moment = (f"{h}:{rest // 60:02d}:{rest % 60:02d}" if h else f"{rest // 60}:{rest % 60:02d}", L[key]["url"])
+        return stem, official, tag, ref_line(stem), moment
 
     return r"[A-Z]{1,2}\d{4}", resolve
 
@@ -100,9 +108,14 @@ def main():
         nums, seen = [], set()
         for key in [x.strip() for x in m.group(1).split(",")]:
             r = resolve(key, errors)
-            if not r or r[0] in seen:
+            if not r:
                 continue
-            stem, official, tag, line = r
+            stem, official, tag, line, moment = r
+            time_link = f"[{moment[0]}]({moment[1]})" if moment else ""
+            if stem in seen:
+                if time_link and time_link not in nums:
+                    nums.append(time_link)
+                continue
             seen.add(stem)
             ref[stem] = line
             lst, a, pre = (om, "o", "") if official else (nm, "n", "N")
@@ -110,13 +123,15 @@ def main():
                 lst.append(stem)
             i = lst.index(stem) + 1
             nums.append(f"[{pre}{i}{tag}](#{a}{i})")
+            if time_link:
+                nums.append(time_link)
         return "\\[" + ", ".join(nums) + "\\]"
 
     cites = []
 
     def hold(m):
         r = rep(m)
-        cites.append(re.findall(r"\[([^\[\]]+)\]\((#[on]\d+)\)", r))
+        cites.append(re.findall(r"\[([^\[\]]+)\]\((#[on]\d+|https://[^\s()]+)\)", r))
         return f"\x00C{len(cites) - 1}\x00"
 
     body = re.sub(rf"\[({pat}(?:, ?{pat})*)\](?!\()", hold, text)
@@ -127,7 +142,7 @@ def main():
     refs = "\n## References\n\n### Official sources\n\n" + "".join(
         f"{i + 1}. []{{#o{i + 1}}}{ref[k]}\n" for i, k in enumerate(om))
     if nm:
-        refs += "\n### Needs an official source\n\n" + NEWS_NOTE + "\n\n" + "".join(
+        refs += "\n### Needs an official source\n\n" + NEWS_NOTE + "\n\n" + (VIDEO_NOTE + "\n\n" if "&t=" in str(cites) else "") + "".join(
             f"- []{{#n{i + 1}}}N{i + 1}. {ref[k]}\n" for i, k in enumerate(nm))
     s = body + refs
 
