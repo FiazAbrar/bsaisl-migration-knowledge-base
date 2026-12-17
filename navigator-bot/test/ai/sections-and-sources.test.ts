@@ -74,7 +74,9 @@ describe("opening a short lead-in section", () => {
       { section_ids: [visa] },
       { toolCallId: "t", messages: [], context: {} as never },
     )) as { section: string; subsections?: string }[];
-    expect(out.map((o) => o.section)).toEqual(["Work visa"]);
+    // The guide text, then the reminder on how to write, last so it is the last thing read.
+    expect(out.slice(0, -1).map((o) => o.section)).toEqual(["Work visa"]);
+    expect(Object.keys(out.at(-1) ?? {})).toEqual(["before_you_write"]);
     expect(out[0]?.subsections).toContain("Step 2: Medical");
     expect(session.ids).toEqual([visa]);
   });
@@ -113,9 +115,29 @@ describe("source line", () => {
     expect(withSourceNames(`উত্তর\n\n*সূত্র:* [${open}, 9999]`, kb, [])).toBe("উত্তর");
   });
 
-  it("leaves a source line written with names as it is", () => {
-    const text = "উত্তর\nসূত্র: BRAC সৌদি আরব গাইড › Background";
-    expect(withSourceNames(text, kb, [1])).toBe(text);
+  it("checks a line the model wrote with names: what it never opened is dropped", () => {
+    const open = idOf("saudi-arabia", "Background > Is it open now?");
+    const step = idOf("saudi-arabia", "Work visa > Step 1: Find a job");
+    const text =
+      "উত্তর\n\nসূত্র: BRAC সৌদি আরব গাইড › Background › Is it open now?; BRAC সৌদি আরব গাইড › Work visa › Step 1: Find a job";
+    expect(withSourceNames(text, kb, [step])).toBe(
+      "উত্তর\n\n*সূত্র:* BRAC সৌদি আরব গাইড › Work visa › Step 1: Find a job",
+    );
+    expect(withSourceNames(text, kb, [open, step])).toContain("Is it open now?; Work visa › Step 1");
+    expect(withSourceNames(text, kb, [])).toBe("উত্তর");
+    // The right heading under another guide's name is not that guide's section.
+    expect(withSourceNames("উত্তর\nসূত্র: BRAC ওমান গাইড › Is it open now?", kb, [open])).toBe("উত্তর");
+  });
+
+  it("keeps a country's summary, which is always in the prompt, and leaves other text alone", async () => {
+    const f = await makeKb({
+      "countries/oman/doc.md": "# Oman: guide\n\n## Background\n\n### In one minute\n\nOman is open.\n",
+    });
+    const own = await KnowledgeBase.build(f.dir);
+    const line = "*সূত্র:* BRAC ওমান গাইড › Background › In one minute";
+    expect(withSourceNames(`উত্তর\n${line}`, own, [])).toBe(`উত্তর\n${line}`);
+    expect(withSourceNames("সূত্র: জানা নেই", own, [])).toBe("সূত্র: জানা নেই");
+    await f.cleanup();
   });
 });
 
@@ -192,6 +214,7 @@ describe("AiAnswerer safeguards", () => {
     );
     expect(answer.text).toBe("সংক্ষেপে: গাইডে খরচের তথ্য আছে।");
     expect(prompts.at(-1)).toContain("cut off at the length limit");
+    expect(prompts.at(-1)).not.toContain("আর দালা");
   });
 
   it("keeps one moving cache point on the newest message, and every tool result, across the steps", async () => {
