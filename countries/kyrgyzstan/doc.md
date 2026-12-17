@@ -12,7 +12,7 @@ Kyrgyzstan took Bangladeshi workers in numbers only from 2023 to 2025: BMET clea
 
 ### Is it open now, and who can go?
 
-Closed in practice for workers going through BMET, as of 17 December 2026: BMET cleared 11 workers for Kyrgyzstan from 1 January to 16 December 2026, and none since April [YT0001, B0080, B0100]. A Bangladeshi in Bishkek said on 19 October that every kind of visa was closed to Bangladeshis, tourist visas too [YT0003]. Kyrgyzstan still issued Bangladeshis 3,872 work permits in 2026 to 1 October, but its Labour Ministry says their permits fell in 2026 while those of Chinese and Pakistani workers rose [N0035, N0038, N0036, N0037]. Bangladesh and Kyrgyzstan have no labour agreement; their governments only explored one in October 2026 [B0139].
+Closed in practice for workers going through BMET, as of 17 December 2026: BMET cleared 11 workers for Kyrgyzstan from 1 January to 16 December 2026, and none since April [YT0001, B0080, B0100]. The Bangladeshi in Bishkek who runs the channel Ami Bangladeshi said on 19 October that every kind of visa was closed to Bangladeshis, tourist visas too [YT0003]. Kyrgyzstan still issued Bangladeshis 3,872 work permits in 2026 to 1 October, but its Labour Ministry says their permits fell in 2026 while those of Chinese and Pakistani workers rose [N0035, N0038, N0036, N0037]. Bangladesh and Kyrgyzstan have no labour agreement; their governments only explored one in October 2026 [B0139].
 
 > **Need to know**
 > - Did Pakistan sign a labour-cooperation MoU with Kyrgyzstan in July 2025, as a Pakistani recruiting agency claims, and does it give Pakistani workers a government channel Bangladeshis lack?
@@ -217,18 +217,18 @@ The commonest outcomes reported are no job or no permit on arrival, pay far belo
 
 This comes from six YouTube videos on three channels, May 2024 to October 2026. Four people speak for themselves: two workers, a man in Bishkek who makes three of the videos, and one of ten men sent in 2024. They can't show how often things happen. Nobody who left Bangladesh in 2026 speaks.
 
-**Don't pay anyone for Kyrgyzstan now.** Bangladesh cleared 11 people from 1 January to 16 December 2026 [YT0001]. On 19 October the man in Bishkek said every kind of visa was closed to Bangladeshis, tourist visas too, with no date for opening [YT0003, YT0004]. Since officials of the two countries met, people in Bangladesh have been taking files and advances by saying it opens next month [YT0005].
+**Don't pay anyone for Kyrgyzstan now.** Bangladesh cleared 11 people from 1 January to 16 December 2026 [YT0001]. On 19 October the Bangladeshi in Bishkek who runs Ami Bangladeshi said every kind of visa was closed to Bangladeshis, tourist visas too, with no date for opening [YT0003, YT0004]. Since officials of the two countries met, people in Bangladesh have been taking files and advances by saying it opens next month [YT0005].
 
-**Why did it stop?** We don't know. We found no public order from either side. It may be the Kyrgyz side: Bangladeshi students say their visas stopped in July 2025, just before work clearances fell [N0094]. It may be Bangladesh: 180 stranded workers had to be flown home that September [U0004]. Or both. Kyrgyzstan still gave permits to 3,872 Bangladeshis in 2026, perhaps mostly people already there (see Status) [N0035]. The man in Bishkek says Kyrgyzstan wants a Bangladesh consulate to check each employer first [YT0007]. No other source we found says so.
+**Why did it stop?** We don't know. We found no public order from either side. It may be the Kyrgyz side: Bangladeshi students say their visas stopped in July 2025, just before work clearances fell [N0094]. It may be Bangladesh: 180 stranded workers had to be flown home that September [U0004]. Or both. Kyrgyzstan still gave permits to 3,872 Bangladeshis in 2026, perhaps mostly people already there (see Status) [N0035]. The man in Bishkek (Ami Bangladeshi, October 2026) says Kyrgyzstan wants a Bangladesh consulate to check each employer first [YT0007]. No other source we found says so.
 
 **What people found**
 
-- **Wages come late, or never.** One worker said in April 2026 that this is the main trouble. Pay due on the 1st comes on the 15th or 20th, sometimes half of it [YT0012, YT0014]. Some work two or three months and get little or nothing [YT0013]. He thinks 80 in 100 have this trouble. That is his guess, not a count. He says it is better not to come [YT0018].
-- **Some factories do pay.** Another worker has had a year in a garment factory. His pay comes by the 10th every month [YT0020]. He also offers to help people come, so weigh his good words with care.
+- **Wages come late, or never.** A Bangladeshi worker there told the channel Kg Safu 07 in April 2026 that this is the main trouble. Pay due on the 1st comes on the 15th or 20th, sometimes half of it [YT0012, YT0014]. Some work two or three months and get little or nothing [YT0013]. He thinks 80 in 100 have this trouble. That is his guess, not a count. He says it is better not to come [YT0018].
+- **Some factories do pay.** Another Bangladeshi worker has had a year in a garment factory (interviewed by Kg Safu 07, October 2026). His pay comes by the 10th every month [YT0020]. He also offers to help people come, so weigh his good words with care.
 - **The target is the trap.** You can sew 500 pieces and are told to do 700. The extra hours are not paid [YT0016].
-- **Another country, another job.** Ten young men were promised Malaysia and sent to Kyrgyzstan after two years, in 2024 [YT0024]. One had a garment visa and was put in a strawberry field. He says they were beaten when they asked for pay [YT0025, YT0026]. The ten slept in one container [YT0027].
+- **Another country, another job.** Ten young men were promised Malaysia and sent to Kyrgyzstan after two years, ATN News reported in May 2024 [YT0024]. One had a garment visa and was put in a strawberry field. He says they were beaten when they asked for pay [YT0025, YT0026]. The ten slept in one container [YT0027].
 
-**Pay.** Both workers, filmed by the same man, say a newcomer gets US$400 a month, about Tk 49,800 [YT0015, YT0021, G0002]. At a good factory that pays by the piece it is US$500 to 600 [YT0017]. The second video speaks of up to Tk 1 lakh a month from piece work at night, and then offers to help people come. We found nobody who says he earns it [YT0028]. Neither gives his hours. Another report had 11 hours a day, six days a week (see What the job pays). In some places you buy your own food [YT0019].
+**Pay.** Both workers, filmed by the same man, say a newcomer gets US$400 a month, about Tk 49,800 [YT0015, YT0021, G0002]. At a good factory that pays by the piece it is US$500 to 600 [YT0017]. The second video (October 2026) speaks of up to Tk 1 lakh a month from piece work at night, and then offers to help people come. We found nobody who says he earns it [YT0028]. Neither gives his hours. Another report had 11 hours a day, six days a week (see What the job pays). In some places you buy your own food [YT0019].
 
 **A worked sum, for people who went before it closed.** You paid Tk 5 lakh [N0113]. Interest at 24% a year is the most a microcredit NGO may charge.
 
@@ -244,9 +244,9 @@ This comes from six YouTube videos on three channels, May 2024 to October 2026. 
 - **Already without papers?** The fine-free month was July 2026. It is over, and we found no new one. In September a deputy foreign minister said 11,000 foreigners of all countries had left that way, and that about 500 to 600 remained and were being deported [YT0002]. Waiting makes it dearer, because the fee grows with time. The steps and the price are under Going home without valid papers.
 - **Heard of a new free month?** Two false dates went round in June before the true one [YT0010]. Ask the Kyrgyz foreign ministry's consular department on WhatsApp, +996 999 312 002, before you pay or travel [U0099].
 - **Held or beaten?** Get among people first. Call the Bangladesh Embassy in Tashkent's 24-hour line, +998 93 000 9780 (given in May 2024) [V0133], and the Ombudsman, 115, free [L0184]. Then see If an employer holds you or you are trafficked.
-- **Sending money?** The man in Bishkek says hundi is the commonest fraud among Bangladeshis there [YT0006]. Hundi is also illegal. Use a licensed company (see How to send).
+- **Sending money?** The man in Bishkek (Ami Bangladeshi, October 2026) says hundi is the commonest fraud among Bangladeshis there [YT0006]. Hundi is also illegal. Use a licensed company (see How to send).
 
-One of the two workers was renewing a one-year visa in October 2026 [YT0023]. So some of the 3,872 permits are renewals.
+The garment worker interviewed by Kg Safu 07 was renewing a one-year visa in October 2026 [YT0023]. So some of the 3,872 permits are renewals.
 
 ## Visas not open to Bangladeshis
 
@@ -472,7 +472,7 @@ There is no visa sticker to collect: the Unified Permit is itself the electronic
 **Check it is real:**
 
 1. **On the portal.** On [evisa.e-gov.kg](https://www.evisa.e-gov.kg/) open Services, then Check status, and enter the reference number: it shows the status of the application [W0043, V0091].
-2. **The QR code.** The permit carries a QR code that can be read [W0027].
+2. **The QR code.** The permit carries a QR code that can be read [W0027]. We don't know what the permit's own code opens. The code on a Kyrgyz e-visa opens a page on www.evisa.e-gov.kg with your photo, passport number and the company's name (Visa Point, August 2025) [EV0001, EV0002]. If yours opens any other site, ask the MFA (item 4) before you pay.
 3. **The details.** Your name and passport number, the employer, the type of work, the position and the period must match what you were promised; a permit from a different company is not the same job, and it cannot be moved to another employer [W0141, L0108].
 4. **Ask the MFA directly.** Visa Center hotline (WhatsApp): +996703428865; Consular Department 24-hour hotline: +996999312002; e-visa@mfa.gov.kg; 10 Togolok-Moldo Street, Bishkek; Monday to Friday, 9 am to 6 pm [W0046, W0047, W0045, W0048]. You can send this message [W0044, W0049]:
 
@@ -1051,7 +1051,7 @@ To apply at a Kyrgyz embassy instead (the ambassador in New Delhi is also accred
 > **Need to know**
 > - Does the e-Visa portal or its bank add a card or service charge on top of the 3,589 som consular fee for a 30-day single-entry e-visa?
 
-**Check it is real:** On evisa.e-gov.kg, Services, "Check status", enter your reference number [V0091]. At the border, show the same passport the visa was issued on: another passport does not let you cross [V0030].
+**Check it is real:** On evisa.e-gov.kg, Services, "Check status", enter your reference number [V0091]. Or scan the QR code on the e-visa, as Saiful Islam of Visa Point, a Bangladeshi visa channel, shows (August 2025). A real one opens www.evisa.e-gov.kg or evisa.e-gov.kg, and the next sign after ".kg" is a slash (/). If anything else stands between ".kg" and the slash, it is another site. You should see your photo, passport number and visa number [EV0001, EV0002]. If another site opens, or "not found", he says the visa is false [EV0003]. Then type the address yourself, www.evisa.e-gov.kg, and check the reference number under "Check status". Ask the Visa Center (see Contacts) before you pay or fly. At the border, show the same passport the visa was issued on: another passport does not let you cross [V0030].
 
 **If it fails:** The reasons for a refusal are not explained, and the fee is not refunded [V0025, V0026, V0082]. If the portal returns your application for corrections, open Services, "Check the status", enter the reference number, correct the lines marked in red and submit [V0087]; do it within 30 calendar days or the application is annulled [V0027]. If you chose the wrong visa category, ask for a refund within 15 working days of the last return of the application [V0028]. After a refusal you may apply again once your documents are in order [V0007]. The e-visa helpline is +996 703 428 865 or +996 999 312 002 [V0086].
 
@@ -1384,7 +1384,7 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 2. **Ask the employer for a work-accident report.** If it refuses, or you disagree with what it says, take it to court [L0071].
 3. **Claim compensation in court.** It covers lost earnings, extra costs, a one-off sum set by the Cabinet of Ministers for disability, and moral damage, and can't be refused entirely even if you were careless [L0057, L0059, L0058, L0070]. A Kushtia welder injured at work, without a contract, got no help from his employer, went four months unpaid, surrendered to the police and spent over three months in jail [U0015, L0177, L0175].
 4. **Too ill to travel alone?** A free emergency exit visa (type E) is issued on a medical opinion and a petition from the health authority [L0126, W0032].
-5. **Going home.** The Welfare Board's airport desks take sick returnees to hospital, with a free ambulance from Dhaka or Chattogram airport [B0016, B0047].
+5. **Going home.** The Welfare Board's airport desks take sick returnees to hospital, with the Board's ambulance from Dhaka or Chattogram airport [B0016, B0047]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 6. **Claim the treatment grant in Bangladesh.** The Welfare Board pays up to Tk 2 lakh for treatment to workers who come home disabled or critically ill, if they had BMET clearance or Board membership [L0149, L0150].
 
    You'll need [L0151]:
@@ -1412,7 +1412,7 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
    > - Which Kyrgyz office issues the death certificate for a foreigner, and how does a family arrange burial in Kyrgyzstan instead?
 
 2. **Claim from the employer.** The employer pays the family a funeral benefit, and the wages the worker had not received, within a week of the family giving it the documents [L0055, L0049, L0050]. For a death at work, his dependants get his average monthly earnings minus his own share, plus the Cabinet's one-off compensation; children under 18 count as dependants without proof [L0060, L0059, L0061].
-3. **At Dhaka airport,** the Welfare Board gives a Tk 35,000 cheque for transport and burial, against an heirs' certificate (warish sanad) from the Union Parishad chairman, mayor or councillor, and its ambulance carries the body free from Dhaka or Chattogram airport [L0145, L0146, B0047].
+3. **At Dhaka airport,** the Welfare Board gives a Tk 35,000 cheque for transport and burial, against an heirs' certificate (warish sanad) from the Union Parishad chairman, mayor or councillor, and its ambulance carries the body from Dhaka or Chattogram airport [L0145, L0146, B0047]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 4. **The Tk 3 lakh grant.** The Welfare Board pays the family Tk 3 lakh if the worker had BMET clearance or Board membership, and only if he died in the country he was cleared for, so a worker cleared for Kyrgyzstan who dies in Russia does not qualify [L0140, L0141].
 
    You'll need [L0142, L0143, L0144]:
@@ -1440,7 +1440,7 @@ In Kyrgyzstan the employer is liable for work injuries, and a claim for them goe
 
 ## Coming home
 
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports help with customs clearance and lost luggage, and take complaints from workers returning after abuse or fraud [B0045, B0046]. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: 01913631797; Sylhet: 01558277904 [B0048, B0017]. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers are taken to hospital, with a free ambulance from Dhaka or Chattogram airport [B0016, B0047].
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports help with customs clearance and lost luggage, and take complaints from workers returning after abuse or fraud [B0045, B0046]. Dhaka desk: +8802 8901040, 01404 413388; Chattogram: +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists); Sylhet: 01558277904 [B0048, B0017]. Women returning within a year after abuse or fraud get Tk 5,000, and sick or injured workers are taken to hospital, with the Board's ambulance from Dhaka or Chattogram airport [B0016, B0047]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 - **BRAC's help.** At Dhaka airport BRAC's Migration Programme gave the 180 Bangladeshis flown home from Bishkek on 10 September 2025 emergency money and help, with the Foreign Ministry, the Ministry of Expatriates' Welfare and the Civil Aviation Authority [U0008, U0004]. BRAC says stranded migrants can get help through its Migration Welfare Centre [L0176].
 - **A place to stay.** The Wage Earners' Centre near Shahjalal airport costs Tk 100 to enter and Tk 200 a night; book at wec.wewb.gov.bd [B0049]. The Probashi Lounge at Shahjalal airport gives free wifi and telephone and cheaper food to workers who show BMET clearance or Welfare Board membership [B0050].
 - **Legal help for your family in Bangladesh:** apply to the Welfare Board directly, or through the expatriate welfare branch of the Deputy Commissioner's office (the district administration) or your DEMO [B0051]. A complaint against the agency that sent you goes in writing, with evidence, to BMET's Director General; it is free and should be settled in 30 working days [B0018].
@@ -1514,7 +1514,7 @@ Bangladesh has no embassy in Kyrgyzstan; its Embassy in Tashkent, Uzbekistan, co
 - **BMET:** 89/2 Kakrail, Dhaka-1000; complaints against a recruiting agency in writing, with evidence, to the Director General, free, 30 working days [B0052, B0018]. Director (Emigration): +8802222222415, 01711-135901, diremi@bmet.gov.bd; Additional Director General (Employment): 02-48321949, 01720105492, adgemp@bmet.gov.bd [B0014].
 - **Ministry of Expatriates' Welfare and Overseas Employment:** Probashi Kallyan Bhaban, 71-72 Old Elephant Road, Dhaka-1000; grievance officer 02-41030224, 01712992086, adsadmin@probashi.gov.bd, 30 working days [B0053, B0055].
 - **Wage Earners' Welfare Board:** Probashi Kallyan Bhaban, 71-72 Eskaton Garden, Ramna, Dhaka [B0054].
-- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com [B0048, B0017].
+- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388; Chattogram +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists), pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com [B0048, B0017].
 - **PKB:** 16238, or +880 9677-787878 from abroad [B0042].
 - **Passport helpline, 24 hours:** 16445, or 09666716445 from abroad [B0030].
 - **Police clearance helpdesk,** Sunday to Thursday, 9 am to 5 pm: 01320001824, 01320001825, help.pcc@police.gov.bd [B0034].

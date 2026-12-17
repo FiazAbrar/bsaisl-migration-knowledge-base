@@ -13,9 +13,12 @@ Plain guides for people in Bangladesh who want to work or study abroad, for thos
 | I'm thinking about going. Which job, which country? | [Jobs abroad by what you can do](global/jobs/) |
 | Someone is offering me a visa | [Dalal scams](global/dalal-scams/) and [recruiting agencies](agencies/) |
 | I'm doing the paperwork: passport, medical, training, BMET card, airport | [Departure](global/departure/) |
-| I paid and I haven't gone | [Where to complain and get help](global/dalal-scams/) |
+| I'm a woman thinking of going, or already there | [For women going abroad to work](global/women/) |
+| I want to learn a trade first | [Skills and training](global/skills/) |
+| I paid and I haven't gone | [What to do today, this week and this month](global/dalal-scams/) |
 | I'm abroad and something is wrong | Your country's guide below, then [services for migrants and families](global/services/) |
-| I want to send money home | [Sending money home](global/money/) |
+| I need money for the journey, or want to send some home | [Money](global/money/) |
+| I'm thinking of coming home, or I'm back | [Coming home with something](global/coming-home/) |
 | I was offered a way without papers | [Illegal routes and how they end](global/illegal-routes/) |
 | I just have a question | [Frequently asked questions](global/faq/) |
 

@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSRF Token -->
+    <meta name="csrf-token" content="gvCh7CTRlNSU5j5wQ7Mp1wsvXjkcsRry297PNkTu">
+    <link rel="shortcut icon" href="/favicon.png" />
+    <title>Polizia di Stato - Prenotafacile</title>
+
+    <!-- Scripts -->
+    
+    <script nonce="ohkpnz4JfOebW582xkLMQg1zb">
+        window.lang = "it";
+        window.recaptcha_sitekey3="6LfVgLQZAAAAADObKkKFTH2EMT1BvZlLykmTdvIQ";
+        window.recaptcha_sitekey2="6Le0gLQZAAAAAHMeieuYQbLptKMbZUebImbV0Znt";
+        window.use_secureimage=false;
+        window.user=null;
+    </script>
+
+    <script src="/js/app.js?id=3dcb3eddce4a328a9027" nonce="ohkpnz4JfOebW582xkLMQg1zb" defer></script>
+
+    
+
+
+
+    <link href="https://prenotafacile.poliziadistato.it/css/app.css" rel="stylesheet">
+    <!--link href="/header/dist/css/bootstrap-italia-custom.min.css" rel="stylesheet">
+    <link href="/header/dist/css/main.css" rel="stylesheet"-->
+    <link type="text/css" rel="stylesheet" href="/css/spid-sp-access-button.min.css" />
+
+    <style nonce="ohkpnz4JfOebW582xkLMQg1zb" nonce="ohkpnz4JfOebW582xkLMQg1zb">
+        .no_underline {
+            text-decoration: none !important;
+        }
+
+        .top-blu {
+            background-color: #003183;
+        }
+
+        .nome-sito {
+            font-size: 2.5em;
+            font-weight: 600;
+            padding-top: 20px;
+        }
+
+        .sotto-sito {
+            color: #fff;
+        }
+
+        .uppercase input {
+            text-transform: uppercase;
+        }
+
+        .txt1 {
+            font-size: 20px;
+            vertical-align: middle;
+
+        }
+
+        .buttonTxt {
+            font-size: 16px;
+            vertical-align: middle;
+
+        }
+
+        .the-legend {
+            background-color: #021634;
+            color: white;
+            border-style: none;
+            border-width: 0;
+            font-size: 15px;
+            font-weight: bold;
+            /* line-height: 20px; */
+            margin-bottom: 0;
+            width: auto;
+            padding: 0 10px;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+        }
+
+        .servizilabel {
+            background-color: #021634;
+            color: white;
+            border-style: none;
+            border-width: 0;
+            font-size: 20px;
+            font-weight: bold;
+            /* line-height: 20px; */
+            margin-bottom: 0;
+            width: auto;
+            padding: 0 10px;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+        }
+
+
+        .the-fieldset {
+            border: 1px solid #e0e0e0;
+            padding: 10px;
+        }
+
+        .bg-header {
+            background-color: #01254e;
+        }
+
+        .icona-utente {
+            display: inline-block;
+        }
+
+        .nome-utente {
+            display: inline-block;
+            margin-top: -10px
+        }
+
+        .navbar-nav {}
+
+        .navbar-dark .navbar-nav .nav-link {
+            color: #fff;
+        }
+
+        .bandiera {
+            width: 100%;
+            height: 9px;
+            border-top: 3px solid #3f823c;
+            border-bottom: 3px solid #b1271c;
+        }
+
+        [v-cloak] {
+            display: none;
+        }
+    </style>
+    <style>
+    .hrclass {
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 0px !important;
+        margin-bottom: 0px !important;
+    }
+</style>
+
+
+
+</head>
+
+<body>
+        <v-app id="app">
+        <!--HEADER NEW-->
+        <header v-cloak>
+            <!--TOPBAR-->
+            <cookie-component></cookie-component>
+
+
+            <nav class="navbar navbar-expand-lg navbar-dark top-blu">
+                <div class="container d-flex justify-content-between p-0">
+                    <!--div class="d-flex justify-content-between p-0"-->
+                    <a class="navbar-brand" href="https://www.poliziadistato.it" target="_blank">
+                        <img src="/image/araldo_polizia_pieno.svg" height="30px" width="30px" class="d-inline-block"
+                            alt="">
+                        <div class="d-inline-block">Polizia di Stato</div>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown"
+                        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+
+
+                        <ul class="navbar-nav ">
+                            <lingua-component :user_id="0" :lingua='"it"'>
+                            </lingua-component>
+                            <!-- Authentication Links -->
+                                                                                    <li class="nav-item">
+                                <a class="nav-link"
+                                    href="https://prenotafacile.poliziadistato.it/it/login">Autenticati</a>
+                            </li>
+                                                        <li class="nav-item">
+                                <a class="nav-link"
+                                    href="https://prenotafacile.poliziadistato.it/it/register">Registrati</a>
+                            </li>
+                                                        
+
+                                                        <!-- Sezione biglietto -->
+                            <biglietto-component ref="biglietto" :user_id="0">
+                            </biglietto-component>
+
+
+
+
+
+
+                                                        
+
+
+
+
+                        </ul>
+                    </div>
+                    <!--/div-->
+                </div>
+            </nav>
+
+
+
+            <!--TOPBAR-->
+
+            <!--CENTRO LOGO-->
+            <nav class="navbar navbar-expand-lg navbar-dark primary">
+                <div class="container d-flex justify-content-between p-0">
+                    <div class="row">
+
+                        <div class="col-12 col-md-6">
+                            <img src="/image/logo_prenota.svg" width="80" class="d-inline-block float-left" alt="">
+                            <div class="d-inline-block">
+                                <h2 class="nome-sito d-inline-block"><a href="https://prenotafacile.poliziadistato.it/it"
+                                        class="white--text">PrenotaFacile</a></h2>
+                                <!--h5 class="sotto-sito" >Polizia di Stato</h5-->
+
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 justify-end pt-6 d-none d-sm-flex">
+
+                            <!--menu responsive bottone-->
+                            <!--button class="navbar-toggler float-right" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button-->
+                        </div>
+
+                    </div>
+
+                </div>
+            </nav>
+
+            <!--CENTRO LOGO-->
+            <div class="bandiera"></div>
+            <!--MENU-->
+            <nav class="navbar navbar-expand-lg navbar-dark primary">
+                <div class="container d-flex justify-content-between p-0">
+
+                    <button class="navbar-toggler float-right" type="button" data-toggle="collapse"
+                        data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item"><a class="nav-link"
+                                    href="https://prenotafacile.poliziadistato.it/it">Home</a></li>
+                                                        <li class="nav-item"><a class="nav-link"
+                                    href="https://prenotafacile.poliziadistato.it/it/faq">FAQ</a></li>
+                            
+                                                                                                            </ul>
+                    </div>
+                </div>
+            </nav>
+                        
+            
+            <!--MENU-->
+        </header>
+
+        <!--HEADER NEW-->
+        <main style="min-height: 500px">
+
+            <div class="container">
+    <v-card>
+        <v-card-text>
+            <div class="row">
+                <div class="col col-xl-6 col-12 text-center"><img src="/image/stop.jpg" width="90%" /></div>
+                <div class="col col-xl-6 col-12 h4">
+                    <div class="row">
+                        <div class="col">
+                            <p class="text-justify ">
+                                Questa piattaforma di Prenotazione di Servizi è fruibile esclusivamente su territorio Nazionale Italiano
+                            </p>
+                        </div>
+                    </div>
+                    <hr class="hrclass">
+                    <div class="row">
+                        <div class="col">
+                            <p class="text-justify">
+                                This Service Booking platform is usable exclusively on the Italian National territory
+                            </p>
+                        </div>
+                    </div>
+                    <hr class="hrclass">
+                    <div class="row">
+                        <div class="col">
+                            <p class="text-justify">
+                                Esta plataforma de reserva de servicios se puede utilizar exclusivamente en el territorio Nacional Italiano
+                            </p>
+                        </div>
+                    </div>
+                    <hr class="hrclass">
+                    <div class="row">
+                        <div class="col">
+                            <p class="text-justify">
+                                Cette plateforme de réservation de services peut être utilisée exclusivement sur le territoire National Italien
+                            </p>
+                        </div>
+                    </div>
+                    <hr class="hrclass">
+                    <div class="row">
+                        <div class="col">
+                            <p class="text-justify">
+                                Diese Servicebuchungsplattform kann ausschließlich im Italienischen Staatsgebiet genutzt werden
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </v-card-text>
+    </v-card>
+
+</div>
+        </main>
+
+        <footer class="top-blu mt-10 footer-fix">
+            <div class="row">
+
+                <div class="col text-center white--text">
+                    <img src="/image/logo_prenota_footer.svg" width="335" alt=""><br />
+                                    </div>
+            </div>
+            <div id="sub-footer" class="primary">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-2 p-0">
+                            <ul class="navbar-nav mr-auto">
+                                <li class="nav-item"><a class="nav-link white--text"
+                                        href="https://prenotafacile.poliziadistato.it/it/policy?version=v1">Privacy Policy</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-4 p-0">
+                            <ul class="navbar-nav mr-auto">
+                                <li class="nav-item"><a class="nav-link white--text"
+                                        href="https://prenotafacile.poliziadistato.it/it/informativa">Informativa sul trattamento dei dati personali</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="col-6 p-0">
+                            <ul class="navbar-nav text-right">
+                                <li class="nav-item" style="padding: 0.5rem 1rem; color: #fff">Prenotafacile ©2020
+                                    [lv8] Polizia di Stato ver.
+                                    2.9.0
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </footer>
+
+    </v-app>
+</body>
+
+</html>

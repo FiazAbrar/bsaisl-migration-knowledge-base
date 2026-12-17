@@ -1,0 +1,122 @@
+name,url,access_date,http_status,content_type,method,files
+hrw-oman-2016,https://www.hrw.org/report/2016/07/13/i-was-sold/abuse-and-exploitation-migrant-domestic-workers-oman,2026-12-17,200,text/html; charset=utf-8,curl,hrw-oman-2016.html;hrw-oman-2016.md
+transparentem-mauritius-2023,https://transparentem.org/report/mauritius-disclosure,2026-12-17,200,text/html; charset=UTF-8,curl,transparentem-mauritius-2023.html;transparentem-mauritius-2023.md
+bwj-annual-2025,https://betterwork.org/wp-content/uploads/2025_-BWJ-Annual-Report_-FINAL.pdf,2026-12-17,200,application/pdf,curl,bwj-annual-2025.pdf;bwj-annual-2025.txt
+bwj-survey-2024,https://betterwork.org/wp-content/uploads/Survey-infographic-En-2024-O2.pdf,2026-12-17,200,application/pdf,curl,bwj-survey-2024.pdf;bwj-survey-2024.txt
+transparentem-mauritius-pdf-2023,https://transparentem.org/wp-content/uploads/2024/07/I-Came-Here-with-So-Many-Dreams_Mauritus-Disclosure-Report_December-2023_Transparentem.pdf,2026-12-17,200,application/pdf,curl,transparentem-mauritius-pdf-2023.pdf;transparentem-mauritius-pdf-2023.txt
+mrorg-stigma-2024,https://www.migrant-rights.org/2024/03/bangladeshi-women-sought-after-but-stigmatised/,2026-12-17,200,text/html; charset=utf-8,curl,mrorg-stigma-2024.html;mrorg-stigma-2024.md
+pa-109,https://en.prothomalo.com/bangladesh/crime-and-law/dzperx8nt7,2026-12-17,200,text/html; charset=utf-8,curl,pa-109.html;pa-109.md
+tbs-children-2021,https://www.tbsnews.net/features/panorama/bangladeshi-female-migrants-and-their-struggle-children-abuse-304027,2026-12-17,200,text/html; charset=utf-8,curl,tbs-children-2021.html;tbs-children-2021.md
+fe-support-2023,https://today.thefinancialexpress.com.bd/print/do-they-get-the-support-they-need-1702662663,2026-12-17,200,text/html; charset=UTF-8,curl,fe-support-2023.html;fe-support-2023.md
+okup-access-justice-2021,https://okup.org.bd/wp-content/uploads/2021/04/OKUP-Access-to-Justice-Report_Opportunities-and-Achievement-2021.pdf,2026-12-17,200,application/pdf,curl,okup-access-justice-2021.pdf;okup-access-justice-2021.txt
+ds-abuse-2026,https://www.thedailystar.net/news/bangladesh/news/abuse-exploitation-haunt-women-migrant-workers-4154111,2026-12-17,200,text/html; charset=utf-8,curl,ds-abuse-2026.html;ds-abuse-2026.md
+portubangla-wings,https://portubangla.com/bangladesh-labour-welfare-wings-27-countries/,2026-12-17,200,text/html; charset=UTF-8,curl,portubangla-wings.html;portubangla-wings.md
+sangbad-lawfirms,https://www.sangbadporikrama.com/national/news/20163,2026-12-17,200,text/html; charset=UTF-8,curl,sangbad-lawfirms.html;sangbad-lawfirms.md
+okup-justice-procedure-2026,https://okup.org.bd/wp-content/uploads/2026/11/OKUP-Justice-by-Procedure-BMET-Arbitration-Audit-2026.pdf,2026-12-17,200,application/pdf,curl,okup-justice-procedure-2026.pdf;okup-justice-procedure-2026.txt
+okup-far-cry-2025,https://okup.org.bd/wp-content/uploads/2025/07/A2J_far-cry-from-justice-2025.pdf,2026-12-17,200,application/pdf,curl,okup-far-cry-2025.pdf;okup-far-cry-2025.txt
+okup-living-violence-2021,https://okup.org.bd/wp-content/uploads/2021/12/Living-with-Violence-Mental-Health-Consequences-of-Women-Migrant-Workers-2.pdf,2026-12-17,200,application/pdf,curl,okup-living-violence-2021.pdf;okup-living-violence-2021.txt
+okup-children-2020,https://okup.org.bd/wp-content/uploads/2020/03/Research-on-left-behind-children-of-women-migrants.pdf,2026-12-17,200,application/pdf,curl,okup-children-2020.pdf;okup-children-2020.txt
+tbs-safehouse-2023,https://www.tbsnews.net/bangladesh/rape-riyadh-safehouse-deputy-secretary-sacked-661202,2026-12-17,200,text/html; charset=utf-8,curl,tbs-safehouse-2023.html;tbs-safehouse-2023.md
+boesl-hk-2026-05,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/4/f4a94228-1d32-4bc1-a81f-2d36927e9e42.pdf,2026-12-17,200,application/pdf,curl,boesl-hk-2026-05.pdf;boesl-hk-2026-05.txt
+boesl-japan-care-2026-09,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-boesl/2026/8/7232fc76-3310-4d40-9fa5-b79eeb859f10.pdf,2026-12-17,200,application/pdf,curl,boesl-japan-care-2026-09.pdf;boesl-japan-care-2026-09.txt
+bdlaws-mflo-1961,http://bdlaws.minlaw.gov.bd/act-details-305.html,2026-12-17,200,text/html;charset=UTF-16,curl,bdlaws-mflo-1961.html;bdlaws-mflo-1961.md
+mowca-home,https://mowca.gov.bd,2026-12-17,200,text/html; charset=utf-8,curl,mowca-home.html;mowca-home.md
+bils-returnee-2021,https://drive.google.com/file/d/1bC4IrwYmehPj-0RauKn9Tcp83Jm9uZnu/view?usp=share_link,2026-12-17,200,,manual,bils-returnee-2021.pdf;bils-returnee-2021.txt
+ls-hk-wage-2026,https://www.lewissilkin.com/insights/2026/10/08/hong-kong-increases-minimum-allowable-wage-for-foreign-domestic-workers,2026-12-17,200,text/html; charset=utf-8,curl,ls-hk-wage-2026.html;ls-hk-wage-2026.md
+yt-0GRjYTZHW_U,https://www.youtube.com/watch?v=0GRjYTZHW_U,2026-12-17,200,,manual,yt-0GRjYTZHW_U.md
+yt-3ComQdTgaV0,https://www.youtube.com/watch?v=3ComQdTgaV0,2026-12-17,200,,manual,yt-3ComQdTgaV0.md
+yt-6IcXBU6sVvQ,https://www.youtube.com/watch?v=6IcXBU6sVvQ,2026-12-17,200,,manual,yt-6IcXBU6sVvQ.md
+yt-7gEt-3AE3L8,https://www.youtube.com/watch?v=7gEt-3AE3L8,2026-12-17,200,,manual,yt-7gEt-3AE3L8.md
+yt-9TbzGwcI9ko,https://www.youtube.com/watch?v=9TbzGwcI9ko,2026-12-17,200,,manual,yt-9TbzGwcI9ko.md
+yt-BsE1ARrhDm0,https://www.youtube.com/watch?v=BsE1ARrhDm0,2026-12-17,200,,manual,yt-BsE1ARrhDm0.md
+yt-CDUcxRtyPn8,https://www.youtube.com/watch?v=CDUcxRtyPn8,2026-12-17,200,,manual,yt-CDUcxRtyPn8.md
+yt-FcR9VMw84QI,https://www.youtube.com/watch?v=FcR9VMw84QI,2026-12-17,200,,manual,yt-FcR9VMw84QI.md
+yt-Jo7uwHFokpQ,https://www.youtube.com/watch?v=Jo7uwHFokpQ,2026-12-17,200,,manual,yt-Jo7uwHFokpQ.md
+yt-KN7epg4Twbo,https://www.youtube.com/watch?v=KN7epg4Twbo,2026-12-17,200,,manual,yt-KN7epg4Twbo.md
+yt-Ke3GQC_ZrTQ,https://www.youtube.com/watch?v=Ke3GQC_ZrTQ,2026-12-17,200,,manual,yt-Ke3GQC_ZrTQ.md
+yt-OU1k6cSuTZM,https://www.youtube.com/watch?v=OU1k6cSuTZM,2026-12-17,200,,manual,yt-OU1k6cSuTZM.md
+yt-R8fsz0OZ7Kw,https://www.youtube.com/watch?v=R8fsz0OZ7Kw,2026-12-17,200,,manual,yt-R8fsz0OZ7Kw.md
+yt-RIY47eV2Uug,https://www.youtube.com/watch?v=RIY47eV2Uug,2026-12-17,200,,manual,yt-RIY47eV2Uug.md
+yt-YEkcuN4obfA,https://www.youtube.com/watch?v=YEkcuN4obfA,2026-12-17,200,,manual,yt-YEkcuN4obfA.md
+yt-_6bylpxKVRM,https://www.youtube.com/watch?v=_6bylpxKVRM,2026-12-17,200,,manual,yt-_6bylpxKVRM.md
+yt-aFAgEyfTK4Q,https://www.youtube.com/watch?v=aFAgEyfTK4Q,2026-12-17,200,,manual,yt-aFAgEyfTK4Q.md
+yt-b0VTNTixBDc,https://www.youtube.com/watch?v=b0VTNTixBDc,2026-12-17,200,,manual,yt-b0VTNTixBDc.md
+yt-cXQNzoh0Eo4,https://www.youtube.com/watch?v=cXQNzoh0Eo4,2026-12-17,200,,manual,yt-cXQNzoh0Eo4.md
+yt-d3gBVd-2vvE,https://www.youtube.com/watch?v=d3gBVd-2vvE,2026-12-17,200,,manual,yt-d3gBVd-2vvE.md
+yt-fTCUZNQFCOY,https://www.youtube.com/watch?v=fTCUZNQFCOY,2026-12-17,200,,manual,yt-fTCUZNQFCOY.md
+yt-i4TgIvdpG5I,https://www.youtube.com/watch?v=i4TgIvdpG5I,2026-12-17,200,,manual,yt-i4TgIvdpG5I.md
+yt-j129x9bUCHA,https://www.youtube.com/watch?v=j129x9bUCHA,2026-12-17,200,,manual,yt-j129x9bUCHA.md
+yt-lOgYcTJI6qo,https://www.youtube.com/watch?v=lOgYcTJI6qo,2026-12-17,200,,manual,yt-lOgYcTJI6qo.md
+yt-yHl032BIUHY,https://www.youtube.com/watch?v=yHl032BIUHY,2026-12-17,200,,manual,yt-yHl032BIUHY.md
+yt-17RYNWIyLiI,https://www.youtube.com/watch?v=17RYNWIyLiI,2026-12-17,200,,manual,yt-17RYNWIyLiI.md
+yt-CZEW7spPwEs,https://www.youtube.com/watch?v=CZEW7spPwEs,2026-12-17,200,,manual,yt-CZEW7spPwEs.md
+yt-R3eXQNUML1I,https://www.youtube.com/watch?v=R3eXQNUML1I,2026-12-17,200,,manual,yt-R3eXQNUML1I.md
+yt-STyKvp5u7h0,https://www.youtube.com/watch?v=STyKvp5u7h0,2026-12-17,200,,manual,yt-STyKvp5u7h0.md
+yt-SUJlpk-8HPA,https://www.youtube.com/watch?v=SUJlpk-8HPA,2026-12-17,200,,manual,yt-SUJlpk-8HPA.md
+yt-h6AaQ66xyLM,https://www.youtube.com/watch?v=h6AaQ66xyLM,2026-12-17,200,,manual,yt-h6AaQ66xyLM.md
+yt-hgxh0iEpOKk,https://www.youtube.com/watch?v=hgxh0iEpOKk,2026-12-17,200,,manual,yt-hgxh0iEpOKk.md
+yt-iMb6Lztwm3E,https://www.youtube.com/watch?v=iMb6Lztwm3E,2026-12-17,200,,manual,yt-iMb6Lztwm3E.md
+yt-jUOa4H_e33k,https://www.youtube.com/watch?v=jUOa4H_e33k,2026-12-17,200,,manual,yt-jUOa4H_e33k.md
+yt-si3rqJGz5xA,https://www.youtube.com/watch?v=si3rqJGz5xA,2026-12-17,200,,manual,yt-si3rqJGz5xA.md
+who-ec,https://www.who.int/news-room/fact-sheets/detail/emergency-contraception,2026-12-17,200,text/html; charset=utf-8,curl,who-ec.html;who-ec.md
+who-hiv,https://www.who.int/news-room/fact-sheets/detail/hiv-aids,2026-12-17,200,text/html; charset=utf-8,curl,who-hiv.html;who-hiv.md
+nhs-pep-FAILED,https://www.nhs.uk/medicines/pep-medicine-for-hiv/,2026-12-17,404,text/html,curl,
+cdc-pep-FAILED,https://www.cdc.gov/hiv/prevention/pep.html,2026-12-17,403,text/html,curl,
+nhs-hiv,https://www.nhs.uk/conditions/hiv-and-aids/treatment/,2026-12-17,200,text/html; charset=utf-8,curl,nhs-hiv.html;nhs-hiv.md
+spa-overstay-penalty,https://spa.gov.sa/en/N2572721,2026-11-07,200,text/html; charset=utf-8,curl,spa-overstay-penalty.html;spa-overstay-penalty.md
+itv-embassy-hotlines-2026,https://www.itvbd.com/probash/276448/,2026-11-07,200,text/html; charset=utf-8,curl,itv-embassy-hotlines-2026.html;itv-embassy-hotlines-2026.md
+pa-2025-10-22-l63hcyocsa,https://nagorik.prothomalo.com/durporobash/l63hcyocsa,2026-11-23,200,,manual,pa-2025-10-22-l63hcyocsa.md
+hrsd-family-protection,https://www.hrsd.gov.sa/en/ministry/about-ministry/about-us/ministry-sectors/767581,2026-11-07,200,text/html; charset=utf-8,curl,hrsd-family-protection.html;hrsd-family-protection.md
+bdemb-riyadh-sep,https://www.bangladeshembassy.org.sa/sepsrv.html,2026-11-07,200,text/html,curl,bdemb-riyadh-sep.html;bdemb-riyadh-sep.md
+embassiesinfo-bdcg-jeddah,https://embassies.info/BangladeshiConsulateinJeddahSaudiArabia,2026-11-07,200,,firecrawl,embassiesinfo-bdcg-jeddah.md
+hrsd-work-interruption-domestic-ar-2026-02,https://www.hrsd.gov.sa/n/5579557,2026-12-17,200,text/html; charset=utf-8,curl,hrsd-work-interruption-domestic-ar-2026-02.html;hrsd-work-interruption-domestic-ar-2026-02.md
+hrsd-work-interruption-domestic-2026-02,https://www.hrsd.gov.sa/en/media-center/news/%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9-%D8%B9%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D9%84,2026-12-17,200,text/html; charset=utf-8,curl,hrsd-work-interruption-domestic-2026-02.html;hrsd-work-interruption-domestic-2026-02.md
+mhrsd-dw-contractual-controls-2024,https://www.hrsd.gov.sa/sites/default/files/2024-05/Controls%20to%20Improve%20the%20Contractual%20Relationship%20%20of%20Domestic%20Workers%20and%20their%20Equivalents.pdf,2026-11-07,200,application/pdf,curl,mhrsd-dw-contractual-controls-2024.pdf;mhrsd-dw-contractual-controls-2024.txt
+musaned-domestic-workers-regulation,https://musaned.gov.sa/en/labor-education,2026-11-07,200,text/html; charset=utf-8,curl,musaned-domestic-workers-regulation.html;musaned-domestic-workers-regulation.md
+pa-2026-04-05-5uyg4g1ann,https://www.prothomalo.com/bangladesh/5uyg4g1ann,2026-11-23,200,,manual,pa-2026-04-05-5uyg4g1ann.md
+wego-dw-final-exit-probation,https://blog.wego.com/saudi-arabia-allows-final-exit-visas-for-domestic-workers-during-probation/,2026-11-07,200,text/html; charset=UTF-8,curl,wego-dw-final-exit-probation.html;wego-dw-final-exit-probation.md
+travelstate-jordan,https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Jordan.html,2026-11-09,200,text/html; charset=UTF-8,wayback:20260430005457,travelstate-jordan.html;travelstate-jordan.md;travelstate-jordan.txt
+mol-hotline,https://mol.gov.jo/AR/List/%D8%A7%D9%84%D8%AE%D8%B7_%D8%A7%D9%84%D8%B3%D8%A7%D8%AE%D9%86,2026-11-09,200,text/html; charset=utf-8,wayback:20260713162156,mol-hotline.html;mol-hotline.md;mol-hotline.txt
+wewb-labour-wings-b,https://wewb.portal.gov.bd/pages/static-pages/6922dd2c933eb65569e13cc0,2026-11-09,200,text/html; charset=utf-8,wayback:20260311061946,wewb-labour-wings-b.html;wewb-labour-wings-b.md;wewb-labour-wings-b.txt
+bdemb-amman-address,https://amman.mofa.gov.bd/pages/static-pages/6952669935ce18e1c05aa470,2026-11-09,200,text/html; charset=utf-8,curl,bdemb-amman-address.html;bdemb-amman-address.md;bdemb-amman-address.txt
+tip-2025-jordan,https://www.ecoi.net/de/dokument/2130633.html,2026-11-09,200,text/html; charset=utf-8,curl,tip-2025-jordan.html;tip-2025-jordan.md;tip-2025-jordan.txt
+jt-himaya-10lang,https://jordantimes.com/news/local/e-platform-labour-complaints-come-10-languages-next-year,2026-11-09,200,text/html; charset=UTF-8,wayback:20250624224208,jt-himaya-10lang.html;jt-himaya-10lang.md;jt-himaya-10lang.txt
+bdemb-doha-faq,https://doha.mofa.gov.bd/pages/static-pages/6952667535ce18e1c05a945b,2026-11-07,200,text/html; charset=utf-8,curl,bdemb-doha-faq.html;bdemb-doha-faq.md;bdemb-doha-faq.txt
+mol-national-report-trafficking-2024,https://www.mol.gov.qa/admin/Publications/The%20National%20Report%20on%20Combating%20Human%20Trafficking%202024.pdf,2026-11-07,200,application/pdf,wayback:20251207061801,mol-national-report-trafficking-2024.pdf;mol-national-report-trafficking-2024.txt
+bdemb-doha-telephone,https://doha.mofa.gov.bd/pages/static-pages/6952669135ce18e1c05aa177,2026-11-07,200,text/html; charset=utf-8,curl,bdemb-doha-telephone.html;bdemb-doha-telephone.md;bdemb-doha-telephone.txt
+bdemb-doha-location,https://doha.mofa.gov.bd/pages/static-pages/6952667335ce18e1c05a9345,2026-11-07,200,text/html; charset=utf-8,curl,bdemb-doha-location.html;bdemb-doha-location.md;bdemb-doha-location.txt
+bdemb-kw-fb-minimum-salary-2025-1,https://www.facebook.com/Bangladeshkuwait/posts/733080116251769/,2026-11-09,200,,manual,bdemb-kw-fb-minimum-salary-2025-1.md;bdemb-kw-fb-minimum-salary-2025-1.png
+news-arabtimes-shelter-intakes-surge,https://www.arabtimesonline.com/news/work-visa-disputes-and-shelter-intakes-surge-in-kuwait,2026-11-09,200,text/html; charset=UTF-8,curl,news-arabtimes-shelter-intakes-surge.html;news-arabtimes-shelter-intakes-surge.md;news-arabtimes-shelter-intakes-surge.txt
+usstate-tip-2025-kuwait,https://www.state.gov/reports/2025-trafficking-in-persons-report/kuwait/,2026-11-09,200,text/html; charset=UTF-8,curl,usstate-tip-2025-kuwait.html;usstate-tip-2025-kuwait.md;usstate-tip-2025-kuwait.txt
+news-banglatribune-kuwait-women-dw-rescued-embassy-warning,https://www.banglatribune.com/national/954920/%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF-%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%97%E0%A7%83%E0%A6%B9%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%95%E0%A7%87-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95,2026-11-09,200,text/html; charset=utf-8,curl,news-banglatribune-kuwait-women-dw-rescued-embassy-warning.html;news-banglatribune-kuwait-women-dw-rescued-embassy-warning.md;news-banglatribune-kuwait-women-dw-rescued-embassy-warning.txt
+news-bdpratidin-kuwait-women-dw-2026-07,https://www.bd-pratidin.com/last-page/2026/07/03/1269929,2026-11-09,200,,firecrawl,news-bdpratidin-kuwait-women-dw-2026-07.md
+news-protidinerbd-kuwait-domestic-visa-closed,https://protidinerbangladesh.com/probash/185176,2026-11-09,200,text/html; charset=UTF-8,curl,news-protidinerbd-kuwait-domestic-visa-closed.html;news-protidinerbd-kuwait-domestic-visa-closed.md;news-protidinerbd-kuwait-domestic-visa-closed.txt
+govom-mol-appeal-desertion,https://gov.om/en/w/appeal-against-desertion-report-for-individuals-,2026-11-09,200,text/html;charset=UTF-8,curl,govom-mol-appeal-desertion.html;govom-mol-appeal-desertion.md;govom-mol-appeal-desertion.txt
+bdemb-muscat-address,https://muscat.mofa.gov.bd/pages/static-pages/695266a335ce18e1c05aa7e2,2026-11-09,200,text/html; charset=utf-8,curl,bdemb-muscat-address.html;bdemb-muscat-address.md;bdemb-muscat-address.txt
+state-tip-2025-oman,https://www.state.gov/reports/2025-trafficking-in-persons-report/oman/,2026-11-10,200,text/html; charset=UTF-8,curl,state-tip-2025-oman.html;state-tip-2025-oman.md;state-tip-2025-oman.txt
+govom-mol-file-desertion,https://gov.om/en/w/file-desertion-report,2026-11-09,200,text/html;charset=UTF-8,curl,govom-mol-file-desertion.html;govom-mol-file-desertion.md;govom-mol-file-desertion.txt
+oep-oman-women-2026,https://www.oep.gov.bd/reports/country-clearance?draw=1&start=0&length=-1&approval_date_from=2026-01-01&approval_date_to=2026-11-08&country_id%5B%5D=133&gender_id=2,2026-11-09,200,,manual,oep-oman-women-2026.json;oep-oman-women-2026.md
+bb-visa-fraud-airport-ac,https://en.bonikbarta.com/bangladesh/Eppl3NB0OEkJadsj,2026-11-08,200,text/html,curl,bb-visa-fraud-airport-ac.html;bb-visa-fraud-airport-ac.md
+uae-portal-handling-emergencies,https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/handling-emergencies,2026-11-08,200,text/html; charset=utf-8,curl,uae-portal-handling-emergencies.html;uae-portal-handling-emergencies.md;uae-portal-handling-emergencies.txt
+dfwac-helpline,https://www.dfwac.ae/services/helpline,2026-11-08,200,text/html; charset=utf-8,curl,dfwac-helpline.html;dfwac-helpline.md;dfwac-helpline.txt
+uae-portal-combatting-trafficking,https://u.ae/en/about-the-uae/human-rights-in-the-uae/combatting-human-trafficking,2026-11-08,200,text/html; charset=utf-8,curl,uae-portal-combatting-trafficking.html;uae-portal-combatting-trafficking.md;uae-portal-combatting-trafficking.txt
+bdemb-abudhabi-address,https://abudhabi.mofa.gov.bd/pages/static-pages/6952668235ce18e1c05a9ab3,2026-11-08,200,text/html; charset=utf-8,curl,bdemb-abudhabi-address.html;bdemb-abudhabi-address.md;bdemb-abudhabi-address.txt
+mohre-domestic-workers-page,https://www.mohre.gov.ae/en/media-center/awareness-and-guidance/domestic-workers-page.aspx,2026-11-08,200,text/html; charset=utf-8,wayback:20250613152740,mohre-domestic-workers-page.html;mohre-domestic-workers-page.md;mohre-domestic-workers-page.txt
+uaelegislation-domestic-workers-regs-2022,https://uaelegislation.gov.ae/en/legislations/1620/download,2026-11-08,200,application/pdf,wayback:20250424202546,uaelegislation-domestic-workers-regs-2022.pdf;uaelegislation-domestic-workers-regs-2022.txt
+mohre-admin-resolution-5-2024-recruitment-manual,https://mohre.gov.ae/assets/download/594f4504/Administrative%20Resolution%20No.%205%20of%202024.pdf.aspx,2026-11-08,200,,manual,mohre-admin-resolution-5-2024-recruitment-manual.pdf;mohre-admin-resolution-5-2024-recruitment-manual.txt
+bcgdubai-travel-permit-out-pass,https://bcgdubai.gov.bd/travel-permit-out-pass/,2026-11-08,200,text/html; charset=UTF-8,curl,bcgdubai-travel-permit-out-pass.html;bcgdubai-travel-permit-out-pass.md;bcgdubai-travel-permit-out-pass.txt
+kafa-support-center,https://kafa.org.lb/en/node/178,2026-12-17,200,text/html; charset=utf-8,curl,kafa-support-center.html;kafa-support-center.md
+caritas-migrant-shelters,https://caritas.org.lb/migrants-safe-shelters/,2026-12-17,200,text/html; charset=UTF-8,curl,caritas-migrant-shelters.html;caritas-migrant-shelters.md
+emb-regularization-en-2-pdf,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-beirut-mofa/2024/12/a5bbf380d17241a89c5d7c96666e1392.pdf,2026-11-23,200,application/pdf,curl,emb-regularization-en-2-pdf.pdf;emb-regularization-en-2-pdf.txt
+kafa-exploitation-unit,https://kafa.org.lb/en/node/176,2026-12-17,200,text/html; charset=utf-8,curl,kafa-exploitation-unit.html;kafa-exploitation-unit.md
+kuwait-moi-home-2026-12,https://www.moi.gov.kw/,2026-12-17,200,text/html; charset=utf-8,curl,kuwait-moi-home-2026-12.html;kuwait-moi-home-2026-12.md;kuwait-moi-home-2026-12.txt
+pa-2026-02-28-qujb76fbeq,https://www.prothomalo.com/bangladesh/qujb76fbeq,2026-11-23,200,,manual,pa-2026-02-28-qujb76fbeq.md
+news-dhakatimes-kuwait-embassy-hotlines-2026-09,https://www.dhakatimes24.com/2026/09/03/412007,2026-12-18,200,,manual,news-dhakatimes-kuwait-embassy-hotlines-2026-09.html;news-dhakatimes-kuwait-embassy-hotlines-2026-09.md;news-dhakatimes-kuwait-embassy-hotlines-2026-09.txt
+mission-kuwait-labour-2026-12,https://kuwait.mofa.gov.bd/pages/static-pages/695266a835ce18e1c05aa9c1,2026-12-17,200,text/html; charset=utf-8,curl,mission-kuwait-labour-2026-12.html;mission-kuwait-labour-2026-12.md;mission-kuwait-labour-2026-12.txt
+kaan-pete-roi-helpline-service-2026-12,https://kaanpeteroi.org/helpline-service/,2026-12-17,200,text/html,curl,kaan-pete-roi-helpline-service-2026-12.html;kaan-pete-roi-helpline-service-2026-12.md;kaan-pete-roi-helpline-service-2026-12.txt
+mission-muscat-officers-2026-12,https://muscat.mofa.gov.bd/pages/static-pages/wing-wise-list-of-officers-fa2722-6952669f35ce18e1c05aa68b,2026-12-17,200,text/html; charset=utf-8,curl,mission-muscat-officers-2026-12.html;mission-muscat-officers-2026-12.md;mission-muscat-officers-2026-12.txt
+mission-doha-contact-2026-12,https://doha.mofa.gov.bd/pages/static-pages/6952669135ce18e1c05aa177,2026-12-17,200,text/html; charset=utf-8,curl,mission-doha-contact-2026-12.html;mission-doha-contact-2026-12.md;mission-doha-contact-2026-12.txt
+rmmru-women-deaths-2023,https://www.rmmru.org/newsite/wp-content/uploads/2023/10/Death-of-Women-Migrants-in-Destination-Countries.pdf,2026-12-17,200,application/pdf,curl,rmmru-women-deaths-2023.pdf;rmmru-women-deaths-2023.txt
+ds-abiron-verdict-2021-02,https://www.thedailystar.net/node/2045361,2026-12-18,200,text/html; charset=utf-8,curl,ds-abiron-verdict-2021-02.html;ds-abiron-verdict-2021-02.md;ds-abiron-verdict-2021-02.txt
+mission-riyadh-contact-2026-12,https://www.bangladeshembassy.org.sa/contact.html,2026-12-17,200,text/html,curl,mission-riyadh-contact-2026-12.html;mission-riyadh-contact-2026-12.md;mission-riyadh-contact-2026-12.txt
+yt-7P32MqK-v-8,https://www.youtube.com/watch?v=7P32MqK-v-8,2026-12-17,200,,manual,yt-7P32MqK-v-8.md

@@ -7,7 +7,7 @@ The Migration Navigator bot (WhatsApp, Telegram and the web chat, in `navigator-
 - **A guide is any folder with a `doc.md`.** Today:
   - `countries/<country>/doc.md`: one per destination;
   - `agencies/doc.md`;
-  - `global/<topic>/doc.md`: faq, dalal-scams, departure, illegal-routes, money, services, other-destinations.
+  - `global/<topic>/doc.md`: faq, dalal-scams, departure, illegal-routes, money, services, skills, other-destinations, women, coming-home.
 - **What kind of guide it is:**
   - every folder directly under `countries/` is a destination;
   - every other guide applies to all countries.

@@ -2,8 +2,9 @@
  * The source line under a factual answer. The model ends its reply with "সূত্র: [212, 230]", the ids of the
  * sections it used; this turns them into the guide's Bangla name and the section's heading path, so a
  * reviewer can find the text: "সূত্র: BRAC সৌদি আরব গাইড › Background › In one minute". Code does it because
- * the model often misquoted headings, and the line cost about 24 words of the 180. Ids the model did not
- * open are dropped, so a source it never read can't be named.
+ * the model often misquoted headings. Ids the model did not open are dropped, so a source it never read can't be
+ * named. Sometimes the model copies the finished form from its earlier replies and writes the names itself: those
+ * are checked too, against the sections it opened and the "In one minute" summaries in its prompt.
  */
 import { DISPLAY } from "../kb/countries.ts";
 import type { KnowledgeBase } from "../kb/index.ts";
@@ -20,6 +21,9 @@ const SHARED_BN: Record<string, string> = {
   money: "দেশে টাকা পাঠানো",
   "other-destinations": "অন্যান্য দেশ",
   services: "প্রবাসীদের সেবা",
+  skills: "কাজ শেখা ও প্রশিক্ষণ",
+  women: "বিদেশগামী নারী",
+  "coming-home": "দেশে ফেরা",
 };
 const COUNTRY_BN = new Map(DISPLAY.map(([slug, , bn]) => [slug, bn]));
 
@@ -40,9 +44,32 @@ export function guideNameBn(kb: KnowledgeBase, slug: string): string {
 // The model's line: "সূত্র: [212, 230]", maybe in bold, maybe with "[212] [230]".
 const ID_LINE = /^[ \t]*\**[ \t]*(?:সূত্র|Source)[ \t]*:?[ \t]*\**[ \t]*((?:\[[\d,\s]+\][ \t,;]*)+)[ \t]*$/mu;
 
+// The same line written with names: "সূত্র: BRAC সৌদি আরব গাইড › Current situation".
+const NAME_LINE = /^[ \t]*\**[ \t]*(?:সূত্র|Source)[ \t]*:[ \t]*\**[ \t]*(?=.*(?:BRAC|›|গাইড|guide))(.+)$/mu;
+
+/** The sections a line of names really points to: ones the model read, whose guide and heading it names. */
+function namedSections(line: string, kb: KnowledgeBase, opened: readonly number[]): number[] {
+  const read = [
+    ...opened,
+    ...kb.sections.filter((s) => s.heading === "In one minute" && kb.guide(s.slug)).map((s) => s.id),
+  ];
+  // "BRAC X গাইড › A; B | BRAC Y গাইড › C": each guide's name, with the headings up to the next one.
+  const pieces = line.split(/(?=BRAC )/u);
+  const seen = new Set<string>();
+  return read.filter((id) => {
+    const s = kb.section(id);
+    if (!s) return false;
+    const names = [guideNameBn(kb, s.slug), guideNameEn(kb, s.slug)];
+    const named = pieces.some((p) => names.some((n) => p.startsWith(n)) && p.includes(s.heading));
+    if (!named || seen.has(`${s.slug} ${s.path}`)) return false;
+    seen.add(`${s.slug} ${s.path}`);
+    return true;
+  });
+}
+
 /**
- * Replaces the model's "সূত্র: [ids]" line with names. Ids it never opened (`opened`) are dropped; if none is
- * left, so is the line. A source line written another way is left as it is.
+ * Replaces the model's source line with checked names. Sections it never read are dropped; if none is left, so is
+ * the line.
  */
 export function withSourceNames(
   text: string,
@@ -50,11 +77,16 @@ export function withSourceNames(
   opened: readonly number[],
   lang: "en" | "bn" = "bn",
 ): string {
-  const m = ID_LINE.exec(text);
+  const byId = ID_LINE.exec(text);
+  const m = byId ?? NAME_LINE.exec(text);
   if (!m) return text;
-  const ids = [...new Set([...(m[1] ?? "").matchAll(/\d+/g)].map((d) => Number(d[0])))]
-    .filter((id) => opened.includes(id))
-    .slice(0, MAX_SOURCES);
+  const ids = (
+    byId
+      ? [...new Set([...(m[1] ?? "").matchAll(/\d+/g)].map((d) => Number(d[0])))].filter((id) =>
+          opened.includes(id),
+        )
+      : namedSections(m[1] ?? "", kb, opened)
+  ).slice(0, MAX_SOURCES);
   const byGuide = new Map<string, string[]>();
   for (const id of ids) {
     const s = kb.section(id);

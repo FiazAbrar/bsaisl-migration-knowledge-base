@@ -66,11 +66,11 @@ You need an email address, a phone that receives codes, and your NID. Under 18, 
 
 **Found a mistake after you submitted?** You can't change it online [PV0044]. Take the printed application summary and your correct papers to the passport office; it is corrected at enrolment [PV0010]. **A printing mistake in the new passport** must be reported to your regional office within one month [PV0011].
 
-**Fake messages and helpers.** A real passport SMS comes from the name "E-PASSPORT BD" and never contains a link [PV0057, PV0017]. The passport department says it never sends a message or link about paying to correct an application; those come from cheats [PV0056]. Passport call centre: 16445, or +88 09666716445 from abroad [PV0013]. On 2 November 2026 a drive against brokers around the Agargaon office in Dhaka caught 12 people, and seven were jailed, one channel reported [PV0018].
+**Fake messages and helpers.** A real passport SMS comes from the name "E-PASSPORT BD" and never contains a link [PV0057, PV0017]. The passport department says it never sends a message or link about paying to correct an application; those come from cheats [PV0056]. Passport call centre: 16445, or +88 09666716445 from abroad [PV0013]. On 2 November 2026 a drive against brokers around the Agargaon office in Dhaka caught 12 people, and seven were jailed, the channel Techno Mahin reported (November 2026) [PV0018].
 
 #### Correcting a passport
 
-**The rule.** If your passport and NID differ, the passport is reissued with what the NID says: your name, your parents' names, your date of birth [PV0053]. For someone under 18 the birth certificate counts, and a school certificate may be looked at too [PV0053]. This is the Home Ministry's circular of December 2022, still linked on the passport department's website. So if the NID is wrong, correct the NID first, or you pay the passport fee for nothing. A man who showed his own correction in June 2026 says a wholly different name is not accepted [PV0058].
+**The rule.** If your passport and NID differ, the passport is reissued with what the NID says: your name, your parents' names, your date of birth [PV0053]. For someone under 18 the birth certificate counts, and a school certificate may be looked at too [PV0053]. This is the Home Ministry's circular of December 2022, still linked on the passport department's website. So if the NID is wrong, correct the NID first, or you pay the passport fee for nothing. The man who runs the channel Farabi Bhai, who showed a correction in June 2026, says a wholly different name is not accepted [PV0058].
 
 A correction is a new application (a reissue), with the same fees and the steps above. The difference, from his screen recording:
 1. Under ID Documents choose that you already have an electronic passport (or an MRP, the older machine-readable one). As the reason for reissue choose "DATA CHANGE" [PV0022]. Type the old passport's number and dates.
@@ -102,12 +102,12 @@ It is the government's own website, and you or someone you trust can do it for y
 1. Type **pcc.police.gov.bd** yourself. Press Registration, fill it in from your NID, then Sign in and press Apply.
 2. Choose the country you are going to and copy your details exactly as in the passport. A mistake here comes out on the certificate [PV0002]. Then fill in the addresses: the police check you at the present address.
 3. Upload the scans. Read the last page slowly. After "Final Submit" nothing can be changed [D0011]. Write down the reference number.
-4. Press Payment. You can pay by bKash, Nagad or Rocket [PV0003]. A November 2026 recording shows Tk 1,500 plus a Tk 15 charge [PV0004]. From 21 December 2026 the fee is Tk 1,725, plus the bank's, card's or mobile wallet's charge [PF0001].
+4. Press Payment. You can pay by bKash, Nagad or Rocket [PV0003]. A recording by Bokhtiar Tech of November 2026 shows Tk 1,500 plus a Tk 15 charge [PV0004]. From 21 December 2026 the fee is Tk 1,725, plus the bank's, card's or mobile wallet's charge [PF0001].
 5. Download the challan (the payment paper), write the application reference number on it, type the challan number on the page, press "Check Challan" and upload it [PV0041]. Without the reference number written on it the payment isn't accepted and the application is cancelled, the portal says [PV0038]. The page refused a file over 200 KB, so make the picture smaller [PV0005]. Press Finish and print the application.
-6. Keep your phone on. A police officer calls and asks to meet you [PV0007]. Have ready the printed application, the challan, your NID and passport; one channel also says a character certificate from the union parishad [PV0006].
+6. Keep your phone on. A police officer calls and asks to meet you [PV0007]. Have ready the printed application, the challan, your NID and passport; the channel Bokhtiar Tech (November 2026) also says a character certificate from the union parishad [PV0006].
 7. Follow it by SMS: "PCC S", a space and your reference number, to 26969. Collect the certificate with a copy of the passport or the application [D0012]. Someone else can collect it only with your signed authorisation letter [PV0060].
 
-The certificate comes within a week of handing the police your papers, one channel says [PV0008].
+The certificate comes within a week of handing the police your papers, the channel Bokhtiar Tech says (November 2026) [PV0008].
 
 **Back from abroad with a passport issued there?** Upload the page with your last arrival stamp as well [PV0039].
 
@@ -137,7 +137,7 @@ An agency usually does this, but anyone can. Don't book before the job and the v
 
 **A wrong name or number on the slip** is corrected free. Ask the medical centre to send Wafid a change request, and ask for its number and date [PV0049].
 
-**What makes you unfit, by Wafid's list:** HIV, hepatitis B or C, malaria or microfilaria, leprosy, signs of TB or other trouble on the chest X-ray, kidney, liver or heart failure, uncontrolled blood pressure or diabetes, cancer, mental or nerve illness, a disability that stops the work, and very low haemoglobin [PV0050]. If you think you may have one of these, get an ordinary blood test and chest X-ray at a local diagnostic centre before the official medical and before you pay an agency, as a training-centre teacher tells a class of mostly Malaysia-bound workers [PV0052].
+**What makes you unfit, by Wafid's list:** HIV, hepatitis B or C, malaria or microfilaria, leprosy, signs of TB or other trouble on the chest X-ray, kidney, liver or heart failure, uncontrolled blood pressure or diabetes, cancer, mental or nerve illness, a disability that stops the work, and very low haemoglobin [PV0050]. If you think you may have one of these, get an ordinary blood test and chest X-ray at a local diagnostic centre before the official medical and before you pay an agency, as a teacher at a training centre tells a class of mostly Malaysia-bound workers (TTC Training, November 2026) [PV0052].
 
 ### The "unfit, then pay" scheme and the slip racket
 
@@ -159,7 +159,7 @@ In July 2025 the ministry's monitoring wing said it had heard of extra charges b
 
 The ministry fixed the Malaysia-bound medical at Tk 8,000 on 31 October 2026, and no centre may take more [D0194]. No fee is due for the MiGRAMS slip (the booking from Malaysia's recruitment system), no centre may work under a particular agency, and a worker may test at any approved centre [D0102, D0195]. If a worker changes agency after the slip, the first agency must send the medical report on without delay [D0101]. BAIRA said that over the previous three years a syndicate of about 100 agencies had charged Tk 11,000 against a Tk 6,500 fee, taking Tk 355 crore extra [D0172].
 
-**The order, and what they test.** The BMET registration comes before this medical, a training-centre teacher says [PV0035]. A medical centre's spokesman explained the test in November 2026: first the body, then a chest X-ray, then blood and urine. Hepatitis B or C, HIV or a venereal disease means unfit [PV0033]. The urine is tested for drugs [PV0034]. If the X-ray looks like a lung problem, the centre marks you unfit for now, tells you to get treatment, and takes you again when you are well [PV0032]. The full steps, the approved centres and how to check them are in the Malaysia doc, Step 2: Medical check in Bangladesh (Bio-Medical), once your VDR is approved.
+**The order, and what they test.** The BMET registration comes before this medical, says a teacher at a training centre (TTC Training, November 2026) [PV0035]. A medical centre's spokesman explained the test to Probash24 in November 2026: first the body, then a chest X-ray, then blood and urine. Hepatitis B or C, HIV or a venereal disease means unfit [PV0033]. The urine is tested for drugs [PV0034]. If the X-ray looks like a lung problem, the centre marks you unfit for now, tells you to get treatment, and takes you again when you are well [PV0032]. The full steps, the approved centres and how to check them are in the Malaysia doc, Step 2: Medical check in Bangladesh (Bio-Medical), once your VDR is approved.
 
 **Complain:** email the ministry at secretary@probashi.gov.bd if a centre asks more than Tk 8,000 or harasses you [D0196].
 
@@ -324,6 +324,22 @@ Special Branch figures, as reported by Bonik Barta [D0028, D0029, D0030]:
 
 In 2021 Dhaka Post found travel agencies charging Tk 30,000 for an "airport contract" for visit-visa trips to Dubai, saying the money went to immigration police [D0083]. Travellers given an "offload" stamp were told to pay more, such as Tk 45,000 to immigration police through the agency, and one who paid a broker Tk 1.65 lakh was waved through when an officer said "cut his offload" [D0084, D0085]. In 2026 a Home Ministry additional secretary said some complaints of people paying police to get through, or being unjustly stopped, are true [D0036]. In a case the US Embassy in Dhaka filed in February 2024, an accused broker, Ashraful Alam Bhuiyan, admitted that an immigration officer at Shahjalal airport helps him with trafficking for money (see "Forged documents and impersonation" in the Illegal routes doc) [AA0056, LB0003].
 
+**What it costs, and what can go wrong.** "Airport contract" (এয়ারপোর্ট কন্ট্রাক্ট) means a bribe, whatever the seller calls it. These are what people said they paid or were asked:
+
+- October 2020: travel agencies in Bangladesh asked Tk 1.7 to 2 lakh for a Dubai visit visa with the contract, says Akter Hossain, a Bangladeshi in the UAE, on his channel [SC0004].
+- February 2021: a traveller from Chattogram going to Dubai paid Tk 80,000 and was stopped at Chattogram airport. He paid again, Tk 1.25 lakh this time, and travelled (Dhaka Post) [SC0001, SC0002, SC0014]. So he paid twice for one journey, over Tk 2 lakh.
+- February 2021: another man going to Dubai had all his papers in order. He was stopped, paid Tk 30,000, and travelled (Dhaka Post) [SC0013].
+- July 2022: an arrested member of a fake-visa ring spoke of Tk 5 lakh for Dhaka airport (Jamuna TV) [SC0009]. Police said they would look into whether airport staff were involved [SC0010].
+- October 2023: an agency took Tk 52,000 from a man to lift an offload, and it wasn't lifted, says a Bangladeshi in the Philippines who runs the channel Pinoy Bangla Vlog and knows him [SC0007].
+- July 2026: the owner of "Trust and Network", a firm with no licence, told Channel 24 that it sends workers to Europe this way [SC0011, SC0015]. A man from Madaripur had paid it Tk 15 lakh for Belarus. He reached the airport at dawn for his flight. The channel says that he was kept there all day; then nobody was at the office either [SC0016, SC0012, SC0017].
+
+The agency has an excuse ready: "The officer isn't on duty today" [SC0005]. Two people wrote to the Pinoy Bangla vlogger that this happened to them. They were offloaded, and the money was gone [SC0006]. He believes that the agency keeps half of it anyway [SC0008]. In 2021 police headquarters said that there was very little room for such things, and that a specific complaint would be investigated [SC0003].
+
+So some people who paid did travel, some paid twice, and some lost it all. You get no receipt, and the country you fly to can still turn you back (see Refused entry at the destination). **If an agency says you need a contract, ask why.** Often it means that your visa doesn't fit what you are going to do. But the man in 2021 had his papers in order and was told to pay too. If that happens to you, see If you are offloaded: that is where to complain.
+
+> **Need to know**
+> - What is an "airport contract" for a visit visa sold for in Dhaka in 2026?
+
 ### Your rights
 
 - The Constitution guarantees equality, non-discrimination by sex, protection of law, personal liberty and freedom of movement (Articles 27, 28, 31, 32 and 36); the three women's writ rests on these [D0048].
@@ -441,6 +457,9 @@ Dubai returnee Jamal Hossain said he and his friend Sohel landed at Hazrat Shahj
 - **Italy:** a re-entry ban of 3 to 5 years, longer in some cases, entered in the Schengen Information System, so it also bars entry to EU and other Schengen states [D0128, VD0003, VD0002].
 
 ### Help after you get home
+
+What returnees did with their savings, and which help reached them: Coming home guide.
+
 
 **Where to apply.** The Minister said in August 2026 that a returnee who is jobless can apply to the Ministry or the Wage Earners' Welfare Board, and that the government plans to give financial and logistic support suited to the person's occupation and to monitor it [AB0103, AB0104]. The government's RAISE project says it has brought 2,53,000 returnees under its reintegration programme and gives referral, training and counselling through 35 district offices, working with seven NGOs including BRAC and IOM (the International Organization for Migration) [AB0110]. A Welfare Board official said in December 2025 that the project registers, counsels and gives incentives to its returnees, about 7% of whom are women, and that it could not rehabilitate everyone who came back [GD0023, GD0024]. In May 2025 its project director said the government had identified and served about 31,000 returnee women, and a ministry additional secretary said the government was working to improve services for returnee women from the airport onward [GD0018, GD0019]. The government's Reintegration Policy for Returnee Migrant Workers 2024 includes gender, according to RMMRU (the Refugee and Migratory Movements Research Unit, a research group) [GD0027]. The chairperson of the SME (small and medium enterprise) Foundation said in May 2025 that most returnees have no skills and that the foundation would work on entrepreneurship, training and finance for returnee women; BRAC said its Network for Bangladeshi Women Migrants would bring organisations together to serve them [GD0020, GD0021]. The SME Foundation trains returnees in business planning, financial literacy, trade licences, TIN (tax identification number), BSTI (Bangladesh Standards and Testing Institution) certificates and markets, work its managing director called still at a very early stage [AB0139].
 

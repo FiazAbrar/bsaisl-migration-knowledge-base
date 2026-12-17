@@ -6,7 +6,7 @@
  *   headings plus itself ("Work visa > Step 1 > Documents"). Text before the first heading is "Introduction".
  * - Citations like `[A0123, N0045]` are removed. When only news or NGO sources back a sentence it is marked
  *   "(news report)", and when only YouTube videos do, "(YouTube video)": one person's word, or a seller's. A year
- *   is added when the newest source is older than 2025.
+ *   is added when the newest source, official or not, is older than 2025.
  * - A `> **Need to know**` block becomes OPEN QUESTIONS, which the bot must never state as fact.
  * - Sections longer than MAX_WORDS are split into parts.
  */
@@ -49,8 +49,9 @@ export function citationMarker(ids: string[], kinds: FactKinds): string {
   const found = ids.map((id) => kinds.get(id)).filter((k) => k !== undefined);
   if (found.length === 0) return "";
   const official = found.filter((k) => k.sourceType.startsWith("official"));
-  const use = official.length > 0 ? official : found;
-  const years = use.map((k) => k.year).filter((y) => /^\d+$/.test(y));
+  // The newest of all the sources, not only the official ones: a sentence with the 2019 legal maximum and a 2026
+  // report of the real price was marked "(2019)", and the bot told people the price was from 2019.
+  const years = found.map((k) => k.year).filter((y) => /^\d+$/.test(y));
   const year = years.length > 0 ? String(Math.max(...years.map(Number))) : "";
   const old = year && Number(year) < 2025 ? year : "";
   if (official.length > 0) return old ? ` (${old})` : "";

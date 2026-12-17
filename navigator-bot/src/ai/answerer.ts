@@ -13,7 +13,7 @@ import {
 } from "ai";
 import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts";
 import { logger } from "../ops/logger.ts";
-import { unsupportedNumbers } from "./numbers.ts";
+import { hasAmount, unsupportedNumbers } from "./numbers.ts";
 import { countrySummaries, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
 import { guideTools, type ToolSession } from "./tools.ts";
@@ -21,8 +21,28 @@ import { guideTools, type ToolSession } from "./tools.ts";
 export const MAX_STEPS = 8;
 const NO_TEXT = "The model returned no text";
 const CUT_OFF =
-  "[Automatic check, not from the person] Your reply was cut off at the length limit. Write the whole " +
-  "answer again, shorter, with its source line.";
+  "A first draft was cut off at the length limit. Write the whole answer shorter, with its source line.";
+
+const NOTHING_OPENED =
+  "A first draft answered without opening any guide section, so it could only say what anyone could. Call " +
+  "read_sections first, with the sections that hold what this person doesn't know, then write.";
+
+/**
+ * Asks for the reply again after a failed check. The note goes in the instructions, and the draft stays out of
+ * the conversation: with the draft there as a sent message and the note after it as the person's, the model
+ * answered its own draft ("your calculation is right") instead of the person.
+ */
+function askAgain(system: SystemModelMessage[], note: string): SystemModelMessage[] {
+  return [
+    ...system,
+    {
+      role: "system",
+      content:
+        `# Writing this reply again\n\n${note}\n\nThe person never saw that draft. Write the reply to their last ` +
+        "message as if for the first time: don't mention a draft, a check or a correction.",
+    },
+  ];
+}
 
 export interface AiAnswererOptions {
   model: LanguageModel;
@@ -59,6 +79,23 @@ export function banglaNewsMarkers(text: string): string {
     .replace(/\(news report\)/gi, "(খবর অনুযায়ী)")
     .replace(/\(YouTube video, (\d{4})\)/gi, "($1 সালের ইউটিউব ভিডিও থেকে)")
     .replace(/\(YouTube video\)/gi, "(ইউটিউব ভিডিও থেকে)");
+}
+
+const HOW_LONG = /(?:[0-9০-৯]+|এক|দুই|তিন|চার|পাঁচ|ছয়|ছয়|সাত|আট|নয়|নয়|দশ|কয়েক|কয়েক)\s*(?:বছর|মাস|সপ্তাহ|দিন)/;
+const FEELING = /কষ্ট|কঠিন|দুশ্চিন্তা|চাপ|ভয়|ভয়|ভয়ের|আশায়|আশায়|অপেক্ষা|একা/;
+/** A first sentence that also tells them to do something, or gives a fact, stays. */
+const SAYS_MORE = /:|করুন|দেবেন|যাবেন|নেবেন|টাকা|জরিমানা|[A-Za-z]{2}|[0-9]{3}/;
+
+/**
+ * Drops an opening line of sympathy that repeats a length of time ("two years without news is hard"). The model
+ * often ties the time to the wrong thing (he was undocumented for two years, not missing), in spite of being told
+ * not to, and the person knows how long it has been.
+ */
+export function withoutGarbledSympathy(text: string): string {
+  const first = /^\s*([^।\n]+।)\s*(?=\S)/.exec(text);
+  const line = first?.[1];
+  if (!first || !line || !HOW_LONG.test(line) || !FEELING.test(line) || SAYS_MORE.test(line)) return text;
+  return text.slice(first[0].length).replace(/^(?:তবুও|তবু|তবে|কিন্তু|তাই),?\s+/, "");
 }
 
 /**
@@ -176,12 +213,24 @@ export class AiAnswerer implements Answerer {
     // A reply that stopped at the output cap ends mid-sentence: ask once for a shorter one.
     if (first.cutOff) {
       logger.warn("The answer was cut off at the length limit; asking again");
-      const again = await this.generate(
-        system,
-        [...messages, { role: "assistant", content: text }, { role: "user", content: CUT_OFF }],
-        input,
-        session,
-      ).catch(() => undefined);
+      const again = await this.generate(askAgain(system, CUT_OFF), messages, input, session).catch(
+        () => undefined,
+      );
+      if (again) {
+        text = again.text;
+        cost += again.cost;
+        usage.steps += again.steps;
+        usage.inputTokens += again.inputTokens;
+        usage.outputTokens += again.outputTokens;
+      }
+    }
+    // A price, a pay or any other figure, in the question or the reply, is something to look up: a reply written
+    // without opening a guide came from the short country summaries alone, and said nothing new.
+    if (session.ids.length === 0 && (hasAmount(input.text) || hasAmount(text))) {
+      logger.warn("The answer used figures but opened no guide section; asking again");
+      const again = await this.generate(askAgain(system, NOTHING_OPENED), messages, input, session).catch(
+        () => undefined,
+      );
       if (again) {
         text = again.text;
         cost += again.cost;
@@ -204,19 +253,13 @@ export class AiAnswerer implements Answerer {
       const missing = unsupported;
       logger.warn({ count: missing.length }, "Answer had numbers not found in the guides; asking again");
       const retry = await this.generate(
-        system,
-        [
-          ...messages,
-          { role: "assistant", content: text },
-          {
-            role: "user",
-            content:
-              `[Automatic check, not from the person] These numbers in your reply are not in the guide text you ` +
-              `read: ${missing.join(", ")}. Check them in the guides and correct them, or remove them. If you worked one out yourself, keep ` +
-              "it if the sum is right, and show the numbers it comes from. " +
-              "Reply again with the full corrected answer only.",
-          },
-        ],
+        askAgain(
+          system,
+          `A first draft used numbers that are not in the guide text it read: ${missing.join(", ")}. Open the ` +
+            "sections you need. Use one of these numbers only if you find it there, or if it is your own sum and " +
+            "you show the numbers it comes from.",
+        ),
+        messages,
         input,
         session,
       );
@@ -230,7 +273,9 @@ export class AiAnswerer implements Answerer {
       text = retry.text;
     }
     return {
-      text: tidyAnswer(withSourceNames(text, input.kb, session.ids, input.lang), input.lang),
+      text: withoutGarbledSympathy(
+        tidyAnswer(withSourceNames(text, input.kb, session.ids, input.lang), input.lang),
+      ),
       costUsd: cost,
       trace: {
         seen: session.seen,

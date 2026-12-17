@@ -453,21 +453,21 @@ This comes from six YouTube videos on five channels, February 2023 to October 20
 
 **What it costs, and who gets it.** BOESL takes Tk 44,850 or Tk 56,350, and you pay the visa fee and the Dhaka medical yourself <sup>[4](#o4)</sup>. We found no total from anyone who paid it. Our sums use Tk 1 lakh, which is our guess.
 
-People in Brunei still hear other prices. In January 2026 a driver there for 12 years said brokers take Tk 2.5 to 4 lakh, and that it takes two years to earn back <sup>[N43](#n43), [10:16](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=616s), [10:25](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=625s)</sup>. The government way costs little, he said <sup>[N43](#n43), [10:21](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=621s)</sup>. Another man had heard of Tk 5 lakh even "the government way", because brokers take it <sup>[N43](#n43), [5:12](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=312s)</sup>. BOESL has no agents and takes no cash <sup>[4](#o4)</sup>. So anyone who asks for lakhs in BOESL's name isn't BOESL.
+People in Brunei still hear other prices. In January 2026 a Bangladeshi driver there for 12 years told the channel Man From Bangladesh that brokers take Tk 2.5 to 4 lakh, and that it takes two years to earn back <sup>[N43](#n43), [10:16](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=616s), [10:25](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=625s)</sup>. The government way costs little, he said <sup>[N43](#n43), [10:21](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=621s)</sup>. Another man in the same video, there about three and a half years, had heard of Tk 5 lakh even "the government way", because brokers take it <sup>[N43](#n43), [5:12](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=312s)</sup>. BOESL has no agents and takes no cash <sup>[4](#o4)</sup>. So anyone who asks for lakhs in BOESL's name isn't BOESL.
 
-**The interview.** One man applied in 2024. A text message with his date came about a month later <sup>[N44 (2024)](#n44), [0:00](https://www.youtube.com/watch?v=PrHcUc92jzM&t=0s)</sup>. He was asked by video call which tools and materials his trade uses <sup>[N44 (2024)](#n44), [9:21](https://www.youtube.com/watch?v=PrHcUc92jzM&t=561s)</sup>. He had seven or eight years in Brunei and still wasn't picked <sup>[N44 (2024)](#n44), [11:38](https://www.youtube.com/watch?v=PrHcUc92jzM&t=698s)</sup>. He says he first went there without learning a trade <sup>[N44 (2024)](#n44), [10:00](https://www.youtube.com/watch?v=PrHcUc92jzM&t=600s)</sup>. He suspects a ring, but has no proof, and thought so before he went <sup>[N44 (2024)](#n44), [8:21](https://www.youtube.com/watch?v=PrHcUc92jzM&t=501s)</sup>. Be ready to name the tools and steps of the trade you apply for.
+**The interview.** Sumon Khan, who had worked in Brunei before, applied in 2024 and filmed it (his own channel, October 2024). A text message with his date came about a month later <sup>[N44 (2024)](#n44), [0:00](https://www.youtube.com/watch?v=PrHcUc92jzM&t=0s)</sup>. He was asked by video call which tools and materials his trade uses <sup>[N44 (2024)](#n44), [9:21](https://www.youtube.com/watch?v=PrHcUc92jzM&t=561s)</sup>. He had seven or eight years there and still wasn't picked <sup>[N44 (2024)](#n44), [11:38](https://www.youtube.com/watch?v=PrHcUc92jzM&t=698s)</sup>. He says he first went there without learning a trade <sup>[N44 (2024)](#n44), [10:00](https://www.youtube.com/watch?v=PrHcUc92jzM&t=600s)</sup>. He suspects a ring, but has no proof, and thought so before he went <sup>[N44 (2024)](#n44), [8:21](https://www.youtube.com/watch?v=PrHcUc92jzM&t=501s)</sup>. Be ready to name the tools and steps of the trade you apply for.
 
 **What people find**
 
-- **Pay by the day.** A building worker on film in October 2026 gets BND 20 a day <sup>[N45](#n45), [1:33](https://www.youtube.com/watch?v=6Wf_G4HzUE0&t=93s)</sup>. He also asks viewers who want to come to contact him <sup>[N46](#n46), [2:20](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=140s)</sup>. Don't: only BOESL may send you <sup>[N1 (2024)](#n1)</sup>. A man there over three years says Chinese companies pay a labourer BND 35 to 40 a day, and Bangladeshi-run ones BND 30 to 35 <sup>[N43](#n43), [3:15](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=195s), [3:22](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=202s)</sup>. BOESL's notices offer BND 20 to 22 <sup>[4](#o4)</sup>, so plan on that.
-- **Rain.** At Bangladeshi-run companies, he says, no work means no pay that day <sup>[N43](#n43), [3:39](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=219s)</sup>.
-- **The first month's pay is held back,** the building worker says <sup>[N46](#n46), [0:36](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=36s)</sup>.
-- **Medical and insurance.** He says workers pay these <sup>[N46](#n46), [0:45](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=45s)</sup>. The agreement with BOESL says the employer pays <sup>[21 (2024)](#o21)</sup>.
-- **No work at first.** In 2023 a man said newcomers may sit for one or two months <sup>[N47 (2023)](#n47), [6:01](https://www.youtube.com/watch?v=2BLk7BZP8L8&t=361s)</sup>. That was before BOESL became the only way.
+- **Pay by the day.** Hasibur, a Bangladeshi building worker there, gets BND 20 a day (Probashi Hasibur, October 2026) <sup>[N45](#n45), [1:33](https://www.youtube.com/watch?v=6Wf_G4HzUE0&t=93s)</sup>. He also asks viewers who want to come to contact him <sup>[N46](#n46), [2:20](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=140s)</sup>. Don't: only BOESL may send you <sup>[N1 (2024)](#n1)</sup>. A man there about three and a half years (interviewed by Man From Bangladesh, January 2026) says Chinese companies pay a labourer BND 35 to 40 a day, and Bangladeshi-run ones BND 30 to 35 <sup>[N43](#n43), [3:15](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=195s), [3:22](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=202s)</sup>. BOESL's notices offer BND 20 to 22 <sup>[4](#o4)</sup>, so plan on that.
+- **Rain.** At Bangladeshi-run companies, says the same man, no work means no pay that day <sup>[N43](#n43), [3:39](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=219s)</sup>.
+- **The first month's pay is held back,** says Hasibur, the building worker (April 2026) <sup>[N46](#n46), [0:36](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=36s)</sup>.
+- **Medical and insurance.** Hasibur says workers pay these (April 2026) <sup>[N46](#n46), [0:45](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=45s)</sup>. The agreement with BOESL says the employer pays <sup>[21 (2024)](#o21)</sup>.
+- **No work at first.** In February 2023 Arif, a Bangladeshi five years in Brunei, said on his channel BdArif Bruneii that newcomers may sit for one or two months <sup>[N47 (2023)](#n47), [6:01](https://www.youtube.com/watch?v=2BLk7BZP8L8&t=361s)</sup>. That was before BOESL became the only way.
 
-**What one man sent home.** The building worker sent BND 465 in one month, about Tk 44,000 <sup>[N45](#n45), [3:09](https://www.youtube.com/watch?v=6Wf_G4HzUE0&t=189s), [2:47](https://www.youtube.com/watch?v=6Wf_G4HzUE0&t=167s)</sup>. He doesn't say what his full pay was. He puts living costs at Tk 10,000 to 15,000 <sup>[N46](#n46), [1:46](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=106s)</sup>. Another man says Tk 20,000 at the very least <sup>[N43](#n43), [3:53](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=233s)</sup>.
+**What a building worker sent home.** Hasibur sent BND 465 in one month (Probashi Hasibur, October 2026), about Tk 44,000 <sup>[N45](#n45), [3:09](https://www.youtube.com/watch?v=6Wf_G4HzUE0&t=189s), [2:47](https://www.youtube.com/watch?v=6Wf_G4HzUE0&t=167s)</sup>. He doesn't say what his full pay was. He puts living costs at Tk 10,000 to 15,000 <sup>[N46](#n46), [1:46](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=106s)</sup>. The man there about three and a half years (interviewed by Man From Bangladesh, January 2026) says Tk 20,000 at the very least <sup>[N43](#n43), [3:53](https://www.youtube.com/watch?v=V2yNrb-al9Q&t=233s)</sup>.
 
-**A worked sum.** BND 1 is Tk 95, the rate he got at the counter <sup>[N45](#n45), [2:47](https://www.youtube.com/watch?v=6Wf_G4HzUE0&t=167s)</sup>. We count interest at 24% a year, the most a microcredit NGO may charge <sup>[N48 (2024)](#n48)</sup>.
+**A worked sum.** BND 1 is Tk 95, the rate Hasibur got at the counter <sup>[N45](#n45), [2:47](https://www.youtube.com/watch?v=6Wf_G4HzUE0&t=167s)</sup>. We count interest at 24% a year, the most a microcredit NGO may charge <sup>[N48 (2024)](#n48)</sup>.
 
 - *Goes well:* you paid Tk 1 lakh in all (our guess). You work 26 days <sup>[N46](#n46), [1:36](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=96s)</sup> at BND 20 for 8 hours. That is about Tk 49,000. You spend Tk 15,000. The first month's pay is held back. The debt is gone after about five months.
 - *Goes badly:* you paid a broker Tk 4 lakh. You have no work for two months, then one month's pay is held back. After that you get 20 days a month (our guess) and spend Tk 20,000. About Tk 18,000 is left. The debt takes about three and a half years. The contract is for two.
@@ -527,7 +527,7 @@ Under the MoC every Brunei agency signs with BOESL, the employer pays <sup>[21 (
 - the employment visa fee and the employment pass fee;
 - the High Commission's visa attestation fee: BND 15 a worker (written "B$" in the source) <sup>[20](#o20)</sup>;
 - the medical examination in Brunei;
-- medical insurance and workmen's compensation insurance <sup>[21 (2024)](#o21)</sup> (one worker said in April 2026 that he paid the medical and insurance himself <sup>[N46](#n46), [0:45](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=45s)</sup>; if you are asked to, ask to see your contract);
+- medical insurance and workmen's compensation insurance <sup>[21 (2024)](#o21)</sup> (Hasibur, a Bangladeshi building worker there, said on his channel Probashi Hasibur in April 2026 that he paid the medical and insurance himself <sup>[N46](#n46), [0:45](https://www.youtube.com/watch?v=7Nc1h_zmpsk&t=45s)</sup>; if you are asked to, ask to see your contract);
 - local transport;
 - an open round-trip air ticket, Dhaka to Brunei and back <sup>[21 (2024)](#o21)</sup>;
 - free food or a food allowance, free housing and medicine <sup>[21 (2024)](#o21)</sup>.
@@ -648,7 +648,7 @@ How a job reaches BOESL: a Brunei employer goes to a licensed Brunei employment 
 ### 4.5 Step 4: The employer gets the licence and your visa
 
 1. <a id="step-4-the-employer-gets-the-licence-and-your-visa-item-1"></a>**Local hiring first.** Before applying for a licence, the employer must advertise the job on JobCentre Brunei for at least 2 weeks; if no local applies, JobCentre issues a Clearance Letter within 3 working days <sup>[18](#o18)</sup>.
-2. <a id="step-4-the-employer-gets-the-licence-and-your-visa-item-2"></a>**The Foreign Worker Licence (LPA).** The Brunei agency applies to the Department of Labour through NLMS (the National Labour Management System, its online system) with BOESL's confirmation letter and the signed MoC; new applications must go through a registered employment agent <sup>[21 (2024)](#o21), [18](#o18), [30 (2024)](#o30)</sup>. The Labour Department's published time is 7 working days, or 18 for construction; the BOESL process note allows about 14 to 28 working days, depending on security vetting <sup>[18](#o18), [21 (2024)](#o21)</sup>. Construction employers are inspected before and after approval, others within 3 to 6 months after <sup>[18](#o18)</sup>.
+2. <a id="step-4-the-employer-gets-the-licence-and-your-visa-item-2"></a>**The Foreign Worker Licence (LPA).** The Brunei agency applies to the Department of Labour through NLMS (the National Labour Management System, its online system) with BOESL's confirmation letter and the signed MoC; new applications must go through a registered employment agent <sup>[21 (2024)](#o21), [18](#o18), [30 (2024)](#o30)</sup>. The Labour Department's published time is 7 working days, or 18 for construction; the BOESL process note allows about 14 to 28 working days, depending on security vetting <sup>[18](#o18), [21 (2024)](#o21)</sup>. Construction employers are inspected before and after approval, others within 3 to 6 months after <sup>[18](#o18)</sup>. **You can't check the licence (LD) yourself.** Only an agency or a company with an NLMS account can look it up, says the Bangladeshi worker in Brunei who runs NoyanRoshni, after asking a friend at a Brunei agency (May 2024) <sup>[N52 (2024)](#n52), [1:07](https://www.youtube.com/watch?v=gqkwVPYRocY&t=67s)</sup>. Ask for both pages: the first is about the company, and the second lists each worker who is coming, so your name must be on it <sup>[N52 (2024)](#n52), [2:03](https://www.youtube.com/watch?v=gqkwVPYRocY&t=123s), [1:54](https://www.youtube.com/watch?v=gqkwVPYRocY&t=114s)</sup>. Then ask BOESL, or someone you trust at a company in Brunei, to look it up. They need the licence number at the top of the first page (the PGB number), and your name, passport number and date of birth <sup>[N52 (2024)](#n52), [2:57](https://www.youtube.com/watch?v=gqkwVPYRocY&t=177s), [3:07](https://www.youtube.com/watch?v=gqkwVPYRocY&t=187s)</sup>. Only a licence made online can be looked up, not a paper ("manual") one: for that, ask BOESL <sup>[N52 (2024)](#n52), [1:33](https://www.youtube.com/watch?v=gqkwVPYRocY&t=93s)</sup>. Don't send your passport number to a stranger who offers to check.
 3. <a id="step-4-the-employer-gets-the-licence-and-your-visa-item-3"></a>**The deposit** is verified and stamped on the licence at the Department of Labour <sup>[21 (2024)](#o21)</sup>.
 4. <a id="step-4-the-employer-gets-the-licence-and-your-visa-item-4"></a>**The employment visa.** The agency applies to Immigration with the licence, the job order from the Department of Labour, your passport copy, the visa form, Form 23, photos and its agency representative card; it takes about 5 working days <sup>[11](#o11), [21 (2024)](#o21), [19 (2024)](#o19)</sup>. Immigration issues a work visa approval letter and faxes it to Brunei's High Commission in Dhaka <sup>[11](#o11)</sup>.
 5. <a id="step-4-the-employer-gets-the-licence-and-your-visa-item-5"></a>**The High Commission's visa attestation.** The Brunei agency takes the visa to the Bangladesh High Commission's labour wing for attestation with <sup>[46](#o46)</sup>:
@@ -723,7 +723,7 @@ How a job reaches BOESL: a Brunei employer goes to a licensed Brunei employment 
 5. <a id="step-6-arrival-and-your-first-weeks-item-5"></a>**Sign the written contract** with the employer <sup>[21 (2024)](#o21)</sup>. The Department of Labour gives foreign workers a compulsory briefing on their labour rights when they sign <sup>[N9](#n9)</sup>. It must be in writing and signed by both of you, and show at least your job, start date, contract length, daily hours, working days, rest day, basic salary, deductions, overtime rate, leave, medical benefits, probation, notice period and repatriation <sup>[30 (2024)](#o30)</sup>.
 6. <a id="step-6-arrival-and-your-first-weeks-item-6"></a>**The 2-year pass.** The agency or employer applies to Immigration to extend the pass, endorsed in your passport for 2 years or as the licence allows <sup>[21 (2024)](#o21)</sup>. Immigration needs the application letter, registration form, Form 23, visa approval, licence copy, the medical check and your passport valid at least 6 months <sup>[11](#o11)</sup>.
 7. <a id="step-6-arrival-and-your-first-weeks-item-7"></a>**Green IC.** You then apply for a green identity card (the card Brunei issues to foreign residents) at Immigration with your passport and approved pass; every foreigner holding a pass for more than 3 months must register for one <sup>[18](#o18), [21 (2024)](#o21), [15](#o15)</sup>.
-8. <a id="step-6-arrival-and-your-first-weeks-item-8"></a>**SIM card and bank account.** Register a prepaid SIM with your green IC, or with your passport and employment pass; DST's Easi SIM pack costs nothing and is activated with a BND 10 recharge within 30 days <sup>[53 (2024)](#o53), [N52](#n52)</sup>. To open a BIBD (Bank Islam Brunei Darussalam) General Saver account you need a valid work permit, your identity card or passport and proof of employment, such as your latest salary slip or employment letter, and must keep at least BND 50 in it <sup>[N53](#n53)</sup>.
+8. <a id="step-6-arrival-and-your-first-weeks-item-8"></a>**SIM card and bank account.** Register a prepaid SIM with your green IC, or with your passport and employment pass; DST's Easi SIM pack costs nothing and is activated with a BND 10 recharge within 30 days <sup>[53 (2024)](#o53), [N53](#n53)</sup>. To open a BIBD (Bank Islam Brunei Darussalam) General Saver account you need a valid work permit, your identity card or passport and proof of employment, such as your latest salary slip or employment letter, and must keep at least BND 50 in it <sup>[N54](#n54)</sup>.
 
 > **Need to know**
 > - What do the 2-year employment pass, the re-entry visa and the green IC cost, and who pays?
@@ -741,11 +741,11 @@ How a job reaches BOESL: a Brunei employer goes to a licensed Brunei employment 
 
 **Company visas from blacklisted or shell firms.** Brunei blacklisted at least 31 fake companies in 2019 for visa trading and harassing Bangladeshi workers, and the High Commission rejected attestation for fake company visas <sup>[N25 (2021)](#n25), [N5 (2020)](#n5)</sup>. Its current blacklist has 29 companies <sup>[10](#o10)</sup>. **How to spot it:** a company on that list, or one whose visa the High Commission has not attested ([Step 4, item 5: The High Commission's visa attestation](#step-4-the-employer-gets-the-licence-and-your-visa-item-5)).
 
-**The broker who keeps your passport and takes a monthly cut.** In 2025 a Bangladeshi, Mahedi Hasan, got 5 years' jail, a BND 50,000 fine and six strokes for trafficking workers in 2018-19: he lured them with false job promises, took their passports, made them pay monthly "legal" or "repatriation" fees and placed them in jobs with little or no pay <sup>[N6](#n6)</sup>. In 2019 another worker said his agent dropped him after a week's work and threatened to have him deported unless he handed over part of his monthly salary <sup>[N54 (2019)](#n54)</sup>.
+**The broker who keeps your passport and takes a monthly cut.** In 2025 a Bangladeshi, Mahedi Hasan, got 5 years' jail, a BND 50,000 fine and six strokes for trafficking workers in 2018-19: he lured them with false job promises, took their passports, made them pay monthly "legal" or "repatriation" fees and placed them in jobs with little or no pay <sup>[N6](#n6)</sup>. In 2019 another worker said his agent dropped him after a week's work and threatened to have him deported unless he handed over part of his monthly salary <sup>[N55 (2019)](#n55)</sup>.
 
 **Rule-breaking on the official route.** Workers recruited under the MoU are still exploited when employers or middlemen break the recruitment rules or the contract <sup>[N22](#n22)</sup>. Brunei penalised six unlicensed recruiters and sub-brokers with fines of BND 1,000 to 2,000, and made four licensed agencies refund fees they had overcharged domestic workers <sup>[N22](#n22)</sup>.
 
-**Brokers who go unpunished at home.** In 2019 Bangladesh suspended the passports of five suspected traffickers in Brunei to force their deportation; Brunei deported at least seven, but none of the ringleaders had been punished in Bangladesh by 2020 <sup>[N54 (2019)](#n54), [N5 (2020)](#n5)</sup>.
+**Brokers who go unpunished at home.** In 2019 Bangladesh suspended the passports of five suspected traffickers in Brunei to force their deportation; Brunei deported at least seven, but none of the ringleaders had been punished in Bangladesh by 2020 <sup>[N55 (2019)](#n55), [N5 (2020)](#n5)</sup>.
 
 **Visa traders inside the company.** The recruitment SOP (standard operating procedure) the High Commission set out in 2022 forbids employers to use their existing workers as manpower brokers and visa traders <sup>[N31 (2022)](#n31)</sup>.
 
@@ -841,7 +841,7 @@ You must do only the job written in your pass and licence, at the licensed addre
 
 ### 4.11 What can get you jailed or deported
 
-1. <a id="what-can-get-you-jailed-or-deported-item-1"></a>**Overstaying.** Staying after your pass expires or is cancelled: up to 90 days, a fine of up to BND 4,000, up to 6 months' jail or both; over 90 days, 3 months to 2 years in jail and at least 3 strokes of the cane <sup>[5 (2024)](#o5)</sup>. The offence can also be settled by a compound payment of up to BND 600 <sup>[5 (2024)](#o5)</sup>. In April 2026 two Bangladeshis got 5 and 6 months' jail and three strokes each <sup>[N55](#n55)</sup>. In 2025 the High Commission recorded 19 Bangladeshis in prison, and 30 by October 2026 <sup>[56](#o56)</sup>.
+1. <a id="what-can-get-you-jailed-or-deported-item-1"></a>**Overstaying.** Staying after your pass expires or is cancelled: up to 90 days, a fine of up to BND 4,000, up to 6 months' jail or both; over 90 days, 3 months to 2 years in jail and at least 3 strokes of the cane <sup>[5 (2024)](#o5)</sup>. The offence can also be settled by a compound payment of up to BND 600 <sup>[5 (2024)](#o5)</sup>. In April 2026 two Bangladeshis got 5 and 6 months' jail and three strokes each <sup>[N56](#n56)</sup>. In 2025 the High Commission recorded 19 Bangladeshis in prison, and 30 by October 2026 <sup>[56](#o56)</sup>.
 2. <a id="what-can-get-you-jailed-or-deported-item-2"></a>**Entering without a valid pass:** 3 months to 2 years in jail and at least 3 strokes <sup>[5 (2024)](#o5)</sup>.
 3. <a id="what-can-get-you-jailed-or-deported-item-3"></a>**Not taking up, or leaving, the job on your pass:** a fine of up to BND 2,000, up to 6 months' jail or both; the employer must report you to Immigration at once <sup>[5 (2024)](#o5)</sup>.
 4. <a id="what-can-get-you-jailed-or-deported-item-4"></a>**Working on a visit pass, freelancing, false papers, returning after removal** (see [Tried by workers](#tried-by-workers)) <sup>[5 (2024)](#o5)</sup>.
@@ -935,8 +935,8 @@ Brunei issues a Domestic Service Work Pass (pas kerja perkhidmatan rumah tangga)
 
 - **Fewer legal protections.** The Employment Order 2009, Brunei's main labour law, does not cover domestic workers except for some provisions <sup>[30 (2024)](#o30)</sup>. The minimum wage has not been extended to domestic work <sup>[N22](#n22)</sup>.
 - **Recruitment fees.** Brunei agencies may charge up to BND 2,000 per migrant worker, and the employer must pay it; observers say fees can run higher, with employers passing part of them on to workers <sup>[N22](#n22)</sup>. In the period covered by the US State Department's 2026 trafficking report, Brunei acted against four licensed agencies that charged domestic workers more than the limit; they got a warning letter and had to refund the excess <sup>[N22](#n22)</sup>.
-- **The risks reported.** Migrant domestic workers in Brunei face deceptive recruitment, contract switching, debt, unauthorised deductions, unpaid wages, passport retention and being kept indoors <sup>[N22](#n22)</sup>. In a 2015 study of Indonesian maids in Brunei, most first-timers had paid most of their own costs before coming; one paid about BND 200 for her work permit, and another borrowed from her future Brunei employer and lost about half her pay each month until the debt was cleared <sup>[N56 (2015)](#n56)</sup>.
-- **Insurance.** Since 1 July 2025, domestic service work pass holders must have medical insurance valid for the whole pass <sup>[N57](#n57)</sup>.
+- **The risks reported.** Migrant domestic workers in Brunei face deceptive recruitment, contract switching, debt, unauthorised deductions, unpaid wages, passport retention and being kept indoors <sup>[N22](#n22)</sup>. In a 2015 study of Indonesian maids in Brunei, most first-timers had paid most of their own costs before coming; one paid about BND 200 for her work permit, and another borrowed from her future Brunei employer and lost about half her pay each month until the debt was cleared <sup>[N57 (2015)](#n57)</sup>.
+- **Insurance.** Since 1 July 2025, domestic service work pass holders must have medical insurance valid for the whole pass <sup>[N58](#n58)</sup>.
 
 <a id="step-1-check-bangladeshs-rules-for-women-domestic-workers"></a>
 
@@ -983,7 +983,7 @@ Processing normally takes five working days, not counting the day you submit <su
 
 ### 5.4 Step 4: After you arrive
 
-Soon after arrival you must give Immigration a medical fit certificate from Brunei's Ministry of Health <sup>[19 (2024)](#o19)</sup>. A worker who arrives without valid insurance gets only a two-week pass until the papers are produced <sup>[N57](#n57)</sup>. You may work only in the job written in your passport endorsement <sup>[19 (2024)](#o19)</sup>. Keep the pass valid: an expired pass is an offence under the Immigration Act, Chapter 17 <sup>[19 (2024)](#o19)</sup>.
+Soon after arrival you must give Immigration a medical fit certificate from Brunei's Ministry of Health <sup>[19 (2024)](#o19)</sup>. A worker who arrives without valid insurance gets only a two-week pass until the papers are produced <sup>[N58](#n58)</sup>. You may work only in the job written in your passport endorsement <sup>[19 (2024)](#o19)</sup>. Keep the pass valid: an expired pass is an offence under the Immigration Act, Chapter 17 <sup>[19 (2024)](#o19)</sup>.
 
 **Scams to watch for:**
 - *An agency fee beyond the legal limit.* Brunei made four licensed agencies refund what they had overcharged domestic workers, and fined six unlicensed recruiters and sub-brokers <sup>[N22](#n22)</sup>.
@@ -1014,7 +1014,7 @@ A Brunei visit visa (social visit visa) is for social visits and holidays only <
 - **Fee:** Tk 2,100 for a single entry, in cash, not refunded if refused <sup>[35](#o35)</sup>.
 - **Processing:** usually five working days, sometimes longer; apply at least two weeks before travel <sup>[35](#o35)</sup>. The High Commission does not speed up a file because you already hold a ticket <sup>[35](#o35)</sup>.
 - **Validity:** the visa is valid for up to three months <sup>[35](#o35)</sup>.
-- **Length of stay:** with valid insurance, Immigration gives a visit pass matching the approved visa; without it, only a two-week pass, which can be extended by showing an insurance certificate to Immigration <sup>[N57](#n57)</sup>.
+- **Length of stay:** with valid insurance, Immigration gives a visit pass matching the approved visa; without it, only a two-week pass, which can be extended by showing an insurance certificate to Immigration <sup>[N58](#n58)</sup>.
 
 > **Need to know**
 > - How many days of stay does the High Commission in Dhaka usually grant on a tourist visit visa: 14, 30 or more?
@@ -1090,13 +1090,13 @@ Incomplete files are not accepted, and papers not in Malay or English need an of
 
 ### 6.7 Step 6: At the Brunei border
 
-Show your passport with the visa and your printed insurance <sup>[35](#o35)</sup>. Without valid insurance you get only a two-week pass <sup>[N57](#n57)</sup>.
+Show your passport with the visa and your printed insurance <sup>[35](#o35)</sup>. Without valid insurance you get only a two-week pass <sup>[N58](#n58)</sup>.
 
 <a id="can-you-work"></a>
 
 ### 6.8 Can you work?
 
-No. The visit visa is for social and holiday visits only <sup>[35](#o35)</sup>. Every foreign worker in Brunei must hold a valid visa and work pass <sup>[11](#o11)</sup>. Working in a job other than the one endorsed in your passport is an offence under Regulation 15(3) of the Immigration Regulations, and Immigration's "Operasi Kakas" raids find such workers <sup>[19 (2024)](#o19), [N58](#n58)</sup>. Overstaying is an offence under section 15(1) of the Immigration Act: Bangladeshis convicted in 2024 to 2026 got five or six months' jail and three strokes of the cane <sup>[N59 (2024)](#n59), [N60](#n60), [N58](#n58)</sup>.
+No. The visit visa is for social and holiday visits only <sup>[35](#o35)</sup>. Every foreign worker in Brunei must hold a valid visa and work pass <sup>[11](#o11)</sup>. Working in a job other than the one endorsed in your passport is an offence under Regulation 15(3) of the Immigration Regulations, and Immigration's "Operasi Kakas" raids find such workers <sup>[19 (2024)](#o19), [N59](#n59)</sup>. Overstaying is an offence under section 15(1) of the Immigration Act: Bangladeshis convicted in 2024 to 2026 got five or six months' jail and three strokes of the cane <sup>[N60 (2024)](#n60), [N61](#n61), [N59](#n59)</sup>.
 
 <a id="if-you-are-refused"></a>
 
@@ -1202,7 +1202,7 @@ Brunei's Ministry of Foreign Affairs offers scholarships for diplomas, bachelor'
 
 - **UTB:** international undergraduate degrees cost, for example, BND 24,000 (business) to BND 27,000 (architecture, product design) per three-year programme; you pay one semester (half a year's fee) in advance to accept the offer <sup>[76](#o76)</sup>.
 - **UBD:** undergraduate fees are charged yearly in Brunei dollars, with new fees from the 2026/2027 intake; on top, a BND 100 acceptance fee, not refunded if you fail to register, and a BND 250 refundable programme deposit <sup>[78 (2024)](#o78)</sup>.
-- **Insurance:** at least BND 5,000 for the whole student pass, from a Brunei insurer arranged by the sponsor <sup>[35](#o35), [N57](#n57)</sup>.
+- **Insurance:** at least BND 5,000 for the whole student pass, from a Brunei insurer arranged by the sponsor <sup>[35](#o35), [N58](#n58)</sup>.
 - **Emergency money:** UBD tells students to bring at least BND 1,000 <sup>[79 (2022)](#o79)</sup>.
 
 > **Need to know**
@@ -1254,7 +1254,7 @@ A Bangladeshi cannot get Brunei's transit visa: it is issued only at Brunei Inte
 
 A dependant visa is for the wife and children under 18 of a man working in Brunei <sup>[37](#o37)</sup>. The worker applies on Form 25 as the holder of an employment pass, giving his pass number and how he will provide security (a guarantee) <sup>[80](#o80), [65](#o65)</sup>. The Work Pass Section at Immigration handles dependant passes, their re-entry visas, extensions and cancellations <sup>[11](#o11)</sup>.
 
-**Who can bring family.** Only professional, technical or managerial staff earning more than BND 1,500 a month, who meet conditions such as their own accommodation, are considered <sup>[N61 (2005)](#n61)</sup>.
+**Who can bring family.** Only professional, technical or managerial staff earning more than BND 1,500 a month, who meet conditions such as their own accommodation, are considered <sup>[N62 (2005)](#n62)</sup>.
 
 > **Need to know**
 > - Does Immigration still apply a salary threshold for a dependant pass (BND 1,500 a month or another figure), and what security deposit does Form 25 require?
@@ -1269,7 +1269,7 @@ The worker files Form 25 at the Work Pass Section with his employment pass detai
 
 #### 10.1.2 Step 2: The dependant visa in Dhaka
 
-Each family member takes to Brunei's High Commission in Dhaka the visa form, two photos, NID and birth certificate copies, passport copies, the Visa Advice from Brunei Immigration (valid three months), a medical test from an enlisted centre (babies under 2 need the checks but no X-ray), a confirmed air ticket and the printed insurance <sup>[35](#o35)</sup>. The fee is Tk 2,100 each, in cash and not refunded if refused, and it takes five working days <sup>[35](#o35)</sup>. Brunei's compulsory medical insurance for foreigners covers private-sector workers' dependants from 1 January 2026, the Borneo Bulletin reported in July 2025 <sup>[N57](#n57)</sup>.
+Each family member takes to Brunei's High Commission in Dhaka the visa form, two photos, NID and birth certificate copies, passport copies, the Visa Advice from Brunei Immigration (valid three months), a medical test from an enlisted centre (babies under 2 need the checks but no X-ray), a confirmed air ticket and the printed insurance <sup>[35](#o35)</sup>. The fee is Tk 2,100 each, in cash and not refunded if refused, and it takes five working days <sup>[35](#o35)</sup>. Brunei's compulsory medical insurance for foreigners covers private-sector workers' dependants from 1 January 2026, the Borneo Bulletin reported in July 2025 <sup>[N58](#n58)</sup>.
 
 **Where to get help:** Immigration's Work Pass Section handles dependant passes; Brunei's High Commission in Dhaka handles the visa (see [Where to get help](#where-to-get-help)) <sup>[11](#o11), [35](#o35)</sup>.
 
@@ -1307,7 +1307,7 @@ Marriage does not give residence quickly <sup>[71 (2024)](#o71), [82](#o82)</sup
 For a Bangladeshi worker, neither is realistic: the PR categories published on 31 December 2024 include none for workers, and citizenship needs 20 years as a PR <sup>[71 (2024)](#o71), [82](#o82)</sup>. Those categories cover children, stepchildren and adopted children of citizens and PRs, spouses of citizens and PRs, and people of proven Bruneian descent <sup>[71 (2024)](#o71)</sup>. Applicants with a foreign nationality must have valid medical insurance <sup>[71 (2024)](#o71)</sup>. Once PR is approved, the entry permit card costs BND 5 for Commonwealth nationals <sup>[83](#o83)</sup>.
 
 > **Need to know**
-> - Brunei's insurance rules mention PRs "under the economic and professional categories" <sup>[N57](#n57)</sup>: what are these categories, and can a long-serving foreign worker apply?
+> - Brunei's insurance rules mention PRs "under the economic and professional categories" <sup>[N58](#n58)</sup>: what are these categories, and can a long-serving foreign worker apply?
 
 Citizenship by naturalisation for someone born abroad needs a residence or entry permit (PR) for at least 20 of the 25 years before applying, the last 2 years continuously in Brunei, good conduct, and a written Malay test for those 18 and over <sup>[82](#o82)</sup>. The 46th citizenship ceremony on 12 November 2026 gave certificates to 710 people: residents who passed the Malay test, children and adopted children of citizens, and wives of Bruneian men <sup>[84](#o84)</sup>.
 
@@ -1317,7 +1317,7 @@ Citizenship by naturalisation for someone born abroad needs a residence or entry
 
 ## 12 Changing visa type
 
-**Visit to work: not allowed in practice.** A work visa approval is sent to the Brunei mission abroad, and the worker collects the visa there with passport and medical report <sup>[11](#o11)</sup>. A business visit visa may not be used to wait for a labour quota or to work <sup>[65](#o65)</sup>. Working on a visit pass, or in a job not endorsed in the passport, is an offence (see [Can you work?](#can-you-work)) <sup>[19 (2024)](#o19), [N58](#n58)</sup>.
+**Visit to work: not allowed in practice.** A work visa approval is sent to the Brunei mission abroad, and the worker collects the visa there with passport and medical report <sup>[11](#o11)</sup>. A business visit visa may not be used to wait for a labour quota or to work <sup>[65](#o65)</sup>. Working on a visit pass, or in a job not endorsed in the passport, is an offence (see [Can you work?](#can-you-work)) <sup>[19 (2024)](#o19), [N59](#n59)</sup>.
 
 **Changing employer (transfer).** A transfer needs the Department of Labour's change-of-contract form, endorsed on the work pass by Immigration (see [Changing employer](#changing-employer)) <sup>[11](#o11)</sup>.
 
@@ -1333,7 +1333,7 @@ Citizenship by naturalisation for someone born abroad needs a residence or entry
 
 Brunei is not a party to the 1951 Refugee Convention or its 1967 Protocol, and it has no system to decide who is a refugee <sup>[85 (2024)](#o85)</sup>. UNHCR (the UN refugee agency) has recommended that Brunei join them, but in 2024 it had still not signed <sup>[85 (2024)](#o85)</sup>. Trafficking victims who need protection but lack papers may avoid the authorities for fear of detention and deportation <sup>[85 (2024)](#o85)</sup>. Brunei has no formal way for foreign trafficking victims to avoid removal to a country where they face hardship <sup>[N22](#n22)</sup>.
 
-There is no asylum route to staying in Brunei: entering or staying without a valid pass is an offence, and overstaying brings jail and caning (see [What overstaying costs](#what-overstaying-costs)) <sup>[85 (2024)](#o85), [N58](#n58)</sup>. Identified and potential trafficking victims can get work permits for as long as the investigation and court case last <sup>[N22](#n22)</sup>. Unpaid wages or a broken contract are complained about in person at the Department of Labour's Labour Enforcement Division, with a police report (see [If you aren't paid or your employer breaks the law](#if-you-arent-paid-or-your-employer-breaks-the-law)) <sup>[30 (2024)](#o30)</sup>.
+There is no asylum route to staying in Brunei: entering or staying without a valid pass is an offence, and overstaying brings jail and caning (see [What overstaying costs](#what-overstaying-costs)) <sup>[85 (2024)](#o85), [N59](#n59)</sup>. Identified and potential trafficking victims can get work permits for as long as the investigation and court case last <sup>[N22](#n22)</sup>. Unpaid wages or a broken contract are complained about in person at the Department of Labour's Labour Enforcement Division, with a police report (see [If you aren't paid or your employer breaks the law](#if-you-arent-paid-or-your-employer-breaks-the-law)) <sup>[30 (2024)](#o30)</sup>.
 
 <a id="having-a-child-in-brunei"></a>
 
@@ -1351,7 +1351,7 @@ There is no asylum route to staying in Brunei: entering or staying without a val
 
 ### 14.2 The child's status
 
-A child born in Brunei to two Bangladeshi parents does not become Bruneian: Brunei gives citizenship automatically by descent from a Bruneian father or by belonging to listed indigenous groups, and everyone else must apply by registration or naturalisation <sup>[85 (2024)](#o85), [N62 (2019)](#n62)</sup>. The child is a Bangladeshi citizen by descent if the father or mother is a Bangladeshi citizen at the birth; if that parent is a citizen by descent only, the birth must be registered at a Bangladesh mission <sup>[87](#o87)</sup>. The child needs its own Brunei pass to stay, usually a dependant pass (see [Dependant pass for a worker's spouse and children](#dependant-pass-for-a-workers-spouse-and-children)) <sup>[37](#o37)</sup>.
+A child born in Brunei to two Bangladeshi parents does not become Bruneian: Brunei gives citizenship automatically by descent from a Bruneian father or by belonging to listed indigenous groups, and everyone else must apply by registration or naturalisation <sup>[85 (2024)](#o85), [N63 (2019)](#n63)</sup>. The child is a Bangladeshi citizen by descent if the father or mother is a Bangladeshi citizen at the birth; if that parent is a citizen by descent only, the birth must be registered at a Bangladesh mission <sup>[87](#o87)</sup>. The child needs its own Brunei pass to stay, usually a dependant pass (see [Dependant pass for a worker's spouse and children](#dependant-pass-for-a-workers-spouse-and-children)) <sup>[37](#o37)</sup>.
 
 > **Need to know**
 > - How long may a baby born in Brunei stay before a dependant pass is issued, and what happens if the parent does not qualify for one?
@@ -1376,26 +1376,26 @@ Remittance from Brunei to Bangladesh was USD 18.3 million in FY2016-17 and rose 
 
 ### 15.1 Use a licensed remitter or bank
 
-Bangladesh's government asks workers to send money only through legal channels, not through hundi (informal transfer through an agent who pays the family in taka from money held in Bangladesh) or other unlicensed agents <sup>[40](#o40)</sup>. Money sent through legal channels earns the receiver a 2.5% government cash incentive, sometimes with a further 2.5% from the bank, and the 2026-27 budget keeps the government incentive <sup>[N63](#n63), [91](#o91)</sup>.
+Bangladesh's government asks workers to send money only through legal channels, not through hundi (informal transfer through an agent who pays the family in taka from money held in Bangladesh) or other unlicensed agents <sup>[40](#o40)</sup>. Money sent through legal channels earns the receiver a 2.5% government cash incentive, sometimes with a further 2.5% from the bank, and the 2026-27 budget keeps the government incentive <sup>[N64](#n64), [91](#o91)</sup>.
 
 In Brunei, only a remitter licensed by BDCB (Brunei Darussalam Central Bank, the central bank and financial regulator) may take money to send abroad, under the Money-Changing and Remittance Businesses Act, Cap 174 <sup>[92](#o92), [93 (1999)](#o93)</sup>. Running a remittance business without a licence carries a fine of up to BND 10,000, up to one year in jail, or both <sup>[93 (1999)](#o93)</sup>. A person who uses an unlicensed operator loses the protection of Brunei's financial laws and can be charged as abetting the operator <sup>[94](#o94)</sup>.
 
 You'll need:
-- For a bKash wallet: the receiver's bKash number and full name exactly as registered <sup>[N63](#n63)</sup>.
+- For a bKash wallet: the receiver's bKash number and full name exactly as registered <sup>[N64](#n64)</sup>.
 - For a bank account: your own or a relative's account in Bangladesh <sup>[95](#o95)</sup>.
 
 1. <a id="use-a-licensed-remitter-or-bank-item-1"></a>**Check the remitter's licence.** BDCB's "List of BDCB Licensees" (bdcb.gov.bn, Regulatory, List of BDCB Licensees; filter Finance Providers and Money Services, then Money Remitters) shows 17 licensed money remitters <sup>[96](#o96)</sup>: Alrame, Cendana, Darul Trustee, K & H, Kemuda, LBC Mabuhay, LR, Magnajaya, Maji, Remittance @ Seconds, Siammali, Thanee, Wadi Shazana, Easternunion, Estetika, Jernik and MoneyMatch Brunei <sup>[96](#o96)</sup>. BDCB's Alert List (bdcb.gov.bn, Consumer, BDCB Alert List) lists companies and individuals that may be wrongly seen as licensed by BDCB, 332 of them as of 29 September 2026, and running a remittance business without a licence is one of its categories <sup>[94](#o94)</sup>. Questions about a remitter's licence: BDCB money services, 2381370, infomcr@bdcb.gov.bn <sup>[92](#o92)</sup>.
 2. <a id="use-a-licensed-remitter-or-bank-item-2"></a>**Choose the channel.**
-   - To a bKash wallet: bKash's partners in Brunei are KHRS Brunei, Western Union and MoneyGram <sup>[N63](#n63)</sup>. BDCB lists K & H Remittance Services at No. 5, Ground Floor, Bangunan Haji Sulaiman, Kampong Sengkurong, 426 1436 <sup>[96](#o96)</sup>.
-   - To a Nagad wallet: Nagad's partner in Brunei is Magnajaya Money Remittance, and Western Union transfers also reach Nagad wallets with the 2.5% incentive <sup>[N64](#n64)</sup>. Magnajaya: Unit 27, Ground Floor, Jalan Sultan Omar Ali Saifuddien, Bandar Seri Begawan, 224 1369 <sup>[96](#o96)</sup>.
+   - To a bKash wallet: bKash's partners in Brunei are KHRS Brunei, Western Union and MoneyGram <sup>[N64](#n64)</sup>. BDCB lists K & H Remittance Services at No. 5, Ground Floor, Bangunan Haji Sulaiman, Kampong Sengkurong, 426 1436 <sup>[96](#o96)</sup>.
+   - To a Nagad wallet: Nagad's partner in Brunei is Magnajaya Money Remittance, and Western Union transfers also reach Nagad wallets with the 2.5% incentive <sup>[N65](#n65)</sup>. Magnajaya: Unit 27, Ground Floor, Jalan Sultan Omar Ali Saifuddien, Bandar Seri Begawan, 224 1369 <sup>[96](#o96)</sup>.
    - Other licensed remitters near where workers live: in the Abdul Razak Complex, Gadong, Alrame (242 1129), Easternunion (244 3399) and Jernik (The Mall, 244 7999) <sup>[96](#o96)</sup>; in Seria Plaza, Kuala Belait district, Maji Remittance Services (322 4560) <sup>[96](#o96)</sup>; MoneyMatch Brunei, 33 Jalan Sultan Omar Ali Saifuddien, 222 2012, moneymatch.com.bn <sup>[96](#o96)</sup>.
    - To a bank account: use a remitter or bank that has a "drawing arrangement" (a correspondent agreement) with a Bangladeshi bank; banks in Bangladesh credit remittances within 3 days at most <sup>[95](#o95)</sup>.
-3. <a id="use-a-licensed-remitter-or-bank-item-3"></a>**Send, and keep the receipt until the family has the money.** For bKash, give the partner the receiver's number and registered name and hand over the cash; up to Tk 2.5 lakh per transfer, as many times as you like <sup>[N63](#n63)</sup>. According to a High Commission press statement reported on 19 September 2024, 116 Bangladeshi workers handed BND 0.72 million (about Tk 7 crore at BND 1 = Tk 97) to Remittance @ Seconds, a Western Union agent, between 31 July and 27 August 2024, and were given fake receipts while the money was never deposited <sup>[N7 (2024)](#n7), [2](#o2)</sup>. The High Commission met BDCB and the remitter, but by then Western Union had given no assurance of a refund <sup>[N7 (2024)](#n7)</sup>; on 4 October 2024 BDCB ordered Remittance @ Seconds to stop taking money from the public for remittance <sup>[N65 (2024)](#n65)</sup>.
-4. <a id="use-a-licensed-remitter-or-bank-item-4"></a>**The family collects.** bKash money can be cashed out at BRAC Bank, City Bank and Q-Cash ATM booths for Tk 7 per thousand <sup>[N63](#n63)</sup>.
+3. <a id="use-a-licensed-remitter-or-bank-item-3"></a>**Send, and keep the receipt until the family has the money.** For bKash, give the partner the receiver's number and registered name and hand over the cash; up to Tk 2.5 lakh per transfer, as many times as you like <sup>[N64](#n64)</sup>. According to a High Commission press statement reported on 19 September 2024, 116 Bangladeshi workers handed BND 0.72 million (about Tk 7 crore at BND 1 = Tk 97) to Remittance @ Seconds, a Western Union agent, between 31 July and 27 August 2024, and were given fake receipts while the money was never deposited <sup>[N7 (2024)](#n7), [2](#o2)</sup>. The High Commission met BDCB and the remitter, but by then Western Union had given no assurance of a refund <sup>[N7 (2024)](#n7)</sup>; on 4 October 2024 BDCB ordered Remittance @ Seconds to stop taking money from the public for remittance <sup>[N66 (2024)](#n66)</sup>.
+4. <a id="use-a-licensed-remitter-or-bank-item-4"></a>**The family collects.** bKash money can be cashed out at BRAC Bank, City Bank and Q-Cash ATM booths for Tk 7 per thousand <sup>[N64](#n64)</sup>.
 
 > **Need to know**
-> - Is "KHRS Brunei" on bKash's partner list the same company as K & H Remittance Services on BDCB's list <sup>[N63](#n63), [96](#o96)</sup>?
-> - Did the 116 workers get their money back, and is Remittance @ Seconds, still on BDCB's licence list, taking money again <sup>[96](#o96), [N65 (2024)](#n65)</sup>?
+> - Is "KHRS Brunei" on bKash's partner list the same company as K & H Remittance Services on BDCB's list <sup>[N64](#n64), [96](#o96)</sup>?
+> - Did the 116 workers get their money back, and is Remittance @ Seconds, still on BDCB's licence list, taking money again <sup>[96](#o96), [N66 (2024)](#n66)</sup>?
 > - What does it cost to send BND 300 or BND 700 to Bangladesh through each licensed remitter, given that Bangladesh Bank's cost survey does not cover Brunei <sup>[97](#o97)</sup>?
 > - Which Brunei remitters and banks have drawing arrangements with Bangladeshi banks (Bangladesh Bank's drawing-arrangement page could not be read) <sup>[95](#o95)</sup>?
 > - What does hundi pay per Brunei dollar compared with the bank rate, and who runs it in Brunei?
@@ -1406,7 +1406,7 @@ You'll need:
 2. If it is not resolved within 90 business days, complain to BDCB's Financial Consumer Issues unit on form FCI-01 <sup>[98](#o98)</sup>: Level 7, Ministry of Finance Building, Commonwealth Drive, Bandar Seri Begawan BB3910; 238 0007 or 8380007; fci@bdcb.gov.bn; counter Monday-Thursday 8:00-11:30 am and 2:00-4:30 pm, Friday 8:15-11:00 am <sup>[98](#o98)</sup>. BDCB can take up to 6 months <sup>[98](#o98)</sup>.
 3. Fraud or cheating is a crime that BDCB does not handle: report it to the Royal Brunei Police Force at the nearest station or on 993 <sup>[98](#o98), [94](#o94)</sup>.
 4. Tell the High Commission's labour wing (see [In Brunei](#in-brunei)).
-5. bKash helpline: 16247, or +88-02-55663001 from a country not listed <sup>[N63](#n63)</sup>.
+5. bKash helpline: 16247, or +88-02-55663001 from a country not listed <sup>[N64](#n64)</sup>.
 
 <a id="carrying-cash-out-of-brunei"></a>
 
@@ -1418,7 +1418,7 @@ Anyone leaving Brunei with cash or traveller's cheques worth BND 15,000 or more 
 
 ### 15.3 Saving and pension in Bangladesh
 
-Brunei's own National Retirement Scheme, SPK (Skim Persaraan Kebangsaan), run since July 2023, covers only Brunei citizens and permanent residents <sup>[N66](#n66)</sup>.
+Brunei's own National Retirement Scheme, SPK (Skim Persaraan Kebangsaan), run since July 2023, covers only Brunei citizens and permanent residents <sup>[N67](#n67)</sup>.
 
 <a id="nrcta-non-resident-convertible-taka-account"></a>
 
@@ -1474,7 +1474,7 @@ Under section 15(1) of the Immigration Act (Cap 17), as listed in the offences s
 - The offence can be settled by a compound (an out-of-court payment) of up to BND 600 <sup>[106](#o106)</sup>.
 - Leaving Brunei other than through a declared immigration checkpoint: a fine of BND 2,000 or 6 months in jail, or a compound of up to BND 600 <sup>[106](#o106)</sup>.
 
-In April 2026 two Bangladeshi men who overstayed were jailed for 5 and 6 months, each with three strokes of the cane <sup>[N55](#n55)</sup>. Anyone who employs or harbours an overstayer can be fined BND 3,000-6,000, jailed up to 2 years, or both (BND 6,000-12,000 or up to 4 years for a repeat offence); where an overstayer is found at a workplace, the penalty is BND 6,000-12,000 or up to 1 year for each one found <sup>[106](#o106)</sup>.
+In April 2026 two Bangladeshi men who overstayed were jailed for 5 and 6 months, each with three strokes of the cane <sup>[N56](#n56)</sup>. Anyone who employs or harbours an overstayer can be fined BND 3,000-6,000, jailed up to 2 years, or both (BND 6,000-12,000 or up to 4 years for a repeat offence); where an overstayer is found at a workplace, the penalty is BND 6,000-12,000 or up to 1 year for each one found <sup>[106](#o106)</sup>.
 
 <a id="amnesties"></a>
 
@@ -1559,15 +1559,15 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 ### 17.2 If you are injured or fall ill
 
 1. <a id="if-you-are-injured-or-fall-ill-item-1"></a>**Tell the employer within 7 days** and claim within 6 months of the accident <sup>[110 (1984)](#o110)</sup>. The employer may, and if the Labour Commissioner directs must, offer a free medical examination within 5 days of the notice <sup>[110 (1984)](#o110)</sup>.
-2. <a id="if-you-are-injured-or-fall-ill-item-2"></a>**Compensation in Brunei.** Under the 1984 text of Cap 74, permanent total incapacity pays 60 months' earnings or BND 36,000, whichever is less, but at least BND 12,000; permanent partial incapacity a proportionate share; temporary incapacity, a periodic payment of two-thirds of monthly earnings, capped at BND 400 a month, less whatever the worker can still earn <sup>[110 (1984)](#o110)</sup>. An insurer's 2021 policy sheet still cites the 1984 edition and also covers medical expenses up to BND 10,000 per worker, at government hospitals and clinics only <sup>[N67 (2021)](#n67)</sup>. The money is paid into the Labour Commissioner's hands, not straight to the worker <sup>[110 (1984)](#o110)</sup>.
+2. <a id="if-you-are-injured-or-fall-ill-item-2"></a>**Compensation in Brunei.** Under the 1984 text of Cap 74, permanent total incapacity pays 60 months' earnings or BND 36,000, whichever is less, but at least BND 12,000; permanent partial incapacity a proportionate share; temporary incapacity, a periodic payment of two-thirds of monthly earnings, capped at BND 400 a month, less whatever the worker can still earn <sup>[110 (1984)](#o110)</sup>. An insurer's 2021 policy sheet still cites the 1984 edition and also covers medical expenses up to BND 10,000 per worker, at government hospitals and clinics only <sup>[N68 (2021)](#n68)</sup>. The money is paid into the Labour Commissioner's hands, not straight to the worker <sup>[110 (1984)](#o110)</sup>.
 3. <a id="if-you-are-injured-or-fall-ill-item-3"></a>**How the claim runs.** The company reports to the Labour Department; the Labour Department gets a medical report from RIPAS (Raja Isteri Pengiran Anak Saleha Hospital, the main government hospital) or the treating hospital and assesses it; the High Commission helps; and the money is sent to the beneficiary in Bangladesh through Brunei's Foreign Ministry and its High Commission in Dhaka <sup>[111](#o111)</sup>.
 4. <a id="if-you-are-injured-or-fall-ill-item-4"></a>**Hospital visits.** The High Commission made 30 hospital visits to Bangladeshis in 2024, 25 in 2025 and 6 in 2026 to October <sup>[112](#o112)</sup>.
-5. <a id="if-you-are-injured-or-fall-ill-item-5"></a>**Going home sick or injured.** On the worker's or family's application, WEWB asks the High Commission to bring the worker home <sup>[113](#o113)</sup>. A free ambulance from Dhaka and Chattogram airports takes sick or injured returnees on request <sup>[114](#o114)</sup>.
-6. <a id="if-you-are-injured-or-fall-ill-item-6"></a>**Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment <sup>[115](#o115)</sup>.
+5. <a id="if-you-are-injured-or-fall-ill-item-5"></a>**Going home sick or injured.** On the worker's or family's application, WEWB asks the High Commission to bring the worker home <sup>[113](#o113)</sup>. The Board's ambulance from Dhaka and Chattogram airports takes sick or injured returnees on request <sup>[114](#o114)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[115](#o115)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
+6. <a id="if-you-are-injured-or-fall-ill-item-6"></a>**Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment <sup>[116](#o116)</sup>.
 7. <a id="if-you-are-injured-or-fall-ill-item-7"></a>**The JBC insurance.** It pays the full Tk 10 lakh for total permanent disability, and for partial disability a share, for example 90% for a whole arm or leg and 50% for one eye <sup>[40](#o40), [49 (2024)](#o49)</sup>. WEWB checks the claim papers and recommends it to JBC <sup>[49 (2024)](#o49)</sup>.
 
 > **Need to know**
-> - Have Cap 74's compensation amounts been raised since the 1984 edition, given that the Act caps death compensation at BND 28,000 but an insurer's 2021 sheet says BND 28,800 <sup>[110 (1984)](#o110), [116](#o116)</sup>?
+> - Have Cap 74's compensation amounts been raised since the 1984 edition, given that the Act caps death compensation at BND 28,000 but an insurer's 2021 sheet says BND 28,800 <sup>[110 (1984)](#o110), [117](#o117)</sup>?
 > - How does an undocumented worker's family pay or get a waiver of a RIPAS hospital bill?
 
 <a id="if-a-worker-dies"></a>
@@ -1575,8 +1575,8 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 ### 17.3 If a worker dies
 
 1. <a id="if-a-worker-dies-item-1"></a>**Death compensation.** For a death at work, on the road or by killing, the legal heirs give the High Commission a power of attorney; the mission's enlisted lawyer takes the case to court; the cheque is paid into the mission's account and sent to WEWB, which pays the heirs <sup>[111](#o111)</sup>. For a government Workmen's Compensation case, the Labour Department process in If you are injured or fall ill, item 3, applies <sup>[111](#o111)</sup>. Under the 1984 text of Cap 74, a worker's wholly dependent family gets 48 months' earnings or BND 28,000, whichever is less, but at least BND 9,600; the employer also pays reasonable burial and medical expenses <sup>[110 (1984)](#o110)</sup>. A death claim must be made within 6 months of the death <sup>[110 (1984)](#o110)</sup>.
-2. <a id="if-a-worker-dies-item-2"></a>**Body home or burial in Brunei.** The family applies to WEWB, which takes the family's choice (body home or local burial) to the High Commission <sup>[117](#o117), [118](#o118)</sup>. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status and the death certificate; free, 7 working days <sup>[62](#o62)</sup>. Bringing a body home from Brunei costs around Tk 4.5 lakh, the High Commission's First Secretary (Labour) said in April 2024 <sup>[N42 (2024)](#n42)</sup>. The High Commission repatriated 14 bodies in 2024, 16 in 2025 and 8 in 2026 to 22 October <sup>[N67 (2021)](#n67)</sup>.
-3. <a id="if-a-worker-dies-item-3"></a>**At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, collectable within 3 months <sup>[12](#o12), [119](#o119)</sup>. You'll need <sup>[120](#o120)</sup>:
+2. <a id="if-a-worker-dies-item-2"></a>**Body home or burial in Brunei.** The family applies to WEWB, which takes the family's choice (body home or local burial) to the High Commission <sup>[118](#o118), [119](#o119)</sup>. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status and the death certificate; free, 7 working days <sup>[62](#o62)</sup>. Bringing a body home from Brunei costs around Tk 4.5 lakh, the High Commission's First Secretary (Labour) said in April 2024 <sup>[N42 (2024)](#n42)</sup>. The High Commission repatriated 14 bodies in 2024, 16 in 2025 and 8 in 2026 to 22 October <sup>[N68 (2021)](#n68)</sup>.
+3. <a id="if-a-worker-dies-item-3"></a>**At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, collectable within 3 months <sup>[12](#o12), [120](#o120)</sup>. You'll need <sup>[121](#o121)</sup>:
    - The deceased's passport copy.
    - A heirship certificate from the local chairman or commissioner.
    - The NID of the wife, father or mother.
@@ -1585,14 +1585,14 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
    - The original airway bill.
    - BMET clearance or membership proof, if any.
 4. <a id="if-a-worker-dies-item-4"></a>**The Tk 3 lakh grant.** If the family took the airport cheque, no separate application is needed; if the body was buried in Brunei, the family applies to WEWB within 1 year of the death <sup>[47](#o47)</sup>. It goes to the spouse, children and parents, or, for an unmarried worker with no living parents, to full siblings, and is paid into a bank account by BEFTN (electronic transfer) <sup>[47](#o47)</sup>. The family applies with a family-members certificate countersigned by the UNO (Upazila Nirbahi Officer), an undertaking on Tk 400 stamp paper, the NOC or death certificate, a bank statement, photos and the deceased's passport copy <sup>[47](#o47)</sup>.
-5. <a id="if-a-worker-dies-item-5"></a>**The JBC insurance: Tk 10 lakh.** It pays in full for natural death, and for accidental death during the cover or within 90 days after it ends <sup>[49 (2024)](#o49)</sup>. WEWB helps the family claim, free, on 16135 <sup>[121](#o121)</sup>.
-6. <a id="if-a-worker-dies-item-6"></a>**Money owed by the employer.** The next of kin can apply to the Ministry (aswelfare@probashi.gov.bd) with proof of status, employer details and amounts owed; the Ministry writes to the High Commission and WEWB within 7 working days <sup>[62](#o62)</sup>. In 2023-24 Bangladesh's labour wings recovered Tk 127.6 crore in 1,852 cases of death compensation, wages and benefits <sup>[122 (2024)](#o122)</sup>.
+5. <a id="if-a-worker-dies-item-5"></a>**The JBC insurance: Tk 10 lakh.** It pays in full for natural death, and for accidental death during the cover or within 90 days after it ends <sup>[49 (2024)](#o49)</sup>. WEWB helps the family claim, free, on 16135 <sup>[122](#o122)</sup>.
+6. <a id="if-a-worker-dies-item-6"></a>**Money owed by the employer.** The next of kin can apply to the Ministry (aswelfare@probashi.gov.bd) with proof of status, employer details and amounts owed; the Ministry writes to the High Commission and WEWB within 7 working days <sup>[62](#o62)</sup>. In 2023-24 Bangladesh's labour wings recovered Tk 127.6 crore in 1,852 cases of death compensation, wages and benefits <sup>[123 (2024)](#o123)</sup>.
 
 <a id="what-happens-in-practice"></a>
 
 #### 17.3.1 What happens in practice
 
-A Bangladeshi worker who died in 2022 while being treated at RIPAS, undocumented, left an unpaid hospital bill of about Tk 16 lakh; the employer paid nothing, no insurance claim was possible, and his body stayed in the hospital morgue for more than two years <sup>[N42 (2024)](#n42), [N68 (2022)](#n68)</sup>. After Ain O Salish Kendra (a Bangladeshi human rights organisation) appealed to the Ministry, the High Commission got the bill waived and the Ministry paid to fly the body home in April 2024 <sup>[N42 (2024)](#n42)</sup>. In 2022 his widow had written to WEWB's director general and was told only that the High Commission had been asked to look into it <sup>[N68 (2022)](#n68)</sup>.
+A Bangladeshi worker who died in 2022 while being treated at RIPAS, undocumented, left an unpaid hospital bill of about Tk 16 lakh; the employer paid nothing, no insurance claim was possible, and his body stayed in the hospital morgue for more than two years <sup>[N42 (2024)](#n42), [N69 (2022)](#n69)</sup>. After Ain O Salish Kendra (a Bangladeshi human rights organisation) appealed to the Ministry, the High Commission got the bill waived and the Ministry paid to fly the body home in April 2024 <sup>[N42 (2024)](#n42)</sup>. In 2022 his widow had written to WEWB's director general and was told only that the High Commission had been asked to look into it <sup>[N69 (2022)](#n69)</sup>.
 
 > **Need to know**
 > - Of what causes do Bangladeshis in Brunei die, and how many are buried in Brunei rather than sent home?
@@ -1606,57 +1606,57 @@ A Bangladeshi worker who died in 2022 while being treated at RIPAS, undocumented
 1. <a id="if-you-lose-the-job-item-1"></a>**Complain in Brunei.** Unpaid wages and repatriation are among the complaints Brunei's Labour Department handles; file a police report first, then complain in person or online (see [If you aren't paid or your employer breaks the law](#if-you-arent-paid-or-your-employer-breaks-the-law)) <sup>[30 (2024)](#o30)</sup>.
 2. <a id="if-you-lose-the-job-item-2"></a>**Tell the High Commission's labour wing,** which takes complaints on its complaint sheet and mediates (see [Help from the High Commission](#help-from-the-high-commission)) <sup>[57](#o57), [58](#o58)</sup>.
 3. <a id="if-you-lose-the-job-item-3"></a>**From Bangladesh,** you or your family can apply to the Ministry about unpaid wages, allowances or insurance; free, 7 working days <sup>[62](#o62)</sup>.
-4. <a id="if-you-lose-the-job-item-4"></a>**Job-loss insurance.** Tk 50,000 if you lose the job and return within 6 months of going, but not if you went entirely at the employer's cost <sup>[49 (2024)](#o49)</sup>. Claim through WEWB with proof of clearance or membership and a passport copy <sup>[121](#o121)</sup>.
+4. <a id="if-you-lose-the-job-item-4"></a>**Job-loss insurance.** Tk 50,000 if you lose the job and return within 6 months of going, but not if you went entirely at the employer's cost <sup>[49 (2024)](#o49)</sup>. Claim through WEWB with proof of clearance or membership and a passport copy <sup>[122](#o122)</sup>.
 5. <a id="if-you-lose-the-job-item-5"></a>**If you can't get home,** a relative in Bangladesh can ask the Ministry for help (see [Help from Bangladesh](#help-from-bangladesh)) <sup>[62](#o62)</sup>.
 
 **If a claim stalls:**
 - Probash-Bondhu call centre (WEWB): 16135, +8809610102030 from abroad <sup>[14](#o14)</sup>.
 - JBC Group Insurance Division: 02-223381423, gid@jbc.gov.bd <sup>[49 (2024)](#o49)</sup>.
-- WEWB complaints focal person: 02-222220976, ad.pro@wewb.gov.bd <sup>[122 (2024)](#o122)</sup>.
+- WEWB complaints focal person: 02-222220976, ad.pro@wewb.gov.bd <sup>[123 (2024)](#o123)</sup>.
 
 <a id="coming-home"></a>
 
 ## 18 Coming home
 
-At Dhaka, Chattogram and Sylhet airports, WEWB's Probashi Kallyan (expatriate welfare) desks meet returning workers <sup>[12](#o12), [120](#o120)</sup>.
+At Dhaka, Chattogram and Sylhet airports, WEWB's Probashi Kallyan (expatriate welfare) desks meet returning workers <sup>[12](#o12), [121](#o121)</sup>.
 
 1. <a id="coming-home-item-1"></a>**Leaving Brunei with cash.** Declare BND 15,000 or more (see [Carrying cash out of Brunei](#carrying-cash-out-of-brunei)) <sup>[99](#o99)</sup>.
-2. <a id="coming-home-item-2"></a>**At the airport in Bangladesh.** The desks help with customs clearance and lost luggage, take complaints from abused or cheated returnees and give Tk 5,000 to women back within 1 year after abuse or fraud <sup>[120](#o120), [12](#o12)</sup>. A free ambulance from Dhaka and Chattogram airports takes sick or injured returnees on the family's application <sup>[114](#o114)</sup>. Desks:
-   - Dhaka: +88 02 8901040, +880 1971 430203, welfaredesk@gmail.com <sup>[120](#o120)</sup>.
-   - Chattogram: +880 2333300957, +880 1912542185, pkd.chattogram@wewb.gov.bd <sup>[120](#o120)</sup>.
-   - Sylhet: 01321158330, 01973-898375, pkdsylhet@gmail.com <sup>[120](#o120)</sup>.
+2. <a id="coming-home-item-2"></a>**At the airport in Bangladesh.** The desks help with customs clearance and lost luggage, take complaints from abused or cheated returnees and give Tk 5,000 to women back within 1 year after abuse or fraud <sup>[121](#o121), [12](#o12)</sup>. The Board's ambulance from Dhaka and Chattogram airports takes sick or injured returnees on the family's application <sup>[114](#o114)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[115](#o115)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. Desks:
+   - Dhaka: +88 02 8901040, +880 1971 430203, welfaredesk@gmail.com <sup>[121](#o121)</sup>.
+   - Chattogram: +880 2333300957, +880 1912542185, pkd.chattogram@wewb.gov.bd <sup>[121](#o121)</sup>.
+   - Sylhet: 01321158330, 01973-898375, pkdsylhet@gmail.com <sup>[121](#o121)</sup>.
 
    > **Need to know**
    > - Which desk numbers answer now, given that BMET's citizen charter gives Chattogram 01913631797 and Sylhet 01558277904 <sup>[12](#o12)</sup>?
-3. <a id="coming-home-item-3"></a>**A place to stay.** The Wage Earners' Centre near Shahjalal airport takes returnees for Tk 100 admission and Tk 200 a night; book at wec.wewb.gov.bd or in person, with clearance or membership proof, a passport copy and the air ticket copy <sup>[123](#o123)</sup>. The Probashi Lounge at the airport gives workers with clearance or membership free wifi and phone calls and food at up to 30% off <sup>[124](#o124)</sup>.
+3. <a id="coming-home-item-3"></a>**A place to stay.** The Wage Earners' Centre near Shahjalal airport takes returnees for Tk 100 admission and Tk 200 a night; book at wec.wewb.gov.bd or in person, with clearance or membership proof, a passport copy and the air ticket copy <sup>[124](#o124)</sup>. The Probashi Lounge at the airport gives workers with clearance or membership free wifi and phone calls and food at up to 30% off <sup>[125](#o125)</sup>.
 
 <a id="what-you-can-bring-home"></a>
 
 ### 18.1 What you can bring home
 
-Bangladesh's Non-tourist Passenger Baggage Rules 2025 set what a returning worker may bring <sup>[125](#o125)</sup>.
-- Baggage: up to 65 kg duty-free for a passenger aged 12 or over, plus more for clothes and personal items <sup>[125](#o125)</sup>.
-- One of each listed item duty-free, such as a laptop, TV up to 29 inches, rice cooker or fan <sup>[125](#o125)</sup>.
-- Phones: 2 used and 1 new mobile phone, the new one once a year <sup>[126](#o126)</sup>.
-- Jewellery: up to 100 g of gold or 200 g of silver jewellery, declared, once a year, no more than 12 pieces of one type <sup>[125](#o125), [126](#o126)</sup>.
-- Gold bar: one bar up to 117 g (10 tola) once a year, declared, at Tk 5,000 duty per 11.664 g; more is confiscated <sup>[126](#o126)</sup>.
-- With duty: TV 30-36 inches Tk 10,000, refrigerator Tk 5,000, split AC Tk 15,000 and others <sup>[125](#o125)</sup>.
-- Not allowed: alcohol, for a Bangladeshi passport holder <sup>[125](#o125)</sup>.
-- Declaring: fill in the baggage declaration form (Schedule 1); with nothing to declare, use the green channel <sup>[125](#o125)</sup>. A missed declaration can still be made within 30 days <sup>[125](#o125)</sup>.
-- Money: up to USD 10,000 in foreign currency without declaring; above that, declare it to customs on the FMJ currency declaration form <sup>[127 (2020)](#o127), [126](#o126)</sup>. Customs emergency line: +88 01319-056591 <sup>[126](#o126)</sup>.
+Bangladesh's Non-tourist Passenger Baggage Rules 2025 set what a returning worker may bring <sup>[126](#o126)</sup>.
+- Baggage: up to 65 kg duty-free for a passenger aged 12 or over, plus more for clothes and personal items <sup>[126](#o126)</sup>.
+- One of each listed item duty-free, such as a laptop, TV up to 29 inches, rice cooker or fan <sup>[126](#o126)</sup>.
+- Phones: 2 used and 1 new mobile phone, the new one once a year <sup>[127](#o127)</sup>.
+- Jewellery: up to 100 g of gold or 200 g of silver jewellery, declared, once a year, no more than 12 pieces of one type <sup>[126](#o126), [127](#o127)</sup>.
+- Gold bar: one bar up to 117 g (10 tola) once a year, declared, at Tk 5,000 duty per 11.664 g; more is confiscated <sup>[127](#o127)</sup>.
+- With duty: TV 30-36 inches Tk 10,000, refrigerator Tk 5,000, split AC Tk 15,000 and others <sup>[126](#o126)</sup>.
+- Not allowed: alcohol, for a Bangladeshi passport holder <sup>[126](#o126)</sup>.
+- Declaring: fill in the baggage declaration form (Schedule 1); with nothing to declare, use the green channel <sup>[126](#o126)</sup>. A missed declaration can still be made within 30 days <sup>[126](#o126)</sup>.
+- Money: up to USD 10,000 in foreign currency without declaring; above that, declare it to customs on the FMJ currency declaration form <sup>[128 (2020)](#o128), [127](#o127)</sup>. Customs emergency line: +88 01319-056591 <sup>[127](#o127)</sup>.
 
 <a id="support-after-return"></a>
 
 ### 18.2 Support after return
 
-1. <a id="support-after-return-item-1"></a>**PKB rehabilitation loan.** Returnees starting a project can borrow up to Tk 50 lakh (up to Tk 3 lakh without collateral) from Probashi Kallyan Bank, with a 0.50% processing fee and a 0.50% documentation fee, each at most Tk 15,000 <sup>[128](#o128)</sup>. You need an updated trade licence, project details, a guarantor and the papers of your return <sup>[128](#o128)</sup>. In 2021 only about 2% of pandemic returnees got PKB's special reintegration loan, and a returnee said its conditions put him off <sup>[N69 (2021)](#n69)</sup>. PKB helpline: 16238, +880 9677-787878 from abroad <sup>[128](#o128)</sup>.
-2. <a id="support-after-return-item-2"></a>**WEWB reintegration help.** WEWB's World Bank-funded RAISE (Recovery and Advancement of Informal Sector Employment) project gave returnees cash incentives, self-employment help and training until June 2026 <sup>[129](#o129), [122 (2024)](#o122)</sup>.
+1. <a id="support-after-return-item-1"></a>**PKB rehabilitation loan.** Returnees starting a project can borrow up to Tk 50 lakh (up to Tk 3 lakh without collateral) from Probashi Kallyan Bank, with a 0.50% processing fee and a 0.50% documentation fee, each at most Tk 15,000 <sup>[129](#o129)</sup>. You need an updated trade licence, project details, a guarantor and the papers of your return <sup>[129](#o129)</sup>. In 2021 only about 2% of pandemic returnees got PKB's special reintegration loan, and a returnee said its conditions put him off <sup>[N70 (2021)](#n70)</sup>. PKB helpline: 16238, +880 9677-787878 from abroad <sup>[129](#o129)</sup>.
+2. <a id="support-after-return-item-2"></a>**WEWB reintegration help.** WEWB's World Bank-funded RAISE (Recovery and Advancement of Informal Sector Employment) project gave returnees cash incentives, self-employment help and training until June 2026 <sup>[130](#o130), [123 (2024)](#o123)</sup>.
 
    > **Need to know**
-   > - Which RAISE services continue after June 2026 <sup>[129](#o129)</sup>?
-3. <a id="support-after-return-item-3"></a>**BRAC Migration Programme.** BRAC, a development organisation founded in Bangladesh in 1972 and the organisation behind this guide, gives returnees airport help, counselling, help to start earning and legal assistance <sup>[130](#o130), [131](#o131)</sup>.
-4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children: Tk 27,500 a year at SSC (Secondary School Certificate) level and Tk 34,000 at HSC (Higher Secondary Certificate) level <sup>[122 (2024)](#o122)</sup>.
-5. <a id="support-after-return-item-5"></a>**If your family is threatened** or its property seized, apply to WEWB, which acts through the local administration <sup>[122 (2024)](#o122), [132](#o132)</sup>.
+   > - Which RAISE services continue after June 2026 <sup>[130](#o130)</sup>?
+3. <a id="support-after-return-item-3"></a>**BRAC Migration Programme.** BRAC, a development organisation founded in Bangladesh in 1972 and the organisation behind this guide, gives returnees airport help, counselling, help to start earning and legal assistance <sup>[131](#o131), [132](#o132)</sup>.
+4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children: Tk 27,500 a year at SSC (Secondary School Certificate) level and Tk 34,000 at HSC (Higher Secondary Certificate) level <sup>[123 (2024)](#o123)</sup>.
+5. <a id="support-after-return-item-5"></a>**If your family is threatened** or its property seized, apply to WEWB, which acts through the local administration <sup>[123 (2024)](#o123), [133](#o133)</sup>.
 
 <a id="contacts"></a>
 
@@ -1671,9 +1671,9 @@ Bangladesh's Non-tourist Passenger Baggage Rules 2025 set what a returning worke
   - Minister Jamal Uddin Ahmed: jamal.uddin@mofa.gov.bd <sup>[61](#o61)</sup>.
   - Labour wing: Administrative Officer (Labour) Md Ekhlas Uddin, 2342420 extension 104, labourwingbrunei@gmail.com <sup>[61](#o61)</sup>. WEWB lists the First Secretary (Labour) on +673 2342460, fsbrunei@probashi.gov.bd <sup>[16](#o16)</sup>.
   - Legal Assistant: 2342420 <sup>[61](#o61)</sup>.
-- **High Commission consular camps:** held outside the capital, for example in Seria (Seria Plaza, Jalan Sultan Omar Ali, 2nd floor) on 6 November 2026, 4-9 pm, for workers in Lumut, Seria and Kuala Belait: e-passports, attestation, birth registration and advice <sup>[133](#o133)</sup>.
+- **High Commission consular camps:** held outside the capital, for example in Seria (Seria Plaza, Jalan Sultan Omar Ali, 2nd floor) on 6 November 2026, 4-9 pm, for workers in Lumut, Seria and Kuala Belait: e-passports, attestation, birth registration and advice <sup>[134](#o134)</sup>.
 - **Labour Department, Labour Enforcement Division:** 2381848 (office hours), 7298989 (after hours, also WhatsApp), led@buruh.gov.bn or info.buruh@buruh.gov.bn; online complaints at nlms.gov.bn; Jalan Dewan Majlis, Bandar Seri Begawan BS3910 <sup>[30 (2024)](#o30), [N36](#n36), [N34](#n34), [15](#o15)</sup>.
-- **Immigration and National Registration Department (INRD):** Jalan Menteri Besar, Bandar Seri Begawan BB3910; +673 7299550; info@immigration.gov.bn; hotline 8734888 or 8753888 for reporting immigration offences <sup>[134](#o134)</sup>.
+- **Immigration and National Registration Department (INRD):** Jalan Menteri Besar, Bandar Seri Begawan BB3910; +673 7299550; info@immigration.gov.bn; hotline 8734888 or 8753888 for reporting immigration offences <sup>[135](#o135)</sup>.
 - **Police:** 993 <sup>[31](#o31), [94](#o94)</sup>.
 - **Ambulance:** 991; fire and rescue 995; search and rescue 998 <sup>[31](#o31)</sup>.
 - **BDCB Financial Consumer Issues:** 238 0007, fci@bdcb.gov.bn <sup>[98](#o98)</sup>.
@@ -1686,25 +1686,25 @@ Bangladesh's Non-tourist Passenger Baggage Rules 2025 set what a returning worke
 
 ### 19.2 Brunei's High Commission in Dhaka
 
-House No. 26, Road No. 6, Baridhara, Dhaka-1212; Sunday-Thursday 8:30 am-1:00 pm and 2:00-4:30 pm (Ramadan 9 am-3 pm) <sup>[135](#o135)</sup>; hotline +8801727964584 <sup>[135](#o135)</sup>; tel +880-2-5881-3304; dhaka.bangladesh@mfa.gov.bn, consular@bruneihcbd.com <sup>[135](#o135)</sup>. It passes Workmen's Compensation money from Brunei's Foreign Ministry to families in Bangladesh <sup>[111](#o111)</sup>.
+House No. 26, Road No. 6, Baridhara, Dhaka-1212; Sunday-Thursday 8:30 am-1:00 pm and 2:00-4:30 pm (Ramadan 9 am-3 pm) <sup>[136](#o136)</sup>; hotline +8801727964584 <sup>[136](#o136)</sup>; tel +880-2-5881-3304; dhaka.bangladesh@mfa.gov.bn, consular@bruneihcbd.com <sup>[136](#o136)</sup>. It passes Workmen's Compensation money from Brunei's Foreign Ministry to families in Bangladesh <sup>[111](#o111)</sup>.
 
 <a id="in-bangladesh"></a>
 
 ### 19.3 In Bangladesh
 
 - **Probash-Bondhu call centre (WEWB), 24/7:** 16135 toll free in Bangladesh, +8809610102030 from abroad <sup>[14](#o14)</sup>.
-- **WEWB:** membership check portal.wewb.gov.bd/bmet-wewbm-check <sup>[13](#o13)</sup>; complaints focal person 02-222220976, 01817-506712, ad.pro@wewb.gov.bd <sup>[122 (2024)](#o122)</sup>.
+- **WEWB:** membership check portal.wewb.gov.bd/bmet-wewbm-check <sup>[13](#o13)</sup>; complaints focal person 02-222220976, 01817-506712, ad.pro@wewb.gov.bd <sup>[123 (2024)](#o123)</sup>.
 - **Ministry of Expatriates' Welfare:**
-  - Complaint cell for Bangladeshis abroad: minister.expat@gmail.com <sup>[136](#o136)</sup>.
+  - Complaint cell for Bangladeshis abroad: minister.expat@gmail.com <sup>[137](#o137)</sup>.
   - Deaths and compensation: aswelfare@probashi.gov.bd <sup>[62](#o62)</sup>.
   - Agency complaints (enforcement branch): by application with proof <sup>[62](#o62)</sup>.
   - Grievance officer: 02-41030224, 01712992086, adsadmin@probashi.gov.bd <sup>[62](#o62)</sup>.
 - **BMET:** Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[12](#o12)</sup>; complaints against agencies by application to the Director General <sup>[12](#o12)</sup>. OEP hotline 09614445271 <sup>[44](#o44)</sup>.
-- **PKB:** helpline 16238, +880 9677-787878 from abroad <sup>[128](#o128)</sup>; loans department 01716-175560, migration@pkb.gov.bd <sup>[52](#o52)</sup>.
+- **PKB:** helpline 16238, +880 9677-787878 from abroad <sup>[129](#o129)</sup>; loans department 01716-175560, migration@pkb.gov.bd <sup>[52](#o52)</sup>.
 - **JBC (migrant insurance):** Group Insurance Division, 24 Motijheel C/A, Dhaka-1000; 02-223381423, 41052772; gid@jbc.gov.bd <sup>[49 (2024)](#o49)</sup>.
-- **Airport welfare desks:** see [Coming home](#coming-home), item 2 <sup>[120](#o120)</sup>.
+- **Airport welfare desks:** see [Coming home](#coming-home), item 2 <sup>[121](#o121)</sup>.
 - **National Pension Authority:** 16131, +88 09610 900800 <sup>[102](#o102)</sup>.
-- **bKash:** 16247 <sup>[N63](#n63)</sup>.
+- **bKash:** 16247 <sup>[N64](#n64)</sup>.
 
 <a id="references"></a>
 
@@ -1828,28 +1828,29 @@ House No. 26, Road No. 6, Baridhara, Dhaka-1212; Sunday-Thursday 8:30 am-1:00 pm
 112. <a id="o112"></a>High Commission of Bangladesh, Bandar Seri Begawan, 22 Oct 2026. [Hospital Visit](https://bandarseribegawan.mofa.gov.bd/pages/static-pages/hospital-visit-kphtns-6a9a8fdbc062425b0547ceb7). Accessed 19 Nov 2026.
 113. <a id="o113"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Bringing home injured and sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e05e933eb65569e26b8b). Accessed 7 Nov 2026.
 114. <a id="o114"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 7 Nov 2026.
-115. <a id="o115"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Financial help for injured/sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 7 Nov 2026.
-116. <a id="o116"></a>Bangladesh High Commission, Bandar Seri Begawan, 22 Oct 2026. [Dead Body Repatriation (statistics 2021-2026)](https://bandarseribegawan.mofa.gov.bd/pages/static-pages/dead-body-repatriation-b507s9-6a4f7682896678c73f5dc3b8). Accessed 19 Nov 2026.
-117. <a id="o117"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 7 Nov 2026.
-118. <a id="o118"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help with local burial abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db9e933eb65569e0b57c). Accessed 7 Nov 2026.
-119. <a id="o119"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 7 Nov 2026.
-120. <a id="o120"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 7 Nov 2026.
-121. <a id="o121"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Migrant worker insurance (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dbcb933eb65569e0c955). Accessed 7 Nov 2026.
-122. <a id="o122"></a>Wage Earners' Welfare Board, 10 Sep 2024. [Annual Report 2023-2024 (Bangla), published 10 Sep 2024](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 8 Nov 2026. Possibly outdated.
-123. <a id="o123"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 7 Nov 2026.
-124. <a id="o124"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 7 Nov 2026.
-125. <a id="o125"></a>National Board of Revenue (Customs), Bangladesh, 3 Jun 2025. [Non-tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71/Customs), Bangladesh Gazette 3 June 2025 (transcription)](https://nbr.gov.bd/uploads/sros/অপর্যটক_যাত্রী_ব্যাগেজ_বিধিমালা,_২০২৫.pdf#transcription). Accessed 7 Nov 2026. Possibly outdated.
-126. <a id="o126"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 7 Nov 2026. Undated: possibly outdated.
-127. <a id="o127"></a>Bangladesh Bank, Foreign Exchange Policy Department, 3 Feb 2020. [FE Circular No. 06 (3 Feb 2020): Import and export of currency notes](https://www.bb.org.bd/mediaroom/circulars/fepd/feb032020fepd06e.pdf). Accessed 7 Nov 2026. Possibly outdated.
-128. <a id="o128"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan (পুনর্বাসন ঋণ)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 7 Nov 2026.
-129. <a id="o129"></a>Wage Earners' Welfare Board, 11 Mar 2026. [Ongoing projects (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5c933eb65569e217af). Accessed 7 Nov 2026.
-130. <a id="o130"></a>BRAC. [About us](https://www.brac.net/about-us). Accessed 7 Nov 2026. Undated: possibly outdated.
-131. <a id="o131"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 7 Nov 2026. Undated: possibly outdated.
-132. <a id="o132"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 7 Nov 2026.
-133. <a id="o133"></a>High Commission of Bangladesh, Bandar Seri Begawan, 2 Nov 2026. [Notice: consular service in Seria, 6 November 2026 (Bangla, transcription)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bandarseribegawan-mofa/2026/10/14f7677c-afff-45a6-aaf7-3b929192f636.jpg). Accessed 19 Nov 2026.
-134. <a id="o134"></a>Immigration and National Registration Department, Brunei. [Penguatkuasaan Undang-Undang (Enforcement)](https://www.immigration.gov.bn/penguatkuasaan-undang-undang/). Accessed 19 Nov 2026. Undated: possibly outdated.
-135. <a id="o135"></a>Ministry of Foreign Affairs, Brunei Darussalam. [High Commission of Brunei Darussalam in Dhaka: home page](https://www.mfa.gov.bn/bangladesh-dhaka/SitePages/Home.aspx). Accessed 19 Nov 2026. Undated: possibly outdated.
-136. <a id="o136"></a>Ministry of Expatriates' Welfare and Overseas Employment, 22 Sep 2026. [প্রবাসী বাংলাদেশিদের জন্য বিশেষ বিজ্ঞপ্তি (special notice for expatriate Bangladeshis: complaint cell), 22 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/994572d2-66cf-45d2-abb8-4f85179e0e18.pdf). Accessed 7 Nov 2026.
+115. <a id="o115"></a>Wage Earners' Welfare Board, 30 Nov 2026. [অ্যাম্বুলেন্স সহায়তা (Ambulance help)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 17 Dec 2026.
+116. <a id="o116"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Financial help for injured/sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 7 Nov 2026.
+117. <a id="o117"></a>Bangladesh High Commission, Bandar Seri Begawan, 22 Oct 2026. [Dead Body Repatriation (statistics 2021-2026)](https://bandarseribegawan.mofa.gov.bd/pages/static-pages/dead-body-repatriation-b507s9-6a4f7682896678c73f5dc3b8). Accessed 19 Nov 2026.
+118. <a id="o118"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 7 Nov 2026.
+119. <a id="o119"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help with local burial abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db9e933eb65569e0b57c). Accessed 7 Nov 2026.
+120. <a id="o120"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 7 Nov 2026.
+121. <a id="o121"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 7 Nov 2026.
+122. <a id="o122"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Migrant worker insurance (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dbcb933eb65569e0c955). Accessed 7 Nov 2026.
+123. <a id="o123"></a>Wage Earners' Welfare Board, 10 Sep 2024. [Annual Report 2023-2024 (Bangla), published 10 Sep 2024](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 8 Nov 2026. Possibly outdated.
+124. <a id="o124"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 7 Nov 2026.
+125. <a id="o125"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 7 Nov 2026.
+126. <a id="o126"></a>National Board of Revenue (Customs), Bangladesh, 3 Jun 2025. [Non-tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71/Customs), Bangladesh Gazette 3 June 2025 (transcription)](https://nbr.gov.bd/uploads/sros/অপর্যটক_যাত্রী_ব্যাগেজ_বিধিমালা,_২০২৫.pdf#transcription). Accessed 7 Nov 2026. Possibly outdated.
+127. <a id="o127"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 7 Nov 2026. Undated: possibly outdated.
+128. <a id="o128"></a>Bangladesh Bank, Foreign Exchange Policy Department, 3 Feb 2020. [FE Circular No. 06 (3 Feb 2020): Import and export of currency notes](https://www.bb.org.bd/mediaroom/circulars/fepd/feb032020fepd06e.pdf). Accessed 7 Nov 2026. Possibly outdated.
+129. <a id="o129"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan (পুনর্বাসন ঋণ)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 7 Nov 2026.
+130. <a id="o130"></a>Wage Earners' Welfare Board, 11 Mar 2026. [Ongoing projects (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5c933eb65569e217af). Accessed 7 Nov 2026.
+131. <a id="o131"></a>BRAC. [About us](https://www.brac.net/about-us). Accessed 7 Nov 2026. Undated: possibly outdated.
+132. <a id="o132"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 7 Nov 2026. Undated: possibly outdated.
+133. <a id="o133"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 7 Nov 2026.
+134. <a id="o134"></a>High Commission of Bangladesh, Bandar Seri Begawan, 2 Nov 2026. [Notice: consular service in Seria, 6 November 2026 (Bangla, transcription)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bandarseribegawan-mofa/2026/10/14f7677c-afff-45a6-aaf7-3b929192f636.jpg). Accessed 19 Nov 2026.
+135. <a id="o135"></a>Immigration and National Registration Department, Brunei. [Penguatkuasaan Undang-Undang (Enforcement)](https://www.immigration.gov.bn/penguatkuasaan-undang-undang/). Accessed 19 Nov 2026. Undated: possibly outdated.
+136. <a id="o136"></a>Ministry of Foreign Affairs, Brunei Darussalam. [High Commission of Brunei Darussalam in Dhaka: home page](https://www.mfa.gov.bn/bangladesh-dhaka/SitePages/Home.aspx). Accessed 19 Nov 2026. Undated: possibly outdated.
+137. <a id="o137"></a>Ministry of Expatriates' Welfare and Overseas Employment, 22 Sep 2026. [প্রবাসী বাংলাদেশিদের জন্য বিশেষ বিজ্ঞপ্তি (special notice for expatriate Bangladeshis: complaint cell), 22 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/994572d2-66cf-45d2-abb8-4f85179e0e18.pdf). Accessed 7 Nov 2026.
 
 <a id="needs-an-official-source"></a>
 
@@ -1910,21 +1911,22 @@ For a video, the time after the number, such as 4:08, opens the video at the mom
 - <a id="n49"></a>N49. The Vibes (Bernama), 26 Jan 2023. [Brunei to implement auto registration of foreign nationals from Feb 9](https://www.thevibes.com/articles/news/83870/brunei-to-implement-auto-registration-of-foreign-nationals-from-feb-9). Accessed 19 Nov 2026. Possibly outdated.
 - <a id="n50"></a>N50. The Financial Express, 17 Oct 2022. [Brunei urged to remove hurdles to recruiting BD workers](https://today.thefinancialexpress.com.bd/print/brunei-urged-to-remove-hurdles-to-recruiting-bd-workers-1665932948). Accessed 19 Nov 2026. Possibly outdated.
 - <a id="n51"></a>N51. The Star (Borneo Bulletin/ANN), 10 Jun 2026. [Labour raid uncovers wage, leave violations affecting 16 workers in Belait](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/10/labour-raid-uncovers-wage-leave-violations-affecting-16-workers-in-belait). Accessed 19 Nov 2026.
-- <a id="n52"></a>N52. DST (Datastream Digital). [Easi Prepaid SIM](https://dst.com.bn/easi/). Accessed 19 Nov 2026. Undated: possibly outdated.
-- <a id="n53"></a>N53. Bank Islam Brunei Darussalam (BIBD), 10 Jun 2026. [General Saver](https://bibd.com.bn/personal-banking/accounts/general-saver/). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 10 Jun 2026: [https://web.archive.org/web/20260610113619/https://bibd.com.bn/personal-banking/accounts/general-saver/](https://web.archive.org/web/20260610113619/https://bibd.com.bn/personal-banking/accounts/general-saver/).
-- <a id="n54"></a>N54. The Business Standard (Thomson Reuters Foundation), 5 Oct 2019. [Bangladesh asks Brunei to deport suspects in human trafficking ring](https://www.tbsnews.net/bangladesh/bangladesh-asks-brunei-deport-suspects-human-trafficking-ring). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n55"></a>N55. The Star (Borneo Bulletin/ANN), 16 Apr 2026. [Two Bangladeshis jailed, caned for overstaying in Brunei](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/16/two-bangladeshis-jailed-caned-for-overstaying-in-brunei). Accessed 19 Nov 2026.
-- <a id="n56"></a>N56. Institute of Asian Studies, Universiti Brunei Darussalam, 2015. [Domestic Maids in Brunei: A Case Study (Working Paper 14)](https://ias.ubd.edu.bn/wp-content/uploads/2020/12/working_paper_series_14.pdf). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n57"></a>N57. Borneo Bulletin, 10 Jul 2025. [Mandatory insurance policy for foreign nationals enforced](https://borneobulletin.com.bn/mandatory-insurance-policy-for-foreign-nationals-enforced/). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 23 Jul 2025: [https://web.archive.org/web/20250723133445/https://borneobulletin.com.bn/mandatory-insurance-policy-for-foreign-nationals-enforced/](https://web.archive.org/web/20250723133445/https://borneobulletin.com.bn/mandatory-insurance-policy-for-foreign-nationals-enforced/). Possibly outdated.
-- <a id="n58"></a>N58. The Star (Borneo Bulletin/ANN), 9 Sep 2026. [Two foreign nationals detained in Brunei immigration enforcement operations](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/09/two-foreign-nationals-detained-in-brunei-immigration-enforcement-operations). Accessed 19 Nov 2026.
-- <a id="n59"></a>N59. The Star (Borneo Bulletin/ANN), 22 Oct 2024. [Bangladeshi man gets jail and whipping for overstaying in Brunei](https://thestar.com.my/aseanplus/aseanplus-news/2024/10/22/bangladeshi-man-gets-jail-and-whipping-for-overstaying-in-brunei). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n60"></a>N60. The Star, 12 Jan 2026. [Bangladeshi sentenced for immigration offence in Brunei](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/12/bangladeshi-sentenced-for-immigration-offence-in-brunei). Accessed 19 Nov 2026.
-- <a id="n61"></a>N61. BruneiResources.com, 2005. [Foreign Workers to Brunei](https://www.bruneiresources.com/foreignworkers.html). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n62"></a>N62. Statelessness Network Asia Pacific and partners, 2019. [Joint submission to the Human Rights Council, 33rd UPR session: Brunei Darussalam](https://seap.nationalityforall.org/wp-content/uploads/2024/04/UPR33_Brunei_Darussalam.pdf). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n63"></a>N63. bKash Limited. [Money Transfer Service (remittance to bKash, list of partner countries)](https://www.bkash.com/en/products-services/remittance/money-transfer-service). Accessed 11 Nov 2026. Undated: possibly outdated.
-- <a id="n64"></a>N64. Nagad (Bangladesh Post Office digital financial service). [Remittance (partner MTO list)](https://nagad.com.bd/en/services/?service=remittance). Accessed 19 Nov 2026. Undated: possibly outdated.
-- <a id="n65"></a>N65. The Star (Malaysia), 5 Oct 2024. [Brunei central bank's licensee directed to cease receiving money for remittance](https://thestar.com.my/aseanplus/aseanplus-news/2024/10/05/brunei-central-bank039s-licensee-directed-to-cease-receiving-money-for-remittance). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n66"></a>N66. PwC Worldwide Tax Summaries, 3 Aug 2026. [Brunei Darussalam: Individual - Other taxes](https://taxsummaries.pwc.com/brunei-darussalam/individual/other-taxes). Accessed 19 Nov 2026.
-- <a id="n67"></a>N67. Tokio Marine Insurance Singapore Ltd (Brunei Branch), 1 Jan 2021. [Workmen's Compensation: Product Disclosure Sheet](https://www.tokiomarine.com/content/dam/tokiomarine/sg/non-life/Brunei-Branch/forms-download/TM%20WC%20Product%20Disclosure%20Sheet.pdf). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n68"></a>N68. Dhaka Tribune, 18 Aug 2022. [Bangladeshi expatriate's body lying at Brunei hospital for 7 months](https://www.dhakatribune.com/amp/bangladesh/292532/bangladeshi-expatriate%E2%80%99s-body-lying-at-brunei). Accessed 19 Nov 2026. Possibly outdated.
-- <a id="n69"></a>N69. The Business Standard, 2 Jun 2021. [Only 2% returnee migrants received reintegration loan](https://www.tbsnews.net/bangladesh/migration/only-2-returnee-migrants-received-reintegration-loan-254932). Accessed 7 Nov 2026. Possibly outdated.
+- <a id="n52"></a>N52. NoyanRoshni (YouTube), 26 May 2024. [ব্রুনাইয়ের online Ld চেক করার নিয়ম। আপনি চাইলে আপনার Ld চেক করে নিতে পারেন।](https://www.youtube.com/watch?v=gqkwVPYRocY). Accessed 17 Dec 2026. Possibly outdated.
+- <a id="n53"></a>N53. DST (Datastream Digital). [Easi Prepaid SIM](https://dst.com.bn/easi/). Accessed 19 Nov 2026. Undated: possibly outdated.
+- <a id="n54"></a>N54. Bank Islam Brunei Darussalam (BIBD), 10 Jun 2026. [General Saver](https://bibd.com.bn/personal-banking/accounts/general-saver/). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 10 Jun 2026: [https://web.archive.org/web/20260610113619/https://bibd.com.bn/personal-banking/accounts/general-saver/](https://web.archive.org/web/20260610113619/https://bibd.com.bn/personal-banking/accounts/general-saver/).
+- <a id="n55"></a>N55. The Business Standard (Thomson Reuters Foundation), 5 Oct 2019. [Bangladesh asks Brunei to deport suspects in human trafficking ring](https://www.tbsnews.net/bangladesh/bangladesh-asks-brunei-deport-suspects-human-trafficking-ring). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n56"></a>N56. The Star (Borneo Bulletin/ANN), 16 Apr 2026. [Two Bangladeshis jailed, caned for overstaying in Brunei](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/16/two-bangladeshis-jailed-caned-for-overstaying-in-brunei). Accessed 19 Nov 2026.
+- <a id="n57"></a>N57. Institute of Asian Studies, Universiti Brunei Darussalam, 2015. [Domestic Maids in Brunei: A Case Study (Working Paper 14)](https://ias.ubd.edu.bn/wp-content/uploads/2020/12/working_paper_series_14.pdf). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n58"></a>N58. Borneo Bulletin, 10 Jul 2025. [Mandatory insurance policy for foreign nationals enforced](https://borneobulletin.com.bn/mandatory-insurance-policy-for-foreign-nationals-enforced/). Accessed 19 Nov 2026. Archived copy, Wayback Machine, 23 Jul 2025: [https://web.archive.org/web/20250723133445/https://borneobulletin.com.bn/mandatory-insurance-policy-for-foreign-nationals-enforced/](https://web.archive.org/web/20250723133445/https://borneobulletin.com.bn/mandatory-insurance-policy-for-foreign-nationals-enforced/). Possibly outdated.
+- <a id="n59"></a>N59. The Star (Borneo Bulletin/ANN), 9 Sep 2026. [Two foreign nationals detained in Brunei immigration enforcement operations](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/09/09/two-foreign-nationals-detained-in-brunei-immigration-enforcement-operations). Accessed 19 Nov 2026.
+- <a id="n60"></a>N60. The Star (Borneo Bulletin/ANN), 22 Oct 2024. [Bangladeshi man gets jail and whipping for overstaying in Brunei](https://thestar.com.my/aseanplus/aseanplus-news/2024/10/22/bangladeshi-man-gets-jail-and-whipping-for-overstaying-in-brunei). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n61"></a>N61. The Star, 12 Jan 2026. [Bangladeshi sentenced for immigration offence in Brunei](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/12/bangladeshi-sentenced-for-immigration-offence-in-brunei). Accessed 19 Nov 2026.
+- <a id="n62"></a>N62. BruneiResources.com, 2005. [Foreign Workers to Brunei](https://www.bruneiresources.com/foreignworkers.html). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n63"></a>N63. Statelessness Network Asia Pacific and partners, 2019. [Joint submission to the Human Rights Council, 33rd UPR session: Brunei Darussalam](https://seap.nationalityforall.org/wp-content/uploads/2024/04/UPR33_Brunei_Darussalam.pdf). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n64"></a>N64. bKash Limited. [Money Transfer Service (remittance to bKash, list of partner countries)](https://www.bkash.com/en/products-services/remittance/money-transfer-service). Accessed 11 Nov 2026. Undated: possibly outdated.
+- <a id="n65"></a>N65. Nagad (Bangladesh Post Office digital financial service). [Remittance (partner MTO list)](https://nagad.com.bd/en/services/?service=remittance). Accessed 19 Nov 2026. Undated: possibly outdated.
+- <a id="n66"></a>N66. The Star (Malaysia), 5 Oct 2024. [Brunei central bank's licensee directed to cease receiving money for remittance](https://thestar.com.my/aseanplus/aseanplus-news/2024/10/05/brunei-central-bank039s-licensee-directed-to-cease-receiving-money-for-remittance). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n67"></a>N67. PwC Worldwide Tax Summaries, 3 Aug 2026. [Brunei Darussalam: Individual - Other taxes](https://taxsummaries.pwc.com/brunei-darussalam/individual/other-taxes). Accessed 19 Nov 2026.
+- <a id="n68"></a>N68. Tokio Marine Insurance Singapore Ltd (Brunei Branch), 1 Jan 2021. [Workmen's Compensation: Product Disclosure Sheet](https://www.tokiomarine.com/content/dam/tokiomarine/sg/non-life/Brunei-Branch/forms-download/TM%20WC%20Product%20Disclosure%20Sheet.pdf). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n69"></a>N69. Dhaka Tribune, 18 Aug 2022. [Bangladeshi expatriate's body lying at Brunei hospital for 7 months](https://www.dhakatribune.com/amp/bangladesh/292532/bangladeshi-expatriate%E2%80%99s-body-lying-at-brunei). Accessed 19 Nov 2026. Possibly outdated.
+- <a id="n70"></a>N70. The Business Standard, 2 Jun 2021. [Only 2% returnee migrants received reintegration loan](https://www.tbsnews.net/bangladesh/migration/only-2-returnee-migrants-received-reintegration-loan-254932). Accessed 7 Nov 2026. Possibly outdated.

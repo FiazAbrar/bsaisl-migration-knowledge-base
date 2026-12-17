@@ -19,6 +19,10 @@ describe("citationMarker", () => {
     expect(citationMarker(["N0003"], kinds)).toBe(" (news report, 2023)");
     expect(citationMarker(["A0004"], kinds)).toBe(" (2022)");
   });
+  it("adds no old year when a newer source, official or not, backs the same sentence", () => {
+    expect(citationMarker(["A0004", "N0002"], kinds)).toBe("");
+    expect(citationMarker(["A0004", "N0003"], kinds)).toBe(" (2023)");
+  });
   it("marks what only YouTube videos say, so it isn't taken for a news report", () => {
     const videos = new Map<string, { sourceType: string; year: string; video?: boolean }>([
       ...kinds,
