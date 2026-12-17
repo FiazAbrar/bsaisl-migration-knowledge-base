@@ -18,6 +18,16 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-18 · Bot: says who said it, and can end an answer with one video · agent for Abrar
+
+- **Why:** answers ended sentences with "(YouTube video)" and never said who was speaking; a person who could hear it himself had no way to.
+- **Done:** the guide text the AI reads now marks a video sentence with who speaks, "(video IQ0088, news)", with the fact's id only if that video may be sent. The AI says who in the sentence; code strips any mark, fact id or YouTube link it writes. Each time it opens sections, code hands it up to three videos close to the person's case; it may pick one, and code writes the link at the fact's second, above the source line.
+- **Never sent:** a seller's or agency's video, another video of a seller's channel, one that went well for the man, one marked "held back" in our lists, one worth under 4, one with no time, one whose speaker nobody noted. "Went well" was added after a test: under "don't pay" the bot put a man happy with the same kind of visa.
+- **Where:** `navigator-bot/` (`src/ai/video-line.ts`, `src/kb/videos.ts`), `tools/build_videos.py`, which builds `global/videos.csv` (890 videos, 75 with no speaker named): run it after adding videos. Answers of main and the branch: `passes/2026-12-17-who-said-it/samples.md`.
+- **Checked by:** all bot tests and the guide check. 40 answers read by the agent that built it, not by a fresh checker or a person. Who sells was taken from our lists, not listened to again.
+- **Tried and dropped:** only telling the AI it may offer a video: 0 of 26 answers did.
+- **Open:** it offers few, and not the same each time. "(খবর অনুযায়ী)" is still common, as the guides seldom name the paper. Nothing is live: Abrar reads the samples first.
+
 ## 2026-12-18 · Who said it: a guest is no longer mistaken for the channel's owner · agent for Abrar
 
 - **Done:** every point in the fresh reader's check, then the same kinds everywhere. Where the speaker isn't the channel's owner, the guides now say "interviewed by X", "told X" or "filmed by X" (about 140 places). Rakib Khan, who runs both Rakib On Camera and tGal, is one source under one name (Qatar, Germany, Jobs, FAQ). Bp Shojib Khan's own visa is told as his, with the note that his channel advertises Saudi visas. "Trainer" is gone from the Saudi skill test. Sajib is told by what his video shows, with his own denial that he trades in visas. Canada 176, Jobs 88, Departure 140 and the two loan lines of Aslam now say what the source says.
