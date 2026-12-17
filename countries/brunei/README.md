@@ -1562,12 +1562,12 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 2. <a id="if-you-are-injured-or-fall-ill-item-2"></a>**Compensation in Brunei.** Under the 1984 text of Cap 74, permanent total incapacity pays 60 months' earnings or BND 36,000, whichever is less, but at least BND 12,000; permanent partial incapacity a proportionate share; temporary incapacity, a periodic payment of two-thirds of monthly earnings, capped at BND 400 a month, less whatever the worker can still earn <sup>[110 (1984)](#o110)</sup>. An insurer's 2021 policy sheet still cites the 1984 edition and also covers medical expenses up to BND 10,000 per worker, at government hospitals and clinics only <sup>[N67 (2021)](#n67)</sup>. The money is paid into the Labour Commissioner's hands, not straight to the worker <sup>[110 (1984)](#o110)</sup>.
 3. <a id="if-you-are-injured-or-fall-ill-item-3"></a>**How the claim runs.** The company reports to the Labour Department; the Labour Department gets a medical report from RIPAS (Raja Isteri Pengiran Anak Saleha Hospital, the main government hospital) or the treating hospital and assesses it; the High Commission helps; and the money is sent to the beneficiary in Bangladesh through Brunei's Foreign Ministry and its High Commission in Dhaka <sup>[111](#o111)</sup>.
 4. <a id="if-you-are-injured-or-fall-ill-item-4"></a>**Hospital visits.** The High Commission made 30 hospital visits to Bangladeshis in 2024, 25 in 2025 and 6 in 2026 to October <sup>[112](#o112)</sup>.
-5. <a id="if-you-are-injured-or-fall-ill-item-5"></a>**Going home sick or injured.** On the worker's or family's application, WEWB asks the High Commission to bring the worker home <sup>[113](#o113)</sup>. A free ambulance from Dhaka and Chattogram airports takes sick or injured returnees on request <sup>[114](#o114)</sup>.
-6. <a id="if-you-are-injured-or-fall-ill-item-6"></a>**Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment <sup>[115](#o115)</sup>.
+5. <a id="if-you-are-injured-or-fall-ill-item-5"></a>**Going home sick or injured.** On the worker's or family's application, WEWB asks the High Commission to bring the worker home <sup>[113](#o113)</sup>. The Board's ambulance from Dhaka and Chattogram airports takes sick or injured returnees on request <sup>[114](#o114)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[115](#o115)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
+6. <a id="if-you-are-injured-or-fall-ill-item-6"></a>**Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment <sup>[116](#o116)</sup>.
 7. <a id="if-you-are-injured-or-fall-ill-item-7"></a>**The JBC insurance.** It pays the full Tk 10 lakh for total permanent disability, and for partial disability a share, for example 90% for a whole arm or leg and 50% for one eye <sup>[40](#o40), [49 (2024)](#o49)</sup>. WEWB checks the claim papers and recommends it to JBC <sup>[49 (2024)](#o49)</sup>.
 
 > **Need to know**
-> - Have Cap 74's compensation amounts been raised since the 1984 edition, given that the Act caps death compensation at BND 28,000 but an insurer's 2021 sheet says BND 28,800 <sup>[110 (1984)](#o110), [116](#o116)</sup>?
+> - Have Cap 74's compensation amounts been raised since the 1984 edition, given that the Act caps death compensation at BND 28,000 but an insurer's 2021 sheet says BND 28,800 <sup>[110 (1984)](#o110), [117](#o117)</sup>?
 > - How does an undocumented worker's family pay or get a waiver of a RIPAS hospital bill?
 
 <a id="if-a-worker-dies"></a>
@@ -1575,8 +1575,8 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 ### 17.3 If a worker dies
 
 1. <a id="if-a-worker-dies-item-1"></a>**Death compensation.** For a death at work, on the road or by killing, the legal heirs give the High Commission a power of attorney; the mission's enlisted lawyer takes the case to court; the cheque is paid into the mission's account and sent to WEWB, which pays the heirs <sup>[111](#o111)</sup>. For a government Workmen's Compensation case, the Labour Department process in If you are injured or fall ill, item 3, applies <sup>[111](#o111)</sup>. Under the 1984 text of Cap 74, a worker's wholly dependent family gets 48 months' earnings or BND 28,000, whichever is less, but at least BND 9,600; the employer also pays reasonable burial and medical expenses <sup>[110 (1984)](#o110)</sup>. A death claim must be made within 6 months of the death <sup>[110 (1984)](#o110)</sup>.
-2. <a id="if-a-worker-dies-item-2"></a>**Body home or burial in Brunei.** The family applies to WEWB, which takes the family's choice (body home or local burial) to the High Commission <sup>[117](#o117), [118](#o118)</sup>. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status and the death certificate; free, 7 working days <sup>[62](#o62)</sup>. Bringing a body home from Brunei costs around Tk 4.5 lakh, the High Commission's First Secretary (Labour) said in April 2024 <sup>[N42 (2024)](#n42)</sup>. The High Commission repatriated 14 bodies in 2024, 16 in 2025 and 8 in 2026 to 22 October <sup>[N67 (2021)](#n67)</sup>.
-3. <a id="if-a-worker-dies-item-3"></a>**At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, collectable within 3 months <sup>[12](#o12), [119](#o119)</sup>. You'll need <sup>[120](#o120)</sup>:
+2. <a id="if-a-worker-dies-item-2"></a>**Body home or burial in Brunei.** The family applies to WEWB, which takes the family's choice (body home or local burial) to the High Commission <sup>[118](#o118), [119](#o119)</sup>. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status and the death certificate; free, 7 working days <sup>[62](#o62)</sup>. Bringing a body home from Brunei costs around Tk 4.5 lakh, the High Commission's First Secretary (Labour) said in April 2024 <sup>[N42 (2024)](#n42)</sup>. The High Commission repatriated 14 bodies in 2024, 16 in 2025 and 8 in 2026 to 22 October <sup>[N67 (2021)](#n67)</sup>.
+3. <a id="if-a-worker-dies-item-3"></a>**At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, collectable within 3 months <sup>[12](#o12), [120](#o120)</sup>. You'll need <sup>[121](#o121)</sup>:
    - The deceased's passport copy.
    - A heirship certificate from the local chairman or commissioner.
    - The NID of the wife, father or mother.
@@ -1585,8 +1585,8 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
    - The original airway bill.
    - BMET clearance or membership proof, if any.
 4. <a id="if-a-worker-dies-item-4"></a>**The Tk 3 lakh grant.** If the family took the airport cheque, no separate application is needed; if the body was buried in Brunei, the family applies to WEWB within 1 year of the death <sup>[47](#o47)</sup>. It goes to the spouse, children and parents, or, for an unmarried worker with no living parents, to full siblings, and is paid into a bank account by BEFTN (electronic transfer) <sup>[47](#o47)</sup>. The family applies with a family-members certificate countersigned by the UNO (Upazila Nirbahi Officer), an undertaking on Tk 400 stamp paper, the NOC or death certificate, a bank statement, photos and the deceased's passport copy <sup>[47](#o47)</sup>.
-5. <a id="if-a-worker-dies-item-5"></a>**The JBC insurance: Tk 10 lakh.** It pays in full for natural death, and for accidental death during the cover or within 90 days after it ends <sup>[49 (2024)](#o49)</sup>. WEWB helps the family claim, free, on 16135 <sup>[121](#o121)</sup>.
-6. <a id="if-a-worker-dies-item-6"></a>**Money owed by the employer.** The next of kin can apply to the Ministry (aswelfare@probashi.gov.bd) with proof of status, employer details and amounts owed; the Ministry writes to the High Commission and WEWB within 7 working days <sup>[62](#o62)</sup>. In 2023-24 Bangladesh's labour wings recovered Tk 127.6 crore in 1,852 cases of death compensation, wages and benefits <sup>[122 (2024)](#o122)</sup>.
+5. <a id="if-a-worker-dies-item-5"></a>**The JBC insurance: Tk 10 lakh.** It pays in full for natural death, and for accidental death during the cover or within 90 days after it ends <sup>[49 (2024)](#o49)</sup>. WEWB helps the family claim, free, on 16135 <sup>[122](#o122)</sup>.
+6. <a id="if-a-worker-dies-item-6"></a>**Money owed by the employer.** The next of kin can apply to the Ministry (aswelfare@probashi.gov.bd) with proof of status, employer details and amounts owed; the Ministry writes to the High Commission and WEWB within 7 working days <sup>[62](#o62)</sup>. In 2023-24 Bangladesh's labour wings recovered Tk 127.6 crore in 1,852 cases of death compensation, wages and benefits <sup>[123 (2024)](#o123)</sup>.
 
 <a id="what-happens-in-practice"></a>
 
@@ -1606,57 +1606,57 @@ A Bangladeshi worker who died in 2022 while being treated at RIPAS, undocumented
 1. <a id="if-you-lose-the-job-item-1"></a>**Complain in Brunei.** Unpaid wages and repatriation are among the complaints Brunei's Labour Department handles; file a police report first, then complain in person or online (see [If you aren't paid or your employer breaks the law](#if-you-arent-paid-or-your-employer-breaks-the-law)) <sup>[30 (2024)](#o30)</sup>.
 2. <a id="if-you-lose-the-job-item-2"></a>**Tell the High Commission's labour wing,** which takes complaints on its complaint sheet and mediates (see [Help from the High Commission](#help-from-the-high-commission)) <sup>[57](#o57), [58](#o58)</sup>.
 3. <a id="if-you-lose-the-job-item-3"></a>**From Bangladesh,** you or your family can apply to the Ministry about unpaid wages, allowances or insurance; free, 7 working days <sup>[62](#o62)</sup>.
-4. <a id="if-you-lose-the-job-item-4"></a>**Job-loss insurance.** Tk 50,000 if you lose the job and return within 6 months of going, but not if you went entirely at the employer's cost <sup>[49 (2024)](#o49)</sup>. Claim through WEWB with proof of clearance or membership and a passport copy <sup>[121](#o121)</sup>.
+4. <a id="if-you-lose-the-job-item-4"></a>**Job-loss insurance.** Tk 50,000 if you lose the job and return within 6 months of going, but not if you went entirely at the employer's cost <sup>[49 (2024)](#o49)</sup>. Claim through WEWB with proof of clearance or membership and a passport copy <sup>[122](#o122)</sup>.
 5. <a id="if-you-lose-the-job-item-5"></a>**If you can't get home,** a relative in Bangladesh can ask the Ministry for help (see [Help from Bangladesh](#help-from-bangladesh)) <sup>[62](#o62)</sup>.
 
 **If a claim stalls:**
 - Probash-Bondhu call centre (WEWB): 16135, +8809610102030 from abroad <sup>[14](#o14)</sup>.
 - JBC Group Insurance Division: 02-223381423, gid@jbc.gov.bd <sup>[49 (2024)](#o49)</sup>.
-- WEWB complaints focal person: 02-222220976, ad.pro@wewb.gov.bd <sup>[122 (2024)](#o122)</sup>.
+- WEWB complaints focal person: 02-222220976, ad.pro@wewb.gov.bd <sup>[123 (2024)](#o123)</sup>.
 
 <a id="coming-home"></a>
 
 ## 18 Coming home
 
-At Dhaka, Chattogram and Sylhet airports, WEWB's Probashi Kallyan (expatriate welfare) desks meet returning workers <sup>[12](#o12), [120](#o120)</sup>.
+At Dhaka, Chattogram and Sylhet airports, WEWB's Probashi Kallyan (expatriate welfare) desks meet returning workers <sup>[12](#o12), [121](#o121)</sup>.
 
 1. <a id="coming-home-item-1"></a>**Leaving Brunei with cash.** Declare BND 15,000 or more (see [Carrying cash out of Brunei](#carrying-cash-out-of-brunei)) <sup>[99](#o99)</sup>.
-2. <a id="coming-home-item-2"></a>**At the airport in Bangladesh.** The desks help with customs clearance and lost luggage, take complaints from abused or cheated returnees and give Tk 5,000 to women back within 1 year after abuse or fraud <sup>[120](#o120), [12](#o12)</sup>. A free ambulance from Dhaka and Chattogram airports takes sick or injured returnees on the family's application <sup>[114](#o114)</sup>. Desks:
-   - Dhaka: +88 02 8901040, +880 1971 430203, welfaredesk@gmail.com <sup>[120](#o120)</sup>.
-   - Chattogram: +880 2333300957, +880 1912542185, pkd.chattogram@wewb.gov.bd <sup>[120](#o120)</sup>.
-   - Sylhet: 01321158330, 01973-898375, pkdsylhet@gmail.com <sup>[120](#o120)</sup>.
+2. <a id="coming-home-item-2"></a>**At the airport in Bangladesh.** The desks help with customs clearance and lost luggage, take complaints from abused or cheated returnees and give Tk 5,000 to women back within 1 year after abuse or fraud <sup>[121](#o121), [12](#o12)</sup>. The Board's ambulance from Dhaka and Chattogram airports takes sick or injured returnees on the family's application <sup>[114](#o114)</sup>. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" <sup>[115](#o115)</sup>. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. Desks:
+   - Dhaka: +88 02 8901040, +880 1971 430203, welfaredesk@gmail.com <sup>[121](#o121)</sup>.
+   - Chattogram: +880 2333300957, +880 1912542185, pkd.chattogram@wewb.gov.bd <sup>[121](#o121)</sup>.
+   - Sylhet: 01321158330, 01973-898375, pkdsylhet@gmail.com <sup>[121](#o121)</sup>.
 
    > **Need to know**
    > - Which desk numbers answer now, given that BMET's citizen charter gives Chattogram 01913631797 and Sylhet 01558277904 <sup>[12](#o12)</sup>?
-3. <a id="coming-home-item-3"></a>**A place to stay.** The Wage Earners' Centre near Shahjalal airport takes returnees for Tk 100 admission and Tk 200 a night; book at wec.wewb.gov.bd or in person, with clearance or membership proof, a passport copy and the air ticket copy <sup>[123](#o123)</sup>. The Probashi Lounge at the airport gives workers with clearance or membership free wifi and phone calls and food at up to 30% off <sup>[124](#o124)</sup>.
+3. <a id="coming-home-item-3"></a>**A place to stay.** The Wage Earners' Centre near Shahjalal airport takes returnees for Tk 100 admission and Tk 200 a night; book at wec.wewb.gov.bd or in person, with clearance or membership proof, a passport copy and the air ticket copy <sup>[124](#o124)</sup>. The Probashi Lounge at the airport gives workers with clearance or membership free wifi and phone calls and food at up to 30% off <sup>[125](#o125)</sup>.
 
 <a id="what-you-can-bring-home"></a>
 
 ### 18.1 What you can bring home
 
-Bangladesh's Non-tourist Passenger Baggage Rules 2025 set what a returning worker may bring <sup>[125](#o125)</sup>.
-- Baggage: up to 65 kg duty-free for a passenger aged 12 or over, plus more for clothes and personal items <sup>[125](#o125)</sup>.
-- One of each listed item duty-free, such as a laptop, TV up to 29 inches, rice cooker or fan <sup>[125](#o125)</sup>.
-- Phones: 2 used and 1 new mobile phone, the new one once a year <sup>[126](#o126)</sup>.
-- Jewellery: up to 100 g of gold or 200 g of silver jewellery, declared, once a year, no more than 12 pieces of one type <sup>[125](#o125), [126](#o126)</sup>.
-- Gold bar: one bar up to 117 g (10 tola) once a year, declared, at Tk 5,000 duty per 11.664 g; more is confiscated <sup>[126](#o126)</sup>.
-- With duty: TV 30-36 inches Tk 10,000, refrigerator Tk 5,000, split AC Tk 15,000 and others <sup>[125](#o125)</sup>.
-- Not allowed: alcohol, for a Bangladeshi passport holder <sup>[125](#o125)</sup>.
-- Declaring: fill in the baggage declaration form (Schedule 1); with nothing to declare, use the green channel <sup>[125](#o125)</sup>. A missed declaration can still be made within 30 days <sup>[125](#o125)</sup>.
-- Money: up to USD 10,000 in foreign currency without declaring; above that, declare it to customs on the FMJ currency declaration form <sup>[127 (2020)](#o127), [126](#o126)</sup>. Customs emergency line: +88 01319-056591 <sup>[126](#o126)</sup>.
+Bangladesh's Non-tourist Passenger Baggage Rules 2025 set what a returning worker may bring <sup>[126](#o126)</sup>.
+- Baggage: up to 65 kg duty-free for a passenger aged 12 or over, plus more for clothes and personal items <sup>[126](#o126)</sup>.
+- One of each listed item duty-free, such as a laptop, TV up to 29 inches, rice cooker or fan <sup>[126](#o126)</sup>.
+- Phones: 2 used and 1 new mobile phone, the new one once a year <sup>[127](#o127)</sup>.
+- Jewellery: up to 100 g of gold or 200 g of silver jewellery, declared, once a year, no more than 12 pieces of one type <sup>[126](#o126), [127](#o127)</sup>.
+- Gold bar: one bar up to 117 g (10 tola) once a year, declared, at Tk 5,000 duty per 11.664 g; more is confiscated <sup>[127](#o127)</sup>.
+- With duty: TV 30-36 inches Tk 10,000, refrigerator Tk 5,000, split AC Tk 15,000 and others <sup>[126](#o126)</sup>.
+- Not allowed: alcohol, for a Bangladeshi passport holder <sup>[126](#o126)</sup>.
+- Declaring: fill in the baggage declaration form (Schedule 1); with nothing to declare, use the green channel <sup>[126](#o126)</sup>. A missed declaration can still be made within 30 days <sup>[126](#o126)</sup>.
+- Money: up to USD 10,000 in foreign currency without declaring; above that, declare it to customs on the FMJ currency declaration form <sup>[128 (2020)](#o128), [127](#o127)</sup>. Customs emergency line: +88 01319-056591 <sup>[127](#o127)</sup>.
 
 <a id="support-after-return"></a>
 
 ### 18.2 Support after return
 
-1. <a id="support-after-return-item-1"></a>**PKB rehabilitation loan.** Returnees starting a project can borrow up to Tk 50 lakh (up to Tk 3 lakh without collateral) from Probashi Kallyan Bank, with a 0.50% processing fee and a 0.50% documentation fee, each at most Tk 15,000 <sup>[128](#o128)</sup>. You need an updated trade licence, project details, a guarantor and the papers of your return <sup>[128](#o128)</sup>. In 2021 only about 2% of pandemic returnees got PKB's special reintegration loan, and a returnee said its conditions put him off <sup>[N69 (2021)](#n69)</sup>. PKB helpline: 16238, +880 9677-787878 from abroad <sup>[128](#o128)</sup>.
-2. <a id="support-after-return-item-2"></a>**WEWB reintegration help.** WEWB's World Bank-funded RAISE (Recovery and Advancement of Informal Sector Employment) project gave returnees cash incentives, self-employment help and training until June 2026 <sup>[129](#o129), [122 (2024)](#o122)</sup>.
+1. <a id="support-after-return-item-1"></a>**PKB rehabilitation loan.** Returnees starting a project can borrow up to Tk 50 lakh (up to Tk 3 lakh without collateral) from Probashi Kallyan Bank, with a 0.50% processing fee and a 0.50% documentation fee, each at most Tk 15,000 <sup>[129](#o129)</sup>. You need an updated trade licence, project details, a guarantor and the papers of your return <sup>[129](#o129)</sup>. In 2021 only about 2% of pandemic returnees got PKB's special reintegration loan, and a returnee said its conditions put him off <sup>[N69 (2021)](#n69)</sup>. PKB helpline: 16238, +880 9677-787878 from abroad <sup>[129](#o129)</sup>.
+2. <a id="support-after-return-item-2"></a>**WEWB reintegration help.** WEWB's World Bank-funded RAISE (Recovery and Advancement of Informal Sector Employment) project gave returnees cash incentives, self-employment help and training until June 2026 <sup>[130](#o130), [123 (2024)](#o123)</sup>.
 
    > **Need to know**
-   > - Which RAISE services continue after June 2026 <sup>[129](#o129)</sup>?
-3. <a id="support-after-return-item-3"></a>**BRAC Migration Programme.** BRAC, a development organisation founded in Bangladesh in 1972 and the organisation behind this guide, gives returnees airport help, counselling, help to start earning and legal assistance <sup>[130](#o130), [131](#o131)</sup>.
-4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children: Tk 27,500 a year at SSC (Secondary School Certificate) level and Tk 34,000 at HSC (Higher Secondary Certificate) level <sup>[122 (2024)](#o122)</sup>.
-5. <a id="support-after-return-item-5"></a>**If your family is threatened** or its property seized, apply to WEWB, which acts through the local administration <sup>[122 (2024)](#o122), [132](#o132)</sup>.
+   > - Which RAISE services continue after June 2026 <sup>[130](#o130)</sup>?
+3. <a id="support-after-return-item-3"></a>**BRAC Migration Programme.** BRAC, a development organisation founded in Bangladesh in 1972 and the organisation behind this guide, gives returnees airport help, counselling, help to start earning and legal assistance <sup>[131](#o131), [132](#o132)</sup>.
+4. <a id="support-after-return-item-4"></a>**Children's scholarships.** WEWB pays scholarships to migrants' high-achieving children: Tk 27,500 a year at SSC (Secondary School Certificate) level and Tk 34,000 at HSC (Higher Secondary Certificate) level <sup>[123 (2024)](#o123)</sup>.
+5. <a id="support-after-return-item-5"></a>**If your family is threatened** or its property seized, apply to WEWB, which acts through the local administration <sup>[123 (2024)](#o123), [133](#o133)</sup>.
 
 <a id="contacts"></a>
 
@@ -1671,9 +1671,9 @@ Bangladesh's Non-tourist Passenger Baggage Rules 2025 set what a returning worke
   - Minister Jamal Uddin Ahmed: jamal.uddin@mofa.gov.bd <sup>[61](#o61)</sup>.
   - Labour wing: Administrative Officer (Labour) Md Ekhlas Uddin, 2342420 extension 104, labourwingbrunei@gmail.com <sup>[61](#o61)</sup>. WEWB lists the First Secretary (Labour) on +673 2342460, fsbrunei@probashi.gov.bd <sup>[16](#o16)</sup>.
   - Legal Assistant: 2342420 <sup>[61](#o61)</sup>.
-- **High Commission consular camps:** held outside the capital, for example in Seria (Seria Plaza, Jalan Sultan Omar Ali, 2nd floor) on 6 November 2026, 4-9 pm, for workers in Lumut, Seria and Kuala Belait: e-passports, attestation, birth registration and advice <sup>[133](#o133)</sup>.
+- **High Commission consular camps:** held outside the capital, for example in Seria (Seria Plaza, Jalan Sultan Omar Ali, 2nd floor) on 6 November 2026, 4-9 pm, for workers in Lumut, Seria and Kuala Belait: e-passports, attestation, birth registration and advice <sup>[134](#o134)</sup>.
 - **Labour Department, Labour Enforcement Division:** 2381848 (office hours), 7298989 (after hours, also WhatsApp), led@buruh.gov.bn or info.buruh@buruh.gov.bn; online complaints at nlms.gov.bn; Jalan Dewan Majlis, Bandar Seri Begawan BS3910 <sup>[30 (2024)](#o30), [N36](#n36), [N34](#n34), [15](#o15)</sup>.
-- **Immigration and National Registration Department (INRD):** Jalan Menteri Besar, Bandar Seri Begawan BB3910; +673 7299550; info@immigration.gov.bn; hotline 8734888 or 8753888 for reporting immigration offences <sup>[134](#o134)</sup>.
+- **Immigration and National Registration Department (INRD):** Jalan Menteri Besar, Bandar Seri Begawan BB3910; +673 7299550; info@immigration.gov.bn; hotline 8734888 or 8753888 for reporting immigration offences <sup>[135](#o135)</sup>.
 - **Police:** 993 <sup>[31](#o31), [94](#o94)</sup>.
 - **Ambulance:** 991; fire and rescue 995; search and rescue 998 <sup>[31](#o31)</sup>.
 - **BDCB Financial Consumer Issues:** 238 0007, fci@bdcb.gov.bn <sup>[98](#o98)</sup>.
@@ -1686,23 +1686,23 @@ Bangladesh's Non-tourist Passenger Baggage Rules 2025 set what a returning worke
 
 ### 19.2 Brunei's High Commission in Dhaka
 
-House No. 26, Road No. 6, Baridhara, Dhaka-1212; Sunday-Thursday 8:30 am-1:00 pm and 2:00-4:30 pm (Ramadan 9 am-3 pm) <sup>[135](#o135)</sup>; hotline +8801727964584 <sup>[135](#o135)</sup>; tel +880-2-5881-3304; dhaka.bangladesh@mfa.gov.bn, consular@bruneihcbd.com <sup>[135](#o135)</sup>. It passes Workmen's Compensation money from Brunei's Foreign Ministry to families in Bangladesh <sup>[111](#o111)</sup>.
+House No. 26, Road No. 6, Baridhara, Dhaka-1212; Sunday-Thursday 8:30 am-1:00 pm and 2:00-4:30 pm (Ramadan 9 am-3 pm) <sup>[136](#o136)</sup>; hotline +8801727964584 <sup>[136](#o136)</sup>; tel +880-2-5881-3304; dhaka.bangladesh@mfa.gov.bn, consular@bruneihcbd.com <sup>[136](#o136)</sup>. It passes Workmen's Compensation money from Brunei's Foreign Ministry to families in Bangladesh <sup>[111](#o111)</sup>.
 
 <a id="in-bangladesh"></a>
 
 ### 19.3 In Bangladesh
 
 - **Probash-Bondhu call centre (WEWB), 24/7:** 16135 toll free in Bangladesh, +8809610102030 from abroad <sup>[14](#o14)</sup>.
-- **WEWB:** membership check portal.wewb.gov.bd/bmet-wewbm-check <sup>[13](#o13)</sup>; complaints focal person 02-222220976, 01817-506712, ad.pro@wewb.gov.bd <sup>[122 (2024)](#o122)</sup>.
+- **WEWB:** membership check portal.wewb.gov.bd/bmet-wewbm-check <sup>[13](#o13)</sup>; complaints focal person 02-222220976, 01817-506712, ad.pro@wewb.gov.bd <sup>[123 (2024)](#o123)</sup>.
 - **Ministry of Expatriates' Welfare:**
-  - Complaint cell for Bangladeshis abroad: minister.expat@gmail.com <sup>[136](#o136)</sup>.
+  - Complaint cell for Bangladeshis abroad: minister.expat@gmail.com <sup>[137](#o137)</sup>.
   - Deaths and compensation: aswelfare@probashi.gov.bd <sup>[62](#o62)</sup>.
   - Agency complaints (enforcement branch): by application with proof <sup>[62](#o62)</sup>.
   - Grievance officer: 02-41030224, 01712992086, adsadmin@probashi.gov.bd <sup>[62](#o62)</sup>.
 - **BMET:** Director (Emigration), +8802222222415, 01711-135901, diremi@bmet.gov.bd <sup>[12](#o12)</sup>; complaints against agencies by application to the Director General <sup>[12](#o12)</sup>. OEP hotline 09614445271 <sup>[44](#o44)</sup>.
-- **PKB:** helpline 16238, +880 9677-787878 from abroad <sup>[128](#o128)</sup>; loans department 01716-175560, migration@pkb.gov.bd <sup>[52](#o52)</sup>.
+- **PKB:** helpline 16238, +880 9677-787878 from abroad <sup>[129](#o129)</sup>; loans department 01716-175560, migration@pkb.gov.bd <sup>[52](#o52)</sup>.
 - **JBC (migrant insurance):** Group Insurance Division, 24 Motijheel C/A, Dhaka-1000; 02-223381423, 41052772; gid@jbc.gov.bd <sup>[49 (2024)](#o49)</sup>.
-- **Airport welfare desks:** see [Coming home](#coming-home), item 2 <sup>[120](#o120)</sup>.
+- **Airport welfare desks:** see [Coming home](#coming-home), item 2 <sup>[121](#o121)</sup>.
 - **National Pension Authority:** 16131, +88 09610 900800 <sup>[102](#o102)</sup>.
 - **bKash:** 16247 <sup>[N63](#n63)</sup>.
 
@@ -1828,28 +1828,29 @@ House No. 26, Road No. 6, Baridhara, Dhaka-1212; Sunday-Thursday 8:30 am-1:00 pm
 112. <a id="o112"></a>High Commission of Bangladesh, Bandar Seri Begawan, 22 Oct 2026. [Hospital Visit](https://bandarseribegawan.mofa.gov.bd/pages/static-pages/hospital-visit-kphtns-6a9a8fdbc062425b0547ceb7). Accessed 19 Nov 2026.
 113. <a id="o113"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Bringing home injured and sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e05e933eb65569e26b8b). Accessed 7 Nov 2026.
 114. <a id="o114"></a>Wage Earners' Welfare Board, 16 Apr 2026. [Ambulance service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 7 Nov 2026.
-115. <a id="o115"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Financial help for injured/sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 7 Nov 2026.
-116. <a id="o116"></a>Bangladesh High Commission, Bandar Seri Begawan, 22 Oct 2026. [Dead Body Repatriation (statistics 2021-2026)](https://bandarseribegawan.mofa.gov.bd/pages/static-pages/dead-body-repatriation-b507s9-6a4f7682896678c73f5dc3b8). Accessed 19 Nov 2026.
-117. <a id="o117"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 7 Nov 2026.
-118. <a id="o118"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help with local burial abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db9e933eb65569e0b57c). Accessed 7 Nov 2026.
-119. <a id="o119"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 7 Nov 2026.
-120. <a id="o120"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 7 Nov 2026.
-121. <a id="o121"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Migrant worker insurance (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dbcb933eb65569e0c955). Accessed 7 Nov 2026.
-122. <a id="o122"></a>Wage Earners' Welfare Board, 10 Sep 2024. [Annual Report 2023-2024 (Bangla), published 10 Sep 2024](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 8 Nov 2026. Possibly outdated.
-123. <a id="o123"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 7 Nov 2026.
-124. <a id="o124"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 7 Nov 2026.
-125. <a id="o125"></a>National Board of Revenue (Customs), Bangladesh, 3 Jun 2025. [Non-tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71/Customs), Bangladesh Gazette 3 June 2025 (transcription)](https://nbr.gov.bd/uploads/sros/অপর্যটক_যাত্রী_ব্যাগেজ_বিধিমালা,_২০২৫.pdf#transcription). Accessed 7 Nov 2026. Possibly outdated.
-126. <a id="o126"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 7 Nov 2026. Undated: possibly outdated.
-127. <a id="o127"></a>Bangladesh Bank, Foreign Exchange Policy Department, 3 Feb 2020. [FE Circular No. 06 (3 Feb 2020): Import and export of currency notes](https://www.bb.org.bd/mediaroom/circulars/fepd/feb032020fepd06e.pdf). Accessed 7 Nov 2026. Possibly outdated.
-128. <a id="o128"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan (পুনর্বাসন ঋণ)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 7 Nov 2026.
-129. <a id="o129"></a>Wage Earners' Welfare Board, 11 Mar 2026. [Ongoing projects (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5c933eb65569e217af). Accessed 7 Nov 2026.
-130. <a id="o130"></a>BRAC. [About us](https://www.brac.net/about-us). Accessed 7 Nov 2026. Undated: possibly outdated.
-131. <a id="o131"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 7 Nov 2026. Undated: possibly outdated.
-132. <a id="o132"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 7 Nov 2026.
-133. <a id="o133"></a>High Commission of Bangladesh, Bandar Seri Begawan, 2 Nov 2026. [Notice: consular service in Seria, 6 November 2026 (Bangla, transcription)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bandarseribegawan-mofa/2026/10/14f7677c-afff-45a6-aaf7-3b929192f636.jpg). Accessed 19 Nov 2026.
-134. <a id="o134"></a>Immigration and National Registration Department, Brunei. [Penguatkuasaan Undang-Undang (Enforcement)](https://www.immigration.gov.bn/penguatkuasaan-undang-undang/). Accessed 19 Nov 2026. Undated: possibly outdated.
-135. <a id="o135"></a>Ministry of Foreign Affairs, Brunei Darussalam. [High Commission of Brunei Darussalam in Dhaka: home page](https://www.mfa.gov.bn/bangladesh-dhaka/SitePages/Home.aspx). Accessed 19 Nov 2026. Undated: possibly outdated.
-136. <a id="o136"></a>Ministry of Expatriates' Welfare and Overseas Employment, 22 Sep 2026. [প্রবাসী বাংলাদেশিদের জন্য বিশেষ বিজ্ঞপ্তি (special notice for expatriate Bangladeshis: complaint cell), 22 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/994572d2-66cf-45d2-abb8-4f85179e0e18.pdf). Accessed 7 Nov 2026.
+115. <a id="o115"></a>Wage Earners' Welfare Board, 30 Nov 2026. [অ্যাম্বুলেন্স সহায়তা (Ambulance help)](https://wewb.gov.bd/pages/static-pages/6922dc70933eb65569e10600). Accessed 17 Dec 2026.
+116. <a id="o116"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Financial help for injured/sick workers (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddb6933eb65569e15fa2). Accessed 7 Nov 2026.
+117. <a id="o117"></a>Bangladesh High Commission, Bandar Seri Begawan, 22 Oct 2026. [Dead Body Repatriation (statistics 2021-2026)](https://bandarseribegawan.mofa.gov.bd/pages/static-pages/dead-body-repatriation-b507s9-6a4f7682896678c73f5dc3b8). Accessed 19 Nov 2026.
+118. <a id="o118"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help bringing bodies home (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e0ef933eb65569e293b2). Accessed 7 Nov 2026.
+119. <a id="o119"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Help with local burial abroad (Bangla)](https://wewb.gov.bd/pages/static-pages/6922db9e933eb65569e0b57c). Accessed 7 Nov 2026.
+120. <a id="o120"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Body transport and burial costs (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e025933eb65569e25b2a). Accessed 7 Nov 2026.
+121. <a id="o121"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Kallyan Desk services (Bangla)](https://wewb.gov.bd/pages/static-pages/6922ddc8933eb65569e163d9). Accessed 7 Nov 2026.
+122. <a id="o122"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Migrant worker insurance (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dbcb933eb65569e0c955). Accessed 7 Nov 2026.
+123. <a id="o123"></a>Wage Earners' Welfare Board, 10 Sep 2024. [Annual Report 2023-2024 (Bangla), published 10 Sep 2024](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-wewb/2024/12/34cd1a605b8f4d7e945d9539131593d0.pdf). Accessed 8 Nov 2026. Possibly outdated.
+124. <a id="o124"></a>Wage Earners' Welfare Board, 29 Jan 2026. [Wage Earners' Centre (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dec9933eb65569e1d5b5). Accessed 7 Nov 2026.
+125. <a id="o125"></a>Wage Earners' Welfare Board, 9 Jun 2026. [Probashi Lounge service (Bangla)](https://wewb.gov.bd/pages/static-pages/6922e01b933eb65569e2581d). Accessed 7 Nov 2026.
+126. <a id="o126"></a>National Board of Revenue (Customs), Bangladesh, 3 Jun 2025. [Non-tourist Passenger Baggage Rules 2025 (SRO 261-Ain/2025/71/Customs), Bangladesh Gazette 3 June 2025 (transcription)](https://nbr.gov.bd/uploads/sros/অপর্যটক_যাত্রী_ব্যাগেজ_বিধিমালা,_২০২৫.pdf#transcription). Accessed 7 Nov 2026. Possibly outdated.
+127. <a id="o127"></a>Hazrat Shahjalal International Airport (Customs). [Customs and baggage rules](https://www.hsia.gov.bd/content-details/10/Customs). Accessed 7 Nov 2026. Undated: possibly outdated.
+128. <a id="o128"></a>Bangladesh Bank, Foreign Exchange Policy Department, 3 Feb 2020. [FE Circular No. 06 (3 Feb 2020): Import and export of currency notes](https://www.bb.org.bd/mediaroom/circulars/fepd/feb032020fepd06e.pdf). Accessed 7 Nov 2026. Possibly outdated.
+129. <a id="o129"></a>Probashi Kallyan Bank, 23 Sep 2026. [Rehabilitation loan (পুনর্বাসন ঋণ)](https://pkb.gov.bd/pages/static-pages/6922dc54933eb65569e0fc0d). Accessed 7 Nov 2026.
+130. <a id="o130"></a>Wage Earners' Welfare Board, 11 Mar 2026. [Ongoing projects (Bangla)](https://wewb.gov.bd/pages/static-pages/6922df5c933eb65569e217af). Accessed 7 Nov 2026.
+131. <a id="o131"></a>BRAC. [About us](https://www.brac.net/about-us). Accessed 7 Nov 2026. Undated: possibly outdated.
+132. <a id="o132"></a>BRAC. [Migration Programme](https://www.brac.net/program/migration/). Accessed 7 Nov 2026. Undated: possibly outdated.
+133. <a id="o133"></a>Wage Earners' Welfare Board, 7 Oct 2026. [Legal help through local administration (Bangla)](https://wewb.gov.bd/pages/static-pages/6922dfee933eb65569e24b4d). Accessed 7 Nov 2026.
+134. <a id="o134"></a>High Commission of Bangladesh, Bandar Seri Begawan, 2 Nov 2026. [Notice: consular service in Seria, 6 November 2026 (Bangla, transcription)](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bandarseribegawan-mofa/2026/10/14f7677c-afff-45a6-aaf7-3b929192f636.jpg). Accessed 19 Nov 2026.
+135. <a id="o135"></a>Immigration and National Registration Department, Brunei. [Penguatkuasaan Undang-Undang (Enforcement)](https://www.immigration.gov.bn/penguatkuasaan-undang-undang/). Accessed 19 Nov 2026. Undated: possibly outdated.
+136. <a id="o136"></a>Ministry of Foreign Affairs, Brunei Darussalam. [High Commission of Brunei Darussalam in Dhaka: home page](https://www.mfa.gov.bn/bangladesh-dhaka/SitePages/Home.aspx). Accessed 19 Nov 2026. Undated: possibly outdated.
+137. <a id="o137"></a>Ministry of Expatriates' Welfare and Overseas Employment, 22 Sep 2026. [প্রবাসী বাংলাদেশিদের জন্য বিশেষ বিজ্ঞপ্তি (special notice for expatriate Bangladeshis: complaint cell), 22 Sep 2026](https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-probashi/2026/8/994572d2-66cf-45d2-abb8-4f85179e0e18.pdf). Accessed 7 Nov 2026.
 
 <a id="needs-an-official-source"></a>
 

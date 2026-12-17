@@ -293,7 +293,7 @@ Every Bangladeshi worker goes the same way: a Maldivian employer with a quota ge
 
    **If it fails:** call the OEP hotline, 09614445271 [B0004].
 
-6. **Learn a trade if you need one.** BMET lists every TTC (Technical Training Centre) and IMT (Institute of Marine Technology) on its website [B0005]. In BMET's Maldives job orders, skilled trades (mason, electrician, carpenter, plumber, plasterer) pay USD 325 to 350 (about Tk 40,400 to 43,500) a month against USD 250 to 300 (about Tk 31,100 to 37,300) for labourers [B0151, B0153, B0154, G0014]. For skilled jobs BMET issues the smart card only once the skill is confirmed [B0165].
+6. **Learn a trade if you need one.** Which one, where, and whether it pays: Skills and training guide. BMET lists every TTC (Technical Training Centre) and IMT (Institute of Marine Technology) on its website [B0005]. In BMET's Maldives job orders, skilled trades (mason, electrician, carpenter, plumber, plasterer) pay USD 325 to 350 (about Tk 40,400 to 43,500) a month against USD 250 to 300 (about Tk 31,100 to 37,300) for labourers [B0151, B0153, B0154, G0014]. For skilled jobs BMET issues the smart card only once the skill is confirmed [B0165].
 
    > **Need to know**
    > - Does BMET or the Maldives ask for a skill test or NSDA certificate before a Maldives work visa in a skilled trade?
@@ -417,7 +417,7 @@ The regulation counts these days without government holidays [W0150].
 
 > **Need to know**
 > - Can a refused quota or work permit be appealed, and by whom?
-> - What does the entry pass document look like (PDF, QR code, fields), and does BMET check it before clearance?
+> - Does BMET check the entry pass before clearance?
 
 ### Step 4: Passport, police clearance and certificates
 
@@ -467,28 +467,29 @@ The regulation counts these days without government holidays [W0150].
    3. Type your first name or your passport number in the "Name or Passport Number" box [W0054].
    4. Press "Verify" [W0054].
 
-   **Check it is real:** the result shows your permit details with your photo [B0087].
+   **Where the number is:** on your entry pass, at the top by the QR code, and again beside "Entry Pass Number" [AV0002]. Ask the employer or agent for it in writing. No official page finds a work permit from the passport number alone, says NextStep International, an agency (November 2026) [AV0006].
 
-   **If it fails:** "Employee not found. Please Enter correct details" means no match; check the number for typing errors and try your passport number instead of your name [W0158]. If it still fails, call the Department of Foreign Labour on 1485, email xpat@home.gov.mv or use Xpat's live chat (weekdays 8.30 am to 2 pm) [W0040, W0041, W0080].
+   **Check it is real:** the result shows your permit details with your photo [B0087]. The YouTube channel Ok Search showed one in November 2026: name, photo, passport number, employer, date of issue, work site, kind of work, permit number and expiry date [AV0001]. Compare the employer and the kind of work with your contract, and the expiry date with what you were told.
+
+   **If it fails:** if your permit still doesn't show after a second try, take it that nobody applied for one, and ask at once about any money you paid, says NextStep International [AV0009]. "Employee not found. Please Enter correct details" means no match; check the number for typing errors and try your passport number instead of your name [W0158]. If it still fails, call the Department of Foreign Labour on 1485, email xpat@home.gov.mv or use Xpat's live chat (weekdays 8.30 am to 2 pm) [W0040, W0041, W0080].
 
    **The entry pass:** it is issued from this same work permit application once the employer pays the deposit, and the employer's Xpat record then shows "Issued (Pending Arrival)" [W0018, W0180]. For an individual visa through a relative, the High Commission in Malé also attests the entry pass (Step 1, item 3) [B0137].
 
    > **Need to know**
-   > - Can a worker check an entry pass itself, by passport number, on Xpat or a Maldives Immigration page, or only the work permit behind it?
+   > - Does Maldives Immigration's visa status page show anything for a worker who holds an entry pass but hasn't arrived yet?
 
 2. **Check the employer is not on the negligence list.** Xpat publishes the names of employers with confirmed negligence cases since 15 September 2025, with their registration number and number of cases [W0052, W0056]. Open [xpat.egov.mv/EmploymentApproval/EmploymentApprovalMissingPerson/MissingNegligenceEmployerList](https://xpat.egov.mv/EmploymentApproval/EmploymentApprovalMissingPerson/MissingNegligenceEmployerList) and type the company name or registration number in "Search" [W0056]. Since 15 September 2025 an employer that abandons or neglects foreign workers it brought in is fined MVR 50,000 per worker [W0046, W0035].
 
 3. **After arrival, check the e-Visa.** The employer must get it within 15 days of your arrival [W0003]. Once approved, an e-Visa logo appears in the Visa section of Xpat and the e-Visa can be viewed or downloaded at any time [W0005]. The employer holds the Xpat account, so the e-Visa is seen through the employer: ask it for a copy [W0160]. The e-Visa is valid as long as the work permit, and the system shows it as invalid if the work permit fee has not been paid [W0030, W0006].
 
-   > **Need to know**
-   > - Does Maldives Immigration have a public check for a work e-Visa by passport number, so a worker can see it is valid without the employer?
+   **Check it yourself, free and without the employer:** open [immigration.gov.mv/visa/status](https://www.immigration.gov.mv/visa/status), choose Bangladesh, type your passport number and date of birth, and press "Search Visa Status" [AV0003]. It shows whether the e-Visa is valid, says NextStep International, an agency (November 2026) [AV0004]; we haven't seen a result. Do this 15 days after you arrive and then every month: an unpaid permit fee makes the visa invalid [W0006]. You can also scan the QR code on a copy of the e-Visa [AV0005].
 
 4. **Use the Xpat MV app as a second check.** The regulation provides no physical work permit card; the official Xpat MV app holds a digital card, added with your work permit number and passport number, and its QR code checks the permit against Xpat [W0156]. The app was last updated in 2023 [W0157].
 
 5. **Check whether you must give fingerprints.** The Fingerprint Requirement page on xpat.egov.mv needs only your passport number and country, and tells you only whether you must enrol fingerprints [Z0017, W0051].
 
 > **Need to know**
-> - What does the Work Permit Verification result show (employer, occupation, expiry date, status)?
+> - Does the Work Permit Verification result show a warning when the permit fee is unpaid or a missing report has been filed?
 
 **If a check fails, in this order:**
 
@@ -922,7 +923,7 @@ You have the right to change employer, but only through the ministry's procedure
    - the Immigration IM30 form (visa applicant information);
    - the medical report and the NOC;
    - certificates, for professional jobs.
-4. **Wait for approval.** It takes 3 working days once the application is complete [L0121]. After approval, the new employer pays the work permit deposit and the new permit is issued [L0122]. If the new employer's quota slot came from regularisation and doesn't show, it should call the ministry (1500 in its guide; the Department of Foreign Labour is now on 1485) [L0124, W0040].
+4. **Wait for approval.** It takes 3 working days once the application is complete [L0121]. After approval, the new employer pays the work permit deposit and the new permit is issued [L0122]. Since 13 December 2026 it must pay within 7 days of the approval [AV0007]. If it doesn't, the application is cancelled and you stay under your old employer's permit [AV0008]. So ask the new employer for the payment receipt within the week, and don't leave the old job before it is paid. If the new employer's quota slot came from regularisation and doesn't show, it should call the ministry (1500 in its guide; the Department of Foreign Labour is now on 1485) [L0124, W0040].
 5. **Don't start at the new site** until the new permit is issued and the site is registered [L0105, L0102].
 
 > **Need to know**
@@ -1212,7 +1213,7 @@ Do not travel before approval [V0069]. Approval does not guarantee entry [V0070]
 
 > **Need to know**
 > - What does the Business Portal actually charge for a business visa in 2026, who pays it, and how many working days does approval take?
-> - Can the visitor check the eVisa's validity himself, on IMUGA or elsewhere?
+> - Does a visitor's eVisa show on Maldives Immigration's public page, immigration.gov.mv/visa/status [AV0003]?
 
 ### Can you work?
 
@@ -1536,6 +1537,7 @@ Most undocumented Bangladeshis entered legally and lost their status after arriv
 ### Step 1: Check your status
 
 1. **Check your work permit** on Xpat's Work Permit Verification page, as in "Work visa: company worker (construction, resort, shop)", Step 5, item 1 [U0098].
+   Then check your visa on [immigration.gov.mv/visa/status](https://www.immigration.gov.mv/visa/status) with your passport number and date of birth ("Work visa: company worker (construction, resort, shop)", Step 5, item 3) [AV0003]. If it shows invalid, don't go to Immigration alone: since 2 May 2026 a worker found with unpaid fees is to be deported at once [U0029]. First ask the High Commission's labour wing, +960 7648006 (WhatsApp) [B0081].
 2. **Check your fingerprints are on record** at xpat.egov.mv/Home/RequiresFingerprint: type your passport number, choose "Bangladesh", then "Check" [U0100, Z0017]. Workers without fingerprints taken under Operation Kurangi were the target of the 2026 raids [U0049].
 3. **If you were regularised before,** check at xpat.egov.mv/Home/RegularizationVerify with your regularisation number (it looks like RGZ/2026/...) and first name [U0099, U0021].
 4. **Ask your employer** to show your permit in Xpat, which lists your status and the due dates of every fee [U0033].
@@ -1701,7 +1703,7 @@ Under the Occupational Safety and Health Act (in force since July 2024), a worke
 #### In Bangladesh
 
 1. **Claim compensation from the employer** through the Ministry of Expatriates' Welfare (aswelfare@probashi.gov.bd): the next of kin applies with proof of being next of kin, the employer's details and the amounts owed; the Ministry writes to the High Commission and the Welfare Board within 7 working days; it is free [B0073].
-2. **Receive the body at the airport.** The Welfare Board's airport desk hands over the body from the cargo section and gives a Tk 35,000 cheque for transport and burial [B0075]. The free ambulance from Dhaka and Chattogram airports is under Coming home, Airport help [B0059].
+2. **Receive the body at the airport.** The Welfare Board's airport desk hands over the body from the cargo section and gives a Tk 35,000 cheque for transport and burial [B0075]. The Board's ambulance from Dhaka and Chattogram airports is under Coming home, Airport help [B0059].
 3. **Welfare Board death grant.** The Welfare Board gives a dead worker's family Tk 3 lakh, besides the Tk 35,000 burial money and sending the body home [B0166]. A worker who went with a BMET smart card is covered; one who came without BMET clearance is covered only with a Welfare Board membership card (see High Commission services, item 2) [B0089, B0166].
 
 > **Need to know**
@@ -1730,7 +1732,7 @@ Under the Occupational Safety and Health Act (in force since July 2024), a worke
   > **Need to know**
   > - May BMET card holders who have worked abroad at least 6 months bring 2 new phones a year duty-free?
 
-- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports give food and water to people returning from jail or on an outpass (travel permit), money to workers coming back from war, disaster or lay-off, help with customs and lost luggage, and take complaints of abuse or cheating [B0061, B0062]. Women returning within a year after abuse or fraud get Tk 5,000 cash [B0075]. A free ambulance takes injured, sick or dead workers from Dhaka and Chattogram airports; Dhaka desk +8802 8901040, 01404 413388; Chattogram 01913631797 [B0059]. Sylhet desk 01558277904 [B0076].
+- **Airport help.** The Welfare Board's desks at Dhaka, Chattogram and Sylhet airports give food and water to people returning from jail or on an outpass (travel permit), money to workers coming back from war, disaster or lay-off, help with customs and lost luggage, and take complaints of abuse or cheating [B0061, B0062]. Women returning within a year after abuse or fraud get Tk 5,000 cash [B0075]. The Board's ambulance takes injured, sick or dead workers from Dhaka and Chattogram airports; Dhaka desk +8802 8901040, 01404 413388; Chattogram +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists) [B0059]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. Sylhet desk 01558277904 [B0076].
 - **A place to stay.** The Wage Earners' Centre (Lonjonipara, Borua, Khilkhet, Dhaka-1229, near Shahjalal airport): Tk 100 admission, Tk 200 a night; book at wec.wewb.gov.bd or in person with proof of clearance or membership, a passport copy and the ticket; 01310 350555, 01754 715720 (24 hours) [B0063]. The Probashi Lounge at Shahjalal airport gives free wifi and phone calls and food at up to 30% off with proof of clearance or membership [B0064].
 - **If your family needs legal help in Bangladesh, such as protecting its property,** apply to the Welfare Board (directly, through the Deputy Commissioner's expatriate welfare branch or the DEMO) [B0065].
 - **Business loan:** PKB's rehabilitation loan, up to Tk 50 lakh (Tk 3 lakh without collateral), 9% over up to 10 years, at the branch for the project's area with a trade licence and return papers [B0066, B0067]; fees 0.5% processing (max Tk 15,000) and 0.5% documentation [B0068].

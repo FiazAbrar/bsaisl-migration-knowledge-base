@@ -83,7 +83,7 @@ About 72,900 people: Saudi Arabia 64,100 (38,800 of them women), Kuwait 4,300, Q
 
 ### Women in private homes in Saudi Arabia
 
-You should pay nothing (Saudi Arabia guide, Step 2: Find the job through an approved agency). Many women do pay (Saudi Arabia guide, Women domestic workers: the money should run the other way). Women who later complained to BMET had paid Tk 31,900 on average [JN0001]. One woman's family mortgaged land to pay a broker Tk 80,000 [JN0003]. She worked eight months in Saudi Arabia and was never paid [JN0004].
+You should pay nothing (Saudi Arabia guide, Step 2: Find the job through an approved agency). Many women do pay (Saudi Arabia guide, Women domestic workers: the money should run the other way). Of 35 women who later complained to BMET, 40% had paid, Tk 31,900 on average [JN0001, WN0001]. One woman's family mortgaged land to pay a broker Tk 80,000 [JN0003]. She worked eight months in Saudi Arabia and was never paid [JN0004].
 
 **Pay.** The agreement Saudi Arabia and Bangladesh made in 2015 set SR 800 a month (about Tk 26,400) (Saudi Arabia guide, Work visa: domestic worker, Your rights at work). Two women on video were paid between SR 800 and SR 1,200 (about Tk 26,400 to 39,600) [JH0001, JH0002, JH0006]. You are owed the pay written in your contract, so see that figure before you go (Saudi Arabia guide, Work visa: domestic worker, Your rights at work).
 
@@ -513,6 +513,7 @@ Basic pay is JD 130 in cash, plus food and a bed (Jordan guide, What the job pay
 
 - **With two hours' overtime a day:** about JD 170 to 180 in busy months, he says [JJ0013]. Some factories give none for two to four months [JJ0014].
 - **In 2024**, on a basic of JD 125, he said most got Tk 21,000 to 23,000 in all [JJ0008], and Tk 30,000 at most [JJ0009].
+- **The sewing worker from Narail, May 2024:** about Tk 26,000, and Tk 28,000 to 30,000 in months with more overtime [WN0002].
 - Insurance money is taken monthly and comes back with more when you go home, he says [JJ0010]. You have to claim it (Jordan guide, Leaving at the end of the job).
 
 **The work**
@@ -536,6 +537,7 @@ In April 2025 the man said he saved JD 300 to 350 a month [JJ0030]. His first mo
 > - What does a woman keep each month in 2026, after deductions?
 > - How long does BOESL take, from test to flight?
 > - What are the rooms and food like?
+> - Are ten women to a room still usual in 2026? The sewing worker from Narail said so in 2024 [WN0003]; she ate the company's rice and cooked her own curry [WN0004].
 
 ## Cooking and baking
 

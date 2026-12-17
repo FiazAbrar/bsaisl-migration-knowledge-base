@@ -812,7 +812,7 @@ Whatever the route, the checks that tell a real job from a fake are Step 1, item
 
    **Check it is real:** register at employee.oep.gov.bd, the address BMET's district office gives [G0001]; use no middlemen and pay fees only through the proper channel, against a receipt [B0042]. **If it fails:** if "Verify" shows an error, check your name, NID number and date of birth match the NID exactly [B0139]; otherwise call the OEP hotline, 09614445271 [G0036, B0144].
 
-2. **Learn a trade if you need one.** BMET's TTCs teach 55 trades [B0037]; every TTC, with its principal's name, address, phone and email, is listed at [bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6) [G0048, G0049]. Each TTC posts admission notices with courses, minimum education, dates and fees; the Bangladesh-Korea TTC (BKTTC) in Dhaka, for example, posts them at bkttc.dhaka.gov.bd [G0002, G0003]. BKTTC's 3- or 6-month courses (360 or 720 hours), in trades such as welding and plumbing, end with an NSDA (National Skills Development Authority) skills certificate [G0006, G0005].
+2. **Learn a trade if you need one.** Which one, where, and whether it pays: Skills and training guide. BMET's TTCs teach 55 trades [B0037]; every TTC, with its principal's name, address, phone and email, is listed at [bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6](https://bmet.gov.bd/pages/static-pages/6922dd2c933eb65569e13cd6) [G0048, G0049]. Each TTC posts admission notices with courses, minimum education, dates and fees; the Bangladesh-Korea TTC (BKTTC) in Dhaka, for example, posts them at bkttc.dhaka.gov.bd [G0002, G0003]. BKTTC's 3- or 6-month courses (360 or 720 hours), in trades such as welding and plumbing, end with an NSDA (National Skills Development Authority) skills certificate [G0006, G0005].
 
    You'll need [G0002, G0005, B0140]:
 
@@ -872,7 +872,7 @@ Whatever the route, the checks that tell a real job from a fake are Step 1, item
    > - How much do those BOESL Malaysia jobs charge the worker?
    > - Do all 10,000 zero-cost places go through BOESL circulars [G0009]?
 
-4. **Or go through a private agency.** Only agencies on Malaysia's list can recruit: open [fwcms.com.my/affiliates](https://fwcms.com.my/affiliates/#recruitment-agencies), choose Recruitment Agencies, then Bangladesh [W0008, Z0144].
+4. **Or go through a private agency.** Only agencies on Malaysia's list can recruit: open [fwcms.com.my/affiliates](https://fwcms.com.my/affiliates/#recruitment-agencies), choose Recruitment Agencies, then Bangladesh [W0008, Z0144]. Type the agency's name in the search box [AV0023].
 
    You'll need: the agency's name and RL number (the recruiting licence number every licensed Bangladeshi agency has) [X0001].
 
@@ -994,6 +994,8 @@ Whatever the route, the checks that tell a real job from a fake are Step 1, item
    - the employer's full name or Malaysian registration number from the demand letter;
    - an email address;
    - a credit or debit card or Malaysian online banking (FPX).
+
+   **First look, free:** type the company's name or number in the search box on the [ssm-einfo.my](https://www.ssm-einfo.my/) home page [W0067]. It shows matching names without an account; to see more you must sign in.
 
    1. Register and log in at [ssm-einfo.my](https://www.ssm-einfo.my/) [G0055].
    2. Top up your account; card and FPX payments clear instantly [G0056].
@@ -1140,15 +1142,12 @@ What to do today, this week and this month, with the court deadlines: see "I pai
    You'll need: the same papers as for the BMET complaint [G0014].
 
    - Free legal advice: the government legal aid helpline, 16699 (+8809612316699 from abroad), run by NLASO (National Legal Aid Services Organization), which has a legal aid office in each district [G0050, G0051, G0052].
-   - A village court can order money owed under a contract, receipt or other document repaid, up to Tk 3 lakh [G0018].
    - A village court can order money owed under a contract, receipt or other document repaid, up to Tk 3 lakh [G0018]. Apply to the chairman of the Union Parishad where it happened, within 60 days of the day the right to claim arose; to be safe, count from the day he should have sent you or paid you back [MR0001]. It can also hear a complaint of cheating of up to Tk 3 lakh, within 30 days of the day it happened [MR0001, MR0002]. The steps, and what is still open if you are late: see "The village court" and "If a deadline has passed" in the Dalal scams doc.
    - Which case and which court to use against an agency or a broker: see "File a police case", "Sue for compensation" and "If his cheque bounces" in the Dalal scams doc.
    - Migrant NGOs such as WARBE (Welfare Association for the Rights of Bangladeshi Emigrants) and the Ovibashi Odhikar Forum settle some disputes by village mediation and pass agency cases to BMET [A0080]; WARBE does not take fraud by local sub-agents [G0019].
 
    > **Need to know**
-   > - Which court and case type does a worker use against an agency or broker?
    > - What does a court case against an agency or broker cost?
-   > - Where does a worker file at the village court?
    > - What fee does the village court charge?
    > - How does a worker contact WARBE?
    > - How does a worker contact the Ovibashi Odhikar Forum?
@@ -1167,9 +1166,9 @@ What to do today, this week and this month, with the court deadlines: see "I pai
 In October 2026 the Ministry advised workers not to do a medical until it issued formal instructions [YI0005]; by 19 November 2026, the Ministry said, 51 medical centres had been approved by Malaysia and workers had started their tests [MP0465, MP0466]. A medical done before 31 October 2026 is not accepted [Z0159].
 
 > **Need to know**
-> - Where is the list of the 51 centres approved by 19 November 2026 published, and is it the Ministry's list that the 4 November instruction said to wait for [YI0005, MP0465]?
+> - Is the list on FWCMS's page the Ministry's own list that the 4 November instruction said to wait for [YI0005, MP0465]?
 
-FWCMS lists accredited medical centres in Bangladesh that do the "Bio-Medical" examination, and says the Bio-Medical is mandatory before an eVDR application can proceed [W0009]. The Ministry's 28 October 2026 instructions speak of a medical test at an approved medical centre on the Ministry's list [Z0160, Z0162].
+FWCMS lists accredited medical centres in Bangladesh that do the "Bio-Medical" examination, and says the Bio-Medical is mandatory before an eVDR application can proceed [W0009]. Its page listed 51 centres for Bangladesh in a video of 6 November 2026 by Ratul Explore [AV0021], and 50 when we opened it on 17 December 2026 [AV0019]. The Ministry's 28 October 2026 instructions speak of a medical test at an approved medical centre on the Ministry's list [Z0160, Z0162].
 
 > **Need to know**
 > - Is the Ministry's medical test the same as FWCMS's Bio-Medical, done once at one centre, or are they two checks?
@@ -1178,12 +1177,12 @@ FWCMS lists accredited medical centres in Bangladesh that do the "Bio-Medical" e
 
    1. Check the Ministry's list of approved centres on the Ministry's website [Z0160]. It is published after Malaysia approves the centres (Which centres are approved, above) [YI0003]; any new centre is to be published on Malaysia's website [MP0439, MP0440].
    2. At the door, look for the large, visible billboard every approved centre must put up at its entrance [MP0472, MP0473].
-   3. You can also look the centre up at [fwcms.com.my/affiliates](https://fwcms.com.my/affiliates/), under Accredited Medical Centres, Bangladesh (name and address of each) [I0023, W0009].
+   3. You can also look the centre up at [fwcms.com.my/affiliates](https://fwcms.com.my/affiliates/), under Accredited Medical Centres, Bangladesh (name and address of each) [I0023, W0009]. On a phone: open fwcms.com.my, tap the menu, then "FWCMS", "Affiliates" and "Medical Centres", and choose Bangladesh [AV0022].
    4. You may use any approved centre, not only the one the agency names [Z0165].
 
    A centre that breaks the Ministry's instructions is removed from the list [Z0160]. Under the 28 October 2026 instructions a centre that disobeys may have its operations shut, and an agency may have its overseas recruitment suspended and its Ministry approval cancelled [MP0442]. Under the 19 November 2026 instructions a centre that breaks the conditions forfeits its security deposit and loses its licence, and a Ministry monitoring team oversees the centres [MP0472, MP0473].
 
-   The FWCMS list alone is not enough: Human Diagnostic and Medical Centre, Box Culvert Road, Paltan, Dhaka, was still on it in November 2026 after a mobile court sealed it on 1 October for testing Malaysia-bound workers without approval [D0019, D0017, D0015].
+   The FWCMS list alone is not enough: Human Diagnostic and Medical Centre, Box Culvert Road, Paltan, Dhaka, was still on it on 17 December 2026 [AV0020] after a mobile court sealed it on 1 October for testing Malaysia-bound workers without approval [D0019, D0017, D0015].
 
    > **Need to know**
    > - At what page address on the Ministry's website will the list of approved centres appear?
@@ -1197,11 +1196,12 @@ FWCMS lists accredited medical centres in Bangladesh that do the "Bio-Medical" e
    - Tk 8,000, the fee for general workers.
 
    1. Pay Tk 8,000, no more, and keep the receipt for any complaint [Z0164, Z0163]. Under the 19 November 2026 instructions the centre must charge nothing above Tk 8,000 and nothing in the name of MiGRAMS, must not deliberately declare a worker unfit to make him test again, must not make or use fake reports, and must report each day's tests online to the Ministry with each worker's name, passport number and visa number [MP0468, MP0469, MP0470].
+      **Check the slip.** The slip has an "Assignment ID" under its QR code [AV0016]. In September 2026 it could be checked like this, as Rabbi Hasan Shuvo showed, who says on his channel that he is neither an agent nor a broker: on migrams.com tap "Recruitment Agent", "Bangladesh", then "Assignment Enquiry", type the Assignment ID and the letters in the picture, and press Submit [AV0017]. If no slip came up, it was fake, he said [AV0018]. **That check is gone.** On 18 December 2026 only a login was left, so finding nothing there doesn't mean your slip is false. Don't make an account and don't give anyone a password. Before you pay, ask the medical centre to find your slip by its Assignment ID, and check that the centre is on the approved list (item 1).
    2. If you pass, your agency applies for your BMET clearance (Step 6, item 3) [Z0162]. If you move to another agency, the first must send your medical report on without delay [Z0166]. Under the 19 November 2026 instructions, if a worker declared fit in Bangladesh is found unfit in Malaysia before being employed, the medical centre must bear all his related costs, including sending him home [MP0471].
 
    > **Need to know**
    > - Does the centre ask for your passport?
-   > - How do you check a MiGRAMS slip is real?
+   > - Where can a worker check a MiGRAMS slip now that the "Assignment Enquiry" page leads to a login?
    > - When FOMEMA finds a worker unfit whom a Bangladesh centre passed, who pays the fare home: the medical centre, as the 19 November 2026 instructions say [MP0471], or the employer, as After you arrive, item 2 says [W0036]?
 
    **Scams:** brokers and dishonest agencies offer unauthorised medicals to get passports and money, and have charged for medicals for jobs that never came [Z0161, D0022]. Hand over nothing until the centre is on the Ministry's approved list, and test only after the agency gives you a MiGRAMS slip for a real job [Z0161, Z0160, W0009, Z0166].
@@ -1234,8 +1234,16 @@ FWCMS lists accredited medical centres in Bangladesh that do the "Bio-Medical" e
    - BATAL: cancelled;
    - TANGGUH: deferred.
 
-   > **Need to know**
-   > - Who gives the worker the VDR application number?
+   **How to do it on a phone:**
+
+   1. Ask the agency for a clear photo of the calling paper (the VDR approval). The application number is on it [AV0002]. Read the company's name and the kind of work on it too (factory, service, farm) [AV0009]. The company's registration number is on SSM e-Info (Step 1, item 7) [W0067].
+   2. Open the IMI page above. It is in Malay: use "Translate" in your browser's menu to read it in English [AV0006]. The old address that many videos and apps still give (eservices.imi.gov.my/myimms/PRAStatus) now says "Service No Longer Available" [AV0007].
+   3. Type the two numbers and press Search. The page lists everyone in that application, with name, passport number and status, as Shafiq Hossain, who lives in Malaysia, showed in October 2026 [AV0005]. Find your own passport number. If it isn't there, this calling paper isn't for you: pay nothing until the agency shows you the one with your number on it.
+   4. Open the page yourself. A screenshot from the agency proves nothing.
+
+   Kibria Rony says he handles visas only for his own people, but in the same video he praises "our agency" and tells viewers to hand in their passports. He checked a calling paper for 30 workers of NSK Trade City this way on 24 November 2026, and all 30 came up as BAYAR [AV0001]. He says BAYAR means the eVISA is out, and that for this paper it took under 10 days [AV0003, AV0004]. IMI's own page says only that it is paid and ready for the sticker [W0065], so check the eVISA itself too (Step 5, item 1).
+
+   If the page shows no record, it doesn't mean you were refused. Usually the application hasn't been filed, isn't in the system yet, or a number was typed wrong, says NextStep International, an agency (November 2026) [AV0011, AV0012]. Check the numbers, then ask the agency for the application number and proof of filing.
 
    A complete eVDR (online VDR) should be approved within 5 working days for Peninsular Malaysia, 14 for Sabah, 30 for Sarawak [C0045, Z0036, Z0037].
 
@@ -1312,9 +1320,11 @@ Get the passport before Step 1: the BOESL application (Step 1, item 3) and the V
 
 ### Step 5: Check the visa yourself
 
-Before you fly, make three checks; after you land, one more.
+Before you fly, make these checks; after you land, one more. All are free.
 
 1. **Visa approval on MyIMMs shows LULUS.** You need the employer's company registration number and the application number; how to check is in Step 3, item 2 [W0065].
+
+   **Then check the eVISA.** When the agency gives you the eVISA, open [malaysiavisa.imi.gov.my/evisa/check-evisa](https://malaysiavisa.imi.gov.my/evisa/check-evisa), type your passport number, the sticker number and the letters in the picture, and press Check [V0067]. The sticker number is printed at the top of the visa [AV0008]. The page shows whether the visa is real, its category and how long it is valid [AV0010]. Compare the company on your papers with your demand letter. Type the address yourself; don't search for it. It is Immigration's one official eVISA site [V0005]. Immigration's addresses end in imi.gov.my: malaysiavisa.com is not its site.
 2. **BMET checks the visa by hand.** Take the visa (with a copy of the passport page) or the demand letter to BMET, 89/2 Kakrail, Dhaka-1000 (02-49357972), or your DEMO; it is free and takes 3 working days (Step 1, item 6). BMET's online visa check doesn't cover Malaysia [B0005, B0032, B0033, G0026].
 3. **Your BMET clearance (Step 6)** shows at [portal.wewb.gov.bd/bmet-wewbm-check](https://portal.wewb.gov.bd/bmet-wewbm-check) [B0058].
 
@@ -1322,8 +1332,9 @@ Before you fly, make three checks; after you land, one more.
 
 4. **After arrival:** IMI's [ePass check](https://imigresen-online.imi.gov.my/eservices/checkEpassValid?semakan) shows name, nationality, pass type and expiry when you enter the ePass number (like EP141011C23105313148), passport number and nationality; "Pas Tidak Sah" means not valid [W0066].
 
-   > **Need to know**
-   > - Where does a worker find their ePass number?
+   The ePass number is the small number under the QR code at the top of your pass, and it starts with EP [AV0013, AV0014]. Type it with your passport number, choose BANGLADESH and slide the puzzle piece into place. The last line, "Tarikh Tamat Pas", is the day your pass ends [AV0015]. Shafiq Hossain (October 2026) and Milon Ahmed (November 2026) showed this on their own channels. You can do it any day to see whether your employer has renewed your pass. If your new pass hasn't come, the number on your old one works too, says Milon Ahmed [AV0067]. The phone app he used, "Malaysia Foreign Worker", makes you watch adverts first [AV0068]; open Immigration's page yourself instead.
+
+   If it says "Pas Tidak Sah" or "Tiada Maklumat", don't go to Immigration alone: without a valid pass you can be held [K0020]. See "Check whether your pass still works" under If your employer reports you absent (lari).
 
 **If any check shows a fake visa, pass, job or clearance:** stop paying and keep your passport [Z0161]. Then:
 
@@ -1396,7 +1407,7 @@ Before you fly, make three checks; after you land, one more.
 5. **Before you fly,** carry:
 
    - your passport, contract, visa, BMET clearance, medical report, ticket and receipts [I0004];
-   - the Bangladesh High Commission's contacts: No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur; 03-2604 0946, 48 or 49; labour wing +60 3 2604 0934 [L0032, L0028].
+   - the Bangladesh High Commission's contacts: No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur; 03-2604 0946, 48 or 49; labour wing +60 12 290 3252, counselorkl@probashi.gov.bd; +60 3 2604 0934 is also listed for it, but the mission's own contact page gives that number as a fax [L0032, L0028, Z0014].
 
    Leave one set of copies at home and carry 3, and have a bank account in your name and one in a family member's [B0004]. Keep money and papers in your cabin bag and the checked bag within 20 kg [I0006]. Never carry a packet whose contents you don't know [B0006].
 
@@ -1433,7 +1444,7 @@ Forged visas, passes and passports carry jail and caning (see What can get you j
 1. **Wait for your employer at the airport.** Enter only through official entry points with your VDR and visa; the employer must collect you within 6 hours, take you to the hostel and pay your transport to the workplace [W0046, L0041, L0034, M0147]. **If no one comes or there is no job:**
 
    1. Call the agency representative who must meet the flight [W0031].
-   2. Then the High Commission's labour wing (+603 2604 0934, ministermalaysia@probashi.gov.bd, or +601 2290 3252, counselorkl@probashi.gov.bd) [L0028].
+   2. Then the High Commission's labour wing (+601 2290 3252, counselorkl@probashi.gov.bd, or ministermalaysia@probashi.gov.bd; the mission's own contact page gives the other listed number, +603 2604 0934, as a fax) [L0028, Z0014].
 
    Also call 16135 (+880 9610102030 from abroad) [B0083].
 
@@ -1704,7 +1715,7 @@ You'll need [J0003, J0004]:
 - your name, mobile, passport number, gender and nationality;
 - the company's name, phone and workplace address (state, district and postcode).
 
-1. Install "WFW" from Google Play or the App Store (official page: [workforworkers.com.my](https://www.workforworkers.com.my/sapn-portal/index)) and register [L0167, J0092, J0003].
+1. Install "WFW" from Google Play or the App Store (official page: [workforworkers.com.my](https://www.workforworkers.com.my/sapn-portal/index)) and register [L0167, J0092, J0003]. It is free on the App Store [AV0024], which shows the maker as Bestinet Sdn Bhd [AV0065]; the Ministry of Human Resources names this app as its own [J0092]. It was last updated there in November 2024 [AV0066]. The App Store lists only English [AV0025], so ask a friend who reads English to help, not someone who works for your boss.
 2. Choose the complaint type (unpaid, late or below-minimum wages, no overtime pay, unlawful deductions, housing) and describe what happened [J0005, L0163].
 
 What you get back: the complaint goes to the labour authorities, your identity is kept confidential, and you track it in the app; no Labour Office visit is needed [L0165, L0166, J0093]. At launch the ministry said complaints would be dealt with within 3 to 7 days [J0006].
@@ -1712,8 +1723,7 @@ What you get back: the complaint goes to the labour authorities, your identity i
 **In practice:** claims without payslips are hard to prove; complainers have been warned off, falsely reported absent or had visas cancelled (If your employer reports you absent (lari)) [J0068, L0192, J0066, J0057].
 
 > **Need to know**
-> - Does the WFW app cost anything?
-> - Does the WFW app work in Bangla?
+> - Can the WFW app be switched to Bangla after you install it?
 > - What can a worker do if a WFW complaint gets no response?
 
 **2. The High Commission's labour wing**, No 8, Lorong Yap Kwan Seng, 50450 Kuala Lumpur [B0118]. You'll need [B0048]:
@@ -1827,6 +1837,10 @@ Leaving the workplace without telling the employer, intending to escape, or not 
 
 The employer reports you to Immigration with its ID, your passport copy, the runaway form and a police report, and tells the Labour Department within 14 days [L0059, M0215, L0099, M0066]. You are blacklisted and its security bond is forfeited [L0060, L0061, M0216]. Immigration normally cancels a quitting worker's pass at once, leaving you without a valid pass [J0035]. False reports are filed near the contract's end to avoid the fare home, or after a complaint [J0065, J0066].
 
+**Check whether your pass still works.** Immigration's online blacklist check is only for Malaysians [J0001]. But you can see whether your own pass has been cancelled: use the ePass check (Step 5, item 4). If it says "Pas Tidak Sah", your pass is no longer valid [W0066]. It doesn't say why. The page also tells you to go to the nearest Immigration office. Don't go alone or at once: without a valid pass you can be held [K0020]. First call the High Commission's labour wing, +601 2290 3252 [L0028], or Tenaganita, +6012 335 0512 [T0036]. "Tiada Maklumat" means it found nothing: check the numbers you typed [W0066]. Check it before you travel anywhere, before your leave, and as soon as you fall out with your boss.
+
+Don't pay anyone to "check the blacklist". Yasir, who says on his channel Yasir Vlog that he checked his own name for free, was asked for RM200 to 500 for it (December 2024) [AV0048]. He tells people to send their name and passport number to an address he calls Immigration's, and says the answer comes in a day or two [AV0049]. It is a Gmail address. That is not one of Immigration's (those end in imi.gov.my), so don't send your passport number there.
+
 **What you can do**
 
 1. Keep photos of your pass, payslips and attendance records, and details of any WFW or Labour Office complaint [M0113, L0166].
@@ -1836,7 +1850,7 @@ The employer reports you to Immigration with its ID, your passport copy, the run
 A reported worker is blacklisted, and blacklisted workers can't use PRM 2.0, Malaysia's repatriation programme for people without valid papers (Going home without valid papers, Step 3, Who can't use PRM 2.0) [L0060, H0008].
 
 > **Need to know**
-> - How does a worker find out about an absence report or blacklisting, given Immigration's online check is for citizens only [J0001]?
+> - Is there any official address or counter where a foreign worker can ask whether he is blacklisted, given Immigration's online check is for citizens only [J0001]?
 > - How does a worker clear a false absence report?
 
 #### Where to complain, in Malaysia and from Bangladesh
@@ -2219,11 +2233,10 @@ Merge several files for one upload field into one [V0031].
 
 ### Step 3: Check your visa is real
 
-At [malaysiavisa.imi.gov.my/evisa/check-evisa](https://malaysiavisa.imi.gov.my/evisa/check-evisa) enter your passport number, the visa sticker number and the CAPTCHA [V0067]; only official-site applications can be checked [V0006].
+At [malaysiavisa.imi.gov.my/evisa/check-evisa](https://malaysiavisa.imi.gov.my/evisa/check-evisa) enter your passport number, the visa sticker number and the CAPTCHA [V0067]; only official-site applications can be checked [V0006]. The sticker number is printed at the top of the visa [AV0008]. The page shows whether it is real, its category and how long it is valid [AV0010].
 
 > **Need to know**
 > - What does a genuine eVISA look like?
-> - Where is its sticker number printed?
 
 ### Step 4: Fill in the Malaysia Digital Arrival Card (MDAC)
 
@@ -3202,10 +3215,9 @@ Dependants [Z0054, Z0055]:
 - parents and parents-in-law;
 - a domestic helper, under the domestic helper rules.
 
-Only IMI-appointed PVIP agencies apply, on [imigresen-online.imi.gov.my/eservices/main](https://imigresen-online.imi.gov.my/eservices/main) [C0036, Q0104], with your written power of attorney [Z0077]; check the agency is registered with IMI before paying [Q0105]. PVIP years don't count toward permanent residence [Q0015].
+Only IMI-appointed PVIP agencies apply, on [imigresen-online.imi.gov.my/eservices/main](https://imigresen-online.imi.gov.my/eservices/main) [C0036, Q0104], with your written power of attorney [Z0077]; check the agency is on IMI's [list of authorised PVIP agencies](https://imigresen-online.imi.gov.my/eservices/doc/AUTHORISED_MALAYSIA_PREMIUM_VISA_PROGRAMME_AGENCIES.pdf), which gives each one's address, phone and email, before paying [Q0105, AV0026]. PVIP years don't count toward permanent residence [Q0015].
 
 > **Need to know**
-> - Where does IMI publish the list of appointed PVIP agencies?
 > - How long does a PVIP application take?
 > - Can a refusal be appealed?
 
@@ -3421,9 +3433,19 @@ You'll need:
 2. **Send.** Ria, CBL Money Transfer, Merchantrade, NBL Money Transfer, WorldRemit, Wise, Touch 'n Go eWallet (no Malaysian bank account needed), Western Union, MoneyGram and others send to bKash [B0102, T0016]. At a partner bank, exchange house or agent, give the bKash number and registered name and hand over the cash [T0068, B0103]. Up to Tk 250,000 per transfer, any number of times [T0066].
 3. **The family** gets the government's 2.5% incentive on legal remittances [B0103, B0104] and can cash out at BRAC Bank, City Bank and Q-Cash ATMs for Tk 7 per thousand [T0067]. Money can also be paid out through Bangladesh Krishi Bank, which has 1,038 branches and 5 sub-branches across Bangladesh, more than any other bank in remote areas [MP0726]. Krishi Bank, the second-largest collector of remittances in January to November 2025 (USD 277 crore), receives the most from Malaysia's Merchantrade, and also from CBL Money and NBL Money in Malaysia; its general manager said in December 2025 that families can now receive the money directly into their own account, 24 hours a day through Bangladesh Bank, instead of collecting it with a secret PIN [MP0723, MP0724, MP0725].
 
+**From your phone: the Merchantrade Money app,** as J For Jamal, a Bangladeshi in Malaysia, showed in November 2026:
+
+1. Tap "Send", then "Remittance", and choose Bangladesh [AV0050].
+2. Choose how it arrives: bank, cash pickup, bKash or Dutch-Bangla [AV0051]. Type the amount and tap "Next".
+3. Tap "Add New Receiver" and type the name, your relationship and the bKash number. Tap "Verify": the name on the bKash account appears [AV0052]. It must be the person you mean.
+4. The app asks whether you are sending for someone else, what the money is for and where it comes from [AV0062]. Tell the truth. For money to your family choose "Family Maintenance" [AV0053].
+5. Look at the rate and the charge before you pay. The charge was RM7 below RM1,000 and RM10 above it; it changes [AV0054]. Tap "Make Payment" and type the code sent to your phone.
+6. Tap "Track My Transaction" to see "Sent", "Processing" and "Completed" [AV0055], and "Download Receipt" to keep a PDF [AV0057].
+
+It usually takes 3 to 30 minutes, and for some people 24 hours [AV0056]. The 2.5% came with the money [AV0061]. If it hasn't arrived after 24 hours, call the number in the app's "Help Centre" or take your receipt to a Merchantrade branch; they can send the money back to you [AV0058, AV0059]. The usual reason is a wrong number, or a bKash name and number that don't match [AV0060].
+
 > **Need to know**
-> - What does the remittance receipt show, such as a tracking reference?
-> - How long does money sent to bKash from Malaysia take to arrive?
+> - Does the receipt show a tracking number?
 
 ### If the money doesn't arrive
 
@@ -3492,6 +3514,8 @@ Without an NID, a citizenship certificate from your UNO (Upazila Nirbahi Officer
 2. Pay RM38, the only fee, to the High Commission itself, by card at the consular counter or by deposit to Maybank account 564427102268 [R0003, L0006, L0007].
 3. Collect it, usually the same day after 4 pm; it is valid 3 months [L0016, L0002].
 
+**At the counter.** A Bangladeshi worker who had just done it says they take papers until 1 or 1.30 pm and give the pass after 4 pm, and that they ask your police station, your district and your father's name (Voice Of Prince, December 2026) [AV0027, AV0028]. Before you leave the building, compare every letter of your name and the passport number with your old passport. His had one wrong letter, and the High Commission corrects it there and then [AV0029]. With a name that doesn't match, Immigration sends you away to have it corrected [AV0030].
+
 > **Need to know**
 > - How does a worker in Malaysia get the UNO citizenship certificate?
 > - What does the UNO certificate cost?
@@ -3500,7 +3524,7 @@ Without an NID, a citizenship certificate from your UNO (Upazila Nirbahi Officer
 
 **Case: proving who you are without a passport or NID.** Amir Hossain of Naria, Shariatpur, was found mentally unwell in a forest in Penang after 27 years out of contact. The Bangladesh mission in Malaysia sent his photo and the information he gave to the Naria UNO, who verified it with the family; Chamta Union Parishad, with the upazila administration's help, issued him a birth registration; that and family members' documents were sent to the mission, which issued a travel pass; he reached Dhaka in the night after 21 April 2026, about six months after he was found [MP0326, MP0327, MP0328].
 
-**If it fails:** the consular section, +60326040949 [L0033], or the High Commission's labour wing, which has two Ministers (Labour): Syed Shariful Islam, counselorkl@probashi.gov.bd, +601 2290 3252, and Md. Siddiqur Rahman, ministermalaysia@probashi.gov.bd, +603 2604 0934 [L0028, B0117].
+**If it fails:** the consular section, +60326040949 [L0033], or the High Commission's labour wing, which has two Ministers (Labour): Syed Shariful Islam, counselorkl@probashi.gov.bd, +601 2290 3252, and Md. Siddiqur Rahman, ministermalaysia@probashi.gov.bd, +603 2604 0934, which the mission's own contact page gives as a fax [L0028, B0117, Z0014].
 
 #### If you lose your passport in Malaysia
 
@@ -3522,7 +3546,7 @@ You'll need [L0183]:
 
 You'll need: your passport or Travel Permit, and the fare, RM600 to 700 in December 2026 by the Ministry secretary's account [YT0075].
 
-1. Buy a confirmed ticket to Bangladesh dated 5 to 14 days after the day you go to Immigration [L0116, H0002, T0007].
+1. Buy a confirmed ticket to Bangladesh dated 5 to 14 days after the day you go to Immigration [L0116, H0002, T0007]. The officers look the ticket up online, and send back people whose ticket doesn't show, says J For Jamal, a Bangladeshi in Malaysia who makes videos on going home (October 2026) [AV0039]. Tickets on Batik Air, AirAsia and Malaysia Airlines are often group tickets that don't show yet [AV0040]. US-Bangla's always show, he says [AV0069]. Ask the seller for the ticket issued by the airline, and pay only when you see it on the airline's site. Never hand in a made-up ticket.
 2. **Check it is real** on the airline's website with the six-character PNR (booking reference) and your last name; on Biman, "Manage Booking" [T0035].
 3. **If you'll miss the date,** change it beforehand: on Biman, Manage Booking, Exchange, new date, pay any fare difference or fee [T0059].
 
@@ -3540,6 +3564,8 @@ You'll need [H0003, L0116, L0119]:
 - the confirmed ticket;
 - a debit or credit card or Touch 'n Go eWallet with enough for the compound.
 
+**Before you go, read "Who can't use PRM 2.0" below.** If your boss reported you absent (lari), if you registered before and didn't leave, or if the police want you, don't walk in: you can be held [H0008, T0002, K0020]. First call the High Commission's labour wing, +601 2290 3252 [L0028], or Tenaganita, +6012 335 0512 [T0036].
+
 1. Go yourself, without appointment, to one of the 14 Immigration Enforcement offices (headquarters and state offices, listed under Offices below); no one can apply for you [L0113, L0118, H0003, T0006, T0009]. Contacts: [imi.gov.my/index.php/hubungi-kami-2/hubungi-kami](https://www.imi.gov.my/index.php/hubungi-kami-2/hubungi-kami/).
 2. Arrive early: at Seremban, queues start before the 8 am opening [H0009, T0038].
 3. Pay the compound by debit card, credit card or Touch 'n Go eWallet only [L0120, L0121, L0122, L0123, L0124, L0119]:
@@ -3548,6 +3574,15 @@ You'll need [H0003, L0116, L0119]:
 
    Plus RM20 for the Special Pass (Pas Khas, a pass to leave within a set time); under-18s pay only the RM20 [L0120, L0121, L0122, L0123, L0124, L0119].
 4. Leave on your ticket within the Special Pass's time [L0123, L0013].
+
+**How the day goes,** from J For Jamal, outside an Immigration office in October 2026, and from the worker in Voice Of Prince's video of December 2026:
+
+- Come in the morning, before 12.30 [AV0035]. Bring two copies of the ticket, a copy of the passport or Travel Permit and a copy of your last visa [AV0033, AV0034].
+- Ill? Bring your doctor's papers. Pregnant? Bring a paper signed by a doctor. Without it they can send you back [AV0031, AV0032].
+- Inside they take your fingerprints and fill in your papers [AV0036]. If it isn't finished in the morning, they tell you to come after 3 pm [AV0037].
+- The Special Pass is for 14 days [AV0038].
+- Don't film inside. J For Jamal was stopped and his phone was searched [AV0044].
+- If PRM 2.0 is open to you, you need no helper. J For Jamal says more than 10,000 people have done it themselves after watching his videos, and that he takes no money [AV0043].
 
 > **Need to know**
 > - What are the opening hours of the other Immigration offices?
@@ -3600,10 +3635,17 @@ With a valid passport a detainee needs only a ticket, and the depot takes them t
 
 ### Bans after you leave
 
-How long a ban follows leaving under PRM 2.0 isn't published (see the Need to know below). Deported people are blacklisted for 1 to 5 years by offence, or for life in serious cases, and the blacklist records fingerprints (BioSL) [H0018, H0019, H0021, H0012, H0016, H0014]. Immigration's Director General can bar a person for a set period or for life, and a person whose pass is cancelled is removed and barred [K0012, K0013]. A ban or pass cancellation can be appealed within 7 days by a written petition, with the grounds in detail, to the Minister of Home Affairs [K0014]: Blok D1 & D2, Kompleks D, Pusat Pentadbiran Kerajaan Persekutuan, 62546 Putrajaya, 03-8886 8000 [T0057]. Removal for an expired or cancelled pass can't be appealed [K0019]. Returning unlawfully after removal can bring a fine up to RM10,000, up to 5 years' jail and whipping [K0022].
+We found nothing from Immigration itself on how long it is. Two Bangladeshis in Malaysia say what they know. J For Jamal, who makes videos on going home, said in October 2026 that everyone leaving now gets a blacklist stamp and can't come back while their fingerprints are in the system [AV0041]. Mohammad Khokon said in November 2026 that bans run from at least three years to life, and that it is marked in your passport [AV0046]. So don't plan on returning to Malaysia soon after PRM 2.0. It is still the way home without a court case [T0039].
+
+**Paying a bigger compound so that you can come back: be careful.** J For Jamal said in October 2026 that you can pay RM3,000 to 4,000 on another floor of the office instead, wait up to 40 days, and then get no ban, or one of one to five years [AV0042]. We found no Immigration page that offers this. The most Immigration can take as a compound for overstaying is RM3,000 [L0086]. PRM 2.0 lets you go home without being prosecuted [T0039]. Outside it we found no such promise, and for an overstay of more than 90 days the Home Minister said in September 2025 that a case file is opened [AV0063]. So before you ask about this at the office, call the High Commission's labour wing, +601 2290 3252 [L0028], or Tenaganita, +6012 335 0512 [T0036]. Never give this money to a person: pay only at Immigration's counter, and take the receipt.
+
+**Nobody can sell you a way off the blacklist.** Brokers take money and the passport for it. Mohammad Khokon says there is no such way, and that the broker makes you wait until you only want your passport back [AV0045, AV0047].
+
+Deported people are blacklisted for 1 to 5 years by offence, or for life in serious cases, and the blacklist records fingerprints (BioSL) [H0018, H0019, H0021, H0012, H0016, H0014]. Immigration's Director General can bar a person for a set period or for life, and a person whose pass is cancelled is removed and barred [K0012, K0013]. A ban or pass cancellation can be appealed within 7 days by a written petition, with the grounds in detail, to the Minister of Home Affairs [K0014]: Blok D1 & D2, Kompleks D, Pusat Pentadbiran Kerajaan Persekutuan, 62546 Putrajaya, 03-8886 8000 [T0057]. Removal for an expired or cancelled pass can't be appealed [K0019]. Returning unlawfully after removal can bring a fine up to RM10,000, up to 5 years' jail and whipping [K0022].
 
 > **Need to know**
 > - How long is the ban after leaving under PRM 2.0?
+> - Does Immigration let an overstayer pay a higher compound instead of PRM 2.0, and does that shorten the ban?
 > - Does the petition go to the Ministry of Home Affairs directly or through Immigration?
 > - What does the petition cost?
 
@@ -3652,7 +3694,7 @@ On 5 October 2024 the Welfare Board and PERKESO signed a cooperation memorandum 
    > **Need to know**
    > - Does Tenaganita charge workers for its help?
 
-5. **Going home injured.** On your or your family's application, with proof of BMET clearance or Board membership and a passport copy, the Welfare Board asks the High Commission to bring you home [B0073]. The Board's ambulance at Dhaka and Chattogram airports is free on request [B0070].
+5. **Going home injured.** On your or your family's application, with proof of BMET clearance or Board membership and a passport copy, the Welfare Board asks the High Commission to bring you home [B0073]. The Board's ambulance at Dhaka and Chattogram airports comes on request [B0070]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 6. **Treatment money in Bangladesh.** A returnee with BMET clearance or Board membership who is injured, sick or disabled can get up to Tk 2 lakh [B0071, B0072]. Within 1 year of return, the family applies to the Board's Director General via its web portal, the district probashi kallyan (migrant welfare) centre or the Board [B0071, U0092].
 
    You'll need [B0071, U0092]:
@@ -3706,7 +3748,7 @@ These steps are for the family in Bangladesh.
    > - Can a family ask the Malaysian police for a post-mortem or inquest?
    > - How does the family make that request?
 
-4. **At the airport.** The Board's desk gives a Tk 35,000 cheque for transport and burial, collectable within 3 months, and a free ambulance [B0066, B0070]. You'll need [B0067, B0066]:
+4. **At the airport.** The Board's desk gives a Tk 35,000 cheque for transport and burial, collectable within 3 months, and has an ambulance [B0066, B0070]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. You'll need [B0067, B0066]:
    - the worker's passport copy;
    - a heirship (warish) certificate from the union parishad chairman, mayor or city councillor;
    - the NID of the wife, father or mother;
@@ -3850,7 +3892,7 @@ The insurance bought at BMET clearance covers workers who left with clearance on
   > - Does the High Commission offer passport or other consular services outside Kuala Lumpur, such as camps in Sabah, Sarawak, Penang or Johor [MP0346]?
 - **High Commission of Malaysia, Dhaka:** House 19, Road 6, Baridhara Diplomatic Enclave; +88 02 4108 1892; visa section dhaka@imi.gov.my [B0121].
 - **Probashi call centre (Welfare Board), 24 hours:** 16135, or +8809610102030 from abroad [B0083].
-- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388 [B0070]; Chattogram 01913631797, pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com [B0040].
+- **Welfare Board airport desks:** Dhaka +8802 8901040, 01404 413388 [B0070]; Chattogram +880 2333300957, 01912 542185 [TR0001] (01913631797 on older lists), pkdctg@gmail.com; Sylhet 01558277904, pkdsylhet@gmail.com [B0040].
 - **Welfare Board grievance officer:** +88 02 55138267, 01684-501891, azizwelfare@gmail.com [U0098].
 - **Ministry of Expatriates' Welfare:** complaint cell minister.expat@gmail.com [R0012]; deaths and compensation aswelfare@probashi.gov.bd [B0050]; Malaysia focal point Md. Hedayetul Islam Mondal, +880 241-030-241, +880 171-604-8115, dsemployment1@probashi.gov.bd [A0041, A0042].
 - **BMET emigration:** Director (Emigration), +8802222222415, diremi@bmet.gov.bd [B0031]. OEP hotline 09614445271 [B0144].

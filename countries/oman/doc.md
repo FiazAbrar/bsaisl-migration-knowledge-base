@@ -55,7 +55,7 @@ Oman has been Bangladesh's third-largest destination since 2004, but on 31 Octob
 #### What is open, and for whom
 
 - **Exempt categories (since June 2024).** Oman's embassy in Dhaka exempted family visas, visit visas for Bangladeshis living in another GCC (Gulf Cooperation Council) country, physicians, engineers, nurses, teachers, accountants, investors, all official visas and high-income tourists [C0032, C0035]. The embassy takes these applications in Dhaka with attested papers and coordinates with ROP; it said processing takes one to four weeks [C0033]. Bangladesh's foreign ministry counted 10 visa types freed, tourist visas among them [PO0013]; Bangladesh's state minister for expatriates' welfare, Shafiqur Rahman Chowdhury, described it in July 2024 as Oman's labour market opening in 12 sectors for skilled workers only [PO0002]. In June 2024 his ministry said unskilled workers could follow once skilled workers were going, and in July he said a proposal to take unskilled workers would go to the working committee and that setting aside one Technical Training Centre (TTC, BMET's government training school) to train workers for Oman's demand had been discussed [PO0012, PO0016]. Bangladesh's ambassador to Oman said in June 2026 that visas were open in 13 categories [C0073, C0072]. The steps are under the visas that own them.
-- **General workers: still closed, with exceptions.** New visas for general workers in construction, agriculture and services stayed closed through July 2026 [C0072], and in September 2026 airport immigration officers described Oman as suspending general worker visas and the recruitment of women domestic workers [C0121]. BMET still cleared 376 people as builders in November 2025, and 36 masons, 33 helpers and 18 plumbers from 1 to 16 December 2026; we don't know under what permission [YT0006, YT0005]. Bangladeshi business owners in Oman said in July 2026 that the hiring ban had left restaurants, supermarkets, salons, farms and transport short of staff [C0074].
+- **General workers: still closed, with exceptions.** New visas for general workers in construction, agriculture and services stayed closed through July 2026 [C0072], and in September 2026 airport immigration officers described Oman as suspending general worker visas and the recruitment of women domestic workers [C0121]. The presenter of Tech With Urdu Vlogs, in Oman, still counted Bangladeshis among those whose visas are closed on 19 November 2026 [GV0023]. BMET still cleared 376 people as builders in November 2025, and 36 masons, 33 helpers and 18 plumbers from 1 to 16 December 2026; we don't know under what permission [YT0006, YT0005]. Bangladeshi business owners in Oman said in July 2026 that the hiring ban had left restaurants, supermarkets, salons, farms and transport short of staff [C0074].
 - **Farm workers, 2026 quota.** On 6 August 2026 the Omani Agricultural Association's Al Dhahirah branch opened applications (9 to 20 August, at its office in Al Murtafa'a, Ibri) for registered farmers to recruit Bangladeshi farm workers, under MoL and ROP approvals [C0043]. A Sanad (government-services) office owner said 5,000 workers were approved for members of farmers' associations across Oman, up to 330 per governorate or association [C0045]. Farmers had to be paid-up association members (RO 25 a year) with a farm-holding certificate and a valid MoL work permit [C0044]. The Bangladesh Embassy in Muscat said the notice covered only limited visas for farm work in the Al Dhahirah region and did not open the labour market [C0070]. Farm labourers (400) and fishermen (311) are the largest groups BMET cleared for Oman from 1 January to 16 December 2026 [YT0061, YT0062].
 - **Farm and fishing workers, 2026 agreement.** On 9 September 2026 the state minister said Oman wants 5,000 farm workers and 5,000 fishermen and an agreement had been signed [C0076, C0046]. A six-member MoL delegation then met Expatriates' Welfare Ministry officials in Dhaka; in late October formalities still had to be completed before hiring could start, and an official of BOESL (the state-owned Bangladesh Overseas Employment and Services Ltd) said a top member of the Omani government will decide on reopening [C0077, C0078, C0079]. On 16 September 2026 the Prime Minister's Office spokesperson, Mahdi Amin, said new openings had been created for Bangladeshi workers in agriculture and modern fishing, getting past the ban [PO0033]. BMET cleared 114 fishermen in November and 197 from 1 to 16 December 2026 [YT0004, YT0003]. We found no notice approving the 5,000, and no list of agencies.
 
@@ -417,9 +417,10 @@ Pay the agency only through the bank, into the agency's own account, and keep ev
 1. **The employer applies to MoL** for a labour authorisation: MoL's written approval to bring a non-Omani worker for a named occupation, valid 24 months and not renewable [KB0048, KB0049]. MoL grants it only under the Omanisation conditions in Step 1 [KB0036].
 2. **The employer pays after approval:** RO 301, 251 or 201 per worker by occupation category, under Ministerial Decision 602/2025, in force since 15 February 2026 [KB0050, KB0046, R0029, R0030, KB0055]. The fee is refundable, or a new licence costs RO 1, if you fail the medical, if the ROP refuses the visa, or if the employer sends you home within 90 days [KB0051, R0035, KB0052].
 3. **The contract.** It must be written in Arabic (or with an approved Arabic copy attached), in two copies, one for you, and approved by MoL; registering it costs the employer RO 1 [KB0040, KB0041, KB0061]. A fixed-term contract may not exceed 5 years [KB0042]. If there is no written contract you can prove your rights by any means [KB0041].
+4. **You can look from Bangladesh.** Ask the employer for the permit application's number and its commercial registration number (a private employer's civil number). On mol.gov.om's home page, without login, the quick enquiry طلب تصريح مزاولة العمل (work permit application) takes these two and shows how it stands [GV0019].
 
    > **Need to know**
-   > - How long does an MoL labour authorisation take in 2026, and can a worker abroad check it online?
+   > - How long does an MoL labour authorisation take in 2026?
 
 ### Step 5: The medical in Bangladesh (Wafid)
 
@@ -434,12 +435,18 @@ What happens in practice: a former official of BAIRA (the Bangladesh Association
 
 1. **The employer's PRO** (public relations officer, the company's government clerk) applies on the ROP e-visa system after registering the company with the Directorate General of Passports and Residence [R0155]. The visa needs two 6x4 cm photos, your passport copy, the MoL labour permit and your medical certificate attested by MoH, plus a professional body's approval for teaching, religious, media and medical jobs [R0063, R0065]. If you worked in Oman and left less than two years ago, it also needs a release letter from your previous employer approved by the Directorate General of Passports and Residence [KB0057]. It costs RO 20 [R0066].
 2. **What you get.** An employment visa for a worker aged 21 or over holding an MoL work permit, valid for 2 years from stamping and multi-entry [R0067, R0060]. Your gender and occupation must match the labour permit [R0061, R0062].
-3. **Check it.** Only the sponsor can see the status, by logging in to its eVisa account ("Find Visa Application"), and it can reprint the approved visa as a PDF by passport number [R0162, R0161]. Ask the employer for that PDF, and call the ROP eVisa centre on +968 22848200 from Bangladesh (80080011 in Oman) or email Info-OmaneVisa@rop.gov.om [R0163].
+3. **Check it yourself, free.** Ask the employer for two things: the PDF of the approved visa, which the sponsor can reprint from its eVisa account by passport number, and the application number [R0162, R0161]. Then look the number up on the Royal Oman Police site:
+   1. Open evisa.rop.gov.om/en/track-your-application, or on the ROP site choose "Online Services", then "Visa Application Status Enquiry", as the channel Zero Chinta Life showed in September 2026 [V0128, GV0024].
+   2. Type the application number and your passport number, choose Bangladesh as the passport's country, copy the code from the picture and press "Submit" [V0128, GV0024, GV0025].
+   3. Check that the paper says employment visa, with your job and the employer's name (item 2) [R0062, R0067].
+
+   You don't need a shop in the bazaar for this, nor anyone who offers to check it on WhatsApp [GV0026]. Or call the ROP eVisa centre on +968 22848200 from Bangladesh (80080011 in Oman) or email Info-OmaneVisa@rop.gov.om [R0163].
 
 4. **If it is refused.** ROP can reject any application without giving a reason [P0016]. The employer then gets back its MoL fee, or a new labour authorisation for RO 1 (Step 4) [KB0051, R0035].
 
    > **Need to know**
-   > - Is there any ROP page where a worker can check an Oman employment visa with his own passport number?
+   > - What does ROP's enquiry show for an employment visa: only the status, or also the job and the employer [GV0024]?
+   > - Can an employment visa be checked with the passport number alone, when the employer won't give the application number?
    > - Can an employer appeal a refused employment visa, and how long must it wait before applying again for the same worker?
 
 ### Step 7: Orientation, BMET clearance, insurance, a loan and the flight
@@ -497,18 +504,24 @@ What happens in practice: a former official of BAIRA (the Bangladesh Association
    > - Does ROP charge RO 5 a year for a resident card (Decision 157/2025), or still RO 6 for one year and RO 11 for two, as its resident-card page says [R0058, KB0056]?
 
 3. **Worker registration.** The employer must register your data with MoL; it is fined RO 10 a month from your arrival if late, up to RO 500 [KB0062, R0033].
-4. **Check it was done.** MoL's free "Check Your Employment Record in the Private Sector" service on gov.om shows which companies you are registered with [R0154]. If your labour or resident card is not done within a month, tell your direct boss, and call MoL on 80077000 [R0150, R0153]. You are entitled to a copy of your contract [R0152]. Your employer may keep your passport only with your written consent [KB0045].
+4. **Check it was done.** On mol.gov.om, without any login, the quick enquiry on the home page called بيانات تصريح العمل (البطاقة), work permit (card) data, opens with your civil number, passport number and date of birth [GV0018]. MoL's free "Check Your Employment Record in the Private Sector" service on gov.om shows which companies you are registered with [R0154]. If your labour or resident card is not done within a month, tell your direct boss, and call MoL on 80077000 or 1414 (its home page shows both) [R0150, R0153, GV0032]. You are entitled to a copy of your contract [R0152]. Your employer may keep your passport only with your written consent [KB0045].
 
    > **Need to know**
    > - Does the employment-record service open with a resident-card login only, or can a newly arrived worker use it?
 
-5. **Approve your contract yourself.** MoL has told workers to approve their employment contracts online themselves and to keep hold of their civil ID (resident) card, not hand it to the employer or anyone else to approve the contract for them; the warning is aimed at fictitious employment [KG0007, KG0008].
+5. **Approve your contract yourself, free.** The employer registers it, and it counts only after you have read it and signed [GV0030, GV0003]. You log in on mol.gov.om with your resident card or with a phone SIM that has PKI (electronic signature: ask your phone company for it), or go in person to a Sanad office [GV0001, GV0006, GV0031]:
+   1. On mol.gov.om open the services for individuals, then قبول عقد العمل للقوى العاملة غير العمانية ("Employment contract acceptance service for non-Omani manpower") and press "Start Service" [GV0002, GV0004].
+   2. Choose مهامي (my tasks). Read the wage, job, hours and length, and compare them with what you were promised [GV0002].
+   3. If it is right, press the three dots on the left and choose توقيع (sign). If it is wrong, refuse it and tell the employer in writing [GV0002, GV0003].
+
+   **To see it again later** (filmed June 2025): log in the same way, then "Work Contracts", "Contract Registry", the three dots beside the active contract, and "View Details" [GV0004, GV0005].
+
+   MoL has told workers to approve their employment contracts online themselves and to keep hold of their civil ID (resident) card, not hand it to the employer or anyone else to approve the contract for them; the warning is aimed at fictitious employment [KG0007, KG0008].
 6. **Bank account.** Your wage must be paid into an account in your name (see Sending money home) [KF0016].
 7. **SIM card.** Keep every mobile number registered in your name under your control: in 2026 a man whose registered number was linked to a matter under investigation spent several days in custody, though he said he had nothing to do with it [KG0005]. Check which connections are registered under your identity and cancel any you do not use [KG0006].
 
    > **Need to know**
    > - What does an Omani operator (Omantel, Ooredoo, Vodafone) ask a new worker for to issue a SIM (passport or resident card, fingerprint), how many SIMs may one expatriate hold, and how does he check the numbers registered to his civil number?
-   > - Where on the MoL portal does a worker approve his contract, and with which login?
 
 #### Where to get help, by stage
 
@@ -561,7 +574,7 @@ It must be in writing, in Arabic, in two copies, one for you and one for the emp
 The employer may not breach the contract or give you work that was not agreed, except temporarily to prevent or deal with an accident or in force majeure, or similar work that does not harm your rights [KC0010]. Moving you to another worksite or another of its establishments needs your agreement and MOL's authorisation, at the employer's cost [KC0011].
 
 > **Need to know**
-> - Can a worker download his registered contract from MOL's portal, as in Qatar, and how?
+> - Can a worker also download or print his registered contract from MOL's portal? He can read it there (Step 8, item 5), but the recording shows no print button [GV0005].
 
 ##### Probation
 
@@ -577,7 +590,7 @@ Oman's minimum wage applies to citizens, not to foreign workers, so your pay is 
 
 Wages are paid in Omani rials unless another legal currency is agreed [KC0013]. A monthly-paid worker must be paid at least once a month, on a working day, and in all cases within 3 days of the end of the pay period [KC0014, KC0015]. The employer is not cleared of the wage unless it is transferred to your account at a bank or financial institution licensed by the Central Bank of Oman, and it is the employer that must prove it paid [KC0016, KC0017]. Paying late breaks the law and carries a fine of RO 100 to 300 for each worker, doubled for a repeat; not paying into your bank account carries RO 500 to 1,000 for each worker, doubled for a repeat [KC0042, KC0041].
 
-The WPS (Wage Protection System, MOL's electronic check on salary transfers, under Ministerial Decision 729/2024) requires the employer to transfer wages through it within 3 days of the end of the wage period [KC0071]. MOL required at least 75% of each company's workers to be paid through WPS from September 2025 wages and 90% from November 2025 wages [E0181]. An employer that breaks the WPS rules can be warned, have new initial work permits stopped until it complies, and be fined RO 50 per worker, doubled for a repeat [KC0074]. The employer is excused from WPS for a worker in a labour dispute who has stopped work for over 30 days, a worker suspended for over 30 days for reasons not the employer's, a worker with a work-abandonment report approved more than 30 days ago, a new worker in his first 30 days and a worker on unpaid leave [KC0073]. Observers reported in 2025 that only 25% of private businesses were paying through WPS [E0229].
+The WPS (Wage Protection System, MOL's electronic check on salary transfers, under Ministerial Decision 729/2024) requires the employer to transfer wages through it within 3 days of the end of the wage period [KC0071]. MOL required at least 75% of each company's workers to be paid through WPS from September 2025 wages and 90% from November 2025 wages [E0181]. An employer that breaks the WPS rules can be warned, have new initial work permits stopped until it complies, and be fined RO 50 per worker, doubled for a repeat [KC0074]. The employer is excused from WPS for a worker in a labour dispute who has stopped work for over 30 days, a worker suspended for over 30 days for reasons not the employer's, a worker with a work-abandonment report approved more than 30 days ago, a new worker in his first 30 days and a worker on unpaid leave [KC0073]. Observers reported in 2025 that only 25% of private businesses were paying through WPS [E0229]. Kashif Ahmed Zaeem, who makes videos about work in Oman, said in November 2026 that MOL now compares what WPS pays with the wage in the registered contract and calls the company to answer for a difference [GV0029]. The wage MOL goes by is the one in the contract, so read it before you sign (Step 8, item 5) [GV0029, GV0002].
 
 > **Need to know**
 > - Is 100% WPS coverage now required, and from which month's wages?
@@ -657,6 +670,8 @@ Since November 2025 a resident card can run up to 10 years, but only for categor
 
 #### Renewal
 
+See your card's details, and any traffic fines, in the ROP app. As filmed in March 2026: open the menu, press "Login", type your civil number, choose the phone number ROP has for you, type the code from the SMS and set a password [GV0027, GV0028].
+
 The Foreigners' Residence Law says to apply to renew your residence 15 days before it ends, and renewal can be refused without reasons [KC0084]. Renew the card within 30 days of its expiry [KC0081]. Renewal is in person, with the expired card, the renewal form, the worker data form and medical test, a letter from the employer and your valid passport [E0187, E0188]. ROP's visa page fines a late residence renewal RO 50 a month [E0190]. Failing without good reason to apply to renew on time can bring 7 days to 3 months in prison and/or RO 10 to 500 [KC0076].
 
 > **Need to know**
@@ -734,7 +749,7 @@ Your wage is late if it is not in your bank account within 3 days of the end of 
 
 1. **Ask first, in writing.** MOL's leaflet says to ask your manager, and if he does not answer, to go to MOL [E0155].
 2. **Collect proof.** Keep your contract, resident card, bank statements showing what was and was not paid, and any messages. The employer must prove it paid [KC0017].
-3. **Complain to MOL.** Use MOL's "Record Labor Complaint" service (on gov.om or the MOL website): no documents and no fee are listed; you can track the complaint and ask to close it [E0138, E0140]. MOL's call centre is 80077000 [B0255].
+3. **Complain to MOL.** Use MOL's "Record Labor Complaint" service (on gov.om or the MOL website): no documents and no fee are listed; you can track the complaint and ask to close it [E0138, E0140]. MOL's call centre is 80077000 or 1414 [B0255, GV0032]. You can log in without PKI: press "Start Now" on gov.om, give your civil number and the card's expiry date (or your passport or visa details), then a phone number and email, and type the code sent to the phone [GV0012, GV0013, GV0014].
 4. **The settlement stage.** Both sides are called; MOL tries to settle within 30 days of your request [E0139, E0115]. A settlement is written in a report signed by both sides, the MOL officer and a judge assigned to MOL, and can be enforced like a court order [KC0059].
 5. **Court.** If there is no settlement, MOL sends the dispute to the court within 7 days of the last session, with a memo, your contract and the evidence [E0116, KC0060]. A lawsuit filed straight at the court without the MOL step is not admitted [KC0058].
 6. **Stay for the case.** A worker who files a lawsuit for his dues may stay in Oman until it is decided [E0015].
@@ -774,20 +789,28 @@ A work-abandonment ("desertion") report is filed by the employer on MOL's "File 
 
 ##### What it can lead to
 
-An absconding charge is an "immigration block" that stops you leaving Oman until cleared [E0227]. Workers who fled abusive employers have been arrested for absconding [E0236]. Working for someone else meanwhile is the "free visa" offence above [KC0046].
+An absconding charge is an "immigration block" that stops you leaving Oman until cleared [E0227]. Workers who fled abusive employers have been arrested for absconding [E0236]. Working for someone else meanwhile is the "free visa" offence above [KC0046]. Under the 2018 decision an approved report also costs you your end-of-service pay, stops any other job or transfer, and bars you from coming back [GV0035].
 
 ##### Checking and clearing it
 
-1. **Check.** Log in to MOL's "Check Your Employment Record in the Private Sector" service (free, no documents) to see your record [E0128].
-2. **Appeal.** Use MOL's "Appeal Against Desertion Report for Individuals" service, with supporting documents (pay slips, your complaint, proof you were at work), once the report has been approved [E0141, E0142, E0143].
+1. **Check.** Workers call a report a "block" on the card (পতাকা ব্লক). It is free to look, and you need no PKI. Mohammad Rony Miah, a Bangladeshi in Oman, filmed it in September 2026 [GV0012]:
+   1. On gov.om open "Record Labor Complaint" and press "Start Now" [GV0012].
+   2. Type your civil number (the number on your resident card) and the card's expiry date, and press "Verify" [GV0013]. With no card, use the passport number, the country that issued it and its expiry date, or the visa number and its expiry date [GV0007].
+   3. Type your phone number and email, press "Login", and type the code that comes by SMS [GV0014].
+   4. Open "Grievance from Desertion". Any report against you is listed there, with its status [GV0015, GV0008].
+   5. Press "Options", then "Show Details", to read the date, the reason and whether the employer paid for your ticket [GV0016, GV0017].
+
+   MOL also puts notices of these reports on a page anyone can open, mol.gov.om/DesertionsAdvertisement. Search it by passport number or civil number; a notice shows the date you are said to have left and the employer [GV0011]. Your family in Bangladesh can look there too. If nothing comes up, that doesn't prove there is no report: the sure check is the list in step 4. MOL's "Check Your Employment Record in the Private Sector" service shows which companies you are registered with [E0128].
+2. **Appeal within 60 days, better the same week.** A 2018 ministry decision gives the worker 60 days from the day the report was approved [GV0034]. MOL's page today names no limit, so a late appeal may still be taken, but don't rely on it [GV0008]. A report whose status is "Approved" can be appealed: in the same list press "Options", then "Submit Grievance Request", and attach your proof (pay slips, your complaint, proof you were at work) [GV0008, GV0016, E0141, E0142, E0143]. You can do all of it on the phone. MOL's page lists no fee and gives one to two weeks for an answer [GV0010, GV0009]. A Sanad office can also do it for you [GV0010]. But if your card has expired or you have worked elsewhere, do it online rather than walk into an office: workers who ran from abusive employers have been arrested for absconding [E0236].
 3. **Complain first if you can.** If you left because of unpaid wages or abuse, file an MOL complaint before or as soon as you leave; the government shelter only takes people with absconding charges who had complained first [E0234].
 4. **Ask the Embassy's labour wing** (below).
 
 MOL's 2025 amnesty let workers and employers cancel work-abandonment reports without fines until 31 December 2025, and MOL said no applications would be taken after that date [E0250, E0251].
 
 > **Need to know**
-> - What does the employment-record service actually show: does it show a desertion report?
-> - How long does an appeal take, and what happens to the worker while it runs?
+> - Is the 60-day limit of Ministerial Decision 270/2018 still applied, now that the Labour Law is new [GV0034]?
+> - What happens to the worker while the appeal runs: can he work, and can he be arrested?
+> - How often do workers win these appeals?
 
 #### Help from the Bangladesh Embassy in Muscat
 
@@ -807,7 +830,7 @@ MOL's 2025 amnesty let workers and employers cancel work-abandonment reports wit
 
 ##### No permission needed at the end of the contract
 
-Since 1 January 2021 your residence can move to another employer licensed to recruit once you show that your contract has ended or been terminated and the government has approved the new contract; your old employer's NOC (no-objection certificate) is no longer needed, and your family's residence moves with you if they meet the residence conditions [KC0080, KC0083]. MOL still has to approve the transfer [E0224]. Changing before the contract ends still needs the employer's agreement, and some employers demand illegal "release fees" for it [E0223, E0226].
+Since 1 January 2021 your residence can move to another employer licensed to recruit once you show that your contract has ended or been terminated and the government has approved the new contract; your old employer's NOC (no-objection certificate) is no longer needed, and your family's residence moves with you if they meet the residence conditions [KC0080, KC0083]. MOL still has to approve the transfer [E0224]. Changing before the contract ends still needs the employer's agreement, and some employers demand illegal "release fees" for it [E0223, E0226, GV0021]. There is one more way out: since October 2025, if your contract isn't registered within 30 days of your work permit's renewal, you may move to another employer [GV0020]. See whether it is registered as in Step 8, item 5.
 
 ##### Notice
 
@@ -816,7 +839,7 @@ On an open-ended contract either side may end it for a legitimate reason with 30
 ##### How the transfer is done
 
 1. **The new employer** must have a vacant recruitment licence for your job; you must be actively employed [E0136].
-2. **MOL transfer:** the request is registered on MOL's "Transfer Non-Omani Workers Services", approved by the previous sponsor and then the new one, and the form is issued; the processing fee is RO 5 [E0133, E0134, E0137].
+2. **MOL transfer:** the request is registered on MOL's "Transfer Non-Omani Workers Services", approved by the previous sponsor and then the new one, and the form is issued; the processing fee is RO 5 [E0133, E0134, E0137]. Before the contract has ended it works like this, says the presenter of Tech With Urdu Vlogs in Oman (November 2026): agree with the new employer, have a Sanad or typing office put in the request, and the old employer must accept it [GV0033, GV0021]. After the two years are over, he says, you can move within two or three days if your passport is in your hand [GV0022]; gov.om still lists the old sponsor's approval as a step [E0134].
 3. **ROP change of sponsor:** after the MOL transfer, the residence moves on the ROP's "Change the Employer (Sponsor)" service with your passport copy and a photo, for RO 20 [E0148, E0150, E0149].
 4. **Check** on MOL's employment-record service that the new employer shows [E0128].
 
@@ -935,7 +958,7 @@ You'll need [D0149]:
 4. Download and print the certificate online [D0159]. It is valid 2 years for a first departure; at 2 to 3 years old you take a 3-day refresher, and after 3 years the full course again [D0154, D0161].
 
 > **Need to know**
-> - What is the housekeeping course fee in taka?
+> - Is the housekeeping course fee the same at every centre? Keraniganj TTC charged Tk 8,770 in July 2026, with a bed and food (Skills and training guide, For women).
 
 ### Step 4: Go only through an approved agency
 
@@ -969,7 +992,7 @@ You'll need [D0149]:
 
 > **Need to know**
 > - Where in Bangladesh do Oman-bound domestic workers do their pre-departure medical?
-> - How can a worker check an Omani visa is real and is a domestic-worker visa?
+> - What does ROP's visa enquiry (Work visa: company worker, Step 6, item 3) show for a household visa: does it name the sponsor and the job?
 
 ### Step 7: BMET clearance and a loan
 
@@ -1071,13 +1094,13 @@ In the past, police returned some women to employers or agents, and some were be
 
 #### Shelters
 
-1. **Bangladesh safe homes.** The Wage Earners' Welfare Board (WEWB) lists a safe house in Oman [D0163]. An ILO study published in 2021 found the Embassy running two safe homes in Muscat with places for 60 women and paid an Omani law firm to fight cases while women stayed there [D0179, D0180]. Your family can ask for safe-house help free, directly at WEWB or through the district's DEMO (District Employment and Manpower Office); call 16135, or +8809610102030 from abroad [D0164].
+1. **Bangladesh safe homes.** The Wage Earners' Welfare Board (WEWB) lists a safe house in Oman [D0163], and the state minister told parliament in September 2026 that one is running in Muscat [WN0001]. An ILO study published in 2021 found the Embassy running two safe homes in Muscat with places for 60 women and paid an Omani law firm to fight cases while women stayed there [D0179, D0180]. Your family can ask for safe-house help free, directly at WEWB or through the district's DEMO (District Employment and Manpower Office); call 16135, or +8809610102030 from abroad [D0164].
 2. **Oman's government shelter.** The Ministry of Social Development's shelter takes up to 50 women; residents leave only with a chaperone, and someone with an "absconding" charge is admitted only if she complained against the employer first [D0194, D0196, D0195].
 3. **Trafficking hotlines.** The ROP's trafficking hotline, MOL's labour hotline and the shelter hotline run 24 hours, with Bengali speakers on request, though observers report unanswered calls [D0192, D0193].
 4. **No NGO shelters.** There are no NGOs in Oman giving migrant women shelter [D0182].
 
 > **Need to know**
-> - Is the Embassy's safe home in Muscat still open, where is it, and how does a woman get in?
+> - Where in Muscat is the Embassy's safe home, and how does a woman get in?
 > - What are the ROP trafficking hotline and MOSD shelter hotline numbers?
 
 ### Changing employer or leaving
@@ -1938,7 +1961,7 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
    > - Until the work-injury insurance starts, what compensation does a worker injured at work in Oman get from the employer, and how does he claim it?
 
 2. **Report it.** In an emergency call 9999 [B0257]. For an accident that has just happened, the Embassy's hotline is +968 91997852 (voice calls, 24 hours) [B0144, B0145].
-3. **Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the mission to bring the worker home and in special cases helps with hospital admission [B0041]. A free ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [B0042].
+3. **Going home sick or injured.** On the worker's or family's application, with proof of clearance or membership and a passport copy, WEWB asks the mission to bring the worker home and in special cases helps with hospital admission [B0041]. The Board's ambulance from Dhaka and Chattogram airports takes injured or sick returnees on request [B0042]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc.
 4. **Treatment aid in Bangladesh.** Returnees with clearance or membership can get up to Tk 2 lakh for treatment; apply within 1 year of return with medical reports and prescriptions, a bank statement, a copy of the arrival stamp and the passport [B0043, B0044].
 5. **The insurance.** It pays 100% of Tk 10 lakh for total permanent disability, and for partial disability [B0045, B0046, B0047]:
    - 90%: whole arm or leg.
@@ -1967,7 +1990,7 @@ WEWB's death grant needs BMET emigration clearance or Board membership, and deat
 
 6. **Burial in Oman instead.** The family must give a no-objection letter for local burial [B0206]. WEWB takes the family's choice (body home or burial in Oman) to the mission and follows the case until the body arrives, free [B0051, B0052].
 7. **The family in Bangladesh can ask for help.** The family has to apply; if the worker left with BMET clearance or joined the Board through the mission, the Board pays to bring the body home, and if not, the family can still apply and the Board passes it to the Ministry, which pays from a yearly budget [B0050]. The Ministry also brings home the bodies of irregular, undocumented and destitute workers: the next of kin applies with what happened, the cause of death, proof of status (passport, work permit, smart card or foreign ID) and the death certificate; free, 7 working days [B0053]. Probash-Bondhu: 16135, +8809610102030 from abroad [B0054].
-8. **At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free and at once, collectable within 3 months [B0055, B0056]. A free ambulance from Dhaka and Chattogram airports is available on request [B0042]. You'll need [B0056, B0055, B0057]:
+8. **At the airport: Tk 35,000.** For every body that arrives, the airport welfare desk gives the family a Tk 35,000 cheque for transport and burial, free and at once, collectable within 3 months [B0055, B0056]. The Board's ambulance from Dhaka and Chattogram airports is available on request [B0042]. Ask the price first: the Board's page said free in April 2026, and on 30 November 2026 it said the cost is "according to the policy" [TR0001]. What it cost in 2024: see "At Dhaka airport, step by step" in the Services for migrants and their families doc. You'll need [B0056, B0055, B0057]:
    - The deceased's passport copy.
    - A heirship certificate from the local chairman or commissioner.
    - The NID of the wife, father or mother.
@@ -2110,7 +2133,7 @@ Up to USD 10,000 in foreign currency comes in without declaring, and that amount
 - **Passport and visa wing:** 24698660 [B0147]; Counsellor (Passport and Visa), +968 24698098, fs.passportandvisa.muscat@ssd.gov.bd [B0160].
 - **Embassy notices:** WhatsApp channel "Amar Dutabash Muscat" and Facebook page "Embassy of Bangladesh, Muscat" [B0149].
 - **Emergency (police and ambulance):** 9999 [B0257].
-- **Ministry of Labour:** call centre 80077000 [B0255]; complaints against an employer online through "Record Labor Complaint" on gov.om, free [B0256].
+- **Ministry of Labour:** call centre 80077000 or 1414 [B0255, GV0032]; complaints against an employer online through "Record Labor Complaint" on gov.om, free [B0256].
 - **Oman Human Rights Commission (OHRC):** +968 24218900; toll-free voice complaints 1970; Al-Fardan Building, 4th floor, Al Azaiba, Muscat; Sunday-Thursday 8:00 am-2:30 pm; online form at www.ohrc.om, including in Bangla [B0260, B0261, B0263]. It is not an executive authority: it tries to settle cases with the agencies and gives a reference number to track the case [B0262].
 
 > **Need to know**
