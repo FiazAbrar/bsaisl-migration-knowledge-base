@@ -405,6 +405,8 @@ Get these ready before the employer applies: the Work Permit can't outlast your 
 
 ### Step 3: The skills test
 
+Before you pay a training centre, read "Building work in Singapore" in the Jobs abroad guide: in September and October 2026 two men in Singapore said on video that tests in Bangladesh were stopped or had almost no places. We could not confirm this officially.
+
 #### Construction: the SEC(K)
 
 BCA's rule is that all new construction Work Permit holders must pass the SEC(K) (Skills Evaluation Certificate (Knowledge)), BCA's trade test with a written and a practical part, before working in Singapore [R0141, R0147]. In practice some are brought in untested and take it there (see The channels). For Bangladeshis, the SEC(K), the SEC (Skills Evaluation Certificate) or the SEC(K) at higher-skill level gives "Basic-Skilled" (R2) status [R0127]. The test is run by BCA through Overseas Testing Centres (OTCs) that BCA appoints, each listed with a Singapore company behind it [R0142, R0160, R0295].
