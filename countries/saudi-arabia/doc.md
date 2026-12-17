@@ -1597,6 +1597,8 @@ This visa is for work in a Saudi household, in one of 14 listed domestic jobs su
 > **Need to know**
 > - What may an agency lawfully charge a man going as a house driver or other male domestic worker?
 
+What women and men on this visa say happened to them, their pay and what got people out of a bad house: see "House work" in the Jobs abroad guide.
+
 ### Step 1: Check you qualify
 
 Most rules below are for women. Under the Saudi embassy's 2019 rules a man going as a house driver or other male domestic worker must be 21 to 60, and a driver needs a valid driving licence (see House drivers) [SH0001, D0001, SH0005].

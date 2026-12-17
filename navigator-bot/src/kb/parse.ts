@@ -5,7 +5,8 @@
  * - `#` is the guide's title; every `##`..`######` heading starts a section whose path is its parent
  *   headings plus itself ("Work visa > Step 1 > Documents"). Text before the first heading is "Introduction".
  * - Citations like `[A0123, N0045]` are removed. When only news or NGO sources back a sentence it is marked
- *   "(news report)", and a year is added when the newest source is older than 2025.
+ *   "(news report)", and when only YouTube videos do, "(YouTube video)": one person's word, or a seller's. A year
+ *   is added when the newest source is older than 2025.
  * - A `> **Need to know**` block becomes OPEN QUESTIONS, which the bot must never state as fact.
  * - Sections longer than MAX_WORDS are split into parts.
  */
@@ -18,7 +19,7 @@ const HEADING_RE = /^(#{1,6})\s+(.*?)\s*$/;
 export const OPEN_QUESTIONS_LABEL = "OPEN QUESTIONS (not confirmed; never state these as facts):";
 
 /** For each fact id: its source type ("official", "news", ...) and the year of its page. */
-export type FactKinds = ReadonlyMap<string, { sourceType: string; year: string }>;
+export type FactKinds = ReadonlyMap<string, { sourceType: string; year: string; video?: boolean }>;
 
 export interface ParsedSection {
   path: string;
@@ -53,7 +54,8 @@ export function citationMarker(ids: string[], kinds: FactKinds): string {
   const year = years.length > 0 ? String(Math.max(...years.map(Number))) : "";
   const old = year && Number(year) < 2025 ? year : "";
   if (official.length > 0) return old ? ` (${old})` : "";
-  return old ? ` (news report, ${old})` : " (news report)";
+  const label = found.every((k) => k.video) ? "YouTube video" : "news report";
+  return old ? ` (${label}, ${old})` : ` (${label})`;
 }
 
 /** A section's markdown as plain text, the fact ids it cites, and whether it holds open questions. */
