@@ -1,0 +1,106 @@
+# Jobs abroad by what you can do
+
+How many Bangladeshis were cleared to go for each kind of work from 1 January to 16 December 2026, where they went, and what stops people. The counts are the government's own ([OEP country clearance report](https://www.oep.gov.bd/reports/country-clearance), read 17 December 2026), grouped by the job written on the visa.
+
+## How to read this
+
+The counts show who was cleared to leave. They don't show what work people really found, what they earned, or how many places are left. The job on the visa may not be the job you get: nobody checks. A small number doesn't prove there is no work, and a large one doesn't prove the work is good.
+
+In all, 707,397 people were cleared in 2026, 63,090 of them women. From January to November it was 675,052, against 1,012,969 in the same months of 2025. Saudi Arabia 375,161; Singapore 74,626; Qatar 57,052; Maldives 39,398; Kuwait 34,619; UAE 23,124; Jordan 15,402; Italy 9,696.
+
+## No trade, or any job
+
+About seven in ten people (about 492,000) went with no trade on the visa: loader, cleaner, house worker, packer, building labourer, factory hand or simply "labour". Most went to Saudi Arabia (316,800), then Singapore (55,000), the Maldives (19,100), Jordan (11,900, almost all women), Kuwait (10,300), the UAE (10,200), Italy (8,900) and Qatar (8,700).
+
+- **Saudi Arabia:** no skill does not mean no test. Loaders, cleaners, warehouse workers and packers going to companies need the Saudi skill test, USD 85 a try. By 16 September 2026 more than one in four people who took it, in any trade, had failed *(news report)*.
+- **Singapore:** new building workers are expected to pass a trade test.
+
+## Loading and unloading in Saudi Arabia (load-unload visa)
+
+The most common job name for Saudi Arabia in 2026: about 105,700 people. The name is one of 67 that replaced plain "worker" on the Saudi side in 2022 *(news report)*, so it says little about the work. We found no rule that ties it to a warehouse or a port.
+
+- **The test:** a loader needs the Saudi skill test. Until about July 2025 it did not, and old videos and some sellers still say so. BMET lists about 25 centres that test it.
+- **What to ask before paying:** who is the sponsor, and is it the company where you will work, a labour supplier, or a small firm with a few foreign workers? Is there work there now? Who pays for the iqama, and who pays the levy after 21 January 2027?
+- **The levy:** firms of nine people or fewer have paid no monthly levy on up to two foreign workers, or four if they also employ another Saudi. By our count from the official decisions this ends on 21 January 2027, and we found no extension as of 17 December 2026. The levy is about SR 700 to 800 a month for each worker *(news report)*.
+- **If the company is a supplier:** it may lend you to another firm only with an Ajeer permit and in the same job. Working for anyone but your sponsor without a permit or transfer is illegal even with a valid iqama.
+
+> **Need to know**
+> - What work do people on this visa really do, and how many find none?
+> - Do most of these visas come from small firms using the levy exemption?
+
+## House work
+
+About 72,900 people: Saudi Arabia 64,100 (38,800 of them women), Kuwait 4,300, Qatar 2,200. For Saudi Arabia a woman must be 25 to 45, with a guardian's letter. Kuwait limited new household visas to ten other countries in June 2026 and Bangladesh is not one of them, yet 463 people were cleared as "Domestic Worker" in November: ask the Bangladesh Embassy before paying.
+
+## Driving
+
+About 48,400 people: Kuwait 19,600, Qatar 14,400, Saudi Arabia 10,100, UAE 2,600. A driver visa is not a driving licence.
+
+- **Kuwait:** foreigners are asked for two years in Kuwait, KD 600 a month and a degree to get a licence; only government drivers are excused on arrival. Since 7 December 2026 foreigners get no new licences, with no end date *(news report)*. Reports don't say whether hired drivers are exempt. Ask how you will legally drive before you pay.
+- **Saudi Arabia:** company drivers need the skill test as well as a Saudi licence.
+- **UAE:** visas have almost stopped (4,442 cleared in September for all jobs, 120 in November).
+- **Singapore:** service and factory firms may hire as heavy-vehicle drivers only people who already held a Singapore licence for them on 1 September 2025. Building and plant firms have their own driver jobs.
+
+## Farming, gardening and animals
+
+About 26,900 people: Saudi Arabia 16,600, Portugal 1,300, Kuwait 1,300, Maldives 1,200. Portugal's visa goes through New Delhi. In Oman only a farm owner with an approval can bring you; in September 2026 a Bangladeshi minister announced an agreement for 5,000 farm workers and 5,000 fishermen *(news report)*.
+
+> **Need to know**
+> - Do herders and farm hands going to Saudi Arabia need the skill test?
+
+## Masonry, tiling and plaster
+
+About 10,000 people: Maldives 2,000, UAE 1,800, Singapore 1,100, Qatar 1,000, Fiji 1,000. Singapore and Saudi Arabia ask for a trade test, Malaysia for a skills certificate.
+
+## Sewing and tailoring
+
+About 7,600 people: Jordan 3,100, Saudi Arabia 1,300, Russia 1,000. Another 10,300 went to Jordan as "factory worker" or "machine operator", probably to the same kind of factory. In Jordan the government agency BOESL takes women aged 20 to 35 who pass a sewing test. Be careful with Russia: a UN inquiry says people from 29 countries, Bangladesh among them, were promised ordinary jobs and put into the Russian army *(news report)*.
+
+## Cooking and baking
+
+About 7,400 people: Qatar 1,900, Saudi Arabia 1,900, Kuwait 1,600, Maldives 900. Saudi Arabia asks for a skill test for cooks on company visas.
+
+## Welding
+
+About 4,300 people: Singapore 1,900, Maldives 400, Qatar 400. Singapore asks for a trade test for building work.
+
+## Electrical work
+
+About 3,300 people: Singapore 900, Qatar 700, UAE 600, Maldives 300. Singapore and Saudi Arabia ask for a test. Jordan bars foreigners from wiring. The Maldives is to end employers' places for electricians after two years, by a rule of December 2025.
+
+## Plumbing and pipes
+
+About 2,800 people: Singapore 900, Maldives 500, Cambodia 300, Qatar 300. Singapore and Saudi Arabia ask for a test. For Cambodia, read the warning under "Dangers".
+
+## Barbering and hairdressing
+
+About 1,900 people: Saudi Arabia 1,200, Maldives 300, Qatar 300. Saudi Arabia asks for a test. The Maldives is to end employers' places for hairdressers after two years, by a rule of December 2025.
+
+## Vehicle repair
+
+About 1,700 people: Saudi Arabia 400, Qatar 300, Maldives 200, Singapore 200, Fiji 200. Saudi Arabia asks for a test. Jordan bars foreigners from car repair.
+
+## AC and cooling
+
+About 900 people, most to Qatar and the UAE (about 200 each).
+
+## Phone, mobile and electronics repair
+
+Almost closed. About 400 people went for phone, electronics or telecom repair: Saudi Arabia 200, Maldives 100. Saudi Arabia has kept selling and repairing phones for Saudis since 2016, so a "mobile technician" visa there needs a hard look. Someone who repairs phones will most likely go for other work, so compare the roads above. South Korean factories take Bangladeshis for electrical and electronics work through BOESL, with a Korean language test first (South Korea guide, Step 1: Check you qualify); experience in repair does not replace the test.
+
+## Caring for old, sick or young people
+
+About 500 people: Saudi Arabia 200, and about 100 each in the Maldives, Japan and Qatar. Japan asks for two Japanese tests and a care test.
+
+## Doors that are nearly shut
+
+- **UAE:** 4,442 cleared in September 2026, 951 in October, 120 in November, 23 in the first half of December. No published ban. Since July 2026 the UAE has also cancelled over 4,000 Bangladeshis' visas without giving a reason *(news report)*.
+- **Oman:** no ordinary new visas since 31 October 2023, apart from some farm and fishing work.
+- **Kuwait:** new household visas and new driving licences, see above.
+- **Malaysia is opening, not shut:** the first 103 workers landed on 27 November 2026 *(news report)*; 528 were cleared in November and 1,648 in the first half of December.
+
+## Dangers
+
+- **Cambodia, Laos and Vietnam:** people promised jobs have been locked up and forced into online fraud *(news report)*.
+- **Russia:** see Sewing and tailoring.
+- **Lebanon:** under attack in 2026; two Bangladeshi workers were killed in May *(news report)*.

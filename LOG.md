@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-17 · New shared guide: jobs abroad by what you can do; Saudi load-unload test corrected · agent for Abrar
+
+- **Why:** people come with "this is what I can do", and the guides are organised by visa. The bot told a phone repairer the guides had nothing.
+- **Done:** `global/jobs/doc.md`: for 14 kinds of work and "no trade", how many people were cleared from 1 January to 16 December 2026, where, and what stops them; doors nearly shut; dangers. From the government's clearance report, grouped by hand. The bot's prompt points to it. In the Saudi guide, the line that load-unload visas need no skill test is corrected.
+- **Where:** branch `first-reply`; the study behind it is on branch `visa-chains`, `passes/2026-12-17-jobs-study/`.
+- **Checked by:** an independent checker recalculated the counts (all right but one rounding) and opened the sources of the barriers named here; its corrections are in. Asked the bot the phone-repair question once before and once after.
+- **Open:** a first version to try in the bot: sources are links, not fact ids, and the docs are not rebuilt (no README or .docx for it yet). What people on a Saudi load-unload visa really end up doing is still being researched.
+
 ## 2026-12-17 · Bot: sees the contents of every guide at once · agent for Abrar
 
 - **Why:** it saw only the shared guides' contents and the chosen country's, so a question across countries meant fetching contents guide by guide.
