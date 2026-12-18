@@ -36,7 +36,7 @@ export function peopleLike(notes: readonly PersonNote[], f: LookingFor): PersonN
       const text = `${n.who} ${n.job} ${n.claim}`;
       const hits = Math.min(3, tests.filter((t) => t.test(text)).length);
       const age = Math.min(4, year - (Number(n.date.slice(0, 4)) || year - 4));
-      return { n, near, score: near * 100 + (topic ? 12 : 0) + hits * 5 + n.use * 4 - age * 1.5 };
+      return { n, near, score: near * 100 + (topic ? 12 : 0) + hits * 10 + n.use * 4 - age * 1.5 };
     })
     // With a country or a kind of work to go by, a note that shares neither is somebody else's story.
     .filter((s) => s.near > 0 || (f.countries.length === 0 && f.kindsOfWork.length === 0 && s.score >= 22))
