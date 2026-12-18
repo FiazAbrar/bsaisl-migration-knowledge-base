@@ -31,6 +31,14 @@ describe("KnowledgeBase.build", () => {
     ]);
   });
 
+  it("reads each fact's claim, and names the news one in a sentence that also cites an official source", () => {
+    expect(kb.sourcesFor("saudi-arabia", ["N0002"])).toEqual([expect.objectContaining({ claim: "cap" })]);
+    const step = kb.sections.find((s) => s.path === "Work visa > Step 1: Find a job");
+    expect(step?.text).toContain(
+      "BMET permission letter (partly news report; only this is reported: «cap»).",
+    );
+  });
+
   it("counts sections per guide", () => {
     expect(kb.sectionCounts()).toEqual({ "saudi-arabia": 4, malaysia: 1, faq: 1 });
   });

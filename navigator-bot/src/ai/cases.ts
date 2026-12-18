@@ -4,6 +4,7 @@
  * has a man with that very job. So each read also returns the few lines that share most of the case's words.
  */
 import type { KnowledgeBase, Section } from "../kb/index.ts";
+import { withoutNamedParts } from "../kb/parse.ts";
 
 const MAX_LINES = 8;
 const MAX_PER_SECTION = 2;
@@ -42,8 +43,12 @@ function termsOf(phrases: readonly string[]): RegExp[] {
   return [...terms].map((t) => new RegExp(`(?<![\\p{L}\\p{N}])${t}`, "iu"));
 }
 
-/** A long paragraph, cut to the sentences around the matches. */
-function clipped(line: string, tests: readonly RegExp[]): string {
+/**
+ * A long paragraph, cut to the sentences around the matches. A case is told as it was before claims were named in
+ * "partly" markers, so that naming them shortens no case.
+ */
+function clipped(whole: string, tests: readonly RegExp[]): string {
+  const line = withoutNamedParts(whole);
   if (line.length <= MAX_CHARS) return line;
   const sentences = line.split(/(?<=[.:;]) /);
   const first = Math.max(0, sentences.findIndex((s) => tests.some((t) => t.test(plain(s)))) - 1);
@@ -64,6 +69,7 @@ export function casesLike(
   words: readonly string[],
   slugs: ReadonlySet<string>,
   skip: ReadonlySet<number>,
+  max = MAX_LINES,
 ): CaseLine[] {
   const tests = termsOf(words);
   if (tests.length === 0) return [];
@@ -113,7 +119,66 @@ export function casesLike(
     if (used >= MAX_PER_SECTION) continue;
     perSection.set(section.id, used + 1);
     out.push({ section, line: clipped(line, tests) });
-    if (out.length === MAX_LINES) break;
+    if (out.length === max) break;
   }
   return out;
+}
+
+/** A line that says what is allowed, rather than what happened to somebody. */
+const RULE = /\b(?:may not|may only|may work only|not allowed|can't work|cannot work|don't count on)\b/i;
+/** Somebody's price, pay or loan. */
+const MONEY = /\b(?:Tk|RM|SR|QR|KD|AED|OMR|USD|EUR|lakh)(?![a-z])|[€$]/;
+/** A word on more than this share of a guide's lines ("worker", "employer", "pass") names no job. */
+const MAX_SHARE = 0.02;
+
+/**
+ * What a job's permit allows there ("Don't count on a cashier's job. Work-pass holders may not do customer-facing
+ * work"), for someone at the start. The job itself has to be named in the line. Closeness alone, as in casesLike,
+ * once handed over the warning to women and a line about an online shop as facts about supermarket work, and the
+ * reply opened with them (17 Dec 2026). Rules about women come from womenRule.
+ */
+export function jobRules(
+  kb: KnowledgeBase,
+  words: readonly string[],
+  slugs: ReadonlySet<string>,
+  max = 1,
+): CaseLine[] {
+  const lines = kb.sections
+    .filter((s) => slugs.has(s.slug))
+    .flatMap((section) => section.text.split("\n").map((line) => ({ section, line, bare: plain(line) })))
+    .filter(({ line }) => line.length >= 30);
+  const tests = termsOf(words)
+    .map((test) => ({ test, share: lines.filter((l) => test.test(l.bare)).length / (lines.length || 1) }))
+    .filter(({ share }) => share > 0 && share <= MAX_SHARE);
+  return lines
+    .filter(({ line }) => RULE.test(line) && !MONEY.test(line) && !/\bwom[ae]n\b/i.test(line))
+    .map((l) => ({
+      ...l,
+      score:
+        tests.reduce((sum, { test, share }) => sum + (test.test(l.bare) ? -Math.log(share) : 0), 0) /
+        (1 + withoutNamedParts(l.line).length / 300),
+    }))
+    .filter(({ score }) => score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, max)
+    .map(({ section, line }) => ({
+      section,
+      line: clipped(
+        line,
+        tests.map((t) => t.test),
+      ),
+    }));
+}
+
+/** The embassy's or High Commission's word to women not to go to this country, where the guide has one. */
+export function womenRule(kb: KnowledgeBase, slugs: ReadonlySet<string>): CaseLine | undefined {
+  for (const section of kb.sections) {
+    if (!slugs.has(section.slug)) continue;
+    // The sentence alone: the rest of the paragraph points to other sections, and the pointers got into a reply.
+    const line = section.text
+      .split(/\n|(?<=\.(?: \([^)]*\)\.?)?) (?=[A-Z])/)
+      .find((l) => /women not to go/.test(l));
+    if (line) return { section, line };
+  }
+  return undefined;
 }

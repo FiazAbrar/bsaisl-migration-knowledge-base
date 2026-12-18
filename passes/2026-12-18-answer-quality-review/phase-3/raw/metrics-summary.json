@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "replies": 41,
+    "errors": 0,
+    "latency": {
+      "mean": 23.68217073170732,
+      "median": 17.473,
+      "p95": 56.339,
+      "max": 66.83
+    },
+    "edits": {
+      "count": 10,
+      "meanSeconds": 13.16,
+      "maxSeconds": 22.314,
+      "totalCost": 0.019322000000000002
+    },
+    "tokensPerReply": {
+      "input": 239715.82926829267,
+      "cacheRead": 224271.0243902439,
+      "cacheWrite": 15437.975609756097,
+      "output": 3740.5853658536585
+    },
+    "costPerReply": 0.0234416412195122,
+    "answerCostTotal": 0.9611072900000002,
+    "retried": 1
+  },
+  "updated": {
+    "replies": 41,
+    "errors": 0,
+    "latency": {
+      "mean": 21.14058536585366,
+      "median": 17.14,
+      "p95": 45.633,
+      "max": 58.627
+    },
+    "edits": {
+      "count": 9,
+      "meanSeconds": 10.986999999999998,
+      "maxSeconds": 26.852,
+      "totalCost": 0.014425600000000004
+    },
+    "tokensPerReply": {
+      "input": 242510.29268292684,
+      "cacheRead": 225058.68292682926,
+      "cacheWrite": 17444.780487804877,
+      "output": 3246.5365853658536
+    },
+    "costPerReply": 0.023228558780487803,
+    "answerCostTotal": 0.9523709099999998,
+    "retried": 1
+  }
+}

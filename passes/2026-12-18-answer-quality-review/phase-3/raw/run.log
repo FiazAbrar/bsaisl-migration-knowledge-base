@@ -1,0 +1,113 @@
+-- S01 (spent so far 0.000)
+S01 updated t1: 200 14.5s
+S01 baseline t1: 200 27.3s
+-- S02 (spent so far 0.036)
+S02 updated t1: 200 18.4s
+S02 baseline t1: 200 22.7s
+-- S03 (spent so far 0.062)
+S03 updated t1: 200 11.8s
+S03 baseline t1: 200 17.2s
+-- S04 (spent so far 0.145)
+S04 updated t1: 200 10.9s
+S04 baseline t1: 200 15.8s
+-- S05 (spent so far 0.175)
+S05 updated t1: 200 13.9s
+S05 baseline t1: 200 16.8s
+-- S06 (spent so far 0.210)
+S06 baseline t1: 200 14.9s
+S06 updated t1: 200 17.1s
+-- S07 (spent so far 0.241)
+S07 baseline t1: 200 17.7s
+S07 updated t1: 200 21.4s
+-- S08 (spent so far 0.279)
+S08 updated t1: 200 13.1s
+S08 baseline t1: 200 13.2s
+-- S09 (spent so far 0.321)
+S09 baseline t1: 200 14.6s
+S09 updated t1: 200 17.9s
+-- S10 (spent so far 0.352)
+S10 updated t1: 200 16.5s
+S10 baseline t1: 200 17.6s
+-- S11 (spent so far 0.380)
+S11 baseline t1: 200 13.9s
+S11 updated t1: 200 15.8s
+-- S12 (spent so far 0.417)
+S12 updated t1: 200 14.8s
+S12 baseline t1: 200 18.5s
+-- S13 (spent so far 0.448)
+S13 baseline t1: 200 17.0s
+S13 updated t1: 200 23.5s
+-- S14 (spent so far 0.504)
+S14 updated t1: 200 8.5s
+S14 baseline t1: 200 11.1s
+-- S15 (spent so far 0.526)
+S15 baseline t1: 200 14.8s
+S15 updated t1: 200 16.4s
+-- S16 (spent so far 0.554)
+S16 baseline t1: 200 13.2s
+S16 updated t1: 200 14.8s
+-- S17 (spent so far 0.586)
+S17 updated t1: 200 8.7s
+S17 baseline t1: 200 15.8s
+-- S18 (spent so far 0.614)
+S18 updated t1: 200 12.3s
+S18 baseline t1: 200 18.2s
+-- S19 (spent so far 0.647)
+S19 updated t1: 200 36.5s
+S19 baseline t1: 200 52.0s
+-- S20 (spent so far 0.718)
+S20 updated t1: 200 15.5s
+S20 baseline t1: 200 17.8s
+-- S21 (spent so far 0.759)
+S21 baseline t1: 200 16.2s
+S21 updated t1: 200 19.1s
+-- M01 (spent so far 0.795)
+M01 baseline t1: 200 20.8s
+M01 updated t1: 200 24.5s
+M01 updated t2: 200 12.7s
+M01 baseline t2: 200 17.2s
+M01 baseline t3: 200 13.4s
+M01 updated t3: 200 14.8s
+-- M02 (spent so far 0.908)
+M02 updated t1: 200 34.7s
+M02 baseline t1: 200 43.8s
+M02 updated t2: 200 29.8s
+M02 baseline t2: 200 66.8s
+-- M03 (spent so far 1.109)
+M03 updated t1: 200 58.6s
+M03 baseline t1: 200 61.0s
+M03 updated t2: 200 45.7s
+M03 baseline t2: 200 56.3s
+-- M04 (spent so far 1.227)
+M04 updated t1: 200 28.2s
+M04 baseline t1: 200 50.3s
+M04 updated t2: 200 20.7s
+M04 baseline t2: 200 25.9s
+-- M05 (spent so far 1.378)
+M05 updated t1: 200 25.0s
+M05 baseline t1: 200 27.4s
+M05 updated t2: 200 11.6s
+M05 baseline t2: 200 12.1s
+-- M06 (spent so far 1.447)
+M06 updated t1: 200 22.0s
+M06 baseline t1: 200 35.4s
+M06 updated t2: 200 21.3s
+M06 baseline t2: 200 17.5s
+-- M07 (spent so far 1.562)
+M07 baseline t1: 200 27.4s
+M07 updated t1: 200 39.9s
+M07 baseline t2: 200 31.7s
+M07 updated t2: 200 34.0s
+-- M08 (spent so far 1.680)
+M08 baseline t1: 200 16.1s
+M08 updated t1: 200 17.1s
+M08 baseline t2: 200 14.5s
+M08 updated t2: 200 15.5s
+-- M09 (spent so far 1.749)
+M09 updated t1: 200 12.6s
+M09 baseline t1: 200 15.1s
+M09 baseline t2: 200 18.4s
+M09 baseline t3: 200 13.4s
+M09 updated t2: 200 45.6s
+M09 updated t3: 200 10.7s
+DONE: spent 1.907

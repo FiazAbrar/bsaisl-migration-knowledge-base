@@ -387,7 +387,7 @@ export class CheckFlow {
       this.startsWithCountry(input.text) ||
       this.guidedStart(input.text) !== undefined;
     // Bangla script always gets Bangla; Latin letters (often just a company name) keep the check's language.
-    // With AI answers on, input.lang is always "bn" (Conversation.replyLang), so the check runs in Bangla.
+    // input.lang is the language they write in (conversation/language.ts), so a check started in English runs in English.
     const lang = restart || input.lang === "bn" ? input.lang : (state.lang ?? input.lang);
     const turn: CheckTurn = { ...input, lang };
     const t = T[turn.lang];

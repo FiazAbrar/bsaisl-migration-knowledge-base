@@ -12,7 +12,27 @@ import {
   stepCountIs,
 } from "ai";
 import type { Answer, Answerer, AnswerInput } from "../conversation/answerer.ts";
+import { withoutNamedParts } from "../kb/parse.ts";
 import { logger } from "../ops/logger.ts";
+import {
+  answersUs,
+  asksForIt,
+  chargeLeftOut,
+  EDITOR,
+  editRequest,
+  hasTheList,
+  keepsTheList,
+  listChanges,
+  NO_ROAD,
+  notAskedFor,
+  oneQuestion,
+  registeringLeftOut,
+  roadShown,
+  showsRoad,
+  wantsAll,
+  wantsToGo,
+  womenTold,
+} from "./leading.ts";
 import { hasAmount, unsupportedNumbers } from "./numbers.ts";
 import { countrySummaries, systemPromptParts } from "./prompt.ts";
 import { withSourceNames } from "./source-line.ts";
@@ -51,6 +71,8 @@ export interface AiAnswererOptions {
   timeoutMs: number;
   /** Extra options passed to the provider (OpenRouter: privacy and usage accounting). */
   providerOptions?: Record<string, Record<string, unknown>>;
+  /** How freely words are picked (models.ts); the provider's default when not given. */
+  temperature?: number;
 }
 
 /** The prompt asks for WhatsApp-style *bold*; replies are Markdown, where bold is **bold**. */
@@ -75,6 +97,10 @@ export function englishDigits(text: string): string {
  */
 export function banglaNewsMarkers(text: string): string {
   return text
+    .replace(/\(partly news report, (\d{4})\)/gi, "(আংশিক $1 সালের খবর অনুযায়ী)")
+    .replace(/\(partly news report\)/gi, "(আংশিক খবর অনুযায়ী)")
+    .replace(/\(partly YouTube video, (\d{4})\)/gi, "(আংশিক $1 সালের ইউটিউব ভিডিও থেকে)")
+    .replace(/\(partly YouTube video\)/gi, "(আংশিক ইউটিউব ভিডিও থেকে)")
     .replace(/\(news report, (\d{4})\)/gi, "($1 সালের খবর অনুযায়ী)")
     .replace(/\(news report\)/gi, "(খবর অনুযায়ী)")
     .replace(/\(YouTube video, (\d{4})\)/gi, "($1 সালের ইউটিউব ভিডিও থেকে)")
@@ -83,8 +109,11 @@ export function banglaNewsMarkers(text: string): string {
 
 const HOW_LONG = /(?:[0-9০-৯]+|এক|দুই|তিন|চার|পাঁচ|ছয়|ছয়|সাত|আট|নয়|নয়|দশ|কয়েক|কয়েক)\s*(?:বছর|মাস|সপ্তাহ|দিন)/;
 const FEELING = /কষ্ট|কঠিন|দুশ্চিন্তা|চাপ|ভয়|ভয়|ভয়ের|আশায়|আশায়|অপেক্ষা|একা/;
-/** A first sentence that also tells them to do something, or gives a fact, stays. */
-const SAYS_MORE = /:|করুন|দেবেন|যাবেন|নেবেন|টাকা|জরিমানা|[A-Za-z]{2}|[0-9]{3}/;
+/**
+ * A first sentence that also tells them to do something, or gives a fact, stays. "তিন মাস বেতন বন্ধ থাকা খুব
+ * কষ্টের, আর ভাইয়ের প্রথম কাজ হলো … প্রমাণ জমানো" was dropped whole, warmth and first step together (18 Dec 2026).
+ */
+const SAYS_MORE = /:|করুন|দেবেন|যাবেন|নেবেন|টাকা|জরিমানা|প্রথম কাজ|প্রথমে|আজই|জমা|[A-Za-z]{2}|[0-9]{3}/;
 
 /**
  * Drops an opening line of sympathy that repeats a length of time ("two years without news is hard"). The model
@@ -103,7 +132,8 @@ export function withoutGarbledSympathy(text: string): string {
  * bold as Markdown bold, no stray blank lines.
  */
 export function tidyAnswer(text: string, lang: "en" | "bn" = "bn"): string {
-  const digits = englishDigits(text.trim());
+  // A marker copied whole loses the claims it names: the reply has said them already.
+  const digits = englishDigits(withoutNamedParts(text.trim()));
   return toMarkdownBold(lang === "en" ? digits : banglaNewsMarkers(digits)).replace(/\n{3,}/g, "\n\n");
 }
 
@@ -175,11 +205,27 @@ export class AiAnswerer implements Answerer {
   }
 
   async answer(input: AnswerInput): Promise<Answer> {
-    const session: ToolSession = { seen: [], sections: [], ids: [] };
+    const session: ToolSession = {
+      seen: [],
+      sections: [],
+      ids: [],
+      roadShown: roadShown(input.context.turns),
+      asksForIt: asksForIt(input.text, input.context.turns),
+      hasTheList: hasTheList(input.text, input.context.turns),
+      wantsAll: wantsAll(input.text),
+      theySaid: [
+        input.text,
+        ...input.context.turns.filter((t) => t.role === "user").map((t) => t.text),
+        input.context.summary,
+        JSON.stringify(input.context.profile),
+      ].join("\n"),
+      wantsToGo: wantsToGo(input.text) || answersUs(input.text, input.context.turns),
+    };
     const parts = systemPromptParts(input.kb, {
       lang: input.lang,
       context: input.context,
       channel: input.channel,
+      message: input.text,
     });
     // A cache point at the end of the fixed part, kept 1 hour, so every conversation reuses it (reads cost
     // a tenth of normal input on Anthropic; a 1-hour write costs 2x, but this part is written rarely). A
@@ -228,7 +274,24 @@ export class AiAnswerer implements Answerer {
     // without opening a guide came from the short country summaries alone, and said nothing new.
     if (session.ids.length === 0 && (hasAmount(input.text) || hasAmount(text))) {
       logger.warn("The answer used figures but opened no guide section; asking again");
-      const again = await this.generate(askAgain(system, NOTHING_OPENED), messages, input, session).catch(
+      const again = await this.generate(
+        askAgain(system, NOTHING_OPENED),
+        messages,
+        input,
+        session,
+        true,
+      ).catch(() => undefined);
+      if (again) {
+        text = again.text;
+        cost += again.cost;
+        usage.steps += again.steps;
+        usage.inputTokens += again.inputTokens;
+        usage.outputTokens += again.outputTokens;
+      }
+    }
+    if (session.theyAre === "starting" && !session.roadShown && session.ids.length > 0 && !showsRoad(text)) {
+      logger.info("A first reply left out the way; asking again");
+      const again = await this.generate(askAgain(system, NO_ROAD), messages, input, session).catch(
         () => undefined,
       );
       if (again) {
@@ -272,6 +335,39 @@ export class AiAnswerer implements Answerer {
         logger.warn({ count: unsupported.length }, "Numbers still unconfirmed after a retry");
       text = retry.text;
     }
+    const asking = session.theyAre === "asking";
+    if (asking || session.theyAre === "starting") {
+      text = oneQuestion(text);
+      const changes = asking
+        ? listChanges(text, session.hasTheList, session.seen.join("\n"))
+        : notAskedFor(
+            text,
+            input.text,
+            session.roadShown ?? false,
+            womenTold(input.context.turns) ? undefined : session.womenRule,
+          );
+      const how = asking
+        ? chargeLeftOut(text, session.agencyCharge)
+        : registeringLeftOut(text, input.text, input.context.turns, session.howToRegister);
+      if (how) changes.push(how);
+      if (changes.length > 0) {
+        logger.info({ changes: changes.length }, "Editing a reply to someone finding their way");
+        const edited = await this.edit(editRequest(text, input.text, changes)).catch(() => undefined);
+        // An edit that brings in a number the guides don't have, or loses a paper from the list, is not used.
+        if (
+          edited &&
+          unsupportedNumbers(edited.text, checkedAgainst()).length === 0 &&
+          (!asking || session.hasTheList || keepsTheList(text, edited.text))
+        )
+          text = edited.text;
+        if (edited) {
+          cost += edited.cost;
+          usage.steps += 1;
+          usage.inputTokens += edited.inputTokens;
+          usage.outputTokens += edited.outputTokens;
+        }
+      }
+    }
     return {
       text: withoutGarbledSympathy(
         tidyAnswer(withSourceNames(text, input.kb, session.ids, input.lang), input.lang),
@@ -288,11 +384,36 @@ export class AiAnswerer implements Answerer {
     };
   }
 
+  /** One short call with none of the guides: it rewords the reply it is given. */
+  private async edit(
+    request: string,
+  ): Promise<{ text: string; cost: number; inputTokens: number; outputTokens: number } | undefined> {
+    const result = await generateText({
+      model: this.opts.model,
+      instructions: EDITOR,
+      messages: [{ role: "user", content: request }],
+      ...(this.opts.temperature === undefined ? {} : { temperature: this.opts.temperature }),
+      ...(this.opts.maxOutputTokens ? { maxOutputTokens: this.opts.maxOutputTokens } : {}),
+      abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
+      maxRetries: 1,
+      ...(this.opts.providerOptions ? { providerOptions: this.opts.providerOptions as never } : {}),
+    });
+    const text = result.text.trim();
+    if (!text || result.finishReason === "length") return undefined;
+    return {
+      text,
+      cost: result.steps.reduce((sum, step) => sum + costOf(step.providerMetadata), 0),
+      inputTokens: result.totalUsage.inputTokens ?? 0,
+      outputTokens: result.totalUsage.outputTokens ?? 0,
+    };
+  }
+
   private async generate(
     system: SystemModelMessage[],
     messages: ModelMessage[],
     input: AnswerInput,
     session: ToolSession,
+    mustRead = false,
   ): Promise<{
     text: string;
     cost: number;
@@ -311,7 +432,12 @@ export class AiAnswerer implements Answerer {
         messages: withCachePoint(stepMessages),
         // On the last step allowed, no more tools: the model must write its reply rather than stop without one.
         ...(stepNumber >= MAX_STEPS - 1 ? { toolChoice: "none" as const } : {}),
+        // A second try after a reply that opened nothing starts by opening sections: asked nicely, it didn't always.
+        ...(mustRead && stepNumber === 0
+          ? { toolChoice: { type: "tool" as const, toolName: "read_sections" } }
+          : {}),
       }),
+      ...(this.opts.temperature === undefined ? {} : { temperature: this.opts.temperature }),
       ...(this.opts.maxOutputTokens ? { maxOutputTokens: this.opts.maxOutputTokens } : {}),
       abortSignal: AbortSignal.timeout(this.opts.timeoutMs),
       maxRetries: 1,

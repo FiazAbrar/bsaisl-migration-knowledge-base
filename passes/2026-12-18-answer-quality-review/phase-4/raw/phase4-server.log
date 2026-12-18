@@ -1,0 +1,106 @@
+{"level":30,"time":"2026-12-18T15:17:11.358Z","service":"navigator-bot","guides":31,"sections":3998,"msg":"Guides loaded"}
+{"level":30,"time":"2026-12-18T15:17:11.362Z","service":"navigator-bot","component":"chat","args":[],"msg":"Initializing chat instance..."}
+{"level":30,"time":"2026-12-18T15:17:11.362Z","service":"navigator-bot","component":"chat","args":[{"adapters":["web"]}],"msg":"Chat instance initialized"}
+{"level":30,"time":"2026-12-18T15:17:35.575Z","service":"navigator-bot","steps":2,"inputTokens":221807,"cacheReadTokens":107070,"cacheWriteTokens":114731,"outputTokens":2551,"costUsd":0.12342375,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:17:36.436Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:18:02.852Z","service":"navigator-bot","steps":2,"inputTokens":229915,"cacheReadTokens":214035,"cacheWriteTokens":15874,"outputTokens":3132,"costUsd":0.028456000000000002,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:18:03.767Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:18:23.265Z","service":"navigator-bot","steps":2,"inputTokens":224129,"cacheReadTokens":107059,"cacheWriteTokens":117064,"outputTokens":1371,"costUsd":0.12193132500000001,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:18:24.019Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:18:44.913Z","service":"navigator-bot","steps":2,"inputTokens":220149,"cacheReadTokens":214031,"cacheWriteTokens":6112,"outputTokens":2004,"costUsd":0.01953455,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:18:45.672Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:19:14.585Z","service":"navigator-bot","steps":2,"inputTokens":220096,"cacheReadTokens":213692,"cacheWriteTokens":6398,"outputTokens":3730,"costUsd":0.02401135,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:19:14.601Z","service":"navigator-bot","count":1,"msg":"Answer had numbers not found in the guides; asking again"}
+{"level":30,"time":"2026-12-18T15:19:30.030Z","service":"navigator-bot","steps":3,"inputTokens":328490,"cacheReadTokens":321914,"cacheWriteTokens":6568,"outputTokens":2713,"costUsd":0.0269872,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:19:32.029Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:19:55.330Z","service":"navigator-bot","steps":2,"inputTokens":223547,"cacheReadTokens":214051,"cacheWriteTokens":9490,"outputTokens":2753,"costUsd":0.0235193,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:19:56.311Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:20:24.787Z","service":"navigator-bot","steps":2,"inputTokens":229033,"cacheReadTokens":213715,"cacheWriteTokens":15312,"outputTokens":3145,"costUsd":0.02812125,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:20:25.539Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:20:51.880Z","service":"navigator-bot","steps":2,"inputTokens":221170,"cacheReadTokens":214064,"cacheWriteTokens":7100,"outputTokens":2927,"costUsd":0.0224612,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:20:52.591Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:21:19.339Z","service":"navigator-bot","steps":2,"inputTokens":221202,"cacheReadTokens":214019,"cacheWriteTokens":7177,"outputTokens":2692,"costUsd":0.021919575,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:21:20.069Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:21:45.619Z","service":"navigator-bot","steps":2,"inputTokens":220691,"cacheReadTokens":214020,"cacheWriteTokens":6665,"outputTokens":2991,"costUsd":0.022347125,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:21:46.469Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:22:10.922Z","service":"navigator-bot","steps":2,"inputTokens":220279,"cacheReadTokens":214019,"cacheWriteTokens":6254,"outputTokens":2902,"costUsd":0.0218677,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:22:11.808Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:22:39.009Z","service":"navigator-bot","steps":2,"inputTokens":222999,"cacheReadTokens":214030,"cacheWriteTokens":8963,"outputTokens":3533,"costUsd":0.025138875,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:22:39.497Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:23:06.481Z","service":"navigator-bot","steps":2,"inputTokens":229279,"cacheReadTokens":214034,"cacheWriteTokens":15239,"outputTokens":3178,"costUsd":0.028174075,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:23:07.159Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:23:28.164Z","service":"navigator-bot","steps":2,"inputTokens":220854,"cacheReadTokens":214025,"cacheWriteTokens":6823,"outputTokens":1518,"costUsd":0.018763625,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:23:29.103Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:23:52.995Z","service":"navigator-bot","steps":2,"inputTokens":221411,"cacheReadTokens":214022,"cacheWriteTokens":7383,"outputTokens":2761,"costUsd":0.022220975,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:23:53.835Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:24:18.741Z","service":"navigator-bot","steps":2,"inputTokens":220139,"cacheReadTokens":214023,"cacheWriteTokens":6110,"outputTokens":2987,"costUsd":0.0219904,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:24:19.633Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:24:39.613Z","service":"navigator-bot","steps":2,"inputTokens":222981,"cacheReadTokens":213685,"cacheWriteTokens":9290,"outputTokens":1635,"costUsd":0.020581000000000002,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:24:40.235Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:25:10.619Z","service":"navigator-bot","steps":2,"inputTokens":224755,"cacheReadTokens":214041,"cacheWriteTokens":10708,"outputTokens":3539,"costUsd":0.02624505,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:25:11.597Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:25:39.363Z","service":"navigator-bot","steps":2,"inputTokens":220647,"cacheReadTokens":214024,"cacheWriteTokens":6617,"outputTokens":3567,"costUsd":0.023757325000000003,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:25:39.363Z","service":"navigator-bot","msg":"A first reply left out the way; asking again"}
+{"level":30,"time":"2026-12-18T15:25:59.098Z","service":"navigator-bot","steps":2,"inputTokens":224898,"cacheReadTokens":214197,"cacheWriteTokens":10695,"outputTokens":3708,"costUsd":0.026667225,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:25:59.151Z","service":"navigator-bot","changes":3,"msg":"Editing a reply to someone finding their way"}
+{"level":40,"time":"2026-12-18T15:26:17.732Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:26:43.885Z","service":"navigator-bot","steps":2,"inputTokens":230983,"cacheReadTokens":213693,"cacheWriteTokens":17284,"outputTokens":2789,"costUsd":0.02846265,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:26:44.785Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:27:11.155Z","service":"navigator-bot","steps":2,"inputTokens":223316,"cacheReadTokens":214033,"cacheWriteTokens":9277,"outputTokens":2707,"costUsd":0.023270275,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:27:11.626Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:27:48.315Z","service":"navigator-bot","steps":2,"inputTokens":222705,"cacheReadTokens":214022,"cacheWriteTokens":8677,"outputTokens":4786,"costUsd":0.028092225,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:27:48.887Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:28:11.169Z","service":"navigator-bot","steps":2,"inputTokens":223678,"cacheReadTokens":215106,"cacheWriteTokens":8566,"outputTokens":1889,"costUsd":0.02083455,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:28:13.797Z","service":"navigator-bot","err":{"type":"Object","message":"Failed after 2 attempts. Last error: AI_APICallError: [Google] anthropic/claude-haiku-5.5 is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:28:38.544Z","service":"navigator-bot","steps":3,"inputTokens":333673,"cacheReadTokens":325310,"cacheWriteTokens":8355,"outputTokens":1922,"costUsd":0.026296375000000004,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:28:39.378Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:29:14.112Z","service":"navigator-bot","steps":3,"inputTokens":348306,"cacheReadTokens":329725,"cacheWriteTokens":18573,"outputTokens":4217,"costUsd":0.038640875,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:29:14.136Z","service":"navigator-bot","changes":3,"msg":"Editing a reply to someone finding their way"}
+{"level":40,"time":"2026-12-18T15:29:30.233Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:30:04.851Z","service":"navigator-bot","steps":2,"inputTokens":228370,"cacheReadTokens":214387,"cacheWriteTokens":13977,"outputTokens":4880,"costUsd":0.031657975000000005,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:30:04.864Z","service":"navigator-bot","changes":2,"msg":"Editing a reply to someone finding their way"}
+{"level":40,"time":"2026-12-18T15:30:15.312Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:31:04.829Z","service":"navigator-bot","steps":2,"inputTokens":238039,"cacheReadTokens":214027,"cacheWriteTokens":24006,"outputTokens":8592,"costUsd":0.047188100000000004,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:31:04.855Z","service":"navigator-bot","changes":3,"msg":"Editing a reply to someone finding their way"}
+{"level":40,"time":"2026-12-18T15:31:26.247Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:32:08.643Z","service":"navigator-bot","steps":2,"inputTokens":244011,"cacheReadTokens":216082,"cacheWriteTokens":27923,"outputTokens":6704,"costUsd":0.045018975,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:32:08.658Z","service":"navigator-bot","changes":2,"msg":"Editing a reply to someone finding their way"}
+{"level":40,"time":"2026-12-18T15:32:29.942Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:32:56.319Z","service":"navigator-bot","steps":2,"inputTokens":231691,"cacheReadTokens":214046,"cacheWriteTokens":17639,"outputTokens":2114,"costUsd":0.027014675000000002,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:32:56.345Z","service":"navigator-bot","changes":1,"msg":"Editing a reply to someone finding their way"}
+{"level":40,"time":"2026-12-18T15:33:05.557Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:33:29.086Z","service":"navigator-bot","steps":3,"inputTokens":334779,"cacheReadTokens":323264,"cacheWriteTokens":11507,"outputTokens":2119,"costUsd":0.028656575,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:33:29.092Z","service":"navigator-bot","changes":1,"msg":"Editing a reply to someone finding their way"}
+{"level":40,"time":"2026-12-18T15:33:41.776Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:34:15.805Z","service":"navigator-bot","steps":2,"inputTokens":231826,"cacheReadTokens":214031,"cacheWriteTokens":17789,"outputTokens":4528,"costUsd":0.033142674999999996,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:34:15.817Z","service":"navigator-bot","changes":3,"msg":"Editing a reply to someone finding their way"}
+{"level":40,"time":"2026-12-18T15:34:24.989Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:34:38.341Z","service":"navigator-bot","steps":2,"inputTokens":225353,"cacheReadTokens":214684,"cacheWriteTokens":10663,"outputTokens":2222,"costUsd":0.022956575,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:34:39.155Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:35:08.819Z","service":"navigator-bot","steps":2,"inputTokens":232101,"cacheReadTokens":214036,"cacheWriteTokens":18059,"outputTokens":3983,"costUsd":0.031949175,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:35:09.691Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:35:24.412Z","service":"navigator-bot","steps":1,"inputTokens":108152,"cacheReadTokens":106621,"cacheWriteTokens":1527,"outputTokens":559,"costUsd":0.007684925,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:35:24.412Z","service":"navigator-bot","msg":"The answer used figures but opened no guide section; asking again"}
+{"level":30,"time":"2026-12-18T15:35:30.330Z","service":"navigator-bot","steps":1,"inputTokens":108254,"cacheReadTokens":107212,"cacheWriteTokens":1038,"outputTokens":881,"costUsd":0.00821385,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:35:30.879Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:35:51.510Z","service":"navigator-bot","steps":2,"inputTokens":229135,"cacheReadTokens":213678,"cacheWriteTokens":15451,"outputTokens":1392,"costUsd":0.023823775000000002,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:35:51.510Z","service":"navigator-bot","msg":"A first reply left out the way; asking again"}
+{"level":30,"time":"2026-12-18T15:36:06.512Z","service":"navigator-bot","steps":2,"inputTokens":237705,"cacheReadTokens":214198,"cacheWriteTokens":23501,"outputTokens":2313,"costUsd":0.031183525,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:36:06.523Z","service":"navigator-bot","changes":2,"msg":"Editing a reply to someone finding their way"}
+{"level":40,"time":"2026-12-18T15:36:16.204Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:36:39.168Z","service":"navigator-bot","steps":2,"inputTokens":222065,"cacheReadTokens":214340,"cacheWriteTokens":7719,"outputTokens":1458,"costUsd":0.019189375,"msg":"AI answer usage"}
+{"level":30,"time":"2026-12-18T15:36:39.168Z","service":"navigator-bot","msg":"A first reply left out the way; asking again"}
+{"level":30,"time":"2026-12-18T15:36:52.847Z","service":"navigator-bot","steps":2,"inputTokens":222443,"cacheReadTokens":214967,"cacheWriteTokens":7470,"outputTokens":1555,"costUsd":0.0193076,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:36:53.882Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:37:22.050Z","service":"navigator-bot","steps":2,"inputTokens":223150,"cacheReadTokens":213675,"cacheWriteTokens":9469,"outputTokens":3730,"costUsd":0.025929875,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:37:22.830Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:37:42.377Z","service":"navigator-bot","steps":2,"inputTokens":222798,"cacheReadTokens":214702,"cacheWriteTokens":8090,"outputTokens":1785,"costUsd":0.02025685,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:37:43.256Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:38:03.244Z","service":"navigator-bot","steps":2,"inputTokens":222680,"cacheReadTokens":214018,"cacheWriteTokens":8656,"outputTokens":1638,"costUsd":0.0202089,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:38:03.261Z","service":"navigator-bot","count":1,"msg":"Answer had numbers not found in the guides; asking again"}
+{"level":30,"time":"2026-12-18T15:38:22.048Z","service":"navigator-bot","steps":2,"inputTokens":221998,"cacheReadTokens":214134,"cacheWriteTokens":7858,"outputTokens":3663,"costUsd":0.02477845,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:38:22.908Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:38:48.897Z","service":"navigator-bot","steps":2,"inputTokens":226919,"cacheReadTokens":214630,"cacheWriteTokens":12283,"outputTokens":3257,"costUsd":0.026553874999999998,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:38:49.915Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}
+{"level":30,"time":"2026-12-18T15:39:11.118Z","service":"navigator-bot","steps":2,"inputTokens":228070,"cacheReadTokens":215505,"cacheWriteTokens":12559,"outputTokens":1826,"costUsd":0.023192625,"msg":"AI answer usage"}
+{"level":40,"time":"2026-12-18T15:39:11.822Z","service":"navigator-bot","err":{"type":"Object","message":"[Google] Schema is too complex.","stack":""},"msg":"Updating the profile or summary failed"}

@@ -38,8 +38,9 @@ export function guideNameBn(kb: KnowledgeBase, slug: string): string {
   return `BRAC ${name} গাইড`;
 }
 
-// The model's line: "সূত্র: [212, 230]", maybe in bold, maybe with "[212] [230]".
-const ID_LINE = /^[ \t]*\**[ \t]*(?:সূত্র|Source)[ \t]*:?[ \t]*\**[ \t]*((?:\[[\d,\s]+\][ \t,;]*)+)[ \t]*$/mu;
+// The model's line: "সূত্র: [212, 230]", maybe in bold, maybe with "[212] [230]", or with no brackets at all.
+const ID_LINE =
+  /^[ \t]*\**[ \t]*(?:সূত্র|Source)[ \t]*:?[ \t]*\**[ \t]*((?:\[[\d,\s]+\][ \t,;]*)+|\d+(?:[ \t]*,[ \t]*\d+)*)[ \t]*$/mu;
 
 // The same line written with names: "সূত্র: BRAC সৌদি আরব গাইড › Current situation".
 const NAME_LINE = /^[ \t]*\**[ \t]*(?:সূত্র|Source)[ \t]*:[ \t]*\**[ \t]*(?=.*(?:BRAC|›|গাইড|guide))(.+)$/mu;

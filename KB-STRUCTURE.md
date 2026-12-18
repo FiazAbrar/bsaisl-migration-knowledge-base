@@ -12,7 +12,7 @@ The Migration Navigator bot (WhatsApp, Telegram and the web chat, in `navigator-
   - every folder directly under `countries/` is a destination;
   - every other guide applies to all countries.
   - The folder name is the guide's id (`saudi-arabia`, `faq`), so don't rename folders casually.
-- **Beside each `doc.md`:** `facts.csv` and `sources.csv`. The bot uses them to tell official facts from news reports and from YouTube videos (one person's word), and to show each fact's date.
+- **Beside each `doc.md`:** `facts.csv` and `sources.csv`. The bot uses them to tell official facts from news reports and from YouTube videos (one person's word), to show each fact's date, and, where one sentence cites both kinds, to name the news fact's own `claim` so the rest of the sentence still reads as official.
 - **What it ignores:** `README.md`, the `.docx` files, `notes.md`, `questions.md`, `sources/`, `passes/`, `datasets/`, `tools/`, `official-pdfs/` and `data/`.
 
 ## Inside `doc.md`

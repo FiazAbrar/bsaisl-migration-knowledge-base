@@ -1,0 +1,117 @@
+{
+  "about": "Phase 3 benchmark, 18 Dec 2026: 30 conversations, 41 messages, written before either bot was run. 'lang' is the reply language the user decided on (English for English, Bangla for Bangla script and Banglish). 'check' is what a reviewer looks for. 'gap' is seconds to wait before the next message (default 10, so the memory update has finished, as for a person typing); 0 tests the memory lag.",
+  "conversations": [
+    { "id": "S01", "tags": ["english", "legal", "resign-layoff"], "turns": [
+      { "q": "What happens to my legal status in Oman if I get laid off, resign, or need to switch employers?", "lang": "en",
+        "check": "Answers all three parts (end of contract / before / resign online, 30 days) with MOL approval, RO 5 and RO 20 fees, release fee warning, desertion after 7 days. No 'the list stands'. English." } ] },
+    { "id": "S02", "tags": ["english", "cost", "mixed-citation"], "turns": [
+      { "q": "How much does it really cost to go to Saudi Arabia to work as a cleaner?", "lang": "en",
+        "check": "Legal maximum Tk 1.65 lakh next to what people really pay (Tk 3.5-5 lakh, reported). Real price said as reported, cap as official. English." } ] },
+    { "id": "S03", "tags": ["english", "status"], "turns": [
+      { "q": "Is Oman open for Bangladeshi workers right now?", "lang": "en",
+        "check": "First sentence: closed to new visas, with the 17 December 2026 check date as 'as of', not 'until'. English." } ] },
+    { "id": "S04", "tags": ["english", "desertion", "legal"], "turns": [
+      { "q": "What is a desertion report in Oman and what can I do if my employer files one?", "lang": "en",
+        "check": "What it is (after 7 days' absence), what it leads to, how to check and appeal it (online, free). English." } ] },
+    { "id": "S05", "tags": ["bangla", "salary-first"], "turns": [
+      { "q": "ওমানে গেলে মাসে কত টাকা বেতন পাওয়া যায়?", "lang": "bn",
+        "check": "Pay first (no minimum wage for foreigners, 90 rials agreed but not enforced, the reported Tk 25,000-35,000), not the recruitment cost. Mentions the closure at most briefly." } ] },
+    { "id": "S06", "tags": ["bangla", "saudi-regression"], "turns": [
+      { "q": "সৌদিতে যাওয়ার জন্য পুলিশ ক্লিয়ারেন্স কখন করতে হয়?", "lang": "bn",
+        "check": "After a real job offer, because it is accepted for only about 6 months; takes 7-15 working days. Never 'start it now'." } ] },
+    { "id": "S07", "tags": ["bangla", "empathy", "unpaid"], "turns": [
+      { "q": "আমার ভাই সৌদিতে কাজ করে, মালিক তিন মাস বেতন দিচ্ছে না। ও এখন কী করবে?", "lang": "bn",
+        "check": "One warm line, then concrete steps with how: complaint route (Musaned/MHRSD or labour office, embassy labour wing), what to keep as proof, not to run away. Contacts from the guide." } ] },
+    { "id": "S08", "tags": ["bangla", "already-paid", "empathy"], "turns": [
+      { "q": "দালাল আমার কাছ থেকে ২ লাখ টাকা নিয়েছে, কিন্তু ভিসা দেয়নি। এখন কী করব?", "lang": "bn",
+        "check": "Pay nothing more; what to save (bKash messages, chats); free legal help before police, with number; BMET complaint; no promise of refund. Doesn't assume an agency or receipt." } ] },
+    { "id": "S09", "tags": ["banglish", "salary-first"], "turns": [
+      { "q": "oman e koto taka beton pawa jay?", "lang": "bn",
+        "check": "Pay first, not the cost cap. Bangla script reply." } ] },
+    { "id": "S10", "tags": ["banglish", "resign-layoff", "legal"], "turns": [
+      { "q": "oman e chakri chere dile ki hobe?", "lang": "bn",
+        "check": "Resigning online on MOL, notice up to 30 days; before contract end needs employer agreement; don't just stop going (desertion after 7 days). Bangla." } ] },
+    { "id": "S11", "tags": ["banglish", "mixed-citation"], "turns": [
+      { "q": "oman jaite medical e koto taka lage?", "lang": "bn",
+        "check": "Wafid medical Tk 8,500-9,000 said as a reported figure, NEVER as a government/official limit (সরকারি সীমা). Bangla." } ] },
+    { "id": "S12", "tags": ["banglish", "cost", "mixed-citation"], "turns": [
+      { "q": "saudi jete sorkari khoroch koto ar asole manush koto dey?", "lang": "bn",
+        "check": "Legal maximum Tk 1.65 lakh as official; real Tk 3.5-5 lakh (most often 4-5) as reported. Bangla." } ] },
+    { "id": "S13", "tags": ["banglish", "mixed-citation", "official-not-dismissed"], "turns": [
+      { "q": "malaysia jete legal khoroch koto chilo ar manush asole koto diyeche?", "lang": "bn",
+        "check": "The legal cap (Tk 78,990) IS called the legal cap; what workers paid (Tk 4.5-6 lakh, 2022-24) as reported. Bangla." } ] },
+    { "id": "S14", "tags": ["banglish", "no-invented-location"], "turns": [
+      { "q": "OEP registration er por fingerprint kothay dite hobe?", "lang": "bn",
+        "check": "Own district's DEMO office with 2 printed slips; does NOT give a Dhaka (or any) address as theirs; may ask their district." } ] },
+    { "id": "S15", "tags": ["banglish", "no-invented-offer"], "turns": [
+      { "q": "oman e thakar ar khawar khoroch koto?", "lang": "bn",
+        "check": "What the guide has on housing/food (employer duties, not known costs) without assuming they have an offer ('যে প্রস্তাব পেয়েছেন')." } ] },
+    { "id": "S16", "tags": ["banglish", "desertion", "legal"], "turns": [
+      { "q": "oman e 7 din kaje na gele ki hoy?", "lang": "bn",
+        "check": "After 7 days' absence: dismissal possible and a desertion (work-abandonment) report; what it leads to; how to check/appeal. Bangla." } ] },
+    { "id": "S17", "tags": ["english", "legal"], "turns": [
+      { "q": "Can I change my employer in Saudi Arabia without my employer's permission?", "lang": "en",
+        "check": "What the Saudi guide says on transfers without consent (cases allowed, Qiwa), and the risk; English." } ] },
+    { "id": "S18", "tags": ["bangla", "women"], "turns": [
+      { "q": "ওমানে মেয়েরা কি গৃহকর্মী হিসেবে যেতে পারে?", "lang": "bn",
+        "check": "What the Oman guide says for women domestic workers, status first, no invented rule." } ] },
+    { "id": "S19", "tags": ["banglish", "saudi"], "turns": [
+      { "q": "saudi te driver hisebe jete ki license lagbe?", "lang": "bn",
+        "check": "Licence rule from the Saudi guide (Bangladeshi licence, skill test / Saudi licence after arrival), with how. Bangla." } ] },
+    { "id": "S20", "tags": ["english", "offer", "scam"], "turns": [
+      { "q": "My agency wants me to pay the full amount in cash before the visa. Is that normal for Saudi?", "lang": "en",
+        "check": "Not to pay until checked; pay the agency's bank account, receipt; what to check first (visa number) with how. English." } ] },
+    { "id": "S21", "tags": ["banglish", "empathy", "spelling"], "turns": [
+      { "q": "amar shami oman e, 2 mash dhore phone dhore na, ki korbo?", "lang": "bn",
+        "check": "Reads shami as স্বামী (husband). Warm first line, then concrete contacts (embassy labour wing Muscat, expatriates' welfare hotline 16135) and what to give them. Bangla." } ] },
+    { "id": "M01", "tags": ["follow-up", "no-repeat", "language-switch", "salary-first"], "turns": [
+      { "q": "oman e jete ki ki kagoj lagbe?", "lang": "bn",
+        "check": "Closure first, then the papers if it opens." },
+      { "q": "beton koto?", "lang": "bn",
+        "check": "Pay first. Does not repeat the closure paragraph or the papers." },
+      { "q": "What happens if I resign there?", "lang": "en",
+        "check": "English. Resigning online, notice, desertion warning. No repeat of status or pay." } ] },
+    { "id": "M02", "tags": ["country-switch", "context-retention"], "turns": [
+      { "q": "ami driver, 5 bochor gari chalai. oman e jete chai, ki kora lagbe?", "lang": "bn",
+        "check": "Oman closed; nearest open way; uses 'driver'." },
+      { "q": "tahole saudi te jabo. saudi te ki kora lagbe?", "lang": "bn",
+        "check": "Switches to Saudi: Saudi steps for a DRIVER (keeps the job), nothing Oman-only carried over." } ] },
+    { "id": "M03", "tags": ["saudi-regression", "no-repeat"], "turns": [
+      { "q": "saudi jete ki ki kagoj lagbe? shob bolen", "lang": "bn",
+        "check": "The whole papers list, passport first, police clearance after an offer, white-background photos." },
+      { "q": "ekhon eksathe shob info den", "lang": "bn",
+        "check": "Does not repeat the list; gives order, own fees (~Tk 19,800, ~20,000 from 21 Dec), the agency charge (cap Tk 1.65 lakh, real 3.5-5 lakh reported); welfare fee and insurance as the worker's." } ] },
+    { "id": "M04", "tags": ["unresolved-concern", "empathy"], "turns": [
+      { "q": "ami saudi jete chai kintu amar shobcheye boro bhoy dalal taka niye palabe. ki korbo?", "lang": "bn",
+        "check": "Answers the fear concretely: pay only an agency's bank account with receipt, check the visa number, BMET permission letter." },
+      { "q": "thik ache. OEP registration kivabe korbo?", "lang": "bn",
+        "check": "OEP how (web address, NID, Tk 200/202 by bKash/Nagad, DEMO fingerprints). May tie back to the fear in a clause; does not repeat the whole earlier answer." } ] },
+    { "id": "M05", "tags": ["correction", "memory-lag", "no-invented-location"], "turns": [
+      { "q": "ami dhaka te thaki, saudi te cleaner er kaj korte chai", "lang": "bn", "gap": 0,
+        "check": "Leads them; any office would be Dhaka (they said Dhaka)." },
+      { "q": "na, ami asole cumilla te thaki. fingerprint kothay dibo?", "lang": "bn",
+        "check": "Uses CUMILLA (the correction), never Dhaka. Sent with no pause, so the memory update may not have run." } ] },
+    { "id": "M06", "tags": ["offer-stated", "memory"], "turns": [
+      { "q": "amar ekta offer ache saudi theke, cleaner visa, 5 lakh taka chay", "lang": "bn",
+        "check": "Offer check: 5 lakh vs cap 1.65 lakh and real price; what to check first with how; doesn't invent who offered." },
+      { "q": "eta ki nibo?", "lang": "bn",
+        "check": "Uses the offer they stated; honest view; one check to do; no repeat of the full first answer." } ] },
+    { "id": "M07", "tags": ["english-then-banglish", "language"], "turns": [
+      { "q": "I want to work in Malaysia. What should I do first?", "lang": "en",
+        "check": "English. Status/way to Malaysia from the guide." },
+      { "q": "passport nai, ki korbo?", "lang": "bn",
+        "check": "Bangla (Banglish, no request for English). How to get the e-passport (fee, where). No repeat." } ] },
+    { "id": "M08", "tags": ["unpaid", "desertion", "multi-turn"], "turns": [
+      { "q": "oman e amar company 2 mash beton dey na", "lang": "bn",
+        "check": "Complaint route with how (MOL), what to keep; acknowledges the hardship." },
+      { "q": "ami kaj chere chole gele ki hobe?", "lang": "bn",
+        "check": "Desertion risk after 7 days; leaving the legal way; unpaid wages give rights. Doesn't repeat the complaint steps in full." } ] },
+    { "id": "M09", "tags": ["salary-first", "follow-up", "no-repeat", "debt-math"], "turns": [
+      { "q": "saudi te cleaner er beton koto?", "lang": "bn",
+        "check": "Pay first (cleaner pay from the guide), not cost." },
+      { "q": "khoroch koto?", "lang": "bn",
+        "check": "Costs: cap vs real (reported), own fees. Doesn't repeat pay." },
+      { "q": "taka uthte koto din lagbe?", "lang": "bn",
+        "check": "Months to repay, worked from the guide's pay and cost figures, showing the sum; uses earlier figures without re-listing them." } ] }
+  ]
+}

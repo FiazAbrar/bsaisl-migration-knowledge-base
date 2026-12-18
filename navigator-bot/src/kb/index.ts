@@ -45,6 +45,8 @@ export interface Fact {
   sourceType: string;
   status: string;
   pageDate: string;
+  /** What the fact says, from facts.csv: named in a sentence's marker when only this fact of several is news. */
+  claim: string;
 }
 
 export interface KbMeta {
@@ -90,6 +92,7 @@ export class KnowledgeBase {
             sourceType: f.sourceType,
             year: f.pageDate.slice(0, 4),
             video: /^https:\/\/(www\.)?youtube\.com\//.test(f.url),
+            claim: f.claim,
           },
         ]),
       );
@@ -216,6 +219,7 @@ export async function loadFacts(folder: string, slug: string): Promise<Fact[]> {
       sourceType: r.source_type ?? "",
       status: r.status ?? "",
       pageDate: r.page_date ?? "",
+      claim: r.claim ?? "",
     };
   });
 }

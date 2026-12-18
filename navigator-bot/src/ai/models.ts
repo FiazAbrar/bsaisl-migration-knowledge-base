@@ -20,6 +20,13 @@ export const MODELS = {
  * bot couldn't save what it had learned about a person. How long an answer should be is said in the prompt.
  */
 
+/**
+ * How freely the answering model picks its words. With the default, the same question asked twice in a row got two
+ * different lists of steps and a different cost range (manual test, 18 Dec 2026); lower keeps the facts steady.
+ * Not sent when a thinking budget is set: providers allow only the default then.
+ */
+export const ANSWER_TEMPERATURE = 0.3;
+
 /** How long to wait for one answer, thinking and opening guide sections included. */
 export const AI_TIMEOUT_MS = 120_000;
 
