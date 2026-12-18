@@ -345,7 +345,11 @@ export class AiAnswerer implements Answerer {
     const wrongScript = input.lang === "bn" && notInBangla(text);
     // Someone finding their way asked for the way, not for other people's stories.
     const finding = session.theyAre === "starting" || session.theyAre === "asking";
-    const nobody = !finding && session.tellNow !== undefined && !/PN\d{4}/.test(text);
+    // A story is asked for again only where it helps decide: when the model looked for people itself, or the person is
+    // weighing an offer. Forced on every reply, it took a second try in 7 of 11 replies and put a stranger's case into
+    // answers on the law and on what to do (manual test, 19 Dec 2026).
+    const wantsStory = session.askedForPeople === true || session.theyAre === "deciding";
+    const nobody = !finding && wantsStory && session.tellNow !== undefined && !/PN\d{4}/.test(text);
     const retried = unsupported.length > 0 || links.length > 0 || turned.length > 0 || wrongScript || nobody;
     if (retried) {
       logger.warn(

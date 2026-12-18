@@ -85,11 +85,55 @@ function follows(n: number, from: readonly number[]): boolean {
   );
 }
 
+/** A foreign amount under 100 ("RO 40", "SR 60"): too short for the digit check, but a made-up food bill is one. */
+const SMALL_MONEY = /\b(?:RO|OMR|SR|SAR|QR|QAR|KWD|KD|BHD|BD|AED|USD|RM|MYR)\s?(\d{1,2})(?!\d|[,.]\d)/giu;
+/** The far end of a range that names its currency once ("RO 5 to 30", "SR 25-50"). */
+const RANGE_END =
+  /\b(?:RO|OMR|SR|SAR|QR|QAR|KWD|KD|BHD|BD|AED|USD|RM|MYR)\s?\d[\d,.]*\s?(?:-|–|to|থেকে)\s?(\d{1,2})(?!\d|[,.]\d)/giu;
+/** The same written the other way round, as people and some sources do ("40 riyal", "40 রিয়াল"). */
+const SMALL_MONEY_AFTER =
+  /(?<![\d,.])(\d{1,2})\s?(?:rials?|riyals?|রিয়াল|ringgit|রিংগিত|dirhams?|দিরহাম|dinars?|দিনার)/giu;
+
+/** The small foreign amounts in the answer that no source gives with a currency, and no sum of its numbers makes. */
+function unsupportedSmallMoney(answer: string, sources: readonly string[]): string[] {
+  const text = asciiDigits(sources.join("\n"));
+  const given = new Set(
+    [...text.matchAll(SMALL_MONEY), ...text.matchAll(SMALL_MONEY_AFTER), ...text.matchAll(RANGE_END)].map(
+      (m) => Number(m[1]),
+    ),
+  );
+  let missing = [...asciiDigits(answer).matchAll(SMALL_MONEY)]
+    .map((m) => ({ label: m[0].replace(/\s+/g, " "), n: Number(m[1]) }))
+    .filter((f) => !given.has(f.n));
+  const all = amounts(answer).map((a) => a.value);
+  // A sum, difference or share of figures it can stand on (RO 150 - RO 90 = RO 60) is one the answer shows; two
+  // made-up figures can't vouch for each other ("RO 90, less RO 40 for food, leaves RO 50").
+  for (;;) {
+    const unsure = new Set(missing.map((f) => f.n));
+    const known = [...new Set(all.filter((v) => !unsure.has(v)))];
+    const shown = (n: number) =>
+      known.some((a) =>
+        known.some(
+          (b) => a !== b && (a - b === n || a + b === n || (b >= 2 && Math.abs(a / b - n) <= n * 0.01)),
+        ),
+      );
+    const left = missing.filter((f) => !shown(f.n));
+    if (left.length === missing.length) break;
+    missing = left;
+  }
+  return [...new Set(missing.map((f) => f.label))];
+}
+
 /**
  * Numbers in the answer that appear nowhere in the sources (compared digit by digit) and don't follow from
- * the answer's other numbers either: a sum is fine when the numbers it comes from are shown.
+ * the answer's other numbers either: a sum is fine when the numbers it comes from are shown. Small foreign amounts
+ * ("RO 40") are checked with their currency.
  */
 export function unsupportedNumbers(answer: string, sources: readonly string[]): string[] {
+  return [...unsupportedLargeNumbers(answer, sources), ...unsupportedSmallMoney(answer, sources)];
+}
+
+function unsupportedLargeNumbers(answer: string, sources: readonly string[]): string[] {
   const haystack = new Set(sources.flatMap(significantNumbers));
   const joined = asciiDigits(sources.join("\n")).replace(/\D/g, " ");
   let missing = significantNumbers(answer).filter(

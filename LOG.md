@@ -18,6 +18,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 
 ---
 
+## 2026-12-19 · Bot: money sums, legal certainty, visa checks, questions asked, sources; faster replies · agent for Angkon-Dutta-Joy
+
+- **Why:** an 11-question manual test of the merged bot (Oman and Saudi, English, Bangla, Banglish) gave invented salary ranges, an agreement called "the law", a police clearance said to be needed when Oman asks for it only if someone wants it, a visa said to be fake on a failed lookup, the same question asked three times, and 7 of 11 replies took a second try.
+- **Done:** prompt rules for money (pay is pay, not savings; living costs only from a section or the person; a sum without them says it is the shortest it could take; no range joining figures from different sources), for law against practice against not confirmed (conditions stay with their rule), for checking a visa online (found only shows it exists; not found is "not confirmed", never "fake" on that alone), for building on the conversation, and four kinds of source named the same way every time. The reminder after reading no longer tells the model to assume food and phone costs. The number check now covers foreign amounts under 100 ("RO 40 for food"), and two invented figures can't vouch for each other. The next reply is told which questions earlier replies asked. A stranger's story is pressed for (the "name a person" retry) only when the model looked for people itself or the person is weighing an offer: it had caused 7 of 11 retries and unasked stories in answers on the law.
+- **Where:** `navigator-bot/prompts/system.md`, `navigator-bot/src/ai/` (answerer, numbers, prompt, tools), `navigator-bot/test/ai/answer-quality.test.ts` (17 tests), the test chat in `passes/2026-12-18-answer-quality-review/fixes-19-dec-test-chat.jsonl`.
+- **Checked by:** 717 tests, tsc, the CI lint on an LF copy, kb:check. One 3-question chat on Haiku 5.5 (about $0.17): the sum said "about 10 months, and longer once food and phone are paid"; a visa not found was not called fake, with the ROP call centre to confirm; the police clearance was "only if someone asks"; no reply needed a second try; every figure was in the Oman guide.
+- **Open:** in that chat the third reply still asked again what job the agent offered, used bullets and wrote "Tk" in Bangla, and the first called the Embassy's official warning "reportedly". Payback months under 100 aren't checked by code. Not pushed.
+
 ## 2026-12-18 · Bot: answer-quality review and fixes (Phases 1 to 5): mixed sources, repetition, warmth, memory · agent for Angkon-Dutta-Joy
 
 - **Why:** a senior review of real chats found replies that repeated themselves, called official rules "news", sounded like a research log, missed the person's hardship, and gave figures that changed from one reply to the next.

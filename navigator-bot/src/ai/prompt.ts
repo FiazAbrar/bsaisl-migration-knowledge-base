@@ -102,6 +102,12 @@ export function whereWeAre(context: ConversationContext, message = ""): string[]
       `Figures the last reply already gave: ${given.join("; ")}. Don't give them again; if the new question needs ` +
         "one, refer back to it in a few words.",
     );
+  const asked = questionsAsked(context);
+  if (asked.length > 0)
+    out.push(
+      `Questions earlier replies asked: ${asked.map((q) => `«${q}»`).join("; ")}. Don't ask any of them again. If ` +
+        "they answered one, use the answer; if not, go on without it.",
+    );
   const before = countriesIn(source ?? "");
   const now = countriesIn(message);
   if (before.length > 0 && now.length > 0 && !now.some((c) => before.includes(c)))
@@ -109,6 +115,29 @@ export function whereWeAre(context: ConversationContext, message = ""): string[]
       `Their new message names ${named(now)}, and the last reply was about ${named(before)}. If they have moved on, ` +
         `follow them, and carry over nothing that holds only for ${named(before)}.`,
     );
+  return out;
+}
+
+/**
+ * The question each of the last four replies ended on, oldest first, without repeats. The bot asked "what work do you
+ * do?" in three replies of one conversation the person never answered (manual test, 19 Dec 2026).
+ */
+export function questionsAsked(context: ConversationContext): string[] {
+  const out: string[] = [];
+  for (const turn of context.turns.filter((t) => t.role === "bot").slice(-4)) {
+    const body = turn.text
+      .split("\n")
+      .filter((line) => !/^[ \t]*\**[ \t]*(?:সূত্র|Source)\**:|^\s*🎥/u.test(line))
+      .join(" ");
+    const question = body
+      .split(/(?<=[.!?।])\s+/u)
+      .filter((s) => /[?？]\s*$/u.test(s))
+      .at(-1)
+      ?.replace(/\s+/g, " ")
+      .trim();
+    if (question && !out.includes(question))
+      out.push(question.length > 160 ? `${question.slice(0, 157)}…` : question);
+  }
   return out;
 }
 
