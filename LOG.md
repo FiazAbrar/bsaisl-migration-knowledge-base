@@ -49,6 +49,14 @@ How to write an entry: add it at the top, under this line, in this shape. Keep i
 - **Tried and dropped:** only telling the AI it may offer a video: 0 of 26 answers did.
 - **Open:** it offers few, and not the same each time. "(খবর অনুযায়ী)" is still common, as the guides seldom name the paper. Nothing is live: Abrar reads the samples first.
 
+## 2026-12-18 · Second reading of the videos: what we had left behind · agent for Abrar
+
+- **Why:** the guides kept about three things from each video, from about a third of its minutes.
+- **Done:** eight readers read again the 239 videos by people who went from which we had kept least, and wrote 1,330 notes, each with the speaker's exact words. A script checks that every quote stands in its transcript and finds its second.
+- **Where:** `passes/2026-12-17-jobs-study/harvest/` (notes, `BRIEF.md`, `check.md`, `flags.csv`), `scripts/harvest_pack.py`, `scripts/harvest_check.py`. The bot reads them as `global/people.csv` (its own branch).
+- **Checked by:** a fresh reader against the transcripts, 120 notes: 9 wrong or missing a "but" (7.5%), all corrected. 85 flagged: 42 about irregular things, 32 naming a private person, 4 naming an agency, 7 by sellers.
+- **Open:** the other 845 videos; no paid API was used.
+
 ## 2026-12-18 · Hard rule: no paid API without a yes · agent for Abrar
 
 - **Why:** an agent started a paid run for work that agents can do themselves. Abrar stopped it.
